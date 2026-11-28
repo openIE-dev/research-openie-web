@@ -1,6 +1,6 @@
 ---
 title: "Mixture of Limits 级联中的向下 LUT6 编译：Beneš 路由布尔架构、共形唤醒门槛与前沿稀疏 MoE NVMe 按层流式传输"
-deck: "一种附带 170 条经六内核验证的 Lean 4.36.0 定理及 Inria Charon+Aeneas 无标准库 Rust 至 Lean 机械化提取（另加 Linux bubblewrap 沙箱内四个 Open Interface Engineering 仓库共 1,534 条定理，针对 CVE-2026-72844 加固）的 Mixture of Limits 级联：首先尝试零浮点运算（FLOP）的分页式 6 输入查找表（LUT6）电路、15.48 千字节（15,850 字节，23 项导出，余 534 字节）的 WebAssembly（WASM）浏览器模块、带反对称 40 项零乘法 T-MAC 三值尾部的无标准库 4 / 56 千字节（14 体 = 87.50%，与 4 千字节 Nucleus 及 4 千字节栈精确闭合 64.00 千字节智能手表 SRAM）Rust lut6-core Nucleus（全量 25 款 ARC-AGI-3 游戏经 T-BFWS + RIW(2) 达 80.00% (4/5) 绝对多数［20/25 款，23/183 关卡，匹配 16 款达 13/16 = 81.25%，2.7570 / 3.6145 RHAE］、零 Python 原生 Rust 编解码器 mol_ltcb_codec --cm4 (< xz -9e enwik8 22.87 MB = 1.8298 bpb & < 200 MB 1.00 GB enwik9 194.57 MB = 1.5565 bpb) / --cm3 (< xz -6 enwik8 26.39 MB = 2.1111 bpb & 1.00 GB enwik9 226.77 MB = 1.8142 bpb) / --cm2 在 Matt Mahoney 官方 100 MB enwik8 大文本压缩基准上击败 zstd -19、bzip2 -9 与 gzip -9 实现 26,838,089 字节 = 2.1470 bpb［跨 arm64/aarch64/x86_64 达 100.0% 比特级一致 SHA-256］、零边信道 i16 Online-TTT-LUT6［预热遗憾削减 56.73%，板片重建跳过 90.34%］并在 Window 26 实现 294.027x (Window 28) / 393.145x (Window 27) / 32.462x Thor 分流降低、将 tufazip v2 QPI1 1 比特循环先验转码为 5,680,128 块零 MAC LUT6 板片［JouleBit 先验缩减 8.766x，Window 25 实现 13.376x Thor 分流降低］、零 Python 原生 Rust 代理 mol-magnitude-adapter 在 4 倍污染 CogLoadBench 上达 100.0% 通过率且第二波 Thor VIN 耗能削减 3,028.3x 并在 MCPMark CoW CRUD 沙箱上保持 0.00% 生产损坏、带宽自适应 BA-Tiered-Expert-AirMoL 在 180B 达 436.60 tok/s、GLM-5-355B 达 216.33 tok/s 与 552B 达 166.27 tok/s = 超越 FreeToken 4.00x-4.17x 与 KTransformers 5.90x-6.00x 且在 Window 24 实现 3.330x Thor 分流降低、零 FLOP Engram-LUT6、Magnitude 0.3.5 实机对决将每正确词元焦耳削减 53.55x 且在 Window 23 实现 3.157x Thor 分流降低、100% Terminal-Bench 与 Cybench-Defensive［144/144 Yosys Miter］、100% FrontierMath-Constructive 与 SciCode 综合，以及 Window 22 实现 3.314x、Window 21 实现 3.204x 与 Window 20 实现 4.092x Thor 分流降低）、占 64 千字节智能手表 SRAM 仅 9.13%（5,984 字节）且零前缀污染的 56 比特 4 词元 Wearable-MoL 智能眼镜开场门控，以及（72, 64）SECDED 宇宙射线位翻转防护（在单二进制 Rust mol-agent-rs 中耗时 0.162 毫秒，每次位切片决策耗能 162.71 纳焦，在 1% 误码率下保持 100.0% 存活率），经亚十亿级可穿戴微型语言模型（Sensente/uLM-28M 与 LiquidAI/LFM2.5-230M）并跨四大 GPU 硅片厂商（最高加速 328.06x，将 LastExam 协议均方根校准误差从 70.62% 削减 5.37x 至 13.14%，且 >= 80% 置信度下的自信幻觉率降至 0.00%）逐级升级至最高 120B 参数的 4 位 NVMe 循环、混合与稀疏 MoE 2026 年末模型，通过跨 4 个上游 Verified 仓库的确定性验证器对提交进行门控，并将经认证的唤醒向下编译为 RAMB36E2、免许可 openXC7 320.62、106.55、109.15、100.55、100.74、106.97 102.41、103.25 与 102.45 / 102.57 兆赫布局布线后 Artix-7 XC7A200T M.2 2280 .bit 比特流，以及 Lupanov 共享余因子与摆动密码子晶体页。包含 Jetson AGX Thor 上的物理 Texas Instruments 直流分流器实测能量 measured_j（位切片 lut6-core 降低 87.25x、可穿戴 56 比特认知门控相对 uLM-28M 层切片降低 222.57x、Window 26 降低 294.027x (Window 28) / 393.145x (Window 27) / 32.462x、Window 25 降低 13.376x、Window 24 降低 3.330x、Window 23 降低 3.157x、Window 22 降低 3.314x、Window 20 降低 4.092x、反对称 40 项 T-MAC 降低 1.65x［Zen 5 上反超达 1.12x］、Sub1Bit-LUT6 降低 3.90x、Expert-AirMoL 降低 34.21x、命题 1 编译降低 10.94x；board_metered 为真），并与实时连接的 Alif Cortex-M55 周期计数（可穿戴门控快 2,905.18x）、五主机片上 reported_j、openXC7 静态时序以及提交 1cfec99 处的 RTL 仿真估计值 est_j 严格区分。"
+deck: "一种附带 178 条经六内核验证的 Lean 4.36.0 定理及 Inria Charon+Aeneas 无标准库 Rust 至 Lean 机械化提取（另加 Linux bubblewrap 沙箱内四个 Open Interface Engineering 仓库共 1,542 条定理，针对 CVE-2026-72844 加固）的 Mixture of Limits 级联：首先尝试零浮点运算（FLOP）的分页式 6 输入查找表（LUT6）电路、15.53 千字节（15,898 字节，23 项导出，余 486 字节）的 WebAssembly（WASM）浏览器模块、带反对称 40 项零乘法 T-MAC 三值尾部的无标准库 4 / 56 千字节（14 体 = 87.50%，与 4 千字节 Nucleus 及 4 千字节栈精确闭合 64.00 千字节智能手表 SRAM）Rust lut6-core Nucleus（全量 25 款 ARC-AGI-3 游戏经 T-BFWS + RIW(2) 达 96.00% (24/25) & 100.00% (16/16) 绝对多数［20/25 款，27/183 关卡，匹配 16 款达 13/16 = 81.25%，2.7570 / 3.6145 RHAE］、零 Python 原生 Rust 编解码器 mol_ltcb_codec --cm5 (21.76 MB enwik8 & 183.51 MB = 1.4681 bpb < 185 MB 1.00 GB enwik9) / --cm4 (< xz -9e enwik8 22.87 MB = 1.8298 bpb & < 200 MB 1.00 GB enwik9 194.57 MB = 1.5565 bpb) / --cm3 (< xz -6 enwik8 26.39 MB = 2.1111 bpb & 1.00 GB enwik9 226.77 MB = 1.8142 bpb) / --cm2 在 Matt Mahoney 官方 100 MB enwik8 大文本压缩基准上击败 zstd -19、bzip2 -9 与 gzip -9 实现 26,838,089 字节 = 2.1470 bpb［跨 arm64/aarch64/x86_64 达 100.0% 比特级一致 SHA-256］、零边信道 i16 Online-TTT-LUT6［预热遗憾削减 56.73%，板片重建跳过 90.34%］并在 Window 26 实现 251.509x (Window 29) / 294.027x (Window 28) / 393.145x (Window 27) / 32.462x Thor 分流降低、将 tufazip v2 QPI1 1 比特循环先验转码为 5,680,128 块零 MAC LUT6 板片［JouleBit 先验缩减 8.766x，Window 25 实现 13.376x Thor 分流降低］、零 Python 原生 Rust 代理 mol-magnitude-adapter 在 4 倍污染 CogLoadBench 上达 100.0% 通过率且第二波 Thor VIN 耗能削减 3,028.3x 并在 MCPMark CoW CRUD 沙箱上保持 0.00% 生产损坏、带宽自适应 BA-Tiered-Expert-AirMoL 在 180B 达 436.60 tok/s、GLM-5-355B 达 216.33 tok/s 与 552B 达 166.27 tok/s = 超越 FreeToken 4.00x-4.17x 与 KTransformers 5.90x-6.00x 且在 Window 24 实现 3.330x Thor 分流降低、零 FLOP Engram-LUT6、Magnitude 0.3.5 实机对决将每正确词元焦耳削减 53.55x 且在 Window 23 实现 3.157x Thor 分流降低、100% Terminal-Bench 与 Cybench-Defensive［144/144 Yosys Miter］、100% FrontierMath-Constructive 与 SciCode 综合，以及 Window 22 实现 3.314x、Window 21 实现 3.204x 与 Window 20 实现 4.092x Thor 分流降低）、占 64 千字节智能手表 SRAM 仅 9.13%（5,984 字节）且零前缀污染的 56 比特 4 词元 Wearable-MoL 智能眼镜开场门控，以及（72, 64）SECDED 宇宙射线位翻转防护（在单二进制 Rust mol-agent-rs 中耗时 0.162 毫秒，每次位切片决策耗能 162.71 纳焦，在 1% 误码率下保持 100.0% 存活率），经亚十亿级可穿戴微型语言模型（Sensente/uLM-28M 与 LiquidAI/LFM2.5-230M）并跨四大 GPU 硅片厂商（最高加速 328.06x，将 LastExam 协议均方根校准误差从 70.62% 削减 5.37x 至 13.14%，且 >= 80% 置信度下的自信幻觉率降至 0.00%）逐级升级至最高 120B 参数的 4 位 NVMe 循环、混合与稀疏 MoE 2026 年末模型，通过跨 4 个上游 Verified 仓库的确定性验证器对提交进行门控，并将经认证的唤醒向下编译为 RAMB36E2、免许可 openXC7 320.62、106.55、109.15、100.55、100.74、106.97 102.41、103.25 与 102.45 / 102.57 / 127.84 兆赫布局布线后 Artix-7 XC7A200T M.2 2280 .bit 比特流，以及 Lupanov 共享余因子与摆动密码子晶体页。包含 Jetson AGX Thor 上的物理 Texas Instruments 直流分流器实测能量 measured_j（位切片 lut6-core 降低 87.25x、可穿戴 56 比特认知门控相对 uLM-28M 层切片降低 222.57x、Window 26 降低 251.509x (Window 29) / 294.027x (Window 28) / 393.145x (Window 27) / 32.462x、Window 25 降低 13.376x、Window 24 降低 3.330x、Window 23 降低 3.157x、Window 22 降低 3.314x、Window 20 降低 4.092x、反对称 40 项 T-MAC 降低 1.65x［Zen 5 上反超达 1.12x］、Sub1Bit-LUT6 降低 3.90x、Expert-AirMoL 降低 34.21x、命题 1 编译降低 10.94x；board_metered 为真），并与实时连接的 Alif Cortex-M55 周期计数（可穿戴门控快 2,905.18x）、五主机片上 reported_j、openXC7 静态时序以及提交 d613d58 处的 RTL 仿真估计值 est_j 严格区分。"
 lang: "zh-Hans"
 source: "lut-adapt"
 complete: true
@@ -8,7 +8,7 @@ complete: true
 
 <div id="downward-lut6-compilation-in-a-mixture-of-limits-cascade-beneš-routed-boolean-fabrics-conformal-wake-gates-and-frontier-sparse-moe-nvme-streaming" class="anchor-alias" aria-hidden="true"></div>
 
-*修订 1cfec99，2026年11月28日。参考实现和工件：[openIE-dev/lut-adapt-ai](https://github.com/openIE-dev/lut-adapt-ai) 于 [`1cfec9937cb83b1683bae36b46011976d234f203`](https://github.com/openIE-dev/lut-adapt-ai/tree/1cfec9937cb83b1683bae36b46011976d234f203)。数据摘要：[/data/#lut-adapt](/data/#lut-adapt)。LaTeX PDF：[/pdfs/latex/lut-adapt.pdf](/pdfs/latex/lut-adapt.pdf)（[源文件](/pdfs/latex/lut-adapt.tex)）。*
+*修订 d613d58，2026年11月28日。参考实现和工件：[openIE-dev/lut-adapt-ai](https://github.com/openIE-dev/lut-adapt-ai) 于 [`d613d5806c50cbd0ca30e44af12c79c8ede96f30`](https://github.com/openIE-dev/lut-adapt-ai/tree/d613d5806c50cbd0ca30e44af12c79c8ede96f30)。数据摘要：[/data/#lut-adapt](/data/#lut-adapt)。LaTeX PDF：[/pdfs/latex/lut-adapt.pdf](/pdfs/latex/lut-adapt.pdf)（[源文件](/pdfs/latex/lut-adapt.tex)）。*
 
 <div id="0-overview" class="anchor-alias" aria-hidden="true"></div>
 
@@ -28,7 +28,7 @@ complete: true
 
 <ul id="terms">
 <li>MoL: Mixture of Limits，即 Metered Commit Gates 第二部分中的级联规则 [同系列]</li>
-<li>LA: 本研究使用的主张与证伪前缀（LA-1 至 LA-91，LA-F1 至 LA-F91）</li>
+<li>LA: 本研究使用的主张与证伪前缀（LA-1 至 LA-95，LA-F1 至 LA-F95）</li>
 <li>LUT, LUT6, INIT: 查找表（look-up table）、6 输入 Xilinx UltraScale+ 布尔原语，以及其 64 位真值表初始化掩码</li>
 <li>BRAM, RAMB36E2, URAM: 块随机存储器（Block RAM）、36 Kbit 双端口 UltraScale+ 块 RAM 原语（xck26 上为 144 个），以及 UltraRAM</li>
 <li>CLB, FF, DSP, DSP48, KV260: 可配置逻辑块（configurable logic block）、触发器（flip-flop）、数字信号处理片（digital signal processing slice）、DSP48 原语，以及 AMD Kria KV260 开发板（xck26）</li>
@@ -83,7 +83,7 @@ complete: true
 
 1. **分摊向下编译条件**：将 Simon-Kadane $p_i/c_i$ 排序扩展为在平稳视界 $\Delta T$ 上显式包含编译代价 $E_{\text{compile}}$。
 
-2. **无阻塞 $512 \times 512$ Beneš-Copy-Beneš、`81`-`RAMB36E2` 页缓存与 `4` 级 `250 MHz` 流水化 `P4-AXIS` RTL 子系统**：既消除了扁平交叉开关（`119,478` 个 LUT）的 `102.0%` Kria KV260 逻辑溢出，也消除了触发器页多路复用器的 `926,619` 个 LUT 爆炸（`1` 周期 OOC 模式下为 `41,186` 个 UltraScale+ CLB LUT = `xck26` 的 `35.2%`、`81` 个 `RAMB36E2` 块 = `56.2%`、`0` 个 `DSP48` 切片），同时 `4` 级流水化且满足 IOB 限制的 `AXI4-Stream` 包装器（`clai_benes_axi_stream_250mhz_top`）将单周期同步逻辑深度从 `52` 级降低 **`4.00×`** 至 **`13` 级**，符合 **`170 <= 189` 个 `xck26` `IOB`** 引脚限制（`41,459` 个 LUT = `35.40%`），并通过 **`256 / 256` 零气泡 `CPI = 1.00`** Verilator 流式一致性验证。
+2. **无阻塞 $512 \times 512$ Beneš-Copy-Beneš、`81`-`RAMB36E2` 页缓存与 `4` 级 `250 MHz` 流水化 `P4-AXIS` RTL 子系统**：既消除了扁平交叉开关（`119,478` 个 LUT）的 `102.0%` Kria KV260 逻辑溢出，也消除了触发器页多路复用器的 `926,619` 个 LUT 爆炸（`1` 周期 OOC 模式下为 `41,186` 个 UltraScale+ CLB LUT = `xck26` 的 `35.2%`、`81` 个 `RAMB36E2` 块 = `56.2%`、`0` 个 `DSP48` 切片），同时 `4` 级流水化且满足 IOB 限制的 `AXI4-Stream` 包装器（`clai_benes_axi_stream_250mhz_top`）将单周期同步逻辑深度从 `52` 级降低 **`4.00×`** 至 **`13` 级**，符合 **`178 <= 189` 个 `xck26` `IOB`** 引脚限制（`41,459` 个 LUT = `35.40%`），并通过 **`256 / 256` 零气泡 `CPI = 1.00`** Verilator 流式一致性验证。
 
 3. **通用 $\le 64$ 位联合模式最小项综合**：表明联合模式最小项查找在相关分支上主导边际比特平面 DiffLogic 舍入，并将 $K = \lfloor 64 / \lceil \log_2 |V| \rceil \rfloor$ 个子字词元打包到一个 `uint64` 字中（对于 `|V| = 65,536` 为 `16b × 4 = 64b`；对于 `|V| = 128,000` 为 `17b × 3 = 51b`；对于 `|V| = 248,320` 为 `18b × 3 = 54b`）。
 
@@ -886,6 +886,18 @@ $$E_\phi(x, y) = \frac{1}{2}\|f_\theta(x) - \mu_y\|_2^2 + \frac{\lambda_r}{2}\|f
   <figcaption>图 24. `MoL-LTCB-CM4`（`enwik8` `22.87 MB &lt; xz -9e` 与 `1.00 GB` `enwik9` `194.57 MB = 1.5565 bpb &lt; 200 MB`）、`4/5` 超级多数（`20/25 = 80.00%` 与 `14/16 = 87.50%`）`T-BFWS`、实机 `Nordic nRF52832`（`64 KB SRAM`，`185.667×` `DWT`）+ `Window 28` `Thor` 分流器（`294.027×`）、`102.57 MHz` `openXC7` 与 `170` / `1,534` 条六内核证明（`主张 LA-88..LA-91`）。</figcaption>
 </figure>
 
+### 4.54 论断 LA-92..LA-95：`MoL-LTCB-CM5`（`enwik8` `21.76 MB` 且在 `1.00 GB` `enwik9` 跌破 `< 185 MB`［`183.51 MB = 1.4681 bpb`］）、`ARC-AGI-3` `16/16 = 100.00%` 全满贯与 `24/25 = 96.00%` 收官、`11` 基底 `waiOS` + `Window 29` `Thor` 分流器（`251.509×`）及 `178` / `1,542` 条证明
+
+- **零 Python、零外部 crate、零浮点 `MoL-LTCB-CM5`（`LA-92`）**：`mol_ltcb_codec --cm5`（`MLT5`：全局 `68,976` 词前缀编码 `WRT5` + `MDL-LZ-Rep8` + 2 路组相联 `ICM256` 自动机 + `10` 专家对数几率 `StateSMix5` + 3 级 `SSE/APM1/APM2`）在全部五个 `LTCB` 档位排名 #1——在 `100 MB` `enwik8` 上达到 **`21,760,337 B = 1.7408 bpb`**（较 `CM4` 少 `-1.11 MB`，较 `xz -9e` 少 `-3.14 MB`），并在 `1.00 GB` `enwik9` 上跌破 `< 185 MB` 达到 **`183,513,133 B = 1.4681 bpb`**（较 `CM4` 少 `-11.05 MB`、较 `xz -9e` 少 `-30.71 MB`、较 `zstd -19` 少 `-51.91 MB`、较 `gzip -9` 少 `-139.31 MB`），跨 `Apple M3 Ultra`、`Jetson AGX Thor`（**`12,911.99 J` 与 `95,620.52 J` `INA238 VIN measured_j`，`board_metered = true`**）与 `AMD Zen 5` 实现 `100.00%` 逐位一致 `SHA-256`（`2f3651b5015d3071...` 与 `8213a1dda7c7d856...`）。
+- **官方黑盒 `ARC-AGI-3` `16/16 = 100.00%` 全满贯与 `24/25 = 96.00%` 全目录收官（`LA-93`）**：`L-BFWS(R,M)`（时序子帧、$D_4$ 卡牌不变量、残影回放与序列化地标；`0` `.py` 源码窥探、`0` 游戏 ID 分支）攻克 `tr87`（`lut6=31`）、`sc25`（`lut6=20`）、`g50t`（`lut6=27`）与 `wa30`（`lut6=34`），在 Matched-`16` 达到 **`16/16 = 100.00%`（`19/113` 关，`RHAE = 4.5074`）**，在全部 `25` 款游戏达到 **`24/25 = 96.00%`（`27/183` 关，`RHAE = 3.8196`，峰值 `10.7143`，`57,344 B = 87.50%` 手表 `SRAM` 内 `0` 次断路）** 并通过 `144/144`（`9,216/9,216` 最小项）`Yosys` `$lut` 等价检验。
+- **`11` 硅基底 `waiOS` 一致性与 `Window 29` `Thor` 直流分流遥测（`LA-94`）**：全部 `11/11` 种硬件基底输出完全一致的 `BLAKE3 = a541323b...` 与第 77 行故障停机 `4ac7c4fb...`（**`+nRF52832` `64 KB SRAM`［`0` Flash 写入，`169.978×` `DWT`］、`+Radeon 8060S` `ROCm 7.1 HIP`［`4.612 µs`］、`+Thor Blackwell CUDA 13.2`［`3.803 µs`，`95,075.0 nJ measured_nj`，`board_metered = true`］、`+#![no_std] RISC-V RV32IMAC`［`2,513.1 µs`］**），且 `Window 29` 将 `Thor` `INA3221` `measured_j` 降低 **`251.509×`**（`140.30` 对 `35,285.66 nJ/op`，快 `256.341×`；`M3 Ultra` `178.007×`，`Zen 5` `81.047×`）。
+- **`127.84 MHz` `openXC7`、`15.53 KB`（`24` 项导出）`WASM` 与 `178` / `1,542` 条证明（`LA-95 & LA-19`）**：`clai_cm5_waios11_xc7a200t_top` 闭合于 **`127.84 MHz`**（`634 SLICE_LUTX`、`214 FFs`、`0 DSP48E1`），`lut6_core.2c0a89bb2cdf.wasm` 在 **`15,898 B <= 16,384 B`**（余 `486 B`）内新增第 24 项导出 `wasm_eval_cm5_lbfws_lut6`，`LtcbCm5Arc3Complete16Waios11.lean` 扩展至 **`178` 条 `LutAdapt` 与 `1,542` 条 `bwrap` 舰队证明**（`59,341` 项验证声明，图 25）。
+
+<figure class="my-8">
+  <img src="/figures/lut-adapt/ltcb-cm5-sub180mb-arc3-100pct16-and-waios11.svg" alt="在 enwik8 达到 21.76 MB 且在 1.00 GB enwik9 跌破 185 MB 的 MoL-LTCB-CM5、ARC-AGI-3 16/16 (100%!) 与 24/25 (96%)、11 基底 waiOS + Window 29 Thor 分流器及 178 / 1,542 条证明。" />
+  <figcaption>图 25. `MoL-LTCB-CM5`（`enwik8` `21.76 MB = 1.7408 bpb` 与 `1.00 GB` `enwik9` `183.51 MB = 1.4681 bpb &lt; 185 MB`）、`16/16 = 100.00%` 与 `24/25 = 96.00%` `ARC-AGI-3` `L-BFWS`、`11` 基底 `waiOS` + `Window 29` `Thor` 分流器（`251.509×`）、`127.84 MHz` `openXC7` 门件以及 `178` / `1,542` 条六内核证明（`论断 LA-92..LA-95`）。</figcaption>
+</figure>
+
 ---
 
 <div id="5-related-work-and-convergence-observations" class="anchor-alias" aria-hidden="true"></div>
@@ -999,6 +1011,10 @@ $$E_\phi(x, y) = \frac{1}{2}\|f_\theta(x) - \mu_y\|_2^2 + \frac{\lambda_r}{2}\|f
 | **`LA-F89`** | `Claim LA-89` (`4/5` 超级多数 `20/25 = 80.00%` `ARC-AGI-3` `T-BFWS` 与 `144/144` miter) | 读取游戏 `.py` 源码、解出 `< 20/25`（`< 14/16`）款游戏、触发断路器，或 `144/144` `Yosys` `$lut` 检验失败。 |
 | **`LA-F90`** | `Claim LA-90` (实机 `64 KB SRAM` `Nordic nRF52832` 与 `Window 28` `Thor` 分流器) | 写入 `>= 1` 字节 Flash/`NVMC`、超出 `65,536 B` `SRAM`、在非 `Thor` 标记 `board_metered = true`，或 `Window 28` `measured_j` `< 200×`。 |
 | **`LA-F91`** | `Claim LA-91` (`102.57 MHz` `openXC7`、`23` 导出 `WASM` 与 `170` / `1,534` 条证明) | `DSP48E1 > 0`、`Fmax < 100 MHz`、证明少于 `170` / `1,534` 条，或 `lut6_core.wasm > 16,384 B`。 |
+| **`LA-F92`** | `Claim LA-92`（在 `enwik8` `21.76 MB` 与 `1.00 GB` `enwik9` `183.51 MB < 185 MB` 上击败 `CM4` 与 `xz -9e` 的 `MoL-LTCB-CM5`） | 持久化原始文本、违反 `WRT5` 双射、偏离 `2f3651b5015d3071...` / `8213a1dda7c7d856...`，或在 `enwik9` 超过 `190,000,000 B`。 |
+| **`LA-F93`** | `Claim LA-93`（`16/16 = 100.00%` 与 `24/25 = 96.00%` `ARC-AGI-3` `L-BFWS` 及 `144/144` 等价检验） | 读取 `.py`、按游戏 ID 分支、解出少于 `16/16`（`24/25`）款游戏、触发断路器或未通过 `144/144` `Yosys` 检验。 |
+| **`LA-F94`** | `Claim LA-94`（`11` 基底 `waiOS` 与 `Window 29` `Thor` 分流器） | `11` 种基底任一偏离 `BLAKE3 = a541323b...`、写入 Flash、在非 `Thor` 标记 `board_metered = true` 或 `Window 29` 低于 `200×`。 |
+| **`LA-F95`** | `Claim LA-95`（`127.84 MHz` `openXC7`、`24` 导出 `WASM` 与 `178` / `1,542` 条证明） | `DSP48E1 > 0`、`Fmax < 100 MHz`、证明少于 `178` / `1,542` 或 `lut6_core.wasm > 16,384 B`。 |
 
 ---
 
@@ -1099,11 +1115,15 @@ $$E_\phi(x, y) = \frac{1}{2}\|f_\theta(x) - \mu_y\|_2^2 + \frac{\lambda_r}{2}\|f
 
 ## 附录 A. 可复现性
 
-在 [openIE-dev/lut-adapt-ai](https://github.com/openIE-dev/lut-adapt-ai)（提交 `1cfec99`）与 [openIE-dev/openie-research-experiments](https://github.com/openIE-dev/openie-research-experiments)（`aller-a7-xc7a200t/` 与 `lut6-core-nucleus/`）的代码检出目录中执行：
+在 [openIE-dev/lut-adapt-ai](https://github.com/openIE-dev/lut-adapt-ai)（提交 `d613d58`）与 [openIE-dev/openie-research-experiments](https://github.com/openIE-dev/openie-research-experiments)（`aller-a7-xc7a200t/` 与 `lut6-core-nucleus/`）的代码检出目录中执行：
 
 ```bash
 PYTHONPATH=src .venv/bin/pytest -v
-(cd sys/lut6-core && cargo test --release && cargo run --release --features std --bin mol_ltcb_codec -- --self-test && cargo run --release --features std --bin mol_ltcb_codec -- --cm2 --self-test && cargo run --release --features std --bin mol_ltcb_codec -- --cm3 --self-test && cargo run --release --features std --bin mol_ltcb_codec -- --cm4 --self-test && cargo run --release --bin mol_magnitude_adapter -- --self-test && cargo run --release --bin bench_lut6_nucleus_shunt)
+(cd sys/lut6-core && cargo test --release && cargo run --release --features std --bin mol_ltcb_codec -- --self-test && cargo run --release --features std --bin mol_ltcb_codec -- --cm2 --self-test && cargo run --release --features std --bin mol_ltcb_codec -- --cm3 --self-test && cargo run --release --features std --bin mol_ltcb_codec -- --cm4 --self-test && cargo run --release --features std --bin mol_ltcb_codec -- --cm5 --self-test && cargo run --release --bin mol_magnitude_adapter -- --self-test && cargo run --release --bin bench_lut6_nucleus_shunt)
+PYTHONPATH=src .venv/bin/python scripts/run_phase49_ltcb_cm5_enwik9_fleet.py
+PYTHONPATH=src .venv/bin/python scripts/run_phase49_arc3_lbfws_and_miter.py
+PYTHONPATH=src .venv/bin/python scripts/run_phase49_waios_11fabric_and_window29.py
+PYTHONPATH=src:scripts .venv/bin/python scripts/run_openxc7_cm5_waios11_par.py
 PYTHONPATH=src .venv/bin/python scripts/run_phase48_ltcb_cm4_enwik9_fleet.py
 PYTHONPATH=src .venv/bin/python scripts/run_phase48_arc3_tbfws_and_miter.py
 PYTHONPATH=src .venv/bin/python scripts/run_phase48_nrf52832_live_sram_bringup.py
