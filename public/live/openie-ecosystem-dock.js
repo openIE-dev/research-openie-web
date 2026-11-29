@@ -3017,7 +3017,10 @@ export class OpenIEEcosystemSDK {
 // ---------- Shadow DOM UI ----------
 const SHADOW_CSS = `
   :host {
-    all: initial; position: fixed; right: 18px; bottom: 18px; z-index: 2147483000;
+    all: initial; position: fixed;
+    right: max(16px, env(safe-area-inset-right, 16px));
+    bottom: max(16px, env(safe-area-inset-bottom, 16px));
+    z-index: 2147483000;
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     color: #F8FAFC; line-height: 1.45;
   }
@@ -3115,6 +3118,30 @@ const SHADOW_CSS = `
   .ask-inp { flex: 1; font-size: 12px; padding: 6px 10px; border-radius: 8px; border: 1px solid rgba(148,163,184,0.28); background: #0C1220; color: #FFFFFF; }
   .ask-btn { font-family: ui-monospace, monospace; font-size: 11px; font-weight: 700; padding: 6px 12px; border-radius: 8px; border: none; background: #F59E0B; color: #090D16; cursor: pointer; }
   .tel-line { font-family: ui-monospace, monospace; font-size: 9.2px; color: #64748B; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+  @media (max-width: 1024px), (pointer: coarse) {
+    .ask-inp, .sel { font-size: 16px !important; }
+  }
+  @media (max-width: 640px) {
+    .pill-kbd { display: none; }
+    .pill-btn { padding: 9px 14px; }
+  }
+  @media (max-width: 400px) {
+    .selectors { flex-wrap: wrap; }
+    .sel-study { flex: 1 1 100%; }
+    .sel-voice { flex: 1 1 130px; width: auto; }
+  }
+  @media (pointer: coarse) {
+    .pill-btn { min-height: 44px; }
+    .cbtn, .mode-btn, .eng-btn, .close-btn, .ask-btn { min-height: 36px; }
+  }
+  @media (prefers-reduced-transparency: reduce) {
+    .pill-btn, .panel {
+      backdrop-filter: none;
+      -webkit-backdrop-filter: none;
+      background: #0a0f1c;
+    }
+  }
 `;
 
 function wireTriggerAndOpenEvents(openFn, sdk) {
@@ -3235,7 +3262,7 @@ export function mountOpenIEEcosystemDock(options = {}) {
         </div>
         <div class="qlinks">
           <a id="oe-link-studio" class="qlink" href="${RESEARCH_ORIGIN}/live/?study=${encodeURIComponent(sdk.activeStudyId)}" target="_blank" rel="noopener">Full Studio ↗</a>
-          <a id="oe-link-chronicle" class="qlink qlink-amber" href="${BLOG_ORIGIN}" target="_blank" rel="noopener">Chronicle (58) ↗</a>
+          <a id="oe-link-chronicle" class="qlink qlink-amber" href="${BLOG_ORIGIN}" target="_blank" rel="noopener">Chronicle (59) ↗</a>
           <a id="oe-link-verify" class="qlink" href="${BLOG_ORIGIN}/verification/" target="_blank" rel="noopener">Verification ↗</a>
         </div>
       </div>
@@ -3255,7 +3282,7 @@ export function mountOpenIEEcosystemDock(options = {}) {
 
         <div class="selectors">
           <select id="oe-study-sel" class="sel sel-study" aria-label="Active research study">
-            <option value="${escHtml(sdk.activeStudyId)}">Loading 28 studies + 57 Chronicle entries...</option>
+            <option value="${escHtml(sdk.activeStudyId)}">Loading 29 studies + 59 Chronicle entries...</option>
           </select>
           <select id="oe-voice-sel" class="sel sel-voice" aria-label="Studio 24 kHz voice persona">
             <option value="Aoede">Aoede (Warm Host)</option>
@@ -3318,7 +3345,7 @@ export function mountOpenIEEcosystemDock(options = {}) {
               <span class="ev-badge">Signed Provenance · Self-Checked</span>
             </div>
             <div class="turn-txt">
-              Full-duplex <strong>24 kHz Studio Native S2S</strong> (Aoede) + 1-click <strong>Sovereign Kokoro-82M FP32</strong> grounded in <strong>${escHtml(sdk.surface.domain)}</strong>, 28 studies, and 57 Chronicle entries. ${escHtml(sdk.surface.caveat || '')}
+              Full-duplex <strong>24 kHz Studio Native S2S</strong> (Aoede) + 1-click <strong>Sovereign Kokoro-82M FP32</strong> grounded in <strong>${escHtml(sdk.surface.domain)}</strong>, 29 studies, and 59 Chronicle entries. ${escHtml(sdk.surface.caveat || '')}
             </div>
             <div class="turn-orth">measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered</div>
           </div>

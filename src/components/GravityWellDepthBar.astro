@@ -9,18 +9,18 @@
   data-gw-bar
   data-active-depth="plain"
   aria-label="Reading depth selector"
-  class="sticky top-16 z-80 px-3 py-1.5 flex justify-center pointer-events-none print:hidden"
+  class="gw-depth-nav sticky top-16 z-80 px-2.5 sm:px-3 py-1.5 flex justify-center pointer-events-none print:hidden"
 >
   <span id="gw-depth-desc" class="sr-only">
     Everyday words, 15s video &amp; core idea first — complex math stays tucked away until you ask.
   </span>
 
   <div
-    class="gw-depth-pill pointer-events-auto inline-flex items-center gap-0.5 sm:gap-1 px-1.5 py-1 rounded-full border border-brand-border backdrop-blur-xl shadow-lg max-w-full"
+    class="gw-depth-pill pointer-events-auto inline-flex flex-nowrap items-center gap-0.5 sm:gap-1 px-1 sm:px-1.5 py-1 rounded-full border border-brand-border backdrop-blur-xl shadow-lg overflow-x-auto max-w-[calc(100vw-1.25rem)] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
     role="group"
     aria-label="Choose how much technical detail to show"
   >
-    <span class="hidden sm:inline font-mono text-[9.5px] tracking-[0.16em] uppercase text-brand-gray pl-2.5 pr-1.5 select-none">
+    <span class="hidden sm:inline font-mono text-[9.5px] tracking-[0.16em] uppercase text-brand-gray pl-2.5 pr-1.5 select-none shrink-0">
       Depth
     </span>
     <button
@@ -28,7 +28,7 @@
       data-gw-set-depth="plain"
       aria-pressed="true"
       title="Default: Everyday words, real-world analogy, 15-second video & core result"
-      class="gw-depth-btn font-mono text-[10.5px] sm:text-[11px] px-2.5 sm:px-3 py-1 rounded-full cursor-pointer transition-all whitespace-nowrap"
+      class="gw-depth-btn min-h-[32px] inline-flex items-center justify-center font-mono text-[10px] sm:text-[11px] px-2 sm:px-3 py-1 rounded-full cursor-pointer transition-all whitespace-nowrap shrink-0"
     >
       1 · Plain
     </button>
@@ -37,7 +37,7 @@
       data-gw-set-depth="visual"
       aria-pressed="false"
       title="Add interactive browser simulators, visual diagrams & how to test us"
-      class="gw-depth-btn font-mono text-[10.5px] sm:text-[11px] px-2.5 sm:px-3 py-1 rounded-full cursor-pointer transition-all whitespace-nowrap"
+      class="gw-depth-btn min-h-[32px] inline-flex items-center justify-center font-mono text-[10px] sm:text-[11px] px-2 sm:px-3 py-1 rounded-full cursor-pointer transition-all whitespace-nowrap shrink-0"
     >
       2 · Visual
     </button>
@@ -46,7 +46,7 @@
       data-gw-set-depth="builder"
       aria-pressed="false"
       title="Add [G0–G12] source sheets, hardware sensor receipts, Braille transcripts & code repos"
-      class="gw-depth-btn font-mono text-[10.5px] sm:text-[11px] px-2.5 sm:px-3 py-1 rounded-full cursor-pointer transition-all whitespace-nowrap"
+      class="gw-depth-btn min-h-[32px] inline-flex items-center justify-center font-mono text-[10px] sm:text-[11px] px-2 sm:px-3 py-1 rounded-full cursor-pointer transition-all whitespace-nowrap shrink-0"
     >
       3 · Builder
     </button>
@@ -55,7 +55,7 @@
       data-gw-set-depth="formal"
       aria-pressed="false"
       title="Last Resort: Expand the complete formal manuscript, equations & machine proofs"
-      class="gw-depth-btn font-mono text-[10.5px] sm:text-[11px] px-2.5 sm:px-3 py-1 rounded-full cursor-pointer transition-all whitespace-nowrap"
+      class="gw-depth-btn min-h-[32px] inline-flex items-center justify-center font-mono text-[10px] sm:text-[11px] px-2 sm:px-3 py-1 rounded-full cursor-pointer transition-all whitespace-nowrap shrink-0"
     >
       4 · Full Spec
     </button>
@@ -132,9 +132,28 @@
     background: rgba(255, 255, 255, 0.86);
   }
   .gw-depth-btn {
+    min-height: 32px;
     color: var(--color-brand-slate);
     background: transparent;
     border: 1px solid transparent;
+  }
+  @media (pointer: coarse) {
+    .gw-depth-btn {
+      min-height: 38px;
+      min-width: 0;
+    }
+  }
+  @media (max-width: 390px) {
+    .gw-depth-btn {
+      font-size: 9.8px;
+      padding-inline: 0.45rem;
+    }
+  }
+  @media (max-height: 520px) {
+    #gw-depth-bar {
+      position: relative !important;
+      top: 0 !important;
+    }
   }
   .gw-depth-btn:hover {
     color: var(--color-brand-white);

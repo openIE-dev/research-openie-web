@@ -101,7 +101,7 @@ const pageDesc =
             type="button"
             id="spotlight-tune-ep16-btn"
             data-ep16-id={EP17_ID}
-            class="font-mono text-xs font-semibold px-3.5 py-2 rounded-lg bg-brand-amber text-brand-dark hover:opacity-90 cursor-pointer transition-all"
+            class="min-h-[38px] inline-flex items-center font-mono text-xs font-semibold px-3.5 py-2 rounded-lg bg-brand-amber text-brand-dark hover:opacity-90 cursor-pointer transition-all"
           >
             ▶ Tune Ep 17 Now
           </button>
@@ -109,7 +109,7 @@ const pageDesc =
             id="strip-active-wai-link"
             href={epSpotlight?.wai_envelope_url || `/media/radio/wai/${EP17_ID}.wai`}
             download
-            class="font-mono text-xs px-3 py-2 rounded-lg border border-brand-cyan/45 bg-brand-cyan/10 text-brand-cyan no-underline hover:bg-brand-cyan/20 transition-all"
+            class="min-h-[38px] inline-flex items-center font-mono text-xs px-3 py-2 rounded-lg border border-brand-cyan/45 bg-brand-cyan/10 text-brand-cyan no-underline hover:bg-brand-cyan/20 transition-all"
           >
             ⬇ Active .wai Envelope
           </a>
@@ -118,13 +118,13 @@ const pageDesc =
             target="_blank"
             rel="noopener noreferrer"
             title={waiPubkey ? `Ed25519 Signer: ${waiPubkey}` : 'JWP BLAKE3 Merkle + Ed25519 Receipts'}
-            class="font-mono text-xs px-3 py-2 rounded-lg border border-brand-border bg-white/[0.03] text-brand-light no-underline hover:border-brand-cyan hover:text-brand-cyan transition-all"
+            class="min-h-[38px] inline-flex items-center font-mono text-xs px-3 py-2 rounded-lg border border-brand-border bg-white/[0.03] text-brand-light no-underline hover:border-brand-cyan hover:text-brand-cyan transition-all"
           >
             JWP Receipts ↗
           </a>
           <a
             href="/living/compiled-agency/"
-            class="font-mono text-xs px-3 py-2 rounded-lg border border-emerald-400/40 bg-emerald-500/10 text-emerald-300 no-underline hover:bg-emerald-500/20 transition-all"
+            class="min-h-[38px] inline-flex items-center font-mono text-xs px-3 py-2 rounded-lg border border-emerald-400/40 bg-emerald-500/10 text-emerald-300 no-underline hover:bg-emerald-500/20 transition-all"
           >
             /living/compiled-agency/ →
           </a>
@@ -133,7 +133,7 @@ const pageDesc =
             href={epSpotlight?.commons_citation_url || 'https://scholar.askdavidc.ai'}
             target="_blank"
             rel="noopener noreferrer"
-            class="font-mono text-xs px-3 py-2 rounded-lg border border-brand-amber/35 bg-brand-amber/10 text-brand-amber no-underline hover:bg-brand-amber/20 transition-all"
+            class="min-h-[38px] inline-flex items-center font-mono text-xs px-3 py-2 rounded-lg border border-brand-amber/35 bg-brand-amber/10 text-brand-amber no-underline hover:bg-brand-amber/20 transition-all"
           >
             Commons Seekable ↗
           </a>
