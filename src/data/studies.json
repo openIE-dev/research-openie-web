@@ -252,6 +252,30 @@
       ]
     },
     {
+      "id": "rce-form-jepa",
+      "title": "FormJEPA: Non-Collapse Canonical Program World Models, Federated Training, and Closed-Loop Actuator Verification",
+      "short_title": "FormJEPA Program World Models",
+      "kind": "Research study",
+      "group": "research",
+      "url": "https://research.openie.dev/papers/rce-form-jepa/",
+      "pdf": "https://research.openie.dev/pdfs/rce-form-jepa.pdf",
+      "figures": "/constellation/",
+      "author": "David Charlot, Open Interface Engineering",
+      "summary": "Trains and audits a two-level Joint-Embedding Predictive Architecture (HierFormJepa and RepoFormJepa in openIE-dev/rce) over identifier-free De Bruijn program representations and deterministic execution traces using VICReg regularization and a momentum EMA target encoder. Across a 4-node heterogeneous Federated Averaging run (Apple M5 Max IOReport 0.950 J reported_j, Framework AMD Ryzen AI Max+ 395 RAPL 3.007 J reported_j, NVIDIA Jetson AGX Thor, and Windows 11 Intel Core i7; 480 training pairs), holdout evaluation on 96 unseen specifications achieves singular-value effective rank 23.99 of 24.0, minimum per-dimension standard deviation 0.2737, 97.92% regime recall, 96/96 replay-and-EARS-verified whole-program syntheses, and 0 escaped false admissions. Extends to 35/35 multi-function polyglot call-graph modules (0.0 drift across Rust, Python, and C renames), 1,208/1,280 (94.4%) in-process standard-library G0 operations, and 500 Hz closed-loop MuJoCo 4.0.1 simulation-in-the-loop actuator verification (4/4 episodes converging within 0.48 mm under 6.90 N peak force and 8,625 Pa peak pressure, recovering dt = 0.002 s; measured_j unset). Plain words: strip variable names away first, steer program search in structural space without decoding latents blindly, verify every candidate by running it against examples, and store accepted solutions as microjoule table lookups.",
+      "about": "https://research.openie.dev/about/rce-form-jepa/",
+      "keywords": [
+        "FormJEPA",
+        "joint embedding predictive architecture",
+        "VICReg",
+        "federated learning",
+        "program synthesis",
+        "De Bruijn representation",
+        "MuJoCo",
+        "ISO/TS 15066",
+        "Reality Code Engine"
+      ]
+    },
+    {
       "id": "rce-compile",
       "title": "RCE Compile: A Law of Compilation, Tested as a Normal Form Against Real Compilers",
       "short_title": "RCE Compile",

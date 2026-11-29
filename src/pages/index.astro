@@ -3,10 +3,12 @@ import Layout from '../layouts/Layout.astro';
 import homeJsonLd from '../data/home-jsonld.json';
 import coverageSummary from '../data/coverage-summary.json';
 import gravityWell from '../data/gravity-well.json';
+import tvCatalog from '../data/tv-catalog.json';
 import { getExportedStudies } from '../lib/markdownExport';
 
 const exported = await getExportedStudies();
 const gwMap = gravityWell.studies as Record<string, any>;
+const tvIds = new Set((tvCatalog.studies || []).map((t: any) => t.id));
 const clusters = gravityWell.clusters as { id: string; label: string; short: string; description: string }[];
 const capstone = gwMap['from-ephemeral-inference-to-compiled-agency'];
 
@@ -25,6 +27,7 @@ const projects = exported.map((s) => {
     markdown: s.markdownPath,
     pdf: s.pdfPath,
     figures: s.figures,
+    hasTv: tvIds.has(s.id),
     hasLiving: s.figures.startsWith('/living/') && s.figures !== '/living/',
     tags: s.keywords.slice(0, 4),
     allKeywords: s.keywords,
@@ -590,17 +593,19 @@ const products = projects.filter((p) => p.group === 'product');
           )}
 
           <!-- Inline 15s Video Preview Toggle (Hidden in Plain mode, shown at Visual+) -->
-          <details
-            class="gw-card-video-toggle gw-hide-in-plain mt-5 rounded-2xl border border-brand-border bg-brand-dark/45 overflow-hidden"
-            data-gw-video-src={`/media/tv/films/${p.id}-15s.mp4`}
-            data-gw-vtt-src={`/media/tv/planetary-15s/captions/${p.id}/en.vtt`}
-          >
-            <summary class="px-4 py-2.5 cursor-pointer font-mono text-[11px] text-brand-amber flex items-center justify-between select-none">
-              <span>▶ Watch 15s plain summary</span>
-              <span class="text-brand-gray">▾</span>
-            </summary>
-            <div class="p-2.5 border-t border-brand-border gw-lazy-video-slot"></div>
-          </details>
+          {p.hasTv && (
+            <details
+              class="gw-card-video-toggle gw-hide-in-plain mt-5 rounded-2xl border border-brand-border bg-brand-dark/45 overflow-hidden"
+              data-gw-video-src={`/media/tv/films/${p.id}-15s.mp4`}
+              data-gw-vtt-src={`/media/tv/planetary-15s/captions/${p.id}/en.vtt`}
+            >
+              <summary class="px-4 py-2.5 cursor-pointer font-mono text-[11px] text-brand-amber flex items-center justify-between select-none">
+                <span>▶ Watch 15s plain summary</span>
+                <span class="text-brand-gray">▾</span>
+              </summary>
+              <div class="p-2.5 border-t border-brand-border gw-lazy-video-slot"></div>
+            </details>
+          )}
 
           <!-- Collapsible Formal Academic Title & Technical Abstract (Builder/Formal) -->
           <details class="gw-tech-abstract gw-builder-only mt-3 rounded-2xl border border-brand-border/70 bg-white/[0.015] overflow-hidden">
@@ -625,8 +630,8 @@ const products = projects.filter((p) => p.group === 'product');
           <div class="mt-auto pt-7 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-brand-border/60 mt-7">
             {p.paper && <a href={p.paper} class="font-mono text-xs font-semibold text-brand-amber no-underline hover:text-brand-gold transition-colors">Read Study →</a>}
             <a href={p.figures} class="font-mono text-xs text-brand-cyan no-underline hover:text-brand-teal transition-colors">Interactive →</a>
-            <a href={`/tv/?study=${p.id}`} class="gw-builder-only font-mono text-xs text-brand-amber/90 no-underline hover:text-brand-gold transition-colors">TV</a>
-            <a href={`/sourcesheets/${p.id}/`} class="gw-builder-only font-mono text-xs text-emerald-300 no-underline hover:underline transition-colors">Source Sheet</a>
+            {p.hasTv && <a href={`/tv/?study=${p.id}`} class="gw-builder-only font-mono text-xs text-brand-amber/90 no-underline hover:text-brand-gold transition-colors">TV</a>}
+            {p.hasTv && <a href={`/sourcesheets/${p.id}/`} class="gw-builder-only font-mono text-xs text-emerald-300 no-underline hover:underline transition-colors">Source Sheet</a>}
             {p.pdf && <a href={p.pdf} class="gw-builder-only font-mono text-xs text-brand-slate no-underline hover:text-brand-white transition-colors" download>PDF</a>}
             {p.markdown && <a href={p.markdown} class="gw-builder-only font-mono text-xs text-brand-gray no-underline hover:text-brand-white transition-colors">Markdown</a>}
             <a href={p.about} class="gw-builder-only font-mono text-xs text-brand-gray no-underline hover:text-brand-white transition-colors">About</a>

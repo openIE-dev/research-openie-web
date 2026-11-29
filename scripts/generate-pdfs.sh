@@ -357,6 +357,7 @@ gen_one satiation
 gen_one spellcheck
 gen_one rce
 gen_one rce-jepa
+gen_one rce-form-jepa
 gen_one rce-compile
 gen_one rce-vc
 gen_one three-body

@@ -1,0 +1,22 @@
+---
+import PaperLayout from '../../layouts/PaperLayout.astro';
+import { Content, getHeadings, frontmatter } from '../../content/papers/rce-form-jepa.md';
+
+const headings = getHeadings();
+---
+
+<PaperLayout
+  title={frontmatter.title}
+  deck={frontmatter.deck}
+  status={frontmatter.status}
+  author={frontmatter.author}
+  figuresHref={frontmatter.figures}
+  pdfHref={frontmatter.pdf}
+  description="FormJEPA trains a non-collapse canonical program world model via VICReg and momentum EMA across a 4-node heterogeneous FedAvg fleet (effective rank 23.99/24, 96/96 holdout synthesis, 0 false admissions), scaling to 35 multi-function call-graph modules, 1,208/1,280 stdlib G0 operations, and 500 Hz MuJoCo 4.0.1 closed-loop actuator verification."
+  headings={headings}
+  paperId={frontmatter.id}
+  basePath="/papers/"
+  genre="Research study · open topic: non-collapse canonical program world model, 4-node federated training, multi-function call-graph synthesis, and 500 Hz MuJoCo 4.0.1 verification"
+>
+  <Content />
+</PaperLayout>
