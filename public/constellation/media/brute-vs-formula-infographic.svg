@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" role="img" aria-labelledby="bvf-title bvf-desc">
+  <title id="bvf-title">Tycho Brahe Brute-Force Observation versus Johannes Kepler Compact Formula</title>
+  <desc id="bvf-desc">Two-panel celestial infographic comparing brute-force point-by-point star logs and rigid token pipelines on the left against Kepler's elliptical formula and the 131-construct Language Constellation on the right.</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080B14"/>
+      <stop offset="50%" stop-color="#0C1220"/>
+      <stop offset="100%" stop-color="#081018"/>
+    </linearGradient>
+    <radialGradient id="amberGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cyanGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00D4AA" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#00D4AA" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="540" rx="28" fill="url(#bgGrad)" stroke="rgba(255,255,255,0.09)" stroke-width="1.5"/>
+
+  <!-- Subtle background stars -->
+  <g fill="#CBD5E1" opacity="0.35">
+    <circle cx="72" cy="58" r="1.3"/><circle cx="190" cy="42" r="1"/><circle cx="480" cy="64" r="1.4"/>
+    <circle cx="660" cy="48" r="1.2"/><circle cx="940" cy="52" r="1.5"/><circle cx="1130" cy="70" r="1.1"/>
+    <circle cx="95" cy="490" r="1.1"/><circle cx="530" cy="498" r="1.3"/><circle cx="1090" cy="485" r="1.4"/>
+  </g>
+
+  <!-- LEFT PANEL: TYCHO BRAHE / BRUTE PIPELINE -->
+  <rect x="34" y="34" width="540" height="472" rx="22" fill="rgba(244,63,94,0.035)" stroke="rgba(251,113,133,0.28)" stroke-width="1.2"/>
+  <circle cx="304" cy="245" r="165" fill="url(#amberGlow)"/>
+
+  <text x="64" y="76" fill="#FDA4AF" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="600" letter-spacing="2">1 · BRUTE OBSERVATION &amp; RIGID LOOPS</text>
+  <text x="64" y="110" fill="#FFFFFF" font-family="Space Grotesk, system-ui, sans-serif" font-size="25" font-weight="700">Tycho's Ledger · Token Guessing</text>
+
+  <!-- Tangled epicycle rings & noisy dots -->
+  <g transform="translate(304,252)" fill="none">
+    <circle cx="0" cy="0" r="108" stroke="rgba(251,113,133,0.25)" stroke-width="1.3" stroke-dasharray="5 5"/>
+    <circle cx="68" cy="-42" r="42" stroke="rgba(245,158,11,0.45)" stroke-width="1.5"/>
+    <circle cx="-62" cy="52" r="46" stroke="rgba(245,158,11,0.4)" stroke-width="1.5"/>
+    <circle cx="-54" cy="-58" r="34" stroke="rgba(251,113,133,0.45)" stroke-width="1.4"/>
+    <circle cx="58" cy="64" r="36" stroke="rgba(251,113,133,0.4)" stroke-width="1.4"/>
+    <path d="M-98,12 C-70,-92 30,-115 78,-42 C115,15 20,95 -52,65 C-112,40 -40,-60 44,-18 C98,8 65,98 -12,88" stroke="#FB7185" stroke-width="2" opacity="0.72"/>
+  </g>
+  <!-- Scattered brute points -->
+  <g fill="#F59E0B" opacity="0.88">
+    <circle cx="212" cy="196" r="3.2"/><circle cx="238" cy="172" r="2.6"/><circle cx="275" cy="160" r="3.4"/>
+    <circle cx="336" cy="168" r="2.8"/><circle cx="378" cy="194" r="3.6"/><circle cx="395" cy="236" r="2.7"/>
+    <circle cx="372" cy="296" r="3.3"/><circle cx="344" cy="328" r="2.9"/><circle cx="288" cy="340" r="3.5"/>
+    <circle cx="232" cy="316" r="3.1"/><circle cx="198" cy="272" r="2.8"/><circle cx="262" cy="232" r="3.0"/>
+    <circle cx="322" cy="258" r="3.2"/><circle cx="352" cy="218" r="2.5"/><circle cx="248" cy="285" r="2.9"/>
+    <circle cx="412" cy="268" r="2.4"/><circle cx="188" cy="228" r="2.6"/><circle cx="308" cy="195" r="2.7"/>
+  </g>
+
+  <rect x="60" y="392" width="488" height="90" rx="14" fill="rgba(10,12,20,0.82)" stroke="rgba(255,255,255,0.08)"/>
+  <text x="80" y="421" fill="#F8FAFC" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="600">12,117 dialects treated as separate word puzzles</text>
+  <text x="80" y="445" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="13">• Re-reads ~85% unchanged files on Task 10,000 just like Task 1</text>
+  <text x="80" y="467" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="13">• Misses &gt;95% of unprompted multi-file bugs across whole repos</text>
+
+  <!-- CENTER ARROW -->
+  <g transform="translate(600,270)">
+    <circle cx="0" cy="0" r="24" fill="#0F172A" stroke="#F59E0B" stroke-width="1.8"/>
+    <path d="M-8,0 L7,0 M2,-6 L8,0 L2,6" fill="none" stroke="#F59E0B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- RIGHT PANEL: KEPLER / FORMULA CONSTELLATION -->
+  <rect x="626" y="34" width="540" height="472" rx="22" fill="rgba(0,212,170,0.04)" stroke="rgba(0,212,170,0.34)" stroke-width="1.2"/>
+  <circle cx="896" cy="245" r="170" fill="url(#cyanGlow)"/>
+
+  <text x="656" y="76" fill="#5EEAD4" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="600" letter-spacing="2">2 · COMPACT FORMULA &amp; CONSTELLATION</text>
+  <text x="656" y="110" fill="#FFFFFF" font-family="Space Grotesk, system-ui, sans-serif" font-size="25" font-weight="700">Kepler's Orbit · 131 Building Blocks</text>
+
+  <!-- Clean Keplerian Ellipse & Focus Sun + Constellation Lines -->
+  <g transform="translate(896,252)">
+    <!-- Equal-area swept sector -->
+    <path d="M-48,0 L128,-54 A156,92 0 0,1 138,44 Z" fill="rgba(0,212,170,0.12)" stroke="rgba(0,212,170,0.3)" stroke-width="1"/>
+    <!-- Constellation threads -->
+    <polyline points="-138,-36 -48,0 56,-84 148,-18 72,78 -86,74 -138,-36" fill="none" stroke="rgba(129,140,248,0.42)" stroke-width="1.3"/>
+    <!-- Golden-Cyan Kepler Ellipse -->
+    <ellipse cx="10" cy="0" rx="156" ry="92" fill="none" stroke="#00D4AA" stroke-width="2.6"/>
+    <!-- Focus Star (One Shared Meaning) -->
+    <circle cx="-48" cy="0" r="16" fill="rgba(245,158,11,0.22)"/>
+    <circle cx="-48" cy="0" r="8.5" fill="#F59E0B"/>
+    <!-- Orbiting Language Stars -->
+    <circle cx="56" cy="-88" r="6" fill="#00D4AA" stroke="#FFFFFF" stroke-width="1.5"/>
+    <text x="68" y="-84" fill="#E2E8F0" font-family="JetBrains Mono, monospace" font-size="11.5">Python</text>
+
+    <circle cx="164" cy="-12" r="6" fill="#00D4AA" stroke="#FFFFFF" stroke-width="1.5"/>
+    <text x="175" y="-8" fill="#E2E8F0" font-family="JetBrains Mono, monospace" font-size="11.5">Rust</text>
+
+    <circle cx="68" cy="85" r="6" fill="#00D4AA" stroke="#FFFFFF" stroke-width="1.5"/>
+    <text x="80" y="89" fill="#E2E8F0" font-family="JetBrains Mono, monospace" font-size="11.5">COBOL</text>
+
+    <circle cx="-96" cy="68" r="6" fill="#00D4AA" stroke="#FFFFFF" stroke-width="1.5"/>
+    <text x="-152" y="86" fill="#E2E8F0" font-family="JetBrains Mono, monospace" font-size="11.5">TypeScript</text>
+
+    <circle cx="-134" cy="-36" r="6" fill="#00D4AA" stroke="#FFFFFF" stroke-width="1.5"/>
+    <text x="-172" y="-46" fill="#E2E8F0" font-family="JetBrains Mono, monospace" font-size="11.5">C / Go</text>
+
+    <text x="-48" y="30" text-anchor="middle" fill="#FCD34D" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">1 Form</text>
+  </g>
+
+  <rect x="652" y="392" width="488" height="90" rx="14" fill="rgba(10,12,20,0.82)" stroke="rgba(0,212,170,0.22)"/>
+  <text x="672" y="421" fill="#F8FAFC" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="600">270 real grammars collapse onto 131 universal constructs</text>
+  <text x="672" y="445" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="13">• Intelligence solves genuinely new gaps; gates check every step</text>
+  <text x="672" y="467" fill="#5EEAD4" font-family="Inter, system-ui, sans-serif" font-size="13">• Verified answers crystallize to 9.17 nJ lookup (38.9M× dynamic cut)</text>
+</svg>

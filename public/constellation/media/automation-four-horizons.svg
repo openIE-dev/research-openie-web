@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-labelledby="afh-title afh-desc">
+  <title id="afh-title">How the Constellation Connects Intelligence, Development, Maintenance, and Automation</title>
+  <desc id="afh-desc">Hub-and-orbit diagram showing the 131-construct Language Constellation at the center powering Computer Intelligence, Software Development, Software Maintenance, and Computer Automation.</desc>
+  <defs>
+    <linearGradient id="hubBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080B14"/>
+      <stop offset="100%" stop-color="#0D1422"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="420" rx="26" fill="url(#hubBg)" stroke="rgba(255,255,255,0.08)" stroke-width="1.5"/>
+
+  <!-- Connecting orbital ring and spokes -->
+  <ellipse cx="600" cy="210" rx="330" ry="138" fill="none" stroke="rgba(245,158,11,0.22)" stroke-width="1.6" stroke-dasharray="6 6"/>
+  <line x1="360" y1="115" x2="505" y2="175" stroke="#818CF8" stroke-width="1.8" opacity="0.65"/>
+  <line x1="840" y1="115" x2="695" y2="175" stroke="#00D4AA" stroke-width="1.8" opacity="0.65"/>
+  <line x1="360" y1="305" x2="505" y2="245" stroke="#F59E0B" stroke-width="1.8" opacity="0.65"/>
+  <line x1="840" y1="305" x2="695" y2="245" stroke="#38BDF8" stroke-width="1.8" opacity="0.65"/>
+
+  <!-- CENTER HUB -->
+  <g transform="translate(600,210)">
+    <circle cx="0" cy="0" r="98" fill="#0F172A" stroke="#00D4AA" stroke-width="2.2"/>
+    <circle cx="0" cy="0" r="84" fill="none" stroke="rgba(245,158,11,0.4)" stroke-width="1"/>
+    <text x="0" y="-24" text-anchor="middle" fill="#F59E0B" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" letter-spacing="1.5">SHARED FORMULA</text>
+    <text x="0" y="6" text-anchor="middle" fill="#FFFFFF" font-family="Space Grotesk, system-ui, sans-serif" font-size="22" font-weight="700">Constellation</text>
+    <text x="0" y="30" text-anchor="middle" fill="#5EEAD4" font-family="JetBrains Mono, monospace" font-size="12">270 Grammars → 131</text>
+    <text x="0" y="49" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="11">+ Replay Gate</text>
+  </g>
+
+  <!-- NODE 1: COMPUTER INTELLIGENCE (Top-Left) -->
+  <g transform="translate(42,38)">
+    <rect width="330" height="142" rx="18" fill="rgba(15,20,32,0.92)" stroke="rgba(129,140,248,0.45)" stroke-width="1.4"/>
+    <text x="22" y="34" fill="#A5B4FC" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" letter-spacing="1.4">01 · COMPUTER INTELLIGENCE</text>
+    <text x="22" y="62" fill="#FFFFFF" font-family="Space Grotesk, system-ui, sans-serif" font-size="18" font-weight="700">Think on Meaning, Not Spelling</text>
+    <text x="22" y="90" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="13">World models &amp; neural networks focus on</text>
+    <text x="22" y="110" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="13">genuinely new puzzles—never re-guessing</text>
+    <text x="22" y="130" fill="#CBD5E1" font-family="Inter, system-ui, sans-serif" font-size="13">brackets or semicolons across 270 dialects.</text>
+  </g>
+
+  <!-- NODE 2: SOFTWARE DEVELOPMENT (Top-Right) -->
+  <g transform="translate(828,38)">
+    <rect width="330" height="142" rx="18" fill="rgba(15,20,32,0.92)" stroke="rgba(0,212,170,0.45)" stroke-width="1.4"/>
+    <text x="22" y="34" fill="#5EEAD4" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" letter-spacing="1.4">02 · SOFTWARE DEVELOPMENT</text>
+    <text x="22" y="62" fill="#FFFFFF" font-family="Space Grotesk, system-ui, sans-serif" font-size="18" font-weight="700">Write Familiar · Check Canonical</text>
+    <text x="22" y="90" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="13">Builders keep Python, Rust, Go &amp; TypeScript</text>
+    <text x="22" y="110" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="13">while independent safety gates catch broken</text>
+    <text x="22" y="130" fill="#CBD5E1" font-family="Inter, system-ui, sans-serif" font-size="13">edits before they ever ship (0/200 escapes).</text>
+  </g>
+
+  <!-- NODE 3: SOFTWARE MAINTENANCE (Bottom-Left) -->
+  <g transform="translate(42,240)">
+    <rect width="330" height="142" rx="18" fill="rgba(15,20,32,0.92)" stroke="rgba(245,158,11,0.48)" stroke-width="1.4"/>
+    <text x="22" y="34" fill="#FCD34D" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" letter-spacing="1.4">03 · SOFTWARE MAINTENANCE</text>
+    <text x="22" y="62" fill="#FFFFFF" font-family="Space Grotesk, system-ui, sans-serif" font-size="18" font-weight="700">Unite 60 Years of Living Code</text>
+    <text x="22" y="90" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="13">60%–80%+ of software effort is maintenance.</text>
+    <text x="22" y="110" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="13">COBOL, Fortran, C &amp; modern services meet</text>
+    <text x="22" y="130" fill="#CBD5E1" font-family="Inter, system-ui, sans-serif" font-size="13">on one map to surface hidden conflicts early.</text>
+  </g>
+
+  <!-- NODE 4: COMPUTER AUTOMATION (Bottom-Right) -->
+  <g transform="translate(828,240)">
+    <rect width="330" height="142" rx="18" fill="rgba(15,20,32,0.92)" stroke="rgba(56,189,248,0.48)" stroke-width="1.4"/>
+    <text x="22" y="34" fill="#7DD3FC" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" letter-spacing="1.4">04 · COMPUTER AUTOMATION</text>
+    <text x="22" y="62" fill="#FFFFFF" font-family="Space Grotesk, system-ui, sans-serif" font-size="18" font-weight="700">Leave Rigid Pipelines Behind</text>
+    <text x="22" y="90" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="13">Stop forcing routine work through giant text</text>
+    <text x="22" y="110" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="13">loops. Verified solutions crystallize into</text>
+    <text x="22" y="130" fill="#5EEAD4" font-family="Inter, system-ui, sans-serif" font-size="13">instant 9.17 nJ lookups across 6 Gears.</text>
+  </g>
+</svg>

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" role="img" aria-labelledby="cf-title cf-desc">
+  <title id="cf-title">The Constellation Compression Funnel: 12,117 Languages to 1 Checked Formula</title>
+  <desc id="cf-desc">Four-stage visual funnel showing 12,117 catalogued programming languages narrowing to 270 grammar-measured languages, 131 universal building blocks, and 1 deterministic Form stored for nanojoule reuse.</desc>
+  <defs>
+    <linearGradient id="stageBg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#090D18"/>
+      <stop offset="100%" stop-color="#0D1524"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#F59E0B" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#00D4AA" stop-opacity="0.34"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="390" rx="26" fill="url(#stageBg)" stroke="rgba(255,255,255,0.08)" stroke-width="1.5"/>
+
+  <!-- Converging celestial funnel ribbon -->
+  <path d="M90,74 L1110,152 L1110,238 L90,316 Z" fill="url(#beam)"/>
+
+  <!-- STAGE 1 -->
+  <g transform="translate(46,48)">
+    <rect width="248" height="294" rx="20" fill="rgba(15,20,30,0.9)" stroke="rgba(129,140,248,0.4)" stroke-width="1.4"/>
+    <text x="24" y="38" fill="#A5B4FC" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" letter-spacing="1.6">STEP 1 · THE NIGHT SKY</text>
+    <text x="24" y="88" fill="#FFFFFF" font-family="Space Grotesk, system-ui, sans-serif" font-size="42" font-weight="700">12,117</text>
+    <text x="24" y="116" fill="#E2E8F0" font-family="Space Grotesk, system-ui, sans-serif" font-size="17" font-weight="600">Catalogued Languages</text>
+    <text x="24" y="152" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="13.5">70 years of human dialects—</text>
+    <text x="24" y="173" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="13.5">from Fortran &amp; COBOL to</text>
+    <text x="24" y="194" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="13.5">Python, Rust, Go &amp; Verilog.</text>
+    <g fill="#818CF8" opacity="0.85">
+      <circle cx="42" cy="245" r="3"/><circle cx="66" cy="235" r="2.2"/><circle cx="92" cy="254" r="3.4"/>
+      <circle cx="122" cy="238" r="2.5"/><circle cx="152" cy="256" r="3"/><circle cx="182" cy="240" r="2.4"/>
+      <circle cx="208" cy="252" r="3.2"/><circle cx="78" cy="268" r="2"/><circle cx="140" cy="270" r="2.3"/>
+    </g>
+  </g>
+
+  <!-- STAGE 2 -->
+  <g transform="translate(332,48)">
+    <rect width="248" height="294" rx="20" fill="rgba(15,20,30,0.9)" stroke="rgba(56,189,248,0.4)" stroke-width="1.4"/>
+    <text x="24" y="38" fill="#7DD3FC" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" letter-spacing="1.6">STEP 2 · REAL GRAMMARS</text>
+    <text x="24" y="88" fill="#FFFFFF" font-family="Space Grotesk, system-ui, sans-serif" font-size="42" font-weight="700">270</text>
+    <text x="24" y="116" fill="#E2E8F0" font-family="Space Grotesk, system-ui, sans-serif" font-size="17" font-weight="600">Measured at 100%</text>
+    <text x="24" y="152" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="13.5">Parsed with real tree-sitter</text>
+    <text x="24" y="173" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="13.5">grammars. Zero guessed</text>
+    <text x="24" y="194" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="13.5">numbers on unparsed stars.</text>
+    <rect x="24" y="236" width="200" height="10" rx="5" fill="rgba(255,255,255,0.08)"/>
+    <rect x="24" y="236" width="200" height="10" rx="5" fill="#38BDF8"/>
+    <text x="24" y="266" fill="#7DD3FC" font-family="JetBrains Mono, monospace" font-size="11">100.0% named-node coverage</text>
+  </g>
+
+  <!-- STAGE 3 -->
+  <g transform="translate(618,48)">
+    <rect width="248" height="294" rx="20" fill="rgba(15,20,30,0.9)" stroke="rgba(245,158,11,0.48)" stroke-width="1.4"/>
+    <text x="24" y="38" fill="#FCD34D" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" letter-spacing="1.6">STEP 3 · SHARED ALPHABET</text>
+    <text x="24" y="88" fill="#F59E0B" font-family="Space Grotesk, system-ui, sans-serif" font-size="42" font-weight="700">131</text>
+    <text x="24" y="116" fill="#E2E8F0" font-family="Space Grotesk, system-ui, sans-serif" font-size="17" font-weight="600">Universal Building Blocks</text>
+    <text x="24" y="152" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="13.5">Every loop, branch, type,</text>
+    <text x="24" y="173" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="13.5">and calculation maps onto</text>
+    <text x="24" y="194" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="13.5">131 shared Lego blocks.</text>
+    <g transform="translate(24,228)" fill="rgba(245,158,11,0.18)" stroke="#F59E0B" stroke-width="1.2">
+      <rect x="0" y="0" width="42" height="26" rx="6"/><rect x="50" y="0" width="42" height="26" rx="6"/>
+      <rect x="100" y="0" width="42" height="26" rx="6"/><rect x="150" y="0" width="42" height="26" rx="6"/>
+    </g>
+    <text x="24" y="274" fill="#FCD34D" font-family="JetBrains Mono, monospace" font-size="11">if · loop · call · state · check</text>
+  </g>
+
+  <!-- STAGE 4 -->
+  <g transform="translate(904,48)">
+    <rect width="250" height="294" rx="20" fill="rgba(0,212,170,0.07)" stroke="#00D4AA" stroke-width="1.6"/>
+    <text x="24" y="38" fill="#5EEAD4" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" letter-spacing="1.6">STEP 4 · KEPLER'S FORMULA</text>
+    <text x="24" y="88" fill="#00D4AA" font-family="Space Grotesk, system-ui, sans-serif" font-size="42" font-weight="700">1 Form</text>
+    <text x="24" y="116" fill="#FFFFFF" font-family="Space Grotesk, system-ui, sans-serif" font-size="17" font-weight="600">Checked Once · Reused Forever</text>
+    <text x="24" y="152" fill="#CBD5E1" font-family="Inter, system-ui, sans-serif" font-size="13.5">Verify behavior once, emit</text>
+    <text x="24" y="173" fill="#CBD5E1" font-family="Inter, system-ui, sans-serif" font-size="13.5">to 4 chip architectures, and</text>
+    <text x="24" y="194" fill="#CBD5E1" font-family="Inter, system-ui, sans-serif" font-size="13.5">recall repeats by hash.</text>
+    <rect x="24" y="226" width="202" height="44" rx="10" fill="rgba(10,14,22,0.85)" stroke="rgba(0,212,170,0.45)"/>
+    <text x="125" y="253" text-anchor="middle" fill="#5EEAD4" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700">9.17 nJ G0 Lookup</text>
+  </g>
+</svg>
