@@ -743,3 +743,9 @@ E2 和 E3 在仓库中已有协议，但尚未运行。E4 在没有能量计数�
 <li id="ref-86">[86] Apache TVM, "TIRx," TVM blog, 22 June 2026. <a href="https://tvm.apache.org/2026/06/22/tirx">https://tvm.apache.org/2026/06/22/tirx</a> Seen only as a search-result snippet or secondary summary [S]. The page could not be reached; no benchmark figure was visible.</li>
 <li id="ref-87">[87] Hazy Research, "Retire the Abstractions," 5 August 2026. <a href="https://hazyresearch.stanford.edu/blog/2026-08-05-retire-the-abstractions">https://hazyresearch.stanford.edu/blog/2026-08-05-retire-the-abstractions</a> Seen only as a search-result snippet or secondary summary [S].</li>
 </ol>
+
+<div id="ecosystem-update-8efcd0b0" class="anchor-alias" aria-hidden="true"></div>
+
+## 生态系统同步更新（2026年11月29日，提交 `8efcd0b0`）
+
+在 `openIE-dev/rce` 提交 `8efcd0b0`（2026年11月29日）中，`rce-compile` 新增无 LLVM 的三架构主权原生代码生成（覆盖 `x86-64` 的 `Mach-O`/`ELF`、`aarch64` 的 `Mach-O`/`ELF`/`PE` 以及 `wasm32`，通过 `9 / 9` 项深度优化层检查）、四个可判定有界等价验证片段、`1,208 / 1,280`（`94.4%`）标准库 Gear 0 确定性执行，以及跨 `35 / 35` 个多函数调用图模块的 De Bruijn 位置哈希（见 [`FormJEPA`](/papers/rce-form-jepa/)；`board_metered = false`，`measured_j = None`）。

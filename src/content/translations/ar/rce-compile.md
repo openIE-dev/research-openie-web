@@ -736,3 +736,9 @@ complete: true
 <li id="ref-86">[86] Apache TVM, "TIRx," TVM blog, 22 June 2026. <a href="https://tvm.apache.org/2026/06/22/tirx">https://tvm.apache.org/2026/06/22/tirx</a> Seen only as a search-result snippet or secondary summary [S]. The page could not be reached; no benchmark figure was visible.</li>
 <li id="ref-87">[87] Hazy Research, "Retire the Abstractions," 5 August 2026. <a href="https://hazyresearch.stanford.edu/blog/2026-08-05-retire-the-abstractions">https://hazyresearch.stanford.edu/blog/2026-08-05-retire-the-abstractions</a> Seen only as a search-result snippet or secondary summary [S].</li>
 </ol>
+
+<div id="ecosystem-update-8efcd0b0" class="anchor-alias" aria-hidden="true"></div>
+
+## تحديث المنظومة (29 نوفمبر 2026، الإيداع `8efcd0b0`)
+
+عند الإيداع `8efcd0b0` في `openIE-dev/rce` (29 نوفمبر 2026)، يضيف `rce-compile` توليد شيفرة ثنائية أصلية دون LLVM لمعماريات `x86-64` (`Mach-O` و`ELF`) و`aarch64` (`Mach-O` و`ELF` و`PE`) و`wasm32` (`9 / 9` اختبارات لمستويات التحسين العميقة)، وأربع شذرات تكافؤ محدودة قابلة للحسم، وتغطية حتمية داخل العملية لعدد `1,208 / 1,280` (`94.4%`) من دوال المكتبة القياسية، وتجزئة De Bruijn الموضعية عبر `35 / 35` مخطط استدعاء متعدد الدوال ([`FormJEPA`](/papers/rce-form-jepa/)؛ `board_metered = false` و`measured_j = None`).

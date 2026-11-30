@@ -314,3 +314,9 @@ $$
 حقوق النشر 2026 Open Interface Engineering, Inc.
 
 تطبيق المرجعية في [openIE-dev/rce-vc](https://github.com/openIE-dev/rce-vc) عند الالتزام `aba99fcec4414a32bff30ab075668350d3fb80bf` (`13 نوفمبر 2026`) هو تحت رخصة Apache، الإصدار 2.0. ملف الترخيص في تلك الشجرة يذكر حقوق النشر كـ Open Interface Engineering, Inc., وإعلان الحزمة يحدد `license = "Apache-2.0"`. هذه الصفحة هي نص الدراسة لتلك المرجعية.
+
+<div id="ecosystem-update-8efcd0b0" class="anchor-alias" aria-hidden="true"></div>
+
+## تحديث المنظومة (29 نوفمبر 2026، الإيداع `8efcd0b0`)
+
+بينما يظل مستودع `openIE-dev/rce-vc` مثبتا عند الإيداع `aba99fce` (`49` اختبارا دون اتصال، وزمن قبول من `69.7 إلى 73.6 ميكروثانية` وطاقة `317 إلى 365 ميكروجول` `reported_j` لعدد 100 ألف وحدة على Apple M5 Max)، توسع الدراسة المرافقة [`FormJEPA`](/papers/rce-form-jepa/) (`openIE-dev/rce` عند الإيداع `8efcd0b0` بتاريخ 29 نوفمبر 2026) المفاتيح الموضعية الخالية من الأسماء بطريقة De Bruijn لتشمل `35 / 35` وحدة متعددة الدوال بلغات Rust وPython وC (بانحراف `0.0` عند إعادة التسمية) و`269 / 269` قاعدة لغوية ([`/constellation/`](/constellation/)؛ `measured_j = None`).

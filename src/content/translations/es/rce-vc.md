@@ -314,3 +314,9 @@ En el commit `aba99fce`:
 Derechos de autor 2026 Open Interface Engineering, Inc.
 
 La implementación de referencia en [openIE-dev/rce-vc](https://github.com/openIE-dev/rce-vc) en el commit `aba99fcec4414a32bff30ab075668350d3fb80bf` (`13 de noviembre de 2026`) está bajo la Licencia Apache, Versión 2.0. El archivo de licencia en ese árbol indica que los derechos de autor pertenecen a Open Interface Engineering, Inc., y el manifiesto del crate establece `license = "Apache-2.0"`. Esta página es el texto de estudio para esa referencia.
+
+<div id="ecosystem-update-8efcd0b0" class="anchor-alias" aria-hidden="true"></div>
+
+## Actualización del ecosistema (29 de noviembre de 2026, commit `8efcd0b0`)
+
+Mientras `openIE-dev/rce-vc` permanece fijado en el commit `aba99fce` (`49` pruebas sin conexión, `69,7 a 73,6 µs` y `317 a 365 µJ` `reported_j` en Apple M5 Max), el estudio complementario [`FormJEPA`](/papers/rce-form-jepa/) (`openIE-dev/rce` commit `8efcd0b0`, 29 de noviembre de 2026) extiende las claves posicionales De Bruijn sin nombres a `35 / 35` módulos multifunción en Rust, Python y C (`0,0` de deriva bajo renombrado alfa) y `269 / 269` gramáticas ([`/constellation/`](/constellation/); `measured_j = None`).

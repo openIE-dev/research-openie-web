@@ -1281,3 +1281,9 @@ Chaque source porte une étiquette de lecture. **Full** : lu en entier. **Part
 - Lean FRO (Focused Research Organization). Year 1 roadmap, August 2023 to July 2024. [lean-fro.org/about/roadmap/](https://lean-fro.org/about/roadmap/). Partial (deliverables list). Later-year roadmaps are not used.
 - Conal Elliott 2009, revised 2016. Denotational design with type class morphisms. [conal.net/papers/type-class-morphisms/](https://conal.net/papers/type-class-morphisms/). Partial (abstract page).
 - Radul and Sussman 2009. The Art of the Propagator. MIT-CSAIL-TR-2009-002. [dspace.mit.edu/handle/1721.1/44215](https://dspace.mit.edu/handle/1721.1/44215). Partial (abstract).
+
+<div id="ecosystem-update-8efcd0b0" class="anchor-alias" aria-hidden="true"></div>
+
+## Mise à jour de l'écosystème (29 novembre 2026, commit `8efcd0b0`)
+
+Au commit `8efcd0b0` de `openIE-dev/rce` (29 novembre 2026), l'étude compagnon [`FormJEPA`](/papers/rce-form-jepa/) étend la branche de proposition latente : moyenne fédérée sur 4 nœuds avec régularisation variance-invariance-covariance et cible à moyenne mobile exponentielle (`tau = 0,96`) maintenant un rang effectif de `23,99 / 24` (`96 / 96` réparations hors échantillon admises, `0` fausse admission), `RepoFormJepa` encodant `35 / 35` graphes d'appels multi-fonctions en Rust, Python et C sans aucune dérive sous renommage alpha (`0,0`), couverture Gear 0 de `1 208 / 1 280` (`94,4 %`) fonctions standard, et vérification en boucle fermée `MuJoCo 4.0.1` à `500 Hz` (`<= 0,48 mm`, `6,90 N <= 140 N` ; `measured_j = None`).

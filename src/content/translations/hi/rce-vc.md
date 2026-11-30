@@ -315,3 +315,9 @@ README इन जाँचों को git 2.43 के विरुद्ध �
 कॉपीराइट 2026 Open Interface Engineering, Inc.
 
 संदर्भ कार्यान्वयन [openIE-dev/rce-vc](https://github.com/openIE-dev/rce-vc) पर कमिट `aba99fcec4414a32bff30ab075668350d3fb80bf` (`13 November 2026`) के साथ Apache License, Version 2.0 के अंतर्गत है। उस वृक्ष में लाइसेंस फ़ाइल यह बताती है कि कॉपीराइट Open Interface Engineering, Inc. का है, और crate मैनिफेस्ट `license = "Apache-2.0"` सेट करता है। यह पृष्ठ उस संदर्भ का अध्ययन पाठ है।
+
+<div id="ecosystem-update-8efcd0b0" class="anchor-alias" aria-hidden="true"></div>
+
+## पारिस्थितिकी तंत्र अद्यतन (29 नवंबर 2026, कमिट `8efcd0b0`)
+
+जहाँ `openIE-dev/rce-vc` कमिट `aba99fce` (`49` ऑफ़लाइन परीक्षण, Apple M5 Max पर `100,000` इकाइयों के प्रवेश में `69.7 से 73.6 माइक्रोसेकंड` और `317 से 365 माइक्रोजूल` `reported_j`) पर स्थिर है, वहीं सहचर अध्ययन [`FormJEPA`](/papers/rce-form-jepa/) (`openIE-dev/rce` कमिट `8efcd0b0`, 29 नवंबर 2026) नाम-रहित De Bruijn कुंजियों को Rust, Python और C के `35 / 35` बहु-फ़ंक्शन मॉड्यूल (`0.0` अल्फ़ा-रीनेम विचलन) तथा `269 / 269` व्याकरणों ([`/constellation/`](/constellation/); `measured_j = None`) तक विस्तारित करता है।

@@ -316,3 +316,9 @@ README はこれらの検査を git 2.43 に対して記録している。検査
 Copyright 2026 Open Interface Engineering, Inc.
 
 リファレンス実装は [openIE-dev/rce-vc](https://github.com/openIE-dev/rce-vc) のコミット `aba99fcec4414a32bff30ab075668350d3fb80bf`（`13 November 2026`）で、Apache License, Version 2.0 の下で提供されている。そのツリー内のライセンスファイルは著作権が Open Interface Engineering, Inc. に帰属すると記載されており、クレートのマニフェストは `license = "Apache-2.0"` と設定している。このページはそのリファレンスの研究テキストである。
+
+<div id="ecosystem-update-8efcd0b0" class="anchor-alias" aria-hidden="true"></div>
+
+## エコシステム更新（2026年11月29日、コミット `8efcd0b0`）
+
+`openIE-dev/rce-vc` 自体はコミット `aba99fce`（オフラインテスト `49` 件、Apple M5 Max 上の 10 万ユニット受理で `69.7 から 73.6 マイクロ秒`・`317 から 365 マイクロジュール` `reported_j`）に固定されたままですが、姉妹研究 [`FormJEPA`](/papers/rce-form-jepa/)（`openIE-dev/rce` コミット `8efcd0b0`、2026年11月29日）は名前なし De Bruijn 位置キーを Rust・Python・C の `35 / 35` 複数関数モジュール（改名ドリフト `0.0`）と `269 / 269` 言語文法（[`/constellation/`](/constellation/)；`measured_j = None`）へ拡張しています。

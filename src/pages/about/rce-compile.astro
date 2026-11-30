@@ -36,6 +36,13 @@ import AboutPlainLead from '../../components/AboutPlainLead.astro';
       <figcaption class="mt-3 font-body text-sm text-brand-slate leading-relaxed">Figure 2. Pre-registered Wave 4 E4-Energy, Wave 5 E4-Prelude (<code>librce_rt.rlib</code>), and E5-Scale payback horizons (Linux RAPL core <code>reported_j</code>; <code>board_metered = false</code>) and De Bruijn reuse soundness across 245 programs and 500 semantic mutants.</figcaption>
     </figure>
 
+    <div class="mt-6 glass-card p-6 border-brand-cyan/30">
+      <p class="font-mono text-[10px] tracking-[2px] uppercase text-brand-cyan mb-2">29 November 2026 update · Sovereign 3-ISA Backend &amp; 4 Equivalence Fragments (commit 8efcd0b0)</p>
+      <p class="font-body text-sm text-brand-slate leading-relaxed">
+        At <code>openIE-dev/rce</code> commits <code>8efcd0b0</code> &amp; <code>f87d6af2</code> (<code>491/491</code> workspace tests), <code>rce-compile</code> adds zero-LLVM sovereign binary emission across <code>x86-64</code> (<code>Mach-O</code>, <code>ELF</code>), <code>aarch64</code> (<code>Mach-O</code>, <code>ELF</code>, <code>PE</code>), and <code>wasm32</code> (<code>9/9</code> <code>deeper_tiers</code> register-spilling, vectorization, and tail-call checks), four decidable bounded equivalence fragments, <code>1,208/1,280</code> (<code>94.4%</code>) Gear-0 standard-library coverage, and <code>35/35</code> multi-function call-graph De Bruijn canonicalization (<a href="/papers/rce-form-jepa/" class="text-brand-cyan underline">FormJEPA</a>; <code>board_metered = false</code>, <code>measured_j = None</code>).
+      </p>
+    </div>
+
     <div class="mt-10 flex flex-wrap gap-3">
       <a href="/papers/rce-compile/" class="inline-flex font-mono text-xs text-brand-dark bg-brand-amber px-4 py-2.5 rounded-md no-underline hover:bg-brand-gold transition-colors">
         Read → /papers/rce-compile/

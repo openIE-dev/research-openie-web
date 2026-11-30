@@ -1297,3 +1297,9 @@ Form に最も近い五つの設計は、時間インデックス付き関係が
 [226] Open Interface Engineering, "Exact-proposer ladder on real defects: registered run," `rce/bench/ladder/real-defects/`, openIE-dev/openie-research-experiments: registration committed before the run at `64e70389`, results at `00e3b005` (pull request #22); ladder openIE-dev/rce `7dc4eded`. https://github.com/openIE-dev/openie-research-experiments/tree/main/rce/bench/ladder/real-defects
 
 [227] Open Interface Engineering, "Exact-proposer ladder with renames: registered run," `rce/bench/ladder/rung-e/`, openIE-dev/openie-research-experiments: registration committed before the run at `be5f370d`, results at `3a5227c2`, merged at `f76ba9d8` (pull request #23); ladder openIE-dev/rce `8a5d90ea`. https://github.com/openIE-dev/openie-research-experiments/tree/f76ba9d8d02d57b773afbf105333417d55f72e2c/rce/bench/ladder/rung-e
+
+<div id="ecosystem-update-8efcd0b0" class="anchor-alias" aria-hidden="true"></div>
+
+## エコシステム更新（2026年11月29日、コミット `8efcd0b0`）
+
+`openIE-dev/rce` の公開コミット `8efcd0b0`（ワークスペーステスト `491 / 491` 件合格）において、言語コンステレーション（[`/constellation/`](/constellation/)）の全 `269 / 269` 文法が `100.0%` の正準ラウンドトリップを達成し、インプロセス Gear 0 決定論的実行器が標準ライブラリ `1,280` 関数中 `1,208` 関数（`94.4%`）を網羅し、非 LLVM ネイティブコンパイラが `x86-64`・`aarch64`・`wasm32` バイナリ出力と 4 つの決定可能等価フラグメントを備えました。さらに姉妹研究 [`FormJEPA`](/papers/rce-form-jepa/) が 4 ノード連合学習（有効ランク `23.99 / 24`、ホールドアウト合成 `96 / 96` 件、誤受理 `0` 件、Rust/Python/C の `35 / 35` 呼び出しグラフでアルファ改名ドリフト `0.0`）および `500 Hz` `MuJoCo 4.0.1` 閉ループ接触検証（`4 / 4` エピソード、`<= 0.48 mm`、`6.90 N <= 140 N`；外部シャント `measured_j = None`）を確認しています。
