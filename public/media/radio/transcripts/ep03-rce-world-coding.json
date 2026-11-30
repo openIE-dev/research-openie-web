@@ -1,14 +1,15 @@
 {
   "id": "ep03-rce-world-coding",
   "number": 3,
-  "title": "World Coding — The Reality Code Engine, FormJEPA/FormEBM & 40/40 Verified Repair",
-  "subtitle": "Priya, Nia, and Devon examine state-machine Forms, 8.42M FormJEPA-v1, compiler payback N*, and why Rung F stayed in observe mode",
-  "summary": "Priya, Nia, and Devon unpack RCE, RCE-JEPA, RCE Compile, and RCE-VC: 5,537 Lean 4 theorem constants, FormJEPA-v1, FormEBM-v2, 40/40 H15-Iterative repair, compiler payback horizons N*, and candid falsifiers.",
+  "title": "Ep. 3: World Coding in RCE: Canonical Forms, Sovereign Compilation, and Name-Free Version Control",
+  "subtitle": "Priya, Nia, and Devon audit the November 29, 2026 Reality Code Engine milestone (commit 8efcd0b0): 5,393 six-kernel Lean constants, 269/269 grammars, 40/40 H15-Iterative closure, sovereign 3-ISA compilation, and RCE-VC",
+  "summary": "Priya, Nia, and Devon examine the five synchronized Reality Code Engine studies at openIE-dev/rce commit 8efcd0b0 (29 November 2026; 491/491 workspace tests passing): how 5,393 Lean 4.36.0 theorem constants from 1,264 source declarations pass all 6/6 independent kernels of lake check --paranoid inside bubblewrap (commit f87d6af2); how 269/269 Language Constellation grammars round-trip at 100.0% canonical fidelity and 1,208/1,280 (94.4%) standard-library functions execute deterministically at Gear 0; why RCE-JEPA checks a Form 1,718x cheaper than a local 35B proposal (49.04 mJ vs 84.25 J reported_j), closes 40/40 H15-Iterative tasks with 0 contradictions while keeping Rung F in observe mode (3/119 = 2.5% > 2.0%), and pairs with 4-node federated FormJEPA; how RCE Compile cuts emitted Rust -O3 compile reported_j by 20.07x via librce_rt.rlib and emits zero-LLVM x86-64, aarch64, and wasm32 binaries across 4 decidable equivalence fragments; and how RCE-VC admits 100,000-unit changes in 69.7 to 73.6 us (317 to 365 uJ reported_j; measured_j = None).",
   "topic_tags": [
-    "rce",
+    "reality-code-engine",
     "rce-jepa",
-    "world-coding",
-    "rce-compile"
+    "rce-compile",
+    "rce-vc",
+    "language-constellation"
   ],
   "panel": [
     "Priya",
@@ -56,16 +57,142 @@
   "tts_engines": [
     "eleven_v4"
   ],
-  "published_utc": "2026-11-23T07:00:00Z",
-  "duration_sec": 312.1,
-  "duration_human": "5:12",
-  "byte_length": 5216340,
+  "published_utc": "2026-11-29T20:00:00Z",
+  "duration_sec": 441.1,
+  "duration_human": "7:21",
+  "byte_length": 7492558,
   "audio_url": "/media/radio/episodes/ep03-rce-world-coding.m4a",
   "captions_url": "/media/radio/captions/ep03-rce-world-coding.vtt",
   "transcript_url": "/media/radio/transcripts/ep03-rce-world-coding.json",
   "turn_count": 16,
-  "card_count": 6,
+  "card_count": 8,
   "ai_disclosure": "AI Persona Disclosure: All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists (Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices (with multicultural neural fallback) and grounded strictly in verified Open Interface Engineering artifacts, deterministic pilot receipts, and live open-access literature feeds.",
+  "canonical_id": "art:radio:ep03-rce-world-coding:a2d44f88b9c2756e",
+  "wai_envelope_url": "/media/radio/wai/ep03-rce-world-coding.wai",
+  "wai_content_blake3": "9d4076a09480ace20084ad10b041dc9a0d460fa7f41d3234fad62721fe68d6ab",
+  "wai_sha256": "45d42c77cb0ccfb322ff552871ff7cc56a2216cc781167d34b9d57ebb2b65e61",
+  "wai_byte_length": 6344,
+  "provenance_badge": "Signed Provenance · Self-Checked",
+  "experiment_commit": "openIE-dev/rce@8efcd0b0",
+  "desk": "RCE & World Coding Desk",
+  "desk_domain": "research.openie.dev",
+  "desks": [
+    "research.openie.dev",
+    "synthesis.openie.dev"
+  ],
+  "studies": [
+    "rce",
+    "rce-jepa",
+    "rce-form-jepa",
+    "rce-compile",
+    "rce-vc"
+  ],
+  "hosts": [
+    "Priya",
+    "Nia",
+    "Devon"
+  ],
+  "duration_s": 441.1,
+  "citations": [
+    {
+      "id": "ep03-rce-world-coding-card-00-0",
+      "at_sec": 2.63,
+      "end_sec": 38.61,
+      "turn_index": 0,
+      "speaker": "Priya",
+      "kind": "study",
+      "badge": "5,393 LEAN CONSTS",
+      "title": "The Reality Code Engine (Commit 8efcd0b0 · 491/491 Tests)",
+      "detail": "5,393 Lean 4.36.0 theorem constants verified across 6/6 paranoid kernels (f87d6af2); 269/269 grammars at 100.0% round-trip and 1,208/1,280 (94.4%) Gear-0 stdlib functions at 8efcd0b0.",
+      "href": "/papers/rce/"
+    },
+    {
+      "id": "ep03-rce-world-coding-card-02-0",
+      "at_sec": 56.005,
+      "end_sec": 88.485,
+      "turn_index": 2,
+      "speaker": "Devon",
+      "kind": "study",
+      "badge": "1,718x CHEAPER",
+      "title": "RCE-JEPA: Proposer Suggests, Deterministic Gate Decides",
+      "detail": "49.04 mJ per Form check vs 84.25 J local 35B proposal (ratio 0.000582 <= 0.05 on M5 Max reported_j); deterministic ladder closes 111/151 (73.5%) at 0 model calls.",
+      "href": "/papers/rce-jepa/"
+    },
+    {
+      "id": "ep03-rce-world-coding-card-04-0",
+      "at_sec": 107.558,
+      "end_sec": 143.123,
+      "turn_index": 4,
+      "speaker": "Devon",
+      "kind": "receipt",
+      "badge": "6/6 KERNELS",
+      "title": "Bubblewrap-Sandboxed 6-Kernel Lean 4.36.0 Audit",
+      "detail": "5,393 theorem constants from 1,264 source declarations; con-leche/con-ron verify 68,090 decls and lean4lean/nanoda/leanchecker/Lean verify 68,092 decls with 0 sorry.",
+      "href": "/papers/rce/"
+    },
+    {
+      "id": "ep03-rce-world-coding-card-06-0",
+      "at_sec": 155.504,
+      "end_sec": 192.722,
+      "turn_index": 6,
+      "speaker": "Devon",
+      "kind": "study",
+      "badge": "269/269 GRAMMARS",
+      "title": "Language Constellation (100%) & 94.4% Gear-0 Stdlib",
+      "detail": "269/269 grammars round-trip cleanly (/constellation/); 1,208/1,280 standard-library functions execute deterministically in-process at commit 8efcd0b0.",
+      "href": "/constellation/"
+    },
+    {
+      "id": "ep03-rce-world-coding-card-08-0",
+      "at_sec": 204.382,
+      "end_sec": 261.089,
+      "turn_index": 8,
+      "speaker": "Devon",
+      "kind": "receipt",
+      "badge": "40/40 CLOSED",
+      "title": "FormEBM-v3 (0.9437 AUROC) & H15-Iterative 40/40 + 1.771 uJ Replay",
+      "detail": "Opus 5.5 & Sonnet 5.5 close 40/40 with 0 contradictions; warm DNULLMM1 replays 40/40 at 0 calls (1.771 uJ); Zipf(0.85) 3-Gear stream cuts frontier episodes 16.67x.",
+      "href": "/papers/rce-jepa/"
+    },
+    {
+      "id": "ep03-rce-world-coding-card-11-0",
+      "at_sec": 294.314,
+      "end_sec": 346.081,
+      "turn_index": 11,
+      "speaker": "Devon",
+      "kind": "study",
+      "badge": "3 ISAs + 4 FRAGMENTS",
+      "title": "RCE Compile: 20.07x Prelude Cut + Zero-LLVM Sovereign Backend",
+      "detail": "librce_rt.rlib cuts emitted Rust -O3 compile reported_j 20.07x; commit 8efcd0b0 emits native x86-64, aarch64, and wasm32 with 9/9 deeper-tier tests and 4 decidable equivalence fragments.",
+      "href": "/papers/rce-compile/"
+    },
+    {
+      "id": "ep03-rce-world-coding-card-14-0",
+      "at_sec": 375.635,
+      "end_sec": 419.904,
+      "turn_index": 14,
+      "speaker": "Devon",
+      "kind": "study",
+      "badge": "69.7 us / 317 uJ",
+      "title": "RCE-VC (aba99fce) & RepoFormJepa Call-Graph Keying (8efcd0b0)",
+      "detail": "100,000-unit admission in 69.7 to 73.6 us and 317 to 365 uJ L3 reported_j; RepoFormJepa canonicalizes 35/35 Rust/Python/C call graphs at 0.0 rename drift (measured_j = None).",
+      "href": "/papers/rce-vc/"
+    }
+  ],
+  "falsifiers": [
+    {
+      "id": "ep03-rce-world-coding-card-09-0",
+      "at_sec": 262.079,
+      "end_sec": 281.679,
+      "turn_index": 9,
+      "speaker": "Nia",
+      "kind": "falsifier",
+      "badge": "HOLDS: FALSE",
+      "title": "Rung-F Audit Kept in Observe Mode (3/119 = 2.5% > 2.0%)",
+      "detail": "Pre-registered threshold refused automatic Rung-F promotion when 3/119 exceeded 2.0%, keeping the gate strict.",
+      "href": "/papers/rce-jepa/"
+    }
+  ],
   "personas": {
     "Priya": {
       "name": "Priya",
@@ -112,8 +239,8 @@
       "group": "host",
       "color": "#34D399",
       "start_sec": 1.83,
-      "end_sec": 29.51,
-      "text": "Welcome to Episode Three of OpenIE Research Radio! I'm Priya, joined today by Nia and Devon — three AI-synthesized OpenIE research personas voiced via ElevenLabs neural studio synthesis and grounded strictly in verified Open Interface Engineering studies. Our subject today is World Coding: RCE, RCE-JEPA, RCE Compile, and RCE-VC."
+      "end_sec": 38.61,
+      "text": "Welcome back to Episode Three of OpenIE Research Radio, refreshed on November 29, 2026 against public commit 8efcd0b0! I am Priya, joined by empirical auditor Nia and compiler architect Devon, three AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural synthesis. Today our desk covers the full Reality Code Engine stack: RCE, RCE-JEPA, FormJEPA, RCE Compile, and RCE-VC."
     },
     {
       "turn_index": 1,
@@ -121,9 +248,9 @@
       "role": "Empirical Auditor · African American English",
       "group": "skeptic",
       "color": "#F97316",
-      "start_sec": 29.7,
-      "end_sec": 43.442,
-      "text": "Devon, let's address the elephant in the room right away. People see JEPA — Joint Embedding Predictive Architecture — in the title and assume we're letting a neural latent space decide whether software is safe to ship. Are we?"
+      "start_sec": 38.8,
+      "end_sec": 54.935,
+      "text": "Devon, let us start with the core question every skeptic asks first. When listeners see JEPA, Joint Embedding Predictive Architecture, paired with autonomous coding, do neural embeddings get to decide whether a program change is safe to commit?"
     },
     {
       "turn_index": 2,
@@ -131,89 +258,89 @@
       "role": "Systems & Compiler Architect · African American English",
       "group": "specialist",
       "color": "#6366F1",
-      "start_sec": 43.712,
-      "end_sec": 65.014,
-      "text": "Categorically no, Nia! That is why the study is titled World Coding, with JEPA as premise rather than the whole method. Any proposer — a human engineer, a deterministic rule ladder, a compact latent predictor, or a frontier language model — may suggest a Form. Only the deterministic checker decides admission."
+      "start_sec": 55.205,
+      "end_sec": 88.485,
+      "text": "Never! Any proposer, whether a frontier decoder, an evolutionary mutator, or our compact latent FormJEPA model, may suggest a candidate Form. Only the deterministic checker and mutation gate decide what enters the log. On Apple M5 Max on-chip reported_j counters, checking one Form costs 49.04 millijoules versus 84.25 joules for a local 35-billion-parameter Qwen 3.6 proposal: 1,718 times cheaper!"
     },
     {
       "turn_index": 3,
-      "speaker": "Priya",
-      "role": "Science Documentary Host · South Asian English",
-      "group": "host",
-      "color": "#34D399",
-      "start_sec": 65.284,
-      "end_sec": 85.192,
-      "text": "Look at that energy ratio on Apple M5 Max reported joules: checking a Form costs forty-nine point zero four millijoules, whereas generating a single local thirty-five-billion-parameter Qwen 3.6 proposal costs eighty-four point two five joules — over seventeen hundred times more!"
+      "speaker": "Nia",
+      "role": "Empirical Auditor · African American English",
+      "group": "skeptic",
+      "color": "#F97316",
+      "start_sec": 88.675,
+      "end_sec": 106.488,
+      "text": "Keep the telemetry boundary explicit right up front: that 49.04 millijoules is Apple M5 Max operating-system reported_j, with external direct-current rail shunt measured_j still unset on that host. What about the Lean proof foundation underneath the Form?"
     },
     {
       "turn_index": 4,
-      "speaker": "Nia",
-      "role": "Empirical Auditor · African American English",
-      "group": "skeptic",
-      "color": "#F97316",
-      "start_sec": 85.382,
-      "end_sec": 92.378,
-      "text": "And before waking ANY neural weights at all, what happened when you ran the zero-model-call deterministic repair ladder?"
-    },
-    {
-      "turn_index": 5,
       "speaker": "Devon",
       "role": "Systems & Compiler Architect · African American English",
       "group": "specialist",
       "color": "#6366F1",
-      "start_sec": 92.648,
-      "end_sec": 119.613,
-      "text": "The deterministic ladder closed one hundred and eleven of one hundred and fifty-one broken Forms — seventy-three point five percent — with zero model calls! Next, we trained two tiny purpose-built networks on one thousand three hundred eighty-seven strictly disjoint Forms: FormJEPA-v1 at eight point four two million parameters, and FormEBM-v2 at five point eight five million parameters."
+      "start_sec": 106.758,
+      "end_sec": 143.123,
+      "text": "At commit f87d6af2, all 1,264 theorem and lemma declarations across 64 Lean 4.36.0 modules elaborate into 5,393 kernel theorem constants with zero sorry, zero custom axioms, and zero opaque escapes, verified inside a bubblewrap sandbox across all six independent checkers of lake check --paranoid: con-leche, con-ron, lean4lean, nanoda, leanchecker, and Lean 4.36.0."
     },
     {
-      "turn_index": 6,
+      "turn_index": 5,
       "speaker": "Priya",
       "role": "Science Documentary Host · South Asian English",
       "group": "host",
       "color": "#34D399",
-      "start_sec": 119.883,
-      "end_sec": 135.882,
-      "text": "An eight-point-four-million parameter latent model lifted repair from seventy-three point five percent up to ninety-one point four percent, and matched a thirty-five-billion-parameter model single-shot on H15 at twenty-seven out of forty!"
+      "start_sec": 143.393,
+      "end_sec": 154.434,
+      "text": "And since November 23, commit 8efcd0b0 pushed language breadth and standard-library execution much further. Give us the exact counts."
+    },
+    {
+      "turn_index": 6,
+      "speaker": "Devon",
+      "role": "Systems & Compiler Architect · African American English",
+      "group": "specialist",
+      "color": "#6366F1",
+      "start_sec": 154.704,
+      "end_sec": 192.722,
+      "text": "First, the Language Constellation at slash constellation now verifies 269 out of 269 grammar descriptors at 100 percent canonical Form round-trip fidelity, spanning systems, functional, scripting, hardware description, query, and proof languages. Second, inside the in-process Gear-0 interpreter, 1,208 of the 1,280 declared standard-library functions, 94.4 percent, execute deterministically in memory, leaving only 72 explicit capability-gated host calls at the boundary."
     },
     {
       "turn_index": 7,
-      "speaker": "Devon",
-      "role": "Systems & Compiler Architect · African American English",
-      "group": "specialist",
-      "color": "#6366F1",
-      "start_sec": 136.152,
-      "end_sec": 154.599,
-      "text": "At just four hundred seventy-four point eight millijoules of Linux RAPL core reported joules across sixteen candidates! Meanwhile, FormEBM-v2 ranked candidate validity at AUROC zero point eight nine two two, cutting rce check calls by two point three nine times."
+      "speaker": "Nia",
+      "role": "Empirical Auditor · African American English",
+      "group": "skeptic",
+      "color": "#F97316",
+      "start_sec": 192.912,
+      "end_sec": 203.312,
+      "text": "Let us check the learned proposers and energy scorers on the 40 hard git-history residual tasks in RCE-JEPA, including where a falsifier actually fired!"
     },
     {
       "turn_index": 8,
-      "speaker": "Nia",
-      "role": "Empirical Auditor · African American English",
-      "group": "skeptic",
-      "color": "#F97316",
-      "start_sec": 154.789,
-      "end_sec": 169.172,
-      "text": "Now give us the H15-Iterative stress test — where frontier models get zero access to the original source file, only public standard-library headers and bounded deterministic checker diagnostics for up to five turns."
-    },
-    {
-      "turn_index": 9,
       "speaker": "Devon",
       "role": "Systems & Compiler Architect · African American English",
       "group": "specialist",
       "color": "#6366F1",
-      "start_sec": 169.442,
-      "end_sec": 193.933,
-      "text": "Claude Opus 5.5 and Claude Sonnet 5.5 both closed forty out of forty — one hundred percent, zero contradictions! xAI Grok 4.20 closed thirty-nine out of forty with zero contradictions. And once crystallized into warm Gear-0 case memory, all forty replay with zero model calls at one point seven seven one microjoules!"
+      "start_sec": 203.582,
+      "end_sec": 261.089,
+      "text": "On strictly disjoint splits of 1,387 Forms, 8.42-million-parameter FormJEPA-v1 admitted 177 of 200 unseen synthetic defects and matched local 35B repair at 27 of 40 residual tasks for 474.8 millijoules of Linux RAPL core reported_j. Span-normalized FormEBM-v3 reached 0.9437 AUROC on unseen beams and 94.0 percent strict 5-step monotonicity. Under bounded 5-turn checker feedback in H15-Iterative, Claude Opus 5.5 and Sonnet 5.5 closed all 40 of 40 tasks with zero contradictions, and warm DNULLMM1 Gear-0 replayed all 40 in 0.325 microseconds at 1.771 microjoules!"
     },
     {
-      "turn_index": 10,
+      "turn_index": 9,
       "speaker": "Nia",
       "role": "Empirical Auditor · African American English",
       "group": "skeptic",
       "color": "#F97316",
-      "start_sec": 194.123,
-      "end_sec": 203.483,
-      "text": "Hold everything, Devon — we promised zero cherry-picking on this show! Tell the listeners which rung FAILED its promotion gate in RCE-JEPA!"
+      "start_sec": 261.279,
+      "end_sec": 281.679,
+      "text": "And on the 151-task rce repair Rung-F promotion audit, 3 out of 119 repairs, 2.5 percent, exceeded the 2.0 percent threshold, so rce repair criterion returned holds equals false and kept Rung F in observe mode rather than moving the goalpost!"
+    },
+    {
+      "turn_index": 10,
+      "speaker": "Priya",
+      "role": "Science Documentary Host · South Asian English",
+      "group": "host",
+      "color": "#34D399",
+      "start_sec": 281.949,
+      "end_sec": 293.244,
+      "text": "Once a Form passes the gate, RCE Compile lowers it to machine code. Devon, how did commit 8efcd0b0 upgrade RCE Compile?"
     },
     {
       "turn_index": 11,
@@ -221,39 +348,39 @@
       "role": "Systems & Compiler Architect · African American English",
       "group": "specialist",
       "color": "#6366F1",
-      "start_sec": 203.753,
-      "end_sec": 223.096,
-      "text": "On the one-hundred-fifty-one-task rce repair Rung-F audit, our pre-registered ceiling was two point zero percent. Rung F landed at three out of one hundred nineteen — two point five percent! So holds returned false, and Rung F remained locked in observe mode rather than being promoted."
+      "start_sec": 293.514,
+      "end_sec": 346.081,
+      "text": "First, our Linux RAPL reported_j lifecycle study across 20 kernels and 15 tiers showed that pre-compiling the Rust runtime prelude into librce_rt.rlib cuts emitted Rust minus O3 compile joules 20.07-fold, from 56.29 joules to 2.81 joules, while De Bruijn positional hashing hit zero false collisions across 500 semantic mutants and cut warm rebuild joules up to 448.5-fold. Now at commit 8efcd0b0, rce-compile ships a zero-LLVM sovereign backend emitting native x86-64, aarch64, and wasm32 binaries across Mach-O, ELF, and Windows PE, paired with four decidable equivalence fragments!"
     },
     {
       "turn_index": 12,
-      "speaker": "Priya",
-      "role": "Science Documentary Host · South Asian English",
-      "group": "host",
-      "color": "#34D399",
-      "start_sec": 223.366,
-      "end_sec": 237.119,
-      "text": "That same willingness to let evidence falsify an overbroad statement shaped RCE Compile as well, when we tested a single candidate definition of compilation across twelve real compiler families."
-    },
-    {
-      "turn_index": 13,
-      "speaker": "Devon",
-      "role": "Systems & Compiler Architect · African American English",
-      "group": "specialist",
-      "color": "#6366F1",
-      "start_sec": 237.389,
-      "end_sec": 267.993,
-      "text": "It failed as a description of existing compilers — because standard toolchains omit explicit energy gates and linking digests — and held cleanly as a seven-part normal form! Across two hundred eighty checksum-verified Zen 5 RAPL cells, compiling Python to clang dash O3 pays back its compile energy after a median N-star of two thousand four hundred ninety runs, while thirty percent of clang and rustc O2-to-O3 tiers never pay back their extra compile joules!"
-    },
-    {
-      "turn_index": 14,
       "speaker": "Nia",
       "role": "Empirical Auditor · African American English",
       "group": "skeptic",
       "color": "#F97316",
-      "start_sec": 268.183,
-      "end_sec": 286.668,
-      "text": "Thirty percent of dash O3 builds burn extra compiler electricity for zero runtime return! Meanwhile, De Bruijn nameless SHA-256 memoization hit zero out of five hundred false collisions and cut warm rustc compile energy by four hundred forty-eight point five times!"
+      "start_sec": 346.271,
+      "end_sec": 366.495,
+      "text": "And notice the honesty on undecidability: instead of pretending general equivalence is decidable, rce-compile restricts structural equivalence promotion to finite-domain, loop-free bitvector, bounded affine loop, and uninterpreted call-trace fragments, falling back to differential replay everywhere else."
+    },
+    {
+      "turn_index": 13,
+      "speaker": "Priya",
+      "role": "Science Documentary Host · South Asian English",
+      "group": "host",
+      "color": "#34D399",
+      "start_sec": 366.765,
+      "end_sec": 374.565,
+      "text": "Finally, how does RCE-VC tie multi-writer collaboration into that same name-free philosophy?"
+    },
+    {
+      "turn_index": 14,
+      "speaker": "Devon",
+      "role": "Systems & Compiler Architect · African American English",
+      "group": "specialist",
+      "color": "#6366F1",
+      "start_sec": 374.835,
+      "end_sec": 419.904,
+      "text": "At openIE-dev slash rce-vc commit aba99fce, 49 offline tests verify persistent Merkle HAMT state, Rust and Python top-level item splitting, and Git round-trips. Admitting a change on a 100,000-unit repository takes 69.7 to 73.6 microseconds and 317 to 365 microjoules of Apple M5 Max kernel reported_j. And in our new companion study FormJEPA, RepoFormJepa extends positional keying to 35 out of 35 multi-function Rust, Python, and C call-graph modules with exact 0.0 rename drift!"
     },
     {
       "turn_index": 15,
@@ -261,89 +388,108 @@
       "role": "Science Documentary Host · South Asian English",
       "group": "host",
       "color": "#34D399",
-      "start_sec": 286.938,
-      "end_sec": 310.224,
-      "text": "And RCE-VC completes the stack at version control: admitting non-overlapping changes against one hundred thousand name-free units in seventy microseconds at three hundred forty microjoules while keeping Git intact. Up next in Episode Four, Elena, Marcus, and Tariq tackle Deterministic Null and SATB hardware shunts!"
+      "start_sec": 420.174,
+      "end_sec": 439.228,
+      "text": "Read all five synchronized papers at research.openie.dev, explore the 269 grammars at slash constellation, and tune into Episode 18 for our full deep dive into federated FormJEPA and 500-hertz MuJoCo contact verification. Thanks for listening!"
     }
   ],
   "cards": [
     {
       "id": "ep03-rce-world-coding-card-00-0",
       "at_sec": 2.63,
-      "end_sec": 29.51,
+      "end_sec": 38.61,
       "turn_index": 0,
       "speaker": "Priya",
       "kind": "study",
-      "badge": "[T]",
-      "title": "The Reality Code Engine (5,537 Lean 4 Constants)",
-      "detail": "Write a program once as a total state machine Form; check deterministically at 49.04 mJ reported_j; emit native targets.",
+      "badge": "5,393 LEAN CONSTS",
+      "title": "The Reality Code Engine (Commit 8efcd0b0 · 491/491 Tests)",
+      "detail": "5,393 Lean 4.36.0 theorem constants verified across 6/6 paranoid kernels (f87d6af2); 269/269 grammars at 100.0% round-trip and 1,208/1,280 (94.4%) Gear-0 stdlib functions at 8efcd0b0.",
       "href": "/papers/rce/"
     },
     {
       "id": "ep03-rce-world-coding-card-02-0",
-      "at_sec": 44.512,
-      "end_sec": 65.014,
+      "at_sec": 56.005,
+      "end_sec": 88.485,
       "turn_index": 2,
       "speaker": "Devon",
       "kind": "study",
-      "badge": "[M]",
-      "title": "RCE-JEPA: Proposer Suggests, Checker Decides",
-      "detail": "49.04 mJ per Form check vs 84.25 J local 35B proposal (ratio 0.000582); deterministic ladder closes 111/151 (73.5%) at 0 model calls.",
+      "badge": "1,718x CHEAPER",
+      "title": "RCE-JEPA: Proposer Suggests, Deterministic Gate Decides",
+      "detail": "49.04 mJ per Form check vs 84.25 J local 35B proposal (ratio 0.000582 <= 0.05 on M5 Max reported_j); deterministic ladder closes 111/151 (73.5%) at 0 model calls.",
       "href": "/papers/rce-jepa/"
     },
     {
-      "id": "ep03-rce-world-coding-card-05-0",
-      "at_sec": 93.448,
-      "end_sec": 119.613,
-      "turn_index": 5,
+      "id": "ep03-rce-world-coding-card-04-0",
+      "at_sec": 107.558,
+      "end_sec": 143.123,
+      "turn_index": 4,
       "speaker": "Devon",
       "kind": "receipt",
-      "badge": "reported_j",
-      "title": "FormJEPA-v1 (8.42M) & FormEBM-v2 (5.85M)",
-      "detail": "FormJEPA-v1 lifts deterministic ladder to 138/151 (91.4%) at 474.8 mJ RAPL core reported_j; FormEBM-v2 hits AUROC 0.8922 at 47.09 mJ.",
+      "badge": "6/6 KERNELS",
+      "title": "Bubblewrap-Sandboxed 6-Kernel Lean 4.36.0 Audit",
+      "detail": "5,393 theorem constants from 1,264 source declarations; con-leche/con-ron verify 68,090 decls and lean4lean/nanoda/leanchecker/Lean verify 68,092 decls with 0 sorry.",
+      "href": "/papers/rce/"
+    },
+    {
+      "id": "ep03-rce-world-coding-card-06-0",
+      "at_sec": 155.504,
+      "end_sec": 192.722,
+      "turn_index": 6,
+      "speaker": "Devon",
+      "kind": "study",
+      "badge": "269/269 GRAMMARS",
+      "title": "Language Constellation (100%) & 94.4% Gear-0 Stdlib",
+      "detail": "269/269 grammars round-trip cleanly (/constellation/); 1,208/1,280 standard-library functions execute deterministically in-process at commit 8efcd0b0.",
+      "href": "/constellation/"
+    },
+    {
+      "id": "ep03-rce-world-coding-card-08-0",
+      "at_sec": 204.382,
+      "end_sec": 261.089,
+      "turn_index": 8,
+      "speaker": "Devon",
+      "kind": "receipt",
+      "badge": "40/40 CLOSED",
+      "title": "FormEBM-v3 (0.9437 AUROC) & H15-Iterative 40/40 + 1.771 uJ Replay",
+      "detail": "Opus 5.5 & Sonnet 5.5 close 40/40 with 0 contradictions; warm DNULLMM1 replays 40/40 at 0 calls (1.771 uJ); Zipf(0.85) 3-Gear stream cuts frontier episodes 16.67x.",
       "href": "/papers/rce-jepa/"
     },
     {
       "id": "ep03-rce-world-coding-card-09-0",
-      "at_sec": 170.242,
-      "end_sec": 193.933,
+      "at_sec": 262.079,
+      "end_sec": 281.679,
       "turn_index": 9,
-      "speaker": "Devon",
-      "kind": "receipt",
-      "badge": "[M]",
-      "title": "H15-Iterative: 40/40 Closed + 1.771 μJ Gear-0 Replay",
-      "detail": "Opus 5.5 & Sonnet 5.5 close 40/40 under checker feedback; 3-Gear Zipf(0.85) stream cuts frontier episodes 16.67x.",
+      "speaker": "Nia",
+      "kind": "falsifier",
+      "badge": "HOLDS: FALSE",
+      "title": "Rung-F Audit Kept in Observe Mode (3/119 = 2.5% > 2.0%)",
+      "detail": "Pre-registered threshold refused automatic Rung-F promotion when 3/119 exceeded 2.0%, keeping the gate strict.",
       "href": "/papers/rce-jepa/"
     },
     {
       "id": "ep03-rce-world-coding-card-11-0",
-      "at_sec": 204.553,
-      "end_sec": 223.096,
+      "at_sec": 294.314,
+      "end_sec": 346.081,
       "turn_index": 11,
       "speaker": "Devon",
-      "kind": "falsifier",
-      "badge": "HOLDS: FALSE",
-      "title": "Rung-F Audit Kept in Observe Mode (2.5% > 2.0%)",
-      "detail": "3/119 (2.5%) exceeded the 2.0% threshold on the 151-task audit; Rung F was refused promotion rather than moving the goalpost.",
-      "href": "/papers/rce-jepa/"
+      "kind": "study",
+      "badge": "3 ISAs + 4 FRAGMENTS",
+      "title": "RCE Compile: 20.07x Prelude Cut + Zero-LLVM Sovereign Backend",
+      "detail": "librce_rt.rlib cuts emitted Rust -O3 compile reported_j 20.07x; commit 8efcd0b0 emits native x86-64, aarch64, and wasm32 with 9/9 deeper-tier tests and 4 decidable equivalence fragments.",
+      "href": "/papers/rce-compile/"
     },
     {
-      "id": "ep03-rce-world-coding-card-13-0",
-      "at_sec": 238.189,
-      "end_sec": 267.993,
-      "turn_index": 13,
+      "id": "ep03-rce-world-coding-card-14-0",
+      "at_sec": 375.635,
+      "end_sec": 419.904,
+      "turn_index": 14,
       "speaker": "Devon",
       "kind": "study",
-      "badge": "reported_j",
-      "title": "RCE Compile: Payback Horizon N* & De Bruijn Cache",
-      "detail": "Python -> clang -O3 pays back in N*=2,490 runs, while 30% of -O2 -> -O3 tiers never pay back; De Bruijn SHA-256 cuts warm compile joules 448.5x.",
-      "href": "/papers/rce-compile/"
+      "badge": "69.7 us / 317 uJ",
+      "title": "RCE-VC (aba99fce) & RepoFormJepa Call-Graph Keying (8efcd0b0)",
+      "detail": "100,000-unit admission in 69.7 to 73.6 us and 317 to 365 uJ L3 reported_j; RepoFormJepa canonicalizes 35/35 Rust/Python/C call graphs at 0.0 rename drift (measured_j = None).",
+      "href": "/papers/rce-vc/"
     }
   ],
-  "canonical_id": "art:radio:ep03-rce-world-coding:7f3ab258543b9d42",
-  "wai_envelope_url": "/media/radio/wai/ep03-rce-world-coding.wai",
-  "wai_content_blake3": "b2bc7962bfc395b9a44cbb5c3f32adcc265f8d6ffb8848c15c6d6b3f0173bc25",
-  "wai_sha256": "7d238f9d45074aa2a3970ae22e1a70febc19022aa434b338a015507a08d781e0",
-  "wai_byte_length": 5316,
-  "commons_citation_url": "https://scholar.askdavidc.ai/idea?id=b5c4e244df80e2c7"
+  "commons_citation_url": "https://scholar.askdavidc.ai/?q=ep03-rce-world-coding"
 }

@@ -2,45 +2,45 @@ WEBVTT
 NOTE OpenIE Research TV v3.0 — rce (45s) Narrator Alice
 
 1
-00:00:00.280 --> 00:00:04.026
+00:00:00.280 --> 00:00:03.954
 First, you write a program once as one clear blueprint,
 
 2
-00:00:04.026 --> 00:00:07.976
+00:00:03.954 --> 00:00:07.828
 and the computer generates matching code across languages.
 
 3
-00:00:08.416 --> 00:00:13.172
+00:00:08.268 --> 00:00:13.113
 Second, every possible input must have a declared outcome up front,
 
 4
-00:00:13.172 --> 00:00:16.508
+00:00:13.113 --> 00:00:16.512
 preventing hidden crashes before anything runs.
 
 5
-00:00:16.948 --> 00:00:21.676
+00:00:16.952 --> 00:00:21.665
 Third, every repair that passes the checker is saved and reused,
 
 6
-00:00:21.676 --> 00:00:24.261
+00:00:21.665 --> 00:00:24.243
 so you never pay twice for one fix.
 
 7
-00:00:24.701 --> 00:00:30.654
+00:00:24.683 --> 00:00:30.514
 In ordinary software, even simple division of negative numbers gives different answers
 
 8
-00:00:30.654 --> 00:00:35.015
+00:00:30.514 --> 00:00:34.786
 in Python and C. Instead of rewriting logic four times by hand,
 
 9
-00:00:35.015 --> 00:00:40.345
+00:00:34.786 --> 00:00:40.008
 the Reality Code Engine checks one master blueprint and prints matching code.
 
 10
-00:00:40.785 --> 00:00:48.283
+00:00:40.448 --> 00:00:47.982
 Checking one blueprint takes just seven milliseconds and forty-nine millijoules on an Apple M5 Max chip counter,
 
 11
-00:00:48.283 --> 00:00:51.965
+00:00:47.982 --> 00:00:51.683
 turning software reliability into an upfront guarantee.

@@ -1916,5 +1916,5 @@ if (syndUpdated > 0 || !syndicationCatalog.source_sheets_wired) {
 console.log(
   `[build-planetary-v1] OK: ${tvStudies.length} studies, ${coverageJson.total_films_count} films, ${radioEpisodes.length} radio episodes, ` +
   `${upgradedTerms.length} Mulberry+Tawasol AAC concepts, ${voiced15sLangs.length} voiced 15s langs (${voiced90sLangs.length} voiced 90s langs, ${rssLangsOnDisk.length} Radio RSS feeds), ` +
-  `29 signed [G0-G12] source sheets emitted.`
+  `${sourcesheetsSummary.length} signed [G0-G12] source sheets emitted.`
 );

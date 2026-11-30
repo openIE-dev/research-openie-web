@@ -1,0 +1,53 @@
+{
+  "id": "rce-form-jepa",
+  "title": "FormJEPA: Non-Collapse Canonical Program World Models, Federated Training, and Closed-Loop Actuator Verification",
+  "post_count": 5,
+  "max_weighted_chars": 219,
+  "posts": [
+    {
+      "position": 1,
+      "text": "1/5 FormJEPA (@ 8efcd0b0, 491/491 tests): 4-node FedAvg + VICReg + EMA (tau=0.96) over De Bruijn Forms holds 23.99/24 rank & closes 96/96 holdouts (0 false commits). https://research.openie.dev/papers/rce-form-jepa/",
+      "weighted_chars": 189,
+      "urls": [
+        "https://research.openie.dev/papers/rce-form-jepa/"
+      ],
+      "in_reply_to_position": null
+    },
+    {
+      "position": 2,
+      "text": "2/5 Multi-function RepoFormJepa encodes 35/35 Rust, Python & C call graphs with 0.0 Manhattan drift under alpha-renaming, backed by 269/269 grammars & 1,208/1,280 (94.4%) Gear-0 stdlib execution. https://research.openie.dev/constellation/",
+      "weighted_chars": 219,
+      "urls": [
+        "https://research.openie.dev/constellation/"
+      ],
+      "in_reply_to_position": 1
+    },
+    {
+      "position": 3,
+      "text": "3/5 Zero-LLVM sovereign compiler lowers canonical Forms to native x86-64, aarch64 & wasm32 (Mach-O, ELF, PE) across 9/9 deeper-tier tests & 4 decidable equivalence fragments. https://research.openie.dev/papers/rce-compile/",
+      "weighted_chars": 198,
+      "urls": [
+        "https://research.openie.dev/papers/rce-compile/"
+      ],
+      "in_reply_to_position": 2
+    },
+    {
+      "position": 4,
+      "text": "4/5 Closed-loop 500 Hz MuJoCo 4.0.1 actuator cell passes 4/4 contact runs: <=0.48 mm error, 6.90 N <= 140 N force, 8,625 Pa <= 200 kPa pressure (ISO/TS 15066) & dt=0.002s ID. https://research.openie.dev/sourcesheets/rce-form-jepa/",
+      "weighted_chars": 198,
+      "urls": [
+        "https://research.openie.dev/sourcesheets/rce-form-jepa/"
+      ],
+      "in_reply_to_position": 3
+    },
+    {
+      "position": 5,
+      "text": "5/5 Signed Provenance · Self-Checked (Apache-2.0, not externally peer-reviewed; 72/1,280 host-gated stdlib ops & physical load-cell / DC shunt measured_j=None remain open). https://github.com/openIE-dev/rce/commit/8efcd0b079e17e7a7f569815b2f5abf09ebfbb84",
+      "weighted_chars": 196,
+      "urls": [
+        "https://github.com/openIE-dev/rce/commit/8efcd0b079e17e7a7f569815b2f5abf09ebfbb84"
+      ],
+      "in_reply_to_position": 4
+    }
+  ]
+}

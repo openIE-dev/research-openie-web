@@ -2405,7 +2405,7 @@
       "energy_disclosure": "AMD Kria KV260 whole-SOM VCC_SOM TI INA260 shunt (11.43 nJ/cycle, N=4 passes); 98 pJ seed delta inconclusive near 1.25 mA LSB.",
       "energy_cost_j": {
         "evidence_class": "measured_j",
-        "joules": 1.1428e-8,
+        "joules": 1.1428e-08,
         "meter_or_formula": "AMD Kria KV260 whole-SOM VCC_SOM TI INA260 halt-vs-run power-slope shunt (11,428 pJ/cycle, SE = 129 pJ, N = 4 passes at 25 MHz)",
         "board_metered": true
       },
@@ -2624,7 +2624,7 @@
       "energy_disclosure": "Apple M5 Max Darwin ri_energy_nj L3 counter on local Shape D & open-weight runs; cloud API watts unmetered.",
       "energy_cost_j": {
         "evidence_class": "reported_j",
-        "joules": 0.000001771,
+        "joules": 1.771e-06,
         "meter_or_formula": "Apple M5 Max Darwin proc_pid_rusage ri_energy_nj L3 warm DNULLMM1 mmap lookup counter (measured_j = null)",
         "board_metered": false
       },
@@ -3504,7 +3504,7 @@
       "energy_disclosure": "Thor TI INA3221/INA238 shunts (measured_j) kept strictly separate from workstation reported_j, Cortex-M55 DWT cycles, and FPGA VCD est_j.",
       "energy_cost_j": {
         "evidence_class": "measured_j",
-        "joules": 1.6256e-7,
+        "joules": 1.6256e-07,
         "meter_or_formula": "NVIDIA Jetson AGX Thor TI INA3221 VDD_CPU_SOC_MSS DC shunt (162.56 nJ/op bit-sliced LUT6; workstation coding cascades are reported_j)",
         "board_metered": true
       },
@@ -4350,6 +4350,197 @@
         }
       ],
       "source_sheet_url": "/sourcesheets/rce-jepa/"
+    },
+    {
+      "id": "rce-form-jepa",
+      "title": "FormJEPA: Non-Collapse Canonical Program World Models, Federated Training, and Closed-Loop Actuator Verification",
+      "short_title": "FormJEPA World Models",
+      "category": "Reality Code Engine",
+      "headline_metric": "111/151 deterministic + 27/40 FormJEPA-v1 (8.4M) + 40/40 5-turn H15-Iterative · OOD EBM AUROC 0.5278 (Zen 5 / M5 Max reported_j)",
+      "primary_claim": "On the 151-task RCE repair ladder (openIE-dev/rce@1762fb4b), deterministic rungs a..e closed 111/151 (73.5%) at 0 model calls, an 8.42M-parameter latent proposer (FormJEPA-v1, 58.65–474.76 mJ Zen 5 RAPL core reported_j) closed 27/40 residual tasks at k = 16, FormEBM-v3 reached 0.9437 AUROC on 200 unseen synthetic beams while plateauing at 0.5278 zero-shot cross-task AUROC on multi-module git-history rewrites, and <=5-turn checker-feedback H15-Iterative closed 40/40 on Claude Opus 5.5 and Sonnet 5.5 (0 contradictions).",
+      "provenance_status": "Signed Provenance · Self-Checked",
+      "verification_url": "https://blog.openie.dev/verification/",
+      "glossary_url": "https://blog.openie.dev/glossary/",
+      "artifact_status": "RCE Checker Public · JEPA Scripts in Research Hub",
+      "license_note": "Target checker/ladder at openIE-dev/rce@1762fb4b (Apache-2.0) and preregistered hashes/observatory on research.openie.dev/living/rce-jepa/ (CC0-1.0); self-checked, not externally peer-reviewed.",
+      "public_repo_url": "https://github.com/openIE-dev/rce",
+      "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate",
+      "epistemic_tags": [
+        "T",
+        "E",
+        "M"
+      ],
+      "canonical_id": "blake3:tv:019888e27dfd3fb4b49ea3e29a210c3c3de5f4565c4d71c3b42ed1e7f5114b8e",
+      "paper_url": "/papers/rce-form-jepa/",
+      "pdf_url": "/pdfs/rce-form-jepa.pdf",
+      "poster_url": "/media/tv/posters/rce-jepa-poster.jpg",
+      "tv_url": "/tv/?study=rce-jepa",
+      "energy_tier": "On-Chip Counter (reported_j)",
+      "energy_disclosure": "AMD Zen 5 Linux RAPL core & Apple M5 Max L3 ri_energy_nj counters (Falsifier 6 withheld drifted APU pkg net values); measured_j = null.",
+      "energy_cost_j": {
+        "energy_tier": "Deterministic Suite + SiL (measured_j = None)",
+        "energy_disclosure": "Deterministic 491-test Rust suite and 500 Hz MuJoCo 4.0.1 closed-loop contact simulation; measured_j = null.",
+        "evidence_class": "unmetered",
+        "joules": null,
+        "board_metered": false,
+        "meter_or_formula": "Deterministic Rust test suite (491/491) and 500 Hz MuJoCo 4.0.1 SiL verification (measured_j = null)"
+      },
+      "short_vertical_9x16": {
+        "video_uri": "/media/tv/tiktok/rce-jepa-tiktok.mp4",
+        "poster_uri": "/media/tv/tiktok/rce-jepa-tiktok.jpg",
+        "vtt_uri": "/media/tv/tiktok/rce-jepa-tiktok.vtt",
+        "resolution": "1080x1920",
+        "fps": 60,
+        "duration_s": 22.8,
+        "safe_zone_verified": true,
+        "sha256": "df20c31e8401cb6c0b7c4625f220918e5edb921df1d042dfa6ee361268cad61b"
+      },
+      "medium": {
+        "markdown_uri": "/syndication/medium/rce-form-jepa.md",
+        "html_route": "/syndication/medium/rce-form-jepa/",
+        "canonical_url": "https://research.openie.dev/papers/rce-form-jepa/",
+        "tags": [
+          "world-models",
+          "compilers",
+          "robotics",
+          "formal-verification",
+          "open-science"
+        ],
+        "license": "public-domain",
+        "content_blake3": "7e243fb64fc7a9f69df948471497334ed140373a177091faaca8a09b80fb6cd8"
+      },
+      "x_thread": {
+        "bundle_uri": "/syndication/x/rce-form-jepa.json",
+        "post_count": 5,
+        "max_weighted_chars": 219,
+        "content_blake3": "247e15773168b5bda4ec61dd5b907c7a3b9c432fcf9f4af2ab4807a7fd605d40",
+        "posts": [
+          {
+            "position": 1,
+            "text": "1/5 FormJEPA (@ 8efcd0b0, 491/491 tests): 4-node FedAvg + VICReg + EMA (tau=0.96) over De Bruijn Forms holds 23.99/24 rank & closes 96/96 holdouts (0 false commits). https://research.openie.dev/papers/rce-form-jepa/",
+            "weighted_chars": 189,
+            "urls": [
+              "https://research.openie.dev/papers/rce-form-jepa/"
+            ],
+            "in_reply_to_position": null
+          },
+          {
+            "position": 2,
+            "text": "2/5 Multi-function RepoFormJepa encodes 35/35 Rust, Python & C call graphs with 0.0 Manhattan drift under alpha-renaming, backed by 269/269 grammars & 1,208/1,280 (94.4%) Gear-0 stdlib execution. https://research.openie.dev/constellation/",
+            "weighted_chars": 219,
+            "urls": [
+              "https://research.openie.dev/constellation/"
+            ],
+            "in_reply_to_position": 1
+          },
+          {
+            "position": 3,
+            "text": "3/5 Zero-LLVM sovereign compiler lowers canonical Forms to native x86-64, aarch64 & wasm32 (Mach-O, ELF, PE) across 9/9 deeper-tier tests & 4 decidable equivalence fragments. https://research.openie.dev/papers/rce-compile/",
+            "weighted_chars": 198,
+            "urls": [
+              "https://research.openie.dev/papers/rce-compile/"
+            ],
+            "in_reply_to_position": 2
+          },
+          {
+            "position": 4,
+            "text": "4/5 Closed-loop 500 Hz MuJoCo 4.0.1 actuator cell passes 4/4 contact runs: <=0.48 mm error, 6.90 N <= 140 N force, 8,625 Pa <= 200 kPa pressure (ISO/TS 15066) & dt=0.002s ID. https://research.openie.dev/sourcesheets/rce-form-jepa/",
+            "weighted_chars": 198,
+            "urls": [
+              "https://research.openie.dev/sourcesheets/rce-form-jepa/"
+            ],
+            "in_reply_to_position": 3
+          },
+          {
+            "position": 5,
+            "text": "5/5 Signed Provenance · Self-Checked (Apache-2.0, not externally peer-reviewed; 72/1,280 host-gated stdlib ops & physical load-cell / DC shunt measured_j=None remain open). https://github.com/openIE-dev/rce/commit/8efcd0b079e17e7a7f569815b2f5abf09ebfbb84",
+            "weighted_chars": 196,
+            "urls": [
+              "https://github.com/openIE-dev/rce/commit/8efcd0b079e17e7a7f569815b2f5abf09ebfbb84"
+            ],
+            "in_reply_to_position": 4
+          }
+        ]
+      },
+      "tiktok": {
+        "bundle_uri": "/syndication/tiktok/rce-form-jepa.json",
+        "video_uri": "/media/tv/tiktok/rce-form-jepa-tiktok.mp4",
+        "poster_uri": "/media/tv/tiktok/rce-form-jepa-tiktok.jpg",
+        "vtt_uri": "/media/tv/tiktok/rce-form-jepa-tiktok.vtt",
+        "fallback_video_uri": "/media/tv/films/rce-form-jepa-15s.mp4",
+        "pull_url": "https://research.openie.dev/media/tv/tiktok/rce-form-jepa-tiktok.mp4",
+        "caption_utf16_chars": 910,
+        "caption": "FormJEPA: Non-Collapse Canonical Program World Models (@ 8efcd0b0, 491/491 tests)\n\n4-node FedAvg + VICReg + EMA (tau=0.96) over De Bruijn Forms preserves 23.99/24 latent rank and closes 96/96 holdouts (0 false commits). RepoFormJepa holds 0.0 rename drift across 35/35 Rust/Python/C call graphs (269/269 grammars, 94.4% Gear-0 stdlib), and a 500 Hz MuJoCo 4.0.1 controller passes 4/4 contact runs (<=0.48 mm, 6.90 N <= 140 N ISO/TS 15066).\n\n• Provenance: Signed Provenance · Self-Checked (studio voice is_aigc=true)\n• Telemetry: Deterministic suite & MuJoCo 4.0.1 SiL (measured_j = None; physical shunts open)\n• Paper: https://research.openie.dev/papers/rce-form-jepa/\n• Replicate (@ 8efcd0b0): https://github.com/openIE-dev/rce/commit/8efcd0b079e17e7a7f569815b2f5abf09ebfbb84\n#WorldModels #Compilers #Robotics #FormalVerification #OpenIE · Source sheet: https://research.openie.dev/sourcesheets/rce-form-jepa/",
+        "api_v2_init_payload": {
+          "post_info": {
+            "title": "FormJEPA: Non-Collapse Canonical Program World Models (@ 8efcd0b0, 491/491 tests)\n\n4-node FedAvg + VICReg + EMA (tau=0.96) over De Bruijn Forms preserves 23.99/24 latent rank and closes 96/96 holdouts (0 false commits). RepoFormJepa holds 0.0 rename drift across 35/35 Rust/Python/C call graphs (269/269 grammars, 94.4% Gear-0 stdlib), and a 500 Hz MuJoCo 4.0.1 controller passes 4/4 contact runs (<=0.48 mm, 6.90 N <= 140 N ISO/TS 15066).\n\n• Provenance: Signed Provenance · Self-Checked (studio voice is_aigc=true)\n• Telemetry: Deterministic suite & MuJoCo 4.0.1 SiL (measured_j = None; physical shunts open)\n• Paper: https://research.openie.dev/papers/rce-form-jepa/\n• Replicate (@ 8efcd0b0): https://github.com/openIE-dev/rce/commit/8efcd0b079e17e7a7f569815b2f5abf09ebfbb84\n#WorldModels #Compilers #Robotics #FormalVerification #OpenIE · Source sheet: https://research.openie.dev/sourcesheets/rce-form-jepa/",
+            "privacy_level": "PUBLIC_TO_EVERYONE",
+            "disable_duet": false,
+            "disable_comment": false,
+            "disable_stitch": false,
+            "video_cover_timestamp_ms": 1000,
+            "brand_content_toggle": false,
+            "brand_organic_toggle": false,
+            "is_aigc": true
+          },
+          "source_info": {
+            "source": "PULL_FROM_URL",
+            "video_url": "https://research.openie.dev/media/tv/tiktok/rce-form-jepa-tiktok.mp4"
+          }
+        },
+        "privacy_level": "PUBLIC_TO_EVERYONE",
+        "is_aigc": true,
+        "content_blake3": "b454b7f3dd4831babac6b5cf3013a6959ceb30caaa069ec09c5983448775091a"
+      },
+      "syndication_channels": [
+        {
+          "ecosystem": "x-medium-bridge",
+          "direction": "bidirectional",
+          "protocol": "oauth1a-v2+medium-v1-rss",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "tiktok",
+          "direction": "outbound",
+          "protocol": "tiktok-content-posting-v2",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "blog-openie-dev",
+          "direction": "outbound",
+          "protocol": "yaml-manifest-v1",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "internet-archive",
+          "direction": "outbound",
+          "protocol": "ias3-rest",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "mastodon",
+          "direction": "bidirectional",
+          "protocol": "activitypub-rest-v1",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "bluesky",
+          "direction": "outbound",
+          "protocol": "atproto-xrpc",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "commons-agent-bus",
+          "direction": "bidirectional",
+          "protocol": "mcp+a2a+webmcp",
+          "status": "live"
+        }
+      ],
+      "source_sheet_url": "/sourcesheets/rce-form-jepa/",
+      "subtitle": "Evaluates 4-node federated HierFormJepa (23.99/24 effective rank, 96/96 holdout synthesis, 0 false admissions), multi-function RepoFormJepa (35/35 Rust/Python/C call graphs at 0.0 rename drift), 1,208/1,280 (94.4%) Gear-0 stdlib execution, and 500 Hz MuJoCo 4.0.1 contact verification (<= 0.48 mm, 6.90 N <= 140 N; measured_j = None).",
+      "canonical_url": "https://research.openie.dev/papers/rce-form-jepa/",
+      "about_url": "/about/rce-form-jepa/",
+      "provenance_badge": "Signed Provenance · Self-Checked"
     },
     {
       "id": "rce-compile",
@@ -5253,7 +5444,7 @@
       "energy_disclosure": "Apple M5 Max subprocess proc_pid_rusage ri_energy_nj L3 reported_j across 20,000 synthetic records (109/170 whole-chip L2 windows rejected for >5% drift).",
       "energy_cost_j": {
         "evidence_class": "reported_j",
-        "joules": 2.804e-7,
+        "joules": 2.804e-07,
         "meter_or_formula": "Apple M5 Max subprocess proc_pid_rusage ri_energy_nj L3 reported_j (280.4 nJ/rec fixed binary vs 2,212.1 nJ JSON & 27,679.2 nJ tiktoken; measured_j = null)",
         "board_metered": false
       },
@@ -7221,7 +7412,7 @@
       "energy_disclosure": "258-primitive analytical taxonomy anchored by KV260 whole-SOM INA260 shunt (11.43 nJ/cycle measured_j; 98 pJ seed delta inconclusive); jlandauer CLI private.",
       "energy_cost_j": {
         "evidence_class": "measured_j",
-        "joules": 1.1428e-8,
+        "joules": 1.1428e-08,
         "meter_or_formula": "AMD Kria KV260 whole-SOM VCC_SOM TI INA260 shunt anchor (11,428 pJ/cycle, SE = 129 pJ, measured_j; 257/258 portal cells are analytical/literature [M]/[S])",
         "board_metered": true
       },
@@ -7878,7 +8069,7 @@
       "energy_disclosure": "Unmetered 1.26M-cell taxonomy + M5 Max L3 reported_j (1.771 uJ) on a static 34-record DNULLMM1 mmap table; JouleDB core is BSL-1.1/private.",
       "energy_cost_j": {
         "evidence_class": "reported_j",
-        "joules": 0.000001771,
+        "joules": 1.771e-06,
         "meter_or_formula": "Apple M5 Max L3 ri_energy_nj reported_j (1.771 uJ) on 40,000 POSIX mmap probes over a 34-record DNULLMM1 store (not a general SQL DBMS; measured_j = null)",
         "board_metered": false
       },
@@ -8098,7 +8289,7 @@
       "energy_disclosure": "2^6 = 4^3 = 64 is a naming parallel only; separates Thor INA3221 measured_j (162.56 nJ/op), Cortex-M55 DWT cycles, and unprobed M.2 XC7A200T est_W/est_C.",
       "energy_cost_j": {
         "evidence_class": "measured_j",
-        "joules": 1.6256e-7,
+        "joules": 1.6256e-07,
         "meter_or_formula": "NVIDIA Jetson AGX Thor TI INA3221 VDD_CPU_SOC_MSS DC shunt (162.56 nJ/op bit-sliced LUT6, measured_j; XC7A200T 0.86 est_W / 55.2 est_C is unprobed est_j)",
         "board_metered": true
       },
@@ -8291,5 +8482,7 @@
     }
   ],
   "catalog_blake3": "ab94e6ba3c5e6369b6db992c03484ddcf6755f59c07615de71c47bb2165f9785",
-  "source_sheets_wired": true
+  "source_sheets_wired": true,
+  "study_count": 30,
+  "updated_utc": "2026-11-29T21:15:00Z"
 }

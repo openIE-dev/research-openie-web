@@ -1,0 +1,8 @@
+id: "rce-form-jepa"
+title: "FormJEPA: Non-Collapse Canonical Program World Models, Federated Training, and Closed-Loop Actuator Verification"
+subtitle: "Evaluates 4-node federated HierFormJepa (23.99/24 effective rank, 96/96 holdout synthesis, 0 false admissions), multi-function RepoFormJepa (35/35 Rust/Python/C call graphs at 0.0 rename drift), 1,208/1,280 (94.4%) Gear-0 stdlib execution, and 500 Hz MuJoCo 4.0.1 contact verification (<= 0.48 mm, 6.90 N <= 140 N; measured_j = None)."
+date: "2026-11-29"
+provenance_badge: "Signed Provenance · Self-Checked"
+canonical_url: "https://research.openie.dev/papers/rce-form-jepa/"
+source_sheet_url: "https://research.openie.dev/sourcesheets/rce-form-jepa/"
+license: "CC0-1.0"

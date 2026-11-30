@@ -1294,3 +1294,9 @@ Scope, parallel workstreamsとして組織され、評価ハーネスで交差�
 - Lean FRO (Focused Research Organization). Year 1 roadmap, August 2023 to July 2024. [lean-fro.org/about/roadmap/](https://lean-fro.org/about/roadmap/). Partial (deliverables list). Later-year roadmaps are not used.
 - Conal Elliott 2009, revised 2016. Denotational design with type class morphisms. [conal.net/papers/type-class-morphisms/](https://conal.net/papers/type-class-morphisms/). Partial (abstract page).
 - Radul and Sussman 2009. The Art of the Propagator. MIT-CSAIL-TR-2009-002. [dspace.mit.edu/handle/1721.1/44215](https://dspace.mit.edu/handle/1721.1/44215). Partial (abstract).
+
+<div id="ecosystem-update-8efcd0b0" class="anchor-alias" aria-hidden="true"></div>
+
+## エコシステム更新（2026年11月29日、コミット `8efcd0b0`）
+
+`openIE-dev/rce` コミット `8efcd0b0`（2026年11月29日）にて、姉妹研究 [`FormJEPA`](/papers/rce-form-jepa/) は潜在提案器を 4 ノード連合平均（分散・不変性・共分散正則化および指数移動平均 `tau = 0.96`）へ拡張し、有効ランク `23.99 / 24`（ホールドアウト `96 / 96` 件合格、誤コミット `0` 件）、Rust・Python・C の `35 / 35` 複数関数呼び出しグラフにおける改名ドリフト `0.0`（`RepoFormJepa`）、標準ライブラリ `1,208 / 1,280`（`94.4%`）の Gear 0 実行、および `500 Hz` `MuJoCo 4.0.1` 閉ループ検証（`<= 0.48 mm`、`6.90 N <= 140 N`；`measured_j = None`）を報告しています。

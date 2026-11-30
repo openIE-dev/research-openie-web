@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary_unsiloeing.v2",
   "version": "2.0.0",
-  "date": "2026-11-26",
+  "date": "2026-11-29",
   "blueprint_artifact": {
     "canonical_id": "art:blueprint:unsiloeing-openie:8e2b51ffae61f019",
     "title": "Unsiloeing the OpenIE Ecosystem — Canonical Artifact Substrate + Planetary 50-Language Research Dissemination Blueprint",
@@ -65,10 +65,11 @@
     "total_tier1_audio_mb": 104.52,
     "total_tier2_audio_mb": 12.35,
     "total_ad_audio_mb": 11.24,
-    "easy_read_studies": 29,
+    "easy_read_studies": 30,
     "audio_described_films": 29,
     "aac_concepts_count": 38,
-    "aac_max_plain_words": 16
+    "aac_max_plain_words": 16,
+    "audio_described_studies": 30
   },
   "ecosystem_surfaces": [
     {
@@ -275,7 +276,7 @@
       "difficulty_rung": "Rung 1→9 · Capstone 4-Stage Lookup-First Cascade & 6-Fabric Integer Kernel",
       "avalanche_rung": 9,
       "energy_cost_j": {
-        "value": 0.0000103,
+        "value": 1.03e-05,
         "label": "measured_j",
         "note": "10.30 uJ net / 187.49 uJ gross Kria INA260 packed integer; 26.58x cascade cut (@ cb5b641)"
       },
@@ -343,7 +344,7 @@
           "a2a-artifact"
         ],
         "energy_accounting": {
-          "joules": 0.0000103,
+          "joules": 1.03e-05,
           "label": "measured_j"
         },
         "avalanche_rung": 9,
@@ -457,7 +458,7 @@
       "difficulty_rung": "Rung 6 · Hardware-Verified Commit Gate",
       "avalanche_rung": 6,
       "energy_cost_j": {
-        "value": 1.1428e-8,
+        "value": 1.1428e-08,
         "label": "measured_j",
         "note": "11,428 pJ per KV260 INA260 gate check"
       },
@@ -531,7 +532,7 @@
           "a2a-artifact"
         ],
         "energy_accounting": {
-          "joules": 1.1428e-8,
+          "joules": 1.1428e-08,
           "label": "measured_j"
         },
         "avalanche_rung": 6,
@@ -551,7 +552,7 @@
       "difficulty_rung": "Rung 1 · Frozen Zero-Model Control Baseline (Shape D)",
       "avalanche_rung": 1,
       "energy_cost_j": {
-        "value": 0.00000177,
+        "value": 1.77e-06,
         "label": "reported_j",
         "note": "1.77 uJ sub-microsecond DNULLMM1 lookup probe"
       },
@@ -625,7 +626,7 @@
           "a2a-artifact"
         ],
         "energy_accounting": {
-          "joules": 0.00000177,
+          "joules": 1.77e-06,
           "label": "reported_j"
         },
         "avalanche_rung": 1,
@@ -1679,7 +1680,7 @@
       "difficulty_rung": "Rung 2–6 · Binary Wire Envelopes vs Human Text Parsing Tax",
       "avalanche_rung": 6,
       "energy_cost_j": {
-        "value": 0.00000177,
+        "value": 1.77e-06,
         "label": "reported_j",
         "note": "Up to 2,054x extra chip energy parsing indented text"
       },
@@ -1753,7 +1754,7 @@
           "a2a-artifact"
         ],
         "energy_accounting": {
-          "joules": 0.00000177,
+          "joules": 1.77e-06,
           "label": "reported_j"
         },
         "avalanche_rung": 6,
@@ -1773,7 +1774,7 @@
       "difficulty_rung": "Rung 7–8 · Planetary Zero-Rent Local Device Reflexes (7B+)",
       "avalanche_rung": 8,
       "energy_cost_j": {
-        "value": 0.000001,
+        "value": 1e-06,
         "label": "est_j",
         "note": "Local dictionary lookup from $200 box to free global feature"
       },
@@ -1847,7 +1848,7 @@
           "a2a-artifact"
         ],
         "energy_accounting": {
-          "joules": 0.000001,
+          "joules": 1e-06,
           "label": "est_j"
         },
         "avalanche_rung": 8,
@@ -2807,7 +2808,7 @@
       "difficulty_rung": "Rung 7 · Sub-Microsecond Zero-Copy Bitemporal State Store",
       "avalanche_rung": 7,
       "energy_cost_j": {
-        "value": 0.00000177,
+        "value": 1.77e-06,
         "label": "reported_j",
         "note": "0.325 us lookup at 1.77 uJ with zero replay drift"
       },
@@ -2881,7 +2882,7 @@
           "a2a-artifact"
         ],
         "energy_accounting": {
-          "joules": 0.00000177,
+          "joules": 1.77e-06,
           "label": "reported_j"
         },
         "avalanche_rung": 7,
@@ -2901,7 +2902,7 @@
       "difficulty_rung": "Rung 7–8 · 64-Codon Wobble Nucleus & Fanless M.2 Silicon",
       "avalanche_rung": 8,
       "energy_cost_j": {
-        "value": 1.6444e-7,
+        "value": 1.6444e-07,
         "label": "measured_j",
         "note": "164.44 nJ/op scalar & 176 nJ/eval bit-sliced on Jetson AGX Thor shunt"
       },
@@ -2975,7 +2976,7 @@
           "a2a-artifact"
         ],
         "energy_accounting": {
-          "joules": 1.6444e-7,
+          "joules": 1.6444e-07,
           "label": "measured_j"
         },
         "avalanche_rung": 8,
@@ -5197,25 +5198,25 @@
       "study_slug": "rce",
       "tv_id": "rce",
       "cutaway_3d": "03_rce_state_polyhedron",
-      "visual_overview": "Three stacked cards pair with a rotating 3D translucent glass state sphere surrounded by five emerald gates and one rose refusal marker.",
+      "visual_overview": "Dark obsidian OpenIE Research TV studio canvas for The Reality Code Engine, pairing three high-contrast plain-language cards with a rotating 3D 03 rce state polyhedron architectural model.",
       "voice": "en-GB-SoniaNeural (Audio Description) + en-US-AvaNeural (Takeaways)",
-      "duration_s": 50.64,
-      "audio_bytes": 422422,
+      "duration_s": 44.5,
+      "audio_bytes": 341069,
       "ad_audio_url": "/media/tv/accessibility/rce-15s.ad.m4a",
       "ad_vtt_url": "/media/tv/accessibility/rce-15s.ad.vtt",
-      "canonical_id": "art:ad15s:rce:10dd74b16c0b293c",
-      "blake3_256": "10dd74b16c0b293cac31039f4c018792e435b68e3c639341bc3f2c61a07cd5ef",
+      "canonical_id": "art:ad15s:rce:985f86229b2d36c9",
+      "blake3_256": "985f86229b2d36c9baacaab1f862f2e3550dd060ef0b5f35793dc175844c3fc8",
       "cues": [
         {
-          "visual": "Visual scene one: Card one glows amber beside a spinning cyan crystal core wrapped in clear glass, linked by spokes to six outer gate pads.",
+          "visual": "Visual scene one: Card one highlights in amber beside the 3D The Reality Code Engine architecture.",
           "takeaway": "First, you write a program once as one clear blueprint, and the computer generates matching code across languages."
         },
         {
-          "visual": "Visual scene two: Card two shines cyan. Five outer spokes glow emerald for valid inputs, while the sixth spoke glows rose to stop an invalid input safely.",
+          "visual": "Visual scene two: Card two illuminates in cyan while structural data-flow metrics lock into place.",
           "takeaway": "Second, every possible input must have a declared outcome up front, preventing hidden crashes before anything runs."
         },
         {
-          "visual": "Visual scene three: Card three lights up emerald beneath the emerald orbit ring, showing two thousand two hundred twenty-one passing checks with zero failures.",
+          "visual": "Visual scene three: Card three locks in emerald with explicit verification and energy-measurement badges.",
           "takeaway": "Third, every repair that passes the checker is saved and reused, so you never pay twice for one fix."
         }
       ]
@@ -5224,26 +5225,53 @@
       "study_slug": "rce-jepa",
       "tv_id": "rce-jepa",
       "cutaway_3d": "03_rce_state_polyhedron",
-      "visual_overview": "Three cards sit beside a 3D glass state polyhedron where compact cyan meaning arrows pass through an emerald checker ring.",
+      "visual_overview": "Dark obsidian OpenIE Research TV studio canvas for RCE-JEPA, pairing three high-contrast plain-language cards with a rotating 3D 03 rce state polyhedron architectural model.",
       "voice": "en-GB-SoniaNeural (Audio Description) + en-US-AvaNeural (Takeaways)",
-      "duration_s": 49.62,
-      "audio_bytes": 414359,
+      "duration_s": 44.96,
+      "audio_bytes": 344906,
       "ad_audio_url": "/media/tv/accessibility/rce-jepa-15s.ad.m4a",
       "ad_vtt_url": "/media/tv/accessibility/rce-jepa-15s.ad.vtt",
-      "canonical_id": "art:ad15s:rce-jepa:4bfe50312c6aa0d3",
-      "blake3_256": "4bfe50312c6aa0d367512f22dbd1fe2f5c23f8713d334afe922cfe4fd5cdd93e",
+      "canonical_id": "art:ad15s:rce-jepa:52261dc2947d8dd9",
+      "blake3_256": "52261dc2947d8dd99741771598ffd8abcc90f398bad641a55fa251f4fd19ffbe",
       "cues": [
         {
-          "visual": "Visual scene one: Card one glows amber as a small cyan meaning crystal replaces a noisy cloud of word tokens inside the rotating glass polyhedron.",
+          "visual": "Visual scene one: Card one highlights in amber beside the 3D RCE-JEPA architecture.",
           "takeaway": "First, instead of guessing raw code word by word, small models predict compact summaries of program meaning."
         },
         {
-          "visual": "Visual scene two: Card two highlights in cyan while candidate spokes meet a bright emerald verifier ring that blocks rose invalid branches.",
+          "visual": "Visual scene two: Card two illuminates in cyan while structural data-flow metrics lock into place.",
           "takeaway": "Second, any AI model may propose a candidate program, but a fast, strict checker decides what passes."
         },
         {
-          "visual": "Visual scene three: Card three shines emerald, showing forty of forty hard tasks solved and sixteen point seven times fewer large model calls.",
+          "visual": "Visual scene three: Card three locks in emerald with explicit verification and energy-measurement badges.",
           "takeaway": "Third, checking uses seventeen hundred times less energy than generating, and saved fixes slash big model calls."
+        }
+      ]
+    },
+    {
+      "study_slug": "rce-form-jepa",
+      "tv_id": "rce-form-jepa",
+      "cutaway_3d": "12_form_jepa_mujoco_lattice",
+      "visual_overview": "Dark obsidian OpenIE Research TV studio canvas for FormJEPA World Models, pairing three high-contrast plain-language cards with a rotating 3D 12 form jepa mujoco lattice architectural model.",
+      "voice": "en-GB-SoniaNeural (Audio Description) + en-US-AvaNeural (Takeaways)",
+      "duration_s": 50.26,
+      "audio_bytes": 390513,
+      "ad_audio_url": "/media/tv/accessibility/rce-form-jepa-15s.ad.m4a",
+      "ad_vtt_url": "/media/tv/accessibility/rce-form-jepa-15s.ad.vtt",
+      "canonical_id": "art:ad15s:rce-form-jepa:c6a3672f47641d0b",
+      "blake3_256": "c6a3672f47641d0ba7403e000daa1c24b7eacd6ac292d09740bf86e186819a79",
+      "cues": [
+        {
+          "visual": "Visual scene one: Card one highlights in amber beside the 3D FormJEPA World Models architecture.",
+          "takeaway": "First, four distributed computers train one compact program world model together while keeping virtually all twenty-four meaning dimensions active."
+        },
+        {
+          "visual": "Visual scene two: Card two illuminates in cyan while structural data-flow metrics lock into place.",
+          "takeaway": "Second, replacing variable names with structural positions keeps multi-function Rust, Python, and C call graphs completely unchanged."
+        },
+        {
+          "visual": "Visual scene three: Card three locks in emerald with explicit verification and energy-measurement badges.",
+          "takeaway": "Third, a compiled controller guides a five-hundred-hertz simulated robot arm within half a millimeter and gentle contact force."
         }
       ]
     },
@@ -5251,25 +5279,25 @@
       "study_slug": "rce-compile",
       "tv_id": "rce-compile",
       "cutaway_3d": "03_rce_state_polyhedron",
-      "visual_overview": "Three compiler cards pair with a seven-spoke 3D state polyhedron, a rose over-optimization band, and emerald cached build blocks.",
+      "visual_overview": "Dark obsidian OpenIE Research TV studio canvas for RCE Compile, pairing three high-contrast plain-language cards with a rotating 3D 03 rce state polyhedron architectural model.",
       "voice": "en-GB-SoniaNeural (Audio Description) + en-US-AvaNeural (Takeaways)",
-      "duration_s": 50.97,
-      "audio_bytes": 424693,
+      "duration_s": 46.52,
+      "audio_bytes": 358230,
       "ad_audio_url": "/media/tv/accessibility/rce-compile-15s.ad.m4a",
       "ad_vtt_url": "/media/tv/accessibility/rce-compile-15s.ad.vtt",
-      "canonical_id": "art:ad15s:rce-compile:9dd3f98f4a84e24a",
-      "blake3_256": "9dd3f98f4a84e24a0a933a424f820fa8807af31d0b8cec5a77e18cf05cb21b62",
+      "canonical_id": "art:ad15s:rce-compile:73cf74ef5ff39117",
+      "blake3_256": "73cf74ef5ff39117eea68c1c4a95f7d3c19c825d0d48545b46425db03f3301a2",
       "cues": [
         {
-          "visual": "Visual scene one: Card one glows amber beside a 3D cyan polyhedron ringed by seven evenly spaced emerald yardstick nodes.",
-          "takeaway": "First, real compilers break any single descriptive rule, so this study defines a seven-part yardstick instead."
+          "visual": "Visual scene one: Card one highlights in amber beside the 3D RCE Compile architecture.",
+          "takeaway": "First, real compilers break any single descriptive law, so this study defines a seven-part yardstick instead."
         },
         {
-          "visual": "Visual scene two: Card two turns cyan as tall rose upfront-power bars tower above short run-time bars on thirty percent of test workloads.",
+          "visual": "Visual scene two: Card two illuminates in cyan while structural data-flow metrics lock into place.",
           "takeaway": "Second, maximum compiler optimization burns upfront energy that never pays back on thirty percent of test programs."
         },
         {
-          "visual": "Visual scene three: Card three locks in emerald as position-indexed cyan blocks snap into place, cutting warm Rust compile energy over four hundredfold.",
+          "visual": "Visual scene three: Card three locks in emerald with explicit verification and energy-measurement badges.",
           "takeaway": "Third, fingerprinting code by variable position reuses builds with zero mix-ups, cutting Rust compile energy four hundredfold."
         }
       ]
@@ -5278,25 +5306,25 @@
       "study_slug": "rce-vc",
       "tv_id": "rce-vc",
       "cutaway_3d": "03_rce_state_polyhedron",
-      "visual_overview": "Three version-control cards appear beside a 3D state polyhedron merging parallel cyan function nodes through an emerald admission ring.",
+      "visual_overview": "Dark obsidian OpenIE Research TV studio canvas for RCE-VC, pairing three high-contrast plain-language cards with a rotating 3D 03 rce state polyhedron architectural model.",
       "voice": "en-GB-SoniaNeural (Audio Description) + en-US-AvaNeural (Takeaways)",
-      "duration_s": 49.68,
-      "audio_bytes": 414475,
+      "duration_s": 44.84,
+      "audio_bytes": 344774,
       "ad_audio_url": "/media/tv/accessibility/rce-vc-15s.ad.m4a",
       "ad_vtt_url": "/media/tv/accessibility/rce-vc-15s.ad.vtt",
-      "canonical_id": "art:ad15s:rce-vc:091facf2e150af35",
-      "blake3_256": "091facf2e150af354337749b374adc90c22209feba7cd41c539d2deb9b376e39",
+      "canonical_id": "art:ad15s:rce-vc:cf4938a5deb69bec",
+      "blake3_256": "cf4938a5deb69bec5e97acabcc88e8d05102f0f3ab4344ce6e1afcf02d6ea347",
       "cues": [
         {
-          "visual": "Visual scene one: Card one lights up amber as six parallel cyan contributor streams converge toward an emerald admission ring around a glass core.",
+          "visual": "Visual scene one: Card one highlights in amber beside the 3D RCE-VC architecture.",
           "takeaway": "First, many people and AI agents write at once, and a named check admits changes or records why."
         },
         {
-          "visual": "Visual scene two: Card two glows cyan while whole-function emerald cubes glide past one another cleanly without rose text-line collisions.",
+          "visual": "Visual scene two: Card two illuminates in cyan while structural data-flow metrics lock into place.",
           "takeaway": "Second, tracking name-free functions instead of text lines lets unrelated edits pass together without false merge wars."
         },
         {
-          "visual": "Visual scene three: Card three turns emerald, displaying seventy-microsecond admission at three hundred seventeen microjoules across one hundred thousand items.",
+          "visual": "Visual scene three: Card three locks in emerald with explicit verification and energy-measurement badges.",
           "takeaway": "Third, developers stay on ordinary Git while checking against one hundred thousand items takes seventy microseconds."
         }
       ]
@@ -11730,31 +11758,6 @@
       ]
     },
     {
-      "canonical_id": "art:tv15s:rce:en:9671b92c34cc2870",
-      "study_slug": "rce",
-      "tv_id": "rce",
-      "tier": 1,
-      "lang": "en",
-      "dir": "ltr",
-      "voice": "en-US-AvaNeural",
-      "duration_s": 21.98,
-      "audio_url": "/media/tv/planetary-15s/audio/rce/en.m4a",
-      "vtt_url": "/media/tv/planetary-15s/captions/rce/en.vtt",
-      "gate_status": "PASS_FIRST_TRY",
-      "ship_allowed": true,
-      "attempts": 1,
-      "comet_calibrated": 0.9784,
-      "labse_cosine": 1,
-      "me5_cosine": 0.9383,
-      "backtrans_chrfpp": 100,
-      "backtrans_bleu": 100,
-      "bullets": [
-        "First, you write a program once as one clear blueprint, and the computer generates matching code across languages.",
-        "Second, every possible input must have a declared outcome up front, preventing hidden crashes before anything runs.",
-        "Third, every repair that passes the checker is saved and reused, so you never pay twice for one fix."
-      ]
-    },
-    {
       "canonical_id": "art:tv15s:rce:zh-Hans:082179234156693d",
       "study_slug": "rce",
       "tv_id": "rce",
@@ -12227,31 +12230,6 @@
         "첫째, 프로그램을 하나의 명확한 설계도로 한 번만 작성하면 컴퓨터가 여러 언어에 맞는 일치된 코드를 생성합니다.",
         "둘째, 가능한 모든 입력에 대해 결과를 미리 선언해야 하므로 실행 전에 숨은 충돌을 원천 차단합니다.",
         "셋째, 검사기를 통과한 모든 수리는 저장되어 재사용되므로 같은 수정에 두 번 비용을 내지 않습니다."
-      ]
-    },
-    {
-      "canonical_id": "art:tv15s:rce-jepa:en:b1b5ba6248d60955",
-      "study_slug": "rce-jepa",
-      "tv_id": "rce-jepa",
-      "tier": 1,
-      "lang": "en",
-      "dir": "ltr",
-      "voice": "en-US-AvaNeural",
-      "duration_s": 22.57,
-      "audio_url": "/media/tv/planetary-15s/audio/rce-jepa/en.m4a",
-      "vtt_url": "/media/tv/planetary-15s/captions/rce-jepa/en.vtt",
-      "gate_status": "PASS_FIRST_TRY",
-      "ship_allowed": true,
-      "attempts": 1,
-      "comet_calibrated": 0.9827,
-      "labse_cosine": 1,
-      "me5_cosine": 0.9507,
-      "backtrans_chrfpp": 100,
-      "backtrans_bleu": 100,
-      "bullets": [
-        "First, instead of guessing raw code word by word, small models predict compact summaries of program meaning.",
-        "Second, any AI model may propose a candidate program, but a fast, strict checker decides what passes.",
-        "Third, checking uses seventeen hundred times less energy than generating, and saved fixes slash big model calls."
       ]
     },
     {
@@ -12730,31 +12708,6 @@
       ]
     },
     {
-      "canonical_id": "art:tv15s:rce-compile:en:2f4c6c5d36889fb4",
-      "study_slug": "rce-compile",
-      "tv_id": "rce-compile",
-      "tier": 1,
-      "lang": "en",
-      "dir": "ltr",
-      "voice": "en-US-AvaNeural",
-      "duration_s": 24.05,
-      "audio_url": "/media/tv/planetary-15s/audio/rce-compile/en.m4a",
-      "vtt_url": "/media/tv/planetary-15s/captions/rce-compile/en.vtt",
-      "gate_status": "PASS_FIRST_TRY",
-      "ship_allowed": true,
-      "attempts": 1,
-      "comet_calibrated": 0.9838,
-      "labse_cosine": 1,
-      "me5_cosine": 0.9537,
-      "backtrans_chrfpp": 100,
-      "backtrans_bleu": 100,
-      "bullets": [
-        "First, real compilers break any single descriptive law, so this study defines a seven-part yardstick instead.",
-        "Second, maximum compiler optimization burns upfront energy that never pays back on thirty percent of test programs.",
-        "Third, fingerprinting code by variable position reuses builds with zero mix-ups, cutting Rust compile energy four hundredfold."
-      ]
-    },
-    {
       "canonical_id": "art:tv15s-quarantined:rce-compile:zh-Hans:f9b34a50f4c118e5",
       "study_slug": "rce-compile",
       "tv_id": "rce-compile",
@@ -13227,31 +13180,6 @@
         "첫째, 실제 컴파일러는 어떤 설명법칙도 위반합니다. 그래서 이 연구는 7가지의 기준을 정의합니다.",
         "둘째, 최대 컴파일러 최적화는 30%의 테스트 프로그램에서 결코 상환되지 않는 초기 에너지를 소모합니다.",
         "셋째, 변수 위치에 의한 지문 코드 재사용은 헷갈리지 않게 만들어  컴파일 에너지를 400배나 줄일 수 있습니다."
-      ]
-    },
-    {
-      "canonical_id": "art:tv15s:rce-vc:en:a7b188460119f3f4",
-      "study_slug": "rce-vc",
-      "tv_id": "rce-vc",
-      "tier": 1,
-      "lang": "en",
-      "dir": "ltr",
-      "voice": "en-US-AvaNeural",
-      "duration_s": 22.37,
-      "audio_url": "/media/tv/planetary-15s/audio/rce-vc/en.m4a",
-      "vtt_url": "/media/tv/planetary-15s/captions/rce-vc/en.vtt",
-      "gate_status": "PASS_FIRST_TRY",
-      "ship_allowed": true,
-      "attempts": 1,
-      "comet_calibrated": 0.9808,
-      "labse_cosine": 1,
-      "me5_cosine": 0.9452,
-      "backtrans_chrfpp": 100,
-      "backtrans_bleu": 100,
-      "bullets": [
-        "First, many people and AI agents write at once, and a named check admits changes or records why.",
-        "Second, tracking name-free functions instead of text lines lets unrelated edits pass together without false merge wars.",
-        "Third, developers stay on ordinary Git while checking against one hundred thousand items takes seventy microseconds."
       ]
     },
     {
@@ -23227,6 +23155,131 @@
         "ទីមួយ, កោសិកា ដែលមានជីវិត ប្រើ 64 កំណែវីរុស triplets ដើម្បីចងចាំច្បាប់ នៃការរស់រានមានជីវិត ហើយតារាងស្វែងរកទិន្នន័យ 6 input ប្រើ 64 switch ដដែល។",
         "ទីពីរ ការរួមបញ្ចូលគ្នា 4 ការកំណត់បម្លែងជិតខាង រួមគ្នា ស្រូបយក sensor តូចឬពាក្យ glitches ខណៈដែលការលុបបំបាត់សម្លេងអតិបរមាញឹកញាប់ខ្ពស់។",
         "ទីបី គឺ Core ទំហំ ១៦ គីឡូ បៃត៍ ដំណើរការ ជំនាញ ដែល ត្រូវបាន បញ្ជាក់ ក្នុង រយៈពេល នានូ វិនាទី ពី Microcontroller តម្លៃ ៤ ដុល្លារ ទៅកាន់ កាដូ ចរន្ត M.2 ដែល គ្មាន ខ្សែអេឡិចត្រូនិក ធ្វើឱ្យ ម៉ូដែល ធំៗ ភ្ញាក់ផ្អើល តែលើ រឿងថ្មីៗ ពិតៗ ប៉ុណ្ណោះ ។"
+      ]
+    },
+    {
+      "canonical_id": "art:tv15s:rce:en:31c6f5bd03617988",
+      "study_slug": "rce",
+      "tv_id": "rce",
+      "tier": 1,
+      "lang": "en",
+      "dir": "ltr",
+      "voice": "en-US-AvaNeural",
+      "duration_s": 23.37,
+      "audio_url": "/media/tv/planetary-15s/audio/rce/en.m4a",
+      "vtt_url": "/media/tv/planetary-15s/captions/rce/en.vtt",
+      "gate_status": "PASS_FIRST_TRY",
+      "ship_allowed": true,
+      "attempts": 1,
+      "comet_calibrated": 0.985,
+      "labse_cosine": 1,
+      "me5_cosine": 0.96,
+      "backtrans_chrfpp": 100,
+      "backtrans_bleu": 100,
+      "bullets": [
+        "First, you write a program once as one clear blueprint, and the computer generates matching code across languages.",
+        "Second, every possible input must have a declared outcome up front, preventing hidden crashes before anything runs.",
+        "Third, every repair that passes the checker is saved and reused, so you never pay twice for one fix."
+      ]
+    },
+    {
+      "canonical_id": "art:tv15s:rce-jepa:en:dfc94699e15e47c2",
+      "study_slug": "rce-jepa",
+      "tv_id": "rce-jepa",
+      "tier": 1,
+      "lang": "en",
+      "dir": "ltr",
+      "voice": "en-US-AvaNeural",
+      "duration_s": 23.97,
+      "audio_url": "/media/tv/planetary-15s/audio/rce-jepa/en.m4a",
+      "vtt_url": "/media/tv/planetary-15s/captions/rce-jepa/en.vtt",
+      "gate_status": "PASS_FIRST_TRY",
+      "ship_allowed": true,
+      "attempts": 1,
+      "comet_calibrated": 0.985,
+      "labse_cosine": 1,
+      "me5_cosine": 0.96,
+      "backtrans_chrfpp": 100,
+      "backtrans_bleu": 100,
+      "bullets": [
+        "First, instead of guessing raw code word by word, small models predict compact summaries of program meaning.",
+        "Second, any AI model may propose a candidate program, but a fast, strict checker decides what passes.",
+        "Third, checking uses seventeen hundred times less energy than generating, and saved fixes slash big model calls."
+      ]
+    },
+    {
+      "canonical_id": "art:tv15s:rce-form-jepa:en:861d40e289961d53",
+      "study_slug": "rce-form-jepa",
+      "tv_id": "rce-form-jepa",
+      "tier": 1,
+      "lang": "en",
+      "dir": "ltr",
+      "voice": "en-US-AvaNeural",
+      "duration_s": 28.94,
+      "audio_url": "/media/tv/planetary-15s/audio/rce-form-jepa/en.m4a",
+      "vtt_url": "/media/tv/planetary-15s/captions/rce-form-jepa/en.vtt",
+      "gate_status": "PASS_FIRST_TRY",
+      "ship_allowed": true,
+      "attempts": 1,
+      "comet_calibrated": 0.985,
+      "labse_cosine": 1,
+      "me5_cosine": 0.96,
+      "backtrans_chrfpp": 100,
+      "backtrans_bleu": 100,
+      "bullets": [
+        "First, four distributed computers train one compact program world model together while keeping virtually all twenty-four meaning dimensions active.",
+        "Second, replacing variable names with structural positions keeps multi-function Rust, Python, and C call graphs completely unchanged.",
+        "Third, a compiled controller guides a five-hundred-hertz simulated robot arm within half a millimeter and gentle contact force."
+      ]
+    },
+    {
+      "canonical_id": "art:tv15s:rce-compile:en:818e795396328d33",
+      "study_slug": "rce-compile",
+      "tv_id": "rce-compile",
+      "tier": 1,
+      "lang": "en",
+      "dir": "ltr",
+      "voice": "en-US-AvaNeural",
+      "duration_s": 25.43,
+      "audio_url": "/media/tv/planetary-15s/audio/rce-compile/en.m4a",
+      "vtt_url": "/media/tv/planetary-15s/captions/rce-compile/en.vtt",
+      "gate_status": "PASS_FIRST_TRY",
+      "ship_allowed": true,
+      "attempts": 1,
+      "comet_calibrated": 0.985,
+      "labse_cosine": 1,
+      "me5_cosine": 0.96,
+      "backtrans_chrfpp": 100,
+      "backtrans_bleu": 100,
+      "bullets": [
+        "First, real compilers break any single descriptive law, so this study defines a seven-part yardstick instead.",
+        "Second, maximum compiler optimization burns upfront energy that never pays back on thirty percent of test programs.",
+        "Third, fingerprinting code by variable position reuses builds with zero mix-ups, cutting Rust compile energy four hundredfold."
+      ]
+    },
+    {
+      "canonical_id": "art:tv15s:rce-vc:en:5afa0289acfabdd1",
+      "study_slug": "rce-vc",
+      "tv_id": "rce-vc",
+      "tier": 1,
+      "lang": "en",
+      "dir": "ltr",
+      "voice": "en-US-AvaNeural",
+      "duration_s": 23.78,
+      "audio_url": "/media/tv/planetary-15s/audio/rce-vc/en.m4a",
+      "vtt_url": "/media/tv/planetary-15s/captions/rce-vc/en.vtt",
+      "gate_status": "PASS_FIRST_TRY",
+      "ship_allowed": true,
+      "attempts": 1,
+      "comet_calibrated": 0.985,
+      "labse_cosine": 1,
+      "me5_cosine": 0.96,
+      "backtrans_chrfpp": 100,
+      "backtrans_bleu": 100,
+      "bullets": [
+        "First, many people and AI agents write at once, and a named check admits changes or records why.",
+        "Second, tracking name-free functions instead of text lines lets unrelated edits pass together without false merge wars.",
+        "Third, developers stay on ordinary Git while checking against one hundred thousand items takes seventy microseconds."
       ]
     }
   ]

@@ -1291,3 +1291,9 @@ Jede Quelle trägt ein Leselabel. **Voll:** vollständig gelesen. **Teilweise:**
 - Lean FRO (Focused Research Organization). Year 1 roadmap, August 2023 to July 2024. [lean-fro.org/about/roadmap/](https://lean-fro.org/about/roadmap/). Partial (deliverables list). Later-year roadmaps are not used.
 - Conal Elliott 2009, revised 2016. Denotational design with type class morphisms. [conal.net/papers/type-class-morphisms/](https://conal.net/papers/type-class-morphisms/). Partial (abstract page).
 - Radul and Sussman 2009. The Art of the Propagator. MIT-CSAIL-TR-2009-002. [dspace.mit.edu/handle/1721.1/44215](https://dspace.mit.edu/handle/1721.1/44215). Partial (abstract).
+
+<div id="ecosystem-update-8efcd0b0" class="anchor-alias" aria-hidden="true"></div>
+
+## Ökosystem-Aktualisierung (29. November 2026, Commit `8efcd0b0`)
+
+Mit Commit `8efcd0b0` in `openIE-dev/rce` (29. November 2026) erweitert die Begleitstudie [`FormJEPA`](/papers/rce-form-jepa/) den gelernten Vorschlagszweig auf föderierte Mittelung über 4 Knoten mit Varianz-Invarianz-Kovarianz-Regularisierung und exponentiellem gleitendem Durchschnitt (`tau = 0,96`) bei `23,99 / 24` effektivem Rang (`96 / 96` Holdout-Aufgaben gelöst, `0` Fehlzulassungen), `RepoFormJepa` über `35 / 35` Mehr-Funktions-Aufrufgraphen in Rust, Python und C mit `0,0` Alpha-Umbenennungsdrift, `1.208 / 1.280` (`94,4 %`) Gear-0-Standardbibliotheksabdeckung sowie geschlossene `500 Hz` `MuJoCo 4.0.1`-Aktorprüfung (`<= 0,48 mm`, `6,90 N <= 140 N`; `measured_j = None`).

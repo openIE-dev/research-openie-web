@@ -1,0 +1,30 @@
+{
+  "bundle_uri": "/syndication/tiktok/rce-form-jepa.json",
+  "video_uri": "/media/tv/tiktok/rce-form-jepa-tiktok.mp4",
+  "poster_uri": "/media/tv/tiktok/rce-form-jepa-tiktok.jpg",
+  "vtt_uri": "/media/tv/tiktok/rce-form-jepa-tiktok.vtt",
+  "fallback_video_uri": "/media/tv/films/rce-form-jepa-15s.mp4",
+  "pull_url": "https://research.openie.dev/media/tv/tiktok/rce-form-jepa-tiktok.mp4",
+  "caption_utf16_chars": 910,
+  "caption": "FormJEPA: Non-Collapse Canonical Program World Models (@ 8efcd0b0, 491/491 tests)\n\n4-node FedAvg + VICReg + EMA (tau=0.96) over De Bruijn Forms preserves 23.99/24 latent rank and closes 96/96 holdouts (0 false commits). RepoFormJepa holds 0.0 rename drift across 35/35 Rust/Python/C call graphs (269/269 grammars, 94.4% Gear-0 stdlib), and a 500 Hz MuJoCo 4.0.1 controller passes 4/4 contact runs (<=0.48 mm, 6.90 N <= 140 N ISO/TS 15066).\n\n• Provenance: Signed Provenance · Self-Checked (studio voice is_aigc=true)\n• Telemetry: Deterministic suite & MuJoCo 4.0.1 SiL (measured_j = None; physical shunts open)\n• Paper: https://research.openie.dev/papers/rce-form-jepa/\n• Replicate (@ 8efcd0b0): https://github.com/openIE-dev/rce/commit/8efcd0b079e17e7a7f569815b2f5abf09ebfbb84\n#WorldModels #Compilers #Robotics #FormalVerification #OpenIE · Source sheet: https://research.openie.dev/sourcesheets/rce-form-jepa/",
+  "api_v2_init_payload": {
+    "post_info": {
+      "title": "FormJEPA: Non-Collapse Canonical Program World Models (@ 8efcd0b0, 491/491 tests)\n\n4-node FedAvg + VICReg + EMA (tau=0.96) over De Bruijn Forms preserves 23.99/24 latent rank and closes 96/96 holdouts (0 false commits). RepoFormJepa holds 0.0 rename drift across 35/35 Rust/Python/C call graphs (269/269 grammars, 94.4% Gear-0 stdlib), and a 500 Hz MuJoCo 4.0.1 controller passes 4/4 contact runs (<=0.48 mm, 6.90 N <= 140 N ISO/TS 15066).\n\n• Provenance: Signed Provenance · Self-Checked (studio voice is_aigc=true)\n• Telemetry: Deterministic suite & MuJoCo 4.0.1 SiL (measured_j = None; physical shunts open)\n• Paper: https://research.openie.dev/papers/rce-form-jepa/\n• Replicate (@ 8efcd0b0): https://github.com/openIE-dev/rce/commit/8efcd0b079e17e7a7f569815b2f5abf09ebfbb84\n#WorldModels #Compilers #Robotics #FormalVerification #OpenIE · Source sheet: https://research.openie.dev/sourcesheets/rce-form-jepa/",
+      "privacy_level": "PUBLIC_TO_EVERYONE",
+      "disable_duet": false,
+      "disable_comment": false,
+      "disable_stitch": false,
+      "video_cover_timestamp_ms": 1000,
+      "brand_content_toggle": false,
+      "brand_organic_toggle": false,
+      "is_aigc": true
+    },
+    "source_info": {
+      "source": "PULL_FROM_URL",
+      "video_url": "https://research.openie.dev/media/tv/tiktok/rce-form-jepa-tiktok.mp4"
+    }
+  },
+  "privacy_level": "PUBLIC_TO_EVERYONE",
+  "is_aigc": true,
+  "content_blake3": "b454b7f3dd4831babac6b5cf3013a6959ceb30caaa069ec09c5983448775091a"
+}

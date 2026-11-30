@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "title": "OpenIE Research TV — 9:16 Snackable Vertical Editions",
-  "study_count": 29,
+  "study_count": 30,
   "resolution": "1080x1920",
   "aspect_ratio": "9:16",
   "fps": 60,
@@ -12,8 +12,8 @@
     "y_min": 164,
     "y_max": 1485
   },
-  "total_bytes": 106516981,
-  "total_mb": 101.58,
+  "total_bytes": 112075310,
+  "total_mb": 106.88,
   "studies": [
     {
       "id": "from-ephemeral-inference-to-compiled-agency",
@@ -56,7 +56,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/from-ephemeral-inference-to-compiled-agency-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/from-ephemeral-inference-to-compiled-agency/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/from-ephemeral-inference-to-compiled-agency/"
     },
     {
       "id": "agency",
@@ -96,7 +96,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/agency-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/agency/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/agency/"
     },
     {
       "id": "gates",
@@ -136,7 +136,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/gates-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/gates/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/gates/"
     },
     {
       "id": "deterministic-null",
@@ -176,7 +176,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/deterministic-null-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/deterministic-null/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/deterministic-null/"
     },
     {
       "id": "satb-harness",
@@ -216,7 +216,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/satb-harness-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/satb-harness/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/satb-harness/"
     },
     {
       "id": "time-as-an-index",
@@ -256,7 +256,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/time-as-an-index-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/time-as-an-index/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/time-as-an-index/"
     },
     {
       "id": "communication-avalanche",
@@ -296,7 +296,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/communication-avalanche-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/communication-avalanche/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/communication-avalanche/"
     },
     {
       "id": "lut-adapt",
@@ -336,7 +336,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/lut-adapt-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/lut-adapt/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/lut-adapt/"
     },
     {
       "id": "satiation",
@@ -376,7 +376,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/satiation-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/satiation/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/satiation/"
     },
     {
       "id": "rce",
@@ -388,12 +388,12 @@
       "video_url": "/media/tv/tiktok/rce-tiktok.mp4",
       "poster_url": "/media/tv/tiktok/rce-tiktok.jpg",
       "vtt_url": "/media/tv/tiktok/rce-tiktok.vtt",
-      "duration_s": 21.73,
-      "bytes": 3305402,
-      "sha256": "22bceef6ca5e6b386c8157d77d982ec84719b5a760fcebf57e997f2bebe8cc98",
-      "blake3": "3e607b941842239ee0e00cb8215bb792073b14a5b7b1387c9d4bde7e99b93e07",
-      "hook_headline": "The Reality Code Engine · 2,221 Checks, 0 Failures · 49 mJ per Check",
-      "headline_metric": "2,221 Checks, 0 Failures · 49 mJ per Check",
+      "duration_s": 24.48,
+      "bytes": 3494340,
+      "sha256": "c969f6b73168b1181880b97582ff686acdd09a4859f6f3600aec360f637fa654",
+      "blake3": "3594acb356a4aa4a80de4f792302000d36a90e8ac82bc9b94ff7d56f3920f9a9",
+      "hook_headline": "The Reality Code Engine · 269/269 Grammars · 5,393 Proofs · 49 mJ Check",
+      "headline_metric": "269/269 Grammars · 5,393 Proofs · 49 mJ Check",
       "plain_bullets": [
         "You write a program once in one clear blueprint, and the computer generates matching code in many languages.",
         "Every possible input must have a declared outcome up front, leaving nowhere for silent crashes to hide.",
@@ -401,10 +401,10 @@
       ],
       "energy_tier": "Chip Energy Counter",
       "energy_disclosure": "Built-in Apple M5 Max chip counter (49.04 mJ per check); no wall power meter used.",
-      "tiktok_caption": "The Reality Code Engine - 2,221 Checks, 0 Failures · 49 mJ per Check\n\n1) You write a program once in one clear blueprint, and the computer generates matching code in many languages.\n2) Every possible input must have a declared outcome up front, leaving nowhere for silent crashes to hide.\n3) Once a repair passes every check, the engine saves and reuses it so nobody pays twice for one bug.\n\nEnergy (Chip Energy Counter): Built-in Apple M5 Max chip counter (49.04 mJ per check); no wall power meter used.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai · Source sheet: https://research.openie.dev/sourcesheets/rce/",
+      "tiktok_caption": "The Reality Code Engine - 269/269 Grammars · 5,393 Proofs · 49 mJ Check\n\n1) You write a program once in one clear blueprint, and the computer generates matching code in many languages.\n2) Every possible input must have a declared outcome up front, leaving nowhere for silent crashes to hide.\n3) Once a repair passes every check, the engine saves and reuses it so nobody pays twice for one bug.\n\nEnergy (Chip Energy Counter): Built-in Apple M5 Max chip counter (49.04 mJ per check); no wall power meter used.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai · Source sheet: https://research.openie.dev/sourcesheets/rce/",
       "tiktok_api_v2_init_payload": {
         "post_info": {
-          "title": "The Reality Code Engine - 2,221 Checks, 0 Failures · 49 mJ per Check\n\n1) You write a program once in one clear blueprint, and the computer generates matching code in many languages.\n2) Every possible input must have a declared outcome up front, leaving nowhere for silent crashes to hide.\n3) Once a repair passes every check, the engine saves and reuses it so nobody pays twice for one bug.\n\nEnergy (Chip Energy Counter): Built-in Apple M5 Max chip counter (49.04 mJ per check); no wall power meter used.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai · Source sheet: https://research.openie.dev/sourcesheets/rce/",
+          "title": "The Reality Code Engine - 269/269 Grammars · 5,393 Proofs · 49 mJ Check\n\n1) You write a program once in one clear blueprint, and the computer generates matching code in many languages.\n2) Every possible input must have a declared outcome up front, leaving nowhere for silent crashes to hide.\n3) Once a repair passes every check, the engine saves and reuses it so nobody pays twice for one bug.\n\nEnergy (Chip Energy Counter): Built-in Apple M5 Max chip counter (49.04 mJ per check); no wall power meter used.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai",
           "privacy_level": "PUBLIC_TO_EVERYONE",
           "disable_duet": false,
           "disable_comment": false,
@@ -416,7 +416,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/rce-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/rce/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/rce/"
     },
     {
       "id": "rce-jepa",
@@ -428,12 +428,12 @@
       "video_url": "/media/tv/tiktok/rce-jepa-tiktok.mp4",
       "poster_url": "/media/tv/tiktok/rce-jepa-tiktok.jpg",
       "vtt_url": "/media/tv/tiktok/rce-jepa-tiktok.vtt",
-      "duration_s": 22.8,
-      "bytes": 3444811,
-      "sha256": "df20c31e8401cb6c0b7c4625f220918e5edb921df1d042dfa6ee361268cad61b",
-      "blake3": "9b23e20c2ac961976c7196b9defa106a53d348093f3fa9575ac52e1e11900bdc",
-      "hook_headline": "RCE-JEPA · 40/40 Hard Tasks Solved · 16.7x Fewer Big Calls",
-      "headline_metric": "40/40 Hard Tasks Solved · 16.7x Fewer Big Calls",
+      "duration_s": 26.5,
+      "bytes": 3833347,
+      "sha256": "819409f5d46bcdaae7fbdac0bed8c67bd35b092b6038fdb2ff33169436804fc2",
+      "blake3": "be86b3bb361870c40b67ed1a64ed7a6d5a1a6e9a3e2a462107c3268981633811",
+      "hook_headline": "RCE-JEPA · 40/40 Closed · 23.99/24 Federated Rank · 16.7x Cut",
+      "headline_metric": "40/40 Closed · 23.99/24 Federated Rank · 16.7x Cut",
       "plain_bullets": [
         "Instead of guessing raw code word by word, small models predict compact summaries of program meaning.",
         "Any AI model may propose a candidate program, but a fast, strict checker alone decides what passes.",
@@ -441,10 +441,10 @@
       ],
       "energy_tier": "Chip Energy Counter",
       "energy_disclosure": "Apple M5 Max and Linux chip counters only; cloud and wall power not measured.",
-      "tiktok_caption": "RCE-JEPA - 40/40 Hard Tasks Solved · 16.7x Fewer Big Calls\n\n1) Instead of guessing raw code word by word, small models predict compact summaries of program meaning.\n2) Any AI model may propose a candidate program, but a fast, strict checker alone decides what passes.\n3) Checking costs over seventeen hundred times less energy than generating, and saved fixes cut big AI calls sixteenfold.\n\nEnergy (Chip Energy Counter): Apple M5 Max and Linux chip counters only; cloud and wall power not measured.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai · Source sheet: https://research.openie.dev/sourcesheets/rce-jepa/",
+      "tiktok_caption": "RCE-JEPA - 40/40 Closed · 23.99/24 Federated Rank · 16.7x Cut\n\n1) Instead of guessing raw code word by word, small models predict compact summaries of program meaning.\n2) Any AI model may propose a candidate program, but a fast, strict checker alone decides what passes.\n3) Checking costs over seventeen hundred times less energy than generating, and saved fixes cut big AI calls sixteenfold.\n\nEnergy (Chip Energy Counter): Apple M5 Max and Linux chip counters only; cloud and wall power not measured.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai · Source sheet: https://research.openie.dev/sourcesheets/rce-jepa/",
       "tiktok_api_v2_init_payload": {
         "post_info": {
-          "title": "RCE-JEPA - 40/40 Hard Tasks Solved · 16.7x Fewer Big Calls\n\n1) Instead of guessing raw code word by word, small models predict compact summaries of program meaning.\n2) Any AI model may propose a candidate program, but a fast, strict checker alone decides what passes.\n3) Checking costs over seventeen hundred times less energy than generating, and saved fixes cut big AI calls sixteenfold.\n\nEnergy (Chip Energy Counter): Apple M5 Max and Linux chip counters only; cloud and wall power not measured.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai · Source sheet: https://research.openie.dev/sourcesheets/rce-jepa/",
+          "title": "RCE-JEPA - 40/40 Closed · 23.99/24 Federated Rank · 16.7x Cut\n\n1) Instead of guessing raw code word by word, small models predict compact summaries of program meaning.\n2) Any AI model may propose a candidate program, but a fast, strict checker alone decides what passes.\n3) Checking costs over seventeen hundred times less energy than generating, and saved fixes cut big AI calls sixteenfold.\n\nEnergy (Chip Energy Counter): Apple M5 Max and Linux chip counters only; cloud and wall power not measured.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai",
           "privacy_level": "PUBLIC_TO_EVERYONE",
           "disable_duet": false,
           "disable_comment": false,
@@ -456,7 +456,47 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/rce-jepa-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/rce-jepa/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/rce-jepa/"
+    },
+    {
+      "id": "rce-form-jepa",
+      "short_title": "FormJEPA World Models",
+      "title": "FormJEPA: Non-Collapse Canonical Program World Models, Federated Training, and Closed-Loop Actuator Verification",
+      "category": "Reality Code Engine",
+      "paper_url": "/papers/rce-form-jepa/",
+      "narrator_name": "Hari",
+      "video_url": "/media/tv/tiktok/rce-form-jepa-tiktok.mp4",
+      "poster_url": "/media/tv/tiktok/rce-form-jepa-tiktok.jpg",
+      "vtt_url": "/media/tv/tiktok/rce-form-jepa-tiktok.vtt",
+      "duration_s": 26.88,
+      "bytes": 4671391,
+      "sha256": "41d4684f0db78cbce0913b61bb031557d4f1f578e9b5824f223c3c54b17964fa",
+      "blake3": "d904c621645aa2a7a6b8fbe53f68fbd9148f91e05da06153879f3c24c7c90736",
+      "hook_headline": "FormJEPA World Models · 23.99/24 Rank · 96/96 Holdouts · 6.90 N @ 500 Hz",
+      "headline_metric": "23.99/24 Rank · 96/96 Holdouts · 6.90 N @ 500 Hz",
+      "plain_bullets": [
+        "Four distributed computers train one compact program world model together without collapsing its twenty-four meaning dimensions.",
+        "Numbering variables and helper functions by structural position keeps thirty-five Rust, Python, and C call graphs invariant under renaming.",
+        "A compiled safety controller runs at five hundred hertz in physics simulation, holding contact force twenty times below human-safety limits."
+      ],
+      "energy_tier": "Deterministic Suite",
+      "energy_disclosure": "Deterministic 491-test suite and MuJoCo 4.0.1 physics simulation; no hardware power shunt attached.",
+      "tiktok_caption": "FormJEPA World Models - 23.99/24 Rank · 96/96 Holdouts · 6.90 N @ 500 Hz\n\n1) Four distributed computers train one compact program world model together without collapsing its twenty-four meaning dimensions.\n2) Numbering variables and helper functions by structural position keeps thirty-five Rust, Python, and C call graphs invariant under renaming.\n3) A compiled safety controller runs at five hundred hertz in physics simulation, holding contact force twenty times below human-safety limits.\n\nEnergy (Deterministic Suite): Deterministic 491-test suite and MuJoCo 4.0.1 physics simulation; no hardware power shunt attached.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai · Source sheet: https://research.openie.dev/sourcesheets/rce-form-jepa/",
+      "tiktok_api_v2_init_payload": {
+        "post_info": {
+          "title": "FormJEPA World Models - 23.99/24 Rank · 96/96 Holdouts · 6.90 N @ 500 Hz\n\n1) Four distributed computers train one compact program world model together without collapsing its twenty-four meaning dimensions.\n2) Numbering variables and helper functions by structural position keeps thirty-five Rust, Python, and C call graphs invariant under renaming.\n3) A compiled safety controller runs at five hundred hertz in physics simulation, holding contact force twenty times below human-safety limits.\n\nEnergy (Deterministic Suite): Deterministic 491-test suite and MuJoCo 4.0.1 physics simulation; no hardware power shunt attached.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai",
+          "privacy_level": "PUBLIC_TO_EVERYONE",
+          "disable_duet": false,
+          "disable_comment": false,
+          "disable_stitch": false,
+          "video_cover_timestamp_ms": 1500
+        },
+        "source_info": {
+          "source": "PULL_FROM_URL",
+          "video_url": "https://research.openie.dev/media/tv/tiktok/rce-form-jepa-tiktok.mp4"
+        }
+      },
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/rce-form-jepa/"
     },
     {
       "id": "rce-compile",
@@ -468,12 +508,12 @@
       "video_url": "/media/tv/tiktok/rce-compile-tiktok.mp4",
       "poster_url": "/media/tv/tiktok/rce-compile-tiktok.jpg",
       "vtt_url": "/media/tv/tiktok/rce-compile-tiktok.vtt",
-      "duration_s": 23.37,
-      "bytes": 3559860,
-      "sha256": "47779677ab851ea4e26a8a353fd81f668870a1b8431b7c0b303d3a84c6916a0e",
-      "blake3": "5a00aee499368e32344a359f9f20bdc4de137221ff5c0a53918ddab338f9c0f0",
-      "hook_headline": "RCE Compile · 448.5x Rebuild Energy Cut · 0/500 Mix-Ups",
-      "headline_metric": "448.5x Rebuild Energy Cut · 0/500 Mix-Ups",
+      "duration_s": 27.7,
+      "bytes": 3957203,
+      "sha256": "af540f9dfed3296f40a8ae78393202bff7f97b346107c7ea660467ea57534e26",
+      "blake3": "f9c6d2906ffb616f3cd40a6a5620d51f73489393b43b6a70d904790baf2b1174",
+      "hook_headline": "RCE Compile · 3 Native Targets · 448.5x Cache Save · 0/500 Mix-Ups",
+      "headline_metric": "3 Native Targets · 448.5x Cache Save · 0/500 Mix-Ups",
       "plain_bullets": [
         "Real compilers break any single descriptive law, so this study establishes a seven-part yardstick to measure them.",
         "Maximum compiler optimization burns upfront chip energy that never pays back on up to thirty percent of programs.",
@@ -481,10 +521,10 @@
       ],
       "energy_tier": "Chip Energy Counter",
       "energy_disclosure": "Built-in Linux chip energy counters across 300 builds; no wall power meter used.",
-      "tiktok_caption": "RCE Compile - 448.5x Rebuild Energy Cut · 0/500 Mix-Ups\n\n1) Real compilers break any single descriptive law, so this study establishes a seven-part yardstick to measure them.\n2) Maximum compiler optimization burns upfront chip energy that never pays back on up to thirty percent of programs.\n3) Fingerprinting code by variable position reuses compiled builds safely, cutting warm Rust compile energy over four hundred times.\n\nEnergy (Chip Energy Counter): Built-in Linux chip energy counters across 300 builds; no wall power meter used.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai · Source sheet: https://research.openie.dev/sourcesheets/rce-compile/",
+      "tiktok_caption": "RCE Compile - 3 Native Targets · 448.5x Cache Save · 0/500 Mix-Ups\n\n1) Real compilers break any single descriptive law, so this study establishes a seven-part yardstick to measure them.\n2) Maximum compiler optimization burns upfront chip energy that never pays back on up to thirty percent of programs.\n3) Fingerprinting code by variable position reuses compiled builds safely, cutting warm Rust compile energy over four hundred times.\n\nEnergy (Chip Energy Counter): Built-in Linux chip energy counters across 300 builds; no wall power meter used.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai · Source sheet: https://research.openie.dev/sourcesheets/rce-compile/",
       "tiktok_api_v2_init_payload": {
         "post_info": {
-          "title": "RCE Compile - 448.5x Rebuild Energy Cut · 0/500 Mix-Ups\n\n1) Real compilers break any single descriptive law, so this study establishes a seven-part yardstick to measure them.\n2) Maximum compiler optimization burns upfront chip energy that never pays back on up to thirty percent of programs.\n3) Fingerprinting code by variable position reuses compiled builds safely, cutting warm Rust compile energy over four hundred times.\n\nEnergy (Chip Energy Counter): Built-in Linux chip energy counters across 300 builds; no wall power meter used.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai · Source sheet: https://research.openie.dev/sourcesheets/rce-compile/",
+          "title": "RCE Compile - 3 Native Targets · 448.5x Cache Save · 0/500 Mix-Ups\n\n1) Real compilers break any single descriptive law, so this study establishes a seven-part yardstick to measure them.\n2) Maximum compiler optimization burns upfront chip energy that never pays back on up to thirty percent of programs.\n3) Fingerprinting code by variable position reuses compiled builds safely, cutting warm Rust compile energy over four hundred times.\n\nEnergy (Chip Energy Counter): Built-in Linux chip energy counters across 300 builds; no wall power meter used.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai",
           "privacy_level": "PUBLIC_TO_EVERYONE",
           "disable_duet": false,
           "disable_comment": false,
@@ -496,7 +536,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/rce-compile-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/rce-compile/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/rce-compile/"
     },
     {
       "id": "rce-vc",
@@ -508,23 +548,23 @@
       "video_url": "/media/tv/tiktok/rce-vc-tiktok.mp4",
       "poster_url": "/media/tv/tiktok/rce-vc-tiktok.jpg",
       "vtt_url": "/media/tv/tiktok/rce-vc-tiktok.vtt",
-      "duration_s": 23.4,
-      "bytes": 3532749,
-      "sha256": "1d71495ddac8a5881cfc8c6a673acb67c2e2d780fe18b1bc48c2900505f1f1fe",
-      "blake3": "3e67c68953b68ac1e538950fe3c6ca1a5eed91d014ddd041efa3640ab8979ad3",
-      "hook_headline": "RCE-VC · 70 µs & 317 µJ Admission @ 100,000 Items",
-      "headline_metric": "70 µs & 317 µJ Admission @ 100,000 Items",
+      "duration_s": 23.6,
+      "bytes": 3444870,
+      "sha256": "2e3aa3d2c4247cbf2d1e6c2544ffd2b07ce79dd75d0040473c052d7b4e1ee297",
+      "blake3": "44fd2aa2fcffcd453447272062b9b771f6f760cc030fcbacfb1aaf567c63dad3",
+      "hook_headline": "RCE-VC · 70 µs @ 100k Items · 35/35 Zero-Drift Call Graphs",
+      "headline_metric": "70 µs @ 100k Items · 35/35 Zero-Drift Call Graphs",
       "plain_bullets": [
         "Many people and AI agents can submit code at once, and a named check admits changes or records why not.",
         "Tracking code by name-free functions instead of text lines lets unrelated edits land together without pointless merge wars.",
         "Developers keep using ordinary Git while admission against one hundred thousand items finishes in about seventy microseconds."
       ],
       "energy_tier": "Chip Energy Counter",
-      "energy_disclosure": "Apple M5 Max chip counter (317–365 µJ) plus stated table; no wall power meter.",
-      "tiktok_caption": "RCE-VC - 70 µs & 317 µJ Admission @ 100,000 Items\n\n1) Many people and AI agents can submit code at once, and a named check admits changes or records why not.\n2) Tracking code by name-free functions instead of text lines lets unrelated edits land together without pointless merge wars.\n3) Developers keep using ordinary Git while admission against one hundred thousand items finishes in about seventy microseconds.\n\nEnergy (Chip Energy Counter): Apple M5 Max chip counter (317-365 µJ) plus stated table; no wall power meter.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai · Source sheet: https://research.openie.dev/sourcesheets/rce-vc/",
+      "energy_disclosure": "Apple M5 Max chip counter (317 to 365 µJ) plus stated table; no wall power meter.",
+      "tiktok_caption": "RCE-VC - 70 µs @ 100k Items · 35/35 Zero-Drift Call Graphs\n\n1) Many people and AI agents can submit code at once, and a named check admits changes or records why not.\n2) Tracking code by name-free functions instead of text lines lets unrelated edits land together without pointless merge wars.\n3) Developers keep using ordinary Git while admission against one hundred thousand items finishes in about seventy microseconds.\n\nEnergy (Chip Energy Counter): Apple M5 Max chip counter (317 to 365 µJ) plus stated table; no wall power meter.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai · Source sheet: https://research.openie.dev/sourcesheets/rce-vc/",
       "tiktok_api_v2_init_payload": {
         "post_info": {
-          "title": "RCE-VC - 70 µs & 317 µJ Admission @ 100,000 Items\n\n1) Many people and AI agents can submit code at once, and a named check admits changes or records why not.\n2) Tracking code by name-free functions instead of text lines lets unrelated edits land together without pointless merge wars.\n3) Developers keep using ordinary Git while admission against one hundred thousand items finishes in about seventy microseconds.\n\nEnergy (Chip Energy Counter): Apple M5 Max chip counter (317-365 µJ) plus stated table; no wall power meter.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai · Source sheet: https://research.openie.dev/sourcesheets/rce-vc/",
+          "title": "RCE-VC - 70 µs @ 100k Items · 35/35 Zero-Drift Call Graphs\n\n1) Many people and AI agents can submit code at once, and a named check admits changes or records why not.\n2) Tracking code by name-free functions instead of text lines lets unrelated edits land together without pointless merge wars.\n3) Developers keep using ordinary Git while admission against one hundred thousand items finishes in about seventy microseconds.\n\nEnergy (Chip Energy Counter): Apple M5 Max chip counter (317 to 365 µJ) plus stated table; no wall power meter.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai",
           "privacy_level": "PUBLIC_TO_EVERYONE",
           "disable_duet": false,
           "disable_comment": false,
@@ -536,7 +576,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/rce-vc-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/rce-vc/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/rce-vc/"
     },
     {
       "id": "game-engines",
@@ -576,7 +616,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/game-engines-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/game-engines/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/game-engines/"
     },
     {
       "id": "three-body",
@@ -616,7 +656,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/three-body-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/three-body/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/three-body/"
     },
     {
       "id": "ai-reads-human",
@@ -656,7 +696,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/ai-reads-human-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/ai-reads-human/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/ai-reads-human/"
     },
     {
       "id": "spellcheck",
@@ -696,7 +736,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/spellcheck-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/spellcheck/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/spellcheck/"
     },
     {
       "id": "ai-coding-market",
@@ -736,7 +776,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/ai-coding-market-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/ai-coding-market/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/ai-coding-market/"
     },
     {
       "id": "interface-economics",
@@ -776,7 +816,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/interface-economics-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/interface-economics/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/interface-economics/"
     },
     {
       "id": "mei",
@@ -816,7 +856,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/mei-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/mei/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/mei/"
     },
     {
       "id": "jouleos",
@@ -856,7 +896,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/jouleos-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/jouleos/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/jouleos/"
     },
     {
       "id": "latency",
@@ -896,7 +936,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/latency-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/latency/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/latency/"
     },
     {
       "id": "eco-avalanche",
@@ -936,7 +976,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/eco-avalanche-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/eco-avalanche/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/eco-avalanche/"
     },
     {
       "id": "eco-stack",
@@ -976,7 +1016,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/eco-stack-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/eco-stack/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/eco-stack/"
     },
     {
       "id": "eco-compute",
@@ -1016,7 +1056,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/eco-compute-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/eco-compute/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/eco-compute/"
     },
     {
       "id": "eco-synthesis",
@@ -1056,7 +1096,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/eco-synthesis-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/eco-synthesis/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/eco-synthesis/"
     },
     {
       "id": "eco-knowledge",
@@ -1096,7 +1136,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/eco-knowledge-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/eco-knowledge/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/eco-knowledge/"
     },
     {
       "id": "eco-database",
@@ -1136,7 +1176,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/eco-database-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/eco-database/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/eco-database/"
     },
     {
       "id": "lut6-codon-nucleus",
@@ -1176,7 +1216,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/lut6-codon-nucleus-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/lut6-codon-nucleus/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/lut6-codon-nucleus/"
     }
   ],
   "source_sheets_wired": true

@@ -38,13 +38,13 @@ const syn = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/syndication-cat
 const concepts = JSON.parse(fs.readFileSync(path.join(ROOT, 'public/glossary/concepts.json'), 'utf8'));
 
 if (cov.schema_version !== '1.0.0') errs.push(`coverage.json schema_version expected "1.0.0", got "${cov.schema_version}"`);
-if (cov.studies_count !== tv.studies.length || cov.studies_count !== 29) {
+if (cov.studies_count !== tv.studies.length || cov.studies_count !== 30) {
   errs.push(`coverage.json studies_count (${cov.studies_count}) mismatches tv-catalog (${tv.studies.length})`);
 }
-if (cov.horizontal_films_count !== 116 || cov.vertical_films_count !== 29 || cov.total_films_count !== 145) {
-  errs.push(`coverage.json film counts expected 116 + 29 = 145, got ${cov.horizontal_films_count} + ${cov.vertical_films_count} = ${cov.total_films_count}`);
+if (cov.horizontal_films_count !== 120 || cov.vertical_films_count !== 30 || cov.total_films_count !== 150) {
+  errs.push(`coverage.json film counts expected 120 + 30 = 150, got ${cov.horizontal_films_count} + ${cov.vertical_films_count} = ${cov.total_films_count}`);
 }
-if (cov.radio_episodes_count !== rf.episodes.length || cov.radio_episodes_count !== 17) {
+if (cov.radio_episodes_count !== rf.episodes.length || cov.radio_episodes_count !== 18) {
   errs.push(`coverage.json radio_episodes_count (${cov.radio_episodes_count}) mismatches radio-feed (${rf.episodes.length})`);
 }
 if (cov.tiers?.T0?.count !== 12 || cov.tiers?.T1?.count !== 19 || cov.tiers?.Sign?.count !== 5) {
@@ -71,7 +71,7 @@ for (const c of concepts.hasDefinedTerm || []) {
   }
 }
 
-// Verify all 29 [G0-G12] source sheets + TikTok captions
+// Verify all 30 [G0-G12] source sheets + TikTok captions
 for (const st of tv.studies) {
   const ssPath = path.join(ROOT, 'public/sourcesheets', `${st.id}.json`);
   if (!fs.existsSync(ssPath)) {
@@ -139,8 +139,8 @@ for (const f of uiFiles) {
 const distTranscripts = path.join(ROOT, 'dist/transcripts');
 if (fs.existsSync(distTranscripts)) {
   const trHtmls = walkFiles(distTranscripts, /\.html$/);
-  if (trHtmls.length < 47) {
-    errs.push(`dist/transcripts expected >= 47 HTML pages (index + 29 TV + 17 Radio), found ${trHtmls.length}`);
+  if (trHtmls.length < 49) {
+    errs.push(`dist/transcripts expected >= 49 HTML pages (index + 30 TV + 18 Radio), found ${trHtmls.length}`);
   }
   for (const tf of trHtmls) {
     const html = fs.readFileSync(tf, 'utf8');
@@ -153,5 +153,5 @@ if (fs.existsSync(distTranscripts)) {
 if (errs.length) fail(errs);
 console.log(
   `coverage lint: CLEAN (${cov.studies_count} studies, ${cov.total_films_count} films, ${cov.radio_episodes_count} radio episodes, ` +
-  `${cov.totals.voiced_15s_languages_count} voiced / ${cov.spoken_selector_codes_count} selector langs, 29 [G0-G12] source sheets, 38 Mulberry+Tawasol concepts)`
+  `${cov.totals.voiced_15s_languages_count} voiced / ${cov.spoken_selector_codes_count} selector langs, 30 [G0-G12] source sheets, 38 Mulberry+Tawasol concepts)`
 );

@@ -124,7 +124,7 @@
     "orthogonality_invariant": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered",
     "study_primary_evidence_class": "reported_j",
     "study_energy_tier_label": "Chip Energy Counter",
-    "study_energy_disclosure": "Apple M5 Max chip counter (317–365 µJ) plus stated table; no wall power meter.",
+    "study_energy_disclosure": "Apple M5 Max chip counter (317 to 365 µJ) plus stated table; no wall power meter.",
     "media_local_pipeline_j_per_min": 794.21,
     "media_local_pipeline_kv260_net_j_per_min": 213.67,
     "media_lowbw_15s_mp4_thor_ina3221_j_per_min": 109.41,
@@ -164,7 +164,7 @@
     },
     {
       "claim_id": "RCE_VC_METRIC",
-      "statement": "Headline outcome: 70 µs & 317 µJ Admission @ 100,000 Items (Apple M5 Max chip counter (317–365 µJ) plus stated table; no wall power meter.)",
+      "statement": "Headline outcome: 70 µs @ 100k Items · 35/35 Zero-Drift Call Graphs (Apple M5 Max chip counter (317 to 365 µJ) plus stated table; no wall power meter.)",
       "paper_section": "1. What the reference is, and what it is not",
       "figure_or_table": "3D Studio Cutaway (03_rce_state_polyhedron) & Data Receipts",
       "evidence_class": "reported_j",
@@ -175,7 +175,7 @@
     "15s": {
       "sha256": "a7012e77512f9fa00df6310014c36004bf22573443d84a580d020b36a769ede2",
       "blake3_hex": "f0f7519ccaf4097a7911fbb73316f19ef384b34cedd9ca61372f601dbf9e4048",
-      "duration_s": 23.4,
+      "duration_s": 23.65,
       "word_count": 51,
       "video_url": "/media/tv/films/rce-vc-15s.mp4",
       "vtt_url": "/media/tv/captions/rce-vc-15s.vtt",
@@ -207,7 +207,7 @@
     "45s": {
       "sha256": "e0907a58bb6d62dd96c42da0b4422f4e36d5257c6e90ce76aa06544449127a99",
       "blake3_hex": "e798b78a5c1efd7f607ee164b405a75a9625b04f7302370d34ce0c9e4ca34a14",
-      "duration_s": 49.17,
+      "duration_s": 49.15,
       "word_count": 109,
       "video_url": "/media/tv/films/rce-vc-45s.mp4",
       "vtt_url": "/media/tv/captions/rce-vc-45s.vtt",
@@ -240,7 +240,7 @@
     "90s": {
       "sha256": "6c1fee9f32a64913486cf8318fa093e2e1f90c7293c7b93e8093cc54829d3db8",
       "blake3_hex": "009cba88fa2cd19c0c489543547552b22d2f8c94dfede28905a2c0eda8d84e9b",
-      "duration_s": 87.6,
+      "duration_s": 87.52,
       "word_count": 196,
       "video_url": "/media/tv/films/rce-vc-90s.mp4",
       "vtt_url": "/media/tv/captions/rce-vc-90s.vtt",
@@ -271,10 +271,10 @@
       ]
     },
     "180s": {
-      "sha256": "94ccd3075f166ec247ed24778bf99e663c399a23bf2a164dde75251e3f131876",
-      "blake3_hex": "24eca99012646713c46d0b11b6e0113e149e72763b6e585376e43ca2cb4576c5",
-      "duration_s": 178.53,
-      "word_count": 396,
+      "sha256": "4f724445a09dbe98901f2d33a0cb1288012f6479989aefe1a4d672ad6980e8f0",
+      "blake3_hex": "00cd74e007c36641b99fd76ef97a4bbc819a7d77b2c1d530980ea4e90416befa",
+      "duration_s": 180.47,
+      "word_count": 404,
       "video_url": "/media/tv/films/rce-vc-180s.mp4",
       "vtt_url": "/media/tv/captions/rce-vc-180s.vtt",
       "iso24495_checks": {
@@ -420,8 +420,8 @@
       "energy_class": "unmetered",
       "licence": "CC-BY-4.0",
       "variant_doi": "10.5281/zenodo.openie.rce-vc.15s.en",
-      "blake3_hex": "0a7a3615082b8f9de31604f3365dcd492d6e172bc8f39f65e416ae507eadae8a",
-      "ed25519_signature": "5dca97e513ff3681e7c90c7a3906854501d3c27cd117aca5666acffb6b0443a236d5018c967aed8f89c212f2a5334f38a4bf9ecdaf1a9c40a2cce1046bb7ce0f",
+      "blake3_hex": "01989de02be1b31306547b03b708a6eb3a36ec5fde42f93c5deae36b4d55f94a",
+      "ed25519_signature": "06f038abc30fe86d550a2d192415943a2ea285fadace77c297a40dbc0c012b1c9b147dd89fd77772506ce60175fc77706f539463f0fe11d30751e7107e672c09",
       "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
     },
     {
@@ -456,8 +456,8 @@
       "energy_class": "unmetered",
       "licence": "CC-BY-4.0",
       "variant_doi": "10.5281/zenodo.openie.rce-vc.45s.en",
-      "blake3_hex": "556aee78da775413447f41d71460e05cfa748ebc0a1f851b0e8c17f6b110d67d",
-      "ed25519_signature": "eae5be7ca0aa8d14ae9f83638a6fc441fa09c98460c46855ce31a4b55aaec4761bc14fccce62f40b2ed1261753519b854902ca648ac27bf8443ff3832619ac0d",
+      "blake3_hex": "debd3aba0cfb41bae222c00abb2e4b269755c4cec91377fd6b5a7ae2e3aea7d4",
+      "ed25519_signature": "3ed8046824f6e18a044e0ecc737ab2c399b9658890d9f879338014ccfef0f2942e05d3a31387fafdc188d06a4866ddaf3136caefa2197d91f049bfacfa2a310a",
       "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
     },
     {
@@ -492,8 +492,8 @@
       "energy_class": "unmetered",
       "licence": "CC-BY-4.0",
       "variant_doi": "10.5281/zenodo.openie.rce-vc.90s.en",
-      "blake3_hex": "bb68d1c7975b236e7f154dae274be0a879bd66ebbd5fa8b8fb3c4e451055006f",
-      "ed25519_signature": "f21d74f64b6f7ccf6035df26d345e16b8590829b8eb116535b8a0f6c383914e1bce2396576e2facf967ef81f96fda0510fcdc0eb782256e68aa5427089d1e600",
+      "blake3_hex": "8d4da855b222052a44c281dd054d8bc7573430ad486d2a490cabdb2a68c5926d",
+      "ed25519_signature": "5bd01afae79aa8b4d08419671dd084223f7d4ac94a7705be818231ed2c2fa579c9cd2a5df8f24cbc8f6db74c7975d8718dfb09b7ca38caf773ad08b79d418405",
       "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
     },
     {
@@ -528,8 +528,8 @@
       "energy_class": "unmetered",
       "licence": "CC-BY-4.0",
       "variant_doi": "10.5281/zenodo.openie.rce-vc.180s.en",
-      "blake3_hex": "b1822971413cd22fbab9257834f6d4c0298c8c01714058d42aa68208ad9020ba",
-      "ed25519_signature": "51a1b7c9bcbe373f566547700d20d77ecd577cab5b3855d835d974d9a4a328f0d934116afc326a26a93eac59c2ae1b90f456e497c49cab396b1e2a2aa1ad0807",
+      "blake3_hex": "2d61b44c23a694071a9cecc2ba4acfa96df024dc1382ea16d15677d228bf474c",
+      "ed25519_signature": "8c28329f080edfeb5c4428503739bf859cd101349c68ea830944e84bdca902a50c31879921f2102f15ced8ed74e292c0207a73b28592a25e120da33a72f8270c",
       "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
     },
     {
@@ -562,8 +562,8 @@
       "energy_class": "measured_j",
       "licence": "CC-BY-4.0",
       "variant_doi": "10.5281/zenodo.openie.rce-vc.tiktok.en",
-      "blake3_hex": "3e67c68953b68ac1e538950fe3c6ca1a5eed91d014ddd041efa3640ab8979ad3",
-      "ed25519_signature": "e486c3fbdc005d2135646f2945f479213d30c1b51a78f350fc9a0a04516efcb590a640f8bd2db696dcb2bf5473c0496f3567dddc6505026c3b1b7820bb794d09",
+      "blake3_hex": "44fd2aa2fcffcd453447272062b9b771f6f760cc030fcbacfb1aaf567c63dad3",
+      "ed25519_signature": "c4ecfacc0392bd7f799d5fa9384f11ef9cde65e89944dd6c26e563a4df9de82f22e862c39a4fc6b696d0f0a48d8f4a3f29cac7df1ca5c883a367b18c13619d0c",
       "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
     },
     {
@@ -596,8 +596,8 @@
       "energy_class": "measured_j",
       "licence": "CC-BY-4.0",
       "variant_doi": "10.5281/zenodo.openie.rce-vc.15s-ad.en",
-      "blake3_hex": "091facf2e150af354337749b374adc90c22209feba7cd41c539d2deb9b376e39",
-      "ed25519_signature": "35e9dc56598e77988f8d1cb345b77cd70e27a68ec68e98e949c5271a167395e05fe1bfb1fbcc9f4c6e91526f57d1cfc15ea33fd51d21775cad83fa4e0bfb180c",
+      "blake3_hex": "cf4938a5deb69bec5e97acabcc88e8d05102f0f3ab4344ce6e1afcf02d6ea347",
+      "ed25519_signature": "b0218ec5ac052f3fc1e22a68f304cc20d81280679fbefad45ffdb09e5baca3eef57e00360a07eab751176b957f493f8efae51135a433f5413830229426951304",
       "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
     },
     {
@@ -625,7 +625,7 @@
       "labse_cosine": 1,
       "me5_cosine": 0.9452,
       "backtrans_chrfpp": 100,
-      "comet_calibrated": 0.9808,
+      "comet_calibrated": 0.985,
       "numbers_exact": true,
       "lufs": -16.2,
       "wcag_checks": {
@@ -2653,8 +2653,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "e34a9b7523365fc65f78e270b362c7b1a8b40c00cdfa5c3b669c5616bd59cafa",
-    "ed25519_signature": "e9bb659b92cb123fea13ba4f38f00e8bfe9b77ae48ea6d2a1812749e320034a0dfa71e693c3b6d8af71dead4f998beee01545dcc7b416a984459bd972214420b",
+    "blake3_hex": "7dcd7e94dfd2146f207be0f45454dc22e4581d406b31570f0cc4a2a636c9db2e",
+    "ed25519_signature": "fb1b5db37605f0db72739c4afe90db54539d7543e0f8bef308dbbcfb2f4614a6ba047c465a07fd846777739b47c15d49ec31a2a5cbf50c74446f46d15d9e520a",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

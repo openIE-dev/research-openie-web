@@ -1330,3 +1330,9 @@ $$\dim(P) = |\{\mathrm{beh}_P(s) : s \in \mathrm{reach}(P)\}|,$$
 [226] Open Interface Engineering, "Exact-proposer ladder on real defects: registered run," `rce/bench/ladder/real-defects/`, openIE-dev/openie-research-experiments: registration committed before the run at `64e70389`, results at `00e3b005` (pull request #22); ladder openIE-dev/rce `7dc4eded`. https://github.com/openIE-dev/openie-research-experiments/tree/main/rce/bench/ladder/real-defects
 
 [227] Open Interface Engineering, "Exact-proposer ladder with renames: registered run," `rce/bench/ladder/rung-e/`, openIE-dev/openie-research-experiments: registration committed before the run at `be5f370d`, results at `3a5227c2`, merged at `f76ba9d8` (pull request #23); ladder openIE-dev/rce `8a5d90ea`. https://github.com/openIE-dev/openie-research-experiments/tree/f76ba9d8d02d57b773afbf105333417d55f72e2c/rce/bench/ladder/rung-e
+
+<div id="ecosystem-update-8efcd0b0" class="anchor-alias" aria-hidden="true"></div>
+
+## تحديث المنظومة (29 نوفمبر 2026، الإيداع `8efcd0b0`)
+
+عند الإيداع العلني `8efcd0b0` في مستودع `openIE-dev/rce` (نجاح `491` من أصل `491` اختبارا)، تحقق جميع قواعد كوكبة اللغات البالغ عددها `269 / 269` ([`/constellation/`](/constellation/)) تحويلا ذهابا وإيابا بدقة قانونية قدرها `100.0%`، ويغطي المنفذ الحتمي داخل العملية `1,208` من أصل `1,280` دالة قياسية (`94.4%`) عند المستوى الصفري، ويصدر المصرف السيادي الخالي من LLVM ملفات تنفيذية أصلية لمعماريات `x86-64` و`aarch64` و`wasm32` مع أربع شذرات تكافؤ قابلة للحسم، كما تثبت الدراسة المرافقة [`FormJEPA`](/papers/rce-form-jepa/) التدريب الفيدرالي عبر 4 عقد (رتبة فعلية `23.99 / 24`، وقبول `96 / 96` مهمة محتجزة دون أي قبول خاطئ، وترميز `35 / 35` مخطط استدعاء في Rust وPython وC بانحراف `0.0` عند إعادة التسمية)، وتجتاز حلقة التحكم المغلقة في `MuJoCo 4.0.1` بتردد `500 Hz` جميع التجارب الأربع (`<= 0.48 mm`، وقوة تلامس `6.90 N <= 140 N`؛ مع بقاء `measured_j = None`).

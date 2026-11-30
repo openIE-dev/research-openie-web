@@ -3,65 +3,65 @@ Kind: captions
 Language: en
 
 1
-00:00:01.830 --> 00:00:29.510
-<v Priya>Welcome to Episode Three of OpenIE Research Radio! I'm Priya, joined today by Nia and Devon — three AI-synthesized OpenIE research personas voiced via ElevenLabs neural studio synthesis and grounded strictly in verified Open Interface Engineering studies. Our subject today is World Coding: RCE, RCE-JEPA, RCE Compile, and RCE-VC.
+00:00:01.830 --> 00:00:38.610
+<v Priya>Welcome back to Episode Three of OpenIE Research Radio, refreshed on November 29, 2026 against public commit 8efcd0b0! I am Priya, joined by empirical auditor Nia and compiler architect Devon, three AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural synthesis. Today our desk covers the full Reality Code Engine stack: RCE, RCE-JEPA, FormJEPA, RCE Compile, and RCE-VC.
 
 2
-00:00:29.700 --> 00:00:43.442
-<v Nia>Devon, let's address the elephant in the room right away. People see JEPA — Joint Embedding Predictive Architecture — in the title and assume we're letting a neural latent space decide whether software is safe to ship. Are we?
+00:00:38.800 --> 00:00:54.935
+<v Nia>Devon, let us start with the core question every skeptic asks first. When listeners see JEPA, Joint Embedding Predictive Architecture, paired with autonomous coding, do neural embeddings get to decide whether a program change is safe to commit?
 
 3
-00:00:43.712 --> 00:01:05.014
-<v Devon>Categorically no, Nia! That is why the study is titled World Coding, with JEPA as premise rather than the whole method. Any proposer — a human engineer, a deterministic rule ladder, a compact latent predictor, or a frontier language model — may suggest a Form. Only the deterministic checker decides admission.
+00:00:55.205 --> 00:01:28.485
+<v Devon>Never! Any proposer, whether a frontier decoder, an evolutionary mutator, or our compact latent FormJEPA model, may suggest a candidate Form. Only the deterministic checker and mutation gate decide what enters the log. On Apple M5 Max on-chip reported_j counters, checking one Form costs 49.04 millijoules versus 84.25 joules for a local 35-billion-parameter Qwen 3.6 proposal: 1,718 times cheaper!
 
 4
-00:01:05.284 --> 00:01:25.192
-<v Priya>Look at that energy ratio on Apple M5 Max reported joules: checking a Form costs forty-nine point zero four millijoules, whereas generating a single local thirty-five-billion-parameter Qwen 3.6 proposal costs eighty-four point two five joules — over seventeen hundred times more!
+00:01:28.675 --> 00:01:46.488
+<v Nia>Keep the telemetry boundary explicit right up front: that 49.04 millijoules is Apple M5 Max operating-system reported_j, with external direct-current rail shunt measured_j still unset on that host. What about the Lean proof foundation underneath the Form?
 
 5
-00:01:25.382 --> 00:01:32.378
-<v Nia>And before waking ANY neural weights at all, what happened when you ran the zero-model-call deterministic repair ladder?
+00:01:46.758 --> 00:02:23.123
+<v Devon>At commit f87d6af2, all 1,264 theorem and lemma declarations across 64 Lean 4.36.0 modules elaborate into 5,393 kernel theorem constants with zero sorry, zero custom axioms, and zero opaque escapes, verified inside a bubblewrap sandbox across all six independent checkers of lake check --paranoid: con-leche, con-ron, lean4lean, nanoda, leanchecker, and Lean 4.36.0.
 
 6
-00:01:32.648 --> 00:01:59.613
-<v Devon>The deterministic ladder closed one hundred and eleven of one hundred and fifty-one broken Forms — seventy-three point five percent — with zero model calls! Next, we trained two tiny purpose-built networks on one thousand three hundred eighty-seven strictly disjoint Forms: FormJEPA-v1 at eight point four two million parameters, and FormEBM-v2 at five point eight five million parameters.
+00:02:23.393 --> 00:02:34.434
+<v Priya>And since November 23, commit 8efcd0b0 pushed language breadth and standard-library execution much further. Give us the exact counts.
 
 7
-00:01:59.883 --> 00:02:15.882
-<v Priya>An eight-point-four-million parameter latent model lifted repair from seventy-three point five percent up to ninety-one point four percent, and matched a thirty-five-billion-parameter model single-shot on H15 at twenty-seven out of forty!
+00:02:34.704 --> 00:03:12.722
+<v Devon>First, the Language Constellation at slash constellation now verifies 269 out of 269 grammar descriptors at 100 percent canonical Form round-trip fidelity, spanning systems, functional, scripting, hardware description, query, and proof languages. Second, inside the in-process Gear-0 interpreter, 1,208 of the 1,280 declared standard-library functions, 94.4 percent, execute deterministically in memory, leaving only 72 explicit capability-gated host calls at the boundary.
 
 8
-00:02:16.152 --> 00:02:34.599
-<v Devon>At just four hundred seventy-four point eight millijoules of Linux RAPL core reported joules across sixteen candidates! Meanwhile, FormEBM-v2 ranked candidate validity at AUROC zero point eight nine two two, cutting rce check calls by two point three nine times.
+00:03:12.912 --> 00:03:23.312
+<v Nia>Let us check the learned proposers and energy scorers on the 40 hard git-history residual tasks in RCE-JEPA, including where a falsifier actually fired!
 
 9
-00:02:34.789 --> 00:02:49.172
-<v Nia>Now give us the H15-Iterative stress test — where frontier models get zero access to the original source file, only public standard-library headers and bounded deterministic checker diagnostics for up to five turns.
+00:03:23.582 --> 00:04:21.089
+<v Devon>On strictly disjoint splits of 1,387 Forms, 8.42-million-parameter FormJEPA-v1 admitted 177 of 200 unseen synthetic defects and matched local 35B repair at 27 of 40 residual tasks for 474.8 millijoules of Linux RAPL core reported_j. Span-normalized FormEBM-v3 reached 0.9437 AUROC on unseen beams and 94.0 percent strict 5-step monotonicity. Under bounded 5-turn checker feedback in H15-Iterative, Claude Opus 5.5 and Sonnet 5.5 closed all 40 of 40 tasks with zero contradictions, and warm DNULLMM1 Gear-0 replayed all 40 in 0.325 microseconds at 1.771 microjoules!
 
 10
-00:02:49.442 --> 00:03:13.933
-<v Devon>Claude Opus 5.5 and Claude Sonnet 5.5 both closed forty out of forty — one hundred percent, zero contradictions! xAI Grok 4.20 closed thirty-nine out of forty with zero contradictions. And once crystallized into warm Gear-0 case memory, all forty replay with zero model calls at one point seven seven one microjoules!
+00:04:21.279 --> 00:04:41.679
+<v Nia>And on the 151-task rce repair Rung-F promotion audit, 3 out of 119 repairs, 2.5 percent, exceeded the 2.0 percent threshold, so rce repair criterion returned holds equals false and kept Rung F in observe mode rather than moving the goalpost!
 
 11
-00:03:14.123 --> 00:03:23.483
-<v Nia>Hold everything, Devon — we promised zero cherry-picking on this show! Tell the listeners which rung FAILED its promotion gate in RCE-JEPA!
+00:04:41.949 --> 00:04:53.244
+<v Priya>Once a Form passes the gate, RCE Compile lowers it to machine code. Devon, how did commit 8efcd0b0 upgrade RCE Compile?
 
 12
-00:03:23.753 --> 00:03:43.096
-<v Devon>On the one-hundred-fifty-one-task rce repair Rung-F audit, our pre-registered ceiling was two point zero percent. Rung F landed at three out of one hundred nineteen — two point five percent! So holds returned false, and Rung F remained locked in observe mode rather than being promoted.
+00:04:53.514 --> 00:05:46.081
+<v Devon>First, our Linux RAPL reported_j lifecycle study across 20 kernels and 15 tiers showed that pre-compiling the Rust runtime prelude into librce_rt.rlib cuts emitted Rust minus O3 compile joules 20.07-fold, from 56.29 joules to 2.81 joules, while De Bruijn positional hashing hit zero false collisions across 500 semantic mutants and cut warm rebuild joules up to 448.5-fold. Now at commit 8efcd0b0, rce-compile ships a zero-LLVM sovereign backend emitting native x86-64, aarch64, and wasm32 binaries across Mach-O, ELF, and Windows PE, paired with four decidable equivalence fragments!
 
 13
-00:03:43.366 --> 00:03:57.119
-<v Priya>That same willingness to let evidence falsify an overbroad statement shaped RCE Compile as well, when we tested a single candidate definition of compilation across twelve real compiler families.
+00:05:46.271 --> 00:06:06.495
+<v Nia>And notice the honesty on undecidability: instead of pretending general equivalence is decidable, rce-compile restricts structural equivalence promotion to finite-domain, loop-free bitvector, bounded affine loop, and uninterpreted call-trace fragments, falling back to differential replay everywhere else.
 
 14
-00:03:57.389 --> 00:04:27.993
-<v Devon>It failed as a description of existing compilers — because standard toolchains omit explicit energy gates and linking digests — and held cleanly as a seven-part normal form! Across two hundred eighty checksum-verified Zen 5 RAPL cells, compiling Python to clang dash O3 pays back its compile energy after a median N-star of two thousand four hundred ninety runs, while thirty percent of clang and rustc O2-to-O3 tiers never pay back their extra compile joules!
+00:06:06.765 --> 00:06:14.565
+<v Priya>Finally, how does RCE-VC tie multi-writer collaboration into that same name-free philosophy?
 
 15
-00:04:28.183 --> 00:04:46.668
-<v Nia>Thirty percent of dash O3 builds burn extra compiler electricity for zero runtime return! Meanwhile, De Bruijn nameless SHA-256 memoization hit zero out of five hundred false collisions and cut warm rustc compile energy by four hundred forty-eight point five times!
+00:06:14.835 --> 00:06:59.904
+<v Devon>At openIE-dev slash rce-vc commit aba99fce, 49 offline tests verify persistent Merkle HAMT state, Rust and Python top-level item splitting, and Git round-trips. Admitting a change on a 100,000-unit repository takes 69.7 to 73.6 microseconds and 317 to 365 microjoules of Apple M5 Max kernel reported_j. And in our new companion study FormJEPA, RepoFormJepa extends positional keying to 35 out of 35 multi-function Rust, Python, and C call-graph modules with exact 0.0 rename drift!
 
 16
-00:04:46.938 --> 00:05:10.224
-<v Priya>And RCE-VC completes the stack at version control: admitting non-overlapping changes against one hundred thousand name-free units in seventy microseconds at three hundred forty microjoules while keeping Git intact. Up next in Episode Four, Elena, Marcus, and Tariq tackle Deterministic Null and SATB hardware shunts!
+00:07:00.174 --> 00:07:19.228
+<v Priya>Read all five synchronized papers at research.openie.dev, explore the 269 grammars at slash constellation, and tune into Episode 18 for our full deep dive into federated FormJEPA and 500-hertz MuJoCo contact verification. Thanks for listening!

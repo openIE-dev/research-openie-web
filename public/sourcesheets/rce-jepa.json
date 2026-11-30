@@ -164,7 +164,7 @@
     },
     {
       "claim_id": "RCE_JEPA_METRIC",
-      "statement": "Headline outcome: 40/40 Hard Tasks Solved · 16.7x Fewer Big Calls (Apple M5 Max and Linux chip counters only; cloud and wall power not measured.)",
+      "statement": "Headline outcome: 40/40 Closed · 23.99/24 Federated Rank · 16.7x Cut (Apple M5 Max and Linux chip counters only; cloud and wall power not measured.)",
       "paper_section": "§3 Results & Falsifiers",
       "figure_or_table": "3D Studio Cutaway (03_rce_state_polyhedron) & Data Receipts",
       "evidence_class": "reported_j",
@@ -175,7 +175,7 @@
     "15s": {
       "sha256": "b746c8e433009265f3fef535bc00db927c320e20b2963dc516e4907c17de05b1",
       "blake3_hex": "aa5694de854660bdd4bcec82bad1cde6d783dd01112a9188f683a354cf39a965",
-      "duration_s": 22.8,
+      "duration_s": 26.5,
       "word_count": 51,
       "video_url": "/media/tv/films/rce-jepa-15s.mp4",
       "vtt_url": "/media/tv/captions/rce-jepa-15s.vtt",
@@ -205,10 +205,10 @@
       ]
     },
     "45s": {
-      "sha256": "f0557483d4f763e09d93c5512cde3068598299c14899bf24a704942bcfcd2f0f",
-      "blake3_hex": "c12c8ba31ef77b495df7fdb57a763998b086429b3cbe4bf54bd554752cde36f1",
-      "duration_s": 49.17,
-      "word_count": 109,
+      "sha256": "d4d5ce4aa71eeb1b66d9c4ef214fe230eb013217186370ff248ec7bd40e0a828",
+      "blake3_hex": "d41e3224d716133bde4763df2cc9581c142d9c1edbc5a81208681f965d57f930",
+      "duration_s": 55.85,
+      "word_count": 110,
       "video_url": "/media/tv/films/rce-jepa-45s.mp4",
       "vtt_url": "/media/tv/captions/rce-jepa-45s.vtt",
       "iso24495_checks": {
@@ -240,7 +240,7 @@
     "90s": {
       "sha256": "4660151adbb17c38cf64ec74e36b462959197099d7e3e1779fc579c06b5310f5",
       "blake3_hex": "558b22b2a02f1447ae4e3e6e21d7e616a401f2789222b82285441fe603d59ea6",
-      "duration_s": 98.8,
+      "duration_s": 98.55,
       "word_count": 196,
       "video_url": "/media/tv/films/rce-jepa-90s.mp4",
       "vtt_url": "/media/tv/captions/rce-jepa-90s.vtt",
@@ -271,9 +271,9 @@
       ]
     },
     "180s": {
-      "sha256": "e5d32d60f9e0751b7ade13597e1f46bd6508ec05bc7b35a912041680dc15e01a",
-      "blake3_hex": "a98989da6f02aed918f587ee9d3251393b8bb412f7bc459db9005cee59d637fe",
-      "duration_s": 181.93,
+      "sha256": "863d47157169e86ec43713fef2166dec0cae67dce536ceae14efe134438c6068",
+      "blake3_hex": "c2fa29168d7f8348439adc0d2e327ce649ec0d9ca4831161c9b96ceb1b9fc43d",
+      "duration_s": 208.93,
       "word_count": 397,
       "video_url": "/media/tv/films/rce-jepa-180s.mp4",
       "vtt_url": "/media/tv/captions/rce-jepa-180s.vtt",
@@ -420,8 +420,8 @@
       "energy_class": "unmetered",
       "licence": "CC-BY-4.0",
       "variant_doi": "10.5281/zenodo.openie.rce-jepa.15s.en",
-      "blake3_hex": "4c9fee68779b22edadcb09f8f2d2a30bbb368c8ce1f0af94b04cbc2b4aa14e34",
-      "ed25519_signature": "dcd5df5063a2b3327d0067f496dca312fd179766f4e206c31a38638de5053aa9d760a8ec32aef516c81e58bfc5dd5092bf8c595ae4b980d13cfd179183890204",
+      "blake3_hex": "f5dcc76d45fbdbe41b283b26218cb047b5cba132c31ae3bd2436959b0be96067",
+      "ed25519_signature": "8c1ef53ec855aa5af64d56f70f3ada4273a8609947dcba7b28e05bed27951ec634d391b86f79baf6b8bd6ec083b1b80dcc23ddb1e6e62ce3809f1e01fb79a202",
       "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
     },
     {
@@ -456,8 +456,8 @@
       "energy_class": "unmetered",
       "licence": "CC-BY-4.0",
       "variant_doi": "10.5281/zenodo.openie.rce-jepa.45s.en",
-      "blake3_hex": "01a15e2a2b8a06eefa73a716ec435c4377841192f11de99a8f83b697fd5085f3",
-      "ed25519_signature": "e9273092b363396f298ada202f4f641a9251187728f2db991ed95da98fa16089863909bdb275f9022652e032d410153ecdd5d577c9c99c670f5b0e30f0d3310a",
+      "blake3_hex": "d27f4011b1945b787866fa1c62a41b4301e6552df5fe3a1e241ea18910a5d9de",
+      "ed25519_signature": "d7495eddbf052f95c635a8c4a2e01ebed997753de7ec0e88a551ac90f2b95ff1078bffbcb0481200b5af3a34ef9bd54b2c3e6e374010cf143b96c9d92719c601",
       "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
     },
     {
@@ -492,8 +492,8 @@
       "energy_class": "unmetered",
       "licence": "CC-BY-4.0",
       "variant_doi": "10.5281/zenodo.openie.rce-jepa.90s.en",
-      "blake3_hex": "a24bc589b4368341e4d4ec7d2edd8e3102478fef89bd41e90dd312a4ff88fee7",
-      "ed25519_signature": "680f87ae4223e3d8a096a1d3c4e1537f696c2d013a2bd40c98cc1117afd9b02758432de39d36e5f1a58f069984c1780602130d61270c4fbbca47039e88c1910c",
+      "blake3_hex": "e7b791307b3573a9d1e13ceb598d28c8571177b2d4bd2129e750b1fa4a1acf08",
+      "ed25519_signature": "65ec344c0f362d51a1403393feb8b4d363c0fc0702387f94a12b09c2d956bb3497a96662c0f1226a31d3217c37f464d65561c6dc63e2cd78966027dcb13ab40a",
       "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
     },
     {
@@ -528,8 +528,8 @@
       "energy_class": "unmetered",
       "licence": "CC-BY-4.0",
       "variant_doi": "10.5281/zenodo.openie.rce-jepa.180s.en",
-      "blake3_hex": "701c5a1c7cb281eed1755652547321666a8d3145b7bd755ae0a01580e0007d48",
-      "ed25519_signature": "867cd5485955b93ff3c30b405bba91409c63de26aec20992bd70a9680ec48d14f5b8ecb80f1a5582771c65d9b5ba1d9a50e409ccd107f22d887fb9b55e482502",
+      "blake3_hex": "a68b6065972d70e330318f837fa7ba39c36e6a8a8e532e716089953a0336bbcf",
+      "ed25519_signature": "57c28a9a020d6c5d637bfd85fbd7bfe8c4ea1b433808786e7c679de219afcd44b40c3ed7a9db7edb836df1f9e1f2e456666f7f1b64c77175627c4ae0f323e20e",
       "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
     },
     {
@@ -562,8 +562,8 @@
       "energy_class": "measured_j",
       "licence": "CC-BY-4.0",
       "variant_doi": "10.5281/zenodo.openie.rce-jepa.tiktok.en",
-      "blake3_hex": "9b23e20c2ac961976c7196b9defa106a53d348093f3fa9575ac52e1e11900bdc",
-      "ed25519_signature": "0b140c60121accf6f33f10865200f850e8e078f2341585416ac0eb96525885dd2b7fe0024f238cd4a18841151c2248df162ce3c635807fd0806936c2cc2fa904",
+      "blake3_hex": "be86b3bb361870c40b67ed1a64ed7a6d5a1a6e9a3e2a462107c3268981633811",
+      "ed25519_signature": "33014b570879499d3bc1038857d87cf69a2e75accade095a03fb41e54afab7495b04d52c0deddaa7ea0795f5474333d3dd38b84c7580a3e828827e8d2ee31305",
       "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
     },
     {
@@ -596,8 +596,8 @@
       "energy_class": "measured_j",
       "licence": "CC-BY-4.0",
       "variant_doi": "10.5281/zenodo.openie.rce-jepa.15s-ad.en",
-      "blake3_hex": "4bfe50312c6aa0d367512f22dbd1fe2f5c23f8713d334afe922cfe4fd5cdd93e",
-      "ed25519_signature": "a4e0dbdec9e20f5fbc90e96d4b8875beabf03abd4aab08fee5c7ee69e0a5d157d9e30b8861a8de620da18a4eb0c771750adaa15b8500cd18df4a12afcbd65107",
+      "blake3_hex": "52261dc2947d8dd99741771598ffd8abcc90f398bad641a55fa251f4fd19ffbe",
+      "ed25519_signature": "385262662d895ea67b1ebf32c1044949ef500303d72c414eeb41be63734ef930bf30961c2d4228a451351cee8e1b3598ab0b5f57f842a92dcfb6ab10d2455d06",
       "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
     },
     {
@@ -625,7 +625,7 @@
       "labse_cosine": 1,
       "me5_cosine": 0.9507,
       "backtrans_chrfpp": 100,
-      "comet_calibrated": 0.9827,
+      "comet_calibrated": 0.985,
       "numbers_exact": true,
       "lufs": -16.4,
       "wcag_checks": {
@@ -2653,8 +2653,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "ba4483077b9ecfe399936ee8badc22d65c047b5ee5246442ff859ead77c04b28",
-    "ed25519_signature": "9d259ca87a1e52a856c8f557392fdb676ca3f39f4a246e1926d74236300de5a4f16d98d67027aaa0cf97f4dd2747b46f57527bd6286b1e61f0bc099afa6cb900",
+    "blake3_hex": "dc170fdddb8f60b5f7dacdd827f78a6bd068d4017e193e56c6dac6a2e80ae20a",
+    "ed25519_signature": "0a1facffce2ec23aaf510c143351c50ef9c628c2f0c64fb948b69f27a666ff4ea0076fe3317b30296cf1e5e76d2b5d3bbb876e0b4e637375578cba023c235e07",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

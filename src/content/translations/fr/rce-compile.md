@@ -729,3 +729,9 @@ Chaque entrée fournit la marque de preuve indiquant comment la source a été v
 <li id="ref-86">[86] Apache TVM, "TIRx," TVM blog, 22 June 2026. <a href="https://tvm.apache.org/2026/06/22/tirx">https://tvm.apache.org/2026/06/22/tirx</a> Seen only as a search-result snippet or secondary summary [S]. The page could not be reached; no benchmark figure was visible.</li>
 <li id="ref-87">[87] Hazy Research, "Retire the Abstractions," 5 August 2026. <a href="https://hazyresearch.stanford.edu/blog/2026-08-05-retire-the-abstractions">https://hazyresearch.stanford.edu/blog/2026-08-05-retire-the-abstractions</a> Seen only as a search-result snippet or secondary summary [S].</li>
 </ol>
+
+<div id="ecosystem-update-8efcd0b0" class="anchor-alias" aria-hidden="true"></div>
+
+## Mise à jour de l'écosystème (29 novembre 2026, commit `8efcd0b0`)
+
+Au commit `8efcd0b0` de `openIE-dev/rce` (29 novembre 2026), `rce-compile` ajoute une émission binaire souveraine sans LLVM vers `x86-64` (`Mach-O`, `ELF`), `aarch64` (`Mach-O`, `ELF`, `PE`) et `wasm32` (`9 / 9` vérifications d'optimisation avancée), quatre fragments décidables d'équivalence bornée, l'exécution déterministe en mémoire de `1 208 / 1 280` (`94,4 %`) fonctions standard, et le hachage positionnel De Bruijn de `35 / 35` graphes d'appels multi-fonctions ([`FormJEPA`](/papers/rce-form-jepa/) ; `board_metered = false`, `measured_j = None`).

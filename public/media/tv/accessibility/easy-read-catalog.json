@@ -1,13 +1,13 @@
 {
   "schema": "openie.accessibility.easy_read.v1",
   "version": "2.0.0",
-  "updated": "2026-11-26",
+  "updated": "2026-11-29",
   "license": "https://creativecommons.org/publicdomain/zero/1.0/",
   "spdx_license": "CC0-1.0",
   "wcag_conformance": "WCAG 2.2 Level AA",
-  "study_count": 29,
-  "audio_described_flagship_count": 29,
-  "audio_described_study_count": 29,
+  "study_count": 30,
+  "audio_described_flagship_count": 30,
+  "audio_described_study_count": 30,
   "concepts_anchor_url": "/glossary/concepts.json",
   "studies": [
     {
@@ -454,46 +454,46 @@
     {
       "study_id": "rce",
       "flagship_slug": "rce",
-      "canonical_id": "art:easyread:rce:93c2c5aa27286d52",
+      "canonical_id": "art:easyread:rce:1ac4333724d6f47f",
       "short_title": "The Reality Code Engine",
-      "easy_title": "One Clear Blueprint for Many Code Languages",
+      "easy_title": "The Reality Code Engine: Three Plain Takeaways",
       "category": "Reality Code Engine",
       "reading_level": "Easy Read · One Idea Per Sentence · Zero Unexplained Acronyms",
       "wcag_level": "WCAG 2.2 AA",
       "license": "https://creativecommons.org/publicdomain/zero/1.0/",
       "symbol_tags": [
         {
-          "unicode": "📐",
-          "core_word": "plan",
-          "label": "Write one blueprint"
+          "unicode": "🧩",
+          "core_word": "blueprint",
+          "label": "Canonical program structure"
         },
         {
           "unicode": "🛡️",
-          "core_word": "safe",
-          "label": "No hidden crashes"
+          "core_word": "verify",
+          "label": "Exact deterministic gate"
         },
         {
-          "unicode": "♻️",
-          "core_word": "reuse",
-          "label": "Save every repair"
+          "unicode": "⚡",
+          "core_word": "energy",
+          "label": "Chip Energy Counter"
         }
       ],
       "one_idea_sentences": [
-        "This study is about one clear blueprint for many code languages.",
+        "This study explains The Reality Code Engine in clear, everyday words.",
         "You write a program once in one clear blueprint, and the computer generates matching code in many languages.",
         "Every possible input must have a declared outcome up front, leaving nowhere for silent crashes to hide.",
         "Once a repair passes every check, the engine saves and reuses it so nobody pays twice for one bug.",
-        "Key result: 2,221 Checks, 0 Failures · 49 mJ per Check.",
-        "Built-in computer chip counters recorded the energy used."
+        "Key result: 269/269 Grammars · 5,393 Proofs · 49 mJ Check.",
+        "Built-in Apple M5 Max chip counter (49.04 mJ per check); no wall power meter used."
       ],
       "plain_bullets": [
         "You write a program once in one clear blueprint, and the computer generates matching code in many languages.",
         "Every possible input must have a declared outcome up front, leaving nowhere for silent crashes to hide.",
         "Once a repair passes every check, the engine saves and reuses it so nobody pays twice for one bug."
       ],
-      "energy_plain_note": "Built-in computer chip counters recorded the energy used.",
+      "energy_plain_note": "Built-in Apple M5 Max chip counter (49.04 mJ per check); no wall power meter used.",
       "links": {
-        "tv_15s": "/tv/?study=rce",
+        "tv_15s": "/tv/?study=rce&tier=15s",
         "paper_url": "/papers/rce/",
         "figures_url": "/figures/rce/intent-entropy.svg",
         "audio_description_vtt": "/media/tv/accessibility/rce-15s.ad.vtt",
@@ -503,46 +503,46 @@
     {
       "study_id": "rce-jepa",
       "flagship_slug": "rce-jepa",
-      "canonical_id": "art:easyread:rce-jepa:117cbf1c2feafdde",
+      "canonical_id": "art:easyread:rce-jepa:5459751b0692d620",
       "short_title": "RCE-JEPA",
-      "easy_title": "Predict Program Meaning, Let the Checker Decide",
+      "easy_title": "RCE-JEPA: Three Plain Takeaways",
       "category": "Reality Code Engine",
       "reading_level": "Easy Read · One Idea Per Sentence · Zero Unexplained Acronyms",
       "wcag_level": "WCAG 2.2 AA",
       "license": "https://creativecommons.org/publicdomain/zero/1.0/",
       "symbol_tags": [
         {
-          "unicode": "🧠",
-          "core_word": "meaning",
-          "label": "Predict compact meaning"
+          "unicode": "🧩",
+          "core_word": "blueprint",
+          "label": "Canonical program structure"
         },
         {
-          "unicode": "✅",
-          "core_word": "checker",
-          "label": "Strict checker decides"
+          "unicode": "🛡️",
+          "core_word": "verify",
+          "label": "Exact deterministic gate"
         },
         {
           "unicode": "⚡",
-          "core_word": "save",
-          "label": "Fewer giant AI calls"
+          "core_word": "energy",
+          "label": "Chip Energy Counter"
         }
       ],
       "one_idea_sentences": [
-        "This study is about predict program meaning, let the checker decide.",
+        "This study explains RCE-JEPA in clear, everyday words.",
         "Instead of guessing raw code word by word, small models predict compact summaries of program meaning.",
         "Any AI model may propose a candidate program, but a fast, strict checker alone decides what passes.",
         "Checking costs over seventeen hundred times less energy than generating, and saved fixes cut big AI calls sixteenfold.",
-        "Key result: 40/40 Hard Tasks Solved · 16.7x Fewer Big Calls.",
-        "Built-in computer chip counters recorded the energy used."
+        "Key result: 40/40 Closed · 23.99/24 Federated Rank · 16.7x Cut.",
+        "Apple M5 Max and Linux chip counters only; cloud and wall power not measured."
       ],
       "plain_bullets": [
         "Instead of guessing raw code word by word, small models predict compact summaries of program meaning.",
         "Any AI model may propose a candidate program, but a fast, strict checker alone decides what passes.",
         "Checking costs over seventeen hundred times less energy than generating, and saved fixes cut big AI calls sixteenfold."
       ],
-      "energy_plain_note": "Built-in computer chip counters recorded the energy used.",
+      "energy_plain_note": "Apple M5 Max and Linux chip counters only; cloud and wall power not measured.",
       "links": {
-        "tv_15s": "/tv/?study=rce-jepa",
+        "tv_15s": "/tv/?study=rce-jepa&tier=15s",
         "paper_url": "/papers/rce-jepa/",
         "figures_url": "/living/rce-jepa/",
         "audio_description_vtt": "/media/tv/accessibility/rce-jepa-15s.ad.vtt",
@@ -550,48 +550,97 @@
       }
     },
     {
-      "study_id": "rce-compile",
-      "flagship_slug": "rce-compile",
-      "canonical_id": "art:easyread:rce-compile:64bbd3ab7fe35a24",
-      "short_title": "RCE Compile",
-      "easy_title": "When Heavy Code Optimization Wastes Power",
+      "study_id": "rce-form-jepa",
+      "flagship_slug": "rce-form-jepa",
+      "canonical_id": "art:easyread:rce-form-jepa:8a2ebaedafa17b20",
+      "short_title": "FormJEPA World Models",
+      "easy_title": "FormJEPA World Models: Three Plain Takeaways",
       "category": "Reality Code Engine",
       "reading_level": "Easy Read · One Idea Per Sentence · Zero Unexplained Acronyms",
       "wcag_level": "WCAG 2.2 AA",
       "license": "https://creativecommons.org/publicdomain/zero/1.0/",
       "symbol_tags": [
         {
-          "unicode": "⚖️",
-          "core_word": "payback",
-          "label": "Check if build power pays back"
+          "unicode": "🧩",
+          "core_word": "blueprint",
+          "label": "Canonical program structure"
         },
         {
-          "unicode": "🔢",
-          "core_word": "position",
-          "label": "Match code by position"
+          "unicode": "🛡️",
+          "core_word": "verify",
+          "label": "Exact deterministic gate"
         },
         {
-          "unicode": "♻️",
-          "core_word": "cache",
-          "label": "Reuse warm builds"
+          "unicode": "⚡",
+          "core_word": "energy",
+          "label": "Deterministic Suite"
         }
       ],
       "one_idea_sentences": [
-        "This study is about when heavy code optimization wastes power.",
+        "This study explains FormJEPA World Models in clear, everyday words.",
+        "Four distributed computers train one compact program world model together without collapsing its twenty-four meaning dimensions.",
+        "Numbering variables and helper functions by structural position keeps thirty-five Rust, Python, and C call graphs invariant under renaming.",
+        "A compiled safety controller runs at five hundred hertz in physics simulation, holding contact force twenty times below human-safety limits.",
+        "Key result: 23.99/24 Rank · 96/96 Holdouts · 6.90 N @ 500 Hz.",
+        "Deterministic 491-test suite and MuJoCo 4.0.1 physics simulation; no hardware power shunt attached."
+      ],
+      "plain_bullets": [
+        "Four distributed computers train one compact program world model together without collapsing its twenty-four meaning dimensions.",
+        "Numbering variables and helper functions by structural position keeps thirty-five Rust, Python, and C call graphs invariant under renaming.",
+        "A compiled safety controller runs at five hundred hertz in physics simulation, holding contact force twenty times below human-safety limits."
+      ],
+      "energy_plain_note": "Deterministic 491-test suite and MuJoCo 4.0.1 physics simulation; no hardware power shunt attached.",
+      "links": {
+        "tv_15s": "/tv/?study=rce-form-jepa&tier=15s",
+        "paper_url": "/papers/rce-form-jepa/",
+        "figures_url": "/constellation/",
+        "audio_description_vtt": "/media/tv/accessibility/rce-form-jepa-15s.ad.vtt",
+        "audio_description_m4a": "/media/tv/accessibility/rce-form-jepa-15s.ad.m4a"
+      }
+    },
+    {
+      "study_id": "rce-compile",
+      "flagship_slug": "rce-compile",
+      "canonical_id": "art:easyread:rce-compile:af598b125256bc67",
+      "short_title": "RCE Compile",
+      "easy_title": "RCE Compile: Three Plain Takeaways",
+      "category": "Reality Code Engine",
+      "reading_level": "Easy Read · One Idea Per Sentence · Zero Unexplained Acronyms",
+      "wcag_level": "WCAG 2.2 AA",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "symbol_tags": [
+        {
+          "unicode": "🧩",
+          "core_word": "blueprint",
+          "label": "Canonical program structure"
+        },
+        {
+          "unicode": "🛡️",
+          "core_word": "verify",
+          "label": "Exact deterministic gate"
+        },
+        {
+          "unicode": "⚡",
+          "core_word": "energy",
+          "label": "Chip Energy Counter"
+        }
+      ],
+      "one_idea_sentences": [
+        "This study explains RCE Compile in clear, everyday words.",
         "Real compilers break any single descriptive law, so this study establishes a seven-part yardstick to measure them.",
         "Maximum compiler optimization burns upfront chip energy that never pays back on up to thirty percent of programs.",
         "Fingerprinting code by variable position reuses compiled builds safely, cutting warm Rust compile energy over four hundred times.",
-        "Key result: 448.5x Rebuild Energy Cut · 0/500 Mix-Ups.",
-        "Built-in computer chip counters recorded the energy used."
+        "Key result: 3 Native Targets · 448.5x Cache Save · 0/500 Mix-Ups.",
+        "Built-in Linux chip energy counters across 300 builds; no wall power meter used."
       ],
       "plain_bullets": [
         "Real compilers break any single descriptive law, so this study establishes a seven-part yardstick to measure them.",
         "Maximum compiler optimization burns upfront chip energy that never pays back on up to thirty percent of programs.",
         "Fingerprinting code by variable position reuses compiled builds safely, cutting warm Rust compile energy over four hundred times."
       ],
-      "energy_plain_note": "Built-in computer chip counters recorded the energy used.",
+      "energy_plain_note": "Built-in Linux chip energy counters across 300 builds; no wall power meter used.",
       "links": {
-        "tv_15s": "/tv/?study=rce-compile",
+        "tv_15s": "/tv/?study=rce-compile&tier=15s",
         "paper_url": "/papers/rce-compile/",
         "figures_url": "/living/rce-compile/",
         "audio_description_vtt": "/media/tv/accessibility/rce-compile-15s.ad.vtt",
@@ -601,46 +650,46 @@
     {
       "study_id": "rce-vc",
       "flagship_slug": "rce-vc",
-      "canonical_id": "art:easyread:rce-vc:d8c585fe6f54dd4f",
+      "canonical_id": "art:easyread:rce-vc:34204d394d508f83",
       "short_title": "RCE-VC",
-      "easy_title": "Merge Code Safely Without Line Fights",
+      "easy_title": "RCE-VC: Three Plain Takeaways",
       "category": "Reality Code Engine",
       "reading_level": "Easy Read · One Idea Per Sentence · Zero Unexplained Acronyms",
       "wcag_level": "WCAG 2.2 AA",
       "license": "https://creativecommons.org/publicdomain/zero/1.0/",
       "symbol_tags": [
         {
-          "unicode": "👥",
-          "core_word": "team",
-          "label": "Many writers at once"
+          "unicode": "🧩",
+          "core_word": "blueprint",
+          "label": "Canonical program structure"
         },
         {
-          "unicode": "🧩",
-          "core_word": "function",
-          "label": "Track whole functions"
+          "unicode": "🛡️",
+          "core_word": "verify",
+          "label": "Exact deterministic gate"
         },
         {
           "unicode": "⚡",
-          "core_word": "fast",
-          "label": "Checks in microseconds"
+          "core_word": "energy",
+          "label": "Chip Energy Counter"
         }
       ],
       "one_idea_sentences": [
-        "This study is about merge code safely without line fights.",
+        "This study explains RCE-VC in clear, everyday words.",
         "Many people and AI agents can submit code at once, and a named check admits changes or records why not.",
         "Tracking code by name-free functions instead of text lines lets unrelated edits land together without pointless merge wars.",
         "Developers keep using ordinary Git while admission against one hundred thousand items finishes in about seventy microseconds.",
-        "Key result: 70 µs & 317 µJ Admission @ 100,000 Items.",
-        "Built-in computer chip counters recorded the energy used."
+        "Key result: 70 µs @ 100k Items · 35/35 Zero-Drift Call Graphs.",
+        "Apple M5 Max chip counter (317 to 365 µJ) plus stated table; no wall power meter."
       ],
       "plain_bullets": [
         "Many people and AI agents can submit code at once, and a named check admits changes or records why not.",
         "Tracking code by name-free functions instead of text lines lets unrelated edits land together without pointless merge wars.",
         "Developers keep using ordinary Git while admission against one hundred thousand items finishes in about seventy microseconds."
       ],
-      "energy_plain_note": "Built-in computer chip counters recorded the energy used.",
+      "energy_plain_note": "Apple M5 Max chip counter (317 to 365 µJ) plus stated table; no wall power meter.",
       "links": {
-        "tv_15s": "/tv/?study=rce-vc",
+        "tv_15s": "/tv/?study=rce-vc&tier=15s",
         "paper_url": "/papers/rce-vc/",
         "figures_url": "/figures/rce-vc/swarm-and-timing.svg",
         "audio_description_vtt": "/media/tv/accessibility/rce-vc-15s.ad.vtt",

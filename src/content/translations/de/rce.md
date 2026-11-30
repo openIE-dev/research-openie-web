@@ -1301,3 +1301,9 @@ Seit den Überprüfungen wurden die sechs Repositorys, die mit der Spezifikation
 [226] Open Interface Engineering, "Exact-proposer ladder on real defects: registered run," `rce/bench/ladder/real-defects/`, openIE-dev/openie-research-experiments: registration committed before the run at `64e70389`, results at `00e3b005` (pull request #22); ladder openIE-dev/rce `7dc4eded`. https://github.com/openIE-dev/openie-research-experiments/tree/main/rce/bench/ladder/real-defects
 
 [227] Open Interface Engineering, "Exact-proposer ladder with renames: registered run," `rce/bench/ladder/rung-e/`, openIE-dev/openie-research-experiments: registration committed before the run at `be5f370d`, results at `3a5227c2`, merged at `f76ba9d8` (pull request #23); ladder openIE-dev/rce `8a5d90ea`. https://github.com/openIE-dev/openie-research-experiments/tree/f76ba9d8d02d57b773afbf105333417d55f72e2c/rce/bench/ladder/rung-e
+
+<div id="ecosystem-update-8efcd0b0" class="anchor-alias" aria-hidden="true"></div>
+
+## Ökosystem-Aktualisierung (29. November 2026, Commit `8efcd0b0`)
+
+Mit dem öffentlichen Commit `8efcd0b0` in `openIE-dev/rce` (`491` von `491` Arbeitsbereichstests bestanden) durchlaufen alle `269` Grammatiken der Sprachkonstellation ([`/constellation/`](/constellation/)) den kanonischen Round-Trip mit `100,0 %`, der deterministische In-Process-Executor deckt `1.208` von `1.280` Standardbibliotheksfunktionen (`94,4 %`) auf Gear 0 ab, der LLVM-freie native Compiler erzeugt `x86-64`-, `aarch64`- und `wasm32`-Binärdateien samt vier entscheidbaren Äquivalenzfragmenten, die Begleitstudie [`FormJEPA`](/papers/rce-form-jepa/) belegt föderiertes Training über 4 Knoten (`23,99 / 24` effektiver Rang, `96 / 96` Holdout-Synthesen, `35 / 35` Rust/Python/C-Aufrufgraphen mit `0,0` Umbenennungsdrift), und die geschlossene `500 Hz` `MuJoCo 4.0.1`-Regelschleife besteht `4 / 4` Kontaktepisoden (`<= 0,48 mm`, `6,90 N <= 140 N`, `measured_j = None`).

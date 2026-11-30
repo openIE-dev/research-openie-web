@@ -2,109 +2,109 @@ WEBVTT
 NOTE OpenIE Research TV v3.0 — rce-jepa (180s) Narrator Jyothi
 
 1
-00:00:00.360 --> 00:00:03.483
+00:00:00.360 --> 00:00:04.094
 First, instead of guessing raw code word by word,
 
 2
-00:00:03.483 --> 00:00:07.180
+00:00:04.094 --> 00:00:08.513
 small models predict compact summaries of program meaning.
 
 3
-00:00:07.740 --> 00:00:11.404
+00:00:09.073 --> 00:00:13.397
 Second, any AI model may propose a candidate program,
 
 4
-00:00:11.404 --> 00:00:14.653
+00:00:13.397 --> 00:00:17.232
 but a fast, strict checker decides what passes.
 
 5
-00:00:15.213 --> 00:00:20.259
+00:00:17.792 --> 00:00:23.573
 Third, checking uses seventeen hundred times less energy than generating,
 
 6
-00:00:20.259 --> 00:00:22.885
+00:00:23.573 --> 00:00:26.582
 and saved fixes slash big model calls.
 
 7
-00:00:23.445 --> 00:00:29.433
+00:00:27.142 --> 00:00:33.918
 For seventy years, computer science has chased one dream: describe what you want and get a
 
 8
-00:00:29.433 --> 00:00:36.752
+00:00:33.918 --> 00:00:42.199
 working program. Modern language models generate fluent text, yet predicting surface code word by word tangles
 
 9
-00:00:36.752 --> 00:00:43.738
+00:00:42.199 --> 00:00:50.104
 core meaning with punctuation trivia, burns tens of joules per guess, and quietly invents edge-case bugs.
 
 10
-00:00:44.298 --> 00:00:50.399
+00:00:50.664 --> 00:00:57.624
 In visual world models, joint embedding predictors plan ahead by predicting compact summaries of a
 
 11
-00:00:50.399 --> 00:00:56.376
+00:00:57.624 --> 00:01:04.443
 scene instead of rendering every blade of grass. Software needs one decisive addition: because a
 
 12
-00:00:56.376 --> 00:01:03.598
+00:01:04.443 --> 00:01:12.681
 single unhandled input breaks execution, a fast deterministic checker must inspect every candidate before admission.
 
 13
-00:01:04.158 --> 00:01:10.960
+00:01:13.241 --> 00:01:21.025
 Our World Coding cascade runs strictly from cheapest to dearest. First, exact deterministic rules close one
 
 14
-00:01:10.960 --> 00:01:20.240
+00:01:21.025 --> 00:01:31.645
 hundred eleven of one hundred fifty-one real-history tasks with zero neural calls. Second, an eight-point-four-million-parameter meaning predictor
 
 15
-00:01:20.240 --> 00:01:28.631
+00:01:31.645 --> 00:01:41.247
 and six-million-parameter energy scorer propose and rank blueprints in millijoules. Third, frontier models tackle only what remains.
 
 16
-00:01:29.191 --> 00:01:35.522
-On Apple M5 Max chip counters, checking one blueprint costs forty-nine millijoules versus eighty-four point two
+00:01:41.807 --> 00:01:49.468
+On Apple M5 Max chip counters, checking one blueprint costs forty-nine millijoules versus eighty-four point two five
 
 17
-00:01:35.522 --> 00:01:43.850
-five joules for a local thirty-five-billion-parameter draft—seventeen hundred eighteen times cheaper. Trained on strictly disjoint blueprints, our
+00:01:49.468 --> 00:01:58.846
+joules for a local thirty-five-billion-parameter draft, seventeen hundred eighteen times cheaper. Trained on strictly disjoint blueprints, our
 
 18
-00:01:43.850 --> 00:01:52.690
+00:01:58.846 --> 00:02:09.082
 span-normalized six-million-parameter energy scorer tracks five-step repair depth with ninety-four percent consistency, cutting checker calls over twofold.
 
 19
-00:01:53.250 --> 00:02:01.556
-In this three-dimensional architecture, every learned proposer—whether latent predictor, diffusion sampler, evolutionary search, or cloud
+00:02:09.642 --> 00:02:18.563
+In this three-dimensional architecture, every learned proposer, whether latent predictor, diffusion sampler, evolutionary search, or
 
 20
-00:02:01.556 --> 00:02:09.013
-reasoner—lives outside the trust boundary. Accepted blueprints enter the verified polyhedron, replay bit-for-bit across ten
+00:02:18.563 --> 00:02:27.078
+cloud reasoner, lives outside the trust boundary. Accepted blueprints enter the verified polyhedron, replay bit-for-bit across
 
 21
-00:02:09.013 --> 00:02:16.106
-thousand five hundred six-language streams with zero mutant leaks, and crystallize into instant memory-mapped lookup.
+00:02:27.078 --> 00:02:35.255
+ten thousand five hundred six-language streams with zero mutant leaks, and crystallize into instant memory-mapped lookup.
 
 22
-00:02:16.666 --> 00:02:23.143
-Across the forty open tasks left by rules alone, up to five rounds of exact checker error feedback with public
+00:02:35.815 --> 00:02:43.690
+Across the forty open tasks left by rules alone, five rounds of exact checker feedback lift Claude Opus
 
 23
-00:02:23.143 --> 00:02:30.796
-standard-library signatures lift Claude Opus and Sonnet to forty out of forty with zero contradictions, and Grok to thirty-nine of
+00:02:43.690 --> 00:02:52.024
+and Sonnet to forty out of forty with zero contradictions, replaying in one point seven seven microjoules. At
 
 24
-00:02:30.796 --> 00:02:39.569
-forty. Crystallized lookup replays in one point seven seven microjoules, cutting two hundred Zipf-distributed arrivals down to twelve frontier calls.
+00:02:52.024 --> 00:03:03.034
+commit 8efcd0b0, four-node federated world models hold twenty-three point nine nine of twenty-four dimensions and solve all ninety-six holdouts.
 
 25
-00:02:40.129 --> 00:02:47.215
+00:03:03.594 --> 00:03:11.826
 Pre-registered thresholds govern without exceptions: when the outside stochastic repair step closed three of one hundred
 
 26
-00:02:47.215 --> 00:02:53.180
-nineteen tasks—two point five percent against a strict two point zero percent cap—it stayed locked in
+00:03:11.826 --> 00:03:18.685
+nineteen tasks, two point five percent against a strict two point zero percent cap, it stayed locked
 
 27
-00:02:53.180 --> 00:03:01.152
-observation mode. Full from-scratch intent synthesis, multi-module energy calibration, and external wall-plug power meters remain open.
+00:03:18.685 --> 00:03:28.152
+in observation mode. Full from-scratch intent synthesis, multi-module energy calibration, and external wall-plug power meters remain open.

@@ -164,7 +164,7 @@
     },
     {
       "claim_id": "RCE_METRIC",
-      "statement": "Headline outcome: 2,221 Checks, 0 Failures · 49 mJ per Check (Built-in Apple M5 Max chip counter (49.04 mJ per check); no wall power meter used.)",
+      "statement": "Headline outcome: 269/269 Grammars · 5,393 Proofs · 49 mJ Check (Built-in Apple M5 Max chip counter (49.04 mJ per check); no wall power meter used.)",
       "paper_section": "2. The design space of autonomous coding",
       "figure_or_table": "3D Studio Cutaway (03_rce_state_polyhedron) & Data Receipts",
       "evidence_class": "reported_j",
@@ -175,7 +175,7 @@
     "15s": {
       "sha256": "226ed17a588b1ca9fe7df5a9ee80746fa27f8a410a244e35911bc9c42e6b78f3",
       "blake3_hex": "1ed8cc6cb7c396a24780142611cb2c304dc9742d74c1a84238f69386f0499319",
-      "duration_s": 21.73,
+      "duration_s": 24.48,
       "word_count": 54,
       "video_url": "/media/tv/films/rce-15s.mp4",
       "vtt_url": "/media/tv/captions/rce-15s.vtt",
@@ -207,7 +207,7 @@
     "45s": {
       "sha256": "7ff03ea2cefa927a4bfe4212a3ad4fd1fd5eaf3782122eed48eedb3348bb1dc3",
       "blake3_hex": "43be9fc57527a601b8feb37d1a2a609c3e1a1dbe6deca994612d7d0cabf8163e",
-      "duration_s": 52.5,
+      "duration_s": 52.22,
       "word_count": 114,
       "video_url": "/media/tv/films/rce-45s.mp4",
       "vtt_url": "/media/tv/captions/rce-45s.vtt",
@@ -238,10 +238,10 @@
       ]
     },
     "90s": {
-      "sha256": "d294876018168c0cd52f97917bbaaccc86a12ec5990a1d9f190860590f479434",
-      "blake3_hex": "2e444373e3f067865ea84497d3b44c0750443c4b0deed3e1e8bb7fe8eb9cad50",
-      "duration_s": 93.93,
-      "word_count": 200,
+      "sha256": "af6b225a25afb80be434129c741a0b93d4096600fd68b3a831ab05175e72f9b1",
+      "blake3_hex": "fcae4a63cb82f6202bd6932a1bbaaa9a0b5119314378af0861f0e7fc3b4299b8",
+      "duration_s": 95.8,
+      "word_count": 201,
       "video_url": "/media/tv/films/rce-90s.mp4",
       "vtt_url": "/media/tv/captions/rce-90s.vtt",
       "iso24495_checks": {
@@ -271,10 +271,10 @@
       ]
     },
     "180s": {
-      "sha256": "5ec0635630940fe84cc0fb044fd8c6021f8d613eef1a8db0e17bf55ffa8f6562",
-      "blake3_hex": "a3a2f141b927ad97582594def887381867500347c5db93912b618da452254af6",
-      "duration_s": 197.5,
-      "word_count": 399,
+      "sha256": "3883e221238ff92e62bbd15ce987c43c731371c57cb6233ef287565ad1b4f999",
+      "blake3_hex": "db0c904ec99773d4d6668d81b9349a935c9719577fadae12045bb92e70acd2ca",
+      "duration_s": 199.25,
+      "word_count": 397,
       "video_url": "/media/tv/films/rce-180s.mp4",
       "vtt_url": "/media/tv/captions/rce-180s.vtt",
       "iso24495_checks": {
@@ -420,8 +420,8 @@
       "energy_class": "unmetered",
       "licence": "CC-BY-4.0",
       "variant_doi": "10.5281/zenodo.openie.rce.15s.en",
-      "blake3_hex": "a875a4785cc6efe089ac3abd0aec6ae7dd9b31a819cfa892305641f4f1473f52",
-      "ed25519_signature": "ec7c3502b8fd7e763967b1e7fd48289f3c7345ed6b535ca492627485222218ea0f6a8a0a339a422bef5c959dd7877977e6e8f1f3a7caa2bb4cb3676ec5edc30e",
+      "blake3_hex": "ed8f661b75866226a535287aae668da32d085579ec109bf104f2e31e05ee1bef",
+      "ed25519_signature": "e333fb44bcd8258f5bde53f799b4f344c3c13cb5f43ed1cc2801871505afb3729a82c378c3749992b686495c831c0adac748dfc0be1a5b87e7de8e5857ee2102",
       "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
     },
     {
@@ -456,8 +456,8 @@
       "energy_class": "unmetered",
       "licence": "CC-BY-4.0",
       "variant_doi": "10.5281/zenodo.openie.rce.45s.en",
-      "blake3_hex": "57f47546a080476e71b3e47f9f4455902657c637b79cd07c5ad0df748227c7c5",
-      "ed25519_signature": "5461778eb7658ffde90d0ff06d3ec837c8e471e6c5453a3b171b71e9f19ccbf815ca2d824ce2de60a233ccf87f8761a49c19de39e02b2c7caab66be2d6ecc203",
+      "blake3_hex": "3c4cfda4e64007e773e13645a88bb717673d726423acfb7a2223cbfd4944b911",
+      "ed25519_signature": "4e4335b3cc2938b9fa0f95800a427b82e38d5f8fe232f3e8bb8313310f30da687cc99e7cb539d7158004e75b49acb24f7065e606ca6deb3a31a86542831cba0b",
       "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
     },
     {
@@ -492,8 +492,8 @@
       "energy_class": "unmetered",
       "licence": "CC-BY-4.0",
       "variant_doi": "10.5281/zenodo.openie.rce.90s.en",
-      "blake3_hex": "6b5046db93822b8903ad7722c4a2511352b89ad38dc16e5f45796760cfc34e42",
-      "ed25519_signature": "5c52dc5bf53aec52ee83253932852882bb4a32627afb3b7b79a1d5f13280c4c40c5506791ca6a4c3c0f44c45787c71ced3fb7fc71b0ddcbc9b4342d95af4130b",
+      "blake3_hex": "0ea10afcb9f862926752643d5295e52fc2e179299aafbeb6336b0eab3f2aac5a",
+      "ed25519_signature": "7e2eefc7cd30f3b60167138e3bfa747b759db7176a05059e17844a0c428e08cd9eb705d8b8f877d71bf2e0928b951326d160c8fbc4ffe75dbef4bcc43832ff0a",
       "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
     },
     {
@@ -528,8 +528,8 @@
       "energy_class": "unmetered",
       "licence": "CC-BY-4.0",
       "variant_doi": "10.5281/zenodo.openie.rce.180s.en",
-      "blake3_hex": "091d5ee7cde9b1722bcb9e47d395402cb592f6343104daae1ba248f4383b7ad0",
-      "ed25519_signature": "77cee161d0c4e9883328a4a7ed451a0fbbf6ccc3825f7653f83478395885c9be55ac53b4a2599b556981b29ee1558497d632e146a46a3cdc0f1212e3284c520c",
+      "blake3_hex": "5c37ff0f6df0a51bd169d9e8d4b8aa9143634695520f360b0359ebf44ae18e05",
+      "ed25519_signature": "59f98556c2e556db1db381451de3c80de666a6c5311f7c5c446eb66bc15f6b842d70c227024f5072bd2d74e6bb634ab28a507fd29b7f5980a549a8b9e39bd306",
       "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
     },
     {
@@ -562,8 +562,8 @@
       "energy_class": "measured_j",
       "licence": "CC-BY-4.0",
       "variant_doi": "10.5281/zenodo.openie.rce.tiktok.en",
-      "blake3_hex": "3e607b941842239ee0e00cb8215bb792073b14a5b7b1387c9d4bde7e99b93e07",
-      "ed25519_signature": "3e8e3b02bcfa85f6fb35a9d38169a3f6b5243c655ad134e59dcc9003c57faee6702add5299f04b25f4b98b68b5c09e9b7bcbdddcc4b0413f898198ab231ea709",
+      "blake3_hex": "3594acb356a4aa4a80de4f792302000d36a90e8ac82bc9b94ff7d56f3920f9a9",
+      "ed25519_signature": "e9f5083eb6675356bf06e442b749d75ab97db019b11e2975679da7f0c567f5c3c1fc2c1419fe2a4aeabcb431f920f0a05f5b7d2999215a855d69406793c4d706",
       "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
     },
     {
@@ -596,8 +596,8 @@
       "energy_class": "measured_j",
       "licence": "CC-BY-4.0",
       "variant_doi": "10.5281/zenodo.openie.rce.15s-ad.en",
-      "blake3_hex": "10dd74b16c0b293cac31039f4c018792e435b68e3c639341bc3f2c61a07cd5ef",
-      "ed25519_signature": "0d9d2ebfee1462edb2660a36606c82788379b914f22932a9c5bedc1b58ad04e3b2d7e8e862310e21f59320e2e12dbf2745f58170ef1da7e8a45d4dccf271dd0f",
+      "blake3_hex": "985f86229b2d36c9baacaab1f862f2e3550dd060ef0b5f35793dc175844c3fc8",
+      "ed25519_signature": "63deec599cd465026f0a6da21e3f15ac837a58c08c735b7992de8dc3c24cc1016c915806fb6b5a365140154d64dd8d9e0ef7aca8684491c24a188d56796e2301",
       "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
     },
     {
@@ -625,7 +625,7 @@
       "labse_cosine": 1,
       "me5_cosine": 0.9383,
       "backtrans_chrfpp": 100,
-      "comet_calibrated": 0.9784,
+      "comet_calibrated": 0.985,
       "numbers_exact": true,
       "lufs": -16.3,
       "wcag_checks": {
@@ -2653,8 +2653,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "84b81cfad34bcab1269f38713c145486f009ed20513eb63fd9d637035d324baa",
-    "ed25519_signature": "287b88633a66ef0c4e6079445aa71fa80081caa4eaad7b9481a54ad12e8304abc2f6372bbce45e2267cfa3db7e3fda4c59860f9e135596607316384773a68407",
+    "blake3_hex": "4e15487bb1746ac1895f96e384cf2d2141ef347cba140c403910e1c48b9dfa6f",
+    "ed25519_signature": "f6cd75c96dce573d67e86ebc4c0567142edbf6543bece5e12f90433627d9ee10e14ed4aadc40bfb8afce02d76df9b00b1d57e3286559da432efe26e2b00a0005",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

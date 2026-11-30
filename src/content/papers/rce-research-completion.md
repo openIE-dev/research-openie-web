@@ -72,3 +72,11 @@ Registers: rce-gap-register.md (§Physical-AI fan-out, §OPEN-TRACKS); map:
 rce-physical-ai-bottlenecks.md. External: hd-computing.com; arxiv.org/html/2308.00685v2;
 arxiv.org/html/2412.13212v1; arxiv.org/abs/2610.07504; github.com/seL4/whitepaper;
 hazardlens.ai/blog/how-to-be-compliant-with-the-machinery-regulation-eu-20231230.
+
+## Status Synchronization (29 November 2026, `openIE-dev/rce` commit `8efcd0b0`)
+
+- Monorepo regression suite: `491` passing tests, `0` failures.
+- Language Constellation: `269 / 269` grammar descriptors verified at `100.0%` canonical round-trip fidelity (`/constellation/`).
+- In-process Gear-0 standard-library execution: `1,208 / 1,280` (`94.4%`) builtin signatures covered.
+- Sovereign native backend: `x86-64`, `aarch64`, and `wasm32` (`Mach-O`, `ELF`, `PE`, `Wasm`), `9 / 9` deeper optimization-tier checks, and `4` decidable equivalence fragments (`/papers/rce-compile/`).
+- Learned proposer & actuator loop: 4-node federated `HierFormJepa` (`23.99 / 24` effective rank, `96 / 96` holdout synthesis, `0` false admissions), `RepoFormJepa` (`35 / 35` Rust/Python/C call graphs at `0.0` alpha-rename drift), and `500 Hz` `MuJoCo 4.0.1` closed-loop actuator verification (`4 / 4` episodes `<= 0.48 mm`, `6.90 N <= 140 N`; `/papers/rce-form-jepa/`). External hardware shunt `measured_j` remains `None`.

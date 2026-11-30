@@ -1,15 +1,15 @@
 {
   "title": "OpenIE Research TV Catalog",
-  "version": "3.2.0",
-  "study_count": 29,
-  "film_count": 116,
+  "version": "3.3.0",
+  "study_count": 30,
+  "film_count": 120,
   "tiers": [
     "15s",
     "45s",
     "90s",
     "180s"
   ],
-  "tts_model": "ElevenLabs eleven_v4 (21-Presenter Global Studio Ensemble across 29 Studies; edge-tts neural fallback)",
+  "tts_model": "ElevenLabs eleven_v4 (Global Studio Ensemble across 30 Studies; edge-tts neural fallback)",
   "categories": [
     "Foundations & Thermodynamics",
     "Reality Code Engine",
@@ -3340,7 +3340,7 @@
         "Every possible input must have a declared outcome up front, leaving nowhere for silent crashes to hide.",
         "Once a repair passes every check, the engine saves and reuses it so nobody pays twice for one bug."
       ],
-      "headline_metric": "2,221 Checks, 0 Failures · 49 mJ per Check",
+      "headline_metric": "269/269 Grammars · 5,393 Proofs · 49 mJ Check",
       "epistemic_tags": [
         "T",
         "E"
@@ -3353,40 +3353,40 @@
         "15s": {
           "video_url": "/media/tv/films/rce-15s.mp4",
           "vtt_url": "/media/tv/captions/rce-15s.vtt",
-          "duration_s": 21.73,
-          "bytes": 1344576,
-          "sha256": "d82c5d7891d96400a195e3c4c95c73f818412f055dfd8f5c930183029aa949be",
+          "duration_s": 24.48,
+          "bytes": 2663011,
+          "sha256": "73f978d94110d1c62e2d8b6dae7b170057ebcdb5f59d09818001f201a98cdd44",
           "hook": "Write a program once as one complete state-machine blueprint, check it in 49 millijoules, and emit matching code across languages.",
           "transcript": "First, you write a program once as one clear blueprint, and the computer generates matching code across languages. Second, every possible input must have a declared outcome up front, preventing hidden crashes before anything runs. Third, every repair that passes the checker is saved and reused, so you never pay twice for one fix.",
           "cues": [
             {
               "start": 0.24,
-              "end": 3.54,
+              "end": 3.914,
               "text": "First, you write a program once as one clear blueprint,"
             },
             {
-              "start": 3.54,
-              "end": 7.02,
+              "start": 3.914,
+              "end": 7.788,
               "text": "and the computer generates matching code across languages."
             },
             {
-              "start": 7.38,
-              "end": 11.566,
+              "start": 8.148,
+              "end": 12.993,
               "text": "Second, every possible input must have a declared outcome up front,"
             },
             {
-              "start": 11.566,
-              "end": 14.503,
+              "start": 12.993,
+              "end": 16.392,
               "text": "preventing hidden crashes before anything runs."
             },
             {
-              "start": 14.863,
-              "end": 19.017,
+              "start": 16.752,
+              "end": 21.465,
               "text": "Third, every repair that passes the checker is saved and reused,"
             },
             {
-              "start": 19.017,
-              "end": 21.289,
+              "start": 21.465,
+              "end": 24.043,
               "text": "so you never pay twice for one fix."
             }
           ]
@@ -3394,65 +3394,65 @@
         "45s": {
           "video_url": "/media/tv/films/rce-45s.mp4",
           "vtt_url": "/media/tv/captions/rce-45s.vtt",
-          "duration_s": 52.5,
-          "bytes": 2650001,
-          "sha256": "66c09e2c69fe3f890737db6ea85e627dc87167fe1e88ed4f3dcb64100837fa08",
-          "hook": "Why translating the same idea into four programming languages creates endless bugs—and how one verified blueprint stops the drift.",
+          "duration_s": 52.22,
+          "bytes": 4905202,
+          "sha256": "8d342a2e53a2c5c58540b7ba67018397d55b57a5238eb4bf7aa4252e8c68f676",
+          "hook": "Why translating the same idea into four programming languages creates endless bugs, and how one verified blueprint stops the drift.",
           "transcript": "First, you write a program once as one clear blueprint, and the computer generates matching code across languages. Second, every possible input must have a declared outcome up front, preventing hidden crashes before anything runs. Third, every repair that passes the checker is saved and reused, so you never pay twice for one fix. In ordinary software, even simple division of negative numbers gives different answers in Python and C. Instead of rewriting logic four times by hand, the Reality Code Engine checks one master blueprint and prints matching code. Checking one blueprint takes just seven milliseconds and forty-nine millijoules on an Apple M5 Max chip counter, turning software reliability into an upfront guarantee.",
           "cues": [
             {
               "start": 0.28,
-              "end": 4.026,
+              "end": 3.954,
               "text": "First, you write a program once as one clear blueprint,"
             },
             {
-              "start": 4.026,
-              "end": 7.976,
+              "start": 3.954,
+              "end": 7.828,
               "text": "and the computer generates matching code across languages."
             },
             {
-              "start": 8.416,
-              "end": 13.172,
+              "start": 8.268,
+              "end": 13.113,
               "text": "Second, every possible input must have a declared outcome up front,"
             },
             {
-              "start": 13.172,
-              "end": 16.508,
+              "start": 13.113,
+              "end": 16.512,
               "text": "preventing hidden crashes before anything runs."
             },
             {
-              "start": 16.948,
-              "end": 21.676,
+              "start": 16.952,
+              "end": 21.665,
               "text": "Third, every repair that passes the checker is saved and reused,"
             },
             {
-              "start": 21.676,
-              "end": 24.261,
+              "start": 21.665,
+              "end": 24.243,
               "text": "so you never pay twice for one fix."
             },
             {
-              "start": 24.701,
-              "end": 30.654,
+              "start": 24.683,
+              "end": 30.514,
               "text": "In ordinary software, even simple division of negative numbers gives different answers"
             },
             {
-              "start": 30.654,
-              "end": 35.015,
+              "start": 30.514,
+              "end": 34.786,
               "text": "in Python and C. Instead of rewriting logic four times by hand,"
             },
             {
-              "start": 35.015,
-              "end": 40.345,
+              "start": 34.786,
+              "end": 40.008,
               "text": "the Reality Code Engine checks one master blueprint and prints matching code."
             },
             {
-              "start": 40.785,
-              "end": 48.283,
+              "start": 40.448,
+              "end": 47.982,
               "text": "Checking one blueprint takes just seven milliseconds and forty-nine millijoules on an Apple M5 Max chip counter,"
             },
             {
-              "start": 48.283,
-              "end": 51.965,
+              "start": 47.982,
+              "end": 51.683,
               "text": "turning software reliability into an upfront guarantee."
             }
           ]
@@ -3460,95 +3460,95 @@
         "90s": {
           "video_url": "/media/tv/films/rce-90s.mp4",
           "vtt_url": "/media/tv/captions/rce-90s.vtt",
-          "duration_s": 93.93,
-          "bytes": 4124826,
-          "sha256": "cdc1575197d4212a244b69f1214ef302cbcefe12faad3aeb5484e53aac4c924f",
-          "hook": "Inside the Reality Code Engine: lossless state-machine blueprints, 5,537 Lean 4 theorem constants, and 49-millijoule verification.",
-          "transcript": "First, you write a program once as one clear blueprint, and the computer generates matching code across languages. Second, every possible input must have a declared outcome up front, preventing hidden crashes before anything runs. Third, every repair that passes the checker is saved and reused, so you never pay twice for one fix. A short request like make checkout faster can mean ten different things, and rewriting it across server, browser, and mobile languages loses edge cases at every step. Writing one complete state-machine blueprint captures exact meaning once and keeps every target aligned. Every program in the Reality Code Engine is a total functional state machine. Each incoming event either advances the state cleanly or records an explicit kept step that leaves state untouched—and emitters then generate matching Rust, Python, JavaScript, and Scala. Across sixty-four Lean 4 proof modules totaling five thousand five hundred thirty-seven theorem constants and two thousand two hundred twenty-one active conformance checks, zero checks fail—and checking, running, and emitting all sixty-two example blueprints costs fifteen point four joules. Because accepted repairs are stored by structural shape and replayed in microseconds, the engine calls an AI model only when no stored solution or rule fits.",
+          "duration_s": 95.8,
+          "bytes": 7996379,
+          "sha256": "0477d31b9b36fd9627fa66194ac99e640ddc032eea8c1dfbf150c091ba4414f4",
+          "hook": "Inside the Reality Code Engine at commit 8efcd0b0: 269 language grammars, 5,393 six-kernel Lean proof constants, and 49-millijoule checks.",
+          "transcript": "First, you write a program once as one clear blueprint, and the computer generates matching code across languages. Second, every possible input must have a declared outcome up front, preventing hidden crashes before anything runs. Third, every repair that passes the checker is saved and reused, so you never pay twice for one fix. A short request like make checkout faster can mean ten different things, and rewriting it across server, browser, and mobile languages loses edge cases at every step. Writing one complete state-machine blueprint captures exact meaning once and keeps every target aligned. Every program in the Reality Code Engine is a total functional state machine. Each incoming event either advances the state cleanly or records an explicit kept step that leaves state untouched, and emitters then generate matching Rust, Python, JavaScript, and Scala. Across six independent Lean proof checkers, five thousand three hundred ninety-three theorem constants pass with zero gaps. At commit 8efcd0b0, all two hundred sixty-nine language grammars round-trip cleanly and ninety-four point four percent of standard-library functions run in memory. Because accepted repairs are stored by structural shape and replayed in microseconds, the engine calls an AI model only when no stored solution or rule fits.",
           "cues": [
             {
               "start": 0.32,
-              "end": 4.066,
+              "end": 3.994,
               "text": "First, you write a program once as one clear blueprint,"
             },
             {
-              "start": 4.066,
-              "end": 8.016,
+              "start": 3.994,
+              "end": 7.868,
               "text": "and the computer generates matching code across languages."
             },
             {
-              "start": 8.516,
-              "end": 13.272,
+              "start": 8.368,
+              "end": 13.213,
               "text": "Second, every possible input must have a declared outcome up front,"
             },
             {
-              "start": 13.272,
-              "end": 16.608,
+              "start": 13.213,
+              "end": 16.612,
               "text": "preventing hidden crashes before anything runs."
             },
             {
-              "start": 17.108,
-              "end": 21.836,
+              "start": 17.112,
+              "end": 21.825,
               "text": "Third, every repair that passes the checker is saved and reused,"
             },
             {
-              "start": 21.836,
-              "end": 24.421,
+              "start": 21.825,
+              "end": 24.403,
               "text": "so you never pay twice for one fix."
             },
             {
-              "start": 24.921,
-              "end": 30.208,
+              "start": 24.903,
+              "end": 30.301,
               "text": "A short request like make checkout faster can mean ten different things, and"
             },
             {
-              "start": 30.208,
-              "end": 36.4,
+              "start": 30.301,
+              "end": 36.622,
               "text": "rewriting it across server, browser, and mobile languages loses edge cases at every step."
             },
             {
-              "start": 36.4,
-              "end": 43.634,
+              "start": 36.622,
+              "end": 44.008,
               "text": "Writing one complete state-machine blueprint captures exact meaning once and keeps every target aligned."
             },
             {
-              "start": 44.134,
-              "end": 49.44,
+              "start": 44.508,
+              "end": 49.849,
               "text": "Every program in the Reality Code Engine is a total functional state machine."
             },
             {
-              "start": 49.44,
-              "end": 55.022,
-              "text": "Each incoming event either advances the state cleanly or records an explicit kept"
+              "start": 49.849,
+              "end": 55.814,
+              "text": "Each incoming event either advances the state cleanly or records an explicit kept step"
             },
             {
-              "start": 55.022,
-              "end": 62.257,
-              "text": "step that leaves state untouched—and emitters then generate matching Rust, Python, JavaScript, and Scala."
+              "start": 55.814,
+              "end": 62.819,
+              "text": "that leaves state untouched, and emitters then generate matching Rust, Python, JavaScript, and Scala."
             },
             {
-              "start": 62.757,
-              "end": 69.126,
-              "text": "Across sixty-four Lean 4 proof modules totaling five thousand five hundred thirty-seven theorem"
+              "start": 63.319,
+              "end": 70.7,
+              "text": "Across six independent Lean proof checkers, five thousand three hundred ninety-three theorem constants"
             },
             {
-              "start": 69.126,
-              "end": 75.63,
-              "text": "constants and two thousand two hundred twenty-one active conformance checks, zero checks fail—and"
+              "start": 70.7,
+              "end": 76.851,
+              "text": "pass with zero gaps. At commit 8efcd0b0, all two hundred sixty-nine language grammars"
             },
             {
-              "start": 75.63,
-              "end": 82.133,
-              "text": "checking, running, and emitting all sixty-two example blueprints costs fifteen point four joules."
+              "start": 76.851,
+              "end": 83.942,
+              "text": "round-trip cleanly and ninety-four point four percent of standard-library functions run in memory."
             },
             {
-              "start": 82.633,
-              "end": 88.437,
+              "start": 84.442,
+              "end": 90.275,
               "text": "Because accepted repairs are stored by structural shape and replayed in microseconds,"
             },
             {
-              "start": 88.437,
-              "end": 93.285,
+              "start": 90.275,
+              "end": 95.147,
               "text": "the engine calls an AI model only when no stored solution or rule fits."
             }
           ]
@@ -3556,146 +3556,146 @@
         "180s": {
           "video_url": "/media/tv/films/rce-180s.mp4",
           "vtt_url": "/media/tv/captions/rce-180s.vtt",
-          "duration_s": 197.5,
-          "bytes": 8575175,
-          "sha256": "a8757d01a1bad5aa0cfdea5fb7b9165e10a01576e45553a86e87d1b51ce0d3bf",
-          "hook": "Three-minute documentary cut: Shannon intent entropy, total state machines, 5,537 Lean 4 proof constants, multi-language projection, and honest draft-0.9 boundaries.",
-          "transcript": "First, you write a program once as one clear blueprint, and the computer generates matching code across languages. Second, every possible input must have a declared outcome up front, preventing hidden crashes before anything runs. Third, every repair that passes the checker is saved and reused, so you never pay twice for one fix. Ask a large language model to write code from scratch on every ticket and you pay full energy to sample a fresh statistical guess each time—even though empirical studies of public repositories show roughly seventy percent of files are close clones of work already solved elsewhere. Human requests carry wide ambiguity, yet every processor ultimately executes simple loads, stores, arithmetic, and jumps. Translating intent across hundreds of surface languages injects silent mismatches at the seams—for instance, negative three modulo two equals positive one in Python yet negative one in C. The Reality Code Engine replaces that leaky translation funnel with four steps. First, author intent once as a lossless state machine called a Form, carrying states, events, and an append-only step log. Second, pass grammar, type, ownership, and mutation checks. Third, emit byte-matching Rust, Python, JavaScript, and Scala. Fourth, store accepted fixes. By construction, every input must either step cleanly to a declared state or record an explicit kept step—eliminating undefined crashes. When solving or repairing tasks, mechanisms run in strict order of energy cost: microsecond lookup first, guarded rewrite rules second, constraint search third, and neural models only last. Our three-dimensional polyhedron illustrates one checked state-machine core anchored by a hash-chained event log. Rather than maintaining four separate codebases that drift from their comments and from one another over years of edits, every target runtime is a verified mathematical projection of one master blueprint that replays identical event traces. At public commit one-seven-six-two-f-b-four-b, the Lean 4 audit verifies five thousand five hundred thirty-seven theorem constants across sixty-four modules with zero unproven placeholders. Two thousand two hundred twenty-one conformance checks and eight hundred thirty-seven Rust unit tests pass with zero failures, costing forty-nine millijoules per check and fifteen point four joules across all sixty-two example blueprints. Every open boundary is stated plainly: twelve newer draft-zero-point-nine theorems remain unproved, no production optimizing compiler ships yet, outside stochastic repairs reached two point five percent above their two percent promotion cap and remained in observation mode, and all energy figures come from chip counters without a wall meter.",
+          "duration_s": 199.25,
+          "bytes": 16204779,
+          "sha256": "f594831be9c6cb1d287bae29eada22f942868a1f07b185c01b76b460937e6d32",
+          "hook": "Three-minute documentary cut: 269 round-trip grammars, 5,393 six-kernel Lean constants, 94.4% in-memory library execution, native compilation, and honest boundaries.",
+          "transcript": "First, you write a program once as one clear blueprint, and the computer generates matching code across languages. Second, every possible input must have a declared outcome up front, preventing hidden crashes before anything runs. Third, every repair that passes the checker is saved and reused, so you never pay twice for one fix. Ask a large language model to write code from scratch on every ticket and you pay full energy to sample a fresh statistical guess each time, even though empirical studies of public repositories show roughly seventy percent of files are close clones of work already solved elsewhere. Human requests carry wide ambiguity, yet every processor ultimately executes simple loads, stores, arithmetic, and jumps. Translating intent across hundreds of surface languages injects silent mismatches at the seams, for instance, negative three modulo two equals positive one in Python yet negative one in C. The Reality Code Engine replaces that leaky translation funnel with four steps. First, author intent once as a lossless state machine called a Form, carrying states, events, and an append-only step log. Second, pass grammar, type, ownership, and mutation checks. Third, emit byte-matching Rust, Python, JavaScript, and Scala. Fourth, store accepted fixes. By construction, every input must either step cleanly to a declared state or record an explicit kept step, eliminating undefined crashes. When solving or repairing tasks, mechanisms run in strict order of energy cost: microsecond lookup first, guarded rewrite rules second, constraint search third, and neural models only last. Our three-dimensional polyhedron illustrates one checked state-machine core anchored by a hash-chained event log. Rather than maintaining four separate codebases that drift from their comments and from one another over years of edits, every target runtime is a verified mathematical projection of one master blueprint that replays identical event traces. At commit f87d6af2, six independent Lean four-point-three-six proof kernels verify five thousand three hundred ninety-three theorem constants from twelve hundred sixty-four declarations. At commit 8efcd0b0, four hundred ninety-one workspace tests, two hundred sixty-nine language grammars, and twelve hundred eight of twelve hundred eighty library functions pass, with blueprint checks costing forty-nine millijoules. Every open boundary is stated plainly: twelve appendix theorems and large multi-repository translation benchmarks remain open, seventy-two host-capability calls sit outside the in-memory sweep, outside stochastic repairs stayed in observation mode at two point five percent, and all energy figures come from chip counters without a wall meter.",
           "cues": [
             {
               "start": 0.36,
-              "end": 4.106,
+              "end": 4.034,
               "text": "First, you write a program once as one clear blueprint,"
             },
             {
-              "start": 4.106,
-              "end": 8.056,
+              "start": 4.034,
+              "end": 7.908,
               "text": "and the computer generates matching code across languages."
             },
             {
-              "start": 8.616,
-              "end": 13.372,
+              "start": 8.468,
+              "end": 13.313,
               "text": "Second, every possible input must have a declared outcome up front,"
             },
             {
-              "start": 13.372,
-              "end": 16.708,
+              "start": 13.313,
+              "end": 16.712,
               "text": "preventing hidden crashes before anything runs."
             },
             {
-              "start": 17.268,
-              "end": 21.996,
+              "start": 17.272,
+              "end": 21.985,
               "text": "Third, every repair that passes the checker is saved and reused,"
             },
             {
-              "start": 21.996,
-              "end": 24.581,
+              "start": 21.985,
+              "end": 24.563,
               "text": "so you never pay twice for one fix."
             },
             {
-              "start": 25.141,
-              "end": 30.042,
+              "start": 25.123,
+              "end": 29.965,
               "text": "Ask a large language model to write code from scratch on every ticket and you"
             },
             {
-              "start": 30.042,
-              "end": 36.025,
-              "text": "pay full energy to sample a fresh statistical guess each time—even though empirical studies of"
+              "start": 29.965,
+              "end": 35.939,
+              "text": "pay full energy to sample a fresh statistical guess each time, even though empirical studies of"
             },
             {
-              "start": 36.025,
-              "end": 42.899,
+              "start": 35.939,
+              "end": 42.731,
               "text": "public repositories show roughly seventy percent of files are close clones of work already solved elsewhere."
             },
             {
-              "start": 43.459,
-              "end": 51.589,
-              "text": "Human requests carry wide ambiguity, yet every processor ultimately executes simple loads, stores, arithmetic,"
+              "start": 43.291,
+              "end": 51.78,
+              "text": "Human requests carry wide ambiguity, yet every processor ultimately executes simple loads, stores, arithmetic, and"
             },
             {
-              "start": 51.589,
-              "end": 59.646,
-              "text": "and jumps. Translating intent across hundreds of surface languages injects silent mismatches at the seams—for"
+              "start": 51.78,
+              "end": 59.674,
+              "text": "jumps. Translating intent across hundreds of surface languages injects silent mismatches at the seams, for"
             },
             {
-              "start": 59.646,
-              "end": 66.15,
+              "start": 59.674,
+              "end": 66.228,
               "text": "instance, negative three modulo two equals positive one in Python yet negative one in C."
             },
             {
-              "start": 66.71,
-              "end": 75.239,
+              "start": 66.788,
+              "end": 75.314,
               "text": "The Reality Code Engine replaces that leaky translation funnel with four steps. First, author intent once as"
             },
             {
-              "start": 75.239,
-              "end": 83.61,
+              "start": 75.314,
+              "end": 83.682,
               "text": "a lossless state machine called a Form, carrying states, events, and an append-only step log. Second, pass"
             },
             {
-              "start": 83.61,
-              "end": 94.587,
+              "start": 83.682,
+              "end": 94.655,
               "text": "grammar, type, ownership, and mutation checks. Third, emit byte-matching Rust, Python, JavaScript, and Scala. Fourth, store accepted fixes."
             },
             {
-              "start": 95.147,
-              "end": 102.203,
+              "start": 95.215,
+              "end": 102.307,
               "text": "By construction, every input must either step cleanly to a declared state or record an explicit"
             },
             {
-              "start": 102.203,
-              "end": 110.669,
-              "text": "kept step—eliminating undefined crashes. When solving or repairing tasks, mechanisms run in strict order of energy"
+              "start": 102.307,
+              "end": 110.369,
+              "text": "kept step, eliminating undefined crashes. When solving or repairing tasks, mechanisms run in strict order of"
             },
             {
-              "start": 110.669,
-              "end": 119.21,
-              "text": "cost: microsecond lookup first, guarded rewrite rules second, constraint search third, and neural models only last."
+              "start": 110.369,
+              "end": 119.476,
+              "text": "energy cost: microsecond lookup first, guarded rewrite rules second, constraint search third, and neural models only last."
             },
             {
-              "start": 119.77,
-              "end": 127.991,
+              "start": 120.036,
+              "end": 128.22,
               "text": "Our three-dimensional polyhedron illustrates one checked state-machine core anchored by a hash-chained event log. Rather than"
             },
             {
-              "start": 127.991,
-              "end": 135.093,
+              "start": 128.22,
+              "end": 135.291,
               "text": "maintaining four separate codebases that drift from their comments and from one another over years of edits,"
             },
             {
-              "start": 135.093,
-              "end": 142.919,
+              "start": 135.291,
+              "end": 143.082,
               "text": "every target runtime is a verified mathematical projection of one master blueprint that replays identical event traces."
             },
             {
-              "start": 143.479,
-              "end": 153.734,
-              "text": "At public commit one-seven-six-two-f-b-four-b, the Lean 4 audit verifies five thousand five hundred thirty-seven theorem constants across sixty-four"
+              "start": 143.642,
+              "end": 154.233,
+              "text": "At commit f87d6af2, six independent Lean four-point-three-six proof kernels verify five thousand three hundred ninety-three theorem constants"
             },
             {
-              "start": 153.734,
-              "end": 163.573,
-              "text": "modules with zero unproven placeholders. Two thousand two hundred twenty-one conformance checks and eight hundred thirty-seven Rust unit tests"
+              "start": 154.233,
+              "end": 164.523,
+              "text": "from twelve hundred sixty-four declarations. At commit 8efcd0b0, four hundred ninety-one workspace tests, two hundred sixty-nine language"
             },
             {
-              "start": 163.573,
-              "end": 172.996,
-              "text": "pass with zero failures, costing forty-nine millijoules per check and fifteen point four joules across all sixty-two example blueprints."
+              "start": 164.523,
+              "end": 174.813,
+              "text": "grammars, and twelve hundred eight of twelve hundred eighty library functions pass, with blueprint checks costing forty-nine millijoules."
             },
             {
-              "start": 173.556,
-              "end": 182.596,
-              "text": "Every open boundary is stated plainly: twelve newer draft-zero-point-nine theorems remain unproved, no production optimizing compiler"
+              "start": 175.373,
+              "end": 183.908,
+              "text": "Every open boundary is stated plainly: twelve appendix theorems and large multi-repository translation benchmarks remain open,"
             },
             {
-              "start": 182.596,
-              "end": 189.801,
-              "text": "ships yet, outside stochastic repairs reached two point five percent above their two percent promotion cap"
+              "start": 183.908,
+              "end": 192.24,
+              "text": "seventy-two host-capability calls sit outside the in-memory sweep, outside stochastic repairs stayed in observation mode at"
             },
             {
-              "start": 189.801,
-              "end": 196.734,
-              "text": "and remained in observation mode, and all energy figures come from chip counters without a wall meter."
+              "start": 192.24,
+              "end": 198.472,
+              "text": "two point five percent, and all energy figures come from chip counters without a wall meter."
             }
           ]
         }
@@ -3718,7 +3718,7 @@
         "Any AI model may propose a candidate program, but a fast, strict checker alone decides what passes.",
         "Checking costs over seventeen hundred times less energy than generating, and saved fixes cut big AI calls sixteenfold."
       ],
-      "headline_metric": "40/40 Hard Tasks Solved · 16.7x Fewer Big Calls",
+      "headline_metric": "40/40 Closed · 23.99/24 Federated Rank · 16.7x Cut",
       "epistemic_tags": [
         "T",
         "E",
@@ -3732,40 +3732,40 @@
         "15s": {
           "video_url": "/media/tv/films/rce-jepa-15s.mp4",
           "vtt_url": "/media/tv/captions/rce-jepa-15s.vtt",
-          "duration_s": 22.8,
-          "bytes": 1410696,
-          "sha256": "75ff07f93a8f4c0ac2a2aa8e872e6be8f6a784aba7e5384dac3c201c8d2bdb38",
+          "duration_s": 26.5,
+          "bytes": 2961086,
+          "sha256": "49708a3ad0e0083dcbcca10ae3cea43748f9ad121a9e1bb6724b919da4dc4efe",
           "hook": "Predict program meaning instead of raw words, let a 49-millijoule checker decide, and cut recurring frontier calls 16.7 times.",
           "transcript": "First, instead of guessing raw code word by word, small models predict compact summaries of program meaning. Second, any AI model may propose a candidate program, but a fast, strict checker decides what passes. Third, checking uses seventeen hundred times less energy than generating, and saved fixes slash big model calls.",
           "cues": [
             {
               "start": 0.24,
-              "end": 3.363,
+              "end": 3.974,
               "text": "First, instead of guessing raw code word by word,"
             },
             {
-              "start": 3.363,
-              "end": 7.06,
+              "start": 3.974,
+              "end": 8.393,
               "text": "small models predict compact summaries of program meaning."
             },
             {
-              "start": 7.42,
-              "end": 11.084,
+              "start": 8.753,
+              "end": 13.077,
               "text": "Second, any AI model may propose a candidate program,"
             },
             {
-              "start": 11.084,
-              "end": 14.333,
+              "start": 13.077,
+              "end": 16.912,
               "text": "but a fast, strict checker decides what passes."
             },
             {
-              "start": 14.693,
-              "end": 19.73,
+              "start": 17.272,
+              "end": 23.053,
               "text": "Third, checking uses seventeen hundred times less energy than generating,"
             },
             {
-              "start": 19.73,
-              "end": 22.352,
+              "start": 23.053,
+              "end": 26.062,
               "text": "and saved fixes slash big model calls."
             }
           ]
@@ -3773,60 +3773,60 @@
         "45s": {
           "video_url": "/media/tv/films/rce-jepa-45s.mp4",
           "vtt_url": "/media/tv/captions/rce-jepa-45s.vtt",
-          "duration_s": 49.17,
-          "bytes": 2568639,
-          "sha256": "90de8e5615ff090de4713b079e5bda96deb2a8364d1c7c1d5a45a5121e413604",
+          "duration_s": 55.85,
+          "bytes": 5344584,
+          "sha256": "237490f33b0ae185a8fe09f01a19504e582b4f5a05d2db8b18fbd3e7e580817c",
           "hook": "How tiny meaning-summary models and a 49-millijoule Reality Code Engine checker close 100 percent of hard repair tasks.",
-          "transcript": "First, instead of guessing raw code word by word, small models predict compact summaries of program meaning. Second, any AI model may propose a candidate program, but a fast, strict checker decides what passes. Third, checking uses seventeen hundred times less energy than generating, and saved fixes slash big model calls. Generating one candidate with a local thirty-five-billion-parameter model burns eighty-four joules with zero safety guarantees. Checking a Reality Code Engine blueprint takes forty-nine millijoules—so any model can suggest, while only the inspector admits. With up to five rounds of exact checker feedback, frontier models close all forty open repair tasks, and saving those fixes cuts recurring calls sixteenfold.",
+          "transcript": "First, instead of guessing raw code word by word, small models predict compact summaries of program meaning. Second, any AI model may propose a candidate program, but a fast, strict checker decides what passes. Third, checking uses seventeen hundred times less energy than generating, and saved fixes slash big model calls. Generating one candidate with a local thirty-five-billion-parameter model burns eighty-four joules with zero safety guarantees. Checking a Reality Code Engine blueprint takes forty-nine millijoules, so any model can suggest, while only the inspector admits. With up to five rounds of exact checker feedback, frontier models close all forty open repair tasks, and saving those fixes cuts recurring calls sixteenfold.",
           "cues": [
             {
               "start": 0.28,
-              "end": 3.403,
+              "end": 4.014,
               "text": "First, instead of guessing raw code word by word,"
             },
             {
-              "start": 3.403,
-              "end": 7.1,
+              "start": 4.014,
+              "end": 8.433,
               "text": "small models predict compact summaries of program meaning."
             },
             {
-              "start": 7.54,
-              "end": 11.204,
+              "start": 8.873,
+              "end": 13.197,
               "text": "Second, any AI model may propose a candidate program,"
             },
             {
-              "start": 11.204,
-              "end": 14.453,
+              "start": 13.197,
+              "end": 17.032,
               "text": "but a fast, strict checker decides what passes."
             },
             {
-              "start": 14.893,
-              "end": 19.939,
+              "start": 17.472,
+              "end": 23.253,
               "text": "Third, checking uses seventeen hundred times less energy than generating,"
             },
             {
-              "start": 19.939,
-              "end": 22.565,
+              "start": 23.253,
+              "end": 26.262,
               "text": "and saved fixes slash big model calls."
             },
             {
-              "start": 23.005,
-              "end": 30.72,
+              "start": 26.702,
+              "end": 35.157,
               "text": "Generating one candidate with a local thirty-five-billion-parameter model burns eighty-four joules with zero safety guarantees."
             },
             {
-              "start": 30.72,
-              "end": 38.496,
-              "text": "Checking a Reality Code Engine blueprint takes forty-nine millijoules—so any model can suggest, while only the inspector admits."
+              "start": 35.157,
+              "end": 43.745,
+              "text": "Checking a Reality Code Engine blueprint takes forty-nine millijoules, so any model can suggest, while only the inspector admits."
             },
             {
-              "start": 38.936,
-              "end": 41.981,
+              "start": 44.185,
+              "end": 47.679,
               "text": "With up to five rounds of exact checker feedback,"
             },
             {
-              "start": 41.981,
-              "end": 48.631,
+              "start": 47.679,
+              "end": 55.308,
               "text": "frontier models close all forty open repair tasks, and saving those fixes cuts recurring calls sixteenfold."
             }
           ]
@@ -3834,95 +3834,95 @@
         "90s": {
           "video_url": "/media/tv/films/rce-jepa-90s.mp4",
           "vtt_url": "/media/tv/captions/rce-jepa-90s.vtt",
-          "duration_s": 98.8,
-          "bytes": 4368437,
-          "sha256": "65b99aaf3de0151acd0534d4e45f114b7d8438ecbc0d2b9bad168fb877eefbb9",
+          "duration_s": 98.55,
+          "bytes": 8246933,
+          "sha256": "ffe5d93af4234b1953a42cd86a904d1617778627f3059fa3904cb2c0fd682b87",
           "hook": "World Coding in plain words: 9.34x smaller blueprints, tiny 8-million-parameter predictors, 40/40 iterative closure, and strict promotion audits.",
           "transcript": "First, instead of guessing raw code word by word, small models predict compact summaries of program meaning. Second, any AI model may propose a candidate program, but a fast, strict checker decides what passes. Third, checking uses seventeen hundred times less energy than generating, and saved fixes slash big model calls. Ordinary source files bury real program logic under formatting, imports, and language quirks. Across one hundred eighty-five hand-written programs, Reality Code Engine blueprints shrink description length more than nine times, giving small neural models a compact, noise-free target. First, deterministic rules close one hundred eleven of one hundred fifty-one real-history tasks with zero AI calls. Second, tiny six-to-eight-million-parameter meaning predictors and energy scorers solve repairs under half a joule. Third, only remaining open tasks call a frontier model. Given up to five turns of exact checker diagnostics and public library headers, Claude Opus and Sonnet close all forty hard residual tasks with zero contradictions. Zero fuzzed bugs slip past the gate, and saved lookup cuts recurring frontier runs sixteen-point-seven times. When an outside stochastic repair step hit two point five percent against its pre-registered two percent ceiling, our harness honestly kept it in observation mode.",
           "cues": [
             {
               "start": 0.32,
-              "end": 3.871,
+              "end": 4.054,
               "text": "First, instead of guessing raw code word by word,"
             },
             {
-              "start": 3.871,
-              "end": 8.073,
+              "start": 4.054,
+              "end": 8.473,
               "text": "small models predict compact summaries of program meaning."
             },
             {
-              "start": 8.573,
-              "end": 12.742,
+              "start": 8.973,
+              "end": 13.297,
               "text": "Second, any AI model may propose a candidate program,"
             },
             {
-              "start": 12.742,
-              "end": 16.438,
+              "start": 13.297,
+              "end": 17.132,
               "text": "but a fast, strict checker decides what passes."
             },
             {
-              "start": 16.938,
-              "end": 22.675,
+              "start": 17.632,
+              "end": 23.413,
               "text": "Third, checking uses seventeen hundred times less energy than generating,"
             },
             {
-              "start": 22.675,
-              "end": 25.662,
+              "start": 23.413,
+              "end": 26.422,
               "text": "and saved fixes slash big model calls."
             },
             {
-              "start": 26.162,
-              "end": 32.006,
+              "start": 26.922,
+              "end": 32.764,
               "text": "Ordinary source files bury real program logic under formatting, imports, and language"
             },
             {
-              "start": 32.006,
-              "end": 39.636,
+              "start": 32.764,
+              "end": 40.392,
               "text": "quirks. Across one hundred eighty-five hand-written programs, Reality Code Engine blueprints shrink description"
             },
             {
-              "start": 39.636,
-              "end": 45.48,
+              "start": 40.392,
+              "end": 46.233,
               "text": "length more than nine times, giving small neural models a compact, noise-free target."
             },
             {
-              "start": 45.98,
-              "end": 53.206,
+              "start": 46.733,
+              "end": 53.929,
               "text": "First, deterministic rules close one hundred eleven of one hundred fifty-one real-history tasks"
             },
             {
-              "start": 53.206,
-              "end": 61.345,
+              "start": 53.929,
+              "end": 62.033,
               "text": "with zero AI calls. Second, tiny six-to-eight-million-parameter meaning predictors and energy scorers solve"
             },
             {
-              "start": 61.345,
-              "end": 67.659,
+              "start": 62.033,
+              "end": 68.319,
               "text": "repairs under half a joule. Third, only remaining open tasks call a frontier model."
             },
             {
-              "start": 68.159,
-              "end": 74.167,
+              "start": 68.819,
+              "end": 74.656,
               "text": "Given up to five turns of exact checker diagnostics and public library headers, Claude"
             },
             {
-              "start": 74.167,
-              "end": 80.386,
+              "start": 74.656,
+              "end": 80.696,
               "text": "Opus and Sonnet close all forty hard residual tasks with zero contradictions. Zero fuzzed"
             },
             {
-              "start": 80.386,
-              "end": 87.163,
+              "start": 80.696,
+              "end": 87.279,
               "text": "bugs slip past the gate, and saved lookup cuts recurring frontier runs sixteen-point-seven times."
             },
             {
-              "start": 87.663,
-              "end": 94.978,
+              "start": 87.779,
+              "end": 94.84,
               "text": "When an outside stochastic repair step hit two point five percent against its pre-registered two percent ceiling,"
             },
             {
-              "start": 94.978,
-              "end": 98.15,
+              "start": 94.84,
+              "end": 97.902,
               "text": "our harness honestly kept it in observation mode."
             }
           ]
@@ -3930,146 +3930,520 @@
         "180s": {
           "video_url": "/media/tv/films/rce-jepa-180s.mp4",
           "vtt_url": "/media/tv/captions/rce-jepa-180s.vtt",
-          "duration_s": 181.93,
-          "bytes": 8203187,
-          "sha256": "7002619ccd8507c8dc97eeb8927dbde624d80cc7cefe86fa4f6b8afcdeb00e27",
-          "hook": "Three-minute deep cut: joint embedding prediction for code, 6M–8.4M latent scorers, 40/40 iterative closure, 1.77-microjoule replay, and why 2.5% stayed in observe mode.",
-          "transcript": "First, instead of guessing raw code word by word, small models predict compact summaries of program meaning. Second, any AI model may propose a candidate program, but a fast, strict checker decides what passes. Third, checking uses seventeen hundred times less energy than generating, and saved fixes slash big model calls. For seventy years, computer science has chased one dream: describe what you want and get a working program. Modern language models generate fluent text, yet predicting surface code word by word tangles core meaning with punctuation trivia, burns tens of joules per guess, and quietly invents edge-case bugs. In visual world models, joint embedding predictors plan ahead by predicting compact summaries of a scene instead of rendering every blade of grass. Software needs one decisive addition: because a single unhandled input breaks execution, a fast deterministic checker must inspect every candidate before admission. Our World Coding cascade runs strictly from cheapest to dearest. First, exact deterministic rules close one hundred eleven of one hundred fifty-one real-history tasks with zero neural calls. Second, an eight-point-four-million-parameter meaning predictor and six-million-parameter energy scorer propose and rank blueprints in millijoules. Third, frontier models tackle only what remains. On Apple M5 Max chip counters, checking one blueprint costs forty-nine millijoules versus eighty-four point two five joules for a local thirty-five-billion-parameter draft—seventeen hundred eighteen times cheaper. Trained on strictly disjoint blueprints, our span-normalized six-million-parameter energy scorer tracks five-step repair depth with ninety-four percent consistency, cutting checker calls over twofold. In this three-dimensional architecture, every learned proposer—whether latent predictor, diffusion sampler, evolutionary search, or cloud reasoner—lives outside the trust boundary. Accepted blueprints enter the verified polyhedron, replay bit-for-bit across ten thousand five hundred six-language streams with zero mutant leaks, and crystallize into instant memory-mapped lookup. Across the forty open tasks left by rules alone, up to five rounds of exact checker error feedback with public standard-library signatures lift Claude Opus and Sonnet to forty out of forty with zero contradictions, and Grok to thirty-nine of forty. Crystallized lookup replays in one point seven seven microjoules, cutting two hundred Zipf-distributed arrivals down to twelve frontier calls. Pre-registered thresholds govern without exceptions: when the outside stochastic repair step closed three of one hundred nineteen tasks—two point five percent against a strict two point zero percent cap—it stayed locked in observation mode. Full from-scratch intent synthesis, multi-module energy calibration, and external wall-plug power meters remain open.",
+          "duration_s": 208.93,
+          "bytes": 17011818,
+          "sha256": "e1fef3f6096ba96b406c727c50cd5b39a851b528f9bd42fdf7576cf18ca684ad",
+          "hook": "Three-minute deep cut: joint embedding prediction for code, 6M to 8.4M latent scorers, 40/40 iterative closure, 1.77-microjoule replay, and why 2.5% stayed in observe mode.",
+          "transcript": "First, instead of guessing raw code word by word, small models predict compact summaries of program meaning. Second, any AI model may propose a candidate program, but a fast, strict checker decides what passes. Third, checking uses seventeen hundred times less energy than generating, and saved fixes slash big model calls. For seventy years, computer science has chased one dream: describe what you want and get a working program. Modern language models generate fluent text, yet predicting surface code word by word tangles core meaning with punctuation trivia, burns tens of joules per guess, and quietly invents edge-case bugs. In visual world models, joint embedding predictors plan ahead by predicting compact summaries of a scene instead of rendering every blade of grass. Software needs one decisive addition: because a single unhandled input breaks execution, a fast deterministic checker must inspect every candidate before admission. Our World Coding cascade runs strictly from cheapest to dearest. First, exact deterministic rules close one hundred eleven of one hundred fifty-one real-history tasks with zero neural calls. Second, an eight-point-four-million-parameter meaning predictor and six-million-parameter energy scorer propose and rank blueprints in millijoules. Third, frontier models tackle only what remains. On Apple M5 Max chip counters, checking one blueprint costs forty-nine millijoules versus eighty-four point two five joules for a local thirty-five-billion-parameter draft, seventeen hundred eighteen times cheaper. Trained on strictly disjoint blueprints, our span-normalized six-million-parameter energy scorer tracks five-step repair depth with ninety-four percent consistency, cutting checker calls over twofold. In this three-dimensional architecture, every learned proposer, whether latent predictor, diffusion sampler, evolutionary search, or cloud reasoner, lives outside the trust boundary. Accepted blueprints enter the verified polyhedron, replay bit-for-bit across ten thousand five hundred six-language streams with zero mutant leaks, and crystallize into instant memory-mapped lookup. Across the forty open tasks left by rules alone, five rounds of exact checker feedback lift Claude Opus and Sonnet to forty out of forty with zero contradictions, replaying in one point seven seven microjoules. At commit 8efcd0b0, four-node federated world models hold twenty-three point nine nine of twenty-four dimensions and solve all ninety-six holdouts. Pre-registered thresholds govern without exceptions: when the outside stochastic repair step closed three of one hundred nineteen tasks, two point five percent against a strict two point zero percent cap, it stayed locked in observation mode. Full from-scratch intent synthesis, multi-module energy calibration, and external wall-plug power meters remain open.",
           "cues": [
             {
               "start": 0.36,
-              "end": 3.483,
+              "end": 4.094,
               "text": "First, instead of guessing raw code word by word,"
             },
             {
-              "start": 3.483,
-              "end": 7.18,
+              "start": 4.094,
+              "end": 8.513,
               "text": "small models predict compact summaries of program meaning."
             },
             {
-              "start": 7.74,
-              "end": 11.404,
+              "start": 9.073,
+              "end": 13.397,
               "text": "Second, any AI model may propose a candidate program,"
             },
             {
-              "start": 11.404,
-              "end": 14.653,
+              "start": 13.397,
+              "end": 17.232,
               "text": "but a fast, strict checker decides what passes."
             },
             {
-              "start": 15.213,
-              "end": 20.259,
+              "start": 17.792,
+              "end": 23.573,
               "text": "Third, checking uses seventeen hundred times less energy than generating,"
             },
             {
-              "start": 20.259,
-              "end": 22.885,
+              "start": 23.573,
+              "end": 26.582,
               "text": "and saved fixes slash big model calls."
             },
             {
-              "start": 23.445,
-              "end": 29.433,
+              "start": 27.142,
+              "end": 33.918,
               "text": "For seventy years, computer science has chased one dream: describe what you want and get a"
             },
             {
-              "start": 29.433,
-              "end": 36.752,
+              "start": 33.918,
+              "end": 42.199,
               "text": "working program. Modern language models generate fluent text, yet predicting surface code word by word tangles"
             },
             {
-              "start": 36.752,
-              "end": 43.738,
+              "start": 42.199,
+              "end": 50.104,
               "text": "core meaning with punctuation trivia, burns tens of joules per guess, and quietly invents edge-case bugs."
             },
             {
-              "start": 44.298,
-              "end": 50.399,
+              "start": 50.664,
+              "end": 57.624,
               "text": "In visual world models, joint embedding predictors plan ahead by predicting compact summaries of a"
             },
             {
-              "start": 50.399,
-              "end": 56.376,
+              "start": 57.624,
+              "end": 64.443,
               "text": "scene instead of rendering every blade of grass. Software needs one decisive addition: because a"
             },
             {
-              "start": 56.376,
-              "end": 63.598,
+              "start": 64.443,
+              "end": 72.681,
               "text": "single unhandled input breaks execution, a fast deterministic checker must inspect every candidate before admission."
             },
             {
-              "start": 64.158,
-              "end": 70.96,
+              "start": 73.241,
+              "end": 81.025,
               "text": "Our World Coding cascade runs strictly from cheapest to dearest. First, exact deterministic rules close one"
             },
             {
-              "start": 70.96,
-              "end": 80.24,
+              "start": 81.025,
+              "end": 91.645,
               "text": "hundred eleven of one hundred fifty-one real-history tasks with zero neural calls. Second, an eight-point-four-million-parameter meaning predictor"
             },
             {
-              "start": 80.24,
-              "end": 88.631,
+              "start": 91.645,
+              "end": 101.247,
               "text": "and six-million-parameter energy scorer propose and rank blueprints in millijoules. Third, frontier models tackle only what remains."
             },
             {
-              "start": 89.191,
-              "end": 95.522,
-              "text": "On Apple M5 Max chip counters, checking one blueprint costs forty-nine millijoules versus eighty-four point two"
+              "start": 101.807,
+              "end": 109.468,
+              "text": "On Apple M5 Max chip counters, checking one blueprint costs forty-nine millijoules versus eighty-four point two five"
             },
             {
-              "start": 95.522,
-              "end": 103.85,
-              "text": "five joules for a local thirty-five-billion-parameter draft—seventeen hundred eighteen times cheaper. Trained on strictly disjoint blueprints, our"
+              "start": 109.468,
+              "end": 118.846,
+              "text": "joules for a local thirty-five-billion-parameter draft, seventeen hundred eighteen times cheaper. Trained on strictly disjoint blueprints, our"
             },
             {
-              "start": 103.85,
-              "end": 112.69,
+              "start": 118.846,
+              "end": 129.082,
               "text": "span-normalized six-million-parameter energy scorer tracks five-step repair depth with ninety-four percent consistency, cutting checker calls over twofold."
             },
             {
-              "start": 113.25,
-              "end": 121.556,
-              "text": "In this three-dimensional architecture, every learned proposer—whether latent predictor, diffusion sampler, evolutionary search, or cloud"
+              "start": 129.642,
+              "end": 138.563,
+              "text": "In this three-dimensional architecture, every learned proposer, whether latent predictor, diffusion sampler, evolutionary search, or"
             },
             {
-              "start": 121.556,
-              "end": 129.013,
-              "text": "reasoner—lives outside the trust boundary. Accepted blueprints enter the verified polyhedron, replay bit-for-bit across ten"
+              "start": 138.563,
+              "end": 147.078,
+              "text": "cloud reasoner, lives outside the trust boundary. Accepted blueprints enter the verified polyhedron, replay bit-for-bit across"
             },
             {
-              "start": 129.013,
-              "end": 136.106,
-              "text": "thousand five hundred six-language streams with zero mutant leaks, and crystallize into instant memory-mapped lookup."
+              "start": 147.078,
+              "end": 155.255,
+              "text": "ten thousand five hundred six-language streams with zero mutant leaks, and crystallize into instant memory-mapped lookup."
             },
             {
-              "start": 136.666,
-              "end": 143.143,
-              "text": "Across the forty open tasks left by rules alone, up to five rounds of exact checker error feedback with public"
+              "start": 155.815,
+              "end": 163.69,
+              "text": "Across the forty open tasks left by rules alone, five rounds of exact checker feedback lift Claude Opus"
             },
             {
-              "start": 143.143,
-              "end": 150.796,
-              "text": "standard-library signatures lift Claude Opus and Sonnet to forty out of forty with zero contradictions, and Grok to thirty-nine of"
+              "start": 163.69,
+              "end": 172.024,
+              "text": "and Sonnet to forty out of forty with zero contradictions, replaying in one point seven seven microjoules. At"
             },
             {
-              "start": 150.796,
-              "end": 159.569,
-              "text": "forty. Crystallized lookup replays in one point seven seven microjoules, cutting two hundred Zipf-distributed arrivals down to twelve frontier calls."
+              "start": 172.024,
+              "end": 183.034,
+              "text": "commit 8efcd0b0, four-node federated world models hold twenty-three point nine nine of twenty-four dimensions and solve all ninety-six holdouts."
             },
             {
-              "start": 160.129,
-              "end": 167.215,
+              "start": 183.594,
+              "end": 191.826,
               "text": "Pre-registered thresholds govern without exceptions: when the outside stochastic repair step closed three of one hundred"
             },
             {
-              "start": 167.215,
-              "end": 173.18,
-              "text": "nineteen tasks—two point five percent against a strict two point zero percent cap—it stayed locked in"
+              "start": 191.826,
+              "end": 198.685,
+              "text": "nineteen tasks, two point five percent against a strict two point zero percent cap, it stayed locked"
             },
             {
-              "start": 173.18,
-              "end": 181.152,
-              "text": "observation mode. Full from-scratch intent synthesis, multi-module energy calibration, and external wall-plug power meters remain open."
+              "start": 198.685,
+              "end": 208.152,
+              "text": "in observation mode. Full from-scratch intent synthesis, multi-module energy calibration, and external wall-plug power meters remain open."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "rce-form-jepa",
+      "title": "FormJEPA: Non-Collapse Canonical Program World Models, Federated Training, and Closed-Loop Actuator Verification",
+      "short_title": "FormJEPA World Models",
+      "category": "Reality Code Engine",
+      "paper_url": "/papers/rce-form-jepa/",
+      "pdf_url": "/pdfs/rce-form-jepa.pdf",
+      "figures_url": "/constellation/",
+      "about_url": "/about/rce-form-jepa/",
+      "tutorial_lab_id": "lab-06-rce-world-coding",
+      "narrator_name": "Hari",
+      "narrator_profile": "Engaging Educator · South Asian English",
+      "plain_bullets": [
+        "Four distributed computers train one compact program world model together without collapsing its twenty-four meaning dimensions.",
+        "Numbering variables and helper functions by structural position keeps thirty-five Rust, Python, and C call graphs invariant under renaming.",
+        "A compiled safety controller runs at five hundred hertz in physics simulation, holding contact force twenty times below human-safety limits."
+      ],
+      "headline_metric": "23.99/24 Rank · 96/96 Holdouts · 6.90 N @ 500 Hz",
+      "epistemic_tags": [
+        "T",
+        "E",
+        "M"
+      ],
+      "energy_tier": "Deterministic Suite",
+      "energy_disclosure": "Deterministic 491-test suite and MuJoCo 4.0.1 physics simulation; no hardware power shunt attached.",
+      "cutaway_3d": "12_form_jepa_mujoco_lattice",
+      "poster_url": "/media/tv/posters/rce-form-jepa-poster.jpg",
+      "tiers": {
+        "15s": {
+          "video_url": "/media/tv/films/rce-form-jepa-15s.mp4",
+          "vtt_url": "/media/tv/captions/rce-form-jepa-15s.vtt",
+          "duration_s": 26.88,
+          "bytes": 3536790,
+          "sha256": "b81d6547b2c58918478834903410a73e522faf0002a59babdcf7d13028ac8036",
+          "hook": "Four federated nodes train a non-collapsing program world model, keep 35 Rust, Python, and C call graphs invariant, and bound 500-hertz robotic contact.",
+          "transcript": "First, four distributed computers train one compact program world model together while keeping virtually all twenty-four meaning dimensions active. Second, replacing variable names with structural positions keeps multi-function Rust, Python, and C call graphs completely unchanged. Third, a compiled controller guides a five-hundred-hertz simulated robot arm within half a millimeter and gentle contact force.",
+          "cues": [
+            {
+              "start": 0.24,
+              "end": 4.21,
+              "text": "First, four distributed computers train one compact program world"
+            },
+            {
+              "start": 4.21,
+              "end": 9.157,
+              "text": "model together while keeping virtually all twenty-four meaning dimensions active."
+            },
+            {
+              "start": 9.517,
+              "end": 15.033,
+              "text": "Second, replacing variable names with structural positions keeps multi-function Rust,"
+            },
+            {
+              "start": 15.033,
+              "end": 18.084,
+              "text": "Python, and C call graphs completely unchanged."
+            },
+            {
+              "start": 18.444,
+              "end": 23.015,
+              "text": "Third, a compiled controller guides a five-hundred-hertz simulated robot"
+            },
+            {
+              "start": 23.015,
+              "end": 26.444,
+              "text": "arm within half a millimeter and gentle contact force."
+            }
+          ]
+        },
+        "45s": {
+          "video_url": "/media/tv/films/rce-form-jepa-45s.mp4",
+          "vtt_url": "/media/tv/captions/rce-form-jepa-45s.vtt",
+          "duration_s": 52.7,
+          "bytes": 5778776,
+          "sha256": "6c0e168001c6193348c55f4b4bdcab4d99b5c153dd757f8d3bb5a4012a4d6a80",
+          "hook": "How canonical program blueprints stop representation collapse across four federated nodes and verify a 500-hertz simulated contact controller.",
+          "transcript": "First, four distributed computers train one compact program world model together while keeping virtually all twenty-four meaning dimensions active. Second, replacing variable names with structural positions keeps multi-function Rust, Python, and C call graphs completely unchanged. Third, a compiled controller guides a five-hundred-hertz simulated robot arm within half a millimeter and gentle contact force. When separate teams average neural weights on raw source code, differing variable names blur the signal until every program looks identical. Numbering bindings by position keeps twenty-three point nine nine of twenty-four dimensions alive. Guided by that crisp representation, the checker admits all ninety-six held-out repairs with zero bad commits and holds simulated robot contact twenty times below human force limits.",
+          "cues": [
+            {
+              "start": 0.28,
+              "end": 4.25,
+              "text": "First, four distributed computers train one compact program world"
+            },
+            {
+              "start": 4.25,
+              "end": 9.197,
+              "text": "model together while keeping virtually all twenty-four meaning dimensions active."
+            },
+            {
+              "start": 9.637,
+              "end": 15.153,
+              "text": "Second, replacing variable names with structural positions keeps multi-function Rust,"
+            },
+            {
+              "start": 15.153,
+              "end": 18.204,
+              "text": "Python, and C call graphs completely unchanged."
+            },
+            {
+              "start": 18.644,
+              "end": 23.215,
+              "text": "Third, a compiled controller guides a five-hundred-hertz simulated robot"
+            },
+            {
+              "start": 23.215,
+              "end": 26.644,
+              "text": "arm within half a millimeter and gentle contact force."
+            },
+            {
+              "start": 27.084,
+              "end": 35.341,
+              "text": "When separate teams average neural weights on raw source code, differing variable names blur the signal until every program looks identical."
+            },
+            {
+              "start": 35.341,
+              "end": 41.121,
+              "text": "Numbering bindings by position keeps twenty-three point nine nine of twenty-four dimensions alive."
+            },
+            {
+              "start": 41.561,
+              "end": 46.95,
+              "text": "Guided by that crisp representation, the checker admits all ninety-six held-out repairs with"
+            },
+            {
+              "start": 46.95,
+              "end": 52.163,
+              "text": "zero bad commits and holds simulated robot contact twenty times below human force limits."
+            }
+          ]
+        },
+        "90s": {
+          "video_url": "/media/tv/films/rce-form-jepa-90s.mp4",
+          "vtt_url": "/media/tv/captions/rce-form-jepa-90s.vtt",
+          "duration_s": 88.57,
+          "bytes": 8420215,
+          "sha256": "f8a50abad8594504c8d965dcbed4612cfe33e6a811565efa6ca843473d24de3d",
+          "hook": "Inside Study 30 at commit 8efcd0b0: 23.99/24 federated latent rank, 35 zero-drift call graphs, 94.4% library execution, and 500-hertz MuJoCo safety.",
+          "transcript": "First, four distributed computers train one compact program world model together while keeping virtually all twenty-four meaning dimensions active. Second, replacing variable names with structural positions keeps multi-function Rust, Python, and C call graphs completely unchanged. Third, a compiled controller guides a five-hundred-hertz simulated robot arm within half a millimeter and gentle contact force. Decoder-free world models predict compact state summaries rather than verbose text, yet distributed training easily collapses to a constant vector. Pairing variance-covariance floors and a slow moving target with position-numbered call graphs preserves full rank and zero rename drift. At public commit 8efcd0b0, all two hundred sixty-nine language grammars round-trip cleanly, ninety-four point four percent of the twelve hundred eighty standard-library functions execute deterministically in memory, and our native compiler emits machine code without external toolchains. Across four federated nodes, held-out synthesis solves ninety-six of ninety-six tasks with zero false admissions, thirty-five Rust, Python, and C call graphs hold zero drift, and four five-hundred-hertz contact runs stay below six point nine newtons. All four hundred ninety-one workspace tests reproduce from one clean build, while physical robot load-cell trials and circuit-board power shunts remain the next hardware step.",
+          "cues": [
+            {
+              "start": 0.32,
+              "end": 4.29,
+              "text": "First, four distributed computers train one compact program world"
+            },
+            {
+              "start": 4.29,
+              "end": 9.237,
+              "text": "model together while keeping virtually all twenty-four meaning dimensions active."
+            },
+            {
+              "start": 9.737,
+              "end": 15.253,
+              "text": "Second, replacing variable names with structural positions keeps multi-function Rust,"
+            },
+            {
+              "start": 15.253,
+              "end": 18.304,
+              "text": "Python, and C call graphs completely unchanged."
+            },
+            {
+              "start": 18.804,
+              "end": 23.375,
+              "text": "Third, a compiled controller guides a five-hundred-hertz simulated robot"
+            },
+            {
+              "start": 23.375,
+              "end": 26.804,
+              "text": "arm within half a millimeter and gentle contact force."
+            },
+            {
+              "start": 27.304,
+              "end": 33.179,
+              "text": "Decoder-free world models predict compact state summaries rather than verbose text, yet distributed"
+            },
+            {
+              "start": 33.179,
+              "end": 38.698,
+              "text": "training easily collapses to a constant vector. Pairing variance-covariance floors and a slow"
+            },
+            {
+              "start": 38.698,
+              "end": 44.099,
+              "text": "moving target with position-numbered call graphs preserves full rank and zero rename drift."
+            },
+            {
+              "start": 44.599,
+              "end": 50.322,
+              "text": "At public commit 8efcd0b0, all two hundred sixty-nine language grammars round-trip cleanly,"
+            },
+            {
+              "start": 50.322,
+              "end": 56.233,
+              "text": "ninety-four point four percent of the twelve hundred eighty standard-library functions execute"
+            },
+            {
+              "start": 56.233,
+              "end": 62.522,
+              "text": "deterministically in memory, and our native compiler emits machine code without external toolchains."
+            },
+            {
+              "start": 63.022,
+              "end": 68.393,
+              "text": "Across four federated nodes, held-out synthesis solves ninety-six of ninety-six tasks with"
+            },
+            {
+              "start": 68.393,
+              "end": 72.928,
+              "text": "zero false admissions, thirty-five Rust, Python, and C call graphs hold zero"
+            },
+            {
+              "start": 72.928,
+              "end": 77.822,
+              "text": "drift, and four five-hundred-hertz contact runs stay below six point nine newtons."
+            },
+            {
+              "start": 78.322,
+              "end": 82.457,
+              "text": "All four hundred ninety-one workspace tests reproduce from one clean build,"
+            },
+            {
+              "start": 82.457,
+              "end": 87.916,
+              "text": "while physical robot load-cell trials and circuit-board power shunts remain the next hardware step."
+            }
+          ]
+        },
+        "180s": {
+          "video_url": "/media/tv/films/rce-form-jepa-180s.mp4",
+          "vtt_url": "/media/tv/captions/rce-form-jepa-180s.vtt",
+          "duration_s": 193.3,
+          "bytes": 17420221,
+          "sha256": "c71e5a564d30392e93252ec53661f8e07092d528c1faf0e39cf518a96867a33d",
+          "hook": "Three-minute deep cut: federated non-collapse world models, 35 multi-function Rust/Python/C call graphs, 1,208 library functions, and 500-hertz MuJoCo 4.0.1 contact verification.",
+          "transcript": "First, four distributed computers train one compact program world model together while keeping virtually all twenty-four meaning dimensions active. Second, replacing variable names with structural positions keeps multi-function Rust, Python, and C call graphs completely unchanged. Third, a compiled controller guides a five-hundred-hertz simulated robot arm within half a millimeter and gentle contact force. Predicting software behavior in compact latent space avoids generating thousands of redundant syntax tokens, yet two obstacles block real deployments. First, without a reconstruction decoder, federated averaging across distributed nodes can collapse every embedding toward a single point. Second, renaming helper functions or local variables scrambles ordinary code representations across files. Imagine four engineering workshops training one shared intuition from nameless mechanical drawings. Because every variable and helper call is indexed by its exact structural position rather than an arbitrary label, every workshop reinforces the same underlying dynamics, while a deterministic inspector still checks every proposed change before admission. At commit 8efcd0b0, source code across two hundred sixty-nine language grammars lifts into canonical state machines. Multi-function modules across Rust, Python, and C hash each helper structurally and pass messages up the topological call graph. Four federated nodes average updates under variance-covariance regularization and a ninety-six percent moving target. Across our twenty-four-dimensional latent space, effective rank holds at twenty-three point nine nine out of twenty-four, confirming near-ideal directional spread without collapse. On thirty-five multi-function call-graph modules spanning Rust, Python, and C, adversarial renaming of variables and internal functions yields exact zero Manhattan drift, while guiding search to all ninety-six held-out repairs. This three-dimensional view pairs the four-node canonical core above with a five-hundred-hertz robotic contact cell below. Underneath, twelve hundred eight of twelve hundred eighty standard-library functions execute deterministically in memory, and our native backend emits standalone processor and WebAssembly binaries across four decidable equivalence fragments without external compiler suites. Stepping the compiled controller every two milliseconds against MuJoCo four-point-zero-one rigid-body contact dynamics across four approach episodes held position tracking within zero point four eight millimeters. Peak contact force reached just six point nine zero newtons against the one-hundred-forty-newton collaborative ceiling, peak pressure stayed twenty-three times below limit, and system identification recovered the exact two-millisecond step. Every boundary is stated up front: zero invalid candidates passed the checker gate, seventy-two capability-gated host functions remain isolated outside the in-memory ninety-four point four percent library sweep, any non-zero rename drift falsifies call-graph canonicalization, and physical robot arm trials with inline load cells and direct-current power shunts remain open.",
+          "cues": [
+            {
+              "start": 0.36,
+              "end": 4.33,
+              "text": "First, four distributed computers train one compact program world"
+            },
+            {
+              "start": 4.33,
+              "end": 9.277,
+              "text": "model together while keeping virtually all twenty-four meaning dimensions active."
+            },
+            {
+              "start": 9.837,
+              "end": 15.353,
+              "text": "Second, replacing variable names with structural positions keeps multi-function Rust,"
+            },
+            {
+              "start": 15.353,
+              "end": 18.404,
+              "text": "Python, and C call graphs completely unchanged."
+            },
+            {
+              "start": 18.964,
+              "end": 23.535,
+              "text": "Third, a compiled controller guides a five-hundred-hertz simulated robot"
+            },
+            {
+              "start": 23.535,
+              "end": 26.964,
+              "text": "arm within half a millimeter and gentle contact force."
+            },
+            {
+              "start": 27.524,
+              "end": 35.454,
+              "text": "Predicting software behavior in compact latent space avoids generating thousands of redundant syntax tokens, yet two obstacles"
+            },
+            {
+              "start": 35.454,
+              "end": 44.139,
+              "text": "block real deployments. First, without a reconstruction decoder, federated averaging across distributed nodes can collapse every embedding"
+            },
+            {
+              "start": 44.139,
+              "end": 52.259,
+              "text": "toward a single point. Second, renaming helper functions or local variables scrambles ordinary code representations across files."
+            },
+            {
+              "start": 52.819,
+              "end": 60.09,
+              "text": "Imagine four engineering workshops training one shared intuition from nameless mechanical drawings. Because every variable and"
+            },
+            {
+              "start": 60.09,
+              "end": 65.976,
+              "text": "helper call is indexed by its exact structural position rather than an arbitrary label, every workshop"
+            },
+            {
+              "start": 65.976,
+              "end": 73.189,
+              "text": "reinforces the same underlying dynamics, while a deterministic inspector still checks every proposed change before admission."
+            },
+            {
+              "start": 73.749,
+              "end": 81.306,
+              "text": "At commit 8efcd0b0, source code across two hundred sixty-nine language grammars lifts into canonical state machines."
+            },
+            {
+              "start": 81.306,
+              "end": 88.081,
+              "text": "Multi-function modules across Rust, Python, and C hash each helper structurally and pass messages up the"
+            },
+            {
+              "start": 88.081,
+              "end": 97.267,
+              "text": "topological call graph. Four federated nodes average updates under variance-covariance regularization and a ninety-six percent moving target."
+            },
+            {
+              "start": 97.827,
+              "end": 105.519,
+              "text": "Across our twenty-four-dimensional latent space, effective rank holds at twenty-three point nine nine out of twenty-four, confirming"
+            },
+            {
+              "start": 105.519,
+              "end": 114.084,
+              "text": "near-ideal directional spread without collapse. On thirty-five multi-function call-graph modules spanning Rust, Python, and C, adversarial renaming"
+            },
+            {
+              "start": 114.084,
+              "end": 121.484,
+              "text": "of variables and internal functions yields exact zero Manhattan drift, while guiding search to all ninety-six held-out repairs."
+            },
+            {
+              "start": 122.044,
+              "end": 128.82,
+              "text": "This three-dimensional view pairs the four-node canonical core above with a five-hundred-hertz robotic contact cell below."
+            },
+            {
+              "start": 128.82,
+              "end": 135.985,
+              "text": "Underneath, twelve hundred eight of twelve hundred eighty standard-library functions execute deterministically in memory, and our"
+            },
+            {
+              "start": 135.985,
+              "end": 143.982,
+              "text": "native backend emits standalone processor and WebAssembly binaries across four decidable equivalence fragments without external compiler suites."
+            },
+            {
+              "start": 144.542,
+              "end": 153.095,
+              "text": "Stepping the compiled controller every two milliseconds against MuJoCo four-point-zero-one rigid-body contact dynamics across four approach episodes held"
+            },
+            {
+              "start": 153.095,
+              "end": 160.194,
+              "text": "position tracking within zero point four eight millimeters. Peak contact force reached just six point nine zero newtons against"
+            },
+            {
+              "start": 160.194,
+              "end": 169.808,
+              "text": "the one-hundred-forty-newton collaborative ceiling, peak pressure stayed twenty-three times below limit, and system identification recovered the exact two-millisecond step."
+            },
+            {
+              "start": 170.368,
+              "end": 177.335,
+              "text": "Every boundary is stated up front: zero invalid candidates passed the checker gate, seventy-two capability-gated host"
+            },
+            {
+              "start": 177.335,
+              "end": 185.015,
+              "text": "functions remain isolated outside the in-memory ninety-four point four percent library sweep, any non-zero rename drift falsifies"
+            },
+            {
+              "start": 185.015,
+              "end": 192.517,
+              "text": "call-graph canonicalization, and physical robot arm trials with inline load cells and direct-current power shunts remain open."
             }
           ]
         }
@@ -4092,7 +4466,7 @@
         "Maximum compiler optimization burns upfront chip energy that never pays back on up to thirty percent of programs.",
         "Fingerprinting code by variable position reuses compiled builds safely, cutting warm Rust compile energy over four hundred times."
       ],
-      "headline_metric": "448.5x Rebuild Energy Cut · 0/500 Mix-Ups",
+      "headline_metric": "3 Native Targets · 448.5x Cache Save · 0/500 Mix-Ups",
       "epistemic_tags": [
         "T",
         "E",
@@ -4106,35 +4480,35 @@
         "15s": {
           "video_url": "/media/tv/films/rce-compile-15s.mp4",
           "vtt_url": "/media/tv/captions/rce-compile-15s.vtt",
-          "duration_s": 23.37,
-          "bytes": 1456223,
-          "sha256": "6062ffd2d2a02e369121509b5d3a8090ed0cfd029a3d1de15a68c5ff9da13652",
-          "hook": "Thirty percent of maximum-optimization builds never earn back their compile energy—unless positional caching cuts warm rebuilds 448 times.",
+          "duration_s": 27.75,
+          "bytes": 3103952,
+          "sha256": "baad867cd5fc7ddea3d6cf11b34fc1c7cea20fc6013c93f810ce232003d75d19",
+          "hook": "Thirty percent of maximum-optimization builds never earn back their compile energy, unless positional caching cuts warm rebuilds 448 times.",
           "transcript": "First, real compilers break any single descriptive law, so this study defines a seven-part yardstick instead. Second, maximum compiler optimization burns upfront energy that never pays back on thirty percent of test programs. Third, fingerprinting code by variable position reuses builds with zero mix-ups, cutting Rust compile energy four hundredfold.",
           "cues": [
             {
               "start": 0.24,
-              "end": 6.747,
+              "end": 7.614,
               "text": "First, real compilers break any single descriptive law, so this study defines a seven-part yardstick instead."
             },
             {
-              "start": 7.027,
-              "end": 11.284,
+              "start": 7.974,
+              "end": 12.835,
               "text": "Second, maximum compiler optimization burns upfront energy that"
             },
             {
-              "start": 11.284,
-              "end": 14.731,
+              "start": 12.835,
+              "end": 16.77,
               "text": "never pays back on thirty percent of test programs."
             },
             {
-              "start": 15.011,
-              "end": 20.086,
+              "start": 17.13,
+              "end": 23.641,
               "text": "Third, fingerprinting code by variable position reuses builds with zero mix-ups,"
             },
             {
-              "start": 20.086,
-              "end": 22.94,
+              "start": 23.641,
+              "end": 27.303,
               "text": "cutting Rust compile energy four hundredfold."
             }
           ]
@@ -4142,55 +4516,55 @@
         "45s": {
           "video_url": "/media/tv/films/rce-compile-45s.mp4",
           "vtt_url": "/media/tv/captions/rce-compile-45s.vtt",
-          "duration_s": 52.37,
-          "bytes": 2769631,
-          "sha256": "427346205ea5f4f7d39eb79895a1b31a26471d72e224ff5a8a7c8faeb2492458",
+          "duration_s": 52.93,
+          "bytes": 5220042,
+          "sha256": "7945f83b917e25802184d9f4866f2b5432139de67dd5515e75f983f1f6d3bf4d",
           "hook": "Tested across twelve compiler families and three hundred Linux chip-counter builds: when heavy optimization loses energy and how smart caching fixes it.",
-          "transcript": "First, real compilers break any single descriptive law, so this study defines a seven-part yardstick instead. Second, maximum compiler optimization burns upfront energy that never pays back on thirty percent of test programs. Third, fingerprinting code by variable position reuses builds with zero mix-ups, cutting Rust compile energy four hundredfold. Developers turn on maximum optimization out of habit. Yet spending tens of joules compiling a short-lived tool is like grinding an axe for hours to chop one twig—unless you reuse the blade. Pre-compiling shared runtime code once and indexing builds by variable binding positions slashes compilation energy while catching every swapped-variable bug.",
+          "transcript": "First, real compilers break any single descriptive law, so this study defines a seven-part yardstick instead. Second, maximum compiler optimization burns upfront energy that never pays back on thirty percent of test programs. Third, fingerprinting code by variable position reuses builds with zero mix-ups, cutting Rust compile energy four hundredfold. Developers turn on maximum optimization out of habit. Yet spending tens of joules compiling a short-lived tool is like grinding an axe for hours to chop one twig, unless you reuse the blade. Pre-compiling shared runtime code once and indexing builds by variable binding positions slashes compilation energy while catching every swapped-variable bug.",
           "cues": [
             {
               "start": 0.28,
-              "end": 7.696,
+              "end": 7.654,
               "text": "First, real compilers break any single descriptive law, so this study defines a seven-part yardstick instead."
             },
             {
-              "start": 8.136,
-              "end": 12.98,
+              "start": 8.094,
+              "end": 12.955,
               "text": "Second, maximum compiler optimization burns upfront energy that"
             },
             {
-              "start": 12.98,
-              "end": 16.901,
+              "start": 12.955,
+              "end": 16.89,
               "text": "never pays back on thirty percent of test programs."
             },
             {
-              "start": 17.341,
-              "end": 23.459,
+              "start": 17.33,
+              "end": 23.841,
               "text": "Third, fingerprinting code by variable position reuses builds with zero mix-ups,"
             },
             {
-              "start": 23.459,
-              "end": 26.901,
+              "start": 23.841,
+              "end": 27.503,
               "text": "cutting Rust compile energy four hundredfold."
             },
             {
-              "start": 27.341,
-              "end": 34.656,
+              "start": 27.943,
+              "end": 35.15,
               "text": "Developers turn on maximum optimization out of habit. Yet spending tens of joules compiling a short-lived"
             },
             {
-              "start": 34.656,
-              "end": 40.438,
-              "text": "tool is like grinding an axe for hours to chop one twig—unless you reuse the blade."
+              "start": 35.15,
+              "end": 40.915,
+              "text": "tool is like grinding an axe for hours to chop one twig, unless you reuse the blade."
             },
             {
-              "start": 40.878,
-              "end": 45.759,
+              "start": 41.355,
+              "end": 46.277,
               "text": "Pre-compiling shared runtime code once and indexing builds by variable"
             },
             {
-              "start": 45.759,
-              "end": 51.825,
+              "start": 46.277,
+              "end": 52.394,
               "text": "binding positions slashes compilation energy while catching every swapped-variable bug."
             }
           ]
@@ -4198,90 +4572,90 @@
         "90s": {
           "video_url": "/media/tv/films/rce-compile-90s.mp4",
           "vtt_url": "/media/tv/captions/rce-compile-90s.vtt",
-          "duration_s": 90.1,
-          "bytes": 4095099,
-          "sha256": "43c4be4aa03f4e9a550c13662f687d22e1406751509753c56caf41e95f7ed11a",
+          "duration_s": 103.6,
+          "bytes": 8704640,
+          "sha256": "c7dcc067c45cc447321878bfbcadc3ee0b67faf1d21b8dd8d36d27abc7970782",
           "hook": "Falsifying a descriptive law of compilation across 12 compiler families, measuring optimization payback horizons, and proving De Bruijn cache safety.",
-          "transcript": "First, real compilers break any single descriptive law, so this study defines a seven-part yardstick instead. Second, maximum compiler optimization burns upfront energy that never pays back on thirty percent of test programs. Third, fingerprinting code by variable position reuses builds with zero mix-ups, cutting Rust compile energy four hundredfold. We tested a sweeping claim—that every compiler lowers canonical forms while tracking energy and preserving meaning—against twelve real compiler families. In practice, none tracks joules, none hashes name-free code, and automated fuzzers have uncovered thousands of C compiler bugs. Restating compilation as a seven-part standard lets us measure exact payback horizons across twenty kernels and fifteen toolchain tiers: optimized C beats Python after twenty-four hundred ninety runs, while shared Rust runtime libraries cut build energy twentyfold. Simply erasing variable names caused one hundred fifty dangerous cache collisions whenever two variables swapped roles. Replacing names with De Bruijn binding positions hit zero false matches across five hundred verified mutants and cut warm C and Rust rebuilds up to four hundred forty-eight times. All energy figures come from built-in Linux processor counters rather than an external wall wattmeter, and every external citation carries an explicit verification badge.",
+          "transcript": "First, real compilers break any single descriptive law, so this study defines a seven-part yardstick instead. Second, maximum compiler optimization burns upfront energy that never pays back on thirty percent of test programs. Third, fingerprinting code by variable position reuses builds with zero mix-ups, cutting Rust compile energy four hundredfold. We tested a sweeping claim, that every compiler lowers canonical forms while tracking energy and preserving meaning, against twelve real compiler families. In practice, none tracks joules, none hashes name-free code, and automated fuzzers have uncovered thousands of C compiler bugs. Restating compilation as a seven-part standard lets us measure exact payback horizons across twenty kernels and fifteen toolchain tiers: optimized C beats Python after twenty-four hundred ninety runs, while shared Rust runtime libraries cut build energy twentyfold. Simply erasing variable names caused one hundred fifty dangerous cache collisions whenever two variables swapped roles. Replacing names with De Bruijn binding positions hit zero false matches across five hundred verified mutants and cut warm C and Rust rebuilds up to four hundred forty-eight times. All energy figures come from built-in Linux processor counters rather than an external wall wattmeter, and every external citation carries an explicit verification badge.",
           "cues": [
             {
               "start": 0.32,
-              "end": 6.962,
+              "end": 7.694,
               "text": "First, real compilers break any single descriptive law, so this study defines a seven-part yardstick instead."
             },
             {
-              "start": 7.462,
-              "end": 11.811,
+              "start": 8.194,
+              "end": 13.055,
               "text": "Second, maximum compiler optimization burns upfront energy that"
             },
             {
-              "start": 11.811,
-              "end": 15.332,
+              "start": 13.055,
+              "end": 16.99,
               "text": "never pays back on thirty percent of test programs."
             },
             {
-              "start": 15.832,
-              "end": 21.32,
+              "start": 17.49,
+              "end": 24.001,
               "text": "Third, fingerprinting code by variable position reuses builds with zero mix-ups,"
             },
             {
-              "start": 21.32,
-              "end": 24.406,
+              "start": 24.001,
+              "end": 27.663,
               "text": "cutting Rust compile energy four hundredfold."
             },
             {
-              "start": 24.906,
-              "end": 30.756,
-              "text": "We tested a sweeping claim—that every compiler lowers canonical forms while tracking energy"
+              "start": 28.163,
+              "end": 34.319,
+              "text": "We tested a sweeping claim, that every compiler lowers canonical forms while tracking"
             },
             {
-              "start": 30.756,
-              "end": 37.12,
-              "text": "and preserving meaning—against twelve real compiler families. In practice, none tracks joules, none"
+              "start": 34.319,
+              "end": 41.706,
+              "text": "energy and preserving meaning, against twelve real compiler families. In practice, none tracks joules,"
             },
             {
-              "start": 37.12,
-              "end": 42.841,
-              "text": "hashes name-free code, and automated fuzzers have uncovered thousands of C compiler bugs."
+              "start": 41.706,
+              "end": 48.513,
+              "text": "none hashes name-free code, and automated fuzzers have uncovered thousands of C compiler bugs."
             },
             {
-              "start": 43.341,
-              "end": 48.849,
+              "start": 49.013,
+              "end": 55.541,
               "text": "Restating compilation as a seven-part standard lets us measure exact payback horizons"
             },
             {
-              "start": 48.849,
-              "end": 54.098,
+              "start": 55.541,
+              "end": 61.763,
               "text": "across twenty kernels and fifteen toolchain tiers: optimized C beats Python after"
             },
             {
-              "start": 54.098,
-              "end": 60.384,
+              "start": 61.763,
+              "end": 69.213,
               "text": "twenty-four hundred ninety runs, while shared Rust runtime libraries cut build energy twentyfold."
             },
             {
-              "start": 60.884,
-              "end": 67.71,
+              "start": 69.713,
+              "end": 77.517,
               "text": "Simply erasing variable names caused one hundred fifty dangerous cache collisions whenever two variables swapped"
             },
             {
-              "start": 67.71,
-              "end": 73.682,
+              "start": 77.517,
+              "end": 84.346,
               "text": "roles. Replacing names with De Bruijn binding positions hit zero false matches across five hundred"
             },
             {
-              "start": 73.682,
-              "end": 78.984,
+              "start": 84.346,
+              "end": 90.408,
               "text": "verified mutants and cut warm C and Rust rebuilds up to four hundred forty-eight times."
             },
             {
-              "start": 79.484,
-              "end": 85.493,
+              "start": 90.908,
+              "end": 98.178,
               "text": "All energy figures come from built-in Linux processor counters rather than an external wall wattmeter,"
             },
             {
-              "start": 85.493,
-              "end": 89.44,
+              "start": 98.178,
+              "end": 102.953,
               "text": "and every external citation carries an explicit verification badge."
             }
           ]
@@ -4289,140 +4663,140 @@
         "180s": {
           "video_url": "/media/tv/films/rce-compile-180s.mp4",
           "vtt_url": "/media/tv/captions/rce-compile-180s.vtt",
-          "duration_s": 185.9,
-          "bytes": 8255665,
-          "sha256": "370df2988f0b821c3e57996cc4046d808708b8aa575edf9c3510c7a307183dfc",
+          "duration_s": 213.88,
+          "bytes": 17281600,
+          "sha256": "e421e7d06490d68fea8d228728f710ee1480e0f11c747af8512e85e14b45a001",
           "hook": "Three-minute deep cut: auditing 12 compiler families, 300 checksum-verified Linux energy builds, shared runtime preludes, and 500-mutant De Bruijn cache proofs.",
-          "transcript": "First, real compilers break any single descriptive law, so this study defines a seven-part yardstick instead. Second, maximum compiler optimization burns upfront energy that never pays back on thirty percent of test programs. Third, fingerprinting code by variable position reuses builds with zero mix-ups, cutting Rust compile energy four hundredfold. An assistant system proposed a sweeping Law of Compilation claiming every compiler preserves meaning across canonical forms toward physical Landauer limits. Checked against twelve real compiler families—spanning C, Rust, Fortran, Haskell, verified CompCert, and tensor compilers—that universal description flatly failed on every major clause. Claiming every building already has fire sprinklers is false; writing a clear fire code lets inspectors measure every building honestly. Rewriting three clauses turns the refuted description into a seven-part normal form with four explicit equivalence levels and computable size and energy bounds. We compiled and executed twenty deterministic integer and fixed-point kernels across fifteen toolchains, verifying all three hundred output checksums. Pre-compiling the Reality Code Engine runtime once into a shared library cut emitted Rust compile energy twenty-point-one times, dropping its payback horizon against JavaScript from thirty-one thousand runs to one thousand seventy-nine. Lowering from Python to optimized C pays back after a median of twenty-four hundred ninety runs, whereas jumping from unoptimized builds to level-three optimization demands fifty-three thousand to one hundred two thousand runs—and stepping from level two to level three never recovers its extra compile energy on up to thirty percent of kernels. Meanwhile static code size predicts runtime energy poorly compared with timed execution profiling. Our three-dimensional model traces source lowering through explicit equivalence levels into a name-free positional fingerprint. Rather than keying build caches on developer variable names—or blindly stripping names—De Bruijn indexing numbers each variable by how many binding scopes away it was declared, preserving exact data-flow wiring while ignoring harmless renames. Scaled across one hundred eighty-five Reality Code Engine blueprints, sixty C, Rust, and Python kernels, and five hundred test-verified semantic mutants, naive name-stripping suffered one hundred fifty collisions—failing on every single swapped-variable pair. Positional De Bruijn hashing achieved zero false matches while cutting warm C rebuild energy one hundred sixty-eight times and Rust four hundred forty-eight times. Three honest boundaries remain: byte-for-byte compiler output comparisons across three machines left unexplained binary differences even after path remapping, all energy figures come from on-chip Linux counters rather than a wall wattmeter, and external sources seen only as search snippets carry explicit disclosure badges.",
+          "transcript": "First, real compilers break any single descriptive law, so this study defines a seven-part yardstick instead. Second, maximum compiler optimization burns upfront energy that never pays back on thirty percent of test programs. Third, fingerprinting code by variable position reuses builds with zero mix-ups, cutting Rust compile energy four hundredfold. An assistant system proposed a sweeping Law of Compilation claiming every compiler preserves meaning across canonical forms toward physical Landauer limits. Checked against twelve real compiler families, spanning C, Rust, Fortran, Haskell, verified CompCert, and tensor compilers, that universal description flatly failed on every major clause. Claiming every building already has fire sprinklers is false; writing a clear fire code lets inspectors measure every building honestly. Rewriting three clauses turns the refuted description into a seven-part normal form with four explicit equivalence levels and computable size and energy bounds. We compiled and executed twenty deterministic integer and fixed-point kernels across fifteen toolchains, verifying all three hundred output checksums. Pre-compiling the Reality Code Engine runtime once into a shared library cut emitted Rust compile energy twenty-point-one times, dropping its payback horizon against JavaScript from thirty-one thousand runs to one thousand seventy-nine. Lowering from Python to optimized C pays back after a median of twenty-four hundred ninety runs, whereas jumping from unoptimized builds to level-three optimization demands fifty-three thousand to one hundred two thousand runs, and stepping from level two to level three never recovers its extra compile energy on up to thirty percent of kernels. Meanwhile static code size predicts runtime energy poorly compared with timed execution profiling. At commit 8efcd0b0, our native backend lowers canonical blueprints directly into x86-64, aarch64, and WebAssembly binaries across Linux, macOS, and Windows containers, passing all nine register-spilling, vectorization, and tail-call checks while restricting equivalence promotion to four decidable fragments. Scaled across one hundred eighty-five Reality Code Engine blueprints, sixty C, Rust, and Python kernels, and five hundred test-verified semantic mutants, naive name-stripping suffered one hundred fifty collisions, failing on every single swapped-variable pair. Positional De Bruijn hashing achieved zero false matches while cutting warm C rebuild energy one hundred sixty-eight times and Rust four hundred forty-eight times. Three honest boundaries remain: byte-for-byte compiler output comparisons across three machines left unexplained binary differences even after path remapping, all energy figures come from on-chip Linux counters rather than a wall wattmeter, and external sources seen only as search snippets carry explicit disclosure badges.",
           "cues": [
             {
               "start": 0.36,
-              "end": 6.867,
+              "end": 7.734,
               "text": "First, real compilers break any single descriptive law, so this study defines a seven-part yardstick instead."
             },
             {
-              "start": 7.427,
-              "end": 11.685,
+              "start": 8.294,
+              "end": 13.155,
               "text": "Second, maximum compiler optimization burns upfront energy that"
             },
             {
-              "start": 11.685,
-              "end": 15.132,
+              "start": 13.155,
+              "end": 17.09,
               "text": "never pays back on thirty percent of test programs."
             },
             {
-              "start": 15.692,
-              "end": 21.067,
+              "start": 17.65,
+              "end": 24.161,
               "text": "Third, fingerprinting code by variable position reuses builds with zero mix-ups,"
             },
             {
-              "start": 21.067,
-              "end": 24.09,
+              "start": 24.161,
+              "end": 27.823,
               "text": "cutting Rust compile energy four hundredfold."
             },
             {
-              "start": 24.65,
-              "end": 31.197,
-              "text": "An assistant system proposed a sweeping Law of Compilation claiming every compiler preserves meaning"
+              "start": 28.383,
+              "end": 36.28,
+              "text": "An assistant system proposed a sweeping Law of Compilation claiming every compiler preserves meaning across"
             },
             {
-              "start": 31.197,
-              "end": 38.988,
-              "text": "across canonical forms toward physical Landauer limits. Checked against twelve real compiler families—spanning C, Rust,"
+              "start": 36.28,
+              "end": 44.62,
+              "text": "canonical forms toward physical Landauer limits. Checked against twelve real compiler families, spanning C, Rust,"
             },
             {
-              "start": 38.988,
-              "end": 46.909,
-              "text": "Fortran, Haskell, verified CompCert, and tensor compilers—that universal description flatly failed on every major clause."
+              "start": 44.62,
+              "end": 53.624,
+              "text": "Fortran, Haskell, verified CompCert, and tensor compilers, that universal description flatly failed on every major clause."
             },
             {
-              "start": 47.469,
-              "end": 52.793,
+              "start": 54.184,
+              "end": 60.234,
               "text": "Claiming every building already has fire sprinklers is false; writing a clear fire code"
             },
             {
-              "start": 52.793,
-              "end": 59.341,
+              "start": 60.234,
+              "end": 67.673,
               "text": "lets inspectors measure every building honestly. Rewriting three clauses turns the refuted description into"
             },
             {
-              "start": 59.341,
-              "end": 65.521,
+              "start": 67.673,
+              "end": 74.696,
               "text": "a seven-part normal form with four explicit equivalence levels and computable size and energy bounds."
             },
             {
-              "start": 66.081,
-              "end": 73.766,
+              "start": 75.256,
+              "end": 84.481,
               "text": "We compiled and executed twenty deterministic integer and fixed-point kernels across fifteen toolchains, verifying all three hundred"
             },
             {
-              "start": 73.766,
-              "end": 80.461,
+              "start": 84.481,
+              "end": 92.518,
               "text": "output checksums. Pre-compiling the Reality Code Engine runtime once into a shared library cut emitted Rust compile"
             },
             {
-              "start": 80.461,
-              "end": 88.496,
+              "start": 92.518,
+              "end": 102.163,
               "text": "energy twenty-point-one times, dropping its payback horizon against JavaScript from thirty-one thousand runs to one thousand seventy-nine."
             },
             {
-              "start": 89.056,
-              "end": 97.468,
+              "start": 102.723,
+              "end": 112.473,
               "text": "Lowering from Python to optimized C pays back after a median of twenty-four hundred ninety runs, whereas jumping from unoptimized builds to"
             },
             {
-              "start": 97.468,
-              "end": 106.788,
-              "text": "level-three optimization demands fifty-three thousand to one hundred two thousand runs—and stepping from level two to level three never recovers its extra"
+              "start": 112.473,
+              "end": 122.924,
+              "text": "level-three optimization demands fifty-three thousand to one hundred two thousand runs, and stepping from level two to level three never recovers its"
             },
             {
-              "start": 106.788,
-              "end": 115.806,
-              "text": "compile energy on up to thirty percent of kernels. Meanwhile static code size predicts runtime energy poorly compared with timed execution profiling."
+              "start": 122.924,
+              "end": 133.796,
+              "text": "extra compile energy on up to thirty percent of kernels. Meanwhile static code size predicts runtime energy poorly compared with timed execution profiling."
             },
             {
-              "start": 116.366,
-              "end": 124.597,
-              "text": "Our three-dimensional model traces source lowering through explicit equivalence levels into a name-free positional fingerprint. Rather"
+              "start": 134.356,
+              "end": 141.945,
+              "text": "At commit 8efcd0b0, our native backend lowers canonical blueprints directly into x86-64,"
             },
             {
-              "start": 124.597,
-              "end": 131.969,
-              "text": "than keying build caches on developer variable names—or blindly stripping names—De Bruijn indexing numbers each variable"
+              "start": 141.945,
+              "end": 150.138,
+              "text": "aarch64, and WebAssembly binaries across Linux, macOS, and Windows containers, passing all nine"
             },
             {
-              "start": 131.969,
-              "end": 139.033,
-              "text": "by how many binding scopes away it was declared, preserving exact data-flow wiring while ignoring harmless renames."
+              "start": 150.138,
+              "end": 160.746,
+              "text": "register-spilling, vectorization, and tail-call checks while restricting equivalence promotion to four decidable fragments."
             },
             {
-              "start": 139.593,
-              "end": 147.76,
+              "start": 161.306,
+              "end": 170.227,
               "text": "Scaled across one hundred eighty-five Reality Code Engine blueprints, sixty C, Rust, and Python kernels, and five hundred test-verified"
             },
             {
-              "start": 147.76,
-              "end": 157.499,
-              "text": "semantic mutants, naive name-stripping suffered one hundred fifty collisions—failing on every single swapped-variable pair. Positional De Bruijn hashing achieved"
+              "start": 170.227,
+              "end": 180.336,
+              "text": "semantic mutants, naive name-stripping suffered one hundred fifty collisions, failing on every single swapped-variable pair. Positional De Bruijn hashing"
             },
             {
-              "start": 157.499,
-              "end": 165.06,
-              "text": "zero false matches while cutting warm C rebuild energy one hundred sixty-eight times and Rust four hundred forty-eight times."
+              "start": 180.336,
+              "end": 189.19,
+              "text": "achieved zero false matches while cutting warm C rebuild energy one hundred sixty-eight times and Rust four hundred forty-eight times."
             },
             {
-              "start": 165.62,
-              "end": 172.824,
+              "start": 189.75,
+              "end": 198.38,
               "text": "Three honest boundaries remain: byte-for-byte compiler output comparisons across three machines left unexplained binary"
             },
             {
-              "start": 172.824,
-              "end": 179.0,
+              "start": 198.38,
+              "end": 205.777,
               "text": "differences even after path remapping, all energy figures come from on-chip Linux counters rather than"
             },
             {
-              "start": 179.0,
-              "end": 185.114,
+              "start": 205.777,
+              "end": 213.101,
               "text": "a wall wattmeter, and external sources seen only as search snippets carry explicit disclosure badges."
             }
           ]
@@ -4446,48 +4820,48 @@
         "Tracking code by name-free functions instead of text lines lets unrelated edits land together without pointless merge wars.",
         "Developers keep using ordinary Git while admission against one hundred thousand items finishes in about seventy microseconds."
       ],
-      "headline_metric": "70 µs & 317 µJ Admission @ 100,000 Items",
+      "headline_metric": "70 µs @ 100k Items · 35/35 Zero-Drift Call Graphs",
       "epistemic_tags": [
         "T",
         "E"
       ],
       "energy_tier": "Chip Energy Counter",
-      "energy_disclosure": "Apple M5 Max chip counter (317–365 µJ) plus stated table; no wall power meter.",
+      "energy_disclosure": "Apple M5 Max chip counter (317 to 365 µJ) plus stated table; no wall power meter.",
       "cutaway_3d": "03_rce_state_polyhedron",
       "poster_url": "/media/tv/posters/rce-vc-poster.jpg",
       "tiers": {
         "15s": {
           "video_url": "/media/tv/films/rce-vc-15s.mp4",
           "vtt_url": "/media/tv/captions/rce-vc-15s.vtt",
-          "duration_s": 23.4,
-          "bytes": 1461580,
-          "sha256": "aee24664241c9e57c28a7a834b3c1d2dbec2e9cd10153dd2d0c4dbcd822d2189",
+          "duration_s": 23.65,
+          "bytes": 2664882,
+          "sha256": "4c33846793022e517fe66a26138f6fcf65cf2ccebaf3782c4d83f07f01b3566b",
           "hook": "Let humans and AI swarms commit in parallel: check changes against 100,000 name-free items in 70 microseconds while staying on Git.",
           "transcript": "First, many people and AI agents write at once, and a named check admits changes or records why. Second, tracking name-free functions instead of text lines lets unrelated edits pass together without false merge wars. Third, developers stay on ordinary Git while checking against one hundred thousand items takes seventy microseconds.",
           "cues": [
             {
               "start": 0.24,
-              "end": 3.689,
+              "end": 3.655,
               "text": "First, many people and AI agents write at once,"
             },
             {
-              "start": 3.689,
-              "end": 7.212,
+              "start": 3.655,
+              "end": 7.143,
               "text": "and a named check admits changes or records why."
             },
             {
-              "start": 7.572,
-              "end": 11.336,
+              "start": 7.503,
+              "end": 11.309,
               "text": "Second, tracking name-free functions instead of text lines"
             },
             {
-              "start": 11.336,
-              "end": 15.23,
+              "start": 11.309,
+              "end": 15.246,
               "text": "lets unrelated edits pass together without false merge wars."
             },
             {
-              "start": 15.59,
-              "end": 22.952,
+              "start": 15.606,
+              "end": 23.213,
               "text": "Third, developers stay on ordinary Git while checking against one hundred thousand items takes seventy microseconds."
             }
           ]
@@ -4495,55 +4869,55 @@
         "45s": {
           "video_url": "/media/tv/films/rce-vc-45s.mp4",
           "vtt_url": "/media/tv/captions/rce-vc-45s.vtt",
-          "duration_s": 49.17,
-          "bytes": 2602020,
-          "sha256": "1ed6c22a92bcbbf10db60f38af4c5a1e700ccc80781cc99c57c4e3f2d96cf248",
-          "hook": "Why parallel AI coding agents jam up on line-based Git branches—and how name-free item admission clears the bottleneck.",
+          "duration_s": 49.15,
+          "bytes": 4915298,
+          "sha256": "42a02fec0cb536506b4204c9defab211fe5f3520948cfb3e3c4d689ae03be3ca",
+          "hook": "Why parallel AI coding agents jam up on line-based Git branches, and how name-free item admission clears the bottleneck.",
           "transcript": "First, many people and AI agents write at once, and a named check admits changes or records why. Second, tracking name-free functions instead of text lines lets unrelated edits pass together without false merge wars. Third, developers stay on ordinary Git while checking against one hundred thousand items takes seventy microseconds. When ten AI coding helpers improve ten separate functions inside one Python file, line-based Git panics like ten chefs fighting over one sheet of paper. Indexing individual functions lets every non-overlapping edit land cleanly. Teams keep their everyday Git commands while a standalone Rust engine gates every change in three hundred seventeen microjoules and reuses accepted conflict fixes.",
           "cues": [
             {
               "start": 0.28,
-              "end": 3.729,
+              "end": 3.695,
               "text": "First, many people and AI agents write at once,"
             },
             {
-              "start": 3.729,
-              "end": 7.252,
+              "start": 3.695,
+              "end": 7.183,
               "text": "and a named check admits changes or records why."
             },
             {
-              "start": 7.692,
-              "end": 11.456,
+              "start": 7.623,
+              "end": 11.429,
               "text": "Second, tracking name-free functions instead of text lines"
             },
             {
-              "start": 11.456,
-              "end": 15.35,
+              "start": 11.429,
+              "end": 15.366,
               "text": "lets unrelated edits pass together without false merge wars."
             },
             {
-              "start": 15.79,
-              "end": 23.152,
+              "start": 15.806,
+              "end": 23.413,
               "text": "Third, developers stay on ordinary Git while checking against one hundred thousand items takes seventy microseconds."
             },
             {
-              "start": 23.592,
-              "end": 28.912,
+              "start": 23.853,
+              "end": 29.091,
               "text": "When ten AI coding helpers improve ten separate functions inside one Python file,"
             },
             {
-              "start": 28.912,
-              "end": 38.502,
+              "start": 29.091,
+              "end": 38.531,
               "text": "line-based Git panics like ten chefs fighting over one sheet of paper. Indexing individual functions lets every non-overlapping edit land cleanly."
             },
             {
-              "start": 38.942,
-              "end": 43.421,
+              "start": 38.971,
+              "end": 43.434,
               "text": "Teams keep their everyday Git commands while a standalone Rust engine gates"
             },
             {
-              "start": 43.421,
-              "end": 48.615,
+              "start": 43.434,
+              "end": 48.611,
               "text": "every change in three hundred seventeen microjoules and reuses accepted conflict fixes."
             }
           ]
@@ -4551,90 +4925,90 @@
         "90s": {
           "video_url": "/media/tv/films/rce-vc-90s.mp4",
           "vtt_url": "/media/tv/captions/rce-vc-90s.vtt",
-          "duration_s": 87.6,
-          "bytes": 3916114,
-          "sha256": "96680f017fab90c9cc0a4165305a3fb5199b6368703116c376de34b72baa0db3",
+          "duration_s": 87.52,
+          "bytes": 7461445,
+          "sha256": "47e3e5c6a0e29a56f75051cf1c6d8d7870d8174d4615cb6bb7d223027e853ce2",
           "hook": "Inside the Law of Version Control reference: Rust and Python item splitting, persistent hash trees, 70-microsecond admission, and Git round-trips.",
           "transcript": "First, many people and AI agents write at once, and a named check admits changes or records why. Second, tracking name-free functions instead of text lines lets unrelated edits pass together without false merge wars. Third, developers stay on ordinary Git while checking against one hundred thousand items takes seventy microseconds. Branching and line-diffing worked fine when small human teams merged a few pull requests a day. When dozens of automated tools refactor comments, variable names, and helper functions every second, text lines manufacture fake conflicts nonstop. Our standalone Rust reference splits Rust and Python files into top-level items keyed by normalized structure rather than names. Non-overlapping dependency closures merge without waiting, real overlaps rank by pre-stated cost, and exact original bytes project back to Git. Across forty-nine offline tests with unsafe Rust forbidden, admitting a change into a one-hundred-thousand-unit repository takes sixty-nine point seven to seventy-three point six microseconds and three hundred seventeen to three hundred sixty-five microjoules on an Apple M5 Max chip counter. This standalone reference runs on ordinary Rust and Python repositories today without requiring the Reality Code Engine language, while keeping kernel chip energy readings strictly separate from nominal cost tables.",
           "cues": [
             {
               "start": 0.32,
-              "end": 3.769,
+              "end": 3.735,
               "text": "First, many people and AI agents write at once,"
             },
             {
-              "start": 3.769,
-              "end": 7.292,
+              "start": 3.735,
+              "end": 7.223,
               "text": "and a named check admits changes or records why."
             },
             {
-              "start": 7.792,
-              "end": 11.556,
+              "start": 7.723,
+              "end": 11.529,
               "text": "Second, tracking name-free functions instead of text lines"
             },
             {
-              "start": 11.556,
-              "end": 15.45,
+              "start": 11.529,
+              "end": 15.466,
               "text": "lets unrelated edits pass together without false merge wars."
             },
             {
-              "start": 15.95,
-              "end": 23.312,
+              "start": 15.966,
+              "end": 23.573,
               "text": "Third, developers stay on ordinary Git while checking against one hundred thousand items takes seventy microseconds."
             },
             {
-              "start": 23.812,
-              "end": 28.427,
+              "start": 24.073,
+              "end": 28.771,
               "text": "Branching and line-diffing worked fine when small human teams merged a few"
             },
             {
-              "start": 28.427,
-              "end": 33.355,
+              "start": 28.771,
+              "end": 33.786,
               "text": "pull requests a day. When dozens of automated tools refactor comments, variable"
             },
             {
-              "start": 33.355,
-              "end": 38.843,
+              "start": 33.786,
+              "end": 39.373,
               "text": "names, and helper functions every second, text lines manufacture fake conflicts nonstop."
             },
             {
-              "start": 39.343,
-              "end": 44.671,
+              "start": 39.873,
+              "end": 45.13,
               "text": "Our standalone Rust reference splits Rust and Python files into top-level items keyed"
             },
             {
-              "start": 44.671,
-              "end": 51.315,
+              "start": 45.13,
+              "end": 51.687,
               "text": "by normalized structure rather than names. Non-overlapping dependency closures merge without waiting, real"
             },
             {
-              "start": 51.315,
-              "end": 56.266,
+              "start": 51.687,
+              "end": 56.574,
               "text": "overlaps rank by pre-stated cost, and exact original bytes project back to Git."
             },
             {
-              "start": 56.766,
-              "end": 61.918,
+              "start": 57.074,
+              "end": 62.165,
               "text": "Across forty-nine offline tests with unsafe Rust forbidden, admitting a change into a"
             },
             {
-              "start": 61.918,
-              "end": 68.887,
+              "start": 62.165,
+              "end": 69.052,
               "text": "one-hundred-thousand-unit repository takes sixty-nine point seven to seventy-three point six microseconds and three"
             },
             {
-              "start": 68.887,
-              "end": 74.341,
+              "start": 69.052,
+              "end": 74.443,
               "text": "hundred seventeen to three hundred sixty-five microjoules on an Apple M5 Max chip counter."
             },
             {
-              "start": 74.841,
-              "end": 82.143,
+              "start": 74.943,
+              "end": 82.13,
               "text": "This standalone reference runs on ordinary Rust and Python repositories today without requiring the Reality Code Engine language,"
             },
             {
-              "start": 82.143,
-              "end": 86.955,
+              "start": 82.13,
+              "end": 86.865,
               "text": "while keeping kernel chip energy readings strictly separate from nominal cost tables."
             }
           ]
@@ -4642,140 +5016,140 @@
         "180s": {
           "video_url": "/media/tv/films/rce-vc-180s.mp4",
           "vtt_url": "/media/tv/captions/rce-vc-180s.vtt",
-          "duration_s": 178.53,
-          "bytes": 8088966,
-          "sha256": "e2fd46738424f77743991559aeff3a79c2b90bfd6fe2f83312d9921841cdf5fd",
+          "duration_s": 180.47,
+          "bytes": 15146372,
+          "sha256": "659ee4ed6db2071b96f86ea8bb6eb615239e5c330d345025a531c20bacb7aca6",
           "hook": "Three-minute deep cut: why Git line merges stall under agent swarms, Merkle trie dependency closures, assurance boundaries, and 100,000-unit Apple M5 Max receipts.",
-          "transcript": "First, many people and AI agents write at once, and a named check admits changes or records why. Second, tracking name-free functions instead of text lines lets unrelated edits pass together without false merge wars. Third, developers stay on ordinary Git while checking against one hundred thousand items takes seventy microseconds. Traditional version control was built around files, folder paths, and line numbers. Rename a helper function, adjust formatting, or let twenty coding agents improve distinct functions inside one module, and classic branches stall waiting for humans to untangle false text conflicts that have nothing to do with program meaning. Imagine a kitchen library where fixing one recipe forced you to lock the entire cookbook shelf. By splitting Rust and Python source files into top-level structural items while preserving exact original bytes alongside them, writers continue using ordinary Git files and commands while the engine tracks true item dependencies. Implemented in pure safe Rust with forty-nine offline tests and zero network dependencies, the workspace combines three focused crates: a deterministic core with persistent hash trees and an assurance boundary that blocks stale race updates, an offline parser that extracts name-free item keys, and a lossless Git history bridge with atomic reference swaps. Two concurrent changes commute whenever neither writes into the dependency neighborhood read or affected by the other—guaranteeing identical repository roots in either arrival order. Because unchanged subtrees share cryptographic hashes in constant time, diffing a hundred-thousand-item repository walks only the tiny slice that actually changed rather than scanning everything. This three-dimensional view shows concurrent writers submitting against one canonical state ring. Every submission appends an auditable hash-chained log entry—either admitted with a cost receipt or refused with a recorded reason—and accepted conflict fixes are stored by name-free signature so recurring clashes resolve automatically before any AI model is asked. Against a repository of one hundred thousand units across ten thousand modules at commit a-b-a-nine-nine-f-c-e, initial sealing finishes in one point two four seconds, and each admission completes in roughly seventy microseconds—over thirteen thousand admissions per second on a single core—burning three hundred seventeen to three hundred sixty-five microjoules. This reference is completely independent of the Reality Code Engine language, and it keeps Apple M5 Max kernel energy counters strictly separate from its internal integer cost table. TypeScript item splitting, Git packfile compression, thousand-repository replay corpora, and external wall-plug power meters remain open future milestones.",
+          "transcript": "First, many people and AI agents write at once, and a named check admits changes or records why. Second, tracking name-free functions instead of text lines lets unrelated edits pass together without false merge wars. Third, developers stay on ordinary Git while checking against one hundred thousand items takes seventy microseconds. Traditional version control was built around files, folder paths, and line numbers. Rename a helper function, adjust formatting, or let twenty coding agents improve distinct functions inside one module, and classic branches stall waiting for humans to untangle false text conflicts that have nothing to do with program meaning. Imagine a kitchen library where fixing one recipe forced you to lock the entire cookbook shelf. By splitting Rust and Python source files into top-level structural items while preserving exact original bytes alongside them, writers continue using ordinary Git files and commands while the engine tracks true item dependencies. Implemented in pure safe Rust with forty-nine offline tests and zero network dependencies, the workspace combines three focused crates: a deterministic core with persistent hash trees and an assurance boundary that blocks stale race updates, an offline parser that extracts name-free item keys, and a lossless Git history bridge with atomic reference swaps. Two concurrent changes commute whenever neither writes into the dependency neighborhood read or affected by the other, guaranteeing identical repository roots in either arrival order. Because unchanged subtrees share cryptographic hashes in constant time, diffing a hundred-thousand-item repository walks only the tiny slice that actually changed rather than scanning everything. This three-dimensional view shows concurrent writers submitting against one canonical state ring. Every submission appends an auditable hash-chained log entry, either admitted with a cost receipt or refused with a recorded reason, and accepted conflict fixes are stored by name-free signature so recurring clashes resolve automatically before any AI model is asked. Against one hundred thousand units at commit aba99fce, sealing finishes in one point two four seconds and each admission completes in roughly seventy microseconds, burning three hundred seventeen to three hundred sixty-five microjoules. Companion work at commit 8efcd0b0 extends positional keys across thirty-five multi-function Rust, Python, and C call graphs with zero rename drift. This reference is completely independent of the Reality Code Engine language, and it keeps Apple M5 Max kernel energy counters strictly separate from its internal integer cost table. TypeScript item splitting, Git packfile compression, thousand-repository replay corpora, and external wall-plug power meters remain open future milestones.",
           "cues": [
             {
               "start": 0.36,
-              "end": 3.809,
+              "end": 3.775,
               "text": "First, many people and AI agents write at once,"
             },
             {
-              "start": 3.809,
-              "end": 7.332,
+              "start": 3.775,
+              "end": 7.263,
               "text": "and a named check admits changes or records why."
             },
             {
-              "start": 7.892,
-              "end": 11.656,
+              "start": 7.823,
+              "end": 11.629,
               "text": "Second, tracking name-free functions instead of text lines"
             },
             {
-              "start": 11.656,
-              "end": 15.55,
+              "start": 11.629,
+              "end": 15.566,
               "text": "lets unrelated edits pass together without false merge wars."
             },
             {
-              "start": 16.11,
-              "end": 23.472,
+              "start": 16.126,
+              "end": 23.733,
               "text": "Third, developers stay on ordinary Git while checking against one hundred thousand items takes seventy microseconds."
             },
             {
-              "start": 24.032,
-              "end": 30.423,
+              "start": 24.293,
+              "end": 30.702,
               "text": "Traditional version control was built around files, folder paths, and line numbers. Rename a helper function,"
             },
             {
-              "start": 30.423,
-              "end": 37.048,
+              "start": 30.702,
+              "end": 37.347,
               "text": "adjust formatting, or let twenty coding agents improve distinct functions inside one module, and classic branches"
             },
             {
-              "start": 37.048,
-              "end": 43.087,
+              "start": 37.347,
+              "end": 43.404,
               "text": "stall waiting for humans to untangle false text conflicts that have nothing to do with program meaning."
             },
             {
-              "start": 43.647,
-              "end": 49.481,
+              "start": 43.964,
+              "end": 49.818,
               "text": "Imagine a kitchen library where fixing one recipe forced you to lock the entire cookbook shelf."
             },
             {
-              "start": 49.481,
-              "end": 56.297,
+              "start": 49.818,
+              "end": 56.659,
               "text": "By splitting Rust and Python source files into top-level structural items while preserving exact original bytes"
             },
             {
-              "start": 56.297,
-              "end": 63.543,
+              "start": 56.659,
+              "end": 63.931,
               "text": "alongside them, writers continue using ordinary Git files and commands while the engine tracks true item dependencies."
             },
             {
-              "start": 64.103,
-              "end": 71.244,
+              "start": 64.491,
+              "end": 71.568,
               "text": "Implemented in pure safe Rust with forty-nine offline tests and zero network dependencies, the workspace combines three"
             },
             {
-              "start": 71.244,
-              "end": 78.505,
+              "start": 71.568,
+              "end": 78.764,
               "text": "focused crates: a deterministic core with persistent hash trees and an assurance boundary that blocks stale race updates,"
             },
             {
-              "start": 78.505,
-              "end": 85.405,
+              "start": 78.764,
+              "end": 85.602,
               "text": "an offline parser that extracts name-free item keys, and a lossless Git history bridge with atomic reference swaps."
             },
             {
-              "start": 85.965,
-              "end": 92.773,
+              "start": 86.162,
+              "end": 92.85,
               "text": "Two concurrent changes commute whenever neither writes into the dependency neighborhood read or affected by the"
             },
             {
-              "start": 92.773,
-              "end": 101.114,
-              "text": "other—guaranteeing identical repository roots in either arrival order. Because unchanged subtrees share cryptographic hashes in constant"
+              "start": 92.85,
+              "end": 101.104,
+              "text": "other, guaranteeing identical repository roots in either arrival order. Because unchanged subtrees share cryptographic hashes in constant"
             },
             {
-              "start": 101.114,
-              "end": 109.025,
+              "start": 101.104,
+              "end": 108.876,
               "text": "time, diffing a hundred-thousand-item repository walks only the tiny slice that actually changed rather than scanning everything."
             },
             {
-              "start": 109.585,
-              "end": 116.989,
-              "text": "This three-dimensional view shows concurrent writers submitting against one canonical state ring. Every submission appends an"
+              "start": 109.436,
+              "end": 117.393,
+              "text": "This three-dimensional view shows concurrent writers submitting against one canonical state ring. Every submission appends an auditable"
             },
             {
-              "start": 116.989,
-              "end": 124.333,
-              "text": "auditable hash-chained log entry—either admitted with a cost receipt or refused with a recorded reason—and accepted conflict"
+              "start": 117.393,
+              "end": 123.699,
+              "text": "hash-chained log entry, either admitted with a cost receipt or refused with a recorded reason, and accepted"
             },
             {
-              "start": 124.333,
-              "end": 130.967,
-              "text": "fixes are stored by name-free signature so recurring clashes resolve automatically before any AI model is asked."
+              "start": 123.699,
+              "end": 130.831,
+              "text": "conflict fixes are stored by name-free signature so recurring clashes resolve automatically before any AI model is asked."
             },
             {
-              "start": 131.527,
-              "end": 139.926,
-              "text": "Against a repository of one hundred thousand units across ten thousand modules at commit a-b-a-nine-nine-f-c-e, initial"
+              "start": 131.391,
+              "end": 139.209,
+              "text": "Against one hundred thousand units at commit aba99fce, sealing finishes in one point two four seconds and each"
             },
             {
-              "start": 139.926,
-              "end": 147.901,
-              "text": "sealing finishes in one point two four seconds, and each admission completes in roughly seventy microseconds—over"
+              "start": 139.209,
+              "end": 149.371,
+              "text": "admission completes in roughly seventy microseconds, burning three hundred seventeen to three hundred sixty-five microjoules. Companion work at"
             },
             {
-              "start": 147.901,
-              "end": 157.005,
-              "text": "thirteen thousand admissions per second on a single core—burning three hundred seventeen to three hundred sixty-five microjoules."
+              "start": 149.371,
+              "end": 158.539,
+              "text": "commit 8efcd0b0 extends positional keys across thirty-five multi-function Rust, Python, and C call graphs with zero rename drift."
             },
             {
-              "start": 157.565,
-              "end": 163.335,
+              "start": 159.099,
+              "end": 164.981,
               "text": "This reference is completely independent of the Reality Code Engine language, and it keeps Apple"
             },
             {
-              "start": 163.335,
-              "end": 169.406,
+              "start": 164.981,
+              "end": 171.17,
               "text": "M5 Max kernel energy counters strictly separate from its internal integer cost table. TypeScript item"
             },
             {
-              "start": 169.406,
-              "end": 177.761,
+              "start": 171.17,
+              "end": 179.688,
               "text": "splitting, Git packfile compression, thousand-repository replay corpora, and external wall-plug power meters remain open future milestones."
             }
           ]

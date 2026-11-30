@@ -1,14 +1,26 @@
 WEBVTT
-NOTE OpenIE Research TV v1.0 Surrey/NJIT Ranked Non-Speech & Speaker Cues — rce-jepa (15s)
+NOTE OpenIE Research TV v3.0 — rce-jepa (15s) Narrator Jyothi
 
 1
-00:00:00.220 --> 00:00:07.077
-[key chime: stage-one lookup activates] <v Narrator>First, instead of guessing raw code word by word, small models predict compact summaries of program meaning.
+00:00:00.240 --> 00:00:03.974
+First, instead of guessing raw code word by word,
 
 2
-00:00:07.417 --> 00:00:14.771
-[low pulse: energy budget baseline] <v Narrator>Second, any AI model may propose a candidate program, but a fast, strict checker decides what passes.
+00:00:03.974 --> 00:00:08.393
+small models predict compact summaries of program meaning.
 
 3
-00:00:15.111 --> 00:00:22.195
-[lock tone: verified receipt committed] <v Narrator>Third, checking uses seventeen hundred times less energy than generating, and saved fixes slash big model calls.
+00:00:08.753 --> 00:00:13.077
+Second, any AI model may propose a candidate program,
+
+4
+00:00:13.077 --> 00:00:16.912
+but a fast, strict checker decides what passes.
+
+5
+00:00:17.272 --> 00:00:23.053
+Third, checking uses seventeen hundred times less energy than generating,
+
+6
+00:00:23.053 --> 00:00:26.062
+and saved fixes slash big model calls.

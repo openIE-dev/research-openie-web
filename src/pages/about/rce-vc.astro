@@ -31,6 +31,13 @@ import AboutPlainLead from '../../components/AboutPlainLead.astro';
       <figcaption class="mt-3 font-body text-sm text-brand-slate leading-relaxed">Path shares and wall times printed for the baseline reference build (with Apple M5 Max <code>69.7–73.6 µs</code> and <code>317–365 µJ</code> <code>L3</code> <code>reported_j</code> at <code>aba99fce</code> reported in Section 7.3).</figcaption>
     </figure>
 
+    <div class="mt-6 glass-card p-6 border-brand-cyan/30">
+      <p class="font-mono text-[10px] tracking-[2px] uppercase text-brand-cyan mb-2">29 November 2026 ecosystem cross-reference · Call-Graph Keying (commit 8efcd0b0)</p>
+      <p class="font-body text-sm text-brand-slate leading-relaxed">
+        While <code>openIE-dev/rce-vc</code> stays pinned at <code>aba99fce</code> (<code>49</code> offline tests, <code>69.7 to 73.6 µs</code> and <code>317 to 365 µJ</code> <code>L3</code> <code>reported_j</code> on <code>100,000</code> units), companion study <a href="/papers/rce-form-jepa/" class="text-brand-cyan underline">FormJEPA</a> (<code>openIE-dev/rce</code> commit <code>8efcd0b0</code>) demonstrates cross-function De Bruijn call-graph keying across <code>35/35</code> Rust, Python, and C modules at <code>0.0</code> alpha-rename drift alongside <code>269/269</code> Language Constellation grammars (<a href="/constellation/" class="text-brand-cyan underline">/constellation/</a>).
+      </p>
+    </div>
+
     <div class="mt-10 flex flex-wrap gap-3">
       <a href="/papers/rce-vc/" class="inline-flex font-mono text-xs text-brand-dark bg-brand-amber px-4 py-2.5 rounded-md no-underline hover:bg-brand-gold transition-colors">
         Read → /papers/rce-vc/

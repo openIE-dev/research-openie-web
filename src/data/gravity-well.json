@@ -1,7 +1,7 @@
 {
   "schema": "openie.gravity_well.v1",
   "version": "1.0.0",
-  "generated_at": "2026-11-26T22:15:00Z",
+  "generated_at": "2026-11-29T20:55:00Z",
   "orthogonality_rule": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered",
   "provenance_status": "Signed Provenance · Self-Checked",
   "clusters": [
@@ -278,7 +278,7 @@
         "but": "Mainstream languages allow half-specified programs that compile fine yet crash or corrupt data the moment an unexpected input arrives.",
         "therefore": "The Reality Code Engine requires one complete, machine-checked state blueprint—refusing incomplete code in 49 millijoules and generating matching native code across languages with 5,393 six-kernel Lean 4 theorem constants."
       },
-      "keyNumberPlain": "2,221 passing conformance checks with 0 failures, 5,393 Lean 4.36.0 theorem constants verified by 6 independent proof kernels, and 49.04 millijoules per blueprint check on Apple M5 Max (`reported_j`).",
+      "keyNumberPlain": "5,393 Lean 4.36.0 theorem constants across 6/6 paranoid kernels (f87d6af2), plus 269/269 Language Constellation grammars at 100%, 1,208/1,280 (94.4%) Gear-0 stdlib functions, 3 sovereign ISAs, and 491/0 workspace tests at commit 8efcd0b0 (`49.04 mJ` `reported_j` per check; `measured_j = None`).",
       "plainFalsifier": "Produce one admitted blueprint whose generated outputs disagree across supported target languages, or one malformed input that silently corrupts state.",
       "nov2026Link": {
         "arxivId": "2611.34132v1",
@@ -303,7 +303,7 @@
         "but": "Mechanical rule ladders alone fix routine typos and renames (73.5%), leaving harder multi-line logic repairs open.",
         "therefore": "Combining a compact 6-to-8-million-parameter latent predictor, a 49-millijoule deterministic checker, and a zero-call replay cache closes 40 of 40 hard residual repairs while cutting big-model calls by 16.67× on repeating streams."
       },
-      "keyNumberPlain": "Checking a blueprint uses 1,718× less chip energy than a local 35B model proposal (49.04 mJ vs. 84.25 J `reported_j`), and the 3-Gear cascade cuts frontier episodes by 16.67× with 0 contradictions.",
+      "keyNumberPlain": "Checking a blueprint uses 1,718x less chip energy than a local 35B model proposal (49.04 mJ vs. 84.25 J `reported_j`), the 3-Gear cascade cuts frontier episodes by 16.67x, and 4-node federated FormJEPA reaches 23.99/24 rank and 96/96 holdouts at commit 8efcd0b0.",
       "plainFalsifier": "Show an admitted repair from the proposer cascade that passes the checker and mutation gate yet contradicts a stated invariant of the program.",
       "nov2026Link": {
         "arxivId": "2611.34830v1",
@@ -328,7 +328,7 @@
         "but": "Heavy optimization burns substantial energy upfront—on 30% of our tested C and Rust kernels, `-O3` never paid back its extra compile energy over `-O2`—and ordinary caches rebuild from scratch whenever variable names change.",
         "therefore": "Pre-compiling shared runtime libraries cuts Rust compile energy 20× (slashing payback from 31,080 runs down to 1,079), while position-based name-free hashing cuts warm rebuild energy up to 448.5× with zero mix-ups across 500 code mutants."
       },
-      "keyNumberPlain": "448.5× lower warm-cache Rust rebuild chip energy with 0/500 false cache collisions, and 28.8× earlier payback (`N*` = 1,079 runs) using a pre-compiled shared library (`reported_j`).",
+      "keyNumberPlain": "Pre-compiling `librce_rt.rlib` cuts emitted Rust `-O3` compile `reported_j` by 20.07x (56.29 J to 2.81 J), De Bruijn hashing hits 0/500 false collisions, and commit 8efcd0b0 adds native x86-64, aarch64, and wasm32 emission plus 4 decidable equivalence fragments (`measured_j = None`).",
       "plainFalsifier": "Produce one pair of programs with different runtime behavior that collide under our position-based name-free hash across the tested language subset.",
       "nov2026Link": {
         "arxivId": "2611.31938v1",
@@ -353,7 +353,7 @@
         "but": "Line-based merges break when two people touch nearby text or rename variables, and broken merges can slip in without an automatic check.",
         "therefore": "We built a Git-compatible version store keyed by name-free program meaning: non-overlapping edits need zero coordination, every submission is checked in 70 microseconds, and rejected edits get a clear written reason."
       },
-      "keyNumberPlain": "Admits or refuses a change against a 100,000-item repository in 69.7–73.6 microseconds using 317–365 microjoules of chip energy on Apple M5 Max (`reported_j`), while keeping standard Git usable.",
+      "keyNumberPlain": "69.7 to 73.6 us and 317 to 365 uJ `L3` `reported_j` per 100,000-unit admission at `aba99fce` (49 offline tests), complemented by 35/35 multi-function Rust/Python/C call-graph De Bruijn keying at 0.0 rename drift in `openIE-dev/rce` (`8efcd0b0`).",
       "plainFalsifier": "Exhibit two non-overlapping definition edits that trigger a false conflict, or a renamed identical definition that duplicates storage in the canonical state.",
       "nov2026Link": {
         "arxivId": "2611.19140v1",
@@ -760,6 +760,31 @@
         "title": "ConvLUT: Ultra-Low-Latency LUT-Based Inference",
         "url": "https://arxiv.org/abs/2611.11507v1",
         "whyItMatters": "Independently demonstrates sub-50 ns FPGA lookup-table inference with hardware-aware pruning."
+      }
+    },
+    "rce-form-jepa": {
+      "id": "rce-form-jepa",
+      "cluster": "stop-repeating",
+      "readingMinutesPlain": 1,
+      "readingMinutesFull": 18,
+      "evidenceClass": "reported_j",
+      "evidenceBadge": "📊 Deterministic Suite + Closed-Loop SiL (measured_j = None)",
+      "tutorialUrl": "/tutorials/?lab=lab-06-rce-world-coding",
+      "plainTitle": "Canonical Program World Models Train Across Nodes Without Collapsing and Gate Real Physics",
+      "oneLineHook": "Training a compact program world model on name-free state machines across four federated nodes keeps 23.99 of 24 latent dimensions alive, admits 96 of 96 holdout repairs with zero bad commits, and bounds a 500 Hz robotic contact loop below 6.90 newtons.",
+      "everydayAnalogy": "Imagine four engineering workshops sharing mathematical blueprints with all personal variable labels erased: every workshop learns the same structural physics without copying surface spelling, and a mechanical safety clutch checks every motion before an arm touches a wall.",
+      "abt": {
+        "and": "Decoder-free world models can predict program transitions in compact latent space instead of regenerating verbose source text token by token.",
+        "but": "Without explicit variance-covariance floors and canonical naming, federated latent predictors collapse to a constant vector or drift whenever variables are renamed across Rust, Python, and C.",
+        "therefore": "Combining De Bruijn canonical Forms, variance-invariance-covariance regularization with an exponential moving average target across 4 federated nodes, and deterministic admission gates achieves 23.99/24 effective rank, 96/96 holdout synthesis, 35/35 zero-drift call graphs, and 4/4 safe 500 Hz MuJoCo 4.0.1 contact episodes."
+      },
+      "keyNumberPlain": "23.99/24 effective latent rank across 4 FedAvg nodes, 96/96 holdout admissions (0 false commits), 35/35 call graphs at 0.0 rename drift, 1,208/1,280 (94.4%) Gear-0 stdlib coverage, and 6.90 N <= 140 N peak contact force at 500 Hz (`measured_j = None`).",
+      "plainFalsifier": "Produce an alpha-renamed Rust, Python, or C module whose RepoFormJepa call-graph embedding drifts above 0.0, an invalid Form admitted past the checker gate, or a 500 Hz MuJoCo contact episode exceeding the 140 N / 200 kPa envelope.",
+      "nov2026Link": {
+        "arxivId": "2611.34830v1",
+        "title": "Not all world models can doubt: epistemic uncertainty in JEPA and RSSM world models",
+        "url": "https://arxiv.org/abs/2611.34830v1",
+        "whyItMatters": "Demonstrates why non-collapsed JEPA representations preserve sharp epistemic surprise signals on out-of-distribution states."
       }
     }
   }

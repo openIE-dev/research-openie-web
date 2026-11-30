@@ -1,10 +1,10 @@
 {
   "source": "scripts/claim-counts.py in openIE-dev/rce, run on public main (with RCE_SPEC_CHECK set to rce-spec-check built from the same commit); the Lean audit is scripts/lean-audit.sh at the same commit",
   "repo": "https://github.com/openIE-dev/rce",
-  "commit": "f87d6af2",
-  "commit_full": "f87d6af289df5f406535ed1bf9abaf88fc94ff7a",
-  "commit_date": "2026-11-23",
-  "read_on": "2026-11-23",
+  "commit": "8efcd0b0",
+  "commit_full": "8efcd0b079e17e7a7f569815b2f5abf09ebfbb84",
+  "commit_date": "2026-11-29",
+  "read_on": "2026-11-29",
   "spec_document_draft": "0.9",
   "note_on_0_9": "Draft 0.9 is on public main since cdae5cf. It specifies Appendix F; the reference checker implements part of it, and a construct it does not implement requires change as reserved, not implemented (W-RES-1, F.12). Theorems T42 to T56 are stated in Appendix F.9; T48, T51 and T53 are proved of models and the other twelve are unproved. T63 (exploration decides a law) is proved on the Form of RCE/Form.lean in RCE/Law.lean.",
   "theorems_stated": "T1 to T63",
@@ -27,7 +27,7 @@
     "opaque_count": 0,
     "ofReduceBool_count": 0,
     "rapl_package_reported_j": 22354.77,
-    "wall_clock_s": 319.80
+    "wall_clock_s": 319.8
   },
   "lean_audit_definition": "The audit (scripts/lean-audit.sh, audit/Audit.lean, plus 6-kernel lake check --paranoid) counts every theorem constant in the kernel environment, including auxiliary equation/splitter constants the elaborator generates (5,393 under Lean 4.36.0 vs 5,537 under Lean 4.12.0 from the identical 1,264 theorem and lemma declarations written in source).",
   "examples_total": 62,
@@ -83,8 +83,14 @@
     "commit": "aba99fce",
     "commit_full": "aba99fcea4416ef6f5b9c074c488635e637219b8",
     "offline_tests_passing": 49,
-    "admit_100k_units_us_range": [69.7, 73.6],
-    "admit_100k_units_reported_uj_l3_range": [317.4, 365.4]
+    "admit_100k_units_us_range": [
+      69.7,
+      73.6
+    ],
+    "admit_100k_units_reported_uj_l3_range": [
+      317.4,
+      365.4
+    ]
   },
   "reported_j_receipts": {
     "recorded_on": "2026-11-22",
@@ -95,5 +101,68 @@
     "per_form_check_ms": 7.32,
     "full_62_form_suite_j_l3": 15.44,
     "full_62_form_suite_s": 2.32
+  },
+  "lean_audit_anchor_commit": "f87d6af2",
+  "ecosystem_milestone_2026_11_29": {
+    "commit": "8efcd0b0",
+    "commit_full": "8efcd0b079e17e7a7f569815b2f5abf09ebfbb84",
+    "date": "2026-11-29",
+    "monorepo_tests_passing": 491,
+    "monorepo_tests_failing": 0,
+    "language_constellation_grammars": 269,
+    "language_constellation_round_trip_pct": 100.0,
+    "stdlib_gear0_executor": {
+      "covered": 1208,
+      "total": 1280,
+      "coverage_pct": 94.4
+    },
+    "sovereign_compiler": {
+      "isas": [
+        "x86_64",
+        "aarch64",
+        "wasm32"
+      ],
+      "binary_containers": [
+        "Mach-O",
+        "ELF",
+        "PE",
+        "Wasm"
+      ],
+      "deeper_tiers_tests": "9/9",
+      "decidable_equivalence_fragments": 4
+    },
+    "form_jepa": {
+      "companion_study": "https://research.openie.dev/papers/rce-form-jepa/",
+      "fleet_nodes": 4,
+      "objective": "FedAvg + VICReg + EMA (tau=0.96)",
+      "effective_rank": 23.99,
+      "latent_dim": 24,
+      "holdout_synthesis": "96/96",
+      "false_admissions": 0,
+      "repo_form_jepa_call_graph_modules": "35/35",
+      "alpha_rename_drift": 0.0,
+      "call_graph_languages": [
+        "Rust",
+        "Python",
+        "C"
+      ]
+    },
+    "closed_loop_actuator_sil_hil": {
+      "simulator": "MuJoCo 4.0.1",
+      "control_rate_hz": 500,
+      "episodes_verified": "4/4",
+      "max_tracking_error_mm": 0.48,
+      "peak_contact_force_n": 6.9,
+      "iso_ts_15066_force_limit_n": 140.0,
+      "peak_contact_pressure_pa": 8625.0,
+      "iso_ts_15066_pressure_limit_pa": 200000.0,
+      "identified_step_dt_s": 0.002,
+      "eu_2023_1230_module_a_sha": "3b58d670b47e11fd"
+    },
+    "telemetry_boundary": {
+      "measured_j": null,
+      "board_metered": false,
+      "note": "External hardware DC shunt measured_j remains unset; reported_j counters and simulated actuator bounds stay strictly separated."
+    }
   }
 }

@@ -7,8 +7,8 @@
     "Tawasol (CC-BY-SA-4.0)"
   ],
   "arasaac_pictogram_embedded": false,
-  "tv_studies_count": 29,
-  "radio_episodes_count": 17,
+  "tv_studies_count": 30,
+  "radio_episodes_count": 18,
   "tv_studies": [
     {
       "id": "from-ephemeral-inference-to-compiled-agency",
@@ -1281,28 +1281,28 @@
         "Key result: 2,221 Checks, 0 Failures · 49 mJ per Check.",
         "Built-in computer chip counters recorded the energy used."
       ],
-      "visual_overview": "Three stacked cards pair with a rotating 3D translucent glass state sphere surrounded by five emerald gates and one rose refusal marker.",
+      "visual_overview": "Dark obsidian OpenIE Research TV studio canvas for The Reality Code Engine, pairing three high-contrast plain-language cards with a rotating 3D 03 rce state polyhedron architectural model.",
       "ranked_sound_cues": [
         {
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 0,
           "cue": "[chime: opening three-point plain-language card — The Reality Code Engine]",
-          "visual_sync": "Visual scene one: Card one glows amber beside a spinning cyan crystal core wrapped in clear glass, linked by spokes to six outer gate pads."
+          "visual_sync": "Visual scene one: Card one highlights in amber beside the 3D The Reality Code Engine architecture."
         },
         {
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 5,
-          "cue": "[tone: key measurement highlight — 2,221 Checks, 0 Failures · 49 mJ per Check]",
-          "visual_sync": "Visual scene two: Card two shines cyan. Five outer spokes glow emerald for valid inputs, while the sixth spoke glows rose to stop an invalid input safely."
+          "cue": "[tone: key measurement highlight — 269/269 Grammars · 5,393 Proofs · 49 mJ Check]",
+          "visual_sync": "Visual scene two: Card two illuminates in cyan while structural data-flow metrics lock into place."
         },
         {
           "priority": 2,
           "rank_label": "Contextual",
           "at_sec": 10.5,
           "cue": "[click: commit-gate & energy-class badge lock (Chip Energy Counter)]",
-          "visual_sync": "Visual scene three: Card three lights up emerald beneath the emerald orbit ring, showing two thousand two hundred twenty-one passing checks with zero failures."
+          "visual_sync": "Visual scene three: Card three locks in emerald with explicit verification and energy-measurement badges."
         },
         {
           "priority": 3,
@@ -1402,28 +1402,28 @@
         "Key result: 40/40 Hard Tasks Solved · 16.7x Fewer Big Calls.",
         "Built-in computer chip counters recorded the energy used."
       ],
-      "visual_overview": "Three cards sit beside a 3D glass state polyhedron where compact cyan meaning arrows pass through an emerald checker ring.",
+      "visual_overview": "Dark obsidian OpenIE Research TV studio canvas for RCE-JEPA, pairing three high-contrast plain-language cards with a rotating 3D 03 rce state polyhedron architectural model.",
       "ranked_sound_cues": [
         {
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 0,
           "cue": "[chime: opening three-point plain-language card — RCE-JEPA]",
-          "visual_sync": "Visual scene one: Card one glows amber as a small cyan meaning crystal replaces a noisy cloud of word tokens inside the rotating glass polyhedron."
+          "visual_sync": "Visual scene one: Card one highlights in amber beside the 3D RCE-JEPA architecture."
         },
         {
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 5,
-          "cue": "[tone: key measurement highlight — 40/40 Hard Tasks Solved · 16.7x Fewer Big Calls]",
-          "visual_sync": "Visual scene two: Card two highlights in cyan while candidate spokes meet a bright emerald verifier ring that blocks rose invalid branches."
+          "cue": "[tone: key measurement highlight — 40/40 Closed · 23.99/24 Federated Rank · 16.7x Cut]",
+          "visual_sync": "Visual scene two: Card two illuminates in cyan while structural data-flow metrics lock into place."
         },
         {
           "priority": 2,
           "rank_label": "Contextual",
           "at_sec": 10.5,
           "cue": "[click: commit-gate & energy-class badge lock (Chip Energy Counter)]",
-          "visual_sync": "Visual scene three: Card three shines emerald, showing forty of forty hard tasks solved and sixteen point seven times fewer large model calls."
+          "visual_sync": "Visual scene three: Card three locks in emerald with explicit verification and energy-measurement badges."
         },
         {
           "priority": 3,
@@ -1435,6 +1435,108 @@
       ],
       "source_sheet_url": "/sourcesheets/rce-jepa/",
       "braille_transcript_url": "/transcripts/rce-jepa/"
+    },
+    {
+      "id": "rce-form-jepa",
+      "kind": "tv",
+      "title": "FormJEPA: Non-Collapse Canonical Program World Models, Federated Training, and Closed-Loop Actuator Verification",
+      "short_title": "FormJEPA World Models",
+      "easy_title": "FormJEPA World Models",
+      "category": "Reality Code Engine",
+      "wcag_level": "WCAG 2.2 AA",
+      "iso_standard": "ISO 24495-1:2023",
+      "symbol_license": "CC-BY-SA-4.0",
+      "arasaac_embedded": false,
+      "concept_ids": [
+        "concept:energy-to-correct-completion",
+        "concept:source-sheet"
+      ],
+      "mulberry_symbols": [
+        {
+          "concept_id": "concept:energy-to-correct-completion",
+          "symbol_id": "mulberry:electricity",
+          "unicode": "⚡",
+          "core_word": "less",
+          "label": "energy to correct completion (J*)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "mulberry:checklist_sheet",
+          "unicode": "📑",
+          "core_word": "check",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        }
+      ],
+      "tawasol_symbols": [
+        {
+          "concept_id": "concept:energy-to-correct-completion",
+          "symbol_id": "tawasol:electric_energy",
+          "unicode": "⚡",
+          "core_word": "power",
+          "label": "energy to correct completion (J*)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "tawasol:verified_list",
+          "unicode": "📑",
+          "core_word": "source",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        }
+      ],
+      "three_points_one_idea": [
+        "Four distributed computers train one compact program world model together without collapsing its twenty-four meaning dimensions.",
+        "Numbering variables and helper functions by structural position keeps thirty-five Rust, Python, and C call graphs invariant under renaming.",
+        "A compiled safety controller runs at five hundred hertz in physics simulation, holding contact force twenty times below human-safety limits."
+      ],
+      "one_idea_sentences": [
+        "This study explains FormJEPA World Models in plain words.",
+        "Four distributed computers train one compact program world model together without collapsing its twenty-four meaning dimensions.",
+        "Numbering variables and helper functions by structural position keeps thirty-five Rust, Python, and C call graphs invariant under renaming.",
+        "A compiled safety controller runs at five hundred hertz in physics simulation, holding contact force twenty times below human-safety limits.",
+        "Key finding: 23.99/24 Rank · 96/96 Holdouts · 6.90 N @ 500 Hz.",
+        "Deterministic 491-test suite and MuJoCo 4.0.1 physics simulation; no hardware power shunt attached."
+      ],
+      "visual_overview": "Dark obsidian OpenIE Research TV studio canvas for FormJEPA World Models, pairing three high-contrast plain-language cards with a rotating 3D 12 form jepa mujoco lattice architectural model.",
+      "ranked_sound_cues": [
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 0,
+          "cue": "[chime: opening three-point plain-language card — FormJEPA World Models]",
+          "visual_sync": "Visual scene one: Card one highlights in amber beside the 3D FormJEPA World Models architecture."
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 5,
+          "cue": "[tone: key measurement highlight — 23.99/24 Rank · 96/96 Holdouts · 6.90 N @ 500 Hz]",
+          "visual_sync": "Visual scene two: Card two illuminates in cyan while structural data-flow metrics lock into place."
+        },
+        {
+          "priority": 2,
+          "rank_label": "Contextual",
+          "at_sec": 10.5,
+          "cue": "[click: commit-gate & energy-class badge lock (Deterministic Suite)]",
+          "visual_sync": "Visual scene three: Card three locks in emerald with explicit verification and energy-measurement badges."
+        },
+        {
+          "priority": 3,
+          "rank_label": "Ambient",
+          "at_sec": 0,
+          "cue": "[silence: zero background music bed behind speech for ≥20 dB foreground clarity]",
+          "visual_sync": "Clean studio narration channel (-16 LUFS stereo)."
+        }
+      ],
+      "source_sheet_url": "/sourcesheets/rce-form-jepa/",
+      "braille_transcript_url": "/transcripts/rce-form-jepa/"
     },
     {
       "id": "rce-compile",
@@ -1523,28 +1625,28 @@
         "Key result: 448.5x Rebuild Energy Cut · 0/500 Mix-Ups.",
         "Built-in computer chip counters recorded the energy used."
       ],
-      "visual_overview": "Three compiler cards pair with a seven-spoke 3D state polyhedron, a rose over-optimization band, and emerald cached build blocks.",
+      "visual_overview": "Dark obsidian OpenIE Research TV studio canvas for RCE Compile, pairing three high-contrast plain-language cards with a rotating 3D 03 rce state polyhedron architectural model.",
       "ranked_sound_cues": [
         {
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 0,
           "cue": "[chime: opening three-point plain-language card — RCE Compile]",
-          "visual_sync": "Visual scene one: Card one glows amber beside a 3D cyan polyhedron ringed by seven evenly spaced emerald yardstick nodes."
+          "visual_sync": "Visual scene one: Card one highlights in amber beside the 3D RCE Compile architecture."
         },
         {
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 5,
-          "cue": "[tone: key measurement highlight — 448.5x Rebuild Energy Cut · 0/500 Mix-Ups]",
-          "visual_sync": "Visual scene two: Card two turns cyan as tall rose upfront-power bars tower above short run-time bars on thirty percent of test workloads."
+          "cue": "[tone: key measurement highlight — 3 Native Targets · 448.5x Cache Save · 0/500 Mix-Ups]",
+          "visual_sync": "Visual scene two: Card two illuminates in cyan while structural data-flow metrics lock into place."
         },
         {
           "priority": 2,
           "rank_label": "Contextual",
           "at_sec": 10.5,
           "cue": "[click: commit-gate & energy-class badge lock (Chip Energy Counter)]",
-          "visual_sync": "Visual scene three: Card three locks in emerald as position-indexed cyan blocks snap into place, cutting warm Rust compile energy over four hundredfold."
+          "visual_sync": "Visual scene three: Card three locks in emerald with explicit verification and energy-measurement badges."
         },
         {
           "priority": 3,
@@ -1644,28 +1746,28 @@
         "Key result: 70 µs & 317 µJ Admission @ 100,000 Items.",
         "Built-in computer chip counters recorded the energy used."
       ],
-      "visual_overview": "Three version-control cards appear beside a 3D state polyhedron merging parallel cyan function nodes through an emerald admission ring.",
+      "visual_overview": "Dark obsidian OpenIE Research TV studio canvas for RCE-VC, pairing three high-contrast plain-language cards with a rotating 3D 03 rce state polyhedron architectural model.",
       "ranked_sound_cues": [
         {
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 0,
           "cue": "[chime: opening three-point plain-language card — RCE-VC]",
-          "visual_sync": "Visual scene one: Card one lights up amber as six parallel cyan contributor streams converge toward an emerald admission ring around a glass core."
+          "visual_sync": "Visual scene one: Card one highlights in amber beside the 3D RCE-VC architecture."
         },
         {
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 5,
-          "cue": "[tone: key measurement highlight — 70 µs & 317 µJ Admission @ 100,000 Items]",
-          "visual_sync": "Visual scene two: Card two glows cyan while whole-function emerald cubes glide past one another cleanly without rose text-line collisions."
+          "cue": "[tone: key measurement highlight — 70 µs @ 100k Items · 35/35 Zero-Drift Call Graphs]",
+          "visual_sync": "Visual scene two: Card two illuminates in cyan while structural data-flow metrics lock into place."
         },
         {
           "priority": 2,
           "rank_label": "Contextual",
           "at_sec": 10.5,
           "cue": "[click: commit-gate & energy-class badge lock (Chip Energy Counter)]",
-          "visual_sync": "Visual scene three: Card three turns emerald, displaying seventy-microsecond admission at three hundred seventeen microjoules across one hundred thousand items."
+          "visual_sync": "Visual scene three: Card three locks in emerald with explicit verification and energy-measurement badges."
         },
         {
           "priority": 3,
@@ -3560,146 +3662,6 @@
   ],
   "radio_episodes": [
     {
-      "id": "ep17-compiled-agency",
-      "number": 17,
-      "kind": "radio",
-      "title": "Ep 17 · From Ephemeral Inference to Compiled Agency: The 6 Shots on Goal & Physical Shunt Receipts",
-      "easy_title": "Ep 17: From Ephemeral Inference to Compiled Agency: The 6 Shots on Goal & Physical Shunt Receipts",
-      "panel": [
-        "Cecily",
-        "Marcus",
-        "Devon"
-      ],
-      "wcag_level": "WCAG 2.2 AA",
-      "iso_standard": "ISO 24495-1:2023",
-      "symbol_license": "CC-BY-SA-4.0",
-      "arasaac_embedded": false,
-      "concept_ids": [
-        "concept:compiled-agency",
-        "concept:cheapest-first-cascade",
-        "concept:receipt",
-        "concept:measured-j"
-      ],
-      "mulberry_symbols": [
-        {
-          "concept_id": "concept:compiled-agency",
-          "symbol_id": "mulberry:lightning_chip",
-          "unicode": "⚡",
-          "core_word": "save",
-          "label": "Compiled Agency",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        },
-        {
-          "concept_id": "concept:cheapest-first-cascade",
-          "symbol_id": "mulberry:stairs_down",
-          "unicode": "🪜",
-          "core_word": "first",
-          "label": "cheapest-first cascade",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        },
-        {
-          "concept_id": "concept:receipt",
-          "symbol_id": "mulberry:receipt",
-          "unicode": "🧾",
-          "core_word": "write",
-          "label": "receipt",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        },
-        {
-          "concept_id": "concept:measured-j",
-          "symbol_id": "mulberry:electric_plug",
-          "unicode": "🔌",
-          "core_word": "real",
-          "label": "measured_j",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        }
-      ],
-      "tawasol_symbols": [
-        {
-          "concept_id": "concept:compiled-agency",
-          "symbol_id": "tawasol:compiled_circuit",
-          "unicode": "⚡",
-          "core_word": "fast",
-          "label": "Compiled Agency",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        },
-        {
-          "concept_id": "concept:cheapest-first-cascade",
-          "symbol_id": "tawasol:step_ladder",
-          "unicode": "🪜",
-          "core_word": "easy",
-          "label": "cheapest-first cascade",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        },
-        {
-          "concept_id": "concept:receipt",
-          "symbol_id": "tawasol:written_receipt",
-          "unicode": "🧾",
-          "core_word": "keep",
-          "label": "receipt",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        },
-        {
-          "concept_id": "concept:measured-j",
-          "symbol_id": "tawasol:power_plug",
-          "unicode": "🔌",
-          "core_word": "wire",
-          "label": "measured_j",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        }
-      ],
-      "one_idea_sentences": [
-        "Episode 17 is a three-voice research conversation with Cecily, Marcus, Devon.",
-        "Topic in plain words: Cecily, Marcus, and Devon audit the Spellcheck Goal, the 81.86x KV260 sub-bit FP32 decompression trap vs. 187.49 µJ packed integer WHT+XNOR, waiOS cross-ISA determinism, and the 25 Nov 2026 outside-review guardrails.",
-        "Welcome to Episode Seventeen of OpenIE Research Radio!",
-        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
-        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
-      ],
-      "ranked_sound_cues": [
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 0,
-          "cue": "[broadcast tone: Episode 17 roundtable start — Cecily, Marcus, Devon]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 2.59,
-          "cue": "[citation cue @ 0:02 — FLAGSHIP #0: From Ephemeral Inference to Compiled Agency]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 22.057,
-          "cue": "[citation cue @ 0:22 — SELF-CHECKED: Orthogonal Evidence Classes & Provenance Guardrail]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 44.263,
-          "cue": "[citation cue @ 0:44 — 4-STAGE CASCADE: The Spellcheck Goal: Lookup -> Retrieve -> Integer -> Frontier]"
-        },
-        {
-          "priority": 3,
-          "rank_label": "Ambient",
-          "at_sec": 0,
-          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
-        }
-      ],
-      "source_sheet_slug": "from-ephemeral-inference-to-compiled-agency",
-      "source_sheet_url": "/sourcesheets/from-ephemeral-inference-to-compiled-agency/",
-      "braille_transcript_url": "/transcripts/ep17-compiled-agency/"
-    },
-    {
       "id": "ep01-global-literature-radar",
       "number": 1,
       "kind": "radio",
@@ -3964,8 +3926,8 @@
       "id": "ep03-rce-world-coding",
       "number": 3,
       "kind": "radio",
-      "title": "World Coding — The Reality Code Engine, FormJEPA/FormEBM & 40/40 Verified Repair",
-      "easy_title": "Ep 03: World Coding — The Reality Code Engine, FormJEPA/FormEBM & 40/40 Verified Repair",
+      "title": "Ep. 3: World Coding in RCE: Canonical Forms, Sovereign Compilation, and Name-Free Version Control",
+      "easy_title": "Ep 03: Ep. 3: World Coding in RCE: Canonical Forms, Sovereign Compilation, and Name-Free Version Control",
       "panel": [
         "Priya",
         "Nia",
@@ -3976,26 +3938,26 @@
       "symbol_license": "CC-BY-SA-4.0",
       "arasaac_embedded": false,
       "concept_ids": [
-        "concept:energy-to-correct-completion",
         "concept:reality-code-engine",
+        "concept:law-of-version-control",
         "concept:source-sheet"
       ],
       "mulberry_symbols": [
-        {
-          "concept_id": "concept:energy-to-correct-completion",
-          "symbol_id": "mulberry:electricity",
-          "unicode": "⚡",
-          "core_word": "less",
-          "label": "energy to correct completion (J*)",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        },
         {
           "concept_id": "concept:reality-code-engine",
           "symbol_id": "mulberry:gear_cog",
           "unicode": "⚙️",
           "core_word": "one",
           "label": "Reality Code Engine (RCE)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:law-of-version-control",
+          "symbol_id": "mulberry:arrows_merge",
+          "unicode": "🔀",
+          "core_word": "join",
+          "label": "Law of Version Control",
           "license": "CC-BY-SA-4.0",
           "source_url": "https://mulberrysymbols.org/"
         },
@@ -4011,20 +3973,20 @@
       ],
       "tawasol_symbols": [
         {
-          "concept_id": "concept:energy-to-correct-completion",
-          "symbol_id": "tawasol:electric_energy",
-          "unicode": "⚡",
-          "core_word": "power",
-          "label": "energy to correct completion (J*)",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        },
-        {
           "concept_id": "concept:reality-code-engine",
           "symbol_id": "tawasol:code_engine",
           "unicode": "⚙️",
           "core_word": "plan",
           "label": "Reality Code Engine (RCE)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:law-of-version-control",
+          "symbol_id": "tawasol:join_paths",
+          "unicode": "🔀",
+          "core_word": "check",
+          "label": "Law of Version Control",
           "license": "CC-BY-SA-4.0",
           "source_url": "https://globalsymbols.com/symbolsets/tawasol"
         },
@@ -4040,8 +4002,8 @@
       ],
       "one_idea_sentences": [
         "Episode 3 is a three-voice research conversation with Priya, Nia, Devon.",
-        "Topic in plain words: Priya, Nia, and Devon examine state-machine Forms, 8.42M FormJEPA-v1, compiler payback N*, and why Rung F stayed in observe mode.",
-        "Welcome to Episode Three of OpenIE Research Radio!",
+        "Topic in plain words: Priya, Nia, and Devon audit the November 29, 2026 Reality Code Engine milestone (commit 8efcd0b0): 5,393 six-kernel Lean constants, 269/269 grammars, 40/40 H15-Iterative closure, sovereign 3-ISA compilation, and RCE-VC.",
+        "Welcome back to Episode Three of OpenIE Research Radio, refreshed on November 29, 2026 against public commit 8efcd0b0!",
         "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
         "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
       ],
@@ -4056,19 +4018,19 @@
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 2.63,
-          "cue": "[citation cue @ 0:02 — [T]: The Reality Code Engine (5,537 Lean 4 Constants)]"
+          "cue": "[citation cue @ 0:02 — 5,393 LEAN CONSTS: The Reality Code Engine (Commit 8efcd0b0 · 491/491 Tests)]"
         },
         {
           "priority": 1,
           "rank_label": "Essential",
-          "at_sec": 44.512,
-          "cue": "[citation cue @ 0:44 — [M]: RCE-JEPA: Proposer Suggests, Checker Decides]"
+          "at_sec": 56.005,
+          "cue": "[citation cue @ 0:56 — 1,718x CHEAPER: RCE-JEPA: Proposer Suggests, Deterministic Gate Decides]"
         },
         {
           "priority": 1,
           "rank_label": "Essential",
-          "at_sec": 93.448,
-          "cue": "[citation cue @ 1:33 — reported_j: FormJEPA-v1 (8.42M) & FormEBM-v2 (5.85M)]"
+          "at_sec": 107.558,
+          "cue": "[citation cue @ 1:47 — 6/6 KERNELS: Bubblewrap-Sandboxed 6-Kernel Lean 4.36.0 Audit]"
         },
         {
           "priority": 3,
@@ -5654,6 +5616,268 @@
       "source_sheet_slug": "communication-avalanche",
       "source_sheet_url": "/sourcesheets/communication-avalanche/",
       "braille_transcript_url": "/transcripts/ep16-unsiloeing-planetary-wai-commons/"
+    },
+    {
+      "id": "ep17-compiled-agency",
+      "number": 17,
+      "kind": "radio",
+      "title": "Ep 17 · From Ephemeral Inference to Compiled Agency: The 6 Shots on Goal & Physical Shunt Receipts",
+      "easy_title": "Ep 17: From Ephemeral Inference to Compiled Agency: The 6 Shots on Goal & Physical Shunt Receipts",
+      "panel": [
+        "Cecily",
+        "Marcus",
+        "Devon"
+      ],
+      "wcag_level": "WCAG 2.2 AA",
+      "iso_standard": "ISO 24495-1:2023",
+      "symbol_license": "CC-BY-SA-4.0",
+      "arasaac_embedded": false,
+      "concept_ids": [
+        "concept:compiled-agency",
+        "concept:cheapest-first-cascade",
+        "concept:receipt",
+        "concept:measured-j"
+      ],
+      "mulberry_symbols": [
+        {
+          "concept_id": "concept:compiled-agency",
+          "symbol_id": "mulberry:lightning_chip",
+          "unicode": "⚡",
+          "core_word": "save",
+          "label": "Compiled Agency",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:cheapest-first-cascade",
+          "symbol_id": "mulberry:stairs_down",
+          "unicode": "🪜",
+          "core_word": "first",
+          "label": "cheapest-first cascade",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:receipt",
+          "symbol_id": "mulberry:receipt",
+          "unicode": "🧾",
+          "core_word": "write",
+          "label": "receipt",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:measured-j",
+          "symbol_id": "mulberry:electric_plug",
+          "unicode": "🔌",
+          "core_word": "real",
+          "label": "measured_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        }
+      ],
+      "tawasol_symbols": [
+        {
+          "concept_id": "concept:compiled-agency",
+          "symbol_id": "tawasol:compiled_circuit",
+          "unicode": "⚡",
+          "core_word": "fast",
+          "label": "Compiled Agency",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:cheapest-first-cascade",
+          "symbol_id": "tawasol:step_ladder",
+          "unicode": "🪜",
+          "core_word": "easy",
+          "label": "cheapest-first cascade",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:receipt",
+          "symbol_id": "tawasol:written_receipt",
+          "unicode": "🧾",
+          "core_word": "keep",
+          "label": "receipt",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:measured-j",
+          "symbol_id": "tawasol:power_plug",
+          "unicode": "🔌",
+          "core_word": "wire",
+          "label": "measured_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        }
+      ],
+      "one_idea_sentences": [
+        "Episode 17 is a three-voice research conversation with Cecily, Marcus, Devon.",
+        "Topic in plain words: Cecily, Marcus, and Devon audit the Spellcheck Goal, the 81.86x KV260 sub-bit FP32 decompression trap vs. 187.49 µJ packed integer WHT+XNOR, waiOS cross-ISA determinism, and the 25 Nov 2026 outside-review guardrails.",
+        "Welcome to Episode Seventeen of OpenIE Research Radio!",
+        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
+        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
+      ],
+      "ranked_sound_cues": [
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 0,
+          "cue": "[broadcast tone: Episode 17 roundtable start — Cecily, Marcus, Devon]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 2.59,
+          "cue": "[citation cue @ 0:02 — FLAGSHIP #0: From Ephemeral Inference to Compiled Agency]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 22.057,
+          "cue": "[citation cue @ 0:22 — SELF-CHECKED: Orthogonal Evidence Classes & Provenance Guardrail]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 44.263,
+          "cue": "[citation cue @ 0:44 — 4-STAGE CASCADE: The Spellcheck Goal: Lookup -> Retrieve -> Integer -> Frontier]"
+        },
+        {
+          "priority": 3,
+          "rank_label": "Ambient",
+          "at_sec": 0,
+          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
+        }
+      ],
+      "source_sheet_slug": "from-ephemeral-inference-to-compiled-agency",
+      "source_sheet_url": "/sourcesheets/from-ephemeral-inference-to-compiled-agency/",
+      "braille_transcript_url": "/transcripts/ep17-compiled-agency/"
+    },
+    {
+      "id": "ep18-form-jepa-ecosystem-milestone",
+      "number": 18,
+      "kind": "radio",
+      "title": "Ep 18 · FormJEPA & Closed-Loop World Coding: 4-Node Federated Non-Collapse, Zero-Drift Call Graphs, and 500 Hz MuJoCo Safety",
+      "easy_title": "Ep 18: FormJEPA & Closed-Loop World Coding: 4-Node Federated Non-Collapse, Zero-Drift Call Graphs, and 500 Hz MuJoCo Safety",
+      "panel": [
+        "Priya",
+        "Nia",
+        "Devon",
+        "Rohan"
+      ],
+      "wcag_level": "WCAG 2.2 AA",
+      "iso_standard": "ISO 24495-1:2023",
+      "symbol_license": "CC-BY-SA-4.0",
+      "arasaac_embedded": false,
+      "concept_ids": [
+        "concept:energy-to-correct-completion",
+        "concept:measured-j",
+        "concept:source-sheet"
+      ],
+      "mulberry_symbols": [
+        {
+          "concept_id": "concept:energy-to-correct-completion",
+          "symbol_id": "mulberry:electricity",
+          "unicode": "⚡",
+          "core_word": "less",
+          "label": "energy to correct completion (J*)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:measured-j",
+          "symbol_id": "mulberry:electric_plug",
+          "unicode": "🔌",
+          "core_word": "real",
+          "label": "measured_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "mulberry:checklist_sheet",
+          "unicode": "📑",
+          "core_word": "check",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        }
+      ],
+      "tawasol_symbols": [
+        {
+          "concept_id": "concept:energy-to-correct-completion",
+          "symbol_id": "tawasol:electric_energy",
+          "unicode": "⚡",
+          "core_word": "power",
+          "label": "energy to correct completion (J*)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:measured-j",
+          "symbol_id": "tawasol:power_plug",
+          "unicode": "🔌",
+          "core_word": "wire",
+          "label": "measured_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "tawasol:verified_list",
+          "unicode": "📑",
+          "core_word": "source",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        }
+      ],
+      "one_idea_sentences": [
+        "Episode 18 is a three-voice research conversation with Priya, Nia, Devon, Rohan.",
+        "Topic in plain words: Priya, Nia, Devon, and Rohan audit Study #30 (`rce-form-jepa`, commit 8efcd0b0): 23.99/24 federated latent rank, 96/96 holdouts, 35/35 Rust/Python/C call graphs, 94.4% Gear-0 stdlib, and 500 Hz ISO/TS 15066 contact bounds.",
+        "Welcome to Episode Eighteen of OpenIE Research Radio!",
+        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
+        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
+      ],
+      "ranked_sound_cues": [
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 0,
+          "cue": "[broadcast tone: Episode 18 roundtable start — Priya, Nia, Devon, Rohan]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 2.63,
+          "cue": "[citation cue @ 0:02 — STUDY #30: FormJEPA: Non-Collapse Program World Models (Commit 8efcd0b0)]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 38.802,
+          "cue": "[citation cue @ 0:38 — SELF-CHECKED: Telemetry Guardrail: 491/0 Suite & measured_j = None]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 109.057,
+          "cue": "[citation cue @ 1:49 — 23.99 / 24 RANK: 4-Node Federated HierFormJepa (VICReg + EMA tau = 0.96)]"
+        },
+        {
+          "priority": 3,
+          "rank_label": "Ambient",
+          "at_sec": 0,
+          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
+        }
+      ],
+      "source_sheet_slug": "rce-form-jepa",
+      "source_sheet_url": "/sourcesheets/rce-form-jepa/",
+      "braille_transcript_url": "/transcripts/ep18-form-jepa-ecosystem-milestone/"
     }
   ]
 }

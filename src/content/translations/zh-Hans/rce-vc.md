@@ -316,3 +316,9 @@ README 对 git 2.43 进行以下检查，位于 `tests/git_interop.rs`（`rcevc-
 版权 2026 Open Interface Engineering, Inc.
 
 参考实现位于 [openIE-dev/rce-vc](https://github.com/openIE-dev/rce-vc) 的提交 `aba99fcec4414a32bff30ab075668350d3fb80bf`（2026年11月13日），采用 Apache License, Version 2.0。该树中的许可证文件将版权声明为 Open Interface Engineering, Inc.，而 crate 清单设置 `license = "Apache-2.0"`。本页是该参考实现的学习文本。
+
+<div id="ecosystem-update-8efcd0b0" class="anchor-alias" aria-hidden="true"></div>
+
+## 生态系统同步更新（2026年11月29日，提交 `8efcd0b0`）
+
+在 `openIE-dev/rce-vc` 保持固定于提交 `aba99fce`（`49` 项离线测试，Apple M5 Max 上 10 万单元准入耗时 `69.7 至 73.6 微秒`、内核 `reported_j` 能耗 `317 至 365 微焦`）的同时，姊妹研究 [`FormJEPA`](/papers/rce-form-jepa/)（`openIE-dev/rce` 提交 `8efcd0b0`，2026年11月29日）已将无名称 De Bruijn 位置键扩展至 `35 / 35` 个 Rust、Python 与 C 多函数调用图模块（alpha 重命名漂移为 `0.0`）以及 `269 / 269` 种语言语法前端（[`/constellation/`](/constellation/)；`measured_j = None`）。

@@ -2,109 +2,109 @@ WEBVTT
 NOTE OpenIE Research TV v3.0 — rce (180s) Narrator Alice
 
 1
-00:00:00.360 --> 00:00:04.106
+00:00:00.360 --> 00:00:04.034
 First, you write a program once as one clear blueprint,
 
 2
-00:00:04.106 --> 00:00:08.056
+00:00:04.034 --> 00:00:07.908
 and the computer generates matching code across languages.
 
 3
-00:00:08.616 --> 00:00:13.372
+00:00:08.468 --> 00:00:13.313
 Second, every possible input must have a declared outcome up front,
 
 4
-00:00:13.372 --> 00:00:16.708
+00:00:13.313 --> 00:00:16.712
 preventing hidden crashes before anything runs.
 
 5
-00:00:17.268 --> 00:00:21.996
+00:00:17.272 --> 00:00:21.985
 Third, every repair that passes the checker is saved and reused,
 
 6
-00:00:21.996 --> 00:00:24.581
+00:00:21.985 --> 00:00:24.563
 so you never pay twice for one fix.
 
 7
-00:00:25.141 --> 00:00:30.042
+00:00:25.123 --> 00:00:29.965
 Ask a large language model to write code from scratch on every ticket and you
 
 8
-00:00:30.042 --> 00:00:36.025
-pay full energy to sample a fresh statistical guess each time—even though empirical studies of
+00:00:29.965 --> 00:00:35.939
+pay full energy to sample a fresh statistical guess each time, even though empirical studies of
 
 9
-00:00:36.025 --> 00:00:42.899
+00:00:35.939 --> 00:00:42.731
 public repositories show roughly seventy percent of files are close clones of work already solved elsewhere.
 
 10
-00:00:43.459 --> 00:00:51.589
-Human requests carry wide ambiguity, yet every processor ultimately executes simple loads, stores, arithmetic,
+00:00:43.291 --> 00:00:51.780
+Human requests carry wide ambiguity, yet every processor ultimately executes simple loads, stores, arithmetic, and
 
 11
-00:00:51.589 --> 00:00:59.646
-and jumps. Translating intent across hundreds of surface languages injects silent mismatches at the seams—for
+00:00:51.780 --> 00:00:59.674
+jumps. Translating intent across hundreds of surface languages injects silent mismatches at the seams, for
 
 12
-00:00:59.646 --> 00:01:06.150
+00:00:59.674 --> 00:01:06.228
 instance, negative three modulo two equals positive one in Python yet negative one in C.
 
 13
-00:01:06.710 --> 00:01:15.239
+00:01:06.788 --> 00:01:15.314
 The Reality Code Engine replaces that leaky translation funnel with four steps. First, author intent once as
 
 14
-00:01:15.239 --> 00:01:23.610
+00:01:15.314 --> 00:01:23.682
 a lossless state machine called a Form, carrying states, events, and an append-only step log. Second, pass
 
 15
-00:01:23.610 --> 00:01:34.587
+00:01:23.682 --> 00:01:34.655
 grammar, type, ownership, and mutation checks. Third, emit byte-matching Rust, Python, JavaScript, and Scala. Fourth, store accepted fixes.
 
 16
-00:01:35.147 --> 00:01:42.203
+00:01:35.215 --> 00:01:42.307
 By construction, every input must either step cleanly to a declared state or record an explicit
 
 17
-00:01:42.203 --> 00:01:50.669
-kept step—eliminating undefined crashes. When solving or repairing tasks, mechanisms run in strict order of energy
+00:01:42.307 --> 00:01:50.369
+kept step, eliminating undefined crashes. When solving or repairing tasks, mechanisms run in strict order of
 
 18
-00:01:50.669 --> 00:01:59.210
-cost: microsecond lookup first, guarded rewrite rules second, constraint search third, and neural models only last.
+00:01:50.369 --> 00:01:59.476
+energy cost: microsecond lookup first, guarded rewrite rules second, constraint search third, and neural models only last.
 
 19
-00:01:59.770 --> 00:02:07.991
+00:02:00.036 --> 00:02:08.220
 Our three-dimensional polyhedron illustrates one checked state-machine core anchored by a hash-chained event log. Rather than
 
 20
-00:02:07.991 --> 00:02:15.093
+00:02:08.220 --> 00:02:15.291
 maintaining four separate codebases that drift from their comments and from one another over years of edits,
 
 21
-00:02:15.093 --> 00:02:22.919
+00:02:15.291 --> 00:02:23.082
 every target runtime is a verified mathematical projection of one master blueprint that replays identical event traces.
 
 22
-00:02:23.479 --> 00:02:33.734
-At public commit one-seven-six-two-f-b-four-b, the Lean 4 audit verifies five thousand five hundred thirty-seven theorem constants across sixty-four
+00:02:23.642 --> 00:02:34.233
+At commit f87d6af2, six independent Lean four-point-three-six proof kernels verify five thousand three hundred ninety-three theorem constants
 
 23
-00:02:33.734 --> 00:02:43.573
-modules with zero unproven placeholders. Two thousand two hundred twenty-one conformance checks and eight hundred thirty-seven Rust unit tests
+00:02:34.233 --> 00:02:44.523
+from twelve hundred sixty-four declarations. At commit 8efcd0b0, four hundred ninety-one workspace tests, two hundred sixty-nine language
 
 24
-00:02:43.573 --> 00:02:52.996
-pass with zero failures, costing forty-nine millijoules per check and fifteen point four joules across all sixty-two example blueprints.
+00:02:44.523 --> 00:02:54.813
+grammars, and twelve hundred eight of twelve hundred eighty library functions pass, with blueprint checks costing forty-nine millijoules.
 
 25
-00:02:53.556 --> 00:03:02.596
-Every open boundary is stated plainly: twelve newer draft-zero-point-nine theorems remain unproved, no production optimizing compiler
+00:02:55.373 --> 00:03:03.908
+Every open boundary is stated plainly: twelve appendix theorems and large multi-repository translation benchmarks remain open,
 
 26
-00:03:02.596 --> 00:03:09.801
-ships yet, outside stochastic repairs reached two point five percent above their two percent promotion cap
+00:03:03.908 --> 00:03:12.240
+seventy-two host-capability calls sit outside the in-memory sweep, outside stochastic repairs stayed in observation mode at
 
 27
-00:03:09.801 --> 00:03:16.734
-and remained in observation mode, and all energy figures come from chip counters without a wall meter.
+00:03:12.240 --> 00:03:18.472
+two point five percent, and all energy figures come from chip counters without a wall meter.

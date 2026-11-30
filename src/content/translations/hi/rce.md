@@ -1325,3 +1325,9 @@ Form यह काम द्वार के रूप में नहीं, �
 [226] Open Interface Engineering, "Exact-proposer ladder on real defects: registered run," `rce/bench/ladder/real-defects/`, openIE-dev/openie-research-experiments: registration committed before the run at `64e70389`, results at `00e3b005` (pull request #22); ladder openIE-dev/rce `7dc4eded`. https://github.com/openIE-dev/openie-research-experiments/tree/main/rce/bench/ladder/real-defects
 
 [227] Open Interface Engineering, "Exact-proposer ladder with renames: registered run," `rce/bench/ladder/rung-e/`, openIE-dev/openie-research-experiments: registration committed before the run at `be5f370d`, results at `3a5227c2`, merged at `f76ba9d8` (pull request #23); ladder openIE-dev/rce `8a5d90ea`. https://github.com/openIE-dev/openie-research-experiments/tree/f76ba9d8d02d57b773afbf105333417d55f72e2c/rce/bench/ladder/rung-e
+
+<div id="ecosystem-update-8efcd0b0" class="anchor-alias" aria-hidden="true"></div>
+
+## पारिस्थितिकी तंत्र अद्यतन (29 नवंबर 2026, कमिट `8efcd0b0`)
+
+`openIE-dev/rce` के सार्वजनिक कमिट `8efcd0b0` (`491 / 491` कार्यक्षेत्र परीक्षण सफल) पर भाषा नक्षत्र ([`/constellation/`](/constellation/)) के सभी `269 / 269` व्याकरण `100.0%` कैननिकल राउंड-ट्रिप सटीकता प्राप्त करते हैं, इन-प्रोसेस Gear 0 निष्पादक `1,280` में से `1,208` (`94.4%`) मानक लाइब्रेरी फ़ंक्शन चलाता है, बिना LLVM वाला नेटिव कंपाइलर चार निर्णायक तुल्यता खंडों के साथ `x86-64`, `aarch64` और `wasm32` बाइनरी उत्पन्न करता है, सहचर अध्ययन [`FormJEPA`](/papers/rce-form-jepa/) 4-नोड फ़ेडरेटेड प्रशिक्षण (`23.99 / 24` प्रभावी रैंक, `96 / 96` होल्डआउट संश्लेषण, `0` गलत प्रवेश, `35 / 35` Rust/Python/C कॉल-ग्राफ़ मॉड्यूल में `0.0` रीनेम विचलन) सत्यापित करता है, और `500 Hz` `MuJoCo 4.0.1` क्लोज़्ड-लूप परीक्षण `4 / 4` संपर्क एपिसोड (`<= 0.48 mm`, `6.90 N <= 140 N`; `measured_j = None`) पास करता है।

@@ -53,6 +53,13 @@ import AboutPlainLead from '../../components/AboutPlainLead.astro';
       <figcaption class="mt-3 font-body text-sm text-brand-slate leading-relaxed">RCE at a glance. The checker accepts a program or names the rule it breaks; an accepted program is a Form; every step is appended to the log D; emitters project it to other languages; a host runs it. <span class="fig-links"><a href="/figures/rce/spec/rce-overview.svg" target="_blank" rel="noopener">Open full size</a> · <a href="/figures/rce/spec/rce-overview.png">PNG</a></span>. More figures: <a href="https://github.com/openIE-dev/rce/tree/main/docs/figures">openIE-dev/rce docs/figures</a>.</figcaption>
     </figure>
 
+    <div class="mt-6 glass-card p-6 border-brand-cyan/30">
+      <p class="font-mono text-[10px] tracking-[2px] uppercase text-brand-cyan mb-2">29 November 2026 update · commit 8efcd0b0</p>
+      <p class="font-body text-sm text-brand-slate leading-relaxed">
+        At <code>openIE-dev/rce</code> commit <code>8efcd0b0</code> (<code>491/491</code> workspace tests passing), all <code>269/269</code> Language Constellation grammars round-trip at <code>100.0%</code> canonical fidelity (<a href="/constellation/" class="text-brand-cyan underline">/constellation/</a>), <code>1,208/1,280</code> (<code>94.4%</code>) standard-library functions execute deterministically in-process at Gear 0, the zero-LLVM sovereign compiler emits native <code>x86-64</code>, <code>aarch64</code>, and <code>wasm32</code> binaries across four decidable equivalence fragments, 4-node federated <a href="/papers/rce-form-jepa/" class="text-brand-cyan underline">FormJEPA</a> + <code>RepoFormJepa</code> preserves <code>23.99/24</code> rank (<code>96/96</code> holdouts, <code>35/35</code> call graphs at <code>0.0</code> rename drift), and <code>500 Hz</code> <code>MuJoCo 4.0.1</code> closed-loop contact checks hold within <code>0.48 mm</code> and <code>6.90 N &lt;= 140 N</code> (external hardware shunt <code>measured_j = None</code> remains open).
+      </p>
+    </div>
+
     <div class="mt-10 flex flex-wrap gap-3">
       <a href="/papers/rce/" class="inline-flex font-mono text-xs text-brand-dark bg-brand-amber px-4 py-2.5 rounded-md no-underline hover:bg-brand-gold transition-colors">
         Read → /papers/rce/

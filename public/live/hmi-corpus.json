@@ -1,14 +1,14 @@
 {
   "schema": "openie.live_hmi_corpus.v1",
-  "generated_date": "2026-11-28",
-  "study_count": 32,
+  "generated_date": "2026-11-29",
+  "study_count": 33,
   "provenance_status": "Signed Provenance · Self-Checked",
   "evidence_orthogonality": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered — never summed or directly ratioed across classes",
   "evidence_class_counts": {
     "measured_j": 8,
     "reported_j": 12,
     "est_j": 1,
-    "unmetered": 11
+    "unmetered": 12
   },
   "voices": [
     {
@@ -589,7 +589,7 @@
       "provenance_badge": "Signed Provenance · Self-Checked",
       "orthogonality_rule": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered (never summed across classes)",
       "headline_metric": "49.04 mJ single-Form check & 15.44 J 62-Form suite (M5 Max reported_j) · 2,221/2,236 conformance passes · 12 draft-0.9 theorems open",
-      "headline_claim": "In openIE-dev/rce (Apache-2.0, commit f87d6af2), external Apple M5 Max L3 counters recorded 49.04 mJ (7.32 ms, reported_j) for one single-Form check and 15.44 J (2.32 s) across the full 62-Form check/run/emit suite while 2,221/2,236 conformance checks passed (0 failures, 15 reserved); 97 completed Lean 4.36.0 files pass 6/6 kernels with 0 sorry (1,264 source declarations / 5,393 constants), alongside 12 unproved Draft-0.9 theorem statements in Appendix F.9.",
+      "headline_claim": "In openIE-dev/rce (Apache-2.0, commit f87d6af2), external Apple M5 Max L3 counters recorded 49.04 mJ (7.32 ms, reported_j) for one single-Form check and 15.44 J (2.32 s) across the full 62-Form check/run/emit suite while 2,221/2,236 conformance checks passed (0 failures, 15 reserved); 97 completed Lean 4.36.0 files pass 6/6 kernels with 0 sorry (1,264 source declarations / 5,393 constants), alongside 12 unproved Draft-0.9 theorem statements in Appendix F.9. Updated 29 Nov 2026 at openIE-dev/rce commit 8efcd0b0 (491/491 tests, 269/269 grammars, 94.4% Gear-0 stdlib, 3-ISA native compiler, and 4-node FormJEPA + 500 Hz MuJoCo 4.0.1 verification).",
       "plain_bullets": [
         "You write a program once in one clear blueprint, and the computer generates matching code in many languages.",
         "Every possible input must have a declared outcome up front, leaving nowhere for silent crashes to hide.",
@@ -647,7 +647,7 @@
       "provenance_badge": "Signed Provenance · Self-Checked",
       "orthogonality_rule": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered (never summed across classes)",
       "headline_metric": "111/151 deterministic + 27/40 FormJEPA-v1 (8.42M) + 40/40 5-turn H15-Iterative · OOD EBM AUROC 0.5278 (reported_j)",
-      "headline_claim": "On the 151-task RCE repair ladder (openIE-dev/rce@1762fb4b), deterministic rungs a..e closed 111/151 (73.5%) at 0 model calls, an 8.42M-parameter latent proposer (FormJEPA-v1, 58.65-474.76 mJ Zen 5 RAPL core reported_j) closed 27/40 residual tasks at k = 16, FormEBM-v3 reached 0.9437 AUROC on unseen synthetic beams while plateauing at 0.5278 zero-shot cross-module OOD AUROC, and <=5-turn checker-feedback H15-Iterative closed 40/40 on Claude Opus 5.5 and Sonnet 5.5.",
+      "headline_claim": "On the 151-task RCE repair ladder (openIE-dev/rce@1762fb4b), deterministic rungs a..e closed 111/151 (73.5%) at 0 model calls, an 8.42M-parameter latent proposer (FormJEPA-v1, 58.65-474.76 mJ Zen 5 RAPL core reported_j) closed 27/40 residual tasks at k = 16, FormEBM-v3 reached 0.9437 AUROC on unseen synthetic beams while plateauing at 0.5278 zero-shot cross-module OOD AUROC, and <=5-turn checker-feedback H15-Iterative closed 40/40 on Claude Opus 5.5 and Sonnet 5.5. Updated 29 Nov 2026 at openIE-dev/rce commit 8efcd0b0 (491/491 tests, 269/269 grammars, 94.4% Gear-0 stdlib, 3-ISA native compiler, and 4-node FormJEPA + 500 Hz MuJoCo 4.0.1 verification).",
       "plain_bullets": [
         "Instead of guessing raw code word by word, small models predict compact summaries of program meaning.",
         "Any AI model may propose a candidate program, but a fast, strict checker alone decides what passes.",
@@ -672,6 +672,62 @@
         "observe mode",
         "holds: false",
         "reported_j"
+      ]
+    },
+    {
+      "id": "rce-form-jepa",
+      "title": "FormJEPA: Non-Collapse Canonical Program World Models, Federated Training, and Closed-Loop Actuator Verification",
+      "short_title": "FormJEPA Program World Models",
+      "category": "Reality Code Engine",
+      "path": "/papers/rce-form-jepa/",
+      "portalUrl": null,
+      "livingPath": "/constellation/",
+      "figuresUrl": "/constellation/",
+      "aboutPath": "/about/rce-form-jepa/",
+      "pdfPath": "/pdfs/rce-form-jepa.pdf",
+      "tv15s": "/media/tv/films/rce-form-jepa-15s.mp4",
+      "tv15sVtt": "/media/tv/captions/rce-form-jepa-15s.vtt",
+      "tv45s": "/media/tv/films/rce-form-jepa-45s.mp4",
+      "tv45sVtt": "/media/tv/captions/rce-form-jepa-45s.vtt",
+      "tv90s": "/media/tv/films/rce-form-jepa-90s.mp4",
+      "tv90sVtt": "/media/tv/captions/rce-form-jepa-90s.vtt",
+      "tv180s": "/media/tv/films/rce-form-jepa-180s.mp4",
+      "tiktokMp4": "/media/tv/tiktok/rce-form-jepa-tiktok.mp4",
+      "tiktokPoster": "/media/tv/tiktok/rce-form-jepa-tiktok.jpg",
+      "poster": "/media/tv/posters/rce-form-jepa-poster.jpg",
+      "evidence_class": "unmetered",
+      "claim_tags": [
+        "[T]",
+        "[E]",
+        "[M]"
+      ],
+      "provenance_badge": "Signed Provenance · Self-Checked",
+      "orthogonality_rule": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered (never summed across classes)",
+      "headline_metric": "23.99/24 FedAvg rank · 96/96 holdouts (0 false commits) · 35/35 zero-drift call graphs · 6.90 N @ 500 Hz MuJoCo",
+      "headline_claim": "At openIE-dev/rce commit 8efcd0b0 (491/491 tests passing), 4-node federated HierFormJepa (VICReg + EMA tau=0.96) over De Bruijn Forms holds 23.99/24 effective latent rank and closes 96/96 held-out synthesis repairs with 0 false admissions, multi-function RepoFormJepa holds 0.0 Manhattan drift under alpha-renaming across 35/35 Rust/Python/C call graphs (backed by 269/269 grammars and 1,208/1,280 = 94.4% Gear-0 stdlib execution), and a compiled RCE controller passes 4/4 closed-loop 500 Hz MuJoCo 4.0.1 contact episodes (<=0.48 mm, 6.90 N <= 140 N).",
+      "plain_bullets": [
+        "Four distributed computers train one compact program world model together without collapsing its twenty-four meaning dimensions.",
+        "Numbering variables and helper functions by structural position keeps thirty-five Rust, Python, and C call graphs invariant under renaming.",
+        "A compiled safety controller runs at five hundred hertz in physics simulation, holding contact force twenty times below human-safety limits."
+      ],
+      "methods_and_meter": "Deterministic Rust workspace suite (491/491 passing tests at commit 8efcd0b0) and closed-loop 500 Hz (dt = 0.002 s) MuJoCo 4.0.1 software-in-the-loop rigid-body contact verification. No physical DC rail shunt or wall meter was attached to the simulation host (measured_j = null).",
+      "baseline_comparison": "Compares VICReg + EMA (tau = 0.96) federated training over De Bruijn canonical Forms (effective rank 23.99/24, 96/96 holdouts) against unregularized prediction (which collapses toward constant vectors) and raw surface-identifier encoding (which drifts on every alpha-rename).",
+      "limitations_and_scope": "72 of 1,280 standard-library signatures (5.6%) are capability-gated host operations isolated outside the in-process Gear-0 interpreter, and physical robotic arm load-cell traces plus inline DC shunt measured_j remain open hardware gates.",
+      "skeptic_question": "Does RepoFormJepa only work on isolated single functions, and does a neural latent predictor ever bypass safety checks in the 500 Hz robot loop?",
+      "architect_answer": "Neither! RepoFormJepa hashes callee Forms structurally and aggregates topological call graphs across 35 multi-function Rust, Python, and C modules with exact 0.0 drift under alpha-renaming. And in the 500 Hz MuJoCo 4.0.1 loop, only a total deterministic RCE controller admitted by the checker actuates the arm, holding peak contact force at 6.90 N against the 140 N ISO/TS 15066 limit.",
+      "skeptic_followup": "What remains open before physical factory deployment?",
+      "architect_rebuttal": "Physical hardware-in-the-loop trials with calibrated six-axis load cells and inline DC rail shunts (measured_j), plus external multi-repository benchmarks on the remaining 72 capability-gated host operations.",
+      "key_terms": [
+        "FormJEPA",
+        "RepoFormJepa",
+        "FedAvg",
+        "VICReg",
+        "De Bruijn",
+        "MuJoCo 4.0.1",
+        "500 Hz",
+        "ISO/TS 15066",
+        "269 grammars",
+        "8efcd0b0"
       ]
     },
     {
@@ -704,9 +760,9 @@
       "provenance_badge": "Signed Provenance · Self-Checked",
       "orthogonality_rule": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered (never summed across classes)",
       "headline_metric": "Up to 448.5x best-case warm De Bruijn cache cut · 20.07x (Zen 5) & 15.44x (Core i9) cold prelude cut (Linux RAPL reported_j)",
-      "headline_claim": "Refutes a descriptive compilation hypothesis across twelve shipping compilers and restates it as a proposed 7-part normal-form contract; factoring shared librce_rt.rlib cuts cold per-kernel rustc -O3 compile core reported_j by 20.07x on AMD Zen 5 and 15.44x on an idle dedicated Intel Core i9-13900H, while a De Bruijn positional source cache (crediting de Bruijn 1972) achieves 0/500 mutant collisions and up to 448.5x best-case warm-cache rebuild reduction on alpha-renamed single-file kernels.",
+      "headline_claim": "Refutes a descriptive compilation hypothesis across twelve shipping compilers and restates it as a proposed 7-part normal-form contract; factoring shared librce_rt.rlib cuts cold per-kernel rustc -O3 compile core reported_j by 20.07x on AMD Zen 5 and 15.44x on an idle dedicated Intel Core i9-13900H, while a De Bruijn positional source cache (crediting de Bruijn 1972) achieves 0/500 mutant collisions and up to 448.5x best-case warm-cache rebuild reduction on alpha-renamed single-file kernels. Updated 29 Nov 2026 at openIE-dev/rce commit 8efcd0b0 (491/491 tests, 269/269 grammars, 94.4% Gear-0 stdlib, 3-ISA native compiler, and 4-node FormJEPA + 500 Hz MuJoCo 4.0.1 verification).",
       "plain_bullets": [
-        "Real compilers break any single descriptive principle, so this study establishes a seven-part yardstick to measure them.",
+        "Real compilers break any single descriptive law, so this study establishes a seven-part yardstick to measure them.",
         "Maximum compiler optimization burns upfront chip energy that never pays back on up to thirty percent of programs.",
         "Fingerprinting code by variable position reuses compiled builds safely, cutting warm Rust compile energy over four hundred times."
       ],
@@ -762,7 +818,7 @@
       "provenance_badge": "Signed Provenance · Self-Checked",
       "orthogonality_rule": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered (never summed across classes)",
       "headline_metric": "317-365 uJ/unit admission at 100k units (M5 Max L3 reported_j) · v0.1.0 prototype (git merge-ort conflict corpus not yet run)",
-      "headline_claim": "Presents openIE-dev/rce-vc (Apache-2.0, commit aba99fce, 49 offline Rust tests) as a proposed unit-level repository admission prototype admitting single edits into a 100,000-unit 16-way Merkle trie in 69.7-73.6 us and 317.2-365.4 uJ (Apple M5 Max L3 reported_j), while disclosing structural key collisions on identical untyped bodies and zero head-to-head conflict-corpus benchmarks against git merge-ort, Spork, or Mergiraf.",
+      "headline_claim": "Presents openIE-dev/rce-vc (Apache-2.0, commit aba99fce, 49 offline Rust tests) as a proposed unit-level repository admission prototype admitting single edits into a 100,000-unit 16-way Merkle trie in 69.7-73.6 us and 317.2-365.4 uJ (Apple M5 Max L3 reported_j), while disclosing structural key collisions on identical untyped bodies and zero head-to-head conflict-corpus benchmarks against git merge-ort, Spork, or Mergiraf. Updated 29 Nov 2026 at openIE-dev/rce commit 8efcd0b0 (491/491 tests, 269/269 grammars, 94.4% Gear-0 stdlib, 3-ISA native compiler, and 4-node FormJEPA + 500 Hz MuJoCo 4.0.1 verification).",
       "plain_bullets": [
         "Many people and AI agents can submit code at once, and a named check admits changes or records why not.",
         "Tracking code by name-free functions instead of text lines lets unrelated edits land together without pointless merge wars.",

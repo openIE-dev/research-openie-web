@@ -731,3 +731,9 @@ Jeder Eintrag gibt das Evidenzzeichen dafür an, wie die Quelle überprüft wurd
 <li id="ref-86">[86] Apache TVM, "TIRx," TVM blog, 22 June 2026. <a href="https://tvm.apache.org/2026/06/22/tirx">https://tvm.apache.org/2026/06/22/tirx</a> Seen only as a search-result snippet or secondary summary [S]. The page could not be reached; no benchmark figure was visible.</li>
 <li id="ref-87">[87] Hazy Research, "Retire the Abstractions," 5 August 2026. <a href="https://hazyresearch.stanford.edu/blog/2026-08-05-retire-the-abstractions">https://hazyresearch.stanford.edu/blog/2026-08-05-retire-the-abstractions</a> Seen only as a search-result snippet or secondary summary [S].</li>
 </ol>
+
+<div id="ecosystem-update-8efcd0b0" class="anchor-alias" aria-hidden="true"></div>
+
+## Ökosystem-Aktualisierung (29. November 2026, Commit `8efcd0b0`)
+
+Mit Commit `8efcd0b0` in `openIE-dev/rce` (29. November 2026) ergänzt `rce-compile` ein souveränes Backend ohne LLVM für `x86-64` (`Mach-O`, `ELF`), `aarch64` (`Mach-O`, `ELF`, `PE`) und `wasm32` (`9 / 9` Optimierungsstufentests), vier entscheidbare beschränkte Äquivalenzfragmente, `1.208 / 1.280` (`94,4 %`) deterministische Standardbibliotheksfunktionen auf Gear 0 sowie positionsbasiertes De-Bruijn-Hashing über `35 / 35` Mehr-Funktions-Aufrufgraphen ([`FormJEPA`](/papers/rce-form-jepa/); `board_metered = false`, `measured_j = None`).

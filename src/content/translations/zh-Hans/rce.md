@@ -1299,3 +1299,9 @@ RCE 按设计是一个原生代码生态系统。程序从意图出发，作为 
 [226] Open Interface Engineering, "Exact-proposer ladder on real defects: registered run," `rce/bench/ladder/real-defects/`, openIE-dev/openie-research-experiments: registration committed before the run at `64e70389`, results at `00e3b005` (pull request #22); ladder openIE-dev/rce `7dc4eded`. https://github.com/openIE-dev/openie-research-experiments/tree/main/rce/bench/ladder/real-defects
 
 [227] Open Interface Engineering, "Exact-proposer ladder with renames: registered run," `rce/bench/ladder/rung-e/`, openIE-dev/openie-research-experiments: registration committed before the run at `be5f370d`, results at `3a5227c2`, merged at `f76ba9d8` (pull request #23); ladder openIE-dev/rce `8a5d90ea`. https://github.com/openIE-dev/openie-research-experiments/tree/f76ba9d8d02d57b773afbf105333417d55f72e2c/rce/bench/ladder/rung-e
+
+<div id="ecosystem-update-8efcd0b0" class="anchor-alias" aria-hidden="true"></div>
+
+## 生态系统同步更新（2026年11月29日，提交 `8efcd0b0`）
+
+在 `openIE-dev/rce` 公开提交 `8efcd0b0`（全工作区 `491 / 491` 项测试通过）中，语言星座图（[`/constellation/`](/constellation/)）全部 `269 / 269` 种语法描述符实现 `100.0%` 规范形式往返保真；进程内确定性 Gear 0 执行器覆盖 `1,208 / 1,280`（`94.4%`）个标准库函数；零 LLVM 主权后端直接生成 `x86-64`、`aarch64` 与 `wasm32` 原生二进制并配套四个可判定等价片段；姊妹研究 [`FormJEPA`](/papers/rce-form-jepa/) 完成 4 节点联邦训练（有效秩 `23.99 / 24`，`96 / 96` 留出集综合通过，`0` 误准入，`35 / 35` 个 Rust/Python/C 多函数调用图模块在 alpha 重命名下漂移为 `0.0`）；`500 Hz` `MuJoCo 4.0.1` 闭环执行器测试通过全部 `4 / 4` 组接触回合（跟踪误差 `<= 0.48 mm`，峰值接触力 `6.90 N <= 140 N`；外部硬件分流器 `measured_j = None` 仍保持开放）。
