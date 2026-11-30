@@ -80,9 +80,22 @@
   },
   "rce_vc": {
     "repo": "https://github.com/openIE-dev/rce-vc",
-    "commit": "aba99fce",
-    "commit_full": "aba99fcea4416ef6f5b9c074c488635e637219b8",
-    "offline_tests_passing": 49,
+    "version": "0.2.0",
+    "commit": "d05887df",
+    "commit_full": "d05887df90d81b7871929fdcf67bf670e0bc90d4",
+    "baseline_commit": "aba99fce",
+    "offline_tests_passing": 52,
+    "hash_functions": [
+      "SHA-256",
+      "BLAKE3 (1024 B Merkle chunk tree, keyed MAC, derive_key KDF)"
+    ],
+    "item_split_languages": [
+      "Rust",
+      "Python",
+      "TypeScript",
+      "C"
+    ],
+    "cross_file_dependency_closure": true,
     "admit_100k_units_us_range": [69.7, 73.6],
     "admit_100k_units_reported_uj_l3_range": [317.4, 365.4]
   },
@@ -98,9 +111,10 @@
   },
   "competence_catalog_and_constellation": {
     "repo": "https://github.com/openIE-dev/rce",
-    "commit": "8efcd0b0",
-    "commit_date": "2026-11-29",
-    "read_on": "2026-11-29",
+    "commit": "258cbb11",
+    "commit_full": "258cbb1139f0397a5b6d85e6a60e137c939672d8",
+    "commit_date": "2026-11-30",
+    "read_on": "2026-11-30",
     "constellation": {
       "url": "/constellation/",
       "catalogued_languages": 12117,
@@ -114,7 +128,7 @@
     },
     "form_jepa": {
       "paper": "/papers/rce-form-jepa/",
-      "commit": "8efcd0b0",
+      "commit": "258cbb11",
       "models": [
         "HierFormJepa",
         "RepoFormJepa"
@@ -124,7 +138,7 @@
       "federated_hosts": [
         "Apple M5 Max macOS (0.950 J IOReport reported_j, 5,172.3x G0 ratio)",
         "AMD Ryzen AI Max+ 395 Linux (3.007 J RAPL reported_j, 6,035.9x G0 ratio)",
-        "NVIDIA Jetson AGX Thor Linux Tegra (bit-exact SHA-256 digest)",
+        "NVIDIA Jetson AGX Thor Linux Tegra (TI INA3221 DC rail shunt measured_j + bit-exact SHA-256 digest)",
         "Windows 11 Pro x86-64 (bit-exact SHA-256 digest)"
       ],
       "training_pairs": 480,
@@ -140,7 +154,24 @@
         "C"
       ],
       "repo_alpha_drift_bound": 1e-12,
-      "stdlib_g0_closure": "1208/1280 (94.4%)",
+      "stdlib_g0_closure_unprivileged": "1279/1280 (99.92%)",
+      "stdlib_g0_closure": "1280/1280 (100.0% under CapSandbox)",
+      "polyglot_external_holdout": "24/24 lift (Python/Rust/C, exact CPython floor-mod %), 20/24 cross-language behavior-key hit",
+      "thor_ina3221_shunt_measured_j": {
+        "receipt_file": "competence-catalog/data/thor-ina3221-shunt-receipts.json",
+        "host": "NVIDIA Jetson AGX Thor (Linux 6.8.12-1021-tegra aarch64)",
+        "primary_module_shunt": "TI INA3221 (VDD_GPU + VDD_CPU_SOC_MSS + VIN_SYS_5V0)",
+        "carrier_board_shunt": "TI INA238 (reported separately, never summed with INA3221)",
+        "falsifier6_pass_workloads": "4/4 (idle drift <= 5.0% after 2,200 ms governor dwell)",
+        "single_g0_lookup_gross_uj": 0.1639,
+        "single_g0_lookup_net_dynamic_uj": 0.00917,
+        "sovereign_compile_4artifact_gross_uj": 1102.81,
+        "sovereign_compile_4artifact_net_dynamic_uj": 59.84,
+        "repo_form_jepa_synth_gross_uj": 3618674.31,
+        "repo_form_jepa_synth_net_dynamic_uj": 357259.16,
+        "hil_500hz_actuator_cert_gross_uj": 3817782.88,
+        "hil_500hz_actuator_cert_net_dynamic_uj": 360994.76
+      },
       "mujoco_sil_verification": {
         "mujoco_version": "4.0.1",
         "control_hz": 500,
@@ -153,11 +184,11 @@
       }
     },
     "native_codegen_and_tiers": {
-      "commit_range": "4fbedb8f..454b01a8",
+      "commit_range": "4fbedb8f..258cbb11",
       "native_isas": [
         "ARM64 (byte-exact + silicon)",
         "x86-64 (byte-exact + silicon)",
-        "RISC-V RV64IM (custom assembler + model core, kernel 10/10)"
+        "RISC-V RV64IM (custom assembler + standalone static Linux ELF64 EM_RISCV=243, 20/20 byte-exact under qemu-riscv64)"
       ],
       "optimizing_tiers": [
         "CSE",

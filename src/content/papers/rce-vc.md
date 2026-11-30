@@ -257,9 +257,9 @@ The project notes name Mergiraf, a structured merge that uses tree-sitter, as wo
 
 ## 10. Limits of this version
 
-At commit `aba99fce`:
+At baseline commit `aba99fce` (with `v0.2.0` upgrades at `d05887df` noted below):
 
-1. `rcevc-keys` splits Rust (`.rs`) and Python (`.py`) files into top-level items (with dependencies pointing only at earlier items in the same file), but TypeScript splitting and a 50-package / 1,000-repository round-trip evaluation are not yet done; other file types remain whole-file leaf units.
+1. At `aba99fce`, `rcevc-keys` split Rust (`.rs`) and Python (`.py`) files into top-level items with intra-file dependencies; **30 November 2026 `v0.2.0` update (`openIE-dev/rce-vc @ d05887df`, `52 / 52` `--locked --offline` tests, `0` Clippy warnings)** adds `TypeScript` (`.ts`/`.tsx`/`.mts`) and `C` (`.c`/`.h`) item splitting, `split_workspace` cross-file symbol dependency closure commuting at `G1`, and pure-Rust zero-dependency `BLAKE3` (`1,024 B` Merkle chunk tree, keyed MAC, and key derivation alongside `FIPS 180-4` `SHA-256`). A 50-package / 1,000-repository round-trip evaluation remains open, and other file types remain whole-file leaf units.
 2. Git storage is loose objects and loose refs. There are no packfiles and no packed refs. Export writes mode 100644 only. Symlinks, submodules and non-UTF-8 files are refused.
 3. Each exported commit rebuilds the whole tree.
 4. The reverse-dependency sets are cloned when they are updated. A unit with many dependents makes that update large.
@@ -272,8 +272,8 @@ At commit `aba99fce`:
 
 ## 11. Next work
 
-- **Complete M1 (`rcevc-keys` expansion and corpus round trip).** Add the TypeScript grammar alongside Rust and Python, support cross-file item dependencies, and verify byte-identical round trips across at least 50 real crates and packages with independent edits to separate functions of one file commuting at G1.
-- **Complete M2 (BLAKE3 internal keys and `gix` packfiles).** Move internal hashing to BLAKE3 (keeping FIPS 180-4 SHA-256 vectors as their own test and bumping domain tags) and move Git object storage to `gix` (`gitoxide`) for packfiles and packed refs, followed by a 1,000-repository history round trip.
+- **Complete M1 corpus round trip (`rcevc-keys` `v0.2.0 @ d05887df` ships `TypeScript` + `C` + `split_workspace` cross-file dependencies).** Verify byte-identical round trips across at least 50 real crates and packages with independent edits to separate functions commuting at G1.
+- **Complete M2 `gix` packfiles (`rcevc-core` `v0.2.0 @ d05887df` ships pure-Rust `BLAKE3` Merkle hashing alongside `FIPS 180-4` `SHA-256`).** Move Git object storage from loose objects to `gix` (`gitoxide`) for packfiles and packed refs, followed by a 1,000-repository history round trip.
 - **M3 (`rcevc-gate` on Wasmtime).** Wire the standalone Kit #9 `wasm_gate_m3` slice-isolated WebAssembly gate directly into `openIE-dev/rce-vc` (open at `aba99fce`) so declared scope is enforced by exposing only the declared slice. In [`openIE-dev/openie-research-experiments/kits/standards-bridge/`](https://github.com/openIE-dev/openie-research-experiments/tree/33d0ddce/kits/standards-bridge) (`@ 33d0ddce`, `Apache-2.0`, `Signed Provenance · Self-Checked`), `wasm_gate_m3` compiles to a `1,882 B` `#![no_std]` zero-`WASI` module under `Wasmtime 50.0.1` (`10.64 µs` cold, `1.04 µs` warm, `777.8 µJ` Linux `RAPL` `reported_j`, `FlatBuffers` wire transport, `RFC 9052` `COSE_Sign1`, and `OpenTelemetry` `OrthogonalityViolationError` guard), while the paired fuel-calibration suite runs two kernels at identical `330,000,004` exact fuel (`1.000000×` fuel parity; deterministic out-of-fuel trap verified at `330,000,003`) and records a `10.36×` CLI `RAPL` `DRAM` divergence (`1.35 J` register arithmetic versus `14.00 J` `64 MiB` `DRAM` thrashing; `9.80×` in-process, `0.82 J` versus `8.04 J`), confirming that WebAssembly fuel bounds termination (`JCP` `S2` fuel sealing) while M6 hardware or operating-system counters remain necessary for joules.
 - **M4 (leases and monotone channel).** Concurrent streaming for monotone changes without coordination.
 - **M5 (conflict corpora replay).** Replay Merge-Bench, CONGRA and AgenticFlict through the ladder, counting resolutions at G0, G1, G2, G3 and G4.
@@ -283,4 +283,4 @@ At commit `aba99fce`:
 
 Copyright 2026 Open Interface Engineering, Inc.
 
-The reference implementation in [openIE-dev/rce-vc](https://github.com/openIE-dev/rce-vc) at commit `aba99fcec4414a32bff30ab075668350d3fb80bf` (`13 November 2026`) is under the Apache License, Version 2.0. The license file in that tree states the copyright as Open Interface Engineering, Inc., and the crate manifest sets `license = "Apache-2.0"`. This page is the study text for that reference.
+The reference implementation in [openIE-dev/rce-vc](https://github.com/openIE-dev/rce-vc) at baseline commit `aba99fcec4414a32bff30ab075668350d3fb80bf` (`13 November 2026`) and `v0.2.0` commit `d05887df90d81b7871929fdcf67bf670e0bc90d4` (`30 November 2026`, `52` offline tests) is under the Apache License, Version 2.0. The license file in that tree states the copyright as Open Interface Engineering, Inc., and the crate manifest sets `license = "Apache-2.0"`. This page is the study text for that reference.
