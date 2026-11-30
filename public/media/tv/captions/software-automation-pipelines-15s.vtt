@@ -1,0 +1,26 @@
+WEBVTT
+NOTE OpenIE Research TV v3.3 — software-automation-pipelines (15s) Narrator Devon
+
+1
+00:00:00.240 --> 00:00:06.195
+First, automating software creation and upkeep is the engineering goal, while neural models,
+
+2
+00:00:06.195 --> 00:00:12.085
+formal solvers, and exact state machines are substrate choices rather than the goal itself.
+
+3
+00:00:12.425 --> 00:00:20.552
+Second, autoregressive token loops inflate code volume over a thousandfold with eighty-five percent input-context overhead,
+
+4
+00:00:20.552 --> 00:00:27.225
+saturating prompted benchmarks while finding only four point seven percent of unprompted hidden bugs.
+
+5
+00:00:27.565 --> 00:00:33.676
+Third, shrinking the stochastic surface into canonical program forms, isolated mutant gates,
+
+6
+00:00:33.676 --> 00:00:42.378
+lookup cascades, and signed seventy-four-point-nine microjoule memory receipts locks execution across four processor architectures.

@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" role="img" aria-labelledby="fig3-title fig3-desc">
+  <title id="fig3-title">Gate-First Sovereign Software Factory, Epistemic Triad, AI-to-AI Binary Co-Work, and Eight-Stage Lifecycle</title>
+  <desc id="fig3-desc">Architecture diagram showing the Research-Search-Coding epistemic triad feeding a sovereign lights-out software factory across eight lifecycle stages, contrasting cloud token exfiltration and O(N*T) re-reading against air-gapped 6-Gear cascades, typed binary AI-to-AI co-work, legacy grammar lifting, and G0 nanojoule crystallization.</desc>
+  <defs>
+    <style>
+      .bg { fill: #0a0d14; }
+      .card { fill: #111722; stroke: #263244; stroke-width: 1.5; rx: 14; }
+      .card-amber { fill: #171510; stroke: #f59e0b; stroke-width: 1.6; rx: 14; }
+      .card-cyan { fill: #0d1820; stroke: #00d4aa; stroke-width: 1.6; rx: 14; }
+      .card-em { fill: #0c1a16; stroke: #34d399; stroke-width: 1.6; rx: 14; }
+      .card-rose { fill: #1b1116; stroke: #fb7185; stroke-width: 1.4; rx: 12; }
+      .h1 { font: 700 20px 'Space Grotesk', system-ui, sans-serif; fill: #f8fafc; }
+      .h2 { font: 700 14px 'Space Grotesk', system-ui, sans-serif; fill: #f8fafc; }
+      .tag { font: 700 10.5px 'JetBrains Mono', monospace; letter-spacing: 1.2px; }
+      .body { font: 400 12px 'Inter', system-ui, sans-serif; fill: #cbd5e1; }
+      .mono { font: 500 11px 'JetBrains Mono', monospace; fill: #94a3b8; }
+      .amber { fill: #fbbf24; }
+      .cyan { fill: #2dd4bf; }
+      .em { fill: #6ee7b7; }
+      .rose { fill: #fda4af; }
+      .arrow { stroke: #64748b; stroke-width: 1.8; fill: none; marker-end: url(#m-slate); }
+      .arrow-em { stroke: #10b981; stroke-width: 2; fill: none; marker-end: url(#m-em); }
+      .arrow-amber { stroke: #f59e0b; stroke-width: 1.8; stroke-dasharray: 5 4; fill: none; marker-end: url(#m-amber); }
+    </style>
+    <marker id="m-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
+    </marker>
+    <marker id="m-em" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+    <marker id="m-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="660" class="bg"/>
+
+  <!-- Header -->
+  <text x="36" y="40" class="h1">Sovereign Gate-First Software Factory, Epistemic Triad &amp; Full Maintenance Lifecycle</text>
+  <text x="36" y="62" class="mono">Strictly orthogonal telemetry: measured_j (DC shunts) ⊥ reported_j (RAPL/IOReport) ⊥ est_j (models) · Zero source exfiltration</text>
+
+  <!-- TOP BAND: EPISTEMIC TRIAD + AI-TO-AI BINARY CO-WORK -->
+  <rect x="36" y="82" width="356" height="148" class="card-amber"/>
+  <text x="54" y="106" class="tag amber">EPISTEMIC TRIAD · 1 · RESEARCH</text>
+  <text x="54" y="128" class="h2">Prior-Art &amp; Theorem Grounding</text>
+  <text x="54" y="150" class="body">Scholar Commons (271k+ ideas, 227k+ works)</text>
+  <text x="54" y="170" class="body">§6 pre-check stops redundant re-invention;</text>
+  <text x="54" y="190" class="body">5,393 6-kernel Lean 4.36.0 theorem constants</text>
+  <text x="54" y="212" class="mono amber">Signed Provenance · Self-Checked</text>
+
+  <rect x="422" y="82" width="356" height="148" class="card-cyan"/>
+  <text x="440" y="106" class="tag cyan">EPISTEMIC TRIAD · 2 · SEARCH &amp; MEMORY</text>
+  <text x="440" y="128" class="h2">Morphic Basins &amp; De Bruijn Index</text>
+  <text x="440" y="150" class="body">JouleDB 10,240-bit 5-axis basins: 74.90 µJ</text>
+  <text x="440" y="170" class="body">(RAPL reported_j, 12.89× &lt; BM25+FP32, 37.3× smaller)</text>
+  <text x="440" y="190" class="body">128/128 non_arbiter contradictions; 0/500 rename hits</text>
+  <text x="440" y="212" class="mono cyan">Eliminates ~85% static context re-read bloat</text>
+
+  <rect x="808" y="82" width="356" height="148" class="card-em"/>
+  <text x="826" y="106" class="tag em">EPISTEMIC TRIAD · 3 · AI-TO-AI CO-WORK</text>
+  <text x="826" y="128" class="h2">Typed Binary Quorum (Proposer ⊥ Gate)</text>
+  <text x="826" y="150" class="body">FlatBuffers (0.65 µs) · WAI1 (128 B) · COSE_Sign1</text>
+  <text x="826" y="170" class="body">DES-10 10-camp co-work: 98/100 vs &lt;=49/100 solo</text>
+  <text x="826" y="190" class="body">75,374× lower Thor INA3221 measured_j handoffs</text>
+  <text x="826" y="212" class="mono em">927.30 µJ/edge · 0 empty wakeups across 5 hosts</text>
+
+  <path d="M 392 156 L 420 156" class="arrow-em"/>
+  <path d="M 778 156 L 806 156" class="arrow-em"/>
+
+  <!-- MIDDLE BAND: 8-STAGE SOVEREIGN SOFTWARE FACTORY PIPELINE -->
+  <rect x="36" y="254" width="1128" height="202" class="card"/>
+  <text x="56" y="280" class="tag em">SOVEREIGN LIGHTS-OUT SOFTWARE FACTORY &amp; DARK LONG-HORIZON AGENT SPINE (AIR-GAP CAPABLE · G0–G5)</text>
+
+  <!-- 4 Factory Station Pairs (covering all 8 lifecycle stages) -->
+  <rect x="56" y="298" width="258" height="138" class="card-cyan"/>
+  <text x="72" y="320" class="tag cyan">STAGES 1–2 · INTAKE &amp; LEGACY LIFT</text>
+  <text x="72" y="341" class="h2">270 Grammars → 131 Constructs</text>
+  <text x="72" y="362" class="body">Rust, Python, TS, C, Go + COBOL,</text>
+  <text x="72" y="380" class="body">Fortran, Ada, Verilog, Mercury HLDS</text>
+  <text x="72" y="400" class="body">Addresses 60%–80%+ enterprise O&amp;M</text>
+  <text x="72" y="420" class="mono cyan">Spec ⊥ Impl isolated before coding</text>
+
+  <rect x="332" y="298" width="258" height="138" class="card-amber"/>
+  <text x="348" y="320" class="tag amber">STAGES 3–4 · CASCADE &amp; ADMISSION</text>
+  <text x="348" y="341" class="h2">6-Gear Propose + Mutant Gate</text>
+  <text x="348" y="362" class="body">G0 Lookup → G1 RCE-VC → G2 Z3/egg</text>
+  <text x="348" y="380" class="body">→ G3 FormJEPA (4-node FedAvg) → G4/G5</text>
+  <text x="348" y="400" class="body">0/200 &amp; 0/800 escaped AST mutants</text>
+  <text x="348" y="420" class="mono amber">1.04 µs wasm_gate_m3 (777.8 µJ RAPL)</text>
+
+  <rect x="608" y="298" width="258" height="138" class="card-cyan"/>
+  <text x="624" y="320" class="tag cyan">STAGES 5–6 · SOVEREIGN LOWERING</text>
+  <text x="624" y="341" class="h2">Zero-LLVM 4-ISA &amp; seL4 H56</text>
+  <text x="624" y="362" class="body">x86-64, ARM64, RV64IM ELF64, wasm32</text>
+  <text x="624" y="380" class="body">+ MLIR/CIRCT &amp; openXC7 LUT6 RTL</text>
+  <text x="624" y="400" class="body">seL4 26-PD hypervisor · CapSandbox</text>
+  <text x="624" y="420" class="mono cyan">1,280/1,280 stdlib · JCR-1 PQ receipts</text>
+
+  <rect x="884" y="298" width="260" height="138" class="card-em"/>
+  <text x="900" y="320" class="tag em">STAGES 7–8 · DARK SWEEP &amp; G0 VAULT</text>
+  <text x="900" y="341" class="h2">Unattended Horizon &amp; Reuse</text>
+  <text x="900" y="362" class="body">CoW rollbacks: 0.0% MCPMark corruption</text>
+  <text x="900" y="380" class="body">1,000-step BALROG · 98.46% fault F1</text>
+  <text x="900" y="400" class="body">Crystallizes to G0 / 64 KB VAULT16</text>
+  <text x="900" y="420" class="mono em">9.17 nJ vs 0.357 J (38.9M× measured_j)</text>
+
+  <path d="M 314 367 L 330 367" class="arrow-em"/>
+  <path d="M 590 367 L 606 367" class="arrow-em"/>
+  <path d="M 866 367 L 882 367" class="arrow-em"/>
+  <!-- Feedback arc from Stage 8 back to Search & Research -->
+  <path d="M 1014 298 L 1014 242 L 600 242 L 600 232" class="arrow-amber"/>
+
+  <!-- BOTTOM BAND: INFRASTRUCTURE & SOVEREIGNTY CONTRAST -->
+  <rect x="36" y="478" width="550" height="154" class="card-rose"/>
+  <text x="56" y="504" class="tag rose">CLOUD AUTOREGRESSIVE TOKEN FACTORY · COMPOUNDING DRIFT &amp; EXFILTRATION</text>
+  <text x="56" y="528" class="body">• Infrastructure: Hyperscale MW liquid-cooled GPU racks + multi-hundred-GB HBM KV-caches</text>
+  <text x="56" y="550" class="body">• Sovereignty risk: Proprietary source, diffs &amp; traces streamed across external cloud APIs</text>
+  <text x="56" y="572" class="body">• Un-gated K-step factory drift: p^K decay + 75.0% unguarded multi-turn state corruption</text>
+  <text x="56" y="594" class="body">• Legacy blind spot: ~4.7% unprompted whole-repo discovery; sparse COBOL/PL-I/RTL priors</text>
+  <text x="56" y="616" class="mono rose">Flat O(N · T_ctx) token spend across 60%–80%+ post-release maintenance lifecycle</text>
+
+  <rect x="614" y="478" width="550" height="154" class="card-em"/>
+  <text x="634" y="504" class="tag em">SOVEREIGN DETERMINISTIC FACTORY · AIR-GAPPED, SELF-AUDITING &amp; AMORTIZING</text>
+  <text x="634" y="528" class="body">• Infrastructure: Commodity workstation / on-prem server / 64 KB SRAM edge + optional shunt</text>
+  <text x="634" y="550" class="body">• Sovereignty: 0 bytes source egress; 4-node zero-source FedAvg; COSE_Sign1 proof export</text>
+  <text x="634" y="572" class="body">• Gate-first station control: Spec ⊥ Impl + 100% mutant kill + append-only SHA-256 log D</text>
+  <text x="634" y="594" class="body">• Legacy + greenfield unity: 270 grammars share 131 constructs &amp; bounded equivalence gates</text>
+  <text x="634" y="616" class="mono em">One-time cold synthesis amortizes 29.86× (300-query Zipf) to 38.9M× (G0 dynamic measured_j)</text>
+</svg>

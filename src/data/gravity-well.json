@@ -337,6 +337,31 @@
         "whyItMatters": "Shows why non-collapsed JEPA representations preserve sharp out-of-distribution structure for verifiable search rather than decoding unchecked surface tokens."
       }
     },
+    "software-automation-pipelines": {
+      "id": "software-automation-pipelines",
+      "cluster": "check-first",
+      "readingMinutesPlain": 1,
+      "readingMinutesFull": 26,
+      "evidenceClass": "unmetered",
+      "evidenceBadge": "📐 4-Pipeline Synthesis · Constellation + Kits #8–#10 + Thor Shunt Refs",
+      "tutorialUrl": "/automation-pipelines/",
+      "plainTitle": "Automating Software Without Redrawing Every Bolt by Hand",
+      "oneLineHook": "Calling software automation 'AI coding' assumes a text-predicting neural model must rewrite every file from scratch forever—treating intelligence as a design choice shrinks neural work to brand-new gaps.",
+      "everydayAnalogy": "Think of building cars with precision steel stamping dies and inspection gauges versus hiring a courtroom sketch artist to redraw every bolt from memory on every shift.",
+      "abt": {
+        "and": "Autoregressive code assistants solve localized, human-described bug tickets well, reaching the high-70% to high-90% range when a bug report already points at the broken behavior.",
+        "but": "Without a human prompt localizing the bug, repository-wide defect sweeps recover roughly 4.7% while agentic loops burn 1,000× chat tokens—spending ~85% re-reading static context and letting 199 of 200 test mutants slip through shared-context checks.",
+        "therefore": "Inverting the stack around 270 grammar-verified Constellation front-ends, context-isolated mutant gates (0/200 escapes), morphic claim basins (74.90 µJ/distinction reported_j), and a 6-Gear lookup cascade cuts repeat dynamic energy by 38.9 million times on Jetson Thor shunts."
+      },
+      "keyNumberPlain": "0/200 escaped AST mutants (`45.22×` Zen 5 RAPL `reported_j` cut in Kit #8), `74.90 µJ/distinction` morphic claim recall (`37.29×` smaller in Kit #10), and `9.17 nJ` net dynamic `G0` lookup vs. `0.357 J` cold synthesis (`38.9M×` Thor `INA3221` `measured_j` cut `@ 258cbb11`; synthesis paper sets `board_metered: false`).",
+      "plainFalsifier": "Demonstrate an independent hardware-shunt (`measured_j`) run on a realistic Zipfian repository issue stream where stateless autoregressive token loops achieve lower cumulative joules per verified fix without crossing the replay-admitted lookup curve.",
+      "nov2026Link": {
+        "arxivId": "2604.22750",
+        "title": "How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks",
+        "url": "https://arxiv.org/abs/2604.22750",
+        "whyItMatters": "Measures 8 models on SWE-bench Verified showing 1,000× token blowup, 30× intra-task variance, and ~85% input re-reading with no accuracy gain from higher token spend."
+      }
+    },
     "rce-compile": {
       "id": "rce-compile",
       "cluster": "stop-repeating",

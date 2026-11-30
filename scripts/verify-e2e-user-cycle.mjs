@@ -749,35 +749,35 @@ async function verifyHeadlessBrowserUserJourneys() {
       fail(`Journey 2 (/tv/) failed: ${JSON.stringify(tvCheck)}`);
     }
 
-    // Journey 3: /radio/ — Segment-End Auto-Advance (ep19 -> ep18-form-jepa-constellation-270.m4a!)
+    // Journey 3: /radio/ — Segment-End Auto-Advance (ep20 -> ep19-ltcb-cm7-standards-sel4-h56.m4a!)
     await navigateAndSettle('/radio/', 1400);
     const radioCheck = await cdp.eval(`(async () => {
       const a = document.getElementById('radio-audio');
       await new Promise((resolve, reject) => {
         if (a.readyState >= 1) return resolve();
         a.addEventListener('loadedmetadata', resolve, { once: true });
-        a.addEventListener('error', () => reject(new Error('initial ep19 audio error')), { once: true });
-        setTimeout(() => reject(new Error('initial ep19 metadata timeout')), 7000);
+        a.addEventListener('error', () => reject(new Error('initial ep20 audio error')), { once: true });
+        setTimeout(() => reject(new Error('initial ep20 metadata timeout')), 7000);
       });
       const initialEp = window.openieRadio.getNowPlaying().studio_deck.episode_id;
-      // Simulate segment ending -> auto-advances into ep18-form-jepa-constellation-270.m4a!
+      // Simulate segment ending -> auto-advances into ep19-ltcb-cm7-standards-sel4-h56.m4a!
       a.dispatchEvent(new Event('ended'));
       await new Promise((resolve, reject) => {
         const check = () => {
-          if (a.getAttribute('src').includes('ep18-form-jepa-constellation-270') && a.readyState >= 1) return resolve();
+          if (a.getAttribute('src').includes('ep19-ltcb-cm7-standards-sel4-h56') && a.readyState >= 1) return resolve();
         };
         a.addEventListener('loadedmetadata', () => setTimeout(resolve, 150), { once: true });
-        a.addEventListener('error', () => reject(new Error('ep18 auto-advance audio error')), { once: true });
+        a.addEventListener('error', () => reject(new Error('ep19 auto-advance audio error')), { once: true });
         check();
-        setTimeout(() => reject(new Error('ep18 auto-advance metadata timeout: src=' + a.getAttribute('src') + ' rs=' + a.readyState)), 8000);
+        setTimeout(() => reject(new Error('ep19 auto-advance metadata timeout: src=' + a.getAttribute('src') + ' rs=' + a.readyState)), 8000);
       });
       const afterEp = window.openieRadio.getNowPlaying().studio_deck.episode_id;
       return { initialEp, afterEp, src: a.getAttribute('src'), dur: a.duration, err: a.error ? a.error.code : null };
     })()`);
     if (
       assertZeroPageFaults('Journey 3 (/radio/ segment-end auto-advance)') &&
-      radioCheck.initialEp === 'ep19-ltcb-cm7-standards-sel4-h56' &&
-      radioCheck.afterEp === 'ep18-form-jepa-constellation-270' &&
+      radioCheck.initialEp === 'ep20-software-automation-pipelines' &&
+      radioCheck.afterEp === 'ep19-ltcb-cm7-standards-sel4-h56' &&
       radioCheck.dur > 400 &&
       !radioCheck.err
     ) {
@@ -966,6 +966,34 @@ async function verifyHeadlessBrowserUserJourneys() {
       ok(`Journey 8B (/standards/): 4-Altitude bar & interactive 4-slider stack recommender (${stdCheck.profileTitle}) verified with 0 errors`);
     } else {
       fail(`Journey 8B (/standards/) failed: ${JSON.stringify(stdCheck)}`);
+    }
+
+    await navigateAndSettle('/automation-pipelines/', 1000);
+    const apCheck = await cdp.eval(`(() => {
+      const gwBtns = document.querySelectorAll('[data-gw-set-depth]').length;
+      const archBtns = document.querySelectorAll('[data-ap-select]').length;
+      const tabHybrid = document.querySelector('[data-ap-select="hybrid"]');
+      if (tabHybrid) tabHybrid.click();
+      const hybridVisible = !document.getElementById('ap-panel-hybrid')?.hidden;
+      const slTasks = document.getElementById('ap-tasks');
+      if (slTasks) {
+        slTasks.value = '10000';
+        slTasks.dispatchEvent(new Event('input', { bubbles: true }));
+      }
+      const thorRatio = document.getElementById('ap-thor-ratio')?.textContent?.trim() || '';
+      return { gwBtns, archBtns, hybridVisible, thorRatio, scrollW: document.documentElement.scrollWidth, innerW: window.innerWidth };
+    })()`);
+    if (
+      assertZeroPageFaults('Journey 8C (/automation-pipelines/ Bridge)') &&
+      apCheck.gwBtns >= 4 &&
+      apCheck.archBtns === 4 &&
+      apCheck.hybridVisible &&
+      apCheck.thorRatio.includes('measured_j') &&
+      apCheck.scrollW <= apCheck.innerW
+    ) {
+      ok(`Journey 8C (/automation-pipelines/): 4-architecture switcher, orthogonal amortization calculator (${apCheck.thorRatio}), & zero overflow verified`);
+    } else {
+      fail(`Journey 8C (/automation-pipelines/) failed: ${JSON.stringify(apCheck)}`);
     }
 
     if (runDeep) {

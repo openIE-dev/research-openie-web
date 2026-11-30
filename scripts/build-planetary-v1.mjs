@@ -889,6 +889,7 @@ const EP_TO_STUDY_SLUG = {
   'ep17-compiled-agency': 'from-ephemeral-inference-to-compiled-agency',
   'ep18-form-jepa-constellation-270': 'rce-form-jepa',
   'ep19-ltcb-cm7-standards-sel4-h56': 'standards-spec-barrier',
+  'ep20-software-automation-pipelines': 'software-automation-pipelines',
 };
 
 const radioAssets = {};

@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary.sourcesheets_index.v1",
   "generated_at": "2026-11-29T21:30:00Z",
-  "studies_count": 31,
+  "studies_count": 32,
   "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
   "gates_definition": [
     {
@@ -91,6 +91,27 @@
       "json_url": "/sourcesheets/from-ephemeral-inference-to-compiled-agency.json",
       "page_url": "/sourcesheets/from-ephemeral-inference-to-compiled-agency/",
       "braille_url": "/transcripts/from-ephemeral-inference-to-compiled-agency/"
+    },
+    {
+      "study_slug": "software-automation-pipelines",
+      "title": "Pipelines for Software Development & Maintenance Automation: Goal First, Substrate as Choice",
+      "short_title": "Software Automation: Goal First, Substrate Choice",
+      "category": "Reality Code Engine",
+      "paper_path": "/papers/software-automation-pipelines/",
+      "figures_path": "/automation-pipelines/",
+      "headline_metric": "4.7% Unprompted Gap · 183/183 ARC-3 · 74.90 µJ/Distinction",
+      "energy_tier": "Board Shunt & Chip Counters",
+      "evidence_class": "reported_j",
+      "claims_count": 4,
+      "variants_count": 7,
+      "voiced_15s_langs": 1,
+      "voiced_90s_langs": 1,
+      "blake3_hex": "f6825ed6a3164cdaa9569b9f9d911218cb87b796dd2d27dd5c2aa0dea848d2e9",
+      "ed25519_signature": "b44a0f66687e5be4a2aac03c83cf8256087d9f61d21dd500f082f17ca16dc3f1b3c8ef95fdb28e2563c12df64119fa20b36dc87dc6b09d5401c5625f83f3b703",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "json_url": "/sourcesheets/software-automation-pipelines.json",
+      "page_url": "/sourcesheets/software-automation-pipelines/",
+      "braille_url": "/transcripts/software-automation-pipelines/"
     },
     {
       "study_slug": "rce-form-jepa",

@@ -38,13 +38,13 @@ const syn = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/syndication-cat
 const concepts = JSON.parse(fs.readFileSync(path.join(ROOT, 'public/glossary/concepts.json'), 'utf8'));
 
 if (cov.schema_version !== '1.0.0') errs.push(`coverage.json schema_version expected "1.0.0", got "${cov.schema_version}"`);
-if (cov.studies_count !== tv.studies.length || cov.studies_count !== 31) {
+if (cov.studies_count !== tv.studies.length || cov.studies_count !== 32) {
   errs.push(`coverage.json studies_count (${cov.studies_count}) mismatches tv-catalog (${tv.studies.length})`);
 }
-if (cov.horizontal_films_count !== 124 || cov.vertical_films_count !== 31 || cov.total_films_count !== 155) {
-  errs.push(`coverage.json film counts expected 124 + 31 = 155, got ${cov.horizontal_films_count} + ${cov.vertical_films_count} = ${cov.total_films_count}`);
+if (cov.horizontal_films_count !== 128 || cov.vertical_films_count !== 32 || cov.total_films_count !== 160) {
+  errs.push(`coverage.json film counts expected 128 + 32 = 160, got ${cov.horizontal_films_count} + ${cov.vertical_films_count} = ${cov.total_films_count}`);
 }
-if (cov.radio_episodes_count !== rf.episodes.length || cov.radio_episodes_count !== 19) {
+if (cov.radio_episodes_count !== rf.episodes.length || cov.radio_episodes_count !== 20) {
   errs.push(`coverage.json radio_episodes_count (${cov.radio_episodes_count}) mismatches radio-feed (${rf.episodes.length})`);
 }
 if (cov.tiers?.T0?.count !== 12 || cov.tiers?.T1?.count !== 19 || cov.tiers?.Sign?.count !== 5) {
@@ -102,10 +102,10 @@ for (const s of syn.studies || []) {
 const FORBIDDEN_PATTERNS = [
   [/\b47-Language\b|\b47\s+Active\s+Languages\b/i, 'stale "47-Language" claim (must derive from coverage.json)'],
   [/\b20\s+voiced\b/i, 'stale "20 voiced" claim (must derive from coverage.json)'],
-  [/\b112\s+Plain-Language\b|\b112\s+films\b|\b116\s+Plain-Language\b/i, 'stale "112/116 films" claim (catalog has 124 horizontal + 31 vertical = 155)'],
-  [/\bResearch TV\s*\((?:140|145)\s+films\)/i, 'stale "140/145 films" claim (catalog has 155 films)'],
-  [/\bResearch Radio\s*\(17\s+WAI1\)/i, 'stale "17 WAI1" claim (catalog has 19 WAI1 broadcasts)'],
-  [/\b28\s*\/\s*28(?!\s*(?:<\/code>\s*)?hardware)\b|\bAll\s+28\s+Studies\b|\b28-Study\b/i, 'stale "28/28" study count (catalog has 31 studies)'],
+  [/\b112\s+Plain-Language\b|\b112\s+films\b|\b116\s+Plain-Language\b|\b155\s+Plain-Language\b/i, 'stale "112/116/155 films" claim (catalog has 128 horizontal + 32 vertical = 160)'],
+  [/\bResearch TV\s*\((?:140|145|155)\s+films\)/i, 'stale "140/145/155 films" claim (catalog has 160 films)'],
+  [/\bResearch Radio\s*\((?:17|19)\s+WAI1\)/i, 'stale "17/19 WAI1" claim (catalog has 20 WAI1 broadcasts)'],
+  [/\b28\s*\/\s*28(?!\s*(?:<\/code>\s*)?hardware)\b|\bAll\s+28\s+Studies\b|\b28-Study\b/i, 'stale "28/28" study count (catalog has 32 studies)'],
 ];
 
 function walkFiles(dir, extRe, out = []) {
@@ -140,8 +140,8 @@ for (const f of uiFiles) {
 const distTranscripts = path.join(ROOT, 'dist/transcripts');
 if (fs.existsSync(distTranscripts)) {
   const trHtmls = walkFiles(distTranscripts, /\.html$/);
-  if (trHtmls.length < 51) {
-    errs.push(`dist/transcripts expected >= 51 HTML pages (index + 31 TV + 19 Radio), found ${trHtmls.length}`);
+  if (trHtmls.length < 53) {
+    errs.push(`dist/transcripts expected >= 53 HTML pages (index + 32 TV + 20 Radio), found ${trHtmls.length}`);
   }
   for (const tf of trHtmls) {
     const html = fs.readFileSync(tf, 'utf8');

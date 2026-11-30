@@ -276,6 +276,31 @@
       ]
     },
     {
+      "id": "software-automation-pipelines",
+      "title": "Pipelines for Computer Automation of Software Development and Maintenance",
+      "short_title": "Software Automation Pipelines",
+      "kind": "Research paper",
+      "group": "research",
+      "url": "https://research.openie.dev/papers/software-automation-pipelines/",
+      "pdf": "https://research.openie.dev/pdfs/software-automation-pipelines.pdf",
+      "figures": "/figures/software-automation-pipelines/pipeline-taxonomy.svg",
+      "author": "David Charlot, Open Interface Engineering",
+      "summary": "Separates the engineering goal of automating software creation and maintenance from the substrate choice of computer intelligence, comparing autoregressive token loops (~1,000-1,200x chat token volume, ~85% context re-reading, ~75-95% prompted issue repair vs ~4.7% unprompted repository defect discovery), pure deductive/symbolic synthesis, active neuro-symbolic hybrids (Gordian 91-96% token reduction, SchemaGuard 100% grammar compliance, Moderne semantic AST recipes), and deterministic Form-and-projection cascades (/constellation/ 12,117 catalogued languages and 270 measured grammars across 131 universal constructs, RCE P = (S, E, delta, D, lambda), 6-Gear lookup-first routing, Spec orthogonal to Impl + 100% AST Mutant Kill Gate with 0/200 escaped bugs and 45.22x Zen 5 RAPL reported_j cut in Kit #8, 1.04 us Wasmtime 50.0.1 M3 gate in Kit #9, Scholar x JouleDB morphic basins at 74.90 uJ/distinction reported_j in Kit #10, and 38.9M x dynamic measured_j reduction from cold RepoFormJepa synthesis to 9.17 nJ net G0 lookup on Jetson AGX Thor TI INA3221 at 258cbb11; board_metered is false for this synthesis paper). Plain words: calling the field 'AI coding' assumes a text-predicting neural model must rewrite every piece of code forever; naming the goal computer automation of software development and maintenance makes the intelligence engine an explicit engineering choice, using deterministic gates and microjoule lookups for solved structure and waking learned models only on novel gaps.",
+      "about": "https://research.openie.dev/about/software-automation-pipelines/",
+      "keywords": [
+        "software automation pipelines",
+        "software maintenance",
+        "neuro-symbolic synthesis",
+        "Language Constellation",
+        "Reality Code Engine",
+        "FormJEPA",
+        "mutation testing",
+        "morphic memory",
+        "SWE-sweep",
+        "thermodynamics of computation"
+      ]
+    },
+    {
       "id": "rce-compile",
       "title": "RCE Compile: A Law of Compilation, Tested as a Normal Form Against Real Compilers",
       "short_title": "RCE Compile",

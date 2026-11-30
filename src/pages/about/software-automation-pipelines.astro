@@ -1,0 +1,62 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import AboutPlainLead from '../../components/AboutPlainLead.astro';
+---
+
+<Layout
+  title="Pipelines for Computer Automation of Software Development and Maintenance"
+  description="About: Separating the engineering goal of automating software development and maintenance from the substrate choice of computer intelligence—comparing token loops, neuro-symbolic hybrids, and deterministic Form cascades."
+>
+  <section class="px-6 md:px-10 pt-16 md:pt-24 pb-20 max-w-3xl mx-auto">
+    <p class="section-label mb-4">Research paper · about</p>
+    <h1 class="text-3xl md:text-5xl font-bold text-brand-white tracking-tight">
+      Pipelines for Computer Automation of Software Development and Maintenance
+    </h1>
+    <AboutPlainLead id="software-automation-pipelines" />
+    <p class="mt-6 font-body text-base text-brand-slate leading-relaxed">
+      Calling automated software engineering &ldquo;AI coding&rdquo; assumes an autoregressive language model must rewrite code word by word on every task, forever. Reframing the engineering goal as <strong class="text-brand-white">computer automation across the full eight-stage software development and maintenance lifecycle</strong>—spanning lights-out software factories, typed binary AI-to-AI co-work, dark long-working autonomous agents, the <strong class="text-brand-white">Research &leftrightarrow; Search &leftrightarrow; Coding</strong> epistemic triad, global enterprise legacy maintenance (<code class="text-brand-cyan">60%–80%+</code> of lifecycle spend), and zero-exfiltration code sovereignty—treats the intelligence substrate and its physical infrastructure as explicit, measurable engineering choices.
+    </p>
+
+    <div class="mt-8 glass-card p-6">
+      <p class="font-mono text-[10px] tracking-[2px] uppercase text-brand-gray mb-3">In plain words</p>
+      <ol class="list-decimal pl-5 space-y-2 font-body text-sm text-brand-slate leading-relaxed">
+        <li>Think of a factory jig and stamped steel die versus hiring a sketch artist to redraw every bolt from scratch on every shift: statistical generation is valuable for brand-new cases, not for repeating solved work across multi-station software factories.</li>
+        <li>Current token-loop tools score high when a human bug report points straight at the broken file, yet recover roughly 4.7% on unprompted whole-repository bug sweeps, spend ~85% of session tokens re-reading unchanged context, corrupt live state 75% of the time in unguarded multi-turn runs, and stream proprietary code to external clouds across the 60%–80%+ of software life spent maintaining existing codebases.</li>
+        <li>Combining mainstream and legacy surface languages (<code class="text-brand-cyan">270</code> verified grammars incl. <code class="text-brand-cyan">COBOL</code>, <code class="text-brand-cyan">Fortran</code>, <code class="text-brand-cyan">Rust</code>, <code class="text-brand-cyan">Python</code> across <code class="text-brand-cyan">12,117</code> catalogued languages onto <code class="text-brand-cyan">131</code> universal constructs in <a href="/constellation/" class="text-brand-cyan hover:underline">/constellation/</a>) with the Research&ndash;Search&ndash;Coding triad (<code class="text-brand-cyan">Scholar Commons</code> + <code class="text-brand-cyan">JouleDB</code> morphic claim basins at <code class="text-brand-cyan">74.90 µJ/distinction</code> <code class="text-brand-cyan">reported_j</code>), typed binary AI-to-AI co-work (<code class="text-emerald-300">75,374&times;</code> lower handoff <code class="text-brand-cyan">measured_j</code>), <code class="text-brand-cyan">Spec ⊥ Impl</code> gates (<code class="text-emerald-300">0/200</code> escaped bugs), and air-gapped <code class="text-brand-cyan">G0</code> lookup (<code class="text-emerald-300">9.17 nJ</code> net dynamic <code class="text-brand-cyan">measured_j</code> on Jetson AGX Thor <code class="text-brand-cyan">INA3221</code>) keeps code sovereign while shrinking neural calls to novel gaps.</li>
+      </ol>
+    </div>
+
+    <div class="mt-8 glass-card p-6">
+      <p class="font-mono text-[10px] tracking-[2px] uppercase text-brand-gray mb-3">Interactive bridge &amp; companion maps</p>
+      <p class="font-body text-sm text-brand-slate leading-relaxed mb-4">
+        Explore the interactive 4-pipeline switcher, task-horizon amortization calculator, and 5-layer taxonomy matrix on the companion bridge page, or inspect the underlying polyglot ontology and Apache-2.0 production adapters directly:
+      </p>
+      <div class="flex flex-wrap gap-2.5 font-mono text-xs">
+        <a href="/automation-pipelines/" class="px-3.5 py-2 rounded-md border border-brand-cyan/45 bg-brand-cyan/10 text-brand-cyan no-underline hover:bg-brand-cyan/20 transition-colors">
+          Interactive Bridge → /automation-pipelines/
+        </a>
+        <a href="/constellation/" class="px-3.5 py-2 rounded-md border border-brand-border text-brand-light no-underline hover:border-brand-cyan/45 transition-colors">
+          Language Constellation (12,117) →
+        </a>
+        <a href="/standards/" class="px-3.5 py-2 rounded-md border border-brand-border text-brand-light no-underline hover:border-brand-amber/45 transition-colors">
+          Apache-2.0 Standards Bridge →
+        </a>
+        <a href="/papers/rce/" class="px-3.5 py-2 rounded-md border border-brand-border text-brand-light no-underline hover:border-brand-white/45 transition-colors">
+          Reality Code Engine →
+        </a>
+      </div>
+    </div>
+
+    <div class="mt-10 flex flex-wrap gap-3">
+      <a href="/papers/software-automation-pipelines/" class="inline-flex font-mono text-xs text-brand-dark bg-brand-amber px-4 py-2.5 rounded-md no-underline hover:bg-brand-gold transition-colors">
+        Read → /papers/software-automation-pipelines/
+      </a>
+      <a href="/pdfs/software-automation-pipelines.pdf" class="inline-flex font-mono text-xs text-brand-amber border border-brand-amber/40 px-4 py-2.5 rounded-md no-underline hover:bg-brand-amber/10 transition-colors" download>
+        Download PDF
+      </a>
+      <a href="/" class="inline-flex font-mono text-xs text-brand-slate border border-brand-border px-4 py-2.5 rounded-md no-underline hover:text-brand-white transition-colors">
+        ← Catalog
+      </a>
+    </div>
+  </section>
+</Layout>

@@ -1,15 +1,15 @@
 {
   "title": "OpenIE Research TV Catalog",
-  "version": "3.3.0",
-  "study_count": 31,
-  "film_count": 124,
+  "version": "3.4.0",
+  "study_count": 32,
+  "film_count": 128,
   "tiers": [
     "15s",
     "45s",
     "90s",
     "180s"
   ],
-  "tts_model": "ElevenLabs eleven_v4 (23-Presenter Global Studio Ensemble across 31 Studies; edge-tts neural fallback)",
+  "tts_model": "ElevenLabs eleven_v4 (24-Presenter Global Studio Ensemble across 32 Studies; edge-tts neural fallback)",
   "categories": [
     "Foundations & Thermodynamics",
     "Reality Code Engine",
@@ -408,6 +408,435 @@
               "start": 211.656,
               "end": 217.965,
               "text": "replicated by an outside lab, with full hardware scripts published so any bench can test and falsify every number."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "software-automation-pipelines",
+      "title": "Pipelines for Software Development & Maintenance Automation: Goal First, Substrate as Choice",
+      "short_title": "Software Automation: Goal First, Substrate Choice",
+      "category": "Reality Code Engine",
+      "paper_url": "/papers/software-automation-pipelines/",
+      "pdf_url": "/pdfs/software-automation-pipelines.pdf",
+      "figures_url": "/automation-pipelines/",
+      "about_url": "/about/software-automation-pipelines/",
+      "tutorial_lab_id": "lab-06-rce-world-coding",
+      "narrator_name": "Devon",
+      "narrator_profile": "Systems & Pipeline Architect · Global English",
+      "plain_bullets": [
+        "Automating software creation and upkeep is the engineering goal, while neural models, formal solvers, and exact state machines are substrate choices rather than the goal itself.",
+        "Autoregressive token loops inflate code volume over a thousandfold with eighty-five percent input-context overhead, saturating prompted benchmarks while finding only four point seven percent of unprompted hidden bugs.",
+        "Shrinking the stochastic surface into canonical program forms, isolated mutant gates, lookup cascades, and signed seventy-four-point-nine microjoule memory receipts locks execution across four processor architectures."
+      ],
+      "headline_metric": "4.7% Unprompted Gap · 183/183 ARC-3 · 74.90 µJ/Distinction",
+      "epistemic_tags": [
+        "T",
+        "E",
+        "M"
+      ],
+      "energy_tier": "Board Shunt & Chip Counters",
+      "energy_disclosure": "Signed Provenance · Self-Checked (@ 258cbb11, @ 24536149, @ 8a05945). Jetson Thor TI INA3221 DC shunts (measured_j) and Zen 5 RAPL counters (reported_j) stay strictly orthogonal.",
+      "cutaway_3d": "automation_pipeline_substrate_spine",
+      "poster_url": "/media/tv/posters/software-automation-pipelines-poster.jpg",
+      "tiers": {
+        "15s": {
+          "video_url": "/media/tv/films/software-automation-pipelines-15s.mp4",
+          "vtt_url": "/media/tv/captions/software-automation-pipelines-15s.vtt",
+          "duration_s": 42.83,
+          "bytes": 8233543,
+          "sha256": "a09570737d5c1c2c8a0c6e30eef5ca909e8ae8b4caf098982e1d99a26733b09a",
+          "hook": "Three plain-language takeaways on Software Automation Pipelines: goal before substrate, the 99% vs 4.7% unprompted bug gap, and deterministic downward compilation.",
+          "transcript": "First, automating software creation and upkeep is the engineering goal, while neural models, formal solvers, and exact state machines are substrate choices rather than the goal itself. Second, autoregressive token loops inflate code volume over a thousandfold with eighty-five percent input-context overhead, saturating prompted benchmarks while finding only four point seven percent of unprompted hidden bugs. Third, shrinking the stochastic surface into canonical program forms, isolated mutant gates, lookup cascades, and signed seventy-four-point-nine microjoule memory receipts locks execution across four processor architectures.",
+          "cues": [
+            {
+              "start": 0.24,
+              "end": 6.195,
+              "text": "First, automating software creation and upkeep is the engineering goal, while neural models,"
+            },
+            {
+              "start": 6.195,
+              "end": 12.085,
+              "text": "formal solvers, and exact state machines are substrate choices rather than the goal itself."
+            },
+            {
+              "start": 12.425,
+              "end": 20.552,
+              "text": "Second, autoregressive token loops inflate code volume over a thousandfold with eighty-five percent input-context overhead,"
+            },
+            {
+              "start": 20.552,
+              "end": 27.225,
+              "text": "saturating prompted benchmarks while finding only four point seven percent of unprompted hidden bugs."
+            },
+            {
+              "start": 27.565,
+              "end": 33.676,
+              "text": "Third, shrinking the stochastic surface into canonical program forms, isolated mutant gates,"
+            },
+            {
+              "start": 33.676,
+              "end": 42.378,
+              "text": "lookup cascades, and signed seventy-four-point-nine microjoule memory receipts locks execution across four processor architectures."
+            }
+          ]
+        },
+        "45s": {
+          "video_url": "/media/tv/films/software-automation-pipelines-45s.mp4",
+          "vtt_url": "/media/tv/captions/software-automation-pipelines-45s.vtt",
+          "duration_s": 94.67,
+          "bytes": 12395089,
+          "sha256": "a9245f7cfbfeb1adbfd0dc02d4f69330af8777dcae7ae8cdb04d10b57960f62a",
+          "hook": "Why equating AI coding with token loops misses 95% of unprompted maintenance bugs—and how canonical Forms, mutant gates, LUT6 v3.7, and JouleDB close the pipeline.",
+          "transcript": "First, automating software creation and upkeep is the engineering goal, while neural models, formal solvers, and exact state machines are substrate choices rather than the goal itself. Second, autoregressive token loops inflate code volume over a thousandfold with eighty-five percent input-context overhead, saturating prompted benchmarks while finding only four point seven percent of unprompted hidden bugs. Third, shrinking the stochastic surface into canonical program forms, isolated mutant gates, lookup cascades, and signed seventy-four-point-nine microjoule memory receipts locks execution across four processor architectures. Re-generating syntax and types token by token forever treats deterministic rules as probability guesses. Surviving pipelines use statistical models only to translate noisy human intent, then hand execution to exact compilers and solvers. Without a human pointing to the fault, unprompted repository sweeps drop to four point seven percent, while shared-context tests miss 199 of 200 mutants. Context-orthogonal mutant gates drop escapes to zero of two hundred. Two hundred seventy grammars lift code into Reality Code Engine Gears G0 through G5, lut-adapt three point seven closes all 183 ARC-AGI-3 levels, and Scholar times JouleDB seals seventy-four-point-nine microjoule distinctions.",
+          "cues": [
+            {
+              "start": 0.24,
+              "end": 6.195,
+              "text": "First, automating software creation and upkeep is the engineering goal, while neural models,"
+            },
+            {
+              "start": 6.195,
+              "end": 12.085,
+              "text": "formal solvers, and exact state machines are substrate choices rather than the goal itself."
+            },
+            {
+              "start": 12.425,
+              "end": 20.552,
+              "text": "Second, autoregressive token loops inflate code volume over a thousandfold with eighty-five percent input-context overhead,"
+            },
+            {
+              "start": 20.552,
+              "end": 27.225,
+              "text": "saturating prompted benchmarks while finding only four point seven percent of unprompted hidden bugs."
+            },
+            {
+              "start": 27.565,
+              "end": 33.676,
+              "text": "Third, shrinking the stochastic surface into canonical program forms, isolated mutant gates,"
+            },
+            {
+              "start": 33.676,
+              "end": 42.378,
+              "text": "lookup cascades, and signed seventy-four-point-nine microjoule memory receipts locks execution across four processor architectures."
+            },
+            {
+              "start": 42.718,
+              "end": 48.482,
+              "text": "Re-generating syntax and types token by token forever treats deterministic rules"
+            },
+            {
+              "start": 48.482,
+              "end": 54.534,
+              "text": "as probability guesses. Surviving pipelines use statistical models only to translate"
+            },
+            {
+              "start": 54.534,
+              "end": 59.65,
+              "text": "noisy human intent, then hand execution to exact compilers and solvers."
+            },
+            {
+              "start": 59.99,
+              "end": 65.313,
+              "text": "Without a human pointing to the fault, unprompted repository sweeps drop"
+            },
+            {
+              "start": 65.313,
+              "end": 70.265,
+              "text": "to four point seven percent, while shared-context tests miss 199 of"
+            },
+            {
+              "start": 70.265,
+              "end": 76.253,
+              "text": "200 mutants. Context-orthogonal mutant gates drop escapes to zero of two hundred."
+            },
+            {
+              "start": 76.593,
+              "end": 83.167,
+              "text": "Two hundred seventy grammars lift code into Reality Code Engine Gears G0 through G5,"
+            },
+            {
+              "start": 83.167,
+              "end": 94.202,
+              "text": "lut-adapt three point seven closes all 183 ARC-AGI-3 levels, and Scholar times JouleDB seals seventy-four-point-nine microjoule distinctions."
+            }
+          ]
+        },
+        "90s": {
+          "video_url": "/media/tv/films/software-automation-pipelines-90s.mp4",
+          "vtt_url": "/media/tv/captions/software-automation-pipelines-90s.vtt",
+          "duration_s": 144.13,
+          "bytes": 20111412,
+          "sha256": "6afe1d6b232733233f3b1bc2a758fdf2c4c71c99961e9700e5482424249d4cf3",
+          "hook": "Full briefing on Study #32: dissecting the 4-layer LLM token pipeline, neuro-symbolic convergence, 270-grammar RCE Forms, lut-adapt v3.7 (183/183 ARC-3), and 74.90 µJ/distinction JouleDB.",
+          "transcript": "First, automating software creation and upkeep is the engineering goal, while neural models, formal solvers, and exact state machines are substrate choices rather than the goal itself. Second, autoregressive token loops inflate code volume over a thousandfold with eighty-five percent input-context overhead, saturating prompted benchmarks while finding only four point seven percent of unprompted hidden bugs. Third, shrinking the stochastic surface into canonical program forms, isolated mutant gates, lookup cascades, and signed seventy-four-point-nine microjoule memory receipts locks execution across four processor architectures. Dominant four-layer token loops burn eighty-five percent of tokens re-reading context, whereas Moderne syntax trees, SchemaGuard, Gordian, and Compiled AI confine stochastic search strictly to boundary intent. Without human bug localization, unprompted SWE-sweep resolves just four point seven percent, while context-orthogonal syntax-mutant gates drop escapes to zero of two hundred at forty-five times lower Zen 5 chip energy. Two hundred seventy measured tree-sitter grammars across twelve thousand languages map onto 131 constructs inside Reality Code Engine Forms, closing all 1,280 CapSandbox calls across ARM64, x86-64, RV64IM, and WebAssembly. Downward compilation in lut-adapt v3.7 masters all 183 ARC-AGI-3 levels, compresses enwik9 to 168.31 megabytes, and spans 24 waiOS fabrics with 202 six-kernel Lean theorems. Jetson Thor INA3221 shunts log 0.1639 microjoules per lookup while Scholar times JouleDB seals COSE_Sign1 distinctions at 74.90 microjoules on Zen 5 RAPL without erasing opposing stances. All ten Apache 2.0 kits ship under Signed Provenance, Self-Checked, keeping board shunts, chip counters, analytical estimates, and formal proofs strictly orthogonal.",
+          "cues": [
+            {
+              "start": 0.24,
+              "end": 6.195,
+              "text": "First, automating software creation and upkeep is the engineering goal, while neural models,"
+            },
+            {
+              "start": 6.195,
+              "end": 12.085,
+              "text": "formal solvers, and exact state machines are substrate choices rather than the goal itself."
+            },
+            {
+              "start": 12.425,
+              "end": 20.552,
+              "text": "Second, autoregressive token loops inflate code volume over a thousandfold with eighty-five percent input-context overhead,"
+            },
+            {
+              "start": 20.552,
+              "end": 27.225,
+              "text": "saturating prompted benchmarks while finding only four point seven percent of unprompted hidden bugs."
+            },
+            {
+              "start": 27.565,
+              "end": 33.676,
+              "text": "Third, shrinking the stochastic surface into canonical program forms, isolated mutant gates,"
+            },
+            {
+              "start": 33.676,
+              "end": 42.378,
+              "text": "lookup cascades, and signed seventy-four-point-nine microjoule memory receipts locks execution across four processor architectures."
+            },
+            {
+              "start": 42.718,
+              "end": 48.539,
+              "text": "Dominant four-layer token loops burn eighty-five percent of tokens re-reading context,"
+            },
+            {
+              "start": 48.539,
+              "end": 56.797,
+              "text": "whereas Moderne syntax trees, SchemaGuard, Gordian, and Compiled AI confine stochastic search strictly to boundary intent."
+            },
+            {
+              "start": 57.137,
+              "end": 63.746,
+              "text": "Without human bug localization, unprompted SWE-sweep resolves just four point seven percent,"
+            },
+            {
+              "start": 63.746,
+              "end": 72.727,
+              "text": "while context-orthogonal syntax-mutant gates drop escapes to zero of two hundred at forty-five times lower Zen 5 chip energy."
+            },
+            {
+              "start": 73.067,
+              "end": 86.11,
+              "text": "Two hundred seventy measured tree-sitter grammars across twelve thousand languages map onto 131 constructs inside Reality Code Engine Forms,"
+            },
+            {
+              "start": 86.11,
+              "end": 93.657,
+              "text": "closing all 1,280 CapSandbox calls across ARM64, x86-64, RV64IM, and WebAssembly."
+            },
+            {
+              "start": 93.997,
+              "end": 101.635,
+              "text": "Downward compilation in lut-adapt v3.7 masters all 183 ARC-AGI-3 levels,"
+            },
+            {
+              "start": 101.635,
+              "end": 112.243,
+              "text": "compresses enwik9 to 168.31 megabytes, and spans 24 waiOS fabrics with 202 six-kernel Lean theorems."
+            },
+            {
+              "start": 112.583,
+              "end": 121.781,
+              "text": "Jetson Thor INA3221 shunts log 0.1639 microjoules per lookup while Scholar times JouleDB"
+            },
+            {
+              "start": 121.781,
+              "end": 132.025,
+              "text": "seals COSE_Sign1 distinctions at 74.90 microjoules on Zen 5 RAPL without erasing opposing stances."
+            },
+            {
+              "start": 132.365,
+              "end": 136.982,
+              "text": "All ten Apache 2.0 kits ship under Signed Provenance, Self-Checked,"
+            },
+            {
+              "start": 136.982,
+              "end": 143.665,
+              "text": "keeping board shunts, chip counters, analytical estimates, and formal proofs strictly orthogonal."
+            }
+          ]
+        },
+        "180s": {
+          "video_url": "/media/tv/films/software-automation-pipelines-180s.mp4",
+          "vtt_url": "/media/tv/captions/software-automation-pipelines-180s.vtt",
+          "duration_s": 255.77,
+          "bytes": 31999641,
+          "sha256": "31aa036143d63dbcb9758093f937114225aac4d249db6293b35b4884e538c422",
+          "hook": "Three-minute deep cut into Study #32: Goal First, Substrate as Choice—from 1,200x token bloat and 4.7% SWE-sweep to 270 grammars, RCE Form G0-G5, lut-adapt v3.7 (183/183 ARC-3, 168.31 MB enwik9), and 74.90 µJ/distinction JouleDB.",
+          "transcript": "First, automating software creation and upkeep is the engineering goal, while neural models, formal solvers, and exact state machines are substrate choices rather than the goal itself. Second, autoregressive token loops inflate code volume over a thousandfold with eighty-five percent input-context overhead, saturating prompted benchmarks while finding only four point seven percent of unprompted hidden bugs. Third, shrinking the stochastic surface into canonical program forms, isolated mutant gates, lookup cascades, and signed seventy-four-point-nine microjoule memory receipts locks execution across four processor architectures. Software maintenance requires multi-year invariant preservation across evolving codebases. Choosing between transformers, FormJEPA world models, equality-saturation e-graphs, SMT solvers, and deterministic Forms is an engineering substrate decision ordered by correctness gates and joules. Standard four-layer coding agents stuff repository windows into chat turns, sample diffs, and retry against tests—inflating token volume over a thousandfold with eighty-five percent spent re-reading input context. When human engineers localize a bug report first, prompted SWE-bench subsets approach ninety-nine percent. Remove that human localization oracle on unprompted repository-wide SWE-sweep audits, and hidden-bug discovery drops to four point seven percent. Pure deductive synthesis stalled on noisy human intent while pure token loops drift on global invariants. Moderne syntax trees, SchemaGuard, Gordian, Compiled AI, and equality saturation all converge by shrinking the stochastic surface area. Shared-context tests accepted 199 of 200 injected syntax mutants. Enforcing Spec orthogonal to Impl behind a hundred-percent AST mutant gate and grammar mask drops escapes to zero of two hundred and cuts Zen 5 RAPL reported_j 45.22 times. At commit 258cbb11, 270 measured grammars across 12,117 languages map onto 131 constructs inside Reality Code Engine Forms, closing all 1,280 CapSandbox calls and emitting ARM64, x86-64, static RISC-V RV64IM ELF64, and WebAssembly. On physical NVIDIA Jetson AGX Thor TI INA3221 direct-current shunts, a single G0 lookup draws 0.1639 microjoules gross—9.17 nanojoules net measured_j—and four-target compilation takes 1,102.81 microjoules with under five percent idle drift. At commit 24536149, lut-adapt v3.7 masters all 183 ARC-AGI-3 levels, drives MoL-LTCB-CM8 to 168.31 megabytes on enwik9, spans 24 waiOS fabrics at 300.11 times lower Thor shunt energy, and checks 202 six-kernel Lean theorems. In this three-dimensional cutaway, Scholar times JouleDB seals 579-byte COSE_Sign1 receipts into 37 morphic basins at 74.90 microjoules per distinction on Zen 5 RAPL while preserving all 128 opposing stances under non_arbiter equals true. Explore research.openie.dev/papers/software-automation-pipelines/ and run all ten Apache 2.0 replication kits. Every result carries Signed Provenance, Self-Checked, keeping board shunts, chip counters, analytical bounds, and proofs strictly orthogonal.",
+          "cues": [
+            {
+              "start": 0.24,
+              "end": 6.195,
+              "text": "First, automating software creation and upkeep is the engineering goal, while neural models,"
+            },
+            {
+              "start": 6.195,
+              "end": 12.085,
+              "text": "formal solvers, and exact state machines are substrate choices rather than the goal itself."
+            },
+            {
+              "start": 12.425,
+              "end": 20.552,
+              "text": "Second, autoregressive token loops inflate code volume over a thousandfold with eighty-five percent input-context overhead,"
+            },
+            {
+              "start": 20.552,
+              "end": 27.225,
+              "text": "saturating prompted benchmarks while finding only four point seven percent of unprompted hidden bugs."
+            },
+            {
+              "start": 27.565,
+              "end": 33.676,
+              "text": "Third, shrinking the stochastic surface into canonical program forms, isolated mutant gates,"
+            },
+            {
+              "start": 33.676,
+              "end": 42.378,
+              "text": "lookup cascades, and signed seventy-four-point-nine microjoule memory receipts locks execution across four processor architectures."
+            },
+            {
+              "start": 42.718,
+              "end": 49.951,
+              "text": "Software maintenance requires multi-year invariant preservation across evolving codebases. Choosing between"
+            },
+            {
+              "start": 49.951,
+              "end": 56.914,
+              "text": "transformers, FormJEPA world models, equality-saturation e-graphs, SMT solvers, and deterministic Forms"
+            },
+            {
+              "start": 56.914,
+              "end": 62.119,
+              "text": "is an engineering substrate decision ordered by correctness gates and joules."
+            },
+            {
+              "start": 62.459,
+              "end": 68.5,
+              "text": "Standard four-layer coding agents stuff repository windows into chat turns, sample diffs,"
+            },
+            {
+              "start": 68.5,
+              "end": 76.848,
+              "text": "and retry against tests—inflating token volume over a thousandfold with eighty-five percent spent re-reading input context."
+            },
+            {
+              "start": 77.188,
+              "end": 82.617,
+              "text": "When human engineers localize a bug report first, prompted SWE-bench subsets"
+            },
+            {
+              "start": 82.617,
+              "end": 89.546,
+              "text": "approach ninety-nine percent. Remove that human localization oracle on unprompted repository-wide"
+            },
+            {
+              "start": 89.546,
+              "end": 95.046,
+              "text": "SWE-sweep audits, and hidden-bug discovery drops to four point seven percent."
+            },
+            {
+              "start": 95.386,
+              "end": 100.605,
+              "text": "Pure deductive synthesis stalled on noisy human intent while pure token"
+            },
+            {
+              "start": 100.605,
+              "end": 106.927,
+              "text": "loops drift on global invariants. Moderne syntax trees, SchemaGuard, Gordian, Compiled"
+            },
+            {
+              "start": 106.927,
+              "end": 112.954,
+              "text": "AI, and equality saturation all converge by shrinking the stochastic surface area."
+            },
+            {
+              "start": 113.294,
+              "end": 120.912,
+              "text": "Shared-context tests accepted 199 of 200 injected syntax mutants. Enforcing Spec orthogonal"
+            },
+            {
+              "start": 120.912,
+              "end": 127.525,
+              "text": "to Impl behind a hundred-percent AST mutant gate and grammar mask drops escapes"
+            },
+            {
+              "start": 127.525,
+              "end": 133.049,
+              "text": "to zero of two hundred and cuts Zen 5 RAPL reported_j 45.22 times."
+            },
+            {
+              "start": 133.389,
+              "end": 142.358,
+              "text": "At commit 258cbb11, 270 measured grammars across 12,117 languages map onto"
+            },
+            {
+              "start": 142.358,
+              "end": 151.691,
+              "text": "131 constructs inside Reality Code Engine Forms, closing all 1,280 CapSandbox"
+            },
+            {
+              "start": 151.691,
+              "end": 161.145,
+              "text": "calls and emitting ARM64, x86-64, static RISC-V RV64IM ELF64, and WebAssembly."
+            },
+            {
+              "start": 161.485,
+              "end": 171.324,
+              "text": "On physical NVIDIA Jetson AGX Thor TI INA3221 direct-current shunts, a single G0 lookup draws 0.1639"
+            },
+            {
+              "start": 171.324,
+              "end": 184.999,
+              "text": "microjoules gross—9.17 nanojoules net measured_j—and four-target compilation takes 1,102.81 microjoules with under five percent idle drift."
+            },
+            {
+              "start": 185.339,
+              "end": 194.647,
+              "text": "At commit 24536149, lut-adapt v3.7 masters all 183 ARC-AGI-3 levels, drives"
+            },
+            {
+              "start": 194.647,
+              "end": 203.21,
+              "text": "MoL-LTCB-CM8 to 168.31 megabytes on enwik9, spans 24 waiOS fabrics at"
+            },
+            {
+              "start": 203.21,
+              "end": 212.89,
+              "text": "300.11 times lower Thor shunt energy, and checks 202 six-kernel Lean theorems."
+            },
+            {
+              "start": 213.23,
+              "end": 221.272,
+              "text": "In this three-dimensional cutaway, Scholar times JouleDB seals 579-byte COSE_Sign1 receipts"
+            },
+            {
+              "start": 221.272,
+              "end": 227.105,
+              "text": "into 37 morphic basins at 74.90 microjoules per distinction on Zen"
+            },
+            {
+              "start": 227.105,
+              "end": 234.087,
+              "text": "5 RAPL while preserving all 128 opposing stances under non_arbiter equals true."
+            },
+            {
+              "start": 234.427,
+              "end": 246.905,
+              "text": "Explore research.openie.dev/papers/software-automation-pipelines/ and run all ten Apache 2.0 replication kits. Every result carries Signed Provenance,"
+            },
+            {
+              "start": 246.905,
+              "end": 255.307,
+              "text": "Self-Checked, keeping board shunts, chip counters, analytical bounds, and proofs strictly orthogonal."
             }
           ]
         }

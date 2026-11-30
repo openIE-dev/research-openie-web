@@ -84,7 +84,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site ?? 'https://research.op
     </script>
   </head>
   <body class="min-h-screen flex flex-col noise-overlay grid-bg overflow-x-clip">
-    <nav id="nav" aria-label="Main navigation" class="nav-glass fixed top-0 left-0 right-0 z-100 px-6 md:px-12 h-16 flex justify-between items-center transition-all duration-400">
+    <nav id="nav" aria-label="Main navigation" class="nav-glass fixed top-0 left-0 right-0 z-100 px-6 md:px-12 h-16 flex justify-between items-center transition-colors duration-300">
       <a href="/" aria-label="OpenIE Research home" class="font-display text-[21px] font-bold tracking-tight text-brand-white no-underline hover:no-underline shrink-0">
         Open<span class="text-brand-cyan">IE</span> <span class="text-brand-amber">Research</span>
       </a>
@@ -112,6 +112,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site ?? 'https://research.op
               <div>
                 <div class="font-mono text-[10px] tracking-[0.18em] uppercase text-brand-amber mb-2.5">Research &amp; Tools</div>
                 <div class="flex flex-col gap-1">
+                  <a href="/automation-pipelines/" class="font-body text-[13px] py-1.5 px-2.5 rounded-lg text-brand-light no-underline hover:text-brand-amber hover:bg-white/[0.04] transition-colors">Automation Pipelines</a>
                   <a href="/constellation/" class="font-body text-[13px] py-1.5 px-2.5 rounded-lg text-brand-light no-underline hover:text-brand-cyan hover:bg-white/[0.04] transition-colors">Constellation</a>
                   <a href="/standards/" class="font-body text-[13px] py-1.5 px-2.5 rounded-lg text-brand-light no-underline hover:text-brand-amber hover:bg-white/[0.04] transition-colors">Standards</a>
                   <a href="/replication/" class="font-body text-[13px] py-1.5 px-2.5 rounded-lg text-brand-light no-underline hover:text-emerald-300 hover:bg-white/[0.04] transition-colors">Replicate</a>
@@ -166,17 +167,18 @@ const canonical = new URL(Astro.url.pathname, Astro.site ?? 'https://research.op
               {studies.map((s) => <a href={s.path} class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">{s.short_title}</a>)}
               <a href="/rce/download/" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">RCE download</a>
               <a href="/living/" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">Figures</a>
-              <a href="/tv/" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">Research TV (155 films)</a>
-              <a href="/radio/" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">Research Radio (19 WAI1)</a>
-              <a href="/sourcesheets/" class="block font-body text-[12px] text-brand-amber no-underline hover:text-brand-cyan transition-colors">Source sheets (31 [G0–G12])</a>
-              <a href="/transcripts/" class="block font-body text-[12px] text-brand-cyan no-underline hover:text-brand-white transition-colors">Braille HTML transcripts (50)</a>
+              <a href="/tv/" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">Research TV (160 films)</a>
+              <a href="/radio/" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">Research Radio (20 WAI1)</a>
+              <a href="/sourcesheets/" class="block font-body text-[12px] text-brand-amber no-underline hover:text-brand-cyan transition-colors">Source sheets (32 [G0–G12])</a>
+              <a href="/transcripts/" class="block font-body text-[12px] text-brand-cyan no-underline hover:text-brand-white transition-colors">Braille HTML transcripts (52)</a>
               <a href="/live/" class="block font-body text-[12px] text-emerald-300 no-underline hover:text-brand-cyan transition-colors">Research Live (Voice &amp; Video)</a>
               <a href="/syndication/" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">Syndication (X · Medium · TikTok)</a>
               <a href="/blueprint/" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">Planetary media blueprint v1.0</a>
               <a href="/tutorials/" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">Interactive tutorials</a>
               <a href="/constellation/" class="block font-body text-[12px] text-brand-cyan no-underline hover:text-brand-white transition-colors">Language Constellation (12,117)</a>
+              <a href="/automation-pipelines/" class="block font-body text-[12px] text-brand-amber no-underline hover:text-brand-white transition-colors">Software Automation Pipelines</a>
               <a href="/standards/" class="block font-body text-[12px] text-brand-amber no-underline hover:text-brand-white transition-colors">Clean-Room vs. Standards Bridge</a>
-              <a href="/replication/" class="block font-body text-[12px] text-emerald-300 no-underline hover:text-brand-cyan transition-colors">External replication kits (9)</a>
+              <a href="/replication/" class="block font-body text-[12px] text-emerald-300 no-underline hover:text-brand-cyan transition-colors">External replication kits (10)</a>
               <a href="/about/" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">About</a>
               <a href="/glossary/" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">Glossary</a>
               <a href="/faq/" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">RCE FAQ</a>
@@ -201,7 +203,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site ?? 'https://research.op
             <div class="font-mono text-[10px] text-brand-gray tracking-[2px] uppercase mb-3">Family (*.openie.dev)</div>
             <div class="space-y-2">
               <a href="https://openie.dev" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">OpenIE</a>
-              <a href="https://blog.openie.dev" class="block font-body text-[12px] text-brand-amber no-underline hover:text-brand-white transition-colors">Chronicle (60 Entries)</a>
+              <a href="https://blog.openie.dev" class="block font-body text-[12px] text-brand-amber no-underline hover:text-brand-white transition-colors">Chronicle (61 Entries)</a>
               <a href="https://blog.openie.dev/verification/" class="block font-body text-[12px] text-brand-cyan no-underline hover:text-brand-white transition-colors">Verification &amp; Errata</a>
               <a href="https://avalanche.openie.dev" class="block font-body text-[12px] text-brand-amber no-underline hover:text-brand-white transition-colors">Avalanche (9 Rungs)</a>
               <a href="https://stack.openie.dev" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">Stack</a>

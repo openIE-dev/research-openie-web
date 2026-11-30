@@ -199,6 +199,18 @@ export const GET: APIRoute = async () => {
       chronicle_url: 'https://blog.openie.dev/verification/',
       hardware_requirements: 'Commodity Linux or macOS (optional Wasmtime, CIRCT, RAPL/INA260)',
       scope: 'Demonstrates zero-lock-in adoption via Wasmtime + WASI sandboxed skill routines, orthogonal OpenTelemetry joule semantic conventions (measured_j / reported_j / est_j), IETF RFC 9052 COSE_Sign1 + FlatBuffers Ed25519+BLAKE3 receipts, and LLVM MLIR/CIRCT hardware lowering.'
+    },
+    {
+      id: 'scholar-jouledb-price-per-distinction',
+      title: 'Scholar × JouleDB Morphic Claim Basins & Price-Per-Distinction COSE_Sign1 Receipts (Kit #10 @ 8a05945)',
+      license: 'Apache-2.0',
+      repo_url: 'https://github.com/openIE-dev/openie-research-experiments/tree/main/kits/scholar-jouledb-price-per-distinction',
+      runner_url: 'https://github.com/openIE-dev/openie-research-experiments/blob/main/kits/scholar-jouledb-price-per-distinction/run_kit.sh',
+      observatory_url: 'https://research.openie.dev/automation-pipelines/',
+      paper_url: 'https://research.openie.dev/papers/software-automation-pipelines/',
+      chronicle_url: 'https://blog.openie.dev/verification/',
+      hardware_requirements: 'Standard Linux or macOS Rust/Python (optional Linux powercap RAPL)',
+      scope: 'Verifies 10,240-bit 5-axis role-orthogonal morphic claim basins (74.90 uJ/distinction Linux RAPL reported_j, 13.30x faster & 12.89x lower reported_j than BM25 + 384-d FP32 at N=2,048, +61.18 sigma joint separability, 128/128 non_arbiter contradiction survival, 37.29x memory compression) and 579 B IETF RFC 9052 COSE_Sign1 scholar-jouledb-ppd/1 cross-repo signatures.'
     }
   ];
 
@@ -503,12 +515,12 @@ export const GET: APIRoute = async () => {
     {
       name: 'openie_get_blueprint_artifacts',
       title: 'Get Canonical Blueprint v1.0 Coverage, [G0-G12] Source Sheets & WAI1 Envelopes',
-      description: 'Returns the OpenIE Planetary Research Media Blueprint v1.0 (/coverage.json), [G0-G12] checkable source sheets (/sourcesheets/<slug>.json), all 17 Research Radio .wai envelopes + 24 kbps Opus streams, T0/T1/T2/Sign voiced vs captioned vs text coverage, and WCAG 2.2 AA accessibility links. Read-only.',
+      description: 'Returns the OpenIE Planetary Research Media Blueprint v1.0 (/coverage.json), 32 [G0-G12] checkable source sheets (/sourcesheets/<slug>.json), all 20 Research Radio .wai envelopes + 24 kbps Opus streams, T0/T1/T2/Sign voiced vs captioned vs text coverage, and WCAG 2.2 AA accessibility links. Read-only.',
       inputSchema: {
         type: 'object',
         properties: {
           slug: { type: 'string', maxLength: 120, description: 'Optional artifact slug or keyword filter (omit to list all flagship canonical artifacts).' },
-          include_radio_wai: { type: 'boolean', description: 'Include all 16 Research Radio WAI1 binary envelope URLs and BLAKE3 digests (default true).' }
+          include_radio_wai: { type: 'boolean', description: 'Include all 20 Research Radio WAI1 binary envelope URLs and BLAKE3 digests (default true).' }
         },
         additionalProperties: false
       },
@@ -571,13 +583,13 @@ export const GET: APIRoute = async () => {
     },
     {
       name: 'openie_search_chronicle_57',
-      title: 'Search All 60 Era 0 / Era I / Era II OpenIE Chronicle Entries',
-      description: 'Fetches and searches https://blog.openie.dev/live/blog-corpus.json across all 60 Chronicle entries (20 Era 0 whitepapers + 9 Era I founding essays + 31 Era II studies & synthesis entries), returning title, era, canonical URL (https://blog.openie.dev/posts/<slug>/), clean Medium importer URL, energy evidence class, and post-review errata/caveats. Read-only.',
+      title: 'Search All 61 Era 0 / Era I / Era II OpenIE Chronicle Entries',
+      description: 'Fetches and searches https://blog.openie.dev/live/blog-corpus.json across all 61 Chronicle entries (20 Era 0 whitepapers + 9 Era I founding essays + 32 Era II studies & synthesis entries), returning title, era, canonical URL (https://blog.openie.dev/posts/<slug>/), clean Medium importer URL, energy evidence class, and post-review errata/caveats. Read-only.',
       inputSchema: {
         type: 'object',
         properties: {
-          query: { type: 'string', maxLength: 240, description: 'Keyword, slug, metric, or topic to search across all 60 entries (omit or empty string to list entries).' },
-          era: { type: 'string', enum: ['all', 'era0', 'era1', 'era2'], description: 'Optional era filter: era0 (20 whitepapers), era1 (9 founding essays), era2 (31 Nov 2026 studies + synthesis), or all.' },
+          query: { type: 'string', maxLength: 240, description: 'Keyword, slug, metric, or topic to search across all 61 entries (omit or empty string to list entries).' },
+          era: { type: 'string', enum: ['all', 'era0', 'era1', 'era2'], description: 'Optional era filter: era0 (20 whitepapers), era1 (9 founding essays), era2 (32 Nov 2026 studies + synthesis), or all.' },
           energy_class: { type: 'string', enum: ['all', 'measured_j', 'reported_j', 'est_j', 'unmetered'], description: 'Optional orthogonal energy class filter.' },
           limit: { type: 'integer', minimum: 1, maximum: 64, description: 'Maximum entries to return (default 12).' }
         },
@@ -590,12 +602,12 @@ export const GET: APIRoute = async () => {
     },
     {
       name: 'openie_get_replication_kits',
-      title: 'Get Standalone Apache-2.0 External Replication Kits (9 Kits @ 33d0ddce) & Ed25519 Key',
-      description: 'Returns all standalone Apache-2.0 external replication kits (replicate/ suites deterministic-null, ai-reads-human, satb-harness plus kits/deterministic-null-suite @ 6a22dee Oct-Nov 2026 6-model SOTA shunt panel, kits/littlebit-joule, kits/waios-mosaic-cascade, kits/spec-fidelity-barrier, and kits/standards-bridge + wasm_gate_m3 @ 33d0ddce), https://research.openie.dev/living/compiled-agency/, the OpenIE Ed25519 publisher public key (1fa743eb5abeae11d37f11d17c19b2744e3213fa0ba7ae69f624d8a3e5214110), and https://blog.openie.dev/verification/. Read-only.',
+      title: 'Get Standalone Apache-2.0 External Replication Kits (10 Kits @ 8a05945) & Ed25519 Key',
+      description: 'Returns all 10 standalone Apache-2.0 external replication kits (replicate/ suites deterministic-null, ai-reads-human, satb-harness plus kits/deterministic-null-suite @ 6a22dee Oct-Nov 2026 6-model SOTA shunt panel, kits/littlebit-joule, kits/waios-mosaic-cascade, kits/spec-fidelity-barrier, kits/standards-bridge + wasm_gate_m3 @ d036b64, and kits/scholar-jouledb-price-per-distinction @ 8a05945), https://research.openie.dev/automation-pipelines/, https://research.openie.dev/living/compiled-agency/, the OpenIE Ed25519 publisher public key (1fa743eb5abeae11d37f11d17c19b2744e3213fa0ba7ae69f624d8a3e5214110), and https://blog.openie.dev/verification/. Read-only.',
       inputSchema: {
         type: 'object',
         properties: {
-          kit_id: { type: 'string', enum: ['all', 'ai-reads-human', 'deterministic-null', 'satb-harness', 'deterministic-null-suite', 'littlebit-joule', 'waios-mosaic-cascade', 'spec-fidelity-barrier', 'standards-bridge'], description: 'Optional kit filter (default "all").' }
+          kit_id: { type: 'string', enum: ['all', 'ai-reads-human', 'deterministic-null', 'satb-harness', 'deterministic-null-suite', 'littlebit-joule', 'waios-mosaic-cascade', 'spec-fidelity-barrier', 'standards-bridge', 'scholar-jouledb-price-per-distinction'], description: 'Optional kit filter (default "all").' }
         },
         additionalProperties: false
       },

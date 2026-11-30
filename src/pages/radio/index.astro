@@ -60,9 +60,9 @@ const radioPlanetaryPayload = JSON.stringify({
   rssLangs31,
 });
 
-const pageTitle = 'OpenIE Research Radio — 19 WAI1 Broadcasts, Physical Shunt Receipts, Commons Rung Radar & Pilot Foundry';
+const pageTitle = 'OpenIE Research Radio — 20 WAI1 Broadcasts, Physical Shunt Receipts, Commons Rung Radar & Pilot Foundry';
 const pageDesc =
-  'Multi-voice OpenIE Research Radio (19 episodes across *.openie.dev desks + Podcast RSS + byte-conforming WAI1 BLAKE3/Ed25519 envelopes), Commons-grounded 6-hour Global Rung Radar (scholar.askdavidc.ai §6 prior-art pre-check), and sub-60-second deterministic RAPL pilot foundry.';
+  'Multi-voice OpenIE Research Radio (20 episodes across *.openie.dev desks + Podcast RSS + byte-conforming WAI1 BLAKE3/Ed25519 envelopes), Commons-grounded 6-hour Global Rung Radar (scholar.askdavidc.ai §6 prior-art pre-check), and sub-60-second deterministic RAPL pilot foundry.';
 ---
 
 <Layout title={pageTitle} description={pageDesc}>
@@ -82,17 +82,17 @@ const pageDesc =
     ecosystemCount={(ecosystemChannels.channels || []).length}
   />
 
-  <!-- Canonical WAI1 Binary Envelope, Ep 16 Spotlight & Blueprint §6 Commons Attestation Bar -->
+  <!-- Canonical WAI1 Binary Envelope, Ep 20 Spotlight & Blueprint §6 Commons Attestation Bar -->
   <section aria-label="Canonical WAI1 Envelopes and Commons Prior-Art Grounding" class="max-w-7xl mx-auto px-5 md:px-10 pb-6">
     <div class="glass-card p-4 sm:p-5 border border-brand-cyan/35 bg-gradient-to-r from-brand-cyan/[0.06] via-brand-navy/60 to-brand-amber/[0.06]">
       <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
         <div class="space-y-1.5 max-w-3xl">
           <div class="flex flex-wrap items-center gap-2 font-mono text-[10.5px]">
             <span class="px-2 py-0.5 rounded bg-brand-amber/20 border border-brand-amber/45 text-brand-amber font-semibold">
-              NEW · EP 19 &amp; EP 18 ROUNDTABLES
+              NEW · EP 20 &amp; EP 19 ROUNDTABLES
             </span>
             <span class="px-2 py-0.5 rounded bg-brand-cyan/15 border border-brand-cyan/40 text-brand-cyan">
-              19/19 WAI1 Binary Envelopes · BLAKE3 + Ed25519
+              20/20 WAI1 Binary Envelopes · BLAKE3 + Ed25519
             </span>
             <span class="px-2 py-0.5 rounded bg-white/[0.04] border border-brand-border text-brand-light">
               §6 Commons Pre-Check: {commonsSummary.radar_works_with_prior_art ?? (radioRadar.items || []).length}/{(radioRadar.items || []).length} Corroborated

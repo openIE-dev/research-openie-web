@@ -1,10 +1,10 @@
 {
   "schema": "openie.global_rung_radar.v2",
-  "generated_at_utc": "2026-11-29T20:58:00Z",
-  "scraped_at_utc": "2026-11-29T20:55:00Z",
+  "generated_at_utc": "2026-11-30T21:55:00Z",
+  "scraped_at_utc": "2026-11-30T21:45:00Z",
   "cadence": "Every 6 hours via autonomous Linux systemd --user timer",
-  "manifest_sha256": "8ac1780f40a0c613a897d93f695eb423fee83289e62cfbe97e57d28c010917f9",
-  "openie_studies_audited": 29,
+  "manifest_sha256": "835516794ee27c30cf8f8aff4e1201d4b566368f80e6657e9c468445d0c3983d",
+  "openie_studies_audited": 32,
   "total_external_works": 84,
   "counts_by_source": {
     "arXiv": 41,
@@ -45,7 +45,9 @@
     "interface-economics": 9,
     "mei": 20,
     "jouleos": 1,
-    "latency": 0
+    "latency": 0,
+    "software-automation-pipelines": 12,
+    "standards-spec-barrier": 6
   },
   "commons_prior_art_summary": {
     "blueprint_section": "§6 Prior-Art Pre-Check (The Commons)",

@@ -1,0 +1,83 @@
+{
+  "schema": "openie.x_thread_bundle.v2",
+  "study_id": "software-automation-pipelines",
+  "canonical_id": "blake3:tv:ab3dd83765f4fb4712aa556c900d2a95c0e7b1d5f43710c179deabea9b5a1c30",
+  "provenance_status": "Signed Provenance · Self-Checked",
+  "verification_url": "https://blog.openie.dev/verification/",
+  "glossary_url": "https://blog.openie.dev/glossary/",
+  "license": "CC0-1.0",
+  "post_count": 5,
+  "max_weighted_chars": 264,
+  "card_video_uri": "/media/tv/tiktok/software-automation-pipelines-tiktok.mp4",
+  "fallback_video_uri": "/media/tv/films/software-automation-pipelines-15s.mp4",
+  "medium_crosslink_uri": "https://blog.openie.dev/posts/software-automation-pipelines/",
+  "canonical_blog_url": "https://blog.openie.dev/posts/software-automation-pipelines/",
+  "canonical_paper_url": "https://research.openie.dev/papers/software-automation-pipelines/",
+  "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments/commit/8a05945",
+  "public_repo_url": "https://github.com/openIE-dev/openie-research-experiments",
+  "zero_urls_in_post_1": true,
+  "posts": [
+    {
+      "position": 1,
+      "role": "hook_video_card",
+      "text": "Software Automation: Goal First, Substrate Choice [T/E/M · @ 258cbb11 · @ 8a05945]\n\n4-layer LLM loops burn ~1,000-1,200x tokens (~85% context bloat) & drop from ~99% prompted SWE-bench to ~4.7% unprompted SWE-sweep. Shrinking stochastic surface closes the gap.",
+      "weighted_chars": 261,
+      "raw_chars": 261,
+      "urls": [],
+      "in_reply_to_position": null,
+      "media": {
+        "video_uri": "/media/tv/tiktok/software-automation-pipelines-tiktok.mp4",
+        "fallback_video_uri": "/media/tv/films/software-automation-pipelines-15s.mp4",
+        "poster_uri": "/media/tv/tiktok/software-automation-pipelines-tiktok.jpg",
+        "vtt_uri": "/media/tv/tiktok/software-automation-pipelines-tiktok.vtt",
+        "aspect_ratio": "9:16",
+        "resolution": "1080x1920",
+        "fps": 60,
+        "media_category": "tweet_video"
+      }
+    },
+    {
+      "position": 2,
+      "role": "methods_and_sample_bounds",
+      "text": "1/2 Constellation + RCE Form + Spec != Impl:\n- 12,117 langs, 270/270 grammars & 131 constructs -> RCE Gears G0-G5\n- 1,280/1,280 CapSandbox, 4 ISAs incl. RV64IM ELF64, 0.1639 uJ Thor shunt\n- Kit #8 Spec != Impl AST mutant gate: 0/200 escapes (45.22x Zen 5 RAPL cut)",
+      "weighted_chars": 264,
+      "raw_chars": 264,
+      "urls": [],
+      "in_reply_to_position": 1
+    },
+    {
+      "position": 3,
+      "role": "telemetry_and_scope_limits",
+      "text": "2/2 Downward LUT6 v3.7 & Scholar x JouleDB spine:\n- lut-adapt v3.7: 183/183 (100%) ARC-AGI-3, 168.31 MB enwik9 CM8, 24-fabric waiOS, 202 Lean proofs\n- Kit #10 scholar-jouledb-ppd/1: 579 B COSE_Sign1 @ 74.90 uJ/distinction RAPL reported_j (non_arbiter=true)",
+      "weighted_chars": 256,
+      "raw_chars": 256,
+      "urls": [],
+      "in_reply_to_position": 2
+    },
+    {
+      "position": 4,
+      "role": "signed_provenance_self_checked",
+      "text": "Signed Provenance · Self-Checked (human_in_gate=false; not peer-reviewed):\n- Evidence: [T]/[E]/[M] · measured_j ⊥ reported_j · blake3:tv:ab3dd83765f4...\n- Verification: https://blog.openie.dev/verification/\n- Glossary: https://blog.openie.dev/glossary/",
+      "weighted_chars": 224,
+      "raw_chars": 248,
+      "urls": [
+        "https://blog.openie.dev/verification/",
+        "https://blog.openie.dev/glossary/"
+      ],
+      "in_reply_to_position": 3
+    },
+    {
+      "position": 5,
+      "role": "canonical_blog_paper_and_replicate",
+      "text": "Read & replicate Study #32 (CC0-1.0):\n- Bridge: https://research.openie.dev/automation-pipelines/\n- Paper: https://research.openie.dev/papers/software-automation-pipelines/\n- Replicate: https://github.com/openIE-dev/openie-research-experiments/commit/8a05945",
+      "weighted_chars": 159,
+      "raw_chars": 258,
+      "urls": [
+        "https://research.openie.dev/automation-pipelines/",
+        "https://research.openie.dev/papers/software-automation-pipelines/",
+        "https://github.com/openIE-dev/openie-research-experiments/commit/8a05945"
+      ],
+      "in_reply_to_position": 4
+    }
+  ]
+}

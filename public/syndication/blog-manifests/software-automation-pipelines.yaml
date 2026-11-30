@@ -1,0 +1,60 @@
+# OpenIE Post-Review Audited Blog Syndication Manifest (CC0-1.0)
+slug: "software-automation-pipelines"
+
+metadata:
+  title: "Pipelines for Software Development & Maintenance Automation: Goal First, Substrate as Choice"
+  description: "Separating the engineering goal of automating software development and maintenance from the substrate choice of computer intelligence contrasts 4-layer autoregressive loops (~1,000-1,200x token volume, ~85% input-context bloat, ~99% prompted SWE-bench vs ~4.7% unprompted SWE-sweep) against deterministic-first cascades: The Language Constellation (12,117 languages, 270 measured grammars, 131 constructs), RCE Form P = (S, E, delta, D, lambda) (@ 258cbb11: Gears G0-G5, 1,280/1,280 CapSandbox, 4 ISAs incl. RV64IM ELF64, 0.1639 uJ gross / 9.17 nJ net Thor INA3221 measured_j), Spec != Impl 0/200 AST mutant gate (@ d036b64: 45.22x Zen 5 RAPL cut), lut-adapt v3.7 (@ 24536149: 183/183 ARC-AGI-3, 168.31 MB enwik9, 24-fabric waiOS, 202 Lean theorems), and Scholar x JouleDB v0.28 (@ 8a05945: 74.90 uJ/distinction RAPL reported_j COSE_Sign1 receipts with non_arbiter = true)."
+  date: "2026-11-30"
+  author: "Open Interface Engineering"
+  category: "research"
+  tags: ["software-engineering", "program-synthesis", "compilers", "energy-efficiency", "open-science"]
+  featured: true
+  draft: false
+  toc: true
+  provenanceStatus: "Signed Provenance · Self-Checked"
+  verificationUrl: "https://blog.openie.dev/verification/"
+  glossaryUrl: "https://blog.openie.dev/glossary/"
+  canonicalBlogUrl: "https://blog.openie.dev/posts/software-automation-pipelines/"
+  canonicalUrl: "https://blog.openie.dev/posts/software-automation-pipelines/"
+  primaryPaperUrl: "https://research.openie.dev/papers/software-automation-pipelines/"
+  replicationKitUrl: "https://github.com/openIE-dev/openie-research-experiments/commit/8a05945"
+  publicRepoUrl: "https://github.com/openIE-dev/openie-research-experiments"
+  energyClass: "reported_j"
+  license: "CC0-1.0"
+
+hero:
+  image: "software-automation-pipelines-tiktok.jpg"
+  alt: "Software Automation: Goal First, Substrate Choice — 4.7% Unprompted Gap · 183/183 ARC-3 · 74.90 µJ/Distinction"
+
+sections:
+  - heading: null
+    content: |
+      *Signed Provenance · Self-Checked (`human_in_gate = false`; [Verification](https://blog.openie.dev/verification/) · [Glossary](https://blog.openie.dev/glossary/)) · Primary Paper: [https://research.openie.dev/papers/software-automation-pipelines/](https://research.openie.dev/papers/software-automation-pipelines/)*
+
+      Separating the engineering goal of automating software development and maintenance from the substrate choice of computer intelligence contrasts 4-layer autoregressive loops (~1,000-1,200x token volume, ~85% input-context bloat, ~99% prompted SWE-bench vs ~4.7% unprompted SWE-sweep) against deterministic-first cascades: The Language Constellation (12,117 languages, 270 measured grammars, 131 constructs), RCE Form P = (S, E, delta, D, lambda) (@ 258cbb11: Gears G0-G5, 1,280/1,280 CapSandbox, 4 ISAs incl. RV64IM ELF64, 0.1639 uJ gross / 9.17 nJ net Thor INA3221 measured_j), Spec != Impl 0/200 AST mutant gate (@ d036b64: 45.22x Zen 5 RAPL cut), lut-adapt v3.7 (@ 24536149: 183/183 ARC-AGI-3, 168.31 MB enwik9, 24-fabric waiOS, 202 Lean theorems), and Scholar x JouleDB v0.28 (@ 8a05945: 74.90 uJ/distinction RAPL reported_j COSE_Sign1 receipts with non_arbiter = true).
+
+  - heading: "Three Plain-Language Takeaways"
+    content: |
+      1. Automating software creation and upkeep is the engineering goal, while neural models, formal solvers, and exact state machines are substrate choices rather than the goal itself.
+      2. Autoregressive token loops inflate code volume over a thousandfold with eighty-five percent input-context overhead, saturating prompted benchmarks while finding only four point seven percent of unprompted hidden bugs.
+      3. Shrinking the stochastic surface into canonical program forms, isolated mutant gates, lookup cascades, and signed seventy-four-point-nine microjoule memory receipts locks execution across four processor architectures.
+
+references:
+  - id: 1
+    authors: "Open Interface Engineering"
+    title: "Pipelines for Software Development & Maintenance Automation: Goal First, Substrate as Choice"
+    publication: "OpenIE Research"
+    year: 2026
+    url: "https://research.openie.dev/papers/software-automation-pipelines/"
+
+closing:
+    content: |
+      Explore the primary paper at [https://research.openie.dev/papers/software-automation-pipelines/](https://research.openie.dev/papers/software-automation-pipelines/) and replicate from [https://github.com/openIE-dev/openie-research-experiments/commit/8a05945](https://github.com/openIE-dev/openie-research-experiments/commit/8a05945).
+  cta:
+    primary:
+      text: "Open Automation Bridge"
+      url: "https://research.openie.dev/automation-pipelines/"
+    secondary:
+      text: "Open Primary Paper"
+      url: "https://research.openie.dev/papers/software-automation-pipelines/"
+  footer_text: "Signed Provenance · Self-Checked (not externally peer-reviewed). Summary text dedicated to the public domain under CC0-1.0."

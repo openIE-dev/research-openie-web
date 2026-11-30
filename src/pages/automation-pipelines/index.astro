@@ -1,0 +1,1208 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const PIPELINES = [
+  {
+    id: 'autoregressive',
+    short: '1 · Token Loop',
+    name: 'Autoregressive Surface-Token Loop',
+    tag: 'Dominant 2025–2026 "AI Coding" Stack',
+    accent: 'rose',
+    goal: 'Sample plausible surface-language diffs token-by-token conditioned on chat or issue prompts.',
+    stochasticSurface: '100% of context reading, localization, diff emission, and unit-test drafting',
+    soundness: 'None intrinsic; 199/200 (99.50%) AST mutants escape when Spec & Impl share context (Kit #8 Arm A)',
+    discovery: '~4.7% unprompted whole-repository hidden-defect recovery (SWE-sweep regime) vs. 75%–95% prompted',
+    energy: '~1,000–1,200× chat tokens; ~85% spent re-reading static files (Bai et al. 2026); flat O(N · T_ctx) forever',
+    stages: [
+      { step: '01 · Context Re-Read', detail: 'Re-prefills ~85% unchanged UTF-8 files on every tool turn' },
+      { step: '02 · Token Decode', detail: 'Autoregressive LLM re-derives syntax, types & control flow' },
+      { step: '03 · Shared-Context Test', detail: 'Unit tests often co-authored by same context (Goodhart risk)' },
+      { step: '04 · Stateless Reset', detail: 'Task 10,000 pays identical GPU prefill & decode joules as Task 1' },
+    ],
+  },
+  {
+    id: 'symbolic',
+    short: '2 · Pure Symbolic',
+    name: 'Deductive, CEGIS & Equality-Saturation Synthesis',
+    tag: 'Classical Formal Methods (SyGuS · Z3 · egg · KLEE)',
+    accent: 'cyan',
+    goal: 'Mechanically derive or verify implementations from explicit logical specifications.',
+    stochasticSurface: '0% (deterministic SAT/SMT solver, e-graph rewrite saturation, or symbolic execution)',
+    soundness: '100% sound inside modeled theories and bounded loop unrolling; 0% syntax hallucination',
+    discovery: 'High on local assertion/crash paths; stalls on O(2^b) branch explosion across heap/syscall boundaries',
+    energy: 'Zero neural tokens; deterministic CPU joules that spike combinatorially past tens of AST nodes',
+    stages: [
+      { step: '01 · Formal Spec', detail: 'Human engineer writes complete SMT-LIB / SyGuS / contract spec' },
+      { step: '02 · Solver / E-Graph', detail: 'CEGIS counterexample loop or egg equality saturation' },
+      { step: '03 · Deductive Witness', detail: 'Exact proof / UNSAT core within decidable fragment' },
+      { step: '04 · Per-DSL Boundary', detail: 'High human spec burden; lacks learned prior on large repos' },
+    ],
+  },
+  {
+    id: 'hybrid',
+    short: '3 · Neuro-Symbolic',
+    name: 'Bounded Neuro-Symbolic Hybrids',
+    tag: 'Gordian · SchemaGuard / llguidance · Moderne LST',
+    accent: 'amber',
+    goal: 'Demote neural generation behind grammar masks, solver branch pruning, or deterministic AST recipes.',
+    stochasticSurface: '4%–9% residual search tokens (Gordian) or recipe selection/parameterization (Moderne LST)',
+    soundness: '100.0% grammar/schema validity (vs. ~23% JSON-mode failure); deterministic LST refactoring transforms',
+    discovery: 'Moderate: repository-wide deterministic LST recipe sweeps and local solver invariant checks',
+    energy: '91%–96% token reduction (Gordian, Literature) & 45.22× lower Zen 5 RAPL reported_j in Kit #8 Arm D',
+    stages: [
+      { step: '01 · Typed LST / Schema', detail: 'Parse repo into Lossless Semantic Tree or CFG automaton' },
+      { step: '02 · Masked Proposal', detail: 'In-loop CFG/type mask eliminates 100% syntax/type token waste' },
+      { step: '03 · Solver Pruning', detail: 'Constraint solver prunes dead branches before rollout decode' },
+      { step: '04 · Deterministic Recipe', detail: 'Compiled AI / OpenRewrite recipe executes with 0 runtime LLM calls' },
+    ],
+  },
+  {
+    id: 'cascade',
+    short: '4 · Form + 6-Gear Cascade',
+    name: 'Constellation + RCE Form + 6-Gear Thermodynamic Cascade',
+    tag: 'OpenIE Clean-Room Core & Apache-2.0 Standards Bridge',
+    accent: 'emerald',
+    goal: 'Automate development & maintenance with 0 escaped admissions and shrinking marginal joules.',
+    stochasticSurface: 'Cold-start uncovered residual only (G3 FormJEPA world model → G4/G5 proposers), crystallized to G0',
+    soundness: '0/200 & 0/800 mutant escape (Spec ⊥ Impl + 100% AST Mutant Gate); 5,393 6-kernel Lean 4.36.0 proofs',
+    discovery: '98.46% cross-module fault recall (GE-H6); 0 escaped edit-time errors (52-edit loop); 128/128 non-arbiter contradictions preserved',
+    energy: '9.17 nJ net dynamic G0 vs. 0.357 J RepoFormJepa on Thor INA3221 measured_j (38.9M× drop); 29.86× 300-query Zipf cut',
+    stages: [
+      { step: '01 · Surface Lift & Morphic Memory', detail: '270 grammars → 131 constructs (/constellation/) + 74.90 µJ/distinction JouleDB basins' },
+      { step: '02 · 6-Gear Cascade (G0 → G5)', detail: 'G0 De Bruijn lookup → G1 RCE-VC → G2 e-graph → G3 FormJEPA → G4/G5 residual' },
+      { step: '03 · Spec ⊥ Impl + M3 Gate', detail: '100% AST mutant kill + 1.04 µs Wasmtime gate + 500 Hz MuJoCo actuator check' },
+      { step: '04 · Crystallize & Sign', detail: 'Admitted Form hashes into G0 + 579 B RFC 9052 COSE_Sign1 joule receipt' },
+    ],
+  },
+];
+
+const LEVERAGE_POINTS = [
+  {
+    num: '01',
+    title: 'Pre-Admission Failure Detection & Early Abort',
+    badge: 'Kits #8 & #9 · @ d036b64',
+    plain:
+      'Never let the same model context write both the code and the test that grades it. Isolating specifications and requiring tests to kill 100% of synthetic code mutants stops tautological tests before commit.',
+    receipt:
+      'Arm A shared-context specs admit 199/200 (99.50%) broken AST mutants; Arm C (Spec ⊥ Impl + 100% AST Mutant Kill Gate) cuts false accepts to 0/200 (0.00%). Adding Arm D in-loop CFG/type masking eliminates 298,175 wasted tokens (0/800 false accepts, 45.22× lower Zen 5 RAPL reported_j), paired with the 1,882 B wasm_gate_m3 (1.04 µs warm / 777.8 µJ reported_j).',
+    links: [
+      { label: 'Standards Bridge →', href: '/standards/' },
+      { label: 'Replicate Kits #8 & #9 →', href: '/replication/' },
+    ],
+  },
+  {
+    num: '02',
+    title: 'Canonical & Morphic Memory vs. Token Re-Read Bloat',
+    badge: 'E5-Scale & Kit #10 · @ 8a05945',
+    plain:
+      'Instead of re-reading 85% unchanged text files on every prompt, store verified functions by variable-free structure and index engineering decisions in compact bitpacked memory basins.',
+    receipt:
+      'De Bruijn nameless hashing across 245 programs & 500 semantic mutants hits 0/500 rename collisions (vs. 30.0% naive AST) and avoids 167.8×–448.5× warm compile reported_j. Scholar × JouleDB 10,240-bit 5-axis morphic basins distinguish claims at 74.90 µJ/distinction Linux RAPL reported_j (13.30× faster, 12.89× lower reported_j, 37.29× smaller than BM25 + 384-d FP32).',
+    links: [
+      { label: 'RCE Compile Study →', href: '/papers/rce-compile/' },
+      { label: 'Kit #10 PPD Receipts →', href: '/replication/' },
+    ],
+  },
+  {
+    num: '03',
+    title: 'Unprompted Discrepancy Surfacing (Closing SWE-sweep)',
+    badge: 'Constellation · GE-H6 · JouleDB',
+    plain:
+      'Production maintenance cannot wait for a user bug report to point to the right file. Explicit state-event interfaces and contradiction-preserving memory surface hidden conflicts automatically.',
+    receipt:
+      'Static Form state/event manifest checks catch 98.46% of 130 injected cross-module interface faults (F1 = 0.9922 vs. 0.1159 syntax-only); the 52-edit Rust replay loop catches 100% of defective edits at edit time (0 escaped runtime errors); JouleDB non_arbiter=true preserves 128/128 opposing repository stances (+61.18σ joint separability).',
+    links: [
+      { label: 'Language Constellation →', href: '/constellation/' },
+      { label: 'Game Engines GE-H6 →', href: '/papers/game-engines/' },
+    ],
+  },
+  {
+    num: '04',
+    title: 'Deterministic Spine with Shrinking Neural Residual',
+    badge: 'rce @ 258cbb11 · lut-adapt v3.7',
+    plain:
+      'Keep developers in Rust, Python, TypeScript, Go, or C, lift under the hood into one canonical Form, and compile hot repeating decisions downward into microsecond and nanojoule lookup tables.',
+    receipt:
+      '1,280/1,280 (100.0%) CapSandbox G0 stdlib closure & 24/24 Rosetta Code polyglot holdout (@ 258cbb11); Jetson Thor TI INA3221 measured_j drops 38.9M× from cold RepoFormJepa (0.357 J net dynamic) to G0 lookup (9.17 nJ net dynamic); lut-adapt v3.7 closes 183/183 (100.0%) ARC-AGI-3 levels across 25/25 games in 64 KB SRAM & 168.31 MB enwik9.',
+    links: [
+      { label: 'FormJEPA Paper →', href: '/papers/rce-form-jepa/' },
+      { label: 'LUT-Adapt v3.7 →', href: '/papers/lut-adapt/' },
+    ],
+  },
+];
+
+const TAXONOMY_ROWS = [
+  [
+    'Engineering Goal',
+    'Emit plausible text diffs from chat/issue context',
+    'Derive correct-by-construction code from formal logic',
+    'Constrain LLM proposals inside grammar/solver/AST rails',
+    'Automate software creation & maintenance at 0 escaped faults & minimum joules',
+  ],
+  [
+    'Intelligence Substrate',
+    'Autoregressive LLM (SFT + GRPO/DAPO RL) on every turn',
+    'SMT (Z3), SyGuS/CEGIS, egg e-graphs, KLEE',
+    'LLM + CFG masks (SchemaGuard), solver pruning (Gordian), LST recipes',
+    '6-Gear cascade: G0 De Bruijn + JouleDB → G1 RCE-VC → G2 e-graph → G3 FormJEPA → G4/G5 LLM',
+  ],
+  [
+    'Verification Spine',
+    'Shared-context unit tests (199/200 mutant escape in Kit #8)',
+    'Deductive rules, SMT unsat cores, bounded unrolling',
+    '100% grammar/schema validity + deterministic LST rewrites',
+    'Spec ⊥ Impl + 100% AST Mutant Gate (0/200) + 1.04 µs M3 Wasm gate + 5,393 6-kernel Lean 4 proofs',
+  ],
+  [
+    'Energy Trajectory',
+    'Flat O(N · T_ctx): ~85% input re-read on every run',
+    '0 neural tokens; exponential solver CPU past small bounds',
+    '91%–96% token cut & 45.22× Zen 5 RAPL reported_j gate cut',
+    'Cold synthesis once (0.357 J net Thor INA3221 measured_j); repeats at 9.17 nJ net G0 (38.9M× cut)',
+  ],
+  [
+    'Surface & Standards',
+    'Per-language prompt wrappers & cloud token APIs',
+    'Single-language formal DSLs (SMT-LIB, SyGuS-IF)',
+    'Mainstream languages via per-ecosystem AST plugins',
+    '270 verified grammars (/constellation/) + Apache-2.0 Wasmtime, MLIR/CIRCT, OTel & COSE_Sign1 + 4 ISAs',
+  ],
+];
+
+const LIFECYCLE_STAGES = [
+  {
+    id: 's1',
+    short: '1 · Research',
+    title: 'Stage 1 · Research & Prior-Art Grounding',
+    tokenMode: 'Relies on frozen model weights or noisy web snippets; frequently re-invents broken patterns or misses formal bounds.',
+    sovereignMode: 'Scholar Commons (271,244+ ideas / 227,408+ works) runs automated §6 prior-art sweeps paired with 5,393 6-kernel Lean 4.36.0 theorem constants.',
+    receipt: '20/20 Radio & 32/32 Study source sheets corroborated; 0 sorry across 6 independent Lean kernels.',
+  },
+  {
+    id: 's2',
+    short: '2 · Spec',
+    title: 'Stage 2 · Requirements & Specification Isolation',
+    tokenMode: 'Natural-language ticket mixed into the same prompt context as implementation code, inviting tautological self-grading.',
+    sovereignMode: 'EARS / formal preconditions isolated under Spec ⊥ Impl and checked against JouleDB morphic claim basins (non_arbiter = true).',
+    receipt: 'SPEC_VACUOUS_REFUSED blocks 31/40 & 40/40 weak specs (Kit #8); 128/128 opposing stances preserved (+61.18σ, Kit #10).',
+  },
+  {
+    id: 's3',
+    short: '3 · AI Co-Work',
+    title: 'Stage 3 · Synthesis & AI-to-AI Binary Co-Work',
+    tokenMode: 'Multi-agent UTF-8 JSON/Markdown chat loops re-read ~85% static files and amplify correlated chain-of-thought hallucinations.',
+    sovereignMode: '6-Gear cascade (G0 → G5) + CFG token mask + typed binary quorum (FlatBuffers 0.65 µs, WAI1 128 B, COSE_Sign1 144.7 B) across Proposer ⊥ Gate.',
+    receipt: 'DES-10 10-camp co-work hits 98/100 verified pass vs. <=49/100 solo at 75,374× lower Thor INA3221 measured_j handoffs (927.30 µJ/edge).',
+  },
+  {
+    id: 's4',
+    short: '4 · Gate',
+    title: 'Stage 4 · Pre-Commit Admission & Mutant Kill',
+    tokenMode: 'Shared-context unit tests pass 199/200 (99.50%) injected semantic AST mutants in Kit #8 Arm A.',
+    sovereignMode: '100% AST Mutant Kill Gate + 1,882 B #![no_std] zero-WASI wasm_gate_m3 slice gate + 500 Hz MuJoCo 4.0.1 closed-loop actuator check.',
+    receipt: '0/200 (Arm C) & 0/800 (Arm D) escaped mutants (45.22× lower Zen 5 RAPL reported_j); 1.04 µs warm gate (777.8 µJ RAPL).',
+  },
+  {
+    id: 's5',
+    short: '5 · Lowering',
+    title: 'Stage 5 · Sovereign Multi-ISA & Silicon Lowering',
+    tokenMode: 'Recompiles per-language surface text from scratch; 30.0% naive AST rename cache collisions.',
+    sovereignMode: 'De Bruijn nameless cache + zero-LLVM 4-ISA backend (x86-64, ARM64, static Linux RV64IM ELF64, wasm32) + MLIR/CIRCT & openXC7 RTL.',
+    receipt: '0/500 De Bruijn rename collisions; 20.07× librce_rt compile reported_j cut; 20/20 byte-exact RV64IM ELF64; 0 commercial EDA licenses.',
+  },
+  {
+    id: 's6',
+    short: '6 · Runtime',
+    title: 'Stage 6 · Sovereign Runtime & Orthogonal Metering',
+    tokenMode: 'Broad container/host process privileges and uncalibrated instruction-count or token proxies.',
+    sovereignMode: 'seL4 26-PD + 3-VM JouleOS Horizon H56 + CapSandbox (1,280/1,280 stdlib) + OpenTelemetry OrthogonalityViolationError guard.',
+    receipt: '0 Ring-0 driver/TLS/JSON LoC (@ d744028); 10.36× Wasm fuel vs. DRAM RAPL divergence caught; 3/3 cross-class sums blocked.',
+  },
+  {
+    id: 's7',
+    short: '7 · Dark Sweep',
+    title: 'Stage 7 · Unattended Dark Maintenance & Legacy Estates',
+    tokenMode: '~4.7% unprompted SWE-sweep bug discovery, 93.75% micro-LLM prefix poisoning, and 75.0% unguarded MCPMark live state corruption.',
+    sovereignMode: '270-grammar /constellation/ lift (incl. COBOL, Fortran, Ada, Verilog, Mercury HLDS) + CoW workspace rollbacks + manifest fault sweeps.',
+    receipt: '0.00% MCPMark live state corruption; 100.0% 1,000-step Vending-BALROG survival (99.82% LUT6 share); 98.46% interface fault recall (GE-H6).',
+  },
+  {
+    id: 's8',
+    short: '8 · Crystallize',
+    title: 'Stage 8 · Institutional Crystallization & Reuse',
+    tokenMode: 'Stateless session reset: Task 10,000 burns the same cloud GPU prefill & decode watt-hours as Task 1.',
+    sovereignMode: 'Admitted Form hashes into G0 mmap / 64 KB VAULT16 SRAM + 579 B RFC 9052 COSE_Sign1 receipt indexed back into JouleDB & Scholar.',
+    receipt: '9.17 nJ net dynamic G0 vs. 0.357 J RepoFormJepa on Thor INA3221 measured_j (38.9M× drop); 29.86× 300-query Zipf stream cut.',
+  },
+];
+
+const INFRA_ROWS = [
+  [
+    'Compute Silicon',
+    'Hyperscale MW GPU pods (H100/B200 multi-tenant cloud)',
+    'Dedicated on-prem 8×–64× enterprise GPU racks',
+    'Multi-core x86-64 / ARM64 CPU solver & LST build farm',
+    'Commodity laptop / 1–4 node on-prem CPU+NPU (G0–G4) + optional MCU / FPGA edge',
+  ],
+  [
+    'Memory & State Footprint',
+    'Hundreds of GB HBM3e per node for 128k–1M tok KV caches',
+    '58–640 GB VRAM / unified RAM (120B–552B MoE + KV)',
+    '16–128 GB DRAM for SMT clauses, KLEE paths, or LST graphs',
+    '64.00 KB SRAM (VAULT16) + 102.3 KB JouleDB morphic basin + mmap DNULLMM1 (+ 4–24 GB cold G3/G4)',
+  ],
+  [
+    'Code Sovereignty & Network',
+    'Continuous TLS egress of proprietary source, diffs & traces',
+    'On-prem LAN residency; high NVLink / RDMA fabric cost',
+    'On-prem LAN / air-gap capable; manual spec overhead',
+    '100% air-gap capable (0 B source egress); 4-node zero-source FedAvg; 128–579 B binary co-work frames',
+  ],
+  [
+    'Power & Thermal Envelope',
+    '40–120+ kW liquid-cooled racks; ~1,000–1,200× chat token burn',
+    '3–15 kW per chassis + chilled-water / datacenter HVAC',
+    '200 W–2 kW standard air-cooled server / workstation',
+    '< 1 W passive edge (0.86 est_W M.2 @ 55.2 est_C) to 15–120 W workstation; 9.17 nJ G0 measured_j floor',
+  ],
+  [
+    'Toolchain & Audit Independence',
+    'Coupled to proprietary weights, prompts & usage-billed token tiers',
+    'Open-weight models coupled to vendor GPU kernel stacks',
+    'Open Z3 / LLVM / OpenRewrite (Apache-2.0 / MIT)',
+    '100% Apache-2.0 Wasmtime, MLIR/CIRCT, OTel, COSE_Sign1 + zero-LLVM 4-ISA & license-free openXC7',
+  ],
+];
+
+const FALSIFIERS = [
+  [
+    'SAP-F1 · External Shunt Amortization',
+    'An independent external lab under calibrated DC rail shunts (measured_j, <= 5.0% idle drift) observes no finite crossing horizon N* against a stateless token loop on a realistic Zipf maintenance stream.',
+    'Supported internally at 29.86× Thor INA3221/INA238 & 21.61× KV260 INA260 (@ 6a22dee); third-party external lab shunt runs open (/replication/).',
+  ],
+  [
+    'SAP-F2 · Unprompted Multi-File Discovery',
+    'On held-out multi-thousand-file repositories without issue prompts, Form manifest + JouleDB non-arbiter discrepancy surfacing fails to beat stateless sliding-window LLM sweeps at matched joules.',
+    '98.46% recall on 130 injected interface faults (GE-H6) & 128/128 contradiction survival; million-LoC external SWE-sweep benchmark open.',
+  ],
+  [
+    'SAP-F3 · Undecidable Equivalence Boundary',
+    'Any OpenIE compiler or lifter receipt claims universal all-inputs equivalence outside the four decidable mathematical fragments (polynomial, rational, exp/log, tan(θ/2)).',
+    'Strictly enforced (Rice 1953; Richardson 1968): general Turing-complete programs carry explicit bounded-sampling labels.',
+  ],
+  [
+    'SAP-F4 · Polyglot Live Editor Immersion',
+    'Generated LSP/DAP/tree-sitter adapters backed by G0 competence breach <= 16 ms interactive keystroke latency or leak runtime errors when scaled across async/heap multi-crate workspaces.',
+    '52-edit Rust prototype verified (0 escaped runtime errors) + 14-editor rce-lsp; full 270-grammar live-IDE diagnostics-on-type open.',
+  ],
+  [
+    'SAP-F5 · Autoformalization Spec Vacuity',
+    'An automated spec formalizer passes SPEC_VACUOUS_REFUSED and kills 100% of syntactic AST mutants while admitting > 2.0% semantic bugs on held-out oracle tests.',
+    '0/200 (Arm C) & 0/800 (Arm D) in Kit #8; rce repair rung f observed 3/119 (2.5% > 2.0%) on weak specs and remains held in observe mode.',
+  ],
+  [
+    'SAP-F6 · AI-to-AI Binary vs. Transcript Co-Work',
+    'A multi-agent UTF-8 chat transcript swarm matches or exceeds DES-10 verified pass rate at lower physical measured_j or RAPL reported_j without context-isolated gates.',
+    '98/100 vs. <=49/100 solo at 9.26×–26.87× higher Thor measured_j CpJ & 75,374× lower measured_j handoffs (CTA-E5); >10-camp monorepo scaling open.',
+  ],
+  [
+    'SAP-F7 · Dark Long-Horizon Stateful Integrity',
+    'An unattended >1,000-step dark maintenance campaign mutates live repo/DB state on a rejected step or suffers prefix-poisoning regression on crystallized G0 tasks.',
+    '0.00% MCPMark live CRUD corruption (LA-73), 0.00% prefix poisoning (LA-36), & 100.0% 1,000-step BALROG survival (LA-62); multi-week CI fleet runs open.',
+  ],
+  [
+    'SAP-F8 · Legacy Lifting & Sovereign Air-Gap Parity',
+    'Lifted COBOL/Fortran/PL-I/C batch modules diverge on production replay logs (e.g., COMP-3 decimal rounding) or require outbound network sockets during G0–G4 synthesis.',
+    '270 grammars at 100% named-node coverage, Mercury HLDS 6/6, & 24/24 Rosetta holdout verified (@ 258cbb11); industrial COBOL COMP-3/JCL lifters open.',
+  ],
+];
+
+const ld = {
+  '@context': 'https://schema.org',
+  '@type': 'TechArticle',
+  headline: 'Pipelines for Computer Automation of Software Development and Maintenance',
+  url: 'https://research.openie.dev/automation-pipelines/',
+  description:
+    'Interactive engineering bridge reframing software development and maintenance automation from first principles: comparing autoregressive token loops, pure symbolic synthesis, bounded neuro-symbolic hybrids, and deterministic Form + Constellation 6-Gear cascades across soundness, unprompted discovery, and joules.',
+  author: { '@type': 'Organization', name: 'Open Interface Engineering, Inc.', url: 'https://openie.dev' },
+  publisher: { '@type': 'Organization', name: 'Open Interface Engineering, Inc.', url: 'https://openie.dev' },
+  dateModified: '2026-11-30',
+};
+---
+
+<Layout
+  title="Pipelines for Computer Automation of Software Development and Maintenance"
+  description="Interactive research bridge comparing autoregressive token loops, symbolic synthesis, bounded neuro-symbolic hybrids, and deterministic Form + Constellation 6-Gear cascades across verification, unprompted discovery, and joules."
+>
+  <script slot="head" type="application/ld+json" is:inline set:html={JSON.stringify(ld)} />
+
+  <!-- LIVING HERO STAGE -->
+  <section id="ap-hero" class="relative min-h-[78vh] py-24 md:py-36 flex items-center overflow-hidden border-b border-brand-border/60">
+    <div class="hero-aurora-layer pointer-events-none absolute inset-0 z-0" aria-hidden="true"></div>
+    <canvas
+      id="ap-hero-canvas"
+      class="pointer-events-none absolute inset-0 w-full h-full z-1 opacity-75"
+      aria-hidden="true"
+    ></canvas>
+    <div
+      class="pointer-events-none absolute inset-x-0 bottom-0 h-28 z-2 bg-gradient-to-t from-[var(--color-brand-dark)] to-transparent"
+      aria-hidden="true"
+    ></div>
+
+    <div class="relative z-10 w-full max-w-6xl mx-auto px-6 md:px-12">
+      <div class="flex flex-wrap items-center gap-2.5 mb-7">
+        <span class="font-mono text-[10.5px] tracking-[0.16em] uppercase px-3.5 py-1.5 rounded-full bg-brand-amber text-[#090b10] font-bold">
+          Research Topic &amp; Interactive Bridge
+        </span>
+        <span class="font-mono text-[11px] px-3.5 py-1.5 rounded-full border border-emerald-400/40 bg-emerald-500/10 text-emerald-300">
+          Signed Provenance &middot; Self-Checked
+        </span>
+        <span class="gw-builder-only font-mono text-[11px] px-3.5 py-1.5 rounded-full border border-brand-border text-brand-slate">
+          measured_j &perp; reported_j &perp; est_j &perp; unmetered
+        </span>
+      </div>
+
+      <h1 class="font-display text-3xl sm:text-5xl md:text-6xl font-bold tracking-[-0.03em] leading-[1.08] text-brand-white max-w-5xl">
+        Automate software engineering first. <span class="text-brand-amber">Treat intelligence as a design choice.</span>
+      </h1>
+
+      <p class="mt-7 font-body text-base sm:text-lg md:text-xl text-brand-slate leading-[1.8] max-w-3xl">
+        Calling the field &ldquo;AI coding&rdquo; assumes a text-predicting neural network must re-read files and rewrite tokens on every task forever. Separating the <strong class="text-brand-white">goal</strong> (computer automation of software development and maintenance) from the <strong class="text-brand-white">means</strong> (which intelligence substrate runs at each step) unlocks deterministic verification, unprompted bug discovery, and microjoule reuse.
+      </p>
+
+      <div class="mt-10 flex flex-wrap items-center gap-3.5">
+        <a
+          href="#pipeline-switcher"
+          class="min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-semibold px-6 py-3 rounded-full bg-brand-amber text-[#090b10] no-underline hover:bg-brand-gold transition-all shadow-lg shadow-brand-amber/15"
+        >
+          Compare 4 Pipeline Architectures ↓
+        </a>
+        <a
+          href="/papers/software-automation-pipelines/"
+          class="min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-medium px-6 py-3 rounded-full border border-brand-border bg-white/[0.03] text-brand-white no-underline hover:border-brand-cyan/60 hover:bg-white/[0.06] transition-all"
+        >
+          Read Full Research Paper →
+        </a>
+        <a
+          href="/constellation/"
+          class="min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-medium px-5 py-3 rounded-full border border-brand-cyan/40 bg-brand-cyan/[0.06] text-brand-cyan no-underline hover:bg-brand-cyan/15 transition-all"
+        >
+          Explore /constellation/ (12,117 Languages) →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 1 (PLAIN DEFAULT): GOAL REFRAMING & THE DISCOVERY GAP -->
+  <section aria-labelledby="reframing-heading" class="py-24 md:py-32 px-6 md:px-12 max-w-6xl mx-auto">
+    <div class="max-w-3xl mb-14">
+      <p class="section-label mb-3">01 &middot; First-Principles Reframing</p>
+      <h2 id="reframing-heading" class="font-display text-2xl sm:text-4xl font-bold text-brand-white tracking-tight">
+        Why &ldquo;AI coding&rdquo; asks too small a question
+      </h2>
+      <p class="mt-4 font-body text-base md:text-lg text-brand-slate leading-[1.8]">
+        Think of a civil engineering workshop: you bring in a creative architect when designing a brand-new bridge span, not to re-guess the multiplication table every time a standard bolt is tightened. When every edit routes through an unconstrained token loop, three structural bottlenecks appear immediately:
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-10">
+      <div class="glass-card p-7 md:p-8 rounded-3xl border border-rose-400/25 bg-rose-500/[0.03]">
+        <div class="font-mono text-[11px] tracking-[0.16em] uppercase text-rose-300 font-semibold mb-3">
+          Prompted vs. Unprompted Cliff
+        </div>
+        <div class="font-display text-3xl font-bold text-brand-white mb-3">
+          75–95% <span class="text-brand-gray text-xl">vs.</span> <span class="text-rose-300">~4.7%</span>
+        </div>
+        <p class="font-body text-sm md:text-[15px] text-brand-light leading-[1.75] m-0">
+          Token loops score high when a human bug report already names the broken behavior (<code class="text-brand-cyan">SWE-bench</code>), yet recover only <strong class="text-brand-white">~4.7%</strong> of hidden defects on unprompted whole-repository sweeps (<code class="text-brand-cyan">SWE-sweep</code>, Literature / Reported).
+        </p>
+      </div>
+
+      <div class="glass-card p-7 md:p-8 rounded-3xl border border-brand-amber/30 bg-brand-amber/[0.03]">
+        <div class="font-mono text-[11px] tracking-[0.16em] uppercase text-brand-amber font-semibold mb-3">
+          Context Re-Read &amp; Long-Horizon Drift
+        </div>
+        <div class="font-display text-3xl font-bold text-brand-white mb-3">
+          ~85% <span class="text-brand-amber text-xl">input re-read</span>
+        </div>
+        <p class="font-body text-sm md:text-[15px] text-brand-light leading-[1.75] m-0">
+          Agentic coding burns <strong class="text-brand-white">1,000–1,200&times;</strong> chat tokens—spending <strong class="text-brand-white">~85%</strong> re-reading unchanged files (Bai et al., 2026)—while unguarded multi-turn dark agents corrupt live state <code class="text-rose-300">75.0%</code> of the time vs. <code class="text-emerald-300">0.0%</code> under CoW rollbacks.
+        </p>
+      </div>
+
+      <div class="glass-card p-7 md:p-8 rounded-3xl border border-brand-cyan/30 bg-brand-cyan/[0.03]">
+        <div class="font-mono text-[11px] tracking-[0.16em] uppercase text-brand-cyan font-semibold mb-3">
+          Legacy Maintenance &amp; Code Sovereignty
+        </div>
+        <div class="font-display text-3xl font-bold text-brand-white mb-3">
+          60–80%+ <span class="text-brand-cyan text-xl">lifecycle O&amp;M</span>
+        </div>
+        <p class="font-body text-sm md:text-[15px] text-brand-light leading-[1.75] m-0">
+          Maintaining existing and legacy codebases (<code class="text-brand-cyan">COBOL</code>, <code class="text-brand-cyan">Fortran</code>, <code class="text-brand-cyan">C</code>, <code class="text-brand-cyan">Java</code>) consumes <strong class="text-brand-white">60%–80%+</strong> of lifetime software spend and <strong class="text-brand-white">~42%</strong> of developer hours—and proprietary source cannot be streamed to third-party clouds.
+        </p>
+      </div>
+
+      <div class="glass-card p-7 md:p-8 rounded-3xl border border-emerald-400/30 bg-emerald-500/[0.03]">
+        <div class="font-mono text-[11px] tracking-[0.16em] uppercase text-emerald-300 font-semibold mb-3">
+          Sovereign Factory &amp; Epistemic Triad
+        </div>
+        <div class="font-display text-3xl font-bold text-brand-white mb-3">
+          0 / 200 <span class="text-emerald-300 text-xl">escaped mutants</span>
+        </div>
+        <p class="font-body text-sm md:text-[15px] text-brand-light leading-[1.75] m-0">
+          Uniting <strong class="text-brand-white">Research &leftrightarrow; Search &leftrightarrow; Coding</strong> behind <code class="text-brand-cyan">Spec &perp; Impl</code> gates (<code class="text-emerald-300">0/200</code> escape), typed binary AI-to-AI co-work (<code class="text-emerald-300">75,374&times;</code> lower handoff <code class="text-emerald-300">measured_j</code>), and air-gapped <code class="text-brand-cyan">G0</code> vaults keeps code sovereign and cheap.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: INTERACTIVE 4-ARCHITECTURE PIPELINE SWITCHER -->
+  <section id="pipeline-switcher" aria-labelledby="switcher-heading" class="py-24 md:py-32 px-6 md:px-12 border-t border-brand-border/50">
+    <div class="max-w-6xl mx-auto">
+      <div class="max-w-3xl mb-10">
+        <p class="section-label mb-3">02 &middot; Interactive Architecture Explorer</p>
+        <h2 id="switcher-heading" class="font-display text-2xl sm:text-4xl font-bold text-brand-white tracking-tight">
+          Inspect how the four automation pipelines process a repository task
+        </h2>
+        <p class="mt-3 font-body text-sm sm:text-base text-brand-slate leading-relaxed">
+          Tap any architecture below to compare its runtime stochastic surface area, verification spine, unprompted discovery reach, and repeat-task energy scaling.
+        </p>
+      </div>
+
+      <!-- Touch & Spatial-Headset Friendly Pill Tabs (>= 44px height) -->
+      <div class="flex flex-wrap gap-2.5 mb-8" role="tablist" aria-label="Software automation pipeline architectures">
+        {PIPELINES.map((p, i) => (
+          <button
+            type="button"
+            role="tab"
+            id={`ap-tab-${p.id}`}
+            aria-controls={`ap-panel-${p.id}`}
+            aria-selected={i === 3 ? 'true' : 'false'}
+            data-ap-select={p.id}
+            class={`ap-arch-btn min-h-[44px] px-4 sm:px-5 py-2.5 rounded-full font-mono text-xs sm:text-[13px] border cursor-pointer transition-all ${
+              i === 3
+                ? 'bg-brand-amber text-[#090b10] border-brand-amber font-bold shadow-md shadow-brand-amber/20'
+                : 'bg-white/[0.03] text-brand-light border-brand-border hover:border-brand-amber/50 hover:text-brand-white'
+            }`}
+          >
+            {p.short}
+          </button>
+        ))}
+      </div>
+
+      <!-- Panels -->
+      {PIPELINES.map((p, i) => (
+        <div
+          id={`ap-panel-${p.id}`}
+          role="tabpanel"
+          aria-labelledby={`ap-tab-${p.id}`}
+          data-ap-panel={p.id}
+          hidden={i !== 3}
+          class="glass-card p-6 sm:p-9 rounded-3xl border border-brand-border"
+        >
+          <div class="flex flex-wrap items-baseline justify-between gap-3 pb-6 border-b border-brand-border">
+            <div>
+              <div class="font-mono text-[11px] uppercase tracking-[0.15em] text-brand-amber mb-1.5">{p.tag}</div>
+              <h3 class="font-display text-xl sm:text-2xl md:text-3xl font-bold text-brand-white m-0">{p.name}</h3>
+            </div>
+            <p class="font-body text-sm text-brand-slate max-w-xl m-0">{p.goal}</p>
+          </div>
+
+          <!-- 4-Stage Visual Flow -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 my-7">
+            {p.stages.map((st) => (
+              <div class="p-4 rounded-2xl border border-brand-border bg-brand-dark/65 flex flex-col justify-between">
+                <div class="font-mono text-xs font-bold text-brand-cyan mb-2">{st.step}</div>
+                <p class="font-body text-xs sm:text-[13.5px] text-brand-light leading-relaxed m-0">{st.detail}</p>
+              </div>
+            ))}
+          </div>
+
+          <!-- 4 Evaluation Axes -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
+            <div class="p-4 rounded-2xl bg-white/[0.02] border border-brand-border/70">
+              <div class="font-mono text-[10.5px] uppercase tracking-[0.14em] text-brand-gray mb-1">Stochastic Runtime Surface</div>
+              <div class="font-body text-sm text-brand-white leading-relaxed">{p.stochasticSurface}</div>
+            </div>
+            <div class="p-4 rounded-2xl bg-white/[0.02] border border-brand-border/70">
+              <div class="font-mono text-[10.5px] uppercase tracking-[0.14em] text-brand-gray mb-1">Semantic Admission Soundness</div>
+              <div class="font-body text-sm text-brand-white leading-relaxed">{p.soundness}</div>
+            </div>
+            <div class="p-4 rounded-2xl bg-white/[0.02] border border-brand-border/70">
+              <div class="font-mono text-[10.5px] uppercase tracking-[0.14em] text-brand-gray mb-1">Unprompted Repository Discovery</div>
+              <div class="font-body text-sm text-brand-white leading-relaxed">{p.discovery}</div>
+            </div>
+            <div class="p-4 rounded-2xl bg-white/[0.02] border border-brand-border/70">
+              <div class="font-mono text-[10.5px] uppercase tracking-[0.14em] text-brand-gray mb-1">Repeat-Task Energy Scaling</div>
+              <div class="font-body text-sm text-emerald-300 leading-relaxed">{p.energy}</div>
+            </div>
+          </div>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <!-- SECTION 3 (VISUAL+): INTERACTIVE TASK-HORIZON AMORTIZATION & CONTEXT-BLOAT CALCULATOR -->
+  <section id="amortization-lab" aria-labelledby="calc-heading" class="gw-hide-in-plain py-24 md:py-32 px-6 md:px-12 border-t border-brand-border/50">
+    <div class="max-w-6xl mx-auto">
+      <div class="max-w-3xl mb-10">
+        <p class="section-label mb-3">03 &middot; Interactive Horizon &amp; Telemetry Explorer</p>
+        <h2 id="calc-heading" class="font-display text-2xl sm:text-4xl font-bold text-brand-white tracking-tight">
+          Task-horizon amortization across strictly orthogonal energy classes
+        </h2>
+        <p class="mt-3 font-body text-sm sm:text-base text-brand-slate leading-relaxed">
+          Slide the repository task horizon <code class="text-brand-cyan">N</code>, context window size, and admitted <code class="text-brand-cyan">G0</code> lookup share. Hardware current-shunt readings (<code class="text-emerald-300">measured_j</code>), processor energy counters (<code class="text-brand-cyan">reported_j</code>), and analytical token-loop models (<code class="text-brand-amber">est_j</code>) are computed in parallel and <strong class="text-brand-white">never summed across classes</strong>.
+        </p>
+      </div>
+
+      <div class="glass-card p-6 sm:p-9 rounded-3xl border border-brand-border">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-7 pb-8 border-b border-brand-border">
+          <div>
+            <div class="flex justify-between items-baseline mb-2">
+              <label for="ap-tasks" class="font-mono text-xs text-brand-light">Repository Tasks (N)</label>
+              <span id="ap-tasks-val" class="font-mono text-sm font-bold text-brand-amber">2,000</span>
+            </div>
+            <input
+              id="ap-tasks"
+              type="range"
+              min="10"
+              max="50000"
+              step="10"
+              value="2000"
+              class="w-full h-7 accent-amber-400 cursor-pointer"
+            />
+            <div class="flex justify-between font-mono text-[10.5px] text-brand-gray mt-1">
+              <span>10</span>
+              <span>25,000</span>
+              <span>50,000</span>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between items-baseline mb-2">
+              <label for="ap-ctx" class="font-mono text-xs text-brand-light">Session Context (kTok)</label>
+              <span id="ap-ctx-val" class="font-mono text-sm font-bold text-brand-cyan">80 kTok</span>
+            </div>
+            <input
+              id="ap-ctx"
+              type="range"
+              min="10"
+              max="200"
+              step="5"
+              value="80"
+              class="w-full h-7 accent-teal-400 cursor-pointer"
+            />
+            <div class="flex justify-between font-mono text-[10.5px] text-brand-gray mt-1">
+              <span>10k</span>
+              <span>~85% input re-read</span>
+              <span>200k</span>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between items-baseline mb-2">
+              <label for="ap-reuse" class="font-mono text-xs text-brand-light">Admitted G0 Coverage</label>
+              <span id="ap-reuse-val" class="font-mono text-sm font-bold text-emerald-300">90%</span>
+            </div>
+            <input
+              id="ap-reuse"
+              type="range"
+              min="10"
+              max="99"
+              step="1"
+              value="90"
+              class="w-full h-7 accent-emerald-400 cursor-pointer"
+            />
+            <div class="flex justify-between font-mono text-[10.5px] text-brand-gray mt-1">
+              <span>10% (Cold)</span>
+              <span>Zipf(0.85)</span>
+              <span>99% (Mature)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 Strictly Orthogonal Readout Cards -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mt-8">
+          <div class="p-5 rounded-2xl border border-emerald-400/35 bg-emerald-500/[0.04]">
+            <div class="font-mono text-[10.5px] uppercase tracking-[0.14em] text-emerald-300 font-bold mb-2">
+              🔌 Physical Shunt · measured_j (Thor INA3221 @ 258cbb11)
+            </div>
+            <div class="space-y-2.5 font-mono text-xs">
+              <div class="flex justify-between gap-2">
+                <span class="text-brand-slate">Cold RepoFormJepa every task:</span>
+                <span id="ap-thor-cold" class="text-rose-300 font-semibold">714.0 J</span>
+              </div>
+              <div class="flex justify-between gap-2">
+                <span class="text-brand-slate">Crystallized G0 + residual:</span>
+                <span id="ap-thor-casc" class="text-emerald-300 font-bold">71.4 J</span>
+              </div>
+              <div class="pt-2 border-t border-brand-border flex justify-between gap-2">
+                <span class="text-brand-light">Net dynamic shunt ratio:</span>
+                <span id="ap-thor-ratio" class="text-brand-amber font-bold">10.0× lower measured_j</span>
+              </div>
+            </div>
+            <p class="mt-3 font-body text-[11.5px] text-brand-gray leading-relaxed m-0">
+              Uses Jetson AGX Thor <code class="text-brand-light">TI INA3221</code> net dynamic synthesis (<code class="text-brand-light">0.357 J</code>, 0.00% drift) vs. <code class="text-brand-light">G0</code> lookup (<code class="text-brand-light">9.17 nJ</code>, 0.21% drift) + sovereign 4-artifact gate (<code class="text-brand-light">59.84 µJ</code>).
+            </p>
+          </div>
+
+          <div class="p-5 rounded-2xl border border-brand-cyan/35 bg-brand-cyan/[0.04]">
+            <div class="font-mono text-[10.5px] uppercase tracking-[0.14em] text-brand-cyan font-bold mb-2">
+              📊 Chip Counter · reported_j (Zen 5 Linux RAPL, Kits #8–#10)
+            </div>
+            <div class="space-y-2.5 font-mono text-xs">
+              <div class="flex justify-between gap-2">
+                <span class="text-brand-slate">Unmasked gate + BM25/FP32:</span>
+                <span id="ap-rapl-base" class="text-rose-300 font-semibold">112.6 J</span>
+              </div>
+              <div class="flex justify-between gap-2">
+                <span class="text-brand-slate">Arm D Mask + Morphic Basin:</span>
+                <span id="ap-rapl-opt" class="text-brand-cyan font-bold">2.60 J</span>
+              </div>
+              <div class="pt-2 border-t border-brand-border flex justify-between gap-2">
+                <span class="text-brand-light">On-chip counter ratio:</span>
+                <span id="ap-rapl-ratio" class="text-brand-amber font-bold">43.3× lower reported_j</span>
+              </div>
+            </div>
+            <p class="mt-3 font-body text-[11.5px] text-brand-gray leading-relaxed m-0">
+              Combines Kit #8 Arm D <code class="text-brand-light">Spec &perp; Impl</code> + CFG mask (<code class="text-brand-light">1,223.7 µJ</code> vs. <code class="text-brand-light">55,337 µJ</code>) and Kit #10 <code class="text-brand-light">JouleDB</code> morphic distinction (<code class="text-brand-light">74.90 µJ</code> vs. <code class="text-brand-light">965.5 µJ</code>).
+            </p>
+          </div>
+
+          <div class="p-5 rounded-2xl border border-brand-amber/35 bg-brand-amber/[0.04]">
+            <div class="font-mono text-[10.5px] uppercase tracking-[0.14em] text-brand-amber font-bold mb-2">
+              ⚡ Analytical Token Trajectory · est_j (Never Summed)
+            </div>
+            <div class="space-y-2.5 font-mono text-xs">
+              <div class="flex justify-between gap-2">
+                <span class="text-brand-slate">Re-read static tokens (85%):</span>
+                <span id="ap-tok-waste" class="text-rose-300 font-semibold">136.0M tok</span>
+              </div>
+              <div class="flex justify-between gap-2">
+                <span class="text-brand-slate">Stateless loop analytical:</span>
+                <span id="ap-est-loop" class="text-brand-amber font-semibold">17.28 MJ (est_j)</span>
+              </div>
+              <div class="pt-2 border-t border-brand-border flex justify-between gap-2">
+                <span class="text-brand-light">Residual-only analytical:</span>
+                <span id="ap-est-casc" class="text-emerald-300 font-bold">1.73 MJ (est_j)</span>
+              </div>
+            </div>
+            <p class="mt-3 font-body text-[11.5px] text-brand-gray leading-relaxed m-0">
+              Analytical model scaling session context relative to median text prompt (<code class="text-brand-light">864 J</code> per ~8 kTok equivalent, Literature / Projection); strictly isolated from hardware rails.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Data Figures Preview -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mt-10">
+        <figure class="glass-card p-5 rounded-3xl border border-brand-border m-0">
+          <img
+            src="/figures/software-automation-pipelines/pipeline-taxonomy.svg"
+            alt="Four software automation pipeline architectures compared across stochastic runtime surface, verification spine, and repeat-task energy."
+            loading="lazy"
+            class="w-full h-auto rounded-xl"
+          />
+          <figcaption class="mt-3 font-mono text-xs text-brand-slate">
+            Figure 1 &middot; Four pipeline families from unconstrained token loops to deterministic <code class="text-brand-cyan">Form</code> + 6-Gear cascades.
+          </figcaption>
+        </figure>
+        <figure class="glass-card p-5 rounded-3xl border border-brand-border m-0">
+          <img
+            src="/figures/software-automation-pipelines/amortization-and-gap.svg"
+            alt="Prompted SWE-bench saturation vs. unprompted SWE-sweep 4.7% discovery cliff and cumulative task-horizon joule amortization."
+            loading="lazy"
+            class="w-full h-auto rounded-xl"
+          />
+          <figcaption class="mt-3 font-mono text-xs text-brand-slate">
+            Figure 2 &middot; Prompted vs. unprompted discovery cliff and task-horizon dynamic <code class="text-emerald-300">measured_j</code> amortization.
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4 (VISUAL+): FOUR STRUCTURAL LEVERAGE POINTS -->
+  <section aria-labelledby="leverage-heading" class="gw-hide-in-plain py-24 md:py-32 px-6 md:px-12 border-t border-brand-border/50">
+    <div class="max-w-6xl mx-auto">
+      <div class="max-w-3xl mb-12">
+        <p class="section-label mb-3">04 &middot; Four Structural Leverage Points</p>
+        <h2 id="leverage-heading" class="font-display text-2xl sm:text-4xl font-bold text-brand-white tracking-tight">
+          Where deterministic structure replaces brute-force token volume
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        {LEVERAGE_POINTS.map((lp) => (
+          <article class="glass-card p-7 sm:p-8 rounded-3xl border border-brand-border flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                <span class="font-mono text-xs font-bold text-brand-amber">LEVERAGE {lp.num}</span>
+                <span class="font-mono text-[11px] px-3 py-1 rounded-full border border-brand-border text-brand-cyan">{lp.badge}</span>
+              </div>
+              <h3 class="font-display text-xl sm:text-2xl font-bold text-brand-white mb-3">{lp.title}</h3>
+              <p class="font-body text-sm sm:text-[15px] text-brand-light leading-[1.75] mb-4">{lp.plain}</p>
+              <div class="p-4 rounded-2xl bg-brand-dark/70 border border-brand-border/80 font-mono text-xs text-brand-slate leading-relaxed">
+                {lp.receipt}
+              </div>
+            </div>
+            <div class="mt-6 pt-4 border-t border-brand-border/60 flex flex-wrap gap-4 font-mono text-xs">
+              {lp.links.map((lnk) => (
+                <a href={lnk.href} class="min-h-[38px] inline-flex items-center text-brand-amber no-underline hover:underline font-semibold">
+                  {lnk.label}
+                </a>
+              ))}
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4B (VISUAL+): SOFTWARE FACTORY, AI-TO-AI CO-WORK, DARK AGENTS, LEGACY & SOVEREIGN LIFECYCLE -->
+  <section id="factory-lifecycle" aria-labelledby="factory-heading" class="gw-hide-in-plain py-24 md:py-32 px-6 md:px-12 border-t border-brand-border/50">
+    <div class="max-w-6xl mx-auto space-y-16">
+      <div class="max-w-3xl">
+        <p class="section-label mb-3">05 &middot; Industrial Scale, Sovereignty &amp; Full Lifecycle</p>
+        <h2 id="factory-heading" class="font-display text-2xl sm:text-4xl font-bold text-brand-white tracking-tight">
+          Software factories, AI-to-AI co-work, dark long-horizon agents, and sovereign legacy maintenance
+        </h2>
+        <p class="mt-3 font-body text-sm sm:text-base text-brand-slate leading-relaxed">
+          Real engineering organizations do not just autocomplete greenfield functions: they run multi-station build factories, coordinate specialist agents, maintain multi-decade legacy codebases (<code class="text-brand-cyan">60%–80%+</code> of lifecycle spend), and keep proprietary repositories strictly inside sovereign boundaries.
+        </p>
+      </div>
+
+      <!-- 4 System Pillars: Software Factory, AI-to-AI Co-Work, Dark Agents, Research-Search-Coding Triad -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <article class="glass-card p-7 rounded-3xl border border-brand-amber/30">
+          <div class="font-mono text-[11px] uppercase tracking-[0.15em] text-brand-amber font-semibold mb-2">
+            Lights-Out Software Factory (McIlroy 1968 → 2026)
+          </div>
+          <h3 class="font-display text-xl font-bold text-brand-white mb-3">Gate-first station control beats p<sup>K</sup> drift</h3>
+          <p class="font-body text-sm text-brand-light leading-[1.75] m-0">
+            An un-gated <code class="text-brand-cyan">K = 100</code>-station token factory at 98% per-step accuracy yields only <code class="text-rose-300">13.3%</code> defect-free output (<code class="text-rose-300">0.98<sup>100</sup></code>). Placing <code class="text-brand-cyan">Spec &perp; Impl</code> + 100% AST Mutant Kill (<code class="text-emerald-300">0/200</code> escape) + <code class="text-brand-cyan">1.04 µs wasm_gate_m3</code> at every station aborts bad diffs locally and crystallizes sub-assemblies into <code class="text-brand-cyan">G0</code> (<code class="text-emerald-300">9.17 nJ</code> net dynamic <code class="text-emerald-300">measured_j</code>).
+          </p>
+        </article>
+
+        <article class="glass-card p-7 rounded-3xl border border-brand-cyan/30">
+          <div class="font-mono text-[11px] uppercase tracking-[0.15em] text-brand-cyan font-semibold mb-2">
+            AI-to-AI Co-Work &middot; Typed Binary Quorum
+          </div>
+          <h3 class="font-display text-xl font-bold text-brand-white mb-3">Replace UTF-8 chat chatter with 128–579 B envelopes</h3>
+          <p class="font-body text-sm text-brand-light leading-[1.75] m-0">
+            Exchanging verbose Markdown/JSON across agent swarms multiplies re-tokenization energy (<a href="/papers/ai-reads-human/" class="text-brand-cyan hover:underline">34-workload benchmark</a>) and correlated hallucinations. Typed binary <code class="text-brand-cyan">FlatBuffers</code> (<code class="text-brand-cyan">0.65 µs</code>), <code class="text-brand-cyan">WAI1</code> (<code class="text-brand-cyan">128 B</code>), and <code class="text-brand-cyan">COSE_Sign1</code> ratchets hit <strong class="text-emerald-300">98/100 vs. &le;49/100 solo</strong> on 10-camp <code class="text-brand-cyan">DES-10</code> at <strong class="text-emerald-300">75,374&times; lower Thor <code class="text-brand-cyan">measured_j</code> handoffs</strong>.
+          </p>
+        </article>
+
+        <article class="glass-card p-7 rounded-3xl border border-emerald-400/30">
+          <div class="font-mono text-[11px] uppercase tracking-[0.15em] text-emerald-300 font-semibold mb-2">
+            Dark Long-Working Autonomous &amp; Coding Agents
+          </div>
+          <h3 class="font-display text-xl font-bold text-brand-white mb-3">Multi-day survival without state corruption</h3>
+          <p class="font-body text-sm text-brand-light leading-[1.75] m-0">
+            Unattended token loops suffer context rot (<code class="text-rose-300">93.75%</code> micro-LLM prefix poisoning vs. <code class="text-emerald-300">0.00%</code> <code class="text-brand-cyan">Wearable-MoL</code>) and <code class="text-rose-300">75.0%</code> live sandbox corruption on stateful <code class="text-brand-cyan">MCPMark</code> CRUD tasks. Append-only <code class="text-brand-cyan">SHA-256</code> logs <code class="text-brand-cyan">D</code> + CoW rollbacks + <code class="text-brand-cyan">LUT6</code> dedup hold corruption at <strong class="text-emerald-300">0.00%</strong> and survive <strong class="text-emerald-300">1,000/1,000 BALROG steps</strong> (<code class="text-brand-cyan">99.82%</code> LUT6 share).
+          </p>
+        </article>
+
+        <article class="glass-card p-7 rounded-3xl border border-brand-amber/30">
+          <div class="font-mono text-[11px] uppercase tracking-[0.15em] text-brand-amber font-semibold mb-2">
+            The Epistemic Triad &middot; Research &leftrightarrow; Search &leftrightarrow; Coding
+          </div>
+          <h3 class="font-display text-xl font-bold text-brand-white mb-3">Prior art, morphic memory, and synthesis in one loop</h3>
+          <p class="font-body text-sm text-brand-light leading-[1.75] m-0">
+            <strong class="text-brand-white">Research</strong> (<code class="text-brand-cyan">Scholar Commons</code> 271k+ ideas §6 pre-check) feeds <strong class="text-brand-white">Search</strong> (<code class="text-brand-cyan">JouleDB</code> 10,240-bit morphic basins at <code class="text-emerald-300">74.90 µJ/distinction</code> <code class="text-brand-cyan">reported_j</code>, <code class="text-emerald-300">37.3&times;</code> smaller than BM25+FP32, <code class="text-brand-cyan">128/128</code> contradictions kept + De Bruijn code index), which drives <strong class="text-brand-white">Coding</strong> (<code class="text-brand-cyan">/constellation/</code> + <code class="text-brand-cyan">RCE</code>) and signs receipts back into Search.
+          </p>
+        </article>
+      </div>
+
+      <!-- Legacy Maintenance Ledger + Sovereign Code Governance -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <div class="glass-card p-7 rounded-3xl border border-brand-border">
+          <div class="font-mono text-[11px] uppercase tracking-[0.15em] text-brand-cyan font-semibold mb-2">
+            Global Enterprise Legacy Maintenance Ledger
+          </div>
+          <h3 class="font-display text-xl font-bold text-brand-white mb-3">
+            Where global software expense &amp; engineering hours actually go
+          </h3>
+          <ul class="m-0 pl-5 space-y-2.5 font-body text-sm text-brand-light leading-relaxed list-disc">
+            <li><strong class="text-brand-white">60%–80%+ post-release O&amp;M share:</strong> Longitudinal lifecycle audits (Lehman 1980; Erlikh 2000; <code class="text-brand-cyan">ISO/IEC 14764</code>) show greenfield coding is the minority of lifetime software cost (Literature / Reported).</li>
+            <li><strong class="text-brand-white">&gt;75%–80% federal IT O&amp;M (<code class="text-brand-cyan">GAO-19-471</code>):</strong> U.S. federal audits document the vast majority of ~$90B+/yr IT spend maintaining aging <code class="text-brand-cyan">COBOL</code>, <code class="text-brand-cyan">Fortran</code>, <code class="text-brand-cyan">PL/I</code>, <code class="text-brand-cyan">Ada</code>, and <code class="text-brand-cyan">RPG</code> estates (Filed audit).</li>
+            <li><strong class="text-brand-white">~42% of developer workweeks (17.3 hrs/wk) &amp; $2.41T/yr quality drag:</strong> Spent servicing technical debt and bad code (Stripe survey; CISQ U.S. estimate).</li>
+            <li><strong class="text-emerald-300">Constellation legacy bridge:</strong> <a href="/constellation/" class="text-brand-cyan hover:underline">/constellation/</a> ingests active grammars for <code class="text-brand-cyan">COBOL</code>, <code class="text-brand-cyan">Fortran</code>, <code class="text-brand-cyan">Ada</code>, <code class="text-brand-cyan">Pascal</code>, <code class="text-brand-cyan">Verilog</code>, <code class="text-brand-cyan">VHDL</code>, and <code class="text-brand-cyan">Mercury HLDS</code> onto the exact same <code class="text-brand-cyan">131</code> universal constructs as <code class="text-brand-cyan">Rust</code> and <code class="text-brand-cyan">Python</code>.</li>
+          </ul>
+        </div>
+
+        <div class="glass-card p-7 rounded-3xl border border-emerald-400/30 bg-emerald-500/[0.03]">
+          <div class="font-mono text-[11px] uppercase tracking-[0.15em] text-emerald-300 font-semibold mb-2">
+            Keeping Proprietary Code 100% Sovereign
+          </div>
+          <h3 class="font-display text-xl font-bold text-brand-white mb-3">
+            Zero cloud exfiltration, air-gapped synthesis &amp; proof-only audit
+          </h3>
+          <ul class="m-0 pl-5 space-y-2.5 font-body text-sm text-brand-light leading-relaxed list-disc">
+            <li><strong class="text-brand-white">0 bytes outbound source egress:</strong> <code class="text-brand-cyan">G0–G4</code> (<code class="text-brand-cyan">DNULLMM1</code>, <code class="text-brand-cyan">RCE-VC</code>, <code class="text-brand-cyan">Z3/egg</code>, <code class="text-brand-cyan">FormJEPA</code> 8.42M world model, and local packed-integer models) run 100% on-premises or air-gapped.</li>
+            <li><strong class="text-brand-white">Zero-source federated learning (<code class="text-brand-cyan">@ 258cbb11</code>):</strong> 4-node heterogeneous <code class="text-brand-cyan">FedAvg</code> (<code class="text-emerald-300">23.99/24.0</code> effective rank) trains across internal teams without sharing raw code or identifiers.</li>
+            <li><strong class="text-brand-white">Zero-LLVM 4-ISA &amp; <code class="text-brand-cyan">seL4</code> containment:</strong> Native <code class="text-brand-cyan">x86-64</code>, <code class="text-brand-cyan">ARM64</code>, <code class="text-brand-cyan">RV64IM ELF64</code>, <code class="text-brand-cyan">wasm32</code> + license-free <code class="text-brand-cyan">openXC7</code> RTL inside 26-PD <code class="text-brand-cyan">JouleOS H56</code> &amp; <code class="text-brand-cyan">CapSandbox</code>.</li>
+            <li><strong class="text-emerald-300">Source-private compliance proofs:</strong> Export <code class="text-brand-cyan">RFC 9052 COSE_Sign1</code> &amp; post-quantum <code class="text-brand-cyan">JCR-1 v1.2</code> (<code class="text-brand-cyan">ML-DSA-44 + Ed25519</code>) receipts proving gate passage without revealing source code.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Figure 3 -->
+      <figure class="glass-card p-5 sm:p-6 rounded-3xl border border-brand-border m-0">
+        <img
+          src="/figures/software-automation-pipelines/factory-lifecycle-sovereignty.svg"
+          alt="Sovereign Gate-First Software Factory, Research-Search-Coding Epistemic Triad, AI-to-AI Binary Co-Work, and Eight-Stage Lifecycle."
+          loading="lazy"
+          class="w-full h-auto rounded-xl"
+        />
+        <figcaption class="mt-3 font-mono text-xs text-brand-slate">
+          Figure 3 &middot; Sovereign gate-first software factory uniting the Research&ndash;Search&ndash;Coding triad, typed binary AI-to-AI co-work, legacy grammar lifting, and air-gapped 8-stage lifecycle crystallization.
+        </figcaption>
+      </figure>
+
+      <!-- Interactive 8-Stage Software Lifecycle Switcher -->
+      <div class="glass-card p-6 sm:p-9 rounded-3xl border border-brand-border">
+        <div class="mb-6">
+          <div class="font-mono text-[11px] uppercase tracking-[0.15em] text-brand-amber mb-1.5">
+            Interactive 8-Stage Lifecycle Inspector
+          </div>
+          <h3 class="font-display text-xl sm:text-2xl font-bold text-brand-white m-0">
+            Step through every stage from Research &amp; Spec to Dark Maintenance &amp; Crystallization
+          </h3>
+        </div>
+
+        <div class="flex flex-wrap gap-2 mb-6" role="tablist" aria-label="Eight software lifecycle stages">
+          {LIFECYCLE_STAGES.map((st, idx) => (
+            <button
+              type="button"
+              role="tab"
+              aria-selected={idx === 6 ? 'true' : 'false'}
+              data-lc-select={st.id}
+              class={`ap-lc-btn min-h-[42px] px-3.5 py-2 rounded-full font-mono text-xs border cursor-pointer transition-all ${
+                idx === 6
+                  ? 'bg-brand-cyan text-[#090b10] border-brand-cyan font-bold'
+                  : 'bg-white/[0.03] text-brand-light border-brand-border hover:border-brand-cyan/50 hover:text-brand-white'
+              }`}
+            >
+              {st.short}
+            </button>
+          ))}
+        </div>
+
+        {LIFECYCLE_STAGES.map((st, idx) => (
+          <div data-lc-panel={st.id} hidden={idx !== 6} class="space-y-4">
+            <h4 class="font-display text-lg sm:text-xl font-bold text-brand-white m-0">{st.title}</h4>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div class="p-4 rounded-2xl border border-rose-400/25 bg-rose-500/[0.04]">
+                <div class="font-mono text-[10.5px] uppercase tracking-[0.14em] text-rose-300 font-semibold mb-1.5">
+                  Unconstrained Token Loop ("AI Coding")
+                </div>
+                <p class="font-body text-sm text-brand-light leading-relaxed m-0">{st.tokenMode}</p>
+              </div>
+              <div class="p-4 rounded-2xl border border-emerald-400/30 bg-emerald-500/[0.04]">
+                <div class="font-mono text-[10.5px] uppercase tracking-[0.14em] text-emerald-300 font-semibold mb-1.5">
+                  Sovereign Gate-First Factory (Constellation + RCE + JouleDB)
+                </div>
+                <p class="font-body text-sm text-brand-white leading-relaxed m-0">{st.sovereignMode}</p>
+              </div>
+            </div>
+            <div class="p-3.5 rounded-xl bg-brand-dark/75 border border-brand-border font-mono text-xs text-brand-amber">
+              Audited receipt: {st.receipt}
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5 (BUILDER / FORMAL): 5-LAYER TAXONOMY, INFRASTRUCTURE MATRIX & FALSIFIERS -->
+  <section aria-labelledby="taxonomy-heading" class="gw-builder-only py-24 md:py-32 px-6 md:px-12 border-t border-brand-border/50">
+    <div class="max-w-6xl mx-auto space-y-16">
+      <div>
+        <p class="section-label mb-3">06 &middot; Five-Layer Pipeline Taxonomy Matrix</p>
+        <h2 id="taxonomy-heading" class="font-display text-2xl sm:text-4xl font-bold text-brand-white tracking-tight mb-6">
+          Side-by-side specification across all five architectural axes
+        </h2>
+        <div class="overflow-x-auto rounded-2xl border border-brand-border bg-brand-dark/60">
+          <table class="w-full text-left border-collapse min-w-[760px] font-body text-xs sm:text-sm">
+            <thead>
+              <tr class="border-b border-brand-border bg-white/[0.03] font-mono text-[11px] uppercase tracking-wider text-brand-amber">
+                <th class="p-4">Axis</th>
+                <th class="p-4">1 &middot; Token Loop</th>
+                <th class="p-4">2 &middot; Pure Symbolic</th>
+                <th class="p-4">3 &middot; Neuro-Symbolic Hybrid</th>
+                <th class="p-4 text-emerald-300">4 &middot; Form + Constellation 6-Gear</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-brand-border/60 text-brand-light">
+              {TAXONOMY_ROWS.map((row) => (
+                <tr>
+                  <td class="p-4 font-mono text-xs font-bold text-brand-white whitespace-nowrap">{row[0]}</td>
+                  <td class="p-4 text-brand-slate">{row[1]}</td>
+                  <td class="p-4 text-brand-slate">{row[2]}</td>
+                  <td class="p-4 text-brand-slate">{row[3]}</td>
+                  <td class="p-4 text-emerald-200/95">{row[4]}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div>
+        <p class="section-label mb-3">07 &middot; Pathway Infrastructure Requirements Matrix</p>
+        <h3 class="font-display text-xl sm:text-3xl font-bold text-brand-white tracking-tight mb-6">
+          Silicon, memory, network residency, power, and licensing across four pathways
+        </h3>
+        <div class="overflow-x-auto rounded-2xl border border-brand-border bg-brand-dark/60">
+          <table class="w-full text-left border-collapse min-w-[820px] font-body text-xs sm:text-sm">
+            <thead>
+              <tr class="border-b border-brand-border bg-white/[0.03] font-mono text-[11px] uppercase tracking-wider text-brand-cyan">
+                <th class="p-4">Dimension</th>
+                <th class="p-4">Pathway A &middot; Cloud Token Factory</th>
+                <th class="p-4">Pathway B &middot; On-Prem GPU Cluster</th>
+                <th class="p-4">Pathway C &middot; Symbolic / LST Farm</th>
+                <th class="p-4 text-emerald-300">Pathway D &middot; Sovereign 6-Gear Factory</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-brand-border/60 text-brand-light">
+              {INFRA_ROWS.map((row) => (
+                <tr>
+                  <td class="p-4 font-mono text-xs font-bold text-brand-white whitespace-nowrap">{row[0]}</td>
+                  <td class="p-4 text-brand-slate">{row[1]}</td>
+                  <td class="p-4 text-brand-slate">{row[2]}</td>
+                  <td class="p-4 text-brand-slate">{row[3]}</td>
+                  <td class="p-4 text-emerald-200/95">{row[4]}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div>
+        <p class="section-label mb-3">08 &middot; Registered Falsification Criteria (SAP-F1 to SAP-F8)</p>
+        <h3 class="font-display text-xl sm:text-3xl font-bold text-brand-white tracking-tight mb-6">
+          How to refute or bound every claim in this bridge
+        </h3>
+        <div class="overflow-x-auto rounded-2xl border border-brand-border bg-brand-dark/60">
+          <table class="w-full text-left border-collapse min-w-[680px] font-body text-xs sm:text-sm">
+            <thead>
+              <tr class="border-b border-brand-border bg-white/[0.03] font-mono text-[11px] uppercase tracking-wider text-brand-amber">
+                <th class="p-4">Falsifier</th>
+                <th class="p-4">Refutation Condition</th>
+                <th class="p-4">Current Status &amp; Open Boundary</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-brand-border/60 text-brand-light">
+              {FALSIFIERS.map((f) => (
+                <tr>
+                  <td class="p-4 font-mono text-xs font-bold text-brand-cyan whitespace-nowrap">{f[0]}</td>
+                  <td class="p-4 text-brand-slate">{f[1]}</td>
+                  <td class="p-4 text-brand-light">{f[2]}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOTTOM BRIDGE STRIP -->
+  <section class="py-20 px-6 md:px-12 border-t border-brand-border/60 bg-white/[0.015]">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+      <div>
+        <div class="font-mono text-[11px] uppercase tracking-[0.16em] text-brand-amber mb-2">Continue Across the Bridge</div>
+        <h2 class="font-display text-xl sm:text-2xl font-bold text-brand-white m-0">
+          Inspect the formal paper, browse all 12,117 languages, or run the 10 Apache-2.0 kits
+        </h2>
+      </div>
+      <div class="flex flex-wrap gap-3">
+        <a href="/papers/software-automation-pipelines/" class="min-h-[42px] inline-flex items-center font-mono text-xs font-semibold px-5 py-2.5 rounded-full bg-brand-amber text-[#090b10] no-underline hover:bg-brand-gold">
+          Full Paper &amp; PDF →
+        </a>
+        <a href="/constellation/" class="min-h-[42px] inline-flex items-center font-mono text-xs px-5 py-2.5 rounded-full border border-brand-cyan/45 text-brand-cyan no-underline hover:bg-brand-cyan/10">
+          /constellation/ →
+        </a>
+        <a href="/standards/" class="min-h-[42px] inline-flex items-center font-mono text-xs px-5 py-2.5 rounded-full border border-brand-border text-brand-light no-underline hover:text-brand-white">
+          /standards/ →
+        </a>
+        <a href="/replication/" class="min-h-[42px] inline-flex items-center font-mono text-xs px-5 py-2.5 rounded-full border border-emerald-400/45 text-emerald-300 no-underline hover:bg-emerald-500/10">
+          10 Replication Kits →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <script is:inline>
+    (function () {
+      // 1. 4-Architecture Pipeline Switcher
+      var btns = document.querySelectorAll('[data-ap-select]');
+      var panels = document.querySelectorAll('[data-ap-panel]');
+      btns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var target = btn.getAttribute('data-ap-select');
+          btns.forEach(function (b) {
+            var on = b.getAttribute('data-ap-select') === target;
+            b.setAttribute('aria-selected', String(on));
+            b.className =
+              'ap-arch-btn min-h-[44px] px-4 sm:px-5 py-2.5 rounded-full font-mono text-xs sm:text-[13px] border cursor-pointer transition-all ' +
+              (on
+                ? 'bg-brand-amber text-[#090b10] border-brand-amber font-bold shadow-md shadow-brand-amber/20'
+                : 'bg-white/[0.03] text-brand-light border-brand-border hover:border-brand-amber/50 hover:text-brand-white');
+          });
+          panels.forEach(function (p) {
+            p.hidden = p.getAttribute('data-ap-panel') !== target;
+          });
+        });
+      });
+
+      // 1B. 8-Stage Lifecycle Switcher
+      var lcBtns = document.querySelectorAll('[data-lc-select]');
+      var lcPanels = document.querySelectorAll('[data-lc-panel]');
+      lcBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var target = btn.getAttribute('data-lc-select');
+          lcBtns.forEach(function (b) {
+            var on = b.getAttribute('data-lc-select') === target;
+            b.setAttribute('aria-selected', String(on));
+            b.className =
+              'ap-lc-btn min-h-[42px] px-3.5 py-2 rounded-full font-mono text-xs border cursor-pointer transition-all ' +
+              (on
+                ? 'bg-brand-cyan text-[#090b10] border-brand-cyan font-bold'
+                : 'bg-white/[0.03] text-brand-light border-brand-border hover:border-brand-cyan/50 hover:text-brand-white');
+          });
+          lcPanels.forEach(function (p) {
+            p.hidden = p.getAttribute('data-lc-panel') !== target;
+          });
+        });
+      });
+
+      // 2. Orthogonal Task-Horizon Amortization Calculator
+      var elTasks = document.getElementById('ap-tasks');
+      var elCtx = document.getElementById('ap-ctx');
+      var elReuse = document.getElementById('ap-reuse');
+      function fmtJ(j) {
+        if (j >= 1e6) return (j / 1e6).toFixed(2) + ' MJ';
+        if (j >= 1e3) return (j / 1e3).toFixed(2) + ' kJ';
+        if (j >= 1) return j.toFixed(2) + ' J';
+        return (j * 1e3).toFixed(2) + ' mJ';
+      }
+      function fmtTok(t) {
+        if (t >= 1e9) return (t / 1e9).toFixed(2) + 'B tok';
+        if (t >= 1e6) return (t / 1e6).toFixed(1) + 'M tok';
+        return Math.round(t / 1e3) + 'k tok';
+      }
+      function updateCalc() {
+        if (!elTasks || !elCtx || !elReuse) return;
+        var N = Number(elTasks.value) || 2000;
+        var ctxK = Number(elCtx.value) || 80;
+        var reusePct = Number(elReuse.value) || 90;
+        var f = reusePct / 100;
+
+        document.getElementById('ap-tasks-val').textContent = N.toLocaleString();
+        document.getElementById('ap-ctx-val').textContent = ctxK + ' kTok';
+        document.getElementById('ap-reuse-val').textContent = reusePct + '%';
+
+        // Physical Shunt measured_j (Thor INA3221 net dynamic @ 258cbb11)
+        var jColdSynth = 0.357;
+        var jG0 = 9.17e-9;
+        var jGateCompile = 59.84e-6;
+        var thorColdTotal = N * (jColdSynth + jGateCompile);
+        var thorCascTotal = N * (f * jG0 + (1 - f) * (jColdSynth + jGateCompile));
+        var thorRatio = thorColdTotal / Math.max(thorCascTotal, 1e-12);
+        document.getElementById('ap-thor-cold').textContent = fmtJ(thorColdTotal);
+        document.getElementById('ap-thor-casc').textContent = fmtJ(thorCascTotal);
+        document.getElementById('ap-thor-ratio').textContent = thorRatio.toFixed(1) + '× lower measured_j';
+
+        // Linux RAPL reported_j (Kit #8 Arm D + Kit #10 Morphic Basin)
+        var raplBase = N * (0.055337 + 0.0009655);
+        var raplOpt = N * (0.0012237 + 0.0000749);
+        var raplRatio = raplBase / Math.max(raplOpt, 1e-12);
+        document.getElementById('ap-rapl-base').textContent = fmtJ(raplBase);
+        document.getElementById('ap-rapl-opt').textContent = fmtJ(raplOpt);
+        document.getElementById('ap-rapl-ratio').textContent = raplRatio.toFixed(1) + '× lower reported_j';
+
+        // Analytical est_j (never summed with hardware rails)
+        var rereadTokens = N * ctxK * 1000 * 0.85;
+        var jPerTaskEst = 864 * (ctxK / 8);
+        var estLoop = N * jPerTaskEst;
+        var estCasc = N * ((1 - f) * jPerTaskEst + f * 1e-6);
+        document.getElementById('ap-tok-waste').textContent = fmtTok(rereadTokens);
+        document.getElementById('ap-est-loop').textContent = fmtJ(estLoop) + ' (est_j)';
+        document.getElementById('ap-est-casc').textContent = fmtJ(estCasc) + ' (est_j)';
+      }
+      [elTasks, elCtx, elReuse].forEach(function (el) {
+        if (el) el.addEventListener('input', updateCalc);
+      });
+      updateCalc();
+
+      // 3. Living 2D Pipeline Lattice Hero Canvas (Offscreen-Paused, Reduced-Motion Safe)
+      var cv = document.getElementById('ap-hero-canvas');
+      if (cv && cv.getContext && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        var ctx = cv.getContext('2d');
+        var raf = 0;
+        var running = false;
+        var particles = [];
+        for (var i = 0; i < 34; i++) {
+          particles.push({
+            x: Math.random(),
+            y: 0.18 + Math.random() * 0.64,
+            v: 0.0009 + Math.random() * 0.0014,
+            lane: i % 4,
+          });
+        }
+        function resize() {
+          var rect = cv.getBoundingClientRect();
+          var dpr = Math.min(2, window.devicePixelRatio || 1);
+          cv.width = Math.max(1, Math.floor(rect.width * dpr));
+          cv.height = Math.max(1, Math.floor(rect.height * dpr));
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+        function step() {
+          if (!running) return;
+          var w = cv.clientWidth || 800;
+          var h = cv.clientHeight || 500;
+          ctx.clearRect(0, 0, w, h);
+          var gateX = w * 0.56;
+          ctx.strokeStyle = 'rgba(245, 158, 11, 0.22)';
+          ctx.lineWidth = 1.2;
+          ctx.beginPath();
+          ctx.moveTo(gateX, h * 0.14);
+          ctx.lineTo(gateX, h * 0.86);
+          ctx.stroke();
+
+          for (var i = 0; i < particles.length; i++) {
+            var p = particles[i];
+            p.x += p.v;
+            if (p.x > 1.04) p.x = -0.04;
+            var px = p.x * w;
+            var crystallized = px >= gateX;
+            var targetY = h * (0.28 + p.lane * 0.14);
+            var py = crystallized ? targetY : p.y * h + Math.sin(px * 0.02 + i) * 10;
+            ctx.beginPath();
+            ctx.arc(px, py, crystallized ? 2.6 : 1.9, 0, Math.PI * 2);
+            ctx.fillStyle = crystallized ? 'rgba(0, 212, 170, 0.52)' : 'rgba(245, 158, 11, 0.34)';
+            ctx.fill();
+          }
+          raf = requestAnimationFrame(step);
+        }
+        resize();
+        window.addEventListener('resize', resize);
+        var io = new IntersectionObserver(function (entries) {
+          var vis = entries.some(function (e) { return e.isIntersecting; });
+          if (vis && !running) {
+            running = true;
+            raf = requestAnimationFrame(step);
+          } else if (!vis && running) {
+            running = false;
+            cancelAnimationFrame(raf);
+          }
+        });
+        io.observe(cv);
+      }
+    })();
+  </script>
+</Layout>

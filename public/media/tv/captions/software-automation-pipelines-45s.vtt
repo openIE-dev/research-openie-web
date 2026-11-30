@@ -1,0 +1,58 @@
+WEBVTT
+NOTE OpenIE Research TV v3.3 — software-automation-pipelines (45s) Narrator Devon
+
+1
+00:00:00.240 --> 00:00:06.195
+First, automating software creation and upkeep is the engineering goal, while neural models,
+
+2
+00:00:06.195 --> 00:00:12.085
+formal solvers, and exact state machines are substrate choices rather than the goal itself.
+
+3
+00:00:12.425 --> 00:00:20.552
+Second, autoregressive token loops inflate code volume over a thousandfold with eighty-five percent input-context overhead,
+
+4
+00:00:20.552 --> 00:00:27.225
+saturating prompted benchmarks while finding only four point seven percent of unprompted hidden bugs.
+
+5
+00:00:27.565 --> 00:00:33.676
+Third, shrinking the stochastic surface into canonical program forms, isolated mutant gates,
+
+6
+00:00:33.676 --> 00:00:42.378
+lookup cascades, and signed seventy-four-point-nine microjoule memory receipts locks execution across four processor architectures.
+
+7
+00:00:42.718 --> 00:00:48.482
+Re-generating syntax and types token by token forever treats deterministic rules
+
+8
+00:00:48.482 --> 00:00:54.534
+as probability guesses. Surviving pipelines use statistical models only to translate
+
+9
+00:00:54.534 --> 00:00:59.650
+noisy human intent, then hand execution to exact compilers and solvers.
+
+10
+00:00:59.990 --> 00:01:05.313
+Without a human pointing to the fault, unprompted repository sweeps drop
+
+11
+00:01:05.313 --> 00:01:10.265
+to four point seven percent, while shared-context tests miss 199 of
+
+12
+00:01:10.265 --> 00:01:16.253
+200 mutants. Context-orthogonal mutant gates drop escapes to zero of two hundred.
+
+13
+00:01:16.593 --> 00:01:23.167
+Two hundred seventy grammars lift code into Reality Code Engine Gears G0 through G5,
+
+14
+00:01:23.167 --> 00:01:34.202
+lut-adapt three point seven closes all 183 ARC-AGI-3 levels, and Scholar times JouleDB seals seventy-four-point-nine microjoule distinctions.

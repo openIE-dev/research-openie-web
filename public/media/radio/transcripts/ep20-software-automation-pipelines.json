@@ -1,0 +1,416 @@
+{
+  "id": "ep20-software-automation-pipelines",
+  "number": 20,
+  "title": "Ep 20 · Software Development & Maintenance Automation Pipelines: Goal First, Substrate as Choice, 100% ARC-AGI-3 v3.7 & Price-Per-Distinction",
+  "subtitle": "Elena, Marcus, Claire, and Liam examine why software automation is the goal while intelligence substrates are engineering choices, auditing the 99% SWE-bench vs 4.7% SWE-sweep gap, 270-grammar Constellation + RCE Form G0-G5, lut-adapt v3.7 183/183 ARC-AGI-3 & 168.31 MB enwik9, and Scholar × JouleDB 74.90 µJ/distinction COSE_Sign1 receipts",
+  "summary": "Elena, Marcus, Claire, and Liam audit OpenIE Study #32 (/papers/software-automation-pipelines/ and /automation-pipelines/): why equating AI coding with autoregressive token loops mistakes one computational substrate for the engineering goal of automating software creation and multi-year maintenance; how the dominant 4-layer LLM coding pipeline inflates token volume 1,000x to 1,200x with roughly 85% input-context bloat and drops from ~99% on prompted SWE-bench variants to ~4.7% on unprompted SWE-sweep repository-wide hidden-bug discovery; how neuro-symbolic and deterministic-first pipelines (Gordian, SchemaGuard, Compiled AI, Moderne AST refactoring trees, SMT/e-graph solvers) converge on shrinking the stochastic surface area; how The Language Constellation (12,117 languages, 270/270 measured tree-sitter grammars, 131 constructs) lifts polyglot code into Reality Code Engine canonical Form P = (S, E, delta, D, lambda) (@ 258cbb11) across Gears G0-G5, 1,280/1,280 CapSandbox stdlib closure, 4 ISAs including standalone RV64IM ELF64, Jetson Thor TI INA3221 measured_j shunts (0.1639 µJ G0 lookup), and Spec ⊥ Impl 0/200 AST mutant gates (45.22x Zen 5 RAPL reported_j cut); and how lut-adapt v3.7 (@ 24536149: 183/183 100% ARC-AGI-3 levels, MoL-LTCB-CM8 168.31 MB = 1.3465 bpb on 1.00 GB enwik9, 24-fabric waiOS, 300.11x Thor shunt Window 32 cut, 202 six-kernel Lean 4.36.0 theorems) plus Scholar × JouleDB v0.28 (@ 8a05945: scholar-jouledb-ppd/1 579 B COSE_Sign1 receipts at 74.90 µJ/distinction Linux RAPL reported_j, non_arbiter = true contradiction surfacing) complete the verification-and-memory spine.",
+  "studies": [
+    "software-automation-pipelines",
+    "rce-form-jepa",
+    "lut-adapt",
+    "standards-spec-barrier",
+    "communication-avalanche"
+  ],
+  "topic_tags": [
+    "software-automation-pipelines",
+    "goal-first-substrate-choice",
+    "swe-sweep-benchmark-gap",
+    "constellation-270-grammars",
+    "rce-form-capsandbox-rv64im",
+    "lut-adapt-v3-7-arc3-183",
+    "scholar-jouledb-74-90-uj"
+  ],
+  "panel": [
+    "Elena",
+    "Marcus",
+    "Claire",
+    "Liam"
+  ],
+  "panel_profiles": [
+    {
+      "name": "Elena",
+      "group": "host",
+      "title": "Science Journalist · Hispanic/Spanish English",
+      "voice_id": "uR6zbwkKmeecuupKV18k",
+      "fallback_voice": "en-US-AvaMultilingualNeural",
+      "color": "#00D4AA",
+      "pan": [
+        0.98,
+        0.98
+      ]
+    },
+    {
+      "name": "Marcus",
+      "group": "skeptic",
+      "title": "Empirical Foil · African American English",
+      "voice_id": "VlUmeC1Uzj3NnwiVR9K9",
+      "fallback_voice": "en-US-ChristopherNeural",
+      "color": "#F59E0B",
+      "pan": [
+        1.04,
+        0.9
+      ]
+    },
+    {
+      "name": "Claire",
+      "group": "specialist",
+      "title": "Formal Verification & Silicon Architect · British English",
+      "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+      "fallback_voice": "en-GB-SoniaNeural",
+      "color": "#60A5FA",
+      "pan": [
+        0.9,
+        1.04
+      ]
+    },
+    {
+      "name": "Liam",
+      "group": "skeptic",
+      "title": "Energetic Foil · Australian English",
+      "voice_id": "IKne3meq5aSn9XLyUdCD",
+      "fallback_voice": "en-AU-WilliamNeural",
+      "color": "#FB923C",
+      "pan": [
+        1.04,
+        0.9
+      ]
+    }
+  ],
+  "tts_engines": [
+    "eleven_v4"
+  ],
+  "published_utc": "2026-11-30T21:30:00Z",
+  "duration_sec": 507.0,
+  "duration_human": "8:27",
+  "byte_length": 8705667,
+  "opus_url": "/media/radio/opus/ep20-software-automation-pipelines.opus",
+  "opus_byte_length": 1628218,
+  "audio_url": "/media/radio/ep20-software-automation-pipelines.m4a",
+  "captions_url": "/media/radio/captions/ep20-software-automation-pipelines.vtt",
+  "transcript_url": "/media/radio/transcripts/ep20-software-automation-pipelines.json",
+  "turn_count": 14,
+  "card_count": 8,
+  "ai_disclosure": "AI Persona Disclosure: All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists (Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices (with multicultural neural fallback) and grounded strictly in verified Open Interface Engineering artifacts, deterministic pilot receipts, and live open-access literature feeds.",
+  "commons_citation_url": "https://scholar.askdavidc.ai/?q=software-automation-pipelines",
+  "canonical_id": "art:radio:ep20-software-automation-pipelines:5009b12bb704a708",
+  "wai_envelope_url": "/media/radio/wai/ep20-software-automation-pipelines.wai",
+  "wai_content_blake3": "0e9a168b729fc72d5f56d84c86e1f5c097867b7486b73c90113844068c65d78a",
+  "wai_sha256": "c0abbc61000d2de96d4af74b09ff16573f1217bf1246a6c6c2d7042ea220fba9",
+  "wai_byte_length": 7234,
+  "personas": {
+    "Elena": {
+      "name": "Elena",
+      "group": "host",
+      "title": "Science Journalist · Hispanic/Spanish English",
+      "voice_id": "uR6zbwkKmeecuupKV18k",
+      "fallback_voice": "en-US-AvaMultilingualNeural",
+      "color": "#00D4AA",
+      "pan": [
+        0.98,
+        0.98
+      ]
+    },
+    "Marcus": {
+      "name": "Marcus",
+      "group": "skeptic",
+      "title": "Empirical Foil · African American English",
+      "voice_id": "VlUmeC1Uzj3NnwiVR9K9",
+      "fallback_voice": "en-US-ChristopherNeural",
+      "color": "#F59E0B",
+      "pan": [
+        1.04,
+        0.9
+      ]
+    },
+    "Claire": {
+      "name": "Claire",
+      "group": "specialist",
+      "title": "Formal Verification & Silicon Architect · British English",
+      "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+      "fallback_voice": "en-GB-SoniaNeural",
+      "color": "#60A5FA",
+      "pan": [
+        0.9,
+        1.04
+      ]
+    },
+    "Liam": {
+      "name": "Liam",
+      "group": "skeptic",
+      "title": "Energetic Foil · Australian English",
+      "voice_id": "IKne3meq5aSn9XLyUdCD",
+      "fallback_voice": "en-AU-WilliamNeural",
+      "color": "#FB923C",
+      "pan": [
+        1.04,
+        0.9
+      ]
+    }
+  },
+  "turns": [
+    {
+      "turn_index": 0,
+      "speaker": "Elena",
+      "role": "Science Journalist · Hispanic/Spanish English",
+      "group": "host",
+      "color": "#00D4AA",
+      "start_sec": 1.83,
+      "end_sec": 48.884,
+      "text": "Welcome to Episode Twenty — our milestone twentieth broadcast on OpenIE Research Radio! I'm Elena, joined at the table by empirical foil Marcus, formal verification and silicon architect Claire, and energetic skeptic Liam. Full disclosure right up front: all four of us are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices and grounded strictly in repository commits, hardware shunt logs, and Signed Provenance, Self-Checked receipts. Today we're diving into Study Thirty-Two — Pipelines for Software Development and Maintenance Automation: Goal First, Substrate as Choice — and asking why re-deriving source code one token at a time hits a hard engineering wall."
+    },
+    {
+      "turn_index": 1,
+      "speaker": "Marcus",
+      "role": "Empirical Foil · African American English",
+      "group": "skeptic",
+      "color": "#F59E0B",
+      "start_sec": 49.094,
+      "end_sec": 76.457,
+      "text": "Let me start with the obvious pushback, Elena. If you look at public coding leaderboards this month, frontier autoregressive coding agents are scoring near ninety-nine percent on prompted SWE-bench subsets. Developers use four-layer token pipelines every day: prompt an agent, stuff the repo context, sample patches, run unit tests. If that four-layer loop is already saturating prompted benchmarks, why claim the pipeline architecture itself is hitting a ceiling?"
+    },
+    {
+      "turn_index": 2,
+      "speaker": "Claire",
+      "role": "Formal Verification & Silicon Architect · British English",
+      "group": "specialist",
+      "color": "#60A5FA",
+      "start_sec": 76.737,
+      "end_sec": 125.74,
+      "text": "Because prompted ticket resolution and unprompted software maintenance measure two completely different failure surfaces, Marcus. Look at the numbers inside the four-layer autoregressive coding pipeline. First, to produce a twenty-line patch, multi-turn agent loops inflate total token volume roughly one thousand to twelve hundred times over the final committed diff, with around eighty-five percent of tokens burned re-reading input context on every turn. Second, when you remove the human-authored bug report that points straight at the broken file — moving from prompted SWE-bench near ninety-nine percent to unprompted SWE-sweep repository-wide hidden-bug discovery — resolution collapses to roughly four point seven percent."
+    },
+    {
+      "turn_index": 3,
+      "speaker": "Liam",
+      "role": "Energetic Foil · Australian English",
+      "group": "skeptic",
+      "color": "#FB923C",
+      "start_sec": 125.95,
+      "end_sec": 151.19,
+      "text": "Hold on though, Claire — let's apply that same skepticism in reverse! Computer science tried pure deductive and symbolic program synthesis in the eighties, nineties, and two-thousands. Pure formal synthesis choked whenever real-world specifications got noisy or incomplete. You can't write a twenty-thousand-line web service purely by feeding first-order logic to an SMT solver from scratch, can you?"
+    },
+    {
+      "turn_index": 4,
+      "speaker": "Elena",
+      "role": "Science Journalist · Hispanic/Spanish English",
+      "group": "host",
+      "color": "#00D4AA",
+      "start_sec": 151.47,
+      "end_sec": 169.254,
+      "text": "And Study Thirty-Two doesn't claim pure classical synthesis won on open-ended intent! That is Goal First, Substrate as Choice: human intent benefits from statistical or world-model proposal, while syntax, types, and state invariants belong to deterministic substrates."
+    },
+    {
+      "turn_index": 5,
+      "speaker": "Claire",
+      "role": "Formal Verification & Silicon Architect · British English",
+      "group": "specialist",
+      "color": "#60A5FA",
+      "start_sec": 169.534,
+      "end_sec": 214.837,
+      "text": "Exactly. Across both external engineering systems and our own repositories, every pipeline that survives contact with large codebases converges on one structural invariant: shrink the stochastic surface area. Look at Moderne running deterministic lossless syntax trees across millions of lines instead of asking a language model to edit whitespace, or SchemaGuard constraining structured interfaces, or Gordian and Compiled AI compiling recurring agent paths into fixed graphs alongside e-graph equality saturation and SMT-backed repair. Neural inference proposes at the boundary; deterministic machinery owns everything downstream."
+    },
+    {
+      "turn_index": 6,
+      "speaker": "Marcus",
+      "role": "Empirical Foil · African American English",
+      "group": "skeptic",
+      "color": "#F59E0B",
+      "start_sec": 215.047,
+      "end_sec": 232.792,
+      "text": "Okay, walk me through the concrete OpenIE spine from source files down to machine code, and show me where bugs actually get stopped. Because if an AI model writes both the specification test and the implementation patch, we already saw in Kit Eight that shared-context self-grading waves almost everything through!"
+    },
+    {
+      "turn_index": 7,
+      "speaker": "Liam",
+      "role": "Energetic Foil · Australian English",
+      "group": "skeptic",
+      "color": "#FB923C",
+      "start_sec": 233.002,
+      "end_sec": 271.291,
+      "text": "One hundred ninety-nine out of two hundred defective AST mutants slipped right past shared-context tests in Kit Eight at commit d036b64! Even isolating the spec session alone still leaked one hundred forty-six out of two hundred through weak assertions. You only hit zero out of two hundred escaped bugs — while cutting AMD Zen 5 Linux RAPL reported_j forty-five point two-two times down to twelve hundred twenty-three point seven microjoules — when you enforce context orthogonality, Spec orthogonal to Impl, behind a one-hundred-percent AST mutant kill gate and an in-loop grammar mask."
+    },
+    {
+      "turn_index": 8,
+      "speaker": "Claire",
+      "role": "Formal Verification & Silicon Architect · British English",
+      "group": "specialist",
+      "color": "#60A5FA",
+      "start_sec": 271.571,
+      "end_sec": 298.761,
+      "text": "Once an obligation passes that gate, The Language Constellation at commit 258cbb11 maps twelve thousand one hundred seventeen catalogued languages and two hundred seventy measured tree-sitter grammars across one hundred thirty-one constructs into RCE canonical De Bruijn form P equals S, E, delta, D, lambda, where FormJEPA steers search without ever judging admission."
+    },
+    {
+      "turn_index": 9,
+      "speaker": "Elena",
+      "role": "Science Journalist · Hispanic/Spanish English",
+      "group": "host",
+      "color": "#00D4AA",
+      "start_sec": 299.041,
+      "end_sec": 335.05,
+      "text": "At commit 258cbb11, RCE Gears G0 through G5 close all twelve hundred eighty standard-library entries under CapSandbox and emit native ARM64, x86-64, static Linux RISC-V RV64IM ELF64, and WebAssembly, while Jetson Thor TI INA3221 shunts measure 0.1639 microjoules gross per G0 lookup and 1,102.81 microjoules per four-artifact compile."
+    },
+    {
+      "turn_index": 10,
+      "speaker": "Claire",
+      "role": "Formal Verification & Silicon Architect · British English",
+      "group": "specialist",
+      "color": "#60A5FA",
+      "start_sec": 335.33,
+      "end_sec": 388.706,
+      "text": "Now connect that to lut-adapt v3.7 at commit 24536149! Compiling recurring logic into LUT6 slabs solves all one hundred eighty-three of one hundred eighty-three ARC-AGI-3 levels across twenty-five wins, compresses one-gigabyte enwik9 via MoL-LTCB-CM8 to 168.31 megabytes at 1.3465 bits per byte, spans twenty-four bit-exact waiOS fabrics including ICE40 LUT4 FPGA and big-endian s390x with a 300.11-times Thor INA3221 measured_j cut, and checks two hundred two six-kernel Lean 4.36.0 proofs."
+    },
+    {
+      "turn_index": 11,
+      "speaker": "Liam",
+      "role": "Energetic Foil · Australian English",
+      "group": "skeptic",
+      "color": "#FB923C",
+      "start_sec": 388.916,
+      "end_sec": 413.705,
+      "text": "That downward compilation story is wild on throughput and joules, Claire, but let me press on five-year software maintenance. Real engineering teams get burned when architectural assumptions contradict each other six months apart, and stuffing chat transcripts into a vector database silently blurs opposing constraints into cosine mush. How does this pipeline handle institutional memory without hiding disagreements?"
+    },
+    {
+      "turn_index": 12,
+      "speaker": "Elena",
+      "role": "Science Journalist · Hispanic/Spanish English",
+      "group": "host",
+      "color": "#00D4AA",
+      "start_sec": 413.985,
+      "end_sec": 456.162,
+      "text": "That is why Kit Ten — Scholar times JouleDB v0.28 at commit 8a05945 — closes the spine! Scholar-jouledb-ppd/1 seals 579-byte COSE_Sign1 receipts into thirty-seven morphic basins at 74.90 microjoules per distinction on Zen 5 RAPL reported_j — 12.89 times lower energy than BM25 plus float32 scan — while a 40,960-byte VSA hologram with non_arbiter equals true preserves all 128 opposing stances and five truth.lock flags intact."
+    },
+    {
+      "turn_index": 13,
+      "speaker": "Marcus",
+      "role": "Empirical Foil · African American English",
+      "group": "skeptic",
+      "color": "#F59E0B",
+      "start_sec": 456.372,
+      "end_sec": 505.1,
+      "text": "Let's lock our epistemic guardrails before we sign off. Every measurement we audited today — Thor TI INA3221 and INA238 board shunts as measured_j, AMD Zen 5 Linux RAPL counters as reported_j, analytical bounds as est_j, and Lean 4.36.0 six-kernel proofs plus studio voice synthesis as unmetered — stays strictly orthogonal and is never summed across classes. Everything ships under Signed Provenance, Self-Checked with one-command Apache 2.0 replication kits, zero external lab reviews claimed yet, and all twenty OpenIE Research Radio broadcasts sealed in our updated WAI1 BLAKE3 and Ed25519 Merkle receipt bundle at research.openie.dev!"
+    }
+  ],
+  "cards": [
+    {
+      "id": "ep20-software-automation-pipelines-card-00-0",
+      "at_sec": 3.03,
+      "end_sec": 48.884,
+      "turn_index": 0,
+      "speaker": "Elena",
+      "kind": "study",
+      "badge": "STUDY #32 · GOAL FIRST",
+      "title": "Software Automation Pipelines: Goal First, Substrate as Choice",
+      "detail": "Automating software creation & upkeep is the goal; transformers, FormJEPA, SMT/e-graph solvers, and deterministic Forms are substrate choices.",
+      "href": "/papers/software-automation-pipelines/"
+    },
+    {
+      "id": "ep20-software-automation-pipelines-card-02-0",
+      "at_sec": 78.737,
+      "end_sec": 125.74,
+      "turn_index": 2,
+      "speaker": "Claire",
+      "kind": "falsifier",
+      "badge": "99% vs ~4.7% GAP",
+      "title": "4-Layer LLM Pipeline: 1,000-1,200x Token Bloat & SWE-sweep Drop",
+      "detail": "~85% input-context token overhead; prompted SWE-bench saturation (~99%) drops to ~4.7% on unprompted SWE-sweep hidden-bug discovery.",
+      "href": "/automation-pipelines/"
+    },
+    {
+      "id": "ep20-software-automation-pipelines-card-05-0",
+      "at_sec": 171.034,
+      "end_sec": 214.837,
+      "turn_index": 5,
+      "speaker": "Claire",
+      "kind": "ecosystem",
+      "badge": "STOCHASTIC MINIMA",
+      "title": "Neuro-Symbolic Convergence: Moderne ASTs, SchemaGuard, Gordian & Compiled AI",
+      "detail": "Surviving automation pipelines confine neural models to intent & candidate proposal while deterministic AST, e-graph, and solver stages own invariants.",
+      "href": "/papers/software-automation-pipelines/"
+    },
+    {
+      "id": "ep20-software-automation-pipelines-card-07-0",
+      "at_sec": 234.402,
+      "end_sec": 271.291,
+      "turn_index": 7,
+      "speaker": "Liam",
+      "kind": "falsifier",
+      "badge": "SPEC ⊥ IMPL · 0/200",
+      "title": "Kit #8 (@ d036b64): 0/200 Escaped AST Mutants & 45.22x RAPL Cut",
+      "detail": "Shared-context tests leak 199/200 mutants; Spec ⊥ Impl + 100% AST mutant gate + grammar mask hits 0/200 escapes at 1,223.7 µJ Zen 5 RAPL reported_j.",
+      "href": "/standards/"
+    },
+    {
+      "id": "ep20-software-automation-pipelines-card-08-0",
+      "at_sec": 273.171,
+      "end_sec": 298.761,
+      "turn_index": 8,
+      "speaker": "Claire",
+      "kind": "study",
+      "badge": "12,117 LANGS · 270/270",
+      "title": "Language Constellation & RCE Form P = (S, E, δ, D, λ) (@ 258cbb11)",
+      "detail": "270/270 measured grammars & 131 constructs lift into Gears G0-G5, 1,280/1,280 CapSandbox stdlib, 4 ISAs incl. RV64IM ELF64, and Thor INA3221 measured_j.",
+      "href": "/constellation/"
+    },
+    {
+      "id": "ep20-software-automation-pipelines-card-10-0",
+      "at_sec": 337.13,
+      "end_sec": 388.706,
+      "turn_index": 10,
+      "speaker": "Claire",
+      "kind": "receipt",
+      "badge": "183/183 ARC-3 · 168.31 MB",
+      "title": "lut-adapt v3.7 (@ 24536149): 100% ARC-AGI-3, CM8 enwik9 & 24-Fabric waiOS",
+      "detail": "183/183 ARC-AGI-3 levels (25/25 WINs), 168.31 MB (1.3465 bpb) enwik9, 24/24 bit-exact waiOS fabrics, 300.11x Thor INA3221 measured_j cut, 202 Lean proofs.",
+      "href": "/papers/lut-adapt/"
+    },
+    {
+      "id": "ep20-software-automation-pipelines-card-12-0",
+      "at_sec": 415.585,
+      "end_sec": 456.162,
+      "turn_index": 12,
+      "speaker": "Elena",
+      "kind": "receipt",
+      "badge": "74.90 µJ / DISTINCTION",
+      "title": "Kit #10 (@ 8a05945): Scholar × JouleDB Morphic Basins & COSE_Sign1",
+      "detail": "579 B COSE_Sign1 receipts at 74.90 µJ/distinction RAPL reported_j (12.89x below BM25+FP32); +61.18σ 5-axis VSA; non_arbiter=true preserves 128/128 opposing stances.",
+      "href": "/replication/"
+    },
+    {
+      "id": "ep20-software-automation-pipelines-card-13-0",
+      "at_sec": 458.372,
+      "end_sec": 505.1,
+      "turn_index": 13,
+      "speaker": "Marcus",
+      "kind": "ecosystem",
+      "badge": "20/20 WAI1 SEALED",
+      "title": "Unified 20-Broadcast WAI1 Merkle & Ed25519 Receipt Chain",
+      "detail": "Inspect /media/radio/wai/receipts.json, download ep20-software-automation-pipelines.wai, and run all 10 replication kits at /replication/.",
+      "href": "/media/radio/wai/ep20-software-automation-pipelines.wai"
+    }
+  ],
+  "falsifiers": [
+    {
+      "id": "ep20-software-automation-pipelines-card-02-0",
+      "at_sec": 78.737,
+      "end_sec": 125.74,
+      "turn_index": 2,
+      "speaker": "Claire",
+      "kind": "falsifier",
+      "badge": "99% vs ~4.7% GAP",
+      "title": "4-Layer LLM Pipeline: 1,000-1,200x Token Bloat & SWE-sweep Drop",
+      "detail": "~85% input-context token overhead; prompted SWE-bench saturation (~99%) drops to ~4.7% on unprompted SWE-sweep hidden-bug discovery.",
+      "href": "/automation-pipelines/"
+    },
+    {
+      "id": "ep20-software-automation-pipelines-card-07-0",
+      "at_sec": 234.402,
+      "end_sec": 271.291,
+      "turn_index": 7,
+      "speaker": "Liam",
+      "kind": "falsifier",
+      "badge": "SPEC ⊥ IMPL · 0/200",
+      "title": "Kit #8 (@ d036b64): 0/200 Escaped AST Mutants & 45.22x RAPL Cut",
+      "detail": "Shared-context tests leak 199/200 mutants; Spec ⊥ Impl + 100% AST mutant gate + grammar mask hits 0/200 escapes at 1,223.7 µJ Zen 5 RAPL reported_j.",
+      "href": "/standards/"
+    }
+  ]
+}

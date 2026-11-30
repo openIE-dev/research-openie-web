@@ -1,0 +1,56 @@
+WEBVTT
+Kind: captions
+Language: en
+
+1
+00:00:00.240 --> 00:00:03.719 line:72%
+First, automating software
+creation and upkeep is the
+
+2
+00:00:03.719 --> 00:00:06.195 line:72%
+engineering goal, while neural
+models,
+
+3
+00:00:06.195 --> 00:00:12.085 line:72%
+formal solvers, and exact state
+machines are substrate choices
+rather than the goal itself.
+
+4
+00:00:12.425 --> 00:00:16.489 line:72%
+Second, autoregressive token
+loops inflate code volume over a
+
+5
+00:00:16.489 --> 00:00:20.552 line:72%
+thousandfold with eighty-five
+percent input-context overhead,
+
+6
+00:00:20.552 --> 00:00:24.569 line:72%
+saturating prompted benchmarks
+while finding only four point
+
+7
+00:00:24.569 --> 00:00:27.225 line:72%
+seven percent of unprompted
+hidden bugs.
+
+8
+00:00:27.565 --> 00:00:33.676 line:72%
+Third, shrinking the stochastic
+surface into canonical program
+forms, isolated mutant gates,
+
+9
+00:00:33.676 --> 00:00:39.295 line:72%
+lookup cascades, and signed
+seventy-four-point-nine
+microjoule memory receipts locks
+
+10
+00:00:39.295 --> 00:00:42.378 line:72%
+execution across four processor
+architectures.

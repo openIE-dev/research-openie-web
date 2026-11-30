@@ -326,17 +326,20 @@ const ld = {
         Adopting Without Reinventing Your Stack
       </p>
       <p class="font-body text-sm md:text-base text-brand-light leading-relaxed m-0">
-        <strong>Do developers or LLM agents have to write raw RCE by hand? No.</strong> Explore <a href="/constellation/">The Language Constellation (<code>/constellation/</code>)</a>, which maps <strong>12,117 catalogued programming languages</strong> and <strong>75 tree-sitter grammars</strong> onto <strong>113 universal constructs</strong>, and read <a href="/standards/">Clean-Room Core vs. Drop-In Standards Bridge (<code>/standards/</code>)</a> for a 5-layer architecture matrix showing how RCE serves as an under-the-hood proof and equivalence IR while production stacks run mainstream <code>Rust</code>, <code>Lean 4</code>, <code>Wasmtime</code> + <code>WASI</code>, <code>LLVM</code> <code>MLIR</code> / <code>CIRCT</code>, <code>OpenTelemetry</code> joule attributes, and <code>IETF</code> <code>RFC</code> 9052 <code>COSE</code> receipts.
+        <strong>Do developers or LLM agents have to write raw RCE by hand? No.</strong> Explore <a href="/constellation/">The Language Constellation (<code>/constellation/</code>)</a>, which maps <strong>12,117 catalogued programming languages</strong> and <strong>270 tree-sitter grammars</strong> onto <strong>131 universal constructs</strong>, <a href="/automation-pipelines/">Software Automation Pipelines (<code>/automation-pipelines/</code>)</a>, and <a href="/standards/">Clean-Room Core vs. Drop-In Standards Bridge (<code>/standards/</code>)</a> for a 5-layer architecture matrix showing how RCE serves as an under-the-hood proof and equivalence IR while production stacks run mainstream <code>Rust</code>, <code>Lean 4</code>, <code>Wasmtime</code> + <code>WASI</code>, <code>LLVM</code> <code>MLIR</code> / <code>CIRCT</code>, <code>OpenTelemetry</code> joule attributes, and <code>IETF</code> <code>RFC</code> 9052 <code>COSE</code> receipts.
       </p>
       <div class="mt-4 flex flex-wrap gap-2.5 font-mono text-xs">
-        <a href="/standards/" class="inline-flex items-center px-3.5 py-2 rounded-md bg-brand-amber text-brand-dark font-bold no-underline hover:bg-brand-gold transition-colors">
+        <a href="/automation-pipelines/" class="inline-flex items-center px-3.5 py-2 rounded-md bg-brand-amber text-brand-dark font-bold no-underline hover:bg-brand-gold transition-colors">
+          Open /automation-pipelines/ Bridge →
+        </a>
+        <a href="/standards/" class="inline-flex items-center px-3.5 py-2 rounded-md border border-brand-amber/45 text-brand-amber no-underline hover:bg-brand-amber/10 transition-colors">
           Open /standards/ Architecture Guide →
         </a>
         <a href="/constellation/" class="inline-flex items-center px-3.5 py-2 rounded-md border border-brand-cyan/45 text-brand-cyan no-underline hover:bg-brand-cyan/10 transition-colors">
           Explore /constellation/ (12,117 Languages) →
         </a>
         <a href="/replication/" class="inline-flex items-center px-3.5 py-2 rounded-md border border-brand-border text-brand-slate no-underline hover:text-brand-white transition-colors">
-          9 Apache-2.0 Replication Kits →
+          10 Apache-2.0 Replication Kits →
         </a>
       </div>
     </aside>
@@ -377,6 +380,7 @@ const ld = {
 
     <div class="mt-12 flex flex-wrap gap-3">
       <a href="/papers/rce/" class="inline-flex font-mono text-xs text-brand-dark bg-brand-amber px-4 py-2.5 rounded-md no-underline hover:bg-brand-gold transition-colors">Read the RCE paper</a>
+      <a href="/automation-pipelines/" class="inline-flex font-mono text-xs text-brand-amber border border-brand-amber/45 px-4 py-2.5 rounded-md no-underline hover:bg-brand-amber/10 transition-colors">Automation Pipelines (/automation-pipelines/)</a>
       <a href="/standards/" class="inline-flex font-mono text-xs text-brand-cyan border border-brand-cyan/45 px-4 py-2.5 rounded-md no-underline hover:bg-brand-cyan/10 transition-colors">Standards Bridge (/standards/)</a>
       <a href="/constellation/" class="inline-flex font-mono text-xs text-brand-cyan border border-brand-cyan/45 px-4 py-2.5 rounded-md no-underline hover:bg-brand-cyan/10 transition-colors">Language Constellation (/constellation/)</a>
       <a href="/papers/rce-jepa/" class="inline-flex font-mono text-xs text-brand-amber border border-brand-amber/40 px-4 py-2.5 rounded-md no-underline hover:bg-brand-amber/10 transition-colors">RCE-JEPA</a>

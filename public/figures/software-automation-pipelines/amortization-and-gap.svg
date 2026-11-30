@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="t d">
+  <title id="t">Prompted-versus-unprompted discovery asymmetry and cumulative energy amortization</title>
+  <desc id="d">Left panel compares prompted localized SWE-bench resolution (75 to 95 percent vendor/literature band) against unprompted whole-repository SWE-sweep bug recovery (4.7 percent) and shared-context naive mutant kill (0.5 percent) versus Spec orthogonal to Impl mutant kill (100 percent) and static Form cross-module fault checking (98.5 percent). Right panel plots log-log cumulative net dynamic measured_j on NVIDIA Jetson AGX Thor TI INA3221 across N = 1 to 10,000 tasks: stateless cold synthesis grows linearly to 3,573 J whereas one-time synthesis plus G0 lookup stays flat at 0.357 J (38.9 million times per-act dynamic reduction).</desc>
+
+  <rect x="1" y="1" width="1198" height="758" rx="18" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="38" y="52" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="27" font-weight="800" fill="#0f172a">Prompted saturation asymmetry &amp; task-horizon joule amortization</text>
+  <text x="38" y="82" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="16" fill="#475569">Every series carries its source label; physical shunt measured_j is never summed with reported_j or est_j (Sections 2.2 and 4.2).</text>
+  <rect x="982" y="24" width="180" height="34" rx="17" fill="#f8fafc" stroke="#0072B2" stroke-width="2"/>
+  <text x="1072" y="46" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0072B2" text-anchor="middle">Data &amp; shunt figure</text>
+
+  <!-- ================= LEFT PANEL: ASYMMETRY BARS ================= -->
+  <rect x="34" y="108" width="548" height="584" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="54" y="140" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#0f172a">A · Prompted repair vs. unprompted safety &amp; discovery</text>
+  <text x="54" y="162" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#475569">Percentage of defects resolved, caught, or blocked (0% to 100%)</text>
+
+  <!-- Gridlines X: x=54 is 0%, x=544 is 100% (width = 490) -->
+  <line x1="54" y1="184" x2="54" y2="604" stroke="#cbd5e1" stroke-width="1.5"/>
+  <line x1="176.5" y1="184" x2="176.5" y2="604" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="299" y1="184" x2="299" y2="604" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="421.5" y1="184" x2="421.5" y2="604" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="544" y1="184" x2="544" y2="604" stroke="#e2e8f0" stroke-width="1"/>
+
+  <text x="54" y="624" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">0%</text>
+  <text x="176.5" y="624" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">25%</text>
+  <text x="299" y="624" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">50%</text>
+  <text x="421.5" y="624" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">75%</text>
+  <text x="544" y="624" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">100%</text>
+
+  <!-- Bar 1: Prompted localized SWE-bench (75%-95% band) -->
+  <text x="54" y="206" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">Prompted single-issue repair (human bug report given)</text>
+  <text x="54" y="223" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.5" fill="#64748b">Company-reported &amp; Literature [5, 28] · SWE-bench curated subsets</text>
+  <rect x="54" y="231" width="367.5" height="24" rx="4" fill="#93c5fd"/>
+  <rect x="421.5" y="231" width="98" height="24" rx="4" fill="#3b82f6" fill-opacity="0.65"/>
+  <text x="526" y="248" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1d4ed8" text-anchor="end">75%–95%</text>
+
+  <!-- Bar 2: Unprompted whole-repo SWE-sweep (~4.7%) -->
+  <text x="54" y="288" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#9a3412">Unprompted whole-repository bug sweep (zero prompt)</text>
+  <text x="54" y="305" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.5" fill="#64748b">Literature / Reported [30] · Meta FAIR SWE-sweep class</text>
+  <rect x="54" y="313" width="23" height="24" rx="4" fill="#D55E00"/>
+  <text x="85" y="330" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="800" fill="#D55E00">~4.7% recovery (95.3% missed)</text>
+
+  <!-- Bar 3: Naive shared-context mutant kill (0.5% = 1/200) -->
+  <text x="54" y="370" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#9f1239">Shared-context LLM spec + impl mutant kill (Kit #8 Arm A)</text>
+  <text x="54" y="387" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.5" fill="#64748b">Measured (@ d036b64) · 199/200 buggy AST mutants falsely accepted</text>
+  <rect x="54" y="395" width="4" height="24" rx="2" fill="#e11d48"/>
+  <text x="66" y="412" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="800" fill="#e11d48">0.50% killed (99.50% escaped)</text>
+
+  <!-- Bar 4: Spec orthogonal to Impl + 100% AST Mutant Kill Gate (100% = 200/200) -->
+  <text x="54" y="452" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#065f46">Spec ⊥ Impl + 100% AST Mutant Kill Gate (Kit #8 Arm C/D)</text>
+  <text x="54" y="469" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.5" fill="#64748b">Measured (@ d036b64) · 0/200 escaped · 45.22× lower Zen 5 RAPL reported_j</text>
+  <rect x="54" y="477" width="490" height="24" rx="4" fill="#009E73"/>
+  <text x="536" y="494" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#ffffff" text-anchor="end">100.0% (0/200 escaped)</text>
+
+  <!-- Bar 5: Static Form cross-module interface fault detection (98.46%) -->
+  <text x="54" y="534" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#065f46">Unprompted static Form + manifest interface check (GE-H6)</text>
+  <text x="54" y="551" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.5" fill="#64748b">Measured [37] · 130 injected cross-module faults (F1 = 0.9922 vs 0.1159 parse)</text>
+  <rect x="54" y="559" width="482.5" height="24" rx="4" fill="#0d9488"/>
+  <text x="528" y="576" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#ffffff" text-anchor="end">98.46% caught</text>
+
+  <text x="54" y="662" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#334155">Key finding: localization prompts hide whole-repo search failure; context</text>
+  <text x="54" y="680" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#334155">isolation + canonical manifests catch faults before runtime without prompts.</text>
+
+  <!-- ================= RIGHT PANEL: LOG-LOG AMORTIZATION ================= -->
+  <rect x="608" y="108" width="558" height="584" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="628" y="140" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#0f172a">B · Cumulative energy across repeated tasks (log–log)</text>
+  <text x="628" y="162" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#475569">Jetson AGX Thor TI INA3221 net dynamic measured_j (@ 258cbb11 &amp; @ 6a22dee)</text>
+
+  <!-- Plot box: X from 690 (N=1) to 1130 (N=10^4), width=440 (110 px/decade: 1, 10, 100, 1k, 10k)
+       Y from 580 (10^-1 J = 0.1 J) to 210 (10^4 J = 10,000 J), height=370 (74 px/decade: 0.1, 1, 10, 100, 1k, 10k J) -->
+  <rect x="690" y="210" width="440" height="370" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Horizontal log gridlines (0.1 J to 10,000 J) -->
+  <!-- y(J) = 580 - (log10(J) - (-1)) * 74 -->
+  <line x1="690" y1="580" x2="1130" y2="580" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="682" y="584" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="end">0.1 J</text>
+
+  <line x1="690" y1="506" x2="1130" y2="506" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="682" y="510" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="end">1 J</text>
+
+  <line x1="690" y1="432" x2="1130" y2="432" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="682" y="436" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="end">10 J</text>
+
+  <line x1="690" y1="358" x2="1130" y2="358" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="682" y="362" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="end">100 J</text>
+
+  <line x1="690" y1="284" x2="1130" y2="284" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="682" y="288" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="end">1 kJ</text>
+
+  <line x1="690" y1="210" x2="1130" y2="210" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="682" y="214" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="end">10 kJ</text>
+
+  <!-- Vertical log gridlines (N = 1, 10, 100, 1,000, 10,000) -->
+  <!-- x(N) = 690 + log10(N) * 110 -->
+  <line x1="690" y1="210" x2="690" y2="580" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="690" y="600" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">1</text>
+
+  <line x1="800" y1="210" x2="800" y2="580" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="800" y="600" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">10</text>
+
+  <line x1="910" y1="210" x2="910" y2="580" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="910" y="600" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">100</text>
+
+  <line x1="1020" y1="210" x2="1020" y2="580" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="1020" y="600" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">1,000</text>
+
+  <line x1="1130" y1="210" x2="1130" y2="580" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="1130" y="600" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">10,000</text>
+
+  <text x="910" y="622" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#334155" text-anchor="middle">Tasks executed on repository competence (N, log scale)</text>
+
+  <!-- Curve 1: Stateless re-synthesis every call: E(N) = N * 0.35726 J
+       N=1: 0.357 J -> log10 = -0.447 -> y = 580 - 0.553*74 = 539.1
+       N=10,000: 3572.6 J -> log10 = 3.553 -> y = 580 - 4.553*74 = 243.1 -->
+  <line x1="690" y1="539.1" x2="1130" y2="243.1" stroke="#D55E00" stroke-width="3.2" stroke-dasharray="8,5"/>
+  <circle cx="690" cy="539.1" r="5" fill="#D55E00"/>
+  <circle cx="1130" cy="243.1" r="5.5" fill="#D55E00"/>
+  <text x="1118" y="232" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#D55E00" text-anchor="end">Stateless cold synthesis (N × 0.357 J = 3.57 kJ)</text>
+
+  <!-- Curve 2: Admit once + G0 lookup reuse: E(N) = 0.35726 J + (N-1)*9.17e-9 J
+       Stays at 0.35735 J even at N=10,000! y = 539.1 -->
+  <line x1="690" y1="539.1" x2="1130" y2="539.0" stroke="#009E73" stroke-width="3.8"/>
+  <circle cx="690" cy="539.1" r="5.5" fill="#009E73"/>
+  <circle cx="1130" cy="539.0" r="6" fill="#009E73"/>
+  <text x="1122" y="527" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#009E73" text-anchor="end">Admit once + G0 lookup: flat 0.357 J (+9.17 nJ/hit)</text>
+
+  <!-- Measured 300-query Zipf(0.85) stream pair (@ 6a22dee): N=300 -> x = 690 + 2.477*110 = 962.5
+       Cold Inkling-2-Mini: 396.27 J -> log10 = 2.598 -> y = 580 - 3.598*74 = 313.7
+       3-Stage Zipf Cascade: 13.27 J -> log10 = 1.123 -> y = 580 - 2.123*74 = 422.9 -->
+  <line x1="962.5" y1="313.7" x2="962.5" y2="422.9" stroke="#0072B2" stroke-width="2.2" stroke-dasharray="3,3"/>
+  <rect x="956.5" y="307.7" width="12" height="12" fill="#D55E00" stroke="#ffffff" stroke-width="1.5"/>
+  <rect x="956.5" y="416.9" width="12" height="12" fill="#0072B2" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="950" y="314" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#9a3412" text-anchor="end">300-query cold LLM: 396.3 J</text>
+  <rect x="888" y="434" width="218" height="20" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+  <text x="997" y="448" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0072B2" text-anchor="middle">Zipf(0.85) cascade: 13.3 J (29.86× cut)</text>
+
+  <text x="628" y="656" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#334155">Shunt points: 0.357 J cold RepoFormJepa vs 9.17 nJ G0 lookup (38.9M× per-act</text>
+  <text x="628" y="674" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#334155">net dynamic cut @ 258cbb11); 300-query Zipf(0.85) stream 29.86× cut (@ 6a22dee).</text>
+
+  <!-- Footer -->
+  <text x="38" y="736" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14" font-style="italic" fill="#475569">Orthogonality rule: measured_j (Thor TI INA3221 DC rail shunt, Falsifier 6 &lt;= 5.0% idle drift) is plotted alone; reported_j and est_j stay separate.</text>
+</svg>

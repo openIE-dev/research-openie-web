@@ -1,0 +1,134 @@
+WEBVTT
+NOTE OpenIE Research TV v3.3 — software-automation-pipelines (180s) Narrator Devon
+
+1
+00:00:00.240 --> 00:00:06.195
+First, automating software creation and upkeep is the engineering goal, while neural models,
+
+2
+00:00:06.195 --> 00:00:12.085
+formal solvers, and exact state machines are substrate choices rather than the goal itself.
+
+3
+00:00:12.425 --> 00:00:20.552
+Second, autoregressive token loops inflate code volume over a thousandfold with eighty-five percent input-context overhead,
+
+4
+00:00:20.552 --> 00:00:27.225
+saturating prompted benchmarks while finding only four point seven percent of unprompted hidden bugs.
+
+5
+00:00:27.565 --> 00:00:33.676
+Third, shrinking the stochastic surface into canonical program forms, isolated mutant gates,
+
+6
+00:00:33.676 --> 00:00:42.378
+lookup cascades, and signed seventy-four-point-nine microjoule memory receipts locks execution across four processor architectures.
+
+7
+00:00:42.718 --> 00:00:49.951
+Software maintenance requires multi-year invariant preservation across evolving codebases. Choosing between
+
+8
+00:00:49.951 --> 00:00:56.914
+transformers, FormJEPA world models, equality-saturation e-graphs, SMT solvers, and deterministic Forms
+
+9
+00:00:56.914 --> 00:01:02.119
+is an engineering substrate decision ordered by correctness gates and joules.
+
+10
+00:01:02.459 --> 00:01:08.500
+Standard four-layer coding agents stuff repository windows into chat turns, sample diffs,
+
+11
+00:01:08.500 --> 00:01:16.848
+and retry against tests—inflating token volume over a thousandfold with eighty-five percent spent re-reading input context.
+
+12
+00:01:17.188 --> 00:01:22.617
+When human engineers localize a bug report first, prompted SWE-bench subsets
+
+13
+00:01:22.617 --> 00:01:29.546
+approach ninety-nine percent. Remove that human localization oracle on unprompted repository-wide
+
+14
+00:01:29.546 --> 00:01:35.046
+SWE-sweep audits, and hidden-bug discovery drops to four point seven percent.
+
+15
+00:01:35.386 --> 00:01:40.605
+Pure deductive synthesis stalled on noisy human intent while pure token
+
+16
+00:01:40.605 --> 00:01:46.927
+loops drift on global invariants. Moderne syntax trees, SchemaGuard, Gordian, Compiled
+
+17
+00:01:46.927 --> 00:01:52.954
+AI, and equality saturation all converge by shrinking the stochastic surface area.
+
+18
+00:01:53.294 --> 00:02:00.912
+Shared-context tests accepted 199 of 200 injected syntax mutants. Enforcing Spec orthogonal
+
+19
+00:02:00.912 --> 00:02:07.525
+to Impl behind a hundred-percent AST mutant gate and grammar mask drops escapes
+
+20
+00:02:07.525 --> 00:02:13.049
+to zero of two hundred and cuts Zen 5 RAPL reported_j 45.22 times.
+
+21
+00:02:13.389 --> 00:02:22.358
+At commit 258cbb11, 270 measured grammars across 12,117 languages map onto
+
+22
+00:02:22.358 --> 00:02:31.691
+131 constructs inside Reality Code Engine Forms, closing all 1,280 CapSandbox
+
+23
+00:02:31.691 --> 00:02:41.145
+calls and emitting ARM64, x86-64, static RISC-V RV64IM ELF64, and WebAssembly.
+
+24
+00:02:41.485 --> 00:02:51.324
+On physical NVIDIA Jetson AGX Thor TI INA3221 direct-current shunts, a single G0 lookup draws 0.1639
+
+25
+00:02:51.324 --> 00:03:04.999
+microjoules gross—9.17 nanojoules net measured_j—and four-target compilation takes 1,102.81 microjoules with under five percent idle drift.
+
+26
+00:03:05.339 --> 00:03:14.647
+At commit 24536149, lut-adapt v3.7 masters all 183 ARC-AGI-3 levels, drives
+
+27
+00:03:14.647 --> 00:03:23.210
+MoL-LTCB-CM8 to 168.31 megabytes on enwik9, spans 24 waiOS fabrics at
+
+28
+00:03:23.210 --> 00:03:32.890
+300.11 times lower Thor shunt energy, and checks 202 six-kernel Lean theorems.
+
+29
+00:03:33.230 --> 00:03:41.272
+In this three-dimensional cutaway, Scholar times JouleDB seals 579-byte COSE_Sign1 receipts
+
+30
+00:03:41.272 --> 00:03:47.105
+into 37 morphic basins at 74.90 microjoules per distinction on Zen
+
+31
+00:03:47.105 --> 00:03:54.087
+5 RAPL while preserving all 128 opposing stances under non_arbiter equals true.
+
+32
+00:03:54.427 --> 00:04:06.905
+Explore research.openie.dev/papers/software-automation-pipelines/ and run all ten Apache 2.0 replication kits. Every result carries Signed Provenance,
+
+33
+00:04:06.905 --> 00:04:15.307
+Self-Checked, keeping board shunts, chip counters, analytical bounds, and proofs strictly orthogonal.

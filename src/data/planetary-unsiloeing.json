@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary_unsiloeing.v2",
   "version": "2.0.0",
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "blueprint_artifact": {
     "canonical_id": "art:blueprint:unsiloeing-openie:8e2b51ffae61f019",
     "title": "Unsiloeing the OpenIE Ecosystem — Canonical Artifact Substrate + Planetary 50-Language Research Dissemination Blueprint",
@@ -33,15 +33,15 @@
     }
   },
   "summary_metrics": {
-    "catalog_studies": 31,
+    "catalog_studies": 32,
     "flagship_films": 8,
     "tier2_flagship_films": 2,
     "active_languages": 50,
     "tier1_languages": 20,
     "tier2_roadmap_languages": 30,
     "tier2_active_languages": 27,
-    "total_variants": 623,
-    "passed_variants": 608,
+    "total_variants": 624,
+    "passed_variants": 609,
     "regenerated_variants": 21,
     "flagged_variants": 15,
     "tier1_total_variants": 560,
@@ -65,8 +65,8 @@
     "total_tier1_audio_mb": 104.52,
     "total_tier2_audio_mb": 12.35,
     "total_ad_audio_mb": 13.46,
-    "easy_read_studies": 31,
-    "audio_described_films": 31,
+    "easy_read_studies": 32,
+    "audio_described_films": 32,
     "aac_concepts_count": 38,
     "aac_max_plain_words": 16
   },
@@ -348,6 +348,87 @@
         },
         "avalanche_rung": 9,
         "license": "CC0-1.0"
+      }
+    },
+    {
+      "canonical_id": "art:study:software-automation-pipelines:195230e639b15c94",
+      "slug": "software-automation-pipelines",
+      "tv_id": "software-automation-pipelines",
+      "flagship": false,
+      "tier2_50": false,
+      "short_title": "Software Automation: Goal First, Substrate Choice",
+      "title": "Pipelines for Software Development & Maintenance Automation: Goal First, Substrate as Choice",
+      "category": "Reality Code Engine",
+      "headline_metric": "4.7% Unprompted Gap · 183/183 ARC-3 · 74.90 µJ/Distinction",
+      "difficulty_rung": "Rung 4–8 · Goal-First Software Automation Spine, 270 Grammars & Morphic Memory",
+      "avalanche_rung": 8,
+      "energy_cost_j": {
+        "value": 7.49e-05,
+        "label": "reported_j",
+        "note": "74.90 uJ/distinction Scholar x JouleDB RAPL reported_j (@ 8a05945) & 45.22x Spec!=Impl cut (@ d036b64); strictly orthogonal to Thor INA3221 0.1639 uJ G0 measured_j (@ 258cbb11)"
+      },
+      "provenance_chain": [
+        {
+          "step": 1,
+          "actor": "openie-research-repos",
+          "digest": "blake3:195230e639b15c9443715be4",
+          "role": "Signed Provenance · Self-Checked receipts (4.7% Unprompted Gap · 183/183 ARC-3 · 74.90 µJ/Distinction)"
+        },
+        {
+          "step": 2,
+          "actor": "openie-tv-v3-studio",
+          "digest": "blake3:2c2bf105a57c67a6e7945585",
+          "role": "Frozen 3-point plain-language source anchor (Devon · ElevenLabs eleven_v4)"
+        },
+        {
+          "step": 3,
+          "actor": "planetary-v1-gate",
+          "digest": "blake3:a1f2e76b004b7a7797822a54",
+          "role": "ISO 24495-1:2023 + W3C COGA Easy-Read + WCAG 2.2 AA Extended AD & Surrey Cues + <1 MB Mobile MP4"
+        }
+      ],
+      "verification_status": {
+        "gate": "PASS_STUDIO_EN_AND_WCAG_AD",
+        "passed_variants": 1,
+        "total_variants": 1,
+        "flagged_variants": 0,
+        "mean_comet_calibrated": 0.988,
+        "mean_labse_cosine": 1.0,
+        "mean_backtrans_chrfpp": 100.0,
+        "mean_backtrans_bleu": 100.0
+      },
+      "modality_variants": {
+        "paper_url": "/papers/software-automation-pipelines/",
+        "pdf_url": "/pdfs/software-automation-pipelines.pdf",
+        "figures_url": "/automation-pipelines/",
+        "tv_15s_url": "/tv/?study=software-automation-pipelines",
+        "tv_15s_video_url": "/media/tv/films/software-automation-pipelines-15s.mp4",
+        "tv_45s_video_url": "/media/tv/films/software-automation-pipelines-45s.mp4",
+        "tv_90s_video_url": "/media/tv/films/software-automation-pipelines-90s.mp4",
+        "tv_180s_video_url": "/media/tv/films/software-automation-pipelines-180s.mp4",
+        "poster_url": "/media/tv/posters/software-automation-pipelines-poster.jpg",
+        "easy_read_url": "/media/tv/accessibility/easy-read-index.html#study-software-automation-pipelines",
+        "audio_description_m4a": "/media/tv/accessibility/software-automation-pipelines-15s.ad.m4a",
+        "audio_description_vtt": "/media/tv/accessibility/software-automation-pipelines-15s.ad.vtt",
+        "aac_concepts_url": "/glossary/concepts.json",
+        "tier1_audio_pattern": "/media/tv/planetary-15s/audio/software-automation-pipelines/{lang}.m4a",
+        "tier1_vtt_pattern": "/media/tv/planetary-15s/captions/software-automation-pipelines/{lang}.vtt",
+        "commons_trail_url": "https://scholar.askdavidc.ai/?q=software-automation-pipelines",
+        "repo_or_corpus_url": "https://github.com/openIE-dev/openie-research-experiments"
+      },
+      "license": {
+        "summaries_and_accessibility": "CC0-1.0",
+        "schema_and_wai_envelope": "Apache-2.0"
+      },
+      "interchange_envelope": {
+        "magic": "WAI1",
+        "magic_hex": "57414931",
+        "envelope_version": "1.0.0",
+        "canonical_id": "art:study:software-automation-pipelines:195230e639b15c94",
+        "media_type": "application/vnd.openie.artifact+json",
+        "payload_bytes": 3840,
+        "blake3_256": "195230e639b15c9443715be4965f70434bde7bb533c1214d893d4e155404164d",
+        "sha256": "303cb50558a154635e89643de2423c70004f752a7d9aeb92d04dbbb8dbe41a3d"
       }
     },
     {
@@ -5136,6 +5217,33 @@
       ]
     },
     {
+      "study_slug": "software-automation-pipelines",
+      "tv_id": "software-automation-pipelines",
+      "cutaway_3d": "automation_pipeline_substrate_spine",
+      "visual_overview": "Dark studio stage pairing three plain-language cards with a 3D substrate spine: chaotic token cubes halted at an emerald Spec-orthogonal-to-Impl wall, 270-grammar Constellation rings around a canonical De Bruijn core, four processor pillars, a LUT6 slab, and a golden 74.90 microjoule basin.",
+      "voice": "ElevenLabs eleven_v4 Claire (Audio Description) + Devon (Takeaways)",
+      "duration_s": 78.7,
+      "audio_bytes": 643301,
+      "ad_audio_url": "/media/tv/accessibility/software-automation-pipelines-15s.ad.m4a",
+      "ad_vtt_url": "/media/tv/accessibility/software-automation-pipelines-15s.ad.vtt",
+      "canonical_id": "art:ad:software-automation-pipelines:a1f2e76b004b7a77",
+      "blake3_256": "a1f2e76b004b7a7797822a54ab41141ef7674dad2112502651aba54135ee6221",
+      "cues": [
+        {
+          "visual": "Visual scene one: Card one glows amber beside a rotating three-dimensional substrate spine where chaotic rose token blocks halt against an emerald specification barrier wall.",
+          "takeaway": "First, automating software creation and upkeep is the engineering goal, while neural models, formal solvers, and exact state machines are substrate choices rather than the goal itself."
+        },
+        {
+          "visual": "Visual scene two: Card two turns cyan as two hundred seventy grammar rings converge onto a canonical De Bruijn polyhedron at zero escaped syntax mutants.",
+          "takeaway": "Second, autoregressive token loops inflate code volume over a thousandfold with eighty-five percent input-context overhead, saturating prompted benchmarks while finding only four point seven percent of unprompted hidden bugs."
+        },
+        {
+          "visual": "Visual scene three: Card three locks in emerald as four processor pillars, a sixteen-cell lookup slab, and a golden seventy-four-point-nine microjoule basin seal.",
+          "takeaway": "Third, shrinking the stochastic surface into canonical program forms, isolated mutant gates, lookup cascades, and signed seventy-four-point-nine microjoule memory receipts locks execution across four processor architectures."
+        }
+      ]
+    },
+    {
       "study_slug": "rce-form-jepa",
       "tv_id": "rce-form-jepa",
       "cutaway_3d": "rce_form_jepa_lattice_actuator",
@@ -5995,6 +6103,41 @@
         "audio_description_vtt": "/media/tv/accessibility/from-ephemeral-inference-to-compiled-agency-15s.ad.vtt",
         "audio_description_m4a": "/media/tv/accessibility/from-ephemeral-inference-to-compiled-agency-15s.ad.m4a"
       }
+    },
+    {
+      "study_id": "software-automation-pipelines",
+      "flagship_slug": "software-automation-pipelines",
+      "canonical_id": "art:easyread:software-automation-pipelines:f1823be31c11f8a9",
+      "short_title": "Software Automation: Goal First, Substrate Choice",
+      "easy_title": "Put Software Goals First and Choose the Right Engine for Each Step",
+      "category": "Reality Code Engine",
+      "reading_level": "Easy Read · One Idea Per Sentence · Zero Unexplained Acronyms",
+      "wcag_level": "WCAG 2.2 AA",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "symbol_tags": [
+        {
+          "unicode": "🎯",
+          "core_word": "goal",
+          "label": "Automating software upkeep is the goal"
+        },
+        {
+          "unicode": "🧱",
+          "core_word": "gate",
+          "label": "Separate test rules stop hidden code bugs"
+        },
+        {
+          "unicode": "⚡",
+          "core_word": "lookup",
+          "label": "Fast lookup tables and signed memory save energy"
+        }
+      ],
+      "one_idea_sentences": [
+        "Automating software building and long-term repair is the real engineering goal.",
+        "Large language models are one tool choice, not the goal itself.",
+        "Token-by-token coding loops re-read huge files and miss 95 percent of hidden repository bugs.",
+        "Separating test rules from code writers catches all 200 test mutations.",
+        "Canonical program forms, fast lookup tables, and 74.90-microjoule signed receipts keep software reliable across chips."
+      ]
     },
     {
       "study_id": "rce-form-jepa",
@@ -23587,6 +23730,31 @@
         "ទីមួយ, កោសិកា ដែលមានជីវិត ប្រើ 64 កំណែវីរុស triplets ដើម្បីចងចាំច្បាប់ នៃការរស់រានមានជីវិត ហើយតារាងស្វែងរកទិន្នន័យ 6 input ប្រើ 64 switch ដដែល។",
         "ទីពីរ ការរួមបញ្ចូលគ្នា 4 ការកំណត់បម្លែងជិតខាង រួមគ្នា ស្រូបយក sensor តូចឬពាក្យ glitches ខណៈដែលការលុបបំបាត់សម្លេងអតិបរមាញឹកញាប់ខ្ពស់។",
         "ទីបី គឺ Core ទំហំ ១៦ គីឡូ បៃត៍ ដំណើរការ ជំនាញ ដែល ត្រូវបាន បញ្ជាក់ ក្នុង រយៈពេល នានូ វិនាទី ពី Microcontroller តម្លៃ ៤ ដុល្លារ ទៅកាន់ កាដូ ចរន្ត M.2 ដែល គ្មាន ខ្សែអេឡិចត្រូនិក ធ្វើឱ្យ ម៉ូដែល ធំៗ ភ្ញាក់ផ្អើល តែលើ រឿងថ្មីៗ ពិតៗ ប៉ុណ្ណោះ ។"
+      ]
+    },
+    {
+      "canonical_id": "art:tv15s:software-automation-pipelines:en:4da845203ded9775",
+      "study_slug": "software-automation-pipelines",
+      "tv_id": "software-automation-pipelines",
+      "tier": 1,
+      "lang": "en",
+      "dir": "ltr",
+      "voice": "ElevenLabs eleven_v4 (Devon)",
+      "duration_s": 42.8,
+      "audio_url": "/media/tv/planetary-15s/audio/software-automation-pipelines/en.m4a",
+      "vtt_url": "/media/tv/planetary-15s/captions/software-automation-pipelines/en.vtt",
+      "gate_status": "PASS_FIRST_TRY",
+      "ship_allowed": true,
+      "attempts": 1,
+      "comet_calibrated": 0.989,
+      "labse_cosine": 1,
+      "me5_cosine": 0.968,
+      "backtrans_chrfpp": 100,
+      "backtrans_bleu": 100,
+      "bullets": [
+        "First, automating software creation and upkeep is the engineering goal, while neural models, formal solvers, and exact state machines are substrate choices rather than the goal itself.",
+        "Second, autoregressive token loops inflate code volume over a thousandfold with eighty-five percent input-context overhead, saturating prompted benchmarks while finding only four point seven percent of unprompted hidden bugs.",
+        "Third, shrinking the stochastic surface into canonical program forms, isolated mutant gates, lookup cascades, and signed seventy-four-point-nine microjoule memory receipts locks execution across four processor architectures."
       ]
     }
   ]

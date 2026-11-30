@@ -1,0 +1,59 @@
+WEBVTT
+Kind: captions
+Language: en
+
+1
+00:00:01.830 --> 00:00:48.884
+<v Elena>Welcome to Episode Twenty — our milestone twentieth broadcast on OpenIE Research Radio! I'm Elena, joined at the table by empirical foil Marcus, formal verification and silicon architect Claire, and energetic skeptic Liam. Full disclosure right up front: all four of us are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices and grounded strictly in repository commits, hardware shunt logs, and Signed Provenance, Self-Checked receipts. Today we're diving into Study Thirty-Two — Pipelines for Software Development and Maintenance Automation: Goal First, Substrate as Choice — and asking why re-deriving source code one token at a time hits a hard engineering wall.
+
+2
+00:00:49.094 --> 00:01:16.457
+<v Marcus>Let me start with the obvious pushback, Elena. If you look at public coding leaderboards this month, frontier autoregressive coding agents are scoring near ninety-nine percent on prompted SWE-bench subsets. Developers use four-layer token pipelines every day: prompt an agent, stuff the repo context, sample patches, run unit tests. If that four-layer loop is already saturating prompted benchmarks, why claim the pipeline architecture itself is hitting a ceiling?
+
+3
+00:01:16.737 --> 00:02:05.740
+<v Claire>Because prompted ticket resolution and unprompted software maintenance measure two completely different failure surfaces, Marcus. Look at the numbers inside the four-layer autoregressive coding pipeline. First, to produce a twenty-line patch, multi-turn agent loops inflate total token volume roughly one thousand to twelve hundred times over the final committed diff, with around eighty-five percent of tokens burned re-reading input context on every turn. Second, when you remove the human-authored bug report that points straight at the broken file — moving from prompted SWE-bench near ninety-nine percent to unprompted SWE-sweep repository-wide hidden-bug discovery — resolution collapses to roughly four point seven percent.
+
+4
+00:02:05.950 --> 00:02:31.190
+<v Liam>Hold on though, Claire — let's apply that same skepticism in reverse! Computer science tried pure deductive and symbolic program synthesis in the eighties, nineties, and two-thousands. Pure formal synthesis choked whenever real-world specifications got noisy or incomplete. You can't write a twenty-thousand-line web service purely by feeding first-order logic to an SMT solver from scratch, can you?
+
+5
+00:02:31.470 --> 00:02:49.254
+<v Elena>And Study Thirty-Two doesn't claim pure classical synthesis won on open-ended intent! That is Goal First, Substrate as Choice: human intent benefits from statistical or world-model proposal, while syntax, types, and state invariants belong to deterministic substrates.
+
+6
+00:02:49.534 --> 00:03:34.837
+<v Claire>Exactly. Across both external engineering systems and our own repositories, every pipeline that survives contact with large codebases converges on one structural invariant: shrink the stochastic surface area. Look at Moderne running deterministic lossless syntax trees across millions of lines instead of asking a language model to edit whitespace, or SchemaGuard constraining structured interfaces, or Gordian and Compiled AI compiling recurring agent paths into fixed graphs alongside e-graph equality saturation and SMT-backed repair. Neural inference proposes at the boundary; deterministic machinery owns everything downstream.
+
+7
+00:03:35.047 --> 00:03:52.792
+<v Marcus>Okay, walk me through the concrete OpenIE spine from source files down to machine code, and show me where bugs actually get stopped. Because if an AI model writes both the specification test and the implementation patch, we already saw in Kit Eight that shared-context self-grading waves almost everything through!
+
+8
+00:03:53.002 --> 00:04:31.291
+<v Liam>One hundred ninety-nine out of two hundred defective AST mutants slipped right past shared-context tests in Kit Eight at commit d036b64! Even isolating the spec session alone still leaked one hundred forty-six out of two hundred through weak assertions. You only hit zero out of two hundred escaped bugs — while cutting AMD Zen 5 Linux RAPL reported_j forty-five point two-two times down to twelve hundred twenty-three point seven microjoules — when you enforce context orthogonality, Spec orthogonal to Impl, behind a one-hundred-percent AST mutant kill gate and an in-loop grammar mask.
+
+9
+00:04:31.571 --> 00:04:58.761
+<v Claire>Once an obligation passes that gate, The Language Constellation at commit 258cbb11 maps twelve thousand one hundred seventeen catalogued languages and two hundred seventy measured tree-sitter grammars across one hundred thirty-one constructs into RCE canonical De Bruijn form P equals S, E, delta, D, lambda, where FormJEPA steers search without ever judging admission.
+
+10
+00:04:59.041 --> 00:05:35.050
+<v Elena>At commit 258cbb11, RCE Gears G0 through G5 close all twelve hundred eighty standard-library entries under CapSandbox and emit native ARM64, x86-64, static Linux RISC-V RV64IM ELF64, and WebAssembly, while Jetson Thor TI INA3221 shunts measure 0.1639 microjoules gross per G0 lookup and 1,102.81 microjoules per four-artifact compile.
+
+11
+00:05:35.330 --> 00:06:28.706
+<v Claire>Now connect that to lut-adapt v3.7 at commit 24536149! Compiling recurring logic into LUT6 slabs solves all one hundred eighty-three of one hundred eighty-three ARC-AGI-3 levels across twenty-five wins, compresses one-gigabyte enwik9 via MoL-LTCB-CM8 to 168.31 megabytes at 1.3465 bits per byte, spans twenty-four bit-exact waiOS fabrics including ICE40 LUT4 FPGA and big-endian s390x with a 300.11-times Thor INA3221 measured_j cut, and checks two hundred two six-kernel Lean 4.36.0 proofs.
+
+12
+00:06:28.916 --> 00:06:53.705
+<v Liam>That downward compilation story is wild on throughput and joules, Claire, but let me press on five-year software maintenance. Real engineering teams get burned when architectural assumptions contradict each other six months apart, and stuffing chat transcripts into a vector database silently blurs opposing constraints into cosine mush. How does this pipeline handle institutional memory without hiding disagreements?
+
+13
+00:06:53.985 --> 00:07:36.162
+<v Elena>That is why Kit Ten — Scholar times JouleDB v0.28 at commit 8a05945 — closes the spine! Scholar-jouledb-ppd/1 seals 579-byte COSE_Sign1 receipts into thirty-seven morphic basins at 74.90 microjoules per distinction on Zen 5 RAPL reported_j — 12.89 times lower energy than BM25 plus float32 scan — while a 40,960-byte VSA hologram with non_arbiter equals true preserves all 128 opposing stances and five truth.lock flags intact.
+
+14
+00:07:36.372 --> 00:08:25.100
+<v Marcus>Let's lock our epistemic guardrails before we sign off. Every measurement we audited today — Thor TI INA3221 and INA238 board shunts as measured_j, AMD Zen 5 Linux RAPL counters as reported_j, analytical bounds as est_j, and Lean 4.36.0 six-kernel proofs plus studio voice synthesis as unmetered — stays strictly orthogonal and is never summed across classes. Everything ships under Signed Provenance, Self-Checked with one-command Apache 2.0 replication kits, zero external lab reviews claimed yet, and all twenty OpenIE Research Radio broadcasts sealed in our updated WAI1 BLAKE3 and Ed25519 Merkle receipt bundle at research.openie.dev!

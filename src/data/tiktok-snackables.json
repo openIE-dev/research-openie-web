@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "title": "OpenIE Research TV — 9:16 Snackable Vertical Editions",
-  "study_count": 31,
+  "study_count": 32,
   "resolution": "1080x1920",
   "aspect_ratio": "9:16",
   "fps": 60,
@@ -12,8 +12,8 @@
     "y_min": 164,
     "y_max": 1485
   },
-  "total_bytes": 124207058,
-  "total_mb": 118.45,
+  "total_bytes": 135267986,
+  "total_mb": 129.0,
   "studies": [
     {
       "id": "from-ephemeral-inference-to-compiled-agency",
@@ -57,6 +57,46 @@
         }
       },
       "source_sheet_url": "/sourcesheets/from-ephemeral-inference-to-compiled-agency/"
+    },
+    {
+      "id": "software-automation-pipelines",
+      "short_title": "Software Automation: Goal First, Substrate Choice",
+      "title": "Pipelines for Software Development & Maintenance Automation: Goal First, Substrate as Choice",
+      "category": "Reality Code Engine",
+      "paper_url": "/papers/software-automation-pipelines/",
+      "narrator_name": "Devon",
+      "video_url": "/media/tv/tiktok/software-automation-pipelines-tiktok.mp4",
+      "poster_url": "/media/tv/tiktok/software-automation-pipelines-tiktok.jpg",
+      "vtt_url": "/media/tv/tiktok/software-automation-pipelines-tiktok.vtt",
+      "duration_s": 42.83,
+      "bytes": 11060928,
+      "sha256": "f270ab3eea19110dd53e43ea801ae615727df376e268e7ad10c0608a02a28ed4",
+      "blake3": "a3f837f8ab6839706f01e646e91a708187b148bb4d8eeecea5558ad2d4f7495e",
+      "hook_headline": "Software Automation: Goal First, Substrate Choice · 4.7% Unprompted Gap · 183/183 ARC-3 · 74.90 µJ/Distinction",
+      "headline_metric": "4.7% Unprompted Gap · 183/183 ARC-3 · 74.90 µJ/Distinction",
+      "plain_bullets": [
+        "Automating software creation and upkeep is the engineering goal, while neural models, formal solvers, and exact state machines are substrate choices rather than the goal itself.",
+        "Autoregressive token loops inflate code volume over a thousandfold with eighty-five percent input-context overhead, saturating prompted benchmarks while finding only four point seven percent of unprompted hidden bugs.",
+        "Shrinking the stochastic surface into canonical program forms, isolated mutant gates, lookup cascades, and signed seventy-four-point-nine microjoule memory receipts locks execution across four processor architectures."
+      ],
+      "energy_tier": "Board Shunt & Chip Counters",
+      "energy_disclosure": "Signed Provenance · Self-Checked (@ 258cbb11, @ 24536149, @ 8a05945). Jetson Thor TI INA3221 DC shunts (measured_j) and Zen 5 RAPL counters (reported_j) stay strictly orthogonal.",
+      "tiktok_caption": "Software Automation: Goal First, Substrate Choice - 4.7% Unprompted Gap · 183/183 ARC-3 · 74.90 µJ/Distinction\n\n1) Automating software creation and upkeep is the engineering goal, while neural models, formal solvers, and exact state machines are substrate choices rather than the goal itself.\n2) Autoregressive token loops inflate code volume over a thousandfold with eighty-five percent input-context overhead, saturating prompted benchmarks while finding only four point seven percent of unprompted hidden bugs.\n3) Shrinking the stochastic surface into canonical program forms, isolated mutant gates, lookup cascades, and signed seventy-four-point-nine microjoule memory receipts locks execution across four processor architectures.\n\nEnergy (Board Shunt & Chip Counters): Signed Provenance · Self-Checked (@ 258cbb11, @ 24536149, @ 8a05945). Jetson Thor TI INA3221 DC shunts (measured_j) and Zen 5 RAPL counters (reported_j) stay strictly orthogonal.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai · Source sheet: https://research.openie.dev/sourcesheets/software-automation-pipelines/",
+      "tiktok_api_v2_init_payload": {
+        "post_info": {
+          "title": "Software Automation: Goal First, Substrate Choice - 4.7% Unprompted Gap · 183/183 ARC-3 · 74.90 µJ/Distinction\n\n1) Automating software creation and upkeep is the engineering goal, while neural models, formal solvers, and exact state machines are substrate choices rather than the goal itself.\n2) Autoregressive token loops inflate code volume over a thousandfold with eighty-five percent input-context overhead, saturating prompted benchmarks while finding only four point seven percent of unprompted hidden bugs.\n3) Shrinking the stochastic surface into canonical program forms, isolated mutant gates, lookup cascades, and signed seventy-four-point-nine microjoule memory receipts locks execution across four processor architectures.\n\nEnergy (Board Shunt & Chip Counters): Signed Provenance · Self-Checked (@ 258cbb11, @ 24536149, @ 8a05945). Jetson Thor TI INA3221 DC shunts (measured_j) and Zen 5 RAPL counters (reported_j) stay strictly orthogonal.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai · Source sheet: https://research.openie.dev/sourcesheets/software-automation-pipelines/",
+          "privacy_level": "PUBLIC_TO_EVERYONE",
+          "disable_duet": false,
+          "disable_comment": false,
+          "disable_stitch": false,
+          "video_cover_timestamp_ms": 1500
+        },
+        "source_info": {
+          "source": "PULL_FROM_URL",
+          "video_url": "https://research.openie.dev/media/tv/tiktok/software-automation-pipelines-tiktok.mp4"
+        }
+      },
+      "source_sheet_url": "/sourcesheets/software-automation-pipelines/"
     },
     {
       "id": "rce-form-jepa",

@@ -1,0 +1,22 @@
+---
+import PaperLayout from '../../layouts/PaperLayout.astro';
+import { Content, getHeadings, frontmatter } from '../../content/papers/software-automation-pipelines.md';
+
+const headings = getHeadings();
+---
+
+<PaperLayout
+  title={frontmatter.title}
+  deck={frontmatter.deck}
+  status={frontmatter.status}
+  author={frontmatter.author}
+  figuresHref={frontmatter.figures}
+  pdfHref={frontmatter.pdf}
+  description="Reframing AI coding as computer automation of software development and software maintenance—comparing autoregressive token loops, pure symbolic synthesis, neuro-symbolic hybrids, and deterministic Form-and-projection cascades across verification soundness, unprompted repository discovery, and joules."
+  headings={headings}
+  paperId={frontmatter.id}
+  basePath="/papers/"
+  genre="Research paper: software automation pipelines, verification gates, neuro-symbolic synthesis, and thermodynamic cost structure"
+>
+  <Content />
+</PaperLayout>

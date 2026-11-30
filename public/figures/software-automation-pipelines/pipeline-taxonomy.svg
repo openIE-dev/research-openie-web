@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="t d">
+  <title id="t">Software automation pipelines: stochastic runtime surface versus deterministic gate</title>
+  <desc id="d">Four horizontal architectural lanes comparing Autoregressive Token Loops (100 percent stochastic runtime surface, flat O(N * T_ctx) token cost), Pure Symbolic Synthesis (0 percent stochastic surface, combinatorial AST and path bounds), Bounded Neuro-Symbolic Hybrids (solver-pruned 91 to 96 percent token cut and 100 percent grammar mask compliance), and Deterministic Form plus Constellation 6-Gear Cascade (270 grammars onto 131 constructs, Spec orthogonal to Impl mutant gate with 0 of 200 escapes, and 9.17 nJ net dynamic G0 lookup floor on Jetson AGX Thor INA3221 measured_j).</desc>
+  <defs>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0 1 L9 5 L0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0 1 L9 5 L0 9 z" fill="#009E73"/>
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="758" rx="18" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="38" y="52" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="23.5" font-weight="800" fill="#0f172a">Four pipelines for computer automation of software development &amp; maintenance</text>
+  <text x="38" y="82" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#475569">Shaded red/amber boxes mark stochastic runtime steps; green boxes mark deterministic verification or canonical lookup (Sections 1, 3, and 4).</text>
+  <rect x="988" y="24" width="174" height="34" rx="17" fill="#f8fafc" stroke="#0072B2" stroke-width="2"/>
+  <text x="1075" y="46" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0072B2" text-anchor="middle">Architecture figure</text>
+
+  <!-- Column headers -->
+  <text x="135" y="116" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#64748b" text-anchor="middle" letter-spacing="0.8">INPUT SURFACE</text>
+  <text x="390" y="116" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#64748b" text-anchor="middle" letter-spacing="0.8">RUNTIME ENGINE &amp; STOCHASTIC AREA</text>
+  <text x="705" y="116" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#64748b" text-anchor="middle" letter-spacing="0.8">ADMISSION &amp; VERIFICATION SPINE</text>
+  <text x="1015" y="116" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#64748b" text-anchor="middle" letter-spacing="0.8">REPEAT-TASK COST &amp; DISCOVERY</text>
+
+  <!-- LANE 1: Autoregressive Token Loop -->
+  <rect x="28" y="128" width="1144" height="132" rx="14" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.5"/>
+  <text x="44" y="152" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="800" fill="#9a3412">1 · Dominant Autoregressive Token Loop ("AI Coding") — 100% Stochastic Runtime Surface</text>
+
+  <rect x="44" y="166" width="182" height="76" rx="10" fill="#ffffff" stroke="#fdba74" stroke-width="1.5"/>
+  <text x="135" y="194" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="middle">Raw UTF-8 Repo + Issue</text>
+  <text x="135" y="214" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle">~85% tokens re-read</text>
+  <text x="135" y="231" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle">static context [5]</text>
+
+  <line x1="226" y1="204" x2="256" y2="204" stroke="#475569" stroke-width="2" marker-end="url(#arr-slate)"/>
+
+  <rect x="260" y="166" width="262" height="76" rx="10" fill="#fee2e2" stroke="#D55E00" stroke-width="2"/>
+  <text x="391" y="193" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#7f1d1d" text-anchor="middle">Dense / MoE Token Rollout</text>
+  <text x="391" y="213" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#991b1b" text-anchor="middle">1,000–1,200× chat tokens [5]</text>
+  <text x="391" y="230" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#991b1b" text-anchor="middle">Re-derives syntax every turn</text>
+
+  <line x1="522" y1="204" x2="552" y2="204" stroke="#475569" stroke-width="2" marker-end="url(#arr-slate)"/>
+
+  <rect x="556" y="166" width="292" height="76" rx="10" fill="#fff1f2" stroke="#f43f5e" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <text x="702" y="193" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#881337" text-anchor="middle">Shared-Context Unit Tests</text>
+  <text x="702" y="213" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#9f1239" text-anchor="middle">199/200 (99.5%) AST mutants escape</text>
+  <text x="702" y="230" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#9f1239" text-anchor="middle">under naive self-written specs (Kit #8)</text>
+
+  <line x1="848" y1="204" x2="878" y2="204" stroke="#475569" stroke-width="2" marker-end="url(#arr-slate)"/>
+
+  <rect x="882" y="166" width="272" height="76" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="1018" y="193" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#D55E00" text-anchor="middle">Task 10,000 = Task 1 Cost</text>
+  <text x="1018" y="213" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle">Prompted: ~75–95% · Unprompted: ~4.7%</text>
+  <text x="1018" y="230" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle">Permanent GPU opex coupling</text>
+
+  <!-- LANE 2: Pure Symbolic / Deductive Synthesis -->
+  <rect x="28" y="274" width="1144" height="132" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="44" y="298" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="800" fill="#0369a1">2 · Pure Deductive &amp; Symbolic Synthesis (SyGuS, CEGIS, KLEE, E-Graphs) — 0% Stochastic Surface</text>
+
+  <rect x="44" y="312" width="182" height="76" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="135" y="340" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="middle">Formal Logical Spec</text>
+  <text x="135" y="360" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle">SMT-LIB / SyGuS-IF</text>
+  <text x="135" y="377" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle">High manual spec effort</text>
+
+  <line x1="226" y1="350" x2="256" y2="350" stroke="#475569" stroke-width="2" marker-end="url(#arr-slate)"/>
+
+  <rect x="260" y="312" width="262" height="76" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="391" y="339" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0c4a6e" text-anchor="middle">SMT / E-Graph / Path Fork</text>
+  <text x="391" y="359" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#075985" text-anchor="middle">Z3, egg equality saturation,</text>
+  <text x="391" y="376" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#075985" text-anchor="middle">symbolic bitvector search [9–11, 13]</text>
+
+  <line x1="522" y1="350" x2="552" y2="350" stroke="#475569" stroke-width="2" marker-end="url(#arr-slate)"/>
+
+  <rect x="556" y="312" width="292" height="76" rx="10" fill="#ecfdf5" stroke="#009E73" stroke-width="1.5"/>
+  <text x="702" y="339" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#065f46" text-anchor="middle">Deductive Soundness</text>
+  <text x="702" y="359" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#047857" text-anchor="middle">0% syntax or type hallucination;</text>
+  <text x="702" y="376" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#047857" text-anchor="middle">exact on decidable theories</text>
+
+  <line x1="848" y1="350" x2="878" y2="350" stroke="#475569" stroke-width="2" marker-end="url(#arr-slate)"/>
+
+  <rect x="882" y="312" width="272" height="76" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="1018" y="339" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0369a1" text-anchor="middle">Zero Model Tokens, O(2^b) Wall</text>
+  <text x="1018" y="359" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle">Strong local bug witnesses;</text>
+  <text x="1018" y="376" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle">stalls on large ASTs &amp; heap aliasing</text>
+
+  <!-- LANE 3: Bounded Neuro-Symbolic Hybrid -->
+  <rect x="28" y="420" width="1144" height="132" rx="14" fill="#fefce8" stroke="#fde047" stroke-width="1.5"/>
+  <text x="44" y="444" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="800" fill="#854d0e">3 · Bounded Neuro-Symbolic Hybrids (Gordian, SchemaGuard, Moderne LST) — Narrowed Proposer</text>
+
+  <rect x="44" y="458" width="182" height="76" rx="10" fill="#ffffff" stroke="#eab308" stroke-width="1.5"/>
+  <text x="135" y="486" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="middle">Typed AST / LST Graph</text>
+  <text x="135" y="506" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle">Mainstream source parsed</text>
+  <text x="135" y="523" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle">into semantic trees [17]</text>
+
+  <line x1="226" y1="496" x2="256" y2="496" stroke="#475569" stroke-width="2" marker-end="url(#arr-slate)"/>
+
+  <rect x="260" y="458" width="262" height="76" rx="10" fill="#fef3c7" stroke="#E69F00" stroke-width="2"/>
+  <text x="391" y="485" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#78350f" text-anchor="middle">Bounded Neural Proposer</text>
+  <text x="391" y="505" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#92400e" text-anchor="middle">91–96% token cut via solver prune [15]</text>
+  <text x="391" y="522" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#92400e" text-anchor="middle">Selects recipes, not raw files</text>
+
+  <line x1="522" y1="496" x2="552" y2="496" stroke="#475569" stroke-width="2" marker-end="url(#arr-slate)"/>
+
+  <rect x="556" y="458" width="292" height="76" rx="10" fill="#ecfdf5" stroke="#009E73" stroke-width="1.5"/>
+  <text x="702" y="485" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#065f46" text-anchor="middle">CFG Mask + Deterministic Recipe</text>
+  <text x="702" y="505" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#047857" text-anchor="middle">100% schema/grammar validity vs 23%</text>
+  <text x="702" y="522" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#047857" text-anchor="middle">JSON-mode failure [16]; deterministic LST</text>
+
+  <line x1="848" y1="496" x2="878" y2="496" stroke="#475569" stroke-width="2" marker-end="url(#arr-slate)"/>
+
+  <rect x="882" y="458" width="272" height="76" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="1018" y="485" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#b45309" text-anchor="middle">10×–45× Gate &amp; Token Savings</text>
+  <text x="1018" y="505" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle">45.22× Zen 5 RAPL reported_j cut</text>
+  <text x="1018" y="522" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle">(Kit #8 Arm D); build-time Compiled AI</text>
+
+  <!-- LANE 4: Deterministic Form + Constellation 6-Gear Cascade -->
+  <rect x="28" y="566" width="1144" height="142" rx="14" fill="#ecfdf5" stroke="#009E73" stroke-width="2"/>
+  <text x="44" y="591" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="800" fill="#065f46">4 · Deterministic Form + Constellation 6-Gear Cascade (+ Apache-2.0 Standards Bridge) — Shrinking Residual</text>
+
+  <rect x="44" y="605" width="182" height="86" rx="10" fill="#ffffff" stroke="#009E73" stroke-width="1.8"/>
+  <text x="135" y="630" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="middle">Constellation + Basins</text>
+  <text x="135" y="650" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.5" fill="#047857" text-anchor="middle">270 grammars / 131 constructs</text>
+  <text x="135" y="667" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11" fill="#047857" text-anchor="middle">De Bruijn · JouleDB 37.3× smaller</text>
+  <text x="135" y="683" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569" text-anchor="middle">12,117 languages catalogued</text>
+
+  <line x1="226" y1="648" x2="256" y2="648" stroke="#009E73" stroke-width="2.4" marker-end="url(#arr-teal)"/>
+
+  <rect x="260" y="605" width="262" height="86" rx="10" fill="#d1fae5" stroke="#009E73" stroke-width="2"/>
+  <text x="391" y="630" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#064e3b" text-anchor="middle">6-Gear Cost Cascade</text>
+  <text x="391" y="650" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#065f46" text-anchor="middle">G0 Lookup (1,280/1,280 stdlib) → G1/G2</text>
+  <text x="391" y="667" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#065f46" text-anchor="middle">→ G3 FormJEPA (96/96, 35/35) → G4/G5</text>
+  <text x="391" y="683" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.5" fill="#047857" text-anchor="middle">Neural wakes only on cold misses</text>
+
+  <line x1="522" y1="648" x2="552" y2="648" stroke="#009E73" stroke-width="2.4" marker-end="url(#arr-teal)"/>
+
+  <rect x="556" y="605" width="292" height="86" rx="10" fill="#ffffff" stroke="#009E73" stroke-width="2"/>
+  <text x="702" y="630" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#064e3b" text-anchor="middle">Spec ⊥ Impl + Replay + 6 Kernels</text>
+  <text x="702" y="650" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#047857" text-anchor="middle">0/200 mutant escapes · 1.04 µs Wasm M3</text>
+  <text x="702" y="667" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#047857" text-anchor="middle">5,393 Lean 4.36.0 thms · 4-ISA binaries</text>
+  <text x="702" y="683" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569" text-anchor="middle">COSE_Sign1 + OTel orthogonal receipts</text>
+
+  <line x1="848" y1="648" x2="878" y2="648" stroke="#009E73" stroke-width="2.4" marker-end="url(#arr-teal)"/>
+
+  <rect x="882" y="605" width="272" height="86" rx="10" fill="#ffffff" stroke="#009E73" stroke-width="2"/>
+  <text x="1018" y="630" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#009E73" text-anchor="middle">9.17 nJ G0 Floor (38.9M× Cut)</text>
+  <text x="1018" y="650" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">Thor INA3221 net measured_j (@ 258cbb11)</text>
+  <text x="1018" y="667" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#475569" text-anchor="middle">29.86× Zipf(0.85) stream cut (@ 6a22dee)</text>
+  <text x="1018" y="683" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.5" fill="#475569" text-anchor="middle">98.5% GE-H6 fault check · 0 edit escapes</text>
+
+  <!-- Footer invariant note -->
+  <text x="38" y="736" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14" font-style="italic" fill="#475569">Design invariant: durable pipelines bound stochastic generation behind context-isolated checks and crystallize admitted solutions into G0 lookups.</text>
+</svg>

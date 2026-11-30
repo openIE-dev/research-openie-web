@@ -5,11 +5,11 @@
   "provenance_status": "Signed Provenance · Self-Checked",
   "review_status_default": "machine",
   "orthogonality_invariant": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered",
-  "studies_count": 31,
-  "horizontal_films_count": 124,
-  "vertical_films_count": 31,
-  "total_films_count": 155,
-  "radio_episodes_count": 19,
+  "studies_count": 32,
+  "horizontal_films_count": 128,
+  "vertical_films_count": 32,
+  "total_films_count": 160,
+  "radio_episodes_count": 20,
   "spoken_selector_codes_count": 50,
   "sign_language_slots_count": 5,
   "speakers_reach_millions": 7787.5,
@@ -111,26 +111,26 @@
     "selector_codes_count": 50,
     "voiced_90s_languages_count": 29,
     "voiced_90s_synthesized_languages_count": 31,
-    "voiced_15s_variants_count": 818,
+    "voiced_15s_variants_count": 819,
     "voiced_15s_synthesized_variants_count": 899,
     "voiced_15s_quarantined_variants_count": 83,
-    "captioned_15s_variants_count": 1452,
-    "voiced_90s_variants_count": 142,
+    "captioned_15s_variants_count": 1453,
+    "voiced_90s_variants_count": 143,
     "voiced_90s_synthesized_variants_count": 124,
     "voiced_90s_quarantined_variants_count": 9,
     "radio_rss_feeds_on_disk_count": 31,
     "radio_rss_target_feeds_count": 31,
-    "radio_opus_24kbps_on_disk_count": 19,
+    "radio_opus_24kbps_on_disk_count": 20,
     "radio_multilang_digest_count": 31,
-    "ad_extended_m4a_studies_count": 31,
-    "ad_voiced_mix_m4a_studies_count": 31,
-    "accessible_cues_vtt_studies_count": 31,
-    "mobile_sub1mb_mp4_studies_count": 31,
+    "ad_extended_m4a_studies_count": 32,
+    "ad_voiced_mix_m4a_studies_count": 32,
+    "accessible_cues_vtt_studies_count": 32,
+    "mobile_sub1mb_mp4_studies_count": 32,
     "mobile_lowbw_max_bytes": 677829,
-    "easy_read_tv_studies_count": 31,
-    "easy_read_radio_episodes_count": 19,
-    "braille_html_transcripts_count": 50,
-    "sourcesheets_count": 31,
+    "easy_read_tv_studies_count": 32,
+    "easy_read_radio_episodes_count": 20,
+    "braille_html_transcripts_count": 52,
+    "sourcesheets_count": 32,
     "aac_concepts_count": 38,
     "asr_verified_tracks_total": 1054,
     "fleet_mean_15s_wer": 0.2198,
@@ -337,34 +337,34 @@
       "mean_lufs": -16.24,
       "mean_labse_cosine": 1,
       "15s": {
-        "voiced_count": 31,
+        "voiced_count": 32,
         "voiced_synthesized_count": 29,
         "voiced_quarantined_count": 0,
-        "captioned_count": 31,
-        "text_count": 31,
+        "captioned_count": 32,
+        "text_count": 32,
         "review_status": "machine",
         "reviewer_orcid": null
       },
       "45s": {
-        "voiced_count": 31,
-        "captioned_count": 31,
-        "text_count": 31,
+        "voiced_count": 32,
+        "captioned_count": 32,
+        "text_count": 32,
         "review_status": "machine",
         "reviewer_orcid": null
       },
       "90s": {
-        "voiced_count": 31,
+        "voiced_count": 32,
         "voiced_synthesized_count": 4,
         "voiced_quarantined_count": 0,
-        "captioned_count": 31,
-        "text_count": 31,
+        "captioned_count": 32,
+        "text_count": 32,
         "review_status": "machine",
         "reviewer_orcid": null
       },
       "180s": {
-        "voiced_count": 31,
-        "captioned_count": 31,
-        "text_count": 31,
+        "voiced_count": 32,
+        "captioned_count": 32,
+        "text_count": 32,
         "review_status": "machine",
         "reviewer_orcid": null
       },
@@ -2886,7 +2886,7 @@
       "15s": {
         "voiced_count": 0,
         "captioned_count": 0,
-        "text_count": 31,
+        "text_count": 32,
         "sign_videos_count": 0,
         "status": "co_design_pending",
         "review_status": "machine",
@@ -2938,7 +2938,7 @@
       "15s": {
         "voiced_count": 0,
         "captioned_count": 0,
-        "text_count": 31,
+        "text_count": 32,
         "sign_videos_count": 0,
         "status": "co_design_pending",
         "review_status": "machine",
@@ -2990,7 +2990,7 @@
       "15s": {
         "voiced_count": 0,
         "captioned_count": 0,
-        "text_count": 31,
+        "text_count": 32,
         "sign_videos_count": 0,
         "status": "co_design_pending",
         "review_status": "machine",
@@ -3042,7 +3042,7 @@
       "15s": {
         "voiced_count": 0,
         "captioned_count": 0,
-        "text_count": 31,
+        "text_count": 32,
         "sign_videos_count": 0,
         "status": "co_design_pending",
         "review_status": "machine",
@@ -3094,7 +3094,7 @@
       "15s": {
         "voiced_count": 0,
         "captioned_count": 0,
-        "text_count": 31,
+        "text_count": 32,
         "sign_videos_count": 0,
         "status": "co_design_pending",
         "review_status": "machine",
@@ -3149,7 +3149,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 677829,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": null,
+      "film_15s_bytes": 5001756,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -3433,6 +3433,50 @@
       "source_sheet_json_url": "/sourcesheets/from-ephemeral-inference-to-compiled-agency.json",
       "braille_transcript_url": "/transcripts/from-ephemeral-inference-to-compiled-agency/"
     },
+    "software-automation-pipelines": {
+      "slug": "software-automation-pipelines",
+      "ad_m4a_url": "/media/tv/accessibility/software-automation-pipelines-15s.ad.m4a",
+      "ad_m4a_exists": true,
+      "ad_vtt_url": "/media/tv/accessibility/software-automation-pipelines-15s.ad.vtt",
+      "ad_vtt_exists": true,
+      "ad_mix_m4a_url": "/media/tv/accessibility/software-automation-pipelines-15s.ad-mix.m4a",
+      "ad_mix_exists": true,
+      "ad_mix_j_per_min": 54.9,
+      "cues_vtt_url": "/media/tv/accessibility/software-automation-pipelines-15s.cues.vtt",
+      "cues_vtt_exists": true,
+      "mobile_mp4_url": "/media/tv/planetary-15s/lowbw/software-automation-pipelines-15s-lowbw.mp4",
+      "mobile_mp4_exists": true,
+      "mobile_mp4_bytes": 827356,
+      "mobile_mp4_j_per_min": 109.41,
+      "film_15s_bytes": 8233543,
+      "langs_15s_voiced": [
+        "en"
+      ],
+      "langs_15s_captioned": [
+        "en"
+      ],
+      "langs_90s_voiced": [
+        "en"
+      ],
+      "planetary_15s_audio": {
+        "en": "/media/tv/planetary-15s/audio/software-automation-pipelines/en.m4a"
+      },
+      "planetary_15s_vtt": {
+        "en": "/media/tv/planetary-15s/captions/software-automation-pipelines/en.vtt"
+      },
+      "planetary_90s_audio": {
+        "en": "/media/tv/films/software-automation-pipelines-90s.mp4"
+      },
+      "planetary_90s_vtt": {
+        "en": "/media/tv/captions/software-automation-pipelines-90s.vtt"
+      },
+      "local_pipeline_j_per_min": 794.21,
+      "local_pipeline_energy_class": "measured_j",
+      "studio_en_energy_class": "unmetered",
+      "source_sheet_url": "/sourcesheets/software-automation-pipelines/",
+      "source_sheet_json_url": "/sourcesheets/software-automation-pipelines.json",
+      "braille_transcript_url": "/transcripts/software-automation-pipelines/"
+    },
     "rce-form-jepa": {
       "slug": "rce-form-jepa",
       "ad_m4a_url": "/media/tv/accessibility/rce-form-jepa-15s.ad.m4a",
@@ -3448,7 +3492,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 669071,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": null,
+      "film_15s_bytes": 4728957,
       "langs_15s_voiced": [
         "en"
       ],
@@ -3492,7 +3536,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 742111,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": null,
+      "film_15s_bytes": 5048618,
       "langs_15s_voiced": [
         "en"
       ],
@@ -3536,7 +3580,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 595234,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": null,
+      "film_15s_bytes": 1516735,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -3732,7 +3776,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 595516,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": null,
+      "film_15s_bytes": 1474983,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -3930,7 +3974,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 609570,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": null,
+      "film_15s_bytes": 1404795,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -4233,7 +4277,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 555734,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": null,
+      "film_15s_bytes": 1294137,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -4429,7 +4473,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 641538,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": null,
+      "film_15s_bytes": 1823765,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -4627,7 +4671,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 590908,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": null,
+      "film_15s_bytes": 1485303,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -4823,7 +4867,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 665527,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": null,
+      "film_15s_bytes": 4810186,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -5021,7 +5065,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 554040,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": null,
+      "film_15s_bytes": 1424223,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -5219,7 +5263,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 704670,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": null,
+      "film_15s_bytes": 4712082,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -5415,7 +5459,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 596782,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": null,
+      "film_15s_bytes": 1410696,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -5613,7 +5657,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 613218,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": null,
+      "film_15s_bytes": 1456223,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -5912,7 +5956,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 616701,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": null,
+      "film_15s_bytes": 1461580,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -6104,7 +6148,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 623149,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": null,
+      "film_15s_bytes": 1688274,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -6300,7 +6344,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 598909,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": null,
+      "film_15s_bytes": 1639752,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -6498,7 +6542,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 549098,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": null,
+      "film_15s_bytes": 1232146,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -6799,7 +6843,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 585537,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": null,
+      "film_15s_bytes": 1792886,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -6995,7 +7039,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 640187,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": null,
+      "film_15s_bytes": 1942919,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -7193,7 +7237,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 532275,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": null,
+      "film_15s_bytes": 1210704,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -7391,7 +7435,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 539935,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": null,
+      "film_15s_bytes": 1219620,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -7589,7 +7633,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 557819,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": null,
+      "film_15s_bytes": 3765076,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -7787,7 +7831,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 588450,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": null,
+      "film_15s_bytes": 1840684,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -7983,7 +8027,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 579825,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": null,
+      "film_15s_bytes": 1520712,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -8175,7 +8219,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 579327,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": null,
+      "film_15s_bytes": 1571898,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -8373,7 +8417,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 599474,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": null,
+      "film_15s_bytes": 1578145,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -8569,7 +8613,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 607072,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": null,
+      "film_15s_bytes": 1487241,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -8765,7 +8809,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 581948,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": null,
+      "film_15s_bytes": 1780680,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -8959,7 +9003,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 560529,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": null,
+      "film_15s_bytes": 1433982,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -9155,7 +9199,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 645619,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": null,
+      "film_15s_bytes": 3651943,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -9334,6 +9378,20 @@
     }
   },
   "radio_assets": {
+    "ep20-software-automation-pipelines": {
+      "id": "ep20-software-automation-pipelines",
+      "number": 20,
+      "opus_url": "/media/radio/opus/ep20-software-automation-pipelines.opus",
+      "opus_exists": true,
+      "opus_bytes": 1628218,
+      "source_sheet_slug": "software-automation-pipelines",
+      "source_sheet_url": "/sourcesheets/software-automation-pipelines/",
+      "braille_transcript_url": "/transcripts/ep20-software-automation-pipelines/",
+      "transcode_j_per_min": 12.41,
+      "kv260_net_j_per_min": 1.64,
+      "transcode_energy_class": "measured_j",
+      "studio_voice_energy_class": "unmetered"
+    },
     "ep19-ltcb-cm7-standards-sel4-h56": {
       "id": "ep19-ltcb-cm7-standards-sel4-h56",
       "number": 19,

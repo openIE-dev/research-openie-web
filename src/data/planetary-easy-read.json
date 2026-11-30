@@ -7,8 +7,8 @@
     "Tawasol (CC-BY-SA-4.0)"
   ],
   "arasaac_pictogram_embedded": false,
-  "tv_studies_count": 31,
-  "radio_episodes_count": 19,
+  "tv_studies_count": 32,
+  "radio_episodes_count": 20,
   "tv_studies": [
     {
       "id": "from-ephemeral-inference-to-compiled-agency",
@@ -149,6 +149,145 @@
       ],
       "source_sheet_url": "/sourcesheets/from-ephemeral-inference-to-compiled-agency/",
       "braille_transcript_url": "/transcripts/from-ephemeral-inference-to-compiled-agency/"
+    },
+    {
+      "id": "software-automation-pipelines",
+      "kind": "tv",
+      "title": "Pipelines for Software Development & Maintenance Automation: Goal First, Substrate as Choice",
+      "short_title": "Software Automation: Goal First, Substrate Choice",
+      "easy_title": "Put Software Goals First and Choose the Right Engine for Each Step",
+      "category": "Reality Code Engine",
+      "wcag_level": "WCAG 2.2 AA",
+      "iso_standard": "ISO 24495-1:2023",
+      "symbol_license": "CC-BY-SA-4.0",
+      "arasaac_embedded": false,
+      "concept_ids": [
+        "concept:deterministic-null",
+        "concept:cheapest-first-cascade",
+        "concept:commit-gate",
+        "concept:receipt"
+      ],
+      "mulberry_symbols": [
+        {
+          "concept_id": "concept:deterministic-null",
+          "symbol_id": "mulberry:clipboard_list",
+          "unicode": "📋",
+          "core_word": "table",
+          "label": "Deterministic Null (Shape D)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:cheapest-first-cascade",
+          "symbol_id": "mulberry:stairs_down",
+          "unicode": "🪜",
+          "core_word": "first",
+          "label": "cheapest-first cascade",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:commit-gate",
+          "symbol_id": "mulberry:security_gate",
+          "unicode": "🛡️",
+          "core_word": "stop",
+          "label": "commit gate",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:receipt",
+          "symbol_id": "mulberry:receipt",
+          "unicode": "🧾",
+          "core_word": "write",
+          "label": "receipt",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        }
+      ],
+      "tawasol_symbols": [
+        {
+          "concept_id": "concept:deterministic-null",
+          "symbol_id": "tawasol:lookup_table",
+          "unicode": "📋",
+          "core_word": "compare",
+          "label": "Deterministic Null (Shape D)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:cheapest-first-cascade",
+          "symbol_id": "tawasol:step_ladder",
+          "unicode": "🪜",
+          "core_word": "easy",
+          "label": "cheapest-first cascade",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:commit-gate",
+          "symbol_id": "tawasol:safety_shield",
+          "unicode": "🛡️",
+          "core_word": "check",
+          "label": "commit gate",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:receipt",
+          "symbol_id": "tawasol:written_receipt",
+          "unicode": "🧾",
+          "core_word": "keep",
+          "label": "receipt",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        }
+      ],
+      "three_points_one_idea": [
+        "Automating software creation and upkeep is the engineering goal, while neural models, formal solvers, and exact state machines are substrate choices rather than the goal itself.",
+        "Autoregressive token loops inflate code volume over a thousandfold with eighty-five percent input-context overhead, saturating prompted benchmarks while finding only four point seven percent of unprompted hidden bugs.",
+        "Shrinking the stochastic surface into canonical program forms, isolated mutant gates, lookup cascades, and signed seventy-four-point-nine microjoule memory receipts locks execution across four processor architectures."
+      ],
+      "one_idea_sentences": [
+        "Automating software building and long-term repair is the real engineering goal.",
+        "Large language models are one tool choice, not the goal itself.",
+        "Token-by-token coding loops re-read huge files and miss 95 percent of hidden repository bugs.",
+        "Separating test rules from code writers catches all 200 test mutations.",
+        "Canonical program forms, fast lookup tables, and 74.90-microjoule signed receipts keep software reliable across chips."
+      ],
+      "visual_overview": "Dark studio stage pairing three plain-language cards with a 3D substrate spine: chaotic token cubes halted at an emerald Spec-orthogonal-to-Impl wall, 270-grammar Constellation rings around a canonical De Bruijn core, four processor pillars, a LUT6 slab, and a golden 74.90 microjoule basin.",
+      "ranked_sound_cues": [
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 0,
+          "cue": "[chime: opening three-point plain-language card — Software Automation: Goal First, Substrate Choice]",
+          "visual_sync": "Visual scene one: Card one glows amber beside a rotating three-dimensional substrate spine where chaotic rose token blocks halt against an emerald specification barrier wall."
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 5,
+          "cue": "[tone: key measurement highlight — 4.7% Unprompted Gap · 183/183 ARC-3 · 74.90 µJ/Distinction]",
+          "visual_sync": "Visual scene two: Card two turns cyan as two hundred seventy grammar rings converge onto a canonical De Bruijn polyhedron at zero escaped syntax mutants."
+        },
+        {
+          "priority": 2,
+          "rank_label": "Contextual",
+          "at_sec": 10.5,
+          "cue": "[click: commit-gate & energy-class badge lock (Board Shunt & Chip Counters)]",
+          "visual_sync": "Visual scene three: Card three locks in emerald as four processor pillars, a sixteen-cell lookup slab, and a golden seventy-four-point-nine microjoule basin seal."
+        },
+        {
+          "priority": 3,
+          "rank_label": "Ambient",
+          "at_sec": 0,
+          "cue": "[silence: zero background music bed behind speech for ≥20 dB foreground clarity]",
+          "visual_sync": "Clean studio narration channel (-16 LUFS stereo)."
+        }
+      ],
+      "source_sheet_url": "/sourcesheets/software-automation-pipelines/",
+      "braille_transcript_url": "/transcripts/software-automation-pipelines/"
     },
     {
       "id": "rce-form-jepa",
@@ -3839,6 +3978,147 @@
     }
   ],
   "radio_episodes": [
+    {
+      "id": "ep20-software-automation-pipelines",
+      "number": 20,
+      "kind": "radio",
+      "title": "Ep 20 · Software Development & Maintenance Automation Pipelines: Goal First, Substrate as Choice, 100% ARC-AGI-3 v3.7 & Price-Per-Distinction",
+      "easy_title": "Ep 20: Software Development & Maintenance Automation Pipelines: Goal First, Substrate as Choice, 100% ARC-AGI-3 v3.7 & Price-Per-Distinction",
+      "panel": [
+        "Elena",
+        "Marcus",
+        "Claire",
+        "Liam"
+      ],
+      "wcag_level": "WCAG 2.2 AA",
+      "iso_standard": "ISO 24495-1:2023",
+      "symbol_license": "CC-BY-SA-4.0",
+      "arasaac_embedded": false,
+      "concept_ids": [
+        "concept:deterministic-null",
+        "concept:commit-gate",
+        "concept:receipt",
+        "concept:measured-j"
+      ],
+      "mulberry_symbols": [
+        {
+          "concept_id": "concept:deterministic-null",
+          "symbol_id": "mulberry:clipboard_list",
+          "unicode": "📋",
+          "core_word": "table",
+          "label": "Deterministic Null (Shape D)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:commit-gate",
+          "symbol_id": "mulberry:security_gate",
+          "unicode": "🛡️",
+          "core_word": "stop",
+          "label": "commit gate",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:receipt",
+          "symbol_id": "mulberry:receipt",
+          "unicode": "🧾",
+          "core_word": "write",
+          "label": "receipt",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:measured-j",
+          "symbol_id": "mulberry:electric_plug",
+          "unicode": "🔌",
+          "core_word": "real",
+          "label": "measured_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        }
+      ],
+      "tawasol_symbols": [
+        {
+          "concept_id": "concept:deterministic-null",
+          "symbol_id": "tawasol:lookup_table",
+          "unicode": "📋",
+          "core_word": "compare",
+          "label": "Deterministic Null (Shape D)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:commit-gate",
+          "symbol_id": "tawasol:safety_shield",
+          "unicode": "🛡️",
+          "core_word": "check",
+          "label": "commit gate",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:receipt",
+          "symbol_id": "tawasol:written_receipt",
+          "unicode": "🧾",
+          "core_word": "keep",
+          "label": "receipt",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:measured-j",
+          "symbol_id": "tawasol:power_plug",
+          "unicode": "🔌",
+          "core_word": "wire",
+          "label": "measured_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        }
+      ],
+      "one_idea_sentences": [
+        "Episode 20 is a four-voice research conversation with Elena, Marcus, Claire, Liam.",
+        "Topic in plain words: Elena, Marcus, Claire, and Liam examine why software automation is the goal while intelligence substrates are engineering choices, auditing the 99% SWE-bench vs 4.7% SWE-sweep gap, 270-grammar Constellation + RCE Form G0-G5, lut-adapt v3.7 183/183 ARC-AGI-3 & 168.31 MB enwik9, and Scholar × JouleDB 74.90 µJ/distinction COSE_Sign1 receipts.",
+        "Welcome to Episode Twenty — our milestone twentieth broadcast on OpenIE Research Radio!",
+        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
+        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
+      ],
+      "ranked_sound_cues": [
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 0,
+          "cue": "[broadcast tone: Episode 20 roundtable start — Elena, Marcus, Claire, Liam]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 3.03,
+          "cue": "[citation cue @ 0:03 — STUDY #32 · GOAL FIRST: Software Automation Pipelines: Goal First, Substrate as Choice]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 78.737,
+          "cue": "[citation cue @ 1:18 — 99% vs ~4.7% GAP: 4-Layer LLM Pipeline: 1,000-1,200x Token Bloat & SWE-sweep Drop]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 171.034,
+          "cue": "[citation cue @ 2:51 — STOCHASTIC MINIMA: Neuro-Symbolic Convergence: Moderne ASTs, SchemaGuard, Gordian & Compiled AI]"
+        },
+        {
+          "priority": 3,
+          "rank_label": "Ambient",
+          "at_sec": 0,
+          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
+        }
+      ],
+      "source_sheet_slug": "software-automation-pipelines",
+      "source_sheet_url": "/sourcesheets/software-automation-pipelines/",
+      "braille_transcript_url": "/transcripts/ep20-software-automation-pipelines/"
+    },
     {
       "id": "ep19-ltcb-cm7-standards-sel4-h56",
       "number": 19,
