@@ -186,7 +186,14 @@ elif id_ == "rce-jepa":
     measure = (
         '<div class="measurement">\n'
         "<strong>Measurement.</strong> Research paper, open topic, not a journal final.\n"
-        "H2, H15 (single-shot and bounded 5-turn H15-Iterative closing 40/40 residual tasks with 0 contradictions plus DNULLMM1 Gear-0 v2), FormJEPA-v1 (8.42M trainable parameters), FormEBM-v2 (5.85M parameters), and span-normalized FormEBM-v3 (6.05M parameters; H5 AUROC 0.9437, H11 94.0% strict 5-step monotonicity, OOD H15 inversion resolved 0.2585 -> 0.5278) on 1,387 disjoint Forms, plus the 151-task rce repair rung-f audit report Apple M5 Max and Linux x86-64 RAPL on-chip reported_j counters. No hardware rail or wall meter was attached (measured_j = None).\n"
+        "H2, H15 (single-shot and bounded 5-turn H15-Iterative closing 40/40 residual tasks with 0 contradictions plus DNULLMM1 Gear-0 v2), FormJEPA-v1 (8.42M trainable parameters), FormEBM-v2 (5.85M parameters), and span-normalized FormEBM-v3 (6.05M parameters; H5 AUROC 0.9437, H11 94.0% strict 5-step monotonicity, OOD H15 inversion resolved 0.2585 -> 0.5278) on 1,387 disjoint Forms, plus the 151-task rce repair rung-f audit report Apple M5 Max and Linux x86-64 RAPL on-chip reported_j counters (extended in companion FormJEPA @ 8efcd0b0). No hardware rail or wall meter was attached (measured_j = None).\n"
+        "</div>\n"
+    )
+elif id_ == "rce-form-jepa":
+    measure = (
+        '<div class="measurement">\n'
+        "<strong>Measurement.</strong> Research study, open topic, not a journal final.\n"
+        "Across the 4-node heterogeneous FedAvg run at commit 8efcd0b0 (HierFormJepa VICReg + EMA tau = 0.96 over De Bruijn canonical IR: 23.99/24.0 spectral effective rank, 97.92% = 94/96 regime accuracy, 96/96 = 100.0% replay+EARS whole-program synthesis, 0 false admissions; RepoFormJepa 35/35 Rust/Python/C call-graph modules with < 1e-12 drift; and 1,208/1,280 = 94.4% G0 stdlib closure), Node 1 (Apple M5 Max macOS, 0.950 J train / 5,172.3x G0 ratio) and Node 2 (AMD Ryzen AI Max+ 395 Linux, 3.007 J train / 6,035.9x G0 ratio) record on-chip IOReport and RAPL reported_j counters while Node 3 (NVIDIA Jetson AGX Thor Tegra) and Node 4 (Windows 11 Pro x86-64) verify bit-exact SHA-256 digests. Closed-loop 500 Hz MuJoCo 4.0.1 rollouts (4/4 episodes within 0.48 mm, 6.90 N peak force, 8,625 Pa peak pressure) are simulation-in-the-loop (SiL) verification; no external rail shunt or wall meter was attached (board_metered = false, measured_j = None). No fabricated citations.\n"
         "</div>\n"
     )
 elif id_ == "rce-vc":
@@ -266,7 +273,7 @@ elif id_ == "lut-adapt":
     measure = (
         '<div class="measurement">\n'
         "<strong>Measurement.</strong> Research study, draft, not a journal final.\n"
-        "Physical Texas Instruments INA3221 (VDD_CPU_SOC_MSS) and INA238 (VIN) DC shunt joules (measured_j, board_metered = true on NVIDIA Jetson AGX Thor solely in Claims LA-24, LA-28, LA-32, LA-33, LA-38, LA-39, LA-42, LA-44, LA-48, LA-50, and LA-51) are kept strictly separate from five-host RAPL, IOReport, proc_pid_rusage, NVML, browser 15.80 KB WASM, and live Alif Ensemble E3 Cortex-M55 DWT cycle counters (reported_j, board_metered = false), license-free openXC7 320.62 MHz and 142.55 MHz post-PAR .bit timing on XC7A200T (Claims LA-34 and LA-50, board_metered = false), and all FPGA RTL synthesis and VCD/electro-thermal calculations (measured_j = None, board_metered = false across all xck26 UltraScale+ and XC7A200T Artix-7 M.2 rows; est_j / est_mW / est_C). Formal claims (90 theorems across 12 modules including ApexHarnessWalls and DeterministicNullWaios, and 1,454 theorems across four OpenIE repositories, zero sorry, zero opaque, zero ofReduceBool) are accepted inside Linux bubblewrap across all 6/6 independent kernels of lake check --paranoid (Lean 4.36.0). No fabricated citations.\n"
+        "Physical Texas Instruments INA3221 (VDD_CPU_SOC_MSS) and INA238 (VIN) DC shunt joules (measured_j, board_metered = true on NVIDIA Jetson AGX Thor across Claims LA-24..LA-104, including MoL-LTCB-CM7 175.07 MB < 180 MB on 1.00 GB enwik9 and Window 31 231.490x savings at commit f40d642) are kept strictly separate from five-host RAPL, IOReport, proc_pid_rusage, NVML, browser 15.78 KB 26-export WASM, and live Nordic nRF52832 64 KB SRAM and Alif Ensemble E3 Cortex-M55 DWT cycle counters (reported_j, board_metered = false), license-free openXC7 320.62 MHz, 142.55 MHz, and 133.03 MHz post-PAR .bit timing on XC7A200T (Claims LA-34..LA-104, board_metered = false), and all FPGA RTL synthesis and VCD/electro-thermal calculations (measured_j = None, board_metered = false across all xck26 UltraScale+ and XC7A200T Artix-7 M.2 rows; est_j / est_mW / est_C). Formal claims (194 theorems across 26 LutAdapt modules and 1,558 theorems across four OpenIE repositories, zero sorry, zero opaque, zero ofReduceBool) are accepted inside Linux bubblewrap across all 6/6 independent kernels of lake check --paranoid (Lean 4.36.0). No fabricated citations.\n"
         "</div>\n"
     )
 elif id_ == "three-body":
@@ -281,7 +288,7 @@ elif dir_ == "products":
     measure = (
         '<div class="measurement">\n'
         "<strong>Measurement.</strong> Product white paper, kept apart from the research catalog. Not a journal final.\n"
-        "Includes the open jcp-satb-cad-spine (JCR-1 canonical det-CBOR + Ed25519 receipts) and MEI-JCP-Tag-v1 DRC-certified PCB, 3D STEP/STL enclosure, and CR2032 electro-thermal simulation reference; host build counters are reported_j and model schedules are est_j. Physical tag bench power has not been measured (board_metered = false, measured_j = None). No fabricated citations.\n"
+        "Includes Horizon H56 (26-PD + 3-VM seL4 hypervisor @ d744028, live Alif Ensemble DK-E7 quorum @ 87b3a52, VirtIO 1.2, post-quantum ML-KEM-512 / ML-DSA-44 / SLH-DSA / Ascon gates, and 55 Lean 4.36.0 theorems), JCR-1 v1.2 hybrid ML-DSA + Ed25519 receipts, the 310-test jcp-satb-cad-spine, and the MEI-JCP-Tag-v1 DRC-certified PCB, 3D STEP/STL enclosure, and CR2032 electro-thermal simulation reference; host build counters are reported_j and model schedules are est_j. Physical MEI-JCP-Tag-v1 bench power has not been measured (board_metered = false, measured_j = None). No fabricated citations.\n"
         "</div>\n"
     )
 else:

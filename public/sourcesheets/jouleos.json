@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary.sourcesheet.v1",
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-26T19:35:00Z",
+  "generated_at": "2026-11-29T21:30:00Z",
   "study_slug": "jouleos",
   "title": "The Search for JouleOS",
   "short_title": "The Search for JouleOS",
@@ -123,8 +123,8 @@
   "energy_accounting": {
     "orthogonality_invariant": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered",
     "study_primary_evidence_class": "unmetered",
-    "study_energy_tier_label": "Verified Software + Model",
-    "study_energy_disclosure": "Verified software tests and analytical models; no bare-metal power meter used.",
+    "study_energy_tier_label": "Hardware Bench Quorum + OS Spine",
+    "study_energy_disclosure": "Signed Provenance · Self-Checked (Horizon H56 @ d744028 / 87b3a52). Live Alif Ensemble DK-E7 hardware quorum, 310-test Rust spine (78,400 pairs), and 55 Lean 4.36.0 proofs; core OS repo private.",
     "media_local_pipeline_j_per_min": 794.21,
     "media_local_pipeline_kv260_net_j_per_min": 213.67,
     "media_lowbw_15s_mp4_thor_ina3221_j_per_min": 109.41,
@@ -140,7 +140,7 @@
   "claims": [
     {
       "claim_id": "JOULEOS_C01",
-      "statement": "Modern computers stack many separate software layers, and today's AI agents are bolted on top without changing the floor underneath.",
+      "statement": "Instead of bolting AI agents onto legacy kernels, twenty-six isolated user domains and three virtual machines run atop a mathematically checked microkernel with zero kernel-mode drivers.",
       "paper_section": "Abstract",
       "figure_or_table": "Section 1 Summary Table",
       "evidence_class": "unmetered",
@@ -148,7 +148,7 @@
     },
     {
       "claim_id": "JOULEOS_C02",
-      "statement": "None of those underlying layers asks, before an agent acts, how much energy the action will spend or whether it fits.",
+      "statement": "Every driver, network parser, and signature check stays unprivileged in user space while live four-core microcontroller silicon and dual neural accelerators enforce hardware quorum.",
       "paper_section": "1. What this study is",
       "figure_or_table": "Primary Benchmark / Falsifier Table",
       "evidence_class": "unmetered",
@@ -156,7 +156,7 @@
     },
     {
       "claim_id": "JOULEOS_C03",
-      "statement": "A machine built for agents must meter energy honestly, grant strict budgets, and refuse any action that breaks its limit.",
+      "statement": "Before any action commits, fifty-five formal proofs, post-quantum cryptographic seals, and seventy-eight-thousand-pair budget checks refuse uncertified or over-budget work.",
       "paper_section": "2. The view that assumes the floor is fixed",
       "figure_or_table": "Provenance & Energy Attribution Ledger",
       "evidence_class": "unmetered",
@@ -164,7 +164,7 @@
     },
     {
       "claim_id": "JOULEOS_METRIC",
-      "statement": "Headline outcome: 310 Passing Rust Tests · 78,400 Provenance Checks (Verified software tests and analytical models; no bare-metal power meter used.)",
+      "statement": "Headline outcome: 26-PD / 3-VM seL4 (0 Ring-0 LoC) · DK-E7 Quorum · 55 Proofs (Signed Provenance · Self-Checked (Horizon H56 @ d744028 / 87b3a52). Live Alif Ensemble DK-E7 hardware quorum, 310-test Rust spine (78,400 pairs), and 55 Lean 4.36.0 proofs; core OS repo private.)",
       "paper_section": "2. The view that assumes the floor is fixed",
       "figure_or_table": "3D Studio Cutaway (05_mei_jcp_sovereign_tag) & Data Receipts",
       "evidence_class": "unmetered",
@@ -173,10 +173,10 @@
   ],
   "scripts": {
     "15s": {
-      "sha256": "d2819469f5e5b2fd69fa9d906908d6befea4616a88599f03e08e9fc26c7dda0e",
-      "blake3_hex": "5cd95308a593165cef8dd71b4a40ea920e8d4d9a9e68ce6f521a5f3ecb6b7b2c",
-      "duration_s": 21.77,
-      "word_count": 47,
+      "sha256": "4de2c3041ff9b8c8ff6ae31ac9835bee4cdd46cbfbdd1511600b5999f834dcd1",
+      "blake3_hex": "f6aea82f22577604a1bfa4e17f14a42cd82d64a5a655fafc6f24a8d9b3275295",
+      "duration_s": 31.88,
+      "word_count": 72,
       "video_url": "/media/tv/films/jouleos-15s.mp4",
       "vtt_url": "/media/tv/captions/jouleos-15s.vtt",
       "iso24495_checks": {
@@ -205,10 +205,10 @@
       ]
     },
     "45s": {
-      "sha256": "8a46eb456db3c188182f62327c0e45439a4bba6ee231797c6fc4e1c8f59fd000",
-      "blake3_hex": "3c41774cf438c154e94ad8b14bded2ab98abb8f328b7ad692e927e52a956de86",
-      "duration_s": 46.2,
-      "word_count": 106,
+      "sha256": "ef3b99c208262d8616b51b9e6203d7a9c612451c7395e91be758596990951c2a",
+      "blake3_hex": "b0048e40e0f69cb8b04ed3108146b4f2765edfcf76bc2d8fd3dab2cec5b01357",
+      "duration_s": 76.55,
+      "word_count": 158,
       "video_url": "/media/tv/films/jouleos-45s.mp4",
       "vtt_url": "/media/tv/captions/jouleos-45s.vtt",
       "iso24495_checks": {
@@ -238,10 +238,10 @@
       ]
     },
     "90s": {
-      "sha256": "0874cb19b2c02a3ec9dce6d487b35115967104317bd89d38b0e4cd9d34f20e9a",
-      "blake3_hex": "8b5c9c264cd7e147af8fbc68e629a8498a80f64e85b883109d596bc60fb0b665",
-      "duration_s": 87.33,
-      "word_count": 196,
+      "sha256": "a905008653664fdf944bfa24bc2756ffed86acda33c9ae8a1eefe127ee3e3f47",
+      "blake3_hex": "a16ba0ee4cfbd8f1e61b0df9ff7e32490910006f1cb767a7596764bec4e085ae",
+      "duration_s": 117.88,
+      "word_count": 251,
       "video_url": "/media/tv/films/jouleos-90s.mp4",
       "vtt_url": "/media/tv/captions/jouleos-90s.vtt",
       "iso24495_checks": {
@@ -271,10 +271,10 @@
       ]
     },
     "180s": {
-      "sha256": "270472a27505f173e9981c2997a023643449fe0ded9aec32a547e7ce2c652f74",
-      "blake3_hex": "2cc515021953453ba83e5c0a24533729504b0f27b0e7293f9757119924686082",
-      "duration_s": 187.57,
-      "word_count": 397,
+      "sha256": "0b23f26be1aadd4b0b7e70e1fdbcc66d648c388dc984e64c1eed767ced196b24",
+      "blake3_hex": "1ab6c4afbc9f923ad5ff4b65563b5c3e33f099821bc3ea4d050303e978ac13a8",
+      "duration_s": 200.92,
+      "word_count": 405,
       "video_url": "/media/tv/films/jouleos-180s.mp4",
       "vtt_url": "/media/tv/captions/jouleos-180s.vtt",
       "iso24495_checks": {
@@ -305,20 +305,30 @@
     }
   },
   "easy_read": {
-    "easy_title": "An Operating System Built for Energy Budgets",
+    "easy_title": "An Operating System Built for Strict Energy Budgets and Zero Kernel Drivers",
     "three_points_one_idea_sentences": [
-      "This study is about an operating system built for energy budgets.",
-      "Modern computers stack many separate software layers, and today's AI agents are bolted on top without changing the floor underneath.",
-      "None of those underlying layers asks, before an agent acts, how much energy the action will spend or whether it fits.",
-      "A machine built for agents must meter energy honestly, grant strict budgets, and refuse any action that breaks its limit.",
-      "Key result: 310 Passing Rust Tests · 78,400 Provenance Checks.",
-      "Clear math and public price records checked every number."
+      "This study explains an Operating System Built for Strict Energy Budgets and Zero Kernel Drivers.",
+      "Instead of bolting AI agents onto legacy kernels, twenty-six isolated user domains and three virtual machines run atop a mathematically checked microkernel with zero kernel-mode drivers.",
+      "Every driver, network parser, and signature check stays unprivileged in user space while live four-core microcontroller silicon and dual neural accelerators enforce hardware quorum.",
+      "Before any action commits, fifty-five formal proofs, post-quantum cryptographic seals, and seventy-eight-thousand-pair budget checks refuse uncertified or over-budget work.",
+      "Key result: 26-PD / 3-VM seL4 (0 Ring-0 LoC) · DK-E7 Quorum · 55 Proofs.",
+      "Verified across 55 formal proofs, 310 Rust budget tests, and live Alif DK-E7 microcontroller hardware under Signed Provenance, Self-Checked."
     ],
     "concept_ids": [
+      "concept:communication-tool-avalanche",
       "concept:energy-to-correct-completion",
       "concept:source-sheet"
     ],
     "mulberry_symbols": [
+      {
+        "concept_id": "concept:communication-tool-avalanche",
+        "symbol_id": "mulberry:radio_mast",
+        "unicode": "📡",
+        "core_word": "team",
+        "label": "Communication Tool Avalanche",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://mulberrysymbols.org/"
+      },
       {
         "concept_id": "concept:energy-to-correct-completion",
         "symbol_id": "mulberry:electricity",
@@ -339,6 +349,15 @@
       }
     ],
     "tawasol_symbols": [
+      {
+        "concept_id": "concept:communication-tool-avalanche",
+        "symbol_id": "tawasol:signal_tower",
+        "unicode": "📡",
+        "core_word": "signal",
+        "label": "Communication Tool Avalanche",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+      },
       {
         "concept_id": "concept:energy-to-correct-completion",
         "symbol_id": "tawasol:electric_energy",
@@ -401,8 +420,8 @@
       "energy_class": "unmetered",
       "licence": "CC-BY-4.0",
       "variant_doi": "10.5281/zenodo.openie.jouleos.15s.en",
-      "blake3_hex": "3bf5525b2fabc7207b08365097d0735869557b7e945c351002aed094b0663957",
-      "ed25519_signature": "225454f3343c7dae9bda593054d8a9e22326e65ebb93e79c0f99565c8954610c3eb97067306cace2e628be243a378cef500823297b2458bda60b50b4d0f71105",
+      "blake3_hex": "e90caafbad5688c2a545091d7f1b44d9d943e6fe6bf406dd0bc344d81895c95f",
+      "ed25519_signature": "d6908dc1e7fab499ba345bc25456bb0bf6477c4b9cfcbff0a1e72a4817971cb90dfa51dd998f8354e364f153b889f98cff2c28c5ee4397767f61fb94092ef10f",
       "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
     },
     {
@@ -437,8 +456,8 @@
       "energy_class": "unmetered",
       "licence": "CC-BY-4.0",
       "variant_doi": "10.5281/zenodo.openie.jouleos.45s.en",
-      "blake3_hex": "bca01888abd6625abcd6de7981f58cd328699798a6ce8ef1dfa44f80c2c0c2ea",
-      "ed25519_signature": "346608ca156bb9c98b1c214205da38e64df4c7cb61caebe5a0b72deee19976f5ca790060c1d80931ee60e893cc6ca241ec7b0ffc4a8011c7cdefab13a4aca602",
+      "blake3_hex": "564187f0ad8163a5844001985a855f10b544c08cbfb43d0f289304e7d3f6c302",
+      "ed25519_signature": "a7fdf416cad4e94a796f48ea0d4b00c2fee186a2ed9efad4d5c4556874280457b60ffb5ef6290d3f846749ac5c56b224443c1114a620e01dc65f4e808c3cc301",
       "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
     },
     {
@@ -473,8 +492,8 @@
       "energy_class": "unmetered",
       "licence": "CC-BY-4.0",
       "variant_doi": "10.5281/zenodo.openie.jouleos.90s.en",
-      "blake3_hex": "d97f96f41cac8e0d6bd3ab94cdcf81d7e7fff19453a115f04de66855d1c3d3e0",
-      "ed25519_signature": "74662d58b147cb84bdad85f35cfb09dfb90c2922bc5feccd891996179976df88f938e2ffde8d3e6de5940caaf22df321034eaddaf4ccfac0ff091c8d172ab401",
+      "blake3_hex": "ff7c141d6fecc89d8a1ffb1615bf5eeac1ec769554a5879d787d337ffc617209",
+      "ed25519_signature": "aa7966f4c26628ef6b627c00320c55bcc3f7794a9c74b67763f588cc84355b9c5eed9f00c895fe73d6b85ea85ae147c14ee1cebe9ee3862605f1542500dd6d0b",
       "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
     },
     {
@@ -509,8 +528,8 @@
       "energy_class": "unmetered",
       "licence": "CC-BY-4.0",
       "variant_doi": "10.5281/zenodo.openie.jouleos.180s.en",
-      "blake3_hex": "a4fa6d950fbf9c91b1e4cd7a6b05ea509bb48f41212c679aae4c23c34cb8af87",
-      "ed25519_signature": "96583cfb954665b9b06ed267786afba5e90a8c017a3a0098c7fe60d03b002cbfadf6b4153f224a77034fbb6a1a59b2993f82f46e9b0ff0c86fa21b408eafd90f",
+      "blake3_hex": "1740ed4ca08ddc9657e1a514b386ec76b720d50dfd531dba4f3defc8527ff355",
+      "ed25519_signature": "1bd7b06ca2100f75854ab4ccec7d3e6b02bd5d14a377e424c1d7efe78d1e041d79d87f9d77d6369c0557d64fb488001e6f6e553bb590c0172773b052143d9b01",
       "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
     },
     {
@@ -543,8 +562,8 @@
       "energy_class": "measured_j",
       "licence": "CC-BY-4.0",
       "variant_doi": "10.5281/zenodo.openie.jouleos.tiktok.en",
-      "blake3_hex": "fe20d0b7753b83c2284e1b803cba06cbbea7bb4db255e6afe2ea8ad827a0d660",
-      "ed25519_signature": "ff0e7e42b4bf9c4b8befb30bba5bb8b4452938cbf5547f7039f2582ff2053d76525670ea7d3f8df527df8f323f56ae7d3725f3e70c9fead1010589ac2fab4800",
+      "blake3_hex": "167c9d9cdfd933c276adbc824bf91f518e78ff66c18c3e029bf34cd2ba0addc9",
+      "ed25519_signature": "e934053af1cde029130f6eb410c02d23cbf1de81718ace169e92f7115043014e4b4710b8dcecaa7538fff8cb5615556f6580b8b0828cdb3d4aac084553041f04",
       "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
     },
     {
@@ -577,8 +596,8 @@
       "energy_class": "measured_j",
       "licence": "CC-BY-4.0",
       "variant_doi": "10.5281/zenodo.openie.jouleos.15s-ad.en",
-      "blake3_hex": "2f23ce8fca815dbfe98218a6f8107956a194f71878bb5f1b0aa0f8828254821c",
-      "ed25519_signature": "efb8e19a930d151a3efb8b4b537c3dd0a63e27606fad57c7b2cdc344ee80c1f124cb787fe884cb3342137bfac6c69515de335d5fbcdf3f1654d491cfb2758d09",
+      "blake3_hex": "5de4c61a51ffe3edfbba0fd1c9c1b025ffd84ff4fdc9dbfa1c0b39ef2e22b82d",
+      "ed25519_signature": "99794f24a23dce58dfdcc9e7157cd7d5fe2db6545cd871ab6cc05d65661b6ad16cd004b827b00be35eea65da5bc2432a1b4e82fef95dcb59f440c0f692c87607",
       "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
     },
     {
@@ -606,7 +625,7 @@
       "labse_cosine": 1,
       "me5_cosine": 0.9433,
       "backtrans_chrfpp": 100,
-      "comet_calibrated": 0.9801,
+      "comet_calibrated": 0.9865,
       "numbers_exact": true,
       "lufs": -16.6,
       "wcag_checks": {
@@ -2634,8 +2653,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "0ae616f2825c540509ca10f4cd6396922d34757b0c0368ec441a886810537597",
-    "ed25519_signature": "e7c6fc75424a1d217b433fbeb2c62274f0f7ad6cad5616756646ad14fe647b02500a263f35ebd3bbed014d56ce874fabf60327c2380b12eac1a39a284251a400",
+    "blake3_hex": "db2b2b447f16eba4869fc2dfec3b30d91d33370d66a62ab6d8f1046e7d4dd2de",
+    "ed25519_signature": "e7d51e73bb76d58b8d3e3b776501708c01036774a5bc222f787069e4215e07bfb5ad27b83d783306cd7bcc62746f41918066117be6a4d069bc2921ab024d6300",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

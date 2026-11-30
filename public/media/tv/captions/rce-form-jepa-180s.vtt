@@ -1,0 +1,110 @@
+WEBVTT
+NOTE OpenIE Research TV v3.0 — rce-form-jepa (180s) Narrator Ananya
+
+1
+00:00:00.360 --> 00:00:05.054
+First, ordinary code models waste capacity guessing variable names and punctuation,
+
+2
+00:00:05.054 --> 00:00:10.935
+whereas canonical positional structure maps equivalent Rust, Python, and C code to the exact same point.
+
+3
+00:00:11.095 --> 00:00:17.426
+Second, across four federated machines, variance-preserving world models keep nearly full twenty-four-dimensional rank
+
+4
+00:00:17.426 --> 00:00:23.167
+and synthesize all ninety-six unseen programs with zero escaped bugs and five-thousand-fold lookup savings.
+
+5
+00:00:23.327 --> 00:00:28.427
+Third, checked programs run ninety-four point four percent of standard library operations directly
+
+6
+00:00:28.427 --> 00:00:33.268
+in memory and guide a five-hundred-hertz simulated robotic actuator within half a millimeter.
+
+7
+00:00:33.428 --> 00:00:41.725
+Most neural code generators map surface text to surface text, forcing giant networks to rediscover variable-renaming equivalence, syntax punctuation,
+
+8
+00:00:41.725 --> 00:00:49.854
+and execution rules from scratch. Yet inside a deterministic intermediate representation, forward execution is already exact and fast—so a learned
+
+9
+00:00:49.854 --> 00:00:57.037
+world model only needs to steer inverse search in canonical structural space while an executable replay gate decides what passes.
+
+10
+00:00:57.197 --> 00:01:04.579
+In our multi-function repository lifter, procedures written in Rust, Python, and C with completely different variable and helper names normalize
+
+11
+00:01:04.579 --> 00:01:11.551
+to positional De Bruijn indices and deterministic probe traces. Pairwise feature drift stays below ten to the minus twelve—producing the
+
+12
+00:01:11.551 --> 00:01:20.010
+exact same cryptographic digest across languages—and composable helper synthesis verified all thirty-five multi-function modules across more than seventy call edges.
+
+13
+00:01:20.170 --> 00:01:28.697
+Without explicit spread constraints, self-supervised latent predictors collapse onto a trivial constant vector. Combining invariance loss, hinge variance
+
+14
+00:01:28.697 --> 00:01:37.447
+above zero point three zero, off-diagonal covariance penalties, and an eight-regime classifier against an exponential moving-average target encoder preserved
+
+15
+00:01:37.447 --> 00:01:44.637
+a singular-value effective rank of 23.99 out of 24.0 and an elevenfold energy gap between matching and mismatched specifications.
+
+16
+00:01:44.797 --> 00:01:53.685
+Because canonical features strip source identifiers away, four distinct computers—macOS Apple M5 Max at 0.950 joules, Linux AMD Zen 5
+
+17
+00:01:53.685 --> 00:02:02.440
+at 3.007 joules, Linux Tegra Jetson Thor, and Windows 11—trained across 480 local pairs in three Federated Averaging rounds without
+
+18
+00:02:02.440 --> 00:02:12.130
+sharing raw code. On 96 unseen holdout specifications, bounded rollout verified 96 of 96 programs and admitted zero contradictory specifications.
+
+19
+00:02:12.290 --> 00:02:21.436
+Admitted programs crystallize into a content-addressed table where repeat or paraphrased requests resolve in 39.19 microjoules on M5
+
+20
+00:02:21.436 --> 00:02:30.097
+Max and 107.44 microjoules on Zen 5—5,172 to 6,036 times below cold three-stage checking. Expanding typed struct and sum-kind
+
+21
+00:02:30.097 --> 00:02:40.629
+marshalling closed 1,208 of 1,280 standard-library operations in process, while intentionally refusing to forge the remaining 72 host-capability tokens.
+
+22
+00:02:40.789 --> 00:02:50.493
+This three-dimensional cutaway shows polyglot modules converging through the twenty-four-dimensional De Bruijn lattice and replay gate into a five-hundred-hertz MuJoCo
+
+23
+00:02:50.493 --> 00:03:00.254
+4.0.1 prismatic rail cell. Across four perturbed 750-step rollouts, our synthesized proportional-derivative controller converged within 0.48 millimeters at 6.90 newtons
+
+24
+00:03:00.254 --> 00:03:09.783
+peak force and 8,625 pascals pressure—over twenty times below collaborative robot limits—while system identification recovered the exact two-millisecond plant step.
+
+25
+00:03:09.943 --> 00:03:19.104
+Scientific clarity demands candid scope limits. All artifacts in openIE-dev/rce at commit 8efcd0b0 are Signed Provenance, Self-Checked—not externally
+
+26
+00:03:19.104 --> 00:03:27.712
+journal peer-reviewed. Apple IOReport and Linux chip-counter joules are never mixed with physical board shunts or analytical gear constants,
+
+27
+00:03:27.712 --> 00:03:37.180
+and MuJoCo 4.0.1 provides rigid-body simulation-in-the-loop verification while physical load-cell benches and external rail shunts remain open next steps.

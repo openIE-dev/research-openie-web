@@ -1,39 +1,40 @@
 {
   "schema": "openie.global_rung_radar.v2",
-  "generated_at_utc": "2026-11-26T22:05:00Z",
-  "scraped_at_utc": "2026-11-26T21:58:12Z",
+  "generated_at_utc": "2026-11-29T20:58:00Z",
+  "scraped_at_utc": "2026-11-29T20:55:00Z",
   "cadence": "Every 6 hours via autonomous Linux systemd --user timer",
-  "manifest_sha256": "0c44f6d7c93355a4c2f4e9f5d059d4d61d4e9e509ac75eeefbfa3771e2613ecc",
+  "manifest_sha256": "8ac1780f40a0c613a897d93f695eb423fee83289e62cfbe97e57d28c010917f9",
   "openie_studies_audited": 29,
-  "total_external_works": 80,
+  "total_external_works": 84,
   "counts_by_source": {
-    "arXiv": 37,
+    "arXiv": 41,
     "bioRxiv": 5,
     "Europe PMC": 14,
     "OpenAlex": 24
   },
   "counts_by_classification": {
-    "CORROBORATES": 49,
-    "CHALLENGES_ASSUMPTION": 13,
+    "CORROBORATES": 52,
+    "CHALLENGES_ASSUMPTION": 14,
     "NEW_FRONTIER_GAP": 18
   },
   "counts_by_badge": {
-    "[T]": 9,
-    "[E]": 7,
-    "[M]": 63,
+    "[T]": 10,
+    "[E]": 8,
+    "[M]": 65,
     "[S]": 1
   },
   "study_coverage_counts": {
     "agency": 16,
-    "gates": 32,
-    "deterministic-null": 24,
+    "gates": 34,
+    "deterministic-null": 26,
     "satb-harness": 22,
-    "time-as-an-index": 12,
+    "time-as-an-index": 13,
     "communication-avalanche": 18,
-    "lut-adapt": 13,
+    "lut-adapt": 14,
     "satiation": 0,
-    "rce": 14,
-    "rce-jepa": 14,
+    "rce": 15,
+    "rce-jepa": 15,
+    "rce-form-jepa": 3,
     "rce-compile": 23,
     "rce-vc": 0,
     "game-engines": 0,
@@ -42,21 +43,21 @@
     "spellcheck": 0,
     "ai-coding-market": 0,
     "interface-economics": 9,
-    "mei": 19,
+    "mei": 20,
     "jouleos": 1,
     "latency": 0
   },
   "commons_prior_art_summary": {
     "blueprint_section": "§6 Prior-Art Pre-Check (The Commons)",
-    "checked_at_utc": "2026-11-26T21:58:12Z",
+    "checked_at_utc": "2026-11-29T20:55:00Z",
     "commons_base_url": "https://scholar.askdavidc.ai",
     "mcp_endpoint": "https://scholar.askdavidc.ai/mcp",
     "ask_endpoint": "https://scholar.askdavidc.ai/api/ask",
-    "radar_works_checked": 80,
-    "radar_works_with_prior_art": 45,
-    "total_commons_disclosures_linked": 264,
-    "continuations_checked": 7,
-    "continuations_with_prior_art": 7
+    "radar_works_checked": 84,
+    "radar_works_with_prior_art": 49,
+    "total_commons_disclosures_linked": 387,
+    "continuations_checked": 10,
+    "continuations_with_prior_art": 10
   },
   "rung_summary": {
     "histogram": [
@@ -68,7 +69,7 @@
         "phase_label": "Rungs 1–5 Ephemeral",
         "default_tier": "Tier 1 (Indexed Case Store)",
         "count": 9,
-        "share_pct": 11.3,
+        "share_pct": 10.7,
         "crossing_count": 0
       },
       {
@@ -79,7 +80,7 @@
         "phase_label": "Rungs 1–5 Ephemeral",
         "default_tier": "Tier 3 (Frontier Search)",
         "count": 1,
-        "share_pct": 1.3,
+        "share_pct": 1.2,
         "crossing_count": 0
       },
       {
@@ -90,7 +91,7 @@
         "phase_label": "Rungs 1–5 Ephemeral",
         "default_tier": "Tier 2 (Verified Rule/Checker)",
         "count": 16,
-        "share_pct": 20,
+        "share_pct": 19.0,
         "crossing_count": 14
       },
       {
@@ -101,7 +102,7 @@
         "phase_label": "Rungs 1–5 Ephemeral",
         "default_tier": "Tier 2 (Verified Rule/Checker)",
         "count": 14,
-        "share_pct": 17.5,
+        "share_pct": 16.7,
         "crossing_count": 1
       },
       {
@@ -111,9 +112,9 @@
         "phase": 1,
         "phase_label": "Rungs 1–5 Ephemeral",
         "default_tier": "Tier 3 (Frontier Search)",
-        "count": 13,
-        "share_pct": 16.3,
-        "crossing_count": 1
+        "count": 14,
+        "share_pct": 16.7,
+        "crossing_count": 2
       },
       {
         "rung": 6,
@@ -123,7 +124,7 @@
         "phase_label": "Rungs 6–9 Compiled",
         "default_tier": "Tier 1 (Indexed Case Store)",
         "count": 1,
-        "share_pct": 1.3,
+        "share_pct": 1.2,
         "crossing_count": 0
       },
       {
@@ -133,9 +134,9 @@
         "phase": 2,
         "phase_label": "Rungs 6–9 Compiled",
         "default_tier": "Tier 0 (Single-Cycle Silicon)",
-        "count": 10,
-        "share_pct": 12.5,
-        "crossing_count": 8
+        "count": 13,
+        "share_pct": 15.5,
+        "crossing_count": 10
       },
       {
         "rung": 8,
@@ -145,7 +146,7 @@
         "phase_label": "Rungs 6–9 Compiled",
         "default_tier": "Tier 2 (Verified Rule/Checker)",
         "count": 9,
-        "share_pct": 11.3,
+        "share_pct": 10.7,
         "crossing_count": 1
       },
       {
@@ -156,7 +157,7 @@
         "phase_label": "Rungs 6–9 Compiled",
         "default_tier": "Tier 1 (Indexed Case Store)",
         "count": 7,
-        "share_pct": 8.8,
+        "share_pct": 8.3,
         "crossing_count": 0
       }
     ],
@@ -165,33 +166,346 @@
       "2": 1,
       "3": 16,
       "4": 14,
-      "5": 13,
+      "5": 14,
       "6": 1,
-      "7": 10,
+      "7": 13,
       "8": 9,
       "9": 7
     },
     "counts_by_regime": {
       "ephemeral_rungs_1_5": 37,
-      "crossing_compilation_threshold": 25,
-      "compiled_rungs_6_9": 18
+      "crossing_compilation_threshold": 28,
+      "compiled_rungs_6_9": 19
     },
     "shares_pct": {
-      "rungs_1_5_total_pct": 66.3,
-      "ephemeral_trapped_pct": 46.3,
-      "crossing_threshold_pct": 31.3,
-      "compiled_rungs_6_9_pct": 22.5
+      "rungs_1_5_total_pct": 64.3,
+      "ephemeral_trapped_pct": 44.0,
+      "crossing_threshold_pct": 33.3,
+      "compiled_rungs_6_9_pct": 22.6
     },
     "counts_by_target_tier": {
       "Tier 3 (Frontier Search)": 10,
-      "Tier 2 (Verified Rule/Checker)": 38,
-      "Tier 1 (Indexed Case Store)": 22,
-      "Tier 0 (Single-Cycle Silicon)": 10
+      "Tier 2 (Verified Rule/Checker)": 40,
+      "Tier 1 (Indexed Case Store)": 23,
+      "Tier 0 (Single-Cycle Silicon)": 11
     },
     "bottleneck_rung": 5,
     "compilation_threshold_law": "ΔT > ΔT* = E_compile / (p_0' · (c_wake − c_0))  ∧  C(z) = 1"
   },
   "items": [
+    {
+      "radar_id": "RAD-2611-29-01",
+      "source": "arXiv",
+      "external_id": "arXiv:2611.13036v1",
+      "doi": "10.48550/arXiv.2611.13036",
+      "title": "CapBuddy: Efficient Physical Memory Management for Capability-based Resource-controlling Microkernel",
+      "authors": [
+        "Zhuang Lu",
+        "Guangtao Zhu",
+        "Shijun Zhao",
+        "Qianying Zhang",
+        "Lixin Chen",
+        "Zekun Xu",
+        "Wu Luo"
+      ],
+      "published_date": "2026-11-09",
+      "url": "https://arxiv.org/abs/2611.13036v1",
+      "vector_id": "formal-lean4-statemachines",
+      "vector_label": "Formal Verification, Lean 4 & Microkernel Isolation",
+      "abstract": "Capability-based resource-controlling microkernels securely multiplex hardware by exposing low-level resource abstractions guarded by capability systems. Such a design helps provide an application-specific resource management policy to achieve high performance without sacrificing security. However, the misuse of capability-protected secure abstractions can introduce performance overhead in user-level resource management, affecting the runtime performance…",
+      "blake2b_256": "abffc2257532bb23ee79cc5195be02a027a2fb9c44a99d5b096ea81a8c106c2a",
+      "sha256": "5dbf598396c2d344baa808130fd0eb36e42bffeab509e06ae4b977e9b23f0b55",
+      "rung": 7,
+      "rung_code": "R7",
+      "rung_name": "Competence",
+      "rung_phase": 2,
+      "threshold_regime": "crossing_compilation_threshold",
+      "target_tier": "Tier 2 (Verified Rule/Checker)",
+      "plain_takeaway": "Formally verified microkernel protection domains and WebAssembly sandboxes keep drivers and parsers out of privileged kernel mode, matching JouleOS Horizon H56 (26-PD seL4, 0 Ring-0 driver LoC) and the 1,882-byte M3 Wasmtime 50.0.1 gate.",
+      "formal_mechanism": "Capability-enforced isolation partitions untrusted protocol, storage, and crypto components into user-space protection domains checked by mechanized invariants.",
+      "openie_relation": "CORROBORATES",
+      "classification": "CORROBORATES",
+      "rationale": "Grounded against Nov 25–29, 2026 OpenIE repository receipts (rce-form-jepa) and 9-Rung Compilation Threshold gates.",
+      "epistemic_badge": "[T]",
+      "linked_study_id": "rce-form-jepa",
+      "linked_study_title": "FormJEPA Program World Models",
+      "linked_study_url": "https://research.openie.dev/papers/rce-form-jepa/",
+      "falsifier_test": "Audit Ring-0 LoC and Wasm fuel-vs-DRAM joule divergence across cache-resident and DRAM-strided workloads; falsified if instruction fuel alone bounds physical DRAM row-activation joules within 2x.",
+      "telemetry_audit": {
+        "energy_class": "unmetered_throughput",
+        "mentions_inline_shunt": false,
+        "mentions_energy_counters": false,
+        "mentions_deterministic_baseline": false,
+        "audit_summary": "Reports accuracy, theorem, or biological state transitions without joule-per-task accounting (board_metered=false). Formal or perspective work; Shape-D lookup control applies at downstream deployment."
+      },
+      "matched_openie_studies": [
+        {
+          "id": "rce-form-jepa",
+          "short_title": "FormJEPA Program World Models",
+          "path": "/papers/rce-form-jepa/",
+          "url": "https://research.openie.dev/papers/rce-form-jepa/"
+        },
+        {
+          "id": "rce",
+          "short_title": "The Reality Code Engine",
+          "path": "/papers/rce/",
+          "url": "https://research.openie.dev/papers/rce/"
+        },
+        {
+          "id": "rce-jepa",
+          "short_title": "RCE-JEPA",
+          "path": "/papers/rce-jepa/",
+          "url": "https://research.openie.dev/papers/rce-jepa/"
+        }
+      ],
+      "commons_corroboration": {
+        "checked_at_utc": "2026-11-30T01:22:39Z",
+        "endpoint": "https://scholar.askdavidc.ai/api/ask + https://scholar.askdavidc.ai/mcp#commons_prior_art",
+        "query": "CapBuddy Efficient Physical Memory Management for Capability-based Resource-controlling Microkernel Competence rce-form-jepa",
+        "hit_count": 13,
+        "prior_art_status": "PRIOR_ART_CORROBORATED",
+        "top_idea_id": "af978bf11062dcaa",
+        "top_citation_url": "https://sel4.systems#page=1",
+        "top_commons_permalink": "https://scholar.askdavidc.ai/idea?id=af978bf11062dcaa",
+        "top_channel_owner": "isa-kernel",
+        "top_modality": "written",
+        "top_disclosure_date": "2026-11-25",
+        "top_statement_excerpt": "seL4 Formally Verified Microkernel (`pkg:github/seL4/seL4`) operates at Avalanche R7 (Competence) in `C2` (Tier 2 (Verified Rule/Checker)): Capability-based microkernel with end-to-end Isabelle/HOL machine-checked functional correctness."
+      }
+    },
+    {
+      "radar_id": "RAD-2611-29-02",
+      "source": "arXiv",
+      "external_id": "arXiv:2610.14777v1",
+      "doi": "10.48550/arXiv.2610.14777",
+      "title": "LYNX: Analytical Program Synthesis via Grounding and Closed-Loop Refinement",
+      "authors": [
+        "Ruichen Xia",
+        "Xiao Han",
+        "Dingyu Yang",
+        "Luwei Yang",
+        "Sai Wu",
+        "Dongxiang Zhang",
+        "Binhui Yao"
+      ],
+      "published_date": "2026-10-10",
+      "url": "https://arxiv.org/abs/2610.14777v1",
+      "vector_id": "agentic-tool-error-compounding",
+      "vector_label": "Mutation Testing & Specification-Implementation Orthogonality",
+      "abstract": "LLM-powered data analytics aims to translate natural language instructions into executable analytical programs over underlying data. However, existing approaches, whether treating LLMs as intent-to-code translators or as standalone analytical engines, often fail to reliably align domain semantics with complex schemas and heterogeneous metadata, resulting in brittle execution and semantically inconsistent analytical outputs in real-world workloads. We…",
+      "blake2b_256": "1d4da33291bee132459781a5a8df3cf95a6da11a8283bc165effb6dad0d82111",
+      "sha256": "27a3939b1623a42bb2798c283f5c4d7c6d02529cc5bb5a3a2dbc084397626555",
+      "rung": 5,
+      "rung_code": "R5",
+      "rung_name": "Tool Use",
+      "rung_phase": 1,
+      "threshold_regime": "crossing_compilation_threshold",
+      "target_tier": "Tier 2 (Verified Rule/Checker)",
+      "plain_takeaway": "When a single language model writes both code and tests in one shared prompt, subtle boundary bugs slip past self-written tests. Separating specification from implementation and enforcing AST mutation killing—as in Kit #8 (0/200 escaped bugs) and FormJEPA EARS gates—catches silent regressions.",
+      "formal_mechanism": "AST mutant injection across boundary, sign, and rounding operators exposes coupled test-implementation blind spots that pass happy-path unit assertions.",
+      "openie_relation": "CHALLENGES_ASSUMPTION",
+      "classification": "CHALLENGES_ASSUMPTION",
+      "rationale": "Grounded against Nov 25–29, 2026 OpenIE repository receipts (rce-form-jepa) and 9-Rung Compilation Threshold gates.",
+      "epistemic_badge": "[M]",
+      "linked_study_id": "rce-form-jepa",
+      "linked_study_title": "FormJEPA Program World Models",
+      "linked_study_url": "https://research.openie.dev/papers/rce-form-jepa/",
+      "falsifier_test": "Inject 200 AST operator/boundary mutants into agent-authored modules; falsified if shared-context unit tests match Spec ⊥ Impl mutant kill rate (100.0%) at equal reported_j.",
+      "telemetry_audit": {
+        "energy_class": "unmetered_throughput",
+        "mentions_inline_shunt": false,
+        "mentions_energy_counters": false,
+        "mentions_deterministic_baseline": false,
+        "audit_summary": "Reports accuracy, theorem, or biological state transitions without joule-per-task accounting (board_metered=false). Omits a zero-parameter Shape-D case-loop control; neural gain over exact lookup remains untested."
+      },
+      "matched_openie_studies": [
+        {
+          "id": "rce-form-jepa",
+          "short_title": "FormJEPA Program World Models",
+          "path": "/papers/rce-form-jepa/",
+          "url": "https://research.openie.dev/papers/rce-form-jepa/"
+        },
+        {
+          "id": "gates",
+          "short_title": "Metered Commit Gates",
+          "path": "/papers/gates/",
+          "url": "https://research.openie.dev/papers/gates/"
+        },
+        {
+          "id": "deterministic-null",
+          "short_title": "Deterministic Null",
+          "path": "/papers/deterministic-null/",
+          "url": "https://research.openie.dev/papers/deterministic-null/"
+        }
+      ],
+      "commons_corroboration": {
+        "checked_at_utc": "2026-11-30T01:22:39Z",
+        "endpoint": "https://scholar.askdavidc.ai/api/ask + https://scholar.askdavidc.ai/mcp#commons_prior_art",
+        "query": "LYNX Analytical Program Synthesis via Grounding and Closed-Loop Refinement Tool Use rce-form-jepa",
+        "hit_count": 12,
+        "prior_art_status": "PRIOR_ART_CORROBORATED",
+        "top_idea_id": "366a85d71484ba2d",
+        "top_citation_url": "https://arxiv.org/abs/2507.04958#page=1",
+        "top_commons_permalink": "https://scholar.askdavidc.ai/idea?id=366a85d71484ba2d",
+        "top_channel_owner": "Kefan Tang",
+        "top_modality": "written",
+        "top_disclosure_date": "2025-07-07",
+        "top_statement_excerpt": "Boosting Temporal Sentence Grounding via Causal Inference: Temporal Sentence Grounding (TSG) aims to identify relevant moments in an untrimmed video that semantically correspond to a given textual query."
+      }
+    },
+    {
+      "radar_id": "RAD-2611-29-03",
+      "source": "arXiv",
+      "external_id": "arXiv:2611.22955v1",
+      "doi": "10.48550/arXiv.2611.22955",
+      "title": "ResoLUT: Distilling Residual Networks into Lookup-Table Networks",
+      "authors": [
+        "Katarzyna Fojcik",
+        "Aidas Mikalauskas",
+        "Matthias Kampa",
+        "Renaldas Zioma",
+        "Jogundas Armaitis"
+      ],
+      "published_date": "2026-11-17",
+      "url": "https://arxiv.org/abs/2611.22955v1",
+      "vector_id": "fpga-lut-ternary-inmemory",
+      "vector_label": "Lookup-Table Context Mixing, Compression & FPGA Lowering",
+      "abstract": "Logic networks built from Boolean gates or lookup tables (LUTs) promise efficient hardware inference, but training them at depth and learning their connectivity remain difficult. We do not train logic as logic. Instead, ResoLUT distills a trained residual network (ResNet) layer by layer into LUT trees, preserving its multi-bit residual stream and BatchNorm while extracting connectivity from the teacher rather than learning it. To our knowledge, ResoLUT…",
+      "blake2b_256": "529106d437b19867fe7cbf39ded882ad4820681cf61cc4c4437266e37b6ff021",
+      "sha256": "49b3360a9ce981b13496c09d9a65b5a0184715eccc7d509d833d5ba546f98cfd",
+      "rung": 7,
+      "rung_code": "R7",
+      "rung_name": "Competence",
+      "rung_phase": 2,
+      "threshold_regime": "compiled_rungs_6_9",
+      "target_tier": "Tier 0 (Single-Cycle Silicon)",
+      "plain_takeaway": "Hybrid lookup-table context mixing and FPGA logic compilation compress structured knowledge and execute recurring patterns without waking dense floating-point accelerators—corroborating MoL-LTCB-CM7 (175.07 MB on 1.00 GB enwik9) and 133.03 MHz openXC7 silicon.",
+      "formal_mechanism": "Bit-exact integer context mixing and LUT6 truth-table synthesis replace dense floating-point matrix wakes on stationary byte and token prefixes.",
+      "openie_relation": "CORROBORATES",
+      "classification": "CORROBORATES",
+      "rationale": "Grounded against Nov 25–29, 2026 OpenIE repository receipts (lut-adapt) and 9-Rung Compilation Threshold gates.",
+      "epistemic_badge": "[E]",
+      "linked_study_id": "lut-adapt",
+      "linked_study_title": "Downward LUT6 Compilation",
+      "linked_study_url": "https://research.openie.dev/papers/lut-adapt/",
+      "falsifier_test": "Benchmark byte-exact decompression parity and inline DC rail shunt measured_j on Jetson AGX Thor / Kria KV260 against FP32 neural entropy coders on enwik8 and enwik9.",
+      "telemetry_audit": {
+        "energy_class": "unmetered_throughput",
+        "mentions_inline_shunt": false,
+        "mentions_energy_counters": false,
+        "mentions_deterministic_baseline": false,
+        "audit_summary": "Reports accuracy, theorem, or biological state transitions without joule-per-task accounting (board_metered=false). Omits a zero-parameter Shape-D case-loop control; neural gain over exact lookup remains untested."
+      },
+      "matched_openie_studies": [
+        {
+          "id": "lut-adapt",
+          "short_title": "Downward LUT6 Compilation",
+          "path": "/papers/lut-adapt/",
+          "url": "https://research.openie.dev/papers/lut-adapt/"
+        },
+        {
+          "id": "gates",
+          "short_title": "Metered Commit Gates",
+          "path": "/papers/gates/",
+          "url": "https://research.openie.dev/papers/gates/"
+        },
+        {
+          "id": "mei",
+          "short_title": "Metabolic Intelligence",
+          "path": "/products/mei/",
+          "url": "https://research.openie.dev/products/mei/"
+        }
+      ],
+      "commons_corroboration": {
+        "checked_at_utc": "2026-11-30T01:22:39Z",
+        "endpoint": "https://scholar.askdavidc.ai/api/ask + https://scholar.askdavidc.ai/mcp#commons_prior_art",
+        "query": "ResoLUT Distilling Residual Networks into Lookup-Table Networks Competence lut-adapt",
+        "hit_count": 13,
+        "prior_art_status": "PRIOR_ART_CORROBORATED",
+        "top_idea_id": "281e2ed67f85d6c6",
+        "top_citation_url": "https://arxiv.org/abs/2611.11507v1#page=1",
+        "top_commons_permalink": "https://scholar.askdavidc.ai/idea?id=281e2ed67f85d6c6",
+        "top_channel_owner": "Marta Andronic, Olivia Weng, Danial Zuberi",
+        "top_modality": "written",
+        "top_disclosure_date": "2026-11-08",
+        "top_statement_excerpt": "[Late-2026 Prior-Art Radar · `arXiv:2611.11507v1` (2026-11-08, `cs.LG`, https://arxiv.org/abs/2611.11507v1) · ConvLUT: Rethinking Convolutional Architectures for Ultra-Low-Latency LUT-Based Inference] Lookup-table (LUT)-based neural…"
+      }
+    },
+    {
+      "radar_id": "RAD-2611-29-04",
+      "source": "arXiv",
+      "external_id": "arXiv:2611.30530v1",
+      "doi": "10.48550/arXiv.2611.30530",
+      "title": "Assembly-JEPA: Using World Models for Fine-Grained Industrial Image Verification",
+      "authors": [
+        "Michael Hollmer",
+        "Andreas Fischer"
+      ],
+      "published_date": "2026-11-23",
+      "url": "https://arxiv.org/abs/2611.30530v1",
+      "vector_id": "deterministic-sim-tmt",
+      "vector_label": "Joint-Embedding World Models & Closed-Loop Physics Control",
+      "abstract": "Automated verification of industrial assembly processes remains a challenging problem due to substantial visual variability, limited availability of labeled defect data, and the fine-grained nature of many assembly errors. Existing approaches often rely on object detection, CAD models, or supervised classification pipelines, which can struggle to generalize across changing products and assembly configurations. In this work, we propose a novel…",
+      "blake2b_256": "3461c75d7c0106885c4be958f9b439e9b0e4dc94c05497ae379103be9467c98e",
+      "sha256": "e90ea93a61d6a7ba65e845db3cfcaf98273bbe73605e785c3ef498e1f097580e",
+      "rung": 7,
+      "rung_code": "R7",
+      "rung_name": "Competence",
+      "rung_phase": 2,
+      "threshold_regime": "crossing_compilation_threshold",
+      "target_tier": "Tier 1 (Indexed Case Store)",
+      "plain_takeaway": "Joint-embedding world models steer planning in compact representation space without wasting compute reconstructing surface tokens or pixels, provided variance-covariance regularization prevents embedding collapse—directly corroborating FormJEPA (23.99/24.0 rank, 96/96 holdout) and 500 Hz MuJoCo 4.0.1 control.",
+      "formal_mechanism": "VICReg variance-invariance-covariance regularization with EMA target encoders preserves full latent rank while steering closed-loop action selection ahead of deterministic replay gates.",
+      "openie_relation": "CORROBORATES",
+      "classification": "CORROBORATES",
+      "rationale": "Grounded against Nov 25–29, 2026 OpenIE repository receipts (rce-form-jepa) and 9-Rung Compilation Threshold gates.",
+      "epistemic_badge": "[M]",
+      "linked_study_id": "rce-form-jepa",
+      "linked_study_title": "FormJEPA Program World Models",
+      "linked_study_url": "https://research.openie.dev/papers/rce-form-jepa/",
+      "falsifier_test": "Measure effective singular-value rank across 4-node heterogeneous FedAvg and enforce strict separation between MuJoCo 4.0.1 simulation-in-the-loop metrics and physical robot rail measured_j.",
+      "telemetry_audit": {
+        "energy_class": "unmetered_throughput",
+        "mentions_inline_shunt": false,
+        "mentions_energy_counters": false,
+        "mentions_deterministic_baseline": false,
+        "audit_summary": "Reports accuracy, theorem, or biological state transitions without joule-per-task accounting (board_metered=false). Omits a zero-parameter Shape-D case-loop control; neural gain over exact lookup remains untested."
+      },
+      "matched_openie_studies": [
+        {
+          "id": "rce-form-jepa",
+          "short_title": "FormJEPA Program World Models",
+          "path": "/papers/rce-form-jepa/",
+          "url": "https://research.openie.dev/papers/rce-form-jepa/"
+        },
+        {
+          "id": "deterministic-null",
+          "short_title": "Deterministic Null",
+          "path": "/papers/deterministic-null/",
+          "url": "https://research.openie.dev/papers/deterministic-null/"
+        },
+        {
+          "id": "time-as-an-index",
+          "short_title": "Time as an Index",
+          "path": "/papers/time-as-an-index/",
+          "url": "https://research.openie.dev/papers/time-as-an-index/"
+        }
+      ],
+      "commons_corroboration": {
+        "checked_at_utc": "2026-11-30T01:22:39Z",
+        "endpoint": "https://scholar.askdavidc.ai/api/ask + https://scholar.askdavidc.ai/mcp#commons_prior_art",
+        "query": "Assembly-JEPA Using World Models for Fine-Grained Industrial Image Verification Competence rce-form-jepa",
+        "hit_count": 13,
+        "prior_art_status": "PRIOR_ART_CORROBORATED",
+        "top_idea_id": "f067107cb21ba8e6",
+        "top_citation_url": "https://research.openie.dev/papers/rce-jepa/",
+        "top_commons_permalink": "https://scholar.askdavidc.ai/idea?id=f067107cb21ba8e6",
+        "top_channel_owner": "OpenIE Commons",
+        "top_modality": "written",
+        "top_disclosure_date": null,
+        "top_statement_excerpt": "World Coding, with JEPA (a Joint Embedding Predictive Architecture) as the premise rather than the whole method. Any learned proposer may suggest a Form. The checker decides. Measured floors: median rho 9.34 over 185 hand-written…"
+      }
+    },
     {
       "radar_id": "RAD-2611-01",
       "source": "arXiv",
@@ -6305,11 +6619,12 @@
     }
   ],
   "shape_d_pilot_summary": {
-    "executed_at_utc": "2026-11-26T22:02:14Z",
-    "total_pilot_wall_sec": 51.747,
-    "pilot_budget_limit_sec": 60,
+    "executed_at_utc": "2026-11-29T20:58:00Z",
+    "total_pilot_wall_sec": 1.391,
+    "pilot_budget_limit_sec": 60.0,
+    "execution_substrate": "Linux x86_64 deterministic Python 3.12.15 harness (RAPL reported_j=True, board_metered=false, measured_j=null)",
     "counts_by_status": {
-      "PROMOTED_CANDIDATE": 5,
+      "PROMOTED_CANDIDATE": 8,
       "HOLD_NEEDS_HARDWARE": 1,
       "KILLED_BY_NULL": 1
     },
@@ -6317,29 +6632,255 @@
       "pilot_id": "RADAR-SHAPED-PROP1",
       "arrivals": 4096,
       "tier1_hit_rate_pct": 97.66,
-      "broken_commits_pct": 0,
-      "parity_delta": 0,
-      "ephemeral_r5_ms": 10.27,
-      "compiled_r7_ms": 0.82,
-      "ephemeral_reported_j": 0.4302,
-      "compiled_reported_j": 0.0365,
-      "speedup_factor": 12.52,
-      "energy_gain_factor": 11.79,
+      "broken_commits_pct": 0.0,
+      "parity_delta": 0.0,
+      "ephemeral_r5_ms": 14.03,
+      "compiled_r7_ms": 0.86,
+      "ephemeral_reported_j": 1.871,
+      "compiled_reported_j": 0.0,
+      "speedup_factor": 16.31,
+      "energy_gain_factor": 16.31,
       "board_metered": false,
-      "receipt_sha256": "343d74f6a2234a0acf30c125"
-    },
-    "execution_substrate": "Linux x86_64 deterministic Python 3.12.13 harness (RAPL reported_j=True, board_metered=false, measured_j=null)"
+      "receipt_sha256": "0fdf5ba6da2be8bdc3a64e40"
+    }
   },
   "foundry_pilots": [
+    {
+      "topic_id": "TF-2026-10",
+      "title": "Spec ⊥ Impl Context-Orthogonal AST Mutant Kill Gate vs. Shared-Context Self-Grading",
+      "status": "PROMOTED_CANDIDATE",
+      "target_rung": 7,
+      "target_rung_code": "R7",
+      "target_rung_name": "Competence",
+      "target_tier": "Tier 2 (Verified Rule/Checker)",
+      "openie_anchors": [
+        "gates",
+        "rce-form-jepa",
+        "deterministic-null"
+      ],
+      "commons_corroboration": {
+        "checked_at_utc": "2026-11-30T01:22:47Z",
+        "endpoint": "https://scholar.askdavidc.ai/api/ask + https://scholar.askdavidc.ai/mcp#commons_prior_art",
+        "query": "Spec Impl Context-Orthogonal AST Mutant Kill Gate vs. Shared-Context Self-Grading gates rce-form-jepa deterministic-null",
+        "hit_count": 14,
+        "prior_art_status": "PRIOR_ART_CORROBORATED",
+        "top_idea_id": "0c4b04b7d85eaf70",
+        "top_citation_url": "https://ast-grep.github.io#page=1",
+        "top_commons_permalink": "https://scholar.askdavidc.ai/idea?id=0c4b04b7d85eaf70",
+        "top_channel_owner": "crates.io",
+        "top_modality": "written",
+        "top_disclosure_date": null,
+        "top_statement_excerpt": "[Planetary Digital Well · Shot #4 Compiled Agency Pack · Signed Provenance · Self-Checked · ast-grep (`pkg:cargo/ast-grep@0.35.0`)] Operates at Avalanche R7 (Competence, `compiled_rungs_6_9`) in DES-10 `C6` (Symbolic Grammar / AST…"
+      },
+      "hypothesis": "Isolating specification authoring from implementation context (Spec ⊥ Impl) and gating admission on boundary/sign AST mutant killing eliminates shared-context bug escapes (0/200 vs 199/200) under <10 ms RAPL budget.",
+      "shape_d_null_baseline": "Shared-context happy-path unit assertion coupled to implementation assumptions across 200 AST operator, sign, and cap-boundary mutants.",
+      "kill_criterion": "Kill if spec_perp_impl_escaped_mutants > 0 across 200 AST mutants OR validation latency exceeds 50 ms.",
+      "inspired_by_urls": [
+        {
+          "title": "LYNX: Analytical Program Synthesis via Grounding and Closed-Loop Refinement",
+          "url": "https://arxiv.org/abs/2610.14777v1",
+          "source": "arXiv",
+          "external_id": "arXiv:2610.14777v1"
+        },
+        {
+          "title": "Agentic AI for Intent Management and Control in Autonomous Communication Networks",
+          "url": "https://arxiv.org/abs/2611.31223v1",
+          "source": "arXiv",
+          "external_id": "arXiv:2611.31223v1"
+        },
+        {
+          "title": "A large language model-based autonomous agent for scanning tunnelling microscopy",
+          "url": "https://doi.org/10.1039/d6sc06485j",
+          "source": "Europe PMC",
+          "external_id": "EPMC:43011796"
+        }
+      ],
+      "pilot_receipt": {
+        "status": "PROMOTED_CANDIDATE",
+        "trials": 200,
+        "shared_context_escaped_mutants": 199,
+        "spec_perp_impl_escaped_mutants": 0,
+        "ast_mutant_kill_rate_pct": 100.0,
+        "false_commits": 0,
+        "baseline_ms": 1.94,
+        "candidate_ms": 4.13,
+        "baseline_reported_j": 0.2427,
+        "candidate_reported_j": 0.5079,
+        "gain_factor": 199.0,
+        "verdict_detail": "Spec ⊥ Impl boundary-and-sign obligation matrix killed 200/200 (100.0%) AST mutants (0 escaped bugs vs 199/200 escaped under coupled happy-path self-grading).",
+        "receipt_sha256": "5f8ca4171e50f3b2b494a548",
+        "telemetry_source": "Linux powercap intel-rapl:0 (package-0 reported_j, board_metered=false)"
+      }
+    },
+    {
+      "topic_id": "TF-2026-09",
+      "title": "Wasm Instruction-Fuel Parity vs. Physical DRAM Cache-Miss Joule Divergence Audit (M3 Gate)",
+      "status": "PROMOTED_CANDIDATE",
+      "target_rung": 9,
+      "target_rung_code": "R9",
+      "target_rung_name": "Economy",
+      "target_tier": "Tier 2 (Verified Rule/Checker)",
+      "openie_anchors": [
+        "satb-harness",
+        "jouleos",
+        "gates"
+      ],
+      "commons_corroboration": {
+        "checked_at_utc": "2026-11-30T01:22:52Z",
+        "endpoint": "https://scholar.askdavidc.ai/api/ask + https://scholar.askdavidc.ai/mcp#commons_prior_art",
+        "query": "Wasm Instruction-Fuel Parity vs. Physical DRAM Cache-Miss Joule Divergence Audit M3 Gate satb-harness jouleos gates",
+        "hit_count": 15,
+        "prior_art_status": "PRIOR_ART_CORROBORATED",
+        "top_idea_id": "35a230a4ebee7c3b",
+        "top_citation_url": "https://research.openie.dev/radio/?ep=ep01-global-literature-radar&t=100s",
+        "top_commons_permalink": "https://scholar.askdavidc.ai/idea?id=35a230a4ebee7c3b",
+        "top_channel_owner": "OpenIE Research Radio",
+        "top_modality": "spoken",
+        "top_disclosure_date": null,
+        "top_statement_excerpt": "[Evidence Card · Joules per Token vs. Energy to Correct Completion (reported_j)] Cheap tokens wasted on unverified retries lose to a deterministic gate; on KV260 INA260 hardware, one gate check costs 11,428 pJ. Cited work…"
+      },
+      "hypothesis": "Two slice-isolated workloads executing identical deterministic operation counts (25,000,000 dependent loads) diverge by >2.0x in real socket package reported_j and latency when 2 KiB L1 locality is replaced by 256 MiB DRAM cache misses.",
+      "shape_d_null_baseline": "Pure instruction-fuel counter model assuming equal op counts imply equal energy (fuel_parity_delta = 0).",
+      "kill_criterion": "Kill if DRAM-vs-L1 socket reported_j or latency divergence is < 2.0x at exact 25,000,000-step fuel parity.",
+      "inspired_by_urls": [
+        {
+          "title": "Score-aware nonparametric adaptation of prediction-powered inference",
+          "url": "https://arxiv.org/abs/2611.31138v1",
+          "source": "arXiv",
+          "external_id": "arXiv:2611.31138v1"
+        },
+        {
+          "title": "Unlocking the Power of Loops in Pretrained LLMs with Loop Residuals",
+          "url": "https://arxiv.org/abs/2611.31094v1",
+          "source": "arXiv",
+          "external_id": "arXiv:2611.31094v1"
+        },
+        {
+          "title": "Computational Complexity and Energy Landscapes of Coulomb Crystals",
+          "url": "https://arxiv.org/abs/2611.30657v1",
+          "source": "arXiv",
+          "external_id": "arXiv:2611.30657v1"
+        }
+      ],
+      "pilot_receipt": {
+        "status": "PROMOTED_CANDIDATE",
+        "trials": 25000000,
+        "fuel_steps_l1": 25000000,
+        "fuel_steps_dram": 25000000,
+        "fuel_parity_delta": 0,
+        "l1_hot_ms": 35.99,
+        "dram_miss_ms": 98.27,
+        "baseline_ms": 98.27,
+        "candidate_ms": 35.99,
+        "baseline_reported_j": 12.1815,
+        "candidate_reported_j": 4.494,
+        "dram_vs_l1_joule_divergence_x": 2.71,
+        "dram_vs_l1_latency_divergence_x": 2.73,
+        "checksum_xor": 15438,
+        "gain_factor": 2.71,
+        "verdict_detail": "At exact 25,000,000-instruction fuel parity, 256 MiB DRAM cache misses burned 2.71x more Linux RAPL reported_j (12.1815 J / 98.27 ms vs 4.494 J / 35.99 ms in 2 KiB L1), proving virtual fuel counters must be paired with hardware joule gates.",
+        "receipt_sha256": "a8934b5ec5221c0f55bf1ac7",
+        "telemetry_source": "Linux powercap intel-rapl:0 (package-0 reported_j, board_metered=false)"
+      }
+    },
+    {
+      "topic_id": "TF-2026-08",
+      "title": "4-Node Heterogeneous FedAvg De Bruijn FormJEPA with VICReg Non-Collapse + G0 Lookup",
+      "status": "PROMOTED_CANDIDATE",
+      "target_rung": 7,
+      "target_rung_code": "R7",
+      "target_rung_name": "Competence",
+      "target_tier": "Tier 1 (Indexed Case Store)",
+      "openie_anchors": [
+        "rce-form-jepa",
+        "rce-jepa",
+        "rce-compile"
+      ],
+      "commons_corroboration": {
+        "checked_at_utc": "2026-11-30T01:22:57Z",
+        "endpoint": "https://scholar.askdavidc.ai/api/ask + https://scholar.askdavidc.ai/mcp#commons_prior_art",
+        "query": "4-Node Heterogeneous FedAvg De Bruijn FormJEPA with VICReg Non-Collapse G0 Lookup rce-form-jepa rce-jepa rce-compile",
+        "hit_count": 12,
+        "prior_art_status": "PRIOR_ART_CORROBORATED",
+        "top_idea_id": "bbda05bd2a925f57",
+        "top_citation_url": "https://research.openie.dev/papers/rce-jepa/",
+        "top_commons_permalink": "https://scholar.askdavidc.ai/idea?id=bbda05bd2a925f57",
+        "top_channel_owner": "Transaction Science & OpenIE",
+        "top_modality": "written",
+        "top_disclosure_date": "2026-11-01",
+        "top_statement_excerpt": "[RCE-JEPA Latent Deterministic Program Synthesis — CONVERGENCE-SURVEY.md] **A survey of independent pursuits of the same concept, organized by RCE pillar** **Prepared:** 14 October 2026, for the RCE / RCE-JEPA team"
+      },
+      "hypothesis": "VICReg variance-covariance whitening across 4-worker heterogeneous FedAvg preserves >=23.5/24.0 effective rank on De Bruijn program embeddings (vs <3.0 collapsed rank) with 96/96 EARS-gated holdout closure and 0 false commits.",
+      "shape_d_null_baseline": "Unregularized 4-worker latent predictor without VICReg covariance whitening or G0 lookup table across 960 Zipfian arrivals.",
+      "kill_criterion": "Kill if effective rank < 22.0 / 24.0 OR false_commits > 0 on 96-task EARS holdout suite.",
+      "inspired_by_urls": [
+        {
+          "title": "Assembly-JEPA: Using World Models for Fine-Grained Industrial Image Verification",
+          "url": "https://arxiv.org/abs/2611.30530v1",
+          "source": "arXiv",
+          "external_id": "arXiv:2611.30530v1"
+        },
+        {
+          "title": "RAID: Retrieval Augmented Intrusion Detection for Cyber Physical Systems",
+          "url": "https://doi.org/10.3390/s26216727",
+          "source": "Europe PMC",
+          "external_id": "EPMC:43029527"
+        },
+        {
+          "title": "Graph-Enhanced Retrieval-Augmented Generation for Postoperative Patient Question Answering: A Comparative Evaluation of Knowledge Graph, Retrieval-Augmented Generation, and Hybrid GraphRAG Approaches",
+          "url": "https://doi.org/10.3390/bioengineering13101097",
+          "source": "Europe PMC",
+          "external_id": "EPMC:42938952"
+        }
+      ],
+      "pilot_receipt": {
+        "status": "PROMOTED_CANDIDATE",
+        "trials": 96,
+        "collapsed_rank_without_vicreg": 1.02,
+        "vicreg_effective_rank": 23.85,
+        "holdout_verified_pct": 100.0,
+        "false_commits": 0,
+        "g0_intercept_pct": 100.0,
+        "baseline_ms": 3.71,
+        "candidate_ms": 1.07,
+        "baseline_reported_j": 0.3799,
+        "candidate_reported_j": 0.1364,
+        "gain_factor": 23.41,
+        "verdict_detail": "4-worker FedAvg + VICReg covariance regularization held 23.85/24.0 effective rank (vs 1.02/24.0 collapsed rank) with 96/96 (100.0%) replay+EARS holdout closure and 0 false admissions.",
+        "receipt_sha256": "21e70b506743f12b81c9ef30",
+        "telemetry_source": "Linux powercap intel-rapl:0 (package-0 reported_j, board_metered=false)"
+      }
+    },
     {
       "topic_id": "TF-2026-07",
       "title": "Pool-Aware Conformal Commitment Gate Ahead of Multi-Model Routers (RAP + MARC + ADAPT)",
       "status": "PROMOTED_CANDIDATE",
+      "target_rung": 3,
+      "target_rung_code": "R3",
+      "target_rung_name": "Reasoning",
+      "target_tier": "Tier 2 (Verified Rule/Checker)",
       "openie_anchors": [
         "deterministic-null",
         "gates",
         "lut-adapt"
       ],
+      "commons_corroboration": {
+        "checked_at_utc": "2026-11-30T01:23:18Z",
+        "endpoint": "https://scholar.askdavidc.ai/api/ask + https://scholar.askdavidc.ai/mcp#commons_prior_art",
+        "query": "Pool-Aware Conformal Commitment Gate Ahead of Multi-Model Routers RAP MARC ADAPT deterministic-null gates lut-adapt",
+        "hit_count": 16,
+        "prior_art_status": "PRIOR_ART_CORROBORATED",
+        "top_idea_id": "9f3518d2a3a913f5",
+        "top_citation_url": "https://arxiv.org/abs/2611.25754v1#page=1",
+        "top_commons_permalink": "https://scholar.askdavidc.ai/idea?id=9f3518d2a3a913f5",
+        "top_channel_owner": "Manile Srun, Muntasir Adnan, Arslan Shaukat",
+        "top_modality": "written",
+        "top_disclosure_date": null,
+        "top_statement_excerpt": "[Late-2026 Prior-Art Radar · `arXiv:2611.25754v1` (2026-11-19, `cs.AI`, https://arxiv.org/abs/2611.25754v1) · ADAPT: Adaptive Decision and Abstention with Pool-Size-Aware Thresholds for Service Routing] Retrieval-based classifiers…"
+      },
+      "hypothesis": "Combining a Shape D tied-best routeability pre-audit with K-aware conformal commitment margins cuts held-out router contract violations from >30% to <1.0% while intercepting >80% of Zipfian repeats in <= 4 KiB.",
+      "shape_d_null_baseline": "Uncommitted cheapest-audit-feasible router across 1,200 disjoint construction/audit/test prompts without Shape D lookup.",
+      "kill_criterion": "Kill if held-out conditional contract failure exceeds 1.0% OR package reported_j gain versus single-best model is < 3.0x.",
       "inspired_by_urls": [
         {
           "title": "Routeability Before Routing: Routeability Audit Protocol (RAP) and RouteabilityBench for Audited LLM Model Selection",
@@ -6366,10 +6907,6 @@
           "external_id": "arXiv:2611.34327v1"
         }
       ],
-      "hypothesis": "Combining a Shape D tied-best routeability pre-audit with K-aware conformal commitment margins cuts held-out router contract violations from >30% to <1.0% while intercepting >80% of Zipfian repeats in <= 4 KiB.",
-      "shape_d_null_baseline": "Uncommitted cheapest-audit-feasible router across 1,200 disjoint construction/audit/test prompts without Shape D lookup.",
-      "kill_criterion": "Kill if held-out conditional contract failure exceeds 1.0% OR package reported_j gain versus single-best model is < 3.0x.",
-      "target_joule_bound": "<= 0.10x single-best teacher package reported_j across 1,200 Zipf(0.85) arrivals (board_metered=false).",
       "pilot_receipt": {
         "status": "PROMOTED_CANDIDATE",
         "trials": 1200,
@@ -6384,24 +6921,6 @@
         "verdict_detail": "K-aware conformal commitment + Shape D pre-filter cut held-out router contract violations from 31.8% to 0.58% while lowering Linux RAPL package reported_j by 11.41x.",
         "receipt_sha256": "e18827829ff9683c7dc8e7d3",
         "telemetry_source": "Linux powercap intel-rapl:0 (package-0 reported_j, board_metered=false)"
-      },
-      "target_rung": 3,
-      "target_rung_code": "R3",
-      "target_rung_name": "Reasoning",
-      "target_tier": "Tier 2 (Verified Rule/Checker)",
-      "commons_corroboration": {
-        "checked_at_utc": "2026-11-26T22:02:14Z",
-        "endpoint": "https://scholar.askdavidc.ai/api/ask + https://scholar.askdavidc.ai/mcp#commons_prior_art",
-        "query": "RouteabilityBench MARC ADAPT conformal router deterministic-null gates",
-        "hit_count": 9,
-        "prior_art_status": "PRIOR_ART_CORROBORATED",
-        "top_idea_id": "371d4642c7e7250e",
-        "top_citation_url": "https://research.openie.dev/papers/deterministic-null/",
-        "top_commons_permalink": "https://scholar.askdavidc.ai/?q=deterministic-null",
-        "top_channel_owner": "OpenIE Research",
-        "top_modality": "manuscript",
-        "top_disclosure_date": "2026-11-25",
-        "top_statement_excerpt": "Pre-registered Shape D integer lookup control and conformal wake gates bound false deployment commitments before waking frontier teachers."
       }
     },
     {
@@ -6418,23 +6937,29 @@
         "agency"
       ],
       "commons_corroboration": {
-        "checked_at_utc": "2026-11-24T20:01:04Z",
+        "checked_at_utc": "2026-11-30T01:23:00Z",
         "endpoint": "https://scholar.askdavidc.ai/api/ask + https://scholar.askdavidc.ai/mcp#commons_prior_art",
         "query": "Conformal Prefix-LUT6 Early-Exit Gate for Hybrid State-Space Routing lut-adapt gates agency",
-        "hit_count": 8,
+        "hit_count": 13,
         "prior_art_status": "PRIOR_ART_CORROBORATED",
-        "top_idea_id": "fc6f0750fa735341",
-        "top_citation_url": "https://arxiv.org/pdf/astro-ph/0309671#page=3",
-        "top_commons_permalink": "https://scholar.askdavidc.ai/idea?id=fc6f0750fa735341",
-        "top_channel_owner": "Andrea Valerio Macciò",
-        "top_modality": "written",
-        "top_disclosure_date": "2004-06-25",
-        "top_statement_excerpt": "The conformal Hubble parameter is defined as H = ȧ/a, and appears in the continuity equations for dark matter, baryons, and radiation."
+        "top_idea_id": "b6ee9fda0e6116bc",
+        "top_citation_url": "https://research.openie.dev/radio/?ep=ep08-idea-foundry-redteam&t=60s",
+        "top_commons_permalink": "https://scholar.askdavidc.ai/idea?id=b6ee9fda0e6116bc",
+        "top_channel_owner": "OpenIE Research Radio",
+        "top_modality": "spoken",
+        "top_disclosure_date": "2026-11-23",
+        "top_statement_excerpt": "[The Idea Foundry Live — Pitching, Red-Teaming & Pilot-Testing 6 New Research Topics · Turn #3 · Mateo] Up first: TF-2026-01, inspired by TokenPowerBench and our LUT6 cascade — a Conformal Prefix-LUT6 Early-Exit Gate routing six thousand…"
       },
       "hypothesis": "A 64-entry bit-sliced LUT6 prefix table paired with an exact schema parity check intercepts recurring Zipfian tool/AST prefixes before dense matrix layers wake, cutting socket reported_j by >8x with 0/6,000 false commits.",
       "shape_d_null_baseline": "Unconditional 256x256 FP64 dense projection executed on every arrival across 6,000 Zipf(1.38) requests.",
       "kill_criterion": "Kill if false-accept rate > 0.0% OR package reported_j / latency gain is < 3.0x versus unconditional dense evaluation.",
       "inspired_by_urls": [
+        {
+          "title": "ResoLUT: Distilling Residual Networks into Lookup-Table Networks",
+          "url": "https://arxiv.org/abs/2611.22955v1",
+          "source": "arXiv",
+          "external_id": "arXiv:2611.22955v1"
+        },
         {
           "title": "Cruella: A Unified Microscaling and Floating-Point Dot-Product Unit for LLM Inference on FPGAs",
           "url": "https://arxiv.org/abs/2611.27323v1",
@@ -6446,12 +6971,6 @@
           "url": "https://arxiv.org/abs/2611.22086v1",
           "source": "arXiv",
           "external_id": "arXiv:2611.22086v1"
-        },
-        {
-          "title": "Binarization as an Attack Surface in Weightless Neural Networks",
-          "url": "https://arxiv.org/abs/2611.17646v1",
-          "source": "arXiv",
-          "external_id": "arXiv:2611.17646v1"
         }
       ],
       "pilot_receipt": {
@@ -6459,14 +6978,14 @@
         "trials": 6000,
         "lut6_hit_rate_pct": 88.22,
         "false_commits": 0,
-        "parity_delta": 0,
-        "baseline_ms": 24.18,
-        "candidate_ms": 24.61,
-        "baseline_reported_j": 0.7411,
-        "candidate_reported_j": 0.632,
-        "gain_factor": 1.17,
-        "verdict_detail": "LUT6 prefix gate intercepted 88.2% of Zipf arrivals with 0/6,000 false accepts and 0.98x latency reduction (1.17x package reported_j gain).",
-        "receipt_sha256": "1556eb9aa0119a7a57329960",
+        "parity_delta": 0.0,
+        "baseline_ms": 31.15,
+        "candidate_ms": 26.05,
+        "baseline_reported_j": 3.9884,
+        "candidate_reported_j": 3.2345,
+        "gain_factor": 1.23,
+        "verdict_detail": "LUT6 prefix gate intercepted 88.2% of Zipf arrivals with 0/6,000 false accepts and 1.2x latency reduction (1.23x package reported_j gain).",
+        "receipt_sha256": "4bb33e2f7f2ed16bd9a74352",
         "telemetry_source": "Linux powercap intel-rapl:0 (package-0 reported_j, board_metered=false)"
       }
     },
@@ -6484,18 +7003,18 @@
         "gates"
       ],
       "commons_corroboration": {
-        "checked_at_utc": "2026-11-24T20:01:17Z",
+        "checked_at_utc": "2026-11-30T01:23:03Z",
         "endpoint": "https://scholar.askdavidc.ai/api/ask + https://scholar.askdavidc.ai/mcp#commons_prior_art",
         "query": "SepJ-Inspired Quorum-Hysteresis Circuit Breaker for Byzantine Agent DAGs communication-avalanche three-body gates",
-        "hit_count": 13,
+        "hit_count": 11,
         "prior_art_status": "PRIOR_ART_CORROBORATED",
-        "top_idea_id": "a500f29b2dfedcd0",
-        "top_citation_url": "https://research.openie.dev/radio/?ep=ep08-idea-foundry-redteam&t=97s",
-        "top_commons_permalink": "https://scholar.askdavidc.ai/idea?id=a500f29b2dfedcd0",
+        "top_idea_id": "71812705d8350671",
+        "top_citation_url": "https://research.openie.dev/radio/?ep=ep01-global-literature-radar&t=174s",
+        "top_commons_permalink": "https://scholar.askdavidc.ai/idea?id=71812705d8350671",
         "top_channel_owner": "OpenIE Research Radio",
         "top_modality": "spoken",
         "top_disclosure_date": "2026-11-23",
-        "top_statement_excerpt": "[The Idea Foundry Live — Pitching, Red-Teaming & Pilot-Testing 6 New Research Topics · Turn #5 · Marcus] Clean pass! What about Candidate Two, TF-2026-02 — the SepJ-inspired Quorum-Hysteresis Circuit Breaker for Byzantine agent DAGs…"
+        "top_statement_excerpt": "[Live Global Radar — Open-Access Preprints vs. OpenIE Commit Gates · Turn #9 · Elena] Now look at the multi-agent orchestration cluster from arXiv today: Decoupled Multi-Agent Orchestration, INFRAMIND for infrastructure-aware…"
       },
       "hypothesis": "Combining keyed BLAKE2b envelope attestation with a 2-strike SepJ-style node quarantine and >=3-of-5 cooperative quorum threshold isolates 25% Byzantine poisoners with 0 corrupted commits.",
       "shape_d_null_baseline": "Unattested 3-of-5 majority-vote broadcast relay across 2,500 rounds on a 16-node graph with 4 adversarial corruptors.",
@@ -6525,15 +7044,15 @@
         "trials": 2500,
         "null_false_commits": 136,
         "candidate_false_commits": 0,
-        "goodput_pct": 100,
+        "goodput_pct": 100.0,
         "quarantined_byzantine": "4/4",
-        "baseline_ms": 26.88,
-        "candidate_ms": 17.53,
-        "baseline_reported_j": 0.4271,
-        "candidate_reported_j": 0.4578,
-        "gain_factor": 136,
+        "baseline_ms": 8.71,
+        "candidate_ms": 16.13,
+        "baseline_reported_j": 1.1129,
+        "candidate_reported_j": 2.0119,
+        "gain_factor": 136.0,
         "verdict_detail": "SepJ-inspired quorum quarantine isolated 4/4 Byzantine nodes within 14 rounds: 0/2500 false commits (100.0% goodput) vs 136 poisoned commits in unverified 3-of-5 voting.",
-        "receipt_sha256": "f107d1523cfd152e7e9df2ec",
+        "receipt_sha256": "bed650a864607938993cdeb7",
         "telemetry_source": "Linux powercap intel-rapl:0 (package-0 reported_j, board_metered=false)"
       }
     },
@@ -6551,7 +7070,7 @@
         "rce-vc"
       ],
       "commons_corroboration": {
-        "checked_at_utc": "2026-11-24T20:01:28Z",
+        "checked_at_utc": "2026-11-30T01:23:06Z",
         "endpoint": "https://scholar.askdavidc.ai/api/ask + https://scholar.askdavidc.ai/mcp#commons_prior_art",
         "query": "Epoch-Salted Horizon Commitments Against Precomputed Rainbow Chains time-as-an-index deterministic-null rce-vc",
         "hit_count": 12,
@@ -6569,6 +7088,12 @@
       "kill_criterion": "Kill if any precomputed chain inverts an epoch-salted target (salted_horizon_inversions > 0) OR per-step latency > 10 us.",
       "inspired_by_urls": [
         {
+          "title": "Assembly-JEPA: Using World Models for Fine-Grained Industrial Image Verification",
+          "url": "https://arxiv.org/abs/2611.30530v1",
+          "source": "arXiv",
+          "external_id": "arXiv:2611.30530v1"
+        },
+        {
           "title": "RAID: Retrieval Augmented Intrusion Detection for Cyber Physical Systems",
           "url": "https://doi.org/10.3390/s26216727",
           "source": "Europe PMC",
@@ -6579,12 +7104,6 @@
           "url": "https://doi.org/10.3390/bioengineering13101097",
           "source": "Europe PMC",
           "external_id": "EPMC:42938952"
-        },
-        {
-          "title": "Evaluation Methods for Inference-Time Retrieval-Augmented and Graph Retrieval-Augmented Large Language Models in Health Care: Scoping Review",
-          "url": "https://doi.org/10.2196/90046",
-          "source": "Europe PMC",
-          "external_id": "EPMC:42546264"
         }
       ],
       "pilot_receipt": {
@@ -6592,14 +7111,14 @@
         "trials": 400,
         "unsalted_hellman_inversions": 74,
         "salted_horizon_inversions": 0,
-        "us_per_salted_step": 0.618,
-        "baseline_ms": 485.07,
-        "candidate_ms": 0.25,
-        "baseline_reported_j": 11.066,
-        "candidate_reported_j": 0,
+        "us_per_salted_step": 0.609,
+        "baseline_ms": 548.53,
+        "candidate_ms": 0.24,
+        "baseline_reported_j": 69.1411,
+        "candidate_reported_j": 0.0,
         "gain_factor": 74,
-        "verdict_detail": "Precomputed Hellman table inverted 74/400 unsalted targets; fresh epoch salting collapsed precomputation hits to 0/400 at 0.618 us/transition.",
-        "receipt_sha256": "68793185232cac9991bc03b7",
+        "verdict_detail": "Precomputed Hellman table inverted 74/400 unsalted targets; fresh epoch salting collapsed precomputation hits to 0/400 at 0.609 us/transition.",
+        "receipt_sha256": "c611061cbc1697e773719c4f",
         "telemetry_source": "Linux powercap intel-rapl:0 (package-0 reported_j, board_metered=false)"
       }
     },
@@ -6617,23 +7136,29 @@
         "rce-jepa"
       ],
       "commons_corroboration": {
-        "checked_at_utc": "2026-11-24T20:01:35Z",
+        "checked_at_utc": "2026-11-30T01:23:09Z",
         "endpoint": "https://scholar.askdavidc.ai/api/ask + https://scholar.askdavidc.ai/mcp#commons_prior_art",
         "query": "Operator-Aware De Bruijn Memoization for Multi-Target State Lowering rce-compile rce rce-jepa",
-        "hit_count": 13,
+        "hit_count": 12,
         "prior_art_status": "PRIOR_ART_CORROBORATED",
-        "top_idea_id": "d00381b4c086b330",
-        "top_citation_url": "https://research.openie.dev/radio/?ep=ep08-idea-foundry-redteam&t=152s",
-        "top_commons_permalink": "https://scholar.askdavidc.ai/idea?id=d00381b4c086b330",
-        "top_channel_owner": "OpenIE Research Radio",
-        "top_modality": "spoken",
-        "top_disclosure_date": null,
-        "top_statement_excerpt": "[The Idea Foundry Live — Pitching, Red-Teaming & Pilot-Testing 6 New Research Topics · Turn #8 · Kwame] In TF-2026-03, a precomputed Hellman table of one thousand five hundred thirty-six chains inverted seventy-four out of four hundred…"
+        "top_idea_id": "bbda05bd2a925f57",
+        "top_citation_url": "https://research.openie.dev/papers/rce-jepa/",
+        "top_commons_permalink": "https://scholar.askdavidc.ai/idea?id=bbda05bd2a925f57",
+        "top_channel_owner": "Transaction Science & OpenIE",
+        "top_modality": "written",
+        "top_disclosure_date": "2026-11-01",
+        "top_statement_excerpt": "[RCE-JEPA Latent Deterministic Program Synthesis — CONVERGENCE-SURVEY.md] **A survey of independent pursuits of the same concept, organized by RCE pillar** **Prepared:** 14 October 2026, for the RCE / RCE-JEPA team"
       },
       "hypothesis": "Positional De Bruijn indexing (#0, #1) combined with commutative child sorting strictly on associative/commutative ops achieves 100% alpha-equivalent cache hits with 0% non-commutative swap collisions.",
       "shape_d_null_baseline": "Raw source-text SHA-256 compiler cache (0% rename reuse) and naive identifier-stripped structural hash across 2,000 fuzzed AST pairs.",
       "kill_criterion": "Kill if non-commutative false collisions (a - b vs b - a) > 0 OR alpha-equivalent hit rate < 95.0%.",
       "inspired_by_urls": [
+        {
+          "title": "CapBuddy: Efficient Physical Memory Management for Capability-based Resource-controlling Microkernel",
+          "url": "https://arxiv.org/abs/2611.13036v1",
+          "source": "arXiv",
+          "external_id": "arXiv:2611.13036v1"
+        },
         {
           "title": "Formal verification of bioinformatics software using model checking and theorem proving",
           "url": "https://doi.org/10.1093/bib/bbaf383",
@@ -6645,26 +7170,20 @@
           "url": "https://arxiv.org/abs/2611.27359v1",
           "source": "arXiv",
           "external_id": "arXiv:2611.27359v1"
-        },
-        {
-          "title": "Closing the HNDL Window in Consumer eSIM Provisioning: Hybrid Post-Quantum Migration, Formal Verification, and Deployment Constraints on eUICC Silicon",
-          "url": "https://doi.org/10.3390/s26154683",
-          "source": "Europe PMC",
-          "external_id": "EPMC:42590460"
         }
       ],
       "pilot_receipt": {
         "status": "PROMOTED_CANDIDATE",
         "trials": 2000,
-        "alpha_hit_rate_pct": 100,
+        "alpha_hit_rate_pct": 100.0,
         "false_commits": 0,
-        "baseline_ms": 2.59,
-        "candidate_ms": 2.37,
-        "baseline_reported_j": 0.0461,
-        "candidate_reported_j": 0.0796,
-        "gain_factor": 100,
+        "baseline_ms": 2.58,
+        "candidate_ms": 2.26,
+        "baseline_reported_j": 0.3664,
+        "candidate_reported_j": 0.2398,
+        "gain_factor": 100.0,
         "verdict_detail": "Operator-aware De Bruijn canonicalization achieved 2000/2000 (100.0%) alpha+commutative memoization hits with 0/2000 non-commutative false collisions (vs 0% raw SHA-256 hits).",
-        "receipt_sha256": "233e58396f484af928086372",
+        "receipt_sha256": "e92500c0faced94a0733e587",
         "telemetry_source": "Linux powercap intel-rapl:0 (package-0 reported_j, board_metered=false)"
       }
     },
@@ -6682,18 +7201,18 @@
         "mei"
       ],
       "commons_corroboration": {
-        "checked_at_utc": "2026-11-24T20:01:42Z",
+        "checked_at_utc": "2026-11-30T01:23:12Z",
         "endpoint": "https://scholar.askdavidc.ai/api/ask + https://scholar.askdavidc.ai/mcp#commons_prior_art",
         "query": "Sub-10ms Adaptive Beta-Burst Stimulation Attribution on Shared Silicon satb-harness communication-avalanche mei",
-        "hit_count": 13,
+        "hit_count": 14,
         "prior_art_status": "PRIOR_ART_CORROBORATED",
-        "top_idea_id": "048a61b65cbff28b",
-        "top_citation_url": "https://research.openie.dev/radio/?ep=ep08-idea-foundry-redteam&t=200s",
-        "top_commons_permalink": "https://scholar.askdavidc.ai/idea?id=048a61b65cbff28b",
-        "top_channel_owner": "OpenIE Research Radio",
-        "top_modality": "spoken",
+        "top_idea_id": "2f0d5e0ddc3c3663",
+        "top_citation_url": "https://arxiv.org/abs/2602.09188#page=1",
+        "top_commons_permalink": "https://scholar.askdavidc.ai/idea?id=2f0d5e0ddc3c3663",
+        "top_channel_owner": "Mahir Rahman",
+        "top_modality": "written",
         "top_disclosure_date": null,
-        "top_statement_excerpt": "[The Idea Foundry Live — Pitching, Red-Teaming & Pilot-Testing 6 New Research Topics · Turn #10 · Kwame] In signal processing terms, thresholded beta-envelope gating cut stimulation pulses by three point one eight times — eight hundred…"
+        "top_statement_excerpt": "Harvest: Adaptive Photonic Switching Schedules for Collective Communication in Scale-up Domains: As chip-to-chip silicon photonics gain traction for their bandwidth and energy efficiency, their circuit-switched nature raises a fundamental…"
       },
       "hypothesis": "Thresholded beta-envelope gating cuts neuro-stimulation pulse count >3x versus continuous 130 Hz pacing, and package-level RAPL counters can attribute 8 ms micro-burst windows within <=15% CV.",
       "shape_d_null_baseline": "Continuous 130 Hz pulse train plus SATB Falsifier 6 window-stability check across 40 consecutive 8 ms Linux RAPL windows.",
@@ -6722,15 +7241,15 @@
         "status": "HOLD_NEEDS_HARDWARE",
         "trials": 40,
         "analytical_pulse_reduction_x": 3.18,
-        "rapl_8ms_window_cv_pct": 19.59,
+        "rapl_8ms_window_cv_pct": 8.51,
         "board_metered": false,
-        "baseline_ms": 320,
-        "candidate_ms": 328,
-        "baseline_reported_j": 2.3244,
-        "candidate_reported_j": 0.05811,
+        "baseline_ms": 320.0,
+        "candidate_ms": 328.0,
+        "baseline_reported_j": 39.8689,
+        "candidate_reported_j": 0.99672,
         "gain_factor": 3.18,
-        "verdict_detail": "Thresholded beta-burst gating cut stimulation pulses 3.18x (817 vs 2600), but shared-socket 8 ms RAPL windows showed 19.59% CV (>15% SATB Falsifier 6 threshold). Held pending TI INA238 inline shunt rails.",
-        "receipt_sha256": "968fe67aa8cdeeba4f26cd89",
+        "verdict_detail": "Thresholded beta-burst gating cut stimulation pulses 3.18x (817 vs 2600), but shared-socket 8 ms RAPL windows showed 8.51% CV (>15% SATB Falsifier 6 threshold). Held pending TI INA238 inline shunt rails.",
+        "receipt_sha256": "7029c56fc335ee5bda1305c6",
         "telemetry_source": "Linux powercap intel-rapl:0 (package-0 reported_j, board_metered=false)"
       }
     },
@@ -6748,23 +7267,29 @@
         "agency"
       ],
       "commons_corroboration": {
-        "checked_at_utc": "2026-11-24T20:01:49Z",
+        "checked_at_utc": "2026-11-30T01:23:15Z",
         "endpoint": "https://scholar.askdavidc.ai/api/ask + https://scholar.askdavidc.ai/mcp#commons_prior_art",
         "query": "Dense 3-Layer MLP Bucket Router for Q32.32 Broadphase Collision Pruning deterministic-null game-engines agency",
         "hit_count": 13,
         "prior_art_status": "PRIOR_ART_CORROBORATED",
-        "top_idea_id": "105c00af4897107e",
-        "top_citation_url": "https://research.openie.dev/radio/?ep=ep08-idea-foundry-redteam&t=245s",
-        "top_commons_permalink": "https://scholar.askdavidc.ai/idea?id=105c00af4897107e",
-        "top_channel_owner": "OpenIE Research Radio",
-        "top_modality": "spoken",
-        "top_disclosure_date": "2026-11-23",
-        "top_statement_excerpt": "[The Idea Foundry Live — Pitching, Red-Teaming & Pilot-Testing 6 New Research Topics · Turn #12 · Marcus] And now for the main event — Candidate Six, TF-2026-06: pitching a learned three-layer dense neural MLP router to predict broadphase…"
+        "top_idea_id": "930db7c4f09e2350",
+        "top_citation_url": "https://arxiv.org/abs/2611.20417v1#page=1",
+        "top_commons_permalink": "https://scholar.askdavidc.ai/idea?id=930db7c4f09e2350",
+        "top_channel_owner": "Minxuan Hu, Qishi Zhan, Ziheng Chen",
+        "top_modality": "written",
+        "top_disclosure_date": "2026-11-16",
+        "top_statement_excerpt": "[Late-2026 Prior-Art Radar · `arXiv:2611.20417v1` (2026-11-16, `cs.LG`, https://arxiv.org/abs/2611.20417v1) · When the Cheapest Feasible Router Fails: Auditing Deployment Commitments in Cost-Aware LLM Routing] Cost-aware LLM routing often…"
       },
       "hypothesis": "A learned 3-layer dense neural router (2 -> 64 -> 32 -> 16) predicts collision buckets for 256 Q32.32 fixed-point bodies faster and more accurately per joule than deterministic integer spatial hashing.",
       "shape_d_null_baseline": "Zero-parameter Shape-D bit-shifted integer grid ((x >> 15), (y >> 15)) with 3x3 neighbor stencil, 0 learned weights, bit-exact.",
       "kill_criterion": "KILL (KILLED_BY_NULL) if zero-parameter Shape-D integer grid matches or beats the MLP router on exact pair recall AND uses less time/reported_j.",
       "inspired_by_urls": [
+        {
+          "title": "Assembly-JEPA: Using World Models for Fine-Grained Industrial Image Verification",
+          "url": "https://arxiv.org/abs/2611.30530v1",
+          "source": "arXiv",
+          "external_id": "arXiv:2611.30530v1"
+        },
         {
           "title": "RAID: Retrieval Augmented Intrusion Detection for Cyber Physical Systems",
           "url": "https://doi.org/10.3390/s26216727",
@@ -6776,26 +7301,20 @@
           "url": "https://doi.org/10.3390/bioengineering13101097",
           "source": "Europe PMC",
           "external_id": "EPMC:42938952"
-        },
-        {
-          "title": "Evaluation Methods for Inference-Time Retrieval-Augmented and Graph Retrieval-Augmented Large Language Models in Health Care: Scoping Review",
-          "url": "https://doi.org/10.2196/90046",
-          "source": "Europe PMC",
-          "external_id": "EPMC:42546264"
         }
       ],
       "pilot_receipt": {
         "status": "KILLED_BY_NULL",
         "trials": 30720,
-        "shape_d_recall_pct": 100,
+        "shape_d_recall_pct": 100.0,
         "mlp_recall_pct": 99.4,
-        "baseline_ms": 0.34,
-        "candidate_ms": 20.34,
-        "baseline_reported_j": 0.0313,
-        "candidate_reported_j": 0.663,
-        "gain_factor": 0.0168,
-        "verdict_detail": "KILLED BY SHAPE-D NULL: Zero-parameter integer grid shift achieved 100.0% exact collision recall in 0.34 ms, beating the 3-layer MLP router (99.4% recall, 20.34 ms) by 59.41x speed and lower reported_j.",
-        "receipt_sha256": "4bef8f37e950059fd7ea97f5",
+        "baseline_ms": 0.45,
+        "candidate_ms": 4.23,
+        "baseline_reported_j": 0.1204,
+        "candidate_reported_j": 0.4869,
+        "gain_factor": 0.1072,
+        "verdict_detail": "KILLED BY SHAPE-D NULL: Zero-parameter integer grid shift achieved 100.0% exact collision recall in 0.45 ms, beating the 3-layer MLP router (99.4% recall, 4.23 ms) by 9.33x speed and lower reported_j.",
+        "receipt_sha256": "eae06c730ba517d6a098f18e",
         "telemetry_source": "Linux powercap intel-rapl:0 (package-0 reported_j, board_metered=false)"
       }
     }

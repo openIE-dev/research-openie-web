@@ -1,13 +1,13 @@
 {
   "schema": "openie.accessibility.easy_read.v1",
-  "version": "2.0.0",
-  "updated": "2026-11-26",
+  "version": "2.1.0",
+  "updated": "2026-11-29",
   "license": "https://creativecommons.org/publicdomain/zero/1.0/",
   "spdx_license": "CC0-1.0",
   "wcag_conformance": "WCAG 2.2 Level AA",
-  "study_count": 29,
-  "audio_described_flagship_count": 29,
-  "audio_described_study_count": 29,
+  "study_count": 31,
+  "audio_described_flagship_count": 31,
+  "audio_described_study_count": 31,
   "concepts_anchor_url": "/glossary/concepts.json",
   "studies": [
     {
@@ -57,6 +57,104 @@
         "figures_url": "/living/compiled-agency/",
         "audio_description_vtt": "/media/tv/accessibility/from-ephemeral-inference-to-compiled-agency-15s.ad.vtt",
         "audio_description_m4a": "/media/tv/accessibility/from-ephemeral-inference-to-compiled-agency-15s.ad.m4a"
+      }
+    },
+    {
+      "study_id": "rce-form-jepa",
+      "flagship_slug": "rce-form-jepa",
+      "canonical_id": "art:easyread:rce-form-jepa:db297b84c759c897",
+      "short_title": "FormJEPA: Canonical Program World Models & 500 Hz Robot Verification",
+      "easy_title": "Strip Variable Names, Check Every Program, and Guide Safe Robot Motion",
+      "category": "Reality Code Engine",
+      "reading_level": "Easy Read · One Idea Per Sentence · Zero Unexplained Acronyms",
+      "wcag_level": "WCAG 2.2 AA",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "symbol_tags": [
+        {
+          "unicode": "🧩",
+          "core_word": "structure",
+          "label": "Same point for Rust, Python, and C"
+        },
+        {
+          "unicode": "🛡️",
+          "core_word": "verify",
+          "label": "96 of 96 checked with 0 bad accepts"
+        },
+        {
+          "unicode": "🤖",
+          "core_word": "robot",
+          "label": "0.48 mm accuracy at 500 Hz"
+        }
+      ],
+      "one_idea_sentences": [
+        "This study explains strip Variable Names, Check Every Program, and Guide Safe Robot Motion.",
+        "Ordinary code models waste capacity guessing variable names and punctuation, whereas canonical positional structure maps equivalent Rust, Python, and C code to the exact same point.",
+        "Across four federated machines, variance-preserving world models keep nearly full twenty-four-dimensional rank and synthesize all ninety-six unseen programs with zero escaped bugs and five-thousand-fold lookup savings.",
+        "Checked programs run ninety-four point four percent of standard library operations directly in memory and guide a five-hundred-hertz simulated robotic actuator within half a millimeter.",
+        "Key result: 23.99/24 Rank · 96/96 Verified · 0.48 mm @ 500 Hz (@ 8efcd0b0).",
+        "Built-in Apple and AMD chip energy counters recorded training and lookup joules; the robot rail ran in physics simulation rather than on a physical power bench."
+      ],
+      "plain_bullets": [
+        "Ordinary code models waste capacity guessing variable names and punctuation, whereas canonical positional structure maps equivalent Rust, Python, and C code to the exact same point.",
+        "Across four federated machines, variance-preserving world models keep nearly full twenty-four-dimensional rank and synthesize all ninety-six unseen programs with zero escaped bugs and five-thousand-fold lookup savings.",
+        "Checked programs run ninety-four point four percent of standard library operations directly in memory and guide a five-hundred-hertz simulated robotic actuator within half a millimeter."
+      ],
+      "energy_plain_note": "Built-in Apple and AMD chip energy counters recorded training and lookup joules; the robot rail ran in physics simulation rather than on a physical power bench.",
+      "links": {
+        "tv_15s": "/tv/?study=rce-form-jepa&tier=15s",
+        "paper_url": "/papers/rce-form-jepa/",
+        "figures_url": "/constellation/",
+        "audio_description_vtt": "/media/tv/accessibility/rce-form-jepa-15s.ad.vtt",
+        "audio_description_m4a": "/media/tv/accessibility/rce-form-jepa-15s.ad.m4a"
+      }
+    },
+    {
+      "study_id": "standards-spec-barrier",
+      "flagship_slug": "standards-spec-barrier",
+      "canonical_id": "art:easyread:standards-spec-barrier:c766939ab9a3d222",
+      "short_title": "Drop-In Standards & The Spec-Fidelity Barrier",
+      "easy_title": "Adopt Safe, Energy-Honest AI on Everyday Open Standards",
+      "category": "Foundations & Thermodynamics",
+      "reading_level": "Easy Read · One Idea Per Sentence · Zero Unexplained Acronyms",
+      "wcag_level": "WCAG 2.2 AA",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "symbol_tags": [
+        {
+          "unicode": "🧱",
+          "core_word": "separate",
+          "label": "Keep test writer separate from coder"
+        },
+        {
+          "unicode": "🔌",
+          "core_word": "standard",
+          "label": "Works with open tools you already use"
+        },
+        {
+          "unicode": "⚡",
+          "core_word": "gate",
+          "label": "1-microsecond WebAssembly safety check"
+        }
+      ],
+      "one_idea_sentences": [
+        "This study explains adopt Safe, Energy-Honest AI on Everyday Open Standards.",
+        "Shared-context AI tests miss 199 of 200 bugs, whereas isolating specifications behind a mutant-killing gate drops escapes to zero and cuts chip energy forty-five times.",
+        "Clean-room safety rules map straight onto open industry standards—compact signed binary receipts, sub-microsecond zero-copy buffers, telemetry guards, and verified hardware compilers—with zero proprietary lock-in.",
+        "An eighteen-hundred-eighty-two-byte standalone WebAssembly gate enforces all four security invariants in one microsecond and under one millijoule, while showing instruction counts diverge tenfold from memory energy.",
+        "Key result: 199/200 -> 0/200 Escapes · 45.22 times Cut · 777.8 µJ Wasm Gate.",
+        "Built-in AMD Zen 5 processor energy counters measured every gate check and memory test under Signed Provenance, Self-Checked."
+      ],
+      "plain_bullets": [
+        "Shared-context AI tests miss 199 of 200 bugs, whereas isolating specifications behind a mutant-killing gate drops escapes to zero and cuts chip energy forty-five times.",
+        "Clean-room safety rules map straight onto open industry standards—compact signed binary receipts, sub-microsecond zero-copy buffers, telemetry guards, and verified hardware compilers—with zero proprietary lock-in.",
+        "An eighteen-hundred-eighty-two-byte standalone WebAssembly gate enforces all four security invariants in one microsecond and under one millijoule, while showing instruction counts diverge tenfold from memory energy."
+      ],
+      "energy_plain_note": "Built-in AMD Zen 5 processor energy counters measured every gate check and memory test under Signed Provenance, Self-Checked.",
+      "links": {
+        "tv_15s": "/tv/?study=standards-spec-barrier&tier=15s",
+        "paper_url": "/standards/",
+        "figures_url": "/standards/#recommender",
+        "audio_description_vtt": "/media/tv/accessibility/standards-spec-barrier-15s.ad.vtt",
+        "audio_description_m4a": "/media/tv/accessibility/standards-spec-barrier-15s.ad.m4a"
       }
     },
     {
@@ -356,46 +454,46 @@
     {
       "study_id": "lut-adapt",
       "flagship_slug": "lut-adapt",
-      "canonical_id": "art:easyread:lut-adapt:e23f695d58791975",
+      "canonical_id": "art:easyread:lut-adapt:3889eb6baa0849ae",
       "short_title": "Downward Lookup Compilation",
-      "easy_title": "Turn Checked Answers Into Fast Skills",
+      "easy_title": "Turn Checked Answers Into Fast Lookup Skills and Record Compression",
       "category": "Hardware, Silicon & OS",
       "reading_level": "Easy Read · One Idea Per Sentence · Zero Unexplained Acronyms",
       "wcag_level": "WCAG 2.2 AA",
       "license": "https://creativecommons.org/publicdomain/zero/1.0/",
       "symbol_tags": [
         {
-          "unicode": "⚡",
-          "core_word": "fast",
-          "label": "Check tiny tables first"
+          "unicode": "🗜️",
+          "core_word": "compress",
+          "label": "1 GB Wikipedia shrunk to 175 MB"
         },
         {
-          "unicode": "💾",
-          "core_word": "stream",
-          "label": "Load slices on demand"
+          "unicode": "🎮",
+          "core_word": "solve",
+          "label": "All 25 reasoning games solved"
         },
         {
-          "unicode": "💎",
-          "core_word": "skill",
-          "label": "Save checked skills"
+          "unicode": "🔌",
+          "core_word": "shunt",
+          "label": "Up to 393x board energy saved"
         }
       ],
       "one_idea_sentences": [
-        "This study is about turn checked answers into fast skills.",
-        "Most requests repeat solved patterns, so running a giant neural network every time wastes memory and energy.",
-        "This cascade checks tiny truth tables first and streams specialist model slices from storage only when needed.",
-        "Once an automated test certifies a new answer, it compiles downward into a reusable millisecond skill.",
-        "Key result: 970 MB Active RAM · 91.7% Verified · 0% Broken.",
-        "Built-in computer chip counters recorded the energy used."
+        "This study explains turn Checked Answers Into Fast Lookup Skills and Record Compression.",
+        "Most requests repeat solved patterns, so tiny six-input truth tables and native lossless compression shrink one gigabyte of Wikipedia below one hundred eighty megabytes.",
+        "Guided width search and sixty-four-kilobyte lookup vaults close all twenty-five official interactive reasoning games and thirty-one campaign levels across twenty bit-exact hardware fabrics.",
+        "Physical board shunts measure up to three-hundred-ninety-three-fold energy cuts alongside one-hundred-thirty-three-megahertz open-source gateware and one hundred ninety-four six-kernel machine-checked proofs.",
+        "Key result: 175.07 MB enwik9 (1.4006 bpb) · 25/25 ARC-AGI-3 · 393 times Shunt.",
+        "Direct-current power shunts on Jetson Thor measured hardware energy, kept strictly separate from laptop chip counters and circuit estimates."
       ],
       "plain_bullets": [
-        "Most requests repeat solved patterns, so running a giant neural network every time wastes memory and energy.",
-        "This cascade checks tiny truth tables first and streams specialist model slices from storage only when needed.",
-        "Once an automated test certifies a new answer, it compiles downward into a reusable millisecond skill."
+        "Most requests repeat solved patterns, so tiny six-input truth tables and native lossless compression shrink one gigabyte of Wikipedia below one hundred eighty megabytes.",
+        "Guided width search and sixty-four-kilobyte lookup vaults close all twenty-five official interactive reasoning games and thirty-one campaign levels across twenty bit-exact hardware fabrics.",
+        "Physical board shunts measure up to three-hundred-ninety-three-fold energy cuts alongside one-hundred-thirty-three-megahertz open-source gateware and one hundred ninety-four six-kernel machine-checked proofs."
       ],
-      "energy_plain_note": "Built-in computer chip counters recorded the energy used.",
+      "energy_plain_note": "Direct-current power shunts on Jetson Thor measured hardware energy, kept strictly separate from laptop chip counters and circuit estimates.",
       "links": {
-        "tv_15s": "/tv/?study=lut-adapt",
+        "tv_15s": "/tv/?study=lut-adapt&tier=15s",
         "paper_url": "/papers/lut-adapt/",
         "figures_url": "/living/lut-adapt/",
         "audio_description_vtt": "/media/tv/accessibility/lut-adapt-15s.ad.vtt",
@@ -454,46 +552,46 @@
     {
       "study_id": "rce",
       "flagship_slug": "rce",
-      "canonical_id": "art:easyread:rce:93c2c5aa27286d52",
+      "canonical_id": "art:easyread:rce:4da053daa724af81",
       "short_title": "The Reality Code Engine",
-      "easy_title": "One Clear Blueprint for Many Code Languages",
+      "easy_title": "One Clear Blueprint Across 270 Measured Languages and 3 Chip Families",
       "category": "Reality Code Engine",
       "reading_level": "Easy Read · One Idea Per Sentence · Zero Unexplained Acronyms",
       "wcag_level": "WCAG 2.2 AA",
       "license": "https://creativecommons.org/publicdomain/zero/1.0/",
       "symbol_tags": [
         {
-          "unicode": "📐",
-          "core_word": "plan",
-          "label": "Write one blueprint"
+          "unicode": "🌐",
+          "core_word": "languages",
+          "label": "270 measured grammars share 113 parts"
         },
         {
-          "unicode": "🛡️",
-          "core_word": "safe",
-          "label": "No hidden crashes"
+          "unicode": "⚙️",
+          "core_word": "native",
+          "label": "Direct Arm, x86, and RISC-V machine code"
         },
         {
-          "unicode": "♻️",
-          "core_word": "reuse",
-          "label": "Save every repair"
+          "unicode": "✅",
+          "core_word": "checked",
+          "label": "5,393 proof constants across 6 checkers"
         }
       ],
       "one_idea_sentences": [
-        "This study is about one clear blueprint for many code languages.",
-        "You write a program once in one clear blueprint, and the computer generates matching code in many languages.",
-        "Every possible input must have a declared outcome up front, leaving nowhere for silent crashes to hide.",
-        "Once a repair passes every check, the engine saves and reuses it so nobody pays twice for one bug.",
-        "Key result: 2,221 Checks, 0 Failures · 49 mJ per Check.",
-        "Built-in computer chip counters recorded the energy used."
+        "This study explains one Clear Blueprint Across 270 Measured Languages and 3 Chip Families.",
+        "Every two hundred seventy grammar-measured languages across twelve thousand catalogued languages express the same one hundred thirteen constructs, which one lossless state-machine blueprint captures once.",
+        "From one checked blueprint, the engine emits matching high-level languages plus native sixty-four-bit machine code across Arm, x86, and open reduced-instruction processors with zero silent crashes.",
+        "Sixty-four proof modules pass all six independent checkers while canonical world models and ninety-four-percent in-process standard libraries replay verified solutions in microjoules.",
+        "Key result: 270/270 Grammars · 3-ISA Native Codegen · 5,393 6-Kernel Proofs.",
+        "Built-in Apple M5 Max chip energy counters recorded 49 millijoules per blueprint check under Signed Provenance, Self-Checked."
       ],
       "plain_bullets": [
-        "You write a program once in one clear blueprint, and the computer generates matching code in many languages.",
-        "Every possible input must have a declared outcome up front, leaving nowhere for silent crashes to hide.",
-        "Once a repair passes every check, the engine saves and reuses it so nobody pays twice for one bug."
+        "Every two hundred seventy grammar-measured languages across twelve thousand catalogued languages express the same one hundred thirteen constructs, which one lossless state-machine blueprint captures once.",
+        "From one checked blueprint, the engine emits matching high-level languages plus native sixty-four-bit machine code across Arm, x86, and open reduced-instruction processors with zero silent crashes.",
+        "Sixty-four proof modules pass all six independent checkers while canonical world models and ninety-four-percent in-process standard libraries replay verified solutions in microjoules."
       ],
-      "energy_plain_note": "Built-in computer chip counters recorded the energy used.",
+      "energy_plain_note": "Built-in Apple M5 Max chip energy counters recorded 49 millijoules per blueprint check under Signed Provenance, Self-Checked.",
       "links": {
-        "tv_15s": "/tv/?study=rce",
+        "tv_15s": "/tv/?study=rce&tier=15s",
         "paper_url": "/papers/rce/",
         "figures_url": "/figures/rce/intent-entropy.svg",
         "audio_description_vtt": "/media/tv/accessibility/rce-15s.ad.vtt",
@@ -993,9 +1091,9 @@
     {
       "study_id": "jouleos",
       "flagship_slug": "jouleos",
-      "canonical_id": "art:easyread:jouleos:53e8305578c6fffb",
+      "canonical_id": "art:easyread:jouleos:8337504572c03a50",
       "short_title": "The Search for JouleOS",
-      "easy_title": "An Operating System Built for Energy Budgets",
+      "easy_title": "An Operating System Built for Strict Energy Budgets and Zero Kernel Drivers",
       "category": "Hardware, Silicon & OS",
       "reading_level": "Easy Read · One Idea Per Sentence · Zero Unexplained Acronyms",
       "wcag_level": "WCAG 2.2 AA",
@@ -1003,36 +1101,36 @@
       "symbol_tags": [
         {
           "unicode": "🧱",
-          "core_word": "floor",
-          "label": "Put energy rules at the base"
+          "core_word": "isolate",
+          "label": "Zero drivers inside the core kernel"
         },
         {
-          "unicode": "⚡",
-          "core_word": "measure",
-          "label": "Count energy before acting"
+          "unicode": "🔌",
+          "core_word": "quorum",
+          "label": "4-CPU + dual-NPU hardware check"
         },
         {
-          "unicode": "🛑",
-          "core_word": "refuse",
-          "label": "Refuse over-budget actions"
+          "unicode": "🔐",
+          "core_word": "quantum-safe",
+          "label": "Post-quantum seals + 55 math proofs"
         }
       ],
       "one_idea_sentences": [
-        "This study is about an operating system built for energy budgets.",
-        "Modern computers stack many separate software layers, and today's AI agents are bolted on top without changing the floor underneath.",
-        "None of those underlying layers asks, before an agent acts, how much energy the action will spend or whether it fits.",
-        "A machine built for agents must meter energy honestly, grant strict budgets, and refuse any action that breaks its limit.",
-        "Key result: 310 Passing Rust Tests · 78,400 Provenance Checks.",
-        "Clear math and public price records checked every number."
+        "This study explains an Operating System Built for Strict Energy Budgets and Zero Kernel Drivers.",
+        "Instead of bolting AI agents onto legacy kernels, twenty-six isolated user domains and three virtual machines run atop a mathematically checked microkernel with zero kernel-mode drivers.",
+        "Every driver, network parser, and signature check stays unprivileged in user space while live four-core microcontroller silicon and dual neural accelerators enforce hardware quorum.",
+        "Before any action commits, fifty-five formal proofs, post-quantum cryptographic seals, and seventy-eight-thousand-pair budget checks refuse uncertified or over-budget work.",
+        "Key result: 26-PD / 3-VM seL4 (0 Ring-0 LoC) · DK-E7 Quorum · 55 Proofs.",
+        "Verified across 55 formal proofs, 310 Rust budget tests, and live Alif DK-E7 microcontroller hardware under Signed Provenance, Self-Checked."
       ],
       "plain_bullets": [
-        "Modern computers stack many separate software layers, and today's AI agents are bolted on top without changing the floor underneath.",
-        "None of those underlying layers asks, before an agent acts, how much energy the action will spend or whether it fits.",
-        "A machine built for agents must meter energy honestly, grant strict budgets, and refuse any action that breaks its limit."
+        "Instead of bolting AI agents onto legacy kernels, twenty-six isolated user domains and three virtual machines run atop a mathematically checked microkernel with zero kernel-mode drivers.",
+        "Every driver, network parser, and signature check stays unprivileged in user space while live four-core microcontroller silicon and dual neural accelerators enforce hardware quorum.",
+        "Before any action commits, fifty-five formal proofs, post-quantum cryptographic seals, and seventy-eight-thousand-pair budget checks refuse uncertified or over-budget work."
       ],
-      "energy_plain_note": "Clear math and public price records checked every number.",
+      "energy_plain_note": "Verified across 55 formal proofs, 310 Rust budget tests, and live Alif DK-E7 microcontroller hardware under Signed Provenance, Self-Checked.",
       "links": {
-        "tv_15s": "/tv/?study=jouleos",
+        "tv_15s": "/tv/?study=jouleos&tier=15s",
         "paper_url": "/products/jouleos/",
         "figures_url": "/living/",
         "audio_description_vtt": "/media/tv/accessibility/jouleos-15s.ad.vtt",

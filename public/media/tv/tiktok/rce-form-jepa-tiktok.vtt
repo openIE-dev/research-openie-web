@@ -1,0 +1,60 @@
+WEBVTT
+Kind: captions
+Language: en
+
+1
+00:00:00.240 --> 00:00:04.863 line:72%
+First, ordinary code models
+waste capacity guessing variable
+names and punctuation,
+
+2
+00:00:04.863 --> 00:00:08.247 line:72%
+whereas canonical positional
+structure maps equivalent Rust,
+
+3
+00:00:08.247 --> 00:00:10.656 line:72%
+Python, and C code to the exact
+same point.
+
+4
+00:00:10.816 --> 00:00:13.961 line:72%
+Second, across four federated
+machines, variance-preserving
+
+5
+00:00:13.961 --> 00:00:17.051 line:72%
+world models keep nearly full
+twenty-four-dimensional rank
+
+6
+00:00:17.051 --> 00:00:20.894 line:72%
+and synthesize all ninety-six
+unseen programs with zero
+escaped bugs and
+
+7
+00:00:20.894 --> 00:00:22.705 line:72%
+five-thousand-fold lookup
+savings.
+
+8
+00:00:22.865 --> 00:00:25.879 line:72%
+Third, checked programs run
+ninety-four point four percent
+
+9
+00:00:25.879 --> 00:00:27.889 line:72%
+of standard library operations
+directly
+
+10
+00:00:27.889 --> 00:00:30.485 line:72%
+in memory and guide a
+five-hundred-hertz simulated
+
+11
+00:00:30.485 --> 00:00:32.657 line:72%
+robotic actuator within half a
+millimeter.

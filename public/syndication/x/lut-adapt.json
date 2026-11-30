@@ -1,28 +1,28 @@
 {
   "schema": "openie.x_thread_bundle.v2",
   "study_id": "lut-adapt",
-  "canonical_id": "blake3:tv:f5f2551c2e873bdc7af0ce1e380b0a888679c3ade804cbec637a62785734ec8d",
-  "provenance_status": "Signed Provenance · Self-Checked",
+  "canonical_id": "blake3:tv:6ff7d89f47f3bebe1a34ab1a958017421ae4ff417261511f328cefb20050d8a2",
+  "provenance_status": "Signed Provenance \u00b7 Self-Checked",
   "verification_url": "https://blog.openie.dev/verification/",
   "glossary_url": "https://blog.openie.dev/glossary/",
   "license": "CC0-1.0",
   "post_count": 5,
-  "max_weighted_chars": 279,
+  "max_weighted_chars": 266,
   "card_video_uri": "/media/tv/tiktok/lut-adapt-tiktok.mp4",
   "fallback_video_uri": "/media/tv/films/lut-adapt-15s.mp4",
   "medium_crosslink_uri": "https://blog.openie.dev/posts/lut-adapt/",
   "canonical_blog_url": "https://blog.openie.dev/posts/lut-adapt/",
   "canonical_paper_url": "https://research.openie.dev/papers/lut-adapt/",
   "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate",
-  "public_repo_url": "https://github.com/openIE-dev/lut-adapt-ai",
+  "public_repo_url": "https://github.com/openIE-dev/openie-research-experiments",
   "zero_urls_in_post_1": true,
   "posts": [
     {
       "position": 1,
       "role": "hook_video_card",
-      "text": "LUT-Adapt & Mixture-of-Limits [T/E · measured_j / reported_j]\n\nJetson Thor TI INA3221 shunts (measured_j) recorded 162.56-162.71 nJ/op (87x CpJ vs INT8 MLP) on bit-sliced 80-LUT6 tables; on workstation reported_j, MoL + Qwen3.6-35B solved 44/48 (91.67%) coding tasks.",
-      "weighted_chars": 267,
-      "raw_chars": 267,
+      "text": "Downward LUT6 Compilation v3.6 [T/E/M \u00b7 measured_j @ f40d642]\n\nMoL-LTCB-CM7 breaks <180 MB on 1.00 GB enwik9 (175.07 MB = 1.4006 bpb; 21.41 MB enwik8), closes 25/25 ARC-AGI-3 games, and cuts Jetson Thor DC shunt energy 231.49x-393.15x.",
+      "weighted_chars": 235,
+      "raw_chars": 235,
       "urls": [],
       "in_reply_to_position": null,
       "media": {
@@ -39,27 +39,27 @@
     {
       "position": 2,
       "role": "methods_and_sample_bounds",
-      "text": "1/2 Named arms & substrate separation:\n- Thor INA3221 measured_j: 87x LUT6 CpJ & 222.57x 56-bit wearable gate\n- Workstation reported_j: 44/48 (LA-17, Qwen3.6-35B + <think>) & 10/16 hard adversarial (LA-21, 24B+120B; 6/16 unsolved)\n- Cortex-M55 cycles & FPGA VCD est_j separated",
-      "weighted_chars": 277,
-      "raw_chars": 277,
+      "text": "1/2 Compression, reasoning & 20-fabric waiOS (@ f40d642):\n- MoL-LTCB-CM7: 175.07 MB enwik9 (beats xz -9e by 39.15 MB; M5 Max = Zen 5)\n- O-BFWS + 64 KB VAULT16: 25/25 ARC-AGI-3 + 31/183 campaign levels\n- 20-fabric waiOS lockstep across CPU, GPU, Wasm, MCU, RV64 & RTL",
+      "weighted_chars": 266,
+      "raw_chars": 266,
       "urls": [],
       "in_reply_to_position": 1
     },
     {
       "position": 3,
       "role": "telemetry_and_scope_limits",
-      "text": "2/2 Cold vs warm & open limits:\n- LUT6 crystals compress recurring low-entropy skills (Wave 2/3); novel Olympiad items scored 0/16 (abstained)\n- Gated cais/hle HTTP 403 respected without bypass (32 open SuperGPQA/MathArena items used)\n- M.2 XC7A200T 0.86 est_W awaits rail shunts",
-      "weighted_chars": 279,
-      "raw_chars": 279,
+      "text": "2/2 Physical shunts, openXC7 gateware & 6-kernel proofs:\n- Thor INA3221/INA238 measured_j: 231.49x W31 (0.76% drift) & 393.15x W27\n- openXC7 Artix-7 200T: 133.03 MHz campaign & 320.62 MHz core .bit\n- 194 local / 1,558 fleet Lean 4.36.0 proofs across 6 kernels",
+      "weighted_chars": 259,
+      "raw_chars": 259,
       "urls": [],
       "in_reply_to_position": 2
     },
     {
       "position": 4,
       "role": "signed_provenance_self_checked",
-      "text": "Signed Provenance · Self-Checked (human_in_gate=false; not peer-reviewed):\n- Evidence: [T]/[E]/[M]/[S] · WAI1 blake3:f5f2551c2e87...\n- Verification: https://blog.openie.dev/verification/\n- Glossary: https://blog.openie.dev/glossary/",
-      "weighted_chars": 208,
-      "raw_chars": 232,
+      "text": "Signed Provenance \u00b7 Self-Checked (human_in_gate=false; not peer-reviewed):\n- Evidence: [T]/[E]/[M]/[S] \u00b7 measured_j != reported_j != est_j \u00b7 WAI1 blake3:6ff7d89f47f3...\n- Verification: https://blog.openie.dev/verification/\n- Glossary: https://blog.openie.dev/glossary/",
+      "weighted_chars": 244,
+      "raw_chars": 268,
       "urls": [
         "https://blog.openie.dev/verification/",
         "https://blog.openie.dev/glossary/"
@@ -69,9 +69,9 @@
     {
       "position": 5,
       "role": "canonical_blog_paper_and_replicate",
-      "text": "Read & replicate LUT-Adapt & Mixture-of-Limits Cascade (CC0-1.0):\n- Essay: https://blog.openie.dev/posts/lut-adapt/\n- Paper: https://research.openie.dev/papers/lut-adapt/\n- 1-cmd kit: https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate",
-      "weighted_chars": 168,
-      "raw_chars": 261,
+      "text": "Read & replicate Downward LUT6 Compilation v3.6 (CC0-1.0):\n- Essay: https://blog.openie.dev/posts/lut-adapt/\n- Paper: https://research.openie.dev/papers/lut-adapt/\n- Replicate: https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate",
+      "weighted_chars": 161,
+      "raw_chars": 254,
       "urls": [
         "https://blog.openie.dev/posts/lut-adapt/",
         "https://research.openie.dev/papers/lut-adapt/",
@@ -79,6 +79,5 @@
       ],
       "in_reply_to_position": 4
     }
-  ],
-  "content_blake3": "1bb319a90275380bc46812ad2142a10980fc61946311b19320c806922d788fff"
+  ]
 }

@@ -1,13 +1,14 @@
 {
   "schema": "openie.tiktok_post_bundle.v2",
   "study_id": "lut-adapt",
-  "canonical_id": "blake3:tv:f5f2551c2e873bdc7af0ce1e380b0a888679c3ade804cbec637a62785734ec8d",
-  "provenance_status": "Signed Provenance · Self-Checked",
+  "canonical_id": "blake3:tv:6ff7d89f47f3bebe1a34ab1a958017421ae4ff417261511f328cefb20050d8a2",
+  "provenance_status": "Signed Provenance \u00b7 Self-Checked",
   "verification_url": "https://blog.openie.dev/verification/",
   "glossary_url": "https://blog.openie.dev/glossary/",
   "canonical_blog_url": "https://blog.openie.dev/posts/lut-adapt/",
   "canonical_paper_url": "https://research.openie.dev/papers/lut-adapt/",
   "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate",
+  "source_sheet_url": "https://research.openie.dev/sourcesheets/lut-adapt/",
   "license": "CC0-1.0",
   "short_vertical_9x16": {
     "video_uri": "/media/tv/tiktok/lut-adapt-tiktok.mp4",
@@ -15,22 +16,22 @@
     "vtt_uri": "/media/tv/tiktok/lut-adapt-tiktok.vtt",
     "resolution": "1080x1920",
     "fps": 60,
-    "duration_s": 22.53,
+    "duration_s": 31.88,
     "safe_zone_verified": true,
-    "sha256": "bc47616e18c3ef4c7578f32c873792fe79f0cbc171843f923cd9a3203939524c"
+    "sha256": "288997dadcbd5b5a65c56c866c0afe852ab57ec022823fe3ea46f8cf99a2ca0b"
   },
-  "caption_utf16_chars": 921,
-  "caption": "LUT-Adapt & Mixture-of-Limits Cascade — 87.25x–222.57x Thor INA3221 shunt CpJ on LUT6/wearable ops (measured_j) · 91.67% (44/48) Qwen3.6-35B & 62.50% (10/16) 24B+120B gated coding (reported_j)\n\nJetson Thor TI INA3221 shunts (measured_j) recorded 162.56-162.71 nJ/op (87x CpJ vs INT8 MLP) on bit-sliced 80-LUT6 tables; on workstation reported_j, MoL + Qwen3.6-35B solved 44/48 (91.67%) coding tasks.\n\n• Provenance: Signed Provenance · Self-Checked (not externally peer-reviewed; studio voice is_aigc=true)\n• Telemetry: measured_j (Thor TI INA3221/INA238 shunts (measured_j) kept strictly separate from workstation reported_j, Cortex-M55 DWT cycles, and FPGA VCD est_j.)\n• Essay: https://blog.openie.dev/posts/lut-adapt/\n• Paper: https://research.openie.dev/papers/lut-adapt/\n• Replicate: https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate\n#EdgeAi #Fpga #MachineLearning #EnergyEfficiency #OpenIE",
+  "caption_utf16_chars": 1101,
+  "caption": "Downward Lookup Compilation - 175.07 MB enwik9 (1.4006 bpb) \u00b7 25/25 ARC-AGI-3 \u00b7 393\u00d7 Shunt\n\n1) Most requests repeat solved patterns, so tiny six-input truth tables and native lossless compression shrink one gigabyte of Wikipedia below one hundred eighty megabytes.\n2) Guided width search and sixty-four-kilobyte lookup vaults close all twenty-five official interactive reasoning games and thirty-one campaign levels across twenty bit-exact hardware fabrics.\n3) Physical board shunts measure up to three-hundred-ninety-three-fold energy cuts alongside one-hundred-thirty-three-megahertz open-source gateware and one hundred ninety-four six-kernel machine-checked proofs.\n\nEnergy (Board Power Sensor (Thor Shunts)): Signed Provenance \u00b7 Self-Checked (@ f40d642). Jetson Thor DC shunts (231.49x W31 & 393.15x W27) kept strictly orthogonal to workstation chip counters, MCU cycles, and openXC7 RTL estimates.\nFull open-access proof & interactive lab: research.openie.dev \u00b7 CC0-1.0\n#openscience #hardware #silicon #systems #computerscience \u00b7 Source sheet: https://research.openie.dev/sourcesheets/lut-adapt/",
   "api_v2_endpoint": "https://open.tiktokapis.com/v2/post/publish/video/init/",
   "api_v2_status_endpoint": "https://open.tiktokapis.com/v2/post/publish/status/fetch/",
   "api_v2_init_payload": {
     "post_info": {
-      "title": "LUT-Adapt & Mixture-of-Limits Cascade — 87.25x–222.57x Thor INA3221 shunt CpJ on LUT6/wearable ops (measured_j) · 91.67% (44/48) Qwen3.6-35B & 62.50% (10/16) 24B+120B gated coding (reported_j)\n\nJetson Thor TI INA3221 shunts (measured_j) recorded 162.56-162.71 nJ/op (87x CpJ vs INT8 MLP) on bit-sliced 80-LUT6 tables; on workstation reported_j, MoL + Qwen3.6-35B solved 44/48 (91.67%) coding tasks.\n\n• Provenance: Signed Provenance · Self-Checked (not externally peer-reviewed; studio voice is_aigc=true)\n• Telemetry: measured_j (Thor TI INA3221/INA238 shunts (measured_j) kept strictly separate from workstation reported_j, Cortex-M55 DWT cycles, and FPGA VCD est_j.)\n• Essay: https://blog.openie.dev/posts/lut-adapt/\n• Paper: https://research.openie.dev/papers/lut-adapt/\n• Replicate: https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate\n#EdgeAi #Fpga #MachineLearning #EnergyEfficiency #OpenIE",
+      "title": "Downward Lookup Compilation - 175.07 MB enwik9 (1.4006 bpb) \u00b7 25/25 ARC-AGI-3 \u00b7 393\u00d7 Shunt\n\n1) Most requests repeat solved patterns, so tiny six-input truth tables and native lossless compression shrink one gigabyte of Wikipedia below one hundred eighty megabytes.\n2) Guided width search and sixty-four-kilobyte lookup vaults close all twenty-five official interactive reasoning games and thirty-one campaign levels across twenty bit-exact hardware fabrics.\n3) Physical board shunts measure up to three-hundred-ninety-three-fold energy cuts alongside one-hundred-thirty-three-megahertz open-source gateware and one hundred ninety-four six-kernel machine-checked proofs.\n\nEnergy (Board Power Sensor (Thor Shunts)): Signed Provenance \u00b7 Self-Checked (@ f40d642). Jetson Thor DC shunts (231.49x W31 & 393.15x W27) kept strictly orthogonal to workstation chip counters, MCU cycles, and openXC7 RTL estimates.\nFull open-access proof & interactive lab: research.openie.dev \u00b7 CC0-1.0\n#openscience #hardware #silicon #systems #computerscience \u00b7 Source sheet: https://research.openie.dev/sourcesheets/lut-adapt/",
       "privacy_level": "PUBLIC_TO_EVERYONE",
       "disable_duet": false,
       "disable_comment": false,
       "disable_stitch": false,
-      "video_cover_timestamp_ms": 1000,
+      "video_cover_timestamp_ms": 1500,
       "brand_content_toggle": false,
       "brand_organic_toggle": false,
       "is_aigc": true
@@ -40,5 +41,7 @@
       "video_url": "https://research.openie.dev/media/tv/tiktok/lut-adapt-tiktok.mp4"
     }
   },
-  "content_blake3": "4ad31302dc86751aaa1f2a2b7676d8abcc2fd897c101e928658190bedbdccfd5"
+  "privacy_level": "PUBLIC_TO_EVERYONE",
+  "is_aigc": true,
+  "content_blake3": "9f5b4407cf9b300fd225059bf4b6a698b7fe7ca3e8598ae497c05d2b067adc2c"
 }

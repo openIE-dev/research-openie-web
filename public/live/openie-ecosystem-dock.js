@@ -564,7 +564,7 @@ export const SURFACE_REGISTRY = {
     id: 'from-ephemeral-inference-to-compiled-agency',
     name: 'Capstone Position · Compiled Agency',
     domain: 'blog.openie.dev/posts/from-ephemeral-inference-to-compiled-agency/',
-    tagline: 'From Ephemeral Inference to Compiled Agency — Synthesis Across 57 Chronicle Entries & 28 Era II Studies',
+    tagline: 'From Ephemeral Inference to Compiled Agency — Synthesis Across 60 Chronicle Entries & 31 Studies',
     caveat: 'Signed Provenance · Self-Checked capstone synthesis; preserves measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered, fired falsifiers, and cold unseen LLM leads alongside warm crystallized payback.',
     primaryStudyId: 'agency',
     studyIds: ['agency', 'deterministic-null', 'rce-compile', 'gates', 'communication-avalanche', 'rce-jepa'],
@@ -3282,7 +3282,7 @@ export function mountOpenIEEcosystemDock(options = {}) {
 
         <div class="selectors">
           <select id="oe-study-sel" class="sel sel-study" aria-label="Active research study">
-            <option value="${escHtml(sdk.activeStudyId)}">Loading 29 studies + 59 Chronicle entries...</option>
+            <option value="${escHtml(sdk.activeStudyId)}">Loading 31 studies + 60 Chronicle entries...</option>
           </select>
           <select id="oe-voice-sel" class="sel sel-voice" aria-label="Studio 24 kHz voice persona">
             <option value="Aoede">Aoede (Warm Host)</option>
@@ -3345,7 +3345,7 @@ export function mountOpenIEEcosystemDock(options = {}) {
               <span class="ev-badge">Signed Provenance · Self-Checked</span>
             </div>
             <div class="turn-txt">
-              Full-duplex <strong>24 kHz Studio Native S2S</strong> (Aoede) + 1-click <strong>Sovereign Kokoro-82M FP32</strong> grounded in <strong>${escHtml(sdk.surface.domain)}</strong>, 29 studies, and 59 Chronicle entries. ${escHtml(sdk.surface.caveat || '')}
+              Full-duplex <strong>24 kHz Studio Native S2S</strong> (Aoede) + 1-click <strong>Sovereign Kokoro-82M FP32</strong> grounded in <strong>${escHtml(sdk.surface.domain)}</strong>, 31 studies, and 60 Chronicle entries. ${escHtml(sdk.surface.caveat || '')}
             </div>
             <div class="turn-orth">measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered</div>
           </div>

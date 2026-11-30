@@ -503,7 +503,7 @@ export class OpenIELiveHMI {
     const rCtx = typeof window !== 'undefined' ? window.__openieActiveMediaContext || this.mediaContext : this.mediaContext;
     const studyLine = study
       ? `${study.short_title} [${study.evidence_class}]: ${(study.headline_metric || '').slice(0, 95)}`
-      : '29 OpenIE Self-Checked studies';
+      : '31 OpenIE Self-Checked studies';
     const caveatLine = study
       ? (study.limitations_and_scope || '').split('.')[0].slice(0, 110)
       : 'Finite-sample replication bounds apply';

@@ -11,7 +11,7 @@ board_metered: false
 
 # FormJEPA: Non-Collapse Canonical Program World Models, Federated Training, and Closed-Loop Actuator Verification
 
-*{{revision}}. Public reference implementation: [openIE-dev/rce](https://github.com/openIE-dev/rce) (`competence-catalog`: `src/form_jepa.rs`, `src/repo_jepa.rs`, `src/hil_mujoco.rs`, `src/runtime.rs`, and `assets/mujoco/rce_actuator_cell/model.xml`). Companion interactive map: [The Language Constellation](/constellation/).*
+*{{revision}}. Public reference implementation: [openIE-dev/rce](https://github.com/openIE-dev/rce) at commit `8efcd0b0` (`competence-catalog`: `src/form_jepa.rs`, `src/repo_jepa.rs`, `src/hil_mujoco.rs`, `src/runtime.rs`, and `assets/mujoco/rce_actuator_cell/model.xml`). Companion studies and interactive map: [The Reality Code Engine](/papers/rce/), [World Coding](/papers/rce-jepa/), and [The Language Constellation](/constellation/) (`270 / 270` grammar-measured languages at `100.0%` named-node coverage across `12,117` catalogued languages).*
 
 ## Abstract
 

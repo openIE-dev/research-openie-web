@@ -455,10 +455,10 @@
       "href": "/papers/latency/"
     }
   ],
-  "canonical_id": "art:radio:ep09-avalanche-ratchet-desk:d722d5ed37b08621",
+  "canonical_id": "art:radio:ep09-avalanche-ratchet-desk:3f301ab0f83fb4e1",
   "wai_envelope_url": "/media/radio/wai/ep09-avalanche-ratchet-desk.wai",
-  "wai_content_blake3": "9c49d481e46a0782bd0b36c0a0cd995d2a0d736af998633f979c5adba082a644",
-  "wai_sha256": "70486194f9f9bd26ee72f652e3fd77e740415f9d0346f55d419a39fe843fd01a",
-  "wai_byte_length": 5294,
-  "commons_citation_url": "https://scholar.askdavidc.ai/?q=ep09-avalanche-ratchet-desk"
+  "wai_content_blake3": "0d6523f576f4538c76f5f9f40991d9d906c7cb276974be9b0ceb1dba7ee9a975",
+  "wai_sha256": "2ebb28fd00b7f3b196b6a751eeb2d1d5fa2c72a201bce9389ec5eaa38c441691",
+  "wai_byte_length": 5307,
+  "commons_citation_url": "https://scholar.askdavidc.ai/idea?id=2ada3e0c6c4ef228"
 }

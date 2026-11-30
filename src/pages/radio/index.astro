@@ -17,6 +17,8 @@ import planetaryEasyRead from '../../data/planetary-easy-read.json';
 const EP15_ID = 'ep15-codon-lut6-m2-silicon';
 const EP16_ID = 'ep16-unsiloeing-planetary-wai-commons';
 const EP17_ID = 'ep17-compiled-agency';
+const EP18_ID = 'ep18-form-jepa-constellation-270';
+const EP19_ID = 'ep19-ltcb-cm7-standards-sel4-h56';
 
 const ecosystemChannels = {
   ...ecosystemChannelsRaw,
@@ -33,12 +35,20 @@ const ecosystemChannels = {
     if ((ch.id === 'avalanche' || ch.id === 'stack' || ch.id === 'compute' || ch.id === 'synthesis') && !eps.includes(EP17_ID)) {
       eps = [EP17_ID, ...eps];
     }
+    // Wire Ep 18 (FormJEPA + 270/270 Grammars + 3-ISA + 500 Hz MuJoCo) into synthesis, knowledge, compute, and stack desks
+    if ((ch.id === 'synthesis' || ch.id === 'knowledge' || ch.id === 'compute' || ch.id === 'stack') && !eps.includes(EP18_ID)) {
+      eps = [EP18_ID, ...eps];
+    }
+    // Wire Ep 19 (Sub-180 MB enwik9 + M3 Wasmtime Gate + Horizon H56 26-PD seL4 + Commons v65) into avalanche, stack, compute, and database desks
+    if ((ch.id === 'avalanche' || ch.id === 'stack' || ch.id === 'compute' || ch.id === 'database') && !eps.includes(EP19_ID)) {
+      eps = [EP19_ID, ...eps];
+    }
     return { ...ch, radio_episodes: eps };
   }),
 };
 
 const episodes = (radioFeed as any).episodes || [];
-const epSpotlight = episodes.find((e: any) => e.id === EP17_ID) || episodes.find((e: any) => e.id === EP16_ID) || episodes[0];
+const epSpotlight = episodes.find((e: any) => e.id === EP19_ID) || episodes.find((e: any) => e.id === EP18_ID) || episodes.find((e: any) => e.id === EP17_ID) || episodes[0];
 const commonsSummary = (radioRadar as any).commons_prior_art_summary || {};
 const waiRoot = (radioFeed as any).wai_merkle_root_blake3 || '';
 const waiPubkey = (radioFeed as any).wai_signer_pubkey_ed25519 || '';
@@ -50,9 +60,9 @@ const radioPlanetaryPayload = JSON.stringify({
   rssLangs31,
 });
 
-const pageTitle = 'OpenIE Research Radio — 17 WAI1 Broadcasts, Physical Shunt Receipts, Commons Rung Radar & Pilot Foundry';
+const pageTitle = 'OpenIE Research Radio — 19 WAI1 Broadcasts, Physical Shunt Receipts, Commons Rung Radar & Pilot Foundry';
 const pageDesc =
-  'Multi-voice OpenIE Research Radio (17 episodes across *.openie.dev desks + Podcast RSS + byte-conforming WAI1 BLAKE3/Ed25519 envelopes), Commons-grounded 6-hour Global Rung Radar (scholar.askdavidc.ai §6 prior-art pre-check), and sub-60-second deterministic RAPL pilot foundry.';
+  'Multi-voice OpenIE Research Radio (19 episodes across *.openie.dev desks + Podcast RSS + byte-conforming WAI1 BLAKE3/Ed25519 envelopes), Commons-grounded 6-hour Global Rung Radar (scholar.askdavidc.ai §6 prior-art pre-check), and sub-60-second deterministic RAPL pilot foundry.';
 ---
 
 <Layout title={pageTitle} description={pageDesc}>
@@ -79,17 +89,17 @@ const pageDesc =
         <div class="space-y-1.5 max-w-3xl">
           <div class="flex flex-wrap items-center gap-2 font-mono text-[10.5px]">
             <span class="px-2 py-0.5 rounded bg-brand-amber/20 border border-brand-amber/45 text-brand-amber font-semibold">
-              NEW · EP 17 CAPSTONE
+              NEW · EP 19 &amp; EP 18 ROUNDTABLES
             </span>
             <span class="px-2 py-0.5 rounded bg-brand-cyan/15 border border-brand-cyan/40 text-brand-cyan">
-              17/17 WAI1 Binary Envelopes · BLAKE3 + Ed25519
+              19/19 WAI1 Binary Envelopes · BLAKE3 + Ed25519
             </span>
             <span class="px-2 py-0.5 rounded bg-white/[0.04] border border-brand-border text-brand-light">
               §6 Commons Pre-Check: {commonsSummary.radar_works_with_prior_art ?? (radioRadar.items || []).length}/{(radioRadar.items || []).length} Corroborated
             </span>
           </div>
           <div class="font-display text-sm sm:text-base font-bold text-brand-white">
-            {epSpotlight?.title || 'Ep 17 · From Ephemeral Inference to Compiled Agency: The 6 Shots on Goal & Physical Shunt Receipts'}
+            {epSpotlight?.title || 'Ep 19 · Sub-180 MB enwik9, Zero-Lock-In Standards & 26-PD seL4: MoL-LTCB-CM7, M3 Wasmtime Gates, Horizon H56, and Commons v65'}
           </div>
           <p class="font-body text-xs text-brand-slate leading-relaxed m-0">
             Every Research Radio broadcast ships a byte-conforming <code class="font-mono text-brand-cyan">WAI1</code> container (<code class="font-mono text-brand-amber">/media/radio/wai/*.wai</code>) carrying the 8-field <code class="font-mono text-brand-light">openie-artifact-v1</code> record, Zstandard transcript &amp; cards, audio digests, and <code class="font-mono text-brand-cyan">moq-jwp</code> Merkle signatures{waiRoot ? ` (root ${waiRoot.slice(0, 12)}…)` : ''}, while the 6-hour synthesis loop queries <a href="https://scholar.askdavidc.ai" target="_blank" rel="noopener noreferrer" class="text-brand-amber hover:underline">scholar.askdavidc.ai</a> before proposing novel continuations.
@@ -100,14 +110,14 @@ const pageDesc =
           <button
             type="button"
             id="spotlight-tune-ep16-btn"
-            data-ep16-id={EP17_ID}
+            data-ep16-id={EP19_ID}
             class="min-h-[38px] inline-flex items-center font-mono text-xs font-semibold px-3.5 py-2 rounded-lg bg-brand-amber text-brand-dark hover:opacity-90 cursor-pointer transition-all"
           >
-            ▶ Tune Ep 17 Now
+            ▶ Tune Ep 19 Now
           </button>
           <a
             id="strip-active-wai-link"
-            href={epSpotlight?.wai_envelope_url || `/media/radio/wai/${EP17_ID}.wai`}
+            href={epSpotlight?.wai_envelope_url || `/media/radio/wai/${EP19_ID}.wai`}
             download
             class="min-h-[38px] inline-flex items-center font-mono text-xs px-3 py-2 rounded-lg border border-brand-cyan/45 bg-brand-cyan/10 text-brand-cyan no-underline hover:bg-brand-cyan/20 transition-all"
           >
@@ -178,7 +188,7 @@ const pageDesc =
             </a>
           ))}
           <a href="/transcripts/#radio-transcripts" class="px-2 py-0.5 rounded border border-brand-border text-brand-light no-underline hover:border-brand-amber">
-            17 Braille Transcripts →
+            {episodes.length} Braille Transcripts →
           </a>
         </div>
       </div>

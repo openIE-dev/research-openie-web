@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary.sourcesheet.v1",
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-26T19:35:00Z",
+  "generated_at": "2026-11-29T21:30:00Z",
   "study_slug": "ai-reads-human",
   "title": "\"AI\" Reads Human: Human Language Encoding at Machine Speed and the Energy Cost",
   "short_title": "\"AI\" Reads Human",
@@ -4515,8 +4515,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "c3bcf48fcc8d355097ca3c4012f94fa8cc8de34d0a93839490e658f3365856fd",
-    "ed25519_signature": "d1771afae7547ac066717e06d906d5259e823911f08becbb6609cd504da5a3b59e59200c153eab4f87310af82e08bdc1fe3b34ab40701702d17bd1005ba97c0a",
+    "blake3_hex": "5743fbfe9457709469a90f258987f2069cf10acf85ae77b30c3f4538771fcc13",
+    "ed25519_signature": "67c720e140156d809956b89a7671e691dce8e5bb3e014f694542e1b6754d04bd6797f1ff19cc6fdc00e656d8f3cc412fa8e16c83cde130058ee9d65a92777300",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

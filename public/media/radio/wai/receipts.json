@@ -2,38 +2,39 @@
   "schema": "openie.radio.wai1_jwp_receipts.v1",
   "wai_spec": "1.0",
   "jwp_extension": "open-standards/wai/extensions/jwp-receipts.md",
-  "generated_at_utc": "2026-11-26T08:30:00Z",
+  "generated_at_utc": "2026-11-30T01:22:38Z",
   "group_receipt": {
     "kind": "group",
     "track_alias": 1,
-    "group_id": 16,
-    "root_hash": "c43412bc2194865d8bc1f665dc9750eca203f6feb8ac0a66ebe69b1119eaaa3f",
-    "leaf_count": 16,
+    "group_id": 19,
+    "root_hash": "3848dc11b33dc9e47f1ee1410e7c1f6f20de729fad7c059ac9ebf893293c3f1f",
+    "leaf_count": 19,
     "joules_total": 0,
     "group_start": "2026-11-23T06:00:00Z",
-    "group_end": "2026-11-24T19:00:00Z",
+    "group_end": "2026-11-29T20:30:00Z",
     "signer_pubkey": "3289bd26e96cfaeaa3a376a729a0afe21a1b34fe92c997523a72e0b557ee3405",
     "signer_id": "https://research.openie.dev#radio-wai1-publisher",
     "parent_receipt_hash": null,
-    "sig": "c8a3d8e294900a0b03e6f5d3151d55ec7c80a8bc321363088c4417a30eb8552467a28949bafce4550ef9202df879fd11f149a3f5dff5c5812d5c0a660efe7a08"
+    "sig": "f1fe6ca316886aa111c6cc08f81478592e2a65fd853b2cc72f1424bbfa0517b0eed5a17f683857491d5a865615f30489dc733c31456da306ae5f523cce30580e"
   },
   "object_receipts": [
     {
       "kind": "object",
       "track_alias": 1,
-      "group_id": 16,
+      "group_id": 19,
       "object_id": 0,
       "episode_id": "ep01-global-literature-radar",
       "wai_envelope_url": "/media/radio/wai/ep01-global-literature-radar.wai",
-      "content_hash": "31dc5fe1b419174360e01d10f6eec9f9efc52823b7e64d2c1fd3b75792daf3bd",
+      "content_hash": "7a26459b3a78f8676763e9e0f38fd6391ea1f5da0e053b800f90ce4f59eb83d7",
       "joules_micro": 0,
       "origin": "openie-radio-studio",
       "merkle_proof": {
         "siblings": [
-          "e0f1e9da9d1bf587c2828917b7e0ecef5cc24ae6f4272669d2f021d59206cd11",
-          "e79cda2bcd7122dcd9a748d18329a07d870f81aa91a834aa3c2e50c595076207",
-          "e01608bcbdc01dfb0b085031d5566a5ddbe717e04f270d2f875ad66969d086a2",
-          "8de48ea5808c3d33ce6285f336635e0091341d6708d57e3ef97294d61d72bb7f"
+          "70dcad55f29f9c83754a88dedee5358dbd9d1cabb9bab0479f801d9628a94f66",
+          "14cad8e7fc9e1c8f9317ffa8cd4da230890c41e056e078f6289bfac888b72e72",
+          "c3ce748ab2fe911ac4086bfa8813e731386a2fab26caed24d6febb4837d61856",
+          "f4d22b874d11cb4f3f41c344cc217663611ce2d61f180bb34b8bd40dae16e134",
+          "2ae8536f00ec3e5f35b64095330f96c289f0b8e628932a08aa04c43abc2d65a4"
         ],
         "direction_bits": 0,
         "leaf_index": 0
@@ -42,19 +43,20 @@
     {
       "kind": "object",
       "track_alias": 1,
-      "group_id": 16,
+      "group_id": 19,
       "object_id": 1,
       "episode_id": "ep02-communication-tool-avalanche",
       "wai_envelope_url": "/media/radio/wai/ep02-communication-tool-avalanche.wai",
-      "content_hash": "678bdaa24913eb44b85f2e071dd329456160804f7dec685a3cf3782ddaedabbf",
+      "content_hash": "472dc2a4e4d240d30562be0a1adede0c24e2aa65e7485791679fb1e4c48eb35f",
       "joules_micro": 0,
       "origin": "openie-radio-studio",
       "merkle_proof": {
         "siblings": [
-          "f606f603743740920abec3811ad7ad2f02d9135d8cb0e8b6c522d8823aaaaae2",
-          "e79cda2bcd7122dcd9a748d18329a07d870f81aa91a834aa3c2e50c595076207",
-          "e01608bcbdc01dfb0b085031d5566a5ddbe717e04f270d2f875ad66969d086a2",
-          "8de48ea5808c3d33ce6285f336635e0091341d6708d57e3ef97294d61d72bb7f"
+          "b897c667c6bc96e876289f05f2aa2ab9a00de46bccd0df8afd58ff2f93baabdb",
+          "14cad8e7fc9e1c8f9317ffa8cd4da230890c41e056e078f6289bfac888b72e72",
+          "c3ce748ab2fe911ac4086bfa8813e731386a2fab26caed24d6febb4837d61856",
+          "f4d22b874d11cb4f3f41c344cc217663611ce2d61f180bb34b8bd40dae16e134",
+          "2ae8536f00ec3e5f35b64095330f96c289f0b8e628932a08aa04c43abc2d65a4"
         ],
         "direction_bits": 1,
         "leaf_index": 1
@@ -63,19 +65,20 @@
     {
       "kind": "object",
       "track_alias": 1,
-      "group_id": 16,
+      "group_id": 19,
       "object_id": 2,
       "episode_id": "ep03-rce-world-coding",
       "wai_envelope_url": "/media/radio/wai/ep03-rce-world-coding.wai",
-      "content_hash": "b2bc7962bfc395b9a44cbb5c3f32adcc265f8d6ffb8848c15c6d6b3f0173bc25",
+      "content_hash": "1659b213c8d05f92083f56e1cddf33a2675d37281142354ba441d31888a2affd",
       "joules_micro": 0,
       "origin": "openie-radio-studio",
       "merkle_proof": {
         "siblings": [
-          "f9fb3cf6c1b2f5599f20bc54cf3c25437ea030217ab1ca1eff28ee0741e269fc",
-          "8add94ea8ae98e7b4278479ab82480cf56f8b7d596dad0849e248eccfebeb69c",
-          "e01608bcbdc01dfb0b085031d5566a5ddbe717e04f270d2f875ad66969d086a2",
-          "8de48ea5808c3d33ce6285f336635e0091341d6708d57e3ef97294d61d72bb7f"
+          "316688c17918d09d1e188e08f06f38620d5c67aca128f88c8824569fa884fb2e",
+          "1b979a3033123bdf991240d536ba3867e27d3ddf38822c5fb570e6d8a7919797",
+          "c3ce748ab2fe911ac4086bfa8813e731386a2fab26caed24d6febb4837d61856",
+          "f4d22b874d11cb4f3f41c344cc217663611ce2d61f180bb34b8bd40dae16e134",
+          "2ae8536f00ec3e5f35b64095330f96c289f0b8e628932a08aa04c43abc2d65a4"
         ],
         "direction_bits": 2,
         "leaf_index": 2
@@ -84,19 +87,20 @@
     {
       "kind": "object",
       "track_alias": 1,
-      "group_id": 16,
+      "group_id": 19,
       "object_id": 3,
       "episode_id": "ep04-deterministic-null-satb",
       "wai_envelope_url": "/media/radio/wai/ep04-deterministic-null-satb.wai",
-      "content_hash": "c49f928b8b1959101e5ec8cfed1921ae190dffda3784084ede21970aa4b063ac",
+      "content_hash": "f105b2595db1a17263e8e9dd967f5f53384920c1d666b64fcb2541ab94494e67",
       "joules_micro": 0,
       "origin": "openie-radio-studio",
       "merkle_proof": {
         "siblings": [
-          "9fe764861e98659c8a12cbea4a190520e4591787f48f218dffeff82a6b8700eb",
-          "8add94ea8ae98e7b4278479ab82480cf56f8b7d596dad0849e248eccfebeb69c",
-          "e01608bcbdc01dfb0b085031d5566a5ddbe717e04f270d2f875ad66969d086a2",
-          "8de48ea5808c3d33ce6285f336635e0091341d6708d57e3ef97294d61d72bb7f"
+          "05ca05e6cdfc2088f3686222a8559f6037ff8a51daac15962a46bcf3a57db673",
+          "1b979a3033123bdf991240d536ba3867e27d3ddf38822c5fb570e6d8a7919797",
+          "c3ce748ab2fe911ac4086bfa8813e731386a2fab26caed24d6febb4837d61856",
+          "f4d22b874d11cb4f3f41c344cc217663611ce2d61f180bb34b8bd40dae16e134",
+          "2ae8536f00ec3e5f35b64095330f96c289f0b8e628932a08aa04c43abc2d65a4"
         ],
         "direction_bits": 3,
         "leaf_index": 3
@@ -105,19 +109,20 @@
     {
       "kind": "object",
       "track_alias": 1,
-      "group_id": 16,
+      "group_id": 19,
       "object_id": 4,
       "episode_id": "ep05-game-engines-everywhere",
       "wai_envelope_url": "/media/radio/wai/ep05-game-engines-everywhere.wai",
-      "content_hash": "5d8fe712c532274b41e5fc15650dfcf1f784a5e48611ca3f2c7fba22002b2b51",
+      "content_hash": "53bba72609ed8dbb936ad8586e723b6c667fa715867ca511d653359bfa9ae687",
       "joules_micro": 0,
       "origin": "openie-radio-studio",
       "merkle_proof": {
         "siblings": [
-          "94b240a34e2ee7f03338f3117267c28bb8424d0d7402fcb8938ee8ae3e947597",
-          "5181fd736c1fd8519e51690fd9eacdf7d57ce9ec02a3b27c87254d8ced7368fa",
-          "97743fed0a571f2d758b433e051743f0a534aae5ae8e196034f65278f1a4e415",
-          "8de48ea5808c3d33ce6285f336635e0091341d6708d57e3ef97294d61d72bb7f"
+          "2369fd89425fce2fd9977d826ad3d33b67733d81b9d9be0d306553ae9f26ceb4",
+          "c9eb7f427aaa25564ff707bfbd7df3ae5a1634ba95fb061bbcac300e27b3b66a",
+          "f8209f465ce744fb16d0c3228c638c402fa4908d270745629f1277f691f0a3ea",
+          "f4d22b874d11cb4f3f41c344cc217663611ce2d61f180bb34b8bd40dae16e134",
+          "2ae8536f00ec3e5f35b64095330f96c289f0b8e628932a08aa04c43abc2d65a4"
         ],
         "direction_bits": 4,
         "leaf_index": 4
@@ -126,19 +131,20 @@
     {
       "kind": "object",
       "track_alias": 1,
-      "group_id": 16,
+      "group_id": 19,
       "object_id": 5,
       "episode_id": "ep06-lut6-metabolic-jouleos",
       "wai_envelope_url": "/media/radio/wai/ep06-lut6-metabolic-jouleos.wai",
-      "content_hash": "3570d730d90c1548f3f2565bf558d3c95bb7d535f80d58d7bbdf685e87fb2445",
+      "content_hash": "692904b7c2e7a3e89fdf191d93a03cc0c9b46f904c456f1aef32eaf188405686",
       "joules_micro": 0,
       "origin": "openie-radio-studio",
       "merkle_proof": {
         "siblings": [
-          "43323958c8f442373c1389a8bcd9be4bc07d71f9e539f7bbbb43427586aaead3",
-          "5181fd736c1fd8519e51690fd9eacdf7d57ce9ec02a3b27c87254d8ced7368fa",
-          "97743fed0a571f2d758b433e051743f0a534aae5ae8e196034f65278f1a4e415",
-          "8de48ea5808c3d33ce6285f336635e0091341d6708d57e3ef97294d61d72bb7f"
+          "476341cf12339db1062eb2841cbfbef152177954e7fcb09cea41d51c18f98b09",
+          "c9eb7f427aaa25564ff707bfbd7df3ae5a1634ba95fb061bbcac300e27b3b66a",
+          "f8209f465ce744fb16d0c3228c638c402fa4908d270745629f1277f691f0a3ea",
+          "f4d22b874d11cb4f3f41c344cc217663611ce2d61f180bb34b8bd40dae16e134",
+          "2ae8536f00ec3e5f35b64095330f96c289f0b8e628932a08aa04c43abc2d65a4"
         ],
         "direction_bits": 5,
         "leaf_index": 5
@@ -147,19 +153,20 @@
     {
       "kind": "object",
       "track_alias": 1,
-      "group_id": 16,
+      "group_id": 19,
       "object_id": 6,
       "episode_id": "ep07-time-as-an-index",
       "wai_envelope_url": "/media/radio/wai/ep07-time-as-an-index.wai",
-      "content_hash": "6fa5d194e420bfbf243fe9948d7648367a6b934acc020c942a8e30d164c0e1a5",
+      "content_hash": "8c0d41f1277d6d7e028d3671423a8fee5f5be3498cfd48c11f217ccaddb77ddd",
       "joules_micro": 0,
       "origin": "openie-radio-studio",
       "merkle_proof": {
         "siblings": [
-          "cf4c98d7d4cfdd93e43ab000e1a8dc76eb1bfe3a9d2a9a11ff85ad4818b4f735",
-          "3b19751032a433a544fd688997b0b4efb0e40d6d3634afbc5cd9479fe27ce5b7",
-          "97743fed0a571f2d758b433e051743f0a534aae5ae8e196034f65278f1a4e415",
-          "8de48ea5808c3d33ce6285f336635e0091341d6708d57e3ef97294d61d72bb7f"
+          "8089f476491757a63f202de728de7b6f5a775ffceef2057703f9600c993ceab4",
+          "ad1691f248afd574f43919c82bbf0d82f5754389d14979f24b229d80fc36c1e0",
+          "f8209f465ce744fb16d0c3228c638c402fa4908d270745629f1277f691f0a3ea",
+          "f4d22b874d11cb4f3f41c344cc217663611ce2d61f180bb34b8bd40dae16e134",
+          "2ae8536f00ec3e5f35b64095330f96c289f0b8e628932a08aa04c43abc2d65a4"
         ],
         "direction_bits": 6,
         "leaf_index": 6
@@ -168,19 +175,20 @@
     {
       "kind": "object",
       "track_alias": 1,
-      "group_id": 16,
+      "group_id": 19,
       "object_id": 7,
       "episode_id": "ep08-idea-foundry-redteam",
       "wai_envelope_url": "/media/radio/wai/ep08-idea-foundry-redteam.wai",
-      "content_hash": "1702bc0c0bbc9be1d76225e344c0a9e6ad0968f2905623aa35193c9999d90842",
+      "content_hash": "82ef93db797b7f1554b4be6a5bb26ade75eb52bdf98ed3d5b0937465d9a5f9b3",
       "joules_micro": 0,
       "origin": "openie-radio-studio",
       "merkle_proof": {
         "siblings": [
-          "5e128d3297bc85791d3558640a51d76ad67d1d4c73e279ef7657397a1d1d1b9c",
-          "3b19751032a433a544fd688997b0b4efb0e40d6d3634afbc5cd9479fe27ce5b7",
-          "97743fed0a571f2d758b433e051743f0a534aae5ae8e196034f65278f1a4e415",
-          "8de48ea5808c3d33ce6285f336635e0091341d6708d57e3ef97294d61d72bb7f"
+          "ad39add290e7d78b9eb2e6cb4689303655b5679075e73a72db28b5cd07c61437",
+          "ad1691f248afd574f43919c82bbf0d82f5754389d14979f24b229d80fc36c1e0",
+          "f8209f465ce744fb16d0c3228c638c402fa4908d270745629f1277f691f0a3ea",
+          "f4d22b874d11cb4f3f41c344cc217663611ce2d61f180bb34b8bd40dae16e134",
+          "2ae8536f00ec3e5f35b64095330f96c289f0b8e628932a08aa04c43abc2d65a4"
         ],
         "direction_bits": 7,
         "leaf_index": 7
@@ -189,19 +197,20 @@
     {
       "kind": "object",
       "track_alias": 1,
-      "group_id": 16,
+      "group_id": 19,
       "object_id": 8,
       "episode_id": "ep09-avalanche-ratchet-desk",
       "wai_envelope_url": "/media/radio/wai/ep09-avalanche-ratchet-desk.wai",
-      "content_hash": "9c49d481e46a0782bd0b36c0a0cd995d2a0d736af998633f979c5adba082a644",
+      "content_hash": "0d6523f576f4538c76f5f9f40991d9d906c7cb276974be9b0ceb1dba7ee9a975",
       "joules_micro": 0,
       "origin": "openie-radio-studio",
       "merkle_proof": {
         "siblings": [
-          "3bd50cb3d71d051535fe54f94de215d503f26da17653bfe5a8a1e3de46765610",
-          "3edcc398566e8a5731d596aa6230a4d0882f640a6f6246f2abd5e65a1d706e54",
-          "ce7545999aee395831aed9683f7ab240ed11ffb31784420f20fcf208785078ce",
-          "3d050ac1778e480eb7243d76618b3a79d4adb11e04c3c177e6bcd00050a7c005"
+          "0e799a839120ccb1d3a588d9478170a3d315658af81a6dc4a438c4fa64c8d4c1",
+          "8855449b5a44f373d0c12fe1662bd31133b03a89a9db970e14c33896d534376c",
+          "5d88bb3c7ff5d1ce46e21a94cd011db510ac7782346ad07602251b884a7e9886",
+          "a6c92a1c9782048bf3ef678d8f6a7910617db8f58279458ec185956084fbe084",
+          "2ae8536f00ec3e5f35b64095330f96c289f0b8e628932a08aa04c43abc2d65a4"
         ],
         "direction_bits": 8,
         "leaf_index": 8
@@ -210,19 +219,20 @@
     {
       "kind": "object",
       "track_alias": 1,
-      "group_id": 16,
+      "group_id": 19,
       "object_id": 9,
       "episode_id": "ep10-stack-three-altitudes-desk",
       "wai_envelope_url": "/media/radio/wai/ep10-stack-three-altitudes-desk.wai",
-      "content_hash": "4bb76f4f6ea8e3840007b31886ed67659424d0dca836c4b260219cfd6a18e848",
+      "content_hash": "945818624d80141a86b46d29ec0a400bbc7ca08e581dbe1f2604b20abce4f849",
       "joules_micro": 0,
       "origin": "openie-radio-studio",
       "merkle_proof": {
         "siblings": [
-          "bf3c09139b586a7f1beca0514b0922228554b830340aa2338be9a21ace7428c9",
-          "3edcc398566e8a5731d596aa6230a4d0882f640a6f6246f2abd5e65a1d706e54",
-          "ce7545999aee395831aed9683f7ab240ed11ffb31784420f20fcf208785078ce",
-          "3d050ac1778e480eb7243d76618b3a79d4adb11e04c3c177e6bcd00050a7c005"
+          "dec844cf1361f934a40fafd8e7a21068998a7e4c432158e8088c2a08e5871005",
+          "8855449b5a44f373d0c12fe1662bd31133b03a89a9db970e14c33896d534376c",
+          "5d88bb3c7ff5d1ce46e21a94cd011db510ac7782346ad07602251b884a7e9886",
+          "a6c92a1c9782048bf3ef678d8f6a7910617db8f58279458ec185956084fbe084",
+          "2ae8536f00ec3e5f35b64095330f96c289f0b8e628932a08aa04c43abc2d65a4"
         ],
         "direction_bits": 9,
         "leaf_index": 9
@@ -231,19 +241,20 @@
     {
       "kind": "object",
       "track_alias": 1,
-      "group_id": 16,
+      "group_id": 19,
       "object_id": 10,
       "episode_id": "ep11-compute-joule-substrate-desk",
       "wai_envelope_url": "/media/radio/wai/ep11-compute-joule-substrate-desk.wai",
-      "content_hash": "7b63ecd00d5a592d7dc67d776a23084dbc767786df1c14df4a7450f474859f3c",
+      "content_hash": "ecdc759f328c413ecb24761916f6c78afacdabd7736fd2b22ace79b97a17745f",
       "joules_micro": 0,
       "origin": "openie-radio-studio",
       "merkle_proof": {
         "siblings": [
-          "a2af86b85df9fd132eca48c3c91d858ac7e972b8187dfd93a67477cfed9711ab",
-          "611e2d6a7fea2f589207ad13160602f632a8be702130c2adbf8633a6ec604c64",
-          "ce7545999aee395831aed9683f7ab240ed11ffb31784420f20fcf208785078ce",
-          "3d050ac1778e480eb7243d76618b3a79d4adb11e04c3c177e6bcd00050a7c005"
+          "bdbcbb73e6719b5e19a97d46daae7664e9d226135ba1d6e6efacdeafe01c8c23",
+          "db8ba569d9127a20d8a30f94930598166a5d46b983cd07b96a82d82e66f62018",
+          "5d88bb3c7ff5d1ce46e21a94cd011db510ac7782346ad07602251b884a7e9886",
+          "a6c92a1c9782048bf3ef678d8f6a7910617db8f58279458ec185956084fbe084",
+          "2ae8536f00ec3e5f35b64095330f96c289f0b8e628932a08aa04c43abc2d65a4"
         ],
         "direction_bits": 10,
         "leaf_index": 10
@@ -252,19 +263,20 @@
     {
       "kind": "object",
       "track_alias": 1,
-      "group_id": 16,
+      "group_id": 19,
       "object_id": 11,
       "episode_id": "ep12-synthesis-routing-verb-desk",
       "wai_envelope_url": "/media/radio/wai/ep12-synthesis-routing-verb-desk.wai",
-      "content_hash": "106b48f0367b6adb6406ff3194ff9f7d45f14fca7209b4a9c569734b63a80a6c",
+      "content_hash": "cf706adbe2187708642a1a89a970cd41b74186009d94f90b440e0966ff468364",
       "joules_micro": 0,
       "origin": "openie-radio-studio",
       "merkle_proof": {
         "siblings": [
-          "1aee27c6f290f2a9c384705ad9cf9e695b60d9147e68d83b48ce263337a38a0a",
-          "611e2d6a7fea2f589207ad13160602f632a8be702130c2adbf8633a6ec604c64",
-          "ce7545999aee395831aed9683f7ab240ed11ffb31784420f20fcf208785078ce",
-          "3d050ac1778e480eb7243d76618b3a79d4adb11e04c3c177e6bcd00050a7c005"
+          "cda7508d98894750e4add7ffc17abbd776f75e08433c5f79c0282e47c477c62e",
+          "db8ba569d9127a20d8a30f94930598166a5d46b983cd07b96a82d82e66f62018",
+          "5d88bb3c7ff5d1ce46e21a94cd011db510ac7782346ad07602251b884a7e9886",
+          "a6c92a1c9782048bf3ef678d8f6a7910617db8f58279458ec185956084fbe084",
+          "2ae8536f00ec3e5f35b64095330f96c289f0b8e628932a08aa04c43abc2d65a4"
         ],
         "direction_bits": 11,
         "leaf_index": 11
@@ -273,19 +285,20 @@
     {
       "kind": "object",
       "track_alias": 1,
-      "group_id": 16,
+      "group_id": 19,
       "object_id": 12,
       "episode_id": "ep13-knowledge-six-kernel-desk",
       "wai_envelope_url": "/media/radio/wai/ep13-knowledge-six-kernel-desk.wai",
-      "content_hash": "db01b41a3da798031a31c81c1570a39ebe0eca4f66d205f176ee527703b4750e",
+      "content_hash": "6cc8e1ec236aeafff6bbaee03e99b99c3683ac7377ae5fb60f94695d9a1067c0",
       "joules_micro": 0,
       "origin": "openie-radio-studio",
       "merkle_proof": {
         "siblings": [
-          "24756c8985e4043ac3000ba0c869450e40ca4fb1ac7363c68ba3329cb3e639b0",
+          "1fd4bbcd6c1a04af7f6e4375683d0cf770cfb573e3c24d21daac6263aff132b0",
           "3161ce43c66e8955a1bf9f3bf6e69100f85940c3e45d456be1cb2fb0297da725",
-          "2bd03aa8a3d84cc180d715f4d0258557351a24dfdce554842fc8a19219b1edef",
-          "3d050ac1778e480eb7243d76618b3a79d4adb11e04c3c177e6bcd00050a7c005"
+          "4b005d781abc2f919eab8feec10ecd13893ef8e6b19c82dd8b419558f9ad3d5d",
+          "a6c92a1c9782048bf3ef678d8f6a7910617db8f58279458ec185956084fbe084",
+          "2ae8536f00ec3e5f35b64095330f96c289f0b8e628932a08aa04c43abc2d65a4"
         ],
         "direction_bits": 12,
         "leaf_index": 12
@@ -294,19 +307,20 @@
     {
       "kind": "object",
       "track_alias": 1,
-      "group_id": 16,
+      "group_id": 19,
       "object_id": 13,
       "episode_id": "ep14-database-bitemporal-state-desk",
       "wai_envelope_url": "/media/radio/wai/ep14-database-bitemporal-state-desk.wai",
-      "content_hash": "322c3195c3188f9c360f2c11d6ad0209f006f9b01dccd664c0e516d0470a7424",
+      "content_hash": "c66f36f464eeb6cfba8b75206b50fb1c6690d104aac93d8c528415b963673124",
       "joules_micro": 0,
       "origin": "openie-radio-studio",
       "merkle_proof": {
         "siblings": [
-          "a906743395a74dfd447ec9b08ad891cab38814470fbcf7c62c087c0ae3da6773",
+          "1ed7481f39a742ddb1d3d1064b4a074864eb03a4ecc958274144d11b6388553e",
           "3161ce43c66e8955a1bf9f3bf6e69100f85940c3e45d456be1cb2fb0297da725",
-          "2bd03aa8a3d84cc180d715f4d0258557351a24dfdce554842fc8a19219b1edef",
-          "3d050ac1778e480eb7243d76618b3a79d4adb11e04c3c177e6bcd00050a7c005"
+          "4b005d781abc2f919eab8feec10ecd13893ef8e6b19c82dd8b419558f9ad3d5d",
+          "a6c92a1c9782048bf3ef678d8f6a7910617db8f58279458ec185956084fbe084",
+          "2ae8536f00ec3e5f35b64095330f96c289f0b8e628932a08aa04c43abc2d65a4"
         ],
         "direction_bits": 13,
         "leaf_index": 13
@@ -315,7 +329,7 @@
     {
       "kind": "object",
       "track_alias": 1,
-      "group_id": 16,
+      "group_id": 19,
       "object_id": 14,
       "episode_id": "ep15-codon-lut6-m2-silicon",
       "wai_envelope_url": "/media/radio/wai/ep15-codon-lut6-m2-silicon.wai",
@@ -325,9 +339,10 @@
       "merkle_proof": {
         "siblings": [
           "982dc9e1d40c883e077ef7aea337cc2f5175ecf3c4bdf7492a4b5c41994b2909",
-          "affb3bce8b262558a98040fce3ed9699c5cd803b8b8499987d5eef5f4c1655b3",
-          "2bd03aa8a3d84cc180d715f4d0258557351a24dfdce554842fc8a19219b1edef",
-          "3d050ac1778e480eb7243d76618b3a79d4adb11e04c3c177e6bcd00050a7c005"
+          "641fe4c758ab3ce4c348e4eb4cb527f6c2f491680f92c0327842417a3acc4fa4",
+          "4b005d781abc2f919eab8feec10ecd13893ef8e6b19c82dd8b419558f9ad3d5d",
+          "a6c92a1c9782048bf3ef678d8f6a7910617db8f58279458ec185956084fbe084",
+          "2ae8536f00ec3e5f35b64095330f96c289f0b8e628932a08aa04c43abc2d65a4"
         ],
         "direction_bits": 14,
         "leaf_index": 14
@@ -336,7 +351,7 @@
     {
       "kind": "object",
       "track_alias": 1,
-      "group_id": 16,
+      "group_id": 19,
       "object_id": 15,
       "episode_id": "ep16-unsiloeing-planetary-wai-commons",
       "wai_envelope_url": "/media/radio/wai/ep16-unsiloeing-planetary-wai-commons.wai",
@@ -346,9 +361,10 @@
       "merkle_proof": {
         "siblings": [
           "e0d0b8d0b6cc26ea5d36cac11110412ba8394a3ce2324630384bc36150d3f857",
-          "affb3bce8b262558a98040fce3ed9699c5cd803b8b8499987d5eef5f4c1655b3",
-          "2bd03aa8a3d84cc180d715f4d0258557351a24dfdce554842fc8a19219b1edef",
-          "3d050ac1778e480eb7243d76618b3a79d4adb11e04c3c177e6bcd00050a7c005"
+          "641fe4c758ab3ce4c348e4eb4cb527f6c2f491680f92c0327842417a3acc4fa4",
+          "4b005d781abc2f919eab8feec10ecd13893ef8e6b19c82dd8b419558f9ad3d5d",
+          "a6c92a1c9782048bf3ef678d8f6a7910617db8f58279458ec185956084fbe084",
+          "2ae8536f00ec3e5f35b64095330f96c289f0b8e628932a08aa04c43abc2d65a4"
         ],
         "direction_bits": 15,
         "leaf_index": 15
@@ -357,37 +373,67 @@
     {
       "kind": "object",
       "track_alias": 1,
-      "group_id": 17,
+      "group_id": 19,
       "object_id": 16,
       "episode_id": "ep17-compiled-agency",
       "wai_envelope_url": "/media/radio/wai/ep17-compiled-agency.wai",
-      "content_hash": "f8f008e1540e76198d3325bd614c7128e063e9a32de387ba8c8d69df2f0bb41c",
+      "content_hash": "1eba71c0acc894fb6f73c6709aad48bd86d942202dfd13db58a7a632fbc5e778",
       "joules_micro": 0,
       "origin": "openie-radio-studio",
-      "group_receipt": {
-        "kind": "group",
-        "track_alias": 1,
-        "group_id": 17,
-        "root_hash": "d8bf20f8c3e406fd9096ebdbf1e4ef55ca225d952d65bad0d7e9afc4b8c52ea1",
-        "leaf_count": 1,
-        "joules_total": 0,
-        "group_start": "2026-11-26T08:00:00Z",
-        "group_end": "2026-11-26T08:00:00Z",
-        "signer_pubkey": "3289bd26e96cfaeaa3a376a729a0afe21a1b34fe92c997523a72e0b557ee3405",
-        "signer_id": "https://research.openie.dev#radio-wai1-publisher",
-        "parent_receipt_hash": null,
-        "sig": "f17aaed038a851a08b9606ca4aef713bb5d79467e07399bb947ec21fbbd5cf05519834bc6cc3069f49a390c5b60ef3d969683fb49a4c042d4e8398caed851c04",
-        "object_content_hash": "f8f008e1540e76198d3325bd614c7128e063e9a32de387ba8c8d69df2f0bb41c",
-        "merkle_proof": {
-          "siblings": [],
-          "direction_bits": 0,
-          "leaf_index": 0
-        }
-      },
       "merkle_proof": {
-        "siblings": [],
-        "direction_bits": 0,
-        "leaf_index": 0
+        "siblings": [
+          "3040ff568eb3d9f707960cb5abb43bfe6f028710dc3087215d888ee0ebead81b",
+          "dc1de606432afa4a608f433bdfdea66640869ccb6999580140f3cea4191bdd24",
+          "369c1bd32a7f119317e7552ece7f59ea333fbc81aca5c3addcd0fa4681f417a8",
+          "e807aca2507594535c69ff689518c8057d256088675faf17806baf6ae9401b97",
+          "e4aada09dd9f763c0db7534bde1f95c0f2595a3f106ddf16ddead500facf287c"
+        ],
+        "direction_bits": 16,
+        "leaf_index": 16
+      }
+    },
+    {
+      "kind": "object",
+      "track_alias": 1,
+      "group_id": 19,
+      "object_id": 17,
+      "episode_id": "ep18-form-jepa-constellation-270",
+      "wai_envelope_url": "/media/radio/wai/ep18-form-jepa-constellation-270.wai",
+      "content_hash": "b7ebd9506274364cedb80c192f01c3ef3d6669f92ba6a7158908eebf11a0f50d",
+      "joules_micro": 0,
+      "origin": "openie-radio-studio",
+      "merkle_proof": {
+        "siblings": [
+          "5a85e1a8c8e903977dcae3cf95cdcd53667e23ead2902c272237bcbb24042419",
+          "dc1de606432afa4a608f433bdfdea66640869ccb6999580140f3cea4191bdd24",
+          "369c1bd32a7f119317e7552ece7f59ea333fbc81aca5c3addcd0fa4681f417a8",
+          "e807aca2507594535c69ff689518c8057d256088675faf17806baf6ae9401b97",
+          "e4aada09dd9f763c0db7534bde1f95c0f2595a3f106ddf16ddead500facf287c"
+        ],
+        "direction_bits": 17,
+        "leaf_index": 17
+      }
+    },
+    {
+      "kind": "object",
+      "track_alias": 1,
+      "group_id": 19,
+      "object_id": 18,
+      "episode_id": "ep19-ltcb-cm7-standards-sel4-h56",
+      "wai_envelope_url": "/media/radio/wai/ep19-ltcb-cm7-standards-sel4-h56.wai",
+      "content_hash": "908e44a9002ca5fde6e66e3a5927a22c6ae2be68c0ce1e662ed3ec62b6a7e3fb",
+      "joules_micro": 0,
+      "origin": "openie-radio-studio",
+      "merkle_proof": {
+        "siblings": [
+          "c8a53dd574f0d0352fe03349fbad894ea64d44c56d694524a594fedf21426764",
+          "c28061efefb20cab78851a9fd4238eed54a86b7a7917ec1c1639821d2d2bc13c",
+          "369c1bd32a7f119317e7552ece7f59ea333fbc81aca5c3addcd0fa4681f417a8",
+          "e807aca2507594535c69ff689518c8057d256088675faf17806baf6ae9401b97",
+          "e4aada09dd9f763c0db7534bde1f95c0f2595a3f106ddf16ddead500facf287c"
+        ],
+        "direction_bits": 18,
+        "leaf_index": 18
       }
     }
   ]

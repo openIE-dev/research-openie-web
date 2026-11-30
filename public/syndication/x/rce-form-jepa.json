@@ -1,0 +1,83 @@
+{
+  "schema": "openie.x_thread_bundle.v2",
+  "study_id": "rce-form-jepa",
+  "canonical_id": "blake3:tv:2768492eb3367ec1b4d713956d3384f3b18eb06c1697c69b00f8f3ea4efd43d4",
+  "provenance_status": "Signed Provenance \u00b7 Self-Checked",
+  "verification_url": "https://blog.openie.dev/verification/",
+  "glossary_url": "https://blog.openie.dev/glossary/",
+  "license": "CC0-1.0",
+  "post_count": 5,
+  "max_weighted_chars": 280,
+  "card_video_uri": "/media/tv/tiktok/rce-form-jepa-tiktok.mp4",
+  "fallback_video_uri": "/media/tv/films/rce-form-jepa-15s.mp4",
+  "medium_crosslink_uri": "https://blog.openie.dev/posts/form-jepa-sub180mb-enwik9-and-horizon-h56/",
+  "canonical_blog_url": "https://blog.openie.dev/posts/form-jepa-sub180mb-enwik9-and-horizon-h56/",
+  "canonical_paper_url": "https://research.openie.dev/papers/rce-form-jepa/",
+  "replication_kit_url": "https://github.com/openIE-dev/rce/commit/8efcd0b0",
+  "public_repo_url": "https://github.com/openIE-dev/rce",
+  "zero_urls_in_post_1": true,
+  "posts": [
+    {
+      "position": 1,
+      "role": "hook_video_card",
+      "text": "FormJEPA: Canonical Program World Models & 500 Hz Actuator Gate [T/E/M \u00b7 reported_j @ 8efcd0b0]\n\nPositional De Bruijn lifting maps equivalent Rust, Python & C modules to <10^-12 drift (35/35), holds 23.99/24.0 rank across 4 FedAvg hosts, and closes 96/96 unseen specs (0 escapes).",
+      "weighted_chars": 280,
+      "raw_chars": 280,
+      "urls": [],
+      "in_reply_to_position": null,
+      "media": {
+        "video_uri": "/media/tv/tiktok/rce-form-jepa-tiktok.mp4",
+        "fallback_video_uri": "/media/tv/films/rce-form-jepa-15s.mp4",
+        "poster_uri": "/media/tv/tiktok/rce-form-jepa-tiktok.jpg",
+        "vtt_uri": "/media/tv/tiktok/rce-form-jepa-tiktok.vtt",
+        "aspect_ratio": "9:16",
+        "resolution": "1080x1920",
+        "fps": 60,
+        "media_category": "tweet_video"
+      }
+    },
+    {
+      "position": 2,
+      "role": "methods_and_sample_bounds",
+      "text": "1/2 Federated synthesis & in-process stdlib (@ 8efcd0b0):\n- 4-node FedAvg (M5 Max 0.950 J, Zen 5 3.007 J, Thor, Win11): 23.99/24.0 rank & 11.0x pair gap\n- Stage-0 canonical lookup: 39.19 uJ M5 Max (5,172x) & 107.44 uJ Zen 5 (6,036x)\n- 1,208/1,280 (94.4%) stdlib ops run in process",
+      "weighted_chars": 280,
+      "raw_chars": 280,
+      "urls": [],
+      "in_reply_to_position": 1
+    },
+    {
+      "position": 3,
+      "role": "telemetry_and_scope_limits",
+      "text": "2/2 Closed-loop 500 Hz MuJoCo 4.0.1 cell & scope:\n- 4 perturbed 750-step episodes converge to 0.48 mm at 6.90 N (20.3x margin) & 8,625 Pa (22.0x)\n- Contradictory specs abstain (0 false admits)\n- Scope: MuJoCo 4.0.1 is simulation-in-the-loop, not physical robot bench watts",
+      "weighted_chars": 272,
+      "raw_chars": 272,
+      "urls": [],
+      "in_reply_to_position": 2
+    },
+    {
+      "position": 4,
+      "role": "signed_provenance_self_checked",
+      "text": "Signed Provenance \u00b7 Self-Checked (human_in_gate=false; not peer-reviewed):\n- Evidence: [T]/[E]/[M] \u00b7 reported_j \u00b7 WAI1 blake3:2768492eb336...\n- Verification: https://blog.openie.dev/verification/\n- Glossary: https://blog.openie.dev/glossary/",
+      "weighted_chars": 217,
+      "raw_chars": 241,
+      "urls": [
+        "https://blog.openie.dev/verification/",
+        "https://blog.openie.dev/glossary/"
+      ],
+      "in_reply_to_position": 3
+    },
+    {
+      "position": 5,
+      "role": "canonical_blog_paper_and_replicate",
+      "text": "Read & replicate FormJEPA (@ 8efcd0b0) (CC0-1.0):\n- Essay: https://blog.openie.dev/posts/rce-form-jepa/\n- Paper: https://research.openie.dev/papers/rce-form-jepa/\n- Replicate: https://github.com/openIE-dev/rce/commit/8efcd0b0",
+      "weighted_chars": 152,
+      "raw_chars": 225,
+      "urls": [
+        "https://blog.openie.dev/posts/rce-form-jepa/",
+        "https://research.openie.dev/papers/rce-form-jepa/",
+        "https://github.com/openIE-dev/rce/commit/8efcd0b0"
+      ],
+      "in_reply_to_position": 4
+    }
+  ]
+}

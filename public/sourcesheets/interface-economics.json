@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary.sourcesheet.v1",
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-26T19:35:00Z",
+  "generated_at": "2026-11-29T21:30:00Z",
   "study_slug": "interface-economics",
   "title": "The Price of the Unexamined Interface",
   "short_title": "The Price of the Unexamined Interface",
@@ -2634,8 +2634,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "0d7eccba30dc89db027050ac28005da419377cba78e126f6d28a86546f565820",
-    "ed25519_signature": "61b968943c446c7c5c982659bb628e9bc98789b7e7001de84e5de000ef0ac438c73a562d68ffa4b51f8ca4219e9640529a1ec2971edc4455ef39e51bbd681b0b",
+    "blake3_hex": "7bbaa80f7308ceb59ce85b01d1444f249cf75bd2c58af822cdaeee78aabd3752",
+    "ed25519_signature": "087cffd8e1e8a72337d5ca7507b7a424b0ff2d8411c8790dd77bdfa1e6a790e547e1a3d42e0f2247456507d892c9cb7a93f3a305cb9372ccaad5c0843056cb01",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

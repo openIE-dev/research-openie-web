@@ -1,15 +1,15 @@
 {
   "title": "OpenIE Research TV Catalog",
-  "version": "3.2.0",
-  "study_count": 29,
-  "film_count": 116,
+  "version": "3.3.0",
+  "study_count": 31,
+  "film_count": 124,
   "tiers": [
     "15s",
     "45s",
     "90s",
     "180s"
   ],
-  "tts_model": "ElevenLabs eleven_v4 (21-Presenter Global Studio Ensemble across 29 Studies; edge-tts neural fallback)",
+  "tts_model": "ElevenLabs eleven_v4 (23-Presenter Global Studio Ensemble across 31 Studies; edge-tts neural fallback)",
   "categories": [
     "Foundations & Thermodynamics",
     "Reality Code Engine",
@@ -408,6 +408,779 @@
               "start": 211.656,
               "end": 217.965,
               "text": "replicated by an outside lab, with full hardware scripts published so any bench can test and falsify every number."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "rce-form-jepa",
+      "title": "FormJEPA: Non-Collapse Canonical Program World Models, Federated Training, and Closed-Loop Actuator Verification",
+      "short_title": "FormJEPA: Canonical Program World Models & 500 Hz Robot Verification",
+      "category": "Reality Code Engine",
+      "paper_url": "/papers/rce-form-jepa/",
+      "pdf_url": "/pdfs/rce-form-jepa.pdf",
+      "figures_url": "/constellation/",
+      "about_url": "/about/rce-form-jepa/",
+      "tutorial_lab_id": "lab-05-rce-jepa",
+      "narrator_name": "Ananya",
+      "narrator_profile": "Science Documentary Host · South Asian English",
+      "plain_bullets": [
+        "Ordinary code models waste capacity guessing variable names and punctuation, whereas canonical positional structure maps equivalent Rust, Python, and C code to the exact same point.",
+        "Across four federated machines, variance-preserving world models keep nearly full twenty-four-dimensional rank and synthesize all ninety-six unseen programs with zero escaped bugs and five-thousand-fold lookup savings.",
+        "Checked programs run ninety-four point four percent of standard library operations directly in memory and guide a five-hundred-hertz simulated robotic actuator within half a millimeter."
+      ],
+      "headline_metric": "23.99/24 Rank · 96/96 Verified · 0.48 mm @ 500 Hz (@ 8efcd0b0)",
+      "epistemic_tags": [
+        "T",
+        "E",
+        "M"
+      ],
+      "energy_tier": "On-Chip Counters (IOReport & RAPL)",
+      "energy_disclosure": "Signed Provenance · Self-Checked (@ 8efcd0b0). Apple M5 Max and AMD Zen 5 on-chip counters kept strictly orthogonal to shunts and estimates; MuJoCo 4.0.1 is simulation-in-the-loop, not physical robot bench power.",
+      "cutaway_3d": "rce_form_jepa_lattice_actuator",
+      "poster_url": "/media/tv/posters/rce-form-jepa-poster.jpg",
+      "tiers": {
+        "15s": {
+          "video_url": "/media/tv/films/rce-form-jepa-15s.mp4",
+          "vtt_url": "/media/tv/captions/rce-form-jepa-15s.vtt",
+          "duration_s": 33.08,
+          "bytes": 4728957,
+          "sha256": "08ab4c6fe411d7442073dbdcabdeea1e7dd155189c464320fea58ac75d939451",
+          "hook": "Three plain-language takeaways on FormJEPA: name-free canonical code structure, 96/96 federated non-collapse synthesis, and 500 Hz simulated actuator verification.",
+          "transcript": "First, ordinary code models waste capacity guessing variable names and punctuation, whereas canonical positional structure maps equivalent Rust, Python, and C code to the exact same point. Second, across four federated machines, variance-preserving world models keep nearly full twenty-four-dimensional rank and synthesize all ninety-six unseen programs with zero escaped bugs and five-thousand-fold lookup savings. Third, checked programs run ninety-four point four percent of standard library operations directly in memory and guide a five-hundred-hertz simulated robotic actuator within half a millimeter.",
+          "cues": [
+            {
+              "start": 0.24,
+              "end": 4.863,
+              "text": "First, ordinary code models waste capacity guessing variable names and punctuation,"
+            },
+            {
+              "start": 4.863,
+              "end": 10.656,
+              "text": "whereas canonical positional structure maps equivalent Rust, Python, and C code to the exact same point."
+            },
+            {
+              "start": 10.816,
+              "end": 17.051,
+              "text": "Second, across four federated machines, variance-preserving world models keep nearly full twenty-four-dimensional rank"
+            },
+            {
+              "start": 17.051,
+              "end": 22.705,
+              "text": "and synthesize all ninety-six unseen programs with zero escaped bugs and five-thousand-fold lookup savings."
+            },
+            {
+              "start": 22.865,
+              "end": 27.889,
+              "text": "Third, checked programs run ninety-four point four percent of standard library operations directly"
+            },
+            {
+              "start": 27.889,
+              "end": 32.657,
+              "text": "in memory and guide a five-hundred-hertz simulated robotic actuator within half a millimeter."
+            }
+          ]
+        },
+        "45s": {
+          "video_url": "/media/tv/films/rce-form-jepa-45s.mp4",
+          "vtt_url": "/media/tv/captions/rce-form-jepa-45s.vtt",
+          "duration_s": 84.68,
+          "bytes": 8443153,
+          "sha256": "c80a96278bf8b9e15186c2a540599f1bd1315d66685671b747998a9f7334a632",
+          "hook": "How canonical De Bruijn world models hold 23.99/24.0 rank across 4 federated hosts, close 96/96 unseen specs, and verify a 500 Hz MuJoCo actuator (@ 8efcd0b0).",
+          "transcript": "First, ordinary code models waste capacity guessing variable names and punctuation, whereas canonical positional structure maps equivalent Rust, Python, and C code to the exact same point. Second, across four federated machines, variance-preserving world models keep nearly full twenty-four-dimensional rank and synthesize all ninety-six unseen programs with zero escaped bugs and five-thousand-fold lookup savings. Third, checked programs run ninety-four point four percent of standard library operations directly in memory and guide a five-hundred-hertz simulated robotic actuator within half a millimeter. Renaming variables or helper functions across Rust, Python, and C leaves canonical De Bruijn call graphs identical within ten to the minus twelve across all thirty-five multi-function modules. Across Apple M5 Max, AMD Zen 5, Jetson Thor, and Windows 11, variance-regularized federated training held 23.99 of 24 effective rank and solved all ninety-six unseen specifications with zero false admissions. Once verified, canonical table lookup cuts on-chip counter energy 5,172 times on M5 Max and 6,036 times on Zen 5 while running 1,208 of 1,280 standard-library operations in process. Closed-loop MuJoCo 4.0.1 simulation at 500 hertz converged within 0.48 millimeters under 6.90 newtons and 8,625 pascals under Signed Provenance, Self-Checked.",
+          "cues": [
+            {
+              "start": 0.28,
+              "end": 4.903,
+              "text": "First, ordinary code models waste capacity guessing variable names and punctuation,"
+            },
+            {
+              "start": 4.903,
+              "end": 10.696,
+              "text": "whereas canonical positional structure maps equivalent Rust, Python, and C code to the exact same point."
+            },
+            {
+              "start": 10.856,
+              "end": 17.091,
+              "text": "Second, across four federated machines, variance-preserving world models keep nearly full twenty-four-dimensional rank"
+            },
+            {
+              "start": 17.091,
+              "end": 22.745,
+              "text": "and synthesize all ninety-six unseen programs with zero escaped bugs and five-thousand-fold lookup savings."
+            },
+            {
+              "start": 22.905,
+              "end": 27.929,
+              "text": "Third, checked programs run ninety-four point four percent of standard library operations directly"
+            },
+            {
+              "start": 27.929,
+              "end": 32.697,
+              "text": "in memory and guide a five-hundred-hertz simulated robotic actuator within half a millimeter."
+            },
+            {
+              "start": 32.857,
+              "end": 40.567,
+              "text": "Renaming variables or helper functions across Rust, Python, and C leaves canonical De Bruijn call graphs identical within ten"
+            },
+            {
+              "start": 40.567,
+              "end": 48.154,
+              "text": "to the minus twelve across all thirty-five multi-function modules. Across Apple M5 Max, AMD Zen 5, Jetson Thor, and Windows"
+            },
+            {
+              "start": 48.154,
+              "end": 57.468,
+              "text": "11, variance-regularized federated training held 23.99 of 24 effective rank and solved all ninety-six unseen specifications with zero false admissions."
+            },
+            {
+              "start": 57.628,
+              "end": 65.243,
+              "text": "Once verified, canonical table lookup cuts on-chip counter energy 5,172 times on M5 Max and 6,036"
+            },
+            {
+              "start": 65.243,
+              "end": 74.586,
+              "text": "times on Zen 5 while running 1,208 of 1,280 standard-library operations in process. Closed-loop MuJoCo 4.0.1 simulation"
+            },
+            {
+              "start": 74.586,
+              "end": 84.165,
+              "text": "at 500 hertz converged within 0.48 millimeters under 6.90 newtons and 8,625 pascals under Signed Provenance, Self-Checked."
+            }
+          ]
+        },
+        "90s": {
+          "video_url": "/media/tv/films/rce-form-jepa-90s.mp4",
+          "vtt_url": "/media/tv/captions/rce-form-jepa-90s.vtt",
+          "duration_s": 126.62,
+          "bytes": 12076103,
+          "sha256": "82b11fbedf1e7b12c7f56e68521c0589ec019c8ee6bd49db5cf952f2406b4b0f",
+          "hook": "Full briefing on FormJEPA (@ 8efcd0b0): zero-drift polyglot lifting, 4-node FedAvg VICReg world models, 94.4% in-process stdlib, and 500 Hz MuJoCo 4.0.1 verification.",
+          "transcript": "First, ordinary code models waste capacity guessing variable names and punctuation, whereas canonical positional structure maps equivalent Rust, Python, and C code to the exact same point. Second, across four federated machines, variance-preserving world models keep nearly full twenty-four-dimensional rank and synthesize all ninety-six unseen programs with zero escaped bugs and five-thousand-fold lookup savings. Third, checked programs run ninety-four point four percent of standard library operations directly in memory and guide a five-hundred-hertz simulated robotic actuator within half a millimeter. Surface-token code models waste capacity relearning identifier names and punctuation, and decoding hidden vectors directly into text invites silent bugs. Lifting Rust, Python, and C functions into positional De Bruijn trees keeps representation drift below ten to the minus twelve and lets a deterministic replay gate decide admission across all thirty-five multi-function call-graph modules. Across 480 training pairs split over Apple M5 Max, AMD Ryzen AI Max Plus 395, NVIDIA Jetson Thor, and Windows 11, variance-invariance-covariance regularization with a momentum target encoder held spectral effective rank at 23.99 of 24, separated valid from mismatched pairs elevenfold, and verified 96 of 96 unseen holdout programs while rejecting every contradictory specification. Crystallized solutions cut chip-counter energy 5,172 to 6,036 times and execute 1,208 of 1,280 standard-library operations in memory, leaving 72 host-capability calls explicitly un-forged. On a 500-hertz MuJoCo 4.0.1 rail cell, four perturbed episodes converged within 0.48 millimeters at 6.90 newtons and 8,625 pascals—over twentyfold inside collaborative force and pressure limits. Every receipt at commit 8efcd0b0 carries Signed Provenance, Self-Checked—not externally peer-reviewed—keeping board shunts, chip counters, analytical estimates, and unmetered proofs strictly separate, and stating plainly that MuJoCo 4.0.1 is rigid-body simulation-in-the-loop rather than physical robot bench power.",
+          "cues": [
+            {
+              "start": 0.32,
+              "end": 4.943,
+              "text": "First, ordinary code models waste capacity guessing variable names and punctuation,"
+            },
+            {
+              "start": 4.943,
+              "end": 10.736,
+              "text": "whereas canonical positional structure maps equivalent Rust, Python, and C code to the exact same point."
+            },
+            {
+              "start": 10.896,
+              "end": 17.131,
+              "text": "Second, across four federated machines, variance-preserving world models keep nearly full twenty-four-dimensional rank"
+            },
+            {
+              "start": 17.131,
+              "end": 22.785,
+              "text": "and synthesize all ninety-six unseen programs with zero escaped bugs and five-thousand-fold lookup savings."
+            },
+            {
+              "start": 22.945,
+              "end": 27.969,
+              "text": "Third, checked programs run ninety-four point four percent of standard library operations directly"
+            },
+            {
+              "start": 27.969,
+              "end": 32.737,
+              "text": "in memory and guide a five-hundred-hertz simulated robotic actuator within half a millimeter."
+            },
+            {
+              "start": 32.897,
+              "end": 40.149,
+              "text": "Surface-token code models waste capacity relearning identifier names and punctuation, and decoding hidden vectors directly into text invites"
+            },
+            {
+              "start": 40.149,
+              "end": 46.314,
+              "text": "silent bugs. Lifting Rust, Python, and C functions into positional De Bruijn trees keeps representation drift below ten"
+            },
+            {
+              "start": 46.314,
+              "end": 53.1,
+              "text": "to the minus twelve and lets a deterministic replay gate decide admission across all thirty-five multi-function call-graph modules."
+            },
+            {
+              "start": 53.26,
+              "end": 59.739,
+              "text": "Across 480 training pairs split over Apple M5 Max, AMD Ryzen AI Max Plus 395, NVIDIA Jetson Thor,"
+            },
+            {
+              "start": 59.739,
+              "end": 68.889,
+              "text": "and Windows 11, variance-invariance-covariance regularization with a momentum target encoder held spectral effective rank at 23.99 of 24,"
+            },
+            {
+              "start": 68.889,
+              "end": 78.641,
+              "text": "separated valid from mismatched pairs elevenfold, and verified 96 of 96 unseen holdout programs while rejecting every contradictory specification."
+            },
+            {
+              "start": 78.801,
+              "end": 88.057,
+              "text": "Crystallized solutions cut chip-counter energy 5,172 to 6,036 times and execute 1,208 of 1,280 standard-library operations in"
+            },
+            {
+              "start": 88.057,
+              "end": 97.313,
+              "text": "memory, leaving 72 host-capability calls explicitly un-forged. On a 500-hertz MuJoCo 4.0.1 rail cell, four perturbed episodes"
+            },
+            {
+              "start": 97.313,
+              "end": 107.013,
+              "text": "converged within 0.48 millimeters at 6.90 newtons and 8,625 pascals—over twentyfold inside collaborative force and pressure limits."
+            },
+            {
+              "start": 107.173,
+              "end": 114.086,
+              "text": "Every receipt at commit 8efcd0b0 carries Signed Provenance, Self-Checked—not externally peer-reviewed—keeping board"
+            },
+            {
+              "start": 114.086,
+              "end": 119.858,
+              "text": "shunts, chip counters, analytical estimates, and unmetered proofs strictly separate, and stating"
+            },
+            {
+              "start": 119.858,
+              "end": 125.99,
+              "text": "plainly that MuJoCo 4.0.1 is rigid-body simulation-in-the-loop rather than physical robot bench power."
+            }
+          ]
+        },
+        "180s": {
+          "video_url": "/media/tv/films/rce-form-jepa-180s.mp4",
+          "vtt_url": "/media/tv/captions/rce-form-jepa-180s.vtt",
+          "duration_s": 217.93,
+          "bytes": 21728231,
+          "sha256": "cc269a50cd8b8991c19e18142334f3a4c8e301d864120cd8f3c74e8115fdab9e",
+          "hook": "Three-minute deep cut into FormJEPA (@ 8efcd0b0): De Bruijn call-graph invariance, VICReg spectral effective rank, 4-node federated synthesis, 94.4% stdlib execution, and 500 Hz MuJoCo 4.0.1 safety envelopes.",
+          "transcript": "First, ordinary code models waste capacity guessing variable names and punctuation, whereas canonical positional structure maps equivalent Rust, Python, and C code to the exact same point. Second, across four federated machines, variance-preserving world models keep nearly full twenty-four-dimensional rank and synthesize all ninety-six unseen programs with zero escaped bugs and five-thousand-fold lookup savings. Third, checked programs run ninety-four point four percent of standard library operations directly in memory and guide a five-hundred-hertz simulated robotic actuator within half a millimeter. Most neural code generators map surface text to surface text, forcing giant networks to rediscover variable-renaming equivalence, syntax punctuation, and execution rules from scratch. Yet inside a deterministic intermediate representation, forward execution is already exact and fast—so a learned world model only needs to steer inverse search in canonical structural space while an executable replay gate decides what passes. In our multi-function repository lifter, procedures written in Rust, Python, and C with completely different variable and helper names normalize to positional De Bruijn indices and deterministic probe traces. Pairwise feature drift stays below ten to the minus twelve—producing the exact same cryptographic digest across languages—and composable helper synthesis verified all thirty-five multi-function modules across more than seventy call edges. Without explicit spread constraints, self-supervised latent predictors collapse onto a trivial constant vector. Combining invariance loss, hinge variance above zero point three zero, off-diagonal covariance penalties, and an eight-regime classifier against an exponential moving-average target encoder preserved a singular-value effective rank of 23.99 out of 24.0 and an elevenfold energy gap between matching and mismatched specifications. Because canonical features strip source identifiers away, four distinct computers—macOS Apple M5 Max at 0.950 joules, Linux AMD Zen 5 at 3.007 joules, Linux Tegra Jetson Thor, and Windows 11—trained across 480 local pairs in three Federated Averaging rounds without sharing raw code. On 96 unseen holdout specifications, bounded rollout verified 96 of 96 programs and admitted zero contradictory specifications. Admitted programs crystallize into a content-addressed table where repeat or paraphrased requests resolve in 39.19 microjoules on M5 Max and 107.44 microjoules on Zen 5—5,172 to 6,036 times below cold three-stage checking. Expanding typed struct and sum-kind marshalling closed 1,208 of 1,280 standard-library operations in process, while intentionally refusing to forge the remaining 72 host-capability tokens. This three-dimensional cutaway shows polyglot modules converging through the twenty-four-dimensional De Bruijn lattice and replay gate into a five-hundred-hertz MuJoCo 4.0.1 prismatic rail cell. Across four perturbed 750-step rollouts, our synthesized proportional-derivative controller converged within 0.48 millimeters at 6.90 newtons peak force and 8,625 pascals pressure—over twenty times below collaborative robot limits—while system identification recovered the exact two-millisecond plant step. Scientific clarity demands candid scope limits. All artifacts in openIE-dev/rce at commit 8efcd0b0 are Signed Provenance, Self-Checked—not externally journal peer-reviewed. Apple IOReport and Linux chip-counter joules are never mixed with physical board shunts or analytical gear constants, and MuJoCo 4.0.1 provides rigid-body simulation-in-the-loop verification while physical load-cell benches and external rail shunts remain open next steps.",
+          "cues": [
+            {
+              "start": 0.36,
+              "end": 5.054,
+              "text": "First, ordinary code models waste capacity guessing variable names and punctuation,"
+            },
+            {
+              "start": 5.054,
+              "end": 10.935,
+              "text": "whereas canonical positional structure maps equivalent Rust, Python, and C code to the exact same point."
+            },
+            {
+              "start": 11.095,
+              "end": 17.426,
+              "text": "Second, across four federated machines, variance-preserving world models keep nearly full twenty-four-dimensional rank"
+            },
+            {
+              "start": 17.426,
+              "end": 23.167,
+              "text": "and synthesize all ninety-six unseen programs with zero escaped bugs and five-thousand-fold lookup savings."
+            },
+            {
+              "start": 23.327,
+              "end": 28.427,
+              "text": "Third, checked programs run ninety-four point four percent of standard library operations directly"
+            },
+            {
+              "start": 28.427,
+              "end": 33.268,
+              "text": "in memory and guide a five-hundred-hertz simulated robotic actuator within half a millimeter."
+            },
+            {
+              "start": 33.428,
+              "end": 41.725,
+              "text": "Most neural code generators map surface text to surface text, forcing giant networks to rediscover variable-renaming equivalence, syntax punctuation,"
+            },
+            {
+              "start": 41.725,
+              "end": 49.854,
+              "text": "and execution rules from scratch. Yet inside a deterministic intermediate representation, forward execution is already exact and fast—so a learned"
+            },
+            {
+              "start": 49.854,
+              "end": 57.037,
+              "text": "world model only needs to steer inverse search in canonical structural space while an executable replay gate decides what passes."
+            },
+            {
+              "start": 57.197,
+              "end": 64.579,
+              "text": "In our multi-function repository lifter, procedures written in Rust, Python, and C with completely different variable and helper names normalize"
+            },
+            {
+              "start": 64.579,
+              "end": 71.551,
+              "text": "to positional De Bruijn indices and deterministic probe traces. Pairwise feature drift stays below ten to the minus twelve—producing the"
+            },
+            {
+              "start": 71.551,
+              "end": 80.01,
+              "text": "exact same cryptographic digest across languages—and composable helper synthesis verified all thirty-five multi-function modules across more than seventy call edges."
+            },
+            {
+              "start": 80.17,
+              "end": 88.697,
+              "text": "Without explicit spread constraints, self-supervised latent predictors collapse onto a trivial constant vector. Combining invariance loss, hinge variance"
+            },
+            {
+              "start": 88.697,
+              "end": 97.447,
+              "text": "above zero point three zero, off-diagonal covariance penalties, and an eight-regime classifier against an exponential moving-average target encoder preserved"
+            },
+            {
+              "start": 97.447,
+              "end": 104.637,
+              "text": "a singular-value effective rank of 23.99 out of 24.0 and an elevenfold energy gap between matching and mismatched specifications."
+            },
+            {
+              "start": 104.797,
+              "end": 113.685,
+              "text": "Because canonical features strip source identifiers away, four distinct computers—macOS Apple M5 Max at 0.950 joules, Linux AMD Zen 5"
+            },
+            {
+              "start": 113.685,
+              "end": 122.44,
+              "text": "at 3.007 joules, Linux Tegra Jetson Thor, and Windows 11—trained across 480 local pairs in three Federated Averaging rounds without"
+            },
+            {
+              "start": 122.44,
+              "end": 132.13,
+              "text": "sharing raw code. On 96 unseen holdout specifications, bounded rollout verified 96 of 96 programs and admitted zero contradictory specifications."
+            },
+            {
+              "start": 132.29,
+              "end": 141.436,
+              "text": "Admitted programs crystallize into a content-addressed table where repeat or paraphrased requests resolve in 39.19 microjoules on M5"
+            },
+            {
+              "start": 141.436,
+              "end": 150.097,
+              "text": "Max and 107.44 microjoules on Zen 5—5,172 to 6,036 times below cold three-stage checking. Expanding typed struct and sum-kind"
+            },
+            {
+              "start": 150.097,
+              "end": 160.629,
+              "text": "marshalling closed 1,208 of 1,280 standard-library operations in process, while intentionally refusing to forge the remaining 72 host-capability tokens."
+            },
+            {
+              "start": 160.789,
+              "end": 170.493,
+              "text": "This three-dimensional cutaway shows polyglot modules converging through the twenty-four-dimensional De Bruijn lattice and replay gate into a five-hundred-hertz MuJoCo"
+            },
+            {
+              "start": 170.493,
+              "end": 180.254,
+              "text": "4.0.1 prismatic rail cell. Across four perturbed 750-step rollouts, our synthesized proportional-derivative controller converged within 0.48 millimeters at 6.90 newtons"
+            },
+            {
+              "start": 180.254,
+              "end": 189.783,
+              "text": "peak force and 8,625 pascals pressure—over twenty times below collaborative robot limits—while system identification recovered the exact two-millisecond plant step."
+            },
+            {
+              "start": 189.943,
+              "end": 199.104,
+              "text": "Scientific clarity demands candid scope limits. All artifacts in openIE-dev/rce at commit 8efcd0b0 are Signed Provenance, Self-Checked—not externally"
+            },
+            {
+              "start": 199.104,
+              "end": 207.712,
+              "text": "journal peer-reviewed. Apple IOReport and Linux chip-counter joules are never mixed with physical board shunts or analytical gear constants,"
+            },
+            {
+              "start": 207.712,
+              "end": 217.18,
+              "text": "and MuJoCo 4.0.1 provides rigid-body simulation-in-the-loop verification while physical load-cell benches and external rail shunts remain open next steps."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "standards-spec-barrier",
+      "title": "From Clean-Room Proofs to Drop-In Standards: Spec-Fidelity Barriers and Sub-Millijoule Wasmtime Gates",
+      "short_title": "Drop-In Standards & The Spec-Fidelity Barrier",
+      "category": "Foundations & Thermodynamics",
+      "paper_url": "/standards/",
+      "pdf_url": "/pdfs/gates.pdf",
+      "figures_url": "/standards/#recommender",
+      "about_url": "/replication/",
+      "tutorial_lab_id": "lab-14-standards-spec-barrier",
+      "narrator_name": "Samayra",
+      "narrator_profile": "Systems & Standards Narrator · Global English",
+      "plain_bullets": [
+        "Shared-context AI tests miss 199 of 200 bugs, whereas isolating specifications behind a mutant-killing gate drops escapes to zero and cuts chip energy forty-five times.",
+        "Clean-room safety rules map straight onto open industry standards—compact signed binary receipts, sub-microsecond zero-copy buffers, telemetry guards, and verified hardware compilers—with zero proprietary lock-in.",
+        "An eighteen-hundred-eighty-two-byte standalone WebAssembly gate enforces all four security invariants in one microsecond and under one millijoule, while showing instruction counts diverge tenfold from memory energy."
+      ],
+      "headline_metric": "199/200 -> 0/200 Escapes · 45.22× Cut · 777.8 µJ Wasm Gate",
+      "epistemic_tags": [
+        "T",
+        "E",
+        "M"
+      ],
+      "energy_tier": "On-Chip Counters (AMD Zen 5 RAPL)",
+      "energy_disclosure": "Signed Provenance · Self-Checked (@ 33d0ddce). AMD Zen 5 Linux on-chip counters kept strictly orthogonal to physical board shunts, analytical estimates, and unmetered proofs.",
+      "cutaway_3d": "standards_bridge_wasm_gate",
+      "poster_url": "/media/tv/posters/standards-spec-barrier-poster.jpg",
+      "tiers": {
+        "15s": {
+          "video_url": "/media/tv/films/standards-spec-barrier-15s.mp4",
+          "vtt_url": "/media/tv/captions/standards-spec-barrier-15s.vtt",
+          "duration_s": 37.6,
+          "bytes": 5048618,
+          "sha256": "7b4f678ee89a53c5e2b3f38031dd49c3a38a0446ed52ddf17e9474eca39f09c8",
+          "hook": "Three plain-language takeaways from Kits #8 & #9: stopping 199/200 mirrored AI bugs, mapping onto drop-in open standards, and running a 1,882-byte Wasmtime gate in 1.04 µs.",
+          "transcript": "First, shared-context AI tests miss 199 of 200 bugs, whereas isolating specifications behind a mutant-killing gate drops escapes to zero and cuts chip energy forty-five times. Second, clean-room safety rules map straight onto open industry standards—compact signed binary receipts, sub-microsecond zero-copy buffers, telemetry guards, and verified hardware compilers—with zero proprietary lock-in. Third, an eighteen-hundred-eighty-two-byte standalone WebAssembly gate enforces all four security invariants in one microsecond and under one millijoule, while showing instruction counts diverge tenfold from memory energy.",
+          "cues": [
+            {
+              "start": 0.24,
+              "end": 3.901,
+              "text": "First, shared-context AI tests miss 199 of 200 bugs,"
+            },
+            {
+              "start": 3.901,
+              "end": 12.489,
+              "text": "whereas isolating specifications behind a mutant-killing gate drops escapes to zero and cuts chip energy forty-five times."
+            },
+            {
+              "start": 12.649,
+              "end": 18.588,
+              "text": "Second, clean-room safety rules map straight onto open industry standards—compact signed binary receipts,"
+            },
+            {
+              "start": 18.588,
+              "end": 25.094,
+              "text": "sub-microsecond zero-copy buffers, telemetry guards, and verified hardware compilers—with zero proprietary lock-in."
+            },
+            {
+              "start": 25.254,
+              "end": 33.508,
+              "text": "Third, an eighteen-hundred-eighty-two-byte standalone WebAssembly gate enforces all four security invariants in one microsecond and under one millijoule,"
+            },
+            {
+              "start": 33.508,
+              "end": 37.177,
+              "text": "while showing instruction counts diverge tenfold from memory energy."
+            }
+          ]
+        },
+        "45s": {
+          "video_url": "/media/tv/films/standards-spec-barrier-45s.mp4",
+          "vtt_url": "/media/tv/captions/standards-spec-barrier-45s.vtt",
+          "duration_s": 85.45,
+          "bytes": 8537668,
+          "sha256": "207a9758493741c95c0d8a9b2f364c081efdd08998d1ceb20b3c7530eaece01b",
+          "hook": "How Spec ⊥ Impl mutant gates cut escaped bugs from 199/200 to 0/200 (45.22x less energy) and pair with a 777.8 µJ Wasmtime 50.0.1 gate on open standards (@ 33d0ddce).",
+          "transcript": "First, shared-context AI tests miss 199 of 200 bugs, whereas isolating specifications behind a mutant-killing gate drops escapes to zero and cuts chip energy forty-five times. Second, clean-room safety rules map straight onto open industry standards—compact signed binary receipts, sub-microsecond zero-copy buffers, telemetry guards, and verified hardware compilers—with zero proprietary lock-in. Third, an eighteen-hundred-eighty-two-byte standalone WebAssembly gate enforces all four security invariants in one microsecond and under one millijoule, while showing instruction counts diverge tenfold from memory energy. Across forty tasks and two hundred syntax mutants at commit 33d0ddce, shared-context tests accepted 199 buggy programs, whereas context-isolated specifications behind a hundred-percent mutant-killing gate and in-loop grammar mask held escapes at zero, ran 44.19 times faster, and cut AMD Zen 5 chip energy 45.22 times. Clean-room rules snap onto IETF RFC 9052 signed receipts in 144.7 bytes, sub-microsecond FlatBuffers, OpenTelemetry orthogonality guards, and CIRCT Verilog with zero of 1,024 mismatches—while a 1,882-byte zero-WASI Wasmtime 50.0.1 gate enforces four invariants in 1.04 microseconds and 777.8 microjoules.",
+          "cues": [
+            {
+              "start": 0.28,
+              "end": 3.941,
+              "text": "First, shared-context AI tests miss 199 of 200 bugs,"
+            },
+            {
+              "start": 3.941,
+              "end": 12.529,
+              "text": "whereas isolating specifications behind a mutant-killing gate drops escapes to zero and cuts chip energy forty-five times."
+            },
+            {
+              "start": 12.689,
+              "end": 18.628,
+              "text": "Second, clean-room safety rules map straight onto open industry standards—compact signed binary receipts,"
+            },
+            {
+              "start": 18.628,
+              "end": 25.134,
+              "text": "sub-microsecond zero-copy buffers, telemetry guards, and verified hardware compilers—with zero proprietary lock-in."
+            },
+            {
+              "start": 25.294,
+              "end": 33.548,
+              "text": "Third, an eighteen-hundred-eighty-two-byte standalone WebAssembly gate enforces all four security invariants in one microsecond and under one millijoule,"
+            },
+            {
+              "start": 33.548,
+              "end": 37.217,
+              "text": "while showing instruction counts diverge tenfold from memory energy."
+            },
+            {
+              "start": 37.377,
+              "end": 44.864,
+              "text": "Across forty tasks and two hundred syntax mutants at commit 33d0ddce, shared-context tests accepted 199"
+            },
+            {
+              "start": 44.864,
+              "end": 54.313,
+              "text": "buggy programs, whereas context-isolated specifications behind a hundred-percent mutant-killing gate and in-loop grammar mask held"
+            },
+            {
+              "start": 54.313,
+              "end": 60.346,
+              "text": "escapes at zero, ran 44.19 times faster, and cut AMD Zen 5 chip energy 45.22 times."
+            },
+            {
+              "start": 60.506,
+              "end": 67.623,
+              "text": "Clean-room rules snap onto IETF RFC 9052 signed receipts in 144.7 bytes, sub-microsecond"
+            },
+            {
+              "start": 67.623,
+              "end": 76.034,
+              "text": "FlatBuffers, OpenTelemetry orthogonality guards, and CIRCT Verilog with zero of 1,024 mismatches—while a"
+            },
+            {
+              "start": 76.034,
+              "end": 84.93,
+              "text": "1,882-byte zero-WASI Wasmtime 50.0.1 gate enforces four invariants in 1.04 microseconds and 777.8 microjoules."
+            }
+          ]
+        },
+        "90s": {
+          "video_url": "/media/tv/films/standards-spec-barrier-90s.mp4",
+          "vtt_url": "/media/tv/captions/standards-spec-barrier-90s.vtt",
+          "duration_s": 143.68,
+          "bytes": 12376527,
+          "sha256": "e20f67100694608da1eb766a2c6ad2109bedcabb17a2ed41c2159eac38ac6df1",
+          "hook": "Full architectural briefing (@ 33d0ddce): defeating Goodhart self-mirroring (199/200 -> 0/200), adopting COSE/FlatBuffers/OTel/CIRCT with zero lock-in, and why Wasm fuel != DRAM joules (10.36x).",
+          "transcript": "First, shared-context AI tests miss 199 of 200 bugs, whereas isolating specifications behind a mutant-killing gate drops escapes to zero and cuts chip energy forty-five times. Second, clean-room safety rules map straight onto open industry standards—compact signed binary receipts, sub-microsecond zero-copy buffers, telemetry guards, and verified hardware compilers—with zero proprietary lock-in. Third, an eighteen-hundred-eighty-two-byte standalone WebAssembly gate enforces all four security invariants in one microsecond and under one millijoule, while showing instruction counts diverge tenfold from memory energy. When one AI context writes both tests and code, it encodes the same misunderstanding into both, accepting 199 of 200 defective mutants. Isolating specification from implementation behind a hundred-percent syntax-mutant kill gate drops false accepts to zero of two hundred, and in-loop grammar masking removes all 298,175 wasted syntax tokens while cutting Zen 5 chip energy 45.22 times to 1,223.7 microjoules. Teams never need proprietary formats to adopt verified, energy-accounted computing. Across ten thousand cryptographic receipts, standard IETF RFC 9052 envelopes take 144.7 bytes—61.1 percent smaller than JSON—FlatBuffers read in 0.65 microseconds, OpenTelemetry exporters block three of three cross-class joule sums, and LLVM MLIR plus CIRCT lower hardware cones with zero of 1,024 Icarus Verilog 13.0 mismatches. Our 1,882-byte bare-metal zero-WASI Wasmtime 50.0.1 gate enforces all four slice-isolation invariants in 1.04 microseconds warm and 777.8 microjoules. Yet two loops burning the exact same 330,000,004 instruction fuel diverge 10.36 times between 1.35 joules in cache arithmetic and 14.00 joules thrashing 64 megabytes of DRAM—showing virtual fuel cannot replace physical energy counters. All standalone replication kits at commit 33d0ddce ship under Apache 2.0 with Signed Provenance, Self-Checked—not externally peer-reviewed—keeping AMD Zen 5 chip counters strictly orthogonal to physical direct-current shunts, analytical estimates, and unmetered proofs.",
+          "cues": [
+            {
+              "start": 0.32,
+              "end": 3.981,
+              "text": "First, shared-context AI tests miss 199 of 200 bugs,"
+            },
+            {
+              "start": 3.981,
+              "end": 12.569,
+              "text": "whereas isolating specifications behind a mutant-killing gate drops escapes to zero and cuts chip energy forty-five times."
+            },
+            {
+              "start": 12.729,
+              "end": 18.668,
+              "text": "Second, clean-room safety rules map straight onto open industry standards—compact signed binary receipts,"
+            },
+            {
+              "start": 18.668,
+              "end": 25.174,
+              "text": "sub-microsecond zero-copy buffers, telemetry guards, and verified hardware compilers—with zero proprietary lock-in."
+            },
+            {
+              "start": 25.334,
+              "end": 33.588,
+              "text": "Third, an eighteen-hundred-eighty-two-byte standalone WebAssembly gate enforces all four security invariants in one microsecond and under one millijoule,"
+            },
+            {
+              "start": 33.588,
+              "end": 37.257,
+              "text": "while showing instruction counts diverge tenfold from memory energy."
+            },
+            {
+              "start": 37.417,
+              "end": 45.531,
+              "text": "When one AI context writes both tests and code, it encodes the same misunderstanding into both, accepting 199 of 200"
+            },
+            {
+              "start": 45.531,
+              "end": 56.372,
+              "text": "defective mutants. Isolating specification from implementation behind a hundred-percent syntax-mutant kill gate drops false accepts to zero of two hundred,"
+            },
+            {
+              "start": 56.372,
+              "end": 65.885,
+              "text": "and in-loop grammar masking removes all 298,175 wasted syntax tokens while cutting Zen 5 chip energy 45.22 times to 1,223.7 microjoules."
+            },
+            {
+              "start": 66.045,
+              "end": 76.695,
+              "text": "Teams never need proprietary formats to adopt verified, energy-accounted computing. Across ten thousand cryptographic receipts, standard IETF RFC"
+            },
+            {
+              "start": 76.695,
+              "end": 87.419,
+              "text": "9052 envelopes take 144.7 bytes—61.1 percent smaller than JSON—FlatBuffers read in 0.65 microseconds, OpenTelemetry exporters block three of three"
+            },
+            {
+              "start": 87.419,
+              "end": 96.233,
+              "text": "cross-class joule sums, and LLVM MLIR plus CIRCT lower hardware cones with zero of 1,024 Icarus Verilog 13.0 mismatches."
+            },
+            {
+              "start": 96.393,
+              "end": 106.522,
+              "text": "Our 1,882-byte bare-metal zero-WASI Wasmtime 50.0.1 gate enforces all four slice-isolation invariants in 1.04 microseconds warm and"
+            },
+            {
+              "start": 106.522,
+              "end": 116.11,
+              "text": "777.8 microjoules. Yet two loops burning the exact same 330,000,004 instruction fuel diverge 10.36 times between 1.35 joules"
+            },
+            {
+              "start": 116.11,
+              "end": 126.085,
+              "text": "in cache arithmetic and 14.00 joules thrashing 64 megabytes of DRAM—showing virtual fuel cannot replace physical energy counters."
+            },
+            {
+              "start": 126.245,
+              "end": 132.267,
+              "text": "All standalone replication kits at commit 33d0ddce ship under Apache 2.0 with Signed Provenance,"
+            },
+            {
+              "start": 132.267,
+              "end": 143.057,
+              "text": "Self-Checked—not externally peer-reviewed—keeping AMD Zen 5 chip counters strictly orthogonal to physical direct-current shunts, analytical estimates, and unmetered proofs."
+            }
+          ]
+        },
+        "180s": {
+          "video_url": "/media/tv/films/standards-spec-barrier-180s.mp4",
+          "vtt_url": "/media/tv/captions/standards-spec-barrier-180s.vtt",
+          "duration_s": 223.75,
+          "bytes": 21209879,
+          "sha256": "a4ec8e4a3d90a8d6fef3a576a26b42c415cf1d79ba21f26a443f7b1b54b805e6",
+          "hook": "Three-minute architectural tour (@ 33d0ddce): clean-room proofs vs drop-in Apache-2.0 standards, the 200-mutant Spec-Fidelity Barrier, the 1,882-byte M3 Wasmtime gate, and the 10.36x fuel-to-joule gap.",
+          "transcript": "First, shared-context AI tests miss 199 of 200 bugs, whereas isolating specifications behind a mutant-killing gate drops escapes to zero and cuts chip energy forty-five times. Second, clean-room safety rules map straight onto open industry standards—compact signed binary receipts, sub-microsecond zero-copy buffers, telemetry guards, and verified hardware compilers—with zero proprietary lock-in. Third, an eighteen-hundred-eighty-two-byte standalone WebAssembly gate enforces all four security invariants in one microsecond and under one millijoule, while showing instruction counts diverge tenfold from memory energy. You do not need to invent a custom wall plug just to put a circuit breaker and an electricity meter on a building. Our research papers use tiny clean-room reference kernels so formal proofs and joule floors stay free of runtime noise—while our Apache 2.0 Standards Bridge delivers those exact same guarantees on mainstream Rust, Lean 4, Wasmtime, OpenTelemetry, and LLVM toolchains. Fast microsecond gates only protect software if the specification itself cannot be gamed. Across forty tasks and two hundred injected syntax-tree mutants, letting one shared session write both tests and implementation accepted 199 of 200 bugs, and context isolation alone still let 146 slip through weak assertions. Adding a hundred-percent mutant-killing vacuity gate drove escaped bugs down to zero of two hundred. Rejecting malformed syntax after generation wastes massive energy on retries. Constraining token masks in-loop alongside the isolated mutant gate cut syntax and type waste from 298,175 tokens to zero across one thousand draws, held semantic false accepts at zero of eight hundred, sped validation 44.19 times from 570.5 to 12.9 microseconds, and cut AMD Zen 5 chip-counter energy 45.22 times. Across ten thousand signed receipts with zero mismatches, standard IETF RFC 9052 binary envelopes encoded in 144.7 bytes—61.1 percent smaller than JSON and 5.1 percent lower Zen 5 chip energy than custom frames—while zero-copy FlatBuffers read in 0.65 microseconds. OpenTelemetry semantic conventions blocked all three cross-class energy sum violations, and LLVM MLIR with CIRCT matched reference logic across all 64 single-table and 1,024 composed cones in Icarus Verilog 13.0. For untrusted tool execution, our 1,882-byte bare-metal zero-WASI Wasmtime 50.0.1 gate enforces four memory-slice and capability invariants in 1.04 microseconds warm at 777.8 microjoules. Crucially, two kernels burning the exact same 330,000,004 WebAssembly fuel—trapping deterministically at 330,000,003—diverged 10.36 times on Zen 5 chip counters between 1.35 joules in cache arithmetic and 14.00 joules striding 64 megabytes of DRAM. This three-dimensional cutaway illustrates the translucent specification-versus-implementation barrier wall halting mirrored bugs on the left, the hexagonal 1,882-byte WebAssembly gate prism enforcing four invariants at the center beside cache-versus-DRAM energy columns, and three parallel open-standards rails streaming signed binary receipts, zero-copy telemetry, and verified hardware netlists on the right. Every benchmark in openIE-research-experiments at commit 33d0ddce runs via a single public script under Signed Provenance, Self-Checked: self-audited without external journal peer review yet, with AMD Zen 5 chip-counter readings kept strictly orthogonal to circuit-board direct-current shunts, analytical models, and unmetered formal proofs.",
+          "cues": [
+            {
+              "start": 0.36,
+              "end": 4.021,
+              "text": "First, shared-context AI tests miss 199 of 200 bugs,"
+            },
+            {
+              "start": 4.021,
+              "end": 12.609,
+              "text": "whereas isolating specifications behind a mutant-killing gate drops escapes to zero and cuts chip energy forty-five times."
+            },
+            {
+              "start": 12.769,
+              "end": 18.708,
+              "text": "Second, clean-room safety rules map straight onto open industry standards—compact signed binary receipts,"
+            },
+            {
+              "start": 18.708,
+              "end": 25.214,
+              "text": "sub-microsecond zero-copy buffers, telemetry guards, and verified hardware compilers—with zero proprietary lock-in."
+            },
+            {
+              "start": 25.374,
+              "end": 33.628,
+              "text": "Third, an eighteen-hundred-eighty-two-byte standalone WebAssembly gate enforces all four security invariants in one microsecond and under one millijoule,"
+            },
+            {
+              "start": 33.628,
+              "end": 37.297,
+              "text": "while showing instruction counts diverge tenfold from memory energy."
+            },
+            {
+              "start": 37.457,
+              "end": 43.046,
+              "text": "You do not need to invent a custom wall plug just to put a circuit breaker and an electricity meter"
+            },
+            {
+              "start": 43.046,
+              "end": 50.216,
+              "text": "on a building. Our research papers use tiny clean-room reference kernels so formal proofs and joule floors stay free of runtime"
+            },
+            {
+              "start": 50.216,
+              "end": 58.909,
+              "text": "noise—while our Apache 2.0 Standards Bridge delivers those exact same guarantees on mainstream Rust, Lean 4, Wasmtime, OpenTelemetry, and LLVM toolchains."
+            },
+            {
+              "start": 59.069,
+              "end": 67.065,
+              "text": "Fast microsecond gates only protect software if the specification itself cannot be gamed. Across forty tasks and two hundred injected"
+            },
+            {
+              "start": 67.065,
+              "end": 75.662,
+              "text": "syntax-tree mutants, letting one shared session write both tests and implementation accepted 199 of 200 bugs, and context isolation alone still"
+            },
+            {
+              "start": 75.662,
+              "end": 83.958,
+              "text": "let 146 slip through weak assertions. Adding a hundred-percent mutant-killing vacuity gate drove escaped bugs down to zero of two hundred."
+            },
+            {
+              "start": 84.118,
+              "end": 95.033,
+              "text": "Rejecting malformed syntax after generation wastes massive energy on retries. Constraining token masks in-loop alongside the isolated mutant gate cut"
+            },
+            {
+              "start": 95.033,
+              "end": 103.457,
+              "text": "syntax and type waste from 298,175 tokens to zero across one thousand draws, held semantic false accepts at zero of"
+            },
+            {
+              "start": 103.457,
+              "end": 112.687,
+              "text": "eight hundred, sped validation 44.19 times from 570.5 to 12.9 microseconds, and cut AMD Zen 5 chip-counter energy 45.22 times."
+            },
+            {
+              "start": 112.847,
+              "end": 123.555,
+              "text": "Across ten thousand signed receipts with zero mismatches, standard IETF RFC 9052 binary envelopes encoded in 144.7 bytes—61.1 percent smaller than JSON and"
+            },
+            {
+              "start": 123.555,
+              "end": 135.577,
+              "text": "5.1 percent lower Zen 5 chip energy than custom frames—while zero-copy FlatBuffers read in 0.65 microseconds. OpenTelemetry semantic conventions blocked all three cross-class"
+            },
+            {
+              "start": 135.577,
+              "end": 145.732,
+              "text": "energy sum violations, and LLVM MLIR with CIRCT matched reference logic across all 64 single-table and 1,024 composed cones in Icarus Verilog 13.0."
+            },
+            {
+              "start": 145.892,
+              "end": 157.19,
+              "text": "For untrusted tool execution, our 1,882-byte bare-metal zero-WASI Wasmtime 50.0.1 gate enforces four memory-slice and capability invariants in 1.04"
+            },
+            {
+              "start": 157.19,
+              "end": 170.332,
+              "text": "microseconds warm at 777.8 microjoules. Crucially, two kernels burning the exact same 330,000,004 WebAssembly fuel—trapping deterministically at 330,000,003—diverged 10.36"
+            },
+            {
+              "start": 170.332,
+              "end": 179.247,
+              "text": "times on Zen 5 chip counters between 1.35 joules in cache arithmetic and 14.00 joules striding 64 megabytes of DRAM."
+            },
+            {
+              "start": 179.407,
+              "end": 187.694,
+              "text": "This three-dimensional cutaway illustrates the translucent specification-versus-implementation barrier wall halting mirrored bugs on the left, the"
+            },
+            {
+              "start": 187.694,
+              "end": 194.959,
+              "text": "hexagonal 1,882-byte WebAssembly gate prism enforcing four invariants at the center beside cache-versus-DRAM energy columns, and"
+            },
+            {
+              "start": 194.959,
+              "end": 202.622,
+              "text": "three parallel open-standards rails streaming signed binary receipts, zero-copy telemetry, and verified hardware netlists on the right."
+            },
+            {
+              "start": 202.782,
+              "end": 208.924,
+              "text": "Every benchmark in openIE-research-experiments at commit 33d0ddce runs via a single public script under"
+            },
+            {
+              "start": 208.924,
+              "end": 215.006,
+              "text": "Signed Provenance, Self-Checked: self-audited without external journal peer review yet, with AMD Zen 5"
+            },
+            {
+              "start": 215.006,
+              "end": 222.997,
+              "text": "chip-counter readings kept strictly orthogonal to circuit-board direct-current shunts, analytical models, and unmetered formal proofs."
             }
           ]
         }
@@ -2648,362 +3421,377 @@
       "narrator_name": "Jenny",
       "narrator_profile": "Documentary Narrator · East/SE Asian English",
       "plain_bullets": [
-        "Most requests repeat solved patterns, so running a giant neural network every time wastes memory and energy.",
-        "This cascade checks tiny truth tables first and streams specialist model slices from storage only when needed.",
-        "Once an automated test certifies a new answer, it compiles downward into a reusable millisecond skill."
+        "Most requests repeat solved patterns, so tiny six-input truth tables and native lossless compression shrink one gigabyte of Wikipedia below one hundred eighty megabytes.",
+        "Guided width search and sixty-four-kilobyte lookup vaults close all twenty-five official interactive reasoning games and thirty-one campaign levels across twenty bit-exact hardware fabrics.",
+        "Physical board shunts measure up to three-hundred-ninety-three-fold energy cuts alongside one-hundred-thirty-three-megahertz open-source gateware and one hundred ninety-four six-kernel machine-checked proofs."
       ],
-      "headline_metric": "970 MB Active RAM · 91.7% Verified · 0% Broken",
+      "headline_metric": "175.07 MB enwik9 (1.4006 bpb) · 25/25 ARC-AGI-3 · 393× Shunt",
       "epistemic_tags": [
         "T",
         "E",
         "M"
       ],
-      "energy_tier": "Chip Energy Counter",
-      "energy_disclosure": "Built-in Apple chip counters and simulated circuit estimates; no board shunt.",
+      "energy_tier": "Board Power Sensor (Thor Shunts)",
+      "energy_disclosure": "Signed Provenance · Self-Checked (@ f40d642). Jetson Thor DC shunts (231.49x W31 & 393.15x W27) kept strictly orthogonal to workstation chip counters, MCU cycles, and openXC7 RTL estimates.",
       "cutaway_3d": "01_silicon_kv260_lut6",
       "poster_url": "/media/tv/posters/lut-adapt-poster.jpg",
       "tiers": {
         "15s": {
           "video_url": "/media/tv/films/lut-adapt-15s.mp4",
           "vtt_url": "/media/tv/captions/lut-adapt-15s.vtt",
-          "duration_s": 22.53,
-          "bytes": 1531509,
-          "sha256": "f5c9fb550824cf94b46fd5c1eb364f91b3f6f3f82e18cc4ba38c4a537c5c2b37",
-          "hook": "How to run giant coding models inside tiny laptop memory and turn verified answers into millisecond reflexes.",
-          "transcript": "First, most requests repeat solved patterns, so running a giant neural network every time wastes memory and energy. Second, this cascade checks tiny truth tables first and streams specialist model slices from storage only when needed. Third, once an automated test certifies a new answer, it compiles downward into a reusable millisecond skill.",
+          "duration_s": 31.88,
+          "bytes": 4810186,
+          "sha256": "b3ab2325fb9fe0cfd74da4fd83954e27e2d01865d4aaf16d2cd5f7af74347eb9",
+          "hook": "Three plain-language takeaways from LUT-Adapt v3.6 (@ f40d642): 175.07 MB enwik9 compression, 25/25 ARC-AGI-3 game closure across 20 fabrics, and 393x Thor shunt cuts.",
+          "transcript": "First, most requests repeat solved patterns, so tiny six-input truth tables and native lossless compression shrink one gigabyte of Wikipedia below one hundred eighty megabytes. Second, guided width search and sixty-four-kilobyte lookup vaults close all twenty-five official interactive reasoning games and thirty-one campaign levels across twenty bit-exact hardware fabrics. Third, physical board shunts measure up to three-hundred-ninety-three-fold energy cuts alongside one-hundred-thirty-three-megahertz open-source gateware and one hundred ninety-four six-kernel machine-checked proofs.",
           "cues": [
             {
               "start": 0.24,
-              "end": 2.986,
-              "text": "First, most requests repeat solved patterns,"
+              "end": 4.684,
+              "text": "First, most requests repeat solved patterns, so tiny six-input truth tables and"
             },
             {
-              "start": 2.986,
-              "end": 7.356,
-              "text": "so running a giant neural network every time wastes memory and energy."
+              "start": 4.684,
+              "end": 10.084,
+              "text": "native lossless compression shrink one gigabyte of Wikipedia below one hundred eighty megabytes."
             },
             {
-              "start": 7.716,
-              "end": 11.021,
-              "text": "Second, this cascade checks tiny truth tables first and"
+              "start": 10.261,
+              "end": 15.28,
+              "text": "Second, guided width search and sixty-four-kilobyte lookup vaults close all twenty-five official"
             },
             {
-              "start": 11.021,
-              "end": 14.747,
-              "text": "streams specialist model slices from storage only when needed."
+              "start": 15.28,
+              "end": 20.509,
+              "text": "interactive reasoning games and thirty-one campaign levels across twenty bit-exact hardware fabrics."
             },
             {
-              "start": 15.107,
-              "end": 18.538,
-              "text": "Third, once an automated test certifies a new answer,"
+              "start": 20.686,
+              "end": 25.016,
+              "text": "Third, physical board shunts measure up to three-hundred-ninety-three-fold energy cuts"
             },
             {
-              "start": 18.538,
-              "end": 22.098,
-              "text": "it compiles downward into a reusable millisecond skill."
+              "start": 25.016,
+              "end": 31.46,
+              "text": "alongside one-hundred-thirty-three-megahertz open-source gateware and one hundred ninety-four six-kernel machine-checked proofs."
             }
           ]
         },
         "45s": {
           "video_url": "/media/tv/films/lut-adapt-45s.mp4",
           "vtt_url": "/media/tv/captions/lut-adapt-45s.vtt",
-          "duration_s": 48.8,
-          "bytes": 2646456,
-          "sha256": "adf047071ec8f360179d9046eee5d869efb984ab9aa0d4bb526cd0f8729d8e85",
-          "hook": "Like turning slow sheet-music reading into instant piano muscle memory, while holding a 35-billion model in 970 megabytes.",
-          "transcript": "First, most requests repeat solved patterns, so running a giant neural network every time wastes memory and energy. Second, this cascade checks tiny truth tables first and streams specialist model slices from storage only when needed. Third, once an automated test certifies a new answer, it compiles downward into a reusable millisecond skill. Learning a tough piano measure takes slow concentration once, then turns into effortless muscle memory. Yet computers usually keep sixty-six gigabytes of neural weights wired in RAM just to solve recurring coding bugs. Streaming four-bit specialist slices holds a thirty-five-billion-parameter model inside nine hundred seventy megabytes of active RAM while compiling verified fixes downward into sub-millisecond lookups with zero broken code edits.",
+          "duration_s": 84.57,
+          "bytes": 8660375,
+          "sha256": "8ccb29fa6ddcac5dddc86627dff4d63900280458b98ff3f342b38ff23caf77b8",
+          "hook": "Inside LUT-Adapt v3.6 (@ f40d642, LA-101..LA-104): breaking <180 MB on enwik9 (175.07 MB), 25/25 ARC-AGI-3 campaign progression, and 231.5x–393.1x Thor DC shunt cuts.",
+          "transcript": "First, most requests repeat solved patterns, so tiny six-input truth tables and native lossless compression shrink one gigabyte of Wikipedia below one hundred eighty megabytes. Second, guided width search and sixty-four-kilobyte lookup vaults close all twenty-five official interactive reasoning games and thirty-one campaign levels across twenty bit-exact hardware fabrics. Third, physical board shunts measure up to three-hundred-ninety-three-fold energy cuts alongside one-hundred-thirty-three-megahertz open-source gateware and one hundred ninety-four six-kernel machine-checked proofs. At commit f40d642, our zero-dependency Rust context-mixing codec shatters the 180-megabyte barrier on one-gigabyte enwik9 at 175.07 megabytes—1.4006 bits per byte—and reaches 21.41 megabytes on enwik8. Paired with sixteen-bank 64-kilobyte lookup vaults, guided width search closes all twenty-five official interactive reasoning games and thirty-one of 183 campaign levels. Across twenty bit-exact hardware fabrics, Jetson Thor physical direct-current shunts record 231.49 times lower energy in Window 31 and 393.15 times in Window 27, alongside 133.03-megahertz open-source Artix-7 bitstreams and 194 local—1,558 fleet-wide—six-kernel Lean 4.36.0 proofs under Signed Provenance, Self-Checked.",
           "cues": [
             {
               "start": 0.28,
-              "end": 3.026,
-              "text": "First, most requests repeat solved patterns,"
+              "end": 4.697,
+              "text": "First, most requests repeat solved patterns, so tiny six-input truth tables and"
             },
             {
-              "start": 3.026,
-              "end": 7.396,
-              "text": "so running a giant neural network every time wastes memory and energy."
+              "start": 4.697,
+              "end": 10.064,
+              "text": "native lossless compression shrink one gigabyte of Wikipedia below one hundred eighty megabytes."
             },
             {
-              "start": 7.836,
-              "end": 11.141,
-              "text": "Second, this cascade checks tiny truth tables first and"
+              "start": 10.224,
+              "end": 15.212,
+              "text": "Second, guided width search and sixty-four-kilobyte lookup vaults close all twenty-five official"
             },
             {
-              "start": 11.141,
-              "end": 14.867,
-              "text": "streams specialist model slices from storage only when needed."
+              "start": 15.212,
+              "end": 20.407,
+              "text": "interactive reasoning games and thirty-one campaign levels across twenty bit-exact hardware fabrics."
             },
             {
-              "start": 15.307,
-              "end": 18.764,
-              "text": "Third, once an automated test certifies a new answer,"
+              "start": 20.567,
+              "end": 24.869,
+              "text": "Third, physical board shunts measure up to three-hundred-ninety-three-fold energy cuts"
             },
             {
-              "start": 18.764,
-              "end": 22.352,
-              "text": "it compiles downward into a reusable millisecond skill."
+              "start": 24.869,
+              "end": 31.271,
+              "text": "alongside one-hundred-thirty-three-megahertz open-source gateware and one hundred ninety-four six-kernel machine-checked proofs."
             },
             {
-              "start": 22.792,
-              "end": 28.814,
-              "text": "Learning a tough piano measure takes slow concentration once, then turns into effortless muscle memory."
+              "start": 31.431,
+              "end": 40.355,
+              "text": "At commit f40d642, our zero-dependency Rust context-mixing codec shatters the 180-megabyte barrier on one-gigabyte enwik9 at"
             },
             {
-              "start": 28.814,
-              "end": 35.478,
-              "text": "Yet computers usually keep sixty-six gigabytes of neural weights wired in RAM just to solve recurring coding bugs."
+              "start": 40.355,
+              "end": 49.567,
+              "text": "175.07 megabytes—1.4006 bits per byte—and reaches 21.41 megabytes on enwik8. Paired with sixteen-bank 64-kilobyte lookup vaults,"
             },
             {
-              "start": 35.918,
-              "end": 42.443,
-              "text": "Streaming four-bit specialist slices holds a thirty-five-billion-parameter model inside nine hundred seventy megabytes of"
+              "start": 49.567,
+              "end": 58.06,
+              "text": "guided width search closes all twenty-five official interactive reasoning games and thirty-one of 183 campaign levels."
             },
             {
-              "start": 42.443,
-              "end": 48.267,
-              "text": "active RAM while compiling verified fixes downward into sub-millisecond lookups with zero broken code edits."
+              "start": 58.22,
+              "end": 66.69,
+              "text": "Across twenty bit-exact hardware fabrics, Jetson Thor physical direct-current shunts record 231.49 times"
+            },
+            {
+              "start": 66.69,
+              "end": 73.451,
+              "text": "lower energy in Window 31 and 393.15 times in Window 27, alongside 133.03-megahertz"
+            },
+            {
+              "start": 73.451,
+              "end": 84.039,
+              "text": "open-source Artix-7 bitstreams and 194 local—1,558 fleet-wide—six-kernel Lean 4.36.0 proofs under Signed Provenance, Self-Checked."
             }
           ]
         },
         "90s": {
           "video_url": "/media/tv/films/lut-adapt-90s.mp4",
           "vtt_url": "/media/tv/captions/lut-adapt-90s.vtt",
-          "duration_s": 94.43,
-          "bytes": 4328197,
-          "sha256": "bfdcb473d6a58454accdb0eaba7cc84fc87e22ee543840170d549a2e5e5bdf01",
-          "hook": "Inside our four-step downward compilation cascade: truth-table lookups, 970-megabyte model streaming, and zero broken commits.",
-          "transcript": "First, most requests repeat solved patterns, so running a giant neural network every time wastes memory and energy. Second, this cascade checks tiny truth tables first and streams specialist model slices from storage only when needed. Third, once an automated test certifies a new answer, it compiles downward into a reusable millisecond skill. Local developer workstations hit two steep walls at the exact same time: giant coding models normally demand tens of gigabytes of wired memory, and re-running them from scratch on repeating software bugs wastes energy over and over again. Incoming requests first check a zero-multiply Boolean truth-table switch and a tiny constant-size sequence memory. A calibrated novelty detector wakes four-bit storage-streamed models up to a hundred twenty billion parameters only on unfamiliar problems, then compiles certified wins downward. Custom Apple Metal and portable Rust GPU shaders cut unbuffered flash storage reads twelve point three times at exact token parity, reaching ninety-one point seven percent verified coding pass and fifty percent on real symbolic math repositories with zero broken commits. Twenty-seven machine-checked mathematical proofs guarantee lossless target verification on every emitted token and ensure statistical wake tables are never silently mislabeled as exact deterministic rules across deployments.",
+          "duration_s": 134.02,
+          "bytes": 11989082,
+          "sha256": "e36d863e2b470a7168b67ca302f950ede8732feedef21ff5870e33009bd3db2b",
+          "hook": "Full v3.6 briefing (@ f40d642): MoL-LTCB-CM7 1.4006 bpb enwik9, 25/25 ARC-AGI-3 + 31/183 campaign levels, 20-fabric waiOS, Window 31 Thor shunts, 133.03 MHz openXC7, and 194/1,558 proofs.",
+          "transcript": "First, most requests repeat solved patterns, so tiny six-input truth tables and native lossless compression shrink one gigabyte of Wikipedia below one hundred eighty megabytes. Second, guided width search and sixty-four-kilobyte lookup vaults close all twenty-five official interactive reasoning games and thirty-one campaign levels across twenty bit-exact hardware fabrics. Third, physical board shunts measure up to three-hundred-ninety-three-fold energy cuts alongside one-hundred-thirty-three-megahertz open-source gateware and one hundred ninety-four six-kernel machine-checked proofs. In version 3.6, Claims LA-101 through LA-104 pair a 399,712-word front-coded vocabulary, dual-length gap-tolerant match models, fourteen-expert stretched log-odds mixing, and two-stage chained post-mix tables inside native Rust. That breaks 180 megabytes on official one-gigabyte Wikipedia XML at 175.07 megabytes—39.15 megabytes smaller than xz—with identical cross-architecture digests. Combining curriculum-invariant and optical-scroll undo-stack width search with a sixteen-bank 64-kilobyte lookup vault closes 25 of 25 official interactive reasoning games and advances multi-level campaigns to 31 of 183 levels at 1,762.7 times breadth-first action efficiency—fitting inside full smartwatch static memory with zero circuit-breaker trips. One keyed integer ternary kernel matches bit-for-bit across twenty execution fabrics—spanning x86, Arm, Vulkan, Blackwell CUDA 13.2, Radeon HIP, WebAssembly, bare-metal Cortex-M0 Plus, Nordic nRF52832, RISC-V, and Verilator. Physical Thor current shunts measure 231.49 times lower Window 31 energy and 393.15 times in Window 27, while license-free openXC7 closes 133.03-megahertz post-route campaign bitstreams. Twenty-six Lean 4.36.0 files—194 theorems here and 1,558 across four repositories—pass all six independent proof kernels in bubblewrap alongside Inria Charon and Aeneas Rust extraction. Every receipt keeps physical Thor shunts, workstation counters, microcontroller cycles, and gateware thermal estimates strictly orthogonal.",
           "cues": [
             {
               "start": 0.32,
-              "end": 3.444,
-              "text": "First, most requests repeat solved patterns,"
+              "end": 4.737,
+              "text": "First, most requests repeat solved patterns, so tiny six-input truth tables and"
             },
             {
-              "start": 3.444,
-              "end": 8.414,
-              "text": "so running a giant neural network every time wastes memory and energy."
+              "start": 4.737,
+              "end": 10.104,
+              "text": "native lossless compression shrink one gigabyte of Wikipedia below one hundred eighty megabytes."
             },
             {
-              "start": 8.914,
-              "end": 12.672,
-              "text": "Second, this cascade checks tiny truth tables first and"
+              "start": 10.264,
+              "end": 15.252,
+              "text": "Second, guided width search and sixty-four-kilobyte lookup vaults close all twenty-five official"
             },
             {
-              "start": 12.672,
-              "end": 16.909,
-              "text": "streams specialist model slices from storage only when needed."
+              "start": 15.252,
+              "end": 20.447,
+              "text": "interactive reasoning games and thirty-one campaign levels across twenty bit-exact hardware fabrics."
             },
             {
-              "start": 17.409,
-              "end": 21.342,
-              "text": "Third, once an automated test certifies a new answer,"
+              "start": 20.607,
+              "end": 24.909,
+              "text": "Third, physical board shunts measure up to three-hundred-ninety-three-fold energy cuts"
             },
             {
-              "start": 21.342,
-              "end": 25.425,
-              "text": "it compiles downward into a reusable millisecond skill."
+              "start": 24.909,
+              "end": 31.311,
+              "text": "alongside one-hundred-thirty-three-megahertz open-source gateware and one hundred ninety-four six-kernel machine-checked proofs."
             },
             {
-              "start": 25.925,
-              "end": 30.731,
-              "text": "Local developer workstations hit two steep walls at the exact same time:"
+              "start": 31.471,
+              "end": 39.928,
+              "text": "In version 3.6, Claims LA-101 through LA-104 pair a 399,712-word front-coded vocabulary, dual-length gap-tolerant match"
             },
             {
-              "start": 30.731,
-              "end": 36.405,
-              "text": "giant coding models normally demand tens of gigabytes of wired memory, and re-running"
+              "start": 39.928,
+              "end": 48.74,
+              "text": "models, fourteen-expert stretched log-odds mixing, and two-stage chained post-mix tables inside native Rust. That breaks 180"
             },
             {
-              "start": 36.405,
-              "end": 41.678,
-              "text": "them from scratch on repeating software bugs wastes energy over and over again."
+              "start": 48.74,
+              "end": 58.903,
+              "text": "megabytes on official one-gigabyte Wikipedia XML at 175.07 megabytes—39.15 megabytes smaller than xz—with identical cross-architecture digests."
             },
             {
-              "start": 42.178,
-              "end": 48.472,
-              "text": "Incoming requests first check a zero-multiply Boolean truth-table switch and a tiny constant-size"
+              "start": 59.063,
+              "end": 66.965,
+              "text": "Combining curriculum-invariant and optical-scroll undo-stack width search with a sixteen-bank 64-kilobyte lookup vault closes 25"
             },
             {
-              "start": 48.472,
-              "end": 54.505,
-              "text": "sequence memory. A calibrated novelty detector wakes four-bit storage-streamed models up to a"
+              "start": 66.965,
+              "end": 72.953,
+              "text": "of 25 official interactive reasoning games and advances multi-level campaigns to 31 of 183 levels"
             },
             {
-              "start": 54.505,
-              "end": 61.058,
-              "text": "hundred twenty billion parameters only on unfamiliar problems, then compiles certified wins downward."
+              "start": 72.953,
+              "end": 80.731,
+              "text": "at 1,762.7 times breadth-first action efficiency—fitting inside full smartwatch static memory with zero circuit-breaker trips."
             },
             {
-              "start": 61.558,
-              "end": 67.047,
-              "text": "Custom Apple Metal and portable Rust GPU shaders cut unbuffered flash storage reads"
+              "start": 80.891,
+              "end": 91.197,
+              "text": "One keyed integer ternary kernel matches bit-for-bit across twenty execution fabrics—spanning x86, Arm, Vulkan, Blackwell CUDA 13.2,"
             },
             {
-              "start": 67.047,
-              "end": 73.397,
-              "text": "twelve point three times at exact token parity, reaching ninety-one point seven percent verified"
+              "start": 91.197,
+              "end": 102.206,
+              "text": "Radeon HIP, WebAssembly, bare-metal Cortex-M0 Plus, Nordic nRF52832, RISC-V, and Verilator. Physical Thor current shunts measure 231.49 times"
             },
             {
-              "start": 73.397,
-              "end": 79.349,
-              "text": "coding pass and fifty percent on real symbolic math repositories with zero broken commits."
+              "start": 102.206,
+              "end": 112.824,
+              "text": "lower Window 31 energy and 393.15 times in Window 27, while license-free openXC7 closes 133.03-megahertz post-route campaign bitstreams."
             },
             {
-              "start": 79.849,
-              "end": 86.97,
-              "text": "Twenty-seven machine-checked mathematical proofs guarantee lossless target verification on every emitted token and"
+              "start": 112.984,
+              "end": 118.926,
+              "text": "Twenty-six Lean 4.36.0 files—194 theorems here and 1,558 across four repositories—pass all six"
             },
             {
-              "start": 86.97,
-              "end": 93.779,
-              "text": "ensure statistical wake tables are never silently mislabeled as exact deterministic rules across deployments."
+              "start": 118.926,
+              "end": 125.499,
+              "text": "independent proof kernels in bubblewrap alongside Inria Charon and Aeneas Rust extraction. Every receipt"
+            },
+            {
+              "start": 125.499,
+              "end": 133.4,
+              "text": "keeps physical Thor shunts, workstation counters, microcontroller cycles, and gateware thermal estimates strictly orthogonal."
             }
           ]
         },
         "180s": {
           "video_url": "/media/tv/films/lut-adapt-180s.mp4",
           "vtt_url": "/media/tv/captions/lut-adapt-180s.vtt",
-          "duration_s": 189.9,
-          "bytes": 8791634,
-          "sha256": "bf8db932bd92fcf718e69fb8573e16d5d0c8e9fe5c82771a17aea6c5bac1cfc7",
-          "hook": "Three-minute architectural tour of non-blocking Boolean switch fabrics, 970-megabyte 35-billion streaming, 120-billion scaling, and 27 Lean proofs.",
-          "transcript": "First, most requests repeat solved patterns, so running a giant neural network every time wastes memory and energy. Second, this cascade checks tiny truth tables first and streams specialist model slices from storage only when needed. Third, once an automated test certifies a new answer, it compiles downward into a reusable millisecond skill. Running a thirty-five-billion-parameter coding model locally normally locks up sixty-six gigabytes of sixteen-bit memory even when most incoming edits repeat familiar patterns. Static hardware lookup networks hit the opposite wall: whenever real-world input traffic shifts, rewiring chip logic from scratch takes hours of vendor synthesis. Picture an experienced surgeon who checks fast laminated checklists for routine steps, pulls only the exact specialist manual chapter from storage for rare cases, and compiles every newly verified procedure into a fresh checklist card overnight without ever halting or rebuilding the operating room. A single-binary Rust server checks truth-table and canonical skill pages in zero point one five milliseconds—seventeen times faster than Python—then steps up to forty-eight-kilobyte state-space tracking, runs an adaptive statistical novelty gate that caught shifted traffic with zero false risk, and wakes large specialist models only last. Twenty-seven Lean four theorems prove downward compilation saves net energy whenever recurring hits over a stationary horizon outweigh one-time synthesis cost, and prove joint truth-table synthesis avoids invalid blended tokens. Unbuffered four-bit specialist streaming plus truth-table drafting cuts flash reads twelve point three times inside nine hundred seventy megabytes at exact token parity. This three-dimensional chip layout shows eighty-one dual-port block memories feeding eighty six-input truth tables across a forty-three-stage non-blocking multicast switch fabric that swaps shadow pages in one cycle without vendor rewiring. Clock-enable bubble gating shrinks single-cycle logic depth fourfold and cuts simulated idle switching power four point one times at two hundred fifty megahertz. Gating every candidate code patch behind automated unit tests reached ninety-one point seven percent on our forty-eight-task bakeoff, ninety point six percent on public function coding, two-point-five-times standalone pass across four open-source repositories, and twenty-two point two tokens per second with sixty-two point five percent verified pass on a hundred-twenty-billion-parameter model. Every measurement boundary stays completely explicit from software to silicon: workstation joules come from built-in Apple and Linux chip counters, hardware switching milliwatts come from cycle-accurate waveform activity rather than an isolated circuit-board power shunt or commercial post-route timing signoff in this repository, and zero broken commits ever cross the gate.",
+          "duration_s": 221.0,
+          "bytes": 21913030,
+          "sha256": "a0fa6cdd999e210211f990362b8acf902420cd4e1df7642d4eab0144116c5760",
+          "hook": "Three-minute architectural tour of LUT-Adapt v3.6 (@ f40d642): 175.07 MB enwik9, 25/25 ARC-AGI-3 campaign search, 20-fabric waiOS, 970 MB sparse streaming, Thor shunts, 133 MHz openXC7, and 194 Lean proofs.",
+          "transcript": "First, most requests repeat solved patterns, so tiny six-input truth tables and native lossless compression shrink one gigabyte of Wikipedia below one hundred eighty megabytes. Second, guided width search and sixty-four-kilobyte lookup vaults close all twenty-five official interactive reasoning games and thirty-one campaign levels across twenty bit-exact hardware fabrics. Third, physical board shunts measure up to three-hundred-ninety-three-fold energy cuts alongside one-hundred-thirty-three-megahertz open-source gateware and one hundred ninety-four six-kernel machine-checked proofs. Deployed coding and reasoning workloads repeat solved patterns, yet keeping giant floating-point models wired in memory wastes tens of gigabytes, while static hardware lookup networks require hours of vendor synthesis whenever traffic shifts. Our Mixture of Limits cascade checks reconfigurable six-input truth tables in 0.15 milliseconds, streams specialist slices inside 970 megabytes, and swaps shadow pages in one cycle. Without external crates or floating-point drift, our order-seven native Rust lossless codec combines a 399,712-word transform, ninety-seven markup macros, gap-tolerant match rings, fourteen-expert log-odds mixing, and chained secondary symbol estimation. Across Matt Mahoney's benchmark, it reaches 21.41 megabytes on hundred-megabyte enwik8 and 175.07 megabytes on one-gigabyte enwik9—beating xz by 39.15 megabytes at 84,306 joules whole-board Thor shunt energy. Interactive visual games defeat naive search through state explosions and irreversible traps. Pairing curriculum-invariant, optical-scroll, and lowest-common-ancestor undo-stack width search with a sixteen-bank 64-kilobyte lookup vault closed 100 percent—all 25 of 25—official interactive reasoning games and progressed through 31 of 183 multi-level campaign stages with zero breaker trips and zero source peeking. Integer ternary dot products associate identically across twenty hardware and language fabrics—including Intel AVX2, Radeon 8060S Vulkan in 0.121 microseconds, RTX 4050 Ada, Jetson Thor Blackwell CUDA, WebAssembly, bare-metal Cortex-M0 Plus, Nordic nRF52832 64-kilobyte static memory, RISC-V, Julia, Zig, Go, and Verilator—halting on any single-bit weight tamper while holding zero broken commits across upstream repository suites. On NVIDIA Jetson Thor inline Texas Instruments direct-current shunts integrated at 500 hertz across counterbalanced windows, sixteen-bank campaign and context-mixing lookup cut per-operation rail energy 231.49 times in Window 31—497.74 nanojoules versus 115,222.60 nanojoules—and 393.15 times in Window 27, alongside 3,028-fold Wave-2 context-pollution reductions. This three-dimensional hardware cutaway shows dual-port block memories feeding six-input Boolean lookup banks across a non-blocking multicast Beneš network with single-error-correcting cosmic-ray protection. Using the license-free openXC7 toolchain on Artix-7 200T M.2 silicon, full campaign gateware closes 133.03-megahertz post-route timing—and 320.62 megahertz on core nuclei—emitting complete 77.85-megabit bitstreams. One hundred ninety-four Lean 4.36.0 theorems in twenty-six local modules—and 1,558 across four Open Interface Engineering repositories—verify cleanly across all six independent proof kernels in Linux bubblewrap alongside Inria Charon and Aeneas Rust extraction. Every table at commit f40d642 separates Thor shunts, workstation chip counters, attached microcontroller cycles, post-route timing, and unprobed FPGA thermal estimates.",
           "cues": [
             {
               "start": 0.36,
-              "end": 3.484,
-              "text": "First, most requests repeat solved patterns,"
+              "end": 4.777,
+              "text": "First, most requests repeat solved patterns, so tiny six-input truth tables and"
             },
             {
-              "start": 3.484,
-              "end": 8.454,
-              "text": "so running a giant neural network every time wastes memory and energy."
+              "start": 4.777,
+              "end": 10.144,
+              "text": "native lossless compression shrink one gigabyte of Wikipedia below one hundred eighty megabytes."
             },
             {
-              "start": 9.014,
-              "end": 12.772,
-              "text": "Second, this cascade checks tiny truth tables first and"
+              "start": 10.304,
+              "end": 15.292,
+              "text": "Second, guided width search and sixty-four-kilobyte lookup vaults close all twenty-five official"
             },
             {
-              "start": 12.772,
-              "end": 17.009,
-              "text": "streams specialist model slices from storage only when needed."
+              "start": 15.292,
+              "end": 20.487,
+              "text": "interactive reasoning games and thirty-one campaign levels across twenty bit-exact hardware fabrics."
             },
             {
-              "start": 17.569,
-              "end": 21.502,
-              "text": "Third, once an automated test certifies a new answer,"
+              "start": 20.647,
+              "end": 24.949,
+              "text": "Third, physical board shunts measure up to three-hundred-ninety-three-fold energy cuts"
             },
             {
-              "start": 21.502,
-              "end": 25.585,
-              "text": "it compiles downward into a reusable millisecond skill."
+              "start": 24.949,
+              "end": 31.351,
+              "text": "alongside one-hundred-thirty-three-megahertz open-source gateware and one hundred ninety-four six-kernel machine-checked proofs."
             },
             {
-              "start": 26.145,
-              "end": 34.254,
-              "text": "Running a thirty-five-billion-parameter coding model locally normally locks up sixty-six gigabytes of sixteen-bit memory even"
+              "start": 31.511,
+              "end": 39.099,
+              "text": "Deployed coding and reasoning workloads repeat solved patterns, yet keeping giant floating-point models wired in memory wastes tens of"
             },
             {
-              "start": 34.254,
-              "end": 41.066,
-              "text": "when most incoming edits repeat familiar patterns. Static hardware lookup networks hit the opposite wall:"
+              "start": 39.099,
+              "end": 47.254,
+              "text": "gigabytes, while static hardware lookup networks require hours of vendor synthesis whenever traffic shifts. Our Mixture of Limits cascade checks"
             },
             {
-              "start": 41.066,
-              "end": 48.007,
-              "text": "whenever real-world input traffic shifts, rewiring chip logic from scratch takes hours of vendor synthesis."
+              "start": 47.254,
+              "end": 55.408,
+              "text": "reconfigurable six-input truth tables in 0.15 milliseconds, streams specialist slices inside 970 megabytes, and swaps shadow pages in one cycle."
             },
             {
-              "start": 48.567,
-              "end": 54.706,
-              "text": "Picture an experienced surgeon who checks fast laminated checklists for routine steps, pulls only"
+              "start": 55.568,
+              "end": 65.841,
+              "text": "Without external crates or floating-point drift, our order-seven native Rust lossless codec combines a 399,712-word transform, ninety-seven markup macros,"
             },
             {
-              "start": 54.706,
-              "end": 60.908,
-              "text": "the exact specialist manual chapter from storage for rare cases, and compiles every newly verified"
+              "start": 65.841,
+              "end": 76.447,
+              "text": "gap-tolerant match rings, fourteen-expert log-odds mixing, and chained secondary symbol estimation. Across Matt Mahoney's benchmark, it reaches 21.41 megabytes"
             },
             {
-              "start": 60.908,
-              "end": 67.363,
-              "text": "procedure into a fresh checklist card overnight without ever halting or rebuilding the operating room."
+              "start": 76.447,
+              "end": 86.32,
+              "text": "on hundred-megabyte enwik8 and 175.07 megabytes on one-gigabyte enwik9—beating xz by 39.15 megabytes at 84,306 joules whole-board Thor shunt energy."
             },
             {
-              "start": 67.923,
-              "end": 73.884,
-              "text": "A single-binary Rust server checks truth-table and canonical skill pages in zero point one five"
+              "start": 86.48,
+              "end": 96.034,
+              "text": "Interactive visual games defeat naive search through state explosions and irreversible traps. Pairing curriculum-invariant, optical-scroll, and lowest-common-ancestor"
             },
             {
-              "start": 73.884,
-              "end": 82.919,
-              "text": "milliseconds—seventeen times faster than Python—then steps up to forty-eight-kilobyte state-space tracking, runs an adaptive statistical novelty"
+              "start": 96.034,
+              "end": 103.574,
+              "text": "undo-stack width search with a sixteen-bank 64-kilobyte lookup vault closed 100 percent—all 25 of 25—official interactive reasoning"
             },
             {
-              "start": 82.919,
-              "end": 89.131,
-              "text": "gate that caught shifted traffic with zero false risk, and wakes large specialist models only last."
+              "start": 103.574,
+              "end": 110.193,
+              "text": "games and progressed through 31 of 183 multi-level campaign stages with zero breaker trips and zero source peeking."
             },
             {
-              "start": 89.691,
-              "end": 98.022,
-              "text": "Twenty-seven Lean four theorems prove downward compilation saves net energy whenever recurring hits over a stationary horizon"
+              "start": 110.353,
+              "end": 119.887,
+              "text": "Integer ternary dot products associate identically across twenty hardware and language fabrics—including Intel AVX2, Radeon 8060S Vulkan in"
             },
             {
-              "start": 98.022,
-              "end": 107.885,
-              "text": "outweigh one-time synthesis cost, and prove joint truth-table synthesis avoids invalid blended tokens. Unbuffered four-bit specialist streaming plus"
+              "start": 119.887,
+              "end": 130.312,
+              "text": "0.121 microseconds, RTX 4050 Ada, Jetson Thor Blackwell CUDA, WebAssembly, bare-metal Cortex-M0 Plus, Nordic nRF52832 64-kilobyte static memory, RISC-V,"
             },
             {
-              "start": 107.885,
-              "end": 116.082,
-              "text": "truth-table drafting cuts flash reads twelve point three times inside nine hundred seventy megabytes at exact token parity."
+              "start": 130.312,
+              "end": 139.778,
+              "text": "Julia, Zig, Go, and Verilator—halting on any single-bit weight tamper while holding zero broken commits across upstream repository suites."
             },
             {
-              "start": 116.642,
-              "end": 126.083,
-              "text": "This three-dimensional chip layout shows eighty-one dual-port block memories feeding eighty six-input truth tables across a forty-three-stage non-blocking"
+              "start": 139.938,
+              "end": 147.302,
+              "text": "On NVIDIA Jetson Thor inline Texas Instruments direct-current shunts integrated at 500 hertz across"
             },
             {
-              "start": 126.083,
-              "end": 134.236,
-              "text": "multicast switch fabric that swaps shadow pages in one cycle without vendor rewiring. Clock-enable bubble gating shrinks single-cycle"
+              "start": 147.302,
+              "end": 156.601,
+              "text": "counterbalanced windows, sixteen-bank campaign and context-mixing lookup cut per-operation rail energy 231.49 times in Window"
             },
             {
-              "start": 134.236,
-              "end": 141.164,
-              "text": "logic depth fourfold and cuts simulated idle switching power four point one times at two hundred fifty megahertz."
+              "start": 156.601,
+              "end": 166.867,
+              "text": "31—497.74 nanojoules versus 115,222.60 nanojoules—and 393.15 times in Window 27, alongside 3,028-fold Wave-2 context-pollution reductions."
             },
             {
-              "start": 141.724,
-              "end": 149.265,
-              "text": "Gating every candidate code patch behind automated unit tests reached ninety-one point seven percent on our forty-eight-task"
+              "start": 167.027,
+              "end": 175.127,
+              "text": "This three-dimensional hardware cutaway shows dual-port block memories feeding six-input Boolean lookup banks across a non-blocking"
             },
             {
-              "start": 149.265,
-              "end": 157.719,
-              "text": "bakeoff, ninety point six percent on public function coding, two-point-five-times standalone pass across four open-source repositories, and"
+              "start": 175.127,
+              "end": 183.536,
+              "text": "multicast Beneš network with single-error-correcting cosmic-ray protection. Using the license-free openXC7 toolchain on Artix-7 200T M.2"
             },
             {
-              "start": 157.719,
-              "end": 165.687,
-              "text": "twenty-two point two tokens per second with sixty-two point five percent verified pass on a hundred-twenty-billion-parameter model."
+              "start": 183.536,
+              "end": 192.996,
+              "text": "silicon, full campaign gateware closes 133.03-megahertz post-route timing—and 320.62 megahertz on core nuclei—emitting complete 77.85-megabit bitstreams."
             },
             {
-              "start": 166.247,
-              "end": 173.976,
-              "text": "Every measurement boundary stays completely explicit from software to silicon: workstation joules come from built-in Apple and"
+              "start": 193.156,
+              "end": 202.585,
+              "text": "One hundred ninety-four Lean 4.36.0 theorems in twenty-six local modules—and 1,558 across four Open Interface Engineering repositories—verify cleanly"
             },
             {
-              "start": 173.976,
-              "end": 182.379,
-              "text": "Linux chip counters, hardware switching milliwatts come from cycle-accurate waveform activity rather than an isolated circuit-board power"
+              "start": 202.585,
+              "end": 210.368,
+              "text": "across all six independent proof kernels in Linux bubblewrap alongside Inria Charon and Aeneas Rust extraction. Every table"
             },
             {
-              "start": 182.379,
-              "end": 189.127,
-              "text": "shunt or commercial post-route timing signoff in this repository, and zero broken commits ever cross the gate."
+              "start": 210.368,
+              "end": 220.24,
+              "text": "at commit f40d642 separates Thor shunts, workstation chip counters, attached microcontroller cycles, post-route timing, and unprobed FPGA thermal estimates."
             }
           ]
         }
@@ -3336,366 +4124,376 @@
       "narrator_name": "Alice",
       "narrator_profile": "Clear Educator · British English",
       "plain_bullets": [
-        "You write a program once in one clear blueprint, and the computer generates matching code in many languages.",
-        "Every possible input must have a declared outcome up front, leaving nowhere for silent crashes to hide.",
-        "Once a repair passes every check, the engine saves and reuses it so nobody pays twice for one bug."
+        "Every two hundred seventy grammar-measured languages across twelve thousand catalogued languages express the same one hundred thirteen constructs, which one lossless state-machine blueprint captures once.",
+        "From one checked blueprint, the engine emits matching high-level languages plus native sixty-four-bit machine code across Arm, x86, and open reduced-instruction processors with zero silent crashes.",
+        "Sixty-four proof modules pass all six independent checkers while canonical world models and ninety-four-percent in-process standard libraries replay verified solutions in microjoules."
       ],
-      "headline_metric": "2,221 Checks, 0 Failures · 49 mJ per Check",
+      "headline_metric": "270/270 Grammars · 3-ISA Native Codegen · 5,393 6-Kernel Proofs",
       "epistemic_tags": [
         "T",
         "E"
       ],
-      "energy_tier": "Chip Energy Counter",
-      "energy_disclosure": "Built-in Apple M5 Max chip counter (49.04 mJ per check); no wall power meter used.",
+      "energy_tier": "On-Chip Counter (Apple M5 Max)",
+      "energy_disclosure": "Signed Provenance · Self-Checked (@ 8efcd0b0 & f87d6af2). Apple M5 Max on-chip counter (49.04 mJ single Form check; 15.44 J across 62 Forms); no external wall meter attached.",
       "cutaway_3d": "03_rce_state_polyhedron",
       "poster_url": "/media/tv/posters/rce-poster.jpg",
       "tiers": {
         "15s": {
           "video_url": "/media/tv/films/rce-15s.mp4",
           "vtt_url": "/media/tv/captions/rce-15s.vtt",
-          "duration_s": 21.73,
-          "bytes": 1344576,
-          "sha256": "d82c5d7891d96400a195e3c4c95c73f818412f055dfd8f5c930183029aa949be",
-          "hook": "Write a program once as one complete state-machine blueprint, check it in 49 millijoules, and emit matching code across languages.",
-          "transcript": "First, you write a program once as one clear blueprint, and the computer generates matching code across languages. Second, every possible input must have a declared outcome up front, preventing hidden crashes before anything runs. Third, every repair that passes the checker is saved and reused, so you never pay twice for one fix.",
+          "duration_s": 34.47,
+          "bytes": 4712082,
+          "sha256": "ee7cf2f393c85ed33e1a3e939f9093ae8dde37bbc080026c5ebb1b54227e04b0",
+          "hook": "Three plain-language takeaways from the Reality Code Engine (@ 8efcd0b0): 270/270 measured languages in The Language Constellation, 3-ISA native codegen, and 6-kernel proofs.",
+          "transcript": "First, every two hundred seventy grammar-measured languages across twelve thousand catalogued languages express the same one hundred thirteen constructs, which one lossless state-machine blueprint captures once. Second, from one checked blueprint, the engine emits matching high-level languages plus native sixty-four-bit machine code across Arm, x86, and open reduced-instruction processors with zero silent crashes. Third, sixty-four proof modules pass all six independent checkers while canonical world models and ninety-four-percent in-process standard libraries replay verified solutions in microjoules.",
           "cues": [
             {
               "start": 0.24,
-              "end": 3.54,
-              "text": "First, you write a program once as one clear blueprint,"
+              "end": 6.003,
+              "text": "First, every two hundred seventy grammar-measured languages across twelve thousand catalogued languages express"
             },
             {
-              "start": 3.54,
-              "end": 7.02,
-              "text": "and the computer generates matching code across languages."
+              "start": 6.003,
+              "end": 11.143,
+              "text": "the same one hundred thirteen constructs, which one lossless state-machine blueprint captures once."
             },
             {
-              "start": 7.38,
-              "end": 11.566,
-              "text": "Second, every possible input must have a declared outcome up front,"
+              "start": 11.303,
+              "end": 19.151,
+              "text": "Second, from one checked blueprint, the engine emits matching high-level languages plus native sixty-four-bit machine code across Arm,"
             },
             {
-              "start": 11.566,
-              "end": 14.503,
-              "text": "preventing hidden crashes before anything runs."
+              "start": 19.151,
+              "end": 23.251,
+              "text": "x86, and open reduced-instruction processors with zero silent crashes."
             },
             {
-              "start": 14.863,
-              "end": 19.017,
-              "text": "Third, every repair that passes the checker is saved and reused,"
+              "start": 23.411,
+              "end": 27.972,
+              "text": "Third, sixty-four proof modules pass all six independent checkers while canonical"
             },
             {
-              "start": 19.017,
-              "end": 21.289,
-              "text": "so you never pay twice for one fix."
+              "start": 27.972,
+              "end": 34.053,
+              "text": "world models and ninety-four-percent in-process standard libraries replay verified solutions in microjoules."
             }
           ]
         },
         "45s": {
           "video_url": "/media/tv/films/rce-45s.mp4",
           "vtt_url": "/media/tv/captions/rce-45s.vtt",
-          "duration_s": 52.5,
-          "bytes": 2650001,
-          "sha256": "66c09e2c69fe3f890737db6ea85e627dc87167fe1e88ed4f3dcb64100837fa08",
-          "hook": "Why translating the same idea into four programming languages creates endless bugs—and how one verified blueprint stops the drift.",
-          "transcript": "First, you write a program once as one clear blueprint, and the computer generates matching code across languages. Second, every possible input must have a declared outcome up front, preventing hidden crashes before anything runs. Third, every repair that passes the checker is saved and reused, so you never pay twice for one fix. In ordinary software, even simple division of negative numbers gives different answers in Python and C. Instead of rewriting logic four times by hand, the Reality Code Engine checks one master blueprint and prints matching code. Checking one blueprint takes just seven milliseconds and forty-nine millijoules on an Apple M5 Max chip counter, turning software reliability into an upfront guarantee.",
+          "duration_s": 87.87,
+          "bytes": 8576453,
+          "sha256": "b06feaeef575aa7df1b4a54475e5c3297c77f3da7127d0ca5bb8019472b7e5aa",
+          "hook": "How RCE (@ 8efcd0b0 & f87d6af2) maps 270/270 languages across 113 constructs, emits native ARM64/x86-64/RV64IM machine code, and verifies 5,393 6-kernel Lean constants.",
+          "transcript": "First, every two hundred seventy grammar-measured languages across twelve thousand catalogued languages express the same one hundred thirteen constructs, which one lossless state-machine blueprint captures once. Second, from one checked blueprint, the engine emits matching high-level languages plus native sixty-four-bit machine code across Arm, x86, and open reduced-instruction processors with zero silent crashes. Third, sixty-four proof modules pass all six independent checkers while canonical world models and ninety-four-percent in-process standard libraries replay verified solutions in microjoules. Across 12,117 catalogued languages, all 270 grammar-measured languages map onto 113 universal constructs—including declarative Mercury logic lifted via its high-level intermediate oracle. One total state-machine Form emits byte-matching Rust, Python, JavaScript, and Scala plus native ARM64, x86-64, and 64-bit RISC-V code with subexpression elimination, register allocation, and latency scheduling. Sixty-four Lean 4.36.0 modules totaling 5,393 theorem constants pass all six independent paranoid kernels, 2,221 conformance checks pass with zero failures at 49.04 millijoules on Apple M5 Max, and canonical world models verify 35 multi-function modules alongside 94.4 percent in-process standard-library execution.",
           "cues": [
             {
               "start": 0.28,
-              "end": 4.026,
-              "text": "First, you write a program once as one clear blueprint,"
+              "end": 6.043,
+              "text": "First, every two hundred seventy grammar-measured languages across twelve thousand catalogued languages express"
             },
             {
-              "start": 4.026,
-              "end": 7.976,
-              "text": "and the computer generates matching code across languages."
+              "start": 6.043,
+              "end": 11.183,
+              "text": "the same one hundred thirteen constructs, which one lossless state-machine blueprint captures once."
             },
             {
-              "start": 8.416,
-              "end": 13.172,
-              "text": "Second, every possible input must have a declared outcome up front,"
+              "start": 11.343,
+              "end": 19.191,
+              "text": "Second, from one checked blueprint, the engine emits matching high-level languages plus native sixty-four-bit machine code across Arm,"
             },
             {
-              "start": 13.172,
-              "end": 16.508,
-              "text": "preventing hidden crashes before anything runs."
+              "start": 19.191,
+              "end": 23.291,
+              "text": "x86, and open reduced-instruction processors with zero silent crashes."
             },
             {
-              "start": 16.948,
-              "end": 21.676,
-              "text": "Third, every repair that passes the checker is saved and reused,"
+              "start": 23.451,
+              "end": 28.012,
+              "text": "Third, sixty-four proof modules pass all six independent checkers while canonical"
             },
             {
-              "start": 21.676,
-              "end": 24.261,
-              "text": "so you never pay twice for one fix."
+              "start": 28.012,
+              "end": 34.093,
+              "text": "world models and ninety-four-percent in-process standard libraries replay verified solutions in microjoules."
             },
             {
-              "start": 24.701,
-              "end": 30.654,
-              "text": "In ordinary software, even simple division of negative numbers gives different answers"
+              "start": 34.253,
+              "end": 44.149,
+              "text": "Across 12,117 catalogued languages, all 270 grammar-measured languages map onto 113 universal constructs—including declarative Mercury logic"
             },
             {
-              "start": 30.654,
-              "end": 35.015,
-              "text": "in Python and C. Instead of rewriting logic four times by hand,"
+              "start": 44.149,
+              "end": 52.984,
+              "text": "lifted via its high-level intermediate oracle. One total state-machine Form emits byte-matching Rust, Python, JavaScript, and"
             },
             {
-              "start": 35.015,
-              "end": 40.345,
-              "text": "the Reality Code Engine checks one master blueprint and prints matching code."
+              "start": 52.984,
+              "end": 62.314,
+              "text": "Scala plus native ARM64, x86-64, and 64-bit RISC-V code with subexpression elimination, register allocation, and latency scheduling."
             },
             {
-              "start": 40.785,
-              "end": 48.283,
-              "text": "Checking one blueprint takes just seven milliseconds and forty-nine millijoules on an Apple M5 Max chip counter,"
+              "start": 62.474,
+              "end": 70.894,
+              "text": "Sixty-four Lean 4.36.0 modules totaling 5,393 theorem constants pass all six independent paranoid kernels,"
             },
             {
-              "start": 48.283,
-              "end": 51.965,
-              "text": "turning software reliability into an upfront guarantee."
+              "start": 70.894,
+              "end": 77.727,
+              "text": "2,221 conformance checks pass with zero failures at 49.04 millijoules on Apple M5 Max,"
+            },
+            {
+              "start": 77.727,
+              "end": 87.339,
+              "text": "and canonical world models verify 35 multi-function modules alongside 94.4 percent in-process standard-library execution."
             }
           ]
         },
         "90s": {
           "video_url": "/media/tv/films/rce-90s.mp4",
           "vtt_url": "/media/tv/captions/rce-90s.vtt",
-          "duration_s": 93.93,
-          "bytes": 4124826,
-          "sha256": "cdc1575197d4212a244b69f1214ef302cbcefe12faad3aeb5484e53aac4c924f",
-          "hook": "Inside the Reality Code Engine: lossless state-machine blueprints, 5,537 Lean 4 theorem constants, and 49-millijoule verification.",
-          "transcript": "First, you write a program once as one clear blueprint, and the computer generates matching code across languages. Second, every possible input must have a declared outcome up front, preventing hidden crashes before anything runs. Third, every repair that passes the checker is saved and reused, so you never pay twice for one fix. A short request like make checkout faster can mean ten different things, and rewriting it across server, browser, and mobile languages loses edge cases at every step. Writing one complete state-machine blueprint captures exact meaning once and keeps every target aligned. Every program in the Reality Code Engine is a total functional state machine. Each incoming event either advances the state cleanly or records an explicit kept step that leaves state untouched—and emitters then generate matching Rust, Python, JavaScript, and Scala. Across sixty-four Lean 4 proof modules totaling five thousand five hundred thirty-seven theorem constants and two thousand two hundred twenty-one active conformance checks, zero checks fail—and checking, running, and emitting all sixty-two example blueprints costs fifteen point four joules. Because accepted repairs are stored by structural shape and replayed in microseconds, the engine calls an AI model only when no stored solution or rule fits.",
+          "duration_s": 129.73,
+          "bytes": 12325649,
+          "sha256": "4550bf1ca65cc47fd56ee17eefc3ddd15d9f0930fdcd277d1f9f02faf61249e6",
+          "hook": "Full RCE briefing (@ 8efcd0b0 & f87d6af2): 270/270 Language Constellation grammars, ARM64/x86-64/RV64IM native codegen, Mercury HLDS lift, FormJEPA, 94.4% G0 stdlib, and 6-kernel proofs.",
+          "transcript": "First, every two hundred seventy grammar-measured languages across twelve thousand catalogued languages express the same one hundred thirteen constructs, which one lossless state-machine blueprint captures once. Second, from one checked blueprint, the engine emits matching high-level languages plus native sixty-four-bit machine code across Arm, x86, and open reduced-instruction processors with zero silent crashes. Third, sixty-four proof modules pass all six independent checkers while canonical world models and ninety-four-percent in-process standard libraries replay verified solutions in microjoules. Why do hundreds of programming languages exist when processors execute the same basic steps? Across 12,117 catalogued languages in The Language Constellation, 100 percent of all 270 grammar-measured languages decompose into 113 universal computational constructs, and even declarative Mercury programs lift cleanly through a high-level intermediate representation oracle into one lossless Form. Every Form is a total database functional state machine where every input either steps cleanly or logs an atomic kept step. Alongside deterministic Rust, Python, JavaScript, and Scala emitters, native backends now generate 64-bit Arm, x86-64, and RISC-V RV64IM machine code with common subexpression elimination, register allocation, and instruction-latency scheduling. Canonical world models synthesize 96 of 96 single-procedure specs and 35 of 35 polyglot call-graph modules while 1,208 of 1,280 standard-library operations run directly in process. Across 64 Lean 4.36.0 modules in sandboxed bubblewrap, all six independent proof kernels verify 5,393 theorem constants, and 2,221 conformance checks pass at 49.04 millijoules per check. Every boundary stays transparent: twelve newer Draft-0.9 Appendix F.9 theorem statements remain open, fifteen conformance slots are reserved, and all energy readings come from Apple M5 Max on-chip counters without an external wall meter under Signed Provenance, Self-Checked.",
           "cues": [
             {
               "start": 0.32,
-              "end": 4.066,
-              "text": "First, you write a program once as one clear blueprint,"
+              "end": 6.083,
+              "text": "First, every two hundred seventy grammar-measured languages across twelve thousand catalogued languages express"
             },
             {
-              "start": 4.066,
-              "end": 8.016,
-              "text": "and the computer generates matching code across languages."
+              "start": 6.083,
+              "end": 11.223,
+              "text": "the same one hundred thirteen constructs, which one lossless state-machine blueprint captures once."
             },
             {
-              "start": 8.516,
-              "end": 13.272,
-              "text": "Second, every possible input must have a declared outcome up front,"
+              "start": 11.383,
+              "end": 19.231,
+              "text": "Second, from one checked blueprint, the engine emits matching high-level languages plus native sixty-four-bit machine code across Arm,"
             },
             {
-              "start": 13.272,
-              "end": 16.608,
-              "text": "preventing hidden crashes before anything runs."
+              "start": 19.231,
+              "end": 23.331,
+              "text": "x86, and open reduced-instruction processors with zero silent crashes."
             },
             {
-              "start": 17.108,
-              "end": 21.836,
-              "text": "Third, every repair that passes the checker is saved and reused,"
+              "start": 23.491,
+              "end": 28.052,
+              "text": "Third, sixty-four proof modules pass all six independent checkers while canonical"
             },
             {
-              "start": 21.836,
-              "end": 24.421,
-              "text": "so you never pay twice for one fix."
+              "start": 28.052,
+              "end": 34.133,
+              "text": "world models and ninety-four-percent in-process standard libraries replay verified solutions in microjoules."
             },
             {
-              "start": 24.921,
-              "end": 30.208,
-              "text": "A short request like make checkout faster can mean ten different things, and"
+              "start": 34.293,
+              "end": 41.698,
+              "text": "Why do hundreds of programming languages exist when processors execute the same basic steps? Across 12,117 catalogued"
             },
             {
-              "start": 30.208,
-              "end": 36.4,
-              "text": "rewriting it across server, browser, and mobile languages loses edge cases at every step."
+              "start": 41.698,
+              "end": 50.115,
+              "text": "languages in The Language Constellation, 100 percent of all 270 grammar-measured languages decompose into 113 universal computational"
             },
             {
-              "start": 36.4,
-              "end": 43.634,
-              "text": "Writing one complete state-machine blueprint captures exact meaning once and keeps every target aligned."
+              "start": 50.115,
+              "end": 59.101,
+              "text": "constructs, and even declarative Mercury programs lift cleanly through a high-level intermediate representation oracle into one lossless Form."
             },
             {
-              "start": 44.134,
-              "end": 49.44,
-              "text": "Every program in the Reality Code Engine is a total functional state machine."
+              "start": 59.261,
+              "end": 65.459,
+              "text": "Every Form is a total database functional state machine where every input either steps cleanly or"
             },
             {
-              "start": 49.44,
-              "end": 55.022,
-              "text": "Each incoming event either advances the state cleanly or records an explicit kept"
+              "start": 65.459,
+              "end": 73.383,
+              "text": "logs an atomic kept step. Alongside deterministic Rust, Python, JavaScript, and Scala emitters, native backends now generate"
             },
             {
-              "start": 55.022,
-              "end": 62.257,
-              "text": "step that leaves state untouched—and emitters then generate matching Rust, Python, JavaScript, and Scala."
+              "start": 73.383,
+              "end": 82.712,
+              "text": "64-bit Arm, x86-64, and RISC-V RV64IM machine code with common subexpression elimination, register allocation, and instruction-latency scheduling."
             },
             {
-              "start": 62.757,
-              "end": 69.126,
-              "text": "Across sixty-four Lean 4 proof modules totaling five thousand five hundred thirty-seven theorem"
+              "start": 82.872,
+              "end": 92.06,
+              "text": "Canonical world models synthesize 96 of 96 single-procedure specs and 35 of 35 polyglot call-graph modules while"
             },
             {
-              "start": 69.126,
-              "end": 75.63,
-              "text": "constants and two thousand two hundred twenty-one active conformance checks, zero checks fail—and"
+              "start": 92.06,
+              "end": 102.396,
+              "text": "1,208 of 1,280 standard-library operations run directly in process. Across 64 Lean 4.36.0 modules in sandboxed bubblewrap, all"
             },
             {
-              "start": 75.63,
-              "end": 82.133,
-              "text": "checking, running, and emitting all sixty-two example blueprints costs fifteen point four joules."
+              "start": 102.396,
+              "end": 112.814,
+              "text": "six independent proof kernels verify 5,393 theorem constants, and 2,221 conformance checks pass at 49.04 millijoules per check."
             },
             {
-              "start": 82.633,
-              "end": 88.437,
-              "text": "Because accepted repairs are stored by structural shape and replayed in microseconds,"
+              "start": 112.974,
+              "end": 118.588,
+              "text": "Every boundary stays transparent: twelve newer Draft-0.9 Appendix F.9 theorem statements remain"
             },
             {
-              "start": 88.437,
-              "end": 93.285,
-              "text": "the engine calls an AI model only when no stored solution or rule fits."
+              "start": 118.588,
+              "end": 123.611,
+              "text": "open, fifteen conformance slots are reserved, and all energy readings come from Apple"
+            },
+            {
+              "start": 123.611,
+              "end": 129.106,
+              "text": "M5 Max on-chip counters without an external wall meter under Signed Provenance, Self-Checked."
             }
           ]
         },
         "180s": {
           "video_url": "/media/tv/films/rce-180s.mp4",
           "vtt_url": "/media/tv/captions/rce-180s.vtt",
-          "duration_s": 197.5,
-          "bytes": 8575175,
-          "sha256": "a8757d01a1bad5aa0cfdea5fb7b9165e10a01576e45553a86e87d1b51ce0d3bf",
-          "hook": "Three-minute documentary cut: Shannon intent entropy, total state machines, 5,537 Lean 4 proof constants, multi-language projection, and honest draft-0.9 boundaries.",
-          "transcript": "First, you write a program once as one clear blueprint, and the computer generates matching code across languages. Second, every possible input must have a declared outcome up front, preventing hidden crashes before anything runs. Third, every repair that passes the checker is saved and reused, so you never pay twice for one fix. Ask a large language model to write code from scratch on every ticket and you pay full energy to sample a fresh statistical guess each time—even though empirical studies of public repositories show roughly seventy percent of files are close clones of work already solved elsewhere. Human requests carry wide ambiguity, yet every processor ultimately executes simple loads, stores, arithmetic, and jumps. Translating intent across hundreds of surface languages injects silent mismatches at the seams—for instance, negative three modulo two equals positive one in Python yet negative one in C. The Reality Code Engine replaces that leaky translation funnel with four steps. First, author intent once as a lossless state machine called a Form, carrying states, events, and an append-only step log. Second, pass grammar, type, ownership, and mutation checks. Third, emit byte-matching Rust, Python, JavaScript, and Scala. Fourth, store accepted fixes. By construction, every input must either step cleanly to a declared state or record an explicit kept step—eliminating undefined crashes. When solving or repairing tasks, mechanisms run in strict order of energy cost: microsecond lookup first, guarded rewrite rules second, constraint search third, and neural models only last. Our three-dimensional polyhedron illustrates one checked state-machine core anchored by a hash-chained event log. Rather than maintaining four separate codebases that drift from their comments and from one another over years of edits, every target runtime is a verified mathematical projection of one master blueprint that replays identical event traces. At public commit one-seven-six-two-f-b-four-b, the Lean 4 audit verifies five thousand five hundred thirty-seven theorem constants across sixty-four modules with zero unproven placeholders. Two thousand two hundred twenty-one conformance checks and eight hundred thirty-seven Rust unit tests pass with zero failures, costing forty-nine millijoules per check and fifteen point four joules across all sixty-two example blueprints. Every open boundary is stated plainly: twelve newer draft-zero-point-nine theorems remain unproved, no production optimizing compiler ships yet, outside stochastic repairs reached two point five percent above their two percent promotion cap and remained in observation mode, and all energy figures come from chip counters without a wall meter.",
+          "duration_s": 217.88,
+          "bytes": 20204184,
+          "sha256": "e33d97291cc7e24355fcda6dfc0f68ba095edb6d7d98a8f9d59d3ed6bee4d184",
+          "hook": "Three-minute documentary cut on RCE (@ 8efcd0b0 & f87d6af2): Shannon intent entropy, 270/270 Language Constellation grammars, 3-ISA native codegen, Mercury lift, FormJEPA, and 5,393 6-kernel constants.",
+          "transcript": "First, every two hundred seventy grammar-measured languages across twelve thousand catalogued languages express the same one hundred thirteen constructs, which one lossless state-machine blueprint captures once. Second, from one checked blueprint, the engine emits matching high-level languages plus native sixty-four-bit machine code across Arm, x86, and open reduced-instruction processors with zero silent crashes. Third, sixty-four proof modules pass all six independent checkers while canonical world models and ninety-four-percent in-process standard libraries replay verified solutions in microjoules. Human requests carry wide ambiguity, and rewriting the same feature across server, browser, and systems languages introduces silent boundary bugs—like negative modulo differing between Python and C. Measuring 270 of 270 tree-sitter grammars across 12,117 catalogued languages in The Language Constellation confirms they repackage the same 113 computational constructs at varying syntactic-sugar ratios. Instead of sampling fresh statistical code on every ticket, the Reality Code Engine encodes intent once as a Form: typed relational state, declared events, a total pure transition, and a hash-chained event log. Existing code enters via verified lifting—including polyglot Rust, Python, and C call graphs and declarative Mercury modules lifted through a high-level intermediate oracle. From a single checked Form, deterministic projections replay identical observation traces across Rust, Python, JavaScript, and Scala. Going straight to silicon, our three-architecture native code generator emits 64-bit ARM64, x86-64, and open RISC-V RV64IM machine code equipped with common subexpression elimination, register allocation, and instruction-latency scheduling tiers. When new tasks arrive, gears run cheapest first: instant canonical table lookup, guarded rewrites, constraint search, and learned world-model proposals last. Non-collapse De Bruijn world models close 96 of 96 unseen specifications and 35 of 35 multi-function modules with zero escaped bugs, while 1,208 of 1,280 standard-library operations execute directly in process. Inside Linux bubblewrap sandboxes at commits f87d6af2 and 8efcd0b0, sixty-four completed Lean 4.36.0 proof modules—1,264 source declarations elaborating to 5,393 kernel theorem constants—pass all six independent paranoid proof checkers with zero unproven placeholders. Two thousand two hundred twenty-one conformance checks pass with zero failures at 49.04 millijoules per check and 15.44 joules across 62 example blueprints. This three-dimensional cutaway shows the crystalline state-machine core enclosed in a lossless verification shell and anchored by an append-only hash ring. Every emitted high-level language and native ARM64, x86-64, or RISC-V binary orbits as a checked mathematical projection that cannot drift silently from its specification. Scientific honesty means stating open boundaries upfront. Twelve newer Draft-0.9 theorem statements in Appendix F.9 remain unproved, totality covers the modeled Form transition rather than operating-system out-of-memory faults, neural repair rung F stays in observation mode above its two-percent cap, and all joules come from Apple M5 Max chip counters without a wall meter.",
           "cues": [
             {
               "start": 0.36,
-              "end": 4.106,
-              "text": "First, you write a program once as one clear blueprint,"
+              "end": 6.409,
+              "text": "First, every two hundred seventy grammar-measured languages across twelve thousand catalogued languages express"
             },
             {
-              "start": 4.106,
-              "end": 8.056,
-              "text": "and the computer generates matching code across languages."
+              "start": 6.409,
+              "end": 11.805,
+              "text": "the same one hundred thirteen constructs, which one lossless state-machine blueprint captures once."
             },
             {
-              "start": 8.616,
-              "end": 13.372,
-              "text": "Second, every possible input must have a declared outcome up front,"
+              "start": 11.968,
+              "end": 20.207,
+              "text": "Second, from one checked blueprint, the engine emits matching high-level languages plus native sixty-four-bit machine code across Arm,"
             },
             {
-              "start": 13.372,
-              "end": 16.708,
-              "text": "preventing hidden crashes before anything runs."
+              "start": 20.207,
+              "end": 24.511,
+              "text": "x86, and open reduced-instruction processors with zero silent crashes."
             },
             {
-              "start": 17.268,
-              "end": 21.996,
-              "text": "Third, every repair that passes the checker is saved and reused,"
+              "start": 24.675,
+              "end": 29.466,
+              "text": "Third, sixty-four proof modules pass all six independent checkers while canonical"
             },
             {
-              "start": 21.996,
-              "end": 24.581,
-              "text": "so you never pay twice for one fix."
+              "start": 29.466,
+              "end": 35.853,
+              "text": "world models and ninety-four-percent in-process standard libraries replay verified solutions in microjoules."
             },
             {
-              "start": 25.141,
-              "end": 30.042,
-              "text": "Ask a large language model to write code from scratch on every ticket and you"
+              "start": 36.017,
+              "end": 44.372,
+              "text": "Human requests carry wide ambiguity, and rewriting the same feature across server, browser, and systems languages introduces"
             },
             {
-              "start": 30.042,
-              "end": 36.025,
-              "text": "pay full energy to sample a fresh statistical guess each time—even though empirical studies of"
+              "start": 44.372,
+              "end": 53.064,
+              "text": "silent boundary bugs—like negative modulo differing between Python and C. Measuring 270 of 270 tree-sitter grammars across 12,117"
             },
             {
-              "start": 36.025,
-              "end": 42.899,
-              "text": "public repositories show roughly seventy percent of files are close clones of work already solved elsewhere."
+              "start": 53.064,
+              "end": 62.968,
+              "text": "catalogued languages in The Language Constellation confirms they repackage the same 113 computational constructs at varying syntactic-sugar ratios."
             },
             {
-              "start": 43.459,
-              "end": 51.589,
-              "text": "Human requests carry wide ambiguity, yet every processor ultimately executes simple loads, stores, arithmetic,"
+              "start": 63.132,
+              "end": 69.445,
+              "text": "Instead of sampling fresh statistical code on every ticket, the Reality Code Engine encodes intent once as a"
             },
             {
-              "start": 51.589,
-              "end": 59.646,
-              "text": "and jumps. Translating intent across hundreds of surface languages injects silent mismatches at the seams—for"
+              "start": 69.445,
+              "end": 76.81,
+              "text": "Form: typed relational state, declared events, a total pure transition, and a hash-chained event log. Existing code enters via"
             },
             {
-              "start": 59.646,
-              "end": 66.15,
-              "text": "instance, negative three modulo two equals positive one in Python yet negative one in C."
+              "start": 76.81,
+              "end": 85.461,
+              "text": "verified lifting—including polyglot Rust, Python, and C call graphs and declarative Mercury modules lifted through a high-level intermediate oracle."
             },
             {
-              "start": 66.71,
-              "end": 75.239,
-              "text": "The Reality Code Engine replaces that leaky translation funnel with four steps. First, author intent once as"
+              "start": 85.625,
+              "end": 93.702,
+              "text": "From a single checked Form, deterministic projections replay identical observation traces across Rust, Python, JavaScript,"
             },
             {
-              "start": 75.239,
-              "end": 83.61,
-              "text": "a lossless state machine called a Form, carrying states, events, and an append-only step log. Second, pass"
+              "start": 93.702,
+              "end": 101.249,
+              "text": "and Scala. Going straight to silicon, our three-architecture native code generator emits 64-bit ARM64, x86-64, and"
             },
             {
-              "start": 83.61,
-              "end": 94.587,
-              "text": "grammar, type, ownership, and mutation checks. Third, emit byte-matching Rust, Python, JavaScript, and Scala. Fourth, store accepted fixes."
+              "start": 101.249,
+              "end": 110.65,
+              "text": "open RISC-V RV64IM machine code equipped with common subexpression elimination, register allocation, and instruction-latency scheduling tiers."
             },
             {
-              "start": 95.147,
-              "end": 102.203,
-              "text": "By construction, every input must either step cleanly to a declared state or record an explicit"
+              "start": 110.814,
+              "end": 119.425,
+              "text": "When new tasks arrive, gears run cheapest first: instant canonical table lookup, guarded rewrites, constraint search, and"
             },
             {
-              "start": 102.203,
-              "end": 110.669,
-              "text": "kept step—eliminating undefined crashes. When solving or repairing tasks, mechanisms run in strict order of energy"
+              "start": 119.425,
+              "end": 127.608,
+              "text": "learned world-model proposals last. Non-collapse De Bruijn world models close 96 of 96 unseen specifications and 35"
             },
             {
-              "start": 110.669,
-              "end": 119.21,
-              "text": "cost: microsecond lookup first, guarded rewrite rules second, constraint search third, and neural models only last."
+              "start": 127.608,
+              "end": 136.859,
+              "text": "of 35 multi-function modules with zero escaped bugs, while 1,208 of 1,280 standard-library operations execute directly in process."
             },
             {
-              "start": 119.77,
-              "end": 127.991,
-              "text": "Our three-dimensional polyhedron illustrates one checked state-machine core anchored by a hash-chained event log. Rather than"
+              "start": 137.023,
+              "end": 149.819,
+              "text": "Inside Linux bubblewrap sandboxes at commits f87d6af2 and 8efcd0b0, sixty-four completed Lean 4.36.0 proof modules—1,264 source declarations elaborating"
             },
             {
-              "start": 127.991,
-              "end": 135.093,
-              "text": "maintaining four separate codebases that drift from their comments and from one another over years of edits,"
+              "start": 149.819,
+              "end": 161.605,
+              "text": "to 5,393 kernel theorem constants—pass all six independent paranoid proof checkers with zero unproven placeholders. Two thousand two hundred"
             },
             {
-              "start": 135.093,
-              "end": 142.919,
-              "text": "every target runtime is a verified mathematical projection of one master blueprint that replays identical event traces."
+              "start": 161.605,
+              "end": 172.633,
+              "text": "twenty-one conformance checks pass with zero failures at 49.04 millijoules per check and 15.44 joules across 62 example blueprints."
             },
             {
-              "start": 143.479,
-              "end": 153.734,
-              "text": "At public commit one-seven-six-two-f-b-four-b, the Lean 4 audit verifies five thousand five hundred thirty-seven theorem constants across sixty-four"
+              "start": 172.797,
+              "end": 180.009,
+              "text": "This three-dimensional cutaway shows the crystalline state-machine core enclosed in a lossless verification shell and"
             },
             {
-              "start": 153.734,
-              "end": 163.573,
-              "text": "modules with zero unproven placeholders. Two thousand two hundred twenty-one conformance checks and eight hundred thirty-seven Rust unit tests"
+              "start": 180.009,
+              "end": 186.174,
+              "text": "anchored by an append-only hash ring. Every emitted high-level language and native ARM64, x86-64, or"
             },
             {
-              "start": 163.573,
-              "end": 172.996,
-              "text": "pass with zero failures, costing forty-nine millijoules per check and fifteen point four joules across all sixty-two example blueprints."
+              "start": 186.174,
+              "end": 192.832,
+              "text": "RISC-V binary orbits as a checked mathematical projection that cannot drift silently from its specification."
             },
             {
-              "start": 173.556,
-              "end": 182.596,
-              "text": "Every open boundary is stated plainly: twelve newer draft-zero-point-nine theorems remain unproved, no production optimizing compiler"
+              "start": 192.995,
+              "end": 202.115,
+              "text": "Scientific honesty means stating open boundaries upfront. Twelve newer Draft-0.9 theorem statements in Appendix F.9 remain unproved, totality"
             },
             {
-              "start": 182.596,
-              "end": 189.801,
-              "text": "ships yet, outside stochastic repairs reached two point five percent above their two percent promotion cap"
+              "start": 202.115,
+              "end": 210.652,
+              "text": "covers the modeled Form transition rather than operating-system out-of-memory faults, neural repair rung F stays in observation mode"
             },
             {
-              "start": 189.801,
-              "end": 196.734,
-              "text": "and remained in observation mode, and all energy figures come from chip counters without a wall meter."
+              "start": 210.652,
+              "end": 217.12,
+              "text": "above its two-percent cap, and all joules come from Apple M5 Max chip counters without a wall meter."
             }
           ]
         }
@@ -7232,307 +8030,367 @@
       "narrator_name": "Bobby",
       "narrator_profile": "Commanding Baritone · African American English",
       "plain_bullets": [
-        "Modern computers stack many separate software layers, and today's AI agents are bolted on top without changing the floor underneath.",
-        "None of those underlying layers asks, before an agent acts, how much energy the action will spend or whether it fits.",
-        "A machine built for agents must meter energy honestly, grant strict budgets, and refuse any action that breaks its limit."
+        "Instead of bolting AI agents onto legacy kernels, twenty-six isolated user domains and three virtual machines run atop a mathematically checked microkernel with zero kernel-mode drivers.",
+        "Every driver, network parser, and signature check stays unprivileged in user space while live four-core microcontroller silicon and dual neural accelerators enforce hardware quorum.",
+        "Before any action commits, fifty-five formal proofs, post-quantum cryptographic seals, and seventy-eight-thousand-pair budget checks refuse uncertified or over-budget work."
       ],
-      "headline_metric": "310 Passing Rust Tests · 78,400 Provenance Checks",
+      "headline_metric": "26-PD / 3-VM seL4 (0 Ring-0 LoC) · DK-E7 Quorum · 55 Proofs",
       "epistemic_tags": [
         "T",
         "E",
         "S"
       ],
-      "energy_tier": "Verified Software + Model",
-      "energy_disclosure": "Verified software tests and analytical models; no bare-metal power meter used.",
+      "energy_tier": "Hardware Bench Quorum + OS Spine",
+      "energy_disclosure": "Signed Provenance · Self-Checked (Horizon H56 @ d744028 / 87b3a52). Live Alif Ensemble DK-E7 hardware quorum, 310-test Rust spine (78,400 pairs), and 55 Lean 4.36.0 proofs; core OS repo private.",
       "cutaway_3d": "05_mei_jcp_sovereign_tag",
       "poster_url": "/media/tv/posters/jouleos-poster.jpg",
       "tiers": {
         "15s": {
           "video_url": "/media/tv/films/jouleos-15s.mp4",
           "vtt_url": "/media/tv/captions/jouleos-15s.vtt",
-          "duration_s": 21.77,
-          "bytes": 1170295,
-          "sha256": "0d7aada77251749cf6b1a793be68ee8cebd8d2acc75d49acc422f6b1f0e8b7c4",
-          "hook": "Today's operating systems schedule clock slices, not energy—so we mapped what an agent machine must require and tested its core rules in Rust.",
-          "transcript": "First, today's computers stack many separate layers, and AI agents are bolted on top unchanged. Second, none of those layers asks beforehand how much energy an agent's action will actually spend. Third, an agent machine must measure energy, enforce strict budgets, and refuse actions that break them.",
+          "duration_s": 31.88,
+          "bytes": 3765076,
+          "sha256": "8df4a66ec49e76c710e7fd81eaabac619bce2b9d2003ecbf61473a5979616522",
+          "hook": "Three plain-language takeaways on JouleOS (Horizon H56 @ d744028): 26-PD + 3-VM seL4 with 0 Ring-0 driver code, live Alif DK-E7 hardware quorum, and post-quantum + 55 Lean proofs.",
+          "transcript": "First, instead of bolting AI agents onto legacy kernels, twenty-six isolated user domains and three virtual machines run atop a mathematically checked microkernel with zero kernel-mode drivers. Second, every driver, network parser, and signature check stays unprivileged in user space while live four-core microcontroller silicon and dual neural accelerators enforce hardware quorum. Third, before any action commits, fifty-five formal proofs, post-quantum cryptographic seals, and seventy-eight-thousand-pair budget checks refuse uncertified or over-budget work.",
           "cues": [
             {
               "start": 0.24,
-              "end": 7.021,
-              "text": "First, today's computers stack many separate layers, and AI agents are bolted on top unchanged."
+              "end": 3.36,
+              "text": "First, instead of bolting AI agents onto legacy kernels,"
             },
             {
-              "start": 7.381,
-              "end": 13.838,
-              "text": "Second, none of those layers asks beforehand how much energy an agent's action will actually spend."
+              "start": 3.36,
+              "end": 10.936,
+              "text": "twenty-six isolated user domains and three virtual machines run atop a mathematically checked microkernel with zero kernel-mode drivers."
             },
             {
-              "start": 14.198,
-              "end": 21.332,
-              "text": "Third, an agent machine must measure energy, enforce strict budgets, and refuse actions that break them."
+              "start": 11.115,
+              "end": 15.694,
+              "text": "Second, every driver, network parser, and signature check stays unprivileged in user"
+            },
+            {
+              "start": 15.694,
+              "end": 21.364,
+              "text": "space while live four-core microcontroller silicon and dual neural accelerators enforce hardware quorum."
+            },
+            {
+              "start": 21.542,
+              "end": 26.724,
+              "text": "Third, before any action commits, fifty-five formal proofs, post-quantum cryptographic seals,"
+            },
+            {
+              "start": 26.724,
+              "end": 31.46,
+              "text": "and seventy-eight-thousand-pair budget checks refuse uncertified or over-budget work."
             }
           ]
         },
         "45s": {
           "video_url": "/media/tv/films/jouleos-45s.mp4",
           "vtt_url": "/media/tv/captions/jouleos-45s.vtt",
-          "duration_s": 46.2,
-          "bytes": 2265754,
-          "sha256": "0b60c95d0ee76f089bfcb36110dd9f75a1dd2d449ad6c403f5881bad69868b9d",
-          "hook": "Why wrapping safety tools around 1970s operating systems leaves AI agents energy-blind, and what a budget-native machine requires.",
-          "transcript": "First, today's computers stack many separate layers, and AI agents are bolted on top unchanged. Second, none of those layers asks beforehand how much energy an agent's action will actually spend. Third, an agent machine must measure energy, enforce strict budgets, and refuse actions that break them. Wrapping a new policy sandbox around a fifty-year-old kernel is like putting a turnstile in front of an unmetered power plant. Counting milliseconds or instructions treats idle waiting and a full GPU burst as identical. The Search for Joule Operating System sets ten checkable architectural rules and verifies a three-hundred-ten-test Rust reference spine that reserves budgets before actions run.",
+          "duration_s": 76.55,
+          "bytes": 7129249,
+          "sha256": "d03a387a518a27db0a57197add972b09958a36c18dda8d866a63c6c4a1ede194",
+          "hook": "Inside JouleOS Horizon H56 (@ d744028 / 87b3a52): 26-PD + 3-VM seL4 with zero Ring-0 drivers, live Alif Ensemble DK-E7 dual Ethos-U55 + J28 DWMAC quorum, and post-quantum seals.",
+          "transcript": "First, instead of bolting AI agents onto legacy kernels, twenty-six isolated user domains and three virtual machines run atop a mathematically checked microkernel with zero kernel-mode drivers. Second, every driver, network parser, and signature check stays unprivileged in user space while live four-core microcontroller silicon and dual neural accelerators enforce hardware quorum. Third, before any action commits, fifty-five formal proofs, post-quantum cryptographic seals, and seventy-eight-thousand-pair budget checks refuse uncertified or over-budget work. At Horizon H56 commits d744028 and 87b3a52, twenty-six protection domains and three virtual machines run on the seL4 hypervisor with zero lines of driver, transport security, JSON, or signature code in Ring 0. On live Alif Ensemble DK-E7 silicon, four processor cores, dual Ethos-U55 neural accelerators, and bidirectional J28 DWMAC Ethernet enforce hardware quorum. VirtIO 1.2 MultiPort channels pair with post-quantum ML-KEM-512, ML-DSA-44, stateless hash signatures, and NIST SP 800-232 Ascon encryption across fifty-five Lean 4.36.0 theorems and 78,400 Rust provenance-lattice checks under Signed Provenance, Self-Checked.",
           "cues": [
             {
               "start": 0.28,
-              "end": 7.061,
-              "text": "First, today's computers stack many separate layers, and AI agents are bolted on top unchanged."
+              "end": 3.313,
+              "text": "First, instead of bolting AI agents onto legacy kernels,"
             },
             {
-              "start": 7.501,
-              "end": 13.958,
-              "text": "Second, none of those layers asks beforehand how much energy an agent's action will actually spend."
+              "start": 3.313,
+              "end": 10.678,
+              "text": "twenty-six isolated user domains and three virtual machines run atop a mathematically checked microkernel with zero kernel-mode drivers."
             },
             {
-              "start": 14.398,
-              "end": 21.294,
-              "text": "Third, an agent machine must measure energy, enforce strict budgets, and refuse actions that break them."
+              "start": 10.838,
+              "end": 15.286,
+              "text": "Second, every driver, network parser, and signature check stays unprivileged in user"
             },
             {
-              "start": 21.734,
-              "end": 25.81,
-              "text": "Wrapping a new policy sandbox around a fifty-year-old kernel is like"
+              "start": 15.286,
+              "end": 20.793,
+              "text": "space while live four-core microcontroller silicon and dual neural accelerators enforce hardware quorum."
             },
             {
-              "start": 25.81,
-              "end": 30.546,
-              "text": "putting a turnstile in front of an unmetered power plant. Counting milliseconds"
+              "start": 20.953,
+              "end": 25.991,
+              "text": "Third, before any action commits, fifty-five formal proofs, post-quantum cryptographic seals,"
             },
             {
-              "start": 30.546,
-              "end": 34.742,
-              "text": "or instructions treats idle waiting and a full GPU burst as identical."
+              "start": 25.991,
+              "end": 30.595,
+              "text": "and seventy-eight-thousand-pair budget checks refuse uncertified or over-budget work."
             },
             {
-              "start": 35.182,
-              "end": 39.948,
-              "text": "The Search for Joule Operating System sets ten checkable architectural rules and"
+              "start": 30.755,
+              "end": 38.899,
+              "text": "At Horizon H56 commits d744028 and 87b3a52, twenty-six protection domains and three virtual machines run on the seL4"
             },
             {
-              "start": 39.948,
-              "end": 45.668,
-              "text": "verifies a three-hundred-ten-test Rust reference spine that reserves budgets before actions run."
+              "start": 38.899,
+              "end": 46.271,
+              "text": "hypervisor with zero lines of driver, transport security, JSON, or signature code in Ring 0. On live Alif"
+            },
+            {
+              "start": 46.271,
+              "end": 56.311,
+              "text": "Ensemble DK-E7 silicon, four processor cores, dual Ethos-U55 neural accelerators, and bidirectional J28 DWMAC Ethernet enforce hardware quorum."
+            },
+            {
+              "start": 56.471,
+              "end": 64.2,
+              "text": "VirtIO 1.2 MultiPort channels pair with post-quantum ML-KEM-512, ML-DSA-44, stateless hash signatures,"
+            },
+            {
+              "start": 64.2,
+              "end": 76.022,
+              "text": "and NIST SP 800-232 Ascon encryption across fifty-five Lean 4.36.0 theorems and 78,400 Rust provenance-lattice checks under Signed Provenance, Self-Checked."
             }
           ]
         },
         "90s": {
           "video_url": "/media/tv/films/jouleos-90s.mp4",
           "vtt_url": "/media/tv/captions/jouleos-90s.vtt",
-          "duration_s": 87.33,
-          "bytes": 3709997,
-          "sha256": "e201b50932f95c352f033590cc4b3d368467862f53b61fcb2d8f5684b6deb913",
-          "hook": "Walking the ten-layer computer stack from silicon to screen, defining four energy-governance contracts, and auditing 78,400 provenance pairs.",
-          "transcript": "First, today's computers stack many separate layers, and AI agents are bolted on top unchanged. Second, none of those layers asks beforehand how much energy an agent's action will actually spend. Third, an agent machine must measure energy, enforce strict budgets, and refuse actions that break them. Modern agent sandboxes jail file access or count virtual instructions, yet elevated commands still escape onto the host kernel, and one virtual instruction spends wildly different physical energy depending on memory traffic, cache misses, and chip frequency. Our review maps ten distinct jobs from bare silicon up to the human screen. It specifies a schedule that tries cheap deterministic checks before language models, signed energy grants that only shrink when delegated to sub-tasks, and tool outputs treated strictly as passive untrusted data. Our reference Rust spine passes all three hundred ten conformance tests for crash-safe two-phase energy holds and signed binary receipts, while proving exhaustively across seventy-eight thousand four hundred pairs that software estimates can never masquerade as physical hardware measurements. By separating verified software checks from unverified bare-metal kernel claims, this design guide gives systems engineers a concrete, checkable blueprint for building agent machines governed by energy law.",
+          "duration_s": 117.88,
+          "bytes": 10816248,
+          "sha256": "f3de584d7ca9df6279379711b2967228aa038e0ecefd64d5120ff906d0f31a54",
+          "hook": "Full JouleOS architectural & Horizon H56 briefing (@ d744028 / 87b3a52): 10-rung stack review, 26-PD/3-VM seL4 (0 Ring-0 drivers), Alif DK-E7 quorum, post-quantum seals, and 55 Lean proofs.",
+          "transcript": "First, instead of bolting AI agents onto legacy kernels, twenty-six isolated user domains and three virtual machines run atop a mathematically checked microkernel with zero kernel-mode drivers. Second, every driver, network parser, and signature check stays unprivileged in user space while live four-core microcontroller silicon and dual neural accelerators enforce hardware quorum. Third, before any action commits, fifty-five formal proofs, post-quantum cryptographic seals, and seventy-eight-thousand-pair budget checks refuse uncertified or over-budget work. Wrapping policy sandboxes around legacy kernels leaves millions of lines of drivers and parsers in privileged Ring 0 and never gates actions on energy budgets. Horizon H56 partitions twenty-six user-space protection domains and three virtual machines over the seL4 separation hypervisor, moving every device driver, TLS stack, JSON parser, and signature verifier into unprivileged Ring 3. Across VirtIO 1.2 MultiPort channels and live Alif Ensemble DK-E7 hardware, four heterogeneous processor cores coordinate with dual Vela-compiled Ethos-U55 micro-neural accelerators and bidirectional J28 DWMAC Ethernet frames—treating tool outputs strictly as untrusted data and requiring two-phase budget holds before actuation. Every capability grant and settlement seals under post-quantum ML-KEM-512 key encapsulation, ML-DSA-44 and SLH-DSA-SHA3-128 signatures, and Ascon SP 800-232 authenticated encryption. Fifty-five Lean 4.36.0 theorems and 310 public Rust tests across 78,400 provenance pairs ensure software estimates never masquerade as physical shunt joules. We keep architectural review and product claims strictly separated: the 310-test Rust spine and 55 Lean proofs are self-checked, while the core JouleOS source tree remains private and aspirational corpus ratios are never claimed as external Linux wattmeter benchmarks.",
           "cues": [
             {
               "start": 0.32,
-              "end": 7.101,
-              "text": "First, today's computers stack many separate layers, and AI agents are bolted on top unchanged."
+              "end": 3.514,
+              "text": "First, instead of bolting AI agents onto legacy kernels,"
             },
             {
-              "start": 7.601,
-              "end": 14.058,
-              "text": "Second, none of those layers asks beforehand how much energy an agent's action will actually spend."
+              "start": 3.514,
+              "end": 11.272,
+              "text": "twenty-six isolated user domains and three virtual machines run atop a mathematically checked microkernel with zero kernel-mode drivers."
             },
             {
-              "start": 14.558,
-              "end": 21.454,
-              "text": "Third, an agent machine must measure energy, enforce strict budgets, and refuse actions that break them."
+              "start": 11.434,
+              "end": 16.129,
+              "text": "Second, every driver, network parser, and signature check stays unprivileged in user"
             },
             {
-              "start": 21.954,
-              "end": 27.146,
-              "text": "Modern agent sandboxes jail file access or count virtual instructions, yet elevated"
+              "start": 16.129,
+              "end": 21.942,
+              "text": "space while live four-core microcontroller silicon and dual neural accelerators enforce hardware quorum."
             },
             {
-              "start": 27.146,
-              "end": 32.024,
-              "text": "commands still escape onto the host kernel, and one virtual instruction spends"
+              "start": 22.104,
+              "end": 27.414,
+              "text": "Third, before any action commits, fifty-five formal proofs, post-quantum cryptographic seals,"
             },
             {
-              "start": 32.024,
-              "end": 37.966,
-              "text": "wildly different physical energy depending on memory traffic, cache misses, and chip frequency."
+              "start": 27.414,
+              "end": 32.267,
+              "text": "and seventy-eight-thousand-pair budget checks refuse uncertified or over-budget work."
             },
             {
-              "start": 38.466,
-              "end": 43.381,
-              "text": "Our review maps ten distinct jobs from bare silicon up to the human screen. It"
+              "start": 32.429,
+              "end": 39.311,
+              "text": "Wrapping policy sandboxes around legacy kernels leaves millions of lines of drivers and parsers in privileged Ring 0"
             },
             {
-              "start": 43.381,
-              "end": 50.186,
-              "text": "specifies a schedule that tries cheap deterministic checks before language models, signed energy grants that"
+              "start": 39.311,
+              "end": 47.499,
+              "text": "and never gates actions on energy budgets. Horizon H56 partitions twenty-six user-space protection domains and three virtual machines over"
             },
             {
-              "start": 50.186,
-              "end": 56.55,
-              "text": "only shrink when delegated to sub-tasks, and tool outputs treated strictly as passive untrusted data."
+              "start": 47.499,
+              "end": 55.33,
+              "text": "the seL4 separation hypervisor, moving every device driver, TLS stack, JSON parser, and signature verifier into unprivileged Ring 3."
             },
             {
-              "start": 57.05,
-              "end": 61.979,
-              "text": "Our reference Rust spine passes all three hundred ten conformance tests for crash-safe"
+              "start": 55.492,
+              "end": 61.419,
+              "text": "Across VirtIO 1.2 MultiPort channels and live Alif Ensemble DK-E7 hardware, four heterogeneous"
             },
             {
-              "start": 61.979,
-              "end": 68.112,
-              "text": "two-phase energy holds and signed binary receipts, while proving exhaustively across seventy-eight thousand"
+              "start": 61.419,
+              "end": 69.174,
+              "text": "processor cores coordinate with dual Vela-compiled Ethos-U55 micro-neural accelerators and bidirectional J28 DWMAC Ethernet"
             },
             {
-              "start": 68.112,
-              "end": 73.728,
-              "text": "four hundred pairs that software estimates can never masquerade as physical hardware measurements."
+              "start": 69.174,
+              "end": 76.11,
+              "text": "frames—treating tool outputs strictly as untrusted data and requiring two-phase budget holds before actuation."
             },
             {
-              "start": 74.228,
-              "end": 79.083,
-              "text": "By separating verified software checks from unverified bare-metal kernel claims,"
+              "start": 76.272,
+              "end": 85.808,
+              "text": "Every capability grant and settlement seals under post-quantum ML-KEM-512 key encapsulation, ML-DSA-44 and SLH-DSA-SHA3-128"
             },
             {
-              "start": 79.083,
-              "end": 86.669,
-              "text": "this design guide gives systems engineers a concrete, checkable blueprint for building agent machines governed by energy law."
+              "start": 85.808,
+              "end": 93.948,
+              "text": "signatures, and Ascon SP 800-232 authenticated encryption. Fifty-five Lean 4.36.0 theorems and 310 public"
+            },
+            {
+              "start": 93.948,
+              "end": 102.475,
+              "text": "Rust tests across 78,400 provenance pairs ensure software estimates never masquerade as physical shunt joules."
+            },
+            {
+              "start": 102.637,
+              "end": 107.64,
+              "text": "We keep architectural review and product claims strictly separated: the 310-test Rust spine"
+            },
+            {
+              "start": 107.64,
+              "end": 111.983,
+              "text": "and 55 Lean proofs are self-checked, while the core JouleOS source tree remains"
+            },
+            {
+              "start": 111.983,
+              "end": 117.26,
+              "text": "private and aspirational corpus ratios are never claimed as external Linux wattmeter benchmarks."
             }
           ]
         },
         "180s": {
           "video_url": "/media/tv/films/jouleos-180s.mp4",
           "vtt_url": "/media/tv/captions/jouleos-180s.vtt",
-          "duration_s": 187.57,
-          "bytes": 7848579,
-          "sha256": "1a4fd0cf71e38c4c59427f3e9f2c6520fc00b5b1b93a494ba71b46b366b69eac",
-          "hook": "A three-minute architectural review of how today's operating systems work, why they fail autonomous agents on energy, and how a verified Rust spine enforces joule law.",
-          "transcript": "First, today's computers stack many separate layers, and AI agents are bolted on top unchanged. Second, none of those layers asks beforehand how much energy an agent's action will actually spend. Third, an agent machine must measure energy, enforce strict budgets, and refuse actions that break them. New agent-safety platforms add sandboxes, external watchdogs, and policy wrappers on top of Linux, macOS, or Windows kernels. That engineering solves real file and network containment problems, yet it treats the underlying process model as permanently fixed—where an agent remains an ordinary guest program and no kernel gates commits on certified energy bounds. Before naming any commercial product, our study teaches the ten-step stack from bare silicon, chip, board, and firmware through instruction sets, hardware abstraction, kernels, compilers, and programs right up to the human interface. Even formally verified microkernels prove functional C code correctness while saying nothing at all about joules or power limits. Closing that architectural gap requires four linked open contracts: an energy-oriented schedule ordered cheapest operator first rather than billed in tokens, narrowing capability-and-joule grants checked outside the AI model, transactional commits bounded by preconditions, postconditions, invariants, and joule ceilings, and an eight-step isolation ladder carrying honest hardware or estimator meter tags. Even built-in processor energy counters on modern chips are partly mathematical models rather than inline wire shunts, missing operand-level variations. Our monotone lattice algebra tests all seventy-eight thousand four hundred pairs of sensor boundaries and attribution rules so combining a hardware shunt with an estimate always preserves the weaker label. In our three-dimensional stack view, authorization runs strictly outside the language model, and every tool response arrives tagged as untrusted passive data rather than executable instructions so poisoned prompts cannot hijack control. Before any actuation begins, the runtime reserves a crash-safe energy hold and settles a hash-chained cryptographic receipt afterward. Across seven Rust workspace crates, three hundred ten automated conformance tests verify deterministic binary encoding without floating-point ambiguity, reject revoked, duplicate, or over-budget calls, replay exact ledger balances after simulated power loss, and automatically drop net energy splits whenever host idle power drifts past five percent. This white paper is written as an honest architectural review and requirement guide, never an inflated product pitch. Ratios cited from the private Joule Operating System repository—such as hundred-thousand-fold corpus efficiency claims—are explicitly flagged as unverified project claims rather than measurements, and bare-metal external power metering remains unset.",
+          "duration_s": 200.92,
+          "bytes": 18008975,
+          "sha256": "dde808f673766964804424ef414202cf8fc80c3a391c372c9e2acc2ac8607190",
+          "hook": "Three-minute architectural review of The Search for JouleOS & Horizon H56 (@ d744028 / 87b3a52): 6 stack contracts, 26-PD/3-VM seL4, Alif DK-E7 dual Ethos-U55 quorum, post-quantum crypto, and 55 Lean proofs.",
+          "transcript": "First, instead of bolting AI agents onto legacy kernels, twenty-six isolated user domains and three virtual machines run atop a mathematically checked microkernel with zero kernel-mode drivers. Second, every driver, network parser, and signature check stays unprivileged in user space while live four-core microcontroller silicon and dual neural accelerators enforce hardware quorum. Third, before any action commits, fifty-five formal proofs, post-quantum cryptographic seals, and seventy-eight-thousand-pair budget checks refuse uncertified or over-budget work. Modern agent sandboxes jail files or count virtual instructions while treating the underlying host kernel as unchangeable. Walking the ten-step stack from bare silicon up to the human screen reduces operating-system confusion to six distinct contracts—and shows that no mainstream kernel gates irreversible commits on a certified result inside a bounded energy grant. At Horizon H56 commits d744028 and 87b3a52, the hypervisor architecture hosts twenty-six isolated protection domains and three virtual machines atop seL4 with zero lines of device driver, TLS, JSON, or digital-signature code inside Ring 0. High-throughput inter-domain channels run over VirtIO 1.2 MultiPort rings in unprivileged Ring 3, shrinking the privileged computing base to capability and scheduling primitives alone. On live Alif Ensemble DK-E7 embedded silicon, four heterogeneous Arm cores orchestrate dual Ethos-U55 neural processors compiled via Vela alongside bidirectional J28 DWMAC Ethernet quorum links. Cheapest-first scheduling tries deterministic checks and tiny local operators before escalating, while tool responses arrive tagged strictly as passive data so prompt injection cannot seize control flow. Long-lived sovereign devices require quantum-resistant attestation. Capability grants, crash-safe write-ahead holds, and deterministic binary receipts integrate ML-KEM-512 key establishment, ML-DSA-44 lattice signatures, stateless SLH-DSA-SHA3-128 anchors, and lightweight NIST SP 800-232 Ascon authenticated encryption—denying any revoked, duplicate, or over-budget actuation before side effects occur. Fifty-five machine-checked Lean 4.36.0 theorems formalize capability narrowing, two-phase conservation, and isolation invariants. In parallel, 310 automated tests in our public seven-crate Rust spine verify all 280 by 280—78,400—provenance-lattice state pairs so modeled processor counters or analytical estimates can never silently upgrade into physical shunt readings. This three-dimensional hardware cutaway shows the emerald zero-driver Ring-0 separation core beneath a translucent isolation shield, flanked by dual cyan neural accelerator blocks, four-core quorum buses, and an amber post-quantum receipt vault. Every claim carries explicit provenance boundaries: the ten-step stack guide, 310-test Rust reference spine, and Horizon H56 formal and DK-E7 hardware quorum receipts carry Signed Provenance, Self-Checked—not externally peer-reviewed—while the core JouleOS tree remains private and internal README efficiency aspirations are explicitly separated from hardware wattmeter measurements.",
           "cues": [
             {
               "start": 0.36,
-              "end": 7.141,
-              "text": "First, today's computers stack many separate layers, and AI agents are bolted on top unchanged."
+              "end": 3.656,
+              "text": "First, instead of bolting AI agents onto legacy kernels,"
             },
             {
-              "start": 7.701,
-              "end": 14.158,
-              "text": "Second, none of those layers asks beforehand how much energy an agent's action will actually spend."
+              "start": 3.656,
+              "end": 11.66,
+              "text": "twenty-six isolated user domains and three virtual machines run atop a mathematically checked microkernel with zero kernel-mode drivers."
             },
             {
-              "start": 14.718,
-              "end": 21.614,
-              "text": "Third, an agent machine must measure energy, enforce strict budgets, and refuse actions that break them."
+              "start": 12.2,
+              "end": 17.04,
+              "text": "Second, every driver, network parser, and signature check stays unprivileged in user"
             },
             {
-              "start": 22.174,
-              "end": 29.683,
-              "text": "New agent-safety platforms add sandboxes, external watchdogs, and policy wrappers on top of Linux, macOS, or Windows"
+              "start": 17.04,
+              "end": 23.033,
+              "text": "space while live four-core microcontroller silicon and dual neural accelerators enforce hardware quorum."
             },
             {
-              "start": 29.683,
-              "end": 37.58,
-              "text": "kernels. That engineering solves real file and network containment problems, yet it treats the underlying process model as"
+              "start": 23.573,
+              "end": 29.054,
+              "text": "Third, before any action commits, fifty-five formal proofs, post-quantum cryptographic seals,"
             },
             {
-              "start": 37.58,
-              "end": 45.477,
-              "text": "permanently fixed—where an agent remains an ordinary guest program and no kernel gates commits on certified energy bounds."
+              "start": 29.054,
+              "end": 34.064,
+              "text": "and seventy-eight-thousand-pair budget checks refuse uncertified or over-budget work."
             },
             {
-              "start": 46.037,
-              "end": 52.918,
-              "text": "Before naming any commercial product, our study teaches the ten-step stack from bare silicon, chip, board, and"
+              "start": 34.604,
+              "end": 41.168,
+              "text": "Modern agent sandboxes jail files or count virtual instructions while treating the underlying host kernel as unchangeable."
             },
             {
-              "start": 52.918,
-              "end": 60.863,
-              "text": "firmware through instruction sets, hardware abstraction, kernels, compilers, and programs right up to the human interface. Even"
+              "start": 41.168,
+              "end": 47.516,
+              "text": "Walking the ten-step stack from bare silicon up to the human screen reduces operating-system confusion to six distinct"
             },
             {
-              "start": 60.863,
-              "end": 68.62,
-              "text": "formally verified microkernels prove functional C code correctness while saying nothing at all about joules or power limits."
+              "start": 47.516,
+              "end": 54.242,
+              "text": "contracts—and shows that no mainstream kernel gates irreversible commits on a certified result inside a bounded energy grant."
             },
             {
-              "start": 69.18,
-              "end": 77.96,
-              "text": "Closing that architectural gap requires four linked open contracts: an energy-oriented schedule ordered cheapest operator first rather"
+              "start": 54.782,
+              "end": 64.505,
+              "text": "At Horizon H56 commits d744028 and 87b3a52, the hypervisor architecture hosts twenty-six isolated protection domains and three virtual machines"
             },
             {
-              "start": 77.96,
-              "end": 87.002,
-              "text": "than billed in tokens, narrowing capability-and-joule grants checked outside the AI model, transactional commits bounded by preconditions,"
+              "start": 64.505,
+              "end": 73.82,
+              "text": "atop seL4 with zero lines of device driver, TLS, JSON, or digital-signature code inside Ring 0. High-throughput inter-domain channels run"
             },
             {
-              "start": 87.002,
-              "end": 95.651,
-              "text": "postconditions, invariants, and joule ceilings, and an eight-step isolation ladder carrying honest hardware or estimator meter tags."
+              "start": 73.82,
+              "end": 83.476,
+              "text": "over VirtIO 1.2 MultiPort rings in unprivileged Ring 3, shrinking the privileged computing base to capability and scheduling primitives alone."
             },
             {
-              "start": 96.211,
-              "end": 102.687,
-              "text": "Even built-in processor energy counters on modern chips are partly mathematical models rather than inline wire"
+              "start": 84.016,
+              "end": 91.822,
+              "text": "On live Alif Ensemble DK-E7 embedded silicon, four heterogeneous Arm cores orchestrate dual Ethos-U55 neural processors compiled"
             },
             {
-              "start": 102.687,
-              "end": 110.457,
-              "text": "shunts, missing operand-level variations. Our monotone lattice algebra tests all seventy-eight thousand four hundred pairs of sensor"
+              "start": 91.822,
+              "end": 100.544,
+              "text": "via Vela alongside bidirectional J28 DWMAC Ethernet quorum links. Cheapest-first scheduling tries deterministic checks and tiny local operators"
             },
             {
-              "start": 110.457,
-              "end": 117.168,
-              "text": "boundaries and attribution rules so combining a hardware shunt with an estimate always preserves the weaker label."
+              "start": 100.544,
+              "end": 108.167,
+              "text": "before escalating, while tool responses arrive tagged strictly as passive data so prompt injection cannot seize control flow."
             },
             {
-              "start": 117.728,
-              "end": 124.971,
-              "text": "In our three-dimensional stack view, authorization runs strictly outside the language model, and every tool response"
+              "start": 108.707,
+              "end": 118.847,
+              "text": "Long-lived sovereign devices require quantum-resistant attestation. Capability grants, crash-safe write-ahead holds, and deterministic binary"
             },
             {
-              "start": 124.971,
-              "end": 132.839,
-              "text": "arrives tagged as untrusted passive data rather than executable instructions so poisoned prompts cannot hijack control. Before"
+              "start": 118.847,
+              "end": 128.556,
+              "text": "receipts integrate ML-KEM-512 key establishment, ML-DSA-44 lattice signatures, stateless SLH-DSA-SHA3-128 anchors, and lightweight NIST"
             },
             {
-              "start": 132.839,
-              "end": 140.769,
-              "text": "any actuation begins, the runtime reserves a crash-safe energy hold and settles a hash-chained cryptographic receipt afterward."
+              "start": 128.556,
+              "end": 137.545,
+              "text": "SP 800-232 Ascon authenticated encryption—denying any revoked, duplicate, or over-budget actuation before side effects occur."
             },
             {
-              "start": 141.329,
-              "end": 148.782,
-              "text": "Across seven Rust workspace crates, three hundred ten automated conformance tests verify deterministic binary encoding"
+              "start": 138.085,
+              "end": 147.622,
+              "text": "Fifty-five machine-checked Lean 4.36.0 theorems formalize capability narrowing, two-phase conservation, and isolation invariants. In parallel,"
             },
             {
-              "start": 148.782,
-              "end": 156.803,
-              "text": "without floating-point ambiguity, reject revoked, duplicate, or over-budget calls, replay exact ledger balances after simulated"
+              "start": 147.622,
+              "end": 155.01,
+              "text": "310 automated tests in our public seven-crate Rust spine verify all 280 by 280—78,400—provenance-lattice state"
             },
             {
-              "start": 156.803,
-              "end": 163.308,
-              "text": "power loss, and automatically drop net energy splits whenever host idle power drifts past five percent."
+              "start": 155.01,
+              "end": 162.802,
+              "text": "pairs so modeled processor counters or analytical estimates can never silently upgrade into physical shunt readings."
             },
             {
-              "start": 163.868,
-              "end": 170.256,
-              "text": "This white paper is written as an honest architectural review and requirement guide, never an inflated"
+              "start": 163.342,
+              "end": 170.686,
+              "text": "This three-dimensional hardware cutaway shows the emerald zero-driver Ring-0 separation core beneath a translucent isolation shield,"
             },
             {
-              "start": 170.256,
-              "end": 178.837,
-              "text": "product pitch. Ratios cited from the private Joule Operating System repository—such as hundred-thousand-fold corpus efficiency claims—are"
+              "start": 170.686,
+              "end": 176.918,
+              "text": "flanked by dual cyan neural accelerator blocks, four-core quorum buses, and an amber post-quantum receipt vault."
             },
             {
-              "start": 178.837,
-              "end": 186.791,
-              "text": "explicitly flagged as unverified project claims rather than measurements, and bare-metal external power metering remains unset."
+              "start": 177.458,
+              "end": 184.131,
+              "text": "Every claim carries explicit provenance boundaries: the ten-step stack guide, 310-test Rust reference spine, and"
+            },
+            {
+              "start": 184.131,
+              "end": 192.174,
+              "text": "Horizon H56 formal and DK-E7 hardware quorum receipts carry Signed Provenance, Self-Checked—not externally peer-reviewed—while the core"
+            },
+            {
+              "start": 192.174,
+              "end": 200.158,
+              "text": "JouleOS tree remains private and internal README efficiency aspirations are explicitly separated from hardware wattmeter measurements."
             }
           ]
         }

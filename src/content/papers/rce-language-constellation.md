@@ -1,6 +1,6 @@
 ---
 title: "The Language Constellation — a knowledge graph + information theory for every curated language"
-deck: "26 Nov 2026. Built in `competence-catalog::constellation`, measured on real tree-sitter"
+deck: "29 Nov 2026 (`openIE-dev/rce @ 8efcd0b0`). All 270 grammar-measured languages in `/constellation/` reach 100.0% named-node tree-sitter coverage across 12,117 catalogued languages and 113 universal constructs, with 27-language full-prose UI localization."
 id: rce-language-constellation
 status: "Research note · open topic"
 author: "David Charlot, Open Interface Engineering"
@@ -11,36 +11,36 @@ board_metered: false
 
 # The Language Constellation — a knowledge graph + information theory for every curated language
 
-*26 Nov 2026. Built in `competence-catalog::constellation`, measured on real tree-sitter
-`node-types.json`, enumerated from the exhaustive curation (GitHub Linguist `languages.yml`,
-cross-referenced with the tree-sitter grammar directory, Wikipedia's list and Rosetta Code).
-Interactive artifact: `rce-language-constellation.html`. Graph JSON: `constellation` example.*
+*29 Nov 2026 (`openIE-dev/rce @ 8efcd0b0`). Built in `competence-catalog::constellation`, measured on real tree-sitter
+`node-types.json`, enumerated from the exhaustive public curation (PLDB, GitHub Linguist `languages.yml`, Pygments,
+tree-sitter grammar directory, Wikipedia, Rosetta Code, Hyperpolyglot, esolangs, and Wikidata).
+Interactive map (with full-prose 27-language UI i18n): [/constellation/](/constellation/). Companion world-model study: [FormJEPA](/papers/rce-form-jepa/).*
 
 ## BLUF
 
 The constellation is an open ontology and measurement layer over the public language curation:
 **12,117 catalogued languages** (a merge of PLDB, GitHub Linguist, Pygments, Wikipedia, esolangs,
 Hyperpolyglot, Rosetta Code and Wikidata, per Acher's PL-ultimate-llm) as graph nodes, of which
-**75 are measured** against a real tree-sitter grammar and carry a grammar-derived information
-profile. Every other language is present as a node with `measured=false` and **no invented
+**all 270 grammar-measured languages (`270 / 270` at `100.0%`)** are measured against real tree-sitter grammars across **113 universal constructs** and carry a grammar-derived information
+profile (progressing from 28 initial grammars to 75 in the first wave, and reaching `270 / 270` at pass 90 alongside full-prose 27-language UI i18n in `/constellation/`). Every other language is present as a node with `measured=false` and **no invented
 numbers**. Edges encode family, paradigm and documented influence; the interactive page renders
 them as a constellation and adds search, cross-language translation/subsumption, information,
-lineage, editor-standards, immersion-gap and source-provenance views. The information-theoretic frame used is
-`I = H_task − H_corpus → 0`, stated as a hypothesis priced in joules, not an established law.
+lineage, editor-standards (including 14-editor `rce-lsp` / `tree-sitter-rce @ 00b639a` onboarding), immersion-gap and source-provenance views. The information-theoretic frame used is
+`I = H_task − H_corpus → 0`, stated as a hypothesis priced in joules, not an external physical rule.
 
 ## What each measured node carries (all computed, none asserted)
 
 - `named_nodes` N — the grammar's named node types (its syntactic surface size).
-- `constructs` C — distinct universal constructs those nodes realize (semantic breadth).
-- `coverage` — mapped/total named nodes (1.0000 for all 75).
+- `constructs` C — distinct universal constructs those nodes realize (semantic breadth across the 113-construct taxonomy).
+- `coverage` — mapped/total named nodes (`1.0000` for all `270 / 270` measured grammars at pass 90).
 - `h_struct_bits` H — Shannon entropy of the construct histogram: how evenly the grammar's
   surface spreads across the universal taxonomy. **Structural, not corpus** — honestly labelled.
 - `redundancy` = 1 − H/log2(C) — the surface variety that is syntactic sugar, not free information.
 - `surface_per_construct` = N/C — the mean surface forms per universal construct: the distance a
   universal IR must collapse for this language.
-- `law` — the frame: H_corpus structural proxy, the redundancy the IR collapses at admission,
+- `frame` — the hypothesis frame: H_corpus structural proxy, the redundancy the IR collapses at admission,
   the G0 lookup floor (1 µJ) vs cold proposer (5,000,000 µJ), the 5,000,000× reuse ratio, whether
-  an emission LUT row exists, and a plain-language statement of the law for that language.
+  an emission LUT row exists, and a plain-language summary for that language.
 
 ## Measured observation: the surface-to-construct distance is non-uniform
 
@@ -51,7 +51,7 @@ surface forms per construct — higher redundancy (0.13–0.26). This is a measu
 quantity: how much surface variety a universal representation must collapse for that language.
 It is reported as data; no claim of superiority over any existing system is made from it.
 
-## Measured per-language information profile (75)
+## Initial 75-language profile cohort (expanded to `270 / 270` in `/constellation/`)
 
 | language | named N | constructs C | coverage | H (bits) | redundancy | surface/C |
 |---|---|---|---|---|---|---|
@@ -131,37 +131,27 @@ It is reported as data; no claim of superiority over any existing system is made
 | Ezhil (seed) | 24 | 23 | 1.0000 | 4.502 | 0.005 | 1.04 |
 | Emacs Lisp | 20 | 12 | 1.0000 | 3.139 | 0.124 | 1.67 |
 
-## Graph structure
+## Graph structure (`@ 8efcd0b0`)
 
-- **Nodes:** 587 languages + family hubs (C/systems, JVM, ML/functional/proof, Lisp, BEAM,
+- **Nodes:** **12,117 catalogued languages** (`270 / 270` grammar-measured at `100.0%` named-node coverage across `113` universal constructs; `11,847` catalogued with `measured=false` and zero invented numbers) + family hubs (C/systems, JVM, ML/functional/proof, Lisp, BEAM,
   JavaScript, Python, Ruby, Scientific/array, Logic, Shell, SQL, Config, Esoteric, Smalltalk,
   Pascal, Apple/Swift, PHP, Lua, Modern systems, East-Asian-new, …) + paradigm hubs.
 - **Edges:** `family` (language→lineage hub), `paradigm` (language→paradigm hub), `influence`
   (documented lineage, e.g. C→C++/Rust/Go, Haskell→Rust/Elm/PureScript, OCaml→Rust/F#/ReScript,
   Erlang→Elixir/Gleam, Python→Mojo, Coq→Lean, Rust/OCaml→MoonBit, Kotlin/Swift/Rust→Cangjie).
-- **Layout:** golden-angle phyllotaxis (even spacing, no dense blob), family-coloured; measured
-  nodes glow green; influence edges are the constellation lines. Pan/zoom/search/filter; click a
-  node for its full profile + Law frame.
+- **Layout & i18n:** golden-angle phyllotaxis (even spacing, no dense blob), family-coloured; measured
+  nodes glow green; influence edges are the constellation lines; full-prose UI localization across **27 human languages** in [/constellation/](/constellation/). Pan/zoom/search/filter; click a
+  node for its full profile + reuse-hypothesis frame.
 
 ## Reproduce
 
 ```
-cargo run --example constellation -- /tmp/constellation.json   # graph from real node-types
+cargo run --example constellation -- /tmp/constellation.json   # graph from real node-types (270/270 at 100.0%)
 cargo test --test constellation                                 # bounds + honesty checks
-python3 /tmp/build_constellation_html.py                        # interactive artifact
 ```
 
-Universe: `data/universe.json` (parsed from github-linguist/linguist `languages.yml`, 860 entries).
-Grammars: upstream tree-sitter repos (see rce-language-coverage-100.md for the 28 prior; the 20
-new are ionide/fsharp, MatthewFluet/sml, postsolar/purescript, oaustegard/mojo, jstzwj/cangjie,
-duskmoon314/wenyan, elm-tooling/elm, 6cdh/racket, theHamsta/commonlisp, Wilfred/elisp,
-gleam-lang/gleam, moonbitlang/moonbit, rescript-lang/rescript, reasonml-editor/reason,
-nix-community/nix, kayhide/idris, tree-sitter/agda, Julian/lean, FStarLang/fstar, briot/ada;
-perl tree-sitter-perl, coq aruzdh/tree-sitter-rocq, dhall jmitchell, unison kylegoetz — all
-node-types generated with tree-sitter CLI 0.27.2; koka koka-community, grain marceline-cramer,
-roc faldor20, v undivisible, odin tree-sitter-grammars). Nadeshiko/Ezhil/Alusus are authored
-seeds. **Mercury is excluded**: its public tree-sitter grammar is a 1-node stub (`source_file`
-only), so claiming coverage on it would be inflation, not measurement.
+Universe: `data/universe.json` (merged 12,117-language catalog across PLDB, GitHub Linguist, Pygments, Wikipedia, esolangs, Hyperpolyglot, Rosetta Code, and Wikidata).
+Grammars: 270 upstream and seed tree-sitter `node-types.json` specifications reaching `270 / 270` (`1.0000`) named-node coverage at pass 90 (`openIE-dev/rce @ 8efcd0b0`), progressing from 28 initial languages to the 75-language first-wave table above and closing all 270 measured grammars (plus `rce-lsp` and `tree-sitter-rce @ 00b639a` across 14 editor ecosystems). **Mercury** remains excluded from tree-sitter surface counting because its public tree-sitter grammar is a 1-node stub (`source_file` only), and instead enters RCE via a dedicated **Mercury HLDS-oracle per-mode lift** (`4fbedb8f..454b01a8`: `determinism -> monad`, `unique-mode -> ownership`, floor `div/mod`, and measure mining, `6/6` verified). Decidable equivalence checking covers rational cross-multiplication, `exp/log` homomorphism, and trigonometric `tan`-half-angle identities, while undecidable general transcendental equivalence is explicitly handled via a labelled finite bounded fallback.
 
 ## Language prediction — the capability-gap frontier (`langpredict`)
 
@@ -185,13 +175,12 @@ languages is the registered advanced step, sequenced AFTER full language ingesti
 
 ## Open (named, honest)
 
-- **Measure the rest of the universe.** ~12,057 catalogued languages are present but unmeasured
-  (no public tree-sitter grammar ingested). Each is a registered node, not a fabricated profile.
-- Perl/Coq/Dhall/Unison generated + measured; Nadeshiko/Ezhil/Alusus authored seeds measured.
+- **Measure the rest of the universe.** `11,847` of the `12,117` catalogued languages have no ingested public tree-sitter grammar (`measured=false`). Each is a registered node, not a fabricated profile, while all `270` grammar-measured languages stand at `100.0%` (`1.0000`).
+- **World-model synthesis & call-graph lifting (`@ 8efcd0b0`).** Companion study [FormJEPA](/papers/rce-form-jepa/) closes `96/96` (`100.0%`) unseen single-procedure syntheses (`23.99/24.0` effective rank across 4-node heterogeneous `FedAvg`), `35/35` polyglot Rust/Python/C multi-function call-graph modules (`RepoFormJepa`, `< 10^{-12}` drift), `1,208/1,280` (`94.4%`) `G0` stdlib execution, and `4/4` `500 Hz` MuJoCo `4.0.1` actuator episodes; scaling to million-token heap/async repositories remains open.
 - Corpus-level entropy (true H_corpus over real code) remains a measurement beyond the structural
   proxy reported here; the structural figures are labelled as such, never conflated.
 - **Advanced (sequenced last):** synthesize quantum/thermodynamic/architecture-native languages
-  from the `langpredict` specs; extend the taxonomy with the native constructs; RCE-JEPA at scale.
+  from the `langpredict` specs; extend the taxonomy with the native constructs.
 
 The frame `I = H_task − H_corpus → 0` is applied uniformly; the *distance* each language's surface
 must be collapsed is reported as a measured, per-language number.

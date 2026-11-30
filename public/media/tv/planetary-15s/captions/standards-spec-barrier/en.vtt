@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:13.745
+First, shared-context AI tests miss 199 of 200 bugs, whereas isolating specifications behind a mutant-killing gate drops escapes to zero and cuts chip energy forty-five times.
+
+2
+00:00:14.085 --> 00:00:29.329
+Second, clean-room safety rules map straight onto open industry standards—compact signed binary receipts, sub-microsecond zero-copy buffers, telemetry guards, and verified hardware compilers—with zero proprietary lock-in.
+
+3
+00:00:29.669 --> 00:00:43.816
+Third, an eighteen-hundred-eighty-two-byte standalone WebAssembly gate enforces all four security invariants in one microsecond and under one millijoule, while showing instruction counts diverge tenfold from memory energy.

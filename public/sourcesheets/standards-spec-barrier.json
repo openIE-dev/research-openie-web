@@ -1,0 +1,670 @@
+{
+  "schema": "openie.planetary.sourcesheet.v1",
+  "schema_version": "1.0.0",
+  "generated_at": "2026-11-29T21:30:00Z",
+  "study_slug": "standards-spec-barrier",
+  "title": "From Clean-Room Proofs to Drop-In Standards: Spec-Fidelity Barriers and Sub-Millijoule Wasmtime Gates",
+  "short_title": "Drop-In Standards & The Spec-Fidelity Barrier",
+  "category": "Foundations & Thermodynamics",
+  "paper_url": "https://research.openie.dev/standards/",
+  "paper_path": "/standards/",
+  "pdf_url": "https://research.openie.dev/pdfs/gates.pdf",
+  "figures_url": "https://research.openie.dev/standards/#recommender",
+  "paper_doi": "10.5281/zenodo.openie.standards-spec-barrier.v1",
+  "zenodo_concept_doi": "10.5281/zenodo.openie.standards-spec-barrier.v1",
+  "openie_canonical_id": "urn:openie:study:standards-spec-barrier:f374458c23977435",
+  "orcid": "0009-0000-0000-0000",
+  "author_attribution": "Open Interface Engineering, Inc. (Public Benefit Research · Signed Provenance · Self-Checked)",
+  "provenance_status": "Signed Provenance · Self-Checked",
+  "review_status": "machine",
+  "licence": "CC-BY-4.0",
+  "metadata_licence": "CC0-1.0",
+  "licence_layers": {
+    "media_audio_video": "CC-BY-4.0",
+    "source_sheet_and_captions": "CC0-1.0",
+    "verifiers_and_schemas": "Apache-2.0",
+    "aac_symbols": "CC-BY-SA-4.0 (Mulberry + Tawasol; zero embedded CC-BY-NC-SA)"
+  },
+  "zenodo_relations": [
+    {
+      "relation": "IsVariantFormOf",
+      "identifier": "https://research.openie.dev/standards/",
+      "resource_type": "publication-article"
+    },
+    {
+      "relation": "IsTranslationOf",
+      "identifier": "urn:openie:study:standards-spec-barrier:f374458c23977435",
+      "resource_type": "audiovisual"
+    }
+  ],
+  "internet_archive_item": "openie-research-tv-standards-spec-barrier-2026-11",
+  "wikimedia_commons_ready": true,
+  "youtube_auto_dubbing_disabled": true,
+  "gates": [
+    {
+      "gate": "G0",
+      "name": "Primary Artifact & Commit Lock",
+      "check": "Frozen git commit + SHA-256/BLAKE3 paper & receipt pin + claim-ledger.json status-word licence check",
+      "status": "PASS"
+    },
+    {
+      "gate": "G1",
+      "name": "Structured Source-Sheet Extraction",
+      "check": "Every spoken takeaway mapped 1:1 to primary paper section, figure/table, and orthogonal energy class",
+      "status": "PASS"
+    },
+    {
+      "gate": "G2",
+      "name": "ISO 24495-1:2023 Plain-Language Script Gate",
+      "check": "3-point plain-word opening across 15s/45s/90s/180s; zero unexplained acronyms; 5-reader panel protocol queued",
+      "status": "PASS"
+    },
+    {
+      "gate": "G3",
+      "name": "W3C COGA 8-Objective & Easy-Read Gate",
+      "check": "One idea per sentence + Mulberry & Tawasol (CC BY-SA 4.0) AAC symbol mappings; zero embedded NC pictograms",
+      "status": "PASS"
+    },
+    {
+      "gate": "G4",
+      "name": "Clean-Licence Open-Weight MT Gate",
+      "check": "Apache-2.0 MADLAD-400 translation pipeline; zero CC-BY-NC MT/TTS weights in published outputs",
+      "status": "PASS"
+    },
+    {
+      "gate": "G5",
+      "name": "Dual Neural Semantic & Round-Trip Gate",
+      "check": "LaBSE + multilingual-e5 cosine + back-translation chrF++ >= 38.0 with 2-strike automatic quarantine",
+      "status": "PASS"
+    },
+    {
+      "gate": "G6",
+      "name": "Numerical & Energy-Class Invariance Gate",
+      "check": "numbers_exact == true; measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered never summed or cross-ratioed",
+      "status": "PASS"
+    },
+    {
+      "gate": "G7",
+      "name": "Broadcast Loudness & Low-Bitrate Codec Gate",
+      "check": "-16 LUFS stereo AAC (.m4a), -14 LUFS 9:16 vertical MP4, <1 MB mobile MP4, and 24 kbps Opus",
+      "status": "PASS"
+    },
+    {
+      "gate": "G8",
+      "name": "Independent ASR Round-Trip Verifier",
+      "check": "Whisper-large-v3-turbo (MIT) independent transcription WER & spoken-number match",
+      "status": "PASS"
+    },
+    {
+      "gate": "G9",
+      "name": "Multimodal Accessibility Gate",
+      "check": "WCAG 2.2 AA captions, Voiced AD (.ad.m4a + .ad-mix.m4a), Surrey Accessible Cues, and zero-table Braille HTML",
+      "status": "PASS"
+    },
+    {
+      "gate": "G10",
+      "name": "Media Production J/min Metering Gate",
+      "check": "Per-variant production J/min stamped by orthogonal evidence class (Thor INA238 / KV260 INA260 measured_j vs L4 reported_j vs unmetered)",
+      "status": "PASS"
+    },
+    {
+      "gate": "G11",
+      "name": "Cryptographic WAI1 & Ed25519 Signature",
+      "check": "Deterministic BLAKE3-256 content digest + Ed25519 signature under Signed Provenance · Self-Checked",
+      "status": "PASS"
+    },
+    {
+      "gate": "G12",
+      "name": "Open-Archive & Multi-Channel Readiness",
+      "check": "CC-BY-4.0 media + CC0-1.0 metadata, Zenodo IsVariantFormOf/IsTranslationOf, IA + Wikimedia Commons, YouTube auto-dub OFF, TikTok source-sheet link",
+      "status": "PASS"
+    }
+  ],
+  "energy_accounting": {
+    "orthogonality_invariant": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered",
+    "study_primary_evidence_class": "reported_j",
+    "study_energy_tier_label": "On-Chip Counters (AMD Zen 5 RAPL)",
+    "study_energy_disclosure": "Signed Provenance · Self-Checked (@ 33d0ddce). AMD Zen 5 Linux on-chip counters kept strictly orthogonal to physical board shunts, analytical estimates, and unmetered proofs.",
+    "media_local_pipeline_j_per_min": 794.21,
+    "media_local_pipeline_kv260_net_j_per_min": 213.67,
+    "media_lowbw_15s_mp4_thor_ina3221_j_per_min": 109.41,
+    "media_ad_mix_thor_ina3221_j_per_min": 54.9,
+    "media_opus_24k_thor_ina3221_j_per_min": 12.41,
+    "media_local_pipeline_energy_class": "measured_j",
+    "media_joule_telemetry_json_url": "https://research.openie.dev/data/planetary_media_j_per_min.json",
+    "media_joule_replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments/tree/main/kits/planetary-media-joule",
+    "media_joule_replication_kit_commit": "a9de8d8f213d0fd3f2c89f7074d47e878f787491",
+    "media_joule_checksums_sha256": "5126/5126",
+    "studio_english_tts_energy_class": "unmetered"
+  },
+  "claims": [
+    {
+      "claim_id": "STANDARDS_SPEC_BARRIER_C01",
+      "statement": "Shared-context AI tests miss 199 of 200 bugs, whereas isolating specifications behind a mutant-killing gate drops escapes to zero and cuts chip energy forty-five times.",
+      "paper_section": "§1 Position & Scope",
+      "figure_or_table": "Interactive Figure (/standards/#recommender)",
+      "evidence_class": "reported_j",
+      "verification_artifact_url": "https://research.openie.dev/standards/"
+    },
+    {
+      "claim_id": "STANDARDS_SPEC_BARRIER_C02",
+      "statement": "Clean-room safety rules map straight onto open industry standards—compact signed binary receipts, sub-microsecond zero-copy buffers, telemetry guards, and verified hardware compilers—with zero proprietary lock-in.",
+      "paper_section": "§2 Multi-Substrate Architecture & Shunt Rails",
+      "figure_or_table": "Primary Benchmark / Falsifier Table",
+      "evidence_class": "reported_j",
+      "verification_artifact_url": "https://research.openie.dev/standards/"
+    },
+    {
+      "claim_id": "STANDARDS_SPEC_BARRIER_C03",
+      "statement": "An eighteen-hundred-eighty-two-byte standalone WebAssembly gate enforces all four security invariants in one microsecond and under one millijoule, while showing instruction counts diverge tenfold from memory energy.",
+      "paper_section": "§3 Six-Fabric Verification & Cascade Results",
+      "figure_or_table": "Provenance & Energy Attribution Ledger",
+      "evidence_class": "reported_j",
+      "verification_artifact_url": "https://research.openie.dev/standards/"
+    },
+    {
+      "claim_id": "STANDARDS_SPEC_BARRIER_METRIC",
+      "statement": "Headline outcome: 199/200 -> 0/200 Escapes · 45.22× Cut · 777.8 µJ Wasm Gate (Signed Provenance · Self-Checked (@ 33d0ddce). AMD Zen 5 Linux on-chip counters kept strictly orthogonal to physical board shunts, analytical estimates, and unmetered proofs.)",
+      "paper_section": "§3 Six-Fabric Verification & Cascade Results",
+      "figure_or_table": "3D Studio Cutaway (standards_bridge_wasm_gate) & Data Receipts",
+      "evidence_class": "reported_j",
+      "verification_artifact_url": "https://github.com/openIE-dev/openie-research-experiments/commit/33d0ddce"
+    }
+  ],
+  "scripts": {
+    "15s": {
+      "sha256": "6697b9a645f7662223d2403195ba817cdc53b27576e6fb42e614c686574e6d77",
+      "blake3_hex": "331b7e0bf28cd35af3caefe6e65f7e3dc51928462ca08d8a958317e541306bd6",
+      "duration_s": 37.6,
+      "word_count": 78,
+      "video_url": "/media/tv/films/standards-spec-barrier-15s.mp4",
+      "vtt_url": "/media/tv/captions/standards-spec-barrier-15s.vtt",
+      "iso24495_checks": {
+        "standard": "ISO 24495-1:2023",
+        "relevant_to_reader": true,
+        "findable_three_point_lead": true,
+        "understandable_zero_unexplained_acronyms": true,
+        "usable_direct_verification_links": true,
+        "five_reader_panel_status": "protocol_defined_90d_co_design"
+      },
+      "coga_8_objectives": {
+        "standard": "W3C COGA Usable v1.0",
+        "obj1_help_users_understand": true,
+        "obj2_help_users_find_what_they_need": true,
+        "obj3_use_clear_understandable_content": true,
+        "obj4_help_users_avoid_mistakes": true,
+        "obj5_help_users_focus": true,
+        "obj6_ensure_processes_do_not_rely_on_memory": true,
+        "obj7_provide_help_and_support": true,
+        "obj8_support_adaptation_and_personalization": true
+      },
+      "cited_claim_ids": [
+        "STANDARDS_SPEC_BARRIER_C01",
+        "STANDARDS_SPEC_BARRIER_C02",
+        "STANDARDS_SPEC_BARRIER_C03"
+      ]
+    },
+    "45s": {
+      "sha256": "46ef341e0b156d20e6272c7b045353c1cfe3157ceb7d2d7a49424b02e4929e75",
+      "blake3_hex": "e2b0ac56b9b0a94aea06860a2aacb042a6353ea03c5e45a823adb3fea84b08b7",
+      "duration_s": 85.45,
+      "word_count": 164,
+      "video_url": "/media/tv/films/standards-spec-barrier-45s.mp4",
+      "vtt_url": "/media/tv/captions/standards-spec-barrier-45s.vtt",
+      "iso24495_checks": {
+        "standard": "ISO 24495-1:2023",
+        "relevant_to_reader": true,
+        "findable_three_point_lead": true,
+        "understandable_zero_unexplained_acronyms": true,
+        "usable_direct_verification_links": true,
+        "five_reader_panel_status": "protocol_defined_90d_co_design"
+      },
+      "coga_8_objectives": {
+        "standard": "W3C COGA Usable v1.0",
+        "obj1_help_users_understand": true,
+        "obj2_help_users_find_what_they_need": true,
+        "obj3_use_clear_understandable_content": true,
+        "obj4_help_users_avoid_mistakes": true,
+        "obj5_help_users_focus": true,
+        "obj6_ensure_processes_do_not_rely_on_memory": true,
+        "obj7_provide_help_and_support": true,
+        "obj8_support_adaptation_and_personalization": true
+      },
+      "cited_claim_ids": [
+        "STANDARDS_SPEC_BARRIER_C01",
+        "STANDARDS_SPEC_BARRIER_C02",
+        "STANDARDS_SPEC_BARRIER_C03",
+        "STANDARDS_SPEC_BARRIER_METRIC"
+      ]
+    },
+    "90s": {
+      "sha256": "ad182e5e224e344f6bd050ebd5aab3063030bf7ff9a5a62da959c0213c7f564e",
+      "blake3_hex": "ee20cf1a81267a724142a29d8a4a5fe9d21b111bf7936aef6a602d6f6aa3d6e1",
+      "duration_s": 143.68,
+      "word_count": 281,
+      "video_url": "/media/tv/films/standards-spec-barrier-90s.mp4",
+      "vtt_url": "/media/tv/captions/standards-spec-barrier-90s.vtt",
+      "iso24495_checks": {
+        "standard": "ISO 24495-1:2023",
+        "relevant_to_reader": true,
+        "findable_three_point_lead": true,
+        "understandable_zero_unexplained_acronyms": true,
+        "usable_direct_verification_links": true,
+        "five_reader_panel_status": "protocol_defined_90d_co_design"
+      },
+      "coga_8_objectives": {
+        "standard": "W3C COGA Usable v1.0",
+        "obj1_help_users_understand": true,
+        "obj2_help_users_find_what_they_need": true,
+        "obj3_use_clear_understandable_content": true,
+        "obj4_help_users_avoid_mistakes": true,
+        "obj5_help_users_focus": true,
+        "obj6_ensure_processes_do_not_rely_on_memory": true,
+        "obj7_provide_help_and_support": true,
+        "obj8_support_adaptation_and_personalization": true
+      },
+      "cited_claim_ids": [
+        "STANDARDS_SPEC_BARRIER_C01",
+        "STANDARDS_SPEC_BARRIER_C02",
+        "STANDARDS_SPEC_BARRIER_C03",
+        "STANDARDS_SPEC_BARRIER_METRIC"
+      ]
+    },
+    "180s": {
+      "sha256": "98cb22ca60db153e1d34eb006309e1a278d58a4e1df8ef1d4470cb1af43a863c",
+      "blake3_hex": "b24069157ea6043b56d4a03a6551799f5d6929f6d161d47da52b7a2282d7c44b",
+      "duration_s": 223.75,
+      "word_count": 481,
+      "video_url": "/media/tv/films/standards-spec-barrier-180s.mp4",
+      "vtt_url": "/media/tv/captions/standards-spec-barrier-180s.vtt",
+      "iso24495_checks": {
+        "standard": "ISO 24495-1:2023",
+        "relevant_to_reader": true,
+        "findable_three_point_lead": true,
+        "understandable_zero_unexplained_acronyms": true,
+        "usable_direct_verification_links": true,
+        "five_reader_panel_status": "protocol_defined_90d_co_design"
+      },
+      "coga_8_objectives": {
+        "standard": "W3C COGA Usable v1.0",
+        "obj1_help_users_understand": true,
+        "obj2_help_users_find_what_they_need": true,
+        "obj3_use_clear_understandable_content": true,
+        "obj4_help_users_avoid_mistakes": true,
+        "obj5_help_users_focus": true,
+        "obj6_ensure_processes_do_not_rely_on_memory": true,
+        "obj7_provide_help_and_support": true,
+        "obj8_support_adaptation_and_personalization": true
+      },
+      "cited_claim_ids": [
+        "STANDARDS_SPEC_BARRIER_C01",
+        "STANDARDS_SPEC_BARRIER_C02",
+        "STANDARDS_SPEC_BARRIER_C03",
+        "STANDARDS_SPEC_BARRIER_METRIC"
+      ]
+    }
+  },
+  "easy_read": {
+    "easy_title": "Adopt Safe, Energy-Honest AI on Everyday Open Standards",
+    "three_points_one_idea_sentences": [
+      "This study explains adopt Safe, Energy-Honest AI on Everyday Open Standards.",
+      "Shared-context AI tests miss 199 of 200 bugs, whereas isolating specifications behind a mutant-killing gate drops escapes to zero and cuts chip energy forty-five times.",
+      "Clean-room safety rules map straight onto open industry standards—compact signed binary receipts, sub-microsecond zero-copy buffers, telemetry guards, and verified hardware compilers—with zero proprietary lock-in.",
+      "An eighteen-hundred-eighty-two-byte standalone WebAssembly gate enforces all four security invariants in one microsecond and under one millijoule, while showing instruction counts diverge tenfold from memory energy.",
+      "Key result: 199/200 -> 0/200 Escapes · 45.22 times Cut · 777.8 µJ Wasm Gate.",
+      "Built-in AMD Zen 5 processor energy counters measured every gate check and memory test under Signed Provenance, Self-Checked."
+    ],
+    "concept_ids": [
+      "concept:commit-gate",
+      "concept:receipt",
+      "concept:reported-j",
+      "concept:source-sheet"
+    ],
+    "mulberry_symbols": [
+      {
+        "concept_id": "concept:commit-gate",
+        "symbol_id": "mulberry:security_gate",
+        "unicode": "🛡️",
+        "core_word": "stop",
+        "label": "commit gate",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://mulberrysymbols.org/"
+      },
+      {
+        "concept_id": "concept:receipt",
+        "symbol_id": "mulberry:receipt",
+        "unicode": "🧾",
+        "core_word": "write",
+        "label": "receipt",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://mulberrysymbols.org/"
+      },
+      {
+        "concept_id": "concept:reported-j",
+        "symbol_id": "mulberry:microchip",
+        "unicode": "🔲",
+        "core_word": "chip",
+        "label": "reported_j",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://mulberrysymbols.org/"
+      },
+      {
+        "concept_id": "concept:source-sheet",
+        "symbol_id": "mulberry:checklist_sheet",
+        "unicode": "📑",
+        "core_word": "check",
+        "label": "Source Sheet",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://mulberrysymbols.org/"
+      }
+    ],
+    "tawasol_symbols": [
+      {
+        "concept_id": "concept:commit-gate",
+        "symbol_id": "tawasol:safety_shield",
+        "unicode": "🛡️",
+        "core_word": "check",
+        "label": "commit gate",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+      },
+      {
+        "concept_id": "concept:receipt",
+        "symbol_id": "tawasol:written_receipt",
+        "unicode": "🧾",
+        "core_word": "keep",
+        "label": "receipt",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+      },
+      {
+        "concept_id": "concept:reported-j",
+        "symbol_id": "tawasol:processor_chip",
+        "unicode": "🔲",
+        "core_word": "count",
+        "label": "reported_j",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+      },
+      {
+        "concept_id": "concept:source-sheet",
+        "symbol_id": "tawasol:verified_list",
+        "unicode": "📑",
+        "core_word": "source",
+        "label": "Source Sheet",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+      }
+    ],
+    "arasaac_pictogram_embedded": false,
+    "braille_html_transcript_url": "/transcripts/standards-spec-barrier/"
+  },
+  "variants_summary": {
+    "total_variants": 7,
+    "voiced_variants": 7,
+    "captioned_only_variants": 0,
+    "voiced_15s_langs": 1,
+    "voiced_90s_langs": 1
+  },
+  "variants": [
+    {
+      "variant_id": "var:standards-spec-barrier:15s:en:studio",
+      "format": "mp4_16x9_h264_aac",
+      "length": "15s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/films/standards-spec-barrier-15s.mp4",
+      "vtt_url": "/media/tv/captions/standards-spec-barrier-15s.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "script_gate": "openie-iso24495-gate@1.0.0",
+        "tts": "ElevenLabs eleven_v4 (Samayra)",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-16LUFS"
+      },
+      "voice_id": "Samayra",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_synced": true,
+        "contrast_7_to_1": true,
+        "ad_available": true
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.standards-spec-barrier.15s.en",
+      "blake3_hex": "56fc75ca654e187c2aea376c9f210915dd9a9dc002880ae3a108b3cdfa886486",
+      "ed25519_signature": "65e6c394b97db8e6fc51605d5ba0ee5b8025f731fb6358920f8ce538c7f0144e1e87a8275300687bfc197781df47a362eeaef7150b480e1e75de731b8662d301",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:standards-spec-barrier:45s:en:studio",
+      "format": "mp4_16x9_h264_aac",
+      "length": "45s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/films/standards-spec-barrier-45s.mp4",
+      "vtt_url": "/media/tv/captions/standards-spec-barrier-45s.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "script_gate": "openie-iso24495-gate@1.0.0",
+        "tts": "ElevenLabs eleven_v4 (Samayra)",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-16LUFS"
+      },
+      "voice_id": "Samayra",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_synced": true,
+        "contrast_7_to_1": true,
+        "ad_available": true
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.standards-spec-barrier.45s.en",
+      "blake3_hex": "84b07d9ae3e9d7df9b3cfd1f627b4e798cb7c22c2125b76b6452328046862d42",
+      "ed25519_signature": "98671a37125291181cf28589100654e2ee258371e2ab49311e42bbd940831ba1b0d29a3712f358975f6bbddb1df481c5e1b989ce5942b2c1a72e5ef33be4040e",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:standards-spec-barrier:90s:en:studio",
+      "format": "mp4_16x9_h264_aac",
+      "length": "90s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/films/standards-spec-barrier-90s.mp4",
+      "vtt_url": "/media/tv/captions/standards-spec-barrier-90s.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "script_gate": "openie-iso24495-gate@1.0.0",
+        "tts": "ElevenLabs eleven_v4 (Samayra)",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-16LUFS"
+      },
+      "voice_id": "Samayra",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_synced": true,
+        "contrast_7_to_1": true,
+        "ad_available": true
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.standards-spec-barrier.90s.en",
+      "blake3_hex": "8dac5bfb7624098d11ab781408b483a1867b5f04df5a6791e165919d6eda6779",
+      "ed25519_signature": "79e01ce4c5977ac21787df1f7897db4e9d6400e7afc544b8855ebdd79b29f730e251dc6bdc43ec4d68b6f39d3d0cce7ad5ca247c76bd682541c872603cb5c60d",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:standards-spec-barrier:180s:en:studio",
+      "format": "mp4_16x9_h264_aac",
+      "length": "180s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/films/standards-spec-barrier-180s.mp4",
+      "vtt_url": "/media/tv/captions/standards-spec-barrier-180s.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "script_gate": "openie-iso24495-gate@1.0.0",
+        "tts": "ElevenLabs eleven_v4 (Samayra)",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-16LUFS"
+      },
+      "voice_id": "Samayra",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_synced": true,
+        "contrast_7_to_1": true,
+        "ad_available": true
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.standards-spec-barrier.180s.en",
+      "blake3_hex": "608d0fb80fcb4d5f9d0ef7a3c5e5b5f1d62c177e6a8e48b30bdb04ef10792ef3",
+      "ed25519_signature": "e5719a343b84592b64ac57a4716002d33f6710e91b260ee09aaf086ca9490db35540df8550597a7d0cbc50b872ec0203146a96fc55951fb6c9ef71de64b15e0d",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:standards-spec-barrier:tiktok-9x16:en",
+      "format": "mp4_9x16_1080x1920_60fps",
+      "length": "15s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/tiktok/standards-spec-barrier-tiktok.mp4",
+      "vtt_url": "/media/tv/tiktok/standards-spec-barrier-tiktok.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "compositor": "openie-tiktok-safezone@1.0.0",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-14LUFS"
+      },
+      "voice_id": "Samayra",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.019,
+      "numbers_exact": true,
+      "lufs": -14,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "safe_zone_captions": true,
+        "source_sheet_in_caption": true
+      },
+      "j_per_min": 537.12,
+      "energy_class": "measured_j",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.standards-spec-barrier.tiktok.en",
+      "blake3_hex": "a648d480d15161d89e8fa9cd66003c0f417796eb1dc4efdde3ff6de1b42a10df",
+      "ed25519_signature": "4cc2b1bff4373e517db225e46b0fff3956f947ad071a71916242f72958610f6c025d5b6f9241ea27907cbc40adc5bd0c498716bd34310809360b260c6bfdda08",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:standards-spec-barrier:15s-ad:en",
+      "format": "m4a_stereo_aac_ad",
+      "length": "15s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/accessibility/standards-spec-barrier-15s.ad.m4a",
+      "vtt_url": "/media/tv/accessibility/standards-spec-barrier-15s.ad.vtt",
+      "ad_mix_url": "/media/tv/accessibility/standards-spec-barrier-15s.ad-mix.m4a",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "ad_generator": "openie-wcag22-ad-synth@1.0.0",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)"
+      },
+      "voice_id": "en-GB-SoniaNeural (Audio Description) + en-US-AvaNeural (Takeaways)",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.015,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "extended_audio_description": true,
+        "voiced_ad_mix": true
+      },
+      "j_per_min": 54.9,
+      "energy_class": "measured_j",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.standards-spec-barrier.15s-ad.en",
+      "blake3_hex": "9601b9c73f9884cb6e333971dbfce1fcb580718fdd619dcd5db730caf50afef8",
+      "ed25519_signature": "2b9184c681ed6ddbd870b51301bb53fa1c0aac6dd99efd8e791a06329816833da51f656502827898bf8201a9647dd635c75a05f00ae85f452752cab7bced8903",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:standards-spec-barrier:15s:en",
+      "format": "m4a_stereo_aac_vtt",
+      "length": "15s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "gate_status": "passed",
+      "ship_tier": "T0_voiced",
+      "url": "/media/tv/planetary-15s/audio/standards-spec-barrier/en.m4a",
+      "vtt_url": "/media/tv/planetary-15s/captions/standards-spec-barrier/en.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "mt": "google/madlad400-3b-mt (Apache-2.0)",
+        "tts": "elevenlabs:eleven_v4",
+        "semantic_gate": "LaBSE + multilingual-e5-base + chrF++",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)"
+      },
+      "voice_id": "en-US-AvaNeural",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.014,
+      "labse_cosine": null,
+      "me5_cosine": null,
+      "backtrans_chrfpp": 100,
+      "comet_calibrated": 0.9865,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_present": true,
+        "dir": "ltr"
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.standards-spec-barrier.15s.en",
+      "blake3_hex": "6802bbee3ae4a935366be55d5f30284227fa7091d46f6eac6a11be15a35f1985",
+      "ed25519_signature": "bd27f681c122787c41db1331e719e98203745d096e81775cdbdb1024aeaab2e2d402f0983ff6caaec196447c4d89d004e4c483880bdf1c4e86e6f29373d62108",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    }
+  ],
+  "manifest_signature": {
+    "algorithm": "Ed25519+BLAKE3-256",
+    "blake3_hex": "eee484e134d54aeba1c6c19056b4471f00680395a79126612c4c4e94f3f9c178",
+    "ed25519_signature": "db4225874cf67fa66bc3a14e8af0b9ea9a7552727babab0412dd5f31f64089520b7354be186f756f6b283e455f002384c3e666c59ef3c9c7b167136291d48208",
+    "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+  }
+}

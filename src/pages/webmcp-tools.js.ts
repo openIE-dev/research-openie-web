@@ -571,13 +571,13 @@ export const GET: APIRoute = async () => {
     },
     {
       name: 'openie_search_chronicle_57',
-      title: 'Search All 58 Era 0 / Era I / Era II OpenIE Chronicle Entries',
-      description: 'Fetches and searches https://blog.openie.dev/live/blog-corpus.json across all 58 Chronicle entries (20 Era 0 whitepapers + 9 Era I founding essays + 28 Era II studies + Capstone Compiled Agency synthesis), returning title, era, canonical URL (https://blog.openie.dev/posts/<slug>/), clean Medium importer URL, energy evidence class, and November 25, 2026 errata/caveats. Read-only.',
+      title: 'Search All 60 Era 0 / Era I / Era II OpenIE Chronicle Entries',
+      description: 'Fetches and searches https://blog.openie.dev/live/blog-corpus.json across all 60 Chronicle entries (20 Era 0 whitepapers + 9 Era I founding essays + 31 Era II studies & synthesis entries), returning title, era, canonical URL (https://blog.openie.dev/posts/<slug>/), clean Medium importer URL, energy evidence class, and post-review errata/caveats. Read-only.',
       inputSchema: {
         type: 'object',
         properties: {
-          query: { type: 'string', maxLength: 240, description: 'Keyword, slug, metric, or topic to search across all 58 entries (omit or empty string to list entries).' },
-          era: { type: 'string', enum: ['all', 'era0', 'era1', 'era2'], description: 'Optional era filter: era0 (20 whitepapers), era1 (9 founding essays), era2 (28 Nov 2026 studies + capstone), or all.' },
+          query: { type: 'string', maxLength: 240, description: 'Keyword, slug, metric, or topic to search across all 60 entries (omit or empty string to list entries).' },
+          era: { type: 'string', enum: ['all', 'era0', 'era1', 'era2'], description: 'Optional era filter: era0 (20 whitepapers), era1 (9 founding essays), era2 (31 Nov 2026 studies + synthesis), or all.' },
           energy_class: { type: 'string', enum: ['all', 'measured_j', 'reported_j', 'est_j', 'unmetered'], description: 'Optional orthogonal energy class filter.' },
           limit: { type: 'integer', minimum: 1, maximum: 64, description: 'Maximum entries to return (default 12).' }
         },
@@ -590,12 +590,12 @@ export const GET: APIRoute = async () => {
     },
     {
       name: 'openie_get_replication_kits',
-      title: 'Get Standalone Apache-2.0 External Replication Kits (6 Kits @ 6a22dee) & Ed25519 Key',
-      description: 'Returns all 6 standalone Apache-2.0 external replication kits (replicate/ suites deterministic-null, ai-reads-human, satb-harness plus kits/deterministic-null-suite @ 6a22dee Oct-Nov 2026 6-model SOTA shunt panel, kits/littlebit-joule, and 6-fabric kits/waios-mosaic-cascade @ cb5b641 / 813eb96 with Thor INA3221 & KV260 INA260 measured_j), https://research.openie.dev/living/compiled-agency/, the OpenIE Ed25519 publisher public key (1fa743eb5abeae11d37f11d17c19b2744e3213fa0ba7ae69f624d8a3e5214110), and https://blog.openie.dev/verification/. Read-only.',
+      title: 'Get Standalone Apache-2.0 External Replication Kits (9 Kits @ 33d0ddce) & Ed25519 Key',
+      description: 'Returns all standalone Apache-2.0 external replication kits (replicate/ suites deterministic-null, ai-reads-human, satb-harness plus kits/deterministic-null-suite @ 6a22dee Oct-Nov 2026 6-model SOTA shunt panel, kits/littlebit-joule, kits/waios-mosaic-cascade, kits/spec-fidelity-barrier, and kits/standards-bridge + wasm_gate_m3 @ 33d0ddce), https://research.openie.dev/living/compiled-agency/, the OpenIE Ed25519 publisher public key (1fa743eb5abeae11d37f11d17c19b2744e3213fa0ba7ae69f624d8a3e5214110), and https://blog.openie.dev/verification/. Read-only.',
       inputSchema: {
         type: 'object',
         properties: {
-          kit_id: { type: 'string', enum: ['all', 'ai-reads-human', 'deterministic-null', 'satb-harness', 'deterministic-null-suite', 'littlebit-joule', 'waios-mosaic-cascade'], description: 'Optional kit filter (default "all").' }
+          kit_id: { type: 'string', enum: ['all', 'ai-reads-human', 'deterministic-null', 'satb-harness', 'deterministic-null-suite', 'littlebit-joule', 'waios-mosaic-cascade', 'spec-fidelity-barrier', 'standards-bridge'], description: 'Optional kit filter (default "all").' }
         },
         additionalProperties: false
       },

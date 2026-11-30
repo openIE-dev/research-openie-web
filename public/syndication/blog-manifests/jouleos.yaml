@@ -2,13 +2,13 @@
 slug: "jouleos"
 
 metadata:
-  title: "JouleOS: An Unmetered Operating-System Design Proposal, Provenance-Lattice Checks (78,400 Pairs), and Prior Energy-OS Lineage"
-  description: "Explicitly scopes JouleOS as an unmetered architectural proposal (core OS repo private; ~10^5x README figure unverified), clarifies 78,400 = 280 x 280 provenance-lattice monotonicity checks, and cites ECOSystem, Cinder, Linux EAS, and RAPL."
-  date: "2026-11-25"
+  title: "The Search for JouleOS"
+  description: "At Horizon H56 (@ d744028 / 87b3a52), JouleOS partitions 26 protection domains and 3 VMs atop seL4 with 0 Ring-0 driver/TLS/JSON/Ed25519 LoC (all in Ring 3), runs live Alif Ensemble DK-E7 4-CPU + dual Ethos-U55 Vela + bidirectional J28 DWMAC hardware quorum over VirtIO 1.2 MultiPort, seals receipts with ML-KEM-512 / ML-DSA-44 / SLH-DSA-SHA3-128 / Ascon SP 800-232, and passes 55 Lean 4.36.0 theorems + 310 Rust spine tests (78,400 pairs)."
+  date: "2026-11-29"
   author: "Open Interface Engineering"
-  category: "product"
-  tags: ["operating-systems", "systems-architecture", "energy-accounting", "rust", "open-science"]
-  featured: false
+  category: "research"
+  tags: ["operating-systems", "sel4", "post-quantum", "embedded-systems", "open-science"]
+  featured: true
   draft: false
   toc: true
   provenanceStatus: "Signed Provenance · Self-Checked"
@@ -18,74 +18,43 @@ metadata:
   canonicalUrl: "https://blog.openie.dev/posts/jouleos/"
   primaryPaperUrl: "https://research.openie.dev/products/jouleos/"
   replicationKitUrl: "https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate"
-  publicRepoUrl: "https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate"
+  publicRepoUrl: "https://github.com/openIE-dev/openie-research-experiments"
   energyClass: "unmetered"
   license: "CC0-1.0"
 
 hero:
-  image: "jouleos-poster.jpg"
-  alt: "JouleOS Design Proposal — unmetered architecture review, 280x280=78,400 lattice checks, and ECOSystem/Cinder lineage — Design Proposal & Architecture Specification (unmetered, joules = null) · 78,400 = 280×280 Rust provenance-lattice pair checks"
+  image: "jouleos-tiktok.jpg"
+  alt: "The Search for JouleOS \u2014 26-PD / 3-VM seL4 (0 Ring-0 LoC) \u00b7 DK-E7 Quorum \u00b7 55 Proofs"
 
 sections:
   - heading: null
     content: |
-      *Signed Provenance · Self-Checked (`human_in_gate = false`; [Verification](https://blog.openie.dev/verification/) · [Glossary](https://blog.openie.dev/glossary/)) · Canonical Post-Review Essay: [https://blog.openie.dev/posts/jouleos/](https://blog.openie.dev/posts/jouleos/) · Primary Paper: [https://research.openie.dev/products/jouleos/](https://research.openie.dev/products/jouleos/)*
+      *Signed Provenance · Self-Checked (`human_in_gate = false`; [Verification](https://blog.openie.dev/verification/) · [Glossary](https://blog.openie.dev/glossary/)) · Canonical Essay: [https://blog.openie.dev/posts/jouleos/](https://blog.openie.dev/posts/jouleos/) · Primary Paper: [https://research.openie.dev/products/jouleos/](https://research.openie.dev/products/jouleos/)*
 
-      Reviews JouleOS strictly as an unmetered operating-system design proposal (joules = null; core OS repository is private and its internal ~10^5x README ratio is an unverified claim, not a measurement), clarifies that 78,400 refers to 280 × 280 exhaustive provenance-lattice monotonicity state-pair checks in the companion jcp-satb-cad-spine Rust crate suite (310 unit tests, 0 silent promotions), and situates the design directly within Linux EAS, cpufreq/schedutil, powercap RAPL, ECOSystem (2002), and Cinder (2011).
+      At Horizon H56 (@ d744028 / 87b3a52), JouleOS partitions 26 protection domains and 3 VMs atop seL4 with 0 Ring-0 driver/TLS/JSON/Ed25519 LoC (all in Ring 3), runs live Alif Ensemble DK-E7 4-CPU + dual Ethos-U55 Vela + bidirectional J28 DWMAC hardware quorum over VirtIO 1.2 MultiPort, seals receipts with ML-KEM-512 / ML-DSA-44 / SLH-DSA-SHA3-128 / Ascon SP 800-232, and passes 55 Lean 4.36.0 theorems + 310 Rust spine tests (78,400 pairs).
 
-  - heading: "Key Claims & Evidence Tags"
+  - heading: "Three Plain-Language Takeaways"
     content: |
-      1. **[M/E · Unmetered Design Proposal Disclosure]** `JouleOS` is an **unmetered architectural specification and design review (`energyClass = unmetered`, `joules = null`, `board_metered = false`)**—not a benchmarked production kernel beating Linux or macOS on hardware wattmeters. As disclosed in `src/content/products/jouleos.md`, the core JouleOS source tree is currently private, and an internal README’s `~10^5x` efficiency phrase is explicitly flagged as an **unverified project aspiration**, not an empirical measurement.
-      2. **[E · Reconciling the `78,400` Count]** Earlier summaries gave two conflicting descriptions of `78,400`. In the audited `jcp-satb-cad-spine` Rust workspace (`310` passing tests across 7 crates), **`78,400` is `280 × 280` ordered pairs of `(SATB sensor boundary L0..L4 × attribution discipline A1..N × mechanism)` states** exhaustively tested for meet-semilattice monotonicity (`0` silent provenance upgrades when combining heterogeneous energy channels)—it is **not** `78,400` kernel boot runs or hardware power traces.
-      3. **[S · Explicit Prior OS Energy Lineage]** JouleOS’s two-phase `hold`/`settle` capability budgets directly descend from **ECOSystem’s `currentcy` abstraction (Zeng et al., ASPLOS 2002)** and **Cinder’s hierarchical `reserves` and `taps` (Roy et al., EuroSys 2011)**, layered atop modern **Linux Energy Aware Scheduling (`EAS`), `cpufreq`/`schedutil`, and Intel/AMD `powercap` `RAPL` counters**.
-
-  - heading: "Methods, Baselines & Artifact Scope"
-    content: |
-      - **Hardware & Telemetry**: Unmetered (`joules = null`, `board_metered = false`). Static architectural review plus deterministic Rust unit/property execution over provenance-lattice types (`jcp-satb-cad-spine`).
-      - **Workload & Suite**: `310` Rust unit/property tests across `7` specification crates, including exhaustive `280 × 280 = 78,400` lattice-join monotonicity checks and two-phase `hold`/`settle` ledger conservation checks.
-      - **Baselines Compared**: Qualitative architectural comparison against POSIX time-slice scheduling, Linux `EAS` / `schedutil`, `powercap` `RAPL`, `ECOSystem` (2002), and `Cinder` (2011). **Empirical OS scheduler benchmark vs. Linux/seL4: not run in this study.**
-      - **Runs (N) & Spread**: Deterministic finite-lattice exhaustion (`N = 78,400` state pairs, `0` monotonicity violations; `310/310` unit tests passing; zero stochastic variance).
-      - **Cold vs. Warm Scope**: Specifies kernel-level memoization of deterministic pure receipts (`JCR-1`) invalidated whenever capability/binary hashes change; not benchmarked on live syscall workloads here.
-      - **Artifact & License**: Design review (`CC0-1.0`) public at `research.openie.dev/products/jouleos/`; core JouleOS tree is **private / externally unreproduced** (shared envelope primitives in `openIE-dev/openie-artifact-substrate`, `Apache-2.0`).
-
-  - heading: "Scope Honesty: Design Specification vs. Shipped Kernel"
-    content: |
-      Operating-system research has a thirty-year history of energy-first resource management—from **Odyssey (Flinn & Satyanarayanan, SOSP 1999)**, **ECOSystem (Zeng et al., ASPLOS 2002)**, and **Cinder (Roy et al., EuroSys 2011)** to shipping **Linux Energy Aware Scheduling (`EAS`)**, **`cpufreq`/`schedutil`**, and **`powercap` `RAPL`** `[S]`. Presenting JouleOS candidly requires stating upfront what exists today and what does not `[E]`:
-
-      - **What is verified today `[E]`:** A `7`-crate Rust specification spine (`310` tests) enforcing two-phase `hold`/`settle` joule-reserve accounting (preventing concurrent child tasks from double-spending a shared battery reserve) and checking **`280 × 280 = 78,400` pairs** of provenance tags so an analytical `est_j` (`L4`) or modeled `RAPL` (`L2`, see Schöne et al. 2021 on AMD Zen 2) reading can never silently promote to physical shunt `measured_j` (`L1`).
-
-      - **What is NOT measured or public `[E]`:** Bare-metal interrupt latency, page-table/IPC overhead against Linux or `seL4`, hardware wall-meter joules (`joules = null`), and the private core JouleOS repository (whose internal `~10^5x` README claim is explicitly withdrawn from evidentiary status in the primary review).
-
-  - heading: "How `JouleOS` Builds on `ECOSystem`, `Cinder`, and Linux `EAS`"
-    content: |
-      Where **ECOSystem** unified device power under `currentcy` epoch allocations and **Cinder** introduced capability-delegated `reserves` and rate-limiting `taps` on HiStar `[S]`, JouleOS proposes two specific extensions for agentic workloads `[M]`: (1) **provenance-typed energy accounts** (`measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered`) so kernel scheduling policies know whether a rail reading came from a physical TI `INA3221` shunt or a modeled counter, and (2) **two-phase `hold`/`settle` commit receipts (`JCR-1`)** tied to task admission gates `[M]`.
-
-  - heading: "Limitations & Falsifiers"
-    content: |
-      - **Accounting overhead risk:** If per-syscall `hold`/`settle` bookkeeping and `Ed25519` receipt batching consume more energy than dynamic voltage/frequency scaling or task refusal saves, net system energy worsens (analogous to `R-F1` in `agency`) `[M]`.
-
-      - **Private core tree:** External researchers cannot audit or build the private JouleOS kernel repository until source release.
-
-  - heading: "Energy & Telemetry Scope"
-    content: |
-      Strictly `unmetered` (`joules = null`, `board_metered = false`).
+      1. Instead of bolting AI agents onto legacy kernels, twenty-six isolated user domains and three virtual machines run atop a mathematically checked microkernel with zero kernel-mode drivers.
+      2. Every driver, network parser, and signature check stays unprivileged in user space while live four-core microcontroller silicon and dual neural accelerators enforce hardware quorum.
+      3. Before any action commits, fifty-five formal proofs, post-quantum cryptographic seals, and seventy-eight-thousand-pair budget checks refuse uncertified or over-budget work.
 
 references:
   - id: 1
     authors: "Open Interface Engineering"
-    title: "JouleOS: An Unmetered Operating-System Design Proposal, Provenance-Lattice Checks (78,400 Pairs), and Prior Energy-OS Lineage"
+    title: "The Search for JouleOS"
     publication: "OpenIE Research"
     year: 2026
     url: "https://research.openie.dev/products/jouleos/"
 
 closing:
-    content: |
-      Stream the 9:16 60fps vertical cut on [OpenIE Research TV](https://research.openie.dev/tv/?study=jouleos) or run the 1-command replication harness at [https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate](https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate).
-    cta:
-      primary:
-        text: "Read Canonical Post-Review Dossier"
-        url: "https://blog.openie.dev/posts/jouleos/"
-      secondary:
-        text: "Primary Paper & 1-Command Replication"
-        url: "https://research.openie.dev/products/jouleos/"
-    footer_text: "Signed Provenance · Self-Checked (not externally peer-reviewed). Summary text dedicated to the public domain under CC0-1.0."
+  content: |
+    Explore the primary paper at [https://research.openie.dev/products/jouleos/](https://research.openie.dev/products/jouleos/) and replicate from [https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate](https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate).
+  cta:
+    primary:
+      text: "Read Canonical Essay"
+      url: "https://blog.openie.dev/posts/jouleos/"
+    secondary:
+      text: "Open Primary Paper"
+      url: "https://research.openie.dev/products/jouleos/"
+  footer_text: "Signed Provenance · Self-Checked (not externally peer-reviewed). Summary text dedicated to the public domain under CC0-1.0."

@@ -2,57 +2,73 @@ WEBVTT
 NOTE OpenIE Research TV v3.0 — jouleos (90s) Narrator Bobby
 
 1
-00:00:00.320 --> 00:00:07.101
-First, today's computers stack many separate layers, and AI agents are bolted on top unchanged.
+00:00:00.320 --> 00:00:03.514
+First, instead of bolting AI agents onto legacy kernels,
 
 2
-00:00:07.601 --> 00:00:14.058
-Second, none of those layers asks beforehand how much energy an agent's action will actually spend.
+00:00:03.514 --> 00:00:11.272
+twenty-six isolated user domains and three virtual machines run atop a mathematically checked microkernel with zero kernel-mode drivers.
 
 3
-00:00:14.558 --> 00:00:21.454
-Third, an agent machine must measure energy, enforce strict budgets, and refuse actions that break them.
+00:00:11.434 --> 00:00:16.129
+Second, every driver, network parser, and signature check stays unprivileged in user
 
 4
-00:00:21.954 --> 00:00:27.146
-Modern agent sandboxes jail file access or count virtual instructions, yet elevated
+00:00:16.129 --> 00:00:21.942
+space while live four-core microcontroller silicon and dual neural accelerators enforce hardware quorum.
 
 5
-00:00:27.146 --> 00:00:32.024
-commands still escape onto the host kernel, and one virtual instruction spends
+00:00:22.104 --> 00:00:27.414
+Third, before any action commits, fifty-five formal proofs, post-quantum cryptographic seals,
 
 6
-00:00:32.024 --> 00:00:37.966
-wildly different physical energy depending on memory traffic, cache misses, and chip frequency.
+00:00:27.414 --> 00:00:32.267
+and seventy-eight-thousand-pair budget checks refuse uncertified or over-budget work.
 
 7
-00:00:38.466 --> 00:00:43.381
-Our review maps ten distinct jobs from bare silicon up to the human screen. It
+00:00:32.429 --> 00:00:39.311
+Wrapping policy sandboxes around legacy kernels leaves millions of lines of drivers and parsers in privileged Ring 0
 
 8
-00:00:43.381 --> 00:00:50.186
-specifies a schedule that tries cheap deterministic checks before language models, signed energy grants that
+00:00:39.311 --> 00:00:47.499
+and never gates actions on energy budgets. Horizon H56 partitions twenty-six user-space protection domains and three virtual machines over
 
 9
-00:00:50.186 --> 00:00:56.550
-only shrink when delegated to sub-tasks, and tool outputs treated strictly as passive untrusted data.
+00:00:47.499 --> 00:00:55.330
+the seL4 separation hypervisor, moving every device driver, TLS stack, JSON parser, and signature verifier into unprivileged Ring 3.
 
 10
-00:00:57.050 --> 00:01:01.979
-Our reference Rust spine passes all three hundred ten conformance tests for crash-safe
+00:00:55.492 --> 00:01:01.419
+Across VirtIO 1.2 MultiPort channels and live Alif Ensemble DK-E7 hardware, four heterogeneous
 
 11
-00:01:01.979 --> 00:01:08.112
-two-phase energy holds and signed binary receipts, while proving exhaustively across seventy-eight thousand
+00:01:01.419 --> 00:01:09.174
+processor cores coordinate with dual Vela-compiled Ethos-U55 micro-neural accelerators and bidirectional J28 DWMAC Ethernet
 
 12
-00:01:08.112 --> 00:01:13.728
-four hundred pairs that software estimates can never masquerade as physical hardware measurements.
+00:01:09.174 --> 00:01:16.110
+frames—treating tool outputs strictly as untrusted data and requiring two-phase budget holds before actuation.
 
 13
-00:01:14.228 --> 00:01:19.083
-By separating verified software checks from unverified bare-metal kernel claims,
+00:01:16.272 --> 00:01:25.808
+Every capability grant and settlement seals under post-quantum ML-KEM-512 key encapsulation, ML-DSA-44 and SLH-DSA-SHA3-128
 
 14
-00:01:19.083 --> 00:01:26.669
-this design guide gives systems engineers a concrete, checkable blueprint for building agent machines governed by energy law.
+00:01:25.808 --> 00:01:33.948
+signatures, and Ascon SP 800-232 authenticated encryption. Fifty-five Lean 4.36.0 theorems and 310 public
+
+15
+00:01:33.948 --> 00:01:42.475
+Rust tests across 78,400 provenance pairs ensure software estimates never masquerade as physical shunt joules.
+
+16
+00:01:42.637 --> 00:01:47.640
+We keep architectural review and product claims strictly separated: the 310-test Rust spine
+
+17
+00:01:47.640 --> 00:01:51.983
+and 55 Lean proofs are self-checked, while the core JouleOS source tree remains
+
+18
+00:01:51.983 --> 00:01:57.260
+private and aspirational corpus ratios are never claimed as external Linux wattmeter benchmarks.

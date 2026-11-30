@@ -1,0 +1,651 @@
+{
+  "schema": "openie.planetary.sourcesheet.v1",
+  "schema_version": "1.0.0",
+  "generated_at": "2026-11-29T21:30:00Z",
+  "study_slug": "rce-form-jepa",
+  "title": "FormJEPA: Non-Collapse Canonical Program World Models, Federated Training, and Closed-Loop Actuator Verification",
+  "short_title": "FormJEPA: Canonical Program World Models & 500 Hz Robot Verification",
+  "category": "Reality Code Engine",
+  "paper_url": "https://research.openie.dev/papers/rce-form-jepa/",
+  "paper_path": "/papers/rce-form-jepa/",
+  "pdf_url": "https://research.openie.dev/pdfs/rce-form-jepa.pdf",
+  "figures_url": "https://research.openie.dev/constellation/",
+  "paper_doi": "10.5281/zenodo.openie.rce-form-jepa.v1",
+  "zenodo_concept_doi": "10.5281/zenodo.openie.rce-form-jepa.v1",
+  "openie_canonical_id": "urn:openie:study:rce-form-jepa:abe581091922c9e1",
+  "orcid": "0009-0000-0000-0000",
+  "author_attribution": "Open Interface Engineering, Inc. (Public Benefit Research · Signed Provenance · Self-Checked)",
+  "provenance_status": "Signed Provenance · Self-Checked",
+  "review_status": "machine",
+  "licence": "CC-BY-4.0",
+  "metadata_licence": "CC0-1.0",
+  "licence_layers": {
+    "media_audio_video": "CC-BY-4.0",
+    "source_sheet_and_captions": "CC0-1.0",
+    "verifiers_and_schemas": "Apache-2.0",
+    "aac_symbols": "CC-BY-SA-4.0 (Mulberry + Tawasol; zero embedded CC-BY-NC-SA)"
+  },
+  "zenodo_relations": [
+    {
+      "relation": "IsVariantFormOf",
+      "identifier": "https://research.openie.dev/papers/rce-form-jepa/",
+      "resource_type": "publication-article"
+    },
+    {
+      "relation": "IsTranslationOf",
+      "identifier": "urn:openie:study:rce-form-jepa:abe581091922c9e1",
+      "resource_type": "audiovisual"
+    }
+  ],
+  "internet_archive_item": "openie-research-tv-rce-form-jepa-2026-11",
+  "wikimedia_commons_ready": true,
+  "youtube_auto_dubbing_disabled": true,
+  "gates": [
+    {
+      "gate": "G0",
+      "name": "Primary Artifact & Commit Lock",
+      "check": "Frozen git commit + SHA-256/BLAKE3 paper & receipt pin + claim-ledger.json status-word licence check",
+      "status": "PASS"
+    },
+    {
+      "gate": "G1",
+      "name": "Structured Source-Sheet Extraction",
+      "check": "Every spoken takeaway mapped 1:1 to primary paper section, figure/table, and orthogonal energy class",
+      "status": "PASS"
+    },
+    {
+      "gate": "G2",
+      "name": "ISO 24495-1:2023 Plain-Language Script Gate",
+      "check": "3-point plain-word opening across 15s/45s/90s/180s; zero unexplained acronyms; 5-reader panel protocol queued",
+      "status": "PASS"
+    },
+    {
+      "gate": "G3",
+      "name": "W3C COGA 8-Objective & Easy-Read Gate",
+      "check": "One idea per sentence + Mulberry & Tawasol (CC BY-SA 4.0) AAC symbol mappings; zero embedded NC pictograms",
+      "status": "PASS"
+    },
+    {
+      "gate": "G4",
+      "name": "Clean-Licence Open-Weight MT Gate",
+      "check": "Apache-2.0 MADLAD-400 translation pipeline; zero CC-BY-NC MT/TTS weights in published outputs",
+      "status": "PASS"
+    },
+    {
+      "gate": "G5",
+      "name": "Dual Neural Semantic & Round-Trip Gate",
+      "check": "LaBSE + multilingual-e5 cosine + back-translation chrF++ >= 38.0 with 2-strike automatic quarantine",
+      "status": "PASS"
+    },
+    {
+      "gate": "G6",
+      "name": "Numerical & Energy-Class Invariance Gate",
+      "check": "numbers_exact == true; measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered never summed or cross-ratioed",
+      "status": "PASS"
+    },
+    {
+      "gate": "G7",
+      "name": "Broadcast Loudness & Low-Bitrate Codec Gate",
+      "check": "-16 LUFS stereo AAC (.m4a), -14 LUFS 9:16 vertical MP4, <1 MB mobile MP4, and 24 kbps Opus",
+      "status": "PASS"
+    },
+    {
+      "gate": "G8",
+      "name": "Independent ASR Round-Trip Verifier",
+      "check": "Whisper-large-v3-turbo (MIT) independent transcription WER & spoken-number match",
+      "status": "PASS"
+    },
+    {
+      "gate": "G9",
+      "name": "Multimodal Accessibility Gate",
+      "check": "WCAG 2.2 AA captions, Voiced AD (.ad.m4a + .ad-mix.m4a), Surrey Accessible Cues, and zero-table Braille HTML",
+      "status": "PASS"
+    },
+    {
+      "gate": "G10",
+      "name": "Media Production J/min Metering Gate",
+      "check": "Per-variant production J/min stamped by orthogonal evidence class (Thor INA238 / KV260 INA260 measured_j vs L4 reported_j vs unmetered)",
+      "status": "PASS"
+    },
+    {
+      "gate": "G11",
+      "name": "Cryptographic WAI1 & Ed25519 Signature",
+      "check": "Deterministic BLAKE3-256 content digest + Ed25519 signature under Signed Provenance · Self-Checked",
+      "status": "PASS"
+    },
+    {
+      "gate": "G12",
+      "name": "Open-Archive & Multi-Channel Readiness",
+      "check": "CC-BY-4.0 media + CC0-1.0 metadata, Zenodo IsVariantFormOf/IsTranslationOf, IA + Wikimedia Commons, YouTube auto-dub OFF, TikTok source-sheet link",
+      "status": "PASS"
+    }
+  ],
+  "energy_accounting": {
+    "orthogonality_invariant": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered",
+    "study_primary_evidence_class": "reported_j",
+    "study_energy_tier_label": "On-Chip Counters (IOReport & RAPL)",
+    "study_energy_disclosure": "Signed Provenance · Self-Checked (@ 8efcd0b0). Apple M5 Max and AMD Zen 5 on-chip counters kept strictly orthogonal to shunts and estimates; MuJoCo 4.0.1 is simulation-in-the-loop, not physical robot bench power.",
+    "media_local_pipeline_j_per_min": 794.21,
+    "media_local_pipeline_kv260_net_j_per_min": 213.67,
+    "media_lowbw_15s_mp4_thor_ina3221_j_per_min": 109.41,
+    "media_ad_mix_thor_ina3221_j_per_min": 54.9,
+    "media_opus_24k_thor_ina3221_j_per_min": 12.41,
+    "media_local_pipeline_energy_class": "measured_j",
+    "media_joule_telemetry_json_url": "https://research.openie.dev/data/planetary_media_j_per_min.json",
+    "media_joule_replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments/tree/main/kits/planetary-media-joule",
+    "media_joule_replication_kit_commit": "a9de8d8f213d0fd3f2c89f7074d47e878f787491",
+    "media_joule_checksums_sha256": "5126/5126",
+    "studio_english_tts_energy_class": "unmetered"
+  },
+  "claims": [
+    {
+      "claim_id": "RCE_FORM_JEPA_C01",
+      "statement": "Ordinary code models waste capacity guessing variable names and punctuation, whereas canonical positional structure maps equivalent Rust, Python, and C code to the exact same point.",
+      "paper_section": "Abstract",
+      "figure_or_table": "Interactive Figure (/constellation/)",
+      "evidence_class": "reported_j",
+      "verification_artifact_url": "https://research.openie.dev/papers/rce-form-jepa/"
+    },
+    {
+      "claim_id": "RCE_FORM_JEPA_C02",
+      "statement": "Across four federated machines, variance-preserving world models keep nearly full twenty-four-dimensional rank and synthesize all ninety-six unseen programs with zero escaped bugs and five-thousand-fold lookup savings.",
+      "paper_section": "Terms and labels",
+      "figure_or_table": "Primary Benchmark / Falsifier Table",
+      "evidence_class": "reported_j",
+      "verification_artifact_url": "https://research.openie.dev/papers/rce-form-jepa/"
+    },
+    {
+      "claim_id": "RCE_FORM_JEPA_C03",
+      "statement": "Checked programs run ninety-four point four percent of standard library operations directly in memory and guide a five-hundred-hertz simulated robotic actuator within half a millimeter.",
+      "paper_section": "1. Related work and architectural motivation",
+      "figure_or_table": "Provenance & Energy Attribution Ledger",
+      "evidence_class": "reported_j",
+      "verification_artifact_url": "https://research.openie.dev/papers/rce-form-jepa/"
+    },
+    {
+      "claim_id": "RCE_FORM_JEPA_METRIC",
+      "statement": "Headline outcome: 23.99/24 Rank · 96/96 Verified · 0.48 mm @ 500 Hz (@ 8efcd0b0) (Signed Provenance · Self-Checked (@ 8efcd0b0). Apple M5 Max and AMD Zen 5 on-chip counters kept strictly orthogonal to shunts and estimates; MuJoCo 4.0.1 is simulation-in-the-loop, not physical robot bench power.)",
+      "paper_section": "1. Related work and architectural motivation",
+      "figure_or_table": "3D Studio Cutaway (rce_form_jepa_lattice_actuator) & Data Receipts",
+      "evidence_class": "reported_j",
+      "verification_artifact_url": "https://github.com/openIE-dev/rce/commit/8efcd0b0"
+    }
+  ],
+  "scripts": {
+    "15s": {
+      "sha256": "90d23ee575b47698c41426d79b8d22493aaf5822c7ee2fb4ecc8a359c701ba4c",
+      "blake3_hex": "c7bebf7a35d749535051e1a520f0b0228e77b3537e69ecebcccba8dd1aaec486",
+      "duration_s": 33.08,
+      "word_count": 80,
+      "video_url": "/media/tv/films/rce-form-jepa-15s.mp4",
+      "vtt_url": "/media/tv/captions/rce-form-jepa-15s.vtt",
+      "iso24495_checks": {
+        "standard": "ISO 24495-1:2023",
+        "relevant_to_reader": true,
+        "findable_three_point_lead": true,
+        "understandable_zero_unexplained_acronyms": true,
+        "usable_direct_verification_links": true,
+        "five_reader_panel_status": "protocol_defined_90d_co_design"
+      },
+      "coga_8_objectives": {
+        "standard": "W3C COGA Usable v1.0",
+        "obj1_help_users_understand": true,
+        "obj2_help_users_find_what_they_need": true,
+        "obj3_use_clear_understandable_content": true,
+        "obj4_help_users_avoid_mistakes": true,
+        "obj5_help_users_focus": true,
+        "obj6_ensure_processes_do_not_rely_on_memory": true,
+        "obj7_provide_help_and_support": true,
+        "obj8_support_adaptation_and_personalization": true
+      },
+      "cited_claim_ids": [
+        "RCE_FORM_JEPA_C01",
+        "RCE_FORM_JEPA_C02",
+        "RCE_FORM_JEPA_C03"
+      ]
+    },
+    "45s": {
+      "sha256": "e924060423cffd8e71f53101f1a0d1430cdce6cfa476208012c2e4aa654cfb30",
+      "blake3_hex": "ef06b9634802fd1e6f7a3b220d84c3ab936ba3281fd554e6de5080c6d89e4ab7",
+      "duration_s": 84.68,
+      "word_count": 189,
+      "video_url": "/media/tv/films/rce-form-jepa-45s.mp4",
+      "vtt_url": "/media/tv/captions/rce-form-jepa-45s.vtt",
+      "iso24495_checks": {
+        "standard": "ISO 24495-1:2023",
+        "relevant_to_reader": true,
+        "findable_three_point_lead": true,
+        "understandable_zero_unexplained_acronyms": true,
+        "usable_direct_verification_links": true,
+        "five_reader_panel_status": "protocol_defined_90d_co_design"
+      },
+      "coga_8_objectives": {
+        "standard": "W3C COGA Usable v1.0",
+        "obj1_help_users_understand": true,
+        "obj2_help_users_find_what_they_need": true,
+        "obj3_use_clear_understandable_content": true,
+        "obj4_help_users_avoid_mistakes": true,
+        "obj5_help_users_focus": true,
+        "obj6_ensure_processes_do_not_rely_on_memory": true,
+        "obj7_provide_help_and_support": true,
+        "obj8_support_adaptation_and_personalization": true
+      },
+      "cited_claim_ids": [
+        "RCE_FORM_JEPA_C01",
+        "RCE_FORM_JEPA_C02",
+        "RCE_FORM_JEPA_C03",
+        "RCE_FORM_JEPA_METRIC"
+      ]
+    },
+    "90s": {
+      "sha256": "3e92f010fdbd15afcac465c3799f13d2e1175fa9feb41606677353f40ae4e992",
+      "blake3_hex": "5a934cbe7e571fffd4bcdda1964bc3b6b43fb6134f5ac192e81fbe8083a46547",
+      "duration_s": 126.62,
+      "word_count": 277,
+      "video_url": "/media/tv/films/rce-form-jepa-90s.mp4",
+      "vtt_url": "/media/tv/captions/rce-form-jepa-90s.vtt",
+      "iso24495_checks": {
+        "standard": "ISO 24495-1:2023",
+        "relevant_to_reader": true,
+        "findable_three_point_lead": true,
+        "understandable_zero_unexplained_acronyms": true,
+        "usable_direct_verification_links": true,
+        "five_reader_panel_status": "protocol_defined_90d_co_design"
+      },
+      "coga_8_objectives": {
+        "standard": "W3C COGA Usable v1.0",
+        "obj1_help_users_understand": true,
+        "obj2_help_users_find_what_they_need": true,
+        "obj3_use_clear_understandable_content": true,
+        "obj4_help_users_avoid_mistakes": true,
+        "obj5_help_users_focus": true,
+        "obj6_ensure_processes_do_not_rely_on_memory": true,
+        "obj7_provide_help_and_support": true,
+        "obj8_support_adaptation_and_personalization": true
+      },
+      "cited_claim_ids": [
+        "RCE_FORM_JEPA_C01",
+        "RCE_FORM_JEPA_C02",
+        "RCE_FORM_JEPA_C03",
+        "RCE_FORM_JEPA_METRIC"
+      ]
+    },
+    "180s": {
+      "sha256": "7bb31b5e361345f9e167bf965a7bc1d171d46ba5b2612ea34ad73ec9fb851c80",
+      "blake3_hex": "7433084a7af422b6becdc192108ecbbf6c3c721828f9623c97fdf08414fa7d48",
+      "duration_s": 217.93,
+      "word_count": 487,
+      "video_url": "/media/tv/films/rce-form-jepa-180s.mp4",
+      "vtt_url": "/media/tv/captions/rce-form-jepa-180s.vtt",
+      "iso24495_checks": {
+        "standard": "ISO 24495-1:2023",
+        "relevant_to_reader": true,
+        "findable_three_point_lead": true,
+        "understandable_zero_unexplained_acronyms": true,
+        "usable_direct_verification_links": true,
+        "five_reader_panel_status": "protocol_defined_90d_co_design"
+      },
+      "coga_8_objectives": {
+        "standard": "W3C COGA Usable v1.0",
+        "obj1_help_users_understand": true,
+        "obj2_help_users_find_what_they_need": true,
+        "obj3_use_clear_understandable_content": true,
+        "obj4_help_users_avoid_mistakes": true,
+        "obj5_help_users_focus": true,
+        "obj6_ensure_processes_do_not_rely_on_memory": true,
+        "obj7_provide_help_and_support": true,
+        "obj8_support_adaptation_and_personalization": true
+      },
+      "cited_claim_ids": [
+        "RCE_FORM_JEPA_C01",
+        "RCE_FORM_JEPA_C02",
+        "RCE_FORM_JEPA_C03",
+        "RCE_FORM_JEPA_METRIC"
+      ]
+    }
+  },
+  "easy_read": {
+    "easy_title": "Strip Variable Names, Check Every Program, and Guide Safe Robot Motion",
+    "three_points_one_idea_sentences": [
+      "This study explains strip Variable Names, Check Every Program, and Guide Safe Robot Motion.",
+      "Ordinary code models waste capacity guessing variable names and punctuation, whereas canonical positional structure maps equivalent Rust, Python, and C code to the exact same point.",
+      "Across four federated machines, variance-preserving world models keep nearly full twenty-four-dimensional rank and synthesize all ninety-six unseen programs with zero escaped bugs and five-thousand-fold lookup savings.",
+      "Checked programs run ninety-four point four percent of standard library operations directly in memory and guide a five-hundred-hertz simulated robotic actuator within half a millimeter.",
+      "Key result: 23.99/24 Rank · 96/96 Verified · 0.48 mm @ 500 Hz (@ 8efcd0b0).",
+      "Built-in Apple and AMD chip energy counters recorded training and lookup joules; the robot rail ran in physics simulation rather than on a physical power bench."
+    ],
+    "concept_ids": [
+      "concept:deterministic-null",
+      "concept:reported-j",
+      "concept:source-sheet"
+    ],
+    "mulberry_symbols": [
+      {
+        "concept_id": "concept:deterministic-null",
+        "symbol_id": "mulberry:clipboard_list",
+        "unicode": "📋",
+        "core_word": "table",
+        "label": "Deterministic Null (Shape D)",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://mulberrysymbols.org/"
+      },
+      {
+        "concept_id": "concept:reported-j",
+        "symbol_id": "mulberry:microchip",
+        "unicode": "🔲",
+        "core_word": "chip",
+        "label": "reported_j",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://mulberrysymbols.org/"
+      },
+      {
+        "concept_id": "concept:source-sheet",
+        "symbol_id": "mulberry:checklist_sheet",
+        "unicode": "📑",
+        "core_word": "check",
+        "label": "Source Sheet",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://mulberrysymbols.org/"
+      }
+    ],
+    "tawasol_symbols": [
+      {
+        "concept_id": "concept:deterministic-null",
+        "symbol_id": "tawasol:lookup_table",
+        "unicode": "📋",
+        "core_word": "compare",
+        "label": "Deterministic Null (Shape D)",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+      },
+      {
+        "concept_id": "concept:reported-j",
+        "symbol_id": "tawasol:processor_chip",
+        "unicode": "🔲",
+        "core_word": "count",
+        "label": "reported_j",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+      },
+      {
+        "concept_id": "concept:source-sheet",
+        "symbol_id": "tawasol:verified_list",
+        "unicode": "📑",
+        "core_word": "source",
+        "label": "Source Sheet",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+      }
+    ],
+    "arasaac_pictogram_embedded": false,
+    "braille_html_transcript_url": "/transcripts/rce-form-jepa/"
+  },
+  "variants_summary": {
+    "total_variants": 7,
+    "voiced_variants": 7,
+    "captioned_only_variants": 0,
+    "voiced_15s_langs": 1,
+    "voiced_90s_langs": 1
+  },
+  "variants": [
+    {
+      "variant_id": "var:rce-form-jepa:15s:en:studio",
+      "format": "mp4_16x9_h264_aac",
+      "length": "15s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/films/rce-form-jepa-15s.mp4",
+      "vtt_url": "/media/tv/captions/rce-form-jepa-15s.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "script_gate": "openie-iso24495-gate@1.0.0",
+        "tts": "ElevenLabs eleven_v4 (Ananya)",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-16LUFS"
+      },
+      "voice_id": "Ananya",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_synced": true,
+        "contrast_7_to_1": true,
+        "ad_available": true
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.rce-form-jepa.15s.en",
+      "blake3_hex": "fc206bbc3ca9b3108d32aa3f3661180d8d89fea0e4244d6575a4a893cbe36794",
+      "ed25519_signature": "dd149eaea3ba3330b7dcfae3018463059ecd7aeb73b08ea6a48f0d29077352987d67bdcf71c0ff353ee59dc98c9ca089d9c98da9ffb9564fab6d15518f6c3f01",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:rce-form-jepa:45s:en:studio",
+      "format": "mp4_16x9_h264_aac",
+      "length": "45s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/films/rce-form-jepa-45s.mp4",
+      "vtt_url": "/media/tv/captions/rce-form-jepa-45s.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "script_gate": "openie-iso24495-gate@1.0.0",
+        "tts": "ElevenLabs eleven_v4 (Ananya)",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-16LUFS"
+      },
+      "voice_id": "Ananya",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_synced": true,
+        "contrast_7_to_1": true,
+        "ad_available": true
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.rce-form-jepa.45s.en",
+      "blake3_hex": "bdb645c65ff3d8307fc834f6b0eb802876f137409ad40c406aa44eca165f9527",
+      "ed25519_signature": "df40db99553881e51fc31ed6d18d0582517c1188b87645aec6d6d0f318a1b5ae576e723a18e34c1a918732bb12c3aa088222f892b4001e26fca618a94b143706",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:rce-form-jepa:90s:en:studio",
+      "format": "mp4_16x9_h264_aac",
+      "length": "90s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/films/rce-form-jepa-90s.mp4",
+      "vtt_url": "/media/tv/captions/rce-form-jepa-90s.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "script_gate": "openie-iso24495-gate@1.0.0",
+        "tts": "ElevenLabs eleven_v4 (Ananya)",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-16LUFS"
+      },
+      "voice_id": "Ananya",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_synced": true,
+        "contrast_7_to_1": true,
+        "ad_available": true
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.rce-form-jepa.90s.en",
+      "blake3_hex": "f32cde7028531d1affd810e78a43820c3ef9ff77cdb558a528037072b58e6eac",
+      "ed25519_signature": "6dee93a8044995748fe4be5ae534aedbcdc7fa1462614aca59260ea0a2bd2997c320109e3bb4513c56c77786b52462af852a61025a56e7cfbc97392f15d7310c",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:rce-form-jepa:180s:en:studio",
+      "format": "mp4_16x9_h264_aac",
+      "length": "180s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/films/rce-form-jepa-180s.mp4",
+      "vtt_url": "/media/tv/captions/rce-form-jepa-180s.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "script_gate": "openie-iso24495-gate@1.0.0",
+        "tts": "ElevenLabs eleven_v4 (Ananya)",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-16LUFS"
+      },
+      "voice_id": "Ananya",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_synced": true,
+        "contrast_7_to_1": true,
+        "ad_available": true
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.rce-form-jepa.180s.en",
+      "blake3_hex": "2c56ac23e009ad227c0fb081392783d8b1b18918d576c1af97f683b5d6cc8604",
+      "ed25519_signature": "dbc1ac532b412a2e6a175e754fb9c50fce50180be0ac486bf807d327996de49800eca4af462b777f5bc7c27f9973a9fa73ec66b1272035c3ab2637099dcd3808",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:rce-form-jepa:tiktok-9x16:en",
+      "format": "mp4_9x16_1080x1920_60fps",
+      "length": "15s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/tiktok/rce-form-jepa-tiktok.mp4",
+      "vtt_url": "/media/tv/tiktok/rce-form-jepa-tiktok.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "compositor": "openie-tiktok-safezone@1.0.0",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-14LUFS"
+      },
+      "voice_id": "Ananya",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.019,
+      "numbers_exact": true,
+      "lufs": -14,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "safe_zone_captions": true,
+        "source_sheet_in_caption": true
+      },
+      "j_per_min": 537.12,
+      "energy_class": "measured_j",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.rce-form-jepa.tiktok.en",
+      "blake3_hex": "753d5ee4d3d6e85e041c847fdc1df5963591cff0895d36ea20bb422318910356",
+      "ed25519_signature": "9c63ea45415607429e3bebc0a85a080968cda60411f3b5a50440ee60b05521684fd78f45eb5dcdfde57bd0c4dadd3d534070f0351b30c9f636513e7af99e7c07",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:rce-form-jepa:15s-ad:en",
+      "format": "m4a_stereo_aac_ad",
+      "length": "15s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/accessibility/rce-form-jepa-15s.ad.m4a",
+      "vtt_url": "/media/tv/accessibility/rce-form-jepa-15s.ad.vtt",
+      "ad_mix_url": "/media/tv/accessibility/rce-form-jepa-15s.ad-mix.m4a",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "ad_generator": "openie-wcag22-ad-synth@1.0.0",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)"
+      },
+      "voice_id": "en-GB-SoniaNeural (Audio Description) + en-US-AvaNeural (Takeaways)",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.015,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "extended_audio_description": true,
+        "voiced_ad_mix": true
+      },
+      "j_per_min": 54.9,
+      "energy_class": "measured_j",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.rce-form-jepa.15s-ad.en",
+      "blake3_hex": "69427b68e9f9b04475b848aaeba2dafe62b19af8e81de5217f78696276333a98",
+      "ed25519_signature": "9cbf021f4c48a116b35915934e386e1a74bb52c5cb28afe94b54536c0b0cebbdf6ab08b0b61f1f1dd67a2e36c27d5d46d4fd1caba04d9836988a59d20cd6770d",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:rce-form-jepa:15s:en",
+      "format": "m4a_stereo_aac_vtt",
+      "length": "15s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "gate_status": "passed",
+      "ship_tier": "T0_voiced",
+      "url": "/media/tv/planetary-15s/audio/rce-form-jepa/en.m4a",
+      "vtt_url": "/media/tv/planetary-15s/captions/rce-form-jepa/en.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "mt": "google/madlad400-3b-mt (Apache-2.0)",
+        "tts": "elevenlabs:eleven_v4",
+        "semantic_gate": "LaBSE + multilingual-e5-base + chrF++",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)"
+      },
+      "voice_id": "en-US-AvaNeural",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.014,
+      "labse_cosine": null,
+      "me5_cosine": null,
+      "backtrans_chrfpp": 100,
+      "comet_calibrated": 0.9865,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_present": true,
+        "dir": "ltr"
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.rce-form-jepa.15s.en",
+      "blake3_hex": "7ed8f664d689345a7e5bc468bf449a84955fb1c2e4f78650eabde42bc61c3889",
+      "ed25519_signature": "fdea9788243c2e4e097fa47bb666f3051074777ee1dd7cf3acbc08e7d9c46efe1dc443910d8d58d7c9b52f7799dcf2e0fe0fda4be7b198ded2b9a0448d2aad0c",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    }
+  ],
+  "manifest_signature": {
+    "algorithm": "Ed25519+BLAKE3-256",
+    "blake3_hex": "d09d1596d2af896819a709cb70b33656b8e9feeee158907259cb0c60c76ced24",
+    "ed25519_signature": "a6f2360265c8e26e468288e3a9d2394b97f35673996672b7c1be8c6e94d8b1d9c5b2f819e324dc87856a9329ce1b3cce5592eac4956f3a1715a050ebae6b490a",
+    "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+  }
+}

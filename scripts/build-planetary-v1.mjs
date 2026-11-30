@@ -257,7 +257,7 @@ const EXTRA_CONCEPTS = [
       arasaacKeywordHintOnly: 'checklist',
     },
     relatedStudies: [
-      { url: '/sourcesheets/', label: 'OpenIE Checkable Source Sheets (29/29)' },
+      { url: '/sourcesheets/', label: 'OpenIE Checkable Source Sheets (31/31)' },
       { url: '/blueprint/', label: 'Planetary Research Media Blueprint v1.0' },
       { url: '/tv/', label: 'OpenIE Research TV' },
     ],
@@ -887,6 +887,8 @@ const EP_TO_STUDY_SLUG = {
   'ep15-codon-lut6-m2-silicon': 'lut6-codon-nucleus',
   'ep16-unsiloeing-planetary-wai-commons': 'communication-avalanche',
   'ep17-compiled-agency': 'from-ephemeral-inference-to-compiled-agency',
+  'ep18-form-jepa-constellation-270': 'rce-form-jepa',
+  'ep19-ltcb-cm7-standards-sel4-h56': 'standards-spec-barrier',
 };
 
 const radioAssets = {};
@@ -1035,7 +1037,7 @@ SIGN_LANGUAGES.forEach((sl, sIdx) => {
     co_design_status: 'co_design_pending',
     partner_scope: sl.org,
     zero_unreviewed_ai_avatars: true,
-    '15s': { voiced_count: 0, captioned_count: 0, text_count: 29, sign_videos_count: 0, status: 'co_design_pending', review_status: 'machine', reviewer_orcid: null },
+    '15s': { voiced_count: 0, captioned_count: 0, text_count: tvStudies.length, sign_videos_count: 0, status: 'co_design_pending', review_status: 'machine', reviewer_orcid: null },
     '45s': { voiced_count: 0, captioned_count: 0, text_count: 0, sign_videos_count: 0, status: 'co_design_pending', review_status: 'machine', reviewer_orcid: null },
     '90s': { voiced_count: 0, captioned_count: 0, text_count: 0, sign_videos_count: 0, status: 'co_design_pending', review_status: 'machine', reviewer_orcid: null },
     '180s': { voiced_count: 0, captioned_count: 0, text_count: 0, sign_videos_count: 0, status: 'co_design_pending', review_status: 'machine', reviewer_orcid: null },
@@ -1061,7 +1063,7 @@ const cuesStudiesCount = Object.values(studyAssets).filter((s) => s.cues_vtt_exi
 const mobileMp4StudiesCount = Object.values(studyAssets).filter((s) => s.mobile_mp4_exists).length;
 const totalSpeakersMillions = spokenLangs.reduce((s, l) => s + (l.speakers_millions || 0), 0);
 
-const generatedAt = '2026-11-26T19:35:00Z';
+const generatedAt = '2026-11-29T21:30:00Z';
 
 const coverageJson = {
   generated_at: generatedAt,
@@ -1336,11 +1338,13 @@ const radioEasyReadList = radioEpisodes.map((ep) => {
   });
 
   // Build crisp 1-idea-per-sentence Easy Read sentences for every Radio episode
-  const castNames = (ep.panel || ['Elena', 'Marcus', 'Rohan']).join(', ');
+  const castList = ep.panel || ['Elena', 'Marcus', 'Rohan'];
+  const castNames = castList.join(', ');
+  const castWord = castList.length === 4 ? 'four-voice' : 'three-voice';
   const firstTurn = ep.turns?.[0]?.text || ep.summary || '';
   const cleanLead = firstTurn.split(/(?<=[.!?])\s+/)[0] || ep.subtitle || ep.title;
   const easySentences = [
-    `Episode ${ep.number} is a three-voice research conversation with ${castNames}.`,
+    `Episode ${ep.number} is a ${castWord} research conversation with ${castNames}.`,
     `Topic in plain words: ${ep.subtitle || ep.title}.`,
     cleanLead.length <= 150 ? cleanLead : cleanLead.slice(0, 147).replace(/\s+\S*$/, '') + '.',
     'Every claim links to a public source sheet and cryptographic WAI1 receipt.',
@@ -1916,5 +1920,5 @@ if (syndUpdated > 0 || !syndicationCatalog.source_sheets_wired) {
 console.log(
   `[build-planetary-v1] OK: ${tvStudies.length} studies, ${coverageJson.total_films_count} films, ${radioEpisodes.length} radio episodes, ` +
   `${upgradedTerms.length} Mulberry+Tawasol AAC concepts, ${voiced15sLangs.length} voiced 15s langs (${voiced90sLangs.length} voiced 90s langs, ${rssLangsOnDisk.length} Radio RSS feeds), ` +
-  `29 signed [G0-G12] source sheets emitted.`
+  `${tvStudies.length} signed [G0-G12] source sheets emitted.`
 );

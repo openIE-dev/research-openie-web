@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary.sourcesheet.v1",
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-26T19:35:00Z",
+  "generated_at": "2026-11-29T21:30:00Z",
   "study_slug": "from-ephemeral-inference-to-compiled-agency",
   "title": "From Ephemeral Inference to Compiled Agency: A Position Paper on Verifiable, Energy-Accounted Computing",
   "short_title": "From Ephemeral Inference to Compiled Agency",
@@ -4545,8 +4545,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "d5ac266794ed272e9093124c5dc6b5fab460a4487f5ebc639f48f9c9c3ce8cbc",
-    "ed25519_signature": "3463f950998d58e79e0c1668cded13b25ac80612fbe8b5377947d4fd39276b1452c7ecede16f021bb1bdfdd35ac2ec182a92f689916b196b9dd3255692031e0e",
+    "blake3_hex": "f53fcb0134f66e280358ce71f5cc7db045d66a063f11e7cb0cae3b97dd271f9c",
+    "ed25519_signature": "755a2e189d2bc2c49161467f9ca83c1c15cca26395b37d99852696cfbbbdf17be091849eea37f9222e3e1bbc7f8d5ba18d1c49ff62d70f9cb80c12aadd82030b",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

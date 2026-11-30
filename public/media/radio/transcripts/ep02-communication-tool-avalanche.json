@@ -350,10 +350,10 @@
       "href": "/papers/communication-avalanche/"
     }
   ],
-  "canonical_id": "art:radio:ep02-communication-tool-avalanche:7c95afdf95ac3f0b",
+  "canonical_id": "art:radio:ep02-communication-tool-avalanche:159162bcb1876967",
   "wai_envelope_url": "/media/radio/wai/ep02-communication-tool-avalanche.wai",
-  "wai_content_blake3": "678bdaa24913eb44b85f2e071dd329456160804f7dec685a3cf3782ddaedabbf",
-  "wai_sha256": "f4de6993339efcd71fcf7667b2642c1ce6b9d6bd732d6ab38e6e255be95b2012",
-  "wai_byte_length": 5697,
+  "wai_content_blake3": "472dc2a4e4d240d30562be0a1adede0c24e2aa65e7485791679fb1e4c48eb35f",
+  "wai_sha256": "9f36e3e6736f4a0d720478ba756ee7404357fac202cc31755af13b850f5943ee",
+  "wai_byte_length": 5702,
   "commons_citation_url": "https://scholar.askdavidc.ai/idea?id=5dfdaa350a717b92"
 }

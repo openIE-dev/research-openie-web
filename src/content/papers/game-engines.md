@@ -353,3 +353,11 @@ Every source above was read in full at the passage cited, except: the GameCraft-
 Not read, paywalled or otherwise unavailable: T. Schaul, "A Video Game Description Language for Model-based or Interactive Learning," IEEE CIG 2013, doi:10.1109/CIG.2013.6633610; J. Gregory, *Game Engine Architecture*, doi:10.1201/9781315267845. M. Ebner et al., "Towards a Video Game Description Language," doi:10.4230/DFU.Vol6.12191.85, is open access but was not read for this study.
 
 Across all nine empirical suites (`GE-H1` through `GE-H9`), `measured_j = None` and `board_metered = false` on all six hosts (strictly separating macOS `L3` per-process `ri_energy_nj`, Linux `L2` socket/core `RAPL` `reported_j`, and Windows 11 `L3` `GetProcessTimes`/`QueryProcessCycleTime` activity counters, and keeping the Chrono-Budget Arena's `est_j` mechanics strictly analytical). Two deliberate static limits remain documented: in `GE-H6`, bare untagged `i64` scalars without unit or coordinate-space newtype structs accounted for `2 / 130` false negatives; and in `GE-H9`, official `GameCraft-Bench` VLM-judged visual scoring over `140` natural-language prompts was not run because it evaluates open-ended LLM asset/project synthesis and external VLM rubric grading rather than deterministic Form-to-engine behavior compilation.
+
+### 8.1 November 2026 Deterministic Engine, Autonomous CAD, and Browser Ecosystem Addendum
+
+Three companion engineering milestones across the OpenIE runtime, spatial-CAD, and browser stack extend the fixed-point simulation, B-Rep asset, and WebMCP boundaries above:
+
+- **`Ferrum v49.0.0` (`macos-game-engine @ bce90973`)**: Scales lockstep simulation to **`30` deterministic `Q16.16` fixed-point worlds** exposed through **`428` MCP tools**, pairing post-quantum group state synchronization (`MLS RFC 9420 TreeKEM`) with real-time `RoQ` (RTP over QUIC) / `WebTransport` streaming and multipath `MP-QUIC` session continuity.
+- **`openie-cad @ 0f9c555b`**: Ships the `CADGenBench` autonomous 6-tool OpenCASCADE (`occt_*`) B-Rep solid editing loop coupled to deterministic multi-angle `render_views` inspection and `openie-cad-lens` geometric verification.
+- **`waibrowser v37.0.0 @ ee9a22b`**: Advances the deterministic browser and WebMCP automation surface to **`845 / 845` passing conformance checks**.

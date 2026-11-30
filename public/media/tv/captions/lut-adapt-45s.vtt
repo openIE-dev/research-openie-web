@@ -2,41 +2,49 @@ WEBVTT
 NOTE OpenIE Research TV v3.0 — lut-adapt (45s) Narrator Jenny
 
 1
-00:00:00.280 --> 00:00:03.026
-First, most requests repeat solved patterns,
+00:00:00.280 --> 00:00:04.697
+First, most requests repeat solved patterns, so tiny six-input truth tables and
 
 2
-00:00:03.026 --> 00:00:07.396
-so running a giant neural network every time wastes memory and energy.
+00:00:04.697 --> 00:00:10.064
+native lossless compression shrink one gigabyte of Wikipedia below one hundred eighty megabytes.
 
 3
-00:00:07.836 --> 00:00:11.141
-Second, this cascade checks tiny truth tables first and
+00:00:10.224 --> 00:00:15.212
+Second, guided width search and sixty-four-kilobyte lookup vaults close all twenty-five official
 
 4
-00:00:11.141 --> 00:00:14.867
-streams specialist model slices from storage only when needed.
+00:00:15.212 --> 00:00:20.407
+interactive reasoning games and thirty-one campaign levels across twenty bit-exact hardware fabrics.
 
 5
-00:00:15.307 --> 00:00:18.764
-Third, once an automated test certifies a new answer,
+00:00:20.567 --> 00:00:24.869
+Third, physical board shunts measure up to three-hundred-ninety-three-fold energy cuts
 
 6
-00:00:18.764 --> 00:00:22.352
-it compiles downward into a reusable millisecond skill.
+00:00:24.869 --> 00:00:31.271
+alongside one-hundred-thirty-three-megahertz open-source gateware and one hundred ninety-four six-kernel machine-checked proofs.
 
 7
-00:00:22.792 --> 00:00:28.814
-Learning a tough piano measure takes slow concentration once, then turns into effortless muscle memory.
+00:00:31.431 --> 00:00:40.355
+At commit f40d642, our zero-dependency Rust context-mixing codec shatters the 180-megabyte barrier on one-gigabyte enwik9 at
 
 8
-00:00:28.814 --> 00:00:35.478
-Yet computers usually keep sixty-six gigabytes of neural weights wired in RAM just to solve recurring coding bugs.
+00:00:40.355 --> 00:00:49.567
+175.07 megabytes—1.4006 bits per byte—and reaches 21.41 megabytes on enwik8. Paired with sixteen-bank 64-kilobyte lookup vaults,
 
 9
-00:00:35.918 --> 00:00:42.443
-Streaming four-bit specialist slices holds a thirty-five-billion-parameter model inside nine hundred seventy megabytes of
+00:00:49.567 --> 00:00:58.060
+guided width search closes all twenty-five official interactive reasoning games and thirty-one of 183 campaign levels.
 
 10
-00:00:42.443 --> 00:00:48.267
-active RAM while compiling verified fixes downward into sub-millisecond lookups with zero broken code edits.
+00:00:58.220 --> 00:01:06.690
+Across twenty bit-exact hardware fabrics, Jetson Thor physical direct-current shunts record 231.49 times
+
+11
+00:01:06.690 --> 00:01:13.451
+lower energy in Window 31 and 393.15 times in Window 27, alongside 133.03-megahertz
+
+12
+00:01:13.451 --> 00:01:24.039
+open-source Artix-7 bitstreams and 194 local—1,558 fleet-wide—six-kernel Lean 4.36.0 proofs under Signed Provenance, Self-Checked.

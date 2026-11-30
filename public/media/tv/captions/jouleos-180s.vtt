@@ -2,97 +2,105 @@ WEBVTT
 NOTE OpenIE Research TV v3.0 — jouleos (180s) Narrator Bobby
 
 1
-00:00:00.360 --> 00:00:07.141
-First, today's computers stack many separate layers, and AI agents are bolted on top unchanged.
+00:00:00.360 --> 00:00:03.656
+First, instead of bolting AI agents onto legacy kernels,
 
 2
-00:00:07.701 --> 00:00:14.158
-Second, none of those layers asks beforehand how much energy an agent's action will actually spend.
+00:00:03.656 --> 00:00:11.660
+twenty-six isolated user domains and three virtual machines run atop a mathematically checked microkernel with zero kernel-mode drivers.
 
 3
-00:00:14.718 --> 00:00:21.614
-Third, an agent machine must measure energy, enforce strict budgets, and refuse actions that break them.
+00:00:12.200 --> 00:00:17.040
+Second, every driver, network parser, and signature check stays unprivileged in user
 
 4
-00:00:22.174 --> 00:00:29.683
-New agent-safety platforms add sandboxes, external watchdogs, and policy wrappers on top of Linux, macOS, or Windows
+00:00:17.040 --> 00:00:23.033
+space while live four-core microcontroller silicon and dual neural accelerators enforce hardware quorum.
 
 5
-00:00:29.683 --> 00:00:37.580
-kernels. That engineering solves real file and network containment problems, yet it treats the underlying process model as
+00:00:23.573 --> 00:00:29.054
+Third, before any action commits, fifty-five formal proofs, post-quantum cryptographic seals,
 
 6
-00:00:37.580 --> 00:00:45.477
-permanently fixed—where an agent remains an ordinary guest program and no kernel gates commits on certified energy bounds.
+00:00:29.054 --> 00:00:34.064
+and seventy-eight-thousand-pair budget checks refuse uncertified or over-budget work.
 
 7
-00:00:46.037 --> 00:00:52.918
-Before naming any commercial product, our study teaches the ten-step stack from bare silicon, chip, board, and
+00:00:34.604 --> 00:00:41.168
+Modern agent sandboxes jail files or count virtual instructions while treating the underlying host kernel as unchangeable.
 
 8
-00:00:52.918 --> 00:01:00.863
-firmware through instruction sets, hardware abstraction, kernels, compilers, and programs right up to the human interface. Even
+00:00:41.168 --> 00:00:47.516
+Walking the ten-step stack from bare silicon up to the human screen reduces operating-system confusion to six distinct
 
 9
-00:01:00.863 --> 00:01:08.620
-formally verified microkernels prove functional C code correctness while saying nothing at all about joules or power limits.
+00:00:47.516 --> 00:00:54.242
+contracts—and shows that no mainstream kernel gates irreversible commits on a certified result inside a bounded energy grant.
 
 10
-00:01:09.180 --> 00:01:17.960
-Closing that architectural gap requires four linked open contracts: an energy-oriented schedule ordered cheapest operator first rather
+00:00:54.782 --> 00:01:04.505
+At Horizon H56 commits d744028 and 87b3a52, the hypervisor architecture hosts twenty-six isolated protection domains and three virtual machines
 
 11
-00:01:17.960 --> 00:01:27.002
-than billed in tokens, narrowing capability-and-joule grants checked outside the AI model, transactional commits bounded by preconditions,
+00:01:04.505 --> 00:01:13.820
+atop seL4 with zero lines of device driver, TLS, JSON, or digital-signature code inside Ring 0. High-throughput inter-domain channels run
 
 12
-00:01:27.002 --> 00:01:35.651
-postconditions, invariants, and joule ceilings, and an eight-step isolation ladder carrying honest hardware or estimator meter tags.
+00:01:13.820 --> 00:01:23.476
+over VirtIO 1.2 MultiPort rings in unprivileged Ring 3, shrinking the privileged computing base to capability and scheduling primitives alone.
 
 13
-00:01:36.211 --> 00:01:42.687
-Even built-in processor energy counters on modern chips are partly mathematical models rather than inline wire
+00:01:24.016 --> 00:01:31.822
+On live Alif Ensemble DK-E7 embedded silicon, four heterogeneous Arm cores orchestrate dual Ethos-U55 neural processors compiled
 
 14
-00:01:42.687 --> 00:01:50.457
-shunts, missing operand-level variations. Our monotone lattice algebra tests all seventy-eight thousand four hundred pairs of sensor
+00:01:31.822 --> 00:01:40.544
+via Vela alongside bidirectional J28 DWMAC Ethernet quorum links. Cheapest-first scheduling tries deterministic checks and tiny local operators
 
 15
-00:01:50.457 --> 00:01:57.168
-boundaries and attribution rules so combining a hardware shunt with an estimate always preserves the weaker label.
+00:01:40.544 --> 00:01:48.167
+before escalating, while tool responses arrive tagged strictly as passive data so prompt injection cannot seize control flow.
 
 16
-00:01:57.728 --> 00:02:04.971
-In our three-dimensional stack view, authorization runs strictly outside the language model, and every tool response
+00:01:48.707 --> 00:01:58.847
+Long-lived sovereign devices require quantum-resistant attestation. Capability grants, crash-safe write-ahead holds, and deterministic binary
 
 17
-00:02:04.971 --> 00:02:12.839
-arrives tagged as untrusted passive data rather than executable instructions so poisoned prompts cannot hijack control. Before
+00:01:58.847 --> 00:02:08.556
+receipts integrate ML-KEM-512 key establishment, ML-DSA-44 lattice signatures, stateless SLH-DSA-SHA3-128 anchors, and lightweight NIST
 
 18
-00:02:12.839 --> 00:02:20.769
-any actuation begins, the runtime reserves a crash-safe energy hold and settles a hash-chained cryptographic receipt afterward.
+00:02:08.556 --> 00:02:17.545
+SP 800-232 Ascon authenticated encryption—denying any revoked, duplicate, or over-budget actuation before side effects occur.
 
 19
-00:02:21.329 --> 00:02:28.782
-Across seven Rust workspace crates, three hundred ten automated conformance tests verify deterministic binary encoding
+00:02:18.085 --> 00:02:27.622
+Fifty-five machine-checked Lean 4.36.0 theorems formalize capability narrowing, two-phase conservation, and isolation invariants. In parallel,
 
 20
-00:02:28.782 --> 00:02:36.803
-without floating-point ambiguity, reject revoked, duplicate, or over-budget calls, replay exact ledger balances after simulated
+00:02:27.622 --> 00:02:35.010
+310 automated tests in our public seven-crate Rust spine verify all 280 by 280—78,400—provenance-lattice state
 
 21
-00:02:36.803 --> 00:02:43.308
-power loss, and automatically drop net energy splits whenever host idle power drifts past five percent.
+00:02:35.010 --> 00:02:42.802
+pairs so modeled processor counters or analytical estimates can never silently upgrade into physical shunt readings.
 
 22
-00:02:43.868 --> 00:02:50.256
-This white paper is written as an honest architectural review and requirement guide, never an inflated
+00:02:43.342 --> 00:02:50.686
+This three-dimensional hardware cutaway shows the emerald zero-driver Ring-0 separation core beneath a translucent isolation shield,
 
 23
-00:02:50.256 --> 00:02:58.837
-product pitch. Ratios cited from the private Joule Operating System repository—such as hundred-thousand-fold corpus efficiency claims—are
+00:02:50.686 --> 00:02:56.918
+flanked by dual cyan neural accelerator blocks, four-core quorum buses, and an amber post-quantum receipt vault.
 
 24
-00:02:58.837 --> 00:03:06.791
-explicitly flagged as unverified project claims rather than measurements, and bare-metal external power metering remains unset.
+00:02:57.458 --> 00:03:04.131
+Every claim carries explicit provenance boundaries: the ten-step stack guide, 310-test Rust reference spine, and
+
+25
+00:03:04.131 --> 00:03:12.174
+Horizon H56 formal and DK-E7 hardware quorum receipts carry Signed Provenance, Self-Checked—not externally peer-reviewed—while the core
+
+26
+00:03:12.174 --> 00:03:20.158
+JouleOS tree remains private and internal README efficiency aspirations are explicitly separated from hardware wattmeter measurements.

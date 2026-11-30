@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary.sourcesheet.v1",
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-26T19:35:00Z",
+  "generated_at": "2026-11-29T21:30:00Z",
   "study_slug": "eco-compute",
   "title": "Why Every Bit Pays Joules: The Compute Substrate",
   "short_title": "Why Every Bit Pays Joules",
@@ -2672,8 +2672,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "88385359b3da0e1d396505667f8bf3b940047696d32ea8570cd048da943556d9",
-    "ed25519_signature": "458bf55ea21fd03bfb11cbc6b9fd6130d9cc91d9759a728d540988a065bb5ed5023f760362144ed1b0af3bf10bb1e2683ce9a3a2ae85754339b5926ee084300a",
+    "blake3_hex": "1fe700a96500ba2680bf242c7aea77bd3509a2f7a36dc04b0b50a2db97731a39",
+    "ed25519_signature": "05fe7ec9944981a87682288fffe6c54b6c1d7c8cf9b900477d61f15273d03268e235a1206b52e8992abed40662bfdfbc4607ff4f169ce8c25151ec91fd52df01",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

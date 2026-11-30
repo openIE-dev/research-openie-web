@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary.sourcesheet.v1",
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-26T19:35:00Z",
+  "generated_at": "2026-11-29T21:30:00Z",
   "study_slug": "eco-database",
   "title": "Sub-Microsecond State, Memory, and Verifiable Logs",
   "short_title": "Sub-Microsecond State & Verifiable Logs",
@@ -2653,8 +2653,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "7883123c47e87e9c4fdcd8ca8efd84784c009590c0d93cf8bcac2c16f38799e7",
-    "ed25519_signature": "edc827a94fb53502ec8a8608a8ff5a6919365a3482177dce8a04d0313541cc0b797b144e3c3b3f9196800b30ceec8d0f7d70288d710734a15bde05d4f7d64200",
+    "blake3_hex": "eea51936fa84e1b30503939fa51b8571ce4ffd118c0d08360ccb88f03173a8a2",
+    "ed25519_signature": "73b1dda997a1602e2a2cefe5f0072b1e4c81ad133d5a74617b49cd99cdf0cfdc9155a384964b121c98bb166f14cea122c6f99432973370d47ad20c44faf0ff00",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

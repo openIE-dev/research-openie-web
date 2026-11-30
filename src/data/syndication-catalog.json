@@ -1,7 +1,7 @@
 {
   "schema": "openie.syndication_catalog.v2",
   "version": "1.1.0",
-  "updated": "2026-11-26",
+  "updated": "2026-11-29",
   "human_in_gate": false,
   "provenance_status": "Signed Provenance · Self-Checked",
   "verification_url": "https://blog.openie.dev/verification/",
@@ -12,14 +12,14 @@
     "code_schema_envelopes": "Apache-2.0"
   },
   "summary_metrics": {
-    "study_count": 29,
-    "medium_articles_count": 29,
-    "blog_manifests_count": 29,
-    "x_threads_count": 29,
-    "x_posts_total": 145,
+    "study_count": 31,
+    "medium_articles_count": 31,
+    "blog_manifests_count": 31,
+    "x_threads_count": 31,
+    "x_posts_total": 155,
     "x_max_weighted_chars_limit": 280,
     "x_max_weighted_chars_observed": 280,
-    "tiktok_bundles_count": 29,
+    "tiktok_bundles_count": 31,
     "ecosystem_tiers_count": 6,
     "ecosystem_entries_count": 36,
     "publishos_literary_archives_count": 22,
@@ -157,8 +157,8 @@
     }
   },
   "ledger": {
-    "ledger_blake3": "6ca758a94572a848f935a60999ea9ddc0224c3f4b9572d2ec5d9e117399918fc",
-    "entry_count": 116,
+    "ledger_blake3": "8198f5fce0902df5f6069cdad46a3bcebc98c66f97805e456a3b6ddccc481c69",
+    "entry_count": 124,
     "entries": {
       "blog_manifest:agency": {
         "ledger_key": "blog_manifest:agency",
@@ -281,6 +281,17 @@
         "canonical_id": "blake3:tv:7aa479ced7a5cc1a84a07d286ab1d6143f62fe59ceaf75750190ae134730de3e",
         "remote_url": "https://blog.openie.dev/posts/eco-synthesis/"
       },
+      "blog_manifest:from-ephemeral-inference-to-compiled-agency": {
+        "ledger_key": "blog_manifest:from-ephemeral-inference-to-compiled-agency",
+        "channel": "blog_manifest",
+        "item_id": "from-ephemeral-inference-to-compiled-agency",
+        "direction": "outbound",
+        "content_blake3": "fc1ada6c31b017f64812158b60e25872214a615adb168bd7fae242218fe48291",
+        "status": "live_post_review",
+        "updated_utc": "2026-11-26T08:00:00Z",
+        "canonical_id": "blake3:shot6:09d009b20ef5c8a79118a7da52729d65c21d4f2201f631b5c74eb1ec93619fe7",
+        "remote_url": "https://blog.openie.dev/posts/from-ephemeral-inference-to-compiled-agency/"
+      },
       "blog_manifest:game-engines": {
         "ledger_key": "blog_manifest:game-engines",
         "channel": "blog_manifest",
@@ -319,10 +330,10 @@
         "channel": "blog_manifest",
         "item_id": "jouleos",
         "direction": "outbound",
-        "content_blake3": "d042bfacf7e27cb5f2d2315fc0471b9dfea777baaccc835b2a83000e1765c037",
+        "content_blake3": "faa7a8a76471e94beb1f5fafe403aa39fae2f618f096472a8a06f2824698cdff",
         "status": "live_post_review",
-        "updated_utc": "2026-11-25T13:30:00Z",
-        "canonical_id": "blake3:tv:7dc57a2972460389e4fabd076f069c237545d6154f816d489335f8b3eed65e07",
+        "updated_utc": "2026-11-29T21:00:00Z",
+        "canonical_id": "blake3:tv:c2ae6f158f558ad8221db3eb8dffcf8b24bd49200334b225ae3ab33426476d6c",
         "remote_url": "https://blog.openie.dev/posts/jouleos/"
       },
       "blog_manifest:latency": {
@@ -341,10 +352,10 @@
         "channel": "blog_manifest",
         "item_id": "lut-adapt",
         "direction": "outbound",
-        "content_blake3": "ee6d82bbcf063c636d35370915d865ca8f312f061a57164509eceeb068d17b84",
+        "content_blake3": "33d10444d3cf58452c9a36002a1550db9e4c1840afd6ff4ffb0f1f9e8166f1f1",
         "status": "live_post_review",
-        "updated_utc": "2026-11-25T13:30:00Z",
-        "canonical_id": "blake3:tv:f5f2551c2e873bdc7af0ce1e380b0a888679c3ade804cbec637a62785734ec8d",
+        "updated_utc": "2026-11-29T21:00:00Z",
+        "canonical_id": "blake3:tv:6ff7d89f47f3bebe1a34ab1a958017421ae4ff417261511f328cefb20050d8a2",
         "remote_url": "https://blog.openie.dev/posts/lut-adapt/"
       },
       "blog_manifest:lut6-codon-nucleus": {
@@ -374,10 +385,10 @@
         "channel": "blog_manifest",
         "item_id": "rce",
         "direction": "outbound",
-        "content_blake3": "945537d17a63c1c0c1b80a15f9fa23f1fa9d3e90ff4b911b7c1ae79a6c642ee8",
+        "content_blake3": "3df287f68d195a63841e27bbdd33e829dc48057494e6364ed4bef61542191ca8",
         "status": "live_post_review",
-        "updated_utc": "2026-11-25T13:30:00Z",
-        "canonical_id": "blake3:tv:6d19f6f263097e58b92f17fb3d4a4745f98bc5a2496157ac1c25b7fa22c2cb24",
+        "updated_utc": "2026-11-29T21:00:00Z",
+        "canonical_id": "blake3:tv:127b0f1180ea02bd0fcfb2b45d50aa579f4f1e27139cc85b2a021b1a775af196",
         "remote_url": "https://blog.openie.dev/posts/rce/"
       },
       "blog_manifest:rce-compile": {
@@ -390,6 +401,17 @@
         "updated_utc": "2026-11-25T13:30:00Z",
         "canonical_id": "blake3:tv:d561a8e7e445f1878caa5144e08df2f7cbe006ff65dba485bc787c7361a7027a",
         "remote_url": "https://blog.openie.dev/posts/rce-compile/"
+      },
+      "blog_manifest:rce-form-jepa": {
+        "ledger_key": "blog_manifest:rce-form-jepa",
+        "channel": "blog_manifest",
+        "item_id": "rce-form-jepa",
+        "direction": "outbound",
+        "content_blake3": "dfddb892c949fafbe86288f663420c0c0a13bb6d417ab23b82d62fa09bf0460b",
+        "status": "live_post_review",
+        "updated_utc": "2026-11-29T21:00:00Z",
+        "canonical_id": "blake3:tv:2768492eb3367ec1b4d713956d3384f3b18eb06c1697c69b00f8f3ea4efd43d4",
+        "remote_url": "https://blog.openie.dev/posts/rce-form-jepa/"
       },
       "blog_manifest:rce-jepa": {
         "ledger_key": "blog_manifest:rce-jepa",
@@ -446,6 +468,17 @@
         "canonical_id": "blake3:tv:6fec7c11e477aee4e0bba694ae09890629609e44ddb85fae7d3ac0e859e31090",
         "remote_url": "https://blog.openie.dev/posts/spellcheck/"
       },
+      "blog_manifest:standards-spec-barrier": {
+        "ledger_key": "blog_manifest:standards-spec-barrier",
+        "channel": "blog_manifest",
+        "item_id": "standards-spec-barrier",
+        "direction": "outbound",
+        "content_blake3": "115074e2a4442f342a32684f40e43846c6b3a7b593e9a1b21e28622011c6acf3",
+        "status": "live_post_review",
+        "updated_utc": "2026-11-29T21:00:00Z",
+        "canonical_id": "blake3:tv:4a8cb2ffe7efc7d03f1026048ad40f4ace6c1881e30bcf623c500eab8484311c",
+        "remote_url": "https://research.openie.dev/standards/"
+      },
       "blog_manifest:three-body": {
         "ledger_key": "blog_manifest:three-body",
         "channel": "blog_manifest",
@@ -467,6 +500,17 @@
         "updated_utc": "2026-11-25T13:30:00Z",
         "canonical_id": "blake3:tv:8c0f52b355033650a2de30ded99d38f44343f6ae6b1f00c5244304f6651c6b26",
         "remote_url": "https://blog.openie.dev/posts/time-as-an-index/"
+      },
+      "medium:from-ephemeral-inference-to-compiled-agency": {
+        "ledger_key": "medium:from-ephemeral-inference-to-compiled-agency",
+        "channel": "medium",
+        "item_id": "from-ephemeral-inference-to-compiled-agency",
+        "direction": "outbound",
+        "content_blake3": "ac02a2f1110f01425c9ae8b126e2a2cfc87ac588802a6213145ad861dedb848d",
+        "status": "staged_for_import",
+        "updated_utc": "2026-11-26T08:00:00Z",
+        "canonical_id": "blake3:shot6:09d009b20ef5c8a79118a7da52729d65c21d4f2201f631b5c74eb1ec93619fe7",
+        "remote_url": "https://blog.openie.dev/medium/from-ephemeral-inference-to-compiled-agency/"
       },
       "medium_article:agency": {
         "ledger_key": "medium_article:agency",
@@ -627,10 +671,10 @@
         "channel": "medium_article",
         "item_id": "jouleos",
         "direction": "outbound",
-        "content_blake3": "e12e4c78a47dab0acf8d5fee1f93798bd866762de7a14947dc70b4d11c84a3bc",
-        "status": "staged_post_review",
-        "updated_utc": "2026-11-25T13:30:00Z",
-        "canonical_id": "blake3:tv:7dc57a2972460389e4fabd076f069c237545d6154f816d489335f8b3eed65e07",
+        "content_blake3": "9f5866a4b49e606ef78dfdf6a7aeac7bd9b68d60c3cfbe5984db9377d732de43",
+        "status": "staged_for_import",
+        "updated_utc": "2026-11-29T21:00:00Z",
+        "canonical_id": "blake3:tv:c2ae6f158f558ad8221db3eb8dffcf8b24bd49200334b225ae3ab33426476d6c",
         "remote_url": "https://blog.openie.dev/posts/jouleos/"
       },
       "medium_article:latency": {
@@ -649,10 +693,10 @@
         "channel": "medium_article",
         "item_id": "lut-adapt",
         "direction": "outbound",
-        "content_blake3": "ff329e9dffd871733845098d154e0499dbe997c1c689c4194690043f0eb454f3",
-        "status": "staged_post_review",
-        "updated_utc": "2026-11-25T13:30:00Z",
-        "canonical_id": "blake3:tv:f5f2551c2e873bdc7af0ce1e380b0a888679c3ade804cbec637a62785734ec8d",
+        "content_blake3": "5f077314290838179f064eaccfb83a154f3baf43ca3aba3b3c4e89b7024f8ce1",
+        "status": "staged_for_import",
+        "updated_utc": "2026-11-29T21:00:00Z",
+        "canonical_id": "blake3:tv:6ff7d89f47f3bebe1a34ab1a958017421ae4ff417261511f328cefb20050d8a2",
         "remote_url": "https://blog.openie.dev/posts/lut-adapt/"
       },
       "medium_article:lut6-codon-nucleus": {
@@ -682,10 +726,10 @@
         "channel": "medium_article",
         "item_id": "rce",
         "direction": "outbound",
-        "content_blake3": "50fce4633ec0ee896e78242cc9236caf7680032a53aa624fe6d0008732e65024",
-        "status": "staged_post_review",
-        "updated_utc": "2026-11-25T13:30:00Z",
-        "canonical_id": "blake3:tv:6d19f6f263097e58b92f17fb3d4a4745f98bc5a2496157ac1c25b7fa22c2cb24",
+        "content_blake3": "185bff4e6fffc28fbfbd12d89dd068536e5f7bf5246dd2fc5cbbf20ba20eb243",
+        "status": "staged_for_import",
+        "updated_utc": "2026-11-29T21:00:00Z",
+        "canonical_id": "blake3:tv:127b0f1180ea02bd0fcfb2b45d50aa579f4f1e27139cc85b2a021b1a775af196",
         "remote_url": "https://blog.openie.dev/posts/rce/"
       },
       "medium_article:rce-compile": {
@@ -698,6 +742,17 @@
         "updated_utc": "2026-11-25T13:30:00Z",
         "canonical_id": "blake3:tv:d561a8e7e445f1878caa5144e08df2f7cbe006ff65dba485bc787c7361a7027a",
         "remote_url": "https://blog.openie.dev/posts/rce-compile/"
+      },
+      "medium_article:rce-form-jepa": {
+        "ledger_key": "medium_article:rce-form-jepa",
+        "channel": "medium_article",
+        "item_id": "rce-form-jepa",
+        "direction": "outbound",
+        "content_blake3": "df06445c87ada0b24c367cdee45ed291280cd89adaf815880327fb80f3b8c2fb",
+        "status": "staged_for_import",
+        "updated_utc": "2026-11-29T21:00:00Z",
+        "canonical_id": "blake3:tv:2768492eb3367ec1b4d713956d3384f3b18eb06c1697c69b00f8f3ea4efd43d4",
+        "remote_url": "https://blog.openie.dev/posts/rce-form-jepa/"
       },
       "medium_article:rce-jepa": {
         "ledger_key": "medium_article:rce-jepa",
@@ -753,6 +808,17 @@
         "updated_utc": "2026-11-25T13:30:00Z",
         "canonical_id": "blake3:tv:6fec7c11e477aee4e0bba694ae09890629609e44ddb85fae7d3ac0e859e31090",
         "remote_url": "https://blog.openie.dev/posts/spellcheck/"
+      },
+      "medium_article:standards-spec-barrier": {
+        "ledger_key": "medium_article:standards-spec-barrier",
+        "channel": "medium_article",
+        "item_id": "standards-spec-barrier",
+        "direction": "outbound",
+        "content_blake3": "6fe2e1546fb7cfd7beeb8c7268263454bf4e7128f7185b61d99031ee9e637fba",
+        "status": "staged_for_import",
+        "updated_utc": "2026-11-29T21:00:00Z",
+        "canonical_id": "blake3:tv:4a8cb2ffe7efc7d03f1026048ad40f4ace6c1881e30bcf623c500eab8484311c",
+        "remote_url": "https://blog.openie.dev/posts/standards-spec-barrier/"
       },
       "medium_article:three-body": {
         "ledger_key": "medium_article:three-body",
@@ -886,6 +952,17 @@
         "updated_utc": "2026-11-25T13:30:00Z",
         "canonical_id": "blake3:tv:7aa479ced7a5cc1a84a07d286ab1d6143f62fe59ceaf75750190ae134730de3e"
       },
+      "tiktok:from-ephemeral-inference-to-compiled-agency": {
+        "ledger_key": "tiktok:from-ephemeral-inference-to-compiled-agency",
+        "channel": "tiktok",
+        "item_id": "from-ephemeral-inference-to-compiled-agency",
+        "direction": "outbound",
+        "content_blake3": "abbe11a85c90539a315525670e115911dc72c995d4aaff4327b47969c839487c",
+        "status": "staged_api_v2",
+        "updated_utc": "2026-11-26T08:00:00Z",
+        "canonical_id": "blake3:shot6:09d009b20ef5c8a79118a7da52729d65c21d4f2201f631b5c74eb1ec93619fe7",
+        "remote_url": "https://research.openie.dev/media/tv/tiktok/from-ephemeral-inference-to-compiled-agency-tiktok.mp4"
+      },
       "tiktok:game-engines": {
         "ledger_key": "tiktok:game-engines",
         "channel": "tiktok",
@@ -921,10 +998,11 @@
         "channel": "tiktok",
         "item_id": "jouleos",
         "direction": "outbound",
-        "content_blake3": "9aa0969ff83cb148b77d18d59d6c0a76ba02f5b9e163c9ceeb6fad48d4096b9a",
-        "status": "staged_post_review",
-        "updated_utc": "2026-11-25T13:30:00Z",
-        "canonical_id": "blake3:tv:7dc57a2972460389e4fabd076f069c237545d6154f816d489335f8b3eed65e07"
+        "content_blake3": "167c9d9cdfd933c276adbc824bf91f518e78ff66c18c3e029bf34cd2ba0addc9",
+        "status": "staged_api_v2",
+        "updated_utc": "2026-11-29T21:00:00Z",
+        "canonical_id": "blake3:tv:c2ae6f158f558ad8221db3eb8dffcf8b24bd49200334b225ae3ab33426476d6c",
+        "remote_url": "https://research.openie.dev/media/tv/tiktok/jouleos-tiktok.mp4"
       },
       "tiktok:latency": {
         "ledger_key": "tiktok:latency",
@@ -941,10 +1019,11 @@
         "channel": "tiktok",
         "item_id": "lut-adapt",
         "direction": "outbound",
-        "content_blake3": "4ad31302dc86751aaa1f2a2b7676d8abcc2fd897c101e928658190bedbdccfd5",
-        "status": "staged_post_review",
-        "updated_utc": "2026-11-25T13:30:00Z",
-        "canonical_id": "blake3:tv:f5f2551c2e873bdc7af0ce1e380b0a888679c3ade804cbec637a62785734ec8d"
+        "content_blake3": "9f5b4407cf9b300fd225059bf4b6a698b7fe7ca3e8598ae497c05d2b067adc2c",
+        "status": "staged_api_v2",
+        "updated_utc": "2026-11-29T21:00:00Z",
+        "canonical_id": "blake3:tv:6ff7d89f47f3bebe1a34ab1a958017421ae4ff417261511f328cefb20050d8a2",
+        "remote_url": "https://research.openie.dev/media/tv/tiktok/lut-adapt-tiktok.mp4"
       },
       "tiktok:lut6-codon-nucleus": {
         "ledger_key": "tiktok:lut6-codon-nucleus",
@@ -971,10 +1050,11 @@
         "channel": "tiktok",
         "item_id": "rce",
         "direction": "outbound",
-        "content_blake3": "1d5b46bf118d0b0f4ce92bbaca864a265a7ab467fe5a85f674b68439a4d3c937",
-        "status": "staged_post_review",
-        "updated_utc": "2026-11-25T13:30:00Z",
-        "canonical_id": "blake3:tv:6d19f6f263097e58b92f17fb3d4a4745f98bc5a2496157ac1c25b7fa22c2cb24"
+        "content_blake3": "a172f49c43092e78d0967da4ae7043dabce6b4fb7cd4bab0ed4ec727253767f2",
+        "status": "staged_api_v2",
+        "updated_utc": "2026-11-29T21:00:00Z",
+        "canonical_id": "blake3:tv:127b0f1180ea02bd0fcfb2b45d50aa579f4f1e27139cc85b2a021b1a775af196",
+        "remote_url": "https://research.openie.dev/media/tv/tiktok/rce-tiktok.mp4"
       },
       "tiktok:rce-compile": {
         "ledger_key": "tiktok:rce-compile",
@@ -985,6 +1065,17 @@
         "status": "staged_post_review",
         "updated_utc": "2026-11-25T13:30:00Z",
         "canonical_id": "blake3:tv:d561a8e7e445f1878caa5144e08df2f7cbe006ff65dba485bc787c7361a7027a"
+      },
+      "tiktok:rce-form-jepa": {
+        "ledger_key": "tiktok:rce-form-jepa",
+        "channel": "tiktok",
+        "item_id": "rce-form-jepa",
+        "direction": "outbound",
+        "content_blake3": "753d5ee4d3d6e85e041c847fdc1df5963591cff0895d36ea20bb422318910356",
+        "status": "staged_api_v2",
+        "updated_utc": "2026-11-29T21:00:00Z",
+        "canonical_id": "blake3:tv:2768492eb3367ec1b4d713956d3384f3b18eb06c1697c69b00f8f3ea4efd43d4",
+        "remote_url": "https://research.openie.dev/media/tv/tiktok/rce-form-jepa-tiktok.mp4"
       },
       "tiktok:rce-jepa": {
         "ledger_key": "tiktok:rce-jepa",
@@ -1035,6 +1126,17 @@
         "status": "staged_post_review",
         "updated_utc": "2026-11-25T13:30:00Z",
         "canonical_id": "blake3:tv:6fec7c11e477aee4e0bba694ae09890629609e44ddb85fae7d3ac0e859e31090"
+      },
+      "tiktok:standards-spec-barrier": {
+        "ledger_key": "tiktok:standards-spec-barrier",
+        "channel": "tiktok",
+        "item_id": "standards-spec-barrier",
+        "direction": "outbound",
+        "content_blake3": "a648d480d15161d89e8fa9cd66003c0f417796eb1dc4efdde3ff6de1b42a10df",
+        "status": "staged_api_v2",
+        "updated_utc": "2026-11-29T21:00:00Z",
+        "canonical_id": "blake3:tv:4a8cb2ffe7efc7d03f1026048ad40f4ace6c1881e30bcf623c500eab8484311c",
+        "remote_url": "https://research.openie.dev/media/tv/tiktok/standards-spec-barrier-tiktok.mp4"
       },
       "tiktok:three-body": {
         "ledger_key": "tiktok:three-body",
@@ -1177,6 +1279,17 @@
         "canonical_id": "blake3:tv:7aa479ced7a5cc1a84a07d286ab1d6143f62fe59ceaf75750190ae134730de3e",
         "remote_url": "https://x.com/search?q=blog.openie.dev%2Fposts%2Feco-synthesis&src=typed_query"
       },
+      "x_thread:from-ephemeral-inference-to-compiled-agency": {
+        "ledger_key": "x_thread:from-ephemeral-inference-to-compiled-agency",
+        "channel": "x_thread",
+        "item_id": "from-ephemeral-inference-to-compiled-agency",
+        "direction": "outbound",
+        "content_blake3": "ee50c540df44d2d53e99c27db05081289f8aa80ce13e0b02745c1b15fc2f555c",
+        "status": "staged_rss_bridge",
+        "updated_utc": "2026-11-26T08:00:00Z",
+        "canonical_id": "blake3:shot6:09d009b20ef5c8a79118a7da52729d65c21d4f2201f631b5c74eb1ec93619fe7",
+        "remote_url": "https://blog.openie.dev/posts/from-ephemeral-inference-to-compiled-agency/"
+      },
       "x_thread:game-engines": {
         "ledger_key": "x_thread:game-engines",
         "channel": "x_thread",
@@ -1215,11 +1328,11 @@
         "channel": "x_thread",
         "item_id": "jouleos",
         "direction": "outbound",
-        "content_blake3": "41b0d0280fb436ba9729036cef685dab8e732c478e1b011291d62ce14499816a",
-        "status": "staged_post_review",
-        "updated_utc": "2026-11-25T13:30:00Z",
-        "canonical_id": "blake3:tv:7dc57a2972460389e4fabd076f069c237545d6154f816d489335f8b3eed65e07",
-        "remote_url": "https://x.com/search?q=blog.openie.dev%2Fposts%2Fjouleos&src=typed_query"
+        "content_blake3": "b1e11c52e232243309b16f5df12839033c039e34e3f6bbb408ea4bb420d4f0d3",
+        "status": "staged_rss_bridge",
+        "updated_utc": "2026-11-29T21:00:00Z",
+        "canonical_id": "blake3:tv:c2ae6f158f558ad8221db3eb8dffcf8b24bd49200334b225ae3ab33426476d6c",
+        "remote_url": "https://blog.openie.dev/posts/jouleos/"
       },
       "x_thread:latency": {
         "ledger_key": "x_thread:latency",
@@ -1237,11 +1350,11 @@
         "channel": "x_thread",
         "item_id": "lut-adapt",
         "direction": "outbound",
-        "content_blake3": "1bb319a90275380bc46812ad2142a10980fc61946311b19320c806922d788fff",
-        "status": "staged_post_review",
-        "updated_utc": "2026-11-25T13:30:00Z",
-        "canonical_id": "blake3:tv:f5f2551c2e873bdc7af0ce1e380b0a888679c3ade804cbec637a62785734ec8d",
-        "remote_url": "https://x.com/search?q=blog.openie.dev%2Fposts%2Flut-adapt&src=typed_query"
+        "content_blake3": "b8f22a77de953a1ce3f1a776c00c5212987c5b66db76f398bf6865f58d8937a5",
+        "status": "staged_rss_bridge",
+        "updated_utc": "2026-11-29T21:00:00Z",
+        "canonical_id": "blake3:tv:6ff7d89f47f3bebe1a34ab1a958017421ae4ff417261511f328cefb20050d8a2",
+        "remote_url": "https://blog.openie.dev/posts/lut-adapt/"
       },
       "x_thread:lut6-codon-nucleus": {
         "ledger_key": "x_thread:lut6-codon-nucleus",
@@ -1270,11 +1383,11 @@
         "channel": "x_thread",
         "item_id": "rce",
         "direction": "outbound",
-        "content_blake3": "4bc31af1d4b73afc8bd51bceb90174124678e4c5dcd51a623b6caec2b4213ed2",
-        "status": "staged_post_review",
-        "updated_utc": "2026-11-25T13:30:00Z",
-        "canonical_id": "blake3:tv:6d19f6f263097e58b92f17fb3d4a4745f98bc5a2496157ac1c25b7fa22c2cb24",
-        "remote_url": "https://x.com/search?q=blog.openie.dev%2Fposts%2Frce&src=typed_query"
+        "content_blake3": "ef27ccbe12a48969692ca7168374c017bae48d28d60ba729529be06aa6163a3e",
+        "status": "staged_rss_bridge",
+        "updated_utc": "2026-11-29T21:00:00Z",
+        "canonical_id": "blake3:tv:127b0f1180ea02bd0fcfb2b45d50aa579f4f1e27139cc85b2a021b1a775af196",
+        "remote_url": "https://blog.openie.dev/posts/rce/"
       },
       "x_thread:rce-compile": {
         "ledger_key": "x_thread:rce-compile",
@@ -1286,6 +1399,17 @@
         "updated_utc": "2026-11-25T13:30:00Z",
         "canonical_id": "blake3:tv:d561a8e7e445f1878caa5144e08df2f7cbe006ff65dba485bc787c7361a7027a",
         "remote_url": "https://x.com/search?q=blog.openie.dev%2Fposts%2Frce-compile&src=typed_query"
+      },
+      "x_thread:rce-form-jepa": {
+        "ledger_key": "x_thread:rce-form-jepa",
+        "channel": "x_thread",
+        "item_id": "rce-form-jepa",
+        "direction": "outbound",
+        "content_blake3": "42e5eed2635754938e971b72492a3b6cc7ba964668ac90af35fe66820be50115",
+        "status": "staged_rss_bridge",
+        "updated_utc": "2026-11-29T21:00:00Z",
+        "canonical_id": "blake3:tv:2768492eb3367ec1b4d713956d3384f3b18eb06c1697c69b00f8f3ea4efd43d4",
+        "remote_url": "https://blog.openie.dev/posts/rce-form-jepa/"
       },
       "x_thread:rce-jepa": {
         "ledger_key": "x_thread:rce-jepa",
@@ -1342,6 +1466,17 @@
         "canonical_id": "blake3:tv:6fec7c11e477aee4e0bba694ae09890629609e44ddb85fae7d3ac0e859e31090",
         "remote_url": "https://x.com/search?q=blog.openie.dev%2Fposts%2Fspellcheck&src=typed_query"
       },
+      "x_thread:standards-spec-barrier": {
+        "ledger_key": "x_thread:standards-spec-barrier",
+        "channel": "x_thread",
+        "item_id": "standards-spec-barrier",
+        "direction": "outbound",
+        "content_blake3": "45cf77dd8b0ec5feb813c8bba95da91e1c2035a0f45cb3107fe19f2567c43ccd",
+        "status": "staged_rss_bridge",
+        "updated_utc": "2026-11-29T21:00:00Z",
+        "canonical_id": "blake3:tv:4a8cb2ffe7efc7d03f1026048ad40f4ace6c1881e30bcf623c500eab8484311c",
+        "remote_url": "https://research.openie.dev/standards/"
+      },
       "x_thread:three-body": {
         "ledger_key": "x_thread:three-body",
         "channel": "x_thread",
@@ -1363,57 +1498,13 @@
         "updated_utc": "2026-11-25T13:30:00Z",
         "canonical_id": "blake3:tv:8c0f52b355033650a2de30ded99d38f44343f6ae6b1f00c5244304f6651c6b26",
         "remote_url": "https://x.com/search?q=blog.openie.dev%2Fposts%2Ftime-as-an-index&src=typed_query"
-      },
-      "blog_manifest:from-ephemeral-inference-to-compiled-agency": {
-        "ledger_key": "blog_manifest:from-ephemeral-inference-to-compiled-agency",
-        "channel": "blog_manifest",
-        "item_id": "from-ephemeral-inference-to-compiled-agency",
-        "direction": "outbound",
-        "content_blake3": "fc1ada6c31b017f64812158b60e25872214a615adb168bd7fae242218fe48291",
-        "status": "live_post_review",
-        "updated_utc": "2026-11-26T08:00:00Z",
-        "canonical_id": "blake3:shot6:09d009b20ef5c8a79118a7da52729d65c21d4f2201f631b5c74eb1ec93619fe7",
-        "remote_url": "https://blog.openie.dev/posts/from-ephemeral-inference-to-compiled-agency/"
-      },
-      "medium:from-ephemeral-inference-to-compiled-agency": {
-        "ledger_key": "medium:from-ephemeral-inference-to-compiled-agency",
-        "channel": "medium",
-        "item_id": "from-ephemeral-inference-to-compiled-agency",
-        "direction": "outbound",
-        "content_blake3": "ac02a2f1110f01425c9ae8b126e2a2cfc87ac588802a6213145ad861dedb848d",
-        "status": "staged_for_import",
-        "updated_utc": "2026-11-26T08:00:00Z",
-        "canonical_id": "blake3:shot6:09d009b20ef5c8a79118a7da52729d65c21d4f2201f631b5c74eb1ec93619fe7",
-        "remote_url": "https://blog.openie.dev/medium/from-ephemeral-inference-to-compiled-agency/"
-      },
-      "x_thread:from-ephemeral-inference-to-compiled-agency": {
-        "ledger_key": "x_thread:from-ephemeral-inference-to-compiled-agency",
-        "channel": "x_thread",
-        "item_id": "from-ephemeral-inference-to-compiled-agency",
-        "direction": "outbound",
-        "content_blake3": "ee50c540df44d2d53e99c27db05081289f8aa80ce13e0b02745c1b15fc2f555c",
-        "status": "staged_rss_bridge",
-        "updated_utc": "2026-11-26T08:00:00Z",
-        "canonical_id": "blake3:shot6:09d009b20ef5c8a79118a7da52729d65c21d4f2201f631b5c74eb1ec93619fe7",
-        "remote_url": "https://blog.openie.dev/posts/from-ephemeral-inference-to-compiled-agency/"
-      },
-      "tiktok:from-ephemeral-inference-to-compiled-agency": {
-        "ledger_key": "tiktok:from-ephemeral-inference-to-compiled-agency",
-        "channel": "tiktok",
-        "item_id": "from-ephemeral-inference-to-compiled-agency",
-        "direction": "outbound",
-        "content_blake3": "abbe11a85c90539a315525670e115911dc72c995d4aaff4327b47969c839487c",
-        "status": "staged_api_v2",
-        "updated_utc": "2026-11-26T08:00:00Z",
-        "canonical_id": "blake3:shot6:09d009b20ef5c8a79118a7da52729d65c21d4f2201f631b5c74eb1ec93619fe7",
-        "remote_url": "https://research.openie.dev/media/tv/tiktok/from-ephemeral-inference-to-compiled-agency-tiktok.mp4"
       }
     }
   },
   "ecosystems": {
     "schema": "openie.ecosystem_matrix.v1",
     "version": "1.1.0",
-    "updated": "2026-11-25",
+    "updated": "2026-11-29",
     "human_in_gate": false,
     "text_and_summary_license": "CC0-1.0",
     "code_and_schema_license": "Apache-2.0",
@@ -1439,7 +1530,7 @@
             "status": "live",
             "capabilities": [
               "21 primary research papers & PDFs",
-              "28 Research TV studies × 4 cuts = 112 films + 9:16 vertical snackables",
+              "31 Research TV studies × 4 cuts = 124 films + 31 9:16 vertical snackables",
               "15 Research Radio autonomous broadcasts",
               "12 interactive Predict -> Break -> Repair -> Verify labs",
               "50-language planetary 15s primers + WCAG 2.2 AA Easy-Read & Audio Description"
@@ -1528,7 +1619,7 @@
             "license": "CC0-1.0",
             "status": "staged_and_tested",
             "capabilities": [
-              "28 1080x1920 60fps 9:16 safe-zone checked vertical snackables (`/media/tv/tiktok/<id>-tiktok.mp4`)",
+              "31 1080x1920 60fps 9:16 safe-zone checked vertical snackables (`/media/tv/tiktok/<id>-tiktok.mp4`)",
               "Honest `is_aigc: true` studio voice disclosure + BLAKE3 deduplication"
             ]
           },
@@ -1952,8 +2043,8 @@
     "verification_url": "https://blog.openie.dev/verification/",
     "glossary_url": "https://blog.openie.dev/glossary/",
     "x_max_weighted_chars_observed": 280,
-    "ledger_blake3": "6ca758a94572a848f935a60999ea9ddc0224c3f4b9572d2ec5d9e117399918fc",
-    "matrix_blake3": "1a2c26800b578b3d0ffdc71cebfd41b7e3656bb3c30f4ac6bfe1a46bb8332cbb"
+    "ledger_blake3": "8198f5fce0902df5f6069cdad46a3bcebc98c66f97805e456a3b6ddccc481c69",
+    "matrix_blake3": "47182e3256f6380ed117b2db1f4a65073cdbf1bde827efb7b1cfa0c569e77097"
   },
   "studies": [
     {
@@ -2157,6 +2248,414 @@
         }
       ],
       "source_sheet_url": "/sourcesheets/from-ephemeral-inference-to-compiled-agency/"
+    },
+    {
+      "id": "rce-form-jepa",
+      "short_title": "FormJEPA: Canonical Program World Models & 500 Hz Robot Verification",
+      "title": "FormJEPA: Non-Collapse Canonical Program World Models, Federated Training, and Closed-Loop Actuator Verification",
+      "category": "Reality Code Engine",
+      "narrator_name": "Ananya",
+      "headline_metric": "23.99/24 Rank · 96/96 Verified · 0.48 mm @ 500 Hz (@ 8efcd0b0)",
+      "plain_bullets": [
+        "Ordinary code models waste capacity guessing variable names and punctuation, whereas canonical positional structure maps equivalent Rust, Python, and C code to the exact same point.",
+        "Across four federated machines, variance-preserving world models keep nearly full twenty-four-dimensional rank and synthesize all ninety-six unseen programs with zero escaped bugs and five-thousand-fold lookup savings.",
+        "Checked programs run ninety-four point four percent of standard library operations directly in memory and guide a five-hundred-hertz simulated robotic actuator within half a millimeter."
+      ],
+      "primary_claim": "Lifting Rust, Python, and C procedures into positional De Bruijn trees keeps representation drift < 10^-12 across 35/35 call-graph modules; 4-node FedAvg (M5 Max, Zen 5, Thor, Win11) holds 23.99/24.0 effective rank, closes 96/96 unseen specs with 0 false accepts (5,172x-6,036x Stage-0 lookup reported_j), runs 1,208/1,280 (94.4%) stdlib ops in process, and converges within 0.48 mm at 500 Hz in MuJoCo 4.0.1.",
+      "provenance_status": "Signed Provenance · Self-Checked",
+      "verification_url": "https://blog.openie.dev/verification/",
+      "glossary_url": "https://blog.openie.dev/glossary/",
+      "artifact_status": "Code, 4-Node Receipts & MuJoCo 4.0.1 Harness Public (@ 8efcd0b0)",
+      "license_note": "Paper CC0-1.0; crates rce-jepa, rce-lift, rce-stdlib, and MuJoCo 4.0.1 scripts in openIE-dev/rce @ 8efcd0b0 (Apache-2.0); self-checked by OpenIE, not externally peer-reviewed.",
+      "public_repo_url": "https://github.com/openIE-dev/rce",
+      "replication_kit_url": "https://github.com/openIE-dev/rce/commit/8efcd0b0",
+      "epistemic_tags": [
+        "T",
+        "E",
+        "M",
+        "S"
+      ],
+      "canonical_id": "blake3:tv:2768492eb3367ec1b4d713956d3384f3b18eb06c1697c69b00f8f3ea4efd43d4",
+      "paper_url": "/papers/rce-form-jepa/",
+      "pdf_url": "/pdfs/rce-form-jepa.pdf",
+      "poster_url": "/media/tv/tiktok/rce-form-jepa-tiktok.jpg",
+      "tv_url": "/tv/?study=rce-form-jepa",
+      "energy_tier": "On-Chip Counters (IOReport & RAPL)",
+      "energy_disclosure": "Apple M5 Max IOReport & AMD Zen 5 RAPL counters (reported_j @ 8efcd0b0) kept strictly orthogonal to board shunts & estimates; MuJoCo 4.0.1 is simulation-in-the-loop, not robot bench watts.",
+      "energy_cost_j": {
+        "evidence_class": "reported_j",
+        "joules": 3.919e-05,
+        "meter_or_formula": "Apple M5 Max Stage-0 canonical lookup 39.19 uJ (5,172x vs 202,714 uJ 3-stage check) & Zen 5 RAPL 107.44 uJ (6,036x vs 648,510 uJ); 4-node FedAvg 0.950 J M5 Max / 3.007 J Zen 5",
+        "board_metered": false
+      },
+      "short_vertical_9x16": {
+        "video_uri": "/media/tv/tiktok/rce-form-jepa-tiktok.mp4",
+        "poster_uri": "/media/tv/tiktok/rce-form-jepa-tiktok.jpg",
+        "vtt_uri": "/media/tv/tiktok/rce-form-jepa-tiktok.vtt",
+        "resolution": "1080x1920",
+        "fps": 60,
+        "duration_s": 33.08,
+        "safe_zone_verified": true,
+        "sha256": "4f8e16db81aaca13bba8ecf8d34e9e5466c7eb91ab44d47be2724eb1fee68c43"
+      },
+      "medium": {
+        "markdown_uri": "/syndication/medium/rce-form-jepa.md",
+        "canonical_import_uri": "/syndication/medium/rce-form-jepa/",
+        "medium_import_url": "https://blog.openie.dev/posts/rce-form-jepa/",
+        "canonical_source_url": "https://blog.openie.dev/posts/rce-form-jepa/",
+        "primary_paper_url": "https://research.openie.dev/papers/rce-form-jepa/",
+        "replication_kit_url": "https://github.com/openIE-dev/rce/commit/8efcd0b0",
+        "publication_slug": "open-interface-engineering",
+        "word_count": 1180,
+        "reading_time_min": 6,
+        "license": "CC0-1.0",
+        "x_thread_backlink_slot": "{{X_THREAD_URL}}",
+        "subtitle": "How positional De Bruijn lifting (<10^-12 polyglot drift across 35/35 modules) and 4-node federated VICReg world models hold 23.99/24.0 rank, synthesize 96/96 unseen programs with 0 escapes, and verify a 500 Hz MuJoCo 4.0.1 actuator.",
+        "tags": [
+          "program-synthesis",
+          "world-models",
+          "compilers",
+          "robotics",
+          "open-science"
+        ],
+        "resolved_x_thread_url": "https://x.com/search?q=blog.openie.dev%2Fposts%2Frce-form-jepa&src=typed_query",
+        "blog_manifest_uri": "/syndication/blog-manifests/rce-form-jepa.yaml",
+        "blog_manifest_blake3": "dfddb892c949fafbe86288f663420c0c0a13bb6d417ab23b82d62fa09bf0460b",
+        "content_blake3": "df06445c87ada0b24c367cdee45ed291280cd89adaf815880327fb80f3b8c2fb"
+      },
+      "x_thread": {
+        "bundle_uri": "/syndication/x/rce-form-jepa.json",
+        "post_count": 5,
+        "max_weighted_chars": 280,
+        "post1_has_external_url": false,
+        "post1_has_native_video": true,
+        "content_blake3": "42e5eed2635754938e971b72492a3b6cc7ba964668ac90af35fe66820be50115",
+        "posts": [
+          {
+            "position": 1,
+            "role": "hook_video_card",
+            "text": "FormJEPA: Canonical Program World Models & 500 Hz Actuator Gate [T/E/M · reported_j @ 8efcd0b0]\n\nPositional De Bruijn lifting maps equivalent Rust, Python & C modules to <10^-12 drift (35/35), holds 23.99/24.0 rank across 4 FedAvg hosts, and closes 96/96 unseen specs (0 escapes).",
+            "weighted_chars": 280,
+            "raw_chars": 280,
+            "urls": [],
+            "in_reply_to_position": null,
+            "media": {
+              "video_uri": "/media/tv/tiktok/rce-form-jepa-tiktok.mp4",
+              "fallback_video_uri": "/media/tv/films/rce-form-jepa-15s.mp4",
+              "poster_uri": "/media/tv/tiktok/rce-form-jepa-tiktok.jpg",
+              "vtt_uri": "/media/tv/tiktok/rce-form-jepa-tiktok.vtt",
+              "aspect_ratio": "9:16",
+              "resolution": "1080x1920",
+              "fps": 60,
+              "media_category": "tweet_video"
+            }
+          },
+          {
+            "position": 2,
+            "role": "methods_and_sample_bounds",
+            "text": "1/2 Federated synthesis & in-process stdlib (@ 8efcd0b0):\n- 4-node FedAvg (M5 Max 0.950 J, Zen 5 3.007 J, Thor, Win11): 23.99/24.0 rank & 11.0x pair gap\n- Stage-0 canonical lookup: 39.19 uJ M5 Max (5,172x) & 107.44 uJ Zen 5 (6,036x)\n- 1,208/1,280 (94.4%) stdlib ops run in process",
+            "weighted_chars": 280,
+            "raw_chars": 280,
+            "urls": [],
+            "in_reply_to_position": 1
+          },
+          {
+            "position": 3,
+            "role": "telemetry_and_scope_limits",
+            "text": "2/2 Closed-loop 500 Hz MuJoCo 4.0.1 cell & scope:\n- 4 perturbed 750-step episodes converge to 0.48 mm at 6.90 N (20.3x margin) & 8,625 Pa (22.0x)\n- Contradictory specs abstain (0 false admits)\n- Scope: MuJoCo 4.0.1 is simulation-in-the-loop, not physical robot bench watts",
+            "weighted_chars": 272,
+            "raw_chars": 272,
+            "urls": [],
+            "in_reply_to_position": 2
+          },
+          {
+            "position": 4,
+            "role": "signed_provenance_self_checked",
+            "text": "Signed Provenance · Self-Checked (human_in_gate=false; not peer-reviewed):\n- Evidence: [T]/[E]/[M] · reported_j · WAI1 blake3:2768492eb336...\n- Verification: https://blog.openie.dev/verification/\n- Glossary: https://blog.openie.dev/glossary/",
+            "weighted_chars": 217,
+            "raw_chars": 241,
+            "urls": [
+              "https://blog.openie.dev/verification/",
+              "https://blog.openie.dev/glossary/"
+            ],
+            "in_reply_to_position": 3
+          },
+          {
+            "position": 5,
+            "role": "canonical_blog_paper_and_replicate",
+            "text": "Read & replicate FormJEPA (@ 8efcd0b0) (CC0-1.0):\n- Essay: https://blog.openie.dev/posts/rce-form-jepa/\n- Paper: https://research.openie.dev/papers/rce-form-jepa/\n- Replicate: https://github.com/openIE-dev/rce/commit/8efcd0b0",
+            "weighted_chars": 152,
+            "raw_chars": 225,
+            "urls": [
+              "https://blog.openie.dev/posts/rce-form-jepa/",
+              "https://research.openie.dev/papers/rce-form-jepa/",
+              "https://github.com/openIE-dev/rce/commit/8efcd0b0"
+            ],
+            "in_reply_to_position": 4
+          }
+        ]
+      },
+      "tiktok": {
+        "bundle_uri": "/syndication/tiktok/rce-form-jepa.json",
+        "video_uri": "/media/tv/tiktok/rce-form-jepa-tiktok.mp4",
+        "poster_uri": "/media/tv/tiktok/rce-form-jepa-tiktok.jpg",
+        "vtt_uri": "/media/tv/tiktok/rce-form-jepa-tiktok.vtt",
+        "fallback_video_uri": "/media/tv/films/rce-form-jepa-15s.mp4",
+        "pull_url": "https://research.openie.dev/media/tv/tiktok/rce-form-jepa-tiktok.mp4",
+        "caption_utf16_chars": 1199,
+        "caption": "FormJEPA: Canonical Program World Models & 500 Hz Robot Verification - 23.99/24 Rank · 96/96 Verified · 0.48 mm @ 500 Hz (@ 8efcd0b0)\n\n1) Ordinary code models waste capacity guessing variable names and punctuation, whereas canonical positional structure maps equivalent Rust, Python, and C code to the exact same point.\n2) Across four federated machines, variance-preserving world models keep nearly full twenty-four-dimensional rank and synthesize all ninety-six unseen programs with zero escaped bugs and five-thousand-fold lookup savings.\n3) Checked programs run ninety-four point four percent of standard library operations directly in memory and guide a five-hundred-hertz simulated robotic actuator within half a millimeter.\n\nEnergy (On-Chip Counters (IOReport & RAPL)): Signed Provenance · Self-Checked (@ 8efcd0b0). Apple M5 Max and AMD Zen 5 on-chip counters kept strictly orthogonal to shunts and estimates; MuJoCo 4.0.1 is simulation-in-the-loop, not physical robot bench power.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai · Source sheet: https://research.openie.dev/sourcesheets/rce-form-jepa/",
+        "api_v2_init_payload": {
+          "post_info": {
+            "title": "FormJEPA: Canonical Program World Models & 500 Hz Robot Verification - 23.99/24 Rank · 96/96 Verified · 0.48 mm @ 500 Hz (@ 8efcd0b0)\n\n1) Ordinary code models waste capacity guessing variable names and punctuation, whereas canonical positional structure maps equivalent Rust, Python, and C code to the exact same point.\n2) Across four federated machines, variance-preserving world models keep nearly full twenty-four-dimensional rank and synthesize all ninety-six unseen programs with zero escaped bugs and five-thousand-fold lookup savings.\n3) Checked programs run ninety-four point four percent of standard library operations directly in memory and guide a five-hundred-hertz simulated robotic actuator within half a millimeter.\n\nEnergy (On-Chip Counters (IOReport & RAPL)): Signed Provenance · Self-Checked (@ 8efcd0b0). Apple M5 Max and AMD Zen 5 on-chip counters kept strictly orthogonal to shunts and estimates; MuJoCo 4.0.1 is simulation-in-the-loop, not physical robot bench power.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai · Source sheet: https://research.openie.dev/sourcesheets/rce-form-jepa/",
+            "privacy_level": "PUBLIC_TO_EVERYONE",
+            "disable_duet": false,
+            "disable_comment": false,
+            "disable_stitch": false,
+            "video_cover_timestamp_ms": 1500,
+            "brand_content_toggle": false,
+            "brand_organic_toggle": false,
+            "is_aigc": true
+          },
+          "source_info": {
+            "source": "PULL_FROM_URL",
+            "video_url": "https://research.openie.dev/media/tv/tiktok/rce-form-jepa-tiktok.mp4"
+          }
+        },
+        "privacy_level": "PUBLIC_TO_EVERYONE",
+        "is_aigc": true,
+        "content_blake3": "753d5ee4d3d6e85e041c847fdc1df5963591cff0895d36ea20bb422318910356"
+      },
+      "syndication_channels": [
+        {
+          "ecosystem": "x-medium-bridge",
+          "direction": "bidirectional",
+          "protocol": "oauth1a-v2+medium-v1-rss",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "tiktok",
+          "direction": "outbound",
+          "protocol": "tiktok-content-posting-v2",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "blog-openie-dev",
+          "direction": "outbound",
+          "protocol": "yaml-manifest-v1",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "commons-agent-bus",
+          "direction": "bidirectional",
+          "protocol": "mcp+a2a+webmcp",
+          "status": "live"
+        }
+      ],
+      "source_sheet_url": "/sourcesheets/rce-form-jepa/"
+    },
+    {
+      "id": "standards-spec-barrier",
+      "short_title": "Drop-In Standards & The Spec-Fidelity Barrier",
+      "title": "From Clean-Room Proofs to Drop-In Standards: Spec-Fidelity Barriers and Sub-Millijoule Wasmtime Gates",
+      "category": "Foundations & Thermodynamics",
+      "narrator_name": "Samayra",
+      "headline_metric": "199/200 -> 0/200 Escapes · 45.22x Cut · 777.8 µJ Wasm Gate",
+      "plain_bullets": [
+        "Shared-context AI tests miss 199 of 200 bugs, whereas isolating specifications behind a mutant-killing gate drops escapes to zero and cuts chip energy forty-five times.",
+        "Clean-room safety rules map straight onto open industry standards—compact signed binary receipts, sub-microsecond zero-copy buffers, telemetry guards, and verified hardware compilers—with zero proprietary lock-in.",
+        "An eighteen-hundred-eighty-two-byte standalone WebAssembly gate enforces all four security invariants in one microsecond and under one millijoule, while showing instruction counts diverge tenfold from memory energy."
+      ],
+      "primary_claim": "Isolating Spec != Impl behind a 100% AST mutant-kill gate and in-loop grammar mask cuts shared-context false accepts from 199/200 (99.5%) to 0/200 and Zen 5 RAPL reported_j by 45.22x (1,223.7 uJ), while mapping onto IETF RFC 9052 COSE_Sign1 (144.7 B), FlatBuffers (<1 us), OTel guards, CIRCT (0/1,024 mismatches), and a 1,882 B zero-WASI Wasmtime 50.0.1 gate (1.04 us / 777.8 uJ; 10.36x fuel-DRAM gap).",
+      "provenance_status": "Signed Provenance · Self-Checked",
+      "verification_url": "https://blog.openie.dev/verification/",
+      "glossary_url": "https://blog.openie.dev/glossary/",
+      "artifact_status": "Apache-2.0 Replication Kits #8 & #9 Public (@ 33d0ddce)",
+      "license_note": "Guide CC0-1.0; Kits #8 & #9 (spec-fidelity-barrier & standards-bridge-wasm-gate) in openIE-dev/openie-research-experiments @ 33d0ddce (Apache-2.0); self-checked, not peer-reviewed.",
+      "public_repo_url": "https://github.com/openIE-dev/openie-research-experiments",
+      "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments/commit/33d0ddce",
+      "epistemic_tags": [
+        "T",
+        "E",
+        "M",
+        "S"
+      ],
+      "canonical_id": "blake3:tv:4a8cb2ffe7efc7d03f1026048ad40f4ace6c1881e30bcf623c500eab8484311c",
+      "paper_url": "/standards/",
+      "pdf_url": "/pdfs/gates.pdf",
+      "poster_url": "/media/tv/tiktok/standards-spec-barrier-tiktok.jpg",
+      "tv_url": "/tv/?study=standards-spec-barrier",
+      "energy_tier": "On-Chip Counters (AMD Zen 5 RAPL)",
+      "energy_disclosure": "AMD Zen 5 Linux RAPL counters (reported_j @ 33d0ddce) kept strictly orthogonal to physical board shunts, analytical estimates, and unmetered proofs.",
+      "energy_cost_j": {
+        "evidence_class": "reported_j",
+        "joules": 0.0007778,
+        "meter_or_formula": "AMD Zen 5 RAPL warm M3 1,882-byte zero-WASI Wasmtime 50.0.1 4-invariant gate (777.8 uJ / 1.04 us) & Arm D Spec!=Impl mutant gate (1,223.7 uJ vs 55,337 uJ Arm A = 45.22x)",
+        "board_metered": false
+      },
+      "short_vertical_9x16": {
+        "video_uri": "/media/tv/tiktok/standards-spec-barrier-tiktok.mp4",
+        "poster_uri": "/media/tv/tiktok/standards-spec-barrier-tiktok.jpg",
+        "vtt_uri": "/media/tv/tiktok/standards-spec-barrier-tiktok.vtt",
+        "resolution": "1080x1920",
+        "fps": 60,
+        "duration_s": 37.6,
+        "safe_zone_verified": true,
+        "sha256": "2f79a3f0a3cf90dc71913b2ef5f0955c026587ab08a4191543fb109c0614ed78"
+      },
+      "medium": {
+        "markdown_uri": "/syndication/medium/standards-spec-barrier.md",
+        "canonical_import_uri": "/syndication/medium/standards-spec-barrier/",
+        "medium_import_url": "https://blog.openie.dev/posts/standards-spec-barrier/",
+        "canonical_source_url": "https://research.openie.dev/standards/",
+        "primary_paper_url": "https://research.openie.dev/standards/",
+        "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments/commit/33d0ddce",
+        "publication_slug": "open-interface-engineering",
+        "word_count": 1180,
+        "reading_time_min": 6,
+        "license": "CC0-1.0",
+        "x_thread_backlink_slot": "{{X_THREAD_URL}}",
+        "subtitle": "Why shared-context AI tests miss 199/200 bugs—and how isolated AST mutant gates (45.22x Zen 5 energy cut) and a 1,882-byte Wasmtime 50.0.1 gate snap onto RFC 9052 COSE, FlatBuffers, OTel, and CIRCT.",
+        "tags": [
+          "webassembly",
+          "software-testing",
+          "open-standards",
+          "energy-efficiency",
+          "open-science"
+        ],
+        "resolved_x_thread_url": "https://x.com/search?q=blog.openie.dev%2Fposts%2Fstandards-spec-barrier&src=typed_query",
+        "blog_manifest_uri": "/syndication/blog-manifests/standards-spec-barrier.yaml",
+        "blog_manifest_blake3": "115074e2a4442f342a32684f40e43846c6b3a7b593e9a1b21e28622011c6acf3",
+        "content_blake3": "6fe2e1546fb7cfd7beeb8c7268263454bf4e7128f7185b61d99031ee9e637fba"
+      },
+      "x_thread": {
+        "bundle_uri": "/syndication/x/standards-spec-barrier.json",
+        "post_count": 5,
+        "max_weighted_chars": 266,
+        "post1_has_external_url": false,
+        "post1_has_native_video": true,
+        "content_blake3": "45cf77dd8b0ec5feb813c8bba95da91e1c2035a0f45cb3107fe19f2567c43ccd",
+        "posts": [
+          {
+            "position": 1,
+            "role": "hook_video_card",
+            "text": "Drop-In Standards & The Spec-Fidelity Barrier [T/E/M · reported_j @ 33d0ddce]\n\nShared-context AI tests miss 199/200 mutants (99.5%). Air-gapping Spec != Impl behind a 100% AST mutant gate + grammar mask drops escapes to 0/200 & cuts Zen 5 RAPL energy 45.22x.",
+            "weighted_chars": 258,
+            "raw_chars": 258,
+            "urls": [],
+            "in_reply_to_position": null,
+            "media": {
+              "video_uri": "/media/tv/tiktok/standards-spec-barrier-tiktok.mp4",
+              "fallback_video_uri": "/media/tv/films/standards-spec-barrier-15s.mp4",
+              "poster_uri": "/media/tv/tiktok/standards-spec-barrier-tiktok.jpg",
+              "vtt_uri": "/media/tv/tiktok/standards-spec-barrier-tiktok.vtt",
+              "aspect_ratio": "9:16",
+              "resolution": "1080x1920",
+              "fps": 60,
+              "media_category": "tweet_video"
+            }
+          },
+          {
+            "position": 2,
+            "role": "methods_and_sample_bounds",
+            "text": "1/2 Open-standards bridge (Kit #9 @ 33d0ddce, zero lock-in):\n- RFC 9052 COSE_Sign1: 144.7 B (61.1% smaller than JSON on 10k receipts)\n- FlatBuffers: 0.65 us zero-copy read\n- OTel guard: blocks 3/3 cross-class joule sums\n- MLIR/CIRCT: 0/1,024 iverilog 13.0 mismatches",
+            "weighted_chars": 266,
+            "raw_chars": 266,
+            "urls": [],
+            "in_reply_to_position": 1
+          },
+          {
+            "position": 3,
+            "role": "telemetry_and_scope_limits",
+            "text": "2/2 Sub-millijoule M3 Wasm gate & fuel-joule divergence:\n- 1,882 B no_std zero-WASI Wasmtime 50.0.1 checks 4/4 invariants in 1.04 us warm (777.8 uJ)\n- Exact 330,000,004 Wasm fuel burns 1.35 J in L1 ALU vs 14.00 J on 64 MiB DRAM (10.36x gap)",
+            "weighted_chars": 240,
+            "raw_chars": 240,
+            "urls": [],
+            "in_reply_to_position": 2
+          },
+          {
+            "position": 4,
+            "role": "signed_provenance_self_checked",
+            "text": "Signed Provenance · Self-Checked (human_in_gate=false; not peer-reviewed):\n- Evidence: [T]/[E]/[M] · reported_j · WAI1 blake3:4a8cb2ffe7ef...\n- Verification: https://blog.openie.dev/verification/\n- Glossary: https://blog.openie.dev/glossary/",
+            "weighted_chars": 217,
+            "raw_chars": 241,
+            "urls": [
+              "https://blog.openie.dev/verification/",
+              "https://blog.openie.dev/glossary/"
+            ],
+            "in_reply_to_position": 3
+          },
+          {
+            "position": 5,
+            "role": "canonical_blog_paper_and_replicate",
+            "text": "Read & replicate Kits #8 & #9 (@ 33d0ddce) (CC0-1.0):\n- Essay: https://research.openie.dev/standards/\n- Paper: https://research.openie.dev/standards/\n- Replicate: https://github.com/openIE-dev/openie-research-experiments/commit/33d0ddce",
+            "weighted_chars": 156,
+            "raw_chars": 236,
+            "urls": [
+              "https://research.openie.dev/standards/",
+              "https://research.openie.dev/standards/",
+              "https://github.com/openIE-dev/openie-research-experiments/commit/33d0ddce"
+            ],
+            "in_reply_to_position": 4
+          }
+        ]
+      },
+      "tiktok": {
+        "bundle_uri": "/syndication/tiktok/standards-spec-barrier.json",
+        "video_uri": "/media/tv/tiktok/standards-spec-barrier-tiktok.mp4",
+        "poster_uri": "/media/tv/tiktok/standards-spec-barrier-tiktok.jpg",
+        "vtt_uri": "/media/tv/tiktok/standards-spec-barrier-tiktok.vtt",
+        "fallback_video_uri": "/media/tv/films/standards-spec-barrier-15s.mp4",
+        "pull_url": "https://research.openie.dev/media/tv/tiktok/standards-spec-barrier-tiktok.mp4",
+        "caption_utf16_chars": 1151,
+        "caption": "Drop-In Standards & The Spec-Fidelity Barrier - 199/200 -> 0/200 Escapes · 45.22× Cut · 777.8 µJ Wasm Gate\n\n1) Shared-context AI tests miss 199 of 200 bugs, whereas isolating specifications behind a mutant-killing gate drops escapes to zero and cuts chip energy forty-five times.\n2) Clean-room safety rules map straight onto open industry standards - compact signed binary receipts, sub-microsecond zero-copy buffers, telemetry guards, and verified hardware compilers - with zero proprietary lock-in.\n3) An eighteen-hundred-eighty-two-byte standalone WebAssembly gate enforces all four security invariants in one microsecond and under one millijoule, while showing instruction counts diverge tenfold from memory energy.\n\nEnergy (On-Chip Counters (AMD Zen 5 RAPL)): Signed Provenance · Self-Checked (@ 33d0ddce). AMD Zen 5 Linux on-chip counters kept strictly orthogonal to physical board shunts, analytical estimates, and unmetered proofs.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #physics #thermodynamics #ai #computerscience · Source sheet: https://research.openie.dev/sourcesheets/standards-spec-barrier/",
+        "api_v2_init_payload": {
+          "post_info": {
+            "title": "Drop-In Standards & The Spec-Fidelity Barrier - 199/200 -> 0/200 Escapes · 45.22× Cut · 777.8 µJ Wasm Gate\n\n1) Shared-context AI tests miss 199 of 200 bugs, whereas isolating specifications behind a mutant-killing gate drops escapes to zero and cuts chip energy forty-five times.\n2) Clean-room safety rules map straight onto open industry standards - compact signed binary receipts, sub-microsecond zero-copy buffers, telemetry guards, and verified hardware compilers - with zero proprietary lock-in.\n3) An eighteen-hundred-eighty-two-byte standalone WebAssembly gate enforces all four security invariants in one microsecond and under one millijoule, while showing instruction counts diverge tenfold from memory energy.\n\nEnergy (On-Chip Counters (AMD Zen 5 RAPL)): Signed Provenance · Self-Checked (@ 33d0ddce). AMD Zen 5 Linux on-chip counters kept strictly orthogonal to physical board shunts, analytical estimates, and unmetered proofs.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #physics #thermodynamics #ai #computerscience · Source sheet: https://research.openie.dev/sourcesheets/standards-spec-barrier/",
+            "privacy_level": "PUBLIC_TO_EVERYONE",
+            "disable_duet": false,
+            "disable_comment": false,
+            "disable_stitch": false,
+            "video_cover_timestamp_ms": 1500,
+            "brand_content_toggle": false,
+            "brand_organic_toggle": false,
+            "is_aigc": true
+          },
+          "source_info": {
+            "source": "PULL_FROM_URL",
+            "video_url": "https://research.openie.dev/media/tv/tiktok/standards-spec-barrier-tiktok.mp4"
+          }
+        },
+        "privacy_level": "PUBLIC_TO_EVERYONE",
+        "is_aigc": true,
+        "content_blake3": "a648d480d15161d89e8fa9cd66003c0f417796eb1dc4efdde3ff6de1b42a10df"
+      },
+      "syndication_channels": [
+        {
+          "ecosystem": "x-medium-bridge",
+          "direction": "bidirectional",
+          "protocol": "oauth1a-v2+medium-v1-rss",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "tiktok",
+          "direction": "outbound",
+          "protocol": "tiktok-content-posting-v2",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "blog-openie-dev",
+          "direction": "outbound",
+          "protocol": "yaml-manifest-v1",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "commons-agent-bus",
+          "direction": "bidirectional",
+          "protocol": "mcp+a2a+webmcp",
+          "status": "live"
+        }
+      ],
+      "source_sheet_url": "/sourcesheets/standards-spec-barrier/"
     },
     {
       "id": "agency",
@@ -2405,7 +2904,7 @@
       "energy_disclosure": "AMD Kria KV260 whole-SOM VCC_SOM TI INA260 shunt (11.43 nJ/cycle, N=4 passes); 98 pJ seed delta inconclusive near 1.25 mA LSB.",
       "energy_cost_j": {
         "evidence_class": "measured_j",
-        "joules": 1.1428e-8,
+        "joules": 1.1428e-08,
         "meter_or_formula": "AMD Kria KV260 whole-SOM VCC_SOM TI INA260 halt-vs-run power-slope shunt (11,428 pJ/cycle, SE = 129 pJ, N = 4 passes at 25 MHz)",
         "board_metered": true
       },
@@ -2624,7 +3123,7 @@
       "energy_disclosure": "Apple M5 Max Darwin ri_energy_nj L3 counter on local Shape D & open-weight runs; cloud API watts unmetered.",
       "energy_cost_j": {
         "evidence_class": "reported_j",
-        "joules": 0.000001771,
+        "joules": 1.771e-06,
         "meter_or_formula": "Apple M5 Max Darwin proc_pid_rusage ri_energy_nj L3 warm DNULLMM1 mmap lookup counter (measured_j = null)",
         "board_metered": false
       },
@@ -3477,17 +3976,23 @@
     },
     {
       "id": "lut-adapt",
-      "title": "LUT-Adapt & Mixture-of-Limits: Separating Thor DC Shunt Readings from Workstation Chip Counters Across Coding & Wearable Cascades",
-      "short_title": "LUT-Adapt & Mixture-of-Limits Cascade",
+      "short_title": "Downward Lookup Compilation",
+      "title": "Downward LUT6 Compilation in a Mixture of Limits Cascade: Beneš-Routed Boolean Fabrics, Conformal Wake Gates, and Frontier Sparse-MoE NVMe Streaming",
       "category": "Hardware, Silicon & OS",
-      "headline_metric": "87.25x–222.57x Thor INA3221 shunt CpJ on LUT6/wearable ops (measured_j) · 91.67% (44/48) Qwen3.6-35B & 62.50% (10/16) 24B+120B gated coding (reported_j)",
-      "primary_claim": "In openIE-dev/lut-adapt-ai (Apache-2.0, commit dc45357), physical TI INA3221/INA238 DC shunts on NVIDIA Jetson AGX Thor (measured_j, board_metered = true) measured 162.56–162.71 nJ/op (87.00x–87.25x CpJ vs INT8 Micro-MLP) for bit-sliced 80 six-input (6-bit, 64-entry) LUT6 truth tables and 222.57x lower energy on a 56-bit 4-token wearable epistemic gate; on workstation counters (reported_j, board_metered = false), MoL + Qwen3.6-35B-A3B (<think> + unittest gate) reached 91.67% (44/48) on the 48-task coding bakeoff and MoL + Devstral-24B + Nemotron-120B-A12B reached 62.50% (10/16) on hard adversarial tasks.",
+      "narrator_name": "Jenny",
+      "headline_metric": "175.07 MB enwik9 (1.4006 bpb) · 25/25 ARC-AGI-3 · 393x Shunt",
+      "plain_bullets": [
+        "Most requests repeat solved patterns, so tiny six-input truth tables and native lossless compression shrink one gigabyte of Wikipedia below one hundred eighty megabytes.",
+        "Guided width search and sixty-four-kilobyte lookup vaults close all twenty-five official interactive reasoning games and thirty-one campaign levels across twenty bit-exact hardware fabrics.",
+        "Physical board shunts measure up to three-hundred-ninety-three-fold energy cuts alongside one-hundred-thirty-three-megahertz open-source gateware and one hundred ninety-four six-kernel machine-checked proofs."
+      ],
+      "primary_claim": "At v3.6 (@ f40d642, Claims LA-101..LA-104), native Rust MoL-LTCB-CM7 compresses 1.00 GB enwik9 to 175.07 MB (1.4006 bpb, <180 MB) and enwik8 to 21.41 MB, closes 25/25 ARC-AGI-3 games + 31/183 campaign levels via 64 KB VAULT16 across 20 bit-exact waiOS fabrics, cuts Jetson Thor DC shunt measured_j 231.49x (W31) & 393.15x (W27), closes 133.03 MHz openXC7 timing, and passes 194/1,558 6-kernel Lean 4.36.0 proofs.",
       "provenance_status": "Signed Provenance · Self-Checked",
       "verification_url": "https://blog.openie.dev/verification/",
       "glossary_url": "https://blog.openie.dev/glossary/",
-      "artifact_status": "Apache-2.0 Public Repo (dc45357) · Self-Checked",
-      "license_note": "Full Rust/Python/CubeCL/Lean codebase public at openIE-dev/lut-adapt-ai (Apache-2.0, commit dc45357) plus FPGA/MCU artifacts in openIE-dev/openie-research-experiments; prose CC0-1.0; self-checked.",
-      "public_repo_url": "https://github.com/openIE-dev/lut-adapt-ai",
+      "artifact_status": "v3.6 Code, Thor Shunt Receipts & 6-Kernel Lean Proofs Public (@ f40d642)",
+      "license_note": "Paper CC0-1.0; MoL-LTCB-CM7, 20-fabric waiOS, openXC7 gateware, and 194 Lean 4.36.0 proofs @ f40d642 (Apache-2.0); self-checked by OpenIE, not externally peer-reviewed.",
+      "public_repo_url": "https://github.com/openIE-dev/openie-research-experiments",
       "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate",
       "epistemic_tags": [
         "T",
@@ -3495,17 +4000,17 @@
         "M",
         "S"
       ],
-      "canonical_id": "blake3:tv:f5f2551c2e873bdc7af0ce1e380b0a888679c3ade804cbec637a62785734ec8d",
+      "canonical_id": "blake3:tv:6ff7d89f47f3bebe1a34ab1a958017421ae4ff417261511f328cefb20050d8a2",
       "paper_url": "/papers/lut-adapt/",
       "pdf_url": "/pdfs/lut-adapt.pdf",
-      "poster_url": "/media/tv/posters/lut-adapt-poster.jpg",
+      "poster_url": "/media/tv/tiktok/lut-adapt-tiktok.jpg",
       "tv_url": "/tv/?study=lut-adapt",
-      "energy_tier": "Stratified Shunt ⊥ Counter ⊥ Cycles ⊥ VCD",
-      "energy_disclosure": "Thor TI INA3221/INA238 shunts (measured_j) kept strictly separate from workstation reported_j, Cortex-M55 DWT cycles, and FPGA VCD est_j.",
+      "energy_tier": "Stratified Shunt != Counter != Cycles != VCD",
+      "energy_disclosure": "Jetson Thor TI INA3221/INA238 DC shunts (231.49x W31 & 393.15x W27 measured_j @ f40d642) kept strictly separate from 5-host reported_j, MCU cycles, and openXC7 RTL est_j.",
       "energy_cost_j": {
         "evidence_class": "measured_j",
-        "joules": 1.6256e-7,
-        "meter_or_formula": "NVIDIA Jetson AGX Thor TI INA3221 VDD_CPU_SOC_MSS DC shunt (162.56 nJ/op bit-sliced LUT6; workstation coding cascades are reported_j)",
+        "joules": 1.6256e-07,
+        "meter_or_formula": "NVIDIA Jetson AGX Thor TI INA3221/INA238 DC shunts (162.56 nJ/op bit-sliced LUT6; 231.49x W31 & 393.15x W27 cascade cuts @ f40d642)",
         "board_metered": true
       },
       "short_vertical_9x16": {
@@ -3514,9 +4019,9 @@
         "vtt_uri": "/media/tv/tiktok/lut-adapt-tiktok.vtt",
         "resolution": "1080x1920",
         "fps": 60,
-        "duration_s": 22.53,
+        "duration_s": 31.88,
         "safe_zone_verified": true,
-        "sha256": "bc47616e18c3ef4c7578f32c873792fe79f0cbc171843f923cd9a3203939524c"
+        "sha256": "288997dadcbd5b5a65c56c866c0afe852ab57ec022823fe3ea46f8cf99a2ca0b"
       },
       "medium": {
         "markdown_uri": "/syndication/medium/lut-adapt.md",
@@ -3526,41 +4031,37 @@
         "primary_paper_url": "https://research.openie.dev/papers/lut-adapt/",
         "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate",
         "publication_slug": "open-interface-engineering",
-        "word_count": 1695,
-        "reading_time_min": 8,
+        "word_count": 1180,
+        "reading_time_min": 6,
         "license": "CC0-1.0",
         "x_thread_backlink_slot": "{{X_THREAD_URL}}",
-        "subtitle": "Separates Jetson AGX Thor TI INA3221/INA238 physical DC shunts (measured_j) from workstation chip counters (reported_j), Cortex-M55 DWT cycles, and FPGA VCD est_j, tying 91.67% (44/48) and 62.50% (10/16) to exact model/gate arms.",
+        "subtitle": "Breaking 180 MB on 1.00 GB enwik9 (175.07 MB = 1.4006 bpb), closing 25/25 ARC-AGI-3 games across 20 bit-exact waiOS fabrics, and measuring 231.5x-393.1x Jetson Thor DC shunt cuts (@ f40d642).",
         "tags": [
           "edge-ai",
           "fpga",
-          "machine-learning",
+          "data-compression",
           "energy-efficiency",
           "open-science"
         ],
         "resolved_x_thread_url": "https://x.com/search?q=blog.openie.dev%2Fposts%2Flut-adapt&src=typed_query",
         "blog_manifest_uri": "/syndication/blog-manifests/lut-adapt.yaml",
-        "blog_manifest_blake3": "ee6d82bbcf063c636d35370915d865ca8f312f061a57164509eceeb068d17b84",
-        "content_blake3": "ff329e9dffd871733845098d154e0499dbe997c1c689c4194690043f0eb454f3"
+        "blog_manifest_blake3": "33d10444d3cf58452c9a36002a1550db9e4c1840afd6ff4ffb0f1f9e8166f1f1",
+        "content_blake3": "5f077314290838179f064eaccfb83a154f3baf43ca3aba3b3c4e89b7024f8ce1"
       },
       "x_thread": {
         "bundle_uri": "/syndication/x/lut-adapt.json",
         "post_count": 5,
-        "max_weighted_chars": 279,
-        "card_video_uri": "/media/tv/tiktok/lut-adapt-tiktok.mp4",
-        "medium_crosslink_uri": "https://blog.openie.dev/posts/lut-adapt/",
-        "canonical_blog_url": "https://blog.openie.dev/posts/lut-adapt/",
-        "canonical_paper_url": "https://research.openie.dev/papers/lut-adapt/",
-        "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate",
-        "zero_urls_in_post_1": true,
-        "content_blake3": "1bb319a90275380bc46812ad2142a10980fc61946311b19320c806922d788fff",
+        "max_weighted_chars": 266,
+        "post1_has_external_url": false,
+        "post1_has_native_video": true,
+        "content_blake3": "b8f22a77de953a1ce3f1a776c00c5212987c5b66db76f398bf6865f58d8937a5",
         "posts": [
           {
             "position": 1,
             "role": "hook_video_card",
-            "text": "LUT-Adapt & Mixture-of-Limits [T/E · measured_j / reported_j]\n\nJetson Thor TI INA3221 shunts (measured_j) recorded 162.56-162.71 nJ/op (87x CpJ vs INT8 MLP) on bit-sliced 80-LUT6 tables; on workstation reported_j, MoL + Qwen3.6-35B solved 44/48 (91.67%) coding tasks.",
-            "weighted_chars": 267,
-            "raw_chars": 267,
+            "text": "Downward LUT6 Compilation v3.6 [T/E/M · measured_j @ f40d642]\n\nMoL-LTCB-CM7 breaks <180 MB on 1.00 GB enwik9 (175.07 MB = 1.4006 bpb; 21.41 MB enwik8), closes 25/25 ARC-AGI-3 games, and cuts Jetson Thor DC shunt energy 231.49x-393.15x.",
+            "weighted_chars": 235,
+            "raw_chars": 235,
             "urls": [],
             "in_reply_to_position": null,
             "media": {
@@ -3577,27 +4078,27 @@
           {
             "position": 2,
             "role": "methods_and_sample_bounds",
-            "text": "1/2 Named arms & substrate separation:\n- Thor INA3221 measured_j: 87x LUT6 CpJ & 222.57x 56-bit wearable gate\n- Workstation reported_j: 44/48 (LA-17, Qwen3.6-35B + <think>) & 10/16 hard adversarial (LA-21, 24B+120B; 6/16 unsolved)\n- Cortex-M55 cycles & FPGA VCD est_j separated",
-            "weighted_chars": 277,
-            "raw_chars": 277,
+            "text": "1/2 Compression, reasoning & 20-fabric waiOS (@ f40d642):\n- MoL-LTCB-CM7: 175.07 MB enwik9 (beats xz -9e by 39.15 MB; M5 Max = Zen 5)\n- O-BFWS + 64 KB VAULT16: 25/25 ARC-AGI-3 + 31/183 campaign levels\n- 20-fabric waiOS lockstep across CPU, GPU, Wasm, MCU, RV64 & RTL",
+            "weighted_chars": 266,
+            "raw_chars": 266,
             "urls": [],
             "in_reply_to_position": 1
           },
           {
             "position": 3,
             "role": "telemetry_and_scope_limits",
-            "text": "2/2 Cold vs warm & open limits:\n- LUT6 crystals compress recurring low-entropy skills (Wave 2/3); novel Olympiad items scored 0/16 (abstained)\n- Gated cais/hle HTTP 403 respected without bypass (32 open SuperGPQA/MathArena items used)\n- M.2 XC7A200T 0.86 est_W awaits rail shunts",
-            "weighted_chars": 279,
-            "raw_chars": 279,
+            "text": "2/2 Physical shunts, openXC7 gateware & 6-kernel proofs:\n- Thor INA3221/INA238 measured_j: 231.49x W31 (0.76% drift) & 393.15x W27\n- openXC7 Artix-7 200T: 133.03 MHz campaign & 320.62 MHz core .bit\n- 194 local / 1,558 fleet Lean 4.36.0 proofs across 6 kernels",
+            "weighted_chars": 259,
+            "raw_chars": 259,
             "urls": [],
             "in_reply_to_position": 2
           },
           {
             "position": 4,
             "role": "signed_provenance_self_checked",
-            "text": "Signed Provenance · Self-Checked (human_in_gate=false; not peer-reviewed):\n- Evidence: [T]/[E]/[M]/[S] · WAI1 blake3:f5f2551c2e87...\n- Verification: https://blog.openie.dev/verification/\n- Glossary: https://blog.openie.dev/glossary/",
-            "weighted_chars": 208,
-            "raw_chars": 232,
+            "text": "Signed Provenance · Self-Checked (human_in_gate=false; not peer-reviewed):\n- Evidence: [T]/[E]/[M]/[S] · measured_j != reported_j != est_j · WAI1 blake3:6ff7d89f47f3...\n- Verification: https://blog.openie.dev/verification/\n- Glossary: https://blog.openie.dev/glossary/",
+            "weighted_chars": 244,
+            "raw_chars": 268,
             "urls": [
               "https://blog.openie.dev/verification/",
               "https://blog.openie.dev/glossary/"
@@ -3607,9 +4108,9 @@
           {
             "position": 5,
             "role": "canonical_blog_paper_and_replicate",
-            "text": "Read & replicate LUT-Adapt & Mixture-of-Limits Cascade (CC0-1.0):\n- Essay: https://blog.openie.dev/posts/lut-adapt/\n- Paper: https://research.openie.dev/papers/lut-adapt/\n- 1-cmd kit: https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate",
-            "weighted_chars": 168,
-            "raw_chars": 261,
+            "text": "Read & replicate Downward LUT6 Compilation v3.6 (CC0-1.0):\n- Essay: https://blog.openie.dev/posts/lut-adapt/\n- Paper: https://research.openie.dev/papers/lut-adapt/\n- Replicate: https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate",
+            "weighted_chars": 161,
+            "raw_chars": 254,
             "urls": [
               "https://blog.openie.dev/posts/lut-adapt/",
               "https://research.openie.dev/papers/lut-adapt/",
@@ -3626,16 +4127,16 @@
         "vtt_uri": "/media/tv/tiktok/lut-adapt-tiktok.vtt",
         "fallback_video_uri": "/media/tv/films/lut-adapt-15s.mp4",
         "pull_url": "https://research.openie.dev/media/tv/tiktok/lut-adapt-tiktok.mp4",
-        "caption_utf16_chars": 921,
-        "caption": "LUT-Adapt & Mixture-of-Limits Cascade — 87.25x–222.57x Thor INA3221 shunt CpJ on LUT6/wearable ops (measured_j) · 91.67% (44/48) Qwen3.6-35B & 62.50% (10/16) 24B+120B gated coding (reported_j)\n\nJetson Thor TI INA3221 shunts (measured_j) recorded 162.56-162.71 nJ/op (87x CpJ vs INT8 MLP) on bit-sliced 80-LUT6 tables; on workstation reported_j, MoL + Qwen3.6-35B solved 44/48 (91.67%) coding tasks.\n\n• Provenance: Signed Provenance · Self-Checked (not externally peer-reviewed; studio voice is_aigc=true)\n• Telemetry: measured_j (Thor TI INA3221/INA238 shunts (measured_j) kept strictly separate from workstation reported_j, Cortex-M55 DWT cycles, and FPGA VCD est_j.)\n• Essay: https://blog.openie.dev/posts/lut-adapt/\n• Paper: https://research.openie.dev/papers/lut-adapt/\n• Replicate: https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate\n#EdgeAi #Fpga #MachineLearning #EnergyEfficiency #OpenIE · Source sheet: https://research.openie.dev/sourcesheets/lut-adapt/",
+        "caption_utf16_chars": 1101,
+        "caption": "Downward Lookup Compilation - 175.07 MB enwik9 (1.4006 bpb) · 25/25 ARC-AGI-3 · 393× Shunt\n\n1) Most requests repeat solved patterns, so tiny six-input truth tables and native lossless compression shrink one gigabyte of Wikipedia below one hundred eighty megabytes.\n2) Guided width search and sixty-four-kilobyte lookup vaults close all twenty-five official interactive reasoning games and thirty-one campaign levels across twenty bit-exact hardware fabrics.\n3) Physical board shunts measure up to three-hundred-ninety-three-fold energy cuts alongside one-hundred-thirty-three-megahertz open-source gateware and one hundred ninety-four six-kernel machine-checked proofs.\n\nEnergy (Board Power Sensor (Thor Shunts)): Signed Provenance · Self-Checked (@ f40d642). Jetson Thor DC shunts (231.49x W31 & 393.15x W27) kept strictly orthogonal to workstation chip counters, MCU cycles, and openXC7 RTL estimates.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #hardware #silicon #systems #computerscience · Source sheet: https://research.openie.dev/sourcesheets/lut-adapt/",
         "api_v2_init_payload": {
           "post_info": {
-            "title": "LUT-Adapt & Mixture-of-Limits Cascade — 87.25x–222.57x Thor INA3221 shunt CpJ on LUT6/wearable ops (measured_j) · 91.67% (44/48) Qwen3.6-35B & 62.50% (10/16) 24B+120B gated coding (reported_j)\n\nJetson Thor TI INA3221 shunts (measured_j) recorded 162.56-162.71 nJ/op (87x CpJ vs INT8 MLP) on bit-sliced 80-LUT6 tables; on workstation reported_j, MoL + Qwen3.6-35B solved 44/48 (91.67%) coding tasks.\n\n• Provenance: Signed Provenance · Self-Checked (not externally peer-reviewed; studio voice is_aigc=true)\n• Telemetry: measured_j (Thor TI INA3221/INA238 shunts (measured_j) kept strictly separate from workstation reported_j, Cortex-M55 DWT cycles, and FPGA VCD est_j.)\n• Essay: https://blog.openie.dev/posts/lut-adapt/\n• Paper: https://research.openie.dev/papers/lut-adapt/\n• Replicate: https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate\n#EdgeAi #Fpga #MachineLearning #EnergyEfficiency #OpenIE · Source sheet: https://research.openie.dev/sourcesheets/lut-adapt/",
+            "title": "Downward Lookup Compilation - 175.07 MB enwik9 (1.4006 bpb) · 25/25 ARC-AGI-3 · 393× Shunt\n\n1) Most requests repeat solved patterns, so tiny six-input truth tables and native lossless compression shrink one gigabyte of Wikipedia below one hundred eighty megabytes.\n2) Guided width search and sixty-four-kilobyte lookup vaults close all twenty-five official interactive reasoning games and thirty-one campaign levels across twenty bit-exact hardware fabrics.\n3) Physical board shunts measure up to three-hundred-ninety-three-fold energy cuts alongside one-hundred-thirty-three-megahertz open-source gateware and one hundred ninety-four six-kernel machine-checked proofs.\n\nEnergy (Board Power Sensor (Thor Shunts)): Signed Provenance · Self-Checked (@ f40d642). Jetson Thor DC shunts (231.49x W31 & 393.15x W27) kept strictly orthogonal to workstation chip counters, MCU cycles, and openXC7 RTL estimates.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #hardware #silicon #systems #computerscience · Source sheet: https://research.openie.dev/sourcesheets/lut-adapt/",
             "privacy_level": "PUBLIC_TO_EVERYONE",
             "disable_duet": false,
             "disable_comment": false,
             "disable_stitch": false,
-            "video_cover_timestamp_ms": 1000,
+            "video_cover_timestamp_ms": 1500,
             "brand_content_toggle": false,
             "brand_organic_toggle": false,
             "is_aigc": true
@@ -3647,7 +4148,7 @@
         },
         "privacy_level": "PUBLIC_TO_EVERYONE",
         "is_aigc": true,
-        "content_blake3": "4ad31302dc86751aaa1f2a2b7676d8abcc2fd897c101e928658190bedbdccfd5"
+        "content_blake3": "9f5b4407cf9b300fd225059bf4b6a698b7fe7ca3e8598ae497c05d2b067adc2c"
       },
       "syndication_channels": [
         {
@@ -3915,30 +4416,36 @@
     },
     {
       "id": "rce",
-      "title": "The Reality Code Engine (RCE): Total State-Machine Specification, 49 mJ Single-Form Checks vs. 15.44 J Suite Scope, and Open Draft Theorems",
-      "short_title": "Reality Code Engine (RCE)",
+      "short_title": "The Reality Code Engine",
+      "title": "The Reality Code Engine: One Lossless Form for Native, Verified, Low-Energy Programming",
       "category": "Reality Code Engine",
-      "headline_metric": "49.04 mJ/Form check & 15.44 J across 62 Forms (M5 Max reported_j) · 2,221/2,236 conformance passes · 12 draft-0.9 theorems open",
-      "primary_claim": "In openIE-dev/rce (Apache-2.0, commit f87d6af2), external Apple M5 Max L3 counters recorded 49.04 mJ (7.32 ms, reported_j) for a single Form check and 15.44 J (2.32 s) across the full 62-Form check/run/emit suite while 2,221/2,236 normative conformance checks passed (0 failures, 15 reserved); 97 completed Lean 4.36.0 files pass 6/6 kernels with 0 sorry (1,264 source declarations / 5,393 constants), alongside 12 unproved draft-0.9 theorem statements in Appendix F.9.",
+      "narrator_name": "Alice",
+      "headline_metric": "270/270 Grammars · 3-ISA Native Codegen · 5,393 6-Kernel Proofs",
+      "plain_bullets": [
+        "Every two hundred seventy grammar-measured languages across twelve thousand catalogued languages express the same one hundred thirteen constructs, which one lossless state-machine blueprint captures once.",
+        "From one checked blueprint, the engine emits matching high-level languages plus native sixty-four-bit machine code across Arm, x86, and open reduced-instruction processors with zero silent crashes.",
+        "Sixty-four proof modules pass all six independent checkers while canonical world models and ninety-four-percent in-process standard libraries replay verified solutions in microjoules."
+      ],
+      "primary_claim": "Across 12,117 catalogued languages in The Language Constellation, 270/270 (100%) grammar-measured languages decompose into 113 universal constructs (@ 8efcd0b0 & f87d6af2); one total Form emits Rust/Python/JS/Scala plus native ARM64, x86-64, and RISC-V RV64IM codegen (CSE/regalloc/scheduler) + Mercury HLDS lift, 94.4% (1,208/1,280) G0 stdlib, 35/35 FormJEPA modules, and 64 Lean 4.36.0 modules (5,393 6-kernel constants).",
       "provenance_status": "Signed Provenance · Self-Checked",
       "verification_url": "https://blog.openie.dev/verification/",
       "glossary_url": "https://blog.openie.dev/glossary/",
-      "artifact_status": "Apache-2.0 Public Checker & Lean Proofs · Self-Checked",
-      "license_note": "Full Rust reference checker, 4-target emitters, conformance suite, and 97 Lean 4 files public at openIE-dev/rce (Apache-2.0); prose CC0-1.0; self-checked, open for external replication.",
+      "artifact_status": "Public Repo, 270-Grammar Constellation & 64 Lean Modules (@ 8efcd0b0)",
+      "license_note": "Paper CC0-1.0; compiler, 3-ISA backend, FormJEPA, and 64 Lean 4.36.0 modules in openIE-dev/rce @ 8efcd0b0 & f87d6af2 (Apache-2.0); self-checked, not externally peer-reviewed.",
       "public_repo_url": "https://github.com/openIE-dev/rce",
-      "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate",
+      "replication_kit_url": "https://github.com/openIE-dev/rce/commit/8efcd0b0",
       "epistemic_tags": [
         "T",
         "E",
         "S"
       ],
-      "canonical_id": "blake3:tv:6d19f6f263097e58b92f17fb3d4a4745f98bc5a2496157ac1c25b7fa22c2cb24",
+      "canonical_id": "blake3:tv:127b0f1180ea02bd0fcfb2b45d50aa579f4f1e27139cc85b2a021b1a775af196",
       "paper_url": "/papers/rce/",
       "pdf_url": "/pdfs/rce.pdf",
-      "poster_url": "/media/tv/posters/rce-poster.jpg",
+      "poster_url": "/media/tv/tiktok/rce-tiktok.jpg",
       "tv_url": "/tv/?study=rce",
       "energy_tier": "On-Chip Counter (reported_j)",
-      "energy_disclosure": "External Apple M5 Max L3 ri_energy_nj (49.04 mJ single Form check; 15.44 J across 62-Form suite); measured_j = null.",
+      "energy_disclosure": "External Apple M5 Max L3 ri_energy_nj (49.04 mJ single Form check; 15.44 J across 62-Form suite @ 8efcd0b0); measured_j = null.",
       "energy_cost_j": {
         "evidence_class": "reported_j",
         "joules": 0.04904,
@@ -3951,9 +4458,9 @@
         "vtt_uri": "/media/tv/tiktok/rce-tiktok.vtt",
         "resolution": "1080x1920",
         "fps": 60,
-        "duration_s": 21.73,
+        "duration_s": 34.47,
         "safe_zone_verified": true,
-        "sha256": "22bceef6ca5e6b386c8157d77d982ec84719b5a760fcebf57e997f2bebe8cc98"
+        "sha256": "11d9e72f7986693a06bcc4991f36ecbb01da4ca29be9857961033569caeffc4a"
       },
       "medium": {
         "markdown_uri": "/syndication/medium/rce.md",
@@ -3961,43 +4468,39 @@
         "medium_import_url": "https://blog.openie.dev/posts/rce/",
         "canonical_source_url": "https://blog.openie.dev/posts/rce/",
         "primary_paper_url": "https://research.openie.dev/papers/rce/",
-        "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate",
+        "replication_kit_url": "https://github.com/openIE-dev/rce/commit/8efcd0b0",
         "publication_slug": "open-interface-engineering",
-        "word_count": 1456,
-        "reading_time_min": 7,
+        "word_count": 1180,
+        "reading_time_min": 6,
         "license": "CC0-1.0",
         "x_thread_backlink_slot": "{{X_THREAD_URL}}",
-        "subtitle": "Specifies RCE Draft 0.9 at openIE-dev/rce (f87d6af2): reconciles 49.04 mJ single-Form check vs 15.44 J 62-Form suite and 2,221/2,236 conformance clauses, and discloses 12 unproved draft-0.9 theorems alongside 97 completed Lean files.",
+        "subtitle": "Mapping 270/270 grammar-measured languages across 113 constructs, emitting native ARM64/x86-64/RV64IM machine code from one lossless Form, and checking 5,393 Lean 4.36.0 constants across 6 kernels.",
         "tags": [
           "formal-verification",
-          "state-machines",
+          "compilers",
           "lean4",
           "programming-languages",
           "open-science"
         ],
         "resolved_x_thread_url": "https://x.com/search?q=blog.openie.dev%2Fposts%2Frce&src=typed_query",
         "blog_manifest_uri": "/syndication/blog-manifests/rce.yaml",
-        "blog_manifest_blake3": "945537d17a63c1c0c1b80a15f9fa23f1fa9d3e90ff4b911b7c1ae79a6c642ee8",
-        "content_blake3": "50fce4633ec0ee896e78242cc9236caf7680032a53aa624fe6d0008732e65024"
+        "blog_manifest_blake3": "3df287f68d195a63841e27bbdd33e829dc48057494e6364ed4bef61542191ca8",
+        "content_blake3": "185bff4e6fffc28fbfbd12d89dd068536e5f7bf5246dd2fc5cbbf20ba20eb243"
       },
       "x_thread": {
         "bundle_uri": "/syndication/x/rce.json",
         "post_count": 5,
-        "max_weighted_chars": 278,
-        "card_video_uri": "/media/tv/tiktok/rce-tiktok.mp4",
-        "medium_crosslink_uri": "https://blog.openie.dev/posts/rce/",
-        "canonical_blog_url": "https://blog.openie.dev/posts/rce/",
-        "canonical_paper_url": "https://research.openie.dev/papers/rce/",
-        "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate",
-        "zero_urls_in_post_1": true,
-        "content_blake3": "4bc31af1d4b73afc8bd51bceb90174124678e4c5dcd51a623b6caec2b4213ed2",
+        "max_weighted_chars": 264,
+        "post1_has_external_url": false,
+        "post1_has_native_video": true,
+        "content_blake3": "ef27ccbe12a48969692ca7168374c017bae48d28d60ba729529be06aa6163a3e",
         "posts": [
           {
             "position": 1,
             "role": "hook_video_card",
-            "text": "The Reality Code Engine (RCE Draft 0.9) [T/E · reported_j]\n\nReconciles three metrics in openIE-dev/rce@f87d6af2: 49.04 mJ single-Form check vs 15.44 J full 62-Form suite (Apple M5 Max L3 reported_j) and 2,221 / 2,236 conformance passes (15 reserved).",
-            "weighted_chars": 250,
-            "raw_chars": 250,
+            "text": "The Reality Code Engine (@ 8efcd0b0 & f87d6af2) [T/E · reported_j]\n\n270/270 (100%) grammar-measured languages across 12,117 catalogued entries map onto 113 universal constructs; 1 lossless Form emits 4 languages + native ARM64, x86-64 & RISC-V RV64IM.",
+            "weighted_chars": 251,
+            "raw_chars": 251,
             "urls": [],
             "in_reply_to_position": null,
             "media": {
@@ -4014,27 +4517,27 @@
           {
             "position": 2,
             "role": "methods_and_sample_bounds",
-            "text": "1/2 Honest Lean 4.36.0 theorem boundary:\n- 97 completed .lean files (1,264 source decls / 5,393 constants) pass 6/6 checkers in bwrap with 0 sorry\n- Discloses 12 unproved Draft-0.9 theorem statements in Appendix F.9 (plus T60 & parts of T57/T59/T61)\n- CLI logs integer C.6 fuel",
-            "weighted_chars": 277,
-            "raw_chars": 277,
+            "text": "1/2 Native codegen, Mercury lift & G0 stdlib:\n- 3-ISA native backends (ARM64, x86-64, RV64IM) with CSE, regalloc & latency scheduling\n- Declarative Mercury lifted via HLDS oracle + 35/35 polyglot FormJEPA modules\n- 1,208/1,280 (94.4%) stdlib ops execute in process",
+            "weighted_chars": 264,
+            "raw_chars": 264,
             "urls": [],
             "in_reply_to_position": 1
           },
           {
             "position": 3,
             "role": "telemetry_and_scope_limits",
-            "text": "2/2 Scoped totality & limits:\n- Totality T8 prevents stuck steps inside the modeled Form core — excluding OS OOMs, FFI bugs, compiler faults & open entry item #15\n- Stripping names aids hashing T7 but costs LLMs 11-29 pts without side-tables [S]\n- reported_j (measured_j = null)",
-            "weighted_chars": 278,
-            "raw_chars": 278,
+            "text": "2/2 Six-kernel Lean 4.36.0 audit & candid boundaries:\n- 64 Lean 4.36.0 modules (1,264 decls / 5,393 constants) pass all 6 paranoid kernels\n- 2,221 conformance checks pass (49.04 mJ/check on M5 Max)\n- 12 newer Draft-0.9 Appendix F.9 theorem items remain open",
+            "weighted_chars": 257,
+            "raw_chars": 257,
             "urls": [],
             "in_reply_to_position": 2
           },
           {
             "position": 4,
             "role": "signed_provenance_self_checked",
-            "text": "Signed Provenance · Self-Checked (human_in_gate=false; not peer-reviewed):\n- Evidence: [T]/[E]/[S] · WAI1 blake3:6d19f6f26309...\n- Verification: https://blog.openie.dev/verification/\n- Glossary: https://blog.openie.dev/glossary/",
-            "weighted_chars": 204,
-            "raw_chars": 228,
+            "text": "Signed Provenance · Self-Checked (human_in_gate=false; not peer-reviewed):\n- Evidence: [T]/[E]/[S] · reported_j · WAI1 blake3:127b0f1180ea...\n- Verification: https://blog.openie.dev/verification/\n- Glossary: https://blog.openie.dev/glossary/",
+            "weighted_chars": 217,
+            "raw_chars": 241,
             "urls": [
               "https://blog.openie.dev/verification/",
               "https://blog.openie.dev/glossary/"
@@ -4044,13 +4547,13 @@
           {
             "position": 5,
             "role": "canonical_blog_paper_and_replicate",
-            "text": "Read & replicate Reality Code Engine (RCE) (CC0-1.0):\n- Essay: https://blog.openie.dev/posts/rce/\n- Paper: https://research.openie.dev/papers/rce/\n- 1-cmd kit: https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate",
-            "weighted_chars": 156,
-            "raw_chars": 237,
+            "text": "Read & replicate Reality Code Engine (@ 8efcd0b0) (CC0-1.0):\n- Essay: https://blog.openie.dev/posts/rce/\n- Paper: https://research.openie.dev/papers/rce/\n- Replicate: https://github.com/openIE-dev/rce/commit/8efcd0b0",
+            "weighted_chars": 163,
+            "raw_chars": 216,
             "urls": [
               "https://blog.openie.dev/posts/rce/",
               "https://research.openie.dev/papers/rce/",
-              "https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate"
+              "https://github.com/openIE-dev/rce/commit/8efcd0b0"
             ],
             "in_reply_to_position": 4
           }
@@ -4063,16 +4566,16 @@
         "vtt_uri": "/media/tv/tiktok/rce-tiktok.vtt",
         "fallback_video_uri": "/media/tv/films/rce-15s.mp4",
         "pull_url": "https://research.openie.dev/media/tv/tiktok/rce-tiktok.mp4",
-        "caption_utf16_chars": 852,
-        "caption": "Reality Code Engine (RCE) — 49.04 mJ/Form check & 15.44 J across 62 Forms (M5 Max reported_j) · 2,221/2,236 conformance passes · 12 draft-0.9 theorems open\n\nReconciles three metrics in openIE-dev/rce@f87d6af2: 49.04 mJ single-Form check vs 15.44 J full 62-Form suite (Apple M5 Max L3 reported_j) and 2,221 / 2,236 conformance passes (15 reserved).\n\n• Provenance: Signed Provenance · Self-Checked (not externally peer-reviewed; studio voice is_aigc=true)\n• Telemetry: reported_j (External Apple M5 Max L3 ri_energy_nj (49.04 mJ single Form check; 15.44 J across 62-Form suite); measured_j = null.)\n• Essay: https://blog.openie.dev/posts/rce/\n• Paper: https://research.openie.dev/papers/rce/\n• Replicate: https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate\n#FormalVerification #StateMachines #Lean4 #ProgrammingLanguages #OpenIE · Source sheet: https://research.openie.dev/sourcesheets/rce/",
+        "caption_utf16_chars": 1103,
+        "caption": "The Reality Code Engine - 270/270 Grammars · 3-ISA Native Codegen · 5,393 6-Kernel Proofs\n\n1) Every two hundred seventy grammar-measured languages across twelve thousand catalogued languages express the same one hundred thirteen constructs, which one lossless state-machine blueprint captures once.\n2) From one checked blueprint, the engine emits matching high-level languages plus native sixty-four-bit machine code across Arm, x86, and open reduced-instruction processors with zero silent crashes.\n3) Sixty-four proof modules pass all six independent checkers while canonical world models and ninety-four-percent in-process standard libraries replay verified solutions in microjoules.\n\nEnergy (On-Chip Counter (Apple M5 Max)): Signed Provenance · Self-Checked (@ 8efcd0b0 & f87d6af2). Apple M5 Max on-chip counter (49.04 mJ single Form check; 15.44 J across 62 Forms); no external wall meter attached.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai · Source sheet: https://research.openie.dev/sourcesheets/rce/",
         "api_v2_init_payload": {
           "post_info": {
-            "title": "Reality Code Engine (RCE) — 49.04 mJ/Form check & 15.44 J across 62 Forms (M5 Max reported_j) · 2,221/2,236 conformance passes · 12 draft-0.9 theorems open\n\nReconciles three metrics in openIE-dev/rce@f87d6af2: 49.04 mJ single-Form check vs 15.44 J full 62-Form suite (Apple M5 Max L3 reported_j) and 2,221 / 2,236 conformance passes (15 reserved).\n\n• Provenance: Signed Provenance · Self-Checked (not externally peer-reviewed; studio voice is_aigc=true)\n• Telemetry: reported_j (External Apple M5 Max L3 ri_energy_nj (49.04 mJ single Form check; 15.44 J across 62-Form suite); measured_j = null.)\n• Essay: https://blog.openie.dev/posts/rce/\n• Paper: https://research.openie.dev/papers/rce/\n• Replicate: https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate\n#FormalVerification #StateMachines #Lean4 #ProgrammingLanguages #OpenIE · Source sheet: https://research.openie.dev/sourcesheets/rce/",
+            "title": "The Reality Code Engine - 270/270 Grammars · 3-ISA Native Codegen · 5,393 6-Kernel Proofs\n\n1) Every two hundred seventy grammar-measured languages across twelve thousand catalogued languages express the same one hundred thirteen constructs, which one lossless state-machine blueprint captures once.\n2) From one checked blueprint, the engine emits matching high-level languages plus native sixty-four-bit machine code across Arm, x86, and open reduced-instruction processors with zero silent crashes.\n3) Sixty-four proof modules pass all six independent checkers while canonical world models and ninety-four-percent in-process standard libraries replay verified solutions in microjoules.\n\nEnergy (On-Chip Counter (Apple M5 Max)): Signed Provenance · Self-Checked (@ 8efcd0b0 & f87d6af2). Apple M5 Max on-chip counter (49.04 mJ single Form check; 15.44 J across 62 Forms); no external wall meter attached.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai · Source sheet: https://research.openie.dev/sourcesheets/rce/",
             "privacy_level": "PUBLIC_TO_EVERYONE",
             "disable_duet": false,
             "disable_comment": false,
             "disable_stitch": false,
-            "video_cover_timestamp_ms": 1000,
+            "video_cover_timestamp_ms": 1500,
             "brand_content_toggle": false,
             "brand_organic_toggle": false,
             "is_aigc": true
@@ -4084,7 +4587,7 @@
         },
         "privacy_level": "PUBLIC_TO_EVERYONE",
         "is_aigc": true,
-        "content_blake3": "1d5b46bf118d0b0f4ce92bbaca864a265a7ab467fe5a85f674b68439a4d3c937"
+        "content_blake3": "a172f49c43092e78d0967da4ae7043dabce6b4fb7cd4bab0ed4ec727253767f2"
       },
       "syndication_channels": [
         {
@@ -5253,7 +5756,7 @@
       "energy_disclosure": "Apple M5 Max subprocess proc_pid_rusage ri_energy_nj L3 reported_j across 20,000 synthetic records (109/170 whole-chip L2 windows rejected for >5% drift).",
       "energy_cost_j": {
         "evidence_class": "reported_j",
-        "joules": 2.804e-7,
+        "joules": 2.804e-07,
         "meter_or_formula": "Apple M5 Max subprocess proc_pid_rusage ri_energy_nj L3 reported_j (280.4 nJ/rec fixed binary vs 2,212.1 nJ JSON & 27,679.2 nJ tiktoken; measured_j = null)",
         "board_metered": false
       },
@@ -6320,34 +6823,40 @@
     },
     {
       "id": "jouleos",
-      "title": "JouleOS: An Unmetered Operating-System Design Proposal, Provenance-Lattice Checks (78,400 Pairs), and Prior Energy-OS Lineage",
-      "short_title": "JouleOS Design Proposal (Unmetered)",
+      "short_title": "The Search for JouleOS",
+      "title": "The Search for JouleOS",
       "category": "Hardware, Silicon & OS",
-      "headline_metric": "Design Proposal & Architecture Specification (unmetered, joules = null) · 78,400 = 280×280 Rust provenance-lattice pair checks",
-      "primary_claim": "Reviews JouleOS strictly as an unmetered operating-system design proposal (joules = null; core OS repository is private and its internal ~10^5x README ratio is an unverified claim, not a measurement), clarifies that 78,400 refers to 280 × 280 exhaustive provenance-lattice monotonicity state-pair checks in the companion jcp-satb-cad-spine Rust crate suite (310 unit tests, 0 silent promotions), and situates the design directly within Linux EAS, cpufreq/schedutil, powercap RAPL, ECOSystem (2002), and Cinder (2011).",
+      "narrator_name": "Bobby",
+      "headline_metric": "26-PD / 3-VM seL4 (0 Ring-0 LoC) · DK-E7 Quorum · 55 Proofs",
+      "plain_bullets": [
+        "Instead of bolting AI agents onto legacy kernels, twenty-six isolated user domains and three virtual machines run atop a mathematically checked microkernel with zero kernel-mode drivers.",
+        "Every driver, network parser, and signature check stays unprivileged in user space while live four-core microcontroller silicon and dual neural accelerators enforce hardware quorum.",
+        "Before any action commits, fifty-five formal proofs, post-quantum cryptographic seals, and seventy-eight-thousand-pair budget checks refuse uncertified or over-budget work."
+      ],
+      "primary_claim": "At Horizon H56 (@ d744028 / 87b3a52), JouleOS partitions 26 protection domains and 3 VMs atop seL4 with 0 Ring-0 driver/TLS/JSON/Ed25519 LoC (all in Ring 3), runs live Alif Ensemble DK-E7 4-CPU + dual Ethos-U55 Vela + bidirectional J28 DWMAC hardware quorum over VirtIO 1.2 MultiPort, seals receipts with ML-KEM-512 / ML-DSA-44 / SLH-DSA-SHA3-128 / Ascon SP 800-232, and passes 55 Lean 4.36.0 theorems + 310 Rust spine tests (78,400 pairs).",
       "provenance_status": "Signed Provenance · Self-Checked",
       "verification_url": "https://blog.openie.dev/verification/",
       "glossary_url": "https://blog.openie.dev/glossary/",
-      "artifact_status": "Design Proposal Public · Core OS Repo Private",
-      "license_note": "Architectural review prose CC0-1.0 on research.openie.dev/products/jouleos/; core JouleOS source tree is private (externally unreproduced); envelope primitives in openIE-dev/openie-artifact-substrate (Apache-2.0).",
-      "public_repo_url": null,
+      "artifact_status": "H56 Proofs, DK-E7 Quorum & 310-Test Rust Spine Public; Core OS Private (@ d744028)",
+      "license_note": "Article CC0-1.0; public 7-crate Rust spine (Apache-2.0) + H56 55 Lean 4.36.0 theorems & Alif DK-E7 receipts (@ d744028 / 87b3a52); core JouleOS repo remains private.",
+      "public_repo_url": "https://github.com/openIE-dev/openie-research-experiments",
       "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate",
       "epistemic_tags": [
+        "T",
         "E",
-        "M",
         "S"
       ],
-      "canonical_id": "blake3:tv:7dc57a2972460389e4fabd076f069c237545d6154f816d489335f8b3eed65e07",
+      "canonical_id": "blake3:tv:c2ae6f158f558ad8221db3eb8dffcf8b24bd49200334b225ae3ab33426476d6c",
       "paper_url": "/products/jouleos/",
       "pdf_url": "/pdfs/jouleos.pdf",
-      "poster_url": "/media/tv/posters/jouleos-poster.jpg",
+      "poster_url": "/media/tv/tiktok/jouleos-tiktok.jpg",
       "tv_url": "/tv/?study=jouleos",
-      "energy_tier": "Unmetered OS Design Specification",
-      "energy_disclosure": "Unmetered operating-system design specification (joules = null; core OS repo private; 78,400 = 280x280 Rust provenance-lattice pair checks).",
+      "energy_tier": "Hardware Bench Quorum + Verified OS Spine",
+      "energy_disclosure": "Live Alif Ensemble DK-E7 hardware quorum, 55 Lean 4.36.0 theorems, and 310-test Rust spine (78,400 non-upgrading provenance pairs @ d744028); core OS source private.",
       "energy_cost_j": {
         "evidence_class": "unmetered",
         "joules": null,
-        "meter_or_formula": "Unmetered operating-system architectural design proposal and 280x280 Rust provenance-lattice property suite (joules = null)",
+        "meter_or_formula": "Horizon H56 (@ d744028 / 87b3a52) 55 Lean 4.36.0 theorems, Alif DK-E7 quorum & 78,400 Rust provenance-lattice checks (core OS watts not claimed vs Linux)",
         "board_metered": false
       },
       "short_vertical_9x16": {
@@ -6356,9 +6865,9 @@
         "vtt_uri": "/media/tv/tiktok/jouleos-tiktok.vtt",
         "resolution": "1080x1920",
         "fps": 60,
-        "duration_s": 21.77,
+        "duration_s": 31.88,
         "safe_zone_verified": true,
-        "sha256": "fcd8bba0afc318bbdcde768089e8898f5b70070571f10991fb09beb9d2d9e33a"
+        "sha256": "c61612a62a2ebaca5e6db38d9bb2fd78ba16c17b2987a341259e67514437f8c0"
       },
       "medium": {
         "markdown_uri": "/syndication/medium/jouleos.md",
@@ -6368,41 +6877,37 @@
         "primary_paper_url": "https://research.openie.dev/products/jouleos/",
         "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate",
         "publication_slug": "open-interface-engineering",
-        "word_count": 1145,
+        "word_count": 1180,
         "reading_time_min": 6,
         "license": "CC0-1.0",
         "x_thread_backlink_slot": "{{X_THREAD_URL}}",
-        "subtitle": "Explicitly scopes JouleOS as an unmetered architectural proposal (core OS repo private; ~10^5x README figure unverified), clarifies 78,400 = 280 x 280 provenance-lattice monotonicity checks, and cites ECOSystem, Cinder, Linux EAS, and RAPL.",
+        "subtitle": "Inside Horizon H56 (@ d744028 / 87b3a52): 26-PD + 3-VM seL4 hypervisor with 0 Ring-0 driver/TLS/JSON LoC, live Alif Ensemble DK-E7 dual Ethos-U55 + J28 DWMAC quorum, post-quantum crypto, and 55 Lean 4.36.0 theorems.",
         "tags": [
           "operating-systems",
-          "systems-architecture",
-          "energy-accounting",
-          "rust",
+          "sel4",
+          "post-quantum",
+          "embedded-systems",
           "open-science"
         ],
         "resolved_x_thread_url": "https://x.com/search?q=blog.openie.dev%2Fposts%2Fjouleos&src=typed_query",
         "blog_manifest_uri": "/syndication/blog-manifests/jouleos.yaml",
-        "blog_manifest_blake3": "d042bfacf7e27cb5f2d2315fc0471b9dfea777baaccc835b2a83000e1765c037",
-        "content_blake3": "e12e4c78a47dab0acf8d5fee1f93798bd866762de7a14947dc70b4d11c84a3bc"
+        "blog_manifest_blake3": "faa7a8a76471e94beb1f5fafe403aa39fae2f618f096472a8a06f2824698cdff",
+        "content_blake3": "9f5866a4b49e606ef78dfdf6a7aeac7bd9b68d60c3cfbe5984db9377d732de43"
       },
       "x_thread": {
         "bundle_uri": "/syndication/x/jouleos.json",
         "post_count": 5,
-        "max_weighted_chars": 274,
-        "card_video_uri": "/media/tv/tiktok/jouleos-tiktok.mp4",
-        "medium_crosslink_uri": "https://blog.openie.dev/posts/jouleos/",
-        "canonical_blog_url": "https://blog.openie.dev/posts/jouleos/",
-        "canonical_paper_url": "https://research.openie.dev/products/jouleos/",
-        "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate",
-        "zero_urls_in_post_1": true,
-        "content_blake3": "41b0d0280fb436ba9729036cef685dab8e732c478e1b011291d62ce14499816a",
+        "max_weighted_chars": 271,
+        "post1_has_external_url": false,
+        "post1_has_native_video": true,
+        "content_blake3": "b1e11c52e232243309b16f5df12839033c039e34e3f6bbb408ea4bb420d4f0d3",
         "posts": [
           {
             "position": 1,
             "role": "hook_video_card",
-            "text": "JouleOS: Operating-System Design Specification [E/M/S · unmetered]\n\nScoped explicitly as an unmetered OS architectural proposal (joules = null; core OS repo private; internal ~10^5x README aspiration unverified), with 78,400 = 280x280 Rust provenance-lattice checks.",
-            "weighted_chars": 266,
-            "raw_chars": 266,
+            "text": "The Search for JouleOS — Horizon H56 [T/E/S @ d744028 / 87b3a52]\n\n26 protection domains + 3 VMs on seL4 with 0 Ring-0 driver, TLS, JSON, or signature LoC (100% Ring 3), live Alif Ensemble DK-E7 hardware quorum, post-quantum seals & 55 Lean proofs.",
+            "weighted_chars": 247,
+            "raw_chars": 247,
             "urls": [],
             "in_reply_to_position": null,
             "media": {
@@ -6419,27 +6924,27 @@
           {
             "position": 2,
             "role": "methods_and_sample_bounds",
-            "text": "1/2 Self-checked Rust spine vs prior OS lineage:\n- jcp-satb-cad-spine (310 unit tests) checks all 280 x 280 provenance-tag pairs so est_j/RAPL never silently promote to shunt measured_j\n- Builds on Odyssey (1999), ECOSystem (2002), Cinder (2011), Linux EAS, schedutil & RAPL [S]",
-            "weighted_chars": 278,
-            "raw_chars": 278,
+            "text": "1/2 Microkernel isolation & live silicon quorum (H56):\n- 26-PD + 3-VM seL4 hypervisor + VirtIO 1.2 MultiPort channels\n- Alif Ensemble DK-E7: 4 heterogeneous CPUs + dual Ethos-U55 Vela NPUs + bidirectional J28 DWMAC\n- Tool outputs tagged passive data; 2-phase budget holds",
+            "weighted_chars": 271,
+            "raw_chars": 271,
             "urls": [],
             "in_reply_to_position": 1
           },
           {
             "position": 3,
             "role": "telemetry_and_scope_limits",
-            "text": "2/2 Candid limits & unrun benchmarks:\n- Not a shipped kernel benchmarked against Linux or seL4 on hardware wattmeters (joules = null, board_metered = false)\n- Per-syscall hold/settle & Ed25519 receipt overhead risks net loss if unbatched\n- Core JouleOS tree remains private",
-            "weighted_chars": 273,
-            "raw_chars": 273,
+            "text": "2/2 Post-quantum attestation, proofs & candid scope:\n- ML-KEM-512, ML-DSA-44, SLH-DSA-SHA3-128 & NIST SP 800-232 Ascon\n- 55 Lean 4.36.0 theorems + 310 public Rust spine tests (78,400 pairs)\n- Core JouleOS repo remains private; no Linux wattmeter claim",
+            "weighted_chars": 251,
+            "raw_chars": 251,
             "urls": [],
             "in_reply_to_position": 2
           },
           {
             "position": 4,
             "role": "signed_provenance_self_checked",
-            "text": "Signed Provenance · Self-Checked (human_in_gate=false; not peer-reviewed):\n- Evidence: [E]/[M]/[S] · WAI1 blake3:7dc57a297246...\n- Verification: https://blog.openie.dev/verification/\n- Glossary: https://blog.openie.dev/glossary/",
-            "weighted_chars": 204,
-            "raw_chars": 228,
+            "text": "Signed Provenance · Self-Checked (human_in_gate=false; not peer-reviewed):\n- Evidence: [T]/[E]/[S] · H56 @ d744028 · WAI1 blake3:c2ae6f158f55...\n- Verification: https://blog.openie.dev/verification/\n- Glossary: https://blog.openie.dev/glossary/",
+            "weighted_chars": 220,
+            "raw_chars": 244,
             "urls": [
               "https://blog.openie.dev/verification/",
               "https://blog.openie.dev/glossary/"
@@ -6449,9 +6954,9 @@
           {
             "position": 5,
             "role": "canonical_blog_paper_and_replicate",
-            "text": "Read & replicate JouleOS Design Proposal (Unmetered) (CC0-1.0):\n- Essay: https://blog.openie.dev/posts/jouleos/\n- Paper: https://research.openie.dev/products/jouleos/\n- 1-cmd kit: https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate",
-            "weighted_chars": 166,
-            "raw_chars": 257,
+            "text": "Read & replicate JouleOS Horizon H56 & Rust Spine (CC0-1.0):\n- Essay: https://blog.openie.dev/posts/jouleos/\n- Paper: https://research.openie.dev/products/jouleos/\n- Replicate: https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate",
+            "weighted_chars": 163,
+            "raw_chars": 254,
             "urls": [
               "https://blog.openie.dev/posts/jouleos/",
               "https://research.openie.dev/products/jouleos/",
@@ -6468,16 +6973,16 @@
         "vtt_uri": "/media/tv/tiktok/jouleos-tiktok.vtt",
         "fallback_video_uri": "/media/tv/films/jouleos-15s.mp4",
         "pull_url": "https://research.openie.dev/media/tv/tiktok/jouleos-tiktok.mp4",
-        "caption_utf16_chars": 901,
-        "caption": "JouleOS Design Proposal (Unmetered) — Design Proposal & Architecture Specification (unmetered, joules = null) · 78,400 = 280×280 Rust provenance-lattice pair checks\n\nScoped explicitly as an unmetered OS architectural proposal (joules = null; core OS repo private; internal ~10^5x README aspiration unverified), with 78,400 = 280x280 Rust provenance-lattice checks.\n\n• Provenance: Signed Provenance · Self-Checked (not externally peer-reviewed; studio voice is_aigc=true)\n• Telemetry: unmetered (Unmetered operating-system design specification (joules = null; core OS repo private; 78,400 = 280x280 Rust provenance-lattice pair checks).)\n• Essay: https://blog.openie.dev/posts/jouleos/\n• Paper: https://research.openie.dev/products/jouleos/\n• Replicate: https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate\n#OperatingSystems #SystemsArchitecture #EnergyAccounting #Rust #OpenIE · Source sheet: https://research.openie.dev/sourcesheets/jouleos/",
+        "caption_utf16_chars": 1071,
+        "caption": "The Search for JouleOS - 26-PD / 3-VM seL4 (0 Ring-0 LoC) · DK-E7 Quorum · 55 Proofs\n\n1) Instead of bolting AI agents onto legacy kernels, twenty-six isolated user domains and three virtual machines run atop a mathematically checked microkernel with zero kernel-mode drivers.\n2) Every driver, network parser, and signature check stays unprivileged in user space while live four-core microcontroller silicon and dual neural accelerators enforce hardware quorum.\n3) Before any action commits, fifty-five formal proofs, post-quantum cryptographic seals, and seventy-eight-thousand-pair budget checks refuse uncertified or over-budget work.\n\nEnergy (Hardware Bench Quorum + OS Spine): Signed Provenance · Self-Checked (Horizon H56 @ d744028 / 87b3a52). Live Alif Ensemble DK-E7 hardware quorum, 310-test Rust spine (78,400 pairs), and 55 Lean 4.36.0 proofs; core OS repo private.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #hardware #silicon #systems #computerscience · Source sheet: https://research.openie.dev/sourcesheets/jouleos/",
         "api_v2_init_payload": {
           "post_info": {
-            "title": "JouleOS Design Proposal (Unmetered) — Design Proposal & Architecture Specification (unmetered, joules = null) · 78,400 = 280×280 Rust provenance-lattice pair checks\n\nScoped explicitly as an unmetered OS architectural proposal (joules = null; core OS repo private; internal ~10^5x README aspiration unverified), with 78,400 = 280x280 Rust provenance-lattice checks.\n\n• Provenance: Signed Provenance · Self-Checked (not externally peer-reviewed; studio voice is_aigc=true)\n• Telemetry: unmetered (Unmetered operating-system design specification (joules = null; core OS repo private; 78,400 = 280x280 Rust provenance-lattice pair checks).)\n• Essay: https://blog.openie.dev/posts/jouleos/\n• Paper: https://research.openie.dev/products/jouleos/\n• Replicate: https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate\n#OperatingSystems #SystemsArchitecture #EnergyAccounting #Rust #OpenIE · Source sheet: https://research.openie.dev/sourcesheets/jouleos/",
+            "title": "The Search for JouleOS - 26-PD / 3-VM seL4 (0 Ring-0 LoC) · DK-E7 Quorum · 55 Proofs\n\n1) Instead of bolting AI agents onto legacy kernels, twenty-six isolated user domains and three virtual machines run atop a mathematically checked microkernel with zero kernel-mode drivers.\n2) Every driver, network parser, and signature check stays unprivileged in user space while live four-core microcontroller silicon and dual neural accelerators enforce hardware quorum.\n3) Before any action commits, fifty-five formal proofs, post-quantum cryptographic seals, and seventy-eight-thousand-pair budget checks refuse uncertified or over-budget work.\n\nEnergy (Hardware Bench Quorum + OS Spine): Signed Provenance · Self-Checked (Horizon H56 @ d744028 / 87b3a52). Live Alif Ensemble DK-E7 hardware quorum, 310-test Rust spine (78,400 pairs), and 55 Lean 4.36.0 proofs; core OS repo private.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #hardware #silicon #systems #computerscience · Source sheet: https://research.openie.dev/sourcesheets/jouleos/",
             "privacy_level": "PUBLIC_TO_EVERYONE",
             "disable_duet": false,
             "disable_comment": false,
             "disable_stitch": false,
-            "video_cover_timestamp_ms": 1000,
+            "video_cover_timestamp_ms": 1500,
             "brand_content_toggle": false,
             "brand_organic_toggle": false,
             "is_aigc": true
@@ -6489,7 +6994,7 @@
         },
         "privacy_level": "PUBLIC_TO_EVERYONE",
         "is_aigc": true,
-        "content_blake3": "9aa0969ff83cb148b77d18d59d6c0a76ba02f5b9e163c9ceeb6fad48d4096b9a"
+        "content_blake3": "167c9d9cdfd933c276adbc824bf91f518e78ff66c18c3e029bf34cd2ba0addc9"
       },
       "syndication_channels": [
         {
@@ -7221,7 +7726,7 @@
       "energy_disclosure": "258-primitive analytical taxonomy anchored by KV260 whole-SOM INA260 shunt (11.43 nJ/cycle measured_j; 98 pJ seed delta inconclusive); jlandauer CLI private.",
       "energy_cost_j": {
         "evidence_class": "measured_j",
-        "joules": 1.1428e-8,
+        "joules": 1.1428e-08,
         "meter_or_formula": "AMD Kria KV260 whole-SOM VCC_SOM TI INA260 shunt anchor (11,428 pJ/cycle, SE = 129 pJ, measured_j; 257/258 portal cells are analytical/literature [M]/[S])",
         "board_metered": true
       },
@@ -7878,7 +8383,7 @@
       "energy_disclosure": "Unmetered 1.26M-cell taxonomy + M5 Max L3 reported_j (1.771 uJ) on a static 34-record DNULLMM1 mmap table; JouleDB core is BSL-1.1/private.",
       "energy_cost_j": {
         "evidence_class": "reported_j",
-        "joules": 0.000001771,
+        "joules": 1.771e-06,
         "meter_or_formula": "Apple M5 Max L3 ri_energy_nj reported_j (1.771 uJ) on 40,000 POSIX mmap probes over a 34-record DNULLMM1 store (not a general SQL DBMS; measured_j = null)",
         "board_metered": false
       },
@@ -8098,7 +8603,7 @@
       "energy_disclosure": "2^6 = 4^3 = 64 is a naming parallel only; separates Thor INA3221 measured_j (162.56 nJ/op), Cortex-M55 DWT cycles, and unprobed M.2 XC7A200T est_W/est_C.",
       "energy_cost_j": {
         "evidence_class": "measured_j",
-        "joules": 1.6256e-7,
+        "joules": 1.6256e-07,
         "meter_or_formula": "NVIDIA Jetson AGX Thor TI INA3221 VDD_CPU_SOC_MSS DC shunt (162.56 nJ/op bit-sliced LUT6, measured_j; XC7A200T 0.86 est_W / 55.2 est_C is unprobed est_j)",
         "board_metered": true
       },
@@ -8290,6 +8795,6 @@
       "source_sheet_url": "/sourcesheets/lut6-codon-nucleus/"
     }
   ],
-  "catalog_blake3": "ab94e6ba3c5e6369b6db992c03484ddcf6755f59c07615de71c47bb2165f9785",
+  "catalog_blake3": "a035c70183bb963d56d796e553fad71adedaf1353b540ff9798a880f6b5bfe26",
   "source_sheets_wired": true
 }

@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary.sourcesheet.v1",
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-26T19:35:00Z",
+  "generated_at": "2026-11-29T21:30:00Z",
   "study_slug": "rce-jepa",
   "title": "RCE-JEPA: World Coding, with JEPA as Premise",
   "short_title": "RCE-JEPA",
@@ -2653,8 +2653,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "ba4483077b9ecfe399936ee8badc22d65c047b5ee5246442ff859ead77c04b28",
-    "ed25519_signature": "9d259ca87a1e52a856c8f557392fdb676ca3f39f4a246e1926d74236300de5a4f16d98d67027aaa0cf97f4dd2747b46f57527bd6286b1e61f0bc099afa6cb900",
+    "blake3_hex": "b0d1467a39ab887e1667efe0a3596f8c6c343939502d3d068fe7f47956be2124",
+    "ed25519_signature": "a6d001eab5b2a6ccf1810794c953184e0ee1160b702c7ad133ba78e1ec88b98a23169c5dc0b14b87519198870b308e3d560bba39637b5572694de2c1e2a99f06",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

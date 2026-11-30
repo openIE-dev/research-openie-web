@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary.sourcesheet.v1",
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-26T19:35:00Z",
+  "generated_at": "2026-11-29T21:30:00Z",
   "study_slug": "deterministic-null",
   "title": "Deterministic Null: A Pre-Registered Control Experiment for Neural and Agentic Substrates",
   "short_title": "Deterministic Null",
@@ -4526,8 +4526,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "e1edf8ca2460353ea660b12c46453422273a1083eed862c49fc67674b2135345",
-    "ed25519_signature": "ef4a7f2edf2b8c2d84255d83fa7432f51711dbb498ca3f20bf2cf480beaa13930616b8c71b79b70fc7fca43d8be2f640041c948458d52a94f99dfe89c92e090d",
+    "blake3_hex": "bfe35f128f9c70b03cd3a259a9afd13f12c380376f2c4efb76b502dc4a1bebf3",
+    "ed25519_signature": "6a199267e7ea820581102e2a9c4be00c2ae6391ea3861ea19b08bfb1f75afb32ebd8b6ccc8c1b6f6e9881c57d227031374cade7935e613473832edb8e2f15107",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

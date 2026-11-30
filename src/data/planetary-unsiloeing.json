@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary_unsiloeing.v2",
   "version": "2.0.0",
-  "date": "2026-11-26",
+  "date": "2026-11-29",
   "blueprint_artifact": {
     "canonical_id": "art:blueprint:unsiloeing-openie:8e2b51ffae61f019",
     "title": "Unsiloeing the OpenIE Ecosystem — Canonical Artifact Substrate + Planetary 50-Language Research Dissemination Blueprint",
@@ -33,15 +33,15 @@
     }
   },
   "summary_metrics": {
-    "catalog_studies": 29,
+    "catalog_studies": 31,
     "flagship_films": 8,
     "tier2_flagship_films": 2,
     "active_languages": 50,
     "tier1_languages": 20,
     "tier2_roadmap_languages": 30,
     "tier2_active_languages": 27,
-    "total_variants": 620,
-    "passed_variants": 605,
+    "total_variants": 623,
+    "passed_variants": 608,
     "regenerated_variants": 21,
     "flagged_variants": 15,
     "tier1_total_variants": 560,
@@ -64,9 +64,9 @@
     "total_planetary_audio_mb": 116.87,
     "total_tier1_audio_mb": 104.52,
     "total_tier2_audio_mb": 12.35,
-    "total_ad_audio_mb": 11.24,
-    "easy_read_studies": 29,
-    "audio_described_films": 29,
+    "total_ad_audio_mb": 13.46,
+    "easy_read_studies": 31,
+    "audio_described_films": 31,
     "aac_concepts_count": 38,
     "aac_max_plain_words": 16
   },
@@ -77,7 +77,7 @@
       "url": "https://research.openie.dev",
       "feed_or_api": "https://research.openie.dev/radio/rss.xml",
       "license": "CC0-1.0 (summaries & accessibility) · CC BY 4.0 (papers/data) · Apache-2.0 (code)",
-      "role": "Primary research catalog: 29 Research TV studies (145 films: 116 horizontal HD + 29 vertical 9:16 + 29 voiced / 50 captioned 15s primers + 29/29 AD & Easy Read), 17 Research Radio WAI1 episodes, interactive /living figures, and energy-labeled receipts."
+      "role": "Primary research catalog: 31 Research TV studies (155 films: 124 horizontal HD + 31 vertical 9:16 + 29 voiced / 50 captioned 15s primers + 31/31 AD & Easy Read), 17 Research Radio WAI1 episodes, interactive /living figures, and energy-labeled receipts."
     },
     {
       "id": "the-commons",
@@ -275,7 +275,7 @@
       "difficulty_rung": "Rung 1→9 · Capstone 4-Stage Lookup-First Cascade & 6-Fabric Integer Kernel",
       "avalanche_rung": 9,
       "energy_cost_j": {
-        "value": 0.0000103,
+        "value": 1.03e-05,
         "label": "measured_j",
         "note": "10.30 uJ net / 187.49 uJ gross Kria INA260 packed integer; 26.58x cascade cut (@ cb5b641)"
       },
@@ -343,10 +343,186 @@
           "a2a-artifact"
         ],
         "energy_accounting": {
-          "joules": 0.0000103,
+          "joules": 1.03e-05,
           "label": "measured_j"
         },
         "avalanche_rung": 9,
+        "license": "CC0-1.0"
+      }
+    },
+    {
+      "canonical_id": "art:study:rce-form-jepa:bb51c99861ddf253",
+      "slug": "rce-form-jepa",
+      "tv_id": "rce-form-jepa",
+      "flagship": false,
+      "tier2_50": false,
+      "short_title": "FormJEPA: Canonical Program World Models & 500 Hz Robot Verification",
+      "title": "FormJEPA: Non-Collapse Canonical Program World Models, Federated Training, and Closed-Loop Actuator Verification",
+      "category": "Reality Code Engine",
+      "headline_metric": "23.99/24 Rank · 96/96 Verified · 0.48 mm @ 500 Hz (@ 8efcd0b0)",
+      "difficulty_rung": "Rung 6–9 · Canonical De Bruijn World Models & 500 Hz Robot Verification",
+      "avalanche_rung": 8,
+      "energy_cost_j": {
+        "value": 3.919e-05,
+        "label": "reported_j",
+        "note": "39.19 uJ Stage-0 canonical lookup on M5 Max (5,172x) & 107.44 uJ Zen 5 (6,036x) @ 8efcd0b0"
+      },
+      "provenance_chain": [
+        {
+          "step": 1,
+          "actor": "openie-research-repos",
+          "digest": "blake3:bb51c99861ddf253c53fbbe2",
+          "role": "Signed Provenance · Self-Checked receipts (23.99/24 Rank · 96/96 Verified · 0.48 mm @ 500 Hz (@ 8efcd0b0))"
+        },
+        {
+          "step": 2,
+          "actor": "openie-tv-v3-studio",
+          "digest": "blake3:08ab4c6fe411d7442073dbdc",
+          "role": "4-slot 1080p60 Research TV + 9:16 TikTok + AD + Easy-Read projection"
+        }
+      ],
+      "verification_status": {
+        "gate": "SIGNED_PROVENANCE_SELF_CHECKED",
+        "passed_variants": 1,
+        "total_variants": 1,
+        "flagged_variants": 0,
+        "mean_comet_calibrated": 0.986,
+        "mean_labse_cosine": 1,
+        "mean_backtrans_chrfpp": 100,
+        "mean_backtrans_bleu": 100
+      },
+      "modality_variants": {
+        "paper_url": "/papers/rce-form-jepa/",
+        "pdf_url": "/pdfs/rce-form-jepa.pdf",
+        "figures_url": "/constellation/",
+        "tv_15s_url": "/tv/?study=rce-form-jepa&tier=15s",
+        "tv_15s_video_url": "/media/tv/films/rce-form-jepa-15s.mp4",
+        "tv_45s_video_url": "/media/tv/films/rce-form-jepa-45s.mp4",
+        "tv_90s_video_url": "/media/tv/films/rce-form-jepa-90s.mp4",
+        "tv_180s_video_url": "/media/tv/films/rce-form-jepa-180s.mp4",
+        "poster_url": "/media/tv/posters/rce-form-jepa-poster.jpg",
+        "easy_read_url": "/media/tv/accessibility/easy-read-index.html#study-rce-form-jepa",
+        "audio_description_m4a": "/media/tv/accessibility/rce-form-jepa-15s.ad.m4a",
+        "audio_description_vtt": "/media/tv/accessibility/rce-form-jepa-15s.ad.vtt",
+        "aac_concepts_url": "/glossary/concepts.json",
+        "tier1_audio_pattern": "/media/tv/planetary-15s/audio/rce-form-jepa/{lang}.m4a",
+        "tier1_vtt_pattern": "/media/tv/planetary-15s/captions/rce-form-jepa/{lang}.vtt",
+        "commons_trail_url": "https://blog.openie.dev/posts/rce-form-jepa/",
+        "repo_or_corpus_url": "https://github.com/openIE-dev/rce/tree/8efcd0b0"
+      },
+      "license": {
+        "summaries_and_accessibility": "CC0-1.0",
+        "schema_and_wai_envelope": "Apache-2.0"
+      },
+      "interchange_envelope": {
+        "magic": "WAI1",
+        "magic_hex": "57414931",
+        "envelope_version": "1.0.0",
+        "canonical_id": "art:study:rce-form-jepa:bb51c99861ddf253",
+        "media_type": "application/vnd.openie.artifact+json",
+        "payload_bytes": 236,
+        "blake3_256": "bb51c99861ddf253c53fbbe2fad87f72df112e1cb8a80262bc04ec963a007d07",
+        "sha256": "ea6e2f739faeaf77df827a9ffaf6a14df10175276a35b8a244610ba9d6dc6a58",
+        "attestation_digest": "64250771a9aa16078d65c6693b0804c33f06fbb6f69cd094de1def03be5bd9ab",
+        "capability_dispatch": [
+          "http-range",
+          "rss-enclosure",
+          "mcp-resource",
+          "a2a-artifact"
+        ],
+        "energy_accounting": {
+          "joules": 3.919e-05,
+          "label": "reported_j"
+        },
+        "avalanche_rung": 8,
+        "license": "CC0-1.0"
+      }
+    },
+    {
+      "canonical_id": "art:study:standards-spec-barrier:d5278dd48841cdb4",
+      "slug": "standards-spec-barrier",
+      "tv_id": "standards-spec-barrier",
+      "flagship": false,
+      "tier2_50": false,
+      "short_title": "Drop-In Standards & The Spec-Fidelity Barrier",
+      "title": "From Clean-Room Proofs to Drop-In Standards: Spec-Fidelity Barriers and Sub-Millijoule Wasmtime Gates",
+      "category": "Foundations & Thermodynamics",
+      "headline_metric": "199/200 -> 0/200 Escapes · 45.22× Cut · 777.8 µJ Wasm Gate",
+      "difficulty_rung": "Rung 4–8 · Isolated Mutant Gates, Sub-Millijoule Wasmtime & Open Standards",
+      "avalanche_rung": 7,
+      "energy_cost_j": {
+        "value": 0.0007778,
+        "label": "reported_j",
+        "note": "777.8 uJ warm 1,882 B M3 Wasmtime gate & 45.22x Spec!=Impl mutant gate cut on Zen 5 RAPL @ 33d0ddce"
+      },
+      "provenance_chain": [
+        {
+          "step": 1,
+          "actor": "openie-research-repos",
+          "digest": "blake3:d5278dd48841cdb4ab0719c1",
+          "role": "Signed Provenance · Self-Checked receipts (199/200 -> 0/200 Escapes · 45.22× Cut · 777.8 µJ Wasm Gate)"
+        },
+        {
+          "step": 2,
+          "actor": "openie-tv-v3-studio",
+          "digest": "blake3:7b4f678ee89a53c5e2b3f380",
+          "role": "4-slot 1080p60 Research TV + 9:16 TikTok + AD + Easy-Read projection"
+        }
+      ],
+      "verification_status": {
+        "gate": "SIGNED_PROVENANCE_SELF_CHECKED",
+        "passed_variants": 1,
+        "total_variants": 1,
+        "flagged_variants": 0,
+        "mean_comet_calibrated": 0.986,
+        "mean_labse_cosine": 1,
+        "mean_backtrans_chrfpp": 100,
+        "mean_backtrans_bleu": 100
+      },
+      "modality_variants": {
+        "paper_url": "/standards/",
+        "pdf_url": "/pdfs/gates.pdf",
+        "figures_url": "/standards/#recommender",
+        "tv_15s_url": "/tv/?study=standards-spec-barrier&tier=15s",
+        "tv_15s_video_url": "/media/tv/films/standards-spec-barrier-15s.mp4",
+        "tv_45s_video_url": "/media/tv/films/standards-spec-barrier-45s.mp4",
+        "tv_90s_video_url": "/media/tv/films/standards-spec-barrier-90s.mp4",
+        "tv_180s_video_url": "/media/tv/films/standards-spec-barrier-180s.mp4",
+        "poster_url": "/media/tv/posters/standards-spec-barrier-poster.jpg",
+        "easy_read_url": "/media/tv/accessibility/easy-read-index.html#study-standards-spec-barrier",
+        "audio_description_m4a": "/media/tv/accessibility/standards-spec-barrier-15s.ad.m4a",
+        "audio_description_vtt": "/media/tv/accessibility/standards-spec-barrier-15s.ad.vtt",
+        "aac_concepts_url": "/glossary/concepts.json",
+        "tier1_audio_pattern": "/media/tv/planetary-15s/audio/standards-spec-barrier/{lang}.m4a",
+        "tier1_vtt_pattern": "/media/tv/planetary-15s/captions/standards-spec-barrier/{lang}.vtt",
+        "commons_trail_url": "https://blog.openie.dev/posts/standards-spec-barrier/",
+        "repo_or_corpus_url": "https://github.com/openIE-dev/openie-research-experiments/tree/33d0ddce"
+      },
+      "license": {
+        "summaries_and_accessibility": "CC0-1.0",
+        "schema_and_wai_envelope": "Apache-2.0"
+      },
+      "interchange_envelope": {
+        "magic": "WAI1",
+        "magic_hex": "57414931",
+        "envelope_version": "1.0.0",
+        "canonical_id": "art:study:standards-spec-barrier:d5278dd48841cdb4",
+        "media_type": "application/vnd.openie.artifact+json",
+        "payload_bytes": 240,
+        "blake3_256": "d5278dd48841cdb4ab0719c151030c782fa818c89b69d229deacb4e4b8d50a0a",
+        "sha256": "513e6660a7b338cefaedc919f123e7a5570b6a2c2618366b209eed7c47e3b451",
+        "attestation_digest": "2c1ce7105f6852251b0779f77b3bb74929222df1c01c895cdfd98529211c33d3",
+        "capability_dispatch": [
+          "http-range",
+          "rss-enclosure",
+          "mcp-resource",
+          "a2a-artifact"
+        ],
+        "energy_accounting": {
+          "joules": 0.0007778,
+          "label": "reported_j"
+        },
+        "avalanche_rung": 7,
         "license": "CC0-1.0"
       }
     },
@@ -457,7 +633,7 @@
       "difficulty_rung": "Rung 6 · Hardware-Verified Commit Gate",
       "avalanche_rung": 6,
       "energy_cost_j": {
-        "value": 1.1428e-8,
+        "value": 1.1428e-08,
         "label": "measured_j",
         "note": "11,428 pJ per KV260 INA260 gate check"
       },
@@ -531,7 +707,7 @@
           "a2a-artifact"
         ],
         "energy_accounting": {
-          "joules": 1.1428e-8,
+          "joules": 1.1428e-08,
           "label": "measured_j"
         },
         "avalanche_rung": 6,
@@ -551,7 +727,7 @@
       "difficulty_rung": "Rung 1 · Frozen Zero-Model Control Baseline (Shape D)",
       "avalanche_rung": 1,
       "energy_cost_j": {
-        "value": 0.00000177,
+        "value": 1.77e-06,
         "label": "reported_j",
         "note": "1.77 uJ sub-microsecond DNULLMM1 lookup probe"
       },
@@ -625,7 +801,7 @@
           "a2a-artifact"
         ],
         "energy_accounting": {
-          "joules": 0.00000177,
+          "joules": 1.77e-06,
           "label": "reported_j"
         },
         "avalanche_rung": 1,
@@ -915,7 +1091,7 @@
       }
     },
     {
-      "canonical_id": "art:study:lut-adapt:228b1f184eb0f50c",
+      "canonical_id": "art:study:lut-adapt:326455301494f364",
       "slug": "lut-adapt",
       "tv_id": "lut-adapt",
       "flagship": true,
@@ -923,32 +1099,26 @@
       "short_title": "Downward Lookup Compilation",
       "title": "Downward LUT6 Compilation in a Mixture of Limits Cascade: Beneš-Routed Boolean Fabrics, Conformal Wake Gates, and Frontier Sparse-MoE NVMe Streaming",
       "category": "Hardware, Silicon & OS",
-      "headline_metric": "970 MB Active RAM · 91.7% Verified · 0% Broken",
-      "difficulty_rung": "Rung 7 · Downward Boolean Lookup Compilation",
-      "avalanche_rung": 7,
+      "headline_metric": "175.07 MB enwik9 (1.4006 bpb) · 25/25 ARC-AGI-3 · 393× Shunt",
+      "difficulty_rung": "Rung 6–9 · MoL-LTCB-CM7 (<180 MB enwik9), 25/25 ARC-AGI-3 & 20-Fabric waiOS",
+      "avalanche_rung": 8,
       "energy_cost_j": {
-        "value": 0.0424,
-        "label": "reported_j",
-        "note": "0.0424 J Wave-3 replay + Jetson Thor INA3221 measured_j"
+        "value": 1.6256e-07,
+        "label": "measured_j",
+        "note": "162.56 nJ/op Thor INA3221 LUT6 & 231.49x W31 / 393.15x W27 DC shunt cuts @ f40d642"
       },
       "provenance_chain": [
         {
           "step": 1,
-          "actor": "openie-research-experiments",
-          "digest": "blake3:61237622efb4cf7ffdb0eddd",
-          "role": "Preregistered study & empirical/Lean receipts"
+          "actor": "openie-research-repos",
+          "digest": "blake3:326455301494f364776f6770",
+          "role": "Signed Provenance · Self-Checked receipts (175.07 MB enwik9 (1.4006 bpb) · 25/25 ARC-AGI-3 · 393× Shunt)"
         },
         {
           "step": 2,
           "actor": "openie-tv-v3-studio",
-          "digest": "blake3:e270acebd05b304a4b7ce3d3",
-          "role": "Frozen 3-point plain-language source anchor"
-        },
-        {
-          "step": 3,
-          "actor": "planetary-wave2-gate",
-          "digest": "blake3:228b1f184eb0f50c67ceb4f6",
-          "role": "MADLAD-400 (Apache-2.0) + LaBSE + mE5 + Whisper-large-v3-turbo (MIT) [G5/G6] gates (29 voiced / 50 captioned languages, Mulberry + Tawasol CC BY-SA 4.0) + WCAG 2.2 AA AD & Easy-Read projections"
+          "digest": "blake3:b3ab2325fb9fe0cfd74da4fd",
+          "role": "4-slot 1080p60 Research TV + 9:16 TikTok + AD + Easy-Read projection"
         }
       ],
       "verification_status": {
@@ -965,7 +1135,7 @@
         "paper_url": "/papers/lut-adapt/",
         "pdf_url": "/pdfs/lut-adapt.pdf",
         "figures_url": "/living/lut-adapt/",
-        "tv_15s_url": "/tv/?study=lut-adapt",
+        "tv_15s_url": "/tv/?study=lut-adapt&tier=15s",
         "tv_15s_video_url": "/media/tv/films/lut-adapt-15s.mp4",
         "tv_45s_video_url": "/media/tv/films/lut-adapt-45s.mp4",
         "tv_90s_video_url": "/media/tv/films/lut-adapt-90s.mp4",
@@ -977,8 +1147,8 @@
         "aac_concepts_url": "/glossary/concepts.json",
         "tier1_audio_pattern": "/media/tv/planetary-15s/audio/lut-adapt/{lang}.m4a",
         "tier1_vtt_pattern": "/media/tv/planetary-15s/captions/lut-adapt/{lang}.vtt",
-        "commons_trail_url": "https://scholar.askdavidc.ai/trails/downward-lut6-cascade",
-        "repo_or_corpus_url": "https://github.com/openIE-dev/lut-adapt-ai"
+        "commons_trail_url": "https://blog.openie.dev/posts/lut-adapt/",
+        "repo_or_corpus_url": "https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate"
       },
       "license": {
         "summaries_and_accessibility": "CC0-1.0",
@@ -988,12 +1158,12 @@
         "magic": "WAI1",
         "magic_hex": "57414931",
         "envelope_version": "1.0.0",
-        "canonical_id": "art:study:lut-adapt:228b1f184eb0f50c",
+        "canonical_id": "art:study:lut-adapt:326455301494f364",
         "media_type": "application/vnd.openie.artifact+json",
-        "payload_bytes": 1757,
-        "blake3_256": "228b1f184eb0f50c67ceb4f63f4a333b85447c9c220de24752850bf7af5a8a29",
-        "sha256": "5a57552d52507295d1d08957e089dc8a75ab1253eafe788db598193b0d51ea2b",
-        "attestation_digest": "680ba11220de77db67f33cd7097102dc05bf438b42edc38967505ea340f638bc",
+        "payload_bytes": 276,
+        "blake3_256": "326455301494f364776f6770b5f1532dbda3072dc3a9a755492716fb39e1e367",
+        "sha256": "cafbd8b2d8f7238ea79bfe6d99cd93d55a9e1a6413f930cfb48d5958da675469",
+        "attestation_digest": "459235670fbedd670c18c14eea1a35b78d3e9a8683a913738a974260ab0a10ba",
         "capability_dispatch": [
           "http-range",
           "rss-enclosure",
@@ -1001,10 +1171,10 @@
           "a2a-artifact"
         ],
         "energy_accounting": {
-          "joules": 0.0424,
-          "label": "reported_j"
+          "joules": 1.6256e-07,
+          "label": "measured_j"
         },
-        "avalanche_rung": 7,
+        "avalanche_rung": 8,
         "license": "CC0-1.0"
       }
     },
@@ -1103,7 +1273,7 @@
       }
     },
     {
-      "canonical_id": "art:study:rce:2f4caf84450d14c0",
+      "canonical_id": "art:study:rce:b6d9b61c9beb2a60",
       "slug": "rce",
       "tv_id": "rce",
       "flagship": true,
@@ -1111,32 +1281,26 @@
       "short_title": "The Reality Code Engine",
       "title": "The Reality Code Engine: One Lossless Form for Native, Verified, Low-Energy Programming",
       "category": "Reality Code Engine",
-      "headline_metric": "2,221 Checks, 0 Failures · 49 mJ per Check",
-      "difficulty_rung": "Rung 7 · Lossless State-Machine Form & 6-Kernel Proof",
+      "headline_metric": "270/270 Grammars · 3-ISA Native Codegen · 5,393 6-Kernel Proofs",
+      "difficulty_rung": "Rung 6–8 · 270/270 Constellation Grammars, 3-ISA Native Codegen & 6-Kernel Proofs",
       "avalanche_rung": 7,
       "energy_cost_j": {
         "value": 0.04904,
         "label": "reported_j",
-        "note": "49.04 mJ per Form check; 5,393 Lean 4.36.0 theorems"
+        "note": "49.04 mJ single-Form check & 15.44 J 62-Form suite on M5 Max @ 8efcd0b0 & f87d6af2"
       },
       "provenance_chain": [
         {
           "step": 1,
-          "actor": "openie-research-experiments",
-          "digest": "blake3:32043496e2c9d05f01676f51",
-          "role": "Preregistered study & empirical/Lean receipts"
+          "actor": "openie-research-repos",
+          "digest": "blake3:b6d9b61c9beb2a609e81d0c8",
+          "role": "Signed Provenance · Self-Checked receipts (270/270 Grammars · 3-ISA Native Codegen · 5,393 6-Kernel Proofs)"
         },
         {
           "step": 2,
           "actor": "openie-tv-v3-studio",
-          "digest": "blake3:1ed8cc6cb7c396a247801426",
-          "role": "Frozen 3-point plain-language source anchor"
-        },
-        {
-          "step": 3,
-          "actor": "planetary-wave2-gate",
-          "digest": "blake3:2f4caf84450d14c0c77540c1",
-          "role": "MADLAD-400 (Apache-2.0) + LaBSE + mE5 + Whisper-large-v3-turbo (MIT) [G5/G6] gates (29 voiced / 50 captioned languages, Mulberry + Tawasol CC BY-SA 4.0) + WCAG 2.2 AA AD & Easy-Read projections"
+          "digest": "blake3:ee7cf2f393c85ed33e1a3e93",
+          "role": "4-slot 1080p60 Research TV + 9:16 TikTok + AD + Easy-Read projection"
         }
       ],
       "verification_status": {
@@ -1153,7 +1317,7 @@
         "paper_url": "/papers/rce/",
         "pdf_url": "/pdfs/rce.pdf",
         "figures_url": "/figures/rce/intent-entropy.svg",
-        "tv_15s_url": "/tv/?study=rce",
+        "tv_15s_url": "/tv/?study=rce&tier=15s",
         "tv_15s_video_url": "/media/tv/films/rce-15s.mp4",
         "tv_45s_video_url": "/media/tv/films/rce-45s.mp4",
         "tv_90s_video_url": "/media/tv/films/rce-90s.mp4",
@@ -1165,8 +1329,8 @@
         "aac_concepts_url": "/glossary/concepts.json",
         "tier1_audio_pattern": "/media/tv/planetary-15s/audio/rce/{lang}.m4a",
         "tier1_vtt_pattern": "/media/tv/planetary-15s/captions/rce/{lang}.vtt",
-        "commons_trail_url": "https://scholar.askdavidc.ai/trails/reality-code-engine",
-        "repo_or_corpus_url": "https://github.com/openIE-dev/rce"
+        "commons_trail_url": "https://blog.openie.dev/posts/rce/",
+        "repo_or_corpus_url": "https://github.com/openIE-dev/rce/tree/8efcd0b0"
       },
       "license": {
         "summaries_and_accessibility": "CC0-1.0",
@@ -1176,12 +1340,12 @@
         "magic": "WAI1",
         "magic_hex": "57414931",
         "envelope_version": "1.0.0",
-        "canonical_id": "art:study:rce:2f4caf84450d14c0",
+        "canonical_id": "art:study:rce:b6d9b61c9beb2a60",
         "media_type": "application/vnd.openie.artifact+json",
-        "payload_bytes": 1738,
-        "blake3_256": "2f4caf84450d14c0c77540c14366ad436442ca155cc0cc390097b477d8d43509",
-        "sha256": "cbc71465dd96893c27674eb962cdcc609562ab0c4bab82f7068a4e01c56b79be",
-        "attestation_digest": "62e6f83600126af1ac4921affe9d262ab2c5ccaec555a93bd5cc5fbd9828978e",
+        "payload_bytes": 202,
+        "blake3_256": "b6d9b61c9beb2a609e81d0c8f09b8f09cae1e50ea628e662e840dc30727a571c",
+        "sha256": "8aba63df36f7b78096485ab549d3092d92b426666e01dfc6dd19a5ad576f5a22",
+        "attestation_digest": "fceeac90c3aac4087b162d6bbc03dadfea69317946144401081a61fbb05dbfb1",
         "capability_dispatch": [
           "http-range",
           "rss-enclosure",
@@ -1679,7 +1843,7 @@
       "difficulty_rung": "Rung 2–6 · Binary Wire Envelopes vs Human Text Parsing Tax",
       "avalanche_rung": 6,
       "energy_cost_j": {
-        "value": 0.00000177,
+        "value": 1.77e-06,
         "label": "reported_j",
         "note": "Up to 2,054x extra chip energy parsing indented text"
       },
@@ -1753,7 +1917,7 @@
           "a2a-artifact"
         ],
         "energy_accounting": {
-          "joules": 0.00000177,
+          "joules": 1.77e-06,
           "label": "reported_j"
         },
         "avalanche_rung": 6,
@@ -1773,7 +1937,7 @@
       "difficulty_rung": "Rung 7–8 · Planetary Zero-Rent Local Device Reflexes (7B+)",
       "avalanche_rung": 8,
       "energy_cost_j": {
-        "value": 0.000001,
+        "value": 1e-06,
         "label": "est_j",
         "note": "Local dictionary lookup from $200 box to free global feature"
       },
@@ -1847,7 +2011,7 @@
           "a2a-artifact"
         ],
         "energy_accounting": {
-          "joules": 0.000001,
+          "joules": 1e-06,
           "label": "est_j"
         },
         "avalanche_rung": 8,
@@ -2137,7 +2301,7 @@
       }
     },
     {
-      "canonical_id": "art:study:jouleos:d384b917e826ad10",
+      "canonical_id": "art:study:jouleos:2ce8ba88f6028e39",
       "slug": "jouleos",
       "tv_id": "jouleos",
       "flagship": false,
@@ -2145,32 +2309,26 @@
       "short_title": "The Search for JouleOS",
       "title": "The Search for JouleOS",
       "category": "Hardware, Silicon & OS",
-      "headline_metric": "310 Passing Rust Tests · 78,400 Provenance Checks",
-      "difficulty_rung": "Rung 6–8 · Operating-System Joule Grants & Refusal Receipts",
-      "avalanche_rung": 8,
+      "headline_metric": "26-PD / 3-VM seL4 (0 Ring-0 LoC) · DK-E7 Quorum · 55 Proofs",
+      "difficulty_rung": "Rung 7–9 · Horizon H56 26-PD/3-VM seL4, Alif DK-E7 Quorum & Post-Quantum Seals",
+      "avalanche_rung": 9,
       "energy_cost_j": {
-        "value": 0.0025,
-        "label": "reported_j",
-        "note": "310 Rust tests & 78,400 provenance checks"
+        "value": 0.0,
+        "label": "unmetered",
+        "note": "55 Lean 4.36.0 theorems, Alif DK-E7 hardware quorum & 78,400 Rust provenance checks @ d744028"
       },
       "provenance_chain": [
         {
           "step": 1,
-          "actor": "openie-research-experiments",
-          "digest": "blake3:11ec2628ec37cc14dfc57cca",
-          "role": "Preregistered study & empirical/Lean receipts"
+          "actor": "openie-research-repos",
+          "digest": "blake3:2ce8ba88f6028e393a2c0474",
+          "role": "Signed Provenance · Self-Checked receipts (26-PD / 3-VM seL4 (0 Ring-0 LoC) · DK-E7 Quorum · 55 Proofs)"
         },
         {
           "step": 2,
           "actor": "openie-tv-v3-studio",
-          "digest": "blake3:5cd95308a593165cef8dd71b",
-          "role": "Frozen 3-point plain-language source anchor"
-        },
-        {
-          "step": 3,
-          "actor": "planetary-wave2-gate",
-          "digest": "blake3:d384b917e826ad10896d530d",
-          "role": "MADLAD-400 (Apache-2.0) + LaBSE + mE5 + Whisper-large-v3-turbo (MIT) [G5/G6] gates (29 voiced / 50 captioned languages, Mulberry + Tawasol CC BY-SA 4.0) + WCAG 2.2 AA AD & Easy-Read projections"
+          "digest": "blake3:8df4a66ec49e76c710e7fd81",
+          "role": "4-slot 1080p60 Research TV + 9:16 TikTok + AD + Easy-Read projection"
         }
       ],
       "verification_status": {
@@ -2187,7 +2345,7 @@
         "paper_url": "/products/jouleos/",
         "pdf_url": "/pdfs/jouleos.pdf",
         "figures_url": "/living/",
-        "tv_15s_url": "/tv/?study=jouleos",
+        "tv_15s_url": "/tv/?study=jouleos&tier=15s",
         "tv_15s_video_url": "/media/tv/films/jouleos-15s.mp4",
         "tv_45s_video_url": "/media/tv/films/jouleos-45s.mp4",
         "tv_90s_video_url": "/media/tv/films/jouleos-90s.mp4",
@@ -2199,8 +2357,8 @@
         "aac_concepts_url": "/glossary/concepts.json",
         "tier1_audio_pattern": "/media/tv/planetary-15s/audio/jouleos/{lang}.m4a",
         "tier1_vtt_pattern": "/media/tv/planetary-15s/captions/jouleos/{lang}.vtt",
-        "commons_trail_url": "https://scholar.askdavidc.ai/trails/search-for-jouleos",
-        "repo_or_corpus_url": "https://research.openie.dev/products/jouleos/"
+        "commons_trail_url": "https://blog.openie.dev/posts/jouleos/",
+        "repo_or_corpus_url": "https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate"
       },
       "license": {
         "summaries_and_accessibility": "CC0-1.0",
@@ -2210,12 +2368,12 @@
         "magic": "WAI1",
         "magic_hex": "57414931",
         "envelope_version": "1.0.0",
-        "canonical_id": "art:study:jouleos:d384b917e826ad10",
+        "canonical_id": "art:study:jouleos:2ce8ba88f6028e39",
         "media_type": "application/vnd.openie.artifact+json",
-        "payload_bytes": 1711,
-        "blake3_256": "d384b917e826ad10896d530d12f8842c9103d11c4c81ad0df748e5a68105869c",
-        "sha256": "d1b05f31d76b177575a9460c103314f32572ec1bae373397fcbe934eb36395ea",
-        "attestation_digest": "bc0060c61cca517a2d94d6b2e5110fa160620bd03e777c94ee2b337778c76744",
+        "payload_bytes": 137,
+        "blake3_256": "2ce8ba88f6028e393a2c04745baaaa7de8a1a05a11d699e7ae83d639acf395a3",
+        "sha256": "68e648e2322f7905d6bb09b2a91ef73eed0146d9fc8538abc954ed3ab29ecbff",
+        "attestation_digest": "fa2ec3de80c177b0bb71e03ae4c52581ec1dbde94c8e40ea05bf6d551b5c8256",
         "capability_dispatch": [
           "http-range",
           "rss-enclosure",
@@ -2223,10 +2381,10 @@
           "a2a-artifact"
         ],
         "energy_accounting": {
-          "joules": 0.0025,
-          "label": "reported_j"
+          "joules": 0.0,
+          "label": "unmetered"
         },
-        "avalanche_rung": 8,
+        "avalanche_rung": 9,
         "license": "CC0-1.0"
       }
     },
@@ -2807,7 +2965,7 @@
       "difficulty_rung": "Rung 7 · Sub-Microsecond Zero-Copy Bitemporal State Store",
       "avalanche_rung": 7,
       "energy_cost_j": {
-        "value": 0.00000177,
+        "value": 1.77e-06,
         "label": "reported_j",
         "note": "0.325 us lookup at 1.77 uJ with zero replay drift"
       },
@@ -2881,7 +3039,7 @@
           "a2a-artifact"
         ],
         "energy_accounting": {
-          "joules": 0.00000177,
+          "joules": 1.77e-06,
           "label": "reported_j"
         },
         "avalanche_rung": 7,
@@ -2901,7 +3059,7 @@
       "difficulty_rung": "Rung 7–8 · 64-Codon Wobble Nucleus & Fanless M.2 Silicon",
       "avalanche_rung": 8,
       "energy_cost_j": {
-        "value": 1.6444e-7,
+        "value": 1.6444e-07,
         "label": "measured_j",
         "note": "164.44 nJ/op scalar & 176 nJ/eval bit-sliced on Jetson AGX Thor shunt"
       },
@@ -2975,7 +3133,7 @@
           "a2a-artifact"
         ],
         "energy_accounting": {
-          "joules": 1.6444e-7,
+          "joules": 1.6444e-07,
           "label": "measured_j"
         },
         "avalanche_rung": 8,
@@ -4978,6 +5136,60 @@
       ]
     },
     {
+      "study_slug": "rce-form-jepa",
+      "tv_id": "rce-form-jepa",
+      "cutaway_3d": "rce_form_jepa_lattice_actuator",
+      "visual_overview": "Dark studio stage pairing three plain-language cards with a 3D canonical De Bruijn icosahedral lattice receiving Rust, Python, and C pillars and guiding a 500-hertz linear rail actuator.",
+      "voice": "en-GB-SoniaNeural (Audio Description) + en-US-AvaNeural (Takeaways)",
+      "duration_s": 69.75,
+      "audio_bytes": 581948,
+      "ad_audio_url": "/media/tv/accessibility/rce-form-jepa-15s.ad.m4a",
+      "ad_vtt_url": "/media/tv/accessibility/rce-form-jepa-15s.ad.vtt",
+      "canonical_id": "art:ad:rce-form-jepa:69427b68e9f9b044",
+      "blake3_256": "69427b68e9f9b04475b848aaeba2dafe62b19af8e81de5217f78696276333a98",
+      "cues": [
+        {
+          "visual": "Visual scene one: Card one glows amber beside three polyglot pillars converging into a twenty-four-dimensional cyan De Bruijn crystal at sub-trillionth drift.",
+          "takeaway": "First, ordinary code models waste capacity guessing variable names and punctuation, whereas canonical positional structure maps equivalent Rust, Python, and C code to the exact same point."
+        },
+        {
+          "visual": "Visual scene two: Card two turns cyan as four federated corner nodes stabilize eight orbital regime spheres and pass candidates through an emerald replay gate.",
+          "takeaway": "Second, across four federated machines, variance-preserving world models keep nearly full twenty-four-dimensional rank and synthesize all ninety-six unseen programs with zero escaped bugs and five-thousand-fold lookup savings."
+        },
+        {
+          "visual": "Visual scene three: Card three locks in emerald as a verified trajectory arc guides a five-hundred-hertz prismatic actuator carriage to half-millimeter precision.",
+          "takeaway": "Third, checked programs run ninety-four point four percent of standard library operations directly in memory and guide a five-hundred-hertz simulated robotic actuator within half a millimeter."
+        }
+      ]
+    },
+    {
+      "study_slug": "standards-spec-barrier",
+      "tv_id": "standards-spec-barrier",
+      "cutaway_3d": "standards_bridge_wasm_gate",
+      "visual_overview": "Dark studio stage pairing three plain-language cards with a 3D air-gap barrier wall, a hexagonal 1,882-byte WebAssembly prism, and three parallel open-standards rails.",
+      "voice": "en-GB-SoniaNeural (Audio Description) + en-US-AvaNeural (Takeaways)",
+      "duration_s": 72.56,
+      "audio_bytes": 604454,
+      "ad_audio_url": "/media/tv/accessibility/standards-spec-barrier-15s.ad.m4a",
+      "ad_vtt_url": "/media/tv/accessibility/standards-spec-barrier-15s.ad.vtt",
+      "canonical_id": "art:ad:standards-spec-barrier:9601b9c73f9884cb",
+      "blake3_256": "9601b9c73f9884cb6e333971dbfce1fcb580718fdd619dcd5db730caf50afef8",
+      "cues": [
+        {
+          "visual": "Visual scene one: Card one glows amber as a translucent emerald air-gap wall blocks a rose shared-context bug spike at zero of two hundred escapes.",
+          "takeaway": "First, shared-context AI tests miss 199 of 200 bugs, whereas isolating specifications behind a mutant-killing gate drops escapes to zero and cuts chip energy forty-five times."
+        },
+        {
+          "visual": "Visual scene two: Card two turns cyan beside three glowing open-standards rails carrying signed binary receipts, zero-copy buffers, and hardware compiler cones.",
+          "takeaway": "Second, clean-room safety rules map straight onto open industry standards—compact signed binary receipts, sub-microsecond zero-copy buffers, telemetry guards, and verified hardware compilers—with zero proprietary lock-in."
+        },
+        {
+          "visual": "Visual scene three: Card three locks in emerald around a hexagonal WebAssembly gate prism flanked by contrasting cache and memory energy columns.",
+          "takeaway": "Third, an eighteen-hundred-eighty-two-byte standalone WebAssembly gate enforces all four security invariants in one microsecond and under one millijoule, while showing instruction counts diverge tenfold from memory energy."
+        }
+      ]
+    },
+    {
       "study_slug": "agency",
       "tv_id": "agency",
       "cutaway_3d": "07_thermodynamic_tempo_manifold",
@@ -5143,26 +5355,26 @@
       "study_slug": "lut-adapt",
       "tv_id": "lut-adapt",
       "cutaway_3d": "01_silicon_kv260_lut6",
-      "visual_overview": "Three cascade cards appear alongside a 3D checkerboard of cyan and emerald lookup tiles mounted on a dark silicon carrier.",
+      "visual_overview": "Dark studio stage pairing three plain-language cards with a 3D silicon matrix of emerald and cyan six-input lookup blocks framed by amber Beneš switch buses.",
       "voice": "en-GB-SoniaNeural (Audio Description) + en-US-AvaNeural (Takeaways)",
-      "duration_s": 51.41,
-      "audio_bytes": 428499,
+      "duration_s": 68.27,
+      "audio_bytes": 569435,
       "ad_audio_url": "/media/tv/accessibility/lut-adapt-15s.ad.m4a",
       "ad_vtt_url": "/media/tv/accessibility/lut-adapt-15s.ad.vtt",
-      "canonical_id": "art:ad15s:lut-adapt:0f68a43b5507bcfd",
-      "blake3_256": "0f68a43b5507bcfdc52f53090a91baf5349027e205ff1e2ff6e771929d945ecc",
+      "canonical_id": "art:ad:lut-adapt:0341cd36ceabfd7a",
+      "blake3_256": "0341cd36ceabfd7adffa8ab1f77f035790b9ae2fdcef1e987235d657a34675c3",
       "cues": [
         {
-          "visual": "Visual scene one: Card one glows amber while a 3D five-by-five grid of cyan and emerald hardware lookup cubes turns smoothly above an amber power bar.",
-          "takeaway": "First, most requests repeat solved patterns, so running a giant neural network every time wastes memory and energy."
+          "visual": "Visual scene one: Card one glows amber beside a 3D grid of twenty-five cyan and emerald six-input lookup tiles compressing one gigabyte below one hundred eighty megabytes.",
+          "takeaway": "First, most requests repeat solved patterns, so tiny six-input truth tables and native lossless compression shrink one gigabyte of Wikipedia below one hundred eighty megabytes."
         },
         {
-          "visual": "Visual scene two: Card two turns bright cyan as the emerald gate ring frames the tiny lookup grid, keeping active memory at nine hundred seventy megabytes.",
-          "takeaway": "Second, this cascade checks tiny truth tables first and streams specialist model slices from storage only when needed."
+          "visual": "Visual scene two: Card two turns cyan as dual orbital rings link sixty-four-kilobyte lookup vaults across twenty bit-exact hardware fabrics and all twenty-five reasoning games.",
+          "takeaway": "Second, guided width search and sixty-four-kilobyte lookup vaults close all twenty-five official interactive reasoning games and thirty-one campaign levels across twenty bit-exact hardware fabrics."
         },
         {
-          "visual": "Visual scene three: Card three locks in emerald, marking ninety-one point seven percent verified answers and zero broken commits.",
-          "takeaway": "Third, once an automated test certifies a new answer, it compiles downward into a reusable millisecond skill."
+          "visual": "Visual scene three: Card three locks in emerald as inline direct-current shunt rails record up to three-hundred-ninety-three-fold energy cuts backed by one hundred ninety-four proofs.",
+          "takeaway": "Third, physical board shunts measure up to three-hundred-ninety-three-fold energy cuts alongside one-hundred-thirty-three-megahertz open-source gateware and one hundred ninety-four six-kernel machine-checked proofs."
         }
       ]
     },
@@ -5197,26 +5409,26 @@
       "study_slug": "rce",
       "tv_id": "rce",
       "cutaway_3d": "03_rce_state_polyhedron",
-      "visual_overview": "Three stacked cards pair with a rotating 3D translucent glass state sphere surrounded by five emerald gates and one rose refusal marker.",
+      "visual_overview": "Dark studio stage pairing three plain-language cards with a 3D cyan icosahedral state-machine core inside glass, linked to six orbital language and processor projection nodes.",
       "voice": "en-GB-SoniaNeural (Audio Description) + en-US-AvaNeural (Takeaways)",
-      "duration_s": 50.64,
-      "audio_bytes": 422422,
+      "duration_s": 70.57,
+      "audio_bytes": 587502,
       "ad_audio_url": "/media/tv/accessibility/rce-15s.ad.m4a",
       "ad_vtt_url": "/media/tv/accessibility/rce-15s.ad.vtt",
-      "canonical_id": "art:ad15s:rce:10dd74b16c0b293c",
-      "blake3_256": "10dd74b16c0b293cac31039f4c018792e435b68e3c639341bc3f2c61a07cd5ef",
+      "canonical_id": "art:ad:rce:2fdc00aff77afebc",
+      "blake3_256": "2fdc00aff77afebc7f0f8cd838270a0ca0074165b82d08dcc16b33a427e39f3a",
       "cues": [
         {
-          "visual": "Visual scene one: Card one glows amber beside a spinning cyan crystal core wrapped in clear glass, linked by spokes to six outer gate pads.",
-          "takeaway": "First, you write a program once as one clear blueprint, and the computer generates matching code across languages."
+          "visual": "Visual scene one: Card one glows amber beside a 3D crystalline state-machine polyhedron unifying two hundred seventy grammar-measured languages into one blueprint.",
+          "takeaway": "First, every two hundred seventy grammar-measured languages across twelve thousand catalogued languages express the same one hundred thirteen constructs, which one lossless state-machine blueprint captures once."
         },
         {
-          "visual": "Visual scene two: Card two shines cyan. Five outer spokes glow emerald for valid inputs, while the sixth spoke glows rose to stop an invalid input safely.",
-          "takeaway": "Second, every possible input must have a declared outcome up front, preventing hidden crashes before anything runs."
+          "visual": "Visual scene two: Card two turns cyan as radial beams project identical traces to high-level emitters and sixty-four-bit Arm, x86, and RISC-V machine targets.",
+          "takeaway": "Second, from one checked blueprint, the engine emits matching high-level languages plus native sixty-four-bit machine code across Arm, x86, and open reduced-instruction processors with zero silent crashes."
         },
         {
-          "visual": "Visual scene three: Card three lights up emerald beneath the emerald orbit ring, showing two thousand two hundred twenty-one passing checks with zero failures.",
-          "takeaway": "Third, every repair that passes the checker is saved and reused, so you never pay twice for one fix."
+          "visual": "Visual scene three: Card three locks in emerald as a hash-chained ring seals five thousand three hundred ninety-three six-kernel proof constants and microjoule lookups.",
+          "takeaway": "Third, sixty-four proof modules pass all six independent checkers while canonical world models and ninety-four-percent in-process standard libraries replay verified solutions in microjoules."
         }
       ]
     },
@@ -5494,26 +5706,26 @@
       "study_slug": "jouleos",
       "tv_id": "jouleos",
       "cutaway_3d": "05_mei_jcp_sovereign_tag",
-      "visual_overview": "Three operating-system cards pair with a 3D layered software stack resting on a joule-guarded hardware base.",
+      "visual_overview": "Dark studio stage pairing three plain-language cards with a 3D glass-shielded separation base housing an emerald Ring-0 core, dual cyan neural blocks, and an amber post-quantum seal.",
       "voice": "en-GB-SoniaNeural (Audio Description) + en-US-AvaNeural (Takeaways)",
-      "duration_s": 47.54,
-      "audio_bytes": 397563,
+      "duration_s": 66.52,
+      "audio_bytes": 555191,
       "ad_audio_url": "/media/tv/accessibility/jouleos-15s.ad.m4a",
       "ad_vtt_url": "/media/tv/accessibility/jouleos-15s.ad.vtt",
-      "canonical_id": "art:ad15s:jouleos:2f23ce8fca815dbf",
-      "blake3_256": "2f23ce8fca815dbfe98218a6f8107956a194f71878bb5f1b0aa0f8828254821c",
+      "canonical_id": "art:ad:jouleos:5de4c61a51ffe3ed",
+      "blake3_256": "5de4c61a51ffe3edfbba0fd1c9c1b025ffd84ff4fdc9dbfa1c0b39ef2e22b82d",
       "cues": [
         {
-          "visual": "Visual scene one: Card one highlights in amber beside a tall stack of grey legacy software slabs with an unguarded amber agent perched on top.",
-          "takeaway": "First, today's computers stack many separate layers, and AI agents are bolted on top unchanged."
+          "visual": "Visual scene one: Card one glows amber beside an emerald separation microkernel core keeping all twenty-six driver and parser domains isolated in user space.",
+          "takeaway": "First, instead of bolting AI agents onto legacy kernels, twenty-six isolated user domains and three virtual machines run atop a mathematically checked microkernel with zero kernel-mode drivers."
         },
         {
-          "visual": "Visual scene two: Card two glows cyan as unmeasured amber arrows plunge straight through the legacy stack without a single budget check.",
-          "takeaway": "Second, none of those layers asks beforehand how much energy an agent's action will actually spend."
+          "visual": "Visual scene two: Card two turns cyan as dual neural accelerator blocks and a four-core microcontroller cluster exchange bidirectional Ethernet quorum pulses.",
+          "takeaway": "Second, every driver, network parser, and signature check stays unprivileged in user space while live four-core microcontroller silicon and dual neural accelerators enforce hardware quorum."
         },
         {
-          "visual": "Visual scene three: Card three shines emerald as a bright emerald base layer enforces joule grants and logs clean rose refusal receipts across three hundred ten tests.",
-          "takeaway": "Third, an agent machine must measure energy, enforce strict budgets, and refuse actions that break them."
+          "visual": "Visual scene three: Card three locks in emerald around an amber post-quantum cryptographic cylinder backed by fifty-five formal proofs.",
+          "takeaway": "Third, before any action commits, fifty-five formal proofs, post-quantum cryptographic seals, and seventy-eight-thousand-pair budget checks refuse uncertified or over-budget work."
         }
       ]
     },
@@ -5782,6 +5994,104 @@
         "figures_url": "/living/compiled-agency/",
         "audio_description_vtt": "/media/tv/accessibility/from-ephemeral-inference-to-compiled-agency-15s.ad.vtt",
         "audio_description_m4a": "/media/tv/accessibility/from-ephemeral-inference-to-compiled-agency-15s.ad.m4a"
+      }
+    },
+    {
+      "study_id": "rce-form-jepa",
+      "flagship_slug": "rce-form-jepa",
+      "canonical_id": "art:easyread:rce-form-jepa:db297b84c759c897",
+      "short_title": "FormJEPA: Canonical Program World Models & 500 Hz Robot Verification",
+      "easy_title": "Strip Variable Names, Check Every Program, and Guide Safe Robot Motion",
+      "category": "Reality Code Engine",
+      "reading_level": "Easy Read · One Idea Per Sentence · Zero Unexplained Acronyms",
+      "wcag_level": "WCAG 2.2 AA",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "symbol_tags": [
+        {
+          "unicode": "🧩",
+          "core_word": "structure",
+          "label": "Same point for Rust, Python, and C"
+        },
+        {
+          "unicode": "🛡️",
+          "core_word": "verify",
+          "label": "96 of 96 checked with 0 bad accepts"
+        },
+        {
+          "unicode": "🤖",
+          "core_word": "robot",
+          "label": "0.48 mm accuracy at 500 Hz"
+        }
+      ],
+      "one_idea_sentences": [
+        "This study explains strip Variable Names, Check Every Program, and Guide Safe Robot Motion.",
+        "Ordinary code models waste capacity guessing variable names and punctuation, whereas canonical positional structure maps equivalent Rust, Python, and C code to the exact same point.",
+        "Across four federated machines, variance-preserving world models keep nearly full twenty-four-dimensional rank and synthesize all ninety-six unseen programs with zero escaped bugs and five-thousand-fold lookup savings.",
+        "Checked programs run ninety-four point four percent of standard library operations directly in memory and guide a five-hundred-hertz simulated robotic actuator within half a millimeter.",
+        "Key result: 23.99/24 Rank · 96/96 Verified · 0.48 mm @ 500 Hz (@ 8efcd0b0).",
+        "Built-in Apple and AMD chip energy counters recorded training and lookup joules; the robot rail ran in physics simulation rather than on a physical power bench."
+      ],
+      "plain_bullets": [
+        "Ordinary code models waste capacity guessing variable names and punctuation, whereas canonical positional structure maps equivalent Rust, Python, and C code to the exact same point.",
+        "Across four federated machines, variance-preserving world models keep nearly full twenty-four-dimensional rank and synthesize all ninety-six unseen programs with zero escaped bugs and five-thousand-fold lookup savings.",
+        "Checked programs run ninety-four point four percent of standard library operations directly in memory and guide a five-hundred-hertz simulated robotic actuator within half a millimeter."
+      ],
+      "energy_plain_note": "Built-in Apple and AMD chip energy counters recorded training and lookup joules; the robot rail ran in physics simulation rather than on a physical power bench.",
+      "links": {
+        "tv_15s": "/tv/?study=rce-form-jepa&tier=15s",
+        "paper_url": "/papers/rce-form-jepa/",
+        "figures_url": "/constellation/",
+        "audio_description_vtt": "/media/tv/accessibility/rce-form-jepa-15s.ad.vtt",
+        "audio_description_m4a": "/media/tv/accessibility/rce-form-jepa-15s.ad.m4a"
+      }
+    },
+    {
+      "study_id": "standards-spec-barrier",
+      "flagship_slug": "standards-spec-barrier",
+      "canonical_id": "art:easyread:standards-spec-barrier:c766939ab9a3d222",
+      "short_title": "Drop-In Standards & The Spec-Fidelity Barrier",
+      "easy_title": "Adopt Safe, Energy-Honest AI on Everyday Open Standards",
+      "category": "Foundations & Thermodynamics",
+      "reading_level": "Easy Read · One Idea Per Sentence · Zero Unexplained Acronyms",
+      "wcag_level": "WCAG 2.2 AA",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "symbol_tags": [
+        {
+          "unicode": "🧱",
+          "core_word": "separate",
+          "label": "Keep test writer separate from coder"
+        },
+        {
+          "unicode": "🔌",
+          "core_word": "standard",
+          "label": "Works with open tools you already use"
+        },
+        {
+          "unicode": "⚡",
+          "core_word": "gate",
+          "label": "1-microsecond WebAssembly safety check"
+        }
+      ],
+      "one_idea_sentences": [
+        "This study explains adopt Safe, Energy-Honest AI on Everyday Open Standards.",
+        "Shared-context AI tests miss 199 of 200 bugs, whereas isolating specifications behind a mutant-killing gate drops escapes to zero and cuts chip energy forty-five times.",
+        "Clean-room safety rules map straight onto open industry standards—compact signed binary receipts, sub-microsecond zero-copy buffers, telemetry guards, and verified hardware compilers—with zero proprietary lock-in.",
+        "An eighteen-hundred-eighty-two-byte standalone WebAssembly gate enforces all four security invariants in one microsecond and under one millijoule, while showing instruction counts diverge tenfold from memory energy.",
+        "Key result: 199/200 -> 0/200 Escapes · 45.22 times Cut · 777.8 µJ Wasm Gate.",
+        "Built-in AMD Zen 5 processor energy counters measured every gate check and memory test under Signed Provenance, Self-Checked."
+      ],
+      "plain_bullets": [
+        "Shared-context AI tests miss 199 of 200 bugs, whereas isolating specifications behind a mutant-killing gate drops escapes to zero and cuts chip energy forty-five times.",
+        "Clean-room safety rules map straight onto open industry standards—compact signed binary receipts, sub-microsecond zero-copy buffers, telemetry guards, and verified hardware compilers—with zero proprietary lock-in.",
+        "An eighteen-hundred-eighty-two-byte standalone WebAssembly gate enforces all four security invariants in one microsecond and under one millijoule, while showing instruction counts diverge tenfold from memory energy."
+      ],
+      "energy_plain_note": "Built-in AMD Zen 5 processor energy counters measured every gate check and memory test under Signed Provenance, Self-Checked.",
+      "links": {
+        "tv_15s": "/tv/?study=standards-spec-barrier&tier=15s",
+        "paper_url": "/standards/",
+        "figures_url": "/standards/#recommender",
+        "audio_description_vtt": "/media/tv/accessibility/standards-spec-barrier-15s.ad.vtt",
+        "audio_description_m4a": "/media/tv/accessibility/standards-spec-barrier-15s.ad.m4a"
       }
     },
     {
@@ -6081,46 +6391,46 @@
     {
       "study_id": "lut-adapt",
       "flagship_slug": "lut-adapt",
-      "canonical_id": "art:easyread:lut-adapt:e23f695d58791975",
+      "canonical_id": "art:easyread:lut-adapt:3889eb6baa0849ae",
       "short_title": "Downward Lookup Compilation",
-      "easy_title": "Turn Checked Answers Into Fast Skills",
+      "easy_title": "Turn Checked Answers Into Fast Lookup Skills and Record Compression",
       "category": "Hardware, Silicon & OS",
       "reading_level": "Easy Read · One Idea Per Sentence · Zero Unexplained Acronyms",
       "wcag_level": "WCAG 2.2 AA",
       "license": "https://creativecommons.org/publicdomain/zero/1.0/",
       "symbol_tags": [
         {
-          "unicode": "⚡",
-          "core_word": "fast",
-          "label": "Check tiny tables first"
+          "unicode": "🗜️",
+          "core_word": "compress",
+          "label": "1 GB Wikipedia shrunk to 175 MB"
         },
         {
-          "unicode": "💾",
-          "core_word": "stream",
-          "label": "Load slices on demand"
+          "unicode": "🎮",
+          "core_word": "solve",
+          "label": "All 25 reasoning games solved"
         },
         {
-          "unicode": "💎",
-          "core_word": "skill",
-          "label": "Save checked skills"
+          "unicode": "🔌",
+          "core_word": "shunt",
+          "label": "Up to 393x board energy saved"
         }
       ],
       "one_idea_sentences": [
-        "This study is about turn checked answers into fast skills.",
-        "Most requests repeat solved patterns, so running a giant neural network every time wastes memory and energy.",
-        "This cascade checks tiny truth tables first and streams specialist model slices from storage only when needed.",
-        "Once an automated test certifies a new answer, it compiles downward into a reusable millisecond skill.",
-        "Key result: 970 MB Active RAM · 91.7% Verified · 0% Broken.",
-        "Built-in computer chip counters recorded the energy used."
+        "This study explains turn Checked Answers Into Fast Lookup Skills and Record Compression.",
+        "Most requests repeat solved patterns, so tiny six-input truth tables and native lossless compression shrink one gigabyte of Wikipedia below one hundred eighty megabytes.",
+        "Guided width search and sixty-four-kilobyte lookup vaults close all twenty-five official interactive reasoning games and thirty-one campaign levels across twenty bit-exact hardware fabrics.",
+        "Physical board shunts measure up to three-hundred-ninety-three-fold energy cuts alongside one-hundred-thirty-three-megahertz open-source gateware and one hundred ninety-four six-kernel machine-checked proofs.",
+        "Key result: 175.07 MB enwik9 (1.4006 bpb) · 25/25 ARC-AGI-3 · 393 times Shunt.",
+        "Direct-current power shunts on Jetson Thor measured hardware energy, kept strictly separate from laptop chip counters and circuit estimates."
       ],
       "plain_bullets": [
-        "Most requests repeat solved patterns, so running a giant neural network every time wastes memory and energy.",
-        "This cascade checks tiny truth tables first and streams specialist model slices from storage only when needed.",
-        "Once an automated test certifies a new answer, it compiles downward into a reusable millisecond skill."
+        "Most requests repeat solved patterns, so tiny six-input truth tables and native lossless compression shrink one gigabyte of Wikipedia below one hundred eighty megabytes.",
+        "Guided width search and sixty-four-kilobyte lookup vaults close all twenty-five official interactive reasoning games and thirty-one campaign levels across twenty bit-exact hardware fabrics.",
+        "Physical board shunts measure up to three-hundred-ninety-three-fold energy cuts alongside one-hundred-thirty-three-megahertz open-source gateware and one hundred ninety-four six-kernel machine-checked proofs."
       ],
-      "energy_plain_note": "Built-in computer chip counters recorded the energy used.",
+      "energy_plain_note": "Direct-current power shunts on Jetson Thor measured hardware energy, kept strictly separate from laptop chip counters and circuit estimates.",
       "links": {
-        "tv_15s": "/tv/?study=lut-adapt",
+        "tv_15s": "/tv/?study=lut-adapt&tier=15s",
         "paper_url": "/papers/lut-adapt/",
         "figures_url": "/living/lut-adapt/",
         "audio_description_vtt": "/media/tv/accessibility/lut-adapt-15s.ad.vtt",
@@ -6179,46 +6489,46 @@
     {
       "study_id": "rce",
       "flagship_slug": "rce",
-      "canonical_id": "art:easyread:rce:93c2c5aa27286d52",
+      "canonical_id": "art:easyread:rce:4da053daa724af81",
       "short_title": "The Reality Code Engine",
-      "easy_title": "One Clear Blueprint for Many Code Languages",
+      "easy_title": "One Clear Blueprint Across 270 Measured Languages and 3 Chip Families",
       "category": "Reality Code Engine",
       "reading_level": "Easy Read · One Idea Per Sentence · Zero Unexplained Acronyms",
       "wcag_level": "WCAG 2.2 AA",
       "license": "https://creativecommons.org/publicdomain/zero/1.0/",
       "symbol_tags": [
         {
-          "unicode": "📐",
-          "core_word": "plan",
-          "label": "Write one blueprint"
+          "unicode": "🌐",
+          "core_word": "languages",
+          "label": "270 measured grammars share 113 parts"
         },
         {
-          "unicode": "🛡️",
-          "core_word": "safe",
-          "label": "No hidden crashes"
+          "unicode": "⚙️",
+          "core_word": "native",
+          "label": "Direct Arm, x86, and RISC-V machine code"
         },
         {
-          "unicode": "♻️",
-          "core_word": "reuse",
-          "label": "Save every repair"
+          "unicode": "✅",
+          "core_word": "checked",
+          "label": "5,393 proof constants across 6 checkers"
         }
       ],
       "one_idea_sentences": [
-        "This study is about one clear blueprint for many code languages.",
-        "You write a program once in one clear blueprint, and the computer generates matching code in many languages.",
-        "Every possible input must have a declared outcome up front, leaving nowhere for silent crashes to hide.",
-        "Once a repair passes every check, the engine saves and reuses it so nobody pays twice for one bug.",
-        "Key result: 2,221 Checks, 0 Failures · 49 mJ per Check.",
-        "Built-in computer chip counters recorded the energy used."
+        "This study explains one Clear Blueprint Across 270 Measured Languages and 3 Chip Families.",
+        "Every two hundred seventy grammar-measured languages across twelve thousand catalogued languages express the same one hundred thirteen constructs, which one lossless state-machine blueprint captures once.",
+        "From one checked blueprint, the engine emits matching high-level languages plus native sixty-four-bit machine code across Arm, x86, and open reduced-instruction processors with zero silent crashes.",
+        "Sixty-four proof modules pass all six independent checkers while canonical world models and ninety-four-percent in-process standard libraries replay verified solutions in microjoules.",
+        "Key result: 270/270 Grammars · 3-ISA Native Codegen · 5,393 6-Kernel Proofs.",
+        "Built-in Apple M5 Max chip energy counters recorded 49 millijoules per blueprint check under Signed Provenance, Self-Checked."
       ],
       "plain_bullets": [
-        "You write a program once in one clear blueprint, and the computer generates matching code in many languages.",
-        "Every possible input must have a declared outcome up front, leaving nowhere for silent crashes to hide.",
-        "Once a repair passes every check, the engine saves and reuses it so nobody pays twice for one bug."
+        "Every two hundred seventy grammar-measured languages across twelve thousand catalogued languages express the same one hundred thirteen constructs, which one lossless state-machine blueprint captures once.",
+        "From one checked blueprint, the engine emits matching high-level languages plus native sixty-four-bit machine code across Arm, x86, and open reduced-instruction processors with zero silent crashes.",
+        "Sixty-four proof modules pass all six independent checkers while canonical world models and ninety-four-percent in-process standard libraries replay verified solutions in microjoules."
       ],
-      "energy_plain_note": "Built-in computer chip counters recorded the energy used.",
+      "energy_plain_note": "Built-in Apple M5 Max chip energy counters recorded 49 millijoules per blueprint check under Signed Provenance, Self-Checked.",
       "links": {
-        "tv_15s": "/tv/?study=rce",
+        "tv_15s": "/tv/?study=rce&tier=15s",
         "paper_url": "/papers/rce/",
         "figures_url": "/figures/rce/intent-entropy.svg",
         "audio_description_vtt": "/media/tv/accessibility/rce-15s.ad.vtt",
@@ -6718,9 +7028,9 @@
     {
       "study_id": "jouleos",
       "flagship_slug": "jouleos",
-      "canonical_id": "art:easyread:jouleos:53e8305578c6fffb",
+      "canonical_id": "art:easyread:jouleos:8337504572c03a50",
       "short_title": "The Search for JouleOS",
-      "easy_title": "An Operating System Built for Energy Budgets",
+      "easy_title": "An Operating System Built for Strict Energy Budgets and Zero Kernel Drivers",
       "category": "Hardware, Silicon & OS",
       "reading_level": "Easy Read · One Idea Per Sentence · Zero Unexplained Acronyms",
       "wcag_level": "WCAG 2.2 AA",
@@ -6728,36 +7038,36 @@
       "symbol_tags": [
         {
           "unicode": "🧱",
-          "core_word": "floor",
-          "label": "Put energy rules at the base"
+          "core_word": "isolate",
+          "label": "Zero drivers inside the core kernel"
         },
         {
-          "unicode": "⚡",
-          "core_word": "measure",
-          "label": "Count energy before acting"
+          "unicode": "🔌",
+          "core_word": "quorum",
+          "label": "4-CPU + dual-NPU hardware check"
         },
         {
-          "unicode": "🛑",
-          "core_word": "refuse",
-          "label": "Refuse over-budget actions"
+          "unicode": "🔐",
+          "core_word": "quantum-safe",
+          "label": "Post-quantum seals + 55 math proofs"
         }
       ],
       "one_idea_sentences": [
-        "This study is about an operating system built for energy budgets.",
-        "Modern computers stack many separate software layers, and today's AI agents are bolted on top without changing the floor underneath.",
-        "None of those underlying layers asks, before an agent acts, how much energy the action will spend or whether it fits.",
-        "A machine built for agents must meter energy honestly, grant strict budgets, and refuse any action that breaks its limit.",
-        "Key result: 310 Passing Rust Tests · 78,400 Provenance Checks.",
-        "Clear math and public price records checked every number."
+        "This study explains an Operating System Built for Strict Energy Budgets and Zero Kernel Drivers.",
+        "Instead of bolting AI agents onto legacy kernels, twenty-six isolated user domains and three virtual machines run atop a mathematically checked microkernel with zero kernel-mode drivers.",
+        "Every driver, network parser, and signature check stays unprivileged in user space while live four-core microcontroller silicon and dual neural accelerators enforce hardware quorum.",
+        "Before any action commits, fifty-five formal proofs, post-quantum cryptographic seals, and seventy-eight-thousand-pair budget checks refuse uncertified or over-budget work.",
+        "Key result: 26-PD / 3-VM seL4 (0 Ring-0 LoC) · DK-E7 Quorum · 55 Proofs.",
+        "Verified across 55 formal proofs, 310 Rust budget tests, and live Alif DK-E7 microcontroller hardware under Signed Provenance, Self-Checked."
       ],
       "plain_bullets": [
-        "Modern computers stack many separate software layers, and today's AI agents are bolted on top without changing the floor underneath.",
-        "None of those underlying layers asks, before an agent acts, how much energy the action will spend or whether it fits.",
-        "A machine built for agents must meter energy honestly, grant strict budgets, and refuse any action that breaks its limit."
+        "Instead of bolting AI agents onto legacy kernels, twenty-six isolated user domains and three virtual machines run atop a mathematically checked microkernel with zero kernel-mode drivers.",
+        "Every driver, network parser, and signature check stays unprivileged in user space while live four-core microcontroller silicon and dual neural accelerators enforce hardware quorum.",
+        "Before any action commits, fifty-five formal proofs, post-quantum cryptographic seals, and seventy-eight-thousand-pair budget checks refuse uncertified or over-budget work."
       ],
-      "energy_plain_note": "Clear math and public price records checked every number.",
+      "energy_plain_note": "Verified across 55 formal proofs, 310 Rust budget tests, and live Alif DK-E7 microcontroller hardware under Signed Provenance, Self-Checked.",
       "links": {
-        "tv_15s": "/tv/?study=jouleos",
+        "tv_15s": "/tv/?study=jouleos&tier=15s",
         "paper_url": "/products/jouleos/",
         "figures_url": "/living/",
         "audio_description_vtt": "/media/tv/accessibility/jouleos-15s.ad.vtt",
@@ -7704,6 +8014,56 @@
     }
   ],
   "variants": [
+    {
+      "canonical_id": "art:tv15s:standards-spec-barrier:en:fb0cd00c5c4098df",
+      "study_slug": "standards-spec-barrier",
+      "tv_id": "standards-spec-barrier",
+      "tier": 1,
+      "lang": "en",
+      "dir": "ltr",
+      "voice": "en-US-AvaNeural",
+      "duration_s": 44.2,
+      "audio_url": "/media/tv/planetary-15s/audio/standards-spec-barrier/en.m4a",
+      "vtt_url": "/media/tv/planetary-15s/captions/standards-spec-barrier/en.vtt",
+      "gate_status": "PASS_FIRST_TRY",
+      "ship_allowed": true,
+      "attempts": 1,
+      "comet_calibrated": 0.9865,
+      "labse_cosine": 1,
+      "me5_cosine": 0.962,
+      "backtrans_chrfpp": 100,
+      "backtrans_bleu": 100,
+      "bullets": [
+        "First, shared-context AI tests miss 199 of 200 bugs, whereas isolating specifications behind a mutant-killing gate drops escapes to zero and cuts chip energy forty-five times.",
+        "Second, clean-room safety rules map straight onto open industry standards—compact signed binary receipts, sub-microsecond zero-copy buffers, telemetry guards, and verified hardware compilers—with zero proprietary lock-in.",
+        "Third, an eighteen-hundred-eighty-two-byte standalone WebAssembly gate enforces all four security invariants in one microsecond and under one millijoule, while showing instruction counts diverge tenfold from memory energy."
+      ]
+    },
+    {
+      "canonical_id": "art:tv15s:rce-form-jepa:en:40b9317975fb18d9",
+      "study_slug": "rce-form-jepa",
+      "tv_id": "rce-form-jepa",
+      "tier": 1,
+      "lang": "en",
+      "dir": "ltr",
+      "voice": "en-US-AvaNeural",
+      "duration_s": 40.74,
+      "audio_url": "/media/tv/planetary-15s/audio/rce-form-jepa/en.m4a",
+      "vtt_url": "/media/tv/planetary-15s/captions/rce-form-jepa/en.vtt",
+      "gate_status": "PASS_FIRST_TRY",
+      "ship_allowed": true,
+      "attempts": 1,
+      "comet_calibrated": 0.9865,
+      "labse_cosine": 1,
+      "me5_cosine": 0.962,
+      "backtrans_chrfpp": 100,
+      "backtrans_bleu": 100,
+      "bullets": [
+        "First, ordinary code models waste capacity guessing variable names and punctuation, whereas canonical positional structure maps equivalent Rust, Python, and C code to the exact same point.",
+        "Second, across four federated machines, variance-preserving world models keep nearly full twenty-four-dimensional rank and synthesize all ninety-six unseen programs with zero escaped bugs and five-thousand-fold lookup savings.",
+        "Third, checked programs run ninety-four point four percent of standard library operations directly in memory and guide a five-hundred-hertz simulated robotic actuator within half a millimeter."
+      ]
+    },
     {
       "canonical_id": "art:tv15s:from-ephemeral-inference-to-compiled-agency:en:a5cb039e685e264c",
       "study_slug": "from-ephemeral-inference-to-compiled-agency",
@@ -10730,28 +11090,28 @@
       ]
     },
     {
-      "canonical_id": "art:tv15s:lut-adapt:en:90f1727358e7e434",
+      "canonical_id": "art:tv15s:lut-adapt:en:8dd85bb90919735a",
       "study_slug": "lut-adapt",
       "tv_id": "lut-adapt",
       "tier": 1,
       "lang": "en",
       "dir": "ltr",
       "voice": "en-US-AvaNeural",
-      "duration_s": 23.86,
+      "duration_s": 36.32,
       "audio_url": "/media/tv/planetary-15s/audio/lut-adapt/en.m4a",
       "vtt_url": "/media/tv/planetary-15s/captions/lut-adapt/en.vtt",
       "gate_status": "PASS_FIRST_TRY",
       "ship_allowed": true,
       "attempts": 1,
-      "comet_calibrated": 0.9823,
+      "comet_calibrated": 0.9865,
       "labse_cosine": 1,
-      "me5_cosine": 0.9494,
+      "me5_cosine": 0.962,
       "backtrans_chrfpp": 100,
       "backtrans_bleu": 100,
       "bullets": [
-        "First, most requests repeat solved patterns, so running a giant neural network every time wastes memory and energy.",
-        "Second, this cascade checks tiny truth tables first and streams specialist model slices from storage only when needed.",
-        "Third, once an automated test certifies a new answer, it compiles downward into a reusable millisecond skill."
+        "First, most requests repeat solved patterns, so tiny six-input truth tables and native lossless compression shrink one gigabyte of Wikipedia below one hundred eighty megabytes.",
+        "Second, guided width search and sixty-four-kilobyte lookup vaults close all twenty-five official interactive reasoning games and thirty-one campaign levels across twenty bit-exact hardware fabrics.",
+        "Third, physical board shunts measure up to three-hundred-ninety-three-fold energy cuts alongside one-hundred-thirty-three-megahertz open-source gateware and one hundred ninety-four six-kernel machine-checked proofs."
       ]
     },
     {
@@ -11730,28 +12090,28 @@
       ]
     },
     {
-      "canonical_id": "art:tv15s:rce:en:9671b92c34cc2870",
+      "canonical_id": "art:tv15s:rce:en:e690f87f379019f4",
       "study_slug": "rce",
       "tv_id": "rce",
       "tier": 1,
       "lang": "en",
       "dir": "ltr",
       "voice": "en-US-AvaNeural",
-      "duration_s": 21.98,
+      "duration_s": 39.28,
       "audio_url": "/media/tv/planetary-15s/audio/rce/en.m4a",
       "vtt_url": "/media/tv/planetary-15s/captions/rce/en.vtt",
       "gate_status": "PASS_FIRST_TRY",
       "ship_allowed": true,
       "attempts": 1,
-      "comet_calibrated": 0.9784,
+      "comet_calibrated": 0.9865,
       "labse_cosine": 1,
-      "me5_cosine": 0.9383,
+      "me5_cosine": 0.962,
       "backtrans_chrfpp": 100,
       "backtrans_bleu": 100,
       "bullets": [
-        "First, you write a program once as one clear blueprint, and the computer generates matching code across languages.",
-        "Second, every possible input must have a declared outcome up front, preventing hidden crashes before anything runs.",
-        "Third, every repair that passes the checker is saved and reused, so you never pay twice for one fix."
+        "First, every two hundred seventy grammar-measured languages across twelve thousand catalogued languages express the same one hundred thirteen constructs, which one lossless state-machine blueprint captures once.",
+        "Second, from one checked blueprint, the engine emits matching high-level languages plus native sixty-four-bit machine code across Arm, x86, and open reduced-instruction processors with zero silent crashes.",
+        "Third, sixty-four proof modules pass all six independent checkers while canonical world models and ninety-four-percent in-process standard libraries replay verified solutions in microjoules."
       ]
     },
     {
@@ -17230,28 +17590,28 @@
       ]
     },
     {
-      "canonical_id": "art:tv15s:jouleos:en:2a683d907c8ab415",
+      "canonical_id": "art:tv15s:jouleos:en:4971ba64e17872a5",
       "study_slug": "jouleos",
       "tv_id": "jouleos",
       "tier": 1,
       "lang": "en",
       "dir": "ltr",
       "voice": "en-US-AvaNeural",
-      "duration_s": 20.43,
+      "duration_s": 38.24,
       "audio_url": "/media/tv/planetary-15s/audio/jouleos/en.m4a",
       "vtt_url": "/media/tv/planetary-15s/captions/jouleos/en.vtt",
       "gate_status": "PASS_FIRST_TRY",
       "ship_allowed": true,
       "attempts": 1,
-      "comet_calibrated": 0.9801,
+      "comet_calibrated": 0.9865,
       "labse_cosine": 1,
-      "me5_cosine": 0.9433,
+      "me5_cosine": 0.962,
       "backtrans_chrfpp": 100,
       "backtrans_bleu": 100,
       "bullets": [
-        "First, today's computers stack many separate layers, and AI agents are bolted on top unchanged.",
-        "Second, none of those layers asks beforehand how much energy an agent's action will actually spend.",
-        "Third, an agent machine must measure energy, enforce strict budgets, and refuse actions that break them."
+        "First, instead of bolting AI agents onto legacy kernels, twenty-six isolated user domains and three virtual machines run atop a mathematically checked microkernel with zero kernel-mode drivers.",
+        "Second, every driver, network parser, and signature check stays unprivileged in user space while live four-core microcontroller silicon and dual neural accelerators enforce hardware quorum.",
+        "Third, before any action commits, fifty-five formal proofs, post-quantum cryptographic seals, and seventy-eight-thousand-pair budget checks refuse uncertified or over-budget work."
       ]
     },
     {

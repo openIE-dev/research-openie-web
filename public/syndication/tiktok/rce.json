@@ -1,13 +1,14 @@
 {
   "schema": "openie.tiktok_post_bundle.v2",
   "study_id": "rce",
-  "canonical_id": "blake3:tv:6d19f6f263097e58b92f17fb3d4a4745f98bc5a2496157ac1c25b7fa22c2cb24",
-  "provenance_status": "Signed Provenance · Self-Checked",
+  "canonical_id": "blake3:tv:127b0f1180ea02bd0fcfb2b45d50aa579f4f1e27139cc85b2a021b1a775af196",
+  "provenance_status": "Signed Provenance \u00b7 Self-Checked",
   "verification_url": "https://blog.openie.dev/verification/",
   "glossary_url": "https://blog.openie.dev/glossary/",
   "canonical_blog_url": "https://blog.openie.dev/posts/rce/",
   "canonical_paper_url": "https://research.openie.dev/papers/rce/",
-  "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate",
+  "replication_kit_url": "https://github.com/openIE-dev/rce/commit/8efcd0b0",
+  "source_sheet_url": "https://research.openie.dev/sourcesheets/rce/",
   "license": "CC0-1.0",
   "short_vertical_9x16": {
     "video_uri": "/media/tv/tiktok/rce-tiktok.mp4",
@@ -15,22 +16,22 @@
     "vtt_uri": "/media/tv/tiktok/rce-tiktok.vtt",
     "resolution": "1080x1920",
     "fps": 60,
-    "duration_s": 21.73,
+    "duration_s": 34.47,
     "safe_zone_verified": true,
-    "sha256": "22bceef6ca5e6b386c8157d77d982ec84719b5a760fcebf57e997f2bebe8cc98"
+    "sha256": "11d9e72f7986693a06bcc4991f36ecbb01da4ca29be9857961033569caeffc4a"
   },
-  "caption_utf16_chars": 852,
-  "caption": "Reality Code Engine (RCE) — 49.04 mJ/Form check & 15.44 J across 62 Forms (M5 Max reported_j) · 2,221/2,236 conformance passes · 12 draft-0.9 theorems open\n\nReconciles three metrics in openIE-dev/rce@f87d6af2: 49.04 mJ single-Form check vs 15.44 J full 62-Form suite (Apple M5 Max L3 reported_j) and 2,221 / 2,236 conformance passes (15 reserved).\n\n• Provenance: Signed Provenance · Self-Checked (not externally peer-reviewed; studio voice is_aigc=true)\n• Telemetry: reported_j (External Apple M5 Max L3 ri_energy_nj (49.04 mJ single Form check; 15.44 J across 62-Form suite); measured_j = null.)\n• Essay: https://blog.openie.dev/posts/rce/\n• Paper: https://research.openie.dev/papers/rce/\n• Replicate: https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate\n#FormalVerification #StateMachines #Lean4 #ProgrammingLanguages #OpenIE",
+  "caption_utf16_chars": 1103,
+  "caption": "The Reality Code Engine - 270/270 Grammars \u00b7 3-ISA Native Codegen \u00b7 5,393 6-Kernel Proofs\n\n1) Every two hundred seventy grammar-measured languages across twelve thousand catalogued languages express the same one hundred thirteen constructs, which one lossless state-machine blueprint captures once.\n2) From one checked blueprint, the engine emits matching high-level languages plus native sixty-four-bit machine code across Arm, x86, and open reduced-instruction processors with zero silent crashes.\n3) Sixty-four proof modules pass all six independent checkers while canonical world models and ninety-four-percent in-process standard libraries replay verified solutions in microjoules.\n\nEnergy (On-Chip Counter (Apple M5 Max)): Signed Provenance \u00b7 Self-Checked (@ 8efcd0b0 & f87d6af2). Apple M5 Max on-chip counter (49.04 mJ single Form check; 15.44 J across 62 Forms); no external wall meter attached.\nFull open-access proof & interactive lab: research.openie.dev \u00b7 CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai \u00b7 Source sheet: https://research.openie.dev/sourcesheets/rce/",
   "api_v2_endpoint": "https://open.tiktokapis.com/v2/post/publish/video/init/",
   "api_v2_status_endpoint": "https://open.tiktokapis.com/v2/post/publish/status/fetch/",
   "api_v2_init_payload": {
     "post_info": {
-      "title": "Reality Code Engine (RCE) — 49.04 mJ/Form check & 15.44 J across 62 Forms (M5 Max reported_j) · 2,221/2,236 conformance passes · 12 draft-0.9 theorems open\n\nReconciles three metrics in openIE-dev/rce@f87d6af2: 49.04 mJ single-Form check vs 15.44 J full 62-Form suite (Apple M5 Max L3 reported_j) and 2,221 / 2,236 conformance passes (15 reserved).\n\n• Provenance: Signed Provenance · Self-Checked (not externally peer-reviewed; studio voice is_aigc=true)\n• Telemetry: reported_j (External Apple M5 Max L3 ri_energy_nj (49.04 mJ single Form check; 15.44 J across 62-Form suite); measured_j = null.)\n• Essay: https://blog.openie.dev/posts/rce/\n• Paper: https://research.openie.dev/papers/rce/\n• Replicate: https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate\n#FormalVerification #StateMachines #Lean4 #ProgrammingLanguages #OpenIE",
+      "title": "The Reality Code Engine - 270/270 Grammars \u00b7 3-ISA Native Codegen \u00b7 5,393 6-Kernel Proofs\n\n1) Every two hundred seventy grammar-measured languages across twelve thousand catalogued languages express the same one hundred thirteen constructs, which one lossless state-machine blueprint captures once.\n2) From one checked blueprint, the engine emits matching high-level languages plus native sixty-four-bit machine code across Arm, x86, and open reduced-instruction processors with zero silent crashes.\n3) Sixty-four proof modules pass all six independent checkers while canonical world models and ninety-four-percent in-process standard libraries replay verified solutions in microjoules.\n\nEnergy (On-Chip Counter (Apple M5 Max)): Signed Provenance \u00b7 Self-Checked (@ 8efcd0b0 & f87d6af2). Apple M5 Max on-chip counter (49.04 mJ single Form check; 15.44 J across 62 Forms); no external wall meter attached.\nFull open-access proof & interactive lab: research.openie.dev \u00b7 CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai \u00b7 Source sheet: https://research.openie.dev/sourcesheets/rce/",
       "privacy_level": "PUBLIC_TO_EVERYONE",
       "disable_duet": false,
       "disable_comment": false,
       "disable_stitch": false,
-      "video_cover_timestamp_ms": 1000,
+      "video_cover_timestamp_ms": 1500,
       "brand_content_toggle": false,
       "brand_organic_toggle": false,
       "is_aigc": true
@@ -40,5 +41,7 @@
       "video_url": "https://research.openie.dev/media/tv/tiktok/rce-tiktok.mp4"
     }
   },
-  "content_blake3": "1d5b46bf118d0b0f4ce92bbaca864a265a7ab467fe5a85f674b68439a4d3c937"
+  "privacy_level": "PUBLIC_TO_EVERYONE",
+  "is_aigc": true,
+  "content_blake3": "a172f49c43092e78d0967da4ae7043dabce6b4fb7cd4bab0ed4ec727253767f2"
 }

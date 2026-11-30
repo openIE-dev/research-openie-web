@@ -1,0 +1,497 @@
+{
+  "id": "ep18-form-jepa-constellation-270",
+  "number": 18,
+  "title": "Ep 18 · FormJEPA, RepoFormJepa & 270/270 Grammars: Non-Collapse World Models, 3-ISA Native Codegen, and 500 Hz MuJoCo Actuator Loops",
+  "subtitle": "Cecily, Marcus, Priya, and Kwame examine De Bruijn canonical program forms, 4-node FedAvg FormJEPA (23.99/24.0 rank, 96/96 holdout, 0 false admissions), RepoFormJepa 35/35 polyglot modules, 500 Hz MuJoCo 4.0.1 control, 270/270 grammars with ARM64/x86-64/RV64IM native codegen, and Pattern-Lang SKY130A + KV260 HIL closure",
+  "summary": "Cecily, Marcus, Priya, and Kwame audit openIE-dev/rce (@ 8efcd0b0) and Pattern-Lang (@ 2628612): why surface syntax and arbitrary identifier names blinded autoregressive code models, and how stripping names into positional De Bruijn canonical form plus deterministic input-output probe traces lets FormJEPA steer synthesis while exact execution replay plus an EARS obligation gate decides admission; how 4-node heterogeneous FedAvg across Apple M5 Max (0.950 J IOReport reported_j, 5,172.3x G0 lookup ratio), AMD Zen 5 (3.007 J RAPL reported_j, 6,035.9x G0 ratio), NVIDIA Jetson AGX Thor, and Windows 11 holds 23.99 / 24.0 effective rank via VICReg + EMA and closes 96/96 (100.0%) holdout synthesis with 0 false admissions; how RepoFormJepa aligns 35/35 Rust, Python, and C modules (< 10^-12 drift), reaches 1,208 / 1,280 (94.4%) G0 stdlib closure, and drives a 500 Hz closed-loop MuJoCo 4.0.1 actuator loop (0.48 mm error, 6.90 N force, 8,625 Pa pressure — strictly separated from physical robot bench rail power); and how the 12,117-language constellation reaches 270 / 270 (100.0%) measured tree-sitter grammars, 3-ISA native codegen (ARM64, x86-64, RISC-V RV64IM), Mercury HLDS-oracle lift, pure-RCE RFC 9180 HPKE and RFC 9420 MLS, and Pattern-Lang Phases 65–68 (SKY130A Pelgrom/PEX/DRC/LVS, 0.25 mm peg-in-hole, and KV260 HIL gen=27).",
+  "topic_tags": [
+    "form-jepa",
+    "repo-form-jepa",
+    "language-constellation-270",
+    "native-3-isa-codegen",
+    "mujoco-500hz-sil",
+    "pattern-lang-sky130a"
+  ],
+  "panel": [
+    "Cecily",
+    "Priya",
+    "Marcus",
+    "Kwame"
+  ],
+  "panel_profiles": [
+    {
+      "name": "Cecily",
+      "group": "host",
+      "title": "Lead Science Host · African American English",
+      "voice_id": "NQMJRVvPew6HsaebYnZj",
+      "fallback_voice": "en-US-EmmaMultilingualNeural",
+      "color": "#14B8A6",
+      "pan": [
+        0.98,
+        0.98
+      ]
+    },
+    {
+      "name": "Priya",
+      "group": "host",
+      "title": "Science Documentary Host · South Asian English",
+      "voice_id": "QCzL5yD6UcwZgNMhRj6G",
+      "fallback_voice": "en-IN-NeerjaNeural",
+      "color": "#34D399",
+      "pan": [
+        0.98,
+        0.98
+      ]
+    },
+    {
+      "name": "Marcus",
+      "group": "skeptic",
+      "title": "Empirical Foil · African American English",
+      "voice_id": "VlUmeC1Uzj3NnwiVR9K9",
+      "fallback_voice": "en-US-ChristopherNeural",
+      "color": "#F59E0B",
+      "pan": [
+        1.04,
+        0.9
+      ]
+    },
+    {
+      "name": "Kwame",
+      "group": "specialist",
+      "title": "Distributed Systems Engineer · Nigerian English",
+      "voice_id": "PFnEp0d5QKq6baWI3azv",
+      "fallback_voice": "en-NG-AbeoNeural",
+      "color": "#A78BFA",
+      "pan": [
+        0.9,
+        1.04
+      ]
+    }
+  ],
+  "tts_engines": [
+    "eleven_v4"
+  ],
+  "published_utc": "2026-11-29T18:00:00Z",
+  "duration_sec": 463.9,
+  "duration_human": "7:44",
+  "byte_length": 7824783,
+  "audio_url": "/media/radio/ep18-form-jepa-constellation-270.m4a",
+  "captions_url": "/media/radio/captions/ep18-form-jepa-constellation-270.vtt",
+  "transcript_url": "/media/radio/transcripts/ep18-form-jepa-constellation-270.json",
+  "turn_count": 13,
+  "card_count": 8,
+  "ai_disclosure": "AI Persona Disclosure: All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists (Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices (with multicultural neural fallback) and grounded strictly in verified Open Interface Engineering artifacts, deterministic pilot receipts, and live open-access literature feeds.",
+  "canonical_id": "art:radio:ep18-form-jepa-constellation-270:90591dd257333765",
+  "wai_envelope_url": "/media/radio/wai/ep18-form-jepa-constellation-270.wai",
+  "wai_content_blake3": "b7ebd9506274364cedb80c192f01c3ef3d6669f92ba6a7158908eebf11a0f50d",
+  "wai_sha256": "93d62562a77ce3274f13eeff569feae34d6f25cac2a42bd792f06d2ea22650f5",
+  "wai_byte_length": 6884,
+  "provenance_badge": "Signed Provenance · Self-Checked",
+  "experiment_commit": "openIE-dev/rce@8efcd0b0 + openIE-dev/pattern-lang@2628612",
+  "desk": "synthesis",
+  "desk_domain": "synthesis.openie.dev",
+  "desks": [
+    "synthesis",
+    "compute",
+    "knowledge",
+    "avalanche"
+  ],
+  "studies": [
+    "rce-form-jepa",
+    "rce-jepa",
+    "rce",
+    "rce-compile",
+    "deterministic-null",
+    "gates"
+  ],
+  "hosts": [
+    "Cecily",
+    "Priya",
+    "Marcus",
+    "Kwame"
+  ],
+  "duration_s": 463.9,
+  "opus_url": "/media/radio/opus/ep18-form-jepa-constellation-270.opus",
+  "opus_byte_length": 1485683,
+  "citations": [
+    {
+      "id": "ep18-form-jepa-constellation-270-card-00-0",
+      "at_sec": 2.63,
+      "end_sec": 50.003,
+      "turn_index": 0,
+      "speaker": "Cecily",
+      "kind": "study",
+      "badge": "RCE @ 8efcd0b0",
+      "title": "FormJEPA & Canonical Name-Free Program Forms",
+      "detail": "Strips surface identifiers into positional De Bruijn form + deterministic probe traces before latent steering and replay-gated admission.",
+      "href": "/papers/rce-form-jepa/"
+    },
+    {
+      "id": "ep18-form-jepa-constellation-270-card-03-0",
+      "at_sec": 131.034,
+      "end_sec": 178.708,
+      "turn_index": 3,
+      "speaker": "Kwame",
+      "kind": "receipt",
+      "badge": "5,172x – 6,036x G0",
+      "title": "4-Node FedAvg Energy & Holdout Receipts",
+      "detail": "M5 Max: 0.950 J IOReport (5,172.3x G0 ratio); AMD Zen 5: 3.007 J RAPL (6,035.9x G0 ratio); 96/96 (100.0%) holdout synthesis, 0 false commits.",
+      "href": "https://github.com/openIE-dev/rce/commit/8efcd0b0"
+    },
+    {
+      "id": "ep18-form-jepa-constellation-270-card-05-0",
+      "at_sec": 201.486,
+      "end_sec": 248.221,
+      "turn_index": 5,
+      "speaker": "Priya",
+      "kind": "receipt",
+      "badge": "35/35 · 500 Hz",
+      "title": "RepoFormJepa Polyglot Graph & MuJoCo 4.0.1 Loop",
+      "detail": "35/35 Rust/Python/C modules (<10^-12 drift), 1,208/1,280 (94.4%) G0 stdlib closure, and 500 Hz MuJoCo 4.0.1 SIL (0.48 mm, 6.90 N, 8,625 Pa).",
+      "href": "/papers/rce/"
+    },
+    {
+      "id": "ep18-form-jepa-constellation-270-card-09-0",
+      "at_sec": 319.892,
+      "end_sec": 366.882,
+      "turn_index": 9,
+      "speaker": "Kwame",
+      "kind": "study",
+      "badge": "270/270 · 3-ISA",
+      "title": "270/270 Grammars, ARM64/x86-64/RV64IM & RFC 9180/9420",
+      "detail": "100.0% measured tree-sitter grammar closure across the 12,117-language constellation, Mercury HLDS-oracle lift, 3-ISA native codegen, and pure-RCE HPKE + MLS.",
+      "href": "/papers/rce-compile/"
+    },
+    {
+      "id": "ep18-form-jepa-constellation-270-card-11-0",
+      "at_sec": 381.969,
+      "end_sec": 419.854,
+      "turn_index": 11,
+      "speaker": "Kwame",
+      "kind": "receipt",
+      "badge": "SKY130A · KV260 gen=27",
+      "title": "Pattern-Lang Phases 65–68 (@ 2628612)",
+      "detail": "SKY130A Pelgrom mismatch, PEX, DRC, and LVS closure + 0.25 mm peg-in-hole mechanical fit + live AMD Kria KV260 HIL gen=27 receipt.",
+      "href": "/living/compiled-agency/"
+    },
+    {
+      "id": "ep18-form-jepa-constellation-270-card-12-0",
+      "at_sec": 420.924,
+      "end_sec": 461.964,
+      "turn_index": 12,
+      "speaker": "Cecily",
+      "kind": "ecosystem",
+      "badge": "WAI1 · BLAKE3",
+      "title": "Ep 18 Signed WAI1 Envelope & Transcript",
+      "detail": "Download byte-conforming WAI1 container with RFC 8878 Zstandard transcript, cards, and Ed25519 Merkle proof.",
+      "href": "/media/radio/wai/ep18-form-jepa-constellation-270.wai"
+    }
+  ],
+  "falsifiers": [
+    {
+      "id": "ep18-form-jepa-constellation-270-card-02-0",
+      "at_sec": 103.644,
+      "end_sec": 129.964,
+      "turn_index": 2,
+      "speaker": "Marcus",
+      "kind": "falsifier",
+      "badge": "23.99 / 24.0 RANK",
+      "title": "Non-Collapse Audit Across 4 Heterogeneous Nodes",
+      "detail": "VICReg + EMA target encoder holds 23.99/24.0 effective rank across M5 Max, Zen 5, Jetson AGX Thor, and Windows 11 with 96/96 holdout synthesis and 0 false admissions.",
+      "href": "/papers/rce-form-jepa/"
+    },
+    {
+      "id": "ep18-form-jepa-constellation-270-card-06-0",
+      "at_sec": 249.211,
+      "end_sec": 275.915,
+      "turn_index": 6,
+      "speaker": "Marcus",
+      "kind": "falsifier",
+      "badge": "SIL != BENCH RAIL",
+      "title": "Simulation-in-the-Loop vs. Physical Actuator Shunt Guardrail",
+      "detail": "MuJoCo 4.0.1 proves 500 Hz closed-loop control & EARS force/pressure bounds in simulation; physical motor-rail measured_j requires inline DC shunts on hardware.",
+      "href": "/papers/gates/"
+    }
+  ],
+  "personas": {
+    "Cecily": {
+      "name": "Cecily",
+      "group": "host",
+      "title": "Lead Science Host · African American English",
+      "voice_id": "NQMJRVvPew6HsaebYnZj",
+      "fallback_voice": "en-US-EmmaMultilingualNeural",
+      "color": "#14B8A6",
+      "pan": [
+        0.98,
+        0.98
+      ]
+    },
+    "Priya": {
+      "name": "Priya",
+      "group": "host",
+      "title": "Science Documentary Host · South Asian English",
+      "voice_id": "QCzL5yD6UcwZgNMhRj6G",
+      "fallback_voice": "en-IN-NeerjaNeural",
+      "color": "#34D399",
+      "pan": [
+        0.98,
+        0.98
+      ]
+    },
+    "Marcus": {
+      "name": "Marcus",
+      "group": "skeptic",
+      "title": "Empirical Foil · African American English",
+      "voice_id": "VlUmeC1Uzj3NnwiVR9K9",
+      "fallback_voice": "en-US-ChristopherNeural",
+      "color": "#F59E0B",
+      "pan": [
+        1.04,
+        0.9
+      ]
+    },
+    "Kwame": {
+      "name": "Kwame",
+      "group": "specialist",
+      "title": "Distributed Systems Engineer · Nigerian English",
+      "voice_id": "PFnEp0d5QKq6baWI3azv",
+      "fallback_voice": "en-NG-AbeoNeural",
+      "color": "#A78BFA",
+      "pan": [
+        0.9,
+        1.04
+      ]
+    }
+  },
+  "turns": [
+    {
+      "turn_index": 0,
+      "speaker": "Cecily",
+      "role": "Lead Science Host · African American English",
+      "group": "host",
+      "color": "#14B8A6",
+      "start_sec": 1.83,
+      "end_sec": 50.003,
+      "text": "Welcome to Episode Eighteen of OpenIE Research Radio! I'm Cecily, joined around our four-chair studio table by empirical skeptic Marcus, science documentary host Priya, and distributed systems engineer Kwame. Full studio disclosure up front: all four of us are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 neural speech and grounded strictly in verified repository commits and bench receipts. Let's start in plain everyday words, zero acronyms: suppose two short computer functions calculate the exact same shopping total, except one calls its inputs price and tax while the other calls them alpha and beta with the addition flipped around. Why did that tiny spelling change fool giant code models for years?"
+    },
+    {
+      "turn_index": 1,
+      "speaker": "Priya",
+      "role": "Science Documentary Host · South Asian English",
+      "group": "host",
+      "color": "#34D399",
+      "start_sec": 50.273,
+      "end_sec": 102.654,
+      "text": "Because token-predicting models read computer programs like English prose, Cecily! They memorize variable spellings, comments, and whitespace instead of the underlying state machine. In openIE-dev/rce at commit 8efcd0b0, we strip every local variable name into positional De Bruijn canonical form — numbering inputs strictly by where they are bound — and attach deterministic input-output probe traces. On top of that clean geometry, FormJEPA — our Joint-Embedding Predictive Architecture world model over canonical forms — steers search toward the target behavior in latent space, while exact execution replay paired with an EARS — Easy Approach to Requirements Syntax — obligation gate makes the sole binary admission decision!"
+    },
+    {
+      "turn_index": 2,
+      "speaker": "Marcus",
+      "role": "Empirical Foil · African American English",
+      "group": "skeptic",
+      "color": "#F59E0B",
+      "start_sec": 102.844,
+      "end_sec": 129.964,
+      "text": "Hold right there, Priya — time for the outside-reviewer stress test! Joint-embedding world models without token decoders have a famous failure mode: representation collapse, where the network maps every single program onto one dead constant point so its prediction error looks like zero! Worse, if you train across Apple, AMD, ARM, and Windows machines at once, floating-point drift usually scrambles federated averaging. Did FormJEPA collapse?"
+    },
+    {
+      "turn_index": 3,
+      "speaker": "Kwame",
+      "role": "Distributed Systems Engineer · Nigerian English",
+      "group": "specialist",
+      "color": "#A78BFA",
+      "start_sec": 130.234,
+      "end_sec": 178.708,
+      "text": "Not by a hair, Marcus! Across four-node heterogeneous FedAvg — uniting Apple M5 Max at 0.950 joules IOReport reported_j with a 5,172.3x G0 compiled-lookup energy ratio, AMD Zen 5 at 3.007 joules RAPL reported_j with a 6,035.9x G0 lookup ratio, NVIDIA Jetson AGX Thor, and bare-metal Windows 11 — Variance-Invariance-Covariance Regularization, VICReg, plus an exponential moving-average target encoder held effective rank at 23.99 out of 24.0! On unseen holdout synthesis, FormJEPA steered 96 out of 96 tasks — 100.0 percent — to exact verified completion with zero false admissions!"
+    },
+    {
+      "turn_index": 4,
+      "speaker": "Cecily",
+      "role": "Lead Science Host · African American English",
+      "group": "host",
+      "color": "#14B8A6",
+      "start_sec": 178.978,
+      "end_sec": 200.416,
+      "text": "Five to six thousand times lower energy once recurring forms crystallize into G0 lookup tables! Now real production systems aren't isolated toy functions — they're polyglot repositories where Rust, Python, and C call each other across dozens of modules. Priya, how does RepoFormJepa scale up to full call graphs?"
+    },
+    {
+      "turn_index": 5,
+      "speaker": "Priya",
+      "role": "Science Documentary Host · South Asian English",
+      "group": "host",
+      "color": "#34D399",
+      "start_sec": 200.686,
+      "end_sec": 248.221,
+      "text": "RepoFormJepa lifts those canonical embeddings onto whole cross-language dependency graphs! Across 35 out of 35 polyglot Rust, Python, and C modules, cross-language interface embeddings match with less than ten to the minus twelve drift, backed by 1,208 out of 1,280 — 94.4 percent — G0 standard-library closure. And to test tight real-time feedback, a compiled RCE controller drives a 500 hertz closed-loop MuJoCo 4.0.1 actuator verification harness, holding 0.48 millimeter position error, 6.90 newtons of contact force, and 8,625 pascals of contact pressure!"
+    },
+    {
+      "turn_index": 6,
+      "speaker": "Marcus",
+      "role": "Empirical Foil · African American English",
+      "group": "skeptic",
+      "color": "#F59E0B",
+      "start_sec": 248.411,
+      "end_sec": 275.915,
+      "text": "Whoa — let me plant a bright orange guardrail right there for every listener! 0.48 millimeter error and 6.90 newtons at 500 hertz inside MuJoCo 4.0.1 is deterministic physics simulation-in-the-loop — NOT a physical robot arm bolted to a workbench with inline motor-rail current shunts! Priya, confirm how we classify that in the claim ledger so nobody mistakes simulated pascals for physical robot bench power!"
+    },
+    {
+      "turn_index": 7,
+      "speaker": "Priya",
+      "role": "Science Documentary Host · South Asian English",
+      "group": "host",
+      "color": "#34D399",
+      "start_sec": 276.185,
+      "end_sec": 300.994,
+      "text": "100 percent enforced, Marcus! MuJoCo 4.0.1 verifies 500 hertz closed-loop trajectory timing and EARS force-and-pressure safety envelopes in software simulation-in-the-loop, whereas physical actuator measured_j remains gated behind inline DC rail shunts on real hardware benches — never conflated, never extrapolated!"
+    },
+    {
+      "turn_index": 8,
+      "speaker": "Cecily",
+      "role": "Lead Science Host · African American English",
+      "group": "host",
+      "color": "#14B8A6",
+      "start_sec": 301.264,
+      "end_sec": 318.822,
+      "text": "That honesty is why outside auditors trust these tables. Now Kwame, take us across the Language Constellation and native code generation in rce commit 8efcd0b0 — because hitting 270 out of 270 grammars is a landmark!"
+    },
+    {
+      "turn_index": 9,
+      "speaker": "Kwame",
+      "role": "Distributed Systems Engineer · Nigerian English",
+      "group": "specialist",
+      "color": "#A78BFA",
+      "start_sec": 319.092,
+      "end_sec": 366.882,
+      "text": "Across our 12,117-language constellation, RCE now closes 270 out of 270 — 100.0 percent — of measured tree-sitter grammars! Every ingested program lowers through deeper algebraic optimizing and equivalence-checking tiers — including a Mercury High-Level Data Structure, HLDS, determinism-and-mode oracle lift — directly into our three-architecture native machine-code backend targeting ARM64, x86-64, and RISC-V RV64IM! And to prove real cryptographic protocol depth without external C crutches, pure-RCE modules now pass RFC 9180 Hybrid Public Key Encryption, HPKE, and RFC 9420 Messaging Layer Security, MLS!"
+    },
+    {
+      "turn_index": 10,
+      "speaker": "Marcus",
+      "role": "Empirical Foil · African American English",
+      "group": "skeptic",
+      "color": "#F59E0B",
+      "start_sec": 367.072,
+      "end_sec": 380.899,
+      "text": "Okay, software, compilers, and RFC cryptography are locked down — what happens when those patterns touch physical transistor mismatch rules and real FPGA silicon in Pattern-Lang commit 2628612?"
+    },
+    {
+      "turn_index": 11,
+      "speaker": "Kwame",
+      "role": "Distributed Systems Engineer · Nigerian English",
+      "group": "specialist",
+      "color": "#A78BFA",
+      "start_sec": 381.169,
+      "end_sec": 419.854,
+      "text": "Phases 65 through 68 of Pattern-Lang at commit 2628612 bridge silicon layout, mechanical tolerances, and live FPGA hardware! On the open-source SkyWater SKY130A 130-nanometer process design kit, Pattern-Lang closes Pelgrom analog mismatch sizing, parasitic RC extraction, PEX, design-rule checking, DRC, and layout-versus-schematic, LVS, verification; pairs that with 0.25 millimeter clearance peg-in-hole mechanical assembly; and verifies hardware-in-the-loop generation gen equals 27 live on the AMD Kria KV260 board!"
+    },
+    {
+      "turn_index": 12,
+      "speaker": "Cecily",
+      "role": "Lead Science Host · African American English",
+      "group": "host",
+      "color": "#14B8A6",
+      "start_sec": 420.124,
+      "end_sec": 461.964,
+      "text": "From stripping variable names into De Bruijn forms, holding 23.99 out of 24.0 non-collapse rank across four heterogeneous machines with 96 out of 96 holdout synthesis and zero false admissions, to 35 out of 35 RepoFormJepa modules, 500 hertz MuJoCo 4.0.1 simulation-in-the-loop verification, 270 out of 270 grammars with three-ISA native codegen, and SKY130A plus KV260 hardware-in-the-loop closure! Download this episode's signed WAI1 binary envelope from the Studio Deck, and stay tuned as we roll straight into Episode Nineteen!"
+    }
+  ],
+  "cards": [
+    {
+      "id": "ep18-form-jepa-constellation-270-card-00-0",
+      "at_sec": 2.63,
+      "end_sec": 50.003,
+      "turn_index": 0,
+      "speaker": "Cecily",
+      "kind": "study",
+      "badge": "RCE @ 8efcd0b0",
+      "title": "FormJEPA & Canonical Name-Free Program Forms",
+      "detail": "Strips surface identifiers into positional De Bruijn form + deterministic probe traces before latent steering and replay-gated admission.",
+      "href": "/papers/rce-form-jepa/"
+    },
+    {
+      "id": "ep18-form-jepa-constellation-270-card-02-0",
+      "at_sec": 103.644,
+      "end_sec": 129.964,
+      "turn_index": 2,
+      "speaker": "Marcus",
+      "kind": "falsifier",
+      "badge": "23.99 / 24.0 RANK",
+      "title": "Non-Collapse Audit Across 4 Heterogeneous Nodes",
+      "detail": "VICReg + EMA target encoder holds 23.99/24.0 effective rank across M5 Max, Zen 5, Jetson AGX Thor, and Windows 11 with 96/96 holdout synthesis and 0 false admissions.",
+      "href": "/papers/rce-form-jepa/"
+    },
+    {
+      "id": "ep18-form-jepa-constellation-270-card-03-0",
+      "at_sec": 131.034,
+      "end_sec": 178.708,
+      "turn_index": 3,
+      "speaker": "Kwame",
+      "kind": "receipt",
+      "badge": "5,172x – 6,036x G0",
+      "title": "4-Node FedAvg Energy & Holdout Receipts",
+      "detail": "M5 Max: 0.950 J IOReport (5,172.3x G0 ratio); AMD Zen 5: 3.007 J RAPL (6,035.9x G0 ratio); 96/96 (100.0%) holdout synthesis, 0 false commits.",
+      "href": "https://github.com/openIE-dev/rce/commit/8efcd0b0"
+    },
+    {
+      "id": "ep18-form-jepa-constellation-270-card-05-0",
+      "at_sec": 201.486,
+      "end_sec": 248.221,
+      "turn_index": 5,
+      "speaker": "Priya",
+      "kind": "receipt",
+      "badge": "35/35 · 500 Hz",
+      "title": "RepoFormJepa Polyglot Graph & MuJoCo 4.0.1 Loop",
+      "detail": "35/35 Rust/Python/C modules (<10^-12 drift), 1,208/1,280 (94.4%) G0 stdlib closure, and 500 Hz MuJoCo 4.0.1 SIL (0.48 mm, 6.90 N, 8,625 Pa).",
+      "href": "/papers/rce/"
+    },
+    {
+      "id": "ep18-form-jepa-constellation-270-card-06-0",
+      "at_sec": 249.211,
+      "end_sec": 275.915,
+      "turn_index": 6,
+      "speaker": "Marcus",
+      "kind": "falsifier",
+      "badge": "SIL != BENCH RAIL",
+      "title": "Simulation-in-the-Loop vs. Physical Actuator Shunt Guardrail",
+      "detail": "MuJoCo 4.0.1 proves 500 Hz closed-loop control & EARS force/pressure bounds in simulation; physical motor-rail measured_j requires inline DC shunts on hardware.",
+      "href": "/papers/gates/"
+    },
+    {
+      "id": "ep18-form-jepa-constellation-270-card-09-0",
+      "at_sec": 319.892,
+      "end_sec": 366.882,
+      "turn_index": 9,
+      "speaker": "Kwame",
+      "kind": "study",
+      "badge": "270/270 · 3-ISA",
+      "title": "270/270 Grammars, ARM64/x86-64/RV64IM & RFC 9180/9420",
+      "detail": "100.0% measured tree-sitter grammar closure across the 12,117-language constellation, Mercury HLDS-oracle lift, 3-ISA native codegen, and pure-RCE HPKE + MLS.",
+      "href": "/papers/rce-compile/"
+    },
+    {
+      "id": "ep18-form-jepa-constellation-270-card-11-0",
+      "at_sec": 381.969,
+      "end_sec": 419.854,
+      "turn_index": 11,
+      "speaker": "Kwame",
+      "kind": "receipt",
+      "badge": "SKY130A · KV260 gen=27",
+      "title": "Pattern-Lang Phases 65–68 (@ 2628612)",
+      "detail": "SKY130A Pelgrom mismatch, PEX, DRC, and LVS closure + 0.25 mm peg-in-hole mechanical fit + live AMD Kria KV260 HIL gen=27 receipt.",
+      "href": "/living/compiled-agency/"
+    },
+    {
+      "id": "ep18-form-jepa-constellation-270-card-12-0",
+      "at_sec": 420.924,
+      "end_sec": 461.964,
+      "turn_index": 12,
+      "speaker": "Cecily",
+      "kind": "ecosystem",
+      "badge": "WAI1 · BLAKE3",
+      "title": "Ep 18 Signed WAI1 Envelope & Transcript",
+      "detail": "Download byte-conforming WAI1 container with RFC 8878 Zstandard transcript, cards, and Ed25519 Merkle proof.",
+      "href": "/media/radio/wai/ep18-form-jepa-constellation-270.wai"
+    }
+  ],
+  "commons_citation_url": "https://scholar.askdavidc.ai/idea?id=5ab0807f811500cb"
+}

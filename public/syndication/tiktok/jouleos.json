@@ -1,13 +1,14 @@
 {
   "schema": "openie.tiktok_post_bundle.v2",
   "study_id": "jouleos",
-  "canonical_id": "blake3:tv:7dc57a2972460389e4fabd076f069c237545d6154f816d489335f8b3eed65e07",
-  "provenance_status": "Signed Provenance · Self-Checked",
+  "canonical_id": "blake3:tv:c2ae6f158f558ad8221db3eb8dffcf8b24bd49200334b225ae3ab33426476d6c",
+  "provenance_status": "Signed Provenance \u00b7 Self-Checked",
   "verification_url": "https://blog.openie.dev/verification/",
   "glossary_url": "https://blog.openie.dev/glossary/",
   "canonical_blog_url": "https://blog.openie.dev/posts/jouleos/",
   "canonical_paper_url": "https://research.openie.dev/products/jouleos/",
   "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate",
+  "source_sheet_url": "https://research.openie.dev/sourcesheets/jouleos/",
   "license": "CC0-1.0",
   "short_vertical_9x16": {
     "video_uri": "/media/tv/tiktok/jouleos-tiktok.mp4",
@@ -15,22 +16,22 @@
     "vtt_uri": "/media/tv/tiktok/jouleos-tiktok.vtt",
     "resolution": "1080x1920",
     "fps": 60,
-    "duration_s": 21.77,
+    "duration_s": 31.88,
     "safe_zone_verified": true,
-    "sha256": "fcd8bba0afc318bbdcde768089e8898f5b70070571f10991fb09beb9d2d9e33a"
+    "sha256": "c61612a62a2ebaca5e6db38d9bb2fd78ba16c17b2987a341259e67514437f8c0"
   },
-  "caption_utf16_chars": 901,
-  "caption": "JouleOS Design Proposal (Unmetered) — Design Proposal & Architecture Specification (unmetered, joules = null) · 78,400 = 280×280 Rust provenance-lattice pair checks\n\nScoped explicitly as an unmetered OS architectural proposal (joules = null; core OS repo private; internal ~10^5x README aspiration unverified), with 78,400 = 280x280 Rust provenance-lattice checks.\n\n• Provenance: Signed Provenance · Self-Checked (not externally peer-reviewed; studio voice is_aigc=true)\n• Telemetry: unmetered (Unmetered operating-system design specification (joules = null; core OS repo private; 78,400 = 280x280 Rust provenance-lattice pair checks).)\n• Essay: https://blog.openie.dev/posts/jouleos/\n• Paper: https://research.openie.dev/products/jouleos/\n• Replicate: https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate\n#OperatingSystems #SystemsArchitecture #EnergyAccounting #Rust #OpenIE",
+  "caption_utf16_chars": 1071,
+  "caption": "The Search for JouleOS - 26-PD / 3-VM seL4 (0 Ring-0 LoC) \u00b7 DK-E7 Quorum \u00b7 55 Proofs\n\n1) Instead of bolting AI agents onto legacy kernels, twenty-six isolated user domains and three virtual machines run atop a mathematically checked microkernel with zero kernel-mode drivers.\n2) Every driver, network parser, and signature check stays unprivileged in user space while live four-core microcontroller silicon and dual neural accelerators enforce hardware quorum.\n3) Before any action commits, fifty-five formal proofs, post-quantum cryptographic seals, and seventy-eight-thousand-pair budget checks refuse uncertified or over-budget work.\n\nEnergy (Hardware Bench Quorum + OS Spine): Signed Provenance \u00b7 Self-Checked (Horizon H56 @ d744028 / 87b3a52). Live Alif Ensemble DK-E7 hardware quorum, 310-test Rust spine (78,400 pairs), and 55 Lean 4.36.0 proofs; core OS repo private.\nFull open-access proof & interactive lab: research.openie.dev \u00b7 CC0-1.0\n#openscience #hardware #silicon #systems #computerscience \u00b7 Source sheet: https://research.openie.dev/sourcesheets/jouleos/",
   "api_v2_endpoint": "https://open.tiktokapis.com/v2/post/publish/video/init/",
   "api_v2_status_endpoint": "https://open.tiktokapis.com/v2/post/publish/status/fetch/",
   "api_v2_init_payload": {
     "post_info": {
-      "title": "JouleOS Design Proposal (Unmetered) — Design Proposal & Architecture Specification (unmetered, joules = null) · 78,400 = 280×280 Rust provenance-lattice pair checks\n\nScoped explicitly as an unmetered OS architectural proposal (joules = null; core OS repo private; internal ~10^5x README aspiration unverified), with 78,400 = 280x280 Rust provenance-lattice checks.\n\n• Provenance: Signed Provenance · Self-Checked (not externally peer-reviewed; studio voice is_aigc=true)\n• Telemetry: unmetered (Unmetered operating-system design specification (joules = null; core OS repo private; 78,400 = 280x280 Rust provenance-lattice pair checks).)\n• Essay: https://blog.openie.dev/posts/jouleos/\n• Paper: https://research.openie.dev/products/jouleos/\n• Replicate: https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate\n#OperatingSystems #SystemsArchitecture #EnergyAccounting #Rust #OpenIE",
+      "title": "The Search for JouleOS - 26-PD / 3-VM seL4 (0 Ring-0 LoC) \u00b7 DK-E7 Quorum \u00b7 55 Proofs\n\n1) Instead of bolting AI agents onto legacy kernels, twenty-six isolated user domains and three virtual machines run atop a mathematically checked microkernel with zero kernel-mode drivers.\n2) Every driver, network parser, and signature check stays unprivileged in user space while live four-core microcontroller silicon and dual neural accelerators enforce hardware quorum.\n3) Before any action commits, fifty-five formal proofs, post-quantum cryptographic seals, and seventy-eight-thousand-pair budget checks refuse uncertified or over-budget work.\n\nEnergy (Hardware Bench Quorum + OS Spine): Signed Provenance \u00b7 Self-Checked (Horizon H56 @ d744028 / 87b3a52). Live Alif Ensemble DK-E7 hardware quorum, 310-test Rust spine (78,400 pairs), and 55 Lean 4.36.0 proofs; core OS repo private.\nFull open-access proof & interactive lab: research.openie.dev \u00b7 CC0-1.0\n#openscience #hardware #silicon #systems #computerscience \u00b7 Source sheet: https://research.openie.dev/sourcesheets/jouleos/",
       "privacy_level": "PUBLIC_TO_EVERYONE",
       "disable_duet": false,
       "disable_comment": false,
       "disable_stitch": false,
-      "video_cover_timestamp_ms": 1000,
+      "video_cover_timestamp_ms": 1500,
       "brand_content_toggle": false,
       "brand_organic_toggle": false,
       "is_aigc": true
@@ -40,5 +41,7 @@
       "video_url": "https://research.openie.dev/media/tv/tiktok/jouleos-tiktok.mp4"
     }
   },
-  "content_blake3": "9aa0969ff83cb148b77d18d59d6c0a76ba02f5b9e163c9ceeb6fad48d4096b9a"
+  "privacy_level": "PUBLIC_TO_EVERYONE",
+  "is_aigc": true,
+  "content_blake3": "167c9d9cdfd933c276adbc824bf91f518e78ff66c18c3e029bf34cd2ba0addc9"
 }

@@ -340,10 +340,10 @@
       "href": "/products/jouleos/"
     }
   ],
-  "canonical_id": "art:radio:ep06-lut6-metabolic-jouleos:2de52a49186572fe",
+  "canonical_id": "art:radio:ep06-lut6-metabolic-jouleos:4b12daa87c43c3bd",
   "wai_envelope_url": "/media/radio/wai/ep06-lut6-metabolic-jouleos.wai",
-  "wai_content_blake3": "3570d730d90c1548f3f2565bf558d3c95bb7d535f80d58d7bbdf685e87fb2445",
-  "wai_sha256": "7bb7a82da89d661f5d0fd8a934d48f92ce047ccae8f50b09cbd18e9c852785d9",
-  "wai_byte_length": 5217,
+  "wai_content_blake3": "692904b7c2e7a3e89fdf191d93a03cc0c9b46f904c456f1aef32eaf188405686",
+  "wai_sha256": "50c88427b991e0e9d4aa5e4e9181130c36c8bb1aac10fd2ad053e4820c45a9e4",
+  "wai_byte_length": 5221,
   "commons_citation_url": "https://scholar.askdavidc.ai/idea?id=cf468e5a90065590"
 }

@@ -384,10 +384,10 @@
       "href": "https://clinicaltrials.gov/study/NCT04253587"
     }
   ],
-  "canonical_id": "art:radio:ep01-global-literature-radar:ab5e02382ef8f2b5",
+  "canonical_id": "art:radio:ep01-global-literature-radar:dbcc539d159a7af6",
   "wai_envelope_url": "/media/radio/wai/ep01-global-literature-radar.wai",
-  "wai_content_blake3": "31dc5fe1b419174360e01d10f6eec9f9efc52823b7e64d2c1fd3b75792daf3bd",
-  "wai_sha256": "5d36430c504b329847d97f71441b6168eb78a4ffa8bcedb2cfa85a386b8d971a",
-  "wai_byte_length": 5995,
+  "wai_content_blake3": "7a26459b3a78f8676763e9e0f38fd6391ea1f5da0e053b800f90ce4f59eb83d7",
+  "wai_sha256": "2c7c55dd80095ce8339c6924c33e0632eb2070fd919eb7847e504d52b157cd6d",
+  "wai_byte_length": 5994,
   "commons_citation_url": "https://scholar.askdavidc.ai/idea?id=ed9aa0eee5fcb368"
 }

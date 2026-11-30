@@ -1,0 +1,55 @@
+WEBVTT
+Kind: captions
+Language: en
+
+1
+00:00:01.830 --> 00:00:50.003
+<v Cecily>Welcome to Episode Eighteen of OpenIE Research Radio! I'm Cecily, joined around our four-chair studio table by empirical skeptic Marcus, science documentary host Priya, and distributed systems engineer Kwame. Full studio disclosure up front: all four of us are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 neural speech and grounded strictly in verified repository commits and bench receipts. Let's start in plain everyday words, zero acronyms: suppose two short computer functions calculate the exact same shopping total, except one calls its inputs price and tax while the other calls them alpha and beta with the addition flipped around. Why did that tiny spelling change fool giant code models for years?
+
+2
+00:00:50.273 --> 00:01:42.654
+<v Priya>Because token-predicting models read computer programs like English prose, Cecily! They memorize variable spellings, comments, and whitespace instead of the underlying state machine. In openIE-dev/rce at commit 8efcd0b0, we strip every local variable name into positional De Bruijn canonical form — numbering inputs strictly by where they are bound — and attach deterministic input-output probe traces. On top of that clean geometry, FormJEPA — our Joint-Embedding Predictive Architecture world model over canonical forms — steers search toward the target behavior in latent space, while exact execution replay paired with an EARS — Easy Approach to Requirements Syntax — obligation gate makes the sole binary admission decision!
+
+3
+00:01:42.844 --> 00:02:09.964
+<v Marcus>Hold right there, Priya — time for the outside-reviewer stress test! Joint-embedding world models without token decoders have a famous failure mode: representation collapse, where the network maps every single program onto one dead constant point so its prediction error looks like zero! Worse, if you train across Apple, AMD, ARM, and Windows machines at once, floating-point drift usually scrambles federated averaging. Did FormJEPA collapse?
+
+4
+00:02:10.234 --> 00:02:58.708
+<v Kwame>Not by a hair, Marcus! Across four-node heterogeneous FedAvg — uniting Apple M5 Max at 0.950 joules IOReport reported_j with a 5,172.3x G0 compiled-lookup energy ratio, AMD Zen 5 at 3.007 joules RAPL reported_j with a 6,035.9x G0 lookup ratio, NVIDIA Jetson AGX Thor, and bare-metal Windows 11 — Variance-Invariance-Covariance Regularization, VICReg, plus an exponential moving-average target encoder held effective rank at 23.99 out of 24.0! On unseen holdout synthesis, FormJEPA steered 96 out of 96 tasks — 100.0 percent — to exact verified completion with zero false admissions!
+
+5
+00:02:58.978 --> 00:03:20.416
+<v Cecily>Five to six thousand times lower energy once recurring forms crystallize into G0 lookup tables! Now real production systems aren't isolated toy functions — they're polyglot repositories where Rust, Python, and C call each other across dozens of modules. Priya, how does RepoFormJepa scale up to full call graphs?
+
+6
+00:03:20.686 --> 00:04:08.221
+<v Priya>RepoFormJepa lifts those canonical embeddings onto whole cross-language dependency graphs! Across 35 out of 35 polyglot Rust, Python, and C modules, cross-language interface embeddings match with less than ten to the minus twelve drift, backed by 1,208 out of 1,280 — 94.4 percent — G0 standard-library closure. And to test tight real-time feedback, a compiled RCE controller drives a 500 hertz closed-loop MuJoCo 4.0.1 actuator verification harness, holding 0.48 millimeter position error, 6.90 newtons of contact force, and 8,625 pascals of contact pressure!
+
+7
+00:04:08.411 --> 00:04:35.915
+<v Marcus>Whoa — let me plant a bright orange guardrail right there for every listener! 0.48 millimeter error and 6.90 newtons at 500 hertz inside MuJoCo 4.0.1 is deterministic physics simulation-in-the-loop — NOT a physical robot arm bolted to a workbench with inline motor-rail current shunts! Priya, confirm how we classify that in the claim ledger so nobody mistakes simulated pascals for physical robot bench power!
+
+8
+00:04:36.185 --> 00:05:00.994
+<v Priya>100 percent enforced, Marcus! MuJoCo 4.0.1 verifies 500 hertz closed-loop trajectory timing and EARS force-and-pressure safety envelopes in software simulation-in-the-loop, whereas physical actuator measured_j remains gated behind inline DC rail shunts on real hardware benches — never conflated, never extrapolated!
+
+9
+00:05:01.264 --> 00:05:18.822
+<v Cecily>That honesty is why outside auditors trust these tables. Now Kwame, take us across the Language Constellation and native code generation in rce commit 8efcd0b0 — because hitting 270 out of 270 grammars is a landmark!
+
+10
+00:05:19.092 --> 00:06:06.882
+<v Kwame>Across our 12,117-language constellation, RCE now closes 270 out of 270 — 100.0 percent — of measured tree-sitter grammars! Every ingested program lowers through deeper algebraic optimizing and equivalence-checking tiers — including a Mercury High-Level Data Structure, HLDS, determinism-and-mode oracle lift — directly into our three-architecture native machine-code backend targeting ARM64, x86-64, and RISC-V RV64IM! And to prove real cryptographic protocol depth without external C crutches, pure-RCE modules now pass RFC 9180 Hybrid Public Key Encryption, HPKE, and RFC 9420 Messaging Layer Security, MLS!
+
+11
+00:06:07.072 --> 00:06:20.899
+<v Marcus>Okay, software, compilers, and RFC cryptography are locked down — what happens when those patterns touch physical transistor mismatch rules and real FPGA silicon in Pattern-Lang commit 2628612?
+
+12
+00:06:21.169 --> 00:06:59.854
+<v Kwame>Phases 65 through 68 of Pattern-Lang at commit 2628612 bridge silicon layout, mechanical tolerances, and live FPGA hardware! On the open-source SkyWater SKY130A 130-nanometer process design kit, Pattern-Lang closes Pelgrom analog mismatch sizing, parasitic RC extraction, PEX, design-rule checking, DRC, and layout-versus-schematic, LVS, verification; pairs that with 0.25 millimeter clearance peg-in-hole mechanical assembly; and verifies hardware-in-the-loop generation gen equals 27 live on the AMD Kria KV260 board!
+
+13
+00:07:00.124 --> 00:07:41.964
+<v Cecily>From stripping variable names into De Bruijn forms, holding 23.99 out of 24.0 non-collapse rank across four heterogeneous machines with 96 out of 96 holdout synthesis and zero false admissions, to 35 out of 35 RepoFormJepa modules, 500 hertz MuJoCo 4.0.1 simulation-in-the-loop verification, 270 out of 270 grammars with three-ISA native codegen, and SKY130A plus KV260 hardware-in-the-loop closure! Download this episode's signed WAI1 binary envelope from the Studio Deck, and stay tuned as we roll straight into Episode Nineteen!

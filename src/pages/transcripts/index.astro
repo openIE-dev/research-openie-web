@@ -7,8 +7,8 @@ const radioItems = (planetaryEasyRead.radio_episodes || []) as any[];
 ---
 
 <Layout
-  title="Deafblind Braille-Friendly Plain HTML Transcripts (29 TV + 17 Radio)"
-  description="Linear, zero-table semantic HTML transcripts with Easy Read openings, Mulberry and Tawasol AAC core words, speaker labels, and importance-ranked non-speech sound cues for all 29 Research TV studies and 17 Research Radio episodes."
+  title={`Deafblind Braille-Friendly Plain HTML Transcripts (${tvItems.length} TV + ${radioItems.length} Radio)`}
+  description={`Linear, zero-table semantic HTML transcripts with Easy Read openings, Mulberry and Tawasol AAC core words, speaker labels, and importance-ranked non-speech sound cues for all ${tvItems.length} Research TV studies and ${radioItems.length} Research Radio episodes.`}
 >
   <article class="max-w-4xl mx-auto px-5 md:px-10 pt-10 pb-24">
     <p class="section-label mb-3">Deafblind &amp; Screen-Reader Linear HTML Standard · /transcripts/</p>

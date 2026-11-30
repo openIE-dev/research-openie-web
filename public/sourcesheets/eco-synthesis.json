@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary.sourcesheet.v1",
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-26T19:35:00Z",
+  "generated_at": "2026-11-29T21:30:00Z",
   "study_slug": "eco-synthesis",
   "title": "Route First, Generate Last: The Synthesis Cascade",
   "short_title": "Route First, Generate Last",
@@ -2672,8 +2672,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "767dede4e30ee77b8bd29447d376bf2ca948195fc345af7d459bd4fd9c90d2f2",
-    "ed25519_signature": "a0d40c583657e752081bd1fb655a4d54882335c023dd8d4bde000f310583b6427d7bac02b60d029efe171e4c12aea9708e789dab89d95dd14785336ea339eb0f",
+    "blake3_hex": "982589c079d61d130f86c9cfe352412f3f3c1cbef2d8c7af98e925e64717fee8",
+    "ed25519_signature": "59a9433ac13d0cf6ac5c9dcb9d5d6ef459b07bfb8f57209f3b13184eb66a0984aca804da25981096a99ac6c01e8dc449a7de7553280b0df800e065f4447f4508",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

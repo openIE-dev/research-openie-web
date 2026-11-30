@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary.sourcesheet.v1",
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-26T19:35:00Z",
+  "generated_at": "2026-11-29T21:30:00Z",
   "study_slug": "ai-coding-market",
   "title": "The Promised Trillion Dollar AI-Coding Market",
   "short_title": "The Promised Trillion Dollar AI-Coding Market",
@@ -2634,8 +2634,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "53b421fc9261d325f708d79f80a12fb21e0ac57f44a087c4a83a153d15e46595",
-    "ed25519_signature": "23151328e2129419fcc95882c37bd6a56fc9b29058b8fe274d76fdf18f2d408e3ef2c89d429edff44b8f293151ad3c0b757becf3194ba8f5d7d57f94dc722b09",
+    "blake3_hex": "f18acb95e05f15ac8b81f89791808e29ec542e4527aa1ec13a0aada88a429478",
+    "ed25519_signature": "df7f3893f2a524e6b93dff1576621b1f007b7f09b84872e284df8825a365c9d02c54ebb0e6735175f9d2d87894392e9b28522f8703542de467e47aa420a73804",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

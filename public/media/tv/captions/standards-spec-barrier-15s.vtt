@@ -1,0 +1,26 @@
+WEBVTT
+NOTE OpenIE Research TV v3.0 — standards-spec-barrier (15s) Narrator Samayra
+
+1
+00:00:00.240 --> 00:00:03.901
+First, shared-context AI tests miss 199 of 200 bugs,
+
+2
+00:00:03.901 --> 00:00:12.489
+whereas isolating specifications behind a mutant-killing gate drops escapes to zero and cuts chip energy forty-five times.
+
+3
+00:00:12.649 --> 00:00:18.588
+Second, clean-room safety rules map straight onto open industry standards—compact signed binary receipts,
+
+4
+00:00:18.588 --> 00:00:25.094
+sub-microsecond zero-copy buffers, telemetry guards, and verified hardware compilers—with zero proprietary lock-in.
+
+5
+00:00:25.254 --> 00:00:33.508
+Third, an eighteen-hundred-eighty-two-byte standalone WebAssembly gate enforces all four security invariants in one microsecond and under one millijoule,
+
+6
+00:00:33.508 --> 00:00:37.177
+while showing instruction counts diverge tenfold from memory energy.

@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "title": "OpenIE Research TV — 9:16 Snackable Vertical Editions",
-  "study_count": 29,
+  "study_count": 31,
   "resolution": "1080x1920",
   "aspect_ratio": "9:16",
   "fps": 60,
@@ -12,8 +12,8 @@
     "y_min": 164,
     "y_max": 1485
   },
-  "total_bytes": 106516981,
-  "total_mb": 101.58,
+  "total_bytes": 124207058,
+  "total_mb": 118.45,
   "studies": [
     {
       "id": "from-ephemeral-inference-to-compiled-agency",
@@ -57,6 +57,92 @@
         }
       },
       "source_sheet_url": "/sourcesheets/from-ephemeral-inference-to-compiled-agency/"
+    },
+    {
+      "id": "rce-form-jepa",
+      "short_title": "FormJEPA: Canonical Program World Models & 500 Hz Robot Verification",
+      "title": "FormJEPA: Non-Collapse Canonical Program World Models, Federated Training, and Closed-Loop Actuator Verification",
+      "category": "Reality Code Engine",
+      "paper_url": "/papers/rce-form-jepa/",
+      "narrator_name": "Ananya",
+      "video_url": "/media/tv/tiktok/rce-form-jepa-tiktok.mp4",
+      "poster_url": "/media/tv/tiktok/rce-form-jepa-tiktok.jpg",
+      "vtt_url": "/media/tv/tiktok/rce-form-jepa-tiktok.vtt",
+      "duration_s": 33.08,
+      "bytes": 5734001,
+      "sha256": "4f8e16db81aaca13bba8ecf8d34e9e5466c7eb91ab44d47be2724eb1fee68c43",
+      "blake3": "753d5ee4d3d6e85e041c847fdc1df5963591cff0895d36ea20bb422318910356",
+      "hook_headline": "FormJEPA: Canonical Program World Models & 500 Hz Robot Verification · 23.99/24 Rank · 96/96 Verified · 0.48 mm @ 500 Hz (@ 8efcd0b0)",
+      "headline_metric": "23.99/24 Rank · 96/96 Verified · 0.48 mm @ 500 Hz (@ 8efcd0b0)",
+      "plain_bullets": [
+        "Ordinary code models waste capacity guessing variable names and punctuation, whereas canonical positional structure maps equivalent Rust, Python, and C code to the exact same point.",
+        "Across four federated machines, variance-preserving world models keep nearly full twenty-four-dimensional rank and synthesize all ninety-six unseen programs with zero escaped bugs and five-thousand-fold lookup savings.",
+        "Checked programs run ninety-four point four percent of standard library operations directly in memory and guide a five-hundred-hertz simulated robotic actuator within half a millimeter."
+      ],
+      "energy_tier": "On-Chip Counters (IOReport & RAPL)",
+      "energy_disclosure": "Signed Provenance · Self-Checked (@ 8efcd0b0). Apple M5 Max and AMD Zen 5 on-chip counters kept strictly orthogonal to shunts and estimates; MuJoCo 4.0.1 is simulation-in-the-loop, not physical robot bench power.",
+      "tiktok_caption": "FormJEPA: Canonical Program World Models & 500 Hz Robot Verification - 23.99/24 Rank · 96/96 Verified · 0.48 mm @ 500 Hz (@ 8efcd0b0)\n\n1) Ordinary code models waste capacity guessing variable names and punctuation, whereas canonical positional structure maps equivalent Rust, Python, and C code to the exact same point.\n2) Across four federated machines, variance-preserving world models keep nearly full twenty-four-dimensional rank and synthesize all ninety-six unseen programs with zero escaped bugs and five-thousand-fold lookup savings.\n3) Checked programs run ninety-four point four percent of standard library operations directly in memory and guide a five-hundred-hertz simulated robotic actuator within half a millimeter.\n\nEnergy (On-Chip Counters (IOReport & RAPL)): Signed Provenance · Self-Checked (@ 8efcd0b0). Apple M5 Max and AMD Zen 5 on-chip counters kept strictly orthogonal to shunts and estimates; MuJoCo 4.0.1 is simulation-in-the-loop, not physical robot bench power.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai · Source sheet: https://research.openie.dev/sourcesheets/rce-form-jepa/",
+      "tiktok_api_v2_init_payload": {
+        "post_info": {
+          "title": "FormJEPA: Canonical Program World Models & 500 Hz Robot Verification - 23.99/24 Rank · 96/96 Verified · 0.48 mm @ 500 Hz (@ 8efcd0b0)\n\n1) Ordinary code models waste capacity guessing variable names and punctuation, whereas canonical positional structure maps equivalent Rust, Python, and C code to the exact same point.\n2) Across four federated machines, variance-preserving world models keep nearly full twenty-four-dimensional rank and synthesize all ninety-six unseen programs with zero escaped bugs and five-thousand-fold lookup savings.\n3) Checked programs run ninety-four point four percent of standard library operations directly in memory and guide a five-hundred-hertz simulated robotic actuator within half a millimeter.\n\nEnergy (On-Chip Counters (IOReport & RAPL)): Signed Provenance · Self-Checked (@ 8efcd0b0). Apple M5 Max and AMD Zen 5 on-chip counters kept strictly orthogonal to shunts and estimates; MuJoCo 4.0.1 is simulation-in-the-loop, not physical robot bench power.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai · Source sheet: https://research.openie.dev/sourcesheets/rce-form-jepa/",
+          "privacy_level": "PUBLIC_TO_EVERYONE",
+          "disable_duet": false,
+          "disable_comment": false,
+          "disable_stitch": false,
+          "video_cover_timestamp_ms": 1500,
+          "brand_content_toggle": false,
+          "brand_organic_toggle": false,
+          "is_aigc": true
+        },
+        "source_info": {
+          "source": "PULL_FROM_URL",
+          "video_url": "https://research.openie.dev/media/tv/tiktok/rce-form-jepa-tiktok.mp4"
+        }
+      },
+      "source_sheet_url": "/sourcesheets/rce-form-jepa/"
+    },
+    {
+      "id": "standards-spec-barrier",
+      "short_title": "Drop-In Standards & The Spec-Fidelity Barrier",
+      "title": "From Clean-Room Proofs to Drop-In Standards: Spec-Fidelity Barriers and Sub-Millijoule Wasmtime Gates",
+      "category": "Foundations & Thermodynamics",
+      "paper_url": "/standards/",
+      "narrator_name": "Samayra",
+      "video_url": "/media/tv/tiktok/standards-spec-barrier-tiktok.mp4",
+      "poster_url": "/media/tv/tiktok/standards-spec-barrier-tiktok.jpg",
+      "vtt_url": "/media/tv/tiktok/standards-spec-barrier-tiktok.vtt",
+      "duration_s": 37.6,
+      "bytes": 5903489,
+      "sha256": "2f79a3f0a3cf90dc71913b2ef5f0955c026587ab08a4191543fb109c0614ed78",
+      "blake3": "a648d480d15161d89e8fa9cd66003c0f417796eb1dc4efdde3ff6de1b42a10df",
+      "hook_headline": "Drop-In Standards & The Spec-Fidelity Barrier · 199/200 -> 0/200 Escapes · 45.22× Cut · 777.8 µJ Wasm Gate",
+      "headline_metric": "199/200 -> 0/200 Escapes · 45.22× Cut · 777.8 µJ Wasm Gate",
+      "plain_bullets": [
+        "Shared-context AI tests miss 199 of 200 bugs, whereas isolating specifications behind a mutant-killing gate drops escapes to zero and cuts chip energy forty-five times.",
+        "Clean-room safety rules map straight onto open industry standards—compact signed binary receipts, sub-microsecond zero-copy buffers, telemetry guards, and verified hardware compilers—with zero proprietary lock-in.",
+        "An eighteen-hundred-eighty-two-byte standalone WebAssembly gate enforces all four security invariants in one microsecond and under one millijoule, while showing instruction counts diverge tenfold from memory energy."
+      ],
+      "energy_tier": "On-Chip Counters (AMD Zen 5 RAPL)",
+      "energy_disclosure": "Signed Provenance · Self-Checked (@ 33d0ddce). AMD Zen 5 Linux on-chip counters kept strictly orthogonal to physical board shunts, analytical estimates, and unmetered proofs.",
+      "tiktok_caption": "Drop-In Standards & The Spec-Fidelity Barrier - 199/200 -> 0/200 Escapes · 45.22× Cut · 777.8 µJ Wasm Gate\n\n1) Shared-context AI tests miss 199 of 200 bugs, whereas isolating specifications behind a mutant-killing gate drops escapes to zero and cuts chip energy forty-five times.\n2) Clean-room safety rules map straight onto open industry standards - compact signed binary receipts, sub-microsecond zero-copy buffers, telemetry guards, and verified hardware compilers - with zero proprietary lock-in.\n3) An eighteen-hundred-eighty-two-byte standalone WebAssembly gate enforces all four security invariants in one microsecond and under one millijoule, while showing instruction counts diverge tenfold from memory energy.\n\nEnergy (On-Chip Counters (AMD Zen 5 RAPL)): Signed Provenance · Self-Checked (@ 33d0ddce). AMD Zen 5 Linux on-chip counters kept strictly orthogonal to physical board shunts, analytical estimates, and unmetered proofs.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #physics #thermodynamics #ai #computerscience · Source sheet: https://research.openie.dev/sourcesheets/standards-spec-barrier/",
+      "tiktok_api_v2_init_payload": {
+        "post_info": {
+          "title": "Drop-In Standards & The Spec-Fidelity Barrier - 199/200 -> 0/200 Escapes · 45.22× Cut · 777.8 µJ Wasm Gate\n\n1) Shared-context AI tests miss 199 of 200 bugs, whereas isolating specifications behind a mutant-killing gate drops escapes to zero and cuts chip energy forty-five times.\n2) Clean-room safety rules map straight onto open industry standards - compact signed binary receipts, sub-microsecond zero-copy buffers, telemetry guards, and verified hardware compilers - with zero proprietary lock-in.\n3) An eighteen-hundred-eighty-two-byte standalone WebAssembly gate enforces all four security invariants in one microsecond and under one millijoule, while showing instruction counts diverge tenfold from memory energy.\n\nEnergy (On-Chip Counters (AMD Zen 5 RAPL)): Signed Provenance · Self-Checked (@ 33d0ddce). AMD Zen 5 Linux on-chip counters kept strictly orthogonal to physical board shunts, analytical estimates, and unmetered proofs.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #physics #thermodynamics #ai #computerscience · Source sheet: https://research.openie.dev/sourcesheets/standards-spec-barrier/",
+          "privacy_level": "PUBLIC_TO_EVERYONE",
+          "disable_duet": false,
+          "disable_comment": false,
+          "disable_stitch": false,
+          "video_cover_timestamp_ms": 1500,
+          "brand_content_toggle": false,
+          "brand_organic_toggle": false,
+          "is_aigc": true
+        },
+        "source_info": {
+          "source": "PULL_FROM_URL",
+          "video_url": "https://research.openie.dev/media/tv/tiktok/standards-spec-barrier-tiktok.mp4"
+        }
+      },
+      "source_sheet_url": "/sourcesheets/standards-spec-barrier/"
     },
     {
       "id": "agency",
@@ -308,28 +394,31 @@
       "video_url": "/media/tv/tiktok/lut-adapt-tiktok.mp4",
       "poster_url": "/media/tv/tiktok/lut-adapt-tiktok.jpg",
       "vtt_url": "/media/tv/tiktok/lut-adapt-tiktok.vtt",
-      "duration_s": 22.53,
-      "bytes": 3605386,
-      "sha256": "bc47616e18c3ef4c7578f32c873792fe79f0cbc171843f923cd9a3203939524c",
-      "blake3": "de5111408b9913b8fdf08351a7ef17442707947fbebef06b6d8c88c9a4b96af4",
-      "hook_headline": "Downward Lookup Compilation · 970 MB Active RAM · 91.7% Verified · 0% Broken",
-      "headline_metric": "970 MB Active RAM · 91.7% Verified · 0% Broken",
+      "duration_s": 31.88,
+      "bytes": 5777296,
+      "sha256": "288997dadcbd5b5a65c56c866c0afe852ab57ec022823fe3ea46f8cf99a2ca0b",
+      "blake3": "9f5b4407cf9b300fd225059bf4b6a698b7fe7ca3e8598ae497c05d2b067adc2c",
+      "hook_headline": "Downward Lookup Compilation · 175.07 MB enwik9 (1.4006 bpb) · 25/25 ARC-AGI-3 · 393× Shunt",
+      "headline_metric": "175.07 MB enwik9 (1.4006 bpb) · 25/25 ARC-AGI-3 · 393× Shunt",
       "plain_bullets": [
-        "Most requests repeat solved patterns, so running a giant neural network every time wastes memory and energy.",
-        "This cascade checks tiny truth tables first and streams specialist model slices from storage only when needed.",
-        "Once an automated test certifies a new answer, it compiles downward into a reusable millisecond skill."
+        "Most requests repeat solved patterns, so tiny six-input truth tables and native lossless compression shrink one gigabyte of Wikipedia below one hundred eighty megabytes.",
+        "Guided width search and sixty-four-kilobyte lookup vaults close all twenty-five official interactive reasoning games and thirty-one campaign levels across twenty bit-exact hardware fabrics.",
+        "Physical board shunts measure up to three-hundred-ninety-three-fold energy cuts alongside one-hundred-thirty-three-megahertz open-source gateware and one hundred ninety-four six-kernel machine-checked proofs."
       ],
-      "energy_tier": "Chip Energy Counter",
-      "energy_disclosure": "Built-in Apple chip counters and simulated circuit estimates; no board shunt.",
-      "tiktok_caption": "Downward Lookup Compilation - 970 MB Active RAM · 91.7% Verified · 0% Broken\n\n1) Most requests repeat solved patterns, so running a giant neural network every time wastes memory and energy.\n2) This cascade checks tiny truth tables first and streams specialist model slices from storage only when needed.\n3) Once an automated test certifies a new answer, it compiles downward into a reusable millisecond skill.\n\nEnergy (Chip Energy Counter): Built-in Apple chip counters and simulated circuit estimates; no board shunt.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #hardware #silicon #systems #computerscience · Source sheet: https://research.openie.dev/sourcesheets/lut-adapt/",
+      "energy_tier": "Board Power Sensor (Thor Shunts)",
+      "energy_disclosure": "Signed Provenance · Self-Checked (@ f40d642). Jetson Thor DC shunts (231.49x W31 & 393.15x W27) kept strictly orthogonal to workstation chip counters, MCU cycles, and openXC7 RTL estimates.",
+      "tiktok_caption": "Downward Lookup Compilation - 175.07 MB enwik9 (1.4006 bpb) · 25/25 ARC-AGI-3 · 393× Shunt\n\n1) Most requests repeat solved patterns, so tiny six-input truth tables and native lossless compression shrink one gigabyte of Wikipedia below one hundred eighty megabytes.\n2) Guided width search and sixty-four-kilobyte lookup vaults close all twenty-five official interactive reasoning games and thirty-one campaign levels across twenty bit-exact hardware fabrics.\n3) Physical board shunts measure up to three-hundred-ninety-three-fold energy cuts alongside one-hundred-thirty-three-megahertz open-source gateware and one hundred ninety-four six-kernel machine-checked proofs.\n\nEnergy (Board Power Sensor (Thor Shunts)): Signed Provenance · Self-Checked (@ f40d642). Jetson Thor DC shunts (231.49x W31 & 393.15x W27) kept strictly orthogonal to workstation chip counters, MCU cycles, and openXC7 RTL estimates.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #hardware #silicon #systems #computerscience · Source sheet: https://research.openie.dev/sourcesheets/lut-adapt/",
       "tiktok_api_v2_init_payload": {
         "post_info": {
-          "title": "Downward Lookup Compilation - 970 MB Active RAM · 91.7% Verified · 0% Broken\n\n1) Most requests repeat solved patterns, so running a giant neural network every time wastes memory and energy.\n2) This cascade checks tiny truth tables first and streams specialist model slices from storage only when needed.\n3) Once an automated test certifies a new answer, it compiles downward into a reusable millisecond skill.\n\nEnergy (Chip Energy Counter): Built-in Apple chip counters and simulated circuit estimates; no board shunt.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #hardware #silicon #systems #computerscience · Source sheet: https://research.openie.dev/sourcesheets/lut-adapt/",
+          "title": "Downward Lookup Compilation - 175.07 MB enwik9 (1.4006 bpb) · 25/25 ARC-AGI-3 · 393× Shunt\n\n1) Most requests repeat solved patterns, so tiny six-input truth tables and native lossless compression shrink one gigabyte of Wikipedia below one hundred eighty megabytes.\n2) Guided width search and sixty-four-kilobyte lookup vaults close all twenty-five official interactive reasoning games and thirty-one campaign levels across twenty bit-exact hardware fabrics.\n3) Physical board shunts measure up to three-hundred-ninety-three-fold energy cuts alongside one-hundred-thirty-three-megahertz open-source gateware and one hundred ninety-four six-kernel machine-checked proofs.\n\nEnergy (Board Power Sensor (Thor Shunts)): Signed Provenance · Self-Checked (@ f40d642). Jetson Thor DC shunts (231.49x W31 & 393.15x W27) kept strictly orthogonal to workstation chip counters, MCU cycles, and openXC7 RTL estimates.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #hardware #silicon #systems #computerscience · Source sheet: https://research.openie.dev/sourcesheets/lut-adapt/",
           "privacy_level": "PUBLIC_TO_EVERYONE",
           "disable_duet": false,
           "disable_comment": false,
           "disable_stitch": false,
-          "video_cover_timestamp_ms": 1500
+          "video_cover_timestamp_ms": 1500,
+          "brand_content_toggle": false,
+          "brand_organic_toggle": false,
+          "is_aigc": true
         },
         "source_info": {
           "source": "PULL_FROM_URL",
@@ -388,28 +477,31 @@
       "video_url": "/media/tv/tiktok/rce-tiktok.mp4",
       "poster_url": "/media/tv/tiktok/rce-tiktok.jpg",
       "vtt_url": "/media/tv/tiktok/rce-tiktok.vtt",
-      "duration_s": 21.73,
-      "bytes": 3305402,
-      "sha256": "22bceef6ca5e6b386c8157d77d982ec84719b5a760fcebf57e997f2bebe8cc98",
-      "blake3": "3e607b941842239ee0e00cb8215bb792073b14a5b7b1387c9d4bde7e99b93e07",
-      "hook_headline": "The Reality Code Engine · 2,221 Checks, 0 Failures · 49 mJ per Check",
-      "headline_metric": "2,221 Checks, 0 Failures · 49 mJ per Check",
+      "duration_s": 34.47,
+      "bytes": 5619989,
+      "sha256": "11d9e72f7986693a06bcc4991f36ecbb01da4ca29be9857961033569caeffc4a",
+      "blake3": "a172f49c43092e78d0967da4ae7043dabce6b4fb7cd4bab0ed4ec727253767f2",
+      "hook_headline": "The Reality Code Engine · 270/270 Grammars · 3-ISA Native Codegen · 5,393 6-Kernel Proofs",
+      "headline_metric": "270/270 Grammars · 3-ISA Native Codegen · 5,393 6-Kernel Proofs",
       "plain_bullets": [
-        "You write a program once in one clear blueprint, and the computer generates matching code in many languages.",
-        "Every possible input must have a declared outcome up front, leaving nowhere for silent crashes to hide.",
-        "Once a repair passes every check, the engine saves and reuses it so nobody pays twice for one bug."
+        "Every two hundred seventy grammar-measured languages across twelve thousand catalogued languages express the same one hundred thirteen constructs, which one lossless state-machine blueprint captures once.",
+        "From one checked blueprint, the engine emits matching high-level languages plus native sixty-four-bit machine code across Arm, x86, and open reduced-instruction processors with zero silent crashes.",
+        "Sixty-four proof modules pass all six independent checkers while canonical world models and ninety-four-percent in-process standard libraries replay verified solutions in microjoules."
       ],
-      "energy_tier": "Chip Energy Counter",
-      "energy_disclosure": "Built-in Apple M5 Max chip counter (49.04 mJ per check); no wall power meter used.",
-      "tiktok_caption": "The Reality Code Engine - 2,221 Checks, 0 Failures · 49 mJ per Check\n\n1) You write a program once in one clear blueprint, and the computer generates matching code in many languages.\n2) Every possible input must have a declared outcome up front, leaving nowhere for silent crashes to hide.\n3) Once a repair passes every check, the engine saves and reuses it so nobody pays twice for one bug.\n\nEnergy (Chip Energy Counter): Built-in Apple M5 Max chip counter (49.04 mJ per check); no wall power meter used.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai · Source sheet: https://research.openie.dev/sourcesheets/rce/",
+      "energy_tier": "On-Chip Counter (Apple M5 Max)",
+      "energy_disclosure": "Signed Provenance · Self-Checked (@ 8efcd0b0 & f87d6af2). Apple M5 Max on-chip counter (49.04 mJ single Form check; 15.44 J across 62 Forms); no external wall meter attached.",
+      "tiktok_caption": "The Reality Code Engine - 270/270 Grammars · 3-ISA Native Codegen · 5,393 6-Kernel Proofs\n\n1) Every two hundred seventy grammar-measured languages across twelve thousand catalogued languages express the same one hundred thirteen constructs, which one lossless state-machine blueprint captures once.\n2) From one checked blueprint, the engine emits matching high-level languages plus native sixty-four-bit machine code across Arm, x86, and open reduced-instruction processors with zero silent crashes.\n3) Sixty-four proof modules pass all six independent checkers while canonical world models and ninety-four-percent in-process standard libraries replay verified solutions in microjoules.\n\nEnergy (On-Chip Counter (Apple M5 Max)): Signed Provenance · Self-Checked (@ 8efcd0b0 & f87d6af2). Apple M5 Max on-chip counter (49.04 mJ single Form check; 15.44 J across 62 Forms); no external wall meter attached.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai · Source sheet: https://research.openie.dev/sourcesheets/rce/",
       "tiktok_api_v2_init_payload": {
         "post_info": {
-          "title": "The Reality Code Engine - 2,221 Checks, 0 Failures · 49 mJ per Check\n\n1) You write a program once in one clear blueprint, and the computer generates matching code in many languages.\n2) Every possible input must have a declared outcome up front, leaving nowhere for silent crashes to hide.\n3) Once a repair passes every check, the engine saves and reuses it so nobody pays twice for one bug.\n\nEnergy (Chip Energy Counter): Built-in Apple M5 Max chip counter (49.04 mJ per check); no wall power meter used.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai · Source sheet: https://research.openie.dev/sourcesheets/rce/",
+          "title": "The Reality Code Engine - 270/270 Grammars · 3-ISA Native Codegen · 5,393 6-Kernel Proofs\n\n1) Every two hundred seventy grammar-measured languages across twelve thousand catalogued languages express the same one hundred thirteen constructs, which one lossless state-machine blueprint captures once.\n2) From one checked blueprint, the engine emits matching high-level languages plus native sixty-four-bit machine code across Arm, x86, and open reduced-instruction processors with zero silent crashes.\n3) Sixty-four proof modules pass all six independent checkers while canonical world models and ninety-four-percent in-process standard libraries replay verified solutions in microjoules.\n\nEnergy (On-Chip Counter (Apple M5 Max)): Signed Provenance · Self-Checked (@ 8efcd0b0 & f87d6af2). Apple M5 Max on-chip counter (49.04 mJ single Form check; 15.44 J across 62 Forms); no external wall meter attached.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai · Source sheet: https://research.openie.dev/sourcesheets/rce/",
           "privacy_level": "PUBLIC_TO_EVERYONE",
           "disable_duet": false,
           "disable_comment": false,
           "disable_stitch": false,
-          "video_cover_timestamp_ms": 1500
+          "video_cover_timestamp_ms": 1500,
+          "brand_content_toggle": false,
+          "brand_organic_toggle": false,
+          "is_aigc": true
         },
         "source_info": {
           "source": "PULL_FROM_URL",
@@ -828,28 +920,31 @@
       "video_url": "/media/tv/tiktok/jouleos-tiktok.mp4",
       "poster_url": "/media/tv/tiktok/jouleos-tiktok.jpg",
       "vtt_url": "/media/tv/tiktok/jouleos-tiktok.vtt",
-      "duration_s": 21.77,
-      "bytes": 2606151,
-      "sha256": "fcd8bba0afc318bbdcde768089e8898f5b70070571f10991fb09beb9d2d9e33a",
-      "blake3": "fe20d0b7753b83c2284e1b803cba06cbbea7bb4db255e6afe2ea8ad827a0d660",
-      "hook_headline": "The Search for JouleOS · 310 Passing Rust Tests · 78,400 Provenance Checks",
-      "headline_metric": "310 Passing Rust Tests · 78,400 Provenance Checks",
+      "duration_s": 31.88,
+      "bytes": 4172241,
+      "sha256": "c61612a62a2ebaca5e6db38d9bb2fd78ba16c17b2987a341259e67514437f8c0",
+      "blake3": "167c9d9cdfd933c276adbc824bf91f518e78ff66c18c3e029bf34cd2ba0addc9",
+      "hook_headline": "The Search for JouleOS · 26-PD / 3-VM seL4 (0 Ring-0 LoC) · DK-E7 Quorum · 55 Proofs",
+      "headline_metric": "26-PD / 3-VM seL4 (0 Ring-0 LoC) · DK-E7 Quorum · 55 Proofs",
       "plain_bullets": [
-        "Modern computers stack many separate software layers, and today's AI agents are bolted on top without changing the floor underneath.",
-        "None of those underlying layers asks, before an agent acts, how much energy the action will spend or whether it fits.",
-        "A machine built for agents must meter energy honestly, grant strict budgets, and refuse any action that breaks its limit."
+        "Instead of bolting AI agents onto legacy kernels, twenty-six isolated user domains and three virtual machines run atop a mathematically checked microkernel with zero kernel-mode drivers.",
+        "Every driver, network parser, and signature check stays unprivileged in user space while live four-core microcontroller silicon and dual neural accelerators enforce hardware quorum.",
+        "Before any action commits, fifty-five formal proofs, post-quantum cryptographic seals, and seventy-eight-thousand-pair budget checks refuse uncertified or over-budget work."
       ],
-      "energy_tier": "Verified Software + Model",
-      "energy_disclosure": "Verified software tests and analytical models; no bare-metal power meter used.",
-      "tiktok_caption": "The Search for JouleOS - 310 Passing Rust Tests · 78,400 Provenance Checks\n\n1) Modern computers stack many separate software layers, and today's AI agents are bolted on top without changing the floor underneath.\n2) None of those underlying layers asks, before an agent acts, how much energy the action will spend or whether it fits.\n3) A machine built for agents must meter energy honestly, grant strict budgets, and refuse any action that breaks its limit.\n\nEnergy (Verified Software + Model): Verified software tests and analytical models; no bare-metal power meter used.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #hardware #silicon #systems #computerscience · Source sheet: https://research.openie.dev/sourcesheets/jouleos/",
+      "energy_tier": "Hardware Bench Quorum + OS Spine",
+      "energy_disclosure": "Signed Provenance · Self-Checked (Horizon H56 @ d744028 / 87b3a52). Live Alif Ensemble DK-E7 hardware quorum, 310-test Rust spine (78,400 pairs), and 55 Lean 4.36.0 proofs; core OS repo private.",
+      "tiktok_caption": "The Search for JouleOS - 26-PD / 3-VM seL4 (0 Ring-0 LoC) · DK-E7 Quorum · 55 Proofs\n\n1) Instead of bolting AI agents onto legacy kernels, twenty-six isolated user domains and three virtual machines run atop a mathematically checked microkernel with zero kernel-mode drivers.\n2) Every driver, network parser, and signature check stays unprivileged in user space while live four-core microcontroller silicon and dual neural accelerators enforce hardware quorum.\n3) Before any action commits, fifty-five formal proofs, post-quantum cryptographic seals, and seventy-eight-thousand-pair budget checks refuse uncertified or over-budget work.\n\nEnergy (Hardware Bench Quorum + OS Spine): Signed Provenance · Self-Checked (Horizon H56 @ d744028 / 87b3a52). Live Alif Ensemble DK-E7 hardware quorum, 310-test Rust spine (78,400 pairs), and 55 Lean 4.36.0 proofs; core OS repo private.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #hardware #silicon #systems #computerscience · Source sheet: https://research.openie.dev/sourcesheets/jouleos/",
       "tiktok_api_v2_init_payload": {
         "post_info": {
-          "title": "The Search for JouleOS - 310 Passing Rust Tests · 78,400 Provenance Checks\n\n1) Modern computers stack many separate software layers, and today's AI agents are bolted on top without changing the floor underneath.\n2) None of those underlying layers asks, before an agent acts, how much energy the action will spend or whether it fits.\n3) A machine built for agents must meter energy honestly, grant strict budgets, and refuse any action that breaks its limit.\n\nEnergy (Verified Software + Model): Verified software tests and analytical models; no bare-metal power meter used.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #hardware #silicon #systems #computerscience · Source sheet: https://research.openie.dev/sourcesheets/jouleos/",
+          "title": "The Search for JouleOS - 26-PD / 3-VM seL4 (0 Ring-0 LoC) · DK-E7 Quorum · 55 Proofs\n\n1) Instead of bolting AI agents onto legacy kernels, twenty-six isolated user domains and three virtual machines run atop a mathematically checked microkernel with zero kernel-mode drivers.\n2) Every driver, network parser, and signature check stays unprivileged in user space while live four-core microcontroller silicon and dual neural accelerators enforce hardware quorum.\n3) Before any action commits, fifty-five formal proofs, post-quantum cryptographic seals, and seventy-eight-thousand-pair budget checks refuse uncertified or over-budget work.\n\nEnergy (Hardware Bench Quorum + OS Spine): Signed Provenance · Self-Checked (Horizon H56 @ d744028 / 87b3a52). Live Alif Ensemble DK-E7 hardware quorum, 310-test Rust spine (78,400 pairs), and 55 Lean 4.36.0 proofs; core OS repo private.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #hardware #silicon #systems #computerscience · Source sheet: https://research.openie.dev/sourcesheets/jouleos/",
           "privacy_level": "PUBLIC_TO_EVERYONE",
           "disable_duet": false,
           "disable_comment": false,
           "disable_stitch": false,
-          "video_cover_timestamp_ms": 1500
+          "video_cover_timestamp_ms": 1500,
+          "brand_content_toggle": false,
+          "brand_organic_toggle": false,
+          "is_aigc": true
         },
         "source_info": {
           "source": "PULL_FROM_URL",

@@ -10,7 +10,7 @@ export const GET: APIRoute = async () => {
     aliases: ['research.openie.dev', 'Open Interface Engineering Research'],
     version: '1.2.0',
     description:
-      'Open-access research catalog, full-text Markdown twins, stamped PDFs, reproducibility digests, RCE language specification chapters, interactive /living/ observatories, Sovereign Multimodal Voice/Vision Co-Pilot (/live/ & openie-ecosystem-dock.js), and companion 57-entry Chronicle (blog.openie.dev) under Signed Provenance · Self-Checked and strict measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered non-mixing.',
+      'Open-access research catalog, full-text Markdown twins, stamped PDFs, reproducibility digests, RCE language specification chapters, interactive /living/ observatories, Sovereign Multimodal Voice/Vision Co-Pilot (/live/ & openie-ecosystem-dock.js), and companion 60-entry Chronicle (blog.openie.dev) under Signed Provenance · Self-Checked and strict measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered non-mixing.',
     documentationUrl: `${BASE}/llms.txt`,
     provider: {
       organization: 'Open Interface Engineering, Inc.',
@@ -92,9 +92,9 @@ export const GET: APIRoute = async () => {
       },
       {
         id: 'engage_multimodal_live_copilot_and_chronicle',
-        name: 'Launch Sovereign Multimodal Voice/Vision Co-Pilot and query the 57-entry Chronicle',
+        name: 'Launch Sovereign Multimodal Voice/Vision Co-Pilot and query the 60-entry Chronicle',
         description:
-          'Fetch /live/hmi-corpus.json (28 studies with Clopper-Pearson bounds, fired falsifiers, and Measured/Reported/Estimated/Unmetered separation) and https://blog.openie.dev/live/blog-corpus.json (57 Chronicle entries), embed https://research.openie.dev/live/openie-ecosystem-dock.js across *.openie.dev, or inspect canonical syndication at /syndication/ and /syndication/medium/<slug>/.',
+          'Fetch /live/hmi-corpus.json (33 study & hub cards with Clopper-Pearson bounds, fired falsifiers, and Measured/Reported/Estimated/Unmetered separation) and https://blog.openie.dev/live/blog-corpus.json (60 Chronicle entries), embed https://research.openie.dev/live/openie-ecosystem-dock.js across *.openie.dev, or inspect canonical syndication at /syndication/ and /syndication/medium/<slug>/.',
         inputModes: ['text/plain', 'application/json'],
         outputModes: ['application/json', 'text/html', 'text/markdown'],
         tags: ['multimodal', 'voice', 'vision', 'copilot', 'chronicle', 'provenance'],

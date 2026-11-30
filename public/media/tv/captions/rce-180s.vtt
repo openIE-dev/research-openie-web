@@ -2,109 +2,109 @@ WEBVTT
 NOTE OpenIE Research TV v3.0 — rce (180s) Narrator Alice
 
 1
-00:00:00.360 --> 00:00:04.106
-First, you write a program once as one clear blueprint,
+00:00:00.360 --> 00:00:06.409
+First, every two hundred seventy grammar-measured languages across twelve thousand catalogued languages express
 
 2
-00:00:04.106 --> 00:00:08.056
-and the computer generates matching code across languages.
+00:00:06.409 --> 00:00:11.805
+the same one hundred thirteen constructs, which one lossless state-machine blueprint captures once.
 
 3
-00:00:08.616 --> 00:00:13.372
-Second, every possible input must have a declared outcome up front,
+00:00:11.968 --> 00:00:20.207
+Second, from one checked blueprint, the engine emits matching high-level languages plus native sixty-four-bit machine code across Arm,
 
 4
-00:00:13.372 --> 00:00:16.708
-preventing hidden crashes before anything runs.
+00:00:20.207 --> 00:00:24.511
+x86, and open reduced-instruction processors with zero silent crashes.
 
 5
-00:00:17.268 --> 00:00:21.996
-Third, every repair that passes the checker is saved and reused,
+00:00:24.675 --> 00:00:29.466
+Third, sixty-four proof modules pass all six independent checkers while canonical
 
 6
-00:00:21.996 --> 00:00:24.581
-so you never pay twice for one fix.
+00:00:29.466 --> 00:00:35.853
+world models and ninety-four-percent in-process standard libraries replay verified solutions in microjoules.
 
 7
-00:00:25.141 --> 00:00:30.042
-Ask a large language model to write code from scratch on every ticket and you
+00:00:36.017 --> 00:00:44.372
+Human requests carry wide ambiguity, and rewriting the same feature across server, browser, and systems languages introduces
 
 8
-00:00:30.042 --> 00:00:36.025
-pay full energy to sample a fresh statistical guess each time—even though empirical studies of
+00:00:44.372 --> 00:00:53.064
+silent boundary bugs—like negative modulo differing between Python and C. Measuring 270 of 270 tree-sitter grammars across 12,117
 
 9
-00:00:36.025 --> 00:00:42.899
-public repositories show roughly seventy percent of files are close clones of work already solved elsewhere.
+00:00:53.064 --> 00:01:02.968
+catalogued languages in The Language Constellation confirms they repackage the same 113 computational constructs at varying syntactic-sugar ratios.
 
 10
-00:00:43.459 --> 00:00:51.589
-Human requests carry wide ambiguity, yet every processor ultimately executes simple loads, stores, arithmetic,
+00:01:03.132 --> 00:01:09.445
+Instead of sampling fresh statistical code on every ticket, the Reality Code Engine encodes intent once as a
 
 11
-00:00:51.589 --> 00:00:59.646
-and jumps. Translating intent across hundreds of surface languages injects silent mismatches at the seams—for
+00:01:09.445 --> 00:01:16.810
+Form: typed relational state, declared events, a total pure transition, and a hash-chained event log. Existing code enters via
 
 12
-00:00:59.646 --> 00:01:06.150
-instance, negative three modulo two equals positive one in Python yet negative one in C.
+00:01:16.810 --> 00:01:25.461
+verified lifting—including polyglot Rust, Python, and C call graphs and declarative Mercury modules lifted through a high-level intermediate oracle.
 
 13
-00:01:06.710 --> 00:01:15.239
-The Reality Code Engine replaces that leaky translation funnel with four steps. First, author intent once as
+00:01:25.625 --> 00:01:33.702
+From a single checked Form, deterministic projections replay identical observation traces across Rust, Python, JavaScript,
 
 14
-00:01:15.239 --> 00:01:23.610
-a lossless state machine called a Form, carrying states, events, and an append-only step log. Second, pass
+00:01:33.702 --> 00:01:41.249
+and Scala. Going straight to silicon, our three-architecture native code generator emits 64-bit ARM64, x86-64, and
 
 15
-00:01:23.610 --> 00:01:34.587
-grammar, type, ownership, and mutation checks. Third, emit byte-matching Rust, Python, JavaScript, and Scala. Fourth, store accepted fixes.
+00:01:41.249 --> 00:01:50.650
+open RISC-V RV64IM machine code equipped with common subexpression elimination, register allocation, and instruction-latency scheduling tiers.
 
 16
-00:01:35.147 --> 00:01:42.203
-By construction, every input must either step cleanly to a declared state or record an explicit
+00:01:50.814 --> 00:01:59.425
+When new tasks arrive, gears run cheapest first: instant canonical table lookup, guarded rewrites, constraint search, and
 
 17
-00:01:42.203 --> 00:01:50.669
-kept step—eliminating undefined crashes. When solving or repairing tasks, mechanisms run in strict order of energy
+00:01:59.425 --> 00:02:07.608
+learned world-model proposals last. Non-collapse De Bruijn world models close 96 of 96 unseen specifications and 35
 
 18
-00:01:50.669 --> 00:01:59.210
-cost: microsecond lookup first, guarded rewrite rules second, constraint search third, and neural models only last.
+00:02:07.608 --> 00:02:16.859
+of 35 multi-function modules with zero escaped bugs, while 1,208 of 1,280 standard-library operations execute directly in process.
 
 19
-00:01:59.770 --> 00:02:07.991
-Our three-dimensional polyhedron illustrates one checked state-machine core anchored by a hash-chained event log. Rather than
+00:02:17.023 --> 00:02:29.819
+Inside Linux bubblewrap sandboxes at commits f87d6af2 and 8efcd0b0, sixty-four completed Lean 4.36.0 proof modules—1,264 source declarations elaborating
 
 20
-00:02:07.991 --> 00:02:15.093
-maintaining four separate codebases that drift from their comments and from one another over years of edits,
+00:02:29.819 --> 00:02:41.605
+to 5,393 kernel theorem constants—pass all six independent paranoid proof checkers with zero unproven placeholders. Two thousand two hundred
 
 21
-00:02:15.093 --> 00:02:22.919
-every target runtime is a verified mathematical projection of one master blueprint that replays identical event traces.
+00:02:41.605 --> 00:02:52.633
+twenty-one conformance checks pass with zero failures at 49.04 millijoules per check and 15.44 joules across 62 example blueprints.
 
 22
-00:02:23.479 --> 00:02:33.734
-At public commit one-seven-six-two-f-b-four-b, the Lean 4 audit verifies five thousand five hundred thirty-seven theorem constants across sixty-four
+00:02:52.797 --> 00:03:00.009
+This three-dimensional cutaway shows the crystalline state-machine core enclosed in a lossless verification shell and
 
 23
-00:02:33.734 --> 00:02:43.573
-modules with zero unproven placeholders. Two thousand two hundred twenty-one conformance checks and eight hundred thirty-seven Rust unit tests
+00:03:00.009 --> 00:03:06.174
+anchored by an append-only hash ring. Every emitted high-level language and native ARM64, x86-64, or
 
 24
-00:02:43.573 --> 00:02:52.996
-pass with zero failures, costing forty-nine millijoules per check and fifteen point four joules across all sixty-two example blueprints.
+00:03:06.174 --> 00:03:12.832
+RISC-V binary orbits as a checked mathematical projection that cannot drift silently from its specification.
 
 25
-00:02:53.556 --> 00:03:02.596
-Every open boundary is stated plainly: twelve newer draft-zero-point-nine theorems remain unproved, no production optimizing compiler
+00:03:12.995 --> 00:03:22.115
+Scientific honesty means stating open boundaries upfront. Twelve newer Draft-0.9 theorem statements in Appendix F.9 remain unproved, totality
 
 26
-00:03:02.596 --> 00:03:09.801
-ships yet, outside stochastic repairs reached two point five percent above their two percent promotion cap
+00:03:22.115 --> 00:03:30.652
+covers the modeled Form transition rather than operating-system out-of-memory faults, neural repair rung F stays in observation mode
 
 27
-00:03:09.801 --> 00:03:16.734
-and remained in observation mode, and all energy figures come from chip counters without a wall meter.
+00:03:30.652 --> 00:03:37.120
+above its two-percent cap, and all joules come from Apple M5 Max chip counters without a wall meter.

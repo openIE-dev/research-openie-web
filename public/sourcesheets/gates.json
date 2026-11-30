@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary.sourcesheet.v1",
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-26T19:35:00Z",
+  "generated_at": "2026-11-29T21:30:00Z",
   "study_slug": "gates",
   "title": "Metered Commit Gates: Energy-to-Correct-Completion for Agentic Systems",
   "short_title": "Metered Commit Gates",
@@ -2672,8 +2672,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "1556b36540c10d107b53f32f5de43daafa817d0547b3db738b59c404aaf48759",
-    "ed25519_signature": "f26a23238c625e0de73441464f77c7b45df0d440e1acc8224c2dbec86b6357c965e0f6c7d07193d46ce55bf884b386094900affdd6c660c34e34a5662516830f",
+    "blake3_hex": "f740bfe30d491801701ca70cfc5b1458c07d9331cd6661cf7a4bfa9564ed7a00",
+    "ed25519_signature": "699c3cce25ada6e63da9533f59bc40141e520dcec1caeabc172fa565402fbd404bbf959a1853873a4d61afc3b22d8bbfdee666a67ecbaaaeb2cbbd54fdd98e05",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

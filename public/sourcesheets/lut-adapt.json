@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary.sourcesheet.v1",
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-26T19:35:00Z",
+  "generated_at": "2026-11-29T21:30:00Z",
   "study_slug": "lut-adapt",
   "title": "Downward LUT6 Compilation in a Mixture of Limits Cascade: Beneš-Routed Boolean Fabrics, Conformal Wake Gates, and Frontier Sparse-MoE NVMe Streaming",
   "short_title": "Downward Lookup Compilation",
@@ -123,8 +123,8 @@
   "energy_accounting": {
     "orthogonality_invariant": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered",
     "study_primary_evidence_class": "measured_j",
-    "study_energy_tier_label": "Chip Energy Counter",
-    "study_energy_disclosure": "Built-in Apple chip counters and simulated circuit estimates; no board shunt.",
+    "study_energy_tier_label": "Board Power Sensor (Thor Shunts)",
+    "study_energy_disclosure": "Signed Provenance · Self-Checked (@ f40d642). Jetson Thor DC shunts (231.49x W31 & 393.15x W27) kept strictly orthogonal to workstation chip counters, MCU cycles, and openXC7 RTL estimates.",
     "media_local_pipeline_j_per_min": 794.21,
     "media_local_pipeline_kv260_net_j_per_min": 213.67,
     "media_lowbw_15s_mp4_thor_ina3221_j_per_min": 109.41,
@@ -140,7 +140,7 @@
   "claims": [
     {
       "claim_id": "LUT_ADAPT_C01",
-      "statement": "Most requests repeat solved patterns, so running a giant neural network every time wastes memory and energy.",
+      "statement": "Most requests repeat solved patterns, so tiny six-input truth tables and native lossless compression shrink one gigabyte of Wikipedia below one hundred eighty megabytes.",
       "paper_section": "0. Overview",
       "figure_or_table": "Interactive Figure (/living/lut-adapt/)",
       "evidence_class": "measured_j",
@@ -148,7 +148,7 @@
     },
     {
       "claim_id": "LUT_ADAPT_C02",
-      "statement": "This cascade checks tiny truth tables first and streams specialist model slices from storage only when needed.",
+      "statement": "Guided width search and sixty-four-kilobyte lookup vaults close all twenty-five official interactive reasoning games and thirty-one campaign levels across twenty bit-exact hardware fabrics.",
       "paper_section": "1. Terms, acronyms, and measurement labels",
       "figure_or_table": "Primary Benchmark / Falsifier Table",
       "evidence_class": "measured_j",
@@ -156,7 +156,7 @@
     },
     {
       "claim_id": "LUT_ADAPT_C03",
-      "statement": "Once an automated test certifies a new answer, it compiles downward into a reusable millisecond skill.",
+      "statement": "Physical board shunts measure up to three-hundred-ninety-three-fold energy cuts alongside one-hundred-thirty-three-megahertz open-source gateware and one hundred ninety-four six-kernel machine-checked proofs.",
       "paper_section": "2. Mathematical formulations and four results",
       "figure_or_table": "Provenance & Energy Attribution Ledger",
       "evidence_class": "measured_j",
@@ -164,7 +164,7 @@
     },
     {
       "claim_id": "LUT_ADAPT_METRIC",
-      "statement": "Headline outcome: 970 MB Active RAM · 91.7% Verified · 0% Broken (Built-in Apple chip counters and simulated circuit estimates; no board shunt.)",
+      "statement": "Headline outcome: 175.07 MB enwik9 (1.4006 bpb) · 25/25 ARC-AGI-3 · 393× Shunt (Signed Provenance · Self-Checked (@ f40d642). Jetson Thor DC shunts (231.49x W31 & 393.15x W27) kept strictly orthogonal to workstation chip counters, MCU cycles, and openXC7 RTL estimates.)",
       "paper_section": "2. Mathematical formulations and four results",
       "figure_or_table": "3D Studio Cutaway (01_silicon_kv260_lut6) & Data Receipts",
       "evidence_class": "measured_j",
@@ -173,10 +173,10 @@
   ],
   "scripts": {
     "15s": {
-      "sha256": "9583fff6116f5cc5dea4637c14dbf25cc8139a78c62c79d73ea747987d63d069",
-      "blake3_hex": "e270acebd05b304a4b7ce3d3223419a9f76745c139fcb967251820388edec463",
-      "duration_s": 22.53,
-      "word_count": 53,
+      "sha256": "bfa9f5e6c436ea760d52e46400d50733c57f252d04f5a0612283418e5de5a2a0",
+      "blake3_hex": "219ae91db02446d3db297a0b89f77c1146998e51a0b5d3a45caa7df9b4b52676",
+      "duration_s": 31.88,
+      "word_count": 70,
       "video_url": "/media/tv/films/lut-adapt-15s.mp4",
       "vtt_url": "/media/tv/captions/lut-adapt-15s.vtt",
       "iso24495_checks": {
@@ -205,10 +205,10 @@
       ]
     },
     "45s": {
-      "sha256": "8ba4b274c1785b988d7de6a5b7f278e904d3049f90b9b591ef51c8d1265cf858",
-      "blake3_hex": "bd42386f6e51310656d28ec697ba65fb3da74b182ed6e6dbcdecec3468f6e282",
-      "duration_s": 48.8,
-      "word_count": 115,
+      "sha256": "6362878b89467f41e5375c1b061bb97d3283aac33ea978bcb825152b0daf078a",
+      "blake3_hex": "c064e82374f0a71a43db72aba6fb68bf0bc5ecf23de1c8c57f565909196eeddd",
+      "duration_s": 84.57,
+      "word_count": 158,
       "video_url": "/media/tv/films/lut-adapt-45s.mp4",
       "vtt_url": "/media/tv/captions/lut-adapt-45s.vtt",
       "iso24495_checks": {
@@ -238,10 +238,10 @@
       ]
     },
     "90s": {
-      "sha256": "ee8c7bdeb581951f21839aca0a122351a80ed1c2100a513d3d40cf3fcc6497e3",
-      "blake3_hex": "fc2c5cde2ba38c7149a94924f4d60b1f91b81ddea287e4f4efcbb10b80ccfa9d",
-      "duration_s": 94.43,
-      "word_count": 198,
+      "sha256": "d958677328051c9a896ba3ce695e9b1d59fc92d5b158d88a26f70c822884ceaa",
+      "blake3_hex": "7db20082119797904175879ed69c2a12ffff94797a6e749155c3be4a9e23ebed",
+      "duration_s": 134.02,
+      "word_count": 256,
       "video_url": "/media/tv/films/lut-adapt-90s.mp4",
       "vtt_url": "/media/tv/captions/lut-adapt-90s.vtt",
       "iso24495_checks": {
@@ -271,10 +271,10 @@
       ]
     },
     "180s": {
-      "sha256": "af456e045dc30706a7a2177a72c80145dee4d2e4490c683b446e4b0a915049cb",
-      "blake3_hex": "838a5814e8cfe81ae0c8942fed065439facf64eb18b0e7cf53e6f4791a0614e3",
-      "duration_s": 189.9,
-      "word_count": 398,
+      "sha256": "269171b9c75546ed9c3892928c334110af805feab49ead77629a7198946a1f42",
+      "blake3_hex": "7bff268b4a85e39f2c06291bb83edb03805740cd06535208f889bd19cf53a140",
+      "duration_s": 221,
+      "word_count": 442,
       "video_url": "/media/tv/films/lut-adapt-180s.mp4",
       "vtt_url": "/media/tv/captions/lut-adapt-180s.vtt",
       "iso24495_checks": {
@@ -305,22 +305,31 @@
     }
   },
   "easy_read": {
-    "easy_title": "Turn Checked Answers Into Fast Skills",
+    "easy_title": "Turn Checked Answers Into Fast Lookup Skills and Record Compression",
     "three_points_one_idea_sentences": [
-      "This study is about turn checked answers into fast skills.",
-      "Most requests repeat solved patterns, so running a giant neural network every time wastes memory and energy.",
-      "This cascade checks tiny truth tables first and streams specialist model slices from storage only when needed.",
-      "Once an automated test certifies a new answer, it compiles downward into a reusable millisecond skill.",
-      "Key result: 970 MB Active RAM · 91.7% Verified · 0% Broken.",
-      "Built-in computer chip counters recorded the energy used."
+      "This study explains turn Checked Answers Into Fast Lookup Skills and Record Compression.",
+      "Most requests repeat solved patterns, so tiny six-input truth tables and native lossless compression shrink one gigabyte of Wikipedia below one hundred eighty megabytes.",
+      "Guided width search and sixty-four-kilobyte lookup vaults close all twenty-five official interactive reasoning games and thirty-one campaign levels across twenty bit-exact hardware fabrics.",
+      "Physical board shunts measure up to three-hundred-ninety-three-fold energy cuts alongside one-hundred-thirty-three-megahertz open-source gateware and one hundred ninety-four six-kernel machine-checked proofs.",
+      "Key result: 175.07 MB enwik9 (1.4006 bpb) · 25/25 ARC-AGI-3 · 393 times Shunt.",
+      "Direct-current power shunts on Jetson Thor measured hardware energy, kept strictly separate from laptop chip counters and circuit estimates."
     ],
     "concept_ids": [
+      "concept:deterministic-null",
       "concept:cheapest-first-cascade",
       "concept:commit-gate",
-      "concept:reported-j",
-      "concept:codon-lookup-nucleus"
+      "concept:measured-j"
     ],
     "mulberry_symbols": [
+      {
+        "concept_id": "concept:deterministic-null",
+        "symbol_id": "mulberry:clipboard_list",
+        "unicode": "📋",
+        "core_word": "table",
+        "label": "Deterministic Null (Shape D)",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://mulberrysymbols.org/"
+      },
       {
         "concept_id": "concept:cheapest-first-cascade",
         "symbol_id": "mulberry:stairs_down",
@@ -340,25 +349,25 @@
         "source_url": "https://mulberrysymbols.org/"
       },
       {
-        "concept_id": "concept:reported-j",
-        "symbol_id": "mulberry:microchip",
-        "unicode": "🔲",
-        "core_word": "chip",
-        "label": "reported_j",
-        "license": "CC-BY-SA-4.0",
-        "source_url": "https://mulberrysymbols.org/"
-      },
-      {
-        "concept_id": "concept:codon-lookup-nucleus",
-        "symbol_id": "mulberry:grid_cells",
-        "unicode": "🧬",
-        "core_word": "grid",
-        "label": "64-Codon Lookup Nucleus",
+        "concept_id": "concept:measured-j",
+        "symbol_id": "mulberry:electric_plug",
+        "unicode": "🔌",
+        "core_word": "real",
+        "label": "measured_j",
         "license": "CC-BY-SA-4.0",
         "source_url": "https://mulberrysymbols.org/"
       }
     ],
     "tawasol_symbols": [
+      {
+        "concept_id": "concept:deterministic-null",
+        "symbol_id": "tawasol:lookup_table",
+        "unicode": "📋",
+        "core_word": "compare",
+        "label": "Deterministic Null (Shape D)",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+      },
       {
         "concept_id": "concept:cheapest-first-cascade",
         "symbol_id": "tawasol:step_ladder",
@@ -378,20 +387,11 @@
         "source_url": "https://globalsymbols.com/symbolsets/tawasol"
       },
       {
-        "concept_id": "concept:reported-j",
-        "symbol_id": "tawasol:processor_chip",
-        "unicode": "🔲",
-        "core_word": "count",
-        "label": "reported_j",
-        "license": "CC-BY-SA-4.0",
-        "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-      },
-      {
-        "concept_id": "concept:codon-lookup-nucleus",
-        "symbol_id": "tawasol:code_grid",
-        "unicode": "🧬",
-        "core_word": "small",
-        "label": "64-Codon Lookup Nucleus",
+        "concept_id": "concept:measured-j",
+        "symbol_id": "tawasol:power_plug",
+        "unicode": "🔌",
+        "core_word": "wire",
+        "label": "measured_j",
         "license": "CC-BY-SA-4.0",
         "source_url": "https://globalsymbols.com/symbolsets/tawasol"
       }
@@ -439,8 +439,8 @@
       "energy_class": "unmetered",
       "licence": "CC-BY-4.0",
       "variant_doi": "10.5281/zenodo.openie.lut-adapt.15s.en",
-      "blake3_hex": "99d5670d26872157bba35b23ac24a7c628f8c48c30d2d7b951afffe032ba2ffe",
-      "ed25519_signature": "5765b9f67ac3c188be53012bb96a2e9a22603b5ff66900a11efeb5a18fb0ed7ae152dd3c7addc2afe63e2e64bf36d69aaf33d3dc9142e02a1394794080a91b08",
+      "blake3_hex": "d6a384db51de9aefb6d0cb7527762c79201913fe8e558cf2712d46dbba00e826",
+      "ed25519_signature": "febbd90a0e589132062ca10ffca554a5cf60cc61e3b849368e4599f108354f14142449f14e8cec6032d4b8354926e5af09922c045ea8fc4a82ef9e3b1b4c730b",
       "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
     },
     {
@@ -475,8 +475,8 @@
       "energy_class": "unmetered",
       "licence": "CC-BY-4.0",
       "variant_doi": "10.5281/zenodo.openie.lut-adapt.45s.en",
-      "blake3_hex": "e5be939386dd2112482ccb301eed9b42bf751b6168e80b4a601cb883a437b25d",
-      "ed25519_signature": "d94c93fc930e21dff4d3dc6733d358d01b4073e3790c67b3d9c60669b597b48076442e4880d685650ecd189246dbe30b416af8f8f452b357a405e64c4ec0170a",
+      "blake3_hex": "39822c1ffb6c1d804fe747ed9158783ceb50aa9834ff034bfdfb0efa5cd6a193",
+      "ed25519_signature": "09d6c3ebaea8b530cd80339f4eb419e8ce673f53053f3d68843579026a32ebab268bb8b78b22f0d20fef7e2d35e2c88ed44488882c0b89bfe2f4b1b126649601",
       "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
     },
     {
@@ -511,8 +511,8 @@
       "energy_class": "unmetered",
       "licence": "CC-BY-4.0",
       "variant_doi": "10.5281/zenodo.openie.lut-adapt.90s.en",
-      "blake3_hex": "638941741d06e72259768a48fe3baf5748eaa6261c449317e44ced945b449c58",
-      "ed25519_signature": "c1c6835b6446081d9443ac8f2c3120cc7146fa89b3b68d15bd2ee0d91b613ea0d25cfb0f5c116bf85ae0baed2a9d76f792f750de2eb8b544ddbd82fce9400a0f",
+      "blake3_hex": "8be26137a3a8fa0e65996e63fc61bcb61c444feb56c260d65276f4b7b5629745",
+      "ed25519_signature": "81ec7bbc055300b20fabb3a1b55674937b89b35e0aff0631c1c9c4ebbababbb577d2e14943b87dbc154c768011c4fb75b8c9234d13ab229711c112fd089ae009",
       "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
     },
     {
@@ -547,8 +547,8 @@
       "energy_class": "unmetered",
       "licence": "CC-BY-4.0",
       "variant_doi": "10.5281/zenodo.openie.lut-adapt.180s.en",
-      "blake3_hex": "3b533b2c1ffe5a1a6ab7bafe458885511e38a524a909b06f179dc112f5c30bdf",
-      "ed25519_signature": "a572e2773519edef13189797dfcdfaeaee06c1b8a8d6619099ffff5199656f6ff639fc8d53ef158c59e4c8340bd5a75ca034bf0a74b827fa1d7113c5471abe0c",
+      "blake3_hex": "6e90b32196e6e8a67445bf52161736bd5e465995f44949e06bbeda0ea645e009",
+      "ed25519_signature": "a8433f1b8445cc1e28cf0967ceb9a3ba0cbfd3a7cc16fff27265903e3b9aee017aa21d919b637edafd496f997efb86286e397fa2838c3cf1e53d1156ec37860e",
       "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
     },
     {
@@ -581,8 +581,8 @@
       "energy_class": "measured_j",
       "licence": "CC-BY-4.0",
       "variant_doi": "10.5281/zenodo.openie.lut-adapt.tiktok.en",
-      "blake3_hex": "de5111408b9913b8fdf08351a7ef17442707947fbebef06b6d8c88c9a4b96af4",
-      "ed25519_signature": "3359886b8b9b8c8845dc99dd5a558b90185c4f3f1c1f5cabe000c2ccdc536175c5724e3d3d65385b01316a7d1c8f0e82437e745aff22228c1fa0cde6d6c55001",
+      "blake3_hex": "9f5b4407cf9b300fd225059bf4b6a698b7fe7ca3e8598ae497c05d2b067adc2c",
+      "ed25519_signature": "396b1a2ffe7ad07a88d2d497321760997d223fccf40d167de51770249d1cdcfb1b3f31868092ed8d239292fa971cc1162c8966408420e1eb65d17ec6e82ede0c",
       "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
     },
     {
@@ -615,8 +615,8 @@
       "energy_class": "measured_j",
       "licence": "CC-BY-4.0",
       "variant_doi": "10.5281/zenodo.openie.lut-adapt.15s-ad.en",
-      "blake3_hex": "0f68a43b5507bcfdc52f53090a91baf5349027e205ff1e2ff6e771929d945ecc",
-      "ed25519_signature": "66bd5a7e6a7ab9cad598495597d2e9ae12f376fc6c01936080fffd01472bee325276e06fad3afd0d5a118ff5a8bc7c907a16b7d7d887223b4c576ed7a76fa20c",
+      "blake3_hex": "0341cd36ceabfd7adffa8ab1f77f035790b9ae2fdcef1e987235d657a34675c3",
+      "ed25519_signature": "adfef94bc8203211de68995ed1afda060a3e3228417a587db4dabda119b3827e14000e10b971b4dcfc6450a4d0759e68f7e24b94bfbfd5108b07ef8b4122e300",
       "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
     },
     {
@@ -644,7 +644,7 @@
       "labse_cosine": 1,
       "me5_cosine": 0.9494,
       "backtrans_chrfpp": 100,
-      "comet_calibrated": 0.9823,
+      "comet_calibrated": 0.9865,
       "numbers_exact": true,
       "lufs": -16.2,
       "wcag_checks": {
@@ -2672,8 +2672,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "b23d91452c1de469d89fccb44f8b0b7841627da9323061c34084f30697f40e73",
-    "ed25519_signature": "fc3b4d7726817736f66ce13a7a505f9f65070516258975835a0a4df8346afeeb0188586e07b6dd11ba911b90ae5c11fe8f319f63a13bf326d624ef617b6e4408",
+    "blake3_hex": "8eaa98d0353621a9ea5080d1e86f6b8026b272e87667039e9fac9865814afbbd",
+    "ed25519_signature": "069097e6e3ae87f956d270a59f3a39f5c8b74fca8a580f236ef4f1257d79da0dab389a4a60945b1bff8610885c004feb1805829cc26c1372156b7599e378060e",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

@@ -1,0 +1,55 @@
+WEBVTT
+Kind: captions
+Language: en
+
+1
+00:00:01.830 --> 00:01:03.513
+<v Amara>Welcome to Episode Nineteen — our pinned latest broadcast on OpenIE Research Radio! I'm Amara, joined in the studio by empirical auditor and skeptic Nia, systems and compiler architect Devon, and telemetry and physics specialist Tariq. Full disclosure up front: all four of us are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices and grounded strictly in verified repository commits, hardware shunt logs, and live Commons receipts. Today we're connecting seven repository breakthroughs from November 25th through 29th: squeezing one gigabyte of Wikipedia below 180 megabytes, killing 200 out of 200 mutated code bugs, proving virtual instruction counters miss 10.36x DRAM energy spikes, and isolating an entire operating system into 26 microkernel protection domains!
+
+2
+00:01:03.783 --> 00:02:18.017
+<v Devon>Let's open right on lut-adapt v3.6 at commit f40d642, covering Claims LA-101 through LA-104! On the canonical one-gigabyte enwik9 lossless compression benchmark, MoL-LTCB-CM7 — Mixture-of-Limits Lookup-Table Context-Mixing version 7 — shatters the 180-megabyte barrier down to 175.07 megabytes, or 1.4006 bits per byte, while compressing 100-megabyte enwik8 to 21.41 megabytes! In that exact same v3.6 release, Novelty Best-First Width Search, O-BFWS, closes 25 out of 25 — 100.0 percent — on ARC-AGI-3 plus 31 out of 183 across the multi-level campaign, open-source openXC7 closes FPGA timing at 133.03 megahertz, and 194 theorems across 1,558 declarations pass all six independent Lean 4.36.0 proof kernels!
+
+3
+00:02:18.287 --> 00:02:56.130
+<v Tariq>And look at the physical shunt telemetry paired with it in lut-adapt v3.6, Amara: waiOS now executes deterministically across 20 hardware and runtime fabrics, and in Window 31 on NVIDIA Jetson AGX Thor inline DC current shunts, compiled table-and-integer execution delivers 231.49x and 393.1x physical measured_j reductions against Window 27 baselines — keeping board-level measured_j strictly orthogonal to CPU counter reported_j and synthesized RTL est_j!
+
+4
+00:02:56.320 --> 00:03:29.583
+<v Nia>Now let me bring out the auditor's scalpel on Kits Number 8 and Number 9 in openie-research-experiments commit 33d0ddce! Two industry myths needed hard falsifiers. Myth one: letting an AI coding agent write both a function and its own unit tests in one shared chat context. Myth two: assuming WebAssembly instruction 'fuel' counters measure real hardware energy. Devon, how badly did shared-context self-grading fail in Kit Number 8?
+
+5
+00:03:29.853 --> 00:04:03.476
+<v Devon>It failed catastrophically, Nia! When the model shared context between code and tests, 199 out of 200 injected bugs escaped right past its own test suite! In Kit Number 8, enforcing Spec orthogonal to Impl — strict context isolation between specification and implementation — backed by a 100 percent abstract-syntax-tree Mutant Kill Gate drove escaped bugs down to 0 out of 200 while cutting AMD Zen 5 RAPL reported_j energy by 45.22x!
+
+6
+00:04:03.746 --> 00:05:00.025
+<v Tariq>And Kit Number 9 demolished the instruction-fuel myth! We built M3: a 1,882-byte no_std, zero-WASI WebAssembly commit gate running inside slice-isolated Wasmtime 50.0.1 at 1.04 microseconds warm latency and 777.8 microjoules RAPL reported_j. When we executed two workloads burning the exact same 330,000,004 deterministic Wasmtime fuel ticks — one L1-cache hot, one thrashing DRAM — real socket joules diverged by 10.36x! Instruction counters cannot see DRAM row activations! And to guarantee zero ecosystem lock-in, Kit Number 9 ships drop-in standards bridges to RFC 9052 COSE_Sign1, FlatBuffers, OpenTelemetry, and MLIR-CIRCT!
+
+7
+00:05:00.295 --> 00:05:19.572
+<v Amara>That 10.36x DRAM gap is the clearest proof yet of why an operating system has to meter joules and isolate memory capabilities at the microkernel boundary! Devon, walk us into JouleOS Horizon H56 at commit d744028.
+
+8
+00:05:19.842 --> 00:06:01.042
+<v Devon>JouleOS Horizon H56 scales our seL4 microkernel hypervisor to 26 capability-isolated protection domains plus 3 virtual machines — with exactly zero lines of device driver, TLS, JSON, or Ed25519 code inside Ring-0! Every VirtIO 1.2 MultiPort channel and our full post-quantum cryptographic suite — ML-KEM, ML-DSA, stateless hash-based SLH-DSA, and Ascon authenticated encryption — executes in unprivileged user protection domains, backed by 55 machine-checked Lean 4.36.0 theorems!
+
+9
+00:06:01.312 --> 00:06:28.195
+<v Tariq>And on embedded silicon, Horizon H56 runs live on the Alif Ensemble DK-E7 board driving dual Arm Ethos-U55 microNPUs under J28 quorum enforcement, while open-standards closes Joule Control Protocol conformance suites C17, C21, C25, and C36 alongside JCR-1 version 1.2 post-quantum composite signatures!
+
+10
+00:06:28.385 --> 00:06:43.457
+<v Nia>Now let's test the physical engineering and scholarly provenance layers before we sign off! What landed between November 25th and 29th across solid 3D CAD geometry, standard-cell hardware proofs, and citation retraction hygiene in The Commons?
+
+11
+00:06:43.727 --> 00:07:23.953
+<v Devon>On mechanical geometry and simulation, OpenIE-CAD at commit 0f9c555b closes CADGenBench using autonomous six-tool occt_* OpenCASCADE boundary-representation part editing, paired with Ferrum version 49.0 stepping 30 deterministic Q16.16 fixed-point physics worlds! Right beside it, Mathground version 58.0 at commit 774fd47 reaches 702 mathematical pillars, 48 out of 48 verified cells_sim.v standard-cell Verilog models, and 450 formal proofs!
+
+12
+00:07:24.223 --> 00:07:52.991
+<v Tariq>And Commons Scholar version 65 in media-scholar commit 7e1e959 locks down scholarly integrity: truth.lock audits every BibTeX reference against live RetractionWatch feeds so retracted or mangled citations cannot slip into syntheses, while a C2SP witness quorum and a Rekor post-quantum transparency log anchor every ingested disclosure at scholar.askdavidc.ai!
+
+13
+00:07:53.261 --> 00:08:41.935
+<v Amara>175.07-megabyte enwik9 compression, 0 out of 200 escaped mutants under Spec orthogonal to Impl, 1.04-microsecond M3 Wasmtime gates with zero-lock-in standards bridges, 26-protection-domain seL4 JouleOS H56, autonomous OpenIE-CAD, 702-pillar Mathground v58, and RetractionWatch-audited Commons Scholar v65! All nineteen OpenIE Research Radio broadcasts are now sealed inside a unified WAI1 BLAKE3 and Ed25519 Merkle bundle — let the player auto-advance into Episode Eighteen, Episode Seventeen, and our full global archive!

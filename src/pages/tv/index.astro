@@ -116,6 +116,12 @@ const ecosystemChannels = {
     if ((ch.id === 'avalanche' || ch.id === 'compute' || ch.id === 'synthesis') && !list.includes('from-ephemeral-inference-to-compiled-agency')) {
       list = ['from-ephemeral-inference-to-compiled-agency', ...list];
     }
+    if ((ch.id === 'synthesis' || ch.id === 'compute' || ch.id === 'knowledge') && !list.includes('rce-form-jepa')) {
+      list = ['rce-form-jepa', ...list];
+    }
+    if ((ch.id === 'stack' || ch.id === 'compute' || ch.id === 'avalanche') && !list.includes('standards-spec-barrier')) {
+      list = ['standards-spec-barrier', ...list];
+    }
     if ((ch.id === 'avalanche' || ch.id === 'compute') && !list.includes('lut6-codon-nucleus')) {
       list = [...list, 'lut6-codon-nucleus'];
     }
@@ -129,7 +135,7 @@ const initialStudy =
 const initialTier = initialStudy.tiers['90s'] ?? Object.values(initialStudy.tiers)[0];
 
 const categories = [
-  'All 29',
+  'All 31',
   'Foundations & Thermodynamics',
   'Reality Code Engine',
   'Null & Benchmarks',
@@ -157,7 +163,7 @@ const isoDuration = (sec: number) => `PT${Math.max(1, Math.round(sec))}S`;
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
-  name: 'OpenIE Research TV — 116 Plain-Language Research & Ecosystem Films Across 29 Topics',
+  name: 'OpenIE Research TV — 124 Plain-Language Research & Ecosystem Films Across 31 Topics',
   description: tvCatalog.studio_disclosure,
   numberOfItems: tvCatalog.film_count,
   itemListElement: studies.flatMap((s, sIdx) =>
@@ -171,7 +177,7 @@ const jsonLd = {
           name: `${s.short_title} (${tierLabels[t]})`,
           description: td.hook,
           thumbnailUrl: `${SITE}${s.poster_url}`,
-          uploadDate: '2026-11-23',
+          uploadDate: '2026-11-29',
           duration: isoDuration(td.duration_s),
           contentUrl: `${SITE}${td.video_url}`,
           embedUrl: `${SITE}/tv/?study=${s.id}&tier=${t}`,
@@ -189,8 +195,8 @@ const jsonLd = {
 ---
 
 <Layout
-  title="OpenIE Research TV — 116 Plain-Language Research Films (15s to 3m)"
-  description="Watch all 29 OpenIE research studies (led by Capstone Study #29 From Ephemeral Inference to Compiled Agency) and *.openie.dev channel openers across four plain-language depth slots (15s Three Plain Points, 45s Everyday Example, 90s Full Briefing, and 3-Minute 3D Deep Cut)—starting with the three layperson takeaways and free of unexplained acronyms."
+  title="OpenIE Research TV — 155 Plain-Language Research Films (15s to 3m + 9:16)"
+  description="Watch all 31 OpenIE research studies (including FormJEPA, Spec-Fidelity & Standards Bridge, and Capstone Study #29 From Ephemeral Inference to Compiled Agency) and *.openie.dev channel openers across four plain-language depth slots (15s Three Plain Points, 45s Everyday Example, 90s Full Briefing, and 3-Minute 3D Deep Cut)—starting with the three layperson takeaways and free of unexplained acronyms."
 >
   <Fragment slot="head">
     <script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd)} />
@@ -267,7 +273,7 @@ const jsonLd = {
 
         <div class="flex flex-wrap items-center gap-2">
           <button type="button" data-playlist-btn="tiktok" aria-pressed="false" class="tv-playlist-btn min-h-[38px] inline-flex items-center font-mono text-xs px-3 py-2 rounded-lg border border-emerald-400/45 text-emerald-300 bg-emerald-500/10 hover:bg-emerald-500/20 cursor-pointer transition-all">
-            ▶ Reel All 29 TikToks (9:16)
+            ▶ Reel All {studies.length} TikToks (9:16)
           </button>
           <button type="button" data-playlist-btn="15s" aria-pressed="false" class="tv-playlist-btn min-h-[38px] inline-flex items-center font-mono text-xs px-3 py-2 rounded-lg border border-brand-amber/40 text-brand-amber bg-brand-amber/10 hover:bg-brand-amber/20 cursor-pointer transition-all">
             ▶ Play All 15s (3 Points)
@@ -480,11 +486,11 @@ const jsonLd = {
               </div>
             </div>
 
-            <!-- Extended Audio Description Inline Geometry Drawer (29 / 29 Studies) -->
+            <!-- Extended Audio Description Inline Geometry Drawer (31 / 31 Studies) -->
             <div id="tv-ad-drawer" class="hidden mt-3 pt-3 border-t border-emerald-400/30">
               <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
                 <span class="font-mono text-[11px] uppercase tracking-wider text-emerald-300 font-semibold">
-                  Extended Audio Description · 29/29 Catalog Visual Geometry · WCAG 2.2 AA
+                  Extended Audio Description · {studies.length}/{studies.length} Catalog Visual Geometry · WCAG 2.2 AA
                 </span>
                 <a id="tv-ad-vtt-link" href="/media/tv/accessibility/from-ephemeral-inference-to-compiled-agency-15s.ad.vtt" class="font-mono text-[11px] text-emerald-300 no-underline hover:underline">
                   WebVTT (.ad.vtt) ↗
@@ -667,14 +673,14 @@ const jsonLd = {
         <input
           id="tv-search-input"
           type="search"
-          placeholder="Search 29 topics, 3-bullet summaries & transcripts..."
+          placeholder={`Search ${studies.length} topics, 3-bullet summaries & transcripts...`}
           aria-label="Search studies, plain-word bullets, and film transcripts"
           class="font-body text-sm px-3.5 py-2 rounded-lg bg-white/5 border border-brand-border text-brand-white placeholder:text-brand-gray focus:border-brand-amber w-full md:w-80"
         />
       </div>
     </div>
     <div id="tv-visible-count" class="font-mono text-xs text-brand-gray mb-5">
-      29 / 29 studies shown (145 horizontal + 9:16 films)
+      {studies.length} / {studies.length} studies shown ({coverageSummary.total_films_count} horizontal + 9:16 films)
     </div>
 
     <!-- 29-Topic × 4-Tier Visual Grid (Each Card Leads With Its 3 Plain-Words Bullets, J/min Badge & Source Sheet) -->
@@ -1098,7 +1104,7 @@ const jsonLd = {
         if (pBulletsBox) pBulletsBox.classList.add('hidden');
       } else if (adActive) {
         if (auxStatus) auxStatus.textContent = '🎧 Extended Audio Description Active · Stereo -16 LUFS (.ad.m4a)';
-        if (auxGateBadge) auxGateBadge.textContent = 'WCAG 2.2 AA · 29/29 Catalog';
+        if (auxGateBadge) auxGateBadge.textContent = 'WCAG 2.2 AA · 31/31 Catalog';
         if (pBulletsBox) pBulletsBox.classList.add('hidden');
       } else if (varObj) {
         const lLabel = lgMeta ? (lgMeta.native + ' · ' + lgMeta.name) : varObj.lang;

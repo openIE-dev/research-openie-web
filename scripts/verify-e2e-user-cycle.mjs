@@ -749,35 +749,36 @@ async function verifyHeadlessBrowserUserJourneys() {
       fail(`Journey 2 (/tv/) failed: ${JSON.stringify(tvCheck)}`);
     }
 
-    // Journey 3: /radio/ — Segment-End Auto-Advance (ep17 -> ep01-global-literature-radar.m4a!)
+    // Journey 3: /radio/ — Segment-End Auto-Advance (ep19 -> ep18-form-jepa-constellation-270.m4a!)
     await navigateAndSettle('/radio/', 1400);
     const radioCheck = await cdp.eval(`(async () => {
       const a = document.getElementById('radio-audio');
       await new Promise((resolve, reject) => {
         if (a.readyState >= 1) return resolve();
         a.addEventListener('loadedmetadata', resolve, { once: true });
-        a.addEventListener('error', () => reject(new Error('initial ep17 audio error')), { once: true });
-        setTimeout(() => reject(new Error('initial ep17 metadata timeout')), 7000);
+        a.addEventListener('error', () => reject(new Error('initial ep19 audio error')), { once: true });
+        setTimeout(() => reject(new Error('initial ep19 metadata timeout')), 7000);
       });
       const initialEp = window.openieRadio.getNowPlaying().studio_deck.episode_id;
-      // Simulate segment ending -> auto-advances into ep01-global-literature-radar.m4a!
+      // Simulate segment ending -> auto-advances into ep18-form-jepa-constellation-270.m4a!
       a.dispatchEvent(new Event('ended'));
       await new Promise((resolve, reject) => {
         const check = () => {
-          if (a.getAttribute('src').includes('ep01-global-literature-radar') && a.readyState >= 1) return resolve();
+          if (a.getAttribute('src').includes('ep18-form-jepa-constellation-270') && a.readyState >= 1) return resolve();
         };
         a.addEventListener('loadedmetadata', () => setTimeout(resolve, 150), { once: true });
-        a.addEventListener('error', () => reject(new Error('ep01 auto-advance audio error')), { once: true });
+        a.addEventListener('error', () => reject(new Error('ep18 auto-advance audio error')), { once: true });
         check();
-        setTimeout(() => reject(new Error('ep01 auto-advance metadata timeout: src=' + a.getAttribute('src') + ' rs=' + a.readyState)), 8000);
+        setTimeout(() => reject(new Error('ep18 auto-advance metadata timeout: src=' + a.getAttribute('src') + ' rs=' + a.readyState)), 8000);
       });
       const afterEp = window.openieRadio.getNowPlaying().studio_deck.episode_id;
       return { initialEp, afterEp, src: a.getAttribute('src'), dur: a.duration, err: a.error ? a.error.code : null };
     })()`);
     if (
       assertZeroPageFaults('Journey 3 (/radio/ segment-end auto-advance)') &&
-      radioCheck.afterEp === 'ep01-global-literature-radar' &&
-      radioCheck.dur > 200 &&
+      radioCheck.initialEp === 'ep19-ltcb-cm7-standards-sel4-h56' &&
+      radioCheck.afterEp === 'ep18-form-jepa-constellation-270' &&
+      radioCheck.dur > 400 &&
       !radioCheck.err
     ) {
       ok(

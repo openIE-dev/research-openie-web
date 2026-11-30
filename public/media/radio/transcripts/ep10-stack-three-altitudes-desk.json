@@ -431,10 +431,10 @@
       "href": "/papers/satiation/"
     }
   ],
-  "canonical_id": "art:radio:ep10-stack-three-altitudes-desk:17ed5915b92c38e1",
+  "canonical_id": "art:radio:ep10-stack-three-altitudes-desk:5663ff95c40c762b",
   "wai_envelope_url": "/media/radio/wai/ep10-stack-three-altitudes-desk.wai",
-  "wai_content_blake3": "4bb76f4f6ea8e3840007b31886ed67659424d0dca836c4b260219cfd6a18e848",
-  "wai_sha256": "4a46eb19e47ec02828e81dc4f8a79ab51a97fcfe66446c443c2dd831aa4a0862",
-  "wai_byte_length": 5161,
+  "wai_content_blake3": "945818624d80141a86b46d29ec0a400bbc7ca08e581dbe1f2604b20abce4f849",
+  "wai_sha256": "e2139743a47b54dd9c9aca42e79623529f3d5f505d622c384206dc40fe23f5e1",
+  "wai_byte_length": 5162,
   "commons_citation_url": "https://scholar.askdavidc.ai/idea?id=146829a81a9dd873"
 }

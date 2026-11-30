@@ -1,0 +1,47 @@
+{
+  "schema": "openie.tiktok_post_bundle.v2",
+  "study_id": "rce-form-jepa",
+  "canonical_id": "blake3:tv:2768492eb3367ec1b4d713956d3384f3b18eb06c1697c69b00f8f3ea4efd43d4",
+  "provenance_status": "Signed Provenance \u00b7 Self-Checked",
+  "verification_url": "https://blog.openie.dev/verification/",
+  "glossary_url": "https://blog.openie.dev/glossary/",
+  "canonical_blog_url": "https://blog.openie.dev/posts/form-jepa-sub180mb-enwik9-and-horizon-h56/",
+  "canonical_paper_url": "https://research.openie.dev/papers/rce-form-jepa/",
+  "replication_kit_url": "https://github.com/openIE-dev/rce/commit/8efcd0b0",
+  "source_sheet_url": "https://research.openie.dev/sourcesheets/rce-form-jepa/",
+  "license": "CC0-1.0",
+  "short_vertical_9x16": {
+    "video_uri": "/media/tv/tiktok/rce-form-jepa-tiktok.mp4",
+    "poster_uri": "/media/tv/tiktok/rce-form-jepa-tiktok.jpg",
+    "vtt_uri": "/media/tv/tiktok/rce-form-jepa-tiktok.vtt",
+    "resolution": "1080x1920",
+    "fps": 60,
+    "duration_s": 33.08,
+    "safe_zone_verified": true,
+    "sha256": "4f8e16db81aaca13bba8ecf8d34e9e5466c7eb91ab44d47be2724eb1fee68c43"
+  },
+  "caption_utf16_chars": 1199,
+  "caption": "FormJEPA: Canonical Program World Models & 500 Hz Robot Verification - 23.99/24 Rank \u00b7 96/96 Verified \u00b7 0.48 mm @ 500 Hz (@ 8efcd0b0)\n\n1) Ordinary code models waste capacity guessing variable names and punctuation, whereas canonical positional structure maps equivalent Rust, Python, and C code to the exact same point.\n2) Across four federated machines, variance-preserving world models keep nearly full twenty-four-dimensional rank and synthesize all ninety-six unseen programs with zero escaped bugs and five-thousand-fold lookup savings.\n3) Checked programs run ninety-four point four percent of standard library operations directly in memory and guide a five-hundred-hertz simulated robotic actuator within half a millimeter.\n\nEnergy (On-Chip Counters (IOReport & RAPL)): Signed Provenance \u00b7 Self-Checked (@ 8efcd0b0). Apple M5 Max and AMD Zen 5 on-chip counters kept strictly orthogonal to shunts and estimates; MuJoCo 4.0.1 is simulation-in-the-loop, not physical robot bench power.\nFull open-access proof & interactive lab: research.openie.dev \u00b7 CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai \u00b7 Source sheet: https://research.openie.dev/sourcesheets/rce-form-jepa/",
+  "api_v2_endpoint": "https://open.tiktokapis.com/v2/post/publish/video/init/",
+  "api_v2_status_endpoint": "https://open.tiktokapis.com/v2/post/publish/status/fetch/",
+  "api_v2_init_payload": {
+    "post_info": {
+      "title": "FormJEPA: Canonical Program World Models & 500 Hz Robot Verification - 23.99/24 Rank \u00b7 96/96 Verified \u00b7 0.48 mm @ 500 Hz (@ 8efcd0b0)\n\n1) Ordinary code models waste capacity guessing variable names and punctuation, whereas canonical positional structure maps equivalent Rust, Python, and C code to the exact same point.\n2) Across four federated machines, variance-preserving world models keep nearly full twenty-four-dimensional rank and synthesize all ninety-six unseen programs with zero escaped bugs and five-thousand-fold lookup savings.\n3) Checked programs run ninety-four point four percent of standard library operations directly in memory and guide a five-hundred-hertz simulated robotic actuator within half a millimeter.\n\nEnergy (On-Chip Counters (IOReport & RAPL)): Signed Provenance \u00b7 Self-Checked (@ 8efcd0b0). Apple M5 Max and AMD Zen 5 on-chip counters kept strictly orthogonal to shunts and estimates; MuJoCo 4.0.1 is simulation-in-the-loop, not physical robot bench power.\nFull open-access proof & interactive lab: research.openie.dev \u00b7 CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai \u00b7 Source sheet: https://research.openie.dev/sourcesheets/rce-form-jepa/",
+      "privacy_level": "PUBLIC_TO_EVERYONE",
+      "disable_duet": false,
+      "disable_comment": false,
+      "disable_stitch": false,
+      "video_cover_timestamp_ms": 1500,
+      "brand_content_toggle": false,
+      "brand_organic_toggle": false,
+      "is_aigc": true
+    },
+    "source_info": {
+      "source": "PULL_FROM_URL",
+      "video_url": "https://research.openie.dev/media/tv/tiktok/rce-form-jepa-tiktok.mp4"
+    }
+  },
+  "privacy_level": "PUBLIC_TO_EVERYONE",
+  "is_aigc": true,
+  "content_blake3": "753d5ee4d3d6e85e041c847fdc1df5963591cff0895d36ea20bb422318910356"
+}

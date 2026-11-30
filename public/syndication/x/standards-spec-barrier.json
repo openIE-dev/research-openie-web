@@ -1,0 +1,83 @@
+{
+  "schema": "openie.x_thread_bundle.v2",
+  "study_id": "standards-spec-barrier",
+  "canonical_id": "blake3:tv:4a8cb2ffe7efc7d03f1026048ad40f4ace6c1881e30bcf623c500eab8484311c",
+  "provenance_status": "Signed Provenance \u00b7 Self-Checked",
+  "verification_url": "https://blog.openie.dev/verification/",
+  "glossary_url": "https://blog.openie.dev/glossary/",
+  "license": "CC0-1.0",
+  "post_count": 5,
+  "max_weighted_chars": 266,
+  "card_video_uri": "/media/tv/tiktok/standards-spec-barrier-tiktok.mp4",
+  "fallback_video_uri": "/media/tv/films/standards-spec-barrier-15s.mp4",
+  "medium_crosslink_uri": "https://blog.openie.dev/posts/form-jepa-sub180mb-enwik9-and-horizon-h56/",
+  "canonical_blog_url": "https://blog.openie.dev/posts/form-jepa-sub180mb-enwik9-and-horizon-h56/",
+  "canonical_paper_url": "https://research.openie.dev/standards/",
+  "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments/commit/33d0ddce",
+  "public_repo_url": "https://github.com/openIE-dev/openie-research-experiments",
+  "zero_urls_in_post_1": true,
+  "posts": [
+    {
+      "position": 1,
+      "role": "hook_video_card",
+      "text": "Drop-In Standards & The Spec-Fidelity Barrier [T/E/M \u00b7 reported_j @ 33d0ddce]\n\nShared-context AI tests miss 199/200 mutants (99.5%). Air-gapping Spec != Impl behind a 100% AST mutant gate + grammar mask drops escapes to 0/200 & cuts Zen 5 RAPL energy 45.22x.",
+      "weighted_chars": 258,
+      "raw_chars": 258,
+      "urls": [],
+      "in_reply_to_position": null,
+      "media": {
+        "video_uri": "/media/tv/tiktok/standards-spec-barrier-tiktok.mp4",
+        "fallback_video_uri": "/media/tv/films/standards-spec-barrier-15s.mp4",
+        "poster_uri": "/media/tv/tiktok/standards-spec-barrier-tiktok.jpg",
+        "vtt_uri": "/media/tv/tiktok/standards-spec-barrier-tiktok.vtt",
+        "aspect_ratio": "9:16",
+        "resolution": "1080x1920",
+        "fps": 60,
+        "media_category": "tweet_video"
+      }
+    },
+    {
+      "position": 2,
+      "role": "methods_and_sample_bounds",
+      "text": "1/2 Open-standards bridge (Kit #9 @ 33d0ddce, zero lock-in):\n- RFC 9052 COSE_Sign1: 144.7 B (61.1% smaller than JSON on 10k receipts)\n- FlatBuffers: 0.65 us zero-copy read\n- OTel guard: blocks 3/3 cross-class joule sums\n- MLIR/CIRCT: 0/1,024 iverilog 13.0 mismatches",
+      "weighted_chars": 266,
+      "raw_chars": 266,
+      "urls": [],
+      "in_reply_to_position": 1
+    },
+    {
+      "position": 3,
+      "role": "telemetry_and_scope_limits",
+      "text": "2/2 Sub-millijoule M3 Wasm gate & fuel-joule divergence:\n- 1,882 B no_std zero-WASI Wasmtime 50.0.1 checks 4/4 invariants in 1.04 us warm (777.8 uJ)\n- Exact 330,000,004 Wasm fuel burns 1.35 J in L1 ALU vs 14.00 J on 64 MiB DRAM (10.36x gap)",
+      "weighted_chars": 240,
+      "raw_chars": 240,
+      "urls": [],
+      "in_reply_to_position": 2
+    },
+    {
+      "position": 4,
+      "role": "signed_provenance_self_checked",
+      "text": "Signed Provenance \u00b7 Self-Checked (human_in_gate=false; not peer-reviewed):\n- Evidence: [T]/[E]/[M] \u00b7 reported_j \u00b7 WAI1 blake3:4a8cb2ffe7ef...\n- Verification: https://blog.openie.dev/verification/\n- Glossary: https://blog.openie.dev/glossary/",
+      "weighted_chars": 217,
+      "raw_chars": 241,
+      "urls": [
+        "https://blog.openie.dev/verification/",
+        "https://blog.openie.dev/glossary/"
+      ],
+      "in_reply_to_position": 3
+    },
+    {
+      "position": 5,
+      "role": "canonical_blog_paper_and_replicate",
+      "text": "Read & replicate Kits #8 & #9 (@ 33d0ddce) (CC0-1.0):\n- Essay: https://research.openie.dev/standards/\n- Paper: https://research.openie.dev/standards/\n- Replicate: https://github.com/openIE-dev/openie-research-experiments/commit/33d0ddce",
+      "weighted_chars": 156,
+      "raw_chars": 236,
+      "urls": [
+        "https://research.openie.dev/standards/",
+        "https://research.openie.dev/standards/",
+        "https://github.com/openIE-dev/openie-research-experiments/commit/33d0ddce"
+      ],
+      "in_reply_to_position": 4
+    }
+  ]
+}

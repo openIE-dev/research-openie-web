@@ -2,69 +2,73 @@ WEBVTT
 NOTE OpenIE Research TV v3.0 — rce (90s) Narrator Alice
 
 1
-00:00:00.320 --> 00:00:04.066
-First, you write a program once as one clear blueprint,
+00:00:00.320 --> 00:00:06.083
+First, every two hundred seventy grammar-measured languages across twelve thousand catalogued languages express
 
 2
-00:00:04.066 --> 00:00:08.016
-and the computer generates matching code across languages.
+00:00:06.083 --> 00:00:11.223
+the same one hundred thirteen constructs, which one lossless state-machine blueprint captures once.
 
 3
-00:00:08.516 --> 00:00:13.272
-Second, every possible input must have a declared outcome up front,
+00:00:11.383 --> 00:00:19.231
+Second, from one checked blueprint, the engine emits matching high-level languages plus native sixty-four-bit machine code across Arm,
 
 4
-00:00:13.272 --> 00:00:16.608
-preventing hidden crashes before anything runs.
+00:00:19.231 --> 00:00:23.331
+x86, and open reduced-instruction processors with zero silent crashes.
 
 5
-00:00:17.108 --> 00:00:21.836
-Third, every repair that passes the checker is saved and reused,
+00:00:23.491 --> 00:00:28.052
+Third, sixty-four proof modules pass all six independent checkers while canonical
 
 6
-00:00:21.836 --> 00:00:24.421
-so you never pay twice for one fix.
+00:00:28.052 --> 00:00:34.133
+world models and ninety-four-percent in-process standard libraries replay verified solutions in microjoules.
 
 7
-00:00:24.921 --> 00:00:30.208
-A short request like make checkout faster can mean ten different things, and
+00:00:34.293 --> 00:00:41.698
+Why do hundreds of programming languages exist when processors execute the same basic steps? Across 12,117 catalogued
 
 8
-00:00:30.208 --> 00:00:36.400
-rewriting it across server, browser, and mobile languages loses edge cases at every step.
+00:00:41.698 --> 00:00:50.115
+languages in The Language Constellation, 100 percent of all 270 grammar-measured languages decompose into 113 universal computational
 
 9
-00:00:36.400 --> 00:00:43.634
-Writing one complete state-machine blueprint captures exact meaning once and keeps every target aligned.
+00:00:50.115 --> 00:00:59.101
+constructs, and even declarative Mercury programs lift cleanly through a high-level intermediate representation oracle into one lossless Form.
 
 10
-00:00:44.134 --> 00:00:49.440
-Every program in the Reality Code Engine is a total functional state machine.
+00:00:59.261 --> 00:01:05.459
+Every Form is a total database functional state machine where every input either steps cleanly or
 
 11
-00:00:49.440 --> 00:00:55.022
-Each incoming event either advances the state cleanly or records an explicit kept
+00:01:05.459 --> 00:01:13.383
+logs an atomic kept step. Alongside deterministic Rust, Python, JavaScript, and Scala emitters, native backends now generate
 
 12
-00:00:55.022 --> 00:01:02.257
-step that leaves state untouched—and emitters then generate matching Rust, Python, JavaScript, and Scala.
+00:01:13.383 --> 00:01:22.712
+64-bit Arm, x86-64, and RISC-V RV64IM machine code with common subexpression elimination, register allocation, and instruction-latency scheduling.
 
 13
-00:01:02.757 --> 00:01:09.126
-Across sixty-four Lean 4 proof modules totaling five thousand five hundred thirty-seven theorem
+00:01:22.872 --> 00:01:32.060
+Canonical world models synthesize 96 of 96 single-procedure specs and 35 of 35 polyglot call-graph modules while
 
 14
-00:01:09.126 --> 00:01:15.630
-constants and two thousand two hundred twenty-one active conformance checks, zero checks fail—and
+00:01:32.060 --> 00:01:42.396
+1,208 of 1,280 standard-library operations run directly in process. Across 64 Lean 4.36.0 modules in sandboxed bubblewrap, all
 
 15
-00:01:15.630 --> 00:01:22.133
-checking, running, and emitting all sixty-two example blueprints costs fifteen point four joules.
+00:01:42.396 --> 00:01:52.814
+six independent proof kernels verify 5,393 theorem constants, and 2,221 conformance checks pass at 49.04 millijoules per check.
 
 16
-00:01:22.633 --> 00:01:28.437
-Because accepted repairs are stored by structural shape and replayed in microseconds,
+00:01:52.974 --> 00:01:58.588
+Every boundary stays transparent: twelve newer Draft-0.9 Appendix F.9 theorem statements remain
 
 17
-00:01:28.437 --> 00:01:33.285
-the engine calls an AI model only when no stored solution or rule fits.
+00:01:58.588 --> 00:02:03.611
+open, fifteen conformance slots are reserved, and all energy readings come from Apple
+
+18
+00:02:03.611 --> 00:02:09.106
+M5 Max on-chip counters without an external wall meter under Signed Provenance, Self-Checked.

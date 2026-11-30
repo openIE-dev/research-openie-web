@@ -2,13 +2,13 @@ WEBVTT
 NOTE OpenIE Research TV v1.0 Surrey/NJIT Ranked Non-Speech & Speaker Cues — jouleos (15s)
 
 1
-00:00:00.220 --> 00:00:06.821
-[key chime: hardware lookup stage activates] <v Narrator>First, today's computers stack many separate layers, and AI agents are bolted on top unchanged.
+00:00:00.220 --> 00:00:10.865
+[key chime: 26-PD seL4 Ring-3 isolation boundary locks] <v Narrator>First, instead of bolting AI agents onto legacy kernels, twenty-six isolated user domains and three virtual machines run atop a mathematically checked microkernel with zero kernel-mode drivers.
 
 2
-00:00:07.161 --> 00:00:13.074
-[low pulse: idle shunt baseline] <v Narrator>Second, none of those layers asks beforehand how much energy an agent's action will actually spend.
+00:00:11.165 --> 00:00:21.293
+[low pulse: Alif DK-E7 dual Ethos-U55 and DWMAC quorum active] <v Narrator>Second, every driver, network parser, and signature check stays unprivileged in user space while live four-core microcontroller silicon and dual neural accelerators enforce hardware quorum.
 
 3
-00:00:13.414 --> 00:00:20.048
-[lock tone: deterministic state verified] <v Narrator>Third, an agent machine must measure energy, enforce strict budgets, and refuse actions that break them.
+00:00:21.593 --> 00:00:31.723
+[lock tone: post-quantum ML-DSA and Ascon receipt committed] <v Narrator>Third, before any action commits, fifty-five formal proofs, post-quantum cryptographic seals, and seventy-eight-thousand-pair budget checks refuse uncertified or over-budget work.

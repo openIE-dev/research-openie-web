@@ -38,13 +38,13 @@ const syn = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/syndication-cat
 const concepts = JSON.parse(fs.readFileSync(path.join(ROOT, 'public/glossary/concepts.json'), 'utf8'));
 
 if (cov.schema_version !== '1.0.0') errs.push(`coverage.json schema_version expected "1.0.0", got "${cov.schema_version}"`);
-if (cov.studies_count !== tv.studies.length || cov.studies_count !== 29) {
+if (cov.studies_count !== tv.studies.length || cov.studies_count !== 31) {
   errs.push(`coverage.json studies_count (${cov.studies_count}) mismatches tv-catalog (${tv.studies.length})`);
 }
-if (cov.horizontal_films_count !== 116 || cov.vertical_films_count !== 29 || cov.total_films_count !== 145) {
-  errs.push(`coverage.json film counts expected 116 + 29 = 145, got ${cov.horizontal_films_count} + ${cov.vertical_films_count} = ${cov.total_films_count}`);
+if (cov.horizontal_films_count !== 124 || cov.vertical_films_count !== 31 || cov.total_films_count !== 155) {
+  errs.push(`coverage.json film counts expected 124 + 31 = 155, got ${cov.horizontal_films_count} + ${cov.vertical_films_count} = ${cov.total_films_count}`);
 }
-if (cov.radio_episodes_count !== rf.episodes.length || cov.radio_episodes_count !== 17) {
+if (cov.radio_episodes_count !== rf.episodes.length || cov.radio_episodes_count !== 19) {
   errs.push(`coverage.json radio_episodes_count (${cov.radio_episodes_count}) mismatches radio-feed (${rf.episodes.length})`);
 }
 if (cov.tiers?.T0?.count !== 12 || cov.tiers?.T1?.count !== 19 || cov.tiers?.Sign?.count !== 5) {
@@ -102,9 +102,10 @@ for (const s of syn.studies || []) {
 const FORBIDDEN_PATTERNS = [
   [/\b47-Language\b|\b47\s+Active\s+Languages\b/i, 'stale "47-Language" claim (must derive from coverage.json)'],
   [/\b20\s+voiced\b/i, 'stale "20 voiced" claim (must derive from coverage.json)'],
-  [/\b112\s+Plain-Language\b|\b112\s+films\b/i, 'stale "112 films" claim (catalog has 116 horizontal + 29 vertical = 145)'],
-  [/\bResearch TV\s*\(140\s+films\)/i, 'stale "140 films" claim (catalog has 145 films)'],
-  [/\b28\s*\/\s*28(?!\s*(?:<\/code>\s*)?hardware)\b|\bAll\s+28\s+Studies\b|\b28-Study\b/i, 'stale "28/28" study count (catalog has 29 studies)'],
+  [/\b112\s+Plain-Language\b|\b112\s+films\b|\b116\s+Plain-Language\b/i, 'stale "112/116 films" claim (catalog has 124 horizontal + 31 vertical = 155)'],
+  [/\bResearch TV\s*\((?:140|145)\s+films\)/i, 'stale "140/145 films" claim (catalog has 155 films)'],
+  [/\bResearch Radio\s*\(17\s+WAI1\)/i, 'stale "17 WAI1" claim (catalog has 19 WAI1 broadcasts)'],
+  [/\b28\s*\/\s*28(?!\s*(?:<\/code>\s*)?hardware)\b|\bAll\s+28\s+Studies\b|\b28-Study\b/i, 'stale "28/28" study count (catalog has 31 studies)'],
 ];
 
 function walkFiles(dir, extRe, out = []) {
@@ -135,12 +136,12 @@ for (const f of uiFiles) {
   });
 }
 
-// If dist/ exists, verify dist/transcripts/ has 46 semantic HTML transcripts and ZERO <table> elements
+// If dist/ exists, verify dist/transcripts/ has 50 semantic HTML transcripts and ZERO <table> elements
 const distTranscripts = path.join(ROOT, 'dist/transcripts');
 if (fs.existsSync(distTranscripts)) {
   const trHtmls = walkFiles(distTranscripts, /\.html$/);
-  if (trHtmls.length < 47) {
-    errs.push(`dist/transcripts expected >= 47 HTML pages (index + 29 TV + 17 Radio), found ${trHtmls.length}`);
+  if (trHtmls.length < 51) {
+    errs.push(`dist/transcripts expected >= 51 HTML pages (index + 31 TV + 19 Radio), found ${trHtmls.length}`);
   }
   for (const tf of trHtmls) {
     const html = fs.readFileSync(tf, 'utf8');
@@ -153,5 +154,5 @@ if (fs.existsSync(distTranscripts)) {
 if (errs.length) fail(errs);
 console.log(
   `coverage lint: CLEAN (${cov.studies_count} studies, ${cov.total_films_count} films, ${cov.radio_episodes_count} radio episodes, ` +
-  `${cov.totals.voiced_15s_languages_count} voiced / ${cov.spoken_selector_codes_count} selector langs, 29 [G0-G12] source sheets, 38 Mulberry+Tawasol concepts)`
+  `${cov.totals.voiced_15s_languages_count} voiced / ${cov.spoken_selector_codes_count} selector langs, ${cov.studies_count} [G0-G12] source sheets, 38 Mulberry+Tawasol concepts)`
 );

@@ -2,7 +2,7 @@
   "kind": "group",
   "track_alias": 1,
   "group_id": 17,
-  "root_hash": "d8bf20f8c3e406fd9096ebdbf1e4ef55ca225d952d65bad0d7e9afc4b8c52ea1",
+  "root_hash": "5a85e1a8c8e903977dcae3cf95cdcd53667e23ead2902c272237bcbb24042419",
   "leaf_count": 1,
   "joules_total": 0,
   "group_start": "2026-11-26T08:00:00Z",
@@ -10,11 +10,23 @@
   "signer_pubkey": "3289bd26e96cfaeaa3a376a729a0afe21a1b34fe92c997523a72e0b557ee3405",
   "signer_id": "https://research.openie.dev#radio-wai1-publisher",
   "parent_receipt_hash": null,
-  "sig": "f17aaed038a851a08b9606ca4aef713bb5d79467e07399bb947ec21fbbd5cf05519834bc6cc3069f49a390c5b60ef3d969683fb49a4c042d4e8398caed851c04",
-  "object_content_hash": "f8f008e1540e76198d3325bd614c7128e063e9a32de387ba8c8d69df2f0bb41c",
+  "sig": "785ee915382b31cfca5c7fa66eb6b249f1cf8cbc3ad641f7f30be650b4a8eb6c9445288f21a4c70970895e3a99e8a4b5c1c217ba3180c7cd33f0b78c548e410c",
+  "object_content_hash": "1eba71c0acc894fb6f73c6709aad48bd86d942202dfd13db58a7a632fbc5e778",
   "merkle_proof": {
     "siblings": [],
     "direction_bits": 0,
     "leaf_index": 0
+  },
+  "group_root_hash_19": "3848dc11b33dc9e47f1ee1410e7c1f6f20de729fad7c059ac9ebf893293c3f1f",
+  "group_merkle_proof_19": {
+    "siblings": [
+      "3040ff568eb3d9f707960cb5abb43bfe6f028710dc3087215d888ee0ebead81b",
+      "dc1de606432afa4a608f433bdfdea66640869ccb6999580140f3cea4191bdd24",
+      "369c1bd32a7f119317e7552ece7f59ea333fbc81aca5c3addcd0fa4681f417a8",
+      "e807aca2507594535c69ff689518c8057d256088675faf17806baf6ae9401b97",
+      "e4aada09dd9f763c0db7534bde1f95c0f2595a3f106ddf16ddead500facf287c"
+    ],
+    "direction_bits": 16,
+    "leaf_index": 16
   }
 }

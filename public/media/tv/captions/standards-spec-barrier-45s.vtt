@@ -1,0 +1,50 @@
+WEBVTT
+NOTE OpenIE Research TV v3.0 — standards-spec-barrier (45s) Narrator Samayra
+
+1
+00:00:00.280 --> 00:00:03.941
+First, shared-context AI tests miss 199 of 200 bugs,
+
+2
+00:00:03.941 --> 00:00:12.529
+whereas isolating specifications behind a mutant-killing gate drops escapes to zero and cuts chip energy forty-five times.
+
+3
+00:00:12.689 --> 00:00:18.628
+Second, clean-room safety rules map straight onto open industry standards—compact signed binary receipts,
+
+4
+00:00:18.628 --> 00:00:25.134
+sub-microsecond zero-copy buffers, telemetry guards, and verified hardware compilers—with zero proprietary lock-in.
+
+5
+00:00:25.294 --> 00:00:33.548
+Third, an eighteen-hundred-eighty-two-byte standalone WebAssembly gate enforces all four security invariants in one microsecond and under one millijoule,
+
+6
+00:00:33.548 --> 00:00:37.217
+while showing instruction counts diverge tenfold from memory energy.
+
+7
+00:00:37.377 --> 00:00:44.864
+Across forty tasks and two hundred syntax mutants at commit 33d0ddce, shared-context tests accepted 199
+
+8
+00:00:44.864 --> 00:00:54.313
+buggy programs, whereas context-isolated specifications behind a hundred-percent mutant-killing gate and in-loop grammar mask held
+
+9
+00:00:54.313 --> 00:01:00.346
+escapes at zero, ran 44.19 times faster, and cut AMD Zen 5 chip energy 45.22 times.
+
+10
+00:01:00.506 --> 00:01:07.623
+Clean-room rules snap onto IETF RFC 9052 signed receipts in 144.7 bytes, sub-microsecond
+
+11
+00:01:07.623 --> 00:01:16.034
+FlatBuffers, OpenTelemetry orthogonality guards, and CIRCT Verilog with zero of 1,024 mismatches—while a
+
+12
+00:01:16.034 --> 00:01:24.930
+1,882-byte zero-WASI Wasmtime 50.0.1 gate enforces four invariants in 1.04 microseconds and 777.8 microjoules.

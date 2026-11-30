@@ -7,12 +7,12 @@
     <title>OpenIE Research Radio</title>
     <link>https://research.openie.dev/radio/</link>
     <language>en-us</language>
-    <copyright>Open Interface Engineering, Inc.</copyright>
-    <lastBuildDate>Thu, 26 Nov 2026 08:30:00 GMT</lastBuildDate>
+    <copyright>Open Interface Engineering, Inc. (CC-BY-4.0 Audio · CC0-1.0 Metadata)</copyright>
+    <lastBuildDate>Sun, 29 Nov 2026 20:55:00 GMT</lastBuildDate>
     <atom:link href="https://research.openie.dev/radio/rss.xml" rel="self" type="application/rss+xml" />
-    <description>Global multi-voice research broadcasts auditing energy-per-completion, formal state machines, biological signaling ratchets, and live open-access science. AI Persona Disclosure: All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists (Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices (with multicultural neural fallback) and grounded strictly in verified Open Interface Engineering artifacts, deterministic pilot receipts, and live open-access literature feeds.</description>
+    <description>Global multi-voice research broadcasts auditing energy-per-completion, formal state machines, biological signaling ratchets, and live open-access science. AI Persona Disclosure: All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists (Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices (with multicultural neural fallback) and grounded strictly in verified Open Interface Engineering artifacts, deterministic pilot receipts, and live open-access literature feeds. Per-language RSS feeds: https://research.openie.dev/radio/&lt;lang&gt;/rss.xml · Coverage matrix: https://research.openie.dev/coverage.json</description>
     <itunes:author>Open Interface Engineering</itunes:author>
-    <itunes:summary>Global multi-voice research broadcasts auditing energy-per-completion, formal state machines, biological signaling ratchets, and live open-access science. AI Persona Disclosure: All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists (Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices (with multicultural neural fallback) and grounded strictly in verified Open Interface Engineering artifacts, deterministic pilot receipts, and live open-access literature feeds.</itunes:summary>
+    <itunes:summary>Global multi-voice research broadcasts auditing energy-per-completion, formal state machines, biological signaling ratchets, and live open-access science. AI Persona Disclosure: All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists (Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices (with multicultural neural fallback) and grounded strictly in verified Open Interface Engineering artifacts, deterministic pilot receipts, and live open-access literature feeds. Per-language RSS feeds: https://research.openie.dev/radio/&lt;lang&gt;/rss.xml · Coverage matrix: https://research.openie.dev/coverage.json</itunes:summary>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>false</itunes:explicit>
     <itunes:owner>
@@ -22,21 +22,58 @@
     <itunes:category text="Science" />
     <itunes:category text="Technology" />
     <item>
+      <guid isPermaLink="false">openie-radio-ep19-ltcb-cm7-standards-sel4-h56</guid>
+      <title>Ep. 19: Ep 19 · Sub-180 MB enwik9, Zero-Lock-In Standards &amp; 26-PD seL4: MoL-LTCB-CM7, M3 Wasmtime Gates, Horizon H56, and Commons v65</title>
+      <link>https://research.openie.dev/radio/#ep19-ltcb-cm7-standards-sel4-h56</link>
+      <pubDate>Sun, 29 Nov 2026 20:30:00 GMT</pubDate>
+      <description>Roundtable Cast: Amara, Devon, Tariq, Nia. Amara, Nia, Devon, and Tariq examine the late-November 2026 ecosystem convergence across lut-adapt-ai (@ f40d642), openie-research-experiments (@ 33d0ddce), joule-os-sota (@ d744028), open-standards, openie-cad (@ 0f9c555b), mathground-rs (@ 774fd47), and media-scholar (@ 7e1e959): how lut-adapt v3.6 (Claims LA-101..LA-104) drives MoL-LTCB-CM7 below 180 MB on 1.00 GB enwik9 (175.07 MB = 1.4006 bpb) and 21.41 MB on enwik8, closes 25/25 (100.0%) ARC-AGI-3 O-BFWS plus 31/183 multi-level tasks, scales waiOS to 20 fabrics with Window 31 Thor DC shunt 231.49x / 393.1x measured_j cuts, hits 133.03 MHz on openXC7, and proves 194 theorems / 1,558 declarations across 6 Lean 4.36.0 kernels; how Kits #8 and #9 enforce Spec ⊥ Impl + 100% AST Mutant Kill Gates (0/200 escaped bugs vs 199/200 shared-context, 45.22x Zen 5 RAPL cut) and ship M3 (1,882 B #![no_std] zero-WASI Wasmtime 50.0.1 gate at 1.04 µs warm / 777.8 µJ RAPL reported_j, exposing 10.36x DRAM joule divergence at exact 330,000,004 fuel parity) with drop-in COSE_Sign1, FlatBuffers, OpenTelemetry, and MLIR-CIRCT bridges; how JouleOS Horizon H56 isolates 26 protection domains and 3 VMs on seL4 with 0 Ring-0 driver/TLS/JSON/Ed25519 LoC, live Alif DK-E7 dual Ethos-U55 + J28 quorum, VirtIO 1.2 MultiPort, post-quantum ML-KEM/ML-DSA/SLH-DSA/Ascon, 55 Lean 4.36.0 theorems, JCP C17/C21/C25/C36, and JCR-1 v1.2 PQ composite signatures; and how OpenIE-CAD CADGenBench 6-tool occt_* editing + Ferrum v49.0 (30 Q16.16 worlds), Mathground v58.0 (702 pillars, 48/48 cells_sim.v, 450 proofs), and Commons Scholar v65 (truth.lock BibTeX/RetractionWatch audit + C2SP witness quorum + Rekor PQ TLog) complete the stack. — AI Persona Disclosure: All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists (Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices (with multicultural neural fallback) and grounded strictly in verified Open Interface Engineering artifacts, deterministic pilot receipts, and live open-access literature feeds.</description>
+      <itunes:subtitle>Amara, Nia, Devon, and Tariq audit MoL-LTCB-CM7 breaking &lt;180 MB on 1.00 GB enwik9 (175.07 MB = 1.4006 bpb), Spec ⊥ Impl 0/200 AST mutant gates, 1.04 µs M3 Wasmtime 50.0.1 fuel-vs-DRAM joule divergence, 26-PD seL4 JouleOS H56, OpenIE-CAD, Mathground v58.0, and Commons Scholar v65</itunes:subtitle>
+      <itunes:summary>Roundtable Cast: Amara, Devon, Tariq, Nia. Amara, Nia, Devon, and Tariq examine the late-November 2026 ecosystem convergence across lut-adapt-ai (@ f40d642), openie-research-experiments (@ 33d0ddce), joule-os-sota (@ d744028), open-standards, openie-cad (@ 0f9c555b), mathground-rs (@ 774fd47), and media-scholar (@ 7e1e959): how lut-adapt v3.6 (Claims LA-101..LA-104) drives MoL-LTCB-CM7 below 180 MB on 1.00 GB enwik9 (175.07 MB = 1.4006 bpb) and 21.41 MB on enwik8, closes 25/25 (100.0%) ARC-AGI-3 O-BFWS plus 31/183 multi-level tasks, scales waiOS to 20 fabrics with Window 31 Thor DC shunt 231.49x / 393.1x measured_j cuts, hits 133.03 MHz on openXC7, and proves 194 theorems / 1,558 declarations across 6 Lean 4.36.0 kernels; how Kits #8 and #9 enforce Spec ⊥ Impl + 100% AST Mutant Kill Gates (0/200 escaped bugs vs 199/200 shared-context, 45.22x Zen 5 RAPL cut) and ship M3 (1,882 B #![no_std] zero-WASI Wasmtime 50.0.1 gate at 1.04 µs warm / 777.8 µJ RAPL reported_j, exposing 10.36x DRAM joule divergence at exact 330,000,004 fuel parity) with drop-in COSE_Sign1, FlatBuffers, OpenTelemetry, and MLIR-CIRCT bridges; how JouleOS Horizon H56 isolates 26 protection domains and 3 VMs on seL4 with 0 Ring-0 driver/TLS/JSON/Ed25519 LoC, live Alif DK-E7 dual Ethos-U55 + J28 quorum, VirtIO 1.2 MultiPort, post-quantum ML-KEM/ML-DSA/SLH-DSA/Ascon, 55 Lean 4.36.0 theorems, JCP C17/C21/C25/C36, and JCR-1 v1.2 PQ composite signatures; and how OpenIE-CAD CADGenBench 6-tool occt_* editing + Ferrum v49.0 (30 Q16.16 worlds), Mathground v58.0 (702 pillars, 48/48 cells_sim.v, 450 proofs), and Commons Scholar v65 (truth.lock BibTeX/RetractionWatch audit + C2SP witness quorum + Rekor PQ TLog) complete the stack. — AI Persona Disclosure: All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists (Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices (with multicultural neural fallback) and grounded strictly in verified Open Interface Engineering artifacts, deterministic pilot receipts, and live open-access literature feeds.</itunes:summary>
+      <itunes:author>Open Interface Engineering</itunes:author>
+      <itunes:episode>19</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>08:44</itunes:duration>
+      <enclosure url="https://research.openie.dev/media/radio/ep19-ltcb-cm7-standards-sel4-h56.m4a" length="8940341" type="audio/x-m4a" />
+      <podcast:alternateEnclosure type="audio/ogg; codecs=opus" length="1677788" bitrate="24000" title="Low-Bandwidth 24 kbps Opus"><podcast:source uri="https://research.openie.dev/media/radio/opus/ep19-ltcb-cm7-standards-sel4-h56.opus" /></podcast:alternateEnclosure>
+      <podcast:transcript url="https://research.openie.dev/media/radio/captions/ep19-ltcb-cm7-standards-sel4-h56.vtt" type="text/vtt" language="en" />
+      <podcast:alternateEnclosure type="application/vnd.wai" length="6983" title="WAI1 Attested Transcript &amp; Metadata Envelope"><podcast:source uri="https://research.openie.dev/media/radio/wai/ep19-ltcb-cm7-standards-sel4-h56.wai" /></podcast:alternateEnclosure>
+    </item>
+    <item>
+      <guid isPermaLink="false">openie-radio-ep18-form-jepa-constellation-270</guid>
+      <title>Ep. 18: Ep 18 · FormJEPA, RepoFormJepa &amp; 270/270 Grammars: Non-Collapse World Models, 3-ISA Native Codegen, and 500 Hz MuJoCo Actuator Loops</title>
+      <link>https://research.openie.dev/radio/#ep18-form-jepa-constellation-270</link>
+      <pubDate>Sun, 29 Nov 2026 18:00:00 GMT</pubDate>
+      <description>Roundtable Cast: Cecily, Priya, Marcus, Kwame. Cecily, Marcus, Priya, and Kwame audit openIE-dev/rce (@ 8efcd0b0) and Pattern-Lang (@ 2628612): why surface syntax and arbitrary identifier names blinded autoregressive code models, and how stripping names into positional De Bruijn canonical form plus deterministic input-output probe traces lets FormJEPA steer synthesis while exact execution replay plus an EARS obligation gate decides admission; how 4-node heterogeneous FedAvg across Apple M5 Max (0.950 J IOReport reported_j, 5,172.3x G0 lookup ratio), AMD Zen 5 (3.007 J RAPL reported_j, 6,035.9x G0 ratio), NVIDIA Jetson AGX Thor, and Windows 11 holds 23.99 / 24.0 effective rank via VICReg + EMA and closes 96/96 (100.0%) holdout synthesis with 0 false admissions; how RepoFormJepa aligns 35/35 Rust, Python, and C modules (&lt; 10^-12 drift), reaches 1,208 / 1,280 (94.4%) G0 stdlib closure, and drives a 500 Hz closed-loop MuJoCo 4.0.1 actuator loop (0.48 mm error, 6.90 N force, 8,625 Pa pressure — strictly separated from physical robot bench rail power); and how the 12,117-language constellation reaches 270 / 270 (100.0%) measured tree-sitter grammars, 3-ISA native codegen (ARM64, x86-64, RISC-V RV64IM), Mercury HLDS-oracle lift, pure-RCE RFC 9180 HPKE and RFC 9420 MLS, and Pattern-Lang Phases 65–68 (SKY130A Pelgrom/PEX/DRC/LVS, 0.25 mm peg-in-hole, and KV260 HIL gen=27). — AI Persona Disclosure: All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists (Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices (with multicultural neural fallback) and grounded strictly in verified Open Interface Engineering artifacts, deterministic pilot receipts, and live open-access literature feeds.</description>
+      <itunes:subtitle>Cecily, Marcus, Priya, and Kwame examine De Bruijn canonical program forms, 4-node FedAvg FormJEPA (23.99/24.0 rank, 96/96 holdout, 0 false admissions), RepoFormJepa 35/35 polyglot modules, 500 Hz MuJoCo 4.0.1 control, 270/270 grammars with ARM64/x86-64/RV64IM native codegen, and Pattern-Lang SKY130A + KV260 HIL closure</itunes:subtitle>
+      <itunes:summary>Roundtable Cast: Cecily, Priya, Marcus, Kwame. Cecily, Marcus, Priya, and Kwame audit openIE-dev/rce (@ 8efcd0b0) and Pattern-Lang (@ 2628612): why surface syntax and arbitrary identifier names blinded autoregressive code models, and how stripping names into positional De Bruijn canonical form plus deterministic input-output probe traces lets FormJEPA steer synthesis while exact execution replay plus an EARS obligation gate decides admission; how 4-node heterogeneous FedAvg across Apple M5 Max (0.950 J IOReport reported_j, 5,172.3x G0 lookup ratio), AMD Zen 5 (3.007 J RAPL reported_j, 6,035.9x G0 ratio), NVIDIA Jetson AGX Thor, and Windows 11 holds 23.99 / 24.0 effective rank via VICReg + EMA and closes 96/96 (100.0%) holdout synthesis with 0 false admissions; how RepoFormJepa aligns 35/35 Rust, Python, and C modules (&lt; 10^-12 drift), reaches 1,208 / 1,280 (94.4%) G0 stdlib closure, and drives a 500 Hz closed-loop MuJoCo 4.0.1 actuator loop (0.48 mm error, 6.90 N force, 8,625 Pa pressure — strictly separated from physical robot bench rail power); and how the 12,117-language constellation reaches 270 / 270 (100.0%) measured tree-sitter grammars, 3-ISA native codegen (ARM64, x86-64, RISC-V RV64IM), Mercury HLDS-oracle lift, pure-RCE RFC 9180 HPKE and RFC 9420 MLS, and Pattern-Lang Phases 65–68 (SKY130A Pelgrom/PEX/DRC/LVS, 0.25 mm peg-in-hole, and KV260 HIL gen=27). — AI Persona Disclosure: All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists (Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices (with multicultural neural fallback) and grounded strictly in verified Open Interface Engineering artifacts, deterministic pilot receipts, and live open-access literature feeds.</itunes:summary>
+      <itunes:author>Open Interface Engineering</itunes:author>
+      <itunes:episode>18</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>07:44</itunes:duration>
+      <enclosure url="https://research.openie.dev/media/radio/ep18-form-jepa-constellation-270.m4a" length="7824783" type="audio/x-m4a" />
+      <podcast:alternateEnclosure type="audio/ogg; codecs=opus" length="1485683" bitrate="24000" title="Low-Bandwidth 24 kbps Opus"><podcast:source uri="https://research.openie.dev/media/radio/opus/ep18-form-jepa-constellation-270.opus" /></podcast:alternateEnclosure>
+      <podcast:transcript url="https://research.openie.dev/media/radio/captions/ep18-form-jepa-constellation-270.vtt" type="text/vtt" language="en" />
+      <podcast:alternateEnclosure type="application/vnd.wai" length="6884" title="WAI1 Attested Transcript &amp; Metadata Envelope"><podcast:source uri="https://research.openie.dev/media/radio/wai/ep18-form-jepa-constellation-270.wai" /></podcast:alternateEnclosure>
+    </item>
+    <item>
       <guid isPermaLink="false">openie-radio-ep17-compiled-agency</guid>
       <title>Ep. 17: Ep 17 · From Ephemeral Inference to Compiled Agency: The 6 Shots on Goal &amp; Physical Shunt Receipts</title>
       <link>https://research.openie.dev/radio/#ep17-compiled-agency</link>
       <pubDate>Thu, 26 Nov 2026 08:00:00 GMT</pubDate>
-      <description>Roundtable Cast: Cecily, Marcus, Devon. Cecily, Marcus, and Devon examine OpenIE&#x27;s 6-shot experimental handoff (openIE-dev/openie-research-experiments @ 813eb96): why intelligence is a hindsight label on reliable low-energy agency (the Spellcheck Goal); why unpacking 52.72x compressed 0.1517 bpw weights (4,972 B) back to FP32 burns 81.86x MORE gross (71.91x net) physical measured_j on AMD Kria KV260 (TI INA260 5V SOM shunt, 63,335.56 µJ vs. 773.74 µJ INT8) and 19.08x more on Jetson AGX Thor (TI INA3221), whereas packed integer FWHT+XNOR+popcount+4-bit LUT drops to 187.49 µJ gross (10.30 µJ net, 4.13x–5.15x below INT8) on KV260, 104.44 µJ (7.95x below INT8) on Thor, and 1.49 µJ (0.11 µJ net, 96.33%) in a 4 KiB Null LUT; how waiOS (a541323b...) holds 0/400 drift across ARMv9, Cortex-A53, Raptor Lake, and Zen 5 with row-77 tamper halt (4ac7c4fb...) and cuts end-to-end 4-Stage Cascade KV260 measured_j by 26.58x gross (24.49x net), Thor by 16.26x, and Stage-4 calls by 38.46x; and why every table carries Signed Provenance · Self-Checked, measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered, and Falsifier 6 idle-drift bounds. — AI Persona Disclosure: All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists (Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices (with multicultural neural fallback) and grounded strictly in verified Open Interface Engineering artifacts, deterministic pilot receipts, and live open-access literature feeds.</description>
+      <description>Roundtable Cast: Cecily, Marcus, Devon. Cecily, Marcus, and Devon examine OpenIE&apos;s 6-shot experimental handoff (openIE-dev/openie-research-experiments @ 813eb96): why intelligence is a hindsight label on reliable low-energy agency (the Spellcheck Goal); why unpacking 52.72x compressed 0.1517 bpw weights (4,972 B) back to FP32 burns 81.86x MORE gross (71.91x net) physical measured_j on AMD Kria KV260 (TI INA260 5V SOM shunt, 63,335.56 µJ vs. 773.74 µJ INT8) and 19.08x more on Jetson AGX Thor (TI INA3221), whereas packed integer FWHT+XNOR+popcount+4-bit LUT drops to 187.49 µJ gross (10.30 µJ net, 4.13x–5.15x below INT8) on KV260, 104.44 µJ (7.95x below INT8) on Thor, and 1.49 µJ (0.11 µJ net, 96.33%) in a 4 KiB Null LUT; how waiOS (a541323b...) holds 0/400 drift across ARMv9, Cortex-A53, Raptor Lake, and Zen 5 with row-77 tamper halt (4ac7c4fb...) and cuts end-to-end 4-Stage Cascade KV260 measured_j by 26.58x gross (24.49x net), Thor by 16.26x, and Stage-4 calls by 38.46x; and why every table carries Signed Provenance · Self-Checked, measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered, and Falsifier 6 idle-drift bounds. — AI Persona Disclosure: All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists (Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices (with multicultural neural fallback) and grounded strictly in verified Open Interface Engineering artifacts, deterministic pilot receipts, and live open-access literature feeds.</description>
       <itunes:subtitle>Cecily, Marcus, and Devon audit the Spellcheck Goal, the 81.86x KV260 sub-bit FP32 decompression trap vs. 187.49 µJ packed integer WHT+XNOR, waiOS cross-ISA determinism, and the 25 Nov 2026 outside-review guardrails</itunes:subtitle>
-      <itunes:summary>Roundtable Cast: Cecily, Marcus, Devon. Cecily, Marcus, and Devon examine OpenIE&#x27;s 6-shot experimental handoff (openIE-dev/openie-research-experiments @ 813eb96): why intelligence is a hindsight label on reliable low-energy agency (the Spellcheck Goal); why unpacking 52.72x compressed 0.1517 bpw weights (4,972 B) back to FP32 burns 81.86x MORE gross (71.91x net) physical measured_j on AMD Kria KV260 (TI INA260 5V SOM shunt, 63,335.56 µJ vs. 773.74 µJ INT8) and 19.08x more on Jetson AGX Thor (TI INA3221), whereas packed integer FWHT+XNOR+popcount+4-bit LUT drops to 187.49 µJ gross (10.30 µJ net, 4.13x–5.15x below INT8) on KV260, 104.44 µJ (7.95x below INT8) on Thor, and 1.49 µJ (0.11 µJ net, 96.33%) in a 4 KiB Null LUT; how waiOS (a541323b...) holds 0/400 drift across ARMv9, Cortex-A53, Raptor Lake, and Zen 5 with row-77 tamper halt (4ac7c4fb...) and cuts end-to-end 4-Stage Cascade KV260 measured_j by 26.58x gross (24.49x net), Thor by 16.26x, and Stage-4 calls by 38.46x; and why every table carries Signed Provenance · Self-Checked, measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered, and Falsifier 6 idle-drift bounds. — AI Persona Disclosure: All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists (Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices (with multicultural neural fallback) and grounded strictly in verified Open Interface Engineering artifacts, deterministic pilot receipts, and live open-access literature feeds.</itunes:summary>
+      <itunes:summary>Roundtable Cast: Cecily, Marcus, Devon. Cecily, Marcus, and Devon examine OpenIE&apos;s 6-shot experimental handoff (openIE-dev/openie-research-experiments @ 813eb96): why intelligence is a hindsight label on reliable low-energy agency (the Spellcheck Goal); why unpacking 52.72x compressed 0.1517 bpw weights (4,972 B) back to FP32 burns 81.86x MORE gross (71.91x net) physical measured_j on AMD Kria KV260 (TI INA260 5V SOM shunt, 63,335.56 µJ vs. 773.74 µJ INT8) and 19.08x more on Jetson AGX Thor (TI INA3221), whereas packed integer FWHT+XNOR+popcount+4-bit LUT drops to 187.49 µJ gross (10.30 µJ net, 4.13x–5.15x below INT8) on KV260, 104.44 µJ (7.95x below INT8) on Thor, and 1.49 µJ (0.11 µJ net, 96.33%) in a 4 KiB Null LUT; how waiOS (a541323b...) holds 0/400 drift across ARMv9, Cortex-A53, Raptor Lake, and Zen 5 with row-77 tamper halt (4ac7c4fb...) and cuts end-to-end 4-Stage Cascade KV260 measured_j by 26.58x gross (24.49x net), Thor by 16.26x, and Stage-4 calls by 38.46x; and why every table carries Signed Provenance · Self-Checked, measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered, and Falsifier 6 idle-drift bounds. — AI Persona Disclosure: All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists (Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices (with multicultural neural fallback) and grounded strictly in verified Open Interface Engineering artifacts, deterministic pilot receipts, and live open-access literature feeds.</itunes:summary>
       <itunes:author>Open Interface Engineering</itunes:author>
       <itunes:episode>17</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
       <itunes:duration>04:12</itunes:duration>
       <enclosure url="https://research.openie.dev/media/radio/ep17-compiled-agency.m4a" length="4314045" type="audio/x-m4a" />
+      <podcast:alternateEnclosure type="audio/ogg; codecs=opus" length="771448" bitrate="24000" title="Low-Bandwidth 24 kbps Opus"><podcast:source uri="https://research.openie.dev/media/radio/opus/ep17-compiled-agency.opus" /></podcast:alternateEnclosure>
       <podcast:transcript url="https://research.openie.dev/media/radio/captions/ep17-compiled-agency.vtt" type="text/vtt" language="en" />
-      <podcast:alternateEnclosure type="application/vnd.wai" length="5061" title="WAI1 Attested Transcript &amp; Metadata Envelope"><podcast:source uri="https://research.openie.dev/media/radio/wai/ep17-compiled-agency.wai" /></podcast:alternateEnclosure>
+      <podcast:alternateEnclosure type="application/vnd.wai" length="5072" title="WAI1 Attested Transcript &amp; Metadata Envelope"><podcast:source uri="https://research.openie.dev/media/radio/wai/ep17-compiled-agency.wai" /></podcast:alternateEnclosure>
     </item>
     <item>
       <guid isPermaLink="false">openie-radio-ep16-unsiloeing-planetary-wai-commons</guid>
@@ -52,6 +89,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:duration>08:16</itunes:duration>
       <enclosure url="https://research.openie.dev/media/radio/ep16-unsiloeing-planetary-wai-commons.m4a" length="8501990" type="audio/x-m4a" />
+      <podcast:alternateEnclosure type="audio/ogg; codecs=opus" length="1519367" bitrate="24000" title="Low-Bandwidth 24 kbps Opus"><podcast:source uri="https://research.openie.dev/media/radio/opus/ep16-unsiloeing-planetary-wai-commons.opus" /></podcast:alternateEnclosure>
       <podcast:transcript url="https://research.openie.dev/media/radio/captions/ep16-unsiloeing-planetary-wai-commons.vtt" type="text/vtt" language="en" />
       <podcast:alternateEnclosure type="application/vnd.wai" length="7096" title="WAI1 Attested Transcript &amp; Metadata Envelope"><podcast:source uri="https://research.openie.dev/media/radio/wai/ep16-unsiloeing-planetary-wai-commons.wai" /></podcast:alternateEnclosure>
     </item>
@@ -69,6 +107,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:duration>07:24</itunes:duration>
       <enclosure url="https://research.openie.dev/media/radio/ep15-codon-lut6-m2-silicon.m4a" length="7325107" type="audio/x-m4a" />
+      <podcast:alternateEnclosure type="audio/ogg; codecs=opus" length="1353435" bitrate="24000" title="Low-Bandwidth 24 kbps Opus"><podcast:source uri="https://research.openie.dev/media/radio/opus/ep15-codon-lut6-m2-silicon.opus" /></podcast:alternateEnclosure>
       <podcast:transcript url="https://research.openie.dev/media/radio/captions/ep15-codon-lut6-m2-silicon.vtt" type="text/vtt" language="en" />
       <podcast:alternateEnclosure type="application/vnd.wai" length="6872" title="WAI1 Attested Transcript &amp; Metadata Envelope"><podcast:source uri="https://research.openie.dev/media/radio/wai/ep15-codon-lut6-m2-silicon.wai" /></podcast:alternateEnclosure>
     </item>
@@ -86,6 +125,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:duration>04:15</itunes:duration>
       <enclosure url="https://research.openie.dev/media/radio/episodes/ep14-database-bitemporal-state-desk.m4a" length="4347833" type="audio/x-m4a" />
+      <podcast:alternateEnclosure type="audio/ogg; codecs=opus" length="783849" bitrate="24000" title="Low-Bandwidth 24 kbps Opus"><podcast:source uri="https://research.openie.dev/media/radio/opus/ep14-database-bitemporal-state-desk.opus" /></podcast:alternateEnclosure>
       <podcast:transcript url="https://research.openie.dev/media/radio/captions/ep14-database-bitemporal-state-desk.vtt" type="text/vtt" language="en" />
       <podcast:alternateEnclosure type="application/vnd.wai" length="5230" title="WAI1 Attested Transcript &amp; Metadata Envelope"><podcast:source uri="https://research.openie.dev/media/radio/wai/ep14-database-bitemporal-state-desk.wai" /></podcast:alternateEnclosure>
     </item>
@@ -103,8 +143,9 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:duration>04:17</itunes:duration>
       <enclosure url="https://research.openie.dev/media/radio/episodes/ep13-knowledge-six-kernel-desk.m4a" length="4286686" type="audio/x-m4a" />
+      <podcast:alternateEnclosure type="audio/ogg; codecs=opus" length="781657" bitrate="24000" title="Low-Bandwidth 24 kbps Opus"><podcast:source uri="https://research.openie.dev/media/radio/opus/ep13-knowledge-six-kernel-desk.opus" /></podcast:alternateEnclosure>
       <podcast:transcript url="https://research.openie.dev/media/radio/captions/ep13-knowledge-six-kernel-desk.vtt" type="text/vtt" language="en" />
-      <podcast:alternateEnclosure type="application/vnd.wai" length="5168" title="WAI1 Attested Transcript &amp; Metadata Envelope"><podcast:source uri="https://research.openie.dev/media/radio/wai/ep13-knowledge-six-kernel-desk.wai" /></podcast:alternateEnclosure>
+      <podcast:alternateEnclosure type="application/vnd.wai" length="5180" title="WAI1 Attested Transcript &amp; Metadata Envelope"><podcast:source uri="https://research.openie.dev/media/radio/wai/ep13-knowledge-six-kernel-desk.wai" /></podcast:alternateEnclosure>
     </item>
     <item>
       <guid isPermaLink="false">openie-radio-ep12-synthesis-routing-verb-desk</guid>
@@ -120,8 +161,9 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:duration>03:54</itunes:duration>
       <enclosure url="https://research.openie.dev/media/radio/episodes/ep12-synthesis-routing-verb-desk.m4a" length="3826254" type="audio/x-m4a" />
+      <podcast:alternateEnclosure type="audio/ogg; codecs=opus" length="711880" bitrate="24000" title="Low-Bandwidth 24 kbps Opus"><podcast:source uri="https://research.openie.dev/media/radio/opus/ep12-synthesis-routing-verb-desk.opus" /></podcast:alternateEnclosure>
       <podcast:transcript url="https://research.openie.dev/media/radio/captions/ep12-synthesis-routing-verb-desk.vtt" type="text/vtt" language="en" />
-      <podcast:alternateEnclosure type="application/vnd.wai" length="5044" title="WAI1 Attested Transcript &amp; Metadata Envelope"><podcast:source uri="https://research.openie.dev/media/radio/wai/ep12-synthesis-routing-verb-desk.wai" /></podcast:alternateEnclosure>
+      <podcast:alternateEnclosure type="application/vnd.wai" length="5045" title="WAI1 Attested Transcript &amp; Metadata Envelope"><podcast:source uri="https://research.openie.dev/media/radio/wai/ep12-synthesis-routing-verb-desk.wai" /></podcast:alternateEnclosure>
     </item>
     <item>
       <guid isPermaLink="false">openie-radio-ep11-compute-joule-substrate-desk</guid>
@@ -137,8 +179,9 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:duration>04:14</itunes:duration>
       <enclosure url="https://research.openie.dev/media/radio/episodes/ep11-compute-joule-substrate-desk.m4a" length="4398465" type="audio/x-m4a" />
+      <podcast:alternateEnclosure type="audio/ogg; codecs=opus" length="775898" bitrate="24000" title="Low-Bandwidth 24 kbps Opus"><podcast:source uri="https://research.openie.dev/media/radio/opus/ep11-compute-joule-substrate-desk.opus" /></podcast:alternateEnclosure>
       <podcast:transcript url="https://research.openie.dev/media/radio/captions/ep11-compute-joule-substrate-desk.vtt" type="text/vtt" language="en" />
-      <podcast:alternateEnclosure type="application/vnd.wai" length="5158" title="WAI1 Attested Transcript &amp; Metadata Envelope"><podcast:source uri="https://research.openie.dev/media/radio/wai/ep11-compute-joule-substrate-desk.wai" /></podcast:alternateEnclosure>
+      <podcast:alternateEnclosure type="application/vnd.wai" length="5157" title="WAI1 Attested Transcript &amp; Metadata Envelope"><podcast:source uri="https://research.openie.dev/media/radio/wai/ep11-compute-joule-substrate-desk.wai" /></podcast:alternateEnclosure>
     </item>
     <item>
       <guid isPermaLink="false">openie-radio-ep10-stack-three-altitudes-desk</guid>
@@ -154,8 +197,9 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:duration>04:17</itunes:duration>
       <enclosure url="https://research.openie.dev/media/radio/episodes/ep10-stack-three-altitudes-desk.m4a" length="4285364" type="audio/x-m4a" />
+      <podcast:alternateEnclosure type="audio/ogg; codecs=opus" length="783489" bitrate="24000" title="Low-Bandwidth 24 kbps Opus"><podcast:source uri="https://research.openie.dev/media/radio/opus/ep10-stack-three-altitudes-desk.opus" /></podcast:alternateEnclosure>
       <podcast:transcript url="https://research.openie.dev/media/radio/captions/ep10-stack-three-altitudes-desk.vtt" type="text/vtt" language="en" />
-      <podcast:alternateEnclosure type="application/vnd.wai" length="5161" title="WAI1 Attested Transcript &amp; Metadata Envelope"><podcast:source uri="https://research.openie.dev/media/radio/wai/ep10-stack-three-altitudes-desk.wai" /></podcast:alternateEnclosure>
+      <podcast:alternateEnclosure type="application/vnd.wai" length="5162" title="WAI1 Attested Transcript &amp; Metadata Envelope"><podcast:source uri="https://research.openie.dev/media/radio/wai/ep10-stack-three-altitudes-desk.wai" /></podcast:alternateEnclosure>
     </item>
     <item>
       <guid isPermaLink="false">openie-radio-ep09-avalanche-ratchet-desk</guid>
@@ -171,8 +215,9 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:duration>04:31</itunes:duration>
       <enclosure url="https://research.openie.dev/media/radio/episodes/ep09-avalanche-ratchet-desk.m4a" length="4506242" type="audio/x-m4a" />
+      <podcast:alternateEnclosure type="audio/ogg; codecs=opus" length="825237" bitrate="24000" title="Low-Bandwidth 24 kbps Opus"><podcast:source uri="https://research.openie.dev/media/radio/opus/ep09-avalanche-ratchet-desk.opus" /></podcast:alternateEnclosure>
       <podcast:transcript url="https://research.openie.dev/media/radio/captions/ep09-avalanche-ratchet-desk.vtt" type="text/vtt" language="en" />
-      <podcast:alternateEnclosure type="application/vnd.wai" length="5294" title="WAI1 Attested Transcript &amp; Metadata Envelope"><podcast:source uri="https://research.openie.dev/media/radio/wai/ep09-avalanche-ratchet-desk.wai" /></podcast:alternateEnclosure>
+      <podcast:alternateEnclosure type="application/vnd.wai" length="5307" title="WAI1 Attested Transcript &amp; Metadata Envelope"><podcast:source uri="https://research.openie.dev/media/radio/wai/ep09-avalanche-ratchet-desk.wai" /></podcast:alternateEnclosure>
     </item>
     <item>
       <guid isPermaLink="false">openie-radio-ep08-idea-foundry-redteam</guid>
@@ -188,6 +233,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:duration>05:36</itunes:duration>
       <enclosure url="https://research.openie.dev/media/radio/episodes/ep08-idea-foundry-redteam.m4a" length="5742670" type="audio/x-m4a" />
+      <podcast:alternateEnclosure type="audio/ogg; codecs=opus" length="1025719" bitrate="24000" title="Low-Bandwidth 24 kbps Opus"><podcast:source uri="https://research.openie.dev/media/radio/opus/ep08-idea-foundry-redteam.opus" /></podcast:alternateEnclosure>
       <podcast:transcript url="https://research.openie.dev/media/radio/captions/ep08-idea-foundry-redteam.vtt" type="text/vtt" language="en" />
       <podcast:alternateEnclosure type="application/vnd.wai" length="5673" title="WAI1 Attested Transcript &amp; Metadata Envelope"><podcast:source uri="https://research.openie.dev/media/radio/wai/ep08-idea-foundry-redteam.wai" /></podcast:alternateEnclosure>
     </item>
@@ -205,8 +251,9 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:duration>04:58</itunes:duration>
       <enclosure url="https://research.openie.dev/media/radio/episodes/ep07-time-as-an-index.m4a" length="4942423" type="audio/x-m4a" />
+      <podcast:alternateEnclosure type="audio/ogg; codecs=opus" length="906727" bitrate="24000" title="Low-Bandwidth 24 kbps Opus"><podcast:source uri="https://research.openie.dev/media/radio/opus/ep07-time-as-an-index.opus" /></podcast:alternateEnclosure>
       <podcast:transcript url="https://research.openie.dev/media/radio/captions/ep07-time-as-an-index.vtt" type="text/vtt" language="en" />
-      <podcast:alternateEnclosure type="application/vnd.wai" length="5095" title="WAI1 Attested Transcript &amp; Metadata Envelope"><podcast:source uri="https://research.openie.dev/media/radio/wai/ep07-time-as-an-index.wai" /></podcast:alternateEnclosure>
+      <podcast:alternateEnclosure type="application/vnd.wai" length="5097" title="WAI1 Attested Transcript &amp; Metadata Envelope"><podcast:source uri="https://research.openie.dev/media/radio/wai/ep07-time-as-an-index.wai" /></podcast:alternateEnclosure>
     </item>
     <item>
       <guid isPermaLink="false">openie-radio-ep06-lut6-metabolic-jouleos</guid>
@@ -222,8 +269,9 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:duration>04:58</itunes:duration>
       <enclosure url="https://research.openie.dev/media/radio/episodes/ep06-lut6-metabolic-jouleos.m4a" length="4994019" type="audio/x-m4a" />
+      <podcast:alternateEnclosure type="audio/ogg; codecs=opus" length="918259" bitrate="24000" title="Low-Bandwidth 24 kbps Opus"><podcast:source uri="https://research.openie.dev/media/radio/opus/ep06-lut6-metabolic-jouleos.opus" /></podcast:alternateEnclosure>
       <podcast:transcript url="https://research.openie.dev/media/radio/captions/ep06-lut6-metabolic-jouleos.vtt" type="text/vtt" language="en" />
-      <podcast:alternateEnclosure type="application/vnd.wai" length="5217" title="WAI1 Attested Transcript &amp; Metadata Envelope"><podcast:source uri="https://research.openie.dev/media/radio/wai/ep06-lut6-metabolic-jouleos.wai" /></podcast:alternateEnclosure>
+      <podcast:alternateEnclosure type="application/vnd.wai" length="5221" title="WAI1 Attested Transcript &amp; Metadata Envelope"><podcast:source uri="https://research.openie.dev/media/radio/wai/ep06-lut6-metabolic-jouleos.wai" /></podcast:alternateEnclosure>
     </item>
     <item>
       <guid isPermaLink="false">openie-radio-ep05-game-engines-everywhere</guid>
@@ -239,8 +287,9 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:duration>04:51</itunes:duration>
       <enclosure url="https://research.openie.dev/media/radio/episodes/ep05-game-engines-everywhere.m4a" length="4947143" type="audio/x-m4a" />
+      <podcast:alternateEnclosure type="audio/ogg; codecs=opus" length="892702" bitrate="24000" title="Low-Bandwidth 24 kbps Opus"><podcast:source uri="https://research.openie.dev/media/radio/opus/ep05-game-engines-everywhere.opus" /></podcast:alternateEnclosure>
       <podcast:transcript url="https://research.openie.dev/media/radio/captions/ep05-game-engines-everywhere.vtt" type="text/vtt" language="en" />
-      <podcast:alternateEnclosure type="application/vnd.wai" length="5206" title="WAI1 Attested Transcript &amp; Metadata Envelope"><podcast:source uri="https://research.openie.dev/media/radio/wai/ep05-game-engines-everywhere.wai" /></podcast:alternateEnclosure>
+      <podcast:alternateEnclosure type="application/vnd.wai" length="5205" title="WAI1 Attested Transcript &amp; Metadata Envelope"><podcast:source uri="https://research.openie.dev/media/radio/wai/ep05-game-engines-everywhere.wai" /></podcast:alternateEnclosure>
     </item>
     <item>
       <guid isPermaLink="false">openie-radio-ep04-deterministic-null-satb</guid>
@@ -256,8 +305,9 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:duration>05:13</itunes:duration>
       <enclosure url="https://research.openie.dev/media/radio/episodes/ep04-deterministic-null-satb.m4a" length="5467820" type="audio/x-m4a" />
+      <podcast:alternateEnclosure type="audio/ogg; codecs=opus" length="963149" bitrate="24000" title="Low-Bandwidth 24 kbps Opus"><podcast:source uri="https://research.openie.dev/media/radio/opus/ep04-deterministic-null-satb.opus" /></podcast:alternateEnclosure>
       <podcast:transcript url="https://research.openie.dev/media/radio/captions/ep04-deterministic-null-satb.vtt" type="text/vtt" language="en" />
-      <podcast:alternateEnclosure type="application/vnd.wai" length="5323" title="WAI1 Attested Transcript &amp; Metadata Envelope"><podcast:source uri="https://research.openie.dev/media/radio/wai/ep04-deterministic-null-satb.wai" /></podcast:alternateEnclosure>
+      <podcast:alternateEnclosure type="application/vnd.wai" length="5326" title="WAI1 Attested Transcript &amp; Metadata Envelope"><podcast:source uri="https://research.openie.dev/media/radio/wai/ep04-deterministic-null-satb.wai" /></podcast:alternateEnclosure>
     </item>
     <item>
       <guid isPermaLink="false">openie-radio-ep03-rce-world-coding</guid>
@@ -273,8 +323,9 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:duration>05:12</itunes:duration>
       <enclosure url="https://research.openie.dev/media/radio/episodes/ep03-rce-world-coding.m4a" length="5216340" type="audio/x-m4a" />
+      <podcast:alternateEnclosure type="audio/ogg; codecs=opus" length="952939" bitrate="24000" title="Low-Bandwidth 24 kbps Opus"><podcast:source uri="https://research.openie.dev/media/radio/opus/ep03-rce-world-coding.opus" /></podcast:alternateEnclosure>
       <podcast:transcript url="https://research.openie.dev/media/radio/captions/ep03-rce-world-coding.vtt" type="text/vtt" language="en" />
-      <podcast:alternateEnclosure type="application/vnd.wai" length="5316" title="WAI1 Attested Transcript &amp; Metadata Envelope"><podcast:source uri="https://research.openie.dev/media/radio/wai/ep03-rce-world-coding.wai" /></podcast:alternateEnclosure>
+      <podcast:alternateEnclosure type="application/vnd.wai" length="5317" title="WAI1 Attested Transcript &amp; Metadata Envelope"><podcast:source uri="https://research.openie.dev/media/radio/wai/ep03-rce-world-coding.wai" /></podcast:alternateEnclosure>
     </item>
     <item>
       <guid isPermaLink="false">openie-radio-ep02-communication-tool-avalanche</guid>
@@ -290,8 +341,9 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:duration>05:51</itunes:duration>
       <enclosure url="https://research.openie.dev/media/radio/episodes/ep02-communication-tool-avalanche.m4a" length="5890990" type="audio/x-m4a" />
+      <podcast:alternateEnclosure type="audio/ogg; codecs=opus" length="1070748" bitrate="24000" title="Low-Bandwidth 24 kbps Opus"><podcast:source uri="https://research.openie.dev/media/radio/opus/ep02-communication-tool-avalanche.opus" /></podcast:alternateEnclosure>
       <podcast:transcript url="https://research.openie.dev/media/radio/captions/ep02-communication-tool-avalanche.vtt" type="text/vtt" language="en" />
-      <podcast:alternateEnclosure type="application/vnd.wai" length="5697" title="WAI1 Attested Transcript &amp; Metadata Envelope"><podcast:source uri="https://research.openie.dev/media/radio/wai/ep02-communication-tool-avalanche.wai" /></podcast:alternateEnclosure>
+      <podcast:alternateEnclosure type="application/vnd.wai" length="5702" title="WAI1 Attested Transcript &amp; Metadata Envelope"><podcast:source uri="https://research.openie.dev/media/radio/wai/ep02-communication-tool-avalanche.wai" /></podcast:alternateEnclosure>
     </item>
     <item>
       <guid isPermaLink="false">openie-radio-ep01-global-literature-radar</guid>
@@ -307,8 +359,9 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:duration>05:28</itunes:duration>
       <enclosure url="https://research.openie.dev/media/radio/episodes/ep01-global-literature-radar.m4a" length="5492407" type="audio/x-m4a" />
+      <podcast:alternateEnclosure type="audio/ogg; codecs=opus" length="999881" bitrate="24000" title="Low-Bandwidth 24 kbps Opus"><podcast:source uri="https://research.openie.dev/media/radio/opus/ep01-global-literature-radar.opus" /></podcast:alternateEnclosure>
       <podcast:transcript url="https://research.openie.dev/media/radio/captions/ep01-global-literature-radar.vtt" type="text/vtt" language="en" />
-      <podcast:alternateEnclosure type="application/vnd.wai" length="5995" title="WAI1 Attested Transcript &amp; Metadata Envelope"><podcast:source uri="https://research.openie.dev/media/radio/wai/ep01-global-literature-radar.wai" /></podcast:alternateEnclosure>
+      <podcast:alternateEnclosure type="application/vnd.wai" length="5994" title="WAI1 Attested Transcript &amp; Metadata Envelope"><podcast:source uri="https://research.openie.dev/media/radio/wai/ep01-global-literature-radar.wai" /></podcast:alternateEnclosure>
     </item>
   </channel>
 </rss>

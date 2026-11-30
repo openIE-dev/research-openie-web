@@ -9,8 +9,46 @@
     <atom:link href="https://research.openie.dev/feeds/medium.xml" rel="self" type="application/rss+xml" />
     <description>Public-domain (CC0-1.0) post-review-audited research essays (Signed Provenance · Self-Checked) with canonical links to blog.openie.dev/posts/&lt;slug&gt;/, primary papers on research.openie.dev, and 1-command replication kits.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 25 Nov 2026 13:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 21:00:00 GMT</lastBuildDate>
     <copyright>CC0-1.0 Public Domain Dedication (summaries &amp; essays)</copyright>
+    <item>
+      <title>FormJEPA: Non-Collapse Canonical Program World Models, Federated Training, and Closed-Loop Actuator Verification</title>
+      <link>https://research.openie.dev/syndication/medium/rce-form-jepa/</link>
+      <guid isPermaLink="true">https://research.openie.dev/syndication/medium/rce-form-jepa/</guid>
+      <pubDate>Sun, 29 Nov 2026 21:00:00 GMT</pubDate>
+      <dc:creator>Open Interface Engineering</dc:creator>
+      <atom:link rel="canonical" href="https://blog.openie.dev/posts/form-jepa-sub180mb-enwik9-and-horizon-h56/" />
+      <description>Lifting Rust, Python, and C procedures into positional De Bruijn trees keeps representation drift &lt; 10^-12 across 35/35 call-graph modules; 4-node FedAvg (M5 Max, Zen 5, Thor, Win11) holds 23.99/24.0 effective rank, closes 96/96 unseen specs with 0 false accepts (5,172x-6,036x Stage-0 lookup reported_j), runs 1,208/1,280 (94.4%) stdlib ops in process, and converges within 0.48 mm at 500 Hz in MuJoCo 4.0.1.</description>
+      <category>program-synthesis</category>
+      <category>world-models</category>
+      <category>compilers</category>
+      <category>robotics</category>
+      <category>open-science</category>
+      <content:encoded><![CDATA[<p><em>23.99/24 Rank · 96/96 Verified · 0.48 mm @ 500 Hz (@ 8efcd0b0)</em></p>
+<blockquote><p><strong>Signed Provenance · Self-Checked</strong> (<code>human_in_gate = false</code>; not externally peer-reviewed; see <a href="https://blog.openie.dev/verification/">Verification</a> · <a href="https://research.openie.dev/sourcesheets/rce-form-jepa/">[G0–G12] Source Sheet</a>).</p></blockquote>
+<blockquote><p><strong>Primary Paper</strong>: <a href="https://research.openie.dev/papers/rce-form-jepa/">https://research.openie.dev/papers/rce-form-jepa/</a> · <strong>1-Command Replication</strong>: <a href="https://github.com/openIE-dev/rce/commit/8efcd0b0">https://github.com/openIE-dev/rce/commit/8efcd0b0</a></p></blockquote>
+<ol><li>Ordinary code models waste capacity guessing variable names and punctuation, whereas canonical positional structure maps equivalent Rust, Python, and C code to the exact same point.</li><li>Across four federated machines, variance-preserving world models keep nearly full twenty-four-dimensional rank and synthesize all ninety-six unseen programs with zero escaped bugs and five-thousand-fold lookup savings.</li><li>Checked programs run ninety-four point four percent of standard library operations directly in memory and guide a five-hundred-hertz simulated robotic actuator within half a millimeter.</li></ol>
+<p>Lifting Rust, Python, and C procedures into positional De Bruijn trees keeps representation drift &lt; 10^-12 across 35/35 call-graph modules; 4-node FedAvg (M5 Max, Zen 5, Thor, Win11) holds 23.99/24.0 effective rank, closes 96/96 unseen specs with 0 false accepts (5,172x-6,036x Stage-0 lookup reported_j), runs 1,208/1,280 (94.4%) stdlib ops in process, and converges within 0.48 mm at 500 Hz in MuJoCo 4.0.1.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>From Clean-Room Proofs to Drop-In Standards: Spec-Fidelity Barriers and Sub-Millijoule Wasmtime Gates</title>
+      <link>https://research.openie.dev/syndication/medium/standards-spec-barrier/</link>
+      <guid isPermaLink="true">https://research.openie.dev/syndication/medium/standards-spec-barrier/</guid>
+      <pubDate>Sun, 29 Nov 2026 21:00:00 GMT</pubDate>
+      <dc:creator>Open Interface Engineering</dc:creator>
+      <atom:link rel="canonical" href="https://blog.openie.dev/posts/form-jepa-sub180mb-enwik9-and-horizon-h56/" />
+      <description>Isolating Spec != Impl behind a 100% AST mutant-kill gate and in-loop grammar mask cuts shared-context false accepts from 199/200 (99.5%) to 0/200 and Zen 5 RAPL reported_j by 45.22x (1,223.7 uJ), while mapping onto IETF RFC 9052 COSE_Sign1 (144.7 B), FlatBuffers (&lt;1 us), OTel guards, CIRCT (0/1,024 mismatches), and a 1,882 B zero-WASI Wasmtime 50.0.1 gate (1.04 us / 777.8 uJ; 10.36x fuel-DRAM gap).</description>
+      <category>webassembly</category>
+      <category>software-testing</category>
+      <category>open-standards</category>
+      <category>energy-efficiency</category>
+      <category>open-science</category>
+      <content:encoded><![CDATA[<p><em>199/200 -&gt; 0/200 Escapes · 45.22x Cut · 777.8 µJ Wasm Gate</em></p>
+<blockquote><p><strong>Signed Provenance · Self-Checked</strong> (<code>human_in_gate = false</code>; not externally peer-reviewed; see <a href="https://blog.openie.dev/verification/">Verification</a> · <a href="https://research.openie.dev/sourcesheets/standards-spec-barrier/">[G0–G12] Source Sheet</a>).</p></blockquote>
+<blockquote><p><strong>Primary Paper</strong>: <a href="https://research.openie.dev/standards/">https://research.openie.dev/standards/</a> · <strong>1-Command Replication</strong>: <a href="https://github.com/openIE-dev/openie-research-experiments/commit/33d0ddce">https://github.com/openIE-dev/openie-research-experiments/commit/33d0ddce</a></p></blockquote>
+<ol><li>Shared-context AI tests miss 199 of 200 bugs, whereas isolating specifications behind a mutant-killing gate drops escapes to zero and cuts chip energy forty-five times.</li><li>Clean-room safety rules map straight onto open industry standards—compact signed binary receipts, sub-microsecond zero-copy buffers, telemetry guards, and verified hardware compilers—with zero proprietary lock-in.</li><li>An eighteen-hundred-eighty-two-byte standalone WebAssembly gate enforces all four security invariants in one microsecond and under one millijoule, while showing instruction counts diverge tenfold from memory energy.</li></ol>
+<p>Isolating Spec != Impl behind a 100% AST mutant-kill gate and in-loop grammar mask cuts shared-context false accepts from 199/200 (99.5%) to 0/200 and Zen 5 RAPL reported_j by 45.22x (1,223.7 uJ), while mapping onto IETF RFC 9052 COSE_Sign1 (144.7 B), FlatBuffers (&lt;1 us), OTel guards, CIRCT (0/1,024 mismatches), and a 1,882 B zero-WASI Wasmtime 50.0.1 gate (1.04 us / 777.8 uJ; 10.36x fuel-DRAM gap).</p>]]></content:encoded>
+    </item>
     <item>
       <title>From Ephemeral Inference to Compiled Agency: A Position Paper on Verifiable, Energy-Accounted Computing</title>
       <link>https://blog.openie.dev/posts/from-ephemeral-inference-to-compiled-agency/</link>

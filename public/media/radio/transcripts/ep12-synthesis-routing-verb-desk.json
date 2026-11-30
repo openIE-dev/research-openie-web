@@ -421,10 +421,10 @@
       "href": "/radio/#foundry"
     }
   ],
-  "canonical_id": "art:radio:ep12-synthesis-routing-verb-desk:ad0a87f75a08b842",
+  "canonical_id": "art:radio:ep12-synthesis-routing-verb-desk:9aaa492fec0a79a5",
   "wai_envelope_url": "/media/radio/wai/ep12-synthesis-routing-verb-desk.wai",
-  "wai_content_blake3": "106b48f0367b6adb6406ff3194ff9f7d45f14fca7209b4a9c569734b63a80a6c",
-  "wai_sha256": "3427ad30f60c3db43f5ab8df2d3ea8ad5cc425cf5ba9e0695c117205bcdceb35",
-  "wai_byte_length": 5044,
+  "wai_content_blake3": "cf706adbe2187708642a1a89a970cd41b74186009d94f90b440e0966ff468364",
+  "wai_sha256": "e1a570691bb5dc22028e050fc25ee737d079de86c5fdaf5c218eaa15f3cf945f",
+  "wai_byte_length": 5045,
   "commons_citation_url": "https://scholar.askdavidc.ai/idea?id=1922bea6508a8f41"
 }

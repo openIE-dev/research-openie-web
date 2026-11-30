@@ -328,10 +328,10 @@
       "href": "/papers/satiation/"
     }
   ],
-  "canonical_id": "art:radio:ep04-deterministic-null-satb:23b1708fa67eead9",
+  "canonical_id": "art:radio:ep04-deterministic-null-satb:c85c7f3749da4638",
   "wai_envelope_url": "/media/radio/wai/ep04-deterministic-null-satb.wai",
-  "wai_content_blake3": "c49f928b8b1959101e5ec8cfed1921ae190dffda3784084ede21970aa4b063ac",
-  "wai_sha256": "1a6b053685900406df9b8520fd61059d2d9fba552c483a884f7f46f29e9cee44",
-  "wai_byte_length": 5323,
+  "wai_content_blake3": "f105b2595db1a17263e8e9dd967f5f53384920c1d666b64fcb2541ab94494e67",
+  "wai_sha256": "78560e760cd2d3b7cfb90a2520eb9e7106abac966c82f394bc9f5a0c4c7ddb97",
+  "wai_byte_length": 5326,
   "commons_citation_url": "https://scholar.askdavidc.ai/idea?id=4da0da5a6dc1f0cc"
 }

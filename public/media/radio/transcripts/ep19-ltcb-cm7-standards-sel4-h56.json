@@ -1,0 +1,498 @@
+{
+  "id": "ep19-ltcb-cm7-standards-sel4-h56",
+  "number": 19,
+  "title": "Ep 19 · Sub-180 MB enwik9, Zero-Lock-In Standards & 26-PD seL4: MoL-LTCB-CM7, M3 Wasmtime Gates, Horizon H56, and Commons v65",
+  "subtitle": "Amara, Nia, Devon, and Tariq audit MoL-LTCB-CM7 breaking <180 MB on 1.00 GB enwik9 (175.07 MB = 1.4006 bpb), Spec ⊥ Impl 0/200 AST mutant gates, 1.04 µs M3 Wasmtime 50.0.1 fuel-vs-DRAM joule divergence, 26-PD seL4 JouleOS H56, OpenIE-CAD, Mathground v58.0, and Commons Scholar v65",
+  "summary": "Amara, Nia, Devon, and Tariq examine the late-November 2026 ecosystem convergence across lut-adapt-ai (@ f40d642), openie-research-experiments (@ 33d0ddce), joule-os-sota (@ d744028), open-standards, openie-cad (@ 0f9c555b), mathground-rs (@ 774fd47), and media-scholar (@ 7e1e959): how lut-adapt v3.6 (Claims LA-101..LA-104) drives MoL-LTCB-CM7 below 180 MB on 1.00 GB enwik9 (175.07 MB = 1.4006 bpb) and 21.41 MB on enwik8, closes 25/25 (100.0%) ARC-AGI-3 O-BFWS plus 31/183 multi-level tasks, scales waiOS to 20 fabrics with Window 31 Thor DC shunt 231.49x / 393.1x measured_j cuts, hits 133.03 MHz on openXC7, and proves 194 theorems / 1,558 declarations across 6 Lean 4.36.0 kernels; how Kits #8 and #9 enforce Spec ⊥ Impl + 100% AST Mutant Kill Gates (0/200 escaped bugs vs 199/200 shared-context, 45.22x Zen 5 RAPL cut) and ship M3 (1,882 B #![no_std] zero-WASI Wasmtime 50.0.1 gate at 1.04 µs warm / 777.8 µJ RAPL reported_j, exposing 10.36x DRAM joule divergence at exact 330,000,004 fuel parity) with drop-in COSE_Sign1, FlatBuffers, OpenTelemetry, and MLIR-CIRCT bridges; how JouleOS Horizon H56 isolates 26 protection domains and 3 VMs on seL4 with 0 Ring-0 driver/TLS/JSON/Ed25519 LoC, live Alif DK-E7 dual Ethos-U55 + J28 quorum, VirtIO 1.2 MultiPort, post-quantum ML-KEM/ML-DSA/SLH-DSA/Ascon, 55 Lean 4.36.0 theorems, JCP C17/C21/C25/C36, and JCR-1 v1.2 PQ composite signatures; and how OpenIE-CAD CADGenBench 6-tool occt_* editing + Ferrum v49.0 (30 Q16.16 worlds), Mathground v58.0 (702 pillars, 48/48 cells_sim.v, 450 proofs), and Commons Scholar v65 (truth.lock BibTeX/RetractionWatch audit + C2SP witness quorum + Rekor PQ TLog) complete the stack.",
+  "topic_tags": [
+    "mol-ltcb-cm7-enwik9",
+    "spec-perp-impl-mutant-gate",
+    "m3-wasmtime-zero-lock-in",
+    "jouleos-h56-sel4-26pd",
+    "openie-cad-mathground-v58",
+    "commons-scholar-v65"
+  ],
+  "panel": [
+    "Amara",
+    "Devon",
+    "Tariq",
+    "Nia"
+  ],
+  "panel_profiles": [
+    {
+      "name": "Amara",
+      "group": "host",
+      "title": "Systems Storyteller · West African English",
+      "voice_id": "mzbNqbWwLuZObi7qEA67",
+      "fallback_voice": "en-NG-EzinneNeural",
+      "color": "#22D3EE",
+      "pan": [
+        0.98,
+        0.98
+      ]
+    },
+    {
+      "name": "Devon",
+      "group": "specialist",
+      "title": "Systems & Compiler Architect · African American English",
+      "voice_id": "CMUEYyUNA4TrldQy4HLM",
+      "fallback_voice": "en-US-GuyNeural",
+      "color": "#6366F1",
+      "pan": [
+        0.9,
+        1.04
+      ]
+    },
+    {
+      "name": "Tariq",
+      "group": "specialist",
+      "title": "Telemetry & Physics Specialist · Middle Eastern English",
+      "voice_id": "EzoxNTKsg4JNN7wxAgut",
+      "fallback_voice": "en-GB-ThomasNeural",
+      "color": "#C084FC",
+      "pan": [
+        0.9,
+        1.04
+      ]
+    },
+    {
+      "name": "Nia",
+      "group": "skeptic",
+      "title": "Empirical Auditor · African American English",
+      "voice_id": "GbDIo39THauInuigCmPM",
+      "fallback_voice": "en-US-JennyNeural",
+      "color": "#F97316",
+      "pan": [
+        1.04,
+        0.9
+      ]
+    }
+  ],
+  "tts_engines": [
+    "eleven_v4"
+  ],
+  "published_utc": "2026-11-29T20:30:00Z",
+  "duration_sec": 523.9,
+  "duration_human": "8:44",
+  "byte_length": 8940341,
+  "audio_url": "/media/radio/ep19-ltcb-cm7-standards-sel4-h56.m4a",
+  "captions_url": "/media/radio/captions/ep19-ltcb-cm7-standards-sel4-h56.vtt",
+  "transcript_url": "/media/radio/transcripts/ep19-ltcb-cm7-standards-sel4-h56.json",
+  "turn_count": 13,
+  "card_count": 8,
+  "ai_disclosure": "AI Persona Disclosure: All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists (Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices (with multicultural neural fallback) and grounded strictly in verified Open Interface Engineering artifacts, deterministic pilot receipts, and live open-access literature feeds.",
+  "canonical_id": "art:radio:ep19-ltcb-cm7-standards-sel4-h56:9f6f32bcd01b935c",
+  "wai_envelope_url": "/media/radio/wai/ep19-ltcb-cm7-standards-sel4-h56.wai",
+  "wai_content_blake3": "908e44a9002ca5fde6e66e3a5927a22c6ae2be68c0ce1e662ed3ec62b6a7e3fb",
+  "wai_sha256": "af20eb271ecded7b2d8e8297ad988faa77c096ac4ed4e8bccf375128b0c9ebaf",
+  "wai_byte_length": 6983,
+  "provenance_badge": "Signed Provenance · Self-Checked",
+  "experiment_commit": "lut-adapt-ai@f40d642 + openie-research-experiments@33d0ddce + joule-os-sota@d744028",
+  "desk": "compute",
+  "desk_domain": "compute.openie.dev",
+  "desks": [
+    "avalanche",
+    "stack",
+    "compute",
+    "synthesis",
+    "knowledge"
+  ],
+  "studies": [
+    "lut-adapt",
+    "jouleos",
+    "gates",
+    "deterministic-null",
+    "satb-harness",
+    "communication-avalanche"
+  ],
+  "hosts": [
+    "Amara",
+    "Devon",
+    "Tariq",
+    "Nia"
+  ],
+  "duration_s": 523.9,
+  "opus_url": "/media/radio/opus/ep19-ltcb-cm7-standards-sel4-h56.opus",
+  "opus_byte_length": 1677788,
+  "citations": [
+    {
+      "id": "ep19-ltcb-cm7-standards-sel4-h56-card-00-0",
+      "at_sec": 2.63,
+      "end_sec": 63.513,
+      "turn_index": 0,
+      "speaker": "Amara",
+      "kind": "study",
+      "badge": "LA-101..LA-104",
+      "title": "lut-adapt v3.6: MoL-LTCB-CM7 Breaks <180 MB enwik9",
+      "detail": "175.07 MB (1.4006 bpb) on 1.00 GB enwik9 and 21.41 MB on enwik8, 25/25 ARC-AGI-3 O-BFWS, 133.03 MHz openXC7, and 194 6-kernel Lean 4.36.0 theorems.",
+      "href": "/papers/lut-adapt/"
+    },
+    {
+      "id": "ep19-ltcb-cm7-standards-sel4-h56-card-02-0",
+      "at_sec": 139.087,
+      "end_sec": 176.13,
+      "turn_index": 2,
+      "speaker": "Tariq",
+      "kind": "receipt",
+      "badge": "20 FABRICS · 393.1x",
+      "title": "waiOS 20-Fabric & Window 31 Thor Shunt Telemetry",
+      "detail": "231.49x / 393.1x W27 physical measured_j reduction on NVIDIA Jetson AGX Thor inline DC shunts under lut-adapt v3.6 (@ f40d642).",
+      "href": "/living/compiled-agency/"
+    },
+    {
+      "id": "ep19-ltcb-cm7-standards-sel4-h56-card-05-0",
+      "at_sec": 244.546,
+      "end_sec": 300.025,
+      "turn_index": 5,
+      "speaker": "Tariq",
+      "kind": "receipt",
+      "badge": "1,882 B · 1.04 µs",
+      "title": "Kit #9: M3 Zero-WASI Wasmtime 50.0.1 Gate & 10.36x DRAM Gap",
+      "detail": "1,882 B #![no_std] Wasm gate (777.8 µJ RAPL reported_j); 330,000,004 exact fuel parity vs 10.36x DRAM joule divergence; COSE_Sign1/FlatBuffers/OTel/MLIR-CIRCT bridges.",
+      "href": "/papers/gates/"
+    },
+    {
+      "id": "ep19-ltcb-cm7-standards-sel4-h56-card-07-0",
+      "at_sec": 320.642,
+      "end_sec": 361.042,
+      "turn_index": 7,
+      "speaker": "Devon",
+      "kind": "study",
+      "badge": "26-PD + 3-VM seL4",
+      "title": "JouleOS Horizon H56 (@ d744028) & JCR-1 v1.2 PQ",
+      "detail": "0 Ring-0 driver/TLS/JSON/Ed25519 LoC, VirtIO 1.2 MultiPort, ML-KEM/ML-DSA/SLH-DSA/Ascon, 55 Lean 4.36.0 theorems, live Alif DK-E7 dual Ethos-U55 + J28 quorum.",
+      "href": "/products/jouleos/"
+    },
+    {
+      "id": "ep19-ltcb-cm7-standards-sel4-h56-card-10-0",
+      "at_sec": 404.527,
+      "end_sec": 443.953,
+      "turn_index": 10,
+      "speaker": "Devon",
+      "kind": "ecosystem",
+      "badge": "CAD + 702 PILLARS",
+      "title": "OpenIE-CAD (@ 0f9c555b), Ferrum v49 & Mathground v58 (@ 774fd47)",
+      "detail": "CADGenBench 6-tool occt_* B-rep part editing, 30 Q16.16 Ferrum worlds, 702 Mathground pillars, 48/48 cells_sim.v cells, and 450 formal proofs.",
+      "href": "/papers/game-engines/"
+    },
+    {
+      "id": "ep19-ltcb-cm7-standards-sel4-h56-card-12-0",
+      "at_sec": 474.061,
+      "end_sec": 521.935,
+      "turn_index": 12,
+      "speaker": "Amara",
+      "kind": "ecosystem",
+      "badge": "19/19 WAI1 SEALED",
+      "title": "Unified 19-Broadcast WAI1 Merkle & Ed25519 Bundle",
+      "detail": "Inspect /media/radio/wai/receipts.json and download ep19-ltcb-cm7-standards-sel4-h56.wai directly from the Studio Deck.",
+      "href": "/media/radio/wai/ep19-ltcb-cm7-standards-sel4-h56.wai"
+    }
+  ],
+  "falsifiers": [
+    {
+      "id": "ep19-ltcb-cm7-standards-sel4-h56-card-03-0",
+      "at_sec": 177.12,
+      "end_sec": 209.583,
+      "turn_index": 3,
+      "speaker": "Nia",
+      "kind": "falsifier",
+      "badge": "0/200 vs 199/200",
+      "title": "Kit #8: Spec ⊥ Impl + 100% AST Mutant Kill Gate",
+      "detail": "Shared-context test authoring leaked 199/200 bugs; orthogonal Spec ⊥ Impl + 100% AST mutant killing hit 0/200 escaped bugs at 45.22x lower Zen 5 RAPL reported_j.",
+      "href": "https://github.com/openIE-dev/openie-research-experiments/commit/33d0ddce"
+    },
+    {
+      "id": "ep19-ltcb-cm7-standards-sel4-h56-card-11-0",
+      "at_sec": 445.023,
+      "end_sec": 472.991,
+      "turn_index": 11,
+      "speaker": "Tariq",
+      "kind": "falsifier",
+      "badge": "COMMONS v65 · PQ TLOG",
+      "title": "Commons Scholar v65: truth.lock + C2SP Quorum + Rekor PQ",
+      "detail": "Audits BibTeX & RetractionWatch via truth.lock and seals disclosures with C2SP witness quorums and Rekor post-quantum transparency logs.",
+      "href": "https://scholar.askdavidc.ai"
+    }
+  ],
+  "personas": {
+    "Amara": {
+      "name": "Amara",
+      "group": "host",
+      "title": "Systems Storyteller · West African English",
+      "voice_id": "mzbNqbWwLuZObi7qEA67",
+      "fallback_voice": "en-NG-EzinneNeural",
+      "color": "#22D3EE",
+      "pan": [
+        0.98,
+        0.98
+      ]
+    },
+    "Devon": {
+      "name": "Devon",
+      "group": "specialist",
+      "title": "Systems & Compiler Architect · African American English",
+      "voice_id": "CMUEYyUNA4TrldQy4HLM",
+      "fallback_voice": "en-US-GuyNeural",
+      "color": "#6366F1",
+      "pan": [
+        0.9,
+        1.04
+      ]
+    },
+    "Tariq": {
+      "name": "Tariq",
+      "group": "specialist",
+      "title": "Telemetry & Physics Specialist · Middle Eastern English",
+      "voice_id": "EzoxNTKsg4JNN7wxAgut",
+      "fallback_voice": "en-GB-ThomasNeural",
+      "color": "#C084FC",
+      "pan": [
+        0.9,
+        1.04
+      ]
+    },
+    "Nia": {
+      "name": "Nia",
+      "group": "skeptic",
+      "title": "Empirical Auditor · African American English",
+      "voice_id": "GbDIo39THauInuigCmPM",
+      "fallback_voice": "en-US-JennyNeural",
+      "color": "#F97316",
+      "pan": [
+        1.04,
+        0.9
+      ]
+    }
+  },
+  "turns": [
+    {
+      "turn_index": 0,
+      "speaker": "Amara",
+      "role": "Systems Storyteller · West African English",
+      "group": "host",
+      "color": "#22D3EE",
+      "start_sec": 1.83,
+      "end_sec": 63.513,
+      "text": "Welcome to Episode Nineteen — our pinned latest broadcast on OpenIE Research Radio! I'm Amara, joined in the studio by empirical auditor and skeptic Nia, systems and compiler architect Devon, and telemetry and physics specialist Tariq. Full disclosure up front: all four of us are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices and grounded strictly in verified repository commits, hardware shunt logs, and live Commons receipts. Today we're connecting seven repository breakthroughs from November 25th through 29th: squeezing one gigabyte of Wikipedia below 180 megabytes, killing 200 out of 200 mutated code bugs, proving virtual instruction counters miss 10.36x DRAM energy spikes, and isolating an entire operating system into 26 microkernel protection domains!"
+    },
+    {
+      "turn_index": 1,
+      "speaker": "Devon",
+      "role": "Systems & Compiler Architect · African American English",
+      "group": "specialist",
+      "color": "#6366F1",
+      "start_sec": 63.783,
+      "end_sec": 138.017,
+      "text": "Let's open right on lut-adapt v3.6 at commit f40d642, covering Claims LA-101 through LA-104! On the canonical one-gigabyte enwik9 lossless compression benchmark, MoL-LTCB-CM7 — Mixture-of-Limits Lookup-Table Context-Mixing version 7 — shatters the 180-megabyte barrier down to 175.07 megabytes, or 1.4006 bits per byte, while compressing 100-megabyte enwik8 to 21.41 megabytes! In that exact same v3.6 release, Novelty Best-First Width Search, O-BFWS, closes 25 out of 25 — 100.0 percent — on ARC-AGI-3 plus 31 out of 183 across the multi-level campaign, open-source openXC7 closes FPGA timing at 133.03 megahertz, and 194 theorems across 1,558 declarations pass all six independent Lean 4.36.0 proof kernels!"
+    },
+    {
+      "turn_index": 2,
+      "speaker": "Tariq",
+      "role": "Telemetry & Physics Specialist · Middle Eastern English",
+      "group": "specialist",
+      "color": "#C084FC",
+      "start_sec": 138.287,
+      "end_sec": 176.13,
+      "text": "And look at the physical shunt telemetry paired with it in lut-adapt v3.6, Amara: waiOS now executes deterministically across 20 hardware and runtime fabrics, and in Window 31 on NVIDIA Jetson AGX Thor inline DC current shunts, compiled table-and-integer execution delivers 231.49x and 393.1x physical measured_j reductions against Window 27 baselines — keeping board-level measured_j strictly orthogonal to CPU counter reported_j and synthesized RTL est_j!"
+    },
+    {
+      "turn_index": 3,
+      "speaker": "Nia",
+      "role": "Empirical Auditor · African American English",
+      "group": "skeptic",
+      "color": "#F97316",
+      "start_sec": 176.32,
+      "end_sec": 209.583,
+      "text": "Now let me bring out the auditor's scalpel on Kits Number 8 and Number 9 in openie-research-experiments commit 33d0ddce! Two industry myths needed hard falsifiers. Myth one: letting an AI coding agent write both a function and its own unit tests in one shared chat context. Myth two: assuming WebAssembly instruction 'fuel' counters measure real hardware energy. Devon, how badly did shared-context self-grading fail in Kit Number 8?"
+    },
+    {
+      "turn_index": 4,
+      "speaker": "Devon",
+      "role": "Systems & Compiler Architect · African American English",
+      "group": "specialist",
+      "color": "#6366F1",
+      "start_sec": 209.853,
+      "end_sec": 243.476,
+      "text": "It failed catastrophically, Nia! When the model shared context between code and tests, 199 out of 200 injected bugs escaped right past its own test suite! In Kit Number 8, enforcing Spec orthogonal to Impl — strict context isolation between specification and implementation — backed by a 100 percent abstract-syntax-tree Mutant Kill Gate drove escaped bugs down to 0 out of 200 while cutting AMD Zen 5 RAPL reported_j energy by 45.22x!"
+    },
+    {
+      "turn_index": 5,
+      "speaker": "Tariq",
+      "role": "Telemetry & Physics Specialist · Middle Eastern English",
+      "group": "specialist",
+      "color": "#C084FC",
+      "start_sec": 243.746,
+      "end_sec": 300.025,
+      "text": "And Kit Number 9 demolished the instruction-fuel myth! We built M3: a 1,882-byte no_std, zero-WASI WebAssembly commit gate running inside slice-isolated Wasmtime 50.0.1 at 1.04 microseconds warm latency and 777.8 microjoules RAPL reported_j. When we executed two workloads burning the exact same 330,000,004 deterministic Wasmtime fuel ticks — one L1-cache hot, one thrashing DRAM — real socket joules diverged by 10.36x! Instruction counters cannot see DRAM row activations! And to guarantee zero ecosystem lock-in, Kit Number 9 ships drop-in standards bridges to RFC 9052 COSE_Sign1, FlatBuffers, OpenTelemetry, and MLIR-CIRCT!"
+    },
+    {
+      "turn_index": 6,
+      "speaker": "Amara",
+      "role": "Systems Storyteller · West African English",
+      "group": "host",
+      "color": "#22D3EE",
+      "start_sec": 300.295,
+      "end_sec": 319.572,
+      "text": "That 10.36x DRAM gap is the clearest proof yet of why an operating system has to meter joules and isolate memory capabilities at the microkernel boundary! Devon, walk us into JouleOS Horizon H56 at commit d744028."
+    },
+    {
+      "turn_index": 7,
+      "speaker": "Devon",
+      "role": "Systems & Compiler Architect · African American English",
+      "group": "specialist",
+      "color": "#6366F1",
+      "start_sec": 319.842,
+      "end_sec": 361.042,
+      "text": "JouleOS Horizon H56 scales our seL4 microkernel hypervisor to 26 capability-isolated protection domains plus 3 virtual machines — with exactly zero lines of device driver, TLS, JSON, or Ed25519 code inside Ring-0! Every VirtIO 1.2 MultiPort channel and our full post-quantum cryptographic suite — ML-KEM, ML-DSA, stateless hash-based SLH-DSA, and Ascon authenticated encryption — executes in unprivileged user protection domains, backed by 55 machine-checked Lean 4.36.0 theorems!"
+    },
+    {
+      "turn_index": 8,
+      "speaker": "Tariq",
+      "role": "Telemetry & Physics Specialist · Middle Eastern English",
+      "group": "specialist",
+      "color": "#C084FC",
+      "start_sec": 361.312,
+      "end_sec": 388.195,
+      "text": "And on embedded silicon, Horizon H56 runs live on the Alif Ensemble DK-E7 board driving dual Arm Ethos-U55 microNPUs under J28 quorum enforcement, while open-standards closes Joule Control Protocol conformance suites C17, C21, C25, and C36 alongside JCR-1 version 1.2 post-quantum composite signatures!"
+    },
+    {
+      "turn_index": 9,
+      "speaker": "Nia",
+      "role": "Empirical Auditor · African American English",
+      "group": "skeptic",
+      "color": "#F97316",
+      "start_sec": 388.385,
+      "end_sec": 403.457,
+      "text": "Now let's test the physical engineering and scholarly provenance layers before we sign off! What landed between November 25th and 29th across solid 3D CAD geometry, standard-cell hardware proofs, and citation retraction hygiene in The Commons?"
+    },
+    {
+      "turn_index": 10,
+      "speaker": "Devon",
+      "role": "Systems & Compiler Architect · African American English",
+      "group": "specialist",
+      "color": "#6366F1",
+      "start_sec": 403.727,
+      "end_sec": 443.953,
+      "text": "On mechanical geometry and simulation, OpenIE-CAD at commit 0f9c555b closes CADGenBench using autonomous six-tool occt_* OpenCASCADE boundary-representation part editing, paired with Ferrum version 49.0 stepping 30 deterministic Q16.16 fixed-point physics worlds! Right beside it, Mathground version 58.0 at commit 774fd47 reaches 702 mathematical pillars, 48 out of 48 verified cells_sim.v standard-cell Verilog models, and 450 formal proofs!"
+    },
+    {
+      "turn_index": 11,
+      "speaker": "Tariq",
+      "role": "Telemetry & Physics Specialist · Middle Eastern English",
+      "group": "specialist",
+      "color": "#C084FC",
+      "start_sec": 444.223,
+      "end_sec": 472.991,
+      "text": "And Commons Scholar version 65 in media-scholar commit 7e1e959 locks down scholarly integrity: truth.lock audits every BibTeX reference against live RetractionWatch feeds so retracted or mangled citations cannot slip into syntheses, while a C2SP witness quorum and a Rekor post-quantum transparency log anchor every ingested disclosure at scholar.askdavidc.ai!"
+    },
+    {
+      "turn_index": 12,
+      "speaker": "Amara",
+      "role": "Systems Storyteller · West African English",
+      "group": "host",
+      "color": "#22D3EE",
+      "start_sec": 473.261,
+      "end_sec": 521.935,
+      "text": "175.07-megabyte enwik9 compression, 0 out of 200 escaped mutants under Spec orthogonal to Impl, 1.04-microsecond M3 Wasmtime gates with zero-lock-in standards bridges, 26-protection-domain seL4 JouleOS H56, autonomous OpenIE-CAD, 702-pillar Mathground v58, and RetractionWatch-audited Commons Scholar v65! All nineteen OpenIE Research Radio broadcasts are now sealed inside a unified WAI1 BLAKE3 and Ed25519 Merkle bundle — let the player auto-advance into Episode Eighteen, Episode Seventeen, and our full global archive!"
+    }
+  ],
+  "cards": [
+    {
+      "id": "ep19-ltcb-cm7-standards-sel4-h56-card-00-0",
+      "at_sec": 2.63,
+      "end_sec": 63.513,
+      "turn_index": 0,
+      "speaker": "Amara",
+      "kind": "study",
+      "badge": "LA-101..LA-104",
+      "title": "lut-adapt v3.6: MoL-LTCB-CM7 Breaks <180 MB enwik9",
+      "detail": "175.07 MB (1.4006 bpb) on 1.00 GB enwik9 and 21.41 MB on enwik8, 25/25 ARC-AGI-3 O-BFWS, 133.03 MHz openXC7, and 194 6-kernel Lean 4.36.0 theorems.",
+      "href": "/papers/lut-adapt/"
+    },
+    {
+      "id": "ep19-ltcb-cm7-standards-sel4-h56-card-02-0",
+      "at_sec": 139.087,
+      "end_sec": 176.13,
+      "turn_index": 2,
+      "speaker": "Tariq",
+      "kind": "receipt",
+      "badge": "20 FABRICS · 393.1x",
+      "title": "waiOS 20-Fabric & Window 31 Thor Shunt Telemetry",
+      "detail": "231.49x / 393.1x W27 physical measured_j reduction on NVIDIA Jetson AGX Thor inline DC shunts under lut-adapt v3.6 (@ f40d642).",
+      "href": "/living/compiled-agency/"
+    },
+    {
+      "id": "ep19-ltcb-cm7-standards-sel4-h56-card-03-0",
+      "at_sec": 177.12,
+      "end_sec": 209.583,
+      "turn_index": 3,
+      "speaker": "Nia",
+      "kind": "falsifier",
+      "badge": "0/200 vs 199/200",
+      "title": "Kit #8: Spec ⊥ Impl + 100% AST Mutant Kill Gate",
+      "detail": "Shared-context test authoring leaked 199/200 bugs; orthogonal Spec ⊥ Impl + 100% AST mutant killing hit 0/200 escaped bugs at 45.22x lower Zen 5 RAPL reported_j.",
+      "href": "https://github.com/openIE-dev/openie-research-experiments/commit/33d0ddce"
+    },
+    {
+      "id": "ep19-ltcb-cm7-standards-sel4-h56-card-05-0",
+      "at_sec": 244.546,
+      "end_sec": 300.025,
+      "turn_index": 5,
+      "speaker": "Tariq",
+      "kind": "receipt",
+      "badge": "1,882 B · 1.04 µs",
+      "title": "Kit #9: M3 Zero-WASI Wasmtime 50.0.1 Gate & 10.36x DRAM Gap",
+      "detail": "1,882 B #![no_std] Wasm gate (777.8 µJ RAPL reported_j); 330,000,004 exact fuel parity vs 10.36x DRAM joule divergence; COSE_Sign1/FlatBuffers/OTel/MLIR-CIRCT bridges.",
+      "href": "/papers/gates/"
+    },
+    {
+      "id": "ep19-ltcb-cm7-standards-sel4-h56-card-07-0",
+      "at_sec": 320.642,
+      "end_sec": 361.042,
+      "turn_index": 7,
+      "speaker": "Devon",
+      "kind": "study",
+      "badge": "26-PD + 3-VM seL4",
+      "title": "JouleOS Horizon H56 (@ d744028) & JCR-1 v1.2 PQ",
+      "detail": "0 Ring-0 driver/TLS/JSON/Ed25519 LoC, VirtIO 1.2 MultiPort, ML-KEM/ML-DSA/SLH-DSA/Ascon, 55 Lean 4.36.0 theorems, live Alif DK-E7 dual Ethos-U55 + J28 quorum.",
+      "href": "/products/jouleos/"
+    },
+    {
+      "id": "ep19-ltcb-cm7-standards-sel4-h56-card-10-0",
+      "at_sec": 404.527,
+      "end_sec": 443.953,
+      "turn_index": 10,
+      "speaker": "Devon",
+      "kind": "ecosystem",
+      "badge": "CAD + 702 PILLARS",
+      "title": "OpenIE-CAD (@ 0f9c555b), Ferrum v49 & Mathground v58 (@ 774fd47)",
+      "detail": "CADGenBench 6-tool occt_* B-rep part editing, 30 Q16.16 Ferrum worlds, 702 Mathground pillars, 48/48 cells_sim.v cells, and 450 formal proofs.",
+      "href": "/papers/game-engines/"
+    },
+    {
+      "id": "ep19-ltcb-cm7-standards-sel4-h56-card-11-0",
+      "at_sec": 445.023,
+      "end_sec": 472.991,
+      "turn_index": 11,
+      "speaker": "Tariq",
+      "kind": "falsifier",
+      "badge": "COMMONS v65 · PQ TLOG",
+      "title": "Commons Scholar v65: truth.lock + C2SP Quorum + Rekor PQ",
+      "detail": "Audits BibTeX & RetractionWatch via truth.lock and seals disclosures with C2SP witness quorums and Rekor post-quantum transparency logs.",
+      "href": "https://scholar.askdavidc.ai"
+    },
+    {
+      "id": "ep19-ltcb-cm7-standards-sel4-h56-card-12-0",
+      "at_sec": 474.061,
+      "end_sec": 521.935,
+      "turn_index": 12,
+      "speaker": "Amara",
+      "kind": "ecosystem",
+      "badge": "19/19 WAI1 SEALED",
+      "title": "Unified 19-Broadcast WAI1 Merkle & Ed25519 Bundle",
+      "detail": "Inspect /media/radio/wai/receipts.json and download ep19-ltcb-cm7-standards-sel4-h56.wai directly from the Studio Deck.",
+      "href": "/media/radio/wai/ep19-ltcb-cm7-standards-sel4-h56.wai"
+    }
+  ],
+  "commons_citation_url": "https://scholar.askdavidc.ai/idea?id=47e0a311646900a4"
+}

@@ -3,32 +3,55 @@ Kind: captions
 Language: en
 
 1
-00:00:00.240 --> 00:00:03.540 line:72%
-First, you write a program once
-as one clear blueprint,
+00:00:00.240 --> 00:00:03.335 line:72%
+First, every two hundred seventy
+grammar-measured languages
 
 2
-00:00:03.540 --> 00:00:07.020 line:72%
-and the computer generates
-matching code across languages.
+00:00:03.335 --> 00:00:06.003 line:72%
+across twelve thousand
+catalogued languages express
 
 3
-00:00:07.380 --> 00:00:11.566 line:72%
-Second, every possible input
-must have a declared outcome up
-front,
+00:00:06.003 --> 00:00:09.162 line:72%
+the same one hundred thirteen
+constructs, which one lossless
 
 4
-00:00:11.566 --> 00:00:14.503 line:72%
-preventing hidden crashes before
-anything runs.
+00:00:09.162 --> 00:00:11.143 line:72%
+state-machine blueprint captures
+once.
 
 5
-00:00:14.863 --> 00:00:19.017 line:72%
-Third, every repair that passes
-the checker is saved and reused,
+00:00:11.303 --> 00:00:16.133 line:72%
+Second, from one checked
+blueprint, the engine emits
+matching high-level languages
 
 6
-00:00:19.017 --> 00:00:21.289 line:72%
-so you never pay twice for one
-fix.
+00:00:16.133 --> 00:00:19.151 line:72%
+plus native sixty-four-bit
+machine code across Arm,
+
+7
+00:00:19.151 --> 00:00:23.251 line:72%
+x86, and open
+reduced-instruction processors
+with zero silent crashes.
+
+8
+00:00:23.411 --> 00:00:27.972 line:72%
+Third, sixty-four proof modules
+pass all six independent
+checkers while canonical
+
+9
+00:00:27.972 --> 00:00:32.123 line:72%
+world models and
+ninety-four-percent in-process
+standard libraries replay
+
+10
+00:00:32.123 --> 00:00:34.053 line:72%
+verified solutions in
+microjoules.

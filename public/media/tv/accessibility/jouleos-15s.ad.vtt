@@ -2,25 +2,25 @@ WEBVTT
 NOTE OpenIE Research TV v1.0 Accessibility — jouleos (Extended Audio Description + Ranked Non-Speech Cues)
 
 1
-00:00:00.220 --> 00:00:08.652
-[key chime: hardware lookup stage activates] <v Audio Description>Visual scene one: Card one highlights in amber beside a tall stack of grey legacy software slabs with an unguarded amber agent perched on top.
+00:00:00.220 --> 00:00:10.048
+[key chime: 26-PD seL4 Ring-3 isolation boundary locks] <v Audio Description>Visual scene one: Card one glows amber beside an emerald separation microkernel core keeping all twenty-six driver and parser domains isolated in user space.
 
 2
-00:00:08.992 --> 00:00:15.594
-<v Narrator>First, today's computers stack many separate layers, and AI agents are bolted on top unchanged.
+00:00:10.388 --> 00:00:23.070
+<v Narrator>First, instead of bolting AI agents onto legacy kernels, twenty-six isolated user domains and three virtual machines run atop a mathematically checked microkernel with zero kernel-mode drivers.
 
 3
-00:00:15.934 --> 00:00:23.834
-[low pulse: idle shunt baseline] <v Audio Description>Visual scene two: Card two glows cyan as unmeasured amber arrows plunge straight through the legacy stack without a single budget check.
+00:00:23.410 --> 00:00:32.986
+[low pulse: Alif DK-E7 dual Ethos-U55 and DWMAC quorum active] <v Audio Description>Visual scene two: Card two turns cyan as dual neural accelerator blocks and a four-core microcontroller cluster exchange bidirectional Ethernet quorum pulses.
 
 4
-00:00:24.174 --> 00:00:30.087
-<v Narrator>Second, none of those layers asks beforehand how much energy an agent's action will actually spend.
+00:00:33.326 --> 00:00:46.309
+<v Narrator>Second, every driver, network parser, and signature check stays unprivileged in user space while live four-core microcontroller silicon and dual neural accelerators enforce hardware quorum.
 
 5
-00:00:30.427 --> 00:00:40.182
-[lock tone: deterministic state verified] <v Audio Description>Visual scene three: Card three shines emerald as a bright emerald base layer enforces joule grants and logs clean rose refusal receipts across three hundred ten tests.
+00:00:46.649 --> 00:00:54.502
+[lock tone: post-quantum ML-DSA and Ascon receipt committed] <v Audio Description>Visual scene three: Card three locks in emerald around an amber post-quantum cryptographic cylinder backed by fifty-five formal proofs.
 
 6
-00:00:40.522 --> 00:00:47.156
-<v Narrator>Third, an agent machine must measure energy, enforce strict budgets, and refuse actions that break them.
+00:00:54.842 --> 00:01:06.141
+<v Narrator>Third, before any action commits, fifty-five formal proofs, post-quantum cryptographic seals, and seventy-eight-thousand-pair budget checks refuse uncertified or over-budget work.

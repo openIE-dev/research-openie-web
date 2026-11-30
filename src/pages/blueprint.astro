@@ -46,7 +46,7 @@ const orgLandscape = [
     org: '1. Kurzgesagt – In a Nutshell',
     model: 'Philanthropy + multi-channel audio + checkable source sheets',
     verified: '€2.97M Open Philanthropy grant (Mar 2022) + Gates Foundation grants. Correction: exited ARD/ZDF funk network in Sept 2017 for international editorial independence; pioneers public source-sheet links across YouTube & TikTok captions.',
-    adopted: 'Public [G1] source sheets (/sourcesheets/<slug>/) linked in every study card and all 29 TikTok captions.',
+    adopted: 'Public [G1] source sheets (/sourcesheets/<slug>/) linked in every study card and all 31 TikTok captions.',
   },
   {
     org: '2. ScienceCast',
@@ -88,13 +88,13 @@ const orgLandscape = [
     org: '8. CDCI, University of Vermont',
     model: 'Academic Easy Read science summaries',
     verified: 'Co-designs plain-language and Easy Read research translations with self-advocates with intellectual and developmental disabilities.',
-    adopted: '1-idea-per-sentence Easy Read across all 29 TV studies and all 17 Radio episodes + 90-day co-design protocol.',
+    adopted: '1-idea-per-sentence Easy Read across all 31 TV studies and all 19 Radio episodes + 90-day co-design protocol.',
   },
   {
     org: '9. Bridge Multimedia',
     model: 'STEM Voiced Audio Description (extended & inline mixed)',
     verified: 'Federal/WCAG benchmark for narrating visual geometry, axes, and state transitions for blind and low-vision learners.',
-    adopted: '29/29 Extended AD (.ad.m4a + .ad.vtt) plus toggleable Voiced AD Broadcast Mix (.ad-mix.m4a).',
+    adopted: '31/31 Extended AD (.ad.m4a + .ad.vtt) plus toggleable Voiced AD Broadcast Mix (.ad-mix.m4a).',
   },
   {
     org: '10. Univ. of Surrey (Deleanu et al., 2025)',
@@ -118,7 +118,7 @@ const orgLandscape = [
     org: '13. Sense International + NJIT/NYU + KOBACO',
     model: 'Deafblind Braille HTML, ranked [sound] cues & broadcast AD',
     verified: 'Sense International 7-lang Deafblindness Hub (linear HTML), NJIT+NYU NSF HCC importance-ranked non-speech [sound] cues, and KOBACO (Nov 2025) AI broadcast AD benchmarks.',
-    adopted: '46 zero-table Braille HTML transcripts (/transcripts/) + Priority 1–3 [sound] cues + -16 LUFS broadcast loudness.',
+    adopted: '50 zero-table Braille HTML transcripts (/transcripts/) + Priority 1–3 [sound] cues + -16 LUFS broadcast loudness.',
   },
 ];
 
@@ -127,7 +127,7 @@ const jsonLd = {
   '@type': 'TechArticle',
   headline: C.blueprint_edition,
   datePublished: '2026-11-26',
-  dateModified: '2026-11-26',
+  dateModified: '2026-11-29',
   version: '1.0.0',
   license: 'https://creativecommons.org/publicdomain/zero/1.0/',
   url: `${SITE}/blueprint/`,
@@ -152,7 +152,7 @@ const clientPayload = JSON.stringify({
 
 <Layout
   title="Planetary Research Media: A Blueprint for OpenIE Research (26 Nov 2026 · v1.0)"
-  description={`Planetary Research Media Blueprint v1.0: ${C.studies_count} studies (${C.horizontal_films_count} horizontal + ${C.vertical_films_count} vertical = ${C.total_films_count} films), ${C.radio_episodes_count} Radio episodes, [G0–G12] source sheets, Mulberry/Tawasol (CC BY-SA 4.0) AAC, 46 Braille HTML transcripts, and orthogonal J/min accounting.`}
+  description={`Planetary Research Media Blueprint v1.0: ${C.studies_count} studies (${C.horizontal_films_count} horizontal + ${C.vertical_films_count} vertical = ${C.total_films_count} films), ${C.radio_episodes_count} Radio episodes, [G0–G12] source sheets, Mulberry/Tawasol (CC BY-SA 4.0) AAC, ${T.braille_html_transcripts_count} Braille HTML transcripts, and orthogonal J/min accounting.`}
 >
   <Fragment slot="head">
     <script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd)} />
@@ -251,7 +251,7 @@ const clientPayload = JSON.stringify({
             🌐 Voiced / Captioned
           </button>
           <button id="bp-mode-easyread" type="button" aria-pressed="false" class="bp-mode-btn font-mono text-xs px-3 py-1.5 rounded-lg border border-brand-border text-brand-light cursor-pointer">
-            📖 Easy Read (29 TV + 17 Radio)
+            📖 Easy Read ({C.studies_count} TV + {C.radio_episodes_count} Radio)
           </button>
           <button id="bp-mode-ad" type="button" aria-pressed="false" class="bp-mode-btn font-mono text-xs px-3 py-1.5 rounded-lg border border-brand-border text-brand-light cursor-pointer">
             🎧 AD (.ad.m4a)
@@ -395,7 +395,7 @@ const clientPayload = JSON.stringify({
               <span class="font-mono text-[10.5px] uppercase text-brand-cyan font-bold">
                 Easy Read · Mulberry + Tawasol (CC BY-SA 4.0)
               </span>
-              <select id="bp-radio-er-select" aria-label="Inspect Easy Read on any of the 17 Radio episodes" class="font-mono text-[10.5px] px-2 py-1 rounded bg-[#0b1020] border border-brand-border text-brand-white">
+              <select id="bp-radio-er-select" aria-label={`Inspect Easy Read on any of the ${C.radio_episodes_count} Radio episodes`} class="font-mono text-[10.5px] px-2 py-1 rounded bg-[#0b1020] border border-brand-border text-brand-white">
                 <option value="">Active TV Study Easy Read</option>
                 {radioEasyRead.map((re) => (
                   <option value={re.id}>Radio Ep {String(re.number).padStart(2, '0')}: {re.easy_title.slice(0, 34)}</option>
@@ -516,7 +516,7 @@ const clientPayload = JSON.stringify({
           <tr>
             <td class="py-2.5 pr-3 text-brand-amber font-bold">Sign ({C.tiers.Sign.count} slots)</td>
             <td class="py-2.5 pr-3">ASL, BSL, ISL-IN, LSF, Libras (human Deaf signers)</td>
-            <td class="py-2.5 pr-3">0/5 video (29 Braille/Easy-Read scripts ready)</td>
+            <td class="py-2.5 pr-3">0/5 video ({C.studies_count} Braille/Easy-Read scripts ready)</td>
             <td class="py-2.5 pr-3">0/5 video</td>
             <td class="py-2.5 pr-3">Visual PiP track</td>
             <td class="py-2.5 text-brand-amber">co_design_pending · 0 AI avatars</td>
@@ -585,7 +585,7 @@ const clientPayload = JSON.stringify({
           <tr>
             <td class="py-2.5 pr-3 font-mono text-brand-white font-semibold">WCAG 2.2 Level AA &amp; EN 301 549 V4.1.1</td>
             <td class="py-2.5 pr-4">Synced captions, ≥7:1 text contrast, keyboard navigation, extended &amp; mixed AD, European Accessibility Act alignment.</td>
-            <td class="py-2.5 font-mono text-emerald-300">29/29 TV + 17/17 Radio · [G9] PASS</td>
+            <td class="py-2.5 font-mono text-emerald-300">{C.studies_count}/{C.studies_count} TV + {C.radio_episodes_count}/{C.radio_episodes_count} Radio · [G9] PASS</td>
           </tr>
           <tr>
             <td class="py-2.5 pr-3 font-mono text-brand-white font-semibold">W3C COGA (All 8 Objectives)</td>
@@ -605,7 +605,7 @@ const clientPayload = JSON.stringify({
           <tr>
             <td class="py-2.5 pr-3 font-mono text-brand-white font-semibold">Easy Read (CDCI / Inclusion Europe)</td>
             <td class="py-2.5 pr-4">One idea per sentence, short lines, active verbs, paired with Mulberry &amp; Tawasol core words across every film and radio broadcast.</td>
-            <td class="py-2.5 font-mono text-emerald-300">29/29 TV openings + 17/17 Radio episodes</td>
+            <td class="py-2.5 font-mono text-emerald-300">{C.studies_count}/{C.studies_count} TV openings + {C.radio_episodes_count}/{C.radio_episodes_count} Radio episodes</td>
           </tr>
           <tr>
             <td class="py-2.5 pr-3 font-mono text-brand-white font-semibold">Voiced AD + Ranked [sound] Cues</td>
@@ -620,7 +620,7 @@ const clientPayload = JSON.stringify({
           <tr>
             <td class="py-2.5 pr-3 font-mono text-brand-white font-semibold">Deafblind Braille HTML Transcripts</td>
             <td class="py-2.5 pr-4">Pure semantic HTML (&lt;main&gt;, &lt;h1&gt;, &lt;h2&gt;, &lt;p&gt;, &lt;ol&gt;), zero layout &lt;table&gt; elements, speaker prefixes, and Easy-Read top summary (Sense International pattern).</td>
-            <td class="py-2.5 font-mono text-emerald-300">46/46 pages live at /transcripts/ (lint-verified)</td>
+            <td class="py-2.5 font-mono text-emerald-300">{T.braille_html_transcripts_count}/{T.braille_html_transcripts_count} pages live at /transcripts/ (lint-verified)</td>
           </tr>
         </tbody>
       </table>
@@ -764,7 +764,7 @@ const clientPayload = JSON.stringify({
         </div>
         <div class="p-3.5 rounded-xl border border-brand-border bg-white/[0.02]">
           <div class="font-mono text-brand-cyan font-bold mb-1">10. 9:16 TikTok + Sheet</div>
-          <p class="text-brand-slate m-0">All 29 60fps vertical cuts keep <code class="font-mono">/sourcesheets/&lt;slug&gt;/</code> directly in the caption.</p>
+          <p class="text-brand-slate m-0">All {C.studies_count} 60fps vertical cuts keep <code class="font-mono">/sourcesheets/&lt;slug&gt;/</code> directly in the caption.</p>
         </div>
       </div>
     </section>
@@ -842,16 +842,16 @@ const clientPayload = JSON.stringify({
           <p class="text-brand-light m-0"><a href="/coverage.json" class="text-brand-cyan">/coverage.json</a> + <code class="font-mono">scripts/lint-coverage.mjs</code> enforce exact disk-scanned counts across all pages.</p>
         </div>
         <div class="p-4 rounded-xl border border-emerald-400/35 bg-emerald-500/[0.06]">
-          <div class="font-mono text-emerald-300 font-bold mb-1">✓ §9.2 [G0–G12] Source Sheets &amp; Signed Variants — LIVE ({T.sourcesheets_count}/29)</div>
-          <p class="text-brand-light m-0">All 29 printable HTML + Ed25519 JSON source sheets live at <a href="/sourcesheets/" class="text-brand-amber">/sourcesheets/</a> and wired into /tv/, /radio/, and all 29 TikTok captions.</p>
+          <div class="font-mono text-emerald-300 font-bold mb-1">✓ §9.2 [G0–G12] Source Sheets &amp; Signed Variants — LIVE ({T.sourcesheets_count}/{C.studies_count})</div>
+          <p class="text-brand-light m-0">All {C.studies_count} printable HTML + Ed25519 JSON source sheets live at <a href="/sourcesheets/" class="text-brand-amber">/sourcesheets/</a> and wired into /tv/, /radio/, and all {C.studies_count} TikTok captions.</p>
         </div>
         <div class="p-4 rounded-xl border border-emerald-400/35 bg-emerald-500/[0.06]">
           <div class="font-mono text-emerald-300 font-bold mb-1">✓ §9.3 T0+T1 Pipeline, Opus RSS &amp; J/min Shunts — LIVE</div>
           <p class="text-brand-light m-0">MADLAD-400 (Apache-2.0) + Whisper-large-v3-turbo (MIT) + Thor/KV260 shunt <code class="font-mono">J/min</code> + 24 kbps Opus <code class="font-mono">podcast:alternateEnclosure</code>.</p>
         </div>
         <div class="p-4 rounded-xl border border-emerald-400/35 bg-emerald-500/[0.06]">
-          <div class="font-mono text-emerald-300 font-bold mb-1">✓ §9.4 Mulberry/Tawasol AAC, AD Mix &amp; Braille HTML — LIVE ({T.braille_html_transcripts_count}/46)</div>
-          <p class="text-brand-light m-0"><code class="font-mono">concepts.json v1.1.0</code> (38 concepts, 0 NC assets), Easy Read across 29 TV + 17 Radio, Voiced AD Mix, Accessible Cues, and 46 zero-table Braille HTML pages.</p>
+          <div class="font-mono text-emerald-300 font-bold mb-1">✓ §9.4 Mulberry/Tawasol AAC, AD Mix &amp; Braille HTML — LIVE ({T.braille_html_transcripts_count}/{T.braille_html_transcripts_count})</div>
+          <p class="text-brand-light m-0"><code class="font-mono">concepts.json v1.1.0</code> (38 concepts, 0 NC assets), Easy Read across {C.studies_count} TV + {C.radio_episodes_count} Radio, Voiced AD Mix, Accessible Cues, and {T.braille_html_transcripts_count} zero-table Braille HTML pages.</p>
         </div>
         <div class="p-4 rounded-xl border border-brand-amber/40 bg-brand-amber/[0.06] md:col-span-2">
           <div class="font-mono text-brand-amber font-bold mb-1">⏳ §9.5 Days 30–90 External Human Co-Design Milestones — QUEUED</div>

@@ -95,5 +95,117 @@
     "per_form_check_ms": 7.32,
     "full_62_form_suite_j_l3": 15.44,
     "full_62_form_suite_s": 2.32
+  },
+  "competence_catalog_and_constellation": {
+    "repo": "https://github.com/openIE-dev/rce",
+    "commit": "8efcd0b0",
+    "commit_date": "2026-11-29",
+    "read_on": "2026-11-29",
+    "constellation": {
+      "url": "/constellation/",
+      "catalogued_languages": 12117,
+      "grammar_measured_languages": 270,
+      "grammar_full_coverage_languages": 270,
+      "named_node_coverage_pct": 100.0,
+      "universal_constructs": 113,
+      "initial_grammars_baseline": 75,
+      "closure_pass": 90,
+      "ui_i18n_languages": 27
+    },
+    "form_jepa": {
+      "paper": "/papers/rce-form-jepa/",
+      "commit": "8efcd0b0",
+      "models": [
+        "HierFormJepa",
+        "RepoFormJepa"
+      ],
+      "objective": "Two-level VICReg + EMA (tau = 0.96) over De Bruijn canonical IR and deterministic probe traces",
+      "federated_nodes": 4,
+      "federated_hosts": [
+        "Apple M5 Max macOS (0.950 J IOReport reported_j, 5,172.3x G0 ratio)",
+        "AMD Ryzen AI Max+ 395 Linux (3.007 J RAPL reported_j, 6,035.9x G0 ratio)",
+        "NVIDIA Jetson AGX Thor Linux Tegra (bit-exact SHA-256 digest)",
+        "Windows 11 Pro x86-64 (bit-exact SHA-256 digest)"
+      ],
+      "training_pairs": 480,
+      "holdout_specs": 96,
+      "spectral_effective_rank": "23.99 / 24.0",
+      "regime_accuracy": "94/96 (97.92%)",
+      "verified_whole_program_synthesis": "96/96 (100.0%)",
+      "false_admissions": 0,
+      "repo_form_jepa_modules": "35/35",
+      "repo_polyglot_languages": [
+        "Rust",
+        "Python",
+        "C"
+      ],
+      "repo_alpha_drift_bound": 1e-12,
+      "stdlib_g0_closure": "1208/1280 (94.4%)",
+      "mujoco_sil_verification": {
+        "mujoco_version": "4.0.1",
+        "control_hz": 500,
+        "episodes_verified": "4/4",
+        "max_position_error_mm": 0.48,
+        "peak_force_n": 6.90,
+        "peak_pressure_pa": 8625,
+        "board_metered": false,
+        "measured_j": null
+      }
+    },
+    "native_codegen_and_tiers": {
+      "commit_range": "4fbedb8f..454b01a8",
+      "native_isas": [
+        "ARM64 (byte-exact + silicon)",
+        "x86-64 (byte-exact + silicon)",
+        "RISC-V RV64IM (custom assembler + model core, kernel 10/10)"
+      ],
+      "optimizing_tiers": [
+        "CSE",
+        "constant-folding"
+      ],
+      "register_allocation": [
+        "Sethi-Ullman",
+        "linear-scan DAG",
+        "global graph-coloring"
+      ],
+      "instruction_scheduling": "calibrated-latency list scheduler + modulo MII bound",
+      "deeper_tiers_pass": "9/9",
+      "decidable_equivalence_fragments": [
+        "rational cross-multiplication",
+        "exp/log homomorphism",
+        "trigonometric tan-half-angle"
+      ],
+      "undecidable_transcendental_handling": "explicitly labelled finite bounded fallback",
+      "mercury_hlds_lift": "per-mode lift (determinism -> monad, unique-mode -> ownership, floor div/mod, measure mining, 6/6)"
+    },
+    "spec_0_8_0_9_crypto_and_tooling": {
+      "context_typed_text": [
+        "Text[Html]",
+        "Text[Url]",
+        "Text[Sql]",
+        "Text[Json]"
+      ],
+      "capability_and_secret_types": [
+        "Secret[tau]",
+        "Cap[A]",
+        "Guarded[tau, A]"
+      ],
+      "refined_types_and_bounds": [
+        "type R = tau where p",
+        "fn ... bound n",
+        "mutual recursion"
+      ],
+      "additional_targets": [
+        "Scala 3",
+        "Julia 1.13.1"
+      ],
+      "pure_rce_crypto": [
+        "AES-128-GCM",
+        "RFC 9180 HPKE (257/257, lib/hpke.rce)",
+        "RFC 9420 MLS (lib/mls.rce)"
+      ],
+      "editor_integrations": 14,
+      "tree_sitter_rce_commit": "00b639a"
+    }
   }
 }

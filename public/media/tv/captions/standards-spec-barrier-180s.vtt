@@ -1,0 +1,110 @@
+WEBVTT
+NOTE OpenIE Research TV v3.0 — standards-spec-barrier (180s) Narrator Samayra
+
+1
+00:00:00.360 --> 00:00:04.021
+First, shared-context AI tests miss 199 of 200 bugs,
+
+2
+00:00:04.021 --> 00:00:12.609
+whereas isolating specifications behind a mutant-killing gate drops escapes to zero and cuts chip energy forty-five times.
+
+3
+00:00:12.769 --> 00:00:18.708
+Second, clean-room safety rules map straight onto open industry standards—compact signed binary receipts,
+
+4
+00:00:18.708 --> 00:00:25.214
+sub-microsecond zero-copy buffers, telemetry guards, and verified hardware compilers—with zero proprietary lock-in.
+
+5
+00:00:25.374 --> 00:00:33.628
+Third, an eighteen-hundred-eighty-two-byte standalone WebAssembly gate enforces all four security invariants in one microsecond and under one millijoule,
+
+6
+00:00:33.628 --> 00:00:37.297
+while showing instruction counts diverge tenfold from memory energy.
+
+7
+00:00:37.457 --> 00:00:43.046
+You do not need to invent a custom wall plug just to put a circuit breaker and an electricity meter
+
+8
+00:00:43.046 --> 00:00:50.216
+on a building. Our research papers use tiny clean-room reference kernels so formal proofs and joule floors stay free of runtime
+
+9
+00:00:50.216 --> 00:00:58.909
+noise—while our Apache 2.0 Standards Bridge delivers those exact same guarantees on mainstream Rust, Lean 4, Wasmtime, OpenTelemetry, and LLVM toolchains.
+
+10
+00:00:59.069 --> 00:01:07.065
+Fast microsecond gates only protect software if the specification itself cannot be gamed. Across forty tasks and two hundred injected
+
+11
+00:01:07.065 --> 00:01:15.662
+syntax-tree mutants, letting one shared session write both tests and implementation accepted 199 of 200 bugs, and context isolation alone still
+
+12
+00:01:15.662 --> 00:01:23.958
+let 146 slip through weak assertions. Adding a hundred-percent mutant-killing vacuity gate drove escaped bugs down to zero of two hundred.
+
+13
+00:01:24.118 --> 00:01:35.033
+Rejecting malformed syntax after generation wastes massive energy on retries. Constraining token masks in-loop alongside the isolated mutant gate cut
+
+14
+00:01:35.033 --> 00:01:43.457
+syntax and type waste from 298,175 tokens to zero across one thousand draws, held semantic false accepts at zero of
+
+15
+00:01:43.457 --> 00:01:52.687
+eight hundred, sped validation 44.19 times from 570.5 to 12.9 microseconds, and cut AMD Zen 5 chip-counter energy 45.22 times.
+
+16
+00:01:52.847 --> 00:02:03.555
+Across ten thousand signed receipts with zero mismatches, standard IETF RFC 9052 binary envelopes encoded in 144.7 bytes—61.1 percent smaller than JSON and
+
+17
+00:02:03.555 --> 00:02:15.577
+5.1 percent lower Zen 5 chip energy than custom frames—while zero-copy FlatBuffers read in 0.65 microseconds. OpenTelemetry semantic conventions blocked all three cross-class
+
+18
+00:02:15.577 --> 00:02:25.732
+energy sum violations, and LLVM MLIR with CIRCT matched reference logic across all 64 single-table and 1,024 composed cones in Icarus Verilog 13.0.
+
+19
+00:02:25.892 --> 00:02:37.190
+For untrusted tool execution, our 1,882-byte bare-metal zero-WASI Wasmtime 50.0.1 gate enforces four memory-slice and capability invariants in 1.04
+
+20
+00:02:37.190 --> 00:02:50.332
+microseconds warm at 777.8 microjoules. Crucially, two kernels burning the exact same 330,000,004 WebAssembly fuel—trapping deterministically at 330,000,003—diverged 10.36
+
+21
+00:02:50.332 --> 00:02:59.247
+times on Zen 5 chip counters between 1.35 joules in cache arithmetic and 14.00 joules striding 64 megabytes of DRAM.
+
+22
+00:02:59.407 --> 00:03:07.694
+This three-dimensional cutaway illustrates the translucent specification-versus-implementation barrier wall halting mirrored bugs on the left, the
+
+23
+00:03:07.694 --> 00:03:14.959
+hexagonal 1,882-byte WebAssembly gate prism enforcing four invariants at the center beside cache-versus-DRAM energy columns, and
+
+24
+00:03:14.959 --> 00:03:22.622
+three parallel open-standards rails streaming signed binary receipts, zero-copy telemetry, and verified hardware netlists on the right.
+
+25
+00:03:22.782 --> 00:03:28.924
+Every benchmark in openIE-research-experiments at commit 33d0ddce runs via a single public script under
+
+26
+00:03:28.924 --> 00:03:35.006
+Signed Provenance, Self-Checked: self-audited without external journal peer review yet, with AMD Zen 5
+
+27
+00:03:35.006 --> 00:03:42.997
+chip-counter readings kept strictly orthogonal to circuit-board direct-current shunts, analytical models, and unmetered formal proofs.

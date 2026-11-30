@@ -2,13 +2,25 @@ WEBVTT
 NOTE OpenIE Research TV v3.0 — jouleos (15s) Narrator Bobby
 
 1
-00:00:00.240 --> 00:00:07.021
-First, today's computers stack many separate layers, and AI agents are bolted on top unchanged.
+00:00:00.240 --> 00:00:03.360
+First, instead of bolting AI agents onto legacy kernels,
 
 2
-00:00:07.381 --> 00:00:13.838
-Second, none of those layers asks beforehand how much energy an agent's action will actually spend.
+00:00:03.360 --> 00:00:10.936
+twenty-six isolated user domains and three virtual machines run atop a mathematically checked microkernel with zero kernel-mode drivers.
 
 3
-00:00:14.198 --> 00:00:21.332
-Third, an agent machine must measure energy, enforce strict budgets, and refuse actions that break them.
+00:00:11.115 --> 00:00:15.694
+Second, every driver, network parser, and signature check stays unprivileged in user
+
+4
+00:00:15.694 --> 00:00:21.364
+space while live four-core microcontroller silicon and dual neural accelerators enforce hardware quorum.
+
+5
+00:00:21.542 --> 00:00:26.724
+Third, before any action commits, fifty-five formal proofs, post-quantum cryptographic seals,
+
+6
+00:00:26.724 --> 00:00:31.460
+and seventy-eight-thousand-pair budget checks refuse uncertified or over-budget work.

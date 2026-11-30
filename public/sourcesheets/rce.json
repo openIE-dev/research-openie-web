@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary.sourcesheet.v1",
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-26T19:35:00Z",
+  "generated_at": "2026-11-29T21:30:00Z",
   "study_slug": "rce",
   "title": "The Reality Code Engine: One Lossless Form for Native, Verified, Low-Energy Programming",
   "short_title": "The Reality Code Engine",
@@ -123,8 +123,8 @@
   "energy_accounting": {
     "orthogonality_invariant": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered",
     "study_primary_evidence_class": "reported_j",
-    "study_energy_tier_label": "Chip Energy Counter",
-    "study_energy_disclosure": "Built-in Apple M5 Max chip counter (49.04 mJ per check); no wall power meter used.",
+    "study_energy_tier_label": "On-Chip Counter (Apple M5 Max)",
+    "study_energy_disclosure": "Signed Provenance · Self-Checked (@ 8efcd0b0 & f87d6af2). Apple M5 Max on-chip counter (49.04 mJ single Form check; 15.44 J across 62 Forms); no external wall meter attached.",
     "media_local_pipeline_j_per_min": 794.21,
     "media_local_pipeline_kv260_net_j_per_min": 213.67,
     "media_lowbw_15s_mp4_thor_ina3221_j_per_min": 109.41,
@@ -140,7 +140,7 @@
   "claims": [
     {
       "claim_id": "RCE_C01",
-      "statement": "You write a program once in one clear blueprint, and the computer generates matching code in many languages.",
+      "statement": "Every two hundred seventy grammar-measured languages across twelve thousand catalogued languages express the same one hundred thirteen constructs, which one lossless state-machine blueprint captures once.",
       "paper_section": "Abstract",
       "figure_or_table": "Interactive Figure (/figures/rce/intent-entropy.svg)",
       "evidence_class": "reported_j",
@@ -148,7 +148,7 @@
     },
     {
       "claim_id": "RCE_C02",
-      "statement": "Every possible input must have a declared outcome up front, leaving nowhere for silent crashes to hide.",
+      "statement": "From one checked blueprint, the engine emits matching high-level languages plus native sixty-four-bit machine code across Arm, x86, and open reduced-instruction processors with zero silent crashes.",
       "paper_section": "1. Thesis",
       "figure_or_table": "Primary Benchmark / Falsifier Table",
       "evidence_class": "reported_j",
@@ -156,7 +156,7 @@
     },
     {
       "claim_id": "RCE_C03",
-      "statement": "Once a repair passes every check, the engine saves and reuses it so nobody pays twice for one bug.",
+      "statement": "Sixty-four proof modules pass all six independent checkers while canonical world models and ninety-four-percent in-process standard libraries replay verified solutions in microjoules.",
       "paper_section": "2. The design space of autonomous coding",
       "figure_or_table": "Provenance & Energy Attribution Ledger",
       "evidence_class": "reported_j",
@@ -164,19 +164,19 @@
     },
     {
       "claim_id": "RCE_METRIC",
-      "statement": "Headline outcome: 2,221 Checks, 0 Failures · 49 mJ per Check (Built-in Apple M5 Max chip counter (49.04 mJ per check); no wall power meter used.)",
+      "statement": "Headline outcome: 270/270 Grammars · 3-ISA Native Codegen · 5,393 6-Kernel Proofs (Signed Provenance · Self-Checked (@ 8efcd0b0 & f87d6af2). Apple M5 Max on-chip counter (49.04 mJ single Form check; 15.44 J across 62 Forms); no external wall meter attached.)",
       "paper_section": "2. The design space of autonomous coding",
       "figure_or_table": "3D Studio Cutaway (03_rce_state_polyhedron) & Data Receipts",
       "evidence_class": "reported_j",
-      "verification_artifact_url": "https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate"
+      "verification_artifact_url": "https://github.com/openIE-dev/rce/commit/8efcd0b0"
     }
   ],
   "scripts": {
     "15s": {
-      "sha256": "226ed17a588b1ca9fe7df5a9ee80746fa27f8a410a244e35911bc9c42e6b78f3",
-      "blake3_hex": "1ed8cc6cb7c396a24780142611cb2c304dc9742d74c1a84238f69386f0499319",
-      "duration_s": 21.73,
-      "word_count": 54,
+      "sha256": "1aae4aa28f0a2410a9efad66d9e1a27a33db6f5625abaf4d488c39d5248b4a17",
+      "blake3_hex": "c00aa3fa909aaa0f9406373805e2439095f4a3dc2a2c940155711ed211a93c2e",
+      "duration_s": 34.47,
+      "word_count": 76,
       "video_url": "/media/tv/films/rce-15s.mp4",
       "vtt_url": "/media/tv/captions/rce-15s.vtt",
       "iso24495_checks": {
@@ -205,10 +205,10 @@
       ]
     },
     "45s": {
-      "sha256": "7ff03ea2cefa927a4bfe4212a3ad4fd1fd5eaf3782122eed48eedb3348bb1dc3",
-      "blake3_hex": "43be9fc57527a601b8feb37d1a2a609c3e1a1dbe6deca994612d7d0cabf8163e",
-      "duration_s": 52.5,
-      "word_count": 114,
+      "sha256": "27a23e84c728d67a6f324984ac12cd4d292ea0c0754fa603e2a421d38ae4c86a",
+      "blake3_hex": "2e93307be13b5d6e46e370de7854e2a8247a9b4c5798cd49b63115f5c7094688",
+      "duration_s": 87.87,
+      "word_count": 167,
       "video_url": "/media/tv/films/rce-45s.mp4",
       "vtt_url": "/media/tv/captions/rce-45s.vtt",
       "iso24495_checks": {
@@ -238,10 +238,10 @@
       ]
     },
     "90s": {
-      "sha256": "d294876018168c0cd52f97917bbaaccc86a12ec5990a1d9f190860590f479434",
-      "blake3_hex": "2e444373e3f067865ea84497d3b44c0750443c4b0deed3e1e8bb7fe8eb9cad50",
-      "duration_s": 93.93,
-      "word_count": 200,
+      "sha256": "da98fe851a62c2ce8ad89ea19e245975a618a6de488c1bdf2c7857978ba0d51d",
+      "blake3_hex": "5e6b09c39afbea293677631155f72e9b8263fcb0452e46cd5ef55bcfc243e82d",
+      "duration_s": 129.73,
+      "word_count": 269,
       "video_url": "/media/tv/films/rce-90s.mp4",
       "vtt_url": "/media/tv/captions/rce-90s.vtt",
       "iso24495_checks": {
@@ -271,10 +271,10 @@
       ]
     },
     "180s": {
-      "sha256": "5ec0635630940fe84cc0fb044fd8c6021f8d613eef1a8db0e17bf55ffa8f6562",
-      "blake3_hex": "a3a2f141b927ad97582594def887381867500347c5db93912b618da452254af6",
-      "duration_s": 197.5,
-      "word_count": 399,
+      "sha256": "950115bb342901bc08a54c9237c184797de73b13e1622541c1bd92e6f209d4e5",
+      "blake3_hex": "2fab3d90da02a328a8c8a1eaab0bc5f064f104da44f999304cb80b637d2ff293",
+      "duration_s": 217.88,
+      "word_count": 439,
       "video_url": "/media/tv/films/rce-180s.mp4",
       "vtt_url": "/media/tv/captions/rce-180s.vtt",
       "iso24495_checks": {
@@ -305,14 +305,14 @@
     }
   },
   "easy_read": {
-    "easy_title": "One Clear Blueprint for Many Code Languages",
+    "easy_title": "One Clear Blueprint Across 270 Measured Languages and 3 Chip Families",
     "three_points_one_idea_sentences": [
-      "This study is about one clear blueprint for many code languages.",
-      "You write a program once in one clear blueprint, and the computer generates matching code in many languages.",
-      "Every possible input must have a declared outcome up front, leaving nowhere for silent crashes to hide.",
-      "Once a repair passes every check, the engine saves and reuses it so nobody pays twice for one bug.",
-      "Key result: 2,221 Checks, 0 Failures · 49 mJ per Check.",
-      "Built-in computer chip counters recorded the energy used."
+      "This study explains one Clear Blueprint Across 270 Measured Languages and 3 Chip Families.",
+      "Every two hundred seventy grammar-measured languages across twelve thousand catalogued languages express the same one hundred thirteen constructs, which one lossless state-machine blueprint captures once.",
+      "From one checked blueprint, the engine emits matching high-level languages plus native sixty-four-bit machine code across Arm, x86, and open reduced-instruction processors with zero silent crashes.",
+      "Sixty-four proof modules pass all six independent checkers while canonical world models and ninety-four-percent in-process standard libraries replay verified solutions in microjoules.",
+      "Key result: 270/270 Grammars · 3-ISA Native Codegen · 5,393 6-Kernel Proofs.",
+      "Built-in Apple M5 Max chip energy counters recorded 49 millijoules per blueprint check under Signed Provenance, Self-Checked."
     ],
     "concept_ids": [
       "concept:reported-j",
@@ -420,8 +420,8 @@
       "energy_class": "unmetered",
       "licence": "CC-BY-4.0",
       "variant_doi": "10.5281/zenodo.openie.rce.15s.en",
-      "blake3_hex": "a875a4785cc6efe089ac3abd0aec6ae7dd9b31a819cfa892305641f4f1473f52",
-      "ed25519_signature": "ec7c3502b8fd7e763967b1e7fd48289f3c7345ed6b535ca492627485222218ea0f6a8a0a339a422bef5c959dd7877977e6e8f1f3a7caa2bb4cb3676ec5edc30e",
+      "blake3_hex": "0442ca5ad90789ecfd5c446c367d357d714a3afb88a93a8d9e07538c3ac6fb55",
+      "ed25519_signature": "4b595be4d15529d0092524db5d9094ff3c9f51904f8eee3ab7d4f83ceec50cf666eb441f2c5adf6fefb1a472fda8b729a60fbb8ef2f6a1aa71cc129c369ede0d",
       "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
     },
     {
@@ -456,8 +456,8 @@
       "energy_class": "unmetered",
       "licence": "CC-BY-4.0",
       "variant_doi": "10.5281/zenodo.openie.rce.45s.en",
-      "blake3_hex": "57f47546a080476e71b3e47f9f4455902657c637b79cd07c5ad0df748227c7c5",
-      "ed25519_signature": "5461778eb7658ffde90d0ff06d3ec837c8e471e6c5453a3b171b71e9f19ccbf815ca2d824ce2de60a233ccf87f8761a49c19de39e02b2c7caab66be2d6ecc203",
+      "blake3_hex": "48284336f06e938171d439563c87c67e476c12c0c5a9436e743b56b101c2ea4d",
+      "ed25519_signature": "c9deb6f1a8ab8b84682e89a0f7ee194a04e9ea74ff1b6396c76b0a3a1a3242d85c5ccdb977237c23795238b8573d5a104a3e9a5d0353b5c27e16acf3f9434208",
       "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
     },
     {
@@ -492,8 +492,8 @@
       "energy_class": "unmetered",
       "licence": "CC-BY-4.0",
       "variant_doi": "10.5281/zenodo.openie.rce.90s.en",
-      "blake3_hex": "6b5046db93822b8903ad7722c4a2511352b89ad38dc16e5f45796760cfc34e42",
-      "ed25519_signature": "5c52dc5bf53aec52ee83253932852882bb4a32627afb3b7b79a1d5f13280c4c40c5506791ca6a4c3c0f44c45787c71ced3fb7fc71b0ddcbc9b4342d95af4130b",
+      "blake3_hex": "faa5a689650587e23371a2954210fe74b31f87bbaf944241d1796798af0781f1",
+      "ed25519_signature": "5e9efd0cb138065a3e70cc7be3598df3ae706f0b79b632f3bae61ef1e9c1a925bd965214b0aee1a34ed00657796a3a02fd12d4b90be0a287edef58f1b6b6300c",
       "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
     },
     {
@@ -528,8 +528,8 @@
       "energy_class": "unmetered",
       "licence": "CC-BY-4.0",
       "variant_doi": "10.5281/zenodo.openie.rce.180s.en",
-      "blake3_hex": "091d5ee7cde9b1722bcb9e47d395402cb592f6343104daae1ba248f4383b7ad0",
-      "ed25519_signature": "77cee161d0c4e9883328a4a7ed451a0fbbf6ccc3825f7653f83478395885c9be55ac53b4a2599b556981b29ee1558497d632e146a46a3cdc0f1212e3284c520c",
+      "blake3_hex": "f4fc6b01703fb09709156f2b0b3b4bc570a2dc36eb07bfff16f357e35cea8da8",
+      "ed25519_signature": "591916ed08c6548f29529efc42214dfd30ae6a997ac301ed163d3d4402c7fb0280d7be01c8af800d1bae955bb48a1af6ec90cc29b98ae35e4f72ada7676a5207",
       "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
     },
     {
@@ -562,8 +562,8 @@
       "energy_class": "measured_j",
       "licence": "CC-BY-4.0",
       "variant_doi": "10.5281/zenodo.openie.rce.tiktok.en",
-      "blake3_hex": "3e607b941842239ee0e00cb8215bb792073b14a5b7b1387c9d4bde7e99b93e07",
-      "ed25519_signature": "3e8e3b02bcfa85f6fb35a9d38169a3f6b5243c655ad134e59dcc9003c57faee6702add5299f04b25f4b98b68b5c09e9b7bcbdddcc4b0413f898198ab231ea709",
+      "blake3_hex": "a172f49c43092e78d0967da4ae7043dabce6b4fb7cd4bab0ed4ec727253767f2",
+      "ed25519_signature": "53a9b8b0880d2288380471f7fd0c80822c99fbf9dd01ed37b36ff830c359f6c9c26fb4cdb37cf16a982e4ff3a5fbeefa7b8cb45b1dae6859a09a24d71c974d0a",
       "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
     },
     {
@@ -596,8 +596,8 @@
       "energy_class": "measured_j",
       "licence": "CC-BY-4.0",
       "variant_doi": "10.5281/zenodo.openie.rce.15s-ad.en",
-      "blake3_hex": "10dd74b16c0b293cac31039f4c018792e435b68e3c639341bc3f2c61a07cd5ef",
-      "ed25519_signature": "0d9d2ebfee1462edb2660a36606c82788379b914f22932a9c5bedc1b58ad04e3b2d7e8e862310e21f59320e2e12dbf2745f58170ef1da7e8a45d4dccf271dd0f",
+      "blake3_hex": "2fdc00aff77afebc7f0f8cd838270a0ca0074165b82d08dcc16b33a427e39f3a",
+      "ed25519_signature": "2fea06e45aef9ecad80b5f8b3753088c9206709565785f9d93f9f224f25d3cd1de32981bd1f3d64da06dbb7d859052871439ac785297d5851ff02c74cbaff60e",
       "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
     },
     {
@@ -625,7 +625,7 @@
       "labse_cosine": 1,
       "me5_cosine": 0.9383,
       "backtrans_chrfpp": 100,
-      "comet_calibrated": 0.9784,
+      "comet_calibrated": 0.9865,
       "numbers_exact": true,
       "lufs": -16.3,
       "wcag_checks": {
@@ -2653,8 +2653,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "84b81cfad34bcab1269f38713c145486f009ed20513eb63fd9d637035d324baa",
-    "ed25519_signature": "287b88633a66ef0c4e6079445aa71fa80081caa4eaad7b9481a54ad12e8304abc2f6372bbce45e2267cfa3db7e3fda4c59860f9e135596607316384773a68407",
+    "blake3_hex": "850b8858ff6707a82879b7e1073811fa647c54cb08656674cb96a966654becea",
+    "ed25519_signature": "cd9537daba3a19f78b4dd2da2a01f44dabe5ddae747b767b1f29f26d7f2b6212403d7a0fd1540a9b1d8d6019b3a5bc7bb144ca8bdb7a4a689cb6c00fdf515c0b",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

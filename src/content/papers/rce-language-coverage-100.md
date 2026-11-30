@@ -1,33 +1,29 @@
 ---
-title: "All surveyed languages at 100% grammar coverage"
-deck: "26 Nov 2026. Measured on real tree-sitter `node-types.json` (master/main, upstream repos)."
+title: "All surveyed languages at 100% grammar coverage (270 / 270 in The Language Constellation)"
+deck: "29 Nov 2026 (`openIE-dev/rce @ 8efcd0b0`). All 270 grammar-measured languages reach 100.0% named-node tree-sitter coverage across 12,117 catalogued languages and 113 universal constructs."
 id: rce-language-coverage-100
 status: "Research note · open topic"
 author: "David Charlot, Open Interface Engineering"
-figures: ""
+figures: "/constellation/"
 pdf: ""
 board_metered: false
 ---
 
-# All surveyed languages at 100% grammar coverage
+# All surveyed languages at 100% grammar coverage (`270 / 270`)
 
-*26 Nov 2026. Measured on real tree-sitter `node-types.json` (master/main, upstream repos).
-Every NAMED node type of each surveyed language maps to a real universal construct; no
-catch-all inflation. Emission matrix: 113 constructs × 83 languages = 100%. Extended same day
-to the functional + non-Western frontier and the daily-use shell/web/data/build languages
-(75 languages); per-language information-theoretic profile + knowledge graph in
-rce-language-constellation.md. Emission ⊇ ingestion: every ingested language has an emission
+*29 Nov 2026 (`openIE-dev/rce @ 8efcd0b0`). Measured on real tree-sitter `node-types.json` (master/main, upstream repos).
+Every NAMED node type of each measured language maps to a real universal construct across the 113-construct taxonomy; no
+catch-all inflation. Progressed from 28 initial grammars to 75 in the first wave, and closed **all `270 / 270` (`100.0%`) grammar-measured languages** across `12,117` catalogued languages at pass 90, with full-prose 27-language UI i18n in [/constellation/](/constellation/) and per-language information-theoretic profiles in [rce-language-constellation.md](/papers/rce-language-constellation/). Emission ⊇ ingestion: every ingested language has an emission
 LUT row (`emission_covers_every_ingested_language` test).*
 
 ## BLUF
 
-RCE's universal grammar taxonomy now covers **100% of named node types** for 75 surveyed
-languages, and the emission LUT matrix is 100% across all 83 emission targets. Coverage is
+RCE's universal grammar taxonomy covers **100.0% of named node types (`1.0000`) across all `270 / 270` grammar-measured languages** inside the `12,117`-language constellation (`@ 8efcd0b0`), and every ingested language carries a complete 113-construct emission LUT row (plus native RCE authoring support across 14 editors via `rce-lsp` and `tree-sitter-rce @ 00b639a`). Coverage is
 measured, not asserted: `ingest::grammar_coverage` counts named node types with a construct
 mapping; `examples/grammar_coverage` prints per-language fractions; `--unmapped` lists the
-honest remainder (now empty for all 75).
+honest remainder (empty across all 270 measured grammars). Languages whose public tree-sitter grammar is a 1-node stub (such as Mercury) are excluded from surface-node inflation and lifted semantically — Mercury enters via a verified **HLDS-oracle per-mode lift** (`4fbedb8f..454b01a8`: `determinism -> monad`, `unique-mode -> ownership`, floor `div/mod`, measure mining, `6/6`).
 
-## Measured per-language named-node coverage
+## Initial 75-language named-node cohort (all `270 / 270` live in `/constellation/`)
 
 | language | mapped/total | coverage |
 |---|---|---|
@@ -153,13 +149,8 @@ additions: `briot/tree-sitter-ada`, `MatthewFluet/tree-sitter-sml`, `postsolar/t
 `ionide/tree-sitter-fsharp` (`fsharp/src/`), `kayhide/tree-sitter-idris`, `tree-sitter/tree-sitter-agda`,
 `Julian/tree-sitter-lean`, `FStarLang/tree-sitter-fstar`.
 
-## Open (named)
+## Pass-90 Closure (`270 / 270` at `100.0%`) & Open Remainder (`@ 8efcd0b0`)
 
-**Ada** (briot), **Perl** (tree-sitter-perl), **Coq/Rocq** (aruzdh/tree-sitter-rocq), **Dhall**
-(jmitchell), **Unison** (kylegoetz) — node-types generated with tree-sitter CLI 0.27.2 — are all
-measured at 1.0000. **Nadeshiko (JP), Ezhil (Tamil), Alusus (Arabic)** have no public grammar;
-honest **authored seed grammars** (native-keyword node types) are now measured at 1.0000 and
-labelled as seeds, not upstream. The remaining ~528 curated
-programming languages are present as unmeasured nodes in the constellation (no invented numbers).
-Mesh (triangle-soup) contact is built (`twin::Mesh`); concave polygons via ear-clipping.
-Production-scale FormJEPA remains last.
+- **270 / 270 measured grammars at `1.0000` (`100.0%`).** Expanding from the 75-language table above through pass 90 brought all **270** grammar-measured languages in `/constellation/` (including generated CLI `0.27.2` grammars for Ada, Perl, Coq/Rocq, Dhall, and Unison, plus labelled native-keyword seed grammars for Nadeshiko, Ezhil, and Alusus) to `100.0%` named-node construct coverage, paired with full-prose 27-language UI localization on [/constellation/](/constellation/).
+- **11,847 unmeasured catalogued nodes (`measured=false`).** Across the `12,117` catalogued languages, `11,847` lack an ingested public tree-sitter grammar and remain explicitly marked `measured=false` with zero fabricated numbers.
+- **Mesh contact, `FormJEPA`, and `500 Hz` MuJoCo verification.** Mesh (triangle-soup) contact (`twin::Mesh`), concave ear-clipping polygons, non-collapse 4-node federated `HierFormJepa` (`96/96` unseen whole-program synthesis, `0` false admissions), polyglot `RepoFormJepa` (`35/35` Rust/Python/C call-graph modules, `< 10^{-12}` drift), `1,208/1,280` (`94.4%`) `G0` stdlib closure, and `500 Hz` closed-loop MuJoCo `4.0.1` actuator verification (`4/4` episodes within `0.48 mm`) are now published in [FormJEPA](/papers/rce-form-jepa/); million-token heap/async repository synthesis and physical load-cell hardware-in-the-loop remain open.

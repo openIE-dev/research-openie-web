@@ -1,0 +1,70 @@
+WEBVTT
+NOTE OpenIE Research TV v3.0 — standards-spec-barrier (90s) Narrator Samayra
+
+1
+00:00:00.320 --> 00:00:03.981
+First, shared-context AI tests miss 199 of 200 bugs,
+
+2
+00:00:03.981 --> 00:00:12.569
+whereas isolating specifications behind a mutant-killing gate drops escapes to zero and cuts chip energy forty-five times.
+
+3
+00:00:12.729 --> 00:00:18.668
+Second, clean-room safety rules map straight onto open industry standards—compact signed binary receipts,
+
+4
+00:00:18.668 --> 00:00:25.174
+sub-microsecond zero-copy buffers, telemetry guards, and verified hardware compilers—with zero proprietary lock-in.
+
+5
+00:00:25.334 --> 00:00:33.588
+Third, an eighteen-hundred-eighty-two-byte standalone WebAssembly gate enforces all four security invariants in one microsecond and under one millijoule,
+
+6
+00:00:33.588 --> 00:00:37.257
+while showing instruction counts diverge tenfold from memory energy.
+
+7
+00:00:37.417 --> 00:00:45.531
+When one AI context writes both tests and code, it encodes the same misunderstanding into both, accepting 199 of 200
+
+8
+00:00:45.531 --> 00:00:56.372
+defective mutants. Isolating specification from implementation behind a hundred-percent syntax-mutant kill gate drops false accepts to zero of two hundred,
+
+9
+00:00:56.372 --> 00:01:05.885
+and in-loop grammar masking removes all 298,175 wasted syntax tokens while cutting Zen 5 chip energy 45.22 times to 1,223.7 microjoules.
+
+10
+00:01:06.045 --> 00:01:16.695
+Teams never need proprietary formats to adopt verified, energy-accounted computing. Across ten thousand cryptographic receipts, standard IETF RFC
+
+11
+00:01:16.695 --> 00:01:27.419
+9052 envelopes take 144.7 bytes—61.1 percent smaller than JSON—FlatBuffers read in 0.65 microseconds, OpenTelemetry exporters block three of three
+
+12
+00:01:27.419 --> 00:01:36.233
+cross-class joule sums, and LLVM MLIR plus CIRCT lower hardware cones with zero of 1,024 Icarus Verilog 13.0 mismatches.
+
+13
+00:01:36.393 --> 00:01:46.522
+Our 1,882-byte bare-metal zero-WASI Wasmtime 50.0.1 gate enforces all four slice-isolation invariants in 1.04 microseconds warm and
+
+14
+00:01:46.522 --> 00:01:56.110
+777.8 microjoules. Yet two loops burning the exact same 330,000,004 instruction fuel diverge 10.36 times between 1.35 joules
+
+15
+00:01:56.110 --> 00:02:06.085
+in cache arithmetic and 14.00 joules thrashing 64 megabytes of DRAM—showing virtual fuel cannot replace physical energy counters.
+
+16
+00:02:06.245 --> 00:02:12.267
+All standalone replication kits at commit 33d0ddce ship under Apache 2.0 with Signed Provenance,
+
+17
+00:02:12.267 --> 00:02:23.057
+Self-Checked—not externally peer-reviewed—keeping AMD Zen 5 chip counters strictly orthogonal to physical direct-current shunts, analytical estimates, and unmetered proofs.

@@ -1,14 +1,14 @@
 {
   "schema": "openie.planetary.easy_read.v1.1",
-  "generated_at": "2026-11-26T19:35:00Z",
+  "generated_at": "2026-11-29T21:30:00Z",
   "licence": "CC0-1.0",
   "symbol_sets": [
     "Mulberry (CC-BY-SA-4.0)",
     "Tawasol (CC-BY-SA-4.0)"
   ],
   "arasaac_pictogram_embedded": false,
-  "tv_studies_count": 29,
-  "radio_episodes_count": 17,
+  "tv_studies_count": 31,
+  "radio_episodes_count": 19,
   "tv_studies": [
     {
       "id": "from-ephemeral-inference-to-compiled-agency",
@@ -149,6 +149,267 @@
       ],
       "source_sheet_url": "/sourcesheets/from-ephemeral-inference-to-compiled-agency/",
       "braille_transcript_url": "/transcripts/from-ephemeral-inference-to-compiled-agency/"
+    },
+    {
+      "id": "rce-form-jepa",
+      "kind": "tv",
+      "title": "FormJEPA: Non-Collapse Canonical Program World Models, Federated Training, and Closed-Loop Actuator Verification",
+      "short_title": "FormJEPA: Canonical Program World Models & 500 Hz Robot Verification",
+      "easy_title": "Strip Variable Names, Check Every Program, and Guide Safe Robot Motion",
+      "category": "Reality Code Engine",
+      "wcag_level": "WCAG 2.2 AA",
+      "iso_standard": "ISO 24495-1:2023",
+      "symbol_license": "CC-BY-SA-4.0",
+      "arasaac_embedded": false,
+      "concept_ids": [
+        "concept:deterministic-null",
+        "concept:reported-j",
+        "concept:source-sheet"
+      ],
+      "mulberry_symbols": [
+        {
+          "concept_id": "concept:deterministic-null",
+          "symbol_id": "mulberry:clipboard_list",
+          "unicode": "📋",
+          "core_word": "table",
+          "label": "Deterministic Null (Shape D)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:reported-j",
+          "symbol_id": "mulberry:microchip",
+          "unicode": "🔲",
+          "core_word": "chip",
+          "label": "reported_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "mulberry:checklist_sheet",
+          "unicode": "📑",
+          "core_word": "check",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        }
+      ],
+      "tawasol_symbols": [
+        {
+          "concept_id": "concept:deterministic-null",
+          "symbol_id": "tawasol:lookup_table",
+          "unicode": "📋",
+          "core_word": "compare",
+          "label": "Deterministic Null (Shape D)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:reported-j",
+          "symbol_id": "tawasol:processor_chip",
+          "unicode": "🔲",
+          "core_word": "count",
+          "label": "reported_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "tawasol:verified_list",
+          "unicode": "📑",
+          "core_word": "source",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        }
+      ],
+      "three_points_one_idea": [
+        "Ordinary code models waste capacity guessing variable names and punctuation, whereas canonical positional structure maps equivalent Rust, Python, and C code to the exact same point.",
+        "Across four federated machines, variance-preserving world models keep nearly full twenty-four-dimensional rank and synthesize all ninety-six unseen programs with zero escaped bugs and five-thousand-fold lookup savings.",
+        "Checked programs run ninety-four point four percent of standard library operations directly in memory and guide a five-hundred-hertz simulated robotic actuator within half a millimeter."
+      ],
+      "one_idea_sentences": [
+        "This study explains strip Variable Names, Check Every Program, and Guide Safe Robot Motion.",
+        "Ordinary code models waste capacity guessing variable names and punctuation, whereas canonical positional structure maps equivalent Rust, Python, and C code to the exact same point.",
+        "Across four federated machines, variance-preserving world models keep nearly full twenty-four-dimensional rank and synthesize all ninety-six unseen programs with zero escaped bugs and five-thousand-fold lookup savings.",
+        "Checked programs run ninety-four point four percent of standard library operations directly in memory and guide a five-hundred-hertz simulated robotic actuator within half a millimeter.",
+        "Key result: 23.99/24 Rank · 96/96 Verified · 0.48 mm @ 500 Hz (@ 8efcd0b0).",
+        "Built-in Apple and AMD chip energy counters recorded training and lookup joules; the robot rail ran in physics simulation rather than on a physical power bench."
+      ],
+      "visual_overview": "Dark studio stage pairing three plain-language cards with a 3D canonical De Bruijn icosahedral lattice receiving Rust, Python, and C pillars and guiding a 500-hertz linear rail actuator.",
+      "ranked_sound_cues": [
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 0,
+          "cue": "[chime: opening three-point plain-language card — FormJEPA: Canonical Program World Models & 500 Hz Robot Verification]",
+          "visual_sync": "Visual scene one: Card one glows amber beside three polyglot pillars converging into a twenty-four-dimensional cyan De Bruijn crystal at sub-trillionth drift."
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 5,
+          "cue": "[tone: key measurement highlight — 23.99/24 Rank · 96/96 Verified · 0.48 mm @ 500 Hz (@ 8efcd0b0)]",
+          "visual_sync": "Visual scene two: Card two turns cyan as four federated corner nodes stabilize eight orbital regime spheres and pass candidates through an emerald replay gate."
+        },
+        {
+          "priority": 2,
+          "rank_label": "Contextual",
+          "at_sec": 10.5,
+          "cue": "[click: commit-gate & energy-class badge lock (On-Chip Counters (IOReport & RAPL))]",
+          "visual_sync": "Visual scene three: Card three locks in emerald as a verified trajectory arc guides a five-hundred-hertz prismatic actuator carriage to half-millimeter precision."
+        },
+        {
+          "priority": 3,
+          "rank_label": "Ambient",
+          "at_sec": 0,
+          "cue": "[silence: zero background music bed behind speech for ≥20 dB foreground clarity]",
+          "visual_sync": "Clean studio narration channel (-16 LUFS stereo)."
+        }
+      ],
+      "source_sheet_url": "/sourcesheets/rce-form-jepa/",
+      "braille_transcript_url": "/transcripts/rce-form-jepa/"
+    },
+    {
+      "id": "standards-spec-barrier",
+      "kind": "tv",
+      "title": "From Clean-Room Proofs to Drop-In Standards: Spec-Fidelity Barriers and Sub-Millijoule Wasmtime Gates",
+      "short_title": "Drop-In Standards & The Spec-Fidelity Barrier",
+      "easy_title": "Adopt Safe, Energy-Honest AI on Everyday Open Standards",
+      "category": "Foundations & Thermodynamics",
+      "wcag_level": "WCAG 2.2 AA",
+      "iso_standard": "ISO 24495-1:2023",
+      "symbol_license": "CC-BY-SA-4.0",
+      "arasaac_embedded": false,
+      "concept_ids": [
+        "concept:commit-gate",
+        "concept:receipt",
+        "concept:reported-j",
+        "concept:source-sheet"
+      ],
+      "mulberry_symbols": [
+        {
+          "concept_id": "concept:commit-gate",
+          "symbol_id": "mulberry:security_gate",
+          "unicode": "🛡️",
+          "core_word": "stop",
+          "label": "commit gate",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:receipt",
+          "symbol_id": "mulberry:receipt",
+          "unicode": "🧾",
+          "core_word": "write",
+          "label": "receipt",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:reported-j",
+          "symbol_id": "mulberry:microchip",
+          "unicode": "🔲",
+          "core_word": "chip",
+          "label": "reported_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "mulberry:checklist_sheet",
+          "unicode": "📑",
+          "core_word": "check",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        }
+      ],
+      "tawasol_symbols": [
+        {
+          "concept_id": "concept:commit-gate",
+          "symbol_id": "tawasol:safety_shield",
+          "unicode": "🛡️",
+          "core_word": "check",
+          "label": "commit gate",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:receipt",
+          "symbol_id": "tawasol:written_receipt",
+          "unicode": "🧾",
+          "core_word": "keep",
+          "label": "receipt",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:reported-j",
+          "symbol_id": "tawasol:processor_chip",
+          "unicode": "🔲",
+          "core_word": "count",
+          "label": "reported_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "tawasol:verified_list",
+          "unicode": "📑",
+          "core_word": "source",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        }
+      ],
+      "three_points_one_idea": [
+        "Shared-context AI tests miss 199 of 200 bugs, whereas isolating specifications behind a mutant-killing gate drops escapes to zero and cuts chip energy forty-five times.",
+        "Clean-room safety rules map straight onto open industry standards—compact signed binary receipts, sub-microsecond zero-copy buffers, telemetry guards, and verified hardware compilers—with zero proprietary lock-in.",
+        "An eighteen-hundred-eighty-two-byte standalone WebAssembly gate enforces all four security invariants in one microsecond and under one millijoule, while showing instruction counts diverge tenfold from memory energy."
+      ],
+      "one_idea_sentences": [
+        "This study explains adopt Safe, Energy-Honest AI on Everyday Open Standards.",
+        "Shared-context AI tests miss 199 of 200 bugs, whereas isolating specifications behind a mutant-killing gate drops escapes to zero and cuts chip energy forty-five times.",
+        "Clean-room safety rules map straight onto open industry standards—compact signed binary receipts, sub-microsecond zero-copy buffers, telemetry guards, and verified hardware compilers—with zero proprietary lock-in.",
+        "An eighteen-hundred-eighty-two-byte standalone WebAssembly gate enforces all four security invariants in one microsecond and under one millijoule, while showing instruction counts diverge tenfold from memory energy.",
+        "Key result: 199/200 -> 0/200 Escapes · 45.22 times Cut · 777.8 µJ Wasm Gate.",
+        "Built-in AMD Zen 5 processor energy counters measured every gate check and memory test under Signed Provenance, Self-Checked."
+      ],
+      "visual_overview": "Dark studio stage pairing three plain-language cards with a 3D air-gap barrier wall, a hexagonal 1,882-byte WebAssembly prism, and three parallel open-standards rails.",
+      "ranked_sound_cues": [
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 0,
+          "cue": "[chime: opening three-point plain-language card — Drop-In Standards & The Spec-Fidelity Barrier]",
+          "visual_sync": "Visual scene one: Card one glows amber as a translucent emerald air-gap wall blocks a rose shared-context bug spike at zero of two hundred escapes."
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 5,
+          "cue": "[tone: key measurement highlight — 199/200 -> 0/200 Escapes · 45.22× Cut · 777.8 µJ Wasm Gate]",
+          "visual_sync": "Visual scene two: Card two turns cyan beside three glowing open-standards rails carrying signed binary receipts, zero-copy buffers, and hardware compiler cones."
+        },
+        {
+          "priority": 2,
+          "rank_label": "Contextual",
+          "at_sec": 10.5,
+          "cue": "[click: commit-gate & energy-class badge lock (On-Chip Counters (AMD Zen 5 RAPL))]",
+          "visual_sync": "Visual scene three: Card three locks in emerald around a hexagonal WebAssembly gate prism flanked by contrasting cache and memory energy columns."
+        },
+        {
+          "priority": 3,
+          "rank_label": "Ambient",
+          "at_sec": 0,
+          "cue": "[silence: zero background music bed behind speech for ≥20 dB foreground clarity]",
+          "visual_sync": "Clean studio narration channel (-16 LUFS stereo)."
+        }
+      ],
+      "source_sheet_url": "/sourcesheets/standards-spec-barrier/",
+      "braille_transcript_url": "/transcripts/standards-spec-barrier/"
     },
     {
       "id": "agency",
@@ -938,19 +1199,28 @@
       "kind": "tv",
       "title": "Downward LUT6 Compilation in a Mixture of Limits Cascade: Beneš-Routed Boolean Fabrics, Conformal Wake Gates, and Frontier Sparse-MoE NVMe Streaming",
       "short_title": "Downward Lookup Compilation",
-      "easy_title": "Turn Checked Answers Into Fast Skills",
+      "easy_title": "Turn Checked Answers Into Fast Lookup Skills and Record Compression",
       "category": "Hardware, Silicon & OS",
       "wcag_level": "WCAG 2.2 AA",
       "iso_standard": "ISO 24495-1:2023",
       "symbol_license": "CC-BY-SA-4.0",
       "arasaac_embedded": false,
       "concept_ids": [
+        "concept:deterministic-null",
         "concept:cheapest-first-cascade",
         "concept:commit-gate",
-        "concept:reported-j",
-        "concept:codon-lookup-nucleus"
+        "concept:measured-j"
       ],
       "mulberry_symbols": [
+        {
+          "concept_id": "concept:deterministic-null",
+          "symbol_id": "mulberry:clipboard_list",
+          "unicode": "📋",
+          "core_word": "table",
+          "label": "Deterministic Null (Shape D)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
         {
           "concept_id": "concept:cheapest-first-cascade",
           "symbol_id": "mulberry:stairs_down",
@@ -970,25 +1240,25 @@
           "source_url": "https://mulberrysymbols.org/"
         },
         {
-          "concept_id": "concept:reported-j",
-          "symbol_id": "mulberry:microchip",
-          "unicode": "🔲",
-          "core_word": "chip",
-          "label": "reported_j",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        },
-        {
-          "concept_id": "concept:codon-lookup-nucleus",
-          "symbol_id": "mulberry:grid_cells",
-          "unicode": "🧬",
-          "core_word": "grid",
-          "label": "64-Codon Lookup Nucleus",
+          "concept_id": "concept:measured-j",
+          "symbol_id": "mulberry:electric_plug",
+          "unicode": "🔌",
+          "core_word": "real",
+          "label": "measured_j",
           "license": "CC-BY-SA-4.0",
           "source_url": "https://mulberrysymbols.org/"
         }
       ],
       "tawasol_symbols": [
+        {
+          "concept_id": "concept:deterministic-null",
+          "symbol_id": "tawasol:lookup_table",
+          "unicode": "📋",
+          "core_word": "compare",
+          "label": "Deterministic Null (Shape D)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
         {
           "concept_id": "concept:cheapest-first-cascade",
           "symbol_id": "tawasol:step_ladder",
@@ -1008,59 +1278,50 @@
           "source_url": "https://globalsymbols.com/symbolsets/tawasol"
         },
         {
-          "concept_id": "concept:reported-j",
-          "symbol_id": "tawasol:processor_chip",
-          "unicode": "🔲",
-          "core_word": "count",
-          "label": "reported_j",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        },
-        {
-          "concept_id": "concept:codon-lookup-nucleus",
-          "symbol_id": "tawasol:code_grid",
-          "unicode": "🧬",
-          "core_word": "small",
-          "label": "64-Codon Lookup Nucleus",
+          "concept_id": "concept:measured-j",
+          "symbol_id": "tawasol:power_plug",
+          "unicode": "🔌",
+          "core_word": "wire",
+          "label": "measured_j",
           "license": "CC-BY-SA-4.0",
           "source_url": "https://globalsymbols.com/symbolsets/tawasol"
         }
       ],
       "three_points_one_idea": [
-        "Most requests repeat solved patterns, so running a giant neural network every time wastes memory and energy.",
-        "This cascade checks tiny truth tables first and streams specialist model slices from storage only when needed.",
-        "Once an automated test certifies a new answer, it compiles downward into a reusable millisecond skill."
+        "Most requests repeat solved patterns, so tiny six-input truth tables and native lossless compression shrink one gigabyte of Wikipedia below one hundred eighty megabytes.",
+        "Guided width search and sixty-four-kilobyte lookup vaults close all twenty-five official interactive reasoning games and thirty-one campaign levels across twenty bit-exact hardware fabrics.",
+        "Physical board shunts measure up to three-hundred-ninety-three-fold energy cuts alongside one-hundred-thirty-three-megahertz open-source gateware and one hundred ninety-four six-kernel machine-checked proofs."
       ],
       "one_idea_sentences": [
-        "This study is about turn checked answers into fast skills.",
-        "Most requests repeat solved patterns, so running a giant neural network every time wastes memory and energy.",
-        "This cascade checks tiny truth tables first and streams specialist model slices from storage only when needed.",
-        "Once an automated test certifies a new answer, it compiles downward into a reusable millisecond skill.",
-        "Key result: 970 MB Active RAM · 91.7% Verified · 0% Broken.",
-        "Built-in computer chip counters recorded the energy used."
+        "This study explains turn Checked Answers Into Fast Lookup Skills and Record Compression.",
+        "Most requests repeat solved patterns, so tiny six-input truth tables and native lossless compression shrink one gigabyte of Wikipedia below one hundred eighty megabytes.",
+        "Guided width search and sixty-four-kilobyte lookup vaults close all twenty-five official interactive reasoning games and thirty-one campaign levels across twenty bit-exact hardware fabrics.",
+        "Physical board shunts measure up to three-hundred-ninety-three-fold energy cuts alongside one-hundred-thirty-three-megahertz open-source gateware and one hundred ninety-four six-kernel machine-checked proofs.",
+        "Key result: 175.07 MB enwik9 (1.4006 bpb) · 25/25 ARC-AGI-3 · 393 times Shunt.",
+        "Direct-current power shunts on Jetson Thor measured hardware energy, kept strictly separate from laptop chip counters and circuit estimates."
       ],
-      "visual_overview": "Three cascade cards appear alongside a 3D checkerboard of cyan and emerald lookup tiles mounted on a dark silicon carrier.",
+      "visual_overview": "Dark studio stage pairing three plain-language cards with a 3D silicon matrix of emerald and cyan six-input lookup blocks framed by amber Beneš switch buses.",
       "ranked_sound_cues": [
         {
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 0,
           "cue": "[chime: opening three-point plain-language card — Downward Lookup Compilation]",
-          "visual_sync": "Visual scene one: Card one glows amber while a 3D five-by-five grid of cyan and emerald hardware lookup cubes turns smoothly above an amber power bar."
+          "visual_sync": "Visual scene one: Card one glows amber beside a 3D grid of twenty-five cyan and emerald six-input lookup tiles compressing one gigabyte below one hundred eighty megabytes."
         },
         {
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 5,
-          "cue": "[tone: key measurement highlight — 970 MB Active RAM · 91.7% Verified · 0% Broken]",
-          "visual_sync": "Visual scene two: Card two turns bright cyan as the emerald gate ring frames the tiny lookup grid, keeping active memory at nine hundred seventy megabytes."
+          "cue": "[tone: key measurement highlight — 175.07 MB enwik9 (1.4006 bpb) · 25/25 ARC-AGI-3 · 393× Shunt]",
+          "visual_sync": "Visual scene two: Card two turns cyan as dual orbital rings link sixty-four-kilobyte lookup vaults across twenty bit-exact hardware fabrics and all twenty-five reasoning games."
         },
         {
           "priority": 2,
           "rank_label": "Contextual",
           "at_sec": 10.5,
-          "cue": "[click: commit-gate & energy-class badge lock (Chip Energy Counter)]",
-          "visual_sync": "Visual scene three: Card three locks in emerald, marking ninety-one point seven percent verified answers and zero broken commits."
+          "cue": "[click: commit-gate & energy-class badge lock (Board Power Sensor (Thor Shunts))]",
+          "visual_sync": "Visual scene three: Card three locks in emerald as inline direct-current shunt rails record up to three-hundred-ninety-three-fold energy cuts backed by one hundred ninety-four proofs."
         },
         {
           "priority": 3,
@@ -1199,7 +1460,7 @@
       "kind": "tv",
       "title": "The Reality Code Engine: One Lossless Form for Native, Verified, Low-Energy Programming",
       "short_title": "The Reality Code Engine",
-      "easy_title": "One Clear Blueprint for Many Code Languages",
+      "easy_title": "One Clear Blueprint Across 270 Measured Languages and 3 Chip Families",
       "category": "Reality Code Engine",
       "wcag_level": "WCAG 2.2 AA",
       "iso_standard": "ISO 24495-1:2023",
@@ -1269,40 +1530,40 @@
         }
       ],
       "three_points_one_idea": [
-        "You write a program once in one clear blueprint, and the computer generates matching code in many languages.",
-        "Every possible input must have a declared outcome up front, leaving nowhere for silent crashes to hide.",
-        "Once a repair passes every check, the engine saves and reuses it so nobody pays twice for one bug."
+        "Every two hundred seventy grammar-measured languages across twelve thousand catalogued languages express the same one hundred thirteen constructs, which one lossless state-machine blueprint captures once.",
+        "From one checked blueprint, the engine emits matching high-level languages plus native sixty-four-bit machine code across Arm, x86, and open reduced-instruction processors with zero silent crashes.",
+        "Sixty-four proof modules pass all six independent checkers while canonical world models and ninety-four-percent in-process standard libraries replay verified solutions in microjoules."
       ],
       "one_idea_sentences": [
-        "This study is about one clear blueprint for many code languages.",
-        "You write a program once in one clear blueprint, and the computer generates matching code in many languages.",
-        "Every possible input must have a declared outcome up front, leaving nowhere for silent crashes to hide.",
-        "Once a repair passes every check, the engine saves and reuses it so nobody pays twice for one bug.",
-        "Key result: 2,221 Checks, 0 Failures · 49 mJ per Check.",
-        "Built-in computer chip counters recorded the energy used."
+        "This study explains one Clear Blueprint Across 270 Measured Languages and 3 Chip Families.",
+        "Every two hundred seventy grammar-measured languages across twelve thousand catalogued languages express the same one hundred thirteen constructs, which one lossless state-machine blueprint captures once.",
+        "From one checked blueprint, the engine emits matching high-level languages plus native sixty-four-bit machine code across Arm, x86, and open reduced-instruction processors with zero silent crashes.",
+        "Sixty-four proof modules pass all six independent checkers while canonical world models and ninety-four-percent in-process standard libraries replay verified solutions in microjoules.",
+        "Key result: 270/270 Grammars · 3-ISA Native Codegen · 5,393 6-Kernel Proofs.",
+        "Built-in Apple M5 Max chip energy counters recorded 49 millijoules per blueprint check under Signed Provenance, Self-Checked."
       ],
-      "visual_overview": "Three stacked cards pair with a rotating 3D translucent glass state sphere surrounded by five emerald gates and one rose refusal marker.",
+      "visual_overview": "Dark studio stage pairing three plain-language cards with a 3D cyan icosahedral state-machine core inside glass, linked to six orbital language and processor projection nodes.",
       "ranked_sound_cues": [
         {
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 0,
           "cue": "[chime: opening three-point plain-language card — The Reality Code Engine]",
-          "visual_sync": "Visual scene one: Card one glows amber beside a spinning cyan crystal core wrapped in clear glass, linked by spokes to six outer gate pads."
+          "visual_sync": "Visual scene one: Card one glows amber beside a 3D crystalline state-machine polyhedron unifying two hundred seventy grammar-measured languages into one blueprint."
         },
         {
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 5,
-          "cue": "[tone: key measurement highlight — 2,221 Checks, 0 Failures · 49 mJ per Check]",
-          "visual_sync": "Visual scene two: Card two shines cyan. Five outer spokes glow emerald for valid inputs, while the sixth spoke glows rose to stop an invalid input safely."
+          "cue": "[tone: key measurement highlight — 270/270 Grammars · 3-ISA Native Codegen · 5,393 6-Kernel Proofs]",
+          "visual_sync": "Visual scene two: Card two turns cyan as radial beams project identical traces to high-level emitters and sixty-four-bit Arm, x86, and RISC-V machine targets."
         },
         {
           "priority": 2,
           "rank_label": "Contextual",
           "at_sec": 10.5,
-          "cue": "[click: commit-gate & energy-class badge lock (Chip Energy Counter)]",
-          "visual_sync": "Visual scene three: Card three lights up emerald beneath the emerald orbit ring, showing two thousand two hundred twenty-one passing checks with zero failures."
+          "cue": "[click: commit-gate & energy-class badge lock (On-Chip Counter (Apple M5 Max))]",
+          "visual_sync": "Visual scene three: Card three locks in emerald as a hash-chained ring seals five thousand three hundred ninety-three six-kernel proof constants and microjoule lookups."
         },
         {
           "priority": 3,
@@ -2454,17 +2715,27 @@
       "kind": "tv",
       "title": "The Search for JouleOS",
       "short_title": "The Search for JouleOS",
-      "easy_title": "An Operating System Built for Energy Budgets",
+      "easy_title": "An Operating System Built for Strict Energy Budgets and Zero Kernel Drivers",
       "category": "Hardware, Silicon & OS",
       "wcag_level": "WCAG 2.2 AA",
       "iso_standard": "ISO 24495-1:2023",
       "symbol_license": "CC-BY-SA-4.0",
       "arasaac_embedded": false,
       "concept_ids": [
+        "concept:communication-tool-avalanche",
         "concept:energy-to-correct-completion",
         "concept:source-sheet"
       ],
       "mulberry_symbols": [
+        {
+          "concept_id": "concept:communication-tool-avalanche",
+          "symbol_id": "mulberry:radio_mast",
+          "unicode": "📡",
+          "core_word": "team",
+          "label": "Communication Tool Avalanche",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
         {
           "concept_id": "concept:energy-to-correct-completion",
           "symbol_id": "mulberry:electricity",
@@ -2486,6 +2757,15 @@
       ],
       "tawasol_symbols": [
         {
+          "concept_id": "concept:communication-tool-avalanche",
+          "symbol_id": "tawasol:signal_tower",
+          "unicode": "📡",
+          "core_word": "signal",
+          "label": "Communication Tool Avalanche",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
           "concept_id": "concept:energy-to-correct-completion",
           "symbol_id": "tawasol:electric_energy",
           "unicode": "⚡",
@@ -2505,40 +2785,40 @@
         }
       ],
       "three_points_one_idea": [
-        "Modern computers stack many separate software layers, and today's AI agents are bolted on top without changing the floor underneath.",
-        "None of those underlying layers asks, before an agent acts, how much energy the action will spend or whether it fits.",
-        "A machine built for agents must meter energy honestly, grant strict budgets, and refuse any action that breaks its limit."
+        "Instead of bolting AI agents onto legacy kernels, twenty-six isolated user domains and three virtual machines run atop a mathematically checked microkernel with zero kernel-mode drivers.",
+        "Every driver, network parser, and signature check stays unprivileged in user space while live four-core microcontroller silicon and dual neural accelerators enforce hardware quorum.",
+        "Before any action commits, fifty-five formal proofs, post-quantum cryptographic seals, and seventy-eight-thousand-pair budget checks refuse uncertified or over-budget work."
       ],
       "one_idea_sentences": [
-        "This study is about an operating system built for energy budgets.",
-        "Modern computers stack many separate software layers, and today's AI agents are bolted on top without changing the floor underneath.",
-        "None of those underlying layers asks, before an agent acts, how much energy the action will spend or whether it fits.",
-        "A machine built for agents must meter energy honestly, grant strict budgets, and refuse any action that breaks its limit.",
-        "Key result: 310 Passing Rust Tests · 78,400 Provenance Checks.",
-        "Clear math and public price records checked every number."
+        "This study explains an Operating System Built for Strict Energy Budgets and Zero Kernel Drivers.",
+        "Instead of bolting AI agents onto legacy kernels, twenty-six isolated user domains and three virtual machines run atop a mathematically checked microkernel with zero kernel-mode drivers.",
+        "Every driver, network parser, and signature check stays unprivileged in user space while live four-core microcontroller silicon and dual neural accelerators enforce hardware quorum.",
+        "Before any action commits, fifty-five formal proofs, post-quantum cryptographic seals, and seventy-eight-thousand-pair budget checks refuse uncertified or over-budget work.",
+        "Key result: 26-PD / 3-VM seL4 (0 Ring-0 LoC) · DK-E7 Quorum · 55 Proofs.",
+        "Verified across 55 formal proofs, 310 Rust budget tests, and live Alif DK-E7 microcontroller hardware under Signed Provenance, Self-Checked."
       ],
-      "visual_overview": "Three operating-system cards pair with a 3D layered software stack resting on a joule-guarded hardware base.",
+      "visual_overview": "Dark studio stage pairing three plain-language cards with a 3D glass-shielded separation base housing an emerald Ring-0 core, dual cyan neural blocks, and an amber post-quantum seal.",
       "ranked_sound_cues": [
         {
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 0,
           "cue": "[chime: opening three-point plain-language card — The Search for JouleOS]",
-          "visual_sync": "Visual scene one: Card one highlights in amber beside a tall stack of grey legacy software slabs with an unguarded amber agent perched on top."
+          "visual_sync": "Visual scene one: Card one glows amber beside an emerald separation microkernel core keeping all twenty-six driver and parser domains isolated in user space."
         },
         {
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 5,
-          "cue": "[tone: key measurement highlight — 310 Passing Rust Tests · 78,400 Provenance Checks]",
-          "visual_sync": "Visual scene two: Card two glows cyan as unmeasured amber arrows plunge straight through the legacy stack without a single budget check."
+          "cue": "[tone: key measurement highlight — 26-PD / 3-VM seL4 (0 Ring-0 LoC) · DK-E7 Quorum · 55 Proofs]",
+          "visual_sync": "Visual scene two: Card two turns cyan as dual neural accelerator blocks and a four-core microcontroller cluster exchange bidirectional Ethernet quorum pulses."
         },
         {
           "priority": 2,
           "rank_label": "Contextual",
           "at_sec": 10.5,
-          "cue": "[click: commit-gate & energy-class badge lock (Verified Software + Model)]",
-          "visual_sync": "Visual scene three: Card three shines emerald as a bright emerald base layer enforces joule grants and logs clean rose refusal receipts across three hundred ten tests."
+          "cue": "[click: commit-gate & energy-class badge lock (Hardware Bench Quorum + OS Spine)]",
+          "visual_sync": "Visual scene three: Card three locks in emerald around an amber post-quantum cryptographic cylinder backed by fifty-five formal proofs."
         },
         {
           "priority": 3,
@@ -3559,6 +3839,288 @@
     }
   ],
   "radio_episodes": [
+    {
+      "id": "ep19-ltcb-cm7-standards-sel4-h56",
+      "number": 19,
+      "kind": "radio",
+      "title": "Ep 19 · Sub-180 MB enwik9, Zero-Lock-In Standards & 26-PD seL4: MoL-LTCB-CM7, M3 Wasmtime Gates, Horizon H56, and Commons v65",
+      "easy_title": "Ep 19: Sub-180 MB enwik9, Zero-Lock-In Standards & 26-PD seL4: MoL-LTCB-CM7, M3 Wasmtime Gates, Horizon H56, and Commons v65",
+      "panel": [
+        "Amara",
+        "Devon",
+        "Tariq",
+        "Nia"
+      ],
+      "wcag_level": "WCAG 2.2 AA",
+      "iso_standard": "ISO 24495-1:2023",
+      "symbol_license": "CC-BY-SA-4.0",
+      "arasaac_embedded": false,
+      "concept_ids": [
+        "concept:commit-gate",
+        "concept:measured-j",
+        "concept:reported-j",
+        "concept:communication-tool-avalanche"
+      ],
+      "mulberry_symbols": [
+        {
+          "concept_id": "concept:commit-gate",
+          "symbol_id": "mulberry:security_gate",
+          "unicode": "🛡️",
+          "core_word": "stop",
+          "label": "commit gate",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:measured-j",
+          "symbol_id": "mulberry:electric_plug",
+          "unicode": "🔌",
+          "core_word": "real",
+          "label": "measured_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:reported-j",
+          "symbol_id": "mulberry:microchip",
+          "unicode": "🔲",
+          "core_word": "chip",
+          "label": "reported_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:communication-tool-avalanche",
+          "symbol_id": "mulberry:radio_mast",
+          "unicode": "📡",
+          "core_word": "team",
+          "label": "Communication Tool Avalanche",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        }
+      ],
+      "tawasol_symbols": [
+        {
+          "concept_id": "concept:commit-gate",
+          "symbol_id": "tawasol:safety_shield",
+          "unicode": "🛡️",
+          "core_word": "check",
+          "label": "commit gate",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:measured-j",
+          "symbol_id": "tawasol:power_plug",
+          "unicode": "🔌",
+          "core_word": "wire",
+          "label": "measured_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:reported-j",
+          "symbol_id": "tawasol:processor_chip",
+          "unicode": "🔲",
+          "core_word": "count",
+          "label": "reported_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:communication-tool-avalanche",
+          "symbol_id": "tawasol:signal_tower",
+          "unicode": "📡",
+          "core_word": "signal",
+          "label": "Communication Tool Avalanche",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        }
+      ],
+      "one_idea_sentences": [
+        "Episode 19 is a four-voice research conversation with Amara, Devon, Tariq, Nia.",
+        "Topic in plain words: Amara, Nia, Devon, and Tariq audit MoL-LTCB-CM7 breaking <180 MB on 1.00 GB enwik9 (175.07 MB = 1.4006 bpb), Spec ⊥ Impl 0/200 AST mutant gates, 1.04 µs M3 Wasmtime 50.0.1 fuel-vs-DRAM joule divergence, 26-PD seL4 JouleOS H56, OpenIE-CAD, Mathground v58.0, and Commons Scholar v65.",
+        "Welcome to Episode Nineteen — our pinned latest broadcast on OpenIE Research Radio!",
+        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
+        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
+      ],
+      "ranked_sound_cues": [
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 0,
+          "cue": "[broadcast tone: Episode 19 roundtable start — Amara, Devon, Tariq, Nia]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 2.63,
+          "cue": "[citation cue @ 0:02 — LA-101..LA-104: lut-adapt v3.6: MoL-LTCB-CM7 Breaks <180 MB enwik9]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 139.087,
+          "cue": "[citation cue @ 2:19 — 20 FABRICS · 393.1x: waiOS 20-Fabric & Window 31 Thor Shunt Telemetry]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 177.12,
+          "cue": "[citation cue @ 2:57 — 0/200 vs 199/200: Kit #8: Spec ⊥ Impl + 100% AST Mutant Kill Gate]"
+        },
+        {
+          "priority": 3,
+          "rank_label": "Ambient",
+          "at_sec": 0,
+          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
+        }
+      ],
+      "source_sheet_slug": "standards-spec-barrier",
+      "source_sheet_url": "/sourcesheets/standards-spec-barrier/",
+      "braille_transcript_url": "/transcripts/ep19-ltcb-cm7-standards-sel4-h56/"
+    },
+    {
+      "id": "ep18-form-jepa-constellation-270",
+      "number": 18,
+      "kind": "radio",
+      "title": "Ep 18 · FormJEPA, RepoFormJepa & 270/270 Grammars: Non-Collapse World Models, 3-ISA Native Codegen, and 500 Hz MuJoCo Actuator Loops",
+      "easy_title": "Ep 18: FormJEPA, RepoFormJepa & 270/270 Grammars: Non-Collapse World Models, 3-ISA Native Codegen, and 500 Hz MuJoCo Actuator Loops",
+      "panel": [
+        "Cecily",
+        "Priya",
+        "Marcus",
+        "Kwame"
+      ],
+      "wcag_level": "WCAG 2.2 AA",
+      "iso_standard": "ISO 24495-1:2023",
+      "symbol_license": "CC-BY-SA-4.0",
+      "arasaac_embedded": false,
+      "concept_ids": [
+        "concept:deterministic-null",
+        "concept:commit-gate",
+        "concept:reported-j",
+        "concept:source-sheet"
+      ],
+      "mulberry_symbols": [
+        {
+          "concept_id": "concept:deterministic-null",
+          "symbol_id": "mulberry:clipboard_list",
+          "unicode": "📋",
+          "core_word": "table",
+          "label": "Deterministic Null (Shape D)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:commit-gate",
+          "symbol_id": "mulberry:security_gate",
+          "unicode": "🛡️",
+          "core_word": "stop",
+          "label": "commit gate",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:reported-j",
+          "symbol_id": "mulberry:microchip",
+          "unicode": "🔲",
+          "core_word": "chip",
+          "label": "reported_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "mulberry:checklist_sheet",
+          "unicode": "📑",
+          "core_word": "check",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        }
+      ],
+      "tawasol_symbols": [
+        {
+          "concept_id": "concept:deterministic-null",
+          "symbol_id": "tawasol:lookup_table",
+          "unicode": "📋",
+          "core_word": "compare",
+          "label": "Deterministic Null (Shape D)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:commit-gate",
+          "symbol_id": "tawasol:safety_shield",
+          "unicode": "🛡️",
+          "core_word": "check",
+          "label": "commit gate",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:reported-j",
+          "symbol_id": "tawasol:processor_chip",
+          "unicode": "🔲",
+          "core_word": "count",
+          "label": "reported_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "tawasol:verified_list",
+          "unicode": "📑",
+          "core_word": "source",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        }
+      ],
+      "one_idea_sentences": [
+        "Episode 18 is a four-voice research conversation with Cecily, Priya, Marcus, Kwame.",
+        "Topic in plain words: Cecily, Marcus, Priya, and Kwame examine De Bruijn canonical program forms, 4-node FedAvg FormJEPA (23.99/24.0 rank, 96/96 holdout, 0 false admissions), RepoFormJepa 35/35 polyglot modules, 500 Hz MuJoCo 4.0.1 control, 270/270 grammars with ARM64/x86-64/RV64IM native codegen, and Pattern-Lang SKY130A + KV260 HIL closure.",
+        "Welcome to Episode Eighteen of OpenIE Research Radio!",
+        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
+        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
+      ],
+      "ranked_sound_cues": [
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 0,
+          "cue": "[broadcast tone: Episode 18 roundtable start — Cecily, Priya, Marcus, Kwame]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 2.63,
+          "cue": "[citation cue @ 0:02 — RCE @ 8efcd0b0: FormJEPA & Canonical Name-Free Program Forms]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 103.644,
+          "cue": "[citation cue @ 1:43 — 23.99 / 24.0 RANK: Non-Collapse Audit Across 4 Heterogeneous Nodes]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 131.034,
+          "cue": "[citation cue @ 2:11 — 5,172x – 6,036x G0: 4-Node FedAvg Energy & Holdout Receipts]"
+        },
+        {
+          "priority": 3,
+          "rank_label": "Ambient",
+          "at_sec": 0,
+          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
+        }
+      ],
+      "source_sheet_slug": "rce-form-jepa",
+      "source_sheet_url": "/sourcesheets/rce-form-jepa/",
+      "braille_transcript_url": "/transcripts/ep18-form-jepa-constellation-270/"
+    },
     {
       "id": "ep17-compiled-agency",
       "number": 17,
@@ -5613,7 +6175,7 @@
         }
       ],
       "one_idea_sentences": [
-        "Episode 16 is a three-voice research conversation with Cecily, Marcus, Kwame, Amara.",
+        "Episode 16 is a four-voice research conversation with Cecily, Marcus, Kwame, Amara.",
         "Topic in plain words: Cecily, Marcus, Amara, and Kwame unpack the 8-field openie-artifact-v1 schema, WAI1 BLAKE3/Ed25519 envelopes, 50-language COMET/LaBSE/chrF++ gates, CC0 WCAG 2.2 AA Easy-Read/AD/SKOS AAC projections, and 1,991 prior-art disclosures in The Commons.",
         "Welcome to Episode Sixteen of OpenIE Research Radio!",
         "Every claim links to a public source sheet and cryptographic WAI1 receipt.",

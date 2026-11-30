@@ -340,10 +340,10 @@
       "href": "/radio/#foundry"
     }
   ],
-  "canonical_id": "art:radio:ep08-idea-foundry-redteam:04aba3257e60dcf0",
+  "canonical_id": "art:radio:ep08-idea-foundry-redteam:7b6d60366236072a",
   "wai_envelope_url": "/media/radio/wai/ep08-idea-foundry-redteam.wai",
-  "wai_content_blake3": "1702bc0c0bbc9be1d76225e344c0a9e6ad0968f2905623aa35193c9999d90842",
-  "wai_sha256": "3b009dc6dcb519e639d760e5d136f62e55c9cf419c67c4233a01185b8b505ca5",
+  "wai_content_blake3": "82ef93db797b7f1554b4be6a5bb26ade75eb52bdf98ed3d5b0937465d9a5f9b3",
+  "wai_sha256": "2e5bdac46799a91d0c3a940da3df41b8f95071443e8b330cbb863776a4968094",
   "wai_byte_length": 5673,
   "commons_citation_url": "https://scholar.askdavidc.ai/idea?id=63e4d68a955ebb64"
 }

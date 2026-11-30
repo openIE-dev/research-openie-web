@@ -1,0 +1,47 @@
+{
+  "schema": "openie.tiktok_post_bundle.v2",
+  "study_id": "standards-spec-barrier",
+  "canonical_id": "blake3:tv:4a8cb2ffe7efc7d03f1026048ad40f4ace6c1881e30bcf623c500eab8484311c",
+  "provenance_status": "Signed Provenance \u00b7 Self-Checked",
+  "verification_url": "https://blog.openie.dev/verification/",
+  "glossary_url": "https://blog.openie.dev/glossary/",
+  "canonical_blog_url": "https://blog.openie.dev/posts/form-jepa-sub180mb-enwik9-and-horizon-h56/",
+  "canonical_paper_url": "https://research.openie.dev/standards/",
+  "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments/commit/33d0ddce",
+  "source_sheet_url": "https://research.openie.dev/sourcesheets/standards-spec-barrier/",
+  "license": "CC0-1.0",
+  "short_vertical_9x16": {
+    "video_uri": "/media/tv/tiktok/standards-spec-barrier-tiktok.mp4",
+    "poster_uri": "/media/tv/tiktok/standards-spec-barrier-tiktok.jpg",
+    "vtt_uri": "/media/tv/tiktok/standards-spec-barrier-tiktok.vtt",
+    "resolution": "1080x1920",
+    "fps": 60,
+    "duration_s": 37.6,
+    "safe_zone_verified": true,
+    "sha256": "2f79a3f0a3cf90dc71913b2ef5f0955c026587ab08a4191543fb109c0614ed78"
+  },
+  "caption_utf16_chars": 1151,
+  "caption": "Drop-In Standards & The Spec-Fidelity Barrier - 199/200 -> 0/200 Escapes \u00b7 45.22\u00d7 Cut \u00b7 777.8 \u00b5J Wasm Gate\n\n1) Shared-context AI tests miss 199 of 200 bugs, whereas isolating specifications behind a mutant-killing gate drops escapes to zero and cuts chip energy forty-five times.\n2) Clean-room safety rules map straight onto open industry standards - compact signed binary receipts, sub-microsecond zero-copy buffers, telemetry guards, and verified hardware compilers - with zero proprietary lock-in.\n3) An eighteen-hundred-eighty-two-byte standalone WebAssembly gate enforces all four security invariants in one microsecond and under one millijoule, while showing instruction counts diverge tenfold from memory energy.\n\nEnergy (On-Chip Counters (AMD Zen 5 RAPL)): Signed Provenance \u00b7 Self-Checked (@ 33d0ddce). AMD Zen 5 Linux on-chip counters kept strictly orthogonal to physical board shunts, analytical estimates, and unmetered proofs.\nFull open-access proof & interactive lab: research.openie.dev \u00b7 CC0-1.0\n#openscience #physics #thermodynamics #ai #computerscience \u00b7 Source sheet: https://research.openie.dev/sourcesheets/standards-spec-barrier/",
+  "api_v2_endpoint": "https://open.tiktokapis.com/v2/post/publish/video/init/",
+  "api_v2_status_endpoint": "https://open.tiktokapis.com/v2/post/publish/status/fetch/",
+  "api_v2_init_payload": {
+    "post_info": {
+      "title": "Drop-In Standards & The Spec-Fidelity Barrier - 199/200 -> 0/200 Escapes \u00b7 45.22\u00d7 Cut \u00b7 777.8 \u00b5J Wasm Gate\n\n1) Shared-context AI tests miss 199 of 200 bugs, whereas isolating specifications behind a mutant-killing gate drops escapes to zero and cuts chip energy forty-five times.\n2) Clean-room safety rules map straight onto open industry standards - compact signed binary receipts, sub-microsecond zero-copy buffers, telemetry guards, and verified hardware compilers - with zero proprietary lock-in.\n3) An eighteen-hundred-eighty-two-byte standalone WebAssembly gate enforces all four security invariants in one microsecond and under one millijoule, while showing instruction counts diverge tenfold from memory energy.\n\nEnergy (On-Chip Counters (AMD Zen 5 RAPL)): Signed Provenance \u00b7 Self-Checked (@ 33d0ddce). AMD Zen 5 Linux on-chip counters kept strictly orthogonal to physical board shunts, analytical estimates, and unmetered proofs.\nFull open-access proof & interactive lab: research.openie.dev \u00b7 CC0-1.0\n#openscience #physics #thermodynamics #ai #computerscience \u00b7 Source sheet: https://research.openie.dev/sourcesheets/standards-spec-barrier/",
+      "privacy_level": "PUBLIC_TO_EVERYONE",
+      "disable_duet": false,
+      "disable_comment": false,
+      "disable_stitch": false,
+      "video_cover_timestamp_ms": 1500,
+      "brand_content_toggle": false,
+      "brand_organic_toggle": false,
+      "is_aigc": true
+    },
+    "source_info": {
+      "source": "PULL_FROM_URL",
+      "video_url": "https://research.openie.dev/media/tv/tiktok/standards-spec-barrier-tiktok.mp4"
+    }
+  },
+  "privacy_level": "PUBLIC_TO_EVERYONE",
+  "is_aigc": true,
+  "content_blake3": "a648d480d15161d89e8fa9cd66003c0f417796eb1dc4efdde3ff6de1b42a10df"
+}

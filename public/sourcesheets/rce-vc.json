@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary.sourcesheet.v1",
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-26T19:35:00Z",
+  "generated_at": "2026-11-29T21:30:00Z",
   "study_slug": "rce-vc",
   "title": "RCE-VC: Law of Version Control",
   "short_title": "RCE-VC",
@@ -2653,8 +2653,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "e34a9b7523365fc65f78e270b362c7b1a8b40c00cdfa5c3b669c5616bd59cafa",
-    "ed25519_signature": "e9bb659b92cb123fea13ba4f38f00e8bfe9b77ae48ea6d2a1812749e320034a0dfa71e693c3b6d8af71dead4f998beee01545dcc7b416a984459bd972214420b",
+    "blake3_hex": "6acbdb8fd713e8ee0646ac2b3f9684ac46cd54a66d57d673f4ea65eda44108e4",
+    "ed25519_signature": "cf0a57711fcf09306801980d48251922bf6d74172437629630cf80fe555f3441678c77f8d6d1aa449bcc00683a991e2d258e7e9078d34947bee1344b3631e003",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }
