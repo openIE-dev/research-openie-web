@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary.sourcesheet.v1",
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-29T21:30:00Z",
+  "generated_at": "2026-12-01T16:45:00Z",
   "study_slug": "three-body",
   "title": "The Pursuit of AGI Resolves the Three-Body Problem in Computing",
   "short_title": "The Three-Body Problem in Computing",
@@ -2634,8 +2634,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "0be357da108a863f01a1f72370c8c105b4bd99ae9e192e8d6d7602a96e0d8d96",
-    "ed25519_signature": "94ea945f4ed0e1171206a2077755d1e66f4799d01a709a9b794a53ba3296263d011d24912a0c5db55d784579a0724bed02f201d2c56bdc7be9870e9d1e1e580d",
+    "blake3_hex": "c16e7609ba0ce96b9ae5cc66805f01945fe1156f15bc13df342e74798879aa02",
+    "ed25519_signature": "e1ee70a9319c02daed4ae7694f39ff3cc056466da26468e57b1621c607132f6f175398c9d0410b894483a7f6d5d25473a85c6786a7dc80457cf6dc02c8f1ba0d",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

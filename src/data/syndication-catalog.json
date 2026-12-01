@@ -1,7 +1,7 @@
 {
   "schema": "openie.syndication_catalog.v2",
   "version": "1.1.0",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "human_in_gate": false,
   "provenance_status": "Signed Provenance · Self-Checked",
   "verification_url": "https://blog.openie.dev/verification/",
@@ -12,14 +12,14 @@
     "code_schema_envelopes": "Apache-2.0"
   },
   "summary_metrics": {
-    "study_count": 32,
-    "medium_articles_count": 32,
-    "blog_manifests_count": 32,
-    "x_threads_count": 32,
-    "x_posts_total": 160,
+    "study_count": 38,
+    "medium_articles_count": 38,
+    "blog_manifests_count": 38,
+    "x_threads_count": 38,
+    "x_posts_total": 190,
     "x_max_weighted_chars_limit": 280,
     "x_max_weighted_chars_observed": 280,
-    "tiktok_bundles_count": 32,
+    "tiktok_bundles_count": 38,
     "ecosystem_tiers_count": 6,
     "ecosystem_entries_count": 36,
     "publishos_literary_archives_count": 22,
@@ -2250,6 +2250,1211 @@
       "source_sheet_url": "/sourcesheets/from-ephemeral-inference-to-compiled-agency/"
     },
     {
+      "id": "liquid-silicon",
+      "short_title": "Liquid Silicon: 4-Vendor GPU & Mill-Core",
+      "title": "From Virtual Silicon to Liquid Silicon: Confluent Morphisms, Live Mill-Core Solidification, and Future-Present Causal Speculation",
+      "category": "Hardware, Silicon & OS",
+      "narrator_name": "Hakim",
+      "headline_metric": "46.29× 4-Vendor GPU Butterfly · 53.0× Mill-Core · 42.1× Thor INA238 Cut",
+      "plain_bullets": [
+        "Four rival graphics chips from Apple, AMD, NVIDIA, and Qualcomm run one fused on-chip memory kernel and seal the exact same cryptographic digest at up to 46.29 times higher speed.",
+        "Repeated workload patterns solidify live into compact lookup mill cores that run 53.0 times faster on Apple M3 Ultra and cut Jetson Thor circuit-board shunt energy 42.1 times.",
+        "Pre-staging four likely next branches commits matching arrivals in 3.45 to 4.61 microseconds while bare-metal hypervisor domains revoke unused memory to all zeros."
+      ],
+      "primary_claim": "Demonstrates Liquid Silicon across four GPU/SoC vendors (Apple M3 Ultra Metal, AMD Radeon 8060S RADV Vulkan, NVIDIA Jetson Thor Blackwell Vulkan, and Qualcomm QCM6490 Adreno 643 Turnip Vulkan), sealing identical 256-bit BLAKE3 digest 75c803d6... across 32,768 i32 outputs in a fused on-chip SRAM T-MAC + 9-layer Pythagorean Givens-Butterfly megakernel (up to 46.29x GPU speedup), achieving 53.0x live Mill-Core solidification on M3 Ultra (reported_j) and 42.1x lower TI INA238 physical DC shunt energy on Jetson Thor (measured_j), 3.45-4.61 us Future-Present K=4 causal commit, and bit-exact bare-metal seL4 Microkit 2.1.0 + Arm Cortex-M55 parity (c8a89b2d...).",
+      "provenance_status": "Signed Provenance · Self-Checked",
+      "verification_url": "https://blog.openie.dev/verification/",
+      "glossary_url": "https://blog.openie.dev/glossary/",
+      "artifact_status": "Signed 7-Bundle Hardware & 4-Vendor Quorum Receipts + Lean 4.36.0 Choice-Free Proofs + Bare-Metal seL4/M55 Firmware",
+      "license_note": "Paper & summaries CC0-1.0; waios-liquid, WGSL kernels, and Lean 4.36.0 proofs Apache-2.0; self-checked, not peer-reviewed.",
+      "public_repo_url": "https://github.com/openIE-dev/openie-research-experiments",
+      "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments",
+      "epistemic_tags": [
+        "T",
+        "E",
+        "M"
+      ],
+      "canonical_id": "blake3:tv:efdf0b663cb0431bbd72815e512ff0115851250778340f99b95d9fb4828e80e1",
+      "paper_url": "/papers/liquid-silicon/",
+      "pdf_url": "/pdfs/liquid-silicon.pdf",
+      "poster_url": "/media/tv/tiktok/liquid-silicon-tiktok.jpg",
+      "tv_url": "/tv/?study=liquid-silicon",
+      "energy_tier": "Board Shunt & 4-Vendor GPU",
+      "energy_disclosure": "Signed Provenance · Self-Checked (BLAKE3 75c803d6...). Jetson Thor TI INA238 DC shunt (measured_j) stays strictly orthogonal to M3 Ultra AMU, Zen 5 RAPL, and QCM6490 PMIC (reported_j).",
+      "energy_cost_j": {
+        "evidence_class": "measured_j",
+        "joules": null,
+        "meter_or_formula": "Strictly stratified across Jetson AGX Thor TI INA238 physical DC rail shunts (measured_j) and Apple M3 Ultra XNU AMU, AMD Zen 5 Linux RAPL + amdgpu hwmon, and Qualcomm QCM6490 PMIC counters (reported_j), plus bare-metal seL4 Microkit 2.1.0 CNTPCT_EL0 ticks and Cortex-M55 static firmware (unmetered).",
+        "board_metered": true
+      },
+      "short_vertical_9x16": {
+        "video_uri": "/media/tv/tiktok/liquid-silicon-tiktok.mp4",
+        "poster_uri": "/media/tv/tiktok/liquid-silicon-tiktok.jpg",
+        "vtt_uri": "/media/tv/tiktok/liquid-silicon-tiktok.vtt",
+        "resolution": "1080x1920",
+        "fps": 60,
+        "duration_s": 37.33,
+        "safe_zone_verified": true,
+        "sha256": "31d68b9d07286bdebef1bf888d8feb247ad2134fbfc26b5230c17b73a3161108"
+      },
+      "medium": {
+        "markdown_uri": "/syndication/medium/liquid-silicon.md",
+        "canonical_import_uri": "/syndication/medium/liquid-silicon/",
+        "medium_import_url": "https://blog.openie.dev/posts/liquid-silicon/",
+        "canonical_source_url": "https://blog.openie.dev/posts/liquid-silicon/",
+        "primary_paper_url": "https://research.openie.dev/papers/liquid-silicon/",
+        "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments",
+        "publication_slug": "open-interface-engineering",
+        "word_count": 992,
+        "reading_time_min": 5,
+        "license": "CC0-1.0",
+        "x_thread_backlink_slot": "{{X_THREAD_URL}}",
+        "subtitle": "How a fused on-chip SRAM T-MAC + 9-layer Pythagorean butterfly kernel seals identical BLAKE3 digests across Apple, AMD, NVIDIA, and Qualcomm GPUs while cutting Jetson Thor shunt energy 42.1x.",
+        "tags": [
+          "gpu-computing",
+          "computer-architecture",
+          "energy-efficiency",
+          "formal-verification",
+          "systems-engineering"
+        ],
+        "resolved_x_thread_url": "https://x.com/search?q=blog.openie.dev%2Fposts%2Fliquid-silicon&src=typed_query",
+        "blog_manifest_uri": "/syndication/blog-manifests/liquid-silicon.yaml",
+        "blog_manifest_blake3": "625ad9870ef198f7393eb2e6c3b6a72f1f47181e4f3d672c5033c623548ec321",
+        "content_blake3": "4ccd55837045c890a7062b9b9adef2484afa1ce2b612905e67ae4555c887f835"
+      },
+      "x_thread": {
+        "bundle_uri": "/syndication/x/liquid-silicon.json",
+        "post_count": 5,
+        "max_weighted_chars": 251,
+        "post1_has_external_url": false,
+        "post1_has_native_video": true,
+        "content_blake3": "27b1826fc94581c4e7c28eb8f87b67495e393d4a09b5b960e2935190acd430cb",
+        "posts": [
+          {
+            "position": 1,
+            "role": "hook_video_card",
+            "text": "Liquid Silicon: 4-Vendor GPU Quorum & Live Mill-Core Solidification [T/E/M]\n\nApple Metal + AMD RADV + NVIDIA Blackwell + Qualcomm Turnip run 1 fused SRAM T-MAC + 9-layer butterfly WGSL kernel -> exact BLAKE3 75c803d6... at up to 46.29x GPU speedup.",
+            "weighted_chars": 248,
+            "raw_chars": 248,
+            "urls": [],
+            "in_reply_to_position": null,
+            "media": {
+              "video_uri": "/media/tv/tiktok/liquid-silicon-tiktok.mp4",
+              "fallback_video_uri": "/media/tv/films/liquid-silicon-15s.mp4",
+              "poster_uri": "/media/tv/tiktok/liquid-silicon-tiktok.jpg",
+              "vtt_uri": "/media/tv/tiktok/liquid-silicon-tiktok.vtt",
+              "aspect_ratio": "9:16",
+              "resolution": "1080x1920",
+              "fps": 60,
+              "media_category": "tweet_video"
+            }
+          },
+          {
+            "position": 2,
+            "role": "methods_and_sample_bounds",
+            "text": "1/2 Runtime Solidification & Causal Speculation:\n- Live WAIOS-SLS-ZC1 Mill-Core: 53.0x faster on M3 Ultra (25.99 us) & 42.1x lower TI INA238 measured_j on Jetson Thor\n- Future-Present K=4 commit: 3.45-4.61 us with Cinder I1 uJ conservation",
+            "weighted_chars": 239,
+            "raw_chars": 239,
+            "urls": [],
+            "in_reply_to_position": 1
+          },
+          {
+            "position": 3,
+            "role": "telemetry_and_scope_limits",
+            "text": "2/2 Bare-Metal seL4, Cortex-M55 & Choice-Free Lean 4.36:\n- Cold-booted seL4 Microkit 2.1.0 zero-write passive PD + Cortex-M55 match c8a89b2d... bit-for-bit\n- 5 constructive Lean 4.36 theorems (0 Classical.choice) check Pythagorean rotations & CALM ACI",
+            "weighted_chars": 251,
+            "raw_chars": 251,
+            "urls": [],
+            "in_reply_to_position": 2
+          },
+          {
+            "position": 4,
+            "role": "signed_provenance_self_checked",
+            "text": "Signed Provenance · Self-Checked (human_in_gate=false; not peer-reviewed):\n- Telemetry: Thor INA238 measured_j ⊥ M3/Zen5/QCM6490 reported_j\n- Verification: https://blog.openie.dev/verification/\n- Glossary: https://blog.openie.dev/glossary/",
+            "weighted_chars": 215,
+            "raw_chars": 239,
+            "urls": [
+              "https://blog.openie.dev/verification/",
+              "https://blog.openie.dev/glossary/"
+            ],
+            "in_reply_to_position": 3
+          },
+          {
+            "position": 5,
+            "role": "canonical_blog_paper_and_replicate",
+            "text": "Read & replicate Study #33 (CC0-1.0):\n- Paper: https://research.openie.dev/papers/liquid-silicon/\n- Source Sheet: https://research.openie.dev/sourcesheets/liquid-silicon/\n- Observatory: https://research.openie.dev/living/compiled-agency/",
+            "weighted_chars": 149,
+            "raw_chars": 237,
+            "urls": [
+              "https://research.openie.dev/papers/liquid-silicon/",
+              "https://research.openie.dev/sourcesheets/liquid-silicon/",
+              "https://research.openie.dev/living/compiled-agency/"
+            ],
+            "in_reply_to_position": 4
+          }
+        ]
+      },
+      "tiktok": {
+        "bundle_uri": "/syndication/tiktok/liquid-silicon.json",
+        "video_uri": "/media/tv/tiktok/liquid-silicon-tiktok.mp4",
+        "poster_uri": "/media/tv/tiktok/liquid-silicon-tiktok.jpg",
+        "vtt_uri": "/media/tv/tiktok/liquid-silicon-tiktok.vtt",
+        "fallback_video_uri": "/media/tv/films/liquid-silicon-15s.mp4",
+        "pull_url": "https://research.openie.dev/media/tv/tiktok/liquid-silicon-tiktok.mp4",
+        "caption_utf16_chars": 1070,
+        "caption": "Liquid Silicon: 4-Vendor GPU & Mill-Core - 46.29× 4-Vendor GPU Butterfly · 53.0× Mill-Core · 42.1× Thor INA238 Cut\n\n1) Four rival graphics chips from Apple, AMD, NVIDIA, and Qualcomm run one fused on-chip memory kernel and seal the exact same cryptographic digest at up to 46.29 times higher speed.\n2) Repeated workload patterns solidify live into compact lookup mill cores that run 53.0 times faster on Apple M3 Ultra and cut Jetson Thor circuit-board shunt energy 42.1 times.\n3) Pre-staging four likely next branches commits matching arrivals in 3.45 to 4.61 microseconds while bare-metal hypervisor domains revoke unused memory to all zeros.\n\nEnergy (Board Shunt & 4-Vendor GPU): Signed Provenance · Self-Checked (BLAKE3 75c803d6...). Jetson Thor TI INA238 DC shunt (measured_j) stays strictly orthogonal to M3 Ultra AMU, Zen 5 RAPL, and QCM6490 PMIC (reported_j).\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #hardware #silicon #systems #computerscience · Source sheet: https://research.openie.dev/sourcesheets/liquid-silicon/",
+        "api_v2_init_payload": {
+          "post_info": {
+            "title": "Liquid Silicon: 4-Vendor GPU & Mill-Core - 46.29× 4-Vendor GPU Butterfly · 53.0× Mill-Core · 42.1× Thor INA238 Cut\n\n1) Four rival graphics chips from Apple, AMD, NVIDIA, and Qualcomm run one fused on-chip memory kernel and seal the exact same cryptographic digest at up to 46.29 times higher speed.\n2) Repeated workload patterns solidify live into compact lookup mill cores that run 53.0 times faster on Apple M3 Ultra and cut Jetson Thor circuit-board shunt energy 42.1 times.\n3) Pre-staging four likely next branches commits matching arrivals in 3.45 to 4.61 microseconds while bare-metal hypervisor domains revoke unused memory to all zeros.\n\nEnergy (Board Shunt & 4-Vendor GPU): Signed Provenance · Self-Checked (BLAKE3 75c803d6...). Jetson Thor TI INA238 DC shunt (measured_j) stays strictly orthogonal to M3 Ultra AMU, Zen 5 RAPL, and QCM6490 PMIC (reported_j).\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #hardware #silicon #systems #computerscience · Source sheet: https://research.openie.dev/sourcesheets/liquid-silicon/",
+            "privacy_level": "PUBLIC_TO_EVERYONE",
+            "disable_duet": false,
+            "disable_comment": false,
+            "disable_stitch": false,
+            "video_cover_timestamp_ms": 1500,
+            "is_aigc": true
+          },
+          "source_info": {
+            "source": "PULL_FROM_URL",
+            "video_url": "https://research.openie.dev/media/tv/tiktok/liquid-silicon-tiktok.mp4"
+          }
+        },
+        "privacy_level": "PUBLIC_TO_EVERYONE",
+        "is_aigc": true,
+        "content_blake3": "e770e83ac82abe04a89fe9ff9416fc8d4fedc2d757de1d71a0ce8a25483ff053"
+      },
+      "syndication_channels": [
+        {
+          "ecosystem": "x-medium-bridge",
+          "direction": "bidirectional",
+          "protocol": "oauth1a-v2+medium-v1-rss",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "tiktok",
+          "direction": "outbound",
+          "protocol": "tiktok-content-posting-v2",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "blog-openie-dev",
+          "direction": "outbound",
+          "protocol": "yaml-manifest-v1",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "commons-agent-bus",
+          "direction": "bidirectional",
+          "protocol": "mcp+a2a+webmcp",
+          "status": "live"
+        }
+      ],
+      "source_sheet_url": "/sourcesheets/liquid-silicon/"
+    },
+    {
+      "id": "post-posix-single-level-store",
+      "short_title": "Post-POSIX Single-Level Store & Cinder",
+      "title": "Post-POSIX Single-Level Stores and Contained Capability Kernels: Breaking the Byte-Stream Deserialization Tax and Ambient-Authority Agent Loops",
+      "category": "Hardware, Silicon & OS",
+      "narrator_name": "Nylo",
+      "headline_metric": "2.92–5.07 ns SLS Bind (31,532×) · 17.09× Thor INA238 Cut · +0 Ring-0 LoC",
+      "plain_bullets": [
+        "Mapping structured tensors directly from a single-level memory store binds operators in 2.92 to 5.07 nanoseconds—up to 31,532 times faster than legacy file deserialization with zero heap copies.",
+        "Separating neural proposers from deterministic disposers and bounding tasks with Cinder microjoule reserves cuts Jetson Thor circuit-board shunt energy 17.09 times while halting runaway agent loops.",
+        "All six post-POSIX storage, routing, and Kulisch ledger primitives compose in safe Ring-3 Rust while adding zero lines of code to the 28,001-line privileged kernel."
+      ],
+      "primary_claim": "Audits legacy POSIX kernels and modern LLM-wrapper OSes against the post-POSIX JouleOS + waiOS + JouleDB architecture (Horizon H37): WAIOS-SLS-ZC1 zero-copy Single-Level Store binding maps 41,824 B Block64 extents in 2.92-5.07 ns with 0 heap allocations (22,029x-31,532x faster than 85.34-111.73 us POSIX VFS deserialization, sealing BLAKE3 b46ddf6f...), while strict Proposer != Disposer containment + CinderReserveBank cuts 128-intent Jetson Thor TI INA238 physical DC shunt energy 17.09x (9.466 J -> 0.554 J, measured_j) and halts runaway loops at step 25/25 with +0 Ring-0 kernel lines added (28,001 / 50,000 TCB).",
+      "provenance_status": "Signed Provenance · Self-Checked",
+      "verification_url": "https://blog.openie.dev/verification/",
+      "glossary_url": "https://blog.openie.dev/glossary/",
+      "artifact_status": "Tri-Host Horizon H37 Shunt & Counter Receipts + Bare-Metal x86_64/RV64GC Verification + 15/15 TCB Gate Pass",
+      "license_note": "Paper & summaries CC0-1.0; waiOS #![no_std] #![forbid(unsafe_code)] crates Apache-2.0; self-checked, not peer-reviewed.",
+      "public_repo_url": "https://github.com/openIE-dev/openie-research-experiments",
+      "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments",
+      "epistemic_tags": [
+        "T",
+        "E",
+        "M"
+      ],
+      "canonical_id": "blake3:tv:cbdad2154ff4df9e118dfdac991f810af85599ebabc29be13181fa92c44c4145",
+      "paper_url": "/papers/post-posix-single-level-store/",
+      "pdf_url": "/pdfs/post-posix-single-level-store.pdf",
+      "poster_url": "/media/tv/tiktok/post-posix-single-level-store-tiktok.jpg",
+      "tv_url": "/tv/?study=post-posix-single-level-store",
+      "energy_tier": "Board Power Sensor (Thor INA238)",
+      "energy_disclosure": "Signed Provenance · Self-Checked (Horizon H37). Jetson Thor TI INA238 physical DC shunt (17.09× measured_j cut) stays strictly orthogonal to M3 Ultra AMU and Zen 5 RAPL (reported_j).",
+      "energy_cost_j": {
+        "evidence_class": "measured_j",
+        "joules": null,
+        "meter_or_formula": "NVIDIA Jetson AGX Thor physical TI INA238 DC shunt (measured_j: 9.466 J legacy AIOS loop vs 0.554 J contained cascade = 17.09x cut), strictly separated from Apple M3 Ultra XNU AMU (15.47x reported_j) and AMD Zen 5 Linux RAPL (8.90x reported_j), plus bare-metal x86_64-unknown-none and riscv64gc-unknown-none-elf builds.",
+        "board_metered": true
+      },
+      "short_vertical_9x16": {
+        "video_uri": "/media/tv/tiktok/post-posix-single-level-store-tiktok.mp4",
+        "poster_uri": "/media/tv/tiktok/post-posix-single-level-store-tiktok.jpg",
+        "vtt_uri": "/media/tv/tiktok/post-posix-single-level-store-tiktok.vtt",
+        "resolution": "1080x1920",
+        "fps": 60,
+        "duration_s": 40.28,
+        "safe_zone_verified": true,
+        "sha256": "da47e3ab59cba4b01e6b38ee0f3a78799e004d2da3b256b6363fb6752ca0e07d"
+      },
+      "medium": {
+        "markdown_uri": "/syndication/medium/post-posix-single-level-store.md",
+        "canonical_import_uri": "/syndication/medium/post-posix-single-level-store/",
+        "medium_import_url": "https://blog.openie.dev/posts/post-posix-single-level-store/",
+        "canonical_source_url": "https://blog.openie.dev/posts/post-posix-single-level-store/",
+        "primary_paper_url": "https://research.openie.dev/papers/post-posix-single-level-store/",
+        "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments",
+        "publication_slug": "open-interface-engineering",
+        "word_count": 948,
+        "reading_time_min": 5,
+        "license": "CC0-1.0",
+        "x_thread_backlink_slot": "{{X_THREAD_URL}}",
+        "subtitle": "Why byte-stream deserialization taxes operators 31,532x and ambient-authority 'YOLO shells' endanger users—and how WAIOS-SLS-ZC1 + Cinder cut Thor shunt energy 17.09x at +0 kernel LoC.",
+        "tags": [
+          "operating-systems",
+          "security",
+          "systems-engineering",
+          "energy-efficiency",
+          "rust"
+        ],
+        "resolved_x_thread_url": "https://x.com/search?q=blog.openie.dev%2Fposts%2Fpost-posix-single-level-store&src=typed_query",
+        "blog_manifest_uri": "/syndication/blog-manifests/post-posix-single-level-store.yaml",
+        "blog_manifest_blake3": "51c833fd053e90e3d1724c045c58f1d3db02e9ca24c9c969cded35ba254bcfd4",
+        "content_blake3": "f56ba0560ee423a96ea3c889d203c746f16ecfd5e462d20be57dabaf2cb21a39"
+      },
+      "x_thread": {
+        "bundle_uri": "/syndication/x/post-posix-single-level-store.json",
+        "post_count": 5,
+        "max_weighted_chars": 239,
+        "post1_has_external_url": false,
+        "post1_has_native_video": true,
+        "content_blake3": "c3db1845d1371ad6cec84a17eff4f5a9f16ac032fdcb3ec41907b99a622d81af",
+        "posts": [
+          {
+            "position": 1,
+            "role": "hook_video_card",
+            "text": "Post-POSIX Single-Level Stores & Contained Capability Kernels [T/E/M · H37]\n\nWAIOS-SLS-ZC1 binds 41.8 KB Block64 operators in 2.92-5.07 ns (0 heap bytes) — 22,029x to 31,532x faster than 85-112 us POSIX VFS deserialization.",
+            "weighted_chars": 223,
+            "raw_chars": 223,
+            "urls": [],
+            "in_reply_to_position": null,
+            "media": {
+              "video_uri": "/media/tv/tiktok/post-posix-single-level-store-tiktok.mp4",
+              "fallback_video_uri": "/media/tv/films/post-posix-single-level-store-15s.mp4",
+              "poster_uri": "/media/tv/tiktok/post-posix-single-level-store-tiktok.jpg",
+              "vtt_uri": "/media/tv/tiktok/post-posix-single-level-store-tiktok.vtt",
+              "aspect_ratio": "9:16",
+              "resolution": "1080x1920",
+              "fps": 60,
+              "media_category": "tweet_video"
+            }
+          },
+          {
+            "position": 2,
+            "role": "methods_and_sample_bounds",
+            "text": "1/2 Killing Ambient-Authority 'YOLO Mode' & Proposer == Disposer:\n- PreClassifier (0 pJ) -> Tier-A LUT4 -> Disposer + CinderReserveBank\n- Cuts Jetson Thor TI INA238 measured_j 17.09x (9.466 J -> 0.554 J) & halts runaway loops at step 25/25",
+            "weighted_chars": 239,
+            "raw_chars": 239,
+            "urls": [],
+            "in_reply_to_position": 1
+          },
+          {
+            "position": 3,
+            "role": "telemetry_and_scope_limits",
+            "text": "2/2 Tri-Host & Bare-Metal Closure at +0 Ring-0 Kernel LoC:\n- Exact BLAKE3 b46ddf6f... across Zen 5, M3 Ultra, Jetson Thor & bare-metal riscv64gc\n- 15/15 TCB gates pass with +0 lines added to 28,001-line privileged kernel",
+            "weighted_chars": 220,
+            "raw_chars": 220,
+            "urls": [],
+            "in_reply_to_position": 2
+          },
+          {
+            "position": 4,
+            "role": "signed_provenance_self_checked",
+            "text": "Signed Provenance · Self-Checked (human_in_gate=false; not peer-reviewed):\n- Telemetry: Thor INA238 measured_j ⊥ M3 AMU / Zen 5 RAPL reported_j\n- Verification: https://blog.openie.dev/verification/\n- Glossary: https://blog.openie.dev/glossary/",
+            "weighted_chars": 219,
+            "raw_chars": 243,
+            "urls": [
+              "https://blog.openie.dev/verification/",
+              "https://blog.openie.dev/glossary/"
+            ],
+            "in_reply_to_position": 3
+          },
+          {
+            "position": 5,
+            "role": "canonical_blog_paper_and_replicate",
+            "text": "Read & replicate Study #34 (CC0-1.0):\n- Paper: https://research.openie.dev/papers/post-posix-single-level-store/\n- Source Sheet: https://research.openie.dev/sourcesheets/post-posix-single-level-store/\n- Telemetry Lab: https://research.openie.dev/living/satb-harness/",
+            "weighted_chars": 151,
+            "raw_chars": 266,
+            "urls": [
+              "https://research.openie.dev/papers/post-posix-single-level-store/",
+              "https://research.openie.dev/sourcesheets/post-posix-single-level-store/",
+              "https://research.openie.dev/living/satb-harness/"
+            ],
+            "in_reply_to_position": 4
+          }
+        ]
+      },
+      "tiktok": {
+        "bundle_uri": "/syndication/tiktok/post-posix-single-level-store.json",
+        "video_uri": "/media/tv/tiktok/post-posix-single-level-store-tiktok.mp4",
+        "poster_uri": "/media/tv/tiktok/post-posix-single-level-store-tiktok.jpg",
+        "vtt_uri": "/media/tv/tiktok/post-posix-single-level-store-tiktok.vtt",
+        "fallback_video_uri": "/media/tv/films/post-posix-single-level-store-15s.mp4",
+        "pull_url": "https://research.openie.dev/media/tv/tiktok/post-posix-single-level-store-tiktok.mp4",
+        "caption_utf16_chars": 1129,
+        "caption": "Post-POSIX Single-Level Store & Cinder - 2.92-5.07 ns SLS Bind (31,532×) · 17.09× Thor INA238 Cut · +0 Ring-0 LoC\n\n1) Mapping structured tensors directly from a single-level memory store binds operators in 2.92 to 5.07 nanoseconds - up to 31,532 times faster than legacy file deserialization with zero heap copies.\n2) Separating neural proposers from deterministic disposers and bounding tasks with Cinder microjoule reserves cuts Jetson Thor circuit-board shunt energy 17.09 times while halting runaway agent loops.\n3) All six post-POSIX storage, routing, and Kulisch ledger primitives compose in safe Ring-3 Rust while adding zero lines of code to the 28,001-line privileged kernel.\n\nEnergy (Board Power Sensor (Thor INA238)): Signed Provenance · Self-Checked (Horizon H37). Jetson Thor TI INA238 physical DC shunt (17.09× measured_j cut) stays strictly orthogonal to M3 Ultra AMU and Zen 5 RAPL (reported_j).\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #hardware #silicon #systems #computerscience · Source sheet: https://research.openie.dev/sourcesheets/post-posix-single-level-store/",
+        "api_v2_init_payload": {
+          "post_info": {
+            "title": "Post-POSIX Single-Level Store & Cinder - 2.92-5.07 ns SLS Bind (31,532×) · 17.09× Thor INA238 Cut · +0 Ring-0 LoC\n\n1) Mapping structured tensors directly from a single-level memory store binds operators in 2.92 to 5.07 nanoseconds - up to 31,532 times faster than legacy file deserialization with zero heap copies.\n2) Separating neural proposers from deterministic disposers and bounding tasks with Cinder microjoule reserves cuts Jetson Thor circuit-board shunt energy 17.09 times while halting runaway agent loops.\n3) All six post-POSIX storage, routing, and Kulisch ledger primitives compose in safe Ring-3 Rust while adding zero lines of code to the 28,001-line privileged kernel.\n\nEnergy (Board Power Sensor (Thor INA238)): Signed Provenance · Self-Checked (Horizon H37). Jetson Thor TI INA238 physical DC shunt (17.09× measured_j cut) stays strictly orthogonal to M3 Ultra AMU and Zen 5 RAPL (reported_j).\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #hardware #silicon #systems #computerscience · Source sheet: https://research.openie.dev/sourcesheets/post-posix-single-level-store/",
+            "privacy_level": "PUBLIC_TO_EVERYONE",
+            "disable_duet": false,
+            "disable_comment": false,
+            "disable_stitch": false,
+            "video_cover_timestamp_ms": 1500,
+            "is_aigc": true
+          },
+          "source_info": {
+            "source": "PULL_FROM_URL",
+            "video_url": "https://research.openie.dev/media/tv/tiktok/post-posix-single-level-store-tiktok.mp4"
+          }
+        },
+        "privacy_level": "PUBLIC_TO_EVERYONE",
+        "is_aigc": true,
+        "content_blake3": "ae0b9dc9f2dc3a3bc9a1e5c06586f3f3ba4c10d405266c1463d9d8216f12b345"
+      },
+      "syndication_channels": [
+        {
+          "ecosystem": "x-medium-bridge",
+          "direction": "bidirectional",
+          "protocol": "oauth1a-v2+medium-v1-rss",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "tiktok",
+          "direction": "outbound",
+          "protocol": "tiktok-content-posting-v2",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "blog-openie-dev",
+          "direction": "outbound",
+          "protocol": "yaml-manifest-v1",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "commons-agent-bus",
+          "direction": "bidirectional",
+          "protocol": "mcp+a2a+webmcp",
+          "status": "live"
+        }
+      ],
+      "source_sheet_url": "/sourcesheets/post-posix-single-level-store/"
+    },
+    {
+      "id": "numeric-regime-reconciliation",
+      "short_title": "Four-Regime Numerics & Kulisch Ledgers",
+      "title": "Where Anti-Float and Pro-Float Dogmas Fail: A Four-Regime Numeric Discipline, Systolic Tile Exactness, and Kulisch 4,352-Bit Energy Ledgers",
+      "category": "Foundations & Thermodynamics",
+      "narrator_name": "Ananya",
+      "headline_metric": "1.18× LUT6 L2-Spill vs 4.75× FPU Batch · K≤512 Exact · 4,352b Kulisch",
+      "plain_bullets": [
+        "Neither integer-only nor float-only dogma holds everywhere: sub-bit lookup tables win 1.18 times on Jetson Thor shunt energy when weights spill cache, while pinned floating-point units win 1.66 to 4.75 times when cache-hot or batched.",
+        "Auditing our own earlier mainframe test showed a 2020 emulator bug—not IEEE-754 decimals—caused drift, and vertical pairwise trees keep native floating-point bit-identical across ten architectures.",
+        "Bounding systolic tiles to 512 taps stays exact inside 24-bit float mantissas, while a 4,352-bit Kulisch superaccumulator sums energy across 616 orders of magnitude without negative-joule cancellation."
+      ],
+      "primary_claim": "Reconciles integer lookup rings with IEEE-754 f32/f64 in Horizon H33: publicly self-corrects the H32 s390x f32 anomaly as a 2020 qemu-s390x 5.1.0 TCG vector-emulation bug (10/10 compliant ISAs match 0.9999399566476458 to 0 ULP); measures the physical cache-residency crossover where 15.1 KB Block64 LUT6 beats 1.05 MB f32 by 1.18x on Jetson Thor TI INA238 shunts (measured_j) at Batch=1 L2 spill, while vertically vectorized PinnedPairwiseF32 (BLAKE3 1407af32..., H_proc=0) beats CPU LUT6 by 1.66x-4.75x when cache-hot or at Batch=64; machine-checks K <= 512 (8,258,048 < 2^24) systolic binary32 exactness; and wires a 4,352-bit [u64; 68] Kulisch exact binary64 superaccumulator into JouleDB ledgers.",
+      "provenance_status": "Signed Provenance · Self-Checked",
+      "verification_url": "https://blog.openie.dev/verification/",
+      "glossary_url": "https://blog.openie.dev/glossary/",
+      "artifact_status": "Horizon H33 Tri-Host Shunt & Counter Receipts + Ring R8 #![no_std] Rust + K<=512 Lean 4.36.0 Proofs",
+      "license_note": "Paper & summaries CC0-1.0; waios-rings Ring R8 & JouleDB Kulisch bridge Apache-2.0; self-checked, not peer-reviewed.",
+      "public_repo_url": "https://github.com/openIE-dev/openie-research-experiments",
+      "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments",
+      "epistemic_tags": [
+        "T",
+        "E",
+        "M"
+      ],
+      "canonical_id": "blake3:tv:2920cf5fce052153c7c31dbdb4345881a1d2e4b4a44fc666e781e570fc191181",
+      "paper_url": "/papers/numeric-regime-reconciliation/",
+      "pdf_url": "/pdfs/numeric-regime-reconciliation.pdf",
+      "poster_url": "/media/tv/tiktok/numeric-regime-reconciliation-tiktok.jpg",
+      "tv_url": "/tv/?study=numeric-regime-reconciliation",
+      "energy_tier": "Board Shunt & Chip Counters",
+      "energy_disclosure": "Signed Provenance · Self-Checked (Horizon H33, BLAKE3 1407af32...). Jetson Thor TI INA238 DC shunt (measured_j) stays strictly orthogonal to M3 Ultra AMU and Zen 5 RAPL (reported_j).",
+      "energy_cost_j": {
+        "evidence_class": "measured_j",
+        "joules": null,
+        "meter_or_formula": "NVIDIA Jetson AGX Thor physical TI INA238 DC shunt (measured_j: Batch=1 1,677.4 uJ LUT6 vs 1,978.4 uJ f32; Batch=64 874.5 uJ f32 vs 1,430.7 uJ LUT6), strictly separated from Apple M3 Ultra XNU AMU and AMD Zen 5 Linux RAPL counters (reported_j), plus Lean 4.36.0 KulischExactFloat proofs.",
+        "board_metered": true
+      },
+      "short_vertical_9x16": {
+        "video_uri": "/media/tv/tiktok/numeric-regime-reconciliation-tiktok.mp4",
+        "poster_uri": "/media/tv/tiktok/numeric-regime-reconciliation-tiktok.jpg",
+        "vtt_uri": "/media/tv/tiktok/numeric-regime-reconciliation-tiktok.vtt",
+        "resolution": "1080x1920",
+        "fps": 60,
+        "duration_s": 52.63,
+        "safe_zone_verified": true,
+        "sha256": "903e652e65d4c29f790dcb01250fe37dce316ab5cf7d3d071d46d1017e64081f"
+      },
+      "medium": {
+        "markdown_uri": "/syndication/medium/numeric-regime-reconciliation.md",
+        "canonical_import_uri": "/syndication/medium/numeric-regime-reconciliation/",
+        "medium_import_url": "https://blog.openie.dev/posts/numeric-regime-reconciliation/",
+        "canonical_source_url": "https://blog.openie.dev/posts/numeric-regime-reconciliation/",
+        "primary_paper_url": "https://research.openie.dev/papers/numeric-regime-reconciliation/",
+        "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments",
+        "publication_slug": "open-interface-engineering",
+        "word_count": 1004,
+        "reading_time_min": 5,
+        "license": "CC0-1.0",
+        "x_thread_backlink_slot": "{{X_THREAD_URL}}",
+        "subtitle": "Self-correcting our s390x emulator diagnosis, measuring the exact L2-spill vs batch FPU crossover on Jetson Thor shunts, and eliminating negative-joule drift with 4,352-bit Kulisch superaccumulators.",
+        "tags": [
+          "floating-point",
+          "computer-architecture",
+          "numerical-analysis",
+          "energy-efficiency",
+          "open-science"
+        ],
+        "resolved_x_thread_url": "https://x.com/search?q=blog.openie.dev%2Fposts%2Fnumeric-regime-reconciliation&src=typed_query",
+        "blog_manifest_uri": "/syndication/blog-manifests/numeric-regime-reconciliation.yaml",
+        "blog_manifest_blake3": "940e2ebf23f4819b7c454b000b5cd309daef1c5efdad18699981d016c3ff94e6",
+        "content_blake3": "a92352d013ee355689281f4cf9f42f71ff65b2a426b35e76e5ceccd78f9a901f"
+      },
+      "x_thread": {
+        "bundle_uri": "/syndication/x/numeric-regime-reconciliation.json",
+        "post_count": 5,
+        "max_weighted_chars": 253,
+        "post1_has_external_url": false,
+        "post1_has_native_video": true,
+        "content_blake3": "86006eac8f0774ab48fa1bea2e20cfdb7434c4accdc6aab26ac05a0081e07900",
+        "posts": [
+          {
+            "position": 1,
+            "role": "hook_video_card",
+            "text": "Where Anti-Float & Pro-Float Dogmas Fail: 4-Regime Numerics [T/E/M · H33]\n\n1) Self-correction: H32 s390x f32 drift was a 2020 qemu-5.1 TCG bug (10/10 ISAs = 0 ULP)\n2) LUT6 wins 1.18x Thor shunt J on L2 spill; pinned f32 FPU wins 1.66x-4.75x hot/batched!",
+            "weighted_chars": 253,
+            "raw_chars": 253,
+            "urls": [],
+            "in_reply_to_position": null,
+            "media": {
+              "video_uri": "/media/tv/tiktok/numeric-regime-reconciliation-tiktok.mp4",
+              "fallback_video_uri": "/media/tv/films/numeric-regime-reconciliation-15s.mp4",
+              "poster_uri": "/media/tv/tiktok/numeric-regime-reconciliation-tiktok.jpg",
+              "vtt_uri": "/media/tv/tiktok/numeric-regime-reconciliation-tiktok.vtt",
+              "aspect_ratio": "9:16",
+              "resolution": "1080x1920",
+              "fps": 60,
+              "media_category": "tweet_video"
+            }
+          },
+          {
+            "position": 2,
+            "role": "methods_and_sample_bounds",
+            "text": "1/2 Vertical Pairwise f32 & K <= 512 Systolic Exactness:\n- Ring R8 vectorizes vertically across 8 batch tokens -> 0 ULP drift (BLAKE3 1407af32...)\n- K <= 512 INT8 products stay inside [-8,258,048, +8,258,048] < 2^24 exact binary32 grid",
+            "weighted_chars": 235,
+            "raw_chars": 235,
+            "urls": [],
+            "in_reply_to_position": 1
+          },
+          {
+            "position": 3,
+            "role": "telemetry_and_scope_limits",
+            "text": "2/2 Why Naive f64 & Q24 Fail Multi-Scale Energy Ledgers:\n- Q24 flushes 256/256 small AdamW v_t updates (10^-15) to 0\n- Naive f64 hallucinates -1.0 J on [+1e120, 1, 2.87e-21, -1e120, -1]; [u64; 68] 4,352b Kulisch is 0-error associative",
+            "weighted_chars": 234,
+            "raw_chars": 234,
+            "urls": [],
+            "in_reply_to_position": 2
+          },
+          {
+            "position": 4,
+            "role": "signed_provenance_self_checked",
+            "text": "Signed Provenance · Self-Checked (human_in_gate=false; not peer-reviewed):\n- Telemetry: Thor TI INA238 measured_j ⊥ M3 AMU / Zen 5 RAPL reported_j\n- Verification: https://blog.openie.dev/verification/\n- Glossary: https://blog.openie.dev/glossary/",
+            "weighted_chars": 222,
+            "raw_chars": 246,
+            "urls": [
+              "https://blog.openie.dev/verification/",
+              "https://blog.openie.dev/glossary/"
+            ],
+            "in_reply_to_position": 3
+          },
+          {
+            "position": 5,
+            "role": "canonical_blog_paper_and_replicate",
+            "text": "Read & replicate Study #35 (CC0-1.0):\n- Paper: https://research.openie.dev/papers/numeric-regime-reconciliation/\n- Source Sheet: https://research.openie.dev/sourcesheets/numeric-regime-reconciliation/\n- Observatory: https://research.openie.dev/living/lut-adapt/",
+            "weighted_chars": 149,
+            "raw_chars": 261,
+            "urls": [
+              "https://research.openie.dev/papers/numeric-regime-reconciliation/",
+              "https://research.openie.dev/sourcesheets/numeric-regime-reconciliation/",
+              "https://research.openie.dev/living/lut-adapt/"
+            ],
+            "in_reply_to_position": 4
+          }
+        ]
+      },
+      "tiktok": {
+        "bundle_uri": "/syndication/tiktok/numeric-regime-reconciliation.json",
+        "video_uri": "/media/tv/tiktok/numeric-regime-reconciliation-tiktok.mp4",
+        "poster_uri": "/media/tv/tiktok/numeric-regime-reconciliation-tiktok.jpg",
+        "vtt_uri": "/media/tv/tiktok/numeric-regime-reconciliation-tiktok.vtt",
+        "fallback_video_uri": "/media/tv/films/numeric-regime-reconciliation-15s.mp4",
+        "pull_url": "https://research.openie.dev/media/tv/tiktok/numeric-regime-reconciliation-tiktok.mp4",
+        "caption_utf16_chars": 1200,
+        "caption": "Four-Regime Numerics & Kulisch Ledgers - 1.18× LUT6 L2-Spill vs 4.75× FPU Batch · K≤512 Exact · 4,352b Kulisch\n\n1) Neither integer-only nor float-only dogma holds everywhere: sub-bit lookup tables win 1.18 times on Jetson Thor shunt energy when weights spill cache, while pinned floating-point units win 1.66 to 4.75 times when cache-hot or batched.\n2) Auditing our own earlier mainframe test showed a 2020 emulator bug - not IEEE-754 decimals - caused drift, and vertical pairwise trees keep native floating-point bit-identical across ten architectures.\n3) Bounding systolic tiles to 512 taps stays exact inside 24-bit float mantissas, while a 4,352-bit Kulisch superaccumulator sums energy across 616 orders of magnitude without negative-joule cancellation.\n\nEnergy (Board Shunt & Chip Counters): Signed Provenance · Self-Checked (Horizon H33, BLAKE3 1407af32...). Jetson Thor TI INA238 DC shunt (measured_j) stays strictly orthogonal to M3 Ultra AMU and Zen 5 RAPL (reported_j).\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #physics #thermodynamics #ai #computerscience · Source sheet: https://research.openie.dev/sourcesheets/numeric-regime-reconciliation/",
+        "api_v2_init_payload": {
+          "post_info": {
+            "title": "Four-Regime Numerics & Kulisch Ledgers - 1.18× LUT6 L2-Spill vs 4.75× FPU Batch · K≤512 Exact · 4,352b Kulisch\n\n1) Neither integer-only nor float-only dogma holds everywhere: sub-bit lookup tables win 1.18 times on Jetson Thor shunt energy when weights spill cache, while pinned floating-point units win 1.66 to 4.75 times when cache-hot or batched.\n2) Auditing our own earlier mainframe test showed a 2020 emulator bug - not IEEE-754 decimals - caused drift, and vertical pairwise trees keep native floating-point bit-identical across ten architectures.\n3) Bounding systolic tiles to 512 taps stays exact inside 24-bit float mantissas, while a 4,352-bit Kulisch superaccumulator sums energy across 616 orders of magnitude without negative-joule cancellation.\n\nEnergy (Board Shunt & Chip Counters): Signed Provenance · Self-Checked (Horizon H33, BLAKE3 1407af32...). Jetson Thor TI INA238 DC shunt (measured_j) stays strictly orthogonal to M3 Ultra AMU and Zen 5 RAPL (reported_j).\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #physics #thermodynamics #ai #computerscience · Source sheet: https://research.openie.dev/sourcesheets/numeric-regime-reconciliation/",
+            "privacy_level": "PUBLIC_TO_EVERYONE",
+            "disable_duet": false,
+            "disable_comment": false,
+            "disable_stitch": false,
+            "video_cover_timestamp_ms": 1500,
+            "is_aigc": true
+          },
+          "source_info": {
+            "source": "PULL_FROM_URL",
+            "video_url": "https://research.openie.dev/media/tv/tiktok/numeric-regime-reconciliation-tiktok.mp4"
+          }
+        },
+        "privacy_level": "PUBLIC_TO_EVERYONE",
+        "is_aigc": true,
+        "content_blake3": "0add6921f882885b991ed5223c506260ccfa57dff0122ea40ddebb94f7505cc8"
+      },
+      "syndication_channels": [
+        {
+          "ecosystem": "x-medium-bridge",
+          "direction": "bidirectional",
+          "protocol": "oauth1a-v2+medium-v1-rss",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "tiktok",
+          "direction": "outbound",
+          "protocol": "tiktok-content-posting-v2",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "blog-openie-dev",
+          "direction": "outbound",
+          "protocol": "yaml-manifest-v1",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "commons-agent-bus",
+          "direction": "bidirectional",
+          "protocol": "mcp+a2a+webmcp",
+          "status": "live"
+        }
+      ],
+      "source_sheet_url": "/sourcesheets/numeric-regime-reconciliation/"
+    },
+    {
+      "id": "sel4-heterogeneous-hil-consensus",
+      "short_title": "37-PD seL4 Edge HIL & 6-Engine Lockstep",
+      "title": "Zero-Write Hardware-in-the-Loop Consensus Under seL4: Six-Engine QCM6490 Lockstep, Encrypted Dual-Ethos-U55 XIP, and Layer-2 Precision Time",
+      "category": "Hardware, Silicon & OS",
+      "narrator_name": "Samayra",
+      "headline_metric": "37-PD seL4 (12/12 Boots) · 6-Engine QCM6490 · Dual Ethos-U55 · 144 Theorems",
+      "plain_bullets": [
+        "Thirty-seven isolated protection domains and three virtual machines under seL4 pass 12 of 12 cold reboots with 22 zero-write passive gates and 128 microjoules conserved to the exact integer.",
+        "On Qualcomm QCM6490, six distinct on-chip engines—ARM cores, Hexagon vector DSP, QNN neural containers, and Adreno GPU dot-product shaders—agree with zero-bit drift inside single-packet post-quantum-ready Ascon tunnels.",
+        "On Alif Ensemble E7 silicon, three-epoch AES-128 flash key rotation feeds two Ethos-U55 neural cores simultaneously in 432 cycles with hardware IEEE 1588 nanosecond timestamps and 144 Lean 4.36 theorems."
+      ],
+      "primary_claim": "Demonstrates Horizon H62 hardware-in-the-loop consensus under seL4 Microkit 2.1.0 across 37 protection domains + 3 Stage-2 VMs (3,831 CapDL objects, 22 zero-write passive MCS gates, 12/12 cold boots, 336/336 rounds, 128 uJ Cinder energy conserved): achieves 0-bit Stage-6 lockstep across 6 intra-SoC engines on Qualcomm QCM6490 (Cortex-A55, Cortex-A78, Hexagon v68 HVX, QNN v2.42 .dlc on CPU+HTP, and Adreno 643 SPIR-V 1.6 OpSUDotAccSat via +128 bias cancellation, 1.95-2.30 W PMIC) over 1,397 B 0-hop X25519 + NIST SP 800-232 Ascon-AEAD128 UDP; executes tri-epoch SE-RTSS OSPI0 AES-128 XIP key rotation + simultaneous dual Ethos-U55-256 || Ethos-U55-128 7-stage Vela inference (432 HE cycles, 0% CPU fallback) + IEEE 1588-2008 hardware PTP across 9 x 142 B Layer-2 frames on Alif Ensemble E7; backed by 103 choice-free Quad-Stack / 144 total Lean 4.36.0 theorems.",
+      "provenance_status": "Signed Provenance · Self-Checked",
+      "verification_url": "https://blog.openie.dev/verification/",
+      "glossary_url": "https://blog.openie.dev/glossary/",
+      "artifact_status": "Horizon H62 HIL Receipts + 37-PD seL4 System + QCM6490/Alif-E7 Firmware + 144 Choice-Free Lean 4.36.0 Theorems",
+      "license_note": "Paper & summaries CC0-1.0; seL4 PD crates, Vulkan/Vela kernels & Lean 4.36.0 proofs Apache-2.0; self-checked, not peer-reviewed.",
+      "public_repo_url": "https://github.com/openIE-dev/openie-research-experiments",
+      "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments",
+      "epistemic_tags": [
+        "T",
+        "E",
+        "M"
+      ],
+      "canonical_id": "blake3:tv:833990b539eca0cc14d6f7280a882a2e3327f1d6d2ca2645e02f3f3f2d9d3c34",
+      "paper_url": "/papers/sel4-heterogeneous-hil-consensus/",
+      "pdf_url": "/pdfs/sel4-heterogeneous-hil-consensus.pdf",
+      "poster_url": "/media/tv/tiktok/sel4-heterogeneous-hil-consensus-tiktok.jpg",
+      "tv_url": "/tv/?study=sel4-heterogeneous-hil-consensus",
+      "energy_tier": "Board PMIC & seL4 Cinder Ledger",
+      "energy_disclosure": "Signed Provenance · Self-Checked (Horizon H62). QCM6490 USB-C PMIC (1.95–2.30 W), seL4 128 µJ Cinder conservation, and Alif E7 DWT/PTP hardware timestamps stay strictly separated.",
+      "energy_cost_j": {
+        "evidence_class": "measured_j",
+        "joules": null,
+        "meter_or_formula": "Qualcomm QCM6490 USB-C PMIC power telemetry (1,946-2,298 mW), seL4 Cinder integer microjoule accounting (112 + 11 + 1 + 4 = 128 uJ exact), Alif Ensemble E7 Cortex-M55 DWT cycle counters + Synopsys DWMAC IEEE 1588-2008 hardware PTP timestamps (dt = 155,560 ns), and 144 choice-free Lean 4.36.0 theorems.",
+        "board_metered": true
+      },
+      "short_vertical_9x16": {
+        "video_uri": "/media/tv/tiktok/sel4-heterogeneous-hil-consensus-tiktok.mp4",
+        "poster_uri": "/media/tv/tiktok/sel4-heterogeneous-hil-consensus-tiktok.jpg",
+        "vtt_uri": "/media/tv/tiktok/sel4-heterogeneous-hil-consensus-tiktok.vtt",
+        "resolution": "1080x1920",
+        "fps": 60,
+        "duration_s": 50.33,
+        "safe_zone_verified": true,
+        "sha256": "823ffa4bfb14c2941b8c322ddf4a6db0c82a67b723a0e6040395585b74258415"
+      },
+      "medium": {
+        "markdown_uri": "/syndication/medium/sel4-heterogeneous-hil-consensus.md",
+        "canonical_import_uri": "/syndication/medium/sel4-heterogeneous-hil-consensus/",
+        "medium_import_url": "https://blog.openie.dev/posts/sel4-heterogeneous-hil-consensus/",
+        "canonical_source_url": "https://blog.openie.dev/posts/sel4-heterogeneous-hil-consensus/",
+        "primary_paper_url": "https://research.openie.dev/papers/sel4-heterogeneous-hil-consensus/",
+        "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments",
+        "publication_slug": "open-interface-engineering",
+        "word_count": 1043,
+        "reading_time_min": 5,
+        "license": "CC0-1.0",
+        "x_thread_backlink_slot": "{{X_THREAD_URL}}",
+        "subtitle": "Inside Horizon H62: 37 seL4 protection domains, 22 zero-write gates, 6-engine Qualcomm QCM6490 lockstep, Alif E7 tri-epoch AES-128 + concurrent dual Ethos-U55 + IEEE 1588 PTP, and 144 Lean theorems.",
+        "tags": [
+          "sel4",
+          "embedded-systems",
+          "formal-verification",
+          "edge-ai",
+          "cybersecurity"
+        ],
+        "resolved_x_thread_url": "https://x.com/search?q=blog.openie.dev%2Fposts%2Fsel4-heterogeneous-hil-consensus&src=typed_query",
+        "blog_manifest_uri": "/syndication/blog-manifests/sel4-heterogeneous-hil-consensus.yaml",
+        "blog_manifest_blake3": "3f2255311840a9b9cc692384f7f1d86f738ff212d78389f39b80c9b57cfd10b3",
+        "content_blake3": "5140dd2b1020e45f71e7fe43d8bde2a9a93ae0d6148d69376d887034f8982c2a"
+      },
+      "x_thread": {
+        "bundle_uri": "/syndication/x/sel4-heterogeneous-hil-consensus.json",
+        "post_count": 5,
+        "max_weighted_chars": 254,
+        "post1_has_external_url": false,
+        "post1_has_native_video": true,
+        "content_blake3": "75dc2b1900597cf654e43c161cfcbf793b87c97371310f9d17f399a95dfc20f4",
+        "posts": [
+          {
+            "position": 1,
+            "role": "hook_video_card",
+            "text": "Zero-Write HIL Consensus Under 37-PD seL4 [T/E/M · Horizon H62]\n\n37 seL4 PDs + 3 Stage-2 VMs (22 zero-write passive gates, 3,831 CapDL objs) pass 12/12 cold reboots (336/336 rounds) with 128 uJ Cinder energy conserved.",
+            "weighted_chars": 218,
+            "raw_chars": 218,
+            "urls": [],
+            "in_reply_to_position": null,
+            "media": {
+              "video_uri": "/media/tv/tiktok/sel4-heterogeneous-hil-consensus-tiktok.mp4",
+              "fallback_video_uri": "/media/tv/films/sel4-heterogeneous-hil-consensus-15s.mp4",
+              "poster_uri": "/media/tv/tiktok/sel4-heterogeneous-hil-consensus-tiktok.jpg",
+              "vtt_uri": "/media/tv/tiktok/sel4-heterogeneous-hil-consensus-tiktok.vtt",
+              "aspect_ratio": "9:16",
+              "resolution": "1080x1920",
+              "fps": 60,
+              "media_category": "tweet_video"
+            }
+          },
+          {
+            "position": 2,
+            "role": "methods_and_sample_bounds",
+            "text": "1/2 Six-Engine QCM6490 Lockstep & 0-Hop X25519-Ascon:\n- Cortex-A55 + A78 + Hexagon HVX + QNN v2.42 .dlc + Adreno 643 OpSUDotAccSat (+128 bias cancel) = 0-bit drift\n- 5 capsules sealed in 1,397 B < 1,472 B Wi-Fi MTU (rx_ttl=64, 0 hops)",
+            "weighted_chars": 234,
+            "raw_chars": 234,
+            "urls": [],
+            "in_reply_to_position": 1
+          },
+          {
+            "position": 3,
+            "role": "telemetry_and_scope_limits",
+            "text": "2/2 Alif DK-E7 Tri-Epoch AES-128, Dual Ethos-U55 & 144 Lean Proofs:\n- OSPI0 AES key rotation + parallel Ethos-U55-256 || U55-128 (432 cyc, 0% CPU fallback) + 9x142B IEEE 1588 PTP\n- 103 choice-free Quad-Stack / 144 total Lean 4.36 theorems (+0 Ring-0 LoC)",
+            "weighted_chars": 254,
+            "raw_chars": 254,
+            "urls": [],
+            "in_reply_to_position": 2
+          },
+          {
+            "position": 4,
+            "role": "signed_provenance_self_checked",
+            "text": "Signed Provenance · Self-Checked (human_in_gate=false; not peer-reviewed):\n- Telemetry: QCM6490 PMIC, seL4 Cinder uJ & Alif DWT/PTP kept strictly orthogonal\n- Verification: https://blog.openie.dev/verification/\n- Glossary: https://blog.openie.dev/glossary/",
+            "weighted_chars": 232,
+            "raw_chars": 256,
+            "urls": [
+              "https://blog.openie.dev/verification/",
+              "https://blog.openie.dev/glossary/"
+            ],
+            "in_reply_to_position": 3
+          },
+          {
+            "position": 5,
+            "role": "canonical_blog_paper_and_replicate",
+            "text": "Read & replicate Study #36 (CC0-1.0):\n- Paper: https://research.openie.dev/papers/sel4-heterogeneous-hil-consensus/\n- Source Sheet: https://research.openie.dev/sourcesheets/sel4-heterogeneous-hil-consensus/\n- Standards Bridge: https://research.openie.dev/standards/",
+            "weighted_chars": 154,
+            "raw_chars": 265,
+            "urls": [
+              "https://research.openie.dev/papers/sel4-heterogeneous-hil-consensus/",
+              "https://research.openie.dev/sourcesheets/sel4-heterogeneous-hil-consensus/",
+              "https://research.openie.dev/standards/"
+            ],
+            "in_reply_to_position": 4
+          }
+        ]
+      },
+      "tiktok": {
+        "bundle_uri": "/syndication/tiktok/sel4-heterogeneous-hil-consensus.json",
+        "video_uri": "/media/tv/tiktok/sel4-heterogeneous-hil-consensus-tiktok.mp4",
+        "poster_uri": "/media/tv/tiktok/sel4-heterogeneous-hil-consensus-tiktok.jpg",
+        "vtt_uri": "/media/tv/tiktok/sel4-heterogeneous-hil-consensus-tiktok.vtt",
+        "fallback_video_uri": "/media/tv/films/sel4-heterogeneous-hil-consensus-15s.mp4",
+        "pull_url": "https://research.openie.dev/media/tv/tiktok/sel4-heterogeneous-hil-consensus-tiktok.mp4",
+        "caption_utf16_chars": 1190,
+        "caption": "37-PD seL4 Edge HIL & 6-Engine Lockstep - 37-PD seL4 (12/12 Boots) · 6-Engine QCM6490 · Dual Ethos-U55 · 144 Theorems\n\n1) Thirty-seven isolated protection domains and three virtual machines under seL4 pass 12 of 12 cold reboots with 22 zero-write passive gates and 128 microjoules conserved to the exact integer.\n2) On Qualcomm QCM6490, six distinct on-chip engines - ARM cores, Hexagon vector DSP, QNN neural containers, and Adreno GPU dot-product shaders - agree with zero-bit drift inside single-packet post-quantum-ready Ascon tunnels.\n3) On Alif Ensemble E7 silicon, three-epoch AES-128 flash key rotation feeds two Ethos-U55 neural cores simultaneously in 432 cycles with hardware IEEE 1588 nanosecond timestamps and 144 Lean 4.36 theorems.\n\nEnergy (Board PMIC & seL4 Cinder Ledger): Signed Provenance · Self-Checked (Horizon H62). QCM6490 USB-C PMIC (1.95-2.30 W), seL4 128 µJ Cinder conservation, and Alif E7 DWT/PTP hardware timestamps stay strictly separated.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #hardware #silicon #systems #computerscience · Source sheet: https://research.openie.dev/sourcesheets/sel4-heterogeneous-hil-consensus/",
+        "api_v2_init_payload": {
+          "post_info": {
+            "title": "37-PD seL4 Edge HIL & 6-Engine Lockstep - 37-PD seL4 (12/12 Boots) · 6-Engine QCM6490 · Dual Ethos-U55 · 144 Theorems\n\n1) Thirty-seven isolated protection domains and three virtual machines under seL4 pass 12 of 12 cold reboots with 22 zero-write passive gates and 128 microjoules conserved to the exact integer.\n2) On Qualcomm QCM6490, six distinct on-chip engines - ARM cores, Hexagon vector DSP, QNN neural containers, and Adreno GPU dot-product shaders - agree with zero-bit drift inside single-packet post-quantum-ready Ascon tunnels.\n3) On Alif Ensemble E7 silicon, three-epoch AES-128 flash key rotation feeds two Ethos-U55 neural cores simultaneously in 432 cycles with hardware IEEE 1588 nanosecond timestamps and 144 Lean 4.36 theorems.\n\nEnergy (Board PMIC & seL4 Cinder Ledger): Signed Provenance · Self-Checked (Horizon H62). QCM6490 USB-C PMIC (1.95-2.30 W), seL4 128 µJ Cinder conservation, and Alif E7 DWT/PTP hardware timestamps stay strictly separated.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #hardware #silicon #systems #computerscience · Source sheet: https://research.openie.dev/sourcesheets/sel4-heterogeneous-hil-consensus/",
+            "privacy_level": "PUBLIC_TO_EVERYONE",
+            "disable_duet": false,
+            "disable_comment": false,
+            "disable_stitch": false,
+            "video_cover_timestamp_ms": 1500,
+            "is_aigc": true
+          },
+          "source_info": {
+            "source": "PULL_FROM_URL",
+            "video_url": "https://research.openie.dev/media/tv/tiktok/sel4-heterogeneous-hil-consensus-tiktok.mp4"
+          }
+        },
+        "privacy_level": "PUBLIC_TO_EVERYONE",
+        "is_aigc": true,
+        "content_blake3": "75ce1085f7ab4b00703c91756124fe57a9c24403f519806ca83396d796882cf0"
+      },
+      "syndication_channels": [
+        {
+          "ecosystem": "x-medium-bridge",
+          "direction": "bidirectional",
+          "protocol": "oauth1a-v2+medium-v1-rss",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "tiktok",
+          "direction": "outbound",
+          "protocol": "tiktok-content-posting-v2",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "blog-openie-dev",
+          "direction": "outbound",
+          "protocol": "yaml-manifest-v1",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "commons-agent-bus",
+          "direction": "bidirectional",
+          "protocol": "mcp+a2a+webmcp",
+          "status": "live"
+        }
+      ],
+      "source_sheet_url": "/sourcesheets/sel4-heterogeneous-hil-consensus/"
+    },
+    {
+      "id": "isa-agnostic-computing",
+      "short_title": "Eleven-ISA Bit-Invariance Beyond Duopoly",
+      "title": "ISA-Agnostic Computing Beyond the x86 and Arm Duopoly: Eleven-Architecture Bit-Invariance Across Endianness, Word Width, and Open Vector Fabrics",
+      "category": "Hardware, Silicon & OS",
+      "narrator_name": "Osato",
+      "headline_metric": "11 ELF/Mach-O Targets · {32b,64b}×{LSB,MSB} · 0-Bit Drift (840d67d0...)",
+      "plain_bullets": [
+        "Eleven compiled binaries spanning 32-bit and 64-bit word widths plus little-endian and big-endian byte orders all seal the exact same 256-bit cryptographic digest with zero-bit drift.",
+        "In 100 percent safe Rust without vendor C libraries, RISC-V RVA23 emits 632 native vector and bit-manipulation instructions alongside LoongArch64, OpenPOWER, IBM Z, and OpenSPARC V9.",
+        "Gosset lattice matrix products, 10,000-bit hyperdimensional lookups, and Merkle weight bundles stay byte-identical across all eleven CPU targets and fourteen global accelerator families."
+      ],
+      "primary_claim": "Verifies 0-bit cross-architecture invariance (Horizon H32, universal BLAKE3 digest 840d67d0abe05af8..., E8 Gosset matvec d269ed6d..., WeightDB b062cd33..., SHA-256 Merkle root 3c28290e..., 10,000-D BinaryHV Hamming 4,992) across 11 compiled ELF and Mach-O targets spanning {32-bit, 64-bit} x {little-endian, big-endian} (Apple M3 Ultra arm64, AMD Zen 5 x86-64, NVIDIA Jetson Thor aarch64, RISC-V RV64GC + bare-metal RVA23 emitting 632 RVV 1.0/Zbb instructions, LoongArch64 LSX, OpenPOWER ppc64le, OpenPOWER ppc64 BE, IBM Z s390x BE, OpenSPARC V9 BE, i686 32-bit, and ARMv7 32-bit) in #![forbid(unsafe_code)] Rust across 14 global accelerator families.",
+      "provenance_status": "Signed Provenance · Self-Checked",
+      "verification_url": "https://blog.openie.dev/verification/",
+      "glossary_url": "https://blog.openie.dev/glossary/",
+      "artifact_status": "Horizon H32 11-Target Gauntlet Receipt + Bare-Metal RVA23 632-Op Disassembly + Global 14-Accelerator Equivalence Matrix",
+      "license_note": "Paper & summaries CC0-1.0; #![no_std] #![forbid(unsafe_code)] Rust crates Apache-2.0; self-checked, not peer-reviewed.",
+      "public_repo_url": "https://github.com/openIE-dev/openie-research-experiments",
+      "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments",
+      "epistemic_tags": [
+        "T",
+        "E",
+        "M"
+      ],
+      "canonical_id": "blake3:tv:cf6993ce14806a1c332183aca3cc3c7ea9a0755c2a33ca2039eee53e151b961c",
+      "paper_url": "/papers/isa-agnostic-computing/",
+      "pdf_url": "/pdfs/isa-agnostic-computing.pdf",
+      "poster_url": "/media/tv/tiktok/isa-agnostic-computing-tiktok.jpg",
+      "tv_url": "/tv/?study=isa-agnostic-computing",
+      "energy_tier": "Multi-ISA Execution & Host Counters",
+      "energy_disclosure": "Signed Provenance · Self-Checked (Horizon H32, BLAKE3 840d67d0...). Physical M3 Ultra, Zen 5, and Jetson Thor runs plus multi-ISA ELF targets keep host counters strictly orthogonal.",
+      "energy_cost_j": {
+        "evidence_class": "reported_j",
+        "joules": null,
+        "meter_or_formula": "Physical execution on Apple M3 Ultra (Mach-O arm64), AMD Zen 5 (ELF x86-64), and NVIDIA Jetson AGX Thor (ELF aarch64), plus cross-compiled native Linux ELF execution under QEMU user-mode across RV64GC, LoongArch64, OpenPOWER LE/BE, IBM Z s390x, OpenSPARC V9, i686, and ARMv7 (joules = null on emulated targets), plus static objdump verification of 632 RVV 1.0 + Zbb ops on bare-metal riscv64gc-unknown-none-elf.",
+        "board_metered": false
+      },
+      "short_vertical_9x16": {
+        "video_uri": "/media/tv/tiktok/isa-agnostic-computing-tiktok.mp4",
+        "poster_uri": "/media/tv/tiktok/isa-agnostic-computing-tiktok.jpg",
+        "vtt_uri": "/media/tv/tiktok/isa-agnostic-computing-tiktok.vtt",
+        "resolution": "1080x1920",
+        "fps": 60,
+        "duration_s": 37.32,
+        "safe_zone_verified": true,
+        "sha256": "180cdf416d5c5fc93ad882e6158794e51c58216b93609b10f39e5e67f86b1af5"
+      },
+      "medium": {
+        "markdown_uri": "/syndication/medium/isa-agnostic-computing.md",
+        "canonical_import_uri": "/syndication/medium/isa-agnostic-computing/",
+        "medium_import_url": "https://blog.openie.dev/posts/isa-agnostic-computing/",
+        "canonical_source_url": "https://blog.openie.dev/posts/isa-agnostic-computing/",
+        "primary_paper_url": "https://research.openie.dev/papers/isa-agnostic-computing/",
+        "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments",
+        "publication_slug": "open-interface-engineering",
+        "word_count": 895,
+        "reading_time_min": 4,
+        "license": "CC0-1.0",
+        "x_thread_backlink_slot": "{{X_THREAD_URL}}",
+        "subtitle": "How #![forbid(unsafe_code)] Rust achieves zero-bit BLAKE3 equivalence across 11 CPU targets ({32b, 64b} x {LSB, MSB}), bare-metal RISC-V RVA23 (632 RVV 1.0/Zbb ops), big-endian mainframes, and 14 accelerator families.",
+        "tags": [
+          "risc-v",
+          "computer-architecture",
+          "rust",
+          "open-source",
+          "systems-engineering"
+        ],
+        "resolved_x_thread_url": "https://x.com/search?q=blog.openie.dev%2Fposts%2Fisa-agnostic-computing&src=typed_query",
+        "blog_manifest_uri": "/syndication/blog-manifests/isa-agnostic-computing.yaml",
+        "blog_manifest_blake3": "25b6fa0ed5340dcbab628cd7a38d0db31d5a9714a707c0b76dae86e2659e45c7",
+        "content_blake3": "b77bb68083dd386579beeb1b16ae209719a2a38a1cf9cb0a2cddfdabd3c13724"
+      },
+      "x_thread": {
+        "bundle_uri": "/syndication/x/isa-agnostic-computing.json",
+        "post_count": 5,
+        "max_weighted_chars": 241,
+        "post1_has_external_url": false,
+        "post1_has_native_video": true,
+        "content_blake3": "76260e5bfdf31c63c8930764f2c7b87d373f185add3b4973ee1dc0920c53ab44",
+        "posts": [
+          {
+            "position": 1,
+            "role": "hook_video_card",
+            "text": "ISA-Agnostic Computing Beyond the x86 & Arm Duopoly [T/E/M · H32]\n\n11 compiled ELF & Mach-O targets across {32-bit, 64-bit} x {Little-Endian, Big-Endian} all seal the exact same BLAKE3 digest 840d67d0... (0-bit drift)!",
+            "weighted_chars": 218,
+            "raw_chars": 218,
+            "urls": [],
+            "in_reply_to_position": null,
+            "media": {
+              "video_uri": "/media/tv/tiktok/isa-agnostic-computing-tiktok.mp4",
+              "fallback_video_uri": "/media/tv/films/isa-agnostic-computing-15s.mp4",
+              "poster_uri": "/media/tv/tiktok/isa-agnostic-computing-tiktok.jpg",
+              "vtt_uri": "/media/tv/tiktok/isa-agnostic-computing-tiktok.vtt",
+              "aspect_ratio": "9:16",
+              "resolution": "1080x1920",
+              "fps": 60,
+              "media_category": "tweet_video"
+            }
+          },
+          {
+            "position": 2,
+            "role": "methods_and_sample_bounds",
+            "text": "1/2 Full 11-Target Matrix in #![forbid(unsafe_code)] Rust:\n- Physical M3 Ultra, Zen 5 & Jetson Thor + RV64GC, LoongArch64, OpenPOWER LE & BE, IBM Z s390x BE, OpenSPARC V9 BE, i686 & ARMv7\n- Bare-metal RVA23 emits 632 native RVV 1.0 + Zbb ops",
+            "weighted_chars": 241,
+            "raw_chars": 241,
+            "urls": [],
+            "in_reply_to_position": 1
+          },
+          {
+            "position": 3,
+            "role": "telemetry_and_scope_limits",
+            "text": "2/2 Algebraic Parity Across 14 Global Accelerator Families:\n- E8 Gosset matvec (d269ed6d...), 10,000-D BinaryHV (Hamming 4,992) & SHA-256 Merkle root (3c28290e...)\n- Physical silicon vs QEMU user-mode ELF targets transparently separated",
+            "weighted_chars": 236,
+            "raw_chars": 236,
+            "urls": [],
+            "in_reply_to_position": 2
+          },
+          {
+            "position": 4,
+            "role": "signed_provenance_self_checked",
+            "text": "Signed Provenance · Self-Checked (human_in_gate=false; not peer-reviewed):\n- Telemetry: Host counters reported_j; emulated ELF targets carry joules = null\n- Verification: https://blog.openie.dev/verification/\n- Glossary: https://blog.openie.dev/glossary/",
+            "weighted_chars": 230,
+            "raw_chars": 254,
+            "urls": [
+              "https://blog.openie.dev/verification/",
+              "https://blog.openie.dev/glossary/"
+            ],
+            "in_reply_to_position": 3
+          },
+          {
+            "position": 5,
+            "role": "canonical_blog_paper_and_replicate",
+            "text": "Read & replicate Study #37 (CC0-1.0):\n- Paper: https://research.openie.dev/papers/isa-agnostic-computing/\n- Source Sheet: https://research.openie.dev/sourcesheets/isa-agnostic-computing/\n- Constellation: https://research.openie.dev/constellation/",
+            "weighted_chars": 151,
+            "raw_chars": 246,
+            "urls": [
+              "https://research.openie.dev/papers/isa-agnostic-computing/",
+              "https://research.openie.dev/sourcesheets/isa-agnostic-computing/",
+              "https://research.openie.dev/constellation/"
+            ],
+            "in_reply_to_position": 4
+          }
+        ]
+      },
+      "tiktok": {
+        "bundle_uri": "/syndication/tiktok/isa-agnostic-computing.json",
+        "video_uri": "/media/tv/tiktok/isa-agnostic-computing-tiktok.mp4",
+        "poster_uri": "/media/tv/tiktok/isa-agnostic-computing-tiktok.jpg",
+        "vtt_uri": "/media/tv/tiktok/isa-agnostic-computing-tiktok.vtt",
+        "fallback_video_uri": "/media/tv/films/isa-agnostic-computing-15s.mp4",
+        "pull_url": "https://research.openie.dev/media/tv/tiktok/isa-agnostic-computing-tiktok.mp4",
+        "caption_utf16_chars": 1118,
+        "caption": "Eleven-ISA Bit-Invariance Beyond Duopoly - 11 ELF/Mach-O Targets · {32b,64b}×{LSB,MSB} · 0-Bit Drift (840d67d0...)\n\n1) Eleven compiled binaries spanning 32-bit and 64-bit word widths plus little-endian and big-endian byte orders all seal the exact same 256-bit cryptographic digest with zero-bit drift.\n2) In 100 percent safe Rust without vendor C libraries, RISC-V RVA23 emits 632 native vector and bit-manipulation instructions alongside LoongArch64, OpenPOWER, IBM Z, and OpenSPARC V9.\n3) Gosset lattice matrix products, 10,000-bit hyperdimensional lookups, and Merkle weight bundles stay byte-identical across all eleven CPU targets and fourteen global accelerator families.\n\nEnergy (Multi-ISA Execution & Host Counters): Signed Provenance · Self-Checked (Horizon H32, BLAKE3 840d67d0...). Physical M3 Ultra, Zen 5, and Jetson Thor runs plus multi-ISA ELF targets keep host counters strictly orthogonal.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #hardware #silicon #systems #computerscience · Source sheet: https://research.openie.dev/sourcesheets/isa-agnostic-computing/",
+        "api_v2_init_payload": {
+          "post_info": {
+            "title": "Eleven-ISA Bit-Invariance Beyond Duopoly - 11 ELF/Mach-O Targets · {32b,64b}×{LSB,MSB} · 0-Bit Drift (840d67d0...)\n\n1) Eleven compiled binaries spanning 32-bit and 64-bit word widths plus little-endian and big-endian byte orders all seal the exact same 256-bit cryptographic digest with zero-bit drift.\n2) In 100 percent safe Rust without vendor C libraries, RISC-V RVA23 emits 632 native vector and bit-manipulation instructions alongside LoongArch64, OpenPOWER, IBM Z, and OpenSPARC V9.\n3) Gosset lattice matrix products, 10,000-bit hyperdimensional lookups, and Merkle weight bundles stay byte-identical across all eleven CPU targets and fourteen global accelerator families.\n\nEnergy (Multi-ISA Execution & Host Counters): Signed Provenance · Self-Checked (Horizon H32, BLAKE3 840d67d0...). Physical M3 Ultra, Zen 5, and Jetson Thor runs plus multi-ISA ELF targets keep host counters strictly orthogonal.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #hardware #silicon #systems #computerscience · Source sheet: https://research.openie.dev/sourcesheets/isa-agnostic-computing/",
+            "privacy_level": "PUBLIC_TO_EVERYONE",
+            "disable_duet": false,
+            "disable_comment": false,
+            "disable_stitch": false,
+            "video_cover_timestamp_ms": 1500,
+            "is_aigc": true
+          },
+          "source_info": {
+            "source": "PULL_FROM_URL",
+            "video_url": "https://research.openie.dev/media/tv/tiktok/isa-agnostic-computing-tiktok.mp4"
+          }
+        },
+        "privacy_level": "PUBLIC_TO_EVERYONE",
+        "is_aigc": true,
+        "content_blake3": "b52f1a530f108ad7d8232ab70f920b51d1f776634f0fdc1d50c351a2f3de9abf"
+      },
+      "syndication_channels": [
+        {
+          "ecosystem": "x-medium-bridge",
+          "direction": "bidirectional",
+          "protocol": "oauth1a-v2+medium-v1-rss",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "tiktok",
+          "direction": "outbound",
+          "protocol": "tiktok-content-posting-v2",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "blog-openie-dev",
+          "direction": "outbound",
+          "protocol": "yaml-manifest-v1",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "commons-agent-bus",
+          "direction": "bidirectional",
+          "protocol": "mcp+a2a+webmcp",
+          "status": "live"
+        }
+      ],
+      "source_sheet_url": "/sourcesheets/isa-agnostic-computing/"
+    },
+    {
+      "id": "rust-to-lean-six-kernel-extraction",
+      "short_title": "Zero-Axiom Rust-to-Lean & 6-Kernel Replay",
+      "title": "Closing the Specification-to-Binary Trust Gap: Zero-Axiom Rust-to-Lean Functional Extraction and Six-Kernel Proof Replay",
+      "category": "Reality Code Engine",
+      "narrator_name": "Alice",
+      "headline_metric": "7 Charon+Aeneas Rust MIR Proofs · 0 Opaque Axioms · 6/6 Independent Kernels",
+      "plain_bullets": [
+        "Instead of hand-writing a separate math model that might drift from real code, Inria Charon and Aeneas translate actual no-std Rust compiler intermediate code into Lean 4 with zero opaque axioms.",
+        "All seven extracted Rust kernels are machine-checked for total panic-freedom, integer overflow safety, and exact mathematical refinement alongside constructive counterexamples where bounds break.",
+        "Every proof term is replayed from scratch across six independent verifiers—Lean paranoid, lean4lean, nanoda, con-leche, con-ron, and Lean default—across more than 58,600 declarations."
+      ],
+      "primary_claim": "Closes the specification-to-MIR gap (Horizons H27 & H30) by mechanically extracting 7 #![no_std] Rust functions via Inria Charon + Aeneas (nightly-2026.11.23-2e3d448) into 5,598 B of pure Lean 4.36.0 (WaiosRingsVerify_Aeneas.lean, SHA-256 ee3c1d52...) with 0 opaque external axioms, 0 sorry, and 0 ofReduceBool, proving total panic-freedom and functional refinement (Kulisch K<=512, DSP48E2 dual-INT8 signed tmod/tdiv extraction, 6-channel RRNS encode & Hamming distance, FWHT2 butterfly, Antisym40 mirror, authority gate) paired with constructive tightness counterexamples (2^24+1=16,777,217, 9-tap -145,161<-131,072, +-1,890,071,541) and replayed across 6 independent kernels (Lean 4.36.0 paranoid, lean4lean, nanoda, con-leche --verified, con-ron --verified, Lean default; 58,647+ declarations, unmetered).",
+      "provenance_status": "Signed Provenance · Self-Checked",
+      "verification_url": "https://blog.openie.dev/verification/",
+      "glossary_url": "https://blog.openie.dev/glossary/",
+      "artifact_status": "Charon+Aeneas Extracted Lean (ee3c1d52...) + 7 Refinement Proofs + 20 Domain Theorems + 6-Kernel Replay Receipt",
+      "license_note": "Paper & summaries CC0-1.0; Rust crates & Lean 4.36.0 / Aeneas proof suite Apache-2.0; self-checked, not peer-reviewed.",
+      "public_repo_url": "https://github.com/openIE-dev/openie-research-experiments",
+      "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments",
+      "epistemic_tags": [
+        "T",
+        "M"
+      ],
+      "canonical_id": "blake3:tv:fac2882b3fc36caa713bd6c6ad1f5bf96cba980664559a4b37bdc048985b7af1",
+      "paper_url": "/papers/rust-to-lean-six-kernel-extraction/",
+      "pdf_url": "/pdfs/rust-to-lean-six-kernel-extraction.pdf",
+      "poster_url": "/media/tv/tiktok/rust-to-lean-six-kernel-extraction-tiktok.jpg",
+      "tv_url": "/tv/?study=rust-to-lean-six-kernel-extraction",
+      "energy_tier": "Formal Extraction & 6-Kernel Proof",
+      "energy_disclosure": "Signed Provenance · Self-Checked (Horizons H27 & H30, SHA-256 ee3c1d52...). Formal compiler extraction and 6-kernel proof replay are strictly unmetered (joules = null).",
+      "energy_cost_j": {
+        "evidence_class": "unmetered",
+        "joules": null,
+        "meter_or_formula": "Unmetered formal study (joules = null, board_metered = false). Inria Charon + Aeneas (nightly-2026.11.23-2e3d448) Rust MIR extraction into Lean 4.36.0, total Hoare-triple WP proofs (0 sorry, 0 opaque, 0 ofReduceBool, 0 trustCompiler), and exported kernel replay across 6 independent checkers (58,647-58,649 declarations).",
+        "board_metered": false
+      },
+      "short_vertical_9x16": {
+        "video_uri": "/media/tv/tiktok/rust-to-lean-six-kernel-extraction-tiktok.mp4",
+        "poster_uri": "/media/tv/tiktok/rust-to-lean-six-kernel-extraction-tiktok.jpg",
+        "vtt_uri": "/media/tv/tiktok/rust-to-lean-six-kernel-extraction-tiktok.vtt",
+        "resolution": "1080x1920",
+        "fps": 60,
+        "duration_s": 38.88,
+        "safe_zone_verified": true,
+        "sha256": "dc6e1bff234a6bd6f9fee215043e613ec66682dc9cd56a2c473bf9a505a54bbc"
+      },
+      "medium": {
+        "markdown_uri": "/syndication/medium/rust-to-lean-six-kernel-extraction.md",
+        "canonical_import_uri": "/syndication/medium/rust-to-lean-six-kernel-extraction/",
+        "medium_import_url": "https://blog.openie.dev/posts/rust-to-lean-six-kernel-extraction/",
+        "canonical_source_url": "https://blog.openie.dev/posts/rust-to-lean-six-kernel-extraction/",
+        "primary_paper_url": "https://research.openie.dev/papers/rust-to-lean-six-kernel-extraction/",
+        "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments",
+        "publication_slug": "open-interface-engineering",
+        "word_count": 943,
+        "reading_time_min": 5,
+        "license": "CC0-1.0",
+        "x_thread_backlink_slot": "{{X_THREAD_URL}}",
+        "subtitle": "How Inria Charon + Aeneas mechanically extracts #![no_std] Rust MIR into zero-axiom Lean 4.36.0 refinements—paired with constructive boundary counterexamples and 6-kernel independent proof replay.",
+        "tags": [
+          "formal-verification",
+          "lean4",
+          "rust",
+          "compilers",
+          "programming-languages"
+        ],
+        "resolved_x_thread_url": "https://x.com/search?q=blog.openie.dev%2Fposts%2Frust-to-lean-six-kernel-extraction&src=typed_query",
+        "blog_manifest_uri": "/syndication/blog-manifests/rust-to-lean-six-kernel-extraction.yaml",
+        "blog_manifest_blake3": "5e7189bc70239350332c9cc9668f59821c51bd0cb84343629ab194116f7ada95",
+        "content_blake3": "383b59e1a7119b3f3063263bc992b5e880e0850f024c79ab752828f34a6cce3d"
+      },
+      "x_thread": {
+        "bundle_uri": "/syndication/x/rust-to-lean-six-kernel-extraction.json",
+        "post_count": 5,
+        "max_weighted_chars": 246,
+        "post1_has_external_url": false,
+        "post1_has_native_video": true,
+        "content_blake3": "69c857f6f0a22543754882a10ea7ad9efecf42f56db59b5fb82a6e707d1048d5",
+        "posts": [
+          {
+            "position": 1,
+            "role": "hook_video_card",
+            "text": "Closing the Spec-to-Binary Gap: Zero-Axiom Rust-to-Lean & 6-Kernel Replay [T/M]\n\nInria Charon + Aeneas extracts 7 #![no_std] Rust MIR functions into 5,598 B pure Lean 4.36 with 0 opaque axioms, 0 sorry & 0 ofReduceBool!",
+            "weighted_chars": 219,
+            "raw_chars": 219,
+            "urls": [],
+            "in_reply_to_position": null,
+            "media": {
+              "video_uri": "/media/tv/tiktok/rust-to-lean-six-kernel-extraction-tiktok.mp4",
+              "fallback_video_uri": "/media/tv/films/rust-to-lean-six-kernel-extraction-15s.mp4",
+              "poster_uri": "/media/tv/tiktok/rust-to-lean-six-kernel-extraction-tiktok.jpg",
+              "vtt_uri": "/media/tv/tiktok/rust-to-lean-six-kernel-extraction-tiktok.vtt",
+              "aspect_ratio": "9:16",
+              "resolution": "1080x1920",
+              "fps": 60,
+              "media_category": "tweet_video"
+            }
+          },
+          {
+            "position": 2,
+            "role": "methods_and_sample_bounds",
+            "text": "1/2 Total Panic-Freedom + Non-Vacuous Tightness Counterexamples:\n- Proves DSP48E2 signed tmod/tdiv dual-INT8 unpack, Kulisch K<=512, RRNS-6, FWHT2, Antisym40 & Gate\n- Constructive boundary witnesses at 2^24+1=16,777,217 & 9-tap -145,161",
+            "weighted_chars": 236,
+            "raw_chars": 236,
+            "urls": [],
+            "in_reply_to_position": 1
+          },
+          {
+            "position": 3,
+            "role": "telemetry_and_scope_limits",
+            "text": "2/2 Six-Kernel Independent Replay (58,647+ Declarations):\n- Replayed across Lean 4.36 paranoid, lean4lean, nanoda (sorryAx barred), con-leche --verified, con-ron --verified & Lean default\n- LLVM lowering below MIR cross-checked by 11-ISA gauntlet",
+            "weighted_chars": 246,
+            "raw_chars": 246,
+            "urls": [],
+            "in_reply_to_position": 2
+          },
+          {
+            "position": 4,
+            "role": "signed_provenance_self_checked",
+            "text": "Signed Provenance · Self-Checked (human_in_gate=false; not peer-reviewed):\n- Telemetry: Formal extraction & proof replay strictly unmetered (joules = null)\n- Verification: https://blog.openie.dev/verification/\n- Glossary: https://blog.openie.dev/glossary/",
+            "weighted_chars": 231,
+            "raw_chars": 255,
+            "urls": [
+              "https://blog.openie.dev/verification/",
+              "https://blog.openie.dev/glossary/"
+            ],
+            "in_reply_to_position": 3
+          },
+          {
+            "position": 5,
+            "role": "canonical_blog_paper_and_replicate",
+            "text": "Read & replicate Study #38 (CC0-1.0):\n- Paper: https://research.openie.dev/papers/rust-to-lean-six-kernel-extraction/\n- Source Sheet: https://research.openie.dev/sourcesheets/rust-to-lean-six-kernel-extraction/\n- Observatory: https://research.openie.dev/living/rce-compile/",
+            "weighted_chars": 149,
+            "raw_chars": 273,
+            "urls": [
+              "https://research.openie.dev/papers/rust-to-lean-six-kernel-extraction/",
+              "https://research.openie.dev/sourcesheets/rust-to-lean-six-kernel-extraction/",
+              "https://research.openie.dev/living/rce-compile/"
+            ],
+            "in_reply_to_position": 4
+          }
+        ]
+      },
+      "tiktok": {
+        "bundle_uri": "/syndication/tiktok/rust-to-lean-six-kernel-extraction.json",
+        "video_uri": "/media/tv/tiktok/rust-to-lean-six-kernel-extraction-tiktok.mp4",
+        "poster_uri": "/media/tv/tiktok/rust-to-lean-six-kernel-extraction-tiktok.jpg",
+        "vtt_uri": "/media/tv/tiktok/rust-to-lean-six-kernel-extraction-tiktok.vtt",
+        "fallback_video_uri": "/media/tv/films/rust-to-lean-six-kernel-extraction-15s.mp4",
+        "pull_url": "https://research.openie.dev/media/tv/tiktok/rust-to-lean-six-kernel-extraction-tiktok.mp4",
+        "caption_utf16_chars": 1155,
+        "caption": "Zero-Axiom Rust-to-Lean & 6-Kernel Replay - 7 Charon+Aeneas Rust MIR Proofs · 0 Opaque Axioms · 6/6 Independent Kernels\n\n1) Instead of hand-writing a separate math model that might drift from real code, Inria Charon and Aeneas translate actual no-std Rust compiler intermediate code into Lean 4 with zero opaque axioms.\n2) All seven extracted Rust kernels are machine-checked for total panic-freedom, integer overflow safety, and exact mathematical refinement alongside constructive counterexamples where bounds break.\n3) Every proof term is replayed from scratch across six independent verifiers - Lean paranoid, lean4lean, nanoda, con-leche, con-ron, and Lean default - across more than 58,600 declarations.\n\nEnergy (Formal Extraction & 6-Kernel Proof): Signed Provenance · Self-Checked (Horizons H27 & H30, SHA-256 ee3c1d52...). Formal compiler extraction and 6-kernel proof replay are strictly unmetered (joules = null).\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai · Source sheet: https://research.openie.dev/sourcesheets/rust-to-lean-six-kernel-extraction/",
+        "api_v2_init_payload": {
+          "post_info": {
+            "title": "Zero-Axiom Rust-to-Lean & 6-Kernel Replay - 7 Charon+Aeneas Rust MIR Proofs · 0 Opaque Axioms · 6/6 Independent Kernels\n\n1) Instead of hand-writing a separate math model that might drift from real code, Inria Charon and Aeneas translate actual no-std Rust compiler intermediate code into Lean 4 with zero opaque axioms.\n2) All seven extracted Rust kernels are machine-checked for total panic-freedom, integer overflow safety, and exact mathematical refinement alongside constructive counterexamples where bounds break.\n3) Every proof term is replayed from scratch across six independent verifiers - Lean paranoid, lean4lean, nanoda, con-leche, con-ron, and Lean default - across more than 58,600 declarations.\n\nEnergy (Formal Extraction & 6-Kernel Proof): Signed Provenance · Self-Checked (Horizons H27 & H30, SHA-256 ee3c1d52...). Formal compiler extraction and 6-kernel proof replay are strictly unmetered (joules = null).\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai · Source sheet: https://research.openie.dev/sourcesheets/rust-to-lean-six-kernel-extraction/",
+            "privacy_level": "PUBLIC_TO_EVERYONE",
+            "disable_duet": false,
+            "disable_comment": false,
+            "disable_stitch": false,
+            "video_cover_timestamp_ms": 1500,
+            "is_aigc": true
+          },
+          "source_info": {
+            "source": "PULL_FROM_URL",
+            "video_url": "https://research.openie.dev/media/tv/tiktok/rust-to-lean-six-kernel-extraction-tiktok.mp4"
+          }
+        },
+        "privacy_level": "PUBLIC_TO_EVERYONE",
+        "is_aigc": true,
+        "content_blake3": "29f682f9e70c70b2a2e930f465763c5f462ba28d27dd72fd13d675814a192817"
+      },
+      "syndication_channels": [
+        {
+          "ecosystem": "x-medium-bridge",
+          "direction": "bidirectional",
+          "protocol": "oauth1a-v2+medium-v1-rss",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "tiktok",
+          "direction": "outbound",
+          "protocol": "tiktok-content-posting-v2",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "blog-openie-dev",
+          "direction": "outbound",
+          "protocol": "yaml-manifest-v1",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "commons-agent-bus",
+          "direction": "bidirectional",
+          "protocol": "mcp+a2a+webmcp",
+          "status": "live"
+        }
+      ],
+      "source_sheet_url": "/sourcesheets/rust-to-lean-six-kernel-extraction/"
+    },
+    {
       "id": "software-automation-pipelines",
       "short_title": "Software Automation: Goal First, Substrate Choice",
       "title": "Pipelines for Software Development & Maintenance Automation: Goal First, Substrate as Choice",
@@ -2283,7 +3488,7 @@
       "energy_disclosure": "Signed Provenance · Self-Checked (@ 258cbb11, @ 24536149, @ 8a05945). Jetson Thor TI INA3221 DC shunts (measured_j) and Zen 5 RAPL counters (reported_j) stay strictly orthogonal.",
       "energy_cost_j": {
         "evidence_class": "reported_j",
-        "joules": 7.49e-05,
+        "joules": 0.0000749,
         "meter_or_formula": "Kit #10 Scholar x JouleDB 74.90 uJ/distinction Linux RAPL reported_j (@ 8a05945) & Kit #8 Spec != Impl 1,223.7 uJ (45.22x Zen 5 RAPL cut @ d036b64); strictly orthogonal to Thor INA3221 0.1639 uJ gross / 9.17 nJ net G0 measured_j (@ 258cbb11)",
         "board_metered": false
       },
@@ -2484,7 +3689,7 @@
       "energy_disclosure": "Apple M5 Max IOReport & AMD Zen 5 RAPL counters (reported_j @ 8efcd0b0) kept strictly orthogonal to board shunts & estimates; MuJoCo 4.0.1 is simulation-in-the-loop, not robot bench watts.",
       "energy_cost_j": {
         "evidence_class": "reported_j",
-        "joules": 3.919e-05,
+        "joules": 0.00003919,
         "meter_or_formula": "Apple M5 Max Stage-0 canonical lookup 39.19 uJ (5,172x vs 202,714 uJ 3-stage check) & Zen 5 RAPL 107.44 uJ (6,036x vs 648,510 uJ); 4-node FedAvg 0.950 J M5 Max / 3.007 J Zen 5",
         "board_metered": false
       },
@@ -3104,7 +4309,7 @@
       "energy_disclosure": "AMD Kria KV260 whole-SOM VCC_SOM TI INA260 shunt (11.43 nJ/cycle, N=4 passes); 98 pJ seed delta inconclusive near 1.25 mA LSB.",
       "energy_cost_j": {
         "evidence_class": "measured_j",
-        "joules": 1.1428e-08,
+        "joules": 1.1428e-8,
         "meter_or_formula": "AMD Kria KV260 whole-SOM VCC_SOM TI INA260 halt-vs-run power-slope shunt (11,428 pJ/cycle, SE = 129 pJ, N = 4 passes at 25 MHz)",
         "board_metered": true
       },
@@ -3323,7 +4528,7 @@
       "energy_disclosure": "Apple M5 Max Darwin ri_energy_nj L3 counter on local Shape D & open-weight runs; cloud API watts unmetered.",
       "energy_cost_j": {
         "evidence_class": "reported_j",
-        "joules": 1.771e-06,
+        "joules": 0.000001771,
         "meter_or_formula": "Apple M5 Max Darwin proc_pid_rusage ri_energy_nj L3 warm DNULLMM1 mmap lookup counter (measured_j = null)",
         "board_metered": false
       },
@@ -4209,7 +5414,7 @@
       "energy_disclosure": "Jetson Thor TI INA3221/INA238 DC shunts (231.49x W31 & 393.15x W27 measured_j @ f40d642) kept strictly separate from 5-host reported_j, MCU cycles, and openXC7 RTL est_j.",
       "energy_cost_j": {
         "evidence_class": "measured_j",
-        "joules": 1.6256e-07,
+        "joules": 1.6256e-7,
         "meter_or_formula": "NVIDIA Jetson AGX Thor TI INA3221/INA238 DC shunts (162.56 nJ/op bit-sliced LUT6; 231.49x W31 & 393.15x W27 cascade cuts @ f40d642)",
         "board_metered": true
       },
@@ -5956,7 +7161,7 @@
       "energy_disclosure": "Apple M5 Max subprocess proc_pid_rusage ri_energy_nj L3 reported_j across 20,000 synthetic records (109/170 whole-chip L2 windows rejected for >5% drift).",
       "energy_cost_j": {
         "evidence_class": "reported_j",
-        "joules": 2.804e-07,
+        "joules": 2.804e-7,
         "meter_or_formula": "Apple M5 Max subprocess proc_pid_rusage ri_energy_nj L3 reported_j (280.4 nJ/rec fixed binary vs 2,212.1 nJ JSON & 27,679.2 nJ tiktoken; measured_j = null)",
         "board_metered": false
       },
@@ -7926,7 +9131,7 @@
       "energy_disclosure": "258-primitive analytical taxonomy anchored by KV260 whole-SOM INA260 shunt (11.43 nJ/cycle measured_j; 98 pJ seed delta inconclusive); jlandauer CLI private.",
       "energy_cost_j": {
         "evidence_class": "measured_j",
-        "joules": 1.1428e-08,
+        "joules": 1.1428e-8,
         "meter_or_formula": "AMD Kria KV260 whole-SOM VCC_SOM TI INA260 shunt anchor (11,428 pJ/cycle, SE = 129 pJ, measured_j; 257/258 portal cells are analytical/literature [M]/[S])",
         "board_metered": true
       },
@@ -8583,7 +9788,7 @@
       "energy_disclosure": "Unmetered 1.26M-cell taxonomy + M5 Max L3 reported_j (1.771 uJ) on a static 34-record DNULLMM1 mmap table; JouleDB core is BSL-1.1/private.",
       "energy_cost_j": {
         "evidence_class": "reported_j",
-        "joules": 1.771e-06,
+        "joules": 0.000001771,
         "meter_or_formula": "Apple M5 Max L3 ri_energy_nj reported_j (1.771 uJ) on 40,000 POSIX mmap probes over a 34-record DNULLMM1 store (not a general SQL DBMS; measured_j = null)",
         "board_metered": false
       },
@@ -8803,7 +10008,7 @@
       "energy_disclosure": "2^6 = 4^3 = 64 is a naming parallel only; separates Thor INA3221 measured_j (162.56 nJ/op), Cortex-M55 DWT cycles, and unprobed M.2 XC7A200T est_W/est_C.",
       "energy_cost_j": {
         "evidence_class": "measured_j",
-        "joules": 1.6256e-07,
+        "joules": 1.6256e-7,
         "meter_or_formula": "NVIDIA Jetson AGX Thor TI INA3221 VDD_CPU_SOC_MSS DC shunt (162.56 nJ/op bit-sliced LUT6, measured_j; XC7A200T 0.86 est_W / 55.2 est_C is unprobed est_j)",
         "board_metered": true
       },
@@ -8995,6 +10200,6 @@
       "source_sheet_url": "/sourcesheets/lut6-codon-nucleus/"
     }
   ],
-  "catalog_blake3": "41e9642c7579c2abe4536348aff711265e5b9582ce9568488aaff02ff1e1378f",
-  "source_sheets_wired": true
+  "source_sheets_wired": true,
+  "catalog_blake3": "f8c28f4c6460c372ba755495d95bafa3541f9becd4394daafb8f340db8b1e1a6"
 }

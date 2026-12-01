@@ -890,6 +890,9 @@ const EP_TO_STUDY_SLUG = {
   'ep18-form-jepa-constellation-270': 'rce-form-jepa',
   'ep19-ltcb-cm7-standards-sel4-h56': 'standards-spec-barrier',
   'ep20-software-automation-pipelines': 'software-automation-pipelines',
+  'ep21-liquid-silicon-and-post-posix-sls': 'liquid-silicon',
+  'ep22-numeric-reconciliation-and-eleven-isa-invariance': 'numeric-regime-reconciliation',
+  'ep23-sel4-hil-consensus-and-six-kernel-extraction': 'sel4-heterogeneous-hil-consensus',
 };
 
 const radioAssets = {};
@@ -1064,7 +1067,7 @@ const cuesStudiesCount = Object.values(studyAssets).filter((s) => s.cues_vtt_exi
 const mobileMp4StudiesCount = Object.values(studyAssets).filter((s) => s.mobile_mp4_exists).length;
 const totalSpeakersMillions = spokenLangs.reduce((s, l) => s + (l.speakers_millions || 0), 0);
 
-const generatedAt = '2026-11-29T21:30:00Z';
+const generatedAt = '2026-12-01T16:45:00Z';
 
 const coverageJson = {
   generated_at: generatedAt,
@@ -1842,6 +1845,73 @@ for (const st of tvStudies) {
   };
 
   fs.writeFileSync(path.join(ROOT, 'public/sourcesheets', `${slug}.json`), JSON.stringify(signedSheet, null, 2) + '\n');
+
+  const yamlEscape = (val) => JSON.stringify(String(val ?? ''));
+  const sheetYamlLines = [
+    `# OpenIE Planetary Blueprint v1.0 — Signed [G0-G12] Source Sheet (CC0-1.0)`,
+    `schema: ${yamlEscape(signedSheet.schema)}`,
+    `schema_version: ${yamlEscape(signedSheet.schema_version)}`,
+    `generated_at: ${yamlEscape(signedSheet.generated_at)}`,
+    `study_slug: ${yamlEscape(signedSheet.study_slug)}`,
+    `title: ${yamlEscape(signedSheet.title)}`,
+    `short_title: ${yamlEscape(signedSheet.short_title)}`,
+    `category: ${yamlEscape(signedSheet.category)}`,
+    `paper_url: ${yamlEscape(signedSheet.paper_url)}`,
+    `paper_path: ${yamlEscape(signedSheet.paper_path)}`,
+    `pdf_url: ${signedSheet.pdf_url ? yamlEscape(signedSheet.pdf_url) : 'null'}`,
+    `figures_url: ${signedSheet.figures_url ? yamlEscape(signedSheet.figures_url) : 'null'}`,
+    `openie_canonical_id: ${yamlEscape(signedSheet.openie_canonical_id)}`,
+    `zenodo_concept_doi: ${yamlEscape(signedSheet.zenodo_concept_doi)}`,
+    `provenance_status: ${yamlEscape(signedSheet.provenance_status)}`,
+    `review_status: ${yamlEscape(signedSheet.review_status)}`,
+    `licence: ${yamlEscape(signedSheet.licence)}`,
+    `metadata_licence: ${yamlEscape(signedSheet.metadata_licence)}`,
+    `manifest_signature:`,
+    `  algorithm: ${yamlEscape(signedSheet.manifest_signature.algorithm)}`,
+    `  blake3_hex: ${yamlEscape(signedSheet.manifest_signature.blake3_hex)}`,
+    `  ed25519_signature: ${yamlEscape(signedSheet.manifest_signature.ed25519_signature)}`,
+    `  public_key_ed25519_hex: ${yamlEscape(signedSheet.manifest_signature.public_key_ed25519_hex)}`,
+    `energy_accounting:`,
+    `  orthogonality_invariant: ${yamlEscape(signedSheet.energy_accounting.orthogonality_invariant)}`,
+    `  study_primary_evidence_class: ${yamlEscape(signedSheet.energy_accounting.study_primary_evidence_class)}`,
+    `  study_energy_tier_label: ${yamlEscape(signedSheet.energy_accounting.study_energy_tier_label)}`,
+    `  study_energy_disclosure: ${yamlEscape(signedSheet.energy_accounting.study_energy_disclosure)}`,
+    `gates:`,
+    ...signedSheet.gates.map((g) => [
+      `  - gate: ${yamlEscape(g.gate)}`,
+      `    name: ${yamlEscape(g.name)}`,
+      `    status: ${yamlEscape(g.status)}`,
+      `    check: ${yamlEscape(g.check)}`,
+    ].join('\n')),
+    `claims:`,
+    ...signedSheet.claims.map((c) => [
+      `  - claim_id: ${yamlEscape(c.claim_id)}`,
+      `    statement: ${yamlEscape(c.statement)}`,
+      `    paper_section: ${yamlEscape(c.paper_section)}`,
+      `    figure_or_table: ${yamlEscape(c.figure_or_table)}`,
+      `    evidence_class: ${yamlEscape(c.evidence_class)}`,
+      `    verification_artifact_url: ${yamlEscape(c.verification_artifact_url)}`,
+    ].join('\n')),
+    `variants_summary:`,
+    `  total_variants: ${signedSheet.variants_summary.total_variants}`,
+    `  voiced_variants: ${signedSheet.variants_summary.voiced_variants}`,
+    `  captioned_only_variants: ${signedSheet.variants_summary.captioned_only_variants}`,
+    `  voiced_15s_langs: ${signedSheet.variants_summary.voiced_15s_langs}`,
+    `  voiced_90s_langs: ${signedSheet.variants_summary.voiced_90s_langs}`,
+    `variants:`,
+    ...signedSheet.variants.map((v) => [
+      `  - variant_id: ${yamlEscape(v.variant_id)}`,
+      `    format: ${yamlEscape(v.format)}`,
+      `    length: ${yamlEscape(v.length)}`,
+      `    lang: ${yamlEscape(v.lang)}`,
+      `    modality: ${yamlEscape(v.modality)}`,
+      `    url: ${yamlEscape(v.url)}`,
+      `    energy_class: ${yamlEscape(v.energy_class)}`,
+      `    blake3_hex: ${yamlEscape(v.blake3_hex)}`,
+      `    ed25519_signature: ${yamlEscape(v.ed25519_signature)}`,
+    ].join('\n')),
+  ];
+  fs.writeFileSync(path.join(ROOT, 'public/sourcesheets', `${slug}.yaml`), sheetYamlLines.join('\n') + '\n');
 
   sourcesheetsSummary.push({
     study_slug: slug,

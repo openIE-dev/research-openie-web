@@ -1,0 +1,429 @@
+{
+  "id": "ep23-sel4-hil-consensus-and-six-kernel-extraction",
+  "number": 23,
+  "title": "Ep 23 · Zero-Write 37-PD seL4 Edge Consensus & Six-Kernel Rust-to-Lean Replay",
+  "subtitle": "Elena, Sean, Claire, and Tariq audit Horizon H62 (37-PD + 3-VM seL4, 6-engine QCM6490 lockstep, Alif E7 tri-epoch AES-128 + dual Ethos-U55 + IEEE 1588 PTP, 144 Lean theorems) and Horizons H27/H30 (zero-axiom Charon + Aeneas Rust MIR extraction & 6-kernel replay)",
+  "summary": "Elena, Sean, Claire, and Tariq audit OpenIE Studies #36 (/papers/sel4-heterogeneous-hil-consensus/) and #38 (/papers/rust-to-lean-six-kernel-extraction/): how Horizon H62 orchestrates 37 protection domains and 3 Stage-2 virtual machines under seL4 Microkit 2.1.0 (3,831 static CapDL objects, 22 zero-write passive MCS gates, 12/12 cold reboots, 128 uJ Cinder energy conserved) across physical Qualcomm QCM6490 six-engine lockstep (Cortex-A55, Cortex-A78, Hexagon v68 HVX, QNN v2.42 .dlc CPU+HTP, and Adreno 643 SPIR-V 1.6 OpSUDotAccSat via +128 algebraic bias cancellation over 1,397 B 0-hop X25519 + Ascon-AEAD128 UDP) and physical Alif Ensemble E7 tri-epoch SE-RTSS OSPI0 AES-128 XIP key rotation + simultaneous dual Ethos-U55-256 || Ethos-U55-128 7-stage Vela inference (432 HE cycles, 0% CPU fallback) + 9 x 142 B IEEE 1588-2008 hardware PTP frames, crossing Centennial Quad-Stack Theorem #100 (103 Quad-Stack / 144 total Lean 4.36.0 theorems); and how Horizons H27/H30 close the specification-to-MIR gap via Inria Charon + Aeneas zero-axiom extraction of 7 #![no_std] Rust kernels, paired constructive tightness counterexamples, and independent replay across 6 Lean proof checkers.",
+  "studies": [
+    "sel4-heterogeneous-hil-consensus",
+    "rust-to-lean-six-kernel-extraction",
+    "standards-spec-barrier",
+    "rce"
+  ],
+  "topic_tags": [
+    "sel4-heterogeneous-hil-consensus",
+    "qcm6490-six-engine-lockstep",
+    "alif-e7-dual-ethos-u55-ptp",
+    "centennial-lean-theorem-100",
+    "rust-to-lean-six-kernel-extraction",
+    "charon-aeneas-mir",
+    "six-kernel-proof-replay"
+  ],
+  "panel": [
+    "Elena",
+    "Sean",
+    "Tariq",
+    "Claire"
+  ],
+  "panel_profiles": [
+    {
+      "name": "Elena",
+      "group": "host",
+      "title": "Science Journalist · Hispanic/Spanish English",
+      "voice_id": "uR6zbwkKmeecuupKV18k",
+      "fallback_voice": "en-US-AvaMultilingualNeural",
+      "color": "#00D4AA",
+      "pan": [
+        0.98,
+        0.98
+      ]
+    },
+    {
+      "name": "Sean",
+      "group": "skeptic",
+      "title": "Auditor & Skeptic · Irish English",
+      "voice_id": "tRqj2rLkZmeP61CMmIX4",
+      "fallback_voice": "en-IE-ConnorNeural",
+      "color": "#FBBF24",
+      "pan": [
+        1.04,
+        0.9
+      ]
+    },
+    {
+      "name": "Tariq",
+      "group": "specialist",
+      "title": "Telemetry & Physics Specialist · Middle Eastern English",
+      "voice_id": "EzoxNTKsg4JNN7wxAgut",
+      "fallback_voice": "en-GB-ThomasNeural",
+      "color": "#C084FC",
+      "pan": [
+        0.9,
+        1.04
+      ]
+    },
+    {
+      "name": "Claire",
+      "group": "specialist",
+      "title": "Formal Verification & Silicon Architect · British English",
+      "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+      "fallback_voice": "en-GB-SoniaNeural",
+      "color": "#60A5FA",
+      "pan": [
+        0.9,
+        1.04
+      ]
+    }
+  ],
+  "tts_engines": [
+    "eleven_v4"
+  ],
+  "published_utc": "2026-12-01T16:00:00Z",
+  "duration_sec": 655.9,
+  "duration_human": "10:56",
+  "byte_length": 10857814,
+  "opus_url": "/media/radio/opus/ep23-sel4-hil-consensus-and-six-kernel-extraction.opus",
+  "opus_byte_length": 1988699,
+  "audio_url": "/media/radio/ep23-sel4-hil-consensus-and-six-kernel-extraction.m4a",
+  "captions_url": "/media/radio/captions/ep23-sel4-hil-consensus-and-six-kernel-extraction.vtt",
+  "transcript_url": "/media/radio/transcripts/ep23-sel4-hil-consensus-and-six-kernel-extraction.json",
+  "turn_count": 18,
+  "card_count": 8,
+  "ai_disclosure": "AI Persona Disclosure: All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists (Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices (with multicultural neural fallback) and grounded strictly in verified Open Interface Engineering artifacts, deterministic pilot receipts, and live open-access literature feeds.",
+  "commons_citation_url": "https://scholar.askdavidc.ai/?q=ep23-sel4-hil-consensus-and-six-kernel-extraction",
+  "canonical_id": "art:radio:ep23-sel4-hil-consensus-and-six-kernel-extraction:d4153c5c8560dbcf",
+  "wai_envelope_url": "/media/radio/wai/ep23-sel4-hil-consensus-and-six-kernel-extraction.wai",
+  "wai_content_blake3": "d0944076a1adf7549351e5423632cc227e66d91d8c185cfd708369a91601bc18",
+  "wai_sha256": "7280c4a0c32b37625e1083666f0297272f2535e106b6b5cc8ff7ef5484bf7807",
+  "wai_byte_length": 8219,
+  "personas": {
+    "Elena": {
+      "name": "Elena",
+      "group": "host",
+      "title": "Science Journalist · Hispanic/Spanish English",
+      "voice_id": "uR6zbwkKmeecuupKV18k",
+      "fallback_voice": "en-US-AvaMultilingualNeural",
+      "color": "#00D4AA",
+      "pan": [
+        0.98,
+        0.98
+      ]
+    },
+    "Sean": {
+      "name": "Sean",
+      "group": "skeptic",
+      "title": "Auditor & Skeptic · Irish English",
+      "voice_id": "tRqj2rLkZmeP61CMmIX4",
+      "fallback_voice": "en-IE-ConnorNeural",
+      "color": "#FBBF24",
+      "pan": [
+        1.04,
+        0.9
+      ]
+    },
+    "Tariq": {
+      "name": "Tariq",
+      "group": "specialist",
+      "title": "Telemetry & Physics Specialist · Middle Eastern English",
+      "voice_id": "EzoxNTKsg4JNN7wxAgut",
+      "fallback_voice": "en-GB-ThomasNeural",
+      "color": "#C084FC",
+      "pan": [
+        0.9,
+        1.04
+      ]
+    },
+    "Claire": {
+      "name": "Claire",
+      "group": "specialist",
+      "title": "Formal Verification & Silicon Architect · British English",
+      "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+      "fallback_voice": "en-GB-SoniaNeural",
+      "color": "#60A5FA",
+      "pan": [
+        0.9,
+        1.04
+      ]
+    }
+  },
+  "turns": [
+    {
+      "turn_index": 0,
+      "speaker": "Elena",
+      "role": "Science Journalist · Hispanic/Spanish English",
+      "group": "host",
+      "color": "#00D4AA",
+      "start_sec": 1.87,
+      "end_sec": 34.185,
+      "text": "Welcome to Episode twenty-three of OpenIE Research Radio! I am Elena, joined by Sean—our Irish verification skeptic—Claire on formal verification and seL4 capability architecture, and Tariq on embedded silicon and precision timing. Today we close the loop from physical edge microcontrollers and 37-domain hypervisors all the way up to mechanical Rust-to-Lean compiler extraction and six-kernel proof replay in Studies thirty-six and thirty-eight! Sean, set the stakes for us."
+    },
+    {
+      "turn_index": 1,
+      "speaker": "Sean",
+      "role": "Auditor & Skeptic · Irish English",
+      "group": "skeptic",
+      "color": "#FBBF24",
+      "start_sec": 34.445,
+      "end_sec": 67.745,
+      "text": "Gladly, Elena! Anyone can claim 'high assurance' on a slide deck, but two hard questions always trip up real cyber-physical systems. First, on heterogeneous edge chips where CPUs, DSPs, GPUs, and neural accelerators share a board, how do you verify consensus without letting a buggy monitor corrupt shared memory—or stalling over fragmented Wi-Fi packets? Second, when you wave Lean theorems around, how do we know your Lean file matches the actual Rust code that compiles, rather than a hand-tidied toy model?"
+    },
+    {
+      "turn_index": 2,
+      "speaker": "Tariq",
+      "role": "Telemetry & Physics Specialist · Middle Eastern English",
+      "group": "specialist",
+      "color": "#C084FC",
+      "start_sec": 68.105,
+      "end_sec": 109.626,
+      "text": "Let us tackle physical edge consensus first in Study thirty-six—Horizon H62! Under seL4 Microkit 2.1.0, our system manifest statically allocates 3,831 CapDL capability objects across 37 protection domains and three Stage-2 virtual machines, passing 12 out of 12 cold reboots and 336 out of 336 consensus rounds. Twenty-two of those protection domains are passive MCS verification gates configured with perms equals read-only: zero writable shared memory mappings, so the referees contribute zero microjoules of arena mutation overhead and physically cannot corrupt state!"
+    },
+    {
+      "turn_index": 3,
+      "speaker": "Sean",
+      "role": "Auditor & Skeptic · Irish English",
+      "group": "skeptic",
+      "color": "#FBBF24",
+      "start_sec": 109.886,
+      "end_sec": 142.494,
+      "text": "Now look inside the Qualcomm QCM6490 SoC on Particle Tachyon, Tariq! You run Cortex-A55, Cortex-A78, Hexagon v68 HVX 128-byte vectors, a persistent QAIRT v2.42 dot-dlc neural container across QNN CPU and HTP backends, AND an Adreno 643 Vulkan compute shader. Adreno's hardware dot instruction multiplies signed weights by unsigned activations—how did all six engines hit zero-bit drift?"
+    },
+    {
+      "turn_index": 4,
+      "speaker": "Claire",
+      "role": "Formal Verification & Silicon Architect · British English",
+      "group": "specialist",
+      "color": "#60A5FA",
+      "start_sec": 142.854,
+      "end_sec": 199.51,
+      "text": "That is Centennial Quad-Stack Theorem number 100 in Lean 4.36! Adreno 643 lowers SPIR-V 1.6 opcode 4455—OpSUDotAccSat—into a native four-way signed-weight by unsigned-activation dot-accumulate instruction in 131.8 microseconds. Given signed Stage-5 activations a_k in minus 128 to plus 127, we shift u_k equals a_k plus 128 into 0 to 255 and initialize the integer accumulator minus 128 times the four-weight sum. Algebraically over integers, those two bias terms cancel to the exact bit—so all six QCM6490 engines lock onto WAIOSDOT 0x83e67ea5 with qflags equals 0xFFFF at two watts on the USB-C PMIC!"
+    },
+    {
+      "turn_index": 5,
+      "speaker": "Tariq",
+      "role": "Telemetry & Physics Specialist · Middle Eastern English",
+      "group": "specialist",
+      "color": "#C084FC",
+      "start_sec": 199.87,
+      "end_sec": 237.731,
+      "text": "And look at how those five 128-byte capsules cross the network: we rotate to an Epoch-3 X25519 key paired with NIST SP 800-232 Ascon-AEAD128, keeping the entire authenticated UDP datagram at 1,397 bytes—strictly below the 1,472-byte IPv4 Wi-Fi MTU! Across all five fleet initiators and live seL4 hardware-in-the-loop at 89.3 milliseconds round-trip, rx_ttl arrives at 64 with zero relay hops and zero IP fragmentation stalls!"
+    },
+    {
+      "turn_index": 6,
+      "speaker": "Elena",
+      "role": "Science Journalist · Hispanic/Spanish English",
+      "group": "host",
+      "color": "#00D4AA",
+      "start_sec": 238.091,
+      "end_sec": 254.961,
+      "text": "Now take us across the raw Layer-2 Ethernet bridge to the physical Alif Ensemble E7 microcontroller board! Tariq, what happens across OSPI0 flash, the two Ethos-U55 neural processing units, and IEEE 1588 precision time?"
+    },
+    {
+      "turn_index": 7,
+      "speaker": "Tariq",
+      "role": "Telemetry & Physics Specialist · Middle Eastern English",
+      "group": "specialist",
+      "color": "#C084FC",
+      "start_sec": 255.321,
+      "end_sec": 307.51,
+      "text": "On physical Alif Ensemble E7 Rev B4 silicon, the M55 high-performance core negotiates with the SE-RTSS secure enclave over MHU0 to rotate three distinct 128-bit hardware AES keys across OSPI0 execute-in-place flash slots! Then it fires both neural accelerators—Ethos-U55-256 on SRAM0 and Ethos-U55-128 on SRAM1—concurrently in parallel, completing in 432 high-efficiency cycles and executing all seven Arm Vela stages across 22 operators with zero percent CPU fallback! Simultaneously, the Synopsys DWMAC controller captures 282 hardware IEEE 1588-2008 nanosecond TX timestamps across nine 142-byte Layer-2 frames!"
+    },
+    {
+      "turn_index": 8,
+      "speaker": "Sean",
+      "role": "Auditor & Skeptic · Irish English",
+      "group": "skeptic",
+      "color": "#FBBF24",
+      "start_sec": 307.77,
+      "end_sec": 330.803,
+      "text": "Let me check one subtle detail in Horizon H62 before we jump to Study thirty-eight: in Slot N fixed-point closure, you report Q8 distance equals zero while Q12 sub-distance equals 512. Why keep Q12 non-zero—and do you ever mix the QCM6490 2-watt PMIC reading with the 128-microjoule seL4 Cinder ledger?"
+    },
+    {
+      "turn_index": 9,
+      "speaker": "Claire",
+      "role": "Formal Verification & Silicon Architect · British English",
+      "group": "specialist",
+      "color": "#60A5FA",
+      "start_sec": 331.163,
+      "end_sec": 360.85,
+      "text": "Never mixed! QCM6490 USB-C PMIC milliwatts and seL4 Cinder microjoules—112 plus 11 plus 1 plus 4 equals 128 microjoules across the 37 domains—live on strictly separate rows. And keeping Q12 sub-distance at 512 while coarse Q8 drift closes to zero means consensus gates agree on the observable lattice without erasing fine-grain provenance digests needed for O(1) epoch rollback!"
+    },
+    {
+      "turn_index": 10,
+      "speaker": "Elena",
+      "role": "Science Journalist · Hispanic/Spanish English",
+      "group": "host",
+      "color": "#00D4AA",
+      "start_sec": 361.21,
+      "end_sec": 384.055,
+      "text": "Now Sean's second big question brings us straight into Study thirty-eight: Closing the Specification-to-Binary Trust Gap! Claire, Horizon H62 reached 103 Quad-Stack and 144 total choice-free Lean 4.36 theorems—how do Horizons H27 and H30 guarantee our Lean theorems aren't disconnected from actual Rust compiler code?"
+    },
+    {
+      "turn_index": 11,
+      "speaker": "Claire",
+      "role": "Formal Verification & Silicon Architect · British English",
+      "group": "specialist",
+      "color": "#60A5FA",
+      "start_sec": 384.415,
+      "end_sec": 417.972,
+      "text": "By taking hand-translation out of the loop! Using Inria's Charon and Aeneas toolchain—release nightly-2026.11.23—we extract the rustc mid-level intermediate representation, or MIR, of seven production no-std Rust functions directly into 5,598 bytes of pure functional Lean 4 in WaiosRingsVerify_Aeneas dot lean, SHA-256 ee3c1d52, with zero opaque external axioms, zero sorry, zero ofReduceBool, and zero trustCompiler!"
+    },
+    {
+      "turn_index": 12,
+      "speaker": "Sean",
+      "role": "Auditor & Skeptic · Irish English",
+      "group": "skeptic",
+      "color": "#FBBF24",
+      "start_sec": 418.232,
+      "end_sec": 426.77,
+      "text": "Give me a concrete example where Rust MIR catches a bug that a naive paper proof would miss—and how do you prove your preconditions aren't accidentally vacuous?"
+    },
+    {
+      "turn_index": 13,
+      "speaker": "Claire",
+      "role": "Formal Verification & Silicon Architect · British English",
+      "group": "specialist",
+      "color": "#60A5FA",
+      "start_sec": 427.13,
+      "end_sec": 501.963,
+      "text": "Look at Refinement Theorem 2: dsp48e2_pack_and_extract_dual_i8! Packing two signed INT8 weights into one 48-bit Xilinx DSP48E2 accumulator uses a borrow-compensated plus-131,072 shift followed by Rust's signed truncating remainder and division at 262,144—which behaves differently on negative dividends than Euclidean math modulo! Aeneas exposes every single i32 cast and signed tmod branch, and we prove zero panic, zero overflow, and zero inter-lane crosstalk across minus 127 to plus 127. Then, to rule out vacuity, we prove constructive failure witnesses right on the cliff edge: a ninth DSP48E2 tap hits minus 145,161 and corrupts the upper lane, 2 to the 24 plus 1 equals 16,777,217 rounds in binary32, and plus-or-minus 1,890,071,541 breaks single-fault 6-channel RRNS uniqueness!"
+    },
+    {
+      "turn_index": 14,
+      "speaker": "Tariq",
+      "role": "Telemetry & Physics Specialist · Middle Eastern English",
+      "group": "specialist",
+      "color": "#C084FC",
+      "start_sec": 502.323,
+      "end_sec": 542.699,
+      "text": "And finally, what if Lean's own default kernel had an implementation bug? We export the complete declaration environment—over 58,647 declarations—and replay every proof from scratch across six independent verifiers inside networkless sandboxes: Lean 4.36 paranoid, lean4lean written in Lean, nanoda written in Rust with sorryAx barred, con-leche verified, con-ron verified, and Lean default! Meanwhile, what sits below Rust MIR—LLVM machine-code emission—is explicitly disclosed as outside Aeneas and empirically cross-checked by our eleven-ISA binary gauntlet, with formal proof energy strictly labeled unmetered!"
+    },
+    {
+      "turn_index": 15,
+      "speaker": "Sean",
+      "role": "Auditor & Skeptic · Irish English",
+      "group": "skeptic",
+      "color": "#FBBF24",
+      "start_sec": 542.959,
+      "end_sec": 559.585,
+      "text": "Before we sign off, Claire—walk me through the other five extracted Rust functions in WaiosRingsVerify_Spec dot lean besides Kulisch K-at-most-512 and DSP48E2 dual-INT8 packing! Were any of them hiding tricky integer boundary conditions?"
+    },
+    {
+      "turn_index": 16,
+      "speaker": "Claire",
+      "role": "Formal Verification & Silicon Architect · British English",
+      "group": "specialist",
+      "color": "#60A5FA",
+      "start_sec": 559.945,
+      "end_sec": 614.718,
+      "text": "Every single one had concrete machine-integer obligations! Function three, rrns_encode_6, encodes any 32-bit unsigned integer across six pairwise-coprime byte moduli—251, 253, 255, 256, 241, and 247—while function four, rrns_hamming_dist_6, proves zero u8 overflow up to distance 6 and exact metric identity. Function five, fwht2_butterfly_pair, proves i32 overflow-freedom on minus one million to plus one million with exact Sylvester energy scaling, function six proves Antisym40 ternary mirror involution summing to 80 without u8 underflow, and function seven proves soundness and completeness of the waiOS cryptographic authority gate!"
+    },
+    {
+      "turn_index": 17,
+      "speaker": "Elena",
+      "role": "Science Journalist · Hispanic/Spanish English",
+      "group": "host",
+      "color": "#00D4AA",
+      "start_sec": 615.078,
+      "end_sec": 653.797,
+      "text": "Thirty-seven seL4 domains with twenty-two read-only consensus gates, six-engine QCM6490 lockstep, tri-epoch encrypted dual Ethos-U55 NPUs with hardware IEEE 1588 precision time, zero-axiom Rust MIR extraction via Charon and Aeneas, constructive boundary counterexamples, and six-kernel independent replay! Explore Studies thirty-six and thirty-eight, check every G0-to-G12 source sheet, and grab this episode's signed WAI1 envelope at research.openie.dev/radio under Signed Provenance, Self-Checked!"
+    }
+  ],
+  "cards": [
+    {
+      "id": "ep23-sel4-hil-consensus-and-six-kernel-extraction-card-00-0",
+      "at_sec": 2.67,
+      "end_sec": 34.185,
+      "turn_index": 0,
+      "speaker": "Elena",
+      "kind": "study",
+      "badge": "STUDIES #36 & #38",
+      "title": "37-PD seL4 Edge HIL + Zero-Axiom Rust-to-Lean 6-Kernel",
+      "detail": "6-engine QCM6490 + dual Ethos-U55 PTP consensus under seL4 meets Charon+Aeneas Rust MIR extraction & 6-checker replay.",
+      "href": "/papers/sel4-heterogeneous-hil-consensus/"
+    },
+    {
+      "id": "ep23-sel4-hil-consensus-and-six-kernel-extraction-card-02-0",
+      "at_sec": 68.905,
+      "end_sec": 109.626,
+      "turn_index": 2,
+      "speaker": "Tariq",
+      "kind": "receipt",
+      "badge": "37-PD seL4 HIL",
+      "title": "12/12 Cold Reboots · 22 Zero-Write Gates · 128 µJ Conserved",
+      "detail": "3,831 static CapDL objects, 46.2 us MCS microkit_ppcall, and 112 + 11 + 1 + 4 = 128 uJ exact Cinder conservation.",
+      "href": "/papers/sel4-heterogeneous-hil-consensus/#sel4-topology"
+    },
+    {
+      "id": "ep23-sel4-hil-consensus-and-six-kernel-extraction-card-04-0",
+      "at_sec": 143.654,
+      "end_sec": 199.51,
+      "turn_index": 4,
+      "speaker": "Claire",
+      "kind": "receipt",
+      "badge": "THEOREM #100",
+      "title": "6-Engine QCM6490 Lockstep via OpSUDotAccSat +128 Bias Cancel",
+      "detail": "Cortex-A55 + A78 + Hexagon HVX + QNN v2.42 .dlc + Adreno 643 (131.8 us) converge with 0-bit drift inside 1,397 B X25519-Ascon UDP.",
+      "href": "/papers/sel4-heterogeneous-hil-consensus/#qcm6490"
+    },
+    {
+      "id": "ep23-sel4-hil-consensus-and-six-kernel-extraction-card-07-0",
+      "at_sec": 256.121,
+      "end_sec": 307.51,
+      "turn_index": 7,
+      "speaker": "Tariq",
+      "kind": "receipt",
+      "badge": "DUAL ETHOS-U55",
+      "title": "Alif DK-E7 Tri-Epoch OSPI0 AES-128 + Concurrent NPU + PTP",
+      "detail": "U55-256 || U55-128 parallel (432 cyc, 22 Vela ops, 0% CPU fallback) + Synopsys DWMAC IEEE 1588 PTP (dt = 155,560 ns).",
+      "href": "/papers/sel4-heterogeneous-hil-consensus/#alif-e7"
+    },
+    {
+      "id": "ep23-sel4-hil-consensus-and-six-kernel-extraction-card-08-0",
+      "at_sec": 308.57,
+      "end_sec": 330.803,
+      "turn_index": 8,
+      "speaker": "Sean",
+      "kind": "falsifier",
+      "badge": "Q8 VS Q12 SCOPE",
+      "title": "Coarse Q8 Consensus (0) vs Fine Q12 Rollback Provenance (512)",
+      "detail": "Slot N rounds mode k=7 to reach Q8 agreement while preserving distinct Q12 CRCs for O(1) rollback; PMIC and Cinder uJ stay separate.",
+      "href": "/papers/sel4-heterogeneous-hil-consensus/#slot-n"
+    },
+    {
+      "id": "ep23-sel4-hil-consensus-and-six-kernel-extraction-card-11-0",
+      "at_sec": 385.215,
+      "end_sec": 417.972,
+      "turn_index": 11,
+      "speaker": "Claire",
+      "kind": "study",
+      "badge": "CHARON + AENEAS",
+      "title": "Zero-Axiom Rust MIR Extraction (/papers/rust-to-lean-six-kernel-extraction/)",
+      "detail": "7 #![no_std] Rust functions mechanically lowered to 5,598 B Lean 4.36 (SHA-256 ee3c1d52...) with 0 opaque axioms & 0 sorry.",
+      "href": "/papers/rust-to-lean-six-kernel-extraction/"
+    },
+    {
+      "id": "ep23-sel4-hil-consensus-and-six-kernel-extraction-card-12-0",
+      "at_sec": 419.032,
+      "end_sec": 426.77,
+      "turn_index": 12,
+      "speaker": "Sean",
+      "kind": "falsifier",
+      "badge": "TIGHTNESS PROOFS",
+      "title": "Non-Vacuity via Constructive Failure Witnesses",
+      "detail": "Proves 2^24+1=16,777,217 rounds in binary32, 9-tap DSP48E2 overflows -131,072 at -145,161, and +-1,890,071,541 breaks RRNS radius 1.",
+      "href": "/papers/rust-to-lean-six-kernel-extraction/#tightness"
+    },
+    {
+      "id": "ep23-sel4-hil-consensus-and-six-kernel-extraction-card-14-0",
+      "at_sec": 503.123,
+      "end_sec": 542.699,
+      "turn_index": 14,
+      "speaker": "Tariq",
+      "kind": "receipt",
+      "badge": "6/6 KERNELS PASS",
+      "title": "Six-Kernel Replay Across 58,647+ Declarations (Unmetered)",
+      "detail": "Lean 4.36 paranoid, lean4lean, nanoda, con-leche --verified, con-ron --verified, and Lean default; LLVM backend boundary disclosed.",
+      "href": "/sourcesheets/rust-to-lean-six-kernel-extraction/"
+    }
+  ]
+}

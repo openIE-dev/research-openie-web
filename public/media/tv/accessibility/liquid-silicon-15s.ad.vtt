@@ -1,0 +1,26 @@
+WEBVTT
+NOTE OpenIE Research TV v1.0 Accessibility — liquid-silicon (Extended Audio Description + Ranked Non-Speech Cues)
+
+1
+00:00:00.220 --> 00:00:13.003
+[key chime: four GPU vendor nodes lock onto shared on-chip SRAM ring] <v Audio Description>Visual scene one: Card one glows amber beside four GPU nodes from Apple, AMD, NVIDIA, and Qualcomm converging through a nine-layer butterfly lattice onto digest 75c803d6.
+
+2
+00:00:13.343 --> 00:00:25.666
+<v Narrator>First, four rival graphics chips from Apple, AMD, NVIDIA, and Qualcomm run one fused on-chip memory kernel and seal the exact same cryptographic digest at up to 46.29 times higher speed.
+
+3
+00:00:26.046 --> 00:00:38.952
+[low pulse: liquid stream crystallizes into emerald Mill-Core block at 42.1× Thor shunt cut] <v Audio Description>Visual scene two: Card two turns cyan as a flowing tensor stream solidifies into a compact lookup Mill Core labeled 53.0 times M3 Ultra speed and 42.1 times lower Thor shunt energy.
+
+4
+00:00:39.292 --> 00:00:51.779
+<v Narrator>Second, repeated workload patterns solidify live into compact lookup mill cores that run 53.0 times faster on Apple M3 Ultra and cut Jetson Thor circuit-board shunt energy 42.1 times.
+
+5
+00:00:52.159 --> 00:01:03.107
+[lock tone: K=4 causal branch commits in 3.45 µs as unused seL4 pages scrub to zero] <v Audio Description>Visual scene three: Card three locks in emerald as four pre-staged causal branches resolve in 3.45 microseconds while unchosen bare-metal seL4 frames zeroize.
+
+6
+00:01:03.447 --> 00:01:14.601
+<v Narrator>Third, pre-staging four likely next branches commits matching arrivals in 3.45 to 4.61 microseconds while bare-metal hypervisor domains revoke unused memory to all zeros.

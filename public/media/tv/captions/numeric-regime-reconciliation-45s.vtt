@@ -1,0 +1,50 @@
+WEBVTT
+NOTE OpenIE Research TV v3.4 — numeric-regime-reconciliation (45s) Narrator Ananya
+
+1
+00:00:00.300 --> 00:00:07.398
+First, neither integer-only nor float-only dogma holds everywhere: sub-bit lookup tables win
+
+2
+00:00:07.398 --> 00:00:12.798
+1.18 times on Jetson Thor shunt energy when weights spill cache, while
+
+3
+00:00:12.798 --> 00:00:18.739
+pinned floating-point units win 1.66 to 4.75 times when cache-hot or batched.
+
+4
+00:00:19.159 --> 00:00:27.451
+Second, auditing our own earlier mainframe test showed a 2020 emulator bug—not IEEE-754 decimals—caused drift,
+
+5
+00:00:27.451 --> 00:00:34.538
+and vertical pairwise trees keep native floating-point bit-identical across ten architectures.
+
+6
+00:00:34.958 --> 00:00:42.122
+Third, bounding systolic tiles to 512 taps stays exact inside 24-bit float mantissas,
+
+7
+00:00:42.122 --> 00:00:52.405
+while a 4,352-bit Kulisch superaccumulator sums energy across 616 orders of magnitude without negative-joule cancellation.
+
+8
+00:00:52.825 --> 00:00:59.409
+Fixed-point Q24 flushes all 256 small AdamW gradient moments to zero,
+
+9
+00:00:59.409 --> 00:01:08.760
+whereas IEEE-754 floats preserve 616 decades of scale using compact 24-by-24 hardware multipliers.
+
+10
+00:01:09.180 --> 00:01:14.368
+On Jetson Thor TI INA238 shunts, LUT6 wins 1.18 times at
+
+11
+00:01:14.368 --> 00:01:20.482
+Batch 1 when 1.05 megabytes spills 1-megabyte L2, while pinned f32
+
+12
+00:01:20.482 --> 00:01:27.801
+wins 1.66 times at Batch 64 and Kulisch ledgers eliminate negative-joule drift.

@@ -1,0 +1,45 @@
+{
+  "schema": "openie.tiktok_post_bundle.v2",
+  "study_id": "post-posix-single-level-store",
+  "canonical_id": "blake3:tv:cbdad2154ff4df9e118dfdac991f810af85599ebabc29be13181fa92c44c4145",
+  "provenance_status": "Signed Provenance · Self-Checked",
+  "verification_url": "https://blog.openie.dev/verification/",
+  "glossary_url": "https://blog.openie.dev/glossary/",
+  "canonical_blog_url": "https://blog.openie.dev/posts/post-posix-single-level-store/",
+  "canonical_paper_url": "https://research.openie.dev/papers/post-posix-single-level-store/",
+  "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments",
+  "source_sheet_url": "https://research.openie.dev/sourcesheets/post-posix-single-level-store/",
+  "license": "CC0-1.0",
+  "short_vertical_9x16": {
+    "video_uri": "/media/tv/tiktok/post-posix-single-level-store-tiktok.mp4",
+    "poster_uri": "/media/tv/tiktok/post-posix-single-level-store-tiktok.jpg",
+    "vtt_uri": "/media/tv/tiktok/post-posix-single-level-store-tiktok.vtt",
+    "resolution": "1080x1920",
+    "fps": 60,
+    "duration_s": 40.28,
+    "safe_zone_verified": true,
+    "sha256": "da47e3ab59cba4b01e6b38ee0f3a78799e004d2da3b256b6363fb6752ca0e07d"
+  },
+  "caption_utf16_chars": 1129,
+  "caption": "Post-POSIX Single-Level Store & Cinder - 2.92-5.07 ns SLS Bind (31,532×) · 17.09× Thor INA238 Cut · +0 Ring-0 LoC\n\n1) Mapping structured tensors directly from a single-level memory store binds operators in 2.92 to 5.07 nanoseconds - up to 31,532 times faster than legacy file deserialization with zero heap copies.\n2) Separating neural proposers from deterministic disposers and bounding tasks with Cinder microjoule reserves cuts Jetson Thor circuit-board shunt energy 17.09 times while halting runaway agent loops.\n3) All six post-POSIX storage, routing, and Kulisch ledger primitives compose in safe Ring-3 Rust while adding zero lines of code to the 28,001-line privileged kernel.\n\nEnergy (Board Power Sensor (Thor INA238)): Signed Provenance · Self-Checked (Horizon H37). Jetson Thor TI INA238 physical DC shunt (17.09× measured_j cut) stays strictly orthogonal to M3 Ultra AMU and Zen 5 RAPL (reported_j).\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #hardware #silicon #systems #computerscience · Source sheet: https://research.openie.dev/sourcesheets/post-posix-single-level-store/",
+  "api_v2_endpoint": "https://open.tiktokapis.com/v2/post/publish/video/init/",
+  "api_v2_status_endpoint": "https://open.tiktokapis.com/v2/post/publish/status/fetch/",
+  "api_v2_init_payload": {
+    "post_info": {
+      "title": "Post-POSIX Single-Level Store & Cinder - 2.92-5.07 ns SLS Bind (31,532×) · 17.09× Thor INA238 Cut · +0 Ring-0 LoC\n\n1) Mapping structured tensors directly from a single-level memory store binds operators in 2.92 to 5.07 nanoseconds - up to 31,532 times faster than legacy file deserialization with zero heap copies.\n2) Separating neural proposers from deterministic disposers and bounding tasks with Cinder microjoule reserves cuts Jetson Thor circuit-board shunt energy 17.09 times while halting runaway agent loops.\n3) All six post-POSIX storage, routing, and Kulisch ledger primitives compose in safe Ring-3 Rust while adding zero lines of code to the 28,001-line privileged kernel.\n\nEnergy (Board Power Sensor (Thor INA238)): Signed Provenance · Self-Checked (Horizon H37). Jetson Thor TI INA238 physical DC shunt (17.09× measured_j cut) stays strictly orthogonal to M3 Ultra AMU and Zen 5 RAPL (reported_j).\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #hardware #silicon #systems #computerscience · Source sheet: https://research.openie.dev/sourcesheets/post-posix-single-level-store/",
+      "privacy_level": "PUBLIC_TO_EVERYONE",
+      "disable_duet": false,
+      "disable_comment": false,
+      "disable_stitch": false,
+      "video_cover_timestamp_ms": 1500,
+      "is_aigc": true
+    },
+    "source_info": {
+      "source": "PULL_FROM_URL",
+      "video_url": "https://research.openie.dev/media/tv/tiktok/post-posix-single-level-store-tiktok.mp4"
+    }
+  },
+  "privacy_level": "PUBLIC_TO_EVERYONE",
+  "is_aigc": true,
+  "content_blake3": "ae0b9dc9f2dc3a3bc9a1e5c06586f3f3ba4c10d405266c1463d9d8216f12b345"
+}

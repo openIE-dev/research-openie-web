@@ -1,0 +1,83 @@
+{
+  "schema": "openie.x_thread_bundle.v2",
+  "study_id": "rust-to-lean-six-kernel-extraction",
+  "canonical_id": "blake3:tv:fac2882b3fc36caa713bd6c6ad1f5bf96cba980664559a4b37bdc048985b7af1",
+  "provenance_status": "Signed Provenance · Self-Checked",
+  "verification_url": "https://blog.openie.dev/verification/",
+  "glossary_url": "https://blog.openie.dev/glossary/",
+  "license": "CC0-1.0",
+  "post_count": 5,
+  "max_weighted_chars": 246,
+  "card_video_uri": "/media/tv/tiktok/rust-to-lean-six-kernel-extraction-tiktok.mp4",
+  "fallback_video_uri": "/media/tv/films/rust-to-lean-six-kernel-extraction-15s.mp4",
+  "medium_crosslink_uri": "https://blog.openie.dev/posts/rust-to-lean-six-kernel-extraction/",
+  "canonical_blog_url": "https://blog.openie.dev/posts/rust-to-lean-six-kernel-extraction/",
+  "canonical_paper_url": "https://research.openie.dev/papers/rust-to-lean-six-kernel-extraction/",
+  "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments",
+  "public_repo_url": "https://github.com/openIE-dev/openie-research-experiments",
+  "zero_urls_in_post_1": true,
+  "posts": [
+    {
+      "position": 1,
+      "role": "hook_video_card",
+      "text": "Closing the Spec-to-Binary Gap: Zero-Axiom Rust-to-Lean & 6-Kernel Replay [T/M]\n\nInria Charon + Aeneas extracts 7 #![no_std] Rust MIR functions into 5,598 B pure Lean 4.36 with 0 opaque axioms, 0 sorry & 0 ofReduceBool!",
+      "weighted_chars": 219,
+      "raw_chars": 219,
+      "urls": [],
+      "in_reply_to_position": null,
+      "media": {
+        "video_uri": "/media/tv/tiktok/rust-to-lean-six-kernel-extraction-tiktok.mp4",
+        "fallback_video_uri": "/media/tv/films/rust-to-lean-six-kernel-extraction-15s.mp4",
+        "poster_uri": "/media/tv/tiktok/rust-to-lean-six-kernel-extraction-tiktok.jpg",
+        "vtt_uri": "/media/tv/tiktok/rust-to-lean-six-kernel-extraction-tiktok.vtt",
+        "aspect_ratio": "9:16",
+        "resolution": "1080x1920",
+        "fps": 60,
+        "media_category": "tweet_video"
+      }
+    },
+    {
+      "position": 2,
+      "role": "methods_and_sample_bounds",
+      "text": "1/2 Total Panic-Freedom + Non-Vacuous Tightness Counterexamples:\n- Proves DSP48E2 signed tmod/tdiv dual-INT8 unpack, Kulisch K<=512, RRNS-6, FWHT2, Antisym40 & Gate\n- Constructive boundary witnesses at 2^24+1=16,777,217 & 9-tap -145,161",
+      "weighted_chars": 236,
+      "raw_chars": 236,
+      "urls": [],
+      "in_reply_to_position": 1
+    },
+    {
+      "position": 3,
+      "role": "telemetry_and_scope_limits",
+      "text": "2/2 Six-Kernel Independent Replay (58,647+ Declarations):\n- Replayed across Lean 4.36 paranoid, lean4lean, nanoda (sorryAx barred), con-leche --verified, con-ron --verified & Lean default\n- LLVM lowering below MIR cross-checked by 11-ISA gauntlet",
+      "weighted_chars": 246,
+      "raw_chars": 246,
+      "urls": [],
+      "in_reply_to_position": 2
+    },
+    {
+      "position": 4,
+      "role": "signed_provenance_self_checked",
+      "text": "Signed Provenance · Self-Checked (human_in_gate=false; not peer-reviewed):\n- Telemetry: Formal extraction & proof replay strictly unmetered (joules = null)\n- Verification: https://blog.openie.dev/verification/\n- Glossary: https://blog.openie.dev/glossary/",
+      "weighted_chars": 231,
+      "raw_chars": 255,
+      "urls": [
+        "https://blog.openie.dev/verification/",
+        "https://blog.openie.dev/glossary/"
+      ],
+      "in_reply_to_position": 3
+    },
+    {
+      "position": 5,
+      "role": "canonical_blog_paper_and_replicate",
+      "text": "Read & replicate Study #38 (CC0-1.0):\n- Paper: https://research.openie.dev/papers/rust-to-lean-six-kernel-extraction/\n- Source Sheet: https://research.openie.dev/sourcesheets/rust-to-lean-six-kernel-extraction/\n- Observatory: https://research.openie.dev/living/rce-compile/",
+      "weighted_chars": 149,
+      "raw_chars": 273,
+      "urls": [
+        "https://research.openie.dev/papers/rust-to-lean-six-kernel-extraction/",
+        "https://research.openie.dev/sourcesheets/rust-to-lean-six-kernel-extraction/",
+        "https://research.openie.dev/living/rce-compile/"
+      ],
+      "in_reply_to_position": 4
+    }
+  ]
+}

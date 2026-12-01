@@ -1,0 +1,83 @@
+{
+  "schema": "openie.x_thread_bundle.v2",
+  "study_id": "liquid-silicon",
+  "canonical_id": "blake3:tv:efdf0b663cb0431bbd72815e512ff0115851250778340f99b95d9fb4828e80e1",
+  "provenance_status": "Signed Provenance · Self-Checked",
+  "verification_url": "https://blog.openie.dev/verification/",
+  "glossary_url": "https://blog.openie.dev/glossary/",
+  "license": "CC0-1.0",
+  "post_count": 5,
+  "max_weighted_chars": 251,
+  "card_video_uri": "/media/tv/tiktok/liquid-silicon-tiktok.mp4",
+  "fallback_video_uri": "/media/tv/films/liquid-silicon-15s.mp4",
+  "medium_crosslink_uri": "https://blog.openie.dev/posts/liquid-silicon/",
+  "canonical_blog_url": "https://blog.openie.dev/posts/liquid-silicon/",
+  "canonical_paper_url": "https://research.openie.dev/papers/liquid-silicon/",
+  "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments",
+  "public_repo_url": "https://github.com/openIE-dev/openie-research-experiments",
+  "zero_urls_in_post_1": true,
+  "posts": [
+    {
+      "position": 1,
+      "role": "hook_video_card",
+      "text": "Liquid Silicon: 4-Vendor GPU Quorum & Live Mill-Core Solidification [T/E/M]\n\nApple Metal + AMD RADV + NVIDIA Blackwell + Qualcomm Turnip run 1 fused SRAM T-MAC + 9-layer butterfly WGSL kernel -> exact BLAKE3 75c803d6... at up to 46.29x GPU speedup.",
+      "weighted_chars": 248,
+      "raw_chars": 248,
+      "urls": [],
+      "in_reply_to_position": null,
+      "media": {
+        "video_uri": "/media/tv/tiktok/liquid-silicon-tiktok.mp4",
+        "fallback_video_uri": "/media/tv/films/liquid-silicon-15s.mp4",
+        "poster_uri": "/media/tv/tiktok/liquid-silicon-tiktok.jpg",
+        "vtt_uri": "/media/tv/tiktok/liquid-silicon-tiktok.vtt",
+        "aspect_ratio": "9:16",
+        "resolution": "1080x1920",
+        "fps": 60,
+        "media_category": "tweet_video"
+      }
+    },
+    {
+      "position": 2,
+      "role": "methods_and_sample_bounds",
+      "text": "1/2 Runtime Solidification & Causal Speculation:\n- Live WAIOS-SLS-ZC1 Mill-Core: 53.0x faster on M3 Ultra (25.99 us) & 42.1x lower TI INA238 measured_j on Jetson Thor\n- Future-Present K=4 commit: 3.45-4.61 us with Cinder I1 uJ conservation",
+      "weighted_chars": 239,
+      "raw_chars": 239,
+      "urls": [],
+      "in_reply_to_position": 1
+    },
+    {
+      "position": 3,
+      "role": "telemetry_and_scope_limits",
+      "text": "2/2 Bare-Metal seL4, Cortex-M55 & Choice-Free Lean 4.36:\n- Cold-booted seL4 Microkit 2.1.0 zero-write passive PD + Cortex-M55 match c8a89b2d... bit-for-bit\n- 5 constructive Lean 4.36 theorems (0 Classical.choice) check Pythagorean rotations & CALM ACI",
+      "weighted_chars": 251,
+      "raw_chars": 251,
+      "urls": [],
+      "in_reply_to_position": 2
+    },
+    {
+      "position": 4,
+      "role": "signed_provenance_self_checked",
+      "text": "Signed Provenance · Self-Checked (human_in_gate=false; not peer-reviewed):\n- Telemetry: Thor INA238 measured_j ⊥ M3/Zen5/QCM6490 reported_j\n- Verification: https://blog.openie.dev/verification/\n- Glossary: https://blog.openie.dev/glossary/",
+      "weighted_chars": 215,
+      "raw_chars": 239,
+      "urls": [
+        "https://blog.openie.dev/verification/",
+        "https://blog.openie.dev/glossary/"
+      ],
+      "in_reply_to_position": 3
+    },
+    {
+      "position": 5,
+      "role": "canonical_blog_paper_and_replicate",
+      "text": "Read & replicate Study #33 (CC0-1.0):\n- Paper: https://research.openie.dev/papers/liquid-silicon/\n- Source Sheet: https://research.openie.dev/sourcesheets/liquid-silicon/\n- Observatory: https://research.openie.dev/living/compiled-agency/",
+      "weighted_chars": 149,
+      "raw_chars": 237,
+      "urls": [
+        "https://research.openie.dev/papers/liquid-silicon/",
+        "https://research.openie.dev/sourcesheets/liquid-silicon/",
+        "https://research.openie.dev/living/compiled-agency/"
+      ],
+      "in_reply_to_position": 4
+    }
+  ]
+}

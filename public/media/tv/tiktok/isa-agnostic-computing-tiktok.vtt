@@ -1,0 +1,51 @@
+WEBVTT
+Kind: captions
+Language: en
+
+1
+00:00:00.240 --> 00:00:05.916 line:72%
+First, eleven compiled binaries
+spanning 32-bit and 64-bit word
+widths plus little-endian and
+
+2
+00:00:05.916 --> 00:00:09.255 line:72%
+big-endian byte orders all seal
+the exact same 256-bit
+
+3
+00:00:09.255 --> 00:00:11.775 line:72%
+cryptographic digest with
+zero-bit drift.
+
+4
+00:00:12.115 --> 00:00:16.488 line:72%
+Second, in 100 percent safe Rust
+without vendor C libraries,
+
+5
+00:00:16.488 --> 00:00:22.355 line:72%
+RISC-V RVA23 emits 632 native
+vector and bit-manipulation
+instructions alongside
+
+6
+00:00:22.355 --> 00:00:25.891 line:72%
+LoongArch64, OpenPOWER, IBM Z,
+and OpenSPARC V9.
+
+7
+00:00:26.231 --> 00:00:30.385 line:72%
+Third, Gosset lattice matrix
+products, 10,000-bit
+hyperdimensional lookups,
+
+8
+00:00:30.385 --> 00:00:33.910 line:72%
+and Merkle weight bundles stay
+byte-identical across all eleven
+
+9
+00:00:33.910 --> 00:00:36.866 line:72%
+CPU targets and fourteen global
+accelerator families.

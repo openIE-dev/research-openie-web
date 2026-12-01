@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary.sourcesheet.v1",
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-29T21:30:00Z",
+  "generated_at": "2026-12-01T16:45:00Z",
   "study_slug": "latency",
   "title": "The Gap Between Possible and Deployed: A Cadence Model of Computer Intelligence and the Forcing Function of Automation Tools",
   "short_title": "The Gap Between Possible and Deployed",
@@ -2634,8 +2634,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "f32206749949965b04ab08392d80b08e9ae76f20e5a9ece59fe53aa393f5841c",
-    "ed25519_signature": "fabd6ccae90a230050f198126106e8438416c1b02f5e688f47394ef69fbe585cb9d497cd76a181b44daa4ed13fffa3f36298dd74854f6941c65858b14b489c0f",
+    "blake3_hex": "29b17b0d5e452bd2bcc892689cb51ac25f0c6e2c4e112c008b27f74a611b8c52",
+    "ed25519_signature": "e19972ec02d9e15e6c3730ea80d09dd3c90d04acd051cd6254bd516a3df4ddbe4a4d198017e21caf3b447951751ef24e0e74614957188c82c1c0bbe8b8bedf08",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

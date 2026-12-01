@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary.sourcesheet.v1",
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-29T21:30:00Z",
+  "generated_at": "2026-12-01T16:45:00Z",
   "study_slug": "satiation",
   "title": "Task Satiation vs. Aggregate Rebound in AI Demand",
   "short_title": "Task Satiation vs. Aggregate Rebound",
@@ -2653,8 +2653,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "968dee0df442882b29f11d745d3138e852b423d2934b077e7ef630b3b0e89e3d",
-    "ed25519_signature": "f1425ff2b1b1455d8d0cd70ca202114f4dafdbcb46bda34722505fa904792353fb04313510e0b2c030a20cd6c966e8776cedb834b0cbb451103d4512b665a005",
+    "blake3_hex": "deb9c46c8875681731bc7453f54ed3058129a33b9e55f7aff1b178052b072e25",
+    "ed25519_signature": "5680f2788711051245fa7591ffe2ed3840f883ad9eb8730f19496c18d2afaa5cecb6237790425ee62bbc4ab2d00bb3e58a90f83840543ccc263f0a2ac48a4f0e",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

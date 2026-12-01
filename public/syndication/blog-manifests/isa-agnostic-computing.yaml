@@ -1,0 +1,60 @@
+# OpenIE Post-Review Audited Blog Syndication Manifest (CC0-1.0)
+slug: "isa-agnostic-computing"
+
+metadata:
+  title: "ISA-Agnostic Computing Beyond the x86 and Arm Duopoly: Eleven-Architecture Bit-Invariance Across Endianness, Word Width, and Open Vector Fabrics"
+  description: "Verifies 0-bit cross-architecture invariance (Horizon H32, universal BLAKE3 digest 840d67d0abe05af8..., E8 Gosset matvec d269ed6d..., WeightDB b062cd33..., SHA-256 Merkle root 3c28290e..., 10,000-D BinaryHV Hamming 4,992) across 11 compiled ELF and Mach-O targets spanning {32-bit, 64-bit} x {little-endian, big-endian} (Apple M3 Ultra arm64, AMD Zen 5 x86-64, NVIDIA Jetson Thor aarch64, RISC-V RV64GC + bare-metal RVA23 emitting 632 RVV 1.0/Zbb instructions, LoongArch64 LSX, OpenPOWER ppc64le, OpenPOWER ppc64 BE, IBM Z s390x BE, OpenSPARC V9 BE, i686 32-bit, and ARMv7 32-bit) in #![forbid(unsafe_code)] Rust across 14 global accelerator families."
+  date: "2026-12-01"
+  author: "Open Interface Engineering"
+  category: "research"
+  tags: ["risc-v","computer-architecture","rust","open-source","systems-engineering"]
+  featured: true
+  draft: false
+  toc: true
+  provenanceStatus: "Signed Provenance · Self-Checked"
+  verificationUrl: "https://blog.openie.dev/verification/"
+  glossaryUrl: "https://blog.openie.dev/glossary/"
+  canonicalBlogUrl: "https://blog.openie.dev/posts/isa-agnostic-computing/"
+  canonicalUrl: "https://blog.openie.dev/posts/isa-agnostic-computing/"
+  primaryPaperUrl: "https://research.openie.dev/papers/isa-agnostic-computing/"
+  replicationKitUrl: "https://github.com/openIE-dev/openie-research-experiments"
+  publicRepoUrl: "https://github.com/openIE-dev/openie-research-experiments"
+  energyClass: "reported_j"
+  license: "CC0-1.0"
+
+hero:
+  image: "isa-agnostic-computing-tiktok.jpg"
+  alt: "Eleven-ISA Bit-Invariance Beyond Duopoly — 11 ELF/Mach-O Targets · {32b,64b}×{LSB,MSB} · 0-Bit Drift (840d67d0...)"
+
+sections:
+  - heading: null
+    content: |
+      *Signed Provenance · Self-Checked (`human_in_gate = false`; [Verification](https://blog.openie.dev/verification/) · [Glossary](https://blog.openie.dev/glossary/)) · Primary Paper: [https://research.openie.dev/papers/isa-agnostic-computing/](https://research.openie.dev/papers/isa-agnostic-computing/)*
+
+      Verifies 0-bit cross-architecture invariance (Horizon H32, universal BLAKE3 digest 840d67d0abe05af8..., E8 Gosset matvec d269ed6d..., WeightDB b062cd33..., SHA-256 Merkle root 3c28290e..., 10,000-D BinaryHV Hamming 4,992) across 11 compiled ELF and Mach-O targets spanning {32-bit, 64-bit} x {little-endian, big-endian} (Apple M3 Ultra arm64, AMD Zen 5 x86-64, NVIDIA Jetson Thor aarch64, RISC-V RV64GC + bare-metal RVA23 emitting 632 RVV 1.0/Zbb instructions, LoongArch64 LSX, OpenPOWER ppc64le, OpenPOWER ppc64 BE, IBM Z s390x BE, OpenSPARC V9 BE, i686 32-bit, and ARMv7 32-bit) in #![forbid(unsafe_code)] Rust across 14 global accelerator families.
+
+  - heading: "Three Plain-Language Takeaways"
+    content: |
+      1. Eleven compiled binaries spanning 32-bit and 64-bit word widths plus little-endian and big-endian byte orders all seal the exact same 256-bit cryptographic digest with zero-bit drift.
+      2. In 100 percent safe Rust without vendor C libraries, RISC-V RVA23 emits 632 native vector and bit-manipulation instructions alongside LoongArch64, OpenPOWER, IBM Z, and OpenSPARC V9.
+      3. Gosset lattice matrix products, 10,000-bit hyperdimensional lookups, and Merkle weight bundles stay byte-identical across all eleven CPU targets and fourteen global accelerator families.
+
+references:
+  - id: 1
+    authors: "Open Interface Engineering"
+    title: "ISA-Agnostic Computing Beyond the x86 and Arm Duopoly: Eleven-Architecture Bit-Invariance Across Endianness, Word Width, and Open Vector Fabrics"
+    publication: "OpenIE Research"
+    year: 2026
+    url: "https://research.openie.dev/papers/isa-agnostic-computing/"
+
+closing:
+  content: |
+    Explore the primary paper at [https://research.openie.dev/papers/isa-agnostic-computing/](https://research.openie.dev/papers/isa-agnostic-computing/) and check the signed [G0-G12] source sheet at [https://research.openie.dev/sourcesheets/isa-agnostic-computing/](https://research.openie.dev/sourcesheets/isa-agnostic-computing/).
+  cta:
+    primary:
+      text: "Open Primary Paper"
+      url: "https://research.openie.dev/papers/isa-agnostic-computing/"
+    secondary:
+      text: "Open Source Sheet"
+      url: "https://research.openie.dev/sourcesheets/isa-agnostic-computing/"
+  footer_text: "Signed Provenance · Self-Checked (not externally peer-reviewed). Summary text dedicated to the public domain under CC0-1.0."

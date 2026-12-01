@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="800" viewBox="0 0 1240 800" role="img" aria-labelledby="sls2-t sls2-d">
+  <title id="sls2-t">Quad-Stack Capability Architecture and Cinder Energy Containment vs Ambient Agent OSes</title>
+  <desc id="sls2-d">Two-panel figure. Left panel shows the four-layer Quad-Stack uniting Layer-0 seL4 Microkit 2.1.0 Untyped/IOMMU/CDT zero-scrub isolation, Layer-1 JouleOS sub-50k LoC capability kernel (+0 Ring-0 LoC), Layer-2 waiOS 0.461 BPW SIMD-LUT4 inside a 1 MiB protection domain, and Layer-3 JouleDB JOUARENA + 4,352-bit Kulisch Merkle ledgers. Right panel shows measured hardware energy and latency savings across 128 intents against AIOS-style 24-step per-utterance LLM scheduling: 17.09x lower TI INA238 measured_j on Jetson Thor (9.466 J to 0.554 J), 15.47x lower XNU AMU reported_j on Apple M3 Ultra, and 8.90x lower Linux RAPL reported_j on AMD Zen 5, halting runaway loops at step 25/25.</desc>
+  <defs>
+    <linearGradient id="bg-sls2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#040814"/>
+      <stop offset="52%" stop-color="#07182d"/>
+      <stop offset="100%" stop-color="#042422"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1240" height="800" rx="16" fill="url(#bg-sls2)"/>
+
+  <text x="30" y="40" fill="#f8fafc" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="20.5" font-weight="800">Quad-Stack Capability Containment (seL4 + JouleOS + waiOS + JouleDB) vs. Per-Call LLM Scheduling</text>
+  <text x="30" y="63" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11.2">Sections 3, 4.2 &amp; 6 · Proposer != Disposer (PIN 1..6) · Prospective CinderReserveBank (I8/I9) · +0 Ring-0 Kernel Lines Added</text>
+
+  <!-- LEFT PANEL: 4-Layer Quad-Stack -->
+  <rect x="26" y="82" width="584" height="690" rx="14" fill="#0d1729" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.6"/>
+  <text x="46" y="110" fill="#22d3ee" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800">A. Four-Layer Post-POSIX Quad-Stack Synthesis</text>
+  <text x="46" y="130" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">Resolves ai-os Phase-1 Ring-0 Jamba-3B OOM &amp; Phase-2 Microkit std Gap</text>
+
+  <!-- Layer 3 -->
+  <rect x="46" y="148" width="544" height="122" rx="10" fill="#10253a" stroke="#38bdf8" stroke-width="1.4"/>
+  <text x="64" y="174" fill="#7dd3fc" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="800">Layer-3 · Semantic Recall &amp; Merkle Persistence (JouleDB)</text>
+  <text x="64" y="198" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">• 10,000-bit BinaryHV associative NeuralFS in Ring 3 (0 Ring-0 heap B)</text>
+  <text x="64" y="220" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">• 4,352-bit Kulisch SHA-256 Merkle LedgerEnergyReceipt trees</text>
+  <text x="64" y="242" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">• Ephemeral capability-scoped HMI Surfaces (0 ambient $USER shell)</text>
+
+  <!-- Layer 2 -->
+  <rect x="46" y="284" width="544" height="128" rx="10" fill="#092924" stroke="#34d399" stroke-width="1.5"/>
+  <text x="64" y="310" fill="#6ee7b7" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="800">Layer-2 · 11-ISA Deterministic Compute Substrate (waiOS)</text>
+  <text x="64" y="334" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">• #![no_std] #![forbid(unsafe_code)] 0.461 BPW SIMD-LUT4 (41,824 B)</text>
+  <text x="64" y="356" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" font-weight="700">• Fits inside 1 MiB seL4 Microkit PD: 20.58–29.25 µs/call (1,000 calls)</text>
+  <text x="64" y="378" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">• 0 pJ PreClassifier -&gt; Tier-A ZeroCopyBlock64View -&gt; Tier-B cascade</text>
+  <text x="64" y="398" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.4">• Verified on Zen 5, M3 Ultra, Thor, x86_64-none, riscv64gc-none-elf</text>
+
+  <!-- Layer 1 -->
+  <rect x="46" y="426" width="544" height="132" rx="10" fill="#1e1a0d" stroke="#fbbf24" stroke-width="1.4"/>
+  <text x="64" y="452" fill="#fde68a" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="800">Layer-1 · Capability &amp; Energy Microkernel (JouleOS)</text>
+  <text x="64" y="476" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" font-weight="700">• 28,001 LoC (x86_64) / 36,828 LoC (FP6) &lt; 50k I11 cap (+0 LoC added!)</text>
+  <text x="64" y="498" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">• CinderReserveBank: I8 subdivide + I9 revocation reclaim (I1 exact)</text>
+  <text x="64" y="520" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">• Crash-atomic JOUARENA (I14) + PIN 1..6 strict Proposer != Disposer</text>
+  <text x="64" y="542" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.4">• 15 / 15 joule-os-tcb CI architecture &amp; TCB line-budget gates PASS</text>
+
+  <!-- Layer 0 -->
+  <rect x="46" y="572" width="544" height="178" rx="10" fill="#131c2e" stroke="#22d3ee" stroke-width="1.6"/>
+  <text x="64" y="598" fill="#22d3ee" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="800">Layer-0 · Formally Verified seL4 + Hardware DMA Isolation</text>
+  <text x="64" y="622" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">• Sel4UntypedArena buddy retype: CNode -&gt; {TCB, Ntfn, RO SLS Extent}</text>
+  <text x="64" y="644" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">• VT-d / SMMUv3 IommuSkyTensorTable (bdf, pasid): RO + OOB DMA blocked</text>
+  <text x="64" y="666" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">• Kernel-badged IPC: unbadged 0xDEAD spoofed invocations rejected</text>
+  <text x="64" y="688" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" font-weight="700">• CDT Revoke Zero-Scrub: 74,816 / 74,816 B verified 0x00 &amp; coalesced</text>
+  <text x="64" y="714" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">PD Telemetry: 79.8 µJ/call (M3U AMU) · 659.2 µJ/call (Thor INA238)</text>
+  <text x="64" y="734" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.4">873.7 µJ/call (Zen 5 RAPL) across 1,000 hardware-isolated PD calls</text>
+
+  <!-- RIGHT PANEL: Contained Cascade vs AIOS / YOLO -->
+  <rect x="634" y="82" width="580" height="690" rx="14" fill="#0d1729" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.6"/>
+  <text x="654" y="110" fill="#34d399" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800">B. Contained Cascade vs. Per-Utterance AIOS LLM (128 Intents)</text>
+  <text x="654" y="130" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">112 PreClassifier (0 pJ) + 16 Tier-A SIMD-LUT4 + 8 Tier-B vs. 24-Step LLM</text>
+
+  <!-- Thor measured_j -->
+  <rect x="654" y="150" width="540" height="162" rx="10" fill="#1f1a0d" stroke="#fbbf24" stroke-width="1.5"/>
+  <text x="672" y="176" fill="#fde68a" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="800">1 · NVIDIA Jetson AGX Thor — External TI INA238 Shunt (measured_j)</text>
+  <text x="672" y="202" fill="#fda4af" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11">AIOS Per-Call LLM:   356.82 ms  |  9.466 J measured_j</text>
+  <rect x="672" y="210" width="490" height="14" rx="3" fill="#fb7185"/>
+  <text x="672" y="242" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" font-weight="700">Quad-Stack Cascade:   22.77 ms  |  0.554 J measured_j</text>
+  <rect x="672" y="250" width="29" height="14" rx="3" fill="#34d399"/>
+  <text x="712" y="262" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11.5" font-weight="800">&lt;-- 15.67x FASTER · 17.09x LOWER measured_j</text>
+  <text x="672" y="294" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">Anti-YOLO Runaway Cutoff: Halted deterministically at step 25/25 (I1/I9 = true)</text>
+
+  <!-- M3 Ultra reported_j -->
+  <rect x="654" y="328" width="540" height="162" rx="10" fill="#102038" stroke="#22d3ee" stroke-width="1.4"/>
+  <text x="672" y="354" fill="#7dd3fc" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="800">2 · Apple M3 Ultra — On-Die XNU AMU Counter (reported_j)</text>
+  <text x="672" y="380" fill="#fda4af" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11">AIOS Per-Call LLM:   248.65 ms  |  1.244 J reported_j</text>
+  <rect x="672" y="388" width="470" height="14" rx="3" fill="#fb7185"/>
+  <text x="672" y="420" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" font-weight="700">Quad-Stack Cascade:   15.84 ms  |  0.080 J reported_j</text>
+  <rect x="672" y="428" width="30" height="14" rx="3" fill="#22d3ee"/>
+  <text x="712" y="440" fill="#7dd3fc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11.5" font-weight="800">&lt;-- 15.69x FASTER · 15.47x LOWER reported_j</text>
+  <text x="672" y="472" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">Anti-YOLO Runaway Cutoff: Halted deterministically at step 25/25 (I1/I9 = true)</text>
+
+  <!-- Zen 5 reported_j -->
+  <rect x="654" y="506" width="540" height="162" rx="10" fill="#102038" stroke="#34d399" stroke-width="1.4"/>
+  <text x="672" y="532" fill="#6ee7b7" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="800">3 · AMD Zen 5 — On-Die Linux RAPL Counter (reported_j)</text>
+  <text x="672" y="558" fill="#fda4af" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11">AIOS Per-Call LLM:   276.89 ms  | 19.464 J reported_j</text>
+  <rect x="672" y="566" width="480" height="14" rx="3" fill="#fb7185"/>
+  <text x="672" y="598" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" font-weight="700">Quad-Stack Cascade:   21.06 ms  |  2.188 J reported_j</text>
+  <rect x="672" y="606" width="54" height="14" rx="3" fill="#34d399"/>
+  <text x="736" y="618" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11.5" font-weight="800">&lt;-- 13.15x FASTER · 8.90x LOWER reported_j</text>
+  <text x="672" y="650" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">Anti-YOLO Runaway Cutoff: Halted deterministically at step 25/25 (I1/I9 = true)</text>
+
+  <!-- Conservation Equation Strip -->
+  <rect x="654" y="684" width="540" height="66" rx="10" fill="#062c24" stroke="#10b981" stroke-width="1.5"/>
+  <text x="924" y="710" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11.2" font-weight="700" text-anchor="middle">Cinder Conservation: B_final = (B_0 - Σ g_i) + Σ (g_i - s_i) = B_0 - Σ s_i &gt;= 0</text>
+  <text x="924" y="732" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.4" text-anchor="middle">Omarchy &quot;YOLO&quot; Shell = Unbounded $USER Blast Radius · Quad-Stack = RO + g_i Cap</text>
+</svg>

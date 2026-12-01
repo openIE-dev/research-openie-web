@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="800" viewBox="0 0 1240 800" role="img" aria-labelledby="hil1-t hil1-d">
+  <title id="hil1-t">Six-Engine Qualcomm QCM6490 Lockstep and Concurrent Dual-Ethos-U55 7-Stage PTP Vela Ingress into seL4</title>
+  <desc id="hil1-d">Two-panel hardware-in-the-loop architecture figure. Left panel shows physical Qualcomm QCM6490 (Particle Tachyon) uniting 6 engines (4x Cortex-A55, 4x Cortex-A78, Hexagon v68 HVX WHVC 59 us, persistent QNN v2.42 .dlc 13,460 B 2,624 us, and Adreno 643 Vulkan 1.3 SPIR-V 1.6 OpSUDotAccSat 131.2 us via +128 algebraic bias cancellation) over an Epoch-3 0-hop 640 B (1,397 B UDP &lt; 1,472 B MTU) X25519 + Ascon-AEAD128 tunnel into seL4 PD #29 (0 RW maps, 0x88C9). Right panel shows physical Alif Ensemble DK-E7 tri-epoch SE-RTSS MHU0 OSPI0 AES-128 XIP key rotation dispatching Ethos-U55-256 (SRAM0, 39.49 us) and Ethos-U55-128 (SRAM1, 41.01 us, 432 conc cyc) concurrently across 7 Vela stages (22 ops, 10,432 MACs, 0 percent CPU fallback) and Synopsys DWMAC IEEE 1588-2008 hardware PTP raw Layer-2 frames (9 x 142 B = 1,278 B, 0x88BD..0x88CA) into seL4 PD #30 (0 RW maps, 0x88CA).</desc>
+  <defs>
+    <linearGradient id="bg-hil1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#040814"/>
+      <stop offset="52%" stop-color="#07182d"/>
+      <stop offset="100%" stop-color="#042422"/>
+    </linearGradient>
+    <marker id="arr-h1-c" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0 1 L9 5 L0 9 z" fill="#22d3ee"/>
+    </marker>
+    <marker id="arr-h1-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0 1 L9 5 L0 9 z" fill="#34d399"/>
+    </marker>
+  </defs>
+
+  <rect width="1240" height="800" rx="16" fill="url(#bg-hil1)"/>
+
+  <text x="30" y="40" fill="#f8fafc" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="20.5" font-weight="800">Dual-Board Heterogeneous Silicon Lockstep: 6-Engine QCM6490 &amp; Encrypted Dual-Ethos-U55 XIP</text>
+  <text x="30" y="63" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11.2">Sections 2 &amp; 3 (waiOS-H62 Centennial) · 0-Bit Stage-6 Consensus · Zero-Hop X25519+Ascon &amp; Zero-JSON IEEE 1588 Layer-2 PTP</text>
+
+  <!-- LEFT PANEL: Qualcomm QCM6490 -->
+  <rect x="26" y="82" width="584" height="692" rx="14" fill="#0d1729" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.6"/>
+  <text x="46" y="110" fill="#22d3ee" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800">A. Qualcomm QCM6490 6-Engine Lockstep (Particle Tachyon)</text>
+  <text x="46" y="130" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">192.168.4.38:19699 · 1,946–2,298 mW USB-C PMIC measured_j · qflags = 0xFFFF</text>
+
+  <!-- 6 Engines Grid -->
+  <rect x="46" y="146" width="264" height="72" rx="8" fill="#132038" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="60" y="168" fill="#7dd3fc" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="700">1 &amp; 2 · Kryo 670 CPU Clusters</text>
+  <text x="60" y="188" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2">4x Cortex-A55 + 4x Cortex-A78</text>
+  <text x="60" y="205" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="9.8">0x412fd050 / 0x411fd411 exact</text>
+
+  <rect x="326" y="146" width="264" height="72" rx="8" fill="#132038" stroke="#34d399" stroke-width="1.2"/>
+  <text x="340" y="168" fill="#6ee7b7" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="700">3 · Hexagon v68 HVX-128B</text>
+  <text x="340" y="188" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2">WHVC (0x57485643, EM_HEXAGON)</text>
+  <text x="340" y="205" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="9.8" font-weight="700">59 µs nominal (41–415 µs)</text>
+
+  <rect x="46" y="228" width="264" height="82" rx="8" fill="#132038" stroke="#a78bfa" stroke-width="1.2"/>
+  <text x="60" y="250" fill="#c4b5fd" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="700">4 &amp; 5 · Persistent QNN v2.42 .dlc</text>
+  <text x="60" y="270" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2">13,460 B · CRC 0x7FE4ECC3</text>
+  <text x="60" y="288" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="9.8">libQnnCpu (3) + libQnnHtp (6)</text>
+  <text x="60" y="303" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="9.8" font-weight="700">2,624 µs · 17 Stage-6 nodes</text>
+
+  <rect x="326" y="228" width="264" height="82" rx="8" fill="#062c24" stroke="#34d399" stroke-width="1.5"/>
+  <text x="340" y="250" fill="#6ee7b7" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="700">6 · Adreno 643 Vulkan 1.3</text>
+  <text x="340" y="270" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2">SPIR-V 1.6 OpSUDotAccSat (x3)</text>
+  <text x="340" y="288" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="9.8">Wave-128 · sudot=41 · udot=176</text>
+  <text x="340" y="303" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="9.8" font-weight="700">131.2–132.0 µs GPU timestamp</text>
+
+  <!-- Algebraic Bias Identity -->
+  <rect x="46" y="324" width="544" height="78" rx="8" fill="#0b192c" stroke="#22d3ee" stroke-width="1.3"/>
+  <text x="318" y="346" fill="#22d3ee" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="800" text-anchor="middle">Theorem #100 · Exact Algebraic +128 Bias Cancellation Over Int (0 Rounding)</text>
+  <text x="318" y="369" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" font-weight="700" text-anchor="middle">(acc - 128 * Σ w_k) + Σ w_k * (a_k + 128)  ==  acc + Σ w_k * a_k</text>
+  <text x="318" y="390" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10" text-anchor="middle">All 6 QCM6490 engines seal identical br_crc = 0x4d20b6b0 &amp; op_crc = 0x6cdd8c53</text>
+
+  <line x1="318" y1="402" x2="318" y2="428" stroke="#22d3ee" stroke-width="2" marker-end="url(#arr-h1-c)"/>
+
+  <!-- Epoch-3 WAIOSWG3 Tunnel -->
+  <rect x="46" y="432" width="544" height="148" rx="10" fill="#17162b" stroke="#38bdf8" stroke-width="1.4"/>
+  <text x="64" y="456" fill="#7dd3fc" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="800">Epoch-3 Zero-Hop X25519 + Ascon-AEAD128 Tunnel (WAIOSWGT)</text>
+  <text x="64" y="478" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">• 5 x 128 B Silicon Capsules = 640 B (WAIOSTAC|ADR|HTP|FPQ|DOT)</text>
+  <text x="64" y="499" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" font-weight="700">• 1,397 B Total UDP &lt; 1,472 B Wi-Fi IPv4 MTU -&gt; 0 IP Fragmentation</text>
+  <text x="64" y="520" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" font-weight="700">• rx_ttl == 64 (relay_hops == 0) -&gt; 89.3 ms Live seL4 HIL RTT</text>
+  <text x="64" y="541" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2">• Rotated ECDH pubkey wg3 = 565dc50e...143e60 != wg2, wg1 (RFC 7748 + SP 800-232)</text>
+  <text x="64" y="562" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10">• Verified across thor (113 ms), local (175 ms), build (197 ms), fw2 (208 ms), m4</text>
+
+  <line x1="318" y1="580" x2="318" y2="606" stroke="#34d399" stroke-width="2" marker-end="url(#arr-h1-g)"/>
+
+  <!-- PD #29 -->
+  <rect x="46" y="610" width="544" height="142" rx="10" fill="#062c24" stroke="#34d399" stroke-width="1.8"/>
+  <text x="64" y="636" fill="#6ee7b7" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="800">21st Zero-Write seL4 Gate: PD #29 adreno_sdot_qnn_dlc_gate</text>
+  <text x="64" y="660" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">• CapDL: priority = 226 · isPassive = true · rwMapCount = 0 (ZERO RW!)</text>
+  <text x="64" y="682" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6">• Theorem #101 ([] 0 axioms): 21-conjunct biconditional quarantine</text>
+  <text x="64" y="704" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6" font-weight="700">• Emits EtherType 0x88C9 WAIOSDTG (0x825fafdd2fb4b4bd) -&gt; PD #3</text>
+  <text x="64" y="728" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2">• Any spoofed TTL!=64, CRC mismatch, or bad AEAD tag leaves Slot M untouched</text>
+
+  <!-- RIGHT PANEL: Alif Ensemble DK-E7 -->
+  <rect x="630" y="82" width="584" height="692" rx="14" fill="#0d1729" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.6"/>
+  <text x="650" y="110" fill="#34d399" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800">B. Alif Ensemble DK-E7 Tri-Epoch AES-XIP &amp; Dual-Ethos-U55</text>
+  <text x="650" y="130" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">AE722F80F55D5LS Rev B4 · 401,136 B MRAM AppTocPackage.bin · 0% CPU Fallback</text>
+
+  <!-- Step 1: SE-RTSS KeyRot3 -->
+  <rect x="650" y="146" width="544" height="106" rx="10" fill="#1e1a0d" stroke="#fbbf24" stroke-width="1.4"/>
+  <text x="668" y="170" fill="#fde68a" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.8" font-weight="800">1 · Tri-Epoch SE-RTSS MHU0 OSPI0 Hardware AES-128 XIP Rotation</text>
+  <text x="668" y="192" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">• Mailbox transitions: 0x00001115 -&gt; 0x00041115 -&gt; 0x000c1115 (keyrot3_ok=1)</text>
+  <text x="668" y="214" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" font-weight="700">• Base 0xA0003000 on-the-fly bus decrypt · keyrot3_tag = 0x83031091</text>
+  <text x="668" y="236" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2">• Zero plaintext Vela weight exposure in unencrypted external flash</text>
+
+  <line x1="922" y1="252" x2="922" y2="276" stroke="#34d399" stroke-width="2" marker-end="url(#arr-h1-g)"/>
+
+  <!-- Step 2: Concurrent Dual Ethos-U55 -->
+  <rect x="650" y="280" width="544" height="156" rx="10" fill="#102438" stroke="#22d3ee" stroke-width="1.4"/>
+  <text x="668" y="304" fill="#22d3ee" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.8" font-weight="800">2 · True Concurrent Dual-Ethos-U55 7-Stage Arm Vela Pipeline</text>
+
+  <rect x="668" y="318" width="246" height="68" rx="7" fill="#0b192c" stroke="#34d399" stroke-width="1.2"/>
+  <text x="791" y="339" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6" font-weight="700" text-anchor="middle">Ethos-U55-256 (SRAM0)</text>
+  <text x="791" y="358" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2" text-anchor="middle">400 MHz HP · 15,795 cyc</text>
+  <text x="791" y="375" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2" font-weight="700" text-anchor="middle">39.49 µs (&lt;= 32,768 cap)</text>
+
+  <rect x="930" y="318" width="246" height="68" rx="7" fill="#0b192c" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="1053" y="339" fill="#7dd3fc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6" font-weight="700" text-anchor="middle">|| Ethos-U55-128 (SRAM1)</text>
+  <text x="1053" y="358" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2" text-anchor="middle">160 MHz HE · 6,561 cyc</text>
+  <text x="1053" y="375" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2" font-weight="700" text-anchor="middle">41.01 µs (432 conc cyc)</text>
+
+  <text x="668" y="408" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.4">22 Vela NPU Ops · 10,432 MACs · 0% CPU Fallback · max(HP,HE) &lt; HP + HE</text>
+  <text x="668" y="426" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.4" font-weight="700">Matches QCM6490 Stage-6 CRC-32: br = 0x4d20b6b0 · op = 0x6cdd8c53</text>
+
+  <line x1="922" y1="436" x2="922" y2="460" stroke="#22d3ee" stroke-width="2" marker-end="url(#arr-h1-c)"/>
+
+  <!-- Step 3: Synopsys DWMAC PTP -->
+  <rect x="650" y="464" width="544" height="116" rx="10" fill="#17162b" stroke="#a78bfa" stroke-width="1.4"/>
+  <text x="668" y="488" fill="#c4b5fd" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.8" font-weight="800">3 · Synopsys DWMAC IEEE 1588-2008 Hardware PTP &amp; J28 L2 Bridge</text>
+  <text x="668" y="510" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">• Hardware TX timestamps: ttss_cnt = 282 · dt = 155,560 ns (10 ns/tick)</text>
+  <text x="668" y="532" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" font-weight="700">• 9 x 142 B = 1,278 B Raw IEEE 802.3 Frames (0x88BD..0x88CA, mask 0x1FF)</text>
+  <text x="668" y="554" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2">• Zero UART / Zero JSON host parsing -&gt; 9 x 128 B binary silicon capsules</text>
+
+  <line x1="922" y1="580" x2="922" y2="606" stroke="#34d399" stroke-width="2" marker-end="url(#arr-h1-g)"/>
+
+  <!-- Step 4: PD #30 -->
+  <rect x="650" y="610" width="544" height="142" rx="10" fill="#062c24" stroke="#34d399" stroke-width="1.8"/>
+  <text x="668" y="636" fill="#6ee7b7" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="800">22nd Zero-Write seL4 Gate: PD #30 ethosu_ptp7_branch_gate</text>
+  <text x="668" y="660" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">• CapDL: priority = 225 · isPassive = true · rwMapCount = 0 (ZERO RW!)</text>
+  <text x="668" y="682" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6">• Theorem #102: 17-clause biconditional + rejects cyc=0 &amp; cyc=32,769</text>
+  <text x="668" y="704" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6" font-weight="700">• Emits EtherType 0x88CA WAIOSPTG (0x5ae676a44d2af061) -&gt; PD #3</text>
+  <text x="668" y="728" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2">• Dual quorum (PD #29 &amp;&amp; PD #30) promotes JOUARENA 11-way Slot N (0xB000)</text>
+</svg>

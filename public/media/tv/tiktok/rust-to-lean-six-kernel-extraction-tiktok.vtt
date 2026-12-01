@@ -1,0 +1,56 @@
+WEBVTT
+Kind: captions
+Language: en
+
+1
+00:00:00.240 --> 00:00:05.296 line:72%
+First, instead of hand-writing a
+separate math model that might
+drift from real code,
+
+2
+00:00:05.296 --> 00:00:08.411 line:72%
+Inria Charon and Aeneas
+translate actual no-std Rust
+
+3
+00:00:08.411 --> 00:00:12.197 line:72%
+compiler intermediate code into
+Lean 4 with zero opaque axioms.
+
+4
+00:00:12.537 --> 00:00:17.540 line:72%
+Second, all seven extracted Rust
+kernels are machine-checked for
+total panic-freedom,
+
+5
+00:00:17.540 --> 00:00:22.355 line:72%
+integer overflow safety, and
+exact mathematical refinement
+alongside constructive
+
+6
+00:00:22.355 --> 00:00:24.427 line:72%
+counterexamples where bounds
+break.
+
+7
+00:00:24.767 --> 00:00:29.003 line:72%
+Third, every proof term is
+replayed from scratch across six
+
+8
+00:00:29.003 --> 00:00:31.706 line:72%
+independent verifiers - Lean
+paranoid,
+
+9
+00:00:31.706 --> 00:00:35.798 line:72%
+lean4lean, nanoda, con-leche,
+con-ron, and Lean default -
+
+10
+00:00:35.798 --> 00:00:38.429 line:72%
+across more than 58,600
+declarations.

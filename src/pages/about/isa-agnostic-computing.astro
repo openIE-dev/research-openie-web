@@ -1,0 +1,59 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import AboutPlainLead from '../../components/AboutPlainLead.astro';
+---
+
+<Layout
+  title="ISA-Agnostic Computing Beyond the x86 and Arm Duopoly: Eleven-Architecture Bit-Invariance Across Endianness, Word Width, and Open Vector Fabrics"
+  description="About: Examining why vendor math-library lock-in and implicit C++ pointer and endianness assumptions sustain the processor duopoly—and demonstrating 11-architecture bit-exact invariance across RISC-V RVA23, LoongArch64, OpenPOWER LE/BE, s390x BE, SPARC V9 BE, and 32-bit targets."
+>
+  <section class="px-6 md:px-10 pt-16 md:pt-24 pb-20 max-w-3xl mx-auto">
+    <p class="section-label mb-4">Research paper · about</p>
+    <h1 class="text-3xl md:text-5xl font-bold text-brand-white tracking-tight">
+      ISA-Agnostic Computing Beyond the x86 and Arm Duopoly: Eleven-Architecture Bit-Invariance Across Endianness, Word Width, and Open Vector Fabrics
+    </h1>
+    <AboutPlainLead id="isa-agnostic-computing" />
+    <p class="mt-6 font-body text-base text-brand-slate leading-relaxed">
+      Alternative processor ecosystems—open <code class="text-brand-cyan">RISC-V RVA23</code>, <code class="text-brand-cyan">OpenPOWER v3.1</code>, <code class="text-brand-cyan">LoongArch64</code>, spatial dataflow arrays (<code class="text-brand-cyan">Tensix</code>, <code class="text-brand-cyan">Maverick-2</code>, <code class="text-brand-cyan">LPU</code>, <code class="text-brand-cyan">WSE-3</code>), and <code class="text-brand-cyan">UPMEM</code> in-DRAM bank processors—are held back less by transistor physics than by software stacks hardwired to <code class="text-brand-cyan">64</code>-bit little-endian <code class="text-brand-cyan">C++</code> pointer casts and single-vendor math libraries. Pairing <a href="/constellation/" class="text-brand-cyan hover:underline">/constellation/</a> above with <a href="/hardware-constellation/" class="text-brand-cyan hover:underline">/hardware-constellation/</a> below forms a <strong class="text-brand-white">Universal Computing Hourglass</strong> verified across eleven distinct compiled binary architectures.
+    </p>
+
+    <div class="mt-8 glass-card p-6">
+      <p class="font-mono text-[10px] tracking-[2px] uppercase text-brand-gray mb-3">In plain words</p>
+      <ol class="list-decimal pl-5 space-y-2 font-body text-sm text-brand-slate leading-relaxed">
+        <li>Mainstream AI and database codebases quietly assume <code class="text-brand-cyan">x86_64</code> or <code class="text-brand-cyan">Arm</code> little-endian memory layout and require millions of lines of hand-tuned vendor assembly before a new chip can run real workloads.</li>
+        <li>Written in <code class="text-brand-cyan">#![no_std]</code> <code class="text-brand-cyan">#![forbid(unsafe_code)]</code> Rust with canonical wire-endian framing, the exact same portable source autovectorizes into <code class="text-emerald-300">632</code> native <code class="text-brand-cyan">RISC-V RVA23</code> (<code class="text-brand-cyan">RVV 1.0 + Zbb</code>) instructions and <code class="text-brand-cyan">LoongArch64 LSX</code> SIMD ops with zero inline assembly.</li>
+        <li>Across <code class="text-emerald-300">11 / 11</code> compiled targets (<code class="text-brand-cyan">Apple M3 Ultra</code>, <code class="text-brand-cyan">AMD Zen 5</code>, <code class="text-brand-cyan">NVIDIA Jetson Thor</code>, <code class="text-brand-cyan">RISC-V RV64</code>, <code class="text-brand-cyan">LoongArch64</code>, <code class="text-brand-cyan">OpenPOWER LE</code>, big-endian <code class="text-brand-cyan">OpenPOWER BE</code>, <code class="text-brand-cyan">IBM Z s390x BE</code>, <code class="text-brand-cyan">OpenSPARC V9 BE</code>, <code class="text-brand-cyan">32</code>-bit <code class="text-brand-cyan">i686</code>, and <code class="text-brand-cyan">32</code>-bit <code class="text-brand-cyan">ARMv7</code>), every target emits the identical <code class="text-brand-cyan">256</code>-bit <code class="text-brand-cyan">BLAKE3</code> + Merkle digest <code class="text-emerald-300">840d67d0...52d18956d</code> (<code class="text-emerald-300">0</code> bits of drift).</li>
+      </ol>
+    </div>
+
+    <div class="mt-8 glass-card p-6">
+      <p class="font-mono text-[10px] tracking-[2px] uppercase text-brand-gray mb-3">Interactive hourglass bridges</p>
+      <p class="font-body text-sm text-brand-slate leading-relaxed mb-4">
+        Explore both halves of the Universal Computing Hourglass—12,117 catalogued languages and 270 verified grammars above, and 11 CPU architectures plus 14 global accelerator families below:
+      </p>
+      <div class="flex flex-wrap gap-2.5 font-mono text-xs">
+        <a href="/hardware-constellation/" class="px-3.5 py-2 rounded-md border border-brand-cyan/45 bg-brand-cyan/10 text-brand-cyan no-underline hover:bg-brand-cyan/20 transition-colors">
+          Hardware Constellation (11 ISAs + 14 Fabrics) →
+        </a>
+        <a href="/constellation/" class="px-3.5 py-2 rounded-md border border-brand-border text-brand-light no-underline hover:border-brand-cyan/45 transition-colors">
+          Language Constellation (12,117) →
+        </a>
+        <a href="/papers/numeric-regime-reconciliation/" class="px-3.5 py-2 rounded-md border border-brand-border text-brand-light no-underline hover:border-brand-amber/45 transition-colors">
+          Four-Regime Numeric Discipline →
+        </a>
+      </div>
+    </div>
+
+    <div class="mt-10 flex flex-wrap gap-3">
+      <a href="/papers/isa-agnostic-computing/" class="inline-flex font-mono text-xs text-brand-dark bg-brand-amber px-4 py-2.5 rounded-md no-underline hover:bg-brand-gold transition-colors">
+        Read → /papers/isa-agnostic-computing/
+      </a>
+      <a href="/pdfs/isa-agnostic-computing.pdf" class="inline-flex font-mono text-xs text-brand-amber border border-brand-amber/40 px-4 py-2.5 rounded-md no-underline hover:bg-brand-amber/10 transition-colors" download>
+        Download PDF
+      </a>
+      <a href="/" class="inline-flex font-mono text-xs text-brand-slate border border-brand-border px-4 py-2.5 rounded-md no-underline hover:text-brand-white transition-colors">
+        ← Catalog
+      </a>
+    </div>
+  </section>
+</Layout>

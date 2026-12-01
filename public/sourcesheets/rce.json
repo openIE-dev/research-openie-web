@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary.sourcesheet.v1",
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-29T21:30:00Z",
+  "generated_at": "2026-12-01T16:45:00Z",
   "study_slug": "rce",
   "title": "The Reality Code Engine: One Lossless Form for Native, Verified, Low-Energy Programming",
   "short_title": "The Reality Code Engine",
@@ -2653,8 +2653,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "850b8858ff6707a82879b7e1073811fa647c54cb08656674cb96a966654becea",
-    "ed25519_signature": "cd9537daba3a19f78b4dd2da2a01f44dabe5ddae747b767b1f29f26d7f2b6212403d7a0fd1540a9b1d8d6019b3a5bc7bb144ca8bdb7a4a689cb6c00fdf515c0b",
+    "blake3_hex": "94148866db4889a72b7607cf275d7865aa6dd6a7b3f0390579a819efc0012152",
+    "ed25519_signature": "9e2f8e71fa16ba8c8524380cdf1d0ae896d24c04ea44a71433aa7c067ea1523edd0d4b42e37859ec77ad5f538f2a679097760e724423db239747db04cc08d70a",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

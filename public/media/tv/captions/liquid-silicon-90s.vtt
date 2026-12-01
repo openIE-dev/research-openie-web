@@ -1,0 +1,70 @@
+WEBVTT
+NOTE OpenIE Research TV v3.4 — liquid-silicon (90s) Narrator Hakim
+
+1
+00:00:00.300 --> 00:00:06.428
+First, four rival graphics chips from Apple, AMD, NVIDIA, and Qualcomm run one fused on-chip
+
+2
+00:00:06.428 --> 00:00:12.623
+memory kernel and seal the exact same cryptographic digest at up to 46.29 times higher speed.
+
+3
+00:00:13.043 --> 00:00:19.423
+Second, repeated workload patterns solidify live into compact lookup mill cores that run 53.0
+
+4
+00:00:19.423 --> 00:00:25.530
+times faster on Apple M3 Ultra and cut Jetson Thor circuit-board shunt energy 42.1 times.
+
+5
+00:00:25.950 --> 00:00:31.295
+Third, pre-staging four likely next branches commits matching arrivals in 3.45 to
+
+6
+00:00:31.295 --> 00:00:37.103
+4.61 microseconds while bare-metal hypervisor domains revoke unused memory to all zeros.
+
+7
+00:00:37.523 --> 00:00:42.089
+Standard GPU inference bounces activations to off-chip high-bandwidth memory between
+
+8
+00:00:42.089 --> 00:00:47.091
+layers and accumulates vendor-specific floating-point drift across Metal and Vulkan drivers.
+
+9
+00:00:47.511 --> 00:00:56.853
+Our WGSL megakernel fuses a 512-by-512 ternary lookup projection with nine Pythagorean butterfly layers entirely inside workgroup SRAM,
+
+10
+00:00:56.853 --> 00:01:02.112
+streaming zero-copy state peer-to-peer with barrier-free semilattice merges.
+
+11
+00:01:02.532 --> 00:01:09.060
+Choice-free Lean 4.36 theorems check that eight canonical Pythagorean triples preserve exact
+
+12
+00:01:09.060 --> 00:01:15.091
+quadratic norm over integers and cut 4,096-wide dense operations more than 227 times.
+
+13
+00:01:15.511 --> 00:01:22.722
+In simultaneous four-vendor cluster quorum, Apple Metal, AMD RADV, NVIDIA Blackwell Vulkan,
+
+14
+00:01:22.722 --> 00:01:32.310
+and Qualcomm Adreno Turnip all seal BLAKE3 75c803d6, while bare-metal seL4 Microkit 2.1 and Cortex-M55 match bit-for-bit.
+
+15
+00:01:32.730 --> 00:01:38.265
+Cold unseen workloads still pay full distillation cost before Mill-Core mounting,
+
+16
+00:01:38.265 --> 00:01:43.184
+and Jetson Thor TI INA238 measured joules remain strictly separated from
+
+17
+00:01:43.184 --> 00:01:48.992
+M3 Ultra, Zen 5, and QCM6490 reported counters under Signed Provenance, Self-Checked.

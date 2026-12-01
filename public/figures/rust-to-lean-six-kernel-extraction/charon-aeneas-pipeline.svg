@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="780" viewBox="0 0 1240 780" role="img" aria-labelledby="ext1-t ext1-d">
+  <title id="ext1-t">Zero-Axiom Charon and Aeneas Rust-to-Lean Functional Extraction and Six-Kernel Proof Replay Pipeline</title>
+  <desc id="ext1-d">Three-stage formal verification pipeline closing both model-to-implementation transcription drift and single-kernel trust blind spots. Stage 1 lowers #![no_std] #![forbid(unsafe_code)] Rust source (7 core waios_rings_verify functions) through rustc MIR, Inria Charon LLBC, and Aeneas -backend lean into WaiosRingsVerify_Aeneas.lean (SHA-256 ee3c1d522d..., 0 external axioms). Stage 2 combines constructive choice-free Lean 4.36.0 proofs (0 sorry, 0 Classical.choice, 0 Quot.sound, 0 ofReduceBool) with paired +1-step failure witnesses. Stage 3 replays all 58,649 declarations across 6 independent proof checkers (Lean paranoid, lean4lean, nanoda, con-leche --verified, con-ron --verified, Lean default) in 234.9 seconds.</desc>
+  <defs>
+    <linearGradient id="bg-ext1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#040814"/>
+      <stop offset="52%" stop-color="#07182d"/>
+      <stop offset="100%" stop-color="#042422"/>
+    </linearGradient>
+    <marker id="arr-e1-c" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0 1 L9 5 L0 9 z" fill="#22d3ee"/>
+    </marker>
+    <marker id="arr-e1-g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0 1 L9 5 L0 9 z" fill="#34d399"/>
+    </marker>
+  </defs>
+
+  <rect width="1240" height="780" rx="16" fill="url(#bg-ext1)"/>
+
+  <text x="30" y="40" fill="#f8fafc" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="20.5" font-weight="800">Closing the Specification-to-Binary Trust Gap: Charon/Aeneas Extraction &amp; Six-Kernel Replay</text>
+  <text x="30" y="63" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11.2">Sections 1, 2 &amp; 4 (waiOS-H27 / H28) · 0 External Axioms · 0 Classical.choice · 0 ofReduceBool · 58,649 Declarations Across 6 Checkers</text>
+
+  <!-- LANE 1: Zero-Axiom Rust-to-Lean Extraction -->
+  <rect x="28" y="84" width="1184" height="206" rx="14" fill="#0d1729" stroke="#22d3ee" stroke-opacity="0.6" stroke-width="1.6"/>
+  <text x="48" y="112" fill="#22d3ee" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800">STAGE 1 · Eliminate Hand-Transcription Drift: Automated Rust MIR -&gt; Charon LLBC -&gt; Aeneas Lean 4</text>
+
+  <rect x="48" y="128" width="246" height="142" rx="10" fill="#132038" stroke="#38bdf8" stroke-width="1.3"/>
+  <text x="171" y="152" fill="#7dd3fc" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800" text-anchor="middle">Production Safe Rust</text>
+  <text x="171" y="174" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" text-anchor="middle">#![no_std]</text>
+  <text x="171" y="192" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" font-weight="700" text-anchor="middle">#![forbid(unsafe_code)]</text>
+  <text x="171" y="214" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10" text-anchor="middle">waios-rings-verify</text>
+  <text x="171" y="232" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="9.8" text-anchor="middle">7 core ring/DSP/RRNS</text>
+  <text x="171" y="250" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="9.8" text-anchor="middle">&amp; gate functions</text>
+
+  <line x1="294" y1="199" x2="324" y2="199" stroke="#22d3ee" stroke-width="2" marker-end="url(#arr-e1-c)"/>
+
+  <rect x="328" y="128" width="246" height="142" rx="10" fill="#132038" stroke="#22d3ee" stroke-width="1.3"/>
+  <text x="451" y="152" fill="#22d3ee" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800" text-anchor="middle">Inria Charon Extractor</text>
+  <text x="451" y="174" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" text-anchor="middle">rustc MIR -&gt; LLBC</text>
+  <text x="451" y="194" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2" text-anchor="middle">Preserves exact machine</text>
+  <text x="451" y="214" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2" text-anchor="middle">i32/i64/u32/u8 casts,</text>
+  <text x="451" y="234" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2" font-weight="700" text-anchor="middle">truncating % sign rules</text>
+  <text x="451" y="252" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="9.8" text-anchor="middle">&amp; overflow trap checks</text>
+
+  <line x1="574" y1="199" x2="604" y2="199" stroke="#22d3ee" stroke-width="2" marker-end="url(#arr-e1-c)"/>
+
+  <rect x="608" y="128" width="256" height="142" rx="10" fill="#132038" stroke="#34d399" stroke-width="1.3"/>
+  <text x="736" y="152" fill="#6ee7b7" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800" text-anchor="middle">Aeneas (-backend lean)</text>
+  <text x="736" y="174" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" text-anchor="middle">Pure Monadic Result T</text>
+  <text x="736" y="194" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2" text-anchor="middle">Functionalizes borrows;</text>
+  <text x="736" y="214" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.4" font-weight="700" text-anchor="middle">0 SMT Solver Trust</text>
+  <text x="736" y="234" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2" text-anchor="middle">Every bind &lt;- proves</text>
+  <text x="736" y="252" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="9.8" text-anchor="middle">panic/overflow freedom</text>
+
+  <line x1="864" y1="199" x2="894" y2="199" stroke="#34d399" stroke-width="2" marker-end="url(#arr-e1-g)"/>
+
+  <rect x="898" y="128" width="292" height="142" rx="10" fill="#062c24" stroke="#34d399" stroke-width="1.8"/>
+  <text x="1044" y="152" fill="#6ee7b7" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800" text-anchor="middle">WaiosRingsVerify_Aeneas</text>
+  <text x="1044" y="174" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" font-weight="800" text-anchor="middle">0 External Axioms (7/7 Fns)</text>
+  <text x="1044" y="196" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="9.8" text-anchor="middle">SHA-256: ee3c1d522d467b16...</text>
+  <text x="1044" y="216" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="9.8" text-anchor="middle">kulisch · dsp48e2 · rrns_enc</text>
+  <text x="1044" y="234" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="9.8" text-anchor="middle">rrns_hamming · fwht2 · mirror40</text>
+  <text x="1044" y="252" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="9.8" font-weight="700" text-anchor="middle">+ waios_authority_gate_seal</text>
+
+  <!-- LANE 2: Choice-Free Constructive Proof Discipline -->
+  <rect x="28" y="308" width="1184" height="180" rx="14" fill="#0d1729" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1.6"/>
+  <text x="48" y="336" fill="#fde68a" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800">STAGE 2 · Constructive Choice-Free Discipline &amp; Paired Non-Vacuity Witnesses (Lean 4.36.0)</text>
+
+  <rect x="48" y="352" width="366" height="116" rx="10" fill="#1e1a0d" stroke="#fbbf24" stroke-width="1.3"/>
+  <text x="231" y="376" fill="#fde68a" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800" text-anchor="middle">Four Banned Soundness Shortcuts</text>
+  <text x="66" y="398" fill="#fda4af" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.4">✕ 0 sorry / sorryAx      (incomplete proofs)</text>
+  <text x="66" y="418" fill="#fda4af" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.4">✕ 0 ofReduceBool         (no C-compiler trust)</text>
+  <text x="66" y="438" fill="#fda4af" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.4">✕ 0 Classical.choice     (explicit witnesses!)</text>
+  <text x="66" y="456" fill="#fda4af" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.4">✕ 0 Quot.sound           (direct Nat/Int calc)</text>
+
+  <rect x="434" y="352" width="372" height="116" rx="10" fill="#132038" stroke="#38bdf8" stroke-width="1.3"/>
+  <text x="620" y="376" fill="#7dd3fc" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800" text-anchor="middle">Paired +1-Step Tightness Witnesses</text>
+  <text x="452" y="398" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2">✓ K &lt;= 512 exact  &lt;--&gt;  z = 16,777,217 RNE loss</text>
+  <text x="452" y="418" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2">✓ RRNS d_H &gt;= 3   &lt;--&gt;  ±1,890,071,541 d_H = 2</text>
+  <text x="452" y="438" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2">✓ DSP48E2 8-tap   &lt;--&gt;  9-tap -145,161 crosstalk</text>
+  <text x="452" y="456" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10">Makes vacuous (false -&gt; P) specs impossible</text>
+
+  <rect x="826" y="352" width="364" height="116" rx="10" fill="#082822" stroke="#34d399" stroke-width="1.4"/>
+  <text x="1008" y="376" fill="#6ee7b7" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800" text-anchor="middle">Multi-Repository Proof Scale</text>
+  <text x="844" y="398" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.4">• waiOS:      144 choice-free theorems</text>
+  <text x="844" y="418" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.4">• lut-adapt:  218 theorems (1,584 decls)</text>
+  <text x="844" y="438" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.4">• RCE Core: 5,393 theorem constants</text>
+  <text x="844" y="456" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2" font-weight="700">Powers Spec ⊥ Impl factories (/automation-pipelines/)</text>
+
+  <!-- LANE 3: 6-Kernel Independent Replay -->
+  <rect x="28" y="506" width="1184" height="248" rx="14" fill="#062824" stroke="#34d399" stroke-width="2"/>
+  <text x="48" y="534" fill="#6ee7b7" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800">STAGE 3 · Six-Kernel Independent Declaration Replay (58,649 Declarations Verified in 234.9 s)</text>
+
+  <!-- 6 Kernel Cards -->
+  <rect x="48" y="550" width="180" height="106" rx="8" fill="#0b192c" stroke="#22d3ee" stroke-width="1.3"/>
+  <text x="138" y="574" fill="#22d3ee" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" text-anchor="middle">1 · Lean Paranoid</text>
+  <text x="138" y="594" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10" text-anchor="middle">C++ v4.36.0</text>
+  <text x="138" y="614" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="9.8" text-anchor="middle">--paranoid replay</text>
+  <text x="138" y="638" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2" font-weight="700" text-anchor="middle">58,649 PASS</text>
+
+  <rect x="240" y="550" width="180" height="106" rx="8" fill="#0b192c" stroke="#38bdf8" stroke-width="1.3"/>
+  <text x="330" y="574" fill="#7dd3fc" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" text-anchor="middle">2 · lean4lean</text>
+  <text x="330" y="594" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10" text-anchor="middle">Lean-in-Lean [2]</text>
+  <text x="330" y="614" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="9.8" text-anchor="middle">Formalized typecheck</text>
+  <text x="330" y="638" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2" font-weight="700" text-anchor="middle">58,649 PASS</text>
+
+  <rect x="432" y="550" width="180" height="106" rx="8" fill="#0b192c" stroke="#fbbf24" stroke-width="1.3"/>
+  <text x="522" y="574" fill="#fde68a" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" text-anchor="middle">3 · nanoda</text>
+  <text x="522" y="594" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10" text-anchor="middle">Standalone Rust [3]</text>
+  <text x="522" y="614" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="9.8" text-anchor="middle">sorryAx barred</text>
+  <text x="522" y="638" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2" font-weight="700" text-anchor="middle">FULL GRAPH PASS</text>
+
+  <rect x="624" y="550" width="180" height="106" rx="8" fill="#0b192c" stroke="#34d399" stroke-width="1.3"/>
+  <text x="714" y="574" fill="#6ee7b7" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" text-anchor="middle">4 · con-leche</text>
+  <text x="714" y="594" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10" text-anchor="middle">--verified minimal</text>
+  <text x="714" y="614" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="9.8" text-anchor="middle">Strict axiom gate</text>
+  <text x="714" y="638" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2" font-weight="700" text-anchor="middle">58,647 PASS</text>
+
+  <rect x="816" y="550" width="180" height="106" rx="8" fill="#0b192c" stroke="#a78bfa" stroke-width="1.3"/>
+  <text x="906" y="574" fill="#c4b5fd" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" text-anchor="middle">5 · con-ron</text>
+  <text x="906" y="594" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10" text-anchor="middle">--verified minimal</text>
+  <text x="906" y="614" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="9.8" text-anchor="middle">Disjoint reducer</text>
+  <text x="906" y="638" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2" font-weight="700" text-anchor="middle">58,647 PASS</text>
+
+  <rect x="1008" y="550" width="182" height="106" rx="8" fill="#0b192c" stroke="#22d3ee" stroke-width="1.3"/>
+  <text x="1099" y="574" fill="#22d3ee" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" text-anchor="middle">6 · Lean Default</text>
+  <text x="1099" y="594" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10" text-anchor="middle">Clean rebuild</text>
+  <text x="1099" y="614" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="9.8" text-anchor="middle">SHA-256 manifest</text>
+  <text x="1099" y="638" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2" font-weight="700" text-anchor="middle">58,649 PASS</text>
+
+  <!-- Hardware Payoff Strip -->
+  <rect x="48" y="670" width="1142" height="66" rx="8" fill="#091526" stroke="#34d399" stroke-width="1.3"/>
+  <text x="619" y="695" fill="#fde68a" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800" text-anchor="middle">Physical Silicon Payoff (waiOS-H28 · Theorem 19 JouleBit-LUT6 on Real ornith-1.0-9B Layer-0 Slices)</text>
+  <text x="619" y="718" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6" text-anchor="middle">2.05x–2.47x Faster Than Bitsliced · 3.55x–4.37x Lower Zen 5 RAPL reported_j vs. Dense BF16 · Identical BLAKE3: 7af8ecc1...b4ce</text>
+</svg>

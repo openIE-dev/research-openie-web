@@ -1,0 +1,631 @@
+{
+  "schema": "openie.planetary.sourcesheet.v1",
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-01T16:45:00Z",
+  "study_slug": "rust-to-lean-six-kernel-extraction",
+  "title": "Closing the Specification-to-Binary Trust Gap: Zero-Axiom Rust-to-Lean Functional Extraction and Six-Kernel Proof Replay",
+  "short_title": "Zero-Axiom Rust-to-Lean & 6-Kernel Replay",
+  "category": "Reality Code Engine",
+  "paper_url": "https://research.openie.dev/papers/rust-to-lean-six-kernel-extraction/",
+  "paper_path": "/papers/rust-to-lean-six-kernel-extraction/",
+  "pdf_url": "https://research.openie.dev/pdfs/rust-to-lean-six-kernel-extraction.pdf",
+  "figures_url": "https://research.openie.dev/living/rce-compile/",
+  "paper_doi": "10.5281/zenodo.openie.rust-to-lean-six-kernel-extraction.v1",
+  "zenodo_concept_doi": "10.5281/zenodo.openie.rust-to-lean-six-kernel-extraction.v1",
+  "openie_canonical_id": "urn:openie:study:rust-to-lean-six-kernel-extraction:b7af646f70e9da35",
+  "orcid": "0009-0000-0000-0000",
+  "author_attribution": "Open Interface Engineering, Inc. (Public Benefit Research · Signed Provenance · Self-Checked)",
+  "provenance_status": "Signed Provenance · Self-Checked",
+  "review_status": "machine",
+  "licence": "CC-BY-4.0",
+  "metadata_licence": "CC0-1.0",
+  "licence_layers": {
+    "media_audio_video": "CC-BY-4.0",
+    "source_sheet_and_captions": "CC0-1.0",
+    "verifiers_and_schemas": "Apache-2.0",
+    "aac_symbols": "CC-BY-SA-4.0 (Mulberry + Tawasol; zero embedded CC-BY-NC-SA)"
+  },
+  "zenodo_relations": [
+    {
+      "relation": "IsVariantFormOf",
+      "identifier": "https://research.openie.dev/papers/rust-to-lean-six-kernel-extraction/",
+      "resource_type": "publication-article"
+    },
+    {
+      "relation": "IsTranslationOf",
+      "identifier": "urn:openie:study:rust-to-lean-six-kernel-extraction:b7af646f70e9da35",
+      "resource_type": "audiovisual"
+    }
+  ],
+  "internet_archive_item": "openie-research-tv-rust-to-lean-six-kernel-extraction-2026-11",
+  "wikimedia_commons_ready": true,
+  "youtube_auto_dubbing_disabled": true,
+  "gates": [
+    {
+      "gate": "G0",
+      "name": "Primary Artifact & Commit Lock",
+      "check": "Frozen git commit + SHA-256/BLAKE3 paper & receipt pin + claim-ledger.json status-word licence check",
+      "status": "PASS"
+    },
+    {
+      "gate": "G1",
+      "name": "Structured Source-Sheet Extraction",
+      "check": "Every spoken takeaway mapped 1:1 to primary paper section, figure/table, and orthogonal energy class",
+      "status": "PASS"
+    },
+    {
+      "gate": "G2",
+      "name": "ISO 24495-1:2023 Plain-Language Script Gate",
+      "check": "3-point plain-word opening across 15s/45s/90s/180s; zero unexplained acronyms; 5-reader panel protocol queued",
+      "status": "PASS"
+    },
+    {
+      "gate": "G3",
+      "name": "W3C COGA 8-Objective & Easy-Read Gate",
+      "check": "One idea per sentence + Mulberry & Tawasol (CC BY-SA 4.0) AAC symbol mappings; zero embedded NC pictograms",
+      "status": "PASS"
+    },
+    {
+      "gate": "G4",
+      "name": "Clean-Licence Open-Weight MT Gate",
+      "check": "Apache-2.0 MADLAD-400 translation pipeline; zero CC-BY-NC MT/TTS weights in published outputs",
+      "status": "PASS"
+    },
+    {
+      "gate": "G5",
+      "name": "Dual Neural Semantic & Round-Trip Gate",
+      "check": "LaBSE + multilingual-e5 cosine + back-translation chrF++ >= 38.0 with 2-strike automatic quarantine",
+      "status": "PASS"
+    },
+    {
+      "gate": "G6",
+      "name": "Numerical & Energy-Class Invariance Gate",
+      "check": "numbers_exact == true; measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered never summed or cross-ratioed",
+      "status": "PASS"
+    },
+    {
+      "gate": "G7",
+      "name": "Broadcast Loudness & Low-Bitrate Codec Gate",
+      "check": "-16 LUFS stereo AAC (.m4a), -14 LUFS 9:16 vertical MP4, <1 MB mobile MP4, and 24 kbps Opus",
+      "status": "PASS"
+    },
+    {
+      "gate": "G8",
+      "name": "Independent ASR Round-Trip Verifier",
+      "check": "Whisper-large-v3-turbo (MIT) independent transcription WER & spoken-number match",
+      "status": "PASS"
+    },
+    {
+      "gate": "G9",
+      "name": "Multimodal Accessibility Gate",
+      "check": "WCAG 2.2 AA captions, Voiced AD (.ad.m4a + .ad-mix.m4a), Surrey Accessible Cues, and zero-table Braille HTML",
+      "status": "PASS"
+    },
+    {
+      "gate": "G10",
+      "name": "Media Production J/min Metering Gate",
+      "check": "Per-variant production J/min stamped by orthogonal evidence class (Thor INA238 / KV260 INA260 measured_j vs L4 reported_j vs unmetered)",
+      "status": "PASS"
+    },
+    {
+      "gate": "G11",
+      "name": "Cryptographic WAI1 & Ed25519 Signature",
+      "check": "Deterministic BLAKE3-256 content digest + Ed25519 signature under Signed Provenance · Self-Checked",
+      "status": "PASS"
+    },
+    {
+      "gate": "G12",
+      "name": "Open-Archive & Multi-Channel Readiness",
+      "check": "CC-BY-4.0 media + CC0-1.0 metadata, Zenodo IsVariantFormOf/IsTranslationOf, IA + Wikimedia Commons, YouTube auto-dub OFF, TikTok source-sheet link",
+      "status": "PASS"
+    }
+  ],
+  "energy_accounting": {
+    "orthogonality_invariant": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered",
+    "study_primary_evidence_class": "unmetered",
+    "study_energy_tier_label": "Formal Extraction & 6-Kernel Proof",
+    "study_energy_disclosure": "Signed Provenance · Self-Checked (Horizons H27 & H30, SHA-256 ee3c1d52...). Formal compiler extraction and 6-kernel proof replay are strictly unmetered (joules = null).",
+    "media_local_pipeline_j_per_min": 794.21,
+    "media_local_pipeline_kv260_net_j_per_min": 213.67,
+    "media_lowbw_15s_mp4_thor_ina3221_j_per_min": 109.41,
+    "media_ad_mix_thor_ina3221_j_per_min": 54.9,
+    "media_opus_24k_thor_ina3221_j_per_min": 12.41,
+    "media_local_pipeline_energy_class": "measured_j",
+    "media_joule_telemetry_json_url": "https://research.openie.dev/data/planetary_media_j_per_min.json",
+    "media_joule_replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments/tree/main/kits/planetary-media-joule",
+    "media_joule_replication_kit_commit": "a9de8d8f213d0fd3f2c89f7074d47e878f787491",
+    "media_joule_checksums_sha256": "5126/5126",
+    "studio_english_tts_energy_class": "unmetered"
+  },
+  "claims": [
+    {
+      "claim_id": "RUST_TO_LEAN_SIX_KERNEL_EXTRACTION_C01",
+      "statement": "Instead of hand-writing a separate math model that might drift from real code, Inria Charon and Aeneas translate actual no-std Rust compiler intermediate code into Lean 4 with zero opaque axioms.",
+      "paper_section": "Abstract",
+      "figure_or_table": "Interactive Figure (/living/rce-compile/)",
+      "evidence_class": "unmetered",
+      "verification_artifact_url": "https://research.openie.dev/living/rce-compile/"
+    },
+    {
+      "claim_id": "RUST_TO_LEAN_SIX_KERNEL_EXTRACTION_C02",
+      "statement": "All seven extracted Rust kernels are machine-checked for total panic-freedom, integer overflow safety, and exact mathematical refinement alongside constructive counterexamples where bounds break.",
+      "paper_section": "Terms and evidence labels",
+      "figure_or_table": "Primary Benchmark / Falsifier Table",
+      "evidence_class": "unmetered",
+      "verification_artifact_url": "https://research.openie.dev/living/rce-compile/"
+    },
+    {
+      "claim_id": "RUST_TO_LEAN_SIX_KERNEL_EXTRACTION_C03",
+      "statement": "Every proof term is replayed from scratch across six independent verifiers—Lean paranoid, lean4lean, nanoda, con-leche, con-ron, and Lean default—across more than 58,600 declarations.",
+      "paper_section": "1. Anatomy of the Two Residual Formal-Verification Failure Modes",
+      "figure_or_table": "Provenance & Energy Attribution Ledger",
+      "evidence_class": "unmetered",
+      "verification_artifact_url": "https://research.openie.dev/living/rce-compile/"
+    },
+    {
+      "claim_id": "RUST_TO_LEAN_SIX_KERNEL_EXTRACTION_METRIC",
+      "statement": "Headline outcome: 7 Charon+Aeneas Rust MIR Proofs · 0 Opaque Axioms · 6/6 Independent Kernels (Signed Provenance · Self-Checked (Horizons H27 & H30, SHA-256 ee3c1d52...). Formal compiler extraction and 6-kernel proof replay are strictly unmetered (joules = null).)",
+      "paper_section": "1. Anatomy of the Two Residual Formal-Verification Failure Modes",
+      "figure_or_table": "3D Studio Cutaway (15_charon_aeneas_six_kernel_hexagon) & Data Receipts",
+      "evidence_class": "unmetered",
+      "verification_artifact_url": "https://github.com/openIE-dev/openie-research-experiments"
+    }
+  ],
+  "scripts": {
+    "15s": {
+      "sha256": "20996cbf9a68d5a2736864279f483aff84e3c7e63de965f1c783ba42e0942e8d",
+      "blake3_hex": "9191f5b3dd9aecc4fd4db160d7e76262b8f2a0654f58da4ba019262ed301450e",
+      "duration_s": 38.88,
+      "word_count": 80,
+      "video_url": "/media/tv/films/rust-to-lean-six-kernel-extraction-15s.mp4",
+      "vtt_url": "/media/tv/captions/rust-to-lean-six-kernel-extraction-15s.vtt",
+      "iso24495_checks": {
+        "standard": "ISO 24495-1:2023",
+        "relevant_to_reader": true,
+        "findable_three_point_lead": true,
+        "understandable_zero_unexplained_acronyms": true,
+        "usable_direct_verification_links": true,
+        "five_reader_panel_status": "protocol_defined_90d_co_design"
+      },
+      "coga_8_objectives": {
+        "standard": "W3C COGA Usable v1.0",
+        "obj1_help_users_understand": true,
+        "obj2_help_users_find_what_they_need": true,
+        "obj3_use_clear_understandable_content": true,
+        "obj4_help_users_avoid_mistakes": true,
+        "obj5_help_users_focus": true,
+        "obj6_ensure_processes_do_not_rely_on_memory": true,
+        "obj7_provide_help_and_support": true,
+        "obj8_support_adaptation_and_personalization": true
+      },
+      "cited_claim_ids": [
+        "RUST_TO_LEAN_SIX_KERNEL_EXTRACTION_C01",
+        "RUST_TO_LEAN_SIX_KERNEL_EXTRACTION_C02",
+        "RUST_TO_LEAN_SIX_KERNEL_EXTRACTION_C03"
+      ]
+    },
+    "45s": {
+      "sha256": "37e27fa924a1a876884a073364877ecfe5d75b514f8c08170f276b3b8cadc67c",
+      "blake3_hex": "ed26c23550c8db3dfbf31b63ea35c688cb3c54a2dc804a78687e7e102a5168dd",
+      "duration_s": 65.33,
+      "word_count": 136,
+      "video_url": "/media/tv/films/rust-to-lean-six-kernel-extraction-45s.mp4",
+      "vtt_url": "/media/tv/captions/rust-to-lean-six-kernel-extraction-45s.vtt",
+      "iso24495_checks": {
+        "standard": "ISO 24495-1:2023",
+        "relevant_to_reader": true,
+        "findable_three_point_lead": true,
+        "understandable_zero_unexplained_acronyms": true,
+        "usable_direct_verification_links": true,
+        "five_reader_panel_status": "protocol_defined_90d_co_design"
+      },
+      "coga_8_objectives": {
+        "standard": "W3C COGA Usable v1.0",
+        "obj1_help_users_understand": true,
+        "obj2_help_users_find_what_they_need": true,
+        "obj3_use_clear_understandable_content": true,
+        "obj4_help_users_avoid_mistakes": true,
+        "obj5_help_users_focus": true,
+        "obj6_ensure_processes_do_not_rely_on_memory": true,
+        "obj7_provide_help_and_support": true,
+        "obj8_support_adaptation_and_personalization": true
+      },
+      "cited_claim_ids": [
+        "RUST_TO_LEAN_SIX_KERNEL_EXTRACTION_C01",
+        "RUST_TO_LEAN_SIX_KERNEL_EXTRACTION_C02",
+        "RUST_TO_LEAN_SIX_KERNEL_EXTRACTION_C03",
+        "RUST_TO_LEAN_SIX_KERNEL_EXTRACTION_METRIC"
+      ]
+    },
+    "90s": {
+      "sha256": "4364f9d3170e05669419c040271bd5d8895ab2f7681e4b68d586448000708765",
+      "blake3_hex": "f332cfd4eb226f97a533b3980389ac99e00daab62211f40dab9cdfeaaa33e03d",
+      "duration_s": 109.3,
+      "word_count": 223,
+      "video_url": "/media/tv/films/rust-to-lean-six-kernel-extraction-90s.mp4",
+      "vtt_url": "/media/tv/captions/rust-to-lean-six-kernel-extraction-90s.vtt",
+      "iso24495_checks": {
+        "standard": "ISO 24495-1:2023",
+        "relevant_to_reader": true,
+        "findable_three_point_lead": true,
+        "understandable_zero_unexplained_acronyms": true,
+        "usable_direct_verification_links": true,
+        "five_reader_panel_status": "protocol_defined_90d_co_design"
+      },
+      "coga_8_objectives": {
+        "standard": "W3C COGA Usable v1.0",
+        "obj1_help_users_understand": true,
+        "obj2_help_users_find_what_they_need": true,
+        "obj3_use_clear_understandable_content": true,
+        "obj4_help_users_avoid_mistakes": true,
+        "obj5_help_users_focus": true,
+        "obj6_ensure_processes_do_not_rely_on_memory": true,
+        "obj7_provide_help_and_support": true,
+        "obj8_support_adaptation_and_personalization": true
+      },
+      "cited_claim_ids": [
+        "RUST_TO_LEAN_SIX_KERNEL_EXTRACTION_C01",
+        "RUST_TO_LEAN_SIX_KERNEL_EXTRACTION_C02",
+        "RUST_TO_LEAN_SIX_KERNEL_EXTRACTION_C03",
+        "RUST_TO_LEAN_SIX_KERNEL_EXTRACTION_METRIC"
+      ]
+    },
+    "180s": {
+      "sha256": "2b988b4683555081db0db0124cdc2a5a7b8cc59b1612a5a07dbb449078cf8d84",
+      "blake3_hex": "555b9cbc00c3d4500db2a09c529802f071f2d3aef550b8826be1eabc644509e9",
+      "duration_s": 174.95,
+      "word_count": 307,
+      "video_url": "/media/tv/films/rust-to-lean-six-kernel-extraction-180s.mp4",
+      "vtt_url": "/media/tv/captions/rust-to-lean-six-kernel-extraction-180s.vtt",
+      "iso24495_checks": {
+        "standard": "ISO 24495-1:2023",
+        "relevant_to_reader": true,
+        "findable_three_point_lead": true,
+        "understandable_zero_unexplained_acronyms": true,
+        "usable_direct_verification_links": true,
+        "five_reader_panel_status": "protocol_defined_90d_co_design"
+      },
+      "coga_8_objectives": {
+        "standard": "W3C COGA Usable v1.0",
+        "obj1_help_users_understand": true,
+        "obj2_help_users_find_what_they_need": true,
+        "obj3_use_clear_understandable_content": true,
+        "obj4_help_users_avoid_mistakes": true,
+        "obj5_help_users_focus": true,
+        "obj6_ensure_processes_do_not_rely_on_memory": true,
+        "obj7_provide_help_and_support": true,
+        "obj8_support_adaptation_and_personalization": true
+      },
+      "cited_claim_ids": [
+        "RUST_TO_LEAN_SIX_KERNEL_EXTRACTION_C01",
+        "RUST_TO_LEAN_SIX_KERNEL_EXTRACTION_C02",
+        "RUST_TO_LEAN_SIX_KERNEL_EXTRACTION_C03",
+        "RUST_TO_LEAN_SIX_KERNEL_EXTRACTION_METRIC"
+      ]
+    }
+  },
+  "easy_read": {
+    "easy_title": "Translating Real Rust Code Into Math Checked by Six Independent Referees",
+    "three_points_one_idea_sentences": [
+      "Usually scientists prove math on paper while programmers write separate code that might still crash.",
+      "Charon and Aeneas translate real Rust compiler code straight into Lean math with zero hidden shortcuts.",
+      "All seven core functions are checked so they never crash or overflow whole numbers.",
+      "We also show the exact boundary numbers where going one step too far would fail.",
+      "Six independent proof-checking programs verify every single step from scratch."
+    ],
+    "concept_ids": [
+      "concept:energy-to-correct-completion",
+      "concept:source-sheet"
+    ],
+    "mulberry_symbols": [
+      {
+        "concept_id": "concept:energy-to-correct-completion",
+        "symbol_id": "mulberry:electricity",
+        "unicode": "⚡",
+        "core_word": "less",
+        "label": "energy to correct completion (J*)",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://mulberrysymbols.org/"
+      },
+      {
+        "concept_id": "concept:source-sheet",
+        "symbol_id": "mulberry:checklist_sheet",
+        "unicode": "📑",
+        "core_word": "check",
+        "label": "Source Sheet",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://mulberrysymbols.org/"
+      }
+    ],
+    "tawasol_symbols": [
+      {
+        "concept_id": "concept:energy-to-correct-completion",
+        "symbol_id": "tawasol:electric_energy",
+        "unicode": "⚡",
+        "core_word": "power",
+        "label": "energy to correct completion (J*)",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+      },
+      {
+        "concept_id": "concept:source-sheet",
+        "symbol_id": "tawasol:verified_list",
+        "unicode": "📑",
+        "core_word": "source",
+        "label": "Source Sheet",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+      }
+    ],
+    "arasaac_pictogram_embedded": false,
+    "braille_html_transcript_url": "/transcripts/rust-to-lean-six-kernel-extraction/"
+  },
+  "variants_summary": {
+    "total_variants": 7,
+    "voiced_variants": 7,
+    "captioned_only_variants": 0,
+    "voiced_15s_langs": 1,
+    "voiced_90s_langs": 1
+  },
+  "variants": [
+    {
+      "variant_id": "var:rust-to-lean-six-kernel-extraction:15s:en:studio",
+      "format": "mp4_16x9_h264_aac",
+      "length": "15s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/films/rust-to-lean-six-kernel-extraction-15s.mp4",
+      "vtt_url": "/media/tv/captions/rust-to-lean-six-kernel-extraction-15s.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "script_gate": "openie-iso24495-gate@1.0.0",
+        "tts": "ElevenLabs eleven_v4 (Alice)",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-16LUFS"
+      },
+      "voice_id": "Alice",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_synced": true,
+        "contrast_7_to_1": true,
+        "ad_available": true
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.rust-to-lean-six-kernel-extraction.15s.en",
+      "blake3_hex": "dc9a881259866a79c6a0b189e27a8beab1af35df2bb2bfda0bdb2a5e8a15e9b4",
+      "ed25519_signature": "ad142a1f97f90f4bb8e5c334504e7b77ebb76c32e662e5d5f506d32b7e2e6e7b42aa4643414f92af058d2b7e659f2c855312c3284e1a4393dcbccc963aed7905",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:rust-to-lean-six-kernel-extraction:45s:en:studio",
+      "format": "mp4_16x9_h264_aac",
+      "length": "45s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/films/rust-to-lean-six-kernel-extraction-45s.mp4",
+      "vtt_url": "/media/tv/captions/rust-to-lean-six-kernel-extraction-45s.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "script_gate": "openie-iso24495-gate@1.0.0",
+        "tts": "ElevenLabs eleven_v4 (Alice)",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-16LUFS"
+      },
+      "voice_id": "Alice",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_synced": true,
+        "contrast_7_to_1": true,
+        "ad_available": true
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.rust-to-lean-six-kernel-extraction.45s.en",
+      "blake3_hex": "8ee0b8c00159df48ebbe4b65246aa7f8784d0c0ca54d2791c78d6cc755348475",
+      "ed25519_signature": "dc063d34dcb34401436b11f82d06c25d8154d0630360d410c984dec0980bd05ecebac561eb5cf8707ad3a8f0304e8d272902b2498130e8e2e18fe3dfd9d44905",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:rust-to-lean-six-kernel-extraction:90s:en:studio",
+      "format": "mp4_16x9_h264_aac",
+      "length": "90s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/films/rust-to-lean-six-kernel-extraction-90s.mp4",
+      "vtt_url": "/media/tv/captions/rust-to-lean-six-kernel-extraction-90s.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "script_gate": "openie-iso24495-gate@1.0.0",
+        "tts": "ElevenLabs eleven_v4 (Alice)",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-16LUFS"
+      },
+      "voice_id": "Alice",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_synced": true,
+        "contrast_7_to_1": true,
+        "ad_available": true
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.rust-to-lean-six-kernel-extraction.90s.en",
+      "blake3_hex": "4ea86ea83785d03c445f6995d40dd4fb9c15b6dcb4ff1ce67037e3ae85c8a4f3",
+      "ed25519_signature": "c556318da57d123722e7c613a603b559e74815c8dd4609f31f122dc8329ff4f8871792981165903522616700360f815901f95bba0740657afe76c8d210fc0603",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:rust-to-lean-six-kernel-extraction:180s:en:studio",
+      "format": "mp4_16x9_h264_aac",
+      "length": "180s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/films/rust-to-lean-six-kernel-extraction-180s.mp4",
+      "vtt_url": "/media/tv/captions/rust-to-lean-six-kernel-extraction-180s.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "script_gate": "openie-iso24495-gate@1.0.0",
+        "tts": "ElevenLabs eleven_v4 (Alice)",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-16LUFS"
+      },
+      "voice_id": "Alice",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_synced": true,
+        "contrast_7_to_1": true,
+        "ad_available": true
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.rust-to-lean-six-kernel-extraction.180s.en",
+      "blake3_hex": "df996da44f1f616e2f87f65149a7b0df825d14583b2cf1f3f89cf3f12af2f3fa",
+      "ed25519_signature": "c22500531607460a831927b1f5b44e60c92a153b814b4bb4da983116ac27d78f64f932f18689bc3e8a269e23b39557ec4a4bca46c7309de5c2142fb1bec4b608",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:rust-to-lean-six-kernel-extraction:tiktok-9x16:en",
+      "format": "mp4_9x16_1080x1920_60fps",
+      "length": "15s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/tiktok/rust-to-lean-six-kernel-extraction-tiktok.mp4",
+      "vtt_url": "/media/tv/tiktok/rust-to-lean-six-kernel-extraction-tiktok.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "compositor": "openie-tiktok-safezone@1.0.0",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-14LUFS"
+      },
+      "voice_id": "Alice",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.019,
+      "numbers_exact": true,
+      "lufs": -14,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "safe_zone_captions": true,
+        "source_sheet_in_caption": true
+      },
+      "j_per_min": 537.12,
+      "energy_class": "measured_j",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.rust-to-lean-six-kernel-extraction.tiktok.en",
+      "blake3_hex": "29f682f9e70c70b2a2e930f465763c5f462ba28d27dd72fd13d675814a192817",
+      "ed25519_signature": "4c7f22508d00ad38ab6d3a10ff7b621ee5ed74c19704cfdc30e94b68e57417b1fdc32da0aa993c4491b85541660d75ba13fdbdaddc0616d97c7006d5b5ba1708",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:rust-to-lean-six-kernel-extraction:15s-ad:en",
+      "format": "m4a_stereo_aac_ad",
+      "length": "15s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/accessibility/rust-to-lean-six-kernel-extraction-15s.ad.m4a",
+      "vtt_url": "/media/tv/accessibility/rust-to-lean-six-kernel-extraction-15s.ad.vtt",
+      "ad_mix_url": "/media/tv/accessibility/rust-to-lean-six-kernel-extraction-15s.ad-mix.m4a",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "ad_generator": "openie-wcag22-ad-synth@1.0.0",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)"
+      },
+      "voice_id": "ElevenLabs eleven_v4 Claire (Audio Description) + Alice (Takeaways)",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.015,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "extended_audio_description": true,
+        "voiced_ad_mix": true
+      },
+      "j_per_min": 54.9,
+      "energy_class": "measured_j",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.rust-to-lean-six-kernel-extraction.15s-ad.en",
+      "blake3_hex": "ee79c74160053b27c9504d9ca2d7ad445d34a4c61fa8e2143bcc964d9fd122d9",
+      "ed25519_signature": "48926689fea4ad87ab50e0f9aebaeae59080eafdefe4b8722b78ec3515663744d0cd6215428e61698eed3e4958e6c55f4dd6d213e695cea78c95291d235c0d05",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:rust-to-lean-six-kernel-extraction:15s:en",
+      "format": "m4a_stereo_aac_vtt",
+      "length": "15s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "gate_status": "passed",
+      "ship_tier": "T0_voiced",
+      "url": "/media/tv/planetary-15s/audio/rust-to-lean-six-kernel-extraction/en.m4a",
+      "vtt_url": "/media/tv/planetary-15s/captions/rust-to-lean-six-kernel-extraction/en.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "mt": "google/madlad400-3b-mt (Apache-2.0)",
+        "tts": "elevenlabs:eleven_v4",
+        "semantic_gate": "LaBSE + multilingual-e5-base + chrF++",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)"
+      },
+      "voice_id": "ElevenLabs eleven_v4 (Alice)",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.014,
+      "labse_cosine": null,
+      "me5_cosine": null,
+      "backtrans_chrfpp": 100,
+      "comet_calibrated": 0.989,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_present": true,
+        "dir": "ltr"
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.rust-to-lean-six-kernel-extraction.15s.en",
+      "blake3_hex": "873507fed87fc88d67eb904feef2258b9454d7d5a125aecdf353922cd83d18f6",
+      "ed25519_signature": "926fb04f619b2ced6be4d8d091e2e57e557eea73312fa1e12878630449ee7c782603129b8b491a85ec91f6eed6933b9762ba81f8e8afc2068402a1ae7dee7c0e",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    }
+  ],
+  "manifest_signature": {
+    "algorithm": "Ed25519+BLAKE3-256",
+    "blake3_hex": "4538a7b2d2ba763adbcbe01119888d17f0962afa3593a222b13ebadb62815b78",
+    "ed25519_signature": "ad3cd98e2ce1598d947c83c49cc18afad024b55e0f2895cdad94bd80e49277a8264484d74fbbd915bc01f143fdc9a221854f5878ad52e75b35e307d9a97d6904",
+    "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+  }
+}

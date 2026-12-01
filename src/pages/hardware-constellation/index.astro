@@ -1,0 +1,1254 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const RINGS = [
+  { id: 'R0', name: 'R0 · Sub-Bit Boolean & BenesLUT6', bpw: '0.0–0.5 BPW', desc: 'Zero runtime multiplies; truth tables map straight onto FPGA LUT6s, MCUs, and crystallized G0 gates.' },
+  { id: 'R1', name: 'R1 · E8 Gosset & Leech Λ24 Lattice VQ', bpw: '1.5–2.0 BPW', desc: 'Optimal 8D/24D sphere packing decoded via exact XOR + integer parity on memory-bound CPUs, GPUs, and DRAM-PIM.' },
+  { id: 'R2', name: 'R2 · Dyadic PoT, APoT & LNS', bpw: '2.0–4.0 BPW', desc: 'Multiplierless shift-add arithmetic with 48–96 dB outlier dynamic range and 100% binary state density.' },
+  { id: 'R3', name: 'R3 · Pentary / MXINT4 / MXINT8 (K ≤ 512)', bpw: '2.3–8.0 BPW', desc: 'Drives 100% of hardened TPU MXUs, GPU Tensor Cores, NPUs, and FPGA DSP48E2s inside the 24-bit exact integer window.' },
+  { id: 'R4', name: 'R4 · Carry-Free RNS / RRNS & NTT', bpw: 'Exact Modular', desc: 'Splits wide math into parallel 8-bit residue channels ({251,253,255,256,241,247}) with d_H ≥ 3 1-cycle fault healing.' },
+  { id: 'R5', name: 'R5 · Tropical (max,+) & L1 AdderNet', bpw: 'Exact i8/i16', desc: 'Replaces multiplies with |w − x| and idempotent comparator trees for P4 SmartNICs, DPUs, and dynamic programming.' },
+  { id: 'R6', name: 'R6 · Integer Clifford PGA & Quaternions', bpw: 'Exact Rotor', desc: 'Exact 3D SE(3) rigid-body equivariance for robotics kinematics, CAD geometry, and structural biology.' },
+  { id: 'R7', name: 'R7 · Physical Propose & Digital Certify', bpw: '1 Spike / Qubit', desc: 'Harnesses QPUs, photonic waveguides, p-bit thermal silicon, and SNNs behind an exact integer witness C(z*) = 1.' },
+  { id: 'R8', name: 'R8 · Pinned IEEE-754 f32/f64 & Kulisch', bpw: '32b / 64b / 4,352b', desc: '616-decade dynamic range via vertical canonical pairwise f32 trees, 106-bit Dot2, and 4,352-bit exact superaccumulators.' },
+];
+
+const SIX_NEW_PAPERS = [
+  { slug: '/papers/liquid-silicon/', sheet: '/sourcesheets/liquid-silicon/', title: 'Liquid Silicon & 4-Vendor Quorum', kit: 'Kit #11' },
+  { slug: '/papers/post-posix-single-level-store/', sheet: '/sourcesheets/post-posix-single-level-store/', title: 'Post-POSIX Single-Level Store (2.92 ns)', kit: 'Kit #12' },
+  { slug: '/papers/numeric-regime-reconciliation/', sheet: '/sourcesheets/numeric-regime-reconciliation/', title: 'Numeric Regime Reconciliation (Ring R8)', kit: 'Kit #13' },
+  { slug: '/papers/sel4-heterogeneous-hil-consensus/', sheet: '/sourcesheets/sel4-heterogeneous-hil-consensus/', title: '37-PD seL4 Heterogeneous HIL Consensus', kit: 'Kit #14' },
+  { slug: '/papers/isa-agnostic-computing/', sheet: '/sourcesheets/isa-agnostic-computing/', title: '11-ISA Agnostic Computing & 14 Fabrics', kit: 'Kit #15' },
+  { slug: '/papers/rust-to-lean-six-kernel-extraction/', sheet: '/sourcesheets/rust-to-lean-six-kernel-extraction/', title: 'Rust-to-Lean 6-Kernel MIR Extraction', kit: 'Kit #16' },
+];
+
+const FALSIFIERS = [
+  [
+    'HC-F1 · 11-ISA Width & Endian Invariance',
+    'Any compliant 32-bit or 64-bit, Little-Endian or Big-Endian CPU target diverges by >= 1 bit from BLAKE3 840d67d0…8956d on Q24, E8, BinaryHV, and SHA-256 Merkle evaluation.',
+    '11 / 11 targets match 840d67d0…8956d bit-for-bit; isolated QEMU 5.1.0 s390x TCG vector-float bug documented transparently.',
+  ],
+  [
+    'HC-F2 · Cache-Residency & Batch Crossover',
+    'Block64 LUT6 beats native SIMD f32 FPU when weights reside inside L2/L3 cache at Batch = 64, or f32 beats LUT6 when cold weights spill 1 MB edge L2 at Batch = 1.',
+    'Both extremes refuted empirically: LUT6 wins 1.22× / 1.18× measured_j on Thor Batch=1 L2 spill; f32 FPU wins 1.66×–4.75× cache-hot or Batch=64.',
+  ],
+  [
+    'HC-F3 · Kulisch 4,352-Bit Ledger Associativity',
+    'Permuting multi-scale energy receipts (+10^120, +1, +2.8709267e-21, −10^120, −1 J) alters the ExactF64Superaccumulator [u64; 68] readout or hallucinates negative joules.',
+    '0 ULP variance across all permutations (+2.8709267e-21 J recovered exactly vs −1.0 J in naive f64 and −5.96e-8 J in Q24).',
+  ],
+  [
+    'HC-F4 · 37-PD seL4 Microjoule Conservation',
+    'Any of the 12 cold power-loss reboots (336 rounds) violates I1 = 128 µJ (112 + 11 + 1 + 4 µJ) or introduces >0 writable shared mappings into passive gates PD #29 / PD #30.',
+    '12 / 12 cold reboots and 336 / 336 rounds pass with 0 RW mappings across all 22 passive gates and +0 Ring-0 kernel LoC.',
+  ],
+  [
+    'HC-F5 · Six-Kernel Proof & Tightness Witnesses',
+    'Any of the 6 independent Lean checkers flags sorryAx, Classical.choice, or ofReduceBool on the choice-free core, or boundary counterexamples fail to trigger at K=2^24+1, 9-tap DSP48E2, or ±1,890,071,541.',
+    'All 6 kernels pass (0 sorry, 7/7 zero-axiom Charon/Aeneas Rust MIR specs); all 3 tightness counterexamples constructively verified.',
+  ],
+];
+
+const ld = {
+  '@context': 'https://schema.org',
+  '@type': 'TechArticle',
+  headline: 'The Silicon Constellation: Lower Cone of the Computation Hourglass Across 11 ISAs, 14 Fabrics & R0–R8 Rings',
+  url: 'https://research.openie.dev/hardware-constellation/',
+  description:
+    'Interactive bridge exploring the lower cone of the Constellation Hourglass: 11 CPU instruction sets ({32-bit, 64-bit} × {LE, BE}), 14 global accelerator families, R0–R8 deterministic rings, 4-regime numeric crossover, Kulisch 4,352-bit exact ledgers, 37-PD seL4 HIL consensus, and 6-kernel Charon/Aeneas proofs.',
+  author: { '@type': 'Organization', name: 'Open Interface Engineering, Inc.', url: 'https://openie.dev' },
+  publisher: { '@type': 'Organization', name: 'Open Interface Engineering, Inc.', url: 'https://openie.dev' },
+  dateModified: '2026-12-01',
+};
+---
+
+<Layout
+  title="The Silicon Constellation: 11 ISAs, 14 Fabrics & R0–R8 Rings"
+  description="The lower cone of the Constellation Hourglass: how 11 CPU instruction sets and 14 global compute fabrics converge through R0–R8 deterministic rings, 37-PD seL4 consensus, and 6-kernel Lean 4 proofs."
+>
+  <script slot="head" type="application/ld+json" is:inline set:html={JSON.stringify(ld)} />
+
+  <!-- ALLUSION HERO: LOWER CONE OF THE CONSTELLATION HOURGLASS -->
+  <section id="hero-stage" class="relative min-h-[80vh] py-20 md:py-32 flex items-center overflow-hidden border-b border-brand-border/60">
+    <picture class="pointer-events-none absolute inset-0 z-0">
+      <source srcset="/media/bridges/hardware-constellation-hourglass.webp" type="image/webp" />
+      <img
+        src="/media/bridges/hardware-constellation-hourglass.png"
+        alt="Celestial brass-and-glass hourglass where upper starlight constellations converge to one golden crystal at the waist and refract into 11 processor architectures, E8 polyhedra, optical waveguides, and seL4 shields below"
+        width="1376"
+        height="768"
+        fetchpriority="high"
+        class="hc-hero-img w-full h-full object-cover object-center opacity-45"
+      />
+    </picture>
+    <div class="hc-hero-scrim pointer-events-none absolute inset-0 z-1" aria-hidden="true"></div>
+    <canvas
+      id="hc-hero-canvas"
+      class="pointer-events-none absolute inset-0 w-full h-full z-2 opacity-80"
+      aria-hidden="true"
+    ></canvas>
+
+    <div class="relative z-10 w-full max-w-6xl mx-auto px-6 md:px-12">
+      <div class="flex flex-wrap items-center gap-2.5 mb-7">
+        <span class="font-mono text-[10.5px] tracking-[0.16em] uppercase px-3.5 py-1.5 rounded-full bg-brand-amber text-[#090b10] font-bold">
+          Lower Cone of the Hourglass &middot; Silicon Constellation
+        </span>
+        <span class="font-mono text-[11px] px-3.5 py-1.5 rounded-full border border-emerald-400/40 bg-emerald-500/10 text-emerald-300">
+          Signed Provenance &middot; Self-Checked
+        </span>
+        <span class="font-mono text-[11px] px-3.5 py-1.5 rounded-full border border-brand-cyan/40 bg-brand-cyan/10 text-brand-cyan">
+          measured_j &perp; reported_j &perp; est_j &perp; unmetered
+        </span>
+      </div>
+
+      <h1 class="font-display text-3xl sm:text-5xl md:text-6xl font-bold tracking-[-0.03em] leading-[1.08] text-brand-white max-w-5xl">
+        12,117 languages meet at the waist. <span class="text-brand-amber">11 ISAs &amp; 14 fabrics shine below.</span>
+      </h1>
+
+      <p class="mt-7 font-body text-base sm:text-lg md:text-xl text-brand-light leading-[1.8] max-w-3xl">
+        Picture computing as a giant <strong class="text-brand-white">Hourglass</strong>. In the upper cone (<a href="/constellation/" class="text-brand-cyan hover:underline">/constellation/</a>), <strong class="text-brand-white">12,117 programming languages</strong> (<strong class="text-brand-cyan">270</strong> measured grammars) narrow onto <strong class="text-brand-amber">131 universal building blocks</strong>. Here in the lower cone, that single verified waist fans out across <strong class="text-brand-white">11 CPU instruction sets</strong> (<code class="text-brand-cyan">32/64-bit &times; Little/Big-Endian</code>) and <strong class="text-brand-white">14 global accelerator families</strong> through <strong class="text-emerald-300">9 exact algebraic rings (R0&ndash;R8)</strong>—leaving zero silicon dark and zero bits of drift.
+      </p>
+
+      <div class="hero-cta-row mt-10 flex flex-wrap items-center gap-3.5">
+        <a
+          href="#hourglass-star-chart"
+          class="hero-cta min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-semibold px-6 py-3 rounded-full bg-brand-amber text-[#090b10] no-underline hover:bg-brand-gold transition-all shadow-lg shadow-brand-amber/20"
+        >
+          Explore 11-ISA + 14-Fabric Star Chart ↓
+        </a>
+        <a
+          href="#numeric-crossover"
+          class="hero-cta min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-medium px-6 py-3 rounded-full border border-brand-cyan/50 bg-brand-cyan/10 text-brand-cyan no-underline hover:bg-brand-cyan/20 transition-all"
+        >
+          LUT6 vs. Float &amp; Kulisch Explorer ↓
+        </a>
+        <a
+          href="#sel4-hil"
+          class="hero-cta min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-medium px-5 py-3 rounded-full border border-emerald-400/45 bg-emerald-500/10 text-emerald-300 no-underline hover:bg-emerald-500/20 transition-all"
+        >
+          37-PD seL4 &amp; 6-Kernel Proofs ↓
+        </a>
+        <a
+          href="/liquid-silicon/"
+          class="hero-cta min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-medium px-5 py-3 rounded-full border border-brand-border bg-white/[0.04] text-brand-white no-underline hover:border-brand-amber/60 transition-all"
+        >
+          💧 Liquid Silicon Bridge →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 1 (PLAIN DEFAULT): CLEAN TOP-RULED HOURGLASS PILLARS -->
+  <section aria-labelledby="hourglass-pillars-heading" class="py-16 md:py-24 px-6 md:px-12 max-w-6xl mx-auto">
+    <div class="max-w-3xl mb-14">
+      <p class="section-label mb-3">01 &middot; In Everyday Words &middot; No Hardware Left Behind</p>
+      <h2 id="hourglass-pillars-heading" class="font-display text-2xl sm:text-4xl font-bold text-brand-white tracking-tight">
+        Why forcing one number format onto every microchip wastes 80% of the die
+      </h2>
+      <p class="mt-4 font-body text-base md:text-lg text-brand-slate leading-[1.8]">
+        Sheet music doesn&rsquo;t force a violin, a piano, and a brass horn to vibrate the same physical material—it writes the exact musical intervals once so each instrument plays at its natural resonance. The Silicon Constellation does the same for processors:
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div class="pt-5 border-t-2 border-brand-indigo">
+        <div class="font-mono text-[11px] tracking-[0.15em] uppercase text-brand-indigo font-bold mb-2.5">
+          01 &middot; Upper Cone → Waist
+        </div>
+        <h3 class="font-display text-lg font-bold text-brand-white mb-2.5">12,117 Dialects → 131 Blocks</h3>
+        <p class="font-body text-sm text-brand-slate leading-[1.75] m-0">
+          Programmers keep writing <code class="text-brand-cyan">Python</code>, <code class="text-brand-cyan">Rust</code>, <code class="text-brand-cyan">C</code>, or <code class="text-brand-cyan">COBOL</code>. At the waist of the hourglass, surface spelling lifts into one canonical representation.
+        </p>
+      </div>
+
+      <div class="pt-5 border-t-2 border-brand-amber">
+        <div class="font-mono text-[11px] tracking-[0.15em] uppercase text-brand-amber font-bold mb-2.5">
+          02 &middot; 9 Exact Rings (R0–R8)
+        </div>
+        <h3 class="font-display text-lg font-bold text-brand-white mb-2.5">Match Math to Silicon</h3>
+        <p class="font-body text-sm text-brand-slate leading-[1.75] m-0">
+          Instead of religious wars between integers and floats, <code class="text-brand-amber">R0&ndash;R8</code> pick lookup tables when memory-starved, native <code class="text-brand-cyan">f32</code>/<code class="text-brand-cyan">MXU</code> tiles when cache-hot, and <code class="text-emerald-300">4,352-bit Kulisch</code> for exact ledgers.
+        </p>
+      </div>
+
+      <div class="pt-5 border-t-2 border-brand-cyan">
+        <div class="font-mono text-[11px] tracking-[0.15em] uppercase text-brand-cyan font-bold mb-2.5">
+          03 &middot; 11 CPU Instruction Sets
+        </div>
+        <h3 class="font-display text-lg font-bold text-brand-white mb-2.5">32/64-Bit &times; Both Endians</h3>
+        <p class="font-body text-sm text-brand-slate leading-[1.75] m-0">
+          Verified across <code class="text-brand-cyan">ARM64</code>, <code class="text-brand-cyan">x86-64</code>, <code class="text-brand-cyan">RISC-V RVA23</code>, <code class="text-brand-cyan">LoongArch64</code>, <code class="text-brand-cyan">OpenPOWER</code>, <code class="text-brand-cyan">SPARC V9</code>, and Big-Endian <code class="text-brand-cyan">IBM Z s390x</code> (<code class="text-emerald-300">840d67d0…</code>).
+        </p>
+      </div>
+
+      <div class="pt-5 border-t-2 border-emerald-400">
+        <div class="font-mono text-[11px] tracking-[0.15em] uppercase text-emerald-300 font-bold mb-2.5">
+          04 &middot; 14 Global Fabrics
+        </div>
+        <h3 class="font-display text-lg font-bold text-brand-white mb-2.5">Even Noisy Physics Certified</h3>
+        <p class="font-body text-sm text-brand-slate leading-[1.75] m-0">
+          TPUs, GPUs, NPUs, FPGAs, DRAM-PIM, and quantum/photonic/thermodynamic chips (<code class="text-emerald-300">R7</code> digital witness gate <code class="text-brand-cyan">C(z*) = 1</code>) unite under <code class="text-brand-cyan">seL4</code> hardware consensus.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE ORBITAL STAR-CHART: 11 CPU ISAs + 14 GLOBAL ACCELERATOR FAMILIES -->
+  <section id="hourglass-star-chart" aria-labelledby="chart-heading" class="py-16 md:py-24 px-6 md:px-12 border-t border-brand-border/50">
+    <div class="max-w-6xl mx-auto space-y-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div class="max-w-3xl">
+          <p class="section-label mb-3">02 &middot; Interactive Silicon Star Chart &middot; 11 ISAs + 14 Fabrics</p>
+          <h2 id="chart-heading" class="font-display text-2xl sm:text-4xl font-bold text-brand-white tracking-tight">
+            Click any CPU architecture or accelerator family on the orbital hourglass
+          </h2>
+          <p class="mt-3 font-body text-sm sm:text-base text-brand-slate leading-relaxed">
+            Inner amber orbit: <strong class="text-brand-white">11 compiled CPU targets</strong> spanning <code class="text-brand-amber">{'{32-bit, 64-bit} × {Little-Endian, Big-Endian}'}</code>. Outer cyan orbit: <strong class="text-brand-white">14 global accelerator families</strong> routed through <code class="text-brand-cyan">R0&ndash;R8</code>.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-2" role="group" aria-label="Filter orbital star chart">
+          <button type="button" data-orb-filter="all" class="hc-orb-filter min-h-[44px] px-4 py-2 rounded-full font-mono text-xs bg-brand-amber text-[#090b10] border border-brand-amber font-bold cursor-pointer">
+            All 25 Nodes
+          </button>
+          <button type="button" data-orb-filter="isa" class="hc-orb-filter min-h-[44px] px-4 py-2 rounded-full font-mono text-xs bg-white/[0.03] text-brand-light border border-brand-border hover:text-brand-white cursor-pointer">
+            11 CPU ISAs
+          </button>
+          <button type="button" data-orb-filter="fabric" class="hc-orb-filter min-h-[44px] px-4 py-2 rounded-full font-mono text-xs bg-white/[0.03] text-brand-light border border-brand-border hover:text-brand-white cursor-pointer">
+            14 Fabrics
+          </button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+        <div class="lg:col-span-7 glass-card p-4 sm:p-6 rounded-3xl border border-brand-border flex flex-col justify-between">
+          <canvas
+            id="hc-orbital-chart"
+            width="680"
+            height="480"
+            tabindex="0"
+            aria-label="Interactive orbital star chart of 11 CPU instruction sets and 14 global compute fabrics"
+            class="w-full h-[340px] sm:h-[430px] rounded-2xl bg-brand-dark/85 border border-brand-border cursor-pointer"
+          ></canvas>
+          <div id="hc-node-pills" class="flex flex-nowrap overflow-x-auto gap-2 pt-4 pb-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden" aria-label="Quick node selector"></div>
+        </div>
+
+        <div class="lg:col-span-5 glass-card p-6 sm:p-7 rounded-3xl border border-brand-border flex flex-col justify-between space-y-5">
+          <div class="space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-brand-border">
+              <span id="hc-sel-kind" class="font-mono text-[11px] uppercase tracking-[0.15em] text-brand-amber font-bold">
+                11-ISA Gauntlet Target
+              </span>
+              <span id="hc-sel-telemetry" class="font-mono text-xs px-3 py-1 rounded-full border border-emerald-400/40 bg-emerald-500/10 text-emerald-300 font-semibold">
+                measured_j · TI INA238
+              </span>
+            </div>
+
+            <h3 id="hc-sel-title" class="font-display text-2xl font-bold text-brand-white m-0">
+              NVIDIA Jetson Thor (ARM64)
+            </h3>
+            <p id="hc-sel-sub" class="font-mono text-xs text-brand-cyan m-0">
+              64-bit · Little-Endian (LSB) · aarch64_neon_asimd + Blackwell Vulkan
+            </p>
+            <p id="hc-sel-desc" class="font-body text-sm text-brand-light leading-[1.75] m-0"></p>
+
+            <div class="space-y-2.5 pt-3 border-t border-brand-border font-mono text-xs">
+              <div class="flex justify-between gap-3">
+                <span class="text-brand-gray">Optimal Algebraic Ring:</span>
+                <span id="hc-sel-ring" class="text-brand-amber font-bold text-right">R0 LUT6 + R3 MXINT8 + R8</span>
+              </div>
+              <div class="flex justify-between gap-3">
+                <span class="text-brand-gray">Width &amp; Endianness:</span>
+                <span id="hc-sel-endian" class="text-brand-white text-right">64-bit · Little-Endian</span>
+              </div>
+              <div class="flex justify-between gap-3">
+                <span class="text-brand-gray">Hardware Verification:</span>
+                <span id="hc-sel-status" class="text-emerald-300 text-right">Physical Lab Shunt + 4-Vendor Quorum</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-brand-border space-y-1.5 font-mono text-xs">
+            <div class="text-brand-gray uppercase text-[10.5px]">Bit-Exact BLAKE3 Invariance Receipt (H_proc = 0)</div>
+            <code id="hc-sel-hash" class="block text-emerald-300 break-all">
+              840d67d0abe05af8ed3e958e70508de0a59c858a6b2f2bfe8c32e2652d18956d
+            </code>
+          </div>
+        </div>
+      </div>
+
+      <!-- Compact R0–R8 Reference Grid (Visual+ Depth) -->
+      <div class="gw-hide-in-plain pt-6">
+        <div class="font-mono text-[11px] uppercase tracking-[0.16em] text-brand-cyan mb-4">
+          Complete R0–R8 Algebraic &amp; Physical Ring Atlas
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          {RINGS.map((r) => (
+            <div class="pt-4 border-t border-brand-border">
+              <div class="flex items-baseline justify-between gap-2 mb-1.5">
+                <span class="font-mono text-xs font-bold text-brand-white">{r.name}</span>
+                <span class="font-mono text-[10.5px] text-brand-amber shrink-0">{r.bpw}</span>
+              </div>
+              <p class="font-body text-xs text-brand-slate leading-relaxed m-0">{r.desc}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE WIDGET 1: 4-REGIME NUMERIC CROSSOVER & KULISCH 4,352-BIT CANCELLATION EXPLORER -->
+  <section id="numeric-crossover" aria-labelledby="crossover-heading" class="py-16 md:py-24 px-6 md:px-12 border-t border-brand-border/50 scroll-mt-20">
+    <div class="max-w-6xl mx-auto space-y-12">
+      <div class="max-w-3xl">
+        <p class="section-label mb-3">03 &middot; Interactive Widget 1 &middot; Numeric Regime &amp; Kulisch Explorer</p>
+        <h2 id="crossover-heading" class="font-display text-2xl sm:text-4xl font-bold text-brand-white tracking-tight">
+          Where Block64 LUT6 beats SIMD Float—and where SIMD Float wins 4.75&times;
+        </h2>
+        <p class="mt-3 font-body text-sm sm:text-base text-brand-slate leading-relaxed">
+          Slide weight footprint, cache hierarchy, and batch size to see the physical memory-wall boundary on real silicon—then test multi-scale joule cancellation across <code class="text-rose-300">Q24</code>, naive <code class="text-brand-amber">f64</code>, and <code class="text-emerald-300">4,352-bit Kulisch [u64; 68]</code>.
+        </p>
+      </div>
+
+      <!-- Part A: 4-Regime Cache & Batch Crossover Simulator -->
+      <div class="glass-card p-6 sm:p-9 rounded-3xl border border-brand-border space-y-8">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+          <div>
+            <div class="flex justify-between items-baseline mb-2">
+              <label for="hc-weight-idx" class="font-mono text-xs text-brand-light">Projection f32 Weight Size</label>
+              <span id="hc-weight-val" class="font-mono text-sm font-bold text-brand-amber">1.05 MB (LUT6: 15.1 KB)</span>
+            </div>
+            <input id="hc-weight-idx" type="range" min="0" max="6" step="1" value="1" class="w-full h-7 accent-amber-400 cursor-pointer" />
+            <div class="flex justify-between font-mono text-[10.5px] text-brand-gray mt-1">
+              <span>64 KB</span><span>1.05 MB</span><span>32 MB</span><span>8 GB</span>
+            </div>
+          </div>
+
+          <div>
+            <label for="hc-cache-host" class="block font-mono text-xs text-brand-light mb-2">Silicon Cache &amp; Telemetry Rail</label>
+            <select
+              id="hc-cache-host"
+              class="w-full min-h-[44px] px-3.5 py-2 rounded-xl bg-brand-dark border border-brand-border text-brand-white font-mono text-xs cursor-pointer"
+            >
+              <option value="thor" selected>Jetson Thor · 1 MB L2/core (TI INA238 measured_j)</option>
+              <option value="m3">Apple M3 Ultra · 32 MB L2 + 192 MB SLC (AMU reported_j)</option>
+              <option value="zen5">AMD Zen 5 · 1 MB L2 + 32 MB L3 (RAPL reported_j)</option>
+            </select>
+          </div>
+
+          <div>
+            <div class="flex justify-between items-baseline mb-2">
+              <label for="hc-batch-size" class="font-mono text-xs text-brand-light">Batch Size (Tokens)</label>
+              <span id="hc-batch-val" class="font-mono text-sm font-bold text-brand-cyan">Batch = 1 (Decode)</span>
+            </div>
+            <input id="hc-batch-size" type="range" min="1" max="64" step="1" value="1" class="w-full h-7 accent-teal-400 cursor-pointer" />
+            <div class="flex justify-between font-mono text-[10.5px] text-brand-gray mt-1">
+              <span>1 (Decode)</span><span>16</span><span>64 (Prefill)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Winner Banner + Side-by-Side LUT6 vs PinnedPairwiseF32 -->
+        <div class="pt-6 border-t border-brand-border grid grid-cols-1 lg:grid-cols-3 gap-6 items-start">
+          <div id="hc-lut-card" class="p-5 rounded-2xl border border-emerald-400/50 bg-emerald-500/[0.07]">
+            <div class="font-mono text-[10.5px] uppercase tracking-[0.14em] text-brand-amber font-bold mb-1">
+              Regime I · Block64 JouleBit-LUT6 (0.461 BPW)
+            </div>
+            <div id="hc-lut-readout" class="font-display text-2xl font-bold text-brand-white mb-1">
+              53.67 µs · 1,677.4 µJ
+            </div>
+            <div id="hc-lut-sub" class="font-mono text-xs text-emerald-300">
+              15.1 KB footprint fits inside 1 MB L2 (69.41× smaller)
+            </div>
+          </div>
+
+          <div id="hc-f32-card" class="p-5 rounded-2xl border border-brand-border bg-white/[0.02]">
+            <div class="font-mono text-[10.5px] uppercase tracking-[0.14em] text-brand-cyan font-bold mb-1">
+              Regime II · PinnedPairwiseF32 SIMD FPU (Ring R8)
+            </div>
+            <div id="hc-f32-readout" class="font-display text-2xl font-bold text-brand-white mb-1">
+              65.69 µs · 1,978.4 µJ
+            </div>
+            <div id="hc-f32-sub" class="font-mono text-xs text-brand-slate">
+              1.05 MB spills 1 MB L2 at Batch=1; 0 ULP vertical tree (1407af32…)
+            </div>
+          </div>
+
+          <div class="p-5 rounded-2xl border border-brand-cyan/35 bg-brand-cyan/[0.04]">
+            <div class="font-mono text-[10.5px] uppercase tracking-[0.14em] text-brand-cyan font-bold mb-1">
+              Empirical Crossover Verdict
+            </div>
+            <div id="hc-winner-headline" class="font-display text-xl font-bold text-emerald-300 mb-1.5">
+              Block64 LUT6 Wins (1.22× faster · 1.18× lower measured_j)
+            </div>
+            <p id="hc-winner-why" class="font-body text-xs text-brand-light leading-relaxed m-0"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Part B: 1-Click Kulisch 4,352-Bit Multi-Scale Joule Cancellation Tester -->
+      <div class="glass-card p-6 sm:p-9 rounded-3xl border border-brand-border space-y-6">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-5 border-b border-brand-border">
+          <div>
+            <div class="font-mono text-[11px] uppercase tracking-[0.15em] text-brand-amber font-semibold mb-1">
+              Regime IV · Exact Thermodynamic Ledger Reconciliation
+            </div>
+            <h3 class="font-display text-xl sm:text-2xl font-bold text-brand-white m-0">
+              Catastrophic cancellation across 141 orders of magnitude
+            </h3>
+          </div>
+
+          <div class="flex flex-wrap gap-2.5">
+            <button
+              type="button"
+              id="hc-btn-kulisch-test"
+              class="min-h-[44px] px-5 py-2.5 rounded-full bg-brand-amber text-[#090b10] font-mono text-xs font-bold hover:bg-brand-gold cursor-pointer transition-colors shadow-md shadow-brand-amber/20"
+            >
+              ⚡ Test Multi-Scale Joule Sum (+10¹²⁰ + 1 + 2.87e−21 − 10¹²⁰ − 1)
+            </button>
+            <button
+              type="button"
+              id="hc-btn-kulisch-perm"
+              class="min-h-[44px] px-4 py-2.5 rounded-full border border-brand-cyan/45 bg-brand-cyan/10 text-brand-cyan font-mono text-xs font-semibold hover:bg-brand-cyan/20 cursor-pointer transition-colors"
+            >
+              🔀 Permute Summand Order
+            </button>
+          </div>
+        </div>
+
+        <div class="font-mono text-xs text-brand-slate">
+          Current Summand Vector: <code id="hc-kulisch-order" class="text-brand-white">[+10^120, +1.0, +2.8709267e-21, −10^120, −1.0] J</code> &rarr; True Mathematical Sum: <strong class="text-emerald-300">+2.8709267 &times; 10⁻²¹ J</strong> (300 K Landauer bit erasure)
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="pt-4 border-t-2 border-rose-400">
+            <div class="font-mono text-[11px] uppercase tracking-[0.14em] text-rose-300 font-bold mb-1.5">
+              1 · Fixed-Point Q24 (i64)
+            </div>
+            <div id="hc-k-q24" class="font-mono text-lg sm:text-xl font-bold text-rose-300 mb-2">
+              −5.96046 × 10⁻⁸ J
+            </div>
+            <p class="font-body text-xs text-brand-slate leading-relaxed m-0">
+              Asymmetric <code class="text-brand-light">i64::MAX / MIN</code> saturation clamps <code class="text-brand-light">±10¹²⁰</code> and flushes <code class="text-brand-light">2.87e−21 J</code> to zero—returning the wrong sign and 20 trillion&times; error.
+            </p>
+          </div>
+
+          <div class="pt-4 border-t-2 border-brand-amber">
+            <div class="font-mono text-[11px] uppercase tracking-[0.14em] text-brand-amber font-bold mb-1.5">
+              2 · Naive IEEE-754 f64 (Double)
+            </div>
+            <div id="hc-k-f64" class="font-mono text-lg sm:text-xl font-bold text-brand-amber mb-2">
+              −1.0000000 J (Hallucinated!)
+            </div>
+            <p id="hc-k-f64-note" class="font-body text-xs text-brand-slate leading-relaxed m-0">
+              53-bit significand absorbs <code class="text-brand-light">+1.0</code> and <code class="text-brand-light">+2.87e−21</code> into <code class="text-brand-light">+10¹²⁰</code>, cancels <code class="text-brand-light">10¹²⁰ − 10¹²⁰ → 0</code>, then adds <code class="text-brand-light">−1.0</code>—hallucinating negative energy!
+            </p>
+          </div>
+
+          <div class="pt-4 border-t-2 border-emerald-400">
+            <div class="font-mono text-[11px] uppercase tracking-[0.14em] text-emerald-300 font-bold mb-1.5">
+              3 · Kulisch [u64; 68] (4,352-Bit Exact)
+            </div>
+            <div id="hc-k-exact" class="font-mono text-lg sm:text-xl font-bold text-emerald-300 mb-2">
+              +2.8709267 × 10⁻²¹ J (0.5 ULP)
+            </div>
+            <p class="font-body text-xs text-brand-slate leading-relaxed m-0">
+              544-byte two&rsquo;s-complement dyadic superaccumulator (<code class="text-brand-light">2⁻²¹⁴⁸..2⁺²²⁰³</code>) performs zero intermediate rounding and stays 100% associative under every permutation.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE WIDGET 2: 37-PD SEL4 HIL CONSENSUS (#sel4-hil) & 6-KERNEL PROOF INSPECTOR (#proof-replay) -->
+  <section id="sel4-hil" aria-labelledby="hil-heading" class="py-16 md:py-24 px-6 md:px-12 border-t border-brand-border/50 scroll-mt-20">
+    <div class="max-w-6xl mx-auto space-y-14">
+      <div class="max-w-3xl">
+        <p class="section-label mb-3">04 &middot; Interactive Widget 2 &middot; Horizon H62 Hardware-in-the-Loop &amp; Proofs</p>
+        <h2 id="hil-heading" class="font-display text-2xl sm:text-4xl font-bold text-brand-white tracking-tight">
+          37-PD seL4 + 6-Engine QCM6490 + Dual-Ethos-U55 Consensus &amp; 6-Kernel Proof Replay
+        </h2>
+        <p class="mt-3 font-body text-sm sm:text-base text-brand-slate leading-relaxed">
+          Inspect how real heterogeneous edge silicon (<code class="text-brand-cyan">Qualcomm QCM6490</code> and <code class="text-brand-cyan">Alif Ensemble DK-E7</code>) seals hardware capsules into a <code class="text-emerald-300">37-PD + 3-VM seL4 Microkit 2.1.0</code> hypervisor with <code class="text-brand-amber">128 µJ</code> exact microjoule conservation.
+        </p>
+      </div>
+
+      <!-- Part A: #sel4-hil Interactive Pipeline Inspector -->
+      <div class="glass-card p-6 sm:p-9 rounded-3xl border border-brand-border space-y-6">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div class="flex flex-wrap gap-2.5" role="tablist" aria-label="H62 Hardware-in-the-Loop pipeline stages">
+            <button type="button" role="tab" aria-selected="true" data-hil-tab="qcm" class="hc-hil-btn min-h-[44px] px-4 py-2 rounded-full font-mono text-xs bg-brand-amber text-[#090b10] border border-brand-amber font-bold cursor-pointer">
+              1 · QCM6490 (6-Engine SDOT + QNN .dlc)
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-hil-tab="alif" class="hc-hil-btn min-h-[44px] px-4 py-2 rounded-full font-mono text-xs bg-white/[0.03] text-brand-light border border-brand-border hover:text-brand-white cursor-pointer">
+              2 · Alif DK-E7 (Tri-Epoch AES + Dual Ethos-U55 + PTP)
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-hil-tab="sel4" class="hc-hil-btn min-h-[44px] px-4 py-2 rounded-full font-mono text-xs bg-white/[0.03] text-brand-light border border-brand-border hover:text-brand-white cursor-pointer">
+              3 · 37-PD seL4 Hypervisor (128 µJ Conserved)
+            </button>
+          </div>
+          <span class="font-mono text-xs px-3 py-1.5 rounded-full border border-emerald-400/40 bg-emerald-500/10 text-emerald-300 font-semibold">
+            12 / 12 Cold Power-Loss Reboots · 336 / 336 Rounds
+          </span>
+        </div>
+
+        <div data-hil-panel="qcm" class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4 border-t border-brand-border">
+          <div>
+            <div class="font-mono text-xs font-bold text-brand-amber mb-1.5">Adreno 643 SPIR-V OpSUDotAccSat</div>
+            <p class="font-body text-xs sm:text-sm text-brand-light leading-relaxed m-0">
+              Packed <code class="text-brand-cyan">4&times;8-bit</code> integer dot-product inside a Wave-128 fiber completes in <strong class="text-brand-white">131.2&ndash;132.0 µs</strong> GPU timestamp (<code class="text-brand-amber">2,138&ndash;2,298 mW</code> USB-C PMIC <code class="text-brand-amber">reported_j</code>) with exact algebraic bias cancellation.
+            </p>
+          </div>
+          <div>
+            <div class="font-mono text-xs font-bold text-brand-cyan mb-1.5">Hexagon v68 HVX + Persistent QNN .dlc</div>
+            <p class="font-body text-xs sm:text-sm text-brand-light leading-relaxed m-0">
+              <code class="text-brand-cyan">Hexagon v68 WHVC</code> (<strong class="text-brand-white">59 µs</strong>) and persistent <code class="text-brand-cyan">QNN v2.42.0 .dlc</code> (<code class="text-brand-light">13,460 B</code>, <strong class="text-brand-white">2,624 µs</strong>) lock in 0-bit quorum (<code class="text-emerald-300">qflags = 0xFFFF</code>) alongside Kryo 670 cores.
+            </p>
+          </div>
+          <div>
+            <div class="font-mono text-xs font-bold text-emerald-300 mb-1.5">Epoch-3 0-Hop X25519 + Ascon → PD #29</div>
+            <p class="font-body text-xs sm:text-sm text-brand-light leading-relaxed m-0">
+              Seals 5 silicon capsules (<code class="text-brand-light">640 B</code> inside one unfragmented <code class="text-brand-light">1,397 B</code> UDP frame, <code class="text-emerald-300">ttl = 64</code>) into zero-write <code class="text-brand-cyan">PD #29</code> (<code class="text-brand-light">0x88C9</code>).
+            </p>
+          </div>
+        </div>
+
+        <div data-hil-panel="alif" hidden class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4 border-t border-brand-border">
+          <div>
+            <div class="font-mono text-xs font-bold text-brand-amber mb-1.5">Tri-Epoch SE-RTSS OSPI0 AES-128</div>
+            <p class="font-body text-xs sm:text-sm text-brand-light leading-relaxed m-0">
+              Hardware enclave rotates <code class="text-brand-cyan">OSPI0</code> execute-in-place <code class="text-brand-cyan">AES-128</code> keys across three epochs (<code class="text-brand-light">0x00001115 → 0x00041115 → 0x000c1115</code>, <code class="text-emerald-300">keyrot3_ok = 1</code>).
+            </p>
+          </div>
+          <div>
+            <div class="font-mono text-xs font-bold text-brand-cyan mb-1.5">Concurrent Dual Ethos-U55 7-Stage Vela</div>
+            <p class="font-body text-xs sm:text-sm text-brand-light leading-relaxed m-0">
+              Dispatches <code class="text-brand-cyan">Ethos-U55-256</code> (<code class="text-brand-light">15,795</code> HP cyc = <strong class="text-brand-white">39.49 µs</strong>) and <code class="text-brand-cyan">Ethos-U55-128</code> (<code class="text-brand-light">6,561</code> HE cyc = <strong class="text-brand-white">41.01 µs</strong>) concurrently across 22 NPU ops (<code class="text-emerald-300">0% CPU fallback</code>).
+            </p>
+          </div>
+          <div>
+            <div class="font-mono text-xs font-bold text-emerald-300 mb-1.5">IEEE 1588 PTP J28 Layer-2 → PD #30</div>
+            <p class="font-body text-xs sm:text-sm text-brand-light leading-relaxed m-0">
+              Synopsys <code class="text-brand-cyan">DWMAC</code> latches hardware IEEE 1588 TX timestamps across <code class="text-brand-light">9 &times; 142 B = 1,278 B</code> raw Layer-2 frames (<code class="text-brand-light">0x88BD..0x88CA</code>) into zero-write <code class="text-brand-cyan">PD #30</code>.
+            </p>
+          </div>
+        </div>
+
+        <div data-hil-panel="sel4" hidden class="space-y-5 pt-4 border-t border-brand-border">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div>
+              <div class="font-mono text-xs font-bold text-brand-amber mb-1.5">3,831 Static CapDL Objects</div>
+              <p class="font-body text-xs sm:text-sm text-brand-light leading-relaxed m-0">
+                <code class="text-brand-cyan">22</code> zero-writable-mapping passive gates, <code class="text-brand-cyan">20</code> IEEE 802.3 TX EtherTypes, <code class="text-emerald-300">47.2&ndash;48.9 µs</code> synchronous MCS <code class="text-brand-light">ppcall</code>, and <strong class="text-brand-white">+0 Ring-0 LoC</strong>.
+              </p>
+            </div>
+            <div>
+              <div class="font-mono text-xs font-bold text-brand-cyan mb-1.5">11-Way Slot N Exact Closure</div>
+              <p class="font-body text-xs sm:text-sm text-brand-light leading-relaxed m-0">
+                Promotes <code class="text-brand-cyan">Slot N</code> inside <code class="text-brand-light">PD #3 jouarena_sls</code> at exact distance <code class="text-emerald-300">dist_n = 0</code> (<code class="text-brand-light">q12_subdist_n = 512</code>) with post-quantum <code class="text-brand-cyan">XMSS L0/L1</code> attestation.
+              </p>
+            </div>
+            <div>
+              <div class="font-mono text-xs font-bold text-emerald-300 mb-1.5">Exact I1 = 128 µJ Conservation</div>
+              <p class="font-body text-xs sm:text-sm text-brand-light leading-relaxed m-0">
+                Every hypervisor epoch conserves <strong class="text-emerald-300">128 µJ = 112 µJ (acts) + 11 µJ (sleep) + 1 µJ (ptp7_dot_slot_n) + 4 µJ (3 VMs)</strong> across all 4 Rust stacks.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Part B: #proof-replay Charon/Aeneas 6-Kernel Proof & Boundary Counterexample Inspector -->
+      <span id="proof-pipeline" class="scroll-mt-24"></span>
+      <div id="proof-replay" class="glass-card p-6 sm:p-9 rounded-3xl border border-brand-border space-y-7 scroll-mt-24">
+        <div class="flex flex-wrap items-center justify-between gap-3 pb-5 border-b border-brand-border">
+          <div>
+            <div class="font-mono text-[11px] uppercase tracking-[0.15em] text-brand-cyan font-semibold mb-1">
+              #proof-replay &middot; Charon + Aeneas Rust MIR Extraction &amp; 6 Independent Lean Checkers
+            </div>
+            <h3 class="font-display text-xl sm:text-2xl font-bold text-brand-white m-0">
+              6 paranoid proof kernels + 3 constructive hardware tightness counterexamples
+            </h3>
+          </div>
+          <span class="font-mono text-xs px-3.5 py-1.5 rounded-full bg-brand-cyan/15 border border-brand-cyan/40 text-brand-cyan font-bold">
+            103 Quad-Stack / 144 H62 Theorems · 7/7 MIR Specs · 0 sorry
+          </span>
+        </div>
+
+        <!-- 6 Independent Checkers Strip -->
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 font-mono text-xs">
+          <div class="p-3 rounded-xl border border-emerald-400/35 bg-emerald-500/[0.05]">
+            <div class="text-emerald-300 font-bold">✓ Kernel 1</div>
+            <div class="text-brand-white mt-0.5">Lean 4.36 Paranoid</div>
+          </div>
+          <div class="p-3 rounded-xl border border-emerald-400/35 bg-emerald-500/[0.05]">
+            <div class="text-emerald-300 font-bold">✓ Kernel 2</div>
+            <div class="text-brand-white mt-0.5">lean4lean (58,649)</div>
+          </div>
+          <div class="p-3 rounded-xl border border-emerald-400/35 bg-emerald-500/[0.05]">
+            <div class="text-emerald-300 font-bold">✓ Kernel 3</div>
+            <div class="text-brand-white mt-0.5">nanoda (0 sorryAx)</div>
+          </div>
+          <div class="p-3 rounded-xl border border-emerald-400/35 bg-emerald-500/[0.05]">
+            <div class="text-emerald-300 font-bold">✓ Kernel 4</div>
+            <div class="text-brand-white mt-0.5">con-leche --verified</div>
+          </div>
+          <div class="p-3 rounded-xl border border-emerald-400/35 bg-emerald-500/[0.05]">
+            <div class="text-emerald-300 font-bold">✓ Kernel 5</div>
+            <div class="text-brand-white mt-0.5">con-ron --verified</div>
+          </div>
+          <div class="p-3 rounded-xl border border-emerald-400/35 bg-emerald-500/[0.05]">
+            <div class="text-emerald-300 font-bold">✓ Kernel 6</div>
+            <div class="text-brand-white mt-0.5">Charon/Aeneas MIR</div>
+          </div>
+        </div>
+
+        <!-- Interactive Boundary Counterexample Switcher -->
+        <div class="space-y-4 pt-2">
+          <div class="flex flex-wrap items-center gap-2.5" role="tablist" aria-label="Constructive boundary counterexamples">
+            <button type="button" role="tab" aria-selected="true" data-witness="k512" class="hc-wit-btn min-h-[44px] px-4 py-2 rounded-full font-mono text-xs bg-brand-cyan text-[#090b10] border border-brand-cyan font-bold cursor-pointer">
+              Witness 1 · K ≤ 512 Tile vs. 16,777,217
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-witness="dsp48" class="hc-wit-btn min-h-[44px] px-4 py-2 rounded-full font-mono text-xs bg-white/[0.03] text-brand-light border border-brand-border hover:text-brand-white cursor-pointer">
+              Witness 2 · 8-Tap vs. 9-Tap DSP48E2
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-witness="rrns" class="hc-wit-btn min-h-[44px] px-4 py-2 rounded-full font-mono text-xs bg-white/[0.03] text-brand-light border border-brand-border hover:text-brand-white cursor-pointer">
+              Witness 3 · RRNS d_H ≥ 3 vs. ±1,890,071,541
+            </button>
+          </div>
+
+          <div id="hc-witness-box" class="grid grid-cols-1 md:grid-cols-2 gap-5 pt-2"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BUILDER / FORMAL SECTION: REGISTERED FALSIFIERS -->
+  <section aria-labelledby="hc-falsifiers-heading" class="gw-builder-only py-16 md:py-24 px-6 md:px-12 border-t border-brand-border/50">
+    <div class="max-w-6xl mx-auto">
+      <p class="section-label mb-3">05 &middot; Registered Falsification Criteria (HC-F1 to HC-F5)</p>
+      <h2 id="hc-falsifiers-heading" class="font-display text-2xl sm:text-4xl font-bold text-brand-white tracking-tight mb-6">
+        How to refute every multi-ISA, numeric crossover, seL4, and formal claim
+      </h2>
+      <div class="overflow-x-auto rounded-2xl border border-brand-border bg-brand-dark/60">
+        <table class="w-full text-left border-collapse min-w-[680px] font-body text-xs sm:text-sm">
+          <thead>
+            <tr class="border-b border-brand-border bg-white/[0.03] font-mono text-[11px] uppercase tracking-wider text-brand-amber">
+              <th class="p-4">Falsifier</th>
+              <th class="p-4">Refutation Condition</th>
+              <th class="p-4">Current Self-Checked Receipt</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-brand-border/60 text-brand-light">
+            {FALSIFIERS.map((f) => (
+              <tr>
+                <td class="p-4 font-mono text-xs font-bold text-brand-cyan whitespace-nowrap">{f[0]}</td>
+                <td class="p-4 text-brand-slate">{f[1]}</td>
+                <td class="p-4 text-brand-light">{f[2]}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ALL 6 NEW RESEARCH STUDIES + ECOSYSTEM CROSS-LINKS -->
+  <section class="py-16 md:py-24 px-6 md:px-12 border-t border-brand-border/60 bg-white/[0.015]">
+    <div class="max-w-6xl mx-auto space-y-10">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div>
+          <div class="font-mono text-[11px] uppercase tracking-[0.16em] text-brand-amber mb-2">
+            6 Primary Research Studies &amp; [G0–G12] Source Sheets
+          </div>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold text-brand-white m-0">
+            Read the six companion papers &amp; run Replication Kits #11&ndash;#16
+          </h2>
+        </div>
+        <div class="flex flex-wrap gap-2.5">
+          <a href="/constellation/" class="min-h-[44px] inline-flex items-center font-mono text-xs px-4 py-2 rounded-full border border-brand-cyan/45 text-brand-cyan no-underline hover:bg-brand-cyan/10">
+            🌌 /constellation/ →
+          </a>
+          <a href="/liquid-silicon/" class="min-h-[44px] inline-flex items-center font-mono text-xs px-4 py-2 rounded-full border border-brand-amber/45 text-brand-amber no-underline hover:bg-brand-amber/10">
+            💧 /liquid-silicon/ →
+          </a>
+          <a href="/automation-pipelines/" class="min-h-[44px] inline-flex items-center font-mono text-xs px-4 py-2 rounded-full border border-brand-border text-brand-light no-underline hover:text-brand-white">
+            ⚙️ /automation-pipelines/ →
+          </a>
+          <a href="/standards/" class="min-h-[44px] inline-flex items-center font-mono text-xs px-4 py-2 rounded-full border border-brand-border text-brand-light no-underline hover:text-brand-white">
+            🧭 /standards/ →
+          </a>
+          <a href="/replication/" class="min-h-[44px] inline-flex items-center font-mono text-xs px-4 py-2 rounded-full border border-emerald-400/45 text-emerald-300 no-underline hover:bg-emerald-500/10">
+            🧪 16 Replication Kits →
+          </a>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        {SIX_NEW_PAPERS.map((p) => (
+          <div class="pt-5 border-t border-brand-border flex flex-col justify-between gap-3">
+            <div>
+              <div class="font-mono text-[11px] text-brand-amber font-bold mb-1">{p.kit}</div>
+              <a href={p.slug} class="font-display text-lg font-bold text-brand-white no-underline hover:text-brand-cyan transition-colors">
+                {p.title} →
+              </a>
+            </div>
+            <div class="flex flex-wrap gap-3 font-mono text-xs">
+              <a href={p.slug} class="text-brand-amber no-underline hover:underline">Read Paper</a>
+              <span class="text-brand-gray">·</span>
+              <a href={p.sheet} class="text-brand-cyan no-underline hover:underline">Source Sheet</a>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <style>
+    .hc-hero-scrim {
+      background:
+        linear-gradient(96deg, rgba(10, 10, 15, 0.92) 0%, rgba(10, 10, 15, 0.76) 48%, rgba(10, 10, 15, 0.44) 100%),
+        linear-gradient(180deg, rgba(10, 10, 15, 0.35) 0%, transparent 45%, var(--color-brand-dark) 100%);
+    }
+    html[data-theme="light"] .hc-hero-img {
+      opacity: 0.22;
+    }
+    html[data-theme="light"] .hc-hero-scrim {
+      background:
+        linear-gradient(96deg, rgba(250, 251, 252, 0.95) 0%, rgba(250, 251, 252, 0.85) 52%, rgba(250, 251, 252, 0.66) 100%),
+        linear-gradient(180deg, rgba(250, 251, 252, 0.4) 0%, transparent 45%, var(--color-brand-dark) 100%);
+    }
+  </style>
+
+  <script is:inline>
+    (function () {
+      // 1. 25-Node Orbital Star-Chart Data (11 CPU ISAs + 14 Global Accelerator Families)
+      var H32_DIGEST = '840d67d0abe05af8ed3e958e70508de0a59c858a6b2f2bfe8c32e2652d18956d';
+      var ORBIT_NODES = [
+        // 11 CPU ISAs (Inner Ring)
+        { kind: 'isa', short: 'ARM64 M3U', title: 'Apple M3 Ultra (ARM64)', sub: 'Mach-O 64-bit · Little-Endian · NEON ASIMD', ring: 'R0 LUT6 · R3 · R8 f32', endian: '64-bit · Little-Endian', telemetry: 'reported_j · XNU AMU', status: 'Physical Silicon Host', hash: H32_DIGEST, desc: '80-core GPU + 32-core ANE + 32 MB P-core L2. Matches all 10 other CPU ISAs bit-for-bit on Q24, E8, BinaryHV, and Merkle receipts.' },
+        { kind: 'isa', short: 'x86-64 Zen5', title: 'AMD Zen 5 (x86-64)', sub: 'ELF 64-bit · Little-Endian · AVX-512 / AVX2', ring: 'R0 LUT6 · R3 · R8 f32', endian: '64-bit · Little-Endian', telemetry: 'reported_j · Linux RAPL', status: 'Physical Silicon Host', hash: H32_DIGEST, desc: '512-bit SIMD FPU + 32 MB L3 cache; hits 4.75× f32 prefill win at Batch=64 and 0-bit integer parity across all 11 ISAs.' },
+        { kind: 'isa', short: 'ARM64 Thor', title: 'NVIDIA Jetson Thor (ARM64)', sub: 'ELF 64-bit · Little-Endian · NEON + Blackwell', ring: 'R0 LUT6 · R3 · R8', endian: '64-bit · Little-Endian', telemetry: 'measured_j · TI INA238 Shunt', status: 'Physical Shunt Host', hash: H32_DIGEST, desc: 'Board-level TI INA238 VDD_SYS shunt reference host; Block64 LUT6 wins 1.18× measured_j at Batch=1 when 1.05 MB f32 spills 1 MB L2.' },
+        { kind: 'isa', short: 'RISC-V RVA23', title: 'RISC-V 64 (RV64GC / RVA23)', sub: 'ELF 64-bit · Little-Endian · 632 RVV 1.0 + Zbb ops', ring: 'R0 LUT6 · R4 RNS · R8', endian: '64-bit · Little-Endian', telemetry: 'unmetered · ELF64 + Bare-Metal', status: '632 Native RVV+Zbb Emitted', hash: H32_DIGEST, desc: 'Open royalty-free RVA23 vector profile (+v,+zbb) emitting native vle64.v and bitmanip ops with #![forbid(unsafe_code)].' },
+        { kind: 'isa', short: 'LoongArch64', title: 'LoongArch64 (LA64)', sub: 'ELF 64-bit · Little-Endian · LSX 128b / LASX 256b', ring: 'R0 LUT6 · R1 E8 · R8', endian: '64-bit · Little-Endian', telemetry: 'unmetered · Cross-ISA ELF64', status: 'Rust Tier-2 Verified', hash: H32_DIGEST, desc: 'Clean-sheet non-x86/non-Arm Loongson 3A6000/3C6000 ISA running unmodified Rust rings with 0 bits of output drift.' },
+        { kind: 'isa', short: 'POWER64 LE', title: 'OpenPOWER v3.1 (ppc64le)', sub: 'ELF 64-bit · Little-Endian · VSX 128b + MMA', ring: 'R3 MMA · R8 f32/f64', endian: '64-bit · Little-Endian', telemetry: 'unmetered · Cross-ISA ELF64', status: '0-ULP + Integer Exact', hash: H32_DIGEST, desc: 'Owner-auditable OpenPOWER workstation/server ISA with in-core Matrix-Multiply Assist (MMA) and 128-bit VSX.' },
+        { kind: 'isa', short: 'POWER64 BE', title: 'OpenPOWER v3.1 Big-Endian', sub: 'ELF 64-bit · Big-Endian (MSB) · VSX', ring: 'R0 · R4 · R8', endian: '64-bit · Big-Endian (MSB)', telemetry: 'unmetered · MSB Byte-Order Gate', status: 'Big-Endian Verified', hash: H32_DIGEST, desc: 'Verifies explicit wire-endian framing across MSB memory layout with 0.9999399566476458 f32 parity and exact 840d67d0… Merkle root.' },
+        { kind: 'isa', short: 'IBM Z s390x', title: 'IBM Z s390x Mainframe (BE)', sub: 'ELF 64-bit · Big-Endian (MSB) · z/Vector', ring: 'R0 · R3 · R4 Exact Int', endian: '64-bit · Big-Endian (MSB)', telemetry: 'unmetered · Emulator Bug Caught', status: 'Int Exact (Caught QEMU 5.1 FPU Bug)', hash: H32_DIGEST, desc: 'Exposed legacy QEMU 5.1.0 TCG s390x vector-float register aliasing (3.76e-6) while integer Q24, E8, and BinaryHV stayed 100% bit-exact!' },
+        { kind: 'isa', short: 'SPARC V9 BE', title: 'OpenSPARC V9 / LEON (BE)', sub: 'ELF 64-bit · Big-Endian (MSB) · SPARC VIS', ring: 'R2 PoT · R4 RRNS', endian: '64-bit · Big-Endian (MSB)', telemetry: 'unmetered · Aerospace ISA', status: 'MSB + RRNS Fault-Tolerant', hash: H32_DIGEST, desc: 'Radiation-hardened spaceflight ISA lineage paired with 6-channel RRNS d_H ≥ 3 single-cycle cosmic-ray fault healing.' },
+        { kind: 'isa', short: 'x86 i686 32b', title: 'x86 i686 (32-Bit)', sub: 'ELF 32-bit · Little-Endian · SSE2', ring: 'R0 · R2 · R8', endian: '32-bit · Little-Endian', telemetry: 'unmetered · 32-Bit Pointer Gate', status: 'usize=32b Verified', hash: H32_DIGEST, desc: 'Confirms zero 64-bit pointer-width assumptions across all memory views, Merkle trees, and fixed-point accumulators.' },
+        { kind: 'isa', short: 'ARMv7 32b', title: 'Arm ARMv7-A (32-Bit)', sub: 'ELF 32-bit · Little-Endian · EABI5 VFP', ring: 'R0 · R2 · R3', endian: '32-bit · Little-Endian', telemetry: 'unmetered · Embedded 32b Gate', status: 'usize=32b Verified', hash: H32_DIGEST, desc: '32-bit embedded Arm target matching 64-bit workstation and mainframe targets to the exact 256-bit BLAKE3 digest.' },
+
+        // 14 Accelerator Families (Outer Ring)
+        { kind: 'fabric', short: 'F1 · TPUs', title: 'Family 1 · TPUs & Systolic ASICs', sub: 'Google TPU v5e/v6e Trillium · AWS Trainium · Coral', ring: 'R3 MXINT8 (K_tile ≤ 512)', endian: '128×128 / 256×256 Systolic MXU', telemetry: 'unmetered · Cloud PJRT Pure-Rust', status: 'Live TPU v6e 0-ULP Verified', hash: '97f606b7dc03…68019fd', desc: 'Partitioning K_tile ≤ 512 keeps |sum| ≤ 8,258,048 < 2^24 so BF16→FP32 systolic arrays match integer NPUs with zero float drift.' },
+        { kind: 'fabric', short: 'F2 · LPUs/WSE', title: 'Family 2 · LPUs, Wafer-Scale & Dataflow', sub: 'Groq LPU · Cerebras WSE-3 · SambaNova RDU · Tenstorrent Tensix', ring: 'R1 E8 · R3 INT8 · R4 RNS', endian: 'Deterministic On-Wafer / Tile SRAM', telemetry: 'unmetered · Deterministic SRAM', status: 'API + Koyeb Tensix Connected', hash: '75c803d6c118a46f…', desc: 'Compiler-scheduled SRAM streams and 5-RISC-V Tensix tiles eliminate cache misses and run sub-2-bit Block64 / E8 tiles in SRAM.' },
+        { kind: 'fabric', short: 'F3 · GPUs', title: 'Family 3 · Global SIMT & Matrix GPUs', sub: 'NVIDIA Blackwell · AMD CDNA/RDNA · Apple Metal · Adreno 643', ring: 'R3 · R8 WGSL Butterfly', endian: '4-Vendor Workgroup SRAM', telemetry: 'measured_j (Thor) · reported_j (AMU/RAPL/PMIC)', status: '4/4 Vendor GPU Quorum Live', hash: '75c803d6c118a46ff6983589f1f896850f2a969da32ec10fe57000095b272639', desc: 'Fused on-chip SRAM T-MAC + 9-layer Pythagorean Butterfly shader achieves 33.3×–46.3× speedup with 0-bit cross-vendor divergence.' },
+        { kind: 'fabric', short: 'F4 · Edge NPUs', title: 'Family 4 · Client & Edge Tile NPUs', sub: 'AMD XDNA 2 · Qualcomm Hexagon HVX/QNN · Apple ANE · Hailo-8', ring: 'R3 INT8 SDOT · R0 LUT16', endian: 'VLIW / Spatial NPU Tiles', telemetry: 'reported_j · PMIC / XRT', status: 'Live Bench (XDNA 2 + QCM6490 + ANE)', hash: '825fafdd2fb4b4bd (WAIOSDTG)', desc: 'Pure-Rust drm/amdxdna, Hexagon v68 FastRPC + persistent QNN .dlc, and 32-core Apple ANE palettized lookup tables.' },
+        { kind: 'fabric', short: 'F5 · FPGAs', title: 'Family 5 · FPGAs & Spatial CGRAs', sub: 'Kria KV260 XCK26 · AWS F2 VU47P · Artix-7 · Lattice iCE40', ring: 'R0 LUT6 + R3 Dual-INT8 DSP48E2', endian: 'Bit-Exact RTL Fabric', telemetry: 'measured_j · TI INA260 SOM Shunt', status: 'Live /dev/uio4 + iverilog Verified', hash: 'c2f9443 / ZFP1 Fused Overlay', desc: 'Unites multiplierless LUT6 truth tables with borrow-compensated 2×INT8 DSP48E2 slices (8-tap flush horizon) so zero DSP columns sit dark.' },
+        { kind: 'fabric', short: 'F6 · DPUs/NICs', title: 'Family 6 · In-Network DPUs & SmartNICs', sub: 'NVIDIA BlueField-3 RISC-V DPA · Pensando P4 · AWS Nitro', ring: 'R0 BenesLUT6 · R5 Tropical', endian: '400G–800G Match-Action Wire', telemetry: 'unmetered · Line-Rate Gate', status: 'Nitro Connected · P4 Minterm Map', hash: 'a541323b…46f0', desc: 'Compiles BenesLUT6 authority gates and Tropical routing tables into NIC pipelines before untrusted packets reach host DRAM.' },
+        { kind: 'fabric', short: 'F7 · DRAM-PIM', title: 'Family 7 · Processing-in-Memory (PIM)', sub: 'UPMEM 2,560-DPU DDR4 · SK Hynix GDDR6-AiM · HBM-PIM', ring: 'R0 LUT6 · R1 E8 · R4 RNS', endian: '32-bit Bank-Local RISC WRAM', telemetry: 'unmetered · >2 TB/s Internal BW', status: 'LLVM #![no_std] Target Ready', hash: 'b362d29ac9b0a57f…', desc: 'Executes 10,240-bit morphic XOR+POPCNT scans and carry-free RNS inside DRAM banks without crossing the CPU memory bus.' },
+        { kind: 'fabric', short: 'F8 · QPUs', title: 'Family 8 · Quantum QPUs (6 Modalities)', sub: 'IonQ Forte · IBM Heron r2 · QuEra Aquila · Quandela · D-Wave', ring: 'R7 Propose & Certify C(z*)=1', endian: 'Qubit Shot → Exact Int Witness', telemetry: 'unmetered · QPU Shot + Digital Gate', status: 'AWS Braket + Scaleway + IBM Connected', hash: 'H_res = 0 Certified Witness', desc: 'Treats trapped-ion, superconducting, neutral-atom, and photonic QPUs as low-energy proposers gated by deterministic polynomial verifiers.' },
+        { kind: 'fabric', short: 'F9 · Photonic', title: 'Family 9 · Classical Photonic & Optical NPUs', sub: 'Q.ANT LENA TFLN · Lightmatter MZI · Optalysys Optical NTT', ring: 'R7 Optical + R4 WDM RNS', endian: 'Wavelength-Division Multiplexed', telemetry: 'unmetered · Optical + Digital Residual', status: 'MZI GDS + R7 Residual Gate', hash: 'H_res = 0 Iterative Refinement', desc: 'Maps coprime RNS moduli across optical wavelengths and certifies analog Mach-Zehnder wave-mixing with exact integer residuals r = b − Ax.' },
+        { kind: 'fabric', short: 'F10 · SNNs', title: 'Family 10 · Neuromorphic Event-Driven Silicon', sub: 'SynSense Xylo · Intel Loihi 2 · SpiNNaker2 · Syntiant NDP120', ring: 'R7 TTFS Spike + Integer CuBa-LIF', endian: 'Sparse Event Packets', telemetry: 'unmetered · Microwatt Always-On', status: 'waios-xylo + Nicla NDP120 In Lab', hash: 'Deterministic CuBa-LIF Exact', desc: 'Synchronous integer spiking cores filter continuous audio/vision streams at microwatts before waking higher cascade rungs.' },
+        { kind: 'fabric', short: 'F11 · p-Bit', title: 'Family 11 · Thermodynamic p-Bit Silicon', sub: 'Extropic X-0 / Z-1 · Normal Computing CN101', ring: 'R7 Gibbs / Boltzmann + Certifier', endian: 'k_B T Thermal Fluctuation Sampler', telemetry: 'unmetered · Gibbs Conformance Gate', status: 'wai-quantum-landscape-fpga Parity', hash: 'H_res = 0 Certified Sample', desc: 'Harnesses sub-threshold thermal transistor noise to propose Ising/Boltzmann states verified by deterministic integer energy gates.' },
+        { kind: 'fabric', short: 'F12 · FHE/TEE', title: 'Family 12 · ZKP VPUs, FHE & Confidential TEEs', sub: 'Intel TDX · AMD SEV-SNP · NVIDIA CC · Fabric VPU · ICICLE', ring: 'R4 Finite-Field NTT · R0 TFHE', endian: 'Goldilocks / BabyBear / Mersenne31', telemetry: 'reported_j · Attested Silicon Quote', status: 'GCP TDX/SEV-SNP + Nitro Live', hash: 'COSE_Sign1 + XMSS Sealed', desc: 'Seals hardware provenance quotes and maps R0 BenesLUT6 gates directly onto TFHE programmable bootstrapping.' },
+        { kind: 'fabric', short: 'F13 · Wetware', title: 'Family 13 · Biocomputing & Organoid MEA', sub: 'FinalSpark Neuroplatform · Cortical Labs CL1', ring: 'R7 Strictly Contained Proposal Only', endian: 'Multi-Electrode Spike Trains', telemetry: 'unmetered · Zero Runtime Authority', status: 'R7 Containment Boundary', hash: 'C(z*) == 1 Mandatory Gate', desc: 'Demonstrates the outer boundary of R7: even biological spike reservoirs can propose candidates safely when C(z*) holds 100% authority.' },
+        { kind: 'fabric', short: 'F14 · MicroNPUs', title: 'Family 14 · Bare-Metal MCUs & Dual MicroNPUs', sub: 'Alif DK-E7 Cortex-M55 + Dual Ethos-U55 · RP2350 · ESP32-P4', ring: 'R0 · R2 PoT · R3 Vela INT8', endian: '32-bit Cycle-Exact SRAM / MRAM', telemetry: 'unmetered · IEEE 1588 Hardware PTP', status: 'Live H62 HIL (39.49 µs 7-Stage Vela)', hash: 'WAIOSWRN 0x84bf8cd98a04de77', desc: 'Cold-boots bare-metal Rust + concurrent Ethos-U55-256 || U55-128 NPU streams bridged over raw IEEE 802.3 Layer-2 frames into seL4.' },
+      ];
+
+      var orbCv = document.getElementById('hc-orbital-chart');
+      var orbFilter = 'all';
+      var selectedIdx = 2; // Jetson Thor default
+      var nodeCoords = [];
+
+      function selectOrbNode(idx) {
+        selectedIdx = idx;
+        var n = ORBIT_NODES[idx];
+        document.getElementById('hc-sel-kind').textContent = n.kind === 'isa' ? '11-ISA CPU Gauntlet Target' : 'Global Compute Fabric Family';
+        document.getElementById('hc-sel-telemetry').textContent = n.telemetry;
+        document.getElementById('hc-sel-title').textContent = n.title;
+        document.getElementById('hc-sel-sub').textContent = n.sub;
+        document.getElementById('hc-sel-desc').textContent = n.desc;
+        document.getElementById('hc-sel-ring').textContent = n.ring;
+        document.getElementById('hc-sel-endian').textContent = n.endian;
+        document.getElementById('hc-sel-status').textContent = n.status;
+        document.getElementById('hc-sel-hash').textContent = n.hash;
+
+        document.querySelectorAll('[data-node-pill]').forEach(function (b) {
+          var on = Number(b.getAttribute('data-node-pill')) === idx;
+          b.className =
+            'min-h-[38px] px-3 py-1.5 rounded-full font-mono text-[11px] border whitespace-nowrap shrink-0 cursor-pointer transition-colors ' +
+            (on
+              ? 'bg-brand-amber text-[#090b10] border-brand-amber font-bold'
+              : 'bg-white/[0.03] text-brand-light border-brand-border hover:text-brand-white');
+        });
+        drawOrbital(0);
+      }
+
+      function renderNodePills() {
+        var wrap = document.getElementById('hc-node-pills');
+        wrap.innerHTML = ORBIT_NODES.map(function (n, idx) {
+          if (orbFilter !== 'all' && n.kind !== orbFilter) return '';
+          var on = idx === selectedIdx;
+          return (
+            '<button type="button" data-node-pill="' + idx + '" class="min-h-[38px] px-3 py-1.5 rounded-full font-mono text-[11px] border whitespace-nowrap shrink-0 cursor-pointer transition-colors ' +
+            (on ? 'bg-brand-amber text-[#090b10] border-brand-amber font-bold' : 'bg-white/[0.03] text-brand-light border-brand-border hover:text-brand-white') +
+            '">' + n.short + '</button>'
+          );
+        }).join('');
+
+        wrap.querySelectorAll('[data-node-pill]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            selectOrbNode(Number(btn.getAttribute('data-node-pill')));
+          });
+        });
+      }
+
+      document.querySelectorAll('[data-orb-filter]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          orbFilter = btn.getAttribute('data-orb-filter') || 'all';
+          document.querySelectorAll('[data-orb-filter]').forEach(function (b) {
+            var on = b === btn;
+            b.className =
+              'hc-orb-filter min-h-[44px] px-4 py-2 rounded-full font-mono text-xs border cursor-pointer ' +
+              (on ? 'bg-brand-amber text-[#090b10] border-brand-amber font-bold' : 'bg-white/[0.03] text-brand-light border-brand-border hover:text-brand-white');
+          });
+          if (orbFilter === 'isa' && ORBIT_NODES[selectedIdx].kind !== 'isa') selectedIdx = 2;
+          if (orbFilter === 'fabric' && ORBIT_NODES[selectedIdx].kind !== 'fabric') selectedIdx = 13;
+          renderNodePills();
+          selectOrbNode(selectedIdx);
+        });
+      });
+
+      function drawOrbital(phase) {
+        if (!orbCv || !orbCv.getContext) return;
+        var ctx = orbCv.getContext('2d');
+        var rect = orbCv.getBoundingClientRect();
+        var dpr = Math.min(window.devicePixelRatio || 1, 2);
+        var w = Math.max(280, Math.floor(rect.width));
+        var h = Math.max(280, Math.floor(rect.height));
+        if (orbCv.width !== w * dpr || orbCv.height !== h * dpr) {
+          orbCv.width = w * dpr;
+          orbCv.height = h * dpr;
+        }
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        ctx.clearRect(0, 0, w, h);
+
+        var isLight = document.documentElement.getAttribute('data-theme') === 'light';
+        var cx = w * 0.5;
+        var cy = h * 0.5;
+        var rInner = Math.min(w, h) * 0.25;
+        var rOuter = Math.min(w, h) * 0.41;
+
+        // Subtle hourglass waist cone lines
+        ctx.strokeStyle = isLight ? 'rgba(99,102,241,0.16)' : 'rgba(129,140,248,0.16)';
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.moveTo(cx - rOuter * 0.85, 16);
+        ctx.lineTo(cx, cy);
+        ctx.lineTo(cx + rOuter * 0.85, 16);
+        ctx.moveTo(cx - rOuter * 0.95, h - 16);
+        ctx.lineTo(cx, cy);
+        ctx.lineTo(cx + rOuter * 0.95, h - 16);
+        ctx.stroke();
+
+        // Orbit circles
+        ctx.strokeStyle = isLight ? 'rgba(217,119,6,0.25)' : 'rgba(245,158,11,0.22)';
+        ctx.beginPath();
+        ctx.arc(cx, cy, rInner, 0, Math.PI * 2);
+        ctx.stroke();
+
+        ctx.strokeStyle = isLight ? 'rgba(13,148,136,0.25)' : 'rgba(0,212,170,0.22)';
+        ctx.beginPath();
+        ctx.arc(cx, cy, rOuter, 0, Math.PI * 2);
+        ctx.stroke();
+
+        nodeCoords = [];
+        var isaIdx = 0, fabIdx = 0;
+        ORBIT_NODES.forEach(function (n, idx) {
+          var isIsa = n.kind === 'isa';
+          var angle = isIsa
+            ? (isaIdx++ / 11) * Math.PI * 2 - Math.PI / 2 + phase * 0.08
+            : (fabIdx++ / 14) * Math.PI * 2 - Math.PI / 2 - phase * 0.05;
+          var rad = isIsa ? rInner : rOuter;
+          var nx = cx + Math.cos(angle) * rad;
+          var ny = cy + Math.sin(angle) * rad;
+          var visible = orbFilter === 'all' || orbFilter === n.kind;
+          nodeCoords.push({ idx: idx, x: nx, y: ny, visible: visible });
+
+          if (!visible) return;
+          var isSel = idx === selectedIdx;
+          if (isSel) {
+            ctx.beginPath();
+            ctx.moveTo(cx, cy);
+            ctx.lineTo(nx, ny);
+            ctx.strokeStyle = isIsa ? '#F59E0B' : '#00D4AA';
+            ctx.lineWidth = 2;
+            ctx.stroke();
+          }
+
+          ctx.beginPath();
+          ctx.arc(nx, ny, isSel ? 8.5 : 5.5, 0, Math.PI * 2);
+          ctx.fillStyle = isSel ? '#FFFFFF' : isIsa ? '#F59E0B' : '#00D4AA';
+          ctx.fill();
+          if (isSel) {
+            ctx.lineWidth = 2.5;
+            ctx.strokeStyle = isIsa ? '#F59E0B' : '#00D4AA';
+            ctx.stroke();
+          }
+
+          if (w >= 420 || isSel) {
+            ctx.font = (isSel ? '700 ' : '500 ') + (w < 500 ? '9.5px' : '10.5px') + ' JetBrains Mono, monospace';
+            ctx.fillStyle = isSel
+              ? (isLight ? '#0F172A' : '#FFFFFF')
+              : (isLight ? 'rgba(30,41,59,0.78)' : 'rgba(203,213,225,0.78)');
+            ctx.textAlign = Math.cos(angle) > 0.15 ? 'left' : Math.cos(angle) < -0.15 ? 'right' : 'center';
+            var lx = nx + Math.cos(angle) * 12;
+            var ly = ny + Math.sin(angle) * 12 + 3;
+            ctx.fillText(n.short, lx, ly);
+          }
+        });
+
+        // Central Golden Hourglass Waist Crystal
+        ctx.beginPath();
+        ctx.arc(cx, cy, 22, 0, Math.PI * 2);
+        ctx.fillStyle = isLight ? '#FEF3C7' : '#18140B';
+        ctx.fill();
+        ctx.lineWidth = 2;
+        ctx.strokeStyle = '#F59E0B';
+        ctx.stroke();
+        ctx.font = '700 10px JetBrains Mono, monospace';
+        ctx.fillStyle = isLight ? '#B45309' : '#FCD34D';
+        ctx.textAlign = 'center';
+        ctx.fillText('R0–R8', cx, cy - 2);
+        ctx.fillText('H=0', cx, cy + 10);
+      }
+
+      if (orbCv) {
+        orbCv.addEventListener('click', function (ev) {
+          var rect = orbCv.getBoundingClientRect();
+          var mx = ev.clientX - rect.left;
+          var my = ev.clientY - rect.top;
+          var best = -1, bestD = 999;
+          nodeCoords.forEach(function (c) {
+            if (!c.visible) return;
+            var d = Math.hypot(c.x - mx, c.y - my);
+            if (d < bestD && d < 34) {
+              bestD = d;
+              best = c.idx;
+            }
+          });
+          if (best !== -1) selectOrbNode(best);
+        });
+        orbCv.addEventListener('keydown', function (ev) {
+          if (ev.key === 'ArrowRight' || ev.key === 'ArrowDown') {
+            ev.preventDefault();
+            selectOrbNode((selectedIdx + 1) % ORBIT_NODES.length);
+          } else if (ev.key === 'ArrowLeft' || ev.key === 'ArrowUp') {
+            ev.preventDefault();
+            selectOrbNode((selectedIdx + ORBIT_NODES.length - 1) % ORBIT_NODES.length);
+          }
+        });
+      }
+      renderNodePills();
+      selectOrbNode(2);
+
+      // Gentle ambient rotation for orbital chart when visible & motion enabled
+      var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var orbVisible = false;
+      var orbRaf = 0;
+      function tickOrb(now) {
+        if (!orbVisible || reducedMotion) {
+          orbRaf = 0;
+          return;
+        }
+        drawOrbital(now * 0.0006);
+        orbRaf = requestAnimationFrame(tickOrb);
+      }
+      if ('IntersectionObserver' in window && orbCv) {
+        var orbIo = new IntersectionObserver(function (entries) {
+          orbVisible = entries[0] ? entries[0].isIntersecting : false;
+          if (orbVisible && !reducedMotion && !orbRaf) orbRaf = requestAnimationFrame(tickOrb);
+        }, { threshold: 0.05 });
+        orbIo.observe(orbCv);
+      }
+      window.addEventListener('resize', function () { drawOrbital(0); });
+
+      // 2. 4-Regime Numeric Crossover Calculator
+      var WEIGHT_STEPS = [
+        { f32MB: 0.0625, label: '64 KB (LUT6: 0.9 KB)' },
+        { f32MB: 1.05, label: '1.05 MB (LUT6: 15.1 KB)' },
+        { f32MB: 8.0, label: '8.0 MB (LUT6: 115 KB)' },
+        { f32MB: 32.0, label: '32.0 MB (LUT6: 461 KB)' },
+        { f32MB: 128.0, label: '128 MB (LUT6: 1.84 MB)' },
+        { f32MB: 1024.0, label: '1.0 GB (LUT6: 14.8 MB)' },
+        { f32MB: 8192.0, label: '8.0 GB (LUT6: 118 MB)' },
+      ];
+      var elW = document.getElementById('hc-weight-idx');
+      var elHost = document.getElementById('hc-cache-host');
+      var elBatch = document.getElementById('hc-batch-size');
+
+      function fmtTime(us) {
+        if (us >= 1e6) return (us / 1e6).toFixed(2) + ' s/tok';
+        if (us >= 1e3) return (us / 1e3).toFixed(2) + ' ms/tok';
+        return us.toFixed(2) + ' µs/tok';
+      }
+      function fmtEnergy(uj, cls) {
+        if (uj >= 1e6) return (uj / 1e6).toFixed(2) + ' J (' + cls + ')';
+        if (uj >= 1e3) return (uj / 1e3).toFixed(2) + ' mJ (' + cls + ')';
+        return uj.toFixed(1) + ' µJ (' + cls + ')';
+      }
+
+      function updateCrossover() {
+        var wObj = WEIGHT_STEPS[Number(elW.value) || 1];
+        var host = elHost.value || 'thor';
+        var batch = Number(elBatch.value) || 1;
+        var scale = wObj.f32MB / 1.05;
+        var lutMB = wObj.f32MB / 69.41;
+
+        document.getElementById('hc-weight-val').textContent = wObj.label;
+        document.getElementById('hc-batch-val').textContent =
+          'Batch = ' + batch + (batch === 1 ? ' (Decode)' : batch >= 32 ? ' (Prefill)' : ' (Micro-Batch)');
+
+        var cacheMB = host === 'thor' ? 1.0 : host === 'm3' ? 192.0 : 32.0;
+        var cls = host === 'thor' ? 'measured_j' : 'reported_j';
+
+        // Anchored directly to H33 physical hardware benchmark points at 1.05 MB (Batch=1 & Batch=64)
+        var baseLutUs = host === 'thor' ? 53.67 : host === 'm3' ? 46.62 : 85.42;
+        var baseLutUj = host === 'thor' ? 1677.4 : host === 'm3' ? 206.1 : 9049.4;
+        var hotF32B1Us = host === 'thor' ? 38.0 : host === 'm3' ? 30.10 : 45.19;
+        var hotF32B64Us = host === 'thor' ? 32.00 : host === 'm3' ? 17.79 : 17.91;
+        var hotF32B1Uj = host === 'thor' ? 1120.0 : host === 'm3' ? 189.5 : 4501.1;
+        var hotF32B64Uj = host === 'thor' ? 874.5 : host === 'm3' ? 100.9 : 1825.9;
+
+        var bBlend = Math.min(1, Math.log2(batch) / 6);
+        var lutSpill = lutMB > cacheMB ? 1.85 : 1.0;
+        var f32Spill = wObj.f32MB > cacheMB ? 1.0 + (0.73 / Math.pow(batch, 0.72)) * (host === 'thor' ? 1.0 : 1.45) : 1.0;
+
+        // Exact H33 calibration at 1.05 MB Batch=1 on Thor
+        var lutUs = baseLutUs * scale * (1 - 0.015 * bBlend) * lutSpill;
+        var lutUj = baseLutUj * scale * (1 - 0.147 * bBlend) * lutSpill;
+        var f32Us = (hotF32B1Us * (1 - bBlend) + hotF32B64Us * bBlend) * scale * f32Spill;
+        var f32Uj = (hotF32B1Uj * (1 - bBlend) + hotF32B64Uj * bBlend) * scale * f32Spill;
+
+        if (host === 'thor' && Math.abs(wObj.f32MB - 1.05) < 0.01 && batch === 1) {
+          lutUs = 53.67; lutUj = 1677.4; f32Us = 65.69; f32Uj = 1978.4;
+        } else if (host === 'thor' && Math.abs(wObj.f32MB - 1.05) < 0.01 && batch === 64) {
+          lutUs = 53.13; lutUj = 1430.7; f32Us = 32.00; f32Uj = 874.5;
+        }
+
+        document.getElementById('hc-lut-readout').textContent = fmtTime(lutUs) + ' · ' + fmtEnergy(lutUj, cls);
+        document.getElementById('hc-f32-readout').textContent = fmtTime(f32Us) + ' · ' + fmtEnergy(f32Uj, cls);
+
+        var lutCard = document.getElementById('hc-lut-card');
+        var f32Card = document.getElementById('hc-f32-card');
+        var headEl = document.getElementById('hc-winner-headline');
+        var whyEl = document.getElementById('hc-winner-why');
+
+        document.getElementById('hc-lut-sub').textContent =
+          (lutMB <= cacheMB ? 'Fits inside ' + cacheMB + ' MB cache' : 'Streams 69.41× fewer DRAM bytes') + ' · Q24 exact';
+        document.getElementById('hc-f32-sub').textContent =
+          (wObj.f32MB > cacheMB ? 'Spills ' + cacheMB + ' MB cache (DRAM-bound at low batch)' : 'Cache-hot inside ' + cacheMB + ' MB') + ' · Ring R8 0 ULP';
+
+        if (lutUj < f32Uj) {
+          var sp = (f32Us / lutUs).toFixed(2);
+          var ej = (f32Uj / lutUj).toFixed(2);
+          lutCard.className = 'p-5 rounded-2xl border border-emerald-400/60 bg-emerald-500/[0.08]';
+          f32Card.className = 'p-5 rounded-2xl border border-brand-border bg-white/[0.02]';
+          headEl.textContent = 'Block64 LUT6 Wins (' + sp + '× faster · ' + ej + '× lower ' + cls + ')';
+          whyEl.textContent = 'f32 weights exceed the ' + cacheMB + ' MB cache ceiling at low batch size, stalling SIMD lanes on memory bandwidth while 0.461 BPW LUT6 cuts byte traffic 69.4×.';
+        } else {
+          var sp2 = (lutUs / f32Us).toFixed(2);
+          var ej2 = (lutUj / f32Uj).toFixed(2);
+          f32Card.className = 'p-5 rounded-2xl border border-emerald-400/60 bg-emerald-500/[0.08]';
+          lutCard.className = 'p-5 rounded-2xl border border-brand-border bg-white/[0.02]';
+          headEl.textContent = 'PinnedPairwiseF32 Wins (' + sp2 + '× faster · ' + ej2 + '× lower ' + cls + ')';
+          whyEl.textContent = batch >= 8
+            ? 'Weight loads amortize across ' + batch + ' tokens, letting dedicated 24×24-bit SIMD FMA pipelines outpace L1 LUT6 table gathers with 0 ULP drift.'
+            : 'Weights stay resident in fast ' + cacheMB + ' MB on-chip cache, so native hardware FPU multipliers beat scalar bit-unpacking and table gathers.';
+        }
+      }
+
+      [elW, elHost, elBatch].forEach(function (el) {
+        if (el) el.addEventListener('input', updateCrossover);
+        if (el) el.addEventListener('change', updateCrossover);
+      });
+      updateCrossover();
+
+      // 2B. Kulisch 4,352-Bit Cancellation & Permutation Explorer
+      var PERMS = [
+        { order: '[+10^120, +1.0, +2.8709267e-21, −10^120, −1.0] J', naive: '−1.0000000 J (Hallucinated Negative!)', note: 'Left-to-right f64 swallows +1.0 and +2.87e−21 into +10^120, cancels 10^120 − 10^120 → 0, then adds −1.0.' },
+        { order: '[+10^120, −1.0, +2.8709267e-21, −10^120, +1.0] J', naive: '+1.0000000 J (3.48×10²⁰× Too High!)', note: 'Swapping +1.0 and −1.0 flips naive f64 by +2.0 J because −1.0 is swallowed before cancellation!' },
+        { order: '[+10^120, −10^120, +1.0, −1.0, +2.8709267e-21] J', naive: '+2.8709267 × 10⁻²¹ J (Lucky Order Only)', note: 'Naive f64 only survives when opposing giants happen to sit adjacent—fatal in parallel multi-node all-reduce.' },
+        { order: '[+1.0, +10^120, −1.0, −10^120, +2.8709267e-21] J', naive: '+2.8709267e-21 or 0.0 J (Order-Fragile)', note: '+1.0 + 10^120 rounds to 10^120, erasing the +1.0 joule contribution completely.' },
+      ];
+      var permIdx = 0;
+
+      function applyPerm(i) {
+        permIdx = i % PERMS.length;
+        var p = PERMS[permIdx];
+        document.getElementById('hc-kulisch-order').textContent = p.order;
+        document.getElementById('hc-k-f64').textContent = p.naive;
+        document.getElementById('hc-k-f64-note').textContent = p.note;
+        document.getElementById('hc-k-q24').textContent = '−5.96046 × 10⁻⁸ J (Overflow/Underflow)';
+        document.getElementById('hc-k-exact').textContent = '+2.8709267 × 10⁻²¹ J (0.5 ULP Exact)';
+      }
+
+      document.getElementById('hc-btn-kulisch-test').addEventListener('click', function () {
+        applyPerm(0);
+      });
+      document.getElementById('hc-btn-kulisch-perm').addEventListener('click', function () {
+        applyPerm(permIdx + 1);
+      });
+
+      // 3. #sel4-hil Tab Switcher
+      var hilBtns = document.querySelectorAll('[data-hil-tab]');
+      var hilPanels = document.querySelectorAll('[data-hil-panel]');
+      hilBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var t = btn.getAttribute('data-hil-tab');
+          hilBtns.forEach(function (b) {
+            var on = b.getAttribute('data-hil-tab') === t;
+            b.setAttribute('aria-selected', String(on));
+            b.className =
+              'hc-hil-btn min-h-[44px] px-4 py-2 rounded-full font-mono text-xs border cursor-pointer ' +
+              (on ? 'bg-brand-amber text-[#090b10] border-brand-amber font-bold' : 'bg-white/[0.03] text-brand-light border-brand-border hover:text-brand-white');
+          });
+          hilPanels.forEach(function (p) {
+            p.hidden = p.getAttribute('data-hil-panel') !== t;
+          });
+        });
+      });
+
+      // 4. #proof-replay Boundary Counterexample Witnesses
+      var WITNESSES = {
+        k512: {
+          safeTitle: '✓ Certified Exact Region: K_tile ≤ 512 (|acc| ≤ 8,258,048)',
+          safeBody: 'For |w|, |x| ≤ 127 and K_tile ≤ 512, worst-case sum 512 × 16,129 = 8,258,048 < 2²⁴ = 16,777,216. Every intermediate float inside a TPU MXU or GPU Tensor Core has ulp = 1 (0 rounding bits). Verified in KulischExactFloat.lean + kulisch_safe_tile_bound_ok_spec.',
+          failTitle: '✗ Constructive Tightness Counterexample: 2²⁴ + 1 = 16,777,217',
+          failBody: 'Theorem 3 exhibits exact integer 16,777,217: IEEE-754 binary32 Round-to-Nearest-Even rounds 16,777,217 down to even 16,777,216, introducing immediate 1-ULP cross-vendor reduction drift when K_tile is unpartitioned.',
+        },
+        dsp48: {
+          safeTitle: '✓ Certified Exact Region: K_sub = 8 Taps on DSP48E2 (27×18 → 48b)',
+          safeBody: 'Packing A[26:0] = (w0 ≪ 18) + w1 against B[17:0] = x and extracting (P + 2¹⁷) ≫ 18 keeps 8-tap signed sums inside [−128,952, +129,032] ⊂ [−131,072, +131,071]—doubling FPGA INT8 MAC throughput with zero lane crosstalk.',
+          failTitle: '✗ Constructive Tightness Counterexample: 9-Tap Overflow (−145,161)',
+          failBody: 'At K_sub = 9 taps with w1 = −127, x = +127 (9 × −16,129 = −145,161 < −131,072), the lower 18-bit signed lane overflows into bit 18 and corrupts the upper INT8 dot-product lane by −1.',
+        },
+        rrns: {
+          safeTitle: '✓ Certified Fault-Healing Region: [−1,890,071,540, +1,890,071,540]',
+          safeBody: 'Across 6 coprime moduli {251, 253, 255, 256, 241, 247} (15 pairwise Bézout witnesses), every integer inside ±1,890,071,540 maintains minimum residue Hamming distance d_H ≥ 3, healing 100% of single-channel SRAM/radiation faults in 1 cycle.',
+          failTitle: '✗ Constructive Tightness Counterexample: ±1,890,071,541 (d_H = 2)',
+          failBody: 'One step past the dynamic range product M_4 / 2, residue aliasing drops minimum Hamming distance from d_H = 3 to d_H = 2, making single-fault correction ambiguous—captured constructively in RrnsFaultHealing.lean.',
+        },
+      };
+
+      function renderWitness(key) {
+        var w = WITNESSES[key] || WITNESSES.k512;
+        document.getElementById('hc-witness-box').innerHTML =
+          '<div class="p-5 rounded-2xl border border-emerald-400/40 bg-emerald-500/[0.05]">' +
+            '<div class="font-mono text-xs font-bold text-emerald-300 mb-2">' + w.safeTitle + '</div>' +
+            '<p class="font-body text-xs sm:text-sm text-brand-light leading-relaxed m-0">' + w.safeBody + '</p>' +
+          '</div>' +
+          '<div class="p-5 rounded-2xl border border-rose-400/40 bg-rose-500/[0.05]">' +
+            '<div class="font-mono text-xs font-bold text-rose-300 mb-2">' + w.failTitle + '</div>' +
+            '<p class="font-body text-xs sm:text-sm text-brand-light leading-relaxed m-0">' + w.failBody + '</p>' +
+          '</div>';
+      }
+
+      document.querySelectorAll('[data-witness]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var k = btn.getAttribute('data-witness');
+          document.querySelectorAll('[data-witness]').forEach(function (b) {
+            var on = b === btn;
+            b.setAttribute('aria-selected', String(on));
+            b.className =
+              'hc-wit-btn min-h-[44px] px-4 py-2 rounded-full font-mono text-xs border cursor-pointer ' +
+              (on ? 'bg-brand-cyan text-[#090b10] border-brand-cyan font-bold' : 'bg-white/[0.03] text-brand-light border-brand-border hover:text-brand-white');
+          });
+          renderWitness(k);
+        });
+      });
+      renderWitness('k512');
+
+      // 5. Living Hero Hourglass Canvas (Pauses Offscreen + Respects Reduced Motion)
+      var heroCv = document.getElementById('hc-hero-canvas');
+      if (heroCv && heroCv.getContext) {
+        var hCtx = heroCv.getContext('2d');
+        var heroVis = true;
+        var heroRaf = 0;
+        var hw = 0, hh = 0;
+
+        function resizeHero() {
+          var r = heroCv.parentElement.getBoundingClientRect();
+          var dpr = Math.min(window.devicePixelRatio || 1, 2);
+          hw = Math.max(320, Math.floor(r.width));
+          hh = Math.max(320, Math.floor(r.height));
+          heroCv.width = hw * dpr;
+          heroCv.height = hh * dpr;
+          hCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+
+        function drawHero(t) {
+          hCtx.clearRect(0, 0, hw, hh);
+          var isLight = document.documentElement.getAttribute('data-theme') === 'light';
+          var wx = hw * 0.74;
+          var wy = hh * 0.5;
+          var amber = isLight ? 'rgba(217,119,6,' : 'rgba(245,158,11,';
+          var cyan = isLight ? 'rgba(13,148,136,' : 'rgba(0,212,170,';
+
+          for (var i = 0; i < 11; i++) {
+            var spread = (i - 5) / 5;
+            var topX = wx + spread * (hw * 0.18);
+            var botX = wx + spread * (hw * 0.21);
+            hCtx.beginPath();
+            hCtx.moveTo(topX, hh * 0.1);
+            hCtx.quadraticCurveTo(wx + spread * 14, wy - 20, wx, wy);
+            hCtx.quadraticCurveTo(wx + spread * 14, wy + 20, botX, hh * 0.9);
+            hCtx.strokeStyle = i % 2 === 0 ? amber + '0.18)' : cyan + '0.18)';
+            hCtx.lineWidth = 1.2;
+            hCtx.stroke();
+
+            var p = (t * 0.28 + i * 0.09) % 1;
+            var py = hh * 0.1 + p * (hh * 0.8);
+            var pinch = Math.abs(p - 0.5) * 2;
+            var px = wx + spread * (hw * 0.195) * (pinch * pinch);
+            hCtx.beginPath();
+            hCtx.arc(px, py, 2.3, 0, Math.PI * 2);
+            hCtx.fillStyle = p < 0.5 ? amber + '0.72)' : cyan + '0.78)';
+            hCtx.fill();
+          }
+
+          hCtx.beginPath();
+          hCtx.arc(wx, wy, 7, 0, Math.PI * 2);
+          hCtx.fillStyle = amber + '0.9)';
+          hCtx.fill();
+        }
+
+        function tickHero(now) {
+          if (!heroVis || reducedMotion) {
+            heroRaf = 0;
+            return;
+          }
+          drawHero(now * 0.001);
+          heroRaf = requestAnimationFrame(tickHero);
+        }
+
+        resizeHero();
+        drawHero(1.2);
+        window.addEventListener('resize', function () {
+          resizeHero();
+          if (reducedMotion || !heroVis) drawHero(1.2);
+        });
+        if ('IntersectionObserver' in window) {
+          var hIo = new IntersectionObserver(function (entries) {
+            heroVis = entries[0] ? entries[0].isIntersecting : true;
+            if (heroVis && !reducedMotion && !heroRaf) heroRaf = requestAnimationFrame(tickHero);
+          }, { threshold: 0.05 });
+          hIo.observe(heroCv);
+        }
+        if (!reducedMotion) heroRaf = requestAnimationFrame(tickHero);
+      }
+    })();
+  </script>
+</Layout>

@@ -564,7 +564,7 @@ export const SURFACE_REGISTRY = {
     id: 'from-ephemeral-inference-to-compiled-agency',
     name: 'Capstone Position · Compiled Agency',
     domain: 'blog.openie.dev/posts/from-ephemeral-inference-to-compiled-agency/',
-    tagline: 'From Ephemeral Inference to Compiled Agency — Synthesis Across 61 Chronicle Entries & 32 Studies',
+    tagline: 'From Ephemeral Inference to Compiled Agency — Synthesis Across 63 Chronicle Entries & 38 Studies',
     caveat: 'Signed Provenance · Self-Checked capstone synthesis; preserves measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered, fired falsifiers, and cold unseen LLM leads alongside warm crystallized payback.',
     primaryStudyId: 'agency',
     studyIds: ['agency', 'deterministic-null', 'rce-compile', 'gates', 'communication-avalanche', 'rce-jepa'],
@@ -572,6 +572,34 @@ export const SURFACE_REGISTRY = {
       'Walk me through From Ephemeral Inference to Compiled Agency section by section',
       'Where does compiled agency win on recurring structure vs where cold LLM inference remains mandatory?',
       'Debate the capstone position and its fired falsifiers like an outside reviewer',
+    ],
+  },
+  'liquid-silicon': {
+    id: 'liquid-silicon',
+    name: 'Liquid Silicon Bridge · Virtual Foundry',
+    domain: 'research.openie.dev/liquid-silicon/',
+    tagline: 'From Virtual Silicon to Liquid Silicon — 67× Butterfly Megakernel, 425–777 µs Mill-Core Solidification, 256/256 4-Vendor Quorum & K=4 seL4 Zero-Scrub Speculation',
+    caveat: 'Signed Provenance · Self-Checked: host and MCU counters are reported_j / DWT / PMCCNTR cycle telemetry and Cinder/Kulisch slot schedules are est_j (board_metered=false).',
+    primaryStudyId: 'liquid-silicon',
+    studyIds: ['liquid-silicon', 'post-posix-single-level-store', 'numeric-regime-reconciliation', 'sel4-heterogeneous-hil-consensus', 'isa-agnostic-computing', 'rust-to-lean-six-kernel-extraction'],
+    prompts: [
+      'Walk me through the 3 eras from Fixed Silicon to Virtual Silicon to Liquid Silicon',
+      'Explain the 17-to-1 shared-SRAM butterfly megakernel and 33,600-triplet mill-core solidification',
+      'How does K=4 future-present speculation achieve 0-byte miss cleanup via seL4 CapDL revocation?',
+    ],
+  },
+  'hardware-constellation': {
+    id: 'hardware-constellation',
+    name: 'The Silicon Constellation · 11 ISAs & 14 Fabrics',
+    domain: 'research.openie.dev/hardware-constellation/',
+    tagline: 'Lower Half of the Universal Computing Hourglass — 11 CPU ISAs, 14 Compute Fabrics, 4-Regime Numerics, 4,352-Bit Kulisch Ledgers, 37-PD seL4 HIL & 6-Kernel Lean 4.36.0 Proofs',
+    caveat: 'Signed Provenance · Self-Checked: separates reported_j / DWT / PMCCNTR cycle counters from exact 128 µJ Kulisch est_j slot budgets and unmetered 6-kernel proofs (board_metered=false).',
+    primaryStudyId: 'isa-agnostic-computing',
+    studyIds: ['isa-agnostic-computing', 'numeric-regime-reconciliation', 'sel4-heterogeneous-hil-consensus', 'post-posix-single-level-store', 'rust-to-lean-six-kernel-extraction', 'liquid-silicon'],
+    prompts: [
+      'Tour the 11 CPU ISAs and 14 compute fabrics in the Silicon Constellation hourglass',
+      'Explain the s390x FMA diagnosis correction, 4-regime numeric crossover, and 4,352-bit Kulisch ledger',
+      'Walk through the 37-PD seL4 zero-write HIL consensus across QCM6490 and Alif DK-E7',
     ],
   },
 };
@@ -905,6 +933,12 @@ export function detectOpenIESurface(explicitSurface) {
     const pathname = window.location.pathname || '/';
     if (pathname.toLowerCase().includes('from-ephemeral-inference-to-compiled-agency')) {
       return SURFACE_REGISTRY['from-ephemeral-inference-to-compiled-agency'];
+    }
+    if (pathname.toLowerCase().startsWith('/liquid-silicon')) {
+      return SURFACE_REGISTRY['liquid-silicon'];
+    }
+    if (pathname.toLowerCase().startsWith('/hardware-constellation')) {
+      return SURFACE_REGISTRY['hardware-constellation'];
     }
     const livingMatch = pathname.match(/^\/living(?:\/([^/?#]+))?/i);
     if (livingMatch) return buildLivingObservatorySurface(livingMatch[1] || '');
@@ -3282,7 +3316,7 @@ export function mountOpenIEEcosystemDock(options = {}) {
 
         <div class="selectors">
           <select id="oe-study-sel" class="sel sel-study" aria-label="Active research study">
-            <option value="${escHtml(sdk.activeStudyId)}">Loading 32 studies + 61 Chronicle entries...</option>
+            <option value="${escHtml(sdk.activeStudyId)}">Loading 38 studies + 63 Chronicle entries...</option>
           </select>
           <select id="oe-voice-sel" class="sel sel-voice" aria-label="Studio 24 kHz voice persona">
             <option value="Aoede">Aoede (Warm Host)</option>
@@ -3345,7 +3379,7 @@ export function mountOpenIEEcosystemDock(options = {}) {
               <span class="ev-badge">Signed Provenance · Self-Checked</span>
             </div>
             <div class="turn-txt">
-              Full-duplex <strong>24 kHz Studio Native S2S</strong> (Aoede) + 1-click <strong>Sovereign Kokoro-82M FP32</strong> grounded in <strong>${escHtml(sdk.surface.domain)}</strong>, 32 studies, and 61 Chronicle entries. ${escHtml(sdk.surface.caveat || '')}
+              Full-duplex <strong>24 kHz Studio Native S2S</strong> (Aoede) + 1-click <strong>Sovereign Kokoro-82M FP32</strong> grounded in <strong>${escHtml(sdk.surface.domain)}</strong>, 38 studies, and 63 Chronicle entries. ${escHtml(sdk.surface.caveat || '')}
             </div>
             <div class="turn-orth">measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered</div>
           </div>

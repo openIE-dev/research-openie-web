@@ -1,0 +1,22 @@
+---
+import PaperLayout from '../../layouts/PaperLayout.astro';
+import { Content, getHeadings, frontmatter } from '../../content/papers/isa-agnostic-computing.md';
+
+const headings = getHeadings();
+---
+
+<PaperLayout
+  title={frontmatter.title}
+  deck={frontmatter.deck}
+  status={frontmatter.status}
+  author={frontmatter.author}
+  figuresHref={frontmatter.figures}
+  pdfHref={frontmatter.pdf}
+  description="Demonstrating zero-bit cryptographic output invariance across eleven 32-bit, 64-bit, little-endian, and big-endian processor architectures including native RISC-V RVA23 vector emission, completing the lower half of the Universal Computing Hourglass."
+  headings={headings}
+  paperId={frontmatter.id}
+  basePath="/papers/"
+  genre="Research paper: instruction set architectures, endianness invariance, open vector fabrics, and universal compiler hourglass"
+>
+  <Content />
+</PaperLayout>

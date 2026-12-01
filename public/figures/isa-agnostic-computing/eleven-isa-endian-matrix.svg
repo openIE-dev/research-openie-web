@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="820" viewBox="0 0 1240 820" role="img" aria-labelledby="isa1-t isa1-d">
+  <title id="isa1-t">Eleven-Architecture Compiled Binary Invariance Matrix Across Endianness, Word Width, and Open Vector Fabrics</title>
+  <desc id="isa1-d">Eleven-target invariance matrix from waiOS-H32 showing 3 physical hosts (Apple M3 Ultra Mach-O 64b arm64, AMD Zen 5 ELF 64b LSB x86-64, NVIDIA Jetson Thor ELF 64b LSB aarch64) and 8 foreign-ISA Linux ELF targets (RISC-V RV64 with 632 native RVA23 RVV 1.0 + Zbb ops, LoongArch64 LSX, OpenPOWER LE, OpenPOWER BE MSB, IBM Z s390x BE MSB catching the QEMU 5.1.0 f32 TCG bug while integer remains exact, OpenSPARC V9 BE MSB, x86 i686 32-bit, and Arm ARMv7 32-bit) all sealing the identical 256-bit BLAKE3 + SHA-256 Merkle digest 840d67d0abe05af8ed3e958e70508de0a59c858a6b2f2bfe8c32e2652d18956d.</desc>
+  <defs>
+    <linearGradient id="bg-isa1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#040814"/>
+      <stop offset="52%" stop-color="#07182d"/>
+      <stop offset="100%" stop-color="#042422"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1240" height="820" rx="16" fill="url(#bg-isa1)"/>
+
+  <text x="30" y="40" fill="#f8fafc" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="20.5" font-weight="800">Eleven-Architecture Bit-Invariance Matrix: 32/64-Bit, Little/Big-Endian &amp; RVA23 Vector Fabrics</text>
+  <text x="30" y="63" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11.2">Section 3 (waiOS-H32) · #![no_std] #![forbid(unsafe_code)] · Strict Separation: Physical measured_j / reported_j ⊥ Foreign QEMU unmetered</text>
+
+  <rect x="26" y="80" width="1188" height="638" rx="14" fill="#0d1729" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.6"/>
+
+  <!-- Column Headers -->
+  <rect x="42" y="96" width="1156" height="30" rx="6" fill="#1e293b"/>
+  <text x="54" y="116" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" font-weight="700"># · Target &amp; Binary Format</text>
+  <text x="322" y="116" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" font-weight="700">Width · Endian</text>
+  <text x="458" y="116" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" font-weight="700">Vector / Bitmanip Profile</text>
+  <text x="720" y="116" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" font-weight="700">Telemetry Class</text>
+  <text x="886" y="116" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" font-weight="700">f32 Audit</text>
+  <text x="1008" y="116" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" font-weight="700">Q24 + Merkle BLAKE3</text>
+
+  <!-- Row 1 -->
+  <rect x="42" y="134" width="1156" height="44" rx="6" fill="#10233a" stroke="#38bdf8" stroke-width="1.1"/>
+  <text x="54" y="161" fill="#7dd3fc" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.8" font-weight="700">1 · Apple M3 Ultra (Mach-O arm64)</text>
+  <text x="322" y="161" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">64-bit · LSB</text>
+  <text x="458" y="161" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6">aarch64_neon_asimd</text>
+  <text x="720" y="161" fill="#7dd3fc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" font-weight="700">XNU AMU reported_j</text>
+  <text x="886" y="161" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6">0.999940</text>
+  <text x="1008" y="161" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" font-weight="700">840d67d0...52d18956d</text>
+
+  <!-- Row 2 -->
+  <rect x="42" y="184" width="1156" height="44" rx="6" fill="#10233a" stroke="#38bdf8" stroke-width="1.1"/>
+  <text x="54" y="211" fill="#7dd3fc" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.8" font-weight="700">2 · AMD Zen 5 (ELF64 x86-64)</text>
+  <text x="322" y="211" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">64-bit · LSB</text>
+  <text x="458" y="211" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6">x86_64_avx2_sse42 (AVX-512)</text>
+  <text x="720" y="211" fill="#7dd3fc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" font-weight="700">RAPL reported_j</text>
+  <text x="886" y="211" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6">0.999940</text>
+  <text x="1008" y="211" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" font-weight="700">840d67d0...52d18956d</text>
+
+  <!-- Row 3 -->
+  <rect x="42" y="234" width="1156" height="44" rx="6" fill="#1e1a0d" stroke="#fbbf24" stroke-width="1.3"/>
+  <text x="54" y="261" fill="#fde68a" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.8" font-weight="700">3 · NVIDIA Jetson Thor (ELF64 arm64)</text>
+  <text x="322" y="261" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">64-bit · LSB</text>
+  <text x="458" y="261" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6">aarch64_neon_asimd</text>
+  <text x="720" y="261" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" font-weight="800">INA238 measured_j</text>
+  <text x="886" y="261" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6">0.999940</text>
+  <text x="1008" y="261" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" font-weight="700">840d67d0...52d18956d</text>
+
+  <!-- Row 4: RISC-V RVA23 -->
+  <rect x="42" y="284" width="1156" height="46" rx="6" fill="#062c24" stroke="#34d399" stroke-width="1.5"/>
+  <text x="54" y="312" fill="#6ee7b7" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.8" font-weight="800">4 · RISC-V RV64 (ELF64 UCB RISC-V)</text>
+  <text x="322" y="312" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">64-bit · LSB</text>
+  <text x="458" y="312" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6" font-weight="700">632 Native RVA23 RVV 1.0 + Zbb Ops!</text>
+  <text x="720" y="312" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">unmetered (ELF)</text>
+  <text x="886" y="312" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6">0.999940</text>
+  <text x="1008" y="312" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" font-weight="700">840d67d0...52d18956d</text>
+
+  <!-- Row 5: LoongArch64 -->
+  <rect x="42" y="336" width="1156" height="44" rx="6" fill="#131e33" stroke="#334155" stroke-width="1"/>
+  <text x="54" y="363" fill="#f8fafc" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.8" font-weight="700">5 · LoongArch64 (ELF64 LoongArch)</text>
+  <text x="322" y="363" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">64-bit · LSB</text>
+  <text x="458" y="363" fill="#7dd3fc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6">loongarch64_lsx128 (128b LSX SIMD)</text>
+  <text x="720" y="363" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">unmetered (ELF)</text>
+  <text x="886" y="363" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6">0.999940</text>
+  <text x="1008" y="363" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" font-weight="700">840d67d0...52d18956d</text>
+
+  <!-- Row 6: OpenPOWER LE -->
+  <rect x="42" y="386" width="1156" height="44" rx="6" fill="#131e33" stroke="#334155" stroke-width="1"/>
+  <text x="54" y="413" fill="#f8fafc" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.8" font-weight="700">6 · OpenPOWER LE (ELF64 ppc64le)</text>
+  <text x="322" y="413" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">64-bit · LSB</text>
+  <text x="458" y="413" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6">openpower_ppc64le_vsx (PowerISA 3.1)</text>
+  <text x="720" y="413" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">unmetered (ELF)</text>
+  <text x="886" y="413" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6">0.999940</text>
+  <text x="1008" y="413" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" font-weight="700">840d67d0...52d18956d</text>
+
+  <!-- Row 7: OpenPOWER BE -->
+  <rect x="42" y="436" width="1156" height="44" rx="6" fill="#171429" stroke="#a78bfa" stroke-width="1.2"/>
+  <text x="54" y="463" fill="#c4b5fd" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.8" font-weight="700">7 · OpenPOWER BE (ELF64 MSB ppc64)</text>
+  <text x="322" y="463" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" font-weight="700">64-bit · BIG (MSB)</text>
+  <text x="458" y="463" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6">openpower_ppc64_be_vsx (ldbrx)</text>
+  <text x="720" y="463" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">unmetered (ELF)</text>
+  <text x="886" y="463" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6">0.999940</text>
+  <text x="1008" y="463" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" font-weight="700">840d67d0...52d18956d</text>
+
+  <!-- Row 8: IBM Z s390x BE -->
+  <rect x="42" y="486" width="1156" height="46" rx="6" fill="#241324" stroke="#f472b6" stroke-width="1.4"/>
+  <text x="54" y="514" fill="#fbcfe8" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.8" font-weight="800">8 · IBM Z s390x BE (ELF64 MSB S/390)</text>
+  <text x="322" y="514" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" font-weight="700">64-bit · BIG (MSB)</text>
+  <text x="458" y="514" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6">s390x_zvector_be (lrvg)</text>
+  <text x="720" y="514" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">unmetered (ELF)</text>
+  <text x="886" y="514" fill="#fda4af" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.3" font-weight="700">3.76e-6 (QEMU!)</text>
+  <text x="1008" y="514" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" font-weight="800">840d67d0...52d18956d</text>
+
+  <!-- Row 9: OpenSPARC V9 BE -->
+  <rect x="42" y="538" width="1156" height="44" rx="6" fill="#171429" stroke="#a78bfa" stroke-width="1.2"/>
+  <text x="54" y="565" fill="#c4b5fd" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="700">9 · OpenSPARC V9 BE (ELF64 SPARC)</text>
+  <text x="322" y="565" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" font-weight="700">64-bit · BIG (MSB)</text>
+  <text x="458" y="565" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6">sparc64_v9_vis_be (LEON aerospace)</text>
+  <text x="720" y="565" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">unmetered (ELF)</text>
+  <text x="886" y="565" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6">0.999940</text>
+  <text x="1008" y="565" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" font-weight="700">840d67d0...52d18956d</text>
+
+  <!-- Row 10: i686 32-bit -->
+  <rect x="42" y="588" width="1156" height="44" rx="6" fill="#12232e" stroke="#22d3ee" stroke-width="1.1"/>
+  <text x="54" y="615" fill="#7dd3fc" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.8" font-weight="700">10 · x86 i686 32-Bit (ELF32 80386)</text>
+  <text x="322" y="615" fill="#7dd3fc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" font-weight="700">32-bit · LSB</text>
+  <text x="458" y="615" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6">i686_sse2_32b</text>
+  <text x="720" y="615" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">unmetered (ELF)</text>
+  <text x="886" y="615" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6">0.999940</text>
+  <text x="1008" y="615" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" font-weight="700">840d67d0...52d18956d</text>
+
+  <!-- Row 11: ARMv7 32-bit -->
+  <rect x="42" y="638" width="1156" height="44" rx="6" fill="#12232e" stroke="#22d3ee" stroke-width="1.1"/>
+  <text x="54" y="665" fill="#7dd3fc" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.8" font-weight="700">11 · Arm ARMv7 32-Bit (ELF32 EABI5)</text>
+  <text x="322" y="665" fill="#7dd3fc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" font-weight="700">32-bit · LSB</text>
+  <text x="458" y="665" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6">armv7_vfp_32b</text>
+  <text x="720" y="665" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">unmetered (ELF)</text>
+  <text x="886" y="665" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6">0.999940</text>
+  <text x="1008" y="665" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" font-weight="700">840d67d0...52d18956d</text>
+
+  <text x="620" y="704" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2" text-anchor="middle">6 Chained Stages: Block64-QAT Q24 (cos_ppm=999,911) -&gt; E8 Gosset -&gt; JSYN-v1 -&gt; 10,000-D BinaryHV -&gt; Ed25519 -&gt; SHA-256 Merkle + BLAKE3</text>
+
+  <!-- Bottom Seal Banner -->
+  <rect x="26" y="732" width="1188" height="64" rx="12" fill="#062c24" stroke="#34d399" stroke-width="1.8"/>
+  <text x="620" y="758" fill="#6ee7b7" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="800" text-anchor="middle">11 / 11 Architectures Seal Identical 256-Bit Digest (0 Bits of Drift Across 32b, 64b, LSB &amp; MSB)</text>
+  <text x="620" y="781" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">BLAKE3 / Merkle Root: 840d67d0abe05af8ed3e958e70508de0a59c858a6b2f2bfe8c32e2652d18956d</text>
+</svg>

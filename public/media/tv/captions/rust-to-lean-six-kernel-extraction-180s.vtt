@@ -1,0 +1,98 @@
+WEBVTT
+NOTE OpenIE Research TV v3.4 — rust-to-lean-six-kernel-extraction (180s) Narrator Alice
+
+1
+00:00:00.300 --> 00:00:05.356
+First, instead of hand-writing a separate math model that might drift from real code,
+
+2
+00:00:05.356 --> 00:00:12.257
+Inria Charon and Aeneas translate actual no-std Rust compiler intermediate code into Lean 4 with zero opaque axioms.
+
+3
+00:00:12.677 --> 00:00:17.680
+Second, all seven extracted Rust kernels are machine-checked for total panic-freedom,
+
+4
+00:00:17.680 --> 00:00:24.567
+integer overflow safety, and exact mathematical refinement alongside constructive counterexamples where bounds break.
+
+5
+00:00:24.987 --> 00:00:31.926
+Third, every proof term is replayed from scratch across six independent verifiers—Lean paranoid,
+
+6
+00:00:31.926 --> 00:00:38.649
+lean4lean, nanoda, con-leche, con-ron, and Lean default—across more than 58,600 declarations.
+
+7
+00:00:39.069 --> 00:00:43.811
+In most verified systems papers, humans transcribe C or Rust algorithms
+
+8
+00:00:43.811 --> 00:00:48.153
+into Lean by hand. If the Rust code uses 32-bit signed truncating
+
+9
+00:00:48.153 --> 00:00:53.764
+division while Lean uses mathematical integers, subtle edge bugs slip right through.
+
+10
+00:00:54.184 --> 00:01:04.820
+Using Charon and Aeneas nightly-2026.11.23, our #![no_std] Rust crate extracts mechanically into 5,598 bytes of
+
+11
+00:01:04.820 --> 00:01:15.264
+pure Lean 4 (SHA-256 ee3c1d52) where every cast, shift, and division carries an explicit overflow obligation.
+
+12
+00:01:15.684 --> 00:01:26.437
+WaiosRingsVerify_Spec.lean proves total Result.ok refinement across all seven kernels: binary32 tile guards, dual-INT8 DSP48E2 port packing,
+
+13
+00:01:26.437 --> 00:01:35.576
+6-channel coprime residue encoding and Hamming distance, Sylvester butterflies, Antisym40 mirrors, and authority gates.
+
+14
+00:01:35.996 --> 00:01:44.040
+To guarantee no theorem is vacuously true, we prove paired failure
+
+15
+00:01:44.040 --> 00:01:51.962
+witnesses: binary32 rounds 16,777,217 = 2^24 + 1, a ninth DSP48E2
+
+16
+00:01:51.962 --> 00:02:03.176
+tap overflows -131,072 at -145,161, and +-1,890,071,541 breaks single-fault RRNS uniqueness.
+
+17
+00:02:03.596 --> 00:02:10.272
+Exported kernel environments replay cleanly across Lean 4.36 paranoid, lean4lean in Lean,
+
+18
+00:02:10.272 --> 00:02:17.698
+nanoda in Rust with sorryAx barred, and con-leche plus con-ron across 58,647 verified declarations.
+
+19
+00:02:18.118 --> 00:02:24.316
+In this cutaway, Rust MIR flows through Charon and Aeneas into a six-verifier hexagon above MIR,
+
+20
+00:02:24.316 --> 00:02:30.902
+while our eleven-architecture binary gauntlet empirically checks LLVM machine-code lowering below MIR.
+
+21
+00:02:31.322 --> 00:02:37.189
+Charon and Aeneas verify Rust MIR rather than raw transistor netlists or LLVM assembly emission,
+
+22
+00:02:37.189 --> 00:02:42.812
+and because proof checking is purely mathematical, energy is reported strictly as unmetered.
+
+23
+00:02:43.232 --> 00:02:46.530
+Explore the extracted Lean files, tightness witnesses,
+
+24
+00:02:46.530 --> 00:02:54.347
+and six-kernel receipts at research.openie.dev/papers/rust-to-lean-six-kernel-extraction/ under Signed Provenance, Self-Checked.

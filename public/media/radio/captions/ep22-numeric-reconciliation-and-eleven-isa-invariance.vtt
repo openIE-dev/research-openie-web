@@ -1,0 +1,75 @@
+WEBVTT
+Kind: captions
+Language: en
+
+1
+00:00:01.870 --> 00:00:34.578
+<v Mei>Welcome to Episode twenty-two of OpenIE Research Radio! I am Mei, and around our studio table today are Liam—ready as always to challenge any overbroad claim—Rohan on hardware multipliers and numerical analysis, and Kwame on multi-architecture systems. We are pairing Studies thirty-five and thirty-seven: Where Anti-Float and Pro-Float Dogmas Fail, and Eleven-Architecture Bit-Invariance Beyond the x86 and Arm Duopoly. Liam, you wanted to start with a public self-correction!
+
+2
+00:00:34.838 --> 00:01:04.749
+<v Liam>I love when a research group audits itself before anyone else has to! Back in Horizon H32, when you ran cosine similarity across eleven processor targets, IBM Z s390x returned 3.76 times ten to the minus six in 32-bit floating-point while your Q24 integer ring matched everywhere. At first glance it looked tempting to blame IEEE-754 floating-point non-determinism—yet in Study thirty-five you retract that diagnosis completely. Rohan, what actually happened?
+
+3
+00:01:05.109 --> 00:02:05.649
+<v Rohan>Inspecting the container toolchain solved the mystery right away, Liam! That s390x runner was executing inside a 2020 qemu-s390x version 5.1.0 emulator paired with gcc 5.4, whose legacy TCG vector translator aliased s390x z/Vector float lanes! Real IBM Z z15 through z17 mainframes implement strict IEEE-754 binary32 and binary64 in silicon—and on all ten compliant targets spanning x86, Arm, RISC-V, LoongArch, OpenPOWER big- and little-endian, and SPARC V9, sequential Rust f32 produced the exact same sixteen-digit number: 0.9999399566476458, zero ULP drift!
+
+4
+00:02:06.009 --> 00:02:20.285
+<v Mei>That leads directly to the bigger engineering question in Study thirty-five: if integer rings eliminate unpinned SIMD reduction drift, why not throw floating-point away everywhere—or conversely, why not use floating-point everywhere?
+
+5
+00:02:20.645 --> 00:03:12.870
+<v Rohan>Because silicon physics punishes both extremes! Fixed-point Q24 has a constant absolute resolution of 5.96 times ten to the minus eight. When we fed 256 realistic small Transformer gradients into AdamW second-moment updates around ten to the minus fifteen, Q24 flushed 256 out of 256 coordinates straight to zero! Plus, a 64-by-64 integer multiplier requires 4,096 partial-product bit gates, whereas a 24-bit binary32 mantissa multiplier needs just 576 gates—seven point one times smaller—while an 8-bit exponent adder spans decades of scale!
+
+6
+00:03:13.130 --> 00:03:24.344
+<v Liam>Aha—so if hardware floating-point units are 7.1 times smaller in multiplier gates, doesn't that falsify any claim that CPU LUT6 lookup tables always beat 32-bit floats?
+
+7
+00:03:24.704 --> 00:04:37.969
+<v Rohan>Yes, and we measured that exact crossover on physical hardware! A 256-by-1024 projection takes 1.05 megabytes in f32 versus 15.1 kilobytes in Block64 LUT6. On NVIDIA Jetson AGX Thor—where each core has 1 megabyte of L2 cache—1.05 megabytes spills L2 at Batch equals 1, so LUT6 wins by 1.22 times in latency and 1.18 times in physical TI INA238 shunt joules! Flip to Batch equals 64 where weights amortize across tokens, or run cache-hot inside Apple M3 Ultra's 32-megabyte L2 or Zen 5's 32-megabyte L3, and our vertically vectorized PinnedPairwiseF32 beats CPU LUT6 by 1.66 to 4.75 times in speed and 1.64 to 4.65 times in joules—while sealing zero-bit cross-ISA digest 1407af32!
+
+8
+00:04:38.329 --> 00:05:13.589
+<v Kwame>Notice how PinnedPairwiseF32 stays bit-identical across NEON and AVX-512 without sacrificing SIMD speed: instead of vectorizing horizontally along the reduction axis k—which changes parenthesization between 4-lane and 16-lane vectors—Ring R8 fixes a canonical balanced binary tree along k and vectorizes vertically across eight batch tokens! And inside systolic tiles where K is at most 512, signed INT8 dot products stay bounded by 8,258,048—strictly below two to the twenty-four—so binary32 accumulation is mathematically exact with zero rounding!
+
+9
+00:05:13.949 --> 00:05:26.234
+<v Mei>And what about Regime Four—summing energy receipts across distributed nodes in JouleDB? Rohan, tell us how naive 64-bit floats managed to hallucinate negative physical energy!
+
+10
+00:05:26.594 --> 00:06:27.546
+<v Rohan>Take five numbers: plus ten to the 120, plus one, plus 2.87 times ten to the minus 21 joules, minus ten to the 120, and minus one. Fixed-point Q24 overflows and returns the wrong sign; naive left-to-right f64 absorbs the middle terms into ten to the 120, cancels back to zero, and adds minus one—hallucinating negative one joule of physical energy! Because every finite IEEE-754 f64 is an exact integer times a power of two, Ulf Kulisch's 68-word, 4,352-bit superaccumulator—just 544 bytes, eight and a half L1 cache lines—accumulates every product and sum with zero intermediate rounding, making multi-node JouleDB ledgers 100 percent associative!
+
+11
+00:06:27.906 --> 00:06:46.485
+<v Mei>Now Kwame, take us into Study thirty-seven: ISA-Agnostic Computing Beyond the x86 and Arm Duopoly! Most AI frameworks break the moment you leave little-endian 64-bit x86 or Arm. What did Horizon H32 actually compile and execute?
+
+12
+00:06:46.845 --> 00:07:26.974
+<v Kwame>We compiled 100 percent safe Rust—with forbid unsafe_code enforced across core crates—into eleven native ELF and Mach-O binaries spanning the full Cartesian product of 32-bit and 64-bit word widths crossed with little-endian and big-endian byte orders! That includes Apple M3 Ultra arm64, AMD Zen 5 x86-64, NVIDIA Jetson Thor aarch64, RISC-V RV64GC, LoongArch64 LSX, OpenPOWER 64-bit little-endian AND OpenPOWER 64-bit big-endian, IBM Z s390x big-endian, OpenSPARC V9 big-endian, plus 32-bit Intel i686 and 32-bit ARMv7!
+
+13
+00:07:27.234 --> 00:07:44.105
+<v Liam>Hold your horses, Kwame! Let us do the hardware reality check right here: you do not have an IBM Z mainframe and an OpenSPARC V9 rack humming under your desk! Which of those eleven ran on physical silicon, which ran in emulation, and how did RISC-V RVA23 perform?
+
+14
+00:07:44.465 --> 00:08:21.800
+<v Kwame>We spell that split out line by line in the receipt! Three targets—Apple M3 Ultra, AMD Zen 5, and NVIDIA Jetson Thor—ran on physical silicon, while the other eight executed real cross-compiled native Linux ELF binaries under QEMU user-mode emulation, with joules explicitly marked null so we never invent power numbers on an emulator! Furthermore, targeting bare-metal riscv64gc-unknown-none-elf with RVA23 +v and +zbb flags emitted 632 native RVV 1.0 vector and Zbb bit-manipulation instructions—verified via static disassembly—with zero inline assembly!
+
+15
+00:08:22.160 --> 00:09:08.641
+<v Rohan>And across all eleven targets—from 32-bit i686 to 64-bit big-endian SPARC V9 and IBM Z—every single primitive sealed the exact same 256-bit hashes: universal gauntlet BLAKE3 840d67d0, Gosset E8 lattice matvec d269ed6d, 10,000-dimensional BinaryHV Hamming distance 4,992, WeightDB bundle b062cd33, and SHA-256 Merkle root 3c28290e, while modeling fourteen global accelerator families including Tenstorrent Tensix SRAM tiles and FPGA soft-cores!
+
+16
+00:09:08.901 --> 00:09:30.153
+<v Liam>Connect the two studies back together for a second, Kwame! Suppose an open-source lab drops a RISC-V RVA23 mainboard into a laptop, spins up an OpenPOWER POWER10 virtual machine, or synthesizes a soft-core onto a Kria KV260 FPGA—how does Study thirty-five's Four-Regime Numeric Discipline interact with Study thirty-seven's eleven-ISA portability?
+
+17
+00:09:30.513 --> 00:10:06.180
+<v Kwame>They lock together like gears! On a memory-constrained RISC-V edge core or a 1.5-megabyte Tenstorrent Tensix SRAM tile, Regime One runs zero-multiply Block64 LUT6 in Q24 integers; on a cache-hot POWER10 or Zen 5 server batch, Regime Two runs vertically vectorized PinnedPairwiseF32 at zero ULP drift; Regime Three runs FMA-free Dekker-Knuth Dot2 for 106-bit multi-scale gradients without requiring hardware FMA parity; and Regime Four settles every node's energy receipt into the exact same 4,352-bit Kulisch superaccumulator!
+
+18
+00:10:06.540 --> 00:10:37.906
+<v Mei>Publicly self-correcting an emulator bug, mapping the physical cache boundary where LUT6 yields to vertical FPU trees, locking multi-scale energy sums in 4,352-bit Kulisch superaccumulators, and sealing identical digests across eleven CPU architectures! Read Studies thirty-five and thirty-seven, inspect the signed source sheets, and verify this episode's WAI1 receipt at research.openie.dev/radio under Signed Provenance, Self-Checked!

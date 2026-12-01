@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary.sourcesheet.v1",
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-29T21:30:00Z",
+  "generated_at": "2026-12-01T16:45:00Z",
   "study_slug": "communication-avalanche",
   "title": "The Communication Tool Avalanche: Thresholded Signal Externalization, Event-Driven Orchestration, and Coherence per Joule",
   "short_title": "The Communication Tool Avalanche",
@@ -2672,8 +2672,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "30e86780903535fc83e715afdfcd1c8a2a758da98c5fbdc5c30db0b444b17f79",
-    "ed25519_signature": "c5f6a2adb501e13349f562b2c1d7564af048399c6164b7ee4bf1e370f57a576d37ba8611a8e8f64da0c8ae29fc8676a8710985de90831aef7b8620bc6ff7d001",
+    "blake3_hex": "3698f65c83f857e4f5a0220c61cb199a0914631c1d1764a0baac2527319869eb",
+    "ed25519_signature": "0e21f06432e3d6f725cc5c6cadb2331274d638485f2d5a7e51d0cddf663a2912594c11912d10159207b31ade9a6e903fe3d94dbce1d0e4bc9d32767a1b496f0e",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

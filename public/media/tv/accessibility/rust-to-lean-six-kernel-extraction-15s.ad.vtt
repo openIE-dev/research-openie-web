@@ -1,0 +1,26 @@
+WEBVTT
+NOTE OpenIE Research TV v1.0 Accessibility — rust-to-lean-six-kernel-extraction (Extended Audio Description + Ranked Non-Speech Cues)
+
+1
+00:00:00.220 --> 00:00:09.158
+[key chime: #![no_std] Rust MIR lowers through Charon and Aeneas with 0 opaque axioms] <v Audio Description>Visual scene one: Card one glows amber as a Rust MIR code block streams through Charon and Aeneas into pure Lean 4 with a zero-opaque-axiom seal.
+
+2
+00:00:09.498 --> 00:00:21.455
+<v Narrator>First, instead of hand-writing a separate math model that might drift from real code, Inria Charon and Aeneas translate actual no-std Rust compiler intermediate code into Lean 4 with zero opaque axioms.
+
+3
+00:00:21.835 --> 00:00:33.635
+[low pulse: 7 refinement badges turn emerald beside 3 constructive boundary counterexamples] <v Audio Description>Visual scene two: Card two turns cyan as seven panic-free refinement checkmarks light up beside sharp boundary markers at 2 to the 24 plus 1 and 9-tap DSP48E2 overflow.
+
+4
+00:00:33.975 --> 00:00:45.866
+<v Narrator>Second, all seven extracted Rust kernels are machine-checked for total panic-freedom, integer overflow safety, and exact mathematical refinement alongside constructive counterexamples where bounds break.
+
+5
+00:00:46.246 --> 00:00:57.908
+[lock tone: all 6 independent proof kernels seal 58,647+ declarations with 0 sorry] <v Audio Description>Visual scene three: Card three locks in emerald as all six independent proof-kernel vertices—paranoid, lean4lean, nanoda, con-leche, con-ron, and default—flash green.
+
+6
+00:00:58.248 --> 00:01:11.910
+<v Narrator>Third, every proof term is replayed from scratch across six independent verifiers—Lean paranoid, lean4lean, nanoda, con-leche, con-ron, and Lean default—across more than 58,600 declarations.

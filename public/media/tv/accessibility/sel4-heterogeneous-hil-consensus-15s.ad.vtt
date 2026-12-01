@@ -1,0 +1,26 @@
+WEBVTT
+NOTE OpenIE Research TV v1.0 Accessibility — sel4-heterogeneous-hil-consensus (Extended Audio Description + Ranked Non-Speech Cues)
+
+1
+00:00:00.220 --> 00:00:12.961
+[key chime: 37 seL4 protection domains and 3 VMs lock across 12/12 cold boots] <v Audio Description>Visual scene one: Card one glows amber beside a 37-cell seL4 capability matrix where 22 passive gates shine emerald with read-only badges and a 128-microjoule conservation meter.
+
+2
+00:00:13.301 --> 00:00:26.906
+<v Narrator>First, thirty-seven isolated protection domains and three virtual machines under seL4 pass 12 of 12 cold reboots with 22 zero-write passive gates and 128 microjoules conserved to the exact integer.
+
+3
+00:00:27.286 --> 00:00:40.801
+[low pulse: six QCM6490 engines converge on WAIOSDOT 0x83e67ea5 inside a 1,397-byte Ascon packet] <v Audio Description>Visual scene two: Card two turns cyan as six Qualcomm QCM6490 compute blocks—ARM cores, Hexagon HVX, QNN containers, and Adreno GPU—merge into zero-bit consensus.
+
+4
+00:00:41.141 --> 00:00:58.552
+<v Narrator>Second, on Qualcomm QCM6490, six distinct on-chip engines—ARM cores, Hexagon vector DSP, QNN neural containers, and Adreno GPU dot-product shaders—agree with zero-bit drift inside single-packet post-quantum-ready Ascon tunnels.
+
+5
+00:00:58.932 --> 00:01:11.376
+[lock tone: dual Ethos-U55 NPUs finish in 432 cycles with IEEE 1588 hardware PTP timestamp] <v Audio Description>Visual scene three: Card three locks in emerald as Alif E7 rotates three AES-128 flash keys, runs dual Ethos-U55 cores in parallel, and stamps nine Layer-2 PTP frames.
+
+6
+00:01:11.716 --> 00:01:29.660
+<v Narrator>Third, on Alif Ensemble E7 silicon, three-epoch AES-128 flash key rotation feeds two Ethos-U55 neural cores simultaneously in 432 cycles with hardware IEEE 1588 nanosecond timestamps and 144 Lean 4.36 theorems.

@@ -1,0 +1,59 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import AboutPlainLead from '../../components/AboutPlainLead.astro';
+---
+
+<Layout
+  title="Where Anti-Float and Pro-Float Dogmas Fail: A Four-Regime Numeric Discipline, Systolic Tile Exactness, and Kulisch 4,352-Bit Energy Ledgers"
+  description="About: Correcting our mainframe emulator floating-point diagnosis, mapping the cache-residency crossover between sub-bit lookup tables and hardware floating-point units, and uniting nine algebraic rings with 4,352-bit Kulisch energy superaccumulators."
+>
+  <section class="px-6 md:px-10 pt-16 md:pt-24 pb-20 max-w-3xl mx-auto">
+    <p class="section-label mb-4">Research paper · about</p>
+    <h1 class="text-3xl md:text-5xl font-bold text-brand-white tracking-tight">
+      Where Anti-Float and Pro-Float Dogmas Fail: A Four-Regime Numeric Discipline, Systolic Tile Exactness, and Kulisch 4,352-Bit Energy Ledgers
+    </h1>
+    <AboutPlainLead id="numeric-regime-reconciliation" />
+    <p class="mt-6 font-body text-base text-brand-slate leading-relaxed">
+      Treating unpinned floating-point libraries as universal wastes memory bandwidth at <code class="text-brand-cyan">Batch = 1</code> and risks <code class="text-brand-cyan">-1.0 J</code> catastrophic-cancellation bugs—yet claiming <code class="text-brand-cyan">IEEE-754</code> <code class="text-brand-cyan">f32</code>/<code class="text-brand-cyan">f64</code> is intrinsically non-deterministic or replaceable by fixed-point <code class="text-brand-cyan">Q24</code> and radix-3 ternary alone is equally false. Beginning with a candid self-correction of our earlier <code class="text-brand-cyan">s390x</code> emulator vector-aliasing finding (<code class="text-emerald-300">10/10</code> compliant architectures match <code class="text-brand-cyan">0.9999399566476458</code> to <code class="text-emerald-300">0 ULP</code>), this study establishes a <strong class="text-brand-white">Four-Regime Numeric Selection Discipline</strong> and a <strong class="text-brand-white">Nine-Ring Algebraic Atlas (<code class="text-brand-cyan">R0–R8</code>)</strong> that leave zero accelerator silicon dark.
+    </p>
+
+    <div class="mt-8 glass-card p-6">
+      <p class="font-mono text-[10px] tracking-[2px] uppercase text-brand-gray mb-3">In plain words</p>
+      <ol class="list-decimal pl-5 space-y-2 font-body text-sm text-brand-slate leading-relaxed">
+        <li>Standard <code class="text-brand-cyan">float</code> and <code class="text-brand-cyan">double</code> arithmetic is completely deterministic at the hardware ALU; cross-vendor drift comes solely from parallel reduction order, implicit <code class="text-brand-cyan">FMA</code> contraction, unstandardized <code class="text-brand-cyan">libm</code> approximations, and subnormal/<code class="text-brand-cyan">NaN</code> flags.</li>
+        <li>Sub-bit <code class="text-brand-cyan">Block64 LUT6</code> (<code class="text-brand-cyan">15.1 KB</code>) beats <code class="text-brand-cyan">f32</code> (<code class="text-brand-cyan">1.05 MB</code>) by <code class="text-emerald-300">1.22&times;</code> speed and <code class="text-emerald-300">1.18&times;</code> <code class="text-brand-cyan">TI INA238</code> <code class="text-brand-cyan">measured_j</code> when <code class="text-brand-cyan">f32</code> spills <code class="text-brand-cyan">1 MB</code> L2 cache on Jetson Thor at <code class="text-brand-cyan">Batch = 1</code>, whereas vertically vectorized <code class="text-brand-cyan">[f32; 8]</code> hardware <code class="text-brand-cyan">FPU</code>s win by <code class="text-emerald-300">1.66&times;–4.75&times;</code> speed and <code class="text-emerald-300">1.64&times;–4.65&times;</code> joules when cache-hot or at <code class="text-brand-cyan">Batch = 64</code> (<code class="text-emerald-300">0 ULP</code> drift)—and keep <code class="text-brand-cyan">256/256</code> small <code class="text-brand-cyan">AdamW</code> <code class="text-brand-cyan">10^-15</code> updates alive where <code class="text-brand-cyan">Q24</code> flushes 100% to zero.</li>
+        <li>Bounding systolic/Tensor-Core tiles to <code class="text-brand-cyan">K_tile &lt;= 512</code> (<code class="text-emerald-300">8,258,048 &lt; 2^24</code>, machine-checked in <code class="text-brand-cyan">KulischExactFloat.lean</code> alongside witness <code class="text-brand-cyan">16,777,217</code>) makes GPU/TPU <code class="text-brand-cyan">FP32</code> accumulators exact integers, while Ulf Kulisch&rsquo;s <code class="text-brand-cyan">4,352</code>-bit (<code class="text-brand-cyan">[u64; 68]</code>) superaccumulator sums energy receipts across <code class="text-brand-cyan">10^-21 J</code> to <code class="text-brand-cyan">10^+120 J</code> with zero intermediate rounding.</li>
+      </ol>
+    </div>
+
+    <div class="mt-8 glass-card p-6">
+      <p class="font-mono text-[10px] tracking-[2px] uppercase text-brand-gray mb-3">Interactive bridge &amp; companion studies</p>
+      <p class="font-body text-sm text-brand-slate leading-relaxed mb-4">
+        Explore all nine algebraic rings (<code class="text-brand-cyan">R0–R8</code>) and fourteen global accelerator families interactively in the Hardware Constellation, or inspect the companion six-kernel Lean extraction and 11-ISA studies:
+      </p>
+      <div class="flex flex-wrap gap-2.5 font-mono text-xs">
+        <a href="/hardware-constellation/" class="px-3.5 py-2 rounded-md border border-brand-cyan/45 bg-brand-cyan/10 text-brand-cyan no-underline hover:bg-brand-cyan/20 transition-colors">
+          Interactive Bridge → /hardware-constellation/
+        </a>
+        <a href="/papers/isa-agnostic-computing/" class="px-3.5 py-2 rounded-md border border-brand-border text-brand-light no-underline hover:border-brand-cyan/45 transition-colors">
+          11-ISA Bit-Invariance →
+        </a>
+        <a href="/papers/rust-to-lean-six-kernel-extraction/" class="px-3.5 py-2 rounded-md border border-brand-border text-brand-light no-underline hover:border-brand-amber/45 transition-colors">
+          Six-Kernel Lean Extraction →
+        </a>
+      </div>
+    </div>
+
+    <div class="mt-10 flex flex-wrap gap-3">
+      <a href="/papers/numeric-regime-reconciliation/" class="inline-flex font-mono text-xs text-brand-dark bg-brand-amber px-4 py-2.5 rounded-md no-underline hover:bg-brand-gold transition-colors">
+        Read → /papers/numeric-regime-reconciliation/
+      </a>
+      <a href="/pdfs/numeric-regime-reconciliation.pdf" class="inline-flex font-mono text-xs text-brand-amber border border-brand-amber/40 px-4 py-2.5 rounded-md no-underline hover:bg-brand-amber/10 transition-colors" download>
+        Download PDF
+      </a>
+      <a href="/" class="inline-flex font-mono text-xs text-brand-slate border border-brand-border px-4 py-2.5 rounded-md no-underline hover:text-brand-white transition-colors">
+        ← Catalog
+      </a>
+    </div>
+  </section>
+</Layout>

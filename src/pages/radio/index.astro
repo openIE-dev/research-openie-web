@@ -19,6 +19,9 @@ const EP16_ID = 'ep16-unsiloeing-planetary-wai-commons';
 const EP17_ID = 'ep17-compiled-agency';
 const EP18_ID = 'ep18-form-jepa-constellation-270';
 const EP19_ID = 'ep19-ltcb-cm7-standards-sel4-h56';
+const EP21_ID = 'ep21-liquid-silicon-and-post-posix-sls';
+const EP22_ID = 'ep22-numeric-reconciliation-and-eleven-isa-invariance';
+const EP23_ID = 'ep23-sel4-hil-consensus-and-six-kernel-extraction';
 
 const ecosystemChannels = {
   ...ecosystemChannelsRaw,
@@ -43,12 +46,21 @@ const ecosystemChannels = {
     if ((ch.id === 'avalanche' || ch.id === 'stack' || ch.id === 'compute' || ch.id === 'database') && !eps.includes(EP19_ID)) {
       eps = [EP19_ID, ...eps];
     }
+    if ((ch.id === 'compute' || ch.id === 'stack' || ch.id === 'database' || ch.id === 'avalanche') && !eps.includes(EP21_ID)) {
+      eps = [EP21_ID, ...eps];
+    }
+    if ((ch.id === 'compute' || ch.id === 'stack' || ch.id === 'knowledge') && !eps.includes(EP22_ID)) {
+      eps = [EP22_ID, ...eps];
+    }
+    if ((ch.id === 'stack' || ch.id === 'compute' || ch.id === 'knowledge' || ch.id === 'synthesis') && !eps.includes(EP23_ID)) {
+      eps = [EP23_ID, ...eps];
+    }
     return { ...ch, radio_episodes: eps };
   }),
 };
 
 const episodes = (radioFeed as any).episodes || [];
-const epSpotlight = episodes.find((e: any) => e.id === EP19_ID) || episodes.find((e: any) => e.id === EP18_ID) || episodes.find((e: any) => e.id === EP17_ID) || episodes[0];
+const epSpotlight = episodes.find((e: any) => e.id === EP23_ID) || episodes.find((e: any) => e.id === EP21_ID) || episodes.find((e: any) => e.id === EP19_ID) || episodes[0];
 const commonsSummary = (radioRadar as any).commons_prior_art_summary || {};
 const waiRoot = (radioFeed as any).wai_merkle_root_blake3 || '';
 const waiPubkey = (radioFeed as any).wai_signer_pubkey_ed25519 || '';
@@ -60,9 +72,9 @@ const radioPlanetaryPayload = JSON.stringify({
   rssLangs31,
 });
 
-const pageTitle = 'OpenIE Research Radio — 20 WAI1 Broadcasts, Physical Shunt Receipts, Commons Rung Radar & Pilot Foundry';
+const pageTitle = 'OpenIE Research Radio — 23 WAI1 Broadcasts, Physical Shunt Receipts, Commons Rung Radar & Pilot Foundry';
 const pageDesc =
-  'Multi-voice OpenIE Research Radio (20 episodes across *.openie.dev desks + Podcast RSS + byte-conforming WAI1 BLAKE3/Ed25519 envelopes), Commons-grounded 6-hour Global Rung Radar (scholar.askdavidc.ai §6 prior-art pre-check), and sub-60-second deterministic RAPL pilot foundry.';
+  'Multi-voice OpenIE Research Radio (23 episodes across *.openie.dev desks + Podcast RSS + byte-conforming WAI1 BLAKE3/Ed25519 envelopes), Commons-grounded 6-hour Global Rung Radar (scholar.askdavidc.ai §6 prior-art pre-check), and sub-60-second deterministic RAPL pilot foundry.';
 ---
 
 <Layout title={pageTitle} description={pageDesc}>
@@ -89,10 +101,10 @@ const pageDesc =
         <div class="space-y-1.5 max-w-3xl">
           <div class="flex flex-wrap items-center gap-2 font-mono text-[10.5px]">
             <span class="px-2 py-0.5 rounded bg-brand-amber/20 border border-brand-amber/45 text-brand-amber font-semibold">
-              NEW · EP 20 &amp; EP 19 ROUNDTABLES
+              NEW · EP 21–23 ROUNDTABLES
             </span>
             <span class="px-2 py-0.5 rounded bg-brand-cyan/15 border border-brand-cyan/40 text-brand-cyan">
-              20/20 WAI1 Binary Envelopes · BLAKE3 + Ed25519
+              23/23 WAI1 Binary Envelopes · BLAKE3 + Ed25519
             </span>
             <span class="px-2 py-0.5 rounded bg-white/[0.04] border border-brand-border text-brand-light">
               §6 Commons Pre-Check: {commonsSummary.radar_works_with_prior_art ?? (radioRadar.items || []).length}/{(radioRadar.items || []).length} Corroborated
@@ -110,14 +122,14 @@ const pageDesc =
           <button
             type="button"
             id="spotlight-tune-ep16-btn"
-            data-ep16-id={EP19_ID}
+            data-ep16-id={EP23_ID}
             class="min-h-[38px] inline-flex items-center font-mono text-xs font-semibold px-3.5 py-2 rounded-lg bg-brand-amber text-brand-dark hover:opacity-90 cursor-pointer transition-all"
           >
-            ▶ Tune Ep 19 Now
+            ▶ Tune Ep 23 Now
           </button>
           <a
             id="strip-active-wai-link"
-            href={epSpotlight?.wai_envelope_url || `/media/radio/wai/${EP19_ID}.wai`}
+            href={epSpotlight?.wai_envelope_url || `/media/radio/wai/${EP23_ID}.wai`}
             download
             class="min-h-[38px] inline-flex items-center font-mono text-xs px-3 py-2 rounded-lg border border-brand-cyan/45 bg-brand-cyan/10 text-brand-cyan no-underline hover:bg-brand-cyan/20 transition-all"
           >

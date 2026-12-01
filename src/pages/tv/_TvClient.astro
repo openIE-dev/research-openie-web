@@ -44,7 +44,7 @@ const ecosystemJson = JSON.stringify(ecosystem);
     : (byId['communication-avalanche'] ? 'communication-avalanche' : (STUDIES[0]?.id || 'agency'));
   let activeTier = '90s';
   let playlistMode = null; // null | '15s' | '90s'
-  let activeCategory = 'All 31';
+  let activeCategory = 'All 38';
   let activeChannelId = null; // null | 'avalanche' | 'stack' | 'compute' | 'synthesis' | 'knowledge' | 'database'
   let searchQuery = '';
   let playbackRate = 1.0;
@@ -344,7 +344,7 @@ const ecosystemJson = JSON.stringify(ecosystem);
   document.querySelectorAll('[data-cat-tab]').forEach((tab) => {
     tab.addEventListener('click', () => {
       activeChannelId = null;
-      activeCategory = tab.getAttribute('data-cat-tab') || 'All 31';
+      activeCategory = tab.getAttribute('data-cat-tab') || 'All 38';
       document.querySelectorAll('[data-cat-tab]').forEach((t) => {
         const on = t === tab;
         t.classList.toggle('tv-cat-active', on);

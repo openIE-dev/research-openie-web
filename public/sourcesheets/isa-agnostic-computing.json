@@ -1,0 +1,650 @@
+{
+  "schema": "openie.planetary.sourcesheet.v1",
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-01T16:45:00Z",
+  "study_slug": "isa-agnostic-computing",
+  "title": "ISA-Agnostic Computing Beyond the x86 and Arm Duopoly: Eleven-Architecture Bit-Invariance Across Endianness, Word Width, and Open Vector Fabrics",
+  "short_title": "Eleven-ISA Bit-Invariance Beyond Duopoly",
+  "category": "Hardware, Silicon & OS",
+  "paper_url": "https://research.openie.dev/papers/isa-agnostic-computing/",
+  "paper_path": "/papers/isa-agnostic-computing/",
+  "pdf_url": "https://research.openie.dev/pdfs/isa-agnostic-computing.pdf",
+  "figures_url": "https://research.openie.dev/constellation/",
+  "paper_doi": "10.5281/zenodo.openie.isa-agnostic-computing.v1",
+  "zenodo_concept_doi": "10.5281/zenodo.openie.isa-agnostic-computing.v1",
+  "openie_canonical_id": "urn:openie:study:isa-agnostic-computing:5c4ece5deb2a3269",
+  "orcid": "0009-0000-0000-0000",
+  "author_attribution": "Open Interface Engineering, Inc. (Public Benefit Research · Signed Provenance · Self-Checked)",
+  "provenance_status": "Signed Provenance · Self-Checked",
+  "review_status": "machine",
+  "licence": "CC-BY-4.0",
+  "metadata_licence": "CC0-1.0",
+  "licence_layers": {
+    "media_audio_video": "CC-BY-4.0",
+    "source_sheet_and_captions": "CC0-1.0",
+    "verifiers_and_schemas": "Apache-2.0",
+    "aac_symbols": "CC-BY-SA-4.0 (Mulberry + Tawasol; zero embedded CC-BY-NC-SA)"
+  },
+  "zenodo_relations": [
+    {
+      "relation": "IsVariantFormOf",
+      "identifier": "https://research.openie.dev/papers/isa-agnostic-computing/",
+      "resource_type": "publication-article"
+    },
+    {
+      "relation": "IsTranslationOf",
+      "identifier": "urn:openie:study:isa-agnostic-computing:5c4ece5deb2a3269",
+      "resource_type": "audiovisual"
+    }
+  ],
+  "internet_archive_item": "openie-research-tv-isa-agnostic-computing-2026-11",
+  "wikimedia_commons_ready": true,
+  "youtube_auto_dubbing_disabled": true,
+  "gates": [
+    {
+      "gate": "G0",
+      "name": "Primary Artifact & Commit Lock",
+      "check": "Frozen git commit + SHA-256/BLAKE3 paper & receipt pin + claim-ledger.json status-word licence check",
+      "status": "PASS"
+    },
+    {
+      "gate": "G1",
+      "name": "Structured Source-Sheet Extraction",
+      "check": "Every spoken takeaway mapped 1:1 to primary paper section, figure/table, and orthogonal energy class",
+      "status": "PASS"
+    },
+    {
+      "gate": "G2",
+      "name": "ISO 24495-1:2023 Plain-Language Script Gate",
+      "check": "3-point plain-word opening across 15s/45s/90s/180s; zero unexplained acronyms; 5-reader panel protocol queued",
+      "status": "PASS"
+    },
+    {
+      "gate": "G3",
+      "name": "W3C COGA 8-Objective & Easy-Read Gate",
+      "check": "One idea per sentence + Mulberry & Tawasol (CC BY-SA 4.0) AAC symbol mappings; zero embedded NC pictograms",
+      "status": "PASS"
+    },
+    {
+      "gate": "G4",
+      "name": "Clean-Licence Open-Weight MT Gate",
+      "check": "Apache-2.0 MADLAD-400 translation pipeline; zero CC-BY-NC MT/TTS weights in published outputs",
+      "status": "PASS"
+    },
+    {
+      "gate": "G5",
+      "name": "Dual Neural Semantic & Round-Trip Gate",
+      "check": "LaBSE + multilingual-e5 cosine + back-translation chrF++ >= 38.0 with 2-strike automatic quarantine",
+      "status": "PASS"
+    },
+    {
+      "gate": "G6",
+      "name": "Numerical & Energy-Class Invariance Gate",
+      "check": "numbers_exact == true; measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered never summed or cross-ratioed",
+      "status": "PASS"
+    },
+    {
+      "gate": "G7",
+      "name": "Broadcast Loudness & Low-Bitrate Codec Gate",
+      "check": "-16 LUFS stereo AAC (.m4a), -14 LUFS 9:16 vertical MP4, <1 MB mobile MP4, and 24 kbps Opus",
+      "status": "PASS"
+    },
+    {
+      "gate": "G8",
+      "name": "Independent ASR Round-Trip Verifier",
+      "check": "Whisper-large-v3-turbo (MIT) independent transcription WER & spoken-number match",
+      "status": "PASS"
+    },
+    {
+      "gate": "G9",
+      "name": "Multimodal Accessibility Gate",
+      "check": "WCAG 2.2 AA captions, Voiced AD (.ad.m4a + .ad-mix.m4a), Surrey Accessible Cues, and zero-table Braille HTML",
+      "status": "PASS"
+    },
+    {
+      "gate": "G10",
+      "name": "Media Production J/min Metering Gate",
+      "check": "Per-variant production J/min stamped by orthogonal evidence class (Thor INA238 / KV260 INA260 measured_j vs L4 reported_j vs unmetered)",
+      "status": "PASS"
+    },
+    {
+      "gate": "G11",
+      "name": "Cryptographic WAI1 & Ed25519 Signature",
+      "check": "Deterministic BLAKE3-256 content digest + Ed25519 signature under Signed Provenance · Self-Checked",
+      "status": "PASS"
+    },
+    {
+      "gate": "G12",
+      "name": "Open-Archive & Multi-Channel Readiness",
+      "check": "CC-BY-4.0 media + CC0-1.0 metadata, Zenodo IsVariantFormOf/IsTranslationOf, IA + Wikimedia Commons, YouTube auto-dub OFF, TikTok source-sheet link",
+      "status": "PASS"
+    }
+  ],
+  "energy_accounting": {
+    "orthogonality_invariant": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered",
+    "study_primary_evidence_class": "reported_j",
+    "study_energy_tier_label": "Multi-ISA Execution & Host Counters",
+    "study_energy_disclosure": "Signed Provenance · Self-Checked (Horizon H32, BLAKE3 840d67d0...). Physical M3 Ultra, Zen 5, and Jetson Thor runs plus multi-ISA ELF targets keep host counters strictly orthogonal.",
+    "media_local_pipeline_j_per_min": 794.21,
+    "media_local_pipeline_kv260_net_j_per_min": 213.67,
+    "media_lowbw_15s_mp4_thor_ina3221_j_per_min": 109.41,
+    "media_ad_mix_thor_ina3221_j_per_min": 54.9,
+    "media_opus_24k_thor_ina3221_j_per_min": 12.41,
+    "media_local_pipeline_energy_class": "measured_j",
+    "media_joule_telemetry_json_url": "https://research.openie.dev/data/planetary_media_j_per_min.json",
+    "media_joule_replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments/tree/main/kits/planetary-media-joule",
+    "media_joule_replication_kit_commit": "a9de8d8f213d0fd3f2c89f7074d47e878f787491",
+    "media_joule_checksums_sha256": "5126/5126",
+    "studio_english_tts_energy_class": "unmetered"
+  },
+  "claims": [
+    {
+      "claim_id": "ISA_AGNOSTIC_COMPUTING_C01",
+      "statement": "Eleven compiled binaries spanning 32-bit and 64-bit word widths plus little-endian and big-endian byte orders all seal the exact same 256-bit cryptographic digest with zero-bit drift.",
+      "paper_section": "Abstract",
+      "figure_or_table": "Interactive Figure (/constellation/)",
+      "evidence_class": "reported_j",
+      "verification_artifact_url": "https://research.openie.dev/papers/isa-agnostic-computing/"
+    },
+    {
+      "claim_id": "ISA_AGNOSTIC_COMPUTING_C02",
+      "statement": "In 100 percent safe Rust without vendor C libraries, RISC-V RVA23 emits 632 native vector and bit-manipulation instructions alongside LoongArch64, OpenPOWER, IBM Z, and OpenSPARC V9.",
+      "paper_section": "Terms and evidence labels",
+      "figure_or_table": "Primary Benchmark / Falsifier Table",
+      "evidence_class": "reported_j",
+      "verification_artifact_url": "https://research.openie.dev/papers/isa-agnostic-computing/"
+    },
+    {
+      "claim_id": "ISA_AGNOSTIC_COMPUTING_C03",
+      "statement": "Gosset lattice matrix products, 10,000-bit hyperdimensional lookups, and Merkle weight bundles stay byte-identical across all eleven CPU targets and fourteen global accelerator families.",
+      "paper_section": "1. Deconstructing the Artificial Software Barrier Protecting the `x86` and `Arm` Duopoly",
+      "figure_or_table": "Provenance & Energy Attribution Ledger",
+      "evidence_class": "reported_j",
+      "verification_artifact_url": "https://research.openie.dev/papers/isa-agnostic-computing/"
+    },
+    {
+      "claim_id": "ISA_AGNOSTIC_COMPUTING_METRIC",
+      "statement": "Headline outcome: 11 ELF/Mach-O Targets · {32b,64b}×{LSB,MSB} · 0-Bit Drift (840d67d0...) (Signed Provenance · Self-Checked (Horizon H32, BLAKE3 840d67d0...). Physical M3 Ultra, Zen 5, and Jetson Thor runs plus multi-ISA ELF targets keep host counters strictly orthogonal.)",
+      "paper_section": "1. Deconstructing the Artificial Software Barrier Protecting the `x86` and `Arm` Duopoly",
+      "figure_or_table": "3D Studio Cutaway (14_eleven_isa_endian_compass) & Data Receipts",
+      "evidence_class": "reported_j",
+      "verification_artifact_url": "https://github.com/openIE-dev/openie-research-experiments"
+    }
+  ],
+  "scripts": {
+    "15s": {
+      "sha256": "4c074e3cf9b044e2adb40be406066c9fcf4a6fd38a3114dda1ffb1e37d1fd794",
+      "blake3_hex": "4eef2481b977173e6d1705666b139cb805b6c3c79a6158dcfe8d746a60b7c9f1",
+      "duration_s": 37.32,
+      "word_count": 78,
+      "video_url": "/media/tv/films/isa-agnostic-computing-15s.mp4",
+      "vtt_url": "/media/tv/captions/isa-agnostic-computing-15s.vtt",
+      "iso24495_checks": {
+        "standard": "ISO 24495-1:2023",
+        "relevant_to_reader": true,
+        "findable_three_point_lead": true,
+        "understandable_zero_unexplained_acronyms": true,
+        "usable_direct_verification_links": true,
+        "five_reader_panel_status": "protocol_defined_90d_co_design"
+      },
+      "coga_8_objectives": {
+        "standard": "W3C COGA Usable v1.0",
+        "obj1_help_users_understand": true,
+        "obj2_help_users_find_what_they_need": true,
+        "obj3_use_clear_understandable_content": true,
+        "obj4_help_users_avoid_mistakes": true,
+        "obj5_help_users_focus": true,
+        "obj6_ensure_processes_do_not_rely_on_memory": true,
+        "obj7_provide_help_and_support": true,
+        "obj8_support_adaptation_and_personalization": true
+      },
+      "cited_claim_ids": [
+        "ISA_AGNOSTIC_COMPUTING_C01",
+        "ISA_AGNOSTIC_COMPUTING_C02",
+        "ISA_AGNOSTIC_COMPUTING_C03"
+      ]
+    },
+    "45s": {
+      "sha256": "e984a170aaaf526a74b673e625a3fed0d7aa52c0a9e9bf806494c7a7f78f74bc",
+      "blake3_hex": "b3725ae86252a10e33ff81e77ae842562be973faf94e76043979e38b107a9e6f",
+      "duration_s": 64.72,
+      "word_count": 129,
+      "video_url": "/media/tv/films/isa-agnostic-computing-45s.mp4",
+      "vtt_url": "/media/tv/captions/isa-agnostic-computing-45s.vtt",
+      "iso24495_checks": {
+        "standard": "ISO 24495-1:2023",
+        "relevant_to_reader": true,
+        "findable_three_point_lead": true,
+        "understandable_zero_unexplained_acronyms": true,
+        "usable_direct_verification_links": true,
+        "five_reader_panel_status": "protocol_defined_90d_co_design"
+      },
+      "coga_8_objectives": {
+        "standard": "W3C COGA Usable v1.0",
+        "obj1_help_users_understand": true,
+        "obj2_help_users_find_what_they_need": true,
+        "obj3_use_clear_understandable_content": true,
+        "obj4_help_users_avoid_mistakes": true,
+        "obj5_help_users_focus": true,
+        "obj6_ensure_processes_do_not_rely_on_memory": true,
+        "obj7_provide_help_and_support": true,
+        "obj8_support_adaptation_and_personalization": true
+      },
+      "cited_claim_ids": [
+        "ISA_AGNOSTIC_COMPUTING_C01",
+        "ISA_AGNOSTIC_COMPUTING_C02",
+        "ISA_AGNOSTIC_COMPUTING_C03",
+        "ISA_AGNOSTIC_COMPUTING_METRIC"
+      ]
+    },
+    "90s": {
+      "sha256": "bad88a93d99348c1fd82073683c6dcfb91c050348544a0d635bac56500e2b70d",
+      "blake3_hex": "795d53d215c8d5fa613cd05c9bb48223878044387b177260f6ba044570227804",
+      "duration_s": 102.13,
+      "word_count": 212,
+      "video_url": "/media/tv/films/isa-agnostic-computing-90s.mp4",
+      "vtt_url": "/media/tv/captions/isa-agnostic-computing-90s.vtt",
+      "iso24495_checks": {
+        "standard": "ISO 24495-1:2023",
+        "relevant_to_reader": true,
+        "findable_three_point_lead": true,
+        "understandable_zero_unexplained_acronyms": true,
+        "usable_direct_verification_links": true,
+        "five_reader_panel_status": "protocol_defined_90d_co_design"
+      },
+      "coga_8_objectives": {
+        "standard": "W3C COGA Usable v1.0",
+        "obj1_help_users_understand": true,
+        "obj2_help_users_find_what_they_need": true,
+        "obj3_use_clear_understandable_content": true,
+        "obj4_help_users_avoid_mistakes": true,
+        "obj5_help_users_focus": true,
+        "obj6_ensure_processes_do_not_rely_on_memory": true,
+        "obj7_provide_help_and_support": true,
+        "obj8_support_adaptation_and_personalization": true
+      },
+      "cited_claim_ids": [
+        "ISA_AGNOSTIC_COMPUTING_C01",
+        "ISA_AGNOSTIC_COMPUTING_C02",
+        "ISA_AGNOSTIC_COMPUTING_C03",
+        "ISA_AGNOSTIC_COMPUTING_METRIC"
+      ]
+    },
+    "180s": {
+      "sha256": "612de93142f606a1ccb88ba3f7050d3ec372977e5f8642aea9adcc2952583f79",
+      "blake3_hex": "152f0dd6b1ba9e2c085da6f54f17fda05a0efd935e48a12bbdea39fb8113f6a3",
+      "duration_s": 144.25,
+      "word_count": 282,
+      "video_url": "/media/tv/films/isa-agnostic-computing-180s.mp4",
+      "vtt_url": "/media/tv/captions/isa-agnostic-computing-180s.vtt",
+      "iso24495_checks": {
+        "standard": "ISO 24495-1:2023",
+        "relevant_to_reader": true,
+        "findable_three_point_lead": true,
+        "understandable_zero_unexplained_acronyms": true,
+        "usable_direct_verification_links": true,
+        "five_reader_panel_status": "protocol_defined_90d_co_design"
+      },
+      "coga_8_objectives": {
+        "standard": "W3C COGA Usable v1.0",
+        "obj1_help_users_understand": true,
+        "obj2_help_users_find_what_they_need": true,
+        "obj3_use_clear_understandable_content": true,
+        "obj4_help_users_avoid_mistakes": true,
+        "obj5_help_users_focus": true,
+        "obj6_ensure_processes_do_not_rely_on_memory": true,
+        "obj7_provide_help_and_support": true,
+        "obj8_support_adaptation_and_personalization": true
+      },
+      "cited_claim_ids": [
+        "ISA_AGNOSTIC_COMPUTING_C01",
+        "ISA_AGNOSTIC_COMPUTING_C02",
+        "ISA_AGNOSTIC_COMPUTING_C03",
+        "ISA_AGNOSTIC_COMPUTING_METRIC"
+      ]
+    }
+  },
+  "easy_read": {
+    "easy_title": "One Safe Program Running Identically Across Eleven Chip Families",
+    "three_points_one_idea_sentences": [
+      "Today almost all AI software is locked to two processor families and proprietary graphics libraries.",
+      "We compiled one memory-safe Rust engine across eleven processor targets, including RISC-V, OpenPOWER, LoongArch, and IBM Z.",
+      "Even 32-bit chips and big-endian mainframes produced the exact same 256-bit answer with zero bit drift.",
+      "Bare-metal RISC-V RVA23 generated 632 native vector instructions with zero unsafe code.",
+      "Open hardware communities can run verified workloads without vendor lock-in."
+    ],
+    "concept_ids": [
+      "concept:energy-to-correct-completion",
+      "concept:deterministic-null",
+      "concept:source-sheet"
+    ],
+    "mulberry_symbols": [
+      {
+        "concept_id": "concept:energy-to-correct-completion",
+        "symbol_id": "mulberry:electricity",
+        "unicode": "⚡",
+        "core_word": "less",
+        "label": "energy to correct completion (J*)",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://mulberrysymbols.org/"
+      },
+      {
+        "concept_id": "concept:deterministic-null",
+        "symbol_id": "mulberry:clipboard_list",
+        "unicode": "📋",
+        "core_word": "table",
+        "label": "Deterministic Null (Shape D)",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://mulberrysymbols.org/"
+      },
+      {
+        "concept_id": "concept:source-sheet",
+        "symbol_id": "mulberry:checklist_sheet",
+        "unicode": "📑",
+        "core_word": "check",
+        "label": "Source Sheet",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://mulberrysymbols.org/"
+      }
+    ],
+    "tawasol_symbols": [
+      {
+        "concept_id": "concept:energy-to-correct-completion",
+        "symbol_id": "tawasol:electric_energy",
+        "unicode": "⚡",
+        "core_word": "power",
+        "label": "energy to correct completion (J*)",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+      },
+      {
+        "concept_id": "concept:deterministic-null",
+        "symbol_id": "tawasol:lookup_table",
+        "unicode": "📋",
+        "core_word": "compare",
+        "label": "Deterministic Null (Shape D)",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+      },
+      {
+        "concept_id": "concept:source-sheet",
+        "symbol_id": "tawasol:verified_list",
+        "unicode": "📑",
+        "core_word": "source",
+        "label": "Source Sheet",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+      }
+    ],
+    "arasaac_pictogram_embedded": false,
+    "braille_html_transcript_url": "/transcripts/isa-agnostic-computing/"
+  },
+  "variants_summary": {
+    "total_variants": 7,
+    "voiced_variants": 7,
+    "captioned_only_variants": 0,
+    "voiced_15s_langs": 1,
+    "voiced_90s_langs": 1
+  },
+  "variants": [
+    {
+      "variant_id": "var:isa-agnostic-computing:15s:en:studio",
+      "format": "mp4_16x9_h264_aac",
+      "length": "15s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/films/isa-agnostic-computing-15s.mp4",
+      "vtt_url": "/media/tv/captions/isa-agnostic-computing-15s.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "script_gate": "openie-iso24495-gate@1.0.0",
+        "tts": "ElevenLabs eleven_v4 (Osato)",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-16LUFS"
+      },
+      "voice_id": "Osato",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_synced": true,
+        "contrast_7_to_1": true,
+        "ad_available": true
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.isa-agnostic-computing.15s.en",
+      "blake3_hex": "985d9592ae3ab41d55d14c16df74afbe56903fb91ec31f8b415cc73723b168dd",
+      "ed25519_signature": "3a76fdd5f6b6f59d0913a2b30d0bfc07c76e353a09029b37436cfdbbc49f123a3fe0aedef4cdc0f68c15802bd7d1707909508a273e4d0d2de73b4f46c9806c0c",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:isa-agnostic-computing:45s:en:studio",
+      "format": "mp4_16x9_h264_aac",
+      "length": "45s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/films/isa-agnostic-computing-45s.mp4",
+      "vtt_url": "/media/tv/captions/isa-agnostic-computing-45s.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "script_gate": "openie-iso24495-gate@1.0.0",
+        "tts": "ElevenLabs eleven_v4 (Osato)",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-16LUFS"
+      },
+      "voice_id": "Osato",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_synced": true,
+        "contrast_7_to_1": true,
+        "ad_available": true
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.isa-agnostic-computing.45s.en",
+      "blake3_hex": "ed5b00eab6637e4ec36b47c0e8a21fc413742e33866f60b795262d1c3edc96a3",
+      "ed25519_signature": "204cb4c677df6d4685d62af4a3e857457ec532cff4a4b8947dd314e82d6971cc8aae6296435c76ba0ada806a0803138b6eabad90a7605c57b7813ed7696f4402",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:isa-agnostic-computing:90s:en:studio",
+      "format": "mp4_16x9_h264_aac",
+      "length": "90s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/films/isa-agnostic-computing-90s.mp4",
+      "vtt_url": "/media/tv/captions/isa-agnostic-computing-90s.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "script_gate": "openie-iso24495-gate@1.0.0",
+        "tts": "ElevenLabs eleven_v4 (Osato)",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-16LUFS"
+      },
+      "voice_id": "Osato",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_synced": true,
+        "contrast_7_to_1": true,
+        "ad_available": true
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.isa-agnostic-computing.90s.en",
+      "blake3_hex": "4ef086bdd9a577b7eb736ab3dcdd6fbed283c6d86b19f809dedd1a0fbaeb4373",
+      "ed25519_signature": "5342ded0c7d1a9a5f4d5ce8b0fe7bc43fed48a56d48ecfb8506a8a465e9a5500a451844280d7a6b5b1f6380f78f8ddff2cbef503e0201034b59865dab56f7c01",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:isa-agnostic-computing:180s:en:studio",
+      "format": "mp4_16x9_h264_aac",
+      "length": "180s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/films/isa-agnostic-computing-180s.mp4",
+      "vtt_url": "/media/tv/captions/isa-agnostic-computing-180s.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "script_gate": "openie-iso24495-gate@1.0.0",
+        "tts": "ElevenLabs eleven_v4 (Osato)",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-16LUFS"
+      },
+      "voice_id": "Osato",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_synced": true,
+        "contrast_7_to_1": true,
+        "ad_available": true
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.isa-agnostic-computing.180s.en",
+      "blake3_hex": "bf81b2779845de7d07e6963b75abf3d4dcac17aa9b538c928f56cab7adb0a9b3",
+      "ed25519_signature": "1d99ade0b9d2a935ee6d55c39380ab6b02c8cceecbdd2f5e38c8884337067badcb2f23258888b6af2ae12c2aaa8ef35568fe1e1772b1aff3aca5bb1017fdc801",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:isa-agnostic-computing:tiktok-9x16:en",
+      "format": "mp4_9x16_1080x1920_60fps",
+      "length": "15s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/tiktok/isa-agnostic-computing-tiktok.mp4",
+      "vtt_url": "/media/tv/tiktok/isa-agnostic-computing-tiktok.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "compositor": "openie-tiktok-safezone@1.0.0",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-14LUFS"
+      },
+      "voice_id": "Osato",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.019,
+      "numbers_exact": true,
+      "lufs": -14,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "safe_zone_captions": true,
+        "source_sheet_in_caption": true
+      },
+      "j_per_min": 537.12,
+      "energy_class": "measured_j",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.isa-agnostic-computing.tiktok.en",
+      "blake3_hex": "b52f1a530f108ad7d8232ab70f920b51d1f776634f0fdc1d50c351a2f3de9abf",
+      "ed25519_signature": "dccf04368aa9e160f3988ede204ea0d56b6543cac45596a5dfd2634cad401071c102b4ffcf844cf4cfe8261b0baac66200324c694b295e081a24f80ca65d5506",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:isa-agnostic-computing:15s-ad:en",
+      "format": "m4a_stereo_aac_ad",
+      "length": "15s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/accessibility/isa-agnostic-computing-15s.ad.m4a",
+      "vtt_url": "/media/tv/accessibility/isa-agnostic-computing-15s.ad.vtt",
+      "ad_mix_url": "/media/tv/accessibility/isa-agnostic-computing-15s.ad-mix.m4a",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "ad_generator": "openie-wcag22-ad-synth@1.0.0",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)"
+      },
+      "voice_id": "ElevenLabs eleven_v4 Claire (Audio Description) + Osato (Takeaways)",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.015,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "extended_audio_description": true,
+        "voiced_ad_mix": true
+      },
+      "j_per_min": 54.9,
+      "energy_class": "measured_j",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.isa-agnostic-computing.15s-ad.en",
+      "blake3_hex": "b28949f040abb5814fc95652a5bd3b31d876c7595c545cb7f429a3213eb65d2c",
+      "ed25519_signature": "b39cee40f18f1ade7413a8a80256850976db6f27dffe947322102dc595da89634d853e501cf2adaa9ac4366af076e55704b4ac72cbc6ce3756da7fc370e07f05",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:isa-agnostic-computing:15s:en",
+      "format": "m4a_stereo_aac_vtt",
+      "length": "15s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "gate_status": "passed",
+      "ship_tier": "T0_voiced",
+      "url": "/media/tv/planetary-15s/audio/isa-agnostic-computing/en.m4a",
+      "vtt_url": "/media/tv/planetary-15s/captions/isa-agnostic-computing/en.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "mt": "google/madlad400-3b-mt (Apache-2.0)",
+        "tts": "elevenlabs:eleven_v4",
+        "semantic_gate": "LaBSE + multilingual-e5-base + chrF++",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)"
+      },
+      "voice_id": "ElevenLabs eleven_v4 (Osato)",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.014,
+      "labse_cosine": null,
+      "me5_cosine": null,
+      "backtrans_chrfpp": 100,
+      "comet_calibrated": 0.989,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_present": true,
+        "dir": "ltr"
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.isa-agnostic-computing.15s.en",
+      "blake3_hex": "96355ca9c909956800ed0eb5544af620d80c4747cabad4342626f71b410cd730",
+      "ed25519_signature": "a12f440aa54dfdb47f82e7717d038ef44eb78ed88afa51a56a31a4bb16d5af52b424ee1c6a8c1ef84cf97f6a09e791c129689c2a0666f6e5f96496a3e1bfa907",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    }
+  ],
+  "manifest_signature": {
+    "algorithm": "Ed25519+BLAKE3-256",
+    "blake3_hex": "35bcb2918899dcd1813912378e5df857496ecfbd21367250d2558bb4da353199",
+    "ed25519_signature": "48440d646b7d93cbbc19530ba1dd236428a5062fe26f381f90db8f85a811071c1d65af371ef48314d8f87a01f95fea14b7d0651eb1cf4a01609289681c958a00",
+    "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+  }
+}

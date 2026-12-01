@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary.sourcesheet.v1",
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-29T21:30:00Z",
+  "generated_at": "2026-12-01T16:45:00Z",
   "study_slug": "mei",
   "title": "Metabolic Intelligence: Budget-Native Compute from Tag to Campus",
   "short_title": "Metabolic Intelligence",
@@ -2653,8 +2653,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "9af2becdbe15032b4f5bb42c2b9e14bc01ff45f9d548e7f53957ad86fc81498f",
-    "ed25519_signature": "6b4c82211711b5de6305e6c0cc2569355d13996b68313d89b99ee11be75402bed791834af25cbb6c4f1d15e5d7f388e78239616c171a24bb9542f304a8655000",
+    "blake3_hex": "25a80ffc508900a7f1b249204f66d40bf23c2492a7518e15463fb024604a7b2a",
+    "ed25519_signature": "5b29731727ddef543ceec732df16fc7c5913bb05635ca56df3bdca9b109c366f381c89bd68fb8f56362c185ff26b923da2111289f1febc28e20ee61de0f8390f",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

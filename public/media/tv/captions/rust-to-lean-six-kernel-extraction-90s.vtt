@@ -1,0 +1,70 @@
+WEBVTT
+NOTE OpenIE Research TV v3.4 — rust-to-lean-six-kernel-extraction (90s) Narrator Alice
+
+1
+00:00:00.300 --> 00:00:05.356
+First, instead of hand-writing a separate math model that might drift from real code,
+
+2
+00:00:05.356 --> 00:00:12.257
+Inria Charon and Aeneas translate actual no-std Rust compiler intermediate code into Lean 4 with zero opaque axioms.
+
+3
+00:00:12.677 --> 00:00:17.680
+Second, all seven extracted Rust kernels are machine-checked for total panic-freedom,
+
+4
+00:00:17.680 --> 00:00:24.567
+integer overflow safety, and exact mathematical refinement alongside constructive counterexamples where bounds break.
+
+5
+00:00:24.987 --> 00:00:31.926
+Third, every proof term is replayed from scratch across six independent verifiers—Lean paranoid,
+
+6
+00:00:31.926 --> 00:00:38.649
+lean4lean, nanoda, con-leche, con-ron, and Lean default—across more than 58,600 declarations.
+
+7
+00:00:39.069 --> 00:00:43.225
+Formal verification sceptics rightly ask two questions: does the Lean file
+
+8
+00:00:43.225 --> 00:00:46.426
+actually match the shipping Rust code, and could a bug in
+
+9
+00:00:46.426 --> 00:00:50.188
+preconditions or in one proof checker silently admit a false claim?
+
+10
+00:00:50.608 --> 00:00:58.462
+Charon lowers no-std Rust MIR into structured LLBC and Aeneas emits pure Result-monad Lean functions with zero opaque axioms,
+
+11
+00:00:58.462 --> 00:01:02.797
+while paired counterexample theorems test the exact failure boundary.
+
+12
+00:01:03.217 --> 00:01:11.630
+In WaiosRingsVerify_Spec.lean, Theorem 2 bridges Rust signed truncating modulo at 262,144 to prove
+
+13
+00:01:11.630 --> 00:01:18.411
+dual INT8 packing never overflows i32 or i64 and unpacks both products exactly.
+
+14
+00:01:18.831 --> 00:01:27.762
+Paired witnesses construct exact rounding at 2^24 plus 1 and 9-tap DSP48E2 crosstalk at minus 145,161,
+
+15
+00:01:27.762 --> 00:01:35.817
+while lean4lean, nanoda, con-leche, con-ron, and Lean paranoid all replay zero-sorry proofs.
+
+16
+00:01:36.237 --> 00:01:43.607
+LLVM backend lowering below MIR is cross-checked empirically by our 11-ISA bit-invariance gauntlet rather than assumed formal,
+
+17
+00:01:43.607 --> 00:01:48.696
+and this study carries strictly unmetered status under Signed Provenance, Self-Checked.

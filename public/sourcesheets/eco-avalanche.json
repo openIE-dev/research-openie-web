@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary.sourcesheet.v1",
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-29T21:30:00Z",
+  "generated_at": "2026-12-01T16:45:00Z",
   "study_slug": "eco-avalanche",
   "title": "The Nine-Rung Computer Intelligence Avalanche",
   "short_title": "Nine-Rung Intelligence Avalanche",
@@ -2672,8 +2672,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "20d3d679a8c8d5340f1db35f92d9c5c0b7b9d69fad2f70fe8a1a01af5da04105",
-    "ed25519_signature": "4d60bba9be99a12a2f8f7c2c9813decb4907b6ccc6f42767d8d38626665b2db59111e5774ed8bc91ce3aa21626ef6526563640a281e230060fadc07ba13b7707",
+    "blake3_hex": "4857445f423dfa360d246566c3b4110baf33049bc4fb5d5fb4f083b4789c6352",
+    "ed25519_signature": "65cdd0d6532ce0525866ad798ac29188fe5d95b712b62c171ffef0b851fb05bc5343000f583a4f49eebf1c583caa36327d0ba419783c40e12b2ae104bd24e20d",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

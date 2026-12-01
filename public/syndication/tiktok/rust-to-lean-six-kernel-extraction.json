@@ -1,0 +1,45 @@
+{
+  "schema": "openie.tiktok_post_bundle.v2",
+  "study_id": "rust-to-lean-six-kernel-extraction",
+  "canonical_id": "blake3:tv:fac2882b3fc36caa713bd6c6ad1f5bf96cba980664559a4b37bdc048985b7af1",
+  "provenance_status": "Signed Provenance · Self-Checked",
+  "verification_url": "https://blog.openie.dev/verification/",
+  "glossary_url": "https://blog.openie.dev/glossary/",
+  "canonical_blog_url": "https://blog.openie.dev/posts/rust-to-lean-six-kernel-extraction/",
+  "canonical_paper_url": "https://research.openie.dev/papers/rust-to-lean-six-kernel-extraction/",
+  "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments",
+  "source_sheet_url": "https://research.openie.dev/sourcesheets/rust-to-lean-six-kernel-extraction/",
+  "license": "CC0-1.0",
+  "short_vertical_9x16": {
+    "video_uri": "/media/tv/tiktok/rust-to-lean-six-kernel-extraction-tiktok.mp4",
+    "poster_uri": "/media/tv/tiktok/rust-to-lean-six-kernel-extraction-tiktok.jpg",
+    "vtt_uri": "/media/tv/tiktok/rust-to-lean-six-kernel-extraction-tiktok.vtt",
+    "resolution": "1080x1920",
+    "fps": 60,
+    "duration_s": 38.88,
+    "safe_zone_verified": true,
+    "sha256": "dc6e1bff234a6bd6f9fee215043e613ec66682dc9cd56a2c473bf9a505a54bbc"
+  },
+  "caption_utf16_chars": 1155,
+  "caption": "Zero-Axiom Rust-to-Lean & 6-Kernel Replay - 7 Charon+Aeneas Rust MIR Proofs · 0 Opaque Axioms · 6/6 Independent Kernels\n\n1) Instead of hand-writing a separate math model that might drift from real code, Inria Charon and Aeneas translate actual no-std Rust compiler intermediate code into Lean 4 with zero opaque axioms.\n2) All seven extracted Rust kernels are machine-checked for total panic-freedom, integer overflow safety, and exact mathematical refinement alongside constructive counterexamples where bounds break.\n3) Every proof term is replayed from scratch across six independent verifiers - Lean paranoid, lean4lean, nanoda, con-leche, con-ron, and Lean default - across more than 58,600 declarations.\n\nEnergy (Formal Extraction & 6-Kernel Proof): Signed Provenance · Self-Checked (Horizons H27 & H30, SHA-256 ee3c1d52...). Formal compiler extraction and 6-kernel proof replay are strictly unmetered (joules = null).\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai · Source sheet: https://research.openie.dev/sourcesheets/rust-to-lean-six-kernel-extraction/",
+  "api_v2_endpoint": "https://open.tiktokapis.com/v2/post/publish/video/init/",
+  "api_v2_status_endpoint": "https://open.tiktokapis.com/v2/post/publish/status/fetch/",
+  "api_v2_init_payload": {
+    "post_info": {
+      "title": "Zero-Axiom Rust-to-Lean & 6-Kernel Replay - 7 Charon+Aeneas Rust MIR Proofs · 0 Opaque Axioms · 6/6 Independent Kernels\n\n1) Instead of hand-writing a separate math model that might drift from real code, Inria Charon and Aeneas translate actual no-std Rust compiler intermediate code into Lean 4 with zero opaque axioms.\n2) All seven extracted Rust kernels are machine-checked for total panic-freedom, integer overflow safety, and exact mathematical refinement alongside constructive counterexamples where bounds break.\n3) Every proof term is replayed from scratch across six independent verifiers - Lean paranoid, lean4lean, nanoda, con-leche, con-ron, and Lean default - across more than 58,600 declarations.\n\nEnergy (Formal Extraction & 6-Kernel Proof): Signed Provenance · Self-Checked (Horizons H27 & H30, SHA-256 ee3c1d52...). Formal compiler extraction and 6-kernel proof replay are strictly unmetered (joules = null).\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai · Source sheet: https://research.openie.dev/sourcesheets/rust-to-lean-six-kernel-extraction/",
+      "privacy_level": "PUBLIC_TO_EVERYONE",
+      "disable_duet": false,
+      "disable_comment": false,
+      "disable_stitch": false,
+      "video_cover_timestamp_ms": 1500,
+      "is_aigc": true
+    },
+    "source_info": {
+      "source": "PULL_FROM_URL",
+      "video_url": "https://research.openie.dev/media/tv/tiktok/rust-to-lean-six-kernel-extraction-tiktok.mp4"
+    }
+  },
+  "privacy_level": "PUBLIC_TO_EVERYONE",
+  "is_aigc": true,
+  "content_blake3": "29f682f9e70c70b2a2e930f465763c5f462ba28d27dd72fd13d675814a192817"
+}

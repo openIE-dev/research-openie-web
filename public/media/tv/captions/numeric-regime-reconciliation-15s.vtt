@@ -1,0 +1,30 @@
+WEBVTT
+NOTE OpenIE Research TV v3.4 — numeric-regime-reconciliation (15s) Narrator Ananya
+
+1
+00:00:00.240 --> 00:00:07.338
+First, neither integer-only nor float-only dogma holds everywhere: sub-bit lookup tables win
+
+2
+00:00:07.338 --> 00:00:12.738
+1.18 times on Jetson Thor shunt energy when weights spill cache, while
+
+3
+00:00:12.738 --> 00:00:18.679
+pinned floating-point units win 1.66 to 4.75 times when cache-hot or batched.
+
+4
+00:00:19.019 --> 00:00:27.311
+Second, auditing our own earlier mainframe test showed a 2020 emulator bug—not IEEE-754 decimals—caused drift,
+
+5
+00:00:27.311 --> 00:00:34.398
+and vertical pairwise trees keep native floating-point bit-identical across ten architectures.
+
+6
+00:00:34.738 --> 00:00:41.902
+Third, bounding systolic tiles to 512 taps stays exact inside 24-bit float mantissas,
+
+7
+00:00:41.902 --> 00:00:52.185
+while a 4,352-bit Kulisch superaccumulator sums energy across 616 orders of magnitude without negative-joule cancellation.

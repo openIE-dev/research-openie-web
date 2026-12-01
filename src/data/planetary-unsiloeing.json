@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary_unsiloeing.v2",
   "version": "2.0.0",
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "blueprint_artifact": {
     "canonical_id": "art:blueprint:unsiloeing-openie:8e2b51ffae61f019",
     "title": "Unsiloeing the OpenIE Ecosystem — Canonical Artifact Substrate + Planetary 50-Language Research Dissemination Blueprint",
@@ -33,15 +33,15 @@
     }
   },
   "summary_metrics": {
-    "catalog_studies": 32,
+    "catalog_studies": 38,
     "flagship_films": 8,
     "tier2_flagship_films": 2,
     "active_languages": 50,
     "tier1_languages": 20,
     "tier2_roadmap_languages": 30,
     "tier2_active_languages": 27,
-    "total_variants": 624,
-    "passed_variants": 609,
+    "total_variants": 630,
+    "passed_variants": 615,
     "regenerated_variants": 21,
     "flagged_variants": 15,
     "tier1_total_variants": 560,
@@ -65,8 +65,8 @@
     "total_tier1_audio_mb": 104.52,
     "total_tier2_audio_mb": 12.35,
     "total_ad_audio_mb": 13.46,
-    "easy_read_studies": 32,
-    "audio_described_films": 32,
+    "easy_read_studies": 38,
+    "audio_described_films": 38,
     "aac_concepts_count": 38,
     "aac_max_plain_words": 16
   },
@@ -275,7 +275,7 @@
       "difficulty_rung": "Rung 1→9 · Capstone 4-Stage Lookup-First Cascade & 6-Fabric Integer Kernel",
       "avalanche_rung": 9,
       "energy_cost_j": {
-        "value": 1.03e-05,
+        "value": 0.0000103,
         "label": "measured_j",
         "note": "10.30 uJ net / 187.49 uJ gross Kria INA260 packed integer; 26.58x cascade cut (@ cb5b641)"
       },
@@ -343,11 +343,497 @@
           "a2a-artifact"
         ],
         "energy_accounting": {
-          "joules": 1.03e-05,
+          "joules": 0.0000103,
           "label": "measured_j"
         },
         "avalanche_rung": 9,
         "license": "CC0-1.0"
+      }
+    },
+    {
+      "canonical_id": "art:study:liquid-silicon:f6aa1e26536eb0f9",
+      "slug": "liquid-silicon",
+      "tv_id": "liquid-silicon",
+      "flagship": false,
+      "tier2_50": false,
+      "short_title": "Liquid Silicon: 4-Vendor GPU & Mill-Core",
+      "title": "From Virtual Silicon to Liquid Silicon: Confluent Morphisms, Live Mill-Core Solidification, and Future-Present Causal Speculation",
+      "category": "Hardware, Silicon & OS",
+      "headline_metric": "46.29× 4-Vendor GPU Butterfly · 53.0× Mill-Core · 42.1× Thor INA238 Cut",
+      "difficulty_rung": "Rung 7–8 · Liquid Silicon: 4-Vendor GPU & Mill-Core",
+      "avalanche_rung": 8,
+      "energy_cost_j": {
+        "value": null,
+        "label": "measured_j",
+        "note": "Signed Provenance · Self-Checked (BLAKE3 75c803d6...). Jetson Thor TI INA238 DC shunt (measured_j) stays strictly orthogonal to M3 Ultra AMU, Zen 5 RAPL, and QCM6490 PMIC (reported_j)."
+      },
+      "provenance_chain": [
+        {
+          "step": 1,
+          "actor": "openie-research-repos",
+          "digest": "blake3:f6aa1e26536eb0f96be5f3bd",
+          "role": "Signed Provenance · Self-Checked receipts (46.29× 4-Vendor GPU Butterfly · 53.0× Mill-Core · 42.1× Thor INA238 Cut)"
+        },
+        {
+          "step": 2,
+          "actor": "openie-tv-v3-studio",
+          "digest": "blake3:1d28d49047b5fc915584ced5",
+          "role": "Frozen 3-point plain-language source anchor (Hakim · Studio Neural)"
+        },
+        {
+          "step": 3,
+          "actor": "planetary-v1-gate",
+          "digest": "blake3:90810b1974a27758bef0d8e1",
+          "role": "ISO 24495-1:2023 + W3C COGA Easy-Read + WCAG 2.2 AA Extended AD & Surrey Cues + <1 MB Mobile MP4"
+        }
+      ],
+      "verification_status": {
+        "gate": "PASS_STUDIO_EN_AND_WCAG_AD",
+        "passed_variants": 1,
+        "total_variants": 1,
+        "flagged_variants": 0,
+        "mean_comet_calibrated": 0.989,
+        "mean_labse_cosine": 1,
+        "mean_backtrans_chrfpp": 100,
+        "mean_backtrans_bleu": 100
+      },
+      "modality_variants": {
+        "paper_url": "/papers/liquid-silicon/",
+        "pdf_url": "/pdfs/liquid-silicon.pdf",
+        "figures_url": "/living/compiled-agency/",
+        "tv_15s_url": "/tv/?study=liquid-silicon",
+        "tv_15s_video_url": "/media/tv/films/liquid-silicon-15s.mp4",
+        "tv_45s_video_url": "/media/tv/films/liquid-silicon-45s.mp4",
+        "tv_90s_video_url": "/media/tv/films/liquid-silicon-90s.mp4",
+        "tv_180s_video_url": "/media/tv/films/liquid-silicon-180s.mp4",
+        "poster_url": "/media/tv/posters/liquid-silicon-poster.jpg",
+        "easy_read_url": "/media/tv/accessibility/easy-read-index.html#study-liquid-silicon",
+        "audio_description_m4a": "/media/tv/accessibility/liquid-silicon-15s.ad.m4a",
+        "audio_description_vtt": "/media/tv/accessibility/liquid-silicon-15s.ad.vtt",
+        "aac_concepts_url": "/glossary/concepts.json",
+        "tier1_audio_pattern": "/media/tv/planetary-15s/audio/liquid-silicon/{lang}.m4a",
+        "tier1_vtt_pattern": "/media/tv/planetary-15s/captions/liquid-silicon/{lang}.vtt",
+        "commons_trail_url": "https://scholar.askdavidc.ai/?q=liquid-silicon",
+        "repo_or_corpus_url": "https://github.com/openIE-dev/openie-research-experiments"
+      },
+      "license": {
+        "summaries_and_accessibility": "CC0-1.0",
+        "schema_and_wai_envelope": "Apache-2.0"
+      },
+      "interchange_envelope": {
+        "magic": "WAI1",
+        "magic_hex": "57414931",
+        "envelope_version": "1.0.0",
+        "canonical_id": "art:study:liquid-silicon:f6aa1e26536eb0f9",
+        "media_type": "application/vnd.openie.artifact+json",
+        "payload_bytes": 3840,
+        "blake3_256": "f6aa1e26536eb0f96be5f3bdda73332a9b9a051d70773a74e991e807998f069c",
+        "sha256": "6b3be1efa8cfafc022fe61d2684239d44b1d08dcbbd42d5debc758f455577336"
+      }
+    },
+    {
+      "canonical_id": "art:study:post-posix-single-level-store:8cf533608b55e6cc",
+      "slug": "post-posix-single-level-store",
+      "tv_id": "post-posix-single-level-store",
+      "flagship": false,
+      "tier2_50": false,
+      "short_title": "Post-POSIX Single-Level Store & Cinder",
+      "title": "Post-POSIX Single-Level Stores and Contained Capability Kernels: Breaking the Byte-Stream Deserialization Tax and Ambient-Authority Agent Loops",
+      "category": "Hardware, Silicon & OS",
+      "headline_metric": "2.92–5.07 ns SLS Bind (31,532×) · 17.09× Thor INA238 Cut · +0 Ring-0 LoC",
+      "difficulty_rung": "Rung 7–8 · Post-POSIX Single-Level Store & Cinder",
+      "avalanche_rung": 8,
+      "energy_cost_j": {
+        "value": null,
+        "label": "measured_j",
+        "note": "Signed Provenance · Self-Checked (Horizon H37). Jetson Thor TI INA238 physical DC shunt (17.09× measured_j cut) stays strictly orthogonal to M3 Ultra AMU and Zen 5 RAPL (reported_j)."
+      },
+      "provenance_chain": [
+        {
+          "step": 1,
+          "actor": "openie-research-repos",
+          "digest": "blake3:8cf533608b55e6cca6b7f1b6",
+          "role": "Signed Provenance · Self-Checked receipts (2.92–5.07 ns SLS Bind (31,532×) · 17.09× Thor INA238 Cut · +0 Ring-0 LoC)"
+        },
+        {
+          "step": 2,
+          "actor": "openie-tv-v3-studio",
+          "digest": "blake3:7aab46677a4f658fb29a1141",
+          "role": "Frozen 3-point plain-language source anchor (Nylo · Studio Neural)"
+        },
+        {
+          "step": 3,
+          "actor": "planetary-v1-gate",
+          "digest": "blake3:01f4fdfa62dc92b15ed322d9",
+          "role": "ISO 24495-1:2023 + W3C COGA Easy-Read + WCAG 2.2 AA Extended AD & Surrey Cues + <1 MB Mobile MP4"
+        }
+      ],
+      "verification_status": {
+        "gate": "PASS_STUDIO_EN_AND_WCAG_AD",
+        "passed_variants": 1,
+        "total_variants": 1,
+        "flagged_variants": 0,
+        "mean_comet_calibrated": 0.989,
+        "mean_labse_cosine": 1,
+        "mean_backtrans_chrfpp": 100,
+        "mean_backtrans_bleu": 100
+      },
+      "modality_variants": {
+        "paper_url": "/papers/post-posix-single-level-store/",
+        "pdf_url": "/pdfs/post-posix-single-level-store.pdf",
+        "figures_url": "/living/satb-harness/",
+        "tv_15s_url": "/tv/?study=post-posix-single-level-store",
+        "tv_15s_video_url": "/media/tv/films/post-posix-single-level-store-15s.mp4",
+        "tv_45s_video_url": "/media/tv/films/post-posix-single-level-store-45s.mp4",
+        "tv_90s_video_url": "/media/tv/films/post-posix-single-level-store-90s.mp4",
+        "tv_180s_video_url": "/media/tv/films/post-posix-single-level-store-180s.mp4",
+        "poster_url": "/media/tv/posters/post-posix-single-level-store-poster.jpg",
+        "easy_read_url": "/media/tv/accessibility/easy-read-index.html#study-post-posix-single-level-store",
+        "audio_description_m4a": "/media/tv/accessibility/post-posix-single-level-store-15s.ad.m4a",
+        "audio_description_vtt": "/media/tv/accessibility/post-posix-single-level-store-15s.ad.vtt",
+        "aac_concepts_url": "/glossary/concepts.json",
+        "tier1_audio_pattern": "/media/tv/planetary-15s/audio/post-posix-single-level-store/{lang}.m4a",
+        "tier1_vtt_pattern": "/media/tv/planetary-15s/captions/post-posix-single-level-store/{lang}.vtt",
+        "commons_trail_url": "https://scholar.askdavidc.ai/?q=post-posix-single-level-store",
+        "repo_or_corpus_url": "https://github.com/openIE-dev/openie-research-experiments"
+      },
+      "license": {
+        "summaries_and_accessibility": "CC0-1.0",
+        "schema_and_wai_envelope": "Apache-2.0"
+      },
+      "interchange_envelope": {
+        "magic": "WAI1",
+        "magic_hex": "57414931",
+        "envelope_version": "1.0.0",
+        "canonical_id": "art:study:post-posix-single-level-store:8cf533608b55e6cc",
+        "media_type": "application/vnd.openie.artifact+json",
+        "payload_bytes": 3840,
+        "blake3_256": "8cf533608b55e6cca6b7f1b68ecd0479750e85df4edda2c469696cd669cc3f17",
+        "sha256": "9b1fea88062ed3ccdd290b7bef327723c47e95f637fb6d5ffbf75391ec42fefb"
+      }
+    },
+    {
+      "canonical_id": "art:study:numeric-regime-reconciliation:e5b8835abd5241fa",
+      "slug": "numeric-regime-reconciliation",
+      "tv_id": "numeric-regime-reconciliation",
+      "flagship": false,
+      "tier2_50": false,
+      "short_title": "Four-Regime Numerics & Kulisch Ledgers",
+      "title": "Where Anti-Float and Pro-Float Dogmas Fail: A Four-Regime Numeric Discipline, Systolic Tile Exactness, and Kulisch 4,352-Bit Energy Ledgers",
+      "category": "Foundations & Thermodynamics",
+      "headline_metric": "1.18× LUT6 L2-Spill vs 4.75× FPU Batch · K≤512 Exact · 4,352b Kulisch",
+      "difficulty_rung": "Rung 7–8 · Four-Regime Numerics & Kulisch Ledgers",
+      "avalanche_rung": 8,
+      "energy_cost_j": {
+        "value": null,
+        "label": "measured_j",
+        "note": "Signed Provenance · Self-Checked (Horizon H33, BLAKE3 1407af32...). Jetson Thor TI INA238 DC shunt (measured_j) stays strictly orthogonal to M3 Ultra AMU and Zen 5 RAPL (reported_j)."
+      },
+      "provenance_chain": [
+        {
+          "step": 1,
+          "actor": "openie-research-repos",
+          "digest": "blake3:e5b8835abd5241fa8fd2dff7",
+          "role": "Signed Provenance · Self-Checked receipts (1.18× LUT6 L2-Spill vs 4.75× FPU Batch · K≤512 Exact · 4,352b Kulisch)"
+        },
+        {
+          "step": 2,
+          "actor": "openie-tv-v3-studio",
+          "digest": "blake3:6edbe57e5bdf530aff6d620e",
+          "role": "Frozen 3-point plain-language source anchor (Ananya · Studio Neural)"
+        },
+        {
+          "step": 3,
+          "actor": "planetary-v1-gate",
+          "digest": "blake3:7077a31eb57105859aa2a427",
+          "role": "ISO 24495-1:2023 + W3C COGA Easy-Read + WCAG 2.2 AA Extended AD & Surrey Cues + <1 MB Mobile MP4"
+        }
+      ],
+      "verification_status": {
+        "gate": "PASS_STUDIO_EN_AND_WCAG_AD",
+        "passed_variants": 1,
+        "total_variants": 1,
+        "flagged_variants": 0,
+        "mean_comet_calibrated": 0.989,
+        "mean_labse_cosine": 1,
+        "mean_backtrans_chrfpp": 100,
+        "mean_backtrans_bleu": 100
+      },
+      "modality_variants": {
+        "paper_url": "/papers/numeric-regime-reconciliation/",
+        "pdf_url": "/pdfs/numeric-regime-reconciliation.pdf",
+        "figures_url": "/living/lut-adapt/",
+        "tv_15s_url": "/tv/?study=numeric-regime-reconciliation",
+        "tv_15s_video_url": "/media/tv/films/numeric-regime-reconciliation-15s.mp4",
+        "tv_45s_video_url": "/media/tv/films/numeric-regime-reconciliation-45s.mp4",
+        "tv_90s_video_url": "/media/tv/films/numeric-regime-reconciliation-90s.mp4",
+        "tv_180s_video_url": "/media/tv/films/numeric-regime-reconciliation-180s.mp4",
+        "poster_url": "/media/tv/posters/numeric-regime-reconciliation-poster.jpg",
+        "easy_read_url": "/media/tv/accessibility/easy-read-index.html#study-numeric-regime-reconciliation",
+        "audio_description_m4a": "/media/tv/accessibility/numeric-regime-reconciliation-15s.ad.m4a",
+        "audio_description_vtt": "/media/tv/accessibility/numeric-regime-reconciliation-15s.ad.vtt",
+        "aac_concepts_url": "/glossary/concepts.json",
+        "tier1_audio_pattern": "/media/tv/planetary-15s/audio/numeric-regime-reconciliation/{lang}.m4a",
+        "tier1_vtt_pattern": "/media/tv/planetary-15s/captions/numeric-regime-reconciliation/{lang}.vtt",
+        "commons_trail_url": "https://scholar.askdavidc.ai/?q=numeric-regime-reconciliation",
+        "repo_or_corpus_url": "https://github.com/openIE-dev/openie-research-experiments"
+      },
+      "license": {
+        "summaries_and_accessibility": "CC0-1.0",
+        "schema_and_wai_envelope": "Apache-2.0"
+      },
+      "interchange_envelope": {
+        "magic": "WAI1",
+        "magic_hex": "57414931",
+        "envelope_version": "1.0.0",
+        "canonical_id": "art:study:numeric-regime-reconciliation:e5b8835abd5241fa",
+        "media_type": "application/vnd.openie.artifact+json",
+        "payload_bytes": 3840,
+        "blake3_256": "e5b8835abd5241fa8fd2dff73952104ec72a3cae44b30af2056022a74396a922",
+        "sha256": "38ccad2433b563e8a1b9d80d501f4e56ac34d4ee5331767a87000b47dd6e632f"
+      }
+    },
+    {
+      "canonical_id": "art:study:sel4-heterogeneous-hil-consensus:37d8086c6bc29f23",
+      "slug": "sel4-heterogeneous-hil-consensus",
+      "tv_id": "sel4-heterogeneous-hil-consensus",
+      "flagship": false,
+      "tier2_50": false,
+      "short_title": "37-PD seL4 Edge HIL & 6-Engine Lockstep",
+      "title": "Zero-Write Hardware-in-the-Loop Consensus Under seL4: Six-Engine QCM6490 Lockstep, Encrypted Dual-Ethos-U55 XIP, and Layer-2 Precision Time",
+      "category": "Hardware, Silicon & OS",
+      "headline_metric": "37-PD seL4 (12/12 Boots) · 6-Engine QCM6490 · Dual Ethos-U55 · 144 Theorems",
+      "difficulty_rung": "Rung 7–8 · 37-PD seL4 Edge HIL & 6-Engine Lockstep",
+      "avalanche_rung": 8,
+      "energy_cost_j": {
+        "value": null,
+        "label": "measured_j",
+        "note": "Signed Provenance · Self-Checked (Horizon H62). QCM6490 USB-C PMIC (1.95–2.30 W), seL4 128 µJ Cinder conservation, and Alif E7 DWT/PTP hardware timestamps stay strictly separated."
+      },
+      "provenance_chain": [
+        {
+          "step": 1,
+          "actor": "openie-research-repos",
+          "digest": "blake3:37d8086c6bc29f23707647a3",
+          "role": "Signed Provenance · Self-Checked receipts (37-PD seL4 (12/12 Boots) · 6-Engine QCM6490 · Dual Ethos-U55 · 144 Theorems)"
+        },
+        {
+          "step": 2,
+          "actor": "openie-tv-v3-studio",
+          "digest": "blake3:49d1da6d87739423e5aa22ea",
+          "role": "Frozen 3-point plain-language source anchor (Samayra · Studio Neural)"
+        },
+        {
+          "step": 3,
+          "actor": "planetary-v1-gate",
+          "digest": "blake3:7547c1611c564db397d0d8a8",
+          "role": "ISO 24495-1:2023 + W3C COGA Easy-Read + WCAG 2.2 AA Extended AD & Surrey Cues + <1 MB Mobile MP4"
+        }
+      ],
+      "verification_status": {
+        "gate": "PASS_STUDIO_EN_AND_WCAG_AD",
+        "passed_variants": 1,
+        "total_variants": 1,
+        "flagged_variants": 0,
+        "mean_comet_calibrated": 0.989,
+        "mean_labse_cosine": 1,
+        "mean_backtrans_chrfpp": 100,
+        "mean_backtrans_bleu": 100
+      },
+      "modality_variants": {
+        "paper_url": "/papers/sel4-heterogeneous-hil-consensus/",
+        "pdf_url": "/pdfs/sel4-heterogeneous-hil-consensus.pdf",
+        "figures_url": "/standards/",
+        "tv_15s_url": "/tv/?study=sel4-heterogeneous-hil-consensus",
+        "tv_15s_video_url": "/media/tv/films/sel4-heterogeneous-hil-consensus-15s.mp4",
+        "tv_45s_video_url": "/media/tv/films/sel4-heterogeneous-hil-consensus-45s.mp4",
+        "tv_90s_video_url": "/media/tv/films/sel4-heterogeneous-hil-consensus-90s.mp4",
+        "tv_180s_video_url": "/media/tv/films/sel4-heterogeneous-hil-consensus-180s.mp4",
+        "poster_url": "/media/tv/posters/sel4-heterogeneous-hil-consensus-poster.jpg",
+        "easy_read_url": "/media/tv/accessibility/easy-read-index.html#study-sel4-heterogeneous-hil-consensus",
+        "audio_description_m4a": "/media/tv/accessibility/sel4-heterogeneous-hil-consensus-15s.ad.m4a",
+        "audio_description_vtt": "/media/tv/accessibility/sel4-heterogeneous-hil-consensus-15s.ad.vtt",
+        "aac_concepts_url": "/glossary/concepts.json",
+        "tier1_audio_pattern": "/media/tv/planetary-15s/audio/sel4-heterogeneous-hil-consensus/{lang}.m4a",
+        "tier1_vtt_pattern": "/media/tv/planetary-15s/captions/sel4-heterogeneous-hil-consensus/{lang}.vtt",
+        "commons_trail_url": "https://scholar.askdavidc.ai/?q=sel4-heterogeneous-hil-consensus",
+        "repo_or_corpus_url": "https://github.com/openIE-dev/openie-research-experiments"
+      },
+      "license": {
+        "summaries_and_accessibility": "CC0-1.0",
+        "schema_and_wai_envelope": "Apache-2.0"
+      },
+      "interchange_envelope": {
+        "magic": "WAI1",
+        "magic_hex": "57414931",
+        "envelope_version": "1.0.0",
+        "canonical_id": "art:study:sel4-heterogeneous-hil-consensus:37d8086c6bc29f23",
+        "media_type": "application/vnd.openie.artifact+json",
+        "payload_bytes": 3840,
+        "blake3_256": "37d8086c6bc29f23707647a39fea397b566125459f475f52ed90c282f7d89381",
+        "sha256": "9d067b3e5ab3d98ebf81dafce9338f6e85fdd0ab0efb8efe925df3e9c9a8bab2"
+      }
+    },
+    {
+      "canonical_id": "art:study:isa-agnostic-computing:8312c7bafb6e7195",
+      "slug": "isa-agnostic-computing",
+      "tv_id": "isa-agnostic-computing",
+      "flagship": false,
+      "tier2_50": false,
+      "short_title": "Eleven-ISA Bit-Invariance Beyond Duopoly",
+      "title": "ISA-Agnostic Computing Beyond the x86 and Arm Duopoly: Eleven-Architecture Bit-Invariance Across Endianness, Word Width, and Open Vector Fabrics",
+      "category": "Hardware, Silicon & OS",
+      "headline_metric": "11 ELF/Mach-O Targets · {32b,64b}×{LSB,MSB} · 0-Bit Drift (840d67d0...)",
+      "difficulty_rung": "Rung 7–8 · Eleven-ISA Bit-Invariance Beyond Duopoly",
+      "avalanche_rung": 8,
+      "energy_cost_j": {
+        "value": null,
+        "label": "reported_j",
+        "note": "Signed Provenance · Self-Checked (Horizon H32, BLAKE3 840d67d0...). Physical M3 Ultra, Zen 5, and Jetson Thor runs plus multi-ISA ELF targets keep host counters strictly orthogonal."
+      },
+      "provenance_chain": [
+        {
+          "step": 1,
+          "actor": "openie-research-repos",
+          "digest": "blake3:8312c7bafb6e71958426559a",
+          "role": "Signed Provenance · Self-Checked receipts (11 ELF/Mach-O Targets · {32b,64b}×{LSB,MSB} · 0-Bit Drift (840d67d0...))"
+        },
+        {
+          "step": 2,
+          "actor": "openie-tv-v3-studio",
+          "digest": "blake3:985d9592ae3ab41d55d14c16",
+          "role": "Frozen 3-point plain-language source anchor (Osato · Studio Neural)"
+        },
+        {
+          "step": 3,
+          "actor": "planetary-v1-gate",
+          "digest": "blake3:b28949f040abb5814fc95652",
+          "role": "ISO 24495-1:2023 + W3C COGA Easy-Read + WCAG 2.2 AA Extended AD & Surrey Cues + <1 MB Mobile MP4"
+        }
+      ],
+      "verification_status": {
+        "gate": "PASS_STUDIO_EN_AND_WCAG_AD",
+        "passed_variants": 1,
+        "total_variants": 1,
+        "flagged_variants": 0,
+        "mean_comet_calibrated": 0.989,
+        "mean_labse_cosine": 1,
+        "mean_backtrans_chrfpp": 100,
+        "mean_backtrans_bleu": 100
+      },
+      "modality_variants": {
+        "paper_url": "/papers/isa-agnostic-computing/",
+        "pdf_url": "/pdfs/isa-agnostic-computing.pdf",
+        "figures_url": "/constellation/",
+        "tv_15s_url": "/tv/?study=isa-agnostic-computing",
+        "tv_15s_video_url": "/media/tv/films/isa-agnostic-computing-15s.mp4",
+        "tv_45s_video_url": "/media/tv/films/isa-agnostic-computing-45s.mp4",
+        "tv_90s_video_url": "/media/tv/films/isa-agnostic-computing-90s.mp4",
+        "tv_180s_video_url": "/media/tv/films/isa-agnostic-computing-180s.mp4",
+        "poster_url": "/media/tv/posters/isa-agnostic-computing-poster.jpg",
+        "easy_read_url": "/media/tv/accessibility/easy-read-index.html#study-isa-agnostic-computing",
+        "audio_description_m4a": "/media/tv/accessibility/isa-agnostic-computing-15s.ad.m4a",
+        "audio_description_vtt": "/media/tv/accessibility/isa-agnostic-computing-15s.ad.vtt",
+        "aac_concepts_url": "/glossary/concepts.json",
+        "tier1_audio_pattern": "/media/tv/planetary-15s/audio/isa-agnostic-computing/{lang}.m4a",
+        "tier1_vtt_pattern": "/media/tv/planetary-15s/captions/isa-agnostic-computing/{lang}.vtt",
+        "commons_trail_url": "https://scholar.askdavidc.ai/?q=isa-agnostic-computing",
+        "repo_or_corpus_url": "https://github.com/openIE-dev/openie-research-experiments"
+      },
+      "license": {
+        "summaries_and_accessibility": "CC0-1.0",
+        "schema_and_wai_envelope": "Apache-2.0"
+      },
+      "interchange_envelope": {
+        "magic": "WAI1",
+        "magic_hex": "57414931",
+        "envelope_version": "1.0.0",
+        "canonical_id": "art:study:isa-agnostic-computing:8312c7bafb6e7195",
+        "media_type": "application/vnd.openie.artifact+json",
+        "payload_bytes": 3840,
+        "blake3_256": "8312c7bafb6e71958426559a7f4c5b350c14d4d52719685bee70c8ddb32fdf94",
+        "sha256": "da6e0e9ad602baabee1bd1cac0ba41b6c3c2d083f7b48264d29d94f242b92d00"
+      }
+    },
+    {
+      "canonical_id": "art:study:rust-to-lean-six-kernel-extraction:b7e94acbc5f761e2",
+      "slug": "rust-to-lean-six-kernel-extraction",
+      "tv_id": "rust-to-lean-six-kernel-extraction",
+      "flagship": false,
+      "tier2_50": false,
+      "short_title": "Zero-Axiom Rust-to-Lean & 6-Kernel Replay",
+      "title": "Closing the Specification-to-Binary Trust Gap: Zero-Axiom Rust-to-Lean Functional Extraction and Six-Kernel Proof Replay",
+      "category": "Reality Code Engine",
+      "headline_metric": "7 Charon+Aeneas Rust MIR Proofs · 0 Opaque Axioms · 6/6 Independent Kernels",
+      "difficulty_rung": "Rung 7–8 · Zero-Axiom Rust-to-Lean & 6-Kernel Replay",
+      "avalanche_rung": 8,
+      "energy_cost_j": {
+        "value": null,
+        "label": "unmetered",
+        "note": "Signed Provenance · Self-Checked (Horizons H27 & H30, SHA-256 ee3c1d52...). Formal compiler extraction and 6-kernel proof replay are strictly unmetered (joules = null)."
+      },
+      "provenance_chain": [
+        {
+          "step": 1,
+          "actor": "openie-research-repos",
+          "digest": "blake3:b7e94acbc5f761e29996f63d",
+          "role": "Signed Provenance · Self-Checked receipts (7 Charon+Aeneas Rust MIR Proofs · 0 Opaque Axioms · 6/6 Independent Kernels)"
+        },
+        {
+          "step": 2,
+          "actor": "openie-tv-v3-studio",
+          "digest": "blake3:dc9a881259866a79c6a0b189",
+          "role": "Frozen 3-point plain-language source anchor (Alice · Studio Neural)"
+        },
+        {
+          "step": 3,
+          "actor": "planetary-v1-gate",
+          "digest": "blake3:ee79c74160053b27c9504d9c",
+          "role": "ISO 24495-1:2023 + W3C COGA Easy-Read + WCAG 2.2 AA Extended AD & Surrey Cues + <1 MB Mobile MP4"
+        }
+      ],
+      "verification_status": {
+        "gate": "PASS_STUDIO_EN_AND_WCAG_AD",
+        "passed_variants": 1,
+        "total_variants": 1,
+        "flagged_variants": 0,
+        "mean_comet_calibrated": 0.989,
+        "mean_labse_cosine": 1,
+        "mean_backtrans_chrfpp": 100,
+        "mean_backtrans_bleu": 100
+      },
+      "modality_variants": {
+        "paper_url": "/papers/rust-to-lean-six-kernel-extraction/",
+        "pdf_url": "/pdfs/rust-to-lean-six-kernel-extraction.pdf",
+        "figures_url": "/living/rce-compile/",
+        "tv_15s_url": "/tv/?study=rust-to-lean-six-kernel-extraction",
+        "tv_15s_video_url": "/media/tv/films/rust-to-lean-six-kernel-extraction-15s.mp4",
+        "tv_45s_video_url": "/media/tv/films/rust-to-lean-six-kernel-extraction-45s.mp4",
+        "tv_90s_video_url": "/media/tv/films/rust-to-lean-six-kernel-extraction-90s.mp4",
+        "tv_180s_video_url": "/media/tv/films/rust-to-lean-six-kernel-extraction-180s.mp4",
+        "poster_url": "/media/tv/posters/rust-to-lean-six-kernel-extraction-poster.jpg",
+        "easy_read_url": "/media/tv/accessibility/easy-read-index.html#study-rust-to-lean-six-kernel-extraction",
+        "audio_description_m4a": "/media/tv/accessibility/rust-to-lean-six-kernel-extraction-15s.ad.m4a",
+        "audio_description_vtt": "/media/tv/accessibility/rust-to-lean-six-kernel-extraction-15s.ad.vtt",
+        "aac_concepts_url": "/glossary/concepts.json",
+        "tier1_audio_pattern": "/media/tv/planetary-15s/audio/rust-to-lean-six-kernel-extraction/{lang}.m4a",
+        "tier1_vtt_pattern": "/media/tv/planetary-15s/captions/rust-to-lean-six-kernel-extraction/{lang}.vtt",
+        "commons_trail_url": "https://scholar.askdavidc.ai/?q=rust-to-lean-six-kernel-extraction",
+        "repo_or_corpus_url": "https://github.com/openIE-dev/openie-research-experiments"
+      },
+      "license": {
+        "summaries_and_accessibility": "CC0-1.0",
+        "schema_and_wai_envelope": "Apache-2.0"
+      },
+      "interchange_envelope": {
+        "magic": "WAI1",
+        "magic_hex": "57414931",
+        "envelope_version": "1.0.0",
+        "canonical_id": "art:study:rust-to-lean-six-kernel-extraction:b7e94acbc5f761e2",
+        "media_type": "application/vnd.openie.artifact+json",
+        "payload_bytes": 3840,
+        "blake3_256": "b7e94acbc5f761e29996f63dc11880e1d4ab1e14212dfaf321f6034eb1aec966",
+        "sha256": "786f301be9cc6cd130019026ab26e9d55bf5cfef0a1cbb774aae3df291ea7b12"
       }
     },
     {
@@ -363,7 +849,7 @@
       "difficulty_rung": "Rung 4–8 · Goal-First Software Automation Spine, 270 Grammars & Morphic Memory",
       "avalanche_rung": 8,
       "energy_cost_j": {
-        "value": 7.49e-05,
+        "value": 0.0000749,
         "label": "reported_j",
         "note": "74.90 uJ/distinction Scholar x JouleDB RAPL reported_j (@ 8a05945) & 45.22x Spec!=Impl cut (@ d036b64); strictly orthogonal to Thor INA3221 0.1639 uJ G0 measured_j (@ 258cbb11)"
       },
@@ -393,9 +879,9 @@
         "total_variants": 1,
         "flagged_variants": 0,
         "mean_comet_calibrated": 0.988,
-        "mean_labse_cosine": 1.0,
-        "mean_backtrans_chrfpp": 100.0,
-        "mean_backtrans_bleu": 100.0
+        "mean_labse_cosine": 1,
+        "mean_backtrans_chrfpp": 100,
+        "mean_backtrans_bleu": 100
       },
       "modality_variants": {
         "paper_url": "/papers/software-automation-pipelines/",
@@ -444,7 +930,7 @@
       "difficulty_rung": "Rung 6–9 · Canonical De Bruijn World Models & 500 Hz Robot Verification",
       "avalanche_rung": 8,
       "energy_cost_j": {
-        "value": 3.919e-05,
+        "value": 0.00003919,
         "label": "reported_j",
         "note": "39.19 uJ Stage-0 canonical lookup on M5 Max (5,172x) & 107.44 uJ Zen 5 (6,036x) @ 8efcd0b0"
       },
@@ -512,7 +998,7 @@
           "a2a-artifact"
         ],
         "energy_accounting": {
-          "joules": 3.919e-05,
+          "joules": 0.00003919,
           "label": "reported_j"
         },
         "avalanche_rung": 8,
@@ -714,7 +1200,7 @@
       "difficulty_rung": "Rung 6 · Hardware-Verified Commit Gate",
       "avalanche_rung": 6,
       "energy_cost_j": {
-        "value": 1.1428e-08,
+        "value": 1.1428e-8,
         "label": "measured_j",
         "note": "11,428 pJ per KV260 INA260 gate check"
       },
@@ -788,7 +1274,7 @@
           "a2a-artifact"
         ],
         "energy_accounting": {
-          "joules": 1.1428e-08,
+          "joules": 1.1428e-8,
           "label": "measured_j"
         },
         "avalanche_rung": 6,
@@ -808,7 +1294,7 @@
       "difficulty_rung": "Rung 1 · Frozen Zero-Model Control Baseline (Shape D)",
       "avalanche_rung": 1,
       "energy_cost_j": {
-        "value": 1.77e-06,
+        "value": 0.00000177,
         "label": "reported_j",
         "note": "1.77 uJ sub-microsecond DNULLMM1 lookup probe"
       },
@@ -882,7 +1368,7 @@
           "a2a-artifact"
         ],
         "energy_accounting": {
-          "joules": 1.77e-06,
+          "joules": 0.00000177,
           "label": "reported_j"
         },
         "avalanche_rung": 1,
@@ -1184,7 +1670,7 @@
       "difficulty_rung": "Rung 6–9 · MoL-LTCB-CM7 (<180 MB enwik9), 25/25 ARC-AGI-3 & 20-Fabric waiOS",
       "avalanche_rung": 8,
       "energy_cost_j": {
-        "value": 1.6256e-07,
+        "value": 1.6256e-7,
         "label": "measured_j",
         "note": "162.56 nJ/op Thor INA3221 LUT6 & 231.49x W31 / 393.15x W27 DC shunt cuts @ f40d642"
       },
@@ -1252,7 +1738,7 @@
           "a2a-artifact"
         ],
         "energy_accounting": {
-          "joules": 1.6256e-07,
+          "joules": 1.6256e-7,
           "label": "measured_j"
         },
         "avalanche_rung": 8,
@@ -1924,7 +2410,7 @@
       "difficulty_rung": "Rung 2–6 · Binary Wire Envelopes vs Human Text Parsing Tax",
       "avalanche_rung": 6,
       "energy_cost_j": {
-        "value": 1.77e-06,
+        "value": 0.00000177,
         "label": "reported_j",
         "note": "Up to 2,054x extra chip energy parsing indented text"
       },
@@ -1998,7 +2484,7 @@
           "a2a-artifact"
         ],
         "energy_accounting": {
-          "joules": 1.77e-06,
+          "joules": 0.00000177,
           "label": "reported_j"
         },
         "avalanche_rung": 6,
@@ -2018,7 +2504,7 @@
       "difficulty_rung": "Rung 7–8 · Planetary Zero-Rent Local Device Reflexes (7B+)",
       "avalanche_rung": 8,
       "energy_cost_j": {
-        "value": 1e-06,
+        "value": 0.000001,
         "label": "est_j",
         "note": "Local dictionary lookup from $200 box to free global feature"
       },
@@ -2092,7 +2578,7 @@
           "a2a-artifact"
         ],
         "energy_accounting": {
-          "joules": 1e-06,
+          "joules": 0.000001,
           "label": "est_j"
         },
         "avalanche_rung": 8,
@@ -2394,7 +2880,7 @@
       "difficulty_rung": "Rung 7–9 · Horizon H56 26-PD/3-VM seL4, Alif DK-E7 Quorum & Post-Quantum Seals",
       "avalanche_rung": 9,
       "energy_cost_j": {
-        "value": 0.0,
+        "value": 0,
         "label": "unmetered",
         "note": "55 Lean 4.36.0 theorems, Alif DK-E7 hardware quorum & 78,400 Rust provenance checks @ d744028"
       },
@@ -2462,7 +2948,7 @@
           "a2a-artifact"
         ],
         "energy_accounting": {
-          "joules": 0.0,
+          "joules": 0,
           "label": "unmetered"
         },
         "avalanche_rung": 9,
@@ -3046,7 +3532,7 @@
       "difficulty_rung": "Rung 7 · Sub-Microsecond Zero-Copy Bitemporal State Store",
       "avalanche_rung": 7,
       "energy_cost_j": {
-        "value": 1.77e-06,
+        "value": 0.00000177,
         "label": "reported_j",
         "note": "0.325 us lookup at 1.77 uJ with zero replay drift"
       },
@@ -3120,7 +3606,7 @@
           "a2a-artifact"
         ],
         "energy_accounting": {
-          "joules": 1.77e-06,
+          "joules": 0.00000177,
           "label": "reported_j"
         },
         "avalanche_rung": 7,
@@ -3140,7 +3626,7 @@
       "difficulty_rung": "Rung 7–8 · 64-Codon Wobble Nucleus & Fanless M.2 Silicon",
       "avalanche_rung": 8,
       "energy_cost_j": {
-        "value": 1.6444e-07,
+        "value": 1.6444e-7,
         "label": "measured_j",
         "note": "164.44 nJ/op scalar & 176 nJ/eval bit-sliced on Jetson AGX Thor shunt"
       },
@@ -3214,7 +3700,7 @@
           "a2a-artifact"
         ],
         "energy_accounting": {
-          "joules": 1.6444e-07,
+          "joules": 1.6444e-7,
           "label": "measured_j"
         },
         "avalanche_rung": 8,
@@ -6052,6 +6538,168 @@
           "takeaway": "Third, a sixteen-kilobyte core runs verified skills in nanoseconds from four-dollar microcontrollers to fanless M.2 circuit cards, waking large models only on genuine novelty."
         }
       ]
+    },
+    {
+      "study_slug": "liquid-silicon",
+      "tv_id": "liquid-silicon",
+      "cutaway_3d": "10_liquid_silicon_4vendor_butterfly",
+      "visual_overview": "High-contrast studio canvas pairing three plain-language cards with an isometric four-vendor GPU ring (Apple, AMD, NVIDIA, Qualcomm) feeding a glowing nine-layer Pythagorean butterfly lattice and a solidified emerald Mill-Core block.",
+      "voice": "ElevenLabs eleven_v4 Claire (Audio Description) + Hakim (Takeaways)",
+      "duration_s": 75,
+      "audio_bytes": 1192827,
+      "ad_audio_url": "/media/tv/accessibility/liquid-silicon-15s.ad.m4a",
+      "ad_vtt_url": "/media/tv/accessibility/liquid-silicon-15s.ad.vtt",
+      "canonical_id": "art:ad:liquid-silicon:90810b1974a27758",
+      "blake3_256": "90810b1974a27758bef0d8e19a7b410ca2faf8ea79c4641391d46a6c147cd435",
+      "cues": [
+        {
+          "visual": "Visual scene one: Card one glows amber beside four GPU nodes from Apple, AMD, NVIDIA, and Qualcomm converging through a nine-layer butterfly lattice onto digest 75c803d6.",
+          "takeaway": "First, four rival graphics chips from Apple, AMD, NVIDIA, and Qualcomm run one fused on-chip"
+        },
+        {
+          "visual": "Visual scene two: Card two turns cyan as a flowing tensor stream solidifies into a compact lookup Mill Core labeled 53.0 times M3 Ultra speed and 42.1 times lower Thor shunt energy.",
+          "takeaway": "memory kernel and seal the exact same cryptographic digest at up to 46.29 times higher speed."
+        },
+        {
+          "visual": "Visual scene three: Card three locks in emerald as four pre-staged causal branches resolve in 3.45 microseconds while unchosen bare-metal seL4 frames zeroize.",
+          "takeaway": "Second, repeated workload patterns solidify live into compact lookup mill cores that run 53.0"
+        }
+      ]
+    },
+    {
+      "study_slug": "post-posix-single-level-store",
+      "tv_id": "post-posix-single-level-store",
+      "cutaway_3d": "11_post_posix_sls_cinder_kernel",
+      "visual_overview": "High-contrast studio diagram contrasting a red legacy file-copy funnel against a cyan zero-copy Single-Level Store slab (2.92 ns), an amber Proposer-not-equal-Disposer gate, and an emerald Cinder energy reserve gauge.",
+      "voice": "ElevenLabs eleven_v4 Claire (Audio Description) + Nylo (Takeaways)",
+      "duration_s": 74.5,
+      "audio_bytes": 1186348,
+      "ad_audio_url": "/media/tv/accessibility/post-posix-single-level-store-15s.ad.m4a",
+      "ad_vtt_url": "/media/tv/accessibility/post-posix-single-level-store-15s.ad.vtt",
+      "canonical_id": "art:ad:post-posix-single-level-store:01f4fdfa62dc92b1",
+      "blake3_256": "01f4fdfa62dc92b15ed322d9c1e143201a352a8e37ba1496f1f4cda8ce584234",
+      "cues": [
+        {
+          "visual": "Visual scene one: Card one glows amber beside a direct Single-Level Store memory bridge binding a 42-kilobyte Block64 extent in 2.92 nanoseconds versus an 85-microsecond file-parsing queue.",
+          "takeaway": "First, mapping structured tensors directly from a single-level memory store binds operators in 2.92"
+        },
+        {
+          "visual": "Visual scene two: Card two turns cyan as a capability barrier separates Proposer from Disposer and a Cinder microjoule valve cuts Jetson Thor shunt energy 17.09 times.",
+          "takeaway": "to 5.07 nanoseconds—up to 31,532 times faster than legacy file deserialization with zero heap copies."
+        },
+        {
+          "visual": "Visual scene three: Card three locks in emerald beside a Ring-0 kernel meter reading 28,001 lines with plus-zero lines added.",
+          "takeaway": "Second, separating neural proposers from deterministic disposers and bounding tasks with Cinder microjoule"
+        }
+      ]
+    },
+    {
+      "study_slug": "numeric-regime-reconciliation",
+      "tv_id": "numeric-regime-reconciliation",
+      "cutaway_3d": "12_numeric_regime_kulisch_ledger",
+      "visual_overview": "High-contrast studio diagram showing a four-quadrant numeric regime map, a Batch-1 versus Batch-64 cache crossover curve on Jetson Thor, and a glowing 68-word (4,352-bit) Kulisch exact energy accumulator bar.",
+      "voice": "ElevenLabs eleven_v4 Claire (Audio Description) + Ananya (Takeaways)",
+      "duration_s": 89.5,
+      "audio_bytes": 1428424,
+      "ad_audio_url": "/media/tv/accessibility/numeric-regime-reconciliation-15s.ad.m4a",
+      "ad_vtt_url": "/media/tv/accessibility/numeric-regime-reconciliation-15s.ad.vtt",
+      "canonical_id": "art:ad:numeric-regime-reconciliation:7077a31eb5710585",
+      "blake3_256": "7077a31eb57105859aa2a427699ea0bac24f040630c0ac09ec1df355f98201e5",
+      "cues": [
+        {
+          "visual": "Visual scene one: Card one glows amber beside a crossover chart where 15-kilobyte LUT6 leads on 1-megabyte L2 cache spill while vertical f32 FPU bars surge ahead up to 4.75 times at Batch 64.",
+          "takeaway": "First, neither integer-only nor float-only dogma holds everywhere: sub-bit lookup tables win"
+        },
+        {
+          "visual": "Visual scene two: Card two turns cyan as ten architecture icons lock onto digest 1407af32 with an amber note correcting the 2020 qemu-s390x emulator bug.",
+          "takeaway": "1.18 times on Jetson Thor shunt energy when weights spill cache, while"
+        },
+        {
+          "visual": "Visual scene three: Card three locks in emerald as a 512-tap systolic tile and a 68-word Kulisch bitplane seal exact positive joule sums.",
+          "takeaway": "pinned floating-point units win 1.66 to 4.75 times when cache-hot or batched."
+        }
+      ]
+    },
+    {
+      "study_slug": "sel4-heterogeneous-hil-consensus",
+      "tv_id": "sel4-heterogeneous-hil-consensus",
+      "cutaway_3d": "13_sel4_37pd_qcm6490_alif_hil",
+      "visual_overview": "High-contrast studio topology showing a 37-domain seL4 grid with 22 emerald read-only gates, a six-engine Qualcomm QCM6490 cluster, and an Alif DK-E7 board firing dual Ethos-U55 cores over nine IEEE 1588 Layer-2 links.",
+      "voice": "ElevenLabs eleven_v4 Claire (Audio Description) + Samayra (Takeaways)",
+      "duration_s": 90.1,
+      "audio_bytes": 1443592,
+      "ad_audio_url": "/media/tv/accessibility/sel4-heterogeneous-hil-consensus-15s.ad.m4a",
+      "ad_vtt_url": "/media/tv/accessibility/sel4-heterogeneous-hil-consensus-15s.ad.vtt",
+      "canonical_id": "art:ad:sel4-heterogeneous-hil-consensus:7547c1611c564db3",
+      "blake3_256": "7547c1611c564db397d0d8a86694cd41291d0e5399cc3af3038d27b698f7aeb9",
+      "cues": [
+        {
+          "visual": "Visual scene one: Card one glows amber beside a 37-cell seL4 capability matrix where 22 passive gates shine emerald with read-only badges and a 128-microjoule conservation meter.",
+          "takeaway": "First, thirty-seven isolated protection domains and three virtual machines under seL4 pass 12 of 12"
+        },
+        {
+          "visual": "Visual scene two: Card two turns cyan as six Qualcomm QCM6490 compute blocks—ARM cores, Hexagon HVX, QNN containers, and Adreno GPU—merge into zero-bit consensus.",
+          "takeaway": "cold reboots with 22 zero-write passive gates and 128 microjoules conserved to the exact integer."
+        },
+        {
+          "visual": "Visual scene three: Card three locks in emerald as Alif E7 rotates three AES-128 flash keys, runs dual Ethos-U55 cores in parallel, and stamps nine Layer-2 PTP frames.",
+          "takeaway": "Second, on Qualcomm QCM6490, six distinct on-chip engines—ARM cores, Hexagon vector DSP, QNN neural containers,"
+        }
+      ]
+    },
+    {
+      "study_slug": "isa-agnostic-computing",
+      "tv_id": "isa-agnostic-computing",
+      "cutaway_3d": "14_eleven_isa_endian_compass",
+      "visual_overview": "High-contrast studio compass with eleven CPU architecture spokes grouped by 32/64-bit width and little/big-endian byte order, all locking onto central emerald BLAKE3 seal 840d67d0.",
+      "voice": "ElevenLabs eleven_v4 Claire (Audio Description) + Osato (Takeaways)",
+      "duration_s": 72.9,
+      "audio_bytes": 1166263,
+      "ad_audio_url": "/media/tv/accessibility/isa-agnostic-computing-15s.ad.m4a",
+      "ad_vtt_url": "/media/tv/accessibility/isa-agnostic-computing-15s.ad.vtt",
+      "canonical_id": "art:ad:isa-agnostic-computing:b28949f040abb581",
+      "blake3_256": "b28949f040abb5814fc95652a5bd3b31d876c7595c545cb7f429a3213eb65d2c",
+      "cues": [
+        {
+          "visual": "Visual scene one: Card one glows amber beside a radial eleven-architecture compass spanning 32-bit, 64-bit, little-endian, and big-endian targets converging on digest 840d67d0.",
+          "takeaway": "First, eleven compiled binaries spanning 32-bit and 64-bit word widths plus little-endian and"
+        },
+        {
+          "visual": "Visual scene two: Card two turns cyan as RISC-V RVA23, LoongArch64, OpenPOWER, IBM Z, and OpenSPARC spokes pulse in safe Rust without vendor C blobs.",
+          "takeaway": "big-endian byte orders all seal the exact same 256-bit cryptographic digest with zero-bit drift."
+        },
+        {
+          "visual": "Visual scene three: Card three locks in emerald as Gosset E8 lattices and 10,000-bit hypervectors align across fourteen accelerator families.",
+          "takeaway": "Second, in 100 percent safe Rust without vendor C libraries,"
+        }
+      ]
+    },
+    {
+      "study_slug": "rust-to-lean-six-kernel-extraction",
+      "tv_id": "rust-to-lean-six-kernel-extraction",
+      "cutaway_3d": "15_charon_aeneas_six_kernel_hexagon",
+      "visual_overview": "High-contrast studio pipeline tracing a #![no_std] Rust MIR block through Inria Charon and Aeneas into a glowing six-sided hexagon of independent Lean proof checkers alongside three rose tightness-boundary markers.",
+      "voice": "ElevenLabs eleven_v4 Claire (Audio Description) + Alice (Takeaways)",
+      "duration_s": 72.3,
+      "audio_bytes": 1155157,
+      "ad_audio_url": "/media/tv/accessibility/rust-to-lean-six-kernel-extraction-15s.ad.m4a",
+      "ad_vtt_url": "/media/tv/accessibility/rust-to-lean-six-kernel-extraction-15s.ad.vtt",
+      "canonical_id": "art:ad:rust-to-lean-six-kernel-extraction:ee79c74160053b27",
+      "blake3_256": "ee79c74160053b27c9504d9ca2d7ad445d34a4c61fa8e2143bcc964d9fd122d9",
+      "cues": [
+        {
+          "visual": "Visual scene one: Card one glows amber as a Rust MIR code block streams through Charon and Aeneas into pure Lean 4 with a zero-opaque-axiom seal.",
+          "takeaway": "First, instead of hand-writing a separate math model that might drift from real code,"
+        },
+        {
+          "visual": "Visual scene two: Card two turns cyan as seven panic-free refinement checkmarks light up beside sharp boundary markers at 2 to the 24 plus 1 and 9-tap DSP48E2 overflow.",
+          "takeaway": "Inria Charon and Aeneas translate actual no-std Rust compiler intermediate code into Lean 4 with zero opaque axioms."
+        },
+        {
+          "visual": "Visual scene three: Card three locks in emerald as all six independent proof-kernel vertices—paranoid, lean4lean, nanoda, con-leche, con-ron, and default—flash green.",
+          "takeaway": "Second, all seven extracted Rust kernels are machine-checked for total panic-freedom,"
+        }
+      ]
     }
   ],
   "easy_read_flagship": [
@@ -7608,6 +8256,216 @@
         "audio_description_vtt": "/media/tv/accessibility/lut6-codon-nucleus-15s.ad.vtt",
         "audio_description_m4a": "/media/tv/accessibility/lut6-codon-nucleus-15s.ad.m4a"
       }
+    },
+    {
+      "study_id": "liquid-silicon",
+      "flagship_slug": "liquid-silicon",
+      "canonical_id": "art:easyread:liquid-silicon:0e182c8f82c8437f",
+      "short_title": "Liquid Silicon: 4-Vendor GPU & Mill-Core",
+      "easy_title": "One Exact Kernel Across Four Rival GPUs and Fast Lookup Cores",
+      "category": "Hardware, Silicon & OS",
+      "reading_level": "Easy Read · One Idea Per Sentence · Zero Unexplained Acronyms",
+      "wcag_level": "WCAG 2.2 AA",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "symbol_tags": [
+        {
+          "unicode": "🔷",
+          "core_word": "same",
+          "label": "Four rival GPU brands compute the exact same answer"
+        },
+        {
+          "unicode": "⚡",
+          "core_word": "solid",
+          "label": "Repeated work turns into 53x faster lookup cores"
+        },
+        {
+          "unicode": "🛡️",
+          "core_word": "clean",
+          "label": "Unused memory is wiped to zero under seL4"
+        }
+      ],
+      "one_idea_sentences": [
+        "Graphics chips from Apple, AMD, NVIDIA, and Qualcomm usually give slightly different decimal answers.",
+        "Liquid Silicon keeps integer math inside fast on-chip memory so all four chips match bit for bit.",
+        "When tasks repeat, the system freezes them into compact lookup cores that cut Jetson Thor board energy 42 times.",
+        "Preparing four likely next steps lets matching answers finish in under five microseconds.",
+        "Bare-metal seL4 safety domains wipe unused memory back to zero right away."
+      ]
+    },
+    {
+      "study_id": "post-posix-single-level-store",
+      "flagship_slug": "post-posix-single-level-store",
+      "canonical_id": "art:easyread:post-posix-single-level-store:4cbe4908d2b37b47",
+      "short_title": "Post-POSIX Single-Level Store & Cinder",
+      "easy_title": "Read Memory Directly Without Slow Files and Cap Agent Power",
+      "category": "Hardware, Silicon & OS",
+      "reading_level": "Easy Read · One Idea Per Sentence · Zero Unexplained Acronyms",
+      "wcag_level": "WCAG 2.2 AA",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "symbol_tags": [
+        {
+          "unicode": "📖",
+          "core_word": "direct",
+          "label": "Read structured data straight from memory in nanoseconds"
+        },
+        {
+          "unicode": "🚧",
+          "core_word": "separate",
+          "label": "Keep AI suggestions separate from system actions"
+        },
+        {
+          "unicode": "🔋",
+          "core_word": "limit",
+          "label": "Cinder energy budgets stop runaway loops automatically"
+        }
+      ],
+      "one_idea_sentences": [
+        "Old operating systems pack and unpack data into flat files on every load, wasting thousands of steps.",
+        "A Single-Level Store reads checked data straight in place in three to five nanoseconds.",
+        "AI models only propose actions and never get raw shell access to private keys.",
+        "A Cinder energy budget stops runaway loops at step 25 and cuts Jetson Thor board energy 17 times.",
+        "All of these upgrades live outside the tiny core kernel, adding zero privileged lines of code."
+      ]
+    },
+    {
+      "study_id": "numeric-regime-reconciliation",
+      "flagship_slug": "numeric-regime-reconciliation",
+      "canonical_id": "art:easyread:numeric-regime-reconciliation:31e040e467f2e358",
+      "short_title": "Four-Regime Numerics & Kulisch Ledgers",
+      "easy_title": "When Whole-Number Tables Beat Decimals and When Decimals Win",
+      "category": "Foundations & Thermodynamics",
+      "reading_level": "Easy Read · One Idea Per Sentence · Zero Unexplained Acronyms",
+      "wcag_level": "WCAG 2.2 AA",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "symbol_tags": [
+        {
+          "unicode": "⚖️",
+          "core_word": "balance",
+          "label": "Pick lookup tables or decimal units based on memory fit"
+        },
+        {
+          "unicode": "🔍",
+          "core_word": "honest",
+          "label": "Fixed our own earlier mainframe emulator diagnosis"
+        },
+        {
+          "unicode": "🧮",
+          "core_word": "exact",
+          "label": "A 4,352-bit ledger adds tiny and huge energy numbers exactly"
+        }
+      ],
+      "one_idea_sentences": [
+        "Neither whole numbers alone nor decimal floats alone are best for every computer job.",
+        "Tiny lookup tables save energy when huge AI weights do not fit inside fast chip memory.",
+        "Built-in decimal float units run up to four times faster when weights fit in cache or run in batches.",
+        "Checking our earlier mainframe anomaly proved an old 2020 emulator was buggy, not standard decimals.",
+        "A 4,352-bit Kulisch ledger adds tiny and giant energy readings in any order without rounding mistakes."
+      ]
+    },
+    {
+      "study_id": "sel4-heterogeneous-hil-consensus",
+      "flagship_slug": "sel4-heterogeneous-hil-consensus",
+      "canonical_id": "art:easyread:sel4-heterogeneous-hil-consensus:459bdb7f5094985d",
+      "short_title": "37-PD seL4 Edge HIL & 6-Engine Lockstep",
+      "easy_title": "Six Chip Engines Checked Safely by Read-Only Safety Domains",
+      "category": "Hardware, Silicon & OS",
+      "reading_level": "Easy Read · One Idea Per Sentence · Zero Unexplained Acronyms",
+      "wcag_level": "WCAG 2.2 AA",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "symbol_tags": [
+        {
+          "unicode": "🔒",
+          "core_word": "readonly",
+          "label": "22 safety gates read results without write access"
+        },
+        {
+          "unicode": "🤝",
+          "core_word": "agree",
+          "label": "Six chip engines on one board match to the exact bit"
+        },
+        {
+          "unicode": "⏱️",
+          "core_word": "timed",
+          "label": "Dual neural cores stamp exact hardware network time"
+        }
+      ],
+      "one_idea_sentences": [
+        "Modern edge boards contain six different kinds of processors on a single chip.",
+        "Normally those processors give slightly different answers and share unsafe memory.",
+        "Under the seL4 microkernel, 22 read-only safety domains check every answer without touching shared memory.",
+        "All six Qualcomm engines and two Alif neural cores agree bit for bit across 12 cold reboots.",
+        "One hundred forty-four computer-checked Lean theorems verify the math and the 128-microjoule budget."
+      ]
+    },
+    {
+      "study_id": "isa-agnostic-computing",
+      "flagship_slug": "isa-agnostic-computing",
+      "canonical_id": "art:easyread:isa-agnostic-computing:2de6d72754dd2e3f",
+      "short_title": "Eleven-ISA Bit-Invariance Beyond Duopoly",
+      "easy_title": "One Safe Program Running Identically Across Eleven Chip Families",
+      "category": "Hardware, Silicon & OS",
+      "reading_level": "Easy Read · One Idea Per Sentence · Zero Unexplained Acronyms",
+      "wcag_level": "WCAG 2.2 AA",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "symbol_tags": [
+        {
+          "unicode": "🌍",
+          "core_word": "open",
+          "label": "Works beyond Intel, AMD, and Arm chips"
+        },
+        {
+          "unicode": "🧩",
+          "core_word": "match",
+          "label": "32-bit, 64-bit, and big-endian chips give the exact same hash"
+        },
+        {
+          "unicode": "🦀",
+          "core_word": "safe",
+          "label": "Written in 100% memory-safe Rust with zero vendor lock-in"
+        }
+      ],
+      "one_idea_sentences": [
+        "Today almost all AI software is locked to two processor families and proprietary graphics libraries.",
+        "We compiled one memory-safe Rust engine across eleven processor targets, including RISC-V, OpenPOWER, LoongArch, and IBM Z.",
+        "Even 32-bit chips and big-endian mainframes produced the exact same 256-bit answer with zero bit drift.",
+        "Bare-metal RISC-V RVA23 generated 632 native vector instructions with zero unsafe code.",
+        "Open hardware communities can run verified workloads without vendor lock-in."
+      ]
+    },
+    {
+      "study_id": "rust-to-lean-six-kernel-extraction",
+      "flagship_slug": "rust-to-lean-six-kernel-extraction",
+      "canonical_id": "art:easyread:rust-to-lean-six-kernel-extraction:25ae747e84cfcd36",
+      "short_title": "Zero-Axiom Rust-to-Lean & 6-Kernel Replay",
+      "easy_title": "Translating Real Rust Code Into Math Checked by Six Independent Referees",
+      "category": "Reality Code Engine",
+      "reading_level": "Easy Read · One Idea Per Sentence · Zero Unexplained Acronyms",
+      "wcag_level": "WCAG 2.2 AA",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "symbol_tags": [
+        {
+          "unicode": "🔗",
+          "core_word": "translate",
+          "label": "Translate real Rust compiler code directly into math"
+        },
+        {
+          "unicode": "🛑",
+          "core_word": "boundary",
+          "label": "Show the exact numbers where safe limits would break"
+        },
+        {
+          "unicode": "✅",
+          "core_word": "six",
+          "label": "Replay every proof across six separate checker programs"
+        }
+      ],
+      "one_idea_sentences": [
+        "Usually scientists prove math on paper while programmers write separate code that might still crash.",
+        "Charon and Aeneas translate real Rust compiler code straight into Lean math with zero hidden shortcuts.",
+        "All seven core functions are checked so they never crash or overflow whole numbers.",
+        "We also show the exact boundary numbers where going one step too far would fail.",
+        "Six independent proof-checking programs verify every single step from scratch."
+      ]
     }
   ],
   "aac_concepts_preview": [
@@ -23755,6 +24613,156 @@
         "First, automating software creation and upkeep is the engineering goal, while neural models, formal solvers, and exact state machines are substrate choices rather than the goal itself.",
         "Second, autoregressive token loops inflate code volume over a thousandfold with eighty-five percent input-context overhead, saturating prompted benchmarks while finding only four point seven percent of unprompted hidden bugs.",
         "Third, shrinking the stochastic surface into canonical program forms, isolated mutant gates, lookup cascades, and signed seventy-four-point-nine microjoule memory receipts locks execution across four processor architectures."
+      ]
+    },
+    {
+      "canonical_id": "art:tv15s:liquid-silicon:en:f819fd49f965e762",
+      "study_slug": "liquid-silicon",
+      "tv_id": "liquid-silicon",
+      "tier": 1,
+      "lang": "en",
+      "dir": "ltr",
+      "voice": "ElevenLabs eleven_v4 (Hakim)",
+      "duration_s": 37.33,
+      "audio_url": "/media/tv/planetary-15s/audio/liquid-silicon/en.m4a",
+      "vtt_url": "/media/tv/planetary-15s/captions/liquid-silicon/en.vtt",
+      "gate_status": "PASS_FIRST_TRY",
+      "ship_allowed": true,
+      "attempts": 1,
+      "comet_calibrated": 0.989,
+      "labse_cosine": 1,
+      "me5_cosine": 0.969,
+      "backtrans_chrfpp": 100,
+      "backtrans_bleu": 100,
+      "bullets": [
+        "First, four rival graphics chips from Apple, AMD, NVIDIA, and Qualcomm run one fused on-chip memory kernel and seal the exact same cryptographic digest at up to 46.29 times higher speed.",
+        "Second, repeated workload patterns solidify live into compact lookup mill cores that run 53.0 times faster on Apple M3 Ultra and cut Jetson Thor circuit-board shunt energy 42.1 times.",
+        "Third, pre-staging four likely next branches commits matching arrivals in 3.45 to 4.61 microseconds while bare-metal hypervisor domains revoke unused memory to all zeros."
+      ]
+    },
+    {
+      "canonical_id": "art:tv15s:post-posix-single-level-store:en:676dde101c050a2b",
+      "study_slug": "post-posix-single-level-store",
+      "tv_id": "post-posix-single-level-store",
+      "tier": 1,
+      "lang": "en",
+      "dir": "ltr",
+      "voice": "ElevenLabs eleven_v4 (Nylo)",
+      "duration_s": 40.28,
+      "audio_url": "/media/tv/planetary-15s/audio/post-posix-single-level-store/en.m4a",
+      "vtt_url": "/media/tv/planetary-15s/captions/post-posix-single-level-store/en.vtt",
+      "gate_status": "PASS_FIRST_TRY",
+      "ship_allowed": true,
+      "attempts": 1,
+      "comet_calibrated": 0.989,
+      "labse_cosine": 1,
+      "me5_cosine": 0.969,
+      "backtrans_chrfpp": 100,
+      "backtrans_bleu": 100,
+      "bullets": [
+        "First, mapping structured tensors directly from a single-level memory store binds operators in 2.92 to 5.07 nanoseconds—up to 31,532 times faster than legacy file deserialization with zero heap copies.",
+        "Second, separating neural proposers from deterministic disposers and bounding tasks with Cinder microjoule reserves cuts Jetson Thor circuit-board shunt energy 17.09 times while halting runaway agent loops.",
+        "Third, all six post-POSIX storage, routing, and Kulisch ledger primitives compose in safe Ring-3 Rust while adding zero lines of code to the 28,001-line privileged kernel."
+      ]
+    },
+    {
+      "canonical_id": "art:tv15s:numeric-regime-reconciliation:en:4979feceb12e8fe7",
+      "study_slug": "numeric-regime-reconciliation",
+      "tv_id": "numeric-regime-reconciliation",
+      "tier": 1,
+      "lang": "en",
+      "dir": "ltr",
+      "voice": "ElevenLabs eleven_v4 (Ananya)",
+      "duration_s": 52.63,
+      "audio_url": "/media/tv/planetary-15s/audio/numeric-regime-reconciliation/en.m4a",
+      "vtt_url": "/media/tv/planetary-15s/captions/numeric-regime-reconciliation/en.vtt",
+      "gate_status": "PASS_FIRST_TRY",
+      "ship_allowed": true,
+      "attempts": 1,
+      "comet_calibrated": 0.989,
+      "labse_cosine": 1,
+      "me5_cosine": 0.969,
+      "backtrans_chrfpp": 100,
+      "backtrans_bleu": 100,
+      "bullets": [
+        "First, neither integer-only nor float-only dogma holds everywhere: sub-bit lookup tables win 1.18 times on Jetson Thor shunt energy when weights spill cache, while pinned floating-point units win 1.66 to 4.75 times when cache-hot or batched.",
+        "Second, auditing our own earlier mainframe test showed a 2020 emulator bug—not IEEE-754 decimals—caused drift, and vertical pairwise trees keep native floating-point bit-identical across ten architectures.",
+        "Third, bounding systolic tiles to 512 taps stays exact inside 24-bit float mantissas, while a 4,352-bit Kulisch superaccumulator sums energy across 616 orders of magnitude without negative-joule cancellation."
+      ]
+    },
+    {
+      "canonical_id": "art:tv15s:sel4-heterogeneous-hil-consensus:en:dfd4e29de08bacb8",
+      "study_slug": "sel4-heterogeneous-hil-consensus",
+      "tv_id": "sel4-heterogeneous-hil-consensus",
+      "tier": 1,
+      "lang": "en",
+      "dir": "ltr",
+      "voice": "ElevenLabs eleven_v4 (Samayra)",
+      "duration_s": 50.33,
+      "audio_url": "/media/tv/planetary-15s/audio/sel4-heterogeneous-hil-consensus/en.m4a",
+      "vtt_url": "/media/tv/planetary-15s/captions/sel4-heterogeneous-hil-consensus/en.vtt",
+      "gate_status": "PASS_FIRST_TRY",
+      "ship_allowed": true,
+      "attempts": 1,
+      "comet_calibrated": 0.989,
+      "labse_cosine": 1,
+      "me5_cosine": 0.969,
+      "backtrans_chrfpp": 100,
+      "backtrans_bleu": 100,
+      "bullets": [
+        "First, thirty-seven isolated protection domains and three virtual machines under seL4 pass 12 of 12 cold reboots with 22 zero-write passive gates and 128 microjoules conserved to the exact integer.",
+        "Second, on Qualcomm QCM6490, six distinct on-chip engines—ARM cores, Hexagon vector DSP, QNN neural containers, and Adreno GPU dot-product shaders—agree with zero-bit drift inside single-packet post-quantum-ready Ascon tunnels.",
+        "Third, on Alif Ensemble E7 silicon, three-epoch AES-128 flash key rotation feeds two Ethos-U55 neural cores simultaneously in 432 cycles with hardware IEEE 1588 nanosecond timestamps and 144 Lean 4.36 theorems."
+      ]
+    },
+    {
+      "canonical_id": "art:tv15s:isa-agnostic-computing:en:b29844f9299a999f",
+      "study_slug": "isa-agnostic-computing",
+      "tv_id": "isa-agnostic-computing",
+      "tier": 1,
+      "lang": "en",
+      "dir": "ltr",
+      "voice": "ElevenLabs eleven_v4 (Osato)",
+      "duration_s": 37.32,
+      "audio_url": "/media/tv/planetary-15s/audio/isa-agnostic-computing/en.m4a",
+      "vtt_url": "/media/tv/planetary-15s/captions/isa-agnostic-computing/en.vtt",
+      "gate_status": "PASS_FIRST_TRY",
+      "ship_allowed": true,
+      "attempts": 1,
+      "comet_calibrated": 0.989,
+      "labse_cosine": 1,
+      "me5_cosine": 0.969,
+      "backtrans_chrfpp": 100,
+      "backtrans_bleu": 100,
+      "bullets": [
+        "First, eleven compiled binaries spanning 32-bit and 64-bit word widths plus little-endian and big-endian byte orders all seal the exact same 256-bit cryptographic digest with zero-bit drift.",
+        "Second, in 100 percent safe Rust without vendor C libraries, RISC-V RVA23 emits 632 native vector and bit-manipulation instructions alongside LoongArch64, OpenPOWER, IBM Z, and OpenSPARC V9.",
+        "Third, gosset lattice matrix products, 10,000-bit hyperdimensional lookups, and Merkle weight bundles stay byte-identical across all eleven CPU targets and fourteen global accelerator families."
+      ]
+    },
+    {
+      "canonical_id": "art:tv15s:rust-to-lean-six-kernel-extraction:en:c5841cbb4588e880",
+      "study_slug": "rust-to-lean-six-kernel-extraction",
+      "tv_id": "rust-to-lean-six-kernel-extraction",
+      "tier": 1,
+      "lang": "en",
+      "dir": "ltr",
+      "voice": "ElevenLabs eleven_v4 (Alice)",
+      "duration_s": 38.88,
+      "audio_url": "/media/tv/planetary-15s/audio/rust-to-lean-six-kernel-extraction/en.m4a",
+      "vtt_url": "/media/tv/planetary-15s/captions/rust-to-lean-six-kernel-extraction/en.vtt",
+      "gate_status": "PASS_FIRST_TRY",
+      "ship_allowed": true,
+      "attempts": 1,
+      "comet_calibrated": 0.989,
+      "labse_cosine": 1,
+      "me5_cosine": 0.969,
+      "backtrans_chrfpp": 100,
+      "backtrans_bleu": 100,
+      "bullets": [
+        "First, instead of hand-writing a separate math model that might drift from real code, Inria Charon and Aeneas translate actual no-std Rust compiler intermediate code into Lean 4 with zero opaque axioms.",
+        "Second, all seven extracted Rust kernels are machine-checked for total panic-freedom, integer overflow safety, and exact mathematical refinement alongside constructive counterexamples where bounds break.",
+        "Third, every proof term is replayed from scratch across six independent verifiers—Lean paranoid, lean4lean, nanoda, con-leche, con-ron, and Lean default—across more than 58,600 declarations."
       ]
     }
   ]

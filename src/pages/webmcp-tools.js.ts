@@ -211,6 +211,78 @@ export const GET: APIRoute = async () => {
       chronicle_url: 'https://blog.openie.dev/verification/',
       hardware_requirements: 'Standard Linux or macOS Rust/Python (optional Linux powercap RAPL)',
       scope: 'Verifies 10,240-bit 5-axis role-orthogonal morphic claim basins (74.90 uJ/distinction Linux RAPL reported_j, 13.30x faster & 12.89x lower reported_j than BM25 + 384-d FP32 at N=2,048, +61.18 sigma joint separability, 128/128 non_arbiter contradiction survival, 37.29x memory compression) and 579 B IETF RFC 9052 COSE_Sign1 scholar-jouledb-ppd/1 cross-repo signatures.'
+    },
+    {
+      id: 'liquid-silicon',
+      title: 'Liquid Silicon Morphism, On-Chip Butterfly Megakernel & Live 33,600-Triplet Solidification (Kit #11)',
+      license: 'Apache-2.0',
+      repo_url: 'https://github.com/openIE-dev/hardware-invariance',
+      runner_url: 'https://research.openie.dev/replication/#liquid-silicon',
+      observatory_url: 'https://research.openie.dev/liquid-silicon/',
+      paper_url: 'https://research.openie.dev/papers/liquid-silicon/',
+      chronicle_url: 'https://blog.openie.dev/posts/liquid-silicon-virtual-foundry-and-eleven-isa-invariance/',
+      hardware_requirements: 'Commodity Linux or macOS Rust toolchain (optional Apple Metal, Vulkan, CUDA, or Cortex-M55)',
+      scope: 'Verifies 256/256 4-vendor bit-exact morphism quorum, 17-to-1 shared-SRAM butterfly megakernel parity (67x latency cut to 40.2 us), 33,600-triplet runtime solidification in 425-777 us, and K=4 zero-scrub seL4 CapDL speculation.'
+    },
+    {
+      id: 'post-posix-sls',
+      title: 'Post-POSIX Zero-Copy Single-Level Store, JouCOW Arena & Cinder Reserve Gate (Kit #12)',
+      license: 'Apache-2.0',
+      repo_url: 'https://research.openie.dev/replication/#post-posix-sls',
+      runner_url: 'https://research.openie.dev/replication/#post-posix-sls',
+      observatory_url: 'https://research.openie.dev/hardware-constellation/',
+      paper_url: 'https://research.openie.dev/papers/post-posix-single-level-store/',
+      chronicle_url: 'https://blog.openie.dev/posts/quad-stack-sel4-hil-kulisch-and-six-kernel-extraction/',
+      hardware_requirements: 'Commodity Linux or macOS Rust toolchain',
+      scope: 'Benchmarks 385 ns zero-copy typed Single-Level Store views against 420,000 ns POSIX JSON pipe deserialization, O(1) JouCOW generation rollback, rwMapCount == 0 passive capability checks, and prospective Cinder reserve refusal.'
+    },
+    {
+      id: 'numeric-regime-r8',
+      title: 'Four-Regime Numeric Discipline, Exact Rational Attention-R8 & 4,352-Bit Kulisch Ledger (Kit #13)',
+      license: 'Apache-2.0',
+      repo_url: 'https://github.com/openIE-dev/hardware-invariance',
+      runner_url: 'https://research.openie.dev/replication/#numeric-regime-r8',
+      observatory_url: 'https://research.openie.dev/hardware-constellation/',
+      paper_url: 'https://research.openie.dev/papers/numeric-regime-reconciliation/',
+      chronicle_url: 'https://blog.openie.dev/posts/liquid-silicon-virtual-foundry-and-eleven-isa-invariance/',
+      hardware_requirements: 'Commodity Linux or macOS Rust toolchain (optional QEMU s390x)',
+      scope: 'Reproduces s390x FMA/NaN canonicalization to 0-bit IEEE 754 parity, M = 4,096 x 4,096 packed-ternary LUT vs FPU cache crossover (2.75x), 14-fabric exact Q16.16 rational Attention-R8, and 4,352-bit Kulisch exact 10^20 + 1 - 10^20 = 1 conservation.'
+    },
+    {
+      id: 'sel4-hil-h62',
+      title: 'Horizon H62 37-PD seL4 Zero-Write HIL Consensus & 336/336 Cold-Reboot Trace Verifier (Kit #14)',
+      license: 'Apache-2.0',
+      repo_url: 'https://research.openie.dev/replication/#sel4-hil-h62',
+      runner_url: 'https://research.openie.dev/replication/#sel4-hil-h62',
+      observatory_url: 'https://research.openie.dev/hardware-constellation/#sel4-hil',
+      paper_url: 'https://research.openie.dev/papers/sel4-heterogeneous-hil-consensus/',
+      chronicle_url: 'https://blog.openie.dev/posts/quad-stack-sel4-hil-kulisch-and-six-kernel-extraction/',
+      hardware_requirements: 'Commodity Linux/macOS verifier (optional Qualcomm QCM6490 & Alif Ensemble DK-E7 boards)',
+      scope: 'Audits CapDL rwMapCount == 0 across all 22 passive MCS gates, 6-engine QCM6490 0-bit lockstep capsules, Alif DK-E7 SE-RTSS AES-128 OSPI0 XIP dual-Ethos-U55 + DWMAC PTP timestamps, and 336/336 cold-reboot quorum/quarantine rounds.'
+    },
+    {
+      id: 'isa-invariance-11',
+      title: 'Eleven-ISA Big/Little-Endian & 32/64-Bit Cryptographic Invariance Matrix (Kit #15)',
+      license: 'Apache-2.0',
+      repo_url: 'https://github.com/openIE-dev/hardware-invariance',
+      runner_url: 'https://research.openie.dev/replication/#isa-invariance-11',
+      observatory_url: 'https://research.openie.dev/hardware-constellation/',
+      paper_url: 'https://research.openie.dev/papers/isa-agnostic-computing/',
+      chronicle_url: 'https://blog.openie.dev/posts/liquid-silicon-virtual-foundry-and-eleven-isa-invariance/',
+      hardware_requirements: 'Linux/macOS Rust cross-targets + QEMU user/system emulators for 11 CPU ISAs',
+      scope: 'Verifies 0-bit BLAKE3 digest identity across x86_64, aarch64, armv7, thumbv7em, thumbv8m.main, riscv64gc, riscv32imac, loongarch64, powerpc64, s390x, and mips64 across all 759 hardware-invariance workspace tests.'
+    },
+    {
+      id: 'rust-lean-six-kernel',
+      title: 'Zero-Axiom Charon/Aeneas Rust-to-Lean Extraction & Bubblewrap Six-Kernel Replay (Kit #16)',
+      license: 'Apache-2.0',
+      repo_url: 'https://github.com/openIE-dev/hardware-invariance',
+      runner_url: 'https://research.openie.dev/replication/#rust-lean-six-kernel',
+      observatory_url: 'https://research.openie.dev/hardware-constellation/#proof-pipeline',
+      paper_url: 'https://research.openie.dev/papers/rust-to-lean-six-kernel-extraction/',
+      chronicle_url: 'https://blog.openie.dev/posts/quad-stack-sel4-hil-kulisch-and-six-kernel-extraction/',
+      hardware_requirements: 'Linux with bubblewrap + Lean 4.36.0 + Charon 0.1.174 + Aeneas + 6 independent kernels',
+      scope: 'Re-runs Charon/Aeneas #![no_std] Rust functional extraction, sat/unsat non-vacuity checks, and 6/6 independent kernel proof replay (Lean C++, lean4lean, nanoda_bin, leanchecker, con-leche, con-ron) across 144 hardware-invariance + Quad-Stack theorems with 0 sorry and 0 axioms.'
     }
   ];
 
@@ -515,12 +587,12 @@ export const GET: APIRoute = async () => {
     {
       name: 'openie_get_blueprint_artifacts',
       title: 'Get Canonical Blueprint v1.0 Coverage, [G0-G12] Source Sheets & WAI1 Envelopes',
-      description: 'Returns the OpenIE Planetary Research Media Blueprint v1.0 (/coverage.json), 32 [G0-G12] checkable source sheets (/sourcesheets/<slug>.json), all 20 Research Radio .wai envelopes + 24 kbps Opus streams, T0/T1/T2/Sign voiced vs captioned vs text coverage, and WCAG 2.2 AA accessibility links. Read-only.',
+      description: 'Returns the OpenIE Planetary Research Media Blueprint v1.0 (/coverage.json), 38 [G0-G12] checkable source sheets (/sourcesheets/<slug>.json), all 23 Research Radio .wai envelopes + 24 kbps Opus streams, T0/T1/T2/Sign voiced vs captioned vs text coverage, and WCAG 2.2 AA accessibility links. Read-only.',
       inputSchema: {
         type: 'object',
         properties: {
           slug: { type: 'string', maxLength: 120, description: 'Optional artifact slug or keyword filter (omit to list all flagship canonical artifacts).' },
-          include_radio_wai: { type: 'boolean', description: 'Include all 20 Research Radio WAI1 binary envelope URLs and BLAKE3 digests (default true).' }
+          include_radio_wai: { type: 'boolean', description: 'Include all 23 Research Radio WAI1 binary envelope URLs and BLAKE3 digests (default true).' }
         },
         additionalProperties: false
       },
@@ -583,13 +655,13 @@ export const GET: APIRoute = async () => {
     },
     {
       name: 'openie_search_chronicle_57',
-      title: 'Search All 61 Era 0 / Era I / Era II OpenIE Chronicle Entries',
-      description: 'Fetches and searches https://blog.openie.dev/live/blog-corpus.json across all 61 Chronicle entries (20 Era 0 whitepapers + 9 Era I founding essays + 32 Era II studies & synthesis entries), returning title, era, canonical URL (https://blog.openie.dev/posts/<slug>/), clean Medium importer URL, energy evidence class, and post-review errata/caveats. Read-only.',
+      title: 'Search All 63 Era 0 / Era I / Era II OpenIE Chronicle Entries',
+      description: 'Fetches and searches https://blog.openie.dev/live/blog-corpus.json across all 63 Chronicle entries (20 Era 0 whitepapers + 9 Era I founding essays + 34 Era II studies & synthesis entries), returning title, era, canonical URL (https://blog.openie.dev/posts/<slug>/), clean Medium importer URL, energy evidence class, and post-review errata/caveats. Read-only.',
       inputSchema: {
         type: 'object',
         properties: {
-          query: { type: 'string', maxLength: 240, description: 'Keyword, slug, metric, or topic to search across all 61 entries (omit or empty string to list entries).' },
-          era: { type: 'string', enum: ['all', 'era0', 'era1', 'era2'], description: 'Optional era filter: era0 (20 whitepapers), era1 (9 founding essays), era2 (32 Nov 2026 studies + synthesis), or all.' },
+          query: { type: 'string', maxLength: 240, description: 'Keyword, slug, metric, or topic to search across all 63 entries (omit or empty string to list entries).' },
+          era: { type: 'string', enum: ['all', 'era0', 'era1', 'era2'], description: 'Optional era filter: era0 (20 whitepapers), era1 (9 founding essays), era2 (34 Nov-Dec 2026 studies + synthesis), or all.' },
           energy_class: { type: 'string', enum: ['all', 'measured_j', 'reported_j', 'est_j', 'unmetered'], description: 'Optional orthogonal energy class filter.' },
           limit: { type: 'integer', minimum: 1, maximum: 64, description: 'Maximum entries to return (default 12).' }
         },
@@ -602,12 +674,12 @@ export const GET: APIRoute = async () => {
     },
     {
       name: 'openie_get_replication_kits',
-      title: 'Get Standalone Apache-2.0 External Replication Kits (10 Kits @ 8a05945) & Ed25519 Key',
-      description: 'Returns all 10 standalone Apache-2.0 external replication kits (replicate/ suites deterministic-null, ai-reads-human, satb-harness plus kits/deterministic-null-suite @ 6a22dee Oct-Nov 2026 6-model SOTA shunt panel, kits/littlebit-joule, kits/waios-mosaic-cascade, kits/spec-fidelity-barrier, kits/standards-bridge + wasm_gate_m3 @ d036b64, and kits/scholar-jouledb-price-per-distinction @ 8a05945), https://research.openie.dev/automation-pipelines/, https://research.openie.dev/living/compiled-agency/, the OpenIE Ed25519 publisher public key (1fa743eb5abeae11d37f11d17c19b2744e3213fa0ba7ae69f624d8a3e5214110), and https://blog.openie.dev/verification/. Read-only.',
+      title: 'Get Standalone Apache-2.0 External Replication Kits (16 Kits) & Ed25519 Key',
+      description: 'Returns all 16 standalone Apache-2.0 external replication kits (including Kits #11-#16 for Liquid Silicon, Post-POSIX Single-Level Stores, Numeric Regime R8 + Kulisch 4,352-Bit Ledgers, Horizon H62 37-PD seL4 HIL Consensus, 11-ISA Invariance, and Charon/Aeneas Six-Kernel Lean 4.36.0 Proof Replay), https://research.openie.dev/liquid-silicon/, https://research.openie.dev/hardware-constellation/, https://research.openie.dev/automation-pipelines/, https://research.openie.dev/living/compiled-agency/, the OpenIE Ed25519 publisher public key (1fa743eb5abeae11d37f11d17c19b2744e3213fa0ba7ae69f624d8a3e5214110), and https://blog.openie.dev/verification/. Read-only.',
       inputSchema: {
         type: 'object',
         properties: {
-          kit_id: { type: 'string', enum: ['all', 'ai-reads-human', 'deterministic-null', 'satb-harness', 'deterministic-null-suite', 'littlebit-joule', 'waios-mosaic-cascade', 'spec-fidelity-barrier', 'standards-bridge', 'scholar-jouledb-price-per-distinction'], description: 'Optional kit filter (default "all").' }
+          kit_id: { type: 'string', enum: ['all', 'ai-reads-human', 'deterministic-null', 'satb-harness', 'deterministic-null-suite', 'littlebit-joule', 'waios-mosaic-cascade', 'spec-fidelity-barrier', 'standards-bridge', 'scholar-jouledb-price-per-distinction', 'liquid-silicon', 'post-posix-sls', 'numeric-regime-r8', 'sel4-hil-h62', 'isa-invariance-11', 'rust-lean-six-kernel'], description: 'Optional kit filter (default "all").' }
         },
         additionalProperties: false
       },

@@ -1,0 +1,22 @@
+---
+import PaperLayout from '../../layouts/PaperLayout.astro';
+import { Content, getHeadings, frontmatter } from '../../content/papers/sel4-heterogeneous-hil-consensus.md';
+
+const headings = getHeadings();
+---
+
+<PaperLayout
+  title={frontmatter.title}
+  deck={frontmatter.deck}
+  status={frontmatter.status}
+  author={frontmatter.author}
+  figuresHref={frontmatter.figures}
+  pdfHref={frontmatter.pdf}
+  description="Hardware-in-the-loop zero-bit consensus under a 37-PD, 3-VM seL4 Microkit hypervisor with 22 zero-write passive gates, six-engine Qualcomm QCM6490 lockstep, encrypted dual-Ethos-U55 XIP, IEEE 1588-2008 Layer-2 precision time, and 103 choice-free Lean 4.36.0 theorems."
+  headings={headings}
+  paperId={frontmatter.id}
+  basePath="/papers/"
+  genre="Research paper: seL4 microkernel isolation, heterogeneous edge SoC consensus, precision time, and post-quantum attestation"
+>
+  <Content />
+</PaperLayout>

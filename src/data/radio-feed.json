@@ -5,7 +5,7 @@
   "site_url": "https://research.openie.dev/radio/",
   "rss_url": "https://research.openie.dev/radio/rss.xml",
   "audio_spec": "44.1 kHz · 128 kbps Stereo AAC (-16 LUFS) · ElevenLabs eleven_v4 Studio Ensemble",
-  "generated_at_utc": "2026-11-30T21:50:00Z",
+  "generated_at_utc": "2026-12-01T16:45:00Z",
   "rotation_epoch_unix": 1763856000,
   "autonomous_cadence": "Every 6 hours (systemd --user openie-research-radio.timer + cron flock)",
   "ai_disclosure": "AI Persona Disclosure: All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists (Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices (with multicultural neural fallback) and grounded strictly in verified Open Interface Engineering artifacts, deterministic pilot receipts, and live open-access literature feeds.",
@@ -244,6 +244,1131 @@
   "total_duration_human": "103:56",
   "episodes": [
     {
+      "id": "ep23-sel4-hil-consensus-and-six-kernel-extraction",
+      "number": 23,
+      "title": "Ep 23 · Zero-Write 37-PD seL4 Edge Consensus & Six-Kernel Rust-to-Lean Replay",
+      "subtitle": "Elena, Sean, Claire, and Tariq audit Horizon H62 (37-PD + 3-VM seL4, 6-engine QCM6490 lockstep, Alif E7 tri-epoch AES-128 + dual Ethos-U55 + IEEE 1588 PTP, 144 Lean theorems) and Horizons H27/H30 (zero-axiom Charon + Aeneas Rust MIR extraction & 6-kernel replay)",
+      "summary": "Elena, Sean, Claire, and Tariq audit OpenIE Studies #36 (/papers/sel4-heterogeneous-hil-consensus/) and #38 (/papers/rust-to-lean-six-kernel-extraction/): how Horizon H62 orchestrates 37 protection domains and 3 Stage-2 virtual machines under seL4 Microkit 2.1.0 (3,831 static CapDL objects, 22 zero-write passive MCS gates, 12/12 cold reboots, 128 uJ Cinder energy conserved) across physical Qualcomm QCM6490 six-engine lockstep (Cortex-A55, Cortex-A78, Hexagon v68 HVX, QNN v2.42 .dlc CPU+HTP, and Adreno 643 SPIR-V 1.6 OpSUDotAccSat via +128 algebraic bias cancellation over 1,397 B 0-hop X25519 + Ascon-AEAD128 UDP) and physical Alif Ensemble E7 tri-epoch SE-RTSS OSPI0 AES-128 XIP key rotation + simultaneous dual Ethos-U55-256 || Ethos-U55-128 7-stage Vela inference (432 HE cycles, 0% CPU fallback) + 9 x 142 B IEEE 1588-2008 hardware PTP frames, crossing Centennial Quad-Stack Theorem #100 (103 Quad-Stack / 144 total Lean 4.36.0 theorems); and how Horizons H27/H30 close the specification-to-MIR gap via Inria Charon + Aeneas zero-axiom extraction of 7 #![no_std] Rust kernels, paired constructive tightness counterexamples, and independent replay across 6 Lean proof checkers.",
+      "studies": [
+        "sel4-heterogeneous-hil-consensus",
+        "rust-to-lean-six-kernel-extraction",
+        "standards-spec-barrier",
+        "rce"
+      ],
+      "topic_tags": [
+        "sel4-heterogeneous-hil-consensus",
+        "qcm6490-six-engine-lockstep",
+        "alif-e7-dual-ethos-u55-ptp",
+        "centennial-lean-theorem-100",
+        "rust-to-lean-six-kernel-extraction",
+        "charon-aeneas-mir",
+        "six-kernel-proof-replay"
+      ],
+      "panel": [
+        "Elena",
+        "Sean",
+        "Tariq",
+        "Claire"
+      ],
+      "panel_profiles": [
+        {
+          "name": "Elena",
+          "group": "host",
+          "title": "Science Journalist · Hispanic/Spanish English",
+          "voice_id": "uR6zbwkKmeecuupKV18k",
+          "fallback_voice": "en-US-AvaMultilingualNeural",
+          "color": "#00D4AA",
+          "pan": [
+            0.98,
+            0.98
+          ]
+        },
+        {
+          "name": "Sean",
+          "group": "skeptic",
+          "title": "Auditor & Skeptic · Irish English",
+          "voice_id": "tRqj2rLkZmeP61CMmIX4",
+          "fallback_voice": "en-IE-ConnorNeural",
+          "color": "#FBBF24",
+          "pan": [
+            1.04,
+            0.9
+          ]
+        },
+        {
+          "name": "Tariq",
+          "group": "specialist",
+          "title": "Telemetry & Physics Specialist · Middle Eastern English",
+          "voice_id": "EzoxNTKsg4JNN7wxAgut",
+          "fallback_voice": "en-GB-ThomasNeural",
+          "color": "#C084FC",
+          "pan": [
+            0.9,
+            1.04
+          ]
+        },
+        {
+          "name": "Claire",
+          "group": "specialist",
+          "title": "Formal Verification & Silicon Architect · British English",
+          "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+          "fallback_voice": "en-GB-SoniaNeural",
+          "color": "#60A5FA",
+          "pan": [
+            0.9,
+            1.04
+          ]
+        }
+      ],
+      "tts_engines": [
+        "eleven_v4"
+      ],
+      "published_utc": "2026-12-01T16:00:00Z",
+      "duration_sec": 655.9,
+      "duration_human": "10:56",
+      "byte_length": 10857814,
+      "opus_url": "/media/radio/opus/ep23-sel4-hil-consensus-and-six-kernel-extraction.opus",
+      "opus_byte_length": 1988699,
+      "audio_url": "/media/radio/ep23-sel4-hil-consensus-and-six-kernel-extraction.m4a",
+      "captions_url": "/media/radio/captions/ep23-sel4-hil-consensus-and-six-kernel-extraction.vtt",
+      "transcript_url": "/media/radio/transcripts/ep23-sel4-hil-consensus-and-six-kernel-extraction.json",
+      "turn_count": 18,
+      "card_count": 8,
+      "ai_disclosure": "AI Persona Disclosure: All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists (Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices (with multicultural neural fallback) and grounded strictly in verified Open Interface Engineering artifacts, deterministic pilot receipts, and live open-access literature feeds.",
+      "commons_citation_url": "https://scholar.askdavidc.ai/?q=ep23-sel4-hil-consensus-and-six-kernel-extraction",
+      "canonical_id": "art:radio:ep23-sel4-hil-consensus-and-six-kernel-extraction:d4153c5c8560dbcf",
+      "wai_envelope_url": "/media/radio/wai/ep23-sel4-hil-consensus-and-six-kernel-extraction.wai",
+      "wai_content_blake3": "d0944076a1adf7549351e5423632cc227e66d91d8c185cfd708369a91601bc18",
+      "wai_sha256": "7280c4a0c32b37625e1083666f0297272f2535e106b6b5cc8ff7ef5484bf7807",
+      "wai_byte_length": 8219,
+      "turns": [
+        {
+          "turn_index": 0,
+          "speaker": "Elena",
+          "role": "Science Journalist · Hispanic/Spanish English",
+          "group": "host",
+          "color": "#00D4AA",
+          "start_sec": 1.87,
+          "end_sec": 34.185,
+          "text": "Welcome to Episode twenty-three of OpenIE Research Radio! I am Elena, joined by Sean—our Irish verification skeptic—Claire on formal verification and seL4 capability architecture, and Tariq on embedded silicon and precision timing. Today we close the loop from physical edge microcontrollers and 37-domain hypervisors all the way up to mechanical Rust-to-Lean compiler extraction and six-kernel proof replay in Studies thirty-six and thirty-eight! Sean, set the stakes for us."
+        },
+        {
+          "turn_index": 1,
+          "speaker": "Sean",
+          "role": "Auditor & Skeptic · Irish English",
+          "group": "skeptic",
+          "color": "#FBBF24",
+          "start_sec": 34.445,
+          "end_sec": 67.745,
+          "text": "Gladly, Elena! Anyone can claim 'high assurance' on a slide deck, but two hard questions always trip up real cyber-physical systems. First, on heterogeneous edge chips where CPUs, DSPs, GPUs, and neural accelerators share a board, how do you verify consensus without letting a buggy monitor corrupt shared memory—or stalling over fragmented Wi-Fi packets? Second, when you wave Lean theorems around, how do we know your Lean file matches the actual Rust code that compiles, rather than a hand-tidied toy model?"
+        },
+        {
+          "turn_index": 2,
+          "speaker": "Tariq",
+          "role": "Telemetry & Physics Specialist · Middle Eastern English",
+          "group": "specialist",
+          "color": "#C084FC",
+          "start_sec": 68.105,
+          "end_sec": 109.626,
+          "text": "Let us tackle physical edge consensus first in Study thirty-six—Horizon H62! Under seL4 Microkit 2.1.0, our system manifest statically allocates 3,831 CapDL capability objects across 37 protection domains and three Stage-2 virtual machines, passing 12 out of 12 cold reboots and 336 out of 336 consensus rounds. Twenty-two of those protection domains are passive MCS verification gates configured with perms equals read-only: zero writable shared memory mappings, so the referees contribute zero microjoules of arena mutation overhead and physically cannot corrupt state!"
+        },
+        {
+          "turn_index": 3,
+          "speaker": "Sean",
+          "role": "Auditor & Skeptic · Irish English",
+          "group": "skeptic",
+          "color": "#FBBF24",
+          "start_sec": 109.886,
+          "end_sec": 142.494,
+          "text": "Now look inside the Qualcomm QCM6490 SoC on Particle Tachyon, Tariq! You run Cortex-A55, Cortex-A78, Hexagon v68 HVX 128-byte vectors, a persistent QAIRT v2.42 dot-dlc neural container across QNN CPU and HTP backends, AND an Adreno 643 Vulkan compute shader. Adreno's hardware dot instruction multiplies signed weights by unsigned activations—how did all six engines hit zero-bit drift?"
+        },
+        {
+          "turn_index": 4,
+          "speaker": "Claire",
+          "role": "Formal Verification & Silicon Architect · British English",
+          "group": "specialist",
+          "color": "#60A5FA",
+          "start_sec": 142.854,
+          "end_sec": 199.51,
+          "text": "That is Centennial Quad-Stack Theorem number 100 in Lean 4.36! Adreno 643 lowers SPIR-V 1.6 opcode 4455—OpSUDotAccSat—into a native four-way signed-weight by unsigned-activation dot-accumulate instruction in 131.8 microseconds. Given signed Stage-5 activations a_k in minus 128 to plus 127, we shift u_k equals a_k plus 128 into 0 to 255 and initialize the integer accumulator minus 128 times the four-weight sum. Algebraically over integers, those two bias terms cancel to the exact bit—so all six QCM6490 engines lock onto WAIOSDOT 0x83e67ea5 with qflags equals 0xFFFF at two watts on the USB-C PMIC!"
+        },
+        {
+          "turn_index": 5,
+          "speaker": "Tariq",
+          "role": "Telemetry & Physics Specialist · Middle Eastern English",
+          "group": "specialist",
+          "color": "#C084FC",
+          "start_sec": 199.87,
+          "end_sec": 237.731,
+          "text": "And look at how those five 128-byte capsules cross the network: we rotate to an Epoch-3 X25519 key paired with NIST SP 800-232 Ascon-AEAD128, keeping the entire authenticated UDP datagram at 1,397 bytes—strictly below the 1,472-byte IPv4 Wi-Fi MTU! Across all five fleet initiators and live seL4 hardware-in-the-loop at 89.3 milliseconds round-trip, rx_ttl arrives at 64 with zero relay hops and zero IP fragmentation stalls!"
+        },
+        {
+          "turn_index": 6,
+          "speaker": "Elena",
+          "role": "Science Journalist · Hispanic/Spanish English",
+          "group": "host",
+          "color": "#00D4AA",
+          "start_sec": 238.091,
+          "end_sec": 254.961,
+          "text": "Now take us across the raw Layer-2 Ethernet bridge to the physical Alif Ensemble E7 microcontroller board! Tariq, what happens across OSPI0 flash, the two Ethos-U55 neural processing units, and IEEE 1588 precision time?"
+        },
+        {
+          "turn_index": 7,
+          "speaker": "Tariq",
+          "role": "Telemetry & Physics Specialist · Middle Eastern English",
+          "group": "specialist",
+          "color": "#C084FC",
+          "start_sec": 255.321,
+          "end_sec": 307.51,
+          "text": "On physical Alif Ensemble E7 Rev B4 silicon, the M55 high-performance core negotiates with the SE-RTSS secure enclave over MHU0 to rotate three distinct 128-bit hardware AES keys across OSPI0 execute-in-place flash slots! Then it fires both neural accelerators—Ethos-U55-256 on SRAM0 and Ethos-U55-128 on SRAM1—concurrently in parallel, completing in 432 high-efficiency cycles and executing all seven Arm Vela stages across 22 operators with zero percent CPU fallback! Simultaneously, the Synopsys DWMAC controller captures 282 hardware IEEE 1588-2008 nanosecond TX timestamps across nine 142-byte Layer-2 frames!"
+        },
+        {
+          "turn_index": 8,
+          "speaker": "Sean",
+          "role": "Auditor & Skeptic · Irish English",
+          "group": "skeptic",
+          "color": "#FBBF24",
+          "start_sec": 307.77,
+          "end_sec": 330.803,
+          "text": "Let me check one subtle detail in Horizon H62 before we jump to Study thirty-eight: in Slot N fixed-point closure, you report Q8 distance equals zero while Q12 sub-distance equals 512. Why keep Q12 non-zero—and do you ever mix the QCM6490 2-watt PMIC reading with the 128-microjoule seL4 Cinder ledger?"
+        },
+        {
+          "turn_index": 9,
+          "speaker": "Claire",
+          "role": "Formal Verification & Silicon Architect · British English",
+          "group": "specialist",
+          "color": "#60A5FA",
+          "start_sec": 331.163,
+          "end_sec": 360.85,
+          "text": "Never mixed! QCM6490 USB-C PMIC milliwatts and seL4 Cinder microjoules—112 plus 11 plus 1 plus 4 equals 128 microjoules across the 37 domains—live on strictly separate rows. And keeping Q12 sub-distance at 512 while coarse Q8 drift closes to zero means consensus gates agree on the observable lattice without erasing fine-grain provenance digests needed for O(1) epoch rollback!"
+        },
+        {
+          "turn_index": 10,
+          "speaker": "Elena",
+          "role": "Science Journalist · Hispanic/Spanish English",
+          "group": "host",
+          "color": "#00D4AA",
+          "start_sec": 361.21,
+          "end_sec": 384.055,
+          "text": "Now Sean's second big question brings us straight into Study thirty-eight: Closing the Specification-to-Binary Trust Gap! Claire, Horizon H62 reached 103 Quad-Stack and 144 total choice-free Lean 4.36 theorems—how do Horizons H27 and H30 guarantee our Lean theorems aren't disconnected from actual Rust compiler code?"
+        },
+        {
+          "turn_index": 11,
+          "speaker": "Claire",
+          "role": "Formal Verification & Silicon Architect · British English",
+          "group": "specialist",
+          "color": "#60A5FA",
+          "start_sec": 384.415,
+          "end_sec": 417.972,
+          "text": "By taking hand-translation out of the loop! Using Inria's Charon and Aeneas toolchain—release nightly-2026.11.23—we extract the rustc mid-level intermediate representation, or MIR, of seven production no-std Rust functions directly into 5,598 bytes of pure functional Lean 4 in WaiosRingsVerify_Aeneas dot lean, SHA-256 ee3c1d52, with zero opaque external axioms, zero sorry, zero ofReduceBool, and zero trustCompiler!"
+        },
+        {
+          "turn_index": 12,
+          "speaker": "Sean",
+          "role": "Auditor & Skeptic · Irish English",
+          "group": "skeptic",
+          "color": "#FBBF24",
+          "start_sec": 418.232,
+          "end_sec": 426.77,
+          "text": "Give me a concrete example where Rust MIR catches a bug that a naive paper proof would miss—and how do you prove your preconditions aren't accidentally vacuous?"
+        },
+        {
+          "turn_index": 13,
+          "speaker": "Claire",
+          "role": "Formal Verification & Silicon Architect · British English",
+          "group": "specialist",
+          "color": "#60A5FA",
+          "start_sec": 427.13,
+          "end_sec": 501.963,
+          "text": "Look at Refinement Theorem 2: dsp48e2_pack_and_extract_dual_i8! Packing two signed INT8 weights into one 48-bit Xilinx DSP48E2 accumulator uses a borrow-compensated plus-131,072 shift followed by Rust's signed truncating remainder and division at 262,144—which behaves differently on negative dividends than Euclidean math modulo! Aeneas exposes every single i32 cast and signed tmod branch, and we prove zero panic, zero overflow, and zero inter-lane crosstalk across minus 127 to plus 127. Then, to rule out vacuity, we prove constructive failure witnesses right on the cliff edge: a ninth DSP48E2 tap hits minus 145,161 and corrupts the upper lane, 2 to the 24 plus 1 equals 16,777,217 rounds in binary32, and plus-or-minus 1,890,071,541 breaks single-fault 6-channel RRNS uniqueness!"
+        },
+        {
+          "turn_index": 14,
+          "speaker": "Tariq",
+          "role": "Telemetry & Physics Specialist · Middle Eastern English",
+          "group": "specialist",
+          "color": "#C084FC",
+          "start_sec": 502.323,
+          "end_sec": 542.699,
+          "text": "And finally, what if Lean's own default kernel had an implementation bug? We export the complete declaration environment—over 58,647 declarations—and replay every proof from scratch across six independent verifiers inside networkless sandboxes: Lean 4.36 paranoid, lean4lean written in Lean, nanoda written in Rust with sorryAx barred, con-leche verified, con-ron verified, and Lean default! Meanwhile, what sits below Rust MIR—LLVM machine-code emission—is explicitly disclosed as outside Aeneas and empirically cross-checked by our eleven-ISA binary gauntlet, with formal proof energy strictly labeled unmetered!"
+        },
+        {
+          "turn_index": 15,
+          "speaker": "Sean",
+          "role": "Auditor & Skeptic · Irish English",
+          "group": "skeptic",
+          "color": "#FBBF24",
+          "start_sec": 542.959,
+          "end_sec": 559.585,
+          "text": "Before we sign off, Claire—walk me through the other five extracted Rust functions in WaiosRingsVerify_Spec dot lean besides Kulisch K-at-most-512 and DSP48E2 dual-INT8 packing! Were any of them hiding tricky integer boundary conditions?"
+        },
+        {
+          "turn_index": 16,
+          "speaker": "Claire",
+          "role": "Formal Verification & Silicon Architect · British English",
+          "group": "specialist",
+          "color": "#60A5FA",
+          "start_sec": 559.945,
+          "end_sec": 614.718,
+          "text": "Every single one had concrete machine-integer obligations! Function three, rrns_encode_6, encodes any 32-bit unsigned integer across six pairwise-coprime byte moduli—251, 253, 255, 256, 241, and 247—while function four, rrns_hamming_dist_6, proves zero u8 overflow up to distance 6 and exact metric identity. Function five, fwht2_butterfly_pair, proves i32 overflow-freedom on minus one million to plus one million with exact Sylvester energy scaling, function six proves Antisym40 ternary mirror involution summing to 80 without u8 underflow, and function seven proves soundness and completeness of the waiOS cryptographic authority gate!"
+        },
+        {
+          "turn_index": 17,
+          "speaker": "Elena",
+          "role": "Science Journalist · Hispanic/Spanish English",
+          "group": "host",
+          "color": "#00D4AA",
+          "start_sec": 615.078,
+          "end_sec": 653.797,
+          "text": "Thirty-seven seL4 domains with twenty-two read-only consensus gates, six-engine QCM6490 lockstep, tri-epoch encrypted dual Ethos-U55 NPUs with hardware IEEE 1588 precision time, zero-axiom Rust MIR extraction via Charon and Aeneas, constructive boundary counterexamples, and six-kernel independent replay! Explore Studies thirty-six and thirty-eight, check every G0-to-G12 source sheet, and grab this episode's signed WAI1 envelope at research.openie.dev/radio under Signed Provenance, Self-Checked!"
+        }
+      ],
+      "cards": [
+        {
+          "id": "ep23-sel4-hil-consensus-and-six-kernel-extraction-card-00-0",
+          "at_sec": 2.67,
+          "end_sec": 34.185,
+          "turn_index": 0,
+          "speaker": "Elena",
+          "kind": "study",
+          "badge": "STUDIES #36 & #38",
+          "title": "37-PD seL4 Edge HIL + Zero-Axiom Rust-to-Lean 6-Kernel",
+          "detail": "6-engine QCM6490 + dual Ethos-U55 PTP consensus under seL4 meets Charon+Aeneas Rust MIR extraction & 6-checker replay.",
+          "href": "/papers/sel4-heterogeneous-hil-consensus/"
+        },
+        {
+          "id": "ep23-sel4-hil-consensus-and-six-kernel-extraction-card-02-0",
+          "at_sec": 68.905,
+          "end_sec": 109.626,
+          "turn_index": 2,
+          "speaker": "Tariq",
+          "kind": "receipt",
+          "badge": "37-PD seL4 HIL",
+          "title": "12/12 Cold Reboots · 22 Zero-Write Gates · 128 µJ Conserved",
+          "detail": "3,831 static CapDL objects, 46.2 us MCS microkit_ppcall, and 112 + 11 + 1 + 4 = 128 uJ exact Cinder conservation.",
+          "href": "/papers/sel4-heterogeneous-hil-consensus/#sel4-topology"
+        },
+        {
+          "id": "ep23-sel4-hil-consensus-and-six-kernel-extraction-card-04-0",
+          "at_sec": 143.654,
+          "end_sec": 199.51,
+          "turn_index": 4,
+          "speaker": "Claire",
+          "kind": "receipt",
+          "badge": "THEOREM #100",
+          "title": "6-Engine QCM6490 Lockstep via OpSUDotAccSat +128 Bias Cancel",
+          "detail": "Cortex-A55 + A78 + Hexagon HVX + QNN v2.42 .dlc + Adreno 643 (131.8 us) converge with 0-bit drift inside 1,397 B X25519-Ascon UDP.",
+          "href": "/papers/sel4-heterogeneous-hil-consensus/#qcm6490"
+        },
+        {
+          "id": "ep23-sel4-hil-consensus-and-six-kernel-extraction-card-07-0",
+          "at_sec": 256.121,
+          "end_sec": 307.51,
+          "turn_index": 7,
+          "speaker": "Tariq",
+          "kind": "receipt",
+          "badge": "DUAL ETHOS-U55",
+          "title": "Alif DK-E7 Tri-Epoch OSPI0 AES-128 + Concurrent NPU + PTP",
+          "detail": "U55-256 || U55-128 parallel (432 cyc, 22 Vela ops, 0% CPU fallback) + Synopsys DWMAC IEEE 1588 PTP (dt = 155,560 ns).",
+          "href": "/papers/sel4-heterogeneous-hil-consensus/#alif-e7"
+        },
+        {
+          "id": "ep23-sel4-hil-consensus-and-six-kernel-extraction-card-08-0",
+          "at_sec": 308.57,
+          "end_sec": 330.803,
+          "turn_index": 8,
+          "speaker": "Sean",
+          "kind": "falsifier",
+          "badge": "Q8 VS Q12 SCOPE",
+          "title": "Coarse Q8 Consensus (0) vs Fine Q12 Rollback Provenance (512)",
+          "detail": "Slot N rounds mode k=7 to reach Q8 agreement while preserving distinct Q12 CRCs for O(1) rollback; PMIC and Cinder uJ stay separate.",
+          "href": "/papers/sel4-heterogeneous-hil-consensus/#slot-n"
+        },
+        {
+          "id": "ep23-sel4-hil-consensus-and-six-kernel-extraction-card-11-0",
+          "at_sec": 385.215,
+          "end_sec": 417.972,
+          "turn_index": 11,
+          "speaker": "Claire",
+          "kind": "study",
+          "badge": "CHARON + AENEAS",
+          "title": "Zero-Axiom Rust MIR Extraction (/papers/rust-to-lean-six-kernel-extraction/)",
+          "detail": "7 #![no_std] Rust functions mechanically lowered to 5,598 B Lean 4.36 (SHA-256 ee3c1d52...) with 0 opaque axioms & 0 sorry.",
+          "href": "/papers/rust-to-lean-six-kernel-extraction/"
+        },
+        {
+          "id": "ep23-sel4-hil-consensus-and-six-kernel-extraction-card-12-0",
+          "at_sec": 419.032,
+          "end_sec": 426.77,
+          "turn_index": 12,
+          "speaker": "Sean",
+          "kind": "falsifier",
+          "badge": "TIGHTNESS PROOFS",
+          "title": "Non-Vacuity via Constructive Failure Witnesses",
+          "detail": "Proves 2^24+1=16,777,217 rounds in binary32, 9-tap DSP48E2 overflows -131,072 at -145,161, and +-1,890,071,541 breaks RRNS radius 1.",
+          "href": "/papers/rust-to-lean-six-kernel-extraction/#tightness"
+        },
+        {
+          "id": "ep23-sel4-hil-consensus-and-six-kernel-extraction-card-14-0",
+          "at_sec": 503.123,
+          "end_sec": 542.699,
+          "turn_index": 14,
+          "speaker": "Tariq",
+          "kind": "receipt",
+          "badge": "6/6 KERNELS PASS",
+          "title": "Six-Kernel Replay Across 58,647+ Declarations (Unmetered)",
+          "detail": "Lean 4.36 paranoid, lean4lean, nanoda, con-leche --verified, con-ron --verified, and Lean default; LLVM backend boundary disclosed.",
+          "href": "/sourcesheets/rust-to-lean-six-kernel-extraction/"
+        }
+      ]
+    },
+    {
+      "id": "ep22-numeric-reconciliation-and-eleven-isa-invariance",
+      "number": 22,
+      "title": "Ep 22 · Four-Regime Numerics, Kulisch Ledgers & Eleven-ISA Bit-Invariance",
+      "subtitle": "Mei, Liam, Rohan, and Kwame audit the Horizon H33 qemu-s390x self-correction, LUT6 vs f32 cache crossover, K<=512 systolic exactness, 4,352-bit Kulisch superaccumulators, and 11-architecture bit-invariance (BLAKE3 840d67d0...) across {32b,64b}×{LSB,MSB}",
+      "summary": "Mei, Liam, Rohan, and Kwame audit OpenIE Studies #35 (/papers/numeric-regime-reconciliation/) and #37 (/papers/isa-agnostic-computing/): why both anti-float and pro-float dogmas fail on physical silicon; publicly self-correcting the Horizon H32 s390x f32 cosine anomaly as a legacy 2020 qemu-s390x 5.1.0 TCG vector-emulation bug while 10/10 compliant architectures matched 0.9999399566476458 to 0 ULP; measuring the physical cache-residency crossover where 15.1 KB Block64 LUT6 beats 1.05 MB f32 by 1.18x on Jetson Thor TI INA238 shunts (measured_j) at Batch=1 L2 spill, whereas vertically vectorized PinnedPairwiseF32 (BLAKE3 1407af32..., H_proc=0) beats CPU LUT6 by 1.66x-4.75x when cache-hot or at Batch=64; proving K<=512 (8,258,048 < 2^24) systolic binary32 exactness and wiring Ulf Kulisch's 4,352-bit [u64; 68] exact binary64 superaccumulator into JouleDB ledgers to prevent -1.0 J cancellation; and verifying 0-bit BLAKE3 840d67d0... invariance across 11 compiled ELF/Mach-O targets spanning {32-bit, 64-bit} x {little-endian, big-endian} including bare-metal RISC-V RVA23 (632 RVV 1.0/Zbb ops), LoongArch64, OpenPOWER LE/BE, IBM Z s390x, and OpenSPARC V9.",
+      "studies": [
+        "numeric-regime-reconciliation",
+        "isa-agnostic-computing",
+        "lut-adapt",
+        "satb-harness"
+      ],
+      "topic_tags": [
+        "numeric-regime-reconciliation",
+        "kulisch-4352-bit-superaccumulator",
+        "qemu-s390x-self-correction",
+        "systolic-tile-k512-exactness",
+        "isa-agnostic-computing",
+        "eleven-isa-gauntlet",
+        "riscv-rva23-rvv1"
+      ],
+      "panel": [
+        "Mei",
+        "Liam",
+        "Rohan",
+        "Kwame"
+      ],
+      "panel_profiles": [
+        {
+          "name": "Mei",
+          "group": "host",
+          "title": "Tech & Physics Host · East/SE Asian English",
+          "voice_id": "7o3vIXfwm98KKuNfGmuY",
+          "fallback_voice": "en-SG-LunaNeural",
+          "color": "#38BDF8",
+          "pan": [
+            0.98,
+            0.98
+          ]
+        },
+        {
+          "name": "Liam",
+          "group": "skeptic",
+          "title": "Energetic Foil · Australian English",
+          "voice_id": "IKne3meq5aSn9XLyUdCD",
+          "fallback_voice": "en-AU-WilliamNeural",
+          "color": "#FB923C",
+          "pan": [
+            1.04,
+            0.9
+          ]
+        },
+        {
+          "name": "Rohan",
+          "group": "specialist",
+          "title": "Hardware & Compiler Specialist · South Asian English",
+          "voice_id": "QtQiNi8LdZTzSJzhCvXT",
+          "fallback_voice": "en-IN-PrabhatNeural",
+          "color": "#818CF8",
+          "pan": [
+            0.9,
+            1.04
+          ]
+        },
+        {
+          "name": "Kwame",
+          "group": "specialist",
+          "title": "Distributed Systems Engineer · Nigerian English",
+          "voice_id": "PFnEp0d5QKq6baWI3azv",
+          "fallback_voice": "en-NG-AbeoNeural",
+          "color": "#A78BFA",
+          "pan": [
+            0.9,
+            1.04
+          ]
+        }
+      ],
+      "tts_engines": [
+        "eleven_v4"
+      ],
+      "published_utc": "2026-12-01T15:00:00Z",
+      "duration_sec": 640,
+      "duration_human": "10:40",
+      "byte_length": 10585859,
+      "opus_url": "/media/radio/opus/ep22-numeric-reconciliation-and-eleven-isa-invariance.opus",
+      "opus_byte_length": 1952862,
+      "audio_url": "/media/radio/ep22-numeric-reconciliation-and-eleven-isa-invariance.m4a",
+      "captions_url": "/media/radio/captions/ep22-numeric-reconciliation-and-eleven-isa-invariance.vtt",
+      "transcript_url": "/media/radio/transcripts/ep22-numeric-reconciliation-and-eleven-isa-invariance.json",
+      "turn_count": 18,
+      "card_count": 7,
+      "ai_disclosure": "AI Persona Disclosure: All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists (Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices (with multicultural neural fallback) and grounded strictly in verified Open Interface Engineering artifacts, deterministic pilot receipts, and live open-access literature feeds.",
+      "commons_citation_url": "https://scholar.askdavidc.ai/?q=ep22-numeric-reconciliation-and-eleven-isa-invariance",
+      "canonical_id": "art:radio:ep22-numeric-reconciliation-and-eleven-isa-invariance:6778e7e78f537070",
+      "wai_envelope_url": "/media/radio/wai/ep22-numeric-reconciliation-and-eleven-isa-invariance.wai",
+      "wai_content_blake3": "e322bf1ad4548a676758a5ae6fe8f5c6a667ead4fabab1cd18e0ff894b581084",
+      "wai_sha256": "f5c6eed7ae6003ff51a82ec98c18c5c8e56edbe187c571788272bdda2413580a",
+      "wai_byte_length": 7768,
+      "turns": [
+        {
+          "turn_index": 0,
+          "speaker": "Mei",
+          "role": "Tech & Physics Host · East/SE Asian English",
+          "group": "host",
+          "color": "#38BDF8",
+          "start_sec": 1.87,
+          "end_sec": 34.578,
+          "text": "Welcome to Episode twenty-two of OpenIE Research Radio! I am Mei, and around our studio table today are Liam—ready as always to challenge any overbroad claim—Rohan on hardware multipliers and numerical analysis, and Kwame on multi-architecture systems. We are pairing Studies thirty-five and thirty-seven: Where Anti-Float and Pro-Float Dogmas Fail, and Eleven-Architecture Bit-Invariance Beyond the x86 and Arm Duopoly. Liam, you wanted to start with a public self-correction!"
+        },
+        {
+          "turn_index": 1,
+          "speaker": "Liam",
+          "role": "Energetic Foil · Australian English",
+          "group": "skeptic",
+          "color": "#FB923C",
+          "start_sec": 34.838,
+          "end_sec": 64.749,
+          "text": "I love when a research group audits itself before anyone else has to! Back in Horizon H32, when you ran cosine similarity across eleven processor targets, IBM Z s390x returned 3.76 times ten to the minus six in 32-bit floating-point while your Q24 integer ring matched everywhere. At first glance it looked tempting to blame IEEE-754 floating-point non-determinism—yet in Study thirty-five you retract that diagnosis completely. Rohan, what actually happened?"
+        },
+        {
+          "turn_index": 2,
+          "speaker": "Rohan",
+          "role": "Hardware & Compiler Specialist · South Asian English",
+          "group": "specialist",
+          "color": "#818CF8",
+          "start_sec": 65.109,
+          "end_sec": 125.649,
+          "text": "Inspecting the container toolchain solved the mystery right away, Liam! That s390x runner was executing inside a 2020 qemu-s390x version 5.1.0 emulator paired with gcc 5.4, whose legacy TCG vector translator aliased s390x z/Vector float lanes! Real IBM Z z15 through z17 mainframes implement strict IEEE-754 binary32 and binary64 in silicon—and on all ten compliant targets spanning x86, Arm, RISC-V, LoongArch, OpenPOWER big- and little-endian, and SPARC V9, sequential Rust f32 produced the exact same sixteen-digit number: 0.9999399566476458, zero ULP drift!"
+        },
+        {
+          "turn_index": 3,
+          "speaker": "Mei",
+          "role": "Tech & Physics Host · East/SE Asian English",
+          "group": "host",
+          "color": "#38BDF8",
+          "start_sec": 126.009,
+          "end_sec": 140.285,
+          "text": "That leads directly to the bigger engineering question in Study thirty-five: if integer rings eliminate unpinned SIMD reduction drift, why not throw floating-point away everywhere—or conversely, why not use floating-point everywhere?"
+        },
+        {
+          "turn_index": 4,
+          "speaker": "Rohan",
+          "role": "Hardware & Compiler Specialist · South Asian English",
+          "group": "specialist",
+          "color": "#818CF8",
+          "start_sec": 140.645,
+          "end_sec": 192.87,
+          "text": "Because silicon physics punishes both extremes! Fixed-point Q24 has a constant absolute resolution of 5.96 times ten to the minus eight. When we fed 256 realistic small Transformer gradients into AdamW second-moment updates around ten to the minus fifteen, Q24 flushed 256 out of 256 coordinates straight to zero! Plus, a 64-by-64 integer multiplier requires 4,096 partial-product bit gates, whereas a 24-bit binary32 mantissa multiplier needs just 576 gates—seven point one times smaller—while an 8-bit exponent adder spans decades of scale!"
+        },
+        {
+          "turn_index": 5,
+          "speaker": "Liam",
+          "role": "Energetic Foil · Australian English",
+          "group": "skeptic",
+          "color": "#FB923C",
+          "start_sec": 193.13,
+          "end_sec": 204.344,
+          "text": "Aha—so if hardware floating-point units are 7.1 times smaller in multiplier gates, doesn't that falsify any claim that CPU LUT6 lookup tables always beat 32-bit floats?"
+        },
+        {
+          "turn_index": 6,
+          "speaker": "Rohan",
+          "role": "Hardware & Compiler Specialist · South Asian English",
+          "group": "specialist",
+          "color": "#818CF8",
+          "start_sec": 204.704,
+          "end_sec": 277.969,
+          "text": "Yes, and we measured that exact crossover on physical hardware! A 256-by-1024 projection takes 1.05 megabytes in f32 versus 15.1 kilobytes in Block64 LUT6. On NVIDIA Jetson AGX Thor—where each core has 1 megabyte of L2 cache—1.05 megabytes spills L2 at Batch equals 1, so LUT6 wins by 1.22 times in latency and 1.18 times in physical TI INA238 shunt joules! Flip to Batch equals 64 where weights amortize across tokens, or run cache-hot inside Apple M3 Ultra's 32-megabyte L2 or Zen 5's 32-megabyte L3, and our vertically vectorized PinnedPairwiseF32 beats CPU LUT6 by 1.66 to 4.75 times in speed and 1.64 to 4.65 times in joules—while sealing zero-bit cross-ISA digest 1407af32!"
+        },
+        {
+          "turn_index": 7,
+          "speaker": "Kwame",
+          "role": "Distributed Systems Engineer · Nigerian English",
+          "group": "specialist",
+          "color": "#A78BFA",
+          "start_sec": 278.329,
+          "end_sec": 313.589,
+          "text": "Notice how PinnedPairwiseF32 stays bit-identical across NEON and AVX-512 without sacrificing SIMD speed: instead of vectorizing horizontally along the reduction axis k—which changes parenthesization between 4-lane and 16-lane vectors—Ring R8 fixes a canonical balanced binary tree along k and vectorizes vertically across eight batch tokens! And inside systolic tiles where K is at most 512, signed INT8 dot products stay bounded by 8,258,048—strictly below two to the twenty-four—so binary32 accumulation is mathematically exact with zero rounding!"
+        },
+        {
+          "turn_index": 8,
+          "speaker": "Mei",
+          "role": "Tech & Physics Host · East/SE Asian English",
+          "group": "host",
+          "color": "#38BDF8",
+          "start_sec": 313.949,
+          "end_sec": 326.234,
+          "text": "And what about Regime Four—summing energy receipts across distributed nodes in JouleDB? Rohan, tell us how naive 64-bit floats managed to hallucinate negative physical energy!"
+        },
+        {
+          "turn_index": 9,
+          "speaker": "Rohan",
+          "role": "Hardware & Compiler Specialist · South Asian English",
+          "group": "specialist",
+          "color": "#818CF8",
+          "start_sec": 326.594,
+          "end_sec": 387.546,
+          "text": "Take five numbers: plus ten to the 120, plus one, plus 2.87 times ten to the minus 21 joules, minus ten to the 120, and minus one. Fixed-point Q24 overflows and returns the wrong sign; naive left-to-right f64 absorbs the middle terms into ten to the 120, cancels back to zero, and adds minus one—hallucinating negative one joule of physical energy! Because every finite IEEE-754 f64 is an exact integer times a power of two, Ulf Kulisch's 68-word, 4,352-bit superaccumulator—just 544 bytes, eight and a half L1 cache lines—accumulates every product and sum with zero intermediate rounding, making multi-node JouleDB ledgers 100 percent associative!"
+        },
+        {
+          "turn_index": 10,
+          "speaker": "Mei",
+          "role": "Tech & Physics Host · East/SE Asian English",
+          "group": "host",
+          "color": "#38BDF8",
+          "start_sec": 387.906,
+          "end_sec": 406.485,
+          "text": "Now Kwame, take us into Study thirty-seven: ISA-Agnostic Computing Beyond the x86 and Arm Duopoly! Most AI frameworks break the moment you leave little-endian 64-bit x86 or Arm. What did Horizon H32 actually compile and execute?"
+        },
+        {
+          "turn_index": 11,
+          "speaker": "Kwame",
+          "role": "Distributed Systems Engineer · Nigerian English",
+          "group": "specialist",
+          "color": "#A78BFA",
+          "start_sec": 406.845,
+          "end_sec": 446.974,
+          "text": "We compiled 100 percent safe Rust—with forbid unsafe_code enforced across core crates—into eleven native ELF and Mach-O binaries spanning the full Cartesian product of 32-bit and 64-bit word widths crossed with little-endian and big-endian byte orders! That includes Apple M3 Ultra arm64, AMD Zen 5 x86-64, NVIDIA Jetson Thor aarch64, RISC-V RV64GC, LoongArch64 LSX, OpenPOWER 64-bit little-endian AND OpenPOWER 64-bit big-endian, IBM Z s390x big-endian, OpenSPARC V9 big-endian, plus 32-bit Intel i686 and 32-bit ARMv7!"
+        },
+        {
+          "turn_index": 12,
+          "speaker": "Liam",
+          "role": "Energetic Foil · Australian English",
+          "group": "skeptic",
+          "color": "#FB923C",
+          "start_sec": 447.234,
+          "end_sec": 464.105,
+          "text": "Hold your horses, Kwame! Let us do the hardware reality check right here: you do not have an IBM Z mainframe and an OpenSPARC V9 rack humming under your desk! Which of those eleven ran on physical silicon, which ran in emulation, and how did RISC-V RVA23 perform?"
+        },
+        {
+          "turn_index": 13,
+          "speaker": "Kwame",
+          "role": "Distributed Systems Engineer · Nigerian English",
+          "group": "specialist",
+          "color": "#A78BFA",
+          "start_sec": 464.465,
+          "end_sec": 501.8,
+          "text": "We spell that split out line by line in the receipt! Three targets—Apple M3 Ultra, AMD Zen 5, and NVIDIA Jetson Thor—ran on physical silicon, while the other eight executed real cross-compiled native Linux ELF binaries under QEMU user-mode emulation, with joules explicitly marked null so we never invent power numbers on an emulator! Furthermore, targeting bare-metal riscv64gc-unknown-none-elf with RVA23 +v and +zbb flags emitted 632 native RVV 1.0 vector and Zbb bit-manipulation instructions—verified via static disassembly—with zero inline assembly!"
+        },
+        {
+          "turn_index": 14,
+          "speaker": "Rohan",
+          "role": "Hardware & Compiler Specialist · South Asian English",
+          "group": "specialist",
+          "color": "#818CF8",
+          "start_sec": 502.16,
+          "end_sec": 548.641,
+          "text": "And across all eleven targets—from 32-bit i686 to 64-bit big-endian SPARC V9 and IBM Z—every single primitive sealed the exact same 256-bit hashes: universal gauntlet BLAKE3 840d67d0, Gosset E8 lattice matvec d269ed6d, 10,000-dimensional BinaryHV Hamming distance 4,992, WeightDB bundle b062cd33, and SHA-256 Merkle root 3c28290e, while modeling fourteen global accelerator families including Tenstorrent Tensix SRAM tiles and FPGA soft-cores!"
+        },
+        {
+          "turn_index": 15,
+          "speaker": "Liam",
+          "role": "Energetic Foil · Australian English",
+          "group": "skeptic",
+          "color": "#FB923C",
+          "start_sec": 548.901,
+          "end_sec": 570.153,
+          "text": "Connect the two studies back together for a second, Kwame! Suppose an open-source lab drops a RISC-V RVA23 mainboard into a laptop, spins up an OpenPOWER POWER10 virtual machine, or synthesizes a soft-core onto a Kria KV260 FPGA—how does Study thirty-five's Four-Regime Numeric Discipline interact with Study thirty-seven's eleven-ISA portability?"
+        },
+        {
+          "turn_index": 16,
+          "speaker": "Kwame",
+          "role": "Distributed Systems Engineer · Nigerian English",
+          "group": "specialist",
+          "color": "#A78BFA",
+          "start_sec": 570.513,
+          "end_sec": 606.18,
+          "text": "They lock together like gears! On a memory-constrained RISC-V edge core or a 1.5-megabyte Tenstorrent Tensix SRAM tile, Regime One runs zero-multiply Block64 LUT6 in Q24 integers; on a cache-hot POWER10 or Zen 5 server batch, Regime Two runs vertically vectorized PinnedPairwiseF32 at zero ULP drift; Regime Three runs FMA-free Dekker-Knuth Dot2 for 106-bit multi-scale gradients without requiring hardware FMA parity; and Regime Four settles every node's energy receipt into the exact same 4,352-bit Kulisch superaccumulator!"
+        },
+        {
+          "turn_index": 17,
+          "speaker": "Mei",
+          "role": "Tech & Physics Host · East/SE Asian English",
+          "group": "host",
+          "color": "#38BDF8",
+          "start_sec": 606.54,
+          "end_sec": 637.906,
+          "text": "Publicly self-correcting an emulator bug, mapping the physical cache boundary where LUT6 yields to vertical FPU trees, locking multi-scale energy sums in 4,352-bit Kulisch superaccumulators, and sealing identical digests across eleven CPU architectures! Read Studies thirty-five and thirty-seven, inspect the signed source sheets, and verify this episode's WAI1 receipt at research.openie.dev/radio under Signed Provenance, Self-Checked!"
+        }
+      ],
+      "cards": [
+        {
+          "id": "ep22-numeric-reconciliation-and-eleven-isa-invariance-card-00-0",
+          "at_sec": 2.67,
+          "end_sec": 34.578,
+          "turn_index": 0,
+          "speaker": "Mei",
+          "kind": "study",
+          "badge": "STUDIES #35 & #37",
+          "title": "Four-Regime Numerics + Eleven-ISA Bit-Invariance",
+          "detail": "Reconciling LUT6 integer rings with IEEE-754 f32/f64 + Kulisch 4,352-bit ledgers across 11 {32b,64b}x{LSB,MSB} targets.",
+          "href": "/papers/numeric-regime-reconciliation/"
+        },
+        {
+          "id": "ep22-numeric-reconciliation-and-eleven-isa-invariance-card-01-0",
+          "at_sec": 35.638,
+          "end_sec": 64.749,
+          "turn_index": 1,
+          "speaker": "Liam",
+          "kind": "falsifier",
+          "badge": "SELF-CORRECTION",
+          "title": "H33 Root Cause: 2020 qemu-s390x 5.1.0 TCG Vector Bug",
+          "detail": "10/10 compliant targets matched 0.9999399566476458 (0 ULP); s390x drift came from legacy container TCG emulation, not IEEE-754.",
+          "href": "/papers/numeric-regime-reconciliation/#self-correction"
+        },
+        {
+          "id": "ep22-numeric-reconciliation-and-eleven-isa-invariance-card-05-0",
+          "at_sec": 193.93,
+          "end_sec": 204.344,
+          "turn_index": 5,
+          "speaker": "Liam",
+          "kind": "receipt",
+          "badge": "CACHE CROSSOVER",
+          "title": "Batch=1 L2 Spill (1.18× LUT6) vs Batch=64 FPU (1.66×–4.75×)",
+          "detail": "Jetson Thor TI INA238 measured_j: 15.1 KB LUT6 wins at Batch=1 L2 spill (1,677 vs 1,978 uJ); pinned f32 wins 1.64x J at Batch=64.",
+          "href": "/papers/numeric-regime-reconciliation/#crossover"
+        },
+        {
+          "id": "ep22-numeric-reconciliation-and-eleven-isa-invariance-card-08-0",
+          "at_sec": 314.749,
+          "end_sec": 326.234,
+          "turn_index": 8,
+          "speaker": "Mei",
+          "kind": "receipt",
+          "badge": "4,352b KULISCH",
+          "title": "ExactF64Superaccumulator ([u64; 68] = 544 Bytes)",
+          "detail": "Sums [+10^120, +1, +2.87e-21, -10^120, -1] J to exact +2.8709267e-21 J across all permutations where naive f64 returns -1.0 J.",
+          "href": "/papers/numeric-regime-reconciliation/#kulisch"
+        },
+        {
+          "id": "ep22-numeric-reconciliation-and-eleven-isa-invariance-card-11-0",
+          "at_sec": 407.645,
+          "end_sec": 446.974,
+          "turn_index": 11,
+          "speaker": "Kwame",
+          "kind": "study",
+          "badge": "11-ISA GAUNTLET",
+          "title": "Zero-Bit Drift Across {32b, 64b} × {LSB, MSB} (840d67d0...)",
+          "detail": "x86-64, AArch64, RV64/RVA23, LoongArch64, OpenPOWER LE & BE, IBM Z s390x, OpenSPARC V9, i686, and ARMv7 match bit-for-bit.",
+          "href": "/papers/isa-agnostic-computing/"
+        },
+        {
+          "id": "ep22-numeric-reconciliation-and-eleven-isa-invariance-card-12-0",
+          "at_sec": 448.034,
+          "end_sec": 464.105,
+          "turn_index": 12,
+          "speaker": "Liam",
+          "kind": "falsifier",
+          "badge": "3 PHYS + 8 ELF",
+          "title": "Physical Silicon vs User-Mode ELF Emulation Disclosed",
+          "detail": "M3 Ultra, Zen 5, and Jetson Thor ran on physical silicon; 8 alt-ISA ELFs ran under QEMU user-mode (joules=null); RVA23 verified 632 RVV 1.0/Zbb ops.",
+          "href": "/papers/isa-agnostic-computing/#targets"
+        },
+        {
+          "id": "ep22-numeric-reconciliation-and-eleven-isa-invariance-card-14-0",
+          "at_sec": 502.96,
+          "end_sec": 548.641,
+          "turn_index": 14,
+          "speaker": "Rohan",
+          "kind": "receipt",
+          "badge": "632 RVV1 + ZBB",
+          "title": "Bare-Metal RVA23 Vector Lowering & 14 Accelerators",
+          "detail": "vsetivli + vle64.v emitted from #![no_std] safe Rust; E8 d269ed6d... & SHA-256 Merkle 3c28290e... invariant across all 11 targets.",
+          "href": "/sourcesheets/isa-agnostic-computing/"
+        }
+      ]
+    },
+    {
+      "id": "ep21-liquid-silicon-and-post-posix-sls",
+      "number": 21,
+      "title": "Ep 21 · Liquid Silicon & the Post-POSIX Single-Level Store",
+      "subtitle": "Cecily, Marcus, Devon, and Claire audit 4-vendor GPU SRAM Liquid Silicon (BLAKE3 75c803d6..., 46.29× GPU speedup, 53.0× Mill-Core, 42.1× Thor INA238 cut) alongside WAIOS-SLS-ZC1 zero-copy binding (2.92–5.07 ns = 31,532×) and Cinder containment (+0 Ring-0 LoC)",
+      "summary": "Cecily, Marcus, Devon, and Claire examine OpenIE Studies #33 (/papers/liquid-silicon/) and #34 (/papers/post-posix-single-level-store/): how fusing a 512x512 ternary T-MAC projection and nine Pythagorean Givens-Butterfly layers inside 2 KiB of GPU workgroup SRAM seals identical 256-bit BLAKE3 digest 75c803d6... across Apple M3 Ultra Metal, AMD Radeon 8060S RADV Vulkan, NVIDIA Jetson Thor Blackwell Vulkan, and Qualcomm QCM6490 Adreno 643 Turnip Vulkan at up to 46.29x GPU speedup; how live WAIOS-SLS-ZC1 Mill-Core solidification runs 53.0x faster on M3 Ultra (reported_j) and cuts Jetson Thor TI INA238 physical DC shunt energy 42.1x (measured_j) alongside 3.45-4.61 us Future-Present K=4 causal commits and bare-metal seL4 Microkit 2.1.0 + Cortex-M55 parity; why both 1970s POSIX byte-stream deserialization (85-112 us) and uncontained ambient-shell agent wrappers ('YOLO modes' and Proposer == Disposer schedulers) strangle modern silicon; and how zero-copy Single-Level Store extents (2.92-5.07 ns bind = 22,029x-31,532x faster, 0 heap bytes) plus Proposer != Disposer and CinderReserveBank cut 128-intent Jetson Thor INA238 shunt energy 17.09x with +0 lines added to the 28,001-line Ring-0 kernel.",
+      "studies": [
+        "liquid-silicon",
+        "post-posix-single-level-store",
+        "from-ephemeral-inference-to-compiled-agency",
+        "lut-adapt"
+      ],
+      "topic_tags": [
+        "liquid-silicon",
+        "four-vendor-gpu-quorum",
+        "mill-core-solidification",
+        "future-present-speculation",
+        "post-posix-single-level-store",
+        "proposer-not-disposer",
+        "cinder-energy-reserves"
+      ],
+      "panel": [
+        "Cecily",
+        "Marcus",
+        "Claire",
+        "Devon"
+      ],
+      "panel_profiles": [
+        {
+          "name": "Cecily",
+          "group": "host",
+          "title": "Lead Science Host · African American English",
+          "voice_id": "NQMJRVvPew6HsaebYnZj",
+          "fallback_voice": "en-US-EmmaMultilingualNeural",
+          "color": "#14B8A6",
+          "pan": [
+            0.98,
+            0.98
+          ]
+        },
+        {
+          "name": "Marcus",
+          "group": "skeptic",
+          "title": "Empirical Foil · African American English",
+          "voice_id": "VlUmeC1Uzj3NnwiVR9K9",
+          "fallback_voice": "en-US-ChristopherNeural",
+          "color": "#F59E0B",
+          "pan": [
+            1.04,
+            0.9
+          ]
+        },
+        {
+          "name": "Claire",
+          "group": "specialist",
+          "title": "Formal Verification & Silicon Architect · British English",
+          "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+          "fallback_voice": "en-GB-SoniaNeural",
+          "color": "#60A5FA",
+          "pan": [
+            0.9,
+            1.04
+          ]
+        },
+        {
+          "name": "Devon",
+          "group": "specialist",
+          "title": "Systems & Compiler Architect · African American English",
+          "voice_id": "CMUEYyUNA4TrldQy4HLM",
+          "fallback_voice": "en-US-GuyNeural",
+          "color": "#6366F1",
+          "pan": [
+            0.9,
+            1.04
+          ]
+        }
+      ],
+      "tts_engines": [
+        "eleven_v4"
+      ],
+      "published_utc": "2026-12-01T14:00:00Z",
+      "duration_sec": 616.2,
+      "duration_human": "10:16",
+      "byte_length": 10139971,
+      "opus_url": "/media/radio/opus/ep21-liquid-silicon-and-post-posix-sls.opus",
+      "opus_byte_length": 1866133,
+      "audio_url": "/media/radio/ep21-liquid-silicon-and-post-posix-sls.m4a",
+      "captions_url": "/media/radio/captions/ep21-liquid-silicon-and-post-posix-sls.vtt",
+      "transcript_url": "/media/radio/transcripts/ep21-liquid-silicon-and-post-posix-sls.json",
+      "turn_count": 18,
+      "card_count": 8,
+      "ai_disclosure": "AI Persona Disclosure: All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists (Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices (with multicultural neural fallback) and grounded strictly in verified Open Interface Engineering artifacts, deterministic pilot receipts, and live open-access literature feeds.",
+      "commons_citation_url": "https://scholar.askdavidc.ai/?q=ep21-liquid-silicon-and-post-posix-sls",
+      "canonical_id": "art:radio:ep21-liquid-silicon-and-post-posix-sls:e1c943cb3346f4ef",
+      "wai_envelope_url": "/media/radio/wai/ep21-liquid-silicon-and-post-posix-sls.wai",
+      "wai_content_blake3": "5260162c5e8a6bb920dc81fdf37d11795aaa68b81ce9d09a04e41f90f569b422",
+      "wai_sha256": "7577416f50e803e1a0ea6cac819161a047a9fc3b22aaa093ea00f9404f23af74",
+      "wai_byte_length": 8045,
+      "turns": [
+        {
+          "turn_index": 0,
+          "speaker": "Cecily",
+          "role": "Lead Science Host · African American English",
+          "group": "host",
+          "color": "#14B8A6",
+          "start_sec": 1.87,
+          "end_sec": 32.42,
+          "text": "Welcome back to OpenIE Research Radio! I am Cecily, joined at the bench today by Marcus, our empirical auditor, Devon on operating systems and compilers, and Claire on formal verification and silicon architecture. Today we are pairing Studies thirty-three and thirty-four: Liquid Silicon across four rival GPU vendors, and the Post-POSIX Single-Level Store. Marcus, kick us off—why put GPU compute shaders and operating-system file abstractions in the exact same conversation?"
+        },
+        {
+          "turn_index": 1,
+          "speaker": "Marcus",
+          "role": "Empirical Foil · African American English",
+          "group": "skeptic",
+          "color": "#F59E0B",
+          "start_sec": 32.68,
+          "end_sec": 69.358,
+          "text": "Because both expose hidden impedance taxes that engineers have stopped noticing! On the GPU side, everyone assumes running the same neural operator across Apple Metal, AMD Vulkan, NVIDIA Blackwell, and Qualcomm Adreno must drift in the low bits—and must bounce intermediate tensors out to off-chip memory between kernels. Meanwhile on the OS side, everyone assumes loading a forty-two-kilobyte operator requires reading a flat POSIX file and allocating heap buffers. Devon, Claire—I brought my red pen for every speedup ratio, cold-start cost, and shunt boundary!"
+        },
+        {
+          "turn_index": 2,
+          "speaker": "Claire",
+          "role": "Formal Verification & Silicon Architect · British English",
+          "group": "specialist",
+          "color": "#60A5FA",
+          "start_sec": 69.718,
+          "end_sec": 108.605,
+          "text": "Bring the sharpest red pen you have, Marcus! Let us start inside Study thirty-three—From Virtual Silicon to Liquid Silicon. Conventional GPU pipelines fail cross-vendor reproducibility because warp-level floating-point reductions are non-associative, and they waste joules writing intermediate activations out to high-bandwidth memory. In liquid_butterfly dot wgsl, we fuse a 512-by-512 ternary T-MAC lookup projection with all nine layers of Pythagorean Givens-Butterfly rotations directly inside two kilobytes of on-chip workgroup SRAM—zero off-chip memory round-trips and zero floating-point instructions!"
+        },
+        {
+          "turn_index": 3,
+          "speaker": "Marcus",
+          "role": "Empirical Foil · African American English",
+          "group": "skeptic",
+          "color": "#F59E0B",
+          "start_sec": 108.865,
+          "end_sec": 126.328,
+          "text": "Hold on, Claire—Givens rotations normally use sines and cosines in floating-point! How do you rotate vectors across nine butterfly layers in pure thirty-two-bit integers without overflowing or distorting vector norms, and did all four GPU vendors really produce the exact same hash?"
+        },
+        {
+          "turn_index": 4,
+          "speaker": "Claire",
+          "role": "Formal Verification & Silicon Architect · British English",
+          "group": "specialist",
+          "color": "#60A5FA",
+          "start_sec": 126.688,
+          "end_sec": 178.977,
+          "text": "By using eight canonical integer Pythagorean triples where a squared plus b squared equals c squared! In Lean four point three six, with zero Classical dot choice axioms, we machine-checked that a times x minus b times y squared plus b times x plus a times y squared equals c squared times x squared plus y squared—exact norm preservation over integers! Across a batch of sixty-four vectors—thirty-two thousand seven hundred sixty-eight integer outputs—Apple M3 Ultra on Metal, AMD Radeon 8060S on Mesa RADV, NVIDIA Jetson Thor on Blackwell Vulkan, and Qualcomm QCM6490 on Adreno 643 Turnip all sealed the exact same 256-bit BLAKE3 digest starting 75c803d6, reaching up to 46.29 times GPU speedup on Radeon 8060S!"
+        },
+        {
+          "turn_index": 5,
+          "speaker": "Cecily",
+          "role": "Lead Science Host · African American English",
+          "group": "host",
+          "color": "#14B8A6",
+          "start_sec": 179.337,
+          "end_sec": 198.126,
+          "text": "Zero bits of divergence across Apple, AMD, NVIDIA, and Qualcomm GPUs in one simultaneous 89.74-millisecond four-node cluster quorum! Now Devon, explain the second half of Liquid Silicon: what happens when workload patterns repeat at runtime, and what is a Liquid Mill Core?"
+        },
+        {
+          "turn_index": 6,
+          "speaker": "Devon",
+          "role": "Systems & Compiler Architect · African American English",
+          "group": "specialist",
+          "color": "#6366F1",
+          "start_sec": 198.486,
+          "end_sec": 237.523,
+          "text": "Think of molten glass flowing through a general-purpose channel first, then solidifying into a precision mold once postcondition falsifiers pass! When our drop-in HTTP gateway observes recurring verified traffic, it distills dense layers into a zero-copy WAIOS-SLS-ZC1 Liquid Mill Core—combining four-bit SIMD lookup slabs with exact butterfly stages. Across 1,000-iteration suites, solidified Mill Cores execute in 25.99 microseconds on Apple M3 Ultra—53.0 times faster—and on NVIDIA Jetson AGX Thor physical TI INA238 direct-current shunts, they cut measured circuit-board energy 42.1 times!"
+        },
+        {
+          "turn_index": 7,
+          "speaker": "Marcus",
+          "role": "Empirical Foil · African American English",
+          "group": "skeptic",
+          "color": "#F59E0B",
+          "start_sec": 237.783,
+          "end_sec": 250.729,
+          "text": "Let us pause right on the cold-versus-warm boundary, Devon! What does a brand-new cold request pay before that Mill Core solidifies, and what happens if your K equals four Future-Present causal speculation guesses wrong?"
+        },
+        {
+          "turn_index": 8,
+          "speaker": "Devon",
+          "role": "Systems & Compiler Architect · African American English",
+          "group": "specialist",
+          "color": "#6366F1",
+          "start_sec": 251.089,
+          "end_sec": 299.247,
+          "text": "Complete transparency on both! First, we never sum Jetson Thor TI INA238 measured joules with M3 Ultra AMU, Zen 5 RAPL, or QCM6490 PMIC reported counters. Second, on a cold arrival, auto-distillation plus adversarial falsifier checking takes 47.74 milliseconds on M3 Ultra and 59.14 milliseconds on Zen 5 before subsequent hot calls drop to 28.38 microseconds. Third, Future-Present speculation pre-stages four likely causal continuations inside isolated capability arenas: when an arrival matches, it commits in 3.45 to 4.61 microseconds; when any branch goes unchosen, capability revocation recursively scrubs all 5,696 arena bytes to zero while conserving Cinder microjoules!"
+        },
+        {
+          "turn_index": 9,
+          "speaker": "Claire",
+          "role": "Formal Verification & Silicon Architect · British English",
+          "group": "specialist",
+          "color": "#60A5FA",
+          "start_sec": 299.607,
+          "end_sec": 337.028,
+          "text": "And we took that exact same no-std Rust crate down to bare metal! Unmodified waios-liquid compiles into a 5.94-megabyte Arm Cortex-M55 static firmware library and a 9.25-megabyte seL4 Microkit 2.1.0 hypervisor image with 1,780 static CapDL objects. A passive zero-write protection domain—liquid_mill_pd, holding zero writable memory mappings—executes over synchronous MCS microkit_ppcall and emits BLAKE3 digest c8a89b2d, matching userspace bit-for-bit!"
+        },
+        {
+          "turn_index": 10,
+          "speaker": "Marcus",
+          "role": "Empirical Foil · African American English",
+          "group": "skeptic",
+          "color": "#F59E0B",
+          "start_sec": 337.288,
+          "end_sec": 355.407,
+          "text": "Wait—you also ran Liquid Silicon on a physical Qualcomm QCM6490 edge board at 1.65 watts! How did a low-power mobile Adreno 643 GPU over peer-to-peer Wi-Fi compare against your desktop M3 Ultra and Radeon 8060S nodes?"
+        },
+        {
+          "turn_index": 11,
+          "speaker": "Devon",
+          "role": "Systems & Compiler Architect · African American English",
+          "group": "specialist",
+          "color": "#6366F1",
+          "start_sec": 355.767,
+          "end_sec": 389.606,
+          "text": "On Particle Tachyon's Qualcomm QCM6490, Turnip Vulkan 1.3 on Adreno 643 hit 8.66 times GPU speedup over the Kryo 670 CPU while teleporting 172,640 bytes of zero-copy WAIOS-SLS-ZC1 state peer-to-peer into Apple M3 Ultra with zero-bit divergence! Across 500 iterations on QCM6490, Future-Present commits took 4.61 microseconds and solidified Mill Cores ran 44.06 times faster at 50.10 times lower PMIC reported energy!"
+        },
+        {
+          "turn_index": 12,
+          "speaker": "Cecily",
+          "role": "Lead Science Host · African American English",
+          "group": "host",
+          "color": "#14B8A6",
+          "start_sec": 389.966,
+          "end_sec": 410.526,
+          "text": "That zero-copy extent inside seL4 brings us straight into Study thirty-four: Post-POSIX Single-Level Stores and Contained Capability Kernels! Devon, the paper opens by diagnosing two structural traps across 2026 operating systems—what you call Past-Past and Past-Present. Unpack both for us."
+        },
+        {
+          "turn_index": 13,
+          "speaker": "Devon",
+          "role": "Systems & Compiler Architect · African American English",
+          "group": "specialist",
+          "color": "#6366F1",
+          "start_sec": 410.886,
+          "end_sec": 448.476,
+          "text": "Past-Past is the 1970s POSIX bargain inside Linux, XNU, and Windows NT: forty-million-line C kernels where every structured tensor must be flattened into a byte-stream file, copied through kernel page caches, and reparsed onto malloc heaps, while every process launched under your user ID inherits ambient authority over SSH keys and sockets. Past-Present is the 2024-to-2026 wave of 'AI OS' wrappers—curated Linux desktops with agent 'YOLO modes' that hand probabilistic cloud models raw ambient shell access, or Python LLM-as-scheduler layers like AIOS that collapse Proposer into Disposer and wake multi-billion-parameter models on trivial intents!"
+        },
+        {
+          "turn_index": 14,
+          "speaker": "Marcus",
+          "role": "Empirical Foil · African American English",
+          "group": "skeptic",
+          "color": "#F59E0B",
+          "start_sec": 448.736,
+          "end_sec": 481.42,
+          "text": "Let me press the 31,532x number in Horizon H37 right away! You report binding a 41,824-byte Block64 operator in 2.92 nanoseconds on M3 Ultra, 3.58 nanoseconds on Zen 5, and 5.07 nanoseconds on Jetson Thor versus 85 to 112 microseconds for POSIX deserialization. Isn't 2.92 nanoseconds measuring pointer binding, whereas real inference still has to read the weights?"
+        },
+        {
+          "turn_index": 15,
+          "speaker": "Devon",
+          "role": "Systems & Compiler Architect · African American English",
+          "group": "specialist",
+          "color": "#6366F1",
+          "start_sec": 481.78,
+          "end_sec": 524.81,
+          "text": "Spot on, Marcus—that is why Table 3.1 reports both columns side by side! ZeroCopyBlock64View bind drops cold deserialization from 91.98 microseconds down to 2.92 nanoseconds on M3 Ultra—31,532 times faster—and from 111.73 microseconds down to 5.07 nanoseconds on Jetson Thor—22,029 times faster—with zero bytes of heap allocation! Then, when we measure cold load plus the entire SIMD-LUT4 Q24 forward pass end-to-end, total latency still drops 4.97 times on M3 Ultra and 4.28 times on Jetson Thor, sealing identical BLAKE3 digest b46ddf6f across all three architectures!"
+        },
+        {
+          "turn_index": 16,
+          "speaker": "Claire",
+          "role": "Formal Verification & Silicon Architect · British English",
+          "group": "specialist",
+          "color": "#60A5FA",
+          "start_sec": 525.17,
+          "end_sec": 578.705,
+          "text": "And look at what happens when you combine zero-copy Single-Level Store operators with strict Proposer-not-equal-Disposer containment and Stanford-inspired CinderReserveBank taps! Across 128 user intents—112 resolved by a zero-picojoule deterministic PreClassifier, 16 routed through single-pass Tier-A ZeroCopyBlock64View, and 8 escalating to Tier-B slot extraction—versus AIOS-style 24-step LLM scheduling, Jetson Thor physical TI INA238 shunt energy drops from 9.466 joules down to 0.554 joules: a 17.09 times measured_j reduction! When we inject an adversarial runaway 'YOLO' agent loop, Cinder halts it deterministically at step 25 of 25—and all six post-POSIX primitives add plus-zero lines to the 28,001-line Ring-0 kernel!"
+        },
+        {
+          "turn_index": 17,
+          "speaker": "Cecily",
+          "role": "Lead Science Host · African American English",
+          "group": "host",
+          "color": "#14B8A6",
+          "start_sec": 579.065,
+          "end_sec": 614.1,
+          "text": "Four rival GPU vendors sealing one 256-bit digest inside on-chip SRAM, live Mill-Core solidification cutting Jetson Thor shunt energy 42.1 times, three-nanosecond Single-Level Store binding, and Cinder capability containment adding zero lines to Ring 0—all with cold-start and NVMe durability boundaries stated plainly! Open both papers, check the signed G0-to-G12 source sheets, and download this episode's WAI1 binary envelope at research.openie.dev/radio under Signed Provenance, Self-Checked!"
+        }
+      ],
+      "cards": [
+        {
+          "id": "ep21-liquid-silicon-and-post-posix-sls-card-00-0",
+          "at_sec": 2.67,
+          "end_sec": 32.42,
+          "turn_index": 0,
+          "speaker": "Cecily",
+          "kind": "study",
+          "badge": "STUDIES #33 & #34",
+          "title": "Liquid Silicon + Post-POSIX Single-Level Store",
+          "detail": "4-vendor fused GPU SRAM (BLAKE3 75c803d6...) meets 2.92-5.07 ns WAIOS-SLS-ZC1 zero-copy binding and Cinder containment.",
+          "href": "/papers/liquid-silicon/"
+        },
+        {
+          "id": "ep21-liquid-silicon-and-post-posix-sls-card-02-0",
+          "at_sec": 70.518,
+          "end_sec": 108.605,
+          "turn_index": 2,
+          "speaker": "Claire",
+          "kind": "receipt",
+          "badge": "4-VENDOR BLAKE3",
+          "title": "Fused Workgroup SRAM WGSL (75c803d6...)",
+          "detail": "Apple M3 Ultra Metal, AMD Radeon 8060S RADV, NVIDIA Thor Vulkan, and Qualcomm Adreno 643 Turnip seal 0-bit drift across 32,768 i32 outputs.",
+          "href": "/papers/liquid-silicon/#gpu-quorum"
+        },
+        {
+          "id": "ep21-liquid-silicon-and-post-posix-sls-card-06-0",
+          "at_sec": 199.286,
+          "end_sec": 237.523,
+          "turn_index": 6,
+          "speaker": "Devon",
+          "kind": "receipt",
+          "badge": "42.1× THOR SHUNT",
+          "title": "Live Mill-Core Solidification (measured_j ⊥ reported_j)",
+          "detail": "50.70 us & 42.1x lower physical TI INA238 measured_j on Jetson Thor; 25.99 us (53.0x) on M3 Ultra AMU reported_j.",
+          "href": "/papers/liquid-silicon/#mill-core"
+        },
+        {
+          "id": "ep21-liquid-silicon-and-post-posix-sls-card-07-0",
+          "at_sec": 238.583,
+          "end_sec": 250.729,
+          "turn_index": 7,
+          "speaker": "Marcus",
+          "kind": "falsifier",
+          "badge": "COLD & MISS COST",
+          "title": "Distillation Payback & Arena Zero-Scrubbing",
+          "detail": "Cold distillation takes 47.7-59.1 ms before hot 28.4 us serving; unchosen K=4 speculative branches revoke CDT capabilities and zero-scrub 5,696 B.",
+          "href": "/papers/liquid-silicon/#scope"
+        },
+        {
+          "id": "ep21-liquid-silicon-and-post-posix-sls-card-13-0",
+          "at_sec": 411.686,
+          "end_sec": 448.476,
+          "turn_index": 13,
+          "speaker": "Devon",
+          "kind": "study",
+          "badge": "HORIZON H37",
+          "title": "Post-POSIX Single-Level Store (/papers/post-posix-single-level-store/)",
+          "detail": "Audits Linux/POSIX, Omarchy ambient-shell modes, AIOS, seL4, Twizzler, and Stanford Cinder across Zen 5, M3 Ultra, and Jetson Thor.",
+          "href": "/papers/post-posix-single-level-store/"
+        },
+        {
+          "id": "ep21-liquid-silicon-and-post-posix-sls-card-14-0",
+          "at_sec": 449.536,
+          "end_sec": 481.42,
+          "turn_index": 14,
+          "speaker": "Marcus",
+          "kind": "falsifier",
+          "badge": "BIND VS INFER",
+          "title": "31,532× Cold-Bind vs 4.28×–4.97× End-to-End Load+Infer",
+          "detail": "2.92-5.07 ns isolates the zero-copy WAIOS-SLS-ZC1 bind (0 heap bytes); cold load + full SIMD-LUT4 forward pass speeds up 4.28x-4.97x.",
+          "href": "/papers/post-posix-single-level-store/#sls-benchmark"
+        },
+        {
+          "id": "ep21-liquid-silicon-and-post-posix-sls-card-16-0",
+          "at_sec": 525.97,
+          "end_sec": 578.705,
+          "turn_index": 16,
+          "speaker": "Claire",
+          "kind": "receipt",
+          "badge": "17.09× +0 LOC",
+          "title": "Contained Cascade & Cinder Cutoff (Thor TI INA238)",
+          "detail": "9.466 J -> 0.554 J (17.09x measured_j cut, 15.67x speedup); runaway loop halted at step 25/25; +0 Ring-0 kernel lines added.",
+          "href": "/papers/post-posix-single-level-store/#cinder"
+        },
+        {
+          "id": "ep21-liquid-silicon-and-post-posix-sls-card-16-1",
+          "at_sec": 525.97,
+          "end_sec": 578.705,
+          "turn_index": 16,
+          "speaker": "Claire",
+          "kind": "ecosystem",
+          "badge": "SOURCE SHEETS",
+          "title": "Signed [G0–G12] Source Sheets (#33 & #34)",
+          "detail": "Ed25519 + BLAKE3 attested claim-to-section mappings for liquid-silicon and post-posix-single-level-store.",
+          "href": "/sourcesheets/liquid-silicon/"
+        }
+      ]
+    },
+    {
       "id": "ep20-software-automation-pipelines",
       "number": 20,
       "title": "Ep 20 · Software Development & Maintenance Automation Pipelines: Goal First, Substrate as Choice, 100% ARC-AGI-3 v3.7 & Price-Per-Distinction",
@@ -325,7 +1450,7 @@
         "eleven_v4"
       ],
       "published_utc": "2026-11-30T21:30:00Z",
-      "duration_sec": 507.0,
+      "duration_sec": 507,
       "duration_human": "8:27",
       "byte_length": 8705667,
       "opus_url": "/media/radio/opus/ep20-software-automation-pipelines.opus",
@@ -2488,7 +3613,7 @@
           "role": "Lead Science Host · African American English",
           "group": "host",
           "color": "#14B8A6",
-          "start_sec": 160.0,
+          "start_sec": 160,
           "end_sec": 183.148,
           "text": "Yes! Simard's 1997 carbon-isotope transfer across ectomycorrhizal hyphae is solid biophysics — tagged E — but Karst, Jones, and Hoeksema's 2023 systematic audit exposed heavy citation bias and confounders behind teleological mother-tree stories, so we separate biophysical flux from unsubstantiated signaling intent."
         },
@@ -3323,7 +4448,7 @@
         "eleven_v4"
       ],
       "published_utc": "2026-11-23T08:00:00Z",
-      "duration_sec": 291.0,
+      "duration_sec": 291,
       "duration_human": "4:51",
       "byte_length": 4947143,
       "audio_url": "/media/radio/episodes/ep05-game-engines-everywhere.m4a",
@@ -7024,7 +8149,7 @@
         "eleven_v4"
       ],
       "published_utc": "2026-11-24T12:00:00Z",
-      "duration_sec": 444.0,
+      "duration_sec": 444,
       "duration_human": "7:24",
       "byte_length": 7325107,
       "audio_url": "/media/radio/ep15-codon-lut6-m2-silicon.m4a",
@@ -7046,7 +8171,7 @@
         "Nia",
         "Rohan"
       ],
-      "duration_s": 444.0,
+      "duration_s": 444,
       "citations": [
         {
           "id": "ep15-codon-lut6-m2-silicon-card-00-0",
@@ -7900,6 +9025,6 @@
     }
   ],
   "wai_receipts_url": "/media/radio/wai/receipts.json",
-  "wai_merkle_root_blake3": "90c92dcb59518e879cdcf3f8eeee898281b68f17eb125e30c3f72c43cdc9cdb7",
+  "wai_merkle_root_blake3": "675667565820f4c8332f03a28c68aeb256808597c2121b5f8f5ed77e44d8c7e9",
   "wai_signer_pubkey_ed25519": "3289bd26e96cfaeaa3a376a729a0afe21a1b34fe92c997523a72e0b557ee3405"
 }

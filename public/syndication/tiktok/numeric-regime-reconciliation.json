@@ -1,0 +1,45 @@
+{
+  "schema": "openie.tiktok_post_bundle.v2",
+  "study_id": "numeric-regime-reconciliation",
+  "canonical_id": "blake3:tv:2920cf5fce052153c7c31dbdb4345881a1d2e4b4a44fc666e781e570fc191181",
+  "provenance_status": "Signed Provenance · Self-Checked",
+  "verification_url": "https://blog.openie.dev/verification/",
+  "glossary_url": "https://blog.openie.dev/glossary/",
+  "canonical_blog_url": "https://blog.openie.dev/posts/numeric-regime-reconciliation/",
+  "canonical_paper_url": "https://research.openie.dev/papers/numeric-regime-reconciliation/",
+  "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments",
+  "source_sheet_url": "https://research.openie.dev/sourcesheets/numeric-regime-reconciliation/",
+  "license": "CC0-1.0",
+  "short_vertical_9x16": {
+    "video_uri": "/media/tv/tiktok/numeric-regime-reconciliation-tiktok.mp4",
+    "poster_uri": "/media/tv/tiktok/numeric-regime-reconciliation-tiktok.jpg",
+    "vtt_uri": "/media/tv/tiktok/numeric-regime-reconciliation-tiktok.vtt",
+    "resolution": "1080x1920",
+    "fps": 60,
+    "duration_s": 52.63,
+    "safe_zone_verified": true,
+    "sha256": "903e652e65d4c29f790dcb01250fe37dce316ab5cf7d3d071d46d1017e64081f"
+  },
+  "caption_utf16_chars": 1200,
+  "caption": "Four-Regime Numerics & Kulisch Ledgers - 1.18× LUT6 L2-Spill vs 4.75× FPU Batch · K≤512 Exact · 4,352b Kulisch\n\n1) Neither integer-only nor float-only dogma holds everywhere: sub-bit lookup tables win 1.18 times on Jetson Thor shunt energy when weights spill cache, while pinned floating-point units win 1.66 to 4.75 times when cache-hot or batched.\n2) Auditing our own earlier mainframe test showed a 2020 emulator bug - not IEEE-754 decimals - caused drift, and vertical pairwise trees keep native floating-point bit-identical across ten architectures.\n3) Bounding systolic tiles to 512 taps stays exact inside 24-bit float mantissas, while a 4,352-bit Kulisch superaccumulator sums energy across 616 orders of magnitude without negative-joule cancellation.\n\nEnergy (Board Shunt & Chip Counters): Signed Provenance · Self-Checked (Horizon H33, BLAKE3 1407af32...). Jetson Thor TI INA238 DC shunt (measured_j) stays strictly orthogonal to M3 Ultra AMU and Zen 5 RAPL (reported_j).\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #physics #thermodynamics #ai #computerscience · Source sheet: https://research.openie.dev/sourcesheets/numeric-regime-reconciliation/",
+  "api_v2_endpoint": "https://open.tiktokapis.com/v2/post/publish/video/init/",
+  "api_v2_status_endpoint": "https://open.tiktokapis.com/v2/post/publish/status/fetch/",
+  "api_v2_init_payload": {
+    "post_info": {
+      "title": "Four-Regime Numerics & Kulisch Ledgers - 1.18× LUT6 L2-Spill vs 4.75× FPU Batch · K≤512 Exact · 4,352b Kulisch\n\n1) Neither integer-only nor float-only dogma holds everywhere: sub-bit lookup tables win 1.18 times on Jetson Thor shunt energy when weights spill cache, while pinned floating-point units win 1.66 to 4.75 times when cache-hot or batched.\n2) Auditing our own earlier mainframe test showed a 2020 emulator bug - not IEEE-754 decimals - caused drift, and vertical pairwise trees keep native floating-point bit-identical across ten architectures.\n3) Bounding systolic tiles to 512 taps stays exact inside 24-bit float mantissas, while a 4,352-bit Kulisch superaccumulator sums energy across 616 orders of magnitude without negative-joule cancellation.\n\nEnergy (Board Shunt & Chip Counters): Signed Provenance · Self-Checked (Horizon H33, BLAKE3 1407af32...). Jetson Thor TI INA238 DC shunt (measured_j) stays strictly orthogonal to M3 Ultra AMU and Zen 5 RAPL (reported_j).\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #physics #thermodynamics #ai #computerscience · Source sheet: https://research.openie.dev/sourcesheets/numeric-regime-reconciliation/",
+      "privacy_level": "PUBLIC_TO_EVERYONE",
+      "disable_duet": false,
+      "disable_comment": false,
+      "disable_stitch": false,
+      "video_cover_timestamp_ms": 1500,
+      "is_aigc": true
+    },
+    "source_info": {
+      "source": "PULL_FROM_URL",
+      "video_url": "https://research.openie.dev/media/tv/tiktok/numeric-regime-reconciliation-tiktok.mp4"
+    }
+  },
+  "privacy_level": "PUBLIC_TO_EVERYONE",
+  "is_aigc": true,
+  "content_blake3": "0add6921f882885b991ed5223c506260ccfa57dff0122ea40ddebb94f7505cc8"
+}

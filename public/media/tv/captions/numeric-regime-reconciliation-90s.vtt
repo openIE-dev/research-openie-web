@@ -1,0 +1,78 @@
+WEBVTT
+NOTE OpenIE Research TV v3.4 — numeric-regime-reconciliation (90s) Narrator Ananya
+
+1
+00:00:00.300 --> 00:00:07.398
+First, neither integer-only nor float-only dogma holds everywhere: sub-bit lookup tables win
+
+2
+00:00:07.398 --> 00:00:12.798
+1.18 times on Jetson Thor shunt energy when weights spill cache, while
+
+3
+00:00:12.798 --> 00:00:18.739
+pinned floating-point units win 1.66 to 4.75 times when cache-hot or batched.
+
+4
+00:00:19.159 --> 00:00:27.451
+Second, auditing our own earlier mainframe test showed a 2020 emulator bug—not IEEE-754 decimals—caused drift,
+
+5
+00:00:27.451 --> 00:00:34.538
+and vertical pairwise trees keep native floating-point bit-identical across ten architectures.
+
+6
+00:00:34.958 --> 00:00:42.122
+Third, bounding systolic tiles to 512 taps stays exact inside 24-bit float mantissas,
+
+7
+00:00:42.122 --> 00:00:52.405
+while a 4,352-bit Kulisch superaccumulator sums energy across 616 orders of magnitude without negative-joule cancellation.
+
+8
+00:00:52.825 --> 00:01:08.423
+In Horizon H32, s390x returned 3.76e-6 on f32 cosine while ten other architectures matched 0.9999399566476458 to the last bit.
+
+9
+00:01:08.423 --> 00:01:18.822
+Root-cause audit traced that bug to 2020 qemu-s390x 5.1 TCG emulation, not IEEE-754.
+
+10
+00:01:19.242 --> 00:01:24.887
+Ring R8 assigns each regime by physical cache residency and dynamic range:
+
+11
+00:01:24.887 --> 00:01:36.407
+Block64 LUT6 for DRAM-bound cold decode, vertically vectorized PinnedPairwiseF32 for prefill, Dekker-Knuth Dot2 for gradients, and Kulisch for ledgers.
+
+12
+00:01:36.827 --> 00:01:45.356
+Every 512-tap signed INT8 tile sum stays inside 8,258,048—strictly below 2 to the 24—while
+
+13
+00:01:45.356 --> 00:01:55.685
+Ulf Kulisch's 68-word superaccumulator treats every binary64 float as an exact power-of-two integer multiple.
+
+14
+00:01:56.105 --> 00:02:04.388
+At Batch 1 on Thor's 1-megabyte L2, 15-kilobyte LUT6 beats 1.05-megabyte f32 by
+
+15
+00:02:04.388 --> 00:02:11.203
+1.18 times in shunt joules; at Batch 64, pinned f32 beats LUT6 by
+
+16
+00:02:11.203 --> 00:02:17.808
+1.64 times on Thor and 4.65 times on Zen 5 with zero ULP drift.
+
+17
+00:02:18.228 --> 00:02:23.784
+Summing plus and minus 10 to the 120 alongside 2.87e-21 joules
+
+18
+00:02:23.784 --> 00:02:29.968
+causes naive f64 to hallucinate minus one joule and Q24 to underflow,
+
+19
+00:02:29.968 --> 00:02:37.943
+whereas Kulisch [u64; 68] is associative and exact under Signed Provenance, Self-Checked.

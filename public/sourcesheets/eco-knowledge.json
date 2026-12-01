@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary.sourcesheet.v1",
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-29T21:30:00Z",
+  "generated_at": "2026-12-01T16:45:00Z",
   "study_slug": "eco-knowledge",
   "title": "Time-Indexed Claims and Six-Kernel Proof Verification",
   "short_title": "Time-Indexed Claims & Six-Kernel Proofs",
@@ -2653,8 +2653,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "d21fcb7cafab4384fac1ca6413891ef37e928ab6f736bd7218b0ac7e1788c90c",
-    "ed25519_signature": "cd2ba3fbf3f46c4a1cfda7fe9782a08ef5f313df20e2a980541bd6555ffdda04a055d7f9e0dfae5f61699553957ab1cb3598cbd4e835740aa9a99f07cfca8205",
+    "blake3_hex": "dc872c3f6c4bf7a37bebce3d81c8086fb1cadbb12f153090d30aa34906ba5a5c",
+    "ed25519_signature": "1688116a8f77e0fb1daa05c3aa5a99de2693fcb83684eb2aebdffa0753c4ae6cb27d01e70647844df26eda3701de267ab40b104146baaea59a0ff8e886c16006",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

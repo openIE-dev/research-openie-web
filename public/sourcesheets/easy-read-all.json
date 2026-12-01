@@ -1,14 +1,14 @@
 {
   "schema": "openie.planetary.easy_read.v1.1",
-  "generated_at": "2026-11-29T21:30:00Z",
+  "generated_at": "2026-12-01T16:45:00Z",
   "licence": "CC0-1.0",
   "symbol_sets": [
     "Mulberry (CC-BY-SA-4.0)",
     "Tawasol (CC-BY-SA-4.0)"
   ],
   "arasaac_pictogram_embedded": false,
-  "tv_studies_count": 32,
-  "radio_episodes_count": 20,
+  "tv_studies_count": 38,
+  "radio_episodes_count": 23,
   "tv_studies": [
     {
       "id": "from-ephemeral-inference-to-compiled-agency",
@@ -149,6 +149,745 @@
       ],
       "source_sheet_url": "/sourcesheets/from-ephemeral-inference-to-compiled-agency/",
       "braille_transcript_url": "/transcripts/from-ephemeral-inference-to-compiled-agency/"
+    },
+    {
+      "id": "liquid-silicon",
+      "kind": "tv",
+      "title": "From Virtual Silicon to Liquid Silicon: Confluent Morphisms, Live Mill-Core Solidification, and Future-Present Causal Speculation",
+      "short_title": "Liquid Silicon: 4-Vendor GPU & Mill-Core",
+      "easy_title": "One Exact Kernel Across Four Rival GPUs and Fast Lookup Cores",
+      "category": "Hardware, Silicon & OS",
+      "wcag_level": "WCAG 2.2 AA",
+      "iso_standard": "ISO 24495-1:2023",
+      "symbol_license": "CC-BY-SA-4.0",
+      "arasaac_embedded": false,
+      "concept_ids": [
+        "concept:deterministic-null",
+        "concept:measured-j",
+        "concept:reported-j",
+        "concept:source-sheet"
+      ],
+      "mulberry_symbols": [
+        {
+          "concept_id": "concept:deterministic-null",
+          "symbol_id": "mulberry:clipboard_list",
+          "unicode": "📋",
+          "core_word": "table",
+          "label": "Deterministic Null (Shape D)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:measured-j",
+          "symbol_id": "mulberry:electric_plug",
+          "unicode": "🔌",
+          "core_word": "real",
+          "label": "measured_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:reported-j",
+          "symbol_id": "mulberry:microchip",
+          "unicode": "🔲",
+          "core_word": "chip",
+          "label": "reported_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "mulberry:checklist_sheet",
+          "unicode": "📑",
+          "core_word": "check",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        }
+      ],
+      "tawasol_symbols": [
+        {
+          "concept_id": "concept:deterministic-null",
+          "symbol_id": "tawasol:lookup_table",
+          "unicode": "📋",
+          "core_word": "compare",
+          "label": "Deterministic Null (Shape D)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:measured-j",
+          "symbol_id": "tawasol:power_plug",
+          "unicode": "🔌",
+          "core_word": "wire",
+          "label": "measured_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:reported-j",
+          "symbol_id": "tawasol:processor_chip",
+          "unicode": "🔲",
+          "core_word": "count",
+          "label": "reported_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "tawasol:verified_list",
+          "unicode": "📑",
+          "core_word": "source",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        }
+      ],
+      "three_points_one_idea": [
+        "Four rival graphics chips from Apple, AMD, NVIDIA, and Qualcomm run one fused on-chip memory kernel and seal the exact same cryptographic digest at up to 46.29 times higher speed.",
+        "Repeated workload patterns solidify live into compact lookup mill cores that run 53.0 times faster on Apple M3 Ultra and cut Jetson Thor circuit-board shunt energy 42.1 times.",
+        "Pre-staging four likely next branches commits matching arrivals in 3.45 to 4.61 microseconds while bare-metal hypervisor domains revoke unused memory to all zeros."
+      ],
+      "one_idea_sentences": [
+        "Graphics chips from Apple, AMD, NVIDIA, and Qualcomm usually give slightly different decimal answers.",
+        "Liquid Silicon keeps integer math inside fast on-chip memory so all four chips match bit for bit.",
+        "When tasks repeat, the system freezes them into compact lookup cores that cut Jetson Thor board energy 42 times.",
+        "Preparing four likely next steps lets matching answers finish in under five microseconds.",
+        "Bare-metal seL4 safety domains wipe unused memory back to zero right away."
+      ],
+      "visual_overview": "High-contrast studio canvas pairing three plain-language cards with an isometric four-vendor GPU ring (Apple, AMD, NVIDIA, Qualcomm) feeding a glowing nine-layer Pythagorean butterfly lattice and a solidified emerald Mill-Core block.",
+      "ranked_sound_cues": [
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 0,
+          "cue": "[chime: opening three-point plain-language card — Liquid Silicon: 4-Vendor GPU & Mill-Core]",
+          "visual_sync": "Visual scene one: Card one glows amber beside four GPU nodes from Apple, AMD, NVIDIA, and Qualcomm converging through a nine-layer butterfly lattice onto digest 75c803d6."
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 5,
+          "cue": "[tone: key measurement highlight — 46.29× 4-Vendor GPU Butterfly · 53.0× Mill-Core · 42.1× Thor INA238 Cut]",
+          "visual_sync": "Visual scene two: Card two turns cyan as a flowing tensor stream solidifies into a compact lookup Mill Core labeled 53.0 times M3 Ultra speed and 42.1 times lower Thor shunt energy."
+        },
+        {
+          "priority": 2,
+          "rank_label": "Contextual",
+          "at_sec": 10.5,
+          "cue": "[click: commit-gate & energy-class badge lock (Board Shunt & 4-Vendor GPU)]",
+          "visual_sync": "Visual scene three: Card three locks in emerald as four pre-staged causal branches resolve in 3.45 microseconds while unchosen bare-metal seL4 frames zeroize."
+        },
+        {
+          "priority": 3,
+          "rank_label": "Ambient",
+          "at_sec": 0,
+          "cue": "[silence: zero background music bed behind speech for ≥20 dB foreground clarity]",
+          "visual_sync": "Clean studio narration channel (-16 LUFS stereo)."
+        }
+      ],
+      "source_sheet_url": "/sourcesheets/liquid-silicon/",
+      "braille_transcript_url": "/transcripts/liquid-silicon/"
+    },
+    {
+      "id": "post-posix-single-level-store",
+      "kind": "tv",
+      "title": "Post-POSIX Single-Level Stores and Contained Capability Kernels: Breaking the Byte-Stream Deserialization Tax and Ambient-Authority Agent Loops",
+      "short_title": "Post-POSIX Single-Level Store & Cinder",
+      "easy_title": "Read Memory Directly Without Slow Files and Cap Agent Power",
+      "category": "Hardware, Silicon & OS",
+      "wcag_level": "WCAG 2.2 AA",
+      "iso_standard": "ISO 24495-1:2023",
+      "symbol_license": "CC-BY-SA-4.0",
+      "arasaac_embedded": false,
+      "concept_ids": [
+        "concept:energy-to-correct-completion",
+        "concept:measured-j",
+        "concept:source-sheet"
+      ],
+      "mulberry_symbols": [
+        {
+          "concept_id": "concept:energy-to-correct-completion",
+          "symbol_id": "mulberry:electricity",
+          "unicode": "⚡",
+          "core_word": "less",
+          "label": "energy to correct completion (J*)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:measured-j",
+          "symbol_id": "mulberry:electric_plug",
+          "unicode": "🔌",
+          "core_word": "real",
+          "label": "measured_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "mulberry:checklist_sheet",
+          "unicode": "📑",
+          "core_word": "check",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        }
+      ],
+      "tawasol_symbols": [
+        {
+          "concept_id": "concept:energy-to-correct-completion",
+          "symbol_id": "tawasol:electric_energy",
+          "unicode": "⚡",
+          "core_word": "power",
+          "label": "energy to correct completion (J*)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:measured-j",
+          "symbol_id": "tawasol:power_plug",
+          "unicode": "🔌",
+          "core_word": "wire",
+          "label": "measured_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "tawasol:verified_list",
+          "unicode": "📑",
+          "core_word": "source",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        }
+      ],
+      "three_points_one_idea": [
+        "Mapping structured tensors directly from a single-level memory store binds operators in 2.92 to 5.07 nanoseconds—up to 31,532 times faster than legacy file deserialization with zero heap copies.",
+        "Separating neural proposers from deterministic disposers and bounding tasks with Cinder microjoule reserves cuts Jetson Thor circuit-board shunt energy 17.09 times while halting runaway agent loops.",
+        "All six post-POSIX storage, routing, and Kulisch ledger primitives compose in safe Ring-3 Rust while adding zero lines of code to the 28,001-line privileged kernel."
+      ],
+      "one_idea_sentences": [
+        "Old operating systems pack and unpack data into flat files on every load, wasting thousands of steps.",
+        "A Single-Level Store reads checked data straight in place in three to five nanoseconds.",
+        "AI models only propose actions and never get raw shell access to private keys.",
+        "A Cinder energy budget stops runaway loops at step 25 and cuts Jetson Thor board energy 17 times.",
+        "All of these upgrades live outside the tiny core kernel, adding zero privileged lines of code."
+      ],
+      "visual_overview": "High-contrast studio diagram contrasting a red legacy file-copy funnel against a cyan zero-copy Single-Level Store slab (2.92 ns), an amber Proposer-not-equal-Disposer gate, and an emerald Cinder energy reserve gauge.",
+      "ranked_sound_cues": [
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 0,
+          "cue": "[chime: opening three-point plain-language card — Post-POSIX Single-Level Store & Cinder]",
+          "visual_sync": "Visual scene one: Card one glows amber beside a direct Single-Level Store memory bridge binding a 42-kilobyte Block64 extent in 2.92 nanoseconds versus an 85-microsecond file-parsing queue."
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 5,
+          "cue": "[tone: key measurement highlight — 2.92–5.07 ns SLS Bind (31,532×) · 17.09× Thor INA238 Cut · +0 Ring-0 LoC]",
+          "visual_sync": "Visual scene two: Card two turns cyan as a capability barrier separates Proposer from Disposer and a Cinder microjoule valve cuts Jetson Thor shunt energy 17.09 times."
+        },
+        {
+          "priority": 2,
+          "rank_label": "Contextual",
+          "at_sec": 10.5,
+          "cue": "[click: commit-gate & energy-class badge lock (Board Power Sensor (Thor INA238))]",
+          "visual_sync": "Visual scene three: Card three locks in emerald beside a Ring-0 kernel meter reading 28,001 lines with plus-zero lines added."
+        },
+        {
+          "priority": 3,
+          "rank_label": "Ambient",
+          "at_sec": 0,
+          "cue": "[silence: zero background music bed behind speech for ≥20 dB foreground clarity]",
+          "visual_sync": "Clean studio narration channel (-16 LUFS stereo)."
+        }
+      ],
+      "source_sheet_url": "/sourcesheets/post-posix-single-level-store/",
+      "braille_transcript_url": "/transcripts/post-posix-single-level-store/"
+    },
+    {
+      "id": "numeric-regime-reconciliation",
+      "kind": "tv",
+      "title": "Where Anti-Float and Pro-Float Dogmas Fail: A Four-Regime Numeric Discipline, Systolic Tile Exactness, and Kulisch 4,352-Bit Energy Ledgers",
+      "short_title": "Four-Regime Numerics & Kulisch Ledgers",
+      "easy_title": "When Whole-Number Tables Beat Decimals and When Decimals Win",
+      "category": "Foundations & Thermodynamics",
+      "wcag_level": "WCAG 2.2 AA",
+      "iso_standard": "ISO 24495-1:2023",
+      "symbol_license": "CC-BY-SA-4.0",
+      "arasaac_embedded": false,
+      "concept_ids": [
+        "concept:deterministic-null",
+        "concept:measured-j",
+        "concept:reported-j",
+        "concept:source-sheet"
+      ],
+      "mulberry_symbols": [
+        {
+          "concept_id": "concept:deterministic-null",
+          "symbol_id": "mulberry:clipboard_list",
+          "unicode": "📋",
+          "core_word": "table",
+          "label": "Deterministic Null (Shape D)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:measured-j",
+          "symbol_id": "mulberry:electric_plug",
+          "unicode": "🔌",
+          "core_word": "real",
+          "label": "measured_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:reported-j",
+          "symbol_id": "mulberry:microchip",
+          "unicode": "🔲",
+          "core_word": "chip",
+          "label": "reported_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "mulberry:checklist_sheet",
+          "unicode": "📑",
+          "core_word": "check",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        }
+      ],
+      "tawasol_symbols": [
+        {
+          "concept_id": "concept:deterministic-null",
+          "symbol_id": "tawasol:lookup_table",
+          "unicode": "📋",
+          "core_word": "compare",
+          "label": "Deterministic Null (Shape D)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:measured-j",
+          "symbol_id": "tawasol:power_plug",
+          "unicode": "🔌",
+          "core_word": "wire",
+          "label": "measured_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:reported-j",
+          "symbol_id": "tawasol:processor_chip",
+          "unicode": "🔲",
+          "core_word": "count",
+          "label": "reported_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "tawasol:verified_list",
+          "unicode": "📑",
+          "core_word": "source",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        }
+      ],
+      "three_points_one_idea": [
+        "Neither integer-only nor float-only dogma holds everywhere: sub-bit lookup tables win 1.18 times on Jetson Thor shunt energy when weights spill cache, while pinned floating-point units win 1.66 to 4.75 times when cache-hot or batched.",
+        "Auditing our own earlier mainframe test showed a 2020 emulator bug—not IEEE-754 decimals—caused drift, and vertical pairwise trees keep native floating-point bit-identical across ten architectures.",
+        "Bounding systolic tiles to 512 taps stays exact inside 24-bit float mantissas, while a 4,352-bit Kulisch superaccumulator sums energy across 616 orders of magnitude without negative-joule cancellation."
+      ],
+      "one_idea_sentences": [
+        "Neither whole numbers alone nor decimal floats alone are best for every computer job.",
+        "Tiny lookup tables save energy when huge AI weights do not fit inside fast chip memory.",
+        "Built-in decimal float units run up to four times faster when weights fit in cache or run in batches.",
+        "Checking our earlier mainframe anomaly proved an old 2020 emulator was buggy, not standard decimals.",
+        "A 4,352-bit Kulisch ledger adds tiny and giant energy readings in any order without rounding mistakes."
+      ],
+      "visual_overview": "High-contrast studio diagram showing a four-quadrant numeric regime map, a Batch-1 versus Batch-64 cache crossover curve on Jetson Thor, and a glowing 68-word (4,352-bit) Kulisch exact energy accumulator bar.",
+      "ranked_sound_cues": [
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 0,
+          "cue": "[chime: opening three-point plain-language card — Four-Regime Numerics & Kulisch Ledgers]",
+          "visual_sync": "Visual scene one: Card one glows amber beside a crossover chart where 15-kilobyte LUT6 leads on 1-megabyte L2 cache spill while vertical f32 FPU bars surge ahead up to 4.75 times at Batch 64."
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 5,
+          "cue": "[tone: key measurement highlight — 1.18× LUT6 L2-Spill vs 4.75× FPU Batch · K≤512 Exact · 4,352b Kulisch]",
+          "visual_sync": "Visual scene two: Card two turns cyan as ten architecture icons lock onto digest 1407af32 with an amber note correcting the 2020 qemu-s390x emulator bug."
+        },
+        {
+          "priority": 2,
+          "rank_label": "Contextual",
+          "at_sec": 10.5,
+          "cue": "[click: commit-gate & energy-class badge lock (Board Shunt & Chip Counters)]",
+          "visual_sync": "Visual scene three: Card three locks in emerald as a 512-tap systolic tile and a 68-word Kulisch bitplane seal exact positive joule sums."
+        },
+        {
+          "priority": 3,
+          "rank_label": "Ambient",
+          "at_sec": 0,
+          "cue": "[silence: zero background music bed behind speech for ≥20 dB foreground clarity]",
+          "visual_sync": "Clean studio narration channel (-16 LUFS stereo)."
+        }
+      ],
+      "source_sheet_url": "/sourcesheets/numeric-regime-reconciliation/",
+      "braille_transcript_url": "/transcripts/numeric-regime-reconciliation/"
+    },
+    {
+      "id": "sel4-heterogeneous-hil-consensus",
+      "kind": "tv",
+      "title": "Zero-Write Hardware-in-the-Loop Consensus Under seL4: Six-Engine QCM6490 Lockstep, Encrypted Dual-Ethos-U55 XIP, and Layer-2 Precision Time",
+      "short_title": "37-PD seL4 Edge HIL & 6-Engine Lockstep",
+      "easy_title": "Six Chip Engines Checked Safely by Read-Only Safety Domains",
+      "category": "Hardware, Silicon & OS",
+      "wcag_level": "WCAG 2.2 AA",
+      "iso_standard": "ISO 24495-1:2023",
+      "symbol_license": "CC-BY-SA-4.0",
+      "arasaac_embedded": false,
+      "concept_ids": [
+        "concept:commit-gate",
+        "concept:reported-j",
+        "concept:source-sheet"
+      ],
+      "mulberry_symbols": [
+        {
+          "concept_id": "concept:commit-gate",
+          "symbol_id": "mulberry:security_gate",
+          "unicode": "🛡️",
+          "core_word": "stop",
+          "label": "commit gate",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:reported-j",
+          "symbol_id": "mulberry:microchip",
+          "unicode": "🔲",
+          "core_word": "chip",
+          "label": "reported_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "mulberry:checklist_sheet",
+          "unicode": "📑",
+          "core_word": "check",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        }
+      ],
+      "tawasol_symbols": [
+        {
+          "concept_id": "concept:commit-gate",
+          "symbol_id": "tawasol:safety_shield",
+          "unicode": "🛡️",
+          "core_word": "check",
+          "label": "commit gate",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:reported-j",
+          "symbol_id": "tawasol:processor_chip",
+          "unicode": "🔲",
+          "core_word": "count",
+          "label": "reported_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "tawasol:verified_list",
+          "unicode": "📑",
+          "core_word": "source",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        }
+      ],
+      "three_points_one_idea": [
+        "Thirty-seven isolated protection domains and three virtual machines under seL4 pass 12 of 12 cold reboots with 22 zero-write passive gates and 128 microjoules conserved to the exact integer.",
+        "On Qualcomm QCM6490, six distinct on-chip engines—ARM cores, Hexagon vector DSP, QNN neural containers, and Adreno GPU dot-product shaders—agree with zero-bit drift inside single-packet post-quantum-ready Ascon tunnels.",
+        "On Alif Ensemble E7 silicon, three-epoch AES-128 flash key rotation feeds two Ethos-U55 neural cores simultaneously in 432 cycles with hardware IEEE 1588 nanosecond timestamps and 144 Lean 4.36 theorems."
+      ],
+      "one_idea_sentences": [
+        "Modern edge boards contain six different kinds of processors on a single chip.",
+        "Normally those processors give slightly different answers and share unsafe memory.",
+        "Under the seL4 microkernel, 22 read-only safety domains check every answer without touching shared memory.",
+        "All six Qualcomm engines and two Alif neural cores agree bit for bit across 12 cold reboots.",
+        "One hundred forty-four computer-checked Lean theorems verify the math and the 128-microjoule budget."
+      ],
+      "visual_overview": "High-contrast studio topology showing a 37-domain seL4 grid with 22 emerald read-only gates, a six-engine Qualcomm QCM6490 cluster, and an Alif DK-E7 board firing dual Ethos-U55 cores over nine IEEE 1588 Layer-2 links.",
+      "ranked_sound_cues": [
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 0,
+          "cue": "[chime: opening three-point plain-language card — 37-PD seL4 Edge HIL & 6-Engine Lockstep]",
+          "visual_sync": "Visual scene one: Card one glows amber beside a 37-cell seL4 capability matrix where 22 passive gates shine emerald with read-only badges and a 128-microjoule conservation meter."
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 5,
+          "cue": "[tone: key measurement highlight — 37-PD seL4 (12/12 Boots) · 6-Engine QCM6490 · Dual Ethos-U55 · 144 Theorems]",
+          "visual_sync": "Visual scene two: Card two turns cyan as six Qualcomm QCM6490 compute blocks—ARM cores, Hexagon HVX, QNN containers, and Adreno GPU—merge into zero-bit consensus."
+        },
+        {
+          "priority": 2,
+          "rank_label": "Contextual",
+          "at_sec": 10.5,
+          "cue": "[click: commit-gate & energy-class badge lock (Board PMIC & seL4 Cinder Ledger)]",
+          "visual_sync": "Visual scene three: Card three locks in emerald as Alif E7 rotates three AES-128 flash keys, runs dual Ethos-U55 cores in parallel, and stamps nine Layer-2 PTP frames."
+        },
+        {
+          "priority": 3,
+          "rank_label": "Ambient",
+          "at_sec": 0,
+          "cue": "[silence: zero background music bed behind speech for ≥20 dB foreground clarity]",
+          "visual_sync": "Clean studio narration channel (-16 LUFS stereo)."
+        }
+      ],
+      "source_sheet_url": "/sourcesheets/sel4-heterogeneous-hil-consensus/",
+      "braille_transcript_url": "/transcripts/sel4-heterogeneous-hil-consensus/"
+    },
+    {
+      "id": "isa-agnostic-computing",
+      "kind": "tv",
+      "title": "ISA-Agnostic Computing Beyond the x86 and Arm Duopoly: Eleven-Architecture Bit-Invariance Across Endianness, Word Width, and Open Vector Fabrics",
+      "short_title": "Eleven-ISA Bit-Invariance Beyond Duopoly",
+      "easy_title": "One Safe Program Running Identically Across Eleven Chip Families",
+      "category": "Hardware, Silicon & OS",
+      "wcag_level": "WCAG 2.2 AA",
+      "iso_standard": "ISO 24495-1:2023",
+      "symbol_license": "CC-BY-SA-4.0",
+      "arasaac_embedded": false,
+      "concept_ids": [
+        "concept:energy-to-correct-completion",
+        "concept:deterministic-null",
+        "concept:source-sheet"
+      ],
+      "mulberry_symbols": [
+        {
+          "concept_id": "concept:energy-to-correct-completion",
+          "symbol_id": "mulberry:electricity",
+          "unicode": "⚡",
+          "core_word": "less",
+          "label": "energy to correct completion (J*)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:deterministic-null",
+          "symbol_id": "mulberry:clipboard_list",
+          "unicode": "📋",
+          "core_word": "table",
+          "label": "Deterministic Null (Shape D)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "mulberry:checklist_sheet",
+          "unicode": "📑",
+          "core_word": "check",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        }
+      ],
+      "tawasol_symbols": [
+        {
+          "concept_id": "concept:energy-to-correct-completion",
+          "symbol_id": "tawasol:electric_energy",
+          "unicode": "⚡",
+          "core_word": "power",
+          "label": "energy to correct completion (J*)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:deterministic-null",
+          "symbol_id": "tawasol:lookup_table",
+          "unicode": "📋",
+          "core_word": "compare",
+          "label": "Deterministic Null (Shape D)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "tawasol:verified_list",
+          "unicode": "📑",
+          "core_word": "source",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        }
+      ],
+      "three_points_one_idea": [
+        "Eleven compiled binaries spanning 32-bit and 64-bit word widths plus little-endian and big-endian byte orders all seal the exact same 256-bit cryptographic digest with zero-bit drift.",
+        "In 100 percent safe Rust without vendor C libraries, RISC-V RVA23 emits 632 native vector and bit-manipulation instructions alongside LoongArch64, OpenPOWER, IBM Z, and OpenSPARC V9.",
+        "Gosset lattice matrix products, 10,000-bit hyperdimensional lookups, and Merkle weight bundles stay byte-identical across all eleven CPU targets and fourteen global accelerator families."
+      ],
+      "one_idea_sentences": [
+        "Today almost all AI software is locked to two processor families and proprietary graphics libraries.",
+        "We compiled one memory-safe Rust engine across eleven processor targets, including RISC-V, OpenPOWER, LoongArch, and IBM Z.",
+        "Even 32-bit chips and big-endian mainframes produced the exact same 256-bit answer with zero bit drift.",
+        "Bare-metal RISC-V RVA23 generated 632 native vector instructions with zero unsafe code.",
+        "Open hardware communities can run verified workloads without vendor lock-in."
+      ],
+      "visual_overview": "High-contrast studio compass with eleven CPU architecture spokes grouped by 32/64-bit width and little/big-endian byte order, all locking onto central emerald BLAKE3 seal 840d67d0.",
+      "ranked_sound_cues": [
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 0,
+          "cue": "[chime: opening three-point plain-language card — Eleven-ISA Bit-Invariance Beyond Duopoly]",
+          "visual_sync": "Visual scene one: Card one glows amber beside a radial eleven-architecture compass spanning 32-bit, 64-bit, little-endian, and big-endian targets converging on digest 840d67d0."
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 5,
+          "cue": "[tone: key measurement highlight — 11 ELF/Mach-O Targets · {32b,64b}×{LSB,MSB} · 0-Bit Drift (840d67d0...)]",
+          "visual_sync": "Visual scene two: Card two turns cyan as RISC-V RVA23, LoongArch64, OpenPOWER, IBM Z, and OpenSPARC spokes pulse in safe Rust without vendor C blobs."
+        },
+        {
+          "priority": 2,
+          "rank_label": "Contextual",
+          "at_sec": 10.5,
+          "cue": "[click: commit-gate & energy-class badge lock (Multi-ISA Execution & Host Counters)]",
+          "visual_sync": "Visual scene three: Card three locks in emerald as Gosset E8 lattices and 10,000-bit hypervectors align across fourteen accelerator families."
+        },
+        {
+          "priority": 3,
+          "rank_label": "Ambient",
+          "at_sec": 0,
+          "cue": "[silence: zero background music bed behind speech for ≥20 dB foreground clarity]",
+          "visual_sync": "Clean studio narration channel (-16 LUFS stereo)."
+        }
+      ],
+      "source_sheet_url": "/sourcesheets/isa-agnostic-computing/",
+      "braille_transcript_url": "/transcripts/isa-agnostic-computing/"
+    },
+    {
+      "id": "rust-to-lean-six-kernel-extraction",
+      "kind": "tv",
+      "title": "Closing the Specification-to-Binary Trust Gap: Zero-Axiom Rust-to-Lean Functional Extraction and Six-Kernel Proof Replay",
+      "short_title": "Zero-Axiom Rust-to-Lean & 6-Kernel Replay",
+      "easy_title": "Translating Real Rust Code Into Math Checked by Six Independent Referees",
+      "category": "Reality Code Engine",
+      "wcag_level": "WCAG 2.2 AA",
+      "iso_standard": "ISO 24495-1:2023",
+      "symbol_license": "CC-BY-SA-4.0",
+      "arasaac_embedded": false,
+      "concept_ids": [
+        "concept:energy-to-correct-completion",
+        "concept:source-sheet"
+      ],
+      "mulberry_symbols": [
+        {
+          "concept_id": "concept:energy-to-correct-completion",
+          "symbol_id": "mulberry:electricity",
+          "unicode": "⚡",
+          "core_word": "less",
+          "label": "energy to correct completion (J*)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "mulberry:checklist_sheet",
+          "unicode": "📑",
+          "core_word": "check",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        }
+      ],
+      "tawasol_symbols": [
+        {
+          "concept_id": "concept:energy-to-correct-completion",
+          "symbol_id": "tawasol:electric_energy",
+          "unicode": "⚡",
+          "core_word": "power",
+          "label": "energy to correct completion (J*)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "tawasol:verified_list",
+          "unicode": "📑",
+          "core_word": "source",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        }
+      ],
+      "three_points_one_idea": [
+        "Instead of hand-writing a separate math model that might drift from real code, Inria Charon and Aeneas translate actual no-std Rust compiler intermediate code into Lean 4 with zero opaque axioms.",
+        "All seven extracted Rust kernels are machine-checked for total panic-freedom, integer overflow safety, and exact mathematical refinement alongside constructive counterexamples where bounds break.",
+        "Every proof term is replayed from scratch across six independent verifiers—Lean paranoid, lean4lean, nanoda, con-leche, con-ron, and Lean default—across more than 58,600 declarations."
+      ],
+      "one_idea_sentences": [
+        "Usually scientists prove math on paper while programmers write separate code that might still crash.",
+        "Charon and Aeneas translate real Rust compiler code straight into Lean math with zero hidden shortcuts.",
+        "All seven core functions are checked so they never crash or overflow whole numbers.",
+        "We also show the exact boundary numbers where going one step too far would fail.",
+        "Six independent proof-checking programs verify every single step from scratch."
+      ],
+      "visual_overview": "High-contrast studio pipeline tracing a #![no_std] Rust MIR block through Inria Charon and Aeneas into a glowing six-sided hexagon of independent Lean proof checkers alongside three rose tightness-boundary markers.",
+      "ranked_sound_cues": [
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 0,
+          "cue": "[chime: opening three-point plain-language card — Zero-Axiom Rust-to-Lean & 6-Kernel Replay]",
+          "visual_sync": "Visual scene one: Card one glows amber as a Rust MIR code block streams through Charon and Aeneas into pure Lean 4 with a zero-opaque-axiom seal."
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 5,
+          "cue": "[tone: key measurement highlight — 7 Charon+Aeneas Rust MIR Proofs · 0 Opaque Axioms · 6/6 Independent Kernels]",
+          "visual_sync": "Visual scene two: Card two turns cyan as seven panic-free refinement checkmarks light up beside sharp boundary markers at 2 to the 24 plus 1 and 9-tap DSP48E2 overflow."
+        },
+        {
+          "priority": 2,
+          "rank_label": "Contextual",
+          "at_sec": 10.5,
+          "cue": "[click: commit-gate & energy-class badge lock (Formal Extraction & 6-Kernel Proof)]",
+          "visual_sync": "Visual scene three: Card three locks in emerald as all six independent proof-kernel vertices—paranoid, lean4lean, nanoda, con-leche, con-ron, and default—flash green."
+        },
+        {
+          "priority": 3,
+          "rank_label": "Ambient",
+          "at_sec": 0,
+          "cue": "[silence: zero background music bed behind speech for ≥20 dB foreground clarity]",
+          "visual_sync": "Clean studio narration channel (-16 LUFS stereo)."
+        }
+      ],
+      "source_sheet_url": "/sourcesheets/rust-to-lean-six-kernel-extraction/",
+      "braille_transcript_url": "/transcripts/rust-to-lean-six-kernel-extraction/"
     },
     {
       "id": "software-automation-pipelines",
@@ -3978,6 +4717,372 @@
     }
   ],
   "radio_episodes": [
+    {
+      "id": "ep23-sel4-hil-consensus-and-six-kernel-extraction",
+      "number": 23,
+      "kind": "radio",
+      "title": "Ep 23 · Zero-Write 37-PD seL4 Edge Consensus & Six-Kernel Rust-to-Lean Replay",
+      "easy_title": "Ep 23: Zero-Write 37-PD seL4 Edge Consensus & Six-Kernel Rust-to-Lean Replay",
+      "panel": [
+        "Elena",
+        "Sean",
+        "Tariq",
+        "Claire"
+      ],
+      "wcag_level": "WCAG 2.2 AA",
+      "iso_standard": "ISO 24495-1:2023",
+      "symbol_license": "CC-BY-SA-4.0",
+      "arasaac_embedded": false,
+      "concept_ids": [
+        "concept:energy-to-correct-completion",
+        "concept:commit-gate",
+        "concept:source-sheet"
+      ],
+      "mulberry_symbols": [
+        {
+          "concept_id": "concept:energy-to-correct-completion",
+          "symbol_id": "mulberry:electricity",
+          "unicode": "⚡",
+          "core_word": "less",
+          "label": "energy to correct completion (J*)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:commit-gate",
+          "symbol_id": "mulberry:security_gate",
+          "unicode": "🛡️",
+          "core_word": "stop",
+          "label": "commit gate",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "mulberry:checklist_sheet",
+          "unicode": "📑",
+          "core_word": "check",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        }
+      ],
+      "tawasol_symbols": [
+        {
+          "concept_id": "concept:energy-to-correct-completion",
+          "symbol_id": "tawasol:electric_energy",
+          "unicode": "⚡",
+          "core_word": "power",
+          "label": "energy to correct completion (J*)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:commit-gate",
+          "symbol_id": "tawasol:safety_shield",
+          "unicode": "🛡️",
+          "core_word": "check",
+          "label": "commit gate",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "tawasol:verified_list",
+          "unicode": "📑",
+          "core_word": "source",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        }
+      ],
+      "one_idea_sentences": [
+        "Episode 23 is a four-voice research conversation with Elena, Sean, Tariq, Claire.",
+        "Topic in plain words: Elena, Sean, Claire, and Tariq audit Horizon H62 (37-PD + 3-VM seL4, 6-engine QCM6490 lockstep, Alif E7 tri-epoch AES-128 + dual Ethos-U55 + IEEE 1588 PTP, 144 Lean theorems) and Horizons H27/H30 (zero-axiom Charon + Aeneas Rust MIR extraction & 6-kernel replay).",
+        "Welcome to Episode twenty-three of OpenIE Research Radio!",
+        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
+        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
+      ],
+      "ranked_sound_cues": [
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 0,
+          "cue": "[broadcast tone: Episode 23 roundtable start — Elena, Sean, Tariq, Claire]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 2.67,
+          "cue": "[citation cue @ 0:02 — STUDIES #36 & #38: 37-PD seL4 Edge HIL + Zero-Axiom Rust-to-Lean 6-Kernel]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 68.905,
+          "cue": "[citation cue @ 1:08 — 37-PD seL4 HIL: 12/12 Cold Reboots · 22 Zero-Write Gates · 128 µJ Conserved]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 143.654,
+          "cue": "[citation cue @ 2:23 — THEOREM #100: 6-Engine QCM6490 Lockstep via OpSUDotAccSat +128 Bias Cancel]"
+        },
+        {
+          "priority": 3,
+          "rank_label": "Ambient",
+          "at_sec": 0,
+          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
+        }
+      ],
+      "source_sheet_slug": "sel4-heterogeneous-hil-consensus",
+      "source_sheet_url": "/sourcesheets/sel4-heterogeneous-hil-consensus/",
+      "braille_transcript_url": "/transcripts/ep23-sel4-hil-consensus-and-six-kernel-extraction/"
+    },
+    {
+      "id": "ep22-numeric-reconciliation-and-eleven-isa-invariance",
+      "number": 22,
+      "kind": "radio",
+      "title": "Ep 22 · Four-Regime Numerics, Kulisch Ledgers & Eleven-ISA Bit-Invariance",
+      "easy_title": "Ep 22: Four-Regime Numerics, Kulisch Ledgers & Eleven-ISA Bit-Invariance",
+      "panel": [
+        "Mei",
+        "Liam",
+        "Rohan",
+        "Kwame"
+      ],
+      "wcag_level": "WCAG 2.2 AA",
+      "iso_standard": "ISO 24495-1:2023",
+      "symbol_license": "CC-BY-SA-4.0",
+      "arasaac_embedded": false,
+      "concept_ids": [
+        "concept:measured-j",
+        "concept:codon-lookup-nucleus",
+        "concept:source-sheet"
+      ],
+      "mulberry_symbols": [
+        {
+          "concept_id": "concept:measured-j",
+          "symbol_id": "mulberry:electric_plug",
+          "unicode": "🔌",
+          "core_word": "real",
+          "label": "measured_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:codon-lookup-nucleus",
+          "symbol_id": "mulberry:grid_cells",
+          "unicode": "🧬",
+          "core_word": "grid",
+          "label": "64-Codon Lookup Nucleus",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "mulberry:checklist_sheet",
+          "unicode": "📑",
+          "core_word": "check",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        }
+      ],
+      "tawasol_symbols": [
+        {
+          "concept_id": "concept:measured-j",
+          "symbol_id": "tawasol:power_plug",
+          "unicode": "🔌",
+          "core_word": "wire",
+          "label": "measured_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:codon-lookup-nucleus",
+          "symbol_id": "tawasol:code_grid",
+          "unicode": "🧬",
+          "core_word": "small",
+          "label": "64-Codon Lookup Nucleus",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "tawasol:verified_list",
+          "unicode": "📑",
+          "core_word": "source",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        }
+      ],
+      "one_idea_sentences": [
+        "Episode 22 is a four-voice research conversation with Mei, Liam, Rohan, Kwame.",
+        "Topic in plain words: Mei, Liam, Rohan, and Kwame audit the Horizon H33 qemu-s390x self-correction, LUT6 vs f32 cache crossover, K<=512 systolic exactness, 4,352-bit Kulisch superaccumulators, and 11-architecture bit-invariance (BLAKE3 840d67d0...) across {32b,64b}×{LSB,MSB}.",
+        "Welcome to Episode twenty-two of OpenIE Research Radio!",
+        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
+        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
+      ],
+      "ranked_sound_cues": [
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 0,
+          "cue": "[broadcast tone: Episode 22 roundtable start — Mei, Liam, Rohan, Kwame]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 2.67,
+          "cue": "[citation cue @ 0:02 — STUDIES #35 & #37: Four-Regime Numerics + Eleven-ISA Bit-Invariance]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 35.638,
+          "cue": "[citation cue @ 0:35 — SELF-CORRECTION: H33 Root Cause: 2020 qemu-s390x 5.1.0 TCG Vector Bug]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 193.93,
+          "cue": "[citation cue @ 3:13 — CACHE CROSSOVER: Batch=1 L2 Spill (1.18× LUT6) vs Batch=64 FPU (1.66×–4.75×)]"
+        },
+        {
+          "priority": 3,
+          "rank_label": "Ambient",
+          "at_sec": 0,
+          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
+        }
+      ],
+      "source_sheet_slug": "numeric-regime-reconciliation",
+      "source_sheet_url": "/sourcesheets/numeric-regime-reconciliation/",
+      "braille_transcript_url": "/transcripts/ep22-numeric-reconciliation-and-eleven-isa-invariance/"
+    },
+    {
+      "id": "ep21-liquid-silicon-and-post-posix-sls",
+      "number": 21,
+      "kind": "radio",
+      "title": "Ep 21 · Liquid Silicon & the Post-POSIX Single-Level Store",
+      "easy_title": "Ep 21: Liquid Silicon & the Post-POSIX Single-Level Store",
+      "panel": [
+        "Cecily",
+        "Marcus",
+        "Claire",
+        "Devon"
+      ],
+      "wcag_level": "WCAG 2.2 AA",
+      "iso_standard": "ISO 24495-1:2023",
+      "symbol_license": "CC-BY-SA-4.0",
+      "arasaac_embedded": false,
+      "concept_ids": [
+        "concept:energy-to-correct-completion",
+        "concept:measured-j",
+        "concept:source-sheet"
+      ],
+      "mulberry_symbols": [
+        {
+          "concept_id": "concept:energy-to-correct-completion",
+          "symbol_id": "mulberry:electricity",
+          "unicode": "⚡",
+          "core_word": "less",
+          "label": "energy to correct completion (J*)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:measured-j",
+          "symbol_id": "mulberry:electric_plug",
+          "unicode": "🔌",
+          "core_word": "real",
+          "label": "measured_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "mulberry:checklist_sheet",
+          "unicode": "📑",
+          "core_word": "check",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        }
+      ],
+      "tawasol_symbols": [
+        {
+          "concept_id": "concept:energy-to-correct-completion",
+          "symbol_id": "tawasol:electric_energy",
+          "unicode": "⚡",
+          "core_word": "power",
+          "label": "energy to correct completion (J*)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:measured-j",
+          "symbol_id": "tawasol:power_plug",
+          "unicode": "🔌",
+          "core_word": "wire",
+          "label": "measured_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "tawasol:verified_list",
+          "unicode": "📑",
+          "core_word": "source",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        }
+      ],
+      "one_idea_sentences": [
+        "Episode 21 is a four-voice research conversation with Cecily, Marcus, Claire, Devon.",
+        "Topic in plain words: Cecily, Marcus, Devon, and Claire audit 4-vendor GPU SRAM Liquid Silicon (BLAKE3 75c803d6..., 46.29× GPU speedup, 53.0× Mill-Core, 42.1× Thor INA238 cut) alongside WAIOS-SLS-ZC1 zero-copy binding (2.92–5.07 ns = 31,532×) and Cinder containment (+0 Ring-0 LoC).",
+        "Welcome back to OpenIE Research Radio!",
+        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
+        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
+      ],
+      "ranked_sound_cues": [
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 0,
+          "cue": "[broadcast tone: Episode 21 roundtable start — Cecily, Marcus, Claire, Devon]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 2.67,
+          "cue": "[citation cue @ 0:02 — STUDIES #33 & #34: Liquid Silicon + Post-POSIX Single-Level Store]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 70.518,
+          "cue": "[citation cue @ 1:10 — 4-VENDOR BLAKE3: Fused Workgroup SRAM WGSL (75c803d6...)]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 199.286,
+          "cue": "[citation cue @ 3:19 — 42.1× THOR SHUNT: Live Mill-Core Solidification (measured_j ⊥ reported_j)]"
+        },
+        {
+          "priority": 3,
+          "rank_label": "Ambient",
+          "at_sec": 0,
+          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
+        }
+      ],
+      "source_sheet_slug": "liquid-silicon",
+      "source_sheet_url": "/sourcesheets/liquid-silicon/",
+      "braille_transcript_url": "/transcripts/ep21-liquid-silicon-and-post-posix-sls/"
+    },
     {
       "id": "ep20-software-automation-pipelines",
       "number": 20,

@@ -1,0 +1,42 @@
+WEBVTT
+NOTE OpenIE Research TV v3.4 — isa-agnostic-computing (45s) Narrator Osato
+
+1
+00:00:00.300 --> 00:00:05.976
+First, eleven compiled binaries spanning 32-bit and 64-bit word widths plus little-endian and
+
+2
+00:00:05.976 --> 00:00:11.835
+big-endian byte orders all seal the exact same 256-bit cryptographic digest with zero-bit drift.
+
+3
+00:00:12.255 --> 00:00:16.628
+Second, in 100 percent safe Rust without vendor C libraries,
+
+4
+00:00:16.628 --> 00:00:26.031
+RISC-V RVA23 emits 632 native vector and bit-manipulation instructions alongside LoongArch64, OpenPOWER, IBM Z, and OpenSPARC V9.
+
+5
+00:00:26.451 --> 00:00:30.605
+Third, Gosset lattice matrix products, 10,000-bit hyperdimensional lookups,
+
+6
+00:00:30.605 --> 00:00:37.086
+and Merkle weight bundles stay byte-identical across all eleven CPU targets and fourteen global accelerator families.
+
+7
+00:00:37.506 --> 00:00:43.086
+Most C++ ML runtimes silently assume 64-bit little-endian x86 or Arm memory layouts.
+
+8
+00:00:43.086 --> 00:00:50.259
+Eliminating unsafe pointer casts makes big-endian mainframes and 32-bit embedded chips first-class citizens.
+
+9
+00:00:50.679 --> 00:00:56.337
+All eleven targets seal universal digest 840d67d0, Gosset E8 digest d269ed6d,
+
+10
+00:00:56.337 --> 00:01:04.124
+and Merkle root 3c28290e with zero bits of cross-architecture drift under Signed Provenance, Self-Checked.

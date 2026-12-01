@@ -1,0 +1,42 @@
+WEBVTT
+NOTE OpenIE Research TV v3.4 — sel4-heterogeneous-hil-consensus (45s) Narrator Samayra
+
+1
+00:00:00.300 --> 00:00:07.172
+First, thirty-seven isolated protection domains and three virtual machines under seL4 pass 12 of 12
+
+2
+00:00:07.172 --> 00:00:13.905
+cold reboots with 22 zero-write passive gates and 128 microjoules conserved to the exact integer.
+
+3
+00:00:14.325 --> 00:00:22.876
+Second, on Qualcomm QCM6490, six distinct on-chip engines—ARM cores, Hexagon vector DSP, QNN neural containers,
+
+4
+00:00:22.876 --> 00:00:31.736
+and Adreno GPU dot-product shaders—agree with zero-bit drift inside single-packet post-quantum-ready Ascon tunnels.
+
+5
+00:00:32.156 --> 00:00:40.827
+Third, on Alif Ensemble E7 silicon, three-epoch AES-128 flash key rotation feeds two Ethos-U55 neural
+
+6
+00:00:40.827 --> 00:00:50.100
+cores simultaneously in 432 cycles with hardware IEEE 1588 nanosecond timestamps and 144 Lean 4.36 theorems.
+
+7
+00:00:50.520 --> 00:00:54.855
+Because all 22 consensus gates hold strictly read-only capability mappings,
+
+8
+00:00:54.855 --> 00:01:00.866
+they contribute zero arena mutation overhead and cannot corrupt shared state even under fault injection.
+
+9
+00:01:01.286 --> 00:01:06.239
+Across five fleet initiators and live seL4 hardware-in-the-loop,
+
+10
+00:01:06.239 --> 00:01:18.080
+1,397-byte X25519-Ascon datagrams arrive with zero Wi-Fi fragmentation while conserving all 128 minted microjoules under Signed Provenance, Self-Checked.

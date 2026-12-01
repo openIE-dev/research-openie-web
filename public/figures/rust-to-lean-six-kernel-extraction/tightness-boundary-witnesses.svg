@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="800" viewBox="0 0 1240 800" role="img" aria-labelledby="ext2-t ext2-d">
+  <title id="ext2-t">Paired Constructive Safety Theorems and +1-Step Failure Witnesses Eliminating Vacuous Specifications</title>
+  <desc id="ext2-d">Three-lane technical diagram showing paired positive safety theorems (green) and +1-step constructive failure witnesses (rose/amber) across WaiosProofs: (1) KulischExactFloat.lean proving K &lt;= 512 INT8xINT8 tile sums &lt;= 8,258,048 &lt; 16,777,216 (ulp = 1, 0 drift) paired with z = 16,777,217 = 2^24 + 1 rounding to 16,777,216 != z under RNE; (2) RrnsFaultHealing.lean proving d_H &gt;= 3 across [-1,890,071,540, +1,890,071,540] over moduli {241, 247, 251, 253, 255, 256} paired with x = +1,890,071,541 vs y = -1,890,071,540 collapsing to d_H = 2; and (3) Dsp48e2DualSimd.lean proving 0 lane crosstalk across 8 taps (|sub1| &lt;= 129,032 &lt; 131,072) via +2^17 borrow bias paired with 9-tap extremal witness (w1 = -127, x = 127) overflowing sub1 = -145,161 &lt; -131,072.</desc>
+  <defs>
+    <linearGradient id="bg-ext2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#040814"/>
+      <stop offset="52%" stop-color="#07182d"/>
+      <stop offset="100%" stop-color="#042422"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1240" height="800" rx="16" fill="url(#bg-ext2)"/>
+
+  <text x="30" y="40" fill="#f8fafc" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="20.5" font-weight="800">Eliminating Vacuous Specifications: Paired Safety Bounds &amp; +1-Step Failure Witnesses</text>
+  <text x="30" y="63" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11.2">Sections 3 &amp; 5 · Every Hardware Parameter K_max Is Proved Safe on [&lt;= K_max] AND Constructively Refuted at [K_max + 1]</text>
+
+  <!-- Column Labels -->
+  <text x="315" y="92" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11.5" font-weight="800" text-anchor="middle">CONSTRUCTIVE POSITIVE SAFETY ZONE (PROVED EXACT)</text>
+  <text x="925" y="92" fill="#fda4af" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11.5" font-weight="800" text-anchor="middle">PAIRED +1-STEP FAILURE / TIGHTNESS WITNESS (PROVED BROKEN)</text>
+
+  <!-- ROW 1: KulischExactFloat.lean -->
+  <rect x="26" y="104" width="1188" height="202" rx="14" fill="#0d1729" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="46" y="130" fill="#22d3ee" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="800">1 · Module: KulischExactFloat.lean (Theorems 1–4) — Systolic / Tensor-Core FP32 Integer Exactness</text>
+
+  <rect x="46" y="144" width="548" height="144" rx="10" fill="#062c24" stroke="#34d399" stroke-width="1.6"/>
+  <text x="64" y="168" fill="#6ee7b7" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800">Safe Bound: K_tile &lt;= 512 Signed INT8 × INT8 Taps</text>
+  <text x="64" y="192" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6">• ∀ w_k, x_k ∈ [-127, 127]: |w_k * x_k| &lt;= 16,129</text>
+  <text x="64" y="214" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6" font-weight="700">• |Σ_{k=1..512} w_k x_k| &lt;= 8,258,048 &lt; 2^24 = 16,777,216</text>
+  <text x="64" y="236" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6" font-weight="700">• binary32RneGrid(acc) = acc (ulp = 1, ZERO rounding!)</text>
+  <text x="64" y="258" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.3">• Sequential fold == Systolic binary tree == Permuted workers</text>
+  <text x="64" y="276" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="9.8">Extracted Rust gate: kulisch_safe_tile_bound_ok(k : Std.U32)</text>
+
+  <rect x="646" y="144" width="548" height="144" rx="10" fill="#29121e" stroke="#fb7185" stroke-width="1.6"/>
+  <text x="664" y="168" fill="#fda4af" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800">Boundary Witness: z = 2^24 + 1 = 16,777,217 (Octave ulp = 2)</text>
+  <text x="664" y="192" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6">• Enters binary32 octave [2^24, 2^25) where grid spacing = 2</text>
+  <text x="664" y="214" fill="#fda4af" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6" font-weight="700">• z % 2 = 1 -&gt; binary32RneGrid(16,777,217) = 16,777,216 != z!</text>
+  <text x="664" y="236" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6">• Low bit lost under round-to-nearest-even (RNE)!</text>
+  <text x="664" y="258" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.3">• Explains why un-tiled K &gt; 1,040 Tensor-Core sums drift across</text>
+  <text x="664" y="276" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.3">  vendors, and detects undocumented 19-bit TF32 mode on startup.</text>
+
+  <!-- ROW 2: RrnsFaultHealing.lean -->
+  <rect x="26" y="320" width="1188" height="202" rx="14" fill="#0d1729" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="46" y="346" fill="#34d399" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="800">2 · Module: RrnsFaultHealing.lean (Theorems 5–8) — Six-Channel Cosmic-Ray / SRAM Fault Healing</text>
+
+  <rect x="46" y="360" width="548" height="144" rx="10" fill="#062c24" stroke="#34d399" stroke-width="1.6"/>
+  <text x="64" y="384" fill="#6ee7b7" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800">Safe Horizon: x, y ∈ [-1,890,071,540, +1,890,071,540]</text>
+  <text x="64" y="408" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6">• Moduli M = {241, 247, 251, 253, 255, 256} (15 Bézout pairs &lt;= 127)</text>
+  <text x="64" y="430" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6" font-weight="700">• |x - y| &lt;= 3,780,143,080 &lt; 241*247*251*253 = 3,780,143,081</text>
+  <text x="64" y="452" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6" font-weight="700">• At most 3 channels match -&gt; rrnsHamming6(x, y) &gt;= 3!</text>
+  <text x="64" y="474" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.3">• Radius-1 cosmic-ray fault balls are 100% disjoint (0 retries)</text>
+  <text x="64" y="492" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="9.8">Proved via constructive Gauss–Euclid (0 Classical.choice)</text>
+
+  <rect x="646" y="360" width="548" height="144" rx="10" fill="#29121e" stroke="#fb7185" stroke-width="1.6"/>
+  <text x="664" y="384" fill="#fda4af" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800">Boundary Witness: x = +1,890,071,541 vs. y = -1,890,071,540</text>
+  <text x="664" y="408" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6">• Just +1 integer past the symmetric safe horizon:</text>
+  <text x="664" y="430" fill="#fda4af" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6" font-weight="700">• x - y = 3,780,143,081 == 241 * 247 * 251 * 253 (exact LCM!)</text>
+  <text x="664" y="452" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6" font-weight="700">• All 4 smallest channels collide -&gt; rrnsHamming6(x, y) == 2!</text>
+  <text x="664" y="474" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.3">• Radius-1 single-error balls overlap; unique healing fails!</text>
+  <text x="664" y="492" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.3">• Proves [-1,890,071,540, +1,890,071,540] is the exact maximum.</text>
+
+  <!-- ROW 3: Dsp48e2DualSimd.lean -->
+  <rect x="26" y="536" width="1188" height="238" rx="14" fill="#0d1729" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="46" y="562" fill="#fde68a" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="800">3 · Module: Dsp48e2DualSimd.lean (Theorems 9–12) — Dual-INT8 Packing on 27×18-&gt;45b Xilinx DSP48E2 Slices</text>
+
+  <rect x="46" y="576" width="548" height="148" rx="10" fill="#062c24" stroke="#34d399" stroke-width="1.6"/>
+  <text x="64" y="600" fill="#6ee7b7" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800">Safe Subtile: T &lt;= 8 Signed INT8 × INT8 Taps per Readout</text>
+  <text x="64" y="624" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6">• Pack A = w0 * 2^18 + w1; P_48 = sub0 * 2^18 + sub1</text>
+  <text x="64" y="646" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6" font-weight="700">• Over 8 taps: |sub1| &lt;= 8 * 16,129 = 129,032 &lt; 2^17 = 131,072</text>
+  <text x="64" y="668" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6" font-weight="700">• +2^17 borrow bias extracts (sub0, sub1) with ZERO crosstalk!</text>
+  <text x="64" y="690" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.3">• Doubles throughput across all 1,248 DSP48E2s on Kria KV260</text>
+  <text x="64" y="708" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="9.8">Extracted with truncating % branch in dsp48e2_pack_and_extract_dual_i8</text>
+
+  <rect x="646" y="576" width="548" height="148" rx="10" fill="#29121e" stroke="#fb7185" stroke-width="1.6"/>
+  <text x="664" y="600" fill="#fda4af" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800">Boundary Witness: T = 9 Taps (w1 = -127, x = +127)</text>
+  <text x="664" y="624" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6">• Adding a 9th tap without accumulator readout:</text>
+  <text x="664" y="646" fill="#fda4af" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6" font-weight="700">• sub1 = 9 * (-16,129) = -145,161 &lt; -131,072 = -2^17 (OVERFLOW!)</text>
+  <text x="664" y="668" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6" font-weight="700">• Lower signed 18-bit lane borrows across bit 18 into upper lane0!</text>
+  <text x="664" y="690" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.3">• Corrupts extractLane0(P_48) != sub0 and wraps extractLane1!</text>
+  <text x="664" y="708" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.3">• Proves T = 8 taps is the exact physical RTL subtile ceiling.</text>
+
+  <text x="620" y="754" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.4" text-anchor="middle">Combined with Spec ⊥ Impl 100% AST Mutant Kill Gate (0/200 &amp; 0/800 Escapes vs. 199/200 Shared-Context Naive Specs in Kit #8)</text>
+</svg>

@@ -1,0 +1,51 @@
+WEBVTT
+Kind: captions
+Language: en
+
+1
+00:00:00.240 --> 00:00:06.368 line:72%
+First, four rival graphics chips
+from Apple, AMD, NVIDIA, and
+Qualcomm run one fused on-chip
+
+2
+00:00:06.368 --> 00:00:12.563 line:72%
+memory kernel and seal the exact
+same cryptographic digest at up
+to 46.29 times higher speed.
+
+3
+00:00:12.903 --> 00:00:16.589 line:72%
+Second, repeated workload
+patterns solidify live into
+
+4
+00:00:16.589 --> 00:00:19.283 line:72%
+compact lookup mill cores that
+run 53.0
+
+5
+00:00:19.283 --> 00:00:22.763 line:72%
+times faster on Apple M3 Ultra
+and cut Jetson Thor
+
+6
+00:00:22.763 --> 00:00:25.390 line:72%
+circuit-board shunt energy 42.1
+times.
+
+7
+00:00:25.730 --> 00:00:31.075 line:72%
+Third, pre-staging four likely
+next branches commits matching
+arrivals in 3.45 to
+
+8
+00:00:31.075 --> 00:00:34.628 line:72%
+4.61 microseconds while
+bare-metal hypervisor domains
+
+9
+00:00:34.628 --> 00:00:36.883 line:72%
+revoke unused memory to all
+zeros.

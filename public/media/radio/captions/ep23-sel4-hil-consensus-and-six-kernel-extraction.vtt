@@ -1,0 +1,75 @@
+WEBVTT
+Kind: captions
+Language: en
+
+1
+00:00:01.870 --> 00:00:34.185
+<v Elena>Welcome to Episode twenty-three of OpenIE Research Radio! I am Elena, joined by Sean—our Irish verification skeptic—Claire on formal verification and seL4 capability architecture, and Tariq on embedded silicon and precision timing. Today we close the loop from physical edge microcontrollers and 37-domain hypervisors all the way up to mechanical Rust-to-Lean compiler extraction and six-kernel proof replay in Studies thirty-six and thirty-eight! Sean, set the stakes for us.
+
+2
+00:00:34.445 --> 00:01:07.745
+<v Sean>Gladly, Elena! Anyone can claim 'high assurance' on a slide deck, but two hard questions always trip up real cyber-physical systems. First, on heterogeneous edge chips where CPUs, DSPs, GPUs, and neural accelerators share a board, how do you verify consensus without letting a buggy monitor corrupt shared memory—or stalling over fragmented Wi-Fi packets? Second, when you wave Lean theorems around, how do we know your Lean file matches the actual Rust code that compiles, rather than a hand-tidied toy model?
+
+3
+00:01:08.105 --> 00:01:49.626
+<v Tariq>Let us tackle physical edge consensus first in Study thirty-six—Horizon H62! Under seL4 Microkit 2.1.0, our system manifest statically allocates 3,831 CapDL capability objects across 37 protection domains and three Stage-2 virtual machines, passing 12 out of 12 cold reboots and 336 out of 336 consensus rounds. Twenty-two of those protection domains are passive MCS verification gates configured with perms equals read-only: zero writable shared memory mappings, so the referees contribute zero microjoules of arena mutation overhead and physically cannot corrupt state!
+
+4
+00:01:49.886 --> 00:02:22.494
+<v Sean>Now look inside the Qualcomm QCM6490 SoC on Particle Tachyon, Tariq! You run Cortex-A55, Cortex-A78, Hexagon v68 HVX 128-byte vectors, a persistent QAIRT v2.42 dot-dlc neural container across QNN CPU and HTP backends, AND an Adreno 643 Vulkan compute shader. Adreno's hardware dot instruction multiplies signed weights by unsigned activations—how did all six engines hit zero-bit drift?
+
+5
+00:02:22.854 --> 00:03:19.510
+<v Claire>That is Centennial Quad-Stack Theorem number 100 in Lean 4.36! Adreno 643 lowers SPIR-V 1.6 opcode 4455—OpSUDotAccSat—into a native four-way signed-weight by unsigned-activation dot-accumulate instruction in 131.8 microseconds. Given signed Stage-5 activations a_k in minus 128 to plus 127, we shift u_k equals a_k plus 128 into 0 to 255 and initialize the integer accumulator minus 128 times the four-weight sum. Algebraically over integers, those two bias terms cancel to the exact bit—so all six QCM6490 engines lock onto WAIOSDOT 0x83e67ea5 with qflags equals 0xFFFF at two watts on the USB-C PMIC!
+
+6
+00:03:19.870 --> 00:03:57.731
+<v Tariq>And look at how those five 128-byte capsules cross the network: we rotate to an Epoch-3 X25519 key paired with NIST SP 800-232 Ascon-AEAD128, keeping the entire authenticated UDP datagram at 1,397 bytes—strictly below the 1,472-byte IPv4 Wi-Fi MTU! Across all five fleet initiators and live seL4 hardware-in-the-loop at 89.3 milliseconds round-trip, rx_ttl arrives at 64 with zero relay hops and zero IP fragmentation stalls!
+
+7
+00:03:58.091 --> 00:04:14.961
+<v Elena>Now take us across the raw Layer-2 Ethernet bridge to the physical Alif Ensemble E7 microcontroller board! Tariq, what happens across OSPI0 flash, the two Ethos-U55 neural processing units, and IEEE 1588 precision time?
+
+8
+00:04:15.321 --> 00:05:07.510
+<v Tariq>On physical Alif Ensemble E7 Rev B4 silicon, the M55 high-performance core negotiates with the SE-RTSS secure enclave over MHU0 to rotate three distinct 128-bit hardware AES keys across OSPI0 execute-in-place flash slots! Then it fires both neural accelerators—Ethos-U55-256 on SRAM0 and Ethos-U55-128 on SRAM1—concurrently in parallel, completing in 432 high-efficiency cycles and executing all seven Arm Vela stages across 22 operators with zero percent CPU fallback! Simultaneously, the Synopsys DWMAC controller captures 282 hardware IEEE 1588-2008 nanosecond TX timestamps across nine 142-byte Layer-2 frames!
+
+9
+00:05:07.770 --> 00:05:30.803
+<v Sean>Let me check one subtle detail in Horizon H62 before we jump to Study thirty-eight: in Slot N fixed-point closure, you report Q8 distance equals zero while Q12 sub-distance equals 512. Why keep Q12 non-zero—and do you ever mix the QCM6490 2-watt PMIC reading with the 128-microjoule seL4 Cinder ledger?
+
+10
+00:05:31.163 --> 00:06:00.850
+<v Claire>Never mixed! QCM6490 USB-C PMIC milliwatts and seL4 Cinder microjoules—112 plus 11 plus 1 plus 4 equals 128 microjoules across the 37 domains—live on strictly separate rows. And keeping Q12 sub-distance at 512 while coarse Q8 drift closes to zero means consensus gates agree on the observable lattice without erasing fine-grain provenance digests needed for O(1) epoch rollback!
+
+11
+00:06:01.210 --> 00:06:24.055
+<v Elena>Now Sean's second big question brings us straight into Study thirty-eight: Closing the Specification-to-Binary Trust Gap! Claire, Horizon H62 reached 103 Quad-Stack and 144 total choice-free Lean 4.36 theorems—how do Horizons H27 and H30 guarantee our Lean theorems aren't disconnected from actual Rust compiler code?
+
+12
+00:06:24.415 --> 00:06:57.972
+<v Claire>By taking hand-translation out of the loop! Using Inria's Charon and Aeneas toolchain—release nightly-2026.11.23—we extract the rustc mid-level intermediate representation, or MIR, of seven production no-std Rust functions directly into 5,598 bytes of pure functional Lean 4 in WaiosRingsVerify_Aeneas dot lean, SHA-256 ee3c1d52, with zero opaque external axioms, zero sorry, zero ofReduceBool, and zero trustCompiler!
+
+13
+00:06:58.232 --> 00:07:06.770
+<v Sean>Give me a concrete example where Rust MIR catches a bug that a naive paper proof would miss—and how do you prove your preconditions aren't accidentally vacuous?
+
+14
+00:07:07.130 --> 00:08:21.963
+<v Claire>Look at Refinement Theorem 2: dsp48e2_pack_and_extract_dual_i8! Packing two signed INT8 weights into one 48-bit Xilinx DSP48E2 accumulator uses a borrow-compensated plus-131,072 shift followed by Rust's signed truncating remainder and division at 262,144—which behaves differently on negative dividends than Euclidean math modulo! Aeneas exposes every single i32 cast and signed tmod branch, and we prove zero panic, zero overflow, and zero inter-lane crosstalk across minus 127 to plus 127. Then, to rule out vacuity, we prove constructive failure witnesses right on the cliff edge: a ninth DSP48E2 tap hits minus 145,161 and corrupts the upper lane, 2 to the 24 plus 1 equals 16,777,217 rounds in binary32, and plus-or-minus 1,890,071,541 breaks single-fault 6-channel RRNS uniqueness!
+
+15
+00:08:22.323 --> 00:09:02.699
+<v Tariq>And finally, what if Lean's own default kernel had an implementation bug? We export the complete declaration environment—over 58,647 declarations—and replay every proof from scratch across six independent verifiers inside networkless sandboxes: Lean 4.36 paranoid, lean4lean written in Lean, nanoda written in Rust with sorryAx barred, con-leche verified, con-ron verified, and Lean default! Meanwhile, what sits below Rust MIR—LLVM machine-code emission—is explicitly disclosed as outside Aeneas and empirically cross-checked by our eleven-ISA binary gauntlet, with formal proof energy strictly labeled unmetered!
+
+16
+00:09:02.959 --> 00:09:19.585
+<v Sean>Before we sign off, Claire—walk me through the other five extracted Rust functions in WaiosRingsVerify_Spec dot lean besides Kulisch K-at-most-512 and DSP48E2 dual-INT8 packing! Were any of them hiding tricky integer boundary conditions?
+
+17
+00:09:19.945 --> 00:10:14.718
+<v Claire>Every single one had concrete machine-integer obligations! Function three, rrns_encode_6, encodes any 32-bit unsigned integer across six pairwise-coprime byte moduli—251, 253, 255, 256, 241, and 247—while function four, rrns_hamming_dist_6, proves zero u8 overflow up to distance 6 and exact metric identity. Function five, fwht2_butterfly_pair, proves i32 overflow-freedom on minus one million to plus one million with exact Sylvester energy scaling, function six proves Antisym40 ternary mirror involution summing to 80 without u8 underflow, and function seven proves soundness and completeness of the waiOS cryptographic authority gate!
+
+18
+00:10:15.078 --> 00:10:53.797
+<v Elena>Thirty-seven seL4 domains with twenty-two read-only consensus gates, six-engine QCM6490 lockstep, tri-epoch encrypted dual Ethos-U55 NPUs with hardware IEEE 1588 precision time, zero-axiom Rust MIR extraction via Charon and Aeneas, constructive boundary counterexamples, and six-kernel independent replay! Explore Studies thirty-six and thirty-eight, check every G0-to-G12 source sheet, and grab this episode's signed WAI1 envelope at research.openie.dev/radio under Signed Provenance, Self-Checked!

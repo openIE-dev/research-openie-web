@@ -1,0 +1,22 @@
+---
+import PaperLayout from '../../layouts/PaperLayout.astro';
+import { Content, getHeadings, frontmatter } from '../../content/papers/post-posix-single-level-store.md';
+
+const headings = getHeadings();
+---
+
+<PaperLayout
+  title={frontmatter.title}
+  deck={frontmatter.deck}
+  status={frontmatter.status}
+  author={frontmatter.author}
+  figuresHref={frontmatter.figures}
+  pdfHref={frontmatter.pdf}
+  description="Breaking the 22,029x to 31,532x POSIX byte-stream deserialization tax and ambient-authority agent loops by uniting seL4 capability isolation, zero-copy WAIOS-SLS-ZC1 Single-Level Stores, crash-atomic JOUARENA persistence, and prospective Cinder microjoule reserves."
+  headings={headings}
+  paperId={frontmatter.id}
+  basePath="/papers/"
+  genre="Research paper: operating-system architecture, single-level stores, capability kernels, and prospective energy containment"
+>
+  <Content />
+</PaperLayout>

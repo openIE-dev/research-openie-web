@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary.sourcesheet.v1",
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-29T21:30:00Z",
+  "generated_at": "2026-12-01T16:45:00Z",
   "study_slug": "lut6-codon-nucleus",
   "title": "The 64-Codon Lookup Table Nucleus, Wobble Harmonics, and Fanless M.2 Silicon",
   "short_title": "64-Codon Lookup Nucleus & M.2 Silicon",
@@ -2653,8 +2653,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "ef0fea748000592269c7f89ce28ac19e88e776ab447ceab6c18c201f424de060",
-    "ed25519_signature": "487112a7efcab21b615ab68dea200ea715d4f2b493095afbe475eb5489399b37266ed903bf4d84a541546cf8e0db563478e9e7891aa5ef440409f91238b44d03",
+    "blake3_hex": "f1b01ef6469bcf1dbd17640281dd686e83b32490d086c1d1e97a7b66e0b19c05",
+    "ed25519_signature": "8a0de4379ca6864b5f071de0221c84879f40387cefc894e4283806677a7c36763298bff414d6ef92dd27542ebebd9a1dab713f2e14995468ab11a4c01c957103",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

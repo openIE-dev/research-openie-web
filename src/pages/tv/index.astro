@@ -125,6 +125,17 @@ const ecosystemChannels = {
     if ((ch.id === 'avalanche' || ch.id === 'compute') && !list.includes('lut6-codon-nucleus')) {
       list = [...list, 'lut6-codon-nucleus'];
     }
+    const wave9ByChannel: Record<string, string[]> = {
+      compute: ['liquid-silicon', 'isa-agnostic-computing', 'numeric-regime-reconciliation', 'sel4-heterogeneous-hil-consensus'],
+      stack: ['post-posix-single-level-store', 'sel4-heterogeneous-hil-consensus', 'liquid-silicon', 'isa-agnostic-computing'],
+      synthesis: ['liquid-silicon', 'rust-to-lean-six-kernel-extraction'],
+      knowledge: ['rust-to-lean-six-kernel-extraction', 'numeric-regime-reconciliation'],
+      database: ['post-posix-single-level-store', 'numeric-regime-reconciliation'],
+      avalanche: ['liquid-silicon', 'sel4-heterogeneous-hil-consensus'],
+    };
+    for (const sid of (wave9ByChannel[ch.id] || []).slice().reverse()) {
+      if (!list.includes(sid)) list = [sid, ...list];
+    }
     return { ...ch, tv_studies: list };
   }),
 };
@@ -135,7 +146,7 @@ const initialStudy =
 const initialTier = initialStudy.tiers['90s'] ?? Object.values(initialStudy.tiers)[0];
 
 const categories = [
-  'All 31',
+  'All 38',
   'Foundations & Thermodynamics',
   'Reality Code Engine',
   'Null & Benchmarks',
@@ -195,8 +206,8 @@ const jsonLd = {
 ---
 
 <Layout
-  title="OpenIE Research TV — 160 Plain-Language Research Films (15s to 3m + 9:16)"
-  description="Watch all 32 OpenIE research studies (including Software Automation Pipelines, FormJEPA, Spec-Fidelity & Standards Bridge, and Capstone Study #29 From Ephemeral Inference to Compiled Agency) and *.openie.dev channel openers across four plain-language depth slots (15s Three Plain Points, 45s Everyday Example, 90s Full Briefing, and 3-Minute 3D Deep Cut)—starting with the three layperson takeaways and free of unexplained acronyms."
+  title="OpenIE Research TV — 190 Plain-Language Research Films (15s to 3m + 9:16)"
+  description="Watch all 38 OpenIE research studies (including Liquid Silicon, Post-POSIX Single-Level Stores, Four-Regime Numeric Reconciliation, Zero-Write seL4 HIL Consensus, Eleven-ISA Agnostic Computing, Rust-to-Lean Six-Kernel Extraction, Software Automation Pipelines, and Compiled Agency) and *.openie.dev channel openers across four plain-language depth slots (15s Three Plain Points, 45s Everyday Example, 90s Full Briefing, and 3-Minute 3D Deep Cut)—starting with the three layperson takeaways and free of unexplained acronyms."
 >
   <Fragment slot="head">
     <script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd)} />

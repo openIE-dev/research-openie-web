@@ -1,0 +1,22 @@
+---
+import PaperLayout from '../../layouts/PaperLayout.astro';
+import { Content, getHeadings, frontmatter } from '../../content/papers/numeric-regime-reconciliation.md';
+
+const headings = getHeadings();
+---
+
+<PaperLayout
+  title={frontmatter.title}
+  deck={frontmatter.deck}
+  status={frontmatter.status}
+  author={frontmatter.author}
+  figuresHref={frontmatter.figures}
+  pdfHref={frontmatter.pdf}
+  description="Reconciling sub-bit integer rings with reproducible IEEE-754 floating-point units across four numeric regimes, K_tile <= 512 exact systolic tiles, 4,352-bit Kulisch energy superaccumulators, and nine algebraic rings across 14 global accelerator families."
+  headings={headings}
+  paperId={frontmatter.id}
+  basePath="/papers/"
+  genre="Research paper: computer arithmetic, reproducible IEEE-754 reductions, Kulisch superaccumulators, and algebraic accelerator rings"
+>
+  <Content />
+</PaperLayout>

@@ -1,0 +1,83 @@
+{
+  "schema": "openie.x_thread_bundle.v2",
+  "study_id": "sel4-heterogeneous-hil-consensus",
+  "canonical_id": "blake3:tv:833990b539eca0cc14d6f7280a882a2e3327f1d6d2ca2645e02f3f3f2d9d3c34",
+  "provenance_status": "Signed Provenance · Self-Checked",
+  "verification_url": "https://blog.openie.dev/verification/",
+  "glossary_url": "https://blog.openie.dev/glossary/",
+  "license": "CC0-1.0",
+  "post_count": 5,
+  "max_weighted_chars": 254,
+  "card_video_uri": "/media/tv/tiktok/sel4-heterogeneous-hil-consensus-tiktok.mp4",
+  "fallback_video_uri": "/media/tv/films/sel4-heterogeneous-hil-consensus-15s.mp4",
+  "medium_crosslink_uri": "https://blog.openie.dev/posts/sel4-heterogeneous-hil-consensus/",
+  "canonical_blog_url": "https://blog.openie.dev/posts/sel4-heterogeneous-hil-consensus/",
+  "canonical_paper_url": "https://research.openie.dev/papers/sel4-heterogeneous-hil-consensus/",
+  "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments",
+  "public_repo_url": "https://github.com/openIE-dev/openie-research-experiments",
+  "zero_urls_in_post_1": true,
+  "posts": [
+    {
+      "position": 1,
+      "role": "hook_video_card",
+      "text": "Zero-Write HIL Consensus Under 37-PD seL4 [T/E/M · Horizon H62]\n\n37 seL4 PDs + 3 Stage-2 VMs (22 zero-write passive gates, 3,831 CapDL objs) pass 12/12 cold reboots (336/336 rounds) with 128 uJ Cinder energy conserved.",
+      "weighted_chars": 218,
+      "raw_chars": 218,
+      "urls": [],
+      "in_reply_to_position": null,
+      "media": {
+        "video_uri": "/media/tv/tiktok/sel4-heterogeneous-hil-consensus-tiktok.mp4",
+        "fallback_video_uri": "/media/tv/films/sel4-heterogeneous-hil-consensus-15s.mp4",
+        "poster_uri": "/media/tv/tiktok/sel4-heterogeneous-hil-consensus-tiktok.jpg",
+        "vtt_uri": "/media/tv/tiktok/sel4-heterogeneous-hil-consensus-tiktok.vtt",
+        "aspect_ratio": "9:16",
+        "resolution": "1080x1920",
+        "fps": 60,
+        "media_category": "tweet_video"
+      }
+    },
+    {
+      "position": 2,
+      "role": "methods_and_sample_bounds",
+      "text": "1/2 Six-Engine QCM6490 Lockstep & 0-Hop X25519-Ascon:\n- Cortex-A55 + A78 + Hexagon HVX + QNN v2.42 .dlc + Adreno 643 OpSUDotAccSat (+128 bias cancel) = 0-bit drift\n- 5 capsules sealed in 1,397 B < 1,472 B Wi-Fi MTU (rx_ttl=64, 0 hops)",
+      "weighted_chars": 234,
+      "raw_chars": 234,
+      "urls": [],
+      "in_reply_to_position": 1
+    },
+    {
+      "position": 3,
+      "role": "telemetry_and_scope_limits",
+      "text": "2/2 Alif DK-E7 Tri-Epoch AES-128, Dual Ethos-U55 & 144 Lean Proofs:\n- OSPI0 AES key rotation + parallel Ethos-U55-256 || U55-128 (432 cyc, 0% CPU fallback) + 9x142B IEEE 1588 PTP\n- 103 choice-free Quad-Stack / 144 total Lean 4.36 theorems (+0 Ring-0 LoC)",
+      "weighted_chars": 254,
+      "raw_chars": 254,
+      "urls": [],
+      "in_reply_to_position": 2
+    },
+    {
+      "position": 4,
+      "role": "signed_provenance_self_checked",
+      "text": "Signed Provenance · Self-Checked (human_in_gate=false; not peer-reviewed):\n- Telemetry: QCM6490 PMIC, seL4 Cinder uJ & Alif DWT/PTP kept strictly orthogonal\n- Verification: https://blog.openie.dev/verification/\n- Glossary: https://blog.openie.dev/glossary/",
+      "weighted_chars": 232,
+      "raw_chars": 256,
+      "urls": [
+        "https://blog.openie.dev/verification/",
+        "https://blog.openie.dev/glossary/"
+      ],
+      "in_reply_to_position": 3
+    },
+    {
+      "position": 5,
+      "role": "canonical_blog_paper_and_replicate",
+      "text": "Read & replicate Study #36 (CC0-1.0):\n- Paper: https://research.openie.dev/papers/sel4-heterogeneous-hil-consensus/\n- Source Sheet: https://research.openie.dev/sourcesheets/sel4-heterogeneous-hil-consensus/\n- Standards Bridge: https://research.openie.dev/standards/",
+      "weighted_chars": 154,
+      "raw_chars": 265,
+      "urls": [
+        "https://research.openie.dev/papers/sel4-heterogeneous-hil-consensus/",
+        "https://research.openie.dev/sourcesheets/sel4-heterogeneous-hil-consensus/",
+        "https://research.openie.dev/standards/"
+      ],
+      "in_reply_to_position": 4
+    }
+  ]
+}

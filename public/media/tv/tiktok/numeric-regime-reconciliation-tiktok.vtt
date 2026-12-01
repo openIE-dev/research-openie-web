@@ -1,0 +1,62 @@
+WEBVTT
+Kind: captions
+Language: en
+
+1
+00:00:00.240 --> 00:00:04.467 line:72%
+First, neither integer-only nor
+float-only dogma holds
+
+2
+00:00:04.467 --> 00:00:07.338 line:72%
+everywhere: sub-bit lookup
+tables win
+
+3
+00:00:07.338 --> 00:00:12.738 line:72%
+1.18 times on Jetson Thor shunt
+energy when weights spill cache,
+while
+
+4
+00:00:12.738 --> 00:00:18.679 line:72%
+pinned floating-point units win
+1.66 to 4.75 times when
+cache-hot or batched.
+
+5
+00:00:19.019 --> 00:00:23.501 line:72%
+Second, auditing our own earlier
+mainframe test showed a 2020
+
+6
+00:00:23.501 --> 00:00:27.311 line:72%
+emulator bug - not IEEE-754
+decimals - caused drift,
+
+7
+00:00:27.311 --> 00:00:31.439 line:72%
+and vertical pairwise trees keep
+native floating-point
+
+8
+00:00:31.439 --> 00:00:34.398 line:72%
+bit-identical across ten
+architectures.
+
+9
+00:00:34.738 --> 00:00:41.902 line:72%
+Third, bounding systolic tiles
+to 512 taps stays exact inside
+24-bit float mantissas,
+
+10
+00:00:41.902 --> 00:00:49.135 line:72%
+while a 4,352-bit Kulisch
+superaccumulator sums energy
+across 616 orders of magnitude
+
+11
+00:00:49.135 --> 00:00:52.185 line:72%
+without negative-joule
+cancellation.

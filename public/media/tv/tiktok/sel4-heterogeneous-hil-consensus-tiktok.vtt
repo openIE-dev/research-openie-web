@@ -1,0 +1,64 @@
+WEBVTT
+Kind: captions
+Language: en
+
+1
+00:00:00.240 --> 00:00:04.249 line:72%
+First, thirty-seven isolated
+protection domains and three
+
+2
+00:00:04.249 --> 00:00:07.112 line:72%
+virtual machines under seL4 pass
+12 of 12
+
+3
+00:00:07.112 --> 00:00:10.837 line:72%
+cold reboots with 22 zero-write
+passive gates and 128
+
+4
+00:00:10.837 --> 00:00:13.845 line:72%
+microjoules conserved to the
+exact integer.
+
+5
+00:00:14.185 --> 00:00:18.694 line:72%
+Second, on Qualcomm QCM6490,
+six distinct on-chip engines -
+
+6
+00:00:18.694 --> 00:00:22.736 line:72%
+ARM cores, Hexagon vector DSP,
+QNN neural containers,
+
+7
+00:00:22.736 --> 00:00:29.087 line:72%
+and Adreno GPU dot-product
+shaders - agree with zero-bit
+drift inside single-packet
+
+8
+00:00:29.087 --> 00:00:31.596 line:72%
+post-quantum-ready Ascon
+tunnels.
+
+9
+00:00:31.936 --> 00:00:36.714 line:72%
+Third, on Alif Ensemble E7
+silicon, three-epoch AES-128
+
+10
+00:00:36.714 --> 00:00:40.607 line:72%
+flash key rotation feeds two
+Ethos-U55 neural
+
+11
+00:00:40.607 --> 00:00:45.641 line:72%
+cores simultaneously in 432
+cycles with hardware IEEE 1588
+
+12
+00:00:45.641 --> 00:00:49.880 line:72%
+nanosecond timestamps and 144
+Lean 4.36 theorems.

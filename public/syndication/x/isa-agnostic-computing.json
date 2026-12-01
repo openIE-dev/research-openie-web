@@ -1,0 +1,83 @@
+{
+  "schema": "openie.x_thread_bundle.v2",
+  "study_id": "isa-agnostic-computing",
+  "canonical_id": "blake3:tv:cf6993ce14806a1c332183aca3cc3c7ea9a0755c2a33ca2039eee53e151b961c",
+  "provenance_status": "Signed Provenance · Self-Checked",
+  "verification_url": "https://blog.openie.dev/verification/",
+  "glossary_url": "https://blog.openie.dev/glossary/",
+  "license": "CC0-1.0",
+  "post_count": 5,
+  "max_weighted_chars": 241,
+  "card_video_uri": "/media/tv/tiktok/isa-agnostic-computing-tiktok.mp4",
+  "fallback_video_uri": "/media/tv/films/isa-agnostic-computing-15s.mp4",
+  "medium_crosslink_uri": "https://blog.openie.dev/posts/isa-agnostic-computing/",
+  "canonical_blog_url": "https://blog.openie.dev/posts/isa-agnostic-computing/",
+  "canonical_paper_url": "https://research.openie.dev/papers/isa-agnostic-computing/",
+  "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments",
+  "public_repo_url": "https://github.com/openIE-dev/openie-research-experiments",
+  "zero_urls_in_post_1": true,
+  "posts": [
+    {
+      "position": 1,
+      "role": "hook_video_card",
+      "text": "ISA-Agnostic Computing Beyond the x86 & Arm Duopoly [T/E/M · H32]\n\n11 compiled ELF & Mach-O targets across {32-bit, 64-bit} x {Little-Endian, Big-Endian} all seal the exact same BLAKE3 digest 840d67d0... (0-bit drift)!",
+      "weighted_chars": 218,
+      "raw_chars": 218,
+      "urls": [],
+      "in_reply_to_position": null,
+      "media": {
+        "video_uri": "/media/tv/tiktok/isa-agnostic-computing-tiktok.mp4",
+        "fallback_video_uri": "/media/tv/films/isa-agnostic-computing-15s.mp4",
+        "poster_uri": "/media/tv/tiktok/isa-agnostic-computing-tiktok.jpg",
+        "vtt_uri": "/media/tv/tiktok/isa-agnostic-computing-tiktok.vtt",
+        "aspect_ratio": "9:16",
+        "resolution": "1080x1920",
+        "fps": 60,
+        "media_category": "tweet_video"
+      }
+    },
+    {
+      "position": 2,
+      "role": "methods_and_sample_bounds",
+      "text": "1/2 Full 11-Target Matrix in #![forbid(unsafe_code)] Rust:\n- Physical M3 Ultra, Zen 5 & Jetson Thor + RV64GC, LoongArch64, OpenPOWER LE & BE, IBM Z s390x BE, OpenSPARC V9 BE, i686 & ARMv7\n- Bare-metal RVA23 emits 632 native RVV 1.0 + Zbb ops",
+      "weighted_chars": 241,
+      "raw_chars": 241,
+      "urls": [],
+      "in_reply_to_position": 1
+    },
+    {
+      "position": 3,
+      "role": "telemetry_and_scope_limits",
+      "text": "2/2 Algebraic Parity Across 14 Global Accelerator Families:\n- E8 Gosset matvec (d269ed6d...), 10,000-D BinaryHV (Hamming 4,992) & SHA-256 Merkle root (3c28290e...)\n- Physical silicon vs QEMU user-mode ELF targets transparently separated",
+      "weighted_chars": 236,
+      "raw_chars": 236,
+      "urls": [],
+      "in_reply_to_position": 2
+    },
+    {
+      "position": 4,
+      "role": "signed_provenance_self_checked",
+      "text": "Signed Provenance · Self-Checked (human_in_gate=false; not peer-reviewed):\n- Telemetry: Host counters reported_j; emulated ELF targets carry joules = null\n- Verification: https://blog.openie.dev/verification/\n- Glossary: https://blog.openie.dev/glossary/",
+      "weighted_chars": 230,
+      "raw_chars": 254,
+      "urls": [
+        "https://blog.openie.dev/verification/",
+        "https://blog.openie.dev/glossary/"
+      ],
+      "in_reply_to_position": 3
+    },
+    {
+      "position": 5,
+      "role": "canonical_blog_paper_and_replicate",
+      "text": "Read & replicate Study #37 (CC0-1.0):\n- Paper: https://research.openie.dev/papers/isa-agnostic-computing/\n- Source Sheet: https://research.openie.dev/sourcesheets/isa-agnostic-computing/\n- Constellation: https://research.openie.dev/constellation/",
+      "weighted_chars": 151,
+      "raw_chars": 246,
+      "urls": [
+        "https://research.openie.dev/papers/isa-agnostic-computing/",
+        "https://research.openie.dev/sourcesheets/isa-agnostic-computing/",
+        "https://research.openie.dev/constellation/"
+      ],
+      "in_reply_to_position": 4
+    }
+  ]
+}

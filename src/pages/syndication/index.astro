@@ -79,13 +79,13 @@ const clientPayload = JSON.stringify({
           Signed Provenance · Self-Checked
         </span>
         <span class="px-2.5 py-0.5 rounded-full font-mono text-[11px] bg-brand-amber/15 text-brand-amber border border-brand-amber/35">
-          61-Entry Chronicle ↔ {enrichedStudies.length} Era II Medium Imports (`blog.openie.dev/medium/&lt;id&gt;/`)
+          63-Entry Chronicle ↔ {enrichedStudies.length} Research Medium Imports (`blog.openie.dev/medium/&lt;id&gt;/`)
         </span>
         <span
           id="syn-medium-live-counter"
           class="px-2.5 py-0.5 rounded-full font-mono text-[11px] bg-emerald-500/15 text-emerald-200 border border-emerald-400/40"
         >
-          Live on Medium: 0 / {enrichedStudies.length} Era II · 0 / 61 Chronicle (15m RSS Sync)
+          Live on Medium: 0 / {enrichedStudies.length} Research · 0 / 63 Chronicle (15m RSS Sync)
         </span>
         <span class="px-2.5 py-0.5 rounded-full font-mono text-[11px] bg-brand-cyan/15 text-brand-cyan border border-brand-cyan/35">
           {enrichedStudies.length} × 9:16 TikTok MP4s (1080×1920 @ 60fps · -14 LUFS) · CC0-1.0
@@ -136,8 +136,8 @@ const clientPayload = JSON.stringify({
         </div>
         <div class="glass-card p-3.5">
           <div class="font-mono text-[10px] uppercase tracking-wider text-brand-gray">Medium + Chronicle</div>
-          <div id="syn-kpi-medium-live" class="font-display text-2xl font-bold text-brand-cyan mt-1">60 Ready</div>
-          <div id="syn-kpi-medium-sub" class="font-mono text-[11px] text-brand-slate">20 Era 0 + 9 Era I + {enrichedStudies.length} Era II</div>
+          <div id="syn-kpi-medium-live" class="font-display text-2xl font-bold text-brand-cyan mt-1">63 Ready</div>
+          <div id="syn-kpi-medium-sub" class="font-mono text-[11px] text-brand-slate">20 Era 0 + 9 Era I + 34 Era II</div>
         </div>
         <div class="glass-card p-3.5">
           <div class="font-mono text-[10px] uppercase tracking-wider text-brand-gray">Ecosystems Wired</div>
@@ -154,7 +154,7 @@ const clientPayload = JSON.stringify({
       <!-- Jump Navigation -->
       <nav aria-label="Syndication studio sections" class="mt-6 flex flex-wrap gap-2">
         <a href="#chronicle-57-hub" class="font-mono text-xs px-3 py-1.5 rounded-md bg-brand-cyan text-[#06121a] font-bold no-underline">
-          ★ Full 60-Entry Chronicle Hub ↗
+          ★ Full 63-Entry Chronicle Hub ↗
         </a>
         <a href="#flagship-launch-kit" class="font-mono text-xs px-3 py-1.5 rounded-md bg-emerald-400 text-[#06121a] font-bold no-underline">
           Flagship Launch Kit (#0–#3)
@@ -199,10 +199,10 @@ const clientPayload = JSON.stringify({
             </span>
           </div>
           <h2 class="font-display text-2xl md:text-3xl font-bold text-brand-white m-0">
-            Full <span class="text-brand-cyan">60-Entry</span> OpenIE Chronicle Syndication Hub
+            Full <span class="text-brand-cyan">63-Entry</span> OpenIE Chronicle Syndication Hub
           </h2>
           <p class="font-body text-sm text-brand-slate leading-relaxed mt-2 mb-3">
-            While this workbench indexes the <strong>{enrichedStudies.length} Era II research &amp; systems studies</strong> on <code class="font-mono text-brand-cyan">research.openie.dev</code>, the complete three-era Medium-First import queue—covering <strong>20 Era 0 historical whitepapers</strong> (Dec 2025 – Jul 2026), <strong>9 Era I founding essays</strong> (Feb 2026), and <strong>{enrichedStudies.length} Era II studies</strong> (Nov 2026), each with clean <code class="font-mono text-emerald-300">https://blog.openie.dev/medium/&lt;id&gt;/</code> importer HTML embedding <code class="font-mono text-brand-amber">&lt;link rel="canonical" href="https://blog.openie.dev/posts/&lt;id&gt;/"&gt;</code>—lives at <a href={CHRONICLE_SYNDICATION_URL} target="_blank" rel="noopener" class="text-brand-cyan font-semibold">blog.openie.dev/syndication/</a>.
+            While this workbench indexes the <strong>{enrichedStudies.length} research &amp; systems studies</strong> on <code class="font-mono text-brand-cyan">research.openie.dev</code>, the complete three-era Medium-First import queue—covering <strong>20 Era 0 historical whitepapers</strong> (Dec 2025 – Jul 2026), <strong>9 Era I founding essays</strong> (Feb 2026), and <strong>34 Era II studies &amp; synthesis entries</strong> (Nov–Dec 2026), each with clean <code class="font-mono text-emerald-300">https://blog.openie.dev/medium/&lt;id&gt;/</code> importer HTML embedding <code class="font-mono text-brand-amber">&lt;link rel="canonical" href="https://blog.openie.dev/posts/&lt;id&gt;/"&gt;</code>—lives at <a href={CHRONICLE_SYNDICATION_URL} target="_blank" rel="noopener" class="text-brand-cyan font-semibold">blog.openie.dev/syndication/</a>.
           </p>
           <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 font-mono text-xs">
             <div class="p-2.5 rounded-lg bg-[#0b1020] border border-brand-border">
@@ -214,8 +214,8 @@ const clientPayload = JSON.stringify({
               <div class="text-[10.5px] text-brand-slate mt-0.5">Verbatim Feb 2026 + Nov 25 scope addenda</div>
             </div>
             <div class="p-2.5 rounded-lg bg-[#0b1020] border border-brand-border">
-              <div class="text-emerald-300 font-bold">{enrichedStudies.length} · Era II Studies</div>
-              <div class="text-[10.5px] text-brand-slate mt-0.5">Nov 2026 studies · 9:16 MP4 + 5-post X</div>
+              <div class="text-emerald-300 font-bold">34 · Era II Studies ({enrichedStudies.length} Research)</div>
+              <div class="text-[10.5px] text-brand-slate mt-0.5">Nov–Dec 2026 studies · 9:16 MP4 + 5-post X</div>
             </div>
           </div>
         </div>
@@ -227,7 +227,7 @@ const clientPayload = JSON.stringify({
             rel="noopener"
             class="text-center font-mono text-xs px-4 py-3 rounded-xl bg-brand-cyan text-[#06121a] font-bold no-underline hover:opacity-90 shadow-lg"
           >
-            Open Full 60-Entry Chronicle Hub ↗
+            Open Full 63-Entry Chronicle Hub ↗
           </a>
           <a
             href="https://blog.openie.dev/syndication/medium-live-status.json"
@@ -243,7 +243,7 @@ const clientPayload = JSON.stringify({
             rel="noopener"
             class="text-center font-mono text-[11px] px-3 py-2 rounded-lg border border-brand-amber/40 text-brand-amber no-underline hover:bg-brand-amber/10"
           >
-            60-Entry JSON: blog-corpus.json ↗
+            63-Entry JSON: blog-corpus.json ↗
           </a>
         </div>
       </div>
@@ -636,7 +636,7 @@ const clientPayload = JSON.stringify({
                 1-Cmd Replicate ↗
               </a>
               <a href={CHRONICLE_SYNDICATION_URL} target="_blank" rel="noopener" class="text-brand-amber no-underline hover:underline">
-                60-Entry Hub ↗
+                63-Entry Hub ↗
               </a>
               <a href={VERIFICATION_URL} target="_blank" rel="noopener" class="text-brand-slate no-underline hover:underline">
                 Verification ↗
@@ -1188,24 +1188,24 @@ const clientPayload = JSON.stringify({
         if (topBadgeEl) {
           topBadgeEl.textContent =
             totalChronicleLive > 0
-              ? '🟢 Live on Medium: ' + era2Live + ' / 32 Era II · ' + totalChronicleLive + ' / 61 Chronicle'
-              : 'Live on Medium: 0 / 32 Era II · 0 / 61 Chronicle (15m RSS Sync)';
+              ? '🟢 Live on Medium: ' + era2Live + ' / 38 Research · ' + totalChronicleLive + ' / 63 Chronicle'
+              : 'Live on Medium: 0 / 38 Research · 0 / 63 Chronicle (15m RSS Sync)';
         }
         if (kpiValEl) {
           kpiValEl.textContent =
-            totalChronicleLive > 0 ? '🟢 ' + era2Live + ' / 32' : '61 Ready';
+            totalChronicleLive > 0 ? '🟢 ' + era2Live + ' / 38' : '63 Ready';
         }
         if (kpiSubEl) {
           kpiSubEl.textContent =
             totalChronicleLive > 0
-              ? totalChronicleLive + ' / 61 Chronicle Live'
-              : '20 Era 0 + 9 Era I + 32 Era II';
+              ? totalChronicleLive + ' / 63 Chronicle Live'
+              : '20 Era 0 + 9 Era I + 34 Era II';
         }
         if (chronPillEl) {
           chronPillEl.textContent =
             totalChronicleLive > 0
-              ? '🟢 ' + totalChronicleLive + ' / 61 Live on Medium'
-              : '0 / 61 Live · 15m RSS Sync Armed';
+              ? '🟢 ' + totalChronicleLive + ' / 63 Live on Medium'
+              : '0 / 63 Live · 15m RSS Sync Armed';
         }
         syncActiveMediumBadge(activeId);
       } catch (_) {}

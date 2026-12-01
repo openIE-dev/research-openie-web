@@ -1,0 +1,98 @@
+WEBVTT
+NOTE OpenIE Research TV v3.4 — numeric-regime-reconciliation (180s) Narrator Ananya
+
+1
+00:00:00.300 --> 00:00:07.398
+First, neither integer-only nor float-only dogma holds everywhere: sub-bit lookup tables win
+
+2
+00:00:07.398 --> 00:00:12.798
+1.18 times on Jetson Thor shunt energy when weights spill cache, while
+
+3
+00:00:12.798 --> 00:00:18.739
+pinned floating-point units win 1.66 to 4.75 times when cache-hot or batched.
+
+4
+00:00:19.159 --> 00:00:27.451
+Second, auditing our own earlier mainframe test showed a 2020 emulator bug—not IEEE-754 decimals—caused drift,
+
+5
+00:00:27.451 --> 00:00:34.538
+and vertical pairwise trees keep native floating-point bit-identical across ten architectures.
+
+6
+00:00:34.958 --> 00:00:42.122
+Third, bounding systolic tiles to 512 taps stays exact inside 24-bit float mantissas,
+
+7
+00:00:42.122 --> 00:00:52.405
+while a 4,352-bit Kulisch superaccumulator sums energy across 616 orders of magnitude without negative-joule cancellation.
+
+8
+00:00:52.825 --> 00:01:05.656
+Fixed-point Q24 has constant absolute step 5.96e-8, flushing all 256 small AdamW second-moment updates at 10^-15 straight to zero,
+
+9
+00:01:05.656 --> 00:01:13.848
+while 64-bit integer multipliers need 4,096 bit gates versus 576 for f32 mantissas.
+
+10
+00:01:14.268 --> 00:01:23.870
+Our own H32 s390x anomaly came from legacy 2020 qemu-s390x 5.1 vector translation,
+
+11
+00:01:23.870 --> 00:01:35.463
+whereas real z15 to z17 silicon and all ten compliant targets match 0.9999399566476458 to zero ULP.
+
+12
+00:01:35.883 --> 00:01:45.005
+Instead of horizontal SIMD reductions whose parenthesization changes between 4-lane NEON and 16-lane AVX-512,
+
+13
+00:01:45.005 --> 00:01:54.461
+Ring R8 fixes a canonical balanced k-tree and vectorizes vertically across eight tokens, sealing BLAKE3 1407af32.
+
+14
+00:01:54.881 --> 00:02:04.564
+Even sub-bit integer formats rely on block floating-point shared scales for high-kurtosis weight outliers,
+
+15
+00:02:04.564 --> 00:02:13.882
+and inside K <= 512 systolic tiles, signed INT8 dot products never exceed 8,258,048—exact in binary32.
+
+16
+00:02:14.302 --> 00:02:21.802
+When a 1.05-megabyte f32 matrix spills Jetson Thor's 1-megabyte L2 at
+
+17
+00:02:21.802 --> 00:02:29.302
+Batch 1, 15.1-kilobyte LUT6 wins 1.18 times on TI INA238 shunts; once
+
+18
+00:02:29.302 --> 00:02:36.367
+cache-hot or batched to 64, hardware FPUs win 1.66 to 4.75 times.
+
+19
+00:02:36.787 --> 00:02:47.144
+In this cutaway, every finite binary64 float maps into a 4,352-bit two's-complement bitplane spanning 2^-2148 to 2^+2203,
+
+20
+00:02:47.144 --> 00:02:55.361
+making distributed multi-node JouleDB energy settlement strictly associative and single-rounded.
+
+21
+00:02:55.781 --> 00:03:02.823
+Where Q24 overflows and naive left-to-right f64 hallucinates minus one joule,
+
+22
+00:03:02.823 --> 00:03:12.791
+ExactF64Superaccumulator recovers +2.8709267e-21 joules identically across every thread and node permutation.
+
+23
+00:03:13.211 --> 00:03:17.795
+Inspect Horizon H33 benchmarks, Ring R8 source,
+
+24
+00:03:17.795 --> 00:03:30.472
+and orthogonal shunt telemetry at research.openie.dev/papers/numeric-regime-reconciliation/ under Signed Provenance, Self-Checked.

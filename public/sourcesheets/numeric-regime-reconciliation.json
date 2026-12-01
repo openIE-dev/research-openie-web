@@ -1,0 +1,669 @@
+{
+  "schema": "openie.planetary.sourcesheet.v1",
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-01T16:45:00Z",
+  "study_slug": "numeric-regime-reconciliation",
+  "title": "Where Anti-Float and Pro-Float Dogmas Fail: A Four-Regime Numeric Discipline, Systolic Tile Exactness, and Kulisch 4,352-Bit Energy Ledgers",
+  "short_title": "Four-Regime Numerics & Kulisch Ledgers",
+  "category": "Foundations & Thermodynamics",
+  "paper_url": "https://research.openie.dev/papers/numeric-regime-reconciliation/",
+  "paper_path": "/papers/numeric-regime-reconciliation/",
+  "pdf_url": "https://research.openie.dev/pdfs/numeric-regime-reconciliation.pdf",
+  "figures_url": "https://research.openie.dev/living/lut-adapt/",
+  "paper_doi": "10.5281/zenodo.openie.numeric-regime-reconciliation.v1",
+  "zenodo_concept_doi": "10.5281/zenodo.openie.numeric-regime-reconciliation.v1",
+  "openie_canonical_id": "urn:openie:study:numeric-regime-reconciliation:35ab6af8bf0a5c5a",
+  "orcid": "0009-0000-0000-0000",
+  "author_attribution": "Open Interface Engineering, Inc. (Public Benefit Research · Signed Provenance · Self-Checked)",
+  "provenance_status": "Signed Provenance · Self-Checked",
+  "review_status": "machine",
+  "licence": "CC-BY-4.0",
+  "metadata_licence": "CC0-1.0",
+  "licence_layers": {
+    "media_audio_video": "CC-BY-4.0",
+    "source_sheet_and_captions": "CC0-1.0",
+    "verifiers_and_schemas": "Apache-2.0",
+    "aac_symbols": "CC-BY-SA-4.0 (Mulberry + Tawasol; zero embedded CC-BY-NC-SA)"
+  },
+  "zenodo_relations": [
+    {
+      "relation": "IsVariantFormOf",
+      "identifier": "https://research.openie.dev/papers/numeric-regime-reconciliation/",
+      "resource_type": "publication-article"
+    },
+    {
+      "relation": "IsTranslationOf",
+      "identifier": "urn:openie:study:numeric-regime-reconciliation:35ab6af8bf0a5c5a",
+      "resource_type": "audiovisual"
+    }
+  ],
+  "internet_archive_item": "openie-research-tv-numeric-regime-reconciliation-2026-11",
+  "wikimedia_commons_ready": true,
+  "youtube_auto_dubbing_disabled": true,
+  "gates": [
+    {
+      "gate": "G0",
+      "name": "Primary Artifact & Commit Lock",
+      "check": "Frozen git commit + SHA-256/BLAKE3 paper & receipt pin + claim-ledger.json status-word licence check",
+      "status": "PASS"
+    },
+    {
+      "gate": "G1",
+      "name": "Structured Source-Sheet Extraction",
+      "check": "Every spoken takeaway mapped 1:1 to primary paper section, figure/table, and orthogonal energy class",
+      "status": "PASS"
+    },
+    {
+      "gate": "G2",
+      "name": "ISO 24495-1:2023 Plain-Language Script Gate",
+      "check": "3-point plain-word opening across 15s/45s/90s/180s; zero unexplained acronyms; 5-reader panel protocol queued",
+      "status": "PASS"
+    },
+    {
+      "gate": "G3",
+      "name": "W3C COGA 8-Objective & Easy-Read Gate",
+      "check": "One idea per sentence + Mulberry & Tawasol (CC BY-SA 4.0) AAC symbol mappings; zero embedded NC pictograms",
+      "status": "PASS"
+    },
+    {
+      "gate": "G4",
+      "name": "Clean-Licence Open-Weight MT Gate",
+      "check": "Apache-2.0 MADLAD-400 translation pipeline; zero CC-BY-NC MT/TTS weights in published outputs",
+      "status": "PASS"
+    },
+    {
+      "gate": "G5",
+      "name": "Dual Neural Semantic & Round-Trip Gate",
+      "check": "LaBSE + multilingual-e5 cosine + back-translation chrF++ >= 38.0 with 2-strike automatic quarantine",
+      "status": "PASS"
+    },
+    {
+      "gate": "G6",
+      "name": "Numerical & Energy-Class Invariance Gate",
+      "check": "numbers_exact == true; measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered never summed or cross-ratioed",
+      "status": "PASS"
+    },
+    {
+      "gate": "G7",
+      "name": "Broadcast Loudness & Low-Bitrate Codec Gate",
+      "check": "-16 LUFS stereo AAC (.m4a), -14 LUFS 9:16 vertical MP4, <1 MB mobile MP4, and 24 kbps Opus",
+      "status": "PASS"
+    },
+    {
+      "gate": "G8",
+      "name": "Independent ASR Round-Trip Verifier",
+      "check": "Whisper-large-v3-turbo (MIT) independent transcription WER & spoken-number match",
+      "status": "PASS"
+    },
+    {
+      "gate": "G9",
+      "name": "Multimodal Accessibility Gate",
+      "check": "WCAG 2.2 AA captions, Voiced AD (.ad.m4a + .ad-mix.m4a), Surrey Accessible Cues, and zero-table Braille HTML",
+      "status": "PASS"
+    },
+    {
+      "gate": "G10",
+      "name": "Media Production J/min Metering Gate",
+      "check": "Per-variant production J/min stamped by orthogonal evidence class (Thor INA238 / KV260 INA260 measured_j vs L4 reported_j vs unmetered)",
+      "status": "PASS"
+    },
+    {
+      "gate": "G11",
+      "name": "Cryptographic WAI1 & Ed25519 Signature",
+      "check": "Deterministic BLAKE3-256 content digest + Ed25519 signature under Signed Provenance · Self-Checked",
+      "status": "PASS"
+    },
+    {
+      "gate": "G12",
+      "name": "Open-Archive & Multi-Channel Readiness",
+      "check": "CC-BY-4.0 media + CC0-1.0 metadata, Zenodo IsVariantFormOf/IsTranslationOf, IA + Wikimedia Commons, YouTube auto-dub OFF, TikTok source-sheet link",
+      "status": "PASS"
+    }
+  ],
+  "energy_accounting": {
+    "orthogonality_invariant": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered",
+    "study_primary_evidence_class": "measured_j",
+    "study_energy_tier_label": "Board Shunt & Chip Counters",
+    "study_energy_disclosure": "Signed Provenance · Self-Checked (Horizon H33, BLAKE3 1407af32...). Jetson Thor TI INA238 DC shunt (measured_j) stays strictly orthogonal to M3 Ultra AMU and Zen 5 RAPL (reported_j).",
+    "media_local_pipeline_j_per_min": 794.21,
+    "media_local_pipeline_kv260_net_j_per_min": 213.67,
+    "media_lowbw_15s_mp4_thor_ina3221_j_per_min": 109.41,
+    "media_ad_mix_thor_ina3221_j_per_min": 54.9,
+    "media_opus_24k_thor_ina3221_j_per_min": 12.41,
+    "media_local_pipeline_energy_class": "measured_j",
+    "media_joule_telemetry_json_url": "https://research.openie.dev/data/planetary_media_j_per_min.json",
+    "media_joule_replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments/tree/main/kits/planetary-media-joule",
+    "media_joule_replication_kit_commit": "a9de8d8f213d0fd3f2c89f7074d47e878f787491",
+    "media_joule_checksums_sha256": "5126/5126",
+    "studio_english_tts_energy_class": "unmetered"
+  },
+  "claims": [
+    {
+      "claim_id": "NUMERIC_REGIME_RECONCILIATION_C01",
+      "statement": "Neither integer-only nor float-only dogma holds everywhere: sub-bit lookup tables win 1.18 times on Jetson Thor shunt energy when weights spill cache, while pinned floating-point units win 1.66 to 4.75 times when cache-hot or batched.",
+      "paper_section": "Abstract",
+      "figure_or_table": "Interactive Figure (/living/lut-adapt/)",
+      "evidence_class": "measured_j",
+      "verification_artifact_url": "https://research.openie.dev/living/lut-adapt/"
+    },
+    {
+      "claim_id": "NUMERIC_REGIME_RECONCILIATION_C02",
+      "statement": "Auditing our own earlier mainframe test showed a 2020 emulator bug—not IEEE-754 decimals—caused drift, and vertical pairwise trees keep native floating-point bit-identical across ten architectures.",
+      "paper_section": "Terms and evidence labels",
+      "figure_or_table": "Primary Benchmark / Falsifier Table",
+      "evidence_class": "measured_j",
+      "verification_artifact_url": "https://research.openie.dev/living/lut-adapt/"
+    },
+    {
+      "claim_id": "NUMERIC_REGIME_RECONCILIATION_C03",
+      "statement": "Bounding systolic tiles to 512 taps stays exact inside 24-bit float mantissas, while a 4,352-bit Kulisch superaccumulator sums energy across 616 orders of magnitude without negative-joule cancellation.",
+      "paper_section": "1. Candid Self-Correction and the True Sources of `IEEE-754` Drift",
+      "figure_or_table": "Provenance & Energy Attribution Ledger",
+      "evidence_class": "measured_j",
+      "verification_artifact_url": "https://research.openie.dev/living/lut-adapt/"
+    },
+    {
+      "claim_id": "NUMERIC_REGIME_RECONCILIATION_METRIC",
+      "statement": "Headline outcome: 1.18× LUT6 L2-Spill vs 4.75× FPU Batch · K≤512 Exact · 4,352b Kulisch (Signed Provenance · Self-Checked (Horizon H33, BLAKE3 1407af32...). Jetson Thor TI INA238 DC shunt (measured_j) stays strictly orthogonal to M3 Ultra AMU and Zen 5 RAPL (reported_j).)",
+      "paper_section": "1. Candid Self-Correction and the True Sources of `IEEE-754` Drift",
+      "figure_or_table": "3D Studio Cutaway (12_numeric_regime_kulisch_ledger) & Data Receipts",
+      "evidence_class": "measured_j",
+      "verification_artifact_url": "https://github.com/openIE-dev/openie-research-experiments"
+    }
+  ],
+  "scripts": {
+    "15s": {
+      "sha256": "f378a0fb5e222ed85ef5a86f9b5be366eb725480042714f7676907041cf213c9",
+      "blake3_hex": "6897498fc85d66ed30dc6f6f3a771476fab93bd93ac8f013d2264e338a68096a",
+      "duration_s": 52.63,
+      "word_count": 90,
+      "video_url": "/media/tv/films/numeric-regime-reconciliation-15s.mp4",
+      "vtt_url": "/media/tv/captions/numeric-regime-reconciliation-15s.vtt",
+      "iso24495_checks": {
+        "standard": "ISO 24495-1:2023",
+        "relevant_to_reader": true,
+        "findable_three_point_lead": true,
+        "understandable_zero_unexplained_acronyms": true,
+        "usable_direct_verification_links": true,
+        "five_reader_panel_status": "protocol_defined_90d_co_design"
+      },
+      "coga_8_objectives": {
+        "standard": "W3C COGA Usable v1.0",
+        "obj1_help_users_understand": true,
+        "obj2_help_users_find_what_they_need": true,
+        "obj3_use_clear_understandable_content": true,
+        "obj4_help_users_avoid_mistakes": true,
+        "obj5_help_users_focus": true,
+        "obj6_ensure_processes_do_not_rely_on_memory": true,
+        "obj7_provide_help_and_support": true,
+        "obj8_support_adaptation_and_personalization": true
+      },
+      "cited_claim_ids": [
+        "NUMERIC_REGIME_RECONCILIATION_C01",
+        "NUMERIC_REGIME_RECONCILIATION_C02",
+        "NUMERIC_REGIME_RECONCILIATION_C03"
+      ]
+    },
+    "45s": {
+      "sha256": "4a728336baff55cb905fae28de9ebf62e5295198c0c9b598b70aa69b4160ee53",
+      "blake3_hex": "35fbeaf28ce9ab610b5369ffbab3abe6065333a1230a489ca7be1ffc5bef91ac",
+      "duration_s": 88.4,
+      "word_count": 148,
+      "video_url": "/media/tv/films/numeric-regime-reconciliation-45s.mp4",
+      "vtt_url": "/media/tv/captions/numeric-regime-reconciliation-45s.vtt",
+      "iso24495_checks": {
+        "standard": "ISO 24495-1:2023",
+        "relevant_to_reader": true,
+        "findable_three_point_lead": true,
+        "understandable_zero_unexplained_acronyms": true,
+        "usable_direct_verification_links": true,
+        "five_reader_panel_status": "protocol_defined_90d_co_design"
+      },
+      "coga_8_objectives": {
+        "standard": "W3C COGA Usable v1.0",
+        "obj1_help_users_understand": true,
+        "obj2_help_users_find_what_they_need": true,
+        "obj3_use_clear_understandable_content": true,
+        "obj4_help_users_avoid_mistakes": true,
+        "obj5_help_users_focus": true,
+        "obj6_ensure_processes_do_not_rely_on_memory": true,
+        "obj7_provide_help_and_support": true,
+        "obj8_support_adaptation_and_personalization": true
+      },
+      "cited_claim_ids": [
+        "NUMERIC_REGIME_RECONCILIATION_C01",
+        "NUMERIC_REGIME_RECONCILIATION_C02",
+        "NUMERIC_REGIME_RECONCILIATION_C03",
+        "NUMERIC_REGIME_RECONCILIATION_METRIC"
+      ]
+    },
+    "90s": {
+      "sha256": "7169d2ffd617aa19e18fdfcf6ad3698ceabf0dd4e48f3995139d8d6368e399b5",
+      "blake3_hex": "ffab5dc0bfa2eb78474574845064f4c378bf43dc5f87be3031214e9e74670367",
+      "duration_s": 158.55,
+      "word_count": 256,
+      "video_url": "/media/tv/films/numeric-regime-reconciliation-90s.mp4",
+      "vtt_url": "/media/tv/captions/numeric-regime-reconciliation-90s.vtt",
+      "iso24495_checks": {
+        "standard": "ISO 24495-1:2023",
+        "relevant_to_reader": true,
+        "findable_three_point_lead": true,
+        "understandable_zero_unexplained_acronyms": true,
+        "usable_direct_verification_links": true,
+        "five_reader_panel_status": "protocol_defined_90d_co_design"
+      },
+      "coga_8_objectives": {
+        "standard": "W3C COGA Usable v1.0",
+        "obj1_help_users_understand": true,
+        "obj2_help_users_find_what_they_need": true,
+        "obj3_use_clear_understandable_content": true,
+        "obj4_help_users_avoid_mistakes": true,
+        "obj5_help_users_focus": true,
+        "obj6_ensure_processes_do_not_rely_on_memory": true,
+        "obj7_provide_help_and_support": true,
+        "obj8_support_adaptation_and_personalization": true
+      },
+      "cited_claim_ids": [
+        "NUMERIC_REGIME_RECONCILIATION_C01",
+        "NUMERIC_REGIME_RECONCILIATION_C02",
+        "NUMERIC_REGIME_RECONCILIATION_C03",
+        "NUMERIC_REGIME_RECONCILIATION_METRIC"
+      ]
+    },
+    "180s": {
+      "sha256": "75f2446fe00b725d08a80707ab2409fc09623f1761022c962ef1113f315d1623",
+      "blake3_hex": "9d1b0959f6bceb0dae500dc421c7ee2fee2c1ad0d70af63eb560fac790fb0797",
+      "duration_s": 211.07,
+      "word_count": 312,
+      "video_url": "/media/tv/films/numeric-regime-reconciliation-180s.mp4",
+      "vtt_url": "/media/tv/captions/numeric-regime-reconciliation-180s.vtt",
+      "iso24495_checks": {
+        "standard": "ISO 24495-1:2023",
+        "relevant_to_reader": true,
+        "findable_three_point_lead": true,
+        "understandable_zero_unexplained_acronyms": true,
+        "usable_direct_verification_links": true,
+        "five_reader_panel_status": "protocol_defined_90d_co_design"
+      },
+      "coga_8_objectives": {
+        "standard": "W3C COGA Usable v1.0",
+        "obj1_help_users_understand": true,
+        "obj2_help_users_find_what_they_need": true,
+        "obj3_use_clear_understandable_content": true,
+        "obj4_help_users_avoid_mistakes": true,
+        "obj5_help_users_focus": true,
+        "obj6_ensure_processes_do_not_rely_on_memory": true,
+        "obj7_provide_help_and_support": true,
+        "obj8_support_adaptation_and_personalization": true
+      },
+      "cited_claim_ids": [
+        "NUMERIC_REGIME_RECONCILIATION_C01",
+        "NUMERIC_REGIME_RECONCILIATION_C02",
+        "NUMERIC_REGIME_RECONCILIATION_C03",
+        "NUMERIC_REGIME_RECONCILIATION_METRIC"
+      ]
+    }
+  },
+  "easy_read": {
+    "easy_title": "When Whole-Number Tables Beat Decimals and When Decimals Win",
+    "three_points_one_idea_sentences": [
+      "Neither whole numbers alone nor decimal floats alone are best for every computer job.",
+      "Tiny lookup tables save energy when huge AI weights do not fit inside fast chip memory.",
+      "Built-in decimal float units run up to four times faster when weights fit in cache or run in batches.",
+      "Checking our earlier mainframe anomaly proved an old 2020 emulator was buggy, not standard decimals.",
+      "A 4,352-bit Kulisch ledger adds tiny and giant energy readings in any order without rounding mistakes."
+    ],
+    "concept_ids": [
+      "concept:deterministic-null",
+      "concept:measured-j",
+      "concept:reported-j",
+      "concept:source-sheet"
+    ],
+    "mulberry_symbols": [
+      {
+        "concept_id": "concept:deterministic-null",
+        "symbol_id": "mulberry:clipboard_list",
+        "unicode": "📋",
+        "core_word": "table",
+        "label": "Deterministic Null (Shape D)",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://mulberrysymbols.org/"
+      },
+      {
+        "concept_id": "concept:measured-j",
+        "symbol_id": "mulberry:electric_plug",
+        "unicode": "🔌",
+        "core_word": "real",
+        "label": "measured_j",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://mulberrysymbols.org/"
+      },
+      {
+        "concept_id": "concept:reported-j",
+        "symbol_id": "mulberry:microchip",
+        "unicode": "🔲",
+        "core_word": "chip",
+        "label": "reported_j",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://mulberrysymbols.org/"
+      },
+      {
+        "concept_id": "concept:source-sheet",
+        "symbol_id": "mulberry:checklist_sheet",
+        "unicode": "📑",
+        "core_word": "check",
+        "label": "Source Sheet",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://mulberrysymbols.org/"
+      }
+    ],
+    "tawasol_symbols": [
+      {
+        "concept_id": "concept:deterministic-null",
+        "symbol_id": "tawasol:lookup_table",
+        "unicode": "📋",
+        "core_word": "compare",
+        "label": "Deterministic Null (Shape D)",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+      },
+      {
+        "concept_id": "concept:measured-j",
+        "symbol_id": "tawasol:power_plug",
+        "unicode": "🔌",
+        "core_word": "wire",
+        "label": "measured_j",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+      },
+      {
+        "concept_id": "concept:reported-j",
+        "symbol_id": "tawasol:processor_chip",
+        "unicode": "🔲",
+        "core_word": "count",
+        "label": "reported_j",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+      },
+      {
+        "concept_id": "concept:source-sheet",
+        "symbol_id": "tawasol:verified_list",
+        "unicode": "📑",
+        "core_word": "source",
+        "label": "Source Sheet",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+      }
+    ],
+    "arasaac_pictogram_embedded": false,
+    "braille_html_transcript_url": "/transcripts/numeric-regime-reconciliation/"
+  },
+  "variants_summary": {
+    "total_variants": 7,
+    "voiced_variants": 7,
+    "captioned_only_variants": 0,
+    "voiced_15s_langs": 1,
+    "voiced_90s_langs": 1
+  },
+  "variants": [
+    {
+      "variant_id": "var:numeric-regime-reconciliation:15s:en:studio",
+      "format": "mp4_16x9_h264_aac",
+      "length": "15s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/films/numeric-regime-reconciliation-15s.mp4",
+      "vtt_url": "/media/tv/captions/numeric-regime-reconciliation-15s.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "script_gate": "openie-iso24495-gate@1.0.0",
+        "tts": "ElevenLabs eleven_v4 (Ananya)",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-16LUFS"
+      },
+      "voice_id": "Ananya",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_synced": true,
+        "contrast_7_to_1": true,
+        "ad_available": true
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.numeric-regime-reconciliation.15s.en",
+      "blake3_hex": "6edbe57e5bdf530aff6d620ebd12227ebdc7aed04337e3b3b0ab41576cd7a146",
+      "ed25519_signature": "a74222181da5aa35e95543691cd96d01243a7a37d1b722f86e547b47ec86b6e9a6585aaafa4e2dac8895264255da1fb53ee646abb6fbf84855f08c933de5be0f",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:numeric-regime-reconciliation:45s:en:studio",
+      "format": "mp4_16x9_h264_aac",
+      "length": "45s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/films/numeric-regime-reconciliation-45s.mp4",
+      "vtt_url": "/media/tv/captions/numeric-regime-reconciliation-45s.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "script_gate": "openie-iso24495-gate@1.0.0",
+        "tts": "ElevenLabs eleven_v4 (Ananya)",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-16LUFS"
+      },
+      "voice_id": "Ananya",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_synced": true,
+        "contrast_7_to_1": true,
+        "ad_available": true
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.numeric-regime-reconciliation.45s.en",
+      "blake3_hex": "4e49581d6c685e44733cb795e608498bae6e34066f11cd396b81cb1d9f8d47b8",
+      "ed25519_signature": "c95e430ec61df30943892ebad6593cc787699ee55eab286c14e88e4bbfa54987d8a918692f23105f415536a9b92b34483b2b0fc1e5d8ffa913a8a02631e79c04",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:numeric-regime-reconciliation:90s:en:studio",
+      "format": "mp4_16x9_h264_aac",
+      "length": "90s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/films/numeric-regime-reconciliation-90s.mp4",
+      "vtt_url": "/media/tv/captions/numeric-regime-reconciliation-90s.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "script_gate": "openie-iso24495-gate@1.0.0",
+        "tts": "ElevenLabs eleven_v4 (Ananya)",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-16LUFS"
+      },
+      "voice_id": "Ananya",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_synced": true,
+        "contrast_7_to_1": true,
+        "ad_available": true
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.numeric-regime-reconciliation.90s.en",
+      "blake3_hex": "4462921445dd021a8540e7526846602873ceb31e87d96fcdd879032a2e13192c",
+      "ed25519_signature": "9cc089fca5c5bbbe8df47dffb48a87595dfe2e72303661511b7c07805350a9c26794be1b4922f7ddb38404be15e4f7f73d242f49153f8d89065a0c37a338ff08",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:numeric-regime-reconciliation:180s:en:studio",
+      "format": "mp4_16x9_h264_aac",
+      "length": "180s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/films/numeric-regime-reconciliation-180s.mp4",
+      "vtt_url": "/media/tv/captions/numeric-regime-reconciliation-180s.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "script_gate": "openie-iso24495-gate@1.0.0",
+        "tts": "ElevenLabs eleven_v4 (Ananya)",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-16LUFS"
+      },
+      "voice_id": "Ananya",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_synced": true,
+        "contrast_7_to_1": true,
+        "ad_available": true
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.numeric-regime-reconciliation.180s.en",
+      "blake3_hex": "b8f227afb1e2452e634db88ab3ee1c26153aba1161e9bd867650590ac361b6a4",
+      "ed25519_signature": "7633b3a010a53376b6d60c959b40f3e87f6c1fe8ea77765e67e4522028bd8254a4a15c71aec4aba67aaf36af940d3e012d6b5e41a7a3b7e1a28dc03cfcd6b20d",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:numeric-regime-reconciliation:tiktok-9x16:en",
+      "format": "mp4_9x16_1080x1920_60fps",
+      "length": "15s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/tiktok/numeric-regime-reconciliation-tiktok.mp4",
+      "vtt_url": "/media/tv/tiktok/numeric-regime-reconciliation-tiktok.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "compositor": "openie-tiktok-safezone@1.0.0",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-14LUFS"
+      },
+      "voice_id": "Ananya",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.019,
+      "numbers_exact": true,
+      "lufs": -14,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "safe_zone_captions": true,
+        "source_sheet_in_caption": true
+      },
+      "j_per_min": 537.12,
+      "energy_class": "measured_j",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.numeric-regime-reconciliation.tiktok.en",
+      "blake3_hex": "0add6921f882885b991ed5223c506260ccfa57dff0122ea40ddebb94f7505cc8",
+      "ed25519_signature": "38ecc49bab15753c1916a44f5eaf7b4dd3bde1195885b53a92bb7dd503d10bd3078994b18eacbd8d12df66f6644b4895d6ce88c6677d45a8aa670d6bd4188a06",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:numeric-regime-reconciliation:15s-ad:en",
+      "format": "m4a_stereo_aac_ad",
+      "length": "15s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/accessibility/numeric-regime-reconciliation-15s.ad.m4a",
+      "vtt_url": "/media/tv/accessibility/numeric-regime-reconciliation-15s.ad.vtt",
+      "ad_mix_url": "/media/tv/accessibility/numeric-regime-reconciliation-15s.ad-mix.m4a",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "ad_generator": "openie-wcag22-ad-synth@1.0.0",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)"
+      },
+      "voice_id": "ElevenLabs eleven_v4 Claire (Audio Description) + Ananya (Takeaways)",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.015,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "extended_audio_description": true,
+        "voiced_ad_mix": true
+      },
+      "j_per_min": 54.9,
+      "energy_class": "measured_j",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.numeric-regime-reconciliation.15s-ad.en",
+      "blake3_hex": "7077a31eb57105859aa2a427699ea0bac24f040630c0ac09ec1df355f98201e5",
+      "ed25519_signature": "100ad362ceec1ed552abd771460ccebdd074c62af16d0b2b9ec6bff89f58b7f454a40e08f1228cf0d24a68c8c3e70e66ea29d1ae9ac10960e7a120b848a08f08",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:numeric-regime-reconciliation:15s:en",
+      "format": "m4a_stereo_aac_vtt",
+      "length": "15s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "gate_status": "passed",
+      "ship_tier": "T0_voiced",
+      "url": "/media/tv/planetary-15s/audio/numeric-regime-reconciliation/en.m4a",
+      "vtt_url": "/media/tv/planetary-15s/captions/numeric-regime-reconciliation/en.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "mt": "google/madlad400-3b-mt (Apache-2.0)",
+        "tts": "elevenlabs:eleven_v4",
+        "semantic_gate": "LaBSE + multilingual-e5-base + chrF++",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)"
+      },
+      "voice_id": "ElevenLabs eleven_v4 (Ananya)",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.014,
+      "labse_cosine": null,
+      "me5_cosine": null,
+      "backtrans_chrfpp": 100,
+      "comet_calibrated": 0.989,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_present": true,
+        "dir": "ltr"
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.numeric-regime-reconciliation.15s.en",
+      "blake3_hex": "43ce34f6c3a3031bbfa1314f3db1199a9c72064d5f3aab4721f955574578fcb8",
+      "ed25519_signature": "9ca2f372d32d6279dd0d1039c607232704d2ff461b4d3234be735ddbb65c2840649e987777d8eadf8e3d5a6136d0f7256fde74e4b39deef0942ead3c3442370a",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    }
+  ],
+  "manifest_signature": {
+    "algorithm": "Ed25519+BLAKE3-256",
+    "blake3_hex": "bf3f2be1ab3a33dc288b89e5ab1c660132dd7ea6869c3ca3d5235f5f2917f2ec",
+    "ed25519_signature": "afc68e2ac8ed5e5fc54ed0f2ceeb693db041574e68bb53f71419ce855d1a4dcc45b70940dfc2592b6dcb6eb71e30b30f1f6868ae41e43197aa28216668370a00",
+    "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+  }
+}

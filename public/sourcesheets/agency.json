@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary.sourcesheet.v1",
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-29T21:30:00Z",
+  "generated_at": "2026-12-01T16:45:00Z",
   "study_slug": "agency",
   "title": "Thermodynamic Bounds and an Optimal Tempo for Goal-Holding Agents",
   "short_title": "Thermodynamic Bounds & Optimal Tempo",
@@ -2653,8 +2653,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "b67b6abfc4ecc90d268b3ba4fbd71942475f43b4127eee924c949aebc23dc52d",
-    "ed25519_signature": "3cb83aa5dcba785c56d9aaca13dea271bd357789deeef287b352d477e4279430cb8e12e0bb5049d9f080c35f4f631124642d2c40f486c25645db0a60be99940a",
+    "blake3_hex": "cf37f335f1383c41515c5a926a18749a6fb0d5a5d19d606178cbe9b64129a4e3",
+    "ed25519_signature": "1d11aaa753a7e0534da3341b4158f6ae32229fc052ddc0048234ee9ab85f445cc55f4db92ba64df406cc4ab7cc79a008ccfd2c7c41e445c0a2a5188da2dcf207",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

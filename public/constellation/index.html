@@ -209,9 +209,11 @@
       <a href="/">← Research</a>
       <a class="gw-star-jump" href="#observatory">🌌 Star Map ↓</a>
       <a class="gw-star-jump" href="#observatory" data-open-manifold="1" style="border-color:rgba(245,158,11,0.5);color:var(--amber)">🧭 3-Axis Manifold ↓</a>
+      <a class="gw-opt" href="/hardware-constellation/">🔬 Silicon Constellation</a>
+      <a class="gw-opt" href="/liquid-silicon/">💧 Liquid Silicon</a>
       <a class="gw-opt" href="/automation-pipelines/">Automation Pipelines</a>
       <a class="gw-opt" href="/standards/">Standards Bridge</a>
-      <a class="gw-opt" href="/replication/">Replication (10 Kits)</a>
+      <a class="gw-opt" href="/replication/">Replication (16 Kits)</a>
       <button type="button" id="theme-toggle" title="Theme: Auto" aria-label="Theme: Auto. Click to change.">Auto</button>
     </div>
     <div class="gw-seg" role="group" aria-label="Reading depth">
@@ -411,7 +413,7 @@
             <img class="art-cover" src="/constellation/media/stars-to-automation-bridge.png" alt="Twelve star clusters refracting through a crystalline verification prism into an ordered deterministic perspective grid" width="1792" height="1024" loading="lazy">
           </picture>
           <figcaption class="fig-cap">
-            <strong>Through the Gate into Hardware Recall:</strong> Diverse surface code passes through an independent replay gate and settles onto a deterministic nanojoule lookup grid.
+            <strong>Through the Gate into Hardware Recall:</strong> Diverse surface code passes through an independent replay gate and settles onto a deterministic nanojoule lookup grid (<a href="/hardware-constellation/">explore the Lower Cone: 11-ISA &amp; 14-Fabric Silicon Constellation →</a>).
           </figcaption>
         </figure>
       </div>
@@ -448,6 +450,8 @@
 
       <div style="margin-top:40px;display:flex;flex-wrap:wrap;gap:12px;align-items:center">
         <a class="cta-primary" href="/automation-pipelines/">⚙️ Open the Automation Pipelines Interactive Bridge →</a>
+        <a class="cta-ghost" style="background:var(--panel2);color:var(--ink);border-color:var(--line)" href="/hardware-constellation/">🔬 Silicon Constellation →</a>
+        <a class="cta-ghost" style="background:var(--panel2);color:var(--ink);border-color:var(--line)" href="/liquid-silicon/">💧 Liquid Silicon →</a>
         <a class="cta-ghost" style="background:var(--panel2);color:var(--ink);border-color:var(--line)" href="/papers/software-automation-pipelines/">📄 Read the Research Study →</a>
       </div>
     </div>
@@ -637,7 +641,7 @@
             <source srcset="/constellation/media/stars-to-automation-bridge.webp" type="image/webp">
             <img src="/constellation/media/stars-to-automation-bridge.png" alt="Twelve star clusters refracting through a crystalline verification prism into an ordered deterministic perspective grid" loading="lazy" style="display:block;width:100%;height:auto;max-height:300px;object-fit:cover">
           </picture>
-          <figcaption class="hint" style="padding:10px 14px;font-size:12px"><b>Surface variety above, canonical gate and lookup grid below:</b> Mainstream languages converge through one construct taxonomy and replay gate into reusable low-energy handlers (<a href="/automation-pipelines/">explore the Software Automation Pipelines bridge →</a>).</figcaption>
+          <figcaption class="hint" style="padding:10px 14px;font-size:12px"><b>Surface variety above, canonical gate and lookup grid below:</b> Mainstream languages converge through one construct taxonomy and replay gate into reusable low-energy handlers (<a href="/automation-pipelines/">explore the Software Automation Pipelines bridge →</a> &middot; <a href="/hardware-constellation/">🔬 Silicon Constellation →</a> &middot; <a href="/liquid-silicon/">💧 Liquid Silicon →</a>).</figcaption>
         </figure>
         <div class="gw-deep-note"><p class="hint" style="margin:0 auto 14px">The computation stack as a <b>domain blueprint</b>, intent → meaning → code → compiler → silicon → verified reuse. These are <b>independent, for-purpose layers</b>, not the ad-hoc "make-build-fix" loop today's ecosystems are stuck in. Three structures make a universal, deterministic substrate <i>possible</i>: an <b>ontology</b> (shared meaning), a <b>taxonomy</b> (compression), and a <b>knowledge graph with a verification gate</b> (robust reuse). This page is the blueprint and the evidence for why such a substrate is feasible and how its robustness is ensured—a neutral reference.</p></div>
         <div style="max-width:860px;margin:0 auto">
@@ -649,7 +653,7 @@
           <div style="text-align:center;color:var(--acc);font-size:20px;line-height:1.2">▼</div>
           <div class="card" style="border-left:4px solid var(--acc)"><h4>4 · COMPILER → ASSEMBLY</h4><p class="hint">Lowering shared meaning straight to machine instructions (ARM64, x86-64, RISC-V, WebAssembly) using the chip&rsquo;s real capabilities.</p><div class="gw-deep-note"><p class="hint">Optimization is <b>capability-derived</b>: a fused multiply-add is emitted iff the fabric has it, the bolt-on "flags" become a lookup, removing the curse of ignorance (accidental flag knowledge gating peak performance). <b>Evidence:</b> emitted code byte-exact against the system toolchain and meaning-checked on real silicon. The statement kernel (control flow, local functions, recursion, match, async, closures, and stack-passed arguments) lowers to four instruction sets (ARM64, x86-64, standalone static Linux RV64IM ELF64 verified 20/20 byte-exact under qemu-riscv64, and WebAssembly wasm32), with constant-folding, common-subexpression, Sethi-Ullman tree scheduling, DAG linear-scan and graph-coloring global allocation, height-priority and calibrated-latency list schedulers with a modulo-scheduling initiation-interval bound; equivalence is decided for all inputs on the polynomial, rational, exp/log, and trig (tan half-angle) fragments; a Mercury case study lifts the compiler's own high-level IR as the oracle, mapping determinism to result monads and unique modes to ownership; outside the decidable fragments the general identity problem is undecidable (Richardson), so equivalence falls back to labelled bounded sampling rather than an all-inputs claim. Infrastructure peers (LLVM, MLIR, Mojo/MAX) unify compiler detail; a meaning layer sits above them.</p></div></div>
           <div style="text-align:center;color:var(--acc);font-size:20px;line-height:1.2">▼</div>
-          <div class="card" style="border-left:4px solid var(--acc)"><h4>5 · SILICON / FABRIC</h4><p class="hint">CPU / GPU / NPU / FPGA — the shared physical floor where every run returns an honest energy receipt.</p><div class="gw-deep-note"><p class="hint">Hundreds of compilers and dozens of IRs/VMs/OSes all lower to this same small floor: diversity is surface (high entropy), the floor is shared (low entropy). Execution returns a measured <b>joule receipt</b> (µJ per act).</p></div></div>
+          <div class="card" style="border-left:4px solid var(--acc)"><h4>5 · SILICON / FABRIC</h4><p class="hint">CPU / GPU / NPU / FPGA — the shared physical floor where every run returns an honest energy receipt (<a href="/hardware-constellation/">🔬 Silicon Constellation</a> &amp; <a href="/liquid-silicon/">💧 Liquid Silicon</a>).</p><div class="gw-deep-note"><p class="hint">Hundreds of compilers and dozens of IRs/VMs/OSes all lower to this same small floor: diversity is surface (high entropy), the floor is shared (low entropy). Execution returns a measured <b>joule receipt</b> (µJ per act).</p></div></div>
           <div style="text-align:center;color:var(--acc);font-size:20px;line-height:1.2">▼ <span style="font-size:12px;color:var(--body)">verification gate = a mechanism / costly signal</span></div>
           <div class="card" style="border-left:4px solid var(--acc2,#00D4AA)"><h4>6 · VERIFIED REUSE, a gated knowledge graph</h4><p class="hint">Once a solution passes every replay check, it is saved by hash so future runs cost nanojoules instead of cold AI guesses.</p><div class="gw-deep-note"><p class="hint">A knowledge graph admits a node/edge only by <b>reproducing its examples</b>, a costly signal that makes truth-telling the dominant strategy (mechanism design for ontology alignment). Admitted competence is content-addressed and joule-priced, so reuse is a <b>lookup at the energy floor</b> rather than re-derivation by an expensive proposer. This is the robustness guarantee: nothing enters the shared catalog unverified.</p></div></div>
           <div style="text-align:center;color:var(--acc2,#00D4AA);font-size:13px;margin-top:6px">↺ feedback: admitted competence → cheap lookup → cheaper next act</div>
@@ -672,7 +676,7 @@
         <div class="gw-deep-note"><p class="hint">Adaptation latency, time from a new chip / language feature / workload existing to a compiler serving it well, is the design metric. Each fault line above is a handoff where information or trust was lost; the target keeps it. This is the compiler-side reading of the same ontology/taxonomy/gate blueprint in <b>Full stack</b>; whether one architecture can span a browser JIT and a safety-certified AOT compiler remains open.</p></div></div>
       </div>
       <div class="view" id="v-collapse">
-        <div class="plain-tab-lead"><strong>In plain words:</strong> At the end of the day only two things are real—a person with a goal and a chip executing math on bits. Everything in between can become an automatic, checked calculation.</div>
+        <div class="plain-tab-lead"><strong>In plain words:</strong> At the end of the day only two things are real—a person with a goal and a chip executing math on bits. Everything in between can become an automatic, checked calculation—bridging this upper language cone across the Hourglass waist to <a href="/hardware-constellation/">🔬 Silicon Constellation</a> and <a href="/liquid-silicon/">💧 Liquid Silicon</a>.</div>
         <button type="button" class="gw-expand-note" data-gw-open-visual="1">Show technical notes (2 · Visual) →</button>
         <div class="gw-deep-note"><p class="hint">The destination of the stack: <b>only two layers are real</b>, a person who knows what they want and whether they got it, and a processor that executes a fixed set of instructions, each a defined mathematical function on bits. Everything between was invented as a buffer against latency or a human limit. The middle is under pressure from both ends (machine intelligence above, existing hardware below); where derivation is fast and correctness is proved against the chip's math, the middle becomes a <b>computation, not a pile of artifacts</b>, run when needed, proved, thrown away, re-derivable even for a machine that did not exist yesterday. Stated as a hypothesis under test; the derive table below is measured prototype evidence, not a delivered claim.</p></div>
         <div class="sec"><h3>Latency in both directions, one stalled rung holds the column</h3><div style="overflow-x:auto"><table id="kLatency"><thead><tr><th>Direction</th><th>What happened</th><th>Evidence</th></tr></thead><tbody></tbody></table></div></div>
@@ -855,10 +859,12 @@
         <div style="font:600 11px/1 var(--font-mono);text-transform:uppercase;letter-spacing:.15em;color:var(--amber);margin-bottom:10px">Continue Exploring</div>
         <div class="planetarium-foot-links">
           <a href="#hero-cosmos">↑ Tycho vs. Kepler Hero</a>
+          <a href="/hardware-constellation/">🔬 Silicon Constellation</a>
+          <a href="/liquid-silicon/">💧 Liquid Silicon</a>
           <a href="/automation-pipelines/">Automation Pipelines Bridge</a>
           <a href="/papers/software-automation-pipelines/">Automation Pipelines Study</a>
           <a href="/standards/">Standards Bridge</a>
-          <a href="/replication/">Replication Kits</a>
+          <a href="/replication/">Replication Kits (16)</a>
           <a href="/tv/">Research TV</a>
           <a href="/radio/">Research Radio</a>
         </div>

@@ -1,0 +1,26 @@
+WEBVTT
+NOTE OpenIE Research TV v1.0 Accessibility — numeric-regime-reconciliation (Extended Audio Description + Ranked Non-Speech Cues)
+
+1
+00:00:00.220 --> 00:00:14.437
+[key chime: cache-spill crossover switches cleanly from 15 KB LUT6 to 8-lane vertical f32 FPU] <v Audio Description>Visual scene one: Card one glows amber beside a crossover chart where 15-kilobyte LUT6 leads on 1-megabyte L2 cache spill while vertical f32 FPU bars surge ahead up to 4.75 times at Batch 64.
+
+2
+00:00:14.777 --> 00:00:33.216
+<v Narrator>First, neither integer-only nor float-only dogma holds everywhere: sub-bit lookup tables win 1.18 times on Jetson Thor shunt energy when weights spill cache, while pinned floating-point units win 1.66 to 4.75 times when cache-hot or batched.
+
+3
+00:00:33.596 --> 00:00:45.704
+[low pulse: ten processor badges align at 0 ULP drift after qemu-s390x self-correction] <v Audio Description>Visual scene two: Card two turns cyan as ten architecture icons lock onto digest 1407af32 with an amber note correcting the 2020 qemu-s390x emulator bug.
+
+4
+00:00:46.044 --> 00:01:01.423
+<v Narrator>Second, auditing our own earlier mainframe test showed a 2020 emulator bug—not IEEE-754 decimals—caused drift, and vertical pairwise trees keep native floating-point bit-identical across ten architectures.
+
+5
+00:01:01.803 --> 00:01:11.291
+[lock tone: 68-word 4,352-bit Kulisch accumulator resolves +2.87e-21 J with zero cancellation] <v Audio Description>Visual scene three: Card three locks in emerald as a 512-tap systolic tile and a 68-word Kulisch bitplane seal exact positive joule sums.
+
+6
+00:01:11.631 --> 00:01:29.079
+<v Narrator>Third, bounding systolic tiles to 512 taps stays exact inside 24-bit float mantissas, while a 4,352-bit Kulisch superaccumulator sums energy across 616 orders of magnitude without negative-joule cancellation.

@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="780" viewBox="0 0 1240 780" role="img" aria-labelledby="liq1-t liq1-d">
+  <title id="liq1-t">Temporal Phase Transition: From Past-Past Fixed Silicon and Past-Present TCP Chip Wrappers to Future-Present Liquid Silicon</title>
+  <desc id="liq1-d">Three-era architectural diagram comparing Past-Past (1970-2015 fixed chip + POSIX byte-stream deserialization tax of 22,029x to 31,532x), Past-Present (2020-2026 TCP coordinator virtual chip wrappers winning 2/9 sparse strategies while trailing ASICs 3.4x-40x on dense math due to 20 us TCP + Demmel lower bounds), and Future-Present Liquid Silicon (WAIOS-SLS-ZC1 2.92 ns zero-copy extents, persistent SRAM butterfly megakernels, live Liquid Mill Cores up to 53.0x faster, and K=4 Cinder-bounded causal speculation committing in 3.45 to 4.61 us).</desc>
+  <defs>
+    <linearGradient id="bg-liq1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#040814"/>
+      <stop offset="52%" stop-color="#07182d"/>
+      <stop offset="100%" stop-color="#042422"/>
+    </linearGradient>
+    <marker id="arr-cyan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0 1 L9 5 L0 9 z" fill="#22d3ee"/>
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0 1 L9 5 L0 9 z" fill="#34d399"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0 1 L9 5 L0 9 z" fill="#fbbf24"/>
+    </marker>
+  </defs>
+
+  <rect width="1240" height="780" rx="16" fill="url(#bg-liq1)"/>
+
+  <!-- Header -->
+  <text x="32" y="42" fill="#f8fafc" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="17.8" font-weight="800">Temporal Phase Transition: From Chip Imitation Over POSIX Pipes to Confluent Liquid Silicon</text>
+  <text x="32" y="66" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11.5">Sections 1–3 · Candid Phase-1 vSilicon Audit (2/9 Sparse Wins vs. 3.4x–40x Dense Deficit) &amp; Six Physical Levers of waios-liquid (H_proc = 0)</text>
+  <rect x="1032" y="22" width="176" height="32" rx="16" fill="#0d1729" stroke="#22d3ee" stroke-width="1.5"/>
+  <text x="1120" y="43" fill="#22d3ee" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">ARCHITECTURE · FIG 1</text>
+
+  <!-- LANE 1: PAST-PAST -->
+  <rect x="28" y="88" width="1184" height="172" rx="14" fill="#0d1729" stroke="#f43f5e" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="48" y="114" fill="#fda4af" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800">ERA 1 · PAST-PAST (1970–2015) — Hardware as Fixed Noun, Persistent State as Byte-Stream File</text>
+
+  <rect x="48" y="130" width="248" height="110" rx="10" fill="#161f33" stroke="#475569" stroke-width="1.2"/>
+  <text x="172" y="156" fill="#f8fafc" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">POSIX VFS Byte Files</text>
+  <text x="172" y="178" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle">JSON / GGUF / SafeTensors</text>
+  <text x="172" y="198" fill="#fda4af" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle">85.34–111.73 µs cold load</text>
+  <text x="172" y="218" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" text-anchor="middle">22,029x–31,532x copy tax</text>
+
+  <line x1="296" y1="185" x2="334" y2="185" stroke="#fbbf24" stroke-width="2" marker-end="url(#arr-amber)"/>
+
+  <rect x="338" y="130" width="276" height="110" rx="10" fill="#161f33" stroke="#475569" stroke-width="1.2"/>
+  <text x="476" y="156" fill="#f8fafc" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">Von Neumann Fetch &amp; ioctl</text>
+  <text x="476" y="178" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle">30M–60M LoC C Kernel TCB</text>
+  <text x="476" y="198" fill="#fda4af" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle">90–99% energy on fetch/HBM</text>
+  <text x="476" y="218" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" text-anchor="middle">Vendor-locked CUDA / x86</text>
+
+  <line x1="614" y1="185" x2="652" y2="185" stroke="#fbbf24" stroke-width="2" marker-end="url(#arr-amber)"/>
+
+  <rect x="656" y="130" width="248" height="110" rx="10" fill="#161f33" stroke="#475569" stroke-width="1.2"/>
+  <text x="780" y="156" fill="#f8fafc" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">Fixed Dense O(N^2) Silicon</text>
+  <text x="780" y="178" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle">24-month fab spin cycle</text>
+  <text x="780" y="198" fill="#fda4af" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle">Unpinned float SIMD drift</text>
+  <text x="780" y="218" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" text-anchor="middle">Taalas HC1: fast, 0 fluidity</text>
+
+  <rect x="924" y="130" width="268" height="110" rx="10" fill="#2a121d" stroke="#f43f5e" stroke-width="1.4"/>
+  <text x="1058" y="156" fill="#fda4af" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="800" text-anchor="middle">Past-Past Ceiling</text>
+  <text x="1058" y="179" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle">Static hardware + slow OS</text>
+  <text x="1058" y="199" fill="#fda4af" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle">Cannot compose substrates</text>
+  <text x="1058" y="219" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" text-anchor="middle">Cross-vendor digests fail</text>
+
+  <!-- LANE 2: PAST-PRESENT -->
+  <rect x="28" y="278" width="1184" height="182" rx="14" fill="#0d1729" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="48" y="304" fill="#fde68a" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800">ERA 2 · PAST-PRESENT (2020–2026) — Coordinator-Routed TCP Chip Emulation (Phase 1 vSilicon Audit)</text>
+
+  <rect x="48" y="320" width="248" height="120" rx="10" fill="#161f33" stroke="#64748b" stroke-width="1.2"/>
+  <text x="172" y="346" fill="#f8fafc" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">Central Coordinator Hop</text>
+  <text x="172" y="368" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle">Ray / vLLM / GPU-over-IP</text>
+  <text x="172" y="388" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle">~20 µs Linux TCP per hop</text>
+  <text x="172" y="408" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" text-anchor="middle">40,000x slower than on-die</text>
+  <text x="172" y="426" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" text-anchor="middle">Global BarrierSync stalls</text>
+
+  <line x1="296" y1="380" x2="334" y2="380" stroke="#fbbf24" stroke-width="2" marker-end="url(#arr-amber)"/>
+
+  <rect x="338" y="320" width="276" height="120" rx="10" fill="#161f33" stroke="#64748b" stroke-width="1.2"/>
+  <text x="476" y="346" fill="#f8fafc" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">Demmel Latency Wall [5]</text>
+  <text x="476" y="368" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle">S_min = Ω(N^3 / (P * M^1.5))</text>
+  <text x="476" y="388" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle">W_min = Ω(N^3 / (P * M^0.5))</text>
+  <text x="476" y="408" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" text-anchor="middle">Imitating systolic wires</text>
+  <text x="476" y="426" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" text-anchor="middle">over TCP cannot beat ASICs</text>
+
+  <line x1="614" y1="380" x2="652" y2="380" stroke="#fbbf24" stroke-width="2" marker-end="url(#arr-amber)"/>
+
+  <rect x="656" y="320" width="536" height="120" rx="10" fill="#261e0c" stroke="#fbbf24" stroke-width="1.4"/>
+  <text x="924" y="346" fill="#fde68a" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="800" text-anchor="middle">Candid Phase-1 vSilicon Outcome (Measured)</text>
+  <text x="924" y="370" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">WON 2 / 9 Sparse Strategies: vQPU (79,365x) &amp; vSNN (1.1x)</text>
+  <text x="924" y="394" fill="#fda4af" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">TRAILED 7 / 9 Dense Strategies: 3.4x–40x behind native ASICs</text>
+  <text x="924" y="418" fill="#cbd5e1" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.5" text-anchor="middle">Lesson: Stop imitating chip nouns; morph algebra + eliminate OS/wire impedance</text>
+
+  <!-- LANE 3: FUTURE-PRESENT LIQUID SILICON -->
+  <rect x="28" y="478" width="1184" height="274" rx="14" fill="#072227" stroke="#34d399" stroke-width="2"/>
+  <text x="48" y="506" fill="#6ee7b7" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="800">ERA 3 · FUTURE-PRESENT — Liquid Silicon (waios-liquid): Confluent Morphisms &amp; Live Runtime Solidification</text>
+
+  <rect x="48" y="522" width="266" height="148" rx="10" fill="#0b192c" stroke="#22d3ee" stroke-width="1.5"/>
+  <text x="181" y="546" fill="#22d3ee" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="800" text-anchor="middle">Levers 1 &amp; 2: SLS + Morphism</text>
+  <text x="181" y="568" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle">WAIOS-SLS-ZC1: 2.92 ns bind</text>
+  <text x="181" y="588" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle">0.461 BPW SIMD-LUT4 (34.7x)</text>
+  <text x="181" y="608" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" text-anchor="middle">Pythagorean Givens Butterfly</text>
+  <text x="181" y="628" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" text-anchor="middle">227.6x fewer ops @ N = 4096</text>
+  <text x="181" y="648" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" text-anchor="middle">0 HBM round-trips in WGSL</text>
+
+  <line x1="314" y1="596" x2="342" y2="596" stroke="#22d3ee" stroke-width="2" marker-end="url(#arr-cyan)"/>
+
+  <rect x="346" y="522" width="272" height="148" rx="10" fill="#0b192c" stroke="#34d399" stroke-width="1.5"/>
+  <text x="482" y="546" fill="#6ee7b7" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="800" text-anchor="middle">Lever 3: Liquid Mill Cores</text>
+  <text x="482" y="568" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle">Cold trace -&gt; Falsifier gate</text>
+  <text x="482" y="588" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" font-weight="700" text-anchor="middle">M3 Ultra: 53.0x speed / 39.7x J</text>
+  <text x="482" y="608" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" font-weight="700" text-anchor="middle">Thor INA238: 47.6x / 42.1x J</text>
+  <text x="482" y="628" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" text-anchor="middle">QCM6490: 44.06x / 50.10x J</text>
+  <text x="482" y="648" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" text-anchor="middle">Taalas speed + live fluidity</text>
+
+  <line x1="618" y1="596" x2="646" y2="596" stroke="#34d399" stroke-width="2" marker-end="url(#arr-emerald)"/>
+
+  <rect x="650" y="522" width="268" height="148" rx="10" fill="#0b192c" stroke="#22d3ee" stroke-width="1.5"/>
+  <text x="784" y="546" fill="#22d3ee" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="800" text-anchor="middle">Lever 4: Future-Present K=4</text>
+  <text x="784" y="568" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle">Pre-eval K=4 Cinder branches</text>
+  <text x="784" y="588" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" font-weight="700" text-anchor="middle">3.45–4.61 µs WorldCommit</text>
+  <text x="784" y="608" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" font-weight="700" text-anchor="middle">HTTP Gateway: 1.58 µs (818x)</text>
+  <text x="784" y="628" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" text-anchor="middle">Demmel 2.5D c=4 -&gt; 8x cut</text>
+  <text x="784" y="648" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" text-anchor="middle">I1 conserved + 0-barrier CALM</text>
+
+  <line x1="918" y1="596" x2="946" y2="596" stroke="#34d399" stroke-width="2" marker-end="url(#arr-emerald)"/>
+
+  <rect x="950" y="522" width="242" height="148" rx="10" fill="#062c24" stroke="#34d399" stroke-width="1.8"/>
+  <text x="1071" y="546" fill="#6ee7b7" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="800" text-anchor="middle">Levers 5 &amp; 6 + Quorum</text>
+  <text x="1071" y="568" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle">6D OFDMA: 4.00x density</text>
+  <text x="1071" y="588" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" font-weight="700" text-anchor="middle">4/4 Vendors: H_proc = 0</text>
+  <text x="1071" y="608" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" text-anchor="middle">Apple · AMD · NVIDIA · QCOM</text>
+  <text x="1071" y="628" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" text-anchor="middle">+ seL4 PD &amp; Cortex-M55</text>
+  <text x="1071" y="648" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" text-anchor="middle">1.08 µs Virtual Die Tape-Out</text>
+
+  <!-- Bottom Formal Guarantee Strip -->
+  <rect x="48" y="684" width="1144" height="52" rx="8" fill="#091526" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1.2"/>
+  <text x="620" y="706" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11.2" font-weight="700" text-anchor="middle">Choice-Free Lean 4.36.0 Mechanization (LiquidSiliconButterflyAndSpeculativeCinder.lean · 0 sorry · 0 Classical.choice)</text>
+  <text x="620" y="725" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.4" text-anchor="middle">8 Exact Pythagorean Givens Rotations · 227x Butterfly &amp; 8x Demmel 2.5D · Cinder I1 Speculative Reclamation · ACI CALM · 3-of-4 BFT Quorum</text>
+</svg>

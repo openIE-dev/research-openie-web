@@ -1,0 +1,32 @@
+{
+  "kind": "group",
+  "track_alias": 1,
+  "group_id": 22,
+  "root_hash": "d090caef630c334fd7a52c06ec59aa92b7784338565e167f460db6771c4ec220",
+  "leaf_count": 1,
+  "joules_total": 0,
+  "group_start": "2026-12-01T15:00:00Z",
+  "group_end": "2026-12-01T15:00:00Z",
+  "signer_pubkey": "3289bd26e96cfaeaa3a376a729a0afe21a1b34fe92c997523a72e0b557ee3405",
+  "signer_id": "https://research.openie.dev#radio-wai1-publisher",
+  "parent_receipt_hash": null,
+  "sig": "70b852b06276f7e91d275c1d25f70500df359f82fdbd7829dcd02a5cf39d2403223d6bb532416a6d1b6fc821e6427cb030f31164463d60b2a627b12a08bfeb07",
+  "object_content_hash": "e322bf1ad4548a676758a5ae6fe8f5c6a667ead4fabab1cd18e0ff894b581084",
+  "merkle_proof": {
+    "siblings": [],
+    "direction_bits": 0,
+    "leaf_index": 0
+  },
+  "group_root_hash_23": "675667565820f4c8332f03a28c68aeb256808597c2121b5f8f5ed77e44d8c7e9",
+  "group_merkle_proof_23": {
+    "siblings": [
+      "028b845c7bd466ad688398a92b233a786c966a3e41fa619084e8289de9e70136",
+      "1ed7cc6cffcc70577326ce3a00a58a1e8ac4a9872f5be2fe26b76a53b2331d29",
+      "9509ac367e27a63e354b8349a026636b250d15a266d70b26ec44e18496385b0e",
+      "6fcda253db521e7c2bbb384df0782fd3460ab66ee3d8eeacc8bd72447eb53131",
+      "e4aada09dd9f763c0db7534bde1f95c0f2595a3f106ddf16ddead500facf287c"
+    ],
+    "direction_bits": 21,
+    "leaf_index": 21
+  }
+}

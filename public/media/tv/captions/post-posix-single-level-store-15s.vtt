@@ -1,0 +1,26 @@
+WEBVTT
+NOTE OpenIE Research TV v3.4 — post-posix-single-level-store (15s) Narrator Nylo
+
+1
+00:00:00.240 --> 00:00:07.982
+First, mapping structured tensors directly from a single-level memory store binds operators in 2.92
+
+2
+00:00:07.982 --> 00:00:15.880
+to 5.07 nanoseconds—up to 31,532 times faster than legacy file deserialization with zero heap copies.
+
+3
+00:00:16.220 --> 00:00:22.644
+Second, separating neural proposers from deterministic disposers and bounding tasks with Cinder microjoule
+
+4
+00:00:22.644 --> 00:00:28.644
+reserves cuts Jetson Thor circuit-board shunt energy 17.09 times while halting runaway agent loops.
+
+5
+00:00:28.984 --> 00:00:34.664
+Third, all six post-POSIX storage, routing, and Kulisch ledger primitives compose in safe
+
+6
+00:00:34.664 --> 00:00:39.833
+Ring-3 Rust while adding zero lines of code to the 28,001-line privileged kernel.

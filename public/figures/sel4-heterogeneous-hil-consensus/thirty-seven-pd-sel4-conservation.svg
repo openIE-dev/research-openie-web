@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="800" viewBox="0 0 1240 800" role="img" aria-labelledby="hil2-t hil2-d">
+  <title id="hil2-t">37-PD + 3-VM seL4 Microkit Topology, Post-Quantum Attestation, and Exact I1 = 128 uJ Conservation</title>
+  <desc id="hil2-d">Two-panel diagram. Left panel details the 37-PD + 3-VM seL4 Microkit 2.1.0 topology (3,831 static CapDL objects, 22 zero-write passive MCS gates with rwMapCount=0, PD #3 JOUARENA 11-way Slot N exact Q8 closure dist_n=0 with subdist_q12=512 and O(1) co-rollback tx_epoch 24 -&gt; 25 -&gt; 26, and PD #12 post-quantum attestation gate signing XMSS, ML-KEM-512, ML-DSA-44, SLH-DSA, and Ascon across 20 EtherTypes). Right panel shows exact I1 = 128 microjoule conservation (112 + 11 + 1 + 4 + 22*0 = 128 uJ), 12/12 cold power-loss reboot survival (336/336 rounds), and 103 Quad-Stack / 144 total choice-free Lean 4.36.0 theorems.</desc>
+  <defs>
+    <linearGradient id="bg-hil2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#040814"/>
+      <stop offset="52%" stop-color="#07182d"/>
+      <stop offset="100%" stop-color="#042422"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1240" height="800" rx="16" fill="url(#bg-hil2)"/>
+
+  <text x="30" y="40" fill="#f8fafc" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="20.5" font-weight="800">37-PD + 3-VM seL4 Zero-Write Topology, Post-Quantum Attestation &amp; I1 = 128 µJ Conservation</text>
+  <text x="30" y="63" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11.2">Sections 4, 5 &amp; 6 · 3,831 Static CapDL Objects · 12/12 Cold Power-Loss Reboots (336/336 Rounds) · 103 Quad-Stack / 144 Total Lean Theorems</text>
+
+  <!-- LEFT PANEL -->
+  <rect x="26" y="82" width="600" height="692" rx="14" fill="#0d1729" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.6"/>
+  <text x="46" y="110" fill="#22d3ee" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800">A. Static CapDL Isolation &amp; 11-Way Slot N Fixed-Point Closure</text>
+  <text x="46" y="130" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">aios_quadstack.system (seL4 Microkit 2.1.0 · +0 Ring-0 JouleOS LoC)</text>
+
+  <!-- 5 Functional Groups -->
+  <rect x="46" y="148" width="560" height="84" rx="8" fill="#062c24" stroke="#34d399" stroke-width="1.5"/>
+  <text x="64" y="172" fill="#6ee7b7" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800">22 Zero-Write Passive MCS Verification Gates (incl. PD #29 &amp; PD #30)</text>
+  <text x="64" y="194" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">rwMapCount = 0 · isPassive = true · MCS microkit_ppcall = 46.2–48.9 µs</text>
+  <text x="64" y="214" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2">Compromised parser physically cannot mutate JOUARENA or peer rings!</text>
+
+  <rect x="46" y="244" width="560" height="148" rx="8" fill="#132038" stroke="#38bdf8" stroke-width="1.4"/>
+  <text x="64" y="268" fill="#7dd3fc" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800">PD #3 jouarena_sls · Sole Writer &amp; 11-Way SVF Lyapunov Chain</text>
+  <text x="64" y="290" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.4">Freezes top-7 SVF modes α_D[0..6]; scales tail k=7: floor((528*33+128)/512)=34</text>
+  <rect x="64" y="302" width="524" height="36" rx="5" fill="#091526" stroke="#22d3ee" stroke-width="1"/>
+  <text x="326" y="325" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.3" font-weight="700" text-anchor="middle">0 (Slot N) &lt; 31 &lt; 64 &lt; 320 &lt; 384 &lt; 832 &lt; 1856 &lt; 3828 &lt; 7990 &lt; 16029 &lt; 32080</text>
+  <text x="64" y="358" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.4" font-weight="700">Coarse Q8 dist_n = 0 · Sub-Q8 q12_subdist_n = 512 &gt; 0 (0x48bc219a != 0x63917259)</text>
+  <text x="64" y="378" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2">Quorum promote tx_epoch: 24 -&gt; 25 (Slot N) · O(1) Co-Rollback: 25 -&gt; 26 -&gt; Slot D</text>
+
+  <rect x="46" y="404" width="560" height="132" rx="8" fill="#171429" stroke="#a78bfa" stroke-width="1.4"/>
+  <text x="64" y="428" fill="#c4b5fd" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800">PD #12 attestation_gate · 3-Hardness-Family PQC Defense-in-Depth</text>
+  <text x="64" y="450" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.4">1. Symmetric Sponge/Block: NIST SP 800-232 Ascon-AEAD128 + OSPI0 AES-128</text>
+  <text x="64" y="471" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.4">2. Module Lattices:        FIPS 203 ML-KEM-512 + FIPS 204 ML-DSA-44</text>
+  <text x="64" y="492" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.4" font-weight="700">3. Pure Hash Signatures:   IETF RFC 8391 XMSS (L0/L1) + FIPS 205 SLH-DSA</text>
+  <text x="64" y="516" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2">Broadcasts 20 authenticated IEEE 802.3 TX EtherTypes: 0x88B5 .. 0x88CA</text>
+
+  <rect x="46" y="548" width="560" height="92" rx="8" fill="#131c2e" stroke="#64748b" stroke-width="1.2"/>
+  <text x="64" y="572" fill="#f8fafc" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">3 Stage-2 Isolated ARMv8 Virtual Machines + Root Lifecycle PDs</text>
+  <text x="64" y="594" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.4">SMMUv3 Stage-2 guest IPA isolation + virtio rings + root_task CDT control</text>
+  <text x="64" y="616" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2">Legacy POSIX workloads stay caged inside VMs; HIL consensus runs in native PDs</text>
+
+  <rect x="46" y="654" width="560" height="98" rx="8" fill="#1e1a0d" stroke="#fbbf24" stroke-width="1.3"/>
+  <text x="326" y="678" fill="#fde68a" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="800" text-anchor="middle">12 / 12 Cold Power-Loss Reboot Survival (336 / 336 Rounds)</text>
+  <text x="326" y="702" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" text-anchor="middle">6 Configs x 2 Cold Plug-Pulls x 28 Rounds · 0 Torn Arena Slots</text>
+  <text x="326" y="724" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" font-weight="700" text-anchor="middle">0 False Promotions Under TTL/CRC/PMCCNTR/AEAD Fault Injection</text>
+
+  <!-- RIGHT PANEL -->
+  <rect x="648" y="82" width="566" height="692" rx="14" fill="#0d1729" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.6"/>
+  <text x="668" y="110" fill="#34d399" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800">B. Exact I1 = 128 µJ Conservation &amp; Centennial Proof Ledger</text>
+  <text x="668" y="130" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">Theorem #103 ([] 0 Axioms) + 4-Stack Rust Parity (0.000128 J Exact)</text>
+
+  <!-- Conservation Breakdown -->
+  <rect x="668" y="148" width="526" height="236" rx="10" fill="#0b1f2e" stroke="#22d3ee" stroke-width="1.4"/>
+  <text x="686" y="174" fill="#22d3ee" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="800">Hypervisor Slot Energy Partition (I1 = 128 / 128 µJ est_j)</text>
+
+  <text x="686" y="200" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">1. Active Tenant &amp; Attestation PDs:   112 µJ (87.50%)</text>
+  <rect x="686" y="208" width="420" height="14" rx="3" fill="#22d3ee"/>
+
+  <text x="686" y="242" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">2. Titans / SVF Sleep Consolidation:   11 µJ  (8.59%)</text>
+  <rect x="686" y="250" width="52" height="14" rx="3" fill="#38bdf8"/>
+
+  <text x="686" y="284" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">3. 3 Stage-2 VMs (4 Stages):            4 µJ  (3.13%)</text>
+  <rect x="686" y="292" width="22" height="14" rx="3" fill="#fbbf24"/>
+
+  <text x="686" y="326" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" font-weight="700">4. Slot N Quorum Commit: 1 µJ  |  22 Zero-RW Gates: 22 * 0 = 0 µJ!</text>
+  <rect x="686" y="340" width="490" height="30" rx="5" fill="#062c24" stroke="#34d399" stroke-width="1.2"/>
+  <text x="931" y="360" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11.2" font-weight="800" text-anchor="middle">112 µJ + 11 µJ + 1 µJ + 4 µJ + 0 µJ == 128 µJ (0.000128 J)</text>
+
+  <!-- Centennial Theorems Box -->
+  <rect x="668" y="400" width="526" height="226" rx="10" fill="#072822" stroke="#10b981" stroke-width="1.5"/>
+  <text x="686" y="426" fill="#6ee7b7" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="800">Centennial Choice-Free Lean 4.36.0 Milestone (103 / 144 Theorems)</text>
+  <text x="686" y="450" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6" font-weight="700">• Thm #100 (Centennial): OpSUDotAccSat bias identity + Slot N Q8=0</text>
+  <text x="686" y="474" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6" font-weight="700">• Thm #101 ([] 0 axioms): PD #29 21-clause 6-engine WG3 quarantine</text>
+  <text x="686" y="498" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6">• Thm #102 ([propext]):  PD #30 dual-U55 makespan &amp; PTP monotonicity</text>
+  <text x="686" y="522" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6" font-weight="700">• Thm #103 ([] 0 axioms): 37-PD 128 µJ conservation &amp; 0-hop latency</text>
+  <text x="686" y="550" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.3">0 sorry · 0 Classical.choice · 0 Quot.sound across all 62/62 Lean jobs</text>
+  <text x="686" y="574" fill="#7dd3fc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.3">Cross-Stack Parity: 39/39 waios-jouleos · 36/36 engine · 15/15 TCB</text>
+  <text x="686" y="596" fill="#7dd3fc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.3">41/41 joule-db-weights · 116/116 joule-db-ledger (local, fw2, build, thor)</text>
+
+  <!-- Comparison Strip -->
+  <rect x="668" y="640" width="526" height="112" rx="10" fill="#151b2e" stroke="#64748b" stroke-width="1.2"/>
+  <text x="686" y="664" fill="#f8fafc" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800">Why Dissimilar Lockstep Under seL4 Beats Same-ISA Lockstep</text>
+  <text x="686" y="688" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.3">• Dual-core Cortex-R52 lockstep only checks two identical scalar CPUs</text>
+  <text x="686" y="710" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.3">• waiOS-H62 cross-checks CPU + HVX DSP + Adreno GPU + QNN + Dual-U55</text>
+  <text x="686" y="732" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.3">• Defeats common-mode silicon errata, compiler bugs &amp; silent fallbacks</text>
+</svg>

@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary.sourcesheet.v1",
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-29T21:30:00Z",
+  "generated_at": "2026-12-01T16:45:00Z",
   "study_slug": "standards-spec-barrier",
   "title": "From Clean-Room Proofs to Drop-In Standards: Spec-Fidelity Barriers and Sub-Millijoule Wasmtime Gates",
   "short_title": "Drop-In Standards & The Spec-Fidelity Barrier",
@@ -663,8 +663,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "eee484e134d54aeba1c6c19056b4471f00680395a79126612c4c4e94f3f9c178",
-    "ed25519_signature": "db4225874cf67fa66bc3a14e8af0b9ea9a7552727babab0412dd5f31f64089520b7354be186f756f6b283e455f002384c3e666c59ef3c9c7b167136291d48208",
+    "blake3_hex": "74e6e49cd317ac59fdd0b087cef93e59d6b77b4c0763f4a6858e32a2b3ffcd7e",
+    "ed25519_signature": "62052796b241a60c6e91ff57363f16d39f3ffae50443e1a01c0fcb6944869df1bc76ecf2248015d7e6d285d94ee1deb2950f7b00a5bdef2d2bd3587a31d07502",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

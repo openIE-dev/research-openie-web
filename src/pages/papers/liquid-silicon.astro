@@ -1,0 +1,22 @@
+---
+import PaperLayout from '../../layouts/PaperLayout.astro';
+import { Content, getHeadings, frontmatter } from '../../content/papers/liquid-silicon.md';
+
+const headings = getHeadings();
+---
+
+<PaperLayout
+  title={frontmatter.title}
+  deck={frontmatter.deck}
+  status={frontmatter.status}
+  author={frontmatter.author}
+  figuresHref={frontmatter.figures}
+  pdfHref={frontmatter.pdf}
+  description="Tracing the architectural phase transition from fixed-chip byte-stream operating substrates and coordinator-routed virtual accelerators to confluent cross-vendor Liquid Silicon morphisms, live Mill-Core solidification, and capability-bounded K=4 causal speculation."
+  headings={headings}
+  paperId={frontmatter.id}
+  basePath="/papers/"
+  genre="Research paper: confluent morphisms, persistent workgroup megakernels, runtime solidification, and causal speculation"
+>
+  <Content />
+</PaperLayout>

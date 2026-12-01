@@ -145,6 +145,96 @@ cd openie-research-experiments
 cd openie-research-experiments
 bash kits/scholar-jouledb-price-per-distinction/run_all.sh`,
   },
+  {
+    id: 'liquid-silicon',
+    name: 'Kit #11 · Liquid Silicon Virtual Foundry, Mill Cores & 4-Vendor GPU Quorum',
+    substrate: 'all',
+    evidence: 'measured_j · reported_j · unmetered · BLAKE3 75c803d6…',
+    repo: 'https://github.com/openIE-dev/openie-research-experiments',
+    paper: '/papers/liquid-silicon/',
+    sheet: '/sourcesheets/liquid-silicon/',
+    bridge: '/liquid-silicon/',
+    plainSummary:
+      'Reproduces the 4-demo Liquid Silicon suite across CPU, Metal/Vulkan GPUs, and bare-metal seL4 Microkit 2.1.0 / Arm Cortex-M55: 27.32 µs persistent 5-paradigm megakernel (114.74× faster on M3 Ultra AMU reported_j; 77.80× faster & 76.2× lower Jetson Thor TI INA238 measured_j), 3.45–4.61 µs K=4 WorldCommit causal speculation (5,696 B zero-scrubbed on revoke), 1.08–2.80 µs IS-Hyperion-X1 virtual die tape-out across 33,600 triplets, and 4-vendor batch=64 fused GPU WGSL bit-identity (Apple Metal, AMD RADV, NVIDIA Blackwell Vulkan, Qualcomm Turnip Adreno 643 → BLAKE3: 75c803d6c118a46ff6983589f1f896850f2a969da32ec10fe57000095b272639; seL4 + Mill Core → c8a89b2d3cca8f9a8443b04e804b43c0ec0637c05a4945791f7f5864a0252966).',
+    cmd: `git clone https://github.com/openIE-dev/openie-research-experiments.git
+cd openie-research-experiments
+./kits/liquid-silicon/run_kit.sh`,
+  },
+  {
+    id: 'post-posix-sls',
+    name: 'Kit #12 · Post-POSIX Zero-Copy Single-Level Store & Cinder Reserve Cascade',
+    substrate: 'all',
+    evidence: 'measured_j · reported_j · unmetered · BLAKE3 b46ddf6f…',
+    repo: 'https://github.com/openIE-dev/openie-research-experiments',
+    paper: '/papers/post-posix-single-level-store/',
+    sheet: '/sourcesheets/post-posix-single-level-store/',
+    bridge: '/liquid-silicon/#temporal-switcher',
+    plainSummary:
+      'Verifies WAIOS-SLS-ZC1 ZeroCopyBlock64View::bind cold operator attachment (2.92 ns M3 Ultra = 31,532×, 3.58 ns Zen 5 = 23,852×, 5.07 ns Jetson Thor = 22,029× vs. 85.34–111.73 µs POSIX file deserialization; 0 weight heap bytes; BLAKE3: b46ddf6f…4cef98) alongside the 128-intent CinderReserveBank cascade (17.09× lower Jetson Thor TI INA238 measured_j at 0.554 J vs. 9.466 J; 15.47× lower M3 Ultra XNU AMU reported_j; 8.90× lower Zen 5 Linux RAPL reported_j; +0 Ring-0 kernel lines).',
+    cmd: `git clone https://github.com/openIE-dev/openie-research-experiments.git
+cd openie-research-experiments
+./kits/post-posix-sls/run_kit.sh`,
+  },
+  {
+    id: 'numeric-regime-r8',
+    name: 'Kit #13 · 4-Regime Numeric Crossover & Kulisch 4,352-Bit Exact IEEE-754 (Ring R8)',
+    substrate: 'cpu',
+    evidence: 'measured_j · reported_j · unmetered · BLAKE3 1407af32…',
+    repo: 'https://github.com/openIE-dev/openie-research-experiments',
+    paper: '/papers/numeric-regime-reconciliation/',
+    sheet: '/sourcesheets/numeric-regime-reconciliation/',
+    bridge: '/hardware-constellation/#numeric-crossover',
+    plainSummary:
+      'Runs the physical cache-residency and batch-size crossover (Block64 LUT6 wins 1.22× faster & 1.18× lower Jetson Thor INA238 measured_j on Batch=1 1 MB L2 spill, while vertically vectorized PinnedPairwiseF32 wins 1.66×–4.75× faster & 1.64×–4.65× lower measured_j / reported_j when cache-hot or at Batch=64), checks 0-ULP cross-ISA f32/f64 reproducibility (BLAKE3: 1407af321ff786afd4562df441d7feed151ec516c8ac9f2984591ad739d47a93), and verifies ExactF64Superaccumulator [u64; 68] (4,352-bit) recovering +2.8709267e-21 J across all permutations where naive f64 hallucinates −1.0 J.',
+    cmd: `git clone https://github.com/openIE-dev/openie-research-experiments.git
+cd openie-research-experiments
+./kits/numeric-regime-r8/run_kit.sh`,
+  },
+  {
+    id: 'sel4-hil-h62',
+    name: 'Kit #14 · 37-PD seL4 + QCM6490 6-Engine + Alif Dual-Ethos-U55 HIL Consensus (H62)',
+    substrate: 'all',
+    evidence: 'measured_j · reported_j · unmetered · I1 = 128 µJ',
+    repo: 'https://github.com/openIE-dev/openie-research-experiments',
+    paper: '/papers/sel4-heterogeneous-hil-consensus/',
+    sheet: '/sourcesheets/sel4-heterogeneous-hil-consensus/',
+    bridge: '/hardware-constellation/#sel4-hil',
+    plainSummary:
+      'Replays and audits Horizon H62 hardware-in-the-loop consensus across Qualcomm QCM6490 (Adreno 643 SPIR-V OpSUDotAccSat 131.2 µs + Hexagon v68 HVX 59 µs + persistent QNN v2.42 .dlc → Epoch-3 0-hop X25519 + Ascon PD #29), Alif DK-E7 (Tri-Epoch OSPI0 AES-128 + concurrent Ethos-U55-256 || U55-128 7-stage Vela 39.49 µs + IEEE 1588 PTP J28 Layer-2 PD #30), and 12/12 cold power-loss reboots of the 37-PD + 3-VM seL4 Microkit 2.1.0 hypervisor (336/336 rounds, 22 zero-RW passive gates, 128 µJ = 112 + 11 + 1 + 4 µJ conserved).',
+    cmd: `git clone https://github.com/openIE-dev/openie-research-experiments.git
+cd openie-research-experiments
+./kits/sel4-hil-h62/run_kit.sh`,
+  },
+  {
+    id: 'isa-invariance-11',
+    name: 'Kit #15 · 11-ISA Width/Endian Gauntlet ({32b, 64b} × {LE, BE}) & 14-Fabric R0–R8 Atlas',
+    substrate: 'cpu',
+    evidence: 'measured_j · reported_j · unmetered · BLAKE3 840d67d0…',
+    repo: 'https://github.com/openIE-dev/openie-research-experiments',
+    paper: '/papers/isa-agnostic-computing/',
+    sheet: '/sourcesheets/isa-agnostic-computing/',
+    bridge: '/hardware-constellation/#hourglass-star-chart',
+    plainSummary:
+      'Cross-compiles and checks #![no_std] #![forbid(unsafe_code)] Q24, E8 Gosset lattice, 10,000-D BinaryHV, Ed25519, and SHA-256 Merkle evaluation across 11 CPU targets (Apple M3 Ultra, AMD Zen 5, NVIDIA Jetson Thor, RISC-V RVA23 emitting 632 native RVV 1.0 + Zbb ops, LoongArch64, OpenPOWER LE/BE, Big-Endian IBM Z s390x & OpenSPARC V9, x86 i686 32-bit, and Arm ARMv7 32-bit), confirming exact 256-bit parity (BLAKE3: 840d67d0abe05af8ed3e958e70508de0a59c858a6b2f2bfe8c32e2652d18956d) across all 11 targets.',
+    cmd: `git clone https://github.com/openIE-dev/openie-research-experiments.git
+cd openie-research-experiments
+./kits/isa-invariance-11/run_kit.sh`,
+  },
+  {
+    id: 'rust-lean-six-kernel',
+    name: 'Kit #16 · Charon + Aeneas #![no_std] Rust MIR Extraction & 6-Kernel Lean 4.36 Replay',
+    substrate: 'lean',
+    evidence: 'unmetered · [T] · 6 Kernels · 0 sorry',
+    repo: 'https://github.com/openIE-dev/openie-research-experiments',
+    paper: '/papers/rust-to-lean-six-kernel-extraction/',
+    sheet: '/sourcesheets/rust-to-lean-six-kernel-extraction/',
+    bridge: '/hardware-constellation/#proof-replay',
+    plainSummary:
+      'Extracts 7/7 core #![no_std] Rust functions via Inria Charon + Aeneas with 0 external opaque axioms (WaiosRingsVerify_Spec.lean Result.ok total-correctness and panic-freedom refinement specs) and replays 103 choice-free Quad-Stack / 144 H62 Lean 4.36.0 theorems plus constructive boundary counterexamples (2^24 + 1 = 16,777,217 RNE rounding, 9-tap DSP48E2 −145,161 lane crosstalk, and ±1,890,071,541 RRNS d_H = 2) across 6 independent proof checkers (Lean 4.36 paranoid, lean4lean, nanoda, con-leche, con-ron, and default).',
+    cmd: `git clone https://github.com/openIE-dev/openie-research-experiments.git
+cd openie-research-experiments
+./kits/rust-lean-six-kernel/run_kit.sh`,
+  },
 ];
 
 const ISSUE_URL =
@@ -153,7 +243,7 @@ const ISSUE_URL =
 
 <Layout
   title="Independent External Replication & Falsification Portal"
-  description="Run Open Interface Engineering's 10 standalone Apache-2.0 replication kits in one command on any laptop, Linux server, NVIDIA Jetson, or AMD Kria KV260—and submit an independent replication or falsification receipt."
+  description="Run Open Interface Engineering's 16 standalone Apache-2.0 replication kits in one command on any laptop, Linux server, NVIDIA Jetson, Qualcomm QCM6490, Alif DK-E7, or AMD Kria KV260—and submit an independent replication or falsification receipt."
 >
   <section class="page-aurora max-w-6xl mx-auto px-6 md:px-12 pt-20 pb-28 md:pt-28 md:pb-36">
     <!-- Top Epistemic Badge Strip -->
@@ -183,7 +273,7 @@ const ISSUE_URL =
         💡 In Plain Words — How Graduation from &ldquo;Self-Checked&rdquo; Works
       </div>
       <p class="font-body text-sm md:text-base text-brand-light leading-[1.8] mb-8">
-        Think of a bakery printing its exact recipe, ingredient weights, and oven thermometer log on the box: we sign what came out of our own kitchen (<strong class="text-brand-white">Self-Checked</strong>), <strong class="text-brand-cyan">and</strong> we publish all 10 recipe kits openly, <strong class="text-brand-amber">but</strong> a dish only earns an <strong class="text-emerald-300">Externally Replicated</strong> badge after an unaffiliated kitchen bakes it independently and reports what happened—including if a step fails.
+        Think of a bakery printing its exact recipe, ingredient weights, and oven thermometer log on the box: we sign what came out of our own kitchen (<strong class="text-brand-white">Self-Checked</strong>), <strong class="text-brand-cyan">and</strong> we publish all 16 recipe kits openly, <strong class="text-brand-amber">but</strong> a dish only earns an <strong class="text-emerald-300">Externally Replicated</strong> badge after an unaffiliated kitchen bakes it independently and reports what happened—including if a step fails.
       </p>
 
       <div class="grid md:grid-cols-3 gap-8">
@@ -200,7 +290,7 @@ const ISSUE_URL =
             Step 2 · Run CPU or Shunt Kit
           </div>
           <p class="font-body text-sm text-brand-slate leading-[1.8] m-0">
-            Run the deterministic CPU/RAPL kits with zero special hardware, or attach an NVIDIA Jetson (<code class="text-brand-cyan">INA3221</code>) or AMD Kria KV260 (<code class="text-brand-cyan">INA260</code>) board for physical <code class="text-brand-cyan">measured_j</code>.
+            Run the deterministic CPU/RAPL kits with zero special hardware, or attach an NVIDIA Jetson (<code class="text-brand-cyan">INA3221 / INA238</code>) or AMD Kria KV260 (<code class="text-brand-cyan">INA260</code>) board for physical <code class="text-brand-cyan">measured_j</code>.
           </p>
         </div>
         <div class="pt-5 border-t border-brand-cyan/35">
@@ -218,7 +308,7 @@ const ISSUE_URL =
           href={ISSUE_URL}
           target="_blank"
           rel="noopener noreferrer"
-          class="min-h-[38px] inline-flex items-center gap-2 px-5 py-3 rounded-full bg-brand-amber text-[#090b10] font-mono text-xs font-bold no-underline hover:bg-brand-gold transition-colors"
+          class="min-h-[44px] inline-flex items-center gap-2 px-5 py-3 rounded-full bg-brand-amber text-[#090b10] font-mono text-xs font-bold no-underline hover:bg-brand-gold transition-colors"
         >
           📬 Submit Replication / Falsification Receipt ↗
         </a>
@@ -226,19 +316,31 @@ const ISSUE_URL =
           href="https://github.com/openIE-dev/openie-research-experiments"
           target="_blank"
           rel="noopener noreferrer"
-          class="min-h-[38px] inline-flex items-center gap-2 px-5 py-3 rounded-full border border-brand-cyan/45 text-brand-cyan font-mono text-xs no-underline hover:bg-brand-cyan/10 transition-colors"
+          class="min-h-[44px] inline-flex items-center gap-2 px-5 py-3 rounded-full border border-brand-cyan/45 text-brand-cyan font-mono text-xs no-underline hover:bg-brand-cyan/10 transition-colors"
         >
           📦 openie-research-experiments (@ 8a05945) ↗
         </a>
         <a
+          href="/liquid-silicon/"
+          class="min-h-[44px] inline-flex items-center gap-2 px-5 py-3 rounded-full border border-brand-cyan/40 text-brand-cyan font-mono text-xs no-underline hover:bg-brand-cyan/10 transition-colors"
+        >
+          💧 Liquid Silicon Bridge →
+        </a>
+        <a
+          href="/hardware-constellation/"
+          class="min-h-[44px] inline-flex items-center gap-2 px-5 py-3 rounded-full border border-brand-amber/40 text-brand-amber font-mono text-xs no-underline hover:bg-brand-amber/10 transition-colors"
+        >
+          🔬 Silicon Constellation →
+        </a>
+        <a
           href="/standards/"
-          class="min-h-[38px] inline-flex items-center gap-2 px-5 py-3 rounded-full border border-brand-amber/40 text-brand-amber font-mono text-xs no-underline hover:bg-brand-amber/10 transition-colors"
+          class="min-h-[44px] inline-flex items-center gap-2 px-5 py-3 rounded-full border border-brand-border text-brand-light font-mono text-xs no-underline hover:text-brand-white transition-colors"
         >
           🧭 Standards Bridge →
         </a>
         <a
           href="/tutorials/?lab=lab-14-standards-spec-barrier"
-          class="gw-hide-in-plain inline-flex items-center gap-2 px-4 py-3 rounded-full border border-emerald-400/45 text-emerald-300 font-mono text-xs no-underline hover:bg-emerald-500/10 transition-colors"
+          class="gw-hide-in-plain min-h-[44px] inline-flex items-center gap-2 px-4 py-3 rounded-full border border-emerald-400/45 text-emerald-300 font-mono text-xs no-underline hover:bg-emerald-500/10 transition-colors"
         >
           🎓 Try Lab #14 →
         </a>
@@ -246,19 +348,19 @@ const ISSUE_URL =
           href="https://blog.openie.dev/verification/"
           target="_blank"
           rel="noopener noreferrer"
-          class="gw-hide-in-plain inline-flex items-center gap-2 px-4 py-3 rounded-full border border-brand-border text-brand-slate font-mono text-xs no-underline hover:text-brand-white transition-colors"
+          class="gw-hide-in-plain min-h-[44px] inline-flex items-center gap-2 px-4 py-3 rounded-full border border-brand-border text-brand-slate font-mono text-xs no-underline hover:text-brand-white transition-colors"
         >
           Verification &amp; AI-Use Disclosure ↗
         </a>
       </div>
     </div>
 
-    <!-- Interactive Substrate Filter + 10 Standalone Apache-2.0 Kits -->
+    <!-- Interactive Substrate Filter + 16 Standalone Apache-2.0 Kits -->
     <div class="mt-20 md:mt-28">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
         <div>
           <p class="font-mono text-[10.5px] uppercase tracking-[0.16em] text-brand-cyan font-semibold mb-2">
-            10 Standalone Apache-2.0 Replication Harnesses
+            16 Standalone Apache-2.0 Replication Harnesses
           </p>
           <h2 class="font-display text-2xl sm:text-4xl font-bold text-brand-white m-0">
             Pick the Hardware Sitting on Your Desk
@@ -266,19 +368,19 @@ const ISSUE_URL =
         </div>
 
         <div class="flex flex-wrap gap-2" role="group" aria-label="Filter replication kits by hardware">
-          <button type="button" data-rep-filter="all" aria-pressed="true" class="rep-filter-btn px-3.5 py-2 rounded-full font-mono text-xs border border-brand-amber bg-brand-amber text-[#090b10] font-bold cursor-pointer">
-            All 10 Kits
+          <button type="button" data-rep-filter="all" aria-pressed="true" class="rep-filter-btn min-h-[44px] px-3.5 py-2 rounded-full font-mono text-xs border border-brand-amber bg-brand-amber text-[#090b10] font-bold cursor-pointer">
+            All 16 Kits
           </button>
-          <button type="button" data-rep-filter="cpu" aria-pressed="false" class="rep-filter-btn px-3.5 py-2 rounded-full font-mono text-xs border border-brand-border text-brand-slate hover:text-brand-white cursor-pointer">
+          <button type="button" data-rep-filter="cpu" aria-pressed="false" class="rep-filter-btn min-h-[44px] px-3.5 py-2 rounded-full font-mono text-xs border border-brand-border text-brand-slate hover:text-brand-white cursor-pointer">
             Laptop / CPU Only
           </button>
-          <button type="button" data-rep-filter="jetson" aria-pressed="false" class="rep-filter-btn px-3.5 py-2 rounded-full font-mono text-xs border border-brand-border text-brand-slate hover:text-brand-white cursor-pointer">
+          <button type="button" data-rep-filter="jetson" aria-pressed="false" class="rep-filter-btn min-h-[44px] px-3.5 py-2 rounded-full font-mono text-xs border border-brand-border text-brand-slate hover:text-brand-white cursor-pointer">
             NVIDIA Jetson Shunt
           </button>
-          <button type="button" data-rep-filter="kv260" aria-pressed="false" class="rep-filter-btn px-3.5 py-2 rounded-full font-mono text-xs border border-brand-border text-brand-slate hover:text-brand-white cursor-pointer">
+          <button type="button" data-rep-filter="kv260" aria-pressed="false" class="rep-filter-btn min-h-[44px] px-3.5 py-2 rounded-full font-mono text-xs border border-brand-border text-brand-slate hover:text-brand-white cursor-pointer">
             AMD Kria KV260 Shunt
           </button>
-          <button type="button" data-rep-filter="lean" aria-pressed="false" class="rep-filter-btn px-3.5 py-2 rounded-full font-mono text-xs border border-brand-border text-brand-slate hover:text-brand-white cursor-pointer">
+          <button type="button" data-rep-filter="lean" aria-pressed="false" class="rep-filter-btn min-h-[44px] px-3.5 py-2 rounded-full font-mono text-xs border border-brand-border text-brand-slate hover:text-brand-white cursor-pointer">
             Lean 4.36.0 Proofs
           </button>
         </div>
@@ -307,7 +409,7 @@ const ISSUE_URL =
               <button
                 type="button"
                 data-copy-cmd={kit.cmd}
-                class="absolute top-3 right-3 px-3 py-1 rounded-full border border-brand-amber/45 bg-brand-amber/15 text-brand-amber font-mono text-[11px] hover:bg-brand-amber hover:text-[#090b10] cursor-pointer transition-colors"
+                class="min-h-[36px] absolute top-3 right-3 px-3 py-1 rounded-full border border-brand-amber/45 bg-brand-amber/15 text-brand-amber font-mono text-[11px] hover:bg-brand-amber hover:text-[#090b10] cursor-pointer transition-colors"
               >
                 Copy Commands
               </button>
@@ -322,6 +424,14 @@ const ISSUE_URL =
               <a href={kit.sheet} class="text-brand-cyan no-underline hover:underline">
                 [G0–G12] Source Sheet →
               </a>
+              {kit.bridge && (
+                <>
+                  <span class="text-brand-gray">·</span>
+                  <a href={kit.bridge} class="text-emerald-300 no-underline hover:underline">
+                    Interactive Bridge →
+                  </a>
+                </>
+              )}
               {kit.tutorial && (
                 <>
                   <span class="text-brand-gray">·</span>
@@ -359,8 +469,8 @@ const ISSUE_URL =
             var on = b === btn;
             b.setAttribute('aria-pressed', String(on));
             b.className = on
-              ? 'rep-filter-btn px-3.5 py-2 rounded-full font-mono text-xs border border-brand-amber bg-brand-amber text-[#090b10] font-bold cursor-pointer'
-              : 'rep-filter-btn px-3.5 py-2 rounded-full font-mono text-xs border border-brand-border text-brand-slate hover:text-brand-white cursor-pointer';
+              ? 'rep-filter-btn min-h-[44px] px-3.5 py-2 rounded-full font-mono text-xs border border-brand-amber bg-brand-amber text-[#090b10] font-bold cursor-pointer'
+              : 'rep-filter-btn min-h-[44px] px-3.5 py-2 rounded-full font-mono text-xs border border-brand-border text-brand-slate hover:text-brand-white cursor-pointer';
           });
           document.querySelectorAll('[data-rep-card]').forEach(function (card) {
             var csub = card.getAttribute('data-rep-card') || 'all';

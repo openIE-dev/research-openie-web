@@ -1,0 +1,60 @@
+# OpenIE Post-Review Audited Blog Syndication Manifest (CC0-1.0)
+slug: "rust-to-lean-six-kernel-extraction"
+
+metadata:
+  title: "Closing the Specification-to-Binary Trust Gap: Zero-Axiom Rust-to-Lean Functional Extraction and Six-Kernel Proof Replay"
+  description: "Closes the specification-to-MIR gap (Horizons H27 & H30) by mechanically extracting 7 #![no_std] Rust functions via Inria Charon + Aeneas (nightly-2026.11.23-2e3d448) into 5,598 B of pure Lean 4.36.0 (WaiosRingsVerify_Aeneas.lean, SHA-256 ee3c1d52...) with 0 opaque external axioms, 0 sorry, and 0 ofReduceBool, proving total panic-freedom and functional refinement (Kulisch K<=512, DSP48E2 dual-INT8 signed tmod/tdiv extraction, 6-channel RRNS encode & Hamming distance, FWHT2 butterfly, Antisym40 mirror, authority gate) paired with constructive tightness counterexamples (2^24+1=16,777,217, 9-tap -145,161<-131,072, +-1,890,071,541) and replayed across 6 independent kernels (Lean 4.36.0 paranoid, lean4lean, nanoda, con-leche --verified, con-ron --verified, Lean default; 58,647+ declarations, unmetered)."
+  date: "2026-12-01"
+  author: "Open Interface Engineering"
+  category: "research"
+  tags: ["formal-verification","lean4","rust","compilers","programming-languages"]
+  featured: true
+  draft: false
+  toc: true
+  provenanceStatus: "Signed Provenance · Self-Checked"
+  verificationUrl: "https://blog.openie.dev/verification/"
+  glossaryUrl: "https://blog.openie.dev/glossary/"
+  canonicalBlogUrl: "https://blog.openie.dev/posts/rust-to-lean-six-kernel-extraction/"
+  canonicalUrl: "https://blog.openie.dev/posts/rust-to-lean-six-kernel-extraction/"
+  primaryPaperUrl: "https://research.openie.dev/papers/rust-to-lean-six-kernel-extraction/"
+  replicationKitUrl: "https://github.com/openIE-dev/openie-research-experiments"
+  publicRepoUrl: "https://github.com/openIE-dev/openie-research-experiments"
+  energyClass: "unmetered"
+  license: "CC0-1.0"
+
+hero:
+  image: "rust-to-lean-six-kernel-extraction-tiktok.jpg"
+  alt: "Zero-Axiom Rust-to-Lean & 6-Kernel Replay — 7 Charon+Aeneas Rust MIR Proofs · 0 Opaque Axioms · 6/6 Independent Kernels"
+
+sections:
+  - heading: null
+    content: |
+      *Signed Provenance · Self-Checked (`human_in_gate = false`; [Verification](https://blog.openie.dev/verification/) · [Glossary](https://blog.openie.dev/glossary/)) · Primary Paper: [https://research.openie.dev/papers/rust-to-lean-six-kernel-extraction/](https://research.openie.dev/papers/rust-to-lean-six-kernel-extraction/)*
+
+      Closes the specification-to-MIR gap (Horizons H27 & H30) by mechanically extracting 7 #![no_std] Rust functions via Inria Charon + Aeneas (nightly-2026.11.23-2e3d448) into 5,598 B of pure Lean 4.36.0 (WaiosRingsVerify_Aeneas.lean, SHA-256 ee3c1d52...) with 0 opaque external axioms, 0 sorry, and 0 ofReduceBool, proving total panic-freedom and functional refinement (Kulisch K<=512, DSP48E2 dual-INT8 signed tmod/tdiv extraction, 6-channel RRNS encode & Hamming distance, FWHT2 butterfly, Antisym40 mirror, authority gate) paired with constructive tightness counterexamples (2^24+1=16,777,217, 9-tap -145,161<-131,072, +-1,890,071,541) and replayed across 6 independent kernels (Lean 4.36.0 paranoid, lean4lean, nanoda, con-leche --verified, con-ron --verified, Lean default; 58,647+ declarations, unmetered).
+
+  - heading: "Three Plain-Language Takeaways"
+    content: |
+      1. Instead of hand-writing a separate math model that might drift from real code, Inria Charon and Aeneas translate actual no-std Rust compiler intermediate code into Lean 4 with zero opaque axioms.
+      2. All seven extracted Rust kernels are machine-checked for total panic-freedom, integer overflow safety, and exact mathematical refinement alongside constructive counterexamples where bounds break.
+      3. Every proof term is replayed from scratch across six independent verifiers—Lean paranoid, lean4lean, nanoda, con-leche, con-ron, and Lean default—across more than 58,600 declarations.
+
+references:
+  - id: 1
+    authors: "Open Interface Engineering"
+    title: "Closing the Specification-to-Binary Trust Gap: Zero-Axiom Rust-to-Lean Functional Extraction and Six-Kernel Proof Replay"
+    publication: "OpenIE Research"
+    year: 2026
+    url: "https://research.openie.dev/papers/rust-to-lean-six-kernel-extraction/"
+
+closing:
+  content: |
+    Explore the primary paper at [https://research.openie.dev/papers/rust-to-lean-six-kernel-extraction/](https://research.openie.dev/papers/rust-to-lean-six-kernel-extraction/) and check the signed [G0-G12] source sheet at [https://research.openie.dev/sourcesheets/rust-to-lean-six-kernel-extraction/](https://research.openie.dev/sourcesheets/rust-to-lean-six-kernel-extraction/).
+  cta:
+    primary:
+      text: "Open Primary Paper"
+      url: "https://research.openie.dev/papers/rust-to-lean-six-kernel-extraction/"
+    secondary:
+      text: "Open Source Sheet"
+      url: "https://research.openie.dev/sourcesheets/rust-to-lean-six-kernel-extraction/"
+  footer_text: "Signed Provenance · Self-Checked (not externally peer-reviewed). Summary text dedicated to the public domain under CC0-1.0."

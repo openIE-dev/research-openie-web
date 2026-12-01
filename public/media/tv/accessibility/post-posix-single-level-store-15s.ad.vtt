@@ -1,0 +1,26 @@
+WEBVTT
+NOTE OpenIE Research TV v1.0 Accessibility — post-posix-single-level-store (Extended Audio Description + Ranked Non-Speech Cues)
+
+1
+00:00:00.220 --> 00:00:13.240
+[key chime: 41.8 KB Single-Level Store slab maps in 2.92 ns with zero heap copies] <v Audio Description>Visual scene one: Card one glows amber beside a direct Single-Level Store memory bridge binding a 42-kilobyte Block64 extent in 2.92 nanoseconds versus an 85-microsecond file-parsing queue.
+
+2
+00:00:13.580 --> 00:00:29.220
+<v Narrator>First, mapping structured tensors directly from a single-level memory store binds operators in 2.92 to 5.07 nanoseconds—up to 31,532 times faster than legacy file deserialization with zero heap copies.
+
+3
+00:00:29.600 --> 00:00:41.198
+[low pulse: Proposer-to-Disposer capability wall blocks ambient shell access and cuts Thor energy 17.09×] <v Audio Description>Visual scene two: Card two turns cyan as a capability barrier separates Proposer from Disposer and a Cinder microjoule valve cuts Jetson Thor shunt energy 17.09 times.
+
+4
+00:00:41.538 --> 00:00:53.961
+<v Narrator>Second, separating neural proposers from deterministic disposers and bounding tasks with Cinder microjoule reserves cuts Jetson Thor circuit-board shunt energy 17.09 times while halting runaway agent loops.
+
+5
+00:00:54.341 --> 00:01:02.852
+[lock tone: Ring-0 TCB gauge stays frozen at +0 added lines as Cinder halts step 25/25] <v Audio Description>Visual scene three: Card three locks in emerald beside a Ring-0 kernel meter reading 28,001 lines with plus-zero lines added.
+
+6
+00:01:03.192 --> 00:01:14.041
+<v Narrator>Third, all six post-POSIX storage, routing, and Kulisch ledger primitives compose in safe Ring-3 Rust while adding zero lines of code to the 28,001-line privileged kernel.

@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary.sourcesheet.v1",
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-29T21:30:00Z",
+  "generated_at": "2026-12-01T16:45:00Z",
   "study_slug": "jouleos",
   "title": "The Search for JouleOS",
   "short_title": "The Search for JouleOS",
@@ -2653,8 +2653,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "db2b2b447f16eba4869fc2dfec3b30d91d33370d66a62ab6d8f1046e7d4dd2de",
-    "ed25519_signature": "e7d51e73bb76d58b8d3e3b776501708c01036774a5bc222f787069e4215e07bfb5ad27b83d783306cd7bcc62746f41918066117be6a4d069bc2921ab024d6300",
+    "blake3_hex": "95467f4a7ed3c28fa50c36d760ebb447bf5514d3914fc34b804ef5d2c79d37f1",
+    "ed25519_signature": "f94d2003e8e55bad6f81851b97d1bd77c87ceb8d6445a18116f2d74f086e2124cec16f9ac4bab9e668243af87c716d42c4f6bc06f05c8a22187d59042b20880b",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

@@ -1,0 +1,417 @@
+{
+  "id": "ep22-numeric-reconciliation-and-eleven-isa-invariance",
+  "number": 22,
+  "title": "Ep 22 · Four-Regime Numerics, Kulisch Ledgers & Eleven-ISA Bit-Invariance",
+  "subtitle": "Mei, Liam, Rohan, and Kwame audit the Horizon H33 qemu-s390x self-correction, LUT6 vs f32 cache crossover, K<=512 systolic exactness, 4,352-bit Kulisch superaccumulators, and 11-architecture bit-invariance (BLAKE3 840d67d0...) across {32b,64b}×{LSB,MSB}",
+  "summary": "Mei, Liam, Rohan, and Kwame audit OpenIE Studies #35 (/papers/numeric-regime-reconciliation/) and #37 (/papers/isa-agnostic-computing/): why both anti-float and pro-float dogmas fail on physical silicon; publicly self-correcting the Horizon H32 s390x f32 cosine anomaly as a legacy 2020 qemu-s390x 5.1.0 TCG vector-emulation bug while 10/10 compliant architectures matched 0.9999399566476458 to 0 ULP; measuring the physical cache-residency crossover where 15.1 KB Block64 LUT6 beats 1.05 MB f32 by 1.18x on Jetson Thor TI INA238 shunts (measured_j) at Batch=1 L2 spill, whereas vertically vectorized PinnedPairwiseF32 (BLAKE3 1407af32..., H_proc=0) beats CPU LUT6 by 1.66x-4.75x when cache-hot or at Batch=64; proving K<=512 (8,258,048 < 2^24) systolic binary32 exactness and wiring Ulf Kulisch's 4,352-bit [u64; 68] exact binary64 superaccumulator into JouleDB ledgers to prevent -1.0 J cancellation; and verifying 0-bit BLAKE3 840d67d0... invariance across 11 compiled ELF/Mach-O targets spanning {32-bit, 64-bit} x {little-endian, big-endian} including bare-metal RISC-V RVA23 (632 RVV 1.0/Zbb ops), LoongArch64, OpenPOWER LE/BE, IBM Z s390x, and OpenSPARC V9.",
+  "studies": [
+    "numeric-regime-reconciliation",
+    "isa-agnostic-computing",
+    "lut-adapt",
+    "satb-harness"
+  ],
+  "topic_tags": [
+    "numeric-regime-reconciliation",
+    "kulisch-4352-bit-superaccumulator",
+    "qemu-s390x-self-correction",
+    "systolic-tile-k512-exactness",
+    "isa-agnostic-computing",
+    "eleven-isa-gauntlet",
+    "riscv-rva23-rvv1"
+  ],
+  "panel": [
+    "Mei",
+    "Liam",
+    "Rohan",
+    "Kwame"
+  ],
+  "panel_profiles": [
+    {
+      "name": "Mei",
+      "group": "host",
+      "title": "Tech & Physics Host · East/SE Asian English",
+      "voice_id": "7o3vIXfwm98KKuNfGmuY",
+      "fallback_voice": "en-SG-LunaNeural",
+      "color": "#38BDF8",
+      "pan": [
+        0.98,
+        0.98
+      ]
+    },
+    {
+      "name": "Liam",
+      "group": "skeptic",
+      "title": "Energetic Foil · Australian English",
+      "voice_id": "IKne3meq5aSn9XLyUdCD",
+      "fallback_voice": "en-AU-WilliamNeural",
+      "color": "#FB923C",
+      "pan": [
+        1.04,
+        0.9
+      ]
+    },
+    {
+      "name": "Rohan",
+      "group": "specialist",
+      "title": "Hardware & Compiler Specialist · South Asian English",
+      "voice_id": "QtQiNi8LdZTzSJzhCvXT",
+      "fallback_voice": "en-IN-PrabhatNeural",
+      "color": "#818CF8",
+      "pan": [
+        0.9,
+        1.04
+      ]
+    },
+    {
+      "name": "Kwame",
+      "group": "specialist",
+      "title": "Distributed Systems Engineer · Nigerian English",
+      "voice_id": "PFnEp0d5QKq6baWI3azv",
+      "fallback_voice": "en-NG-AbeoNeural",
+      "color": "#A78BFA",
+      "pan": [
+        0.9,
+        1.04
+      ]
+    }
+  ],
+  "tts_engines": [
+    "eleven_v4"
+  ],
+  "published_utc": "2026-12-01T15:00:00Z",
+  "duration_sec": 640.0,
+  "duration_human": "10:40",
+  "byte_length": 10585859,
+  "opus_url": "/media/radio/opus/ep22-numeric-reconciliation-and-eleven-isa-invariance.opus",
+  "opus_byte_length": 1952862,
+  "audio_url": "/media/radio/ep22-numeric-reconciliation-and-eleven-isa-invariance.m4a",
+  "captions_url": "/media/radio/captions/ep22-numeric-reconciliation-and-eleven-isa-invariance.vtt",
+  "transcript_url": "/media/radio/transcripts/ep22-numeric-reconciliation-and-eleven-isa-invariance.json",
+  "turn_count": 18,
+  "card_count": 7,
+  "ai_disclosure": "AI Persona Disclosure: All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists (Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices (with multicultural neural fallback) and grounded strictly in verified Open Interface Engineering artifacts, deterministic pilot receipts, and live open-access literature feeds.",
+  "commons_citation_url": "https://scholar.askdavidc.ai/?q=ep22-numeric-reconciliation-and-eleven-isa-invariance",
+  "canonical_id": "art:radio:ep22-numeric-reconciliation-and-eleven-isa-invariance:6778e7e78f537070",
+  "wai_envelope_url": "/media/radio/wai/ep22-numeric-reconciliation-and-eleven-isa-invariance.wai",
+  "wai_content_blake3": "e322bf1ad4548a676758a5ae6fe8f5c6a667ead4fabab1cd18e0ff894b581084",
+  "wai_sha256": "f5c6eed7ae6003ff51a82ec98c18c5c8e56edbe187c571788272bdda2413580a",
+  "wai_byte_length": 7768,
+  "personas": {
+    "Mei": {
+      "name": "Mei",
+      "group": "host",
+      "title": "Tech & Physics Host · East/SE Asian English",
+      "voice_id": "7o3vIXfwm98KKuNfGmuY",
+      "fallback_voice": "en-SG-LunaNeural",
+      "color": "#38BDF8",
+      "pan": [
+        0.98,
+        0.98
+      ]
+    },
+    "Liam": {
+      "name": "Liam",
+      "group": "skeptic",
+      "title": "Energetic Foil · Australian English",
+      "voice_id": "IKne3meq5aSn9XLyUdCD",
+      "fallback_voice": "en-AU-WilliamNeural",
+      "color": "#FB923C",
+      "pan": [
+        1.04,
+        0.9
+      ]
+    },
+    "Rohan": {
+      "name": "Rohan",
+      "group": "specialist",
+      "title": "Hardware & Compiler Specialist · South Asian English",
+      "voice_id": "QtQiNi8LdZTzSJzhCvXT",
+      "fallback_voice": "en-IN-PrabhatNeural",
+      "color": "#818CF8",
+      "pan": [
+        0.9,
+        1.04
+      ]
+    },
+    "Kwame": {
+      "name": "Kwame",
+      "group": "specialist",
+      "title": "Distributed Systems Engineer · Nigerian English",
+      "voice_id": "PFnEp0d5QKq6baWI3azv",
+      "fallback_voice": "en-NG-AbeoNeural",
+      "color": "#A78BFA",
+      "pan": [
+        0.9,
+        1.04
+      ]
+    }
+  },
+  "turns": [
+    {
+      "turn_index": 0,
+      "speaker": "Mei",
+      "role": "Tech & Physics Host · East/SE Asian English",
+      "group": "host",
+      "color": "#38BDF8",
+      "start_sec": 1.87,
+      "end_sec": 34.578,
+      "text": "Welcome to Episode twenty-two of OpenIE Research Radio! I am Mei, and around our studio table today are Liam—ready as always to challenge any overbroad claim—Rohan on hardware multipliers and numerical analysis, and Kwame on multi-architecture systems. We are pairing Studies thirty-five and thirty-seven: Where Anti-Float and Pro-Float Dogmas Fail, and Eleven-Architecture Bit-Invariance Beyond the x86 and Arm Duopoly. Liam, you wanted to start with a public self-correction!"
+    },
+    {
+      "turn_index": 1,
+      "speaker": "Liam",
+      "role": "Energetic Foil · Australian English",
+      "group": "skeptic",
+      "color": "#FB923C",
+      "start_sec": 34.838,
+      "end_sec": 64.749,
+      "text": "I love when a research group audits itself before anyone else has to! Back in Horizon H32, when you ran cosine similarity across eleven processor targets, IBM Z s390x returned 3.76 times ten to the minus six in 32-bit floating-point while your Q24 integer ring matched everywhere. At first glance it looked tempting to blame IEEE-754 floating-point non-determinism—yet in Study thirty-five you retract that diagnosis completely. Rohan, what actually happened?"
+    },
+    {
+      "turn_index": 2,
+      "speaker": "Rohan",
+      "role": "Hardware & Compiler Specialist · South Asian English",
+      "group": "specialist",
+      "color": "#818CF8",
+      "start_sec": 65.109,
+      "end_sec": 125.649,
+      "text": "Inspecting the container toolchain solved the mystery right away, Liam! That s390x runner was executing inside a 2020 qemu-s390x version 5.1.0 emulator paired with gcc 5.4, whose legacy TCG vector translator aliased s390x z/Vector float lanes! Real IBM Z z15 through z17 mainframes implement strict IEEE-754 binary32 and binary64 in silicon—and on all ten compliant targets spanning x86, Arm, RISC-V, LoongArch, OpenPOWER big- and little-endian, and SPARC V9, sequential Rust f32 produced the exact same sixteen-digit number: 0.9999399566476458, zero ULP drift!"
+    },
+    {
+      "turn_index": 3,
+      "speaker": "Mei",
+      "role": "Tech & Physics Host · East/SE Asian English",
+      "group": "host",
+      "color": "#38BDF8",
+      "start_sec": 126.009,
+      "end_sec": 140.285,
+      "text": "That leads directly to the bigger engineering question in Study thirty-five: if integer rings eliminate unpinned SIMD reduction drift, why not throw floating-point away everywhere—or conversely, why not use floating-point everywhere?"
+    },
+    {
+      "turn_index": 4,
+      "speaker": "Rohan",
+      "role": "Hardware & Compiler Specialist · South Asian English",
+      "group": "specialist",
+      "color": "#818CF8",
+      "start_sec": 140.645,
+      "end_sec": 192.87,
+      "text": "Because silicon physics punishes both extremes! Fixed-point Q24 has a constant absolute resolution of 5.96 times ten to the minus eight. When we fed 256 realistic small Transformer gradients into AdamW second-moment updates around ten to the minus fifteen, Q24 flushed 256 out of 256 coordinates straight to zero! Plus, a 64-by-64 integer multiplier requires 4,096 partial-product bit gates, whereas a 24-bit binary32 mantissa multiplier needs just 576 gates—seven point one times smaller—while an 8-bit exponent adder spans decades of scale!"
+    },
+    {
+      "turn_index": 5,
+      "speaker": "Liam",
+      "role": "Energetic Foil · Australian English",
+      "group": "skeptic",
+      "color": "#FB923C",
+      "start_sec": 193.13,
+      "end_sec": 204.344,
+      "text": "Aha—so if hardware floating-point units are 7.1 times smaller in multiplier gates, doesn't that falsify any claim that CPU LUT6 lookup tables always beat 32-bit floats?"
+    },
+    {
+      "turn_index": 6,
+      "speaker": "Rohan",
+      "role": "Hardware & Compiler Specialist · South Asian English",
+      "group": "specialist",
+      "color": "#818CF8",
+      "start_sec": 204.704,
+      "end_sec": 277.969,
+      "text": "Yes, and we measured that exact crossover on physical hardware! A 256-by-1024 projection takes 1.05 megabytes in f32 versus 15.1 kilobytes in Block64 LUT6. On NVIDIA Jetson AGX Thor—where each core has 1 megabyte of L2 cache—1.05 megabytes spills L2 at Batch equals 1, so LUT6 wins by 1.22 times in latency and 1.18 times in physical TI INA238 shunt joules! Flip to Batch equals 64 where weights amortize across tokens, or run cache-hot inside Apple M3 Ultra's 32-megabyte L2 or Zen 5's 32-megabyte L3, and our vertically vectorized PinnedPairwiseF32 beats CPU LUT6 by 1.66 to 4.75 times in speed and 1.64 to 4.65 times in joules—while sealing zero-bit cross-ISA digest 1407af32!"
+    },
+    {
+      "turn_index": 7,
+      "speaker": "Kwame",
+      "role": "Distributed Systems Engineer · Nigerian English",
+      "group": "specialist",
+      "color": "#A78BFA",
+      "start_sec": 278.329,
+      "end_sec": 313.589,
+      "text": "Notice how PinnedPairwiseF32 stays bit-identical across NEON and AVX-512 without sacrificing SIMD speed: instead of vectorizing horizontally along the reduction axis k—which changes parenthesization between 4-lane and 16-lane vectors—Ring R8 fixes a canonical balanced binary tree along k and vectorizes vertically across eight batch tokens! And inside systolic tiles where K is at most 512, signed INT8 dot products stay bounded by 8,258,048—strictly below two to the twenty-four—so binary32 accumulation is mathematically exact with zero rounding!"
+    },
+    {
+      "turn_index": 8,
+      "speaker": "Mei",
+      "role": "Tech & Physics Host · East/SE Asian English",
+      "group": "host",
+      "color": "#38BDF8",
+      "start_sec": 313.949,
+      "end_sec": 326.234,
+      "text": "And what about Regime Four—summing energy receipts across distributed nodes in JouleDB? Rohan, tell us how naive 64-bit floats managed to hallucinate negative physical energy!"
+    },
+    {
+      "turn_index": 9,
+      "speaker": "Rohan",
+      "role": "Hardware & Compiler Specialist · South Asian English",
+      "group": "specialist",
+      "color": "#818CF8",
+      "start_sec": 326.594,
+      "end_sec": 387.546,
+      "text": "Take five numbers: plus ten to the 120, plus one, plus 2.87 times ten to the minus 21 joules, minus ten to the 120, and minus one. Fixed-point Q24 overflows and returns the wrong sign; naive left-to-right f64 absorbs the middle terms into ten to the 120, cancels back to zero, and adds minus one—hallucinating negative one joule of physical energy! Because every finite IEEE-754 f64 is an exact integer times a power of two, Ulf Kulisch's 68-word, 4,352-bit superaccumulator—just 544 bytes, eight and a half L1 cache lines—accumulates every product and sum with zero intermediate rounding, making multi-node JouleDB ledgers 100 percent associative!"
+    },
+    {
+      "turn_index": 10,
+      "speaker": "Mei",
+      "role": "Tech & Physics Host · East/SE Asian English",
+      "group": "host",
+      "color": "#38BDF8",
+      "start_sec": 387.906,
+      "end_sec": 406.485,
+      "text": "Now Kwame, take us into Study thirty-seven: ISA-Agnostic Computing Beyond the x86 and Arm Duopoly! Most AI frameworks break the moment you leave little-endian 64-bit x86 or Arm. What did Horizon H32 actually compile and execute?"
+    },
+    {
+      "turn_index": 11,
+      "speaker": "Kwame",
+      "role": "Distributed Systems Engineer · Nigerian English",
+      "group": "specialist",
+      "color": "#A78BFA",
+      "start_sec": 406.845,
+      "end_sec": 446.974,
+      "text": "We compiled 100 percent safe Rust—with forbid unsafe_code enforced across core crates—into eleven native ELF and Mach-O binaries spanning the full Cartesian product of 32-bit and 64-bit word widths crossed with little-endian and big-endian byte orders! That includes Apple M3 Ultra arm64, AMD Zen 5 x86-64, NVIDIA Jetson Thor aarch64, RISC-V RV64GC, LoongArch64 LSX, OpenPOWER 64-bit little-endian AND OpenPOWER 64-bit big-endian, IBM Z s390x big-endian, OpenSPARC V9 big-endian, plus 32-bit Intel i686 and 32-bit ARMv7!"
+    },
+    {
+      "turn_index": 12,
+      "speaker": "Liam",
+      "role": "Energetic Foil · Australian English",
+      "group": "skeptic",
+      "color": "#FB923C",
+      "start_sec": 447.234,
+      "end_sec": 464.105,
+      "text": "Hold your horses, Kwame! Let us do the hardware reality check right here: you do not have an IBM Z mainframe and an OpenSPARC V9 rack humming under your desk! Which of those eleven ran on physical silicon, which ran in emulation, and how did RISC-V RVA23 perform?"
+    },
+    {
+      "turn_index": 13,
+      "speaker": "Kwame",
+      "role": "Distributed Systems Engineer · Nigerian English",
+      "group": "specialist",
+      "color": "#A78BFA",
+      "start_sec": 464.465,
+      "end_sec": 501.8,
+      "text": "We spell that split out line by line in the receipt! Three targets—Apple M3 Ultra, AMD Zen 5, and NVIDIA Jetson Thor—ran on physical silicon, while the other eight executed real cross-compiled native Linux ELF binaries under QEMU user-mode emulation, with joules explicitly marked null so we never invent power numbers on an emulator! Furthermore, targeting bare-metal riscv64gc-unknown-none-elf with RVA23 +v and +zbb flags emitted 632 native RVV 1.0 vector and Zbb bit-manipulation instructions—verified via static disassembly—with zero inline assembly!"
+    },
+    {
+      "turn_index": 14,
+      "speaker": "Rohan",
+      "role": "Hardware & Compiler Specialist · South Asian English",
+      "group": "specialist",
+      "color": "#818CF8",
+      "start_sec": 502.16,
+      "end_sec": 548.641,
+      "text": "And across all eleven targets—from 32-bit i686 to 64-bit big-endian SPARC V9 and IBM Z—every single primitive sealed the exact same 256-bit hashes: universal gauntlet BLAKE3 840d67d0, Gosset E8 lattice matvec d269ed6d, 10,000-dimensional BinaryHV Hamming distance 4,992, WeightDB bundle b062cd33, and SHA-256 Merkle root 3c28290e, while modeling fourteen global accelerator families including Tenstorrent Tensix SRAM tiles and FPGA soft-cores!"
+    },
+    {
+      "turn_index": 15,
+      "speaker": "Liam",
+      "role": "Energetic Foil · Australian English",
+      "group": "skeptic",
+      "color": "#FB923C",
+      "start_sec": 548.901,
+      "end_sec": 570.153,
+      "text": "Connect the two studies back together for a second, Kwame! Suppose an open-source lab drops a RISC-V RVA23 mainboard into a laptop, spins up an OpenPOWER POWER10 virtual machine, or synthesizes a soft-core onto a Kria KV260 FPGA—how does Study thirty-five's Four-Regime Numeric Discipline interact with Study thirty-seven's eleven-ISA portability?"
+    },
+    {
+      "turn_index": 16,
+      "speaker": "Kwame",
+      "role": "Distributed Systems Engineer · Nigerian English",
+      "group": "specialist",
+      "color": "#A78BFA",
+      "start_sec": 570.513,
+      "end_sec": 606.18,
+      "text": "They lock together like gears! On a memory-constrained RISC-V edge core or a 1.5-megabyte Tenstorrent Tensix SRAM tile, Regime One runs zero-multiply Block64 LUT6 in Q24 integers; on a cache-hot POWER10 or Zen 5 server batch, Regime Two runs vertically vectorized PinnedPairwiseF32 at zero ULP drift; Regime Three runs FMA-free Dekker-Knuth Dot2 for 106-bit multi-scale gradients without requiring hardware FMA parity; and Regime Four settles every node's energy receipt into the exact same 4,352-bit Kulisch superaccumulator!"
+    },
+    {
+      "turn_index": 17,
+      "speaker": "Mei",
+      "role": "Tech & Physics Host · East/SE Asian English",
+      "group": "host",
+      "color": "#38BDF8",
+      "start_sec": 606.54,
+      "end_sec": 637.906,
+      "text": "Publicly self-correcting an emulator bug, mapping the physical cache boundary where LUT6 yields to vertical FPU trees, locking multi-scale energy sums in 4,352-bit Kulisch superaccumulators, and sealing identical digests across eleven CPU architectures! Read Studies thirty-five and thirty-seven, inspect the signed source sheets, and verify this episode's WAI1 receipt at research.openie.dev/radio under Signed Provenance, Self-Checked!"
+    }
+  ],
+  "cards": [
+    {
+      "id": "ep22-numeric-reconciliation-and-eleven-isa-invariance-card-00-0",
+      "at_sec": 2.67,
+      "end_sec": 34.578,
+      "turn_index": 0,
+      "speaker": "Mei",
+      "kind": "study",
+      "badge": "STUDIES #35 & #37",
+      "title": "Four-Regime Numerics + Eleven-ISA Bit-Invariance",
+      "detail": "Reconciling LUT6 integer rings with IEEE-754 f32/f64 + Kulisch 4,352-bit ledgers across 11 {32b,64b}x{LSB,MSB} targets.",
+      "href": "/papers/numeric-regime-reconciliation/"
+    },
+    {
+      "id": "ep22-numeric-reconciliation-and-eleven-isa-invariance-card-01-0",
+      "at_sec": 35.638,
+      "end_sec": 64.749,
+      "turn_index": 1,
+      "speaker": "Liam",
+      "kind": "falsifier",
+      "badge": "SELF-CORRECTION",
+      "title": "H33 Root Cause: 2020 qemu-s390x 5.1.0 TCG Vector Bug",
+      "detail": "10/10 compliant targets matched 0.9999399566476458 (0 ULP); s390x drift came from legacy container TCG emulation, not IEEE-754.",
+      "href": "/papers/numeric-regime-reconciliation/#self-correction"
+    },
+    {
+      "id": "ep22-numeric-reconciliation-and-eleven-isa-invariance-card-05-0",
+      "at_sec": 193.93,
+      "end_sec": 204.344,
+      "turn_index": 5,
+      "speaker": "Liam",
+      "kind": "receipt",
+      "badge": "CACHE CROSSOVER",
+      "title": "Batch=1 L2 Spill (1.18× LUT6) vs Batch=64 FPU (1.66×–4.75×)",
+      "detail": "Jetson Thor TI INA238 measured_j: 15.1 KB LUT6 wins at Batch=1 L2 spill (1,677 vs 1,978 uJ); pinned f32 wins 1.64x J at Batch=64.",
+      "href": "/papers/numeric-regime-reconciliation/#crossover"
+    },
+    {
+      "id": "ep22-numeric-reconciliation-and-eleven-isa-invariance-card-08-0",
+      "at_sec": 314.749,
+      "end_sec": 326.234,
+      "turn_index": 8,
+      "speaker": "Mei",
+      "kind": "receipt",
+      "badge": "4,352b KULISCH",
+      "title": "ExactF64Superaccumulator ([u64; 68] = 544 Bytes)",
+      "detail": "Sums [+10^120, +1, +2.87e-21, -10^120, -1] J to exact +2.8709267e-21 J across all permutations where naive f64 returns -1.0 J.",
+      "href": "/papers/numeric-regime-reconciliation/#kulisch"
+    },
+    {
+      "id": "ep22-numeric-reconciliation-and-eleven-isa-invariance-card-11-0",
+      "at_sec": 407.645,
+      "end_sec": 446.974,
+      "turn_index": 11,
+      "speaker": "Kwame",
+      "kind": "study",
+      "badge": "11-ISA GAUNTLET",
+      "title": "Zero-Bit Drift Across {32b, 64b} × {LSB, MSB} (840d67d0...)",
+      "detail": "x86-64, AArch64, RV64/RVA23, LoongArch64, OpenPOWER LE & BE, IBM Z s390x, OpenSPARC V9, i686, and ARMv7 match bit-for-bit.",
+      "href": "/papers/isa-agnostic-computing/"
+    },
+    {
+      "id": "ep22-numeric-reconciliation-and-eleven-isa-invariance-card-12-0",
+      "at_sec": 448.034,
+      "end_sec": 464.105,
+      "turn_index": 12,
+      "speaker": "Liam",
+      "kind": "falsifier",
+      "badge": "3 PHYS + 8 ELF",
+      "title": "Physical Silicon vs User-Mode ELF Emulation Disclosed",
+      "detail": "M3 Ultra, Zen 5, and Jetson Thor ran on physical silicon; 8 alt-ISA ELFs ran under QEMU user-mode (joules=null); RVA23 verified 632 RVV 1.0/Zbb ops.",
+      "href": "/papers/isa-agnostic-computing/#targets"
+    },
+    {
+      "id": "ep22-numeric-reconciliation-and-eleven-isa-invariance-card-14-0",
+      "at_sec": 502.96,
+      "end_sec": 548.641,
+      "turn_index": 14,
+      "speaker": "Rohan",
+      "kind": "receipt",
+      "badge": "632 RVV1 + ZBB",
+      "title": "Bare-Metal RVA23 Vector Lowering & 14 Accelerators",
+      "detail": "vsetivli + vle64.v emitted from #![no_std] safe Rust; E8 d269ed6d... & SHA-256 Merkle 3c28290e... invariant across all 11 targets.",
+      "href": "/sourcesheets/isa-agnostic-computing/"
+    }
+  ]
+}

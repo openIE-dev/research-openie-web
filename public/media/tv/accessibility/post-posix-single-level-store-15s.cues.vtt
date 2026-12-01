@@ -1,0 +1,14 @@
+WEBVTT
+NOTE OpenIE Research TV v1.0 Surrey/NJIT Ranked Non-Speech & Speaker Cues — post-posix-single-level-store (15s)
+
+1
+00:00:00.240 --> 00:00:15.880
+[key chime: 41.8 KB Single-Level Store slab maps in 2.92 ns with zero heap copies] <v Narrator>First, mapping structured tensors directly from a single-level memory store binds operators in 2.92 to 5.07 nanoseconds—up to 31,532 times faster than legacy file deserialization with zero heap copies.
+
+2
+00:00:16.220 --> 00:00:28.644
+[low pulse: Proposer-to-Disposer capability wall blocks ambient shell access and cuts Thor energy 17.09×] <v Narrator>Second, separating neural proposers from deterministic disposers and bounding tasks with Cinder microjoule reserves cuts Jetson Thor circuit-board shunt energy 17.09 times while halting runaway agent loops.
+
+3
+00:00:28.984 --> 00:00:39.833
+[lock tone: Ring-0 TCB gauge stays frozen at +0 added lines as Cinder halts step 25/25] <v Narrator>Third, all six post-POSIX storage, routing, and Kulisch ledger primitives compose in safe Ring-3 Rust while adding zero lines of code to the 28,001-line privileged kernel.

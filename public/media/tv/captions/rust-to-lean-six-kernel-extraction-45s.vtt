@@ -1,0 +1,42 @@
+WEBVTT
+NOTE OpenIE Research TV v3.4 — rust-to-lean-six-kernel-extraction (45s) Narrator Alice
+
+1
+00:00:00.300 --> 00:00:05.356
+First, instead of hand-writing a separate math model that might drift from real code,
+
+2
+00:00:05.356 --> 00:00:12.257
+Inria Charon and Aeneas translate actual no-std Rust compiler intermediate code into Lean 4 with zero opaque axioms.
+
+3
+00:00:12.677 --> 00:00:17.680
+Second, all seven extracted Rust kernels are machine-checked for total panic-freedom,
+
+4
+00:00:17.680 --> 00:00:24.567
+integer overflow safety, and exact mathematical refinement alongside constructive counterexamples where bounds break.
+
+5
+00:00:24.987 --> 00:00:31.926
+Third, every proof term is replayed from scratch across six independent verifiers—Lean paranoid,
+
+6
+00:00:31.926 --> 00:00:38.649
+lean4lean, nanoda, con-leche, con-ron, and Lean default—across more than 58,600 declarations.
+
+7
+00:00:39.069 --> 00:00:43.705
+Even when a paper theorem is valid, a single signed division or cast overflow in
+
+8
+00:00:43.705 --> 00:00:49.210
+Rust can panic at runtime unless the compiler's own MIR representation is extracted and proved.
+
+9
+00:00:49.630 --> 00:00:57.579
+Across Kulisch tile guards, DSP48E2 dual-INT8 packing, 6-channel RRNS fault codes, Walsh-Hadamard butterflies,
+
+10
+00:00:57.579 --> 00:01:04.733
+Antisym40 mirrors, and authority gates, all six kernels pass under Signed Provenance, Self-Checked.

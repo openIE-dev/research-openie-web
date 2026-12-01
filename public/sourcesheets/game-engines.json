@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary.sourcesheet.v1",
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-29T21:30:00Z",
+  "generated_at": "2026-12-01T16:45:00Z",
   "study_slug": "game-engines",
   "title": "Writing a Game Once and Running It Everywhere: Where Exact Replay Ends and Tolerance Begins",
   "short_title": "Writing a Game Once",
@@ -2653,8 +2653,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "776910aa01d2687817563d02b946300d38ad6afe8846de3c72684db29be038b1",
-    "ed25519_signature": "1ad7ef5d25204c28b00a1398a2eab0e818cacc1d66688576dba5e52df8ee9f937dda0b2d191df61edae465559bdd36134623ebf2e261dc5eb743085535b6c70c",
+    "blake3_hex": "388ac60210ff7a081594864821644fe6b9c1d49592dd939ba833db11b5543aaa",
+    "ed25519_signature": "ce4f5379fcb75405d7445fa036c357f91b9b0b4abd7a502a35e0b809f46f28edfd174164ea9f4040130815fd929e0ed5703414d10dae7fb964c95a98793fe00c",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

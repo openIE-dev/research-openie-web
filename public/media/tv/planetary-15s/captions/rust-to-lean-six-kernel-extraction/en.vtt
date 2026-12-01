@@ -1,0 +1,14 @@
+WEBVTT
+NOTE OpenIE Planetary 15s (en) — rust-to-lean-six-kernel-extraction
+
+1
+00:00:00.240 --> 00:00:12.197
+First, instead of hand-writing a separate math model that might drift from real code, Inria Charon and Aeneas translate actual no-std Rust compiler intermediate code into Lean 4 with zero opaque axioms.
+
+2
+00:00:12.537 --> 00:00:24.427
+Second, all seven extracted Rust kernels are machine-checked for total panic-freedom, integer overflow safety, and exact mathematical refinement alongside constructive counterexamples where bounds break.
+
+3
+00:00:24.767 --> 00:00:38.429
+Third, every proof term is replayed from scratch across six independent verifiers—Lean paranoid, lean4lean, nanoda, con-leche, con-ron, and Lean default—across more than 58,600 declarations.

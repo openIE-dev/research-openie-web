@@ -1,0 +1,70 @@
+WEBVTT
+NOTE OpenIE Research TV v3.4 — post-posix-single-level-store (90s) Narrator Nylo
+
+1
+00:00:00.300 --> 00:00:08.042
+First, mapping structured tensors directly from a single-level memory store binds operators in 2.92
+
+2
+00:00:08.042 --> 00:00:15.940
+to 5.07 nanoseconds—up to 31,532 times faster than legacy file deserialization with zero heap copies.
+
+3
+00:00:16.360 --> 00:00:22.784
+Second, separating neural proposers from deterministic disposers and bounding tasks with Cinder microjoule
+
+4
+00:00:22.784 --> 00:00:28.784
+reserves cuts Jetson Thor circuit-board shunt energy 17.09 times while halting runaway agent loops.
+
+5
+00:00:29.204 --> 00:00:34.884
+Third, all six post-POSIX storage, routing, and Kulisch ledger primitives compose in safe
+
+6
+00:00:34.884 --> 00:00:40.053
+Ring-3 Rust while adding zero lines of code to the 28,001-line privileged kernel.
+
+7
+00:00:40.473 --> 00:00:46.937
+Monolithic POSIX systems spend 85 to 112 microseconds parsing a 42-kilobyte operator onto the heap,
+
+8
+00:00:46.937 --> 00:00:54.445
+while LLM-as-scheduler wrappers wake heavy models on trivial intents and expose user credentials to ambient shells.
+
+9
+00:00:54.865 --> 00:01:03.457
+Binding 41,824-byte Block64 extents in place drops cold load plus inference 4.28 to 4.97 times end-to-end,
+
+10
+00:01:03.457 --> 00:01:11.076
+while a deterministic PreClassifier and Tier-A lookup filter 128 intents before waking Tier-B.
+
+11
+00:01:11.496 --> 00:01:18.714
+Uniting retrospective EnergyAccount receipts with prospective CinderReserveBank taps enforces hard microjoule ceilings,
+
+12
+00:01:18.714 --> 00:01:23.687
+halting adversarial runaway loops at step 25 of 25 with exact ledger conservation.
+
+13
+00:01:24.107 --> 00:01:31.952
+Across 128 intents, latency drops 13.15 to 15.69 times; Zen 5 RAPL
+
+14
+00:01:31.952 --> 00:01:39.679
+drops 8.90 times, M3 Ultra AMU drops 15.47 times, and Jetson Thor
+
+15
+00:01:39.679 --> 00:01:48.831
+physical TI INA238 shunt energy drops 17.09 times from 9.466 to 0.554 joules.
+
+16
+00:01:49.251 --> 00:01:54.542
+All six primitives pass 15 of 15 TCB gates with zero lines added to joule-os-kernel,
+
+17
+00:01:54.542 --> 00:02:01.597
+while first-time persistent writes still pay five-barrier NVMe sync costs under Signed Provenance, Self-Checked.

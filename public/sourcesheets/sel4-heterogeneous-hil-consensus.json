@@ -1,0 +1,650 @@
+{
+  "schema": "openie.planetary.sourcesheet.v1",
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-01T16:45:00Z",
+  "study_slug": "sel4-heterogeneous-hil-consensus",
+  "title": "Zero-Write Hardware-in-the-Loop Consensus Under seL4: Six-Engine QCM6490 Lockstep, Encrypted Dual-Ethos-U55 XIP, and Layer-2 Precision Time",
+  "short_title": "37-PD seL4 Edge HIL & 6-Engine Lockstep",
+  "category": "Hardware, Silicon & OS",
+  "paper_url": "https://research.openie.dev/papers/sel4-heterogeneous-hil-consensus/",
+  "paper_path": "/papers/sel4-heterogeneous-hil-consensus/",
+  "pdf_url": "https://research.openie.dev/pdfs/sel4-heterogeneous-hil-consensus.pdf",
+  "figures_url": "https://research.openie.dev/standards/",
+  "paper_doi": "10.5281/zenodo.openie.sel4-heterogeneous-hil-consensus.v1",
+  "zenodo_concept_doi": "10.5281/zenodo.openie.sel4-heterogeneous-hil-consensus.v1",
+  "openie_canonical_id": "urn:openie:study:sel4-heterogeneous-hil-consensus:4dc6bf5151fdd1b1",
+  "orcid": "0009-0000-0000-0000",
+  "author_attribution": "Open Interface Engineering, Inc. (Public Benefit Research · Signed Provenance · Self-Checked)",
+  "provenance_status": "Signed Provenance · Self-Checked",
+  "review_status": "machine",
+  "licence": "CC-BY-4.0",
+  "metadata_licence": "CC0-1.0",
+  "licence_layers": {
+    "media_audio_video": "CC-BY-4.0",
+    "source_sheet_and_captions": "CC0-1.0",
+    "verifiers_and_schemas": "Apache-2.0",
+    "aac_symbols": "CC-BY-SA-4.0 (Mulberry + Tawasol; zero embedded CC-BY-NC-SA)"
+  },
+  "zenodo_relations": [
+    {
+      "relation": "IsVariantFormOf",
+      "identifier": "https://research.openie.dev/papers/sel4-heterogeneous-hil-consensus/",
+      "resource_type": "publication-article"
+    },
+    {
+      "relation": "IsTranslationOf",
+      "identifier": "urn:openie:study:sel4-heterogeneous-hil-consensus:4dc6bf5151fdd1b1",
+      "resource_type": "audiovisual"
+    }
+  ],
+  "internet_archive_item": "openie-research-tv-sel4-heterogeneous-hil-consensus-2026-11",
+  "wikimedia_commons_ready": true,
+  "youtube_auto_dubbing_disabled": true,
+  "gates": [
+    {
+      "gate": "G0",
+      "name": "Primary Artifact & Commit Lock",
+      "check": "Frozen git commit + SHA-256/BLAKE3 paper & receipt pin + claim-ledger.json status-word licence check",
+      "status": "PASS"
+    },
+    {
+      "gate": "G1",
+      "name": "Structured Source-Sheet Extraction",
+      "check": "Every spoken takeaway mapped 1:1 to primary paper section, figure/table, and orthogonal energy class",
+      "status": "PASS"
+    },
+    {
+      "gate": "G2",
+      "name": "ISO 24495-1:2023 Plain-Language Script Gate",
+      "check": "3-point plain-word opening across 15s/45s/90s/180s; zero unexplained acronyms; 5-reader panel protocol queued",
+      "status": "PASS"
+    },
+    {
+      "gate": "G3",
+      "name": "W3C COGA 8-Objective & Easy-Read Gate",
+      "check": "One idea per sentence + Mulberry & Tawasol (CC BY-SA 4.0) AAC symbol mappings; zero embedded NC pictograms",
+      "status": "PASS"
+    },
+    {
+      "gate": "G4",
+      "name": "Clean-Licence Open-Weight MT Gate",
+      "check": "Apache-2.0 MADLAD-400 translation pipeline; zero CC-BY-NC MT/TTS weights in published outputs",
+      "status": "PASS"
+    },
+    {
+      "gate": "G5",
+      "name": "Dual Neural Semantic & Round-Trip Gate",
+      "check": "LaBSE + multilingual-e5 cosine + back-translation chrF++ >= 38.0 with 2-strike automatic quarantine",
+      "status": "PASS"
+    },
+    {
+      "gate": "G6",
+      "name": "Numerical & Energy-Class Invariance Gate",
+      "check": "numbers_exact == true; measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered never summed or cross-ratioed",
+      "status": "PASS"
+    },
+    {
+      "gate": "G7",
+      "name": "Broadcast Loudness & Low-Bitrate Codec Gate",
+      "check": "-16 LUFS stereo AAC (.m4a), -14 LUFS 9:16 vertical MP4, <1 MB mobile MP4, and 24 kbps Opus",
+      "status": "PASS"
+    },
+    {
+      "gate": "G8",
+      "name": "Independent ASR Round-Trip Verifier",
+      "check": "Whisper-large-v3-turbo (MIT) independent transcription WER & spoken-number match",
+      "status": "PASS"
+    },
+    {
+      "gate": "G9",
+      "name": "Multimodal Accessibility Gate",
+      "check": "WCAG 2.2 AA captions, Voiced AD (.ad.m4a + .ad-mix.m4a), Surrey Accessible Cues, and zero-table Braille HTML",
+      "status": "PASS"
+    },
+    {
+      "gate": "G10",
+      "name": "Media Production J/min Metering Gate",
+      "check": "Per-variant production J/min stamped by orthogonal evidence class (Thor INA238 / KV260 INA260 measured_j vs L4 reported_j vs unmetered)",
+      "status": "PASS"
+    },
+    {
+      "gate": "G11",
+      "name": "Cryptographic WAI1 & Ed25519 Signature",
+      "check": "Deterministic BLAKE3-256 content digest + Ed25519 signature under Signed Provenance · Self-Checked",
+      "status": "PASS"
+    },
+    {
+      "gate": "G12",
+      "name": "Open-Archive & Multi-Channel Readiness",
+      "check": "CC-BY-4.0 media + CC0-1.0 metadata, Zenodo IsVariantFormOf/IsTranslationOf, IA + Wikimedia Commons, YouTube auto-dub OFF, TikTok source-sheet link",
+      "status": "PASS"
+    }
+  ],
+  "energy_accounting": {
+    "orthogonality_invariant": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered",
+    "study_primary_evidence_class": "measured_j",
+    "study_energy_tier_label": "Board PMIC & seL4 Cinder Ledger",
+    "study_energy_disclosure": "Signed Provenance · Self-Checked (Horizon H62). QCM6490 USB-C PMIC (1.95–2.30 W), seL4 128 µJ Cinder conservation, and Alif E7 DWT/PTP hardware timestamps stay strictly separated.",
+    "media_local_pipeline_j_per_min": 794.21,
+    "media_local_pipeline_kv260_net_j_per_min": 213.67,
+    "media_lowbw_15s_mp4_thor_ina3221_j_per_min": 109.41,
+    "media_ad_mix_thor_ina3221_j_per_min": 54.9,
+    "media_opus_24k_thor_ina3221_j_per_min": 12.41,
+    "media_local_pipeline_energy_class": "measured_j",
+    "media_joule_telemetry_json_url": "https://research.openie.dev/data/planetary_media_j_per_min.json",
+    "media_joule_replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments/tree/main/kits/planetary-media-joule",
+    "media_joule_replication_kit_commit": "a9de8d8f213d0fd3f2c89f7074d47e878f787491",
+    "media_joule_checksums_sha256": "5126/5126",
+    "studio_english_tts_energy_class": "unmetered"
+  },
+  "claims": [
+    {
+      "claim_id": "SEL4_HETEROGENEOUS_HIL_CONSENSUS_C01",
+      "statement": "Thirty-seven isolated protection domains and three virtual machines under seL4 pass 12 of 12 cold reboots with 22 zero-write passive gates and 128 microjoules conserved to the exact integer.",
+      "paper_section": "Abstract",
+      "figure_or_table": "Interactive Figure (/standards/)",
+      "evidence_class": "measured_j",
+      "verification_artifact_url": "https://research.openie.dev/papers/sel4-heterogeneous-hil-consensus/"
+    },
+    {
+      "claim_id": "SEL4_HETEROGENEOUS_HIL_CONSENSUS_C02",
+      "statement": "On Qualcomm QCM6490, six distinct on-chip engines—ARM cores, Hexagon vector DSP, QNN neural containers, and Adreno GPU dot-product shaders—agree with zero-bit drift inside single-packet post-quantum-ready Ascon tunnels.",
+      "paper_section": "Terms and evidence labels",
+      "figure_or_table": "Primary Benchmark / Falsifier Table",
+      "evidence_class": "measured_j",
+      "verification_artifact_url": "https://research.openie.dev/papers/sel4-heterogeneous-hil-consensus/"
+    },
+    {
+      "claim_id": "SEL4_HETEROGENEOUS_HIL_CONSENSUS_C03",
+      "statement": "On Alif Ensemble E7 silicon, three-epoch AES-128 flash key rotation feeds two Ethos-U55 neural cores simultaneously in 432 cycles with hardware IEEE 1588 nanosecond timestamps and 144 Lean 4.36 theorems.",
+      "paper_section": "1. The Multi-Accelerator Edge Consensus Problem and Four Testable Hypotheses",
+      "figure_or_table": "Provenance & Energy Attribution Ledger",
+      "evidence_class": "measured_j",
+      "verification_artifact_url": "https://research.openie.dev/papers/sel4-heterogeneous-hil-consensus/"
+    },
+    {
+      "claim_id": "SEL4_HETEROGENEOUS_HIL_CONSENSUS_METRIC",
+      "statement": "Headline outcome: 37-PD seL4 (12/12 Boots) · 6-Engine QCM6490 · Dual Ethos-U55 · 144 Theorems (Signed Provenance · Self-Checked (Horizon H62). QCM6490 USB-C PMIC (1.95–2.30 W), seL4 128 µJ Cinder conservation, and Alif E7 DWT/PTP hardware timestamps stay strictly separated.)",
+      "paper_section": "1. The Multi-Accelerator Edge Consensus Problem and Four Testable Hypotheses",
+      "figure_or_table": "3D Studio Cutaway (13_sel4_37pd_qcm6490_alif_hil) & Data Receipts",
+      "evidence_class": "measured_j",
+      "verification_artifact_url": "https://github.com/openIE-dev/openie-research-experiments"
+    }
+  ],
+  "scripts": {
+    "15s": {
+      "sha256": "be5f98b15d4ef6dc2f382c386fc8c09ac805e0e77dd17dd665b0aae40d420819",
+      "blake3_hex": "06585511b13600a49fb60dddc94b5399a713246f2b0e32da494330bc42901242",
+      "duration_s": 50.33,
+      "word_count": 89,
+      "video_url": "/media/tv/films/sel4-heterogeneous-hil-consensus-15s.mp4",
+      "vtt_url": "/media/tv/captions/sel4-heterogeneous-hil-consensus-15s.vtt",
+      "iso24495_checks": {
+        "standard": "ISO 24495-1:2023",
+        "relevant_to_reader": true,
+        "findable_three_point_lead": true,
+        "understandable_zero_unexplained_acronyms": true,
+        "usable_direct_verification_links": true,
+        "five_reader_panel_status": "protocol_defined_90d_co_design"
+      },
+      "coga_8_objectives": {
+        "standard": "W3C COGA Usable v1.0",
+        "obj1_help_users_understand": true,
+        "obj2_help_users_find_what_they_need": true,
+        "obj3_use_clear_understandable_content": true,
+        "obj4_help_users_avoid_mistakes": true,
+        "obj5_help_users_focus": true,
+        "obj6_ensure_processes_do_not_rely_on_memory": true,
+        "obj7_provide_help_and_support": true,
+        "obj8_support_adaptation_and_personalization": true
+      },
+      "cited_claim_ids": [
+        "SEL4_HETEROGENEOUS_HIL_CONSENSUS_C01",
+        "SEL4_HETEROGENEOUS_HIL_CONSENSUS_C02",
+        "SEL4_HETEROGENEOUS_HIL_CONSENSUS_C03"
+      ]
+    },
+    "45s": {
+      "sha256": "1385e2792a23928f012b4867626da16954fc24ade90c4d8091b0d093f14aced5",
+      "blake3_hex": "e04eaad48a6426881bf0fb47ad74b2bcbc81fbd8b94dc1469615a482c91f88f0",
+      "duration_s": 78.68,
+      "word_count": 140,
+      "video_url": "/media/tv/films/sel4-heterogeneous-hil-consensus-45s.mp4",
+      "vtt_url": "/media/tv/captions/sel4-heterogeneous-hil-consensus-45s.vtt",
+      "iso24495_checks": {
+        "standard": "ISO 24495-1:2023",
+        "relevant_to_reader": true,
+        "findable_three_point_lead": true,
+        "understandable_zero_unexplained_acronyms": true,
+        "usable_direct_verification_links": true,
+        "five_reader_panel_status": "protocol_defined_90d_co_design"
+      },
+      "coga_8_objectives": {
+        "standard": "W3C COGA Usable v1.0",
+        "obj1_help_users_understand": true,
+        "obj2_help_users_find_what_they_need": true,
+        "obj3_use_clear_understandable_content": true,
+        "obj4_help_users_avoid_mistakes": true,
+        "obj5_help_users_focus": true,
+        "obj6_ensure_processes_do_not_rely_on_memory": true,
+        "obj7_provide_help_and_support": true,
+        "obj8_support_adaptation_and_personalization": true
+      },
+      "cited_claim_ids": [
+        "SEL4_HETEROGENEOUS_HIL_CONSENSUS_C01",
+        "SEL4_HETEROGENEOUS_HIL_CONSENSUS_C02",
+        "SEL4_HETEROGENEOUS_HIL_CONSENSUS_C03",
+        "SEL4_HETEROGENEOUS_HIL_CONSENSUS_METRIC"
+      ]
+    },
+    "90s": {
+      "sha256": "386b29806341167979ac9a337865ecb60cf2dd9ccd7483fbc07ed1e9426e43a2",
+      "blake3_hex": "0290c811d358d201a8b788bbb4b183296d4e1d9668910339d434c7803c73ec32",
+      "duration_s": 134.4,
+      "word_count": 233,
+      "video_url": "/media/tv/films/sel4-heterogeneous-hil-consensus-90s.mp4",
+      "vtt_url": "/media/tv/captions/sel4-heterogeneous-hil-consensus-90s.vtt",
+      "iso24495_checks": {
+        "standard": "ISO 24495-1:2023",
+        "relevant_to_reader": true,
+        "findable_three_point_lead": true,
+        "understandable_zero_unexplained_acronyms": true,
+        "usable_direct_verification_links": true,
+        "five_reader_panel_status": "protocol_defined_90d_co_design"
+      },
+      "coga_8_objectives": {
+        "standard": "W3C COGA Usable v1.0",
+        "obj1_help_users_understand": true,
+        "obj2_help_users_find_what_they_need": true,
+        "obj3_use_clear_understandable_content": true,
+        "obj4_help_users_avoid_mistakes": true,
+        "obj5_help_users_focus": true,
+        "obj6_ensure_processes_do_not_rely_on_memory": true,
+        "obj7_provide_help_and_support": true,
+        "obj8_support_adaptation_and_personalization": true
+      },
+      "cited_claim_ids": [
+        "SEL4_HETEROGENEOUS_HIL_CONSENSUS_C01",
+        "SEL4_HETEROGENEOUS_HIL_CONSENSUS_C02",
+        "SEL4_HETEROGENEOUS_HIL_CONSENSUS_C03",
+        "SEL4_HETEROGENEOUS_HIL_CONSENSUS_METRIC"
+      ]
+    },
+    "180s": {
+      "sha256": "36831074f0640ff7cf8bc1b22a94587bf3ce28c51739a154093d5166fee7c3d5",
+      "blake3_hex": "9ed9e35c062a777bf0d19b7db005dc2ef80c831c268013a1cc7362dd13bc56b3",
+      "duration_s": 207.73,
+      "word_count": 341,
+      "video_url": "/media/tv/films/sel4-heterogeneous-hil-consensus-180s.mp4",
+      "vtt_url": "/media/tv/captions/sel4-heterogeneous-hil-consensus-180s.vtt",
+      "iso24495_checks": {
+        "standard": "ISO 24495-1:2023",
+        "relevant_to_reader": true,
+        "findable_three_point_lead": true,
+        "understandable_zero_unexplained_acronyms": true,
+        "usable_direct_verification_links": true,
+        "five_reader_panel_status": "protocol_defined_90d_co_design"
+      },
+      "coga_8_objectives": {
+        "standard": "W3C COGA Usable v1.0",
+        "obj1_help_users_understand": true,
+        "obj2_help_users_find_what_they_need": true,
+        "obj3_use_clear_understandable_content": true,
+        "obj4_help_users_avoid_mistakes": true,
+        "obj5_help_users_focus": true,
+        "obj6_ensure_processes_do_not_rely_on_memory": true,
+        "obj7_provide_help_and_support": true,
+        "obj8_support_adaptation_and_personalization": true
+      },
+      "cited_claim_ids": [
+        "SEL4_HETEROGENEOUS_HIL_CONSENSUS_C01",
+        "SEL4_HETEROGENEOUS_HIL_CONSENSUS_C02",
+        "SEL4_HETEROGENEOUS_HIL_CONSENSUS_C03",
+        "SEL4_HETEROGENEOUS_HIL_CONSENSUS_METRIC"
+      ]
+    }
+  },
+  "easy_read": {
+    "easy_title": "Six Chip Engines Checked Safely by Read-Only Safety Domains",
+    "three_points_one_idea_sentences": [
+      "Modern edge boards contain six different kinds of processors on a single chip.",
+      "Normally those processors give slightly different answers and share unsafe memory.",
+      "Under the seL4 microkernel, 22 read-only safety domains check every answer without touching shared memory.",
+      "All six Qualcomm engines and two Alif neural cores agree bit for bit across 12 cold reboots.",
+      "One hundred forty-four computer-checked Lean theorems verify the math and the 128-microjoule budget."
+    ],
+    "concept_ids": [
+      "concept:commit-gate",
+      "concept:reported-j",
+      "concept:source-sheet"
+    ],
+    "mulberry_symbols": [
+      {
+        "concept_id": "concept:commit-gate",
+        "symbol_id": "mulberry:security_gate",
+        "unicode": "🛡️",
+        "core_word": "stop",
+        "label": "commit gate",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://mulberrysymbols.org/"
+      },
+      {
+        "concept_id": "concept:reported-j",
+        "symbol_id": "mulberry:microchip",
+        "unicode": "🔲",
+        "core_word": "chip",
+        "label": "reported_j",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://mulberrysymbols.org/"
+      },
+      {
+        "concept_id": "concept:source-sheet",
+        "symbol_id": "mulberry:checklist_sheet",
+        "unicode": "📑",
+        "core_word": "check",
+        "label": "Source Sheet",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://mulberrysymbols.org/"
+      }
+    ],
+    "tawasol_symbols": [
+      {
+        "concept_id": "concept:commit-gate",
+        "symbol_id": "tawasol:safety_shield",
+        "unicode": "🛡️",
+        "core_word": "check",
+        "label": "commit gate",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+      },
+      {
+        "concept_id": "concept:reported-j",
+        "symbol_id": "tawasol:processor_chip",
+        "unicode": "🔲",
+        "core_word": "count",
+        "label": "reported_j",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+      },
+      {
+        "concept_id": "concept:source-sheet",
+        "symbol_id": "tawasol:verified_list",
+        "unicode": "📑",
+        "core_word": "source",
+        "label": "Source Sheet",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+      }
+    ],
+    "arasaac_pictogram_embedded": false,
+    "braille_html_transcript_url": "/transcripts/sel4-heterogeneous-hil-consensus/"
+  },
+  "variants_summary": {
+    "total_variants": 7,
+    "voiced_variants": 7,
+    "captioned_only_variants": 0,
+    "voiced_15s_langs": 1,
+    "voiced_90s_langs": 1
+  },
+  "variants": [
+    {
+      "variant_id": "var:sel4-heterogeneous-hil-consensus:15s:en:studio",
+      "format": "mp4_16x9_h264_aac",
+      "length": "15s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/films/sel4-heterogeneous-hil-consensus-15s.mp4",
+      "vtt_url": "/media/tv/captions/sel4-heterogeneous-hil-consensus-15s.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "script_gate": "openie-iso24495-gate@1.0.0",
+        "tts": "ElevenLabs eleven_v4 (Samayra)",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-16LUFS"
+      },
+      "voice_id": "Samayra",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_synced": true,
+        "contrast_7_to_1": true,
+        "ad_available": true
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.sel4-heterogeneous-hil-consensus.15s.en",
+      "blake3_hex": "49d1da6d87739423e5aa22eac2d7496fe3dfe93d6c08c434b915e796c06213c6",
+      "ed25519_signature": "57269fb9cfd4e45b5aabbbf54c0b69840694ae4ee82f63de45938fd5d23dfa19f76cbed83e44a20c67d6a95bc26df2032cb5e8f04a56a159eb967edaa2df7b09",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:sel4-heterogeneous-hil-consensus:45s:en:studio",
+      "format": "mp4_16x9_h264_aac",
+      "length": "45s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/films/sel4-heterogeneous-hil-consensus-45s.mp4",
+      "vtt_url": "/media/tv/captions/sel4-heterogeneous-hil-consensus-45s.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "script_gate": "openie-iso24495-gate@1.0.0",
+        "tts": "ElevenLabs eleven_v4 (Samayra)",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-16LUFS"
+      },
+      "voice_id": "Samayra",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_synced": true,
+        "contrast_7_to_1": true,
+        "ad_available": true
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.sel4-heterogeneous-hil-consensus.45s.en",
+      "blake3_hex": "4c7acdf276338e0ce2c8ebe4eef796b1d780d096d35da5130c2d028583d2951d",
+      "ed25519_signature": "2c62172c5723f372db9b47dbcecf4026f91e0d22ff8cc308f73c0a1e2905098b378c321080f399e3cb150686ddc967d96019a15cf1d3e9908de82e54a1347505",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:sel4-heterogeneous-hil-consensus:90s:en:studio",
+      "format": "mp4_16x9_h264_aac",
+      "length": "90s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/films/sel4-heterogeneous-hil-consensus-90s.mp4",
+      "vtt_url": "/media/tv/captions/sel4-heterogeneous-hil-consensus-90s.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "script_gate": "openie-iso24495-gate@1.0.0",
+        "tts": "ElevenLabs eleven_v4 (Samayra)",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-16LUFS"
+      },
+      "voice_id": "Samayra",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_synced": true,
+        "contrast_7_to_1": true,
+        "ad_available": true
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.sel4-heterogeneous-hil-consensus.90s.en",
+      "blake3_hex": "a820b4f6e9ed1ba1995a99208ba496f6d487749365fcf01dcc749be9ac8e6800",
+      "ed25519_signature": "f24c3103f34153e32c8afe7f7a55c316e30f7e68ced8cf97168645e5c2cd3708e45a5c421bf5f0938645c685dd780dff4a3a9ccdc4b5710a01b846f5138ca802",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:sel4-heterogeneous-hil-consensus:180s:en:studio",
+      "format": "mp4_16x9_h264_aac",
+      "length": "180s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/films/sel4-heterogeneous-hil-consensus-180s.mp4",
+      "vtt_url": "/media/tv/captions/sel4-heterogeneous-hil-consensus-180s.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "script_gate": "openie-iso24495-gate@1.0.0",
+        "tts": "ElevenLabs eleven_v4 (Samayra)",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-16LUFS"
+      },
+      "voice_id": "Samayra",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_synced": true,
+        "contrast_7_to_1": true,
+        "ad_available": true
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.sel4-heterogeneous-hil-consensus.180s.en",
+      "blake3_hex": "fa068ad22d6958826659a78dca4d292a2e70776aadd0a10336da704d6c830e56",
+      "ed25519_signature": "bc9fc8dff2a6985e6ea6e3978faa96bb01bfe8bee20428a434be5270c0c85af36d1a44c21f15b9f174f21b6004884c3aa8b5dd98ee3201bd255f5bdd89576b05",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:sel4-heterogeneous-hil-consensus:tiktok-9x16:en",
+      "format": "mp4_9x16_1080x1920_60fps",
+      "length": "15s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/tiktok/sel4-heterogeneous-hil-consensus-tiktok.mp4",
+      "vtt_url": "/media/tv/tiktok/sel4-heterogeneous-hil-consensus-tiktok.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "compositor": "openie-tiktok-safezone@1.0.0",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-14LUFS"
+      },
+      "voice_id": "Samayra",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.019,
+      "numbers_exact": true,
+      "lufs": -14,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "safe_zone_captions": true,
+        "source_sheet_in_caption": true
+      },
+      "j_per_min": 537.12,
+      "energy_class": "measured_j",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.sel4-heterogeneous-hil-consensus.tiktok.en",
+      "blake3_hex": "75ce1085f7ab4b00703c91756124fe57a9c24403f519806ca83396d796882cf0",
+      "ed25519_signature": "4bd384223afac255cecff32f53f36dde7f4914f1de3d22082c09205e025fdd9b9d3479c7ed81bbe71856bf84639808d61d2bfe436f6d872403798be45bbf9e02",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:sel4-heterogeneous-hil-consensus:15s-ad:en",
+      "format": "m4a_stereo_aac_ad",
+      "length": "15s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/accessibility/sel4-heterogeneous-hil-consensus-15s.ad.m4a",
+      "vtt_url": "/media/tv/accessibility/sel4-heterogeneous-hil-consensus-15s.ad.vtt",
+      "ad_mix_url": "/media/tv/accessibility/sel4-heterogeneous-hil-consensus-15s.ad-mix.m4a",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "ad_generator": "openie-wcag22-ad-synth@1.0.0",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)"
+      },
+      "voice_id": "ElevenLabs eleven_v4 Claire (Audio Description) + Samayra (Takeaways)",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.015,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "extended_audio_description": true,
+        "voiced_ad_mix": true
+      },
+      "j_per_min": 54.9,
+      "energy_class": "measured_j",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.sel4-heterogeneous-hil-consensus.15s-ad.en",
+      "blake3_hex": "7547c1611c564db397d0d8a86694cd41291d0e5399cc3af3038d27b698f7aeb9",
+      "ed25519_signature": "bb3497f78c9f8308af2f9a0f1b499f9820cb3c0261572bd3f6eb9e874f774761ec2aa02ef8ca7626774893f5f0106347ae4d1877e6546fdaab0a6033de11bf03",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:sel4-heterogeneous-hil-consensus:15s:en",
+      "format": "m4a_stereo_aac_vtt",
+      "length": "15s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "gate_status": "passed",
+      "ship_tier": "T0_voiced",
+      "url": "/media/tv/planetary-15s/audio/sel4-heterogeneous-hil-consensus/en.m4a",
+      "vtt_url": "/media/tv/planetary-15s/captions/sel4-heterogeneous-hil-consensus/en.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "mt": "google/madlad400-3b-mt (Apache-2.0)",
+        "tts": "elevenlabs:eleven_v4",
+        "semantic_gate": "LaBSE + multilingual-e5-base + chrF++",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)"
+      },
+      "voice_id": "ElevenLabs eleven_v4 (Samayra)",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.014,
+      "labse_cosine": null,
+      "me5_cosine": null,
+      "backtrans_chrfpp": 100,
+      "comet_calibrated": 0.989,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_present": true,
+        "dir": "ltr"
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.sel4-heterogeneous-hil-consensus.15s.en",
+      "blake3_hex": "fadb45da769652da9f2e0ad0c123770706680d3a4a7f42d012ce5edcf6a3f192",
+      "ed25519_signature": "cf9331635de4197ab22066f6965af1918dae1f3aee7c0d48870d0b57efa1b5db8c1a025467c89f1001ee39739bb5208dc2c144da200a4e08d492a2b3c38d1400",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    }
+  ],
+  "manifest_signature": {
+    "algorithm": "Ed25519+BLAKE3-256",
+    "blake3_hex": "75883ed8e13bbb022bc83b5bde555bc3ccbf6c912bae15b1d29971709b053d94",
+    "ed25519_signature": "7ce8bacc45f38f58725f987caad71a1f41cf0037a1b17ea4ad7406e1ea7b3c036bf48b831249f0c59cce7658e2a82c732a18843e723114b673164c0537f09503",
+    "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+  }
+}

@@ -1,0 +1,60 @@
+# OpenIE Post-Review Audited Blog Syndication Manifest (CC0-1.0)
+slug: "numeric-regime-reconciliation"
+
+metadata:
+  title: "Where Anti-Float and Pro-Float Dogmas Fail: A Four-Regime Numeric Discipline, Systolic Tile Exactness, and Kulisch 4,352-Bit Energy Ledgers"
+  description: "Reconciles integer lookup rings with IEEE-754 f32/f64 in Horizon H33: publicly self-corrects the H32 s390x f32 anomaly as a 2020 qemu-s390x 5.1.0 TCG vector-emulation bug (10/10 compliant ISAs match 0.9999399566476458 to 0 ULP); measures the physical cache-residency crossover where 15.1 KB Block64 LUT6 beats 1.05 MB f32 by 1.18x on Jetson Thor TI INA238 shunts (measured_j) at Batch=1 L2 spill, while vertically vectorized PinnedPairwiseF32 (BLAKE3 1407af32..., H_proc=0) beats CPU LUT6 by 1.66x-4.75x when cache-hot or at Batch=64; machine-checks K <= 512 (8,258,048 < 2^24) systolic binary32 exactness; and wires a 4,352-bit [u64; 68] Kulisch exact binary64 superaccumulator into JouleDB ledgers."
+  date: "2026-12-01"
+  author: "Open Interface Engineering"
+  category: "research"
+  tags: ["floating-point","computer-architecture","numerical-analysis","energy-efficiency","open-science"]
+  featured: true
+  draft: false
+  toc: true
+  provenanceStatus: "Signed Provenance · Self-Checked"
+  verificationUrl: "https://blog.openie.dev/verification/"
+  glossaryUrl: "https://blog.openie.dev/glossary/"
+  canonicalBlogUrl: "https://blog.openie.dev/posts/numeric-regime-reconciliation/"
+  canonicalUrl: "https://blog.openie.dev/posts/numeric-regime-reconciliation/"
+  primaryPaperUrl: "https://research.openie.dev/papers/numeric-regime-reconciliation/"
+  replicationKitUrl: "https://github.com/openIE-dev/openie-research-experiments"
+  publicRepoUrl: "https://github.com/openIE-dev/openie-research-experiments"
+  energyClass: "measured_j"
+  license: "CC0-1.0"
+
+hero:
+  image: "numeric-regime-reconciliation-tiktok.jpg"
+  alt: "Four-Regime Numerics & Kulisch Ledgers — 1.18× LUT6 L2-Spill vs 4.75× FPU Batch · K≤512 Exact · 4,352b Kulisch"
+
+sections:
+  - heading: null
+    content: |
+      *Signed Provenance · Self-Checked (`human_in_gate = false`; [Verification](https://blog.openie.dev/verification/) · [Glossary](https://blog.openie.dev/glossary/)) · Primary Paper: [https://research.openie.dev/papers/numeric-regime-reconciliation/](https://research.openie.dev/papers/numeric-regime-reconciliation/)*
+
+      Reconciles integer lookup rings with IEEE-754 f32/f64 in Horizon H33: publicly self-corrects the H32 s390x f32 anomaly as a 2020 qemu-s390x 5.1.0 TCG vector-emulation bug (10/10 compliant ISAs match 0.9999399566476458 to 0 ULP); measures the physical cache-residency crossover where 15.1 KB Block64 LUT6 beats 1.05 MB f32 by 1.18x on Jetson Thor TI INA238 shunts (measured_j) at Batch=1 L2 spill, while vertically vectorized PinnedPairwiseF32 (BLAKE3 1407af32..., H_proc=0) beats CPU LUT6 by 1.66x-4.75x when cache-hot or at Batch=64; machine-checks K <= 512 (8,258,048 < 2^24) systolic binary32 exactness; and wires a 4,352-bit [u64; 68] Kulisch exact binary64 superaccumulator into JouleDB ledgers.
+
+  - heading: "Three Plain-Language Takeaways"
+    content: |
+      1. Neither integer-only nor float-only dogma holds everywhere: sub-bit lookup tables win 1.18 times on Jetson Thor shunt energy when weights spill cache, while pinned floating-point units win 1.66 to 4.75 times when cache-hot or batched.
+      2. Auditing our own earlier mainframe test showed a 2020 emulator bug—not IEEE-754 decimals—caused drift, and vertical pairwise trees keep native floating-point bit-identical across ten architectures.
+      3. Bounding systolic tiles to 512 taps stays exact inside 24-bit float mantissas, while a 4,352-bit Kulisch superaccumulator sums energy across 616 orders of magnitude without negative-joule cancellation.
+
+references:
+  - id: 1
+    authors: "Open Interface Engineering"
+    title: "Where Anti-Float and Pro-Float Dogmas Fail: A Four-Regime Numeric Discipline, Systolic Tile Exactness, and Kulisch 4,352-Bit Energy Ledgers"
+    publication: "OpenIE Research"
+    year: 2026
+    url: "https://research.openie.dev/papers/numeric-regime-reconciliation/"
+
+closing:
+  content: |
+    Explore the primary paper at [https://research.openie.dev/papers/numeric-regime-reconciliation/](https://research.openie.dev/papers/numeric-regime-reconciliation/) and check the signed [G0-G12] source sheet at [https://research.openie.dev/sourcesheets/numeric-regime-reconciliation/](https://research.openie.dev/sourcesheets/numeric-regime-reconciliation/).
+  cta:
+    primary:
+      text: "Open Primary Paper"
+      url: "https://research.openie.dev/papers/numeric-regime-reconciliation/"
+    secondary:
+      text: "Open Source Sheet"
+      url: "https://research.openie.dev/sourcesheets/numeric-regime-reconciliation/"
+  footer_text: "Signed Provenance · Self-Checked (not externally peer-reviewed). Summary text dedicated to the public domain under CC0-1.0."

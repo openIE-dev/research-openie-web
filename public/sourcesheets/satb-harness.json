@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary.sourcesheet.v1",
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-29T21:30:00Z",
+  "generated_at": "2026-12-01T16:45:00Z",
   "study_slug": "satb-harness",
   "title": "Satiation Benchmark: Reference Harness, Adapters, and Telemetry Attribution",
   "short_title": "Satiation Benchmark Harness",
@@ -2672,8 +2672,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "37cd9c542fda6df3742c4a4a1e5d9bd81e8a0fe2589c92cc371a1f44eb15b4fb",
-    "ed25519_signature": "34ebdf50ea8f09077eaf8657901ebb61b3ffc336a21bdfe8b99d58bb1d295f6d46af2ff87a023f8205064039f3b576ffe820985b73e5afc8dbec8d087321e00e",
+    "blake3_hex": "2e482d0a4ea07d39543848d162f84068d0eff612154bf3dbdd33e696280e6af0",
+    "ed25519_signature": "a77d53e7f739661b6455c94cd5184a53222c31e5fe3ea59c736e14e201249861600f629d71349741a1b56dd75d7407f35a3a9379f9ef46c393e530c528d07506",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

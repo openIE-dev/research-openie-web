@@ -1,0 +1,59 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import AboutPlainLead from '../../components/AboutPlainLead.astro';
+---
+
+<Layout
+  title="Closing the Specification-to-Binary Trust Gap: Zero-Axiom Rust-to-Lean Functional Extraction and Six-Kernel Proof Replay"
+  description="About: Eliminating human model-to-code transcription drift and single-kernel trust blind spots via zero-axiom Charon/Aeneas Rust-to-Lean functional extraction, paired constructive boundary witnesses, and six-kernel independent Lean 4.36.0 proof replay."
+>
+  <section class="px-6 md:px-10 pt-16 md:pt-24 pb-20 max-w-3xl mx-auto">
+    <p class="section-label mb-4">Research paper · about</p>
+    <h1 class="text-3xl md:text-5xl font-bold text-brand-white tracking-tight">
+      Closing the Specification-to-Binary Trust Gap: Zero-Axiom Rust-to-Lean Functional Extraction and Six-Kernel Proof Replay
+    </h1>
+    <AboutPlainLead id="rust-to-lean-six-kernel-extraction" />
+    <p class="mt-6 font-body text-base text-brand-slate leading-relaxed">
+      Formal proofs can still fail in production through two subtle trust gaps: hand-transcribed mathematical models that omit real <code class="text-brand-cyan">Rust</code> integer overflow or negative-remainder branches, and proofs that rely on vacuous preconditions, compiler-trusting reflection (<code class="text-brand-cyan">ofReduceBool</code>), or a single proof-checking kernel. Combining Inria <code class="text-brand-cyan">Charon</code> + <code class="text-brand-cyan">Aeneas</code> zero-axiom functional extraction, paired <code class="text-brand-cyan">+1</code>-step failure witnesses, and <strong class="text-brand-white">six-kernel independent declaration replay</strong> closes both gaps at multi-repository scale.
+    </p>
+
+    <div class="mt-8 glass-card p-6">
+      <p class="font-mono text-[10px] tracking-[2px] uppercase text-brand-gray mb-3">In plain words</p>
+      <ol class="list-decimal pl-5 space-y-2 font-body text-sm text-brand-slate leading-relaxed">
+        <li>Instead of writing a separate idealized math sketch by hand, we extract the real <code class="text-brand-cyan">#![no_std]</code> <code class="text-brand-cyan">#![forbid(unsafe_code)]</code> Rust compiler <code class="text-brand-cyan">MIR</code> directly into <code class="text-brand-cyan">Lean 4</code> via <code class="text-brand-cyan">Charon</code> and <code class="text-brand-cyan">Aeneas</code> (<code class="text-brand-cyan">WaiosRingsVerify_Aeneas.lean</code>, <code class="text-emerald-300">0</code> external axioms across all <code class="text-emerald-300">7</code> functions).</li>
+        <li>Every constructive choice-free safety bound (<code class="text-emerald-300">0</code> <code class="text-brand-cyan">sorry</code>, <code class="text-emerald-300">0</code> <code class="text-brand-cyan">Classical.choice</code>, <code class="text-emerald-300">0</code> <code class="text-brand-cyan">ofReduceBool</code>) is paired with an explicit <code class="text-brand-cyan">+1</code>-step counterexample (<code class="text-brand-cyan">16,777,217</code> <code class="text-brand-cyan">RNE</code> rounding witness; <code class="text-brand-cyan">&plusmn;1,890,071,541</code> <code class="text-brand-cyan">RRNS</code> <code class="text-brand-cyan">d_H = 2</code> witness; and <code class="text-brand-cyan">9</code>-tap <code class="text-brand-cyan">-145,161</code> <code class="text-brand-cyan">DSP48E2</code> crosstalk witness), making vacuous theorems impossible.</li>
+        <li>All <code class="text-emerald-300">58,649</code> declarations pass <code class="text-emerald-300">6 / 6</code> independent checkers (<code class="text-brand-cyan">Lean 4.36.0 paranoid</code>, <code class="text-brand-cyan">lean4lean</code>, <code class="text-brand-cyan">nanoda</code>, <code class="text-brand-cyan">con-leche --verified</code>, <code class="text-brand-cyan">con-ron --verified</code>, and <code class="text-brand-cyan">Lean default</code>), anchoring <code class="text-brand-cyan">JouleBit-LUT6</code> kernels that cut real <code class="text-brand-cyan">ornith-1.0-9B</code> Zen 5 <code class="text-brand-cyan">RAPL</code> <code class="text-brand-cyan">reported_j</code> by <code class="text-emerald-300">3.55&times;–4.37&times;</code>.</li>
+      </ol>
+    </div>
+
+    <div class="mt-8 glass-card p-6">
+      <p class="font-mono text-[10px] tracking-[2px] uppercase text-brand-gray mb-3">Interactive bridge &amp; companion studies</p>
+      <p class="font-body text-sm text-brand-slate leading-relaxed mb-4">
+        See how zero-axiom extraction and six-kernel verification integrate into gate-first <code class="text-brand-cyan">Spec &perp; Impl</code> software factories and replication kits:
+      </p>
+      <div class="flex flex-wrap gap-2.5 font-mono text-xs">
+        <a href="/automation-pipelines/" class="px-3.5 py-2 rounded-md border border-brand-cyan/45 bg-brand-cyan/10 text-brand-cyan no-underline hover:bg-brand-cyan/20 transition-colors">
+          Software Automation Bridge → /automation-pipelines/
+        </a>
+        <a href="/replication/" class="px-3.5 py-2 rounded-md border border-brand-border text-brand-light no-underline hover:border-brand-cyan/45 transition-colors">
+          Apache-2.0 Replication Kits →
+        </a>
+        <a href="/papers/software-automation-pipelines/" class="px-3.5 py-2 rounded-md border border-brand-border text-brand-light no-underline hover:border-brand-amber/45 transition-colors">
+          Software Automation Pipelines →
+        </a>
+      </div>
+    </div>
+
+    <div class="mt-10 flex flex-wrap gap-3">
+      <a href="/papers/rust-to-lean-six-kernel-extraction/" class="inline-flex font-mono text-xs text-brand-dark bg-brand-amber px-4 py-2.5 rounded-md no-underline hover:bg-brand-gold transition-colors">
+        Read → /papers/rust-to-lean-six-kernel-extraction/
+      </a>
+      <a href="/pdfs/rust-to-lean-six-kernel-extraction.pdf" class="inline-flex font-mono text-xs text-brand-amber border border-brand-amber/40 px-4 py-2.5 rounded-md no-underline hover:bg-brand-amber/10 transition-colors" download>
+        Download PDF
+      </a>
+      <a href="/" class="inline-flex font-mono text-xs text-brand-slate border border-brand-border px-4 py-2.5 rounded-md no-underline hover:text-brand-white transition-colors">
+        ← Catalog
+      </a>
+    </div>
+  </section>
+</Layout>

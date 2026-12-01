@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary.sourcesheet.v1",
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-29T21:30:00Z",
+  "generated_at": "2026-12-01T16:45:00Z",
   "study_slug": "rce-compile",
   "title": "RCE Compile: A Law of Compilation, Tested as a Normal Form Against Real Compilers",
   "short_title": "RCE Compile",
@@ -4515,8 +4515,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "89e858aba7ae7cc2cc9cb38fa43c5fa9d764d365b233e93f5363eff2aedbddf7",
-    "ed25519_signature": "723196294cffd761b57cae82cb4b57df74b3f7d0802a02b68f5a8a5d09e8950e18f5478f72b67834ecc02811fe5d52d1caabf24305408edaf7ad3afb54e61907",
+    "blake3_hex": "2bce33c48bd714305786981ad724466ab3554775b5fef396a3472fbd49b37d7d",
+    "ed25519_signature": "609f002a0d0aafe5176a307a50e182414df33d79004523097faded35f88200f10808f175e68499a580b92278eb02168bbd1575bb77420556cc887391e8d58b0a",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

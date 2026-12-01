@@ -1,0 +1,59 @@
+WEBVTT
+Kind: captions
+Language: en
+
+1
+00:00:00.240 --> 00:00:04.111 line:72%
+First, mapping structured
+tensors directly from a
+
+2
+00:00:04.111 --> 00:00:07.982 line:72%
+single-level memory store binds
+operators in 2.92
+
+3
+00:00:07.982 --> 00:00:12.563 line:72%
+to 5.07 nanoseconds - up to
+31,532 times faster than legacy
+
+4
+00:00:12.563 --> 00:00:15.880 line:72%
+file deserialization with zero
+heap copies.
+
+5
+00:00:16.220 --> 00:00:19.526 line:72%
+Second, separating neural
+proposers from deterministic
+
+6
+00:00:19.526 --> 00:00:22.644 line:72%
+disposers and bounding tasks
+with Cinder microjoule
+
+7
+00:00:22.644 --> 00:00:26.206 line:72%
+reserves cuts Jetson Thor
+circuit-board shunt energy 17.09
+
+8
+00:00:26.206 --> 00:00:28.644 line:72%
+times while halting runaway
+agent loops.
+
+9
+00:00:28.984 --> 00:00:32.551 line:72%
+Third, all six post-POSIX
+storage, routing, and Kulisch
+
+10
+00:00:32.551 --> 00:00:34.664 line:72%
+ledger primitives compose in
+safe
+
+11
+00:00:34.664 --> 00:00:39.833 line:72%
+Ring-3 Rust while adding zero
+lines of code to the 28,001-line
+privileged kernel.

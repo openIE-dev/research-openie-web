@@ -1,0 +1,45 @@
+{
+  "schema": "openie.tiktok_post_bundle.v2",
+  "study_id": "liquid-silicon",
+  "canonical_id": "blake3:tv:efdf0b663cb0431bbd72815e512ff0115851250778340f99b95d9fb4828e80e1",
+  "provenance_status": "Signed Provenance · Self-Checked",
+  "verification_url": "https://blog.openie.dev/verification/",
+  "glossary_url": "https://blog.openie.dev/glossary/",
+  "canonical_blog_url": "https://blog.openie.dev/posts/liquid-silicon/",
+  "canonical_paper_url": "https://research.openie.dev/papers/liquid-silicon/",
+  "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments",
+  "source_sheet_url": "https://research.openie.dev/sourcesheets/liquid-silicon/",
+  "license": "CC0-1.0",
+  "short_vertical_9x16": {
+    "video_uri": "/media/tv/tiktok/liquid-silicon-tiktok.mp4",
+    "poster_uri": "/media/tv/tiktok/liquid-silicon-tiktok.jpg",
+    "vtt_uri": "/media/tv/tiktok/liquid-silicon-tiktok.vtt",
+    "resolution": "1080x1920",
+    "fps": 60,
+    "duration_s": 37.33,
+    "safe_zone_verified": true,
+    "sha256": "31d68b9d07286bdebef1bf888d8feb247ad2134fbfc26b5230c17b73a3161108"
+  },
+  "caption_utf16_chars": 1070,
+  "caption": "Liquid Silicon: 4-Vendor GPU & Mill-Core - 46.29× 4-Vendor GPU Butterfly · 53.0× Mill-Core · 42.1× Thor INA238 Cut\n\n1) Four rival graphics chips from Apple, AMD, NVIDIA, and Qualcomm run one fused on-chip memory kernel and seal the exact same cryptographic digest at up to 46.29 times higher speed.\n2) Repeated workload patterns solidify live into compact lookup mill cores that run 53.0 times faster on Apple M3 Ultra and cut Jetson Thor circuit-board shunt energy 42.1 times.\n3) Pre-staging four likely next branches commits matching arrivals in 3.45 to 4.61 microseconds while bare-metal hypervisor domains revoke unused memory to all zeros.\n\nEnergy (Board Shunt & 4-Vendor GPU): Signed Provenance · Self-Checked (BLAKE3 75c803d6...). Jetson Thor TI INA238 DC shunt (measured_j) stays strictly orthogonal to M3 Ultra AMU, Zen 5 RAPL, and QCM6490 PMIC (reported_j).\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #hardware #silicon #systems #computerscience · Source sheet: https://research.openie.dev/sourcesheets/liquid-silicon/",
+  "api_v2_endpoint": "https://open.tiktokapis.com/v2/post/publish/video/init/",
+  "api_v2_status_endpoint": "https://open.tiktokapis.com/v2/post/publish/status/fetch/",
+  "api_v2_init_payload": {
+    "post_info": {
+      "title": "Liquid Silicon: 4-Vendor GPU & Mill-Core - 46.29× 4-Vendor GPU Butterfly · 53.0× Mill-Core · 42.1× Thor INA238 Cut\n\n1) Four rival graphics chips from Apple, AMD, NVIDIA, and Qualcomm run one fused on-chip memory kernel and seal the exact same cryptographic digest at up to 46.29 times higher speed.\n2) Repeated workload patterns solidify live into compact lookup mill cores that run 53.0 times faster on Apple M3 Ultra and cut Jetson Thor circuit-board shunt energy 42.1 times.\n3) Pre-staging four likely next branches commits matching arrivals in 3.45 to 4.61 microseconds while bare-metal hypervisor domains revoke unused memory to all zeros.\n\nEnergy (Board Shunt & 4-Vendor GPU): Signed Provenance · Self-Checked (BLAKE3 75c803d6...). Jetson Thor TI INA238 DC shunt (measured_j) stays strictly orthogonal to M3 Ultra AMU, Zen 5 RAPL, and QCM6490 PMIC (reported_j).\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #hardware #silicon #systems #computerscience · Source sheet: https://research.openie.dev/sourcesheets/liquid-silicon/",
+      "privacy_level": "PUBLIC_TO_EVERYONE",
+      "disable_duet": false,
+      "disable_comment": false,
+      "disable_stitch": false,
+      "video_cover_timestamp_ms": 1500,
+      "is_aigc": true
+    },
+    "source_info": {
+      "source": "PULL_FROM_URL",
+      "video_url": "https://research.openie.dev/media/tv/tiktok/liquid-silicon-tiktok.mp4"
+    }
+  },
+  "privacy_level": "PUBLIC_TO_EVERYONE",
+  "is_aigc": true,
+  "content_blake3": "e770e83ac82abe04a89fe9ff9416fc8d4fedc2d757de1d71a0ce8a25483ff053"
+}

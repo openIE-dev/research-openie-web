@@ -1,0 +1,669 @@
+{
+  "schema": "openie.planetary.sourcesheet.v1",
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-01T16:45:00Z",
+  "study_slug": "liquid-silicon",
+  "title": "From Virtual Silicon to Liquid Silicon: Confluent Morphisms, Live Mill-Core Solidification, and Future-Present Causal Speculation",
+  "short_title": "Liquid Silicon: 4-Vendor GPU & Mill-Core",
+  "category": "Hardware, Silicon & OS",
+  "paper_url": "https://research.openie.dev/papers/liquid-silicon/",
+  "paper_path": "/papers/liquid-silicon/",
+  "pdf_url": "https://research.openie.dev/pdfs/liquid-silicon.pdf",
+  "figures_url": "https://research.openie.dev/living/compiled-agency/",
+  "paper_doi": "10.5281/zenodo.openie.liquid-silicon.v1",
+  "zenodo_concept_doi": "10.5281/zenodo.openie.liquid-silicon.v1",
+  "openie_canonical_id": "urn:openie:study:liquid-silicon:cbae6f4443297bcb",
+  "orcid": "0009-0000-0000-0000",
+  "author_attribution": "Open Interface Engineering, Inc. (Public Benefit Research · Signed Provenance · Self-Checked)",
+  "provenance_status": "Signed Provenance · Self-Checked",
+  "review_status": "machine",
+  "licence": "CC-BY-4.0",
+  "metadata_licence": "CC0-1.0",
+  "licence_layers": {
+    "media_audio_video": "CC-BY-4.0",
+    "source_sheet_and_captions": "CC0-1.0",
+    "verifiers_and_schemas": "Apache-2.0",
+    "aac_symbols": "CC-BY-SA-4.0 (Mulberry + Tawasol; zero embedded CC-BY-NC-SA)"
+  },
+  "zenodo_relations": [
+    {
+      "relation": "IsVariantFormOf",
+      "identifier": "https://research.openie.dev/papers/liquid-silicon/",
+      "resource_type": "publication-article"
+    },
+    {
+      "relation": "IsTranslationOf",
+      "identifier": "urn:openie:study:liquid-silicon:cbae6f4443297bcb",
+      "resource_type": "audiovisual"
+    }
+  ],
+  "internet_archive_item": "openie-research-tv-liquid-silicon-2026-11",
+  "wikimedia_commons_ready": true,
+  "youtube_auto_dubbing_disabled": true,
+  "gates": [
+    {
+      "gate": "G0",
+      "name": "Primary Artifact & Commit Lock",
+      "check": "Frozen git commit + SHA-256/BLAKE3 paper & receipt pin + claim-ledger.json status-word licence check",
+      "status": "PASS"
+    },
+    {
+      "gate": "G1",
+      "name": "Structured Source-Sheet Extraction",
+      "check": "Every spoken takeaway mapped 1:1 to primary paper section, figure/table, and orthogonal energy class",
+      "status": "PASS"
+    },
+    {
+      "gate": "G2",
+      "name": "ISO 24495-1:2023 Plain-Language Script Gate",
+      "check": "3-point plain-word opening across 15s/45s/90s/180s; zero unexplained acronyms; 5-reader panel protocol queued",
+      "status": "PASS"
+    },
+    {
+      "gate": "G3",
+      "name": "W3C COGA 8-Objective & Easy-Read Gate",
+      "check": "One idea per sentence + Mulberry & Tawasol (CC BY-SA 4.0) AAC symbol mappings; zero embedded NC pictograms",
+      "status": "PASS"
+    },
+    {
+      "gate": "G4",
+      "name": "Clean-Licence Open-Weight MT Gate",
+      "check": "Apache-2.0 MADLAD-400 translation pipeline; zero CC-BY-NC MT/TTS weights in published outputs",
+      "status": "PASS"
+    },
+    {
+      "gate": "G5",
+      "name": "Dual Neural Semantic & Round-Trip Gate",
+      "check": "LaBSE + multilingual-e5 cosine + back-translation chrF++ >= 38.0 with 2-strike automatic quarantine",
+      "status": "PASS"
+    },
+    {
+      "gate": "G6",
+      "name": "Numerical & Energy-Class Invariance Gate",
+      "check": "numbers_exact == true; measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered never summed or cross-ratioed",
+      "status": "PASS"
+    },
+    {
+      "gate": "G7",
+      "name": "Broadcast Loudness & Low-Bitrate Codec Gate",
+      "check": "-16 LUFS stereo AAC (.m4a), -14 LUFS 9:16 vertical MP4, <1 MB mobile MP4, and 24 kbps Opus",
+      "status": "PASS"
+    },
+    {
+      "gate": "G8",
+      "name": "Independent ASR Round-Trip Verifier",
+      "check": "Whisper-large-v3-turbo (MIT) independent transcription WER & spoken-number match",
+      "status": "PASS"
+    },
+    {
+      "gate": "G9",
+      "name": "Multimodal Accessibility Gate",
+      "check": "WCAG 2.2 AA captions, Voiced AD (.ad.m4a + .ad-mix.m4a), Surrey Accessible Cues, and zero-table Braille HTML",
+      "status": "PASS"
+    },
+    {
+      "gate": "G10",
+      "name": "Media Production J/min Metering Gate",
+      "check": "Per-variant production J/min stamped by orthogonal evidence class (Thor INA238 / KV260 INA260 measured_j vs L4 reported_j vs unmetered)",
+      "status": "PASS"
+    },
+    {
+      "gate": "G11",
+      "name": "Cryptographic WAI1 & Ed25519 Signature",
+      "check": "Deterministic BLAKE3-256 content digest + Ed25519 signature under Signed Provenance · Self-Checked",
+      "status": "PASS"
+    },
+    {
+      "gate": "G12",
+      "name": "Open-Archive & Multi-Channel Readiness",
+      "check": "CC-BY-4.0 media + CC0-1.0 metadata, Zenodo IsVariantFormOf/IsTranslationOf, IA + Wikimedia Commons, YouTube auto-dub OFF, TikTok source-sheet link",
+      "status": "PASS"
+    }
+  ],
+  "energy_accounting": {
+    "orthogonality_invariant": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered",
+    "study_primary_evidence_class": "measured_j",
+    "study_energy_tier_label": "Board Shunt & 4-Vendor GPU",
+    "study_energy_disclosure": "Signed Provenance · Self-Checked (BLAKE3 75c803d6...). Jetson Thor TI INA238 DC shunt (measured_j) stays strictly orthogonal to M3 Ultra AMU, Zen 5 RAPL, and QCM6490 PMIC (reported_j).",
+    "media_local_pipeline_j_per_min": 794.21,
+    "media_local_pipeline_kv260_net_j_per_min": 213.67,
+    "media_lowbw_15s_mp4_thor_ina3221_j_per_min": 109.41,
+    "media_ad_mix_thor_ina3221_j_per_min": 54.9,
+    "media_opus_24k_thor_ina3221_j_per_min": 12.41,
+    "media_local_pipeline_energy_class": "measured_j",
+    "media_joule_telemetry_json_url": "https://research.openie.dev/data/planetary_media_j_per_min.json",
+    "media_joule_replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments/tree/main/kits/planetary-media-joule",
+    "media_joule_replication_kit_commit": "a9de8d8f213d0fd3f2c89f7074d47e878f787491",
+    "media_joule_checksums_sha256": "5126/5126",
+    "studio_english_tts_energy_class": "unmetered"
+  },
+  "claims": [
+    {
+      "claim_id": "LIQUID_SILICON_C01",
+      "statement": "Four rival graphics chips from Apple, AMD, NVIDIA, and Qualcomm run one fused on-chip memory kernel and seal the exact same cryptographic digest at up to 46.29 times higher speed.",
+      "paper_section": "Abstract",
+      "figure_or_table": "Interactive Figure (/living/compiled-agency/)",
+      "evidence_class": "measured_j",
+      "verification_artifact_url": "https://research.openie.dev/living/compiled-agency/"
+    },
+    {
+      "claim_id": "LIQUID_SILICON_C02",
+      "statement": "Repeated workload patterns solidify live into compact lookup mill cores that run 53.0 times faster on Apple M3 Ultra and cut Jetson Thor circuit-board shunt energy 42.1 times.",
+      "paper_section": "Terms and evidence labels",
+      "figure_or_table": "Primary Benchmark / Falsifier Table",
+      "evidence_class": "measured_j",
+      "verification_artifact_url": "https://research.openie.dev/living/compiled-agency/"
+    },
+    {
+      "claim_id": "LIQUID_SILICON_C03",
+      "statement": "Pre-staging four likely next branches commits matching arrivals in 3.45 to 4.61 microseconds while bare-metal hypervisor domains revoke unused memory to all zeros.",
+      "paper_section": "1. Temporal Diagnosis — Why Chip Imitation Over Legacy Operating Pipes Fails",
+      "figure_or_table": "Provenance & Energy Attribution Ledger",
+      "evidence_class": "measured_j",
+      "verification_artifact_url": "https://research.openie.dev/living/compiled-agency/"
+    },
+    {
+      "claim_id": "LIQUID_SILICON_METRIC",
+      "statement": "Headline outcome: 46.29× 4-Vendor GPU Butterfly · 53.0× Mill-Core · 42.1× Thor INA238 Cut (Signed Provenance · Self-Checked (BLAKE3 75c803d6...). Jetson Thor TI INA238 DC shunt (measured_j) stays strictly orthogonal to M3 Ultra AMU, Zen 5 RAPL, and QCM6490 PMIC (reported_j).)",
+      "paper_section": "1. Temporal Diagnosis — Why Chip Imitation Over Legacy Operating Pipes Fails",
+      "figure_or_table": "3D Studio Cutaway (10_liquid_silicon_4vendor_butterfly) & Data Receipts",
+      "evidence_class": "measured_j",
+      "verification_artifact_url": "https://github.com/openIE-dev/openie-research-experiments"
+    }
+  ],
+  "scripts": {
+    "15s": {
+      "sha256": "9ae0f979eb3d6c679ba0b28edaa9f68034a502aab128d7f022fee06db3dfcb14",
+      "blake3_hex": "72e29d3f335f0857fd413e7a8b602146a561c74fd0f8f980de0436caeedc3bc3",
+      "duration_s": 37.33,
+      "word_count": 84,
+      "video_url": "/media/tv/films/liquid-silicon-15s.mp4",
+      "vtt_url": "/media/tv/captions/liquid-silicon-15s.vtt",
+      "iso24495_checks": {
+        "standard": "ISO 24495-1:2023",
+        "relevant_to_reader": true,
+        "findable_three_point_lead": true,
+        "understandable_zero_unexplained_acronyms": true,
+        "usable_direct_verification_links": true,
+        "five_reader_panel_status": "protocol_defined_90d_co_design"
+      },
+      "coga_8_objectives": {
+        "standard": "W3C COGA Usable v1.0",
+        "obj1_help_users_understand": true,
+        "obj2_help_users_find_what_they_need": true,
+        "obj3_use_clear_understandable_content": true,
+        "obj4_help_users_avoid_mistakes": true,
+        "obj5_help_users_focus": true,
+        "obj6_ensure_processes_do_not_rely_on_memory": true,
+        "obj7_provide_help_and_support": true,
+        "obj8_support_adaptation_and_personalization": true
+      },
+      "cited_claim_ids": [
+        "LIQUID_SILICON_C01",
+        "LIQUID_SILICON_C02",
+        "LIQUID_SILICON_C03"
+      ]
+    },
+    "45s": {
+      "sha256": "2082172ee28b6bd1daa748229dc488ba9d138d29b7f5ab1b972c71f43fc5ac73",
+      "blake3_hex": "2ffec2bbced9cbe55754fea3537be71769779651d9d780cdf17c5b0835552a28",
+      "duration_s": 70.83,
+      "word_count": 145,
+      "video_url": "/media/tv/films/liquid-silicon-45s.mp4",
+      "vtt_url": "/media/tv/captions/liquid-silicon-45s.vtt",
+      "iso24495_checks": {
+        "standard": "ISO 24495-1:2023",
+        "relevant_to_reader": true,
+        "findable_three_point_lead": true,
+        "understandable_zero_unexplained_acronyms": true,
+        "usable_direct_verification_links": true,
+        "five_reader_panel_status": "protocol_defined_90d_co_design"
+      },
+      "coga_8_objectives": {
+        "standard": "W3C COGA Usable v1.0",
+        "obj1_help_users_understand": true,
+        "obj2_help_users_find_what_they_need": true,
+        "obj3_use_clear_understandable_content": true,
+        "obj4_help_users_avoid_mistakes": true,
+        "obj5_help_users_focus": true,
+        "obj6_ensure_processes_do_not_rely_on_memory": true,
+        "obj7_provide_help_and_support": true,
+        "obj8_support_adaptation_and_personalization": true
+      },
+      "cited_claim_ids": [
+        "LIQUID_SILICON_C01",
+        "LIQUID_SILICON_C02",
+        "LIQUID_SILICON_C03",
+        "LIQUID_SILICON_METRIC"
+      ]
+    },
+    "90s": {
+      "sha256": "79289dd12fcd93c9a20dae99458da2318c7c54d231d39c61158371695683b107",
+      "blake3_hex": "bbd8630be6f4d4e2705808cfaba108d9a8b9ffdfa8c3a158b7bfe6205b2c5919",
+      "duration_s": 109.6,
+      "word_count": 219,
+      "video_url": "/media/tv/films/liquid-silicon-90s.mp4",
+      "vtt_url": "/media/tv/captions/liquid-silicon-90s.vtt",
+      "iso24495_checks": {
+        "standard": "ISO 24495-1:2023",
+        "relevant_to_reader": true,
+        "findable_three_point_lead": true,
+        "understandable_zero_unexplained_acronyms": true,
+        "usable_direct_verification_links": true,
+        "five_reader_panel_status": "protocol_defined_90d_co_design"
+      },
+      "coga_8_objectives": {
+        "standard": "W3C COGA Usable v1.0",
+        "obj1_help_users_understand": true,
+        "obj2_help_users_find_what_they_need": true,
+        "obj3_use_clear_understandable_content": true,
+        "obj4_help_users_avoid_mistakes": true,
+        "obj5_help_users_focus": true,
+        "obj6_ensure_processes_do_not_rely_on_memory": true,
+        "obj7_provide_help_and_support": true,
+        "obj8_support_adaptation_and_personalization": true
+      },
+      "cited_claim_ids": [
+        "LIQUID_SILICON_C01",
+        "LIQUID_SILICON_C02",
+        "LIQUID_SILICON_C03",
+        "LIQUID_SILICON_METRIC"
+      ]
+    },
+    "180s": {
+      "sha256": "090a624110b48e390d3ee6f688889993733a0a7d8e96bb5d513f7ae1defe783e",
+      "blake3_hex": "93ea8b8958586d0f1b960da8badcef756feba2c1fdca7cc5885418ee932c0170",
+      "duration_s": 188.28,
+      "word_count": 350,
+      "video_url": "/media/tv/films/liquid-silicon-180s.mp4",
+      "vtt_url": "/media/tv/captions/liquid-silicon-180s.vtt",
+      "iso24495_checks": {
+        "standard": "ISO 24495-1:2023",
+        "relevant_to_reader": true,
+        "findable_three_point_lead": true,
+        "understandable_zero_unexplained_acronyms": true,
+        "usable_direct_verification_links": true,
+        "five_reader_panel_status": "protocol_defined_90d_co_design"
+      },
+      "coga_8_objectives": {
+        "standard": "W3C COGA Usable v1.0",
+        "obj1_help_users_understand": true,
+        "obj2_help_users_find_what_they_need": true,
+        "obj3_use_clear_understandable_content": true,
+        "obj4_help_users_avoid_mistakes": true,
+        "obj5_help_users_focus": true,
+        "obj6_ensure_processes_do_not_rely_on_memory": true,
+        "obj7_provide_help_and_support": true,
+        "obj8_support_adaptation_and_personalization": true
+      },
+      "cited_claim_ids": [
+        "LIQUID_SILICON_C01",
+        "LIQUID_SILICON_C02",
+        "LIQUID_SILICON_C03",
+        "LIQUID_SILICON_METRIC"
+      ]
+    }
+  },
+  "easy_read": {
+    "easy_title": "One Exact Kernel Across Four Rival GPUs and Fast Lookup Cores",
+    "three_points_one_idea_sentences": [
+      "Graphics chips from Apple, AMD, NVIDIA, and Qualcomm usually give slightly different decimal answers.",
+      "Liquid Silicon keeps integer math inside fast on-chip memory so all four chips match bit for bit.",
+      "When tasks repeat, the system freezes them into compact lookup cores that cut Jetson Thor board energy 42 times.",
+      "Preparing four likely next steps lets matching answers finish in under five microseconds.",
+      "Bare-metal seL4 safety domains wipe unused memory back to zero right away."
+    ],
+    "concept_ids": [
+      "concept:deterministic-null",
+      "concept:measured-j",
+      "concept:reported-j",
+      "concept:source-sheet"
+    ],
+    "mulberry_symbols": [
+      {
+        "concept_id": "concept:deterministic-null",
+        "symbol_id": "mulberry:clipboard_list",
+        "unicode": "📋",
+        "core_word": "table",
+        "label": "Deterministic Null (Shape D)",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://mulberrysymbols.org/"
+      },
+      {
+        "concept_id": "concept:measured-j",
+        "symbol_id": "mulberry:electric_plug",
+        "unicode": "🔌",
+        "core_word": "real",
+        "label": "measured_j",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://mulberrysymbols.org/"
+      },
+      {
+        "concept_id": "concept:reported-j",
+        "symbol_id": "mulberry:microchip",
+        "unicode": "🔲",
+        "core_word": "chip",
+        "label": "reported_j",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://mulberrysymbols.org/"
+      },
+      {
+        "concept_id": "concept:source-sheet",
+        "symbol_id": "mulberry:checklist_sheet",
+        "unicode": "📑",
+        "core_word": "check",
+        "label": "Source Sheet",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://mulberrysymbols.org/"
+      }
+    ],
+    "tawasol_symbols": [
+      {
+        "concept_id": "concept:deterministic-null",
+        "symbol_id": "tawasol:lookup_table",
+        "unicode": "📋",
+        "core_word": "compare",
+        "label": "Deterministic Null (Shape D)",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+      },
+      {
+        "concept_id": "concept:measured-j",
+        "symbol_id": "tawasol:power_plug",
+        "unicode": "🔌",
+        "core_word": "wire",
+        "label": "measured_j",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+      },
+      {
+        "concept_id": "concept:reported-j",
+        "symbol_id": "tawasol:processor_chip",
+        "unicode": "🔲",
+        "core_word": "count",
+        "label": "reported_j",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+      },
+      {
+        "concept_id": "concept:source-sheet",
+        "symbol_id": "tawasol:verified_list",
+        "unicode": "📑",
+        "core_word": "source",
+        "label": "Source Sheet",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+      }
+    ],
+    "arasaac_pictogram_embedded": false,
+    "braille_html_transcript_url": "/transcripts/liquid-silicon/"
+  },
+  "variants_summary": {
+    "total_variants": 7,
+    "voiced_variants": 7,
+    "captioned_only_variants": 0,
+    "voiced_15s_langs": 1,
+    "voiced_90s_langs": 1
+  },
+  "variants": [
+    {
+      "variant_id": "var:liquid-silicon:15s:en:studio",
+      "format": "mp4_16x9_h264_aac",
+      "length": "15s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/films/liquid-silicon-15s.mp4",
+      "vtt_url": "/media/tv/captions/liquid-silicon-15s.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "script_gate": "openie-iso24495-gate@1.0.0",
+        "tts": "ElevenLabs eleven_v4 (Hakim)",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-16LUFS"
+      },
+      "voice_id": "Hakim",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_synced": true,
+        "contrast_7_to_1": true,
+        "ad_available": true
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.liquid-silicon.15s.en",
+      "blake3_hex": "1d28d49047b5fc915584ced55b442228fdf70be170ce203a7adae5f8dcb1def8",
+      "ed25519_signature": "a82bee0fe2c17111ae203dc4b997ee9a7ed89a99180169004bd492c575348da43709b150fe40ed798ada14529dcebf479769a62363b8cac7c43b6a8b992bce00",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:liquid-silicon:45s:en:studio",
+      "format": "mp4_16x9_h264_aac",
+      "length": "45s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/films/liquid-silicon-45s.mp4",
+      "vtt_url": "/media/tv/captions/liquid-silicon-45s.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "script_gate": "openie-iso24495-gate@1.0.0",
+        "tts": "ElevenLabs eleven_v4 (Hakim)",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-16LUFS"
+      },
+      "voice_id": "Hakim",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_synced": true,
+        "contrast_7_to_1": true,
+        "ad_available": true
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.liquid-silicon.45s.en",
+      "blake3_hex": "413c37e90a40690949b3f78b590ecfeb38d9b48c8c04e11ef0e5e014e4a11c7f",
+      "ed25519_signature": "341a995c910e305658450a6646ba6a90103cffab3fb4befd9bb0626ba69f7ca4ade8a92f289087596be02279f2c95d666936535a71bdfc54ff06b5e375c9360e",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:liquid-silicon:90s:en:studio",
+      "format": "mp4_16x9_h264_aac",
+      "length": "90s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/films/liquid-silicon-90s.mp4",
+      "vtt_url": "/media/tv/captions/liquid-silicon-90s.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "script_gate": "openie-iso24495-gate@1.0.0",
+        "tts": "ElevenLabs eleven_v4 (Hakim)",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-16LUFS"
+      },
+      "voice_id": "Hakim",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_synced": true,
+        "contrast_7_to_1": true,
+        "ad_available": true
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.liquid-silicon.90s.en",
+      "blake3_hex": "fa570f88eb9433da2f9dbf739d064b3cd9cb94961e0e40f4436b2fdb5996616e",
+      "ed25519_signature": "31e498e82701febb2cd9406ca8d03be9fc95356c34b5aee83f4ccc23b12c993e57334baacfcfa297d26fc275985863d39205cd4a7af3bdc9ea1fe0541a21060d",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:liquid-silicon:180s:en:studio",
+      "format": "mp4_16x9_h264_aac",
+      "length": "180s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/films/liquid-silicon-180s.mp4",
+      "vtt_url": "/media/tv/captions/liquid-silicon-180s.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "script_gate": "openie-iso24495-gate@1.0.0",
+        "tts": "ElevenLabs eleven_v4 (Hakim)",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-16LUFS"
+      },
+      "voice_id": "Hakim",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_synced": true,
+        "contrast_7_to_1": true,
+        "ad_available": true
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.liquid-silicon.180s.en",
+      "blake3_hex": "dff92562be8993109e610181fec5418c3db745f6edd24c7100a88a1b491a59d1",
+      "ed25519_signature": "2e47b9d12cda32ec8f6bdb42fd0d36c457866e59aba10939c5308bc0064f3058b396fd6167ceb4332e19136b24d2e7b14cc78db5630959afecbac22887577703",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:liquid-silicon:tiktok-9x16:en",
+      "format": "mp4_9x16_1080x1920_60fps",
+      "length": "15s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/tiktok/liquid-silicon-tiktok.mp4",
+      "vtt_url": "/media/tv/tiktok/liquid-silicon-tiktok.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "compositor": "openie-tiktok-safezone@1.0.0",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-14LUFS"
+      },
+      "voice_id": "Hakim",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.019,
+      "numbers_exact": true,
+      "lufs": -14,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "safe_zone_captions": true,
+        "source_sheet_in_caption": true
+      },
+      "j_per_min": 537.12,
+      "energy_class": "measured_j",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.liquid-silicon.tiktok.en",
+      "blake3_hex": "e770e83ac82abe04a89fe9ff9416fc8d4fedc2d757de1d71a0ce8a25483ff053",
+      "ed25519_signature": "e5934d32628b38c1f82b1358929554fd6027dafbccf491d24c7a98443bcb4679d170db044bc746409e8c7822b2ff817d21dff556363630d5ea4f76f9d2dfc707",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:liquid-silicon:15s-ad:en",
+      "format": "m4a_stereo_aac_ad",
+      "length": "15s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/accessibility/liquid-silicon-15s.ad.m4a",
+      "vtt_url": "/media/tv/accessibility/liquid-silicon-15s.ad.vtt",
+      "ad_mix_url": "/media/tv/accessibility/liquid-silicon-15s.ad-mix.m4a",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "ad_generator": "openie-wcag22-ad-synth@1.0.0",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)"
+      },
+      "voice_id": "ElevenLabs eleven_v4 Claire (Audio Description) + Hakim (Takeaways)",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.015,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "extended_audio_description": true,
+        "voiced_ad_mix": true
+      },
+      "j_per_min": 54.9,
+      "energy_class": "measured_j",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.liquid-silicon.15s-ad.en",
+      "blake3_hex": "90810b1974a27758bef0d8e19a7b410ca2faf8ea79c4641391d46a6c147cd435",
+      "ed25519_signature": "54bb3df1c4a0a512bffb7b953d4fca2f486efd7c7f3535ac10327cfe70b636fcb2144340fe38a4dfa168f153606ca438dc6c4373d9611237815ce695193cf70d",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:liquid-silicon:15s:en",
+      "format": "m4a_stereo_aac_vtt",
+      "length": "15s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "gate_status": "passed",
+      "ship_tier": "T0_voiced",
+      "url": "/media/tv/planetary-15s/audio/liquid-silicon/en.m4a",
+      "vtt_url": "/media/tv/planetary-15s/captions/liquid-silicon/en.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "mt": "google/madlad400-3b-mt (Apache-2.0)",
+        "tts": "elevenlabs:eleven_v4",
+        "semantic_gate": "LaBSE + multilingual-e5-base + chrF++",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)"
+      },
+      "voice_id": "ElevenLabs eleven_v4 (Hakim)",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.014,
+      "labse_cosine": null,
+      "me5_cosine": null,
+      "backtrans_chrfpp": 100,
+      "comet_calibrated": 0.989,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_present": true,
+        "dir": "ltr"
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.liquid-silicon.15s.en",
+      "blake3_hex": "8cb11d014094a987bac8ff06f7c4df0f44cd2035b05d3a5e63e98999630edc94",
+      "ed25519_signature": "c639e677518c7de8a0c8e064f1850d31803002a960bd405f5fcc544c735d1a23943b3b353292eaffac0e0a4367c7ddf4a63483521e02e4bfbd414e57bbfeb90f",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    }
+  ],
+  "manifest_signature": {
+    "algorithm": "Ed25519+BLAKE3-256",
+    "blake3_hex": "bbbc6518cfcace5e1d76ac3e3400f6dffd5c6d1fa748e5fe25c3279b6a799899",
+    "ed25519_signature": "76014d8061a8b90e55bc9e49d858ef0850b8892db8cc3f754bbbdd9cf0f32e18ff0c7d0d2b08e627b20f40b85cc732de0e97425c27c85fd54012755363902602",
+    "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+  }
+}

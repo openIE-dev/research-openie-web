@@ -1,15 +1,15 @@
 {
   "title": "OpenIE Research TV Catalog",
-  "version": "3.4.0",
-  "study_count": 32,
-  "film_count": 128,
+  "version": "3.5.0",
+  "study_count": 38,
+  "film_count": 152,
   "tiers": [
     "15s",
     "45s",
     "90s",
     "180s"
   ],
-  "tts_model": "ElevenLabs eleven_v4 (24-Presenter Global Studio Ensemble across 32 Studies; edge-tts neural fallback)",
+  "tts_model": "ElevenLabs eleven_v4 (26-Presenter Global Studio Ensemble across 38 Studies; edge-tts neural fallback)",
   "categories": [
     "Foundations & Thermodynamics",
     "Reality Code Engine",
@@ -245,7 +245,7 @@
             },
             {
               "start": 89.204,
-              "end": 97.0,
+              "end": 97,
               "text": "1,444-byte bare-metal microcontroller—halting on single-weight tamper alongside 1,315 Planetary Digital Well lowering recipes."
             },
             {
@@ -408,6 +408,2213 @@
               "start": 211.656,
               "end": 217.965,
               "text": "replicated by an outside lab, with full hardware scripts published so any bench can test and falsify every number."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "liquid-silicon",
+      "title": "From Virtual Silicon to Liquid Silicon: Confluent Morphisms, Live Mill-Core Solidification, and Future-Present Causal Speculation",
+      "short_title": "Liquid Silicon: 4-Vendor GPU & Mill-Core",
+      "category": "Hardware, Silicon & OS",
+      "paper_url": "/papers/liquid-silicon/",
+      "pdf_url": "/pdfs/liquid-silicon.pdf",
+      "figures_url": "/living/compiled-agency/",
+      "about_url": "/about/liquid-silicon/",
+      "tutorial_lab_id": "lab-13-compiled-agency",
+      "narrator_name": "Hakim",
+      "narrator_profile": "Confident Narrator · Middle Eastern English",
+      "plain_bullets": [
+        "Four rival graphics chips from Apple, AMD, NVIDIA, and Qualcomm run one fused on-chip memory kernel and seal the exact same cryptographic digest at up to 46.29 times higher speed.",
+        "Repeated workload patterns solidify live into compact lookup mill cores that run 53.0 times faster on Apple M3 Ultra and cut Jetson Thor circuit-board shunt energy 42.1 times.",
+        "Pre-staging four likely next branches commits matching arrivals in 3.45 to 4.61 microseconds while bare-metal hypervisor domains revoke unused memory to all zeros."
+      ],
+      "headline_metric": "46.29× 4-Vendor GPU Butterfly · 53.0× Mill-Core · 42.1× Thor INA238 Cut",
+      "epistemic_tags": [
+        "T",
+        "E",
+        "M"
+      ],
+      "energy_tier": "Board Shunt & 4-Vendor GPU",
+      "energy_disclosure": "Signed Provenance · Self-Checked (BLAKE3 75c803d6...). Jetson Thor TI INA238 DC shunt (measured_j) stays strictly orthogonal to M3 Ultra AMU, Zen 5 RAPL, and QCM6490 PMIC (reported_j).",
+      "cutaway_3d": "10_liquid_silicon_4vendor_butterfly",
+      "poster_url": "/media/tv/posters/liquid-silicon-poster.jpg",
+      "tiers": {
+        "15s": {
+          "video_url": "/media/tv/films/liquid-silicon-15s.mp4",
+          "vtt_url": "/media/tv/captions/liquid-silicon-15s.vtt",
+          "duration_s": 37.33,
+          "bytes": 4467542,
+          "sha256": "987b02e7fd3724b62697399343ec98911c02af02f6cf281fa261d56f0272b22b",
+          "blake3": "1d28d49047b5fc915584ced55b442228fdf70be170ce203a7adae5f8dcb1def8",
+          "hook": "Three plain-language takeaways on Liquid Silicon: four-vendor GPU bit-identity at 46.29x speedup, 53.0x live Mill-Core solidification, and 3.45-microsecond causal commit.",
+          "transcript": "First, four rival graphics chips from Apple, AMD, NVIDIA, and Qualcomm run one fused on-chip memory kernel and seal the exact same cryptographic digest at up to 46.29 times higher speed. Second, repeated workload patterns solidify live into compact lookup mill cores that run 53.0 times faster on Apple M3 Ultra and cut Jetson Thor circuit-board shunt energy 42.1 times. Third, pre-staging four likely next branches commits matching arrivals in 3.45 to 4.61 microseconds while bare-metal hypervisor domains revoke unused memory to all zeros.",
+          "cues": [
+            {
+              "start": 0.24,
+              "end": 6.368,
+              "text": "First, four rival graphics chips from Apple, AMD, NVIDIA, and Qualcomm run one fused on-chip"
+            },
+            {
+              "start": 6.368,
+              "end": 12.563,
+              "text": "memory kernel and seal the exact same cryptographic digest at up to 46.29 times higher speed."
+            },
+            {
+              "start": 12.903,
+              "end": 19.283,
+              "text": "Second, repeated workload patterns solidify live into compact lookup mill cores that run 53.0"
+            },
+            {
+              "start": 19.283,
+              "end": 25.39,
+              "text": "times faster on Apple M3 Ultra and cut Jetson Thor circuit-board shunt energy 42.1 times."
+            },
+            {
+              "start": 25.73,
+              "end": 31.075,
+              "text": "Third, pre-staging four likely next branches commits matching arrivals in 3.45 to"
+            },
+            {
+              "start": 31.075,
+              "end": 36.883,
+              "text": "4.61 microseconds while bare-metal hypervisor domains revoke unused memory to all zeros."
+            }
+          ]
+        },
+        "45s": {
+          "video_url": "/media/tv/films/liquid-silicon-45s.mp4",
+          "vtt_url": "/media/tv/captions/liquid-silicon-45s.vtt",
+          "duration_s": 70.83,
+          "bytes": 6529601,
+          "sha256": "36509e76a0a29c2be48eddb2a2e6e6de5a9e7f1d914230508558ea6ab1494b20",
+          "blake3": "413c37e90a40690949b3f78b590ecfeb38d9b48c8c04e11ef0e5e014e4a11c7f",
+          "hook": "How Liquid Silicon fuses T-MAC and nine Pythagorean butterfly layers inside GPU SRAM across Apple, AMD, NVIDIA, and Qualcomm while cutting Jetson Thor shunt energy 42.1x.",
+          "transcript": "First, four rival graphics chips from Apple, AMD, NVIDIA, and Qualcomm run one fused on-chip memory kernel and seal the exact same cryptographic digest at up to 46.29 times higher speed. Second, repeated workload patterns solidify live into compact lookup mill cores that run 53.0 times faster on Apple M3 Ultra and cut Jetson Thor circuit-board shunt energy 42.1 times. Third, pre-staging four likely next branches commits matching arrivals in 3.45 to 4.61 microseconds while bare-metal hypervisor domains revoke unused memory to all zeros. Instead of locking models inside one vendor's floating-point stack, Liquid Silicon executes exact integer Givens rotations inside on-chip workgroup memory and solidifies recurring traffic into zero-copy lookup cores. Across 64-vector batches, Radeon 8060S reaches 46.29 times GPU speedup, Apple, AMD, NVIDIA, and Qualcomm all seal BLAKE3 75c803d6, and Jetson Thor TI INA238 shunt energy drops 42.1 times under Signed Provenance, Self-Checked.",
+          "cues": [
+            {
+              "start": 0.3,
+              "end": 6.428,
+              "text": "First, four rival graphics chips from Apple, AMD, NVIDIA, and Qualcomm run one fused on-chip"
+            },
+            {
+              "start": 6.428,
+              "end": 12.623,
+              "text": "memory kernel and seal the exact same cryptographic digest at up to 46.29 times higher speed."
+            },
+            {
+              "start": 13.043,
+              "end": 19.423,
+              "text": "Second, repeated workload patterns solidify live into compact lookup mill cores that run 53.0"
+            },
+            {
+              "start": 19.423,
+              "end": 25.53,
+              "text": "times faster on Apple M3 Ultra and cut Jetson Thor circuit-board shunt energy 42.1 times."
+            },
+            {
+              "start": 25.95,
+              "end": 31.295,
+              "text": "Third, pre-staging four likely next branches commits matching arrivals in 3.45 to"
+            },
+            {
+              "start": 31.295,
+              "end": 37.103,
+              "text": "4.61 microseconds while bare-metal hypervisor domains revoke unused memory to all zeros."
+            },
+            {
+              "start": 37.523,
+              "end": 41.286,
+              "text": "Instead of locking models inside one vendor's floating-point stack,"
+            },
+            {
+              "start": 41.286,
+              "end": 49.598,
+              "text": "Liquid Silicon executes exact integer Givens rotations inside on-chip workgroup memory and solidifies recurring traffic into zero-copy lookup cores."
+            },
+            {
+              "start": 50.018,
+              "end": 57.088,
+              "text": "Across 64-vector batches, Radeon 8060S reaches 46.29 times GPU speedup, Apple,"
+            },
+            {
+              "start": 57.088,
+              "end": 63.161,
+              "text": "AMD, NVIDIA, and Qualcomm all seal BLAKE3 75c803d6, and Jetson Thor"
+            },
+            {
+              "start": 63.161,
+              "end": 70.23,
+              "text": "TI INA238 shunt energy drops 42.1 times under Signed Provenance, Self-Checked."
+            }
+          ]
+        },
+        "90s": {
+          "video_url": "/media/tv/films/liquid-silicon-90s.mp4",
+          "vtt_url": "/media/tv/captions/liquid-silicon-90s.vtt",
+          "duration_s": 109.6,
+          "bytes": 8996088,
+          "sha256": "17ac4128bc012c7dd423c290b44c6aca45b4fae6ec461cbd0ef9d32e6ad0f5ed",
+          "blake3": "fa570f88eb9433da2f9dbf739d064b3cd9cb94961e0e40f4436b2fdb5996616e",
+          "hook": "Full briefing on Study #33: 4-vendor WGSL T-MAC + 9-layer Pythagorean butterfly (BLAKE3 75c803d6...), 53.0x Mill-Core solidification, 3.45-4.61 us K=4 commit, and bare-metal seL4 + Cortex-M55.",
+          "transcript": "First, four rival graphics chips from Apple, AMD, NVIDIA, and Qualcomm run one fused on-chip memory kernel and seal the exact same cryptographic digest at up to 46.29 times higher speed. Second, repeated workload patterns solidify live into compact lookup mill cores that run 53.0 times faster on Apple M3 Ultra and cut Jetson Thor circuit-board shunt energy 42.1 times. Third, pre-staging four likely next branches commits matching arrivals in 3.45 to 4.61 microseconds while bare-metal hypervisor domains revoke unused memory to all zeros. Standard GPU inference bounces activations to off-chip high-bandwidth memory between layers and accumulates vendor-specific floating-point drift across Metal and Vulkan drivers. Our WGSL megakernel fuses a 512-by-512 ternary lookup projection with nine Pythagorean butterfly layers entirely inside workgroup SRAM, streaming zero-copy state peer-to-peer with barrier-free semilattice merges. Choice-free Lean 4.36 theorems check that eight canonical Pythagorean triples preserve exact quadratic norm over integers and cut 4,096-wide dense operations more than 227 times. In simultaneous four-vendor cluster quorum, Apple Metal, AMD RADV, NVIDIA Blackwell Vulkan, and Qualcomm Adreno Turnip all seal BLAKE3 75c803d6, while bare-metal seL4 Microkit 2.1 and Cortex-M55 match bit-for-bit. Cold unseen workloads still pay full distillation cost before Mill-Core mounting, and Jetson Thor TI INA238 measured joules remain strictly separated from M3 Ultra, Zen 5, and QCM6490 reported counters under Signed Provenance, Self-Checked.",
+          "cues": [
+            {
+              "start": 0.3,
+              "end": 6.428,
+              "text": "First, four rival graphics chips from Apple, AMD, NVIDIA, and Qualcomm run one fused on-chip"
+            },
+            {
+              "start": 6.428,
+              "end": 12.623,
+              "text": "memory kernel and seal the exact same cryptographic digest at up to 46.29 times higher speed."
+            },
+            {
+              "start": 13.043,
+              "end": 19.423,
+              "text": "Second, repeated workload patterns solidify live into compact lookup mill cores that run 53.0"
+            },
+            {
+              "start": 19.423,
+              "end": 25.53,
+              "text": "times faster on Apple M3 Ultra and cut Jetson Thor circuit-board shunt energy 42.1 times."
+            },
+            {
+              "start": 25.95,
+              "end": 31.295,
+              "text": "Third, pre-staging four likely next branches commits matching arrivals in 3.45 to"
+            },
+            {
+              "start": 31.295,
+              "end": 37.103,
+              "text": "4.61 microseconds while bare-metal hypervisor domains revoke unused memory to all zeros."
+            },
+            {
+              "start": 37.523,
+              "end": 42.089,
+              "text": "Standard GPU inference bounces activations to off-chip high-bandwidth memory between"
+            },
+            {
+              "start": 42.089,
+              "end": 47.091,
+              "text": "layers and accumulates vendor-specific floating-point drift across Metal and Vulkan drivers."
+            },
+            {
+              "start": 47.511,
+              "end": 56.853,
+              "text": "Our WGSL megakernel fuses a 512-by-512 ternary lookup projection with nine Pythagorean butterfly layers entirely inside workgroup SRAM,"
+            },
+            {
+              "start": 56.853,
+              "end": 62.112,
+              "text": "streaming zero-copy state peer-to-peer with barrier-free semilattice merges."
+            },
+            {
+              "start": 62.532,
+              "end": 69.06,
+              "text": "Choice-free Lean 4.36 theorems check that eight canonical Pythagorean triples preserve exact"
+            },
+            {
+              "start": 69.06,
+              "end": 75.091,
+              "text": "quadratic norm over integers and cut 4,096-wide dense operations more than 227 times."
+            },
+            {
+              "start": 75.511,
+              "end": 82.722,
+              "text": "In simultaneous four-vendor cluster quorum, Apple Metal, AMD RADV, NVIDIA Blackwell Vulkan,"
+            },
+            {
+              "start": 82.722,
+              "end": 92.31,
+              "text": "and Qualcomm Adreno Turnip all seal BLAKE3 75c803d6, while bare-metal seL4 Microkit 2.1 and Cortex-M55 match bit-for-bit."
+            },
+            {
+              "start": 92.73,
+              "end": 98.265,
+              "text": "Cold unseen workloads still pay full distillation cost before Mill-Core mounting,"
+            },
+            {
+              "start": 98.265,
+              "end": 103.184,
+              "text": "and Jetson Thor TI INA238 measured joules remain strictly separated from"
+            },
+            {
+              "start": 103.184,
+              "end": 108.992,
+              "text": "M3 Ultra, Zen 5, and QCM6490 reported counters under Signed Provenance, Self-Checked."
+            }
+          ]
+        },
+        "180s": {
+          "video_url": "/media/tv/films/liquid-silicon-180s.mp4",
+          "vtt_url": "/media/tv/captions/liquid-silicon-180s.vtt",
+          "duration_s": 188.28,
+          "bytes": 15541964,
+          "sha256": "53257e6e3953ad47734d02f2906ba14a204d2d59d65c8b8440510c9397db01dc",
+          "blake3": "dff92562be8993109e610181fec5418c3db745f6edd24c7100a88a1b491a59d1",
+          "hook": "Three-minute deep cut into Liquid Silicon: confluent morphisms across Apple, AMD, NVIDIA, and Qualcomm GPUs, live Mill-Core solidification, K=4 causal speculation, and bare-metal seL4 + Cortex-M55 parity.",
+          "transcript": "First, four rival graphics chips from Apple, AMD, NVIDIA, and Qualcomm run one fused on-chip memory kernel and seal the exact same cryptographic digest at up to 46.29 times higher speed. Second, repeated workload patterns solidify live into compact lookup mill cores that run 53.0 times faster on Apple M3 Ultra and cut Jetson Thor circuit-board shunt energy 42.1 times. Third, pre-staging four likely next branches commits matching arrivals in 3.45 to 4.61 microseconds while bare-metal hypervisor domains revoke unused memory to all zeros. Hardware portability usually forces an ugly trade-off: either accept slow software emulation, or surrender bit-reproducibility to vendor-specific floating-point shaders. Liquid Silicon eliminates that trade-off by expressing both lookup projections and fast orthogonal transforms over exact integer rings. Inside liquid_butterfly.wgsl, each workgroup holds 512 thirty-two-bit integers in on-chip SRAM, fusing ternary T-MAC projection with all nine Pythagorean Givens-Butterfly stages and zero intermediate off-chip memory writes. Through a drop-in HTTP gateway, cold requests trigger adversarial falsifier checks before mounting a zero-copy WAIOS-SLS-ZC1 Liquid Mill Core, cutting live engine latency to 28.38 microseconds on M3 Ultra and 1.58 to 2.35 microseconds on speculative hits. Five constructive Lean 4.36 theorems check all eight Pythagorean Givens triples with zero axioms, establish 147,456 butterfly operations versus 33.55 million dense operations at width 4,096, and verify barrier-free CALM semilattice merges. Across 1,000-iteration suites, solidified Mill Cores run 53.0 times faster on M3 Ultra, 33.1 times faster on Zen 5, 44.06 times faster on Qualcomm QCM6490, and 47.6 times faster at 42.1 times lower physical TI INA238 shunt energy on Jetson Thor. In this architectural cutaway, Apple M3 Ultra Metal, AMD Radeon 8060S Vulkan, NVIDIA Jetson Thor Blackwell, and Qualcomm Adreno 643 converge in 89.74 milliseconds on BLAKE3 75c803d6, while bare-metal seL4 and Cortex-M55 match digest c8a89b2d. Under seL4 Microkit 2.1, liquid_mill_pd holds read-only tensor mappings with zero writable pages, blocks rogue DMA badges, and scrubs all 5,696 arena bytes to zero upon capability revocation while conserving Cinder microjoules. Cold uncached tasks pay full pre-solidification cost, and unchosen speculative branches are scrubbed cleanly. Inspect the paper and receipts at research.openie.dev/papers/liquid-silicon/ under Signed Provenance, Self-Checked.",
+          "cues": [
+            {
+              "start": 0.3,
+              "end": 6.428,
+              "text": "First, four rival graphics chips from Apple, AMD, NVIDIA, and Qualcomm run one fused on-chip"
+            },
+            {
+              "start": 6.428,
+              "end": 12.623,
+              "text": "memory kernel and seal the exact same cryptographic digest at up to 46.29 times higher speed."
+            },
+            {
+              "start": 13.043,
+              "end": 19.423,
+              "text": "Second, repeated workload patterns solidify live into compact lookup mill cores that run 53.0"
+            },
+            {
+              "start": 19.423,
+              "end": 25.53,
+              "text": "times faster on Apple M3 Ultra and cut Jetson Thor circuit-board shunt energy 42.1 times."
+            },
+            {
+              "start": 25.95,
+              "end": 31.295,
+              "text": "Third, pre-staging four likely next branches commits matching arrivals in 3.45 to"
+            },
+            {
+              "start": 31.295,
+              "end": 37.103,
+              "text": "4.61 microseconds while bare-metal hypervisor domains revoke unused memory to all zeros."
+            },
+            {
+              "start": 37.523,
+              "end": 42.9,
+              "text": "Hardware portability usually forces an ugly trade-off: either accept slow software emulation,"
+            },
+            {
+              "start": 42.9,
+              "end": 49.607,
+              "text": "or surrender bit-reproducibility to vendor-specific floating-point shaders. Liquid Silicon eliminates that trade-off"
+            },
+            {
+              "start": 49.607,
+              "end": 55.041,
+              "text": "by expressing both lookup projections and fast orthogonal transforms over exact integer rings."
+            },
+            {
+              "start": 55.461,
+              "end": 61.9,
+              "text": "Inside liquid_butterfly.wgsl, each workgroup holds 512 thirty-two-bit integers in on-chip SRAM,"
+            },
+            {
+              "start": 61.9,
+              "end": 70.508,
+              "text": "fusing ternary T-MAC projection with all nine Pythagorean Givens-Butterfly stages and zero intermediate off-chip memory writes."
+            },
+            {
+              "start": 70.928,
+              "end": 77.643,
+              "text": "Through a drop-in HTTP gateway, cold requests trigger adversarial falsifier checks before"
+            },
+            {
+              "start": 77.643,
+              "end": 83.906,
+              "text": "mounting a zero-copy WAIOS-SLS-ZC1 Liquid Mill Core, cutting live engine latency to"
+            },
+            {
+              "start": 83.906,
+              "end": 90.018,
+              "text": "28.38 microseconds on M3 Ultra and 1.58 to 2.35 microseconds on speculative hits."
+            },
+            {
+              "start": 90.438,
+              "end": 98.443,
+              "text": "Five constructive Lean 4.36 theorems check all eight Pythagorean Givens triples with zero axioms,"
+            },
+            {
+              "start": 98.443,
+              "end": 110.079,
+              "text": "establish 147,456 butterfly operations versus 33.55 million dense operations at width 4,096, and verify barrier-free CALM semilattice merges."
+            },
+            {
+              "start": 110.499,
+              "end": 118.852,
+              "text": "Across 1,000-iteration suites, solidified Mill Cores run 53.0 times faster on M3 Ultra,"
+            },
+            {
+              "start": 118.852,
+              "end": 126.15,
+              "text": "33.1 times faster on Zen 5, 44.06 times faster on Qualcomm QCM6490, and 47.6"
+            },
+            {
+              "start": 126.15,
+              "end": 133.832,
+              "text": "times faster at 42.1 times lower physical TI INA238 shunt energy on Jetson Thor."
+            },
+            {
+              "start": 134.252,
+              "end": 140.45,
+              "text": "In this architectural cutaway, Apple M3 Ultra Metal, AMD Radeon 8060S"
+            },
+            {
+              "start": 140.45,
+              "end": 147.547,
+              "text": "Vulkan, NVIDIA Jetson Thor Blackwell, and Qualcomm Adreno 643 converge in 89.74"
+            },
+            {
+              "start": 147.547,
+              "end": 155.811,
+              "text": "milliseconds on BLAKE3 75c803d6, while bare-metal seL4 and Cortex-M55 match digest c8a89b2d."
+            },
+            {
+              "start": 156.231,
+              "end": 165.61,
+              "text": "Under seL4 Microkit 2.1, liquid_mill_pd holds read-only tensor mappings with zero writable pages, blocks rogue DMA badges,"
+            },
+            {
+              "start": 165.61,
+              "end": 173.606,
+              "text": "and scrubs all 5,696 arena bytes to zero upon capability revocation while conserving Cinder microjoules."
+            },
+            {
+              "start": 174.026,
+              "end": 180.669,
+              "text": "Cold uncached tasks pay full pre-solidification cost, and unchosen speculative branches are scrubbed cleanly."
+            },
+            {
+              "start": 180.669,
+              "end": 187.677,
+              "text": "Inspect the paper and receipts at research.openie.dev/papers/liquid-silicon/ under Signed Provenance, Self-Checked."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "post-posix-single-level-store",
+      "title": "Post-POSIX Single-Level Stores and Contained Capability Kernels: Breaking the Byte-Stream Deserialization Tax and Ambient-Authority Agent Loops",
+      "short_title": "Post-POSIX Single-Level Store & Cinder",
+      "category": "Hardware, Silicon & OS",
+      "paper_url": "/papers/post-posix-single-level-store/",
+      "pdf_url": "/pdfs/post-posix-single-level-store.pdf",
+      "figures_url": "/living/satb-harness/",
+      "about_url": "/about/post-posix-single-level-store/",
+      "tutorial_lab_id": "lab-09-lut6-benes",
+      "narrator_name": "Nylo",
+      "narrator_profile": "Systems Educator · African American English",
+      "plain_bullets": [
+        "Mapping structured tensors directly from a single-level memory store binds operators in 2.92 to 5.07 nanoseconds—up to 31,532 times faster than legacy file deserialization with zero heap copies.",
+        "Separating neural proposers from deterministic disposers and bounding tasks with Cinder microjoule reserves cuts Jetson Thor circuit-board shunt energy 17.09 times while halting runaway agent loops.",
+        "All six post-POSIX storage, routing, and Kulisch ledger primitives compose in safe Ring-3 Rust while adding zero lines of code to the 28,001-line privileged kernel."
+      ],
+      "headline_metric": "2.92–5.07 ns SLS Bind (31,532×) · 17.09× Thor INA238 Cut · +0 Ring-0 LoC",
+      "epistemic_tags": [
+        "T",
+        "E",
+        "M"
+      ],
+      "energy_tier": "Board Power Sensor (Thor INA238)",
+      "energy_disclosure": "Signed Provenance · Self-Checked (Horizon H37). Jetson Thor TI INA238 physical DC shunt (17.09× measured_j cut) stays strictly orthogonal to M3 Ultra AMU and Zen 5 RAPL (reported_j).",
+      "cutaway_3d": "11_post_posix_sls_cinder_kernel",
+      "poster_url": "/media/tv/posters/post-posix-single-level-store-poster.jpg",
+      "tiers": {
+        "15s": {
+          "video_url": "/media/tv/films/post-posix-single-level-store-15s.mp4",
+          "vtt_url": "/media/tv/captions/post-posix-single-level-store-15s.vtt",
+          "duration_s": 40.28,
+          "bytes": 3347618,
+          "sha256": "d4b7b33809ee1b86fac519937e54c64dc07a183a58ae016b6609b9ecdb4aa9e2",
+          "blake3": "7aab46677a4f658fb29a1141754e1b7004b16d4c36bd3fb8319cff89e340213c",
+          "hook": "Three plain-language takeaways on Post-POSIX Single-Level Stores: 2.92-nanosecond zero-copy binding (31,532x faster), 17.09x lower Thor shunt energy via Proposer != Disposer, and +0 Ring-0 kernel lines.",
+          "transcript": "First, mapping structured tensors directly from a single-level memory store binds operators in 2.92 to 5.07 nanoseconds—up to 31,532 times faster than legacy file deserialization with zero heap copies. Second, separating neural proposers from deterministic disposers and bounding tasks with Cinder microjoule reserves cuts Jetson Thor circuit-board shunt energy 17.09 times while halting runaway agent loops. Third, all six post-POSIX storage, routing, and Kulisch ledger primitives compose in safe Ring-3 Rust while adding zero lines of code to the 28,001-line privileged kernel.",
+          "cues": [
+            {
+              "start": 0.24,
+              "end": 7.982,
+              "text": "First, mapping structured tensors directly from a single-level memory store binds operators in 2.92"
+            },
+            {
+              "start": 7.982,
+              "end": 15.88,
+              "text": "to 5.07 nanoseconds—up to 31,532 times faster than legacy file deserialization with zero heap copies."
+            },
+            {
+              "start": 16.22,
+              "end": 22.644,
+              "text": "Second, separating neural proposers from deterministic disposers and bounding tasks with Cinder microjoule"
+            },
+            {
+              "start": 22.644,
+              "end": 28.644,
+              "text": "reserves cuts Jetson Thor circuit-board shunt energy 17.09 times while halting runaway agent loops."
+            },
+            {
+              "start": 28.984,
+              "end": 34.664,
+              "text": "Third, all six post-POSIX storage, routing, and Kulisch ledger primitives compose in safe"
+            },
+            {
+              "start": 34.664,
+              "end": 39.833,
+              "text": "Ring-3 Rust while adding zero lines of code to the 28,001-line privileged kernel."
+            }
+          ]
+        },
+        "45s": {
+          "video_url": "/media/tv/films/post-posix-single-level-store-45s.mp4",
+          "vtt_url": "/media/tv/captions/post-posix-single-level-store-45s.vtt",
+          "duration_s": 68.45,
+          "bytes": 5283792,
+          "sha256": "6230c9bbe8c976397a18bb36a7cae73a902874dccf336a79ecd7fcec64da8173",
+          "blake3": "fd05f8d40f864b838c8960a9cbc4bc0e3c450a10cef96ef2160385e220242a67",
+          "hook": "Why 1970s byte-stream files and ambient-shell agent wrappers waste silicon—and how WAIOS-SLS-ZC1 and Cinder reserves cut Jetson Thor shunt energy 17.09x with +0 kernel LoC.",
+          "transcript": "First, mapping structured tensors directly from a single-level memory store binds operators in 2.92 to 5.07 nanoseconds—up to 31,532 times faster than legacy file deserialization with zero heap copies. Second, separating neural proposers from deterministic disposers and bounding tasks with Cinder microjoule reserves cuts Jetson Thor circuit-board shunt energy 17.09 times while halting runaway agent loops. Third, all six post-POSIX storage, routing, and Kulisch ledger primitives compose in safe Ring-3 Rust while adding zero lines of code to the 28,001-line privileged kernel. Legacy POSIX kernels tax every tensor load with file deserialization, while recent agent wrappers hand probabilistic models uncontained shell authority and unbounded battery draw. Zero-copy WAIOS-SLS-ZC1 binding hits 2.92 nanoseconds on M3 Ultra, and our contained cascade with Cinder reserves cuts Jetson Thor TI INA238 shunt energy 17.09 times under Signed Provenance, Self-Checked.",
+          "cues": [
+            {
+              "start": 0.3,
+              "end": 8.042,
+              "text": "First, mapping structured tensors directly from a single-level memory store binds operators in 2.92"
+            },
+            {
+              "start": 8.042,
+              "end": 15.94,
+              "text": "to 5.07 nanoseconds—up to 31,532 times faster than legacy file deserialization with zero heap copies."
+            },
+            {
+              "start": 16.36,
+              "end": 22.784,
+              "text": "Second, separating neural proposers from deterministic disposers and bounding tasks with Cinder microjoule"
+            },
+            {
+              "start": 22.784,
+              "end": 28.784,
+              "text": "reserves cuts Jetson Thor circuit-board shunt energy 17.09 times while halting runaway agent loops."
+            },
+            {
+              "start": 29.204,
+              "end": 34.884,
+              "text": "Third, all six post-POSIX storage, routing, and Kulisch ledger primitives compose in safe"
+            },
+            {
+              "start": 34.884,
+              "end": 40.053,
+              "text": "Ring-3 Rust while adding zero lines of code to the 28,001-line privileged kernel."
+            },
+            {
+              "start": 40.473,
+              "end": 44.473,
+              "text": "Legacy POSIX kernels tax every tensor load with file deserialization,"
+            },
+            {
+              "start": 44.473,
+              "end": 50.792,
+              "text": "while recent agent wrappers hand probabilistic models uncontained shell authority and unbounded battery draw."
+            },
+            {
+              "start": 51.212,
+              "end": 56.619,
+              "text": "Zero-copy WAIOS-SLS-ZC1 binding hits 2.92 nanoseconds on M3 Ultra,"
+            },
+            {
+              "start": 56.619,
+              "end": 67.843,
+              "text": "and our contained cascade with Cinder reserves cuts Jetson Thor TI INA238 shunt energy 17.09 times under Signed Provenance, Self-Checked."
+            }
+          ]
+        },
+        "90s": {
+          "video_url": "/media/tv/films/post-posix-single-level-store-90s.mp4",
+          "vtt_url": "/media/tv/captions/post-posix-single-level-store-90s.vtt",
+          "duration_s": 122.2,
+          "bytes": 8426815,
+          "sha256": "60d6de92e9fb44fcffb3f09d2b451789a42e207eef846f5a1efed48782c4ddd2",
+          "blake3": "da07fa4b601cb2f6278e7f283715f3ce8d3aa9dd57efc0e4de0d91d619f2c5da",
+          "hook": "Full briefing on Study #34: auditing Linux/POSIX, AIOS, and ambient-shell wrappers against WAIOS-SLS-ZC1 (2.92-5.07 ns bind), Proposer != Disposer, and Cinder microjoule reserves.",
+          "transcript": "First, mapping structured tensors directly from a single-level memory store binds operators in 2.92 to 5.07 nanoseconds—up to 31,532 times faster than legacy file deserialization with zero heap copies. Second, separating neural proposers from deterministic disposers and bounding tasks with Cinder microjoule reserves cuts Jetson Thor circuit-board shunt energy 17.09 times while halting runaway agent loops. Third, all six post-POSIX storage, routing, and Kulisch ledger primitives compose in safe Ring-3 Rust while adding zero lines of code to the 28,001-line privileged kernel. Monolithic POSIX systems spend 85 to 112 microseconds parsing a 42-kilobyte operator onto the heap, while LLM-as-scheduler wrappers wake heavy models on trivial intents and expose user credentials to ambient shells. Binding 41,824-byte Block64 extents in place drops cold load plus inference 4.28 to 4.97 times end-to-end, while a deterministic PreClassifier and Tier-A lookup filter 128 intents before waking Tier-B. Uniting retrospective EnergyAccount receipts with prospective CinderReserveBank taps enforces hard microjoule ceilings, halting adversarial runaway loops at step 25 of 25 with exact ledger conservation. Across 128 intents, latency drops 13.15 to 15.69 times; Zen 5 RAPL drops 8.90 times, M3 Ultra AMU drops 15.47 times, and Jetson Thor physical TI INA238 shunt energy drops 17.09 times from 9.466 to 0.554 joules. All six primitives pass 15 of 15 TCB gates with zero lines added to joule-os-kernel, while first-time persistent writes still pay five-barrier NVMe sync costs under Signed Provenance, Self-Checked.",
+          "cues": [
+            {
+              "start": 0.3,
+              "end": 8.042,
+              "text": "First, mapping structured tensors directly from a single-level memory store binds operators in 2.92"
+            },
+            {
+              "start": 8.042,
+              "end": 15.94,
+              "text": "to 5.07 nanoseconds—up to 31,532 times faster than legacy file deserialization with zero heap copies."
+            },
+            {
+              "start": 16.36,
+              "end": 22.784,
+              "text": "Second, separating neural proposers from deterministic disposers and bounding tasks with Cinder microjoule"
+            },
+            {
+              "start": 22.784,
+              "end": 28.784,
+              "text": "reserves cuts Jetson Thor circuit-board shunt energy 17.09 times while halting runaway agent loops."
+            },
+            {
+              "start": 29.204,
+              "end": 34.884,
+              "text": "Third, all six post-POSIX storage, routing, and Kulisch ledger primitives compose in safe"
+            },
+            {
+              "start": 34.884,
+              "end": 40.053,
+              "text": "Ring-3 Rust while adding zero lines of code to the 28,001-line privileged kernel."
+            },
+            {
+              "start": 40.473,
+              "end": 46.937,
+              "text": "Monolithic POSIX systems spend 85 to 112 microseconds parsing a 42-kilobyte operator onto the heap,"
+            },
+            {
+              "start": 46.937,
+              "end": 54.445,
+              "text": "while LLM-as-scheduler wrappers wake heavy models on trivial intents and expose user credentials to ambient shells."
+            },
+            {
+              "start": 54.865,
+              "end": 63.457,
+              "text": "Binding 41,824-byte Block64 extents in place drops cold load plus inference 4.28 to 4.97 times end-to-end,"
+            },
+            {
+              "start": 63.457,
+              "end": 71.076,
+              "text": "while a deterministic PreClassifier and Tier-A lookup filter 128 intents before waking Tier-B."
+            },
+            {
+              "start": 71.496,
+              "end": 78.714,
+              "text": "Uniting retrospective EnergyAccount receipts with prospective CinderReserveBank taps enforces hard microjoule ceilings,"
+            },
+            {
+              "start": 78.714,
+              "end": 83.687,
+              "text": "halting adversarial runaway loops at step 25 of 25 with exact ledger conservation."
+            },
+            {
+              "start": 84.107,
+              "end": 91.952,
+              "text": "Across 128 intents, latency drops 13.15 to 15.69 times; Zen 5 RAPL"
+            },
+            {
+              "start": 91.952,
+              "end": 99.679,
+              "text": "drops 8.90 times, M3 Ultra AMU drops 15.47 times, and Jetson Thor"
+            },
+            {
+              "start": 99.679,
+              "end": 108.831,
+              "text": "physical TI INA238 shunt energy drops 17.09 times from 9.466 to 0.554 joules."
+            },
+            {
+              "start": 109.251,
+              "end": 114.542,
+              "text": "All six primitives pass 15 of 15 TCB gates with zero lines added to joule-os-kernel,"
+            },
+            {
+              "start": 114.542,
+              "end": 121.597,
+              "text": "while first-time persistent writes still pay five-barrier NVMe sync costs under Signed Provenance, Self-Checked."
+            }
+          ]
+        },
+        "180s": {
+          "video_url": "/media/tv/films/post-posix-single-level-store-180s.mp4",
+          "vtt_url": "/media/tv/captions/post-posix-single-level-store-180s.vtt",
+          "duration_s": 160.45,
+          "bytes": 11364844,
+          "sha256": "997c489623dcc00cd833e024a34e9246bbf8666ac36469b3f6b22b67c7a63e83",
+          "blake3": "df26e17ce2b559e2ade7b9260e2e13940eafb6c647fdaf87b8e5af7f34bbb53f",
+          "hook": "Three-minute deep cut into Study #34: full OS landscape audit (POSIX, Omarchy, AIOS, seL4, Twizzler, Cinder), 31,532x zero-copy SLS binding, 17.09x Thor shunt savings, and +0 Ring-0 LoC.",
+          "transcript": "First, mapping structured tensors directly from a single-level memory store binds operators in 2.92 to 5.07 nanoseconds—up to 31,532 times faster than legacy file deserialization with zero heap copies. Second, separating neural proposers from deterministic disposers and bounding tasks with Cinder microjoule reserves cuts Jetson Thor circuit-board shunt energy 17.09 times while halting runaway agent loops. Third, all six post-POSIX storage, routing, and Kulisch ledger primitives compose in safe Ring-3 Rust while adding zero lines of code to the 28,001-line privileged kernel. Legacy operating systems were built for teletypes and spinning disks: tensors are serialized into flat files and reparsed onto malloc heaps, while every child script inherits ambient user authority over keys and sockets. Curated Linux desktops with uncontained agent modes hand cloud models raw shell access, while LLM-as-kernel schedulers collapse Proposer into Disposer, burning 9 to 17 times more silicon joules on routine intents. Our post-POSIX architecture unites sub-50k-line capability isolation with Twizzler-inspired zero-copy Single-Level Store extents, 32-byte I16 workload-shape headers, and Stanford Cinder microjoule reserves. Mapping a 256-by-1024 Block64 tensor directly via ZeroCopyBlock64View cuts cold binding from 91.98 microseconds to 2.92 nanoseconds on M3 Ultra—31,532 times faster—sealing identical Q24 digest b46ddf6f across all hosts. Across 128 intents, Jetson Thor physical TI INA238 shunt energy drops 17.09 times from 9.466 joules to 0.554 joules at 15.67 times lower latency, while Cinder halts an injected runaway loop at step 25 of 25. In this cutaway, JouleOS CinderReserveBank, waiOS forbid-unsafe Ring-3 zero-copy routers, and JouleDB Kulisch Merkle ledgers interlock while adding zero lines to the 28,001-line Ring-0 kernel. First-time persistent mutations still pay five-barrier NVMe durability, and unmodified POSIX binaries inside guest VMs still pay guest VFS costs until lifted into native Single-Level Store extents. Explore the full operating-system landscape audit and signed receipts at research.openie.dev/papers/post-posix-single-level-store/ under Signed Provenance, Self-Checked.",
+          "cues": [
+            {
+              "start": 0.3,
+              "end": 8.042,
+              "text": "First, mapping structured tensors directly from a single-level memory store binds operators in 2.92"
+            },
+            {
+              "start": 8.042,
+              "end": 15.94,
+              "text": "to 5.07 nanoseconds—up to 31,532 times faster than legacy file deserialization with zero heap copies."
+            },
+            {
+              "start": 16.36,
+              "end": 22.784,
+              "text": "Second, separating neural proposers from deterministic disposers and bounding tasks with Cinder microjoule"
+            },
+            {
+              "start": 22.784,
+              "end": 28.784,
+              "text": "reserves cuts Jetson Thor circuit-board shunt energy 17.09 times while halting runaway agent loops."
+            },
+            {
+              "start": 29.204,
+              "end": 34.884,
+              "text": "Third, all six post-POSIX storage, routing, and Kulisch ledger primitives compose in safe"
+            },
+            {
+              "start": 34.884,
+              "end": 40.053,
+              "text": "Ring-3 Rust while adding zero lines of code to the 28,001-line privileged kernel."
+            },
+            {
+              "start": 40.473,
+              "end": 44.978,
+              "text": "Legacy operating systems were built for teletypes and spinning disks: tensors"
+            },
+            {
+              "start": 44.978,
+              "end": 48.957,
+              "text": "are serialized into flat files and reparsed onto malloc heaps, while"
+            },
+            {
+              "start": 48.957,
+              "end": 53.228,
+              "text": "every child script inherits ambient user authority over keys and sockets."
+            },
+            {
+              "start": 53.648,
+              "end": 59.122,
+              "text": "Curated Linux desktops with uncontained agent modes hand cloud models raw shell access,"
+            },
+            {
+              "start": 59.122,
+              "end": 66.987,
+              "text": "while LLM-as-kernel schedulers collapse Proposer into Disposer, burning 9 to 17 times more silicon joules on routine intents."
+            },
+            {
+              "start": 67.407,
+              "end": 75.604,
+              "text": "Our post-POSIX architecture unites sub-50k-line capability isolation with Twizzler-inspired zero-copy Single-Level Store extents,"
+            },
+            {
+              "start": 75.604,
+              "end": 80.433,
+              "text": "32-byte I16 workload-shape headers, and Stanford Cinder microjoule reserves."
+            },
+            {
+              "start": 80.853,
+              "end": 92.22,
+              "text": "Mapping a 256-by-1024 Block64 tensor directly via ZeroCopyBlock64View cuts cold binding from 91.98 microseconds"
+            },
+            {
+              "start": 92.22,
+              "end": 103.177,
+              "text": "to 2.92 nanoseconds on M3 Ultra—31,532 times faster—sealing identical Q24 digest b46ddf6f across all hosts."
+            },
+            {
+              "start": 103.597,
+              "end": 110.748,
+              "text": "Across 128 intents, Jetson Thor physical TI INA238 shunt energy drops 17.09"
+            },
+            {
+              "start": 110.748,
+              "end": 117.327,
+              "text": "times from 9.466 joules to 0.554 joules at 15.67 times lower latency,"
+            },
+            {
+              "start": 117.327,
+              "end": 123.144,
+              "text": "while Cinder halts an injected runaway loop at step 25 of 25."
+            },
+            {
+              "start": 123.564,
+              "end": 129.48,
+              "text": "In this cutaway, JouleOS CinderReserveBank, waiOS forbid-unsafe Ring-3 zero-copy routers,"
+            },
+            {
+              "start": 129.48,
+              "end": 136.26,
+              "text": "and JouleDB Kulisch Merkle ledgers interlock while adding zero lines to the 28,001-line Ring-0 kernel."
+            },
+            {
+              "start": 136.68,
+              "end": 141.144,
+              "text": "First-time persistent mutations still pay five-barrier NVMe durability,"
+            },
+            {
+              "start": 141.144,
+              "end": 149.001,
+              "text": "and unmodified POSIX binaries inside guest VMs still pay guest VFS costs until lifted into native Single-Level Store extents."
+            },
+            {
+              "start": 149.421,
+              "end": 159.847,
+              "text": "Explore the full operating-system landscape audit and signed receipts at research.openie.dev/papers/post-posix-single-level-store/ under Signed Provenance, Self-Checked."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "numeric-regime-reconciliation",
+      "title": "Where Anti-Float and Pro-Float Dogmas Fail: A Four-Regime Numeric Discipline, Systolic Tile Exactness, and Kulisch 4,352-Bit Energy Ledgers",
+      "short_title": "Four-Regime Numerics & Kulisch Ledgers",
+      "category": "Foundations & Thermodynamics",
+      "paper_url": "/papers/numeric-regime-reconciliation/",
+      "pdf_url": "/pdfs/numeric-regime-reconciliation.pdf",
+      "figures_url": "/living/lut-adapt/",
+      "about_url": "/about/numeric-regime-reconciliation/",
+      "tutorial_lab_id": "lab-09-lut6-benes",
+      "narrator_name": "Ananya",
+      "narrator_profile": "Systems & Formal Educator · South Asian English",
+      "plain_bullets": [
+        "Neither integer-only nor float-only dogma holds everywhere: sub-bit lookup tables win 1.18 times on Jetson Thor shunt energy when weights spill cache, while pinned floating-point units win 1.66 to 4.75 times when cache-hot or batched.",
+        "Auditing our own earlier mainframe test showed a 2020 emulator bug—not IEEE-754 decimals—caused drift, and vertical pairwise trees keep native floating-point bit-identical across ten architectures.",
+        "Bounding systolic tiles to 512 taps stays exact inside 24-bit float mantissas, while a 4,352-bit Kulisch superaccumulator sums energy across 616 orders of magnitude without negative-joule cancellation."
+      ],
+      "headline_metric": "1.18× LUT6 L2-Spill vs 4.75× FPU Batch · K≤512 Exact · 4,352b Kulisch",
+      "epistemic_tags": [
+        "T",
+        "E",
+        "M"
+      ],
+      "energy_tier": "Board Shunt & Chip Counters",
+      "energy_disclosure": "Signed Provenance · Self-Checked (Horizon H33, BLAKE3 1407af32...). Jetson Thor TI INA238 DC shunt (measured_j) stays strictly orthogonal to M3 Ultra AMU and Zen 5 RAPL (reported_j).",
+      "cutaway_3d": "12_numeric_regime_kulisch_ledger",
+      "poster_url": "/media/tv/posters/numeric-regime-reconciliation-poster.jpg",
+      "tiers": {
+        "15s": {
+          "video_url": "/media/tv/films/numeric-regime-reconciliation-15s.mp4",
+          "vtt_url": "/media/tv/captions/numeric-regime-reconciliation-15s.vtt",
+          "duration_s": 52.63,
+          "bytes": 5831554,
+          "sha256": "8bb4c7dd55eac54fd11b2017b6722345a860344d040a611d30857ad3edaaa429",
+          "blake3": "6edbe57e5bdf530aff6d620ebd12227ebdc7aed04337e3b3b0ab41576cd7a146",
+          "hook": "Three plain-language takeaways reconciling integers and floats: the cache-residency crossover (1.18x LUT6 vs 4.75x FPU), our qemu-s390x self-correction, and 4,352-bit Kulisch exact energy ledgers.",
+          "transcript": "First, neither integer-only nor float-only dogma holds everywhere: sub-bit lookup tables win 1.18 times on Jetson Thor shunt energy when weights spill cache, while pinned floating-point units win 1.66 to 4.75 times when cache-hot or batched. Second, auditing our own earlier mainframe test showed a 2020 emulator bug—not IEEE-754 decimals—caused drift, and vertical pairwise trees keep native floating-point bit-identical across ten architectures. Third, bounding systolic tiles to 512 taps stays exact inside 24-bit float mantissas, while a 4,352-bit Kulisch superaccumulator sums energy across 616 orders of magnitude without negative-joule cancellation.",
+          "cues": [
+            {
+              "start": 0.24,
+              "end": 7.338,
+              "text": "First, neither integer-only nor float-only dogma holds everywhere: sub-bit lookup tables win"
+            },
+            {
+              "start": 7.338,
+              "end": 12.738,
+              "text": "1.18 times on Jetson Thor shunt energy when weights spill cache, while"
+            },
+            {
+              "start": 12.738,
+              "end": 18.679,
+              "text": "pinned floating-point units win 1.66 to 4.75 times when cache-hot or batched."
+            },
+            {
+              "start": 19.019,
+              "end": 27.311,
+              "text": "Second, auditing our own earlier mainframe test showed a 2020 emulator bug—not IEEE-754 decimals—caused drift,"
+            },
+            {
+              "start": 27.311,
+              "end": 34.398,
+              "text": "and vertical pairwise trees keep native floating-point bit-identical across ten architectures."
+            },
+            {
+              "start": 34.738,
+              "end": 41.902,
+              "text": "Third, bounding systolic tiles to 512 taps stays exact inside 24-bit float mantissas,"
+            },
+            {
+              "start": 41.902,
+              "end": 52.185,
+              "text": "while a 4,352-bit Kulisch superaccumulator sums energy across 616 orders of magnitude without negative-joule cancellation."
+            }
+          ]
+        },
+        "45s": {
+          "video_url": "/media/tv/films/numeric-regime-reconciliation-45s.mp4",
+          "vtt_url": "/media/tv/captions/numeric-regime-reconciliation-45s.vtt",
+          "duration_s": 88.4,
+          "bytes": 8123472,
+          "sha256": "f73d785e78965cc073937c7bfd1fc368cb803af8073634bf250f68ba472fb10f",
+          "blake3": "4e49581d6c685e44733cb795e608498bae6e34066f11cd396b81cb1d9f8d47b8",
+          "hook": "Why both anti-float and pro-float dogmas fail on real silicon—and how a four-regime discipline plus 4,352-bit Kulisch accumulators give speed, range, and zero bit drift.",
+          "transcript": "First, neither integer-only nor float-only dogma holds everywhere: sub-bit lookup tables win 1.18 times on Jetson Thor shunt energy when weights spill cache, while pinned floating-point units win 1.66 to 4.75 times when cache-hot or batched. Second, auditing our own earlier mainframe test showed a 2020 emulator bug—not IEEE-754 decimals—caused drift, and vertical pairwise trees keep native floating-point bit-identical across ten architectures. Third, bounding systolic tiles to 512 taps stays exact inside 24-bit float mantissas, while a 4,352-bit Kulisch superaccumulator sums energy across 616 orders of magnitude without negative-joule cancellation. Fixed-point Q24 flushes all 256 small AdamW gradient moments to zero, whereas IEEE-754 floats preserve 616 decades of scale using compact 24-by-24 hardware multipliers. On Jetson Thor TI INA238 shunts, LUT6 wins 1.18 times at Batch 1 when 1.05 megabytes spills 1-megabyte L2, while pinned f32 wins 1.66 times at Batch 64 and Kulisch ledgers eliminate negative-joule drift.",
+          "cues": [
+            {
+              "start": 0.3,
+              "end": 7.398,
+              "text": "First, neither integer-only nor float-only dogma holds everywhere: sub-bit lookup tables win"
+            },
+            {
+              "start": 7.398,
+              "end": 12.798,
+              "text": "1.18 times on Jetson Thor shunt energy when weights spill cache, while"
+            },
+            {
+              "start": 12.798,
+              "end": 18.739,
+              "text": "pinned floating-point units win 1.66 to 4.75 times when cache-hot or batched."
+            },
+            {
+              "start": 19.159,
+              "end": 27.451,
+              "text": "Second, auditing our own earlier mainframe test showed a 2020 emulator bug—not IEEE-754 decimals—caused drift,"
+            },
+            {
+              "start": 27.451,
+              "end": 34.538,
+              "text": "and vertical pairwise trees keep native floating-point bit-identical across ten architectures."
+            },
+            {
+              "start": 34.958,
+              "end": 42.122,
+              "text": "Third, bounding systolic tiles to 512 taps stays exact inside 24-bit float mantissas,"
+            },
+            {
+              "start": 42.122,
+              "end": 52.405,
+              "text": "while a 4,352-bit Kulisch superaccumulator sums energy across 616 orders of magnitude without negative-joule cancellation."
+            },
+            {
+              "start": 52.825,
+              "end": 59.409,
+              "text": "Fixed-point Q24 flushes all 256 small AdamW gradient moments to zero,"
+            },
+            {
+              "start": 59.409,
+              "end": 68.76,
+              "text": "whereas IEEE-754 floats preserve 616 decades of scale using compact 24-by-24 hardware multipliers."
+            },
+            {
+              "start": 69.18,
+              "end": 74.368,
+              "text": "On Jetson Thor TI INA238 shunts, LUT6 wins 1.18 times at"
+            },
+            {
+              "start": 74.368,
+              "end": 80.482,
+              "text": "Batch 1 when 1.05 megabytes spills 1-megabyte L2, while pinned f32"
+            },
+            {
+              "start": 80.482,
+              "end": 87.801,
+              "text": "wins 1.66 times at Batch 64 and Kulisch ledgers eliminate negative-joule drift."
+            }
+          ]
+        },
+        "90s": {
+          "video_url": "/media/tv/films/numeric-regime-reconciliation-90s.mp4",
+          "vtt_url": "/media/tv/captions/numeric-regime-reconciliation-90s.vtt",
+          "duration_s": 158.55,
+          "bytes": 12040275,
+          "sha256": "483bbdef43e75e8f86ddcf52ea319b9ee013a16c26ba5c2defeaa097732c37c5",
+          "blake3": "4462921445dd021a8540e7526846602873ceb31e87d96fcdd879032a2e13192c",
+          "hook": "Full briefing on Study #35: self-correcting H32 s390x, measuring the L2/batch crossover on Thor shunts and Zen 5/M3 counters, K<=512 systolic exactness, and 4,352-bit Kulisch ledgers.",
+          "transcript": "First, neither integer-only nor float-only dogma holds everywhere: sub-bit lookup tables win 1.18 times on Jetson Thor shunt energy when weights spill cache, while pinned floating-point units win 1.66 to 4.75 times when cache-hot or batched. Second, auditing our own earlier mainframe test showed a 2020 emulator bug—not IEEE-754 decimals—caused drift, and vertical pairwise trees keep native floating-point bit-identical across ten architectures. Third, bounding systolic tiles to 512 taps stays exact inside 24-bit float mantissas, while a 4,352-bit Kulisch superaccumulator sums energy across 616 orders of magnitude without negative-joule cancellation. In Horizon H32, s390x returned 3.76e-6 on f32 cosine while ten other architectures matched 0.9999399566476458 to the last bit. Root-cause audit traced that bug to 2020 qemu-s390x 5.1 TCG emulation, not IEEE-754. Ring R8 assigns each regime by physical cache residency and dynamic range: Block64 LUT6 for DRAM-bound cold decode, vertically vectorized PinnedPairwiseF32 for prefill, Dekker-Knuth Dot2 for gradients, and Kulisch for ledgers. Every 512-tap signed INT8 tile sum stays inside 8,258,048—strictly below 2 to the 24—while Ulf Kulisch's 68-word superaccumulator treats every binary64 float as an exact power-of-two integer multiple. At Batch 1 on Thor's 1-megabyte L2, 15-kilobyte LUT6 beats 1.05-megabyte f32 by 1.18 times in shunt joules; at Batch 64, pinned f32 beats LUT6 by 1.64 times on Thor and 4.65 times on Zen 5 with zero ULP drift. Summing plus and minus 10 to the 120 alongside 2.87e-21 joules causes naive f64 to hallucinate minus one joule and Q24 to underflow, whereas Kulisch [u64; 68] is associative and exact under Signed Provenance, Self-Checked.",
+          "cues": [
+            {
+              "start": 0.3,
+              "end": 7.398,
+              "text": "First, neither integer-only nor float-only dogma holds everywhere: sub-bit lookup tables win"
+            },
+            {
+              "start": 7.398,
+              "end": 12.798,
+              "text": "1.18 times on Jetson Thor shunt energy when weights spill cache, while"
+            },
+            {
+              "start": 12.798,
+              "end": 18.739,
+              "text": "pinned floating-point units win 1.66 to 4.75 times when cache-hot or batched."
+            },
+            {
+              "start": 19.159,
+              "end": 27.451,
+              "text": "Second, auditing our own earlier mainframe test showed a 2020 emulator bug—not IEEE-754 decimals—caused drift,"
+            },
+            {
+              "start": 27.451,
+              "end": 34.538,
+              "text": "and vertical pairwise trees keep native floating-point bit-identical across ten architectures."
+            },
+            {
+              "start": 34.958,
+              "end": 42.122,
+              "text": "Third, bounding systolic tiles to 512 taps stays exact inside 24-bit float mantissas,"
+            },
+            {
+              "start": 42.122,
+              "end": 52.405,
+              "text": "while a 4,352-bit Kulisch superaccumulator sums energy across 616 orders of magnitude without negative-joule cancellation."
+            },
+            {
+              "start": 52.825,
+              "end": 68.423,
+              "text": "In Horizon H32, s390x returned 3.76e-6 on f32 cosine while ten other architectures matched 0.9999399566476458 to the last bit."
+            },
+            {
+              "start": 68.423,
+              "end": 78.822,
+              "text": "Root-cause audit traced that bug to 2020 qemu-s390x 5.1 TCG emulation, not IEEE-754."
+            },
+            {
+              "start": 79.242,
+              "end": 84.887,
+              "text": "Ring R8 assigns each regime by physical cache residency and dynamic range:"
+            },
+            {
+              "start": 84.887,
+              "end": 96.407,
+              "text": "Block64 LUT6 for DRAM-bound cold decode, vertically vectorized PinnedPairwiseF32 for prefill, Dekker-Knuth Dot2 for gradients, and Kulisch for ledgers."
+            },
+            {
+              "start": 96.827,
+              "end": 105.356,
+              "text": "Every 512-tap signed INT8 tile sum stays inside 8,258,048—strictly below 2 to the 24—while"
+            },
+            {
+              "start": 105.356,
+              "end": 115.685,
+              "text": "Ulf Kulisch's 68-word superaccumulator treats every binary64 float as an exact power-of-two integer multiple."
+            },
+            {
+              "start": 116.105,
+              "end": 124.388,
+              "text": "At Batch 1 on Thor's 1-megabyte L2, 15-kilobyte LUT6 beats 1.05-megabyte f32 by"
+            },
+            {
+              "start": 124.388,
+              "end": 131.203,
+              "text": "1.18 times in shunt joules; at Batch 64, pinned f32 beats LUT6 by"
+            },
+            {
+              "start": 131.203,
+              "end": 137.808,
+              "text": "1.64 times on Thor and 4.65 times on Zen 5 with zero ULP drift."
+            },
+            {
+              "start": 138.228,
+              "end": 143.784,
+              "text": "Summing plus and minus 10 to the 120 alongside 2.87e-21 joules"
+            },
+            {
+              "start": 143.784,
+              "end": 149.968,
+              "text": "causes naive f64 to hallucinate minus one joule and Q24 to underflow,"
+            },
+            {
+              "start": 149.968,
+              "end": 157.943,
+              "text": "whereas Kulisch [u64; 68] is associative and exact under Signed Provenance, Self-Checked."
+            }
+          ]
+        },
+        "180s": {
+          "video_url": "/media/tv/films/numeric-regime-reconciliation-180s.mp4",
+          "vtt_url": "/media/tv/captions/numeric-regime-reconciliation-180s.vtt",
+          "duration_s": 211.07,
+          "bytes": 16770538,
+          "sha256": "6cc20eeb67dc23525ab28dcd05c18b015ba2f35ae9a3886e1fa4954b153f495e",
+          "blake3": "b8f227afb1e2452e634db88ab3ee1c26153aba1161e9bd867650590ac361b6a4",
+          "hook": "Three-minute deep cut into Study #35: five physical reasons IEEE-754 exists, our H33 s390x self-correction, vertical SIMD f32 determinism, K<=512 systolic bounds, and 4,352-bit Kulisch energy ledgers.",
+          "transcript": "First, neither integer-only nor float-only dogma holds everywhere: sub-bit lookup tables win 1.18 times on Jetson Thor shunt energy when weights spill cache, while pinned floating-point units win 1.66 to 4.75 times when cache-hot or batched. Second, auditing our own earlier mainframe test showed a 2020 emulator bug—not IEEE-754 decimals—caused drift, and vertical pairwise trees keep native floating-point bit-identical across ten architectures. Third, bounding systolic tiles to 512 taps stays exact inside 24-bit float mantissas, while a 4,352-bit Kulisch superaccumulator sums energy across 616 orders of magnitude without negative-joule cancellation. Fixed-point Q24 has constant absolute step 5.96e-8, flushing all 256 small AdamW second-moment updates at 10^-15 straight to zero, while 64-bit integer multipliers need 4,096 bit gates versus 576 for f32 mantissas. Our own H32 s390x anomaly came from legacy 2020 qemu-s390x 5.1 vector translation, whereas real z15 to z17 silicon and all ten compliant targets match 0.9999399566476458 to zero ULP. Instead of horizontal SIMD reductions whose parenthesization changes between 4-lane NEON and 16-lane AVX-512, Ring R8 fixes a canonical balanced k-tree and vectorizes vertically across eight tokens, sealing BLAKE3 1407af32. Even sub-bit integer formats rely on block floating-point shared scales for high-kurtosis weight outliers, and inside K <= 512 systolic tiles, signed INT8 dot products never exceed 8,258,048—exact in binary32. When a 1.05-megabyte f32 matrix spills Jetson Thor's 1-megabyte L2 at Batch 1, 15.1-kilobyte LUT6 wins 1.18 times on TI INA238 shunts; once cache-hot or batched to 64, hardware FPUs win 1.66 to 4.75 times. In this cutaway, every finite binary64 float maps into a 4,352-bit two's-complement bitplane spanning 2^-2148 to 2^+2203, making distributed multi-node JouleDB energy settlement strictly associative and single-rounded. Where Q24 overflows and naive left-to-right f64 hallucinates minus one joule, ExactF64Superaccumulator recovers +2.8709267e-21 joules identically across every thread and node permutation. Inspect Horizon H33 benchmarks, Ring R8 source, and orthogonal shunt telemetry at research.openie.dev/papers/numeric-regime-reconciliation/ under Signed Provenance, Self-Checked.",
+          "cues": [
+            {
+              "start": 0.3,
+              "end": 7.398,
+              "text": "First, neither integer-only nor float-only dogma holds everywhere: sub-bit lookup tables win"
+            },
+            {
+              "start": 7.398,
+              "end": 12.798,
+              "text": "1.18 times on Jetson Thor shunt energy when weights spill cache, while"
+            },
+            {
+              "start": 12.798,
+              "end": 18.739,
+              "text": "pinned floating-point units win 1.66 to 4.75 times when cache-hot or batched."
+            },
+            {
+              "start": 19.159,
+              "end": 27.451,
+              "text": "Second, auditing our own earlier mainframe test showed a 2020 emulator bug—not IEEE-754 decimals—caused drift,"
+            },
+            {
+              "start": 27.451,
+              "end": 34.538,
+              "text": "and vertical pairwise trees keep native floating-point bit-identical across ten architectures."
+            },
+            {
+              "start": 34.958,
+              "end": 42.122,
+              "text": "Third, bounding systolic tiles to 512 taps stays exact inside 24-bit float mantissas,"
+            },
+            {
+              "start": 42.122,
+              "end": 52.405,
+              "text": "while a 4,352-bit Kulisch superaccumulator sums energy across 616 orders of magnitude without negative-joule cancellation."
+            },
+            {
+              "start": 52.825,
+              "end": 65.656,
+              "text": "Fixed-point Q24 has constant absolute step 5.96e-8, flushing all 256 small AdamW second-moment updates at 10^-15 straight to zero,"
+            },
+            {
+              "start": 65.656,
+              "end": 73.848,
+              "text": "while 64-bit integer multipliers need 4,096 bit gates versus 576 for f32 mantissas."
+            },
+            {
+              "start": 74.268,
+              "end": 83.87,
+              "text": "Our own H32 s390x anomaly came from legacy 2020 qemu-s390x 5.1 vector translation,"
+            },
+            {
+              "start": 83.87,
+              "end": 95.463,
+              "text": "whereas real z15 to z17 silicon and all ten compliant targets match 0.9999399566476458 to zero ULP."
+            },
+            {
+              "start": 95.883,
+              "end": 105.005,
+              "text": "Instead of horizontal SIMD reductions whose parenthesization changes between 4-lane NEON and 16-lane AVX-512,"
+            },
+            {
+              "start": 105.005,
+              "end": 114.461,
+              "text": "Ring R8 fixes a canonical balanced k-tree and vectorizes vertically across eight tokens, sealing BLAKE3 1407af32."
+            },
+            {
+              "start": 114.881,
+              "end": 124.564,
+              "text": "Even sub-bit integer formats rely on block floating-point shared scales for high-kurtosis weight outliers,"
+            },
+            {
+              "start": 124.564,
+              "end": 133.882,
+              "text": "and inside K <= 512 systolic tiles, signed INT8 dot products never exceed 8,258,048—exact in binary32."
+            },
+            {
+              "start": 134.302,
+              "end": 141.802,
+              "text": "When a 1.05-megabyte f32 matrix spills Jetson Thor's 1-megabyte L2 at"
+            },
+            {
+              "start": 141.802,
+              "end": 149.302,
+              "text": "Batch 1, 15.1-kilobyte LUT6 wins 1.18 times on TI INA238 shunts; once"
+            },
+            {
+              "start": 149.302,
+              "end": 156.367,
+              "text": "cache-hot or batched to 64, hardware FPUs win 1.66 to 4.75 times."
+            },
+            {
+              "start": 156.787,
+              "end": 167.144,
+              "text": "In this cutaway, every finite binary64 float maps into a 4,352-bit two's-complement bitplane spanning 2^-2148 to 2^+2203,"
+            },
+            {
+              "start": 167.144,
+              "end": 175.361,
+              "text": "making distributed multi-node JouleDB energy settlement strictly associative and single-rounded."
+            },
+            {
+              "start": 175.781,
+              "end": 182.823,
+              "text": "Where Q24 overflows and naive left-to-right f64 hallucinates minus one joule,"
+            },
+            {
+              "start": 182.823,
+              "end": 192.791,
+              "text": "ExactF64Superaccumulator recovers +2.8709267e-21 joules identically across every thread and node permutation."
+            },
+            {
+              "start": 193.211,
+              "end": 197.795,
+              "text": "Inspect Horizon H33 benchmarks, Ring R8 source,"
+            },
+            {
+              "start": 197.795,
+              "end": 210.472,
+              "text": "and orthogonal shunt telemetry at research.openie.dev/papers/numeric-regime-reconciliation/ under Signed Provenance, Self-Checked."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "sel4-heterogeneous-hil-consensus",
+      "title": "Zero-Write Hardware-in-the-Loop Consensus Under seL4: Six-Engine QCM6490 Lockstep, Encrypted Dual-Ethos-U55 XIP, and Layer-2 Precision Time",
+      "short_title": "37-PD seL4 Edge HIL & 6-Engine Lockstep",
+      "category": "Hardware, Silicon & OS",
+      "paper_url": "/papers/sel4-heterogeneous-hil-consensus/",
+      "pdf_url": "/pdfs/sel4-heterogeneous-hil-consensus.pdf",
+      "figures_url": "/standards/",
+      "about_url": "/about/sel4-heterogeneous-hil-consensus/",
+      "tutorial_lab_id": "lab-14-standards-bridge",
+      "narrator_name": "Samayra",
+      "narrator_profile": "Verification & Standards Lead · West African English",
+      "plain_bullets": [
+        "Thirty-seven isolated protection domains and three virtual machines under seL4 pass 12 of 12 cold reboots with 22 zero-write passive gates and 128 microjoules conserved to the exact integer.",
+        "On Qualcomm QCM6490, six distinct on-chip engines—ARM cores, Hexagon vector DSP, QNN neural containers, and Adreno GPU dot-product shaders—agree with zero-bit drift inside single-packet post-quantum-ready Ascon tunnels.",
+        "On Alif Ensemble E7 silicon, three-epoch AES-128 flash key rotation feeds two Ethos-U55 neural cores simultaneously in 432 cycles with hardware IEEE 1588 nanosecond timestamps and 144 Lean 4.36 theorems."
+      ],
+      "headline_metric": "37-PD seL4 (12/12 Boots) · 6-Engine QCM6490 · Dual Ethos-U55 · 144 Theorems",
+      "epistemic_tags": [
+        "T",
+        "E",
+        "M"
+      ],
+      "energy_tier": "Board PMIC & seL4 Cinder Ledger",
+      "energy_disclosure": "Signed Provenance · Self-Checked (Horizon H62). QCM6490 USB-C PMIC (1.95–2.30 W), seL4 128 µJ Cinder conservation, and Alif E7 DWT/PTP hardware timestamps stay strictly separated.",
+      "cutaway_3d": "13_sel4_37pd_qcm6490_alif_hil",
+      "poster_url": "/media/tv/posters/sel4-heterogeneous-hil-consensus-poster.jpg",
+      "tiers": {
+        "15s": {
+          "video_url": "/media/tv/films/sel4-heterogeneous-hil-consensus-15s.mp4",
+          "vtt_url": "/media/tv/captions/sel4-heterogeneous-hil-consensus-15s.vtt",
+          "duration_s": 50.33,
+          "bytes": 6375910,
+          "sha256": "d39a0464db2631c05279ebc03cb2a6a98ebc703319c994abdd5d7beb3fd7fcc8",
+          "blake3": "49d1da6d87739423e5aa22eac2d7496fe3dfe93d6c08c434b915e796c06213c6",
+          "hook": "Three plain-language takeaways on 37-PD seL4 Edge Consensus: 12/12 cold boots with 22 zero-write gates, 6-engine QCM6490 lockstep, and encrypted dual Ethos-U55 + IEEE 1588 PTP.",
+          "transcript": "First, thirty-seven isolated protection domains and three virtual machines under seL4 pass 12 of 12 cold reboots with 22 zero-write passive gates and 128 microjoules conserved to the exact integer. Second, on Qualcomm QCM6490, six distinct on-chip engines—ARM cores, Hexagon vector DSP, QNN neural containers, and Adreno GPU dot-product shaders—agree with zero-bit drift inside single-packet post-quantum-ready Ascon tunnels. Third, on Alif Ensemble E7 silicon, three-epoch AES-128 flash key rotation feeds two Ethos-U55 neural cores simultaneously in 432 cycles with hardware IEEE 1588 nanosecond timestamps and 144 Lean 4.36 theorems.",
+          "cues": [
+            {
+              "start": 0.24,
+              "end": 7.112,
+              "text": "First, thirty-seven isolated protection domains and three virtual machines under seL4 pass 12 of 12"
+            },
+            {
+              "start": 7.112,
+              "end": 13.845,
+              "text": "cold reboots with 22 zero-write passive gates and 128 microjoules conserved to the exact integer."
+            },
+            {
+              "start": 14.185,
+              "end": 22.736,
+              "text": "Second, on Qualcomm QCM6490, six distinct on-chip engines—ARM cores, Hexagon vector DSP, QNN neural containers,"
+            },
+            {
+              "start": 22.736,
+              "end": 31.596,
+              "text": "and Adreno GPU dot-product shaders—agree with zero-bit drift inside single-packet post-quantum-ready Ascon tunnels."
+            },
+            {
+              "start": 31.936,
+              "end": 40.607,
+              "text": "Third, on Alif Ensemble E7 silicon, three-epoch AES-128 flash key rotation feeds two Ethos-U55 neural"
+            },
+            {
+              "start": 40.607,
+              "end": 49.88,
+              "text": "cores simultaneously in 432 cycles with hardware IEEE 1588 nanosecond timestamps and 144 Lean 4.36 theorems."
+            }
+          ]
+        },
+        "45s": {
+          "video_url": "/media/tv/films/sel4-heterogeneous-hil-consensus-45s.mp4",
+          "vtt_url": "/media/tv/captions/sel4-heterogeneous-hil-consensus-45s.vtt",
+          "duration_s": 78.68,
+          "bytes": 8214195,
+          "sha256": "c30fc4d3783989020402cf5b340b1e2c28bc231d7662cf8bcf2ea77f7bebc4f5",
+          "blake3": "4c7acdf276338e0ce2c8ebe4eef796b1d780d096d35da5130c2d028583d2951d",
+          "hook": "How 22 zero-write passive seL4 protection domains verify 6 heterogeneous QCM6490 engines and concurrent dual Ethos-U55 NPUs across raw Layer-2 PTP and 0-hop Ascon tunnels.",
+          "transcript": "First, thirty-seven isolated protection domains and three virtual machines under seL4 pass 12 of 12 cold reboots with 22 zero-write passive gates and 128 microjoules conserved to the exact integer. Second, on Qualcomm QCM6490, six distinct on-chip engines—ARM cores, Hexagon vector DSP, QNN neural containers, and Adreno GPU dot-product shaders—agree with zero-bit drift inside single-packet post-quantum-ready Ascon tunnels. Third, on Alif Ensemble E7 silicon, three-epoch AES-128 flash key rotation feeds two Ethos-U55 neural cores simultaneously in 432 cycles with hardware IEEE 1588 nanosecond timestamps and 144 Lean 4.36 theorems. Because all 22 consensus gates hold strictly read-only capability mappings, they contribute zero arena mutation overhead and cannot corrupt shared state even under fault injection. Across five fleet initiators and live seL4 hardware-in-the-loop, 1,397-byte X25519-Ascon datagrams arrive with zero Wi-Fi fragmentation while conserving all 128 minted microjoules under Signed Provenance, Self-Checked.",
+          "cues": [
+            {
+              "start": 0.3,
+              "end": 7.172,
+              "text": "First, thirty-seven isolated protection domains and three virtual machines under seL4 pass 12 of 12"
+            },
+            {
+              "start": 7.172,
+              "end": 13.905,
+              "text": "cold reboots with 22 zero-write passive gates and 128 microjoules conserved to the exact integer."
+            },
+            {
+              "start": 14.325,
+              "end": 22.876,
+              "text": "Second, on Qualcomm QCM6490, six distinct on-chip engines—ARM cores, Hexagon vector DSP, QNN neural containers,"
+            },
+            {
+              "start": 22.876,
+              "end": 31.736,
+              "text": "and Adreno GPU dot-product shaders—agree with zero-bit drift inside single-packet post-quantum-ready Ascon tunnels."
+            },
+            {
+              "start": 32.156,
+              "end": 40.827,
+              "text": "Third, on Alif Ensemble E7 silicon, three-epoch AES-128 flash key rotation feeds two Ethos-U55 neural"
+            },
+            {
+              "start": 40.827,
+              "end": 50.1,
+              "text": "cores simultaneously in 432 cycles with hardware IEEE 1588 nanosecond timestamps and 144 Lean 4.36 theorems."
+            },
+            {
+              "start": 50.52,
+              "end": 54.855,
+              "text": "Because all 22 consensus gates hold strictly read-only capability mappings,"
+            },
+            {
+              "start": 54.855,
+              "end": 60.866,
+              "text": "they contribute zero arena mutation overhead and cannot corrupt shared state even under fault injection."
+            },
+            {
+              "start": 61.286,
+              "end": 66.239,
+              "text": "Across five fleet initiators and live seL4 hardware-in-the-loop,"
+            },
+            {
+              "start": 66.239,
+              "end": 78.08,
+              "text": "1,397-byte X25519-Ascon datagrams arrive with zero Wi-Fi fragmentation while conserving all 128 minted microjoules under Signed Provenance, Self-Checked."
+            }
+          ]
+        },
+        "90s": {
+          "video_url": "/media/tv/films/sel4-heterogeneous-hil-consensus-90s.mp4",
+          "vtt_url": "/media/tv/captions/sel4-heterogeneous-hil-consensus-90s.vtt",
+          "duration_s": 134.4,
+          "bytes": 11571917,
+          "sha256": "e49a4577741b4537603cc95a2e236e7741dc14c68cf31e0cd7b70f5745d50df1",
+          "blake3": "a820b4f6e9ed1ba1995a99208ba496f6d487749365fcf01dcc749be9ac8e6800",
+          "hook": "Full briefing on Study #36: Centennial Quad-Stack Theorem #100, Adreno 643 OpSUDotAccSat +128 bias cancellation, Alif E7 tri-epoch AES XIP + dual Ethos-U55, and 37-PD seL4 consensus.",
+          "transcript": "First, thirty-seven isolated protection domains and three virtual machines under seL4 pass 12 of 12 cold reboots with 22 zero-write passive gates and 128 microjoules conserved to the exact integer. Second, on Qualcomm QCM6490, six distinct on-chip engines—ARM cores, Hexagon vector DSP, QNN neural containers, and Adreno GPU dot-product shaders—agree with zero-bit drift inside single-packet post-quantum-ready Ascon tunnels. Third, on Alif Ensemble E7 silicon, three-epoch AES-128 flash key rotation feeds two Ethos-U55 neural cores simultaneously in 432 cycles with hardware IEEE 1588 nanosecond timestamps and 144 Lean 4.36 theorems. Edge robotics SoCs pack CPUs, vector DSPs, Vulkan GPUs, and NPUs onto one die, yet vendor compilers lower activations differently so safety monitors cannot enforce bit-exact consensus. On Particle Tachyon QCM6490, Cortex-A55, A78, Hexagon HVX, QNN CPU and HTP .dlc containers, and Adreno 643 SPIR-V dot-accumulate shaders all lockstep at 1.95 to 2.30 watts alongside Alif E7's dual Ethos-U55 NPUs. Shifting signed activations by plus 128 and subtracting 128 times the weight sum lets Adreno 643's hardware signed-by-unsigned dot instruction match signed integer engines with zero rounding. Epoch-3 X25519 plus NIST SP 800-232 Ascon-AEAD128 seals five 128-byte capsules inside 1,397 bytes, while Alif Synopsys DWMAC stamps hardware PTP nanosecond TX times across nine raw Layer-2 EtherTypes. Freezing seven singular modes closes coarse Q8 drift to zero while keeping Q12 sub-distance non-zero for rollback auditing, with +0 Ring-0 kernel lines added under Signed Provenance, Self-Checked.",
+          "cues": [
+            {
+              "start": 0.3,
+              "end": 7.172,
+              "text": "First, thirty-seven isolated protection domains and three virtual machines under seL4 pass 12 of 12"
+            },
+            {
+              "start": 7.172,
+              "end": 13.905,
+              "text": "cold reboots with 22 zero-write passive gates and 128 microjoules conserved to the exact integer."
+            },
+            {
+              "start": 14.325,
+              "end": 22.876,
+              "text": "Second, on Qualcomm QCM6490, six distinct on-chip engines—ARM cores, Hexagon vector DSP, QNN neural containers,"
+            },
+            {
+              "start": 22.876,
+              "end": 31.736,
+              "text": "and Adreno GPU dot-product shaders—agree with zero-bit drift inside single-packet post-quantum-ready Ascon tunnels."
+            },
+            {
+              "start": 32.156,
+              "end": 40.827,
+              "text": "Third, on Alif Ensemble E7 silicon, three-epoch AES-128 flash key rotation feeds two Ethos-U55 neural"
+            },
+            {
+              "start": 40.827,
+              "end": 50.1,
+              "text": "cores simultaneously in 432 cycles with hardware IEEE 1588 nanosecond timestamps and 144 Lean 4.36 theorems."
+            },
+            {
+              "start": 50.52,
+              "end": 56.322,
+              "text": "Edge robotics SoCs pack CPUs, vector DSPs, Vulkan GPUs, and NPUs onto one die,"
+            },
+            {
+              "start": 56.322,
+              "end": 64.132,
+              "text": "yet vendor compilers lower activations differently so safety monitors cannot enforce bit-exact consensus."
+            },
+            {
+              "start": 64.552,
+              "end": 72.078,
+              "text": "On Particle Tachyon QCM6490, Cortex-A55, A78, Hexagon HVX, QNN CPU and"
+            },
+            {
+              "start": 72.078,
+              "end": 80.463,
+              "text": "HTP .dlc containers, and Adreno 643 SPIR-V dot-accumulate shaders all lockstep"
+            },
+            {
+              "start": 80.463,
+              "end": 87.128,
+              "text": "at 1.95 to 2.30 watts alongside Alif E7's dual Ethos-U55 NPUs."
+            },
+            {
+              "start": 87.548,
+              "end": 92.973,
+              "text": "Shifting signed activations by plus 128 and subtracting 128 times the weight sum"
+            },
+            {
+              "start": 92.973,
+              "end": 100.432,
+              "text": "lets Adreno 643's hardware signed-by-unsigned dot instruction match signed integer engines with zero rounding."
+            },
+            {
+              "start": 100.852,
+              "end": 110.703,
+              "text": "Epoch-3 X25519 plus NIST SP 800-232 Ascon-AEAD128 seals five 128-byte capsules inside 1,397 bytes,"
+            },
+            {
+              "start": 110.703,
+              "end": 120.856,
+              "text": "while Alif Synopsys DWMAC stamps hardware PTP nanosecond TX times across nine raw Layer-2 EtherTypes."
+            },
+            {
+              "start": 121.276,
+              "end": 129.171,
+              "text": "Freezing seven singular modes closes coarse Q8 drift to zero while keeping Q12 sub-distance non-zero for rollback auditing,"
+            },
+            {
+              "start": 129.171,
+              "end": 133.793,
+              "text": "with +0 Ring-0 kernel lines added under Signed Provenance, Self-Checked."
+            }
+          ]
+        },
+        "180s": {
+          "video_url": "/media/tv/films/sel4-heterogeneous-hil-consensus-180s.mp4",
+          "vtt_url": "/media/tv/captions/sel4-heterogeneous-hil-consensus-180s.vtt",
+          "duration_s": 207.73,
+          "bytes": 18084171,
+          "sha256": "48fe1682253e79c816e06670efa92a071ce4bc17dd284cbac9450d9264deb663",
+          "blake3": "fa068ad22d6958826659a78dca4d292a2e70776aadd0a10336da704d6c830e56",
+          "hook": "Three-minute deep cut into Study #36 (Horizon H62): 37-PD + 3-VM seL4 Microkit 2.1.0, 6-engine QCM6490 lockstep, Alif DK-E7 tri-epoch OSPI0 AES-128 + concurrent dual Ethos-U55 + PTP, and 144 Lean theorems.",
+          "transcript": "First, thirty-seven isolated protection domains and three virtual machines under seL4 pass 12 of 12 cold reboots with 22 zero-write passive gates and 128 microjoules conserved to the exact integer. Second, on Qualcomm QCM6490, six distinct on-chip engines—ARM cores, Hexagon vector DSP, QNN neural containers, and Adreno GPU dot-product shaders—agree with zero-bit drift inside single-packet post-quantum-ready Ascon tunnels. Third, on Alif Ensemble E7 silicon, three-epoch AES-128 flash key rotation feeds two Ethos-U55 neural cores simultaneously in 432 cycles with hardware IEEE 1588 nanosecond timestamps and 144 Lean 4.36 theorems. When consensus monitors run in ordinary Linux threads, a single DMA or pointer bug can overwrite the referee itself. Under seL4 Microkit 2.1.0, 22 passive MCS protection domains verify hardware capsules through read-only shared pages. On physical Particle Tachyon silicon, we deserialize a 13,460-byte QAIRT v2.42 .dlc container across QNN CPU and HTP backends while running HVX 128-byte vectors and Adreno 643 Wave-128 Vulkan compute in 131.8 microseconds. On physical Alif DK-E7 Rev B4 silicon, M55_HP rotates three 128-bit OSPI0 AES XIP keys over SE-RTSS MHU0 and fires Ethos-U55-256 on SRAM0 and Ethos-U55-128 on SRAM1 simultaneously across 22 Vela operators with zero percent CPU fallback. Crossing the 100th choice-free Quad-Stack theorem milestone—103 Quad-Stack and 144 total theorems with zero sorry and zero Classical.choice—Lean 4.36 checks +128 bias cancellation and exact 112 + 11 + 1 + 4 = 128 microjoule conservation. Five capsules seal under Epoch-3 X25519 and NIST SP 800-232 Ascon-AEAD128 in 1,397 bytes—strictly under the 1,472-byte Wi-Fi MTU—while Synopsys DWMAC captures 282 hardware IEEE 1588 TX timestamps at 155.56 microseconds delta. In this cutaway, 3,831 static CapDL objects wire three Stage-2 virtual machines and 37 protection domains across 20 custom EtherTypes from 0x88B5 to 0x88CA, passing 12 of 12 cold boots and 336 of 336 consensus rounds. Rounding only the eighth singular tail mode achieves exact Q8 consensus without collapsing underlying Q12 provenance digests, allowing O(1) co-rollback if any downstream gate disagrees. Inspect all 62 Lean proof jobs, seL4 system manifests, and hardware receipts at research.openie.dev/papers/sel4-heterogeneous-hil-consensus/ under Signed Provenance, Self-Checked.",
+          "cues": [
+            {
+              "start": 0.3,
+              "end": 7.172,
+              "text": "First, thirty-seven isolated protection domains and three virtual machines under seL4 pass 12 of 12"
+            },
+            {
+              "start": 7.172,
+              "end": 13.905,
+              "text": "cold reboots with 22 zero-write passive gates and 128 microjoules conserved to the exact integer."
+            },
+            {
+              "start": 14.325,
+              "end": 22.876,
+              "text": "Second, on Qualcomm QCM6490, six distinct on-chip engines—ARM cores, Hexagon vector DSP, QNN neural containers,"
+            },
+            {
+              "start": 22.876,
+              "end": 31.736,
+              "text": "and Adreno GPU dot-product shaders—agree with zero-bit drift inside single-packet post-quantum-ready Ascon tunnels."
+            },
+            {
+              "start": 32.156,
+              "end": 40.827,
+              "text": "Third, on Alif Ensemble E7 silicon, three-epoch AES-128 flash key rotation feeds two Ethos-U55 neural"
+            },
+            {
+              "start": 40.827,
+              "end": 50.1,
+              "text": "cores simultaneously in 432 cycles with hardware IEEE 1588 nanosecond timestamps and 144 Lean 4.36 theorems."
+            },
+            {
+              "start": 50.52,
+              "end": 55.349,
+              "text": "When consensus monitors run in ordinary Linux threads, a single DMA"
+            },
+            {
+              "start": 55.349,
+              "end": 60.756,
+              "text": "or pointer bug can overwrite the referee itself. Under seL4 Microkit 2.1.0,"
+            },
+            {
+              "start": 60.756,
+              "end": 67.243,
+              "text": "22 passive MCS protection domains verify hardware capsules through read-only shared pages."
+            },
+            {
+              "start": 67.663,
+              "end": 74.938,
+              "text": "On physical Particle Tachyon silicon, we deserialize a 13,460-byte QAIRT v2.42"
+            },
+            {
+              "start": 74.938,
+              "end": 80.906,
+              "text": ".dlc container across QNN CPU and HTP backends while running HVX"
+            },
+            {
+              "start": 80.906,
+              "end": 88.181,
+              "text": "128-byte vectors and Adreno 643 Wave-128 Vulkan compute in 131.8 microseconds."
+            },
+            {
+              "start": 88.601,
+              "end": 96.254,
+              "text": "On physical Alif DK-E7 Rev B4 silicon, M55_HP rotates three 128-bit OSPI0"
+            },
+            {
+              "start": 96.254,
+              "end": 103.279,
+              "text": "AES XIP keys over SE-RTSS MHU0 and fires Ethos-U55-256 on SRAM0 and"
+            },
+            {
+              "start": 103.279,
+              "end": 113.134,
+              "text": "Ethos-U55-128 on SRAM1 simultaneously across 22 Vela operators with zero percent CPU fallback."
+            },
+            {
+              "start": 113.554,
+              "end": 122.059,
+              "text": "Crossing the 100th choice-free Quad-Stack theorem milestone—103 Quad-Stack and 144 total theorems"
+            },
+            {
+              "start": 122.059,
+              "end": 129.512,
+              "text": "with zero sorry and zero Classical.choice—Lean 4.36 checks +128 bias cancellation and"
+            },
+            {
+              "start": 129.512,
+              "end": 134.159,
+              "text": "exact 112 + 11 + 1 + 4 = 128 microjoule conservation."
+            },
+            {
+              "start": 134.579,
+              "end": 146.838,
+              "text": "Five capsules seal under Epoch-3 X25519 and NIST SP 800-232 Ascon-AEAD128 in 1,397 bytes—strictly under the"
+            },
+            {
+              "start": 146.838,
+              "end": 160.243,
+              "text": "1,472-byte Wi-Fi MTU—while Synopsys DWMAC captures 282 hardware IEEE 1588 TX timestamps at 155.56 microseconds delta."
+            },
+            {
+              "start": 160.663,
+              "end": 168.03,
+              "text": "In this cutaway, 3,831 static CapDL objects wire three Stage-2 virtual machines"
+            },
+            {
+              "start": 168.03,
+              "end": 175.117,
+              "text": "and 37 protection domains across 20 custom EtherTypes from 0x88B5 to 0x88CA,"
+            },
+            {
+              "start": 175.117,
+              "end": 180.711,
+              "text": "passing 12 of 12 cold boots and 336 of 336 consensus rounds."
+            },
+            {
+              "start": 181.131,
+              "end": 188.96,
+              "text": "Rounding only the eighth singular tail mode achieves exact Q8 consensus without collapsing underlying Q12 provenance digests,"
+            },
+            {
+              "start": 188.96,
+              "end": 192.655,
+              "text": "allowing O(1) co-rollback if any downstream gate disagrees."
+            },
+            {
+              "start": 193.075,
+              "end": 197.341,
+              "text": "Inspect all 62 Lean proof jobs, seL4 system manifests,"
+            },
+            {
+              "start": 197.341,
+              "end": 207.139,
+              "text": "and hardware receipts at research.openie.dev/papers/sel4-heterogeneous-hil-consensus/ under Signed Provenance, Self-Checked."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "isa-agnostic-computing",
+      "title": "ISA-Agnostic Computing Beyond the x86 and Arm Duopoly: Eleven-Architecture Bit-Invariance Across Endianness, Word Width, and Open Vector Fabrics",
+      "short_title": "Eleven-ISA Bit-Invariance Beyond Duopoly",
+      "category": "Hardware, Silicon & OS",
+      "paper_url": "/papers/isa-agnostic-computing/",
+      "pdf_url": "/pdfs/isa-agnostic-computing.pdf",
+      "figures_url": "/constellation/",
+      "about_url": "/about/isa-agnostic-computing/",
+      "tutorial_lab_id": "lab-13-compiled-agency",
+      "narrator_name": "Osato",
+      "narrator_profile": "Smooth Narrator · Nigerian English",
+      "plain_bullets": [
+        "Eleven compiled binaries spanning 32-bit and 64-bit word widths plus little-endian and big-endian byte orders all seal the exact same 256-bit cryptographic digest with zero-bit drift.",
+        "In 100 percent safe Rust without vendor C libraries, RISC-V RVA23 emits 632 native vector and bit-manipulation instructions alongside LoongArch64, OpenPOWER, IBM Z, and OpenSPARC V9.",
+        "Gosset lattice matrix products, 10,000-bit hyperdimensional lookups, and Merkle weight bundles stay byte-identical across all eleven CPU targets and fourteen global accelerator families."
+      ],
+      "headline_metric": "11 ELF/Mach-O Targets · {32b,64b}×{LSB,MSB} · 0-Bit Drift (840d67d0...)",
+      "epistemic_tags": [
+        "T",
+        "E",
+        "M"
+      ],
+      "energy_tier": "Multi-ISA Execution & Host Counters",
+      "energy_disclosure": "Signed Provenance · Self-Checked (Horizon H32, BLAKE3 840d67d0...). Physical M3 Ultra, Zen 5, and Jetson Thor runs plus multi-ISA ELF targets keep host counters strictly orthogonal.",
+      "cutaway_3d": "14_eleven_isa_endian_compass",
+      "poster_url": "/media/tv/posters/isa-agnostic-computing-poster.jpg",
+      "tiers": {
+        "15s": {
+          "video_url": "/media/tv/films/isa-agnostic-computing-15s.mp4",
+          "vtt_url": "/media/tv/captions/isa-agnostic-computing-15s.vtt",
+          "duration_s": 37.32,
+          "bytes": 4875762,
+          "sha256": "4ac1ac7fbf4d522033a20242f8644e86efcb42910db5a11416fe547411e09da4",
+          "blake3": "985d9592ae3ab41d55d14c16df74afbe56903fb91ec31f8b415cc73723b168dd",
+          "hook": "Three plain-language takeaways on Eleven-ISA Bit-Invariance: 0-bit drift across 32/64-bit and little/big-endian targets, 632 RISC-V RVA23 vector ops in safe Rust, and 14 accelerator families.",
+          "transcript": "First, eleven compiled binaries spanning 32-bit and 64-bit word widths plus little-endian and big-endian byte orders all seal the exact same 256-bit cryptographic digest with zero-bit drift. Second, in 100 percent safe Rust without vendor C libraries, RISC-V RVA23 emits 632 native vector and bit-manipulation instructions alongside LoongArch64, OpenPOWER, IBM Z, and OpenSPARC V9. Third, Gosset lattice matrix products, 10,000-bit hyperdimensional lookups, and Merkle weight bundles stay byte-identical across all eleven CPU targets and fourteen global accelerator families.",
+          "cues": [
+            {
+              "start": 0.24,
+              "end": 5.916,
+              "text": "First, eleven compiled binaries spanning 32-bit and 64-bit word widths plus little-endian and"
+            },
+            {
+              "start": 5.916,
+              "end": 11.775,
+              "text": "big-endian byte orders all seal the exact same 256-bit cryptographic digest with zero-bit drift."
+            },
+            {
+              "start": 12.115,
+              "end": 16.488,
+              "text": "Second, in 100 percent safe Rust without vendor C libraries,"
+            },
+            {
+              "start": 16.488,
+              "end": 25.891,
+              "text": "RISC-V RVA23 emits 632 native vector and bit-manipulation instructions alongside LoongArch64, OpenPOWER, IBM Z, and OpenSPARC V9."
+            },
+            {
+              "start": 26.231,
+              "end": 30.385,
+              "text": "Third, Gosset lattice matrix products, 10,000-bit hyperdimensional lookups,"
+            },
+            {
+              "start": 30.385,
+              "end": 36.866,
+              "text": "and Merkle weight bundles stay byte-identical across all eleven CPU targets and fourteen global accelerator families."
+            }
+          ]
+        },
+        "45s": {
+          "video_url": "/media/tv/films/isa-agnostic-computing-45s.mp4",
+          "vtt_url": "/media/tv/captions/isa-agnostic-computing-45s.vtt",
+          "duration_s": 64.72,
+          "bytes": 6875561,
+          "sha256": "a99ce8a6f609027d028ca270235f174835441f9d34e41af507919604321124f5",
+          "blake3": "ed5b00eab6637e4ec36b47c0e8a21fc413742e33866f60b795262d1c3edc96a3",
+          "hook": "Breaking the x86 and Arm duopoly: how #![forbid(unsafe_code)] Rust seals identical BLAKE3 840d67d0 digests across 11 CPU architectures including big-endian mainframes and RISC-V RVA23.",
+          "transcript": "First, eleven compiled binaries spanning 32-bit and 64-bit word widths plus little-endian and big-endian byte orders all seal the exact same 256-bit cryptographic digest with zero-bit drift. Second, in 100 percent safe Rust without vendor C libraries, RISC-V RVA23 emits 632 native vector and bit-manipulation instructions alongside LoongArch64, OpenPOWER, IBM Z, and OpenSPARC V9. Third, Gosset lattice matrix products, 10,000-bit hyperdimensional lookups, and Merkle weight bundles stay byte-identical across all eleven CPU targets and fourteen global accelerator families. Most C++ ML runtimes silently assume 64-bit little-endian x86 or Arm memory layouts. Eliminating unsafe pointer casts makes big-endian mainframes and 32-bit embedded chips first-class citizens. All eleven targets seal universal digest 840d67d0, Gosset E8 digest d269ed6d, and Merkle root 3c28290e with zero bits of cross-architecture drift under Signed Provenance, Self-Checked.",
+          "cues": [
+            {
+              "start": 0.3,
+              "end": 5.976,
+              "text": "First, eleven compiled binaries spanning 32-bit and 64-bit word widths plus little-endian and"
+            },
+            {
+              "start": 5.976,
+              "end": 11.835,
+              "text": "big-endian byte orders all seal the exact same 256-bit cryptographic digest with zero-bit drift."
+            },
+            {
+              "start": 12.255,
+              "end": 16.628,
+              "text": "Second, in 100 percent safe Rust without vendor C libraries,"
+            },
+            {
+              "start": 16.628,
+              "end": 26.031,
+              "text": "RISC-V RVA23 emits 632 native vector and bit-manipulation instructions alongside LoongArch64, OpenPOWER, IBM Z, and OpenSPARC V9."
+            },
+            {
+              "start": 26.451,
+              "end": 30.605,
+              "text": "Third, Gosset lattice matrix products, 10,000-bit hyperdimensional lookups,"
+            },
+            {
+              "start": 30.605,
+              "end": 37.086,
+              "text": "and Merkle weight bundles stay byte-identical across all eleven CPU targets and fourteen global accelerator families."
+            },
+            {
+              "start": 37.506,
+              "end": 43.086,
+              "text": "Most C++ ML runtimes silently assume 64-bit little-endian x86 or Arm memory layouts."
+            },
+            {
+              "start": 43.086,
+              "end": 50.259,
+              "text": "Eliminating unsafe pointer casts makes big-endian mainframes and 32-bit embedded chips first-class citizens."
+            },
+            {
+              "start": 50.679,
+              "end": 56.337,
+              "text": "All eleven targets seal universal digest 840d67d0, Gosset E8 digest d269ed6d,"
+            },
+            {
+              "start": 56.337,
+              "end": 64.124,
+              "text": "and Merkle root 3c28290e with zero bits of cross-architecture drift under Signed Provenance, Self-Checked."
+            }
+          ]
+        },
+        "90s": {
+          "video_url": "/media/tv/films/isa-agnostic-computing-90s.mp4",
+          "vtt_url": "/media/tv/captions/isa-agnostic-computing-90s.vtt",
+          "duration_s": 102.13,
+          "bytes": 9206058,
+          "sha256": "34766f4663386ae203473b18ce6a9f49cb4832db94f523e93354a9c960c28007",
+          "blake3": "4ef086bdd9a577b7eb736ab3dcdd6fbed283c6d86b19f809dedd1a0fbaeb4373",
+          "hook": "Full briefing on Study #37: executing the Horizon H32 cryptographic & algebraic gauntlet across 11 ELF/Mach-O targets, RISC-V RVA23 RVV 1.0 codegen, big-endian servers, and 14 accelerator families.",
+          "transcript": "First, eleven compiled binaries spanning 32-bit and 64-bit word widths plus little-endian and big-endian byte orders all seal the exact same 256-bit cryptographic digest with zero-bit drift. Second, in 100 percent safe Rust without vendor C libraries, RISC-V RVA23 emits 632 native vector and bit-manipulation instructions alongside LoongArch64, OpenPOWER, IBM Z, and OpenSPARC V9. Third, Gosset lattice matrix products, 10,000-bit hyperdimensional lookups, and Merkle weight bundles stay byte-identical across all eleven CPU targets and fourteen global accelerator families. Global compute sovereignty depends on open instruction sets like RISC-V RVA23 and OpenPOWER, yet software stacks remain chained to two CPU architectures and vendor binary blobs. Compiling pure forbid-unsafe Rust across eleven targets tests every corner: Apple M3 Ultra, Zen 5, Jetson Thor, RV64GC, LoongArch64, OpenPOWER both endiannesses, IBM Z, OpenSPARC V9, i686, and ARMv7. Targeting bare-metal riscv64gc-unknown-none-elf with +v and +zbb emits 632 native RVA23 vector and bit-manipulation ops directly from safe Rust slices with zero inline assembly. Across all eleven binaries and fourteen modeled accelerator families including Tenstorrent Tensix and FPGA soft-cores, every lookup, E8 projection, and 10,000-bit hypervector distance matches identically. M3 Ultra, Zen 5, and Jetson Thor ran on physical silicon while alternative ELF binaries ran under user-mode emulation pending physical RVA23 and POWER10 boards, all under Signed Provenance, Self-Checked.",
+          "cues": [
+            {
+              "start": 0.3,
+              "end": 5.976,
+              "text": "First, eleven compiled binaries spanning 32-bit and 64-bit word widths plus little-endian and"
+            },
+            {
+              "start": 5.976,
+              "end": 11.835,
+              "text": "big-endian byte orders all seal the exact same 256-bit cryptographic digest with zero-bit drift."
+            },
+            {
+              "start": 12.255,
+              "end": 16.628,
+              "text": "Second, in 100 percent safe Rust without vendor C libraries,"
+            },
+            {
+              "start": 16.628,
+              "end": 26.031,
+              "text": "RISC-V RVA23 emits 632 native vector and bit-manipulation instructions alongside LoongArch64, OpenPOWER, IBM Z, and OpenSPARC V9."
+            },
+            {
+              "start": 26.451,
+              "end": 30.605,
+              "text": "Third, Gosset lattice matrix products, 10,000-bit hyperdimensional lookups,"
+            },
+            {
+              "start": 30.605,
+              "end": 37.086,
+              "text": "and Merkle weight bundles stay byte-identical across all eleven CPU targets and fourteen global accelerator families."
+            },
+            {
+              "start": 37.506,
+              "end": 42.571,
+              "text": "Global compute sovereignty depends on open instruction sets like RISC-V RVA23 and OpenPOWER,"
+            },
+            {
+              "start": 42.571,
+              "end": 47.196,
+              "text": "yet software stacks remain chained to two CPU architectures and vendor binary blobs."
+            },
+            {
+              "start": 47.616,
+              "end": 55.147,
+              "text": "Compiling pure forbid-unsafe Rust across eleven targets tests every corner: Apple M3 Ultra,"
+            },
+            {
+              "start": 55.147,
+              "end": 64.003,
+              "text": "Zen 5, Jetson Thor, RV64GC, LoongArch64, OpenPOWER both endiannesses, IBM Z, OpenSPARC V9, i686, and ARMv7."
+            },
+            {
+              "start": 64.423,
+              "end": 70.892,
+              "text": "Targeting bare-metal riscv64gc-unknown-none-elf with +v and +zbb emits 632 native RVA23 vector"
+            },
+            {
+              "start": 70.892,
+              "end": 76.536,
+              "text": "and bit-manipulation ops directly from safe Rust slices with zero inline assembly."
+            },
+            {
+              "start": 76.956,
+              "end": 83.747,
+              "text": "Across all eleven binaries and fourteen modeled accelerator families including Tenstorrent Tensix and FPGA soft-cores,"
+            },
+            {
+              "start": 83.747,
+              "end": 88.639,
+              "text": "every lookup, E8 projection, and 10,000-bit hypervector distance matches identically."
+            },
+            {
+              "start": 89.059,
+              "end": 94.435,
+              "text": "M3 Ultra, Zen 5, and Jetson Thor ran on physical silicon while alternative ELF binaries"
+            },
+            {
+              "start": 94.435,
+              "end": 101.54,
+              "text": "ran under user-mode emulation pending physical RVA23 and POWER10 boards, all under Signed Provenance, Self-Checked."
+            }
+          ]
+        },
+        "180s": {
+          "video_url": "/media/tv/films/isa-agnostic-computing-180s.mp4",
+          "vtt_url": "/media/tv/captions/isa-agnostic-computing-180s.vtt",
+          "duration_s": 144.25,
+          "bytes": 13038539,
+          "sha256": "617adc2015d1373152d83400fa86ea2ed9016ec091142a248641d1fee3d7fc98",
+          "blake3": "bf81b2779845de7d07e6963b75abf3d4dcac17aa9b538c928f56cab7adb0a9b3",
+          "hook": "Three-minute deep cut into Study #37: 11-architecture bit-invariance across x86-64, AArch64, RISC-V RVA23, LoongArch64, OpenPOWER LE/BE, IBM Z s390x, OpenSPARC V9, i686, and ARMv7.",
+          "transcript": "First, eleven compiled binaries spanning 32-bit and 64-bit word widths plus little-endian and big-endian byte orders all seal the exact same 256-bit cryptographic digest with zero-bit drift. Second, in 100 percent safe Rust without vendor C libraries, RISC-V RVA23 emits 632 native vector and bit-manipulation instructions alongside LoongArch64, OpenPOWER, IBM Z, and OpenSPARC V9. Third, Gosset lattice matrix products, 10,000-bit hyperdimensional lookups, and Merkle weight bundles stay byte-identical across all eleven CPU targets and fourteen global accelerator families. Porting systems code beyond x86-64 and Arm64 usually uncovers silent little-endian memory casts, 32-bit pointer overflows on i686 and ARMv7, and thousands of lines of non-portable C++ intrinsics. By forbidding unsafe blocks in core compute crates and defining canonical byte serialization on every wire and Merkle boundary, LLVM autovectorizes cleanly across AVX2, NEON, LSX, VSX, z/Vector, and RVV 1.0. Three physical hosts—Apple M3 Ultra Mach-O arm64, AMD Zen 5 ELF x86-64, and NVIDIA Jetson Thor ELF aarch64—anchor eight additional ELF targets covering big-endian mainframes and 32-bit cores. Compiling bare-metal riscv64gc-unknown-none-elf with +v and +zbb emits 632 native vector loads and bit-manipulation instructions, while VexRiscv and OpenPOWER Microwatt synthesize directly onto FPGA logic. Every target produces identical digests across Q24 cosine (999,911 ppm), E8 Gosset matrix-vector products, 10,000-dimensional BinaryHV Hamming distance 4,992, and WeightDB BLAKE3 plus SHA-256 Merkle roots. In this cutaway, eleven CPU instruction-set spokes spanning both byte orders and both pointer widths converge with fourteen accelerator families onto one verifiable zero-drift computation core. We explicitly separate the three physical silicon hosts from the eight cross-compiled Linux ELF targets executed under user-mode emulation, and withhold joule claims on emulated targets. Download the multi-ISA gauntlet receipts and build commands at research.openie.dev/papers/isa-agnostic-computing/ under Signed Provenance, Self-Checked.",
+          "cues": [
+            {
+              "start": 0.3,
+              "end": 5.976,
+              "text": "First, eleven compiled binaries spanning 32-bit and 64-bit word widths plus little-endian and"
+            },
+            {
+              "start": 5.976,
+              "end": 11.835,
+              "text": "big-endian byte orders all seal the exact same 256-bit cryptographic digest with zero-bit drift."
+            },
+            {
+              "start": 12.255,
+              "end": 16.628,
+              "text": "Second, in 100 percent safe Rust without vendor C libraries,"
+            },
+            {
+              "start": 16.628,
+              "end": 26.031,
+              "text": "RISC-V RVA23 emits 632 native vector and bit-manipulation instructions alongside LoongArch64, OpenPOWER, IBM Z, and OpenSPARC V9."
+            },
+            {
+              "start": 26.451,
+              "end": 30.605,
+              "text": "Third, Gosset lattice matrix products, 10,000-bit hyperdimensional lookups,"
+            },
+            {
+              "start": 30.605,
+              "end": 37.086,
+              "text": "and Merkle weight bundles stay byte-identical across all eleven CPU targets and fourteen global accelerator families."
+            },
+            {
+              "start": 37.506,
+              "end": 44.569,
+              "text": "Porting systems code beyond x86-64 and Arm64 usually uncovers silent little-endian memory casts,"
+            },
+            {
+              "start": 44.569,
+              "end": 51.779,
+              "text": "32-bit pointer overflows on i686 and ARMv7, and thousands of lines of non-portable C++ intrinsics."
+            },
+            {
+              "start": 52.199,
+              "end": 61.26,
+              "text": "By forbidding unsafe blocks in core compute crates and defining canonical byte serialization on every wire and Merkle boundary,"
+            },
+            {
+              "start": 61.26,
+              "end": 66.896,
+              "text": "LLVM autovectorizes cleanly across AVX2, NEON, LSX, VSX, z/Vector, and RVV 1.0."
+            },
+            {
+              "start": 67.316,
+              "end": 72.613,
+              "text": "Three physical hosts—Apple M3 Ultra Mach-O arm64, AMD Zen 5 ELF x86-64,"
+            },
+            {
+              "start": 72.613,
+              "end": 81.49,
+              "text": "and NVIDIA Jetson Thor ELF aarch64—anchor eight additional ELF targets covering big-endian mainframes and 32-bit cores."
+            },
+            {
+              "start": 81.91,
+              "end": 90.683,
+              "text": "Compiling bare-metal riscv64gc-unknown-none-elf with +v and +zbb emits 632 native vector loads and bit-manipulation instructions,"
+            },
+            {
+              "start": 90.683,
+              "end": 95.784,
+              "text": "while VexRiscv and OpenPOWER Microwatt synthesize directly onto FPGA logic."
+            },
+            {
+              "start": 96.204,
+              "end": 105.221,
+              "text": "Every target produces identical digests across Q24 cosine (999,911 ppm), E8 Gosset matrix-vector products,"
+            },
+            {
+              "start": 105.221,
+              "end": 113.558,
+              "text": "10,000-dimensional BinaryHV Hamming distance 4,992, and WeightDB BLAKE3 plus SHA-256 Merkle roots."
+            },
+            {
+              "start": 113.978,
+              "end": 118.308,
+              "text": "In this cutaway, eleven CPU instruction-set spokes spanning both byte orders and both"
+            },
+            {
+              "start": 118.308,
+              "end": 123.759,
+              "text": "pointer widths converge with fourteen accelerator families onto one verifiable zero-drift computation core."
+            },
+            {
+              "start": 124.179,
+              "end": 128.938,
+              "text": "We explicitly separate the three physical silicon hosts from the eight cross-compiled Linux"
+            },
+            {
+              "start": 128.938,
+              "end": 133.854,
+              "text": "ELF targets executed under user-mode emulation, and withhold joule claims on emulated targets."
+            },
+            {
+              "start": 134.274,
+              "end": 143.658,
+              "text": "Download the multi-ISA gauntlet receipts and build commands at research.openie.dev/papers/isa-agnostic-computing/ under Signed Provenance, Self-Checked."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "rust-to-lean-six-kernel-extraction",
+      "title": "Closing the Specification-to-Binary Trust Gap: Zero-Axiom Rust-to-Lean Functional Extraction and Six-Kernel Proof Replay",
+      "short_title": "Zero-Axiom Rust-to-Lean & 6-Kernel Replay",
+      "category": "Reality Code Engine",
+      "paper_url": "/papers/rust-to-lean-six-kernel-extraction/",
+      "pdf_url": "/pdfs/rust-to-lean-six-kernel-extraction.pdf",
+      "figures_url": "/living/rce-compile/",
+      "about_url": "/about/rust-to-lean-six-kernel-extraction/",
+      "tutorial_lab_id": "lab-06-rce-world-coding",
+      "narrator_name": "Alice",
+      "narrator_profile": "Clear Educator · British English",
+      "plain_bullets": [
+        "Instead of hand-writing a separate math model that might drift from real code, Inria Charon and Aeneas translate actual no-std Rust compiler intermediate code into Lean 4 with zero opaque axioms.",
+        "All seven extracted Rust kernels are machine-checked for total panic-freedom, integer overflow safety, and exact mathematical refinement alongside constructive counterexamples where bounds break.",
+        "Every proof term is replayed from scratch across six independent verifiers—Lean paranoid, lean4lean, nanoda, con-leche, con-ron, and Lean default—across more than 58,600 declarations."
+      ],
+      "headline_metric": "7 Charon+Aeneas Rust MIR Proofs · 0 Opaque Axioms · 6/6 Independent Kernels",
+      "epistemic_tags": [
+        "T",
+        "M"
+      ],
+      "energy_tier": "Formal Extraction & 6-Kernel Proof",
+      "energy_disclosure": "Signed Provenance · Self-Checked (Horizons H27 & H30, SHA-256 ee3c1d52...). Formal compiler extraction and 6-kernel proof replay are strictly unmetered (joules = null).",
+      "cutaway_3d": "15_charon_aeneas_six_kernel_hexagon",
+      "poster_url": "/media/tv/posters/rust-to-lean-six-kernel-extraction-poster.jpg",
+      "tiers": {
+        "15s": {
+          "video_url": "/media/tv/films/rust-to-lean-six-kernel-extraction-15s.mp4",
+          "vtt_url": "/media/tv/captions/rust-to-lean-six-kernel-extraction-15s.vtt",
+          "duration_s": 38.88,
+          "bytes": 4752692,
+          "sha256": "38a2e4d84dbb13a36f90927a1455e7056eb5f7cab7279a832f6fd2be113eaeb6",
+          "blake3": "dc9a881259866a79c6a0b189e27a8beab1af35df2bb2bfda0bdb2a5e8a15e9b4",
+          "hook": "Three plain-language takeaways on Zero-Axiom Rust-to-Lean Extraction: Charon + Aeneas MIR lowering, 7 panic-free refinement proofs with tightness counterexamples, and 6-kernel replay.",
+          "transcript": "First, instead of hand-writing a separate math model that might drift from real code, Inria Charon and Aeneas translate actual no-std Rust compiler intermediate code into Lean 4 with zero opaque axioms. Second, all seven extracted Rust kernels are machine-checked for total panic-freedom, integer overflow safety, and exact mathematical refinement alongside constructive counterexamples where bounds break. Third, every proof term is replayed from scratch across six independent verifiers—Lean paranoid, lean4lean, nanoda, con-leche, con-ron, and Lean default—across more than 58,600 declarations.",
+          "cues": [
+            {
+              "start": 0.24,
+              "end": 5.296,
+              "text": "First, instead of hand-writing a separate math model that might drift from real code,"
+            },
+            {
+              "start": 5.296,
+              "end": 12.197,
+              "text": "Inria Charon and Aeneas translate actual no-std Rust compiler intermediate code into Lean 4 with zero opaque axioms."
+            },
+            {
+              "start": 12.537,
+              "end": 17.54,
+              "text": "Second, all seven extracted Rust kernels are machine-checked for total panic-freedom,"
+            },
+            {
+              "start": 17.54,
+              "end": 24.427,
+              "text": "integer overflow safety, and exact mathematical refinement alongside constructive counterexamples where bounds break."
+            },
+            {
+              "start": 24.767,
+              "end": 31.706,
+              "text": "Third, every proof term is replayed from scratch across six independent verifiers—Lean paranoid,"
+            },
+            {
+              "start": 31.706,
+              "end": 38.429,
+              "text": "lean4lean, nanoda, con-leche, con-ron, and Lean default—across more than 58,600 declarations."
+            }
+          ]
+        },
+        "45s": {
+          "video_url": "/media/tv/films/rust-to-lean-six-kernel-extraction-45s.mp4",
+          "vtt_url": "/media/tv/captions/rust-to-lean-six-kernel-extraction-45s.vtt",
+          "duration_s": 65.33,
+          "bytes": 6497632,
+          "sha256": "6d81ab63bf623341e2c2abfbe00f185e913fe59af659ab4c975f7be41659adb8",
+          "blake3": "8ee0b8c00159df48ebbe4b65246aa7f8784d0c0ca54d2791c78d6cc755348475",
+          "hook": "Closing the specification-to-binary trust gap: extracting #![no_std] Rust MIR via Charon + Aeneas with 0 opaque axioms and replaying across 6 independent Lean kernels.",
+          "transcript": "First, instead of hand-writing a separate math model that might drift from real code, Inria Charon and Aeneas translate actual no-std Rust compiler intermediate code into Lean 4 with zero opaque axioms. Second, all seven extracted Rust kernels are machine-checked for total panic-freedom, integer overflow safety, and exact mathematical refinement alongside constructive counterexamples where bounds break. Third, every proof term is replayed from scratch across six independent verifiers—Lean paranoid, lean4lean, nanoda, con-leche, con-ron, and Lean default—across more than 58,600 declarations. Even when a paper theorem is valid, a single signed division or cast overflow in Rust can panic at runtime unless the compiler's own MIR representation is extracted and proved. Across Kulisch tile guards, DSP48E2 dual-INT8 packing, 6-channel RRNS fault codes, Walsh-Hadamard butterflies, Antisym40 mirrors, and authority gates, all six kernels pass under Signed Provenance, Self-Checked.",
+          "cues": [
+            {
+              "start": 0.3,
+              "end": 5.356,
+              "text": "First, instead of hand-writing a separate math model that might drift from real code,"
+            },
+            {
+              "start": 5.356,
+              "end": 12.257,
+              "text": "Inria Charon and Aeneas translate actual no-std Rust compiler intermediate code into Lean 4 with zero opaque axioms."
+            },
+            {
+              "start": 12.677,
+              "end": 17.68,
+              "text": "Second, all seven extracted Rust kernels are machine-checked for total panic-freedom,"
+            },
+            {
+              "start": 17.68,
+              "end": 24.567,
+              "text": "integer overflow safety, and exact mathematical refinement alongside constructive counterexamples where bounds break."
+            },
+            {
+              "start": 24.987,
+              "end": 31.926,
+              "text": "Third, every proof term is replayed from scratch across six independent verifiers—Lean paranoid,"
+            },
+            {
+              "start": 31.926,
+              "end": 38.649,
+              "text": "lean4lean, nanoda, con-leche, con-ron, and Lean default—across more than 58,600 declarations."
+            },
+            {
+              "start": 39.069,
+              "end": 43.705,
+              "text": "Even when a paper theorem is valid, a single signed division or cast overflow in"
+            },
+            {
+              "start": 43.705,
+              "end": 49.21,
+              "text": "Rust can panic at runtime unless the compiler's own MIR representation is extracted and proved."
+            },
+            {
+              "start": 49.63,
+              "end": 57.579,
+              "text": "Across Kulisch tile guards, DSP48E2 dual-INT8 packing, 6-channel RRNS fault codes, Walsh-Hadamard butterflies,"
+            },
+            {
+              "start": 57.579,
+              "end": 64.733,
+              "text": "Antisym40 mirrors, and authority gates, all six kernels pass under Signed Provenance, Self-Checked."
+            }
+          ]
+        },
+        "90s": {
+          "video_url": "/media/tv/films/rust-to-lean-six-kernel-extraction-90s.mp4",
+          "vtt_url": "/media/tv/captions/rust-to-lean-six-kernel-extraction-90s.vtt",
+          "duration_s": 109.3,
+          "bytes": 9226180,
+          "sha256": "c152f03a833891ba5a7a1d5d2fbf3523212bcfd89b0d62155dd02e82800c0ede",
+          "blake3": "4ea86ea83785d03c445f6995d40dd4fb9c15b6dcb4ff1ce67037e3ae85c8a4f3",
+          "hook": "Full briefing on Study #38: mechanical Rust MIR extraction via Charon + Aeneas, signed tmod/tdiv DSP48E2 refinement, constructive tightness witnesses, and 6-kernel independent replay.",
+          "transcript": "First, instead of hand-writing a separate math model that might drift from real code, Inria Charon and Aeneas translate actual no-std Rust compiler intermediate code into Lean 4 with zero opaque axioms. Second, all seven extracted Rust kernels are machine-checked for total panic-freedom, integer overflow safety, and exact mathematical refinement alongside constructive counterexamples where bounds break. Third, every proof term is replayed from scratch across six independent verifiers—Lean paranoid, lean4lean, nanoda, con-leche, con-ron, and Lean default—across more than 58,600 declarations. Formal verification sceptics rightly ask two questions: does the Lean file actually match the shipping Rust code, and could a bug in preconditions or in one proof checker silently admit a false claim? Charon lowers no-std Rust MIR into structured LLBC and Aeneas emits pure Result-monad Lean functions with zero opaque axioms, while paired counterexample theorems test the exact failure boundary. In WaiosRingsVerify_Spec.lean, Theorem 2 bridges Rust signed truncating modulo at 262,144 to prove dual INT8 packing never overflows i32 or i64 and unpacks both products exactly. Paired witnesses construct exact rounding at 2^24 plus 1 and 9-tap DSP48E2 crosstalk at minus 145,161, while lean4lean, nanoda, con-leche, con-ron, and Lean paranoid all replay zero-sorry proofs. LLVM backend lowering below MIR is cross-checked empirically by our 11-ISA bit-invariance gauntlet rather than assumed formal, and this study carries strictly unmetered status under Signed Provenance, Self-Checked.",
+          "cues": [
+            {
+              "start": 0.3,
+              "end": 5.356,
+              "text": "First, instead of hand-writing a separate math model that might drift from real code,"
+            },
+            {
+              "start": 5.356,
+              "end": 12.257,
+              "text": "Inria Charon and Aeneas translate actual no-std Rust compiler intermediate code into Lean 4 with zero opaque axioms."
+            },
+            {
+              "start": 12.677,
+              "end": 17.68,
+              "text": "Second, all seven extracted Rust kernels are machine-checked for total panic-freedom,"
+            },
+            {
+              "start": 17.68,
+              "end": 24.567,
+              "text": "integer overflow safety, and exact mathematical refinement alongside constructive counterexamples where bounds break."
+            },
+            {
+              "start": 24.987,
+              "end": 31.926,
+              "text": "Third, every proof term is replayed from scratch across six independent verifiers—Lean paranoid,"
+            },
+            {
+              "start": 31.926,
+              "end": 38.649,
+              "text": "lean4lean, nanoda, con-leche, con-ron, and Lean default—across more than 58,600 declarations."
+            },
+            {
+              "start": 39.069,
+              "end": 43.225,
+              "text": "Formal verification sceptics rightly ask two questions: does the Lean file"
+            },
+            {
+              "start": 43.225,
+              "end": 46.426,
+              "text": "actually match the shipping Rust code, and could a bug in"
+            },
+            {
+              "start": 46.426,
+              "end": 50.188,
+              "text": "preconditions or in one proof checker silently admit a false claim?"
+            },
+            {
+              "start": 50.608,
+              "end": 58.462,
+              "text": "Charon lowers no-std Rust MIR into structured LLBC and Aeneas emits pure Result-monad Lean functions with zero opaque axioms,"
+            },
+            {
+              "start": 58.462,
+              "end": 62.797,
+              "text": "while paired counterexample theorems test the exact failure boundary."
+            },
+            {
+              "start": 63.217,
+              "end": 71.63,
+              "text": "In WaiosRingsVerify_Spec.lean, Theorem 2 bridges Rust signed truncating modulo at 262,144 to prove"
+            },
+            {
+              "start": 71.63,
+              "end": 78.411,
+              "text": "dual INT8 packing never overflows i32 or i64 and unpacks both products exactly."
+            },
+            {
+              "start": 78.831,
+              "end": 87.762,
+              "text": "Paired witnesses construct exact rounding at 2^24 plus 1 and 9-tap DSP48E2 crosstalk at minus 145,161,"
+            },
+            {
+              "start": 87.762,
+              "end": 95.817,
+              "text": "while lean4lean, nanoda, con-leche, con-ron, and Lean paranoid all replay zero-sorry proofs."
+            },
+            {
+              "start": 96.237,
+              "end": 103.607,
+              "text": "LLVM backend lowering below MIR is cross-checked empirically by our 11-ISA bit-invariance gauntlet rather than assumed formal,"
+            },
+            {
+              "start": 103.607,
+              "end": 108.696,
+              "text": "and this study carries strictly unmetered status under Signed Provenance, Self-Checked."
+            }
+          ]
+        },
+        "180s": {
+          "video_url": "/media/tv/films/rust-to-lean-six-kernel-extraction-180s.mp4",
+          "vtt_url": "/media/tv/captions/rust-to-lean-six-kernel-extraction-180s.vtt",
+          "duration_s": 174.95,
+          "bytes": 14352376,
+          "sha256": "eb27e749cc38cb169b0a9d30279046ee45d7879b8429179a6ff39b6199d4756e",
+          "blake3": "df996da44f1f616e2f87f65149a7b0df825d14583b2cf1f3f89cf3f12af2f3fa",
+          "hook": "Three-minute deep cut into Study #38: closing the spec-to-binary gap with Inria Charon + Aeneas Rust MIR extraction, 7 total functional refinements, constructive boundary counterexamples, and 6-kernel replay.",
+          "transcript": "First, instead of hand-writing a separate math model that might drift from real code, Inria Charon and Aeneas translate actual no-std Rust compiler intermediate code into Lean 4 with zero opaque axioms. Second, all seven extracted Rust kernels are machine-checked for total panic-freedom, integer overflow safety, and exact mathematical refinement alongside constructive counterexamples where bounds break. Third, every proof term is replayed from scratch across six independent verifiers—Lean paranoid, lean4lean, nanoda, con-leche, con-ron, and Lean default—across more than 58,600 declarations. In most verified systems papers, humans transcribe C or Rust algorithms into Lean by hand. If the Rust code uses 32-bit signed truncating division while Lean uses mathematical integers, subtle edge bugs slip right through. Using Charon and Aeneas nightly-2026.11.23, our #![no_std] Rust crate extracts mechanically into 5,598 bytes of pure Lean 4 (SHA-256 ee3c1d52) where every cast, shift, and division carries an explicit overflow obligation. WaiosRingsVerify_Spec.lean proves total Result.ok refinement across all seven kernels: binary32 tile guards, dual-INT8 DSP48E2 port packing, 6-channel coprime residue encoding and Hamming distance, Sylvester butterflies, Antisym40 mirrors, and authority gates. To guarantee no theorem is vacuously true, we prove paired failure witnesses: binary32 rounds 16,777,217 = 2^24 + 1, a ninth DSP48E2 tap overflows -131,072 at -145,161, and +-1,890,071,541 breaks single-fault RRNS uniqueness. Exported kernel environments replay cleanly across Lean 4.36 paranoid, lean4lean in Lean, nanoda in Rust with sorryAx barred, and con-leche plus con-ron across 58,647 verified declarations. In this cutaway, Rust MIR flows through Charon and Aeneas into a six-verifier hexagon above MIR, while our eleven-architecture binary gauntlet empirically checks LLVM machine-code lowering below MIR. Charon and Aeneas verify Rust MIR rather than raw transistor netlists or LLVM assembly emission, and because proof checking is purely mathematical, energy is reported strictly as unmetered. Explore the extracted Lean files, tightness witnesses, and six-kernel receipts at research.openie.dev/papers/rust-to-lean-six-kernel-extraction/ under Signed Provenance, Self-Checked.",
+          "cues": [
+            {
+              "start": 0.3,
+              "end": 5.356,
+              "text": "First, instead of hand-writing a separate math model that might drift from real code,"
+            },
+            {
+              "start": 5.356,
+              "end": 12.257,
+              "text": "Inria Charon and Aeneas translate actual no-std Rust compiler intermediate code into Lean 4 with zero opaque axioms."
+            },
+            {
+              "start": 12.677,
+              "end": 17.68,
+              "text": "Second, all seven extracted Rust kernels are machine-checked for total panic-freedom,"
+            },
+            {
+              "start": 17.68,
+              "end": 24.567,
+              "text": "integer overflow safety, and exact mathematical refinement alongside constructive counterexamples where bounds break."
+            },
+            {
+              "start": 24.987,
+              "end": 31.926,
+              "text": "Third, every proof term is replayed from scratch across six independent verifiers—Lean paranoid,"
+            },
+            {
+              "start": 31.926,
+              "end": 38.649,
+              "text": "lean4lean, nanoda, con-leche, con-ron, and Lean default—across more than 58,600 declarations."
+            },
+            {
+              "start": 39.069,
+              "end": 43.811,
+              "text": "In most verified systems papers, humans transcribe C or Rust algorithms"
+            },
+            {
+              "start": 43.811,
+              "end": 48.153,
+              "text": "into Lean by hand. If the Rust code uses 32-bit signed truncating"
+            },
+            {
+              "start": 48.153,
+              "end": 53.764,
+              "text": "division while Lean uses mathematical integers, subtle edge bugs slip right through."
+            },
+            {
+              "start": 54.184,
+              "end": 64.82,
+              "text": "Using Charon and Aeneas nightly-2026.11.23, our #![no_std] Rust crate extracts mechanically into 5,598 bytes of"
+            },
+            {
+              "start": 64.82,
+              "end": 75.264,
+              "text": "pure Lean 4 (SHA-256 ee3c1d52) where every cast, shift, and division carries an explicit overflow obligation."
+            },
+            {
+              "start": 75.684,
+              "end": 86.437,
+              "text": "WaiosRingsVerify_Spec.lean proves total Result.ok refinement across all seven kernels: binary32 tile guards, dual-INT8 DSP48E2 port packing,"
+            },
+            {
+              "start": 86.437,
+              "end": 95.576,
+              "text": "6-channel coprime residue encoding and Hamming distance, Sylvester butterflies, Antisym40 mirrors, and authority gates."
+            },
+            {
+              "start": 95.996,
+              "end": 104.04,
+              "text": "To guarantee no theorem is vacuously true, we prove paired failure"
+            },
+            {
+              "start": 104.04,
+              "end": 111.962,
+              "text": "witnesses: binary32 rounds 16,777,217 = 2^24 + 1, a ninth DSP48E2"
+            },
+            {
+              "start": 111.962,
+              "end": 123.176,
+              "text": "tap overflows -131,072 at -145,161, and +-1,890,071,541 breaks single-fault RRNS uniqueness."
+            },
+            {
+              "start": 123.596,
+              "end": 130.272,
+              "text": "Exported kernel environments replay cleanly across Lean 4.36 paranoid, lean4lean in Lean,"
+            },
+            {
+              "start": 130.272,
+              "end": 137.698,
+              "text": "nanoda in Rust with sorryAx barred, and con-leche plus con-ron across 58,647 verified declarations."
+            },
+            {
+              "start": 138.118,
+              "end": 144.316,
+              "text": "In this cutaway, Rust MIR flows through Charon and Aeneas into a six-verifier hexagon above MIR,"
+            },
+            {
+              "start": 144.316,
+              "end": 150.902,
+              "text": "while our eleven-architecture binary gauntlet empirically checks LLVM machine-code lowering below MIR."
+            },
+            {
+              "start": 151.322,
+              "end": 157.189,
+              "text": "Charon and Aeneas verify Rust MIR rather than raw transistor netlists or LLVM assembly emission,"
+            },
+            {
+              "start": 157.189,
+              "end": 162.812,
+              "text": "and because proof checking is purely mathematical, energy is reported strictly as unmetered."
+            },
+            {
+              "start": 163.232,
+              "end": 166.53,
+              "text": "Explore the extracted Lean files, tightness witnesses,"
+            },
+            {
+              "start": 166.53,
+              "end": 174.347,
+              "text": "and six-kernel receipts at research.openie.dev/papers/rust-to-lean-six-kernel-extraction/ under Signed Provenance, Self-Checked."
             }
           ]
         }
@@ -4081,7 +6288,7 @@
         "180s": {
           "video_url": "/media/tv/films/lut-adapt-180s.mp4",
           "vtt_url": "/media/tv/captions/lut-adapt-180s.vtt",
-          "duration_s": 221.0,
+          "duration_s": 221,
           "bytes": 21913030,
           "sha256": "a0fa6cdd999e210211f990362b8acf902420cd4e1df7642d4eab0144116c5760",
           "hook": "Three-minute architectural tour of LUT-Adapt v3.6 (@ f40d642): 175.07 MB enwik9, 25/25 ARC-AGI-3 campaign search, 20-fabric waiOS, 970 MB sparse streaming, Thor shunts, 133 MHz openXC7, and 194 Lean proofs.",
@@ -5644,11 +7851,11 @@
             },
             {
               "start": 172.824,
-              "end": 179.0,
+              "end": 179,
               "text": "differences even after path remapping, all energy figures come from on-chip Linux counters rather than"
             },
             {
-              "start": 179.0,
+              "start": 179,
               "end": 185.114,
               "text": "a wall wattmeter, and external sources seen only as search snippets carry explicit disclosure badges."
             }
@@ -6828,7 +9035,7 @@
         "90s": {
           "video_url": "/media/tv/films/ai-reads-human-90s.mp4",
           "vtt_url": "/media/tv/captions/ai-reads-human-90s.vtt",
-          "duration_s": 92.0,
+          "duration_s": 92,
           "bytes": 3971398,
           "sha256": "9b0a0d6dfdb0002f6b69649541f6db9cfd264cdb1af231b25dfc66653545ec5b",
           "hook": "Measuring the translation tax across twenty thousand structured records, thirty-four workloads, and one hundred seventy isolated runs.",
@@ -7140,7 +9347,7 @@
         "45s": {
           "video_url": "/media/tv/films/spellcheck-45s.mp4",
           "vtt_url": "/media/tv/captions/spellcheck-45s.vtt",
-          "duration_s": 50.0,
+          "duration_s": 50,
           "bytes": 3096060,
           "sha256": "fe02b887b0d779d3b536396f883ab0f407516ebb8adafda2bb34727b3bffb87c",
           "hook": "How dated software ads from 1981 to today reveal what AI must accomplish to serve seven billion people.",
@@ -7239,11 +9446,11 @@
             },
             {
               "start": 24.677,
-              "end": 30.0,
+              "end": 30,
               "text": "Imagine mailing every sentence you write to a distant typing bureau and paying by"
             },
             {
-              "start": 30.0,
+              "start": 30,
               "end": 34.995,
               "text": "the word just to spot a typo. That sounds ridiculous for spelling today, yet"
             },
@@ -7490,7 +9697,7 @@
             },
             {
               "start": 20.771,
-              "end": 23.0,
+              "end": 23,
               "text": "making those forecasts too high."
             }
           ]
@@ -7963,7 +10170,7 @@
         "180s": {
           "video_url": "/media/tv/films/interface-economics-180s.mp4",
           "vtt_url": "/media/tv/captions/interface-economics-180s.vtt",
-          "duration_s": 195.0,
+          "duration_s": 195,
           "bytes": 8242229,
           "sha256": "c68e5732de3947353c6f1bff9c20eb9a8a5e83324d994fc769669009dc09331d",
           "hook": "A three-minute look at why software disasters strike at team boundaries, how failure costs are miscounted, and how automated checks pay off.",
@@ -10782,7 +12989,7 @@
             },
             {
               "start": 168.479,
-              "end": 176.0,
+              "end": 176,
               "text": "battery rail, or wireless communication link obeys those axioms in nature always demands reproducible physical lab tests."
             }
           ]

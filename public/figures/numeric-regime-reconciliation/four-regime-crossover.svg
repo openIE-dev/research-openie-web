@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="800" viewBox="0 0 1240 800" role="img" aria-labelledby="num1-t num1-d">
+  <title id="num1-t">Cache-Residency Crossover Between Sub-Bit LUT6 and Pinned f32 SIMD FPU, and the Four-Regime Numeric Discipline</title>
+  <desc id="num1-d">Two-panel technical figure. Left panel shows measured hardware crossover on [256 x 1024] projections: Block64 LUT6 (15.1 KB) beats f32 SIMD FPU (1.05 MB) on 1 MB L2-cache NVIDIA Jetson Thor at Batch=1 by 1.22x speed and 1.18x TI INA238 measured_j, whereas cache-hot L2/L3 or Batch=64 vertically vectorized [f32; 8] SIMD FPU wins by 1.55x to 4.75x in speed and up to 4.65x in joules at 0 ULP drift, while preserving 256/256 AdamW 10^-15 updates where Q24 flushes 100 percent to 0. Right panel maps the Four-Regime Numeric Selection Discipline (Regimes I through IV).</desc>
+  <defs>
+    <linearGradient id="bg-num1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#040814"/>
+      <stop offset="52%" stop-color="#07182d"/>
+      <stop offset="100%" stop-color="#042422"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1240" height="800" rx="16" fill="url(#bg-num1)"/>
+
+  <text x="30" y="40" fill="#f8fafc" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="20.5" font-weight="800">Refuting Anti-Float &amp; Pro-Float Dogmas: Cache Crossover &amp; the Four-Regime Numeric Discipline</text>
+  <text x="30" y="63" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11.2">Sections 1, 2 &amp; 4.1 · Self-Corrected s390x QEMU 5.1.0 Audit (10/10 Exact 0.9999399566476458) · 576 vs. 4,096 Wallace Multiplier Gates</text>
+
+  <!-- LEFT PANEL: Empirical Crossover -->
+  <rect x="26" y="82" width="600" height="690" rx="14" fill="#0d1729" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.6"/>
+  <text x="46" y="110" fill="#22d3ee" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800">A. Empirical Crossover: 15.1 KB LUT6 vs. 1.05 MB [f32; 8] FPU</text>
+  <text x="46" y="130" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">[256 x 1024] Projection (69.41x Footprint Ratio) · H_proc = 0 (BLAKE3 1407af32...)</text>
+
+  <!-- Table Header -->
+  <rect x="46" y="146" width="560" height="28" rx="5" fill="#1e293b"/>
+  <text x="56" y="164" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2" font-weight="700">Host &amp; Cache / Batch</text>
+  <text x="236" y="164" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2" font-weight="700">Block64 LUT6</text>
+  <text x="368" y="164" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2" font-weight="700">Pinned f32 FPU</text>
+  <text x="500" y="164" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2" font-weight="700">Winner</text>
+
+  <!-- Row 1: Thor B=1 -->
+  <rect x="46" y="180" width="560" height="58" rx="8" fill="#1f190b" stroke="#fbbf24" stroke-width="1.3"/>
+  <text x="56" y="202" fill="#fde68a" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">Thor (1MB L2 · B=1)</text>
+  <text x="56" y="222" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="9.8">INA238 measured_j · Spill</text>
+  <text x="236" y="204" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" font-weight="700">53.67 µs</text>
+  <text x="236" y="222" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10">1,677.4 µJ</text>
+  <text x="368" y="204" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">65.69 µs</text>
+  <text x="368" y="222" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10">1,978.4 µJ</text>
+  <text x="500" y="204" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" font-weight="800">LUT6 1.22x</text>
+  <text x="500" y="222" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10" font-weight="700">1.18x J win</text>
+
+  <!-- Row 2: Thor B=64 -->
+  <rect x="46" y="244" width="560" height="54" rx="8" fill="#0d242c" stroke="#22d3ee" stroke-width="1.1"/>
+  <text x="56" y="265" fill="#7dd3fc" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">Thor (INA238 · B=64)</text>
+  <text x="56" y="284" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="9.8">measured_j · Amortized</text>
+  <text x="236" y="267" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">53.13 µs</text>
+  <text x="236" y="284" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10">1,430.7 µJ</text>
+  <text x="368" y="267" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" font-weight="700">32.00 µs</text>
+  <text x="368" y="284" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10" font-weight="700">874.5 µJ</text>
+  <text x="500" y="267" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" font-weight="800">f32 1.66x</text>
+  <text x="500" y="284" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10" font-weight="700">1.64x J win</text>
+
+  <!-- Row 3: M3U B=1 -->
+  <rect x="46" y="304" width="560" height="54" rx="8" fill="#131e33" stroke="#334155" stroke-width="1"/>
+  <text x="56" y="325" fill="#e2e8f0" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">M3 Ultra (32MB L2 · B=1)</text>
+  <text x="56" y="344" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="9.8">AMU reported_j · L2-hot</text>
+  <text x="236" y="327" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">46.62 µs</text>
+  <text x="236" y="344" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10">206.1 µJ</text>
+  <text x="368" y="327" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" font-weight="700">30.10 µs</text>
+  <text x="368" y="344" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10" font-weight="700">189.5 µJ</text>
+  <text x="500" y="327" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" font-weight="800">f32 1.55x</text>
+  <text x="500" y="344" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10">1.09x J win</text>
+
+  <!-- Row 4: M3U B=64 -->
+  <rect x="46" y="364" width="560" height="54" rx="8" fill="#131e33" stroke="#334155" stroke-width="1"/>
+  <text x="56" y="385" fill="#e2e8f0" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">M3 Ultra (AMU · B=64)</text>
+  <text x="56" y="404" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="9.8">reported_j · NEON [f32;8]</text>
+  <text x="236" y="387" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">45.79 µs</text>
+  <text x="236" y="404" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10">168.7 µJ</text>
+  <text x="368" y="387" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" font-weight="700">17.79 µs</text>
+  <text x="368" y="404" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10" font-weight="700">100.9 µJ</text>
+  <text x="500" y="387" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" font-weight="800">f32 2.57x</text>
+  <text x="500" y="404" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10" font-weight="700">1.67x J win</text>
+
+  <!-- Row 5: Zen 5 B=1 -->
+  <rect x="46" y="424" width="560" height="54" rx="8" fill="#131e33" stroke="#334155" stroke-width="1"/>
+  <text x="56" y="445" fill="#e2e8f0" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">Zen 5 (32MB L3 · B=1)</text>
+  <text x="56" y="464" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="9.8">RAPL reported_j · L3-hot</text>
+  <text x="236" y="447" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">85.42 µs</text>
+  <text x="236" y="464" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10">9,049.4 µJ</text>
+  <text x="368" y="447" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" font-weight="700">45.19 µs</text>
+  <text x="368" y="464" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10" font-weight="700">4,501.1 µJ</text>
+  <text x="500" y="447" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" font-weight="800">f32 1.89x</text>
+  <text x="500" y="464" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10" font-weight="700">2.01x J win</text>
+
+  <!-- Row 6: Zen 5 B=64 -->
+  <rect x="46" y="484" width="560" height="58" rx="8" fill="#062c24" stroke="#34d399" stroke-width="1.4"/>
+  <text x="56" y="506" fill="#6ee7b7" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">Zen 5 (RAPL · B=64)</text>
+  <text x="56" y="526" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="9.8">reported_j · 512b FPU</text>
+  <text x="236" y="508" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">85.09 µs</text>
+  <text x="236" y="526" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10">8,490.5 µJ</text>
+  <text x="368" y="508" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" font-weight="700">17.91 µs</text>
+  <text x="368" y="526" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10" font-weight="700">1,825.9 µJ</text>
+  <text x="500" y="508" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" font-weight="800">f32 4.75x</text>
+  <text x="500" y="526" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10" font-weight="700">4.65x J win</text>
+
+  <!-- Gate Physics + AdamW Box -->
+  <rect x="46" y="556" width="560" height="196" rx="10" fill="#171426" stroke="#a78bfa" stroke-width="1.3"/>
+  <text x="64" y="582" fill="#c4b5fd" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="800">Why Fixed-Point Q24 Alone Fails (Range &amp; O(W^2) Silicon Gates)</text>
+  <text x="64" y="606" fill="#fda4af" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">• AdamW Δv = (1-β2)g^2 ~ 10^-15: Q24 flushes 256/256 (100%) to ZERO!</text>
+  <text x="64" y="628" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">• IEEE-754 f64 spans 616 decades (2.2e-308..1.8e+308) @ 2^-53 rel. err.</text>
+  <text x="64" y="650" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">• Wallace Mul Gates: i64x64 = 4,096 vs f64 = 2,809 vs f32 = 576 (7.1x!)</text>
+  <text x="64" y="672" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6">• 4 True Drift Sources: (1) SIMD tree order, (2) -ffp-contract FMA,</text>
+  <text x="64" y="692" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6">  (3) pre-CORE-MATH libm (0.5–3 ULP), (4) FTZ/DAZ &amp; NaN payload bits.</text>
+  <text x="64" y="718" fill="#7dd3fc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6" font-weight="700">Vertical [f32; 8] Pairwise Binary k-Tree GEMM -&gt; 0 ULP Across All ISAs!</text>
+  <text x="64" y="738" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2">Self-Correction: H32 s390x 3.76e-6 was QEMU 5.1.0 TCG z/Vector aliasing</text>
+
+  <!-- RIGHT PANEL: 4-Regime Selection Discipline -->
+  <rect x="648" y="82" width="566" height="690" rx="14" fill="#0d1729" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.6"/>
+  <text x="668" y="110" fill="#34d399" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800">B. Four-Regime Numeric Selection Discipline</text>
+  <text x="668" y="130" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">Static I16 joule.shape Dispatch by Cache Residency, Batch &amp; Condition κ</text>
+
+  <rect x="668" y="148" width="526" height="140" rx="10" fill="#1e1a0d" stroke="#fbbf24" stroke-width="1.4"/>
+  <text x="686" y="174" fill="#fde68a" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="800">Regime I · Bandwidth-Bound Cold Decode &amp; Edge SRAM</text>
+  <text x="686" y="198" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">Condition: Batch = 1..4 &amp; |W| &gt; L2/L3 Cache (or MCU/Tensix SRAM)</text>
+  <text x="686" y="220" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" font-weight="700">Substrate: Block64-QAT JouleBit-LUT6 / E8 VQ (0.461–1.45 BPW, Q24)</text>
+  <text x="686" y="242" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">Physics: Cuts DRAM byte traffic 69.4x; wins 1.22x speed &amp; 1.18x J</text>
+  <text x="686" y="262" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">on 1 MB-L2 Jetson Thor; packs 69x more weights into on-tile SRAM.</text>
+
+  <rect x="668" y="302" width="526" height="140" rx="10" fill="#0d2236" stroke="#22d3ee" stroke-width="1.4"/>
+  <text x="686" y="328" fill="#22d3ee" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="800">Regime II · Compute-Bound Prefill &amp; Cache-Hot Layers</text>
+  <text x="686" y="352" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">Condition: Batch &gt;= 16–64 OR |W| &lt;= 32 MB L2/L3 Cache</text>
+  <text x="686" y="374" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" font-weight="700">Substrate: Ring R8 Vertical [f32; 8] Pairwise OR R3 K_tile &lt;= 512</text>
+  <text x="686" y="396" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">Physics: 576-gate f32 FPU &amp; systolic Tensor Cores beat LUT6 gather</text>
+  <text x="686" y="416" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">by 1.66x–4.75x speed and 1.64x–4.65x joules with 0 ULP drift.</text>
+
+  <rect x="668" y="456" width="526" height="140" rx="10" fill="#171429" stroke="#a78bfa" stroke-width="1.4"/>
+  <text x="686" y="482" fill="#c4b5fd" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="800">Regime III · Multi-Scale Optimization, Physics &amp; Geometry</text>
+  <text x="686" y="506" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">Condition: AdamW moments (10^-15), RoPE/Softmax, CAD/PDE (κ &lt;= 10^30)</text>
+  <text x="686" y="528" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" font-weight="700">Substrate: IEEE-754 f32/f64 + FMA-Free Dot2 (106-bit) + CORE-MATH</text>
+  <text x="686" y="550" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">Physics: Veltkamp + Dekker TwoProd + Knuth TwoSum recovers 0 ULP</text>
+  <text x="686" y="570" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">where naive f64 cancels to 0.0, without hardware FMA dependence.</text>
+
+  <rect x="668" y="610" width="526" height="142" rx="10" fill="#062c24" stroke="#34d399" stroke-width="1.6"/>
+  <text x="686" y="636" fill="#6ee7b7" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="800">Regime IV · Thermodynamic Ledgers &amp; Parallel All-Reduce</text>
+  <text x="686" y="660" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">Condition: JouleDB energy receipts (10^-21 J Landauer to 10^+120 J)</text>
+  <text x="686" y="682" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" font-weight="700">Substrate: ExactF64Superaccumulator ([u64; 68] = 4,352 bits = 544 B)</text>
+  <text x="686" y="704" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">Physics: 0 intermediate rounding across 2^-2148..2^+2203; 100%</text>
+  <text x="686" y="724" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">associative parallel merge(); immune to -1.0 J cancellation bug.</text>
+</svg>

@@ -1,0 +1,22 @@
+---
+import PaperLayout from '../../layouts/PaperLayout.astro';
+import { Content, getHeadings, frontmatter } from '../../content/papers/rust-to-lean-six-kernel-extraction.md';
+
+const headings = getHeadings();
+---
+
+<PaperLayout
+  title={frontmatter.title}
+  deck={frontmatter.deck}
+  status={frontmatter.status}
+  author={frontmatter.author}
+  figuresHref={frontmatter.figures}
+  pdfHref={frontmatter.pdf}
+  description="Eliminating model-to-implementation transcription drift and single-kernel trust blind spots via zero-axiom Charon/Aeneas Rust-to-Lean functional extraction, paired constructive boundary witnesses, and six-kernel independent Lean 4.36.0 proof replay."
+  headings={headings}
+  paperId={frontmatter.id}
+  basePath="/papers/"
+  genre="Research paper: formal verification, Rust-to-Lean functional extraction, constructive boundary witnesses, and multi-kernel proof replay"
+>
+  <Content />
+</PaperLayout>

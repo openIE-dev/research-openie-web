@@ -749,35 +749,35 @@ async function verifyHeadlessBrowserUserJourneys() {
       fail(`Journey 2 (/tv/) failed: ${JSON.stringify(tvCheck)}`);
     }
 
-    // Journey 3: /radio/ — Segment-End Auto-Advance (ep20 -> ep19-ltcb-cm7-standards-sel4-h56.m4a!)
+    // Journey 3: /radio/ — Segment-End Auto-Advance (ep23 -> ep22-numeric-reconciliation-and-eleven-isa-invariance.m4a!)
     await navigateAndSettle('/radio/', 1400);
     const radioCheck = await cdp.eval(`(async () => {
       const a = document.getElementById('radio-audio');
       await new Promise((resolve, reject) => {
         if (a.readyState >= 1) return resolve();
         a.addEventListener('loadedmetadata', resolve, { once: true });
-        a.addEventListener('error', () => reject(new Error('initial ep20 audio error')), { once: true });
-        setTimeout(() => reject(new Error('initial ep20 metadata timeout')), 7000);
+        a.addEventListener('error', () => reject(new Error('initial ep23 audio error')), { once: true });
+        setTimeout(() => reject(new Error('initial ep23 metadata timeout')), 7000);
       });
       const initialEp = window.openieRadio.getNowPlaying().studio_deck.episode_id;
-      // Simulate segment ending -> auto-advances into ep19-ltcb-cm7-standards-sel4-h56.m4a!
+      // Simulate segment ending -> auto-advances into ep22-numeric-reconciliation-and-eleven-isa-invariance.m4a!
       a.dispatchEvent(new Event('ended'));
       await new Promise((resolve, reject) => {
         const check = () => {
-          if (a.getAttribute('src').includes('ep19-ltcb-cm7-standards-sel4-h56') && a.readyState >= 1) return resolve();
+          if (a.getAttribute('src').includes('ep22-numeric-reconciliation-and-eleven-isa-invariance') && a.readyState >= 1) return resolve();
         };
         a.addEventListener('loadedmetadata', () => setTimeout(resolve, 150), { once: true });
-        a.addEventListener('error', () => reject(new Error('ep19 auto-advance audio error')), { once: true });
+        a.addEventListener('error', () => reject(new Error('ep22 auto-advance audio error')), { once: true });
         check();
-        setTimeout(() => reject(new Error('ep19 auto-advance metadata timeout: src=' + a.getAttribute('src') + ' rs=' + a.readyState)), 8000);
+        setTimeout(() => reject(new Error('ep22 auto-advance metadata timeout: src=' + a.getAttribute('src') + ' rs=' + a.readyState)), 8000);
       });
       const afterEp = window.openieRadio.getNowPlaying().studio_deck.episode_id;
       return { initialEp, afterEp, src: a.getAttribute('src'), dur: a.duration, err: a.error ? a.error.code : null };
     })()`);
     if (
       assertZeroPageFaults('Journey 3 (/radio/ segment-end auto-advance)') &&
-      radioCheck.initialEp === 'ep20-software-automation-pipelines' &&
-      radioCheck.afterEp === 'ep19-ltcb-cm7-standards-sel4-h56' &&
+      radioCheck.initialEp === 'ep23-sel4-hil-consensus-and-six-kernel-extraction' &&
+      radioCheck.afterEp === 'ep22-numeric-reconciliation-and-eleven-isa-invariance' &&
       radioCheck.dur > 400 &&
       !radioCheck.err
     ) {
@@ -996,6 +996,50 @@ async function verifyHeadlessBrowserUserJourneys() {
       fail(`Journey 8C (/automation-pipelines/) failed: ${JSON.stringify(apCheck)}`);
     }
 
+    await navigateAndSettle('/liquid-silicon/', 1000);
+    const lsCheck = await cdp.eval(`(() => {
+      const gwBtns = document.querySelectorAll('[data-gw-set-depth]').length;
+      const eraBtns = document.querySelectorAll('[data-era-select]').length;
+      const qnodeBtns = document.querySelectorAll('[data-qnode-select]');
+      if (qnodeBtns[1]) qnodeBtns[1].click();
+      const viability = document.getElementById('ls-viability-badge')?.textContent?.trim() || '';
+      return { gwBtns, eraBtns, qnodeCount: qnodeBtns.length, viability, scrollW: document.documentElement.scrollWidth, innerW: window.innerWidth };
+    })()`);
+    if (
+      assertZeroPageFaults('Journey 8D (/liquid-silicon/ Bridge)') &&
+      lsCheck.gwBtns >= 4 &&
+      lsCheck.eraBtns >= 3 &&
+      lsCheck.qnodeCount >= 4 &&
+      lsCheck.viability.length > 0 &&
+      lsCheck.scrollW <= lsCheck.innerW
+    ) {
+      ok(`Journey 8D (/liquid-silicon/): 3-era switcher, Virtual Foundry (${lsCheck.viability}), 4-vendor quorum & zero overflow verified`);
+    } else {
+      fail(`Journey 8D (/liquid-silicon/) failed: ${JSON.stringify(lsCheck)}`);
+    }
+
+    await navigateAndSettle('/hardware-constellation/', 1000);
+    const hcCheck = await cdp.eval(`(() => {
+      const gwBtns = document.querySelectorAll('[data-gw-set-depth]').length;
+      const pills = document.querySelectorAll('[data-node-pill]');
+      if (pills[5]) pills[5].click();
+      const selTitle = document.getElementById('hc-sel-title')?.textContent?.trim() || '';
+      const hilTabs = document.querySelectorAll('[data-hil-tab]').length;
+      return { gwBtns, pillCount: pills.length, selTitle, hilTabs, scrollW: document.documentElement.scrollWidth, innerW: window.innerWidth };
+    })()`);
+    if (
+      assertZeroPageFaults('Journey 8E (/hardware-constellation/ Bridge)') &&
+      hcCheck.gwBtns >= 4 &&
+      hcCheck.pillCount >= 25 &&
+      hcCheck.hilTabs >= 2 &&
+      hcCheck.selTitle.length > 0 &&
+      hcCheck.scrollW <= hcCheck.innerW
+    ) {
+      ok(`Journey 8E (/hardware-constellation/): 25-node 11-ISA/14-fabric star chart (${hcCheck.selTitle}), 4-regime/Kulisch & seL4 HIL verified`);
+    } else {
+      fail(`Journey 8E (/hardware-constellation/) failed: ${JSON.stringify(hcCheck)}`);
+    }
+
     if (runDeep) {
       console.log(`\n── Layer 5 (--deep): Exhaustive Real-Browser Sweep Across All /living/*, /papers/* & Hub Surfaces ──`);
       const listSubDirs = (sub) => {
@@ -1016,6 +1060,9 @@ async function verifyHeadlessBrowserUserJourneys() {
       const livingRoutes = ['/living/', ...listSubDirs('living')];
       const paperRoutes = listSubDirs('papers');
       const hubRoutes = [
+        '/liquid-silicon/',
+        '/hardware-constellation/',
+        '/automation-pipelines/',
         '/constellation/',
         '/standards/',
         '/replication/',

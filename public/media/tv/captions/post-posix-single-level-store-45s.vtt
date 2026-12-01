@@ -1,0 +1,42 @@
+WEBVTT
+NOTE OpenIE Research TV v3.4 — post-posix-single-level-store (45s) Narrator Nylo
+
+1
+00:00:00.300 --> 00:00:08.042
+First, mapping structured tensors directly from a single-level memory store binds operators in 2.92
+
+2
+00:00:08.042 --> 00:00:15.940
+to 5.07 nanoseconds—up to 31,532 times faster than legacy file deserialization with zero heap copies.
+
+3
+00:00:16.360 --> 00:00:22.784
+Second, separating neural proposers from deterministic disposers and bounding tasks with Cinder microjoule
+
+4
+00:00:22.784 --> 00:00:28.784
+reserves cuts Jetson Thor circuit-board shunt energy 17.09 times while halting runaway agent loops.
+
+5
+00:00:29.204 --> 00:00:34.884
+Third, all six post-POSIX storage, routing, and Kulisch ledger primitives compose in safe
+
+6
+00:00:34.884 --> 00:00:40.053
+Ring-3 Rust while adding zero lines of code to the 28,001-line privileged kernel.
+
+7
+00:00:40.473 --> 00:00:44.473
+Legacy POSIX kernels tax every tensor load with file deserialization,
+
+8
+00:00:44.473 --> 00:00:50.792
+while recent agent wrappers hand probabilistic models uncontained shell authority and unbounded battery draw.
+
+9
+00:00:51.212 --> 00:00:56.619
+Zero-copy WAIOS-SLS-ZC1 binding hits 2.92 nanoseconds on M3 Ultra,
+
+10
+00:00:56.619 --> 00:01:07.843
+and our contained cascade with Cinder reserves cuts Jetson Thor TI INA238 shunt energy 17.09 times under Signed Provenance, Self-Checked.

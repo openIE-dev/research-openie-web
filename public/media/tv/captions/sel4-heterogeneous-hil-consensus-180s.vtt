@@ -1,0 +1,110 @@
+WEBVTT
+NOTE OpenIE Research TV v3.4 — sel4-heterogeneous-hil-consensus (180s) Narrator Samayra
+
+1
+00:00:00.300 --> 00:00:07.172
+First, thirty-seven isolated protection domains and three virtual machines under seL4 pass 12 of 12
+
+2
+00:00:07.172 --> 00:00:13.905
+cold reboots with 22 zero-write passive gates and 128 microjoules conserved to the exact integer.
+
+3
+00:00:14.325 --> 00:00:22.876
+Second, on Qualcomm QCM6490, six distinct on-chip engines—ARM cores, Hexagon vector DSP, QNN neural containers,
+
+4
+00:00:22.876 --> 00:00:31.736
+and Adreno GPU dot-product shaders—agree with zero-bit drift inside single-packet post-quantum-ready Ascon tunnels.
+
+5
+00:00:32.156 --> 00:00:40.827
+Third, on Alif Ensemble E7 silicon, three-epoch AES-128 flash key rotation feeds two Ethos-U55 neural
+
+6
+00:00:40.827 --> 00:00:50.100
+cores simultaneously in 432 cycles with hardware IEEE 1588 nanosecond timestamps and 144 Lean 4.36 theorems.
+
+7
+00:00:50.520 --> 00:00:55.349
+When consensus monitors run in ordinary Linux threads, a single DMA
+
+8
+00:00:55.349 --> 00:01:00.756
+or pointer bug can overwrite the referee itself. Under seL4 Microkit 2.1.0,
+
+9
+00:01:00.756 --> 00:01:07.243
+22 passive MCS protection domains verify hardware capsules through read-only shared pages.
+
+10
+00:01:07.663 --> 00:01:14.938
+On physical Particle Tachyon silicon, we deserialize a 13,460-byte QAIRT v2.42
+
+11
+00:01:14.938 --> 00:01:20.906
+.dlc container across QNN CPU and HTP backends while running HVX
+
+12
+00:01:20.906 --> 00:01:28.181
+128-byte vectors and Adreno 643 Wave-128 Vulkan compute in 131.8 microseconds.
+
+13
+00:01:28.601 --> 00:01:36.254
+On physical Alif DK-E7 Rev B4 silicon, M55_HP rotates three 128-bit OSPI0
+
+14
+00:01:36.254 --> 00:01:43.279
+AES XIP keys over SE-RTSS MHU0 and fires Ethos-U55-256 on SRAM0 and
+
+15
+00:01:43.279 --> 00:01:53.134
+Ethos-U55-128 on SRAM1 simultaneously across 22 Vela operators with zero percent CPU fallback.
+
+16
+00:01:53.554 --> 00:02:02.059
+Crossing the 100th choice-free Quad-Stack theorem milestone—103 Quad-Stack and 144 total theorems
+
+17
+00:02:02.059 --> 00:02:09.512
+with zero sorry and zero Classical.choice—Lean 4.36 checks +128 bias cancellation and
+
+18
+00:02:09.512 --> 00:02:14.159
+exact 112 + 11 + 1 + 4 = 128 microjoule conservation.
+
+19
+00:02:14.579 --> 00:02:26.838
+Five capsules seal under Epoch-3 X25519 and NIST SP 800-232 Ascon-AEAD128 in 1,397 bytes—strictly under the
+
+20
+00:02:26.838 --> 00:02:40.243
+1,472-byte Wi-Fi MTU—while Synopsys DWMAC captures 282 hardware IEEE 1588 TX timestamps at 155.56 microseconds delta.
+
+21
+00:02:40.663 --> 00:02:48.030
+In this cutaway, 3,831 static CapDL objects wire three Stage-2 virtual machines
+
+22
+00:02:48.030 --> 00:02:55.117
+and 37 protection domains across 20 custom EtherTypes from 0x88B5 to 0x88CA,
+
+23
+00:02:55.117 --> 00:03:00.711
+passing 12 of 12 cold boots and 336 of 336 consensus rounds.
+
+24
+00:03:01.131 --> 00:03:08.960
+Rounding only the eighth singular tail mode achieves exact Q8 consensus without collapsing underlying Q12 provenance digests,
+
+25
+00:03:08.960 --> 00:03:12.655
+allowing O(1) co-rollback if any downstream gate disagrees.
+
+26
+00:03:13.075 --> 00:03:17.341
+Inspect all 62 Lean proof jobs, seL4 system manifests,
+
+27
+00:03:17.341 --> 00:03:27.139
+and hardware receipts at research.openie.dev/papers/sel4-heterogeneous-hil-consensus/ under Signed Provenance, Self-Checked.

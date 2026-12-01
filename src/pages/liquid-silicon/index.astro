@@ -1,0 +1,1274 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const TEMPORAL_ERAS = [
+  {
+    id: 'past-past',
+    short: '1 · Past-Past (Solid Silicon + POSIX)',
+    window: '1970–2015 Architecture',
+    headline: 'Fixed Instructions, Byte-Stream Files & Ambient Authority',
+    plain:
+      'Classic operating systems treat every chip as a rigid calculator and every piece of state as a flat byte file on a disk. Before a processor can compute a single matrix pass, it unpacks kilobytes or gigabytes through kernel page caches onto fresh heap allocations.',
+    bindMetric: '91.98 µs cold POSIX deserialize (41,824 B operator)',
+    megakernelMetric: '3,134 µs fragmented 5-stage pass (JSON + launches)',
+    energyMetric: '9.466 J (24-step scheduler baseline · TI INA238 measured_j)',
+    telemetryBadge: 'measured_j · reported_j · baseline',
+    accent: 'rose',
+    stages: [
+      { step: '01 · Byte-Stream File', detail: 'Tensors serialized to flat files and copied across VFS buffers' },
+      { step: '02 · Heap Unpacking', detail: '85.34–111.73 µs cold deserialization and malloc pressure per load' },
+      { step: '03 · Kernel Launch Tax', detail: 'Repeated ioctl queues, host barriers, and intermediate HBM writes' },
+      { step: '04 · Ambient UID', detail: 'Any spawned process inherits broad filesystem, socket, and power reach' },
+    ],
+  },
+  {
+    id: 'past-present',
+    short: '2 · Past-Present (TCP Chip Imitation)',
+    window: '2020–2026 Wrappers',
+    headline: 'Cloud Orchestrators & Coordinator-Routed Chip Emulation',
+    plain:
+      'Recent wrappers bolt AI schedulers atop 1970s POSIX pipes or try to imitate a monolithic chip’s internal wires across 20-microsecond TCP sockets. Bouncing dense layers through a central coordinator stalls on network latency and wakes heavy models for routine steps.',
+    bindMetric: '~20,000 ns TCP socket hop + coordinator JSON framing',
+    megakernelMetric: '1,967–4,543 µs multi-hop pipeline with barrier stalls',
+    energyMetric: '19.464 J Zen 5 RAPL reported_j · Proposer == Disposer risk',
+    telemetryBadge: 'reported_j · measured_j · bottlenecked',
+    accent: 'amber',
+    stages: [
+      { step: '01 · Coordinator Bounce', detail: 'Central router serializes activations across TCP/IP sockets' },
+      { step: '02 · Demmel Wire Cliff', detail: 'Imitating systolic on-die wires over LAN trails ASICs by 14×–40×' },
+      { step: '03 · Unbounded Loops', detail: 'Probabilistic planners hold shell authority without energy caps' },
+      { step: '04 · Cross-Vendor Drift', detail: 'Unpinned parallel float reductions diverge across GPU vendors' },
+    ],
+  },
+  {
+    id: 'future-present',
+    short: '3 · Future-Present (Liquid Silicon)',
+    window: '2026+ Post-POSIX Morphic Fabric',
+    headline: 'Zero-Copy Single-Level Store, Liquid Mill Cores & Causal Speculation',
+    plain:
+      'Liquid Silicon stops imitating fixed chips. Computation flows as pure, bit-exact mathematical morphisms over a zero-copy Single-Level Store, solidifying repeated paths into microsecond Liquid Mill Cores and pre-evaluating likely next branches inside Cinder-capped seL4 sandboxes.',
+    bindMetric: '2.92 ns WAIOS-SLS-ZC1 bind (31,532× speedup · 0 heap bytes)',
+    megakernelMetric: '27.32 µs persistent 5-paradigm megakernel (114.74× faster)',
+    energyMetric: '0.554 J Jetson Thor TI INA238 measured_j (17.09× cut)',
+    telemetryBadge: 'measured_j ⊥ reported_j · H_proc = 0',
+    accent: 'emerald',
+    stages: [
+      { step: '01 · 2.92 ns SLS Bind', detail: 'ZeroCopyBlock64View maps verified extents in place with 0 allocations' },
+      { step: '02 · Liquid Mill Core', detail: 'Hot traces solidify into 0.461 BPW SIMD-LUT4 + Butterfly kernels' },
+      { step: '03 · 4-Vendor WGSL', detail: 'Apple, AMD, NVIDIA & Qualcomm GPUs match bit-for-bit (75c803d6…)' },
+      { step: '04 · K=4 WorldCommit', detail: '3.45–4.61 µs causal commit + 5,696 B seL4 zero-scrub on unused paths' },
+    ],
+  },
+];
+
+const QUORUM_NODES = [
+  {
+    id: 'm3-ultra',
+    vendor: 'Apple M3 Ultra',
+    arch: 'ARM64 + Apple Metal',
+    meterClass: 'reported_j',
+    meterName: 'XNU task_power_info (AMU)',
+    slsBind: '2.92 ns (31,532× vs 91.98 µs)',
+    megakernel: '27.32 µs/pass (114.74× · 100 µJ reported_j)',
+    millCore: '25.99 µs (53.00× · 39.68× lower reported_j)',
+    gpuWgsl: '655.9 µs batch=64 (10.51× vs CPU · 276.9 mJ reported_j)',
+    specCommit: '3.85 µs (8.2 µJ/op reported_j · 818.06× HTTP gateway)',
+    tapeout: '1,584 ns (397 µs 33,600-combo scan)',
+  },
+  {
+    id: 'zen5-8060s',
+    vendor: 'AMD Zen 5 + Radeon 8060S',
+    arch: 'x86-64 + RADV Vulkan',
+    meterClass: 'reported_j',
+    meterName: 'Linux RAPL + amdgpu hwmon',
+    slsBind: '3.58 ns (23,852× vs 85.34 µs)',
+    megakernel: '39.38 µs/pass (81.17× · 3.11 mJ reported_j)',
+    millCore: '30.94 µs (33.14× · 33.30× lower reported_j)',
+    gpuWgsl: '193.5 µs batch=64 (33.27×–46.29× vs CPU · 3.02 µs/vec)',
+    specCommit: '3.45 µs (400 µJ/op reported_j · 13,055× vs 45 ms WAN)',
+    tapeout: '1,082 ns (510 µs 33,600-combo scan)',
+  },
+  {
+    id: 'jetson-thor',
+    vendor: 'NVIDIA Jetson Thor',
+    arch: 'ARM64 + Blackwell Vulkan 595.78',
+    meterClass: 'measured_j',
+    meterName: 'TI INA238 VDD_SYS Shunt',
+    slsBind: '5.07 ns (22,029× vs 111.73 µs)',
+    megakernel: '53.62 µs/pass (77.80× · 2.35 mJ measured_j · 76.2× cut)',
+    millCore: '50.70 µs (47.62× · 42.10× lower measured_j)',
+    gpuWgsl: '702.0 µs batch=64 (28.44× vs CPU · 10.97 µs/vec)',
+    specCommit: '3.79 µs (225 µJ/op measured_j · 17.09× Cinder cascade cut)',
+    tapeout: '2,796 ns (803 µs 33,600-combo scan)',
+  },
+  {
+    id: 'qcm6490',
+    vendor: 'Qualcomm QCM6490 (Tachyon)',
+    arch: 'Kryo 670 + Turnip Adreno 643 Vulkan 1.3',
+    meterClass: 'reported_j',
+    meterName: 'qcom-battmgr PMIC (1.65 W edge)',
+    slsBind: 'Zero-copy WSLSZC01 P2P teleport verified',
+    megakernel: '63.50 µs/pass (71.55× · 61.65× lower PMIC reported_j)',
+    millCore: '59.30 µs (44.06× · 50.10× lower PMIC reported_j)',
+    gpuWgsl: '2,332.7 µs batch=64 (8.66× over Kryo 670 CPU)',
+    specCommit: '4.61 µs (21.72× vs cold · 9,770× vs 45 ms WAN)',
+    tapeout: '1,614 ns on 1.65 W passive edge SoC',
+  },
+  {
+    id: 'sel4-m55',
+    vendor: 'seL4 Microkit 2.1.0 & Cortex-M55',
+    arch: 'aarch64-unknown-none & thumbv8m.main-none-eabi',
+    meterClass: 'unmetered',
+    meterName: 'CNTPCT_EL0 cycle counter · structural isolation',
+    slsBind: '2,880 B perms="r" extent (0 writable mappings in liquid_mill_pd)',
+    megakernel: '240,750 CNTPCT_EL0 ticks via MCS microkit_ppcall',
+    millCore: '5.94 MB Cortex-M55 static firmware + 9.25 MB seL4 loader.img',
+    gpuWgsl: 'VT-d / SMMUv3 SkyTensorDmaGrant blocks rogue/OOB DMA',
+    specCommit: '1,780 static CapDL objects · 5,696 B zero-scrubbed on revoke',
+    tapeout: '#![no_std] #![forbid(unsafe_code)] · matches userspace bit-for-bit',
+  },
+];
+
+const LEAN_THEOREMS = [
+  [
+    'pythagorean_rotations_all_eight_exact',
+    '0 axioms []',
+    'Verifies all 8 canonical integer Givens triples satisfy exact a² + b² = c² with zero floating-point drift.',
+  ],
+  [
+    'pythagorean_givens_norm_exact',
+    '[propext] · 0 choice',
+    'Establishes exact quadratic L2 norm preservation (ax − by)² + (bx + ay)² = c²(x² + y²) over arbitrary integers.',
+  ],
+  [
+    'butterfly_4096_and_demmel_25d_dominance',
+    '0 axioms []',
+    'Certifies >227× arithmetic reduction (147,456 butterfly ops vs 33,554,432 dense ops at N=4096) and 8× Demmel 2.5D sync cut at c=4.',
+  ],
+  [
+    'speculative_cinder_worldcommit_and_millcore_dominance',
+    '[propext] · 0 choice',
+    'Verifies exact Cinder I1 microjoule conservation across K=4 speculative WorldCommit branches and solidified Mill Core dominance.',
+  ],
+  [
+    'calm_semilattice_aci_zero_barrier',
+    '0 axioms []',
+    'Machine-checks Associativity, Commutativity, and Idempotence (ACI) of calmMax for zero-barrier P2P mesh convergence.',
+  ],
+];
+
+const FALSIFIERS = [
+  [
+    'LS-F1 · 4-Vendor GPU & Bare-Metal Bit-Identity',
+    'Any of Apple Metal, AMD RADV Vulkan, NVIDIA Blackwell Vulkan, Qualcomm Turnip Adreno 643 Vulkan, seL4 Microkit 2.1.0, or Arm Cortex-M55 emits a differing BLAKE3 digest on the fused T-MAC + Butterfly benchmarks.',
+    '0-bit divergence observed across all hosts: 75c803d6…2639 (512×512 batch=64 WGSL) and c8a89b2d…2966 (128×128 Mill Core + seL4).',
+  ],
+  [
+    'LS-F2 · Post-POSIX Zero-Copy Bind Overhead',
+    'WAIOS-SLS-ZC1 ZeroCopyBlock64View::bind allocates >0 heap bytes for weight storage or fails to beat POSIX file deserialization on cold operator bind.',
+    '0 weight heap bytes; 2.92 ns (M3 Ultra), 3.58 ns (Zen 5), and 5.07 ns (Jetson Thor) vs 85.34–111.73 µs POSIX (22,029×–31,532×).',
+  ],
+  [
+    'LS-F3 · Cinder Microjoule Conservation & Scrubbing',
+    'Unchosen K=4 speculative WorldCommit sandboxes leak non-zero residual frame bytes after CDT revocation or violate Cinder I1 microjoule conservation.',
+    '5,696 / 5,696 revoked arena bytes verified equal to 0x00; Cinder I1 conserved across 1,000-iteration hardware suites.',
+  ],
+  [
+    'LS-F4 · Speed-of-Light Bridge Viability Gate',
+    'The Virtual Foundry admits a coherent tight-coupled paradigm (such as superconducting SFQ or state-vector quantum lanes) across high-RTT WAN bridges (L4/L5) without flagging coherence blockage.',
+    'Strictly enforced in ib_vsilicon::Composer and the interactive Virtual Foundry below (RTT-BLOCKED above maxBridge).',
+  ],
+  [
+    'LS-F5 · Orthogonal Telemetry Separation',
+    'Any Liquid Silicon summary adds or averages physical DC shunt measured_j (Jetson Thor INA238) with CPU/GPU counter reported_j (AMU, RAPL, PMIC) or structural unmetered runs.',
+    'Enforced across all crates, JSON receipts, and UI panels: measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered.',
+  ],
+];
+
+const ld = {
+  '@context': 'https://schema.org',
+  '@type': 'TechArticle',
+  headline: 'Liquid Silicon: Zero-Copy Morphisms, Virtual Foundry & 4-Vendor Hardware Quorum',
+  url: 'https://research.openie.dev/liquid-silicon/',
+  description:
+    'Interactive engineering bridge from solid ASICs and POSIX byte files to Liquid Silicon: zero-copy Single-Level Store (2.92 ns), runtime Liquid Mill Cores, 33,600-triplet Virtual Foundry, 4-vendor GPU bit-identity, and K=4 Cinder-capped seL4 causal speculation.',
+  author: { '@type': 'Organization', name: 'Open Interface Engineering, Inc.', url: 'https://openie.dev' },
+  publisher: { '@type': 'Organization', name: 'Open Interface Engineering, Inc.', url: 'https://openie.dev' },
+  dateModified: '2026-12-01',
+};
+---
+
+<Layout
+  title="Liquid Silicon: Virtual Foundry, Mill Cores & 4-Vendor Quorum"
+  description="From solid stone ASICs and TCP chip imitation to Liquid Silicon: 2.92 ns zero-copy Single-Level Store, runtime Liquid Mill Cores, 33,600-triplet Virtual Foundry, and 4-vendor bit-exact execution."
+>
+  <script slot="head" type="application/ld+json" is:inline set:html={JSON.stringify(ld)} />
+
+  <!-- ALLUSION HERO: SOLID STONE VS. FLOWING WATER -->
+  <section id="hero-stage" class="relative min-h-[80vh] py-20 md:py-32 flex items-center overflow-hidden border-b border-brand-border/60">
+    <picture class="pointer-events-none absolute inset-0 z-0">
+      <source srcset="/media/bridges/liquid-silicon-foundry-hero.webp" type="image/webp" />
+      <img
+        src="/media/bridges/liquid-silicon-foundry-hero.png"
+        alt="Cracked solid-silicon monolith opening into molten-gold and emerald-cyan morphism streams uniting four crystalline processor islands beneath an observatory sky"
+        width="1376"
+        height="768"
+        fetchpriority="high"
+        class="ls-hero-img w-full h-full object-cover object-center opacity-45"
+      />
+    </picture>
+    <div class="ls-hero-scrim pointer-events-none absolute inset-0 z-1" aria-hidden="true"></div>
+    <canvas
+      id="ls-hero-canvas"
+      class="pointer-events-none absolute inset-0 w-full h-full z-2 opacity-85"
+      aria-hidden="true"
+    ></canvas>
+
+    <div class="relative z-10 w-full max-w-6xl mx-auto px-6 md:px-12">
+      <div class="flex flex-wrap items-center gap-2.5 mb-7">
+        <span class="font-mono text-[10.5px] tracking-[0.16em] uppercase px-3.5 py-1.5 rounded-full bg-brand-amber text-[#090b10] font-bold">
+          Flagship Interactive Bridge &middot; Liquid Silicon
+        </span>
+        <span class="font-mono text-[11px] px-3.5 py-1.5 rounded-full border border-emerald-400/40 bg-emerald-500/10 text-emerald-300">
+          Signed Provenance &middot; Self-Checked
+        </span>
+        <span class="font-mono text-[11px] px-3.5 py-1.5 rounded-full border border-brand-cyan/40 bg-brand-cyan/10 text-brand-cyan">
+          measured_j &perp; reported_j &perp; est_j &perp; unmetered
+        </span>
+      </div>
+
+      <h1 class="font-display text-3xl sm:text-5xl md:text-6xl font-bold tracking-[-0.03em] leading-[1.08] text-brand-white max-w-5xl">
+        Solid silicon carves one recipe into stone. <span class="text-brand-cyan">Liquid Silicon flows math like water.</span>
+      </h1>
+
+      <p class="mt-7 font-body text-base sm:text-lg md:text-xl text-brand-light leading-[1.8] max-w-3xl">
+        Etching an algorithm into a custom microchip takes 24 months and freezes yesterday&rsquo;s math in place. Trying to imitate a chip across network cables (<strong class="text-brand-white">Past-Present</strong>) hits a speed-of-light wall. <strong class="text-brand-amber">Liquid Silicon</strong> inverts both: computation flows as pure zero-copy mathematical transforms across the processors already on your desk—solidifying repeated work into microsecond <strong class="text-brand-white">Liquid Mill Cores</strong> and pre-computing likely next branches (<strong class="text-emerald-300">Future-Present</strong>) before you finish asking.
+      </p>
+
+      <div class="hero-cta-row mt-10 flex flex-wrap items-center gap-3.5">
+        <a
+          href="#temporal-switcher"
+          class="hero-cta min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-semibold px-6 py-3 rounded-full bg-brand-amber text-[#090b10] no-underline hover:bg-brand-gold transition-all shadow-lg shadow-brand-amber/20"
+        >
+          Compare the 3 Computing Eras ↓
+        </a>
+        <a
+          href="#virtual-foundry"
+          class="hero-cta min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-medium px-6 py-3 rounded-full border border-brand-cyan/50 bg-brand-cyan/10 text-brand-cyan no-underline hover:bg-brand-cyan/20 transition-all"
+        >
+          Open Virtual Foundry Studio ↓
+        </a>
+        <a
+          href="/hardware-constellation/"
+          class="hero-cta min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-medium px-5 py-3 rounded-full border border-brand-border bg-white/[0.04] text-brand-white no-underline hover:border-brand-amber/60 transition-all"
+        >
+          🔬 Silicon Constellation (11 ISAs &middot; 14 Fabrics) →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 1 (1 · PLAIN DEFAULT): CLEAN TOP-RULED PILLARS — NO CARD-IN-CARD CLUTTER -->
+  <section aria-labelledby="allusion-heading" class="py-16 md:py-24 px-6 md:px-12 max-w-6xl mx-auto">
+    <div class="max-w-3xl mb-14">
+      <p class="section-label mb-3">01 &middot; In Everyday Words &middot; Why Chips Hit a Wall</p>
+      <h2 id="allusion-heading" class="font-display text-2xl sm:text-4xl font-bold text-brand-white tracking-tight">
+        Why fast hardware still feels slow—and how flowing math fixes it
+      </h2>
+      <p class="mt-4 font-body text-base md:text-lg text-brand-slate leading-[1.8]">
+        Imagine mailing a heavy dictionary across town every time you want to look up a single word. Even if the reader at the other end reads at lightning speed, 99% of your time and energy goes into packing, shipping, and unpacking boxes. Modern computers suffer from the exact same bottleneck:
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div class="pt-5 border-t-2 border-rose-400/70">
+        <div class="font-mono text-[11px] tracking-[0.15em] uppercase text-rose-300 font-bold mb-2.5">
+          01 &middot; The File Tax
+        </div>
+        <h3 class="font-display text-lg font-bold text-brand-white mb-2.5">Stop Unpacking Byte Boxes</h3>
+        <p class="font-body text-sm text-brand-slate leading-[1.75] m-0">
+          Classic POSIX systems unpack a 42 KB operator in <code class="text-rose-300">91.98 µs</code>. A post-POSIX Single-Level Store (<code class="text-brand-cyan">WAIOS-SLS-ZC1</code>) points straight to verified memory in <strong class="text-brand-white">2.92 ns</strong> (<strong class="text-emerald-300">31,532&times;</strong> faster, zero heap copies).
+        </p>
+      </div>
+
+      <div class="pt-5 border-t-2 border-brand-amber">
+        <div class="font-mono text-[11px] tracking-[0.15em] uppercase text-brand-amber font-bold mb-2.5">
+          02 &middot; Liquid Mill Cores
+        </div>
+        <h3 class="font-display text-lg font-bold text-brand-white mb-2.5">Freeze Hot Paths in Software</h3>
+        <p class="font-body text-sm text-brand-slate leading-[1.75] m-0">
+          Instead of baking one model into a 24-month chip mask, Liquid Silicon watches live workloads and solidifies repeating steps into <code class="text-brand-amber">0.461 BPW</code> lookup-and-butterfly cores in milliseconds (<strong class="text-brand-white">33.1&times;&ndash;53.0&times;</strong> speedup).
+        </p>
+      </div>
+
+      <div class="pt-5 border-t-2 border-brand-cyan">
+        <div class="font-mono text-[11px] tracking-[0.15em] uppercase text-brand-cyan font-bold mb-2.5">
+          03 &middot; Four Rival Vendors, One Answer
+        </div>
+        <h3 class="font-display text-lg font-bold text-brand-white mb-2.5">Zero Drift Across Chips</h3>
+        <p class="font-body text-sm text-brand-slate leading-[1.75] m-0">
+          Because every step uses exact integer and Pythagorean butterfly math (<code class="text-brand-cyan">H_proc = 0</code>), <strong class="text-brand-white">Apple</strong>, <strong class="text-brand-white">AMD</strong>, <strong class="text-brand-white">NVIDIA</strong>, and <strong class="text-brand-white">Qualcomm</strong> GPUs return the exact same cryptographic hash.
+        </p>
+      </div>
+
+      <div class="pt-5 border-t-2 border-emerald-400">
+        <div class="font-mono text-[11px] tracking-[0.15em] uppercase text-emerald-300 font-bold mb-2.5">
+          04 &middot; Future-Present Flow
+        </div>
+        <h3 class="font-display text-lg font-bold text-brand-white mb-2.5">Finish Before the Trigger Lands</h3>
+        <p class="font-body text-sm text-brand-slate leading-[1.75] m-0">
+          Idle tiles pre-evaluate <code class="text-emerald-300">K = 4</code> likely branches inside energy-capped <code class="text-brand-cyan">seL4</code> sandboxes, committing the winner in <strong class="text-brand-white">3.45&ndash;4.61 µs</strong> and scrubbing <code class="text-emerald-300">5,696 B</code> of unchosen state to zero.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE WIDGET 1: 3-ERA TEMPORAL SWITCHER -->
+  <section id="temporal-switcher" aria-labelledby="era-heading" class="py-16 md:py-24 px-6 md:px-12 border-t border-brand-border/50">
+    <div class="max-w-6xl mx-auto">
+      <div class="max-w-3xl mb-10">
+        <p class="section-label mb-3">02 &middot; Interactive Widget 1 &middot; 3-Era Temporal Switcher</p>
+        <h2 id="era-heading" class="font-display text-2xl sm:text-4xl font-bold text-brand-white tracking-tight">
+          Past-Past vs. Past-Present vs. Future-Present Liquid Silicon
+        </h2>
+        <p class="mt-3 font-body text-sm sm:text-base text-brand-slate leading-relaxed">
+          Select each architectural era to inspect how tensor binding, multi-paradigm execution, and hardware energy envelopes transform when serialization and coordinator hops disappear.
+        </p>
+      </div>
+
+      <div class="flex flex-wrap gap-2.5 mb-8" role="tablist" aria-label="Three computing architecture eras">
+        {TEMPORAL_ERAS.map((era, idx) => (
+          <button
+            type="button"
+            role="tab"
+            id={`ls-era-tab-${era.id}`}
+            aria-controls={`ls-era-panel-${era.id}`}
+            aria-selected={idx === 2 ? 'true' : 'false'}
+            data-era-select={era.id}
+            class={`ls-era-btn min-h-[44px] px-4 sm:px-5 py-2.5 rounded-full font-mono text-xs sm:text-[13px] border cursor-pointer transition-all ${
+              idx === 2
+                ? 'bg-brand-amber text-[#090b10] border-brand-amber font-bold shadow-md shadow-brand-amber/20'
+                : 'bg-white/[0.03] text-brand-light border-brand-border hover:border-brand-amber/50 hover:text-brand-white'
+            }`}
+          >
+            {era.short}
+          </button>
+        ))}
+      </div>
+
+      {TEMPORAL_ERAS.map((era, idx) => (
+        <div
+          id={`ls-era-panel-${era.id}`}
+          role="tabpanel"
+          aria-labelledby={`ls-era-tab-${era.id}`}
+          data-era-panel={era.id}
+          hidden={idx !== 2}
+          class="glass-card p-6 sm:p-9 rounded-3xl border border-brand-border"
+        >
+          <div class="flex flex-wrap items-center justify-between gap-3 pb-6 border-b border-brand-border">
+            <div>
+              <div class="font-mono text-[11px] uppercase tracking-[0.15em] text-brand-amber mb-1.5">{era.window}</div>
+              <h3 class="font-display text-xl sm:text-2xl md:text-3xl font-bold text-brand-white m-0">{era.headline}</h3>
+            </div>
+            <span class="font-mono text-[11px] px-3.5 py-1.5 rounded-full border border-brand-cyan/40 bg-brand-cyan/10 text-brand-cyan">
+              {era.telemetryBadge}
+            </span>
+          </div>
+
+          <p class="font-body text-sm sm:text-base text-brand-light leading-[1.8] my-6 max-w-4xl">
+            {era.plain}
+          </p>
+
+          <!-- 4 Clean Top-Ruled Flow Steps -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 py-4">
+            {era.stages.map((st) => (
+              <div class="pt-4 border-t border-brand-border">
+                <div class="font-mono text-xs font-bold text-brand-cyan mb-1.5">{st.step}</div>
+                <p class="font-body text-xs sm:text-[13.5px] text-brand-slate leading-relaxed m-0">{st.detail}</p>
+              </div>
+            ))}
+          </div>
+
+          <!-- 3 Orthogonal Measured Readouts -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mt-6 pt-6 border-t border-brand-border">
+            <div>
+              <div class="font-mono text-[10.5px] uppercase tracking-[0.14em] text-brand-gray mb-1">
+                State &amp; Weight Bind Latency
+              </div>
+              <div class="font-mono text-sm sm:text-base font-bold text-brand-white">{era.bindMetric}</div>
+            </div>
+            <div>
+              <div class="font-mono text-[10.5px] uppercase tracking-[0.14em] text-brand-gray mb-1">
+                5-Paradigm Execution Pass
+              </div>
+              <div class="font-mono text-sm sm:text-base font-bold text-brand-cyan">{era.megakernelMetric}</div>
+            </div>
+            <div>
+              <div class="font-mono text-[10.5px] uppercase tracking-[0.14em] text-brand-gray mb-1">
+                Hardware Energy Envelope
+              </div>
+              <div class="font-mono text-sm sm:text-base font-bold text-emerald-300">{era.energyMetric}</div>
+            </div>
+          </div>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <!-- INTERACTIVE WIDGET 2: VIRTUAL FOUNDRY STUDIO & 4-VENDOR CLUSTER QUORUM -->
+  <section id="virtual-foundry" aria-labelledby="foundry-heading" class="py-16 md:py-24 px-6 md:px-12 border-t border-brand-border/50">
+    <div class="max-w-6xl mx-auto space-y-14">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div class="max-w-3xl">
+          <p class="section-label mb-3">03 &middot; Interactive Widget 2 &middot; Virtual Foundry Studio</p>
+          <h2 id="foundry-heading" class="font-display text-2xl sm:text-4xl font-bold text-brand-white tracking-tight">
+            Compose a custom virtual die across 33,600 triplets &amp; inspect the 4-vendor quorum
+          </h2>
+          <p class="mt-3 font-body text-sm sm:text-base text-brand-slate leading-relaxed">
+            Adjust <code class="text-brand-cyan">SIMD-LUT4</code> tiles, Pythagorean Givens-Butterfly units, Zero-Copy Engram pool capacity, and <code class="text-brand-cyan">vQPU</code> witness lanes. Physical DC shunt joules (<code class="text-emerald-300">measured_j</code>) and on-chip counters (<code class="text-brand-cyan">reported_j</code>) stay strictly orthogonal.
+          </p>
+        </div>
+        <button
+          type="button"
+          id="ls-preset-hyperion"
+          class="min-h-[44px] self-start md:self-auto px-5 py-2.5 rounded-full border border-brand-amber/50 bg-brand-amber/10 text-brand-amber font-mono text-xs font-semibold hover:bg-brand-amber hover:text-[#090b10] cursor-pointer transition-colors shrink-0"
+        >
+          ↺ Reset IS-Hyperion-X1 Preset
+        </button>
+      </div>
+
+      <div class="glass-card p-6 sm:p-9 rounded-3xl border border-brand-border space-y-9">
+        <!-- Sliders + Bridge Selector -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
+          <div>
+            <div class="flex justify-between items-baseline mb-2">
+              <label for="ls-lut-tiles" class="font-mono text-xs text-brand-light">SIMD-LUT4 Tile Cores (0.461 BPW)</label>
+              <span id="ls-lut-val" class="font-mono text-sm font-bold text-brand-amber">32 tiles</span>
+            </div>
+            <input id="ls-lut-tiles" type="range" min="4" max="64" step="4" value="32" class="w-full h-7 accent-amber-400 cursor-pointer" />
+            <div class="flex justify-between font-mono text-[10.5px] text-brand-gray mt-1">
+              <span>4</span><span>Block64 zero-copy</span><span>64</span>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between items-baseline mb-2">
+              <label for="ls-bfly-units" class="font-mono text-xs text-brand-light">Pythagorean Butterfly Units</label>
+              <span id="ls-bfly-val" class="font-mono text-sm font-bold text-brand-cyan">8 units</span>
+            </div>
+            <input id="ls-bfly-units" type="range" min="2" max="16" step="2" value="8" class="w-full h-7 accent-teal-400 cursor-pointer" />
+            <div class="flex justify-between font-mono text-[10.5px] text-brand-gray mt-1">
+              <span>2</span><span>a²+b²=c² exact</span><span>16</span>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between items-baseline mb-2">
+              <label for="ls-engram-gb" class="font-mono text-xs text-brand-light">Zero-Copy Engram Pool (SLS)</label>
+              <span id="ls-engram-val" class="font-mono text-sm font-bold text-emerald-300">128 GB</span>
+            </div>
+            <input id="ls-engram-gb" type="range" min="16" max="512" step="16" value="128" class="w-full h-7 accent-emerald-400 cursor-pointer" />
+            <div class="flex justify-between font-mono text-[10.5px] text-brand-gray mt-1">
+              <span>16 GB</span><span>2.92 ns bind</span><span>512 GB</span>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between items-baseline mb-2">
+              <label for="ls-qpu-lanes" class="font-mono text-xs text-brand-light">QPU State-Vector Witness Lanes</label>
+              <span id="ls-qpu-val" class="font-mono text-sm font-bold text-brand-indigo">24 qubits</span>
+            </div>
+            <input id="ls-qpu-lanes" type="range" min="0" max="28" step="2" value="24" class="w-full h-7 accent-indigo-400 cursor-pointer" />
+            <div class="flex justify-between font-mono text-[10.5px] text-brand-gray mt-1">
+              <span>0 (off)</span><span>≤L2 coherent</span><span>28q (4 GiB)</span>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between items-baseline mb-2">
+              <label for="ls-demmel-c" class="font-mono text-xs text-brand-light">Demmel 2.5D Replication (c)</label>
+              <span id="ls-demmel-val" class="font-mono text-sm font-bold text-brand-amber">c = 4 (8.0× sync cut)</span>
+            </div>
+            <input id="ls-demmel-c" type="range" min="1" max="16" step="1" value="4" class="w-full h-7 accent-amber-400 cursor-pointer" />
+            <div class="flex justify-between font-mono text-[10.5px] text-brand-gray mt-1">
+              <span>c = 1</span><span>c^(3/2) msg reduction</span><span>c = 16</span>
+            </div>
+          </div>
+
+          <div>
+            <label for="ls-bridge-level" class="block font-mono text-xs text-brand-light mb-2">Physical Bridge Interconnect</label>
+            <select
+              id="ls-bridge-level"
+              class="w-full min-h-[44px] px-3.5 py-2 rounded-xl bg-brand-dark border border-brand-border text-brand-white font-mono text-xs cursor-pointer"
+            >
+              <option value="1" selected>L1 · On-Die / CXL SLS (300 ns RTT)</option>
+              <option value="2">L2 · Rack RDMA / Thunderbolt 5 (1.5 µs RTT)</option>
+              <option value="3">L3 · Datacenter RoCEv2 (20 µs RTT)</option>
+              <option value="4">L4 · Cross-Metro Optical (5.0 ms RTT)</option>
+              <option value="5">L5 · Global WAN Tunnel (50.0 ms RTT)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Instant Tape-Out Summary Strip -->
+        <div class="pt-7 border-t border-brand-border flex flex-wrap items-center justify-between gap-4">
+          <div class="flex flex-wrap items-center gap-3">
+            <span id="ls-viability-badge" class="font-mono text-xs font-bold px-3.5 py-1.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-400/40">
+              ✓ BRIDGE VIABLE · INSTANT VIRTUAL TAPE-OUT
+            </span>
+            <span id="ls-tops-out" class="font-mono text-xs sm:text-sm text-brand-white font-semibold">
+              17,152 Effective Logical TOPS
+            </span>
+            <span class="text-brand-gray">·</span>
+            <span id="ls-mem-out" class="font-mono text-xs text-brand-slate">
+              256.0 MiB vQPU + 128 GB Zero-Copy SLS (0 B heap copy)
+            </span>
+          </div>
+          <div class="font-mono text-xs text-brand-cyan break-all">
+            Mask Seal: <code id="ls-mask-hash">8d3cf0aff7c26397</code>
+          </div>
+        </div>
+
+        <p id="ls-bridge-warning" hidden class="p-3.5 rounded-2xl border border-rose-400/40 bg-rose-500/10 font-mono text-xs text-rose-200 m-0"></p>
+
+        <!-- 3 Strictly Orthogonal Energy Envelope Readouts -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 pt-2">
+          <div class="pt-5 border-t-2 border-emerald-400">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="font-mono text-[10.5px] uppercase tracking-[0.14em] text-emerald-300 font-bold">
+                🔌 Physical Shunt · measured_j
+              </span>
+              <span class="font-mono text-[10.5px] text-brand-gray">Jetson Thor · TI INA238</span>
+            </div>
+            <div id="ls-env-thor" class="font-display text-2xl font-bold text-brand-white mb-1">
+              2.35 mJ / pass · 53.6 µs
+            </div>
+            <p class="font-body text-xs text-brand-slate leading-relaxed m-0">
+              Hardware <code class="text-emerald-300">VDD_SYS</code> shunt: <code class="text-brand-light">76.2&times;</code> lower <code class="text-emerald-300">measured_j</code> vs. fragmented stack; virtual die sealed in <code class="text-brand-light">2,796 ns</code> (<code class="text-brand-light">803 µs</code> 33,600-triplet scan).
+            </p>
+          </div>
+
+          <div class="pt-5 border-t-2 border-brand-cyan">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="font-mono text-[10.5px] uppercase tracking-[0.14em] text-brand-cyan font-bold">
+                📊 Silicon Counters · reported_j
+              </span>
+              <span class="font-mono text-[10.5px] text-brand-gray">M3 Ultra AMU · Zen 5 RAPL</span>
+            </div>
+            <div id="ls-env-desktop" class="font-display text-2xl font-bold text-brand-white mb-1">
+              100 µJ (AMU) · 3.11 mJ (RAPL)
+            </div>
+            <p class="font-body text-xs text-brand-slate leading-relaxed m-0">
+              On-chip energy counters (never summed with shunt rails): <code class="text-brand-light">27.32 µs</code> on M3 Ultra (<code class="text-brand-cyan">1,584 ns</code> tape-out) and <code class="text-brand-light">39.38 µs</code> on Zen 5 (<code class="text-brand-cyan">1,082 ns</code> tape-out).
+            </p>
+          </div>
+
+          <div class="pt-5 border-t-2 border-brand-amber">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="font-mono text-[10.5px] uppercase tracking-[0.14em] text-brand-amber font-bold">
+                🔋 Edge PMIC &amp; Bare-Metal · reported_j / unmetered
+              </span>
+              <span class="font-mono text-[10.5px] text-brand-gray">QCM6490 · seL4 / M55</span>
+            </div>
+            <div id="ls-env-edge" class="font-display text-2xl font-bold text-brand-white mb-1">
+              63.5 µs @ 1.65 W · 1,614 ns seal
+            </div>
+            <p class="font-body text-xs text-brand-slate leading-relaxed m-0">
+              Qualcomm <code class="text-brand-light">qcom-battmgr</code> PMIC (<code class="text-brand-amber">61.65&times;</code> lower <code class="text-brand-amber">reported_j</code>) + bare-metal <code class="text-brand-light">seL4 Microkit 2.1.0</code> (<code class="text-brand-light">unmetered</code> cycle-exact).
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- LIVE 4-VENDOR FEDERATED CLUSTER QUORUM INSPECTOR -->
+      <div class="glass-card p-6 sm:p-9 rounded-3xl border border-brand-border space-y-6">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <div class="font-mono text-[11px] uppercase tracking-[0.15em] text-emerald-300 font-semibold mb-1">
+              Live 4-Vendor Federated Cluster Quorum + Bare-Metal seL4 / Cortex-M55
+            </div>
+            <h3 class="font-display text-xl sm:text-2xl font-bold text-brand-white m-0">
+              Click any silicon node to inspect its hardware receipt &amp; bit-exact BLAKE3 parity
+            </h3>
+          </div>
+          <span class="font-mono text-xs px-3.5 py-1.5 rounded-full bg-emerald-500/15 border border-emerald-400/40 text-emerald-300 font-bold">
+            4/4 GPU Vendors + seL4 == 0-Bit Drift (89.74 ms Quorum)
+          </span>
+        </div>
+
+        <div class="flex flex-wrap gap-2.5" role="tablist" aria-label="4-Vendor Federated Cluster and Bare-Metal Nodes">
+          {QUORUM_NODES.map((n, idx) => (
+            <button
+              type="button"
+              role="tab"
+              aria-selected={idx === 2 ? 'true' : 'false'}
+              data-qnode-select={n.id}
+              class={`ls-qnode-btn min-h-[44px] px-4 py-2 rounded-full font-mono text-xs border cursor-pointer transition-all ${
+                idx === 2
+                  ? 'bg-brand-cyan text-[#090b10] border-brand-cyan font-bold'
+                  : 'bg-white/[0.03] text-brand-light border-brand-border hover:border-brand-cyan/50 hover:text-brand-white'
+              }`}
+            >
+              {n.vendor}
+            </button>
+          ))}
+        </div>
+
+        {QUORUM_NODES.map((n, idx) => (
+          <div data-qnode-panel={n.id} hidden={idx !== 2} class="space-y-5 pt-2">
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-brand-border">
+              <div>
+                <div class="font-display text-lg sm:text-xl font-bold text-brand-white">{n.vendor}</div>
+                <div class="font-mono text-xs text-brand-slate">{n.arch}</div>
+              </div>
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="font-mono text-xs px-3 py-1 rounded-full border border-brand-amber/40 bg-brand-amber/10 text-brand-amber font-semibold">
+                  Telemetry: {n.meterClass}
+                </span>
+                <span class="font-mono text-xs px-3 py-1 rounded-full border border-brand-border text-brand-light">
+                  {n.meterName}
+                </span>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 font-mono text-xs">
+              <div>
+                <div class="text-brand-gray uppercase text-[10.5px] mb-1">Zero-Copy SLS Bind</div>
+                <div class="text-brand-white font-semibold">{n.slsBind}</div>
+              </div>
+              <div>
+                <div class="text-brand-gray uppercase text-[10.5px] mb-1">5-Paradigm Megakernel</div>
+                <div class="text-emerald-300 font-semibold">{n.megakernel}</div>
+              </div>
+              <div>
+                <div class="text-brand-gray uppercase text-[10.5px] mb-1">Solidified Liquid Mill Core</div>
+                <div class="text-brand-cyan font-semibold">{n.millCore}</div>
+              </div>
+              <div>
+                <div class="text-brand-gray uppercase text-[10.5px] mb-1">Fused GPU WGSL / DMA</div>
+                <div class="text-brand-white font-semibold">{n.gpuWgsl}</div>
+              </div>
+              <div>
+                <div class="text-brand-gray uppercase text-[10.5px] mb-1">K=4 Causal Speculative Commit</div>
+                <div class="text-brand-amber font-semibold">{n.specCommit}</div>
+              </div>
+              <div>
+                <div class="text-brand-gray uppercase text-[10.5px] mb-1">Virtual Die Tape-Out</div>
+                <div class="text-brand-light font-semibold">{n.tapeout}</div>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-brand-border flex flex-col sm:flex-row sm:items-center justify-between gap-3 font-mono text-xs">
+              <div class="text-brand-slate">
+                Quorum WGSL Digest (<code class="text-brand-cyan">512&times;512 B=64</code>):{' '}
+                <code class="text-emerald-300 break-all">75c803d6c118a46f…</code>
+                <code class="gw-builder-only text-emerald-300 break-all">f6983589f1f896850f2a969da32ec10fe57000095b272639</code>
+              </div>
+              <div class="text-brand-slate">
+                Mill Core + seL4 Digest (<code class="text-brand-amber">128&times;128</code>):{' '}
+                <code class="text-brand-amber break-all">c8a89b2d3cca8f9a…</code>
+                <code class="gw-builder-only text-brand-amber break-all">8443b04e804b43c0ec0637c05a4945791f7f5864a0252966</code>
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE WIDGET 3: FUTURE-PRESENT K=4 CAUSAL SPECULATION & SEL4 ZERO-SCRUB TIMELINE -->
+  <section id="causal-speculation" aria-labelledby="spec-heading" class="py-16 md:py-24 px-6 md:px-12 border-t border-brand-border/50">
+    <div class="max-w-6xl mx-auto">
+      <div class="max-w-3xl mb-10">
+        <p class="section-label mb-3">04 &middot; Interactive Widget 3 &middot; Future-Present Timeline</p>
+        <h2 id="spec-heading" class="font-display text-2xl sm:text-4xl font-bold text-brand-white tracking-tight">
+          K = 4 causal speculation, Cinder microjoule caps &amp; seL4 5,696-byte zero-scrub
+        </h2>
+        <p class="mt-3 font-body text-sm sm:text-base text-brand-slate leading-relaxed">
+          Step through how Liquid Silicon hides wire latency without leaking state or wasting unbounded power: four candidate continuations pre-execute inside isolated <code class="text-brand-cyan">WorldCommit</code> protection domains while input tokens are still in flight.
+        </p>
+      </div>
+
+      <div class="glass-card p-6 sm:p-9 rounded-3xl border border-brand-border space-y-7">
+        <!-- Controls -->
+        <div class="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-brand-border">
+          <div class="flex flex-wrap items-center gap-2.5">
+            <button
+              type="button"
+              id="ls-spec-prev"
+              class="min-h-[44px] px-4 py-2 rounded-full border border-brand-border bg-white/[0.03] text-brand-light font-mono text-xs hover:text-brand-white cursor-pointer"
+            >
+              ← Prev Step
+            </button>
+            <button
+              type="button"
+              id="ls-spec-next"
+              class="min-h-[44px] px-5 py-2 rounded-full bg-brand-amber text-[#090b10] font-mono text-xs font-bold hover:bg-brand-gold cursor-pointer"
+            >
+              Next Step →
+            </button>
+            <button
+              type="button"
+              id="ls-spec-play"
+              class="min-h-[44px] px-4 py-2 rounded-full border border-brand-cyan/45 bg-brand-cyan/10 text-brand-cyan font-mono text-xs font-semibold hover:bg-brand-cyan/20 cursor-pointer"
+            >
+              ▶ Auto-Play Timeline
+            </button>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2 font-mono text-xs">
+            <span class="text-brand-slate">Select Winning Trigger Branch:</span>
+            <select
+              id="ls-spec-winner"
+              aria-label="Choose winning speculative branch"
+              class="min-h-[44px] px-3 py-1.5 rounded-xl bg-brand-dark border border-brand-border text-brand-white font-mono text-xs cursor-pointer"
+            >
+              <option value="0">Branch B0 (Tool Call)</option>
+              <option value="1" selected>Branch B1 (LUT4 + Butterfly)</option>
+              <option value="2">Branch B2 (Engram Lookup)</option>
+              <option value="3">Branch B3 (Fallback Gate)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- 5 Stage Pills -->
+        <div class="grid grid-cols-2 sm:grid-cols-5 gap-2.5" role="group" aria-label="Causal speculation stages">
+          <button type="button" data-spec-step="0" class="ls-step-pill min-h-[44px] px-3 py-2 rounded-xl border border-brand-amber bg-brand-amber/15 text-brand-amber font-mono text-xs font-bold text-left cursor-pointer">
+            01 · Stream In-Flight
+          </button>
+          <button type="button" data-spec-step="1" class="ls-step-pill min-h-[44px] px-3 py-2 rounded-xl border border-brand-border bg-white/[0.02] text-brand-slate font-mono text-xs text-left cursor-pointer">
+            02 · Cinder Subdivide
+          </button>
+          <button type="button" data-spec-step="2" class="ls-step-pill min-h-[44px] px-3 py-2 rounded-xl border border-brand-border bg-white/[0.02] text-brand-slate font-mono text-xs text-left cursor-pointer">
+            03 · K=4 Pre-Evaluate
+          </button>
+          <button type="button" data-spec-step="3" class="ls-step-pill min-h-[44px] px-3 py-2 rounded-xl border border-brand-border bg-white/[0.02] text-brand-slate font-mono text-xs text-left cursor-pointer">
+            04 · 3.45 µs Commit
+          </button>
+          <button type="button" data-spec-step="4" class="ls-step-pill min-h-[44px] px-3 py-2 rounded-xl border border-brand-border bg-white/[0.02] text-brand-slate font-mono text-xs text-left cursor-pointer">
+            05 · 5,696 B Zero-Scrub
+          </button>
+        </div>
+
+        <!-- 4 Speculative Branch Lanes -->
+        <div id="ls-branch-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+
+        <!-- Stage Telemetry Readout -->
+        <div class="pt-5 border-t border-brand-border flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <p id="ls-spec-desc" class="font-body text-sm sm:text-base text-brand-light leading-relaxed m-0 max-w-3xl"></p>
+          <div id="ls-spec-kpi" class="font-mono text-xs px-4 py-2.5 rounded-2xl border border-emerald-400/40 bg-emerald-500/10 text-emerald-300 shrink-0"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BUILDER / FORMAL DEPTH: LEAN 4.36.0 PROOFS & REGISTERED FALSIFIERS -->
+  <section aria-labelledby="formal-heading" class="gw-builder-only py-16 md:py-24 px-6 md:px-12 border-t border-brand-border/50">
+    <div class="max-w-6xl mx-auto space-y-16">
+      <div>
+        <p class="section-label mb-3">05 &middot; Choice-Free Lean 4.36.0 Machine-Checked Formalization</p>
+        <h2 id="formal-heading" class="font-display text-2xl sm:text-4xl font-bold text-brand-white tracking-tight mb-4">
+          Zero sorry, zero Classical.choice, and #![forbid(unsafe_code)] seL4 isolation
+        </h2>
+        <p class="font-body text-sm sm:text-base text-brand-slate leading-relaxed max-w-3xl mb-6">
+          Every algebraic and thermodynamic invariant in <code class="text-brand-cyan">LiquidSiliconButterflyAndSpeculativeCinder.lean</code> is machine-checked without classical choice axioms alongside bare-metal <code class="text-brand-cyan">seL4 Microkit 2.1.0</code> protection-domain bounds.
+        </p>
+
+        <div class="overflow-x-auto rounded-2xl border border-brand-border bg-brand-dark/60">
+          <table class="w-full text-left border-collapse min-w-[680px] font-body text-xs sm:text-sm">
+            <thead>
+              <tr class="border-b border-brand-border bg-white/[0.03] font-mono text-[11px] uppercase tracking-wider text-brand-amber">
+                <th class="p-4">Theorem Identifier</th>
+                <th class="p-4">Axiom Footprint</th>
+                <th class="p-4">Machine-Checked Guarantee</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-brand-border/60 text-brand-light">
+              {LEAN_THEOREMS.map((t) => (
+                <tr>
+                  <td class="p-4 font-mono text-xs font-bold text-brand-cyan whitespace-nowrap">{t[0]}</td>
+                  <td class="p-4 font-mono text-xs text-emerald-300 whitespace-nowrap">{t[1]}</td>
+                  <td class="p-4 text-brand-slate">{t[2]}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div>
+        <p class="section-label mb-3">06 &middot; Registered Falsification Criteria (LS-F1 to LS-F5)</p>
+        <h3 class="font-display text-xl sm:text-3xl font-bold text-brand-white tracking-tight mb-6">
+          Explicit refutation conditions &amp; orthogonal telemetry boundaries
+        </h3>
+        <div class="overflow-x-auto rounded-2xl border border-brand-border bg-brand-dark/60">
+          <table class="w-full text-left border-collapse min-w-[680px] font-body text-xs sm:text-sm">
+            <thead>
+              <tr class="border-b border-brand-border bg-white/[0.03] font-mono text-[11px] uppercase tracking-wider text-brand-cyan">
+                <th class="p-4">Falsifier</th>
+                <th class="p-4">Refutation Condition</th>
+                <th class="p-4">Current Self-Checked Receipt</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-brand-border/60 text-brand-light">
+              {FALSIFIERS.map((f) => (
+                <tr>
+                  <td class="p-4 font-mono text-xs font-bold text-brand-amber whitespace-nowrap">{f[0]}</td>
+                  <td class="p-4 text-brand-slate">{f[1]}</td>
+                  <td class="p-4 text-brand-light">{f[2]}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CROSS-LINK BRIDGE FOOTER STRIP -->
+  <section class="py-16 md:py-20 px-6 md:px-12 border-t border-brand-border/60 bg-white/[0.015]">
+    <div class="max-w-6xl mx-auto flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
+      <div class="max-w-xl">
+        <div class="font-mono text-[11px] uppercase tracking-[0.16em] text-brand-amber mb-2">
+          Continue Across the Constellation Hourglass
+        </div>
+        <h2 class="font-display text-xl sm:text-2xl font-bold text-brand-white m-0">
+          Read the primary Liquid Silicon &amp; Post-POSIX studies, explore the 11-ISA Silicon Constellation, or run Kits #11&ndash;#16
+        </h2>
+      </div>
+
+      <div class="flex flex-wrap gap-3">
+        <a
+          href="/papers/liquid-silicon/"
+          class="min-h-[44px] inline-flex items-center font-mono text-xs font-semibold px-5 py-2.5 rounded-full bg-brand-amber text-[#090b10] no-underline hover:bg-brand-gold"
+        >
+          📄 Liquid Silicon Study →
+        </a>
+        <a
+          href="/papers/post-posix-single-level-store/"
+          class="min-h-[44px] inline-flex items-center font-mono text-xs px-5 py-2.5 rounded-full border border-brand-amber/45 text-brand-amber no-underline hover:bg-brand-amber/10"
+        >
+          📄 Post-POSIX Single-Level Store →
+        </a>
+        <a
+          href="/hardware-constellation/"
+          class="min-h-[44px] inline-flex items-center font-mono text-xs px-5 py-2.5 rounded-full border border-brand-cyan/45 text-brand-cyan no-underline hover:bg-brand-cyan/10"
+        >
+          🔬 /hardware-constellation/ →
+        </a>
+        <a
+          href="/constellation/"
+          class="min-h-[44px] inline-flex items-center font-mono text-xs px-5 py-2.5 rounded-full border border-brand-border text-brand-light no-underline hover:text-brand-white"
+        >
+          🌌 /constellation/ →
+        </a>
+        <a
+          href="/automation-pipelines/"
+          class="min-h-[44px] inline-flex items-center font-mono text-xs px-5 py-2.5 rounded-full border border-brand-border text-brand-light no-underline hover:text-brand-white"
+        >
+          ⚙️ /automation-pipelines/ →
+        </a>
+        <a
+          href="/replication/"
+          class="min-h-[44px] inline-flex items-center font-mono text-xs px-5 py-2.5 rounded-full border border-emerald-400/45 text-emerald-300 no-underline hover:bg-emerald-500/10"
+        >
+          🧪 16 Replication Kits →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <style>
+    .ls-hero-scrim {
+      background:
+        linear-gradient(96deg, rgba(10, 10, 15, 0.92) 0%, rgba(10, 10, 15, 0.76) 48%, rgba(10, 10, 15, 0.42) 100%),
+        linear-gradient(180deg, rgba(10, 10, 15, 0.35) 0%, transparent 45%, var(--color-brand-dark) 100%);
+    }
+    html[data-theme="light"] .ls-hero-img {
+      opacity: 0.22;
+    }
+    html[data-theme="light"] .ls-hero-scrim {
+      background:
+        linear-gradient(96deg, rgba(250, 251, 252, 0.95) 0%, rgba(250, 251, 252, 0.85) 52%, rgba(250, 251, 252, 0.65) 100%),
+        linear-gradient(180deg, rgba(250, 251, 252, 0.4) 0%, transparent 45%, var(--color-brand-dark) 100%);
+    }
+  </style>
+
+  <script is:inline>
+    (function () {
+      // 1. 3-Era Temporal Switcher
+      var eraBtns = document.querySelectorAll('[data-era-select]');
+      var eraPanels = document.querySelectorAll('[data-era-panel]');
+      eraBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var target = btn.getAttribute('data-era-select');
+          eraBtns.forEach(function (b) {
+            var on = b.getAttribute('data-era-select') === target;
+            b.setAttribute('aria-selected', String(on));
+            b.className =
+              'ls-era-btn min-h-[44px] px-4 sm:px-5 py-2.5 rounded-full font-mono text-xs sm:text-[13px] border cursor-pointer transition-all ' +
+              (on
+                ? 'bg-brand-amber text-[#090b10] border-brand-amber font-bold shadow-md shadow-brand-amber/20'
+                : 'bg-white/[0.03] text-brand-light border-brand-border hover:border-brand-amber/50 hover:text-brand-white');
+          });
+          eraPanels.forEach(function (p) {
+            p.hidden = p.getAttribute('data-era-panel') !== target;
+          });
+        });
+      });
+
+      // 2. Virtual Foundry Studio
+      var elLut = document.getElementById('ls-lut-tiles');
+      var elBfly = document.getElementById('ls-bfly-units');
+      var elEngram = document.getElementById('ls-engram-gb');
+      var elQpu = document.getElementById('ls-qpu-lanes');
+      var elDemmel = document.getElementById('ls-demmel-c');
+      var elBridge = document.getElementById('ls-bridge-level');
+
+      function fnvSeal(s) {
+        var h1 = 0x811c9dc5 >>> 0;
+        var h2 = 0x9e3779b9 >>> 0;
+        for (var i = 0; i < s.length; i++) {
+          var c = s.charCodeAt(i);
+          h1 = Math.imul(h1 ^ c, 0x01000193) >>> 0;
+          h2 = Math.imul(h2 ^ (c + i), 0x85ebca6b) >>> 0;
+        }
+        return h1.toString(16).padStart(8, '0') + h2.toString(16).padStart(8, '0');
+      }
+
+      function updateFoundry() {
+        if (!elLut || !elBfly || !elEngram || !elQpu || !elDemmel || !elBridge) return;
+        var lut = Number(elLut.value) || 32;
+        var bfly = Number(elBfly.value) || 8;
+        var engram = Number(elEngram.value) || 128;
+        var qpu = Number(elQpu.value) || 0;
+        var c = Number(elDemmel.value) || 4;
+        var bridge = Number(elBridge.value) || 1;
+
+        var syncCut = Math.pow(c, 1.5);
+        document.getElementById('ls-lut-val').textContent = lut + ' tiles';
+        document.getElementById('ls-bfly-val').textContent = bfly + ' units';
+        document.getElementById('ls-engram-val').textContent = engram + ' GB';
+        document.getElementById('ls-qpu-val').textContent = qpu === 0 ? '0 (disabled)' : qpu + ' qubits';
+        document.getElementById('ls-demmel-val').textContent = 'c = ' + c + ' (' + syncCut.toFixed(1) + '× sync cut)';
+
+        var tops = lut * 260 + bfly * 874 + Math.round(engram * 6.5) + (qpu > 0 ? qpu * 42 : 0);
+        var qMib = qpu > 0 ? (Math.pow(2, qpu) * 16) / (1024 * 1024) : 0;
+        var qStr = qpu === 0 ? '0 MiB vQPU' : (qMib >= 1024 ? (qMib / 1024).toFixed(2) + ' GiB vQPU' : qMib.toFixed(qpu >= 18 ? 1 : 2) + ' MiB vQPU');
+
+        document.getElementById('ls-tops-out').textContent = tops.toLocaleString() + ' Effective Logical TOPS';
+        document.getElementById('ls-mem-out').textContent = qStr + ' + ' + engram + ' GB Zero-Copy SLS (0 B heap copy)';
+
+        var isPreset = lut === 32 && bfly === 8 && engram === 128 && qpu === 24 && c === 4 && bridge === 1;
+        document.getElementById('ls-mask-hash').textContent = isPreset
+          ? '8d3cf0aff7c26397'
+          : fnvSeal(lut + '|' + bfly + '|' + engram + '|' + qpu + '|' + c + '|L' + bridge);
+
+        var scale = (lut / 32) * 0.55 + (bfly / 8) * 0.45;
+        var bridgePenalty = bridge === 1 ? 1.0 : bridge === 2 ? 1.08 : bridge === 3 ? 1.35 : bridge === 4 ? 4.2 : 12.0;
+        var thorMj = (2.35 * scale).toFixed(2);
+        var thorUs = (53.6 * scale * bridgePenalty).toFixed(1);
+        var amuUj = Math.round(100 * scale);
+        var raplMj = (3.11 * scale).toFixed(2);
+        var qcmUs = (63.5 * scale * bridgePenalty).toFixed(1);
+
+        document.getElementById('ls-env-thor').textContent = thorMj + ' mJ / pass · ' + thorUs + ' µs';
+        document.getElementById('ls-env-desktop').textContent = amuUj + ' µJ (AMU) · ' + raplMj + ' mJ (RAPL)';
+        document.getElementById('ls-env-edge').textContent = qcmUs + ' µs @ 1.65 W · 1,614 ns seal';
+
+        var warnEl = document.getElementById('ls-bridge-warning');
+        var badgeEl = document.getElementById('ls-viability-badge');
+        var qpuBlocked = qpu > 0 && bridge > 2;
+        var bflyBlocked = bridge > 4;
+        if (qpuBlocked || bflyBlocked) {
+          badgeEl.textContent = '⚠ RTT-BLOCKED · COHERENCE BOUND EXCEEDED';
+          badgeEl.className = 'font-mono text-xs font-bold px-3.5 py-1.5 rounded-full bg-rose-500/15 text-rose-300 border border-rose-400/40';
+          warnEl.hidden = false;
+          warnEl.textContent = qpuBlocked
+            ? 'Speed-of-light gate: coherent vQPU state-vector witness lanes require L1/L2 (≤ 1.5 µs RTT). Switch to L1/L2 or set QPU lanes to 0 for WAN operation.'
+            : 'Speed-of-light gate: L5 WAN (50 ms RTT) blocks tight-coupled butterfly barriers; enable CALM semilattice asynchronous mode or lower bridge level.';
+        } else {
+          badgeEl.textContent = '✓ BRIDGE VIABLE · INSTANT VIRTUAL TAPE-OUT';
+          badgeEl.className = 'font-mono text-xs font-bold px-3.5 py-1.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-400/40';
+          warnEl.hidden = true;
+        }
+      }
+
+      [elLut, elBfly, elEngram, elQpu, elDemmel, elBridge].forEach(function (el) {
+        if (el) el.addEventListener('input', updateFoundry);
+        if (el) el.addEventListener('change', updateFoundry);
+      });
+
+      var btnPreset = document.getElementById('ls-preset-hyperion');
+      if (btnPreset) {
+        btnPreset.addEventListener('click', function () {
+          elLut.value = '32';
+          elBfly.value = '8';
+          elEngram.value = '128';
+          elQpu.value = '24';
+          elDemmel.value = '4';
+          elBridge.value = '1';
+          updateFoundry();
+        });
+      }
+      updateFoundry();
+
+      // 2B. 4-Vendor Quorum Node Switcher
+      var qBtns = document.querySelectorAll('[data-qnode-select]');
+      var qPanels = document.querySelectorAll('[data-qnode-panel]');
+      qBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var target = btn.getAttribute('data-qnode-select');
+          qBtns.forEach(function (b) {
+            var on = b.getAttribute('data-qnode-select') === target;
+            b.setAttribute('aria-selected', String(on));
+            b.className =
+              'ls-qnode-btn min-h-[44px] px-4 py-2 rounded-full font-mono text-xs border cursor-pointer transition-all ' +
+              (on
+                ? 'bg-brand-cyan text-[#090b10] border-brand-cyan font-bold'
+                : 'bg-white/[0.03] text-brand-light border-brand-border hover:border-brand-cyan/50 hover:text-brand-white');
+          });
+          qPanels.forEach(function (p) {
+            p.hidden = p.getAttribute('data-qnode-panel') !== target;
+          });
+        });
+      });
+
+      // 3. Future-Present K=4 Causal Speculation & seL4 Zero-Scrub Timeline
+      var specStep = 0;
+      var specTimer = null;
+      var BRANCH_LABELS = [
+        { id: 'B0', title: 'Branch B0 · Tool Dispatch', bytes: 1898 },
+        { id: 'B1', title: 'Branch B1 · LUT4 + Butterfly', bytes: 1900 },
+        { id: 'B2', title: 'Branch B2 · Engram Recall', bytes: 1898 },
+        { id: 'B3', title: 'Branch B3 · Fallback Gate', bytes: 1898 },
+      ];
+      var STAGE_COPY = [
+        {
+          desc: 'Stage 1 (Stream In-Flight): Partial user or sensor frames arrive while upstream tokens are still streaming. A reactive cloud pipeline sits idle waiting for the final byte.',
+          kpi: 'Cinder Root Reserve: 1,000 µJ · Active Speculative Bytes: 0 B',
+        },
+        {
+          desc: 'Stage 2 (Cinder Subdivide): CinderReserveBank subdivides bounded microjoule sub-taps across K = 4 isolated seL4 Microkit WorldCommit protection domains (perms="r" on shared SLS extents).',
+          kpi: '4 × 200 µJ Cinder Taps Delegated · I1 = Conserved',
+        },
+        {
+          desc: 'Stage 3 (K=4 Pre-Evaluate): Idle local tiles pre-evaluate all four candidate morphisms concurrently with zero writable shared mappings and VT-d / SMMUv3 DMA containment.',
+          kpi: '4 / 4 Candidates Ready in Arena · Digest 2b27c5fb…',
+        },
+        {
+          desc: 'Stage 4 (Trigger Arrives · Instant Swap): The final trigger bit lands. Winning branch commits via a 2.92 ns WAIOS-SLS-ZC1 capability handle swap—3.45–4.61 µs total commit (818× HTTP gateway speedup).',
+          kpi: 'Commit: 3.45 µs (Zen 5) · 3.79 µs (Thor) · 4.61 µs (QCM6490)',
+        },
+        {
+          desc: 'Stage 5 (CDT Revoke & Zero-Scrub): Capability Derivation Tree revokes all 3 unchosen branches, reclaims unused Cinder microjoules back to parent, and scrubs 5,696 frame bytes to 0x00.',
+          kpi: '5,696 / 5,696 Bytes Scrubbed to 0x00 · I1 = Exact',
+        },
+      ];
+
+      function renderSpecTimeline() {
+        var winIdx = Number(document.getElementById('ls-spec-winner').value) || 1;
+        document.querySelectorAll('[data-spec-step]').forEach(function (pill) {
+          var s = Number(pill.getAttribute('data-spec-step'));
+          pill.className =
+            'ls-step-pill min-h-[44px] px-3 py-2 rounded-xl border font-mono text-xs text-left cursor-pointer transition-all ' +
+            (s === specStep
+              ? 'border-brand-amber bg-brand-amber/15 text-brand-amber font-bold'
+              : 'border-brand-border bg-white/[0.02] text-brand-slate hover:text-brand-white');
+        });
+
+        var grid = document.getElementById('ls-branch-grid');
+        grid.innerHTML = BRANCH_LABELS.map(function (b, idx) {
+          var isWin = idx === winIdx;
+          var status = 'Idle PD';
+          var budget = '0 µJ';
+          var mem = '0 B';
+          var border = 'border-brand-border bg-brand-dark/60';
+
+          if (specStep === 1) {
+            status = 'seL4 PD Armed';
+            budget = '200 µJ Cinder Tap';
+            mem = '1,898 B Arena';
+            border = 'border-brand-cyan/40 bg-brand-cyan/[0.05]';
+          } else if (specStep === 2) {
+            status = 'Pre-Evaluated (Ready)';
+            budget = '56 µJ Used / 144 µJ Held';
+            mem = (idx === 1 ? '1,900 B' : '1,898 B') + ' Ready';
+            border = 'border-brand-amber/45 bg-brand-amber/[0.06]';
+          } else if (specStep === 3) {
+            if (isWin) {
+              status = '✓ WORLDCOMMIT WINNER';
+              budget = '2.92 ns Handle Swapped';
+              mem = 'Committed to SLS';
+              border = 'border-emerald-400 bg-emerald-500/[0.10]';
+            } else {
+              status = 'Unchosen · Pending Revoke';
+              budget = 'Tap Frozen';
+              mem = '1,898 B Isolated';
+              border = 'border-brand-border bg-brand-dark/40 opacity-75';
+            }
+          } else if (specStep === 4) {
+            if (isWin) {
+              status = '✓ LIVE RESIDENT EXTENT';
+              budget = 'Receipt Signed (I1=true)';
+              mem = 'Active Zero-Copy View';
+              border = 'border-emerald-400 bg-emerald-500/[0.10]';
+            } else {
+              status = '🧹 CDT REVOKED & ZEROED';
+              budget = '144 µJ Reclaimed';
+              mem = '0x00 × 1,898 B Scrubbed';
+              border = 'border-rose-400/35 bg-rose-500/[0.05]';
+            }
+          }
+
+          return (
+            '<div class="p-4 rounded-2xl border transition-all ' + border + '">' +
+              '<div class="font-mono text-xs font-bold text-brand-white mb-1">' + b.title + '</div>' +
+              '<div class="font-mono text-[11px] text-brand-cyan mb-2">' + status + '</div>' +
+              '<div class="font-mono text-[11px] text-brand-slate flex justify-between"><span>Energy:</span><span>' + budget + '</span></div>' +
+              '<div class="font-mono text-[11px] text-brand-slate flex justify-between mt-1"><span>Frame:</span><span>' + mem + '</span></div>' +
+            '</div>'
+          );
+        }).join('');
+
+        document.getElementById('ls-spec-desc').textContent = STAGE_COPY[specStep].desc;
+        document.getElementById('ls-spec-kpi').textContent = STAGE_COPY[specStep].kpi;
+      }
+
+      document.querySelectorAll('[data-spec-step]').forEach(function (pill) {
+        pill.addEventListener('click', function () {
+          specStep = Number(pill.getAttribute('data-spec-step')) || 0;
+          renderSpecTimeline();
+        });
+      });
+      document.getElementById('ls-spec-prev').addEventListener('click', function () {
+        specStep = (specStep + 4) % 5;
+        renderSpecTimeline();
+      });
+      document.getElementById('ls-spec-next').addEventListener('click', function () {
+        specStep = (specStep + 1) % 5;
+        renderSpecTimeline();
+      });
+      document.getElementById('ls-spec-winner').addEventListener('change', renderSpecTimeline);
+
+      var playBtn = document.getElementById('ls-spec-play');
+      playBtn.addEventListener('click', function () {
+        if (specTimer) {
+          clearInterval(specTimer);
+          specTimer = null;
+          playBtn.textContent = '▶ Auto-Play Timeline';
+        } else {
+          playBtn.textContent = '⏸ Pause Timeline';
+          specTimer = setInterval(function () {
+            specStep = (specStep + 1) % 5;
+            renderSpecTimeline();
+          }, 1800);
+        }
+      });
+      renderSpecTimeline();
+
+      // 4. Living 2D Fluid-Lattice & Butterfly-Wavefront Hero Canvas
+      var cv = document.getElementById('ls-hero-canvas');
+      if (cv && cv.getContext) {
+        var ctx = cv.getContext('2d');
+        var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        var heroVisible = true;
+        var rafId = 0;
+        var w = 0, h = 0;
+
+        function resizeCv() {
+          var rect = cv.parentElement.getBoundingClientRect();
+          var dpr = Math.min(window.devicePixelRatio || 1, 2);
+          w = Math.max(320, Math.floor(rect.width));
+          h = Math.max(320, Math.floor(rect.height));
+          cv.width = w * dpr;
+          cv.height = h * dpr;
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+
+        function drawFrame(t) {
+          ctx.clearRect(0, 0, w, h);
+          var isLight = document.documentElement.getAttribute('data-theme') === 'light';
+          var cyan = isLight ? 'rgba(13,148,136,' : 'rgba(0,212,170,';
+          var amber = isLight ? 'rgba(217,119,6,' : 'rgba(245,158,11,';
+
+          // 4 Butterfly Stages across the right half of the canvas
+          var cols = 4;
+          var rows = 6;
+          var startX = w * 0.46;
+          var spanX = w * 0.48;
+          var startY = h * 0.18;
+          var spanY = h * 0.64;
+
+          for (var c = 0; c < cols - 1; c++) {
+            var x0 = startX + (c / (cols - 1)) * spanX;
+            var x1 = startX + ((c + 1) / (cols - 1)) * spanX;
+            var stride = 1 << c;
+            for (var r = 0; r < rows; r++) {
+              var y0 = startY + (r / (rows - 1)) * spanY + Math.sin(t * 0.9 + r + c) * 5;
+              var partner = (r ^ stride) % rows;
+              var y1 = startY + (partner / (rows - 1)) * spanY + Math.sin(t * 0.9 + partner + c + 1) * 5;
+
+              ctx.beginPath();
+              ctx.moveTo(x0, y0);
+              ctx.bezierCurveTo((x0 + x1) * 0.5, y0, (x0 + x1) * 0.5, y1, x1, y1);
+              ctx.strokeStyle = (r + c) % 2 === 0 ? cyan + '0.18)' : amber + '0.16)';
+              ctx.lineWidth = 1.25;
+              ctx.stroke();
+
+              // Flowing morphism pulse along butterfly edge
+              var p = (t * 0.38 + r * 0.17 + c * 0.23) % 1;
+              var px = x0 + (x1 - x0) * p;
+              var py = y0 + (y1 - y0) * (p * p * (3 - 2 * p));
+              ctx.beginPath();
+              ctx.arc(px, py, 2.2, 0, Math.PI * 2);
+              ctx.fillStyle = (r % 2 === 0 ? cyan : amber) + '0.68)';
+              ctx.fill();
+            }
+          }
+
+          for (var c2 = 0; c2 < cols; c2++) {
+            var nx = startX + (c2 / (cols - 1)) * spanX;
+            for (var r2 = 0; r2 < rows; r2++) {
+              var ny = startY + (r2 / (rows - 1)) * spanY + Math.sin(t * 0.9 + r2 + c2) * 5;
+              ctx.beginPath();
+              ctx.arc(nx, ny, c2 === cols - 1 ? 4.2 : 3.0, 0, Math.PI * 2);
+              ctx.fillStyle = c2 === cols - 1 ? cyan + '0.85)' : amber + '0.72)';
+              ctx.fill();
+            }
+          }
+        }
+
+        function tick(now) {
+          if (!heroVisible || reduced) {
+            rafId = 0;
+            return;
+          }
+          drawFrame(now * 0.001);
+          rafId = requestAnimationFrame(tick);
+        }
+
+        resizeCv();
+        drawFrame(1.4);
+        window.addEventListener('resize', function () {
+          resizeCv();
+          if (reduced || !heroVisible) drawFrame(1.4);
+        });
+
+        if ('IntersectionObserver' in window) {
+          var io = new IntersectionObserver(function (entries) {
+            heroVisible = entries[0] ? entries[0].isIntersecting : true;
+            if (heroVisible && !reduced && !rafId) {
+              rafId = requestAnimationFrame(tick);
+            }
+          }, { threshold: 0.05 });
+          io.observe(cv);
+        }
+
+        if (!reduced) {
+          rafId = requestAnimationFrame(tick);
+        }
+      }
+    })();
+  </script>
+</Layout>

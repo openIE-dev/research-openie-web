@@ -1,0 +1,45 @@
+{
+  "schema": "openie.tiktok_post_bundle.v2",
+  "study_id": "sel4-heterogeneous-hil-consensus",
+  "canonical_id": "blake3:tv:833990b539eca0cc14d6f7280a882a2e3327f1d6d2ca2645e02f3f3f2d9d3c34",
+  "provenance_status": "Signed Provenance · Self-Checked",
+  "verification_url": "https://blog.openie.dev/verification/",
+  "glossary_url": "https://blog.openie.dev/glossary/",
+  "canonical_blog_url": "https://blog.openie.dev/posts/sel4-heterogeneous-hil-consensus/",
+  "canonical_paper_url": "https://research.openie.dev/papers/sel4-heterogeneous-hil-consensus/",
+  "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments",
+  "source_sheet_url": "https://research.openie.dev/sourcesheets/sel4-heterogeneous-hil-consensus/",
+  "license": "CC0-1.0",
+  "short_vertical_9x16": {
+    "video_uri": "/media/tv/tiktok/sel4-heterogeneous-hil-consensus-tiktok.mp4",
+    "poster_uri": "/media/tv/tiktok/sel4-heterogeneous-hil-consensus-tiktok.jpg",
+    "vtt_uri": "/media/tv/tiktok/sel4-heterogeneous-hil-consensus-tiktok.vtt",
+    "resolution": "1080x1920",
+    "fps": 60,
+    "duration_s": 50.33,
+    "safe_zone_verified": true,
+    "sha256": "823ffa4bfb14c2941b8c322ddf4a6db0c82a67b723a0e6040395585b74258415"
+  },
+  "caption_utf16_chars": 1190,
+  "caption": "37-PD seL4 Edge HIL & 6-Engine Lockstep - 37-PD seL4 (12/12 Boots) · 6-Engine QCM6490 · Dual Ethos-U55 · 144 Theorems\n\n1) Thirty-seven isolated protection domains and three virtual machines under seL4 pass 12 of 12 cold reboots with 22 zero-write passive gates and 128 microjoules conserved to the exact integer.\n2) On Qualcomm QCM6490, six distinct on-chip engines - ARM cores, Hexagon vector DSP, QNN neural containers, and Adreno GPU dot-product shaders - agree with zero-bit drift inside single-packet post-quantum-ready Ascon tunnels.\n3) On Alif Ensemble E7 silicon, three-epoch AES-128 flash key rotation feeds two Ethos-U55 neural cores simultaneously in 432 cycles with hardware IEEE 1588 nanosecond timestamps and 144 Lean 4.36 theorems.\n\nEnergy (Board PMIC & seL4 Cinder Ledger): Signed Provenance · Self-Checked (Horizon H62). QCM6490 USB-C PMIC (1.95-2.30 W), seL4 128 µJ Cinder conservation, and Alif E7 DWT/PTP hardware timestamps stay strictly separated.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #hardware #silicon #systems #computerscience · Source sheet: https://research.openie.dev/sourcesheets/sel4-heterogeneous-hil-consensus/",
+  "api_v2_endpoint": "https://open.tiktokapis.com/v2/post/publish/video/init/",
+  "api_v2_status_endpoint": "https://open.tiktokapis.com/v2/post/publish/status/fetch/",
+  "api_v2_init_payload": {
+    "post_info": {
+      "title": "37-PD seL4 Edge HIL & 6-Engine Lockstep - 37-PD seL4 (12/12 Boots) · 6-Engine QCM6490 · Dual Ethos-U55 · 144 Theorems\n\n1) Thirty-seven isolated protection domains and three virtual machines under seL4 pass 12 of 12 cold reboots with 22 zero-write passive gates and 128 microjoules conserved to the exact integer.\n2) On Qualcomm QCM6490, six distinct on-chip engines - ARM cores, Hexagon vector DSP, QNN neural containers, and Adreno GPU dot-product shaders - agree with zero-bit drift inside single-packet post-quantum-ready Ascon tunnels.\n3) On Alif Ensemble E7 silicon, three-epoch AES-128 flash key rotation feeds two Ethos-U55 neural cores simultaneously in 432 cycles with hardware IEEE 1588 nanosecond timestamps and 144 Lean 4.36 theorems.\n\nEnergy (Board PMIC & seL4 Cinder Ledger): Signed Provenance · Self-Checked (Horizon H62). QCM6490 USB-C PMIC (1.95-2.30 W), seL4 128 µJ Cinder conservation, and Alif E7 DWT/PTP hardware timestamps stay strictly separated.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #hardware #silicon #systems #computerscience · Source sheet: https://research.openie.dev/sourcesheets/sel4-heterogeneous-hil-consensus/",
+      "privacy_level": "PUBLIC_TO_EVERYONE",
+      "disable_duet": false,
+      "disable_comment": false,
+      "disable_stitch": false,
+      "video_cover_timestamp_ms": 1500,
+      "is_aigc": true
+    },
+    "source_info": {
+      "source": "PULL_FROM_URL",
+      "video_url": "https://research.openie.dev/media/tv/tiktok/sel4-heterogeneous-hil-consensus-tiktok.mp4"
+    }
+  },
+  "privacy_level": "PUBLIC_TO_EVERYONE",
+  "is_aigc": true,
+  "content_blake3": "75ce1085f7ab4b00703c91756124fe57a9c24403f519806ca83396d796882cf0"
+}

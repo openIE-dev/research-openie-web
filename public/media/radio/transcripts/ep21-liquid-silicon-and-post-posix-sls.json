@@ -1,0 +1,429 @@
+{
+  "id": "ep21-liquid-silicon-and-post-posix-sls",
+  "number": 21,
+  "title": "Ep 21 · Liquid Silicon & the Post-POSIX Single-Level Store",
+  "subtitle": "Cecily, Marcus, Devon, and Claire audit 4-vendor GPU SRAM Liquid Silicon (BLAKE3 75c803d6..., 46.29× GPU speedup, 53.0× Mill-Core, 42.1× Thor INA238 cut) alongside WAIOS-SLS-ZC1 zero-copy binding (2.92–5.07 ns = 31,532×) and Cinder containment (+0 Ring-0 LoC)",
+  "summary": "Cecily, Marcus, Devon, and Claire examine OpenIE Studies #33 (/papers/liquid-silicon/) and #34 (/papers/post-posix-single-level-store/): how fusing a 512x512 ternary T-MAC projection and nine Pythagorean Givens-Butterfly layers inside 2 KiB of GPU workgroup SRAM seals identical 256-bit BLAKE3 digest 75c803d6... across Apple M3 Ultra Metal, AMD Radeon 8060S RADV Vulkan, NVIDIA Jetson Thor Blackwell Vulkan, and Qualcomm QCM6490 Adreno 643 Turnip Vulkan at up to 46.29x GPU speedup; how live WAIOS-SLS-ZC1 Mill-Core solidification runs 53.0x faster on M3 Ultra (reported_j) and cuts Jetson Thor TI INA238 physical DC shunt energy 42.1x (measured_j) alongside 3.45-4.61 us Future-Present K=4 causal commits and bare-metal seL4 Microkit 2.1.0 + Cortex-M55 parity; why both 1970s POSIX byte-stream deserialization (85-112 us) and uncontained ambient-shell agent wrappers ('YOLO modes' and Proposer == Disposer schedulers) strangle modern silicon; and how zero-copy Single-Level Store extents (2.92-5.07 ns bind = 22,029x-31,532x faster, 0 heap bytes) plus Proposer != Disposer and CinderReserveBank cut 128-intent Jetson Thor INA238 shunt energy 17.09x with +0 lines added to the 28,001-line Ring-0 kernel.",
+  "studies": [
+    "liquid-silicon",
+    "post-posix-single-level-store",
+    "from-ephemeral-inference-to-compiled-agency",
+    "lut-adapt"
+  ],
+  "topic_tags": [
+    "liquid-silicon",
+    "four-vendor-gpu-quorum",
+    "mill-core-solidification",
+    "future-present-speculation",
+    "post-posix-single-level-store",
+    "proposer-not-disposer",
+    "cinder-energy-reserves"
+  ],
+  "panel": [
+    "Cecily",
+    "Marcus",
+    "Claire",
+    "Devon"
+  ],
+  "panel_profiles": [
+    {
+      "name": "Cecily",
+      "group": "host",
+      "title": "Lead Science Host · African American English",
+      "voice_id": "NQMJRVvPew6HsaebYnZj",
+      "fallback_voice": "en-US-EmmaMultilingualNeural",
+      "color": "#14B8A6",
+      "pan": [
+        0.98,
+        0.98
+      ]
+    },
+    {
+      "name": "Marcus",
+      "group": "skeptic",
+      "title": "Empirical Foil · African American English",
+      "voice_id": "VlUmeC1Uzj3NnwiVR9K9",
+      "fallback_voice": "en-US-ChristopherNeural",
+      "color": "#F59E0B",
+      "pan": [
+        1.04,
+        0.9
+      ]
+    },
+    {
+      "name": "Claire",
+      "group": "specialist",
+      "title": "Formal Verification & Silicon Architect · British English",
+      "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+      "fallback_voice": "en-GB-SoniaNeural",
+      "color": "#60A5FA",
+      "pan": [
+        0.9,
+        1.04
+      ]
+    },
+    {
+      "name": "Devon",
+      "group": "specialist",
+      "title": "Systems & Compiler Architect · African American English",
+      "voice_id": "CMUEYyUNA4TrldQy4HLM",
+      "fallback_voice": "en-US-GuyNeural",
+      "color": "#6366F1",
+      "pan": [
+        0.9,
+        1.04
+      ]
+    }
+  ],
+  "tts_engines": [
+    "eleven_v4"
+  ],
+  "published_utc": "2026-12-01T14:00:00Z",
+  "duration_sec": 616.2,
+  "duration_human": "10:16",
+  "byte_length": 10139971,
+  "opus_url": "/media/radio/opus/ep21-liquid-silicon-and-post-posix-sls.opus",
+  "opus_byte_length": 1866133,
+  "audio_url": "/media/radio/ep21-liquid-silicon-and-post-posix-sls.m4a",
+  "captions_url": "/media/radio/captions/ep21-liquid-silicon-and-post-posix-sls.vtt",
+  "transcript_url": "/media/radio/transcripts/ep21-liquid-silicon-and-post-posix-sls.json",
+  "turn_count": 18,
+  "card_count": 8,
+  "ai_disclosure": "AI Persona Disclosure: All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists (Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices (with multicultural neural fallback) and grounded strictly in verified Open Interface Engineering artifacts, deterministic pilot receipts, and live open-access literature feeds.",
+  "commons_citation_url": "https://scholar.askdavidc.ai/?q=ep21-liquid-silicon-and-post-posix-sls",
+  "canonical_id": "art:radio:ep21-liquid-silicon-and-post-posix-sls:e1c943cb3346f4ef",
+  "wai_envelope_url": "/media/radio/wai/ep21-liquid-silicon-and-post-posix-sls.wai",
+  "wai_content_blake3": "5260162c5e8a6bb920dc81fdf37d11795aaa68b81ce9d09a04e41f90f569b422",
+  "wai_sha256": "7577416f50e803e1a0ea6cac819161a047a9fc3b22aaa093ea00f9404f23af74",
+  "wai_byte_length": 8045,
+  "personas": {
+    "Cecily": {
+      "name": "Cecily",
+      "group": "host",
+      "title": "Lead Science Host · African American English",
+      "voice_id": "NQMJRVvPew6HsaebYnZj",
+      "fallback_voice": "en-US-EmmaMultilingualNeural",
+      "color": "#14B8A6",
+      "pan": [
+        0.98,
+        0.98
+      ]
+    },
+    "Marcus": {
+      "name": "Marcus",
+      "group": "skeptic",
+      "title": "Empirical Foil · African American English",
+      "voice_id": "VlUmeC1Uzj3NnwiVR9K9",
+      "fallback_voice": "en-US-ChristopherNeural",
+      "color": "#F59E0B",
+      "pan": [
+        1.04,
+        0.9
+      ]
+    },
+    "Claire": {
+      "name": "Claire",
+      "group": "specialist",
+      "title": "Formal Verification & Silicon Architect · British English",
+      "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+      "fallback_voice": "en-GB-SoniaNeural",
+      "color": "#60A5FA",
+      "pan": [
+        0.9,
+        1.04
+      ]
+    },
+    "Devon": {
+      "name": "Devon",
+      "group": "specialist",
+      "title": "Systems & Compiler Architect · African American English",
+      "voice_id": "CMUEYyUNA4TrldQy4HLM",
+      "fallback_voice": "en-US-GuyNeural",
+      "color": "#6366F1",
+      "pan": [
+        0.9,
+        1.04
+      ]
+    }
+  },
+  "turns": [
+    {
+      "turn_index": 0,
+      "speaker": "Cecily",
+      "role": "Lead Science Host · African American English",
+      "group": "host",
+      "color": "#14B8A6",
+      "start_sec": 1.87,
+      "end_sec": 32.42,
+      "text": "Welcome back to OpenIE Research Radio! I am Cecily, joined at the bench today by Marcus, our empirical auditor, Devon on operating systems and compilers, and Claire on formal verification and silicon architecture. Today we are pairing Studies thirty-three and thirty-four: Liquid Silicon across four rival GPU vendors, and the Post-POSIX Single-Level Store. Marcus, kick us off—why put GPU compute shaders and operating-system file abstractions in the exact same conversation?"
+    },
+    {
+      "turn_index": 1,
+      "speaker": "Marcus",
+      "role": "Empirical Foil · African American English",
+      "group": "skeptic",
+      "color": "#F59E0B",
+      "start_sec": 32.68,
+      "end_sec": 69.358,
+      "text": "Because both expose hidden impedance taxes that engineers have stopped noticing! On the GPU side, everyone assumes running the same neural operator across Apple Metal, AMD Vulkan, NVIDIA Blackwell, and Qualcomm Adreno must drift in the low bits—and must bounce intermediate tensors out to off-chip memory between kernels. Meanwhile on the OS side, everyone assumes loading a forty-two-kilobyte operator requires reading a flat POSIX file and allocating heap buffers. Devon, Claire—I brought my red pen for every speedup ratio, cold-start cost, and shunt boundary!"
+    },
+    {
+      "turn_index": 2,
+      "speaker": "Claire",
+      "role": "Formal Verification & Silicon Architect · British English",
+      "group": "specialist",
+      "color": "#60A5FA",
+      "start_sec": 69.718,
+      "end_sec": 108.605,
+      "text": "Bring the sharpest red pen you have, Marcus! Let us start inside Study thirty-three—From Virtual Silicon to Liquid Silicon. Conventional GPU pipelines fail cross-vendor reproducibility because warp-level floating-point reductions are non-associative, and they waste joules writing intermediate activations out to high-bandwidth memory. In liquid_butterfly dot wgsl, we fuse a 512-by-512 ternary T-MAC lookup projection with all nine layers of Pythagorean Givens-Butterfly rotations directly inside two kilobytes of on-chip workgroup SRAM—zero off-chip memory round-trips and zero floating-point instructions!"
+    },
+    {
+      "turn_index": 3,
+      "speaker": "Marcus",
+      "role": "Empirical Foil · African American English",
+      "group": "skeptic",
+      "color": "#F59E0B",
+      "start_sec": 108.865,
+      "end_sec": 126.328,
+      "text": "Hold on, Claire—Givens rotations normally use sines and cosines in floating-point! How do you rotate vectors across nine butterfly layers in pure thirty-two-bit integers without overflowing or distorting vector norms, and did all four GPU vendors really produce the exact same hash?"
+    },
+    {
+      "turn_index": 4,
+      "speaker": "Claire",
+      "role": "Formal Verification & Silicon Architect · British English",
+      "group": "specialist",
+      "color": "#60A5FA",
+      "start_sec": 126.688,
+      "end_sec": 178.977,
+      "text": "By using eight canonical integer Pythagorean triples where a squared plus b squared equals c squared! In Lean four point three six, with zero Classical dot choice axioms, we machine-checked that a times x minus b times y squared plus b times x plus a times y squared equals c squared times x squared plus y squared—exact norm preservation over integers! Across a batch of sixty-four vectors—thirty-two thousand seven hundred sixty-eight integer outputs—Apple M3 Ultra on Metal, AMD Radeon 8060S on Mesa RADV, NVIDIA Jetson Thor on Blackwell Vulkan, and Qualcomm QCM6490 on Adreno 643 Turnip all sealed the exact same 256-bit BLAKE3 digest starting 75c803d6, reaching up to 46.29 times GPU speedup on Radeon 8060S!"
+    },
+    {
+      "turn_index": 5,
+      "speaker": "Cecily",
+      "role": "Lead Science Host · African American English",
+      "group": "host",
+      "color": "#14B8A6",
+      "start_sec": 179.337,
+      "end_sec": 198.126,
+      "text": "Zero bits of divergence across Apple, AMD, NVIDIA, and Qualcomm GPUs in one simultaneous 89.74-millisecond four-node cluster quorum! Now Devon, explain the second half of Liquid Silicon: what happens when workload patterns repeat at runtime, and what is a Liquid Mill Core?"
+    },
+    {
+      "turn_index": 6,
+      "speaker": "Devon",
+      "role": "Systems & Compiler Architect · African American English",
+      "group": "specialist",
+      "color": "#6366F1",
+      "start_sec": 198.486,
+      "end_sec": 237.523,
+      "text": "Think of molten glass flowing through a general-purpose channel first, then solidifying into a precision mold once postcondition falsifiers pass! When our drop-in HTTP gateway observes recurring verified traffic, it distills dense layers into a zero-copy WAIOS-SLS-ZC1 Liquid Mill Core—combining four-bit SIMD lookup slabs with exact butterfly stages. Across 1,000-iteration suites, solidified Mill Cores execute in 25.99 microseconds on Apple M3 Ultra—53.0 times faster—and on NVIDIA Jetson AGX Thor physical TI INA238 direct-current shunts, they cut measured circuit-board energy 42.1 times!"
+    },
+    {
+      "turn_index": 7,
+      "speaker": "Marcus",
+      "role": "Empirical Foil · African American English",
+      "group": "skeptic",
+      "color": "#F59E0B",
+      "start_sec": 237.783,
+      "end_sec": 250.729,
+      "text": "Let us pause right on the cold-versus-warm boundary, Devon! What does a brand-new cold request pay before that Mill Core solidifies, and what happens if your K equals four Future-Present causal speculation guesses wrong?"
+    },
+    {
+      "turn_index": 8,
+      "speaker": "Devon",
+      "role": "Systems & Compiler Architect · African American English",
+      "group": "specialist",
+      "color": "#6366F1",
+      "start_sec": 251.089,
+      "end_sec": 299.247,
+      "text": "Complete transparency on both! First, we never sum Jetson Thor TI INA238 measured joules with M3 Ultra AMU, Zen 5 RAPL, or QCM6490 PMIC reported counters. Second, on a cold arrival, auto-distillation plus adversarial falsifier checking takes 47.74 milliseconds on M3 Ultra and 59.14 milliseconds on Zen 5 before subsequent hot calls drop to 28.38 microseconds. Third, Future-Present speculation pre-stages four likely causal continuations inside isolated capability arenas: when an arrival matches, it commits in 3.45 to 4.61 microseconds; when any branch goes unchosen, capability revocation recursively scrubs all 5,696 arena bytes to zero while conserving Cinder microjoules!"
+    },
+    {
+      "turn_index": 9,
+      "speaker": "Claire",
+      "role": "Formal Verification & Silicon Architect · British English",
+      "group": "specialist",
+      "color": "#60A5FA",
+      "start_sec": 299.607,
+      "end_sec": 337.028,
+      "text": "And we took that exact same no-std Rust crate down to bare metal! Unmodified waios-liquid compiles into a 5.94-megabyte Arm Cortex-M55 static firmware library and a 9.25-megabyte seL4 Microkit 2.1.0 hypervisor image with 1,780 static CapDL objects. A passive zero-write protection domain—liquid_mill_pd, holding zero writable memory mappings—executes over synchronous MCS microkit_ppcall and emits BLAKE3 digest c8a89b2d, matching userspace bit-for-bit!"
+    },
+    {
+      "turn_index": 10,
+      "speaker": "Marcus",
+      "role": "Empirical Foil · African American English",
+      "group": "skeptic",
+      "color": "#F59E0B",
+      "start_sec": 337.288,
+      "end_sec": 355.407,
+      "text": "Wait—you also ran Liquid Silicon on a physical Qualcomm QCM6490 edge board at 1.65 watts! How did a low-power mobile Adreno 643 GPU over peer-to-peer Wi-Fi compare against your desktop M3 Ultra and Radeon 8060S nodes?"
+    },
+    {
+      "turn_index": 11,
+      "speaker": "Devon",
+      "role": "Systems & Compiler Architect · African American English",
+      "group": "specialist",
+      "color": "#6366F1",
+      "start_sec": 355.767,
+      "end_sec": 389.606,
+      "text": "On Particle Tachyon's Qualcomm QCM6490, Turnip Vulkan 1.3 on Adreno 643 hit 8.66 times GPU speedup over the Kryo 670 CPU while teleporting 172,640 bytes of zero-copy WAIOS-SLS-ZC1 state peer-to-peer into Apple M3 Ultra with zero-bit divergence! Across 500 iterations on QCM6490, Future-Present commits took 4.61 microseconds and solidified Mill Cores ran 44.06 times faster at 50.10 times lower PMIC reported energy!"
+    },
+    {
+      "turn_index": 12,
+      "speaker": "Cecily",
+      "role": "Lead Science Host · African American English",
+      "group": "host",
+      "color": "#14B8A6",
+      "start_sec": 389.966,
+      "end_sec": 410.526,
+      "text": "That zero-copy extent inside seL4 brings us straight into Study thirty-four: Post-POSIX Single-Level Stores and Contained Capability Kernels! Devon, the paper opens by diagnosing two structural traps across 2026 operating systems—what you call Past-Past and Past-Present. Unpack both for us."
+    },
+    {
+      "turn_index": 13,
+      "speaker": "Devon",
+      "role": "Systems & Compiler Architect · African American English",
+      "group": "specialist",
+      "color": "#6366F1",
+      "start_sec": 410.886,
+      "end_sec": 448.476,
+      "text": "Past-Past is the 1970s POSIX bargain inside Linux, XNU, and Windows NT: forty-million-line C kernels where every structured tensor must be flattened into a byte-stream file, copied through kernel page caches, and reparsed onto malloc heaps, while every process launched under your user ID inherits ambient authority over SSH keys and sockets. Past-Present is the 2024-to-2026 wave of 'AI OS' wrappers—curated Linux desktops with agent 'YOLO modes' that hand probabilistic cloud models raw ambient shell access, or Python LLM-as-scheduler layers like AIOS that collapse Proposer into Disposer and wake multi-billion-parameter models on trivial intents!"
+    },
+    {
+      "turn_index": 14,
+      "speaker": "Marcus",
+      "role": "Empirical Foil · African American English",
+      "group": "skeptic",
+      "color": "#F59E0B",
+      "start_sec": 448.736,
+      "end_sec": 481.42,
+      "text": "Let me press the 31,532x number in Horizon H37 right away! You report binding a 41,824-byte Block64 operator in 2.92 nanoseconds on M3 Ultra, 3.58 nanoseconds on Zen 5, and 5.07 nanoseconds on Jetson Thor versus 85 to 112 microseconds for POSIX deserialization. Isn't 2.92 nanoseconds measuring pointer binding, whereas real inference still has to read the weights?"
+    },
+    {
+      "turn_index": 15,
+      "speaker": "Devon",
+      "role": "Systems & Compiler Architect · African American English",
+      "group": "specialist",
+      "color": "#6366F1",
+      "start_sec": 481.78,
+      "end_sec": 524.81,
+      "text": "Spot on, Marcus—that is why Table 3.1 reports both columns side by side! ZeroCopyBlock64View bind drops cold deserialization from 91.98 microseconds down to 2.92 nanoseconds on M3 Ultra—31,532 times faster—and from 111.73 microseconds down to 5.07 nanoseconds on Jetson Thor—22,029 times faster—with zero bytes of heap allocation! Then, when we measure cold load plus the entire SIMD-LUT4 Q24 forward pass end-to-end, total latency still drops 4.97 times on M3 Ultra and 4.28 times on Jetson Thor, sealing identical BLAKE3 digest b46ddf6f across all three architectures!"
+    },
+    {
+      "turn_index": 16,
+      "speaker": "Claire",
+      "role": "Formal Verification & Silicon Architect · British English",
+      "group": "specialist",
+      "color": "#60A5FA",
+      "start_sec": 525.17,
+      "end_sec": 578.705,
+      "text": "And look at what happens when you combine zero-copy Single-Level Store operators with strict Proposer-not-equal-Disposer containment and Stanford-inspired CinderReserveBank taps! Across 128 user intents—112 resolved by a zero-picojoule deterministic PreClassifier, 16 routed through single-pass Tier-A ZeroCopyBlock64View, and 8 escalating to Tier-B slot extraction—versus AIOS-style 24-step LLM scheduling, Jetson Thor physical TI INA238 shunt energy drops from 9.466 joules down to 0.554 joules: a 17.09 times measured_j reduction! When we inject an adversarial runaway 'YOLO' agent loop, Cinder halts it deterministically at step 25 of 25—and all six post-POSIX primitives add plus-zero lines to the 28,001-line Ring-0 kernel!"
+    },
+    {
+      "turn_index": 17,
+      "speaker": "Cecily",
+      "role": "Lead Science Host · African American English",
+      "group": "host",
+      "color": "#14B8A6",
+      "start_sec": 579.065,
+      "end_sec": 614.1,
+      "text": "Four rival GPU vendors sealing one 256-bit digest inside on-chip SRAM, live Mill-Core solidification cutting Jetson Thor shunt energy 42.1 times, three-nanosecond Single-Level Store binding, and Cinder capability containment adding zero lines to Ring 0—all with cold-start and NVMe durability boundaries stated plainly! Open both papers, check the signed G0-to-G12 source sheets, and download this episode's WAI1 binary envelope at research.openie.dev/radio under Signed Provenance, Self-Checked!"
+    }
+  ],
+  "cards": [
+    {
+      "id": "ep21-liquid-silicon-and-post-posix-sls-card-00-0",
+      "at_sec": 2.67,
+      "end_sec": 32.42,
+      "turn_index": 0,
+      "speaker": "Cecily",
+      "kind": "study",
+      "badge": "STUDIES #33 & #34",
+      "title": "Liquid Silicon + Post-POSIX Single-Level Store",
+      "detail": "4-vendor fused GPU SRAM (BLAKE3 75c803d6...) meets 2.92-5.07 ns WAIOS-SLS-ZC1 zero-copy binding and Cinder containment.",
+      "href": "/papers/liquid-silicon/"
+    },
+    {
+      "id": "ep21-liquid-silicon-and-post-posix-sls-card-02-0",
+      "at_sec": 70.518,
+      "end_sec": 108.605,
+      "turn_index": 2,
+      "speaker": "Claire",
+      "kind": "receipt",
+      "badge": "4-VENDOR BLAKE3",
+      "title": "Fused Workgroup SRAM WGSL (75c803d6...)",
+      "detail": "Apple M3 Ultra Metal, AMD Radeon 8060S RADV, NVIDIA Thor Vulkan, and Qualcomm Adreno 643 Turnip seal 0-bit drift across 32,768 i32 outputs.",
+      "href": "/papers/liquid-silicon/#gpu-quorum"
+    },
+    {
+      "id": "ep21-liquid-silicon-and-post-posix-sls-card-06-0",
+      "at_sec": 199.286,
+      "end_sec": 237.523,
+      "turn_index": 6,
+      "speaker": "Devon",
+      "kind": "receipt",
+      "badge": "42.1× THOR SHUNT",
+      "title": "Live Mill-Core Solidification (measured_j ⊥ reported_j)",
+      "detail": "50.70 us & 42.1x lower physical TI INA238 measured_j on Jetson Thor; 25.99 us (53.0x) on M3 Ultra AMU reported_j.",
+      "href": "/papers/liquid-silicon/#mill-core"
+    },
+    {
+      "id": "ep21-liquid-silicon-and-post-posix-sls-card-07-0",
+      "at_sec": 238.583,
+      "end_sec": 250.729,
+      "turn_index": 7,
+      "speaker": "Marcus",
+      "kind": "falsifier",
+      "badge": "COLD & MISS COST",
+      "title": "Distillation Payback & Arena Zero-Scrubbing",
+      "detail": "Cold distillation takes 47.7-59.1 ms before hot 28.4 us serving; unchosen K=4 speculative branches revoke CDT capabilities and zero-scrub 5,696 B.",
+      "href": "/papers/liquid-silicon/#scope"
+    },
+    {
+      "id": "ep21-liquid-silicon-and-post-posix-sls-card-13-0",
+      "at_sec": 411.686,
+      "end_sec": 448.476,
+      "turn_index": 13,
+      "speaker": "Devon",
+      "kind": "study",
+      "badge": "HORIZON H37",
+      "title": "Post-POSIX Single-Level Store (/papers/post-posix-single-level-store/)",
+      "detail": "Audits Linux/POSIX, Omarchy ambient-shell modes, AIOS, seL4, Twizzler, and Stanford Cinder across Zen 5, M3 Ultra, and Jetson Thor.",
+      "href": "/papers/post-posix-single-level-store/"
+    },
+    {
+      "id": "ep21-liquid-silicon-and-post-posix-sls-card-14-0",
+      "at_sec": 449.536,
+      "end_sec": 481.42,
+      "turn_index": 14,
+      "speaker": "Marcus",
+      "kind": "falsifier",
+      "badge": "BIND VS INFER",
+      "title": "31,532× Cold-Bind vs 4.28×–4.97× End-to-End Load+Infer",
+      "detail": "2.92-5.07 ns isolates the zero-copy WAIOS-SLS-ZC1 bind (0 heap bytes); cold load + full SIMD-LUT4 forward pass speeds up 4.28x-4.97x.",
+      "href": "/papers/post-posix-single-level-store/#sls-benchmark"
+    },
+    {
+      "id": "ep21-liquid-silicon-and-post-posix-sls-card-16-0",
+      "at_sec": 525.97,
+      "end_sec": 578.705,
+      "turn_index": 16,
+      "speaker": "Claire",
+      "kind": "receipt",
+      "badge": "17.09× +0 LOC",
+      "title": "Contained Cascade & Cinder Cutoff (Thor TI INA238)",
+      "detail": "9.466 J -> 0.554 J (17.09x measured_j cut, 15.67x speedup); runaway loop halted at step 25/25; +0 Ring-0 kernel lines added.",
+      "href": "/papers/post-posix-single-level-store/#cinder"
+    },
+    {
+      "id": "ep21-liquid-silicon-and-post-posix-sls-card-16-1",
+      "at_sec": 525.97,
+      "end_sec": 578.705,
+      "turn_index": 16,
+      "speaker": "Claire",
+      "kind": "ecosystem",
+      "badge": "SOURCE SHEETS",
+      "title": "Signed [G0–G12] Source Sheets (#33 & #34)",
+      "detail": "Ed25519 + BLAKE3 attested claim-to-section mappings for liquid-silicon and post-posix-single-level-store.",
+      "href": "/sourcesheets/liquid-silicon/"
+    }
+  ]
+}

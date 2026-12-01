@@ -1,0 +1,83 @@
+{
+  "schema": "openie.x_thread_bundle.v2",
+  "study_id": "numeric-regime-reconciliation",
+  "canonical_id": "blake3:tv:2920cf5fce052153c7c31dbdb4345881a1d2e4b4a44fc666e781e570fc191181",
+  "provenance_status": "Signed Provenance · Self-Checked",
+  "verification_url": "https://blog.openie.dev/verification/",
+  "glossary_url": "https://blog.openie.dev/glossary/",
+  "license": "CC0-1.0",
+  "post_count": 5,
+  "max_weighted_chars": 253,
+  "card_video_uri": "/media/tv/tiktok/numeric-regime-reconciliation-tiktok.mp4",
+  "fallback_video_uri": "/media/tv/films/numeric-regime-reconciliation-15s.mp4",
+  "medium_crosslink_uri": "https://blog.openie.dev/posts/numeric-regime-reconciliation/",
+  "canonical_blog_url": "https://blog.openie.dev/posts/numeric-regime-reconciliation/",
+  "canonical_paper_url": "https://research.openie.dev/papers/numeric-regime-reconciliation/",
+  "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments",
+  "public_repo_url": "https://github.com/openIE-dev/openie-research-experiments",
+  "zero_urls_in_post_1": true,
+  "posts": [
+    {
+      "position": 1,
+      "role": "hook_video_card",
+      "text": "Where Anti-Float & Pro-Float Dogmas Fail: 4-Regime Numerics [T/E/M · H33]\n\n1) Self-correction: H32 s390x f32 drift was a 2020 qemu-5.1 TCG bug (10/10 ISAs = 0 ULP)\n2) LUT6 wins 1.18x Thor shunt J on L2 spill; pinned f32 FPU wins 1.66x-4.75x hot/batched!",
+      "weighted_chars": 253,
+      "raw_chars": 253,
+      "urls": [],
+      "in_reply_to_position": null,
+      "media": {
+        "video_uri": "/media/tv/tiktok/numeric-regime-reconciliation-tiktok.mp4",
+        "fallback_video_uri": "/media/tv/films/numeric-regime-reconciliation-15s.mp4",
+        "poster_uri": "/media/tv/tiktok/numeric-regime-reconciliation-tiktok.jpg",
+        "vtt_uri": "/media/tv/tiktok/numeric-regime-reconciliation-tiktok.vtt",
+        "aspect_ratio": "9:16",
+        "resolution": "1080x1920",
+        "fps": 60,
+        "media_category": "tweet_video"
+      }
+    },
+    {
+      "position": 2,
+      "role": "methods_and_sample_bounds",
+      "text": "1/2 Vertical Pairwise f32 & K <= 512 Systolic Exactness:\n- Ring R8 vectorizes vertically across 8 batch tokens -> 0 ULP drift (BLAKE3 1407af32...)\n- K <= 512 INT8 products stay inside [-8,258,048, +8,258,048] < 2^24 exact binary32 grid",
+      "weighted_chars": 235,
+      "raw_chars": 235,
+      "urls": [],
+      "in_reply_to_position": 1
+    },
+    {
+      "position": 3,
+      "role": "telemetry_and_scope_limits",
+      "text": "2/2 Why Naive f64 & Q24 Fail Multi-Scale Energy Ledgers:\n- Q24 flushes 256/256 small AdamW v_t updates (10^-15) to 0\n- Naive f64 hallucinates -1.0 J on [+1e120, 1, 2.87e-21, -1e120, -1]; [u64; 68] 4,352b Kulisch is 0-error associative",
+      "weighted_chars": 234,
+      "raw_chars": 234,
+      "urls": [],
+      "in_reply_to_position": 2
+    },
+    {
+      "position": 4,
+      "role": "signed_provenance_self_checked",
+      "text": "Signed Provenance · Self-Checked (human_in_gate=false; not peer-reviewed):\n- Telemetry: Thor TI INA238 measured_j ⊥ M3 AMU / Zen 5 RAPL reported_j\n- Verification: https://blog.openie.dev/verification/\n- Glossary: https://blog.openie.dev/glossary/",
+      "weighted_chars": 222,
+      "raw_chars": 246,
+      "urls": [
+        "https://blog.openie.dev/verification/",
+        "https://blog.openie.dev/glossary/"
+      ],
+      "in_reply_to_position": 3
+    },
+    {
+      "position": 5,
+      "role": "canonical_blog_paper_and_replicate",
+      "text": "Read & replicate Study #35 (CC0-1.0):\n- Paper: https://research.openie.dev/papers/numeric-regime-reconciliation/\n- Source Sheet: https://research.openie.dev/sourcesheets/numeric-regime-reconciliation/\n- Observatory: https://research.openie.dev/living/lut-adapt/",
+      "weighted_chars": 149,
+      "raw_chars": 261,
+      "urls": [
+        "https://research.openie.dev/papers/numeric-regime-reconciliation/",
+        "https://research.openie.dev/sourcesheets/numeric-regime-reconciliation/",
+        "https://research.openie.dev/living/lut-adapt/"
+      ],
+      "in_reply_to_position": 4
+    }
+  ]
+}

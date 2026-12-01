@@ -1,0 +1,83 @@
+{
+  "schema": "openie.x_thread_bundle.v2",
+  "study_id": "post-posix-single-level-store",
+  "canonical_id": "blake3:tv:cbdad2154ff4df9e118dfdac991f810af85599ebabc29be13181fa92c44c4145",
+  "provenance_status": "Signed Provenance · Self-Checked",
+  "verification_url": "https://blog.openie.dev/verification/",
+  "glossary_url": "https://blog.openie.dev/glossary/",
+  "license": "CC0-1.0",
+  "post_count": 5,
+  "max_weighted_chars": 239,
+  "card_video_uri": "/media/tv/tiktok/post-posix-single-level-store-tiktok.mp4",
+  "fallback_video_uri": "/media/tv/films/post-posix-single-level-store-15s.mp4",
+  "medium_crosslink_uri": "https://blog.openie.dev/posts/post-posix-single-level-store/",
+  "canonical_blog_url": "https://blog.openie.dev/posts/post-posix-single-level-store/",
+  "canonical_paper_url": "https://research.openie.dev/papers/post-posix-single-level-store/",
+  "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments",
+  "public_repo_url": "https://github.com/openIE-dev/openie-research-experiments",
+  "zero_urls_in_post_1": true,
+  "posts": [
+    {
+      "position": 1,
+      "role": "hook_video_card",
+      "text": "Post-POSIX Single-Level Stores & Contained Capability Kernels [T/E/M · H37]\n\nWAIOS-SLS-ZC1 binds 41.8 KB Block64 operators in 2.92-5.07 ns (0 heap bytes) — 22,029x to 31,532x faster than 85-112 us POSIX VFS deserialization.",
+      "weighted_chars": 223,
+      "raw_chars": 223,
+      "urls": [],
+      "in_reply_to_position": null,
+      "media": {
+        "video_uri": "/media/tv/tiktok/post-posix-single-level-store-tiktok.mp4",
+        "fallback_video_uri": "/media/tv/films/post-posix-single-level-store-15s.mp4",
+        "poster_uri": "/media/tv/tiktok/post-posix-single-level-store-tiktok.jpg",
+        "vtt_uri": "/media/tv/tiktok/post-posix-single-level-store-tiktok.vtt",
+        "aspect_ratio": "9:16",
+        "resolution": "1080x1920",
+        "fps": 60,
+        "media_category": "tweet_video"
+      }
+    },
+    {
+      "position": 2,
+      "role": "methods_and_sample_bounds",
+      "text": "1/2 Killing Ambient-Authority 'YOLO Mode' & Proposer == Disposer:\n- PreClassifier (0 pJ) -> Tier-A LUT4 -> Disposer + CinderReserveBank\n- Cuts Jetson Thor TI INA238 measured_j 17.09x (9.466 J -> 0.554 J) & halts runaway loops at step 25/25",
+      "weighted_chars": 239,
+      "raw_chars": 239,
+      "urls": [],
+      "in_reply_to_position": 1
+    },
+    {
+      "position": 3,
+      "role": "telemetry_and_scope_limits",
+      "text": "2/2 Tri-Host & Bare-Metal Closure at +0 Ring-0 Kernel LoC:\n- Exact BLAKE3 b46ddf6f... across Zen 5, M3 Ultra, Jetson Thor & bare-metal riscv64gc\n- 15/15 TCB gates pass with +0 lines added to 28,001-line privileged kernel",
+      "weighted_chars": 220,
+      "raw_chars": 220,
+      "urls": [],
+      "in_reply_to_position": 2
+    },
+    {
+      "position": 4,
+      "role": "signed_provenance_self_checked",
+      "text": "Signed Provenance · Self-Checked (human_in_gate=false; not peer-reviewed):\n- Telemetry: Thor INA238 measured_j ⊥ M3 AMU / Zen 5 RAPL reported_j\n- Verification: https://blog.openie.dev/verification/\n- Glossary: https://blog.openie.dev/glossary/",
+      "weighted_chars": 219,
+      "raw_chars": 243,
+      "urls": [
+        "https://blog.openie.dev/verification/",
+        "https://blog.openie.dev/glossary/"
+      ],
+      "in_reply_to_position": 3
+    },
+    {
+      "position": 5,
+      "role": "canonical_blog_paper_and_replicate",
+      "text": "Read & replicate Study #34 (CC0-1.0):\n- Paper: https://research.openie.dev/papers/post-posix-single-level-store/\n- Source Sheet: https://research.openie.dev/sourcesheets/post-posix-single-level-store/\n- Telemetry Lab: https://research.openie.dev/living/satb-harness/",
+      "weighted_chars": 151,
+      "raw_chars": 266,
+      "urls": [
+        "https://research.openie.dev/papers/post-posix-single-level-store/",
+        "https://research.openie.dev/sourcesheets/post-posix-single-level-store/",
+        "https://research.openie.dev/living/satb-harness/"
+      ],
+      "in_reply_to_position": 4
+    }
+  ]
+}

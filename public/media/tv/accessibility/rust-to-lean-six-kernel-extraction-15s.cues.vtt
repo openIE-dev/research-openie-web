@@ -1,0 +1,14 @@
+WEBVTT
+NOTE OpenIE Research TV v1.0 Surrey/NJIT Ranked Non-Speech & Speaker Cues — rust-to-lean-six-kernel-extraction (15s)
+
+1
+00:00:00.240 --> 00:00:12.197
+[key chime: #![no_std] Rust MIR lowers through Charon and Aeneas with 0 opaque axioms] <v Narrator>First, instead of hand-writing a separate math model that might drift from real code, Inria Charon and Aeneas translate actual no-std Rust compiler intermediate code into Lean 4 with zero opaque axioms.
+
+2
+00:00:12.537 --> 00:00:24.427
+[low pulse: 7 refinement badges turn emerald beside 3 constructive boundary counterexamples] <v Narrator>Second, all seven extracted Rust kernels are machine-checked for total panic-freedom, integer overflow safety, and exact mathematical refinement alongside constructive counterexamples where bounds break.
+
+3
+00:00:24.767 --> 00:00:38.429
+[lock tone: all 6 independent proof kernels seal 58,647+ declarations with 0 sorry] <v Narrator>Third, every proof term is replayed from scratch across six independent verifiers—Lean paranoid, lean4lean, nanoda, con-leche, con-ron, and Lean default—across more than 58,600 declarations.
