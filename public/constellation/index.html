@@ -871,19 +871,37 @@
           </div>
 
           <div class="sec" id="constellation-lux-design-control-plane">
-            <h3>9 &middot; Neutral Deterministic Design Control Plane (Lux &middot; W3C DTCG + Figma + Penpot + DESIGN.md + A2UI 1.0)</h3>
+            <h3>9 &middot; Neutral Deterministic Design Control Plane v0.3 (Lux &middot; W3C DTCG + Headless Chrome DOM Gate + SARIF + A2UI 1.0)</h3>
             <div class="grid">
               <div class="card">
-                <h4>Open System of Record Beside Code</h4>
-                <p class="hint">Prompt-to-screen generation is a commodity while 36% of AI UI output breaks team design systems. Cleanroom &amp; RCEdit embed the extracted 5-crate <strong>Lux Design Control Plane</strong> (<code>lux-a11y</code>, <code>lux-figma</code>, <code>lux-design-system-extractor</code>, <code>lux-design-verify</code>, <code>lux-control-plane</code> &middot; <code>185/185</code> passing tests): W3C <strong>DTCG JSON</strong> (<code>$type</code>/<code>$value</code>), Component Catalog with variants &amp; interactive states, and <code>DESIGN.md</code> stored in Git with bidirectional <strong>Code &harr; Figma JSON &harr; Penpot/OpenPencil &harr; A2UI 1.0</strong> round-trip.</p>
+                <h4>Open System of Record &amp; Installable Plugins</h4>
+                <p class="hint">Prompt-to-screen generation is a commodity while 36% of AI UI output breaks team design systems. Cleanroom &amp; RCEdit embed the standalone 7-crate <strong>Lux Design Control Plane v0.3</strong> (<code>lux-a11y</code>, <code>lux-figma</code>, <code>lux-design-system-extractor</code>, <code>lux-design-verify</code>, <code>lux-rendered-gate</code>, <code>lux-control-plane</code>, <code>lux-gate-cli</code> &middot; <code>190/190</code> passing tests, dual <code>MIT OR Apache-2.0</code>, <code>0</code> non-serde deps): W3C <strong>DTCG JSON</strong> (<code>$type</code>/<code>$value</code>), Component Catalog, <code>DESIGN.md</code>, and installable <strong>Figma</strong> &amp; <strong>Penpot</strong> plugins.</p>
               </div>
               <div class="card">
-                <h4>Sub-Millisecond Zero-Model Gate &amp; 94.3% Auto-Fix</h4>
-                <p class="hint">Checks outputs from <strong>Claude Design</strong>, <strong>Google Stitch</strong>, <strong>Vercel v0</strong>, <strong>Cursor</strong>, <strong>Figma Make</strong>, <strong>Paper</strong>, and <strong>Subframe</strong> in <strong><code>~309 &mu;s/screen</code></strong> with <strong><code>0</code> LLM calls</strong> for blocking rules (WCAG 2.2 AA/AAA contrast &amp; ARIA, token resolution, component-reference integrity, <code>4px</code> spacing grid, modular type scale, focus order, and layout overflow): <strong><code>0/50</code> false blocks</strong> on clean golden screens, <code>50/50</code> defective screens caught, and <strong><code>94.3%</code></strong> of violations auto-fixed deterministically (<a href="https://cleanroom.openie.dev/how/#design-control-plane-infographic">see specification</a>).</p>
+                <h4>Sub-Millisecond Gate + Headless Chrome CDP Pass</h4>
+                <p class="hint">Checks outputs from <strong>Claude Design</strong>, <strong>Google Stitch</strong>, <strong>Vercel v0</strong>, <strong>Cursor</strong>, <strong>Figma Make</strong>, <strong>Paper</strong>, and <strong>Subframe</strong> in <strong><code>~27 &mu;s/screen</code></strong> (source) plus <strong><code>~124 &mu;s</code> Headless Chrome CDP</strong> rendered DOM &amp; computed-style checks (<code>4px</code> spacing rhythm, modular type scale, viewport overflow, effective sRGB contrast, <code>&ge;44px</code>/<code>48px</code> targets, <code>:focus-visible</code> rings) with <strong><code>0</code> LLM calls</strong>, <strong><code>0/50</code> false blocks</strong>, and <strong><code>94.3%</code></strong> deterministic auto-fix (<a href="https://cleanroom.openie.dev/how/#design-control-plane-infographic">see specification</a>).</p>
               </div>
               <div class="card">
-                <h4>Continuous Drift Monitor, SARIF 2.1.0 &amp; A2UI 1.0 Policy</h4>
-                <p class="hint">Scans repositories and pull requests continuously via <code>rcecli design</code>, <code>lux-gate</code>, and <code>?power=design</code> MCP tools, emitting per-file alignment scores, owner attribution, and <strong>OASIS SARIF 2.1.0</strong> PR gates, while compiling design tokens and registered component variants into enforceable <strong>Google A2UI 1.0</strong> runtime catalogs and policies (<code>zeroArbitraryHtml: true</code>).</p>
+                <h4>URL Drift SARIF, A2UI Replay &amp; SPRT Outcomes</h4>
+                <p class="hint">Scans any GitHub repo or live URL via <code>lux-gate drift-url</code> &amp; <code>lux-gate mcp</code> (8-tool JSON-RPC 2.0 stdio MCP + Claude Code/Cursor/Action hooks) into <strong>OASIS SARIF 2.1.0</strong>, replays 8 fixed generative-UI tasks under <strong>Google A2UI 1.0</strong> (<code>zeroArbitraryHtml: true</code>), and picks winning variants from real production outcomes via Wilson 95% intervals + Wald <code>SPRT</code>.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="sec" id="constellation-kepler-fabric-horizon">
+            <h3>10 &middot; Kepler vs. Tycho Spine, Residual Fabric Horizon, TCO Break-Even &amp; Versioned Coverage Ledger</h3>
+            <div class="grid">
+              <div class="card">
+                <h4>Not a Better Tycho Table &mdash; Isolating the Ellipse</h4>
+                <p class="hint">Calling the autoregressive token loop &ldquo;AI coding&rdquo; names the goal after the interface. Once canonical language-to-ISA structure is closed across <code>270</code> measured grammars &rarr; <code>131</code> universal constructs (<code>G0..G2</code> deterministic, <code>0.0%</code> routine leakage, <code>0</code> false admissions), <code>G3/G4</code> earn their cost on the <strong>5 Open Physical Fabric Horizons</strong>: multi-core scheduling, shared-memory race elimination, cache-line layout, clock-domain WCET bounds, and novel streaming dataflow. A crystallized <code>128B</code> wait-free batch-64 schedule beats the LLM Mutex baseline by <strong><code>4.12&times;</code> throughput</strong> &amp; <strong><code>78.9%</code> lower energy</strong> (<code>1.48&times;</code> &amp; <code>36.5%</code> better than hand-tuned ring).</p>
+              </div>
+              <div class="card">
+                <h4>Task Satiation, Maintenance Collapse &amp; TCO Break-Even</h4>
+                <p class="hint">Perpetual token re-derivation creates high burn at the application layer (NBER: <code>+240%</code> commits vs <code>+30%</code> releases; METR: <code>+19%</code> slower completion) while leaving the <strong><code>60&ndash;80%</code> software maintenance mortgage</strong> untouched. One-click reversible crystallization turns solved modules into <strong><code>9.17 nJ</code></strong> <code>measured_j</code> <code>G0</code> lookups (<code>38.9M&times;</code> dynamic reduction), always-on scheduled sweeps guard downstream blast radius automatically, and Cleanroom&rsquo;s <code>$5</code> refundable hold + <code>$1/MJ</code> model breaks even in <strong>Month 3</strong> (<a href="https://cleanroom.openie.dev/pricing/">interactive TCO calculator</a>).</p>
+              </div>
+              <div class="card">
+                <h4>81.7% Real-Workload Falsifier &amp; Grammar Growth Ledger</h4>
+                <p class="hint">Across <code>300</code> structured tasks in web services (<code>85.0%</code>), financial logic (<code>84.0%</code>), and embedded/HIL control (<code>73.8%</code>), <strong><code>81.7%</code> resolve directly at <code>G0/G1</code></strong> (exceeding the <code>60&ndash;80%</code> commercial adoption band), while <code>10&times;</code> extra corpus samples yield <strong><code>0.0%</code> quality/joule delta</strong> on covered Forms. Measured <code>100.0%</code> grammar coverage is versioned transparently (<code>v0.1: 42 &rarr; v0.2: 75 &rarr; v0.3: 131 &rarr; v0.4: 210 &rarr; v0.5: 270</code> of <code>12,117</code>; <code>11,847</code> honestly unmeasured) alongside third-party verifiable sovereign receipts.</p>
               </div>
             </div>
           </div>
