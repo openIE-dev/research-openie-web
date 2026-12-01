@@ -54,9 +54,9 @@ const TEMPORAL_ERAS = [
     accent: 'emerald',
     stages: [
       { step: '01 · 2.92 ns SLS Bind', detail: 'ZeroCopyBlock64View maps verified extents in place with 0 allocations' },
-      { step: '02 · Liquid Mill Core', detail: 'Hot traces solidify into 0.461 BPW SIMD-LUT4 + Butterfly kernels' },
-      { step: '03 · 4-Vendor WGSL', detail: 'Apple, AMD, NVIDIA & Qualcomm GPUs match bit-for-bit (75c803d6…)' },
-      { step: '04 · K=4 WorldCommit', detail: '3.45–4.61 µs causal commit + 5,696 B seL4 zero-scrub on unused paths' },
+      { step: '02 · Liquid Mill Core + RTL', detail: 'Hot traces solidify into 0.461 BPW LUT4 + 81,431-cell Verilog-2005 CMOS PE' },
+      { step: '03 · 7-Substrate Parity', detail: 'M3 Ultra, Zen 5, Thor, QCM6490, seL4/M55, WASM32 & CMOS RTL match bit-for-bit' },
+      { step: '04 · WLIQKV01 & WorldCommit', detail: '31.74× lower edge Decode J + 3.45–4.61 µs K=4 commit + O(1) Titans rollback' },
     ],
   },
 ];
@@ -64,33 +64,33 @@ const TEMPORAL_ERAS = [
 const QUORUM_NODES = [
   {
     id: 'm3-ultra',
-    vendor: 'Apple M3 Ultra',
-    arch: 'ARM64 + Apple Metal',
+    vendor: '1 · Apple M3 Ultra',
+    arch: 'ARM64 + Apple Metal · Prefill Origin',
     meterClass: 'reported_j',
     meterName: 'XNU task_power_info (AMU)',
     slsBind: '2.92 ns (31,532× vs 91.98 µs)',
     megakernel: '27.32 µs/pass (114.74× · 100 µJ reported_j)',
-    millCore: '25.99 µs (53.00× · 39.68× lower reported_j)',
+    millCore: '25.99 µs (53.00× · Qwen3-8B GGUF 24.95 µs = 12.26×)',
     gpuWgsl: '655.9 µs batch=64 (10.51× vs CPU · 276.9 mJ reported_j)',
-    specCommit: '3.85 µs (8.2 µJ/op reported_j · 818.06× HTTP gateway)',
-    tapeout: '1,584 ns (397 µs 33,600-combo scan)',
+    specCommit: '3.85 µs (8.2 µJ/op reported_j · 2.06–2.11 ms 16-tok prefill)',
+    tapeout: '1,584 ns virtual die · 2,433 µJ Yosys RTL synthesis',
   },
   {
     id: 'zen5-8060s',
-    vendor: 'AMD Zen 5 + Radeon 8060S',
-    arch: 'x86-64 + RADV Vulkan',
+    vendor: '2 · AMD Zen 5 + 8060S',
+    arch: 'x86-64 + RADV Vulkan · Throughput Decode',
     meterClass: 'reported_j',
     meterName: 'Linux RAPL + amdgpu hwmon',
     slsBind: '3.58 ns (23,852× vs 85.34 µs)',
     megakernel: '39.38 µs/pass (81.17× · 3.11 mJ reported_j)',
-    millCore: '30.94 µs (33.14× · 33.30× lower reported_j)',
+    millCore: '30.94 µs (33.14× · 169.2 µs/tok = 5,910 tok/s Decode)',
     gpuWgsl: '193.5 µs batch=64 (33.27×–46.29× vs CPU · 3.02 µs/vec)',
-    specCommit: '3.45 µs (400 µJ/op reported_j · 13,055× vs 45 ms WAN)',
+    specCommit: '3.45 µs (400 µJ/op reported_j · 710.8 mJ 8-tok RAPL Decode)',
     tapeout: '1,082 ns (510 µs 33,600-combo scan)',
   },
   {
     id: 'jetson-thor',
-    vendor: 'NVIDIA Jetson Thor',
+    vendor: '3 · NVIDIA Jetson Thor',
     arch: 'ARM64 + Blackwell Vulkan 595.78',
     meterClass: 'measured_j',
     meterName: 'TI INA238 VDD_SYS Shunt',
@@ -103,65 +103,116 @@ const QUORUM_NODES = [
   },
   {
     id: 'qcm6490',
-    vendor: 'Qualcomm QCM6490 (Tachyon)',
+    vendor: '4 · Qualcomm QCM6490',
     arch: 'Kryo 670 + Turnip Adreno 643 Vulkan 1.3',
     meterClass: 'reported_j',
-    meterName: 'qcom-battmgr PMIC (1.65 W edge)',
-    slsBind: 'Zero-copy WSLSZC01 P2P teleport verified',
+    meterName: 'qcom-battmgr PMIC (1.65–2.89 W edge)',
+    slsBind: '133,473 B WLIQKV01 + WSLSZC01 P2P teleport verified',
     megakernel: '63.50 µs/pass (71.55× · 61.65× lower PMIC reported_j)',
-    millCore: '59.30 µs (44.06× · 50.10× lower PMIC reported_j)',
+    millCore: '59.30 µs (44.06× · 713.3 µs/tok = 1,402 tok/s Decode)',
     gpuWgsl: '2,332.7 µs batch=64 (8.66× over Kryo 670 CPU)',
-    specCommit: '4.61 µs (21.72× vs cold · 9,770× vs 45 ms WAN)',
+    specCommit: '4.61 µs · 22.4 mJ 8-tok Decode (31.74× lower J vs Zen 5!)',
     tapeout: '1,614 ns on 1.65 W passive edge SoC',
   },
   {
     id: 'sel4-m55',
-    vendor: 'seL4 Microkit 2.1.0 & Cortex-M55',
+    vendor: '5 · seL4 2.1.0 & Cortex-M55',
     arch: 'aarch64-unknown-none & thumbv8m.main-none-eabi',
     meterClass: 'unmetered',
     meterName: 'CNTPCT_EL0 cycle counter · structural isolation',
-    slsBind: '2,880 B perms="r" extent (0 writable mappings in liquid_mill_pd)',
+    slsBind: '2,880 B perms="r" extent (0 writable mappings + Titans LoRA overlay)',
     megakernel: '240,750 CNTPCT_EL0 ticks via MCS microkit_ppcall',
     millCore: '5.94 MB Cortex-M55 static firmware + 9.25 MB seL4 loader.img',
     gpuWgsl: 'VT-d / SMMUv3 SkyTensorDmaGrant blocks rogue/OOB DMA',
     specCommit: '1,780 static CapDL objects · 5,696 B zero-scrubbed on revoke',
     tapeout: '#![no_std] #![forbid(unsafe_code)] · matches userspace bit-for-bit',
   },
+  {
+    id: 'wasm32-wasi',
+    vendor: '6 · Portable WASM32',
+    arch: 'wasm32-wasip1 · Wasmtime Deterministic Capsule',
+    meterClass: 'unmetered',
+    meterName: 'Portable bytecode substrate · RRNS self-healing',
+    slsBind: 'Zero-float #![no_std] WAIOS-SLS-ZC1 view inside linear memory',
+    megakernel: 'Exact c8a89b2d3cca8f9a… parity with bare-metal seL4 & 4 GPUs',
+    millCore: '128 / 128 RRNS cosmic-ray single-residue corruptions healed',
+    gpuWgsl: '0 host FPU dependencies · 0 retries on silent data corruption',
+    specCommit: 'Deterministic cross-browser & edge WASI execution receipt',
+    tapeout: '6th universal substrate verified in liquid_wasm32_capsule.json',
+  },
+  {
+    id: 'verilog-cmos',
+    vendor: '7 · Verilog-2005 CMOS PE',
+    arch: 'liquid_silicon_pe · Icarus Verilog + Yosys Synthesis',
+    meterClass: 'reported_j',
+    meterName: '2,433 µJ synthesis (Apple AMU) · 0 DSP48 / 0 FP16',
+    slsBind: '15,833 B multiplier-free RTL (BLAKE3 c7829ef8bbf164a8…)',
+    megakernel: '5-cycle pipeline latency · Initiation Interval II = 1',
+    millCore: '32 vectors · 512 / 512 output lanes bit-exact (b46fa3c15ffebac5…)',
+    gpuWgsl: '81,431 Yosys CMOS logic cells · 2,011 DFFs · 84,622 wire bits',
+    specCommit: '2-bit ternary mux {00,01,10} + 4-stage Pythagorean Butterfly',
+    tapeout: '7th physical/formal substrate · liquid_rtl_yosys_tapeout.json',
+  },
 ];
 
 const LEAN_THEOREMS = [
   [
-    'pythagorean_rotations_all_eight_exact',
+    '01 · pythagorean_rotations_all_eight_exact',
     '0 axioms []',
     'Verifies all 8 canonical integer Givens triples satisfy exact a² + b² = c² with zero floating-point drift.',
   ],
   [
-    'pythagorean_givens_norm_exact',
-    '[propext] · 0 choice',
+    '02 · pythagorean_givens_norm_exact',
+    '0 axioms [] · 0 choice',
     'Establishes exact quadratic L2 norm preservation (ax − by)² + (bx + ay)² = c²(x² + y²) over arbitrary integers.',
   ],
   [
-    'butterfly_4096_and_demmel_25d_dominance',
+    '03 · butterfly_4096_and_demmel_25d_dominance',
     '0 axioms []',
     'Certifies >227× arithmetic reduction (147,456 butterfly ops vs 33,554,432 dense ops at N=4096) and 8× Demmel 2.5D sync cut at c=4.',
   ],
   [
-    'speculative_cinder_worldcommit_and_millcore_dominance',
-    '[propext] · 0 choice',
+    '04 · speculative_cinder_worldcommit_and_millcore_dominance',
+    '0 axioms [] · 0 choice',
     'Verifies exact Cinder I1 microjoule conservation across K=4 speculative WorldCommit branches and solidified Mill Core dominance.',
   ],
   [
-    'calm_semilattice_aci_zero_barrier',
+    '05 · calm_semilattice_aci_zero_barrier',
     '0 axioms []',
     'Machine-checks Associativity, Commutativity, and Idempotence (ACI) of calmMax for zero-barrier P2P mesh convergence.',
+  ],
+  [
+    '06 · rrns_six_moduli_pairwise_coprime_and_range',
+    '0 axioms []',
+    'Certifies all 15 pairs of {251,253,255,256,241,247} have gcd = 1 with 4,145,475,840 dynamic range for 0-retry cosmic-ray healing.',
+  ],
+  [
+    '07 · bft_four_vendor_quorum_heals_any_single_fault',
+    '0 axioms [] · 0 choice',
+    'Establishes that 3-of-4 heterogeneous vendor quorum (bftQuorum4) heals any single silent data corruption fault with 0 retry round-trips.',
+  ],
+  [
+    '08 · thermodynamic_heterogeneous_router_strictly_dominates_static',
+    '0 axioms []',
+    'Demonstrates SLA-aware heterogeneous routing strictly lowers fleet microjoules vs. any single static host (2.56 J vs 4.10 J = 1.60×).',
+  ],
+  [
+    '09 · plastic_lora_overlay_i64_headroom_and_rollback_exact',
+    '0 axioms []',
+    'Bounds rank-16 Titans integer LoRA magnitude at 68,182,605,824 < i64::MAX (>1.35e8× headroom) with exact O(1) rollback over read-only SLS.',
+  ],
+  [
+    '10 · disaggregated_prefill_decode_kv_split_exact & verilog_rtl_ternary_pe_matches_software_exact',
+    '[propext] · 0 choice',
+    'Certifies bit-exact cross-vendor Prefill→Decode integer KV reduction (H_proc = 0) and exact equivalence of 2-bit Verilog-2005 ternary mux RTL to software.',
   ],
 ];
 
 const FALSIFIERS = [
   [
-    'LS-F1 · 4-Vendor GPU & Bare-Metal Bit-Identity',
-    'Any of Apple Metal, AMD RADV Vulkan, NVIDIA Blackwell Vulkan, Qualcomm Turnip Adreno 643 Vulkan, seL4 Microkit 2.1.0, or Arm Cortex-M55 emits a differing BLAKE3 digest on the fused T-MAC + Butterfly benchmarks.',
-    '0-bit divergence observed across all hosts: 75c803d6…2639 (512×512 batch=64 WGSL) and c8a89b2d…2966 (128×128 Mill Core + seL4).',
+    'LS-F1 · 7-Substrate GPU, Bare-Metal, WASM32 & CMOS RTL Bit-Identity',
+    'Any of Apple Metal, AMD RADV Vulkan, NVIDIA Blackwell Vulkan, Qualcomm Turnip Adreno 643, bare-metal seL4 / Cortex-M55, portable wasm32-wasip1, or Icarus Verilog liquid_silicon_pe emits a differing BLAKE3 digest.',
+    '0-bit divergence across all 7 substrates: 75c803d6…2639 (4-GPU WGSL), c8a89b2d…2966 (6-substrate Mill Core + seL4 + WASM32), and b46fa3c1…85d1 (512/512 Icarus RTL lanes).',
   ],
   [
     'LS-F2 · Post-POSIX Zero-Copy Bind Overhead',
@@ -169,29 +220,29 @@ const FALSIFIERS = [
     '0 weight heap bytes; 2.92 ns (M3 Ultra), 3.58 ns (Zen 5), and 5.07 ns (Jetson Thor) vs 85.34–111.73 µs POSIX (22,029×–31,532×).',
   ],
   [
-    'LS-F3 · Cinder Microjoule Conservation & Scrubbing',
-    'Unchosen K=4 speculative WorldCommit sandboxes leak non-zero residual frame bytes after CDT revocation or violate Cinder I1 microjoule conservation.',
-    '5,696 / 5,696 revoked arena bytes verified equal to 0x00; Cinder I1 conserved across 1,000-iteration hardware suites.',
+    'LS-F3 · Cinder Microjoule Conservation, Scrubbing & Titans Rollback',
+    'Unchosen K=4 speculative WorldCommit sandboxes leak non-zero residual frame bytes, violate Cinder I1 conservation, or mutate read-only perms="r" SLS extents during online Titans plasticity.',
+    '5,696 / 5,696 revoked arena bytes verified 0x00; PlasticMillCoreOverlay keeps base SLS read-only with >1.35e8× i64 headroom and O(1) rollback.',
   ],
   [
-    'LS-F4 · Speed-of-Light Bridge Viability Gate',
-    'The Virtual Foundry admits a coherent tight-coupled paradigm (such as superconducting SFQ or state-vector quantum lanes) across high-RTT WAN bridges (L4/L5) without flagging coherence blockage.',
-    'Strictly enforced in ib_vsilicon::Composer and the interactive Virtual Foundry below (RTT-BLOCKED above maxBridge).',
+    'LS-F4 · Disaggregated Cross-Vendor Qwen3-8B KV Teleportation',
+    'Teleporting 133,473 B WLIQKV01 KV-cache from Apple M3 Ultra prefill to AMD Zen 5 or Qualcomm QCM6490 alters any decoded token or KV BLAKE3 digest.',
+    '100% bit-exact 8-token Decode & KV digest 3e59fcdab5a466a8… across ARM64→x86-64 and ARM64→QCM6490 (22.4 mJ vs 710.8 mJ = 31.74× lower Decode J).',
   ],
   [
-    'LS-F5 · Orthogonal Telemetry Separation',
-    'Any Liquid Silicon summary adds or averages physical DC shunt measured_j (Jetson Thor INA238) with CPU/GPU counter reported_j (AMU, RAPL, PMIC) or structural unmetered runs.',
-    'Enforced across all crates, JSON receipts, and UI panels: measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered.',
+    'LS-F5 · Orthogonal Telemetry Separation (18 Ed25519 Receipt Bundles)',
+    'Any Liquid Silicon summary adds or averages physical DC shunt measured_j (Jetson Thor INA238) with CPU/GPU/PMIC counter reported_j (AMU, RAPL, qcom_pmic) or structural unmetered runs.',
+    'Enforced across all crates, 18 Ed25519-signed JSON receipt bundles, and UI panels: measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered.',
   ],
 ];
 
 const ld = {
   '@context': 'https://schema.org',
   '@type': 'TechArticle',
-  headline: 'Liquid Silicon: Zero-Copy Morphisms, Virtual Foundry & 4-Vendor Hardware Quorum',
+  headline: 'Liquid Silicon Phase 6: 7-Substrate Morphisms, Gate-Level Verilog-2005 PE & Cross-Vendor KV Teleportation',
   url: 'https://research.openie.dev/liquid-silicon/',
   description:
-    'Interactive engineering bridge from solid ASICs and POSIX byte files to Liquid Silicon: zero-copy Single-Level Store (2.92 ns), runtime Liquid Mill Cores, 33,600-triplet Virtual Foundry, 4-vendor GPU bit-identity, and K=4 Cinder-capped seL4 causal speculation.',
+    'Interactive engineering bridge from solid ASICs and POSIX byte files to Phase-6 Liquid Silicon: 7 bit-exact substrates (including 81,431-cell Yosys Verilog-2005 CMOS synthesis), disaggregated Qwen3-8B KV teleportation (31.74x lower Decode Joules on QCM6490), online Titans plasticity, 10 choice-free Lean 4.36.0 theorems, and 18 Ed25519-signed receipt bundles.',
   author: { '@type': 'Organization', name: 'Open Interface Engineering, Inc.', url: 'https://openie.dev' },
   publisher: { '@type': 'Organization', name: 'Open Interface Engineering, Inc.', url: 'https://openie.dev' },
   dateModified: '2026-12-01',
@@ -199,8 +250,8 @@ const ld = {
 ---
 
 <Layout
-  title="Liquid Silicon: Virtual Foundry, Mill Cores & 4-Vendor Quorum"
-  description="From solid stone ASICs and TCP chip imitation to Liquid Silicon: 2.92 ns zero-copy Single-Level Store, runtime Liquid Mill Cores, 33,600-triplet Virtual Foundry, and 4-vendor bit-exact execution."
+  title="Liquid Silicon Phase 6: 7 Substrates, Gate-Level RTL & KV Teleportation"
+  description="From solid stone ASICs to Phase-6 Liquid Silicon: 7 bit-exact substrates, 81,431-cell Yosys Verilog-2005 PE, disaggregated Qwen3-8B KV teleportation (31.74x lower Decode J), 10 Lean 4.36.0 theorems, and 18 Ed25519 receipts."
 >
   <script slot="head" type="application/ld+json" is:inline set:html={JSON.stringify(ld)} />
 
@@ -227,7 +278,7 @@ const ld = {
     <div class="relative z-10 w-full max-w-6xl mx-auto px-6 md:px-12">
       <div class="flex flex-wrap items-center gap-2.5 mb-7">
         <span class="font-mono text-[10.5px] tracking-[0.16em] uppercase px-3.5 py-1.5 rounded-full bg-brand-amber text-[#090b10] font-bold">
-          Flagship Interactive Bridge &middot; Liquid Silicon
+          Phase 6 Bridge &middot; 7 Substrates &middot; 10 Lean Theorems &middot; 18 Ed25519 Receipts
         </span>
         <span class="font-mono text-[11px] px-3.5 py-1.5 rounded-full border border-emerald-400/40 bg-emerald-500/10 text-emerald-300">
           Signed Provenance &middot; Self-Checked
@@ -242,27 +293,33 @@ const ld = {
       </h1>
 
       <p class="mt-7 font-body text-base sm:text-lg md:text-xl text-brand-light leading-[1.8] max-w-3xl">
-        Etching an algorithm into a custom microchip takes 24 months and freezes yesterday&rsquo;s math in place. Trying to imitate a chip across network cables (<strong class="text-brand-white">Past-Present</strong>) hits a speed-of-light wall. <strong class="text-brand-amber">Liquid Silicon</strong> inverts both: computation flows as pure zero-copy mathematical transforms across the processors already on your desk—solidifying repeated work into microsecond <strong class="text-brand-white">Liquid Mill Cores</strong> and pre-computing likely next branches (<strong class="text-emerald-300">Future-Present</strong>) before you finish asking.
+        Etching an algorithm into a custom microchip takes 24 months and freezes yesterday&rsquo;s math in place. Trying to imitate a chip across network cables (<strong class="text-brand-white">Past-Present</strong>) hits a speed-of-light wall. <strong class="text-brand-amber">Phase-6 Liquid Silicon</strong> inverts both across <strong class="text-brand-white">7 bit-exact physical &amp; formal substrates</strong>—solidifying trained <code class="text-brand-cyan">Qwen3-8B</code> weights into microsecond <strong class="text-brand-white">Liquid Mill Cores</strong>, lowering straight into <strong class="text-brand-cyan">81,431-cell CMOS Verilog-2005 RTL</strong>, and teleporting integer KV caches across vendors (<strong class="text-emerald-300">31.74&times; lower Decode Joules</strong> on edge silicon).
       </p>
 
       <div class="hero-cta-row mt-10 flex flex-wrap items-center gap-3.5">
         <a
-          href="#temporal-switcher"
+          href="#phase6-workbench"
           class="hero-cta min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-semibold px-6 py-3 rounded-full bg-brand-amber text-[#090b10] no-underline hover:bg-brand-gold transition-all shadow-lg shadow-brand-amber/20"
         >
-          Compare the 3 Computing Eras ↓
+          Phase-6 RTL &amp; KV Teleport Workbench ↓
         </a>
         <a
           href="#virtual-foundry"
           class="hero-cta min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-medium px-6 py-3 rounded-full border border-brand-cyan/50 bg-brand-cyan/10 text-brand-cyan no-underline hover:bg-brand-cyan/20 transition-all"
         >
-          Open Virtual Foundry Studio ↓
+          Virtual Foundry &amp; 7 Substrates ↓
+        </a>
+        <a
+          href="/tutorials/?lab=lab-15-liquid-silicon-rtl-kv"
+          class="hero-cta min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-medium px-5 py-3 rounded-full border border-emerald-400/50 bg-emerald-500/10 text-emerald-300 no-underline hover:bg-emerald-500/20 transition-all"
+        >
+          🎓 Try Interactive Lab #15 →
         </a>
         <a
           href="/hardware-constellation/"
           class="hero-cta min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-medium px-5 py-3 rounded-full border border-brand-border bg-white/[0.04] text-brand-white no-underline hover:border-brand-amber/60 transition-all"
         >
-          🔬 Silicon Constellation (11 ISAs &middot; 14 Fabrics) →
+          🔬 Silicon Constellation (Horizon H63) →
         </a>
       </div>
     </div>
@@ -293,21 +350,21 @@ const ld = {
 
       <div class="pt-5 border-t-2 border-brand-amber">
         <div class="font-mono text-[11px] tracking-[0.15em] uppercase text-brand-amber font-bold mb-2.5">
-          02 &middot; Liquid Mill Cores
+          02 &middot; Mill Cores → CMOS RTL
         </div>
-        <h3 class="font-display text-lg font-bold text-brand-white mb-2.5">Freeze Hot Paths in Software</h3>
+        <h3 class="font-display text-lg font-bold text-brand-white mb-2.5">Solidify Software &amp; Gates</h3>
         <p class="font-body text-sm text-brand-slate leading-[1.75] m-0">
-          Instead of baking one model into a 24-month chip mask, Liquid Silicon watches live workloads and solidifies repeating steps into <code class="text-brand-amber">0.461 BPW</code> lookup-and-butterfly cores in milliseconds (<strong class="text-brand-white">33.1&times;&ndash;53.0&times;</strong> speedup).
+          Live workloads solidify <code class="text-brand-amber">Qwen3-8B</code> / <code class="text-brand-amber">Bonsai-1.7B</code> GGUFs into <code class="text-brand-amber">0.461 BPW</code> Mill Cores (<strong class="text-brand-white">12.3&times;&ndash;53.0&times;</strong> faster) and lower directly to <strong class="text-brand-white">81,431 CMOS logic cells</strong> (<code class="text-brand-cyan">0 DSP48</code>).
         </p>
       </div>
 
       <div class="pt-5 border-t-2 border-brand-cyan">
         <div class="font-mono text-[11px] tracking-[0.15em] uppercase text-brand-cyan font-bold mb-2.5">
-          03 &middot; Four Rival Vendors, One Answer
+          03 &middot; Seven Substrates, One Answer
         </div>
-        <h3 class="font-display text-lg font-bold text-brand-white mb-2.5">Zero Drift Across Chips</h3>
+        <h3 class="font-display text-lg font-bold text-brand-white mb-2.5">Zero Drift Across 7 Targets</h3>
         <p class="font-body text-sm text-brand-slate leading-[1.75] m-0">
-          Because every step uses exact integer and Pythagorean butterfly math (<code class="text-brand-cyan">H_proc = 0</code>), <strong class="text-brand-white">Apple</strong>, <strong class="text-brand-white">AMD</strong>, <strong class="text-brand-white">NVIDIA</strong>, and <strong class="text-brand-white">Qualcomm</strong> GPUs return the exact same cryptographic hash.
+          Exact integer and Pythagorean butterfly math (<code class="text-brand-cyan">H_proc = 0</code>) locks <strong class="text-brand-white">M3 Ultra</strong>, <strong class="text-brand-white">Zen 5</strong>, <strong class="text-brand-white">Thor</strong>, <strong class="text-brand-white">QCM6490</strong>, bare-metal <strong class="text-brand-white">seL4/M55</strong>, <strong class="text-brand-white">WASM32</strong>, and <strong class="text-brand-white">Verilog-2005 RTL</strong> to the exact same digest.
         </p>
       </div>
 
@@ -580,23 +637,23 @@ const ld = {
         </div>
       </div>
 
-      <!-- LIVE 4-VENDOR FEDERATED CLUSTER QUORUM INSPECTOR -->
+      <!-- LIVE 7-SUBSTRATE HARDWARE, BARE-METAL, WASM32 & GATE-LEVEL CMOS RTL QUORUM INSPECTOR -->
       <div class="glass-card p-6 sm:p-9 rounded-3xl border border-brand-border space-y-6">
         <div class="flex flex-wrap items-center justify-between gap-3">
           <div>
             <div class="font-mono text-[11px] uppercase tracking-[0.15em] text-emerald-300 font-semibold mb-1">
-              Live 4-Vendor Federated Cluster Quorum + Bare-Metal seL4 / Cortex-M55
+              7 Bit-Exact Physical &amp; Formal Substrates &middot; 18 Ed25519-Signed Receipt Bundles
             </div>
             <h3 class="font-display text-xl sm:text-2xl font-bold text-brand-white m-0">
-              Click any silicon node to inspect its hardware receipt &amp; bit-exact BLAKE3 parity
+              Click any of the 7 substrates to inspect its hardware receipt &amp; bit-exact BLAKE3 parity
             </h3>
           </div>
           <span class="font-mono text-xs px-3.5 py-1.5 rounded-full bg-emerald-500/15 border border-emerald-400/40 text-emerald-300 font-bold">
-            4/4 GPU Vendors + seL4 == 0-Bit Drift (89.74 ms Quorum)
+            7 / 7 Substrates == 0-Bit Drift (GPUs + seL4/M55 + WASM32 + CMOS RTL)
           </span>
         </div>
 
-        <div class="flex flex-wrap gap-2.5" role="tablist" aria-label="4-Vendor Federated Cluster and Bare-Metal Nodes">
+        <div class="flex flex-wrap gap-2.5" role="tablist" aria-label="7 Bit-Exact Physical and Formal Substrates">
           {QUORUM_NODES.map((n, idx) => (
             <button
               type="button"
@@ -762,16 +819,279 @@ const ld = {
     </div>
   </section>
 
+  <!-- INTERACTIVE WIDGET 4 (PHASE 6): GATE-LEVEL RTL, DISAGGREGATED QWEN3-8B KV TELEPORTATION & TITANS PLASTICITY WORKBENCH -->
+  <section id="phase6-workbench" aria-labelledby="p6-heading" class="py-16 md:py-24 px-6 md:px-12 border-t border-brand-border/50 scroll-mt-20">
+    <div class="max-w-6xl mx-auto space-y-10">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div class="max-w-3xl">
+          <p class="section-label mb-3">05 &middot; Interactive Widget 4 &middot; Phase-6 Hardware &amp; KV Teleportation Workbench</p>
+          <h2 id="p6-heading" class="font-display text-2xl sm:text-4xl font-bold text-brand-white tracking-tight">
+            Gate-level Verilog-2005 CMOS synthesis, cross-vendor Qwen3-8B KV teleportation &amp; online Titans plasticity
+          </h2>
+          <p class="mt-3 font-body text-sm sm:text-base text-brand-slate leading-relaxed">
+            Toggle across all three Phase-6 breakthroughs: inspect the multiplier-free <code class="text-brand-cyan">liquid_silicon_pe</code> CMOS netlist, compare disaggregated <code class="text-brand-amber">Apple M3 Ultra</code> prefill into <code class="text-brand-cyan">AMD Zen 5</code> vs. <code class="text-emerald-300">Qualcomm QCM6490</code> (<strong class="text-emerald-300">31.74&times; lower Decode Joules</strong>), and test zero-recompile <code class="text-brand-cyan">PlasticMillCoreOverlay</code> adaptation with <code class="text-emerald-300">O(1)</code> Cinder rollback.
+          </p>
+        </div>
+        <a
+          href="/tutorials/?lab=lab-15-liquid-silicon-rtl-kv"
+          class="min-h-[44px] self-start md:self-auto inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-brand-amber text-[#090b10] font-mono text-xs font-bold no-underline hover:bg-brand-gold transition-colors shrink-0 shadow-md shadow-brand-amber/20"
+        >
+          🎓 Open 60fps Lab #15 →
+        </a>
+      </div>
+
+      <div class="glass-card p-6 sm:p-9 rounded-3xl border border-brand-border space-y-7">
+        <!-- 3-Mode Tab Bar -->
+        <div class="flex flex-wrap gap-2.5 pb-6 border-b border-brand-border" role="tablist" aria-label="Phase 6 Liquid Silicon Workbench">
+          <button
+            type="button"
+            role="tab"
+            id="ls-p6-tab-rtl"
+            aria-controls="ls-p6-panel-rtl"
+            aria-selected="true"
+            data-p6-tab="rtl"
+            class="ls-p6-btn min-h-[44px] px-4 sm:px-5 py-2.5 rounded-full font-mono text-xs border bg-brand-amber text-[#090b10] border-brand-amber font-bold cursor-pointer transition-all"
+          >
+            1 &middot; Gate-Level Verilog-2005 PE (81,431 Cells)
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="ls-p6-tab-kv"
+            aria-controls="ls-p6-panel-kv"
+            aria-selected="false"
+            data-p6-tab="kv"
+            class="ls-p6-btn min-h-[44px] px-4 sm:px-5 py-2.5 rounded-full font-mono text-xs border bg-white/[0.03] text-brand-light border-brand-border hover:border-brand-amber/50 hover:text-brand-white cursor-pointer transition-all"
+          >
+            2 &middot; Disaggregated Qwen3-8B KV Teleport (31.74× J)
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="ls-p6-tab-titans"
+            aria-controls="ls-p6-panel-titans"
+            aria-selected="false"
+            data-p6-tab="titans"
+            class="ls-p6-btn min-h-[44px] px-4 sm:px-5 py-2.5 rounded-full font-mono text-xs border bg-white/[0.03] text-brand-light border-brand-border hover:border-brand-amber/50 hover:text-brand-white cursor-pointer transition-all"
+          >
+            3 &middot; Online Titans Plasticity (perms=&quot;r&quot; + O(1) Rollback)
+          </button>
+        </div>
+
+        <!-- PANEL 1: GATE-LEVEL VERILOG-2005 CMOS PE -->
+        <div id="ls-p6-panel-rtl" role="tabpanel" aria-labelledby="ls-p6-tab-rtl" data-p6-panel="rtl" class="space-y-6">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <div class="font-mono text-[11px] uppercase tracking-[0.15em] text-brand-amber font-bold mb-1">
+                7th Substrate &middot; liquid_silicon_pe &middot; Multiplier-Free CMOS Synthesis
+              </div>
+              <h3 class="font-display text-xl sm:text-2xl font-bold text-brand-white m-0">
+                15,833 B pipelined Verilog-2005 RTL &rarr; 81,431 CMOS logic cells (0 DSP48 / 0 FP16)
+              </h3>
+            </div>
+            <span class="font-mono text-xs px-3.5 py-1.5 rounded-full border border-emerald-400/40 bg-emerald-500/10 text-emerald-300 font-semibold">
+              Icarus 32 Vectors &middot; 512 / 512 Lanes Bit-Exact
+            </span>
+          </div>
+
+          <p class="font-body text-sm sm:text-base text-brand-light leading-relaxed m-0 max-w-4xl">
+            Solidified ternary projection matrices plus 4-stage exact Pythagorean Givens-Butterfly rotations lower directly into a <strong class="text-brand-white">5-cycle pipelined (<code class="text-brand-cyan">II = 1</code>) hardware module</strong> with zero hardware multipliers. Cycle-accurate <code class="text-brand-cyan">Icarus Verilog</code> (<code class="text-brand-light">iverilog + vvp</code>) matches the Rust golden reference across all <strong class="text-emerald-300">512 / 512 output lanes</strong>, and <code class="text-brand-cyan">Yosys</code> synthesizes a pure logic-gate CMOS netlist in <code class="text-brand-amber">2,433 µJ</code> (<code class="text-brand-cyan">Apple AMU reported_j</code>).
+          </p>
+
+          <!-- 5-Stage II=1 Pipeline Strip -->
+          <div class="grid grid-cols-1 sm:grid-cols-5 gap-3 font-mono text-xs">
+            <div class="p-3.5 rounded-2xl border border-brand-amber/40 bg-brand-amber/[0.06]">
+              <div class="text-brand-amber font-bold mb-1">Cycle 1 &middot; Ternary Mux</div>
+              <div class="text-brand-slate text-[11px]">2-bit <code class="text-brand-white">{'{00,01,10}'}</code> add/sub/zero (0 DSP48)</div>
+            </div>
+            <div class="p-3.5 rounded-2xl border border-brand-cyan/35 bg-brand-cyan/[0.05]">
+              <div class="text-brand-cyan font-bold mb-1">Cycle 2 &middot; Butterfly L0</div>
+              <div class="text-brand-slate text-[11px]">Stride-1 exact <code class="text-brand-white">(ax−by, bx+ay)</code></div>
+            </div>
+            <div class="p-3.5 rounded-2xl border border-brand-cyan/35 bg-brand-cyan/[0.05]">
+              <div class="text-brand-cyan font-bold mb-1">Cycle 3 &middot; Butterfly L1</div>
+              <div class="text-brand-slate text-[11px]">Stride-2 integer Givens pair</div>
+            </div>
+            <div class="p-3.5 rounded-2xl border border-brand-cyan/35 bg-brand-cyan/[0.05]">
+              <div class="text-brand-cyan font-bold mb-1">Cycle 4 &middot; Butterfly L2</div>
+              <div class="text-brand-slate text-[11px]">Stride-4 shift-add norm-exact</div>
+            </div>
+            <div class="p-3.5 rounded-2xl border border-emerald-400/40 bg-emerald-500/[0.06]">
+              <div class="text-emerald-300 font-bold mb-1">Cycle 5 &middot; Butterfly L3</div>
+              <div class="text-brand-slate text-[11px]">II = 1 streaming valid lane out</div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-5 pt-4 border-t border-brand-border font-mono text-xs">
+            <div>
+              <div class="text-brand-gray uppercase text-[10.5px] mb-1">Yosys CMOS Netlist</div>
+              <div class="text-brand-white font-bold text-sm">81,431 logic cells</div>
+              <div class="text-brand-slate text-[11px] mt-0.5">2,011 DFFs &middot; 84,622 wire bits</div>
+            </div>
+            <div>
+              <div class="text-brand-gray uppercase text-[10.5px] mb-1">RTL Source Footprint</div>
+              <div class="text-brand-amber font-bold text-sm">15,833 B (0 DSP48 / 0 FP16)</div>
+              <div class="text-brand-slate text-[11px] mt-0.5 break-all">BLAKE3: c7829ef8bbf164a8…</div>
+            </div>
+            <div>
+              <div class="text-brand-gray uppercase text-[10.5px] mb-1">Icarus Simulation Parity</div>
+              <div class="text-emerald-300 font-bold text-sm">512 / 512 lanes (0 diffs)</div>
+              <div class="text-brand-slate text-[11px] mt-0.5 break-all">Golden: b46fa3c15ffebac5832d2f38…</div>
+            </div>
+            <div>
+              <div class="text-brand-gray uppercase text-[10.5px] mb-1">Synthesis Energy (AMU)</div>
+              <div class="text-brand-cyan font-bold text-sm">2,433 µJ (reported_j)</div>
+              <div class="text-brand-slate text-[11px] mt-0.5">waios liquid-rtl-tapeout</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PANEL 2: DISAGGREGATED QWEN3-8B KV TELEPORTATION -->
+        <div id="ls-p6-panel-kv" role="tabpanel" aria-labelledby="ls-p6-tab-kv" data-p6-panel="kv" hidden class="space-y-6">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <div class="font-mono text-[11px] uppercase tracking-[0.15em] text-brand-cyan font-bold mb-1">
+                WLIQKV01 (133,473 B) &middot; Qwen3-8B-Q4_K_M Solidified Prefill &rarr; Remote Decode
+              </div>
+              <h3 class="font-display text-xl sm:text-2xl font-bold text-brand-white m-0">
+                Compare throughput x86-64 Decode vs. 31.74&times; lower-Joule Qualcomm Edge Decode
+              </h3>
+            </div>
+            <div class="flex flex-wrap gap-2" role="group" aria-label="Select remote Decode silicon target">
+              <button
+                type="button"
+                data-kv-target="qcm6490"
+                class="ls-kv-btn min-h-[42px] px-4 py-2 rounded-full font-mono text-xs border bg-emerald-400 text-[#090b10] border-emerald-400 font-bold cursor-pointer"
+              >
+                M3 Ultra &rarr; QCM6490 (22.4 mJ)
+              </button>
+              <button
+                type="button"
+                data-kv-target="zen5"
+                class="ls-kv-btn min-h-[42px] px-4 py-2 rounded-full font-mono text-xs border bg-white/[0.03] text-brand-light border-brand-border hover:text-brand-white cursor-pointer"
+              >
+                M3 Ultra &rarr; AMD Zen 5 (5,910 tok/s)
+              </button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <div class="p-5 rounded-2xl border border-brand-cyan/35 bg-brand-cyan/[0.04]">
+              <div class="font-mono text-[10.5px] uppercase tracking-[0.14em] text-brand-cyan font-bold mb-1.5">
+                Stage A &middot; Apple M3 Ultra Prefill
+              </div>
+              <div id="ls-kv-prefill" class="font-display text-2xl font-bold text-brand-white mb-1">
+                2.06 ms &middot; 524 µJ
+              </div>
+              <p class="font-body text-xs text-brand-slate leading-relaxed m-0">
+                Solidifies 4 <code class="text-brand-light">Qwen3-8B-Q4_K_M</code> layers in pure integer <code class="text-brand-cyan">Q24</code> (<code class="text-brand-light">0</code> floats) and runs 16-token prefill (<code class="text-brand-cyan">AppleAmuCounter reported_j</code>).
+              </p>
+            </div>
+
+            <div class="p-5 rounded-2xl border border-brand-amber/35 bg-brand-amber/[0.04]">
+              <div class="font-mono text-[10.5px] uppercase tracking-[0.14em] text-brand-amber font-bold mb-1.5">
+                Stage B &middot; WLIQKV01 Wire Capsule
+              </div>
+              <div class="font-display text-2xl font-bold text-brand-white mb-1">
+                133,473 B Zero-Copy
+              </div>
+              <p class="font-body text-xs text-brand-slate leading-relaxed m-0">
+                Streams exact integer KV-cache + solidified <code class="text-brand-light">WAIOS-SLS-ZC1</code> extents across <code class="text-brand-amber">ARM64 &rarr; x86-64 / ARM64</code> with <code class="text-emerald-300">0</code> deserialization heap copies.
+              </p>
+            </div>
+
+            <div class="p-5 rounded-2xl border border-emerald-400/45 bg-emerald-500/[0.06]">
+              <div id="ls-kv-decode-label" class="font-mono text-[10.5px] uppercase tracking-[0.14em] text-emerald-300 font-bold mb-1.5">
+                Stage C &middot; Qualcomm QCM6490 Edge Decode
+              </div>
+              <div id="ls-kv-decode-val" class="font-display text-2xl font-bold text-emerald-300 mb-1">
+                22.4 mJ &middot; 1,402 tok/s
+              </div>
+              <p id="ls-kv-decode-desc" class="font-body text-xs text-brand-light leading-relaxed m-0">
+                <code class="text-brand-cyan">713.3 µs/tok</code> at <code class="text-brand-amber">2.89 W</code> (<code class="text-emerald-300">22,392 µJ qcom_pmic reported_j</code>) = <strong class="text-emerald-300">31.74&times; lower Decode Joules</strong> than Zen 5 (<code class="text-brand-light">710.8 mJ</code>) with 100% bit-exact tokens!
+              </p>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-brand-border flex flex-col sm:flex-row sm:items-center justify-between gap-3 font-mono text-xs">
+            <div class="text-brand-slate">
+              8-Token Autoregressive Parity: <strong class="text-emerald-300">tokens_match_bit_exact = true &middot; kv_cache_matches_bit_exact = true</strong>
+            </div>
+            <div class="text-brand-cyan break-all">
+              KV BLAKE3: <code>3e59fcdab5a466a837ed1237dfeda3c015789e79f8b67f2bf6b1c8e3e876641b</code>
+            </div>
+          </div>
+        </div>
+
+        <!-- PANEL 3: ONLINE TITANS ZERO-RECOMPILE PLASTICITY -->
+        <div id="ls-p6-panel-titans" role="tabpanel" aria-labelledby="ls-p6-tab-titans" data-p6-panel="titans" hidden class="space-y-6">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <div class="font-mono text-[11px] uppercase tracking-[0.15em] text-emerald-300 font-bold mb-1">
+                PlasticMillCoreOverlay &middot; #![no_std] Rank-R Integer LoRA Over Read-Only seL4 SLS
+              </div>
+              <h3 class="font-display text-xl sm:text-2xl font-bold text-brand-white m-0">
+                y = Base(x) + ((B &middot; (A &middot; x)) &gg; 8) with O(1) Cinder rollback
+              </h3>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <button
+                type="button"
+                id="ls-titans-step-btn"
+                class="min-h-[42px] px-4 py-2 rounded-full bg-brand-cyan text-[#090b10] font-mono text-xs font-bold cursor-pointer hover:opacity-90"
+              >
+                +1 Hebbian Fast-Weight Step
+              </button>
+              <button
+                type="button"
+                id="ls-titans-rollback-btn"
+                class="min-h-[42px] px-4 py-2 rounded-full border border-rose-400/45 bg-rose-500/10 text-rose-200 font-mono text-xs font-semibold cursor-pointer hover:bg-rose-500/20"
+              >
+                ↺ O(1) Cinder Zero-Scrub Rollback
+              </button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-5 font-mono text-xs">
+            <div class="p-5 rounded-2xl border border-brand-border bg-brand-dark/70">
+              <div class="text-brand-gray uppercase text-[10.5px] mb-1">Base Solidified Extent</div>
+              <div class="text-emerald-300 font-bold text-sm mb-1">seL4 perms=&quot;r&quot; LOCKED</div>
+              <div class="text-brand-slate leading-relaxed">
+                0 writable mappings on base <code class="text-brand-white">WAIOS-SLS-ZC1</code> silicon; digest <code class="text-brand-cyan">c8a89b2d3cca8f9a…</code> never mutates.
+              </div>
+            </div>
+
+            <div class="p-5 rounded-2xl border border-brand-amber/40 bg-brand-amber/[0.05]">
+              <div class="text-brand-gray uppercase text-[10.5px] mb-1">Active Fast-Weight Epoch</div>
+              <div id="ls-titans-epoch" class="text-brand-amber font-bold text-sm mb-1">Epoch 0 (Clean Base Silicon)</div>
+              <div id="ls-titans-delta" class="text-brand-slate leading-relaxed">
+                Rank R = 16 integer LoRA overlay zeroed; ready for online sign-error adaptation without recompilation.
+              </div>
+            </div>
+
+            <div class="p-5 rounded-2xl border border-brand-cyan/40 bg-brand-cyan/[0.05]">
+              <div class="text-brand-gray uppercase text-[10.5px] mb-1">Lean 4.36 Theorem #9 Bound</div>
+              <div class="text-brand-white font-bold text-sm mb-1">&gt; 1.35 &times; 10⁸&times; i64 Headroom</div>
+              <div class="text-brand-slate leading-relaxed">
+                Worst-case unshifted rank-16 sum <code class="text-brand-cyan">68,182,605,824 &lt; i64::MAX</code>; zero integer overflow possible.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- BUILDER / FORMAL DEPTH: LEAN 4.36.0 PROOFS & REGISTERED FALSIFIERS -->
   <section aria-labelledby="formal-heading" class="gw-builder-only py-16 md:py-24 px-6 md:px-12 border-t border-brand-border/50">
     <div class="max-w-6xl mx-auto space-y-16">
       <div>
-        <p class="section-label mb-3">05 &middot; Choice-Free Lean 4.36.0 Machine-Checked Formalization</p>
+        <p class="section-label mb-3">06 &middot; 10 Choice-Free Lean 4.36.0 Theorems &amp; 18 Ed25519 Receipt Bundles</p>
         <h2 id="formal-heading" class="font-display text-2xl sm:text-4xl font-bold text-brand-white tracking-tight mb-4">
-          Zero sorry, zero Classical.choice, and #![forbid(unsafe_code)] seL4 isolation
+          10 choice-free theorems, zero sorry, zero Classical.choice, and #![forbid(unsafe_code)] seL4 isolation
         </h2>
         <p class="font-body text-sm sm:text-base text-brand-slate leading-relaxed max-w-3xl mb-6">
-          Every algebraic and thermodynamic invariant in <code class="text-brand-cyan">LiquidSiliconButterflyAndSpeculativeCinder.lean</code> is machine-checked without classical choice axioms alongside bare-metal <code class="text-brand-cyan">seL4 Microkit 2.1.0</code> protection-domain bounds.
+          Every algebraic, fault-healing, RTL mux, KV-split, and thermodynamic invariant in <code class="text-brand-cyan">LiquidSiliconButterflyAndSpeculativeCinder.lean</code> is machine-checked without classical choice axioms across <strong class="text-brand-white">10 theorems</strong> and <strong class="text-emerald-300">18 Ed25519-signed hardware receipt bundles</strong>.
         </p>
 
         <div class="overflow-x-auto rounded-2xl border border-brand-border bg-brand-dark/60">
@@ -797,7 +1117,7 @@ const ld = {
       </div>
 
       <div>
-        <p class="section-label mb-3">06 &middot; Registered Falsification Criteria (LS-F1 to LS-F5)</p>
+        <p class="section-label mb-3">07 &middot; Registered Falsification Criteria (LS-F1 to LS-F5)</p>
         <h3 class="font-display text-xl sm:text-3xl font-bold text-brand-white tracking-tight mb-6">
           Explicit refutation conditions &amp; orthogonal telemetry boundaries
         </h3>
@@ -833,14 +1153,20 @@ const ld = {
           Continue Across the Constellation Hourglass
         </div>
         <h2 class="font-display text-xl sm:text-2xl font-bold text-brand-white m-0">
-          Read the primary Liquid Silicon &amp; Post-POSIX studies, explore the 11-ISA Silicon Constellation, or run Kits #11&ndash;#16
+          Run Interactive Lab #15, read the Phase-6 Liquid Silicon &amp; Post-POSIX studies, or execute Kits #11&ndash;#18
         </h2>
       </div>
 
       <div class="flex flex-wrap gap-3">
         <a
-          href="/papers/liquid-silicon/"
+          href="/tutorials/?lab=lab-15-liquid-silicon-rtl-kv"
           class="min-h-[44px] inline-flex items-center font-mono text-xs font-semibold px-5 py-2.5 rounded-full bg-brand-amber text-[#090b10] no-underline hover:bg-brand-gold"
+        >
+          🎓 Lab #15: RTL &amp; KV Teleport →
+        </a>
+        <a
+          href="/papers/liquid-silicon/"
+          class="min-h-[44px] inline-flex items-center font-mono text-xs font-semibold px-5 py-2.5 rounded-full border border-brand-amber/45 text-brand-amber no-underline hover:bg-brand-amber/10"
         >
           📄 Liquid Silicon Study →
         </a>
@@ -854,7 +1180,7 @@ const ld = {
           href="/hardware-constellation/"
           class="min-h-[44px] inline-flex items-center font-mono text-xs px-5 py-2.5 rounded-full border border-brand-cyan/45 text-brand-cyan no-underline hover:bg-brand-cyan/10"
         >
-          🔬 /hardware-constellation/ →
+          🔬 /hardware-constellation/ (H63) →
         </a>
         <a
           href="/constellation/"
@@ -863,16 +1189,10 @@ const ld = {
           🌌 /constellation/ →
         </a>
         <a
-          href="/automation-pipelines/"
-          class="min-h-[44px] inline-flex items-center font-mono text-xs px-5 py-2.5 rounded-full border border-brand-border text-brand-light no-underline hover:text-brand-white"
-        >
-          ⚙️ /automation-pipelines/ →
-        </a>
-        <a
           href="/replication/"
           class="min-h-[44px] inline-flex items-center font-mono text-xs px-5 py-2.5 rounded-full border border-emerald-400/45 text-emerald-300 no-underline hover:bg-emerald-500/10"
         >
-          🧪 16 Replication Kits →
+          🧪 18 Replication Kits →
         </a>
       </div>
     </div>
@@ -1166,6 +1486,95 @@ const ld = {
         }
       });
       renderSpecTimeline();
+
+      // 3B. Phase-6 Gate-Level RTL, Disaggregated KV Teleportation & Online Titans Plasticity Workbench
+      var p6Btns = document.querySelectorAll('[data-p6-tab]');
+      var p6Panels = document.querySelectorAll('[data-p6-panel]');
+      p6Btns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var target = btn.getAttribute('data-p6-tab');
+          p6Btns.forEach(function (b) {
+            var on = b.getAttribute('data-p6-tab') === target;
+            b.setAttribute('aria-selected', String(on));
+            b.className =
+              'ls-p6-btn min-h-[44px] px-4 sm:px-5 py-2.5 rounded-full font-mono text-xs border cursor-pointer transition-all ' +
+              (on
+                ? 'bg-brand-amber text-[#090b10] border-brand-amber font-bold shadow-md shadow-brand-amber/20'
+                : 'bg-white/[0.03] text-brand-light border-brand-border hover:border-brand-amber/50 hover:text-brand-white');
+          });
+          p6Panels.forEach(function (p) {
+            p.hidden = p.getAttribute('data-p6-panel') !== target;
+          });
+        });
+      });
+
+      var kvBtns = document.querySelectorAll('[data-kv-target]');
+      kvBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var tgt = btn.getAttribute('data-kv-target');
+          kvBtns.forEach(function (b) {
+            var on = b.getAttribute('data-kv-target') === tgt;
+            b.className =
+              'ls-kv-btn min-h-[42px] px-4 py-2 rounded-full font-mono text-xs border cursor-pointer transition-all ' +
+              (on
+                ? 'bg-emerald-400 text-[#090b10] border-emerald-400 font-bold'
+                : 'bg-white/[0.03] text-brand-light border-brand-border hover:text-brand-white');
+          });
+          var prefEl = document.getElementById('ls-kv-prefill');
+          var lblEl = document.getElementById('ls-kv-decode-label');
+          var valEl = document.getElementById('ls-kv-decode-val');
+          var descEl = document.getElementById('ls-kv-decode-desc');
+          if (tgt === 'zen5') {
+            if (prefEl) prefEl.textContent = '2.11 ms · 314 µJ';
+            if (lblEl) lblEl.textContent = 'Stage C · AMD Zen 5 Throughput Decode';
+            if (valEl) valEl.textContent = '5,910 tok/s · 710.8 mJ';
+            if (descEl) {
+              descEl.textContent =
+                '169.2 µs/tok (710,763 µJ LinuxRaplCounter reported_j) across x86-64 Linux—matching Qualcomm QCM6490 token-for-token and KV-for-KV (3e59fcdab5a466a8…).';
+            }
+          } else {
+            if (prefEl) prefEl.textContent = '2.06 ms · 524 µJ';
+            if (lblEl) lblEl.textContent = 'Stage C · Qualcomm QCM6490 Edge Decode';
+            if (valEl) valEl.textContent = '22.4 mJ · 1,402 tok/s';
+            if (descEl) {
+              descEl.textContent =
+                '713.3 µs/tok at 2.89 W (22,392 µJ qcom_pmic reported_j) = 31.74× lower Decode Joules than Zen 5 (710.8 mJ) with 100% bit-exact tokens!';
+            }
+          }
+        });
+      });
+
+      var titansEpoch = 0;
+      var stepTitansBtn = document.getElementById('ls-titans-step-btn');
+      var rollTitansBtn = document.getElementById('ls-titans-rollback-btn');
+      function renderTitans() {
+        var epEl = document.getElementById('ls-titans-epoch');
+        var dlEl = document.getElementById('ls-titans-delta');
+        if (!epEl || !dlEl) return;
+        if (titansEpoch === 0) {
+          epEl.textContent = 'Epoch 0 (Clean Base Silicon)';
+          dlEl.textContent = 'Rank R = 16 integer LoRA overlay zeroed; ready for online sign-error adaptation without recompilation.';
+        } else {
+          var mag = Math.min(68182605824, titansEpoch * 4261412864);
+          epEl.textContent = 'Epoch ' + titansEpoch + ' · Rank-16 Active';
+          dlEl.textContent =
+            'Hebbian sign-error fast-weight step applied (unshifted |Δ| ≤ ' +
+            mag.toLocaleString() +
+            ' ≪ i64::MAX); base WAIOS-SLS-ZC1 stays perms="r".';
+        }
+      }
+      if (stepTitansBtn) {
+        stepTitansBtn.addEventListener('click', function () {
+          titansEpoch += 1;
+          renderTitans();
+        });
+      }
+      if (rollTitansBtn) {
+        rollTitansBtn.addEventListener('click', function () {
+          titansEpoch = 0;
+          renderTitans();
+        });
+      }
 
       // 4. Living 2D Fluid-Lattice & Butterfly-Wavefront Hero Canvas
       var cv = document.getElementById('ls-hero-canvas');

@@ -12,14 +12,14 @@
     "code_schema_envelopes": "Apache-2.0"
   },
   "summary_metrics": {
-    "study_count": 38,
-    "medium_articles_count": 38,
-    "blog_manifests_count": 38,
-    "x_threads_count": 38,
-    "x_posts_total": 190,
+    "study_count": 40,
+    "medium_articles_count": 40,
+    "blog_manifests_count": 40,
+    "x_threads_count": 40,
+    "x_posts_total": 200,
     "x_max_weighted_chars_limit": 280,
     "x_max_weighted_chars_observed": 280,
-    "tiktok_bundles_count": 38,
+    "tiktok_bundles_count": 40,
     "ecosystem_tiers_count": 6,
     "ecosystem_entries_count": 36,
     "publishos_literary_archives_count": 22,
@@ -2250,22 +2250,422 @@
       "source_sheet_url": "/sourcesheets/from-ephemeral-inference-to-compiled-agency/"
     },
     {
+      "id": "universal-coding-basis",
+      "short_title": "Universal Coding Basis (N64 & Lux)",
+      "title": "The 64-Element Minimum Basis Nucleus (N64) and Neutral Deterministic Design Control Plane (Lux): Irreducible Software Generators, Spec-Isolated Mutant Crucibles, and Sub-Millisecond UI Verification",
+      "category": "Reality Code Engine",
+      "narrator_name": "Lem",
+      "headline_metric": "64-Bit N64 Basis (240/240 Omni · 512/512 Mutants) · ~309 µs/Screen Lux Gate",
+      "plain_bullets": [
+        "Sixty-four orthogonal computer-science building blocks pack into one sixty-four-bit mask and a ten-thousand-two-hundred-forty-bit hologram, spanned completely by twenty-four canonical software molecules across forty-eight languages.",
+        "Lossless coalgebraic compilation hits two hundred forty of two hundred forty bit-exact runs, kills all five hundred twelve isolated code mutants, and repairs twelve workspace bugs using zero model tokens.",
+        "The neutral Lux design gate checks generated user interfaces against open design tokens and accessibility rules in roughly three hundred nine microseconds per screen, catching all fifty defective screens automatically."
+      ],
+      "primary_claim": "Defines and audits the 64-Element Minimum Basis Nucleus (N64: 8x8 orthogonal generators V0..G7 in one u64 bitmask + 10,240-bit Amorphic VSA hologram, spanned 64/64 by 24 canonical molecules) in ucb-form v0.9.0 (4-ISA + Wasm32 RCE-Compile, 240/240 bit-exact omni runs across 48 languages, cleanroom-receipt/1, 9.17 nJ Thor INA3221 G0 lookup vs 0.357 J cold RepoFormJepa), paired with 512/512 Spec ⊥ Impl mutant kills, 12/12 0-token SWE-sweep CoW auto-repairs, and the 5-crate pure-Rust Lux Neutral Deterministic Design Control Plane (185/185 tests, ~309 us/screen across W3C DTCG, Figma, Penpot, DESIGN.md & A2UI 1.0, 0/50 false blocks, 50/50 defective screens caught, 94.3% auto-fix).",
+      "provenance_status": "Signed Provenance · Self-Checked",
+      "verification_url": "https://blog.openie.dev/verification/",
+      "glossary_url": "https://blog.openie.dev/glossary/",
+      "artifact_status": "ucb-form v0.9.0 (@ b51b8df) + 240/240 48-Lang Omni Receipts + 512/512 Crucible + 5-Crate Lux Gate (185/185 Tests)",
+      "license_note": "Paper & summaries CC0-1.0; Rust crates, verifiers, and schemas Apache-2.0; self-checked, not externally peer-reviewed.",
+      "public_repo_url": "https://github.com/openIE-dev/universal-coding-basis",
+      "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments",
+      "epistemic_tags": [
+        "T",
+        "E",
+        "M"
+      ],
+      "canonical_id": "blake3:tv:eb4f5b8e8fd405517bea8e1256d639c1ad22dbccf94afe83fb5d75d59d5af7b6",
+      "paper_url": "https://research.openie.dev/papers/universal-coding-basis/",
+      "pdf_url": "https://research.openie.dev/pdfs/universal-coding-basis.pdf",
+      "poster_url": "/media/tv/posters/universal-coding-basis-poster.jpg",
+      "tv_url": "/tv/?study=universal-coding-basis",
+      "energy_tier": "Board Shunt & Sub-ms CPU Gate",
+      "energy_disclosure": "Signed Provenance · Self-Checked (ucb-form v0.9.0 & lux-gate). Jetson Thor INA3221 9.17 nJ G0 lookup vs 0.357 J cold RepoFormJepa (measured_j) stays strictly separate from ~309 µs/screen CPU checks.",
+      "energy_cost_j": {
+        "evidence_class": "measured_j",
+        "board_metered": true,
+        "disclosure": "Signed Provenance · Self-Checked (ucb-form v0.9.0 & lux-gate). Jetson Thor INA3221 9.17 nJ G0 lookup vs 0.357 J cold RepoFormJepa (measured_j) stays strictly separate from ~309 µs/screen CPU checks."
+      },
+      "short_vertical_9x16": {
+        "video_uri": "/media/tv/tiktok/universal-coding-basis-tiktok.mp4",
+        "poster_uri": "/media/tv/tiktok/universal-coding-basis-tiktok.jpg",
+        "vtt_uri": "/media/tv/tiktok/universal-coding-basis-tiktok.vtt",
+        "resolution": "1080x1920",
+        "fps": 60,
+        "duration_s": 39.85,
+        "safe_zone_verified": true,
+        "sha256": "d6ff02e09ba670716eea21726d496a57e1d57dbf71622c88646f8ff231be0706"
+      },
+      "medium": {
+        "markdown_uri": "/syndication/medium/universal-coding-basis.md",
+        "blog_manifest_uri": "/syndication/blog-manifests/universal-coding-basis.yaml",
+        "canonical_blog_url": "https://blog.openie.dev/posts/universal-coding-basis/",
+        "subtitle": "How 64 orthogonal CS generators in one u64 mask + 10,240-bit hologram and the ~309 us/screen pure-Rust Lux control plane verify code and UI without LLM calls.",
+        "tags": [
+          "programming-languages",
+          "compilers",
+          "design-systems",
+          "accessibility",
+          "formal-verification"
+        ],
+        "publish_status": "draft"
+      },
+      "x_thread": {
+        "bundle_uri": "/syndication/x/universal-coding-basis.json",
+        "post_count": 5,
+        "max_weighted_chars": 238,
+        "zero_urls_in_post_1": true,
+        "posts": [
+          {
+            "position": 1,
+            "role": "hook_video_card",
+            "text": "Universal Coding Basis (N64) & Lux Design Gate [T/E/M]\n\n8x8 = 64 orthogonal CS basis elements in one u64 bitmask + 10,240-bit hologram -> 240/240 bit-exact omni runs across 48 languages & ~309 us/screen UI checks.",
+            "weighted_chars": 213,
+            "raw_chars": 213,
+            "urls": [],
+            "in_reply_to_position": null,
+            "media": {
+              "video_uri": "/media/tv/tiktok/universal-coding-basis-tiktok.mp4",
+              "fallback_video_uri": "/media/tv/films/universal-coding-basis-15s.mp4",
+              "poster_uri": "/media/tv/tiktok/universal-coding-basis-tiktok.jpg",
+              "vtt_uri": "/media/tv/tiktok/universal-coding-basis-tiktok.vtt",
+              "aspect_ratio": "9:16",
+              "resolution": "1080x1920",
+              "fps": 60
+            }
+          },
+          {
+            "position": 2,
+            "role": "evidence_1",
+            "text": "1/ ucb-form v0.9.0 lowers De Bruijn nameless Forms across ARM64, x86-64, RV64IM & Wasm32: 24 canonical software molecules span all 64/64 bits (0 dead atoms); Thor INA3221 G0 lookup draws 9.17 nJ vs 0.357 J cold pass.",
+            "weighted_chars": 216,
+            "raw_chars": 216,
+            "urls": [],
+            "in_reply_to_position": 1
+          },
+          {
+            "position": 3,
+            "role": "evidence_2",
+            "text": "2/ Spec ⊥ Impl context-isolated EARS specifications kill 512/512 (100.0%) semantic AST mutants. Unprompted SWE-sweep across 20 multi-file workspaces hits 100% precision/recall & 12/12 CoW repairs at 0 LLM tokens (vs ~4.7% token baseline).",
+            "weighted_chars": 238,
+            "raw_chars": 238,
+            "urls": [],
+            "in_reply_to_position": 2
+          },
+          {
+            "position": 4,
+            "role": "evidence_3",
+            "text": "3/ Lux (lux-gate, 5 pure-Rust crates, 185/185 tests) checks Claude Design, Stitch, v0, Cursor & Figma Make against W3C DTCG, Figma, Penpot, DESIGN.md & A2UI 1.0 in ~309 us/screen: 0/50 false blocks, 50/50 caught, 94.3% auto-fix.",
+            "weighted_chars": 228,
+            "raw_chars": 228,
+            "urls": [],
+            "in_reply_to_position": 3
+          },
+          {
+            "position": 5,
+            "role": "links_and_replication",
+            "text": "4/ Paper & signed [G0-G12] source sheet (Signed Provenance · Self-Checked · CC0-1.0):\nhttps://research.openie.dev/papers/universal-coding-basis/\nhttps://research.openie.dev/sourcesheets/universal-coding-basis/",
+            "weighted_chars": 209,
+            "raw_chars": 209,
+            "urls": [
+              "https://research.openie.dev/papers/universal-coding-basis/",
+              "https://research.openie.dev/sourcesheets/universal-coding-basis/"
+            ],
+            "in_reply_to_position": 4
+          }
+        ]
+      },
+      "tiktok": {
+        "bundle_uri": "/syndication/tiktok/universal-coding-basis.json",
+        "video_uri": "/media/tv/tiktok/universal-coding-basis-tiktok.mp4",
+        "poster_uri": "/media/tv/tiktok/universal-coding-basis-tiktok.jpg",
+        "vtt_uri": "/media/tv/tiktok/universal-coding-basis-tiktok.vtt",
+        "fallback_video_uri": "/media/tv/films/universal-coding-basis-15s.mp4",
+        "pull_url": "https://research.openie.dev/media/tv/tiktok/universal-coding-basis-tiktok.mp4",
+        "caption_utf16_chars": 1238,
+        "caption": "Universal Coding Basis (N64 & Lux) - 64-Bit N64 Basis (240/240 Omni · 512/512 Mutants) · ~309 µs/Screen Lux Gate\n\n1) Sixty-four orthogonal computer-science building blocks pack into one sixty-four-bit mask and a ten-thousand-two-hundred-forty-bit hologram, spanned completely by twenty-four canonical software molecules across forty-eight languages.\n2) Lossless coalgebraic compilation hits two hundred forty of two hundred forty bit-exact runs, kills all five hundred twelve isolated code mutants, and repairs twelve workspace bugs using zero model tokens.\n3) The neutral Lux design gate checks generated user interfaces against open design tokens and accessibility rules in roughly three hundred nine microseconds per screen, catching all fifty defective screens automatically.\n\nEnergy (Board Shunt & Sub-ms CPU Gate): Signed Provenance · Self-Checked (ucb-form v0.9.0 & lux-gate). Jetson Thor INA3221 9.17 nJ G0 lookup vs 0.357 J cold RepoFormJepa (measured_j) stays strictly separate from ~309 µs/screen CPU checks.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai · Source sheet: https://research.openie.dev/sourcesheets/universal-coding-basis/",
+        "api_v2_init_payload": {
+          "post_info": {
+            "title": "Universal Coding Basis (N64 & Lux) - 64-Bit N64 Basis (240/240 Omni · 512/512 Mutants) · ~309 µs/Screen Lux Gate\n\n1) Sixty-four orthogonal computer-science building blocks pack into one sixty-four-bit mask and a ten-thousand-two-hundred-forty-bit hologram, spanned completely by twenty-four canonical software molecules across forty-eight languages.\n2) Lossless coalgebraic compilation hits two hundred forty of two hundred forty bit-exact runs, kills all five hundred twelve isolated code mutants, and repairs twelve workspace bugs using zero model tokens.\n3) The neutral Lux design gate checks generated user interfaces against open design tokens and accessibility rules in roughly three hundred nine microseconds per screen, catching all fifty defective screens automatically.\n\nEnergy (Board Shunt & Sub-ms CPU Gate): Signed Provenance · Self-Checked (ucb-form v0.9.0 & lux-gate). Jetson Thor INA3221 9.17 nJ G0 lookup vs 0.357 J cold RepoFormJepa (measured_j) stays strictly separate from ~309 µs/screen CPU checks.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai · Source sheet: https://research.openie.dev/sourcesheets/universal-coding-basis/",
+            "privacy_level": "PUBLIC_TO_EVERYONE",
+            "disable_duet": false,
+            "disable_comment": false,
+            "disable_stitch": false,
+            "video_cover_timestamp_ms": 1500,
+            "is_aigc": true
+          },
+          "source_info": {
+            "source": "PULL_FROM_URL",
+            "video_url": "https://research.openie.dev/media/tv/tiktok/universal-coding-basis-tiktok.mp4"
+          }
+        },
+        "privacy_level": "PUBLIC_TO_EVERYONE",
+        "is_aigc": true,
+        "content_blake3": "76736d8169d3f160f6539d4b12ae8c46e3a881cb145e7ae081f53dd841078da1"
+      },
+      "syndication_channels": [
+        {
+          "ecosystem": "x-medium-bridge",
+          "direction": "bidirectional",
+          "protocol": "oauth1a-v2+medium-v1-rss",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "tiktok",
+          "direction": "outbound",
+          "protocol": "tiktok-content-posting-v2",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "blog-openie-dev",
+          "direction": "outbound",
+          "protocol": "yaml-manifest-v1",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "internet-archive",
+          "direction": "outbound",
+          "protocol": "ias3-rest",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "mastodon",
+          "direction": "bidirectional",
+          "protocol": "activitypub-rest-v1",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "bluesky",
+          "direction": "outbound",
+          "protocol": "atproto-xrpc",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "commons-agent-bus",
+          "direction": "bidirectional",
+          "protocol": "mcp+a2a+webmcp",
+          "status": "live"
+        }
+      ],
+      "source_sheet_url": "/sourcesheets/universal-coding-basis/"
+    },
+    {
+      "id": "residual-fabric-utilization",
+      "short_title": "Residual Fabric Utilization & Break-Even",
+      "title": "After the Language-to-Machine Mapping Closes: Residual Fabric Utilization, Gear-Leakage Accounting, and Workload Break-Even Falsifiers",
+      "category": "Foundations & Thermodynamics",
+      "narrator_name": "George",
+      "headline_metric": "Kepler vs Tycho · R1–R5 Fabric Axes · 0/96 G3 Escape · 60–80% G0/G1 Falsifier",
+      "plain_bullets": [
+        "Scaling model parameters builds denser Tycho observation tables, whereas seeking Kepler's ellipse maps two hundred seventy measured grammars onto known low-entropy machine instructions without re-deriving loops statistically.",
+        "Once surface language-to-machine semantics close, five non-linguistic fabric problems remain genuinely open: parallel scheduling, shared-memory hazard freedom, cache-hierarchy dataflow, nanosecond clock synchronization, and novel algorithm topologies.",
+        "The six-gear cascade keeps G0 through G2 leak-free, restricts G3 FormJEPA strictly to zero-authority search steering with zero of ninety-six false admissions, and tests real-workload break-even M-star."
+      ],
+      "primary_claim": "Distinguishes corpus-table scaling (Tycho) from canonical functional-form discovery (Kepler) once programming languages are recognized as contingent doors into bounded low-entropy ISAs (x86_64, ARM64, RISC-V, Wasm), enumerates the five non-linguistic Residual Fabric Utilization axes (R1–R5: 67x SRAM butterfly scheduling, rwMapCount=0 across 24 seL4 gates, 31.74x WLIQKV01 KV decode dataflow, 40 ns Horizon H63 PTP servo, and novel topologies) mapped onto the 6-Gear cascade (G0–G2 zero-leakage spine, G3 FormJEPA search steer with 0/96 false admissions), and registers falsifiers RFU-F1..RFU-F5 including 60–80% G0/G1 maintenance coverage and break-even horizon M*.",
+      "provenance_status": "Signed Provenance · Self-Checked",
+      "verification_url": "https://blog.openie.dev/verification/",
+      "glossary_url": "https://blog.openie.dev/glossary/",
+      "artifact_status": "Registered Falsifiers RFU-F1..RFU-F5 + 270/270 Grammar Ladder + R1–R5 Hardware Fabric Receipts + 6-Gear Leakage Ledger",
+      "license_note": "Paper & summaries CC0-1.0; Rust crates, verifiers, and schemas Apache-2.0; self-checked, not externally peer-reviewed.",
+      "public_repo_url": "https://github.com/openIE-dev/openie-research-experiments",
+      "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments",
+      "epistemic_tags": [
+        "T",
+        "E",
+        "M"
+      ],
+      "canonical_id": "blake3:tv:dcb86b81c9a22cdfa5cbac81f33aa113ab102a246ae7305b5856a78ec9fe101f",
+      "paper_url": "https://research.openie.dev/papers/residual-fabric-utilization/",
+      "pdf_url": "https://research.openie.dev/pdfs/residual-fabric-utilization.pdf",
+      "poster_url": "/media/tv/posters/residual-fabric-utilization-poster.jpg",
+      "tv_url": "/tv/?study=residual-fabric-utilization",
+      "energy_tier": "Board Shunt & Break-Even Ledger",
+      "energy_disclosure": "Signed Provenance · Self-Checked (RFU-F1..RFU-F5). Separates Thor INA3221 9.17 nJ G0 lookup vs 0.357 J cold pass (measured_j), QCM6490 31.74x KV decode (reported_j), and M* break-even math.",
+      "energy_cost_j": {
+        "evidence_class": "measured_j",
+        "board_metered": true,
+        "disclosure": "Signed Provenance · Self-Checked (RFU-F1..RFU-F5). Separates Thor INA3221 9.17 nJ G0 lookup vs 0.357 J cold pass (measured_j), QCM6490 31.74x KV decode (reported_j), and M* break-even math."
+      },
+      "short_vertical_9x16": {
+        "video_uri": "/media/tv/tiktok/residual-fabric-utilization-tiktok.mp4",
+        "poster_uri": "/media/tv/tiktok/residual-fabric-utilization-tiktok.jpg",
+        "vtt_uri": "/media/tv/tiktok/residual-fabric-utilization-tiktok.vtt",
+        "resolution": "1080x1920",
+        "fps": 60,
+        "duration_s": 42.1,
+        "safe_zone_verified": true,
+        "sha256": "4db01c8b892efde4ad1931e21c076ead5f1496cfa143cda76790a08d62a06acc"
+      },
+      "medium": {
+        "markdown_uri": "/syndication/medium/residual-fabric-utilization.md",
+        "blog_manifest_uri": "/syndication/blog-manifests/residual-fabric-utilization.yaml",
+        "canonical_blog_url": "https://blog.openie.dev/posts/residual-fabric-utilization/",
+        "subtitle": "Why scaling corpus tables (Tycho) differs from seeking canonical forms (Kepler), why token-loop AI coding is a category error on known ISAs, and where G3/G4 earn their cost across R1–R5.",
+        "tags": [
+          "computer-science",
+          "software-engineering",
+          "compilers",
+          "computer-architecture",
+          "energy-efficiency"
+        ],
+        "publish_status": "draft"
+      },
+      "x_thread": {
+        "bundle_uri": "/syndication/x/residual-fabric-utilization.json",
+        "post_count": 5,
+        "max_weighted_chars": 248,
+        "zero_urls_in_post_1": true,
+        "posts": [
+          {
+            "position": 1,
+            "role": "hook_video_card",
+            "text": "After the Language-to-Machine Mapping Closes: Residual Fabric Utilization [T/E/M]\n\nNot building a bigger Tycho corpus table — seeking Kepler's ellipse across 270/270 measured grammars while mapping where G3/G4 actually earn their joules.",
+            "weighted_chars": 237,
+            "raw_chars": 237,
+            "urls": [],
+            "in_reply_to_position": null,
+            "media": {
+              "video_uri": "/media/tv/tiktok/residual-fabric-utilization-tiktok.mp4",
+              "fallback_video_uri": "/media/tv/films/residual-fabric-utilization-15s.mp4",
+              "poster_uri": "/media/tv/tiktok/residual-fabric-utilization-tiktok.jpg",
+              "vtt_uri": "/media/tv/tiktok/residual-fabric-utilization-tiktok.vtt",
+              "aspect_ratio": "9:16",
+              "resolution": "1080x1920",
+              "fps": 60
+            }
+          },
+          {
+            "position": 2,
+            "role": "evidence_1",
+            "text": "1/ Category error: \"AI coding\" names the autoregressive token-loop interface. Every programming language lowers into a known, bounded, low-entropy ISA (x86_64, ARM64, RISC-V, Wasm); re-deriving loops statistically on every edit pays perpetual rent.",
+            "weighted_chars": 248,
+            "raw_chars": 248,
+            "urls": [],
+            "in_reply_to_position": 1
+          },
+          {
+            "position": 3,
+            "role": "evidence_2",
+            "text": "2/ Once construct-to-ISA semantics close, 5 non-linguistic fabric axes remain open (R1-R5): 67x SRAM butterfly schedules (R1), 24 read-only seL4 gates (R2), 31.74x KV decode dataflow (R3), 40 ns PTP servo (R4), and new topologies (R5).",
+            "weighted_chars": 235,
+            "raw_chars": 235,
+            "urls": [],
+            "in_reply_to_position": 2
+          },
+          {
+            "position": 4,
+            "role": "evidence_3",
+            "text": "3/ 6-Gear division: G0-G2 stay leak-free (9.17 nJ G0 lookup); G3 FormJEPA steers search with 0 judge authority & 0/96 false admissions; RFU-F1..RFU-F5 test corpus invariance, 60-80% G0/G1 maintenance coverage & break-even M*.",
+            "weighted_chars": 225,
+            "raw_chars": 225,
+            "urls": [],
+            "in_reply_to_position": 3
+          },
+          {
+            "position": 5,
+            "role": "links_and_replication",
+            "text": "4/ Paper & signed [G0-G12] source sheet (does not claim the ellipse is found for all software · CC0-1.0):\nhttps://research.openie.dev/papers/residual-fabric-utilization/\nhttps://research.openie.dev/sourcesheets/residual-fabric-utilization/",
+            "weighted_chars": 239,
+            "raw_chars": 239,
+            "urls": [
+              "https://research.openie.dev/papers/residual-fabric-utilization/",
+              "https://research.openie.dev/sourcesheets/residual-fabric-utilization/"
+            ],
+            "in_reply_to_position": 4
+          }
+        ]
+      },
+      "tiktok": {
+        "bundle_uri": "/syndication/tiktok/residual-fabric-utilization.json",
+        "video_uri": "/media/tv/tiktok/residual-fabric-utilization-tiktok.mp4",
+        "poster_uri": "/media/tv/tiktok/residual-fabric-utilization-tiktok.jpg",
+        "vtt_uri": "/media/tv/tiktok/residual-fabric-utilization-tiktok.vtt",
+        "fallback_video_uri": "/media/tv/films/residual-fabric-utilization-15s.mp4",
+        "pull_url": "https://research.openie.dev/media/tv/tiktok/residual-fabric-utilization-tiktok.mp4",
+        "caption_utf16_chars": 1260,
+        "caption": "Residual Fabric Utilization & Break-Even - Kepler vs Tycho · R1-R5 Fabric Axes · 0/96 G3 Escape · 60-80% G0/G1 Falsifier\n\n1) Scaling model parameters builds denser Tycho observation tables, whereas seeking Kepler's ellipse maps two hundred seventy measured grammars onto known low-entropy machine instructions without re-deriving loops statistically.\n2) Once surface language-to-machine semantics close, five non-linguistic fabric problems remain genuinely open: parallel scheduling, shared-memory hazard freedom, cache-hierarchy dataflow, nanosecond clock synchronization, and novel algorithm topologies.\n3) The six-gear cascade keeps G0 through G2 leak-free, restricts G3 FormJEPA strictly to zero-authority search steering with zero of ninety-six false admissions, and tests real-workload break-even M-star.\n\nEnergy (Board Shunt & Break-Even Ledger): Signed Provenance · Self-Checked (RFU-F1..RFU-F5). Separates Thor INA3221 9.17 nJ G0 lookup vs 0.357 J cold pass (measured_j), QCM6490 31.74x KV decode (reported_j), and M* break-even math.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #physics #thermodynamics #ai #computerscience · Source sheet: https://research.openie.dev/sourcesheets/residual-fabric-utilization/",
+        "api_v2_init_payload": {
+          "post_info": {
+            "title": "Residual Fabric Utilization & Break-Even - Kepler vs Tycho · R1-R5 Fabric Axes · 0/96 G3 Escape · 60-80% G0/G1 Falsifier\n\n1) Scaling model parameters builds denser Tycho observation tables, whereas seeking Kepler's ellipse maps two hundred seventy measured grammars onto known low-entropy machine instructions without re-deriving loops statistically.\n2) Once surface language-to-machine semantics close, five non-linguistic fabric problems remain genuinely open: parallel scheduling, shared-memory hazard freedom, cache-hierarchy dataflow, nanosecond clock synchronization, and novel algorithm topologies.\n3) The six-gear cascade keeps G0 through G2 leak-free, restricts G3 FormJEPA strictly to zero-authority search steering with zero of ninety-six false admissions, and tests real-workload break-even M-star.\n\nEnergy (Board Shunt & Break-Even Ledger): Signed Provenance · Self-Checked (RFU-F1..RFU-F5). Separates Thor INA3221 9.17 nJ G0 lookup vs 0.357 J cold pass (measured_j), QCM6490 31.74x KV decode (reported_j), and M* break-even math.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #physics #thermodynamics #ai #computerscience · Source sheet: https://research.openie.dev/sourcesheets/residual-fabric-utilization/",
+            "privacy_level": "PUBLIC_TO_EVERYONE",
+            "disable_duet": false,
+            "disable_comment": false,
+            "disable_stitch": false,
+            "video_cover_timestamp_ms": 1500,
+            "is_aigc": true
+          },
+          "source_info": {
+            "source": "PULL_FROM_URL",
+            "video_url": "https://research.openie.dev/media/tv/tiktok/residual-fabric-utilization-tiktok.mp4"
+          }
+        },
+        "privacy_level": "PUBLIC_TO_EVERYONE",
+        "is_aigc": true,
+        "content_blake3": "4f3b936c4a31999e8c98348183e06b78b09c45394b606d7b0583f8934409ab14"
+      },
+      "syndication_channels": [
+        {
+          "ecosystem": "x-medium-bridge",
+          "direction": "bidirectional",
+          "protocol": "oauth1a-v2+medium-v1-rss",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "tiktok",
+          "direction": "outbound",
+          "protocol": "tiktok-content-posting-v2",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "blog-openie-dev",
+          "direction": "outbound",
+          "protocol": "yaml-manifest-v1",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "internet-archive",
+          "direction": "outbound",
+          "protocol": "ias3-rest",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "mastodon",
+          "direction": "bidirectional",
+          "protocol": "activitypub-rest-v1",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "bluesky",
+          "direction": "outbound",
+          "protocol": "atproto-xrpc",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "commons-agent-bus",
+          "direction": "bidirectional",
+          "protocol": "mcp+a2a+webmcp",
+          "status": "live"
+        }
+      ],
+      "source_sheet_url": "/sourcesheets/residual-fabric-utilization/"
+    },
+    {
       "id": "liquid-silicon",
       "short_title": "Liquid Silicon: 4-Vendor GPU & Mill-Core",
       "title": "From Virtual Silicon to Liquid Silicon: Confluent Morphisms, Live Mill-Core Solidification, and Future-Present Causal Speculation",
       "category": "Hardware, Silicon & OS",
       "narrator_name": "Hakim",
-      "headline_metric": "46.29× 4-Vendor GPU Butterfly · 53.0× Mill-Core · 42.1× Thor INA238 Cut",
+      "headline_metric": "46.29× 4-Vendor GPU · 81,431 CMOS Cells · 31.74× KV Decode Cut · 42.1× Thor Shunt",
       "plain_bullets": [
         "Four rival graphics chips from Apple, AMD, NVIDIA, and Qualcomm run one fused on-chip memory kernel and seal the exact same cryptographic digest at up to 46.29 times higher speed.",
         "Repeated workload patterns solidify live into compact lookup mill cores that run 53.0 times faster on Apple M3 Ultra and cut Jetson Thor circuit-board shunt energy 42.1 times.",
         "Pre-staging four likely next branches commits matching arrivals in 3.45 to 4.61 microseconds while bare-metal hypervisor domains revoke unused memory to all zeros."
       ],
-      "primary_claim": "Demonstrates Liquid Silicon across four GPU/SoC vendors (Apple M3 Ultra Metal, AMD Radeon 8060S RADV Vulkan, NVIDIA Jetson Thor Blackwell Vulkan, and Qualcomm QCM6490 Adreno 643 Turnip Vulkan), sealing identical 256-bit BLAKE3 digest 75c803d6... across 32,768 i32 outputs in a fused on-chip SRAM T-MAC + 9-layer Pythagorean Givens-Butterfly megakernel (up to 46.29x GPU speedup), achieving 53.0x live Mill-Core solidification on M3 Ultra (reported_j) and 42.1x lower TI INA238 physical DC shunt energy on Jetson Thor (measured_j), 3.45-4.61 us Future-Present K=4 causal commit, and bit-exact bare-metal seL4 Microkit 2.1.0 + Arm Cortex-M55 parity (c8a89b2d...).",
+      "primary_claim": "Demonstrates Phase-6 Liquid Silicon across 7 bit-exact substrates (18 Ed25519-signed receipt bundles, 10 choice-free Liquid Silicon theorems within 148 six-kernel Lean 4.36.0 theorems): 4-vendor shared-SRAM GPU butterfly megakernel (up to 46.29x speedup, BLAKE3 75c803d6...), multiplier-free Verilog-2005 liquid_silicon_pe (512/512 cycle-accurate Icarus lanes, 81,431 Yosys CMOS cells, 2,011 DFFs), Qwen3-8B (12.26x) & Bonsai-1.7B (45.52x) solidification, disaggregated WLIQKV01 Qwen3-8B KV teleportation (M3 Ultra -> QCM6490 at 31.74x lower Decode joules, 22.4 mJ qcom_pmic, BLAKE3 3e59fcda...), and online Titans integer LoRA plasticity.",
       "provenance_status": "Signed Provenance · Self-Checked",
       "verification_url": "https://blog.openie.dev/verification/",
       "glossary_url": "https://blog.openie.dev/glossary/",
-      "artifact_status": "Signed 7-Bundle Hardware & 4-Vendor Quorum Receipts + Lean 4.36.0 Choice-Free Proofs + Bare-Metal seL4/M55 Firmware",
+      "artifact_status": "Phase-6 7-Substrate & 18 Ed25519-Signed Receipt Bundles + 81,431-Cell Yosys CMOS + WLIQKV01 KV Teleport + 10 Lean Theorems",
       "license_note": "Paper & summaries CC0-1.0; waios-liquid, WGSL kernels, and Lean 4.36.0 proofs Apache-2.0; self-checked, not peer-reviewed.",
       "public_repo_url": "https://github.com/openIE-dev/openie-research-experiments",
       "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments",
@@ -2858,17 +3258,17 @@
       "title": "Zero-Write Hardware-in-the-Loop Consensus Under seL4: Six-Engine QCM6490 Lockstep, Encrypted Dual-Ethos-U55 XIP, and Layer-2 Precision Time",
       "category": "Hardware, Silicon & OS",
       "narrator_name": "Samayra",
-      "headline_metric": "37-PD seL4 (12/12 Boots) · 6-Engine QCM6490 · Dual Ethos-U55 · 144 Theorems",
+      "headline_metric": "39-PD 3.70 MiB seL4 · QnnContext 2.69× · 40 ns Bidirectional PTP · 148 Theorems",
       "plain_bullets": [
         "Thirty-seven isolated protection domains and three virtual machines under seL4 pass 12 of 12 cold reboots with 22 zero-write passive gates and 128 microjoules conserved to the exact integer.",
         "On Qualcomm QCM6490, six distinct on-chip engines—ARM cores, Hexagon vector DSP, QNN neural containers, and Adreno GPU dot-product shaders—agree with zero-bit drift inside single-packet post-quantum-ready Ascon tunnels.",
         "On Alif Ensemble E7 silicon, three-epoch AES-128 flash key rotation feeds two Ethos-U55 neural cores simultaneously in 432 cycles with hardware IEEE 1588 nanosecond timestamps and 144 Lean 4.36 theorems."
       ],
-      "primary_claim": "Demonstrates Horizon H62 hardware-in-the-loop consensus under seL4 Microkit 2.1.0 across 37 protection domains + 3 Stage-2 VMs (3,831 CapDL objects, 22 zero-write passive MCS gates, 12/12 cold boots, 336/336 rounds, 128 uJ Cinder energy conserved): achieves 0-bit Stage-6 lockstep across 6 intra-SoC engines on Qualcomm QCM6490 (Cortex-A55, Cortex-A78, Hexagon v68 HVX, QNN v2.42 .dlc on CPU+HTP, and Adreno 643 SPIR-V 1.6 OpSUDotAccSat via +128 bias cancellation, 1.95-2.30 W PMIC) over 1,397 B 0-hop X25519 + NIST SP 800-232 Ascon-AEAD128 UDP; executes tri-epoch SE-RTSS OSPI0 AES-128 XIP key rotation + simultaneous dual Ethos-U55-256 || Ethos-U55-128 7-stage Vela inference (432 HE cycles, 0% CPU fallback) + IEEE 1588-2008 hardware PTP across 9 x 142 B Layer-2 frames on Alif Ensemble E7; backed by 103 choice-free Quad-Stack / 144 total Lean 4.36.0 theorems.",
+      "primary_claim": "Demonstrates Horizon H63 (@ 10060fb) zero-write HIL consensus under a GC-minimized 39-PD, 3-VM seL4 Microkit 2.1.0 hypervisor (3.70 MiB loader.img / 1,210 CapDL objects = 4.25x smaller, 24 passive MCS gates rwMapCount=0): 7 paths across 6 QCM6490 engines with zero-compile offline QnnContext .bin cache (466–506 us, 2.47–2.69x faster than .dlc) + direct signed Adreno OpSDotAccSat, Alif E7 quad-epoch AES-128 XIP across 26 dual-Ethos-U55 Vela ops + bidirectional IEEE 1588-2008 PTP hardware TX+RX servo (-24,960 ns -> 40 ns, 624x reduction), Slot O exact Q12/Q24 closure, and 107 Quad-Stack / 148 total Lean 4.36.0 theorems.",
       "provenance_status": "Signed Provenance · Self-Checked",
       "verification_url": "https://blog.openie.dev/verification/",
       "glossary_url": "https://blog.openie.dev/glossary/",
-      "artifact_status": "Horizon H62 HIL Receipts + 37-PD seL4 System + QCM6490/Alif-E7 Firmware + 144 Choice-Free Lean 4.36.0 Theorems",
+      "artifact_status": "Horizon H63 (@ 10060fb) 39-PD 3.70 MiB seL4 + 696/696 HIL Consensus Rounds + 40 ns Bidirectional PTP + 107/148 Lean Theorems",
       "license_note": "Paper & summaries CC0-1.0; seL4 PD crates, Vulkan/Vela kernels & Lean 4.36.0 proofs Apache-2.0; self-checked, not peer-reviewed.",
       "public_repo_url": "https://github.com/openIE-dev/openie-research-experiments",
       "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments",
@@ -10201,5 +10601,5 @@
     }
   ],
   "source_sheets_wired": true,
-  "catalog_blake3": "f8c28f4c6460c372ba755495d95bafa3541f9becd4394daafb8f340db8b1e1a6"
+  "catalog_blake3": "72a2815b7b2f6432d917e4719dc83d01e0fa65538b621e95e769c37428efc99f"
 }

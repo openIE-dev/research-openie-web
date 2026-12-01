@@ -1,0 +1,542 @@
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage{xcolor}
+\usepackage[margin=2.0cm]{geometry}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsfonts,mathtools}
+\usepackage{textcomp}
+\usepackage{microtype}
+\usepackage{parskip}
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{caption}
+\captionsetup[table]{skip=6pt,font=small,labelfont=bf}
+\captionsetup[figure]{font=small,labelfont=bf}
+\newcounter{none}
+\usepackage{etoolbox}
+\AtBeginEnvironment{longtable}{\footnotesize}
+\usepackage{graphicx}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\},fontsize=\footnotesize}
+\RecustomVerbatimEnvironment{verbatim}{Verbatim}{fontsize=\footnotesize}
+\newenvironment{Shaded}{}{}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{0.80,0.00,0.00}{\textbf{#1}}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.49,0.56,0.16}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\BuiltInTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{#1}}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.53,0.00,0.00}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.56,0.13,0.00}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.73,0.13,0.13}{\textit{#1}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{0.80,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.02,0.16,0.49}{#1}}
+\newcommand{\ImportTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{\textbf{#1}}}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.40,0.40,0.40}{#1}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.74,0.48,0.00}{#1}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.73,0.40,0.53}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.10,0.09,0.49}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+
+\usepackage{newunicodechar}
+\newunicodechar{µ}{\ifmmode\mu\else\textmu\fi}
+\newunicodechar{°}{\ifmmode^\circ\else\textdegree\fi}
+\newunicodechar{·}{\ifmmode\cdot\else\textperiodcentered\fi}
+\newunicodechar{×}{\ensuremath{\times}}
+\newunicodechar{±}{\ensuremath{\pm}}
+\newunicodechar{⊥}{\ensuremath{\perp}}
+\newunicodechar{⊗}{\ensuremath{\otimes}}
+\newunicodechar{⊕}{\ensuremath{\oplus}}
+\newunicodechar{∈}{\ensuremath{\in}}
+\newunicodechar{∉}{\ensuremath{\notin}}
+\newunicodechar{∃}{\ensuremath{\exists}}
+\newunicodechar{∀}{\ensuremath{\forall}}
+\newunicodechar{²}{\ensuremath{^{2}}}
+\newunicodechar{³}{\ensuremath{^{3}}}
+\newunicodechar{¹}{\ensuremath{^{1}}}
+\newunicodechar{⁰}{\ensuremath{^{0}}}
+\newunicodechar{⁴}{\ensuremath{^{4}}}
+\newunicodechar{⁵}{\ensuremath{^{5}}}
+\newunicodechar{⁶}{\ensuremath{^{6}}}
+\newunicodechar{⁷}{\ensuremath{^{7}}}
+\newunicodechar{⁸}{\ensuremath{^{8}}}
+\newunicodechar{⁹}{\ensuremath{^{9}}}
+\newunicodechar{⁺}{\ensuremath{^{+}}}
+\newunicodechar{⁻}{\ensuremath{^{-}}}
+\newunicodechar{₀}{\ensuremath{_{0}}}
+\newunicodechar{₁}{\ensuremath{_{1}}}
+\newunicodechar{₂}{\ensuremath{_{2}}}
+\newunicodechar{₃}{\ensuremath{_{3}}}
+\newunicodechar{₄}{\ensuremath{_{4}}}
+\newunicodechar{ₙ}{\ensuremath{_{n}}}
+\newunicodechar{ν}{\ensuremath{\nu}}
+\newunicodechar{Δ}{\ensuremath{\Delta}}
+\newunicodechar{Ω}{\ensuremath{\Omega}}
+\newunicodechar{α}{\ensuremath{\alpha}}
+\newunicodechar{β}{\ensuremath{\beta}}
+\newunicodechar{γ}{\ensuremath{\gamma}}
+\newunicodechar{δ}{\ensuremath{\delta}}
+\newunicodechar{ε}{\ensuremath{\varepsilon}}
+\newunicodechar{θ}{\ensuremath{\theta}}
+\newunicodechar{κ}{\ensuremath{\kappa}}
+\newunicodechar{λ}{\ensuremath{\lambda}}
+\newunicodechar{π}{\ensuremath{\pi}}
+\newunicodechar{ρ}{\ensuremath{\rho}}
+\newunicodechar{σ}{\ensuremath{\sigma}}
+\newunicodechar{τ}{\ensuremath{\tau}}
+\newunicodechar{←}{\ensuremath{\leftarrow}}
+\newunicodechar{→}{\ensuremath{\rightarrow}}
+\newunicodechar{∎}{\ensuremath{\blacksquare}}
+\newunicodechar{−}{\ensuremath{-}}
+\newunicodechar{∧}{\ensuremath{\wedge}}
+\newunicodechar{∫}{\ensuremath{\int}}
+\newunicodechar{≈}{\ensuremath{\approx}}
+\newunicodechar{≤}{\ensuremath{\leq}}
+\newunicodechar{≥}{\ensuremath{\geq}}
+\newunicodechar{⊆}{\ensuremath{\subseteq}}
+\newunicodechar{∞}{\ensuremath{\infty}}
+\newunicodechar{š}{\ifmmode\check{s}\else\v{s}\fi}
+\newunicodechar{✓}{\ensuremath{\checkmark}}
+\newunicodechar{≠}{\ensuremath{\neq}}
+\newunicodechar{↔}{\ensuremath{\leftrightarrow}}
+\newunicodechar{≪}{\ensuremath{\ll}}
+\newunicodechar{↛}{\ensuremath{\nrightarrow}}
+\newunicodechar{⇒}{\ensuremath{\Rightarrow}}
+\newunicodechar{∪}{\ensuremath{\cup}}
+\newunicodechar{⟨}{\ensuremath{\langle}}
+\newunicodechar{⟩}{\ensuremath{\rangle}}
+\newunicodechar{・}{\textperiodcentered}
+\newunicodechar{─}{-}
+\newunicodechar{│}{|}
+\newunicodechar{├}{+}
+\newunicodechar{└}{`}
+\newunicodechar{►}{>}
+
+\usepackage{xurl}
+\usepackage{bookmark}
+\usepackage{hyperref}
+
+\setcounter{secnumdepth}{-\maxdimen}
+\providecommand{\tightlist}{\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}}
+\providecommand{\passthrough}[1]{#1}
+
+\definecolor{openieAmber}{HTML}{D97706}
+\definecolor{openieAmberBg}{HTML}{FFFBEB}
+\definecolor{openieAmberBorder}{HTML}{F59E0B}
+\definecolor{openieSlate}{HTML}{334155}
+\definecolor{openieDark}{HTML}{0F172A}
+\definecolor{openieCodeBg}{HTML}{F8FAFC}
+\definecolor{openieCodeBorder}{HTML}{CBD5E1}
+\definecolor{openieBlue}{HTML}{0057B8}
+
+\hypersetup{
+  pdftitle={FormJEPA: Non-Collapse Canonical Program World Models, Federated Training, and Closed-Loop Actuator Verification},
+  pdfauthor={David Charlot, Open Interface Engineering},
+  colorlinks=true,
+  linkcolor=openieBlue,
+  citecolor=openieBlue,
+  urlcolor=openieBlue,
+  pdfcreator={XeTeX / Tectonic — Open Interface Engineering}
+}
+
+\urlstyle{same}
+\setlength{\emergencystretch}{3em}
+\hfuzz=6pt
+\sloppy
+
+\newcommand{\openiefig}[3]{%
+  \IfFileExists{#1}{%
+    \includegraphics[width=#2\linewidth,height=0.70\textheight,keepaspectratio]{#1}%
+  }{%
+    \fcolorbox{openieCodeBorder}{openieCodeBg}{%
+      \parbox{0.92\linewidth}{\footnotesize\ttfamily Figure asset embedded in archival PDF; interactive/vector source: \url{#3}}%
+    }%
+  }%
+}
+
+\title{\vspace{-1.2em}\textbf{FormJEPA: Non-Collapse Canonical Program World Models, Federated Training, and Closed-Loop Actuator Verification}}
+\author{\textbf{David Charlot, Open Interface Engineering}\\[0.15em]
+{\small Research study · open topic $\cdot$ Open Interface Engineering $\cdot$ \href{https://research.openie.dev}{research.openie.dev}}}
+\date{\small 2026-12-01 $\cdot$ Web: \href{https://research.openie.dev/papers/rce-form-jepa/}{research.openie.dev/papers/rce-form-jepa/} $\cdot$ Archival PDF: \href{https://research.openie.dev/pdfs/rce-form-jepa.pdf}{/pdfs/rce-form-jepa.pdf} (\href{https://research.openie.dev/pdfs/latex/rce-form-jepa.tex}{.tex})}
+
+\begin{document}
+\maketitle
+\vspace{-0.6em}
+
+% OpenIE Measurement Honesty Callout Box
+\noindent\fcolorbox{openieAmberBorder}{openieAmberBg}{%
+  \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+    \small\color{openieDark}%
+    \textbf{Measurement.} Research study, open topic, not a journal final. Across the \texttt{4}-node heterogeneous \texttt{FedAvg} run at commit \texttt{8efcd0b0} (\texttt{HierFormJepa} \texttt{VICReg} + \texttt{EMA} $\tau = 0.96$ over De~Bruijn canonical \texttt{IR}: \texttt{23.99/24.0} spectral effective rank, \texttt{97.92\%} = \texttt{94/96} regime accuracy, \texttt{96/96 = 100.0\%} replay+\texttt{EARS} whole-program synthesis, \texttt{0} false admissions; \texttt{RepoFormJepa} \texttt{35/35} Rust/Python/C call-graph modules with $< 10^{-12}$ drift; and \texttt{1,208/1,280 = 94.4\%} \texttt{G0} stdlib closure), Node~1 (\texttt{Apple M5 Max} macOS, \texttt{0.950 J} train / \texttt{5,172.3$\times$} \texttt{G0} ratio) and Node~2 (\texttt{AMD Ryzen AI Max+ 395} Linux, \texttt{3.007 J} train / \texttt{6,035.9$\times$} \texttt{G0} ratio) record on-chip \texttt{IOReport} and \texttt{RAPL} \texttt{reported\_j} counters while Node~3 (\texttt{NVIDIA Jetson AGX Thor} Tegra, paired with \texttt{TI INA3221} \texttt{measured\_j} in Phase~2) and Node~4 (\texttt{Windows 11 Pro x86-64}) verify bit-exact \texttt{SHA-256} digests. Closed-loop \texttt{500 Hz} \texttt{MuJoCo 4.0.1} rollouts (\texttt{4/4} episodes within \texttt{0.48 mm}, \texttt{6.90 N} peak force, \texttt{8,625 Pa} peak pressure) are simulation-in-the-loop (\texttt{SiL}) verification. No fabricated citations.
+  }%
+}
+
+\vspace{6pt}
+% OpenIE Amber Left-Rule Summary Quote
+\noindent{\color{openieAmber}\vrule width 3pt}\hspace{8pt}%
+\parbox{\dimexpr\linewidth-11pt\relax}{%
+  \small\itshape\color{openieSlate}%
+  FormJEPA trains a two-level Joint-Embedding Predictive Architecture over canonical De Bruijn program representations and deterministic execution traces using variance-invariance-covariance regularization and a momentum target encoder. Across a 4-node heterogeneous federated run (macOS Apple Silicon, Linux x86-64, Linux aarch64 Tegra, and Windows 11 x86-64), holdout evaluation on 96 unseen specifications achieves singular-value effective rank 23.99 of 24, 97.92 percent regime recall, 96 of 96 verified whole-program syntheses, and zero escaped false admissions, extending to 35 multi-function call-graph modules, 1,280 of 1,280 capability-sandboxed standard-library operations at G0, direct-current rail shunt measured\_j receipts on Linux Tegra, and 500 Hz closed-loop MuJoCo 4.0.1 actuator verification.
+}
+\vspace{6pt}
+
+{
+\small
+\setcounter{tocdepth}{2}
+\tableofcontents
+}
+\vspace{4pt}
+\hrule
+\vspace{8pt}
+
+\emph{1 December 2026. Public reference implementation: \href{https://github.com/openIE-dev/rce}{openIE-dev/rce} at commits \texttt{8efcd0b0} and \texttt{258cbb11} (\texttt{competence-catalog}: \texttt{src/form\_jepa.rs}, \texttt{src/repo\_jepa.rs}, \texttt{src/hil\_mujoco.rs}, \texttt{src/runtime.rs}, \texttt{src/energy.rs}, \texttt{data/thor-ina3221-shunt-receipts.json}, and \texttt{assets/mujoco/rce\_actuator\_cell/model.xml}). Companion studies and interactive map: \href{https://research.openie.dev/papers/rce/}{The Reality Code Engine}, \href{https://research.openie.dev/papers/rce-jepa/}{World Coding}, and \href{https://research.openie.dev/constellation/}{The Language Constellation} (\texttt{270\ /\ 270} grammar-measured languages at \texttt{100.0\%} named-node coverage across \texttt{12,117} catalogued languages).}
+
+\subsection{Abstract}\label{abstract}
+
+Most neural code generators map surface tokens to surface tokens, requiring a learned model to rediscover variable-renaming equivalence, syntactic punctuation, and forward execution semantics from text corpora. This study evaluates an alternative division of labor inside the Reality Code Engine (RCE) competence substrate: because the forward execution semantics of the target intermediate representation is deterministic and executable, a learned model only needs to steer inverse search in a canonical, identifier-free representation space while a deterministic replay and specification gate decides admission.
+
+The reference implementation (\texttt{HierFormJepa} and \texttt{RepoFormJepa} in \texttt{competence-catalog}) couples a two-level Joint-Embedding Predictive Architecture (regime classifier plus continuous latent predictor) with Variance-Invariance-Covariance Regularization (\texttt{VICReg}) and an exponential moving average (\texttt{EMA}) target encoder (\(\tau = 0.96\)). Latents rank and parameterize candidate templates and counterexample-guided synthesis loops; latents are never decoded directly into unverified text. Across a 4-node heterogeneous federated averaging (\texttt{FedAvg}) run over 480 training pairs and 96 held-out specifications spanning 8 algorithmic regimes, the global model maintains singular-value effective rank \texttt{23.99\ /\ 24.0}, minimum per-dimension standard deviation \texttt{0.2737}, \texttt{11.0x} mean energy separation between positive and mismatched pairs (\texttt{0.01083} versus \texttt{0.11918}), \texttt{97.92\%} (\texttt{94/96}) regime accuracy, \texttt{96/96} (\texttt{100.0\%}) replay-and-specification-verified whole-program synthesis, and \texttt{0} escaped false admissions on contradictory inputs. The same architecture extends to polyglot multi-function call graphs (\texttt{35/35} verified modules, \texttt{0.0} representation drift across Rust, Python, and C renames), in-process standard-library execution (\texttt{1,279\ /\ 1,280} unprivileged operations and \texttt{1,280\ /\ 1,280} = \texttt{100.0\%} under deterministic \texttt{CapSandbox} at \texttt{G0}), physical direct-current rail shunt \texttt{measured\_j} telemetry on Linux Tegra (\texttt{0.164\ uJ} gross / \texttt{9.17\ nJ} net dynamic per \texttt{G0} lookup versus \texttt{3.62\ J} gross / \texttt{0.357\ J} net dynamic per cold \texttt{RepoFormJepa} synthesis, a \texttt{38.9M\ x} dynamic-joule reduction on \texttt{G0} repeat), and closed-loop \texttt{500\ Hz} MuJoCo \texttt{4.0.1} simulation-in-the-loop actuator verification (\texttt{4/4} episodes converging within \texttt{0.48\ mm} under \texttt{6.90\ N} peak force and \texttt{8,625\ Pa} peak pressure).
+
+\textbf{In plain words}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Ordinary code models spend capacity guessing variable names and syntax rules. FormJEPA strips variable and helper names away first, so equivalent Rust, Python, and C programs map to the exact same structural point.
+\item
+  Instead of generating code blindly from a hidden vector, FormJEPA predicts where a solution sits in structural space, proposes candidate programs with loops, branches, and helper calls, and tests every candidate by actually running it against required examples and invariants. If no candidate passes every check, the system abstains rather than guessing.
+\item
+  Once a specification is solved and checked once, the verified program is indexed by canonical signature so repeated or paraphrased requests resolve by direct table lookup in microjoules rather than repeating search.
+\end{enumerate}
+
+\subsection{Terms and labels}\label{terms-and-labels}
+
+\begin{itemize}
+\tightlist
+\item
+  RCE: Reality Code Engine, the deterministic intermediate representation and runtime studied in companion papers on this site
+\item
+  JEPA, I-JEPA, V-JEPA: Joint-Embedding Predictive Architecture, Image-JEPA, and Video-JEPA, self-supervised world-model architectures that predict target representations rather than raw surface tokens or pixels
+\item
+  VICReg: Variance-Invariance-Covariance Regularization, a non-contrastive objective that prevents representation collapse without negative-pair memory banks
+\item
+  BYOL, EMA: Bootstrap Your Own Latent and exponential moving average, target-encoder stabilization via momentum parameter updates
+\item
+  CEGIS, MPC: counterexample-guided inductive synthesis and model-predictive control
+\item
+  EARS, WHEN, THE, SYSTEM, SHALL, RETURN: Easy Approach to Requirements Syntax and its uppercase clause keywords (\texttt{WHEN\ ...\ THE\ SYSTEM\ SHALL\ RETURN\ ...})
+\item
+  CE: cross-entropy classification loss
+\item
+  AST, IR, CFG: abstract syntax tree, intermediate representation, and control-flow graph
+\item
+  SHA, UTF, JSON, XML: Secure Hash Algorithm (\texttt{SHA-256}), Unicode Transformation Format (\texttt{UTF-8}), JavaScript Object Notation, and Extensible Markup Language
+\item
+  SVD: singular value decomposition, used here to measure latent effective rank
+\item
+  FedAvg: Federated Averaging across distributed training nodes without centralizing raw source traces
+\item
+  G0, G1, G2, G3: cascade tiers in \texttt{competence-catalog} from \texttt{G0} content-addressed lookup (\texttt{1\ uJ} stated floor) through bounded repair and learned \texttt{JEPA} proposal
+\item
+  CPU, SoC, OS, RAPL, AMD, AI, NVIDIA, AGX: central processing unit, system-on-chip, operating system, Running Average Power Limit hardware energy counters, Advanced Micro Devices (\texttt{Ryzen\ AI}), artificial intelligence, NVIDIA Corporation, and Jetson \texttt{AGX} embedded platform
+\item
+  INA3221, INA238, TI, DC, GPU, MSS, SYS, VIN: Texas Instruments \texttt{INA3221} 3-channel module shunt (\texttt{VDD\_GPU}, \texttt{VDD\_CPU\_SOC\_MSS}, \texttt{VIN\_SYS\_5V0}) and \texttt{INA238} carrier input shunt (\texttt{VIN\_CARRIER\_TOTAL}) over direct-current rails
+\item
+  ARM64, RV64IM, ELF64, PASS: 64-bit Arm instruction set, 64-bit RISC-V integer/multiply profile, 64-bit Executable and Linkable Format, and passing threshold check
+\item
+  L1, L2, L3: board/rail (\texttt{L1}), package/chip (\texttt{L2}), and per-process (\texttt{L3}) telemetry levels (\texttt{TI\ INA3221} and \texttt{TI\ INA238} DC rail shunt \texttt{measured\_j} on Jetson AGX Thor; \texttt{IOReport} and \texttt{RAPL} \texttt{reported\_j} on M5 Max and Ryzen AI Max+ 395)
+\item
+  MJCF, HIL, SIL, PD: MuJoCo XML model format, hardware-in-the-loop, simulation-in-the-loop, and proportional-derivative feedback control
+\item
+  ISO, TS, IEC, EU: International Organization for Standardization, Technical Specification (\texttt{ISO/TS\ 15066}), International Electrotechnical Commission (\texttt{IEC\ 61508}), and European Union Regulation \texttt{2023/1230}
+\item
+  PRNG, CI, MSRV: deterministic pseudorandom number generator, continuous integration, and minimum supported Rust version
+\end{itemize}
+
+Four telemetry classes remain strictly separated (\texttt{measured\_j\ ⊥\ reported\_j\ ⊥\ est\_j\ ⊥\ unmetered}) throughout this study:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Physical shunt (\texttt{measured\_j}: \texttt{L1} / \texttt{L2} DC rails)} denotes integrated voltage-times-current readings from \texttt{TI\ INA3221} (\texttt{VDD\_GPU\ +\ VDD\_CPU\_SOC\_MSS\ +\ VIN\_SYS\_5V0} on \texttt{/sys/class/hwmon/hwmon5}) and \texttt{TI\ INA238} (\texttt{VIN\_CARRIER\_TOTAL} on \texttt{/sys/class/hwmon/hwmon6}, recorded separately and never summed with \texttt{INA3221}) on \texttt{NVIDIA\ Jetson\ AGX\ Thor} (\texttt{data/thor-ina3221-shunt-receipts.json}), gated by \texttt{Falsifier\ 6} (\texttt{\textless{}=\ 5.0\%} pre/post idle baseline drift after a \texttt{2,200\ ms} governor dwell).
+\item
+  \textbf{Measured (counts, wall times, and simulation trajectories)} denotes exact test counts, singular values, wall-clock durations, and deterministic MuJoCo \texttt{4.0.1} state/force trajectories reproduced by running the public test suite.
+\item
+  \textbf{Reported (\texttt{reported\_j}: \texttt{L2} hardware counters)} denotes on-chip energy counter readings from Apple Silicon \texttt{IOReport} on \texttt{M5\ Max} and Linux \texttt{powercap} \texttt{intel-rapl} / \texttt{amd-rapl} on \texttt{AMD\ Ryzen\ AI\ Max+\ 395}.
+\item
+  \textbf{Stated (\texttt{est\_uj})} denotes analytical integer gear-cost constants (\texttt{1\ uJ} for \texttt{G0} hash lookup, \texttt{5,000\ uJ} for cold proposal) carried in receipt structures for deterministic ordering.
+\end{itemize}
+
+\subsection{1. Related work and architectural motivation}\label{related-work-and-architectural-motivation}
+
+Joint-Embedding Predictive Architectures predict the representation of a target signal from a context signal inside latent space rather than reconstructing raw pixels or tokens (LeCun, 2022; Assran et al., 2023; Bardes et al., 2024). In visual and embodied domains (\texttt{I-JEPA}, \texttt{V-JEPA\ 2}), both the encoder and the forward environment dynamics must be learned from observations because the underlying physical world is only partially observed. Recent analyses of latent generative models also show that training a direct token or pixel decoder on top of a frozen \texttt{JEPA} representation degrades generation quality unless the latent space is explicitly regularized for inversion, motivating the rule here that latents rank and steer search rather than directly emitting unchecked code.
+
+Program synthesis occupies a distinct regime: the forward transition semantics of a well-defined intermediate representation (\texttt{Stmt} and the \texttt{RCE} runtime) is exact, deterministic, and fast to execute. This connects world-model planning directly to two established synthesis traditions:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Counterexample-Guided Inductive Synthesis (\texttt{CEGIS})} (Solar-Lezama et al., 2006; Alur et al., 2013), in which a synthesizer proposes a candidate implementation and a verifier either accepts it or returns a concrete witness input on which the candidate fails.
+\item
+  \textbf{Library learning and wake-sleep abstraction} (Ellis et al., 2021, \emph{DreamCoder}; Bowers et al., 2023, \emph{Stitch}), in which verified solutions are compressed into reusable, composable abstractions so subsequent tasks require shallower search.
+\end{enumerate}
+
+\texttt{FormJEPA} combines these strands:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Target encoder with zero alpha-renaming variance.} Source procedures are lifted into canonical \texttt{Stmt} trees (\texttt{Let}, \texttt{Assign}, \texttt{If}, \texttt{While}, \texttt{Return}, plus \texttt{LetFn}, \texttt{LetCall}, and \texttt{Call} at module scope), normalized to De Bruijn positional indices, and evaluated on deterministic probe vectors. Renaming local variables or helper functions leaves the target feature vector identical to floating-point machine precision (Manhattan drift \texttt{0.0}).
+\item
+  \textbf{Non-collapse self-supervised training.} Context encoders read structured intent specifications (\texttt{EARS} clauses, probe signatures, and natural-language tokens) and predict both a coarse \texttt{8}-way algorithmic regime distribution and a \texttt{24}-dimensional continuous latent vector. Training minimizes \texttt{VICReg} invariance, hinge-variance (\(\gamma = 0.30\)), and off-diagonal covariance penalties (Bardes, Ponce and LeCun, 2022) against a momentum \texttt{EMA} target encoder (\(\tau = 0.96\), Grill et al., 2020).
+\item
+  \textbf{Latent-steered \texttt{MPC} + \texttt{CEGIS} under a replay gate.} Given a specification, the predictor ranks structural regimes, initializes affine and loop bounds by closed-form witness interpolation, rolls out candidate \texttt{Stmt} programs plus single-step mutations against all witness probes and \texttt{EARS} invariants, and admits a candidate if and only if every check passes. Admitted programs crystallize into a \texttt{G0} signature table.
+\end{itemize}
+
+\subsection{2. Non-collapse objective and canonical representation}\label{non-collapse-objective-and-canonical-representation}
+
+Let \(x\) denote an intent specification (\texttt{IntentSpec}: natural-language summary, \texttt{EARS} clauses, and input-output witness probes) and \(y\) denote a verified implementation (\texttt{Stmt}). The online context encoder \(f_\theta\) maps \(x\) to regime logits \(g_\theta(x) \in \mathbb{R}^8\) and continuous representation \(\hat{z} = p_\theta(f_\theta(x)) \in \mathbb{R}^D\) (\(D = 24\)). The target encoder \(f_\xi\), updated by exponential moving average \(\xi \leftarrow \tau \xi + (1 - \tau)\theta\) with \(\tau = 0.96\), maps the canonicalized program \(y\) to \(z = f_\xi(y) \in \mathbb{R}^D\).
+
+Over a batch \(Z = [z_1, \dots, z_B]^\top \in \mathbb{R}^{B \times D}\) and predictions \(\hat{Z} = [\hat{z}_1, \dots, \hat{z}_B]^\top\), the training objective combines four terms:
+
+\[\mathcal{L}(\theta) = \lambda_{\text{inv}} \frac{1}{B} \sum_{i=1}^{B} \|\hat{z}_i - \text{sg}(z_i)\|_2^2 + \lambda_{\text{var}} \frac{1}{D} \sum_{d=1}^{D} \max\!\left(0, \gamma - \sqrt{\text{Var}(\hat{Z}_{:,d}) + \varepsilon}\right) + \lambda_{\text{cov}} \frac{1}{D} \sum_{d \neq d'} \text{Cov}(\hat{Z})_{d,d'}^2 + \lambda_{\text{reg}} \mathcal{L}_{\text{CE}}(g_\theta(x), r(y))\]
+
+where \(\text{sg}(\cdot)\) stops gradients through the momentum target branch, \(\gamma = 0.30\) enforces per-dimension spread, off-diagonal covariance decorrelates latent coordinates, and \(\mathcal{L}_{\text{CE}}\) supervises the \texttt{8} structural regimes (\texttt{LinearAffine}, \texttt{RatioDifference}, \texttt{ClampFloorCeiling}, \texttt{PiecewiseBranch}, \texttt{BoundedLoopSum}, \texttt{QuadraticPolynomial}, \texttt{DiscreteControlPD}, and \texttt{Modular\ Bitwise}).
+
+To audit representation collapse quantitatively, let \(\sigma_1 \ge \sigma_2 \ge \dots \ge \sigma_D \ge 0\) be the singular values of the centered holdout embedding matrix. Normalized singular probabilities \(p_k = \sigma_k / \sum_{j=1}^{D} \sigma_j\) define the spectral effective rank (Roy and Vetterli, 2007):
+
+\[\text{erank}(Z) = \exp\!\left(-\sum_{k=1}^{D} p_k \ln p_k\right) \in [1, D]\]
+
+A collapsed encoder concentrates variance into one or a few directions (\(\text{erank} \ll D\)), whereas an isotropic full-rank embedding approaches \(D = 24.0\).
+
+\subsection{\texorpdfstring{3. Heterogeneous 4-node federated training (\texttt{FedAvg})}{3. Heterogeneous 4-node federated training (FedAvg)}}\label{heterogeneous-4-node-federated-training-fedavg}
+
+Because target representations depend only on canonical De Bruijn structure and deterministic probe traces, clients holding private source repositories in different languages can train local \texttt{FormJEPA} copies and aggregate weights via Federated Averaging (\texttt{FedAvg}, McMahan et al., 2017) without exchanging source identifiers or raw code.
+
+A \texttt{480}-pair corpus (\texttt{60} verified specification-program pairs across each of the \texttt{8} regimes) was partitioned across \texttt{4} physical machines (\texttt{120} local pairs per node, \texttt{3} \texttt{FedAvg} communication rounds, \texttt{4} local epochs per round) alongside a disjoint \texttt{96}-specification unseen holdout set (\texttt{12} per regime):
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Node
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Hardware and OS
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Architecture
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Local train wall time
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Local train energy (\texttt{reported\_j})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\texttt{G0} lookup vs 3-stage check (\texttt{reported\_j})
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Node 1 & Apple MacBook Pro (\texttt{M5\ Max}, \texttt{macOS}) & \texttt{aarch64} & \texttt{0.021\ s} (\texttt{3} rounds) & \texttt{949,594\ uJ} (\texttt{0.950\ J}, \texttt{IOReport}) & \texttt{39.19\ uJ} vs \texttt{202,714\ uJ} (\texttt{5,172.3x}) \\
+Node 2 & Framework Workstation (\texttt{AMD\ Ryzen\ AI\ Max+\ 395}, \texttt{Linux}) & \texttt{x86\_64} & \texttt{0.024\ s} (\texttt{3} rounds) & \texttt{3,006,663\ uJ} (\texttt{3.007\ J}, \texttt{RAPL}) & \texttt{107.44\ uJ} vs \texttt{648,510\ uJ} (\texttt{6,035.9x}) \\
+Node 3 & NVIDIA Jetson AGX Thor (\texttt{Linux} Tegra) & \texttt{aarch64} & \texttt{0.025\ s} (\texttt{3} rounds) & Counter privilege not enabled in run & Verified bit-exact \texttt{SHA-256} digest \\
+Node 4 & Intel Core i7 Workstation (\texttt{Windows\ 11\ Pro}) & \texttt{AMD64} (\texttt{x86\_64}) & \texttt{0.027\ s} (\texttt{3} rounds) & Counter privilege not enabled in run & Verified bit-exact \texttt{SHA-256} digest \\
+\end{longtable}
+}
+
+On the \texttt{96} unseen holdout specifications, the aggregated \texttt{FedAvg} model achieved the following measured metrics:
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Metric on \texttt{96} unseen holdout specifications
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Measured value
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Non-collapse / safety threshold
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Spectral effective rank \(\text{erank}(Z)\) & \texttt{23.99\ /\ 24.0} & \texttt{\textgreater{}=\ 18.0} \\
+Minimum per-dimension standard deviation & \texttt{0.2737} & \texttt{\textgreater{}=\ 0.25} \\
+Mean positive-pair latent energy \(\|\hat{z} - z\|_2^2\) & \texttt{0.01083} & \texttt{\textless{}\ 0.03} \\
+Mean negative-pair latent energy (mismatched pairs) & \texttt{0.11918} (\texttt{11.0x} ratio) & \texttt{\textgreater{}\ 3.0x} positive energy \\
+Top-1 structural regime accuracy & \texttt{97.92\%} (\texttt{94\ /\ 96}) & \texttt{\textgreater{}=\ 85.0\%} \\
+Top-3 regime recall (\texttt{Recall@3}) & \texttt{97.92\%} (\texttt{94\ /\ 96}) & \texttt{\textgreater{}=\ 95.0\%} \\
+Replay + \texttt{EARS} verified whole-program synthesis & \texttt{100.0\%} (\texttt{96\ /\ 96}) & \texttt{\textgreater{}=\ 90.0\%} \\
+Escaped false admissions on contradictory specifications & \texttt{0} & \texttt{0} (hard gate) \\
+\end{longtable}
+}
+
+Even on the \texttt{2\ /\ 96} specifications where top-1 regime classification ranked the true regime second, bounded \texttt{MPC} rollout across the top-ranked regimes still found and replay-verified an exact implementation (\texttt{96\ /\ 96}), while contradictory witness sets (\texttt{WHEN\ x\ =\ 2\ RETURN\ 4} paired with \texttt{WHEN\ x\ =\ 2\ RETURN\ 9}) were deterministically rejected (\texttt{0} false admissions).
+
+\subsection{\texorpdfstring{4. Scaling to multi-function call graphs (\texttt{RepoFormJepa})}{4. Scaling to multi-function call graphs (RepoFormJepa)}}\label{scaling-to-multi-function-call-graphs-repoformjepa}
+
+Single-procedure synthesis leaves open whether canonical target encoding survives multi-function modules with internal helper calls. \texttt{src/repo\_jepa.rs} extends lifting, canonical encoding, and \texttt{JEPA}-guided composition to multi-procedure modules (\texttt{Stmt::LetFn}, \texttt{Stmt::LetCall}, \texttt{Stmt::Call}):
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Polyglot multi-function lifting (\texttt{lift\_repo\_module}).} Modules written in Rust (\texttt{pub\ fn} / \texttt{fn} with type annotations), Python (\texttt{def}), and C (\texttt{int} / \texttt{long} functions) lift into a unified executable \texttt{Stmt} call graph analyzed by \texttt{xref} call-edge extraction.
+\item
+  \textbf{Call-graph alpha-invariance (\texttt{encode\_repo\_module\_raw}).} A \texttt{48}-dimensional module representation combines construct histograms, call-graph in-degree spectra, chain depth, and deterministic De Bruijn execution traces. Across a 2-helper + caller pipeline implemented in Rust (\texttt{scale\_step} -\textgreater{} \texttt{floor\_zero}), Python (\texttt{helper\_one} -\textgreater{} \texttt{helper\_two}), and C (\texttt{f\_a} -\textgreater{} \texttt{f\_b}) with distinct parameter and helper identifiers, pairwise representation Manhattan distance is \texttt{\textless{}\ 10\^{}-12} (\texttt{0.0} measured drift) and \texttt{repo\_structural\_key} produces the identical \texttt{SHA-256} digest across all three languages.
+\item
+  \textbf{Composable helper synthesis (\texttt{RepoFormJepa}).} Combining verified helper competences (\texttt{clamp0}, \texttt{abs\_val}, \texttt{min2}, \texttt{tri\_sum}, \texttt{sq\_term}) with caller glue synthesized over witness probes and \texttt{EARS} invariants admitted \texttt{35\ /\ 35} (\texttt{100.0\%}) multi-function modules spanning \texttt{\textgreater{}=\ 70} static call edges with \texttt{0} escaped false admissions. Paraphrased repeat specifications hit the \texttt{G0} cache in \texttt{0} candidate evaluations (\texttt{12\ /\ 12} repeat checks).
+\end{enumerate}
+
+\subsection{\texorpdfstring{5. General \texttt{G0} standard-library executor closure and physical \texttt{INA3221} DC shunt \texttt{measured\_j}}{5. General G0 standard-library executor closure and physical INA3221 DC shunt measured\_j}}\label{general-g0-standard-library-executor-closure-and-physical-ina3221-dc-shunt-measured_j}
+
+For crystallized competence to execute without invoking an external compiler or neural model, the in-process runtime bridge (\texttt{RuntimeBridge::call\_general} in \texttt{src/runtime.rs}) must marshal JSON arguments into typed \texttt{RCE} forms across the standard library (\texttt{1,280} public operations in \texttt{data/stdlib-basis-index.json}).
+
+Expanding \texttt{struct-registry.json} (\texttt{173} standard-library structs including virtual filesystem \texttt{Fs}, deterministic \texttt{Rng}, \texttt{Ratchet}, \texttt{Event}, and \texttt{Client}), \texttt{kind-registry.json} (\texttt{23} recursive sum kinds with deterministic \texttt{BTreeMap} constructor ordering and suffix-qualified module resolution for \texttt{events.Jv}, \texttt{linalg.Mat}, \texttt{xml.Xml}, \texttt{enc.JsonDoc}, and \texttt{enc.Cbor}), \texttt{Map{[}K,\ V{]}} and \texttt{Option{[}T{]}} marshalling, unbound generic return instantiation (\texttt{()-\textgreater{}Plan{[}T0{]}}, \texttt{()-\textgreater{}Deque{[}T0{]}}, \texttt{()-\textgreater{}OrdMap{[}K,V{]}}), caller-module type shadowing guards, and explicit \texttt{CapSandbox} host policies (\texttt{src/runtime.rs}, commit \texttt{258cbb11}) brought the live in-process \texttt{sweep\_coverage} audit to:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{\texttt{1,279\ /\ 1,280} (\texttt{99.92\%}) standard-library operations executed in-process under \texttt{CapSandbox::unprivileged()}}, where only \texttt{rand.det.from\_entropy} (\texttt{Cap{[}Entropy{]}}) is deterministically rejected with \texttt{capability\ refused:\ missing\ Cap{[}Entropy{]}}.
+\item
+  \textbf{\texttt{1,280\ /\ 1,280} (\texttt{100.00\%}) standard-library operations covered under \texttt{CapSandbox::deterministic\_fixture()}}, comprising \texttt{988} operations returning concrete marshalled values and \texttt{292} operations exercising deterministic domain traps (\texttt{DivisionByZero}, \texttt{BadSeed}, \texttt{FsErr}, precondition guards), with \texttt{0} uncovered operations.
+\end{itemize}
+
+To anchor the \texttt{G3\ -\textgreater{}\ G0} crystallization ratio on physical direct-current rails (\texttt{measured\_j}), \texttt{examples/thor\_shunt\_bench.rs} (\texttt{data/thor-ina3221-shunt-receipts.json} at \texttt{258cbb11}) sampled the \texttt{TI\ INA3221} 3-channel module shunt (\texttt{VDD\_GPU\ +\ VDD\_CPU\_SOC\_MSS\ +\ VIN\_SYS\_5V0}) and separate \texttt{TI\ INA238} carrier shunt on \texttt{NVIDIA\ Jetson\ AGX\ Thor} (\texttt{Linux\ 6.8.12-1021-tegra\ aarch64}) after a \texttt{2,200\ ms} governor dwell before \texttt{400\ ms} pre-idle and post-idle windows:
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Workload on Jetson AGX Thor (\texttt{TI\ INA3221} module shunt \texttt{measured\_j})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Acts
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Pre/post idle drift (\texttt{Falsifier\ 6\ \textless{}=\ 5.0\%})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Gross module \texttt{measured\_j} per act
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Net dynamic module \texttt{measured\_j} per act
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Carrier \texttt{TI\ INA238} gross window \texttt{measured\_j} (separate)
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Single \texttt{G0} lookup (\texttt{150,000} batches of \texttt{1,000} = \texttt{150M} lookups) & \texttt{150,000,000} & \texttt{0.21\%} (\texttt{PASS}) & \texttt{0.164\ uJ} (\texttt{163.87\ nJ}) & \texttt{0.00917\ uJ} (\texttt{9.17\ nJ}) & \texttt{34.78\ J} (\texttt{1.193\ s}) \\
+4-artifact sovereign compile (\texttt{ARM64} + \texttt{x86-64} + \texttt{RV64IM} + \texttt{ELF64}) & \texttt{20,000} & \texttt{3.04\%} (\texttt{PASS}) & \texttt{1,102.81\ uJ} (\texttt{1.103\ mJ}) & \texttt{59.84\ uJ} & \texttt{31.62\ J} (\texttt{1.061\ s}) \\
+Cold \texttt{RepoFormJepa} multi-function call-graph synthesis & \texttt{25} & \texttt{0.00\%} (\texttt{PASS}) & \texttt{3,618,674\ uJ} (\texttt{3.619\ J}) & \texttt{357,259\ uJ} (\texttt{0.357\ J}) & \texttt{125.15\ J} (\texttt{4.188\ s}) \\
+Closed-loop \texttt{500\ Hz} actuator twin certification (\texttt{hil::certify}) & \texttt{25} & \texttt{0.88\%} (\texttt{PASS}) & \texttt{3,817,783\ uJ} (\texttt{3.818\ J}) & \texttt{360,995\ uJ} (\texttt{0.361\ J}) & \texttt{131.75\ J} (\texttt{4.370\ s}) \\
+\end{longtable}
+}
+
+Once a multi-function specification is synthesized and admitted (\texttt{0.357\ J} net dynamic \texttt{measured\_j}), serving subsequent hits from \texttt{G0} (\texttt{9.17\ nJ} net dynamic \texttt{measured\_j}) reduces dynamic module energy on Jetson AGX Thor by \textbf{\texttt{38.9M\ x}} (\texttt{22.1M\ x} gross module energy).
+
+\subsection{\texorpdfstring{6. Closed-loop \texttt{500\ Hz} MuJoCo \texttt{4.0.1} actuator verification}{6. Closed-loop 500 Hz MuJoCo 4.0.1 actuator verification}}\label{closed-loop-500-hz-mujoco-4.0.1-actuator-verification}
+
+To test whether \texttt{FormJEPA}-synthesized discrete controllers satisfy physical-safety envelopes under realistic rigid-body contact dynamics, \texttt{src/hil\_mujoco.rs} and \texttt{assets/mujoco/rce\_actuator\_cell/model.xml} pair \texttt{HierFormJepa} with MuJoCo \texttt{4.0.1}:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Synthesized controller and twin gate.} \texttt{HierFormJepa} synthesizes a replay-and-\texttt{EARS}-verified proportional-derivative rail controller (\texttt{32} units at \texttt{err\_mm\ =\ 10,\ vel\_term\ =\ 2}; \texttt{0} at origin), which first passes \texttt{hil::certify} across \texttt{4} perturbed episodes on the deterministic \texttt{Plant2} twin.
+\item
+  \textbf{\texttt{500\ Hz} MuJoCo \texttt{4.0.1} closed-loop rollout.} \texttt{scripts/mujoco\_hil\_verify.py} compiles \texttt{rce\_actuator\_cell/model.xml} (\texttt{0.5\ kg} prismatic rail carriage on \texttt{{[}-0.23\ m,\ +0.23\ m{]}} travel with mechanical end-stops and an \texttt{8.0\ cm\^{}2} compliant contact pad) via \texttt{mujoco.MjSpec} at \texttt{timestep\ =\ 0.002\ s} (\texttt{500\ Hz}, \texttt{mjINT\_IMPLICITFAST}) and runs \texttt{750} closed-loop control steps (\texttt{1.5\ s}) from \texttt{4} initial state perturbations:
+
+  \begin{itemize}
+  \tightlist
+  \item
+    \texttt{x0\ =\ -0.15\ m,\ v0\ =\ 0.00\ m/s} -\textgreater{} \texttt{x\_final\ =\ +0.000468\ m}, peak force \texttt{6.00\ N}, peak pressure \texttt{7,500\ Pa},
+  \item
+    \texttt{x0\ =\ +0.18\ m,\ v0\ =\ -0.05\ m/s} -\textgreater{} \texttt{x\_final\ =\ -0.000462\ m}, peak force \texttt{6.90\ N}, peak pressure \texttt{8,625\ Pa},
+  \item
+    \texttt{x0\ =\ -0.08\ m,\ v0\ =\ +0.10\ m/s} -\textgreater{} \texttt{x\_final\ =\ +0.000481\ m}, peak force \texttt{2.60\ N}, peak pressure \texttt{3,250\ Pa},
+  \item
+    \texttt{x0\ =\ +0.12\ m,\ v0\ =\ 0.00\ m/s} -\textgreater{} \texttt{x\_final\ =\ -0.000475\ m}, peak force \texttt{4.80\ N}, peak pressure \texttt{6,000\ Pa}.
+  \end{itemize}
+\item
+  \textbf{Collaborative force/pressure limits, real-to-sim identification, and conformity record.} Across all \texttt{4\ /\ 4} episodes, carriage travel remains strictly inside \texttt{{[}-0.23\ m,\ +0.23\ m{]}}, peak force (\texttt{6.90\ N}) stays \texttt{20.3x} below the \texttt{140\ N} \texttt{ISO/TS\ 15066} quasi-static reference threshold, and peak contact pressure (\texttt{8,625\ Pa}) stays \texttt{23.2x} below the \texttt{200\ kPa} reference threshold. Passing the recorded MuJoCo position and control prefix into \texttt{twin::identify2} recovers the true \texttt{dt\ =\ 0.002\ s} (\texttt{500\ Hz}) plant timestep from candidate hypotheses \texttt{\{0.002\ s,\ 0.010\ s,\ 0.020\ s\}}, and \texttt{TrustLayer::module\_a\_file} emits a hash-chained \texttt{EU\ 2023/1230} Module-A internal production control technical file (\texttt{trace\_sha256} prefix \texttt{3b58d670b47e11fd}).
+\end{enumerate}
+
+\subsection{7. Scope limits and open frontiers}\label{scope-limits-and-open-frontiers}
+
+Every claim in this study is bounded by the scope of its test harness:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Algorithmic regime breadth.} \texttt{HierFormJepa} and \texttt{RepoFormJepa} operate over integer/fixed-point \texttt{Stmt} programs and \texttt{5}-helper call graphs (\texttt{480} federated training pairs, \texttt{96} single-procedure holdouts, \texttt{35} multi-function modules). Scaling to large heap-manipulating repositories with trait dispatch, asynchronous concurrency, and million-token context windows requires pairing \texttt{FormJEPA} with external frontier proposers behind the same replay gate.
+\item
+  \textbf{Explicit \texttt{CapSandbox} fixture vs live OS side effects.} In-process \texttt{1,280\ /\ 1,280} (\texttt{100.0\%}) standard-library closure evaluates \texttt{rand.det.from\_entropy} against deterministic capability seeds in \texttt{CapSandbox::deterministic\_fixture()} while refusing unprivileged \texttt{Cap{[}Entropy{]}} calls (\texttt{1,279\ /\ 1,280}); live network socket and hardware peripheral effects remain gated by host capability tokens.
+\item
+  \textbf{Physical robot hardware and third-party certification.} While Jetson AGX Thor \texttt{TI\ INA3221} / \texttt{TI\ INA238} compute rails now carry \texttt{Falsifier\ 6}-verified \texttt{measured\_j} receipts, MuJoCo \texttt{4.0.1} provides rigid-body simulation-in-the-loop (\texttt{SiL}) actuator dynamics (\texttt{measured\_j} on physical robot motor stages remains unset); physical robot hardware-in-the-loop (\texttt{HiL}) with force-torque load cells and notified-body \texttt{Annex\ III} / \texttt{IEC\ 61508} attestation remain open engineering steps.
+\end{itemize}
+
+\subsection{8. References}\label{references}
+
+\begin{itemize}
+\tightlist
+\item
+  Alur, R., Bodik, R., Juniwal, G., Martin, M. M. K., Raghothaman, M., Seshia, S. A., Singh, R., Solar-Lezama, A., Torlak, E., and Udupa, A. (2013). Syntax-guided synthesis. In \emph{Formal Methods in Computer-Aided Design (FMCAD)}, pages 1 to 8.
+\item
+  Assran, M., Duval, Q., Misra, I., Bojanowski, P., Vincent, P., Rabbat, M., LeCun, Y., and Ballas, N. (2023). Self-supervised learning from images with a joint-embedding predictive architecture. In \emph{Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)}, pages 15619 to 15629.
+\item
+  Bardes, A., Garrido, Q., Ponce, J., Chen, X., Rabbat, M., LeCun, Y., Assran, M., and Ballas, N. (2024). Revisiting feature prediction for learning visual representations from video. \emph{Transactions on Machine Learning Research (TMLR)}.
+\item
+  Bardes, A., Ponce, J., and LeCun, Y. (2022). VICReg: Variance-invariance-covariance regularization for self-supervised learning. In \emph{International Conference on Learning Representations (ICLR)}.
+\item
+  Bowers, M., Olausson, T. X., Wong, L., Grand, G., Tenenbaum, J. B., Ellis, K., and Solar-Lezama, A. (2023). Top-down synthesis for library learning. \emph{Proceedings of the ACM on Programming Languages}, 7(POPL), pages 1182 to 1213.
+\item
+  Ellis, K., Wong, C., Nye, M., Sablé-Meyer, M., Morales, L., Hewitt, L., Cary, L., Solar-Lezama, A., and Tenenbaum, J. B. (2021). DreamCoder: Bootstrapping inductive program synthesis with wake-sleep library learning. In \emph{Proceedings of the 42nd ACM SIGPLAN International Conference on Programming Language Design and Implementation (PLDI)}, pages 835 to 850.
+\item
+  Grill, J.-B., Strub, F., Altché, F., Tallec, C., Richemond, P. H., Buchatskaya, E., Doersch, C., Pires, B. A., Guo, Z. D., Azar, M. G., Piot, B., Kavukcuoglu, K., Munos, R., and Valko, M. (2020). Bootstrap your own latent: A new approach to self-supervised learning. In \emph{Advances in Neural Information Processing Systems (NeurIPS)}, volume 33, pages 21271 to 21284.
+\item
+  ISO/TS 15066 (2016). \emph{Robots and robotic devices: Collaborative robots}. International Organization for Standardization, Geneva.
+\item
+  LeCun, Y. (2022). A path towards autonomous machine intelligence. OpenReview preprint.
+\item
+  McMahan, B., Moore, E., Ramage, D., Hampson, S., and y Arcas, B. A. (2017). Communication-efficient learning of deep networks from decentralized data. In \emph{Proceedings of the 20th International Conference on Artificial Intelligence and Statistics (AISTATS)}, pages 1273 to 1282.
+\item
+  Roy, O. and Vetterli, M. (2007). The effective rank: A measure of effective dimensionality. In \emph{15th European Signal Processing Conference (EUSIPCO)}, pages 606 to 610.
+\item
+  Solar-Lezama, A., Tancau, L., Bodik, R., Seshia, S., and Saraswat, V. (2006). Combinatorial sketching for finite programs. In \emph{Proceedings of the 12th International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)}, pages 404 to 415.
+\item
+  Todorov, E., Erez, T., and Tassa, Y. (2012). MuJoCo: A physics engine for model-based control. In \emph{IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)}, pages 5026 to 5033.
+\end{itemize}
+
+\end{document}

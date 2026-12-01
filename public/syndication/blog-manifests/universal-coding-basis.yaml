@@ -1,0 +1,34 @@
+# OpenIE Post-Review Audited Blog Syndication Manifest (CC0-1.0)
+slug: "universal-coding-basis"
+
+metadata:
+  title: "The 64-Element Minimum Basis Nucleus (N64) and Neutral Deterministic Design Control Plane (Lux): Irreducible Software Generators, Spec-Isolated Mutant Crucibles, and Sub-Millisecond UI Verification"
+  description: "Defines and audits the 64-Element Minimum Basis Nucleus (N64: 8x8 orthogonal generators V0..G7 in one u64 bitmask + 10,240-bit Amorphic VSA hologram, spanned 64/64 by 24 canonical molecules) in ucb-form v0.9.0 (4-ISA + Wasm32 RCE-Compile, 240/240 bit-exact omni runs across 48 languages, cleanroom-receipt/1, 9.17 nJ Thor INA3221 G0 lookup vs 0.357 J cold RepoFormJepa), paired with 512/512 Spec ⊥ Impl mutant kills, 12/12 0-token SWE-sweep CoW auto-repairs, and the 5-crate pure-Rust Lux Neutral Deterministic Design Control Plane (185/185 tests, ~309 us/screen across W3C DTCG, Figma, Penpot, DESIGN.md & A2UI 1.0, 0/50 false blocks, 50/50 defective screens caught, 94.3% auto-fix)."
+  date: "2026-12-01"
+  author: "Open Interface Engineering"
+  category: "research"
+  tags: ["programming-languages","compilers","design-systems","accessibility","formal-verification"]
+  featured: true
+  draft: false
+  toc: true
+  provenanceStatus: "Signed Provenance · Self-Checked"
+  verificationUrl: "https://blog.openie.dev/verification/"
+  glossaryUrl: "https://blog.openie.dev/glossary/"
+  canonicalBlogUrl: "https://blog.openie.dev/posts/universal-coding-basis/"
+  canonicalUrl: "https://blog.openie.dev/posts/universal-coding-basis/"
+  primaryPaperUrl: "https://research.openie.dev/papers/universal-coding-basis/"
+  replicationKitUrl: "https://github.com/openIE-dev/openie-research-experiments"
+  publicRepoUrl: "https://github.com/openIE-dev/universal-coding-basis"
+  energyClass: "measured_j"
+  license: "CC0-1.0"
+
+hero:
+  image: "universal-coding-basis-tiktok.jpg"
+  alt: "Universal Coding Basis (N64 & Lux) — 64-Bit N64 Basis (240/240 Omni · 512/512 Mutants) · ~309 µs/Screen Lux Gate"
+
+sections:
+  - heading: null
+    content: |
+      *Signed Provenance · Self-Checked (`human_in_gate = false`) · Primary Paper: [https://research.openie.dev/papers/universal-coding-basis/](https://research.openie.dev/papers/universal-coding-basis/)*
+
+      Defines and audits the 64-Element Minimum Basis Nucleus (N64: 8x8 orthogonal generators V0..G7 in one u64 bitmask + 10,240-bit Amorphic VSA hologram, spanned 64/64 by 24 canonical molecules) in ucb-form v0.9.0 (4-ISA + Wasm32 RCE-Compile, 240/240 bit-exact omni runs across 48 languages, cleanroom-receipt/1, 9.17 nJ Thor INA3221 G0 lookup vs 0.357 J cold RepoFormJepa), paired with 512/512 Spec ⊥ Impl mutant kills, 12/12 0-token SWE-sweep CoW auto-repairs, and the 5-crate pure-Rust Lux Neutral Deterministic Design Control Plane (185/185 tests, ~309 us/screen across W3C DTCG, Figma, Penpot, DESIGN.md & A2UI 1.0, 0/50 false blocks, 50/50 defective screens caught, 94.3% auto-fix).

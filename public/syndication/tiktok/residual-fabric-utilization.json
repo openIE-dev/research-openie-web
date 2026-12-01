@@ -1,0 +1,45 @@
+{
+  "schema": "openie.tiktok_post_bundle.v2",
+  "study_id": "residual-fabric-utilization",
+  "canonical_id": "blake3:tv:dcb86b81c9a22cdfa5cbac81f33aa113ab102a246ae7305b5856a78ec9fe101f",
+  "provenance_status": "Signed Provenance · Self-Checked",
+  "verification_url": "https://blog.openie.dev/verification/",
+  "glossary_url": "https://blog.openie.dev/glossary/",
+  "canonical_blog_url": "https://blog.openie.dev/posts/residual-fabric-utilization/",
+  "canonical_paper_url": "https://research.openie.dev/papers/residual-fabric-utilization/",
+  "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments",
+  "source_sheet_url": "https://research.openie.dev/sourcesheets/residual-fabric-utilization/",
+  "license": "CC0-1.0",
+  "short_vertical_9x16": {
+    "video_uri": "/media/tv/tiktok/residual-fabric-utilization-tiktok.mp4",
+    "poster_uri": "/media/tv/tiktok/residual-fabric-utilization-tiktok.jpg",
+    "vtt_uri": "/media/tv/tiktok/residual-fabric-utilization-tiktok.vtt",
+    "resolution": "1080x1920",
+    "fps": 60,
+    "duration_s": 42.1,
+    "safe_zone_verified": true,
+    "sha256": "4db01c8b892efde4ad1931e21c076ead5f1496cfa143cda76790a08d62a06acc"
+  },
+  "caption_utf16_chars": 1260,
+  "caption": "Residual Fabric Utilization & Break-Even - Kepler vs Tycho · R1-R5 Fabric Axes · 0/96 G3 Escape · 60-80% G0/G1 Falsifier\n\n1) Scaling model parameters builds denser Tycho observation tables, whereas seeking Kepler's ellipse maps two hundred seventy measured grammars onto known low-entropy machine instructions without re-deriving loops statistically.\n2) Once surface language-to-machine semantics close, five non-linguistic fabric problems remain genuinely open: parallel scheduling, shared-memory hazard freedom, cache-hierarchy dataflow, nanosecond clock synchronization, and novel algorithm topologies.\n3) The six-gear cascade keeps G0 through G2 leak-free, restricts G3 FormJEPA strictly to zero-authority search steering with zero of ninety-six false admissions, and tests real-workload break-even M-star.\n\nEnergy (Board Shunt & Break-Even Ledger): Signed Provenance · Self-Checked (RFU-F1..RFU-F5). Separates Thor INA3221 9.17 nJ G0 lookup vs 0.357 J cold pass (measured_j), QCM6490 31.74x KV decode (reported_j), and M* break-even math.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #physics #thermodynamics #ai #computerscience · Source sheet: https://research.openie.dev/sourcesheets/residual-fabric-utilization/",
+  "api_v2_endpoint": "https://open.tiktokapis.com/v2/post/publish/video/init/",
+  "api_v2_status_endpoint": "https://open.tiktokapis.com/v2/post/publish/status/fetch/",
+  "api_v2_init_payload": {
+    "post_info": {
+      "title": "Residual Fabric Utilization & Break-Even - Kepler vs Tycho · R1-R5 Fabric Axes · 0/96 G3 Escape · 60-80% G0/G1 Falsifier\n\n1) Scaling model parameters builds denser Tycho observation tables, whereas seeking Kepler's ellipse maps two hundred seventy measured grammars onto known low-entropy machine instructions without re-deriving loops statistically.\n2) Once surface language-to-machine semantics close, five non-linguistic fabric problems remain genuinely open: parallel scheduling, shared-memory hazard freedom, cache-hierarchy dataflow, nanosecond clock synchronization, and novel algorithm topologies.\n3) The six-gear cascade keeps G0 through G2 leak-free, restricts G3 FormJEPA strictly to zero-authority search steering with zero of ninety-six false admissions, and tests real-workload break-even M-star.\n\nEnergy (Board Shunt & Break-Even Ledger): Signed Provenance · Self-Checked (RFU-F1..RFU-F5). Separates Thor INA3221 9.17 nJ G0 lookup vs 0.357 J cold pass (measured_j), QCM6490 31.74x KV decode (reported_j), and M* break-even math.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #physics #thermodynamics #ai #computerscience · Source sheet: https://research.openie.dev/sourcesheets/residual-fabric-utilization/",
+      "privacy_level": "PUBLIC_TO_EVERYONE",
+      "disable_duet": false,
+      "disable_comment": false,
+      "disable_stitch": false,
+      "video_cover_timestamp_ms": 1500,
+      "is_aigc": true
+    },
+    "source_info": {
+      "source": "PULL_FROM_URL",
+      "video_url": "https://research.openie.dev/media/tv/tiktok/residual-fabric-utilization-tiktok.mp4"
+    }
+  },
+  "privacy_level": "PUBLIC_TO_EVERYONE",
+  "is_aigc": true,
+  "content_blake3": "4f3b936c4a31999e8c98348183e06b78b09c45394b606d7b0583f8934409ab14"
+}

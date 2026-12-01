@@ -2,7 +2,7 @@
   "schema": "openie.planetary_media.v1",
   "blueprint_version": "1.0.0",
   "blueprint_date": "2026-11-26",
-  "generated_at_utc": "2026-11-26T21:26:22Z",
+  "generated_at_utc": "2026-12-01T21:45:00Z",
   "compute_host": "framework-128gb-0000 (100.91.48.80 · AMD Ryzen AI Max+ 395 · 32 threads)",
   "pbc_license_hygiene": {
     "entity_type": "Public Benefit Corporation (for-profit commercial compliance)",
@@ -49,7 +49,7 @@
     ]
   },
   "summary": {
-    "study_count": 29,
+    "study_count": 40,
     "flagship_90s_study_count": 4,
     "total_languages": 50,
     "t0_languages_count": 12,
@@ -64,12 +64,12 @@
     "tv_90s_voiced_passed": 115,
     "tv_90s_voiced_quarantined": 9,
     "tv_90s_captions_total": 200,
-    "ad_mix_count": 29,
-    "ranked_sound_cue_studies": 29,
-    "lowbw_15s_mp4_count": 29,
+    "ad_mix_count": 40,
+    "ranked_sound_cue_studies": 40,
+    "lowbw_15s_mp4_count": 40,
     "lowbw_max_bytes": 677829,
     "lowbw_all_under_1mb": true,
-    "radio_english_opus_count": 17,
+    "radio_english_opus_count": 24,
     "radio_multilang_digest_count": 31,
     "podcast_rss_feeds_count": 31,
     "asr_verified_tracks_total": 1054,
@@ -77,7 +77,7 @@
     "fleet_mean_15s_lufs": -16.35,
     "fleet_mean_90s_wer": 0.3158,
     "fleet_mean_90s_lufs": -16.25,
-    "accessible_cues_vtt_count": 29
+    "accessible_cues_vtt_count": 40
   },
   "tiers": {
     "T0": [
@@ -1945,6 +1945,54 @@
       "lowbw_sha256": "04c57097e6cb73ce3ee662f5ad669336a22298f1d0b931e5c7a41a741cd8b14e",
       "lowbw_blake3": "b0b8200e8cad092f188a0587cf36f82217a2b109180d87a8e751aa0a4763d0c4",
       "cues_vtt_url": "/media/tv/accessibility/time-as-an-index-15s.cues.vtt"
+    },
+    {
+      "study_slug": "universal-coding-basis",
+      "aliases": [],
+      "ad_mix_url": "/media/tv/accessibility/universal-coding-basis-15s.ad-mix.m4a",
+      "ad_vtt_url": "/media/tv/accessibility/universal-coding-basis-15s.ad.vtt",
+      "ad_mix_bytes": 882783,
+      "ad_mix_duration_s": 74.17,
+      "ad_mix_lufs": -16,
+      "ad_mix_sha256": "96a7813521fc1c6f4feb0b154eebf6c62b4c4bba36e6754a2ebc138f2641c6ea",
+      "ad_mix_blake3": "5c897bf78d4cba6bcc5a1ce4ee10565e341fc59ff2367853707ba1c69f9403b6",
+      "ranked_sound_cues": [
+        "[key chime: opening plain-language takeaway card]",
+        "[low pulse: primary benchmark & proof receipt]",
+        "[lock tone: orthogonal energy & provenance gate]"
+      ],
+      "lowbw_url": "/media/tv/planetary-15s/lowbw/universal-coding-basis-15s-lowbw.mp4",
+      "lowbw_bytes": 649545,
+      "lowbw_duration_s": 39.85,
+      "lowbw_lufs": -16.5,
+      "lowbw_resolution": "640x360",
+      "lowbw_sha256": "9c08b6e7837a34fb642e79b652ad0d73ca8f00b7cbe692600093bec7e756101b",
+      "lowbw_blake3": "2dd8286a2072b6363aa5f00017ed971b5e0392ff69e6a0af4c6204e675047e06",
+      "cues_vtt_url": "/media/tv/accessibility/universal-coding-basis-15s.cues.vtt"
+    },
+    {
+      "study_slug": "residual-fabric-utilization",
+      "aliases": [],
+      "ad_mix_url": "/media/tv/accessibility/residual-fabric-utilization-15s.ad-mix.m4a",
+      "ad_vtt_url": "/media/tv/accessibility/residual-fabric-utilization-15s.ad.vtt",
+      "ad_mix_bytes": 818289,
+      "ad_mix_duration_s": 69.26,
+      "ad_mix_lufs": -16,
+      "ad_mix_sha256": "867f2322a0a3756889cb8443d7ca867f61e4aeb3507241030dbfcddc4280f88a",
+      "ad_mix_blake3": "38e3aebd98d297a7086bce71f185adac9f81eb828504f734bf4149689008a3cf",
+      "ranked_sound_cues": [
+        "[key chime: opening plain-language takeaway card]",
+        "[low pulse: primary benchmark & proof receipt]",
+        "[lock tone: orthogonal energy & provenance gate]"
+      ],
+      "lowbw_url": "/media/tv/planetary-15s/lowbw/residual-fabric-utilization-15s-lowbw.mp4",
+      "lowbw_bytes": 608207,
+      "lowbw_duration_s": 42.1,
+      "lowbw_lufs": -16.5,
+      "lowbw_resolution": "640x360",
+      "lowbw_sha256": "f24d7f77eba67698de2826ba7524e71a8f1528e21c5e1085777bdbb13822531a",
+      "lowbw_blake3": "0e18fab823fd795da818be387519d5ee01d8fec8942b2ed1275edd3ae17c973d",
+      "cues_vtt_url": "/media/tv/accessibility/residual-fabric-utilization-15s.cues.vtt"
     }
   ],
   "radio_english_opus": [
@@ -2151,6 +2199,18 @@
       "mime_type": "audio/ogg; codecs=opus",
       "sha256": "3b32f84c87dc46e45de62eab5fb0327b9004a12d64ddde9de5c1f5e880516dd8",
       "blake3": "15449f8986a243ce808a895a87cdc7357512b3c08a1737f05d375b7aa85af44e"
+    },
+    {
+      "episode_id": "ep24-n64-lux-liquid-phase6",
+      "number": 24,
+      "opus_url": "/media/radio/opus/ep24-n64-lux-liquid-phase6.opus",
+      "opus_bytes": 1646745,
+      "duration_s": 522.6,
+      "lufs": -16.2,
+      "bitrate_bps": 24000,
+      "mime_type": "audio/ogg; codecs=opus",
+      "sha256": "788f72ec004ea89061467cbadc77e4eaf4d6eae9e8419388125c225f5653dffb",
+      "blake3": "ff0ab595ab07019dc64cb0dc0ea56aac6376b5ab2099b1e6c46f86cff7b6bb0d"
     }
   ],
   "radio_feeds_and_digests": [
@@ -37579,6 +37639,60 @@
       "numbers_exact": true,
       "gate_status": "passed",
       "ship_tier": "T2_caption_only"
+    },
+    {
+      "study_slug": "universal-coding-basis",
+      "lang": "en",
+      "tier": "T0",
+      "dir": "ltr",
+      "voiced": true,
+      "audio_url": "/media/tv/planetary-15s/audio/universal-coding-basis/en.m4a",
+      "vtt_url": "/media/tv/planetary-15s/captions/universal-coding-basis/en.vtt",
+      "audio_bytes": 473483,
+      "vtt_bytes": 846,
+      "duration_s": 39.79,
+      "lufs": -16,
+      "sha256": "59c06af3b8560494c650a1159a441916ba905900101b2f2339344c2ac17f9fce",
+      "blake3": "a738480e0c30b122d85692e5266acaffe1bd9b3205464933c7146af2ca63b92f",
+      "voice_id": "Lem",
+      "tts_engine": "microsoft-edge-neural",
+      "energy_class": "unmetered",
+      "mt_model": "native-en",
+      "labse_cosine": 1,
+      "me5_cosine": 0.96,
+      "backtrans_chrfpp": 100,
+      "asr_model": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "gate_status": "passed",
+      "ship_tier": "T0_voiced"
+    },
+    {
+      "study_slug": "residual-fabric-utilization",
+      "lang": "en",
+      "tier": "T0",
+      "dir": "ltr",
+      "voiced": true,
+      "audio_url": "/media/tv/planetary-15s/audio/residual-fabric-utilization/en.m4a",
+      "vtt_url": "/media/tv/planetary-15s/captions/residual-fabric-utilization/en.vtt",
+      "audio_bytes": 496211,
+      "vtt_bytes": 874,
+      "duration_s": 42.04,
+      "lufs": -16,
+      "sha256": "e60766511f756ee8f282f4f7e8245d008688ec4b5774ddd020d7a02e8e77edf4",
+      "blake3": "6d93089f7ba6090154b67a4b224db3efdaade2df02bdab2f2ce78dafc83ed73d",
+      "voice_id": "George",
+      "tts_engine": "microsoft-edge-neural",
+      "energy_class": "unmetered",
+      "mt_model": "native-en",
+      "labse_cosine": 1,
+      "me5_cosine": 0.96,
+      "backtrans_chrfpp": 100,
+      "asr_model": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "gate_status": "passed",
+      "ship_tier": "T0_voiced"
     }
   ],
   "variants_90s": [

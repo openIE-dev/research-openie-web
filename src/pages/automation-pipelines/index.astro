@@ -58,20 +58,20 @@ const PIPELINES = [
   },
   {
     id: 'cascade',
-    short: '4 · Form + 6-Gear Cascade',
-    name: 'Constellation + RCE Form + 6-Gear Thermodynamic Cascade',
-    tag: 'OpenIE Clean-Room Core & Apache-2.0 Standards Bridge',
+    short: '4 · Form + N64 + Lux',
+    name: 'Constellation + N64 v0.9.0 + Lux + 6-Gear Thermodynamic Cascade',
+    tag: 'OpenIE Clean-Room Core · N64 v0.9.0 · Lux · JouleDB v0.34.0 · Scholar v83',
     accent: 'emerald',
-    goal: 'Automate development & maintenance with 0 escaped admissions and shrinking marginal joules.',
+    goal: 'Automate code & UI development and maintenance with 0 escaped admissions and shrinking marginal joules.',
     stochasticSurface: 'Cold-start uncovered residual only (G3 FormJEPA world model → G4/G5 proposers), crystallized to G0',
-    soundness: '0/200 & 0/800 mutant escape (Spec ⊥ Impl + 100% AST Mutant Gate); 5,393 6-kernel Lean 4.36.0 proofs',
-    discovery: '98.46% cross-module fault recall (GE-H6); 0 escaped edit-time errors (52-edit loop); 128/128 non-arbiter contradictions preserved',
+    soundness: '512/512 N64 & 0/200 Kit #8 mutant kill (Spec ⊥ Impl); ~309 µs/screen 0-LLM Lux UI gate (94.3% auto-fix); 5,393+ Lean 4.36.0 proofs',
+    discovery: '100% SWE-sweep precision/recall (12/12 CoW auto-repaired at 0 LLM tokens, ucb-sweep); 98.46% GE-H6 fault recall; 128/128 JouleDB stances kept',
     energy: '9.17 nJ net dynamic G0 vs. 0.357 J RepoFormJepa on Thor INA3221 measured_j (38.9M× drop); 29.86× 300-query Zipf cut',
     stages: [
-      { step: '01 · Surface Lift & Morphic Memory', detail: '270 grammars → 131 constructs (/constellation/) + 74.90 µJ/distinction JouleDB basins' },
-      { step: '02 · 6-Gear Cascade (G0 → G5)', detail: 'G0 De Bruijn lookup → G1 RCE-VC → G2 e-graph → G3 FormJEPA → G4/G5 residual' },
-      { step: '03 · Spec ⊥ Impl + M3 Gate', detail: '100% AST mutant kill + 1.04 µs Wasmtime gate + 500 Hz MuJoCo actuator check' },
-      { step: '04 · Crystallize & Sign', detail: 'Admitted Form hashes into G0 + 579 B RFC 9052 COSE_Sign1 joule receipt' },
+      { step: '01 · N64 Lift & JouleDB v0.34.0', detail: '270 grammars → 131 constructs + 64-atom N64 u64 + 20-format CAS (4.20s TPC-H SF=10, 108 MCP)' },
+      { step: '02 · 6-Gear Cascade + Scholar v83', detail: 'G0 De Bruijn lookup + Scholar v83 (ucb-form v0.9.0, 68 MCP, 13 v0.57.0 SDKs) → G1..G5' },
+      { step: '03 · Spec ⊥ Impl + Lux Gate', detail: '512/512 EARS mutant kill + ~309 µs/screen Lux UI gate (DTCG/Figma/Penpot/DESIGN.md/A2UI 1.0)' },
+      { step: '04 · 4-ISA + Wasm32 & Receipt', detail: 'ucb-omni 4-ISA + Wasm32 (320/320 exact) + cleanroom-receipt/1 & 579 B COSE_Sign1' },
     ],
   },
 ];
@@ -79,41 +79,41 @@ const PIPELINES = [
 const LEVERAGE_POINTS = [
   {
     num: '01',
-    title: 'Pre-Admission Failure Detection & Early Abort',
-    badge: 'Kits #8 & #9 · @ d036b64',
+    title: 'Pre-Admission Code & UI Gates (N64 Crucible + Lux ~309 µs Gate)',
+    badge: 'N64 v0.9.0 · Lux · Kits #8 & #17',
     plain:
-      'Never let the same model context write both the code and the test that grades it. Isolating specifications and requiring tests to kill 100% of synthetic code mutants stops tautological tests before commit.',
+      'Never let the same model context write both the code and the test that grades it—and never ship AI-generated UI screens without a deterministic design-system check.',
     receipt:
-      'Arm A shared-context specs admit 199/200 (99.50%) broken AST mutants; Arm C (Spec ⊥ Impl + 100% AST Mutant Kill Gate) cuts false accepts to 0/200 (0.00%). Adding Arm D in-loop CFG/type masking eliminates 298,175 wasted tokens (0/800 false accepts, 45.22× lower Zen 5 RAPL reported_j), paired with the 1,882 B wasm_gate_m3 (1.04 µs warm / 777.8 µJ reported_j).',
+      'Arm A shared-context specs admit 199/200 (99.50%) broken AST mutants; N64 v0.9.0 isolated EARS oracles kill 512/512 (100.0%) semantic mutants and refuse 64/64 vacuous specs. On UI surfaces, lux-gate checks DTCG, Figma, Penpot, DESIGN.md, and A2UI 1.0 rules in ~309 µs/screen with 0 LLM calls (0/50 false blocks, 94.3% deterministic auto-fix).',
     links: [
-      { label: 'Standards Bridge →', href: '/standards/' },
-      { label: 'Replicate Kits #8 & #9 →', href: '/replication/' },
+      { label: 'Universal Coding Basis →', href: '/papers/universal-coding-basis/' },
+      { label: 'Try Lab #17 (N64 & Lux) →', href: '/tutorials/?lab=lab-17-n64-basis-lux-gate' },
     ],
   },
   {
     num: '02',
     title: 'Canonical & Morphic Memory vs. Token Re-Read Bloat',
-    badge: 'E5-Scale & Kit #10 · @ 8a05945',
+    badge: 'JouleDB v0.34.0 · Scholar v83 · Kit #10',
     plain:
-      'Instead of re-reading 85% unchanged text files on every prompt, store verified functions by variable-free structure and index engineering decisions in compact bitpacked memory basins.',
+      'Instead of re-reading 85% unchanged text files on every prompt, store verified functions by variable-free structure and index engineering artifacts in a 20-format content-addressed lakehouse.',
     receipt:
-      'De Bruijn nameless hashing across 245 programs & 500 semantic mutants hits 0/500 rename collisions (vs. 30.0% naive AST) and avoids 167.8×–448.5× warm compile reported_j. Scholar × JouleDB 10,240-bit 5-axis morphic basins distinguish claims at 74.90 µJ/distinction Linux RAPL reported_j (13.30× faster, 12.89× lower reported_j, 37.29× smaller than BM25 + 384-d FP32).',
+      'De Bruijn nameless hashing hits 0/500 & 0/640 rename collisions and avoids 167.8×–448.5× warm compile reported_j. JouleDB v0.34.0 unites a 20-format CAS, 4.20s TPC-H SF=10 execution, 108 MCP tools, and 10,240-bit morphic basins (74.90 µJ/distinction reported_j) alongside Scholar v83 (ucb-form v0.9.0, 68-tool MCP, 13 v0.57.0 SDKs).',
     links: [
       { label: 'RCE Compile Study →', href: '/papers/rce-compile/' },
-      { label: 'Kit #10 PPD Receipts →', href: '/replication/' },
+      { label: 'Kit #10 & #17 Receipts →', href: '/replication/' },
     ],
   },
   {
     num: '03',
-    title: 'Unprompted Discrepancy Surfacing (Closing SWE-sweep)',
-    badge: 'Constellation · GE-H6 · JouleDB',
+    title: 'Unprompted Discrepancy Surfacing (Closing SWE-sweep at 0 Tokens)',
+    badge: 'ucb-sweep · GE-H6 · JouleDB',
     plain:
-      'Production maintenance cannot wait for a user bug report to point to the right file. Explicit state-event interfaces and contradiction-preserving memory surface hidden conflicts automatically.',
+      'Production maintenance cannot wait for a user bug report to point to the right file. Explicit N64 dual defect obligations, state-event contracts, and contradiction-preserving memory surface hidden conflicts automatically.',
     receipt:
-      'Static Form state/event manifest checks catch 98.46% of 130 injected cross-module interface faults (F1 = 0.9922 vs. 0.1159 syntax-only); the 52-edit Rust replay loop catches 100% of defective edits at edit time (0 escaped runtime errors); JouleDB non_arbiter=true preserves 128/128 opposing repository stances (+61.18σ joint separability).',
+      'Across N64 v0.9.0’s 20-workspace multi-file benchmark, ucb-sweep hits 100.0% recall & 100.0% precision (0 false alarms) and CoW-repairs 12/12 workspaces at 0 LLM tokens; static Form manifests catch 98.46% of 130 interface faults (GE-H6); JouleDB non_arbiter=true preserves 128/128 opposing stances (+61.18σ).',
     links: [
       { label: 'Language Constellation →', href: '/constellation/' },
-      { label: 'Game Engines GE-H6 →', href: '/papers/game-engines/' },
+      { label: 'Universal Coding Basis →', href: '/papers/universal-coding-basis/' },
     ],
   },
   {
@@ -313,7 +313,17 @@ const FALSIFIERS = [
   [
     'SAP-F8 · Legacy Lifting & Sovereign Air-Gap Parity',
     'Lifted COBOL/Fortran/PL-I/C batch modules diverge on production replay logs (e.g., COMP-3 decimal rounding) or require outbound network sockets during G0–G4 synthesis.',
-    '270 grammars at 100% named-node coverage, Mercury HLDS 6/6, & 24/24 Rosetta holdout verified (@ 258cbb11); industrial COBOL COMP-3/JCL lifters open.',
+    '270 grammars at 100% named-node coverage, Mercury HLDS 6/6, & 16/16 ucb-legacy modules (128/128 bit-exact) verified; industrial mainframe JCL open.',
+  ],
+  [
+    'SAP-F9 · Kepler Corpus-Invariance & 60%–80% Real-Workload G0/G1 Coverage',
+    'Once a functional Form covers a domain, doubling raw training-corpus tokens materially improves verified pass rate or joules—OR post-structuring G0/G1 task resolution falls below 60%–80% on real repositories.',
+    'Registered in Kit #18 (/papers/residual-fabric-utilization/): tests functional-form invariance vs. corpus size and audits real-repo G0/G1 coverage.',
+  ],
+  [
+    'SAP-F10 · Fabric-Utilization Schedule Crystallization (R1–R5)',
+    'G3 FormJEPA + replay/race-free/measured_j gates fail to crystallize at least one concurrent or streaming schedule beating both hand-tuned and LLM-proposed baselines.',
+    'Open scientific frontier (/papers/residual-fabric-utilization/): G3 steers schedule search, deterministic gate judges, winners crystallize to G0.',
   ],
 ];
 
@@ -363,45 +373,61 @@ const ld = {
       </div>
 
       <h1 class="font-display text-3xl sm:text-5xl md:text-6xl font-bold tracking-[-0.03em] leading-[1.08] text-brand-white max-w-5xl">
-        Automate software engineering first. <span class="text-brand-amber">Treat intelligence as a design choice.</span>
+        We are not building a better Tycho table. <span class="text-brand-amber">We are looking for the ellipse.</span>
       </h1>
 
       <p class="mt-7 font-body text-base sm:text-lg md:text-xl text-brand-slate leading-[1.8] max-w-3xl">
-        Calling the field &ldquo;AI coding&rdquo; assumes a text-predicting neural network must re-read files and rewrite tokens on every task forever. Separating the <strong class="text-brand-white">goal</strong> (computer automation of software development and maintenance) from the <strong class="text-brand-white">means</strong> (which intelligence substrate runs at each step) unlocks deterministic verification, unprompted bug discovery, and microjoule reuse.
+        Calling the field &ldquo;AI coding&rdquo; commits a <strong class="text-brand-white">category error</strong>: it names the engineering goal after a chat-token interface. Scaling parameters or training corpora builds a denser <strong class="text-rose-300">Tycho Brahe observation table</strong>—interpolating inside a corpus&rsquo;s convex hull to re-guess <code class="text-brand-cyan">for</code>-loop syntax—when every programming language actually lowers to a <strong class="text-brand-white">known, bounded, low-entropy instruction-set machine</strong> (<code class="text-brand-cyan">x86</code>, <code class="text-brand-cyan">ARM</code>, <code class="text-brand-cyan">RISC-V</code>, <code class="text-brand-cyan">Wasm</code>). Separating <strong class="text-brand-white">goal</strong> (automating software creation &amp; maintenance) from <strong class="text-brand-white">substrate</strong> reserves generative search for <a href="#residual-fabric-map" class="text-emerald-300 hover:underline">genuinely open fabric problems</a> while solved <code class="text-brand-amber">Forms</code> execute at hardware lookup floor.
       </p>
 
       <div class="mt-10 flex flex-wrap items-center gap-3.5">
         <a
-          href="#pipeline-switcher"
+          href="#tco-break-even"
           class="min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-semibold px-6 py-3 rounded-full bg-brand-amber text-[#090b10] no-underline hover:bg-brand-gold transition-all shadow-lg shadow-brand-amber/15"
         >
-          Compare 4 Pipeline Architectures ↓
+          Workload Break-Even Calculator ↓
         </a>
         <a
-          href="/papers/software-automation-pipelines/"
-          class="min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-medium px-6 py-3 rounded-full border border-brand-border bg-white/[0.03] text-brand-white no-underline hover:border-brand-cyan/60 hover:bg-white/[0.06] transition-all"
+          href="#residual-fabric-map"
+          class="min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-medium px-5 py-3 rounded-full border border-brand-cyan/50 bg-brand-cyan/[0.08] text-brand-cyan no-underline hover:bg-brand-cyan/15 transition-all"
         >
-          Read Full Research Paper →
+          🧭 Residual &amp; Fabric Map (R1–R5) ↓
         </a>
         <a
-          href="/constellation/"
-          class="min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-medium px-5 py-3 rounded-full border border-brand-cyan/40 bg-brand-cyan/[0.06] text-brand-cyan no-underline hover:bg-brand-cyan/15 transition-all"
+          href="/papers/universal-coding-basis/"
+          class="min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-medium px-5 py-3 rounded-full border border-brand-amber/50 bg-brand-amber/[0.08] text-brand-amber no-underline hover:bg-brand-amber/15 transition-all"
         >
-          Explore /constellation/ (12,117 Languages) →
+          📐 N64 v0.9.0 →
+        </a>
+        <a
+          href="/tutorials/?lab=lab-17-n64-basis-lux-gate"
+          class="min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-medium px-5 py-3 rounded-full border border-emerald-400/45 bg-emerald-500/[0.08] text-emerald-300 no-underline hover:bg-emerald-500/15 transition-all"
+        >
+          🎓 Try Lab #17 →
         </a>
       </div>
     </div>
   </section>
 
-  <!-- SECTION 1 (PLAIN DEFAULT): GOAL REFRAMING & THE DISCOVERY GAP -->
+  <!-- SECTION 1 (PLAIN DEFAULT): KEPLER VS. TYCHO, THE CATEGORY ERROR & EPISTEMIC BOUNDARY -->
   <section aria-labelledby="reframing-heading" class="py-24 md:py-32 px-6 md:px-12 max-w-6xl mx-auto">
-    <div class="max-w-3xl mb-14">
-      <p class="section-label mb-3">01 &middot; First-Principles Reframing</p>
+    <div class="max-w-3xl mb-12">
+      <p class="section-label mb-3">01 &middot; Methodological Claim &middot; Kepler vs. Tycho &amp; The Category Error</p>
       <h2 id="reframing-heading" class="font-display text-2xl sm:text-4xl font-bold text-brand-white tracking-tight">
-        Why &ldquo;AI coding&rdquo; asks too small a question
+        Known destination machines vs. corpus convex-hull interpolation
       </h2>
       <p class="mt-4 font-body text-base md:text-lg text-brand-slate leading-[1.8]">
-        Think of a civil engineering workshop: you bring in a creative architect when designing a brand-new bridge span, not to re-guess the multiplication table every time a standard bolt is tightened. When every edit routes through an unconstrained token loop, three structural bottlenecks appear immediately:
+        Natural languages and the human brain run on an unenumerated biological substrate. Programming languages are the exact opposite: <strong class="text-brand-white">different historical doors into the same human-engineered, fully specified room</strong> (<code class="text-brand-cyan">x86-64</code>, <code class="text-brand-cyan">ARM64</code>, <code class="text-brand-cyan">RISC-V</code>, <code class="text-brand-cyan">Wasm</code>). Once a canonical functional form (<code class="text-brand-amber">Form P = (S, E, &delta;, D, &lambda;)</code>) captures an invariant, extra corpus data points become additive rather than transformative—exposing four structural realities:
+      </p>
+    </div>
+
+    <!-- Explicit §3 Epistemic Boundary Callout -->
+    <div class="mb-12 p-6 sm:p-7 rounded-2xl border border-brand-cyan/35 bg-brand-cyan/[0.04]">
+      <div class="font-mono text-[11px] uppercase tracking-[0.15em] text-brand-cyan font-bold mb-2">
+        Explicit Scope &amp; Epistemic Boundary (&sect;3)
+      </div>
+      <p class="font-body text-sm sm:text-base text-brand-light leading-[1.75] m-0">
+        This program <strong class="text-brand-white">does not claim the ellipse has already been found for all of software</strong>. It claims that the search is for a canonical functional form rather than a denser observation table, that the destination instruction-set machine is known and low-entropy, and that once surface-to-machine lowering closes on measured constructs (<code class="text-brand-cyan">270 / 270</code> grammars), the true open scientific frontier shifts to <a href="/papers/residual-fabric-utilization/" class="text-emerald-300 hover:underline font-semibold">compute-fabric utilization (scheduling, concurrency hazards, cache/clock domains, and novel algorithm architectures)</a>.
       </p>
     </div>
 
@@ -722,6 +748,237 @@ const ld = {
     </div>
   </section>
 
+  <!-- SECTION 3B: INTERACTIVE WORKLOAD BREAK-EVEN & TOTAL SYSTEM COST (SUBSIDY-VS-SUBSTRATE) CALCULATOR -->
+  <section id="tco-break-even" aria-labelledby="tco-heading" class="py-24 md:py-32 px-6 md:px-12 border-t border-brand-border/50 scroll-mt-20">
+    <div class="max-w-6xl mx-auto space-y-10">
+      <div class="max-w-3xl">
+        <p class="section-label mb-3">03B &middot; Interactive Total System Cost &middot; Subsidy vs. Canonical Substrate</p>
+        <h2 id="tco-heading" class="font-display text-2xl sm:text-4xl font-bold text-brand-white tracking-tight">
+          When does one-time canonical structuring beat subsidized token rent across changes 2..M?
+        </h2>
+        <p class="mt-3 font-body text-sm sm:text-base text-brand-slate leading-relaxed">
+          Frontier token APIs externalize upfront model training, charging perpetual rent on every edit, whereas a canonical <code class="text-brand-cyan">Form</code> substrate pays an upfront structuring cost so <strong class="text-brand-white">changes 2 through M drop toward the G0/G1 lookup floor</strong>. Adjust your repository parameters to test the <strong class="text-emerald-300">60%&ndash;80% real-workload G0/G1 coverage falsifier</strong> (<code class="text-brand-amber">Accounted &perp; Modeled</code>).
+        </p>
+      </div>
+
+      <div class="glass-card p-6 sm:p-9 rounded-3xl border border-brand-border space-y-8">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+          <div>
+            <div class="flex justify-between items-baseline mb-2">
+              <label for="tco-kloc" class="font-mono text-xs text-brand-light">Repo Size (kLoC)</label>
+              <span id="tco-kloc-val" class="font-mono text-sm font-bold text-brand-white">250 kLoC</span>
+            </div>
+            <input id="tco-kloc" type="range" min="10" max="2000" step="10" value="250" class="w-full h-7 accent-amber-400 cursor-pointer" />
+            <div class="flex justify-between font-mono text-[10px] text-brand-gray mt-1"><span>10k</span><span>2,000k</span></div>
+          </div>
+
+          <div>
+            <div class="flex justify-between items-baseline mb-2">
+              <label for="tco-changes" class="font-mono text-xs text-brand-light">Annual Changes (M)</label>
+              <span id="tco-changes-val" class="font-mono text-sm font-bold text-brand-amber">1,200 / yr</span>
+            </div>
+            <input id="tco-changes" type="range" min="50" max="10000" step="50" value="1200" class="w-full h-7 accent-amber-400 cursor-pointer" />
+            <div class="flex justify-between font-mono text-[10px] text-brand-gray mt-1"><span>50</span><span>10,000</span></div>
+          </div>
+
+          <div>
+            <div class="flex justify-between items-baseline mb-2">
+              <label for="tco-tok-cost" class="font-mono text-xs text-brand-light">Token Spend / Edit</label>
+              <span id="tco-tok-cost-val" class="font-mono text-sm font-bold text-rose-300">&#36;4.50</span>
+            </div>
+            <input id="tco-tok-cost" type="range" min="0.5" max="25" step="0.5" value="4.5" class="w-full h-7 accent-rose-400 cursor-pointer" />
+            <div class="flex justify-between font-mono text-[10px] text-brand-gray mt-1"><span>&#36;0.50</span><span>&#36;25.00</span></div>
+          </div>
+
+          <div>
+            <div class="flex justify-between items-baseline mb-2">
+              <label for="tco-upfront" class="font-mono text-xs text-brand-light">Upfront Structuring</label>
+              <span id="tco-upfront-val" class="font-mono text-sm font-bold text-brand-cyan">&#36;2,400</span>
+            </div>
+            <input id="tco-upfront" type="range" min="200" max="40000" step="200" value="2400" class="w-full h-7 accent-teal-400 cursor-pointer" />
+            <div class="flex justify-between font-mono text-[10px] text-brand-gray mt-1"><span>&#36;200</span><span>&#36;40k</span></div>
+          </div>
+
+          <div>
+            <div class="flex justify-between items-baseline mb-2">
+              <label for="tco-g01" class="font-mono text-xs text-brand-light">G0/G1 Resolution %</label>
+              <span id="tco-g01-val" class="font-mono text-sm font-bold text-emerald-300">72%</span>
+            </div>
+            <input id="tco-g01" type="range" min="15" max="95" step="1" value="72" class="w-full h-7 accent-emerald-400 cursor-pointer" />
+            <div class="flex justify-between font-mono text-[10px] text-brand-gray mt-1"><span>15%</span><span>60–80% target</span><span>95%</span></div>
+          </div>
+        </div>
+
+        <!-- Live Break-Even Readouts -->
+        <div class="pt-6 border-t border-brand-border grid grid-cols-1 md:grid-cols-4 gap-5">
+          <div class="p-4 rounded-2xl border border-brand-amber/40 bg-brand-amber/[0.05]">
+            <div class="font-mono text-[10.5px] uppercase tracking-[0.14em] text-brand-amber font-bold mb-1">
+              Break-Even Change (M*)
+            </div>
+            <div id="tco-mstar" class="font-display text-2xl font-bold text-brand-white">
+              741 edits
+            </div>
+            <div id="tco-mstar-sub" class="font-mono text-[11px] text-brand-slate mt-1">
+              Reached in 7.4 months at current M
+            </div>
+          </div>
+
+          <div class="p-4 rounded-2xl border border-rose-400/35 bg-rose-500/[0.04]">
+            <div class="font-mono text-[10.5px] uppercase tracking-[0.14em] text-rose-300 font-bold mb-1">
+              Stateless Token Loop (M Edits)
+            </div>
+            <div id="tco-loop-yr" class="font-display text-2xl font-bold text-rose-300">
+              &#36;5,400 / yr
+            </div>
+            <div class="font-mono text-[11px] text-brand-slate mt-1">
+              Change #M costs identical to Change #1
+            </div>
+          </div>
+
+          <div class="p-4 rounded-2xl border border-emerald-400/40 bg-emerald-500/[0.05]">
+            <div class="font-mono text-[10.5px] uppercase tracking-[0.14em] text-emerald-300 font-bold mb-1">
+              Structuring + Residual (Yr 1 / Yr 2)
+            </div>
+            <div id="tco-sub-yr" class="font-display text-xl font-bold text-emerald-300">
+              &#36;3,912 Yr 1 &middot; &#36;1,512 Yr 2
+            </div>
+            <div class="font-mono text-[11px] text-brand-slate mt-1">
+              G0/G1 hits priced at &#36;1 / MJ ledger rate
+            </div>
+          </div>
+
+          <div class="p-4 rounded-2xl border border-brand-cyan/40 bg-brand-cyan/[0.05]">
+            <div class="font-mono text-[10.5px] uppercase tracking-[0.14em] text-brand-cyan font-bold mb-1">
+              SAP-F9 Falsifier Threshold
+            </div>
+            <div id="tco-falsifier-badge" class="font-mono text-xs font-bold text-emerald-300 mb-1">
+              ✓ INSIDE 60%–80%+ TARGET BAND
+            </div>
+            <div id="tco-falsifier-note" class="font-body text-[11.5px] text-brand-light leading-snug">
+              Above 60% G0/G1 coverage, maintenance amortization dominates workflow friction.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3C: RESIDUAL-PROBLEM / FABRIC UTILIZATION MAP (R1–R5), 6-GEAR LEAKAGE AUDITOR & GRAMMAR GROWTH CURVE -->
+  <section id="residual-fabric-map" aria-labelledby="residual-heading" class="py-24 md:py-32 px-6 md:px-12 border-t border-brand-border/50 scroll-mt-20">
+    <div class="max-w-6xl mx-auto space-y-12">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div class="max-w-3xl">
+          <p class="section-label mb-3">03C &middot; Open Scientific Frontier &middot; Residual-Problem &amp; Fabric Utilization Map</p>
+          <h2 id="residual-heading" class="font-display text-2xl sm:text-4xl font-bold text-brand-white tracking-tight">
+            Where generative search earns its joules (R1&ndash;R5)—and where routine leakage is a bug
+          </h2>
+          <p class="mt-3 font-body text-sm sm:text-base text-brand-slate leading-relaxed">
+            Once surface-language lowering onto a known ISA is treated as closed for measured constructs, the remaining open problems are <strong class="text-brand-white">physical and algorithmic rather than linguistic</strong>. Higher gears (<code class="text-brand-amber">G3 FormJEPA</code> as search steer, <code class="text-brand-cyan">G4</code> on unseen gaps) propose candidate arrangements over known primitives; deterministic gates judge and crystallize winners into <code class="text-emerald-300">G0</code>.
+          </p>
+        </div>
+        <a
+          href="/papers/residual-fabric-utilization/"
+          class="min-h-[44px] self-start md:self-auto inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-brand-cyan text-[#090b10] font-mono text-xs font-bold no-underline hover:opacity-90 transition-opacity shrink-0"
+        >
+          📄 Read Residual &amp; Fabric Note →
+        </a>
+      </div>
+
+      <!-- R1–R5 Residual-Problem Interactive Selector -->
+      <div class="glass-card p-6 sm:p-9 rounded-3xl border border-brand-border space-y-7">
+        <div class="flex flex-wrap gap-2" role="tablist" aria-label="Five open fabric-utilization problem classes">
+          <button type="button" role="tab" aria-selected="true" data-rf-tab="r1" class="ap-rf-btn min-h-[42px] px-4 py-2 rounded-full font-mono text-xs border bg-brand-amber text-[#090b10] border-brand-amber font-bold cursor-pointer">
+            R1 &middot; Modulo &amp; Tile Scheduling
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-rf-tab="r2" class="ap-rf-btn min-h-[42px] px-4 py-2 rounded-full font-mono text-xs border bg-white/[0.03] text-brand-light border-brand-border hover:text-brand-white cursor-pointer">
+            R2 &middot; Shared-Memory &amp; Race Hazards
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-rf-tab="r3" class="ap-rf-btn min-h-[42px] px-4 py-2 rounded-full font-mono text-xs border bg-white/[0.03] text-brand-light border-brand-border hover:text-brand-white cursor-pointer">
+            R3 &middot; Cache Residency &amp; Dataflow
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-rf-tab="r4" class="ap-rf-btn min-h-[42px] px-4 py-2 rounded-full font-mono text-xs border bg-white/[0.03] text-brand-light border-brand-border hover:text-brand-white cursor-pointer">
+            R4 &middot; Clock Domains &amp; Timing
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-rf-tab="r5" class="ap-rf-btn min-h-[42px] px-4 py-2 rounded-full font-mono text-xs border bg-white/[0.03] text-brand-light border-brand-border hover:text-brand-white cursor-pointer">
+            R5 &middot; Novel Algorithm Topologies
+          </button>
+        </div>
+
+        <div id="ap-rf-detail" class="grid grid-cols-1 md:grid-cols-3 gap-5 pt-2"></div>
+
+        <!-- 6-Gear Leakage Contract Strip -->
+        <div class="pt-6 border-t border-brand-border">
+          <div class="font-mono text-[11px] uppercase tracking-[0.15em] text-emerald-300 font-bold mb-3">
+            6-Gear Cascade Division of Labor &amp; Routine-Leakage Contract
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 font-mono text-xs">
+            <div class="p-4 rounded-2xl border border-emerald-400/35 bg-emerald-500/[0.05]">
+              <div class="text-emerald-300 font-bold mb-1">G0&ndash;G2 &middot; Economic Engine</div>
+              <div class="text-brand-light leading-relaxed font-body text-xs">
+                De Bruijn hash lookup (<code class="text-emerald-300">9.17 nJ</code>), sub-form composition &amp; local adapters. <strong class="text-brand-white">0% routine syntax leakage target</strong>; upward leak is instrumented as a bug.
+              </div>
+            </div>
+            <div class="p-4 rounded-2xl border border-brand-cyan/35 bg-brand-cyan/[0.05]">
+              <div class="text-brand-cyan font-bold mb-1">G3 &middot; FormJEPA Search Steer</div>
+              <div class="text-brand-light leading-relaxed font-body text-xs">
+                8.42M latent world model <strong class="text-brand-white">steers search, never judges</strong>: ranks schedules/repairs while deterministic replay + mutant gates hold 100% authority.
+              </div>
+            </div>
+            <div class="p-4 rounded-2xl border border-brand-amber/35 bg-brand-amber/[0.05]">
+              <div class="text-brand-amber font-bold mb-1">G4 &middot; Unseen Residual Only</div>
+              <div class="text-brand-light leading-relaxed font-body text-xs">
+                Fires iff canonical signature is absent from <code class="text-brand-light">G0</code> <em>and</em> local search fails; logs escalation reason + post-gate crystallization outcome.
+              </div>
+            </div>
+            <div class="p-4 rounded-2xl border border-brand-border bg-white/[0.03]">
+              <div class="text-brand-white font-bold mb-1">G5 &middot; Human Direction</div>
+              <div class="text-brand-light leading-relaxed font-body text-xs">
+                First-class accounted input: new architectural intent generalizes into a verified <code class="text-brand-cyan">Form</code> handler so the same shape never escalates twice.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Versioned Grammar-Coverage Growth Curve -->
+        <div class="pt-6 border-t border-brand-border">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <span class="font-mono text-[11px] uppercase tracking-[0.15em] text-brand-amber font-bold">
+              Versioned Grammar-Coverage Growth Artifact (Zero Invented Metrics on Unmeasured Entries)
+            </span>
+            <span class="font-mono text-[11px] text-brand-slate">Auditable in /constellation/data.json</span>
+          </div>
+          <div class="grid grid-cols-2 sm:grid-cols-5 gap-3 font-mono text-xs">
+            <div class="p-3.5 rounded-xl border border-brand-border bg-brand-dark/70">
+              <div class="text-brand-gray text-[10px]">Wave 1 Seed</div>
+              <div class="text-brand-white font-bold text-sm mt-0.5">185 W1 Forms</div>
+              <div class="text-brand-slate text-[10.5px]">Core stdlib &amp; kernels</div>
+            </div>
+            <div class="p-3.5 rounded-xl border border-brand-border bg-brand-dark/70">
+              <div class="text-brand-gray text-[10px]">Constellation v0.4</div>
+              <div class="text-brand-cyan font-bold text-sm mt-0.5">269 Grammars</div>
+              <div class="text-brand-slate text-[10.5px]">100% named-node lift</div>
+            </div>
+            <div class="p-3.5 rounded-xl border border-emerald-400/40 bg-emerald-500/[0.06]">
+              <div class="text-emerald-300 text-[10px]">Constellation v0.8+</div>
+              <div class="text-emerald-300 font-bold text-sm mt-0.5">270 / 270 Measured</div>
+              <div class="text-brand-slate text-[10.5px]">+ Mercury HLDS 31/31</div>
+            </div>
+            <div class="p-3.5 rounded-xl border border-brand-amber/40 bg-brand-amber/[0.06]">
+              <div class="text-brand-amber text-[10px]">Cleanroom v0.9</div>
+              <div class="text-brand-amber font-bold text-sm mt-0.5">855 / 855 Linguist</div>
+              <div class="text-brand-slate text-[10.5px]">100% active closure</div>
+            </div>
+            <div class="p-3.5 rounded-xl border border-brand-border bg-brand-dark/70 col-span-2 sm:col-span-1">
+              <div class="text-brand-gray text-[10px]">Merged Registry</div>
+              <div class="text-brand-white font-bold text-sm mt-0.5">12,117 Catalogued</div>
+              <div class="text-brand-slate text-[10.5px]">0 guessed entropy/cov</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- SECTION 4 (VISUAL+): FOUR STRUCTURAL LEVERAGE POINTS -->
   <section aria-labelledby="leverage-heading" class="gw-hide-in-plain py-24 md:py-32 px-6 md:px-12 border-t border-brand-border/50">
     <div class="max-w-6xl mx-auto">
@@ -806,11 +1063,11 @@ const ld = {
 
         <article class="glass-card p-7 rounded-3xl border border-brand-amber/30">
           <div class="font-mono text-[11px] uppercase tracking-[0.15em] text-brand-amber font-semibold mb-2">
-            The Epistemic Triad &middot; Research &leftrightarrow; Search &leftrightarrow; Coding
+            The Epistemic Triad &middot; Scholar v83 &leftrightarrow; JouleDB v0.34.0 &leftrightarrow; N64 + Lux
           </div>
-          <h3 class="font-display text-xl font-bold text-brand-white mb-3">Prior art, morphic memory, and synthesis in one loop</h3>
+          <h3 class="font-display text-xl font-bold text-brand-white mb-3">Prior art, 20-format CAS memory, code &amp; UI gates in one loop</h3>
           <p class="font-body text-sm text-brand-light leading-[1.75] m-0">
-            <strong class="text-brand-white">Research</strong> (<code class="text-brand-cyan">Scholar Commons</code> 271k+ ideas §6 pre-check) feeds <strong class="text-brand-white">Search</strong> (<code class="text-brand-cyan">JouleDB</code> 10,240-bit morphic basins at <code class="text-emerald-300">74.90 µJ/distinction</code> <code class="text-brand-cyan">reported_j</code>, <code class="text-emerald-300">37.3&times;</code> smaller than BM25+FP32, <code class="text-brand-cyan">128/128</code> contradictions kept + De Bruijn code index), which drives <strong class="text-brand-white">Coding</strong> (<code class="text-brand-cyan">/constellation/</code> + <code class="text-brand-cyan">RCE</code>) and signs receipts back into Search.
+            <strong class="text-brand-white">Research</strong> (<code class="text-brand-cyan">Scholar v83</code>: <code class="text-brand-light">ucb-form v0.9.0</code>, <code class="text-brand-light">68</code>-tool MCP, <code class="text-brand-light">13 v0.57.0</code> SDKs) feeds <strong class="text-brand-white">Search</strong> (<code class="text-brand-cyan">JouleDB v0.34.0</code>: <code class="text-brand-light">20-format CAS</code>, <code class="text-emerald-300">4.20s TPC-H SF=10</code>, <code class="text-brand-light">108</code> MCP tools, <code class="text-emerald-300">74.90 µJ/distinction reported_j</code>), which drives <strong class="text-brand-white">Coding &amp; Design</strong> (<a href="/papers/universal-coding-basis/" class="text-brand-cyan hover:underline">N64 v0.9.0</a> <code class="text-emerald-300">512/512</code> mutant kill + <code class="text-brand-amber">lux-gate</code> <code class="text-emerald-300">~309 µs/screen</code> <code class="text-brand-light">0</code>-LLM UI gate across <code class="text-brand-light">DTCG/Figma/Penpot/DESIGN.md/A2UI 1.0</code> with <code class="text-emerald-300">94.3%</code> deterministic auto-fix).
           </p>
         </article>
       </div>
@@ -1016,12 +1273,21 @@ const ld = {
       <div>
         <div class="font-mono text-[11px] uppercase tracking-[0.16em] text-brand-amber mb-2">Continue Across the Bridge</div>
         <h2 class="font-display text-xl sm:text-2xl font-bold text-brand-white m-0">
-          Inspect the formal paper, browse all 12,117 languages, or run the 16 Apache-2.0 kits
+          Inspect the Automation, N64 &amp; Residual-Fabric notes, try Lab #17, or run the 18 Apache-2.0 kits
         </h2>
       </div>
       <div class="flex flex-wrap gap-3">
-        <a href="/papers/software-automation-pipelines/" class="min-h-[42px] inline-flex items-center font-mono text-xs font-semibold px-5 py-2.5 rounded-full bg-brand-amber text-[#090b10] no-underline hover:bg-brand-gold">
-          Full Paper &amp; PDF →
+        <a href="/tutorials/?lab=lab-17-n64-basis-lux-gate" class="min-h-[42px] inline-flex items-center font-mono text-xs font-semibold px-5 py-2.5 rounded-full bg-brand-amber text-[#090b10] no-underline hover:bg-brand-gold">
+          🎓 Lab #17: N64 &amp; Lux →
+        </a>
+        <a href="/papers/residual-fabric-utilization/" class="min-h-[42px] inline-flex items-center font-mono text-xs font-semibold px-5 py-2.5 rounded-full border border-brand-cyan/45 text-brand-cyan no-underline hover:bg-brand-cyan/10">
+          Residual &amp; Fabric Map →
+        </a>
+        <a href="/papers/universal-coding-basis/" class="min-h-[42px] inline-flex items-center font-mono text-xs font-semibold px-5 py-2.5 rounded-full border border-brand-amber/45 text-brand-amber no-underline hover:bg-brand-amber/10">
+          Universal Coding Basis →
+        </a>
+        <a href="/papers/software-automation-pipelines/" class="min-h-[42px] inline-flex items-center font-mono text-xs px-5 py-2.5 rounded-full border border-brand-border text-brand-light no-underline hover:text-brand-white">
+          Automation Paper →
         </a>
         <a href="/constellation/" class="min-h-[42px] inline-flex items-center font-mono text-xs px-5 py-2.5 rounded-full border border-brand-cyan/45 text-brand-cyan no-underline hover:bg-brand-cyan/10">
           /constellation/ →
@@ -1032,11 +1298,8 @@ const ld = {
         <a href="/hardware-constellation/" class="min-h-[42px] inline-flex items-center font-mono text-xs px-5 py-2.5 rounded-full border border-brand-amber/45 text-brand-amber no-underline hover:bg-brand-amber/10">
           /hardware-constellation/ →
         </a>
-        <a href="/standards/" class="min-h-[42px] inline-flex items-center font-mono text-xs px-5 py-2.5 rounded-full border border-brand-border text-brand-light no-underline hover:text-brand-white">
-          /standards/ →
-        </a>
         <a href="/replication/" class="min-h-[42px] inline-flex items-center font-mono text-xs px-5 py-2.5 rounded-full border border-emerald-400/45 text-emerald-300 no-underline hover:bg-emerald-500/10">
-          16 Replication Kits →
+          18 Replication Kits →
         </a>
       </div>
     </div>
@@ -1144,6 +1407,130 @@ const ld = {
         if (el) el.addEventListener('input', updateCalc);
       });
       updateCalc();
+
+      // 2B. Workload Break-Even & Total System Cost (Subsidy vs. Canonical Substrate) Calculator
+      var elKloc = document.getElementById('tco-kloc');
+      var elChg = document.getElementById('tco-changes');
+      var elTokCost = document.getElementById('tco-tok-cost');
+      var elUpfront = document.getElementById('tco-upfront');
+      var elG01 = document.getElementById('tco-g01');
+
+      function fmtUsd(v) {
+        return '$' + Math.round(v).toLocaleString('en-US');
+      }
+
+      function updateTco() {
+        if (!elKloc || !elChg || !elTokCost || !elUpfront || !elG01) return;
+        var kloc = Number(elKloc.value) || 250;
+        var M = Number(elChg.value) || 1200;
+        var tokUsd = Number(elTokCost.value) || 4.5;
+        var upfront = Number(elUpfront.value) || 2400;
+        var g01Pct = Number(elG01.value) || 72;
+        var f = g01Pct / 100;
+
+        document.getElementById('tco-kloc-val').textContent = kloc.toLocaleString() + ' kLoC';
+        document.getElementById('tco-changes-val').textContent = M.toLocaleString() + ' / yr';
+        document.getElementById('tco-tok-cost-val').textContent = '$' + tokUsd.toFixed(2);
+        document.getElementById('tco-upfront-val').textContent = fmtUsd(upfront);
+        document.getElementById('tco-g01-val').textContent = g01Pct + '%';
+
+        // Per-edit cost: stateless loop pays tokUsd every edit; canonical substrate pays residual (1 - f) * tokUsd + negligible $1/MJ G0/G1 check (~$0.002)
+        var subPerEdit = (1 - f) * tokUsd + 0.002 * (1 + kloc / 1000);
+        var netSavePerEdit = Math.max(0.01, tokUsd - subPerEdit);
+        var mStar = Math.ceil(upfront / netSavePerEdit);
+        var months = (mStar / Math.max(1, M)) * 12;
+
+        var loopYr = M * tokUsd;
+        var subYr2 = M * subPerEdit;
+        var subYr1 = upfront + subYr2;
+
+        document.getElementById('tco-mstar').textContent = mStar.toLocaleString() + ' edits';
+        document.getElementById('tco-mstar-sub').textContent =
+          months <= 12
+            ? 'Reached in ' + months.toFixed(1) + ' months at M = ' + M.toLocaleString() + '/yr'
+            : 'Reached in ' + (months / 12).toFixed(1) + ' yrs (' + Math.round((M / mStar) * 100) + '% Yr-1 payback)';
+        document.getElementById('tco-loop-yr').textContent = fmtUsd(loopYr) + ' / yr';
+        document.getElementById('tco-sub-yr').textContent = fmtUsd(subYr1) + ' Yr 1 · ' + fmtUsd(subYr2) + ' Yr 2';
+
+        var badge = document.getElementById('tco-falsifier-badge');
+        var note = document.getElementById('tco-falsifier-note');
+        if (g01Pct >= 60) {
+          badge.className = 'font-mono text-xs font-bold text-emerald-300 mb-1';
+          badge.textContent = g01Pct > 80 ? '✓ EXCEEDS 80% MATURE BAND' : '✓ INSIDE 60%–80% TARGET BAND';
+          note.textContent = 'At ' + g01Pct + '% G0/G1 resolution, maintenance changes 2..M cut recurring spend by ' + ((1 - subYr2 / loopYr) * 100).toFixed(0) + '%.';
+        } else {
+          badge.className = 'font-mono text-xs font-bold text-brand-amber mb-1';
+          badge.textContent = '⚠ BELOW 60% FALSIFIER FLOOR';
+          note.textContent = 'Below 60% G0/G1 coverage, residual G3/G4 escalations lengthen payback; populate core domain Forms first.';
+        }
+      }
+      [elKloc, elChg, elTokCost, elUpfront, elG01].forEach(function (el) {
+        if (el) el.addEventListener('input', updateTco);
+      });
+      updateTco();
+
+      // 2C. Residual-Problem & Fabric Utilization Map (R1–R5) Inspector
+      var RF_CLASSES = {
+        r1: {
+          problem: 'R1 · Modulo Pipelining & Tile Scheduling: Vast space of initiation intervals (II), register live-ranges, and multi-engine tile overlap where brute-force enumeration explodes.',
+          role: 'G3 FormJEPA proposes candidate modulo schedules over known ISA primitives; deterministic cycle/latency verifier + measured_j rail gate admits winners.',
+          crystal: 'Admitted schedule hashes into G0 (e.g., 5-cycle II=1 liquid_silicon_pe RTL & 0-spill ucb-omni coloring) and is never re-derived.',
+        },
+        r2: {
+          problem: 'R2 · Parallelism, Shared-Memory & Race Hazards: Lock ordering, out-of-order message interleavings, and split-brain state transitions across concurrent actors.',
+          role: 'G3/G4 propose commutation splits or lock-rank guards; VOPR 512-seed deterministic simulation + CALM semilattice / separation checks enforce 0 race escapes.',
+          crystal: 'Verified commuting/quorum Form (T0..T7 in N64) locks into G0 with replayable ddmin counterexample immunity.',
+        },
+        r3: {
+          problem: 'R3 · Cache Coherence, L2 Spill & Dataflow Placement: Choosing between 0.461-BPW SRAM LUTs, SIMD float tiles, and disaggregated KV-cache wire placement across memory walls.',
+          role: 'Impedance router + G3 rank placement topologies against cache capacity and batch size; board shunt measured_j / RAPL reported_j certifies actual physical savings.',
+          crystal: 'Crossover boundary (e.g., Batch=1 Thor L2 spill → Block64 LUT6; Qwen3-8B Decode → QCM6490 31.74× lower J) becomes a deterministic O(1) routing table.',
+        },
+        r4: {
+          problem: 'R4 · Clock Domains, Real-Time Deadlines & Timing Servoing: Bridging asynchronous hardware clocks, 500 Hz robotics actuators, and sub-100 ns distributed Ethernet synchronization.',
+          role: 'G3 parameterizes servo/control envelopes; 500 Hz MuJoCo / ISO-TS 15066 gate + bidirectional IEEE 1588-2008 PTP hardware timestamps (−24,960 ns → 40 ns) certify bounds.',
+          crystal: 'Certified timing capsule seals into zero-write seL4 Microkit protection domains (PD #31/#32, I1 = 128 µJ conserved).',
+        },
+        r5: {
+          problem: 'R5 · Novel Algorithm & Dataflow Architectures: Unenumerated compositions of known algebraic building blocks (butterfly factorizations, RNS channels, morphic VSA basins).',
+          role: 'True home of G3/G4 + G5 human direction: searching unknown compositions of known parts rather than guessing semicolon syntax.',
+          crystal: 'Once replay + Spec ⊥ Impl 100% mutant kill pass, the new algorithm crystallizes into G0 so subsequent uses cost 9.17 nJ.',
+        },
+      };
+
+      function renderRf(key) {
+        var d = RF_CLASSES[key] || RF_CLASSES.r1;
+        var box = document.getElementById('ap-rf-detail');
+        if (!box) return;
+        box.innerHTML =
+          '<div class="p-4 rounded-2xl border border-brand-amber/35 bg-brand-amber/[0.04]">' +
+            '<div class="font-mono text-[10.5px] uppercase tracking-[0.14em] text-brand-amber font-bold mb-1.5">Non-Linguistic Open Problem</div>' +
+            '<p class="font-body text-xs sm:text-sm text-brand-light leading-relaxed m-0">' + d.problem + '</p>' +
+          '</div>' +
+          '<div class="p-4 rounded-2xl border border-brand-cyan/35 bg-brand-cyan/[0.04]">' +
+            '<div class="font-mono text-[10.5px] uppercase tracking-[0.14em] text-brand-cyan font-bold mb-1.5">G3 Steer ⊥ Deterministic Judge</div>' +
+            '<p class="font-body text-xs sm:text-sm text-brand-light leading-relaxed m-0">' + d.role + '</p>' +
+          '</div>' +
+          '<div class="p-4 rounded-2xl border border-emerald-400/35 bg-emerald-500/[0.05]">' +
+            '<div class="font-mono text-[10.5px] uppercase tracking-[0.14em] text-emerald-300 font-bold mb-1.5">Crystallization Outcome</div>' +
+            '<p class="font-body text-xs sm:text-sm text-brand-white leading-relaxed m-0">' + d.crystal + '</p>' +
+          '</div>';
+      }
+
+      document.querySelectorAll('[data-rf-tab]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var k = btn.getAttribute('data-rf-tab');
+          document.querySelectorAll('[data-rf-tab]').forEach(function (b) {
+            var on = b === btn;
+            b.setAttribute('aria-selected', String(on));
+            b.className =
+              'ap-rf-btn min-h-[42px] px-4 py-2 rounded-full font-mono text-xs border cursor-pointer ' +
+              (on ? 'bg-brand-amber text-[#090b10] border-brand-amber font-bold' : 'bg-white/[0.03] text-brand-light border-brand-border hover:text-brand-white');
+          });
+          renderRf(k);
+        });
+      });
+      renderRf('r1');
 
       // 3. Living 2D Pipeline Lattice Hero Canvas (Offscreen-Paused, Reduced-Motion Safe)
       var cv = document.getElementById('ap-hero-canvas');

@@ -1,0 +1,842 @@
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage{xcolor}
+\usepackage[margin=2.0cm]{geometry}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsfonts,mathtools}
+\usepackage{textcomp}
+\usepackage{microtype}
+\usepackage{parskip}
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{caption}
+\captionsetup[table]{skip=6pt,font=small,labelfont=bf}
+\captionsetup[figure]{font=small,labelfont=bf}
+\newcounter{none}
+\usepackage{etoolbox}
+\AtBeginEnvironment{longtable}{\footnotesize}
+\usepackage{graphicx}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\},fontsize=\footnotesize}
+\RecustomVerbatimEnvironment{verbatim}{Verbatim}{fontsize=\footnotesize}
+\newenvironment{Shaded}{}{}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{0.80,0.00,0.00}{\textbf{#1}}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.49,0.56,0.16}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\BuiltInTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{#1}}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.53,0.00,0.00}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.56,0.13,0.00}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.73,0.13,0.13}{\textit{#1}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{0.80,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.02,0.16,0.49}{#1}}
+\newcommand{\ImportTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{\textbf{#1}}}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.40,0.40,0.40}{#1}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.74,0.48,0.00}{#1}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.73,0.40,0.53}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.10,0.09,0.49}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+
+\usepackage{newunicodechar}
+\newunicodechar{µ}{\ifmmode\mu\else\textmu\fi}
+\newunicodechar{°}{\ifmmode^\circ\else\textdegree\fi}
+\newunicodechar{·}{\ifmmode\cdot\else\textperiodcentered\fi}
+\newunicodechar{×}{\ensuremath{\times}}
+\newunicodechar{±}{\ensuremath{\pm}}
+\newunicodechar{⊥}{\ensuremath{\perp}}
+\newunicodechar{⊗}{\ensuremath{\otimes}}
+\newunicodechar{⊕}{\ensuremath{\oplus}}
+\newunicodechar{∈}{\ensuremath{\in}}
+\newunicodechar{∉}{\ensuremath{\notin}}
+\newunicodechar{∃}{\ensuremath{\exists}}
+\newunicodechar{∀}{\ensuremath{\forall}}
+\newunicodechar{²}{\ensuremath{^{2}}}
+\newunicodechar{³}{\ensuremath{^{3}}}
+\newunicodechar{¹}{\ensuremath{^{1}}}
+\newunicodechar{⁰}{\ensuremath{^{0}}}
+\newunicodechar{⁴}{\ensuremath{^{4}}}
+\newunicodechar{⁵}{\ensuremath{^{5}}}
+\newunicodechar{⁶}{\ensuremath{^{6}}}
+\newunicodechar{⁷}{\ensuremath{^{7}}}
+\newunicodechar{⁸}{\ensuremath{^{8}}}
+\newunicodechar{⁹}{\ensuremath{^{9}}}
+\newunicodechar{⁺}{\ensuremath{^{+}}}
+\newunicodechar{⁻}{\ensuremath{^{-}}}
+\newunicodechar{₀}{\ensuremath{_{0}}}
+\newunicodechar{₁}{\ensuremath{_{1}}}
+\newunicodechar{₂}{\ensuremath{_{2}}}
+\newunicodechar{₃}{\ensuremath{_{3}}}
+\newunicodechar{₄}{\ensuremath{_{4}}}
+\newunicodechar{ₙ}{\ensuremath{_{n}}}
+\newunicodechar{ν}{\ensuremath{\nu}}
+\newunicodechar{Δ}{\ensuremath{\Delta}}
+\newunicodechar{Ω}{\ensuremath{\Omega}}
+\newunicodechar{α}{\ensuremath{\alpha}}
+\newunicodechar{β}{\ensuremath{\beta}}
+\newunicodechar{γ}{\ensuremath{\gamma}}
+\newunicodechar{δ}{\ensuremath{\delta}}
+\newunicodechar{ε}{\ensuremath{\varepsilon}}
+\newunicodechar{θ}{\ensuremath{\theta}}
+\newunicodechar{κ}{\ensuremath{\kappa}}
+\newunicodechar{λ}{\ensuremath{\lambda}}
+\newunicodechar{π}{\ensuremath{\pi}}
+\newunicodechar{ρ}{\ensuremath{\rho}}
+\newunicodechar{σ}{\ensuremath{\sigma}}
+\newunicodechar{τ}{\ensuremath{\tau}}
+\newunicodechar{←}{\ensuremath{\leftarrow}}
+\newunicodechar{→}{\ensuremath{\rightarrow}}
+\newunicodechar{∎}{\ensuremath{\blacksquare}}
+\newunicodechar{−}{\ensuremath{-}}
+\newunicodechar{∧}{\ensuremath{\wedge}}
+\newunicodechar{∫}{\ensuremath{\int}}
+\newunicodechar{≈}{\ensuremath{\approx}}
+\newunicodechar{≤}{\ensuremath{\leq}}
+\newunicodechar{≥}{\ensuremath{\geq}}
+\newunicodechar{⊆}{\ensuremath{\subseteq}}
+\newunicodechar{∞}{\ensuremath{\infty}}
+\newunicodechar{š}{\ifmmode\check{s}\else\v{s}\fi}
+\newunicodechar{✓}{\ensuremath{\checkmark}}
+\newunicodechar{≠}{\ensuremath{\neq}}
+\newunicodechar{↔}{\ensuremath{\leftrightarrow}}
+\newunicodechar{≪}{\ensuremath{\ll}}
+\newunicodechar{↛}{\ensuremath{\nrightarrow}}
+\newunicodechar{⇒}{\ensuremath{\Rightarrow}}
+\newunicodechar{∪}{\ensuremath{\cup}}
+\newunicodechar{⟨}{\ensuremath{\langle}}
+\newunicodechar{⟩}{\ensuremath{\rangle}}
+\newunicodechar{・}{\textperiodcentered}
+\newunicodechar{─}{-}
+\newunicodechar{│}{|}
+\newunicodechar{├}{+}
+\newunicodechar{└}{`}
+\newunicodechar{►}{>}
+
+\usepackage{xurl}
+\usepackage{bookmark}
+\usepackage{hyperref}
+
+\setcounter{secnumdepth}{-\maxdimen}
+\providecommand{\tightlist}{\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}}
+\providecommand{\passthrough}[1]{#1}
+
+\definecolor{openieAmber}{HTML}{D97706}
+\definecolor{openieAmberBg}{HTML}{FFFBEB}
+\definecolor{openieAmberBorder}{HTML}{F59E0B}
+\definecolor{openieSlate}{HTML}{334155}
+\definecolor{openieDark}{HTML}{0F172A}
+\definecolor{openieCodeBg}{HTML}{F8FAFC}
+\definecolor{openieCodeBorder}{HTML}{CBD5E1}
+\definecolor{openieBlue}{HTML}{0057B8}
+
+\hypersetup{
+  pdftitle={Post-POSIX Single-Level Stores and Contained Capability Kernels: Breaking the Byte-Stream Deserialization Tax and Ambient-Authority Agent Loops},
+  pdfauthor={David Charlot, Open Interface Engineering},
+  colorlinks=true,
+  linkcolor=openieBlue,
+  citecolor=openieBlue,
+  urlcolor=openieBlue,
+  pdfcreator={XeTeX / Tectonic — Open Interface Engineering}
+}
+
+\urlstyle{same}
+\setlength{\emergencystretch}{3em}
+\hfuzz=6pt
+\sloppy
+
+\newcommand{\openiefig}[3]{%
+  \IfFileExists{#1}{%
+    \includegraphics[width=#2\linewidth,height=0.70\textheight,keepaspectratio]{#1}%
+  }{%
+    \fcolorbox{openieCodeBorder}{openieCodeBg}{%
+      \parbox{0.92\linewidth}{\footnotesize\ttfamily Figure asset embedded in archival PDF; interactive/vector source: \url{#3}}%
+    }%
+  }%
+}
+
+\title{\vspace{-1.2em}\textbf{Post-POSIX Single-Level Stores and Contained Capability Kernels: Breaking the Byte-Stream Deserialization Tax and Ambient-Authority Agent Loops}}
+\author{\textbf{David Charlot, Open Interface Engineering}\\[0.15em]
+{\small Research paper $\cdot$ Open Interface Engineering $\cdot$ \href{https://research.openie.dev}{research.openie.dev}}}
+\date{\small 2026-12-01 $\cdot$ Web: \href{https://research.openie.dev/papers/post-posix-single-level-store/}{research.openie.dev/papers/post-posix-single-level-store/} $\cdot$ Archival PDF: \href{https://research.openie.dev/pdfs/post-posix-single-level-store.pdf}{/pdfs/post-posix-single-level-store.pdf} (\href{https://research.openie.dev/pdfs/latex/post-posix-single-level-store.tex}{.tex})}
+
+\begin{document}
+\maketitle
+\vspace{-0.6em}
+
+% OpenIE Measurement Honesty Callout Box
+\noindent\fcolorbox{openieAmberBorder}{openieAmberBg}{%
+  \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+    \small\color{openieDark}%
+    \textbf{Measurement.} Research paper, open topic, not a journal final. Synthesizes published \texttt{seL4}/\texttt{LionsOS}, Single-Level Store (\texttt{Multics}, \texttt{IBM i TIMI}, \texttt{Twizzler}, \texttt{Theseus}), and capability security evidence alongside Quad-Stack artifacts across \texttt{joule-os-sota}, \texttt{waios}, and \texttt{jouledb} (\texttt{2.92--5.07 ns} \texttt{WAIOS-SLS-ZC1} zero-copy bind vs.\ \texttt{85.34--111.73 $\mu$s} \texttt{POSIX} cold deserialize, \texttt{17.09$\times$} lower \texttt{Jetson Thor} \texttt{TI INA238} \texttt{measured\_j} vs.\ per-call \texttt{AIOS} \texttt{LLM} scheduling, crash-atomic \texttt{JOUARENA}, prospective \texttt{CinderReserveBank}, \texttt{+0} Ring-0 \texttt{LoC} added to \texttt{28,001}-line \texttt{JouleOS} kernel, and \texttt{250/250} \texttt{CALM} convergence). Physical \texttt{TI INA238} \texttt{measured\_j}, host \texttt{RAPL}/\texttt{AMU} \texttt{reported\_j}, and \texttt{est\_j} remain strictly separate. No fabricated citations.
+  }%
+}
+
+\vspace{6pt}
+% OpenIE Amber Left-Rule Summary Quote
+\noindent{\color{openieAmber}\vrule width 3pt}\hspace{8pt}%
+\parbox{\dimexpr\linewidth-11pt\relax}{%
+  \small\itshape\color{openieSlate}%
+  Diagnosing why legacy byte-stream operating systems and ambient-shell agent wrappers waste orders of magnitude in deserialization latency and silicon energy—and uniting formally verified microkernel capabilities, zero-copy single-level stores, crash-atomic arenas, and prospective microjoule reserves inside a sub-50k-line trusted computing base.
+}
+\vspace{6pt}
+
+{
+\small
+\setcounter{tocdepth}{2}
+\tableofcontents
+}
+\vspace{4pt}
+\hrule
+\vspace{8pt}
+
+\emph{1 December 2026. Companion systems: \href{https://research.openie.dev/products/jouleos/}{JouleOS} · \href{https://research.openie.dev/liquid-silicon/}{Liquid Silicon}. Data and code: \href{https://research.openie.dev/data/}{research.openie.dev/data/}.}
+
+\subsection{Abstract}\label{abstract}
+
+Operating systems shipping in 2026 divide into two structurally compromised categories. \emph{Past-Past} incumbents (\texttt{Linux}, Windows New Technology (\texttt{NT}), macOS hybrid kernel (\texttt{XNU}), and \texttt{Android}, rooted in \texttt{1970–2015} teletype and rotating-disk assumptions) force structured state and neural weights through Portable Operating System Interface (\texttt{POSIX}) byte-stream virtual filesystems (\texttt{VFS}), grant every process spawned under a user identifier (\texttt{UID}) ambient authority over credentials and sockets, embed \texttt{30M–60M} lines of privileged \texttt{C}/\texttt{C++} inside their trusted computing base (\texttt{TCB}), and treat physical energy as an uncounted afterthought. \emph{Past-Present} artificial-intelligence (\texttt{AI}) operating wrappers (\texttt{2023–2026}) leave this 1970s kernel foundation intact while adding new hazards: curated developer distributions with uncontained agent shell modes hand stochastic cloud models ambient \texttt{POSIX} authority, user-space large-language-model (\texttt{LLM}) syscall schedulers collapse the distinction between stochastic proposal and deterministic execution (\texttt{Proposer\ ==\ Disposer}), and cloud graphical-user-interface (\texttt{GUI}) wrappers burn datacenter watt-hours clicking legacy buttons at compounding multi-step error rates.
+
+This paper audits three decades of clean-slate operating-system research (\texttt{seL4}, \texttt{CertiKOS}, \texttt{Hubris}, \texttt{Asterinas}, \texttt{HarmonyOS\ Next}, \texttt{Fuchsia}, \texttt{Twizzler}, \texttt{Singularity}, \texttt{Barrelfish}, and Stanford \texttt{Cinder}), documents the candid engineering failure of our own early monolithic Ring-0 \texttt{Jamba-3B} kernel experiment (\texttt{ai-os}, where embedding a \texttt{1.8}-gigabyte model inside Ring 0 triggered \texttt{1}-to-\texttt{14}-megabyte kernel heap blowup and string-scan security theater), and presents the four-layer \textbf{Quad-Stack} synthesis (\texttt{seL4\ Microkit\ 2.1.0} + \texttt{JouleOS} + \texttt{waiOS} + \texttt{JouleDB}). Across physical Advanced Micro Devices (\texttt{AMD}) \texttt{Zen\ 5} under Linux Running Average Power Limit (\texttt{RAPL}), \texttt{Apple\ M3\ Ultra} under \texttt{XNU} Activity Monitor Unit (\texttt{AMU}), and \texttt{NVIDIA} (\texttt{Blackwell} architecture) \texttt{Jetson\ Thor} under a Texas Instruments (\texttt{TI}) rail-shunt monitor (\texttt{INA238}) measuring direct-current (\texttt{DC}) power, binding \texttt{41,824\ B} Hardware-Invariant Operating Substrate (\texttt{WAIOS}) Single-Level Store (\texttt{SLS}) zero-copy version-1 (\texttt{ZC1}) extents directly in place cuts cold operator load latency from \texttt{85.34–111.73\ µs} to \textbf{\texttt{2.92–5.07\ ns} (\texttt{22,029×–31,532×} speedup, \texttt{0} heap bytes)}, while replacing per-utterance \texttt{LLM} scheduling with a capability-contained \texttt{PreClassifier\ -\textgreater{}\ Tier-A} single-instruction-multiple-data (\texttt{SIMD}) 4-bit lookup-table (\texttt{LUT4}) \texttt{-\textgreater{}\ Tier-B} cascade governed by \texttt{CinderReserveBank} cuts latency \textbf{\texttt{13.15×–15.69×}}, reduces physical \texttt{TI\ INA238} \texttt{measured\_j} on \texttt{Jetson\ Thor} by \textbf{\texttt{17.09×} (\texttt{9.466\ J\ -\textgreater{}\ 0.554\ J})}, and adds \textbf{\texttt{+0} lines of code} to the \texttt{28,001}-line \texttt{JouleOS} Ring-0 kernel (\texttt{\textless{}\ 50,000}-line \texttt{TCB} ceiling).
+
+\textbf{In plain words}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Modern computers still pretend every piece of structured knowledge or neural memory is a 1970s paper-tape byte file: to use a tiny \texttt{42}-kilobyte operator, the operating system reads bytes off a virtual disk, copies them into user memory, and unpacks them onto a heap---taking \texttt{85} to \texttt{112} microseconds instead of \texttt{3} to \texttt{5} nanoseconds (\texttt{22,000×–31,500×} slower).
+\item
+  Recent ``\texttt{AI} operating systems'' either let cloud models run wild in a user's terminal with full access to private keys and battery power, or wake up a giant neural network to schedule every tiny action (\texttt{Proposer\ ==\ Disposer}), wasting \texttt{9×} to \texttt{17×} more physical chip energy.
+\item
+  By separating a tiny verified capability microkernel (\texttt{seL4} + \texttt{JouleOS}, under \texttt{50,000} lines) from a zero-copy Single-Level Store (\texttt{WAIOS-SLS-ZC1}), crash-atomic persistent arenas (\texttt{JOUARENA}), and strict microjoule bank accounts (\texttt{CinderReserveBank}), an agent executes \texttt{20–29\ µs} zero-float inference inside a read-only hardware-isolated protection domain and stops deterministically the instant its energy or capability grant runs out.
+\end{enumerate}
+
+\subsection{Terms and evidence labels}\label{terms-and-evidence-labels}
+
+\begin{itemize}
+\tightlist
+\item
+  POSIX, VFS, UID, TCB, OS, IPC, ABI, API, GUI, HMI, UX, QML, CLI, BPE, ASCII, UTF, JSON, GGUF, FP6: Portable Operating System Interface, virtual filesystem, user identifier, trusted computing base (or thread control block in \texttt{seL4} capability retyping), operating system, inter-process communication, application binary interface, application programming interface, graphical user interface, human-machine interface, user experience, Qt Modeling Language, command-line interface, byte-pair encoding, American Standard Code for Information Interchange, Unicode Transformation Format (\texttt{UTF-8}), JavaScript Object Notation, GPT-Generated Unified Format, and Fairphone 6 mobile target (\texttt{FP6})
+\item
+  CPU, GPU, NPU, MCU, ISA, SIMD, FPU, AVX, NEON, RVV, DMA, IOMMU, ACPI, EAS, DMAR, DRHD, BDF, PASID: central processing unit, graphics processing unit, neural processing unit, microcontroller unit, instruction set architecture, single instruction multiple data, floating-point unit, Advanced Vector Extensions (\texttt{AVX-512}), Arm Advanced SIMD (\texttt{NEON}), RISC-V Vector extension, direct memory access, input-output memory management unit, Advanced Configuration and Power Interface, Energy Aware Scheduling, DMA Remapping table, DMA Remapping Hardware Unit Definition, bus-device-function PCI identifier, and Process Address Space Identifier
+\item
+  AI, LLM, AIOS, AAIOS, KV, OOM, LoC, LOC, OSTD, SIP, CRDT, CALM, RO, OOB, PIN: artificial intelligence, large language model, LLM Agent Operating System (Mei et al.), Autonomous AI Operating System, key-value attention cache, out-of-memory fault, lines of code, Operating System Standard Library (Asterinas \texttt{Framekernel}), Software-Isolated Process (\texttt{Singularity}), conflict-free replicated data type, Consistency As Logical Monotonicity, read-only permission, out-of-bounds memory access, and Policy Invariant Number (\texttt{PIN\ 1..6}, enforcing \texttt{Proposer\ !=\ Disposer})
+\item
+  SLS, WAIOS, ZC1, WSLSZC01, JOUARENA, JSYN, LUT, LUT4, BPW, HV, Q24: Single-Level Store, Hardware-Invariant Operating Substrate (\texttt{waiOS}), zero-copy extent format v1 (\texttt{WAIOS-SLS-ZC1}, wire header \texttt{WSLSZC01}), crash-atomic persistent capability arena, \texttt{JouleDB} Weight Synapse container (\texttt{JSYN-v1}), lookup table (\texttt{SIMD-LUT4}), bits per weight, hypervector (\texttt{BinaryHV}), and signed 40.24 fixed-point ring
+\item
+  PD, CDT, CNode, TCB, NVM, NIC, CI, SOSP, OSDI, ASPLOS, ATC, YOLO: protection domain, Capability Derivation Tree, capability node table, thread control block (in \texttt{seL4} kernel objects), non-volatile memory, network interface controller, continuous integration, Symposium on Operating Systems Principles, Operating Systems Design and Implementation, Architectural Support for Programming Languages and Operating Systems, Annual Technical Conference, and uncontained ambient-authority agent execution (``You Only Look Once'' shell mode)
+\item
+  SMMU, VT: Arm System Memory Management Unit (\texttt{SMMUv3}) and Virtualization Technology for Directed I/O (\texttt{VT-d})
+\item
+  BLAKE3, SHA, XNU, AMU, RAPL, TI, INA238, DC, RAM, VRAM, DRAM, SRAM, NVMe, SLS-F1: \texttt{BLAKE3} 256-bit cryptographic hash, Secure Hash Algorithm (\texttt{SHA-256}), macOS hybrid kernel (\texttt{XNU}), Apple Activity Monitor Unit energy counters, Running Average Power Limit on-chip energy counters, Texas Instruments (\texttt{INA238} precision digital power monitor), direct current, random-access memory, video RAM, dynamic RAM, static RAM, Non-Volatile Memory Express, and Single-Level-Store study falsifier prefix (\texttt{SLS-F1} to \texttt{SLS-F6})
+\item
+  AMD, NVIDIA, AGX, ARM64, IBM, AS, NT, NEXT, PDP, USER, SAP, VM, WRITE, FP16, BF16, KB, MB, GB: Advanced Micro Devices, NVIDIA accelerated computing, Jetson \texttt{AGX} module family, 64-bit Arm architecture, International Business Machines (\texttt{IBM\ AS/400} / \texttt{IBM\ i}), Windows \texttt{NT}, \texttt{HarmonyOS\ NEXT}, Digital Equipment Corporation \texttt{PDP-11}, POSIX \texttt{\$USER} account environment variable, enterprise resource planning suite (\texttt{SAP}), Stage-2 virtual machine, \texttt{DMA} write operation (\texttt{DMA\_WRITE}), 16-bit floating point, Brain Floating Point 16, kilobyte, megabyte, and gigabyte
+\end{itemize}
+
+Every quantitative claim in this study carries an explicit source-epistemology label, and every energy measurement carries one of four orthogonal telemetry classes (\texttt{measured\_j\ ⊥\ reported\_j\ ⊥\ est\_j\ ⊥\ unmetered}) that are never summed across class boundaries:
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Label
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Epistemic scope
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{Projection} & A forward-looking scenario conditioned on stated workload or deployment assumptions \\
+\textbf{Company-reported} & A product specification, line-count figure, or performance metric stated by a vendor or distribution author without independent audit \\
+\textbf{Filed} & A statutory disclosure in a public regulatory or government audit filing \\
+\textbf{Literature / Reported} & A peer-reviewed research OS or benchmark measurement reported by external authors (\texttt{SOSP}, \texttt{OSDI}, \texttt{ASPLOS}, \texttt{EuroSys}, \texttt{arXiv}) \\
+\textbf{Measured} & A deterministic count, latency trace, or hardware energy reading from reproducible Open Interface Engineering repositories (\texttt{waiOS}, \texttt{JouleOS}, \texttt{JouleDB}; \texttt{Signed\ Provenance\ ·\ Self-Checked}), strictly separating \texttt{measured\_j} (\texttt{TI\ INA238} external DC shunt on NVIDIA Jetson AGX Thor), \texttt{reported\_j} (\texttt{Linux\ RAPL} on AMD Zen 5 and \texttt{XNU\ AMU} on Apple M3 Ultra), \texttt{est\_j} (analytical unit-cost models), and \texttt{unmetered} (line counts, \texttt{CapDL} object counts, and \texttt{CALM} convergence checks with \texttt{board\_metered:\ false}) \\
+\end{longtable}
+}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{1. Structural Diagnosis of ``Past-Past'' and ``Past-Present'' Operating Systems}\label{structural-diagnosis-of-past-past-and-past-present-operating-systems}
+
+\subsubsection{\texorpdfstring{1.1 Five Silicon-Strangling Abstractions of ``Past-Past'' Operating Systems (\texttt{1970–2015})}{1.1 Five Silicon-Strangling Abstractions of ``Past-Past'' Operating Systems (1970--2015)}}\label{five-silicon-strangling-abstractions-of-past-past-operating-systems-19702015}
+
+Mainstream general-purpose operating systems (\texttt{Linux}, \texttt{Windows\ NT}, \texttt{macOS/XNU}, and \texttt{Android}) inherit five foundational abstractions designed for \texttt{PDP-11} teletypes, single-core scalar processors, and millisecond magnetic disks:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Everything-is-a-Byte-Stream-File (\texttt{VFS} Deserialization Tax).} Structured tensors, capability schemas, and operator graphs cannot live natively as typed persistent memory objects; they must be flattened into byte files (\texttt{JSON}, \texttt{Protobuf}, \texttt{GGUF}), copied across \texttt{NVMe\ -\textgreater{}\ Kernel\ Page\ Cache\ -\textgreater{}\ User\ Buffer}, and parsed onto \texttt{malloc} heaps. As quantified in Sections 1 to 4, deserializing a single \texttt{41,824\ B} (\texttt{256\ ×\ 1024} \texttt{Block64}) neural operator costs \texttt{85.34–111.73\ µs} across modern \texttt{Zen\ 5}, \texttt{M3\ Ultra}, and \texttt{Jetson\ Thor} hosts versus \textbf{\texttt{2.92–5.07\ ns}} in a capability-mapped Single-Level Store---a \textbf{\texttt{22,029×–31,532×} cold-bind tax} (\texttt{Measured}).
+\item
+  \textbf{Ambient Authority (\texttt{UID\ ==\ Root-of-User-World}).} Under standard \texttt{POSIX} discretionary access control, every child script, package install hook, or coding agent launched under \texttt{\$USER} inherits ambient authority to read \texttt{\textasciitilde{}/.ssh} keys, cloud API tokens, browser session databases, and outbound network sockets {[}1{]}.
+\item
+  \textbf{Privileged Monolithic Bloat (\texttt{30M–60M} Lines of \texttt{C}/\texttt{C++} \texttt{TCB}).} Device drivers, filesystems, network stacks, and \texttt{ioctl} multiplexers execute inside Ring 0 alongside multi-gigabyte vendor user-space accelerator runtimes, placing formal end-to-end verification out of reach.
+\item
+  \textbf{Thermodynamic Blindness.} Physical energy consumption is hidden behind coarse \texttt{ACPI} power states or heuristic \texttt{EAS} task placement rather than accounted, subdivided, conserved, and cryptographically signed in integer microjoules.
+\item
+  \textbf{Cross-Vendor Numerical Drift.} Unpinned thread-scheduled floating-point reductions silently diverge across \texttt{AVX-512}, \texttt{NEON}, and \texttt{RVV} hosts, breaking state-machine replay and verifiable compute receipts (\href{https://research.openie.dev/papers/numeric-regime-reconciliation/}{\texttt{/papers/numeric-regime-reconciliation/}}).
+\end{enumerate}
+
+\subsubsection{\texorpdfstring{1.2 Three Traps of ``Past-Present'' Agent Operating Wrappers (\texttt{2023–2026})}{1.2 Three Traps of ``Past-Present'' Agent Operating Wrappers (2023--2026)}}\label{three-traps-of-past-present-agent-operating-wrappers-20232026}
+
+Recent ``AI-first'' operating environments attempt to modernize developer or enterprise workflows while leaving the \texttt{POSIX} foundation untouched---creating three distinct failure modes:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Trap A · Opinionated Ambient-Shell Wrappers (\texttt{Omarchy\ v4\ "Quattro"} Lineage).} Curated developer Linux distributions such as \texttt{Omarchy} (\texttt{Arch\ Linux\ +\ Hyprland\ +\ Quickshell\ +\ Limine/Snapper} {[}2{]}) rightly eliminate desktop configuration bloat, unify shell widgets into a single \texttt{QML} IPC process, and provide \texttt{Btrfs} snapshot rollbacks. Yet beneath the tiling window manager sits the unchanged \texttt{40M+}-line monolithic \texttt{Linux} kernel, \texttt{systemd}, and \texttt{POSIX} filesystems---and its signature autonomous agent mode (``\texttt{YOLO} mode'') grants stochastic cloud \texttt{LLM}s uncontained ambient shell authority (\texttt{Proposer\ ==\ Ambient\ POSIX\ Shell}), exposing user credentials, Docker sockets, and unbounded host power to a single prompt injection or runaway retry loop.
+\item
+  \textbf{Trap B · LLM-as-Kernel-Scheduler (\texttt{Rutgers\ AIOS} / \texttt{AAIOS} Lineage).} User-space agent operating layers such as \texttt{AIOS} (Mei et al.~{[}3{]}) queue ``LLM syscalls'' (context snapshotting, memory managers, tool dispatch) in Python/Redis atop \texttt{Linux}. Treating a stochastic, prompt-injectable \texttt{7B–70B} floating-point generator as the system's central dispatcher commits \textbf{\texttt{Proposer\ ==\ Disposer}}: preempting multi-gigabyte \texttt{KV} caches thrashes memory bandwidth, while waking a \texttt{24+}-step autoregressive loop on routine intents expends \textbf{\texttt{8.90×–17.09×} more silicon joules} and \textbf{\texttt{13.15×–15.69×} higher latency} than a deterministic-first capability cascade (\texttt{Measured}, evaluated in detail below).
+\item
+  \textbf{Trap C · Cloud Pixel-Clicking Desktop Wrappers (\texttt{Warmwind}-Class \texttt{GUI} Agents).} Streaming cloud \texttt{Linux} desktops where vision-language models click legacy \texttt{SAP} or browser buttons compounds per-action error exponentially: even at \texttt{95\%} single-click accuracy, a \texttt{10}-step routine degrades to \(0.95^{10} \approx 59.87\%\) completion (\texttt{Projection} from independent Bernoulli steps) while burning cloud \texttt{GPU} watt-hours to simulate human mouse movement over \texttt{POSIX} apps.
+\end{itemize}
+
+\subsubsection{\texorpdfstring{1.3 Four Structural Hypotheses (\texttt{H1} to \texttt{H4})}{1.3 Four Structural Hypotheses (H1 to H4)}}\label{four-structural-hypotheses-h1-to-h4}
+
+We formulate and test four hypotheses in ascending order:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{\texttt{H1} (Zero-Copy Single-Level-Store Bind Hypothesis):} Replacing \texttt{POSIX} byte-stream deserialization with \texttt{BLAKE3}-sealed, \texttt{32}-byte \texttt{joule.shape}-aligned \texttt{WAIOS-SLS-ZC1} capability extents eliminates \texttt{100\%} of weight heap allocations (\texttt{0\ B}) and accelerates cold operator binding by \texttt{\textgreater{}\ 20,000×} across \texttt{x86\_64} and \texttt{ARM64} hosts.
+\item
+  \textbf{\texttt{H2} (Contained Cascade \& Prospective \texttt{Cinder} Cutoff Hypothesis):} Enforcing \texttt{Proposer\ !=\ Disposer} (\texttt{PIN\ 1..6}) via a \texttt{0\ pJ} deterministic \texttt{PreClassifier\ -\textgreater{}\ Tier-A\ SIMD-LUT4\ -\textgreater{}\ Tier-B} cascade inside prospective \texttt{CinderReserveBank} microjoule sub-reserves reduces intent-stream energy by \texttt{\textgreater{}\ 8×–17×} relative to per-call \texttt{AIOS} \texttt{LLM} scheduling while halting runaway agent loops at exact step boundaries (\texttt{I1}/\texttt{I9} conserved).
+\item
+  \textbf{\texttt{H3} (Sub-\texttt{1\ MiB} \texttt{seL4} Protection-Domain Neural Containment Hypothesis):} Because \texttt{\#!{[}no\_std{]}} \texttt{\#!{[}forbid(unsafe\_code){]}} \texttt{0.461\ BPW} \texttt{SIMD-LUT4} operators execute in fixed integer memory without \texttt{std} or \texttt{malloc}, real \texttt{256\ ×\ 1024} neural routing fits inside a \texttt{1\ MiB} \texttt{seL4\ Microkit\ 2.1.0} protection domain with \texttt{IOMMU} read-only \texttt{DMA} guards, badge-authenticated \texttt{IPC}, and \texttt{100\%} \texttt{CDT} zero-scrub reclamation---adding \texttt{+0} lines to the Ring-0 kernel.
+\item
+  \textbf{\texttt{H4} (Crash-Atomic \texttt{JOUARENA} \& \texttt{CALM} Fleet Convergence Hypothesis):} Executing zero-copy inference directly over transactional \texttt{JOUARENA} slices (\texttt{I14}) survives mid-commit power-loss rollbacks with \texttt{0}-bit \texttt{Q24} drift, while \texttt{CALM} join-semilattice state replication converges \texttt{100\%} of chaotic multi-host gossip permutations without global locks while rejecting uncalibrated energy claims (\texttt{I17}).
+\end{itemize}
+
+\begin{center}
+\openiefig{../../figures/post-posix-single-level-store/posix-deserialization-tax.png}{0.95}{https://research.openie.dev/figures/post-posix-single-level-store/posix-deserialization-tax.svg}
+\end{center}
+
+\emph{Figure 1. Left: Elimination of the \texttt{POSIX} \texttt{VFS} byte-stream deserialization pipeline via \texttt{WAIOS-SLS-ZC1} zero-copy capability binding. Right: Measured cold-bind (\texttt{22,029×–31,532×}) and cold-load-plus-infer (\texttt{4.28×–4.97×}) speedups across \texttt{AMD\ Zen\ 5}, \texttt{Apple\ M3\ Ultra}, and \texttt{NVIDIA\ Jetson\ Thor} (\texttt{0}-bit \texttt{Q24} parity). A \href{https://research.openie.dev/figures/post-posix-single-level-store/posix-deserialization-tax.png}{PNG copy} is provided.}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{\texorpdfstring{2. Clean-Slate Operating-System Landscape Audit (\texttt{1995–2026})}{2. Clean-Slate Operating-System Landscape Audit (1995--2026)}}\label{clean-slate-operating-system-landscape-audit-19952026}
+
+To situate the \textbf{Quad-Stack} (\texttt{seL4} + \texttt{JouleOS} + \texttt{waiOS} + \texttt{JouleDB}) rigorously within operating-systems research, Table 2 audits eight foundational kernel and storage lineages (\texttt{Literature\ /\ Reported} and \texttt{Company-reported}):
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Operating-system lineage
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Principal architectural contribution
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Structural gap for autonomous post-POSIX computing
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Quad-Stack architectural synthesis
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{Formally verified capability microkernels} --- \texttt{seL4} {[}4{]}, \texttt{CertiKOS} {[}5{]}, \texttt{Hubris} {[}6{]}, \texttt{Genode} & Machine-checked functional correctness \& integrity (\texttt{seL4} \texttt{\textasciitilde{}10k} \texttt{LoC} \texttt{C}), static \texttt{Microkit}/\texttt{Hubris} task isolation, explicit \texttt{Untyped::retype} memory capabilities & Designed around static embedded \texttt{C}/Rust control loops; provide no native Single-Level Store, no prospective microjoule reserves, and no cross-ISA sub-bit neural substrate & Retains \texttt{seL4} \texttt{Microkit\ 2.1.0} + \texttt{\textless{}\ 50k} \texttt{LoC} \texttt{JouleOS} capability \texttt{TCB} (\texttt{28,001} \texttt{LoC} \texttt{x86\_64}, \texttt{36,828} \texttt{FP6}) while mounting \texttt{WAIOS-SLS-ZC1} and \texttt{Cinder} reserves in Ring 3 \\
+\textbf{Safe-Rust \texttt{POSIX} framekernels} --- \texttt{Asterinas} (\texttt{OSTD}) {[}7{]}, \texttt{Redox}, \texttt{Theseus} {[}8{]} & \texttt{Asterinas} isolates \texttt{unsafe} Rust inside a small \texttt{OSTD} framekernel; \texttt{Theseus} demonstrates intralingual compiler-managed zero-copy state & \texttt{Asterinas} and \texttt{Redox} preserve compatibility with \texttt{200+} \texttt{Linux}/\texttt{POSIX} syscalls, re-importing byte-stream \texttt{VFS} serialization overhead & Uses \texttt{\#!{[}forbid(unsafe\_code){]}} Rust across Ring-3 compute (\texttt{waiOS}) while replacing \texttt{POSIX} \texttt{VFS} hot paths with \texttt{2.92\ ns} \texttt{WAIOS-SLS-ZC1} capability views \\
+\textbf{Commercial capability microkernels} --- \texttt{Fuchsia} (\texttt{Zircon}) \& \texttt{HarmonyOS\ NEXT} (\texttt{HongMeng}) {[}9{]} & Handle-based object capabilities, low-latency channels, and removal of legacy \texttt{Linux}/\texttt{Android} runtimes (\texttt{HarmonyOS\ NEXT}, \texttt{Company-reported}) & Retain \texttt{POSIX} \texttt{musl}/\texttt{fdio} file shims, lock neural execution to proprietary single-vendor \texttt{NPU} stacks, and emit no cryptographic joule receipts & Open \texttt{11}-ISA bit-exactness (\texttt{H\_proc\ =\ 0}) + \texttt{BLAKE3}/\texttt{Ed25519}/\texttt{SHA-256} Merkle hardware energy receipts \\
+\textbf{Zero-copy Single-Level Stores} --- \texttt{IBM\ AS/400} (\texttt{IBM\ i}), \texttt{Twizzler} {[}10{]}, \texttt{Singularity} (\texttt{SIP}s) {[}11{]} & \texttt{Twizzler} provides invariant persistent pointers across \texttt{NVM} without serialization; \texttt{Singularity} demonstrated zero-copy typed exchange heaps & Predated sub-bit \texttt{0.461\ BPW} neural operators, hardware-shunt energy conservation, and Kulisch exact distributed ledgers & Combines \texttt{JOUARENA} (\texttt{I14}) crash-atomic slices + \texttt{WAIOS-SLS-ZC1} (\texttt{I16} \texttt{32\ B} \texttt{joule.shape} + \texttt{BLAKE3} seal) for zero-copy neural and relational state \\
+\textbf{Multikernels} --- \texttt{Barrelfish} {[}12{]} & Treats a heterogeneous machine as a distributed message-passing network of independent cores rather than shared-lock cache coherence & Explicit consensus protocols required manual tuning without \texttt{CALM} semilattice proofs or thermodynamic routing & Pairs \texttt{Barrelfish}-style per-locus \texttt{CoordinateProfile}s with \texttt{CALM} \texttt{JoinSemilattice} gossip (\texttt{0} barriers) and \texttt{I17} calibration gates \\
+\textbf{Energy-accounting kernels} --- \texttt{ECOSystem} {[}13{]} \& Stanford \texttt{Cinder} {[}14{]} & First-class kernel \textbf{Reserves} and \textbf{Taps} (\texttt{subdivide}, proportional consumption, revocation reclamation) bounding mobile battery drain & Local single-device counters only; lacked \texttt{4,352}-bit exact Kulisch fleet aggregation, cryptographic receipts, and \texttt{Tier-A} sub-bit lowering & Unifies retrospective \texttt{I1} \texttt{EnergyAccount}, prospective \texttt{CinderReserveBank} (\texttt{I8} subdivide + \texttt{I9} reclaim), and \texttt{4,352}-bit Kulisch \texttt{JouleDB} Merkle ledgers \\
+\end{longtable}
+}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{\texorpdfstring{3. Archaeological Post-Mortem of \texttt{ai-os} and the Four-Layer Quad-Stack}{3. Archaeological Post-Mortem of ai-os and the Four-Layer Quad-Stack}}\label{archaeological-post-mortem-of-ai-os-and-the-four-layer-quad-stack}
+
+\subsubsection{\texorpdfstring{3.1 Candid Lessons from \texttt{ai-os} (\texttt{Phase\ 1} Ring-0 \texttt{LLM} Failure to \texttt{Phase\ 2} \texttt{seL4} Pivot)}{3.1 Candid Lessons from ai-os (Phase 1 Ring-0 LLM Failure to Phase 2 seL4 Pivot)}}\label{candid-lessons-from-ai-os-phase-1-ring-0-llm-failure-to-phase-2-sel4-pivot}
+
+Before arriving at the Quad-Stack (\texttt{waiOS-H37} and \texttt{waiOS-H38}), our January--March 2026 \texttt{ai-os} prototype ran two architectural experiments whose failures directly shaped the final design (\texttt{Measured} internal repository audit):
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{\texttt{Phase\ 1} (\texttt{ai-os} Monolithic Ring-0 \texttt{Jamba-3B} Kernel --- Failed on \texttt{TCB} \& Security):} \texttt{Phase\ 1} correctly diagnosed \texttt{POSIX} \texttt{Disk\ -\textgreater{}\ VFS\ -\textgreater{}\ Heap\ -\textgreater{}\ VRAM} copying as wasteful and attempted to replace folder trees with semantic \texttt{NeuralFS} indexing and ephemeral intent surfaces. However, embedding a \texttt{1.8\ GB} \texttt{Jamba-Reasoning-3B} (\texttt{Q4\_K\_M} \texttt{GGUF}) model, \texttt{BPE} tokenizer, and \texttt{wasmi} interpreter \emph{directly inside Ring 0} caused \texttt{1\ MB\ -\textgreater{}\ 14\ MB} kernel heap hot-spotting (\texttt{OOM} pressure), exploded the privileged \texttt{TCB}, and reduced security (\texttt{virtio-hal/src/sky\_compute.rs}) to scanning raw \texttt{*mut\ f32} buffers for literal \texttt{ASCII} \texttt{"rm\ "} and \texttt{"kill"} substrings---demonstrating concretely why a stochastic model or string filter inside Ring 0 cannot enforce isolation.
+\item
+  \textbf{\texttt{Phase\ 2} (\texttt{ai-os} \texttt{seL4\ Microkit\ 2.1.0} Pivot --- Stalled on \texttt{std} Model Size):} Recognizing Ring-0 bloat, \texttt{Phase\ 2} pivoted to \texttt{seL4} (\texttt{sel4.elf}) + \texttt{Microkit\ 2.1.0} (\texttt{aios.system}), splitting \texttt{root\_task} (\texttt{priority\ =\ 254}) from \texttt{ai\_engine} (\texttt{priority\ =\ 128}) over shared physical memory (\texttt{0x10000000}), \texttt{BootInfo} \texttt{Untyped::retype} allocation, \texttt{zero\_and\_free} frame scrubbing, and \texttt{ACPI} \texttt{VT-d} \texttt{DMAR}/\texttt{DRHD} \texttt{IOMMU} \texttt{SkyTensor} bounds. Yet \texttt{ai\_engine.c} stalled returning mock \texttt{C} strings because a \texttt{1.8\ GB} floating-point \texttt{LLM} + \texttt{std} runtime could not fit inside a \texttt{\#!{[}no\_std{]}} \texttt{1\ MiB} \texttt{Microkit} protection domain.
+\end{enumerate}
+
+\subsubsection{\texorpdfstring{3.2 The Four-Layer Quad-Stack Resolution (\texttt{+0} Ring-0 Lines Added)}{3.2 The Four-Layer Quad-Stack Resolution (+0 Ring-0 Lines Added)}}\label{the-four-layer-quad-stack-resolution-0-ring-0-lines-added}
+
+Uniting \texttt{seL4} (\texttt{ai-os}), \texttt{JouleOS}, \texttt{waiOS}, and \texttt{JouleDB} resolves every gap of \texttt{Phase\ 1} and \texttt{Phase\ 2}:
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Layer
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Subsystem \& repository
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Architectural responsibility \& invariants enforced
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{\texttt{Layer-0} · Hardware \& \texttt{DMA} Isolation} & \texttt{seL4\ Microkit\ 2.1.0} + \texttt{sel4\_and\_federated\_mesh.rs} & \texttt{Sel4UntypedArena} buddy retyping (\texttt{CNode\ -\textgreater{}\ \{TCB,\ Notification,\ SlsTensorExtent\}}), recursive \texttt{CDT} \texttt{zero\_and\_free} scrubbing (\texttt{74,816\ B} verified \texttt{100\%} zeroed), \texttt{IommuSkyTensorTable} \texttt{(bdf,\ pasid)} read-only \texttt{DMA} bounds, and badge-authenticated \texttt{IPC} (\texttt{0xDEAD} unbadged calls rejected) \\
+\textbf{\texttt{Layer-1} · Capability \& Energy Microkernel} & \texttt{JouleOS} (\texttt{joule-os-sota}) {[}15{]} & \texttt{\textless{}\ 50,000}-line capability \texttt{TCB} (\texttt{28,001} \texttt{LoC} \texttt{x86\_64}, \texttt{36,828} \texttt{LoC} \texttt{FP6}, \textbf{\texttt{+0} \texttt{LoC} added to \texttt{joule-os-kernel}}), \texttt{I1} integer \texttt{EnergyAccount}, \texttt{CinderReserveBank} (\texttt{I8} subdivision + \texttt{I9} revocation reclaim), \texttt{I14} crash-atomic \texttt{JOUARENA}, \texttt{I16} \texttt{32\ B} \texttt{joule.shape}, and \texttt{PIN\ 1..6} (\texttt{Proposer\ !=\ Disposer}) \\
+\textbf{\texttt{Layer-2} · Deterministic Sub-Bit \& Ring Compute} & \texttt{waiOS} (\texttt{hardware-invariance}) & \texttt{\#!{[}no\_std{]}} \texttt{\#!{[}forbid(unsafe\_code){]}} \texttt{0.461\ BPW} \texttt{SIMD-LUT4} (\texttt{41,824\ B} \texttt{256\ ×\ 1024} \texttt{Block64} extent \textbf{fitting effortlessly inside \texttt{Layer-0}'s \texttt{1\ MiB} \texttt{Microkit} \texttt{PD}!}), \texttt{WAIOS-SLS-ZC1} zero-copy views, \texttt{Ring\ R8} \texttt{Dot2}, and \texttt{4,352}-bit Kulisch superaccumulators \\
+\textbf{\texttt{Layer-3} · Semantic \& Merkle Persistence} & \texttt{JouleDB} + \texttt{mesh-core} & \texttt{WeightDB} \texttt{JSYN-v1} + \texttt{10,000}-bit \texttt{BinaryHV} associative recall (realizing \texttt{NeuralFS} in Ring 3 with \texttt{0} Ring-0 heap bytes), \texttt{SHA-256} Merkle \texttt{LedgerEnergyReceipt} trees, and \texttt{CALM} \texttt{JoinSemilattice} fleet state convergence \\
+\end{longtable}
+}
+
+Formally, prospective \texttt{CinderReserveBank} accounting enforces two conservation equations across every agent delegation tree. When a parent reserve with balance \(B_0\) subdivides grants \(g_1, \dots, g_m\) (\texttt{I8}: \(\sum_{i=1}^{m} g_i \le B_0\)) to untrusted agent protection domains that expend \(s_i \le g_i\) microjoules before completion, cutoff, or \texttt{CDT} revocation (\texttt{I9}), the post-reclamation balance \(B_{\text{final}}\) satisfies:
+
+\[B_{\text{final}} = \left(B_0 - \sum_{i=1}^{m} g_i\right) + \sum_{i=1}^{m} (g_i - s_i) = B_0 - \sum_{i=1}^{m} s_i \ge 0\]
+
+An uncontained ``\texttt{YOLO}-mode'' retry storm cannot drain system power: the instant child reserve \(i\) reaches \(g_i - s_i = 0\), the capability tap closes deterministically at the exact instruction boundary (\texttt{step\ 25\ /\ 25} in our \texttt{Anti-YOLO} stress harness).
+
+\subsubsection{\texorpdfstring{3.3 Binary Layout of \texttt{WAIOS-SLS-ZC1} Extents and \texttt{I16} \texttt{joule.shape} Headers}{3.3 Binary Layout of WAIOS-SLS-ZC1 Extents and I16 joule.shape Headers}}\label{binary-layout-of-waios-sls-zc1-extents-and-i16-joule.shape-headers}
+
+Why does \texttt{POSIX} deserialization cost \texttt{85–112\ µs} for a \texttt{41,824\ B} tensor when \texttt{DRAM} bandwidth exceeds \texttt{100–800\ GB/s}? In a conventional \texttt{POSIX} + \texttt{GGUF} or \texttt{SafeTensors} workflow, opening an operator crosses the user/kernel boundary (\texttt{openat}, \texttt{fstat}, \texttt{read} or unaligned \texttt{mmap}), parses variable-length \texttt{JSON} or key-value headers onto \texttt{malloc}-allocated string maps, validates shape metadata dynamically, and copies packed weight blocks into \texttt{64\ B}-aligned heap buffers.
+
+\texttt{WAIOS-SLS-ZC1} eliminates every dynamic parse and copy step by enforcing a fixed, statically aligned capability extent contract directly inside the Single-Level Store:
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Byte offset
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Field identifier
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Size (\texttt{B})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Structural invariant enforced at \texttt{ZeroCopyBlock64View::bind}
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\texttt{0..8} & \texttt{magic} (\texttt{WSLSZC01}) & \texttt{8} & Constant \texttt{64}-bit wire tag; any byte-stream or version mismatch aborts in \texttt{O(1)} \\
+\texttt{8..40} & \texttt{joule\_shape} (\texttt{I16}) & \texttt{32} & Fixed \texttt{JouleOS} \texttt{I16} descriptor encoding rows (\texttt{256}), cols (\texttt{1024}), \texttt{Block64} count, \texttt{Q24} global scale, and worst-case cycle/microjoule bound \\
+\texttt{40..72} & \texttt{blake3\_seal} & \texttt{32} & \texttt{256}-bit \texttt{BLAKE3} digest computed over \texttt{joule\_shape\ \textbar{}\textbar{}\ payload}; verified once at arena seal/mount \\
+\texttt{72..41,824} & \texttt{block64\_payload} & \texttt{41,752} & \texttt{64\ B} cache-line-aligned \texttt{0.461\ BPW} \texttt{Block64} lookup indices + \texttt{u8} row/column gains; addressed directly in place (\texttt{0} heap \texttt{B}) \\
+\end{longtable}
+}
+
+Because \texttt{ZeroCopyBlock64View\textless{}\textquotesingle{}a\textgreater{}} borrows \texttt{\&\textquotesingle{}a\ {[}u8{]}} directly from a read-only \texttt{seL4} shared-memory frame or a durable \texttt{JOUARENA} \texttt{Handle\textless{}PSlice\textless{}u8\textgreater{}\textgreater{}} under \texttt{\#!{[}forbid(unsafe\_code){]}}, binding checks slice length, alignment, magic, and seal metadata in \textbf{\texttt{2.92–5.07\ ns}} (\texttt{\textasciitilde{}10–18} processor clock cycles) without invoking a single kernel syscall or heap allocator.
+
+\subsubsection{\texorpdfstring{3.4 Capability Retyping, \texttt{IOMMU} \texttt{SkyTensor} Guards, and \texttt{CDT} Zero-Scrubbing}{3.4 Capability Retyping, IOMMU SkyTensor Guards, and CDT Zero-Scrubbing}}\label{capability-retyping-iommu-skytensor-guards-and-cdt-zero-scrubbing}
+
+To ensure untrusted agent protection domains cannot corrupt \texttt{SLS} extents or leak sensitive state across sessions, \texttt{Layer-0} (\texttt{sel4\_and\_federated\_mesh.rs}) enforces three hardware-backed capability invariants:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Deterministic \texttt{Sel4UntypedArena} buddy retyping.} Rather than linking a dynamic kernel heap allocator (\texttt{kmalloc}), a \texttt{1,048,576\ B} (\texttt{1\ MiB}) physical untyped memory region \(U_0\) splits deterministically into disjoint capability slots:
+\end{enumerate}
+
+\[U_0 \xrightarrow{\text{retype}} \mathcal{C}_{\text{root}} \oplus \mathcal{T}_{\text{ai}} \oplus \mathcal{N}_{\text{doorbell}} \oplus \mathcal{E}_{\text{SLS}}(\text{perms} = \text{RO},\; 41{,}824\text{ B}) \oplus \mathcal{S}_{\text{scratch}}(32{,}992\text{ B})\]
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{1}
+\tightlist
+\item
+  \textbf{Hardware \texttt{IOMMU} \texttt{(bdf,\ pasid)} \texttt{SkyTensor} \texttt{DMA} isolation.} When an accelerator (\texttt{GPU}, \texttt{NPU}, or \texttt{NIC}) accesses an \texttt{SLS} extent, \texttt{IommuSkyTensorTable} programs second-stage \texttt{VT-d} / \texttt{SMMUv3} translation entries keyed by PCI \texttt{(bdf,\ pasid)} strictly over the read-only \texttt{{[}base,\ base\ +\ 41,824)} physical page range. Any rogue write (\texttt{DMA\_WRITE} to a \texttt{RO} grant) or out-of-bounds read (\texttt{addr\ \textgreater{}=\ base\ +\ len}) faults immediately in hardware before touching host \texttt{DRAM}.
+\item
+  \textbf{Recursive \texttt{CDT} revocation and physical zero-scrubbing (\texttt{74,816\ B}).} When an agent session terminates or trips its \texttt{Cinder} energy cutoff, revoking its parent \texttt{CNode} capability recursively walks every child frame in the Capability Derivation Tree (\texttt{74,816\ B} across tensor and scratch pages), overwrites every byte with \texttt{0x00}, verifies zero residual non-zero bytes, and coalesces buddy blocks back into \(U_0\).
+\end{enumerate}
+
+\subsubsection{\texorpdfstring{3.5 Cross-Repository Integration Matrix (\texttt{waiOS} + \texttt{JouleOS} + \texttt{JouleDB})}{3.5 Cross-Repository Integration Matrix (waiOS + JouleOS + JouleDB)}}\label{cross-repository-integration-matrix-waios-jouleos-jouledb}
+
+Unlike conceptual operating-system proposals evaluated solely in standalone simulators, the Quad-Stack executes across three production Rust workspaces under continuous cross-target verification (\texttt{Measured}):
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Workspace \& module
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Target environments verified
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Key exported primitive
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Audited invariant status
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{\texttt{JouleOS}} (\texttt{joule-energy}, \texttt{joule-os-engine-waios}, \texttt{joule-os-tcb}) & \texttt{x86\_64}, \texttt{ARM64} (\texttt{Fairphone\ 6} \texttt{FP6}), \texttt{-\/-no-default-features} bare-metal & \texttt{CinderReserveBank}, \texttt{verify\_and\_reconcile\_kulisch}, \texttt{WaiOsSlsRouterEngine} & \texttt{15\ /\ 15} \texttt{joule-os-tcb} (\texttt{I10}/\texttt{I11}) gates pass; \textbf{\texttt{28,001\ /\ 50,000} Ring-0 \texttt{LoC} (\texttt{+0} added)} \\
+\textbf{\texttt{waiOS}} (\texttt{waios-jouleos}, \texttt{cinder\_and\_zerocopy\_sls}, \texttt{quadstack.rs}) & \texttt{Zen\ 5}, \texttt{M3\ Ultra}, \texttt{Jetson\ Thor}, \texttt{x86\_64-unknown-none}, \texttt{riscv64gc-unknown-none-elf} & \texttt{ZeroCopyBlock64View::bind}, \texttt{Sel4UntypedArena}, \texttt{IommuSkyTensorTable} & \texttt{\#!{[}no\_std{]}} \texttt{\#!{[}forbid(unsafe\_code){]}}; \texttt{0}-bit \texttt{Q24} parity (\texttt{b46ddf6f...4cef98}) \\
+\textbf{\texttt{JouleDB}} (\texttt{joule-db-weights}, \texttt{joule-db-ledger}, \texttt{mesh-core}) & Multi-node \texttt{Linux} + \texttt{macOS} + \texttt{ARM64} edge cluster & \texttt{forward\_simd\_lut4\_q24}, \texttt{ingest\_jouleos\_receipts\_into\_ledger}, \texttt{CALM} gossip & \texttt{4,352}-bit Kulisch Merkle conservation + \texttt{250\ /\ 250} \texttt{CALM} convergence (\texttt{f4f89cf5...}) \\
+\end{longtable}
+}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{\texorpdfstring{4. Multi-Host Empirical Evaluation (\texttt{AMD\ Zen\ 5}, \texttt{Apple\ M3\ Ultra}, \texttt{NVIDIA\ Jetson\ Thor})}{4. Multi-Host Empirical Evaluation (AMD Zen 5, Apple M3 Ultra, NVIDIA Jetson Thor)}}\label{multi-host-empirical-evaluation-amd-zen-5-apple-m3-ultra-nvidia-jetson-thor}
+
+\subsubsection{\texorpdfstring{4.1 Eliminating the \texttt{POSIX} Deserialization Tax (\texttt{H1} Verification)}{4.1 Eliminating the POSIX Deserialization Tax (H1 Verification)}}\label{eliminating-the-posix-deserialization-tax-h1-verification}
+
+Mapping a \texttt{41,824\ B} (\texttt{256\ ×\ 1024} \texttt{Block64}) operator with an embedded \texttt{32\ B} \texttt{I16} \texttt{joule.shape} header and \texttt{256}-bit \texttt{BLAKE3} seal directly via \texttt{ZeroCopyBlock64View::bind} (\texttt{WAIOS-SLS-ZC1}) versus legacy \texttt{POSIX} file read + deserialization (\texttt{Measured}, \texttt{Signed\ Provenance\ ·\ Self-Checked}):
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Physical silicon host \& architecture
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Legacy \texttt{POSIX} cold deserialize
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\texttt{WAIOS-SLS-ZC1} zero-copy bind
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Cold-bind speedup (\texttt{Heap\ B})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Cold load + \texttt{SIMD-LUT4} infer (\texttt{POSIX} \(\to\) \texttt{SLS})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+End-to-end speedup
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Cross-host \texttt{Q24} \texttt{BLAKE3} digest
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{\texttt{AMD\ Zen\ 5}} (\texttt{fw2}, \texttt{x86\_64}) & \texttt{85.34\ µs} & \textbf{\texttt{3.58\ ns}} & \textbf{\texttt{23,852×}} (\texttt{0\ B}) & \texttt{93.20\ µs} \(\to\) \textbf{\texttt{20.94\ µs}} & \textbf{\texttt{4.45×}} & \texttt{b46ddf6f...4cef98} (\textbf{Exact}) \\
+\textbf{\texttt{Apple\ M3\ Ultra}} (\texttt{build}, \texttt{ARM64}) & \texttt{91.98\ µs} & \textbf{\texttt{2.92\ ns}} & \textbf{\texttt{31,532×}} (\texttt{0\ B}) & \texttt{100.86\ µs} \(\to\) \textbf{\texttt{20.30\ µs}} & \textbf{\texttt{4.97×}} & \texttt{b46ddf6f...4cef98} (\textbf{Exact}) \\
+\textbf{\texttt{NVIDIA\ Jetson\ Thor}} (\texttt{thor}, \texttt{ARM64}) & \texttt{111.73\ µs} & \textbf{\texttt{5.07\ ns}} & \textbf{\texttt{22,029×}} (\texttt{0\ B}) & \texttt{124.36\ µs} \(\to\) \textbf{\texttt{29.07\ µs}} & \textbf{\texttt{4.28×}} & \texttt{b46ddf6f...4cef98} (\textbf{Exact}) \\
+\end{longtable}
+}
+
+\begin{center}
+\openiefig{../../figures/post-posix-single-level-store/quadstack-cinder-containment.png}{0.95}{https://research.openie.dev/figures/post-posix-single-level-store/quadstack-cinder-containment.svg}
+\end{center}
+
+\emph{Figure 2. Left: Unified four-layer Quad-Stack architecture (\texttt{+0} Ring-0 \texttt{LoC} added to \texttt{28,001}-line \texttt{JouleOS} kernel). Right: Hardware energy and latency reduction of the \texttt{Cinder}-contained cascade versus per-utterance \texttt{AIOS} \texttt{LLM} scheduling across \texttt{128} intents, keeping \texttt{TI\ INA238} \texttt{measured\_j} strictly separate from \texttt{XNU\ AMU} and \texttt{Linux\ RAPL} \texttt{reported\_j}. A \href{https://research.openie.dev/figures/post-posix-single-level-store/quadstack-cinder-containment.png}{PNG copy} is provided.}
+
+\subsubsection{\texorpdfstring{4.2 Contained Cascade vs.~Per-Call \texttt{AIOS} Scheduling \& \texttt{seL4} \texttt{Microkit} \texttt{PD} Execution (\texttt{H2} \& \texttt{H3})}{4.2 Contained Cascade vs.~Per-Call AIOS Scheduling \& seL4 Microkit PD Execution (H2 \& H3)}}\label{contained-cascade-vs.-per-call-aios-scheduling-sel4-microkit-pd-execution-h2-h3}
+
+Across a \texttt{128}-intent stream (\texttt{112} deterministic \texttt{PreClassifier} matches at \texttt{0\ pJ} neural overhead, \texttt{16} ambiguous escalations resolved in single-pass \texttt{Tier-A} \texttt{ZeroCopyBlock64View} \texttt{SIMD-LUT4}, and \texttt{8} generative \texttt{Tier-B} slot extractions) compared against \texttt{AIOS}-style \texttt{24}-step \texttt{LLM} scheduling on every utterance (\texttt{Measured}):
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Silicon host \& telemetry class
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\texttt{AIOS} per-call latency \(\to\) Contained cascade
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Latency speedup
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\texttt{AIOS} energy \(\to\) Contained cascade
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Hardware joule reduction
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Isolated \texttt{seL4} \texttt{PD} \texttt{SIMD-LUT4} (\texttt{1,000} calls)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\texttt{IOMMU} / \texttt{Badge} / \texttt{74,816\ B} \texttt{CDT} scrub
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{\texttt{NVIDIA\ Jetson\ Thor}} (\texttt{TI\ INA238} \textbf{\texttt{measured\_j}}) & \texttt{356.82\ ms} \(\to\) \textbf{\texttt{22.77\ ms}} & \textbf{\texttt{15.67×}} & \texttt{9.466\ J} \(\to\) \textbf{\texttt{0.554\ J}} & \textbf{\texttt{17.09×} lower \texttt{measured\_j}} & \textbf{\texttt{29.25\ µs/call}} (\texttt{659.2\ µJ/call} \texttt{measured\_j}) & \texttt{RO}+\texttt{OOB} blocked · \texttt{0xDEAD} blocked · \texttt{100\%} zeroed \\
+\textbf{\texttt{Apple\ M3\ Ultra}} (\texttt{XNU\ AMU} \texttt{reported\_j}) & \texttt{248.65\ ms} \(\to\) \textbf{\texttt{15.84\ ms}} & \textbf{\texttt{15.69×}} & \texttt{1.244\ J} \(\to\) \textbf{\texttt{0.080\ J}} & \textbf{\texttt{15.47×} lower \texttt{reported\_j}} & \textbf{\texttt{22.16\ µs/call}} (\texttt{79.8\ µJ/call} \texttt{reported\_j}) & \texttt{RO}+\texttt{OOB} blocked · \texttt{0xDEAD} blocked · \texttt{100\%} zeroed \\
+\textbf{\texttt{AMD\ Zen\ 5}} (\texttt{Linux\ RAPL} \texttt{reported\_j}) & \texttt{276.89\ ms} \(\to\) \textbf{\texttt{21.06\ ms}} & \textbf{\texttt{13.15×}} & \texttt{19.464\ J} \(\to\) \textbf{\texttt{2.188\ J}} & \textbf{\texttt{8.90×} lower \texttt{reported\_j}} & \textbf{\texttt{20.58\ µs/call}} (\texttt{873.7\ µJ/call} \texttt{reported\_j}) & \texttt{RO}+\texttt{OOB} blocked · \texttt{0xDEAD} blocked · \texttt{100\%} zeroed \\
+\end{longtable}
+}
+
+Under adversarial infinite-retry injection (\texttt{Anti-YOLO} test), \texttt{CinderReserveBank} halted the rogue agent deterministically at step \texttt{25\ /\ 25} across all three hosts with exact \texttt{I1}/\texttt{I9} microjoule conservation, while \texttt{15\ /\ 15} \texttt{joule-os-tcb} (\texttt{I10}/\texttt{I11}) gates verified \textbf{\texttt{28,001\ /\ 50,000} Ring-0 lines} (\texttt{+0} lines added).
+
+\subsubsection{\texorpdfstring{4.3 Crash-Atomic \texttt{JOUARENA} Persistence and \texttt{CALM} \texttt{250\ /\ 250} Fleet Convergence (\texttt{H4})}{4.3 Crash-Atomic JOUARENA Persistence and CALM 250 / 250 Fleet Convergence (H4)}}\label{crash-atomic-jouarena-persistence-and-calm-250-250-fleet-convergence-h4}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Crash-atomic zero-copy \texttt{JOUARENA} (\texttt{I14}):} Committing \texttt{WAIOS-SLS-ZC1} extents via \texttt{Arena::transaction} (\texttt{Handle\textless{}PSlice\textless{}u8\textgreater{}\textgreater{}}), injecting simulated power-loss faults mid-transaction (\texttt{ArenaError::Unpersisted} undo-log rollback), cold-remounting via \texttt{Arena::mount}, and executing \texttt{infer\_zero\_copy\_from\_jouarena} directly over durable arena slices required \textbf{\texttt{0} \texttt{unsafe} blocks} and produced \textbf{\texttt{0}-bit \texttt{Q24} drift} (\texttt{Measured}).
+\item
+  \textbf{Chaotic \texttt{CALM} \texttt{JoinSemilattice} convergence \& \texttt{I17} calibration gate:} Across \texttt{250} randomized packet-reordering permutations with \texttt{3×} gossip duplication per round spanning \texttt{Zen\ 5}, \texttt{M3\ Ultra}, \texttt{Jetson\ Thor}, and an uncalibrated cloud \texttt{GPU} node (\texttt{calibrated\ =\ false}), \textbf{\texttt{250\ /\ 250} (\texttt{100.0\%}) replicas converged with \texttt{0} barriers} to the identical \texttt{BLAKE3} cluster digest \texttt{f4f89cf57d4941721fc5209e358b3babef498d9c658c428d801a740ffc99212d}, deterministically rejecting the uncalibrated node (\texttt{I17}) and selecting the lowest verified energy locus (\texttt{39.21\ mJ/layer} \texttt{reported\_j}).
+\end{enumerate}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{5. Architectural Synthesis --- Six-Axis Comparison Across Operating-System Paradigms}\label{architectural-synthesis-six-axis-comparison-across-operating-system-paradigms}
+
+\subsubsection{\texorpdfstring{5.1 Formal \texttt{JOUARENA} Crash-Recovery Semantics and Ephemeral Intent \texttt{Surface}s}{5.1 Formal JOUARENA Crash-Recovery Semantics and Ephemeral Intent Surfaces}}\label{formal-jouarena-crash-recovery-semantics-and-ephemeral-intent-surfaces}
+
+To replace both \texttt{POSIX} flat-file persistence and bloated desktop application processes without sacrificing power-fail durability, \texttt{JOUARENA} (\texttt{I14}) models persistent memory as a sequence of epoch-stamped, undo-logged arena states \(\mathcal{A}_e\). Every mutating transaction \(T: \mathcal{A}_e \to \mathcal{A}_{e+1}\) stages an undo record \(U_e\) and a \texttt{BLAKE3} seal \(h_{e+1}\) before flipping the atomic epoch commit word:
+
+\[\operatorname{Recover}(\mathcal{A}_{\text{raw}}) = \begin{cases}
+\mathcal{A}_{e+1}, & \text{if } \text{commit\_epoch} = e + 1 \land \operatorname{BLAKE3}(\mathcal{A}_{e+1}) = h_{e+1}, \\
+\operatorname{ApplyUndo}(\mathcal{A}_{\text{raw}}, U_e) = \mathcal{A}_e, & \text{otherwise (`ArenaError::Unpersisted`).}
+\end{cases}\]
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{// Zero{-}copy capability bind over durable JOUARENA or seL4 RO shared memory (\#![forbid(unsafe\_code)])}
+\KeywordTok{pub} \KeywordTok{fn}\NormalTok{ bind}\OperatorTok{\textless{}}\OtherTok{\textquotesingle{}a}\OperatorTok{\textgreater{}}\NormalTok{(sls\_extent}\OperatorTok{:} \OperatorTok{\&}\OtherTok{\textquotesingle{}a}\NormalTok{ [}\DataTypeTok{u8}\NormalTok{]) }\OperatorTok{{-}\textgreater{}} \DataTypeTok{Result}\OperatorTok{\textless{}}\NormalTok{ZeroCopyBlock64View}\OperatorTok{\textless{}}\OtherTok{\textquotesingle{}a}\OperatorTok{\textgreater{},}\NormalTok{ SlsBindError}\OperatorTok{\textgreater{}} \OperatorTok{\{}
+    \ControlFlowTok{if}\NormalTok{ sls\_extent}\OperatorTok{.}\NormalTok{len() }\OperatorTok{\textless{}} \DecValTok{72} \OperatorTok{||} \OperatorTok{\&}\NormalTok{sls\_extent[}\DecValTok{0}\OperatorTok{..}\DecValTok{8}\NormalTok{] }\OperatorTok{!=} \StringTok{b"WSLSZC01"} \OperatorTok{\{}
+        \ControlFlowTok{return} \ConstantTok{Err}\NormalTok{(}\PreprocessorTok{SlsBindError::}\NormalTok{InvalidMagicOrLength)}\OperatorTok{;}
+    \OperatorTok{\}}
+    \KeywordTok{let}\NormalTok{ shape }\OperatorTok{=} \PreprocessorTok{JouleShapeHeader::}\NormalTok{decode\_le(}\OperatorTok{\&}\NormalTok{sls\_extent[}\DecValTok{8}\OperatorTok{..}\DecValTok{40}\NormalTok{])}\OperatorTok{?;}
+    \KeywordTok{let}\NormalTok{ expected\_seal }\OperatorTok{=} \OperatorTok{\&}\NormalTok{sls\_extent[}\DecValTok{40}\OperatorTok{..}\DecValTok{72}\NormalTok{]}\OperatorTok{;}
+    \ConstantTok{Ok}\NormalTok{(ZeroCopyBlock64View }\OperatorTok{\{}\NormalTok{ shape}\OperatorTok{,}\NormalTok{ expected\_seal}\OperatorTok{,}\NormalTok{ payload}\OperatorTok{:} \OperatorTok{\&}\NormalTok{sls\_extent[}\DecValTok{72}\OperatorTok{..}\NormalTok{] }\OperatorTok{\}}\NormalTok{)}
+\OperatorTok{\}}
+\end{Highlighting}
+\end{Shaded}
+
+Because committed \texttt{WAIOS-SLS-ZC1} extents inside \(\mathcal{A}_e\) are never rewritten in place (updates promote a new slot \(e \to e + 1\) with \(O(1)\) rollback to the consolidated baseline slot), active \texttt{seL4} protection domains reading \texttt{\&\textquotesingle{}a\ {[}u8{]}} slices at epoch \(e\) require zero read-write locks and never observe torn writes.
+
+At the human-machine interface (\texttt{HMI}) boundary, this Single-Level Store eliminates the \emph{Past-Present} tradeoff between opinionated developer tiling shells (\texttt{Omarchy}) and uncontained agent loops:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Ephemeral Intent \texttt{Surface}s instead of Ambient Processes.} Rather than launching persistent \texttt{Electron} or \texttt{POSIX} processes running with \texttt{\$USER} credentials, an interactive request materializes a capability-scoped \texttt{Surface} bound strictly to the exact \texttt{JOUARENA} handles and \texttt{CinderReserveBank} microjoule tap authorized for that task.
+\item
+  \textbf{Strict \texttt{Proposer\ !=\ Disposer} (\texttt{PIN\ 1..6}).} Neural models (\texttt{Tier-A} \texttt{SIMD-LUT4} or \texttt{Tier-B} generative slot extractors) may only emit structured candidate actions; a deterministic, zero-model \texttt{Disposer} gate verifies capability badges, \texttt{IOMMU} bounds, and microjoule balances before any externally visible state transition commits.
+\item
+  \textbf{Zero-Exfiltration Local-First Indexing.} Semantic recall over user documents and operator competence runs in Ring 3 via \texttt{JouleDB} \texttt{10,000}-bit \texttt{BinaryHV} associative memory (\texttt{0} Ring-0 heap bytes, \texttt{0} outbound cloud \texttt{API} calls), fulfilling the original \texttt{ai-os} \texttt{NeuralFS} design goal without kernel \texttt{OOM} or credential exposure.
+\end{enumerate}
+
+\subsubsection{5.2 Six-Axis Operating-System Comparison Matrix}\label{six-axis-operating-system-comparison-matrix}
+
+Table 5.2 synthesizes the structural, security, storage, numerical, and thermodynamic properties of the five operating-system paradigms audited across Sections 1 through 4:
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Architectural axis
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+1 · Legacy Monolithic \texttt{POSIX} (\texttt{Linux}, \texttt{NT}, \texttt{XNU})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+2 · Ambient-Shell Agent Distro (\texttt{Omarchy\ v4} ``\texttt{YOLO} Mode'')
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+3 · User-Space \texttt{LLM} Scheduler (\texttt{Rutgers\ AIOS} / \texttt{GUI} Cloud)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+4 · Safe-Rust \texttt{POSIX} Framekernel (\texttt{Asterinas} / \texttt{Redox})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+5 · Post-\texttt{POSIX} Quad-Stack (\texttt{seL4} + \texttt{JouleOS} + \texttt{waiOS} + \texttt{JouleDB})
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{Privileged Ring-0 \texttt{TCB}} & \texttt{30M–60M} \texttt{LoC} \texttt{C}/\texttt{C++} (\texttt{drivers}, \texttt{VFS}, \texttt{net} in Ring 0) & Unchanged \texttt{\textasciitilde{}40M} \texttt{LoC} \texttt{Linux} kernel + \texttt{systemd} underneath \texttt{Hyprland} & Unchanged \texttt{\textasciitilde{}40M} \texttt{LoC} \texttt{Linux} kernel + Python/Redis user daemon & Small \texttt{OSTD} \texttt{unsafe} core, coupled to \texttt{200+} \texttt{POSIX} syscalls & Formally verified \texttt{seL4} + \textbf{\texttt{28,001} \texttt{LoC} (\texttt{x86\_64}) / \texttt{36,828} \texttt{LoC} (\texttt{FP6})} (\texttt{\textless{}\ 50k} \texttt{I11} cap, \textbf{\texttt{+0} Ring-0 \texttt{LoC} added}) \\
+\textbf{Authority \& Agent Containment} & Ambient \texttt{UID} (\texttt{\$USER} reads \texttt{\textasciitilde{}/.ssh}, tokens, sockets) & \texttt{Proposer\ ==\ Ambient\ POSIX\ Shell}; single prompt injection owns \texttt{\$USER} & \texttt{Proposer\ ==\ Disposer}; prompt-injectable \texttt{LLM} queues syscalls & Process/capability hybrid behind \texttt{POSIX} file descriptors & Hardware \texttt{seL4} \texttt{PD}s (\texttt{0} writable shared maps on passive gates), \texttt{IOMMU} \texttt{RO} \texttt{DMA}, \texttt{0xDEAD} badge guard, \texttt{74,816\ B} \texttt{CDT} zero-scrub \\
+\textbf{Operator \& State Storage} & Byte-stream \texttt{VFS} (\texttt{85.34–111.73\ µs} cold deserialize, heap copy) & \texttt{Btrfs} + \texttt{Limine/Snapper} snapshots over byte-stream \texttt{POSIX} files & Python heap + Redis \texttt{JSON}/tensor serialization & \texttt{POSIX} \texttt{VFS} page cache + Rust \texttt{std} heap parsing & \textbf{\texttt{WAIOS-SLS-ZC1} (\texttt{2.92–5.07\ ns} zero-copy bind, \texttt{22,029×–31,532×} faster, \texttt{0} heap \texttt{B})} + crash-atomic \texttt{JOUARENA} (\texttt{I14}) \\
+\textbf{Intent Dispatch \& Latency} & Manual app launch / shell scripts & Human tiling UX + cloud \texttt{CLI} agent loop (\texttt{100\ ms–10\ s}/turn) & \texttt{24}-step \texttt{LLM} per utterance (\texttt{248.65–356.82\ ms} across \texttt{128} intents) & Native Rust syscalls (no built-in intent cascade) & \texttt{0\ pJ} \texttt{PreClassifier} \(\to\) \texttt{20–29\ µs} \texttt{0.461\ BPW} \texttt{Tier-A} \texttt{SIMD-LUT4} \(\to\) \texttt{Tier-B} (\textbf{\texttt{13.15×–15.69×} faster}: \texttt{15.84–22.77\ ms}) \\
+\textbf{Energy Accounting \& Cutoff} & Coarse \texttt{ACPI}/\texttt{EAS} heuristics; zero per-agent joule caps & Unbounded host CPU/battery/API burn during runaway agent loops & \textbf{\texttt{8.90×–17.09×} higher silicon joules} (\texttt{9.466\ J} Thor \texttt{INA238} \texttt{measured\_j}) & Unaccounted (\texttt{0} kernel joule reserves) & Prospective \texttt{CinderReserveBank} (\texttt{I8}/\texttt{I9} exact cutoff at step \texttt{25/25}, \textbf{\texttt{0.554\ J} Thor \texttt{INA238} \texttt{measured\_j}}) + \texttt{4,352}-bit Kulisch Merkle ledger \\
+\textbf{Cross-ISA Determinism} & Unpinned float drift across \texttt{AVX-512}, \texttt{NEON}, \texttt{RVV} & Cloud model \& host \texttt{libm} non-determinism & Stochastic \texttt{FP16}/\texttt{BF16} GPU token sampling & Standard Rust \texttt{f32}/\texttt{f64} target semantics & \textbf{\texttt{0}-bit \texttt{Q24} \& \texttt{Ring\ R8} parity (\texttt{b46ddf6f...4cef98})} across \texttt{11} ISAs + \texttt{250\ /\ 250} \texttt{0}-barrier \texttt{CALM} fleet convergence \\
+\end{longtable}
+}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{\texorpdfstring{6. Containment Under Prompt Injection vs.~Linux Namespaces, \texttt{cgroups}, and \texttt{Landlock}}{6. Containment Under Prompt Injection vs.~Linux Namespaces, cgroups, and Landlock}}\label{containment-under-prompt-injection-vs.-linux-namespaces-cgroups-and-landlock}
+
+A frequent systems objection asks whether post-\texttt{POSIX} capability kernels and Single-Level Stores are necessary when \texttt{Linux} already provides user namespaces, \texttt{seccomp-bpf}, \texttt{Landlock}, and \texttt{cgroups\ v2}. Evaluating both approaches against autonomous agent threat models isolates four concrete gaps that \texttt{Linux} sandboxes leave open (\texttt{Literature\ /\ Reported} and \texttt{Measured}):
+
+\subsubsection{\texorpdfstring{6.1 Four Structural Gaps of Retrofitted \texttt{POSIX} Sandboxes}{6.1 Four Structural Gaps of Retrofitted POSIX Sandboxes}}\label{four-structural-gaps-of-retrofitted-posix-sandboxes}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Kernel Attack-Surface Coupling (\texttt{seccomp} \& User Namespaces).} Container runtimes and unprivileged user namespaces share the host's monolithic \texttt{\textasciitilde{}40M}-line \texttt{Linux} Ring-0 kernel (\texttt{io\_uring}, \texttt{netfilter}, \texttt{ebpf}, \texttt{VFS} filesystems), where privilege-escalation vulnerabilities repeatedly bypass user-space filters. By contrast, \texttt{seL4} {[}4{]} provides a formally verified capability kernel (\texttt{\textasciitilde{}10k} \texttt{LoC} \texttt{C}) paired with \texttt{JouleOS}'s \texttt{28,001}-line capability layer (\texttt{+0} Ring-0 driver/model \texttt{LoC}).
+\item
+  \textbf{Serialization Tax Remains Untouched.} Wrapping a \texttt{Python} or \texttt{Rust} inference worker inside \texttt{Landlock} + \texttt{seccomp} still forces every cold operator load through \texttt{POSIX} byte-stream parsing (\texttt{85.34–111.73\ µs} vs.~\texttt{2.92–5.07\ ns} \texttt{WAIOS-SLS-ZC1} bind).
+\item
+  \textbf{Wall-Clock CPU Quotas vs.~Physical Microjoule Conservation.} Linux \texttt{cgroups\ v2} \texttt{cpu.max} throttles wall-clock time slices without distinguishing low-power scalar sleep from maximum-power \texttt{AVX-512} or discrete-\texttt{GPU} \texttt{DMA} bursts (\texttt{10.36×} physical \texttt{DRAM} energy divergence at identical instruction counts {[}16{]}). \texttt{CinderReserveBank} (\texttt{I8}/\texttt{I9}) debits calibrated hardware microjoules (\texttt{TI\ INA238} \texttt{measured\_j} or \texttt{RAPL}/\texttt{AMU} \texttt{reported\_j}) and revokes capability taps at exact budget exhaustion.
+\item
+  \textbf{Post-Session Physical \texttt{RAM} Remanence.} Standard \texttt{POSIX} \texttt{munmap} and process exit return pages to the kernel buddy allocator without immediate synchronous zero-verification across accelerator-visible \texttt{DMA} windows, whereas \texttt{Sel4UntypedArena} \texttt{revoke\_cdt\_and\_zeroize} deterministically scrubs and verifies all \texttt{74,816\ B} before block coalescing.
+\end{enumerate}
+
+\subsubsection{6.2 Blast-Radius Comparison Under Adversarial Agent Compromise}\label{blast-radius-comparison-under-adversarial-agent-compromise}
+
+Suppose an untrusted external document or tool output injects adversarial instructions into an active agent turn. Let \(\mathcal{B}(\text{env})\) denote the worst-case state, credential, and energy blast radius reachable by the compromised proposer:
+
+\[\mathcal{B}_{\text{YOLO}} = \bigl(\text{All } \$USER \text{ files/keys},\; \text{Unbounded socket egress},\; \text{Unbounded battery/API } J\bigr)\]
+
+\[\mathcal{B}_{\text{QuadStack}}(g_i) = \bigl(\text{Read-only } \mathcal{E}_{\text{SLS}},\; 0 \text{ writable shared maps},\; 0 \text{ unbadged IPC},\; \Delta E \le g_i\;\mu\text{J}\bigr)\]
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Threat vector injected into agent context
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Ambient \texttt{POSIX} ``\texttt{YOLO} Mode'' outcome
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Retrofitted \texttt{Linux} container (\texttt{seccomp} + \texttt{cgroups})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Post-\texttt{POSIX} Quad-Stack (\texttt{seL4} + \texttt{JouleOS} + \texttt{waiOS})
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{1 · Exfiltrate \texttt{\textasciitilde{}/.ssh} or cloud credentials} & Succeeds immediately under \texttt{\$USER} \texttt{UID} & Blocked only if bind-mounts omit workspace secrets & Unreachable: \texttt{PD} holds \texttt{0} ambient \texttt{VFS} or network capabilities \\
+\textbf{2 · Corrupt shared model weights in memory} & Overwrites writable user files/mmap & Blocked if read-only mount; host kernel \texttt{VFS} exposed & Hardware fault: \texttt{SLS} mapped \texttt{RO} in \texttt{CapDL} + \texttt{IOMMU} \texttt{RO} \texttt{DMA} guard \\
+\textbf{3 · Spoof peer kernel / ledger \texttt{IPC} channel} & Local socket writes permitted under \texttt{\$USER} & Requires per-socket token daemon & Kernel-rejected: unbadged \texttt{0xDEAD} \texttt{IPC} dropped in hardware/kernel \\
+\textbf{4 · Infinite tool/reasoning retry power storm} & Drains laptop battery or cloud token budget & \texttt{cpu.max} slows wall rate; \texttt{GPU} power uncapped & Halts at step \texttt{25\ /\ 25} (\texttt{g\_i\ =\ 0}); \texttt{I1}/\texttt{I9} conserved to \texttt{1\ µJ} \\
+\textbf{5 · Cross-tenant \texttt{RAM} residue snooping} & Heap reuse or delayed page zeroing risks & Kernel \texttt{init\_on\_free} optional (\texttt{perf} cost) & \texttt{74,816\ B} \texttt{CDT} synchronous zero-scrub (\texttt{100\%} verified \texttt{0x00}) \\
+\end{longtable}
+}
+
+\subsubsection{6.3 Multi-Device Sovereign State Replication Without Cloud Brokers}\label{multi-device-sovereign-state-replication-without-cloud-brokers}
+
+In \emph{Past-Present} operating wrappers, synchronizing agent memory across a developer workstation, an edge robotics controller, and a mobile handset typically routes serialized \texttt{JSON} or vector-database snapshots through centralized multi-tenant cloud brokers---re-introducing both deserialization latency and credential egress. Under the Quad-Stack, because every \texttt{WAIOS-SLS-ZC1} extent is immutable and self-authenticating via its embedded \texttt{256}-bit \texttt{BLAKE3} seal (\texttt{offset\ 40..72}), peer devices synchronize state directly over encrypted point-to-point channels:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Content-addressed delta transfer.} Peers exchange \texttt{32\ B} \texttt{BLAKE3} digests of active \texttt{JOUARENA} slot tables; extents already resident on the receiving device bind in \texttt{2.92–5.07\ ns} with zero network transfer.
+\item
+  \textbf{Barrier-free \texttt{CALM} metadata merge.} Monotonic competence indexes, \texttt{BinaryHV} associative memories, and \texttt{I17}-calibrated energy profiles merge locally in arbitrary arrival order via \texttt{JoinSemilattice::join}, converging \texttt{250\ /\ 250} tested multi-host gossip schedules to \texttt{f4f89cf57d4941721fc5209e358b3babef498d9c658c428d801a740ffc99212d} without a cloud coordinator.
+\item
+  \textbf{Exact distributed energy reconciliation.} Cross-device \texttt{LedgerEnergyReceipt} batches fold into a \texttt{4,352}-bit Kulisch superaccumulator (\texttt{verify\_and\_reconcile\_kulisch}) before committing a \texttt{SHA-256} Merkle root to \texttt{JouleDB}, preserving associative exactness across heterogeneous \texttt{TI\ INA238} (\texttt{measured\_j}) and \texttt{RAPL}/\texttt{AMU} (\texttt{reported\_j}) ledgers without ever summing distinct telemetry classes.
+\end{enumerate}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{7. Falsification Criteria and Open Engineering Boundaries}\label{falsification-criteria-and-open-engineering-boundaries}
+
+Each architectural claim is paired with a concrete refutation test (\texttt{SLS-F1} to \texttt{SLS-F6}) and explicit open limits:
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Falsifier ID
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Claim under test
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Concrete refutation condition
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Current empirical status \& open boundary
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{\texttt{SLS-F1}} · \emph{Zero-Copy Alignment \& Integrity Gate} & \texttt{ZeroCopyBlock64View::bind} binds \texttt{WAIOS-SLS-ZC1} slices in \texttt{\textless{}\ 10\ ns} with \texttt{0} heap allocations while rejecting corrupted or misaligned extents & Any misaligned pointer, truncated slice, tampered \texttt{I16} \texttt{joule.shape} header, or \texttt{BLAKE3} mismatch succeeds in binding or triggers undefined behavior & Verified \texttt{\#!{[}forbid(unsafe\_code){]}} slice bounds + \texttt{BLAKE3} check (\texttt{2.92–5.07\ ns} hot bind after initial seal verification; cold cryptographic hash scan scales as \(O(|E|)\) on first page fault) \\
+\textbf{\texttt{SLS-F2}} · \emph{Legacy \texttt{POSIX} Compatibility Boundary} & Existing unported \texttt{POSIX} compilers and tools (\texttt{git}, \texttt{clang}, \texttt{rustc}) still expect byte-stream files & Running unported \texttt{POSIX} developer toolchains without a compatibility shim fails when \texttt{VFS} is absent & Explicitly handled by staging legacy \texttt{Linux} userland inside Stage-2 \texttt{seL4} virtual machines (\texttt{3} isolated \texttt{VM}s in \href{https://research.openie.dev/papers/sel4-heterogeneous-hil-consensus/}{\texttt{/papers/sel4-heterogeneous-hil-consensus/}}) while native agents use \texttt{WAIOS-SLS-ZC1} \\
+\textbf{\texttt{SLS-F3}} · \emph{Prospective \texttt{Cinder} Reserve Soundness} & \texttt{CinderReserveBank} (\texttt{I8}/\texttt{I9}) prevents any child agent from exceeding its delegated microjoule cap and conserves \texttt{I1} exactly on revocation & Any concurrent subdivision, underflow, or \texttt{CDT} revocation leaks or double-counts \texttt{\textgreater{}=\ 1\ µJ}, or allows execution past step \texttt{25\ /\ 25} & Verified in Rust property tests and choice-free \texttt{Lean\ 4.36.0} proofs (\texttt{0} \texttt{sorry}); physical hardware interrupt latency adds a bounded post-threshold instruction skid (\texttt{\textasciitilde{}1–5\ µs}) accounted against a guard reserve \\
+\textbf{\texttt{SLS-F4}} · \emph{\texttt{PreClassifier} Routing Recall} & The \texttt{0\ pJ} \texttt{PreClassifier\ -\textgreater{}\ Tier-A\ -\textgreater{}\ Tier-B} cascade preserves semantic task accuracy while cutting joules \texttt{8.90×–17.09×} & Ambiguous natural-language adversarial phrasings get falsely trapped in \texttt{PreClassifier} or \texttt{Tier-A} instead of escalating to \texttt{Tier-B} & Confidence-thresholded abstention escalates uncertain inputs to \texttt{Tier-B}; calibrating abstention thresholds on open-ended multi-turn dialogues remains an active evaluation frontier \\
+\textbf{\texttt{SLS-F5}} · \emph{\texttt{TCB} Line-Count Ceiling (\texttt{I11})} & Adding neural containment, \texttt{SLS}, \texttt{JOUARENA}, and Kulisch ledgers never pushes \texttt{joule-os-kernel} above \texttt{50,000} \texttt{LoC} & Any feature commit increases Ring-0 \texttt{joule-os-kernel} above \texttt{50,000} \texttt{LoC} or introduces \texttt{unsafe} code into \texttt{waios-*} Ring-3 crates & \texttt{15\ /\ 15} \texttt{joule-os-tcb} CI gates pass at \texttt{28,001} \texttt{LoC} (\texttt{x86\_64}) and \texttt{36,828} \texttt{LoC} (\texttt{Fairphone\ 6}), \texttt{+0} Ring-0 lines added \\
+\textbf{\texttt{SLS-F6}} · \emph{Non-Monotonic Transaction Coordination} & \texttt{CALM} \texttt{JoinSemilattice} convergence (\texttt{0} barriers) applies strictly to monotonic state updates & Applying barrier-free \texttt{CALM} gossip directly to non-monotonic operations (such as exclusive inventory decrement or key revocation) causes split-brain anomalies & Enforced by the \texttt{CALM} theorem {[}17{]}: monotonic telemetry/routing state uses \texttt{0}-barrier semilattices (\texttt{250\ /\ 250} converged), whereas non-monotonic slot promotions/rollbacks step an explicit epoch barrier (\texttt{tx\_epoch}) \\
+\end{longtable}
+}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{References}\label{references}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  J. H. Saltzer and M. D. Schroeder, ``The protection of information in computer systems,'' \emph{Proceedings of the IEEE} 63(9), pp.~1278--1308, 1975; M. S. Miller, K.-P. Yee, and J. Shapiro, ``Capability myths demolished,'' Technical Report SRL2003-02, Johns Hopkins University Systems Research Laboratory, 2003.
+\item
+  Omarchy Project (Basecamp / 37signals open-source developer Linux distribution), \emph{Omarchy v4 (``Quattro''): Arch Linux, Hyprland, Quickshell, Limine/Snapper, and coding-agent shell integration}, release documentation, 2025--2026. https://omarchy.org
+\item
+  K. Mei, X. Zhu, W. Xu, W. Hua, M. Jin, Z. Li, S. Xu, R. Ye, Y. Ge, and Y. Zhang, ``AIOS: LLM Agent Operating System,'' in \emph{Conference on Language Modeling (COLM) / arXiv:2403.16971}, Rutgers University, 2024--2025. https://arxiv.org/abs/2403.16971
+\item
+  G. Klein, K. Elphinstone, G. Heiser, J. Andronick, D. Cock, P. Derrin, D. Elkaduwe, K. Engelhardt, R. Kolanski, M. Norrish, T. Sewell, H. Tuch, and S. Winwood, ``seL4: Formal verification of an OS kernel,'' in \emph{Proceedings of the ACM SIGOPS 22nd Symposium on Operating Systems Principles (SOSP)}, pp.~207--220, 2009. doi:10.1145/1629575.1629596
+\item
+  R. Gu, Z. Shao, H. Chen, X. N. Wu, J. Kim, V. Sjöberg, and D. Costanzo, ``CertiKOS: An extensible architecture for building certified concurrent OS kernels,'' in \emph{12th USENIX Symposium on Operating Systems Design and Implementation (OSDI)}, pp.~653--669, 2016.
+\item
+  C. Biffle, B. Cantrill, et al., \emph{Oxide Hubris: A small open-source Rust microcontroller operating system for deeply embedded root-of-trust systems}, Oxide Computer Company, 2021--2026. https://hubris.oxide.computer
+\item
+  X. Peng, et al., ``Asterinas: A Linux ABI-compatible, general-purpose Rust framekernel OS with a small and sound OSTD trusted computing base,'' in \emph{USENIX ATC / EuroSys} technical reports, 2024--2026. https://asterinas.github.io
+\item
+  K. Boos, N. Liyanage, R. Ijaz, and L. Zhong, ``Theseus: An experiment in operating system structure and state management,'' in \emph{14th USENIX Symposium on Operating Systems Design and Implementation (OSDI)}, pp.~1--19, 2020.
+\item
+  H. Chen, et al., ``Microkernel goes general: Performance and compatibility in the HongMeng production microkernel,'' in \emph{18th USENIX Symposium on Operating Systems Design and Implementation (OSDI)}, pp.~465--485, 2024; Fuchsia Project, \emph{Zircon Kernel Concepts and Handle Capabilities}, 2024--2026.
+\item
+  D. Bittman, P. Alvaro, P. Mehra, D. D. E. Long, and E. L. Miller, ``Twizzler: A data-centric OS for non-volatile memory,'' in \emph{USENIX Annual Technical Conference (ATC)}, pp.~65--80, 2020.
+\item
+  G. C. Hunt and J. R. Larus, ``Singularity: Rethinking the software stack,'' \emph{ACM SIGOPS Operating Systems Review} 41(2), pp.~37--49, 2007. doi:10.1145/1243418.1243424
+\item
+  A. Baumann, P. Barham, P.-E. Dagand, T. Harris, R. Isaacs, S. Peter, T. Roscoe, A. Schüpbach, and A. Singhania, ``The multikernel: A new OS architecture for scalable multicore systems,'' in \emph{Proceedings of the ACM SIGOPS 22nd Symposium on Operating Systems Principles (SOSP)}, pp.~29--44, 2009. doi:10.1145/1629575.1629579
+\item
+  H. Zeng, C. S. Ellis, A. R. Lebeck, and A. Vahdat, ``ECOSystem: Managing energy as a first class operating system resource,'' in \emph{10th International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS)}, pp.~123--132, 2002.
+\item
+  A. Roy, S. M. Rumble, R. Stutsman, P. Levis, D. Mazières, and N. Zeldovich, ``Energy management in mobile devices with the Cinder operating system,'' in \emph{Proceedings of the Sixth European Conference on Computer Systems (EuroSys)}, pp.~139--152, 2011. doi:10.1145/1966445.1966459
+\item
+  Open Interface Engineering, ``The Search for JouleOS: Capability Microkernel, Prospective Cinder Reserves, and Crash-Atomic JOUARENA,'' \texttt{joule-os-sota} and \texttt{hardware-invariance} Horizons \texttt{waiOS-H37}--\texttt{waiOS-H38}, 2026. \href{https://research.openie.dev/products/jouleos/}{/products/jouleos/}
+\item
+  Open Interface Engineering, ``Clean-Room Core vs.~Drop-In Standards Bridge (\texttt{Kit\ \#9}: Wasmtime fuel vs.~10.36x physical DRAM RAPL divergence),'' 2026. \href{https://research.openie.dev/standards/}{/standards/}
+\item
+  J. M. Hellerstein and P. Alvaro, ``Keeping CALM: When distributed consistency is easy,'' \emph{Communications of the ACM} 63(9), pp.~72--81, 2020. doi:10.1145/3369736
+\end{enumerate}
+
+\end{document}

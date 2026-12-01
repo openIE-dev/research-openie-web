@@ -1,0 +1,290 @@
+---
+title: "残余计算织物利用率：超越词元循环范畴错误的函数形式、五个非语言学开放轴与全系统成本盈亏平衡"
+deck: "将更稠密观测表内的启发式语料库插值，与已知低熵指令集架构（ISA）机器上的函数式程序形式加以对比：测绘生成式搜索真正物有所值的五个非语言学开放计算织物难题，形式化六档位泄漏与版本化语法覆盖率，并推导相对于受补贴大语言模型（LLM）词元的全系统成本维护盈亏平衡跨度。"
+lang: "zh-Hans"
+source: "residual-fabric-utilization"
+complete: true
+---
+
+<div id="residual-fabric-utilization-functional-forms-beyond-the-token-loop-category-error-five-non-linguistic-open-axes-and-total-system-cost-break-even" class="anchor-alias" aria-hidden="true"></div>
+
+*修订版 ba600966，2026年12月1日。交互式桥接图谱：[语言星座（Language Constellation）](/constellation/) · [硬件星座（Hardware Constellation）](/hardware-constellation/) · [液态硅（Liquid Silicon）](/liquid-silicon/) · [自动化流水线（Automation Pipelines）](/automation-pipelines/)。数据与代码：[research.openie.dev/data/](/data/)。*
+
+<div id="abstract" class="anchor-alias" aria-hidden="true"></div>
+
+## 摘要
+
+当代自动化软件工程压倒性地将技术进步等同于在自回归大语言模型（`LLM`）内部不断扩大参数规模、上下文窗口与预训练语料库。从方法论上看，扩展统计词元分布恰如第谷·布拉赫（Tycho Brahe）的天文学研究纲领：用更精密的仪器编纂更稠密的观测表，却始终困在训练语料库凸包内的启发式插值之中，无法得出一道闭合的预测定律。与此同时，将该学科命名为“人工智能（`AI`）编码”犯下了一个根本性的范畴错误：它把面向人类的交互界面（自回归表层词元循环）错当成了底层的工程目标。不同于底层指令架构仍部分未知的人类自然语言或生物神经组织，每一种编程语言最终都会降级到一台**完全可枚举、由人类设计、低熵的指令集架构（`ISA`）**之上（`x86_64`、64 位 Arm（`ARM64`）、第五代精简指令集计算机（`RISC-V`）、WebAssembly（`Wasm`）以及可综合寄存器传输级逻辑）。在[语言星座（Language Constellation）](/constellation/)与[通用编码基底（Universal Coding Basis）](/papers/universal-coding-basis/)中（`270 / 270` 个经测量语法实现 `100.0%` 具名节点覆盖、`@ b51b8df` 处 `855 / 855` 种活跃 GitHub Linguist 语言实现双向闭包、`131` 种通用语言构造，以及降级至 Reality Code Engine（`RCE`）确定性状态机形式 `Form` $P = (S, E, \delta, D, \lambda)$ 的 `64` 个正交 `N64` 生成元），从表层代码到机器指令的语义已在 `11` 种中央处理器（`CPU`）`ISA` 与 `7` 类异构[液态硅（Liquid Silicon）](/papers/liquid-silicon/)基底（包括一个含 `81,431` 个逻辑单元的 `Yosys` `Verilog-2005` 门级网表）上通过了逐位精确验证。
+
+一旦在已测量的语言构造上将“构造到 `ISA` 的降级”视为闭合问题，每次修改代码时都从统计词元共现关系中重新推导 `for` 循环或算术语义，就只是在白白浪费能量而并未拓展任何能力。本研究系统测绘了生成式搜索与潜空间搜索真正配得上其热力学代价的**五个非语言学开放残余轴（`R1`-`R5`）**：（`R1`）并行与脉动调度（`17 -> 1` 共享静态随机存取存储器（`SRAM`）蝶形巨型内核融合，带来 `67×` 启动/遍历延迟缩减与 `46.29×` 图形处理器（`GPU`）加速）、（`R2`）共享内存并发与无竞争冒险（横跨 `24` 个被动门槛的 `seL4` `rwMapCount = 0`，以及零屏障并半格收敛）、（`R3`）存储层次与缓存一致性数据流（`4,096 × 4,096` 缓存墙处的 `2.75×` 打包三值交叉点、`alpha* = 0.5429` 分层切分，以及解耦解码 `measured_j` 降低 `31.74×`）、（`R4`）时钟域与时域同步（精确时间协议（`PTP`）伺服锁定从 `-24,960 ns -> 40 ns`，配合硬件周期计数器上界），以及（`R5`）已知 `N64` 原语之上的未枚举算法与数据流拓扑。我们进一步形式化了严格的 **6 档位分工体系**、常规档位泄漏核算（$\mathcal{L}_{\text{leak}}$）、零裁判权限搜索引导（留出集 $E_{\text{esc}} = 0 / 96$ 且变异体坩埚 $0 / 200$）、版本化语法覆盖率增长阶梯（`185` 个 `Form` $\to$ `269` $\to$ `270` $\to$ `855` $\to$ `12,117` 个编目条目，其中 `11,262` 种未测量语言予以显式标注），以及**补贴对比基底的全系统成本盈亏平衡模型**（$M^*$），证明一旦领域 `G0/G1` 覆盖率跨过 **`60%-80%`**，第 `2..M` 次修改即可跌破永续受补贴词元支出的成本线，并同步配以五项预注册证伪器（`RFU-F1` 至 `RFU-F5`）。
+
+**通俗阐释**
+
+1. 不断往代码生成神经网络里塞入更多参数和更多训练代码仓库，就像在没有约翰内斯·开普勒（Johannes Kepler）椭圆定律的情况下编纂一张越来越庞大的行星观测表：在样本稠密处插值看似流畅，但每一次提示词依然只是在统计云团里盲目猜测，且到了下一次修改时又得从零重来。
+2. 把这一领域称为“AI 编码”，是把聊天词元界面错当成了工程终点。与人类大脑不同，每一种编程语言的落脚点（诸如 `x86_64`、`ARM64`、`RISC-V`、`WebAssembly` 与数字逻辑门之类的芯片）全都是由人类亲手设计的，拥有完整列明的指令手册，并以确定性方式精确执行。
+3. 一旦 `270` 个经测量的语言语法干净映射到 `131` 种共享构造与 `64` 个核心构建块（`N64`）之上，剩下的真正硬骨头便是物理问题而非语言学问题：调度并行核心（`R1`）、防止内存竞争（`R2`）、契合缓存与内存层级（`R3`）、锁定硬件时钟（`R4`），以及发明全新的数据流布局（`R5`）。
+4. 在 Cleanroom 的六档位级联中，`G0`-`G2` 档位以低至每次查找 `9.17 nJ` 的能耗确定性地处理已知工作，高档位（`G3`-`G5`）仅在面对真正的未知缺口时负责提议候选方案，而由确定性门槛全权裁决准入；同时，一道透明的盈亏平衡方程（$M^*$）可精确检验：在占软件生命周期成本 `60%-80%` 的维护阶段，一次性规范化结构构建何时能够击败受补贴的词元 API。
+
+<div id="terms-and-evidence-marks" class="anchor-alias" aria-hidden="true"></div>
+
+## 术语与证据标记
+
+<ul id="terms">
+<li>RCE, UCB, WAIOS, SLS, ZC1, DNULLMM1, OFPN：Reality Code Engine（形式 `Form` $P = (S, E, \delta, D, \lambda)$）、通用编码基底（Universal Coding Basis，`@ b51b8df` 处的 `N64` `64` 生成元核心）、硬件不变操作系统基底（`waiOS`）、单级存储、零拷贝区段格式（`WAIOS-SLS-ZC1`）、内存映射确定性空查找存储（`DNULLMM1`），以及单节点单形式 Prolly-Merkle 树</li>
+<li>ISA, CPU, GPU, NPU, MCU, FPGA, ASIC, SoC：指令集架构、中央处理器、图形处理器、神经网络处理器、微控制器单元、现场可编程门阵列、专用集成电路，以及片上系统</li>
+<li>ARM64, RISC, RV64, RV64IM, RVA23, SPARC, SIMD, LUT, LUT4, LUT6, RTL, HDL, COBOL：64 位 Arm 架构（`AArch64`）、精简指令集计算机（`RISC-V`）、64 位 RISC-V（`RV64IM` 整数/乘除配置与 `RVA23` 向量/位操作配置）、可扩展处理器架构（`SPARC V9`）、单指令多数据、查找表（`SIMD-LUT4`、`LUT6`）、寄存器传输级（`Verilog-2005`）、硬件描述语言，以及通用商业导向语言（`COBOL-85`）</li>
+<li>SRAM, DRAM, RAM, HBM, L1D, KV, WLIQKV01, FP16, BA, RADV, CUDA：静态随机存取存储器、动态随机存取存储器、随机存取存储器、高带宽存储器、一级数据缓存（`L1D`）、键值注意力缓存、解耦键值区段线帧（`WLIQKV01`）、16 位浮点数、Blahut-Arimoto 容量分层切分（`BA-Tiered-Expert-AirMoL`）、Mesa Radeon Vulkan 驱动（`RADV`），以及统一计算设备架构（CUDA）</li>
+<li>AI, LLM, JEPA, VSA, AST, CFG, IR, DSL, SMT, CEGIS, EARS, HUD：人工智能、大语言模型、联合嵌入预测架构（`FormJEPA`、`HierFormJepa`、`RepoFormJepa`）、向量符号架构、抽象语法树、上下文无关文法（或在注明处指控制流图）、中间表示、领域特定语言、可满足性模理论、反例引导归纳合成、面向需求的简易语法方法，以及平视显示器（heads-up display）</li>
+<li>CALM, CRDT, PTP, IEEE, PMCCNTR, PD, TCB, DMA, RW, TOCTOU, WCET：逻辑单调性即一致性（Consistency As Logical Monotonicity）、无冲突复制数据类型、精确时间协议（`IEEE 1588-2008`）、电气和电子工程师协会、硬件性能监控周期计数寄存器（`PMCCNTR`）、`seL4` 保护域、可信计算基、直接内存访问、同时读写映射（`rwMapCount`）、检查时与使用时竞态（Time-of-Check-to-Time-of-Use），以及最坏情况执行时间</li>
+<li>TI, INA3221, INA238, INA260, PMIC, RAPL, AMU, XNU, DC, QCM6490, AGX, AMD, NVIDIA：Texas Instruments（`INA3221`、`INA238` 与 `INA260` 电源轨分流监测器）、电源管理集成电路、运行平均功率限制、Apple 活动监控单元（`XNU AMU`）、直流电、Qualcomm `QCM6490` 边缘 SoC、Jetson `AGX` Thor、Advanced Micro Devices，以及 NVIDIA 加速计算</li>
+<li>BLAKE3, SHA, COSE, IETF, RFC, TCO, KLOC, LoC, PR, CI, API, JSON, SaaS, MJ, KB, MB, GB, II, MII, PASS, RFU：`BLAKE3` 256 位密码学哈希、安全哈希算法（`SHA-256`）、CBOR 对象签名与加密（`IETF RFC 9052 COSE_Sign1`）、总体拥有成本、千行源代码、代码行数、拉取请求、持续集成、应用程序编程接口、JavaScript 对象表示法、软件即服务、兆焦耳、千字节、兆字节、吉字节、模调度启动间隔与最小启动间隔、验证门槛通过状态，以及残余计算织物利用率证伪器前缀（`RFU-F1` 至 `RFU-F5`）</li>
+</ul>
+
+本文中的每一项定量陈述均携带明确的来源认识论标记，且每一项能量数据均严格遵循四类正交遥测体系之间的非混加准则（`measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered`）：
+
+| 证据标记 | 认识论范围 |
+|---|---|
+| **推演预测 / 解析（Projection / Analytical）** | 以明确陈述的工作负载参数为前提推导出的闭式成本、覆盖率或摊销阈值 |
+| **厂商报告 / 监管备案（Company-reported / Filed）** | 在不做未经核实外推的前提下引用的厂商定价、平台遥测或法定采购披露（`GAO-19-471`） |
+| **文献报告（Literature / Reported）** | 外部研究人员在其自身评估测试框架上发表的同行评审或归档实证结果 |
+| **实测（`Signed Provenance · Self-Checked`，Measured）** | 横跨 Open Interface Engineering 研究产物的可复现仓库计数、`BLAKE3` / `SHA-256` 摘要、时序轨迹与物理功率收据。能量等级绝不混用：`measured_j` 指外部板上分流器或 `PMIC` 读数（在 `NVIDIA Jetson AGX Thor` `TI INA3221` 上净动态 `G0` 查找为 `9.17 nJ`，对比冷态合成的 `0.357 J`；以及 `QCM6490` `qcom-battmgr` 电源轨功率），`reported_j` 指片上计数器（`Linux RAPL`、`Apple XNU AMU`），`est_j` 指显式单位成本模型，而 `unmetered`（`board_metered: false`）指未挂载功率电源轨的功能性、结构性或形式化证明产物 |
+
+---
+
+<div id="1-methodological-premise--keplers-ellipse-vs-tychos-observation-table-and-the-category-error" class="anchor-alias" aria-hidden="true"></div>
+
+## 1. 方法论前提：开普勒椭圆对比第谷观测表与范畴错误
+
+<div id="11-approach-difference-functional-forms-vs-denser-observation-tables" class="anchor-alias" aria-hidden="true"></div>
+
+### 1.1 研究路径差异：函数形式对比更稠密的观测表
+
+在十六世纪的天文学中，第谷·布拉赫编纂了全欧洲最精确的天象观测表，然而更稠密的观测记录与更精细的象限仪本身并未能导出闭合的轨道方程。约翰内斯·开普勒的方法论跃迁（以单一函数形式，即椭圆及随后的开普勒三大定律 [1]，取代查表插值）彻底改变了后续测量数据的认识论价值：一旦确立了函数关系，新增观测的作用便是精化已知形式的参数，而不必为每一条轨道重新编表。
+
+依靠更大的参数矩阵或数万亿词元的代码仓库来扩展自回归 `LLM`，本质上只是**配备了更精良仪器的第谷纲领**。每一个生成的词元 $w_t \sim p_\theta(w_t \mid w_{<t}, C)$ 都是在训练分布 $\mathcal{D}_{\text{train}}$ 的凸包内部进行插值 [2, 3]。在 $\mathcal{D}_{\text{train}}$ 稠密的区域（如样板式 Web 处理器），插值显得流畅自如；而在 $\mathcal{D}_{\text{train}}$ 稀疏的区域（如代表性不足的遗留语言方言、跨模块状态不变式、定制硬件调度），概率分布便会自信满满地产生幻觉，因为神经网络权重内部并不包含任何外部真值语义。
+
+与之形成鲜明对比的是，按 `100.0%` 具名节点覆盖率将 `270 / 270` 个经测量的表层语法（`@ 258cbb11`）坍缩映射至 `131` 种通用句法-语义构造（[语言星座（Language Constellation）](/constellation/) [4]），将软件组合分解为 `64` 个正交 De Bruijn 生成元（`@ b51b8df` 处的 `N64` [5]），并将其降级至确定性余代数 `RCE` 形式 `Form` $P = (S, E, \delta, D, \lambda)$ [6]，所探寻的是**函数关系，而非一张更稠密的语料表**。一旦某项行为转移被规范 `Form` 捕获并通过上下文隔离预言机（`Spec ⊥ Impl`）验证，即便再喂入一千万份该构造的 GitHub 克隆代码，也无法增加丝毫语义准确率，更不会节省哪怕一焦耳的执行能量。
+
+<div id="12-formalizing-the-category-error-ai-coding-names-the-interface-not-the-destination" class="anchor-alias" aria-hidden="true"></div>
+
+### 1.2 范畴错误的形式化（“AI 编码”命名的是交互界面，而非工程终点）
+
+主流基准测试将自动化软件工程框定为*“AI 编码（AI coding）”*，用面向人类的交互层（对话式词元生成）来命名整门学科。这一框定在未知自然基底与已知人造机器之间犯下了一个精确的**范畴错误**：
+
+| 基底属性 | 人类自然语言与生物大脑皮层 | 目标数字计算机器（`x86_64`、`ARM64`、`RISC-V`、`Wasm`、`RTL`） |
+|---|---|---|
+| **指令集** | 未知的生物神经编码；开放的语用歧义 | **100% 完全枚举、由人类设计、有限的操作码/逻辑门规范** |
+| **架构熵** | 跨说话者与时代的强语境及文化漂移 | **低熵**：架构状态转移是确定性函数（`H_proc = 0`） |
+| **物理边界** | 带有未建模自由度的连续电化学耦合 | **有界数字抽象**：亚阈值电压裕量在时钟/锁存契约之下被干净抽象屏蔽 |
+| **多样性起源** | 协同演化的有机自然史 | **通往同一房间里的偶然历史之门**（`1955` 年没有 `C#` 出于市场与历史原因，而非物理基底必然性） |
+
+每一种表层编程语言（无论是 `COBOL-85`、`Fortran 77`、`C`、`Rust`、`Python` 还是 `TypeScript`）最终都会降级到完全相同的有界物理指令集之上。在系列姊妹研究中，Open Interface Engineering 已横跨 **`11` 种编译型 `CPU` `ISA`**（`840d67d0...52d18956d`，涵盖 `32`/`64` 位字长及大小端序的 `s390x`、`OpenPOWER`、`SPARC V9`、`RISC-V RVA23`、`LoongArch64`、`x86_64` 与 `ARM64` [7]）以及 **`7` 类异构液态硅执行基底**（`Apple Metal`、`AMD RADV Vulkan`、`NVIDIA Blackwell Vulkan`、`Qualcomm Adreno Vulkan`、裸机 `seL4 Microkit 2.1.0`、`Arm Cortex-M55`，以及一个含 **`81,431` 个逻辑单元的 `Yosys` `Verilog-2005` 门级综合网表** [8]）验证了 **`0` 比特 `BLAKE3` 密码学输出不变性**。当目标 `ISA` 早已被完整规范定义且其电源轨焦耳消耗可精确测量时，每次修改代码却还要从统计词元共现中重新推导有界循环的机器语义，正是把人类提示词交互界面错当成了计算问题本身。
+
+<div id="13-five-pre-registered-hypotheses-h1-to-h5" class="anchor-alias" aria-hidden="true"></div>
+
+### 1.3 五项预注册假设（`H1` 至 `H5`）
+
+为了在不靠武断宣称普适闭合的前提下严格评估这一框架，我们按递进顺序检验五项假设（`H1` 至 `H5`），并与“假设与证伪器”一节（第 5 节）中的证伪器 `RFU-F1` 至 `RFU-F5` 一一配对：
+
+- **`H1`（语料库不变性假设）：** 一旦规范 `Form` 与 `Spec ⊥ Impl` 预言机覆盖了某个构造域，继续扩大训练语料库规模对经验证准入率或执行焦耳能耗的改善微乎其微（$\le 1\%$）。
+- **`H2`（真实工作负载 `G0/G1` 覆盖率假设）：** 完成一次性仓库规范化结构构建之后，目标生产领域内 `60%-80%+` 的常规维护状态转移可在 `G0/G1` 档位确定性解析，无需调用神经提议者。
+- **`H3`（补贴对比基底维护盈亏平衡假设）：** 对于跨越有限维护跨度 $M^*$ 的代码仓库，规范化结构构建外加 `G0/G1` 查表的全系统成本低于永续受补贴的 `LLM` 词元计费，因为第 `2..M` 次变更直接复用已求解的结构，而非每次冷启动重来。
+- **`H4`（零裁判常规档位泄漏假设）：** 对 `6` 档位级联进行插桩监测，可将已覆盖构造向 `G2` 以上的常规档位泄漏限制在 $\mathcal{L}_{\text{leak}} \le 5\%$ 以内，同时使 `G3` 误准入逃逸率严格保持在 $E_{\text{esc}} = 0$。
+- **`H5`（计算织物调度合成假设）：** 约束 `G3/G4` 搜索仅在已知 `N64` 原语之上提议调度与数据流方案，并以重放等价性、无数据竞争及 `measured_j` 作为准入门槛，能够发现优于人工调优基线与 `LLM` 提议基线的结晶化计算织物调度。
+
+![左右分栏架构对比图：左侧为第谷观测表扩展模式（在语料库凸包内执行自回归词元插值，每次编辑耗费约 0.357 J 乃至数焦耳词元代价重新推导表层语法）；右侧为开普勒函数形式降级模式（12,117 种编目语言与 270/270 个经测量语法坍缩至 131 种构造、64 个 N64 生成元与 RCE Form P = (S, E, delta, D, lambda)，逐位一致地降级至 11 种 CPU ISA 与包括 81,431 单元 Yosys Verilog-2005 门级逻辑在内的 7 类液态硅基底）。](/media/residual-fabric-utilization/fig1-kepler-ellipse-vs-tycho-table.svg)
+
+*图 1. 第谷式语料表扩展（`LLM` 凸包词元插值）与开普勒式函数形式降级（`270` 个经测量语法 $\to$ `131` 种构造 $\to$ `64` 个 `N64` 生成元 $\to$ 确定性 `Form` $\to$ 已知低熵 `ISA` 与 `81,431` 单元 `Verilog-2005` 硅逻辑）之间的方法论对比。另提供 [PNG 副本](/media/residual-fabric-utilization/fig1-kepler-ellipse-vs-tycho-table.png)。*
+
+---
+
+<div id="2-the-residual-problem-map-r1r5--where-generative-search-earns-its-cost" class="anchor-alias" aria-hidden="true"></div>
+
+## 2. 残余问题图谱（`R1`-`R5`）：生成式搜索物有所值之处
+
+在已测量构造上将“表层语言到 `ISA` 的降级”视为闭合问题，**绝不**意味着软件工程已经终结。恰恰相反，它精准剥离出了在组合上依然真正开放的非语言学前沿：**物理计算织物究竟如何被调度、同步、缓存、时钟锁定与组合编排**。由于多设备调度、存储分块（tiling）以及新颖算法拓扑的状态空间随硬件资源呈超指数级增长，暴力穷举在计算上不可行；这使得在*已知计算原语*之上开展有界生成式与潜空间搜索（`G3`/`G4`）真正物有所值，前提是每一个获准通过的配置都随即结晶固化进 `G0`。
+
+表 2 测绘了五个残余计算织物利用率轴（`R1`-`R5`）、各自的物理状态空间，以及经验证的 Open Interface Engineering 实证锚点（`Measured`）：
+
+| 开放轴 | 开放物理与算法难题 | 为何语法层 `LLM` 循环错失靶心 | 经验证的实证锚点与结晶收据（`Measured`） |
+|---|---|---|---|
+| **`R1` · 并行与脉动调度** | 模启动间隔（`II` 对比 `MII`）、消除多趟宿主机到设备内核启动，以及空间工作组 `SRAM` 分块融合 | 词元模型只会顺次输出框架调用（`PyTorch`/`CUDA` 宿主机派发），无法证明零 `HBM` 往返的工作组驻留性 | **`17 -> 1` 宿主机单趟共享 `SRAM` 毕达哥拉斯蝶形巨型内核**（`liquid_butterfly.wgsl`）：**启动/遍历延迟降低 `67×`** 且 **`GPU` 集群加速 `46.29×`**（`RADV Vulkan` 耗时 `193.50 µs`，保持 `0` 比特 `75c803d6...` 等价性 [8]）；`RCE-Compile` 模列表调度 [9] |
+| **`R2` · 共享内存并发与无竞争冒险** | 无数据竞争、`DMA` 能力隔离、无锁共享区段，以及免协调分布式状态合并 | 统计补丁频繁引入隐蔽的检查时与使用时竞态（`TOCTOU`）、死锁或共享可写缓冲区 | 横跨 **`24` 个被动 `Horizon H63` 能力门槛**的裸机 `seL4` **`rwMapCount = 0`**（零同时读写共享页 [10]）+ **`CALM` 并半格 `0` 屏障点对点收敛** [8, 11] |
+| **`R3` · 存储层次与缓存一致性数据流** | 平衡一级数据缓存（`L1D`）、`L1`/`L2` 缓存容量墙、统一内存带宽悬崖与解耦 `KV` 放置 | 自回归代码生成器把内存视作扁平均匀的 `RAM`，无视缓存行驱逐悬崖与逐字节 `DRAM` 传输焦耳开销 | **`4,096 × 4,096` `L1D`/`L2` 缓存墙处的 `2.75×` 打包三值交叉点**（`0.461` 比特/权重对比 `FP16`）、**`BA-Tiered-Expert-AirMoL` $\alpha^* = 0.5429$ 最优冷热切分**，以及 `Qualcomm QCM6490` 上解耦 **`WLIQKV01` 解码 `measured_j` 降低 `31.74×`** [8, 12] |
+| **`R4` · 时钟域与时域同步** | 跨节点晶振相位/频率漂移、最坏情况执行时间（`WCET`）周期包络，以及混合关键级实时截止期 | 无时序概念的文本生成对硬件 `PMCCNTR` 周期抖动或亚微秒级分布式相位伺服环路毫无感知 | **`Horizon H63` 双向 `IEEE 1588-2008` `PTP` 时钟伺服**将硬件相位偏差从 **`-24,960 ns` 收敛至 `40 ns`**（收紧 `624×`），同时锁定 `NPU_PMCCNTR` 周期包络 [10] |
+| **`R5` · 未枚举算法与数据流架构** | 发现前人未曾发明的已知 `N64` 原语组合方式（例如混合格-全息-蝶形流水线） | 纯 `G0` 查表无法凭空发明未枚举的算法拓扑；纯 `LLM` 自然语言散文又无法验证代数精确性 | 严格受限于精确 `R0`-`R8` 代数环与 `N64` 原语的 **`G3`（`FormJEPA`）+ `G4` 候选拓扑搜索**，仅当同时满足 `Spec ⊥ Impl` 与 `measured_j` 改善时准入，并永久结晶进 `G0` |
+
+![残余计算织物利用率的五轴技术架构图（R1 并行与脉动调度：17->1 SRAM 巨型内核降低 67x 延迟 / 46.29x GPU 加速；R2 并发与无竞争冒险：跨 24 个 Horizon H63 门槛实现 seL4 rwMapCount=0 + CALM 0 屏障；R3 存储层次数据流：4096x4096 L1D/L2 2.75x 交叉点、alpha*=0.5429、WLIQKV01 将 QCM6490 解码焦耳降低 31.74x；R4 时钟/时域同步：IEEE 1588-2008 PTP 从 -24,960 ns -> 40 ns + PMCCNTR；R5 未枚举 N64 算法拓扑），展示 G3/G4 在已知原语上提议编排方案 -> Spec perp Impl + measured_j 门槛 -> 9.17 nJ G0 结晶固化。](/media/residual-fabric-utilization/fig2-residual-fabric-five-axes.svg)
+
+*图 2. 五个非语言学残余计算织物利用率轴（`R1`-`R5`）。高档位（`G3`-`G5`）绝不猜测表层语法；它们仅在已知 `N64` 原语之上提议候选调度与拓扑，再由确定性门槛加以验证并结晶固化为 `9.17 nJ` 的 `G0` 查找。另提供 [PNG 副本](/media/residual-fabric-utilization/fig2-residual-fabric-five-axes.png)。*
+
+<div id="21-formal-fabric-schedule-admission-and-sovereign-behavioral-receipts" class="anchor-alias" aria-hidden="true"></div>
+
+### 2.1 计算织物调度准入的形式化与主权行为收据
+
+令 $\mathcal{P}_{64}$ 表示具有参考余代数转移 $\delta_{\text{ref}}$ 的经验证 `N64` 原语组合，并令 $\sigma \in \Sigma_{\text{fabric}}(R1 \times \dots \times R5)$ 表示由 `G3`（`FormJEPA`）或 `G4` 提议的候选调度、工作组分块绑定、存储层级切分或时钟域分配方案。计算织物门槛绝不盲信模型似然度，当且仅当以下三项正交谓词同时成立时，才允许 $\sigma$ 进入 `G0` 表：
+
+$$
+\operatorname{Admit}_{\text{fabric}}(\sigma) \iff \underbrace{\bigl(H_{\text{BLAKE3}}(\mathcal{P}_{64}[\sigma], D) = H_{\text{BLAKE3}}(\delta_{\text{ref}}, D)\bigr)}_{\text{0-Bit Replay & Spec }\perp\text{ Impl Gate}} \;\wedge\; \underbrace{\bigl(\text{rwMapCount}(\sigma) = 0 \;\wedge\; \operatorname{RaceFree}(\sigma)\bigr)}_{\text{Capability & Concurrency Invariant}} \;\wedge\; \underbrace{\bigl(J_{\text{meas}}(\sigma) < J_{\text{meas}}(\sigma_{\text{base}})\bigr)}_{\text{Physical Rail Improvement}}
+$$
+
+每一份获准通过的投影（无论目标平台是原生 `x86_64`/`ARM64`、`RV64IM`、浏览器 `Wasm32`、边缘端 `QCM6490` 还是机器人 `seL4` 保护域）都会签发一份紧凑的 `IETF RFC 9052 COSE_Sign1` 主权行为收据，将输入摘要、`N64` 足迹掩码、门槛哈希与遥测等级（`measured_j ⊥ reported_j ⊥ est_j`）密码学绑定在一起，使第三方无需信任提议者或暴露专有源代码即可离线独立核验。
+
+<div id="22-scheduled-unprompted-invariant-sweeps-over-eight-dimensional-hypergraphs" class="anchor-alias" aria-hidden="true"></div>
+
+### 2.2 八维超图上的定时无提示词不变式清扫
+
+由于软件全生命周期支出的 `60%-80%+` 发生在初始版本发布之后 [17, 18]，将验证局限于交互式人工提示词会令跨模块语义漂移长期潜伏难察，无状态 `LLM` 清扫仅约 `~4.7%` 的无提示词仓库缺陷召回率正是这一结构局限的写照 [16]。Cleanroom 将代码仓库表示为一个**八维超图**，统一索引行为哈希、`N64` 位掩码、资源连线、`EARS` 前置条件、能力边界、Prolly-Merkle `OFPN` 历史、设计令牌绑定以及硬件焦耳能量包络（使文本文件成为无损表层投影，而非底层真值存储）。持续运行的**定时无提示词不变式清扫**以亚毫秒级的 `G0`-`G2` 遍历趟次扫描被修改节点及其传递超图邻域（在 `20` 个基准工作区上仅耗时 `959 µs`，以 `0` 个 `LLM` 词元实现 `100.0%` 精确率/召回率 [5]），同时精确报告传递**爆炸半径**（受影响的 `Form` 节点与下游契约）以及该次清扫自身的 `reported_j` 或 `measured_j` 开销。
+
+---
+
+<div id="3-six-gear-division-of-labor-gear-leakage-accounting-and-versioned-coverage" class="anchor-alias" aria-hidden="true"></div>
+
+## 3. 六档位分工、档位泄漏核算与版本化覆盖率
+
+<div id="31-absolute-division-of-labor-across-gears-g0g5-and-leakage-metrics" class="anchor-alias" aria-hidden="true"></div>
+
+### 3.1 `G0`-`G5` 各档位的绝对分工与泄漏指标
+
+为了将计算织物利用率与摊销式软件维护转化为可审计的工程准则，Cleanroom / `RCE` 级联在**常规确定性执行（`G0`-`G2`）**、**潜空间搜索引导（`G3`）**、**未见缺口合成（`G4`）**与**泛化人类架构指引（`G5`）**之间强制实施绝对的职责分离：
+
+| 档位 | 运行机制 | 权限边界与触发条件 | 能量包络与溯源等级（`measured_j ⊥ reported_j ⊥ est_j`） |
+|---|---|---|---|
+| **`G0` · 规范哈希分流** | 在 `DNULLMM1` / `WAIOS-SLS-ZC1` 中执行无名 De Bruijn `BLAKE3` 查表（`2.92 ns` 零拷贝绑定；`0 / 500` 重命名碰撞 [8, 9]） | 精确匹配规范签名与契约；**核心经济引擎** | **`9.17 nJ`** 净动态 `measured_j`（`NVIDIA Jetson AGX Thor` `TI INA3221` [13]）；工作站解析 `est_j` 约 `~1 µJ` |
+| **`G1` · 子形式组合** | 确定性代数范式重写、`OFPN` Prolly-Merkle 合并与 `RCE-VC` `split_workspace` 闭包（`0` 次模型调用下达成 `111 / 151` = `73.5%` 修复闭包 [14]） | 整体签名尚未存在，但可分解为已验证的 `G0` 子形式 | 每 `100k` 单元工作区切分耗能 `317-365 µJ`（`Apple Silicon` `reported_j` [14]） |
+| **`G2` · 本地符号适配器** | 有界 `e-graph` 等式饱和（`egg`）、`Z3` `SMT` 位向量/数组证明义务，以及 `Lux` 约 `~309 µs` 设计/无障碍求解器 [5] | 可判定边界内的局部代数、界面布局或接口适配 | 本地 `CPU` `reported_j` 为 `0.8-15 mJ`（`0` 个神经词元） |
+| **`G3` · `FormJEPA` 搜索引导** | 非生成式规范潜变量世界模型（`FormJEPA` / `HierFormJepa`，`8.42M` 参数，跨 `4` 节点 `FedAvg` 达 **`23.99 / 24.0` 有效秩** [13]） | **仅作搜索排序器（裁判权限为 `0`）**；参数化 `R1`-`R5` 调度；由确定性门槛裁决准入（留出集 `E_esc = 0 / 96`，`Kit #8` 变异体 `0 / 200` [15]） | 冷未命中时净动态 `measured_j` 为 **`0.357 J`**（`Thor` `TI INA3221` [13]）；比后续 `G0` 命中**高出 `38.9M×`** |
+| **`G4` · 残余缺口提议者** | 受约束的本地/前沿模型合成（在 `N64` 原语上施加 `CFG` 掩码） | **当且仅当** `canonical_sig ∉ G0 ∧ G1_G2_G3_local_search == failed` 时触发；每次调用记录缺口原因码与结晶状态 | 本地量化 `reported_j` 为 `0.5-12 J`，或外部 `est_j` 为 `5-50+ J`（每个已求解签名**至多支付一次**） |
+| **`G5` · 人类架构指引** | 工程师提供全新规范、领域公理或 `R5` 算法洞见 | 当规范本身欠定（under-determined）时升级介入；记录耗时与焦耳开销并泛化为可复用的 `G1`/`G2` 处理器 | 记录人工挂钟时间 + 工作站 `reported_j`；经泛化后同类形状绝不再重复升级 |
+
+两项一等公民运行时遥测不变式共同管控级联健康度：
+
+$$
+\mathcal{L}_{\text{leak}} = \frac{\bigl|\{q \in \mathcal{Q}_{\text{covered}} : \operatorname{gear}(q) \in \{G3, G4, G5\}\}\bigr|}{|\mathcal{Q}_{\text{covered}}|}, \qquad E_{\text{esc}} = \Pr\bigl[\text{semantic fault}(y) \;\big|\; \operatorname{Gate}_{\text{Spec}\perp\text{Impl}}(y) = \text{PASS}\bigr]
+$$
+
+对于规范构造本已驻留于 `G0`-`G2` 主干内的任何常规任务 $q \in \mathcal{Q}_{\text{covered}}$，一旦发生向 `G3`-`G5` 的升级，即被记为一宗**档位泄漏缺陷**（$\mathcal{L}_{\text{leak}} > 0$）。在包含 `96` 个任务的 `FormJEPA` 留出套件以及包含 `200` 个变异体的 `Kit #8` Arm C/D 坩埚（`Spec ⊥ Impl`）上，误准入逃逸率实测为 **$E_{\text{esc}} = 0 / 96$ 与 $0 / 200$（`0.00%`）**，与 `LLM` 在共享上下文中同时编写测试与代码时高达 `199 / 200`（`99.50%`）的变异体逃逸率形成了鲜明对照（`Measured` [13, 15]）。
+
+<div id="32-versioned-grammar-coverage-growth-artifact-185--269--270--855--12117" class="anchor-alias" aria-hidden="true"></div>
+<div id="32-versioned-grammar-coverage-growth-artifact-185-to-269-to-270-to-855-to-12117" class="anchor-alias" aria-hidden="true"></div>
+
+### 3.2 版本化语法覆盖率增长产物（`185` $\to$ `269` $\to$ `270` $\to$ `855` $\to$ `12,117`）
+
+为便于外部研究人员在不依赖合成外推的前提下对语言星座的普适性假设开展压力测试，表 3.2 公布了经测量表层语言覆盖率的版本化演进全貌，并明确划出未测量剩余部分的诚实边界（`Measured`，`unmetered` 结构审计）：
+
+| 里程碑与仓库提交 | 经验证产物范围 | 构造 / 基底映射 | 针对未测量剩余部分的显式诚实边界 |
+|---|---|---|---|
+| **阶段 1 · 手写种子集（`W1`）** | **`185` 个规范 `W1` `RCE` `Form`** + `60` 个 `C`/`Rust`/`Python` 内核（`E5-Scale` 中含 `500` 个语义变异体 [9]） | `0 / 500` De Bruijn alpha 重命名碰撞（重构建节省 `167.8×-448.5×` `reported_j`） | 仅覆盖核心算法内核；表层解析仍按语言逐一编写 |
+| **阶段 2 · 初始语法提升（`@ 8efcd0b0`）** | 解析并映射 **`269` 个真实 Tree-sitter 语法** | 将表层节点类型坍缩映射至 `131` 种候选通用构造 | 尚余 `1` 个语法待完成全具名节点闭包；工业级 `Linguist` 长尾尚未映射 |
+| **阶段 3 · 全具名节点闭包（`@ 258cbb11`）** | **按 `100.0%` 具名节点覆盖率测量的 `270 / 270` 个语法** + `Mercury` 编译器 `HLDS`（`6 / 6`）+ `24 / 24` Rosetta Code 留出集（`0` 次误命中）[4] | 到 `131` 种构造的精确满射投影（剥离 `1.75×-4.15×` 语法糖） | 拒绝为缺乏公开形式化语法的编目语言捏造解析器指标 |
+| **阶段 4 · 活跃工业界闭包（`@ b51b8df`）** | **`855 / 855`（`100.0%`）种活跃 GitHub Linguist 语言**双向闭合映射至 **`64` 个 `N64` 正交生成元**（跨 `24` 个分子激活 `0xffffffffffffffff` [5]） | `384` 个多语言实现（`64 × 6`）以 `6.0×` 坍缩至 `64` 个坐标（`0 / 640` 漂移） | 覆盖 `100%` 的活跃 GitHub 仓库语言；归档/历史方言位于 `Linguist` 范围之外 |
+| **阶段 5 · 全编目总账（`/constellation/data.json`）** | **`12,117` 种编目编程、查询、`HDL` 与规范语言** | `855` 种 Linguist 闭合 + `270` 种经语法测量（`100.0%` 具名节点） | **`11,262` 个历史、区域性或小众 `DSL` 条目显式标记为 `unmeasured`**（`0` 个凭空捏造的覆盖率数字） |
+
+![双面板技术示意图：面板 A 展示 6 档位级联路由主干（G0 9.17 nJ Thor INA3221 查找 -> G1 317-365 uJ RCE-VC 组合 -> G2 约 309 us Lux/SMT 本地求解器 -> G3 0.357 J FormJEPA 23.99/24.0 有效秩零裁判权限搜索引导 -> G4 带日志记录的未见缺口提议者 -> G5 泛化人类指引），标注 L_leak 边界以及 E_esc = 0/96 与 0/200 的 Spec perp Impl 门槛；面板 B 绘制从 185 个 W1 Form -> 269（@ 8efcd0b0）-> 270/270 100% 具名节点语法（@ 258cbb11）-> 855/855 GitHub Linguist 闭包（@ b51b8df）-> 12,117 种编目语言（其中 11,262 种显式标为 unmeasured）的版本化语法覆盖率增长阶梯。](/media/residual-fabric-utilization/fig3-gear-leakage-and-coverage-curve.svg)
+
+*图 3. 左：六档位分工（`G0`-`G5`）、常规泄漏边界（$\mathcal{L}_{\text{leak}}$）与零逃逸 `Spec ⊥ Impl` 门槛（$E_{\text{esc}} = 0$）。右：从 `185` 个 `W1` `Form` 到 `855 / 855` 活跃 GitHub Linguist 闭包（`@ b51b8df`）的版本化语法覆盖率演进，同时将 `11,262` 个归档条目显式标记为 `unmeasured`。另提供 [PNG 副本](/media/residual-fabric-utilization/fig3-gear-leakage-and-coverage-curve.png)。*
+
+---
+
+<div id="4-total-system-cost-subsidy-vs-substrate-maintenance-break-even-model" class="anchor-alias" aria-hidden="true"></div>
+
+## 4. 全系统成本（补贴对比基底）维护盈亏平衡模型
+
+<div id="41-accounting-for-frontier-subsidies-vs-canonical-structuring-labor" class="anchor-alias" aria-hidden="true"></div>
+
+### 4.1 前沿模型补贴对比规范化结构构建人工的核算
+
+在单一硬件路径上，用 `9.17 nJ` 的 `G0` 查表取代一次冷态 `0.357 J` 的神经网络前向推理，可实现高达 **`38.9M×` 的净动态 `measured_j` 缩减**（`NVIDIA Jetson AGX Thor` `TI INA3221` [13]）。然而在商业实践中，研发组织并不直接为数据中心预训练折旧买单：前沿 `LLM` 厂商将数十亿美元的预训练资本支出外部化，并以低于全周期成本的补贴价出售边际 API 词元（`Company-reported` / `Filed` [16]）。因此，一个诚实的总体拥有成本（`TCO`）模型必须在仓库累积经历 $M$ 次变更的运行周期内，将**永续受补贴词元租金**同**构建并维护规范基底的全部人力与算力总成本**正面加以比对。
+
+令 $M \ge 1$ 表示代码仓库在其运行寿命周期内累积发生的开发与维护状态转移次数（其中维护占软件全生命周期成本的 `60%-80%+` [17, 18]）：
+
+1. **受补贴无状态词元成本轨迹（$\operatorname{TCO}_{\text{tok}}$）：** 由于无状态词元循环在每张工单上都要重读约 `~85%` 的静态上下文 [19] 并从零重新推导代码，第 $m \in \{1, \dots, M\}$ 次变更均需支付固定的期望词元加人工评审修复成本 $c_{\text{tok}} > 0$（已计入多轮重试消耗及逃逸缺陷返工开销）：
+   $$
+   \operatorname{TCO}_{\text{tok}}(M) = M \cdot c_{\text{tok}}
+   $$
+2. **规范基底成本轨迹（$\operatorname{TCO}_{\text{sub}}$）：** 引入 Cleanroom 需要支付一笔与代码库规模 $L$（以 `KLOC` 计）成正比的一次性仓库结构化构建与 `Spec ⊥ Impl` 提升投入 $C_{\text{struct}}(L) = \kappa_{\text{lift}} \cdot L$。在此之后，令 $\theta_{G0,G1} \in [0, 1]$ 表示真实工作负载变更中可在 `G0`/`G1` 内以边际成本 $c_{G0}$（按与物理对齐的 **`\$1 / MJ`** 透明计价，即每次查找仅数纳美元外加亚毫秒门槛校验）确定性解析的比例；而残余比例 $(1 - \theta_{G0,G1})$ 则以单位成本 $c_{\text{res}}$ 调用 `G3`-`G5`，并将验证结果结晶进 `G0` 供后续复用：
+   $$
+   \operatorname{TCO}_{\text{sub}}(M) = C_{\text{struct}}(L) + M \cdot \Bigl(\theta_{G0,G1}\, c_{G0} + (1 - \theta_{G0,G1})\, c_{\text{res}}\Bigr)
+   $$
+
+<div id="42-closed-form-break-even-horizon-m-and-the-6080-domain-threshold" class="anchor-alias" aria-hidden="true"></div>
+
+### 4.2 闭式盈亏平衡跨度 $M^*$ 与 `60%-80%` 领域阈值
+
+令 $\operatorname{TCO}_{\text{sub}}(M^*) = \operatorname{TCO}_{\text{tok}}(M^*)$，即可解出精确的维护盈亏平衡跨度 $M^*$（`Analytical`）：
+
+$$
+M^*(\theta_{G0,G1}) = \frac{C_{\text{struct}}(L)}{c_{\text{tok}} - \bigl[(1 - \theta_{G0,G1})\, c_{\text{res}} + \theta_{G0,G1}\, c_{G0}\bigr]}
+$$
+
+由于 $c_{G0} \ll c_{\text{tok}} \le c_{\text{res}}$（其中 $c_{\text{res}} / c_{\text{tok}} = \rho \ge 1$ 反映了针对真正新颖的 `G4`/`G5` 未命中任务构建更严格 `Spec ⊥ Impl` 门槛的开销），实现正摊销收敛（$M^* < \infty$）要求 $\theta_{G0,G1} > 1 - 1/\rho$；而当 $\theta_{G0,G1}$ 进入 **`60%-80%` 领域覆盖区间**（恰好契合实证测得的 `70%` GitHub 克隆密度 [20] 与 `73.5%` `G1` 修复闭包率 [14]）时，企业即可在一年之内快速收回前期投入。表 4.2 在假设 $c_{\text{res}} = 1.25\, c_{\text{tok}}$ 且 $c_{G0} \approx 0.01\, c_{\text{tok}}$ 的条件下，对三类代表性工程代码资产测算了 $M^*$（`Analytical` 推演预测）：
+
+| 工作负载原型与规模（$L$） | 月均变更数（$\dot{m}$） | 基线受补贴支出（$c_{\text{tok}}$） | 结构化前期投入（$C_{\text{struct}}$） | $\theta_{G0,G1} = 40\%$（$M^*$ / 月数） | **$\theta_{G0,G1} = 70\%$（$M^*$ / 月数）** | **$\theta_{G0,G1} = 80\%$（$M^*$ / 月数）** | $\theta = 75\%$ 时的 3 年净节省额 |
+|---|---|---|---|---|---|---|---|
+| **1 · SaaS Web 服务（`50 KLOC`）** | `180 / 月` | `\$18 / 次变更`（`\$3,240/月`） | `\$12,500` | `2,802`（`15.6 个月`） | **`1,135`（`6.3 个月`）** | **`907`（`5.0 个月`）** | **`+\$66,400`（3 年 TCO 降低 `56.9%`）** |
+| **2 · 主权嵌入式 / 机器人（`120 KLOC`）** | `240 / 月` | `\$32 / 次变更`（`\$7,680/月`） | `\$36,000` | `4,536`（`18.9 个月`） | **`1,838`（`7.7 个月`）** | **`1,468`（`6.1 个月`）** | **`+\$148,900`（3 年 TCO 降低 `53.9%`）** |
+| **3 · 企业核心账本系统（`500 KLOC`）** | `600 / 月` | `\$45 / 次变更`（`\$27,000/月`） | `\$150,000` | `13,441`（`22.4 个月`） | **`5,445`（`9.1 个月`）** | **`4,351`（`7.3 个月`）** | **`+\$518,200`（3 年 TCO 降低 `53.3%`）** |
+
+至关重要的是，随着每一次经验证的 `G3`-`G5` 求解结果不断结晶固化进 `G0`，$\theta_{G0,G1}(m)$ 会随 $m$ 单调递增：**第 `2..M` 次变更严格比第 `1` 次变更更低廉**，从根本上扭转了无状态 `LLM` 编码工具边际成本原地踏步的平直线轨迹。
+
+![累积 36 个月全系统成本（TCO）盈亏平衡对比图：将固定斜率的受补贴词元租金（M * c_tok，前期投入为 0 美元但因每次编辑从零开始而永久线性累加）同 Cleanroom 规范基底轨迹（先支付前期 C_struct 结构化投入阶跃，随后因 60%-80% 的变更以 1 美元/MJ 命中 9.17 nJ G0/G1 查找而呈现平缓摊销斜率）加以对比，突出标注位于 5.0 至 9.1 个月处的精确交叉点 M* 以及随结晶累积不断扩大优势的斜率变缓效应。](/media/residual-fabric-utilization/fig4-subsidy-vs-substrate-breakeven.svg)
+
+*图 4. 横跨 `36` 个月对比永续受补贴 `LLM` 词元计费与一次性仓库规范化结构构建加 `G0`/`G1` 查表复用的全系统成本（`TCO`）盈亏平衡模型。跨过 `60%-80%` 的真实工作负载 `G0`/`G1` 阈值可将回本周期 $M^*$ 收敛至 `5.0-9.1` 个月以内，并使第 `2..M` 次编辑相比第 `1` 次编辑愈发低廉。另提供 [PNG 副本](/media/residual-fabric-utilization/fig4-subsidy-vs-substrate-breakeven.png)。*
+
+---
+
+<div id="hypotheses-and-falsifiers" class="anchor-alias" aria-hidden="true"></div>
+
+## 假设与证伪器
+
+本文中的每一项方法论、架构与商业主张（`H1` 至 `H5`）均受一项具体的预注册反驳规程（`RFU-F1` 至 `RFU-F5`）严格约束：
+
+| 证伪器编号 | 受检假设 | 具体实验反驳条件 | 当前实证基线与测量规程 |
+|---|---|---|---|
+| **`RFU-F1`** · *开普勒语料库不变性证伪器*（`H1`） | 一旦规范 `Form` + `Spec ⊥ Impl` 门槛覆盖了某个构造域，继续增加 `10×-100×` 表层代码语料样本对经验证输出质量或运行期焦耳能耗的改变微乎其微（$\le 1\%$） | 在已被 `N64` 覆盖的领域上将预训练语料密度翻倍或扩大 `10×`，使经验证执行的 `measured_j` 降低 `> 5%`，或发现了规范 `Form` 投影无法触及的合法语义准入 | 已在 `384` 个多语言 `N64` 实现上获得支持（`0 / 640` alpha 重命名漂移，以 `0` 个语料词元击杀 `512 / 512` 个变异体 [5]）；已在后续新提升的领域包上排期执行持续压力测试 |
+| **`RFU-F2`** · *真实工作负载 `60%-80%` `G0/G1` 覆盖率证伪器*（`H2`） | 完成一次性仓库结构化构建后，Web 服务、嵌入式或业务逻辑代码库内 `60%-80%+` 的真实提交/工单转移可在无需人工或 `G4` 介入的情况下于 `G0/G1` 解析 | 在留出的外部 GitHub 或客户提交流上开展经审计的结构化后重放，测得目标工程领域的 $\theta_{G0,G1} < 50\%$ | 内部修复阶梯在 `G1` 闭合了 `111 / 151`（`73.5%`，`0` 次模型调用 [14]），并在 `1,000` 步 `Vending-BALROG` 上达到 `99.82%` [12]；多仓库外部提交流基准测试已注册为首要商业门槛 |
+| **`RFU-F3`** · *补贴对比基底全系统成本证伪器*（`H3`） | 在月均变更数 $\dot{m} \ge 150$ 的仓库上，全口径结构化构建加维护成本 $\operatorname{TCO}_{\text{sub}}(M)$ 可在 `12` 个月内下穿受补贴词元支出 $\operatorname{TCO}_{\text{tok}}(M)$ | 人力加算力投入 $C_{\text{struct}}(L)$ 或持续的 `Form` 模式维护开销，导致配对工程团队的实证 `24` 个月 `TCO` 超出受补贴 `LLM` API 支出 | 已在第 4.2 节推导出解析 `TCO` 交叉点 $M^*$（当 $\theta_{G0,G1} \in [0.70, 0.80]$ 时为 `5.0-9.1` 个月），并在 `cleanroom.openie.dev/pricing` 上开放交互式测算以供代入客户特定参数 |
+| **`RFU-F4`** · *常规档位泄漏证伪器*（`H4`） | `G0`-`G2` 在已覆盖构造上保持完备（$\mathcal{L}_{\text{leak}} \le 5.0\%$），且 `G3` `FormJEPA` 绝不充当准入裁判（$E_{\text{esc}} = 0$） | 生产级联遥测录得已覆盖常规任务升级至 `G3`-`G5` 的比例 $\mathcal{L}_{\text{leak}} > 5.0\%$，或任何经 `G3` 排序的候选方案绕过 `Spec ⊥ Impl` 导致 $E_{\text{esc}} > 0$ | 当前实测 $E_{\text{esc}} = 0 / 96$（`FormJEPA` 留出集）且 $0 / 200$（`Kit #8` Arm C/D）；逐请求档位路径与泄漏计数器已直接插桩集成于 `RCEdit` 级联 `HUD` 中 |
+| **`RFU-F5`** · *计算织物调度合成证伪器*（`H5`） | 受重放、无竞争不变式与 `measured_j` 门槛管控的 `G3`/`G4` `N64` 原语调度搜索，能够发现击败基线的新颖结晶计算织物调度 | 在并发/流式基准测试套件上，`G3`/`G4` + `Spec ⊥ Impl` 未能结晶出至少一个在 `TI INA3221` / `INA238` `measured_j` 上同时击败人工调优基线与 `LLM` 提议基线的无竞争调度 | 融合 `17 -> 1` 蝶形巨型内核（`GPU` 加速 `46.29×`）与 `WLIQKV01`（`QCM6490` 解码焦耳缩减 `31.74×`）确立了人工/基础实证锚点 [8]；自动化 `FormJEPA` `R1`-`R5` 调度发现正作为活跃研究任务推进 |
+
+---
+
+<div id="limitations" class="anchor-alias" aria-hidden="true"></div>
+
+## 局限性
+
+1. **明确声明不主张普适软件闭合。** **本研究绝不声称已经为全部软件找到了那道终极函数“椭圆”。** 本文主张的是一项具体的方法论与架构准则：探索的目标应当是规范函数形式而非更稠密的统计观测表；目标指令集机器是完全已知且低熵的；真正开放的科学难题在于高效利用物理计算织物（`R1`-`R5`），而非一遍遍从头推导表层语法。
+2. **未测量的编目长尾剩余部分（`11,262 / 12,117` 种语言）。** 尽管 `270 / 270` 个 Tree-sitter 与编译器预言机语法已按 `100.0%` 具名节点覆盖率完成实测，且 `855 / 855` 种活跃 GitHub Linguist 语言已双向闭合映射至 `N64`，但 `/constellation/data.json` 中其余 `11,262` 个历史、区域性及专用 `DSL` 条目尚缺乏经验证的形式化语法，因而显式携带 `unmeasured` 状态，绝不做外推覆盖率宣称。
+3. **有界/代数片段之外任意等价性的不可判定性。** 根据 Rice 定理 [21] 与 Richardson 定理 [22]，横跨无限制非终止循环、任意指针别名或超越实数的普适行为等价性是不可判定的。`RCE` 与 `N64` 中的全输入等价性证明严格限定于有限状态余代数域及四个可判定算术环之内；一般代码仓库清扫则依赖有界模型检测、`100%` `AST` 变异体击杀坩埚以及确定性生产重放日志 $D$。
+4. **沉浸迁移摩擦与外部硬件复现。** 将习惯于无约束纯文本编辑器的研发团队迁移至基于超图/`Form` 的工作流会引入上手摩擦（即第 4.1 节中的 `C_struct`），除非亚 `16 ms` 的编辑器覆盖层能够透明吸收表层编辑。最后，尽管 `TI INA3221`、`INA238`、`INA260` 与 `QCM6490` `PMIC` 的 `measured_j` 收据在内部完全可复现，但由独立第三方实验室在外部客户单体大仓上开展的硬件分流器复现仍有待推进（[`/replication/`](/replication/)）。
+
+---
+
+<div id="references" class="anchor-alias" aria-hidden="true"></div>
+
+## 参考文献
+
+<ol data-refs>
+<li>J. Kepler, <i>Astronomia Nova</i> (`1609`) and <i>Harmonices Mundi</i> (`1619`), establishing elliptical planetary functional forms over Tycho Brahe's observational tables.</li>
+<li>J. Kaplan, S. McCandlish, T. Henighan, T. B. Brown, B. Chess, R. Child, S. Gray, A. Radford, J. Wu, and D. Amodei, "Scaling Laws for Neural Language Models," 2020. arXiv:2001.08361.</li>
+<li>S. Dziri, X. Lu, M. Sclar, X. L. Li, L. Jiang, B. Y. Lin, P. West, C. Bhagavatula, R. Le Bras, J. D. Hwang, S. Sanyal, S. Welleck, N. Sabharwal, and Y. Choi, "Faith and Fate: Limits of Transformers on Compositionality," in <i>Advances in Neural Information Processing Systems (NeurIPS)</i> 36, 2023. arXiv:2305.18654.</li>
+<li>Open Interface Engineering, "The Language Constellation: 12,117 Catalogued Languages, 855/855 Active GitHub Linguist Closure, and 270 Measured Grammars Across 131 Universal Constructs," <code>openIE-dev/rce</code> commit <code>258cbb11</code>, 2026. <a href="/constellation/">/constellation/</a></li>
+<li>Open Interface Engineering, "The Universal Coding Basis: An Orthogonal 64-Element Computational Nucleus and Deterministic Design Gate for Software Automation," <code>openIE-dev/universal-coding-basis</code> <code>v0.9.0</code> at commit <code>b51b8df</code>, 2026. <a href="/papers/universal-coding-basis/">/papers/universal-coding-basis/</a></li>
+<li>Open Interface Engineering, "The Reality Code Engine: One Lossless Form for Native, Verified, Low-Energy Programming," <code>openIE-dev/rce</code> commit <code>f87d6af2</code>, 2026. <a href="/papers/rce/">/papers/rce/</a></li>
+<li>Open Interface Engineering, "ISA-Agnostic Computing Beyond the x86 and Arm Duopoly: Eleven-Architecture Bit-Invariance Across Endianness, Word Width, and Open Vector Fabrics," <code>waiOS-H32</code>, 2026. <a href="/papers/isa-agnostic-computing/">/papers/isa-agnostic-computing/</a></li>
+<li>Open Interface Engineering, "From Virtual Silicon to Liquid Silicon: Confluent Morphisms, Live Mill-Core Solidification, and Future-Present Causal Speculation," <code>crates/waios-liquid</code> and <code>81,431</code>-cell <code>Yosys</code> <code>Verilog-2005</code> gate-level synthesis receipts, 2026. <a href="/papers/liquid-silicon/">/papers/liquid-silicon/</a></li>
+<li>Open Interface Engineering, "RCE Compile: A Candidate Normative Framework for Compilation, Tested Against Twelve Compiler Families," <code>openIE-dev/rce</code> commit <code>258cbb11</code>, 2026. <a href="/papers/rce-compile/">/papers/rce-compile/</a></li>
+<li>Open Interface Engineering, "Zero-Drift Heterogeneous Hardware-in-the-Loop Consensus Under seL4 Capability Isolation: Uniting Datacenter GPUs, Dual-NPU Edge Silicon, and Tri-Core Microcontrollers," <code>Horizon H63</code> (<code>24</code> passive <code>rwMapCount = 0</code> gates and <code>IEEE 1588-2008</code> <code>PTP</code> <code>-24,960 ns -> 40 ns</code> servo), 2026. <a href="/papers/sel4-heterogeneous-hil-consensus/">/papers/sel4-heterogeneous-hil-consensus/</a></li>
+<li>J. M. Hellerstein and P. Alvaro, "Keeping CALM: When distributed consistency is easy," <i>Communications of the ACM</i> 63(9), pp. 72-81, 2020. doi:10.1145/3369736</li>
+<li>Open Interface Engineering, "Downward LUT6 Compilation in a Mixture of Limits Cascade (<code>BA-Tiered-Expert-AirMoL</code> <code>alpha* = 0.5429</code> and <code>1,000</code>-step <code>Vending-BALROG</code>)," 2026. <a href="/papers/lut-adapt/">/papers/lut-adapt/</a></li>
+<li>Open Interface Engineering, "FormJEPA: Non-Collapse Canonical Program World Models, Federated Training, and Closed-Loop Actuator Verification (Jetson AGX Thor <code>TI INA3221</code> <code>9.17 nJ</code> vs. <code>0.357 J</code> Shunt Receipts)," 2026. <a href="/papers/rce-form-jepa/">/papers/rce-form-jepa/</a></li>
+<li>Open Interface Engineering, "RCE-VC: Name-Free Item-Granular Version Control and Dependency-Closed Workspace Splitting," <code>openIE-dev/rce</code> commit <code>d05887df</code>, 2026. <a href="/papers/rce-vc/">/papers/rce-vc/</a></li>
+<li>Open Interface Engineering, "Clean-Room Core vs. Drop-In Standards Bridge (<code>Kit #8</code>: <code>Spec ⊥ Impl</code> Mutant-Kill Gate vs. 99.5% Shared-Context Mutant Escape)," <code>openie-research-experiments</code> commit <code>d036b64</code>, 2026. <a href="/standards/">/standards/</a> · <a href="/replication/">/replication/</a></li>
+<li>Open Interface Engineering, "Pipelines for Computer Automation of Software Development and Maintenance," 2026. <a href="/papers/software-automation-pipelines/">/papers/software-automation-pipelines/</a></li>
+<li>M. M. Lehman, "Programs, life cycles, and laws of software evolution," <i>Proceedings of the IEEE</i> 68(9), pp. 1060-1076, September 1980; ISO/IEC, <i>ISO/IEC 14764:2006 - Software Engineering - Software Life Cycle Processes - Maintenance</i>, 2006.</li>
+<li>U.S. Government Accountability Office (GAO), <i>Information Technology: Agencies Need to Develop Modernization Plans for Critical Legacy Systems</i>, Report GAO-19-471, June 2019. https://www.gao.gov/products/gao-19-471</li>
+<li>L. Bai, Z. Huang, and X. Wang, "How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks," 2026. arXiv:2604.22750.</li>
+<li>C. V. Lopes, P. Maj, P. Martins, V. Saini, D. Yang, J. Zitny, H. Sajnani, and J. Vitek, "DéjàVu: A map of code duplicates on GitHub," <i>Proceedings of the ACM on Programming Languages</i> 1(OOPSLA), Article 84, 2017. doi:10.1145/3133908</li>
+<li>H. G. Rice, "Classes of recursively enumerable sets and their decision problems," <i>Transactions of the American Mathematical Society</i> 74(2), pp. 358-366, 1953.</li>
+<li>D. Richardson, "Some undecidable problems involving elementary functions of a real variable," <i>Journal of Symbolic Logic</i> 33(4), pp. 514-520, 1968.</li>
+</ol>

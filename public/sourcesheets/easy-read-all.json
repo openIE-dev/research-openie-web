@@ -7,8 +7,8 @@
     "Tawasol (CC-BY-SA-4.0)"
   ],
   "arasaac_pictogram_embedded": false,
-  "tv_studies_count": 38,
-  "radio_episodes_count": 23,
+  "tv_studies_count": 40,
+  "radio_episodes_count": 24,
   "tv_studies": [
     {
       "id": "from-ephemeral-inference-to-compiled-agency",
@@ -151,10 +151,271 @@
       "braille_transcript_url": "/transcripts/from-ephemeral-inference-to-compiled-agency/"
     },
     {
+      "id": "universal-coding-basis",
+      "kind": "tv",
+      "title": "The 64-Element Minimum Basis Nucleus (N64) and Neutral Deterministic Design Control Plane (Lux): Irreducible Software Generators, Spec-Isolated Mutant Crucibles, and Sub-Millisecond UI Verification",
+      "short_title": "Universal Coding Basis (N64 & Lux)",
+      "easy_title": "64 Software Building Blocks and a Fast Design Check",
+      "category": "Reality Code Engine",
+      "wcag_level": "WCAG 2.2 AA",
+      "iso_standard": "ISO 24495-1:2023",
+      "symbol_license": "CC-BY-SA-4.0",
+      "arasaac_embedded": false,
+      "concept_ids": [
+        "concept:commit-gate",
+        "concept:measured-j",
+        "concept:token",
+        "concept:source-sheet"
+      ],
+      "mulberry_symbols": [
+        {
+          "concept_id": "concept:commit-gate",
+          "symbol_id": "mulberry:security_gate",
+          "unicode": "🛡️",
+          "core_word": "stop",
+          "label": "commit gate",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:measured-j",
+          "symbol_id": "mulberry:electric_plug",
+          "unicode": "🔌",
+          "core_word": "real",
+          "label": "measured_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:token",
+          "symbol_id": "mulberry:jigsaw_piece",
+          "unicode": "🧩",
+          "core_word": "word",
+          "label": "token",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "mulberry:checklist_sheet",
+          "unicode": "📑",
+          "core_word": "check",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        }
+      ],
+      "tawasol_symbols": [
+        {
+          "concept_id": "concept:commit-gate",
+          "symbol_id": "tawasol:safety_shield",
+          "unicode": "🛡️",
+          "core_word": "check",
+          "label": "commit gate",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:measured-j",
+          "symbol_id": "tawasol:power_plug",
+          "unicode": "🔌",
+          "core_word": "wire",
+          "label": "measured_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:token",
+          "symbol_id": "tawasol:word_piece",
+          "unicode": "🧩",
+          "core_word": "piece",
+          "label": "token",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "tawasol:verified_list",
+          "unicode": "📑",
+          "core_word": "source",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        }
+      ],
+      "three_points_one_idea": [
+        "Sixty-four orthogonal computer-science building blocks pack into one sixty-four-bit mask and a ten-thousand-two-hundred-forty-bit hologram, spanned completely by twenty-four canonical software molecules across forty-eight languages.",
+        "Lossless coalgebraic compilation hits two hundred forty of two hundred forty bit-exact runs, kills all five hundred twelve isolated code mutants, and repairs twelve workspace bugs using zero model tokens.",
+        "The neutral Lux design gate checks generated user interfaces against open design tokens and accessibility rules in roughly three hundred nine microseconds per screen, catching all fifty defective screens automatically."
+      ],
+      "one_idea_sentences": [
+        "This study explains Universal Coding Basis (N64 & Lux) in plain words.",
+        "Sixty-four orthogonal computer-science building blocks pack into one sixty-four-bit mask and a ten-thousand-two-hundred-forty-bit hologram, spanned completely by twenty-four canonical software molecules across forty-eight languages.",
+        "Lossless coalgebraic compilation hits two hundred forty of two hundred forty bit-exact runs, kills all five hundred twelve isolated code mutants, and repairs twelve workspace bugs using zero model tokens.",
+        "The neutral Lux design gate checks generated user interfaces against open design tokens and accessibility rules in roughly three hundred nine microseconds per screen, catching all fifty defective screens automatically.",
+        "Key finding: 64-Bit N64 Basis (240/240 Omni · 512/512 Mutants) · ~309 µs/Screen Lux Gate.",
+        "Signed Provenance · Self-Checked (ucb-form v0.9.0 & lux-gate). Jetson Thor INA3221 9.17 nJ G0 lookup vs 0.357 J cold RepoFormJepa (measured_j) stays strictly separate from ~309 µs/screen CPU checks."
+      ],
+      "visual_overview": "High-contrast 1080p60 studio view featuring an 8x8 crystal lattice of 64 N64 computer-science generators on a u64 pedestal, encircled by a 10,240-bit VSA ring and crowned by an emerald ~309-microsecond Lux verification prism.",
+      "ranked_sound_cues": [
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 0,
+          "cue": "[chime: opening three-point plain-language card — Universal Coding Basis (N64 & Lux)]",
+          "visual_sync": "Visual scene one: Card one glows amber beside an eight-by-eight crystal lattice of sixty-four computer-science basis pillars encircled by a cyan ten-thousand-two-hundred-forty-bit holographic ring."
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 5,
+          "cue": "[tone: key measurement highlight — 64-Bit N64 Basis (240/240 Omni · 512/512 Mutants) · ~309 µs/Screen Lux Gate]",
+          "visual_sync": "Visual scene two: Card two turns cyan as lossless coalgebraic compilation locks two hundred forty bit-exact polyglot runs and isolates specifications to eliminate all five hundred twelve mutants."
+        },
+        {
+          "priority": 2,
+          "rank_label": "Contextual",
+          "at_sec": 10.5,
+          "cue": "[click: commit-gate & energy-class badge lock (Board Shunt & Sub-ms CPU Gate)]",
+          "visual_sync": "Visual scene three: Card three locks in emerald as a floating Lux verification prism validates design tokens and accessibility in three hundred nine microseconds per screen."
+        },
+        {
+          "priority": 3,
+          "rank_label": "Ambient",
+          "at_sec": 0,
+          "cue": "[silence: zero background music bed behind speech for ≥20 dB foreground clarity]",
+          "visual_sync": "Clean studio narration channel (-16 LUFS stereo)."
+        }
+      ],
+      "source_sheet_url": "/sourcesheets/universal-coding-basis/",
+      "braille_transcript_url": "/transcripts/universal-coding-basis/"
+    },
+    {
+      "id": "residual-fabric-utilization",
+      "kind": "tv",
+      "title": "After the Language-to-Machine Mapping Closes: Residual Fabric Utilization, Gear-Leakage Accounting, and Workload Break-Even Falsifiers",
+      "short_title": "Residual Fabric Utilization & Break-Even",
+      "easy_title": "Seeking Kepler’s Ellipse and Mapping Open Silicon Work",
+      "category": "Foundations & Thermodynamics",
+      "wcag_level": "WCAG 2.2 AA",
+      "iso_standard": "ISO 24495-1:2023",
+      "symbol_license": "CC-BY-SA-4.0",
+      "arasaac_embedded": false,
+      "concept_ids": [
+        "concept:cheapest-first-cascade",
+        "concept:measured-j",
+        "concept:source-sheet"
+      ],
+      "mulberry_symbols": [
+        {
+          "concept_id": "concept:cheapest-first-cascade",
+          "symbol_id": "mulberry:stairs_down",
+          "unicode": "🪜",
+          "core_word": "first",
+          "label": "cheapest-first cascade",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:measured-j",
+          "symbol_id": "mulberry:electric_plug",
+          "unicode": "🔌",
+          "core_word": "real",
+          "label": "measured_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "mulberry:checklist_sheet",
+          "unicode": "📑",
+          "core_word": "check",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        }
+      ],
+      "tawasol_symbols": [
+        {
+          "concept_id": "concept:cheapest-first-cascade",
+          "symbol_id": "tawasol:step_ladder",
+          "unicode": "🪜",
+          "core_word": "easy",
+          "label": "cheapest-first cascade",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:measured-j",
+          "symbol_id": "tawasol:power_plug",
+          "unicode": "🔌",
+          "core_word": "wire",
+          "label": "measured_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "tawasol:verified_list",
+          "unicode": "📑",
+          "core_word": "source",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        }
+      ],
+      "three_points_one_idea": [
+        "Scaling model parameters builds denser Tycho observation tables, whereas seeking Kepler's ellipse maps two hundred seventy measured grammars onto known low-entropy machine instructions without re-deriving loops statistically.",
+        "Once surface language-to-machine semantics close, five non-linguistic fabric problems remain genuinely open: parallel scheduling, shared-memory hazard freedom, cache-hierarchy dataflow, nanosecond clock synchronization, and novel algorithm topologies.",
+        "The six-gear cascade keeps G0 through G2 leak-free, restricts G3 FormJEPA strictly to zero-authority search steering with zero of ninety-six false admissions, and tests real-workload break-even M-star."
+      ],
+      "one_idea_sentences": [
+        "This study explains Residual Fabric Utilization & Break-Even in plain words.",
+        "Scaling model parameters builds denser Tycho observation tables, whereas seeking Kepler's ellipse maps two hundred seventy measured grammars onto known low-entropy machine instructions without re-deriving loops statistically.",
+        "Once surface language-to-machine semantics close, five non-linguistic fabric problems remain genuinely open: parallel scheduling, shared-memory hazard freedom, cache-hierarchy dataflow, nanosecond clock synchronization, and novel algorithm topologies.",
+        "The six-gear cascade keeps G0 through G2 leak-free, restricts G3 FormJEPA strictly to zero-authority search steering with zero of ninety-six false admissions, and tests real-workload break-even M-star.",
+        "Key finding: Kepler vs Tycho · R1–R5 Fabric Axes · 0/96 G3 Escape · 60–80% G0/G1 Falsifier.",
+        "Signed Provenance · Self-Checked (RFU-F1..RFU-F5). Separates Thor INA3221 9.17 nJ G0 lookup vs 0.357 J cold pass (measured_j), QCM6490 31.74x KV decode (reported_j), and M* break-even math."
+      ],
+      "visual_overview": "High-contrast 1080p60 studio view showing a golden Keplerian ellipse cutting cleanly through a dense Tycho point cloud above six interlocking G0-to-G5 cascade gears and five glowing R1-to-R5 silicon fabric nodes.",
+      "ranked_sound_cues": [
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 0,
+          "cue": "[chime: opening three-point plain-language card — Residual Fabric Utilization & Break-Even]",
+          "visual_sync": "Visual scene one: Card one glows amber beside a golden Keplerian orbital ellipse slicing cleanly through a dense scattered Tycho observation grid."
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 5,
+          "cue": "[tone: key measurement highlight — Kepler vs Tycho · R1–R5 Fabric Axes · 0/96 G3 Escape · 60–80% G0/G1 Falsifier]",
+          "visual_sync": "Visual scene two: Card two turns cyan as five silicon fabric nodes illuminate for parallel scheduling, read-only memory safety, cache dataflow, forty-nanosecond clocks, and new topologies."
+        },
+        {
+          "priority": 2,
+          "rank_label": "Contextual",
+          "at_sec": 10.5,
+          "cue": "[click: commit-gate & energy-class badge lock (Board Shunt & Break-Even Ledger)]",
+          "visual_sync": "Visual scene three: Card three locks in emerald as six interlocking gears keep G0 through G2 sealed and verify zero false admissions out of ninety-six candidates."
+        },
+        {
+          "priority": 3,
+          "rank_label": "Ambient",
+          "at_sec": 0,
+          "cue": "[silence: zero background music bed behind speech for ≥20 dB foreground clarity]",
+          "visual_sync": "Clean studio narration channel (-16 LUFS stereo)."
+        }
+      ],
+      "source_sheet_url": "/sourcesheets/residual-fabric-utilization/",
+      "braille_transcript_url": "/transcripts/residual-fabric-utilization/"
+    },
+    {
       "id": "liquid-silicon",
       "kind": "tv",
       "title": "From Virtual Silicon to Liquid Silicon: Confluent Morphisms, Live Mill-Core Solidification, and Future-Present Causal Speculation",
-      "short_title": "Liquid Silicon: 4-Vendor GPU & Mill-Core",
+      "short_title": "Liquid Silicon: 7 Substrates, CMOS & KV Teleport",
       "easy_title": "One Exact Kernel Across Four Rival GPUs and Fast Lookup Cores",
       "category": "Hardware, Silicon & OS",
       "wcag_level": "WCAG 2.2 AA",
@@ -261,14 +522,14 @@
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 0,
-          "cue": "[chime: opening three-point plain-language card — Liquid Silicon: 4-Vendor GPU & Mill-Core]",
+          "cue": "[chime: opening three-point plain-language card — Liquid Silicon: 7 Substrates, CMOS & KV Teleport]",
           "visual_sync": "Visual scene one: Card one glows amber beside four GPU nodes from Apple, AMD, NVIDIA, and Qualcomm converging through a nine-layer butterfly lattice onto digest 75c803d6."
         },
         {
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 5,
-          "cue": "[tone: key measurement highlight — 46.29× 4-Vendor GPU Butterfly · 53.0× Mill-Core · 42.1× Thor INA238 Cut]",
+          "cue": "[tone: key measurement highlight — 46.29× 4-Vendor GPU · 81,431 CMOS Cells · 31.74× KV Decode Cut · 42.1× Thor Shunt]",
           "visual_sync": "Visual scene two: Card two turns cyan as a flowing tensor stream solidifies into a compact lookup Mill Core labeled 53.0 times M3 Ultra speed and 42.1 times lower Thor shunt energy."
         },
         {
@@ -552,7 +813,7 @@
       "id": "sel4-heterogeneous-hil-consensus",
       "kind": "tv",
       "title": "Zero-Write Hardware-in-the-Loop Consensus Under seL4: Six-Engine QCM6490 Lockstep, Encrypted Dual-Ethos-U55 XIP, and Layer-2 Precision Time",
-      "short_title": "37-PD seL4 Edge HIL & 6-Engine Lockstep",
+      "short_title": "39-PD seL4 Edge HIL, QnnContext & 40 ns PTP",
       "easy_title": "Six Chip Engines Checked Safely by Read-Only Safety Domains",
       "category": "Hardware, Silicon & OS",
       "wcag_level": "WCAG 2.2 AA",
@@ -640,14 +901,14 @@
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 0,
-          "cue": "[chime: opening three-point plain-language card — 37-PD seL4 Edge HIL & 6-Engine Lockstep]",
+          "cue": "[chime: opening three-point plain-language card — 39-PD seL4 Edge HIL, QnnContext & 40 ns PTP]",
           "visual_sync": "Visual scene one: Card one glows amber beside a 37-cell seL4 capability matrix where 22 passive gates shine emerald with read-only badges and a 128-microjoule conservation meter."
         },
         {
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 5,
-          "cue": "[tone: key measurement highlight — 37-PD seL4 (12/12 Boots) · 6-Engine QCM6490 · Dual Ethos-U55 · 144 Theorems]",
+          "cue": "[tone: key measurement highlight — 39-PD 3.70 MiB seL4 · QnnContext 2.69× · 40 ns Bidirectional PTP · 148 Theorems]",
           "visual_sync": "Visual scene two: Card two turns cyan as six Qualcomm QCM6490 compute blocks—ARM cores, Hexagon HVX, QNN containers, and Adreno GPU—merge into zero-bit consensus."
         },
         {
@@ -4717,6 +4978,147 @@
     }
   ],
   "radio_episodes": [
+    {
+      "id": "ep24-n64-lux-liquid-phase6",
+      "number": 24,
+      "kind": "radio",
+      "title": "Ep 24 · Seeking Kepler's Ellipse: N64 Basis, Sub-Millisecond Lux Gate, R1–R5 Fabric Utilization, Gate-Level Liquid Silicon & 40 ns H63 PTP",
+      "easy_title": "Ep 24: Seeking Kepler's Ellipse: N64 Basis, Sub-Millisecond Lux Gate, R1–R5 Fabric Utilization, Gate-Level Liquid Silicon & 40 ns H63 PTP",
+      "panel": [
+        "Cecily",
+        "Marcus",
+        "Claire",
+        "Devon"
+      ],
+      "wcag_level": "WCAG 2.2 AA",
+      "iso_standard": "ISO 24495-1:2023",
+      "symbol_license": "CC-BY-SA-4.0",
+      "arasaac_embedded": false,
+      "concept_ids": [
+        "concept:deterministic-null",
+        "concept:commit-gate",
+        "concept:receipt",
+        "concept:token"
+      ],
+      "mulberry_symbols": [
+        {
+          "concept_id": "concept:deterministic-null",
+          "symbol_id": "mulberry:clipboard_list",
+          "unicode": "📋",
+          "core_word": "table",
+          "label": "Deterministic Null (Shape D)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:commit-gate",
+          "symbol_id": "mulberry:security_gate",
+          "unicode": "🛡️",
+          "core_word": "stop",
+          "label": "commit gate",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:receipt",
+          "symbol_id": "mulberry:receipt",
+          "unicode": "🧾",
+          "core_word": "write",
+          "label": "receipt",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:token",
+          "symbol_id": "mulberry:jigsaw_piece",
+          "unicode": "🧩",
+          "core_word": "word",
+          "label": "token",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        }
+      ],
+      "tawasol_symbols": [
+        {
+          "concept_id": "concept:deterministic-null",
+          "symbol_id": "tawasol:lookup_table",
+          "unicode": "📋",
+          "core_word": "compare",
+          "label": "Deterministic Null (Shape D)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:commit-gate",
+          "symbol_id": "tawasol:safety_shield",
+          "unicode": "🛡️",
+          "core_word": "check",
+          "label": "commit gate",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:receipt",
+          "symbol_id": "tawasol:written_receipt",
+          "unicode": "🧾",
+          "core_word": "keep",
+          "label": "receipt",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:token",
+          "symbol_id": "tawasol:word_piece",
+          "unicode": "🧩",
+          "core_word": "piece",
+          "label": "token",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        }
+      ],
+      "one_idea_sentences": [
+        "Episode 24 is a four-voice research conversation with Cecily, Marcus, Claire, Devon.",
+        "Topic in plain words: Cecily, Marcus, Devon, and Claire connect Kepler vs. Tycho & the 'AI coding' category error (Study #40) with the 64-element N64 nucleus + ~309 µs/screen Lux UI gate (Study #39), Phase-6 CMOS Liquid Silicon + 31.74x KV teleportation, and Horizon H63's 3.70 MiB seL4 + 40 ns IEEE 1588 PTP servo.",
+        "Welcome back to OpenIE Research Radio!",
+        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
+        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
+      ],
+      "ranked_sound_cues": [
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 0,
+          "cue": "[broadcast tone: Episode 24 roundtable start — Cecily, Marcus, Claire, Devon]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 4.03,
+          "cue": "[citation cue @ 0:04 — STUDIES #39 & #40: Seeking Kepler's Ellipse: N64 + Lux + Residual Fabric Map]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 53.792,
+          "cue": "[citation cue @ 0:53 — KEPLER VS TYCHO: Category Error: Token-Loop Interface vs Known Low-Entropy ISA]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 106.331,
+          "cue": "[citation cue @ 1:46 — N64 · ucb-form v0.9.0: 8×8 = 64 Basis Mask · 240/240 Omni · 512/512 Mutants Killed]"
+        },
+        {
+          "priority": 3,
+          "rank_label": "Ambient",
+          "at_sec": 0,
+          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
+        }
+      ],
+      "source_sheet_slug": "universal-coding-basis",
+      "source_sheet_url": "/sourcesheets/universal-coding-basis/",
+      "braille_transcript_url": "/transcripts/ep24-n64-lux-liquid-phase6/"
+    },
     {
       "id": "ep23-sel4-hil-consensus-and-six-kernel-extraction",
       "number": 23,

@@ -1,0 +1,671 @@
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage{xcolor}
+\usepackage[margin=2.0cm]{geometry}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsfonts,mathtools}
+\usepackage{textcomp}
+\usepackage{microtype}
+\usepackage{parskip}
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{caption}
+\captionsetup[table]{skip=6pt,font=small,labelfont=bf}
+\captionsetup[figure]{font=small,labelfont=bf}
+\newcounter{none}
+\usepackage{etoolbox}
+\AtBeginEnvironment{longtable}{\footnotesize}
+\usepackage{graphicx}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\},fontsize=\footnotesize}
+\RecustomVerbatimEnvironment{verbatim}{Verbatim}{fontsize=\footnotesize}
+\newenvironment{Shaded}{}{}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{0.80,0.00,0.00}{\textbf{#1}}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.49,0.56,0.16}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\BuiltInTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{#1}}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.53,0.00,0.00}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.56,0.13,0.00}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.73,0.13,0.13}{\textit{#1}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{0.80,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.02,0.16,0.49}{#1}}
+\newcommand{\ImportTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{\textbf{#1}}}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.40,0.40,0.40}{#1}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.74,0.48,0.00}{#1}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.73,0.40,0.53}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.10,0.09,0.49}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+
+\usepackage{newunicodechar}
+\newunicodechar{µ}{\ifmmode\mu\else\textmu\fi}
+\newunicodechar{°}{\ifmmode^\circ\else\textdegree\fi}
+\newunicodechar{·}{\ifmmode\cdot\else\textperiodcentered\fi}
+\newunicodechar{×}{\ensuremath{\times}}
+\newunicodechar{±}{\ensuremath{\pm}}
+\newunicodechar{⊥}{\ensuremath{\perp}}
+\newunicodechar{⊗}{\ensuremath{\otimes}}
+\newunicodechar{⊕}{\ensuremath{\oplus}}
+\newunicodechar{∈}{\ensuremath{\in}}
+\newunicodechar{∉}{\ensuremath{\notin}}
+\newunicodechar{∃}{\ensuremath{\exists}}
+\newunicodechar{∀}{\ensuremath{\forall}}
+\newunicodechar{²}{\ensuremath{^{2}}}
+\newunicodechar{³}{\ensuremath{^{3}}}
+\newunicodechar{¹}{\ensuremath{^{1}}}
+\newunicodechar{⁰}{\ensuremath{^{0}}}
+\newunicodechar{⁴}{\ensuremath{^{4}}}
+\newunicodechar{⁵}{\ensuremath{^{5}}}
+\newunicodechar{⁶}{\ensuremath{^{6}}}
+\newunicodechar{⁷}{\ensuremath{^{7}}}
+\newunicodechar{⁸}{\ensuremath{^{8}}}
+\newunicodechar{⁹}{\ensuremath{^{9}}}
+\newunicodechar{⁺}{\ensuremath{^{+}}}
+\newunicodechar{⁻}{\ensuremath{^{-}}}
+\newunicodechar{₀}{\ensuremath{_{0}}}
+\newunicodechar{₁}{\ensuremath{_{1}}}
+\newunicodechar{₂}{\ensuremath{_{2}}}
+\newunicodechar{₃}{\ensuremath{_{3}}}
+\newunicodechar{₄}{\ensuremath{_{4}}}
+\newunicodechar{ₙ}{\ensuremath{_{n}}}
+\newunicodechar{ν}{\ensuremath{\nu}}
+\newunicodechar{Δ}{\ensuremath{\Delta}}
+\newunicodechar{Ω}{\ensuremath{\Omega}}
+\newunicodechar{α}{\ensuremath{\alpha}}
+\newunicodechar{β}{\ensuremath{\beta}}
+\newunicodechar{γ}{\ensuremath{\gamma}}
+\newunicodechar{δ}{\ensuremath{\delta}}
+\newunicodechar{ε}{\ensuremath{\varepsilon}}
+\newunicodechar{θ}{\ensuremath{\theta}}
+\newunicodechar{κ}{\ensuremath{\kappa}}
+\newunicodechar{λ}{\ensuremath{\lambda}}
+\newunicodechar{π}{\ensuremath{\pi}}
+\newunicodechar{ρ}{\ensuremath{\rho}}
+\newunicodechar{σ}{\ensuremath{\sigma}}
+\newunicodechar{τ}{\ensuremath{\tau}}
+\newunicodechar{←}{\ensuremath{\leftarrow}}
+\newunicodechar{→}{\ensuremath{\rightarrow}}
+\newunicodechar{∎}{\ensuremath{\blacksquare}}
+\newunicodechar{−}{\ensuremath{-}}
+\newunicodechar{∧}{\ensuremath{\wedge}}
+\newunicodechar{∫}{\ensuremath{\int}}
+\newunicodechar{≈}{\ensuremath{\approx}}
+\newunicodechar{≤}{\ensuremath{\leq}}
+\newunicodechar{≥}{\ensuremath{\geq}}
+\newunicodechar{⊆}{\ensuremath{\subseteq}}
+\newunicodechar{∞}{\ensuremath{\infty}}
+\newunicodechar{š}{\ifmmode\check{s}\else\v{s}\fi}
+\newunicodechar{✓}{\ensuremath{\checkmark}}
+\newunicodechar{≠}{\ensuremath{\neq}}
+\newunicodechar{↔}{\ensuremath{\leftrightarrow}}
+\newunicodechar{≪}{\ensuremath{\ll}}
+\newunicodechar{↛}{\ensuremath{\nrightarrow}}
+\newunicodechar{⇒}{\ensuremath{\Rightarrow}}
+\newunicodechar{∪}{\ensuremath{\cup}}
+\newunicodechar{⟨}{\ensuremath{\langle}}
+\newunicodechar{⟩}{\ensuremath{\rangle}}
+\newunicodechar{・}{\textperiodcentered}
+\newunicodechar{─}{-}
+\newunicodechar{│}{|}
+\newunicodechar{├}{+}
+\newunicodechar{└}{`}
+\newunicodechar{►}{>}
+
+\usepackage{xurl}
+\usepackage{bookmark}
+\usepackage{hyperref}
+
+\setcounter{secnumdepth}{-\maxdimen}
+\providecommand{\tightlist}{\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}}
+\providecommand{\passthrough}[1]{#1}
+
+\definecolor{openieAmber}{HTML}{D97706}
+\definecolor{openieAmberBg}{HTML}{FFFBEB}
+\definecolor{openieAmberBorder}{HTML}{F59E0B}
+\definecolor{openieSlate}{HTML}{334155}
+\definecolor{openieDark}{HTML}{0F172A}
+\definecolor{openieCodeBg}{HTML}{F8FAFC}
+\definecolor{openieCodeBorder}{HTML}{CBD5E1}
+\definecolor{openieBlue}{HTML}{0057B8}
+
+\hypersetup{
+  pdftitle={The Universal Coding Basis: An Orthogonal 64-Element Computational Nucleus and Deterministic Design Gate for Software Automation},
+  pdfauthor={David Charlot, Open Interface Engineering},
+  colorlinks=true,
+  linkcolor=openieBlue,
+  citecolor=openieBlue,
+  urlcolor=openieBlue,
+  pdfcreator={XeTeX / Tectonic — Open Interface Engineering}
+}
+
+\urlstyle{same}
+\setlength{\emergencystretch}{3em}
+\hfuzz=6pt
+\sloppy
+
+\newcommand{\openiefig}[3]{%
+  \IfFileExists{#1}{%
+    \includegraphics[width=#2\linewidth,height=0.70\textheight,keepaspectratio]{#1}%
+  }{%
+    \fcolorbox{openieCodeBorder}{openieCodeBg}{%
+      \parbox{0.92\linewidth}{\footnotesize\ttfamily Figure asset embedded in archival PDF; interactive/vector source: \url{#3}}%
+    }%
+  }%
+}
+
+\title{\vspace{-1.2em}\textbf{The Universal Coding Basis: An Orthogonal 64-Element Computational Nucleus and Deterministic Design Gate for Software Automation}}
+\author{\textbf{David Charlot, Open Interface Engineering}\\[0.15em]
+{\small Research paper $\cdot$ Open Interface Engineering $\cdot$ \href{https://research.openie.dev}{research.openie.dev}}}
+\date{\small 2026-12-01 $\cdot$ Web: \href{https://research.openie.dev/papers/universal-coding-basis/}{research.openie.dev/papers/universal-coding-basis/} $\cdot$ Archival PDF: \href{https://research.openie.dev/pdfs/universal-coding-basis.pdf}{/pdfs/universal-coding-basis.pdf} (\href{https://research.openie.dev/pdfs/latex/universal-coding-basis.tex}{.tex})}
+
+\begin{document}
+\maketitle
+\vspace{-0.6em}
+
+% OpenIE Measurement Honesty Callout Box
+\noindent\fcolorbox{openieAmberBorder}{openieAmberBg}{%
+  \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+    \small\color{openieDark}%
+    \textbf{Measurement.} Research paper, open topic, not a journal final. Reports reproducible deterministic counts, \texttt{SHA-256}/\texttt{BLAKE3} manifest seals, and wall-clock timings from \texttt{openIE-dev/universal-coding-basis} \texttt{v0.9.0} (\texttt{@ b51b8df}: \texttt{64}-element \texttt{8$\times$8} Minimum Basis Nucleus, \texttt{24} canonical molecules spanning \texttt{0xffffffffffffffff}, \texttt{512/512} \texttt{Spec $\perp$ Impl} semantic \texttt{AST} mutant kills, \texttt{20}-workspace \texttt{SWE-sweep} \texttt{100\%} precision/recall in \texttt{959 $\mu$s} with \texttt{12/12} \texttt{CoW} auto-repairs at \texttt{0} \texttt{LLM} tokens, \texttt{4-ISA} \texttt{ARM64}/\texttt{x86-64}/\texttt{RV64IM}/\texttt{Wasm32} \texttt{320/320} executions across \texttt{48} unsiloed languages, \texttt{OFPN} \texttt{0} vs.\ \texttt{12} Git \texttt{diff3} conflicts, \texttt{Kepler} \texttt{4,096 B} \texttt{SECDED} \texttt{LUT6} \texttt{MCU} bank, and \texttt{512}-seed \texttt{VOPR} + \texttt{384/384} \texttt{Cedar} Day-30 checks) and the \texttt{5}-crate pure-Rust \texttt{Lux} Design Control Plane (\texttt{185/185} tests, \texttt{\textasciitilde309 $\mu$s/screen}, \texttt{0} \texttt{LLM} calls, \texttt{0/50} false blocks, \texttt{50/50} defective screens caught, \texttt{94.3\%} deterministic auto-fix). Physical DC rail shunt anchors (\texttt{9.17 nJ} \texttt{G0} vs.\ \texttt{0.357 J} cold \texttt{RepoFormJepa} on \texttt{Jetson AGX Thor} \texttt{TI INA3221}; \texttt{11,428 pJ} \texttt{Kria KV260} \texttt{INA260} \texttt{wca.commit.v1}) are cited strictly from their hardware-shunt receipts and never mixed with \texttt{reported\_j} or \texttt{est\_j} ($\texttt{measured\_j} \perp \texttt{reported\_j} \perp \texttt{est\_j} \perp \texttt{unmetered}$; \texttt{board\_metered\_export\_run = false}). No fabricated citations.
+  }%
+}
+
+\vspace{6pt}
+% OpenIE Amber Left-Rule Summary Quote
+\noindent{\color{openieAmber}\vrule width 3pt}\hspace{8pt}%
+\parbox{\dimexpr\linewidth-11pt\relax}{%
+  \small\itshape\color{openieSlate}%
+  Defining the missing formal basis between surface abstract syntax trees (AST) across 12,117 catalogued programming languages and compositional software applications: one 64-element Universal Coding Basis (UCB) Minimum Basis Nucleus packed into a single 64-bit footprint bitmask and 10,240-bit Vector Symbolic Architecture (VSA) hologram, paired with context-isolated Easy Approach to Requirements Syntax (EARS) mutant crucibles, coalgebraic four-instruction-set-architecture (ISA) lowering, and a sub-millisecond zero-large-language-model (LLM) World Wide Web Consortium (W3C) Design Tokens Community Group (DTCG), Web Content Accessibility Guidelines (WCAG), European Accessibility Act (EAA), Agent-to-UI (A2UI), and Organization for the Advancement of Structured Information Standards (OASIS) Static Analysis Results Interchange Format (SARIF) design gate.
+}
+\vspace{6pt}
+
+{
+\small
+\setcounter{tocdepth}{2}
+\tableofcontents
+}
+\vspace{4pt}
+\hrule
+\vspace{8pt}
+
+\emph{1 December 2026. Public reference implementation: \href{https://github.com/openIE-dev/universal-coding-basis}{openIE-dev/universal-coding-basis} (\texttt{v0.9.0} at commit \texttt{b51b8df}). Interactive observatories: \href{https://research.openie.dev/constellation/\#constellation-n64-basis}{Language Constellation} · \href{https://research.openie.dev/automation-pipelines/}{Automation Pipelines}. Data and code: \href{https://research.openie.dev/data/}{research.openie.dev/data/}.}
+
+\subsection{Abstract}\label{abstract}
+
+Software automation pipelines currently polarize around two brittle abstraction levels. At the low level, raw surface-token models operate directly over \texttt{12,117} catalogued programming languages (\texttt{855\ /\ 855} active GitHub Linguist bidirectional closure, \texttt{270} grammar-measured front-ends, and roughly \texttt{70\%} file-level clone duplication across public repositories), expending roughly \texttt{85\%} of agentic session tokens re-reading static repository context while recovering only \texttt{\textasciitilde{}4.7\%} of hidden multi-file defects on unprompted Software Engineering (\texttt{SWE})-sweep benchmarks and letting \texttt{99.5\%} (\texttt{199\ /\ 200}) of semantic \texttt{AST} mutants escape when specifications and implementations share model context. At the high level, application templates, framework boilerplates, and visual no-code blocks enumerate rigid application compounds that lock teams into proprietary schemas while \texttt{36\%} of prompt-to-screen artificial-intelligence (\texttt{AI}) user-interface (\texttt{UI}) outputs violate team design tokens, spacing grids, and accessibility contrast thresholds.
+
+This paper introduces the \textbf{Universal Coding Basis} (\texttt{N64}, \texttt{openIE-dev/universal-coding-basis} \texttt{v0.9.0} at commit \texttt{b51b8df}), defining the missing formal intermediate basis between syntax trees and complete software systems. First, \texttt{N64} factors software construction and maintenance into \textbf{\texttt{64} orthogonal computational generators} arranged across \textbf{\texttt{8} foundational computer-science strata} (\texttt{8\ ×\ 8\ =\ 64}, packed into a single \texttt{u64} footprint bitmask alongside a \texttt{10,240}-bit \texttt{JouleDB} Amorphic \texttt{VSA} hologram), verified by \texttt{24} canonical software molecules whose bitwise union spans \texttt{0xffffffffffffffff} (\texttt{64\ /\ 64} bits active, \texttt{0} dead atoms). Second, pairing lossless De Bruijn nameless coalgebraic transitions (\texttt{ucb-form\ v0.9.0}) with context-isolated \texttt{EARS} oracles (\texttt{Spec\ ⊥\ Impl}) collapses \texttt{384} polyglot realizations (\texttt{64} generators × \texttt{6} languages) \texttt{6.0×} onto \texttt{64} coordinates with \texttt{0\ /\ 640} alpha-rename drift, kills \textbf{\texttt{512\ /\ 512} (\texttt{100.0\%})} non-equivalent semantic \texttt{AST} mutants while refusing \texttt{64\ /\ 64} vacuous smoke specs, achieves \textbf{\texttt{100.0\%} precision and \texttt{100.0\%} recall} across a \texttt{20}-workspace unprompted multi-file defect sweep (\texttt{959\ µs}, \texttt{12\ /\ 12} Copy-on-Write auto-repairs at \texttt{0} \texttt{LLM} tokens), lowers \texttt{10} canonical kernels byte-identically across \texttt{4} \texttt{ISA} targets (\texttt{ARM64}, \texttt{x86-64}, 64-bit Reduced Instruction Set Computer (\texttt{RISC}-V) integer/multiply (\texttt{RV64IM}), and \texttt{Wasm32}: \texttt{320\ /\ 320} executions and \texttt{48} unsiloed Western and non-Western languages with \texttt{0\ /\ 64} signed division/modulo mismatches), eliminates \texttt{12\ /\ 12} false-positive Git \texttt{diff3} merge conflicts via One-Form-Per-Node (\texttt{OFPN}) Prolly-Merkle trees (\texttt{96.0\%} content-defined chunk reuse), compiles \texttt{\#!{[}no\_std{]}} \texttt{Kepler} control policies into an exact \texttt{4,096\ B} (\texttt{4}-kilobyte) Single-Error-Correction Double-Error-Detection (\texttt{SECDED}) \texttt{6}-input lookup table (\texttt{LUT6}) microcontroller unit (\texttt{MCU}) bank, and verifies \texttt{512} Viewstamped Operation Replication (\texttt{VOPR}) cluster fault seeds plus \texttt{384\ /\ 384} \texttt{Cedar} policy points. Third, the \texttt{5}-crate pure-Rust \textbf{Lux Design Control Plane} (\texttt{lux-gate}, \texttt{185\ /\ 185} tests) and \texttt{ucb-surface\ v0.8.0} enforce bidirectional \texttt{W3C\ DTCG} JavaScript Object Notation (\texttt{JSON}), design-contract markdown (\texttt{DESIGN}.md), Figma, Penpot, and Google \texttt{A2UI\ 1.0} conformance in \textbf{\texttt{\textasciitilde{}309\ µs/screen} with \texttt{0} \texttt{LLM} calls}, \textbf{\texttt{0\ /\ 50} false blocks}, \textbf{\texttt{50\ /\ 50} defective screens caught}, \textbf{\texttt{94.3\%} deterministic auto-fix}, \texttt{64\ /\ 64} Row-Level Security (\texttt{RLS}) local-first sync probes, and \texttt{OASIS\ SARIF\ 2.1.0} pull-request (\texttt{PR}) gates, while keeping physical Texas Instruments (\texttt{TI}) rail-shunt readings (\texttt{9.17\ nJ} net dynamic lookup vs.~\texttt{0.357\ J} cold synthesis on \texttt{NVIDIA} (\texttt{Jetson} Tegra) three-channel shunt monitor (\texttt{INA3221}); \texttt{11,428\ pJ} power monitor (\texttt{INA260}) commit latch) strictly orthogonal to software counters and analytical estimates (\texttt{measured\_j\ ⊥\ reported\_j\ ⊥\ est\_j\ ⊥\ unmetered}).
+
+\textbf{In plain words}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Chemistry became an engineering science when chemists stopped memorizing thousands of recipes and organized matter around a small periodic table of elements. Software lacks that middle layer today: raw syntax trees sit too low (\texttt{12,117} dialects full of punctuation noise), while starter templates and no-code blocks sit too high (rigid pre-built screens that break as soon as requirements change).
+\item
+  The \textbf{Universal Coding Basis (\texttt{N64})} defines \textbf{\texttt{64} irreducible software building blocks} across eight core areas of computer science---values, control flow, memory state, relational queries, concurrency, security capabilities, module contracts, and grounding---so every function or multi-file architecture carries an exact \texttt{64}-bit fingerprint (\texttt{u64} bitmask) independent of variable names or surface language.
+\item
+  Because every \texttt{N64} element pairs nameless De Bruijn execution (\texttt{ucb-form\ v0.9.0}) with an independent test specification that never sees the implementation (\texttt{Spec\ ⊥\ Impl}), the reference crucible catches \textbf{\texttt{512\ /\ 512} (\texttt{100\%})} injected logic bugs, refuses \texttt{64\ /\ 64} circular self-tests, finds and safely repairs \texttt{12\ /\ 12} hidden cross-file bugs across \texttt{20} benchmark workspaces in under one millisecond using \textbf{\texttt{0} \texttt{LLM} tokens}, and compiles verified logic directly to \texttt{ARM64}, \texttt{x86-64}, \texttt{RISC}-V, \texttt{WebAssembly}, and a \texttt{4}-kilobyte cosmic-ray-healing \texttt{MCU} lookup table.
+\item
+  On the visual front end, where \texttt{36\%} of \texttt{AI}-generated screens break team design systems, the \textbf{Lux Design Control Plane (\texttt{lux-gate})} and \texttt{ucb-surface} check \texttt{W3C\ DTCG} design tokens, \texttt{WCAG\ 2.2} contrast, responsive \texttt{320\ px..1920\ px} layout bounds, and local-first \texttt{RLS} data-sync rules in \textbf{\texttt{\textasciitilde{}309\ µs} per screen with \texttt{0} \texttt{LLM} calls}, catching \texttt{50\ /\ 50} defective screens and deterministically auto-fixing \textbf{\texttt{94.3\%}} of violations before merge.
+\end{enumerate}
+
+\subsection{Terms and Evidence Marks}\label{terms-and-evidence-marks}
+
+\begin{itemize}
+\tightlist
+\item
+  UCB, UCB1, WAI1, RCE, VC4, VC5, RJ, DES: Universal Coding Basis (\texttt{N64}, \texttt{v0.9.0}), its \texttt{128\ B} typed binary inter-agent quorum frame (\texttt{UCB1}), HTTP-206 content-addressed archive shard (\texttt{WAI1}), Reality Code Engine, \texttt{RCE-VC} cross-module arity and name-free conflict checks (\texttt{VC4}, \texttt{VC5}), \texttt{FormJEPA} ranking discipline (\texttt{RJ-F}), and \texttt{Communication\ Avalanche} orchestration benchmark (\texttt{DES-10})
+\item
+  AST, CFG, SSA, IR, HLDS, ANF, MDL: abstract syntax tree, control-flow graph (or context-free grammar where noted), static single assignment, intermediate representation, Mercury compiler High-Level Data Structure (\texttt{HLDS}), administrative normal form, and minimum description length
+\item
+  VSA, JEPA, VICReg, EMA, MPC, FedAvg: Vector Symbolic Architecture (\texttt{10,240}-bit \texttt{JouleDB} Amorphic hologram), Joint-Embedding Predictive Architecture (\texttt{FormJEPA}, \texttt{RepoFormJepa}), Variance-Invariance-Covariance Regularization, exponential moving average, model predictive control, and Federated Averaging
+\item
+  EARS, DbC, CALM, MTTF, SPC: Easy Approach to Requirements Syntax, Design by Contract, Consistency As Logical Monotonicity, Harlan Mills Cleanroom operational-profile mean time to failure, and statistical process control
+\item
+  ISA, RISC, ARM64, RV64IM, ELF64, SIMD, SIMD128, FMA, CSE, MII, DE, WAT: instruction set architecture, Reduced Instruction Set Computer (\texttt{RISC-V}), 64-bit Arm (\texttt{AArch64}), 64-bit RISC-V integer/multiply profile, 64-bit Executable and Linkable Format, single instruction multiple data (\texttt{128}-bit WebAssembly \texttt{SIMD128}), fused multiply-accumulate, common subexpression elimination, modulo scheduling minimum initiation interval, \texttt{x86-64} divide-error hardware fault (\texttt{\#DE}), and WebAssembly Text format (\texttt{WAT})
+\item
+  CPU, GPU, NPU, MCU, SRAM, DRAM, LUT, LUT6, SECDED: central processing unit, graphics processing unit, neural processing unit, microcontroller unit (\texttt{Nordic\ nRF52832}), static random-access memory, dynamic random-access memory, lookup table, \texttt{6}-input Boolean lookup table (\texttt{4,096\ B} bank), and \texttt{(72,\ 64)} Single-Error-Correction Double-Error-Detection Hamming code
+\item
+  VCS, OFPN, LFS, FastCDC, CDC, LIVRPS, USD, UE5, OFPA: version control system, One-Form-Per-Node Prolly-Merkle decomposition, Git Large File Storage, Fast Content-Defined Chunking (\texttt{48\ B} context-scoped chunk descriptor), Pixar OpenUSD strength-ordering rule (\texttt{Local,\ Inherits,\ Variants,\ References,\ Payloads,\ Specializes}), Universal Scene Description, Unreal Engine 5, and One-File-Per-Actor
+\item
+  VOPR, FDB, DST, SRE, AWS, OPA, IaC, RLS, SQL, CRUD, CoW, CAS, CSP, DAG, RAII, HAMT, TOFU, RPC, HMAC: Viewstamped Operation Replication deterministic cluster simulator, FoundationDB deterministic simulation (\texttt{FDB\ Sim}), deterministic simulation testing, site reliability engineering, Amazon Web Services (\texttt{Cedar} policy language), Open Policy Agent, infrastructure as code, Row-Level Security (\texttt{SQL\ WITH\ CHECK}), Structured Query Language, create-read-update-delete, Copy-on-Write, compare-and-swap (or content-addressed storage where noted), Communicating Sequential Processes, directed acyclic graph, Resource Acquisition Is Initialization, Hash Array Mapped Trie, trust-on-first-use (\texttt{Ed25519}), remote procedure call, and hash-based message authentication code
+\item
+  W3C, DTCG, DESIGN, WCAG, AA, AAA, EAA, EN, ARIA, A2UI, UI, HTML, HTML5, CSS, TS, JSON, JSONL, WebXR: World Wide Web Consortium, Design Tokens Community Group (\texttt{\$type}/\texttt{\$value} specification), markdown design-system contract (\texttt{DESIGN.md}), Web Content Accessibility Guidelines (\texttt{WCAG\ 2.2} Levels \texttt{AA} and \texttt{AAA}), European Accessibility Act (\texttt{EN\ 301\ 549}), Accessible Rich Internet Applications, Google Agent-to-UI (\texttt{A2UI\ 1.0}) registered-component protocol, user interface, HyperText Markup Language, Cascading Style Sheets, TypeScript, JavaScript Object Notation (and newline-delimited \texttt{JSONL}), and Web Extended Reality
+\item
+  OASIS, SARIF, SCIP, VEX, OpenVEX, SOC2, CC, CC6, CC7, A1, PI, PI1, C1, P3, GDPR, KMS, OIDC, RBAC, IdP, PII, AES, GCM: Organization for the Advancement of Structured Information Standards, Static Analysis Results Interchange Format (\texttt{SARIF\ 2.1.0}), Sourcegraph Code Intelligence Protocol (\texttt{index.scip} Protocol Buffers), Vulnerability Exploitability eXchange (\texttt{OpenVEX\ v0.2}), System and Organization Controls 2 trust-services criteria (\texttt{CC6.1}, \texttt{CC7.2}, \texttt{CC7.3}, \texttt{A1.2}, \texttt{PI1.1}, \texttt{PI1.2}, \texttt{C1.1}, \texttt{P3.1}), General Data Protection Regulation, Key Management Service, OpenID Connect, Role-Based Access Control, Identity Provider, personally identifiable information, Advanced Encryption Standard (\texttt{AES-256}), and Galois/Counter Mode
+\item
+  ISO, IEC, IEEE, NIST, IETF, RFC, CBOR, NASA, ESA, ECU, CISQ: International Organization for Standardization (\texttt{ISO\ 80000}, \texttt{ISO/IEC\ 10967}, \texttt{ISO/TS\ 15066}), International Electrotechnical Commission (\texttt{IEC\ 61966-2-1} sRGB), Institute of Electrical and Electronics Engineers (\texttt{IEEE\ 754}), National Institute of Standards and Technology, Internet Engineering Task Force, Request for Comments (\texttt{RFC\ 8949} \texttt{CBOR}, \texttt{RFC\ 9457}), National Aeronautics and Space Administration, European Space Agency, European Currency Unit, and Consortium for Information \& Software Quality
+\item
+  BLAKE3, SHA, CRC, TI, INA3221, INA260, INA238, DC, VDD, MSS, SYS, VIN, RAPL, NVML, NVIDIA, AGX, AMD: \texttt{BLAKE3} 256-bit cryptographic hash, Secure Hash Algorithm (\texttt{SHA-256}), cyclic redundancy check, Texas Instruments (\texttt{INA3221} 3-channel rail monitor, \texttt{INA260} precision power monitor, \texttt{INA238} carrier shunt), direct current, Tegra supply rails (\texttt{VDD\_GPU}, \texttt{VDD\_CPU\_SOC\_MSS}, \texttt{VIN\_SYS\_5V0}, \texttt{VIN}), Running Average Power Limit, NVIDIA Management Library, NVIDIA accelerated computing (\texttt{Jetson\ AGX\ Thor}), and Advanced Micro Devices (\texttt{Kria\ KV260}, \texttt{Ryzen\ AI})
+\item
+  LLM, AI, CEGIS, SMT, SAT, SWE, PR, CI, CD, CLI, API, SDK, MCP, HTTP, GET, POST, DNULLMM1, LOTUS, TPC, SF, COBOL, COMP, FORTRAN, COMMON, DO, ANSI, PL, SPARK, SaaS, PaaS, KB, MB, GB, MJ, PASS, UCB-F1: large language model, artificial intelligence, counterexample-guided inductive synthesis, satisfiability modulo theories, Boolean satisfiability, Software Engineering (\texttt{SWE-bench}, \texttt{SWE-sweep}), pull request, continuous integration / continuous delivery, command-line interface, application programming interface, software development kit, Model Context Protocol, Hypertext Transfer Protocol (\texttt{GET}, \texttt{POST}), memory-mapped deterministic-null store (\texttt{DNULLMM1}), semantic relational operator (\texttt{LOTUS\ SEM\_CASCADE}), Transaction Processing Performance Council (\texttt{TPC-H} scale factor \texttt{SF\ =\ 10}), Common Business-Oriented Language (\texttt{COBOL-85\ COMP-3} packed decimal), Formula Translation (\texttt{FORTRAN\ 77} \texttt{DO} loops and \texttt{COMMON} blocks), American National Standards Institute (\texttt{ANSI\ C89}), Procedural Language/SQL (\texttt{PL/SQL}), verifiable Ada subset (\texttt{Ada/SPARK}), software/platform as a service, kilobyte, megabyte, gigabyte, megajoule, passing gate verdict, and Universal Coding Basis falsifier prefix (\texttt{UCB-F1} to \texttt{UCB-F6})
+\end{itemize}
+
+Every quantitative figure in this study carries an explicit source-epistemology mark, and every energy or economic figure enforces strict non-mixing across provenance categories (\texttt{measured\_j\ ⊥\ reported\_j\ ⊥\ est\_j\ ⊥\ unmetered}, and \texttt{Accounted\ ⊥\ Modeled\ ⊥\ Survey}):
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Evidence mark
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Epistemic scope
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{Literature / Reported} & An empirical measurement, defect rate, or complexity result published by external researchers on their own evaluation corpus \\
+\textbf{Company-reported / Filed} & A platform capability, design-token specification, or government/regulatory audit disclosure \\
+\textbf{Proved (Finite Domain)} & An exhaustive or constructive machine check over a stated decidable domain (\texttt{384\ /\ 384} \texttt{Cedar} lattice points, \texttt{128} + \texttt{64} \texttt{RLS} probes, Hopcroft \(\dim(P)\) on finite Mealy automata) \\
+\textbf{Measured (\texttt{Signed\ Provenance\ ·\ Self-Checked})} & Deterministic artifact counts, \texttt{BLAKE3} / \texttt{SHA-256} seals, wall-clock timings, and hardware power anchors from \texttt{openIE-dev/universal-coding-basis} (\texttt{v0.9.0} at \texttt{b51b8df}, \texttt{openie.ucb.manifest.v9}) and \texttt{lux-control-plane} (\texttt{185\ /\ 185} tests). Energy figures strictly separate \texttt{measured\_j} (external physical \texttt{DC} rail shunts: \texttt{9.17\ nJ} net dynamic \texttt{G0} lookup vs.~\texttt{0.357\ J} cold \texttt{RepoFormJepa} on \texttt{NVIDIA\ Jetson\ AGX\ Thor} \texttt{TI\ INA3221}, and \texttt{11,428\ pJ} \texttt{wca.commit.v1} latch on \texttt{AMD\ Kria\ KV260} \texttt{TI\ INA260}), \texttt{reported\_j} (host \texttt{RAPL} / \texttt{IOReport} counters, explicitly refused by \texttt{cleanroom-reading/1} for \texttt{measured\_j}), \texttt{est\_j} (\texttt{1\ µJ} analytical \texttt{G0} floor and Horowitz/\texttt{uops.info} \texttt{22}-fabric placement priors), and \texttt{unmetered} (\texttt{board\_metered\_export\_run\ =\ false} on pure functional crucible and \texttt{Wasm32} suites) \\
+\end{longtable}
+}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{1. The Missing Formal Layer Between Syntax Trees and Application Templates}\label{the-missing-formal-layer-between-syntax-trees-and-application-templates}
+
+\subsubsection{\texorpdfstring{1.1 Why Surface \texttt{AST}s Sit Too Low and Boilerplate Compounds Sit Too High}{1.1 Why Surface ASTs Sit Too Low and Boilerplate Compounds Sit Too High}}\label{why-surface-asts-sit-too-low-and-boilerplate-compounds-sit-too-high}
+
+Across seven decades of programming-language history, human engineers have created \texttt{12,117} catalogued programming, query, hardware-description, and specification languages (\href{https://research.openie.dev/constellation/}{The Language Constellation}, including \texttt{855\ /\ 855} = \texttt{100.0\%} active GitHub Linguist bidirectional closure and \texttt{270\ /\ 270} Tree-sitter and compiler-oracle grammars measured at \texttt{100.0\%} named-node coverage {[}1{]}). Yet empirical analysis of public software repositories reveals that roughly \textbf{\texttt{70\%} of files on GitHub are file-level clones or near-clones} of previously written code (\texttt{Literature\ /\ Reported}, Lopes et al.~{[}2{]}).
+
+Despite this massive structural repetition, contemporary software engineering tools skip over the compositional layer where invariants actually live:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Surface \texttt{AST}s and raw token streams sit too low.} Concrete syntax trees preserve surface keywords, punctuation, indentation, and arbitrary local identifier names (\texttt{total\_cents}, \texttt{amt}, \texttt{x\_1}), scattering a single computational obligation across thousands of incompatible surface grammars. Consequent stateless \texttt{LLM} coding loops consume \texttt{\textasciitilde{}1,000–1,200×} single-turn chat tokens with \textbf{\texttt{\textasciitilde{}85\%} of session traffic spent repeatedly pre-reading static repository context} (\texttt{Literature\ /\ Reported}, Bai et al.~{[}3{]}), achieve single-digit \textbf{\texttt{\textasciitilde{}4.7\%} hidden-defect recall} on unprompted whole-repository \texttt{SWE-sweep} audits {[}4{]}, and admit \textbf{\texttt{199\ /\ 200} (\texttt{99.50\%}) broken semantic \texttt{AST} mutants} when the same model context authors or selects unit-test assertions alongside candidate code (\texttt{Measured}, OpenIE \texttt{Kit\ \#8} Arm A {[}5{]}, illustrating Goodhart's principle {[}6{]}).
+\item
+  \textbf{Templates, framework boilerplates, and no-code blocks sit too high.} Classic \texttt{PaaS}/no-code builders and \texttt{AI} ``vibe-coding'' starter kits (\texttt{24} global software ecosystems audited in \texttt{data/software-ecosystems-24.jsonl}) bundle authentication, persistence, workflow state, and \texttt{UI} layout into monolithic application \emph{compounds}. Because compounds cannot be factored into orthogonal semantic generators, changing a concurrency deadline, multi-tenant \texttt{RLS} policy, or decimal rounding rule forces brittle copy-paste edits across coupled layers---while prompt-to-screen \texttt{AI} \texttt{UI} generators violate team design systems on \textbf{\texttt{36\%} of generated screens} (\texttt{Company-reported} / industry design-engineering benchmarks audited in Section 5).
+\end{enumerate}
+
+\subsubsection{\texorpdfstring{1.2 Four Testable Hypotheses (\texttt{H1} to \texttt{H4})}{1.2 Four Testable Hypotheses (H1 to H4)}}\label{four-testable-hypotheses-h1-to-h4}
+
+To test whether a finite, orthogonal computational basis can simultaneously drive lossless polyglot synthesis, unprompted multi-file defect discovery, multi-architecture lowering, and sub-millisecond \texttt{UI} governance, we evaluate four hypotheses in ascending order:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{\texttt{H1} (Orthogonal \texttt{64}-Bit Spanning \& Polyglot Collapse Hypothesis):} Sixty-four irreducible computational generators (\texttt{8} computer-science strata × \texttt{8} basis elements = one \texttt{u64} bitmask) suffice to span \texttt{24} canonical industrial software molecules with \texttt{0} dead bits (\texttt{0xffffffffffffffff}) while collapsing \texttt{384} polyglot implementations (\texttt{6} languages × \texttt{64} atoms) \texttt{6.0×} onto \texttt{64} De Bruijn coordinates with \texttt{0\ /\ 640} identifier-renaming drift.
+\item
+  \textbf{\texttt{H2} (Context-Isolated \texttt{100\%} Mutant Kill \& Zero-Token \texttt{SWE-sweep} Hypothesis):} Pairing each \texttt{N64} basis generator with a context-isolated \texttt{EARS} oracle (\texttt{Spec\ ⊥\ Impl}) and a dual defect obligation (\texttt{UCB-DEF-*}) kills \texttt{100.0\%} (\texttt{512\ /\ 512}) of non-equivalent semantic \texttt{AST} mutants, refuses \texttt{100.0\%} (\texttt{64\ /\ 64}) of vacuous smoke specs, and lifts unprompted multi-file defect discovery on the \texttt{20}-workspace benchmark corpus from \texttt{\textasciitilde{}4.7\%} stateless \texttt{LLM} recall to \texttt{100.0\%} precision and recall (\texttt{12\ /\ 12} \texttt{CoW} auto-repairs at \texttt{0} \texttt{LLM} tokens).
+\item
+  \textbf{\texttt{H3} (Lossless Coalgebraic \texttt{Form}, Four-\texttt{ISA} Lowering \& Post-Git \texttt{OFPN} Hypothesis):} Lowering \texttt{N64} modules through the \texttt{\#!{[}no\_std{]}} \texttt{\#!{[}forbid(unsafe\_code){]}} coalgebraic \texttt{ucb-form\ v0.9.0} kernel preserves \texttt{SHA-256} source-file capsule round-trip identity, achieves \texttt{0} execution divergences across \texttt{ARM64}, \texttt{x86-64}, \texttt{RV64IM}, and \texttt{Wasm32} (\texttt{320\ /\ 320} runs + \texttt{48} unsiloed languages), eliminates \texttt{12\ /\ 12} false-positive Git \texttt{diff3} merge conflicts under \texttt{OFPN} Prolly-Merkle decomposition, and fits certified \texttt{500\ Hz} actuator tables inside an exact \texttt{4,096\ B} \texttt{(72,\ 64)} \texttt{SECDED} \texttt{LUT6} \texttt{MCU} bank.
+\item
+  \textbf{\texttt{H4} (Sub-Millisecond Zero-Model Design Gate Hypothesis):} Representing design intent as an open Git-resident system of record (\texttt{W3C\ DTCG} \texttt{JSON} + \texttt{DESIGN.md} + \texttt{A2UI\ 1.0} component catalog) verified by the \texttt{5}-crate pure-Rust \texttt{Lux} engine (\texttt{lux-gate}) and \texttt{ucb-surface\ v0.8.0} catches \texttt{100.0\%} (\texttt{50\ /\ 50}) of defective \texttt{AI}-generated screens in \texttt{\textless{}\ 500\ µs/screen} with \texttt{0} \texttt{LLM} calls, \texttt{0\ /\ 50} false blocks on clean screens, and \texttt{\textgreater{}\ 90\%} deterministic auto-repair.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{\texorpdfstring{2. Architecture of the Eight-by-Eight Minimum Basis Nucleus (\texttt{N64\ v0.9.0})}{2. Architecture of the Eight-by-Eight Minimum Basis Nucleus (N64 v0.9.0)}}\label{architecture-of-the-eight-by-eight-minimum-basis-nucleus-n64-v0.9.0}
+
+\subsubsection{\texorpdfstring{2.1 Formal Definition of the \texttt{u64} Basis Lattice and \texttt{10,240}-Bit \texttt{VSA} Hologram}{2.1 Formal Definition of the u64 Basis Lattice and 10,240-Bit VSA Hologram}}\label{formal-definition-of-the-u64-basis-lattice-and-10240-bit-vsa-hologram}
+
+Let \(\mathcal{N}_{64} = \{n_0, n_1, \dots, n_{63}\}\) denote the \textbf{Minimum Basis Nucleus} (\texttt{crates/ucb-core}, \texttt{data/nucleus-64.jsonl}, \texttt{SHA-256:\ 663f80de01a31970...}). Each generator \(n_k \in \mathcal{N}_{64}\) occupies bit position \(k \in \{0, \dots, 63\}\) (\texttt{1u64\ \textless{}\textless{}\ k}) inside a single machine-word footprint mask:
+
+\[\phi(M) = \bigvee_{n_k \in \text{atoms}(M)} 2^k \in \{0, \dots, 2^{64} - 1\}\]
+
+Every generator \(n_k\) is a seven-tuple pairing (i) its foundational computer-science invariant, (ii) a nameless De Bruijn coalgebraic \texttt{Form}, (iii) a context-isolated \texttt{EARS} specification (\texttt{Spec\ ⊥\ Impl}), (iv) an \texttt{8}-mutant \texttt{AST} semantic mutant-kill certificate, (v) \texttt{6} idiomatic forward surface projections (\texttt{Rust}, \texttt{Python}, \texttt{TypeScript}, \texttt{C}, \texttt{Go}, and \texttt{WAT/Wasm}), (vi) a dual defect detector (\texttt{UCB-DEF-*}), and (vii) a role-orthogonal slice inside a \textbf{\texttt{10,240}-bit \texttt{JouleDB} Amorphic \texttt{VSA} hologram} supporting constant-time hardware population-count similarity and non-arbiter contradiction retention (\texttt{G7}).
+
+\begin{center}
+\openiefig{../../media/universal-coding-basis/fig1-n64-eight-by-eight-lattice.png}{0.95}{https://research.openie.dev/media/universal-coding-basis/fig1-n64-eight-by-eight-lattice.svg}
+\end{center}
+
+\emph{Figure 1. Architecture of the \texttt{8\ ×\ 8} Minimum Basis Nucleus (\texttt{N64\ v0.9.0}, \texttt{@\ b51b8df}): \texttt{64} orthogonal computational generators packed into a single \texttt{u64} bitmask across \texttt{8} foundational computer-science strata, spanning \texttt{24} canonical software molecules (\texttt{0xffffffffffffffff}, \texttt{0} dead atoms). A \href{https://research.openie.dev/media/universal-coding-basis/fig1-n64-eight-by-eight-lattice.png}{PNG copy} is provided.}
+
+\subsubsection{2.2 Complete Eight-Stratum Generator Specification}\label{complete-eight-stratum-generator-specification}
+
+Table 2.2 records all \texttt{8} strata and \texttt{64} irreducible basis generators of \texttt{N64} alongside their canonical computer-science foundations (\texttt{Measured} in \texttt{data/nucleus-64.jsonl}):
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Stratum
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Bit range
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Generator IDs
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Eight irreducible computational generators
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Foundational computer-science literature
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{I · Value, Domain \& Representation} & \texttt{0..7} & \texttt{V0}--\texttt{V7} & \texttt{UnitVoidBottom}, \texttt{ProductRecord}, \texttt{SumVariant}, \texttt{BoundedScalar}, \texttt{ToleranceFloat}, \texttt{RefinedPredicate}, \texttt{PositionalBinding}, \texttt{CodecBijection} & Curry--Howard isomorphism, Milner algebraic sums, \texttt{ISO/IEC\ 10967}, \texttt{IEEE\ 754}, refinement types, De Bruijn (\texttt{1972}) {[}7{]}, \texttt{RFC\ 8949} \texttt{CBOR} \\
+\textbf{II · Control, Recursion \& Termination} & \texttt{8..15} & \texttt{C0}--\texttt{C7} & \texttt{SeqCompose}, \texttt{TotalBranch}, \texttt{BoundedFold}, \texttt{MeasuredLoop}, \texttt{ShortCircuitGuard}, \texttt{FixpointConvergence}, \texttt{ContinuationDefer}, \texttt{DispatchTable} & Böhm--Jacopini (\texttt{1966}) {[}8{]}, Dijkstra guarded commands, Meijer catamorphisms, Turing/Floyd ranking functions, \texttt{RAII}, Shannon \texttt{LUT6} \\
+\textbf{III · State, Memory \& Lifecycle} & \texttt{16..23} & \texttt{S0}--\texttt{S7} & \texttt{PureValueSnapshot}, \texttt{ExclusiveMutBorrow}, \texttt{LinearLifecycle}, \texttt{IndexedSliceBounds}, \texttt{AssociativeMap}, \texttt{MonotoneAppendLog}, \texttt{BoundedRingWindow}, \texttt{TransactionalTransition} & Okasaki persistent structures, Reynolds separation logic {[}9{]}, Girard linear logic, Bagwell \texttt{HAMT}, \texttt{RCE} log fold, Gray atomic commit \\
+\textbf{IV · Relational, Set \& Graph} & \texttt{24..31} & \texttt{R0}--\texttt{R7} & \texttt{FilterProject}, \texttt{EquiJoinIndex}, \texttt{GroupAggregate}, \texttt{SetAlgebra}, \texttt{TopologicalDag}, \texttt{ReachabilityClosure}, \texttt{TreeStructuralRewrite}, \texttt{ContentAddressedTrie} & Codd (\texttt{1970}) relational algebra {[}10{]}, commutative monoids, Kahn (\texttt{1962}) topological \texttt{DAG}, \texttt{e-graph} saturation {[}11{]}, Merkle framing \\
+\textbf{V · Concurrency, Time \& Coordination} & \texttt{32..39} & \texttt{T0-CommutingPar}..\texttt{T7-ConsensusQuorum} & \texttt{T0-CommutingPar}, \texttt{T1-BoundedChannel}, \texttt{T2-MutualExclusionOrder}, \texttt{T3-IdempotentRetry}, \texttt{T4-LogicalCausality}, \texttt{T5-CompareAndSwapLoop}, \texttt{T6-CancellationDeadline}, \texttt{T7-ConsensusQuorum} & Bernstein (\texttt{1966}) commutation, Hoare \texttt{CSP} {[}12{]}, Coffman lock-rank ordering, Lamport logical clocks {[}13{]}, Herlihy \texttt{CAS}, majority quorum \\
+\textbf{VI · Capability, Security \& Effects} & \texttt{40..47} & \texttt{E0}--\texttt{E7} & \texttt{ExplicitCapability}, \texttt{TaintSanitizeGate}, \texttt{AuthnVerifyStrict}, \texttt{AuthzPolicyCheck}, \texttt{ResourceQuotaFuel}, \texttt{SecretZeroize}, \texttt{DeterministicSeed}, \texttt{SandboxIsolation} & Dennis \& Van Horn capabilities {[}14{]}, \texttt{LangSec} parameterization, constant-time auth, Saltzer--Schroeder least privilege, \texttt{Cedar} policy \\
+\textbf{VII · Interface, Module \& Evolution} & \texttt{48..55} & \texttt{M0}--\texttt{M7} & \texttt{PrePostContract}, \texttt{ErrorTaxonomy}, \texttt{WireSchemaEvolution}, \texttt{ApiSurfaceMinimality}, \texttt{DependencyInversion}, \texttt{PaginationCursor}, \texttt{ObservabilityReceipt}, \texttt{DeprecationBridge} & Meyer / Liskov \texttt{DbC} (\texttt{GE-H6}), \texttt{RFC\ 9457} problem details, Parnas (\texttt{1972}) information hiding {[}15{]}, hexagonal ports, \texttt{JouleDB} non-mixing \\
+\textbf{VIII · Verification \& Grounding} & \texttt{56..63} & \texttt{G0}--\texttt{G7} & \texttt{SpecImplIsolation}, \texttt{MutantKillCompleteness}, \texttt{PropertyMetamorphic}, \texttt{DimensionalUnits}, \texttt{ConservationLaw}, \texttt{StabilityEnvelope}, \texttt{ReplayDeterminism}, \texttt{EpistemicNonArbiter} & Goodhart (\texttt{Spec\ ⊥\ Impl}) {[}6{]}, DeMillo--Lipton--Sayward mutation adequacy {[}16{]}, QuickCheck {[}17{]}, \texttt{ISO\ 80000}, \texttt{ISO/TS\ 15066}, \texttt{truth.lock} \\
+\end{longtable}
+}
+
+\subsubsection{\texorpdfstring{2.3 Orthogonal Spanning Verification (\texttt{24} Canonical Molecules, \texttt{0} Dead Atoms)}{2.3 Orthogonal Spanning Verification (24 Canonical Molecules, 0 Dead Atoms)}}\label{orthogonal-spanning-verification-24-canonical-molecules-0-dead-atoms}
+
+To verify \texttt{H1}---that no bit in \(\mathcal{N}_{64}\) is redundant ornamentation and that industrial systems factor cleanly over \(\mathcal{N}_{64}\)---\texttt{data/molecules-24.jsonl} (\texttt{SHA-256:\ ca9fc98e0dae1ba0...}) decomposes \texttt{24} canonical software molecules spanning content-addressed storage, \texttt{RPC} gateways, double-entry financial ledgers, \texttt{Ed25519} \texttt{TOFU} authentication, bitemporal Merkle audit logs, cursor-paginated \texttt{SQL} projections, \texttt{500\ Hz} collaborative-robot actuators, \texttt{Wasm} capability sandboxes, Kahn build graphs, Raft consensus quorums, and Beneš-routed \texttt{LUT6} classifiers. Taking the bitwise union across all \texttt{24} molecules yields exact \texttt{64}-bit closure (\texttt{Measured}):
+
+\[\bigvee_{m=1}^{24} \phi(M_m) = \texttt{0xffffffffffffffff}_{16} = 2^{64} - 1 \qquad (\text{`64 / 64` active basis bits, `0` dead atoms})\]
+
+Across the \texttt{384} forward language projections (\texttt{64} generators × \texttt{6} target languages), lifting back into canonical \texttt{N64} coordinates collapses all \texttt{384} implementations \texttt{6.0×} onto their exact \texttt{64} parent generators, while \texttt{640\ /\ 640} adversarial alpha-renamings of local variables and parameters exhibit \textbf{\texttt{0} bits of De Bruijn structural drift} (\texttt{Measured}).
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{3. Context-Isolated Mutant Crucible, Unprompted Repository Sweeps, and Legacy Lifting}\label{context-isolated-mutant-crucible-unprompted-repository-sweeps-and-legacy-lifting}
+
+\subsubsection{\texorpdfstring{3.1 \texttt{512\ /\ 512} \texttt{Spec\ ⊥\ Impl} Mutant Crucible and Vacuous-Spec Refusal (\texttt{H2})}{3.1 512 / 512 Spec ⊥ Impl Mutant Crucible and Vacuous-Spec Refusal (H2)}}\label{spec-impl-mutant-crucible-and-vacuous-spec-refusal-h2}
+
+Mutation analysis (DeMillo, Lipton, and Sayward {[}16{]}) exposes why shared-context unit tests fail as an automation gate: if an agent sees its own buggy branch condition while writing tests, it writes an assertion matching the buggy branch (\texttt{99.50\%} mutant escape in \texttt{Kit\ \#8} Arm A {[}5{]}). In \texttt{ucb-crucible}, every basis element \(n_k \in \mathcal{N}_{64}\) is subjected to \texttt{8} distinct, non-equivalent semantic \texttt{AST} mutation operators (relational boundary off-by-one \texttt{\textless{}} \(\leftrightarrow\) \texttt{\textless{}=}, arithmetic sign/operator inversion, guard removal, early-return drop, lock/resource scope truncation, framing-delimiter omission, saturation-clamp bypass, and quorum-threshold relaxation), generating \(64 \times 8 = 512\) semantic mutants:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Context-isolated \texttt{100.0\%} mutant kill:} Evaluated strictly against context-isolated \texttt{EARS} witness oracles (\texttt{Spec\ ⊥\ Impl}), \textbf{\texttt{512\ /\ 512} (\texttt{100.0\%}) semantic mutants are killed (\texttt{0} survivors)} (\texttt{Measured}, \texttt{manifest.json}).
+\item
+  \textbf{Deterministic vacuous-spec refusal:} Injecting \texttt{64} tautological or smoke-only specifications (such as \texttt{assert\_eq!(res,\ res)} or unasserted call-only checks) triggers \textbf{\texttt{64\ /\ 64} (\texttt{100.0\%}) \texttt{SPEC\_VACUOUS\_REFUSED} rejections} before any candidate implementation can enter the \texttt{G0} store (\texttt{Proved} on the \texttt{64}-atom basis).
+\end{itemize}
+
+\begin{center}
+\openiefig{../../media/universal-coding-basis/fig2-crucible-mutant-kill-and-sweep.png}{0.95}{https://research.openie.dev/media/universal-coding-basis/fig2-crucible-mutant-kill-and-sweep.svg}
+\end{center}
+
+\emph{Figure 2. Left: Context-isolated \texttt{512\ /\ 512} \texttt{AST} mutant crucible and \texttt{20}-workspace unprompted \texttt{SWE-sweep} discovery/auto-repair (\texttt{959\ µs}, \texttt{0} \texttt{LLM} tokens) vs.~shared-context and stateless token-loop baselines. Right: \texttt{1,000}-step \texttt{Zipf(0.85)} dark factory campaign crossing stateless loops at \(N^* = 4\) (\texttt{15.62×} analytical \texttt{est\_j} cut), with physical \texttt{DC} shunt \texttt{measured\_j} anchors reported on strictly separate ledgers. A \href{https://research.openie.dev/media/universal-coding-basis/fig2-crucible-mutant-kill-and-sweep.png}{PNG copy} is provided.}
+
+\subsubsection{\texorpdfstring{3.2 Unprompted Multi-File \texttt{SWE-sweep} Discovery, \texttt{CoW} Auto-Repair, and Legacy Modernization}{3.2 Unprompted Multi-File SWE-sweep Discovery, CoW Auto-Repair, and Legacy Modernization}}\label{unprompted-multi-file-swe-sweep-discovery-cow-auto-repair-and-legacy-modernization}
+
+Because every \texttt{N64} generator \(n_k\) induces a dual structural obligation \texttt{UCB-DEF-*}, \texttt{ucb-sweep} audits multi-file repositories \emph{without waiting for a human bug report or stack trace}. Across the \texttt{20}-workspace polyglot benchmark suite (\texttt{data/swe-sweep-benchmark.json}, \texttt{SHA-256:\ 6aa15222690c0433...}: \texttt{12} defective multi-file Rust, Python, TypeScript, and Go workspaces paired with \texttt{8} clean control workspaces):
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Benchmark dimension
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Stateless \texttt{LLM} baseline (\texttt{Literature} / \texttt{Kit\ \#8})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\texttt{N64} \texttt{ucb-sweep} + \texttt{ucb-factory} (\texttt{Measured}, fixed-\texttt{N} corpus)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Verification scope \& mechanism
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{Unprompted multi-file \texttt{SWE-sweep} recall} & \texttt{\textasciitilde{}4.7\%} whole-repo recall {[}4{]} & \textbf{\texttt{100.0\%} (\texttt{12\ /\ 12} true positives, \texttt{0} false negatives)} & Cross-file \texttt{ms\ -\textgreater{}\ sec} \texttt{1000×} unit mismatch (\texttt{G3}), \texttt{VC4} arity drift (\texttt{M7}), \texttt{div-by-zero} (\texttt{M0}), \texttt{Mutex} across \texttt{.await} (\texttt{T2-MutualExclusionOrder}), file leak (\texttt{S2}), \texttt{SQL} taint (\texttt{E1}), \texttt{N/2} split-brain (\texttt{T7-ConsensusQuorum}), \texttt{HMAC} timing (\texttt{E2}), logged secret (\texttt{E5}), missing \texttt{HTTP} timeout (\texttt{T6-CancellationDeadline}), unframed \texttt{BLAKE3} (\texttt{R7}), vacuous test (\texttt{G0}) \\
+\textbf{Clean-workspace false-positive rate} & High false-alarm flood under sliding windows & \textbf{\texttt{0.0\%} (\texttt{8\ /\ 8} true negatives, \texttt{100.0\%} precision, \(F_1 = 1.0\))} & Total wall-clock sweep time \textbf{\texttt{959\ µs}} across all \texttt{20} workspaces; \textbf{\texttt{0} \texttt{LLM} tokens burned} \\
+\textbf{Verified Copy-on-Write (\texttt{CoW}) auto-repair} & \texttt{75.0\%} live state corruption on unguarded retries {[}18{]} & \textbf{\texttt{12\ /\ 12} (\texttt{100.0\%}) repaired to \texttt{0} residual findings; \texttt{0} live corruptions} & Shadow \texttt{CoW} patch synthesis + \texttt{Spec\ ⊥\ Impl} replay check before atomic swap (\texttt{data/swe-sweep-verified-repairs.jsonl}) \\
+\textbf{Legacy enterprise estate lifting (\texttt{ucb-legacy})} & Hallucinated \texttt{COMP-3} decimal rounding \& \texttt{COMMON} aliasing & \textbf{\texttt{16\ /\ 16} modules (\texttt{128\ /\ 128} replay events exact, \texttt{64\ /\ 64} mutants killed)} & Lifts \texttt{COBOL-85\ COMP-3} packed decimal, \texttt{FORTRAN\ 77\ /\ 90} \texttt{1}-based \texttt{DO} + \texttt{COMMON}, \texttt{ANSI\ C89}, and \texttt{PL/SQL} into \texttt{\#!{[}forbid(unsafe\_code){]}} Rust \texttt{Form}s with \textbf{\texttt{0\ B} source egress} (\texttt{SAP-F8}) \\
+\textbf{\texttt{1,000}-step \texttt{Zipf(0.85)} dark factory (\texttt{ucb-factory})} & \(0.98^{100} = 13.26\%\) ungated \texttt{100}-station \texttt{SPC} yield & \textbf{\texttt{100.0\%} admitted soundness; crosses stateless \texttt{est\_j} at step \(N^* = 4\)} & \texttt{128\ B\ UCB1} binary quorum (\texttt{927.3\ µJ} vs.~\texttt{69.89\ mJ} \texttt{JSON} = \texttt{75,374×} \texttt{DES-10} cut {[}19{]}); \texttt{93.18\%} \texttt{G0} hit rate (\texttt{874} hits, \texttt{15.62×} cumulative \texttt{est\_j} cut, \texttt{62\ /\ 62} \texttt{CoW} rollbacks, \texttt{0\ /\ 40} prefix-poisoning regressions) \\
+\end{longtable}
+}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{\texorpdfstring{4. Lossless Coalgebraic \texttt{Form}, Four-\texttt{ISA} Lowering, Post-Git \texttt{OFPN}, and Day-30 Cluster Verification}{4. Lossless Coalgebraic Form, Four-ISA Lowering, Post-Git OFPN, and Day-30 Cluster Verification}}\label{lossless-coalgebraic-form-four-isa-lowering-post-git-ofpn-and-day-30-cluster-verification}
+
+\subsubsection{\texorpdfstring{4.1 Coalgebraic \texttt{ucb-form\ v0.9.0}, \texttt{Q32.32} Determinism, and Hopcroft Behavioral Dimension (\texttt{H3})}{4.1 Coalgebraic ucb-form v0.9.0, Q32.32 Determinism, and Hopcroft Behavioral Dimension (H3)}}\label{coalgebraic-ucb-form-v0.9.0-q32.32-determinism-and-hopcroft-behavioral-dimension-h3}
+
+Underneath surface languages, \texttt{ucb-form\ v0.9.0} (\texttt{\#!{[}no\_std{]}} + \texttt{alloc}, \texttt{\#!{[}forbid(unsafe\_code){]}}, \texttt{data/form-cleanroom-benchmarks.json}, \texttt{SHA-256:\ b9e5b7eefe4ca407...}) represents every module as an executable coalgebraic Mealy transition system \(P = (S, E, \delta, D, \lambda)\) {[}20{]}:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Lossless \texttt{SHA-256} file capsules and lexical De Bruijn separation.} Source files round-trip byte-identically (\texttt{SHA-256(rehydrated)\ ==\ SHA-256(original)} across \texttt{855} active Linguist languages and \texttt{13} \texttt{VCS} bridges), while internal computation normalizes bound locals to lexical-depth De Bruijn indices (\texttt{\#0}, \texttt{\#1}) while strictly preserving external call symbols and lexical shadowing (\texttt{external\_symbol\_and\_shadowing\_separation\_verified\ =\ true}).
+\item
+  \textbf{Exact \texttt{Q32.32} fixed-point boundary and \texttt{T8-fuel} atomicity.} Execution enforces \texttt{u128} \texttt{fuel\_steps} budget atomicity kept strictly orthogonal to physical joules, pairs signed \texttt{Q32.32} fixed-point arithmetic with exact integer \texttt{isqrt} and quadrant-symmetric minimax \texttt{sin}/\texttt{cos} (\texttt{0} host \texttt{libm} drift), and blocks non-deterministic \texttt{GPU} floating-point feedback from mutating exact state (\texttt{gpu\_feedback\_into\_exact\_state\_blocked\ =\ true}).
+\item
+  \textbf{Exact Hopcroft Nerode behavioral dimension \(\dim(P)\) and Cleanroom \texttt{MTTF}.} Over finite reachable state spaces \(Q\) and event alphabets \(E\), \texttt{ucb-form} executes Hopcroft's \(O(|E| \cdot |Q| \log |Q|)\) partition-refinement minimization {[}21{]} to compute the exact Myhill--Nerode behavioral dimension \(\dim(P)\) and state-redundancy bits \(\log_2(|Q| / \dim(P))\) across \texttt{3\ /\ 3} reference Mealy machines (\texttt{unread\_flag\_counter}: \texttt{8} states \(\to \dim(P) = 4\), \texttt{1.0} bit redundancy; \texttt{mod6\_parity\_counter}: \texttt{6} states \(\to \dim(P) = 2\), \texttt{1.585} bits redundancy; \texttt{three\_state\_door}: \texttt{3} states \(\to \dim(P) = 3\), \texttt{0.0} bits redundancy), paired with Harlan Mills Cleanroom \texttt{Black\ -\textgreater{}\ State\ -\textgreater{}\ Clear} operational-profile certification (\texttt{MTTF} lower bound \texttt{\textgreater{}=\ 10.01} steps {[}22{]}).
+\end{enumerate}
+
+\begin{center}
+\openiefig{../../media/universal-coding-basis/fig3-coalgebraic-form-four-isa-capsule.png}{0.95}{https://research.openie.dev/media/universal-coding-basis/fig3-coalgebraic-form-four-isa-capsule.svg}
+\end{center}
+
+\emph{Figure 3. End-to-end coalgebraic \texttt{ucb-form\ v0.9.0} waist uniting \texttt{48}-language semantic unsiloing, \texttt{4}-\texttt{ISA} (\texttt{ARM64}, \texttt{x86-64}, \texttt{RV64IM}, \texttt{Wasm32}) sovereign lowering, Post-Git \texttt{OFPN} version control, \texttt{4\ KB} \texttt{(72,\ 64)} \texttt{SECDED} \texttt{LUT6} \texttt{MCU} compilation, \texttt{512}-seed \texttt{VOPR} Day-30 simulation, and \texttt{cleanroom-receipt/1} provenance. A \href{https://research.openie.dev/media/universal-coding-basis/fig3-coalgebraic-form-four-isa-capsule.png}{PNG copy} is provided.}
+
+\subsubsection{\texorpdfstring{4.2 Four-\texttt{ISA} \texttt{RCE-Compile} Lowering, \texttt{48}-Language Unsiloing, and Cleanroom Shunt Gate}{4.2 Four-ISA RCE-Compile Lowering, 48-Language Unsiloing, and Cleanroom Shunt Gate}}\label{four-isa-rce-compile-lowering-48-language-unsiloing-and-cleanroom-shunt-gate}
+
+\texttt{ucb-omni\ v0.9.0} lowers \texttt{10} canonical algorithmic kernels directly from \texttt{\#!{[}no\_std{]}} Rust (\texttt{CSE}, constant folding, controlled \texttt{FMA} contraction, zero-spill live-range interference register coloring, and Modulo \texttt{MII} list scheduling) into native \textbf{\texttt{ARM64} (\texttt{AArch64}), \texttt{x86-64} (System V callee-saved \texttt{RBX,\ R12..R15} with \texttt{\#DE}-free \texttt{DivSafe} signed division guards), \texttt{RISC-V\ RV64IM}, and \texttt{W3C\ Wasm32} (\texttt{\textbackslash{}0asm\textbackslash{}x01}) bytecode}:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{\texttt{320\ /\ 320} bit-exact multi-\texttt{ISA} executions (\texttt{240\ /\ 240} native \texttt{3-ISA} + \texttt{80\ /\ 80} \texttt{Wasm32})} plus \textbf{\texttt{100\ /\ 100} \texttt{64}-bit corner-case translation-validation vectors} (\texttt{0} divergences; pre-compiled \texttt{librce\_rt.rlib} cuts emitted Rust \texttt{-O3} compile \texttt{reported\_j} by \texttt{20.07×}, and De Bruijn caching cuts warm rebuild \texttt{reported\_j} by \texttt{167.8×–448.5×} with \texttt{0\ /\ 500} false collisions vs.~\texttt{150\ /\ 150} naive strip collisions {[}23{]}).
+\item
+  \textbf{\texttt{48} unsiloed Western and non-Western languages (\texttt{data/unsilo-48-languages.jsonl}):} Preserves exact Euclidean vs.~truncating signed \texttt{div}/\texttt{mod} semantics (\texttt{0\ /\ 64} mismatches) across \texttt{48} languages---including Japanese \texttt{Nadeshiko}, Tamil \texttt{Ezhil}, Classical Chinese \texttt{Wenyan}, Arabic \texttt{Qalb}, \texttt{COBOL}, \texttt{Fortran}, \texttt{Ada/SPARK}, \texttt{Rust}, \texttt{Python}, and \texttt{6\ /\ 6} \texttt{Mercury} \texttt{HLDS} determinism/mode declarations---paired with \texttt{22}-fabric Horowitz/\texttt{uops.info} \texttt{argmin} \texttt{est\_j} placement (\texttt{data/omni-fabrics-22.jsonl}).
+\item
+  \textbf{\texttt{cleanroom-receipt/1}, \texttt{cleanroom-reading/1}, and \texttt{SOC2} substrate controls (\texttt{ucb-cleanroom\ v0.9.0}):} Emits deterministic clock-free \texttt{SHA-256}-sealed \texttt{cleanroom-receipt/1} records, float-free integer microdollar/microjoule \texttt{cleanroom-ledger/1} entries (\texttt{\$1\ /\ MJ}, idempotent \texttt{job\_id}), \texttt{573\ B} wire-valid Protocol Buffers \texttt{index.scip} symbols (\texttt{week\_1} strangler break-even in \texttt{3} \texttt{CI} runs), \texttt{OASIS\ SARIF\ 2.1.0}, \texttt{OpenVEX\ v0.2}, and \texttt{8} built-in \texttt{SOC2} substrate controls (\texttt{CC6.1}, \texttt{CC7.2}, \texttt{CC7.3}, \texttt{A1.2}, \texttt{PI1.1}, \texttt{PI1.2}, \texttt{C1.1}, \texttt{P3.1}). Crucially, \texttt{cleanroom-reading/1} enforces a \texttt{\textless{}=\ 0.01} window-alignment ratio and \textbf{deterministically refuses software \texttt{RAPL}, \texttt{IOReport}, \texttt{powermetrics}, and \texttt{NVML} estimators for \texttt{measured\_j}} (\texttt{software\_rapl\_refused\_for\_measured\ =\ true}), reserving \texttt{measured\_j} exclusively for physical DC shunts (\texttt{9.17\ nJ} net dynamic \texttt{G0} lookup vs.~\texttt{0.357\ J} cold \texttt{RepoFormJepa} = \textbf{\texttt{38.96M×}} cut on \texttt{Jetson\ AGX\ Thor} \texttt{TI\ INA3221} {[}24{]}; \texttt{11,428\ pJ} \texttt{wca.commit.v1} hardware safety latch on \texttt{AMD\ Kria\ KV260} \texttt{TI\ INA260} {[}25{]}).
+\end{itemize}
+
+\subsubsection{\texorpdfstring{4.3 Post-Git \texttt{OFPN} Version Control, \texttt{Kepler} \texttt{4\ KB} \texttt{SECDED} \texttt{LUT6}, and \texttt{VOPR} Day-30 Flight}{4.3 Post-Git OFPN Version Control, Kepler 4 KB SECDED LUT6, and VOPR Day-30 Flight}}\label{post-git-ofpn-version-control-kepler-4-kb-secded-lut6-and-vopr-day-30-flight}
+
+Three companion crates extend \texttt{N64} across collaborative version control, embedded safety silicon, and Day-30 distributed production governance (\texttt{Measured}):
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Subsystem crate \& audit breadth
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Core deterministic mechanism
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Measured empirical scorecard (\texttt{v0.9.0} manifest)
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{\texttt{ucb-vcs\ v0.4.0}} (\texttt{22} Game/Post-Git systems audited: \texttt{Epic\ Lore\ v0.14.0}, \texttt{UE5\ OFPA}, \texttt{OpenUSD\ LIVRPS}, \texttt{jj}, \texttt{Pijul}, \texttt{Unison}, \texttt{Dolt}, \texttt{Xet}, \texttt{rce-vc} {[}26{]}) & \textbf{One-Form-Per-Node (\texttt{OFPN})} Prolly-Merkle decomposition + \texttt{48\ B} (\texttt{32\ B\ BLAKE3\ +\ 16\ B\ Context}) \texttt{FastCDC} chunking + \texttt{LIVRPS} opinion layers + \texttt{O(1)} \texttt{CausalOpLog} undo & \textbf{\texttt{0} false-positive merge conflicts vs.~\texttt{12} in \texttt{Git\ diff3}} across \texttt{12} concurrent same-file trials; \textbf{\texttt{96.0\%} shift-insert binary chunk reuse vs.~\texttt{0.0\%} in \texttt{Git\ LFS}}; \texttt{4\ /\ 4} \texttt{VC5} name-free conflict \texttt{G0} reuses; \texttt{4\ /\ 4} \texttt{G7} silent semantic breaks caught (\texttt{0} by \texttt{Git\ diff3}); \texttt{10,892\ B} GDPR/secret obliteration breaking \textbf{\texttt{0} historical Merkle roots}; \texttt{90.0\%} sparse call-graph hydration savings \\
+\textbf{\texttt{ucb-kepler\ v0.4.0}} (\texttt{12} non-\texttt{LLM} synthesis systems audited; \texttt{4}-node \texttt{FedAvg} \texttt{FormJEPA} ranker, \texttt{RJ-F}: \emph{latents rank, never render}) & Zero-\texttt{LLM} \texttt{CEGIS} + \texttt{LongDivisionProofReceipt} (\texttt{11\ /\ 11} replayed) compiling downward into a \texttt{\#!{[}no\_std{]}} \textbf{\texttt{4,096\ B} (\texttt{4\ KB}) \texttt{LUT6} bank} with \texttt{(72,\ 64)} \texttt{SECDED} Hamming protection & \texttt{4}-node \texttt{FedAvg} \(\text{erank} = 24.0 / 24.0\) (\texttt{96\ /\ 96} unseen holdouts, \texttt{35\ /\ 35} call-graph modules, \textbf{\texttt{0\ B} raw source egress}); \textbf{\texttt{4,096\ B} = \texttt{6.25\%} of \texttt{64\ KB} \texttt{nRF52832} \texttt{SRAM}}; \textbf{\texttt{72\ /\ 72} \texttt{1}-bit cosmic-ray flips healed}, \textbf{\texttt{200\ /\ 200} \texttt{2}-bit flips trapped (\texttt{0} silent corruptions)}; \texttt{500\ Hz} (\texttt{dt\ =\ 0.002\ s}) \texttt{ISO/TS\ 15066} actuator certified (\texttt{0.4748\ mm} worst error, \texttt{35.36\ N\ \textless{}\ 140\ N}, \texttt{0\ /\ 200} adversarial \texttt{wca.commit.v1} false allows) \\
+\textbf{\texttt{ucb-blueprint\ v0.6.0} \& \texttt{ucb-flight\ v0.7.0}} (\texttt{24} app ecosystems + \texttt{18} reliability/\texttt{SRE} systems audited: \texttt{Antithesis}, \texttt{TigerBeetle\ VOPR}, \texttt{FDB\ Sim}, \texttt{Jepsen}, \texttt{AWS\ Cedar}, \texttt{Temporal}) & \texttt{5}-Plane certified blueprints (\texttt{128} multi-tenant \texttt{SQL} \texttt{RLS} probes + Kahn \texttt{DAG} + compensated saga) + \textbf{\texttt{512}-seed \texttt{VOPR} deterministic cluster simulator} + Zeller's \texttt{ddmin} shrinker {[}27{]} + \texttt{Cedar} \texttt{forbid\ \textgreater{}\ permit} lattice prover {[}28{]} & \textbf{\texttt{512} \texttt{VOPR} cluster seeds (\texttt{32,768} fault-injected events)}; shrinks \texttt{64}-event failures \textbf{\texttt{32.0×} down to \texttt{\textless{}=\ 2} minimal events}; proves \textbf{\texttt{384\ /\ 384} \texttt{Cedar} \texttt{forbid\ \textgreater{}\ permit} lattice points}; catches and \texttt{CoW} auto-heals \textbf{\texttt{4\ /\ 4} Day-30 distributed cliffs} (\texttt{duplicate\ webhook\ double-spend}, \texttt{clock-skew\ zombie\ split-brain}, \texttt{out-of-order\ +\ fsync\ drop}, \texttt{wildcard\ AI-agent\ FinOps\ storm}) at \textbf{\texttt{0} \texttt{LLM} tokens} \\
+\end{longtable}
+}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{\texorpdfstring{5. Neutral Deterministic Design Control Plane: \texttt{Lux} (\texttt{lux-gate}) and \texttt{ucb-surface\ v0.8.0}}{5. Neutral Deterministic Design Control Plane: Lux (lux-gate) and ucb-surface v0.8.0}}\label{neutral-deterministic-design-control-plane-lux-lux-gate-and-ucb-surface-v0.8.0}
+
+\subsubsection{\texorpdfstring{5.1 Closing the \texttt{36\%} \texttt{AI} \texttt{UI} Design-System Violation Gap Without Vendor Lock-In (\texttt{H4})}{5.1 Closing the 36\% AI UI Design-System Violation Gap Without Vendor Lock-In (H4)}}\label{closing-the-36-ai-ui-design-system-violation-gap-without-vendor-lock-in-h4}
+
+Prompt-to-screen \texttt{UI} generation across commercial assistants (\texttt{Claude\ Design}, \texttt{Google\ Stitch}, \texttt{Vercel\ v0}, \texttt{Cursor}, \texttt{Figma\ Make}, \texttt{Paper}, and \texttt{Subframe}) has turned initial \texttt{UI} layout drafting into an instant commodity, yet empirical design-engineering audits show roughly \textbf{\texttt{36\%} of \texttt{AI}-generated \texttt{UI} screens violate team design systems}---emitting hardcoded hex literals in place of semantic tokens, breaking \texttt{4\ px} spatial rhythm and modular type scales, introducing \texttt{WCAG} luminance-contrast or keyboard-focus-trap regressions, leaking cross-tenant rows in local-first sync caches, or pulling hallucinated \texttt{npm} micro-packages (``slopsquatting''). Invoking a second multimodal \texttt{LLM} to critique screenshots adds hundreds of milliseconds to seconds of latency, burns GPU watt-hours on deterministic arithmetic, and still hallucinates pixel measurements.
+
+To make design-system and accessibility conformance a sub-millisecond, zero-model invariant (\texttt{H4}), Cleanroom and RCEdit embed the \textbf{Lux Neutral Deterministic Design Control Plane}---five pure-Rust \texttt{\#!{[}forbid(unsafe\_code){]}} crates (\texttt{lux-a11y}, \texttt{lux-figma}, \texttt{lux-design-system-extractor}, \texttt{lux-design-verify}, and \texttt{lux-control-plane}, \textbf{\texttt{185\ /\ 185} passing tests})---paired with \texttt{ucb-surface\ v0.8.0} (\texttt{18} design-to-code, accessibility, local-first sync, and supply-chain platforms audited in \texttt{data/surface-sync-supply-18.jsonl}, \texttt{SHA-256:\ c94faa6b3f836dd2...}):
+
+\begin{center}
+\openiefig{../../media/universal-coding-basis/fig4-lux-deterministic-design-gate.png}{0.95}{https://research.openie.dev/media/universal-coding-basis/fig4-lux-deterministic-design-gate.svg}
+\end{center}
+
+\emph{Figure 4. Architecture and empirical scorecard of the Neutral Deterministic Design Control Plane (\texttt{Lux} \texttt{lux-gate} \texttt{5} crates + \texttt{ucb-surface\ v0.8.0}): open \texttt{W3C\ DTCG} + \texttt{DESIGN.md} + \texttt{Figma} + \texttt{Penpot} + \texttt{Google\ A2UI\ 1.0} round-trip checked in \textbf{\texttt{\textasciitilde{}309\ µs/screen} with \texttt{0} \texttt{LLM} calls}, \textbf{\texttt{0\ /\ 50} false blocks}, \textbf{\texttt{50\ /\ 50} defective screens caught}, and \textbf{\texttt{94.3\%} deterministic auto-fix}. A \href{https://research.openie.dev/media/universal-coding-basis/fig4-lux-deterministic-design-gate.png}{PNG copy} is provided.}
+
+\subsubsection{\texorpdfstring{5.2 Open Git System of Record, Sub-Millisecond Gate Math, and Local-First \texttt{RLS} Sync}{5.2 Open Git System of Record, Sub-Millisecond Gate Math, and Local-First RLS Sync}}\label{open-git-system-of-record-sub-millisecond-gate-math-and-local-first-rls-sync}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Vendor-neutral system of record beside code (\texttt{W3C\ DTCG} + \texttt{DESIGN.md} + \texttt{A2UI\ 1.0}).} Design tokens live directly in version control as standard \textbf{\texttt{W3C\ DTCG} \texttt{JSON}} (\texttt{\$type} / \texttt{\$value} {[}29{]}), paired with human-and-agent-readable \texttt{DESIGN.md} rules and a typed Component Catalog (variants, interactive states, slot contracts). \texttt{lux-figma} and \texttt{lux-design-system-extractor} maintain \textbf{bidirectional round-trip translation across \texttt{Code\ \textless{}-\textgreater{}\ Figma\ JSON\ \textless{}-\textgreater{}\ Penpot\ /\ OpenPencil\ \textless{}-\textgreater{}\ Google\ A2UI\ 1.0}} {[}30{]}, compiling registered component variants into enforceable runtime catalogs with \textbf{\texttt{zeroArbitraryHtml:\ true}} so untrusted agents can compose rich native interfaces without raw \texttt{HTML}/script injection.
+\item
+  \textbf{Exact \texttt{IEC\ 61966-2-1} sRGB contrast and \texttt{7}-viewport (\texttt{320\ px..1920\ px}) geometry.} For every foreground/background token pair \((C_{\text{fg}}, C_{\text{bg}})\), \texttt{lux-a11y} and \texttt{ucb-surface} linearize \texttt{8}-bit \texttt{IEC\ 61966-2-1} sRGB channels (\(c_s \le 0.04045 \implies c_s / 12.92\), else \(((c_s + 0.055)/1.055)^{2.4}\)) to relative luminance \(Y = 0.2126 R + 0.7152 G + 0.0722 B\) and enforce exact \textbf{\texttt{WCAG\ 2.2\ AA/AAA}} {[}31{]} and \textbf{European Accessibility Act (\texttt{EAA} \texttt{EN\ 301\ 549})} {[}32{]} contrast ratios \((Y_{\max} + 0.05)/(Y_{\min} + 0.05)\), \texttt{\textgreater{}=\ 44\ px} touch targets, \texttt{\textgreater{}=\ 16\ px} mobile input fonts (preventing \texttt{iOS} viewport auto-zoom), \texttt{\textless{}=\ 68\ ch} reading measure, zero keyboard focus traps, and zero horizontal overflow across \textbf{\texttt{7} canonical viewports (\texttt{320\ px} to \texttt{1920\ px}, \texttt{28\ /\ 28} checks passed)}.
+\item
+  \textbf{Sub-millisecond gate \& \texttt{94.3\%} deterministic auto-fix (\texttt{lux-gate}).} Evaluated across \texttt{50} clean golden reference screens and \texttt{50} defective screens sampled from prompt-to-screen \texttt{AI} workflows (\texttt{Claude\ Design}, \texttt{Google\ Stitch}, \texttt{Vercel\ v0}, \texttt{Cursor}, \texttt{Figma\ Make}, \texttt{Paper}, \texttt{Subframe}), \texttt{lux-design-verify} and \texttt{lux-control-plane} execute in \textbf{\texttt{\textasciitilde{}309\ µs\ /\ screen} with \texttt{0} \texttt{LLM} calls}, recording \textbf{\texttt{0\ /\ 50} false blocks} on clean screens, catching \textbf{\texttt{50\ /\ 50} (\texttt{100.0\%}) defective screens}, and \textbf{deterministically auto-fixing \texttt{94.3\%} of violations} (snapping off-grid pixel margins to nearest \texttt{4\ px} tokens, binding nearest \texttt{WCAG}-compliant semantic color tokens, and restoring missing \texttt{ARIA} labels) while emitting per-file alignment scores and \textbf{\texttt{OASIS\ SARIF\ 2.1.0}} {[}33{]} annotations via \texttt{rcecli\ design}, \texttt{lux-gate}, and \texttt{?power=design} \texttt{MCP} tools.
+\item
+  \textbf{Local-first \texttt{RLS} sync \& \texttt{AI} slopsquatting elimination (\texttt{ucb-surface\ v0.8.0}).} Across \texttt{4} certified calm reference surfaces (\texttt{s0-evidence-search-desk}, \texttt{s1-clinical-trial-sync-board}, \texttt{s2-incident-flight-console}, and \texttt{s3-spatial-museum-field-guide}, \texttt{data/surface-benchmarks.json}, \texttt{SHA-256:\ f9b3c78575fabff2...}), \texttt{ucb-surface} verifies \textbf{\texttt{64\ /\ 64} \texttt{RLS}-scoped sync shape probes} (\texttt{0} unauthorized cached rows, \texttt{0} torn optimistic offline rebase rows), blocks \texttt{4\ /\ 4} adversarial \texttt{UI}/sync/supply-chain bugs (including hallucinated \texttt{npm} slopsquatting packages and \texttt{postinstall} shell hooks while replacing \texttt{264} transitive micro-dependencies with zero-dependency \texttt{N64} molecules \texttt{M02-BoundedScalarFormat} and \texttt{M11-BoundedRingDebounce}), and emits zero-lock-in \textbf{Semantic \texttt{HTML}/\texttt{CSS}, \texttt{React}/\texttt{TS}, \texttt{SwiftUI}, and \texttt{Flutter}}.
+\end{enumerate}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{6. Hypotheses and Falsifiers}\label{hypotheses-and-falsifiers}
+
+Every architectural claim in this study is paired with a concrete experimental refutation condition (\texttt{UCB-F1} to \texttt{UCB-F6}):
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Falsifier ID
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Claim under test
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Concrete refutation condition
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Current empirical status \& verification scope
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{\texttt{UCB-F1}} · \emph{Orthogonal \texttt{64}-Bit Basis Minimality \& Spanning} & All \texttt{64} generators in \(\mathcal{N}_{64}\) are non-redundant and span \texttt{24} canonical software molecules (\texttt{0xffffffffffffffff}) & Either two generators \(n_i \neq n_j\) collapse to identical De Bruijn/coalgebraic transitions, or a canonical systems/application pattern in the audited \texttt{24}-ecosystem matrix cannot be expressed without a \texttt{65}th irreducible generator & \texttt{64\ /\ 64} bits active (\texttt{0} dead atoms), \texttt{64} distinct De Bruijn \texttt{Form}s, and \texttt{384\ -\textgreater{}\ 64} (\texttt{6.0×}) polyglot collapse verified (\texttt{b51b8df}); quantum/analog physical-oracle primitives delegate to \texttt{waiOS} Ring \texttt{R7} (\href{https://research.openie.dev/papers/numeric-regime-reconciliation/}{\texttt{/papers/numeric-regime-reconciliation/}}) \\
+\textbf{\texttt{UCB-F2}} · \emph{\texttt{Spec\ ⊥\ Impl} Mutant-Kill Non-Vacuity} & Context-isolated \texttt{EARS} oracles refuse vacuous smoke specs (\texttt{64\ /\ 64}) and kill \texttt{100\%} (\texttt{512\ /\ 512}) of non-equivalent semantic \texttt{AST} mutants on the \texttt{N64} basis & Any tautological assertion passes \texttt{SPEC\_VACUOUS\_REFUSED}, or a non-equivalent \texttt{AST} mutant survives admission into \texttt{G0} & \texttt{512\ /\ 512} killed and \texttt{64\ /\ 64} vacuous specs refused on the \texttt{64}-atom reference basis; higher-order concurrency interleavings require \texttt{ucb-flight} \texttt{VOPR} schedule exploration alongside \texttt{AST} mutation \\
+\textbf{\texttt{UCB-F3}} · \emph{External Million-\texttt{LoC} \texttt{SWE-sweep} Scaling} & Dual \texttt{N64} defect detectors (\texttt{UCB-DEF-*}) surface cross-file contract, taint, lifecycle, and quorum bugs without human issue localization & On held-out external multi-thousand-file open-source monorepos, \texttt{ucb-sweep} precision or recall falls to the \texttt{\textasciitilde{}4.7\%} stateless \texttt{LLM} baseline or exceeds interactive latency budgets & \texttt{20\ /\ 20} (\texttt{100.0\%} precision and recall in \texttt{959\ µs}, \texttt{12\ /\ 12} \texttt{CoW} auto-repaired) verified on the in-repo multi-file corpus plus workspace self-sweep; million-line external monorepo benchmarks remain an active expansion (\texttt{SAP-F2}) \\
+\textbf{\texttt{UCB-F4}} · \emph{Four-\texttt{ISA} \& \texttt{48}-Language Semantic Preservation} & \texttt{ucb-form} + \texttt{ucb-omni} preserve exact integer/\texttt{Q32.32} and Euclidean-vs-truncating \texttt{div}/\texttt{mod} behavior across \texttt{ARM64}, \texttt{x86-64}, \texttt{RV64IM}, \texttt{Wasm32}, and \texttt{48} unsiloed languages & Any \texttt{64}-bit corner vector (\texttt{INT64\_MIN\ /\ -1}, negative dividend remainder, lexical shadowing) diverges by \texttt{\textgreater{}=\ 1} bit across the \texttt{4} \texttt{ISA}s or \texttt{48} language front-ends & \texttt{320\ /\ 320} multi-\texttt{ISA} runs, \texttt{100\ /\ 100} \texttt{RCE-Compile} corner vectors, \texttt{0\ /\ 64} signed \texttt{div}/\texttt{mod} mismatches, and \texttt{6\ /\ 6} \texttt{Mercury} \texttt{HLDS} modes verified \\
+\textbf{\texttt{UCB-F5}} · \emph{\texttt{Lux} Sub-Millisecond Precision \& Auto-Fix Soundness} & \texttt{lux-gate} (\texttt{5} Rust crates) verifies \texttt{W3C\ DTCG}, \texttt{WCAG\ 2.2}, \texttt{4\ px} grid, and \texttt{A2UI\ 1.0} rules in \texttt{\textless{}\ 500\ µs/screen} with \texttt{0} false blocks on compliant golden screens & \texttt{lux-gate} falsely blocks a token-compliant golden screen (\texttt{\textgreater{}\ 0\ /\ 50}), misses an injected contrast/token/overflow defect, or emits an auto-fix that breaks component variants & \texttt{\textasciitilde{}309\ µs/screen}, \texttt{0} \texttt{LLM} calls, \texttt{0\ /\ 50} false blocks, \texttt{50\ /\ 50} defective screens caught, and \texttt{94.3\%} deterministic auto-fix (\texttt{185\ /\ 185} crate tests passing) \\
+\textbf{\texttt{UCB-F6}} · \emph{Strict Telemetry \& Cost Non-Mixing} & \texttt{cleanroom-reading/1} and \texttt{interface\_economics} never promote software \texttt{RAPL}/\texttt{NVML} counters to \texttt{measured\_j} and never sum \texttt{Accounted}, \texttt{Modeled}, and \texttt{Survey} dollar figures & Any emitted receipt labels an uncalibrated software estimator as \texttt{measured\_j} or adds heterogeneous economic categories into a synthetic headline total & \texttt{software\_rapl\_refused\_for\_measured\ =\ true} and \texttt{cross\_category\_sum\_refused\ =\ true} enforced in \texttt{ucb-cleanroom} and \texttt{ucb-kepler} (\texttt{0} violations) \\
+\end{longtable}
+}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{7. Limitations}\label{limitations}
+
+In accordance with the \texttt{SAP-F3} epistemic honesty ledger (\texttt{data/form-cleanroom-benchmarks.json}), four explicit scope boundaries govern how the results in this paper should be interpreted:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Undecidability outside finite and algebraic fragments (Rice's and Richardson's theorems).} By Rice's theorem {[}34{]} and Richardson's theorem {[}35{]}, arbitrary semantic equivalence across unrestricted Turing-complete loops, unbounded heap graphs, or general real elementary functions is undecidable. \texttt{ucb-form} and \texttt{ucb-omni} claim all-inputs mathematical equivalence \emph{strictly} within decidable fragments (finite-state Mealy coalgebras via Hopcroft Nerode quotient \(\dim(P)\), \texttt{96}-point/\texttt{384}-probe \texttt{Cedar} policy lattices, \texttt{128} + \texttt{64} multi-tenant \texttt{SQL} \texttt{RLS} probes, and polynomial/rational/\texttt{\textbackslash{}tan(\textbackslash{}theta/2)} rewrite fragments). General Turing-complete procedures and legacy \texttt{COBOL}/\texttt{Fortran}/\texttt{C89} lifters carry explicit \texttt{BOUNDED\_REPLAY\_AND\_MUTANT\_CERTIFIED} scope over their stated witness and production-replay logs.
+\item
+  \textbf{Fixed-\texttt{N} benchmark fixtures versus unbounded open-world repositories.} The \texttt{512\ /\ 512} (\texttt{100.0\%}) mutant kill score, \texttt{20\ /\ 20} (\texttt{100.0\%}) \texttt{SWE-sweep} precision/recall, \texttt{16\ /\ 16} legacy module replay parity, and \texttt{512}-seed (\texttt{32,768}-event) \texttt{VOPR} cluster survival are exact reproducible measurements on the open-source fixtures shipped in \texttt{openIE-dev/universal-coding-basis} (\texttt{v0.9.0}), not a claim that unseen million-line industrial monorepos with undocumented external side effects will exhibit \texttt{0\%} false negatives without domain contract extraction.
+\item
+  \textbf{Deterministic design conformance versus human aesthetic judgment.} \texttt{Lux} (\texttt{lux-gate}) and \texttt{ucb-surface} decide objective structural, token, typographic-scale, \texttt{IEC\ 61966-2-1} \texttt{WCAG\ 2.2\ AA/AAA} contrast, \texttt{7}-viewport layout-overflow, \texttt{ARIA}, \texttt{A2UI\ 1.0}, and \texttt{RLS} data-exposure invariants in \texttt{\textasciitilde{}309\ µs/screen} (\texttt{94.3\%} deterministic auto-fix; the remaining \texttt{5.7\%} require human layout/copy restructuring). They deliberately do not score subjective brand emotion, illustration artistry, or editorial voice.
+\item
+  \textbf{Deployment-time infrastructure controls (\texttt{SOC2} \texttt{C1.2} and \texttt{CC6.3}) and board power scope.} While \texttt{8} of \texttt{10} audited \texttt{SOC2} controls are verified directly in the \texttt{Cleanroom} cryptographic substrate, \texttt{2} deployment-environment controls---attaching a host \texttt{KMS} / \texttt{AES-256-GCM} volume key at rest (\texttt{C1.2}) and binding \texttt{OIDC} partition scopes to an enterprise \texttt{IdP}/\texttt{RBAC} directory (\texttt{CC6.3})---remain explicit operator integration steps (\texttt{OPEN\_DEPLOYMENT\_INTEGRATION}). Likewise, \texttt{ucb-cli\ export} runs with \texttt{board\_metered\_export\_run\ =\ false}; physical \texttt{measured\_j} values (\texttt{9.17\ nJ} vs.~\texttt{0.357\ J} on \texttt{Jetson\ AGX\ Thor} \texttt{TI\ INA3221} and \texttt{11,428\ pJ} on \texttt{Kria\ KV260} \texttt{INA260}) are cited strictly from their hardware-shunt benchmark receipts.
+\end{enumerate}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{8. References}\label{references}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Open Interface Engineering, ``The Language Constellation: 12,117 Catalogued Languages, 855/855 Active GitHub Linguist Closure, and 270 Measured Tree-Sitter Grammars Across 131 Universal Constructs,'' \texttt{openIE-dev/rce}, 2026. \href{https://research.openie.dev/constellation/}{/constellation/}
+\item
+  C. V. Lopes, P. Maj, P. Martins, V. Saini, D. Yang, J. Zitny, H. Sajnani, and J. Vitek, ``DéjàVu: A map of code duplicates on GitHub,'' \emph{Proceedings of the ACM on Programming Languages} 1(OOPSLA), Article 84, 2017. doi:10.1145/3133908
+\item
+  L. Bai, Z. Huang, and X. Wang, ``How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks,'' 2026. arXiv:2604.22750.
+\item
+  Meta Fundamental AI Research (FAIR) and repository-scale unprompted defect-discovery benchmarks (\texttt{SWE-sweep}-class whole-repository hidden-bug evaluations reporting \textasciitilde4.7\% unprompted recall), 2025--2026; see also Open Interface Engineering, ``Pipelines for Computer Automation of Software Development and Maintenance,'' 2026. \href{https://research.openie.dev/papers/software-automation-pipelines/}{/papers/software-automation-pipelines/}
+\item
+  Open Interface Engineering, ``Clean-Room Core vs.~Drop-In Standards Bridge (\texttt{Kit\ \#8}: \texttt{Spec\ ⊥\ Impl} Mutant-Kill Gate vs.~99.5\% Shared-Context Mutant Escape),'' \texttt{openie-research-experiments} commit \texttt{d036b64}, 2026. \href{https://research.openie.dev/standards/}{/standards/} · \href{https://research.openie.dev/replication/}{/replication/}
+\item
+  C. A. E. Goodhart, ``Problems of Monetary Management: The U.K. Experience,'' in \emph{Papers in Monetary Economics}, Reserve Bank of Australia, 1975; M. Strathern, ``\,`Improving ratings': Audit in the British University system,'' \emph{European Review} 5(3), pp.~305--321, 1997.
+\item
+  N. G. de Bruijn, ``Lambda calculus notation with nameless dummies, a tool for automatic formula manipulation, with application to the Church--Rosser theorem,'' \emph{Indagationes Mathematicae} 34(5), pp.~381--392, 1972. doi:10.1016/1385-7258(72)90034-0
+\item
+  C. Böhm and G. Jacopini, ``Flow diagrams, Turing machines and languages with only two formation rules,'' \emph{Communications of the ACM} 9(5), pp.~366--371, 1966. doi:10.1145/355592.365646
+\item
+  J. C. Reynolds, ``Separation logic: A logic for shared mutable data structures,'' in \emph{17th Annual IEEE Symposium on Logic in Computer Science (LICS)}, pp.~55--74, 2002. doi:10.1109/LICS.2002.1029817
+\item
+  E. F. Codd, ``A relational model of data for large shared data banks,'' \emph{Communications of the ACM} 13(6), pp.~377--387, 1970. doi:10.1145/362384.362685
+\item
+  M. Willsey, C. Nandi, Y. R. Wang, O. Flatt, Z. Tatlock, and P. Panchekha, ``egg: Fast and extensible equality saturation,'' \emph{Proceedings of the ACM on Programming Languages} 5(POPL), Article 23, 2021. doi:10.1145/3434304
+\item
+  C. A. R. Hoare, ``Communicating sequential processes,'' \emph{Communications of the ACM} 21(8), pp.~666--677, 1978; A. J. Bernstein, ``Analysis of programs for parallel processing,'' \emph{IEEE Transactions on Electronic Computers} EC-15(5), pp.~757--763, 1966.
+\item
+  L. Lamport, ``Time, clocks, and the ordering of events in a distributed system,'' \emph{Communications of the ACM} 21(7), pp.~558--565, 1978. doi:10.1145/359545.359563
+\item
+  J. B. Dennis and E. C. Van Horn, ``Programming semantics for multiprogrammed computations,'' \emph{Communications of the ACM} 9(3), pp.~143--155, 1966. doi:10.1145/365230.365252
+\item
+  D. L. Parnas, ``On the criteria to be used in decomposing systems into modules,'' \emph{Communications of the ACM} 15(12), pp.~1053--1058, 1972; B. Meyer, ``Applying `Design by Contract','' \emph{IEEE Computer} 25(10), pp.~40--51, 1992.
+\item
+  R. A. DeMillo, R. J. Lipton, and F. G. Sayward, ``Hints on test data selection: Help for the practicing programmer,'' \emph{IEEE Computer} 11(4), pp.~34--41, 1978. doi:10.1109/C-M.1978.218136
+\item
+  K. Claessen and J. Hughes, ``QuickCheck: A lightweight tool for random testing of Haskell programs,'' in \emph{Proceedings of the Fifth ACM SIGPLAN International Conference on Functional Programming (ICFP)}, pp.~268--279, 2000.
+\item
+  Open Interface Engineering, ``Downward LUT6 Compilation in a Mixture of Limits Cascade (\texttt{LA-73} Stateful \texttt{MCPMark} \texttt{CoW} Rollback \& \texttt{v4.0\ @\ ac0346b}),'' 2026. \href{https://research.openie.dev/papers/lut-adapt/}{/papers/lut-adapt/}
+\item
+  Open Interface Engineering, ``The Communication Tool Avalanche: Thresholded Signal Externalization, Event-Driven Orchestration, and Coherence per Joule (\texttt{DES-10} Binary Handoffs),'' 2026. \href{https://research.openie.dev/papers/communication-avalanche/}{/papers/communication-avalanche/}
+\item
+  J. J. M. M. Rutten, ``Universal coalgebra: A theory of systems,'' \emph{Theoretical Computer Science} 249(1), pp.~3--80, 2000; Open Interface Engineering, ``The Reality Code Engine,'' 2026. \href{https://research.openie.dev/papers/rce/}{/papers/rce/}
+\item
+  J. E. Hopcroft, ``An n log n algorithm for minimizing states in a finite automaton,'' in \emph{Theory of Machines and Computations}, Academic Press, pp.~189--196, 1971.
+\item
+  H. D. Mills, M. Dyer, and R. C. Linger, ``Cleanroom software engineering,'' \emph{IEEE Software} 4(5), pp.~19--25, September 1987. doi:10.1109/MS.1987.231413
+\item
+  Open Interface Engineering, ``RCE Compile: A Candidate Normative Framework for Compilation, Tested Against Twelve Compiler Families,'' 2026. \href{https://research.openie.dev/papers/rce-compile/}{/papers/rce-compile/}
+\item
+  Open Interface Engineering, ``FormJEPA: Non-Collapse Canonical Program World Models, Federated Training, and Closed-Loop Actuator Verification (Jetson AGX Thor \texttt{TI\ INA3221} Shunt Receipts),'' 2026. \href{https://research.openie.dev/papers/rce-form-jepa/}{/papers/rce-form-jepa/}
+\item
+  Open Interface Engineering, ``Metered Commit Gates (AMD Kria KV260 \texttt{INA260} \texttt{wca.commit.v1} Board Measurements),'' 2026. \href{https://research.openie.dev/papers/gates/}{/papers/gates/}
+\item
+  Open Interface Engineering, ``RCE-VC: Name-Free Item-Granular Version Control and Dependency-Closed Workspace Splitting,'' 2026. \href{https://research.openie.dev/papers/rce-vc/}{/papers/rce-vc/}; W. Xia et al., ``FastCDC: A fast and efficient content-defined chunking approach for data deduplication,'' in \emph{USENIX ATC}, pp.~101--114, 2016.
+\item
+  A. Zeller and R. Hildebrandt, ``Simplifying and isolating failure-inducing input (\texttt{ddmin}),'' \emph{IEEE Transactions on Software Engineering} 28(2), pp.~183--200, 2002; TigerBeetle Engineering, \emph{VOPR Deterministic Cluster Simulation Testing}, 2023--2026.
+\item
+  J. W. Cutler, C. Disselkoen, A. Eline, S. He, K. Headley, M. Hicks, K. Hietala, E.mina Torlak, et al., ``Cedar: A new language for expressive, fast, safe, and analyzable authorization,'' \emph{Proceedings of the ACM on Programming Languages} 8(OOPSLA1), Article 118, 2024. doi:10.1145/3649835
+\item
+  W3C Design Tokens Community Group (DTCG), \emph{Design Tokens Format Module Specification (\texttt{\$type} / \texttt{\$value} JSON Format)}, W3C Community Group Report, 2024--2026. https://tr.designtokens.org/format/
+\item
+  Google and Open Agentic UI Working Group, \emph{Agent-to-UI (\texttt{A2UI\ 1.0}) Registered Native Component Catalog Specification (\texttt{zeroArbitraryHtml})}, 2025--2026; Penpot Open-Source Design \& Code Platform, https://penpot.app
+\item
+  World Wide Web Consortium (W3C), \emph{Web Content Accessibility Guidelines (WCAG) 2.2}, W3C Recommendation, October 2023, and IEC 61966-2-1:1999 (\emph{sRGB} color space). https://www.w3.org/TR/WCAG22/
+\item
+  European Parliament and Council, \emph{Directive (EU) 2019/882 (European Accessibility Act)} and \emph{ETSI EN 301 549 Accessibility requirements for ICT products and services}, 2025--2026 enforcement baseline.
+\item
+  OASIS Static Analysis Results Interchange Format (SARIF) Technical Committee, \emph{SARIF Version 2.1.0}, OASIS Standard, 2020--2023; Sourcegraph, \emph{SCIP Code Intelligence Protocol}, https://github.com/sourcegraph/scip
+\item
+  H. G. Rice, ``Classes of recursively enumerable sets and their decision problems,'' \emph{Transactions of the American Mathematical Society} 74(2), pp.~358--366, 1953.
+\item
+  D. Richardson, ``Some undecidable problems involving elementary functions of a real variable,'' \emph{Journal of Symbolic Logic} 33(4), pp.~514--520, 1968.
+\end{enumerate}
+
+\end{document}

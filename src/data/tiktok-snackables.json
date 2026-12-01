@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "title": "OpenIE Research TV — 9:16 Snackable Vertical Editions",
-  "study_count": 38,
+  "study_count": 40,
   "resolution": "1080x1920",
   "aspect_ratio": "9:16",
   "fps": 60,
@@ -12,8 +12,8 @@
     "y_min": 164,
     "y_max": 1485
   },
-  "total_bytes": 177872752,
-  "total_mb": 169.6,
+  "total_bytes": 193896235,
+  "total_mb": 184.91,
   "studies": [
     {
       "id": "from-ephemeral-inference-to-compiled-agency",
@@ -57,6 +57,86 @@
         }
       },
       "source_sheet_url": "/sourcesheets/from-ephemeral-inference-to-compiled-agency/"
+    },
+    {
+      "id": "universal-coding-basis",
+      "short_title": "Universal Coding Basis (N64 & Lux)",
+      "title": "The 64-Element Minimum Basis Nucleus (N64) and Neutral Deterministic Design Control Plane (Lux): Irreducible Software Generators, Spec-Isolated Mutant Crucibles, and Sub-Millisecond UI Verification",
+      "category": "Reality Code Engine",
+      "paper_url": "/papers/universal-coding-basis/",
+      "narrator_name": "Lem",
+      "video_url": "/media/tv/tiktok/universal-coding-basis-tiktok.mp4",
+      "poster_url": "/media/tv/tiktok/universal-coding-basis-tiktok.jpg",
+      "vtt_url": "/media/tv/tiktok/universal-coding-basis-tiktok.vtt",
+      "duration_s": 39.85,
+      "bytes": 9008229,
+      "sha256": "d6ff02e09ba670716eea21726d496a57e1d57dbf71622c88646f8ff231be0706",
+      "blake3": "47ac594f0454ed4144744cbe2577561c97d41771f788b44893b8912c9ab59c2b",
+      "hook_headline": "Universal Coding Basis (N64 & Lux) · 64-Bit N64 Basis (240/240 Omni · 512/512 Mutants) · ~309 µs/Screen Lux Gate",
+      "headline_metric": "64-Bit N64 Basis (240/240 Omni · 512/512 Mutants) · ~309 µs/Screen Lux Gate",
+      "plain_bullets": [
+        "Sixty-four orthogonal computer-science building blocks pack into one sixty-four-bit mask and a ten-thousand-two-hundred-forty-bit hologram, spanned completely by twenty-four canonical software molecules across forty-eight languages.",
+        "Lossless coalgebraic compilation hits two hundred forty of two hundred forty bit-exact runs, kills all five hundred twelve isolated code mutants, and repairs twelve workspace bugs using zero model tokens.",
+        "The neutral Lux design gate checks generated user interfaces against open design tokens and accessibility rules in roughly three hundred nine microseconds per screen, catching all fifty defective screens automatically."
+      ],
+      "energy_tier": "Board Shunt & Sub-ms CPU Gate",
+      "energy_disclosure": "Signed Provenance · Self-Checked (ucb-form v0.9.0 & lux-gate). Jetson Thor INA3221 9.17 nJ G0 lookup vs 0.357 J cold RepoFormJepa (measured_j) stays strictly separate from ~309 µs/screen CPU checks.",
+      "tiktok_caption": "Universal Coding Basis (N64 & Lux) - 64-Bit N64 Basis (240/240 Omni · 512/512 Mutants) · ~309 µs/Screen Lux Gate\n\n1) Sixty-four orthogonal computer-science building blocks pack into one sixty-four-bit mask and a ten-thousand-two-hundred-forty-bit hologram, spanned completely by twenty-four canonical software molecules across forty-eight languages.\n2) Lossless coalgebraic compilation hits two hundred forty of two hundred forty bit-exact runs, kills all five hundred twelve isolated code mutants, and repairs twelve workspace bugs using zero model tokens.\n3) The neutral Lux design gate checks generated user interfaces against open design tokens and accessibility rules in roughly three hundred nine microseconds per screen, catching all fifty defective screens automatically.\n\nEnergy (Board Shunt & Sub-ms CPU Gate): Signed Provenance · Self-Checked (ucb-form v0.9.0 & lux-gate). Jetson Thor INA3221 9.17 nJ G0 lookup vs 0.357 J cold RepoFormJepa (measured_j) stays strictly separate from ~309 µs/screen CPU checks.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai · Source sheet: https://research.openie.dev/sourcesheets/universal-coding-basis/",
+      "tiktok_api_v2_init_payload": {
+        "post_info": {
+          "title": "Universal Coding Basis (N64 & Lux) - 64-Bit N64 Basis (240/240 Omni · 512/512 Mutants) · ~309 µs/Screen Lux Gate\n\n1) Sixty-four orthogonal computer-science building blocks pack into one sixty-four-bit mask and a ten-thousand-two-hundred-forty-bit hologram, spanned completely by twenty-four canonical software molecules across forty-eight languages.\n2) Lossless coalgebraic compilation hits two hundred forty of two hundred forty bit-exact runs, kills all five hundred twelve isolated code mutants, and repairs twelve workspace bugs using zero model tokens.\n3) The neutral Lux design gate checks generated user interfaces against open design tokens and accessibility rules in roughly three hundred nine microseconds per screen, catching all fifty defective screens automatically.\n\nEnergy (Board Shunt & Sub-ms CPU Gate): Signed Provenance · Self-Checked (ucb-form v0.9.0 & lux-gate). Jetson Thor INA3221 9.17 nJ G0 lookup vs 0.357 J cold RepoFormJepa (measured_j) stays strictly separate from ~309 µs/screen CPU checks.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #computerscience #softwareengineering #compilers #ai · Source sheet: https://research.openie.dev/sourcesheets/universal-coding-basis/",
+          "privacy_level": "PUBLIC_TO_EVERYONE",
+          "disable_duet": false,
+          "disable_comment": false,
+          "disable_stitch": false,
+          "video_cover_timestamp_ms": 1500
+        },
+        "source_info": {
+          "source": "PULL_FROM_URL",
+          "video_url": "https://research.openie.dev/media/tv/tiktok/universal-coding-basis-tiktok.mp4"
+        }
+      },
+      "source_sheet_url": "/sourcesheets/universal-coding-basis/"
+    },
+    {
+      "id": "residual-fabric-utilization",
+      "short_title": "Residual Fabric Utilization & Break-Even",
+      "title": "After the Language-to-Machine Mapping Closes: Residual Fabric Utilization, Gear-Leakage Accounting, and Workload Break-Even Falsifiers",
+      "category": "Foundations & Thermodynamics",
+      "paper_url": "/papers/residual-fabric-utilization/",
+      "narrator_name": "George",
+      "video_url": "/media/tv/tiktok/residual-fabric-utilization-tiktok.mp4",
+      "poster_url": "/media/tv/tiktok/residual-fabric-utilization-tiktok.jpg",
+      "vtt_url": "/media/tv/tiktok/residual-fabric-utilization-tiktok.vtt",
+      "duration_s": 42.1,
+      "bytes": 7015254,
+      "sha256": "4db01c8b892efde4ad1931e21c076ead5f1496cfa143cda76790a08d62a06acc",
+      "blake3": "d2d98d2f05f8f0f5d4eaa2a75ad3b8a49539b639a28c870000676deb416aee5c",
+      "hook_headline": "Residual Fabric Utilization & Break-Even · Kepler vs Tycho · R1–R5 Fabric Axes · 0/96 G3 Escape · 60–80% G0/G1 Falsifier",
+      "headline_metric": "Kepler vs Tycho · R1–R5 Fabric Axes · 0/96 G3 Escape · 60–80% G0/G1 Falsifier",
+      "plain_bullets": [
+        "Scaling model parameters builds denser Tycho observation tables, whereas seeking Kepler's ellipse maps two hundred seventy measured grammars onto known low-entropy machine instructions without re-deriving loops statistically.",
+        "Once surface language-to-machine semantics close, five non-linguistic fabric problems remain genuinely open: parallel scheduling, shared-memory hazard freedom, cache-hierarchy dataflow, nanosecond clock synchronization, and novel algorithm topologies.",
+        "The six-gear cascade keeps G0 through G2 leak-free, restricts G3 FormJEPA strictly to zero-authority search steering with zero of ninety-six false admissions, and tests real-workload break-even M-star."
+      ],
+      "energy_tier": "Board Shunt & Break-Even Ledger",
+      "energy_disclosure": "Signed Provenance · Self-Checked (RFU-F1..RFU-F5). Separates Thor INA3221 9.17 nJ G0 lookup vs 0.357 J cold pass (measured_j), QCM6490 31.74x KV decode (reported_j), and M* break-even math.",
+      "tiktok_caption": "Residual Fabric Utilization & Break-Even - Kepler vs Tycho · R1-R5 Fabric Axes · 0/96 G3 Escape · 60-80% G0/G1 Falsifier\n\n1) Scaling model parameters builds denser Tycho observation tables, whereas seeking Kepler's ellipse maps two hundred seventy measured grammars onto known low-entropy machine instructions without re-deriving loops statistically.\n2) Once surface language-to-machine semantics close, five non-linguistic fabric problems remain genuinely open: parallel scheduling, shared-memory hazard freedom, cache-hierarchy dataflow, nanosecond clock synchronization, and novel algorithm topologies.\n3) The six-gear cascade keeps G0 through G2 leak-free, restricts G3 FormJEPA strictly to zero-authority search steering with zero of ninety-six false admissions, and tests real-workload break-even M-star.\n\nEnergy (Board Shunt & Break-Even Ledger): Signed Provenance · Self-Checked (RFU-F1..RFU-F5). Separates Thor INA3221 9.17 nJ G0 lookup vs 0.357 J cold pass (measured_j), QCM6490 31.74x KV decode (reported_j), and M* break-even math.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #physics #thermodynamics #ai #computerscience · Source sheet: https://research.openie.dev/sourcesheets/residual-fabric-utilization/",
+      "tiktok_api_v2_init_payload": {
+        "post_info": {
+          "title": "Residual Fabric Utilization & Break-Even - Kepler vs Tycho · R1-R5 Fabric Axes · 0/96 G3 Escape · 60-80% G0/G1 Falsifier\n\n1) Scaling model parameters builds denser Tycho observation tables, whereas seeking Kepler's ellipse maps two hundred seventy measured grammars onto known low-entropy machine instructions without re-deriving loops statistically.\n2) Once surface language-to-machine semantics close, five non-linguistic fabric problems remain genuinely open: parallel scheduling, shared-memory hazard freedom, cache-hierarchy dataflow, nanosecond clock synchronization, and novel algorithm topologies.\n3) The six-gear cascade keeps G0 through G2 leak-free, restricts G3 FormJEPA strictly to zero-authority search steering with zero of ninety-six false admissions, and tests real-workload break-even M-star.\n\nEnergy (Board Shunt & Break-Even Ledger): Signed Provenance · Self-Checked (RFU-F1..RFU-F5). Separates Thor INA3221 9.17 nJ G0 lookup vs 0.357 J cold pass (measured_j), QCM6490 31.74x KV decode (reported_j), and M* break-even math.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #physics #thermodynamics #ai #computerscience · Source sheet: https://research.openie.dev/sourcesheets/residual-fabric-utilization/",
+          "privacy_level": "PUBLIC_TO_EVERYONE",
+          "disable_duet": false,
+          "disable_comment": false,
+          "disable_stitch": false,
+          "video_cover_timestamp_ms": 1500
+        },
+        "source_info": {
+          "source": "PULL_FROM_URL",
+          "video_url": "https://research.openie.dev/media/tv/tiktok/residual-fabric-utilization-tiktok.mp4"
+        }
+      },
+      "source_sheet_url": "/sourcesheets/residual-fabric-utilization/"
     },
     {
       "id": "liquid-silicon",

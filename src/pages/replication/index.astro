@@ -147,18 +147,22 @@ bash kits/scholar-jouledb-price-per-distinction/run_all.sh`,
   },
   {
     id: 'liquid-silicon',
-    name: 'Kit #11 · Liquid Silicon Virtual Foundry, Mill Cores & 4-Vendor GPU Quorum',
+    name: 'Kit #11 · Phase-6 Liquid Silicon: 7 Substrates, Gate-Level Verilog-2005 PE & Qwen3-8B KV Teleportation',
     substrate: 'all',
-    evidence: 'measured_j · reported_j · unmetered · BLAKE3 75c803d6…',
+    evidence: 'measured_j · reported_j · unmetered · 18 Ed25519 Bundles',
     repo: 'https://github.com/openIE-dev/openie-research-experiments',
     paper: '/papers/liquid-silicon/',
     sheet: '/sourcesheets/liquid-silicon/',
-    bridge: '/liquid-silicon/',
+    bridge: '/liquid-silicon/#phase6-workbench',
+    tutorial: '/tutorials/?lab=lab-15-liquid-silicon-rtl-kv',
+    tutorialLabel: 'Interactive Lab #15 →',
     plainSummary:
-      'Reproduces the 4-demo Liquid Silicon suite across CPU, Metal/Vulkan GPUs, and bare-metal seL4 Microkit 2.1.0 / Arm Cortex-M55: 27.32 µs persistent 5-paradigm megakernel (114.74× faster on M3 Ultra AMU reported_j; 77.80× faster & 76.2× lower Jetson Thor TI INA238 measured_j), 3.45–4.61 µs K=4 WorldCommit causal speculation (5,696 B zero-scrubbed on revoke), 1.08–2.80 µs IS-Hyperion-X1 virtual die tape-out across 33,600 triplets, and 4-vendor batch=64 fused GPU WGSL bit-identity (Apple Metal, AMD RADV, NVIDIA Blackwell Vulkan, Qualcomm Turnip Adreno 643 → BLAKE3: 75c803d6c118a46ff6983589f1f896850f2a969da32ec10fe57000095b272639; seL4 + Mill Core → c8a89b2d3cca8f9a8443b04e804b43c0ec0637c05a4945791f7f5864a0252966).',
+      'Reproduces Phase-6 Liquid Silicon across all 7 bit-exact physical & formal substrates (Apple M3 Ultra, AMD Zen 5, NVIDIA Jetson Thor, Qualcomm QCM6490, bare-metal seL4 Microkit 2.1.0 / Cortex-M55, portable wasm32-wasip1, and 15,833 B multiplier-free Verilog-2005 liquid_silicon_pe synthesized via Yosys into 81,431 CMOS logic cells with 512/512 Icarus Verilog lanes bit-exact → b46fa3c1…85d1), disaggregated Qwen3-8B-Q4_K_M KV teleportation (WLIQKV01, 133,473 B: M3 Ultra → QCM6490 at 22.4 mJ qcom_pmic reported_j = 31.74× lower Decode Joules vs. Zen 5 710.8 mJ, 100% bit-exact KV BLAKE3 3e59fcdab5a466a8…), online Titans rank-R integer LoRA over read-only seL4 extents, and 10 choice-free Lean 4.36.0 theorems.',
     cmd: `git clone https://github.com/openIE-dev/openie-research-experiments.git
 cd openie-research-experiments
-./kits/liquid-silicon/run_kit.sh`,
+./kits/liquid-silicon/run_kit.sh
+waios liquid-rtl-tapeout --dim 16 --vectors 32 --out results/liquid_rtl_yosys_tapeout.json
+waios liquid-disagg-prefill --bind 0.0.0.0:17491 --gguf ./models/Qwen3-8B-Q4_K_M.gguf --out results/disagg.json`,
   },
   {
     id: 'post-posix-sls',
@@ -169,6 +173,8 @@ cd openie-research-experiments
     paper: '/papers/post-posix-single-level-store/',
     sheet: '/sourcesheets/post-posix-single-level-store/',
     bridge: '/liquid-silicon/#temporal-switcher',
+    tutorial: '/tutorials/?lab=lab-16-post-posix-kulisch-sel4',
+    tutorialLabel: 'Interactive Lab #16 →',
     plainSummary:
       'Verifies WAIOS-SLS-ZC1 ZeroCopyBlock64View::bind cold operator attachment (2.92 ns M3 Ultra = 31,532×, 3.58 ns Zen 5 = 23,852×, 5.07 ns Jetson Thor = 22,029× vs. 85.34–111.73 µs POSIX file deserialization; 0 weight heap bytes; BLAKE3: b46ddf6f…4cef98) alongside the 128-intent CinderReserveBank cascade (17.09× lower Jetson Thor TI INA238 measured_j at 0.554 J vs. 9.466 J; 15.47× lower M3 Ultra XNU AMU reported_j; 8.90× lower Zen 5 Linux RAPL reported_j; +0 Ring-0 kernel lines).',
     cmd: `git clone https://github.com/openIE-dev/openie-research-experiments.git
@@ -184,6 +190,8 @@ cd openie-research-experiments
     paper: '/papers/numeric-regime-reconciliation/',
     sheet: '/sourcesheets/numeric-regime-reconciliation/',
     bridge: '/hardware-constellation/#numeric-crossover',
+    tutorial: '/tutorials/?lab=lab-16-post-posix-kulisch-sel4',
+    tutorialLabel: 'Interactive Lab #16 →',
     plainSummary:
       'Runs the physical cache-residency and batch-size crossover (Block64 LUT6 wins 1.22× faster & 1.18× lower Jetson Thor INA238 measured_j on Batch=1 1 MB L2 spill, while vertically vectorized PinnedPairwiseF32 wins 1.66×–4.75× faster & 1.64×–4.65× lower measured_j / reported_j when cache-hot or at Batch=64), checks 0-ULP cross-ISA f32/f64 reproducibility (BLAKE3: 1407af321ff786afd4562df441d7feed151ec516c8ac9f2984591ad739d47a93), and verifies ExactF64Superaccumulator [u64; 68] (4,352-bit) recovering +2.8709267e-21 J across all permutations where naive f64 hallucinates −1.0 J.',
     cmd: `git clone https://github.com/openIE-dev/openie-research-experiments.git
@@ -192,18 +200,20 @@ cd openie-research-experiments
   },
   {
     id: 'sel4-hil-h62',
-    name: 'Kit #14 · 37-PD seL4 + QCM6490 6-Engine + Alif Dual-Ethos-U55 HIL Consensus (H62)',
+    name: 'Kit #14 · 39-PD GC-Minimized seL4 + QnnContext .bin + Alif Bidirectional PTP Servo (Horizon H63)',
     substrate: 'all',
-    evidence: 'measured_j · reported_j · unmetered · I1 = 128 µJ',
+    evidence: 'measured_j · reported_j · unmetered · H63 @ 10060fb · I1 = 128 µJ',
     repo: 'https://github.com/openIE-dev/openie-research-experiments',
     paper: '/papers/sel4-heterogeneous-hil-consensus/',
     sheet: '/sourcesheets/sel4-heterogeneous-hil-consensus/',
     bridge: '/hardware-constellation/#sel4-hil',
+    tutorial: '/tutorials/?lab=lab-16-post-posix-kulisch-sel4',
+    tutorialLabel: 'Interactive Lab #16 →',
     plainSummary:
-      'Replays and audits Horizon H62 hardware-in-the-loop consensus across Qualcomm QCM6490 (Adreno 643 SPIR-V OpSUDotAccSat 131.2 µs + Hexagon v68 HVX 59 µs + persistent QNN v2.42 .dlc → Epoch-3 0-hop X25519 + Ascon PD #29), Alif DK-E7 (Tri-Epoch OSPI0 AES-128 + concurrent Ethos-U55-256 || U55-128 7-stage Vela 39.49 µs + IEEE 1588 PTP J28 Layer-2 PD #30), and 12/12 cold power-loss reboots of the 37-PD + 3-VM seL4 Microkit 2.1.0 hypervisor (336/336 rounds, 22 zero-RW passive gates, 128 µJ = 112 + 11 + 1 + 4 µJ conserved).',
+      'Replays and audits Horizon H63 (@ 10060fb) hardware-in-the-loop consensus across Qualcomm QCM6490 (zero-compile 13,120 B QnnContext .bin in 466–506 µs = 2.47×–2.69× faster than .dlc + direct signed SPIR-V 1.6 OpSDotAccSat 4454 + Hexagon v68 HVX 69 µs + WAIOSWG4 0-hop 6-capsule unfragmented tunnel → PD #31), Alif DK-E7 (Quad-Epoch OSPI0 AES-128 + 8-stage Vela 26 ops / 12,544 MACs + Bidirectional IEEE 1588-2008 PTP Servo −24,960 ns → 40 ns = 624× convergence → PD #32), 12-way JOUARENA Slot O exact Q12/Q24 closure (q24_raw_dist_o = 0), and 12/12 cold-reboot runs (696/696 rounds) of the 3.70 MiB (1,210 CapDL objs, 4.25× smaller) 39-PD + 3-VM seL4 Microkit 2.1.0 hypervisor.',
     cmd: `git clone https://github.com/openIE-dev/openie-research-experiments.git
 cd openie-research-experiments
-./kits/sel4-hil-h62/run_kit.sh`,
+./kits/sel4-hil-h62/run_kit.sh --horizon h63`,
   },
   {
     id: 'isa-invariance-11',
@@ -224,16 +234,51 @@ cd openie-research-experiments
     id: 'rust-lean-six-kernel',
     name: 'Kit #16 · Charon + Aeneas #![no_std] Rust MIR Extraction & 6-Kernel Lean 4.36 Replay',
     substrate: 'lean',
-    evidence: 'unmetered · [T] · 6 Kernels · 0 sorry',
+    evidence: 'unmetered · [T] · 6 Kernels · 148 Theorems · 0 sorry',
     repo: 'https://github.com/openIE-dev/openie-research-experiments',
     paper: '/papers/rust-to-lean-six-kernel-extraction/',
     sheet: '/sourcesheets/rust-to-lean-six-kernel-extraction/',
     bridge: '/hardware-constellation/#proof-replay',
     plainSummary:
-      'Extracts 7/7 core #![no_std] Rust functions via Inria Charon + Aeneas with 0 external opaque axioms (WaiosRingsVerify_Spec.lean Result.ok total-correctness and panic-freedom refinement specs) and replays 103 choice-free Quad-Stack / 144 H62 Lean 4.36.0 theorems plus constructive boundary counterexamples (2^24 + 1 = 16,777,217 RNE rounding, 9-tap DSP48E2 −145,161 lane crosstalk, and ±1,890,071,541 RRNS d_H = 2) across 6 independent proof checkers (Lean 4.36 paranoid, lean4lean, nanoda, con-leche, con-ron, and default).',
+      'Extracts 7/7 core #![no_std] Rust functions via Inria Charon + Aeneas with 0 external opaque axioms (WaiosRingsVerify_Spec.lean Result.ok total-correctness and panic-freedom refinement specs) and replays 107 choice-free Quad-Stack / 148 H63 Lean 4.36.0 theorems plus constructive boundary counterexamples (2^24 + 1 = 16,777,217 RNE rounding, 9-tap DSP48E2 −145,161 lane crosstalk, and ±1,890,071,541 RRNS d_H = 2) across 6 independent proof checkers (Lean 4.36 paranoid, lean4lean, nanoda, con-leche, con-ron, and default).',
     cmd: `git clone https://github.com/openIE-dev/openie-research-experiments.git
 cd openie-research-experiments
 ./kits/rust-lean-six-kernel/run_kit.sh`,
+  },
+  {
+    id: 'ucb-n64-lux-gate',
+    name: 'Kit #17 · Universal Coding Basis N64 v0.9.0 512/512 Mutant Crucible & Lux ~309 µs Design Gate',
+    substrate: 'cpu',
+    evidence: 'measured_j · reported_j · est_j · cleanroom-receipt/1',
+    repo: 'https://github.com/openIE-dev/universal-coding-basis',
+    paper: '/papers/universal-coding-basis/',
+    sheet: '/sourcesheets/universal-coding-basis/',
+    bridge: '/automation-pipelines/',
+    tutorial: '/tutorials/?lab=lab-17-n64-basis-lux-gate',
+    tutorialLabel: 'Interactive Lab #17 →',
+    plainSummary:
+      'Runs the 12-crate pure-Rust N64 v0.9.0 Minimum Basis Nucleus (8×8 u64 footprint across 24 spanning molecules = 0xffffffffffffffff): verifies 512/512 (100.0%) Spec ⊥ Impl EARS semantic mutant kills (64/64 vacuous smoke specs refused), 384 → 64 6-language polyglot collapse (0/640 De Bruijn rename drift), ucb-sweep 20-workspace multi-file SWE-sweep (100% precision/recall, 12/12 CoW auto-repaired at 0 LLM tokens), ucb-omni 4-ISA + Wasm32 byte-exact lowering (320/320 executions + 100/100 RCE-Compile corner vectors), cleanroom-receipt/1 rail-shunt alignment, and the 5-crate Lux deterministic UI gate (~309 µs/screen, 0 LLM calls, 0/50 false blocks, 94.3% deterministic auto-fix across DTCG/Figma/Penpot/DESIGN.md/A2UI 1.0).',
+    cmd: `git clone https://github.com/openIE-dev/universal-coding-basis.git
+cd universal-coding-basis
+cargo test --workspace --release
+cargo run -p ucb-cli -- verify`,
+  },
+  {
+    id: 'residual-fabric-tco-falsifier',
+    name: 'Kit #18 · Kepler Corpus-Invariance, Real-Workload G0/G1 Coverage & Fabric-Schedule Falsifier Suite',
+    substrate: 'all',
+    evidence: 'measured_j · reported_j · est_j · SAP-F9 & SAP-F10',
+    repo: 'https://github.com/openIE-dev/openie-research-experiments',
+    paper: '/papers/residual-fabric-utilization/',
+    sheet: '/sourcesheets/software-automation-pipelines/',
+    bridge: '/automation-pipelines/#tco-break-even',
+    tutorial: '/tutorials/?lab=lab-17-n64-basis-lux-gate',
+    tutorialLabel: 'Interactive Lab #17 →',
+    plainSummary:
+      'Tests the three structural falsifiers separating canonical functional forms from corpus-table scaling: (1) Kepler Corpus-Invariance—verifies that once a canonical Form covers a domain, scaling external training-corpus slices produces zero change in verified solution quality or lookup joules; (2) Real-Workload G0/G1 Coverage—audits post-structuring task streams against the 60%–80% G0/G1 zero-escalation threshold and computes exact maintenance break-even M* (Accounted ⊥ Modeled); and (3) Fabric-Utilization Schedule Crystallization (R1–R5)—evaluates G3 FormJEPA schedule proposals gated by deterministic replay, race-freedom, and physical shunt measured_j.',
+    cmd: `git clone https://github.com/openIE-dev/openie-research-experiments.git
+cd openie-research-experiments
+./kits/residual-fabric-tco-falsifier/run_kit.sh`,
   },
 ];
 
@@ -242,8 +287,8 @@ const ISSUE_URL =
 ---
 
 <Layout
-  title="Independent External Replication & Falsification Portal"
-  description="Run Open Interface Engineering's 16 standalone Apache-2.0 replication kits in one command on any laptop, Linux server, NVIDIA Jetson, Qualcomm QCM6490, Alif DK-E7, or AMD Kria KV260—and submit an independent replication or falsification receipt."
+  title="Independent External Replication & Falsification Portal (18 Kits)"
+  description="Run Open Interface Engineering's 18 standalone Apache-2.0 replication kits in one command on any laptop, Linux server, NVIDIA Jetson, Qualcomm QCM6490, Alif DK-E7, or AMD Kria KV260—and submit an independent replication or falsification receipt."
 >
   <section class="page-aurora max-w-6xl mx-auto px-6 md:px-12 pt-20 pb-28 md:pt-28 md:pb-36">
     <!-- Top Epistemic Badge Strip -->
@@ -273,7 +318,7 @@ const ISSUE_URL =
         💡 In Plain Words — How Graduation from &ldquo;Self-Checked&rdquo; Works
       </div>
       <p class="font-body text-sm md:text-base text-brand-light leading-[1.8] mb-8">
-        Think of a bakery printing its exact recipe, ingredient weights, and oven thermometer log on the box: we sign what came out of our own kitchen (<strong class="text-brand-white">Self-Checked</strong>), <strong class="text-brand-cyan">and</strong> we publish all 16 recipe kits openly, <strong class="text-brand-amber">but</strong> a dish only earns an <strong class="text-emerald-300">Externally Replicated</strong> badge after an unaffiliated kitchen bakes it independently and reports what happened—including if a step fails.
+        Think of a bakery printing its exact recipe, ingredient weights, and oven thermometer log on the box: we sign what came out of our own kitchen (<strong class="text-brand-white">Self-Checked</strong>), <strong class="text-brand-cyan">and</strong> we publish all 18 recipe kits openly, <strong class="text-brand-amber">but</strong> a dish only earns an <strong class="text-emerald-300">Externally Replicated</strong> badge after an unaffiliated kitchen bakes it independently and reports what happened—including if a step fails.
       </p>
 
       <div class="grid md:grid-cols-3 gap-8">
@@ -339,10 +384,10 @@ const ISSUE_URL =
           🧭 Standards Bridge →
         </a>
         <a
-          href="/tutorials/?lab=lab-14-standards-spec-barrier"
+          href="/tutorials/?lab=lab-15-liquid-silicon-rtl-kv"
           class="gw-hide-in-plain min-h-[44px] inline-flex items-center gap-2 px-4 py-3 rounded-full border border-emerald-400/45 text-emerald-300 font-mono text-xs no-underline hover:bg-emerald-500/10 transition-colors"
         >
-          🎓 Try Lab #14 →
+          🎓 Try Labs #14–#17 →
         </a>
         <a
           href="https://blog.openie.dev/verification/"
@@ -355,12 +400,12 @@ const ISSUE_URL =
       </div>
     </div>
 
-    <!-- Interactive Substrate Filter + 16 Standalone Apache-2.0 Kits -->
+    <!-- Interactive Substrate Filter + 18 Standalone Apache-2.0 Kits -->
     <div class="mt-20 md:mt-28">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
         <div>
           <p class="font-mono text-[10.5px] uppercase tracking-[0.16em] text-brand-cyan font-semibold mb-2">
-            16 Standalone Apache-2.0 Replication Harnesses
+            18 Standalone Apache-2.0 Replication Harnesses
           </p>
           <h2 class="font-display text-2xl sm:text-4xl font-bold text-brand-white m-0">
             Pick the Hardware Sitting on Your Desk
@@ -369,7 +414,7 @@ const ISSUE_URL =
 
         <div class="flex flex-wrap gap-2" role="group" aria-label="Filter replication kits by hardware">
           <button type="button" data-rep-filter="all" aria-pressed="true" class="rep-filter-btn min-h-[44px] px-3.5 py-2 rounded-full font-mono text-xs border border-brand-amber bg-brand-amber text-[#090b10] font-bold cursor-pointer">
-            All 16 Kits
+            All 18 Kits
           </button>
           <button type="button" data-rep-filter="cpu" aria-pressed="false" class="rep-filter-btn min-h-[44px] px-3.5 py-2 rounded-full font-mono text-xs border border-brand-border text-brand-slate hover:text-brand-white cursor-pointer">
             Laptop / CPU Only
@@ -437,7 +482,7 @@ const ISSUE_URL =
                 <>
                   <span class="text-brand-gray">·</span>
                   <a href={kit.tutorial} class="text-emerald-300 no-underline hover:underline">
-                    Interactive Lab #14 →
+                    {kit.tutorialLabel || 'Interactive Lab #14 →'}
                   </a>
                 </>
               )}

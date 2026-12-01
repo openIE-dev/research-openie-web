@@ -1,0 +1,67 @@
+WEBVTT
+Kind: captions
+Language: en
+
+1
+00:00:01.830 --> 00:00:32.880
+<v Cecily>Welcome back to OpenIE Research Radio! Today for Episode twenty-four, Marcus, Devon, and Claire join me to connect four interlocking milestones in Wave ten: Study forty's Kepler-versus-Tycho blueprint and Residual Fabric Utilization map, Study thirty-nine's sixty-four-element N64 Minimum Basis Nucleus and three-hundred-nine-microsecond Lux UI gate, Phase-six gate-level Liquid Silicon with cross-vendor KV teleportation, and Horizon H63's forty-nanosecond hardware clock servo!
+
+2
+00:00:33.070 --> 00:00:49.322
+<v Marcus>Start right on that methodological fault line in Study forty, Cecily! Dominant labs keep betting that a bigger model and a bigger code corpus will eventually solve software automation. Why do we say we are not building a bigger Tycho table—we are looking for the ellipse?
+
+3
+00:00:49.592 --> 00:01:42.561
+<v Claire>Because Tycho Brahe and Johannes Kepler represent two fundamentally different scientific methods, Marcus! Tycho built ever-denser tables of planetary observations with sharper instruments, yet remained inside heuristic table interpolation. Kepler found one compact functional relationship—the ellipse—after which extra data points only refine parameters rather than re-teaching the curve! A larger language model is Tycho with sharper instruments: every token interpolates inside its training distribution. And crucially, Study forty exposes a category error: the industry named 'AI coding' after the autoregressive token-loop interface, forgetting that every programming language is just a contingent historical door into a fully known, bounded, low-entropy instruction-set machine—x86-sixty-four, ARM64, RISC-V, and WebAssembly!
+
+4
+00:01:42.831 --> 00:02:24.127
+<v Devon>Exactly! Re-deriving what a for-loop or capability check means from statistical co-occurrence on every single edit is a category error once the destination machine is human-engineered and enumerated! That is what Study thirty-nine's N64 Minimum Basis Nucleus builds in ucb-form version zero point nine: eight orthogonal eight-element strata—V zero through V seven, C zero through C seven, S, R, T, E, M, and G zero through G seven—packed into one unsigned sixty-four-bit bitmask plus a ten-thousand-two-hundred-forty-bit Amorphic hologram, spanned sixty-four out of sixty-four by twenty-four canonical software molecules across forty-eight languages with two hundred forty out of two hundred forty bit-exact omni runs!
+
+5
+00:02:24.317 --> 00:02:35.482
+<v Marcus>And you tested N64 against self-confirming tests AND unprompted multi-file bugs! Walk me through the Spec-independent-from-Impl crucible and SWE-sweep numbers.
+
+6
+00:02:35.752 --> 00:03:16.092
+<v Claire>Our EARS specification compiler is context-isolated from the implementation syntax tree, yet kills five hundred twelve out of five hundred twelve semantic mutants—one hundred point zero percent! Across twenty multi-file workspaces with zero bug hints, SWE-sweep hits one hundred percent precision and recall and applies twelve out of twelve copy-on-write repairs at zero model tokens versus roughly four point seven percent for raw token baselines—while an indexed G zero lookup on Jetson Thor's TI INA3221 rail draws just nine point one seven nanojoules net versus zero point three five seven joules for a cold RepoFormJepa pass!
+
+7
+00:03:16.362 --> 00:03:25.787
+<v Cecily>And Study thirty-nine closes the exact same loop on the visual interface side with Lux! Devon, how fast does lux-gate check AI-generated screens?
+
+8
+00:03:26.057 --> 00:03:54.272
+<v Devon>Roughly three hundred nine microseconds per screen with zero model calls! Five pure-Rust crates passing all one hundred eighty-five tests check UI output from Claude Design, Stitch, v0, Cursor, and Figma Make against W3C DTCG tokens, Figma, Penpot, DESIGN dot M D, and Google A2UI one point zero—recording zero out of fifty false blocks on clean screens, catching fifty out of fifty defective screens, and deterministically auto-fixing ninety-four point three percent of violations!
+
+9
+00:03:54.462 --> 00:04:10.008
+<v Marcus>Now hold us to strict scientific candor! Does Study forty claim we have already found the ellipse for all of software? And if language-to-machine lowering closes, where do G3 FormJEPA and G4 frontier search actually earn their energy cost?
+
+10
+00:04:10.278 --> 00:05:07.559
+<v Claire>No—Study forty states explicitly that we do NOT claim the ellipse is already found for all software, and refuses to invent metrics on the eleven thousand two hundred sixty-two unmeasured languages beyond our two hundred seventy measured grammars and eight hundred fifty-five GitHub Linguist closure! Once construct-to-ISA semantics close, five non-linguistic Residual Fabric Utilization axes—R1 through R5—remain genuinely open: R1 parallel and systolic scheduling, R2 shared-memory concurrency and capability hazard freedom, R3 cache-coherence and memory-hierarchy dataflow, R4 clock and time-domain synchronization, and R5 unenumerated algorithm topologies! In our six-gear cascade, G0 through G2 stay boring and leak-free, while G3 FormJEPA acts strictly as a search steer—never a judge, with zero out of ninety-six false admissions—proposing novel fabric arrangements that deterministic gates verify and crystallize permanently into G0!
+
+11
+00:05:07.829 --> 00:05:20.548
+<v Cecily>And look how Phase-six Liquid Silicon and Horizon H63 deliver live physical hardware receipts right on axes R1, R2, R3, and R4! Devon, take Phase-six Liquid Silicon first!
+
+12
+00:05:20.818 --> 00:06:22.854
+<v Devon>Phase six expands Liquid Silicon to seven bit-exact substrates backed by eighteen Ed25519-signed receipt bundles and ten Liquid Silicon theorems! On R1 hardware synthesis, our multiplier-free Verilog-2005 liquid-silicon-P E—five-cycle latency, initiation interval one—matches all five hundred twelve lanes cycle-accurately in Icarus Verilog to digest b46fa3c1 and synthesizes via Yosys into eighty-one thousand four hundred thirty-one CMOS cells and two thousand eleven flip-flops! And on R3 memory-hierarchy dataflow, Apple M3 Ultra prefills Qwen3-8B and teleports a one hundred thirty-three thousand four hundred seventy-three byte WLIQKV01 integer KV capsule to AMD Zen five at five thousand nine hundred ten tokens per second, and to mobile Qualcomm QCM6490 at one thousand four hundred two tokens per second—cutting decode joules thirty-one point seven four times at twenty-two point four millijoules on the Qualcomm PMIC counter with bit-exact BLAKE3 3e59fcda, alongside online Titans integer LoRA plasticity!
+
+13
+00:06:23.124 --> 00:07:36.968
+<v Claire>And Horizon H63 at commit 10060fb nails R2 capability hazard freedom and R4 nanosecond clock synchronization! Dead-symbol garbage collection shrank our thirty-nine-PD, three-VM seL4 Microkit image four point two five times to three point seven zero megabytes across one thousand two hundred ten CapDL objects and twenty-four passive MCS gates with rwMapCount equal to zero! On QCM6490, zero-compile offline QnnContext binary caching runs two point four seven to two point six nine times faster in four hundred sixty-six to five hundred six microseconds. And on live Alif Ensemble E7 silicon running quad-epoch AES-128 XIP across twenty-six dual-Ethos-U55 Vela operators, bidirectional Synopsys DWMAC IEEE 1588 TX-plus-RX servoing cuts clock offset six hundred twenty-four times from minus twenty-four thousand nine hundred sixty nanoseconds down to forty nanoseconds, while Slot O closes exact Q12 and Q24 distance to zero across six hundred ninety-six of six hundred ninety-six rounds and one hundred forty-eight Lean four point three six theorems!
+
+14
+00:07:37.158 --> 00:07:49.279
+<v Marcus>Tie it back to the commercial reality check before we close, Devon: frontier tokens are heavily subsidized right now, so when does building and maintaining a canonical substrate actually win on total cost of ownership?
+
+15
+00:07:49.549 --> 00:08:17.776
+<v Devon>Software maintenance is sixty to eighty percent of lifecycle cost! Token loops make the second through the hundredth edit start from scratch, paying perpetual rent. Under falsifiers RFU-F1 through RFU-F5, once one-time structuring resolves sixty to eighty percent of real-repository maintenance tasks at G0 and G1—turning solved modules into nine-nanojoule lookups—workloads cross break-even horizon M-star with full hardware-agnostic sovereignty across air-gapped, browser, and edge robots!
+
+16
+00:08:18.046 --> 00:08:40.693
+<v Cecily>Forty research studies, two hundred plain-language films, forty Ed25519-signed G0-to-G12 source sheets, and twenty-four WAI1 Research Radio broadcasts! Explore Studies thirty-nine and forty at research.openie.dev, audit every claim on /sourcesheets/, and download this episode's WAI1 container right from the Studio Deck!

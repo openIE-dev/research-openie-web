@@ -4,7 +4,7 @@
   "generated_at": "2026-12-01T16:45:00Z",
   "study_slug": "liquid-silicon",
   "title": "From Virtual Silicon to Liquid Silicon: Confluent Morphisms, Live Mill-Core Solidification, and Future-Present Causal Speculation",
-  "short_title": "Liquid Silicon: 4-Vendor GPU & Mill-Core",
+  "short_title": "Liquid Silicon: 7 Substrates, CMOS & KV Teleport",
   "category": "Hardware, Silicon & OS",
   "paper_url": "https://research.openie.dev/papers/liquid-silicon/",
   "paper_path": "/papers/liquid-silicon/",
@@ -124,7 +124,7 @@
     "orthogonality_invariant": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered",
     "study_primary_evidence_class": "measured_j",
     "study_energy_tier_label": "Board Shunt & 4-Vendor GPU",
-    "study_energy_disclosure": "Signed Provenance · Self-Checked (BLAKE3 75c803d6...). Jetson Thor TI INA238 DC shunt (measured_j) stays strictly orthogonal to M3 Ultra AMU, Zen 5 RAPL, and QCM6490 PMIC (reported_j).",
+    "study_energy_disclosure": "Signed Provenance · Self-Checked (Phase 6 · 7 substrates, 18 signed receipts, 10 Lean theorems). Separates Thor TI INA238 DC shunt (measured_j), M3 Ultra AMU / Zen 5 RAPL / QCM6490 22.4 mJ PMIC KV decode (reported_j), Yosys 81,431 CMOS cells, and Cinder est_j.",
     "media_local_pipeline_j_per_min": 794.21,
     "media_local_pipeline_kv260_net_j_per_min": 213.67,
     "media_lowbw_15s_mp4_thor_ina3221_j_per_min": 109.41,
@@ -164,7 +164,7 @@
     },
     {
       "claim_id": "LIQUID_SILICON_METRIC",
-      "statement": "Headline outcome: 46.29× 4-Vendor GPU Butterfly · 53.0× Mill-Core · 42.1× Thor INA238 Cut (Signed Provenance · Self-Checked (BLAKE3 75c803d6...). Jetson Thor TI INA238 DC shunt (measured_j) stays strictly orthogonal to M3 Ultra AMU, Zen 5 RAPL, and QCM6490 PMIC (reported_j).)",
+      "statement": "Headline outcome: 46.29× 4-Vendor GPU · 81,431 CMOS Cells · 31.74× KV Decode Cut · 42.1× Thor Shunt (Signed Provenance · Self-Checked (Phase 6 · 7 substrates, 18 signed receipts, 10 Lean theorems). Separates Thor TI INA238 DC shunt (measured_j), M3 Ultra AMU / Zen 5 RAPL / QCM6490 22.4 mJ PMIC KV decode (reported_j), Yosys 81,431 CMOS cells, and Cinder est_j.)",
       "paper_section": "1. Temporal Diagnosis — Why Chip Imitation Over Legacy Operating Pipes Fails",
       "figure_or_table": "3D Studio Cutaway (10_liquid_silicon_4vendor_butterfly) & Data Receipts",
       "evidence_class": "measured_j",
@@ -662,8 +662,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "bbbc6518cfcace5e1d76ac3e3400f6dffd5c6d1fa748e5fe25c3279b6a799899",
-    "ed25519_signature": "76014d8061a8b90e55bc9e49d858ef0850b8892db8cc3f754bbbdd9cf0f32e18ff0c7d0d2b08e627b20f40b85cc732de0e97425c27c85fd54012755363902602",
+    "blake3_hex": "f26cb56f6ef6b2b7958283a51e60dffd10b9ff77ee12ef1c70a8595eaddc4dc2",
+    "ed25519_signature": "4c149b0bf43252c00ccbadd80562ed676dc0fe7bf23557bab928ca4cc6a08198e1eec1cb4d67e569c56d660a9d9bb2c02852e49fdb583cfd75d3d585117b4204",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

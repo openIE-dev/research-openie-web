@@ -276,46 +276,67 @@ elif id_ == "lut-adapt":
         "Physical Texas Instruments INA3221 (VDD_CPU_SOC_MSS) and INA238 (VIN) DC shunt joules (measured_j, board_metered = true on NVIDIA Jetson AGX Thor across Claims LA-24..LA-104, including MoL-LTCB-CM7 175.07 MB < 180 MB on 1.00 GB enwik9 and Window 31 231.490x savings at commit f40d642) are kept strictly separate from five-host RAPL, IOReport, proc_pid_rusage, NVML, browser 15.78 KB 26-export WASM, and live Nordic nRF52832 64 KB SRAM and Alif Ensemble E3 Cortex-M55 DWT cycle counters (reported_j, board_metered = false), license-free openXC7 320.62 MHz, 142.55 MHz, and 133.03 MHz post-PAR .bit timing on XC7A200T (Claims LA-34..LA-104, board_metered = false), and all FPGA RTL synthesis and VCD/electro-thermal calculations (measured_j = None, board_metered = false across all xck26 UltraScale+ and XC7A200T Artix-7 M.2 rows; est_j / est_mW / est_C). Formal claims (194 theorems across 26 LutAdapt modules and 1,558 theorems across four OpenIE repositories, zero sorry, zero opaque, zero ofReduceBool) are accepted inside Linux bubblewrap across all 6/6 independent kernels of lake check --paranoid (Lean 4.36.0). No fabricated citations.\n"
         "</div>\n"
     )
+elif id_ == "universal-coding-basis":
+    measure = (
+        '<div class="measurement">\n'
+        "<strong>Measurement.</strong> Research paper, open topic, not a journal final.\n"
+        "Reports reproducible deterministic counts, SHA-256/BLAKE3 manifest seals, and wall-clock timings from openIE-dev/universal-coding-basis v0.9.0 (@ b51b8df: 64-element 8x8 Minimum Basis Nucleus, 24 canonical molecules spanning 0xffffffffffffffff, 512/512 Spec != Impl semantic AST mutant kills, 20-workspace SWE-sweep 100% precision/recall in 959 us with 12/12 CoW auto-repairs at 0 LLM tokens, 4-ISA ARM64/x86-64/RV64IM/Wasm32 320/320 executions across 48 unsiloed languages, OFPN 0 vs 12 Git diff3 conflicts, Kepler 4,096 B SECDED LUT6 MCU bank, and 512-seed VOPR + 384/384 Cedar Day-30 checks) and the 5-crate pure-Rust Lux Design Control Plane (185/185 tests, ~309 us/screen, 0 LLM calls, 0/50 false blocks, 50/50 defective screens caught, 94.3% deterministic auto-fix). Physical DC rail shunt anchors (9.17 nJ G0 vs 0.357 J cold RepoFormJepa on Jetson AGX Thor TI INA3221; 11,428 pJ Kria KV260 INA260 wca.commit.v1) are cited strictly from their hardware-shunt receipts and never mixed with reported_j or est_j (board_metered_export_run = false). No fabricated citations.\n"
+        "</div>\n"
+    )
+elif id_ == "software-automation-pipelines":
+    measure = (
+        '<div class="measurement">\n'
+        "<strong>Measurement.</strong> Research paper, open topic, not a journal final.\n"
+        "Synthesizes published software-engineering measurements alongside reproducible OpenIE receipts across openIE-dev/rce (@ 258cbb11), universal-coding-basis N64 v0.9.0 (@ b51b8df), Lux lux-gate (~309 us/screen, 94.3% auto-fix), Cleanroom 0.5.0, JouleDB v0.34.0 (4.20 s TPC-H SF=10, 108 MCP tools), Commons Scholar v83, lut-adapt v4.0 (@ ac0346b), JouleOS waiOS-H63 (@ 10060fb), and Replication Kits #1-#10. Physical DC rail shunt measured_j (Jetson AGX Thor TI INA3221/INA238 and AMD Kria KV260 INA260), host RAPL/IOReport reported_j, analytical est_j, and unmetered counts are strictly segregated and never summed across boundaries. No fabricated citations.\n"
+        "</div>\n"
+    )
+elif id_ == "residual-fabric-utilization":
+    measure = (
+        '<div class="measurement">\n'
+        "<strong>Measurement.</strong> Research paper, open topic, not a journal final.\n"
+        "Maps the non-linguistic residual frontier (scheduling, parallelization, shared-memory concurrency hazards, cache coherence, clock/time-domain interactions, and novel dataflow/algorithm architectures) onto the 6-Gear cascade once surface-language-to-ISA lowering is closed. Physical DC shunt measured_j, host reported_j, analytical est_j, and formal verification counts remain strictly orthogonal and are never summed across classes. No fabricated citations.\n"
+        "</div>\n"
+    )
 elif id_ == "liquid-silicon":
     measure = (
         '<div class="measurement">\n'
         "<strong>Measurement.</strong> Research paper, open topic, not a journal final.\n"
-        "Reports deterministic execution across four silicon vendors (Apple M5 Max Metal 4 + AMX, AMD Ryzen AI Max+ 395 RDNA 3.5 + AVX-512, NVIDIA Jetson AGX Thor SM 10.1a + Armv9.2, and Alif Ensemble DK-E7 dual Cortex-M55 + dual Ethos-U55) at openIE-dev/hardware-invariance (759 workspace tests, 256/256 bit-identical quorum outputs, 67x on-chip butterfly megakernel latency cut from 2.68 ms to 40.2 us, live 33,600-triplet mill-core solidification in 425-777 us, and K=4 future-present causal speculation under 0-byte seL4 CapDL revocation). Host and MCU counters are reported_j / DWT / PMCCNTR cycle telemetry and Cinder/Kulisch schedules are est_j; no external DC shunt rail is claimed for this paper (board_metered = false, measured_j = None). No fabricated citations.\n"
+        "Reports deterministic execution across seven bit-exact substrates at openIE-dev/hardware-invariance (Phase 6, 18 Ed25519-signed receipt bundles, 10 choice-free Lean 4.36.0 theorems): Apple M3 Ultra (Metal + XNU AMU reported_j), AMD Zen 5 (Radeon 8060S RADV Vulkan + Linux RAPL reported_j), NVIDIA Jetson AGX Thor (Blackwell Vulkan + TI INA238 measured_j), Qualcomm QCM6490 (Adreno 643 Turnip Vulkan + qcom_pmic measured_j), bare-metal seL4 Microkit 2.1.0 (aarch64-unknown-none + Cortex-M55 firmware), wasm32-wasip1, and a synthesized 15,833 B Verilog-2005 liquid_silicon_pe (512/512 Icarus Verilog lanes bit-exact, 81,431 Yosys CMOS cells), including disaggregated Qwen3-8B KV teleportation (31.74x lower QCM6490 Decode joules) and online Titans integer LoRA plasticity. Telemetry classes (measured_j, reported_j, est_j, unmetered) are never summed across boundaries. No fabricated citations.\n"
         "</div>\n"
     )
 elif id_ == "post-posix-single-level-store":
     measure = (
         '<div class="measurement">\n'
         "<strong>Measurement.</strong> Research paper, open topic, not a journal final.\n"
-        "Synthesizes published seL4/LionsOS, Single-Level Store (Multics, IBM i TIMI, Twizzler, Theseus), and capability security evidence alongside Horizon H62 artifacts across joule-os-sota, waios, and jouledb (37-PD + 3-VM seL4 Microkit hypervisor, 0 Ring-0 driver/TLS/JSON/Ed25519 LoC, 11-slot JOUARENA single-level store, O(1) JouCOW generation arena, prospective Cinder reserves, and 385 ns zero-copy typed views vs 420,000 ns JSON pipe rounds). Host counters are reported_j and slot budgets are est_j; no external DC rail meter was attached (board_metered = false, measured_j = None). No fabricated citations.\n"
+        "Synthesizes published seL4/LionsOS, Single-Level Store (Multics, IBM i TIMI, Twizzler, Theseus), and capability security evidence alongside Quad-Stack artifacts across joule-os-sota, waios, and jouledb (2.92-5.07 ns WAIOS-SLS-ZC1 zero-copy bind vs 85.34-111.73 us POSIX cold deserialize, 17.09x lower Jetson Thor TI INA238 measured_j vs per-call AIOS LLM scheduling, crash-atomic JOUARENA, prospective CinderReserveBank, +0 Ring-0 LoC added to 28,001-line JouleOS kernel, and 250/250 CALM convergence). Physical TI INA238 measured_j, host RAPL/AMU reported_j, and est_j remain strictly separate. No fabricated citations.\n"
         "</div>\n"
     )
 elif id_ == "numeric-regime-reconciliation":
     measure = (
         '<div class="measurement">\n'
         "<strong>Measurement.</strong> Research paper, open topic, not a journal final.\n"
-        "Documents the root-cause correction of the IBM Z s390x QEMU TCG FMA diagnosis (0-bit cross-ISA IEEE 754 parity once canonicalized), the 4-regime numeric discipline, the L1D/L2 cache-residency crossover between packed ternary LUTs and hardware FPUs (M = 4,096 x 4,096 speedup 2.75x vs small-M FPU advantage), 9 exact algebraic rings (including exact Q16.16 rational Attention-R8 across 14 fabrics), and 4,352-bit Kulisch superaccumulator energy ledgers across 4 repositories. Host counters are reported_j; no external DC shunt rail was attached for this paper (board_metered = false, measured_j = None). No fabricated citations.\n"
+        "Documents the root-cause correction of the IBM Z s390x QEMU 5.1.0 TCG vector-aliasing diagnosis (0-ULP cross-ISA IEEE-754 parity across 10/10 compliant targets), the Four-Regime Numeric Discipline, the L2-cache/batch crossover between 0.461 BPW Block64 LUT6 and pinned [f32; 8] SIMD FPU across Jetson Thor TI INA238 measured_j and M3 Ultra / Zen 5 reported_j, K_tile <= 512 exact systolic FP32 tiles, 4,352-bit Kulisch superaccumulator ledgers, and the 9-ring R0-R8 atlas across 14 fabric families. No fabricated citations.\n"
         "</div>\n"
     )
 elif id_ == "sel4-heterogeneous-hil-consensus":
     measure = (
         '<div class="measurement">\n'
         "<strong>Measurement.</strong> Research paper, open topic, not a journal final.\n"
-        "Reports live physical hardware-in-the-loop consensus under a 37-PD + 3-VM seL4 Microkit hypervisor (Horizon H62): 6-engine 0-bit lockstep on Qualcomm QCM6490 (Kryo 670 A55/A78, Hexagon v68 HVX WHVC, QNN v2.42 CPU/HTP 13,460 B .dlc, and Adreno 643 Vulkan OpSUDotAccSat), tri-epoch SE-RTSS AES-128 OSPI0 XIP on Alif Ensemble DK-E7 dual Ethos-U55-256/128 (0% CPU fallback, 15,795 HP / 6,561 HE cycles), Synopsys DWMAC IEEE 1588 PTP hardware TX timestamps (unidirectional monotonicity; full master-slave Delay_Req/Delay_Resp servo open), 336/336 cold power-loss rounds across 12 physical reboots, and 103 six-kernel Lean 4.36.0 theorems. The 128 uJ four-stack Kulisch ledger is an exact est_j slot budget and chip counters are reported_j / PMCCNTR / DWT; no external DC current shunt was attached to QCM6490 or DK-E7 (board_metered = false, measured_j = None). No fabricated citations.\n"
+        "Reports live physical hardware-in-the-loop consensus under a GC-minimized 39-PD + 3-VM (3.70 MiB, 1,210 CapDL objects, 24 zero-write passive gates) seL4 Microkit 2.1.0 hypervisor (Horizon waiOS-H63 @ 10060fb): 6-engine 0-bit lockstep on Qualcomm QCM6490 (zero-compile 13,120 B QnnContext .bin in 466-506 us = 2.47x-2.69x faster than .dlc, direct signed Adreno 643 SPIR-V OpSDotAccSat 4454, and 0-hop 6-capsule WAIOSWG4 < 1,472 B MTU), quad-epoch SE-RTSS OSPI0 AES-128 XIP + 8-stage Vela dual-Ethos-U55 (26 ops, 12,544 MACs, 0% CPU fallback) + bidirectional Synopsys DWMAC IEEE 1588-2008 PTP servo (-24,960 ns -> 40 ns, 624x convergence, resolving HIL-F5 on LAN) on Alif DK-E7, Slot O exact Q12/Q24 closure (q24_raw_dist_o = 0), 12/12 cold reboots (696/696 rounds), and 107 Quad-Stack / 148 total choice-free Lean 4.36.0 theorems. QCM6490 USB-C PMIC measured_j, host reported_j, and exact I1 = 128 uJ est_j slot ledgers remain strictly orthogonal. No fabricated citations.\n"
         "</div>\n"
     )
 elif id_ == "isa-agnostic-computing":
     measure = (
         '<div class="measurement">\n'
         "<strong>Measurement.</strong> Research paper, open topic, not a journal final.\n"
-        "Verifies 0-bit cryptographic output invariance across 11 CPU ISAs (x86_64, aarch64, armv7, thumbv7em, thumbv8m.main, riscv64gc, riscv32imac, loongarch64, powerpc64, s390x, and mips64 across 32/64-bit and little/big-endian targets) and 14 heterogeneous compute fabrics at openIE-dev/hardware-invariance (759 tests, 0 unsafe byte-order punning). Native silicon runs (M5 Max, Zen 5, Thor, QCM6490, DK-E7) and QEMU user/system cross-ISA verification runs report cycle/host counters (reported_j) only; no external DC shunt meter was attached (board_metered = false, measured_j = None). No fabricated citations.\n"
+        "Verifies 0-bit cryptographic output invariance (BLAKE3 + SHA-256 Merkle root 840d67d0...52d18956d) across 11 compiled CPU ISA targets spanning 32/64-bit words and little/big-endian byte orders (including 632 native RISC-V RVA23 RVV 1.0 + Zbb instructions), 14 global compute-fabric families, and 7 bit-exact Liquid Silicon substrates including a synthesized 15,833 B Verilog-2005 PE (81,431 CMOS cells) and disaggregated Qwen3-8B KV teleportation. Foreign-ISA QEMU runs carry explicit unmetered labels strictly separated from physical Jetson Thor TI INA238 measured_j, QCM6490 PMIC measured_j, and M3 Ultra / Zen 5 reported_j. No fabricated citations.\n"
         "</div>\n"
     )
 elif id_ == "rust-to-lean-six-kernel-extraction":
     measure = (
         '<div class="measurement">\n'
         "<strong>Measurement.</strong> Research paper, open topic, not a journal final.\n"
-        "Verifies zero-axiom functional Rust-to-Lean extraction via Inria Charon 0.1.174 and Aeneas (backend lean) paired with constructive sat/unsat boundary witnesses and independent replay across all 6/6 Lean 4.36.0 kernels inside network-isolated Linux bubblewrap sandboxes (144 theorems across hardware-invariance + aios-quadstack-proofs, and 6,900+ theorem constants across OpenIE repositories; 0 sorry, 0 Classical.choice, 0 Lean.ofReduceBool, 0 custom axioms). Host verification energy counters are reported_j; no external power meter was attached (board_metered = false, measured_j = None). No fabricated citations.\n"
+        "Verifies zero-axiom functional Rust-to-Lean extraction via Inria Charon and Aeneas (-backend lean, WaiosRingsVerify_Aeneas.lean, 0 external axioms) paired with constructive +1-step tightness/overflow witnesses and independent replay across all 6/6 Lean 4.36.0 kernels inside isolated sandboxes (107 Quad-Stack / 148 total waiOS theorems incl. 10 Liquid Silicon theorems, 226 lut-adapt v4.0 theorems, 1,592 four-repository six-kernel declarations, and 5,393 RCE theorem constants; 0 sorry, 0 Classical.choice, 0 ofReduceBool). Physical Jetson Thor TI INA238 measured_j and Zen 5 RAPL / M3 Ultra AMU reported_j on ornith-1.0-9B JouleBit-LUT6 slices remain strictly separated from unmetered proof counts. No fabricated citations.\n"
         "</div>\n"
     )
 elif id_ == "three-body":
@@ -330,7 +351,7 @@ elif dir_ == "products":
     measure = (
         '<div class="measurement">\n'
         "<strong>Measurement.</strong> Product white paper, kept apart from the research catalog. Not a journal final.\n"
-        "Includes Horizon H62 (37-PD + 3-VM seL4 Microkit hypervisor, 22 zero-write passive MCS gates, live Qualcomm QCM6490 6-engine + Alif Ensemble DK-E7 dual-Ethos-U55 XIP + J28 PTP quorum across 336/336 cold-reboot rounds, VirtIO 1.2, post-quantum ML-KEM-512 / ML-DSA-44 / SLH-DSA / XMSS / Ascon gates, and 103 Quad-Stack / 144 total Lean 4.36.0 six-kernel theorems), JCR-1 v1.2 hybrid ML-DSA + Ed25519 receipts, the 310-test jcp-satb-cad-spine, and the MEI-JCP-Tag-v1 DRC-certified PCB, 3D STEP/STL enclosure, and CR2032 electro-thermal simulation reference; host build counters are reported_j and Cinder/Kulisch schedules are est_j. Physical MEI-JCP-Tag-v1 bench power has not been measured (board_metered = false, measured_j = None). No fabricated citations.\n"
+        "Includes Horizon H63 (@ 10060fb: 39-PD + 3-VM GC-minimized 3.70 MiB seL4 Microkit hypervisor, 1,210 CapDL objects, 24 zero-write passive MCS gates, live Qualcomm QCM6490 zero-compile QnnContext .bin + direct signed OpSDotAccSat + Alif Ensemble DK-E7 quad-epoch AES-128 8-stage Vela + bidirectional IEEE 1588-2008 PTP servo -24,960 ns -> 40 ns across 696/696 cold-reboot rounds, Slot O q24_raw_dist_o = 0, VirtIO 1.2, post-quantum ML-KEM-512 / ML-DSA-44 / SLH-DSA / XMSS / Ascon gates, and 107 Quad-Stack / 148 total Lean 4.36.0 six-kernel theorems), JCR-1 v1.2 hybrid ML-DSA + Ed25519 receipts, the 310-test jcp-satb-cad-spine, and the MEI-JCP-Tag-v1 DRC-certified PCB, 3D STEP/STL enclosure, and CR2032 electro-thermal simulation reference; host build counters are reported_j and Cinder/Kulisch schedules are est_j. Physical MEI-JCP-Tag-v1 bench power has not been measured (board_metered = false, measured_j = None). No fabricated citations.\n"
         "</div>\n"
     )
 else:
@@ -408,6 +429,8 @@ gen_one rce
 gen_one rce-jepa
 gen_one rce-form-jepa
 gen_one software-automation-pipelines
+gen_one universal-coding-basis
+gen_one residual-fabric-utilization
 gen_one liquid-silicon
 gen_one post-posix-single-level-store
 gen_one numeric-regime-reconciliation

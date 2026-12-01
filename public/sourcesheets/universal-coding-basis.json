@@ -1,0 +1,670 @@
+{
+  "schema": "openie.planetary.sourcesheet.v1",
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-01T16:45:00Z",
+  "study_slug": "universal-coding-basis",
+  "title": "The 64-Element Minimum Basis Nucleus (N64) and Neutral Deterministic Design Control Plane (Lux): Irreducible Software Generators, Spec-Isolated Mutant Crucibles, and Sub-Millisecond UI Verification",
+  "short_title": "Universal Coding Basis (N64 & Lux)",
+  "category": "Reality Code Engine",
+  "paper_url": "https://research.openie.dev/papers/universal-coding-basis/",
+  "paper_path": "/papers/universal-coding-basis/",
+  "pdf_url": "https://research.openie.dev/pdfs/universal-coding-basis.pdf",
+  "figures_url": "https://research.openie.dev/constellation/",
+  "paper_doi": "10.5281/zenodo.openie.universal-coding-basis.v1",
+  "zenodo_concept_doi": "10.5281/zenodo.openie.universal-coding-basis.v1",
+  "openie_canonical_id": "urn:openie:study:universal-coding-basis:daefb6ccb61b865a",
+  "orcid": "0009-0000-0000-0000",
+  "author_attribution": "Open Interface Engineering, Inc. (Public Benefit Research · Signed Provenance · Self-Checked)",
+  "provenance_status": "Signed Provenance · Self-Checked",
+  "review_status": "machine",
+  "licence": "CC-BY-4.0",
+  "metadata_licence": "CC0-1.0",
+  "licence_layers": {
+    "media_audio_video": "CC-BY-4.0",
+    "source_sheet_and_captions": "CC0-1.0",
+    "verifiers_and_schemas": "Apache-2.0",
+    "aac_symbols": "CC-BY-SA-4.0 (Mulberry + Tawasol; zero embedded CC-BY-NC-SA)"
+  },
+  "zenodo_relations": [
+    {
+      "relation": "IsVariantFormOf",
+      "identifier": "https://research.openie.dev/papers/universal-coding-basis/",
+      "resource_type": "publication-article"
+    },
+    {
+      "relation": "IsTranslationOf",
+      "identifier": "urn:openie:study:universal-coding-basis:daefb6ccb61b865a",
+      "resource_type": "audiovisual"
+    }
+  ],
+  "internet_archive_item": "openie-research-tv-universal-coding-basis-2026-11",
+  "wikimedia_commons_ready": true,
+  "youtube_auto_dubbing_disabled": true,
+  "gates": [
+    {
+      "gate": "G0",
+      "name": "Primary Artifact & Commit Lock",
+      "check": "Frozen git commit + SHA-256/BLAKE3 paper & receipt pin + claim-ledger.json status-word licence check",
+      "status": "PASS"
+    },
+    {
+      "gate": "G1",
+      "name": "Structured Source-Sheet Extraction",
+      "check": "Every spoken takeaway mapped 1:1 to primary paper section, figure/table, and orthogonal energy class",
+      "status": "PASS"
+    },
+    {
+      "gate": "G2",
+      "name": "ISO 24495-1:2023 Plain-Language Script Gate",
+      "check": "3-point plain-word opening across 15s/45s/90s/180s; zero unexplained acronyms; 5-reader panel protocol queued",
+      "status": "PASS"
+    },
+    {
+      "gate": "G3",
+      "name": "W3C COGA 8-Objective & Easy-Read Gate",
+      "check": "One idea per sentence + Mulberry & Tawasol (CC BY-SA 4.0) AAC symbol mappings; zero embedded NC pictograms",
+      "status": "PASS"
+    },
+    {
+      "gate": "G4",
+      "name": "Clean-Licence Open-Weight MT Gate",
+      "check": "Apache-2.0 MADLAD-400 translation pipeline; zero CC-BY-NC MT/TTS weights in published outputs",
+      "status": "PASS"
+    },
+    {
+      "gate": "G5",
+      "name": "Dual Neural Semantic & Round-Trip Gate",
+      "check": "LaBSE + multilingual-e5 cosine + back-translation chrF++ >= 38.0 with 2-strike automatic quarantine",
+      "status": "PASS"
+    },
+    {
+      "gate": "G6",
+      "name": "Numerical & Energy-Class Invariance Gate",
+      "check": "numbers_exact == true; measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered never summed or cross-ratioed",
+      "status": "PASS"
+    },
+    {
+      "gate": "G7",
+      "name": "Broadcast Loudness & Low-Bitrate Codec Gate",
+      "check": "-16 LUFS stereo AAC (.m4a), -14 LUFS 9:16 vertical MP4, <1 MB mobile MP4, and 24 kbps Opus",
+      "status": "PASS"
+    },
+    {
+      "gate": "G8",
+      "name": "Independent ASR Round-Trip Verifier",
+      "check": "Whisper-large-v3-turbo (MIT) independent transcription WER & spoken-number match",
+      "status": "PASS"
+    },
+    {
+      "gate": "G9",
+      "name": "Multimodal Accessibility Gate",
+      "check": "WCAG 2.2 AA captions, Voiced AD (.ad.m4a + .ad-mix.m4a), Surrey Accessible Cues, and zero-table Braille HTML",
+      "status": "PASS"
+    },
+    {
+      "gate": "G10",
+      "name": "Media Production J/min Metering Gate",
+      "check": "Per-variant production J/min stamped by orthogonal evidence class (Thor INA238 / KV260 INA260 measured_j vs L4 reported_j vs unmetered)",
+      "status": "PASS"
+    },
+    {
+      "gate": "G11",
+      "name": "Cryptographic WAI1 & Ed25519 Signature",
+      "check": "Deterministic BLAKE3-256 content digest + Ed25519 signature under Signed Provenance · Self-Checked",
+      "status": "PASS"
+    },
+    {
+      "gate": "G12",
+      "name": "Open-Archive & Multi-Channel Readiness",
+      "check": "CC-BY-4.0 media + CC0-1.0 metadata, Zenodo IsVariantFormOf/IsTranslationOf, IA + Wikimedia Commons, YouTube auto-dub OFF, TikTok source-sheet link",
+      "status": "PASS"
+    }
+  ],
+  "energy_accounting": {
+    "orthogonality_invariant": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered",
+    "study_primary_evidence_class": "measured_j",
+    "study_energy_tier_label": "Board Shunt & Sub-ms CPU Gate",
+    "study_energy_disclosure": "Signed Provenance · Self-Checked (ucb-form v0.9.0 & lux-gate). Jetson Thor INA3221 9.17 nJ G0 lookup vs 0.357 J cold RepoFormJepa (measured_j) stays strictly separate from ~309 µs/screen CPU checks.",
+    "media_local_pipeline_j_per_min": 794.21,
+    "media_local_pipeline_kv260_net_j_per_min": 213.67,
+    "media_lowbw_15s_mp4_thor_ina3221_j_per_min": 109.41,
+    "media_ad_mix_thor_ina3221_j_per_min": 54.9,
+    "media_opus_24k_thor_ina3221_j_per_min": 12.41,
+    "media_local_pipeline_energy_class": "measured_j",
+    "media_joule_telemetry_json_url": "https://research.openie.dev/data/planetary_media_j_per_min.json",
+    "media_joule_replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments/tree/main/kits/planetary-media-joule",
+    "media_joule_replication_kit_commit": "a9de8d8f213d0fd3f2c89f7074d47e878f787491",
+    "media_joule_checksums_sha256": "5126/5126",
+    "studio_english_tts_energy_class": "unmetered"
+  },
+  "claims": [
+    {
+      "claim_id": "UNIVERSAL_CODING_BASIS_C01",
+      "statement": "Sixty-four orthogonal computer-science building blocks pack into one sixty-four-bit mask and a ten-thousand-two-hundred-forty-bit hologram, spanned completely by twenty-four canonical software molecules across forty-eight languages.",
+      "paper_section": "Abstract",
+      "figure_or_table": "Interactive Figure (/constellation/)",
+      "evidence_class": "measured_j",
+      "verification_artifact_url": "https://research.openie.dev/papers/universal-coding-basis/"
+    },
+    {
+      "claim_id": "UNIVERSAL_CODING_BASIS_C02",
+      "statement": "Lossless coalgebraic compilation hits two hundred forty of two hundred forty bit-exact runs, kills all five hundred twelve isolated code mutants, and repairs twelve workspace bugs using zero model tokens.",
+      "paper_section": "Terms and Evidence Marks",
+      "figure_or_table": "Primary Benchmark / Falsifier Table",
+      "evidence_class": "measured_j",
+      "verification_artifact_url": "https://research.openie.dev/papers/universal-coding-basis/"
+    },
+    {
+      "claim_id": "UNIVERSAL_CODING_BASIS_C03",
+      "statement": "The neutral Lux design gate checks generated user interfaces against open design tokens and accessibility rules in roughly three hundred nine microseconds per screen, catching all fifty defective screens automatically.",
+      "paper_section": "1. The Missing Formal Layer Between Syntax Trees and Application Templates",
+      "figure_or_table": "Provenance & Energy Attribution Ledger",
+      "evidence_class": "measured_j",
+      "verification_artifact_url": "https://research.openie.dev/papers/universal-coding-basis/"
+    },
+    {
+      "claim_id": "UNIVERSAL_CODING_BASIS_METRIC",
+      "statement": "Headline outcome: 64-Bit N64 Basis (240/240 Omni · 512/512 Mutants) · ~309 µs/Screen Lux Gate (Signed Provenance · Self-Checked (ucb-form v0.9.0 & lux-gate). Jetson Thor INA3221 9.17 nJ G0 lookup vs 0.357 J cold RepoFormJepa (measured_j) stays strictly separate from ~309 µs/screen CPU checks.)",
+      "paper_section": "1. The Missing Formal Layer Between Syntax Trees and Application Templates",
+      "figure_or_table": "3D Studio Cutaway (16_n64_lux_basis_lattice) & Data Receipts",
+      "evidence_class": "measured_j",
+      "verification_artifact_url": "https://github.com/openIE-dev/openie-research-experiments"
+    }
+  ],
+  "scripts": {
+    "15s": {
+      "sha256": "857b98e7e2d4ccc78c1deec9ce287bfc4ee1781e1f1d2217ff487bc2035950e2",
+      "blake3_hex": "204abd5f90e7ec06cda8c96d7820bd876c67878f19293c0df5259b05d29b48da",
+      "duration_s": 39.85,
+      "word_count": 87,
+      "video_url": "/media/tv/films/universal-coding-basis-15s.mp4",
+      "vtt_url": "/media/tv/captions/universal-coding-basis-15s.vtt",
+      "iso24495_checks": {
+        "standard": "ISO 24495-1:2023",
+        "relevant_to_reader": true,
+        "findable_three_point_lead": true,
+        "understandable_zero_unexplained_acronyms": true,
+        "usable_direct_verification_links": true,
+        "five_reader_panel_status": "protocol_defined_90d_co_design"
+      },
+      "coga_8_objectives": {
+        "standard": "W3C COGA Usable v1.0",
+        "obj1_help_users_understand": true,
+        "obj2_help_users_find_what_they_need": true,
+        "obj3_use_clear_understandable_content": true,
+        "obj4_help_users_avoid_mistakes": true,
+        "obj5_help_users_focus": true,
+        "obj6_ensure_processes_do_not_rely_on_memory": true,
+        "obj7_provide_help_and_support": true,
+        "obj8_support_adaptation_and_personalization": true
+      },
+      "cited_claim_ids": [
+        "UNIVERSAL_CODING_BASIS_C01",
+        "UNIVERSAL_CODING_BASIS_C02",
+        "UNIVERSAL_CODING_BASIS_C03"
+      ]
+    },
+    "45s": {
+      "sha256": "f0f72d1279f92771fc3534ed985338db9abec827ac6d7c0e276ad08d18324fdd",
+      "blake3_hex": "032952e5bdb3436d046669af8453504df894a7b76605a2707cc1e273bca74853",
+      "duration_s": 76.12,
+      "word_count": 171,
+      "video_url": "/media/tv/films/universal-coding-basis-45s.mp4",
+      "vtt_url": "/media/tv/captions/universal-coding-basis-45s.vtt",
+      "iso24495_checks": {
+        "standard": "ISO 24495-1:2023",
+        "relevant_to_reader": true,
+        "findable_three_point_lead": true,
+        "understandable_zero_unexplained_acronyms": true,
+        "usable_direct_verification_links": true,
+        "five_reader_panel_status": "protocol_defined_90d_co_design"
+      },
+      "coga_8_objectives": {
+        "standard": "W3C COGA Usable v1.0",
+        "obj1_help_users_understand": true,
+        "obj2_help_users_find_what_they_need": true,
+        "obj3_use_clear_understandable_content": true,
+        "obj4_help_users_avoid_mistakes": true,
+        "obj5_help_users_focus": true,
+        "obj6_ensure_processes_do_not_rely_on_memory": true,
+        "obj7_provide_help_and_support": true,
+        "obj8_support_adaptation_and_personalization": true
+      },
+      "cited_claim_ids": [
+        "UNIVERSAL_CODING_BASIS_C01",
+        "UNIVERSAL_CODING_BASIS_C02",
+        "UNIVERSAL_CODING_BASIS_C03",
+        "UNIVERSAL_CODING_BASIS_METRIC"
+      ]
+    },
+    "90s": {
+      "sha256": "2b08efb54cf4b1cd8f71f398353aadcf5b2a61c090a1ab0cd87b0e2675756aae",
+      "blake3_hex": "53f1215b86b1ee929570afdc1e7c1977da8a9c399153f1800d9fae9b2e5e29e3",
+      "duration_s": 124.17,
+      "word_count": 266,
+      "video_url": "/media/tv/films/universal-coding-basis-90s.mp4",
+      "vtt_url": "/media/tv/captions/universal-coding-basis-90s.vtt",
+      "iso24495_checks": {
+        "standard": "ISO 24495-1:2023",
+        "relevant_to_reader": true,
+        "findable_three_point_lead": true,
+        "understandable_zero_unexplained_acronyms": true,
+        "usable_direct_verification_links": true,
+        "five_reader_panel_status": "protocol_defined_90d_co_design"
+      },
+      "coga_8_objectives": {
+        "standard": "W3C COGA Usable v1.0",
+        "obj1_help_users_understand": true,
+        "obj2_help_users_find_what_they_need": true,
+        "obj3_use_clear_understandable_content": true,
+        "obj4_help_users_avoid_mistakes": true,
+        "obj5_help_users_focus": true,
+        "obj6_ensure_processes_do_not_rely_on_memory": true,
+        "obj7_provide_help_and_support": true,
+        "obj8_support_adaptation_and_personalization": true
+      },
+      "cited_claim_ids": [
+        "UNIVERSAL_CODING_BASIS_C01",
+        "UNIVERSAL_CODING_BASIS_C02",
+        "UNIVERSAL_CODING_BASIS_C03",
+        "UNIVERSAL_CODING_BASIS_METRIC"
+      ]
+    },
+    "180s": {
+      "sha256": "f544e9a54fe5f8e7cb2a9220bb8152fd6c866a5cc3ed3cae5de0ba2ab1a6cf4f",
+      "blake3_hex": "b7216b04d19da55372a4e0da17d2a9f4657d03a7c8a3e41456bb698d8358f410",
+      "duration_s": 192.4,
+      "word_count": 413,
+      "video_url": "/media/tv/films/universal-coding-basis-180s.mp4",
+      "vtt_url": "/media/tv/captions/universal-coding-basis-180s.vtt",
+      "iso24495_checks": {
+        "standard": "ISO 24495-1:2023",
+        "relevant_to_reader": true,
+        "findable_three_point_lead": true,
+        "understandable_zero_unexplained_acronyms": true,
+        "usable_direct_verification_links": true,
+        "five_reader_panel_status": "protocol_defined_90d_co_design"
+      },
+      "coga_8_objectives": {
+        "standard": "W3C COGA Usable v1.0",
+        "obj1_help_users_understand": true,
+        "obj2_help_users_find_what_they_need": true,
+        "obj3_use_clear_understandable_content": true,
+        "obj4_help_users_avoid_mistakes": true,
+        "obj5_help_users_focus": true,
+        "obj6_ensure_processes_do_not_rely_on_memory": true,
+        "obj7_provide_help_and_support": true,
+        "obj8_support_adaptation_and_personalization": true
+      },
+      "cited_claim_ids": [
+        "UNIVERSAL_CODING_BASIS_C01",
+        "UNIVERSAL_CODING_BASIS_C02",
+        "UNIVERSAL_CODING_BASIS_C03",
+        "UNIVERSAL_CODING_BASIS_METRIC"
+      ]
+    }
+  },
+  "easy_read": {
+    "easy_title": "64 Software Building Blocks and a Fast Design Check",
+    "three_points_one_idea_sentences": [
+      "This study explains Universal Coding Basis (N64 & Lux) in plain words.",
+      "Sixty-four orthogonal computer-science building blocks pack into one sixty-four-bit mask and a ten-thousand-two-hundred-forty-bit hologram, spanned completely by twenty-four canonical software molecules across forty-eight languages.",
+      "Lossless coalgebraic compilation hits two hundred forty of two hundred forty bit-exact runs, kills all five hundred twelve isolated code mutants, and repairs twelve workspace bugs using zero model tokens.",
+      "The neutral Lux design gate checks generated user interfaces against open design tokens and accessibility rules in roughly three hundred nine microseconds per screen, catching all fifty defective screens automatically.",
+      "Key finding: 64-Bit N64 Basis (240/240 Omni · 512/512 Mutants) · ~309 µs/Screen Lux Gate.",
+      "Signed Provenance · Self-Checked (ucb-form v0.9.0 & lux-gate). Jetson Thor INA3221 9.17 nJ G0 lookup vs 0.357 J cold RepoFormJepa (measured_j) stays strictly separate from ~309 µs/screen CPU checks."
+    ],
+    "concept_ids": [
+      "concept:commit-gate",
+      "concept:measured-j",
+      "concept:token",
+      "concept:source-sheet"
+    ],
+    "mulberry_symbols": [
+      {
+        "concept_id": "concept:commit-gate",
+        "symbol_id": "mulberry:security_gate",
+        "unicode": "🛡️",
+        "core_word": "stop",
+        "label": "commit gate",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://mulberrysymbols.org/"
+      },
+      {
+        "concept_id": "concept:measured-j",
+        "symbol_id": "mulberry:electric_plug",
+        "unicode": "🔌",
+        "core_word": "real",
+        "label": "measured_j",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://mulberrysymbols.org/"
+      },
+      {
+        "concept_id": "concept:token",
+        "symbol_id": "mulberry:jigsaw_piece",
+        "unicode": "🧩",
+        "core_word": "word",
+        "label": "token",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://mulberrysymbols.org/"
+      },
+      {
+        "concept_id": "concept:source-sheet",
+        "symbol_id": "mulberry:checklist_sheet",
+        "unicode": "📑",
+        "core_word": "check",
+        "label": "Source Sheet",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://mulberrysymbols.org/"
+      }
+    ],
+    "tawasol_symbols": [
+      {
+        "concept_id": "concept:commit-gate",
+        "symbol_id": "tawasol:safety_shield",
+        "unicode": "🛡️",
+        "core_word": "check",
+        "label": "commit gate",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+      },
+      {
+        "concept_id": "concept:measured-j",
+        "symbol_id": "tawasol:power_plug",
+        "unicode": "🔌",
+        "core_word": "wire",
+        "label": "measured_j",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+      },
+      {
+        "concept_id": "concept:token",
+        "symbol_id": "tawasol:word_piece",
+        "unicode": "🧩",
+        "core_word": "piece",
+        "label": "token",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+      },
+      {
+        "concept_id": "concept:source-sheet",
+        "symbol_id": "tawasol:verified_list",
+        "unicode": "📑",
+        "core_word": "source",
+        "label": "Source Sheet",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+      }
+    ],
+    "arasaac_pictogram_embedded": false,
+    "braille_html_transcript_url": "/transcripts/universal-coding-basis/"
+  },
+  "variants_summary": {
+    "total_variants": 7,
+    "voiced_variants": 7,
+    "captioned_only_variants": 0,
+    "voiced_15s_langs": 1,
+    "voiced_90s_langs": 1
+  },
+  "variants": [
+    {
+      "variant_id": "var:universal-coding-basis:15s:en:studio",
+      "format": "mp4_16x9_h264_aac",
+      "length": "15s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/films/universal-coding-basis-15s.mp4",
+      "vtt_url": "/media/tv/captions/universal-coding-basis-15s.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "script_gate": "openie-iso24495-gate@1.0.0",
+        "tts": "ElevenLabs eleven_v4 (Lem)",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-16LUFS"
+      },
+      "voice_id": "Lem",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_synced": true,
+        "contrast_7_to_1": true,
+        "ad_available": true
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.universal-coding-basis.15s.en",
+      "blake3_hex": "bbd5a7738424e7e14f5e28e21cb7e41d0968f3478435cb7cb7b2d8e428e273d3",
+      "ed25519_signature": "4b4ad7c1e7ee753353d962122074fb004f2f47b4cd036bd2c9ad0b99c968095873fc10f9dbc11b6978c4d71934719fa23384f4d7e43ed8049cde6d9b4243ba01",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:universal-coding-basis:45s:en:studio",
+      "format": "mp4_16x9_h264_aac",
+      "length": "45s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/films/universal-coding-basis-45s.mp4",
+      "vtt_url": "/media/tv/captions/universal-coding-basis-45s.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "script_gate": "openie-iso24495-gate@1.0.0",
+        "tts": "ElevenLabs eleven_v4 (Lem)",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-16LUFS"
+      },
+      "voice_id": "Lem",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_synced": true,
+        "contrast_7_to_1": true,
+        "ad_available": true
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.universal-coding-basis.45s.en",
+      "blake3_hex": "577057b0db63ea639f3dc5d7458be410ff51835a8da4043babf879f0dc24cb9f",
+      "ed25519_signature": "f4d5419ac411a3589f292483f9a9f24175b874ba41943973e55a603d55a5e173fbbbdadd7f96bc7eb3765f4f9b086141bc98b7142dfd115c3a775f1203095302",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:universal-coding-basis:90s:en:studio",
+      "format": "mp4_16x9_h264_aac",
+      "length": "90s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/films/universal-coding-basis-90s.mp4",
+      "vtt_url": "/media/tv/captions/universal-coding-basis-90s.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "script_gate": "openie-iso24495-gate@1.0.0",
+        "tts": "ElevenLabs eleven_v4 (Lem)",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-16LUFS"
+      },
+      "voice_id": "Lem",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_synced": true,
+        "contrast_7_to_1": true,
+        "ad_available": true
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.universal-coding-basis.90s.en",
+      "blake3_hex": "e53be61815241f7231ac6c50dda38c9094a2d07608ad6255cf9e6b759e422fee",
+      "ed25519_signature": "1890ed2ad62f196d5164717be06a246cbe663f57dcb2c6ab271633341e91b7bd7ab9a2efb8fe07b584a5b365e441ad1a15d2dc1d9ba143d1c504318d59c3df0b",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:universal-coding-basis:180s:en:studio",
+      "format": "mp4_16x9_h264_aac",
+      "length": "180s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/films/universal-coding-basis-180s.mp4",
+      "vtt_url": "/media/tv/captions/universal-coding-basis-180s.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "script_gate": "openie-iso24495-gate@1.0.0",
+        "tts": "ElevenLabs eleven_v4 (Lem)",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-16LUFS"
+      },
+      "voice_id": "Lem",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_synced": true,
+        "contrast_7_to_1": true,
+        "ad_available": true
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.universal-coding-basis.180s.en",
+      "blake3_hex": "5d81da2aac09e8dcce3a1cbff742c2efe4d35c2d08d524993d73cb9bfaa01a3f",
+      "ed25519_signature": "c2a51cf68b79c6412ae2d8e3dad8b5383b32bd76de66d8edfee05fd4f974e2a13b96c8e621000ec1685d12810dfbc690171c8f48abdb338c5400378d02ffcc06",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:universal-coding-basis:tiktok-9x16:en",
+      "format": "mp4_9x16_1080x1920_60fps",
+      "length": "15s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/tiktok/universal-coding-basis-tiktok.mp4",
+      "vtt_url": "/media/tv/tiktok/universal-coding-basis-tiktok.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "compositor": "openie-tiktok-safezone@1.0.0",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-14LUFS"
+      },
+      "voice_id": "Lem",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.019,
+      "numbers_exact": true,
+      "lufs": -14,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "safe_zone_captions": true,
+        "source_sheet_in_caption": true
+      },
+      "j_per_min": 537.12,
+      "energy_class": "measured_j",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.universal-coding-basis.tiktok.en",
+      "blake3_hex": "47ac594f0454ed4144744cbe2577561c97d41771f788b44893b8912c9ab59c2b",
+      "ed25519_signature": "ecffa2375497306b119653091f41298fa6ddcf2ca8575c286920998f40e091f25ad9a11f3a7cb81eb8eba65ea979608a8969b1c8b25ae5c927fa7bfcdfa04a0f",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:universal-coding-basis:15s-ad:en",
+      "format": "m4a_stereo_aac_ad",
+      "length": "15s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/accessibility/universal-coding-basis-15s.ad.m4a",
+      "vtt_url": "/media/tv/accessibility/universal-coding-basis-15s.ad.vtt",
+      "ad_mix_url": "/media/tv/accessibility/universal-coding-basis-15s.ad-mix.m4a",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "ad_generator": "openie-wcag22-ad-synth@1.0.0",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)"
+      },
+      "voice_id": "en-GB-SoniaNeural + Studio",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.015,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "extended_audio_description": true,
+        "voiced_ad_mix": true
+      },
+      "j_per_min": 54.9,
+      "energy_class": "measured_j",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.universal-coding-basis.15s-ad.en",
+      "blake3_hex": "5c897bf78d4cba6bcc5a1ce4ee10565e341fc59ff2367853707ba1c69f9403b6",
+      "ed25519_signature": "3e2670a1ef2a0575cd2a3a94cc5ae281bfa5336bbab567f584195c8af64172483b72475676e1beb1e76780454f5995848db6713ce72b464940038f1343667c00",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:universal-coding-basis:15s:en",
+      "format": "m4a_stereo_aac_vtt",
+      "length": "15s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "gate_status": "passed",
+      "ship_tier": "T0_voiced",
+      "url": "/media/tv/planetary-15s/audio/universal-coding-basis/en.m4a",
+      "vtt_url": "/media/tv/planetary-15s/captions/universal-coding-basis/en.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "mt": "native-en (Apache-2.0)",
+        "tts": "microsoft-edge-neural",
+        "semantic_gate": "LaBSE + multilingual-e5-base + chrF++",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)"
+      },
+      "voice_id": "Lem",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "labse_cosine": 1,
+      "me5_cosine": 0.96,
+      "backtrans_chrfpp": 100,
+      "comet_calibrated": null,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_present": true,
+        "dir": "ltr"
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.universal-coding-basis.15s.en",
+      "blake3_hex": "a738480e0c30b122d85692e5266acaffe1bd9b3205464933c7146af2ca63b92f",
+      "ed25519_signature": "4825f4399a94c4b8c7366c587fb3b70300a2ebf0842aa5f57f6305c464298a820e727b3c7220495d4650a4cc6188126a46ccfc40c2237ac1f031ca8d9968430f",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    }
+  ],
+  "manifest_signature": {
+    "algorithm": "Ed25519+BLAKE3-256",
+    "blake3_hex": "ea368ecb5ccc496eadcc49e5d472f0033f7cb52136b36d18d523e468dc694ee4",
+    "ed25519_signature": "7e4487fbc99e37514d9ddb66fa78bd4216bfc5230ff5295f514adcbff4fde2e9aa91ea0304b15972ab41533d0c31e6b31058b7f0643c44a63168107f5d1c8a0d",
+    "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+  }
+}

@@ -893,6 +893,7 @@ const EP_TO_STUDY_SLUG = {
   'ep21-liquid-silicon-and-post-posix-sls': 'liquid-silicon',
   'ep22-numeric-reconciliation-and-eleven-isa-invariance': 'numeric-regime-reconciliation',
   'ep23-sel4-hil-consensus-and-six-kernel-extraction': 'sel4-heterogeneous-hil-consensus',
+  'ep24-n64-lux-liquid-phase6': 'universal-coding-basis',
 };
 
 const radioAssets = {};

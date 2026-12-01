@@ -1,0 +1,22 @@
+---
+import PaperLayout from '../../layouts/PaperLayout.astro';
+import { Content, getHeadings, frontmatter } from '../../content/papers/universal-coding-basis.md';
+
+const headings = getHeadings();
+---
+
+<PaperLayout
+  title={frontmatter.title}
+  deck={frontmatter.deck}
+  status={frontmatter.status}
+  author={frontmatter.author}
+  figuresHref={frontmatter.figures}
+  pdfHref={frontmatter.pdf}
+  description="Defines and audits the 64-element Minimum Basis Nucleus (N64 ucb-form v0.9.0) across eight computer-science strata, a 512/512 context-isolated mutant crucible, unprompted SWE-sweep discovery, and the Lux sub-millisecond zero-LLM deterministic design control plane."
+  headings={headings}
+  paperId={frontmatter.id}
+  basePath="/papers/"
+  genre="Research paper: universal coding basis, coalgebraic program form, mutation testing, and deterministic UI verification"
+>
+  <Content />
+</PaperLayout>

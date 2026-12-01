@@ -1,0 +1,34 @@
+# OpenIE Post-Review Audited Blog Syndication Manifest (CC0-1.0)
+slug: "residual-fabric-utilization"
+
+metadata:
+  title: "After the Language-to-Machine Mapping Closes: Residual Fabric Utilization, Gear-Leakage Accounting, and Workload Break-Even Falsifiers"
+  description: "Distinguishes corpus-table scaling (Tycho) from canonical functional-form discovery (Kepler) once programming languages are recognized as contingent doors into bounded low-entropy ISAs (x86_64, ARM64, RISC-V, Wasm), enumerates the five non-linguistic Residual Fabric Utilization axes (R1–R5: 67x SRAM butterfly scheduling, rwMapCount=0 across 24 seL4 gates, 31.74x WLIQKV01 KV decode dataflow, 40 ns Horizon H63 PTP servo, and novel topologies) mapped onto the 6-Gear cascade (G0–G2 zero-leakage spine, G3 FormJEPA search steer with 0/96 false admissions), and registers falsifiers RFU-F1..RFU-F5 including 60–80% G0/G1 maintenance coverage and break-even horizon M*."
+  date: "2026-12-01"
+  author: "Open Interface Engineering"
+  category: "research"
+  tags: ["computer-science","software-engineering","compilers","computer-architecture","energy-efficiency"]
+  featured: true
+  draft: false
+  toc: true
+  provenanceStatus: "Signed Provenance · Self-Checked"
+  verificationUrl: "https://blog.openie.dev/verification/"
+  glossaryUrl: "https://blog.openie.dev/glossary/"
+  canonicalBlogUrl: "https://blog.openie.dev/posts/residual-fabric-utilization/"
+  canonicalUrl: "https://blog.openie.dev/posts/residual-fabric-utilization/"
+  primaryPaperUrl: "https://research.openie.dev/papers/residual-fabric-utilization/"
+  replicationKitUrl: "https://github.com/openIE-dev/openie-research-experiments"
+  publicRepoUrl: "https://github.com/openIE-dev/openie-research-experiments"
+  energyClass: "measured_j"
+  license: "CC0-1.0"
+
+hero:
+  image: "residual-fabric-utilization-tiktok.jpg"
+  alt: "Residual Fabric Utilization & Break-Even — Kepler vs Tycho · R1–R5 Fabric Axes · 0/96 G3 Escape · 60–80% G0/G1 Falsifier"
+
+sections:
+  - heading: null
+    content: |
+      *Signed Provenance · Self-Checked (`human_in_gate = false`) · Primary Paper: [https://research.openie.dev/papers/residual-fabric-utilization/](https://research.openie.dev/papers/residual-fabric-utilization/)*
+
+      Distinguishes corpus-table scaling (Tycho) from canonical functional-form discovery (Kepler) once programming languages are recognized as contingent doors into bounded low-entropy ISAs (x86_64, ARM64, RISC-V, Wasm), enumerates the five non-linguistic Residual Fabric Utilization axes (R1–R5: 67x SRAM butterfly scheduling, rwMapCount=0 across 24 seL4 gates, 31.74x WLIQKV01 KV decode dataflow, 40 ns Horizon H63 PTP servo, and novel topologies) mapped onto the 6-Gear cascade (G0–G2 zero-leakage spine, G3 FormJEPA search steer with 0/96 false admissions), and registers falsifiers RFU-F1..RFU-F5 including 60–80% G0/G1 maintenance coverage and break-even horizon M*.

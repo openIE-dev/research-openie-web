@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="760" viewBox="0 0 1240 760" role="img" aria-labelledby="rfu4-t rfu4-d">
+  <title id="rfu4-t">Total-System-Cost (Subsidy-vs-Substrate) Maintenance Break-Even Model Across 36 Months</title>
+  <desc id="rfu4-d">Cumulative 36-month Total Cost of Ownership (TCO) chart for a 120 KLOC engineering repository (240 changes/month, $32/change subsidized token baseline = $7,680/mo, $36,000 one-time canonical structuring C_struct). Subsidized LLM token spend grows linearly to $276,480 at month 36 because every change starts from scratch. Cleanroom canonical substrate starts at $36,000 structuring cost and crosses below token spend at M* = 1,838 changes (7.7 months) for 70% G0/G1 coverage and M* = 1,468 changes (6.1 months) for 80% G0/G1 coverage, saving $148,900+ over 3 years as solved changes crystallize into 9.17 nJ G0 lookups priced at $1/MJ.</desc>
+  <defs>
+    <linearGradient id="bg-rfu4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#040814"/>
+      <stop offset="55%" stop-color="#08172b"/>
+      <stop offset="100%" stop-color="#062321"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1240" height="760" rx="16" fill="url(#bg-rfu4)"/>
+
+  <!-- Header -->
+  <text x="32" y="42" fill="#f8fafc" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="18" font-weight="800">Subsidy-vs-Substrate Total System Cost — Maintenance Break-Even Horizon M* (RFU-F2 &amp; RFU-F3)</text>
+  <text x="32" y="65" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11.5">Section 4 · 120 KLOC Sovereign Estate (240 changes/mo · $7,680/mo Subsidized Token Baseline vs. $36k Structuring + $1/MJ G0)</text>
+  <rect x="1024" y="22" width="184" height="32" rx="16" fill="#0d1729" stroke="#fbbf24" stroke-width="1.5"/>
+  <text x="1116" y="43" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">ECONOMICS · FIG 4</text>
+
+  <!-- CHART FRAME (x: 100..820, y: 110..570 => width 720 = 36 months @ 20px/mo; height 460 = $300k @ 1.5333px/$1k) -->
+  <rect x="32" y="90" width="826" height="546" rx="14" fill="#0d1729" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Gridlines Y ($0, $50k, $100k, $150k, $200k, $250k, $300k) -->
+  <!-- y = 570 - (val_k * 460 / 300) -->
+  <line x1="108" y1="570" x2="828" y2="570" stroke="#475569" stroke-width="1.5"/>
+  <line x1="108" y1="493" x2="828" y2="493" stroke="#1e293b" stroke-width="1"/>
+  <line x1="108" y1="417" x2="828" y2="417" stroke="#1e293b" stroke-width="1"/>
+  <line x1="108" y1="340" x2="828" y2="340" stroke="#1e293b" stroke-width="1"/>
+  <line x1="108" y1="263" x2="828" y2="263" stroke="#1e293b" stroke-width="1"/>
+  <line x1="108" y1="187" x2="828" y2="187" stroke="#1e293b" stroke-width="1"/>
+  <line x1="108" y1="110" x2="828" y2="110" stroke="#1e293b" stroke-width="1"/>
+  <line x1="108" y1="110" x2="108" y2="570" stroke="#475569" stroke-width="1.5"/>
+
+  <!-- Y Labels -->
+  <text x="98" y="574" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" text-anchor="end">$0</text>
+  <text x="98" y="497" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" text-anchor="end">$50k</text>
+  <text x="98" y="421" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" text-anchor="end">$100k</text>
+  <text x="98" y="344" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" text-anchor="end">$150k</text>
+  <text x="98" y="267" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" text-anchor="end">$200k</text>
+  <text x="98" y="191" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" text-anchor="end">$250k</text>
+  <text x="98" y="114" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" text-anchor="end">$300k</text>
+
+  <!-- X Grid & Labels (0, 6, 12, 18, 24, 30, 36 months; 20px/mo from x=108) -->
+  <line x1="228" y1="110" x2="228" y2="570" stroke="#1e293b" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="348" y1="110" x2="348" y2="570" stroke="#1e293b" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="468" y1="110" x2="468" y2="570" stroke="#1e293b" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="588" y1="110" x2="588" y2="570" stroke="#1e293b" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="708" y1="110" x2="708" y2="570" stroke="#1e293b" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="828" y1="110" x2="828" y2="570" stroke="#1e293b" stroke-width="1" stroke-dasharray="4,4"/>
+
+  <text x="108" y="592" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" text-anchor="middle">Mo 0</text>
+  <text x="228" y="592" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" text-anchor="middle">Mo 6</text>
+  <text x="348" y="592" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" text-anchor="middle">Mo 12</text>
+  <text x="468" y="592" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" text-anchor="middle">Mo 18</text>
+  <text x="588" y="592" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" text-anchor="middle">Mo 24</text>
+  <text x="708" y="592" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" text-anchor="middle">Mo 30</text>
+  <text x="828" y="592" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" text-anchor="middle">Mo 36</text>
+  <text x="468" y="618" fill="#94a3b8" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="middle">Cumulative Maintenance Horizon (Months · 8,640 Total Repository Changes)</text>
+
+  <!-- Shaded Savings Polygon between Token Line and 80% Substrate Line from Mo 6.1 (x=230, y=498) to Mo 36 (x=828, y_tok=146, y_sub80=405) -->
+  <polygon points="230,498 828,146 828,405" fill="#10b981" fill-opacity="0.14"/>
+
+  <!-- CURVE 1: Subsidized Stateless LLM Token Rent: M=0 -> $0 (108,570), M=36mo -> $276.48k (828,146) -->
+  <line x1="108" y1="570" x2="828" y2="146" stroke="#f43f5e" stroke-width="3.2"/>
+  <text x="720" y="142" fill="#fda4af" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="800" text-anchor="end">Subsidized LLM Token Rent ($276.5k)</text>
+
+  <!-- CURVE 2: Low Coverage (theta = 40%, Falsifier Warning): starts $36k (108,515) -> Mo 36 $244.5k (828,195), crosses at Mo 18.9 (x=486, y=347) -->
+  <line x1="108" y1="515" x2="828" y2="195" stroke="#fbbf24" stroke-width="2.2" stroke-dasharray="6,4"/>
+  <text x="820" y="218" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" text-anchor="end">θ = 40% (M* = 18.9 mo)</text>
+
+  <!-- CURVE 3: Domain Coverage theta = 70%: starts $36k (108,515) -> Mo 36 $140.4k (828,355), crosses at Mo 7.7 (x=262, y=479) -->
+  <line x1="108" y1="515" x2="828" y2="355" stroke="#22d3ee" stroke-width="2.8"/>
+  <text x="820" y="345" fill="#22d3ee" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" font-weight="700" text-anchor="end">Cleanroom θ = 70% ($140.4k)</text>
+
+  <!-- CURVE 4: Domain Coverage theta = 80% + Online Crystallization: starts $36k (108,515) -> Mo 36 $107.6k (828,405), crosses at Mo 6.1 (x=230, y=498) -->
+  <path d="M108 515 Q 348 455, 828 412" fill="none" stroke="#34d399" stroke-width="3.2"/>
+  <text x="820" y="432" fill="#6ee7b7" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.8" font-weight="800" text-anchor="end">Cleanroom θ = 80% + Crystallization ($103.1k)</text>
+
+  <!-- Break-Even Callout Dots -->
+  <circle cx="230" cy="498" r="6" fill="#34d399" stroke="#041019" stroke-width="2"/>
+  <circle cx="262" cy="479" r="5.5" fill="#22d3ee" stroke="#041019" stroke-width="2"/>
+  <rect x="242" y="498" width="256" height="46" rx="8" fill="#062c30" stroke="#34d399" stroke-width="1.3"/>
+  <text x="370" y="517" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6" font-weight="700" text-anchor="middle">Break-Even M*: 6.1–7.7 Months</text>
+  <text x="370" y="535" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2" text-anchor="middle">(1,468–1,838 repository changes)</text>
+
+  <!-- Upfront Structuring Callout -->
+  <circle cx="108" cy="515" r="5" fill="#fbbf24"/>
+  <text x="118" y="510" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2">C_struct = $36k</text>
+
+  <!-- RIGHT EXPLANATORY PANEL -->
+  <rect x="878" y="90" width="334" height="546" rx="14" fill="#0d1729" stroke="#34d399" stroke-width="1.6"/>
+  <text x="898" y="120" fill="#6ee7b7" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="800">Closed-Form Break-Even Law</text>
+
+  <rect x="896" y="136" width="298" height="84" rx="9" fill="#0b192c" stroke="#22d3ee" stroke-width="1.3"/>
+  <text x="1045" y="162" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11.2" font-weight="700" text-anchor="middle">M* = C_struct / Δc_margin</text>
+  <text x="1045" y="184" fill="#22d3ee" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2" text-anchor="middle">Δc = c_tok - [(1-θ)c_res + θ·c_G0]</text>
+  <text x="1045" y="204" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10" text-anchor="middle">Physics pricing: $1 / Megajoule</text>
+
+  <text x="898" y="248" fill="#f8fafc" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="700">Why Changes 2..M Cost Less:</text>
+  <text x="898" y="272" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">1. Maintenance = 60%–80%+ of TCO</text>
+  <text x="898" y="292" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2">   (ISO/IEC 14764 · GAO-19-471)</text>
+  <text x="898" y="318" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">2. LLM tools start cold every edit</text>
+  <text x="898" y="338" fill="#fda4af" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2">   85% static context re-read forever</text>
+  <text x="898" y="364" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">3. Canonical Forms amortize</text>
+  <text x="898" y="384" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2">   Solved G3/G4/G5 -&gt; 9.17 nJ G0</text>
+
+  <rect x="896" y="408" width="298" height="106" rx="9" fill="#062c30" stroke="#34d399" stroke-width="1.4"/>
+  <text x="1045" y="432" fill="#6ee7b7" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800" text-anchor="middle">60%–80% Commercial Gate</text>
+  <text x="1045" y="454" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" text-anchor="middle">50 KLOC SaaS: M* = 5.0–6.3 mo</text>
+  <text x="1045" y="474" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" text-anchor="middle">120 KLOC Edge: M* = 6.1–7.7 mo</text>
+  <text x="1045" y="494" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" text-anchor="middle">500 KLOC Core: M* = 7.3–9.1 mo</text>
+
+  <rect x="896" y="528" width="298" height="90" rx="9" fill="#161f33" stroke="#fbbf24" stroke-width="1.2"/>
+  <text x="1045" y="551" fill="#fde68a" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Honest Subsidy Accounting</text>
+  <text x="1045" y="572" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2" text-anchor="middle">Frontier training CapEx is externalized.</text>
+  <text x="1045" y="590" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2" text-anchor="middle">If real-repo θ &lt; 50%, workflow friction</text>
+  <text x="1045" y="608" fill="#fda4af" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2" text-anchor="middle">dominates -&gt; falsifier RFU-F2 triggers.</text>
+
+  <!-- BOTTOM SUMMARY BAR -->
+  <rect x="32" y="654" width="1180" height="82" rx="12" fill="#0b192c" stroke="#22d3ee" stroke-width="1.3"/>
+  <text x="622" y="682" fill="#f8fafc" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">Interactive Workload Break-Even Calculator Live at cleanroom.openie.dev/pricing</text>
+  <text x="622" y="706" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle">Inputs: Repository KLOC · Monthly Change Rate · Current Subsidized Token Spend · Expected G0/G1 Coverage (60%–80%) -&gt; Exact M* &amp; 3-Yr Savings</text>
+</svg>

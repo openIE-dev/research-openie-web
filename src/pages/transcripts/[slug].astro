@@ -46,7 +46,7 @@ const sourceSheetUrl = easy?.source_sheet_url || (kind === 'tv' ? `/sourcesheets
 >
   <article class="max-w-3xl mx-auto px-5 md:px-10 pt-10 pb-24">
     <p class="font-mono text-xs text-brand-cyan mb-2">
-      <a href="/transcripts/" class="text-brand-cyan hover:underline">← All 61 Braille HTML Transcripts</a>
+      <a href="/transcripts/" class="text-brand-cyan hover:underline">← All {((planetaryEasyRead.tv_studies || []).length + (planetaryEasyRead.radio_episodes || []).length)} Braille HTML Transcripts</a>
       {' · '}
       <span>Zero-Table Linear Layout (Sense International Standard)</span>
     </p>

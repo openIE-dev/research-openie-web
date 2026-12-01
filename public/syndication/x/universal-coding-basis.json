@@ -1,0 +1,78 @@
+{
+  "schema": "openie.x_thread_bundle.v2",
+  "study_id": "universal-coding-basis",
+  "canonical_id": "blake3:tv:eb4f5b8e8fd405517bea8e1256d639c1ad22dbccf94afe83fb5d75d59d5af7b6",
+  "provenance_status": "Signed Provenance · Self-Checked",
+  "verification_url": "https://blog.openie.dev/verification/",
+  "glossary_url": "https://blog.openie.dev/glossary/",
+  "license": "CC0-1.0",
+  "post_count": 5,
+  "max_weighted_chars": 238,
+  "card_video_uri": "/media/tv/tiktok/universal-coding-basis-tiktok.mp4",
+  "fallback_video_uri": "/media/tv/films/universal-coding-basis-15s.mp4",
+  "medium_crosslink_uri": "https://blog.openie.dev/posts/universal-coding-basis/",
+  "canonical_blog_url": "https://blog.openie.dev/posts/universal-coding-basis/",
+  "canonical_paper_url": "https://research.openie.dev/papers/universal-coding-basis/",
+  "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments",
+  "public_repo_url": "https://github.com/openIE-dev/universal-coding-basis",
+  "zero_urls_in_post_1": true,
+  "posts": [
+    {
+      "position": 1,
+      "role": "hook_video_card",
+      "text": "Universal Coding Basis (N64) & Lux Design Gate [T/E/M]\n\n8x8 = 64 orthogonal CS basis elements in one u64 bitmask + 10,240-bit hologram -> 240/240 bit-exact omni runs across 48 languages & ~309 us/screen UI checks.",
+      "weighted_chars": 213,
+      "raw_chars": 213,
+      "urls": [],
+      "in_reply_to_position": null,
+      "media": {
+        "video_uri": "/media/tv/tiktok/universal-coding-basis-tiktok.mp4",
+        "fallback_video_uri": "/media/tv/films/universal-coding-basis-15s.mp4",
+        "poster_uri": "/media/tv/tiktok/universal-coding-basis-tiktok.jpg",
+        "vtt_uri": "/media/tv/tiktok/universal-coding-basis-tiktok.vtt",
+        "aspect_ratio": "9:16",
+        "resolution": "1080x1920",
+        "fps": 60
+      }
+    },
+    {
+      "position": 2,
+      "role": "evidence_1",
+      "text": "1/ ucb-form v0.9.0 lowers De Bruijn nameless Forms across ARM64, x86-64, RV64IM & Wasm32: 24 canonical software molecules span all 64/64 bits (0 dead atoms); Thor INA3221 G0 lookup draws 9.17 nJ vs 0.357 J cold pass.",
+      "weighted_chars": 216,
+      "raw_chars": 216,
+      "urls": [],
+      "in_reply_to_position": 1
+    },
+    {
+      "position": 3,
+      "role": "evidence_2",
+      "text": "2/ Spec ⊥ Impl context-isolated EARS specifications kill 512/512 (100.0%) semantic AST mutants. Unprompted SWE-sweep across 20 multi-file workspaces hits 100% precision/recall & 12/12 CoW repairs at 0 LLM tokens (vs ~4.7% token baseline).",
+      "weighted_chars": 238,
+      "raw_chars": 238,
+      "urls": [],
+      "in_reply_to_position": 2
+    },
+    {
+      "position": 4,
+      "role": "evidence_3",
+      "text": "3/ Lux (lux-gate, 5 pure-Rust crates, 185/185 tests) checks Claude Design, Stitch, v0, Cursor & Figma Make against W3C DTCG, Figma, Penpot, DESIGN.md & A2UI 1.0 in ~309 us/screen: 0/50 false blocks, 50/50 caught, 94.3% auto-fix.",
+      "weighted_chars": 228,
+      "raw_chars": 228,
+      "urls": [],
+      "in_reply_to_position": 3
+    },
+    {
+      "position": 5,
+      "role": "links_and_replication",
+      "text": "4/ Paper & signed [G0-G12] source sheet (Signed Provenance · Self-Checked · CC0-1.0):\nhttps://research.openie.dev/papers/universal-coding-basis/\nhttps://research.openie.dev/sourcesheets/universal-coding-basis/",
+      "weighted_chars": 209,
+      "raw_chars": 209,
+      "urls": [
+        "https://research.openie.dev/papers/universal-coding-basis/",
+        "https://research.openie.dev/sourcesheets/universal-coding-basis/"
+      ],
+      "in_reply_to_position": 4
+    }
+  ]
+}

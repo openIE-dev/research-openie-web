@@ -2,9 +2,9 @@
   "version": "1.0.0",
   "storage_key": "oe-tutorials-v1",
   "tracks": [
-    { "id": "all", "label": "All 14 Labs", "count": 14 },
+    { "id": "all", "label": "All 17 Labs", "count": 17 },
     { "id": "avalanche", "label": "Communication Avalanche (1–5)", "count": 5 },
-    { "id": "core", "label": "Core OpenIE & Silicon Stack (6–14)", "count": 9 }
+    { "id": "core", "label": "Core OpenIE, Silicon & Basis Stack (6–17)", "count": 12 }
   ],
   "labs": [
     {
@@ -359,6 +359,96 @@
           ["Kit #8 Arm D In-Loop Grammar Mask", "298,175 -> 0 wasted tokens (-100%) · 44.19× faster · 45.22× RAPL cut (55,337 -> 1,223.7 µJ)"],
           ["Kit #9 Wasmtime 50.0.1 (330,000,004 fuel)", "1.000000× fuel (trap @ 330,000,003) vs 10.36× CLI RAPL (1.35 J L1 vs 14.00 J 64 MiB DRAM)"],
           ["1-Command Replication (@ d036b64)", "./kits/spec-fidelity-barrier/run_kit.sh && ./kits/standards-bridge/run_kit.sh"]
+        ]
+      }
+    },
+    {
+      "id": "lab-15-liquid-silicon-rtl-kv", "number": 15, "track": "core", "track_label": "Track B · Core OpenIE, Silicon & Basis Stack",
+      "title": "Phase-6 Liquid Silicon: Multiplier-Free Verilog-2005 PE & Cross-Vendor KV Teleportation",
+      "subtitle": "Lower solidified ternary + Pythagorean butterfly cores into 81,431 CMOS logic cells (0 DSP48), heal 512/512 RRNS cosmic-ray flips, and cut Qwen3-8B Decode joules 31.74× via WLIQKV01 KV teleportation.",
+      "study_id": "liquid-silicon", "paper_url": "/papers/liquid-silicon/", "tv_url": "/liquid-silicon/#phase6-workbench", "figures_url": "/replication/#liquid-silicon", "estimated_minutes": 7,
+      "key_concept": "Phase-6 Liquid Silicon locks 7 physical & formal substrates to 0-bit drift: liquid_silicon_pe lowers into 15,833 B multiplier-free Verilog-2005 RTL (81,431 Yosys CMOS cells, 2,011 DFFs, 512/512 Icarus lanes exact -> b46fa3c1…), while disaggregated WLIQKV01 (133,473 B) teleports 16-token Apple M3 Ultra Qwen3-8B prefill to Qualcomm QCM6490 for 31.74× lower Decode reported_j (22.4 mJ qcom_pmic vs 710.8 mJ Zen 5 RAPL) with 100% bit-exact KV BLAKE3 (3e59fcdab5a466a8…).",
+      "predict": {
+        "question": "When 16-token Qwen3-8B-Q4_K_M integer prefill runs on Apple M3 Ultra and teleports 133,473 B (WLIQKV01) for 8-token remote Decode, how does Qualcomm QCM6490 (qcom_pmic reported_j) compare against AMD Zen 5 (Linux RAPL reported_j)?",
+        "choices": [
+          { "label": "Tokens diverge after 2 steps due to ARM64 vs x86-64 FMA rounding differences", "ok": false, "why": "Solidified Qwen3-8B layers execute in pure integer Q24 (0 floats), locking both token streams and KV caches to the exact same BLAKE3 digest (3e59fcdab5a466a8…)." },
+          { "label": "Both hosts burn ~710 mJ because 8 autoregressive tokens execute identical instruction counts", "ok": false, "why": "Instruction parity does not mean equal package energy: QCM6490 runs inside a 2.89 W passive edge envelope vs desktop x86-64 package draw." },
+          { "label": "100% bit-exact token & KV parity at 22.4 mJ vs 710.8 mJ — 31.74× lower Decode Joules on QCM6490!", "ok": true, "why": "Exact match (liquid_disagg_m3_to_qcm6490.json)! QCM6490 decodes at 1,402 tok/s for 22,392 µJ qcom_pmic reported_j vs 710,763 µJ RAPL on Zen 5 (31.74× lower Decode Joules) with 0-bit KV drift." }
+        ]
+      },
+      "steps": [
+        { "step": 1, "kind": "predict", "title": "Predict Cross-Vendor KV & Joules", "prompt": "Predict token parity and Decode energy across Apple M3 Ultra -> AMD Zen 5 vs Qualcomm QCM6490." },
+        { "step": 2, "kind": "break", "title": "Trigger Float Drift & Unhealed Cosmic Flip", "prompt": "Select 'Cold Float / Unpack', toggle ON 'Cosmic-Ray Bit-Flip', and toggle OFF 'RRNS 6-Moduli Heal' to observe cross-vendor float drift and silent data corruption.", "goal": "Trigger Cold Float drift with an unhealed Cosmic-Ray Bit-Flip" },
+        { "step": 3, "kind": "repair", "title": "Lock 7th-Substrate Verilog PE + QCM6490 KV", "prompt": "Select '7th Substrate: Verilog-2005 PE (81,431 Cells)', switch Decode Target to 'M3 Ultra -> Qualcomm QCM6490 (22.4 mJ)', and toggle ON 'RRNS 6-Moduli Heal' to seal 7/7 parity and 31.74× lower Decode Joules!", "goal": "Activate Verilog-2005 PE + QCM6490 KV Decode + RRNS 6-Moduli Heal" },
+        { "step": 4, "kind": "verify", "title": "Verify Phase-6 Ed25519 Receipts", "prompt": "Compare your live simulation against all 18 Ed25519-signed receipt bundles and 10 choice-free Lean 4.36.0 theorems." }
+      ],
+      "verified_receipt": {
+        "suite": "Liquid Silicon Phase 6 · 10 Lean 4.36.0 Theorems · 18 Ed25519 Bundles", "headline": "7/7 substrates exact · 81,431 CMOS cells (0 DSP48) · 31.74× lower Decode J",
+        "metrics": [
+          ["7th Substrate Verilog-2005 PE", "15,833 B RTL · 81,431 Yosys cells · 2,011 DFFs · II=1 (b46fa3c1…)"],
+          ["Disaggregated Qwen3-8B KV (133,473 B)", "M3U->Zen5 710.8 mJ (5,910 t/s) vs QCM6490 22.4 mJ (31.74× cut)"],
+          ["RRNS + 3-of-4 BFT Self-Healing", "512 / 512 cosmic-ray corruptions healed · 0 retry round-trips"],
+          ["Online Titans LoRA Plasticity", "seL4 perms=\"r\" preserved · >1.35e8× i64 headroom · O(1) rollback"]
+        ]
+      }
+    },
+    {
+      "id": "lab-16-post-posix-kulisch-sel4", "number": 16, "track": "core", "track_label": "Track B · Core OpenIE, Silicon & Basis Stack",
+      "title": "Post-POSIX Single-Level Store, 4,352-Bit Kulisch Superaccumulator & 39-PD seL4 PTP Quorum",
+      "subtitle": "Eliminate 91.98 µs POSIX deserialization in 2.92 ns, rescue [1e16, 1.0, -1e16] from IEEE-754 rounding to 0.0 via [u64; 68], and lock Horizon H63 bidirectional PTP to 40 ns.",
+      "study_id": "numeric-regime-reconciliation", "paper_url": "/papers/numeric-regime-reconciliation/", "tv_url": "/hardware-constellation/#sel4-hil", "figures_url": "/replication/#sel4-hil-h62", "estimated_minutes": 7,
+      "key_concept": "WAIOS-SLS-ZC1 binds verified extents in 2.92 ns with 0 syscalls and 0 heap bytes (31,532× vs POSIX); Ring R8's 4,352-bit Kulisch superaccumulator ([u64; 68]) recovers exact 1.0 and +2.8709267e-21 J across every permutation where naive f64 rounds to 0.0 or -1.0 J; and Horizon H63 (@ 10060fb) shrinks 39-PD seL4 loader.img 4.25× to 3.70 MiB (696/696 rounds), converges bidirectional PTP from -24,960 ns to 40 ns (624×), and closes Slot O at q24_raw_dist_o = 0.",
+      "predict": {
+        "question": "When naive left-to-right IEEE-754 binary64 (53-bit significand) sums [1e16, 1.0, -1e16] — and when Alif Ensemble E7 upgrades from one-way TX timestamping to bidirectional IEEE 1588-2008 PTP servoing in Horizon H63 — what happens?",
+        "choices": [
+          { "label": "IEEE-754 f64 returns exact 1.0 (~15–17 decimal digits), while PTP stays near ~10,000 ns offset", "ok": false, "why": "At 1e16 (~2^53.15), ULP spacing is 2.0, so 1e16 + 1.0 rounds to even 1e16 and (1e16 + 1.0) - 1e16 evaluates to 0.0! Meanwhile hardware TX+RX CTXT servoing reaches tens of nanoseconds." },
+          { "label": "Both f64 and Kulisch return 1.0, while 39-PD seL4 requires a >15 MiB CapDL image", "ok": false, "why": "Naive f64 loses 100% of the +1.0 term on [1e16, 1.0, -1e16], and --gc-sections shrinks H63's 39-PD loader.img 4.25× from 15.72 MiB down to 3.70 MiB (1,210 CapDL objects)." },
+          { "label": "Naive f64 rounds [1e16, 1.0, -1e16] to 0.0 (vs exact 1.0 in 4,352-bit Kulisch) AND bidirectional PTP converges -24,960 ns -> 40 ns (624×)!", "ok": true, "why": "Exact match (Ring R8 & Horizon H63 @ 10060fb)! ExactF64Superaccumulator [u64; 68] is 100% order-invariant, and Synopsys DWMAC TX+RX CTXT servoing locks offset to 40 ns with Slot O q24_raw_dist_o = 0." }
+        ]
+      },
+      "steps": [
+        { "step": 1, "kind": "predict", "title": "Predict f64 Absorption & PTP", "prompt": "Test your intuition on 53-bit IEEE-754 significand absorption and hardware IEEE 1588-2008 clock servoing." },
+        { "step": 2, "kind": "break", "title": "Break POSIX Copy, f64 & Unservoed Clock", "prompt": "Select 'POSIX VFS read() + Heap Unpack (91.98 µs)', 'Naive IEEE-754 f64' on Order A [1e16, 1.0, -1e16] (watching it evaluate to 0.0!), and toggle OFF 'Horizon H63 39-PD + Bidir PTP' (-24,960 ns offset).", "goal": "Observe 91.98 µs POSIX unpack + f64 rounding to 0.0 + -24,960 ns clock offset" },
+        { "step": 3, "kind": "repair", "title": "Engage 2.92 ns SLS + Kulisch + H63 PTP", "prompt": "Switch to 'Post-POSIX WAIOS-SLS-ZC1 Extent (2.92 ns)', '4,352-Bit Kulisch Superaccumulator ([u64; 68])', and toggle ON 'Horizon H63 39-PD + Bidir PTP' (40 ns offset, 3.70 MiB, q24_raw_dist_o = 0)!", "goal": "Seal 2.92 ns SLS + 4,352-Bit Kulisch + Horizon H63 40 ns PTP & Slot O" },
+        { "step": 4, "kind": "verify", "title": "Verify H63 & Ring R8 Receipts", "prompt": "Compare your live state against Kits #12, #13 & #14 (@ 10060fb, 107 Quad-Stack / 148 total Lean 4.36.0 theorems)." }
+      ],
+      "verified_receipt": {
+        "suite": "Kits #12–#14 · Horizon H63 @ 10060fb · 107 Quad / 148 Lean 4.36 Theorems", "headline": "2.92 ns SLS (31,532×) · 4,352-bit exact Kulisch · -24,960 -> 40 ns PTP (624×)",
+        "metrics": [
+          ["WAIOS-SLS-ZC1 Zero-Copy Bind", "2.92 ns M3U (31,532×) · 3.58 ns Zen5 · 5.07 ns Thor · 0 B heap"],
+          ["Kulisch [u64; 68] (4,352-Bit)", "Exact 1.0 & +2.8709267e-21 J across all permutations (0 ULP)"],
+          ["QCM6490 QnnContext .bin + WG4", "466–506 µs zero-compile (2.47×–2.69× vs .dlc) · OpSDotAccSat 4454"],
+          ["Alif E7 Bidir PTP + 39-PD seL4", "-24,960 -> 40 ns (624×) · 3.70 MiB (4.25×) · 696/696 · dist_o = 0"]
+        ]
+      }
+    },
+    {
+      "id": "lab-17-n64-basis-lux-gate", "number": 17, "track": "core", "track_label": "Track B · Core OpenIE, Silicon & Basis Stack",
+      "title": "N64 Minimum Basis Nucleus (8×8 u64), 512/512 Spec ⊥ Impl Crucible & Lux ~309 µs Design Gate",
+      "subtitle": "Explore the 64-element orthogonal CS basis (0xffffffffffffffff), defeat 99.5% shared-context mutant escape with 512/512 EARS kills + 0-token CoW repair, and auto-fix 94.3% of UI violations in ~309 µs.",
+      "study_id": "universal-coding-basis", "paper_url": "/papers/universal-coding-basis/", "tv_url": "/automation-pipelines/#tco-break-even", "figures_url": "/constellation/#constellation-n64-basis", "estimated_minutes": 7,
+      "key_concept": "N64 v0.9.0 spans 24 software molecules across 8×8 orthogonal CS generators (one u64 bitmask = 0xffffffffffffffff), collapsing 384 6-language realizations 6.0× onto 64 coordinates (0/640 De Bruijn drift), killing 512/512 (100%) semantic AST mutants under Spec ⊥ Impl, repairing 12/12 multi-file SWE-sweep defects via CoW at 0 LLM tokens, lowering across 4-ISA + Wasm32 (320/320 exact), and pairing with Lux's ~309 µs/screen 0-LLM UI gate (0/50 false blocks, 94.3% deterministic auto-fix).",
+      "predict": {
+        "question": "Across 64 basis elements (512 non-equivalent AST mutants), 20 multi-file SWE-sweep workspaces, and 50 defective AI-generated UI screens, what happens when shared-context smoke specs and unguarded prompt-to-UI generation are replaced by N64 v0.9.0 + Lux?",
+        "choices": [
+          { "label": "Mutant kills reach ~80%, while fixing multi-file bugs and UI tokens still requires 3–5 frontier LLM retries per file", "ok": false, "why": "Both ucb-factory CoW auto-repair (12/12 workspaces) and lux-gate UI repair (94.3% of violations in ~309 µs/screen) execute deterministically with 0 LLM calls!" },
+          { "label": "Context isolation kills 512/512 mutants, but Lux falsely blocks ~20% of clean golden UI screens", "ok": false, "why": "Across all 50 clean golden reference screens, lux-gate records 0/50 (0.0%) false blocks while catching 50/50 defective screens." },
+          { "label": "512/512 (100%) EARS mutant kills, 12/12 zero-token CoW SWE-sweep repairs, AND ~309 µs/screen 0-LLM Lux gate (0/50 false blocks, 94.3% auto-fix)!", "ok": true, "why": "Exact match (Kit #17 · N64 v0.9.0 & Lux)! Context-isolated EARS specs refuse 64/64 vacuous specs and kill 512/512 mutants, ucb-sweep + CoW heals 12/12 workspaces at 0 tokens, and lux-gate enforces DTCG/Figma/Penpot/DESIGN.md/A2UI 1.0 in ~309 µs." }
+        ]
+      },
+      "steps": [
+        { "step": 1, "kind": "predict", "title": "Predict N64 Crucible & Lux Gate", "prompt": "Predict how Spec ⊥ Impl EARS oracles, ucb-sweep CoW repair, and the ~309 µs Lux UI gate perform with 0 runtime LLM tokens." },
+        { "step": 2, "kind": "break", "title": "Trigger Mutant Escape & 36% UI Drift", "prompt": "Select 'Shared-Context Smoke Spec (99.5% Escape)', 'Stateless Token Sweep (~4.7% Recall)', and toggle OFF 'Lux ~309 µs UI Gate' to watch semantic mutants and broken UI tokens slip through.", "goal": "Observe 99.5% shared-spec escape + ~4.7% token sweep + unguarded 36% UI drift" },
+        { "step": 3, "kind": "repair", "title": "Seal 512/512 N64 + CoW Sweep + Lux Gate", "prompt": "Switch to 'Spec ⊥ Impl EARS Crucible (512/512 Killed)', 'ucb-sweep + CoW Auto-Repair (12/12 · 0 Tokens)', and toggle ON 'Lux ~309 µs UI Gate (94.3% Fix)' (click any cell on the 8×8 u64 matrix to inspect its CS stratum)!", "goal": "Lock 512/512 N64 mutant kill + 12/12 0-token CoW repair + ~309 µs Lux UI gate" },
+        { "step": 4, "kind": "verify", "title": "Verify Kit #17 & cleanroom-receipt/1", "prompt": "Compare your live N64 + Lux telemetry against Kit #17 (ucb-form v0.9.0, 4-ISA + Wasm32 320/320, and cleanroom-receipt/1)." }
+      ],
+      "verified_receipt": {
+        "suite": "Kit #17 · N64 v0.9.0 (12 Crates) & Lux Control Plane (5 Crates · 185/185 Tests)", "headline": "512/512 mutant kill · 12/12 0-token CoW SWE-sweep · ~309 µs Lux (94.3% fix)",
+        "metrics": [
+          ["N64 8×8 Minimum Basis (u64)", "24 molecules -> 0xffffffffffffffff (64/64) · 384->64 (6.0×) · 0/640 drift"],
+          ["Spec ⊥ Impl & SWE-sweep", "512/512 mutants killed (64/64 vacuous refused) · 12/12 CoW @ 0 tokens"],
+          ["ucb-form & ucb-omni v0.9.0", "Q32.32 + Hopcroft dim(P) · ARM64/x86-64/RV64IM/Wasm32 320/320 exact"],
+          ["Lux Design Gate & Receipts", "~309 µs/screen · 0/50 false blocks · 94.3% auto-fix · cleanroom-receipt/1"]
         ]
       }
     }

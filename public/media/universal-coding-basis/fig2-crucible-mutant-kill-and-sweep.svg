@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="760" viewBox="0 0 1240 760" role="img" aria-labelledby="ucb2-t ucb2-d">
+  <title id="ucb2-t">Context-Isolated 512/512 AST Mutant Crucible, Unprompted SWE-sweep Auto-Repair, and 1,000-Step Dark Campaign</title>
+  <desc id="ucb2-d">Two-panel empirical comparison. Left panel contrasts naive shared-context testing (99.5 percent mutant escape, 199/200 survivors) and stateless LLM SWE-sweep (~4.7 percent recall) against N64 Spec isolated from Impl (512/512 = 100.0 percent mutant kill, 64/64 vacuous specs refused, 20/20 workspace precision/recall in 959 us, and 12/12 CoW auto-repairs at 0 LLM tokens). Right panel shows the 1,000-step Zipf(0.85) dark factory campaign crossing stateless loops at N* = 4 (15.62x analytical est_j reduction, 93.18 percent G0 hit rate, 62/62 CoW rollbacks with 0 live corruptions).</desc>
+  <defs>
+    <linearGradient id="bg-ucb2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="55%" stop-color="#0a192f"/>
+      <stop offset="100%" stop-color="#062522"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1240" height="760" rx="16" fill="url(#bg-ucb2)"/>
+
+  <!-- Header -->
+  <text x="32" y="42" fill="#f8fafc" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="17.8" font-weight="800">Context-Isolated 512/512 Mutant Crucible, Unprompted SWE-sweep, &amp; 1,000-Step Dark Factory</text>
+  <text x="32" y="66" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11.4">Section 3 · Spec ⊥ Impl Semantic Mutant Kill, Zero-Token Multi-File Defect Discovery, &amp; Zipf(0.85) Amortization (N* = 4)</text>
+  <rect x="1032" y="22" width="176" height="32" rx="16" fill="#0d1729" stroke="#34d399" stroke-width="1.5"/>
+  <text x="1120" y="43" fill="#34d399" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">CRUCIBLE · FIG 2</text>
+
+  <!-- LEFT PANEL: Mutant Kill & SWE-sweep Asymmetry -->
+  <rect x="28" y="88" width="580" height="584" rx="14" fill="#0c1629" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="48" y="118" fill="#22d3ee" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14.5" font-weight="800">A · Semantic Mutant Kill &amp; Unprompted Repo Sweep</text>
+  <text x="48" y="138" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.8">Eliminating Goodhart shared-context collusion &amp; localization cliffs</text>
+
+  <!-- Bar 1: Shared-Context Naive LLM Tests -->
+  <text x="48" y="174" fill="#fda4af" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="12.2" font-weight="700">1. Shared-Context Self-Written Tests (Kit #8 Arm A)</text>
+  <rect x="48" y="184" width="520" height="28" rx="6" fill="#1e293b"/>
+  <rect x="48" y="184" width="6" height="28" rx="3" fill="#f43f5e"/>
+  <text x="64" y="203" fill="#fda4af" font-family="ui-monospace, monospace" font-size="11" font-weight="700">0.5% killed (199 / 200 semantic mutants ESCAPED — 99.5%)</text>
+
+  <!-- Bar 2: N64 Spec != Impl Crucible -->
+  <text x="48" y="242" fill="#6ee7b7" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="12.2" font-weight="700">2. N64 Context-Isolated Crucible (Spec ⊥ Impl · EARS)</text>
+  <rect x="48" y="252" width="520" height="28" rx="6" fill="#064e3b"/>
+  <rect x="48" y="252" width="520" height="28" rx="6" fill="#10b981" fill-opacity="0.38" stroke="#34d399" stroke-width="1.2"/>
+  <text x="60" y="271" fill="#ecfdf5" font-family="ui-monospace, monospace" font-size="11" font-weight="700">100.0% killed (512 / 512 mutants · 64 / 64 vacuous refused)</text>
+
+  <!-- Bar 3: Stateless LLM Unprompted SWE-sweep -->
+  <text x="48" y="314" fill="#fde68a" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="12.2" font-weight="700">3. Stateless Token-Loop Unprompted SWE-sweep [Literature]</text>
+  <rect x="48" y="324" width="520" height="28" rx="6" fill="#1e293b"/>
+  <rect x="48" y="324" width="25" height="28" rx="4" fill="#f59e0b"/>
+  <text x="82" y="343" fill="#fde68a" font-family="ui-monospace, monospace" font-size="11" font-weight="700">~4.7% recall (85% static context token re-ingestion)</text>
+
+  <!-- Bar 4: ucb-sweep + ucb-factory -->
+  <text x="48" y="382" fill="#6ee7b7" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="12.2" font-weight="700">4. ucb-sweep + ucb-factory (20 Multi-File Workspaces)</text>
+  <rect x="48" y="392" width="520" height="28" rx="6" fill="#064e3b"/>
+  <rect x="48" y="392" width="520" height="28" rx="6" fill="#22d3ee" fill-opacity="0.32" stroke="#22d3ee" stroke-width="1.2"/>
+  <text x="60" y="411" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="11" font-weight="700">100.0% P/R (12/12 CoW repaired · 959 µs total · 0 LLM tok)</text>
+
+  <!-- Defect Taxonomy Box inside Left Panel -->
+  <rect x="48" y="442" width="540" height="210" rx="10" fill="#111d35" stroke="#475569" stroke-width="1.2"/>
+  <text x="64" y="466" fill="#fbbf24" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="12.4" font-weight="800">12 Hidden Multi-File Defects Caught &amp; CoW-Repaired + Legacy Estate</text>
+  <text x="64" y="490" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.5">• UCB-DEF-G3: Cross-file ms -&gt; sec 1000x unit mismatch (Rust)</text>
+  <text x="64" y="510" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.5">• UCB-DEF-M7 / M0: VC4 arity drift (TS) &amp; div-by-zero shard (Rust)</text>
+  <text x="64" y="530" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.5">• UCB-DEF-T2 / T6 / T7: Mutex across .await, no timeout, N/2 split-brain</text>
+  <text x="64" y="550" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.5">• UCB-DEF-S2 / E1 / E2 / E5: Descriptor leak, SQL taint, HMAC timing</text>
+  <text x="64" y="570" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.5">• UCB-DEF-R7 / G0: Unframed BLAKE3 pair &amp; vacuous assert_eq!(x, x)</text>
+  <text x="64" y="596" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="10.7" font-weight="700">+ Legacy Estate (ucb-legacy): 16/16 COBOL COMP-3, FORTRAN 77, C89,</text>
+  <text x="64" y="616" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="10.7" font-weight="700">  PL/SQL modules -&gt; 128/128 bit-exact replay · 64/64 mutants killed</text>
+  <text x="64" y="636" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.3">  Scope: Fixed-N in-repo benchmark corpora (SAP-F3 honesty ledger)</text>
+
+  <!-- RIGHT PANEL: 8-Station Factory & 1,000-Step Dark Campaign -->
+  <rect x="632" y="88" width="580" height="584" rx="14" fill="#0c1629" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="652" y="118" fill="#fde68a" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="14.5" font-weight="800">B · 128 B UCB1 Quorum &amp; 1,000-Step Zipf(0.85) Campaign</text>
+  <text x="652" y="138" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.8">Proposer ⊥ Specifier ⊥ Gatekeeper ⊥ Memory (analytical est_j)</text>
+
+  <!-- Mini Trajectory Chart -->
+  <rect x="652" y="156" width="540" height="252" rx="10" fill="#08101f" stroke="#334155" stroke-width="1.2"/>
+  <line x1="710" y1="370" x2="1164" y2="370" stroke="#475569" stroke-width="1.2"/>
+  <line x1="710" y1="180" x2="710" y2="370" stroke="#475569" stroke-width="1.2"/>
+  <text x="702" y="188" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="9.8" text-anchor="end">5.0k J</text>
+  <text x="702" y="250" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="9.8" text-anchor="end">1.0k J</text>
+  <text x="702" y="312" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="9.8" text-anchor="end">320 J</text>
+  <text x="702" y="370" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="9.8" text-anchor="end">5 J</text>
+  <text x="710" y="388" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="9.8" text-anchor="middle">Step 1</text>
+  <text x="800" y="388" fill="#fbbf24" font-family="ui-monospace, monospace" font-size="9.8" font-weight="700" text-anchor="middle">N*=4</text>
+  <text x="920" y="388" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="9.8" text-anchor="middle">Step 100</text>
+  <text x="1040" y="388" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="9.8" text-anchor="middle">Step 500</text>
+  <text x="1154" y="388" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="9.8" text-anchor="middle">Step 1000</text>
+
+  <!-- Stateless LLM linear climb -->
+  <polyline points="710,366 800,342 920,285 1040,228 1154,186" fill="none" stroke="#f43f5e" stroke-width="2.6" stroke-dasharray="6,4"/>
+  <text x="1146" y="176" fill="#fda4af" font-family="ui-monospace, monospace" font-size="10.2" font-weight="700" text-anchor="end">Stateless Loop: 5,000.0 J est_j</text>
+
+  <!-- N64 Gated Crystallization curve -->
+  <polyline points="710,365 800,340 920,322 1040,313 1154,310" fill="none" stroke="#34d399" stroke-width="3"/>
+  <circle cx="800" cy="341" r="5" fill="#fbbf24"/>
+  <text x="812" y="356" fill="#fde68a" font-family="ui-monospace, monospace" font-size="10.2" font-weight="700">Crosses at N* = 4</text>
+  <text x="1150" y="301" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="10.4" font-weight="700" text-anchor="end">N64 Cascade: 320.0 J (15.62x cut · 93.18% G0)</text>
+
+  <!-- Key Campaign & Physical Shunt Anchors -->
+  <rect x="652" y="424" width="540" height="228" rx="10" fill="#111d35" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="668" y="448" fill="#6ee7b7" font-family="Inter, 'DejaVu Sans', sans-serif" font-size="12.4" font-weight="800">Orthogonal Energy &amp; Integrity Scorecard (SAP-F1..SAP-F8: 8/8 Pass)</text>
+  <text x="668" y="472" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="10.6">• Physical Shunt (measured_j, Thor TI INA3221): 9.17 nJ G0 net dynamic</text>
+  <text x="668" y="492" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.6">  vs. 0.357 J cold RepoFormJepa synthesis (38.96M× dynamic drop)</text>
+  <text x="668" y="514" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="10.6">• Physical Gate (measured_j, Kria KV260 INA260): 11,428 pJ wca.commit.v1</text>
+  <text x="668" y="536" fill="#fde68a" font-family="ui-monospace, monospace" font-size="10.6">• 128 B UCB1 Binary Wire: 927.3 µJ vs. 69.89 mJ JSON (75,374× DES-10)</text>
+  <text x="668" y="558" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.6">• Dark Campaign Integrity: 62/62 faulty proposals CoW-rolled back,</text>
+  <text x="668" y="578" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.6">  0 live corruptions, 0/40 prefix-poisoning regressions, SPC 100.0%</text>
+  <text x="668" y="602" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.3">• Non-Mixing Invariant: measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered</text>
+  <text x="668" y="622" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.3">• Interface Economics: Accounted ⊥ Modeled ⊥ Survey (never summed)</text>
+
+  <!-- Bottom Strip -->
+  <rect x="28" y="688" width="1184" height="50" rx="10" fill="#091526" stroke="#22d3ee" stroke-opacity="0.4" stroke-width="1.2"/>
+  <text x="620" y="718" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11.1" font-weight="700" text-anchor="middle">Event-Log Seal (1,000 Steps): SHA-256 a7cc9bdf260b610e063f006c7a74450f9c2329f34bef99ac9797032998949dfd · Good-Turing Unseen Mass u_hat = 0.0</text>
+</svg>

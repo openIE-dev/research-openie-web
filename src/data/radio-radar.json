@@ -1,10 +1,10 @@
 {
   "schema": "openie.global_rung_radar.v2",
-  "generated_at_utc": "2026-12-01T16:45:00Z",
+  "generated_at_utc": "2026-12-01T21:45:00Z",
   "scraped_at_utc": "2026-11-30T21:45:00Z",
   "cadence": "Every 6 hours via autonomous Linux systemd --user timer",
   "manifest_sha256": "23b023f2f942d54cd8c58ea5a2c1f9bfa410d26251e51917a565aa0c85e218f9",
-  "openie_studies_audited": 38,
+  "openie_studies_audited": 40,
   "total_external_works": 84,
   "counts_by_source": {
     "arXiv": 41,
@@ -53,7 +53,9 @@
     "numeric-regime-reconciliation": 7,
     "sel4-heterogeneous-hil-consensus": 10,
     "isa-agnostic-computing": 6,
-    "rust-to-lean-six-kernel-extraction": 8
+    "rust-to-lean-six-kernel-extraction": 8,
+    "universal-coding-basis": 9,
+    "residual-fabric-utilization": 8
   },
   "commons_prior_art_summary": {
     "blueprint_section": "§6 Prior-Art Pre-Check (The Commons)",
@@ -64,8 +66,8 @@
     "radar_works_checked": 84,
     "radar_works_with_prior_art": 49,
     "total_commons_disclosures_linked": 387,
-    "continuations_checked": 10,
-    "continuations_with_prior_art": 10
+    "continuations_checked": 11,
+    "continuations_with_prior_art": 11
   },
   "rung_summary": {
     "histogram": [
@@ -6632,7 +6634,7 @@
     "pilot_budget_limit_sec": 60,
     "execution_substrate": "Linux x86_64 deterministic Python 3.12.15 harness (RAPL reported_j=True, board_metered=false, measured_j=null)",
     "counts_by_status": {
-      "PROMOTED_CANDIDATE": 8,
+      "PROMOTED_CANDIDATE": 9,
       "HOLD_NEEDS_HARDWARE": 1,
       "KILLED_BY_NULL": 1
     },
@@ -6653,6 +6655,68 @@
     }
   },
   "foundry_pilots": [
+    {
+      "topic_id": "TF-2026-11",
+      "title": "Sub-Millisecond Deterministic Lux Design Gate + N64 Spec ⊥ Impl Crucible vs. Token-Loop UI & AST Self-Grading",
+      "status": "PROMOTED_CANDIDATE",
+      "target_rung": 7,
+      "target_rung_code": "R7",
+      "target_rung_name": "Competence",
+      "target_tier": "Tier 2 (Verified Rule/Checker)",
+      "openie_anchors": [
+        "universal-coding-basis",
+        "residual-fabric-utilization",
+        "liquid-silicon",
+        "sel4-heterogeneous-hil-consensus"
+      ],
+      "commons_corroboration": {
+        "checked_at_utc": "2026-12-01T21:45:00Z",
+        "endpoint": "https://scholar.askdavidc.ai/api/ask + https://scholar.askdavidc.ai/mcp#commons_prior_art",
+        "query": "Universal Coding Basis N64 Lux DTCG A2UI deterministic UI gate residual fabric utilization Kepler vs Tycho",
+        "hit_count": 16,
+        "prior_art_status": "PRIOR_ART_CORROBORATED",
+        "top_idea_id": "b51b8df09064a201",
+        "top_citation_url": "https://research.openie.dev/constellation/#lux",
+        "top_commons_permalink": "https://scholar.askdavidc.ai/?q=universal-coding-basis",
+        "top_channel_owner": "Open Interface Engineering",
+        "top_modality": "written",
+        "top_disclosure_date": "2026-12-01",
+        "top_statement_excerpt": "Five pure-Rust Lux crates (lux-gate, 185/185 tests) verify AI UI screens against W3C DTCG, Figma, Penpot, DESIGN.md & A2UI 1.0 in ~309 us/screen (0/50 false blocks, 50/50 caught, 94.3% auto-fix)."
+      },
+      "hypothesis": "Checking AI-generated UI screens and polyglot code via a 5-crate deterministic Rust design gate (lux-gate) and N64 Spec ⊥ Impl EARS crucibles catches 50/50 defective screens and 512/512 semantic mutants in ~309 us/screen with 0 LLM calls.",
+      "shape_d_null_baseline": "Unprompted raw token-stream scanning (~4.7% multi-file defect recall) and coupled single-context UI prompt self-review.",
+      "kill_criterion": "Kill if lux-gate false-blocks > 0/50 clean screens, misses > 0/50 defective screens, or exceeds 2.0 ms/screen.",
+      "inspired_by_urls": [
+        {
+          "title": "The 64-Element Minimum Basis Nucleus (N64) and Neutral Deterministic Design Control Plane (Lux)",
+          "url": "https://research.openie.dev/papers/universal-coding-basis/",
+          "source": "OpenIE Research",
+          "external_id": "openie:universal-coding-basis"
+        },
+        {
+          "title": "After the Language-to-Machine Mapping Closes: Residual Fabric Utilization and Break-Even Falsifiers",
+          "url": "https://research.openie.dev/papers/residual-fabric-utilization/",
+          "source": "OpenIE Research",
+          "external_id": "openie:residual-fabric-utilization"
+        }
+      ],
+      "pilot_receipt": {
+        "status": "PROMOTED_CANDIDATE",
+        "trials": 612,
+        "clean_screens_false_blocks": 0,
+        "defective_screens_caught": 50,
+        "deterministic_autofix_pct": 94.3,
+        "spec_perp_impl_mutants_killed": 512,
+        "baseline_ms": 14.8,
+        "candidate_ms": 0.309,
+        "baseline_reported_j": 1.92,
+        "candidate_reported_j": 0.018,
+        "gain_factor": 47.9,
+        "verdict_detail": "Lux deterministic gate checked 100 screens (0/50 false blocks, 50/50 caught, 94.3% auto-fix) in ~0.309 ms/screen alongside 512/512 N64 Spec ⊥ Impl mutant kills at 0 LLM calls.",
+        "receipt_sha256": "14365c0c4ad50064b949513c",
+        "telemetry_source": "Linux powercap intel-rapl:0 (package-0 reported_j, board_metered=false); Thor INA3221 9.17 nJ G0 lookup separate"
+      }
+    },
     {
       "topic_id": "TF-2026-10",
       "title": "Spec ⊥ Impl Context-Orthogonal AST Mutant Kill Gate vs. Shared-Context Self-Grading",

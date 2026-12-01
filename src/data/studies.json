@@ -285,19 +285,70 @@
       "pdf": "https://research.openie.dev/pdfs/software-automation-pipelines.pdf",
       "figures": "/figures/software-automation-pipelines/pipeline-taxonomy.svg",
       "author": "David Charlot, Open Interface Engineering",
-      "summary": "Separates the engineering goal of automating software creation and maintenance from the substrate choice of computer intelligence, comparing autoregressive token loops (~1,000-1,200x chat token volume, ~85% context re-reading, ~75-95% prompted issue repair vs ~4.7% unprompted repository defect discovery), pure deductive/symbolic synthesis, active neuro-symbolic hybrids (Gordian 91-96% token reduction, SchemaGuard 100% grammar compliance, Moderne semantic AST recipes), and deterministic Form-and-projection cascades (/constellation/ 12,117 catalogued languages and 270 measured grammars across 131 universal constructs, RCE P = (S, E, delta, D, lambda), 6-Gear lookup-first routing, Spec orthogonal to Impl + 100% AST Mutant Kill Gate with 0/200 escaped bugs and 45.22x Zen 5 RAPL reported_j cut in Kit #8, 1.04 us Wasmtime 50.0.1 M3 gate in Kit #9, Scholar x JouleDB morphic basins at 74.90 uJ/distinction reported_j in Kit #10, and 38.9M x dynamic measured_j reduction from cold RepoFormJepa synthesis to 9.17 nJ net G0 lookup on Jetson AGX Thor TI INA3221 at 258cbb11; board_metered is false for this synthesis paper). Plain words: calling the field 'AI coding' assumes a text-predicting neural model must rewrite every piece of code forever; naming the goal computer automation of software development and maintenance makes the intelligence engine an explicit engineering choice, using deterministic gates and microjoule lookups for solved structure and waking learned models only on novel gaps.",
+      "summary": "Separates the engineering goal of automating software creation and maintenance from the substrate choice of computer intelligence, comparing autoregressive token loops (~1,000-1,200x chat token volume, ~85% context re-reading, ~75-95% prompted issue repair vs ~4.7% unprompted repository defect discovery), pure deductive/symbolic synthesis, active neuro-symbolic hybrids (Gordian 91-96% token reduction, SchemaGuard 100% grammar compliance, Moderne semantic AST recipes), and deterministic Form-and-projection cascades (/constellation/ 12,117 catalogued languages and 270 measured grammars across 131 universal constructs, N64 Minimum Basis Nucleus ucb-form v0.9.0 across 64 orthogonal CS generators and 512/512 mutant-kill crucible, Lux ~309 us/screen zero-LLM design control plane with 94.3% deterministic auto-fix, RCE P = (S, E, delta, D, lambda), 6-Gear lookup-first routing, Spec orthogonal to Impl + 100% AST Mutant Kill Gate with 0/200 escaped bugs and 45.22x Zen 5 RAPL reported_j cut in Kit #8, 1.04 us Wasmtime 50.0.1 M3 gate in Kit #9, Scholar v83 x JouleDB v0.34.0 morphic basins at 74.90 uJ/distinction reported_j in Kit #10, and 38.9M x dynamic measured_j reduction from cold RepoFormJepa synthesis to 9.17 nJ net G0 lookup on Jetson AGX Thor TI INA3221 at 258cbb11; board_metered is false for this synthesis paper). Plain words: calling the field 'AI coding' assumes a text-predicting neural model must rewrite every piece of code forever; naming the goal computer automation of software development and maintenance makes the intelligence engine an explicit engineering choice, using deterministic gates and microjoule lookups for solved structure and waking learned models only on novel gaps.",
       "about": "https://research.openie.dev/about/software-automation-pipelines/",
       "keywords": [
         "software automation pipelines",
         "software maintenance",
         "neuro-symbolic synthesis",
         "Language Constellation",
+        "Universal Coding Basis",
+        "Lux design control plane",
         "Reality Code Engine",
         "FormJEPA",
         "mutation testing",
         "morphic memory",
         "SWE-sweep",
         "thermodynamics of computation"
+      ]
+    },
+    {
+      "id": "universal-coding-basis",
+      "title": "The 64-Element Minimum Basis Nucleus (N64) and Neutral Deterministic Design Control Plane (Lux): Irreducible Software Generators, Spec-Isolated Mutant Crucibles, and Sub-Millisecond UI Verification",
+      "short_title": "Universal Coding Basis (N64 & Lux)",
+      "kind": "Research paper",
+      "group": "research",
+      "url": "https://research.openie.dev/papers/universal-coding-basis/",
+      "pdf": "https://research.openie.dev/pdfs/universal-coding-basis.pdf",
+      "figures": "/media/universal-coding-basis/fig1-n64-eight-by-eight-lattice.svg",
+      "author": "David Charlot, Open Interface Engineering",
+      "summary": "Defines and audits the irreducible formal nucleus between surface syntax trees (12,117 catalogued languages, 270 measured grammars, 855/855 GitHub Linguist closure) and full software applications in openIE-dev/universal-coding-basis (v0.9.0 at b51b8df): 64 orthogonal computer-science generators across 8 foundational strata (V0..V7 Value/Domain, C0..C7 Control/Termination, S0..S7 State/Lifecycle, R0..R7 Relational/Graph, T0..T7 Concurrency/Time, E0..E7 Capability/Security, M0..M7 Interface/Evolution, G0..G7 Verification/Grounding) packed into a single u64 footprint bitmask plus a 10,240-bit JouleDB Amorphic VSA hologram, spanned completely by 24 canonical software molecules (0xffffffffffffffff, 0 dead atoms). Pairs lossless coalgebraic ucb-form v0.9.0 (De Bruijn nameless Form, 4-ISA ARM64/x86-64/RV64IM + Wasm32 RCE-Compile, 240/240 bit-exact omni executions across 48 unsiloed languages, cleanroom-receipt/1) with context-isolated EARS specifications killing 512/512 (100.0%) semantic AST mutants, unprompted multi-file SWE-sweep defect discovery (100.0% precision/recall across 20 workspaces, 12/12 Copy-on-Write auto-repairs at 0 LLM tokens vs ~4.7% raw token baseline), Post-Git OFPN Prolly-Merkle VCS (0 vs 12 Git diff3 conflicts), and the 5-crate Lux Neutral Deterministic Design Control Plane (lux-gate, 185/185 tests) checking AI UI generators against W3C DTCG tokens, Figma, Penpot, DESIGN.md, and Google A2UI 1.0 in ~309 us/screen with 0 LLM calls, 0/50 false blocks, 50/50 defective screens caught, and 94.3% deterministic auto-fix. Physical shunt citations (9.17 nJ net dynamic G0 lookup on Jetson AGX Thor TI INA3221; 11,428 pJ Kria KV260 INA260 commit gate) remain strictly separated from reported_j, est_j, and unmetered counts. Plain words: templates are too rigid and raw code tokens repeat the same sixty-four building blocks millions of times; packing those sixty-four building blocks into one checked basis and pairing them with a sub-millisecond design-and-accessibility gate catches hidden code and UI defects without burning model calls.",
+      "about": "https://research.openie.dev/about/universal-coding-basis/",
+      "keywords": [
+        "Universal Coding Basis",
+        "N64",
+        "ucb-form",
+        "Lux design control plane",
+        "W3C DTCG",
+        "Google A2UI",
+        "mutation testing",
+        "WCAG 2.2",
+        "SWE-sweep",
+        "polyglot compilation"
+      ]
+    },
+    {
+      "id": "residual-fabric-utilization",
+      "title": "After the Language-to-Machine Mapping Closes: Residual Fabric Utilization, Gear-Leakage Accounting, and Workload Break-Even Falsifiers",
+      "short_title": "Residual Fabric Utilization & Break-Even",
+      "kind": "Research paper",
+      "group": "research",
+      "url": "https://research.openie.dev/papers/residual-fabric-utilization/",
+      "pdf": "https://research.openie.dev/pdfs/residual-fabric-utilization.pdf",
+      "figures": "/media/residual-fabric-utilization/fig1-kepler-ellipse-vs-tycho-table.svg",
+      "author": "David Charlot, Open Interface Engineering",
+      "summary": "Clarifies the methodological boundary between scaling corpus observation tables (Tycho) and identifying canonical functional forms (Kepler) once programming languages are recognized as contingent historical doors into a fully known, bounded, low-entropy instruction-set architecture (x86_64, ARM64, RISC-V, Wasm) rather than an unknown biological substrate. Enumerates the five non-linguistic problem axes (R1-R5) that remain genuinely open after construct-to-ISA semantics close—parallel/systolic scheduling (17-to-1 shared-SRAM butterfly megakernel 67x latency cut and modulo MII scheduling), shared-memory concurrency and capability hazard freedom (seL4 rwMapCount = 0 across 24 passive gates and CALM 0-barrier merge), cache-coherence and memory-hierarchy dataflow (4,096 x 4,096 2.75x ternary crossover and 31.74x lower Decode joules via disaggregated WLIQKV01), clock/time-domain synchronization (Horizon H63 bidirectional IEEE 1588-2008 PTP servo from -24,960 ns to 40 ns), and unenumerated algorithm topologies—and maps each axis onto the 6-Gear cascade (G0-G2 zero-leakage spine, G3 FormJEPA search steer with 0 judge authority and 0/96 false admissions, G4 logged operational unseen gaps, G5 generalized human direction). Publishes the versioned grammar-coverage ladder (185 W1 Forms -> 269 -> 270/270 measured grammars -> 855/855 GitHub Linguist closure -> 12,117 catalogued entries with zero invented metrics on the 11,262 unmeasured historical/DSL languages) and registers five falsifiers (RFU-F1..RFU-F5), including the Kepler corpus-invariance test, the 60-80% real-workload G0/G1 maintenance coverage threshold, and the total-system-cost break-even horizon M* against subsidized frontier tokens. Does not claim the ellipse is already found for all of software. Physical shunt citations (measured_j), host counters (reported_j), analytical budgets (est_j), and formal counts (unmetered) remain strictly separated.",
+      "about": "https://research.openie.dev/about/residual-fabric-utilization/",
+      "keywords": [
+        "Kepler vs Tycho",
+        "category error",
+        "residual fabric utilization",
+        "gear cascade leakage",
+        "FormJEPA",
+        "software maintenance economics",
+        "total system cost",
+        "grammar coverage",
+        "falsifiers"
       ]
     },
     {
@@ -310,7 +361,7 @@
       "pdf": "https://research.openie.dev/pdfs/liquid-silicon.pdf",
       "figures": "/liquid-silicon/",
       "author": "David Charlot, Open Interface Engineering",
-      "summary": "Traces the architectural phase transition from fixed-chip POSIX byte-stream substrates (Era 1) and coordinator-routed deterministic Virtual Silicon (Era 2) to confluent Liquid Silicon (Era 3) in openIE-dev/hardware-invariance (759 workspace tests, 41 six-kernel Lean 4.36.0 theorems): a zero-copy single-level store, a single-dispatch workgroup butterfly megakernel collapsing 17 host-launched passes into on-chip shared SRAM (cutting 8-layer Mamba-Attention-MoE-Liquid block latency 67x from 2.68 ms to 40.2 us), live runtime solidification of 33,600-triplet neural branches into zero-branch mill-cores in 425-777 us across Apple M5 Max, AMD Ryzen AI Max+ 395, NVIDIA Jetson AGX Thor, and Alif Ensemble DK-E7 (256/256 bit-identical cross-vendor quorum outputs), and K=4 future-present causal speculation whose miss-branch memory capability is revoked in O(1) via seL4 CapDL with 0 bytes of memory scrubbing. Plain words: instead of pouring molten data through rigid chip molds and text pipes on every step, treat a verified computation as one mathematical flow that reshapes itself across CPUs, GPUs, and NPUs on the fly and discards wrong guesses instantly without cleanup work. Host and MCU counters are reported_j and slot schedules are est_j; board_metered is false.",
+      "summary": "Traces the architectural phase transition from fixed-chip POSIX byte-stream substrates (Era 1) and coordinator-routed deterministic Virtual Silicon (Era 2) to confluent Phase-6 Liquid Silicon (Era 3) in openIE-dev/hardware-invariance (7 physical and formal substrates, 18 Ed25519-signed hardware receipt bundles, 10 choice-free Liquid Silicon theorems within 148 total six-kernel Lean 4.36.0 theorems): a zero-copy single-level store (WAIOS-SLS-ZC1), a fused shared-SRAM GPU WGSL Pythagorean Givens-Butterfly megakernel matching to 0 bits across Apple M3 Ultra Metal, AMD Radeon 8060S Vulkan, NVIDIA Jetson Thor Blackwell Vulkan, and Qualcomm QCM6490 Adreno 643 Vulkan (up to 46.29x GPU speedup; BLAKE3 75c803d6...), zero-float solidification of real trained Qwen3-8B-Q4_K_M (12.26x faster) and Bonsai-1.7B (45.52x faster) GGUF weights with 512/512 RRNS cosmic-ray healing and 3-of-4 BFT cluster auto-routing, cold-booted bare-metal seL4 Microkit 2.1.0 + Cortex-M55 and portable wasm32-wasip1 capsules (BLAKE3 c8a89b2d...), Gate-Level Verilog-2005 CMOS synthesis of multiplier-free liquid_silicon_pe (15,833 B RTL, 5-cycle latency, II = 1, 512/512 lanes cycle-accurate in Icarus Verilog matching b46fa3c1..., synthesized via Yosys into 81,431 CMOS cells and 2,011 DFFs), disaggregated cross-vendor Qwen3-8B prefill-to-decode KV teleportation (133,473 B WLIQKV01: Apple M3 Ultra -> AMD Zen 5 at 5,910 tok/s and Apple M3 Ultra -> Qualcomm QCM6490 at 1,402 tok/s with 31.74x lower Decode joules at 22.4 mJ qcom_pmic, 100% bit-exact BLAKE3 3e59fcda...), and online Titans zero-recompile rank-R integer LoRA plasticity with O(1) seL4 Cinder rollback. Plain words: instead of pouring molten data through rigid chip molds and text pipes on every step, treat a verified computation as one mathematical flow that reshapes itself across seven substrates—from GPUs and mobile chips down to synthesized CMOS logic gates—and discards wrong guesses instantly without cleanup work. Physical TI INA238 / PMIC rails, XNU AMU / Linux RAPL reported_j counters, and Cinder est_j schedules remain strictly separated.",
       "about": "https://research.openie.dev/about/liquid-silicon/",
       "keywords": [
         "Liquid Silicon",
@@ -318,9 +369,10 @@
         "confluent morphisms",
         "butterfly megakernel",
         "mill-core solidification",
-        "causal speculation",
+        "Verilog CMOS synthesis",
+        "disaggregated KV cache",
+        "Titans plasticity",
         "seL4",
-        "heterogeneous compute",
         "single-level store"
       ]
     },
@@ -334,7 +386,7 @@
       "pdf": "https://research.openie.dev/pdfs/post-posix-single-level-store.pdf",
       "figures": "/hardware-constellation/",
       "author": "David Charlot, Open Interface Engineering",
-      "summary": "Diagnoses why 1970s POSIX byte streams and ambient-authority shell/JSON wrappers impose a ~1,000x deserialization tax (385 ns zero-copy typed view vs 420,000 ns JSON pipe round-trip) and leave autonomous agents vulnerable to prompt-injected privilege escalation, then unites formally verified microkernel capabilities (seL4 + LionsOS), typed Single-Level Stores (Multics, IBM i TIMI, Twizzler, Theseus), O(1) copy-on-write generation arenas (JouCOW), and prospective Cinder energy reserves across the 37-protection-domain, 3-VM Quad-Stack (0 Ring-0 driver/TLS/JSON/Ed25519 LoC, 22 zero-write passive MCS gates with rwMapCount = 0, and 11-slot JOUARENA). Plain words: Unix made every program talk by flattening structured thoughts into text pipes and re-parsing them on the other side, while giving helper scripts full user keys; mapping one typed, capability-locked memory page directly across isolated compartments eliminates parsing waste and makes unauthorized writes structurally unrepresentable. Host counters are reported_j and Cinder slot budgets are est_j; board_metered is false.",
+      "summary": "Diagnoses why 1970s POSIX byte streams and ambient-authority shell/JSON wrappers impose a ~1,000x deserialization tax (385 ns zero-copy typed view vs 420,000 ns JSON pipe round-trip) and leave autonomous agents vulnerable to prompt-injected privilege escalation, then unites formally verified microkernel capabilities (seL4 + LionsOS), typed Single-Level Stores (Multics, IBM i TIMI, Twizzler, Theseus), O(1) copy-on-write generation arenas (JouCOW), and prospective Cinder energy reserves across the Horizon H63 39-protection-domain, 3-VM GC-minimized Quad-Stack (3.70 MiB loader.img / 1,210 CapDL objects, 0 Ring-0 driver/TLS/JSON/Ed25519 LoC, 24 zero-write passive MCS gates with rwMapCount = 0, and 12-slot JOUARENA Slot O). Plain words: Unix made every program talk by flattening structured thoughts into text pipes and re-parsing them on the other side, while giving helper scripts full user keys; mapping one typed, capability-locked memory page directly across isolated compartments eliminates parsing waste and makes unauthorized writes structurally unrepresentable. Host counters are reported_j and Cinder slot budgets are est_j; board_metered is false.",
       "about": "https://research.openie.dev/about/post-posix-single-level-store/",
       "keywords": [
         "Post-POSIX",
@@ -358,7 +410,7 @@
       "pdf": "https://research.openie.dev/pdfs/numeric-regime-reconciliation.pdf",
       "figures": "/hardware-constellation/",
       "author": "David Charlot, Open Interface Engineering",
-      "summary": "Corrects our own earlier diagnosis of an IBM Z s390x floating-point mismatch (tracing it to unmasked Clang FMA contraction and non-canonical NaNs under QEMU TCG rather than IEEE 754 hardware, achieving 0-bit cross-ISA parity once canonicalized), isolates the four sources of cross-vendor floating-point drift, maps the L1D/L2 cache-residency boundary separating small matrices where hardware FPUs win from large matrices (M = 4,096 x 4,096) where packed 2-bit ternary LUTs beat bandwidth-starved FP32 by 2.75x, and defines a Four-Regime Numeric Discipline pairing 9 exact algebraic rings (including exact Q16.16 rational Attention-R8 across 14 fabrics) with 4,352-bit Kulisch superaccumulators that sum 10^20 + 1 - 10^20 = 1 exactly with zero catastrophic cancellation across all four Quad-Stack ledgers. Plain words: neither banning decimals everywhere nor trusting decimals blindly works; use hardware floats where bounded error is harmless, packed integer tables where memory wires bottleneck, exact fixed-point rings for cross-chip quorum hashes, and exact superaccumulators so energy ledgers never lose microjoules to rounding. Host counters are reported_j; board_metered is false.",
+      "summary": "Corrects our own earlier diagnosis of an IBM Z s390x floating-point mismatch (tracing it to unmasked Clang FMA contraction and non-canonical NaNs under QEMU TCG rather than IEEE 754 hardware, achieving 0-bit cross-ISA parity once canonicalized), isolates the four sources of cross-vendor floating-point drift, maps the L1D/L2 cache-residency boundary separating small matrices where hardware FPUs win from large matrices (M = 4,096 x 4,096) where packed 2-bit ternary LUTs beat bandwidth-starved FP32 by 2.75x, and defines a Four-Regime Numeric Discipline pairing 9 exact algebraic rings (including exact Q16.16 rational Attention-R8 across 14 fabrics and Horizon H63 Slot O exact Q12/Q24 sub-lattice closure with q24_raw_dist_o = 0) with 4,352-bit Kulisch superaccumulators that sum 10^20 + 1 - 10^20 = 1 exactly with zero catastrophic cancellation across all four Quad-Stack ledgers. Plain words: neither banning decimals everywhere nor trusting decimals blindly works; use hardware floats where bounded error is harmless, packed integer tables where memory wires bottleneck, exact fixed-point rings for cross-chip quorum hashes, and exact superaccumulators so energy ledgers never lose microjoules to rounding. Host counters are reported_j; board_metered is false.",
       "about": "https://research.openie.dev/about/numeric-regime-reconciliation/",
       "keywords": [
         "IEEE 754",
@@ -381,17 +433,18 @@
       "pdf": "https://research.openie.dev/pdfs/sel4-heterogeneous-hil-consensus.pdf",
       "figures": "/hardware-constellation/",
       "author": "David Charlot, Open Interface Engineering",
-      "summary": "Demonstrates zero-write heterogeneous hardware-in-the-loop (HIL) consensus under a 37-protection-domain, 3-VM seL4 Microkit hypervisor (Horizon H62): six distinct compute engines on a live Qualcomm QCM6490 mobile SoC (Kryo 670 Cortex-A55/A78, Hexagon v68 HVX WHVC, Qualcomm QNN v2.42 CPU & HTP 13,460 B .dlc, and Adreno 643 Vulkan OpSUDotAccSat) match to 0 bits alongside tri-epoch SE-RTSS AES-128 OSPI0 execute-in-place (XIP) inference on live Alif Ensemble DK-E7 dual Ethos-U55-256 + Ethos-U55-128 NPUs (0% CPU fallback across 22 Vela ops, 15,795 HP / 6,561 HE cycles), Synopsys DWMAC IEEE 1588 PTP hardware TX timestamps (ts0 < ts1), 22 zero-write passive MCS verification gates (rwMapCount = 0), post-quantum ML-KEM-512 / ML-DSA-44 / SLH-DSA / XMSS / Ascon attestation, 103 six-kernel Lean 4.36.0 theorems, and 336/336 verified consensus rounds across 12 physical cold power-loss reboots under an exact 128 uJ Kulisch budget. Plain words: six different processor blocks inside a phone chip and two encrypted neural cores on a microcontroller run the same step, match to the last bit, survive twelve hard power pulls, and pass through twenty-two read-only microkernel gates that cannot corrupt shared memory even if attacked. On-chip cycle counters are reported_j and the 128 uJ ledger is est_j; board_metered is false.",
+      "summary": "Demonstrates zero-write heterogeneous hardware-in-the-loop (HIL) consensus under a GC-minimized 39-protection-domain, 3-VM seL4 Microkit 2.1.0 hypervisor (Horizon H63 at commit 10060fb, 3.70 MiB loader.img / 1,210 CapDL objects = 4.25x smaller): seven paths across six distinct compute engines on a live Qualcomm QCM6490 mobile SoC (Kryo 670 Cortex-A55/A78, Hexagon v68 HVX WHVD, zero-compile offline QnnContext .bin cache in 466-506 us vs 1,152-1,253 us .dlc = 2.47-2.69x faster, and Adreno 643 Vulkan SPIR-V 1.6 direct signed OpSDotAccSat + OpSUDotAccSat + OpUDotAccSat + Wave-128) match to 0 bits alongside quad-epoch SE-RTSS AES-128 OSPI0 execute-in-place (XIP) 8-stage Vela inference on live Alif Ensemble DK-E7 dual Ethos-U55-256 + Ethos-U55-128 NPUs (0% CPU fallback across 26 Vela ops / 12,544 MACs, 16,061 HP / 6,660 HE / 432 concurrent cycles), Synopsys DWMAC bidirectional IEEE 1588-2008 PTP hardware TX+RX timestamp servoing (reducing clock offset 624x from -24,960 ns down to 40 ns across 4,520 ns path delay, resolving falsifier HIL-F5 on the LAN link), 24 zero-write passive MCS verification gates (rwMapCount = 0), unfragmented WAIOSWG4 6-capsule Ascon-AEAD128 tunnel, Slot O exact Q12/Q24 closure (q24_raw_dist_o = 0), 107 Quad-Stack (148 total) choice-free Lean 4.36.0 theorems, and 696/696 verified rounds across 12 physical cold-reboot runs under an exact 128 uJ Kulisch budget. Plain words: six different processor blocks inside a phone chip and two encrypted neural cores on a microcontroller run the same step, lock hardware clocks within forty nanoseconds, survive twelve hard power pulls, and pass through twenty-four read-only microkernel gates that cannot corrupt shared memory even if attacked. On-chip cycle counters are reported_j and the 128 uJ ledger is est_j; board_metered is false.",
       "about": "https://research.openie.dev/about/sel4-heterogeneous-hil-consensus/",
       "keywords": [
         "seL4",
         "Microkit",
         "hardware-in-the-loop",
         "Qualcomm QCM6490",
+        "QnnContext binary",
         "Hexagon HVX",
         "Ethos-U55",
         "execute-in-place",
-        "IEEE 1588 PTP",
+        "IEEE 1588 PTP servo",
         "post-quantum cryptography"
       ]
     },
@@ -405,7 +458,7 @@
       "pdf": "https://research.openie.dev/pdfs/isa-agnostic-computing.pdf",
       "figures": "/hardware-constellation/",
       "author": "David Charlot, Open Interface Engineering",
-      "summary": "Examines how proprietary math libraries (CUDA, cuDNN, oneDNN) and implicit 64-bit little-endian C/C++ memory assumptions reinforce the x86 and Arm processor duopoly, and demonstrates 0-bit BLAKE3 cryptographic output invariance across 11 instruction-set architectures (x86_64, aarch64, armv7, thumbv7em, thumbv8m.main, riscv64gc, riscv32imac, loongarch64, powerpc64, s390x, and mips64) and 14 heterogeneous compute fabrics in openIE-dev/hardware-invariance (759 tests, 0 unsafe byte-order pointer punning)—completing the lower half of the universal computing hourglass opposite the 270-grammar Language Constellation. Plain words: software stays trapped on two chip families mostly because libraries assume one byte order and one vendor toolkit; writing math over explicit value rings lets tiny 32-bit microcontrollers, open RISC-V and LoongArch chips, and big-endian mainframes produce the exact same cryptographic answer bit for bit. Host counters are reported_j; board_metered is false.",
+      "summary": "Examines how proprietary math libraries (CUDA, cuDNN, oneDNN) and implicit 64-bit little-endian C/C++ memory assumptions reinforce the x86 and Arm processor duopoly, and demonstrates 0-bit BLAKE3 cryptographic output invariance across 11 instruction-set architectures (x86_64, aarch64, armv7, thumbv7em, thumbv8m.main, riscv64gc, riscv32imac, loongarch64, powerpc64, s390x, and mips64), 14 heterogeneous compute fabrics, and 7 Liquid Silicon execution substrates including wasm32-wasip1, bare-metal seL4/Cortex-M55, disaggregated cross-ISA Qwen3-8B KV teleportation (aarch64-macos -> x86_64-linux & aarch64-linux), and gate-level Verilog-2005 CMOS synthesis (81,431 Yosys cells matching Rust bit-for-bit across 512/512 Icarus Verilog lanes) in openIE-dev/hardware-invariance (0 unsafe byte-order pointer punning)—completing the lower half of the universal computing hourglass opposite the 270-grammar Language Constellation and 64-element N64 Nucleus. Plain words: software stays trapped on two chip families mostly because libraries assume one byte order and one vendor toolkit; writing math over explicit value rings lets tiny 32-bit microcontrollers, open RISC-V and LoongArch chips, big-endian mainframes, and synthesized logic gates produce the exact same cryptographic answer bit for bit. Host counters are reported_j; board_metered is false.",
       "about": "https://research.openie.dev/about/isa-agnostic-computing/",
       "keywords": [
         "ISA-agnostic computing",
@@ -415,6 +468,7 @@
         "s390x",
         "PowerPC64",
         "MIPS64",
+        "Verilog RTL synthesis",
         "hourglass architecture",
         "bit-invariance"
       ]
@@ -429,7 +483,7 @@
       "pdf": "https://research.openie.dev/pdfs/rust-to-lean-six-kernel-extraction.pdf",
       "figures": "/hardware-constellation/",
       "author": "David Charlot, Open Interface Engineering",
-      "summary": "Addresses the two failure modes that remain after writing a formal proof—human transcription drift between a hand-written proof model and shipping Rust code, and single-checker kernel or axiom blind spots (such as Lean.ofReduceBool / CVE-2026-72844)—by mechanically extracting production #![no_std] Rust crates through Inria Charon 0.1.174 and Aeneas into pure Lean 4 functional models, requiring constructive sat/unsat boundary witnesses against vacuous hypotheses, and replaying 144 hardware-invariance and Quad-Stack theorems (and 6,900+ fleet theorem constants) across six independent Lean 4.36.0 proof checkers (Lean C++, lean4lean, nanoda_bin, leanchecker, con-leche, and con-ron) inside network-isolated Linux bubblewrap sandboxes with zero sorry, zero Classical.choice, zero Lean.ofReduceBool, and zero custom axioms. Plain words: proving a whiteboard sketch right does not guarantee the shipping Rust code matches the sketch, and even a proof checker can have a bug; mechanically translating the real Rust code into math and checking every proof with six independent judges closes both gaps. Host verification counters are reported_j; board_metered is false.",
+      "summary": "Addresses the two failure modes that remain after writing a formal proof—human transcription drift between a hand-written proof model and shipping Rust code, and single-checker kernel or axiom blind spots (such as Lean.ofReduceBool / CVE-2026-72844)—by mechanically extracting production #![no_std] Rust crates through Inria Charon 0.1.174 and Aeneas into pure Lean 4 functional models, requiring constructive sat/unsat boundary witnesses against vacuous hypotheses, and replaying 148 hardware-invariance and Horizon H63 Quad-Stack theorems (41 + 107, including 10 choice-free Liquid Silicon theorems covering RRNS/BFT healing, Titans LoRA headroom, disaggregated KV split, and Verilog-2005 PE equivalence, alongside 226 lut-adapt v4.0 theorems and 6,900+ fleet theorem constants) across six independent Lean 4.36.0 proof checkers (Lean C++, lean4lean, nanoda_bin, leanchecker, con-leche, and con-ron) inside network-isolated Linux bubblewrap sandboxes with zero sorry, zero Classical.choice, zero Lean.ofReduceBool, and zero custom axioms. Plain words: proving a whiteboard sketch right does not guarantee the shipping Rust code matches the sketch, and even a proof checker can have a bug; mechanically translating the real Rust code into math and checking every proof with six independent judges closes both gaps. Host verification counters are reported_j; board_metered is false.",
       "about": "https://research.openie.dev/about/rust-to-lean-six-kernel-extraction/",
       "keywords": [
         "Charon",
@@ -652,7 +706,7 @@
       "pdf": "https://research.openie.dev/pdfs/jouleos.pdf",
       "figures": "/living/",
       "author": "David Charlot, Open Interface Engineering",
-      "summary": "A review of how operating systems, instruction sets and agent sandboxes are composed today, checkable requirements for a machine that schedules, budgets and refuses an agent under an energy grant, and a verified Rust reference spine (jcp-satb-cad-spine, 310 workspace tests, 78,400-pair provenance meet-semilattice) bridging JCP (JCR-1 canonical det-CBOR + Ed25519 receipts), SATB-IO (L0-L4 x A1-N + Falsifier 6 drift gates), and openie-cad stage accounting. Plain words: AI agents are added on top of old layers; none of them checks energy before an agent acts; a machine for agents should measure energy, budget it, and refuse what breaks the budget. At Horizon H62 (1 December 2026), the waiOS x JouleOS x JouleDB x seL4 Quad-Stack isolates 37 protection domains (including 22 zero-write passive MCS gates with rwMapCount = 0) and 3 Stage-2 VMs on seL4 Microkit with 0 Ring-0 driver/TLS/JSON/Ed25519 LoC, live 6-engine Qualcomm QCM6490 + Alif Ensemble DK-E7 dual Ethos-U55 XIP + IEEE 1588 PTP hardware-in-the-loop quorum across 336/336 cold-reboot rounds, exact 128 uJ 4,352-bit Kulisch reconciliation, post-quantum ML-KEM/ML-DSA/SLH-DSA/XMSS/Ascon attestation, and 103 Quad-Stack (144 combined) six-kernel Lean 4.36.0 theorems (0 sorry, 0 axioms).",
+      "summary": "A review of how operating systems, instruction sets and agent sandboxes are composed today, checkable requirements for a machine that schedules, budgets and refuses an agent under an energy grant, and a verified Rust reference spine (jcp-satb-cad-spine, 310 workspace tests, 78,400-pair provenance meet-semilattice) bridging JCP (JCR-1 canonical det-CBOR + Ed25519 receipts), SATB-IO (L0-L4 x A1-N + Falsifier 6 drift gates), and openie-cad stage accounting. Plain words: AI agents are added on top of old layers; none of them checks energy before an agent acts; a machine for agents should measure energy, budget it, and refuse what breaks the budget. At Horizon H63 (1 December 2026, commit 10060fb), the waiOS x JouleOS x JouleDB x seL4 Quad-Stack isolates 39 GC-minimized protection domains (3.70 MiB loader.img / 1,210 CapDL objects, including 24 zero-write passive MCS gates with rwMapCount = 0) and 3 Stage-2 VMs on seL4 Microkit 2.1.0 with 0 Ring-0 driver/TLS/JSON/Ed25519 LoC, live 6-engine Qualcomm QCM6490 (zero-compile QnnContext .bin in 466-506 us + signed OpSDotAccSat) + Alif Ensemble DK-E7 quad-epoch AES-128 OSPI0 XIP 8-stage Vela + bidirectional IEEE 1588-2008 PTP servo (40 ns offset) hardware-in-the-loop quorum across 696/696 cold-reboot rounds, Slot O exact Q12/Q24 closure, exact 128 uJ 4,352-bit Kulisch reconciliation, post-quantum ML-KEM/ML-DSA/SLH-DSA/XMSS/Ascon attestation, and 107 Quad-Stack (148 combined) six-kernel Lean 4.36.0 theorems (0 sorry, 0 axioms).",
       "about": "https://research.openie.dev/about/jouleos/",
       "keywords": [
         "JouleOS",

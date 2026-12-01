@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="780" viewBox="0 0 1240 780" role="img" aria-labelledby="rfu2-t rfu2-d">
+  <title id="rfu2-t">The Five Non-Linguistic Residual Fabric-Utilization Axes (R1–R5) and Crystallization Pipeline</title>
+  <desc id="rfu2-d">Diagram mapping the five genuinely open non-linguistic compute-fabric problems once construct-to-ISA semantics are closed: R1 Parallel and Systolic Scheduling (17 to 1 SRAM butterfly megakernel, 67x latency cut, 46.29x GPU speedup), R2 Concurrency and Hazard Freedom (seL4 rwMapCount=0 across 24 Horizon H63 gates, CALM 0-barrier), R3 Memory-Hierarchy Dataflow (4096x4096 L1D/L2 2.75x crossover, alpha*=0.5429, WLIQKV01 31.74x lower QCM6490 decode joules), R4 Clock and Time Synchronization (IEEE 1588-2008 PTP -24,960 ns to 40 ns, PMCCNTR bounds), and R5 Unenumerated Algorithm Topologies over N64 primitives, feeding Spec perp Impl + measured_j admission into 9.17 nJ G0 crystallization.</desc>
+  <defs>
+    <linearGradient id="bg-rfu2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#040814"/>
+      <stop offset="50%" stop-color="#07192e"/>
+      <stop offset="100%" stop-color="#062522"/>
+    </linearGradient>
+    <marker id="arr-r2-cyan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0 1 L9 5 L0 9 z" fill="#22d3ee"/>
+    </marker>
+    <marker id="arr-r2-em" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0 1 L9 5 L0 9 z" fill="#34d399"/>
+    </marker>
+    <marker id="arr-r2-amb" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0 1 L9 5 L0 9 z" fill="#fbbf24"/>
+    </marker>
+  </defs>
+
+  <rect width="1240" height="780" rx="16" fill="url(#bg-rfu2)"/>
+
+  <!-- Header -->
+  <text x="32" y="42" fill="#f8fafc" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="18" font-weight="800">The Residual-Problem Map (R1–R5) — Where Generative &amp; Latent Search Earn Their Cost</text>
+  <text x="32" y="65" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11.5">Section 2 · Closed Surface-to-ISA Semantics Shift G3/G4 Exploration to Five Non-Linguistic Physical Fabric Axes</text>
+  <rect x="1022" y="22" width="186" height="32" rx="16" fill="#0d1729" stroke="#34d399" stroke-width="1.5"/>
+  <text x="1115" y="43" fill="#34d399" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">FABRIC AXES · FIG 2</text>
+
+  <!-- TOP CLOSED WAIST BANNER -->
+  <rect x="28" y="84" width="1184" height="66" rx="12" fill="#0b192c" stroke="#22d3ee" stroke-width="1.5"/>
+  <text x="620" y="111" fill="#22d3ee" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="800" text-anchor="middle">CLOSED CONSTRUCT SPINE · 270 Measured Grammars -&gt; 131 Constructs -&gt; 64 N64 Primitives -&gt; Known ISA Opcodes</text>
+  <text x="620" y="133" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle">G3 (FormJEPA) &amp; G4 never guess syntax — they propose schedules &amp; arrangements σ over known primitives across R1..R5:</text>
+
+  <!-- ROW 1: R1, R2, R3 -->
+  <!-- R1 -->
+  <rect x="28" y="170" width="380" height="206" rx="12" fill="#0d1729" stroke="#22d3ee" stroke-width="1.5"/>
+  <text x="48" y="198" fill="#22d3ee" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="800">R1 · Parallel &amp; Systolic Scheduling</text>
+  <text x="48" y="220" fill="#cbd5e1" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.8">Modulo initiation intervals (II vs. MII), host</text>
+  <text x="48" y="238" fill="#cbd5e1" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.8">pass elimination, and workgroup SRAM fusion.</text>
+  <rect x="44" y="254" width="348" height="106" rx="8" fill="#161f33" stroke="#334155" stroke-width="1"/>
+  <text x="60" y="276" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" font-weight="700">Verified Anchor (Measured):</text>
+  <text x="60" y="297" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">• 17 -&gt; 1 shared-SRAM butterfly fusion</text>
+  <text x="60" y="317" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">• 67x launch cut · 46.29x GPU speedup</text>
+  <text x="60" y="337" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">• RCE-Compile modulo list scheduling</text>
+
+  <!-- R2 -->
+  <rect x="430" y="170" width="380" height="206" rx="12" fill="#0d1729" stroke="#34d399" stroke-width="1.5"/>
+  <text x="450" y="198" fill="#34d399" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="800">R2 · Concurrency &amp; Hazard Freedom</text>
+  <text x="450" y="220" fill="#cbd5e1" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.8">Data-race freedom, DMA capability isolation,</text>
+  <text x="450" y="238" fill="#cbd5e1" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.8">and lock-free semilattice convergence.</text>
+  <rect x="446" y="254" width="348" height="106" rx="8" fill="#161f33" stroke="#334155" stroke-width="1"/>
+  <text x="462" y="276" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" font-weight="700">Verified Anchor (Measured):</text>
+  <text x="462" y="297" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">• seL4 rwMapCount = 0 across 24 passive</text>
+  <text x="462" y="317" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">  Horizon H63 capability gates</text>
+  <text x="462" y="337" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">• CALM join-semilattice 0-barrier merge</text>
+
+  <!-- R3 -->
+  <rect x="832" y="170" width="380" height="206" rx="12" fill="#0d1729" stroke="#fbbf24" stroke-width="1.5"/>
+  <text x="852" y="198" fill="#fbbf24" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="800">R3 · Memory &amp; Cache Dataflow</text>
+  <text x="852" y="220" fill="#cbd5e1" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.8">L1D / L2 capacity cliffs, sub-bit packing, and</text>
+  <text x="852" y="238" fill="#cbd5e1" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.8">disaggregated KV extent placement.</text>
+  <rect x="848" y="254" width="348" height="106" rx="8" fill="#161f33" stroke="#334155" stroke-width="1"/>
+  <text x="864" y="276" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" font-weight="700">Verified Anchor (Measured):</text>
+  <text x="864" y="297" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">• 4,096x4,096 L1D/L2 2.75x ternary win</text>
+  <text x="864" y="317" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">• AirMoL α* = 0.5429 hot/cold split</text>
+  <text x="864" y="337" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">• WLIQKV01 31.74x lower QCM6490 decode J</text>
+
+  <!-- ROW 2: R4 & R5 -->
+  <!-- R4 -->
+  <rect x="28" y="394" width="576" height="184" rx="12" fill="#0d1729" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="48" y="422" fill="#38bdf8" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="800">R4 · Clock-Domain &amp; Frequency/Time Synchronization</text>
+  <text x="48" y="444" fill="#cbd5e1" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.8">Cross-oscillator phase servoing, cycle-bounded WCET, and mixed-criticality deadlines.</text>
+  <rect x="44" y="458" width="544" height="104" rx="8" fill="#161f33" stroke="#334155" stroke-width="1"/>
+  <text x="62" y="481" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" font-weight="700">Verified Anchor (Measured · Horizon H63):</text>
+  <text x="62" y="503" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11">• Bidirectional IEEE 1588-2008 PTP servo: -24,960 ns -&gt; 40 ns (624x tighter)</text>
+  <text x="62" y="524" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11">• Hardware NPU_PMCCNTR &amp; CNTPCT_EL0 cycle bounds across heterogeneous nodes</text>
+  <text x="62" y="545" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">• Untimed surface-token prose cannot certify sub-microsecond phase lock</text>
+
+  <!-- R5 -->
+  <rect x="636" y="394" width="576" height="184" rx="12" fill="#0d1729" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="656" y="422" fill="#c4b5fd" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="800">R5 · Unenumerated Algorithm &amp; Dataflow Architectures</text>
+  <text x="656" y="444" fill="#cbd5e1" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.8">Inventing novel compositions of known N64 primitives beyond brute-force enumeration.</text>
+  <rect x="652" y="458" width="544" height="104" rx="8" fill="#161f33" stroke="#334155" stroke-width="1"/>
+  <text x="670" y="481" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" font-weight="700">Active Frontier &amp; Falsifier RFU-F5:</text>
+  <text x="670" y="503" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11">• G3 (FormJEPA 23.99/24.0 rank) + G4 search over R0..R8 exact integer rings</text>
+  <text x="670" y="524" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11">• Example class: hybrid SIMD-LUT4 + Pythagorean butterfly + BinaryHV recall</text>
+  <text x="670" y="545" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">• Admitted iff 0-bit replay ∧ rwMapCount=0 ∧ lower TI INA3221/INA238 measured_j</text>
+
+  <!-- BOTTOM ADMISSION & CRYSTALLIZATION PIPELINE -->
+  <rect x="28" y="600" width="1184" height="154" rx="14" fill="#072227" stroke="#34d399" stroke-width="1.8"/>
+  <text x="48" y="628" fill="#6ee7b7" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800">Fabric-Schedule Admission &amp; Permanent Crystallization Pipeline (Admit_fabric(σ))</text>
+
+  <rect x="48" y="644" width="332" height="90" rx="10" fill="#0b192c" stroke="#22d3ee" stroke-width="1.4"/>
+  <text x="214" y="669" fill="#22d3ee" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle">1 · G3 / G4 Candidate Proposal σ</text>
+  <text x="214" y="691" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" text-anchor="middle">Ranks tile / cache / clock schedules</text>
+  <text x="214" y="712" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" text-anchor="middle">0 authority as judge · 0 syntax guessing</text>
+
+  <line x1="380" y1="689" x2="432" y2="689" stroke="#fbbf24" stroke-width="2.2" marker-end="url(#arr-r2-amb)"/>
+
+  <rect x="436" y="644" width="368" height="90" rx="10" fill="#0b192c" stroke="#fbbf24" stroke-width="1.5"/>
+  <text x="620" y="669" fill="#fde68a" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle">2 · Orthogonal Three-Predicate Gate</text>
+  <text x="620" y="691" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" text-anchor="middle">BLAKE3 Replay == Ref ∧ rwMapCount == 0</text>
+  <text x="620" y="712" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" text-anchor="middle">∧ J_meas(σ) &lt; J_meas(σ_base) · E_esc = 0</text>
+
+  <line x1="804" y1="689" x2="856" y2="689" stroke="#34d399" stroke-width="2.2" marker-end="url(#arr-r2-em)"/>
+
+  <rect x="860" y="644" width="332" height="90" rx="10" fill="#062c30" stroke="#34d399" stroke-width="1.6"/>
+  <text x="1026" y="669" fill="#6ee7b7" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800" text-anchor="middle">3 · Crystallized G0 + COSE_Sign1</text>
+  <text x="1026" y="691" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" text-anchor="middle">Permanent 9.17 nJ G0 shunt lookup</text>
+  <text x="1026" y="712" fill="#22d3ee" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" text-anchor="middle">Never re-derived · third-party verifiable</text>
+</svg>

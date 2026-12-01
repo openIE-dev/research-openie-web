@@ -214,15 +214,15 @@ export const GET: APIRoute = async () => {
     },
     {
       id: 'liquid-silicon',
-      title: 'Liquid Silicon Morphism, On-Chip Butterfly Megakernel & Live 33,600-Triplet Solidification (Kit #11)',
+      title: 'Phase-6 Liquid Silicon: 7-Substrate Morphism, Yosys Verilog-2005 PE & Disaggregated KV Teleportation (Kit #11)',
       license: 'Apache-2.0',
       repo_url: 'https://github.com/openIE-dev/hardware-invariance',
       runner_url: 'https://research.openie.dev/replication/#liquid-silicon',
       observatory_url: 'https://research.openie.dev/liquid-silicon/',
       paper_url: 'https://research.openie.dev/papers/liquid-silicon/',
       chronicle_url: 'https://blog.openie.dev/posts/liquid-silicon-virtual-foundry-and-eleven-isa-invariance/',
-      hardware_requirements: 'Commodity Linux or macOS Rust toolchain (optional Apple Metal, Vulkan, CUDA, or Cortex-M55)',
-      scope: 'Verifies 256/256 4-vendor bit-exact morphism quorum, 17-to-1 shared-SRAM butterfly megakernel parity (67x latency cut to 40.2 us), 33,600-triplet runtime solidification in 425-777 us, and K=4 zero-scrub seL4 CapDL speculation.'
+      hardware_requirements: 'Commodity Linux or macOS Rust toolchain (optional Yosys, Icarus Verilog, Apple Metal, Vulkan, or QCM6490)',
+      scope: 'Verifies 7-substrate bit-exactness (4 GPU vendors + bare-metal seL4/Cortex-M55 + WASM32 + 81,431-cell Yosys Verilog-2005 liquid_silicon_pe matching 512/512 Icarus lanes), Qwen3-8B/Bonsai-1.7B GGUF solidification + 512/512 RRNS healing, disaggregated QCM6490 KV teleportation (31.74x lower Decode joules), and online Titans LoRA plasticity.'
     },
     {
       id: 'post-posix-sls',
@@ -250,7 +250,7 @@ export const GET: APIRoute = async () => {
     },
     {
       id: 'sel4-hil-h62',
-      title: 'Horizon H62 37-PD seL4 Zero-Write HIL Consensus & 336/336 Cold-Reboot Trace Verifier (Kit #14)',
+      title: 'Horizon H63 39-PD seL4 Zero-Write HIL Consensus, QnnContext .bin & Bidirectional PTP Servo (Kit #14)',
       license: 'Apache-2.0',
       repo_url: 'https://research.openie.dev/replication/#sel4-hil-h62',
       runner_url: 'https://research.openie.dev/replication/#sel4-hil-h62',
@@ -258,7 +258,7 @@ export const GET: APIRoute = async () => {
       paper_url: 'https://research.openie.dev/papers/sel4-heterogeneous-hil-consensus/',
       chronicle_url: 'https://blog.openie.dev/posts/quad-stack-sel4-hil-kulisch-and-six-kernel-extraction/',
       hardware_requirements: 'Commodity Linux/macOS verifier (optional Qualcomm QCM6490 & Alif Ensemble DK-E7 boards)',
-      scope: 'Audits CapDL rwMapCount == 0 across all 22 passive MCS gates, 6-engine QCM6490 0-bit lockstep capsules, Alif DK-E7 SE-RTSS AES-128 OSPI0 XIP dual-Ethos-U55 + DWMAC PTP timestamps, and 336/336 cold-reboot quorum/quarantine rounds.'
+      scope: 'Audits GC-minimized 3.70 MiB loader.img CapDL rwMapCount == 0 across all 24 passive MCS gates, 6-engine QCM6490 0-bit lockstep (zero-compile QnnContext .bin in 466-506 us + signed OpSDotAccSat), Alif DK-E7 quad-epoch AES-128 OSPI0 XIP 8-stage Vela + bidirectional IEEE 1588-2008 PTP servo (-24,960 ns -> 40 ns), and 696/696 cold-reboot rounds.'
     },
     {
       id: 'isa-invariance-11',
@@ -282,7 +282,31 @@ export const GET: APIRoute = async () => {
       paper_url: 'https://research.openie.dev/papers/rust-to-lean-six-kernel-extraction/',
       chronicle_url: 'https://blog.openie.dev/posts/quad-stack-sel4-hil-kulisch-and-six-kernel-extraction/',
       hardware_requirements: 'Linux with bubblewrap + Lean 4.36.0 + Charon 0.1.174 + Aeneas + 6 independent kernels',
-      scope: 'Re-runs Charon/Aeneas #![no_std] Rust functional extraction, sat/unsat non-vacuity checks, and 6/6 independent kernel proof replay (Lean C++, lean4lean, nanoda_bin, leanchecker, con-leche, con-ron) across 144 hardware-invariance + Quad-Stack theorems with 0 sorry and 0 axioms.'
+      scope: 'Re-runs Charon/Aeneas #![no_std] Rust functional extraction, sat/unsat non-vacuity checks, and 6/6 independent kernel proof replay (Lean C++, lean4lean, nanoda_bin, leanchecker, con-leche, con-ron) across 148 hardware-invariance + Horizon H63 Quad-Stack theorems (and 226 lut-adapt theorems) with 0 sorry and 0 axioms.'
+    },
+    {
+      id: 'ucb-n64-lux-gate',
+      title: 'Universal Coding Basis (N64 ucb-form v0.9.0) 512/512 Crucible & Lux ~309 us Design Gate (Kit #17)',
+      license: 'Apache-2.0',
+      repo_url: 'https://github.com/openIE-dev/universal-coding-basis',
+      runner_url: 'https://research.openie.dev/replication/#ucb-n64-lux-gate',
+      observatory_url: 'https://research.openie.dev/constellation/#constellation-n64-basis',
+      paper_url: 'https://research.openie.dev/papers/universal-coding-basis/',
+      chronicle_url: 'https://blog.openie.dev/posts/gate-level-liquid-silicon-kv-teleportation-h63-and-n64-lux/',
+      hardware_requirements: 'Commodity Linux or macOS Rust toolchain',
+      scope: 'Verifies 64 orthogonal CS generators (u64 bitmask = 0xffffffffffffffff across 24 molecules), lossless coalgebraic ucb-form v0.9.0, 512/512 (100%) Spec ⊥ Impl AST mutant kill, unprompted SWE-sweep (12/12 zero-LLM CoW repairs), and Lux ~309 us/screen zero-LLM W3C DTCG / WCAG 2.2 / A2UI 1.0 gate (94.3% deterministic auto-fix).'
+    },
+    {
+      id: 'residual-fabric-tco-falsifier',
+      title: 'Kepler Corpus-Invariance, Real-Workload G0/G1 Coverage & Residual Fabric Schedule Falsifiers (Kit #18)',
+      license: 'Apache-2.0',
+      repo_url: 'https://research.openie.dev/replication/#residual-fabric-tco-falsifier',
+      runner_url: 'https://research.openie.dev/replication/#residual-fabric-tco-falsifier',
+      observatory_url: 'https://research.openie.dev/automation-pipelines/#tco-break-even',
+      paper_url: 'https://research.openie.dev/papers/residual-fabric-utilization/',
+      chronicle_url: 'https://blog.openie.dev/posts/gate-level-liquid-silicon-kv-teleportation-h63-and-n64-lux/',
+      hardware_requirements: 'Commodity Linux/macOS Node & Rust toolchain (optional RAPL / Jetson shunt)',
+      scope: 'Evaluates RFU-F1..RFU-F5: Kepler corpus-size invariance on covered N64 constructs, versioned 185->270->855->12,117 grammar coverage audit, routine Gear-leakage L_leak <= 5%, and 60-80% real-workload G0/G1 maintenance break-even M* against subsidized token spend.'
     }
   ];
 
@@ -674,12 +698,12 @@ export const GET: APIRoute = async () => {
     },
     {
       name: 'openie_get_replication_kits',
-      title: 'Get Standalone Apache-2.0 External Replication Kits (16 Kits) & Ed25519 Key',
-      description: 'Returns all 16 standalone Apache-2.0 external replication kits (including Kits #11-#16 for Liquid Silicon, Post-POSIX Single-Level Stores, Numeric Regime R8 + Kulisch 4,352-Bit Ledgers, Horizon H62 37-PD seL4 HIL Consensus, 11-ISA Invariance, and Charon/Aeneas Six-Kernel Lean 4.36.0 Proof Replay), https://research.openie.dev/liquid-silicon/, https://research.openie.dev/hardware-constellation/, https://research.openie.dev/automation-pipelines/, https://research.openie.dev/living/compiled-agency/, the OpenIE Ed25519 publisher public key (1fa743eb5abeae11d37f11d17c19b2744e3213fa0ba7ae69f624d8a3e5214110), and https://blog.openie.dev/verification/. Read-only.',
+      title: 'Get Standalone Apache-2.0 External Replication Kits (18 Kits) & Ed25519 Key',
+      description: 'Returns all 18 standalone Apache-2.0 external replication kits (including Kits #11-#18 for Phase-6 Liquid Silicon + Yosys RTL, Post-POSIX Single-Level Stores, Numeric Regime R8 + Kulisch 4,352-Bit Ledgers, Horizon H63 39-PD seL4 HIL + PTP Servo, 11-ISA Invariance, Charon/Aeneas Six-Kernel Lean 4.36.0 Proof Replay, Universal Coding Basis N64 + Lux Gate, and Residual Fabric Utilization + Workload Break-Even Falsifiers), https://research.openie.dev/liquid-silicon/, https://research.openie.dev/hardware-constellation/, https://research.openie.dev/automation-pipelines/, https://research.openie.dev/living/compiled-agency/, the OpenIE Ed25519 publisher public key (1fa743eb5abeae11d37f11d17c19b2744e3213fa0ba7ae69f624d8a3e5214110), and https://blog.openie.dev/verification/. Read-only.',
       inputSchema: {
         type: 'object',
         properties: {
-          kit_id: { type: 'string', enum: ['all', 'ai-reads-human', 'deterministic-null', 'satb-harness', 'deterministic-null-suite', 'littlebit-joule', 'waios-mosaic-cascade', 'spec-fidelity-barrier', 'standards-bridge', 'scholar-jouledb-price-per-distinction', 'liquid-silicon', 'post-posix-sls', 'numeric-regime-r8', 'sel4-hil-h62', 'isa-invariance-11', 'rust-lean-six-kernel'], description: 'Optional kit filter (default "all").' }
+          kit_id: { type: 'string', enum: ['all', 'ai-reads-human', 'deterministic-null', 'satb-harness', 'deterministic-null-suite', 'littlebit-joule', 'waios-mosaic-cascade', 'spec-fidelity-barrier', 'standards-bridge', 'scholar-jouledb-price-per-distinction', 'liquid-silicon', 'post-posix-sls', 'numeric-regime-r8', 'sel4-hil-h62', 'isa-invariance-11', 'rust-lean-six-kernel', 'ucb-n64-lux-gate', 'residual-fabric-tco-falsifier'], description: 'Optional kit filter (default "all").' }
         },
         additionalProperties: false
       },

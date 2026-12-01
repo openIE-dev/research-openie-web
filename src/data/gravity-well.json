@@ -218,7 +218,7 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 48,
       "evidenceClass": "measured_j",
-      "evidenceBadge": "🔌 Thor & KV260 Hardware Shunts (measured_j) + 194 Lean 4 Proofs",
+      "evidenceBadge": "🔌 Thor & KV260 Hardware Shunts (measured_j) + 226 Lean 4 Proofs",
       "tutorialUrl": "/tutorials/?lab=lab-09-lut6-benes",
       "plainTitle": "Teaching Software to Save Tested Answers in Tiny Circuits",
       "oneLineHook": "Just like learning to ride a bike moves a skill from slow conscious thought into instant muscle memory, software can compile verified answers into tiny four-kilobyte lookup tables.",
@@ -226,9 +226,9 @@
       "abt": {
         "and": "Frontier reasoning models can crack tough coding, math, compression, and interactive puzzle benchmarks, yet running tens of billions of weights on every step drains batteries and servers.",
         "but": "If you cache model answers carelessly without a strict safety check, one early hallucination poisons future runs—and floating-point decompression drifts across chips and wastes energy.",
-        "therefore": "We gate every candidate behind an exact verifier and compile passing patterns downward into 6-input truth tables inside 64 KB smartwatch SRAM—solving 25 of 25 (100%) official ARC-AGI-3 games (31/183 campaign levels), compressing 1.00 GB enwik9 to 175.07 MB (< 180 MB) across 20 bit-exact waiOS fabrics, and cutting physical Jetson Thor shunt energy by up to 393× with zero broken commits."
+        "therefore": "We gate every candidate behind an exact verifier and compile passing patterns downward into 6-input truth tables inside 64 KB smartwatch SRAM—compressing 1.00 GB enwik9 to 158.85 MB (< 159 MB) and 100 MB enwik8 to 19.81 MB across 36 bit-exact waiOS fabrics, entering live ARC-AGI-3 via NeuraLUT WM-BFWS, and cutting physical Jetson Thor shunt energy by up to 393× with zero broken commits."
       },
-      "keyNumberPlain": "175.07 MB (`1.4006 bpb` < `180 MB`) on `1.00 GB` `enwik9` & `21.41 MB` on `enwik8`, `25/25` (`100%`) official `ARC-AGI-3` games + `31/183` campaign levels (`33.33` peak RHAE), `20`-fabric `waiOS` + `231.49×` Window 31 Thor shunt (`measured_j`), `133.03 MHz` `openXC7`, and `194 / 1,558` 6-kernel Lean `4.36.0` proofs (`@ f40d642`).",
+      "keyNumberPlain": "158.85 MB (`1.2708 bpb` < `159 MB`) on `1.00 GB` `enwik9` & `19.81 MB` on `enwik8` (`MoL-LTCB-CM11`), `36`-fabric `waiOS` + `14.41 KB` 30-export WASM, up to `393.15×` Jetson Thor shunt reduction (`measured_j`), `320.62 MHz` `openXC7`, and `226 / 1,592` 6-kernel Lean `4.36.0` proofs (`@ ac0346b`).",
       "plainFalsifier": "Trigger a silent corrupted commit through the verifier gate, or show uncompiled dense inference beating compiled lookup energy past the single-episode payback horizon.",
       "nov2026Link": {
         "arxivId": "2611.11507v1",
@@ -812,29 +812,79 @@
         "whyItMatters": "Independently demonstrates sub-50 ns FPGA lookup-table inference with hardware-aware pruning."
       }
     },
+    "universal-coding-basis": {
+      "id": "universal-coding-basis",
+      "cluster": "check-first",
+      "readingMinutesPlain": 1,
+      "readingMinutesFull": 26,
+      "evidenceClass": "measured_j",
+      "evidenceBadge": "🧬 N64 64-Atom u64 Basis + Lux ~309 µs Zero-LLM Design Gate (measured_j / reported_j)",
+      "tutorialUrl": "/tutorials/?lab=lab-17-n64-basis-lux-gate",
+      "plainTitle": "Sixty-Four Checked Building Blocks for Code and a Sub-Millisecond Gate for Design",
+      "oneLineHook": "Rigid app templates break the moment your problem changes, while raw AI code tokens repeat the same sixty-four ideas millions of times and break team design systems thirty-six percent of the time.",
+      "everydayAnalogy": "Think of chemistry's periodic table paired with an instant laser building-code gauge: sixty-four pure elements combine into any molecule, while the laser catches crooked doorframes in less than a blink.",
+      "abt": {
+        "and": "Developers write across more than twelve thousand programming dialects and generate UI screens in seconds with modern prompt-to-code tools.",
+        "but": "Raw token loops burn ~85% of session budgets re-reading static files, miss 95% of unprompted multi-file bugs, let 99.5% of subtle mutants slip past shared-context tests, and break design tokens or contrast on 36% of generated screens.",
+        "therefore": "We factor software into 64 orthogonal computer-science generators (`N64` `ucb-form v0.9.0` in one `u64` bitmask) backed by a 512/512 `Spec ⊥ Impl` mutant-kill crucible, unprompted `SWE-sweep` (`12/12` zero-LLM repairs), and the `Lux` deterministic design gate (`~309 µs/screen`, `0` LLM calls, `94.3%` auto-fix across W3C `DTCG`, `Figma`, `Penpot`, `DESIGN.md`, and `A2UI 1.0`)."
+      },
+      "keyNumberPlain": "`64` orthogonal CS atoms (`8×8` `u64`, `0` dead bits across `24` molecules), `512/512` (`100%`) `Spec ⊥ Impl` mutant kill, `240/240` `4-ISA + Wasm32` omni parity, `~309 µs/screen` `Lux` `0`-LLM UI gate (`94.3%` auto-fix), and `9.17 nJ` net dynamic `G0` lookup on Jetson Thor `INA3221` (`measured_j` strictly separated from `reported_j`).",
+      "plainFalsifier": "Exhibit a semantic AST mutant in the 512-mutant crucible surviving its isolated EARS oracle, a clean golden screen falsely blocked by `lux-gate`, or a cross-ISA divergence across `ucb-form v0.9.0` capsules.",
+      "nov2026Link": {
+        "arxivId": "2611.12019v1",
+        "title": "Feeling Easier, Working Harder: Cognitive Load in AI-Assisted Code Comprehension",
+        "url": "https://arxiv.org/abs/2611.12019v1",
+        "whyItMatters": "Shows why unchecked AI surface code inflates human review burden unless grounded in canonical structure and deterministic UI/contract verification."
+      }
+    },
+    "residual-fabric-utilization": {
+      "id": "residual-fabric-utilization",
+      "cluster": "big-picture",
+      "readingMinutesPlain": 1,
+      "readingMinutesFull": 24,
+      "evidenceClass": "measured_j",
+      "evidenceBadge": "🧭 Kepler vs. Tycho · Residual Fabric Map (R1–R5) & Workload Break-Even Falsifiers",
+      "tutorialUrl": "/automation-pipelines/#tco-break-even",
+      "plainTitle": "Looking for the Ellipse: What Remains Open Once Language-to-Chip Semantics Close",
+      "oneLineHook": "“AI coding” mistakes a human chat interface for the goal—because processor instruction sets are already fully known, learned models earn their keep only on open scheduling and hardware-fabric puzzles, not re-guessing for-loops.",
+      "everydayAnalogy": "Think of Tycho Brahe logging thousands of star charts versus Johannes Kepler writing one orbit equation: once you have the equation for known rooms, you save explorers for uncharted mountain passes—and check whether building the road beats renting helicopters across a hundred trips.",
+      "abt": {
+        "and": "Programming languages look endlessly diverse on the surface, tempting the industry to train ever-larger models on trillions of repeated source tokens.",
+        "but": "Unlike the human brain, every processor executes a bounded, human-engineered instruction list—so re-deriving loop syntax from token statistics on every maintenance edit pays perpetual rent inside a corpus distribution while leaving real hardware scheduling hazards unsolved.",
+        "therefore": "Without claiming the ellipse is found for all software, we map the five non-linguistic fabric problems where `FormJEPA` (`G3`) and residual models (`G4`) genuinely earn their cost (scheduling, concurrency hazards, cache dataflow, clock domains, novel algorithms), publish the versioned `185 -> 270 -> 855 -> 12,117` grammar ladder with zero invented metrics, and register the `60–80%` real-workload `G0/G1` break-even falsifier against subsidized tokens."
+      },
+      "keyNumberPlain": "`5` open residual fabric axes (`R1–R5`), `0/96` `FormJEPA` holdout false admissions (`G3` steers, gate decides), `270/270` measured grammars (`855/855` Linguist, `11,262` unmeasured kept honest), and explicit `60–80%` real-workload `G0/G1` maintenance break-even horizon $M^*$ (`measured_j` ⊥ `reported_j` ⊥ `est_j` ⊥ `unmetered`).",
+      "plainFalsifier": "Show `10×` extra surface-clone corpus data beating canonical `Form` on covered constructs (`RFU-F1`), real-repository `G0/G1` maintenance resolution stalling below `60%` after structuring (`RFU-F2`), or routine `N64` work leaking above `G2` (`L_leak > 5%`, `RFU-F4`).",
+      "nov2026Link": {
+        "arxivId": "2611.34825v1",
+        "title": "RouteabilityBench: Auditing When Multi-Tier Model Routing Beats Monolithic Inference",
+        "url": "https://arxiv.org/abs/2611.34825v1",
+        "whyItMatters": "Demonstrates why quantifying routine-vs-residual workload share and leakage is the decisive test for multi-gear architectures."
+      }
+    },
     "liquid-silicon": {
       "id": "liquid-silicon",
       "cluster": "stop-repeating",
       "readingMinutesPlain": 1,
-      "readingMinutesFull": 26,
-      "evidenceClass": "reported_j",
-      "evidenceBadge": "📊 4-Vendor Silicon Counters (reported_j) + 41 Six-Kernel Lean 4 Proofs",
-      "tutorialUrl": "/liquid-silicon/",
-      "plainTitle": "Computation That Flows Across Any Chip and Solidifies Live",
-      "oneLineHook": "Instead of forcing every program through 1970s text pipes and one chip vendor's fixed mold, verified math flows identically across four chipmakers, fuses seventeen passes into one on-chip wave, and solidifies hot paths in under a millisecond.",
-      "everydayAnalogy": "Think of water flowing effortlessly into four differently shaped ice trays and freezing into precision gears on demand—while wrong-turn drafts vanish simply by flipping a page tab instead of erasing chalkboards.",
+      "readingMinutesFull": 28,
+      "evidenceClass": "measured_j",
+      "evidenceBadge": "🔌 7 Bit-Exact Substrates · Yosys 81,431-Cell RTL + KV Teleportation (measured_j / reported_j)",
+      "tutorialUrl": "/tutorials/?lab=lab-15-liquid-silicon-rtl-kv",
+      "plainTitle": "Computation That Flows Across Seven Substrates—All the Way to Logic Gates",
+      "oneLineHook": "Verified math flows identically across Apple, AMD, NVIDIA, and Qualcomm GPUs, bare-metal seL4, WebAssembly, and synthesized Verilog CMOS logic gates—while teleporting KV caches to a 2.9-watt edge chip for thirty-two times lower decode energy.",
+      "everydayAnalogy": "Think of water flowing effortlessly into seven differently shaped molds—including a real etched metal gear—freezing into precision parts on demand while wrong-turn drafts vanish by flipping a single page tab.",
       "abt": {
-        "and": "Modern devices pack CPUs, GPUs, neural cores, and DSPs on the same board, and engineers want workloads to move across vendors without rewriting code or losing exact reproducibility.",
-        "but": "Legacy software copies tensors across byte streams, launches seventeen separate GPU kernels per block that spill intermediate data back to slow DRAM, and pays costly cleanup sweeps whenever speculative guesses miss.",
-        "therefore": "Liquid Silicon fuses the entire 8-layer hybrid block into one shared-SRAM butterfly megakernel (cutting latency 67× to 40.2 µs), solidifies 33,600-triplet active branches into zero-branch mill-cores in 425–777 µs across Apple, AMD, NVIDIA, and Alif silicon with 256/256 bit-exact quorum agreement, and drops missed K=4 speculative branches in O(1) via seL4 capability revocation with zero memory scrubbing."
+        "and": "Modern fleets mix workstations, servers, mobile NPUs, microcontrollers, sandboxes, and custom FPGAs/ASICs that all need to share trained models without numerical drift.",
+        "but": "Legacy stacks copy tensors through POSIX byte streams, re-launch dozens of DRAM-bound GPU passes, lock Prefill and Decode onto the same power-hungry host, and cannot lower live neural blocks directly into verified hardware gates.",
+        "therefore": "Phase-6 Liquid Silicon unites 7 bit-exact substrates (`18` `Ed25519` receipts, `10` choice-free Lean `4.36.0` proofs): 4-vendor fused shared-SRAM butterfly megakernels (`46.29×` GPU speedup), zero-float `Qwen3-8B`/`Bonsai-1.7B` GGUF solidification (`512/512` `RRNS` cosmic-ray healing), disaggregated `M3 Ultra -> QCM6490` KV teleportation (`31.74×` lower Decode joules), online `Titans` `LoRA` plasticity, and multiplier-free `Verilog-2005` `liquid_silicon_pe` synthesized via `Yosys` into `81,431` CMOS cells (`512/512` `Icarus` lanes bit-exact)."
       },
-      "keyNumberPlain": "67× faster fused on-chip butterfly megakernel (40.2 µs vs. 2.68 ms), 425–777 µs live 33,600-triplet solidification, 256/256 bit-identical 4-vendor quorum, 0-byte seL4 miss-branch scrub, and 41 six-kernel Lean 4.36.0 proofs (`reported_j` / `est_j`; `board_metered: false`).",
-      "plainFalsifier": "Exhibit any admitted Liquid Silicon morphism among the 256 quorum test vectors whose BLAKE3 digest differs by even 1 bit across Apple Metal/AMX, AMD RDNA 3.5/AVX-512, NVIDIA Thor, or Alif Cortex-M55/Ethos-U55, or any revoked K=4 miss branch requiring O(N) byte zeroing.",
+      "keyNumberPlain": "`7` bit-exact substrates (`4` GPU vendors + `seL4`/`Cortex-M55` + `WASM32` + `81,431`-cell `Yosys` `Verilog-2005` PE), `31.74×` lower Decode joules (`22.4 mJ` `qcom_pmic`) via `Qwen3-8B` KV teleportation, `45.52×` GGUF Mill-Core speedup, `10` Liquid Silicon Lean `4.36.0` proofs, and `18` signed receipts (`measured_j` ⊥ `reported_j` ⊥ `est_j`).",
+      "plainFalsifier": "Exhibit `>= 1` bit of `BLAKE3` divergence across any of the 7 substrates (including `Icarus Verilog` `liquid_silicon_pe` or remote `WLIQKV01` Decode), or any writable `seL4` mapping during `PlasticMillCoreOverlay` rollback.",
       "nov2026Link": {
         "arxivId": "2611.26657v1",
         "title": "BitPrefill: W1.58A4 Tensor-Core Acceleration for Compute-Bound LLM Prefill",
         "url": "https://arxiv.org/abs/2611.26657v1",
-        "whyItMatters": "Shows why keeping low-bit operators fused inside native integer SRAM datapaths avoids off-chip memory bottlenecks."
+        "whyItMatters": "Shows why pairing fast ternary prefill with low-power integer decode datapaths avoids off-chip memory and wattage bottlenecks."
       }
     },
     "post-posix-single-level-store": {
@@ -843,17 +893,17 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 24,
       "evidenceClass": "reported_j",
-      "evidenceBadge": "🦀 37-PD seL4 Single-Level Store + Host Counters (reported_j)",
-      "tutorialUrl": "/hardware-constellation/",
+      "evidenceBadge": "🦀 39-PD GC-Minimized seL4 Single-Level Store + Host Counters (reported_j)",
+      "tutorialUrl": "/tutorials/?lab=lab-16-post-posix-kulisch-sel4",
       "plainTitle": "Replacing Text Pipes and Shell Wrappers with Capability-Locked Memory",
       "oneLineHook": "Flattening typed data into JSON text pipes burns a thousand times more time than reading a shared memory page—and giving coding agents your full user shell lets one bad prompt touch everything.",
       "everydayAnalogy": "Think of two librarians inspecting the exact same locked glass display case in 385 nanoseconds instead of photocopying a book into Morse code, mailing it across the hall, and retyping it while handing every visitor the master building keys.",
       "abt": {
         "and": "Today's operating systems still connect tools through 1970s POSIX byte streams and ambient user permissions designed for human typists at teletype terminals.",
         "but": "When autonomous software agents exchange structured state over JSON pipes and shell commands, chips waste ~1,000× in parse latency while any hijacked tool inherits ambient file and network access.",
-        "therefore": "Combining a 37-protection-domain seL4 Microkit capability kernel (0 Ring-0 driver/TLS/JSON LoC, 22 zero-write passive gates), an 11-slot zero-copy Single-Level Store (385 ns typed view vs. 420,000 ns JSON pipe), O(1) copy-on-write arenas, and prospective Cinder microjoule reserves eliminates parsing taxes and contains untrusted code by construction."
+        "therefore": "Combining Horizon H63's GC-minimized 39-protection-domain seL4 Microkit capability kernel (`3.70 MiB` `loader.img`, `0` Ring-0 driver/TLS/JSON LoC, `24` zero-write passive gates), a 12-slot zero-copy Single-Level Store (`385 ns` typed view vs. `420,000 ns` JSON pipe), `O(1)` copy-on-write arenas, and prospective Cinder microjoule reserves eliminates parsing taxes and contains untrusted code by construction."
       },
-      "keyNumberPlain": "385 ns zero-copy typed Single-Level Store view vs. 420,000 ns JSON pipe round-trip (~1,090× faster), 0 Ring-0 driver/TLS/JSON/Ed25519 LoC across 37 seL4 protection domains, and `rwMapCount = 0` on all 22 passive verification gates (`reported_j` / `est_j`; `board_metered: false`).",
+      "keyNumberPlain": "385 ns zero-copy typed Single-Level Store view vs. 420,000 ns JSON pipe round-trip (~1,090× faster), `3.70 MiB` GC-minimized `loader.img` (`4.25×` smaller) across `39` `seL4` PDs (`0` Ring-0 driver/TLS/JSON LoC), and `rwMapCount = 0` on all `24` passive verification gates (`reported_j` / `est_j`; `board_metered: false`).",
       "plainFalsifier": "Find any passive verification protection domain in `aios_quadstack.system` holding a writable page capability (`rwMapCount > 0`), or show POSIX JSON pipe serialization matching zero-copy Single-Level Store latency on identical typed records.",
       "nov2026Link": {
         "arxivId": "2611.32958v1",
@@ -869,16 +919,16 @@
       "readingMinutesFull": 25,
       "evidenceClass": "reported_j",
       "evidenceBadge": "📐 9 Algebraic Rings + 4,352-Bit Kulisch Ledger (reported_j)",
-      "tutorialUrl": "/hardware-constellation/",
+      "tutorialUrl": "/tutorials/?lab=lab-16-post-posix-kulisch-sel4",
       "plainTitle": "Ending the Float Wars: Four Numeric Rules for Speed, Consensus, and Exact Energy",
       "oneLineHook": "Banning floating-point math everywhere wastes fast hardware on small matrices, while trusting floats blindly breaks cross-chip hashes and silently drops microjoules from large energy totals.",
       "everydayAnalogy": "Think of a carpenter who uses a quick laser tape for framing walls, interlocking steel dowels where cabinet joints must match to zero play, and an exact penny-by-penny ledger at the bank so a cent never vanishes inside a billion-dollar balance.",
       "abt": {
         "and": "Hardware teams argue endlessly between running everything in floating-point versus converting every neural weight into integer lookup tables.",
         "but": "When we audited our own mainframe float discrepancy, the culprit was compiler FMA contraction rather than IEEE 754 silicon; meanwhile, small matrices fit in cache where hardware FPUs win, whereas standard float sums silently erase `1 µJ` added to `10²⁰ µJ`.",
-        "therefore": "We reconcile both camps into four explicit numeric regimes: hardware floats for tolerant perceptual paths, packed 2-bit ternary LUTs past the L1D/L2 cache wall (`2.75×` faster at `4,096 × 4,096`), 9 exact integer/rational rings across 14 fabrics for `0`-bit consensus, and `4,352`-bit Kulisch superaccumulators so energy ledgers never lose a single microjoule."
+        "therefore": "We reconcile both camps into four explicit numeric regimes: hardware floats for tolerant perceptual paths, packed 2-bit ternary LUTs past the L1D/L2 cache wall (`2.75×` faster at `4,096 × 4,096`), 9 exact integer/rational rings across 14 fabrics (`Slot O` `q24_raw_dist_o = 0`) for `0`-bit consensus, and `4,352`-bit Kulisch superaccumulators so energy ledgers never lose a single microjoule."
       },
-      "keyNumberPlain": "`0`-bit cross-ISA IEEE 754 parity once FMA/NaN rules are canonicalized, `2.75×` packed-ternary LUT speedup over bandwidth-bound FP32 at `4,096 × 4,096`, `14/14` exact `Q16.16` rational attention fabrics, and exact `10²⁰ + 1 − 10²⁰ = 1` in `4,352`-bit Kulisch ledgers (`reported_j`; `board_metered: false`).",
+      "keyNumberPlain": "`0`-bit cross-ISA IEEE 754 parity once FMA/NaN rules are canonicalized, `2.75×` packed-ternary LUT speedup over bandwidth-bound FP32 at `4,096 × 4,096`, `14/14` exact `Q16.16` rational attention fabrics + `Slot O` exact `Q12`/`Q24` closure (`q24_raw_dist_o = 0`), and exact `10²⁰ + 1 − 10²⁰ = 1` in `4,352`-bit Kulisch ledgers (`reported_j`; `board_metered: false`).",
       "plainFalsifier": "Produce an IEEE 754 float64 accumulator that preserves `10²⁰ + 1 − 10²⁰ = 1` without precision loss, or exhibit `>= 1` bit of divergence across the 14 `Attention-R8` exact rational fabrics.",
       "nov2026Link": {
         "arxivId": "2611.32975v1",
@@ -891,20 +941,20 @@
       "id": "sel4-heterogeneous-hil-consensus",
       "cluster": "check-first",
       "readingMinutesPlain": 1,
-      "readingMinutesFull": 28,
+      "readingMinutesFull": 29,
       "evidenceClass": "est_j",
-      "evidenceBadge": "🔌 Live QCM6490 + Alif DK-E7 HIL · 37-PD seL4 + 103 Lean 4 Proofs (est_j / reported_j)",
+      "evidenceBadge": "🔌 Live QCM6490 QnnContext + Alif E7 Bidir PTP HIL · 39-PD seL4 + 107 Lean 4 Proofs",
       "tutorialUrl": "/hardware-constellation/#sel4-hil",
-      "plainTitle": "Six Mobile Engines and Encrypted Neural Cores Locked in Zero-Write Consensus",
-      "oneLineHook": "Six different processors inside a mobile chip and two hardware-encrypted neural cores on an edge board agree to the exact bit across twelve cold power-plug pulls—checked by twenty-two read-only microkernel gates.",
-      "everydayAnalogy": "Think of six watchmakers using different mechanisms and two vaulted chronometers ticking in lockstep across power outages, inspected through bulletproof glass windows by twenty-two auditors who hold no pens to alter the logbook.",
+      "plainTitle": "Six Mobile Engines, Encrypted Neural Cores, and 40-Nanosecond PTP Clocks in Zero-Write Consensus",
+      "oneLineHook": "Six different processors inside a mobile chip and two quad-epoch encrypted neural cores on an edge board lock clocks to forty nanoseconds and agree to the exact bit across twelve cold power-plug pulls—checked by twenty-four read-only microkernel gates.",
+      "everydayAnalogy": "Think of six watchmakers using different mechanisms and two vaulted chronometers synchronized within forty billionths of a second across power outages, inspected through bulletproof glass by twenty-four auditors who hold no pens to alter the logbook.",
       "abt": {
-        "and": "Safety-critical edge systems combine mobile CPUs, DSPs, GPUs, and microcontroller neural accelerators that must agree on state transitions even across sudden power loss.",
-        "but": "Vendor SDKs normally drift by small rounding errors across engines, execute weights from unencrypted RAM, and run verification checks inside processes that hold write access to shared memory.",
-        "therefore": "Under Horizon H62's 37-PD `seL4` Microkit hypervisor, 6 engines on live Qualcomm `QCM6490` (`Kryo`, `HVX`, `QNN CPU/HTP .dlc`, `Adreno OpSUDotAccSat`) and hardware-encrypted `OSPI0 XIP` dual-`Ethos-U55` NPUs on live Alif `DK-E7` (`0%` CPU fallback) achieve `0`-bit lockstep across `336/336` cold-reboot rounds, gated by `22` zero-write passive `MCS` domains and `103` six-kernel Lean `4.36.0` proofs."
+        "and": "Safety-critical edge systems combine mobile CPUs, DSPs, GPUs, and microcontroller neural accelerators that must agree on timing and state transitions even across sudden power loss.",
+        "but": "Vendor SDKs normally pay millisecond cold-compile stalls on neural graphs, drift across engines and one-way network clocks, and run verification checks inside processes holding write access to shared memory.",
+        "therefore": "Under Horizon H63's GC-minimized 39-PD `seL4` hypervisor (`3.70 MiB` `loader.img`), 6 engines on live Qualcomm `QCM6490` (zero-compile `QnnContext` `.bin` in `466–506 µs`, signed `OpSDotAccSat`, `HVX WHVD`, `WG4`) and quad-epoch `OSPI0 AES-128` 8-stage Vela dual-`Ethos-U55` NPUs on live Alif `DK-E7` (`0%` CPU fallback + bidirectional IEEE 1588-2008 PTP servo converging `-24,960 ns -> 40 ns`) achieve `0`-bit lockstep across `696/696` cold-reboot rounds, gated by `24` zero-write `MCS` domains and `107` Quad-Stack (`148` total) Lean `4.36.0` proofs."
       },
-      "keyNumberPlain": "`6`-engine `QCM6490` + dual-`Ethos-U55` `AES-128 XIP` (`0%` CPU fallback, `15,795` HP / `6,561` HE cycles), `336/336` cold power-loss rounds (`12` physical reboots), `37` `seL4` PDs (`22` zero-write gates), `128 µJ` exact Kulisch slot budget (`est_j`), and `103` six-kernel Lean `4.36.0` proofs (`board_metered: false`).",
-      "plainFalsifier": "Trigger `>= 1` bit of divergence among the 6 `QCM6490` engines, any Arm Vela CPU fallback op on `Ethos-U55`, a false quorum promotion under `rx_ttl = 63` or cycle-gate overflow (`32,769 > 32,768`), or any writable arena mapping inside the 22 passive `seL4` gates.",
+      "keyNumberPlain": "`6`-engine `QCM6490` (`466–506 µs` zero-compile `QnnContext` `.bin`, `2.47–2.69×` faster) + dual-`Ethos-U55` `8`-stage Vela (`0%` CPU fallback) + bidirectional PTP servo (`-24,960 ns -> 40 ns`, `624×` convergence), `696/696` cold-reboot rounds (`12` physical reboots), `39` `seL4` PDs (`24` zero-write gates), and `107 / 148` Lean `4.36.0` proofs (`est_j` / `reported_j`; `board_metered: false`).",
+      "plainFalsifier": "Trigger `>= 1` bit of divergence among the 6 `QCM6490` engines, any Arm Vela CPU fallback op on `Ethos-U55`, bidirectional PTP offset `> 100 ns` on the calibrated LAN link, or any writable arena mapping inside the 24 passive `seL4` gates.",
       "nov2026Link": {
         "arxivId": "2611.34132v1",
         "title": "Agent-as-a-Verifier: From Scores to Evidence for General Verification",
@@ -916,20 +966,20 @@
       "id": "isa-agnostic-computing",
       "cluster": "big-picture",
       "readingMinutesPlain": 1,
-      "readingMinutesFull": 23,
+      "readingMinutesFull": 24,
       "evidenceClass": "reported_j",
-      "evidenceBadge": "🌐 11 CPU ISAs + 14 Compute Fabrics · 0-Bit BLAKE3 Invariance (reported_j)",
+      "evidenceBadge": "🌐 11 CPU ISAs + 14 Fabrics + Verilog-2005 CMOS Gates · 0-Bit BLAKE3 Invariance",
       "tutorialUrl": "/hardware-constellation/",
-      "plainTitle": "Breaking the Two-Chip Duopoly: One Computation Across Eleven Processor Families",
-      "oneLineHook": "Software stays locked to x86 and Arm mostly because math libraries hardcode one vendor's instructions and one byte order—clean value rings let eleven 32-bit, 64-bit, little-endian, and big-endian chip families produce the exact same cryptographic bitstring.",
-      "everydayAnalogy": "Think of musical notation that plays the exact same symphony on eleven completely different instruments—from a pocket harmonica to a cathedral pipe organ—without rewriting a single bar.",
+      "plainTitle": "Breaking the Two-Chip Duopoly: One Computation Across Eleven ISAs and Synthesized Gates",
+      "oneLineHook": "Clean value rings let eleven 32-bit, 64-bit, little-endian, and big-endian chip families—plus portable WebAssembly and 81,431 synthesized CMOS logic cells—produce the exact same cryptographic bitstring.",
+      "everydayAnalogy": "Think of musical notation that plays the exact same symphony on eleven completely different instruments—and even a mechanical music-box cylinder—without rewriting a single bar.",
       "abt": {
-        "and": "The world builds microcontrollers, open RISC-V cores, LoongArch laptops, mobile DSPs, and big-endian enterprise mainframes alongside mainstream x86 and Arm servers.",
+        "and": "The world builds microcontrollers, open RISC-V cores, LoongArch laptops, mobile DSPs, big-endian enterprise mainframes, and custom FPGAs/ASICs alongside mainstream x86 and Arm servers.",
         "but": "Most AI and systems stacks hardcode vendor math libraries (`CUDA`, `oneDNN`) and assume 64-bit little-endian C++ pointers, silently corrupting bytes or failing to compile outside the two dominant chip families.",
-        "therefore": "Completing the lower fan-out of our universal hourglass—270 programming grammars above, 11 CPU ISAs (`x86_64`, `aarch64`, `armv7`, `thumbv7em`, `thumbv8m.main`, `riscv64gc`, `riscv32imac`, `loongarch64`, `powerpc64`, `s390x`, `mips64`) and 14 compute fabrics below—yields `0`-bit BLAKE3 output identity across `759` workspace tests with zero unsafe byte-order punning."
+        "therefore": "Completing the lower fan-out of our universal hourglass—270 programming grammars and the 64-atom `N64` basis above, 11 CPU ISAs, 14 compute fabrics, and multiplier-free `Verilog-2005` `liquid_silicon_pe` CMOS synthesis (`81,431` `Yosys` cells, `512/512` `Icarus` lanes) below—yields `0`-bit `BLAKE3` output identity with zero unsafe byte-order punning."
       },
-      "keyNumberPlain": "`11` CPU instruction-set architectures (32-bit & 64-bit, little-endian & big-endian) and `14` compute fabrics agreeing to `0` bits across `759` workspace tests (`reported_j`; `board_metered: false`).",
-      "plainFalsifier": "Exhibit a single test vector in `hardware-invariance` whose BLAKE3 output digest diverges across `s390x`/`mips64`/`powerpc64` big-endian, 32-bit `riscv32imac`/`thumbv8m.main`, `loongarch64`, `x86_64`, or `aarch64`.",
+      "keyNumberPlain": "`11` CPU instruction-set architectures (32/64-bit, little/big-endian), `14` compute fabrics, `7` Liquid Silicon substrates, and `81,431` synthesized `Yosys` CMOS logic cells agreeing to `0` bits (`reported_j`; `board_metered: false`).",
+      "plainFalsifier": "Exhibit a single test vector in `hardware-invariance` whose `BLAKE3` output digest diverges across `s390x`/`mips64`/`powerpc64` big-endian, 32-bit `riscv32imac`/`thumbv8m.main`, `loongarch64`, `x86_64`, `aarch64`, or cycle-accurate `Icarus Verilog` simulation.",
       "nov2026Link": {
         "arxivId": "2611.11507v1",
         "title": "ConvLUT: Rethinking Convolutional Architectures for Ultra-Low-Latency LUT-Based Inference",
@@ -941,9 +991,9 @@
       "id": "rust-to-lean-six-kernel-extraction",
       "cluster": "check-first",
       "readingMinutesPlain": 1,
-      "readingMinutesFull": 24,
+      "readingMinutesFull": 25,
       "evidenceClass": "unmetered",
-      "evidenceBadge": "📐 Charon/Aeneas Rust→Lean + 6-Kernel Sandboxed Replay (144 / 6,900+ Proofs)",
+      "evidenceBadge": "📐 Charon/Aeneas Rust→Lean + 6-Kernel Sandboxed Replay (148 / 226 / 6,900+ Proofs)",
       "tutorialUrl": "/hardware-constellation/#proof-pipeline",
       "plainTitle": "Translating Real Rust Code Into Math Checked by Six Independent Judges",
       "oneLineHook": "Hand-writing a math model beside your code leaves room for copy-paste drift, and trusting one proof checker risks a tool bug—extracting the real Rust compiler tree into Lean and replaying every theorem across six independent checkers closes both gaps.",
@@ -951,10 +1001,10 @@
       "abt": {
         "and": "Machine-checked theorems in Lean 4 give strong assurance about security boundaries, numeric exactness, and microkernel isolation.",
         "but": "Two subtle trust gaps remain in ordinary formal verification: a human-written Lean specification can drift away from the shipping Rust code, and a single proof kernel or shortcut tactic (like `CVE-2026-72844` / `ofReduceBool`) can harbor a soundness bug.",
-        "therefore": "We extract production `#![no_std]` Rust crates directly through Inria `Charon` and `Aeneas` into pure Lean 4 functions, pair safety theorems with constructive `sat`/`unsat` boundary witnesses to forbid vacuous hypotheses, and replay all `144` hardware/Quad-Stack theorems (`6,900+` fleet theorem constants) across `6/6` independent sandboxed Lean `4.36.0` kernels with `0` `sorry`, `0` `Classical.choice`, and `0` custom axioms."
+        "therefore": "We extract production `#![no_std]` Rust crates directly through Inria `Charon` and `Aeneas` into pure Lean 4 functions, pair safety theorems with constructive `sat`/`unsat` boundary witnesses to forbid vacuous hypotheses, and replay all `148` hardware/Horizon H63 Quad-Stack theorems (`41 + 107`, including `10` Liquid Silicon theorems, plus `226` `lut-adapt` v4.0 theorems and `6,900+` fleet theorem constants) across `6/6` independent sandboxed Lean `4.36.0` kernels with `0` `sorry`, `0` `Classical.choice`, and `0` custom axioms."
       },
-      "keyNumberPlain": "`144` hardware-invariance & Quad-Stack theorems (`41 + 103`) and `6,900+` fleet theorem constants mechanically checked across `6/6` independent `bubblewrap`-sandboxed Lean `4.36.0` kernels with `0` `sorry`, `0` `Classical.choice`, `0` `ofReduceBool`, and `0` custom axioms (`unmetered` formal verification).",
-      "plainFalsifier": "Identify any theorem in `hardware-invariance` or `aios-quadstack-proofs` whose `#print axioms` output is non-empty (`!= ∅`), whose boundary hypotheses are unsatisfiable, or that is rejected by any of the 6 independent Lean 4.36.0 kernels.",
+      "keyNumberPlain": "`148` hardware-invariance & Horizon H63 Quad-Stack theorems (`41 + 107`), `226` `lut-adapt` theorems, and `6,900+` fleet theorem constants mechanically checked across `6/6` independent `bubblewrap`-sandboxed Lean `4.36.0` kernels with `0` `sorry`, `0` `Classical.choice`, `0` `ofReduceBool`, and `0` custom axioms (`unmetered` formal verification).",
+      "plainFalsifier": "Identify any theorem in `hardware-invariance` or `aios-quadstack-proofs` whose `#print axioms` output relies on `Classical.choice` or `sorry`, whose boundary hypotheses are unsatisfiable, or that is rejected by any of the 6 independent Lean 4.36.0 kernels.",
       "nov2026Link": {
         "arxivId": "2611.18220v1",
         "title": "From Pen-and-Paper to Machine-Checked Proofs: Lean for System Identification",

@@ -6700,6 +6700,64 @@
           "takeaway": "Second, all seven extracted Rust kernels are machine-checked for total panic-freedom,"
         }
       ]
+    },
+    {
+      "tv_id": "universal-coding-basis",
+      "canonical_id": "art:ad:universal-coding-basis:5c897bf78d4cba6b",
+      "voice": "en-GB-SoniaNeural + Studio",
+      "visual_overview": "High-contrast 1080p60 studio view featuring an 8x8 crystal lattice of 64 N64 computer-science generators on a u64 pedestal, encircled by a 10,240-bit VSA ring and crowned by an emerald ~309-microsecond Lux verification prism.",
+      "ad_audio_url": "/media/tv/accessibility/universal-coding-basis-15s.ad.m4a",
+      "ad_vtt_url": "/media/tv/accessibility/universal-coding-basis-15s.ad.vtt",
+      "duration_s": 74.17,
+      "bytes": 882783,
+      "sha256": "96a7813521fc1c6f4feb0b154eebf6c62b4c4bba36e6754a2ebc138f2641c6ea",
+      "blake3_256": "5c897bf78d4cba6bcc5a1ce4ee10565e341fc59ff2367853707ba1c69f9403b6",
+      "cues": [
+        {
+          "index": 1,
+          "visual": "Visual scene one: Card one glows amber beside an eight-by-eight crystal lattice of sixty-four computer-science basis pillars encircled by a cyan ten-thousand-two-hundred-forty-bit holographic ring.",
+          "spoken": "First, sixty-four orthogonal computer-science building blocks pack into one sixty-four-bit mask and a ten-thousand-two-hundred-forty-bit hologram, spanned completely by twenty-four canonical software molecules across forty-eight languages."
+        },
+        {
+          "index": 2,
+          "visual": "Visual scene two: Card two turns cyan as lossless coalgebraic compilation locks two hundred forty bit-exact polyglot runs and isolates specifications to eliminate all five hundred twelve mutants.",
+          "spoken": "Second, lossless coalgebraic compilation hits two hundred forty of two hundred forty bit-exact runs, kills all five hundred twelve isolated code mutants, and repairs twelve workspace bugs using zero model tokens."
+        },
+        {
+          "index": 3,
+          "visual": "Visual scene three: Card three locks in emerald as a floating Lux verification prism validates design tokens and accessibility in three hundred nine microseconds per screen.",
+          "spoken": "Third, the neutral Lux design gate checks generated user interfaces against open design tokens and accessibility rules in roughly three hundred nine microseconds per screen, catching all fifty defective screens automatically."
+        }
+      ]
+    },
+    {
+      "tv_id": "residual-fabric-utilization",
+      "canonical_id": "art:ad:residual-fabric-utilization:38e3aebd98d297a7",
+      "voice": "en-GB-SoniaNeural + Studio",
+      "visual_overview": "High-contrast 1080p60 studio view showing a golden Keplerian ellipse cutting cleanly through a dense Tycho point cloud above six interlocking G0-to-G5 cascade gears and five glowing R1-to-R5 silicon fabric nodes.",
+      "ad_audio_url": "/media/tv/accessibility/residual-fabric-utilization-15s.ad.m4a",
+      "ad_vtt_url": "/media/tv/accessibility/residual-fabric-utilization-15s.ad.vtt",
+      "duration_s": 69.26,
+      "bytes": 818289,
+      "sha256": "867f2322a0a3756889cb8443d7ca867f61e4aeb3507241030dbfcddc4280f88a",
+      "blake3_256": "38e3aebd98d297a7086bce71f185adac9f81eb828504f734bf4149689008a3cf",
+      "cues": [
+        {
+          "index": 1,
+          "visual": "Visual scene one: Card one glows amber beside a golden Keplerian orbital ellipse slicing cleanly through a dense scattered Tycho observation grid.",
+          "spoken": "First, scaling model parameters builds denser Tycho observation tables, whereas seeking Kepler's ellipse maps two hundred seventy measured grammars onto known low-entropy machine instructions without re-deriving loops statistically."
+        },
+        {
+          "index": 2,
+          "visual": "Visual scene two: Card two turns cyan as five silicon fabric nodes illuminate for parallel scheduling, read-only memory safety, cache dataflow, forty-nanosecond clocks, and new topologies.",
+          "spoken": "Second, once surface language-to-machine semantics close, five non-linguistic fabric problems remain genuinely open: parallel scheduling, shared-memory hazard freedom, cache-hierarchy dataflow, nanosecond clock synchronization, and novel algorithm topologies."
+        },
+        {
+          "index": 3,
+          "visual": "Visual scene three: Card three locks in emerald as six interlocking gears keep G0 through G2 sealed and verify zero false admissions out of ninety-six candidates.",
+          "spoken": "Third, the six-gear cascade keeps G0 through G2 leak-free, restricts G3 FormJEPA strictly to zero-authority search steering with zero of ninety-six false admissions, and tests real-workload break-even M-star."
+        }
+      ]
     }
   ],
   "easy_read_flagship": [
@@ -8465,6 +8523,30 @@
         "All seven core functions are checked so they never crash or overflow whole numbers.",
         "We also show the exact boundary numbers where going one step too far would fail.",
         "Six independent proof-checking programs verify every single step from scratch."
+      ]
+    },
+    {
+      "study_id": "universal-coding-basis",
+      "easy_title": "64 Software Building Blocks and a Fast Design Check",
+      "one_idea_sentences": [
+        "This study explains Universal Coding Basis (N64 & Lux) in plain words.",
+        "Sixty-four orthogonal computer-science building blocks pack into one sixty-four-bit mask and a ten-thousand-two-hundred-forty-bit hologram, spanned completely by twenty-four canonical software molecules across forty-eight languages.",
+        "Lossless coalgebraic compilation hits two hundred forty of two hundred forty bit-exact runs, kills all five hundred twelve isolated code mutants, and repairs twelve workspace bugs using zero model tokens.",
+        "The neutral Lux design gate checks generated user interfaces against open design tokens and accessibility rules in roughly three hundred nine microseconds per screen, catching all fifty defective screens automatically.",
+        "Key finding: 64-Bit N64 Basis (240/240 Omni · 512/512 Mutants) · ~309 µs/Screen Lux Gate.",
+        "Signed Provenance · Self-Checked (ucb-form v0.9.0 & lux-gate). Jetson Thor INA3221 9.17 nJ G0 lookup vs 0.357 J cold RepoFormJepa (measured_j) stays strictly separate from ~309 µs/screen CPU checks."
+      ]
+    },
+    {
+      "study_id": "residual-fabric-utilization",
+      "easy_title": "Seeking Kepler’s Ellipse and Mapping Open Silicon Work",
+      "one_idea_sentences": [
+        "This study explains Residual Fabric Utilization & Break-Even in plain words.",
+        "Scaling model parameters builds denser Tycho observation tables, whereas seeking Kepler's ellipse maps two hundred seventy measured grammars onto known low-entropy machine instructions without re-deriving loops statistically.",
+        "Once surface language-to-machine semantics close, five non-linguistic fabric problems remain genuinely open: parallel scheduling, shared-memory hazard freedom, cache-hierarchy dataflow, nanosecond clock synchronization, and novel algorithm topologies.",
+        "The six-gear cascade keeps G0 through G2 leak-free, restricts G3 FormJEPA strictly to zero-authority search steering with zero of ninety-six false admissions, and tests real-workload break-even M-star.",
+        "Key finding: Kepler vs Tycho · R1–R5 Fabric Axes · 0/96 G3 Escape · 60–80% G0/G1 Falsifier.",
+        "Signed Provenance · Self-Checked (RFU-F1..RFU-F5). Separates Thor INA3221 9.17 nJ G0 lookup vs 0.357 J cold pass (measured_j), QCM6490 31.74x KV decode (reported_j), and M* break-even math."
       ]
     }
   ],

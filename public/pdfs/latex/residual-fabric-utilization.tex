@@ -1,0 +1,232 @@
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage{xcolor}
+\usepackage[margin=2.0cm]{geometry}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsfonts,mathtools}
+\usepackage{textcomp}
+\usepackage{microtype}
+\usepackage{parskip}
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{caption}
+\captionsetup[table]{skip=6pt,font=small,labelfont=bf}
+\captionsetup[figure]{font=small,labelfont=bf}
+\usepackage{graphicx}
+\usepackage{xurl}
+\usepackage{bookmark}
+\usepackage{hyperref}
+
+\setcounter{secnumdepth}{-\maxdimen}
+\providecommand{\tightlist}{\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}}
+
+\definecolor{openieAmber}{HTML}{D97706}
+\definecolor{openieAmberBg}{HTML}{FFFBEB}
+\definecolor{openieAmberBorder}{HTML}{F59E0B}
+\definecolor{openieSlate}{HTML}{334155}
+\definecolor{openieDark}{HTML}{0F172A}
+\definecolor{openieCodeBg}{HTML}{F8FAFC}
+\definecolor{openieCodeBorder}{HTML}{CBD5E1}
+\definecolor{openieBlue}{HTML}{0057B8}
+
+\hypersetup{
+  pdftitle={Residual Fabric Utilization: Functional Forms Beyond the Token-Loop Category Error, Five Non-Linguistic Open Axes, and Total-System-Cost Break-Even},
+  pdfauthor={David Charlot, Open Interface Engineering},
+  colorlinks=true,
+  linkcolor=openieBlue,
+  citecolor=openieBlue,
+  urlcolor=openieBlue,
+  pdfcreator={XeTeX / Tectonic — Open Interface Engineering}
+}
+
+\urlstyle{same}
+\setlength{\emergencystretch}{3em}
+\hfuzz=6pt
+\sloppy
+
+\newcommand{\openiefig}[3]{%
+  \IfFileExists{#1}{%
+    \includegraphics[width=#2\linewidth,height=0.70\textheight,keepaspectratio]{#1}%
+  }{%
+    \fcolorbox{openieCodeBorder}{openieCodeBg}{%
+      \parbox{0.92\linewidth}{\footnotesize\ttfamily Figure asset embedded in archival PDF; interactive/vector source: \url{#3}}%
+    }%
+  }%
+}
+
+\title{\vspace{-1.2em}\textbf{Residual Fabric Utilization: Functional Forms Beyond the Token-Loop Category Error, Five Non-Linguistic Open Axes, and Total-System-Cost Break-Even}}
+\author{\textbf{David Charlot, Open Interface Engineering}\\[0.15em]
+{\small Research paper $\cdot$ Open Interface Engineering $\cdot$ \href{https://research.openie.dev}{research.openie.dev}}}
+\date{\small 1 December 2026 $\cdot$ Web: \href{https://research.openie.dev/papers/residual-fabric-utilization/}{research.openie.dev/papers/residual-fabric-utilization/} $\cdot$ Archival LaTeX: \href{https://research.openie.dev/pdfs/residual-fabric-utilization.pdf}{/pdfs/residual-fabric-utilization.pdf} (\href{https://research.openie.dev/pdfs/latex/residual-fabric-utilization.tex}{.tex})}
+
+\begin{document}
+\maketitle
+\vspace{-0.6em}
+
+% OpenIE Measurement Honesty Callout Box
+\noindent\fcolorbox{openieAmberBorder}{openieAmberBg}{%
+  \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+    \small\color{openieDark}%
+    \textbf{Measurement \& Epistemic Provenance.} Synthesis and architectural study (\texttt{board\_metered = false} at the manuscript wrapper level; cited physical rail receipts carry explicit \texttt{measured\_j} tags from \texttt{NVIDIA Jetson AGX Thor} \texttt{TI INA3221}/\texttt{INA238} and \texttt{Qualcomm QCM6490} \texttt{PMIC} shunts, strictly orthogonal to host \texttt{RAPL}/\texttt{AMU} \texttt{reported\_j}, analytical \texttt{est\_j}, and structural \texttt{unmetered} counts: $\texttt{measured\_j} \perp \texttt{reported\_j} \perp \texttt{est\_j} \perp \texttt{unmetered}$). Out of \texttt{12,117} catalogued languages in \texttt{/constellation/data.json}, \texttt{270/270} grammars are measured at \texttt{100.0\%} named-node coverage (\texttt{@ 258cbb11}), \texttt{855/855} active GitHub Linguist languages close onto \texttt{N64} (\texttt{@ b51b8df}), and \texttt{11,262} historical/regional/DSL entries are explicitly marked \texttt{unmeasured}.
+  }%
+}
+
+\vspace{6pt}
+% OpenIE Amber Left-Rule Summary Quote
+\noindent{\color{openieAmber}\vrule width 3pt}\hspace{8pt}%
+\parbox{\dimexpr\linewidth-11pt\relax}{%
+  \small\itshape\color{openieSlate}%
+  Contrasting heuristic corpus interpolation inside denser observation tables against functional program forms over known low-entropy instruction-set architecture (ISA) machines---mapping the five genuinely open non-linguistic compute-fabric problems where generative search earns its cost, formalizing six-gear leakage and versioned grammar coverage, and deriving the total-system-cost maintenance break-even horizon against subsidized large-language-model (LLM) tokens.
+}
+\vspace{6pt}
+
+{
+\small
+\setcounter{tocdepth}{2}
+\tableofcontents
+}
+\vspace{4pt}
+\hrule
+\vspace{8pt}
+
+\section{Abstract}\label{abstract}
+
+Contemporary automated software engineering overwhelmingly equates progress with scaling parameter counts, context windows, and pretraining corpora inside autoregressive large language models (\texttt{LLMs}). Methodologically, scaling a statistical token distribution parallels Tycho Brahe's astronomical program: building denser observation tables with finer instruments while remaining inside heuristic interpolation over the convex hull of a training corpus, without a closed predictive law. Simultaneously, naming the discipline ``artificial-intelligence (\texttt{AI}) coding'' commits a foundational category error by confusing a human-facing interaction interface---the autoregressive surface-token loop---with the underlying engineering goal. Unlike human natural languages or biological neural tissue, whose underlying instruction architecture remains partially unknown, every programming language lowers onto a \textbf{fully enumerated, human-engineered, low-entropy instruction-set architecture (\texttt{ISA})} (\texttt{x86\_64}, 64-bit Arm (\texttt{ARM64}), \texttt{RISC-V}, WebAssembly (\texttt{Wasm}), and synthesizable register-transfer logic). Across the Language Constellation and Universal Coding Basis (\texttt{270 / 270} measured grammars at \texttt{100.0\%} named-node coverage, \texttt{855 / 855} active GitHub Linguist bidirectional closure at \texttt{@ b51b8df}, \texttt{131} universal constructs, and \texttt{64} orthogonal \texttt{N64} generators lowering onto the Reality Code Engine (\texttt{RCE}) deterministic state-machine \texttt{Form} $P = (S, E, \delta, D, \lambda)$), surface-to-machine instruction semantics are verified bit-exact across \texttt{11} central-processing-unit (\texttt{CPU}) \texttt{ISA}s and \texttt{7} heterogeneous Liquid Silicon substrates---including an \texttt{81,431}-cell \texttt{Yosys} \texttt{Verilog-2005} gate-level netlist.
+
+Once construct-to-\texttt{ISA} lowering is treated as closed over measured constructs, re-deriving \texttt{for}-loop or arithmetic semantics from statistical token co-occurrence on every edit wastes energy without expanding capability. This study maps the \textbf{five genuinely open non-linguistic residual axes (\texttt{R1}--\texttt{R5})} where generative and latent search earn their thermodynamic cost: (\texttt{R1}) parallel and systolic scheduling (\texttt{17 $\rightarrow$ 1} shared static random-access memory (\texttt{SRAM}) butterfly megakernel fusion yielding a \texttt{67$\times$} launch/pass latency cut and \texttt{46.29$\times$} graphics-processing-unit (\texttt{GPU}) speedup), (\texttt{R2}) shared-memory concurrency and hazard freedom (\texttt{seL4} \texttt{rwMapCount = 0} across \texttt{24} passive gates and zero-barrier join-semilattice convergence), (\texttt{R3}) memory-hierarchy and cache-coherence dataflow (\texttt{4,096 $\times$ 4,096} cache-wall \texttt{2.75$\times$} packed-ternary crossover, $\alpha^* = 0.5429$ tiered split, and \texttt{31.74$\times$} lower disaggregated decode \texttt{measured\_j}), (\texttt{R4}) clock-domain and time-domain synchronization (\texttt{-24,960 ns $\rightarrow$ 40 ns} Precision Time Protocol (\texttt{PTP}) servo lock and hardware cycle-counter bounds), and (\texttt{R5}) unenumerated algorithm and dataflow topologies over known \texttt{N64} primitives. We formalize strict \textbf{6-Gear division of labor}, routine gear-leakage accounting ($\mathcal{L}_{\text{leak}}$), zero-judge search steering ($E_{\text{esc}} = 0 / 96$ holdout and $0 / 200$ mutant crucible), the versioned grammar-coverage growth ladder (\texttt{185} Forms $\rightarrow$ \texttt{269} $\rightarrow$ \texttt{270} $\rightarrow$ \texttt{855} $\rightarrow$ \texttt{12,117} catalogued entries with \texttt{11,262} unmeasured languages explicitly marked), and the \textbf{Subsidy-vs-Substrate Total-System-Cost break-even model} ($M^*$), showing why edits \texttt{2..M} undercut perpetual subsidized token spend once domain \texttt{G0/G1} coverage crosses \textbf{\texttt{60\%--80\%}}, paired with five pre-registered falsifiers (\texttt{RFU-F1} to \texttt{RFU-F5}).
+
+\textbf{In plain words}
+
+\begin{enumerate}
+\tightlist
+\item Adding more parameters and more training repositories to a code-generating neural network is like compiling a bigger table of planetary sightings without Johannes Kepler's ellipse: interpolation improves where examples are dense, yet every prompt still guesses inside a statistical cloud and starts from scratch on the next edit.
+\item Calling the field ``AI coding'' mistakes the chat-token interface for the destination. Unlike the human brain, the target of every programming language---chips such as \texttt{x86\_64}, \texttt{ARM64}, \texttt{RISC-V}, \texttt{WebAssembly}, and digital logic gates---was designed by humans, has a completely listed instruction manual, and executes deterministically.
+\item Once \texttt{270} measured language grammars map cleanly onto \texttt{131} shared constructs and \texttt{64} core building blocks (\texttt{N64}), the remaining hard problems are physical rather than linguistic: scheduling parallel cores (\texttt{R1}), preventing memory races (\texttt{R2}), fitting caches and memory tiers (\texttt{R3}), locking hardware clocks (\texttt{R4}), and inventing new dataflow layouts (\texttt{R5}).
+\item In Cleanroom's six-gear cascade, Gears \texttt{G0}--\texttt{G2} handle known work deterministically down to \texttt{9.17 nJ} per lookup, higher gears (\texttt{G3}--\texttt{G5}) propose candidates only on genuine gaps while deterministic gates decide admission, and a transparent break-even equation ($M^*$) tests when one-time canonical structuring beats subsidized token APIs across the \texttt{60\%--80\%} of software cost spent in maintenance.
+\end{enumerate}
+
+\section{Terms and Evidence Marks}\label{terms-and-evidence-marks}
+
+\begin{itemize}
+\tightlist
+\item \textbf{RCE, UCB, WAIOS, SLS, ZC1, OFPN}: Reality Code Engine (\texttt{Form} $P = (S, E, \delta, D, \lambda)$), Universal Coding Basis (\texttt{N64}, \texttt{64}-generator nucleus at \texttt{@ b51b8df}), Hardware-Invariant Operating Substrate (\texttt{waiOS}), single-level store, zero-copy extent format (\texttt{WAIOS-SLS-ZC1}), and One-Form-Per-Node Prolly-Merkle tree.
+\item \textbf{ISA, CPU, GPU, NPU, MCU, FPGA, ASIC, SoC}: instruction-set architecture, central processing unit, graphics processing unit, neural processing unit, microcontroller unit, field-programmable gate array, application-specific integrated circuit, and system-on-chip.
+\item \textbf{ARM64, RV64, RV64IM, SIMD, LUT, LUT4, LUT6, RTL}: 64-bit Arm (\texttt{AArch64}), 64-bit RISC-V (\texttt{RV64IM}), single instruction multiple data, lookup table (\texttt{SIMD-LUT4}, \texttt{LUT6}), and register-transfer level (\texttt{Verilog-2005}).
+\item \textbf{SRAM, DRAM, HBM, L1D, WLIQKV01}: static random-access memory, dynamic random-access memory, High Bandwidth Memory, level-1 data cache (\texttt{L1D}), and disaggregated key-value extent wire frame (\texttt{WLIQKV01}).
+\item \textbf{AI, LLM, JEPA, VSA, AST, CFG, IR, DSL, SMT, CEGIS, EARS}: artificial intelligence, large language model, Joint-Embedding Predictive Architecture (\texttt{FormJEPA}, \texttt{HierFormJepa}), Vector Symbolic Architecture, abstract syntax tree, context-free grammar, intermediate representation, domain-specific language, satisfiability modulo theories, counterexample-guided inductive synthesis, and Easy Approach to Requirements Syntax.
+\item \textbf{CALM, CRDT, PTP, IEEE, PMCCNTR, PD, TCB, DMA, RW}: Consistency As Logical Monotonicity, conflict-free replicated data type, Precision Time Protocol (\texttt{IEEE 1588-2008}), Institute of Electrical and Electronics Engineers, hardware cycle count register (\texttt{PMCCNTR}), \texttt{seL4} protection domain, trusted computing base, direct memory access, and simultaneous read-write mapping (\texttt{rwMapCount}).
+\item \textbf{TI, INA3221, INA238, INA260, PMIC, RAPL, AMU, XNU, DC, QCM6490, AGX, AMD, NVIDIA}: Texas Instruments (\texttt{INA3221}, \texttt{INA238}, \texttt{INA260}), power management integrated circuit, Running Average Power Limit, Apple Activity Monitor Unit (\texttt{XNU AMU}), direct current, Qualcomm \texttt{QCM6490}, Jetson \texttt{AGX} Thor, Advanced Micro Devices, and NVIDIA accelerated computing.
+\item \textbf{BLAKE3, SHA, COSE, IETF, RFC, TCO, KLOC, LoC, PR, CI, API, JSON, MJ, KB, MB, GB, II, MII, PASS, RFU}: \texttt{BLAKE3} 256-bit hash, \texttt{SHA-256}, \texttt{IETF RFC 9052 COSE\_Sign1}, total cost of ownership, thousand lines of source code, lines of code, pull request, continuous integration, application programming interface, JavaScript Object Notation, megajoule, kilobyte, megabyte, gigabyte, modulo initiation interval and minimum initiation interval, passing gate verdict, and Residual Fabric Utilization falsifier prefix (\texttt{RFU-F1}..\texttt{RFU-F5}).
+\end{itemize}
+
+\section{1. Methodological Premise --- Kepler's Ellipse vs.\ Tycho's Observation Table and the Category Error}\label{sec-premise}
+
+\subsection{1.1 Approach Difference: Functional Forms vs.\ Denser Observation Tables}
+
+In sixteenth-century astronomy, Tycho Brahe compiled the most accurate observational tables in Europe, yet denser sighting logs and finer quadrants did not yield a closed orbital equation. Johannes Kepler's methodological shift---replacing tabular interpolation with a single functional form (the ellipse, followed by Kepler's three laws {[}1{]})---changed the epistemic value of subsequent measurements: once the functional relationship holds, additional observations refine parameters of a known form rather than forcing re-tabulation of every trajectory.
+
+Scaling an autoregressive \texttt{LLM} with larger parameter matrices or multi-trillion-token code repositories is \textbf{Tycho with better instruments}. Every emitted token $w_t \sim p_\theta(w_t \mid w_{<t}, C)$ interpolates inside the convex hull of the training distribution $\mathcal{D}_{\text{train}}$ {[}2, 3{]}. By contrast, collapsing \texttt{270 / 270} measured surface grammars at \texttt{100.0\%} named-node coverage (\texttt{@ 258cbb11}) onto \texttt{131} universal syntactic-semantic constructs {[}4{]}, factoring software composition into \texttt{64} orthogonal De Bruijn generators (\texttt{N64} at \texttt{@ b51b8df} {[}5{]}), and lowering them onto the deterministic coalgebraic \texttt{RCE} \texttt{Form} $P = (S, E, \delta, D, \lambda)$ {[}6{]} searches for \textbf{functional relationships rather than a denser corpus table}.
+
+\subsection{1.2 Formalizing the Category Error (``AI Coding'' Names the Interface, Not the Destination)}
+
+Naming automated software engineering ``AI coding'' confuses the human-facing token interface with the destination machine. Unlike biological brains or natural languages whose underlying instruction sets remain unknown, every programming language lowers onto a \textbf{100\% enumerated, human-engineered, low-entropy \texttt{ISA}} (\texttt{x86\_64}, \texttt{ARM64}, \texttt{RISC-V}, \texttt{Wasm}, and \texttt{RTL}). Across companion studies, Open Interface Engineering verified \texttt{0}-bit \texttt{BLAKE3} invariance across \textbf{\texttt{11} compiled \texttt{CPU} \texttt{ISA}s} (\texttt{840d67d0...52d18956d} {[}7{]}) and \textbf{\texttt{7} Liquid Silicon substrates}, including an \textbf{\texttt{81,431}-cell \texttt{Yosys} \texttt{Verilog-2005} gate-level synthesis netlist} {[}8{]}.
+
+\subsection{1.3 Five Pre-Registered Hypotheses (\texttt{H1} to \texttt{H5})}
+
+We evaluate five ascending hypotheses: \textbf{\texttt{H1}} (Corpus-Invariance once a canonical \texttt{Form} covers a domain), \textbf{\texttt{H2}} (\texttt{60\%--80\%+} real-workload \texttt{G0/G1} coverage after one-time structuring), \textbf{\texttt{H3}} (Subsidy-vs-Substrate maintenance break-even $M^*$), \textbf{\texttt{H4}} (routine gear leakage $\mathcal{L}_{\text{leak}} \le 5\%$ with $E_{\text{esc}} = 0$), and \textbf{\texttt{H5}} (novel crystallized fabric schedules over \texttt{N64} primitives under \texttt{measured\_j}).
+
+\begin{center}
+\openiefig{../../media/residual-fabric-utilization/fig1-kepler-ellipse-vs-tycho-table.png}{0.95}{https://research.openie.dev/media/residual-fabric-utilization/fig1-kepler-ellipse-vs-tycho-table.svg}
+\end{center}
+\emph{Figure 1. Methodological contrast between Tycho-style corpus-table scaling and Kepler-style functional-form lowering onto known low-entropy \texttt{ISA}s and \texttt{81,431}-cell \texttt{Verilog-2005} logic.}
+
+\section{2. The Residual-Problem Map (\texttt{R1}--\texttt{R5}) --- Where Generative Search Earns Its Cost}\label{sec-residual}
+
+Once construct-to-\texttt{ISA} semantics are treated as closed over measured constructs, five genuinely open non-linguistic compute-fabric axes remain:
+
+\begin{enumerate}
+\tightlist
+\item \textbf{\texttt{R1} $\cdot$ Parallel \& Systolic Scheduling}: Modulo initiation intervals (\texttt{II} vs.\ \texttt{MII}) and multi-pass fusion---demonstrated by \texttt{17 $\rightarrow$ 1} shared-\texttt{SRAM} Pythagorean butterfly megakernel fusion (\texttt{67$\times$} launch/pass latency cut and \texttt{46.29$\times$} \texttt{GPU} cluster speedup at \texttt{75c803d6...} {[}8{]}) and \texttt{RCE-Compile} modulo list scheduling {[}9{]}.
+\item \textbf{\texttt{R2} $\cdot$ Shared-Memory Concurrency \& Hazard Freedom}: Data-race freedom, bare-metal \texttt{seL4} \texttt{rwMapCount = 0} across \texttt{24} passive \texttt{Horizon H63} gates {[}10{]}, and \texttt{CALM} join-semilattice \texttt{0}-barrier convergence {[}8, 11{]}.
+\item \textbf{\texttt{R3} $\cdot$ Memory-Hierarchy \& Cache-Coherence Dataflow}: \texttt{4,096 $\times$ 4,096} \texttt{L1D}/\texttt{L2} cache-wall \texttt{2.75$\times$} packed-ternary crossover, \texttt{BA-Tiered-Expert-AirMoL} $\alpha^* = 0.5429$ split, and disaggregated \texttt{WLIQKV01} \texttt{31.74$\times$} lower decode \texttt{measured\_j} on \texttt{Qualcomm QCM6490} {[}8, 12{]}.
+\item \textbf{\texttt{R4} $\cdot$ Clock-Domain \& Time-Domain Synchronization}: \texttt{Horizon H63} bidirectional \texttt{IEEE 1588-2008} \texttt{PTP} servo converging phase offset from \texttt{-24,960 ns} to \texttt{40 ns} (\texttt{624$\times$} tightening) plus hardware \texttt{PMCCNTR} bounds {[}10{]}.
+\item \textbf{\texttt{R5} $\cdot$ Unenumerated Algorithm \& Dataflow Architectures}: Composing known \texttt{N64} primitives into novel topologies admitted strictly via $\operatorname{Admit}_{\text{fabric}}(\sigma)$ (\texttt{0}-bit replay $\wedge$ \texttt{rwMapCount = 0} $\wedge$ lower \texttt{measured\_j}) with \texttt{COSE\_Sign1} sovereign behavioral receipts and scheduled unprompted eight-dimensional hypergraph sweeps (\texttt{959 µs}, \texttt{100\%} precision/recall {[}5{]}).
+\end{enumerate}
+
+\begin{center}
+\openiefig{../../media/residual-fabric-utilization/fig2-residual-fabric-five-axes.png}{0.95}{https://research.openie.dev/media/residual-fabric-utilization/fig2-residual-fabric-five-axes.svg}
+\end{center}
+\emph{Figure 2. The five non-linguistic residual fabric-utilization axes (\texttt{R1}--\texttt{R5}) and deterministic crystallization into \texttt{9.17 nJ} \texttt{G0} lookups.}
+
+\section{3. Six-Gear Division of Labor, Leakage Accounting, and Versioned Coverage}\label{sec-gears}
+
+Gears \textbf{\texttt{G0}--\texttt{G2}} (\texttt{9.17 nJ} \texttt{Thor} \texttt{INA3221} \texttt{measured\_j} De Bruijn lookup {[}13{]}, \texttt{317--365 µJ} \texttt{RCE-VC} sub-form composition closing \texttt{111/151 = 73.5\%} of repairs at \texttt{0} model calls {[}14{]}, and \texttt{\textasciitilde309 µs} \texttt{Lux}/\texttt{SMT} local solvers {[}5{]}) form the deterministic spine, instrumented by routine leakage $\mathcal{L}_{\text{leak}}$. \textbf{\texttt{G3}} (\texttt{FormJEPA} / \texttt{HierFormJepa}, \texttt{23.99/24.0} effective rank {[}13{]}) acts strictly as a search steer (\texttt{0} judge authority; $E_{\text{esc}} = 0/96$ holdout and $0/200$ \texttt{Kit \#8} mutants vs.\ \texttt{199/200} shared-context escape {[}15{]}). \textbf{\texttt{G4}} fires solely when \texttt{canonical\_sig $\notin$ G0 $\wedge$ local\_search == FAILED}, logging crystallization outcomes, while \textbf{\texttt{G5}} generalizes human architectural direction into reusable handlers.
+
+Measured grammar coverage scales transparently across five versioned milestones: \texttt{185} \texttt{W1} \texttt{Form}s $\rightarrow$ \texttt{269} grammars (\texttt{@ 8efcd0b0}) $\rightarrow$ \texttt{270 / 270} measured grammars at \texttt{100.0\%} named-node coverage (\texttt{@ 258cbb11}) {[}4{]} $\rightarrow$ \texttt{855 / 855} active GitHub Linguist closure (\texttt{@ b51b8df}) {[}5{]} $\rightarrow$ \texttt{12,117} catalogued languages in \texttt{/constellation/data.json}, keeping \texttt{11,262} historical/DSL entries explicitly marked \texttt{unmeasured}.
+
+\begin{center}
+\openiefig{../../media/residual-fabric-utilization/fig3-gear-leakage-and-coverage-curve.png}{0.95}{https://research.openie.dev/media/residual-fabric-utilization/fig3-gear-leakage-and-coverage-curve.svg}
+\end{center}
+\emph{Figure 3. Six-Gear division of labor, routine leakage boundary $\mathcal{L}_{\text{leak}}$, and versioned grammar-coverage growth ladder.}
+
+\section{4. Total-System-Cost (Subsidy-vs-Substrate) Break-Even Model}\label{sec-tco}
+
+Comparing perpetual subsidized token spend $\operatorname{TCO}_{\text{tok}}(M) = M \cdot c_{\text{tok}}$ {[}16, 19{]} against one-time repository structuring $C_{\text{struct}}(L)$ plus amortized maintenance across `60\%--80\%+` lifecycle operations {[}17, 18, 20{]} yields the closed-form break-even transition horizon:
+
+\[
+M^*(\theta_{G0,G1}) = \frac{C_{\text{struct}}(L)}{c_{\text{tok}} - \bigl[(1 - \theta_{G0,G1})\, c_{\text{res}} + \theta_{G0,G1}\, c_{G0}\bigr]}
+\]
+
+When domain \texttt{G0/G1} coverage $\theta_{G0,G1}$ enters \textbf{\texttt{60\%--80\%}} under physics-aligned \texttt{\$1 / MJ} pricing, payback occurs in \textbf{\texttt{5.0--9.1} months} (\texttt{907--5,445} changes across \texttt{50--500 KLOC} estates), making changes \texttt{2..M} strictly cheaper than change \texttt{1}.
+
+\begin{center}
+\openiefig{../../media/residual-fabric-utilization/fig4-subsidy-vs-substrate-breakeven.png}{0.95}{https://research.openie.dev/media/residual-fabric-utilization/fig4-subsidy-vs-substrate-breakeven.svg}
+\end{center}
+\emph{Figure 4. Subsidy-vs-Substrate Total-System-Cost (\texttt{TCO}) break-even curves across \texttt{36} months.}
+
+\section{Hypotheses and Falsifiers}\label{hypotheses-and-falsifiers}
+
+\begin{itemize}
+\tightlist
+\item \textbf{\texttt{RFU-F1} (Kepler Corpus-Invariance)}: Refuted if $10\times$--$100\times$ corpus scaling on an already \texttt{N64}-covered domain reduces verified runtime \texttt{measured\_j} by $>5\%$ or admits valid semantics unreachable by canonical \texttt{Form} projection.
+\item \textbf{\texttt{RFU-F2} (Real-Workload \texttt{60\%--80\%} \texttt{G0/G1} Coverage)}: Refuted if audited post-structuring replay on external customer/GitHub commit streams measures $\theta_{G0,G1} < 50\%$ in target domains.
+\item \textbf{\texttt{RFU-F3} (Subsidy-vs-Substrate Total System Cost)}: Refuted if fully loaded structuring + maintenance labor causes 24-month empirical \texttt{TCO} to exceed subsidized \texttt{LLM} API spend on matched teams ($\dot{m} \ge 150\text{/mo}$).
+\item \textbf{\texttt{RFU-F4} (Routine Gear Leakage)}: Refuted if covered routine constructs leak above \texttt{G2} at $\mathcal{L}_{\text{leak}} > 5.0\%$ or any \texttt{G3} steer escapes \texttt{Spec $\perp$ Impl} ($E_{\text{esc}} > 0$).
+\item \textbf{\texttt{RFU-F5} (Fabric-Schedule Synthesis)}: Refuted if \texttt{G3}/\texttt{G4} + \texttt{Spec $\perp$ Impl} fails to crystallize at least one race-free schedule beating hand-tuned and \texttt{LLM} baselines on \texttt{TI INA3221}/\texttt{INA238} \texttt{measured\_j}.
+\end{itemize}
+
+\section{Limitations}\label{limitations}
+
+\textbf{This study does not claim that the functional ``ellipse'' has already been found for all of software.} It establishes that the search is for functional forms over a known low-entropy destination \texttt{ISA} rather than denser corpus tables, and that open problems concentrate in fabric utilization (\texttt{R1}--\texttt{R5}). Out of \texttt{12,117} catalogued languages, \texttt{11,262} lack verified formal grammars and remain explicitly marked \texttt{unmeasured}; universal equivalence outside finite coalgebraic and decidable algebraic fragments remains bounded by Rice's {[}21{]} and Richardson's {[}22{]} theorems; and external third-party shunt replication remains open.
+
+\section{References}\label{references}
+
+\begin{enumerate}
+\tightlist
+\item J. Kepler, \emph{Astronomia Nova} (1609) and \emph{Harmonices Mundi} (1619).
+\item J. Kaplan et al., ``Scaling Laws for Neural Language Models,'' 2020. arXiv:2001.08361.
+\item S. Dziri et al., ``Faith and Fate: Limits of Transformers on Compositionality,'' \emph{NeurIPS} 36, 2023. arXiv:2305.18654.
+\item Open Interface Engineering, ``The Language Constellation (\texttt{270/270} Measured Grammars, \texttt{@ 258cbb11}),'' 2026. \url{https://research.openie.dev/constellation/}
+\item Open Interface Engineering, ``The Universal Coding Basis (\texttt{N64 v0.9.0 @ b51b8df}),'' 2026. \url{https://research.openie.dev/papers/universal-coding-basis/}
+\item Open Interface Engineering, ``The Reality Code Engine (\texttt{@ f87d6af2}),'' 2026. \url{https://research.openie.dev/papers/rce/}
+\item Open Interface Engineering, ``ISA-Agnostic Computing Beyond the x86 and Arm Duopoly (\texttt{waiOS-H32}),'' 2026. \url{https://research.openie.dev/papers/isa-agnostic-computing/}
+\item Open Interface Engineering, ``From Virtual Silicon to Liquid Silicon (\texttt{81,431}-cell \texttt{Yosys Verilog-2005}),'' 2026. \url{https://research.openie.dev/papers/liquid-silicon/}
+\item Open Interface Engineering, ``RCE Compile (\texttt{@ 258cbb11}),'' 2026. \url{https://research.openie.dev/papers/rce-compile/}
+\item Open Interface Engineering, ``Zero-Drift Heterogeneous HIL Consensus Under seL4 (\texttt{Horizon H63}),'' 2026. \url{https://research.openie.dev/papers/sel4-heterogeneous-hil-consensus/}
+\item J. M. Hellerstein and P. Alvaro, ``Keeping CALM,'' \emph{CACM} 63(9), pp.\ 72--81, 2020.
+\item Open Interface Engineering, ``Downward LUT6 Compilation in a Mixture of Limits Cascade,'' 2026. \url{https://research.openie.dev/papers/lut-adapt/}
+\item Open Interface Engineering, ``FormJEPA (\texttt{TI INA3221} \texttt{9.17 nJ} vs.\ \texttt{0.357 J}),'' 2026. \url{https://research.openie.dev/papers/rce-form-jepa/}
+\item Open Interface Engineering, ``RCE-VC (\texttt{@ d05887df}),'' 2026. \url{https://research.openie.dev/papers/rce-vc/}
+\item Open Interface Engineering, ``Clean-Room Core vs.\ Drop-In Standards Bridge (\texttt{Kit \#8 @ d036b64}),'' 2026. \url{https://research.openie.dev/standards/}
+\item Open Interface Engineering, ``Pipelines for Computer Automation of Software Development and Maintenance,'' 2026. \url{https://research.openie.dev/papers/software-automation-pipelines/}
+\item M. M. Lehman, ``Programs, life cycles, and laws of software evolution,'' \emph{Proc.\ IEEE} 68(9), 1980; ISO/IEC 14764:2006.
+\item U.S. Government Accountability Office, Report \texttt{GAO-19-471}, June 2019.
+\item L. Bai, Z. Huang, and X. Wang, ``How Do AI Agents Spend Your Money?'' 2026. arXiv:2604.22750.
+\item C. V. Lopes et al., ``D\'ej\`aVu: A map of code duplicates on GitHub,'' \emph{PACMPL} 1(OOPSLA), 2017.
+\item H. G. Rice, ``Classes of recursively enumerable sets and their decision problems,'' \emph{Trans.\ AMS} 74(2), 1953.
+\item D. Richardson, ``Some undecidable problems involving elementary functions of a real variable,'' \emph{JSL} 33(4), 1968.
+\end{enumerate}
+
+\end{document}

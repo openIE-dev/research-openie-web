@@ -38,13 +38,13 @@ const syn = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/syndication-cat
 const concepts = JSON.parse(fs.readFileSync(path.join(ROOT, 'public/glossary/concepts.json'), 'utf8'));
 
 if (cov.schema_version !== '1.0.0') errs.push(`coverage.json schema_version expected "1.0.0", got "${cov.schema_version}"`);
-if (cov.studies_count !== tv.studies.length || cov.studies_count !== 38) {
+if (cov.studies_count !== tv.studies.length || cov.studies_count !== 40) {
   errs.push(`coverage.json studies_count (${cov.studies_count}) mismatches tv-catalog (${tv.studies.length})`);
 }
-if (cov.horizontal_films_count !== 152 || cov.vertical_films_count !== 38 || cov.total_films_count !== 190) {
-  errs.push(`coverage.json film counts expected 152 + 38 = 190, got ${cov.horizontal_films_count} + ${cov.vertical_films_count} = ${cov.total_films_count}`);
+if (cov.horizontal_films_count !== 160 || cov.vertical_films_count !== 40 || cov.total_films_count !== 200) {
+  errs.push(`coverage.json film counts expected 160 + 40 = 200, got ${cov.horizontal_films_count} + ${cov.vertical_films_count} = ${cov.total_films_count}`);
 }
-if (cov.radio_episodes_count !== rf.episodes.length || cov.radio_episodes_count !== 23) {
+if (cov.radio_episodes_count !== rf.episodes.length || cov.radio_episodes_count !== 24) {
   errs.push(`coverage.json radio_episodes_count (${cov.radio_episodes_count}) mismatches radio-feed (${rf.episodes.length})`);
 }
 if (cov.tiers?.T0?.count !== 12 || cov.tiers?.T1?.count !== 19 || cov.tiers?.Sign?.count !== 5) {
@@ -141,7 +141,7 @@ const distTranscripts = path.join(ROOT, 'dist/transcripts');
 if (fs.existsSync(distTranscripts)) {
   const trHtmls = walkFiles(distTranscripts, /\.html$/);
   const expectedTr = 1 + cov.studies_count + cov.radio_episodes_count;
-  const newestBuilt = fs.existsSync(path.join(distTranscripts, 'liquid-silicon/index.html'));
+  const newestBuilt = fs.existsSync(path.join(distTranscripts, 'universal-coding-basis/index.html'));
   const minTr = newestBuilt ? expectedTr : 53;
   if (trHtmls.length < minTr) {
     errs.push(`dist/transcripts expected >= ${minTr} HTML pages (index + ${cov.studies_count} TV + ${cov.radio_episodes_count} Radio), found ${trHtmls.length}`);

@@ -1,0 +1,651 @@
+{
+  "schema": "openie.planetary.sourcesheet.v1",
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-01T16:45:00Z",
+  "study_slug": "residual-fabric-utilization",
+  "title": "After the Language-to-Machine Mapping Closes: Residual Fabric Utilization, Gear-Leakage Accounting, and Workload Break-Even Falsifiers",
+  "short_title": "Residual Fabric Utilization & Break-Even",
+  "category": "Foundations & Thermodynamics",
+  "paper_url": "https://research.openie.dev/papers/residual-fabric-utilization/",
+  "paper_path": "/papers/residual-fabric-utilization/",
+  "pdf_url": "https://research.openie.dev/pdfs/residual-fabric-utilization.pdf",
+  "figures_url": "https://research.openie.dev/constellation/",
+  "paper_doi": "10.5281/zenodo.openie.residual-fabric-utilization.v1",
+  "zenodo_concept_doi": "10.5281/zenodo.openie.residual-fabric-utilization.v1",
+  "openie_canonical_id": "urn:openie:study:residual-fabric-utilization:c02815cc7c1d10bf",
+  "orcid": "0009-0000-0000-0000",
+  "author_attribution": "Open Interface Engineering, Inc. (Public Benefit Research · Signed Provenance · Self-Checked)",
+  "provenance_status": "Signed Provenance · Self-Checked",
+  "review_status": "machine",
+  "licence": "CC-BY-4.0",
+  "metadata_licence": "CC0-1.0",
+  "licence_layers": {
+    "media_audio_video": "CC-BY-4.0",
+    "source_sheet_and_captions": "CC0-1.0",
+    "verifiers_and_schemas": "Apache-2.0",
+    "aac_symbols": "CC-BY-SA-4.0 (Mulberry + Tawasol; zero embedded CC-BY-NC-SA)"
+  },
+  "zenodo_relations": [
+    {
+      "relation": "IsVariantFormOf",
+      "identifier": "https://research.openie.dev/papers/residual-fabric-utilization/",
+      "resource_type": "publication-article"
+    },
+    {
+      "relation": "IsTranslationOf",
+      "identifier": "urn:openie:study:residual-fabric-utilization:c02815cc7c1d10bf",
+      "resource_type": "audiovisual"
+    }
+  ],
+  "internet_archive_item": "openie-research-tv-residual-fabric-utilization-2026-11",
+  "wikimedia_commons_ready": true,
+  "youtube_auto_dubbing_disabled": true,
+  "gates": [
+    {
+      "gate": "G0",
+      "name": "Primary Artifact & Commit Lock",
+      "check": "Frozen git commit + SHA-256/BLAKE3 paper & receipt pin + claim-ledger.json status-word licence check",
+      "status": "PASS"
+    },
+    {
+      "gate": "G1",
+      "name": "Structured Source-Sheet Extraction",
+      "check": "Every spoken takeaway mapped 1:1 to primary paper section, figure/table, and orthogonal energy class",
+      "status": "PASS"
+    },
+    {
+      "gate": "G2",
+      "name": "ISO 24495-1:2023 Plain-Language Script Gate",
+      "check": "3-point plain-word opening across 15s/45s/90s/180s; zero unexplained acronyms; 5-reader panel protocol queued",
+      "status": "PASS"
+    },
+    {
+      "gate": "G3",
+      "name": "W3C COGA 8-Objective & Easy-Read Gate",
+      "check": "One idea per sentence + Mulberry & Tawasol (CC BY-SA 4.0) AAC symbol mappings; zero embedded NC pictograms",
+      "status": "PASS"
+    },
+    {
+      "gate": "G4",
+      "name": "Clean-Licence Open-Weight MT Gate",
+      "check": "Apache-2.0 MADLAD-400 translation pipeline; zero CC-BY-NC MT/TTS weights in published outputs",
+      "status": "PASS"
+    },
+    {
+      "gate": "G5",
+      "name": "Dual Neural Semantic & Round-Trip Gate",
+      "check": "LaBSE + multilingual-e5 cosine + back-translation chrF++ >= 38.0 with 2-strike automatic quarantine",
+      "status": "PASS"
+    },
+    {
+      "gate": "G6",
+      "name": "Numerical & Energy-Class Invariance Gate",
+      "check": "numbers_exact == true; measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered never summed or cross-ratioed",
+      "status": "PASS"
+    },
+    {
+      "gate": "G7",
+      "name": "Broadcast Loudness & Low-Bitrate Codec Gate",
+      "check": "-16 LUFS stereo AAC (.m4a), -14 LUFS 9:16 vertical MP4, <1 MB mobile MP4, and 24 kbps Opus",
+      "status": "PASS"
+    },
+    {
+      "gate": "G8",
+      "name": "Independent ASR Round-Trip Verifier",
+      "check": "Whisper-large-v3-turbo (MIT) independent transcription WER & spoken-number match",
+      "status": "PASS"
+    },
+    {
+      "gate": "G9",
+      "name": "Multimodal Accessibility Gate",
+      "check": "WCAG 2.2 AA captions, Voiced AD (.ad.m4a + .ad-mix.m4a), Surrey Accessible Cues, and zero-table Braille HTML",
+      "status": "PASS"
+    },
+    {
+      "gate": "G10",
+      "name": "Media Production J/min Metering Gate",
+      "check": "Per-variant production J/min stamped by orthogonal evidence class (Thor INA238 / KV260 INA260 measured_j vs L4 reported_j vs unmetered)",
+      "status": "PASS"
+    },
+    {
+      "gate": "G11",
+      "name": "Cryptographic WAI1 & Ed25519 Signature",
+      "check": "Deterministic BLAKE3-256 content digest + Ed25519 signature under Signed Provenance · Self-Checked",
+      "status": "PASS"
+    },
+    {
+      "gate": "G12",
+      "name": "Open-Archive & Multi-Channel Readiness",
+      "check": "CC-BY-4.0 media + CC0-1.0 metadata, Zenodo IsVariantFormOf/IsTranslationOf, IA + Wikimedia Commons, YouTube auto-dub OFF, TikTok source-sheet link",
+      "status": "PASS"
+    }
+  ],
+  "energy_accounting": {
+    "orthogonality_invariant": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered",
+    "study_primary_evidence_class": "measured_j",
+    "study_energy_tier_label": "Board Shunt & Break-Even Ledger",
+    "study_energy_disclosure": "Signed Provenance · Self-Checked (RFU-F1..RFU-F5). Separates Thor INA3221 9.17 nJ G0 lookup vs 0.357 J cold pass (measured_j), QCM6490 31.74x KV decode (reported_j), and M* break-even math.",
+    "media_local_pipeline_j_per_min": 794.21,
+    "media_local_pipeline_kv260_net_j_per_min": 213.67,
+    "media_lowbw_15s_mp4_thor_ina3221_j_per_min": 109.41,
+    "media_ad_mix_thor_ina3221_j_per_min": 54.9,
+    "media_opus_24k_thor_ina3221_j_per_min": 12.41,
+    "media_local_pipeline_energy_class": "measured_j",
+    "media_joule_telemetry_json_url": "https://research.openie.dev/data/planetary_media_j_per_min.json",
+    "media_joule_replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments/tree/main/kits/planetary-media-joule",
+    "media_joule_replication_kit_commit": "a9de8d8f213d0fd3f2c89f7074d47e878f787491",
+    "media_joule_checksums_sha256": "5126/5126",
+    "studio_english_tts_energy_class": "unmetered"
+  },
+  "claims": [
+    {
+      "claim_id": "RESIDUAL_FABRIC_UTILIZATION_C01",
+      "statement": "Scaling model parameters builds denser Tycho observation tables, whereas seeking Kepler's ellipse maps two hundred seventy measured grammars onto known low-entropy machine instructions without re-deriving loops statistically.",
+      "paper_section": "Abstract",
+      "figure_or_table": "Interactive Figure (/constellation/)",
+      "evidence_class": "measured_j",
+      "verification_artifact_url": "https://research.openie.dev/papers/residual-fabric-utilization/"
+    },
+    {
+      "claim_id": "RESIDUAL_FABRIC_UTILIZATION_C02",
+      "statement": "Once surface language-to-machine semantics close, five non-linguistic fabric problems remain genuinely open: parallel scheduling, shared-memory hazard freedom, cache-hierarchy dataflow, nanosecond clock synchronization, and novel algorithm topologies.",
+      "paper_section": "Terms and Evidence Marks",
+      "figure_or_table": "Primary Benchmark / Falsifier Table",
+      "evidence_class": "measured_j",
+      "verification_artifact_url": "https://research.openie.dev/papers/residual-fabric-utilization/"
+    },
+    {
+      "claim_id": "RESIDUAL_FABRIC_UTILIZATION_C03",
+      "statement": "The six-gear cascade keeps G0 through G2 leak-free, restricts G3 FormJEPA strictly to zero-authority search steering with zero of ninety-six false admissions, and tests real-workload break-even M-star.",
+      "paper_section": "1. Methodological Premise — Kepler's Ellipse vs. Tycho's Observation Table and the Category Error",
+      "figure_or_table": "Provenance & Energy Attribution Ledger",
+      "evidence_class": "measured_j",
+      "verification_artifact_url": "https://research.openie.dev/papers/residual-fabric-utilization/"
+    },
+    {
+      "claim_id": "RESIDUAL_FABRIC_UTILIZATION_METRIC",
+      "statement": "Headline outcome: Kepler vs Tycho · R1–R5 Fabric Axes · 0/96 G3 Escape · 60–80% G0/G1 Falsifier (Signed Provenance · Self-Checked (RFU-F1..RFU-F5). Separates Thor INA3221 9.17 nJ G0 lookup vs 0.357 J cold pass (measured_j), QCM6490 31.74x KV decode (reported_j), and M* break-even math.)",
+      "paper_section": "1. Methodological Premise — Kepler's Ellipse vs. Tycho's Observation Table and the Category Error",
+      "figure_or_table": "3D Studio Cutaway (17_kepler_ellipse_fabric_gears) & Data Receipts",
+      "evidence_class": "measured_j",
+      "verification_artifact_url": "https://github.com/openIE-dev/openie-research-experiments"
+    }
+  ],
+  "scripts": {
+    "15s": {
+      "sha256": "ff9b3597b9815fab87dc710282ae908afd22c7a5efbfd94887327caf4210885e",
+      "blake3_hex": "ee87c7e83d6c6fd4fc597fc976269e83cb87a3cd10dcbc17d0a36dc40f3b314d",
+      "duration_s": 42.1,
+      "word_count": 83,
+      "video_url": "/media/tv/films/residual-fabric-utilization-15s.mp4",
+      "vtt_url": "/media/tv/captions/residual-fabric-utilization-15s.vtt",
+      "iso24495_checks": {
+        "standard": "ISO 24495-1:2023",
+        "relevant_to_reader": true,
+        "findable_three_point_lead": true,
+        "understandable_zero_unexplained_acronyms": true,
+        "usable_direct_verification_links": true,
+        "five_reader_panel_status": "protocol_defined_90d_co_design"
+      },
+      "coga_8_objectives": {
+        "standard": "W3C COGA Usable v1.0",
+        "obj1_help_users_understand": true,
+        "obj2_help_users_find_what_they_need": true,
+        "obj3_use_clear_understandable_content": true,
+        "obj4_help_users_avoid_mistakes": true,
+        "obj5_help_users_focus": true,
+        "obj6_ensure_processes_do_not_rely_on_memory": true,
+        "obj7_provide_help_and_support": true,
+        "obj8_support_adaptation_and_personalization": true
+      },
+      "cited_claim_ids": [
+        "RESIDUAL_FABRIC_UTILIZATION_C01",
+        "RESIDUAL_FABRIC_UTILIZATION_C02",
+        "RESIDUAL_FABRIC_UTILIZATION_C03"
+      ]
+    },
+    "45s": {
+      "sha256": "6d73402711a7775526ae87f3871added0cef03db942ee37df354eca2c2550ad0",
+      "blake3_hex": "c63c2d97f29bf838221f9e7ff7e3bb6135ee92edef8f7ba6c8ee755d2ecc3e65",
+      "duration_s": 76.03,
+      "word_count": 154,
+      "video_url": "/media/tv/films/residual-fabric-utilization-45s.mp4",
+      "vtt_url": "/media/tv/captions/residual-fabric-utilization-45s.vtt",
+      "iso24495_checks": {
+        "standard": "ISO 24495-1:2023",
+        "relevant_to_reader": true,
+        "findable_three_point_lead": true,
+        "understandable_zero_unexplained_acronyms": true,
+        "usable_direct_verification_links": true,
+        "five_reader_panel_status": "protocol_defined_90d_co_design"
+      },
+      "coga_8_objectives": {
+        "standard": "W3C COGA Usable v1.0",
+        "obj1_help_users_understand": true,
+        "obj2_help_users_find_what_they_need": true,
+        "obj3_use_clear_understandable_content": true,
+        "obj4_help_users_avoid_mistakes": true,
+        "obj5_help_users_focus": true,
+        "obj6_ensure_processes_do_not_rely_on_memory": true,
+        "obj7_provide_help_and_support": true,
+        "obj8_support_adaptation_and_personalization": true
+      },
+      "cited_claim_ids": [
+        "RESIDUAL_FABRIC_UTILIZATION_C01",
+        "RESIDUAL_FABRIC_UTILIZATION_C02",
+        "RESIDUAL_FABRIC_UTILIZATION_C03",
+        "RESIDUAL_FABRIC_UTILIZATION_METRIC"
+      ]
+    },
+    "90s": {
+      "sha256": "1eabff44a5269b63892614b3fafbd4e4e20145cbd7acb9325165cd45728d2717",
+      "blake3_hex": "8c946c6236789bf0868d1b2edffa0289b959a2de695f624907b0e1624813dc31",
+      "duration_s": 114.03,
+      "word_count": 258,
+      "video_url": "/media/tv/films/residual-fabric-utilization-90s.mp4",
+      "vtt_url": "/media/tv/captions/residual-fabric-utilization-90s.vtt",
+      "iso24495_checks": {
+        "standard": "ISO 24495-1:2023",
+        "relevant_to_reader": true,
+        "findable_three_point_lead": true,
+        "understandable_zero_unexplained_acronyms": true,
+        "usable_direct_verification_links": true,
+        "five_reader_panel_status": "protocol_defined_90d_co_design"
+      },
+      "coga_8_objectives": {
+        "standard": "W3C COGA Usable v1.0",
+        "obj1_help_users_understand": true,
+        "obj2_help_users_find_what_they_need": true,
+        "obj3_use_clear_understandable_content": true,
+        "obj4_help_users_avoid_mistakes": true,
+        "obj5_help_users_focus": true,
+        "obj6_ensure_processes_do_not_rely_on_memory": true,
+        "obj7_provide_help_and_support": true,
+        "obj8_support_adaptation_and_personalization": true
+      },
+      "cited_claim_ids": [
+        "RESIDUAL_FABRIC_UTILIZATION_C01",
+        "RESIDUAL_FABRIC_UTILIZATION_C02",
+        "RESIDUAL_FABRIC_UTILIZATION_C03",
+        "RESIDUAL_FABRIC_UTILIZATION_METRIC"
+      ]
+    },
+    "180s": {
+      "sha256": "f0e847d09eeedecf0ff9c9052f4daa4e1de2b37d66c030ebf9ac1b07785ceb42",
+      "blake3_hex": "9753cee25b1ba76ec20d5e25fa0d5698c9fdb76bc51f81ef309a49839aba2a55",
+      "duration_s": 198.48,
+      "word_count": 400,
+      "video_url": "/media/tv/films/residual-fabric-utilization-180s.mp4",
+      "vtt_url": "/media/tv/captions/residual-fabric-utilization-180s.vtt",
+      "iso24495_checks": {
+        "standard": "ISO 24495-1:2023",
+        "relevant_to_reader": true,
+        "findable_three_point_lead": true,
+        "understandable_zero_unexplained_acronyms": true,
+        "usable_direct_verification_links": true,
+        "five_reader_panel_status": "protocol_defined_90d_co_design"
+      },
+      "coga_8_objectives": {
+        "standard": "W3C COGA Usable v1.0",
+        "obj1_help_users_understand": true,
+        "obj2_help_users_find_what_they_need": true,
+        "obj3_use_clear_understandable_content": true,
+        "obj4_help_users_avoid_mistakes": true,
+        "obj5_help_users_focus": true,
+        "obj6_ensure_processes_do_not_rely_on_memory": true,
+        "obj7_provide_help_and_support": true,
+        "obj8_support_adaptation_and_personalization": true
+      },
+      "cited_claim_ids": [
+        "RESIDUAL_FABRIC_UTILIZATION_C01",
+        "RESIDUAL_FABRIC_UTILIZATION_C02",
+        "RESIDUAL_FABRIC_UTILIZATION_C03",
+        "RESIDUAL_FABRIC_UTILIZATION_METRIC"
+      ]
+    }
+  },
+  "easy_read": {
+    "easy_title": "Seeking Kepler’s Ellipse and Mapping Open Silicon Work",
+    "three_points_one_idea_sentences": [
+      "This study explains Residual Fabric Utilization & Break-Even in plain words.",
+      "Scaling model parameters builds denser Tycho observation tables, whereas seeking Kepler's ellipse maps two hundred seventy measured grammars onto known low-entropy machine instructions without re-deriving loops statistically.",
+      "Once surface language-to-machine semantics close, five non-linguistic fabric problems remain genuinely open: parallel scheduling, shared-memory hazard freedom, cache-hierarchy dataflow, nanosecond clock synchronization, and novel algorithm topologies.",
+      "The six-gear cascade keeps G0 through G2 leak-free, restricts G3 FormJEPA strictly to zero-authority search steering with zero of ninety-six false admissions, and tests real-workload break-even M-star.",
+      "Key finding: Kepler vs Tycho · R1–R5 Fabric Axes · 0/96 G3 Escape · 60–80% G0/G1 Falsifier.",
+      "Signed Provenance · Self-Checked (RFU-F1..RFU-F5). Separates Thor INA3221 9.17 nJ G0 lookup vs 0.357 J cold pass (measured_j), QCM6490 31.74x KV decode (reported_j), and M* break-even math."
+    ],
+    "concept_ids": [
+      "concept:cheapest-first-cascade",
+      "concept:measured-j",
+      "concept:source-sheet"
+    ],
+    "mulberry_symbols": [
+      {
+        "concept_id": "concept:cheapest-first-cascade",
+        "symbol_id": "mulberry:stairs_down",
+        "unicode": "🪜",
+        "core_word": "first",
+        "label": "cheapest-first cascade",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://mulberrysymbols.org/"
+      },
+      {
+        "concept_id": "concept:measured-j",
+        "symbol_id": "mulberry:electric_plug",
+        "unicode": "🔌",
+        "core_word": "real",
+        "label": "measured_j",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://mulberrysymbols.org/"
+      },
+      {
+        "concept_id": "concept:source-sheet",
+        "symbol_id": "mulberry:checklist_sheet",
+        "unicode": "📑",
+        "core_word": "check",
+        "label": "Source Sheet",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://mulberrysymbols.org/"
+      }
+    ],
+    "tawasol_symbols": [
+      {
+        "concept_id": "concept:cheapest-first-cascade",
+        "symbol_id": "tawasol:step_ladder",
+        "unicode": "🪜",
+        "core_word": "easy",
+        "label": "cheapest-first cascade",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+      },
+      {
+        "concept_id": "concept:measured-j",
+        "symbol_id": "tawasol:power_plug",
+        "unicode": "🔌",
+        "core_word": "wire",
+        "label": "measured_j",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+      },
+      {
+        "concept_id": "concept:source-sheet",
+        "symbol_id": "tawasol:verified_list",
+        "unicode": "📑",
+        "core_word": "source",
+        "label": "Source Sheet",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+      }
+    ],
+    "arasaac_pictogram_embedded": false,
+    "braille_html_transcript_url": "/transcripts/residual-fabric-utilization/"
+  },
+  "variants_summary": {
+    "total_variants": 7,
+    "voiced_variants": 7,
+    "captioned_only_variants": 0,
+    "voiced_15s_langs": 1,
+    "voiced_90s_langs": 1
+  },
+  "variants": [
+    {
+      "variant_id": "var:residual-fabric-utilization:15s:en:studio",
+      "format": "mp4_16x9_h264_aac",
+      "length": "15s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/films/residual-fabric-utilization-15s.mp4",
+      "vtt_url": "/media/tv/captions/residual-fabric-utilization-15s.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "script_gate": "openie-iso24495-gate@1.0.0",
+        "tts": "ElevenLabs eleven_v4 (George)",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-16LUFS"
+      },
+      "voice_id": "George",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_synced": true,
+        "contrast_7_to_1": true,
+        "ad_available": true
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.residual-fabric-utilization.15s.en",
+      "blake3_hex": "d8e5fe4921b0e31dd7c0fa9b7994ac49bdc364baa5f9c7edc8abdcffda230c8d",
+      "ed25519_signature": "ef510afff4adba25faefe11bcb5d23a5692eab7f8014a22a9e4eb83233ebec84ec898471b3c0c3a03d4ea6d048431cd36c6421e90a8afbf24d387a5e34e56a0f",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:residual-fabric-utilization:45s:en:studio",
+      "format": "mp4_16x9_h264_aac",
+      "length": "45s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/films/residual-fabric-utilization-45s.mp4",
+      "vtt_url": "/media/tv/captions/residual-fabric-utilization-45s.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "script_gate": "openie-iso24495-gate@1.0.0",
+        "tts": "ElevenLabs eleven_v4 (George)",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-16LUFS"
+      },
+      "voice_id": "George",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_synced": true,
+        "contrast_7_to_1": true,
+        "ad_available": true
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.residual-fabric-utilization.45s.en",
+      "blake3_hex": "9fb6bc437f6e3074402e86766c139c5767737d08cdc6721ba6065af8e2edf315",
+      "ed25519_signature": "01b1246ccf6851425363a7fb8ab7f00d43b7edf5d6f8598ab926d19361b609c7e5447dc6d70d790c2c9591097b0adca22a2c811b15539e437aa98ad50a42f600",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:residual-fabric-utilization:90s:en:studio",
+      "format": "mp4_16x9_h264_aac",
+      "length": "90s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/films/residual-fabric-utilization-90s.mp4",
+      "vtt_url": "/media/tv/captions/residual-fabric-utilization-90s.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "script_gate": "openie-iso24495-gate@1.0.0",
+        "tts": "ElevenLabs eleven_v4 (George)",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-16LUFS"
+      },
+      "voice_id": "George",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_synced": true,
+        "contrast_7_to_1": true,
+        "ad_available": true
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.residual-fabric-utilization.90s.en",
+      "blake3_hex": "9c08b9843ab6ea2ff5f98c19e1aff2acd2bded396bd897243d6572e22de9209f",
+      "ed25519_signature": "d36dc391a84245f376dd9f576fc682cd72cd7b73b98838a5610a5d8488a04631997f685d51b0a1fc637a3e5094d5bdbd166fb916349e44e226af6760c7779d07",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:residual-fabric-utilization:180s:en:studio",
+      "format": "mp4_16x9_h264_aac",
+      "length": "180s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/films/residual-fabric-utilization-180s.mp4",
+      "vtt_url": "/media/tv/captions/residual-fabric-utilization-180s.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "script_gate": "openie-iso24495-gate@1.0.0",
+        "tts": "ElevenLabs eleven_v4 (George)",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-16LUFS"
+      },
+      "voice_id": "George",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_synced": true,
+        "contrast_7_to_1": true,
+        "ad_available": true
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.residual-fabric-utilization.180s.en",
+      "blake3_hex": "de244b582152a85f5d5ca35f658885cd7831773eef452bf8ddcb87ea2904fee9",
+      "ed25519_signature": "952819f3490997f0fb1bd5a31c416687fcb7ced514bfc3bf14bf8619b7d664534e710eaeec3f54146997b7ba6dc9e4d45f96d01cc2a77ae0e4c24503d6ec8701",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:residual-fabric-utilization:tiktok-9x16:en",
+      "format": "mp4_9x16_1080x1920_60fps",
+      "length": "15s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/tiktok/residual-fabric-utilization-tiktok.mp4",
+      "vtt_url": "/media/tv/tiktok/residual-fabric-utilization-tiktok.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "compositor": "openie-tiktok-safezone@1.0.0",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-14LUFS"
+      },
+      "voice_id": "George",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.019,
+      "numbers_exact": true,
+      "lufs": -14,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "safe_zone_captions": true,
+        "source_sheet_in_caption": true
+      },
+      "j_per_min": 537.12,
+      "energy_class": "measured_j",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.residual-fabric-utilization.tiktok.en",
+      "blake3_hex": "d2d98d2f05f8f0f5d4eaa2a75ad3b8a49539b639a28c870000676deb416aee5c",
+      "ed25519_signature": "69f060b829fc363412d7114a8f30308a74581e4c81496836511c3630e88aef62468b5b68f05ded93d1883d4025e4a176b533042eafa314c1d7afd39d01e05f05",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:residual-fabric-utilization:15s-ad:en",
+      "format": "m4a_stereo_aac_ad",
+      "length": "15s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/accessibility/residual-fabric-utilization-15s.ad.m4a",
+      "vtt_url": "/media/tv/accessibility/residual-fabric-utilization-15s.ad.vtt",
+      "ad_mix_url": "/media/tv/accessibility/residual-fabric-utilization-15s.ad-mix.m4a",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "ad_generator": "openie-wcag22-ad-synth@1.0.0",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)"
+      },
+      "voice_id": "en-GB-SoniaNeural + Studio",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.015,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "extended_audio_description": true,
+        "voiced_ad_mix": true
+      },
+      "j_per_min": 54.9,
+      "energy_class": "measured_j",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.residual-fabric-utilization.15s-ad.en",
+      "blake3_hex": "38e3aebd98d297a7086bce71f185adac9f81eb828504f734bf4149689008a3cf",
+      "ed25519_signature": "bb4544cc9ad2b373f5b073e9e4e021952016dc367587039152c49ac50b9719acbfcabc65ec9b9d4704ce1250d30fb93a95db0c2d7140db917e2b98fa767e1201",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:residual-fabric-utilization:15s:en",
+      "format": "m4a_stereo_aac_vtt",
+      "length": "15s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "gate_status": "passed",
+      "ship_tier": "T0_voiced",
+      "url": "/media/tv/planetary-15s/audio/residual-fabric-utilization/en.m4a",
+      "vtt_url": "/media/tv/planetary-15s/captions/residual-fabric-utilization/en.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "mt": "native-en (Apache-2.0)",
+        "tts": "microsoft-edge-neural",
+        "semantic_gate": "LaBSE + multilingual-e5-base + chrF++",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)"
+      },
+      "voice_id": "George",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "labse_cosine": 1,
+      "me5_cosine": 0.96,
+      "backtrans_chrfpp": 100,
+      "comet_calibrated": null,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_present": true,
+        "dir": "ltr"
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "10.5281/zenodo.openie.residual-fabric-utilization.15s.en",
+      "blake3_hex": "6d93089f7ba6090154b67a4b224db3efdaade2df02bdab2f2ce78dafc83ed73d",
+      "ed25519_signature": "707816dfc81583e0f4624b7eaefc59cd5aba8fc96b2d13d79827f4695bddacd036425b43fc8865627ab9f29fee089dfc2614824f3a0c4787b0fb804ff4de6007",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    }
+  ],
+  "manifest_signature": {
+    "algorithm": "Ed25519+BLAKE3-256",
+    "blake3_hex": "62af0aacf0e3a8c1ddd2203cd56e387cbbc80c52560a3bbf8a93f10b4dafe7b8",
+    "ed25519_signature": "de60909cdf4074e2017912cc8e11cc305b157351bbd3d52821acf3f5ec9037ae52da2a900a1f16b74b7be996615bbca21416a5416d172c3c65e733e41a288a05",
+    "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+  }
+}

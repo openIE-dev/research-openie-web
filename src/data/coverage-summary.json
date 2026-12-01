@@ -5,11 +5,11 @@
   "provenance_status": "Signed Provenance · Self-Checked",
   "review_status_default": "machine",
   "orthogonality_invariant": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered",
-  "studies_count": 38,
-  "horizontal_films_count": 152,
-  "vertical_films_count": 38,
-  "total_films_count": 190,
-  "radio_episodes_count": 23,
+  "studies_count": 40,
+  "horizontal_films_count": 160,
+  "vertical_films_count": 40,
+  "total_films_count": 200,
+  "radio_episodes_count": 24,
   "spoken_selector_codes_count": 50,
   "sign_language_slots_count": 5,
   "speakers_reach_millions": 7787.5,
@@ -111,26 +111,26 @@
     "selector_codes_count": 50,
     "voiced_90s_languages_count": 29,
     "voiced_90s_synthesized_languages_count": 31,
-    "voiced_15s_variants_count": 825,
+    "voiced_15s_variants_count": 827,
     "voiced_15s_synthesized_variants_count": 899,
     "voiced_15s_quarantined_variants_count": 83,
-    "captioned_15s_variants_count": 1459,
-    "voiced_90s_variants_count": 149,
+    "captioned_15s_variants_count": 1461,
+    "voiced_90s_variants_count": 151,
     "voiced_90s_synthesized_variants_count": 124,
     "voiced_90s_quarantined_variants_count": 9,
     "radio_rss_feeds_on_disk_count": 31,
     "radio_rss_target_feeds_count": 31,
-    "radio_opus_24kbps_on_disk_count": 23,
+    "radio_opus_24kbps_on_disk_count": 24,
     "radio_multilang_digest_count": 31,
-    "ad_extended_m4a_studies_count": 38,
-    "ad_voiced_mix_m4a_studies_count": 38,
-    "accessible_cues_vtt_studies_count": 38,
-    "mobile_sub1mb_mp4_studies_count": 38,
+    "ad_extended_m4a_studies_count": 40,
+    "ad_voiced_mix_m4a_studies_count": 40,
+    "accessible_cues_vtt_studies_count": 40,
+    "mobile_sub1mb_mp4_studies_count": 40,
     "mobile_lowbw_max_bytes": 677829,
-    "easy_read_tv_studies_count": 38,
-    "easy_read_radio_episodes_count": 23,
-    "braille_html_transcripts_count": 61,
-    "sourcesheets_count": 38,
+    "easy_read_tv_studies_count": 40,
+    "easy_read_radio_episodes_count": 24,
+    "braille_html_transcripts_count": 64,
+    "sourcesheets_count": 40,
     "aac_concepts_count": 38,
     "asr_verified_tracks_total": 1054,
     "fleet_mean_15s_wer": 0.2198,
@@ -337,34 +337,34 @@
       "mean_lufs": -16.24,
       "mean_labse_cosine": 1,
       "15s": {
-        "voiced_count": 38,
+        "voiced_count": 40,
         "voiced_synthesized_count": 29,
         "voiced_quarantined_count": 0,
-        "captioned_count": 38,
-        "text_count": 38,
+        "captioned_count": 40,
+        "text_count": 40,
         "review_status": "machine",
         "reviewer_orcid": null
       },
       "45s": {
-        "voiced_count": 38,
-        "captioned_count": 38,
-        "text_count": 38,
+        "voiced_count": 40,
+        "captioned_count": 40,
+        "text_count": 40,
         "review_status": "machine",
         "reviewer_orcid": null
       },
       "90s": {
-        "voiced_count": 38,
+        "voiced_count": 40,
         "voiced_synthesized_count": 4,
         "voiced_quarantined_count": 0,
-        "captioned_count": 38,
-        "text_count": 38,
+        "captioned_count": 40,
+        "text_count": 40,
         "review_status": "machine",
         "reviewer_orcid": null
       },
       "180s": {
-        "voiced_count": 38,
-        "captioned_count": 38,
-        "text_count": 38,
+        "voiced_count": 40,
+        "captioned_count": 40,
+        "text_count": 40,
         "review_status": "machine",
         "reviewer_orcid": null
       },
@@ -2886,7 +2886,7 @@
       "15s": {
         "voiced_count": 0,
         "captioned_count": 0,
-        "text_count": 38,
+        "text_count": 40,
         "sign_videos_count": 0,
         "status": "co_design_pending",
         "review_status": "machine",
@@ -2938,7 +2938,7 @@
       "15s": {
         "voiced_count": 0,
         "captioned_count": 0,
-        "text_count": 38,
+        "text_count": 40,
         "sign_videos_count": 0,
         "status": "co_design_pending",
         "review_status": "machine",
@@ -2990,7 +2990,7 @@
       "15s": {
         "voiced_count": 0,
         "captioned_count": 0,
-        "text_count": 38,
+        "text_count": 40,
         "sign_videos_count": 0,
         "status": "co_design_pending",
         "review_status": "machine",
@@ -3042,7 +3042,7 @@
       "15s": {
         "voiced_count": 0,
         "captioned_count": 0,
-        "text_count": 38,
+        "text_count": 40,
         "sign_videos_count": 0,
         "status": "co_design_pending",
         "review_status": "machine",
@@ -3094,7 +3094,7 @@
       "15s": {
         "voiced_count": 0,
         "captioned_count": 0,
-        "text_count": 38,
+        "text_count": 40,
         "sign_videos_count": 0,
         "status": "co_design_pending",
         "review_status": "machine",
@@ -3432,6 +3432,94 @@
       "source_sheet_url": "/sourcesheets/from-ephemeral-inference-to-compiled-agency/",
       "source_sheet_json_url": "/sourcesheets/from-ephemeral-inference-to-compiled-agency.json",
       "braille_transcript_url": "/transcripts/from-ephemeral-inference-to-compiled-agency/"
+    },
+    "universal-coding-basis": {
+      "slug": "universal-coding-basis",
+      "ad_m4a_url": "/media/tv/accessibility/universal-coding-basis-15s.ad.m4a",
+      "ad_m4a_exists": true,
+      "ad_vtt_url": "/media/tv/accessibility/universal-coding-basis-15s.ad.vtt",
+      "ad_vtt_exists": true,
+      "ad_mix_m4a_url": "/media/tv/accessibility/universal-coding-basis-15s.ad-mix.m4a",
+      "ad_mix_exists": true,
+      "ad_mix_j_per_min": 54.9,
+      "cues_vtt_url": "/media/tv/accessibility/universal-coding-basis-15s.cues.vtt",
+      "cues_vtt_exists": true,
+      "mobile_mp4_url": "/media/tv/planetary-15s/lowbw/universal-coding-basis-15s-lowbw.mp4",
+      "mobile_mp4_exists": true,
+      "mobile_mp4_bytes": 649545,
+      "mobile_mp4_j_per_min": 109.41,
+      "film_15s_bytes": 6880390,
+      "langs_15s_voiced": [
+        "en"
+      ],
+      "langs_15s_captioned": [
+        "en"
+      ],
+      "langs_90s_voiced": [
+        "en"
+      ],
+      "planetary_15s_audio": {
+        "en": "/media/tv/planetary-15s/audio/universal-coding-basis/en.m4a"
+      },
+      "planetary_15s_vtt": {
+        "en": "/media/tv/planetary-15s/captions/universal-coding-basis/en.vtt"
+      },
+      "planetary_90s_audio": {
+        "en": "/media/tv/films/universal-coding-basis-90s.mp4"
+      },
+      "planetary_90s_vtt": {
+        "en": "/media/tv/captions/universal-coding-basis-90s.vtt"
+      },
+      "local_pipeline_j_per_min": 794.21,
+      "local_pipeline_energy_class": "measured_j",
+      "studio_en_energy_class": "unmetered",
+      "source_sheet_url": "/sourcesheets/universal-coding-basis/",
+      "source_sheet_json_url": "/sourcesheets/universal-coding-basis.json",
+      "braille_transcript_url": "/transcripts/universal-coding-basis/"
+    },
+    "residual-fabric-utilization": {
+      "slug": "residual-fabric-utilization",
+      "ad_m4a_url": "/media/tv/accessibility/residual-fabric-utilization-15s.ad.m4a",
+      "ad_m4a_exists": true,
+      "ad_vtt_url": "/media/tv/accessibility/residual-fabric-utilization-15s.ad.vtt",
+      "ad_vtt_exists": true,
+      "ad_mix_m4a_url": "/media/tv/accessibility/residual-fabric-utilization-15s.ad-mix.m4a",
+      "ad_mix_exists": true,
+      "ad_mix_j_per_min": 54.9,
+      "cues_vtt_url": "/media/tv/accessibility/residual-fabric-utilization-15s.cues.vtt",
+      "cues_vtt_exists": true,
+      "mobile_mp4_url": "/media/tv/planetary-15s/lowbw/residual-fabric-utilization-15s-lowbw.mp4",
+      "mobile_mp4_exists": true,
+      "mobile_mp4_bytes": 608207,
+      "mobile_mp4_j_per_min": 109.41,
+      "film_15s_bytes": 5872229,
+      "langs_15s_voiced": [
+        "en"
+      ],
+      "langs_15s_captioned": [
+        "en"
+      ],
+      "langs_90s_voiced": [
+        "en"
+      ],
+      "planetary_15s_audio": {
+        "en": "/media/tv/planetary-15s/audio/residual-fabric-utilization/en.m4a"
+      },
+      "planetary_15s_vtt": {
+        "en": "/media/tv/planetary-15s/captions/residual-fabric-utilization/en.vtt"
+      },
+      "planetary_90s_audio": {
+        "en": "/media/tv/films/residual-fabric-utilization-90s.mp4"
+      },
+      "planetary_90s_vtt": {
+        "en": "/media/tv/captions/residual-fabric-utilization-90s.vtt"
+      },
+      "local_pipeline_j_per_min": 794.21,
+      "local_pipeline_energy_class": "measured_j",
+      "studio_en_energy_class": "unmetered",
+      "source_sheet_url": "/sourcesheets/residual-fabric-utilization/",
+      "source_sheet_json_url": "/sourcesheets/residual-fabric-utilization.json",
+      "braille_transcript_url": "/transcripts/residual-fabric-utilization/"
     },
     "liquid-silicon": {
       "slug": "liquid-silicon",
@@ -9642,6 +9730,20 @@
     }
   },
   "radio_assets": {
+    "ep24-n64-lux-liquid-phase6": {
+      "id": "ep24-n64-lux-liquid-phase6",
+      "number": 24,
+      "opus_url": "/media/radio/opus/ep24-n64-lux-liquid-phase6.opus",
+      "opus_exists": true,
+      "opus_bytes": 1646745,
+      "source_sheet_slug": "universal-coding-basis",
+      "source_sheet_url": "/sourcesheets/universal-coding-basis/",
+      "braille_transcript_url": "/transcripts/ep24-n64-lux-liquid-phase6/",
+      "transcode_j_per_min": 12.41,
+      "kv260_net_j_per_min": 1.64,
+      "transcode_energy_class": "measured_j",
+      "studio_voice_energy_class": "unmetered"
+    },
     "ep23-sel4-hil-consensus-and-six-kernel-extraction": {
       "id": "ep23-sel4-hil-consensus-and-six-kernel-extraction",
       "number": 23,

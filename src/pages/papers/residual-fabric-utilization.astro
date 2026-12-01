@@ -1,0 +1,22 @@
+---
+import PaperLayout from '../../layouts/PaperLayout.astro';
+import { Content, getHeadings, frontmatter } from '../../content/papers/residual-fabric-utilization.md';
+
+const headings = getHeadings();
+---
+
+<PaperLayout
+  title={frontmatter.title}
+  deck={frontmatter.deck}
+  status={frontmatter.status}
+  author={frontmatter.author}
+  figuresHref={frontmatter.figures}
+  pdfHref={frontmatter.pdf}
+  description="Contrasting heuristic corpus interpolation inside denser observation tables against functional program forms over known low-entropy instruction-set machines—mapping the five genuinely open non-linguistic compute-fabric axes, six-gear leakage accounting, versioned grammar coverage, and total-system-cost maintenance break-even."
+  headings={headings}
+  paperId={frontmatter.id}
+  basePath="/papers/"
+  genre="Research paper: functional program forms, residual compute-fabric utilization, six-gear cascade accounting, and subsidy-versus-substrate maintenance break-even"
+>
+  <Content />
+</PaperLayout>

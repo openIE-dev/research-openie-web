@@ -1,0 +1,786 @@
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage{xcolor}
+\usepackage[margin=2.0cm]{geometry}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsfonts,mathtools}
+\usepackage{textcomp}
+\usepackage{microtype}
+\usepackage{parskip}
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{caption}
+\captionsetup[table]{skip=6pt,font=small,labelfont=bf}
+\captionsetup[figure]{font=small,labelfont=bf}
+\newcounter{none}
+\usepackage{etoolbox}
+\AtBeginEnvironment{longtable}{\footnotesize}
+\usepackage{graphicx}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\},fontsize=\footnotesize}
+\RecustomVerbatimEnvironment{verbatim}{Verbatim}{fontsize=\footnotesize}
+\newenvironment{Shaded}{}{}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{0.80,0.00,0.00}{\textbf{#1}}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.49,0.56,0.16}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\BuiltInTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{#1}}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.53,0.00,0.00}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.56,0.13,0.00}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.73,0.13,0.13}{\textit{#1}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{0.80,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.02,0.16,0.49}{#1}}
+\newcommand{\ImportTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{\textbf{#1}}}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.40,0.40,0.40}{#1}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.74,0.48,0.00}{#1}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.73,0.40,0.53}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.10,0.09,0.49}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+
+\usepackage{newunicodechar}
+\newunicodechar{µ}{\ifmmode\mu\else\textmu\fi}
+\newunicodechar{°}{\ifmmode^\circ\else\textdegree\fi}
+\newunicodechar{·}{\ifmmode\cdot\else\textperiodcentered\fi}
+\newunicodechar{×}{\ensuremath{\times}}
+\newunicodechar{±}{\ensuremath{\pm}}
+\newunicodechar{⊥}{\ensuremath{\perp}}
+\newunicodechar{⊗}{\ensuremath{\otimes}}
+\newunicodechar{⊕}{\ensuremath{\oplus}}
+\newunicodechar{∈}{\ensuremath{\in}}
+\newunicodechar{∉}{\ensuremath{\notin}}
+\newunicodechar{∃}{\ensuremath{\exists}}
+\newunicodechar{∀}{\ensuremath{\forall}}
+\newunicodechar{²}{\ensuremath{^{2}}}
+\newunicodechar{³}{\ensuremath{^{3}}}
+\newunicodechar{¹}{\ensuremath{^{1}}}
+\newunicodechar{⁰}{\ensuremath{^{0}}}
+\newunicodechar{⁴}{\ensuremath{^{4}}}
+\newunicodechar{⁵}{\ensuremath{^{5}}}
+\newunicodechar{⁶}{\ensuremath{^{6}}}
+\newunicodechar{⁷}{\ensuremath{^{7}}}
+\newunicodechar{⁸}{\ensuremath{^{8}}}
+\newunicodechar{⁹}{\ensuremath{^{9}}}
+\newunicodechar{⁺}{\ensuremath{^{+}}}
+\newunicodechar{⁻}{\ensuremath{^{-}}}
+\newunicodechar{₀}{\ensuremath{_{0}}}
+\newunicodechar{₁}{\ensuremath{_{1}}}
+\newunicodechar{₂}{\ensuremath{_{2}}}
+\newunicodechar{₃}{\ensuremath{_{3}}}
+\newunicodechar{₄}{\ensuremath{_{4}}}
+\newunicodechar{ₙ}{\ensuremath{_{n}}}
+\newunicodechar{ν}{\ensuremath{\nu}}
+\newunicodechar{Δ}{\ensuremath{\Delta}}
+\newunicodechar{Ω}{\ensuremath{\Omega}}
+\newunicodechar{α}{\ensuremath{\alpha}}
+\newunicodechar{β}{\ensuremath{\beta}}
+\newunicodechar{γ}{\ensuremath{\gamma}}
+\newunicodechar{δ}{\ensuremath{\delta}}
+\newunicodechar{ε}{\ensuremath{\varepsilon}}
+\newunicodechar{θ}{\ensuremath{\theta}}
+\newunicodechar{κ}{\ensuremath{\kappa}}
+\newunicodechar{λ}{\ensuremath{\lambda}}
+\newunicodechar{π}{\ensuremath{\pi}}
+\newunicodechar{ρ}{\ensuremath{\rho}}
+\newunicodechar{σ}{\ensuremath{\sigma}}
+\newunicodechar{τ}{\ensuremath{\tau}}
+\newunicodechar{←}{\ensuremath{\leftarrow}}
+\newunicodechar{→}{\ensuremath{\rightarrow}}
+\newunicodechar{∎}{\ensuremath{\blacksquare}}
+\newunicodechar{−}{\ensuremath{-}}
+\newunicodechar{∧}{\ensuremath{\wedge}}
+\newunicodechar{∫}{\ensuremath{\int}}
+\newunicodechar{≈}{\ensuremath{\approx}}
+\newunicodechar{≤}{\ensuremath{\leq}}
+\newunicodechar{≥}{\ensuremath{\geq}}
+\newunicodechar{⊆}{\ensuremath{\subseteq}}
+\newunicodechar{∞}{\ensuremath{\infty}}
+\newunicodechar{š}{\ifmmode\check{s}\else\v{s}\fi}
+\newunicodechar{✓}{\ensuremath{\checkmark}}
+\newunicodechar{≠}{\ensuremath{\neq}}
+\newunicodechar{↔}{\ensuremath{\leftrightarrow}}
+\newunicodechar{≪}{\ensuremath{\ll}}
+\newunicodechar{↛}{\ensuremath{\nrightarrow}}
+\newunicodechar{⇒}{\ensuremath{\Rightarrow}}
+\newunicodechar{∪}{\ensuremath{\cup}}
+\newunicodechar{⟨}{\ensuremath{\langle}}
+\newunicodechar{⟩}{\ensuremath{\rangle}}
+\newunicodechar{・}{\textperiodcentered}
+\newunicodechar{─}{-}
+\newunicodechar{│}{|}
+\newunicodechar{├}{+}
+\newunicodechar{└}{`}
+\newunicodechar{►}{>}
+
+\usepackage{xurl}
+\usepackage{bookmark}
+\usepackage{hyperref}
+
+\setcounter{secnumdepth}{-\maxdimen}
+\providecommand{\tightlist}{\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}}
+\providecommand{\passthrough}[1]{#1}
+
+\definecolor{openieAmber}{HTML}{D97706}
+\definecolor{openieAmberBg}{HTML}{FFFBEB}
+\definecolor{openieAmberBorder}{HTML}{F59E0B}
+\definecolor{openieSlate}{HTML}{334155}
+\definecolor{openieDark}{HTML}{0F172A}
+\definecolor{openieCodeBg}{HTML}{F8FAFC}
+\definecolor{openieCodeBorder}{HTML}{CBD5E1}
+\definecolor{openieBlue}{HTML}{0057B8}
+
+\hypersetup{
+  pdftitle={ISA-Agnostic Computing Beyond the x86 and Arm Duopoly: Eleven-Architecture Bit-Invariance Across Endianness, Word Width, and Open Vector Fabrics},
+  pdfauthor={David Charlot, Open Interface Engineering},
+  colorlinks=true,
+  linkcolor=openieBlue,
+  citecolor=openieBlue,
+  urlcolor=openieBlue,
+  pdfcreator={XeTeX / Tectonic — Open Interface Engineering}
+}
+
+\urlstyle{same}
+\setlength{\emergencystretch}{3em}
+\hfuzz=6pt
+\sloppy
+
+\newcommand{\openiefig}[3]{%
+  \IfFileExists{#1}{%
+    \includegraphics[width=#2\linewidth,height=0.70\textheight,keepaspectratio]{#1}%
+  }{%
+    \fcolorbox{openieCodeBorder}{openieCodeBg}{%
+      \parbox{0.92\linewidth}{\footnotesize\ttfamily Figure asset embedded in archival PDF; interactive/vector source: \url{#3}}%
+    }%
+  }%
+}
+
+\title{\vspace{-1.2em}\textbf{ISA-Agnostic Computing Beyond the x86 and Arm Duopoly: Eleven-Architecture Bit-Invariance Across Endianness, Word Width, and Open Vector Fabrics}}
+\author{\textbf{David Charlot, Open Interface Engineering}\\[0.15em]
+{\small Research paper $\cdot$ Open Interface Engineering $\cdot$ \href{https://research.openie.dev}{research.openie.dev}}}
+\date{\small 2026-12-01 $\cdot$ Web: \href{https://research.openie.dev/papers/isa-agnostic-computing/}{research.openie.dev/papers/isa-agnostic-computing/} $\cdot$ Archival PDF: \href{https://research.openie.dev/pdfs/isa-agnostic-computing.pdf}{/pdfs/isa-agnostic-computing.pdf} (\href{https://research.openie.dev/pdfs/latex/isa-agnostic-computing.tex}{.tex})}
+
+\begin{document}
+\maketitle
+\vspace{-0.6em}
+
+% OpenIE Measurement Honesty Callout Box
+\noindent\fcolorbox{openieAmberBorder}{openieAmberBg}{%
+  \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+    \small\color{openieDark}%
+    \textbf{Measurement.} Research paper, open topic, not a journal final. Verifies \texttt{0}-bit cryptographic output invariance (\texttt{BLAKE3} + \texttt{SHA-256} Merkle root \texttt{840d67d0...52d18956d}) across \texttt{11} compiled \texttt{CPU} \texttt{ISA} targets spanning \texttt{32/64}-bit words and little/big-endian byte orders (including \texttt{632} native \texttt{RISC-V RVA23 RVV 1.0 + Zbb} instructions), \texttt{14} global compute-fabric families, and \texttt{7} bit-exact Liquid Silicon substrates including a synthesized \texttt{15,833 B} \texttt{Verilog-2005} \texttt{PE} (\texttt{81,431} \texttt{CMOS} cells) and disaggregated \texttt{Qwen3-8B} \texttt{KV} teleportation. Foreign-\texttt{ISA} \texttt{QEMU} runs carry explicit \texttt{unmetered} labels strictly separated from physical \texttt{Jetson Thor} \texttt{TI INA238} \texttt{measured\_j}, \texttt{QCM6490} \texttt{PMIC} \texttt{measured\_j}, and \texttt{M3 Ultra} / \texttt{Zen 5} \texttt{reported\_j}. No fabricated citations.
+  }%
+}
+
+\vspace{6pt}
+% OpenIE Amber Left-Rule Summary Quote
+\noindent{\color{openieAmber}\vrule width 3pt}\hspace{8pt}%
+\parbox{\dimexpr\linewidth-11pt\relax}{%
+  \small\itshape\color{openieSlate}%
+  Examining why vendor math-library lock-in and implicit C++ pointer and byte-order assumptions sustain the processor instruction-set architecture (ISA) duopoly—and demonstrating zero-bit cryptographic output invariance across eleven 32-bit, 64-bit, little-endian, and big-endian architectures spanning the lower half of a universal computing hourglass.
+}
+\vspace{6pt}
+
+{
+\small
+\setcounter{tocdepth}{2}
+\tableofcontents
+}
+\vspace{4pt}
+\hrule
+\vspace{8pt}
+
+\emph{1 December 2026. Interactive bridges: \href{https://research.openie.dev/hardware-constellation/}{Hardware Constellation} · \href{https://research.openie.dev/constellation/}{Language Constellation}. Data and code: \href{https://research.openie.dev/data/}{research.openie.dev/data/}.}
+
+\subsection{Abstract}\label{abstract}
+
+For over two decades, general-purpose and accelerated computing has consolidated around two dominant instruction set architecture (\texttt{ISA}) ecosystems---\texttt{x86\_64} on Advanced Micro Devices (\texttt{AMD}) and \texttt{Intel} workstations and servers, and \texttt{AArch64} (\texttt{Arm}) in mobile, laptop, and cloud-native processors---alongside single-vendor graphics-processing-unit (\texttt{GPU}) software stacks. Conventional wisdom attributes the slow adoption of open-standard (\texttt{RISC-V}, \texttt{OpenPOWER}, \texttt{OpenSPARC}), clean-sheet sovereign (\texttt{LoongArch64}), spatial tile-mesh (\texttt{Tensix}, \texttt{Maverick-2}, language processing unit (\texttt{LPU}), and wafer-scale engine (\texttt{WSE}) designs), and dynamic random-access memory processing-in-memory (\texttt{DRAM-PIM}) architectures to silicon maturity alone. Auditing production machine-learning, database, and systems runtimes reveals a sharper structural cause: \textbf{an artificial software barrier created by unpinned floating-point vendor libraries (\texttt{CUDA}, \texttt{oneDNN}, \texttt{Accelerate}) and implicit \texttt{C}/\texttt{C++} assumptions of \texttt{64}-bit pointer width and little-endian (\texttt{LSB}) memory layout}. Whenever bringing up a new processor requires porting millions of lines of assembly-tuned math kernels and debugging silent cross-endian serialization or reduction drift, challenger silicon remains locked out on Day 0 regardless of its physical energy efficiency.
+
+This paper surveys the \textbf{five global hardware waves} challenging the \texttt{x86} and \texttt{Arm} duopoly in \texttt{2025–2026} and evaluates the \texttt{waiOS} + \texttt{JouleDB} (\texttt{\#!{[}no\_std{]}}, \texttt{\#!{[}forbid(unsafe\_code){]}}) deterministic runtime across an \textbf{eleven-architecture compiled binary gauntlet} (\texttt{waiOS-H32}). Spanning three physical hosts (\texttt{Apple\ M3\ Ultra} \texttt{Mach-O\ 64b\ arm64}, \texttt{AMD\ Zen\ 5} Executable and Linkable Format (\texttt{ELF}) \texttt{64b\ LSB\ x86-64}, and \texttt{NVIDIA} (\texttt{Blackwell} architecture) \texttt{Jetson\ Thor} \texttt{ELF\ 64b\ LSB\ aarch64}) and eight foreign-\texttt{ISA} compiled \texttt{ELF} targets (\texttt{64}-bit RISC-V (\texttt{RV64}) emitting \textbf{\texttt{632} native Application Profile 2023 (\texttt{RVA23}) Vector Extension (\texttt{RVV}) \texttt{1.0} + \texttt{Zbb} vector/bit-manipulation instructions}, \texttt{LoongArch64} Loongson Extension (\texttt{LSX}) \texttt{128}-bit single-instruction-multiple-data (\texttt{SIMD}), little-endian (\texttt{LE}) \texttt{OpenPOWER}, big-endian (\texttt{BE}) \texttt{OpenPOWER}, big-endian International Business Machines (\texttt{IBM}) \texttt{Z\ s390x\ BE}, big-endian Scalable Processor Architecture (\texttt{SPARC}) \texttt{V9\ BE}, \texttt{32}-bit \texttt{x86\ i686}, and \texttt{32}-bit \texttt{Arm\ ARMv7}), every target seals the \textbf{exact same \texttt{256}-bit cryptographic hash (\texttt{BLAKE3}) and Secure Hash Algorithm (\texttt{SHA-256}) Merkle root digest}: \texttt{840d67d0abe05af8ed3e958e70508de0a59c858a6b2f2bfe8c32e2652d18956d} (\texttt{0} bits of output drift across \texttt{Block64-QAT} \texttt{Q24} neural inference, \texttt{E8} Gosset lattice decoding, Weight Synapse (\texttt{JSYN-v1}) containers, \texttt{10,000}-dimensional \texttt{BinaryHV} associative recall, and \texttt{Ed25519} signatures). Placed beneath \href{https://research.openie.dev/constellation/}{\texttt{/constellation/}} (\texttt{270} verified surface grammars mapped onto \texttt{131} universal constructs above), \texttt{11}-\texttt{ISA} + \texttt{14}-fabric hardware invariance completes a \textbf{Universal Computing Hourglass} in which any programming language lowers deterministically onto any bistable or physical substrate without vendor lock-in.
+
+\textbf{In plain words}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  New open-source and specialized computer chips (\texttt{RISC-V}, \texttt{OpenPOWER}, \texttt{LoongArch}, in-memory \texttt{DRAM} processors, and spatial dataflow arrays) struggle to break through not just because chip design is hard, but because mainstream artificial-intelligence (\texttt{AI}) and systems software secretly assumes \texttt{Intel}/\texttt{AMD} or \texttt{Arm} chip layouts, \texttt{64}-bit pointers, little-endian byte order, and vendor-specific math libraries.
+\item
+  By writing the core compute and database substrate (\texttt{waiOS} + \texttt{JouleDB}) in memory-safe \texttt{\#!{[}no\_std{]}} Rust using explicit wire-endian framing and exact algebraic rings (\texttt{Q24}, \texttt{E8} lattices, \texttt{10,000}-bit hypervectors, and \texttt{Ring\ R8}), any chip that can add, shift, compute exclusive-OR (\texttt{XOR}), and count bits runs the entire stack on Day 0 with zero custom assembly porting.
+\item
+  Compiled and executed across \textbf{eleven distinct processor targets}---covering \texttt{32}-bit and \texttt{64}-bit words, both little-endian and big-endian byte orders (\texttt{s390x}, \texttt{SPARC\ V9}, \texttt{OpenPOWER\ BE}), and open \texttt{RISC-V\ RVA23} vector instructions---all eleven targets produce the \textbf{exact same \texttt{256}-bit cryptographic hash (\texttt{840d67d0...956d})}, even catching a hidden floating-point bug inside an older mainframe emulator while the integer pipeline stayed \texttt{100\%} exact.
+\end{enumerate}
+
+\subsection{Terms and evidence labels}\label{terms-and-evidence-labels}
+
+\begin{itemize}
+\tightlist
+\item
+  ISA, CPU, GPU, NPU, TPU, LPU, RDU, DPU, QPU, SNN, MCU, FPGA, CGRA, ASIC, VLIW, OoO, IPC, ROB: instruction set architecture, central processing unit, graphics processing unit, neural processing unit, tensor processing unit, language processing unit, reconfigurable dataflow unit, data processing unit (or \texttt{UPMEM} DRAM processing unit where noted), quantum processing unit, spiking neural network, microcontroller unit, field-programmable gate array, coarse-grained reconfigurable array, application-specific integrated circuit, very long instruction word, out-of-order execution, instructions per cycle, and reorder buffer
+\item
+  LSB, MSB, LE, BE, ELF, EABI5, ABI, IEEE, ULP, TCG, QEMU, BMC, NDA, OSS, OSL, ESA: least-significant byte first (little-endian), most-significant byte first (big-endian), little-endian, big-endian, Executable and Linkable Format (\texttt{ELF32}, \texttt{ELF64}), Embedded Application Binary Interface version 5, application binary interface, Institute of Electrical and Electronics Engineers (\texttt{IEEE-754}), unit in the last place, Tiny Code Generator, Quick Emulator, baseboard management controller, non-disclosure agreement, open-source software, Open Source Lab (Oregon State University), and European Space Agency
+\item
+  RV64, RV64GC, RVA23, RVV, RVM, LA64, LSX, LASX, LBT, SW64, E2K, VSX, MMA, VIS, AVX, SSE, NEON, SVE2, SME2, AMX: 64-bit RISC-V, general-purpose compressed RISC-V profile, RISC-V Application Profile 2023 (\texttt{RVA23}), RISC-V Vector extension (\texttt{RVV\ 1.0}), RISC-V Matrix extension, 64-bit LoongArch, Loongson \texttt{128}-bit and \texttt{256}-bit SIMD Extensions, Loongson Binary Translation, 64-bit Sunway architecture, Elbrus 2000 VLIW architecture, OpenPOWER Vector Scalar Extension, Matrix-Multiply Assist, SPARC Visual Instruction Set, Advanced Vector Extensions, Streaming SIMD Extensions, Arm Advanced SIMD, Scalable Vector Extension 2, Scalable Matrix Extension 2, and Advanced Matrix Extensions
+\item
+  PIM, DRAM, SRAM, MRAM, WRAM, HBM, DDR4, DIMM, PCIe, NoC, CFU, RTL, VHDL, ICA, TSU, TOPS: processing-in-memory, dynamic random-access memory, static random-access memory, magnetoresistive random-access memory, working RAM (\texttt{UPMEM}), High Bandwidth Memory, Double Data Rate 4 synchronous DRAM, dual in-line memory module, Peripheral Component Interconnect Express, network-on-chip, Custom Function Unit (\texttt{FPGA} tight core extension), register-transfer level, VHSIC Hardware Description Language, Intelligent Compute Architecture (\texttt{NextSilicon}), Thermodynamic Sampling Unit (\texttt{Extropic}), and tera-operations per second
+\item
+  WAIOS, RCE, JSYN, LUT, LUT6, QAT, BPW, Q24, HV, R0, R1, R2, R3, R4, R5, R6, R7, R8, XOR, POPCNT: Hardware-Invariant Operating Substrate (\texttt{waiOS}), Reality Code Engine, \texttt{JouleDB} Weight Synapse format (\texttt{JSYN-v1}), lookup table (\texttt{JouleBit-LUT6}), quantization-aware training (\texttt{Block64-QAT}), bits per weight, signed 40.24 fixed-point ring, hypervector (\texttt{BinaryHV}), canonical \texttt{waiOS} algebraic/physical rings (\texttt{R0} through \texttt{R8}), exclusive-OR, and population count
+\item
+  BLAKE3, SHA, XNU, AMU, RAPL, TI, INA238, DC, CUDA, LLVM, VLA, VLEN, SYCL, HIP, TVM, MLIR, CIRCT, IREE, EDA, FRAM, CRC, GF, FIPS, C, ISA-F1: \texttt{BLAKE3} 256-bit cryptographic hash, Secure Hash Algorithm (\texttt{SHA-256}), macOS hybrid kernel (\texttt{XNU}), Apple Activity Monitor Unit energy counters, Running Average Power Limit on-chip energy counters, Texas Instruments (\texttt{INA238} DC rail power monitor), direct current, Compute Unified Device Architecture, Low Level Virtual Machine compiler infrastructure, vector-length-agnostic, hardware vector register bit length (\texttt{VLEN}), Khronos C++ heterogeneous programming layer (\texttt{SYCL}), Heterogeneous-Compute Interface for Portability, Tensor Virtual Machine (\texttt{Apache\ TVM}), Multi-Level Intermediate Representation, Circuit IR Compilers and Tools, Intermediate Representation Execution Environment (\texttt{MLIR-IREE}), electronic design automation, ferroelectric RAM, cyclic redundancy check, Galois field (\texttt{GF(2\^{}255\ -\ 19)}), Federal Information Processing Standards (\texttt{FIPS\ 180-4}), C programming language, and \texttt{ISA}-Agnostic study falsifier prefix (\texttt{ISA-F1} to \texttt{ISA-F5})
+\item
+  RV64IM, RV32IMAC, ARM64, SVE, TMUL, POWER, POWER10, SPARC, LEON, LEON4, GR740, CVA6, XCK26, KV260, XC7A100T, XC7A200T, QCM6490, DK, E7, EM, RV1, ROMA, ITX: 64-bit and 32-bit RISC-V profiles (\texttt{RV64IM}, \texttt{RV32IMAC}), 64-bit Arm (\texttt{ARM64}), Scalable Vector Extension, Tile Matrix Multiply (\texttt{Intel\ AMX\ TMUL}), IBM \texttt{POWER} / \texttt{POWER10} server architecture, Scalable Processor Architecture (\texttt{SPARC\ V9}, radiation-hardened \texttt{LEON} / \texttt{LEON4} / \texttt{GR740}), ETH Zürich \texttt{CVA6} application-class RISC-V core, Xilinx \texttt{Kria\ KV260} (\texttt{XCK26}) and \texttt{Artix-7} (\texttt{XC7A100T} / \texttt{XC7A200T}) FPGAs, Qualcomm \texttt{QCM6490}, Alif Ensemble \texttt{DK-E7}, Scaleway \texttt{EM-RV1} bare-metal RISC-V server, DeepComputing \texttt{DC-ROMA\ III}, and Mini-\texttt{ITX} motherboard form factor
+\item
+  AMD, NVIDIA, AGX, IBM, SK, ETH, UCB, DARE, TT, ANT, WSE, AI, HPC, SDK, TCB, PD, DSP, HVX, WGSL, SPIR, PTX, DPC, BLAS, RNS, INT8, INT4, BF16, FP16, FP32, FMA, CMOS, DFF, PE, ZKP, TEE, KV, WLIQKV01, PMIC, GGUF, WASM, KB, MB, GB, TB: Advanced Micro Devices, NVIDIA accelerated computing (\texttt{Jetson\ AGX}), International Business Machines, \texttt{SK\ Hynix}, Swiss Federal Institute of Technology Zürich (\texttt{ETH}), University of California Berkeley (\texttt{ELF} \texttt{UCB} machine tag), European High-Performance Computing Digital Autonomy with RISC-V in Europe (\texttt{DARE}), Tenstorrent (\texttt{TT-Metalium}), \texttt{Q.ANT} photonic processors, Cerebras Wafer-Scale Engine (\texttt{WSE-3}), artificial intelligence, high-performance computing, software development kit, trusted computing base, \texttt{seL4} protection domain, digital signal processor, Hexagon Vector Extensions, WebGPU Shading Language, Standard Portable Intermediate Representation (\texttt{SPIR-V}), Parallel Thread Execution, Data Parallel C++ (\texttt{DPC++}), Basic Linear Algebra Subprograms, residue number system, 8-bit and 4-bit integers, Brain Floating Point 16, 16-bit and 32-bit floating point, fused multiply-accumulate, complementary metal-oxide-semiconductor, D-type flip-flop, processing element (\texttt{liquid\_silicon\_pe}), zero-knowledge proof, trusted execution environment, key-value attention cache, disaggregated integer \texttt{KV}-cache wire header, power management integrated circuit (\texttt{qcom\_pmic}), GPT-Generated Unified Format, WebAssembly (\texttt{wasm32-wasip1}), kilobyte, megabyte, gigabyte, and terabyte
+\end{itemize}
+
+Every quantitative figure in this study carries an explicit source-epistemology label, and every execution target strictly separates physical hardware power measurements from foreign-\texttt{ISA} functional conformance (\texttt{measured\_j\ ⊥\ reported\_j\ ⊥\ est\_j\ ⊥\ unmetered}):
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Label
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Epistemic scope
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{Projection} & A forward-looking roadmap scenario conditioned on stated silicon tape-out or standard adoption assumptions \\
+\textbf{Company-reported} & A chip specification, clock/core count, or SDK capability stated by a silicon vendor or consortium without independent external audit \\
+\textbf{Filed} & A ratified specification or public institutional grant disclosure (such as \texttt{RISC-V\ International\ RVA23} or \texttt{EuroHPC\ DARE}) \\
+\textbf{Literature / Reported} & A peer-reviewed computer-architecture or compiler study reported by external researchers \\
+\textbf{Measured} & A deterministic compiled binary inspection (\texttt{llvm-objdump}, \texttt{readelf}), cryptographic \texttt{BLAKE3} / \texttt{SHA-256} Merkle digest, or physical host energy reading from reproducible Open Interface Engineering artifacts (\texttt{h32\_alt\_isa\_revolution\_gauntlet.rs}, \texttt{results/h32\_alt\_isa\_revolution\_proof.json}; \texttt{Signed\ Provenance\ ·\ Self-Checked}). Foreign-\texttt{ISA} \texttt{ELF} targets executed under \texttt{QEMU} user/system emulation are explicitly labeled \textbf{\texttt{unmetered}} (\texttt{board\_metered:\ false}, testing \texttt{ISA}/endian/word-width functional conformance, never emulated energy), whereas physical \texttt{NVIDIA\ Jetson\ Thor} (\texttt{TI\ INA238} \texttt{measured\_j}), \texttt{AMD\ Zen\ 5} (\texttt{Linux\ RAPL} \texttt{reported\_j}), and \texttt{Apple\ M3\ Ultra} (\texttt{XNU\ AMU} \texttt{reported\_j}) carry calibrated hardware telemetry \\
+\end{longtable}
+}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{\texorpdfstring{1. Deconstructing the Artificial Software Barrier Protecting the \texttt{x86} and \texttt{Arm} Duopoly}{1. Deconstructing the Artificial Software Barrier Protecting the x86 and Arm Duopoly}}\label{deconstructing-the-artificial-software-barrier-protecting-the-x86-and-arm-duopoly}
+
+\subsubsection{\texorpdfstring{1.1 Three Hidden Assumptions That Lock Modern Software to Two \texttt{CPU} Families}{1.1 Three Hidden Assumptions That Lock Modern Software to Two CPU Families}}\label{three-hidden-assumptions-that-lock-modern-software-to-two-cpu-families}
+
+Why do clean-sheet processors---even open-standard architectures backed by modern semiconductor nodes---routinely face multi-year software bring-up delays on artificial-intelligence (\texttt{AI}), database, and systems workloads? Inspecting mainstream \texttt{C++} and \texttt{Python} stacks (\texttt{PyTorch}, \texttt{TensorFlow}, \texttt{vLLM}, \texttt{llama.cpp}, RocksDB, and embedded middleware) isolates three pervasive software anti-patterns:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Vendor-Kernel Per-\texttt{ISA} Combinatorial Explosion (\(M \times N\) Hand-Written Kernels).} Mainstream inference and linear-algebra stacks rely on millions of lines of architecture-specific assembly intrinsics (\texttt{CUDA\ PTX}, \texttt{Intel\ oneDNN} \texttt{AVX-512}/\texttt{AMX}, \texttt{Arm\ Compute\ Library} \texttt{NEON}/\texttt{SVE}, \texttt{Apple\ Accelerate}). Supporting \(M\) quantization/operator variants across \(N\) processor architectures requires authoring and maintaining \(O(M \times N)\) unsafe assembly backends. Any challenger \texttt{ISA} lacking a dedicated 50-engineer kernel team runs unoptimized scalar fallback loops \texttt{10×–100×} below silicon capability.
+\item
+  \textbf{Implicit Little-Endian (\texttt{LSB}) Memory Reinterpretation (\texttt{reinterpret\_cast} Pun Hazards).} Legacy \texttt{C}/\texttt{C++} tensor loaders (\texttt{GGUF}, \texttt{mmap} flat structs, \texttt{Protobuf} fast paths) routinely cast raw file/socket byte pointers directly to \texttt{uint32\_t*}, \texttt{uint64\_t*}, or \texttt{float*} assuming little-endian host memory. On big-endian (\texttt{MSB}) enterprise, telecom, and aerospace architectures (\texttt{IBM\ Z\ s390x}, \texttt{OpenPOWER\ BE}, \texttt{OpenSPARC\ V9\ /\ LEON}), byte-order-blind pointer casts silently scramble every weight, header length, and hash state.
+\item
+  \textbf{Implicit \texttt{64}-Bit Pointer Width (\texttt{usize\ ==\ 64} Truncation \& Hash Drift).} Systems that hash \texttt{usize} lengths directly without canonical \texttt{u64} framing (\texttt{to\_le\_bytes()}) or assume \texttt{\textgreater{}\ 4\ GiB} virtual arenas fail to compile or produce divergent digests on \texttt{32}-bit embedded, industrial, and radiation-tolerant targets (\texttt{i686}, \texttt{ARMv7}, \texttt{RV32IMAC}, \texttt{UPMEM} \texttt{32}-bit \texttt{DRAM} \texttt{DPU}s).
+\end{enumerate}
+
+\subsubsection{\texorpdfstring{1.2 Three Testable Hypotheses (\texttt{H1} to \texttt{H3})}{1.2 Three Testable Hypotheses (H1 to H3)}}\label{three-testable-hypotheses-h1-to-h3}
+
+We formulate and test three hypotheses in ascending order:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{\texttt{H1} (Eleven-Architecture Zero-Drift Invariance Hypothesis):} Expressing neural inference (\texttt{Block64-QAT} \texttt{Q24}), optimal sphere-packing lattice quantizers (\texttt{E8}), associative hypervectors (\texttt{10,000}-bit \texttt{BinaryHV}), weight containers (\texttt{JSYN-v1}), and cryptographic Merkle receipts in \texttt{\#!{[}no\_std{]}} \texttt{\#!{[}forbid(unsafe\_code){]}} Rust over explicit canonical little-endian wire framing yields \textbf{identical \texttt{256}-bit \texttt{BLAKE3} and \texttt{SHA-256} Merkle digests (\texttt{0} bits of drift)} across \texttt{11} compiled architectures spanning \texttt{32}-bit and \texttt{64}-bit words and \texttt{LSB} and \texttt{MSB} byte orders.
+\item
+  \textbf{\texttt{H2} (Zero-Intrinsics Open Vector Autovectorization Hypothesis):} Because \texttt{waiOS} inner loops (\texttt{JouleBit-LUT6}, \texttt{Block64}, \texttt{BinaryHV} \texttt{XOR\ +\ POPCNT}) consist of pure data-parallel integer slice folds free of pointer aliasing (\texttt{\&{[}u64{]}} / \texttt{\&{[}u8{]}} borrow discipline), \texttt{rustc}/\texttt{LLVM} automatically lowers the \emph{exact same portable Rust source} into \textbf{\texttt{632} native \texttt{RISC-V\ RVA23} (\texttt{RVV\ 1.0} + \texttt{Zbb}) vector/bitmanip instructions} and \texttt{LoongArch64} \texttt{LSX} \texttt{128}-bit \texttt{SIMD} instructions with \texttt{0} target-specific \texttt{unsafe} intrinsics.
+\item
+  \textbf{\texttt{H3} (Universal Computing Hourglass Hypothesis):} Pairing \href{https://research.openie.dev/constellation/}{\texttt{/constellation/}} (\texttt{270} verified surface-language grammars \(\to\) \texttt{131} constructs) above canonical deterministic \texttt{Form}s and \texttt{R0}--\texttt{R8} rings with \href{https://research.openie.dev/hardware-constellation/}{\texttt{/hardware-constellation/}} (\texttt{11} \texttt{CPU} \texttt{ISA}s + \texttt{14} accelerator families) below reduces an \(O(L \times F)\) language-by-hardware porting matrix to \(O(L + F)\) linear projections.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{\texorpdfstring{2. Five-Wave Global Taxonomy of Architectures Beyond \texttt{x86} and \texttt{Arm} (\texttt{2025–2026})}{2. Five-Wave Global Taxonomy of Architectures Beyond x86 and Arm (2025--2026)}}\label{five-wave-global-taxonomy-of-architectures-beyond-x86-and-arm-20252026}
+
+Surveying global processor design across open standards, sovereign programs, spatial startups, memory vendors, and reconfigurable logic reveals five distinct architectural waves (\texttt{Literature\ /\ Reported}, \texttt{Filed}, and \texttt{Company-reported}):
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Global wave
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Representative \texttt{ISA}s, chips \& organizations (\texttt{2025–2026})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Vector, matrix \& memory primitives
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Rust / \texttt{Linux} toolchain maturity \& candid boundary
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{Wave 1 · Open Royalty-Free General-Purpose \texttt{CPU} \texttt{ISA}s} & \textbf{\texttt{RISC-V\ RVA23}} {[}1{]} (\texttt{DeepComputing} Framework 13 mainboards, \texttt{SpacemiT\ K3}, \texttt{Tenstorrent\ Ascalon} \texttt{8}-wide \texttt{OoO}, \texttt{AheadComputing}, \texttt{Ventana\ Veyron\ V2}, \texttt{OpenXiangShan\ Kunminghu-v3} {[}2{]}, \texttt{EuroHPC\ DARE}); \textbf{\texttt{OpenPOWER\ v3.1}} {[}3{]} (\texttt{IBM\ POWER10/11}, \texttt{Raptor\ Talos\ II}/\texttt{Blackbird} blob-free open-\texttt{BMC}, \texttt{Microwatt}); \textbf{\texttt{OpenSPARC\ V9\ /\ LEON4\ /\ NOEL-V}} (\texttt{Frontgrade\ Gaisler} \texttt{GR740} space silicon) \& \textbf{\texttt{J-Core}} (\texttt{SuperH}) & \texttt{RVA23} mandates \textbf{\texttt{RVV\ 1.0}} (\texttt{128–1024b}), \textbf{\texttt{Zbb}} (\texttt{cpop}), \textbf{\texttt{Zvbb}} (\texttt{vcpop.v}); \texttt{OpenPOWER} provides \texttt{128b} \texttt{VSX} + in-core \textbf{\texttt{MMA}} (\texttt{INT8}/\texttt{INT4}/\texttt{BF16}); \texttt{SPARC\ VIS} & Official Rust Tier-2 (\texttt{riscv64gc}, \texttt{powerpc64le}, \texttt{powerpc64}, \texttt{sparc64}). \texttt{RVA23} silicon (\texttt{2025–2026}) closes the vector gap of pre-\texttt{RVA23} boards; \texttt{OpenPOWER} excels in owner-auditable servers (\texttt{OSU\ OSL}) while lacking laptop form factors; \texttt{LEON} targets \texttt{ESA} radiation-hardened avionics \\
+\textbf{Wave 2 · Sovereign Clean-Sheet \texttt{CPU} \texttt{ISA}s} & \textbf{\texttt{LoongArch64} (\texttt{LA64})} {[}4{]} (\texttt{Loongson\ 3A6000}, \texttt{3B6600} desktop, \texttt{3C6000} \texttt{16–64c} server, \texttt{2K3000} SoC); \textbf{\texttt{SW64}} (\texttt{SW26010-Pro} \texttt{384}-core scratchpad HPC); \textbf{\texttt{Elbrus\ E2K}} (\texttt{25}-op/cycle explicit \texttt{VLIW}) & \texttt{LoongArch} \textbf{\texttt{LSX}} (\texttt{128b} \texttt{SIMD}, \texttt{vpcnt}) + \textbf{\texttt{LASX}} (\texttt{256b} \texttt{SIMD}) + \texttt{LBT}; \texttt{SW64} \texttt{512b} \texttt{SIMD} + core scratchpads & \textbf{\texttt{loongarch64-unknown-linux-gnu} is official Rust Tier-2} (\texttt{Linux\ 5.19+}, upstream \texttt{LLVM}, commercial boards \texttt{\textasciitilde{}\textbackslash{}\$260–\textbackslash{}\$420} without \texttt{NDA}); by contrast, \texttt{SW64} and \texttt{E2K} remain restricted by closed regional compiler forks \\
+\textbf{Wave 3 · Spatial, Tile-Mesh \& Runtime Dataflow \texttt{ISA}s} & \textbf{Tenstorrent \texttt{Tensix}} (\texttt{Wormhole\ n150/n300}, \texttt{Blackhole}, open \texttt{TT-Metalium} {[}5{]}); \textbf{NextSilicon \texttt{Maverick-2}} (\texttt{5\ nm} \texttt{ICA}); \textbf{Groq \texttt{LPU}} {[}6{]}; \textbf{Cerebras \texttt{WSE-3}}; \textbf{SambaNova \texttt{RDU}}; \textbf{Mill Computing} Belt \texttt{ISA} & Eliminates \texttt{40\%–60\%} \texttt{OoO} register-rename/\texttt{ROB}/coherence silicon tax: \texttt{Tensix} packs \texttt{5} baby \texttt{RISC-V} cores + \texttt{1.5\ MB} \texttt{SRAM} + \texttt{2D} \texttt{NoC} per tile; \texttt{LPU}/\texttt{WSE-3} stream \texttt{230\ MB–44\ GB} \texttt{SRAM} deterministically & Ideal match for \texttt{waiOS} \texttt{0.461–1.45\ BPW} \texttt{Block64} tiles fitting \texttt{100\%} inside on-tile \texttt{SRAM} with \texttt{0} external \texttt{DRAM} traffic \\
+\textbf{Wave 4 · Processing-in-Memory (\texttt{PIM}) \& \texttt{R7} Oracles} & \textbf{\texttt{UPMEM} \texttt{DRAM-PIM}} {[}7{]} (\texttt{2,560} independent \texttt{32}-bit multithreaded \texttt{RISC} \texttt{DPU}s inside \texttt{DDR4} \texttt{DIMM}s, \texttt{64\ KB} \texttt{WRAM}/core, \texttt{\textgreater{}\ 2\ TB/s} internal bandwidth); \texttt{SK\ Hynix\ AiM} / \texttt{Samsung\ HBM-PIM}; \texttt{SynSense\ Xylo}, \texttt{Loihi\ 2}, \texttt{Extropic\ TSU}, \texttt{Q.ANT}, \texttt{IonQ}/\texttt{QuEra} & Upstream \texttt{LLVM} \texttt{dpu-upmem-dpurte-clang} compiles \texttt{\#!{[}no\_std{]}} code directly into \texttt{2,560} memory-bank cores; physical samplers propose \texttt{R7} candidates & \texttt{UPMEM} eliminates the CPU memory-bus bottleneck on \texttt{JouleDB} \texttt{10,000}-D \texttt{BinaryHV} \texttt{XOR\ +\ POPCNT} and carry-free \texttt{R4} \texttt{RNS}; \texttt{R7} physical samplers lock to \texttt{H\_res\ =\ 0} via integer gates \\
+\textbf{Wave 5 · Open \texttt{FPGA} Soft-Cores + Custom \texttt{CFU}s} & \textbf{\texttt{VexRiscv} / \texttt{NaxRiscv}} {[}8{]}, \textbf{ETH Zürich \texttt{CVA6}}, \textbf{\texttt{Microwatt} \texttt{OpenPOWER}} synthesized onto shipping \texttt{AMD\ Kria\ KV260} (\texttt{XCK26}) and \texttt{Artix-7} (\texttt{XC7A100T} / \texttt{XC7A200T}) boards & Tightly coupled \texttt{RISC-V} Custom Function Units (\texttt{CFU}s) executing \texttt{JouleBit-LUT6} / \texttt{BenesLUT6} in \texttt{1} clock cycle & \texttt{0} custom \texttt{ASIC} tape-out cost; open \texttt{Yosys\ +\ nextpnr} (\texttt{openXC7}) toolchain eliminates proprietary \texttt{EDA} license servers \\
+\end{longtable}
+}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{\texorpdfstring{3. The Eleven-Architecture Compiled Binary Gauntlet (\texttt{waiOS-H32})}{3. The Eleven-Architecture Compiled Binary Gauntlet (waiOS-H32)}}\label{the-eleven-architecture-compiled-binary-gauntlet-waios-h32}
+
+\subsubsection{\texorpdfstring{3.1 Cross-Endian (\texttt{LSB}/\texttt{MSB}), Cross-Word-Width (\texttt{32}/\texttt{64}-Bit), and Multi-\texttt{ISA} Verification (\texttt{H1} \& \texttt{H2})}{3.1 Cross-Endian (LSB/MSB), Cross-Word-Width (32/64-Bit), and Multi-ISA Verification (H1 \& H2)}}\label{cross-endian-lsbmsb-cross-word-width-3264-bit-and-multi-isa-verification-h1-h2}
+
+To test \texttt{H1} and \texttt{H2} without source-level \texttt{\#cfg} workarounds or per-target tolerances, the single \texttt{\#!{[}no\_std{]}} \texttt{\#!{[}forbid(unsafe\_code){]}} workload \texttt{h32\_alt\_isa\_revolution\_gauntlet.rs} was compiled into native \texttt{Mach-O} and static \texttt{Linux} \texttt{ELF32}/\texttt{ELF64} binaries across \textbf{eleven distinct architecture targets} (\texttt{3} physical lab silicon hosts + \texttt{8} foreign-\texttt{ISA} targets) and executed end-to-end (\texttt{Measured}, sealed in \texttt{results/h32\_alt\_isa\_revolution\_proof.json}):
+
+\begin{center}
+\openiefig{../../figures/isa-agnostic-computing/eleven-isa-endian-matrix.png}{0.95}{https://research.openie.dev/figures/isa-agnostic-computing/eleven-isa-endian-matrix.svg}
+\end{center}
+
+\emph{Figure 1. Eleven-architecture compiled \texttt{Mach-O} / \texttt{ELF} invariance matrix (\texttt{waiOS-H32}). Every \texttt{32}-bit, \texttt{64}-bit, little-endian (\texttt{LSB}), and big-endian (\texttt{MSB}) target seals the identical \texttt{256}-bit \texttt{BLAKE3} + \texttt{SHA-256} Merkle digest \texttt{840d67d0...52d18956d} (\texttt{0} bits of output drift). Foreign \texttt{QEMU} targets carry \texttt{unmetered} conformance labels, strictly separated from physical host hardware telemetry. A \href{https://research.openie.dev/figures/isa-agnostic-computing/eleven-isa-endian-matrix.png}{PNG copy} is provided.}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Target \# \& binary format
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\texttt{ISA} family
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Word / endian
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Vector \& bit-manipulation profile
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Telemetry scope
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\texttt{f32} cosine audit
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\texttt{Q24} + \texttt{E8} + \texttt{BinaryHV} + Merkle \texttt{BLAKE3}
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{1 · \texttt{Apple\ M3\ Ultra}} (\texttt{Mach-O\ 64b\ arm64}) & Arm \texttt{AArch64} & \texttt{64b} · \texttt{LSB} & \texttt{aarch64\_neon\_asimd} & Physical (\texttt{XNU\ AMU} \texttt{reported\_j}) & \texttt{0.9999399566476458} & \textbf{\texttt{840d67d0...52d18956d}} \\
+\textbf{2 · \texttt{AMD\ Zen\ 5}} (\texttt{ELF\ 64b\ LSB\ x86-64}) & \texttt{x86\_64} & \texttt{64b} · \texttt{LSB} & \texttt{x86\_64\_avx2\_sse42} (\texttt{AVX-512} host) & Physical (\texttt{Linux\ RAPL} \texttt{reported\_j}) & \texttt{0.9999399566476458} & \textbf{\texttt{840d67d0...52d18956d}} \\
+\textbf{3 · \texttt{NVIDIA\ Jetson\ Thor}} (\texttt{ELF\ 64b\ LSB\ aarch64}) & Arm \texttt{AArch64} & \texttt{64b} · \texttt{LSB} & \texttt{aarch64\_neon\_asimd} & Physical (\texttt{TI\ INA238} \textbf{\texttt{measured\_j}}) & \texttt{0.9999399566476458} & \textbf{\texttt{840d67d0...52d18956d}} \\
+\textbf{4 · \texttt{RISC-V\ 64}} (\texttt{ELF\ 64b\ LSB\ UCB\ RISC-V}) & \textbf{\texttt{RISC-V} (\texttt{RV64})} & \texttt{64b} · \texttt{LSB} & \texttt{RV64GC} + \textbf{\texttt{632} \texttt{RVA23} \texttt{RVV\ 1.0}+\texttt{Zbb} ops} & Conformance (\texttt{unmetered}) & \texttt{0.9999399566476458} & \textbf{\texttt{840d67d0...52d18956d}} \\
+\textbf{5 · \texttt{LoongArch64}} (\texttt{ELF\ 64b\ LSB\ LoongArch}) & \textbf{\texttt{LoongArch} (\texttt{LA64})} & \texttt{64b} · \texttt{LSB} & \texttt{loongarch64\_lsx128} (\texttt{128b} \texttt{LSX} \texttt{SIMD}) & Conformance (\texttt{unmetered}) & \texttt{0.9999399566476458} & \textbf{\texttt{840d67d0...52d18956d}} \\
+\textbf{6 · \texttt{OpenPOWER\ LE}} (\texttt{ELF\ 64b\ LSB\ PowerPC64}) & \textbf{\texttt{OpenPOWER} (\texttt{v3.1})} & \texttt{64b} · \texttt{LSB} & \texttt{openpower\_ppc64le\_vsx} & Conformance (\texttt{unmetered}) & \texttt{0.9999399566476458} & \textbf{\texttt{840d67d0...52d18956d}} \\
+\textbf{7 · \texttt{OpenPOWER\ BE}} (\texttt{ELF\ 64b\ MSB\ PowerPC64}) & \textbf{\texttt{OpenPOWER} (\texttt{v3.1})} & \texttt{64b} · \textbf{\texttt{MSB}} & \texttt{openpower\_ppc64\_be\_vsx} & Conformance (\texttt{unmetered}) & \texttt{0.9999399566476458} & \textbf{\texttt{840d67d0...52d18956d}} \\
+\textbf{8 · \texttt{IBM\ Z\ s390x\ BE}} (\texttt{ELF\ 64b\ MSB\ IBM\ S/390}) & \textbf{\texttt{IBM\ Z} (\texttt{z/Arch})} & \texttt{64b} · \textbf{\texttt{MSB}} & \texttt{s390x\_zvector\_be} & Conformance (\texttt{unmetered}) & \texttt{0.00000376} \emph{(\texttt{QEMU\ 5.1} \texttt{TCG} bug)} & \textbf{\texttt{840d67d0...52d18956d}} \emph{(exact!)} \\
+\textbf{9 · \texttt{OpenSPARC\ V9\ BE}} (\texttt{ELF\ 64b\ MSB\ SPARC\ V9}) & \textbf{\texttt{OpenSPARC} / \texttt{LEON}} & \texttt{64b} · \textbf{\texttt{MSB}} & \texttt{sparc64\_v9\_vis\_be} & Conformance (\texttt{unmetered}) & \texttt{0.9999399566476458} & \textbf{\texttt{840d67d0...52d18956d}} \\
+\textbf{10 · \texttt{x86\ i686\ 32-Bit}} (\texttt{ELF\ 32b\ LSB\ 80386}) & \texttt{x86} (\texttt{32}-bit) & \textbf{\texttt{32b}} · \texttt{LSB} & \texttt{i686\_sse2\_32b} & Conformance (\texttt{unmetered}) & \texttt{0.9999399566476458} & \textbf{\texttt{840d67d0...52d18956d}} \\
+\textbf{11 · \texttt{Arm\ ARMv7\ 32-Bit}} (\texttt{ELF\ 32b\ LSB\ EABI5}) & \texttt{ARMv7} (\texttt{32}-bit) & \textbf{\texttt{32b}} · \texttt{LSB} & \texttt{armv7\_vfp\_32b} & Conformance (\texttt{unmetered}) & \texttt{0.9999399566476458} & \textbf{\texttt{840d67d0...52d18956d}} \\
+\end{longtable}
+}
+
+\subsubsection{3.2 Three Empirical Findings from the Eleven-Target Gauntlet}\label{three-empirical-findings-from-the-eleven-target-gauntlet}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Canonical Wire-Endian Discipline Across Three Big-Endian (\texttt{MSB}) and Two \texttt{32}-Bit Targets.} Every integer \texttt{Q24} \texttt{Block64-QAT} dot product (\texttt{cos\_ppm\ =\ 999,911}), \texttt{8}-dimensional \(E_8\) Gosset lattice decode, \texttt{JSYN-v1} weight serialization, \texttt{10,000}-bit \texttt{BinaryHV} associative recall, \texttt{Ed25519} signature, and \texttt{SHA-256} \texttt{MerkleTree} root converged to \texttt{840d67d0abe05af8ed3e958e70508de0a59c858a6b2f2bfe8c32e2652d18956d} (\texttt{11\ /\ 11} exact). Formally, let \(\operatorname{enc}_{\text{LE}}: \mathbb{Z}/2^{64}\mathbb{Z} \to \{0, \dots, 255\}^8\) denote canonical little-endian byte projection (\texttt{u64::to\_le\_bytes}) and \(\operatorname{dec}_{\text{LE}}\) (\texttt{u64::from\_le\_bytes}) its exact left inverse across both \texttt{LSB} (identity move) and \texttt{MSB} (single hardware \texttt{bswap} / \texttt{rev} instruction) load/store paths:
+\end{enumerate}
+
+\[\forall \text{ISA} \in \{1, \dots, 11\},\; \forall w \in \mathbb{Z}/2^{64}\mathbb{Z}, \qquad \operatorname{dec}_{\text{LE}}^{\text{ISA}}\!\bigl(\operatorname{enc}_{\text{LE}}^{\text{ISA}}(w)\bigr) = w\]
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{1}
+\tightlist
+\item
+  \textbf{Fault-Isolating Power of Exact Integer Rings (\texttt{s390x} \texttt{QEMU\ 5.1.0} Catch).} On \texttt{s390x} Big-Endian under \texttt{qemu-s390x\ 5.1.0}, \texttt{TCG} vector-register aliasing corrupted the diagnostic \texttt{f32} cosine check (\texttt{3.76\ ×\ 10\^{}-6} vs.~\texttt{0.9999399566476458} on all \texttt{10} other \texttt{ISA}s; analyzed in \href{https://research.openie.dev/papers/numeric-regime-reconciliation/}{\texttt{/papers/numeric-regime-reconciliation/}}), while the pure-integer \texttt{waiOS} + \texttt{JouleDB} pipeline executed inside the \emph{exact same \texttt{s390x} binary} was completely immune and emitted the exact \texttt{256}-bit fleet digest \texttt{840d67d0...52d18956d}.
+\item
+  \textbf{Zero-\texttt{unsafe} Native \texttt{RISC-V\ RVA23} (\texttt{RVV\ 1.0} + \texttt{Zbb}) Vector Code Generation (\texttt{632} Instructions).} Disassembling the \texttt{\#!{[}no\_std{]}} \texttt{\#!{[}forbid(unsafe\_code){]}} \texttt{riscv64gc-unknown-none-elf} build compiled with \texttt{-C\ target-feature=+v,+zbb} (\texttt{crates/waios-jouledb/src/alt\_isa.rs}) confirmed \textbf{\texttt{632} native \texttt{RVV\ 1.0} vector and \texttt{Zbb} bit-manipulation instructions} (\texttt{vsetivli\ zero,\ 8,\ e64,\ m4,\ ta,\ ma}, \texttt{vle64.v\ v8,\ (a0)}, \texttt{vxor.vv}, \texttt{cpop}) emitted automatically from safe portable Rust without a single inline assembly block.
+\end{enumerate}
+
+\subsubsection{\texorpdfstring{3.3 Assembly-Level Lowering Across \texttt{RV64\ RVA23}, \texttt{LoongArch64\ LSX}, and Big-Endian \texttt{MSB} Targets}{3.3 Assembly-Level Lowering Across RV64 RVA23, LoongArch64 LSX, and Big-Endian MSB Targets}}\label{assembly-level-lowering-across-rv64-rva23-loongarch64-lsx-and-big-endian-msb-targets}
+
+To understand why \texttt{\#!{[}forbid(unsafe\_code){]}} Rust achieves high vector utilization on emerging open and sovereign \texttt{ISA}s without architecture-specific intrinsics, consider the three hot inner kernels inside \texttt{h32\_alt\_isa\_revolution\_gauntlet.rs}:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{\texttt{10,000}-Bit \texttt{BinaryHV} Associative Hamming Recall (\texttt{{[}u64;\ 157{]}} \texttt{XOR\ +\ POPCNT}):}
+  Written in portable Rust as an iterator zip-fold over fixed \texttt{{[}u64;\ 157{]}} chunks (\texttt{a.iter().zip(b.iter()).map(\textbar{}(\&x,\ \&y)\textbar{}\ (x\ \^{}\ y).count\_ones()).sum::\textless{}u32\textgreater{}()}), \texttt{LLVM} recognizes both the zero-aliasing slice bounds and hardware population-count semantics:
+
+  \begin{itemize}
+  \tightlist
+  \item
+    On \textbf{\texttt{RISC-V\ RVA23} (\texttt{+v,+zbb})}, \texttt{rustc} configures \texttt{RVV\ 1.0} \texttt{64}-bit vector groups (\texttt{vsetivli\ zero,\ 8,\ e64,\ m4,\ ta,\ ma}), streams contiguous \texttt{u64} words via \texttt{vle64.v}, computes bitwise differences via \texttt{vxor.vv}, and invokes native \texttt{Zbb} \texttt{cpop} / vector population reductions---accounting for a major share of the \textbf{\texttt{632} emitted \texttt{RVV\ 1.0} + \texttt{Zbb} instructions}.
+  \item
+    On \textbf{\texttt{LoongArch64} (\texttt{loongarch64-unknown-linux-gnu})}, \texttt{LLVM} lowers the identical loop to \texttt{128}-bit \texttt{LSX} vector loads (\texttt{vld}), \texttt{vxor.v}, and \texttt{vpcnt.d} (\texttt{64}-bit lane population count) without a single \texttt{loongarch64} \texttt{\#cfg} attribute.
+  \item
+    On \textbf{Big-Endian \texttt{IBM\ Z\ s390x} and \texttt{OpenPOWER\ BE}}, canonical \texttt{u64::from\_le\_bytes} compiles to a single hardware byte-reversing load (\texttt{lrvg} on \texttt{s390x}, \texttt{ldbrx} on \texttt{PowerISA}), after which register-level \texttt{XOR} and \texttt{POPCNT} (\texttt{popcnt} / \texttt{cntpopd}) are algebraically invariant under bit-permutation!
+  \end{itemize}
+\item
+  \textbf{Canonical \texttt{Q24} \texttt{Block64-QAT} Accumulation (\texttt{i64} / \texttt{i128} Exact Ring):}
+  Unlike floating-point \texttt{SIMD} horizontal reductions (\texttt{vfadd} trees whose rounding varies with \texttt{128b} \texttt{LSX} vs.~\texttt{256b} \texttt{LASX} vs.~\texttt{512b} \texttt{AVX-512} vs.~variable-length \texttt{VLEN} \texttt{RVV}), \texttt{Q24} integer addition in \(\mathbb{Z}/2^{64}\mathbb{Z}\) and \(\mathbb{Z}/2^{128}\mathbb{Z}\) is \textbf{strictly associative and commutative}:
+\end{enumerate}
+
+\[\forall x_1, \dots, x_K \in \mathbb{Z}, \quad \left|\sum_{k=1}^{K} x_k\right| < 2^{63} \implies \operatorname{Reduce}_{\text{RVV}(VLEN=128)}(x) = \operatorname{Reduce}_{\text{RVV}(VLEN=1024)}(x) = \operatorname{Reduce}_{\text{s390x-BE}}(x)\]
+
+Vector-length-agnostic (\texttt{VLA}) architectures such as \texttt{RISC-V\ RVV\ 1.0} (\texttt{VLEN\ =\ 128..1024}) and \texttt{Arm\ SVE2} (\texttt{128..2048}) can therefore change hardware vector register width dynamically across chip generations without altering a single output bit!
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{2}
+\tightlist
+\item
+  \textbf{\texttt{E8} Gosset Lattice Decode (\(D_8^+ = D_8 \cup (D_8 + \frac{1}{2}\mathbf{1})\)):}
+  Decoding an \texttt{8}-dimensional \(E_8\) lattice codeword uses only \texttt{8}-byte parity checks (\texttt{XOR} sum evenness) and exact half-integer shifts (\texttt{i32} doubled grid), executing identically on \texttt{32}-bit \texttt{ARMv7}/\texttt{i686} two-register pairs and \texttt{64}-bit \texttt{RV64}/\texttt{LA64}/\texttt{OpenPOWER} wide registers (\texttt{cos\_ppm\ =\ 999,911} across all \texttt{11\ /\ 11} targets).
+\end{enumerate}
+
+\subsubsection{\texorpdfstring{3.4 Canonical Wire-Framing Primitives and Disassembled \texttt{RVA23} Vector Loop}{3.4 Canonical Wire-Framing Primitives and Disassembled RVA23 Vector Loop}}\label{canonical-wire-framing-primitives-and-disassembled-rva23-vector-loop}
+
+Every cross-\texttt{ISA} bug we encountered or audited in external \texttt{C++} tensor runtimes traced to implicit host-endian memory casts or pointer-sized integer serialization. In \texttt{crates/waios-jouledb/src/alt\_isa.rs}, three \texttt{\#!{[}no\_std{]}} \texttt{\#!{[}forbid(unsafe\_code){]}} rules make host byte order and \texttt{usize} width invisible to higher layers:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\AttributeTok{\#![}\NormalTok{no\_std}\AttributeTok{]}
+\AttributeTok{\#![}\NormalTok{forbid}\AttributeTok{(}\NormalTok{unsafe\_code}\AttributeTok{)]}
+
+\CommentTok{/// Canonical little{-}endian u64 word loader: compiles to 1 load on LSB,}
+\CommentTok{/// and 1 hardware byte{-}reverse load (\textasciigrave{}lrvg\textasciigrave{} on s390x, \textasciigrave{}ldbrx\textasciigrave{} on PowerISA) on MSB.}
+\AttributeTok{\#[}\NormalTok{inline}\AttributeTok{(}\NormalTok{always}\AttributeTok{)]}
+\KeywordTok{pub} \KeywordTok{fn}\NormalTok{ read\_u64\_le\_exact(buf}\OperatorTok{:} \OperatorTok{\&}\NormalTok{[}\DataTypeTok{u8}\NormalTok{]}\OperatorTok{,}\NormalTok{ offset}\OperatorTok{:} \DataTypeTok{usize}\NormalTok{) }\OperatorTok{{-}\textgreater{}} \DataTypeTok{Option}\OperatorTok{\textless{}}\DataTypeTok{u64}\OperatorTok{\textgreater{}} \OperatorTok{\{}
+    \KeywordTok{let}\NormalTok{ slice }\OperatorTok{=}\NormalTok{ buf}\OperatorTok{.}\NormalTok{get(offset}\OperatorTok{..}\NormalTok{offset}\OperatorTok{.}\NormalTok{checked\_add(}\DecValTok{8}\NormalTok{)}\OperatorTok{?}\NormalTok{)}\OperatorTok{?;}
+    \KeywordTok{let}\NormalTok{ bytes}\OperatorTok{:}\NormalTok{ [}\DataTypeTok{u8}\OperatorTok{;} \DecValTok{8}\NormalTok{] }\OperatorTok{=}\NormalTok{ [}
+\NormalTok{        slice[}\DecValTok{0}\NormalTok{]}\OperatorTok{,}\NormalTok{ slice[}\DecValTok{1}\NormalTok{]}\OperatorTok{,}\NormalTok{ slice[}\DecValTok{2}\NormalTok{]}\OperatorTok{,}\NormalTok{ slice[}\DecValTok{3}\NormalTok{]}\OperatorTok{,}
+\NormalTok{        slice[}\DecValTok{4}\NormalTok{]}\OperatorTok{,}\NormalTok{ slice[}\DecValTok{5}\NormalTok{]}\OperatorTok{,}\NormalTok{ slice[}\DecValTok{6}\NormalTok{]}\OperatorTok{,}\NormalTok{ slice[}\DecValTok{7}\NormalTok{]}\OperatorTok{,}
+\NormalTok{    ]}\OperatorTok{;}
+    \ConstantTok{Some}\NormalTok{(}\PreprocessorTok{u64::}\NormalTok{from\_le\_bytes(bytes))}
+\OperatorTok{\}}
+
+\CommentTok{/// 10,000{-}bit BinaryHV Hamming distance: autovectorizes to RVV 1.0 + Zbb (\textasciigrave{}cpop\textasciigrave{}),}
+\CommentTok{/// LoongArch64 LSX (\textasciigrave{}vpcnt.d\textasciigrave{}), AVX{-}512 (\textasciigrave{}vpopcntq\textasciigrave{}), and NEON (\textasciigrave{}cnt\textasciigrave{}) with 0 unsafe.}
+\KeywordTok{pub} \KeywordTok{fn}\NormalTok{ binary\_hv\_hamming\_10k(a}\OperatorTok{:} \OperatorTok{\&}\NormalTok{[}\DataTypeTok{u64}\OperatorTok{;} \DecValTok{157}\NormalTok{]}\OperatorTok{,}\NormalTok{ b}\OperatorTok{:} \OperatorTok{\&}\NormalTok{[}\DataTypeTok{u64}\OperatorTok{;} \DecValTok{157}\NormalTok{]) }\OperatorTok{{-}\textgreater{}} \DataTypeTok{u32} \OperatorTok{\{}
+    \KeywordTok{let} \KeywordTok{mut}\NormalTok{ dist}\OperatorTok{:} \DataTypeTok{u32} \OperatorTok{=} \DecValTok{0}\OperatorTok{;}
+    \KeywordTok{let} \KeywordTok{mut}\NormalTok{ i}\OperatorTok{:} \DataTypeTok{usize} \OperatorTok{=} \DecValTok{0}\OperatorTok{;}
+    \ControlFlowTok{while}\NormalTok{ i }\OperatorTok{\textless{}} \DecValTok{157} \OperatorTok{\{}
+\NormalTok{        dist }\OperatorTok{+=}\NormalTok{ (a[i] }\OperatorTok{\^{}}\NormalTok{ b[i])}\OperatorTok{.}\NormalTok{count\_ones()}\OperatorTok{;}
+\NormalTok{        i }\OperatorTok{+=} \DecValTok{1}\OperatorTok{;}
+    \OperatorTok{\}}
+\NormalTok{    dist}
+\OperatorTok{\}}
+\end{Highlighting}
+\end{Shaded}
+
+Inspecting \texttt{llvm-objdump\ -d\ -\/-mattr=+v,+zbb} on the compiled \texttt{riscv64gc-unknown-none-elf} artifact shows \texttt{LLVM} transforming those safe Rust loops directly into hardware-scheduled \texttt{RVA23} vector-group instructions:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{\# Disassembly excerpt from waios{-}jouledb (riscv64gc +v,+zbb, 632 vector/bitmanip ops total)}
+\NormalTok{vsetivli  zero, 8, e64, m4, ta, ma   \# Configure 4{-}register group of 64{-}bit elements}
+\NormalTok{vle64.v   v8, (a0)                   \# Unit{-}stride vector load of BinaryHV / Block64 words}
+\NormalTok{vle64.v   v12, (a1)                  \# Unit{-}stride vector load of query hypervector words}
+\NormalTok{vxor.vv   v8, v8, v12                \# Parallel 512{-}bit / VLEN{-}agnostic bitwise XOR}
+\NormalTok{cpop      a4, a3                     \# Zbb hardware scalar/tail population count}
+\end{Highlighting}
+\end{Shaded}
+
+\subsubsection{\texorpdfstring{3.5 Subsystem-by-Subsystem Breakdown of the Sealed \texttt{840d67d0...52d18956d} Digest}{3.5 Subsystem-by-Subsystem Breakdown of the Sealed 840d67d0...52d18956d Digest}}\label{subsystem-by-subsystem-breakdown-of-the-sealed-840d67d0...52d18956d-digest}
+
+Rather than testing a trivial scalar checksum, the \texttt{256}-bit \texttt{BLAKE3} + \texttt{SHA-256} Merkle root \texttt{840d67d0abe05af8ed3e958e70508de0a59c858a6b2f2bfe8c32e2652d18956d} chains six distinct numerical, geometric, database, and cryptographic stages sequentially so that a \textbf{\texttt{1}-bit discrepancy in any stage cascades across the final seal}:
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Gauntlet stage
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Mathematical / data structure operation
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Word / byte hazards stressed across \texttt{11} targets
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Observed cross-target result
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{Stage 1 · \texttt{Block64-QAT} \texttt{Q24}} & \texttt{256\ ×\ 1024} sub-bit lookup projection in signed \texttt{40.24} (\texttt{i64}/\texttt{i128}) & Sign extension across \texttt{32b} (\texttt{i686}, \texttt{ARMv7}) vs.~\texttt{64b} registers; \texttt{u8} gain shifts & \texttt{cos\_ppm\ =\ 999,911} (\texttt{11\ /\ 11} bit-exact) \\
+\textbf{Stage 2 · \texttt{E8} Gosset Lattice} & \texttt{8D} \(D_8^+\) coset parity-check codebook decode (\texttt{XOR} + half-integer shift) & Signed right-shift rounding \& \texttt{MSB} vs.~\texttt{LSB} byte-lane indexing & \texttt{0} bit divergence (\texttt{11\ /\ 11} bit-exact) \\
+\textbf{Stage 3 · \texttt{JSYN-v1} Container} & Binary weight container encode, header \texttt{CRC}/digest check, and zero-copy re-parse & \texttt{usize} (\texttt{32b} vs.~\texttt{64b}) length fields normalized to \texttt{u64::to\_le\_bytes} & Identical wire bytes (\texttt{11\ /\ 11} bit-exact) \\
+\textbf{Stage 4 · \texttt{10,000}-D \texttt{BinaryHV}} & \texttt{{[}u64;\ 157{]}} associative bundle, cyclic permutation shift, and Hamming top-\(k\) & Cross-word bit rotation \& \texttt{MSB} register \texttt{POPCNT} invariance & Identical ranks \& distances (\texttt{11\ /\ 11}) \\
+\textbf{Stage 5 · \texttt{Ed25519} Signature} & Deterministic Curve25519 (\texttt{GF(2\^{}255\ -\ 19)}) scalar-point multiplication (\texttt{5}×\texttt{51}b / \texttt{10}×\texttt{26}b limbs) & \texttt{32b\ ×\ 32b\ -\textgreater{}\ 64b} vs.~\texttt{64b\ ×\ 64b\ -\textgreater{}\ 128b} carry-limb propagation & Identical \texttt{64\ B} signature (\texttt{11\ /\ 11}) \\
+\textbf{Stage 6 · \texttt{SHA-256} Merkle + \texttt{BLAKE3}} & Multi-leaf \texttt{JouleDB} \texttt{MerkleTree} fold + \texttt{256}-bit \texttt{BLAKE3} chunk compression & Big-endian \texttt{SHA-256} \texttt{u32} words vs.~little-endian \texttt{BLAKE3} \texttt{u32} words in one binary! & \textbf{\texttt{840d67d0...52d18956d} (\texttt{11\ /\ 11})} \\
+\end{longtable}
+}
+
+Notice Stage 6's deliberate endian cross-stress: \texttt{SHA-256} is natively a \emph{big-endian} \texttt{32}-bit word algorithm (\texttt{FIPS\ 180-4}), whereas \texttt{BLAKE3} is natively a \emph{little-endian} \texttt{32}-bit word algorithm. Executing both inside the same binary across \texttt{8} little-endian and \texttt{3} big-endian architectures (\texttt{OpenPOWER\ BE}, \texttt{s390x\ BE}, \texttt{OpenSPARC\ V9\ BE}) confirms symmetric endian correctness in both directions.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{\texorpdfstring{4. The Universal Computing Hourglass --- Uniting \texttt{/constellation/} and \texttt{/hardware-constellation/}}{4. The Universal Computing Hourglass --- Uniting /constellation/ and /hardware-constellation/}}\label{the-universal-computing-hourglass-uniting-constellation-and-hardware-constellation}
+
+\begin{center}
+\openiefig{../../figures/isa-agnostic-computing/fourteen-fabric-hourglass.png}{0.95}{https://research.openie.dev/figures/isa-agnostic-computing/fourteen-fabric-hourglass.svg}
+\end{center}
+
+\emph{Figure 2. The Universal Computing Hourglass (\texttt{O(L\ +\ F)} complexity vs.~\texttt{O(L\ ×\ F)} pairwise porting): \texttt{270} verified surface grammars across \texttt{12,117} catalogued languages (\href{https://research.openie.dev/constellation/}{\texttt{/constellation/}}) converge onto canonical deterministic \texttt{Form}s and \texttt{R0}--\texttt{R8} rings at the waist, then project bit-identically across \texttt{11} \texttt{CPU} \texttt{ISA} targets and \texttt{14} global compute-fabric families (\href{https://research.openie.dev/hardware-constellation/}{\texttt{/hardware-constellation/}}). A \href{https://research.openie.dev/figures/isa-agnostic-computing/fourteen-fabric-hourglass.png}{PNG copy} is provided.}
+
+\subsubsection{\texorpdfstring{4.1 Collapsing the \(O(L \times F)\) Porting Matrix to \(O(L + F)\) (\texttt{H3})}{4.1 Collapsing the O(L \textbackslash times F) Porting Matrix to O(L + F) (H3)}}\label{collapsing-the-ol-times-f-porting-matrix-to-ol-f-h3}
+
+In conventional software ecosystems, supporting \(L\) programming languages across \(F\) hardware architectures and accelerators requires \(O(L \times F)\) compiler backends, runtime bindings, and numerical validation suites---explaining why legacy enterprise languages (\texttt{COBOL}, \texttt{Fortran}, \texttt{Ada}) remain stranded on aging mainframes while new silicon (\texttt{RISC-V\ RVA23}, \texttt{Tensix}, \texttt{UPMEM} \texttt{PIM}, \texttt{LoongArch64}) waits years for AI framework parity.
+
+Uniting \href{https://research.openie.dev/constellation/}{The Language Constellation} {[}9{]} with \href{https://research.openie.dev/hardware-constellation/}{The Hardware Constellation} establishes a clean hourglass waist:
+
+\[\underbrace{L = 270 \text{ Measured Grammars}}_{\text{Surface Projections (`12,117` catalogued)}} \;\xrightarrow{\;\text{Lift}\;}\; \underbrace{P = (S, E, \delta, D, \lambda) \;\otimes\; \text{Rings } R_0\text{..}R_8}_{\text{Deterministic Waist (`131` constructs, } H_{\text{proc}} = 0\text{)}} \;\xrightarrow{\;\text{Lower}\;}\; \underbrace{11 \text{ CPU ISAs} \;\cup\; 14 \text{ Fabric Families}}_{\text{Physical Execution (`840d67d0...` exact)}}\]
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Hourglass layer
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Scope \& verified scale
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Determinism \& sovereignty property
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{Upper Cone · Surface Languages} (\href{https://research.openie.dev/constellation/}{\texttt{/constellation/}} \& \href{https://research.openie.dev/papers/universal-coding-basis/}{\texttt{/papers/universal-coding-basis/}}) & \texttt{12,117} catalogued languages (\texttt{855\ /\ 855} active Linguist closure); \textbf{\texttt{270} grammar-measured front-ends} at \texttt{100.0\%} named-node coverage (\texttt{Rust}, \texttt{Python}, \texttt{C}, \texttt{COBOL}, \texttt{Fortran}, \texttt{Verilog}, \texttt{Lean}) + \texttt{48} unsiloed languages & Strips \texttt{1.75×–4.15×} surface syntax sugar into \texttt{131} universal constructs and \texttt{64} orthogonal \texttt{N64} basis generators (\texttt{24\ /\ 24} Rosetta Code polyglot holdout at \texttt{0} false hits {[}9{]}) \\
+\textbf{Narrow Waist · Canonical \texttt{Form} \& Rings} & \texttt{RCE} / \texttt{ucb-form\ v0.9.0} state-machine \texttt{Form} \(P = (S, E, \delta, D, \lambda)\) + \texttt{waiOS} rings \texttt{R0}--\texttt{R8} + \texttt{WAIOS-SLS-ZC1} capability extents & \texttt{5,393} \texttt{RCE} + \textbf{\texttt{148} \texttt{waiOS} (\texttt{107} Quad-Stack + \texttt{10} Liquid Silicon)} + \textbf{\texttt{226} \texttt{lut-adapt} (\texttt{1,592} six-kernel declarations)} \texttt{Lean\ 4.36.0} theorems; \texttt{\#!{[}no\_std{]}} \texttt{\#!{[}forbid(unsafe\_code){]}}; \texttt{0} vendor \texttt{BLAS}/\texttt{CUDA} dependencies \\
+\textbf{Lower Cone · Open \texttt{ISA}s, \texttt{7} Liquid Substrates \& Global Fabrics} (\href{https://research.openie.dev/hardware-constellation/}{\texttt{/hardware-constellation/}} \& \href{https://research.openie.dev/papers/liquid-silicon/}{\texttt{/papers/liquid-silicon/}}) & \textbf{\texttt{11} compiled \texttt{CPU} \texttt{ISA}/endian/width targets} (\texttt{840d67d0...}), \textbf{\texttt{36}-fabric \texttt{lut-adapt\ v4.0} integer conformance}, \textbf{\texttt{7} bit-exact Liquid Silicon substrates} (\texttt{4} GPU/CPU vendors + \texttt{seL4} + \texttt{WASM} + \texttt{Verilog-2005} \texttt{RTL}), and \textbf{\texttt{14} accelerator families} & Day-0 bit-exact execution (\texttt{H\_proc\ =\ 0} on \texttt{R0}--\texttt{R6}, \texttt{R8}; \texttt{H\_res\ =\ 0} on \texttt{R7} physical samplers) with strict \texttt{measured\_j\ ⊥\ reported\_j\ ⊥\ unmetered} telemetry \\
+\end{longtable}
+}
+
+\subsubsection{4.2 Practical Hardware Diversity --- Sovereign Supply Chains, Aerospace, and Edge Longevity}\label{practical-hardware-diversity-sovereign-supply-chains-aerospace-and-edge-longevity}
+
+Decoupling software correctness and performance from \texttt{x86\_64}, \texttt{Arm}, and \texttt{CUDA} unlocks three immediate engineering capabilities:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Multi-vendor supply-chain resilience.} If wafer allocation, export licensing, or vendor pricing disrupts one \texttt{CPU} or \texttt{GPU} family, identical \texttt{WAIOS-SLS-ZC1} extents and \texttt{\#!{[}no\_std{]}} crates recompile in seconds onto \texttt{RISC-V\ RVA23}, \texttt{LoongArch64}, \texttt{OpenPOWER}, or \texttt{FPGA} soft-cores without re-validating model outputs or rewriting database indices (\texttt{BLAKE3} \texttt{840d67d0...} invariant).
+\item
+  \textbf{Heterogeneous \texttt{Byzantine} cross-\texttt{ISA} voting.} Safety-critical avionics (\texttt{LEON4} \texttt{SPARC\ V9\ BE}), automotive (\texttt{ARMv8}/\texttt{RISC-V}), and financial settlement (\texttt{s390x} \texttt{BE} + \texttt{x86\_64} \texttt{LE}) can run identical workloads simultaneously across \emph{completely independent silicon designs, foundries, word widths, and endiannesses}, using \texttt{0}-bit \texttt{BLAKE3} comparison to catch hardware Trojans, compiler miscompilations, or emulator bugs (exactly as demonstrated on \texttt{qemu-s390x\ 5.1.0}).
+\item
+  \textbf{Thirty-year binary \& state archival.} Because \texttt{WAIOS-SLS-ZC1} and \texttt{JSYN-v1} specify wire-exact little-endian layouts independent of host pointer size or \texttt{libm} version, operators archived today replay identically on future \texttt{64}-bit, \texttt{128}-bit, or spatial processors decades later.
+\end{enumerate}
+
+\subsubsection{\texorpdfstring{4.3 Dual Lowering Paths --- Portable \texttt{LLVM} Autovectorization and Zero-\texttt{LLVM} Sovereign Emission}{4.3 Dual Lowering Paths --- Portable LLVM Autovectorization and Zero-LLVM Sovereign Emission}}\label{dual-lowering-paths-portable-llvm-autovectorization-and-zero-llvm-sovereign-emission}
+
+Inside the Universal Computing Hourglass, lowering from the deterministic waist onto target \texttt{ISA}s supports two complementary compilation modes depending on threat model and hardware novelty:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{Canonical Form P = (S, E, δ, D, λ) ⊗ Exact Rings R0..R8}
+\NormalTok{  +{-}{-} Path A (Throughput \& Broad Tier{-}2 Reach):}
+\NormalTok{  |     \#![no\_std] \#![forbid(unsafe\_code)] Rust {-}{-}\textgreater{} rustc / LLVM}
+\NormalTok{  |     {-}{-}\textgreater{} 11 CPU ISAs (incl. 632 RVA23 RVV+Zbb ops, LoongArch LSX, s390x BE, SPARC V9 BE)}
+\NormalTok{  |     {-}{-}\textgreater{} 4{-}Vendor WGSL / SPIR{-}V 1.6 GPUs + Hexagon HVX + Vela Ethos{-}U55}
+\NormalTok{  |}
+\NormalTok{  \textasciigrave{}{-}{-} Path B (Zero{-}Compiler{-}Trust Sovereign Emission):}
+\NormalTok{        openIE{-}dev/rce Direct Machine{-}Code Backend (0 LLVM LoC)}
+\NormalTok{        {-}{-}\textgreater{} Native x86\_64, AArch64, Static Linux RV64IM ELF64 (20/20 byte{-}exact), and wasm32}
+\NormalTok{        {-}{-}\textgreater{} MLIR / CIRCT + openXC7 (Yosys + nextpnr{-}xilinx) License{-}Free FPGA Gateware}
+\end{Highlighting}
+\end{Shaded}
+
+Running Path A and Path B differentially against the same \texttt{256}-bit \texttt{BLAKE3} oracle provides mutual compiler checkability: Path A unlocks vector/matrix extensions across \texttt{11} \texttt{CPU} targets and \texttt{14} accelerator families immediately, while Path B (\texttt{0} \texttt{LLVM} lines of code in the trusted build path) verifies that no upstream \texttt{LLVM} backend pass silently alters program semantics on critical \texttt{x86\_64}, \texttt{AArch64}, \texttt{RV64IM}, \texttt{wasm32}, or \texttt{LUT6} \texttt{FPGA} deployments.
+
+\subsubsection{\texorpdfstring{4.4 Extending Cross-\texttt{ISA} Invariance to Seven Bit-Exact Substrates (\texttt{Verilog-2005} \texttt{PE}) and Disaggregated \texttt{Qwen3-8B} \texttt{KV} Teleportation}{4.4 Extending Cross-ISA Invariance to Seven Bit-Exact Substrates (Verilog-2005 PE) and Disaggregated Qwen3-8B KV Teleportation}}\label{extending-cross-isa-invariance-to-seven-bit-exact-substrates-verilog-2005-pe-and-disaggregated-qwen3-8b-kv-teleportation}
+
+In Phase 6 of the companion \href{https://research.openie.dev/papers/liquid-silicon/}{Liquid Silicon} study (\texttt{waios-liquid}), cross-architecture invariance extends past instruction-fetching \texttt{CPU}s, \texttt{GPU} shaders, bare-metal \texttt{seL4\ Microkit\ 2.1.0} protection domains, and \texttt{wasm32-wasip1} (\texttt{c8a89b2d3cca8f9a...}) onto a \textbf{seventh bit-exact substrate---synthesized gate-level \texttt{CMOS} logic}---and live cross-vendor LLM disaggregation (\texttt{Measured}):
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{7th Substrate (\texttt{Verilog-2005} \texttt{liquid\_silicon\_pe}):} Lowering solidified ternary matrices and \texttt{4}-stage exact Pythagorean Givens-butterfly rotations directly into a multiplier-free (\texttt{0} \texttt{DSP} / \texttt{0} \texttt{FP16}) \texttt{15,833\ B} pipelined \texttt{Verilog-2005} processing element (\texttt{5}-cycle latency, initiation interval \texttt{II\ =\ 1}, \texttt{RTL} \texttt{BLAKE3} \texttt{c7829ef8bbf164a8...}) achieves \textbf{\texttt{512\ /\ 512} cycle-accurate bit-exact lane parity} under \texttt{Icarus\ Verilog} (\texttt{32} vectors, \texttt{b46fa3c15ffebac5832d2f38...}) and synthesizes via \texttt{Yosys} into \textbf{\texttt{81,431} \texttt{CMOS} cells, \texttt{2,011} \texttt{DFF} flip-flops, and \texttt{84,622} wire bits} (\texttt{2,433\ µJ} \texttt{XNU\ AMU} \texttt{reported\_j}).
+\item
+  \textbf{Disaggregated Cross-Vendor \texttt{Qwen3-8B} Prefill \(\to\) Decode \texttt{KV} Teleportation:} Running \texttt{16}-token prefill over \texttt{4} solidified \texttt{Qwen3-8B-Q4\_K\_M.gguf} layers on \textbf{\texttt{Apple\ M3\ Ultra} (\texttt{ARM64} \texttt{macOS})}, teleporting \texttt{133,473\ B} (\texttt{WLIQKV01} integer \texttt{KV}-cache + solidified extents), and decoding \texttt{8} tokens remotely on \textbf{\texttt{AMD\ Zen\ 5} (\texttt{x86\_64} \texttt{Linux}: \texttt{169.2\ µs/tok}, \texttt{5,910\ tok/s}, \texttt{710.8\ mJ} \texttt{RAPL} \texttt{reported\_j})} or \textbf{\texttt{Qualcomm\ QCM6490} (\texttt{ARM64} \texttt{2.89\ W} Edge: \texttt{713.3\ µs/tok}, \texttt{1,402\ tok/s}, \texttt{22.4\ mJ} \texttt{qcom\_pmic} \texttt{measured\_j} = \texttt{31.74×} lower Decode joules)} produces the \textbf{identical \texttt{256}-bit \texttt{BLAKE3} \texttt{KV} and token digest} \texttt{3e59fcdab5a466a837ed1237dfeda3c015789e79f8b67f2bf6b1c8e3e876641b}---demonstrating that compute-heavy prompt prefill and low-wattage edge token decode can split freely across \texttt{x86\_64} and \texttt{ARM64} chipmakers without floating-point \texttt{KV} drift.
+\end{enumerate}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{5. Comparison Against Cross-Platform Compiler Stacks and Global Replication Paths}\label{comparison-against-cross-platform-compiler-stacks-and-global-replication-paths}
+
+\subsubsection{\texorpdfstring{5.1 Five-Axis Comparison Against \texttt{CUDA}, \texttt{SYCL}/\texttt{oneAPI}, \texttt{OpenCL}/\texttt{Vulkan}, and \texttt{TVM}/\texttt{IREE}}{5.1 Five-Axis Comparison Against CUDA, SYCL/oneAPI, OpenCL/Vulkan, and TVM/IREE}}\label{five-axis-comparison-against-cuda-sycloneapi-openclvulkan-and-tvmiree}
+
+Existing portability layers solve \emph{code execution} across multiple accelerators, yet leave cross-vendor bitwise determinism (\texttt{H\_proc\ =\ 0}), big-endian/\texttt{32}-bit CPU parity, and \texttt{\#!{[}no\_std{]}} bare-metal safety unsolved (\texttt{Literature\ /\ Reported} and \texttt{Measured}):
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Portability stack
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Supported \texttt{CPU} \& accelerator scope
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Cross-vendor bitwise output identity (\texttt{H\_proc\ =\ 0})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Big-endian (\texttt{MSB}) \& \texttt{32}-bit support
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Runtime \texttt{TCB} \& \texttt{\#!{[}no\_std{]}} bare-metal viability
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{\texttt{CUDA} + \texttt{cuDNN} / \texttt{TensorRT}} & Single-vendor (\texttt{NVIDIA} GPUs only) & Drifts across GPU generations (\texttt{Hopper} vs.~\texttt{Blackwell}) under workspace autotuning & None (\texttt{64b} \texttt{LSB} \texttt{x86\_64}/\texttt{ARM64} host only) & Multi-\texttt{GB} closed \texttt{C++} runtime + proprietary kernel driver \\
+\textbf{\texttt{SYCL} / Intel \texttt{oneAPI} / \texttt{HIP}} & \texttt{Intel}, \texttt{AMD}, and partial \texttt{NVIDIA} backends & Floating-point reductions vary by subgroup/wavefront size (\texttt{32} vs.~\texttt{64}) & \texttt{64b} \texttt{LSB} host focus & Large \texttt{LLVM}/\texttt{DPC++} \texttt{std} host runtime \\
+\textbf{\texttt{OpenCL} / Raw \texttt{Vulkan} (\texttt{FP16}/\texttt{FP32})} & Broad desktop \& mobile \texttt{GPU}/\texttt{DSP} reach & Unpinned \texttt{FP16}/\texttt{FP32} \texttt{FMA} \& workgroup atomics diverge by \texttt{1–10+\ ULP} & Little-endian buffer assumptions common & Requires host driver; safe only when restricted to exact integer \texttt{WGSL}/\texttt{SPIR-V} (\texttt{waiOS} path!) \\
+\textbf{\texttt{Apache\ TVM} / \texttt{MLIR-IREE}} {[}10{]} & Multi-backend tensor compiler (\texttt{CPU}, \texttt{GPU}, \texttt{Vulkan}, \texttt{Metal}, \texttt{MCU} \texttt{microTVM}) & Optimizes throughput (\texttt{autotvm}), permitting schedule-dependent float rounding & Primarily \texttt{LSB} \texttt{32b}/\texttt{64b}; big-endian \texttt{s390x}/\texttt{SPARC} rarely gated on \texttt{BLAKE3} & \texttt{IREE} C runtime is compact (\texttt{\textasciitilde{}50\ KB}), but lacks \texttt{0}-bit \texttt{11}-\texttt{ISA} Merkle receipts \& \texttt{Cinder} joules \\
+\textbf{\texttt{waiOS} + \texttt{JouleDB} + \texttt{RCE} Hourglass} & \textbf{\texttt{11} \texttt{CPU} \texttt{ISA}s (\texttt{32/64b}, \texttt{LSB/MSB}) + \texttt{14} fabric families (\texttt{4}-vendor \texttt{GPU}, \texttt{NPU}, \texttt{FPGA}, \texttt{PIM}, \texttt{QPU})} & \textbf{\texttt{0}-bit \texttt{BLAKE3} identity (\texttt{840d67d0...} \texttt{11/11} \texttt{CPU}; \texttt{75c803d6...} \texttt{4/4} \texttt{GPU})} & \textbf{\texttt{3\ /\ 3} Big-Endian (\texttt{s390x}, \texttt{POWER\ BE}, \texttt{SPARC\ V9}) + \texttt{2\ /\ 2} \texttt{32b} exact} & \textbf{\texttt{\#!{[}no\_std{]}} \texttt{\#!{[}forbid(unsafe\_code){]}}}; cold-boots in \texttt{seL4} \texttt{PD} \& \texttt{Cortex-M55} \\
+\end{longtable}
+}
+
+\subsubsection{5.2 Reproducible Physical-Silicon Replication Pathways Beyond Local Lab Hosts}\label{reproducible-physical-silicon-replication-pathways-beyond-local-lab-hosts}
+
+To enable external researchers to extend our \texttt{3} physical lab hosts (\texttt{Apple\ M3\ Ultra}, \texttt{AMD\ Zen\ 5}, \texttt{NVIDIA\ Jetson\ Thor}, plus \texttt{Qualcomm\ QCM6490} and \texttt{Alif\ DK-E7}) onto physical non-\texttt{x86}/non-\texttt{Arm} boards without capital expenditure barriers, Table 5.2 documents verified remote and open-hardware testbeds corresponding to the foreign \texttt{ELF} targets in Table 3.1:
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Alternative \texttt{ISA} / fabric family
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Accessible physical silicon testbed (\texttt{2025–2026})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Verification command \& expected \texttt{BLAKE3} seal
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{\texttt{RISC-V\ 64} (\texttt{RV64GC} / \texttt{RVA23})} & Scaleway \texttt{EM-RV1} bare-metal \texttt{RISC-V} (\texttt{fr-par-2}), \texttt{DeepComputing} Framework \texttt{DC-ROMA\ III}, \texttt{SpacemiT\ K1/K3} & \texttt{cargo\ run\ -\/-release\ -\/-example\ h32\_alt\_isa\_revolution\_gauntlet} \(\to\) \texttt{840d67d0...52d18956d} \\
+\textbf{\texttt{OpenPOWER\ v3.1} (\texttt{ppc64le} / \texttt{ppc64})} & Oregon State University Open Source Lab (\texttt{OSU\ OSL}) free \texttt{IBM\ POWER10} community VMs \& \texttt{Raptor\ Talos\ II} & Native \texttt{POWER10} \texttt{VSX}/\texttt{MMA} execution \(\to\) \texttt{840d67d0...52d18956d} \\
+\textbf{\texttt{IBM\ Z\ s390x} Big-Endian (\texttt{MSB})} & \texttt{IBM\ LinuxONE\ Community\ Cloud} (\texttt{z16} / \texttt{z17} \texttt{s390x} Linux instances) & Confirms \texttt{840d67d0...52d18956d} integer seal + native \texttt{z16} \texttt{0}-\texttt{ULP} \texttt{f32} (\texttt{NUM-F1}) \\
+\textbf{\texttt{LoongArch64} (\texttt{LA64} \texttt{LSX}/\texttt{LASX})} & Commodity \texttt{Loongson\ 3A6000} / \texttt{2K3000} Mini-ITX boards (\texttt{Debian}/\texttt{Arch} \texttt{loongarch64}) & Native \texttt{LSX} \texttt{128b} execution \(\to\) \texttt{840d67d0...52d18956d} \\
+\textbf{Spatial \texttt{Tensix} \& \texttt{UPMEM} \texttt{DRAM-PIM}} & Koyeb Serverless \texttt{Tenstorrent\ Wormhole\ n300s} (\texttt{TT-Metalium}) \& \texttt{UPMEM} Cloud \texttt{2,560}-DPU \texttt{DDR4} servers & On-tile \texttt{1.5\ MB} \texttt{SRAM} \texttt{Block64} \& in-\texttt{DRAM} \texttt{BinaryHV} \texttt{XOR+POPCNT} \\
+\textbf{Open \texttt{FPGA} Soft-Cores (\texttt{VexRiscv} + \texttt{CFU})} & \texttt{AMD\ Kria\ KV260} (\texttt{XCK26}) \& \texttt{Artix-7} (\texttt{openXC7} license-free toolchain) & Hardware \texttt{LUT6} + \texttt{1,248\ ×\ DSP48E2} (\texttt{R0} + \texttt{R3} bit-exact) \\
+\end{longtable}
+}
+
+\subsubsection{5.3 Five-Rule Engineering Checklist for Endian- and Word-Width-Invariant Systems}\label{five-rule-engineering-checklist-for-endian--and-word-width-invariant-systems}
+
+Distilling the eleven-architecture \texttt{waiOS-H32} bring-up into a reusable engineering discipline yields five concrete rules that eliminate Day-0 porting failures on unfamiliar \texttt{ISA}s:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Forbid raw struct pointer casts (\texttt{\#!{[}forbid(unsafe\_code){]}} + explicit \texttt{from\_le\_bytes} / \texttt{to\_le\_bytes}).} Every persistent or wire header (\texttt{WAIOS-SLS-ZC1}, \texttt{JSYN-v1}) decodes fixed-width words via canonical little-endian byte arrays, compiling to a zero-cost load on \texttt{LSB} targets and a single hardware byte-reverse instruction on \texttt{MSB} targets (\texttt{s390x}, \texttt{OpenPOWER\ BE}, \texttt{SPARC\ V9}).
+\item
+  \textbf{Never feed \texttt{usize} or \texttt{isize} directly into cryptographic hashes or binary frames.} Normalize all slice lengths and offsets to explicit \texttt{u64} (\texttt{(len\ as\ u64).to\_le\_bytes()}) so \texttt{32}-bit (\texttt{i686}, \texttt{ARMv7}, \texttt{RV32IMAC}, \texttt{UPMEM}) and \texttt{64}-bit targets emit identical Merkle digests.
+\item
+  \textbf{Keep inner reductions associative or explicitly tree-pinned.} Use exact integer rings (\texttt{R0}--\texttt{R6}, \texttt{Q24}, \texttt{4,352}-bit Kulisch) or vertically vectorized \texttt{Ring\ R8} (\texttt{{[}f32;\ 8{]}} pairwise trees) so variable hardware vector widths (\texttt{128b} \texttt{LSX}/\texttt{NEON} vs.~\texttt{512b} \texttt{AVX-512} vs.~\texttt{VLA} \texttt{RVV\ 1.0}) never permute rounding order.
+\item
+  \textbf{Express data-parallel loops over slice borrows rather than vendor intrinsics.} Safe fixed-chunk loops (\texttt{\&{[}u64;\ 157{]}}, \texttt{\&{[}u8;\ 64{]}}) allow \texttt{LLVM} to emit native \texttt{RVV\ 1.0} + \texttt{Zbb} (\texttt{632} ops) and \texttt{LoongArch\ LSX} instructions automatically without \texttt{\#cfg} assembly debt.
+\item
+  \textbf{Segregate functional \texttt{QEMU} conformance (\texttt{unmetered}) from physical rail telemetry (\texttt{measured\_j} / \texttt{reported\_j}).} Never extrapolate emulated instruction counts into synthetic power claims.
+\end{enumerate}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{6. Falsification Criteria and Open Engineering Boundaries}\label{falsification-criteria-and-open-engineering-boundaries}
+
+Every cross-\texttt{ISA} claim in this study is paired with an explicit refutation condition (\texttt{ISA-F1} to \texttt{ISA-F5}) and candid distinction between functional emulation and physical silicon metering:
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Falsifier ID
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Claim under test
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Concrete refutation condition
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Current empirical status \& open boundary
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{\texttt{ISA-F1}} · \emph{Physical Foreign-Silicon Parity vs.~\texttt{QEMU} Conformance} & Physical \texttt{RISC-V\ RVA23}, \texttt{LoongArch\ 3A6000}, \texttt{IBM\ POWER10}, \texttt{IBM\ Z\ z16}, and \texttt{LEON4\ SPARC\ V9} boards emit the exact \texttt{840d67d0...52d18956d} digest observed on \texttt{QEMU} ELF binaries & Executing the compiled \texttt{ELF} binary on native physical silicon for any of the \texttt{8} non-local \texttt{ISA} targets diverges by \texttt{\textgreater{}=\ 1} bit from \texttt{840d67d0...} & \texttt{3} physical hosts (\texttt{M3\ Ultra}, \texttt{Zen\ 5}, \texttt{Jetson\ Thor} + \texttt{QCM6490} \& \texttt{Alif\ DK-E7} in companion studies) verified on real silicon; bare-metal \texttt{Scaleway\ EM-RV1} (\texttt{RISC-V}), \texttt{OSU\ OpenPOWER} (\texttt{POWER10}), \texttt{IBM\ LinuxONE} (\texttt{s390x}), and \texttt{Loongson\ 3A6000} physical board runs are the active hardware-seeding queue \\
+\textbf{\texttt{ISA-F2}} · \emph{Strict \texttt{unmetered} Conformance Honesty} & Foreign-\texttt{ISA} \texttt{QEMU} runs never report fabricated or extrapolated joule numbers & Any ledger entry attributes \texttt{measured\_j} or \texttt{reported\_j} to a user-mode or system-mode \texttt{QEMU} target rather than \texttt{unmetered} (\texttt{board\_metered:\ false}) & Strictly enforced in \texttt{results/h32\_alt\_isa\_revolution\_proof.json} and Table 3.1: only physical hosts with \texttt{TI\ INA238}, \texttt{RAPL}, or \texttt{XNU\ AMU} sensors emit energy values \\
+\textbf{\texttt{ISA-F3}} · \emph{Autovectorization Performance vs.~Hand-Tuned Matrix Units} & Portable \texttt{\#!{[}forbid(unsafe\_code){]}} Rust autovectorizes cleanly to \texttt{RVV\ 1.0} (\texttt{632} ops) and \texttt{LSX} (\texttt{128b}), but outer-product matrix tiles (\texttt{AMX}, \texttt{SME2}, \texttt{POWER10\ MMA}) require explicit tile lowering & Assuming scalar/vector \texttt{LLVM} autovectorization automatically targets 2D matrix-register extensions (\texttt{Intel\ AMX} \texttt{TMUL}, \texttt{Arm\ SME2}, \texttt{POWER10\ MMA}) without compiler backend intrinsics or \texttt{MLIR} lowering & Candidly bounded: \texttt{LLVM} autovectorizes 1D \texttt{SIMD} (\texttt{AVX-512}, \texttt{NEON}, \texttt{RVV\ 1.0}, \texttt{LSX}, \texttt{VSX}), whereas 2D matrix tile registers require dedicated capability-gated \texttt{Ring\ R3} backend emitters \\
+\textbf{\texttt{ISA-F4}} · \emph{\texttt{16}-Bit \& Sub-\texttt{32}-Bit \texttt{MCU} Address Ceiling} & \texttt{waiOS} \texttt{\#!{[}no\_std{]}} core rings compile cleanly down to \texttt{32}-bit \texttt{ARMv7}, \texttt{i686}, \texttt{RV32IMAC}, and \texttt{Cortex-M55} & Deploying full \texttt{41,824\ B} \texttt{Block64} extents onto ultra-tiny \texttt{16}-bit \texttt{MSP430} (\texttt{2–8\ KB} \texttt{FRAM}) overflows address space without micro-tile streaming & \texttt{32}-bit and \texttt{64}-bit targets pass unmodified; \texttt{8}/\texttt{16}-bit \texttt{sub-16\ KB} \texttt{MCU}s require \texttt{R0} \texttt{BenesLUT6} micro-vaults (\texttt{\textless{}=\ 4\ KB}) \\
+\textbf{\texttt{ISA-F5}} · \emph{\texttt{LLVM} Backend Bug Surface on Niche Targets} & Cross-\texttt{ISA} \texttt{BLAKE3} comparison catches miscompilations in less-exercised \texttt{LLVM} backends (\texttt{sparc64}, \texttt{powerpc64} \texttt{BE}, \texttt{loongarch64}) & An \texttt{LLVM} instruction-selection bug on a Tier-2/Tier-3 backend silently alters control flow on untested inputs outside the gauntlet suite & Mitigated by pairing \texttt{11}-target differential execution with zero-\texttt{LLVM} sovereign compilation (\texttt{openIE-dev/rce} \texttt{4}-\texttt{ISA} direct emitter {[}11{]}) and \texttt{Charon}/\texttt{Aeneas} \texttt{Lean\ 4} functional extraction (\href{https://research.openie.dev/papers/rust-to-lean-six-kernel-extraction/}{\texttt{/papers/rust-to-lean-six-kernel-extraction/}}) \\
+\end{longtable}
+}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{References}\label{references}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  RISC-V International, \emph{RISC-V RVA23 Profile Specification (\texttt{RVA23U64} and \texttt{RVA23S64}, mandating \texttt{RVV\ 1.0} Vector and \texttt{Zbb}/\texttt{Zvbb} Bit-Manipulation Extensions)}, Ratified Standard, October 2024. https://riscv.org/specifications/ratified/
+\item
+  Y. Xu, Z. Yu, D. Tang, G. Chen, L. Chen, L. Gou, Y. Jin, Q. Li, X. Li, Z. Li, et al., ``Towards developing high performance RISC-V processors using agile methodology (\texttt{XiangShan} / \texttt{Kunminghu}),'' in \emph{55th IEEE/ACM International Symposium on Microarchitecture (MICRO)}, pp.~1178--1199, 2022, and \emph{Kunminghu-v3} open RTL releases, Beijing Institute of Open Source Chip, 2025--2026.
+\item
+  OpenPOWER Foundation and IBM Corporation, \emph{Power ISA Version 3.1C (\texttt{VSX} and Matrix-Multiply Assist \texttt{MMA} Architecture)}, 2024--2025. https://openpowerfoundation.org/specifications/isa/
+\item
+  Loongson Technology Corporation, \emph{LoongArch Reference Manual Volume 1: Basic Architecture (\texttt{LA64}, \texttt{LSX} 128-bit and \texttt{LASX} 256-bit Vector Extensions)}, and Rust \texttt{loongarch64-unknown-linux-gnu} Tier-2 platform documentation, 2023--2026.
+\item
+  Tenstorrent Inc., \emph{TT-Metalium Low-Level Programming Model and Tensix Tile Architecture (\texttt{Wormhole} and \texttt{Blackhole})}, open-source documentation, 2024--2026. https://github.com/tenstorrent/tt-metal
+\item
+  D. Abts, J. Ross, J. Sparling, M. Wong-VanHaren, M. Baker, T. Hawkins, A. Bell, J. Thompson, T. Kahsai, G. Kimmell, et al., ``Think fast: A tensor streaming processor (\texttt{TSP} / \texttt{Groq\ LPU}) for accelerating deep learning workloads,'' in \emph{47th ACM/IEEE Annual International Symposium on Computer Architecture (ISCA)}, pp.~145--158, 2020. doi:10.1109/ISCA45697.2020.00023
+\item
+  J. Gómez-Luna, I. El Hajj, I. Fernandez, C. Giannoula, G. F. Oliveira, and O. Mutlu, ``Benchmarking a new paradigm: Experimental analysis and characterization of a real processing-in-memory system (\texttt{UPMEM\ DRAM-PIM}),'' \emph{IEEE Access} 10, pp.~52565--52608, 2022. doi:10.1109/ACCESS.2022.3174101
+\item
+  C. Papon, ``VexRiscv and NaxRiscv: Open-source SpinalHDL RISC-V processors with Custom Function Unit (\texttt{CFU}) extensions,'' SpinalHDL open-source hardware repository, 2018--2026. https://github.com/SpinalHDL/VexRiscv
+\item
+  Open Interface Engineering, ``The Language Constellation: 12,117 Catalogued Languages and 270 Measured Tree-Sitter Grammars Across 131 Universal Constructs,'' \texttt{openIE-dev/rce} commit \texttt{258cbb11}, 2026. \href{https://research.openie.dev/constellation/}{/constellation/}
+\item
+  T. Chen, T. Moreau, Z. Jiang, L. Zheng, E. Yan, H. Shen, M. Cowan, L. Wang, Y. Hu, L. Ceze, C. Guestrin, and A. Krishnamurthy, ``TVM: An automated end-to-end optimizing compiler for deep learning,'' in \emph{13th USENIX Symposium on Operating Systems Design and Implementation (OSDI)}, pp.~578--594, 2018; The IREE Authors, \emph{MLIR-IREE Compiler and Runtime}, 2020--2026.
+\item
+  Open Interface Engineering, ``Pipelines for Computer Automation of Software Development and Maintenance (Sovereign Zero-LLVM 4-ISA Backend),'' 2026. \href{https://research.openie.dev/papers/software-automation-pipelines/}{/papers/software-automation-pipelines/}
+\end{enumerate}
+
+\end{document}

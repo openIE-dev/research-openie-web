@@ -1,0 +1,78 @@
+{
+  "schema": "openie.x_thread_bundle.v2",
+  "study_id": "residual-fabric-utilization",
+  "canonical_id": "blake3:tv:dcb86b81c9a22cdfa5cbac81f33aa113ab102a246ae7305b5856a78ec9fe101f",
+  "provenance_status": "Signed Provenance · Self-Checked",
+  "verification_url": "https://blog.openie.dev/verification/",
+  "glossary_url": "https://blog.openie.dev/glossary/",
+  "license": "CC0-1.0",
+  "post_count": 5,
+  "max_weighted_chars": 248,
+  "card_video_uri": "/media/tv/tiktok/residual-fabric-utilization-tiktok.mp4",
+  "fallback_video_uri": "/media/tv/films/residual-fabric-utilization-15s.mp4",
+  "medium_crosslink_uri": "https://blog.openie.dev/posts/residual-fabric-utilization/",
+  "canonical_blog_url": "https://blog.openie.dev/posts/residual-fabric-utilization/",
+  "canonical_paper_url": "https://research.openie.dev/papers/residual-fabric-utilization/",
+  "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments",
+  "public_repo_url": "https://github.com/openIE-dev/openie-research-experiments",
+  "zero_urls_in_post_1": true,
+  "posts": [
+    {
+      "position": 1,
+      "role": "hook_video_card",
+      "text": "After the Language-to-Machine Mapping Closes: Residual Fabric Utilization [T/E/M]\n\nNot building a bigger Tycho corpus table — seeking Kepler's ellipse across 270/270 measured grammars while mapping where G3/G4 actually earn their joules.",
+      "weighted_chars": 237,
+      "raw_chars": 237,
+      "urls": [],
+      "in_reply_to_position": null,
+      "media": {
+        "video_uri": "/media/tv/tiktok/residual-fabric-utilization-tiktok.mp4",
+        "fallback_video_uri": "/media/tv/films/residual-fabric-utilization-15s.mp4",
+        "poster_uri": "/media/tv/tiktok/residual-fabric-utilization-tiktok.jpg",
+        "vtt_uri": "/media/tv/tiktok/residual-fabric-utilization-tiktok.vtt",
+        "aspect_ratio": "9:16",
+        "resolution": "1080x1920",
+        "fps": 60
+      }
+    },
+    {
+      "position": 2,
+      "role": "evidence_1",
+      "text": "1/ Category error: \"AI coding\" names the autoregressive token-loop interface. Every programming language lowers into a known, bounded, low-entropy ISA (x86_64, ARM64, RISC-V, Wasm); re-deriving loops statistically on every edit pays perpetual rent.",
+      "weighted_chars": 248,
+      "raw_chars": 248,
+      "urls": [],
+      "in_reply_to_position": 1
+    },
+    {
+      "position": 3,
+      "role": "evidence_2",
+      "text": "2/ Once construct-to-ISA semantics close, 5 non-linguistic fabric axes remain open (R1-R5): 67x SRAM butterfly schedules (R1), 24 read-only seL4 gates (R2), 31.74x KV decode dataflow (R3), 40 ns PTP servo (R4), and new topologies (R5).",
+      "weighted_chars": 235,
+      "raw_chars": 235,
+      "urls": [],
+      "in_reply_to_position": 2
+    },
+    {
+      "position": 4,
+      "role": "evidence_3",
+      "text": "3/ 6-Gear division: G0-G2 stay leak-free (9.17 nJ G0 lookup); G3 FormJEPA steers search with 0 judge authority & 0/96 false admissions; RFU-F1..RFU-F5 test corpus invariance, 60-80% G0/G1 maintenance coverage & break-even M*.",
+      "weighted_chars": 225,
+      "raw_chars": 225,
+      "urls": [],
+      "in_reply_to_position": 3
+    },
+    {
+      "position": 5,
+      "role": "links_and_replication",
+      "text": "4/ Paper & signed [G0-G12] source sheet (does not claim the ellipse is found for all software · CC0-1.0):\nhttps://research.openie.dev/papers/residual-fabric-utilization/\nhttps://research.openie.dev/sourcesheets/residual-fabric-utilization/",
+      "weighted_chars": 239,
+      "raw_chars": 239,
+      "urls": [
+        "https://research.openie.dev/papers/residual-fabric-utilization/",
+        "https://research.openie.dev/sourcesheets/residual-fabric-utilization/"
+      ],
+      "in_reply_to_position": 4
+    }
+  ]
+}

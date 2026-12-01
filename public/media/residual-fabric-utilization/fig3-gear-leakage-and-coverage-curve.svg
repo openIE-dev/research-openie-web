@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="760" viewBox="0 0 1240 760" role="img" aria-labelledby="rfu3-t rfu3-d">
+  <title id="rfu3-t">Six-Gear Division of Labor, Routine Leakage Boundary, and Versioned Grammar-Coverage Ladder</title>
+  <desc id="rfu3-d">Dual-panel technical chart: Left panel shows Gears G0 through G5 (G0 9.17 nJ Thor INA3221 lookup, G1 317-365 uJ RCE-VC composition closing 73.5% of repairs, G2 ~309 us Lux/SMT local adapters, G3 0.357 J FormJEPA 23.99/24.0 effective rank search steer with 0 judge authority and E_esc=0/96 &amp; 0/200, G4 unseen-gap proposer, G5 generalized human direction) with L_leak boundary between G2 and G3. Right panel plots the versioned coverage artifact: 185 W1 Forms -&gt; 269 (@ 8efcd0b0) -&gt; 270/270 100% named-node grammars (@ 258cbb11) -&gt; 855/855 GitHub Linguist closure (@ b51b8df) -&gt; 12,117 catalogued languages with 11,262 explicitly labeled unmeasured.</desc>
+  <defs>
+    <linearGradient id="bg-rfu3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#040814"/>
+      <stop offset="55%" stop-color="#08172c"/>
+      <stop offset="100%" stop-color="#052224"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1240" height="760" rx="16" fill="url(#bg-rfu3)"/>
+
+  <!-- Header -->
+  <text x="32" y="42" fill="#f8fafc" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="18" font-weight="800">Six-Gear Cascade Division of Labor &amp; Versioned Grammar-Coverage Growth Artifact</text>
+  <text x="32" y="65" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11.5">Section 3 · Routine Leakage Instrumentation (L_leak &lt;= 5%), Zero-Judge G3 Steering (E_esc = 0), and Explicit Unmeasured Remainder</text>
+  <rect x="1018" y="22" width="190" height="32" rx="16" fill="#0d1729" stroke="#22d3ee" stroke-width="1.5"/>
+  <text x="1113" y="43" fill="#22d3ee" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">CASCADE &amp; DATA · FIG 3</text>
+
+  <!-- LEFT PANEL: 6-GEAR CASCADE -->
+  <rect x="28" y="88" width="586" height="644" rx="14" fill="#0d1729" stroke="#34d399" stroke-width="1.6"/>
+  <text x="48" y="118" fill="#6ee7b7" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800">A · Six-Gear Cascade &amp; Routine Leakage Boundary</text>
+  <text x="48" y="138" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">G0–G2 deterministic economic engine · G3–G5 residual proposers</text>
+
+  <!-- G0 -->
+  <rect x="48" y="154" width="546" height="72" rx="9" fill="#062c30" stroke="#34d399" stroke-width="1.6"/>
+  <text x="64" y="179" fill="#6ee7b7" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="800">G0 · Canonical De Bruijn Hash Lookup (DNULLMM1 / SLS)</text>
+  <text x="64" y="200" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">9.17 nJ net dynamic measured_j (Thor INA3221) · 2.92 ns bind</text>
+  <text x="64" y="217" fill="#22d3ee" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2">0 / 500 alpha-rename collisions · 38.9Mx lower dynamic J than G3</text>
+
+  <!-- G1 -->
+  <rect x="48" y="236" width="546" height="68" rx="9" fill="#092532" stroke="#22d3ee" stroke-width="1.4"/>
+  <text x="64" y="260" fill="#22d3ee" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="800">G1 · Sub-Form Composition &amp; OFPN Workspace Split</text>
+  <text x="64" y="280" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">317–365 µJ reported_j · Closes 111 / 151 (73.5%) repairs at 0 LLM calls</text>
+  <text x="64" y="296" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2">12 / 12 false-positive Git diff3 merge conflicts eliminated</text>
+
+  <!-- G2 -->
+  <rect x="48" y="314" width="546" height="68" rx="9" fill="#0b1f33" stroke="#38bdf8" stroke-width="1.3"/>
+  <text x="64" y="338" fill="#38bdf8" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="800">G2 · Local Symbolic Adapters (e-graph / Z3 / Lux Gate)</text>
+  <text x="64" y="358" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">0.8–15 mJ CPU reported_j · ~309 µs/screen W3C DTCG + WCAG 2.2 check</text>
+  <text x="64" y="374" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2">94.3% deterministic UI auto-fix · 0 neural tokens</text>
+
+  <!-- LEAKAGE DIVIDER -->
+  <line x1="44" y1="398" x2="598" y2="398" stroke="#f43f5e" stroke-width="2" stroke-dasharray="7,5"/>
+  <rect x="116" y="386" width="410" height="24" rx="12" fill="#2a121d" stroke="#f43f5e" stroke-width="1.3"/>
+  <text x="321" y="402" fill="#fda4af" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6" font-weight="700" text-anchor="middle">LEAKAGE GUARD: Routine Escape L_leak &lt;= 5% (RFU-F4)</text>
+
+  <!-- G3 -->
+  <rect x="48" y="418" width="546" height="74" rx="9" fill="#161f33" stroke="#fbbf24" stroke-width="1.4"/>
+  <text x="64" y="442" fill="#fde68a" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="800">G3 · FormJEPA / HierFormJepa Latent Search Steer</text>
+  <text x="64" y="462" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">0.357 J measured_j (Thor INA3221) · 23.99 / 24.0 effective rank</text>
+  <text x="64" y="481" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.4">SEARCH STEER ONLY (0 judge authority) · E_esc = 0/96 &amp; 0/200 mutants</text>
+
+  <!-- G4 -->
+  <rect x="48" y="502" width="546" height="68" rx="9" fill="#161f33" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="64" y="526" fill="#fbbf24" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="700">G4 · Residual Unseen-Gap Proposer (CFG-Masked)</text>
+  <text x="64" y="546" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">Fires iff sig ∉ G0 ∧ local search FAILED · Logs reason + crystallization</text>
+  <text x="64" y="562" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2">Paid at most ONCE per signature -&gt; accepted Form drops permanently to G0</text>
+
+  <!-- G5 -->
+  <rect x="48" y="580" width="546" height="68" rx="9" fill="#161f33" stroke="#a78bfa" stroke-width="1.2"/>
+  <text x="64" y="604" fill="#c4b5fd" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="700">G5 · Human Architectural Direction (Generalized)</text>
+  <text x="64" y="624" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">Records human time + workstation reported_j on novel specifications</text>
+  <text x="64" y="640" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.2">Generalizes resolution into reusable G1/G2 handler so shape never repeats</text>
+
+  <!-- Crystallization Return Footer -->
+  <rect x="48" y="660" width="546" height="54" rx="8" fill="#062c30" stroke="#34d399" stroke-width="1.3"/>
+  <text x="321" y="683" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" font-weight="700" text-anchor="middle">ONE-CLICK CRYSTALLIZATION: Verified G3/G4/G5 -&gt; Permanent 9.17 nJ G0</text>
+  <text x="321" y="703" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.4" text-anchor="middle">Reversible Prolly-Merkle receipt · Spec ⊥ Impl blocks 100% vacuous specs</text>
+
+  <!-- RIGHT PANEL: VERSIONED GRAMMAR COVERAGE LADDER -->
+  <rect x="636" y="88" width="576" height="644" rx="14" fill="#0d1729" stroke="#22d3ee" stroke-width="1.6"/>
+  <text x="656" y="118" fill="#22d3ee" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800">B · Versioned Grammar-Coverage Artifact</text>
+  <text x="656" y="138" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">Measured universality path with zero invented metrics on unmeasured tail</text>
+
+  <!-- Step 1: 185 -->
+  <rect x="658" y="162" width="532" height="84" rx="9" fill="#161f33" stroke="#475569" stroke-width="1.2"/>
+  <rect x="658" y="162" width="68" height="84" rx="9" fill="#0e7490"/>
+  <text x="692" y="209" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="15" font-weight="800" text-anchor="middle">185</text>
+  <text x="742" y="187" fill="#f8fafc" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.8" font-weight="700">Stage 1 · Hand-Written W1 Canonical Forms</text>
+  <text x="742" y="208" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6">+ 60 C/Rust/Python kernels · 500 semantic mutants (E5-Scale)</text>
+  <text x="742" y="228" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.4">0 / 500 De Bruijn collisions · 167.8x–448.5x rebuild J saved</text>
+
+  <!-- Step 2: 269 -->
+  <rect x="658" y="260" width="532" height="84" rx="9" fill="#161f33" stroke="#475569" stroke-width="1.2"/>
+  <rect x="658" y="260" width="98" height="84" rx="9" fill="#0891b2"/>
+  <text x="707" y="307" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="15" font-weight="800" text-anchor="middle">269</text>
+  <text x="772" y="285" fill="#f8fafc" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.8" font-weight="700">Stage 2 · Initial Tree-Sitter Lift (@ 8efcd0b0)</text>
+  <text x="772" y="306" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6">269 real parser grammars mapped onto 131 universal constructs</text>
+  <text x="772" y="326" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.4">1 grammar pending full named-node audit</text>
+
+  <!-- Step 3: 270/270 -->
+  <rect x="658" y="358" width="532" height="92" rx="9" fill="#0b192c" stroke="#22d3ee" stroke-width="1.5"/>
+  <rect x="658" y="358" width="122" height="92" rx="9" fill="#06b6d4"/>
+  <text x="719" y="401" fill="#041019" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="14.5" font-weight="800" text-anchor="middle">270/270</text>
+  <text x="719" y="421" fill="#041019" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" font-weight="700" text-anchor="middle">100.0%</text>
+  <text x="796" y="384" fill="#22d3ee" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.8" font-weight="800">Stage 3 · Full Named-Node Closure (@ 258cbb11)</text>
+  <text x="796" y="405" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6">100.0% named-node coverage + Mercury HLDS (6/6)</text>
+  <text x="796" y="425" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.4">24/24 Rosetta Code polyglot holdout · 1.75x–4.15x sugar cut</text>
+
+  <!-- Step 4: 855/855 -->
+  <rect x="658" y="464" width="532" height="96" rx="9" fill="#062c30" stroke="#34d399" stroke-width="1.6"/>
+  <rect x="658" y="464" width="154" height="96" rx="9" fill="#10b981"/>
+  <text x="735" y="509" fill="#041019" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="14.5" font-weight="800" text-anchor="middle">855/855</text>
+  <text x="735" y="529" fill="#041019" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" font-weight="700" text-anchor="middle">Linguist</text>
+  <text x="828" y="490" fill="#6ee7b7" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="12.8" font-weight="800">Stage 4 · GitHub Linguist Closure (@ b51b8df)</text>
+  <text x="828" y="511" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.6">100% active industry languages -&gt; 64 N64 generators</text>
+  <text x="828" y="531" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.4">u64 = 0xffffffffffffffff active · 384 -&gt; 64 (6.0x collapse)</text>
+
+  <!-- Step 5: 12,117 Catalog + 11,262 Unmeasured Boundary -->
+  <rect x="658" y="574" width="532" height="140" rx="9" fill="#1e1b2e" stroke="#fbbf24" stroke-width="1.5"/>
+  <text x="678" y="601" fill="#fde68a" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="800">Stage 5 · Full Constellation Catalog (/constellation/data.json)</text>
+  <!-- Segmented bar -->
+  <rect x="678" y="615" width="492" height="24" rx="6" fill="#334155"/>
+  <rect x="678" y="615" width="68" height="24" rx="6" fill="#34d399"/>
+  <text x="924" y="631" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" font-weight="700" text-anchor="middle">855 Linguist Closed (270 Grammar-Measured)  |  11,262 Explicitly Unmeasured</text>
+  <text x="678" y="661" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">• Total catalogued languages: 12,117 across 70+ years of computing</text>
+  <text x="678" y="681" fill="#fda4af" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">• Honesty Contract: 11,262 archival/DSL entries marked `unmeasured`</text>
+  <text x="678" y="701" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.4">• Zero extrapolated accuracy or synthetic joules invented for unparsed dialects</text>
+</svg>

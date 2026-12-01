@@ -25,6 +25,18 @@ States: abstract = title and abstract only (complete: false); full = whole text 
 | ai-reads-human | full | full | full | full | full | full | full | full |
 | spellcheck | full | full | full | full | full | full | full | full |
 | communication-avalanche | full | full | full | full | full | full | full | full |
+| rce-form-jepa | full | full | full | full | full | full | full | full |
+| software-automation-pipelines | full | full | full | full | full | full | full | full |
+| universal-coding-basis | full | full | full | full | full | full | full | full |
+| residual-fabric-utilization | full | full | full | full | full | full | full | full |
+| liquid-silicon | full | full | full | full | full | full | full | full |
+| post-posix-single-level-store | full | full | full | full | full | full | full | full |
+| numeric-regime-reconciliation | full | full | full | full | full | full | full | full |
+| sel4-heterogeneous-hil-consensus | full | full | full | full | full | full | full | full |
+| isa-agnostic-computing | full | full | full | full | full | full | full | full |
+| rust-to-lean-six-kernel-extraction | full | full | full | full | full | full | full | full |
+| mei | full | full | full | full | full | full | full | full |
+| jouleos | full | full | full | full | full | full | full | full |
 
 ## Deploy rule
 

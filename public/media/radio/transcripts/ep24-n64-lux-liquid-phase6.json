@@ -1,0 +1,412 @@
+{
+  "id": "ep24-n64-lux-liquid-phase6",
+  "number": 24,
+  "title": "Ep 24 · Seeking Kepler's Ellipse: N64 Basis, Sub-Millisecond Lux Gate, R1–R5 Fabric Utilization, Gate-Level Liquid Silicon & 40 ns H63 PTP",
+  "subtitle": "Cecily, Marcus, Devon, and Claire connect Kepler vs. Tycho & the 'AI coding' category error (Study #40) with the 64-element N64 nucleus + ~309 µs/screen Lux UI gate (Study #39), Phase-6 CMOS Liquid Silicon + 31.74x KV teleportation, and Horizon H63's 3.70 MiB seL4 + 40 ns IEEE 1588 PTP servo",
+  "summary": "Cecily, Marcus, Devon, and Claire synthesize Wave-10 OpenIE Studies #39 (/papers/universal-coding-basis/) and #40 (/papers/residual-fabric-utilization/) alongside Phase-6 Liquid Silicon (/papers/liquid-silicon/) and Horizon H63 (/papers/sel4-heterogeneous-hil-consensus/): why scaling corpus observation tables (Tycho) differs methodologically from seeking canonical functional forms (Kepler's ellipse), why 'AI coding' commits a category error by naming the goal after the autoregressive token-loop interface when x86_64, ARM64, RISC-V, and Wasm are bounded low-entropy instruction sets, how the 8x8 = 64-element N64 Minimum Basis Nucleus (ucb-form v0.9.0, 24 molecules, 240/240 48-language omni runs, 512/512 Spec ⊥ Impl mutant kills, 12/12 0-token SWE-sweep CoW repairs, 9.17 nJ Thor INA3221 G0 lookup) and the 5-crate pure-Rust Lux design gate (~309 us/screen across DTCG, Figma, Penpot, DESIGN.md & A2UI 1.0, 0/50 false blocks, 50/50 defective screens caught, 94.3% auto-fix) close routine code and UI verification, and where G3/G4 genuinely earn their joules across the five open R1–R5 Residual Fabric Utilization axes—demonstrated live in Phase-6 Liquid Silicon (81,431 Yosys CMOS cells, 512/512 Icarus lanes, M3 Ultra -> QCM6490 Qwen3-8B KV teleportation at 31.74x lower Decode joules, Titans plasticity, 18 signed receipts) and Horizon H63 (39-PD 3.70 MiB GC-minimized seL4, QCM6490 QnnContext .bin 2.47–2.69x faster, Alif E7 40 ns bidirectional IEEE 1588-2008 PTP servo, Slot O exact Q12/Q24 closure, and 107/148 Lean theorems)—guarded by registered break-even falsifiers RFU-F1..RFU-F5.",
+  "topic_tags": [
+    "kepler-vs-tycho-ellipse",
+    "ai-coding-category-error",
+    "universal-coding-basis-n64",
+    "lux-deterministic-design-gate",
+    "residual-fabric-utilization-r1-r5",
+    "liquid-silicon-phase6-cmos-kv",
+    "horizon-h63-bidirectional-ptp-servo"
+  ],
+  "panel": [
+    "Cecily",
+    "Marcus",
+    "Claire",
+    "Devon"
+  ],
+  "panel_profiles": [
+    {
+      "name": "Cecily",
+      "group": "host",
+      "title": "Lead Science Host · African American English",
+      "voice_id": "NQMJRVvPew6HsaebYnZj",
+      "fallback_voice": "en-US-EmmaMultilingualNeural",
+      "color": "#14B8A6",
+      "pan": [
+        0.98,
+        0.98
+      ]
+    },
+    {
+      "name": "Marcus",
+      "group": "skeptic",
+      "title": "Empirical Foil · African American English",
+      "voice_id": "VlUmeC1Uzj3NnwiVR9K9",
+      "fallback_voice": "en-US-ChristopherNeural",
+      "color": "#F59E0B",
+      "pan": [
+        1.04,
+        0.9
+      ]
+    },
+    {
+      "name": "Claire",
+      "group": "specialist",
+      "title": "Formal Verification & Silicon Architect · British English",
+      "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+      "fallback_voice": "en-GB-SoniaNeural",
+      "color": "#60A5FA",
+      "pan": [
+        0.9,
+        1.04
+      ]
+    },
+    {
+      "name": "Devon",
+      "group": "specialist",
+      "title": "Systems & Compiler Architect · African American English",
+      "voice_id": "CMUEYyUNA4TrldQy4HLM",
+      "fallback_voice": "en-US-GuyNeural",
+      "color": "#6366F1",
+      "pan": [
+        0.9,
+        1.04
+      ]
+    }
+  ],
+  "tts_engines": [
+    "edge-tts:en-GB-SoniaNeural",
+    "edge-tts:en-US-ChristopherNeural",
+    "edge-tts:en-US-EmmaMultilingualNeural",
+    "edge-tts:en-US-GuyNeural"
+  ],
+  "published_utc": "2026-12-01T21:45:00Z",
+  "duration_sec": 522.6,
+  "duration_human": "8:43",
+  "byte_length": 8579966,
+  "audio_url": "/media/radio/ep24-n64-lux-liquid-phase6.m4a",
+  "captions_url": "/media/radio/captions/ep24-n64-lux-liquid-phase6.vtt",
+  "transcript_url": "/media/radio/transcripts/ep24-n64-lux-liquid-phase6.json",
+  "turn_count": 16,
+  "card_count": 8,
+  "ai_disclosure": "AI Persona Disclosure: All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists (Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices (with multicultural neural fallback) and grounded strictly in verified Open Interface Engineering artifacts, deterministic pilot receipts, and live open-access literature feeds.",
+  "canonical_id": "art:radio:ep24-n64-lux-liquid-phase6:6c9cb181152823e6",
+  "wai_envelope_url": "/media/radio/wai/ep24-n64-lux-liquid-phase6.wai",
+  "wai_content_blake3": "d95541cac6dee76a5a2b7a804b1a80e591aa5ff622d272bfeae45710f5796ed0",
+  "wai_sha256": "afcf38d50017a96bbd63278bb3642fbb4217783a20e6a0b64e64abdde3e5e3bf",
+  "wai_byte_length": 8135,
+  "personas": {
+    "Cecily": {
+      "name": "Cecily",
+      "group": "host",
+      "title": "Lead Science Host · African American English",
+      "voice_id": "NQMJRVvPew6HsaebYnZj",
+      "fallback_voice": "en-US-EmmaMultilingualNeural",
+      "color": "#14B8A6",
+      "pan": [
+        0.98,
+        0.98
+      ]
+    },
+    "Marcus": {
+      "name": "Marcus",
+      "group": "skeptic",
+      "title": "Empirical Foil · African American English",
+      "voice_id": "VlUmeC1Uzj3NnwiVR9K9",
+      "fallback_voice": "en-US-ChristopherNeural",
+      "color": "#F59E0B",
+      "pan": [
+        1.04,
+        0.9
+      ]
+    },
+    "Claire": {
+      "name": "Claire",
+      "group": "specialist",
+      "title": "Formal Verification & Silicon Architect · British English",
+      "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+      "fallback_voice": "en-GB-SoniaNeural",
+      "color": "#60A5FA",
+      "pan": [
+        0.9,
+        1.04
+      ]
+    },
+    "Devon": {
+      "name": "Devon",
+      "group": "specialist",
+      "title": "Systems & Compiler Architect · African American English",
+      "voice_id": "CMUEYyUNA4TrldQy4HLM",
+      "fallback_voice": "en-US-GuyNeural",
+      "color": "#6366F1",
+      "pan": [
+        0.9,
+        1.04
+      ]
+    }
+  },
+  "turns": [
+    {
+      "turn_index": 0,
+      "speaker": "Cecily",
+      "role": "Lead Science Host · African American English",
+      "group": "host",
+      "color": "#14B8A6",
+      "start_sec": 1.83,
+      "end_sec": 32.88,
+      "text": "Welcome back to OpenIE Research Radio! Today for Episode twenty-four, Marcus, Devon, and Claire join me to connect four interlocking milestones in Wave ten: Study forty's Kepler-versus-Tycho blueprint and Residual Fabric Utilization map, Study thirty-nine's sixty-four-element N64 Minimum Basis Nucleus and three-hundred-nine-microsecond Lux UI gate, Phase-six gate-level Liquid Silicon with cross-vendor KV teleportation, and Horizon H63's forty-nanosecond hardware clock servo!"
+    },
+    {
+      "turn_index": 1,
+      "speaker": "Marcus",
+      "role": "Empirical Foil · African American English",
+      "group": "skeptic",
+      "color": "#F59E0B",
+      "start_sec": 33.07,
+      "end_sec": 49.322,
+      "text": "Start right on that methodological fault line in Study forty, Cecily! Dominant labs keep betting that a bigger model and a bigger code corpus will eventually solve software automation. Why do we say we are not building a bigger Tycho table—we are looking for the ellipse?"
+    },
+    {
+      "turn_index": 2,
+      "speaker": "Claire",
+      "role": "Formal Verification & Silicon Architect · British English",
+      "group": "specialist",
+      "color": "#60A5FA",
+      "start_sec": 49.592,
+      "end_sec": 102.561,
+      "text": "Because Tycho Brahe and Johannes Kepler represent two fundamentally different scientific methods, Marcus! Tycho built ever-denser tables of planetary observations with sharper instruments, yet remained inside heuristic table interpolation. Kepler found one compact functional relationship—the ellipse—after which extra data points only refine parameters rather than re-teaching the curve! A larger language model is Tycho with sharper instruments: every token interpolates inside its training distribution. And crucially, Study forty exposes a category error: the industry named 'AI coding' after the autoregressive token-loop interface, forgetting that every programming language is just a contingent historical door into a fully known, bounded, low-entropy instruction-set machine—x86-sixty-four, ARM64, RISC-V, and WebAssembly!"
+    },
+    {
+      "turn_index": 3,
+      "speaker": "Devon",
+      "role": "Systems & Compiler Architect · African American English",
+      "group": "specialist",
+      "color": "#6366F1",
+      "start_sec": 102.831,
+      "end_sec": 144.127,
+      "text": "Exactly! Re-deriving what a for-loop or capability check means from statistical co-occurrence on every single edit is a category error once the destination machine is human-engineered and enumerated! That is what Study thirty-nine's N64 Minimum Basis Nucleus builds in ucb-form version zero point nine: eight orthogonal eight-element strata—V zero through V seven, C zero through C seven, S, R, T, E, M, and G zero through G seven—packed into one unsigned sixty-four-bit bitmask plus a ten-thousand-two-hundred-forty-bit Amorphic hologram, spanned sixty-four out of sixty-four by twenty-four canonical software molecules across forty-eight languages with two hundred forty out of two hundred forty bit-exact omni runs!"
+    },
+    {
+      "turn_index": 4,
+      "speaker": "Marcus",
+      "role": "Empirical Foil · African American English",
+      "group": "skeptic",
+      "color": "#F59E0B",
+      "start_sec": 144.317,
+      "end_sec": 155.482,
+      "text": "And you tested N64 against self-confirming tests AND unprompted multi-file bugs! Walk me through the Spec-independent-from-Impl crucible and SWE-sweep numbers."
+    },
+    {
+      "turn_index": 5,
+      "speaker": "Claire",
+      "role": "Formal Verification & Silicon Architect · British English",
+      "group": "specialist",
+      "color": "#60A5FA",
+      "start_sec": 155.752,
+      "end_sec": 196.092,
+      "text": "Our EARS specification compiler is context-isolated from the implementation syntax tree, yet kills five hundred twelve out of five hundred twelve semantic mutants—one hundred point zero percent! Across twenty multi-file workspaces with zero bug hints, SWE-sweep hits one hundred percent precision and recall and applies twelve out of twelve copy-on-write repairs at zero model tokens versus roughly four point seven percent for raw token baselines—while an indexed G zero lookup on Jetson Thor's TI INA3221 rail draws just nine point one seven nanojoules net versus zero point three five seven joules for a cold RepoFormJepa pass!"
+    },
+    {
+      "turn_index": 6,
+      "speaker": "Cecily",
+      "role": "Lead Science Host · African American English",
+      "group": "host",
+      "color": "#14B8A6",
+      "start_sec": 196.362,
+      "end_sec": 205.787,
+      "text": "And Study thirty-nine closes the exact same loop on the visual interface side with Lux! Devon, how fast does lux-gate check AI-generated screens?"
+    },
+    {
+      "turn_index": 7,
+      "speaker": "Devon",
+      "role": "Systems & Compiler Architect · African American English",
+      "group": "specialist",
+      "color": "#6366F1",
+      "start_sec": 206.057,
+      "end_sec": 234.272,
+      "text": "Roughly three hundred nine microseconds per screen with zero model calls! Five pure-Rust crates passing all one hundred eighty-five tests check UI output from Claude Design, Stitch, v0, Cursor, and Figma Make against W3C DTCG tokens, Figma, Penpot, DESIGN dot M D, and Google A2UI one point zero—recording zero out of fifty false blocks on clean screens, catching fifty out of fifty defective screens, and deterministically auto-fixing ninety-four point three percent of violations!"
+    },
+    {
+      "turn_index": 8,
+      "speaker": "Marcus",
+      "role": "Empirical Foil · African American English",
+      "group": "skeptic",
+      "color": "#F59E0B",
+      "start_sec": 234.462,
+      "end_sec": 250.008,
+      "text": "Now hold us to strict scientific candor! Does Study forty claim we have already found the ellipse for all of software? And if language-to-machine lowering closes, where do G3 FormJEPA and G4 frontier search actually earn their energy cost?"
+    },
+    {
+      "turn_index": 9,
+      "speaker": "Claire",
+      "role": "Formal Verification & Silicon Architect · British English",
+      "group": "specialist",
+      "color": "#60A5FA",
+      "start_sec": 250.278,
+      "end_sec": 307.559,
+      "text": "No—Study forty states explicitly that we do NOT claim the ellipse is already found for all software, and refuses to invent metrics on the eleven thousand two hundred sixty-two unmeasured languages beyond our two hundred seventy measured grammars and eight hundred fifty-five GitHub Linguist closure! Once construct-to-ISA semantics close, five non-linguistic Residual Fabric Utilization axes—R1 through R5—remain genuinely open: R1 parallel and systolic scheduling, R2 shared-memory concurrency and capability hazard freedom, R3 cache-coherence and memory-hierarchy dataflow, R4 clock and time-domain synchronization, and R5 unenumerated algorithm topologies! In our six-gear cascade, G0 through G2 stay boring and leak-free, while G3 FormJEPA acts strictly as a search steer—never a judge, with zero out of ninety-six false admissions—proposing novel fabric arrangements that deterministic gates verify and crystallize permanently into G0!"
+    },
+    {
+      "turn_index": 10,
+      "speaker": "Cecily",
+      "role": "Lead Science Host · African American English",
+      "group": "host",
+      "color": "#14B8A6",
+      "start_sec": 307.829,
+      "end_sec": 320.548,
+      "text": "And look how Phase-six Liquid Silicon and Horizon H63 deliver live physical hardware receipts right on axes R1, R2, R3, and R4! Devon, take Phase-six Liquid Silicon first!"
+    },
+    {
+      "turn_index": 11,
+      "speaker": "Devon",
+      "role": "Systems & Compiler Architect · African American English",
+      "group": "specialist",
+      "color": "#6366F1",
+      "start_sec": 320.818,
+      "end_sec": 382.854,
+      "text": "Phase six expands Liquid Silicon to seven bit-exact substrates backed by eighteen Ed25519-signed receipt bundles and ten Liquid Silicon theorems! On R1 hardware synthesis, our multiplier-free Verilog-2005 liquid-silicon-P E—five-cycle latency, initiation interval one—matches all five hundred twelve lanes cycle-accurately in Icarus Verilog to digest b46fa3c1 and synthesizes via Yosys into eighty-one thousand four hundred thirty-one CMOS cells and two thousand eleven flip-flops! And on R3 memory-hierarchy dataflow, Apple M3 Ultra prefills Qwen3-8B and teleports a one hundred thirty-three thousand four hundred seventy-three byte WLIQKV01 integer KV capsule to AMD Zen five at five thousand nine hundred ten tokens per second, and to mobile Qualcomm QCM6490 at one thousand four hundred two tokens per second—cutting decode joules thirty-one point seven four times at twenty-two point four millijoules on the Qualcomm PMIC counter with bit-exact BLAKE3 3e59fcda, alongside online Titans integer LoRA plasticity!"
+    },
+    {
+      "turn_index": 12,
+      "speaker": "Claire",
+      "role": "Formal Verification & Silicon Architect · British English",
+      "group": "specialist",
+      "color": "#60A5FA",
+      "start_sec": 383.124,
+      "end_sec": 456.968,
+      "text": "And Horizon H63 at commit 10060fb nails R2 capability hazard freedom and R4 nanosecond clock synchronization! Dead-symbol garbage collection shrank our thirty-nine-PD, three-VM seL4 Microkit image four point two five times to three point seven zero megabytes across one thousand two hundred ten CapDL objects and twenty-four passive MCS gates with rwMapCount equal to zero! On QCM6490, zero-compile offline QnnContext binary caching runs two point four seven to two point six nine times faster in four hundred sixty-six to five hundred six microseconds. And on live Alif Ensemble E7 silicon running quad-epoch AES-128 XIP across twenty-six dual-Ethos-U55 Vela operators, bidirectional Synopsys DWMAC IEEE 1588 TX-plus-RX servoing cuts clock offset six hundred twenty-four times from minus twenty-four thousand nine hundred sixty nanoseconds down to forty nanoseconds, while Slot O closes exact Q12 and Q24 distance to zero across six hundred ninety-six of six hundred ninety-six rounds and one hundred forty-eight Lean four point three six theorems!"
+    },
+    {
+      "turn_index": 13,
+      "speaker": "Marcus",
+      "role": "Empirical Foil · African American English",
+      "group": "skeptic",
+      "color": "#F59E0B",
+      "start_sec": 457.158,
+      "end_sec": 469.279,
+      "text": "Tie it back to the commercial reality check before we close, Devon: frontier tokens are heavily subsidized right now, so when does building and maintaining a canonical substrate actually win on total cost of ownership?"
+    },
+    {
+      "turn_index": 14,
+      "speaker": "Devon",
+      "role": "Systems & Compiler Architect · African American English",
+      "group": "specialist",
+      "color": "#6366F1",
+      "start_sec": 469.549,
+      "end_sec": 497.776,
+      "text": "Software maintenance is sixty to eighty percent of lifecycle cost! Token loops make the second through the hundredth edit start from scratch, paying perpetual rent. Under falsifiers RFU-F1 through RFU-F5, once one-time structuring resolves sixty to eighty percent of real-repository maintenance tasks at G0 and G1—turning solved modules into nine-nanojoule lookups—workloads cross break-even horizon M-star with full hardware-agnostic sovereignty across air-gapped, browser, and edge robots!"
+    },
+    {
+      "turn_index": 15,
+      "speaker": "Cecily",
+      "role": "Lead Science Host · African American English",
+      "group": "host",
+      "color": "#14B8A6",
+      "start_sec": 498.046,
+      "end_sec": 520.693,
+      "text": "Forty research studies, two hundred plain-language films, forty Ed25519-signed G0-to-G12 source sheets, and twenty-four WAI1 Research Radio broadcasts! Explore Studies thirty-nine and forty at research.openie.dev, audit every claim on /sourcesheets/, and download this episode's WAI1 container right from the Studio Deck!"
+    }
+  ],
+  "cards": [
+    {
+      "id": "ep24-n64-lux-liquid-phase6-card-00-0",
+      "at_sec": 4.03,
+      "end_sec": 32.88,
+      "turn_index": 0,
+      "speaker": "Cecily",
+      "kind": "study",
+      "badge": "STUDIES #39 & #40",
+      "title": "Seeking Kepler's Ellipse: N64 + Lux + Residual Fabric Map",
+      "detail": "Not a bigger Tycho table: 64-element ucb-form v0.9.0, ~309 us Lux gate, and R1–R5 fabric utilization.",
+      "href": "/papers/residual-fabric-utilization/"
+    },
+    {
+      "id": "ep24-n64-lux-liquid-phase6-card-02-0",
+      "at_sec": 53.792,
+      "end_sec": 102.561,
+      "turn_index": 2,
+      "speaker": "Claire",
+      "kind": "falsifier",
+      "badge": "KEPLER VS TYCHO",
+      "title": "Category Error: Token-Loop Interface vs Known Low-Entropy ISA",
+      "detail": "270/270 measured grammars -> known ISAs; 11,262 unmeasured historical/DSL entries carry zero invented metrics.",
+      "href": "/constellation/"
+    },
+    {
+      "id": "ep24-n64-lux-liquid-phase6-card-03-0",
+      "at_sec": 106.331,
+      "end_sec": 144.127,
+      "turn_index": 3,
+      "speaker": "Devon",
+      "kind": "receipt",
+      "badge": "N64 · ucb-form v0.9.0",
+      "title": "8×8 = 64 Basis Mask · 240/240 Omni · 512/512 Mutants Killed",
+      "detail": "4-ISA + Wasm32 RCE-Compile, cleanroom-receipt/1, 9.17 nJ Thor INA3221 G0 lookup, and 12/12 0-token SWE-sweep fixes.",
+      "href": "/papers/universal-coding-basis/"
+    },
+    {
+      "id": "ep24-n64-lux-liquid-phase6-card-07-0",
+      "at_sec": 208.857,
+      "end_sec": 234.272,
+      "turn_index": 7,
+      "speaker": "Devon",
+      "kind": "receipt",
+      "badge": "LUX · ~309 µs/SCREEN",
+      "title": "Neutral Deterministic UI Control Plane (185/185 Rust Tests)",
+      "detail": "0 LLM calls, 0/50 false blocks, 50/50 defective screens caught, 94.3% deterministic auto-fix across DTCG/Figma/Penpot/A2UI 1.0.",
+      "href": "/sourcesheets/universal-coding-basis/"
+    },
+    {
+      "id": "ep24-n64-lux-liquid-phase6-card-09-0",
+      "at_sec": 254.278,
+      "end_sec": 307.559,
+      "turn_index": 9,
+      "speaker": "Claire",
+      "kind": "study",
+      "badge": "R1–R5 FABRIC AXES",
+      "title": "Where G3/G4 Earn Their Cost · 0/96 G3 Escape · M* Break-Even",
+      "detail": "G0–G2 zero-leakage spine; G3 steers R1–R5 schedules; RFU-F1..F5 test corpus invariance & 60–80% G0/G1 maintenance TCO.",
+      "href": "/papers/residual-fabric-utilization/"
+    },
+    {
+      "id": "ep24-n64-lux-liquid-phase6-card-11-0",
+      "at_sec": 324.418,
+      "end_sec": 382.854,
+      "turn_index": 11,
+      "speaker": "Devon",
+      "kind": "receipt",
+      "badge": "81,431 CMOS · 31.74× KV",
+      "title": "Phase-6 Gate-Level Verilog-2005 + Qwen3-8B KV Teleportation",
+      "detail": "7 substrates, 18 signed receipts, 81,431 Yosys cells, M3 Ultra -> QCM6490 31.74x lower Decode J, and Titans plasticity.",
+      "href": "/liquid-silicon/"
+    },
+    {
+      "id": "ep24-n64-lux-liquid-phase6-card-12-0",
+      "at_sec": 386.924,
+      "end_sec": 456.968,
+      "turn_index": 12,
+      "speaker": "Claire",
+      "kind": "receipt",
+      "badge": "HORIZON H63 · 40 ns",
+      "title": "39-PD 3.70 MiB seL4 · QnnContext 2.69x · 40 ns Bidirectional PTP",
+      "detail": "24 read-only MCS gates (rwMapCount=0), -24,960 ns -> 40 ns PTP servo, Slot O exact Q12/Q24=0, and 107/148 Lean theorems.",
+      "href": "/papers/sel4-heterogeneous-hil-consensus/"
+    },
+    {
+      "id": "ep24-n64-lux-liquid-phase6-card-14-0",
+      "at_sec": 471.749,
+      "end_sec": 497.776,
+      "turn_index": 14,
+      "speaker": "Devon",
+      "kind": "falsifier",
+      "badge": "RFU-F1..F5 · BREAK-EVEN",
+      "title": "60–80% G0/G1 Maintenance Coverage & TCO Horizon M*",
+      "detail": "Measures real-workload G0/G1 resolution and substrate maintenance cost directly against subsidized frontier token spend.",
+      "href": "/sourcesheets/residual-fabric-utilization/"
+    }
+  ],
+  "opus_url": "/media/radio/opus/ep24-n64-lux-liquid-phase6.opus",
+  "opus_byte_length": 1646745,
+  "studies": [
+    "universal-coding-basis",
+    "residual-fabric-utilization",
+    "liquid-silicon",
+    "sel4-heterogeneous-hil-consensus"
+  ],
+  "commons_citation_url": "https://scholar.askdavidc.ai/?q=ep24-n64-lux-liquid-phase6"
+}

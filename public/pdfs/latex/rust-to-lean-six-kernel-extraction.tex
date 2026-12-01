@@ -1,0 +1,770 @@
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage{xcolor}
+\usepackage[margin=2.0cm]{geometry}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsfonts,mathtools}
+\usepackage{textcomp}
+\usepackage{microtype}
+\usepackage{parskip}
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{caption}
+\captionsetup[table]{skip=6pt,font=small,labelfont=bf}
+\captionsetup[figure]{font=small,labelfont=bf}
+\newcounter{none}
+\usepackage{etoolbox}
+\AtBeginEnvironment{longtable}{\footnotesize}
+\usepackage{graphicx}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\},fontsize=\footnotesize}
+\RecustomVerbatimEnvironment{verbatim}{Verbatim}{fontsize=\footnotesize}
+\newenvironment{Shaded}{}{}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{0.80,0.00,0.00}{\textbf{#1}}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.49,0.56,0.16}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\BuiltInTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{#1}}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.53,0.00,0.00}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.56,0.13,0.00}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.73,0.13,0.13}{\textit{#1}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{0.80,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.02,0.16,0.49}{#1}}
+\newcommand{\ImportTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{\textbf{#1}}}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.40,0.40,0.40}{#1}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.74,0.48,0.00}{#1}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.73,0.40,0.53}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.10,0.09,0.49}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+
+\usepackage{newunicodechar}
+\newunicodechar{µ}{\ifmmode\mu\else\textmu\fi}
+\newunicodechar{°}{\ifmmode^\circ\else\textdegree\fi}
+\newunicodechar{·}{\ifmmode\cdot\else\textperiodcentered\fi}
+\newunicodechar{×}{\ensuremath{\times}}
+\newunicodechar{±}{\ensuremath{\pm}}
+\newunicodechar{⊥}{\ensuremath{\perp}}
+\newunicodechar{⊗}{\ensuremath{\otimes}}
+\newunicodechar{⊕}{\ensuremath{\oplus}}
+\newunicodechar{∈}{\ensuremath{\in}}
+\newunicodechar{∉}{\ensuremath{\notin}}
+\newunicodechar{∃}{\ensuremath{\exists}}
+\newunicodechar{∀}{\ensuremath{\forall}}
+\newunicodechar{²}{\ensuremath{^{2}}}
+\newunicodechar{³}{\ensuremath{^{3}}}
+\newunicodechar{¹}{\ensuremath{^{1}}}
+\newunicodechar{⁰}{\ensuremath{^{0}}}
+\newunicodechar{⁴}{\ensuremath{^{4}}}
+\newunicodechar{⁵}{\ensuremath{^{5}}}
+\newunicodechar{⁶}{\ensuremath{^{6}}}
+\newunicodechar{⁷}{\ensuremath{^{7}}}
+\newunicodechar{⁸}{\ensuremath{^{8}}}
+\newunicodechar{⁹}{\ensuremath{^{9}}}
+\newunicodechar{⁺}{\ensuremath{^{+}}}
+\newunicodechar{⁻}{\ensuremath{^{-}}}
+\newunicodechar{₀}{\ensuremath{_{0}}}
+\newunicodechar{₁}{\ensuremath{_{1}}}
+\newunicodechar{₂}{\ensuremath{_{2}}}
+\newunicodechar{₃}{\ensuremath{_{3}}}
+\newunicodechar{₄}{\ensuremath{_{4}}}
+\newunicodechar{ₙ}{\ensuremath{_{n}}}
+\newunicodechar{ν}{\ensuremath{\nu}}
+\newunicodechar{Δ}{\ensuremath{\Delta}}
+\newunicodechar{Ω}{\ensuremath{\Omega}}
+\newunicodechar{α}{\ensuremath{\alpha}}
+\newunicodechar{β}{\ensuremath{\beta}}
+\newunicodechar{γ}{\ensuremath{\gamma}}
+\newunicodechar{δ}{\ensuremath{\delta}}
+\newunicodechar{ε}{\ensuremath{\varepsilon}}
+\newunicodechar{θ}{\ensuremath{\theta}}
+\newunicodechar{κ}{\ensuremath{\kappa}}
+\newunicodechar{λ}{\ensuremath{\lambda}}
+\newunicodechar{π}{\ensuremath{\pi}}
+\newunicodechar{ρ}{\ensuremath{\rho}}
+\newunicodechar{σ}{\ensuremath{\sigma}}
+\newunicodechar{τ}{\ensuremath{\tau}}
+\newunicodechar{←}{\ensuremath{\leftarrow}}
+\newunicodechar{→}{\ensuremath{\rightarrow}}
+\newunicodechar{∎}{\ensuremath{\blacksquare}}
+\newunicodechar{−}{\ensuremath{-}}
+\newunicodechar{∧}{\ensuremath{\wedge}}
+\newunicodechar{∫}{\ensuremath{\int}}
+\newunicodechar{≈}{\ensuremath{\approx}}
+\newunicodechar{≤}{\ensuremath{\leq}}
+\newunicodechar{≥}{\ensuremath{\geq}}
+\newunicodechar{⊆}{\ensuremath{\subseteq}}
+\newunicodechar{∞}{\ensuremath{\infty}}
+\newunicodechar{š}{\ifmmode\check{s}\else\v{s}\fi}
+\newunicodechar{✓}{\ensuremath{\checkmark}}
+\newunicodechar{≠}{\ensuremath{\neq}}
+\newunicodechar{↔}{\ensuremath{\leftrightarrow}}
+\newunicodechar{≪}{\ensuremath{\ll}}
+\newunicodechar{↛}{\ensuremath{\nrightarrow}}
+\newunicodechar{⇒}{\ensuremath{\Rightarrow}}
+\newunicodechar{∪}{\ensuremath{\cup}}
+\newunicodechar{⟨}{\ensuremath{\langle}}
+\newunicodechar{⟩}{\ensuremath{\rangle}}
+\newunicodechar{・}{\textperiodcentered}
+\newunicodechar{─}{-}
+\newunicodechar{│}{|}
+\newunicodechar{├}{+}
+\newunicodechar{└}{`}
+\newunicodechar{►}{>}
+
+\usepackage{xurl}
+\usepackage{bookmark}
+\usepackage{hyperref}
+
+\setcounter{secnumdepth}{-\maxdimen}
+\providecommand{\tightlist}{\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}}
+\providecommand{\passthrough}[1]{#1}
+
+\definecolor{openieAmber}{HTML}{D97706}
+\definecolor{openieAmberBg}{HTML}{FFFBEB}
+\definecolor{openieAmberBorder}{HTML}{F59E0B}
+\definecolor{openieSlate}{HTML}{334155}
+\definecolor{openieDark}{HTML}{0F172A}
+\definecolor{openieCodeBg}{HTML}{F8FAFC}
+\definecolor{openieCodeBorder}{HTML}{CBD5E1}
+\definecolor{openieBlue}{HTML}{0057B8}
+
+\hypersetup{
+  pdftitle={Closing the Specification-to-Binary Trust Gap: Zero-Axiom Rust-to-Lean Functional Extraction and Six-Kernel Proof Replay},
+  pdfauthor={David Charlot, Open Interface Engineering},
+  colorlinks=true,
+  linkcolor=openieBlue,
+  citecolor=openieBlue,
+  urlcolor=openieBlue,
+  pdfcreator={XeTeX / Tectonic — Open Interface Engineering}
+}
+
+\urlstyle{same}
+\setlength{\emergencystretch}{3em}
+\hfuzz=6pt
+\sloppy
+
+\newcommand{\openiefig}[3]{%
+  \IfFileExists{#1}{%
+    \includegraphics[width=#2\linewidth,height=0.70\textheight,keepaspectratio]{#1}%
+  }{%
+    \fcolorbox{openieCodeBorder}{openieCodeBg}{%
+      \parbox{0.92\linewidth}{\footnotesize\ttfamily Figure asset embedded in archival PDF; interactive/vector source: \url{#3}}%
+    }%
+  }%
+}
+
+\title{\vspace{-1.2em}\textbf{Closing the Specification-to-Binary Trust Gap: Zero-Axiom Rust-to-Lean Functional Extraction and Six-Kernel Proof Replay}}
+\author{\textbf{David Charlot, Open Interface Engineering}\\[0.15em]
+{\small Research paper $\cdot$ Open Interface Engineering $\cdot$ \href{https://research.openie.dev}{research.openie.dev}}}
+\date{\small 2026-12-01 $\cdot$ Web: \href{https://research.openie.dev/papers/rust-to-lean-six-kernel-extraction/}{research.openie.dev/papers/rust-to-lean-six-kernel-extraction/} $\cdot$ Archival PDF: \href{https://research.openie.dev/pdfs/rust-to-lean-six-kernel-extraction.pdf}{/pdfs/rust-to-lean-six-kernel-extraction.pdf} (\href{https://research.openie.dev/pdfs/latex/rust-to-lean-six-kernel-extraction.tex}{.tex})}
+
+\begin{document}
+\maketitle
+\vspace{-0.6em}
+
+% OpenIE Measurement Honesty Callout Box
+\noindent\fcolorbox{openieAmberBorder}{openieAmberBg}{%
+  \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+    \small\color{openieDark}%
+    \textbf{Measurement.} Research paper, open topic, not a journal final. Verifies zero-axiom functional Rust-to-Lean extraction via Inria \texttt{Charon} and \texttt{Aeneas} (\texttt{-backend lean}, \texttt{WaiosRingsVerify\_Aeneas.lean}, \texttt{0} external axioms) paired with constructive \texttt{+1}-step tightness/overflow witnesses and independent replay across all \texttt{6/6} \texttt{Lean 4.36.0} kernels inside isolated sandboxes (\texttt{107} Quad-Stack / \texttt{148} total \texttt{waiOS} theorems incl.\ \texttt{10} Liquid Silicon theorems, \texttt{226} \texttt{lut-adapt v4.0} theorems, \texttt{1,592} four-repository six-kernel declarations, and \texttt{5,393} \texttt{RCE} theorem constants; \texttt{0} \texttt{sorry}, \texttt{0} \texttt{Classical.choice}, \texttt{0} \texttt{ofReduceBool}). Physical \texttt{Jetson Thor} \texttt{TI INA238} \texttt{measured\_j} and \texttt{Zen 5 RAPL} / \texttt{M3 Ultra AMU} \texttt{reported\_j} on \texttt{ornith-1.0-9B} \texttt{JouleBit-LUT6} slices remain strictly separated from \texttt{unmetered} proof counts. No fabricated citations.
+  }%
+}
+
+\vspace{6pt}
+% OpenIE Amber Left-Rule Summary Quote
+\noindent{\color{openieAmber}\vrule width 3pt}\hspace{8pt}%
+\parbox{\dimexpr\linewidth-11pt\relax}{%
+  \small\itshape\color{openieSlate}%
+  Addressing the two residual failure modes of formal verification—human model-to-code transcription drift and single-checker kernel or axiom blind spots—through zero-axiom Charon/Aeneas Rust extraction, paired constructive boundary witnesses, and six-kernel independent Lean 4.36.0 proof replay.
+}
+\vspace{6pt}
+
+{
+\small
+\setcounter{tocdepth}{2}
+\tableofcontents
+}
+\vspace{4pt}
+\hrule
+\vspace{8pt}
+
+\emph{1 December 2026. Companion bridge: \href{https://research.openie.dev/automation-pipelines/}{Software Automation Pipelines}. Data and code: \href{https://research.openie.dev/data/}{research.openie.dev/data/} · \href{https://research.openie.dev/replication/}{Replication Kits}.}
+
+\subsection{Abstract}\label{abstract}
+
+Machine-checked formal proofs in interactive theorem provers (\texttt{Lean\ 4}, \texttt{Rocq}/\texttt{Coq}, Isabelle Higher-Order Logic (\texttt{HOL}), \texttt{Agda}) eliminate logical deduction errors relative to stated definitions, yet real-world high-assurance systems still suffer subtle semantic failures through \textbf{two residual trust gaps}: (i) \emph{model-to-implementation transcription drift}, when engineers or autoformalizing language models write an idealized mathematical model in a proof assistant while shipping a separate \texttt{Rust} or \texttt{C} implementation whose fixed-width integer casts, modulo sign rules, or overflow branches diverge from the idealized spec; and (ii) \emph{single-checker and hidden-axiom blind spots}, when a proof silently relies on unverified external \texttt{axiom} declarations, compiler-trusting reflection (\texttt{native\_decide} / \texttt{Lean.ofReduceBool}), non-constructive classical choice (\texttt{Classical.choice}), vacuous preconditions (\texttt{false\ -\textgreater{}\ P}), or an implementation bug in a single proof-checking kernel.
+
+This paper presents the verification architecture developed across \texttt{waiOS} (\texttt{waiOS-H27} and \texttt{waiOS-H28}, extended through \texttt{waiOS-H63}), \texttt{lut-adapt} (\texttt{v4.0\ @\ ac0346b}), and the Reality Code Engine (\texttt{RCE}) to close both trust gaps simultaneously. First, \texttt{\#!{[}no\_std{]}} \texttt{\#!{[}forbid(unsafe\_code){]}} production Rust functions are lowered directly from \texttt{rustc} Mid-Level Intermediate Representation (\texttt{MIR}) via Inria's \texttt{Charon} into Low-Level Borrow Calculus (\texttt{LLBC}) and translated by \texttt{Aeneas\ -backend\ lean} into pure monadic \texttt{Lean\ 4} definitions (\texttt{WaiosRingsVerify\_Aeneas.lean}, Secure Hash Algorithm \texttt{256} (\texttt{SHA-256}) digest \texttt{ee3c1d522d467b16ce8bd1666fafe411b2fb7f24d7075870010641038f7665c2}) containing \textbf{\texttt{0} external \texttt{axiom} declarations} across all \texttt{7} extracted core functions. Second, every mathematical safety bound is enforced under a \textbf{constructive choice-free discipline} (\texttt{0} \texttt{sorry}, \texttt{0} \texttt{Classical.choice}, \texttt{0} \texttt{Quot.sound}, \texttt{0} \texttt{ofReduceBool}) and \textbf{paired with an explicit constructive failure/tightness witness} one step beyond the hardware boundary (\texttt{16,777,217} \texttt{binary32} round-to-nearest-even rounding witness; \texttt{±1,890,071,541} redundant-residue Hamming-distance collapse \(d_H = 2\); and \texttt{9}-tap \texttt{-145,161\ \textless{}\ -131,072} Xilinx digital-signal-processor slice (\texttt{DSP48E2}) dual-lane crosstalk overflow witness), making vacuous specifications impossible. Third, compiled proof environments (\texttt{58,649} declarations in \texttt{waiOS-H27}, scaling to \textbf{\texttt{148} \texttt{waiOS} theorems}---comprising \textbf{\texttt{107} Quad-Stack \texttt{seL4} theorems} through \texttt{waiOS-H63}, \textbf{\texttt{10} Liquid Silicon theorems}, and \texttt{31} ring/attention/agency theorems---alongside \textbf{\texttt{226} \texttt{lut-adapt} theorems} inside \textbf{\texttt{1,592} six-kernel theorem/lemma declarations} across four OpenIE repositories plus \texttt{5,393} \texttt{RCE} exported theorem constants) are replayed independently inside isolated sandboxes across \textbf{six distinct proof checkers} (\texttt{Lean\ v4.36.0} paranoid kernel, \texttt{lean4lean}, \texttt{nanoda}, \texttt{con-leche\ -\/-verified}, \texttt{con-ron\ -\/-verified}, and \texttt{Lean\ v4.36.0} default kernel). Applied to \texttt{JouleBit-LUT6} \texttt{6}-column zero-multiply slabs (\texttt{Theorem\ 19}) on real \texttt{ornith-1.0-9B} Layer-0 weight slices, extracted-and-proved kernels achieve \texttt{2.05×–2.47×} speedups over bitsliced baselines and \textbf{\texttt{3.55×–4.37×} lower \texttt{Linux} Running Average Power Limit (\texttt{RAPL}) \texttt{reported\_j}} than dense Brain Floating Point 16 (\texttt{BF16}) at \texttt{0}-bit cross-host drift (\texttt{256}-bit cryptographic hash (\texttt{BLAKE3}) digest \texttt{7af8ecc1...b4ce}).
+
+\textbf{In plain words}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Even when a project boasts ``mathematical proofs,'' two things often go wrong in practice: humans prove theorems about a simplified math sketch that doesn't match the real \texttt{Rust} or \texttt{C} code running in production (especially around integer overflow and negative remainders), or a proof quietly smuggles in unproven assumptions, vacuous ``if-impossible-then-anything'' rules, or a bug in a single proof checker.
+\item
+  We eliminate hand-transcription drift by translating the real \texttt{\#!{[}no\_std{]}} Rust compiler intermediate code (\texttt{MIR}) automatically into \texttt{Lean\ 4} via \texttt{Charon} and \texttt{Aeneas} with \textbf{zero unverified axioms}, and we prevent vacuous theorems by pairing every positive hardware safety proof with a concrete counterexample showing the exact number (\texttt{16,777,217}, \texttt{1,890,071,541}, or tap \texttt{9}) where the hardware bound genuinely breaks.
+\item
+  Finally, every compiled proof (\texttt{58,649} declarations) is checked independently by \textbf{six separate proof kernels} written in different languages (\texttt{Lean\ C++}, \texttt{Lean-in-Lean}, \texttt{Rust}, and minimal verifiers) so no single checker bug can slip through---anchoring real \texttt{9B}-parameter neural layers that cut \texttt{Zen\ 5} \texttt{RAPL} chip energy by \texttt{3.55×–4.37×} with \texttt{0}-bit drift across \texttt{Apple}, Advanced Micro Devices (\texttt{AMD}), and \texttt{NVIDIA} (\texttt{Blackwell}) hosts.
+\end{enumerate}
+
+\subsection{Terms and evidence labels}\label{terms-and-evidence-labels}
+
+\begin{itemize}
+\tightlist
+\item
+  MIR, LLBC, AST, IR, SSA, SMT, VC, FFI, CLI, CI, TCB, LoC: Mid-Level Intermediate Representation (\texttt{rustc}), Low-Level Borrow Calculus (\texttt{Charon}), abstract syntax tree, intermediate representation, static single assignment, satisfiability modulo theories, verification condition, foreign function interface, command-line interface, continuous integration, trusted computing base, and lines of code
+\item
+  HOL, RNE, ULP, CRT, RRNS, RNS, DSP, DSP48E2, SIMD, FWHT, FWHT8, KV, DC, MP, JpCT: higher-order logic (\texttt{Isabelle/HOL}), round-to-nearest-even, unit in the last place, Chinese Remainder Theorem, redundant residue number system, residue number system, digital signal processor, Xilinx UltraScale+ \(27 \times 18 \to 45\)-bit multiplier-accumulator slice (\texttt{DSP48E2}), single instruction multiple data, fast Walsh--Hadamard transform (\texttt{8}-point \texttt{FWHT8}), key-value attention cache, direct-current zero-frequency component (or direct current rail in shunt context), Marchenko--Pastur random-matrix rank floor, and Joules per Certified Transition (\texttt{JpCT})
+\item
+  CPU, GPU, FPGA, ISA, BF16, FP32, INT8, BPW, LUT, LUT6, QKV, MLP, dB: central processing unit, graphics processing unit, field-programmable gate array, instruction set architecture, Brain Floating Point 16, 32-bit binary floating point, 8-bit signed integer, bits per weight, lookup table (\texttt{JouleBit-LUT6}), query-key-value attention projection, multi-layer perceptron, and decibel signal-to-distortion ratio
+\item
+  WAIOS, RCE, SHA, BLAKE3, XNU, AMU, RAPL, TI, INA238, LCF, SAT, CVC5, TLS, KEM, OS, SNR, WGSL, EXT: Hardware-Invariant Operating Substrate (\texttt{waiOS}), Reality Code Engine, Secure Hash Algorithm (\texttt{SHA-256}), \texttt{BLAKE3} 256-bit cryptographic hash, macOS hybrid kernel (\texttt{XNU}), Apple Activity Monitor Unit energy counters, Running Average Power Limit on-chip energy counters, Texas Instruments (\texttt{INA238} DC rail monitor), Logic for Computable Functions proof-kernel architecture, Boolean satisfiability, Cooperating Validity Checker 5 (\texttt{CVC5}), Transport Layer Security, key-encapsulation mechanism (\texttt{ML-KEM}), operating system, signal-to-noise ratio, WebGPU Shading Language, and Extraction \& Six-Kernel study falsifier prefix (\texttt{EXT-F1} to \texttt{EXT-F5})
+\item
+  AMD, NVIDIA, AGX, ARM64, RV64, KV260, HIL, LLM, HOL4, MIN, MAX, PASS, LoRA, RTL, PTP, Q12, Q24, PD, VM, ICFP, POPL, ITP, CAV, CPP: Advanced Micro Devices, NVIDIA accelerated computing (\texttt{Jetson\ AGX}), 64-bit Arm (\texttt{ARM64}), 64-bit RISC-V (\texttt{RV64}), Xilinx \texttt{Kria\ KV260} FPGA kit, hardware-in-the-loop, large language model, Higher-Order Logic 4 theorem prover (\texttt{HOL4}), minimum and maximum signed integer bounds (\texttt{I64::MIN}, \texttt{i64::MAX}), passing kernel verdict, Low-Rank Adaptation (\texttt{PlasticMillCoreOverlay}), register-transfer level (\texttt{Verilog-2005}), IEEE 1588-2008 Precision Time Protocol, fixed-point fractional precisions (\texttt{2\^{}-12}, \texttt{2\^{}-24}), \texttt{seL4} protection domain, Stage-2 virtual machine, International Conference on Functional Programming, Principles of Programming Languages, Interactive Theorem Proving, Computer Aided Verification, and Certified Programs and Proofs
+\end{itemize}
+
+Every quantitative figure in this study carries an explicit source-epistemology label, and every energy reading strictly separates orthogonal telemetry classes (\texttt{measured\_j\ ⊥\ reported\_j\ ⊥\ est\_j\ ⊥\ unmetered}):
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Label
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Epistemic scope
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{Projection} & A forward-looking scaling estimate conditioned on stated codebase or proof-library assumptions \\
+\textbf{Company-reported} & A third-party tool specification or vendor hardware rating stated without independent external audit \\
+\textbf{Filed} & A statutory or standards-body specification \\
+\textbf{Literature / Reported} & A peer-reviewed formal-methods, compiler, or theorem-proving result reported by external authors (\texttt{ICFP}, \texttt{POPL}, \texttt{ITP}, \texttt{CAV}, \texttt{CPP}) \\
+\textbf{Measured} & A deterministic declaration count, cryptographic file digest, kernel replay wall time, or hardware power reading from reproducible Open Interface Engineering artifacts (\texttt{proofs/WaiosRingsVerify\_Aeneas.lean}, \texttt{proofs/WaiosProofs/}, \texttt{results/h27\_lean4\_six\_kernel\_and\_aeneas\_proof.json}, \texttt{results/h28\_real\_9b\_jpct\_and\_compiled\_agency\_benchmark.json}; \texttt{Signed\ Provenance\ ·\ Self-Checked}), strictly separating \texttt{measured\_j} (\texttt{TI\ INA238} on NVIDIA Jetson AGX Thor), \texttt{reported\_j} (\texttt{Linux\ RAPL} on AMD Zen 5 and \texttt{XNU\ AMU} on Apple M3 Ultra), \texttt{est\_j} (analytical models), and \texttt{unmetered} (\texttt{Lean\ 4.36.0} declaration/kernel verification counts with \texttt{board\_metered:\ false}) \\
+\end{longtable}
+}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{1. Anatomy of the Two Residual Formal-Verification Failure Modes}\label{anatomy-of-the-two-residual-formal-verification-failure-modes}
+
+\subsubsection{1.1 Failure Mode 1 --- Model-to-Implementation Transcription Drift}\label{failure-mode-1-model-to-implementation-transcription-drift}
+
+In conventional formal-methods workflows, an engineer writes an executable system in \texttt{Rust} or \texttt{C} (\(P_{\text{exec}}\)) and separately hand-authors a specification model in \texttt{Lean\ 4} or \texttt{Rocq} (\(M_{\text{ideal}}\)), proving \(M_{\text{ideal}} \vdash \Phi\). Whenever the human author (or an autoformalizing language model {[}1{]}) abstracts \texttt{i32}/\texttt{i64}/\texttt{u8} machine words into unbounded mathematical integers \(\mathbb{Z}\) or translates Euclidean modulo (\texttt{Int.emod}, always non-negative) in place of \texttt{Rust}'s truncating remainder (\texttt{\%}, negative on negative dividends!), \(M_{\text{ideal}} \vdash \Phi\) holds in \texttt{Lean} while \(P_{\text{exec}}\) silently panics, wraps, or corrupts lanes in silicon.
+
+Consider \texttt{DSP48E2} borrow-compensated dual-lane signed \texttt{INT8} extraction (\texttt{dsp48e2\_pack\_and\_extract\_dual\_i8} in \texttt{WaiosRingsVerify\_Aeneas.lean}): in \texttt{Rust}, \texttt{shifted\ \%\ 262144\_i64} yields a \emph{negative} remainder \texttt{r0\ \textless{}\ 0} whenever \texttt{p48\ +\ 131072\ \textless{}\ 0}, requiring an explicit branch \texttt{if\ r0\ \textless{}\ 0\ \{\ r0\ +\ 262144\ \}\ else\ \{\ r0\ \}} before subtracting \texttt{131072}. A hand-written \texttt{Lean} model using \texttt{Nat} or Euclidean \texttt{Int.emod} erases that branch entirely---leaving the exact bug-prone lines of \texttt{Rust} unverified.
+
+\subsubsection{1.2 Failure Mode 2 --- Single-Kernel Bugs, Compiler-Trusting Reflection, and Vacuous Specs}\label{failure-mode-2-single-kernel-bugs-compiler-trusting-reflection-and-vacuous-specs}
+
+Even when a \texttt{Lean\ 4} file compiles with zero visible warnings, four soundness hazards can hollow out the assurance value of \texttt{lake\ build}:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Unverified \texttt{axiom} or \texttt{sorry} smuggling.} An imported helper module declaring \texttt{axiom\ hardware\_safe\ :\ ...} or leaving an incomplete \texttt{sorry} produces \texttt{sorryAx} in the declaration environment.
+\item
+  \textbf{Compiler-trusting \texttt{native\_decide} (\texttt{Lean.ofReduceBool}).} Using \texttt{by\ native\_decide} compiles \texttt{Lean} code to native \texttt{C}/machine code, executes it outside the logical kernel, and injects a trust axiom (\texttt{Lean.ofReduceBool}) asserting the unverified compiler/CPU execution returned \texttt{true}---expanding the proof \texttt{TCB} from a \texttt{\textasciitilde{}6k}-line logical kernel to the entire \texttt{Lean} compiler, \texttt{C} toolchain, and host \texttt{OS}!
+\item
+  \textbf{Vacuous preconditions (\texttt{Spec} gaming).} As quantified in Open Interface Engineering \texttt{Kit\ \#8} (\href{https://research.openie.dev/papers/software-automation-pipelines/}{\texttt{/papers/software-automation-pipelines/}}), shared-context specification writing admits \texttt{199\ /\ 200} (\texttt{99.50\%}) broken mutants when preconditions are contradictory or assertions are tautological {[}1{]}. In arithmetic hardware proofs, an overly narrow or contradictory hypothesis \(H(x) \equiv \bot\) makes \(\forall x, H(x) \to P(x)\) trivially provable without testing the actual boundary.
+\item
+  \textbf{Single-checker implementation bugs.} Interactive theorem provers are complex \texttt{C++} or self-hosted software systems; historical soundness bugs in universe polymorphism, \texttt{let}-projection reduction, or quotient axioms motivate replaying exported declaration graphs across \emph{independent} minimal proof checkers {[}2, 3{]}.
+\end{enumerate}
+
+\subsubsection{\texorpdfstring{1.3 Four Testable Hypotheses (\texttt{H1} to \texttt{H4})}{1.3 Four Testable Hypotheses (H1 to H4)}}\label{four-testable-hypotheses-h1-to-h4}
+
+We formulate and test four hypotheses in ascending order:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{\texttt{H1} (Zero-Axiom \texttt{Charon} + \texttt{Aeneas} Functional Extraction Hypothesis):} Compiling \texttt{\#!{[}no\_std{]}} \texttt{\#!{[}forbid(unsafe\_code){]}} Rust crates through \texttt{rustc} \texttt{MIR} \(\to\) \texttt{Charon} \texttt{LLBC} \(\to\) \texttt{Aeneas\ -backend\ lean} produces pure monadic \texttt{Result} functions in \texttt{Lean\ 4} with \textbf{\texttt{0} external \texttt{axiom} declarations}, preserving exact Rust \texttt{Std.I32}/\texttt{Std.I64}/\texttt{Std.U32}/\texttt{Std.U8} overflow checks and truncating-modulo branches.
+\item
+  \textbf{\texttt{H2} (Choice-Free Constructive Proof Discipline Hypothesis):} All arithmetic, error-correcting, hardware-packing, attention-tiling, and lookup-table theorems in \texttt{WaiosProofs} can be proved constructively in \texttt{Lean\ 4.36.0} with \textbf{\texttt{0} \texttt{sorry}, \texttt{0} \texttt{Classical.choice}, \texttt{0} \texttt{Quot.sound}, and \texttt{0} \texttt{ofReduceBool} (\texttt{native\_decide})}.
+\item
+  \textbf{\texttt{H3} (Paired Tightness \& Overflow Witness Non-Vacuity Hypothesis):} Pairing every positive safety bound (\(K \le K_{\max} \implies \text{Safe}\)) with a constructive witness at \(K_{\max} + 1\) (\(K_{\max} + 1 \implies \neg\text{Safe}\)) mathematically proves both non-vacuity of the specification and optimality (tightness) of the hardware parameter.
+\item
+  \textbf{\texttt{H4} (Six-Kernel Independent Replay \& \texttt{JouleBit-LUT6} Physical Payoff Hypothesis):} Replaying the compiled \texttt{58,649}-declaration environment across \textbf{six independent proof checkers} achieves \texttt{6\ /\ 6} unanimous acceptance in \texttt{\textless{}\ 4\ minutes}, while the extracted-and-proved \texttt{JouleBit-LUT6} \texttt{6}-column zero-multiply slab cuts real \texttt{ornith-1.0-9B} Layer-0 \texttt{RAPL} \texttt{reported\_j} by \texttt{3.55×–4.37×} at \texttt{0}-bit cross-host drift.
+\end{itemize}
+
+\begin{figure}
+\centering
+\pandocbounded{\includesvg[keepaspectratio]{https://research.openie.dev/figures/rust-to-lean-six-kernel-extraction/charon-aeneas-pipeline.svg}}
+\caption{End-to-end verification pipeline diagram. Top lane: Production \#!{[}no\_std{]} \#!{[}forbid(unsafe\_code){]} Rust source (7 core waios\_rings\_verify functions) compiled by rustc into MIR, lowered by Inria Charon into LLBC, and translated by Aeneas -backend lean into WaiosRingsVerify\_Aeneas.lean (SHA-256 ee3c1d522d\ldots, 0 external axioms, exact Std.I64/U32/U8 checked arithmetic). Middle lane: Five choice-free Lean 4.36.0 proof modules (20 theorems in H27 scaling to 144 waiOS, 218 lut-adapt, and 5,393 RCE declarations; 0 sorry, 0 Classical.choice, 0 Quot.sound, 0 ofReduceBool). Bottom lane: Independent replay of all 58,649 declarations inside isolated sandboxes across all 6 proof kernels (Lean 4.36.0 paranoid, lean4lean, nanoda, con-leche --verified, con-ron --verified, and Lean default) sealing h27\_lean4\_six\_kernel\_and\_aeneas\_proof.json.}
+\end{figure}
+
+\emph{Figure 1. Zero-axiom \texttt{rustc\ MIR\ -\textgreater{}\ Charon\ LLBC\ -\textgreater{}\ Aeneas} functional extraction pipeline paired with choice-free \texttt{Lean\ 4.36.0} proofs and \texttt{6}-kernel independent declaration replay (\texttt{58,649} declarations, \texttt{0} \texttt{sorry}, \texttt{0} \texttt{ofReduceBool}). A \href{https://research.openie.dev/figures/rust-to-lean-six-kernel-extraction/charon-aeneas-pipeline.png}{PNG copy} is provided.}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{\texorpdfstring{2. Survey of Rust Formal-Verification Lineages and Zero-Axiom \texttt{Charon}/\texttt{Aeneas} Extraction}{2. Survey of Rust Formal-Verification Lineages and Zero-Axiom Charon/Aeneas Extraction}}\label{survey-of-rust-formal-verification-lineages-and-zero-axiom-charonaeneas-extraction}
+
+\subsubsection{\texorpdfstring{2.1 Comparing Rust Verification Approaches (\texttt{Verus}, \texttt{Kani}, \texttt{Creusot}, \texttt{hacspec}, \texttt{Aeneas})}{2.1 Comparing Rust Verification Approaches (Verus, Kani, Creusot, hacspec, Aeneas)}}\label{comparing-rust-verification-approaches-verus-kani-creusot-hacspec-aeneas}
+
+Over the past five years, five major toolchains have tackled formal verification of safe Rust (\texttt{Literature\ /\ Reported}):
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Rust verification lineage
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Core mechanism \& backend solver/prover
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Strength
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Boundary for foundational \texttt{6}-kernel arithmetic proofs
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{Bounded model checking} --- \texttt{Kani} (\texttt{CBMC}) {[}4{]} & Translates \texttt{MIR} to bitvector \texttt{SAT}/\texttt{SMT} formulas with bounded loop unwinding & Zero-annotation bit-exact panic/overflow hunting on bounded inputs & Bounded unwinding; produces no foundational proof-assistant term replayable across \texttt{6} \texttt{Lean} kernels \\
+\textbf{\texttt{SMT}-backed deductive Rust} --- \texttt{Verus} {[}5{]}, \texttt{Prusti}, \texttt{Creusot} (\texttt{Why3}) {[}6{]} & Ghost annotations inside Rust lowered to \texttt{Z3} / \texttt{CVC5} \texttt{SMT} verification conditions & High developer velocity on systems invariants (\texttt{Verus} OS/storage proofs) & Trusts \texttt{SMT} solver (\texttt{\textasciitilde{}300k+} \texttt{LoC} \texttt{C++}) unless \texttt{SMT} proofs are reconstructed inside an \texttt{LCF}/type-theory kernel \\
+\textbf{Subset transpilers} --- \texttt{hacspec} / \texttt{hax} {[}7{]} & Translates a restricted cryptographic Rust subset into \texttt{F*}, \texttt{Rocq}, \texttt{ProVerif}, or \texttt{Lean} & Battle-tested on \texttt{TLS} / \texttt{ML-KEM} (\texttt{libcrux}) cryptographic primitives & General borrow-returning mutable references require full borrow-calculus functionalization \\
+\textbf{Borrow-calculus functional extraction} --- Inria \textbf{\texttt{Charon} + \texttt{Aeneas}} (Ho \& Protzenko {[}8{]}) & \texttt{Charon} extracts full \texttt{rustc} \texttt{MIR} into \texttt{LLBC}; \texttt{Aeneas} translates borrow lifetimes via symbolic backward functions into \textbf{pure \texttt{Lean\ 4} / \texttt{HOL4} / \texttt{F*} functions} & Operates on \textbf{unmodified safe Rust} (\texttt{\#!{[}no\_std{]}}), preserving every fixed-width \texttt{CheckedAdd}/\texttt{CheckedMul}/\texttt{Rem} in pure monadic \texttt{Lean\ 4} & Ideal fit: emitted \texttt{Lean\ 4} definitions carry \texttt{0} \texttt{SMT} trust and replay directly inside \texttt{6} independent \texttt{Lean} kernels! \\
+\end{longtable}
+}
+
+\subsubsection{\texorpdfstring{2.2 All Seven Zero-Axiom Extracted Rust Functions (\texttt{WaiosRingsVerify\_Aeneas.lean}, \texttt{H1})}{2.2 All Seven Zero-Axiom Extracted Rust Functions (WaiosRingsVerify\_Aeneas.lean, H1)}}\label{all-seven-zero-axiom-extracted-rust-functions-waiosringsverify_aeneas.lean-h1}
+
+Compiling \texttt{crates/waios-rings-verify/src/lib.rs} (\texttt{\#!{[}no\_std{]}}, \texttt{\#!{[}forbid(unsafe\_code){]}}) through \texttt{Charon} (\texttt{MIR\ -\textgreater{}\ LLBC}) and \texttt{Aeneas\ -backend\ lean} generated \texttt{proofs/WaiosRingsVerify\_Aeneas.lean} (\texttt{189} lines, \texttt{SHA-256:\ ee3c1d522d467b16ce8bd1666fafe411b2fb7f24d7075870010641038f7665c2}, \textbf{\texttt{0} external \texttt{axiom} declarations}, \texttt{Measured}):
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Extracted \texttt{Lean\ 4} definition in \texttt{waios\_rings\_verify}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Exact \texttt{Aeneas} monadic signature (\texttt{Std} machine integers)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Machine-level Rust behaviors preserved faithfully in \texttt{Lean\ 4}
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\texttt{1\ ·\ kulisch\_safe\_tile\_bound\_ok} & \texttt{Std.U32\ →\ Result\ Bool} & Checked \texttt{k\ *\ 16129\#u32} (\texttt{u32} overflow trap) and \texttt{\textless{}\ 16777216\#u32} (\texttt{2\^{}24} significand gate) \\
+\texttt{2\ ·\ dsp48e2\_pack\_and\_extract\_dual\_i8} & \texttt{Std.I32\ →\ Std.I32\ →\ Std.I32\ →\ Result\ (Std.I32\ ×\ Std.I32)} & \texttt{I32\ -\textgreater{}\ I64} casts, \texttt{*\ 262144\#i64}, \texttt{+\ 131072\#i64} borrow bias, \textbf{truncating \texttt{\%\ 262144\#i64} negative-remainder branch (\texttt{if\ r0\ \textless{}\ 0\#i64})}, \texttt{/\ 262144\#i64}, and \texttt{I64\ -\textgreater{}\ I32} narrowing casts \\
+\texttt{3\ ·\ rrns\_encode\_6} & \texttt{Std.U32\ →\ Result\ (Std.U8\ ×\ Std.U8\ ×\ Std.U8\ ×\ Std.U8\ ×\ Std.U8\ ×\ Std.U8)} & Six checked modulo reductions (\texttt{\%\ 251,\ 253,\ 255,\ 256,\ 241,\ 247}) and \texttt{U32\ -\textgreater{}\ U8} narrowing \texttt{UScalar.cast} checks \\
+\texttt{4\ ·\ rrns\_hamming\_dist\_6} & \texttt{(6\ ×\ Std.U8)\ →\ (6\ ×\ Std.U8)\ →\ Result\ Std.U8} & Six byte-equality branches plus five sequential checked \texttt{Std.U8} additions (\texttt{d0\ +\ d1\ +\ ...\ +\ d5}) \\
+\texttt{5\ ·\ fwht2\_butterfly\_pair} & \texttt{Std.I32\ →\ Std.I32\ →\ Result\ (Std.I32\ ×\ Std.I32)} & Explicit \texttt{{[}-1\_000\_000,\ +1\_000\_000{]}} guard bounds preventing \texttt{i32} signed addition/subtraction overflow on \texttt{a\ +\ b} and \texttt{a\ -\ b} \\
+\texttt{6\ ·\ antisym40\_mirror\_code} & \texttt{Std.U8\ →\ Std.U8\ →\ Std.U8\ →\ Std.U8\ →\ Result\ (Std.U8\ ×\ Std.U8)} & Base-3 trit validation (\texttt{u\_i\ \textless{}\ 3\#u8}), \texttt{u0\ +\ 3*u1\ +\ 9*u2\ +\ 27*u3} checked \texttt{U8} evaluation, and antisymmetric mirror \texttt{80\#u8\ -\ c} \\
+\texttt{7\ ·\ waios\_authority\_gate\_seal} & \texttt{Std.U64\ →\ Std.U64\ →\ Bool\ →\ Result\ Bool} & Exact \texttt{64}-bit digest equality (\texttt{candidate\_digest\ =\ ref\_digest}) gated conjunctive signature admission \\
+\end{longtable}
+}
+
+\subsubsection{\texorpdfstring{2.3 Concrete \texttt{MIR\ -\textgreater{}\ LLBC\ -\textgreater{}\ Lean\ 4} Inspection (\texttt{WaiosRingsVerify\_Aeneas.lean})}{2.3 Concrete MIR -\textgreater{} LLBC -\textgreater{} Lean 4 Inspection (WaiosRingsVerify\_Aeneas.lean)}}\label{concrete-mir---llbc---lean-4-inspection-waiosringsverify_aeneas.lean}
+
+Inspecting the verbatim \texttt{Aeneas}-generated \texttt{Lean\ 4} code (\texttt{WaiosRingsVerify\_Aeneas.lean}, lines 35--68 and 153--176) illustrates why automated functional extraction catches implementation subtleties that hand-written mathematical models miss:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{/{-}{-} [waios\_rings\_verify::dsp48e2\_pack\_and\_extract\_dual\_i8]: Source: \textquotesingle{}src/lib.rs\textquotesingle{}, lines 15:0{-}28:1 {-}/}
+\NormalTok{def dsp48e2\_pack\_and\_extract\_dual\_i8}
+\NormalTok{  (w0 : Std.I32) (w1 : Std.I32) (x : Std.I32) : Result (Std.I32 × Std.I32) := do}
+\NormalTok{  if w0 \textgreater{}= ({-}127)\#i32 then}
+\NormalTok{    if w0 \textless{}= 127\#i32 then}
+\NormalTok{      if w1 \textgreater{}= ({-}127)\#i32 then}
+\NormalTok{        if w1 \textless{}= 127\#i32 then}
+\NormalTok{          if x \textgreater{}= ({-}127)\#i32 then}
+\NormalTok{            if x \textless{}= 127\#i32 then}
+\NormalTok{              let i ← lift (IScalar.cast .I64 w0)}
+\NormalTok{              let i1 ← i * 262144\#i64}
+\NormalTok{              let i2 ← lift (IScalar.cast .I64 w1)}
+\NormalTok{              let a\_packed ← i1 + i2}
+\NormalTok{              let i3 ← lift (IScalar.cast .I64 x)}
+\NormalTok{              let p48 ← a\_packed * i3}
+\NormalTok{              let shifted ← p48 + 131072\#i64}
+\NormalTok{              let r0 ← shifted \% 262144\#i64}
+\NormalTok{              let rem\_shifted ← if r0 \textless{} 0\#i64 then r0 + 262144\#i64 else ok r0}
+\NormalTok{              let lane1 ← rem\_shifted {-} 131072\#i64}
+\NormalTok{              let i4 ← shifted {-} rem\_shifted}
+\NormalTok{              let lane0 ← i4 / 262144\#i64}
+\NormalTok{              let i5 ← lift (IScalar.cast .I32 lane0)}
+\NormalTok{              let i6 ← lift (IScalar.cast .I32 lane1)}
+\NormalTok{              ok (i5, i6)}
+\NormalTok{            else ok (0\#i32, 0\#i32) ...}
+\end{Highlighting}
+\end{Shaded}
+
+Every monadic bind (\texttt{←}) inside \texttt{Result} obligates the prover to establish \textbf{absence of panic/overflow} across \texttt{14} sequential machine operations:
+1. All six \texttt{{[}-127,\ +127{]}} \texttt{Std.I32} input guard branches must dominate \texttt{i\ *\ 262144\#i64} so neither \texttt{a\_packed} nor \texttt{p48\ +\ 131072\#i64} can ever wrap \texttt{Std.I64}.
+2. \texttt{shifted\ \%\ 262144\#i64} preserves \texttt{Rust}'s truncating signed remainder (\texttt{r0\ ∈\ (-262144,\ +262144)}), explicitly verifying that \texttt{if\ r0\ \textless{}\ 0\#i64\ then\ r0\ +\ 262144\#i64\ else\ ok\ r0} lands inside \texttt{{[}0,\ 262143{]}} and that \texttt{(shifted\ -\ rem\_shifted)\ /\ 262144\#i64} divides cleanly without division-by-zero or \texttt{I64::MIN\ /\ -1} traps.
+3. Finally, \texttt{IScalar.cast\ .I32\ lane0} and \texttt{IScalar.cast\ .I32\ lane1} verify that narrowing back from \texttt{64}-bit hardware \texttt{DSP48E2} accumulators to \texttt{32}-bit output registers never truncates high bits.
+
+Similarly, in \texttt{antisym40\_mirror\_code(u0,\ u1,\ u2,\ u3\ :\ Std.U8)} (\texttt{lines\ 153–176}), \texttt{Aeneas} verifies that whenever \(u_0, u_1, u_2, u_3 < 3\text{\#u8}\), the \texttt{Std.U8} radix-3 polynomial \(c = u_0 + 3u_1 + 9u_2 + 27u_3 \le 80\) never overflows \texttt{255\#u8} and the antisymmetric mirror subtraction \texttt{80\#u8\ -\ c} never underflows unsigned \texttt{0\#u8}---exploiting \(3^4 = 81 = 2 \times 40 + 1\) so \texttt{40} lookup entries cover all \texttt{81} \texttt{4}-trit states via sign negation!
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{\texorpdfstring{3. Constructive Choice-Free Proofs and Paired Boundary Witnesses (\texttt{H2} \& \texttt{H3})}{3. Constructive Choice-Free Proofs and Paired Boundary Witnesses (H2 \& H3)}}\label{constructive-choice-free-proofs-and-paired-boundary-witnesses-h2-h3}
+
+Across the five foundational modules of \texttt{WaiosProofs} (\texttt{20} core theorems in \texttt{waiOS-H27}, extended to \textbf{\texttt{148} total \texttt{waiOS} theorems} across \texttt{107} Quad-Stack \texttt{seL4} theorems, \texttt{10} Liquid Silicon theorems, and \texttt{31} ring/attention/agency theorems), every safety invariant is proved without \texttt{Classical.choice}, \texttt{Quot.sound}, \texttt{sorry}, or \texttt{ofReduceBool}, and paired with an explicit constructive boundary witness demonstrating that relaxing the hardware bound by \textbf{\texttt{+1} unit} causes genuine mathematical failure:
+
+\begin{figure}
+\centering
+\pandocbounded{\includesvg[keepaspectratio]{https://research.openie.dev/figures/rust-to-lean-six-kernel-extraction/tightness-boundary-witnesses.svg}}
+\caption{Three-row paired constructive tightness diagram. Row 1 (KulischExactFloat.lean): Safe zone K\_tile \textless= 512 keeps \textbar sum w\_k x\_k\textbar{} \textless= 8,258,048 \textless{} 2\^{}24 = 16,777,216 (ulp = 1, 0 rounding error across sequential, systolic tree, and permuted workers) paired with tightness witness z = 16,777,217 = 2\^{}24 + 1 rounding to 16,777,216 != 16,777,217 under RNE. Row 2 (RrnsFaultHealing.lean): Safe zone {[}-1,890,071,540, +1,890,071,540{]} across 6 moduli \{241, 247, 251, 253, 255, 256\} enforces minimum Hamming distance d\_H \textgreater= 3 (100 percent 1-channel cosmic-ray healing) paired with horizon boundary witness x = +1,890,071,541 vs y = -1,890,071,540 collapsing to d\_H = 2. Row 3 (Dsp48e2DualSimd.lean): Safe zone \textless= 8 INT8xINT8 taps packed into 27x18-\textgreater45b DSP48E2 keeps \textbar sub1\textbar{} \textless= 129,032 \textless{} 131,072 = 2\^{}17 (0 lane crosstalk via +2\^{}17 bias) paired with 9-tap extremal witness (w1 = -127, x = 127) overflowing sub1 = -145,161 \textless{} -131,072 and corrupting upper lane0.}
+\end{figure}
+
+\emph{Figure 2. Paired constructive safety theorems and exact \texttt{+1}-step failure witnesses across \texttt{KulischExactFloat.lean}, \texttt{RrnsFaultHealing.lean}, and \texttt{Dsp48e2DualSimd.lean}, eliminating vacuous specifications while proving hardware parameter tightness. A \href{https://research.openie.dev/figures/rust-to-lean-six-kernel-extraction/tightness-boundary-witnesses.png}{PNG copy} is provided.}
+
+\subsubsection{3.1 Three Paired Hardware Safety \& Failure-Boundary Derivations}\label{three-paired-hardware-safety-failure-boundary-derivations}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Module 1 · \texttt{KulischExactFloat.lean} (\texttt{Theorems\ 1–4}, Systolic \texttt{FP32} Significand Ceiling):}
+
+  \begin{itemize}
+  \tightlist
+  \item
+    \emph{Positive Safety Theorem:} For all \(w_k, x_k \in [-127, +127]\) and tile depth \(K \le 512\), \(|w_k x_k| \le 16{,}129\) and \(\left|\sum_{k=1}^{K} w_k x_k\right| \le 512 \times 16{,}129 = 8{,}258{,}048 < 2^{24} = 16{,}777{,}216\), guaranteeing \texttt{binary32RneGrid(acc)\ =\ acc} (\texttt{0} rounding error across sequential, systolic tree, and permuted worker orders).
+  \item
+    \emph{Constructive Tightness Witness:} At \(z = 2^{24} + 1 = 16{,}777{,}217\) in octave \([2^{24}, 2^{25})\) where \texttt{ulp\ =\ 2}, \texttt{binary32RneGrid\ 16777217\ =\ 16777216\ !=\ 16777217}.
+  \end{itemize}
+\item
+  \textbf{Module 2 · \texttt{RrnsFaultHealing.lean} (\texttt{Theorems\ 5–8}, Six-Channel Cosmic-Ray Fault Healing):}
+
+  \begin{itemize}
+  \tightlist
+  \item
+    \emph{Positive Safety Theorem:} Over moduli \(\mathcal{M} = \{241, 247, 251, 253, 255, 256\}\), all \(\binom{6}{2} = 15\) pairs carry explicit small \texttt{Nat} Bézout coprimality certificates \(a u = b v + 1\) with \(u, v \le 127\). Chaining constructive Gauss--Euclid divisibility (\texttt{euclid\_dvd\_pos} / \texttt{euclid\_dvd\_neg}) across the four smallest moduli \(M_{\min,4} = 241 \times 247 \times 251 \times 253 = 3{,}780{,}143{,}081\) proves that for all distinct \(x \neq y\) in \([-1{,}890{,}071{,}540,\; +1{,}890{,}071{,}540]\) (\(|x - y| \le 3{,}780{,}143{,}080 < M_{\min,4}\)), at most \texttt{3} residues can match---so code Hamming distance satisfies \(d_H(x, y) \ge 6 - 3 = 3\), guaranteeing disjoint radius-\texttt{1} single-fault balls (\(\lfloor(d_H - 1)/2\rfloor = 1\)).
+  \item
+    \emph{Constructive Tightness Witness:} Stepping \textbf{\texttt{+1} integer past the symmetric horizon} to \(x = +1{,}890{,}071{,}541\) and \(y = -1{,}890{,}071{,}540\) yields \(x - y = 3{,}780{,}143{,}081 = 241 \times 247 \times 251 \times 253\), causing all four smallest channels to collide simultaneously and collapsing code distance to \textbf{\texttt{rrnsHamming6\ x\ y\ =\ 2}} (\texttt{1}-fault unique decoding lost!).
+  \end{itemize}
+\item
+  \textbf{Module 3 · \texttt{Dsp48e2DualSimd.lean} (\texttt{Theorems\ 9–12}, Dual-\texttt{INT8} Packing on \(27 \times 18\)-Bit \texttt{FPGA} \texttt{DSP}s):}
+
+  \begin{itemize}
+  \tightlist
+  \item
+    \emph{Positive Safety Theorem:} Packing two signed weights \((w_0, w_1) \in [-127, 127]^2\) into the \texttt{27}-bit port \(A = w_0 \cdot 2^{18} + w_1\) and multiplying by shared activation \(x \in [-127, 127]\) on the \texttt{18}-bit port exploits exact bilinearity:
+  \end{itemize}
+\end{enumerate}
+
+\[P_{48} = \sum_{t=1}^{T} (w_{0,t} \cdot 2^{18} + w_{1,t})\,x_t = \left(\sum_{t=1}^{T} w_{0,t} x_t\right) 2^{18} + \underbrace{\sum_{t=1}^{T} w_{1,t} x_t}_{\text{sub}_1}\]
+
+For \(T = 8\) taps, \(|\text{sub}_1| \le 8 \times 16{,}129 = 129{,}032 < 2^{17} = 131{,}072\), so borrow-compensated extraction \(\operatorname{extractLane0}(P_{48}) = (P_{48} + 2^{17}) \div 2^{18}\) and \(\operatorname{extractLane1}(P_{48}) = \operatorname{sext}_{18}(P_{48} \bmod 2^{18})\) recovers both lanes with \textbf{\texttt{0} crosstalk}---lighting up all \texttt{1,248} \texttt{DSP48E2} slices on \texttt{Kria\ KV260} at \texttt{2×} throughput.
+- \emph{Constructive Tightness Witness:} At \textbf{\texttt{T\ =\ 9} taps} with \(w_{1,t} = -127, x_t = +127\), \(\text{sub}_1 = -9 \times 16{,}129 = -145{,}161 < -131{,}072\), overflowing the signed \texttt{18}-bit lower lane and corrupting \texttt{extractLane0} by \texttt{-1} (\texttt{Theorem\ 12}, proving \texttt{8} taps is the exact physical subtile maximum!).
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{3}
+\tightlist
+\item
+  \textbf{Modules 4 \& 5 · \texttt{FlashAttentionAndTraining.lean} (\texttt{Theorems\ 13–16}) \& \texttt{LittleBit2AndCompiledAgency.lean} (\texttt{Theorems\ 17–20}):} Prove \texttt{256}-bit online Base-2 FlashAttention tile-merge associativity, \texttt{E8} \texttt{256\ :\ 36\ =\ 64\ /\ 9\ =\ 7.111×} \texttt{KV}-cache paging compression, \(\Sigma\Delta\) error-feedback \texttt{DC} conservation, \texttt{4}-worker AllReduce invariance, \texttt{FWHT8} dot-product isometry (\texttt{0} runtime multiply ops), copy-head collapse (\texttt{8}) vs.~Hadamard orthogonality (\texttt{0}), \texttt{JouleBit-LUT6} \texttt{6}-column zero-multiply slab exactness (\texttt{0.119\ BPW} floor), and \texttt{N\ \textgreater{}=\ 2} \texttt{JpCT} amortization dominance.
+\end{enumerate}
+
+\subsubsection{\texorpdfstring{3.2 Constructive Gauss--Euclid Proof Structure Without \texttt{Classical.choice} (\texttt{RrnsFaultHealing.lean})}{3.2 Constructive Gauss--Euclid Proof Structure Without Classical.choice (RrnsFaultHealing.lean)}}\label{constructive-gausseuclid-proof-structure-without-classical.choice-rrnsfaulthealing.lean}
+
+Why do standard library number-theory proofs in \texttt{Mathlib} frequently pull \texttt{Classical.choice} and \texttt{Quot.sound} into their axiom footprint? General ring localization, quotient-group isomorphisms (\(\mathbb{Z}/m_1 m_2\mathbb{Z} \cong \mathbb{Z}/m_1\mathbb{Z} \times \mathbb{Z}/m_2\mathbb{Z}\)), and non-constructive existence of greatest-common-divisor linear combinations routinely invoke quotient types or classical decidability \texttt{by\ classical}.
+
+In \texttt{WaiosProofs/RrnsFaultHealing.lean} and \texttt{Dsp48e2DualSimd.lean}, we avoid every quotient and choice axiom by supplying explicit small positive \texttt{Nat} Bézout witnesses (\texttt{u,\ v\ \textless{}=\ 127}) and chaining constructive divisibility directly over \texttt{Nat} and \texttt{Int}:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{/{-}{-} Constructive Gauss{-}Euclid lemma (\textasciigrave{}a * u = b * v + 1\textasciigrave{}, \textasciigrave{}a * x = b * y {-}\textgreater{} ∃ z, x = b * z\textasciigrave{})}
+\NormalTok{    proved with 0 Classical.choice, 0 Quot.sound, and 0 ofReduceBool. {-}/}
+\NormalTok{theorem euclid\_dvd\_pos (a b x y u v : Nat)}
+\NormalTok{    (h\_bez : a * u = b * v + 1)}
+\NormalTok{    (h\_eq  : a * x = b * y) :}
+\NormalTok{    ∃ z : Nat, x = b * z := by}
+\NormalTok{  refine ⟨u * y {-} v * x, ?\_⟩}
+\NormalTok{  {-}{-} Explicit witness \textasciigrave{}z := u * y {-} v * x\textasciigrave{} computed directly from Bézout coefficients!}
+\NormalTok{  ...}
+
+\NormalTok{/{-}{-} Borrow{-}compensated DSP48E2 dual{-}lane extraction (\textasciigrave{}0\textasciigrave{} lane crosstalk on \textasciigrave{}[{-}131072, +131071]\textasciigrave{}). {-}/}
+\NormalTok{def sext18 (r : Int) : Int :=}
+\NormalTok{  if decide (r \textless{} 131072) then r else r {-} 262144}
+
+\NormalTok{def extractLane0 (p48 : Int) : Int := (p48 + 131072) / 262144}
+\NormalTok{def extractLane1 (p48 : Int) : Int := sext18 (p48 \% 262144)}
+
+\NormalTok{theorem dsp48e2\_borrow\_compensated\_extractor\_exact}
+\NormalTok{    (sub0 sub1 : Int) (h\_lo : {-}131072 ≤ sub1) (h\_hi : sub1 \textless{} 131072) :}
+\NormalTok{    let p48 := sub0 * 262144 + sub1}
+\NormalTok{    extractLane0 p48 = sub0 ∧ extractLane1 p48 = sub1}
+\end{Highlighting}
+\end{Shaded}
+
+Constructing the explicit witness \texttt{z\ :=\ u\ *\ y\ -\ v\ *\ x} in \texttt{euclid\_dvd\_pos} has two direct payoffs: (i) the resulting proof term reduces via pure structural recursion in every independent external checker (\texttt{con-leche\ -\/-verified}, \texttt{con-ron\ -\/-verified}, \texttt{nanoda}, and \texttt{lean4lean}) without needing classical axiom schemas, and (ii) every existential proof doubles as a runnable \(O(1)\) syndrome-decoding algorithm for hardware fault recovery!
+
+\subsubsection{\texorpdfstring{3.3 Summary Table of All \texttt{20} Foundational \texttt{waiOS-H27} Theorems and Axiom Audits}{3.3 Summary Table of All 20 Foundational waiOS-H27 Theorems and Axiom Audits}}\label{summary-table-of-all-20-foundational-waios-h27-theorems-and-axiom-audits}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Proof module (\texttt{WaiosProofs/})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Theorem IDs
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Positive safety invariant proved
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Paired \texttt{+1}-step tightness / boundary witness
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Choice / \texttt{ofReduceBool} count
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\texttt{1\ ·\ KulischExactFloat.lean} & \texttt{1}--\texttt{4} & \texttt{INT8×INT8\ ∈\ {[}-16129,\ +16129{]}}; \(K \le 512 \implies |\text{acc}| \le 8{,}258{,}048 < 2^{24}\); \texttt{seq\ =\ tree\ =\ perm} & \(z = 16{,}777{,}217 = 2^{24}+1 \mapsto 16{,}777{,}216 \neq z\) (\texttt{RNE} loss) & \texttt{0} choice · \texttt{0} \texttt{ofReduceBool} \\
+\texttt{2\ ·\ RrnsFaultHealing.lean} & \texttt{5}--\texttt{8} & \texttt{15} Bézout pairs (\(\le 127\)); Gauss--Euclid \texttt{CRT}; \(d_H \ge 3\) on \([-1{,}890{,}071{,}540, +1{,}890{,}071{,}540]\) & \(x = +1{,}890{,}071{,}541,\; y = -1{,}890{,}071{,}540 \implies d_H = 2\) & \texttt{0} choice · \texttt{0} \texttt{ofReduceBool} \\
+\texttt{3\ ·\ Dsp48e2DualSimd.lean} & \texttt{9}--\texttt{12} & \(+2^{17}\) borrow extractor; \(27 \times 18 \to 45\)b bilinearity; \texttt{8}-tap \(|\text{sub}_1| \le 129{,}032 < 2^{17}\) & \texttt{9}-tap extremal \((w_1 = -127, x = 127) \implies -145{,}161 < -131{,}072\) & \texttt{0} choice · \texttt{0} \texttt{ofReduceBool} \\
+\texttt{4\ ·\ FlashAttentionAndTraining.lean} & \texttt{13}--\texttt{16} & \texttt{256}-bit Base-2 online FlashAttention merge associativity; \texttt{E8} \texttt{64/9\ =\ 7.111×} \texttt{KV}; \(\Sigma\Delta\) \texttt{DC}; \texttt{4}-worker AllReduce & Unmerged naive block-max shift drift without \texttt{256}-bit exact rescaling & \texttt{0} choice · \texttt{0} \texttt{ofReduceBool} \\
+\texttt{5\ ·\ LittleBit2AndCompiledAgency.lean} & \texttt{17}--\texttt{20} & \texttt{FWHT8} dot-product isometry; Hadamard \texttt{0} vs.~copy-head \texttt{8}; \texttt{JouleBit-LUT6} \texttt{6}-col slab; \(N \ge 2\) \texttt{JpCT} win & Copy-head rank collapse (\texttt{8} coherent spike) without \texttt{FWHT8} rotation & \texttt{0} choice · \texttt{0} \texttt{ofReduceBool} \\
+\end{longtable}
+}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{\texorpdfstring{4. Six-Kernel Independent Proof Replay and Real \texttt{ornith-1.0-9B} Hardware Payoff (\texttt{H4})}{4. Six-Kernel Independent Proof Replay and Real ornith-1.0-9B Hardware Payoff (H4)}}\label{six-kernel-independent-proof-replay-and-real-ornith-1.0-9b-hardware-payoff-h4}
+
+\subsubsection{\texorpdfstring{4.1 Six-Kernel Verification Matrix (\texttt{58,649} Declarations in \texttt{234.9\ s})}{4.1 Six-Kernel Verification Matrix (58,649 Declarations in 234.9 s)}}\label{six-kernel-verification-matrix-58649-declarations-in-234.9-s}
+
+Exporting the complete declaration environment of \texttt{WaiosProofs} + \texttt{WaiosRingsVerify\_Aeneas} (\texttt{58,649} total kernel declarations) and replaying every universe level, inductive rule, and definitional reduction inside isolated sandboxes (\texttt{scripts/verify\_waios\_lean\_and\_aeneas.py}, \texttt{Measured} {[}9{]}):
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Independent proof checker
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Implementation language \& lineage
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Verification flags \& soundness checks enforced
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Declarations verified (\texttt{waiOS-H27})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Verdict
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{1 · \texttt{Lean\ v4.36.0} Paranoid Kernel} & \texttt{C++} reference kernel & \texttt{lake\ check\ -\/-paranoid} (full environment re-typecheck) & \texttt{58,649} & \textbf{\texttt{PASS} (\texttt{0} \texttt{sorry})} \\
+\textbf{2 · \texttt{lean4lean}} (Carneiro {[}2{]}) & \texttt{Lean\ 4} self-formalized kernel & Independent type-theory spec checking exported \texttt{.olean} graph & \texttt{58,649} & \textbf{\texttt{PASS} (\texttt{0} \texttt{sorry})} \\
+\textbf{3 · \texttt{nanoda}} {[}3{]} & Independent \texttt{Rust} checker & Standalone Rust parser/reducer explicitly barring \texttt{sorryAx} \& \texttt{ofReduceBool} & Full graph & \textbf{\texttt{PASS} (\texttt{0} \texttt{sorryAx})} \\
+\textbf{4 · \texttt{con-leche\ -\/-verified}} & Minimal verified external checker & Strict axiom whitelist (\texttt{{[}{]}} or \texttt{{[}propext{]}} only; \texttt{Classical.choice} flagged) & \texttt{58,647} & \textbf{\texttt{PASS} (\texttt{0} choice)} \\
+\textbf{5 · \texttt{con-ron\ -\/-verified}} & Second independent minimal checker & Disjoint reduction/conversion engine checking every constant & \texttt{58,647} & \textbf{\texttt{PASS} (\texttt{0} choice)} \\
+\textbf{6 · \texttt{Lean\ v4.36.0} Default Kernel} & \texttt{C++} fresh clean build & Clean-room rebuild + \texttt{WaiosRingsVerify\_Aeneas} \texttt{SHA-256} lock & \texttt{58,649} & \textbf{\texttt{PASS} (\texttt{234.9\ s} total)} \\
+\end{longtable}
+}
+
+This identical six-kernel discipline scales across the wider Open Interface Engineering proof estate: \textbf{\texttt{148} \texttt{waiOS} theorems}---comprising \textbf{\texttt{107} Quad-Stack \texttt{seL4} theorems} through \texttt{waiOS-H63} (\texttt{@\ 10060fb}, proving direct signed \texttt{OpSDotAccSat} = bias-cancelled \texttt{OpSUDotAccSat}, \texttt{Slot\ O} \texttt{q24\_raw\_dist\_o\ =\ 0}, \texttt{PD\ \#31}/\texttt{\#32} zero-write \texttt{QnnContext} \texttt{.bin} and bidirectional \texttt{PTP} servo gates, and \texttt{39}-PD + \texttt{3}-VM \texttt{3.70\ MiB} \texttt{128\ µJ} conservation in \href{https://research.openie.dev/papers/sel4-heterogeneous-hil-consensus/}{\texttt{/papers/sel4-heterogeneous-hil-consensus/}}) plus \textbf{\texttt{10} Liquid Silicon theorems} (proving \texttt{Titans} integer \texttt{LoRA} headroom \texttt{68,182,605,824\ \textless{}\ i64::MAX}, disaggregated \texttt{KV} split exactness, and \texttt{Verilog-2005} \texttt{RTL} processing-element equivalence in \href{https://research.openie.dev/papers/liquid-silicon/}{\texttt{/papers/liquid-silicon/}})---alongside \textbf{\texttt{226} \texttt{lut-adapt\ v4.0} theorems} (\texttt{@\ ac0346b}, \textbf{\texttt{1,590} public theorems / \texttt{1,592} theorem and lemma declarations} across four OpenIE repositories {[}10{]}) and \textbf{\texttt{5,393} \texttt{RCE} exported theorem constants} (\texttt{1,264} source declarations inside Linux \texttt{bubblewrap} containers, powering \texttt{Spec\ ⊥\ Impl} software factories at \href{https://research.openie.dev/automation-pipelines/}{\texttt{/automation-pipelines/}} {[}1{]}).
+
+\subsubsection{\texorpdfstring{4.2 Empirical Payoff of \texttt{Theorem\ 19} (\texttt{JouleBit-LUT6}) on Real \texttt{ornith-1.0-9B} Slices (\texttt{waiOS-H28})}{4.2 Empirical Payoff of Theorem 19 (JouleBit-LUT6) on Real ornith-1.0-9B Slices (waiOS-H28)}}\label{empirical-payoff-of-theorem-19-joulebit-lut6-on-real-ornith-1.0-9b-slices-waios-h28}
+
+To verify that zero-axiom extracted and \texttt{6}-kernel-checked arithmetic translates into real silicon energy savings---and to report candidly where extreme sub-bit Walsh truncation hits random-matrix limits---we evaluated the \texttt{JouleBit-LUT6} \texttt{6}-column zero-multiply slab (\texttt{compiled\_agency.rs}) across one localized multi-head operator (\texttt{kurtosis\ =\ 211.41}) and four real \texttt{ornith-1.0-9B} Layer-0 weight projections (\texttt{256\ ×\ 1024}) across \textbf{\texttt{Apple\ M3\ Ultra} (\texttt{XNU\ AMU}), \texttt{AMD\ Zen\ 5} (\texttt{Linux\ RAPL}), and \texttt{NVIDIA\ Jetson\ Thor} (\texttt{TI\ INA238})} (\texttt{Measured}, identical \texttt{BLAKE3\ =\ 7af8ecc1fc587af67db1a575519cc8869f1b760ad4f5d5d7f102f2d42f62b4ce}):
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Projection (\texttt{256\ ×\ 1024})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Weight kurtosis
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\texttt{MultiRing} (\texttt{\textasciitilde{}2.2\ BPW}) \texttt{SNR}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\texttt{LittleBit-2} Walsh (\texttt{0.476\ BPW})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\texttt{Zen\ 5} bitsliced \(\to\) \texttt{LUT6} latency
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\texttt{LUT6} speedup (\texttt{M3U} / \texttt{Zen5} / \texttt{Thor})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\texttt{Zen\ 5} \texttt{RAPL} \texttt{reported\_j} (\texttt{Dense\ BF16} \(\to\) \texttt{LUT6})
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\texttt{canonical\_localized\_multihead} & \texttt{211.41} & \texttt{16.02\ dB} (\texttt{4.251\ BPW}) & \textbf{\texttt{49.34\ dB}} (\texttt{+9.12\ dB} Walsh) & \texttt{72.71} \(\to\) \textbf{\texttt{29.38\ µs}} & \texttt{2.33×} / \textbf{\texttt{2.47×}} / \texttt{2.23×} & \texttt{3,921} \(\to\) \textbf{\texttt{897\ µJ/op} (\texttt{4.37×} cut)} \\
+\texttt{ornith\_9b.in\_proj\_qkv} & \texttt{3.45} & \textbf{\texttt{10.11\ dB}} (\texttt{2.197\ BPW}) & \texttt{1.48\ dB} \emph{(hits \texttt{MP} rank floor!)} & \texttt{69.03} \(\to\) \textbf{\texttt{29.48\ µs}} & \texttt{2.15×} / \textbf{\texttt{2.34×}} / \texttt{2.05×} & \texttt{2,755} \(\to\) \textbf{\texttt{665\ µJ/op} (\texttt{4.14×} cut)} \\
+\texttt{ornith\_9b.out\_proj} & \texttt{5.29} & \textbf{\texttt{10.97\ dB}} (\texttt{2.517\ BPW}) & \texttt{1.28\ dB} \emph{(hits \texttt{MP} rank floor!)} & \texttt{69.34} \(\to\) \textbf{\texttt{29.41\ µs}} & \texttt{2.31×} / \textbf{\texttt{2.36×}} / \texttt{2.07×} & \texttt{2,746} \(\to\) \textbf{\texttt{773\ µJ/op} (\texttt{3.55×} cut)} \\
+\texttt{ornith\_9b.mlp.gate\_proj} & \texttt{3.56} & \textbf{\texttt{10.21\ dB}} (\texttt{2.187\ BPW}) & \texttt{1.18\ dB} \emph{(hits \texttt{MP} rank floor!)} & \texttt{69.49} \(\to\) \textbf{\texttt{29.44\ µs}} & \texttt{2.26×} / \textbf{\texttt{2.36×}} / \texttt{2.07×} & \texttt{2,720} \(\to\) \textbf{\texttt{760\ µJ/op} (\texttt{3.58×} cut)} \\
+\texttt{ornith\_9b.mlp.down\_proj} & \texttt{3.20} & \textbf{\texttt{10.21\ dB}} (\texttt{2.239\ BPW}) & \texttt{1.18\ dB} \emph{(hits \texttt{MP} rank floor!)} & \texttt{68.87} \(\to\) \textbf{\texttt{29.42\ µs}} & \texttt{2.24×} / \textbf{\texttt{2.34×}} / \texttt{2.05×} & \texttt{2,803} \(\to\) \textbf{\texttt{662\ µJ/op} (\texttt{4.23×} cut)} \\
+\end{longtable}
+}
+
+Notice the candid empirical lesson in column 4: ultra-sparse \texttt{0.119–0.476\ BPW} \texttt{LittleBit-2} Walsh spectral coding excels on high-kurtosis localized heads (\texttt{49.34\ dB} at \texttt{kurtosis\ =\ 211.41}), yet collapses to \texttt{1.18–1.48\ dB} on dense low-kurtosis (\texttt{3.20–5.29}) pretrained \texttt{9B} weights whose singular spectrum follows the Marchenko--Pastur (\texttt{MP}) bulk distribution---whereas \texttt{\textasciitilde{}2.2\ BPW} \texttt{MultiRing} + \texttt{JouleBit-LUT6} preserves \texttt{10.11–10.97\ dB} while cutting \texttt{Zen\ 5} \texttt{RAPL} \texttt{reported\_j} by \textbf{\texttt{3.55×–4.23×}} on real \texttt{9B} slices.
+
+\subsubsection{4.3 Reproducible Single-Command Six-Kernel Verification Protocol}\label{reproducible-single-command-six-kernel-verification-protocol}
+
+To ensure external auditors can replay both the \texttt{Charon}/\texttt{Aeneas} zero-axiom check and all six independent \texttt{Lean\ 4.36.0} proof kernels without manual environment assembly, \texttt{scripts/verify\_waios\_lean\_and\_aeneas.py} executes four deterministic stages and emits a cryptographically hashed JSON ledger (\texttt{results/h27\_lean4\_six\_kernel\_and\_aeneas\_proof.json}):
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# 1. Verify exact SHA{-}256 of Aeneas{-}extracted Lean module \& assert 0 external \textasciigrave{}axiom\textasciigrave{} lines:}
+\ExtensionTok{shasum} \AttributeTok{{-}a}\NormalTok{ 256 proofs/WaiosRingsVerify\_Aeneas.lean}
+\CommentTok{\# {-}\textgreater{} ee3c1d522d467b16ce8bd1666fafe411b2fb7f24d7075870010641038f7665c2 (0 external axioms)}
+
+\CommentTok{\# 2. Clean{-}build all WaiosProofs modules under Lean v4.36.0 \& audit \textasciigrave{}\#print axioms\textasciigrave{}:}
+\BuiltInTok{cd}\NormalTok{ proofs }\KeywordTok{\&\&} \ExtensionTok{lake}\NormalTok{ build WaiosProofs}
+
+\CommentTok{\# 3. Replay all 58,649+ declarations across all 6 independent paranoid proof kernels:}
+\ExtensionTok{python3}\NormalTok{ scripts/verify\_waios\_lean\_and\_aeneas.py }\AttributeTok{{-}{-}out}\NormalTok{ results/h27\_lean4\_six\_kernel\_and\_aeneas\_proof.json}
+
+\CommentTok{\# 4. Run 3{-}host JouleBit{-}LUT6 \& real ornith{-}1.0{-}9B JpCT hardware benchmark:}
+\ExtensionTok{cargo}\NormalTok{ run }\AttributeTok{{-}{-}release} \AttributeTok{{-}p}\NormalTok{ waios{-}rings }\AttributeTok{{-}{-}example}\NormalTok{ h28\_real\_9b\_jpct\_and\_deterministic\_null\_bench}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{\texorpdfstring{5. Role in Gate-First \texttt{Spec\ ⊥\ Impl} Software Factories (\texttt{/automation-pipelines/})}{5. Role in Gate-First Spec ⊥ Impl Software Factories (/automation-pipelines/)}}\label{role-in-gate-first-spec-impl-software-factories-automation-pipelines}
+
+In \href{https://research.openie.dev/papers/software-automation-pipelines/}{\emph{Pipelines for Computer Automation of Software Development and Maintenance}} (\href{https://research.openie.dev/automation-pipelines/}{\texttt{/automation-pipelines/}}) {[}1{]}, surveying ``LLM-as-Formalizer'' autoformalization pipelines revealed a subtle Achilles' heel: while a proof assistant's kernel blocks \emph{proof} hallucinations (\texttt{Impl} soundness), an unconstrained neural model translating requirements into \texttt{Lean\ 4} can still emit \emph{vacuous specifications} (\texttt{false\ -\textgreater{}\ P}, dropped edge-case branches, or idealized \texttt{Int} models divorced from \texttt{Rust} machine types).
+
+Combining the four mechanisms established in this paper closes that autoformalization loophole inside unattended software factories:
+
+\[\text{Admit}(P_{\text{Rust}}, \Phi_{\text{Spec}}, W_{\text{Boundary}}) \iff \begin{cases}
+\text{1. } \operatorname{Aeneas}(\operatorname{Charon}(P_{\text{Rust}})) = P_{\text{Lean}} \quad (\text{`0` external axioms}), \\
+\text{2. } \forall k \in \{1..6\},\; \operatorname{Kernel}_k \vdash (P_{\text{Lean}} \models \Phi_{\text{Spec}}) \quad (\text{`0` choice / `ofReduceBool`}), \\
+\text{3. } \forall k \in \{1..6\},\; \operatorname{Kernel}_k \vdash \neg\Phi_{\text{Spec}}(W_{\text{Boundary}}) \quad (\text{non-vacuous `+1` witness}), \\
+\text{4. } \operatorname{MutantKill}(P_{\text{Rust}}, \text{Tests}_{\perp}) = 100.0\% \quad (\text{`Spec` $\perp$ `Impl` AST gate}).
+\end{cases}\]
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Verification failure mode in autonomous coding
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+How naive \texttt{LLM} + unit-test or \texttt{LLM} + single-prover stacks fail
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+How \texttt{Charon}/\texttt{Aeneas} + Paired Witnesses + \texttt{6}-Kernel Replay closes it
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{1 · Shared-context weak test gaming} & \texttt{199\ /\ 200} (\texttt{99.50\%}) broken \texttt{AST} mutants pass naive self-written tests (\texttt{Kit\ \#8} Arm A {[}1{]}) & Context-isolated \texttt{Spec\ ⊥\ Impl} \texttt{100\%} \texttt{AST} Mutant Kill Gate (\texttt{0\ /\ 200} \& \texttt{0\ /\ 800} escapes) \\
+\textbf{2 · Hand-written \texttt{Lean} model drifts from \texttt{Rust} code} & \texttt{Lean} model uses unbounded \texttt{Nat}/\texttt{Int.emod}; \texttt{Rust} panics or corrupts negative \texttt{\%} remainders & \texttt{Charon} + \texttt{Aeneas} extracts actual \texttt{\#!{[}no\_std{]}} \texttt{Rust} \texttt{MIR} (\texttt{Std.I32}/\texttt{I64}/\texttt{U8} \texttt{\%} \& casts) with \texttt{0} axioms \\
+\textbf{3 · Autoformalized \texttt{Lean} theorem is vacuously true} & Contradictory hypotheses (\texttt{h\ :\ x\ \textless{}\ 0\ ∧\ x\ \textgreater{}\ 5}) prove anything (\texttt{0} \texttt{sorry}) & Mandatory paired positive safety proof + \texttt{+1}-step constructive failure witness (\texttt{16,777,217}; \texttt{1,890,071,541}; \texttt{9} taps) \\
+\textbf{4 · \texttt{native\_decide} or single-kernel bug bypass} & \texttt{Lean.ofReduceBool} trusts \texttt{C} compiler; single checker has a reduction bug & \texttt{6\ /\ 6} independent kernels (\texttt{Lean\ paranoid}, \texttt{lean4lean}, \texttt{nanoda}, \texttt{con-leche}, \texttt{con-ron}, \texttt{Lean\ default}) bar \texttt{sorryAx} \& \texttt{ofReduceBool} \\
+\end{longtable}
+}
+
+Across the Open Interface Engineering codebase, this multi-kernel discipline now governs \textbf{\texttt{5,393} \texttt{RCE} theorem constants}, \textbf{\texttt{226} \texttt{lut-adapt} theorems}, and \textbf{\texttt{148} \texttt{waiOS} theorems (\texttt{107} Quad-Stack + \texttt{10} Liquid Silicon + \texttt{31} core; \texttt{1,592} four-repository six-kernel declarations)}---demonstrating that foundational, zero-choice, six-kernel verification is practical at multi-repository scale.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{6. Falsification Criteria and Open Engineering Boundaries}\label{falsification-criteria-and-open-engineering-boundaries}
+
+Every formal-extraction and multi-kernel claim in this study is paired with an explicit refutation condition (\texttt{EXT-F1} to \texttt{EXT-F5}) and honest statement of remaining trust boundaries:
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Falsifier ID
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Claim under test
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Concrete refutation condition
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Current empirical status \& open boundary
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{\texttt{EXT-F1}} · \emph{\texttt{Charon} + \texttt{Aeneas} Translation Fidelity} & \texttt{WaiosRingsVerify\_Aeneas.lean} (\texttt{0} external axioms) faithfully captures the semantics of \texttt{crates/waios-rings-verify/src/lib.rs} & A bug in \texttt{Charon}'s \texttt{MIR\ -\textgreater{}\ LLBC} lowering or \texttt{Aeneas}'s \texttt{Std} integer model produces a \texttt{Lean} definition diverging from compiled \texttt{rustc} execution on any concrete input & Cross-checked by differential property fuzzing between compiled native Rust and \texttt{Lean} evaluation on boundary inputs; \texttt{Charon}/\texttt{Aeneas} itself is not yet self-verified in \texttt{Lean} (an active upstream research goal {[}8{]}) \\
+\textbf{\texttt{EXT-F2}} · \emph{\texttt{MIR}-to-Machine-Code Backend Gap (\texttt{LLVM})} & Proving \texttt{MIR}-extracted \texttt{Lean} definitions eliminates source/model bugs, yet \texttt{rustc}'s \texttt{LLVM} backend still lowers \texttt{MIR} to machine instructions & An \texttt{LLVM} optimization pass miscompiles safe \texttt{\#!{[}no\_std{]}} Rust \texttt{MIR} into defective \texttt{x86\_64}/\texttt{ARM64}/\texttt{RV64} machine code & Mitigated by \texttt{11}-\texttt{ISA} differential \texttt{BLAKE3} execution (\href{https://research.openie.dev/papers/isa-agnostic-computing/}{\texttt{/papers/isa-agnostic-computing/}}) and zero-\texttt{LLVM} direct \texttt{RCE} compilation (\texttt{4} \texttt{ISA}s); full binary-level translation validation (\texttt{seL4} \texttt{AsmRefine} style {[}11{]}) for \texttt{rustc} remains open \\
+\textbf{\texttt{EXT-F3}} · \emph{Scope of \texttt{Aeneas} Extraction Across Full Workspace} & \texttt{7} core ring/packing/gate functions are automatically extracted via \texttt{Aeneas}, while larger \texttt{seL4} / \texttt{WGSL} / \texttt{RTL} system state machines (\texttt{148} \texttt{waiOS} theorems: \texttt{107} Quad-Stack + \texttt{10} Liquid Silicon + \texttt{31} core) use \texttt{Lean} relational models paired with \texttt{Rust} conformance tests & Claiming \texttt{100\%} of lines across GPU \texttt{WGSL} shaders, \texttt{C} Microkit shims, and async networking are \texttt{Aeneas}-extracted today & Explicitly scoped: \texttt{Aeneas} covers pure \texttt{\#!{[}no\_std{]}} safe Rust (\texttt{waios\_rings\_verify}); \texttt{WGSL} compute shaders (\texttt{liquid\_butterfly.wgsl}), \texttt{Verilog-2005} \texttt{RTL} (\texttt{liquid\_silicon\_pe}), and \texttt{C} Microkit shims are verified via \texttt{7}-substrate / \texttt{HIL} \texttt{0}-bit \texttt{BLAKE3} lockstep + \texttt{Lean} capsule predicates \\
+\textbf{\texttt{EXT-F4}} · \emph{Six-Kernel Shared Frontend Surface} & Replaying exported \texttt{.olean} / declaration graphs across \texttt{6} independent kernels eliminates single-kernel typechecker and reducer bugs & A bug in \texttt{.olean} export serialization before the \texttt{6} checkers read the environment drops or alters a theorem statement & Mitigated by inspecting human-readable theorem signatures directly in \texttt{WaiosProofs/*.lean} alongside \texttt{nanoda}'s independent text/export parser and \texttt{SHA-256} manifest locks \\
+\textbf{\texttt{EXT-F5}} · \emph{Marchenko--Pastur Sub-Bit Spectral Ceiling} & \texttt{JouleBit-LUT6} accelerates \texttt{6}-column binary slabs \texttt{2.05×–2.47×}, while \texttt{0.12–0.48\ BPW} Walsh coding only succeeds on structured/high-kurtosis operators & Applying \texttt{0.119\ BPW} \texttt{LittleBit-2} Walsh truncation directly to dense \texttt{kurtosis\ \textasciitilde{}\ 3.2} pretrained \texttt{MLP} matrices without \texttt{MultiRing} / \texttt{Block64-QAT} training degrades \texttt{SNR} to \texttt{\textless{}\ 1.5\ dB} & Candidly documented in Table 4.2 (\texttt{ornith-1.0-9B} \texttt{1.18–1.48\ dB} vs.~\texttt{MultiRing} \texttt{10.11–10.97\ dB}); sub-\texttt{0.5\ BPW} deployment requires \texttt{Block64-QAT} training or crystallized \texttt{R0} skill vaults {[}10{]} \\
+\end{longtable}
+}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{References}\label{references}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Open Interface Engineering, ``Pipelines for Computer Automation of Software Development and Maintenance (\texttt{Kit\ \#8} \texttt{Spec\ ⊥\ Impl} Mutant Gate \& 5,393 Six-Kernel Lean Constants),'' 2026. \href{https://research.openie.dev/papers/software-automation-pipelines/}{/papers/software-automation-pipelines/}
+\item
+  M. Carneiro, ``Lean4Lean: Towards a verified typechecker for Lean, in Lean,'' 2024. arXiv:2403.14064. https://arxiv.org/abs/2403.14064
+\item
+  Nanoda Project and independent Lean 4 external kernel verifiers (\texttt{nanoda\_lib}, \texttt{con-leche}, and \texttt{con-ron} standalone declaration-graph typecheckers barring \texttt{sorryAx} and compiler reflection), 2023--2026. https://github.com/ammkrn/nanoda\_lib
+\item
+  A. VanHattum, D. Schwartz-Narbonne, N. Chong, and A. Sampson, ``Verifying dynamic trait objects in Rust (\texttt{Kani} Rust Verifier),'' in \emph{44th International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP)}, pp.~321--330, 2022. https://model-checking.github.io/kani/
+\item
+  A. Lattuada, T. Hance, C. Cho, M. Brun, I. Subasinghe, Y. Zhou, J. Howell, B. Parno, and C. Hawblitzel, ``Verus: Verifying Rust programs using linear ghost types,'' \emph{Proceedings of the ACM on Programming Languages} 7(OOPSLA1), Article 85, 2023. doi:10.1145/3586037
+\item
+  X. Denis, J.-H. Jourdan, and C. Marché, ``Creusot: A foundry for the deductive verification of Rust programs,'' in \emph{24th International Conference on Formal Engineering Methods (ICFEM)}, pp.~90--105, 2022.
+\item
+  D. Merigoux, N. Kulatova, and K. Bhargavan, ``Hacspec / hax: Succinct, executable, verifiable specifications for high-assurance Rust cryptography,'' Inria \& Cryspen technical reports, 2021--2025. https://hacspec.org
+\item
+  S. Ho and J. Protzenko, ``Aeneas: Rust verification by functional translation (with the Charon MIR-to-LLBC extractor),'' \emph{Proceedings of the ACM on Programming Languages} 6(ICFP), Article 116, pp.~711--741, 2022. doi:10.1145/3547647
+\item
+  Open Interface Engineering, ``Horizons waiOS-H27 \& waiOS-H28: Six-Kernel Choice-Free Lean 4.36.0 Suite, Zero-Axiom Charon/Aeneas Extraction, and JouleBit-LUT6 Real ornith-1.0-9B Evaluation,'' commit \texttt{59e855a}, 2026. \href{https://research.openie.dev/data/}{/data/}
+\item
+  Open Interface Engineering, ``Downward LUT6 Compilation in a Mixture of Limits Cascade (\texttt{226} Six-Kernel Lean 4.36.0 Theorems \& \texttt{1,592} Four-Repo Declarations at \texttt{ac0346b}),'' \texttt{openIE-dev/lut-adapt-ai}, 2026. \href{https://research.openie.dev/papers/lut-adapt/}{/papers/lut-adapt/}
+\item
+  T. Sewell, M. Myreen, and G. Klein, ``Translation validation for a verified OS kernel,'' in \emph{Proceedings of the 34th ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)}, pp.~471--482, 2013. doi:10.1145/2491956.2462183
+\end{enumerate}
+
+\end{document}

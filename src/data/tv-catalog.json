@@ -1,8 +1,8 @@
 {
   "title": "OpenIE Research TV Catalog",
   "version": "3.5.0",
-  "study_count": 38,
-  "film_count": 152,
+  "study_count": 40,
+  "film_count": 160,
   "tiers": [
     "15s",
     "45s",
@@ -414,9 +414,760 @@
       }
     },
     {
+      "id": "universal-coding-basis",
+      "title": "The 64-Element Minimum Basis Nucleus (N64) and Neutral Deterministic Design Control Plane (Lux): Irreducible Software Generators, Spec-Isolated Mutant Crucibles, and Sub-Millisecond UI Verification",
+      "short_title": "Universal Coding Basis (N64 & Lux)",
+      "category": "Reality Code Engine",
+      "paper_url": "/papers/universal-coding-basis/",
+      "pdf_url": "/pdfs/universal-coding-basis.pdf",
+      "figures_url": "/constellation/",
+      "about_url": "/about/universal-coding-basis/",
+      "tutorial_lab_id": "lab-06-rce-world-coding",
+      "narrator_name": "Lem",
+      "narrator_profile": "Systems Engineer · Filipino English",
+      "plain_bullets": [
+        "Sixty-four orthogonal computer-science building blocks pack into one sixty-four-bit mask and a ten-thousand-two-hundred-forty-bit hologram, spanned completely by twenty-four canonical software molecules across forty-eight languages.",
+        "Lossless coalgebraic compilation hits two hundred forty of two hundred forty bit-exact runs, kills all five hundred twelve isolated code mutants, and repairs twelve workspace bugs using zero model tokens.",
+        "The neutral Lux design gate checks generated user interfaces against open design tokens and accessibility rules in roughly three hundred nine microseconds per screen, catching all fifty defective screens automatically."
+      ],
+      "headline_metric": "64-Bit N64 Basis (240/240 Omni · 512/512 Mutants) · ~309 µs/Screen Lux Gate",
+      "epistemic_tags": [
+        "T",
+        "E",
+        "M"
+      ],
+      "energy_tier": "Board Shunt & Sub-ms CPU Gate",
+      "energy_disclosure": "Signed Provenance · Self-Checked (ucb-form v0.9.0 & lux-gate). Jetson Thor INA3221 9.17 nJ G0 lookup vs 0.357 J cold RepoFormJepa (measured_j) stays strictly separate from ~309 µs/screen CPU checks.",
+      "cutaway_3d": "16_n64_lux_basis_lattice",
+      "poster_url": "/media/tv/posters/universal-coding-basis-poster.jpg",
+      "tiers": {
+        "15s": {
+          "video_url": "/media/tv/films/universal-coding-basis-15s.mp4",
+          "vtt_url": "/media/tv/captions/universal-coding-basis-15s.vtt",
+          "duration_s": 39.85,
+          "bytes": 6880390,
+          "sha256": "360f5e99e8a8a0676d6505cc749e14e87f8fe4899a8627623de39492b5819983",
+          "blake3": "bbd5a7738424e7e14f5e28e21cb7e41d0968f3478435cb7cb7b2d8e428e273d3",
+          "hook": "Three plain-language takeaways on Study #39: the 64-element N64 minimum coding basis, 240/240 polyglot omni execution with 512/512 mutant kills, and the ~309-microsecond Lux UI gate.",
+          "transcript": "First, sixty-four orthogonal computer-science building blocks pack into one sixty-four-bit mask and a ten-thousand-two-hundred-forty-bit hologram, spanned completely by twenty-four canonical software molecules across forty-eight languages. Second, lossless coalgebraic compilation hits two hundred forty of two hundred forty bit-exact runs, kills all five hundred twelve isolated code mutants, and repairs twelve workspace bugs using zero model tokens. Third, the neutral Lux design gate checks generated user interfaces against open design tokens and accessibility rules in roughly three hundred nine microseconds per screen, catching all fifty defective screens automatically.",
+          "cues": [
+            {
+              "start": 0.24,
+              "end": 8.142,
+              "text": "First, sixty-four orthogonal computer-science building blocks pack into one sixty-four-bit mask and a ten-thousand-two-hundred-forty-bit hologram,"
+            },
+            {
+              "start": 8.142,
+              "end": 13.121,
+              "text": "spanned completely by twenty-four canonical software molecules across forty-eight languages."
+            },
+            {
+              "start": 13.461,
+              "end": 19.563,
+              "text": "Second, lossless coalgebraic compilation hits two hundred forty of two hundred forty bit-exact runs,"
+            },
+            {
+              "start": 19.563,
+              "end": 26.336,
+              "text": "kills all five hundred twelve isolated code mutants, and repairs twelve workspace bugs using zero model tokens."
+            },
+            {
+              "start": 26.676,
+              "end": 32.256,
+              "text": "Third, the neutral Lux design gate checks generated user interfaces against open design tokens and"
+            },
+            {
+              "start": 32.256,
+              "end": 39.43,
+              "text": "accessibility rules in roughly three hundred nine microseconds per screen, catching all fifty defective screens automatically."
+            }
+          ]
+        },
+        "45s": {
+          "video_url": "/media/tv/films/universal-coding-basis-45s.mp4",
+          "vtt_url": "/media/tv/captions/universal-coding-basis-45s.vtt",
+          "duration_s": 76.12,
+          "bytes": 9450697,
+          "sha256": "e617851ae7a6194614e1c26b4fdd446d04080c1d05480a912d572609f1d266bd",
+          "blake3": "577057b0db63ea639f3dc5d7458be410ff51835a8da4043babf879f0dc24cb9f",
+          "hook": "How the 64-element N64 basis and 5-crate Lux design control plane verify code across 48 languages and fix defective AI UI screens in ~309 microseconds with zero model calls.",
+          "transcript": "First, sixty-four orthogonal computer-science building blocks pack into one sixty-four-bit mask and a ten-thousand-two-hundred-forty-bit hologram, spanned completely by twenty-four canonical software molecules across forty-eight languages. Second, lossless coalgebraic compilation hits two hundred forty of two hundred forty bit-exact runs, kills all five hundred twelve isolated code mutants, and repairs twelve workspace bugs using zero model tokens. Third, the neutral Lux design gate checks generated user interfaces against open design tokens and accessibility rules in roughly three hundred nine microseconds per screen, catching all fifty defective screens automatically. Instead of treating forty-eight programming languages as disconnected silos, ucb-form version zero point nine lowers nameless coalgebraic forms across four processor architectures plus WebAssembly thirty-two, passing all two hundred forty bit-exact runs and killing all five hundred twelve context-isolated mutants. On Jetson Thor rail sensors, an indexed G0 lookup draws nine point one seven nanojoules versus zero point three five seven joules cold, unprompted workspace sweeps repair twelve of twelve defects at zero tokens, and Lux auto-fixes ninety-four point three percent of UI violations.",
+          "cues": [
+            {
+              "start": 0.28,
+              "end": 8.182,
+              "text": "First, sixty-four orthogonal computer-science building blocks pack into one sixty-four-bit mask and a ten-thousand-two-hundred-forty-bit hologram,"
+            },
+            {
+              "start": 8.182,
+              "end": 13.161,
+              "text": "spanned completely by twenty-four canonical software molecules across forty-eight languages."
+            },
+            {
+              "start": 13.581,
+              "end": 19.683,
+              "text": "Second, lossless coalgebraic compilation hits two hundred forty of two hundred forty bit-exact runs,"
+            },
+            {
+              "start": 19.683,
+              "end": 26.456,
+              "text": "kills all five hundred twelve isolated code mutants, and repairs twelve workspace bugs using zero model tokens."
+            },
+            {
+              "start": 26.876,
+              "end": 32.456,
+              "text": "Third, the neutral Lux design gate checks generated user interfaces against open design tokens and"
+            },
+            {
+              "start": 32.456,
+              "end": 39.63,
+              "text": "accessibility rules in roughly three hundred nine microseconds per screen, catching all fifty defective screens automatically."
+            },
+            {
+              "start": 40.05,
+              "end": 45.965,
+              "text": "Instead of treating forty-eight programming languages as disconnected silos, ucb-form version zero point"
+            },
+            {
+              "start": 45.965,
+              "end": 52.278,
+              "text": "nine lowers nameless coalgebraic forms across four processor architectures plus WebAssembly thirty-two, passing"
+            },
+            {
+              "start": 52.278,
+              "end": 57.852,
+              "text": "all two hundred forty bit-exact runs and killing all five hundred twelve context-isolated mutants."
+            },
+            {
+              "start": 58.272,
+              "end": 63.01,
+              "text": "On Jetson Thor rail sensors, an indexed G0 lookup draws nine point one seven"
+            },
+            {
+              "start": 63.01,
+              "end": 69.431,
+              "text": "nanojoules versus zero point three five seven joules cold, unprompted workspace sweeps repair twelve of"
+            },
+            {
+              "start": 69.431,
+              "end": 75.603,
+              "text": "twelve defects at zero tokens, and Lux auto-fixes ninety-four point three percent of UI violations."
+            }
+          ]
+        },
+        "90s": {
+          "video_url": "/media/tv/films/universal-coding-basis-90s.mp4",
+          "vtt_url": "/media/tv/captions/universal-coding-basis-90s.vtt",
+          "duration_s": 124.17,
+          "bytes": 13328900,
+          "sha256": "c940bb01cbe12cd78fc9d5c23e10ac0d63bd9a05b4cb78c5cf1eafde872fae56",
+          "blake3": "e53be61815241f7231ac6c50dda38c9094a2d07608ad6255cf9e6b759e422fee",
+          "hook": "Ninety-second full briefing on the 8x8 N64 minimum basis nucleus, cleanroom-receipt/1 polyglot compilation, Spec-isolated mutant crucibles, SWE-sweep, and the W3C DTCG / A2UI 1.0 Lux gate.",
+          "transcript": "First, sixty-four orthogonal computer-science building blocks pack into one sixty-four-bit mask and a ten-thousand-two-hundred-forty-bit hologram, spanned completely by twenty-four canonical software molecules across forty-eight languages. Second, lossless coalgebraic compilation hits two hundred forty of two hundred forty bit-exact runs, kills all five hundred twelve isolated code mutants, and repairs twelve workspace bugs using zero model tokens. Third, the neutral Lux design gate checks generated user interfaces against open design tokens and accessibility rules in roughly three hundred nine microseconds per screen, catching all fifty defective screens automatically. Rigid starter templates break as soon as product requirements evolve, while raw token generation rewrites the same control, state, concurrency, and security patterns millions of times and catches barely four point seven percent of cross-file defects when unprompted. N64 factors computation into eight orthogonal eight-element strata—Value, Control, State, Relational, Time, Capability, Interface, and Verification—packed into one sixty-four-bit word, reaching two hundred forty of two hundred forty bit-exact omni runs across forty-eight languages under cleanroom-receipt version one. Context-isolated EARS specifications kill five hundred twelve of five hundred twelve semantic mutants while SWE-sweep hits one hundred percent precision and recall across twenty workspaces. In parallel, five pure-Rust Lux crates check Claude Design, Stitch, v0, Cursor, and Figma Make against W3C DTCG, Figma, Penpot, DESIGN dot M D, and A2UI one point zero in three hundred nine microseconds per screen. Every hardware claim names its exact rail: nine point one seven nanojoules net G0 lookup versus zero point three five seven joules cold RepoFormJepa comes from Jetson Thor TI INA3221 rail sensors under Signed Provenance, Self-Checked, strictly separate from CPU microsecond checks.",
+          "cues": [
+            {
+              "start": 0.32,
+              "end": 8.222,
+              "text": "First, sixty-four orthogonal computer-science building blocks pack into one sixty-four-bit mask and a ten-thousand-two-hundred-forty-bit hologram,"
+            },
+            {
+              "start": 8.222,
+              "end": 13.201,
+              "text": "spanned completely by twenty-four canonical software molecules across forty-eight languages."
+            },
+            {
+              "start": 13.681,
+              "end": 19.783,
+              "text": "Second, lossless coalgebraic compilation hits two hundred forty of two hundred forty bit-exact runs,"
+            },
+            {
+              "start": 19.783,
+              "end": 26.556,
+              "text": "kills all five hundred twelve isolated code mutants, and repairs twelve workspace bugs using zero model tokens."
+            },
+            {
+              "start": 27.036,
+              "end": 32.616,
+              "text": "Third, the neutral Lux design gate checks generated user interfaces against open design tokens and"
+            },
+            {
+              "start": 32.616,
+              "end": 39.79,
+              "text": "accessibility rules in roughly three hundred nine microseconds per screen, catching all fifty defective screens automatically."
+            },
+            {
+              "start": 40.27,
+              "end": 44.654,
+              "text": "Rigid starter templates break as soon as product requirements evolve, while raw"
+            },
+            {
+              "start": 44.654,
+              "end": 50.038,
+              "text": "token generation rewrites the same control, state, concurrency, and security patterns millions of"
+            },
+            {
+              "start": 50.038,
+              "end": 54.921,
+              "text": "times and catches barely four point seven percent of cross-file defects when unprompted."
+            },
+            {
+              "start": 55.401,
+              "end": 62.213,
+              "text": "N64 factors computation into eight orthogonal eight-element strata—Value, Control, State, Relational, Time,"
+            },
+            {
+              "start": 62.213,
+              "end": 68.96,
+              "text": "Capability, Interface, and Verification—packed into one sixty-four-bit word, reaching two hundred forty of"
+            },
+            {
+              "start": 68.96,
+              "end": 75.517,
+              "text": "two hundred forty bit-exact omni runs across forty-eight languages under cleanroom-receipt version one."
+            },
+            {
+              "start": 75.997,
+              "end": 86.88,
+              "text": "Context-isolated EARS specifications kill five hundred twelve of five hundred twelve semantic mutants while SWE-sweep hits one hundred percent precision"
+            },
+            {
+              "start": 86.88,
+              "end": 96.259,
+              "text": "and recall across twenty workspaces. In parallel, five pure-Rust Lux crates check Claude Design, Stitch, v0, Cursor, and Figma Make"
+            },
+            {
+              "start": 96.259,
+              "end": 104.779,
+              "text": "against W3C DTCG, Figma, Penpot, DESIGN dot M D, and A2UI one point zero in three hundred nine microseconds per screen."
+            },
+            {
+              "start": 105.259,
+              "end": 110.567,
+              "text": "Every hardware claim names its exact rail: nine point one seven nanojoules net G0"
+            },
+            {
+              "start": 110.567,
+              "end": 116.399,
+              "text": "lookup versus zero point three five seven joules cold RepoFormJepa comes from Jetson Thor"
+            },
+            {
+              "start": 116.399,
+              "end": 123.541,
+              "text": "TI INA3221 rail sensors under Signed Provenance, Self-Checked, strictly separate from CPU microsecond checks."
+            }
+          ]
+        },
+        "180s": {
+          "video_url": "/media/tv/films/universal-coding-basis-180s.mp4",
+          "vtt_url": "/media/tv/captions/universal-coding-basis-180s.vtt",
+          "duration_s": 192.4,
+          "bytes": 23028752,
+          "sha256": "bec18bc00e7fdeb02ea1a80f344066fd69505d65dfd6cb7cd22ff84daf963078",
+          "blake3": "5d81da2aac09e8dcce3a1cbff742c2efe4d35c2d08d524993d73cb9bfaa01a3f",
+          "hook": "Three-minute 3D deep cut into Study #39: the 8x8 N64 minimum basis lattice, 10,240-bit Amorphic VSA hologram, 48-language ucb-form v0.9.0 omni compiler, 512/512 Spec ⊥ Impl crucible, Post-Git OFPN, and ~309 µs/screen Lux UI gate.",
+          "transcript": "First, sixty-four orthogonal computer-science building blocks pack into one sixty-four-bit mask and a ten-thousand-two-hundred-forty-bit hologram, spanned completely by twenty-four canonical software molecules across forty-eight languages. Second, lossless coalgebraic compilation hits two hundred forty of two hundred forty bit-exact runs, kills all five hundred twelve isolated code mutants, and repairs twelve workspace bugs using zero model tokens. Third, the neutral Lux design gate checks generated user interfaces against open design tokens and accessibility rules in roughly three hundred nine microseconds per screen, catching all fifty defective screens automatically. Modern engineering teams face a twin failure mode: code generators emit plausible syntax that hides semantic boundary bugs across files, while visual generators emit polished screens that silently break design tokens, contrast ratios, focus order, and structured agent-to-UI contracts. Just as twenty-four chemical building blocks assemble complex living tissue without inventing new elements per species, N64 packs sixty-four irreducible computer-science generators across eight strata into a single sixty-four-bit mask—all sixty-four bits exercised across twenty-four canonical software molecules with zero dead atoms. Lowering surface syntax into nameless De Bruijn coalgebraic forms paired with a ten-thousand-two-hundred-forty-bit Amorphic vector hologram eliminates variable-renaming noise, delivers zero merge conflicts versus twelve Git diff3 conflicts, and executes two hundred forty of two hundred forty polyglot runs bit-identically across forty-eight languages. To prevent tests from mirroring buggy code, our crucible isolates EARS specifications strictly away from implementation syntax trees, killing all five hundred twelve semantic mutants. Across twenty multi-file workspaces, unprompted SWE-sweep reaches one hundred percent precision and recall and applies twelve of twelve copy-on-write repairs using zero model tokens, compared with roughly four point seven percent for raw token scanning. This three-dimensional cutaway reveals the eight-by-eight N64 basis lattice feeding the five-crate pure-Rust Lux gate. Whether screens arrive from Claude Design, Stitch, v0, Cursor, or Figma Make, Lux verifies W3C DTCG tokens, Figma, Penpot, DESIGN dot M D, and Google A2UI one point zero in roughly three hundred nine microseconds per screen—zero model calls, zero of fifty false blocks, fifty of fifty defective screens caught, and ninety-four point three percent deterministic auto-repair. Physical energy figures remain strictly separated by instrument: Jetson AGX Thor TI INA3221 rail sensors measured nine point one seven nanojoules net dynamic energy for an indexed G0 lookup versus zero point three five seven joules for a cold RepoFormJepa pass, while AMD Kria KV260 INA260 sampled eleven thousand four hundred twenty-eight picojoules at the commit gate. Inspect full source sheets and cleanroom receipts at research.openie.dev under Signed Provenance, Self-Checked.",
+          "cues": [
+            {
+              "start": 0.36,
+              "end": 8.262,
+              "text": "First, sixty-four orthogonal computer-science building blocks pack into one sixty-four-bit mask and a ten-thousand-two-hundred-forty-bit hologram,"
+            },
+            {
+              "start": 8.262,
+              "end": 13.241,
+              "text": "spanned completely by twenty-four canonical software molecules across forty-eight languages."
+            },
+            {
+              "start": 13.781,
+              "end": 19.883,
+              "text": "Second, lossless coalgebraic compilation hits two hundred forty of two hundred forty bit-exact runs,"
+            },
+            {
+              "start": 19.883,
+              "end": 26.656,
+              "text": "kills all five hundred twelve isolated code mutants, and repairs twelve workspace bugs using zero model tokens."
+            },
+            {
+              "start": 27.196,
+              "end": 32.776,
+              "text": "Third, the neutral Lux design gate checks generated user interfaces against open design tokens and"
+            },
+            {
+              "start": 32.776,
+              "end": 39.95,
+              "text": "accessibility rules in roughly three hundred nine microseconds per screen, catching all fifty defective screens automatically."
+            },
+            {
+              "start": 40.49,
+              "end": 45.843,
+              "text": "Modern engineering teams face a twin failure mode: code generators emit plausible syntax"
+            },
+            {
+              "start": 45.843,
+              "end": 51.5,
+              "text": "that hides semantic boundary bugs across files, while visual generators emit polished screens"
+            },
+            {
+              "start": 51.5,
+              "end": 57.704,
+              "text": "that silently break design tokens, contrast ratios, focus order, and structured agent-to-UI contracts."
+            },
+            {
+              "start": 58.244,
+              "end": 64.347,
+              "text": "Just as twenty-four chemical building blocks assemble complex living tissue without inventing new elements"
+            },
+            {
+              "start": 64.347,
+              "end": 70.509,
+              "text": "per species, N64 packs sixty-four irreducible computer-science generators across eight strata into a single"
+            },
+            {
+              "start": 70.509,
+              "end": 77.361,
+              "text": "sixty-four-bit mask—all sixty-four bits exercised across twenty-four canonical software molecules with zero dead atoms."
+            },
+            {
+              "start": 77.901,
+              "end": 84.793,
+              "text": "Lowering surface syntax into nameless De Bruijn coalgebraic forms paired with a ten-thousand-two-hundred-forty-bit Amorphic"
+            },
+            {
+              "start": 84.793,
+              "end": 91.293,
+              "text": "vector hologram eliminates variable-renaming noise, delivers zero merge conflicts versus twelve Git diff3 conflicts,"
+            },
+            {
+              "start": 91.293,
+              "end": 97.513,
+              "text": "and executes two hundred forty of two hundred forty polyglot runs bit-identically across forty-eight languages."
+            },
+            {
+              "start": 98.053,
+              "end": 106.833,
+              "text": "To prevent tests from mirroring buggy code, our crucible isolates EARS specifications strictly away from implementation syntax trees, killing all"
+            },
+            {
+              "start": 106.833,
+              "end": 116.279,
+              "text": "five hundred twelve semantic mutants. Across twenty multi-file workspaces, unprompted SWE-sweep reaches one hundred percent precision and recall and applies"
+            },
+            {
+              "start": 116.279,
+              "end": 124.393,
+              "text": "twelve of twelve copy-on-write repairs using zero model tokens, compared with roughly four point seven percent for raw token scanning."
+            },
+            {
+              "start": 124.933,
+              "end": 137.406,
+              "text": "This three-dimensional cutaway reveals the eight-by-eight N64 basis lattice feeding the five-crate pure-Rust Lux gate. Whether screens arrive from Claude Design, Stitch, v0, Cursor,"
+            },
+            {
+              "start": 137.406,
+              "end": 146.433,
+              "text": "or Figma Make, Lux verifies W3C DTCG tokens, Figma, Penpot, DESIGN dot M D, and Google A2UI one point zero in roughly three hundred"
+            },
+            {
+              "start": 146.433,
+              "end": 158.7,
+              "text": "nine microseconds per screen—zero model calls, zero of fifty false blocks, fifty of fifty defective screens caught, and ninety-four point three percent deterministic auto-repair."
+            },
+            {
+              "start": 159.24,
+              "end": 169.835,
+              "text": "Physical energy figures remain strictly separated by instrument: Jetson AGX Thor TI INA3221 rail sensors measured nine point one seven nanojoules net dynamic"
+            },
+            {
+              "start": 169.835,
+              "end": 178.675,
+              "text": "energy for an indexed G0 lookup versus zero point three five seven joules for a cold RepoFormJepa pass, while AMD Kria KV260 INA260"
+            },
+            {
+              "start": 178.675,
+              "end": 191.632,
+              "text": "sampled eleven thousand four hundred twenty-eight picojoules at the commit gate. Inspect full source sheets and cleanroom receipts at research.openie.dev under Signed Provenance, Self-Checked."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "residual-fabric-utilization",
+      "title": "After the Language-to-Machine Mapping Closes: Residual Fabric Utilization, Gear-Leakage Accounting, and Workload Break-Even Falsifiers",
+      "short_title": "Residual Fabric Utilization & Break-Even",
+      "category": "Foundations & Thermodynamics",
+      "paper_url": "/papers/residual-fabric-utilization/",
+      "pdf_url": "/pdfs/residual-fabric-utilization.pdf",
+      "figures_url": "/constellation/",
+      "about_url": "/about/residual-fabric-utilization/",
+      "tutorial_lab_id": "lab-13-compiled-agency",
+      "narrator_name": "George",
+      "narrator_profile": "Warm Storyteller · British English",
+      "plain_bullets": [
+        "Scaling model parameters builds denser Tycho observation tables, whereas seeking Kepler's ellipse maps two hundred seventy measured grammars onto known low-entropy machine instructions without re-deriving loops statistically.",
+        "Once surface language-to-machine semantics close, five non-linguistic fabric problems remain genuinely open: parallel scheduling, shared-memory hazard freedom, cache-hierarchy dataflow, nanosecond clock synchronization, and novel algorithm topologies.",
+        "The six-gear cascade keeps G0 through G2 leak-free, restricts G3 FormJEPA strictly to zero-authority search steering with zero of ninety-six false admissions, and tests real-workload break-even M-star."
+      ],
+      "headline_metric": "Kepler vs Tycho · R1–R5 Fabric Axes · 0/96 G3 Escape · 60–80% G0/G1 Falsifier",
+      "epistemic_tags": [
+        "T",
+        "E",
+        "M"
+      ],
+      "energy_tier": "Board Shunt & Break-Even Ledger",
+      "energy_disclosure": "Signed Provenance · Self-Checked (RFU-F1..RFU-F5). Separates Thor INA3221 9.17 nJ G0 lookup vs 0.357 J cold pass (measured_j), QCM6490 31.74x KV decode (reported_j), and M* break-even math.",
+      "cutaway_3d": "17_kepler_ellipse_fabric_gears",
+      "poster_url": "/media/tv/posters/residual-fabric-utilization-poster.jpg",
+      "tiers": {
+        "15s": {
+          "video_url": "/media/tv/films/residual-fabric-utilization-15s.mp4",
+          "vtt_url": "/media/tv/captions/residual-fabric-utilization-15s.vtt",
+          "duration_s": 42.1,
+          "bytes": 5872229,
+          "sha256": "d70d57c2f90413ab536db9f5ac9e31a0494c7f567c3d2522130010242adf5269",
+          "blake3": "d8e5fe4921b0e31dd7c0fa9b7994ac49bdc364baa5f9c7edc8abdcffda230c8d",
+          "hook": "Three plain-language takeaways on Study #40: Kepler's ellipse versus Tycho's corpus table, the five open R1–R5 fabric utilization problems, and 6-gear break-even falsifiers.",
+          "transcript": "First, scaling model parameters builds denser Tycho observation tables, whereas seeking Kepler's ellipse maps two hundred seventy measured grammars onto known low-entropy machine instructions without re-deriving loops statistically. Second, once surface language-to-machine semantics close, five non-linguistic fabric problems remain genuinely open: parallel scheduling, shared-memory hazard freedom, cache-hierarchy dataflow, nanosecond clock synchronization, and novel algorithm topologies. Third, the six-gear cascade keeps G0 through G2 leak-free, restricts G3 FormJEPA strictly to zero-authority search steering with zero of ninety-six false admissions, and tests real-workload break-even M-star.",
+          "cues": [
+            {
+              "start": 0.24,
+              "end": 3.952,
+              "text": "First, scaling model parameters builds denser Tycho observation tables,"
+            },
+            {
+              "start": 3.952,
+              "end": 12.317,
+              "text": "whereas seeking Kepler's ellipse maps two hundred seventy measured grammars onto known low-entropy machine instructions without re-deriving loops statistically."
+            },
+            {
+              "start": 12.657,
+              "end": 19.602,
+              "text": "Second, once surface language-to-machine semantics close, five non-linguistic fabric problems remain genuinely open:"
+            },
+            {
+              "start": 19.602,
+              "end": 28.104,
+              "text": "parallel scheduling, shared-memory hazard freedom, cache-hierarchy dataflow, nanosecond clock synchronization, and novel algorithm topologies."
+            },
+            {
+              "start": 28.444,
+              "end": 32.153,
+              "text": "Third, the six-gear cascade keeps G0 through G2 leak-free,"
+            },
+            {
+              "start": 32.153,
+              "end": 41.682,
+              "text": "restricts G3 FormJEPA strictly to zero-authority search steering with zero of ninety-six false admissions, and tests real-workload break-even M-star."
+            }
+          ]
+        },
+        "45s": {
+          "video_url": "/media/tv/films/residual-fabric-utilization-45s.mp4",
+          "vtt_url": "/media/tv/captions/residual-fabric-utilization-45s.vtt",
+          "duration_s": 76.03,
+          "bytes": 9139391,
+          "sha256": "e5de7a7b761c84b83975af25f2b7f9c5048096c35f747774e2cb82cfc1ba069e",
+          "blake3": "9fb6bc437f6e3074402e86766c139c5767737d08cdc6721ba6065af8e2edf315",
+          "hook": "Why 'AI coding' names the token-loop interface rather than the known ISA destination, where G3/G4 earn their cost across R1–R5 fabric utilization, and how M* tests commercial break-even.",
+          "transcript": "First, scaling model parameters builds denser Tycho observation tables, whereas seeking Kepler's ellipse maps two hundred seventy measured grammars onto known low-entropy machine instructions without re-deriving loops statistically. Second, once surface language-to-machine semantics close, five non-linguistic fabric problems remain genuinely open: parallel scheduling, shared-memory hazard freedom, cache-hierarchy dataflow, nanosecond clock synchronization, and novel algorithm topologies. Third, the six-gear cascade keeps G0 through G2 leak-free, restricts G3 FormJEPA strictly to zero-authority search steering with zero of ninety-six false admissions, and tests real-workload break-even M-star. Calling the field AI coding names the goal after the autoregressive token interface. Every programming language is a historical door into the same fully specified instruction-set machine, so re-deriving basic loops from corpus statistics is a category error. Generative search earns its joules proposing schedules across five open fabric axes—such as sixty-seven-times faster shared-SRAM butterflies, thirty-one-point-seven-four-times leaner KV decode, and forty-nanosecond clock servos—before verified winners crystallize permanently into nine-nanojoule G0 lookups.",
+          "cues": [
+            {
+              "start": 0.28,
+              "end": 3.992,
+              "text": "First, scaling model parameters builds denser Tycho observation tables,"
+            },
+            {
+              "start": 3.992,
+              "end": 12.357,
+              "text": "whereas seeking Kepler's ellipse maps two hundred seventy measured grammars onto known low-entropy machine instructions without re-deriving loops statistically."
+            },
+            {
+              "start": 12.777,
+              "end": 19.722,
+              "text": "Second, once surface language-to-machine semantics close, five non-linguistic fabric problems remain genuinely open:"
+            },
+            {
+              "start": 19.722,
+              "end": 28.224,
+              "text": "parallel scheduling, shared-memory hazard freedom, cache-hierarchy dataflow, nanosecond clock synchronization, and novel algorithm topologies."
+            },
+            {
+              "start": 28.644,
+              "end": 32.353,
+              "text": "Third, the six-gear cascade keeps G0 through G2 leak-free,"
+            },
+            {
+              "start": 32.353,
+              "end": 41.882,
+              "text": "restricts G3 FormJEPA strictly to zero-authority search steering with zero of ninety-six false admissions, and tests real-workload break-even M-star."
+            },
+            {
+              "start": 42.302,
+              "end": 46.348,
+              "text": "Calling the field AI coding names the goal after the autoregressive token"
+            },
+            {
+              "start": 46.348,
+              "end": 51.226,
+              "text": "interface. Every programming language is a historical door into the same fully specified"
+            },
+            {
+              "start": 51.226,
+              "end": 56.492,
+              "text": "instruction-set machine, so re-deriving basic loops from corpus statistics is a category error."
+            },
+            {
+              "start": 56.912,
+              "end": 65.483,
+              "text": "Generative search earns its joules proposing schedules across five open fabric axes—such as sixty-seven-times faster shared-SRAM butterflies,"
+            },
+            {
+              "start": 65.483,
+              "end": 75.513,
+              "text": "thirty-one-point-seven-four-times leaner KV decode, and forty-nanosecond clock servos—before verified winners crystallize permanently into nine-nanojoule G0 lookups."
+            }
+          ]
+        },
+        "90s": {
+          "video_url": "/media/tv/films/residual-fabric-utilization-90s.mp4",
+          "vtt_url": "/media/tv/captions/residual-fabric-utilization-90s.vtt",
+          "duration_s": 114.03,
+          "bytes": 11305673,
+          "sha256": "3d3bd95201f8b0c2531ff7a2afc01c966271885946960ff242361e631fa07f6b",
+          "blake3": "9c08b9843ab6ea2ff5f98c19e1aff2acd2bded396bd897243d6572e22de9209f",
+          "hook": "Ninety-second full briefing on Study #40: the Kepler vs Tycho framing, 270/270 measured grammar ladder, R1–R5 residual fabric axes, G0–G5 leakage accounting, and falsifiers RFU-F1 through RFU-F5.",
+          "transcript": "First, scaling model parameters builds denser Tycho observation tables, whereas seeking Kepler's ellipse maps two hundred seventy measured grammars onto known low-entropy machine instructions without re-deriving loops statistically. Second, once surface language-to-machine semantics close, five non-linguistic fabric problems remain genuinely open: parallel scheduling, shared-memory hazard freedom, cache-hierarchy dataflow, nanosecond clock synchronization, and novel algorithm topologies. Third, the six-gear cascade keeps G0 through G2 leak-free, restricts G3 FormJEPA strictly to zero-authority search steering with zero of ninety-six false admissions, and tests real-workload break-even M-star. Tycho Brahe compiled denser observation tables; Johannes Kepler found the ellipse. Scaling parameters refines heuristic interpolation inside a training corpus, whereas collapsing two hundred seventy measured grammars onto canonical forms makes extra syntax additive—while keeping eleven thousand two hundred sixty-two unmeasured entries strictly uninvented. After construct-to-machine semantics close, five physical fabric problems remain open: R1 systolic scheduling like our seventeen-to-one butterfly megakernel, R2 read-only seL4 capability isolation across twenty-four passive gates, R3 cache-coherent WLIQKV01 teleportation, R4 forty-nanosecond bidirectional IEEE 1588 clock servos, and R5 unenumerated algorithm topologies. G0 through G2 handle routine work with any upward leak logged as a bug; G3 FormJEPA steers search with zero judge authority and zero of ninety-six false admissions; and because maintenance dominates sixty to eighty percent of software lifetime, crystallized forms make edits two through N cheaper than edit one. This paper explicitly does not claim the ellipse is already found for all software. Five registered falsifiers test corpus invariance, G3 schedule discovery, sixty-to-eighty-percent real-repository G0-to-G1 coverage, and total-system-cost break-even M-star against subsidized tokens under Signed Provenance, Self-Checked.",
+          "cues": [
+            {
+              "start": 0.32,
+              "end": 3.58,
+              "text": "First, scaling model parameters builds denser Tycho observation tables,"
+            },
+            {
+              "start": 3.58,
+              "end": 10.926,
+              "text": "whereas seeking Kepler's ellipse maps two hundred seventy measured grammars onto known low-entropy machine instructions without re-deriving loops statistically."
+            },
+            {
+              "start": 11.406,
+              "end": 17.512,
+              "text": "Second, once surface language-to-machine semantics close, five non-linguistic fabric problems remain genuinely open:"
+            },
+            {
+              "start": 17.512,
+              "end": 24.988,
+              "text": "parallel scheduling, shared-memory hazard freedom, cache-hierarchy dataflow, nanosecond clock synchronization, and novel algorithm topologies."
+            },
+            {
+              "start": 25.468,
+              "end": 28.729,
+              "text": "Third, the six-gear cascade keeps G0 through G2 leak-free,"
+            },
+            {
+              "start": 28.729,
+              "end": 37.108,
+              "text": "restricts G3 FormJEPA strictly to zero-authority search steering with zero of ninety-six false admissions, and tests real-workload break-even M-star."
+            },
+            {
+              "start": 37.588,
+              "end": 43.106,
+              "text": "Tycho Brahe compiled denser observation tables; Johannes Kepler found the ellipse. Scaling parameters refines"
+            },
+            {
+              "start": 43.106,
+              "end": 49.231,
+              "text": "heuristic interpolation inside a training corpus, whereas collapsing two hundred seventy measured grammars onto canonical"
+            },
+            {
+              "start": 49.231,
+              "end": 55.559,
+              "text": "forms makes extra syntax additive—while keeping eleven thousand two hundred sixty-two unmeasured entries strictly uninvented."
+            },
+            {
+              "start": 56.039,
+              "end": 63.268,
+              "text": "After construct-to-machine semantics close, five physical fabric problems remain open: R1 systolic scheduling like"
+            },
+            {
+              "start": 63.268,
+              "end": 70.75,
+              "text": "our seventeen-to-one butterfly megakernel, R2 read-only seL4 capability isolation across twenty-four passive gates, R3"
+            },
+            {
+              "start": 70.75,
+              "end": 79.501,
+              "text": "cache-coherent WLIQKV01 teleportation, R4 forty-nanosecond bidirectional IEEE 1588 clock servos, and R5 unenumerated algorithm topologies."
+            },
+            {
+              "start": 79.981,
+              "end": 84.157,
+              "text": "G0 through G2 handle routine work with any upward leak logged as a bug; G3 FormJEPA"
+            },
+            {
+              "start": 84.157,
+              "end": 90.194,
+              "text": "steers search with zero judge authority and zero of ninety-six false admissions; and because maintenance dominates sixty"
+            },
+            {
+              "start": 90.194,
+              "end": 95.526,
+              "text": "to eighty percent of software lifetime, crystallized forms make edits two through N cheaper than edit one."
+            },
+            {
+              "start": 96.006,
+              "end": 99.771,
+              "text": "This paper explicitly does not claim the ellipse is already found for"
+            },
+            {
+              "start": 99.771,
+              "end": 106.701,
+              "text": "all software. Five registered falsifiers test corpus invariance, G3 schedule discovery, sixty-to-eighty-percent real-repository"
+            },
+            {
+              "start": 106.701,
+              "end": 113.412,
+              "text": "G0-to-G1 coverage, and total-system-cost break-even M-star against subsidized tokens under Signed Provenance, Self-Checked."
+            }
+          ]
+        },
+        "180s": {
+          "video_url": "/media/tv/films/residual-fabric-utilization-180s.mp4",
+          "vtt_url": "/media/tv/captions/residual-fabric-utilization-180s.vtt",
+          "duration_s": 198.48,
+          "bytes": 19262777,
+          "sha256": "3bd042aa8cfa849c874a93c07bd58a61e2dfe22cd4b8ebe2385e2053c045a198",
+          "blake3": "de244b582152a85f5d5ca35f658885cd7831773eef452bf8ddcb87ea2904fee9",
+          "hook": "Three-minute 3D deep cut into Study #40: Kepler vs Tycho methodology, the low-entropy ISA category error, R1–R5 fabric utilization receipts, 6-gear cascade leakage accounting, and total-system-cost break-even falsifiers.",
+          "transcript": "First, scaling model parameters builds denser Tycho observation tables, whereas seeking Kepler's ellipse maps two hundred seventy measured grammars onto known low-entropy machine instructions without re-deriving loops statistically. Second, once surface language-to-machine semantics close, five non-linguistic fabric problems remain genuinely open: parallel scheduling, shared-memory hazard freedom, cache-hierarchy dataflow, nanosecond clock synchronization, and novel algorithm topologies. Third, the six-gear cascade keeps G0 through G2 leak-free, restricts G3 FormJEPA strictly to zero-authority search steering with zero of ninety-six false admissions, and tests real-workload break-even M-star. A larger language model is Tycho Brahe with sharper instruments: every token remains an interpolation inside the training distribution, hallucinating in sparse regions because weights carry no external judge. Seeking Kepler's ellipse means finding canonical state-transition forms verified by independent replay and specification-isolated gates. Human brains are an unknown biological substrate, so natural language looks open-ended. Programming languages are the exact opposite: political and historical doors into human-engineered x86-sixty-four, ARM64, RISC-V, and WebAssembly machines whose instructions and energy costs are completely enumerated. Once construct-to-ISA lowering closes, genuine scientific work moves into five non-linguistic fabric axes: R1 parallel and modulo MII scheduling cutting seventeen-pass GPU latency sixty-seven times; R2 shared-memory hazard freedom with zero writable mappings across twenty-four seL4 gates; R3 memory-hierarchy dataflow hitting a two-point-seven-five-times ternary crossover at four thousand ninety-six square and thirty-one-point-seven-four-times lower mobile KV decode joules; R4 Horizon H63's forty-nanosecond PTP servo; and R5 unenumerated dataflow topologies. In our six-gear pipeline, G0 hash lookups at nine point one seven nanojoules, G1 sub-form composition, and G2 local adapters form a boring, leak-free spine. G3 FormJEPA ranks candidates with zero judge authority and zero of ninety-six false admissions, G4 logs operational unseen gaps, and G5 generalizes human direction so solved shapes never escalate twice. This three-dimensional cutaway pairs the golden Keplerian ellipse and six-gear cascade with our versioned coverage ladder: progressing from one hundred eighty-five Wave-one forms to two hundred seventy of two hundred seventy measured grammars and eight hundred fifty-five GitHub Linguist languages, while refusing to invent metrics on eleven thousand two hundred sixty-two unmeasured historical and domain languages. Scientific candor requires stating both what remains open and how our thesis can fail: we do not claim the ellipse is found for all software, and frontier tokens carry heavy external subsidies. Falsifiers RFU-F1 through RFU-F5 test corpus invariance, crystallized schedule superiority, sixty-to-eighty-percent real-repository G0-to-G1 resolution, and the exact break-even horizon M-star under orthogonal energy provenance.",
+          "cues": [
+            {
+              "start": 0.36,
+              "end": 4.072,
+              "text": "First, scaling model parameters builds denser Tycho observation tables,"
+            },
+            {
+              "start": 4.072,
+              "end": 12.437,
+              "text": "whereas seeking Kepler's ellipse maps two hundred seventy measured grammars onto known low-entropy machine instructions without re-deriving loops statistically."
+            },
+            {
+              "start": 12.977,
+              "end": 19.922,
+              "text": "Second, once surface language-to-machine semantics close, five non-linguistic fabric problems remain genuinely open:"
+            },
+            {
+              "start": 19.922,
+              "end": 28.424,
+              "text": "parallel scheduling, shared-memory hazard freedom, cache-hierarchy dataflow, nanosecond clock synchronization, and novel algorithm topologies."
+            },
+            {
+              "start": 28.964,
+              "end": 32.673,
+              "text": "Third, the six-gear cascade keeps G0 through G2 leak-free,"
+            },
+            {
+              "start": 32.673,
+              "end": 42.202,
+              "text": "restricts G3 FormJEPA strictly to zero-authority search steering with zero of ninety-six false admissions, and tests real-workload break-even M-star."
+            },
+            {
+              "start": 42.742,
+              "end": 47.711,
+              "text": "A larger language model is Tycho Brahe with sharper instruments: every token remains an"
+            },
+            {
+              "start": 47.711,
+              "end": 54.565,
+              "text": "interpolation inside the training distribution, hallucinating in sparse regions because weights carry no external judge."
+            },
+            {
+              "start": 54.565,
+              "end": 62.334,
+              "text": "Seeking Kepler's ellipse means finding canonical state-transition forms verified by independent replay and specification-isolated gates."
+            },
+            {
+              "start": 62.874,
+              "end": 68.634,
+              "text": "Human brains are an unknown biological substrate, so natural language looks open-ended."
+            },
+            {
+              "start": 68.634,
+              "end": 76.181,
+              "text": "Programming languages are the exact opposite: political and historical doors into human-engineered x86-sixty-four,"
+            },
+            {
+              "start": 76.181,
+              "end": 82.934,
+              "text": "ARM64, RISC-V, and WebAssembly machines whose instructions and energy costs are completely enumerated."
+            },
+            {
+              "start": 83.474,
+              "end": 95.453,
+              "text": "Once construct-to-ISA lowering closes, genuine scientific work moves into five non-linguistic fabric axes: R1 parallel and modulo MII scheduling cutting seventeen-pass GPU"
+            },
+            {
+              "start": 95.453,
+              "end": 109.532,
+              "text": "latency sixty-seven times; R2 shared-memory hazard freedom with zero writable mappings across twenty-four seL4 gates; R3 memory-hierarchy dataflow hitting a two-point-seven-five-times ternary crossover"
+            },
+            {
+              "start": 109.532,
+              "end": 122.772,
+              "text": "at four thousand ninety-six square and thirty-one-point-seven-four-times lower mobile KV decode joules; R4 Horizon H63's forty-nanosecond PTP servo; and R5 unenumerated dataflow topologies."
+            },
+            {
+              "start": 123.312,
+              "end": 130.755,
+              "text": "In our six-gear pipeline, G0 hash lookups at nine point one seven nanojoules, G1 sub-form composition, and G2"
+            },
+            {
+              "start": 130.755,
+              "end": 138.472,
+              "text": "local adapters form a boring, leak-free spine. G3 FormJEPA ranks candidates with zero judge authority and zero of"
+            },
+            {
+              "start": 138.472,
+              "end": 147.69,
+              "text": "ninety-six false admissions, G4 logs operational unseen gaps, and G5 generalizes human direction so solved shapes never escalate twice."
+            },
+            {
+              "start": 148.23,
+              "end": 155.327,
+              "text": "This three-dimensional cutaway pairs the golden Keplerian ellipse and six-gear cascade with our versioned coverage ladder: progressing from"
+            },
+            {
+              "start": 155.327,
+              "end": 162.014,
+              "text": "one hundred eighty-five Wave-one forms to two hundred seventy of two hundred seventy measured grammars and eight hundred fifty-five"
+            },
+            {
+              "start": 162.014,
+              "end": 169.366,
+              "text": "GitHub Linguist languages, while refusing to invent metrics on eleven thousand two hundred sixty-two unmeasured historical and domain languages."
+            },
+            {
+              "start": 169.906,
+              "end": 176.662,
+              "text": "Scientific candor requires stating both what remains open and how our thesis can fail: we do not claim"
+            },
+            {
+              "start": 176.662,
+              "end": 185.14,
+              "text": "the ellipse is found for all software, and frontier tokens carry heavy external subsidies. Falsifiers RFU-F1 through RFU-F5 test"
+            },
+            {
+              "start": 185.14,
+              "end": 197.725,
+              "text": "corpus invariance, crystallized schedule superiority, sixty-to-eighty-percent real-repository G0-to-G1 resolution, and the exact break-even horizon M-star under orthogonal energy provenance."
+            }
+          ]
+        }
+      }
+    },
+    {
       "id": "liquid-silicon",
       "title": "From Virtual Silicon to Liquid Silicon: Confluent Morphisms, Live Mill-Core Solidification, and Future-Present Causal Speculation",
-      "short_title": "Liquid Silicon: 4-Vendor GPU & Mill-Core",
+      "short_title": "Liquid Silicon: 7 Substrates, CMOS & KV Teleport",
       "category": "Hardware, Silicon & OS",
       "paper_url": "/papers/liquid-silicon/",
       "pdf_url": "/pdfs/liquid-silicon.pdf",
@@ -430,14 +1181,14 @@
         "Repeated workload patterns solidify live into compact lookup mill cores that run 53.0 times faster on Apple M3 Ultra and cut Jetson Thor circuit-board shunt energy 42.1 times.",
         "Pre-staging four likely next branches commits matching arrivals in 3.45 to 4.61 microseconds while bare-metal hypervisor domains revoke unused memory to all zeros."
       ],
-      "headline_metric": "46.29× 4-Vendor GPU Butterfly · 53.0× Mill-Core · 42.1× Thor INA238 Cut",
+      "headline_metric": "46.29× 4-Vendor GPU · 81,431 CMOS Cells · 31.74× KV Decode Cut · 42.1× Thor Shunt",
       "epistemic_tags": [
         "T",
         "E",
         "M"
       ],
       "energy_tier": "Board Shunt & 4-Vendor GPU",
-      "energy_disclosure": "Signed Provenance · Self-Checked (BLAKE3 75c803d6...). Jetson Thor TI INA238 DC shunt (measured_j) stays strictly orthogonal to M3 Ultra AMU, Zen 5 RAPL, and QCM6490 PMIC (reported_j).",
+      "energy_disclosure": "Signed Provenance · Self-Checked (Phase 6 · 7 substrates, 18 signed receipts, 10 Lean theorems). Separates Thor TI INA238 DC shunt (measured_j), M3 Ultra AMU / Zen 5 RAPL / QCM6490 22.4 mJ PMIC KV decode (reported_j), Yosys 81,431 CMOS cells, and Cinder est_j.",
       "cutaway_3d": "10_liquid_silicon_4vendor_butterfly",
       "poster_url": "/media/tv/posters/liquid-silicon-poster.jpg",
       "tiers": {
@@ -1540,7 +2291,7 @@
     {
       "id": "sel4-heterogeneous-hil-consensus",
       "title": "Zero-Write Hardware-in-the-Loop Consensus Under seL4: Six-Engine QCM6490 Lockstep, Encrypted Dual-Ethos-U55 XIP, and Layer-2 Precision Time",
-      "short_title": "37-PD seL4 Edge HIL & 6-Engine Lockstep",
+      "short_title": "39-PD seL4 Edge HIL, QnnContext & 40 ns PTP",
       "category": "Hardware, Silicon & OS",
       "paper_url": "/papers/sel4-heterogeneous-hil-consensus/",
       "pdf_url": "/pdfs/sel4-heterogeneous-hil-consensus.pdf",
@@ -1554,14 +2305,14 @@
         "On Qualcomm QCM6490, six distinct on-chip engines—ARM cores, Hexagon vector DSP, QNN neural containers, and Adreno GPU dot-product shaders—agree with zero-bit drift inside single-packet post-quantum-ready Ascon tunnels.",
         "On Alif Ensemble E7 silicon, three-epoch AES-128 flash key rotation feeds two Ethos-U55 neural cores simultaneously in 432 cycles with hardware IEEE 1588 nanosecond timestamps and 144 Lean 4.36 theorems."
       ],
-      "headline_metric": "37-PD seL4 (12/12 Boots) · 6-Engine QCM6490 · Dual Ethos-U55 · 144 Theorems",
+      "headline_metric": "39-PD 3.70 MiB seL4 · QnnContext 2.69× · 40 ns Bidirectional PTP · 148 Theorems",
       "epistemic_tags": [
         "T",
         "E",
         "M"
       ],
       "energy_tier": "Board PMIC & seL4 Cinder Ledger",
-      "energy_disclosure": "Signed Provenance · Self-Checked (Horizon H62). QCM6490 USB-C PMIC (1.95–2.30 W), seL4 128 µJ Cinder conservation, and Alif E7 DWT/PTP hardware timestamps stay strictly separated.",
+      "energy_disclosure": "Signed Provenance · Self-Checked (Horizon H63 @ 10060fb). Separates QCM6490 USB-C PMIC & QnnContext 466–506 µs (reported_j), seL4 128 µJ Cinder budget (est_j), and Alif E7 40 ns bidirectional IEEE 1588-2008 PTP servo (unmetered).",
       "cutaway_3d": "13_sel4_37pd_qcm6490_alif_hil",
       "poster_url": "/media/tv/posters/sel4-heterogeneous-hil-consensus-poster.jpg",
       "tiers": {

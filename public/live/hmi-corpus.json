@@ -1,11 +1,11 @@
 {
   "schema": "openie.live_hmi_corpus.v1",
   "generated_date": "2026-12-01",
-  "study_count": 41,
+  "study_count": 43,
   "provenance_status": "Signed Provenance · Self-Checked",
   "evidence_orthogonality": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered — never summed or directly ratioed across classes",
   "evidence_class_counts": {
-    "measured_j": 12,
+    "measured_j": 14,
     "reported_j": 16,
     "est_j": 1,
     "unmetered": 12
@@ -2087,7 +2087,7 @@
       ],
       "provenance_badge": "Signed Provenance · Self-Checked",
       "orthogonality_rule": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered (never summed across classes)",
-      "headline_metric": "46.29× 4-Vendor GPU Butterfly · 53.0× Mill-Core · 42.1× Thor INA238 Cut",
+      "headline_metric": "7 Bit-Exact Substrates · 81,431-Cell Yosys Verilog-2005 PE · 31.74x Lower Decode Joules KV Teleportation",
       "headline_claim": "Demonstrates Liquid Silicon across four GPU/SoC vendors (Apple M3 Ultra Metal, AMD Radeon 8060S RADV Vulkan, NVIDIA Jetson Thor Blackwell Vulkan, and Qualcomm QCM6490 Adreno 643 Turnip Vulkan), sealing identical 256-bit BLAKE3 digest 75c803d6... across 32,768 i32 outputs in a fused on-chip SRAM T-MAC + 9-layer Pythagorean Givens-Butterfly megakernel (up to 46.29x GPU speedup), achieving 53.0x live Mill-Core solidification on M3 Ultra (reported_j) and 42.1x lower TI INA238 physical DC shunt energy on Jetson Thor (measured_j), 3.45-4.61 us Future-Present K=4 causal commit, and bit-exact bare-metal seL4 Microkit 2.1.0 + Arm Cortex-M55 parity (c8a89b2d...).",
       "plain_bullets": [
         "Four rival graphics chips from Apple, AMD, NVIDIA, and Qualcomm run one fused on-chip memory kernel and seal the exact same cryptographic digest at up to 46.29 times higher speed.",
@@ -2273,7 +2273,7 @@
       ],
       "provenance_badge": "Signed Provenance · Self-Checked",
       "orthogonality_rule": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered (never summed across classes)",
-      "headline_metric": "37-PD seL4 (12/12 Boots) · 6-Engine QCM6490 · Dual Ethos-U55 · 144 Theorems",
+      "headline_metric": "Horizon H63 39-PD 3.70 MiB seL4 · QCM6490 QnnContext .bin · 40 ns Bidir PTP Servo · 107/148 Proofs",
       "headline_claim": "Demonstrates Horizon H62 hardware-in-the-loop consensus under seL4 Microkit 2.1.0 across 37 protection domains + 3 Stage-2 VMs (3,831 CapDL objects, 22 zero-write passive MCS gates, 12/12 cold boots, 336/336 rounds, 128 uJ Cinder energy conserved): achieves 0-bit Stage-6 lockstep across 6 intra-SoC engines on Qualcomm QCM6490 (Cortex-A55, Cortex-A78, Hexagon v68 HVX, QNN v2.42 .dlc on CPU+HTP, and Adreno 643 SPIR-V 1.6 OpSUDotAccSat via +128 bias cancellation, 1.95-2.30 W PMIC) over 1,397 B 0-hop X25519 + NIST SP 800-232 Ascon-AEAD128 UDP; executes tri-epoch SE-RTSS OSPI0 AES-128 XIP key rotation + simultaneous dual Ethos-U55-256 || Ethos-U55-128 7-stage Vela inference (432 HE cycles, 0% CPU fallback) + IEEE 1588-2008 hardware PTP across 9 x 142 B Layer-2 frames on Alif Ensemble E7; backed by 103 choice-free Quad-Stack / 144 total Lean 4.36.0 theorems.",
       "plain_bullets": [
         "Thirty-seven isolated protection domains and three virtual machines under seL4 pass 12 of 12 cold reboots with 22 zero-write passive gates and 128 microjoules conserved to the exact integer.",
@@ -2427,9 +2427,129 @@
         "ep23-sel4-hil-consensus-and-six-kernel-extraction",
         "unmetered"
       ]
+    },
+    {
+      "id": "universal-coding-basis",
+      "title": "The 64-Element Minimum Basis Nucleus (N64) and Neutral Deterministic Design Control Plane (Lux): Irreducible Software Generators, Spec-Isolated Mutant Crucibles, and Sub-Millisecond UI Verification",
+      "short_title": "Universal Coding Basis (N64 & Lux)",
+      "category": "Reality Code Engine",
+      "path": "/papers/universal-coding-basis/",
+      "portalUrl": "https://research.openie.dev/constellation/",
+      "livingPath": "/constellation/",
+      "figuresUrl": "/media/universal-coding-basis/fig1-n64-eight-by-eight-lattice.svg",
+      "aboutPath": "/about/universal-coding-basis/",
+      "pdfPath": "/pdfs/universal-coding-basis.pdf",
+      "tv15s": "/media/tv/films/universal-coding-basis-15s.mp4",
+      "tv15sVtt": "/media/tv/captions/universal-coding-basis-15s.vtt",
+      "tv45s": "/media/tv/films/universal-coding-basis-45s.mp4",
+      "tv45sVtt": "/media/tv/captions/universal-coding-basis-45s.vtt",
+      "tv90s": "/media/tv/films/universal-coding-basis-90s.mp4",
+      "tv90sVtt": "/media/tv/captions/universal-coding-basis-90s.vtt",
+      "tv180s": "/media/tv/films/universal-coding-basis-180s.mp4",
+      "tiktokMp4": "/media/tv/tiktok/universal-coding-basis-tiktok.mp4",
+      "tiktokPoster": "/media/tv/tiktok/universal-coding-basis-tiktok.jpg",
+      "poster": "/media/tv/posters/universal-coding-basis-poster.jpg",
+      "radioEpisodeId": "ep24-n64-lux-liquid-phase6",
+      "radioAudioUrl": "/media/radio/ep24-n64-lux-liquid-phase6.m4a",
+      "evidence_class": "measured_j",
+      "claim_tags": [
+        "[T]",
+        "[E]",
+        "[M]",
+        "[S]"
+      ],
+      "provenance_badge": "Signed Provenance · Self-Checked",
+      "orthogonality_rule": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered (never summed across classes)",
+      "headline_metric": "64 N64 u64 Basis Atoms · 512/512 Spec ⊥ Impl Mutant Kill · ~309 us Zero-LLM Lux Gate (94.3% Auto-Fix)",
+      "headline_claim": "Defines the 64-element Minimum Basis Nucleus (N64 ucb-form v0.9.0 @ b51b8df: 8x8 CS generators in one u64 bitmask = 0xffffffffffffffff across 24 canonical molecules + 10,240-bit Amorphic VSA hologram), lossless 4-ISA + Wasm32 lowering (320/320 runs across 48 languages), context-isolated EARS specifications killing 512/512 (100.0%) semantic AST mutants, unprompted SWE-sweep (12/12 zero-LLM CoW auto-repairs), and the 5-crate Lux Design Control Plane checking AI UI screens against W3C DTCG, Figma, Penpot, DESIGN.md, and Google A2UI 1.0 in ~309 us/screen with 0 LLM calls, 0/50 false blocks, and 94.3% deterministic auto-fix; Jetson Thor TI INA3221 G0 lookup (9.17 nJ net dynamic measured_j) and Kria INA260 commit gate (11,428 pJ measured_j) stay strictly separated from reported_j and unmetered counts.",
+      "plain_bullets": [
+        "Software templates are too rigid and raw code tokens repeat the same sixty-four core ideas millions of times; N64 packs those sixty-four generators into one checked 64-bit footprint.",
+        "Context-isolated specifications catch 512 of 512 semantic code mutants where shared-context tests miss ninety-nine percent, and unprompted sweeps repair twelve multi-file defects with zero model tokens.",
+        "The five-crate Lux gate checks generated user interfaces against design tokens, contrast rules, and component catalogs in ~309 microseconds with zero model calls and auto-fixes 94.3 percent of violations."
+      ],
+      "methods_and_meter": "Strictly non-mixed classes: physical DC rail shunts (9.17 nJ net dynamic G0 lookup vs 0.357 J cold RepoFormJepa on Jetson AGX Thor TI INA3221; 11,428 pJ Kria KV260 INA260 commit gate, measured_j), host execution counters (reported_j), analytical MCU models (est_j), and 512-mutant / 185-test conformance suites (unmetered).",
+      "baseline_comparison": "Contrasts N64 + isolated EARS mutant crucibles + Lux ~309 us zero-LLM UI gates against shared-context LLM unit tests (99.5% mutant escape), raw token repository sweeps (~4.7% recall), and unconstrained prompt-to-UI generation (36% design-system violation rate).",
+      "limitations_and_scope": "Equivalence checking outside decidable polynomial/rational/trig fragments falls back to bounded sampling per Richardson undecidability; 11,262 historical/DSL entries in the 12,117-language catalog remain unmeasured; Lux enforces structural, token, layout, and WCAG 2.2 luminance rules rather than subjective visual taste.",
+      "skeptic_question": "Can sixty-four basis elements really span real-world applications without becoming another brittle no-code template kit, and what does Lux miss?",
+      "architect_answer": "Templates enumerate finished application compounds, which shatter the moment requirements change. N64 sits one level lower—like chemistrys periodic elements rather than pre-built plastic toys: 8 strata times 8 generators packed into one u64 bitmask, spanned with zero dead bits across 24 canonical software molecules and lowered losslessly via ucb-form v0.9.0 across ARM64, x86-64, RV64IM, and Wasm32. And Lux never pretends to judge subjective art direction—it deterministically enforces W3C DTCG tokens, 4px grid spacing, WCAG 2.2 contrast, and A2UI 1.0 component schemas in 309 microseconds with zero model calls!",
+      "skeptic_followup": "Why isolate specifications from implementations in the 512-mutant crucible?",
+      "architect_rebuttal": "When the same model context writes both code and tests, 199 out of 200 semantic mutants slip past tautological assertions. Enforcing Spec orthogonal to Impl with EARS oracles refuses 64 of 64 vacuous specs and kills all 512 AST mutants.",
+      "key_terms": [
+        "universal-coding-basis",
+        "N64",
+        "ucb-form v0.9.0",
+        "Lux",
+        "lux-gate",
+        "W3C DTCG",
+        "Google A2UI 1.0",
+        "WCAG 2.2",
+        "512/512 mutant kill",
+        "SWE-sweep",
+        "ep24-n64-lux-liquid-phase6",
+        "measured_j"
+      ]
+    },
+    {
+      "id": "residual-fabric-utilization",
+      "title": "After the Language-to-Machine Mapping Closes: Residual Fabric Utilization, Gear-Leakage Accounting, and Workload Break-Even Falsifiers",
+      "short_title": "Residual Fabric Utilization & Break-Even",
+      "category": "Architecture & Economics",
+      "path": "/papers/residual-fabric-utilization/",
+      "portalUrl": "https://research.openie.dev/automation-pipelines/",
+      "livingPath": "/automation-pipelines/",
+      "figuresUrl": "/media/residual-fabric-utilization/fig1-kepler-ellipse-vs-tycho-table.svg",
+      "aboutPath": "/about/residual-fabric-utilization/",
+      "pdfPath": "/pdfs/residual-fabric-utilization.pdf",
+      "tv15s": "/media/tv/films/residual-fabric-utilization-15s.mp4",
+      "tv15sVtt": "/media/tv/captions/residual-fabric-utilization-15s.vtt",
+      "tv45s": "/media/tv/films/residual-fabric-utilization-45s.mp4",
+      "tv45sVtt": "/media/tv/captions/residual-fabric-utilization-45s.vtt",
+      "tv90s": "/media/tv/films/residual-fabric-utilization-90s.mp4",
+      "tv90sVtt": "/media/tv/captions/residual-fabric-utilization-90s.vtt",
+      "tv180s": "/media/tv/films/residual-fabric-utilization-180s.mp4",
+      "tiktokMp4": "/media/tv/tiktok/residual-fabric-utilization-tiktok.mp4",
+      "tiktokPoster": "/media/tv/tiktok/residual-fabric-utilization-tiktok.jpg",
+      "poster": "/media/tv/posters/residual-fabric-utilization-poster.jpg",
+      "radioEpisodeId": "ep24-n64-lux-liquid-phase6",
+      "radioAudioUrl": "/media/radio/ep24-n64-lux-liquid-phase6.m4a",
+      "evidence_class": "measured_j",
+      "claim_tags": [
+        "[T]",
+        "[E]",
+        "[M]",
+        "[S]"
+      ],
+      "provenance_badge": "Signed Provenance · Self-Checked",
+      "orthogonality_rule": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered (never summed across classes)",
+      "headline_metric": "Kepler Ellipse vs. Tycho Table · 5 Residual Fabric Axes (R1-R5) · 60-80% G0/G1 Workload Break-Even M*",
+      "headline_claim": "Clarifies why naming software automation after the autoregressive token loop is a category error once programming languages are recognized as contingent doors into a fully enumerated, low-entropy destination ISA, maps the five genuinely open non-linguistic fabric problems (R1 systolic/parallel scheduling, R2 concurrency hazard freedom, R3 cache/memory dataflow, R4 clock-domain PTP synchronization, R5 novel algorithm topologies) onto the 6-Gear cascade (G0-G2 zero-leakage spine, G3 FormJEPA search steer with 0 judge authority and 0/96 false admissions, G4 logged unseen gaps), publishes the versioned 185->270->855->12,117 grammar coverage ladder with zero invented metrics, and derives the maintenance break-even horizon M* against subsidized frontier tokens.",
+      "plain_bullets": [
+        "More model parameters build a denser Tycho observation table, whereas canonical program forms seek Keplers orbital equation over processor instruction sets that are already completely known.",
+        "Once routine language constructs map cleanly to machine code, learned models earn their keep only on open hardware puzzles: parallel schedules, memory dataflow, race-hazard avoidance, and clock synchronization.",
+        "Across ongoing software maintenance, upfront canonical structuring beats subsidized token bills once sixty to eighty percent of recurring repository changes resolve at Gear 0 and Gear 1."
+      ],
+      "methods_and_meter": "Synthesizes physical shunt baselines (9.17 nJ G0 lookup on Thor INA3221; 22.4 mJ QCM6490 WLIQKV01 decode, measured_j) separately from host counters (reported_j), Cinder budgets (est_j), and versioned grammar/mutant audits (unmetered).",
+      "baseline_comparison": "Compares one-time canonical structuring + G0-G2 maintenance amortization against perpetual cold token re-derivation across 50-500 KLOC repositories and subsidized API pricing.",
+      "limitations_and_scope": "Explicitly does not claim the functional ellipse has already been found for all of software; 11,262 catalogued historical/DSL languages remain unmeasured, and large-scale external customer-repository G0/G1 share (RFU-F2) remains an open registered falsifier.",
+      "skeptic_question": "Frontier model tokens are heavily subsidized today—why wouldn t a team just rent cheap tokens forever instead of structuring code into canonical forms?",
+      "architect_answer": "Subsidized tokens hide upfront training capital, so on a throwaway one-off script, cold tokens can look cheap. Where perpetual token rent loses is software maintenance—changes 2 through M—where LLM tools re-read static context and re-derive loop semantics from scratch on every edit. Our explicit M* break-even model tests that subsidy head-on: once 60 to 80 percent of recurring domain changes resolve at G0/G1, maintenance drops to nanojoule lookups and deterministic gates with zero regression drift!",
+      "skeptic_followup": "So you are claiming LLMs and FormJEPA have zero role left?",
+      "architect_rebuttal": "Not at all—we are stopping them from being scored on the wrong axis! Re-guessing syntax is wasted work, whereas searching non-linguistic R1-R5 fabric spaces—systolic tile fusion, cache-tier splits, concurrency schedules, and novel dataflow topologies—is where G3 FormJEPA and G4 genuinely earn their joules as candidate proposers behind deterministic gates.",
+      "key_terms": [
+        "residual-fabric-utilization",
+        "Kepler vs Tycho",
+        "category error",
+        "R1-R5 fabric axes",
+        "gear leakage",
+        "FormJEPA",
+        "60-80% G0/G1",
+        "break-even M*",
+        "ep24-n64-lux-liquid-phase6",
+        "measured_j"
+      ]
     }
   ],
-  "radio_episodes_count": 23,
+  "radio_episodes_count": 24,
   "radio_episodes": [
     {
       "id": "ep23-sel4-hil-consensus-and-six-kernel-extraction",
@@ -2895,6 +3015,28 @@
       "audio_url": "/media/radio/ep16-unsiloeing-planetary-wai-commons.m4a",
       "opus_url": "/media/radio/opus/ep16-unsiloeing-planetary-wai-commons.opus",
       "wai_envelope_url": "/media/radio/wai/ep16-unsiloeing-planetary-wai-commons.wai"
+    },
+    {
+      "id": "ep24-n64-lux-liquid-phase6",
+      "number": 24,
+      "title": "Ep 24 · Seeking Kepler's Ellipse: N64 Basis, Sub-Millisecond Lux Gate, R1–R5 Fabric Utilization, Gate-Level Liquid Silicon & 40 ns H63 PTP",
+      "subtitle": "Cecily, Marcus, Devon, and Claire connect Kepler vs. Tycho & the 'AI coding' category error (Study #40) with the 64-element N64 nucleus + ~309 µs/screen Lux UI gate (Study #39), Phase-6 CMOS Liquid Silicon + 31.74x KV teleportation, and Horizon H63's 3.70 MiB seL4 + 40 ns IEEE 1588 PTP servo",
+      "studies": [
+        "universal-coding-basis",
+        "residual-fabric-utilization",
+        "liquid-silicon",
+        "sel4-heterogeneous-hil-consensus"
+      ],
+      "panel": [
+        "Cecily",
+        "Marcus",
+        "Claire",
+        "Devon"
+      ],
+      "duration_sec": 522.6,
+      "audio_url": "/media/radio/ep24-n64-lux-liquid-phase6.m4a",
+      "opus_url": "/media/radio/opus/ep24-n64-lux-liquid-phase6.opus",
+      "wai_envelope_url": "/media/radio/wai/ep24-n64-lux-liquid-phase6.wai"
     }
   ]
 }
