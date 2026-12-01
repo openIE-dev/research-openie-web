@@ -7,13 +7,22 @@ This site is a measurement artifact, not a product pitch. Every coverage number 
 real tree-sitter grammar (named node types mapped onto a 113-construct universal taxonomy).
 Languages without a usable grammar carry no invented metrics.
 
-## Key measured facts (2026-11-27)
+## Key measured facts (2026-12-01)
 
-- Catalogued languages: 12,061 (merged public curation: PLDB, Linguist, Pygments, Wikipedia,
-  esolangs, Hyperpolyglot, Rosetta Code, Wikidata).
-- Measured against real grammars: 201; of these 142 at 100% named-node coverage.
-- Universal construct taxonomy: 113 constructs; emission covers every ingested language.
-- Surface redundancy across measured grammars spans 0 to 0.556 (reported per language).
+- Catalogued languages: 12,117 merged public registry entries (12,067 interactive stars across PLDB,
+  Linguist, Pygments, Wikipedia, esolangs, Hyperpolyglot, Rosetta Code, Wikidata) + 855/855 (100%)
+  active GitHub Linguist bidirectional consume-and-emit closure across 16 structural syntax archetypes.
+- Measured against real Tree-sitter grammars: 270 at 100% named-node coverage (including Mercury 31/31)
+  plus constrained Software Heritage grammar.js derivation into append-only SHA-256 Form log D.
+- 3-Axis Living Computation Manifold (`Constellation = Form`, `P = (S, E, delta, D, lambda)`):
+  133 universal core constructs + 3 Perimeter Constructs (`Unknown`, `Intent`, `Complexity-Status` ATMS)
+  + 22 `flowG` primitives + 11 resource wires + 52 AI-native languages cohort + 9 indexed compute
+  fabrics (`{delta_fabric}`) with Viterbi semantic-energy impedance routing.
+- Comprehension-First Spatial HMI & Lifecycle Governance (live in Cleanroom & RCEdit Studio 0.5.0):
+  1 live model across 5 synchronized views, 3 cognitive modes (`Explore`, `Direct`, `Review`),
+  8 Bertin visual channels with exclusive Diamond Agent Actors, Active Review Comprehension Checks,
+  Google `A2UI 1.0`, AWS Infinity `RAP` (`0` threads, `0.0 W` pause), `Perfetto` SQL traces, `OTLP`,
+  shared `AGENTS.md`, `OASIS SARIF 2.1.0` PR gates, and `ISO/TS 15066` + `EU 2023/1230` HIL OTA.
 - Compiler prototype: one intermediate form lowered to ARM64 and x86-64 with own assemblers;
   byte-exact vs the system toolchain (16/16); meaning checked on real ARM64 silicon (8/8).
 - Derive prototype: instruction sequences derived from a written RISC-V semantics, proved by
