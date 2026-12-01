@@ -869,6 +869,24 @@
               </table>
             </div>
           </div>
+
+          <div class="sec" id="constellation-lux-design-control-plane">
+            <h3>9 &middot; Neutral Deterministic Design Control Plane (Lux &middot; W3C DTCG + Figma + Penpot + DESIGN.md + A2UI 1.0)</h3>
+            <div class="grid">
+              <div class="card">
+                <h4>Open System of Record Beside Code</h4>
+                <p class="hint">Prompt-to-screen generation is a commodity while 36% of AI UI output breaks team design systems. Cleanroom &amp; RCEdit embed the extracted 5-crate <strong>Lux Design Control Plane</strong> (<code>lux-a11y</code>, <code>lux-figma</code>, <code>lux-design-system-extractor</code>, <code>lux-design-verify</code>, <code>lux-control-plane</code> &middot; <code>185/185</code> passing tests): W3C <strong>DTCG JSON</strong> (<code>$type</code>/<code>$value</code>), Component Catalog with variants &amp; interactive states, and <code>DESIGN.md</code> stored in Git with bidirectional <strong>Code &harr; Figma JSON &harr; Penpot/OpenPencil &harr; A2UI 1.0</strong> round-trip.</p>
+              </div>
+              <div class="card">
+                <h4>Sub-Millisecond Zero-Model Gate &amp; 94.3% Auto-Fix</h4>
+                <p class="hint">Checks outputs from <strong>Claude Design</strong>, <strong>Google Stitch</strong>, <strong>Vercel v0</strong>, <strong>Cursor</strong>, <strong>Figma Make</strong>, <strong>Paper</strong>, and <strong>Subframe</strong> in <strong><code>~309 &mu;s/screen</code></strong> with <strong><code>0</code> LLM calls</strong> for blocking rules (WCAG 2.2 AA/AAA contrast &amp; ARIA, token resolution, component-reference integrity, <code>4px</code> spacing grid, modular type scale, focus order, and layout overflow): <strong><code>0/50</code> false blocks</strong> on clean golden screens, <code>50/50</code> defective screens caught, and <strong><code>94.3%</code></strong> of violations auto-fixed deterministically (<a href="https://cleanroom.openie.dev/how/#design-control-plane-infographic">see specification</a>).</p>
+              </div>
+              <div class="card">
+                <h4>Continuous Drift Monitor, SARIF 2.1.0 &amp; A2UI 1.0 Policy</h4>
+                <p class="hint">Scans repositories and pull requests continuously via <code>rcecli design</code>, <code>lux-gate</code>, and <code>?power=design</code> MCP tools, emitting per-file alignment scores, owner attribution, and <strong>OASIS SARIF 2.1.0</strong> PR gates, while compiling design tokens and registered component variants into enforceable <strong>Google A2UI 1.0</strong> runtime catalogs and policies (<code>zeroArbitraryHtml: true</code>).</p>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
