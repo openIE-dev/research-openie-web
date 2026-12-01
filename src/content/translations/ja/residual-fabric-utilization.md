@@ -125,7 +125,7 @@ complete: true
 $\mathcal{P}_{64}$ を参照余代数的遷移 $\delta_{\text{ref}}$ を持つ検証済み `N64` プリミティブ合成とし、$\sigma \in \Sigma_{\text{fabric}}(R1 \times \dots \times R5)$ を `G3`（`FormJEPA`）または `G4` によって提案された候補スケジュール、ワークグループ・タイル・バインド、メモリ階層分割、あるいはクロック領域割当とする。ファブリック・ゲートはモデルの尤度を信用する代わりに、直交する3つの述語が同時に成立する場合かつその場合に限り、$\sigma$ を `G0` テーブルへと受け入れる。
 
 $$
-\operatorname{Admit}_{\text{fabric}}(\sigma) \iff \underbrace{\bigl(H_{\text{BLAKE3}}(\mathcal{P}_{64}[\sigma], D) = H_{\text{BLAKE3}}(\delta_{\text{ref}}, D)\bigr)}_{\text{0-Bit Replay & Spec }\perp\text{ Impl Gate}} \;\wedge\; \underbrace{\bigl(\text{rwMapCount}(\sigma) = 0 \;\wedge\; \operatorname{RaceFree}(\sigma)\bigr)}_{\text{Capability & Concurrency Invariant}} \;\wedge\; \underbrace{\bigl(J_{\text{meas}}(\sigma) < J_{\text{meas}}(\sigma_{\text{base}})\bigr)}_{\text{Physical Rail Improvement}}
+\operatorname{Admit}_{\text{fabric}}(\sigma) \iff \underbrace{\bigl(H_{\text{BLAKE3}}(\mathcal{P}_{64}[\sigma], D) = H_{\text{BLAKE3}}(\delta_{\text{ref}}, D)\bigr)}_{\text{0-Bit Replay and Spec }\perp\text{ Impl Gate}} \;\wedge\; \underbrace{\bigl(\text{rwMapCount}(\sigma) = 0 \;\wedge\; \operatorname{RaceFree}(\sigma)\bigr)}_{\text{Capability and Concurrency Invariant}} \;\wedge\; \underbrace{\bigl(J_{\text{meas}}(\sigma) < J_{\text{meas}}(\sigma_{\text{base}})\bigr)}_{\text{Physical Rail Improvement}}
 $$
 
 受け入れられたすべての射影は、ネイティブの `x86_64`/`ARM64`、`RV64IM`、ブラウザの `Wasm32`、エッジの `QCM6490`、またはロボティクス向け `seL4` 保護ドメインのいずれをターゲットとする場合であっても、入力ダイジェスト、`N64` フットプリント・マスク、ゲートハッシュ、およびテレメトリ区分（`measured_j ⊥ reported_j ⊥ est_j`）を束縛したコンパクトな `IETF RFC 9052 COSE_Sign1` 自律的振る舞いレシートを発行する。第三者は提案者を信頼したり独自のソースコードを露出させたりすることなく、これをオフラインで検証できる。

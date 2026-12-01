@@ -125,7 +125,7 @@ complete: true
 令 $\mathcal{P}_{64}$ 表示具有参考余代数转移 $\delta_{\text{ref}}$ 的经验证 `N64` 原语组合，并令 $\sigma \in \Sigma_{\text{fabric}}(R1 \times \dots \times R5)$ 表示由 `G3`（`FormJEPA`）或 `G4` 提议的候选调度、工作组分块绑定、存储层级切分或时钟域分配方案。计算织物门槛绝不盲信模型似然度，当且仅当以下三项正交谓词同时成立时，才允许 $\sigma$ 进入 `G0` 表：
 
 $$
-\operatorname{Admit}_{\text{fabric}}(\sigma) \iff \underbrace{\bigl(H_{\text{BLAKE3}}(\mathcal{P}_{64}[\sigma], D) = H_{\text{BLAKE3}}(\delta_{\text{ref}}, D)\bigr)}_{\text{0-Bit Replay & Spec }\perp\text{ Impl Gate}} \;\wedge\; \underbrace{\bigl(\text{rwMapCount}(\sigma) = 0 \;\wedge\; \operatorname{RaceFree}(\sigma)\bigr)}_{\text{Capability & Concurrency Invariant}} \;\wedge\; \underbrace{\bigl(J_{\text{meas}}(\sigma) < J_{\text{meas}}(\sigma_{\text{base}})\bigr)}_{\text{Physical Rail Improvement}}
+\operatorname{Admit}_{\text{fabric}}(\sigma) \iff \underbrace{\bigl(H_{\text{BLAKE3}}(\mathcal{P}_{64}[\sigma], D) = H_{\text{BLAKE3}}(\delta_{\text{ref}}, D)\bigr)}_{\text{0-Bit Replay and Spec }\perp\text{ Impl Gate}} \;\wedge\; \underbrace{\bigl(\text{rwMapCount}(\sigma) = 0 \;\wedge\; \operatorname{RaceFree}(\sigma)\bigr)}_{\text{Capability and Concurrency Invariant}} \;\wedge\; \underbrace{\bigl(J_{\text{meas}}(\sigma) < J_{\text{meas}}(\sigma_{\text{base}})\bigr)}_{\text{Physical Rail Improvement}}
 $$
 
 每一份获准通过的投影（无论目标平台是原生 `x86_64`/`ARM64`、`RV64IM`、浏览器 `Wasm32`、边缘端 `QCM6490` 还是机器人 `seL4` 保护域）都会签发一份紧凑的 `IETF RFC 9052 COSE_Sign1` 主权行为收据，将输入摘要、`N64` 足迹掩码、门槛哈希与遥测等级（`measured_j ⊥ reported_j ⊥ est_j`）密码学绑定在一起，使第三方无需信任提议者或暴露专有源代码即可离线独立核验。
