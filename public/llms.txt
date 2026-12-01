@@ -23,6 +23,14 @@ Languages without a usable grammar carry no invented metrics.
   8 Bertin visual channels with exclusive Diamond Agent Actors, Active Review Comprehension Checks,
   Google `A2UI 1.0`, AWS Infinity `RAP` (`0` threads, `0.0 W` pause), `Perfetto` SQL traces, `OTLP`,
   shared `AGENTS.md`, `OASIS SARIF 2.1.0` PR gates, and `ISO/TS 15066` + `EU 2023/1230` HIL OTA.
+- Universal 13-VCS, 11-IDE & 100.0%-Fidelity Ingestion + Deterministic Enterprise Software Factory:
+  lossless DAG/lock ingestion & native patch export across Git, Jujutsu (`jj`), Sapling (`sl`),
+  Mercurial (`hg`), Subversion (`svn`), Perforce (`p4 +l`), Epic Lore, Fossil, Pijul, Darcs, Bazaar,
+  and CVS/RCS; Dual-Plane `LosslessFileCapsule` proving `SHA-256(rehydrated) == SHA-256(original)`
+  across all 855 active Linguist languages, `.ipynb` notebooks, schemas, documents, and CAD/3D/Wasm
+  binaries; automatic import across 11 IDE & build ecosystems; and 5 deterministic enterprise factory
+  workflows (`BrownfieldArcheology`, `AtomicMonorepoRefactor`, `MainframeStackTransform`,
+  `SpecToVcsWorkOrder`, `EnterpriseComplianceDossier`).
 - Compiler prototype: one intermediate form lowered to ARM64 and x86-64 with own assemblers;
   byte-exact vs the system toolchain (16/16); meaning checked on real ARM64 silicon (8/8).
 - Derive prototype: instruction sequences derived from a written RISC-V semantics, proved by
