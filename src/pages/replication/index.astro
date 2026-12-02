@@ -286,6 +286,21 @@ rustc -C opt-level=3 formjepa_schedule_bench.rs && ./formjepa_schedule_bench
 git clone https://github.com/openIE-dev/openie-research-experiments.git
 cd openie-research-experiments && ./kits/residual-fabric-tco-falsifier/run_kit.sh`,
   },
+  {
+    id: 'brownfield-pr-coverage',
+    name: 'Kit #19 · Proposition E4 External Brownfield PR G0/G1 Coverage & Jetson Thor INA3221 Shunt Benchmark',
+    substrate: 'all',
+    evidence: 'measured_j · unmetered · @ fab4cf5 · BLAKE3 7ce368cf…',
+    repo: 'https://github.com/openIE-dev/openie-research-experiments',
+    paper: '/papers/ai-coding-market/',
+    sheet: '/sourcesheets/software-automation-pipelines/',
+    bridge: '/automation-pipelines/#tco-break-even',
+    plainSummary:
+      'Measured @ fab4cf5 (Signed Provenance · Self-Checked, manifest SHA-256: a000a1ec6c31f75a4006aabf62a2fb6a323529c477d4d09ab7316865a76cdd54) across 32 public non-fork OSI-licensed brownfield GitHub repositories (Rust, Python, TypeScript/JavaScript, Go/C; C_struct = 0) and 384 live-worktree-verified FAIL_TO_PASS merged pull requests drawn from N_raw = 4,432 candidates (0 LIFT_UNSUPPORTED exclusions, Spec ⊥ Impl + 100% AST mutant kill, G2..G5 hard-disabled): cold G0/G1 closes 3 / 384 = 0.78% (two-sided 95% Wilson [0.27%, 2.27%]; 3 / 37 = 8.11% [2.80%, 21.30%] on single-statement L0/L1 PRs; 0 / 347 on multi-statement/multi-file PRs; 3 / 4,432 = 0.07% [0.02%, 0.20%] ITT), refuting naive transfer of the 81.7% post-structuring simulation to cold unstructured repos and recording 6.671 J net dynamic (187.73 J gross, 4.1% idle drift <= 5.0% PASS) on NVIDIA Jetson AGX Thor TI INA3221 VDD_CPU_SOC_MSS alongside unmetered Apple M5 Max (0 / 12 divergent sweeps).',
+    cmd: `git clone https://github.com/openIE-dev/openie-research-experiments.git
+cd openie-research-experiments
+./kits/brownfield-pr-coverage/run_kit.sh`,
+  },
 ];
 
 const ISSUE_URL =
@@ -293,8 +308,8 @@ const ISSUE_URL =
 ---
 
 <Layout
-  title="Independent External Replication & Falsification Portal (18 Kits)"
-  description="Run Open Interface Engineering's 18 standalone Apache-2.0 replication kits in one command on any laptop, Linux server, NVIDIA Jetson, Qualcomm QCM6490, Alif DK-E7, or AMD Kria KV260—and submit an independent replication or falsification receipt."
+  title="Independent External Replication & Falsification Portal (19 Kits)"
+  description="Run Open Interface Engineering's 19 standalone Apache-2.0 replication kits in one command on any laptop, Linux server, NVIDIA Jetson, Qualcomm QCM6490, Alif DK-E7, or AMD Kria KV260—and submit an independent replication or falsification receipt."
 >
   <section class="page-aurora max-w-6xl mx-auto px-6 md:px-12 pt-20 pb-28 md:pt-28 md:pb-36">
     <!-- Top Epistemic Badge Strip -->
@@ -324,7 +339,7 @@ const ISSUE_URL =
         💡 In Plain Words — How Graduation from &ldquo;Self-Checked&rdquo; Works
       </div>
       <p class="font-body text-sm md:text-base text-brand-light leading-[1.8] mb-8">
-        Think of a bakery printing its exact recipe, ingredient weights, and oven thermometer log on the box: we sign what came out of our own kitchen (<strong class="text-brand-white">Self-Checked</strong>), <strong class="text-brand-cyan">and</strong> we publish all 18 recipe kits openly, <strong class="text-brand-amber">but</strong> a dish only earns an <strong class="text-emerald-300">Externally Replicated</strong> badge after an unaffiliated kitchen bakes it independently and reports what happened—including if a step fails.
+        Think of a bakery printing its exact recipe, ingredient weights, and oven thermometer log on the box: we sign what came out of our own kitchen (<strong class="text-brand-white">Self-Checked</strong>), <strong class="text-brand-cyan">and</strong> we publish all 19 recipe kits openly, <strong class="text-brand-amber">but</strong> a dish only earns an <strong class="text-emerald-300">Externally Replicated</strong> badge after an unaffiliated kitchen bakes it independently and reports what happened—including if a step fails.
       </p>
 
       <div class="grid md:grid-cols-3 gap-8">
@@ -333,7 +348,7 @@ const ISSUE_URL =
             Step 1 · Clone &amp; Check SHA-256
           </div>
           <p class="font-body text-sm text-brand-slate leading-[1.8] m-0">
-            Verify all <code class="text-brand-cyan">5,175 / 5,175</code> raw telemetry logs and scripts against <code class="text-brand-cyan">CHECKSUMS.sha256</code> on any Mac or Linux laptop in under 30 seconds.
+            Verify all <code class="text-brand-cyan">5,193 / 5,193</code> raw telemetry logs and scripts against <code class="text-brand-cyan">CHECKSUMS.sha256</code> on any Mac or Linux laptop in under 30 seconds.
           </p>
         </div>
         <div class="pt-5 border-t border-brand-amber/35">
@@ -369,7 +384,7 @@ const ISSUE_URL =
           rel="noopener noreferrer"
           class="min-h-[44px] inline-flex items-center gap-2 px-5 py-3 rounded-full border border-brand-cyan/45 text-brand-cyan font-mono text-xs no-underline hover:bg-brand-cyan/10 transition-colors"
         >
-          📦 openie-research-experiments (@ 8a05945) ↗
+          📦 openie-research-experiments (@ fab4cf5) ↗
         </a>
         <a
           href="/liquid-silicon/"
@@ -411,7 +426,7 @@ const ISSUE_URL =
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
         <div>
           <p class="font-mono text-[10.5px] uppercase tracking-[0.16em] text-brand-cyan font-semibold mb-2">
-            18 Standalone Apache-2.0 Replication Harnesses
+            19 Standalone Apache-2.0 Replication Harnesses
           </p>
           <h2 class="font-display text-2xl sm:text-4xl font-bold text-brand-white m-0">
             Pick the Hardware Sitting on Your Desk
@@ -420,7 +435,7 @@ const ISSUE_URL =
 
         <div class="flex flex-wrap gap-2" role="group" aria-label="Filter replication kits by hardware">
           <button type="button" data-rep-filter="all" aria-pressed="true" class="rep-filter-btn min-h-[44px] px-3.5 py-2 rounded-full font-mono text-xs border border-brand-amber bg-brand-amber text-[#090b10] font-bold cursor-pointer">
-            All 18 Kits
+            All 19 Kits
           </button>
           <button type="button" data-rep-filter="cpu" aria-pressed="false" class="rep-filter-btn min-h-[44px] px-3.5 py-2 rounded-full font-mono text-xs border border-brand-border text-brand-slate hover:text-brand-white cursor-pointer">
             Laptop / CPU Only

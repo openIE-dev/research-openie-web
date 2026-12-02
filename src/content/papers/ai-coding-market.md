@@ -173,7 +173,7 @@ Define, for one coding task, $C \in \{0, 1\}$ the outcome of its acceptance chec
 
 $$p_{\text{covered}} \to c_J \, J_{\text{floor}} + c_{\text{check}}.$$
 
-Generation is needed only on uncovered tasks. For a task stream with covered fraction $f \in [0, 1]$ and mean generation cost $p_{\text{gen}}$ on uncovered tasks, the expected price per task is $\bar p = f \, p_{\text{covered}} + (1 - f) \, p_{\text{gen}}$. The fraction $f$ is not yet measured (Proposition E4).
+Generation is needed only on uncovered tasks. For a task stream with covered fraction $f \in [0, 1]$ and mean generation cost $p_{\text{gen}}$ on uncovered tasks, the expected price per task is $\bar p = f \, p_{\text{covered}} + (1 - f) \, p_{\text{gen}}$. On cold unstructured public pull requests prior to canonical repository structuring, a first stratified sample measures $f = 3 / 384 = 0.78\%$ with a 95% Wilson interval of $[0.27\%, 2.27\%]$ (`openie-research-experiments` at `fab4cf5`, Proposition E4); post-structuring repository streams remain to be measured.
 
 ## 5. Where the projections are fragile
 
@@ -201,7 +201,7 @@ Cheaper tasks can raise total demand. The venture essay expects it: "we believe 
 
 **Proposition E3 (the token share of cost).** In a repository where reuse grows, the share of task cost paid as tokens falls. *Protocol:* log tokens, joules and dollars per closed task by round, and report the token share of cost by round.
 
-**Proposition E4 (coverage).** The covered fraction $f$ of real coding task volume is measurable. *Protocol:* draw a random sample of merged pull requests from public repositories (GitHub reports 518.7 million merged in a year [17]), test each for a retrieved solution that passes the repository's tests, and report $f$ with a 95% Wilson interval.
+**Proposition E4 (coverage).** The covered fraction $f$ of real coding task volume is measurable. *Protocol:* draw a random sample of merged pull requests from public repositories (GitHub reports 518.7 million merged in a year [17]), test each for a retrieved solution that passes the repository's tests, and report $f$ with a 95% Wilson interval. *First recorded cold brownfield run (`openie-research-experiments/kits/brownfield-pr-coverage/` at `fab4cf5`, 2 December 2026, `Signed Provenance · Self-Checked`):* across 32 public non-fork repositories in four language strata (Rust, Python, TypeScript/JavaScript, and Go/C) and 384 live-worktree-verified failing-to-passing merged pull requests drawn from 4,432 candidates without upfront canonical structuring, exact lookup closes $0 / 384$ and deterministic local syntax-tree rules close $3 / 384 = 0.78\%$ (two-sided 95% Wilson interval $[0.27\%, 2.27\%]$; $3 / 37 = 8.11\%$ $[2.80\%, 21.30\%]$ on single-statement edits, $0 / 347$ on multi-statement and multi-file pull requests, and $3 / 4,432 = 0.07\%$ $[0.02\%, 0.20\%]$ unfiltered), recorded at $6.671\text{ J}$ net dynamic `measured_j` ($187.73\text{ J}$ gross, $4.1\%$ idle drift) on an NVIDIA Jetson AGX Thor inline direct-current shunt alongside an `unmetered` Apple M5 Max host.
 
 ## References
 
