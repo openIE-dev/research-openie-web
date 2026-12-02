@@ -88,9 +88,15 @@ The same pattern appears at the hardware boundary. An instruction set is a contr
 
 The return path is the least examined. Users learn what a system actually does, where it fails and what they meant to ask for. Unless that knowledge returns to the theorists as a revised statement, the next specification repeats the old assumptions. Zave and Jackson's account of requirements makes the gap precise: a requirement is a statement about the environment, a specification is a statement at the interface, and the domain knowledge that connects them is often unwritten [19]. Hooker's "hardware lottery" shows the return path working in reverse: research ideas succeed or fail according to the hardware and software that happen to be available, not on their merits alone, so what makers built shapes what theorists can think [20].
 
-### 3.4 Why the instability looks irreducible
+### 3.4 Three named failure modes and why the instability looks irreducible
 
-Each body sees only its own coherent model. From inside any one body, the failures above look like bad luck or someone else's mistake, because the cause lies on an edge no body owns. This is the computing counterpart of the claim that three bodies have no simple formula: no single participant's model predicts the whole. Sculley and colleagues found the same structure inside machine learning systems, where the model code is a small part of the system and most of the maintenance cost lives in glue code, configuration, data dependencies and undeclared consumers, that is, in interfaces [21].
+Taken together, Sections 3.1 to 3.3 isolate one characteristic failure mode on each of the three interfaces:
+
+1. **Theorist-to-maker: envelope erasure.** Units, numeric ranges, and physical operating envelopes assumed by the specification are omitted at implementation time (Mars Climate Orbiter [12]).
+2. **Maker-to-user: contract and revision drift.** Callers bind to incidental implementation behavior [13, 14] while makers revise instruction sets, word widths, or trajectory envelopes underneath existing code (Ariane 5 [15, 16]; ISA transitions [17, 18]).
+3. **User-to-theorist: the market-selection gap.** Production workloads and deployed hardware filter which tools and abstractions survive in the market before field failure modes or true workload invariants return to the specification [19, 20]. What wins adoption by convenience or incumbent hardware fit is mistaken for theoretical sufficiency.
+
+Each body sees only its own coherent model. From inside any one body, these three failure modes look like bad luck or someone else's mistake, because the cause lies on an edge no body owns. This is the computing counterpart of the claim that three bodies have no simple formula: no single participant's model predicts the whole. Sculley and colleagues found the same structure inside machine learning systems, where the model code is a small part of the system and most of the maintenance cost lives in glue code, configuration, data dependencies and undeclared consumers, that is, in interfaces [21].
 
 ## 4. The interface literature
 
@@ -177,11 +183,17 @@ The existence of stabilized configurations, in the sense of Proposition 3, is su
 
 This evidence comes from single systems, each built with checks in mind. It shows that the stabilized configuration exists and can be maintained. It does not show that the configuration extends to stacks that span several organizations. The protocols of Section 8 are written to test that.
 
-## 7. The hardware side
+## 7. Hardware as a constraining and selecting agent
 
-The hardware boundary is where interface assumptions become physical: a supply voltage, a thermal envelope, a memory model, an instruction contract. Section 3.2 gave the instruction contract as an example of a maker's interface that is revised over time [17, 18]. A stack that treats the hardware as fixed has an unexamined interface at its lowest level, and Proposition 2 says that a mismatch there can reach every level above.
+The hardware boundary is where interface assumptions become physical: a supply voltage, a thermal envelope, a memory model, an instruction contract, and the thermodynamic cost of erasing state ($k_B T \ln 2$ per irreversible bit erased at temperature $T$ [43]). Section 3.2 gave the instruction contract as an example of a maker's interface that is revised over time [17, 18]. A stack that treats hardware as a passive recipient has an unexamined interface at its lowest level, and Proposition 2 says that a mismatch there can reach every level above.
 
-Within this paper, the hardware side is a set of interfaces to be made explicit, and a hardware result enters under the same gate and the same energy ranking as software.
+Hardware is an active agent in this configuration: it **constrains** what can execute within bounded time and energy, and it **selects** which software abstractions survive in practice [20]. Treating that boundary as a lossless channel from intent to instruction stream [44]—isolated behind explicit hexagonal ports and checked adapters [45]—requires verifiable historical and physical anchors rather than extrapolated rhetoric:
+
+- **Verified digital signal processing (`DSP`) timing anchors.** On a `64`-point complex Fast Fourier Transform (`FFT`), primary manufacturer documentation reports **`555 µs` on the Texas Instruments `TMS32010`** and **`217 µs` on the `TMS320C25`** [46], consistent with contemporaneous *EDN* single-chip `DSP` benchmarks from `1982` [47]. Microsecond-class datasheet measurements of this kind—never unverified sub-picosecond or femtosecond extrapolations—anchor cross-generation latency comparisons.
+- **Canonical Periodic Stack inventory and modeled-versus-measured separation.** Across the companion Periodic Stack table of computational and substrate mechanisms, **`265` primitives span `34` families**, with **`33` occupied cells and `232` explicit structural gaps** where interface or substrate realizations remain open. Prospective cryogenic or **superconducting vortex memory entries enter strictly as *modeled*, not *measured*** (`est_j`, never `measured_j`), until external power-rail instrumentation is attached.
+- **Hardware-invariant ranking via Landauer multiples.** Because absolute energy shrinks across process nodes while $k_B T \ln 2$ fixes the thermodynamic floor at temperature $T$ [43], expressing efficacy as multiples of the Landauer limit keeps candidate rankings invariant under uniform silicon scaling while exposing genuine algorithmic and boxing overhead.
+
+Within this paper, the hardware side is an explicit selecting interface, and a hardware result enters under the same gate and the same provenance-labeled energy ranking as software.
 
 ## 8. Protocols
 
@@ -218,6 +230,7 @@ Fixed before the runs they test.
 | TBP-F3 | In the cross-body protocol, the shared representation locates no more interface failures than prose documentation, within the intervals | The claim that explicit checked interfaces stabilize handoffs between bodies |
 | TBP-F4 | In the generality protocol, agents that assume defaults pass the varied tasks at a rate no lower than agents that check, at matched default performance | Proposition 4 |
 | TBP-F5 | An interface inventory of a working system finds failures whose cause cannot be assigned to any interface assumption, with every body correct to its own model | The interface account of instability |
+| TBP-F6 (`TBS-F6`) | Moving a checked representation across two verified hardware generations (such as the `TMS32010` `555 µs` to `TMS320C25` `217 µs` `64`-point `FFT` contract [46] or modern silicon nodes) inverts Landauer-multiple ordering without a change in irreversible bit erasure, or admits a modeled substrate cell (`265` primitives / `34` families / `232` gaps) as `measured_j` | Proposition 5 and the hardware-selection account of Section 7 |
 
 <div id="10-limits-of-the-argument" class="anchor-alias" aria-hidden="true"></div>
 
@@ -318,3 +331,13 @@ The three-body problem taught physics that instability can come from the relatio
 [41] C. Newcombe, T. Rath, F. Zhang, B. Munteanu, M. Brooker and M. Deardeuff, "How Amazon Web Services uses formal methods," *Communications of the ACM* 58(4), 2015, pp. 66 to 73. doi:10.1145/2699417
 
 [42] A. Kennedy, "Types for Units-of-Measure: Theory and Practice," in *Central European Functional Programming School*, Lecture Notes in Computer Science 6299, Springer, 2010, pp. 268 to 305. doi:10.1007/978-3-642-17685-2_8
+
+[43] R. Landauer, "Irreversibility and Heat Generation in the Computing Process," *IBM Journal of Research and Development* 5(3), 1961, pp. 183 to 191. doi:10.1147/rd.53.0183
+
+[44] C. E. Shannon, "A Mathematical Theory of Communication," *Bell System Technical Journal* 27(3), 1948, pp. 379 to 423 and 623 to 656. doi:10.1002/j.1538-7305.1948.tb01338.x
+
+[45] A. Cockburn, "Hexagonal architecture (Ports and Adapters)," Alistair Cockburn Technical Essays, 2005. https://alistair.cockburn.us/hexagonal-architecture/
+
+[46] Texas Instruments, *TMS32010 User's Guide* (`SPRU011`) and *Digital Signal Processing Applications with the TMS320 Family*, Texas Instruments Incorporated, 1983–1986 (`64`-point complex radix-2 `FFT` benchmarks: `555 µs` on `TMS32010`, `217 µs` on `TMS320C25`).
+
+[47] R. H. Cushman, "DSP chip directory and single-chip digital signal processor benchmarks," *EDN*, 1982.
