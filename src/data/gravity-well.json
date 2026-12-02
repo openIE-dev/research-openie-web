@@ -343,7 +343,7 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 26,
       "evidenceClass": "unmetered",
-      "evidenceBadge": "📐 4-Pipeline Synthesis · Constellation + Kits #8–#10 + Thor Shunt Refs",
+      "evidenceBadge": "📐 4-Pipeline Synthesis · UCB v1.5.0 (20 Crates · 24/24 Standards) + Kits #8–#10, #19–#21",
       "tutorialUrl": "/automation-pipelines/",
       "plainTitle": "Automating Software Without Redrawing Every Bolt by Hand",
       "oneLineHook": "Calling software automation 'AI coding' assumes a text-predicting neural model must rewrite every file from scratch forever—treating intelligence as a design choice shrinks neural work to brand-new gaps.",
@@ -351,9 +351,9 @@
       "abt": {
         "and": "Autoregressive code assistants solve localized, human-described bug tickets well, reaching the high-70% to high-90% range when a bug report already points at the broken behavior.",
         "but": "Without a human prompt localizing the bug, repository-wide defect sweeps recover roughly 4.7% while agentic loops burn 1,000× chat tokens—spending ~85% re-reading static context and letting 199 of 200 test mutants slip through shared-context checks.",
-        "therefore": "Inverting the stack around 270 grammar-verified Constellation front-ends, context-isolated mutant gates (0/200 escapes), morphic claim basins (74.90 µJ/distinction reported_j), and a 6-Gear lookup cascade cuts repeat dynamic energy by 38.9 million times on Jetson Thor shunts."
+        "therefore": "Inverting the stack around 286 grammar-verified Constellation front-ends, the 20-crate `#![no_std]` Universal Coding Basis (`UCB v1.5.0 @ 1531882`, `24/24` Open Standards), context-isolated mutant gates (`0/200` escapes), `Commons Scholar v89` (`74` MCP tools) × `JouleDB v0.37.0` (`43`-format CAS, `120` MCP tools, `1.50×` `TPC-H SF=1`, `8/8` `PG18` OLTP) morphic basins (`74.90 µJ/distinction` `reported_j`), `MathGround v78.0.0` (`550` 6-kernel Lean proofs), `Pattern-Lang Wave 9` (`PLZ22` `1.8377 bpb`), Study `#33` Cleanroom `/physical/` + `flowRS` dreaming (`Kits #20 & #21 @ 652b5b6`, `Lab #19`), and a 6-Gear lookup cascade cuts repeat dynamic energy by 38.9 million times on Jetson Thor shunts."
       },
-      "keyNumberPlain": "0/200 escaped AST mutants (`45.22×` Zen 5 RAPL `reported_j` cut in Kit #8), `74.90 µJ/distinction` morphic claim recall (`37.29×` smaller in Kit #10), and `9.17 nJ` net dynamic `G0` lookup vs. `0.357 J` cold synthesis (`38.9M×` Thor `INA3221` `measured_j` cut `@ 258cbb11`; synthesis paper sets `board_metered: false`).",
+      "keyNumberPlain": "`UCB v1.5.0` (`20` `#![no_std]` crates, `24/24` Open Standards), `0/200` escaped AST mutants (`45.22×` Zen 5 RAPL `reported_j` cut in Kit #8), `8.0×` post-structuring brownfield PR gain (`N* = 4` crossing in Kit #20 `@ 652b5b6`), `74.90 µJ/distinction` morphic recall (`JouleDB v0.37.0` × `Scholar v89`), and `9.17 nJ` net dynamic `G0` lookup (`38.9M×` Thor `INA3221` `measured_j` cut; synthesis paper sets `board_metered: false`).",
       "plainFalsifier": "Demonstrate an independent hardware-shunt (`measured_j`) run on a realistic Zipfian repository issue stream where stateless autoregressive token loops achieve lower cumulative joules per verified fix without crossing the replay-admitted lookup curve.",
       "nov2026Link": {
         "arxivId": "2604.22750",
@@ -818,18 +818,18 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 26,
       "evidenceClass": "measured_j",
-      "evidenceBadge": "🧬 N64 64-Atom u64 Basis + Lux ~309 µs Zero-LLM Design Gate (measured_j / reported_j)",
-      "tutorialUrl": "/tutorials/?lab=lab-17-n64-basis-lux-gate",
+      "evidenceBadge": "🧬 UCB v1.5.0 (@ 1531882 · 20 #![no_std] Crates · 24/24 Standards) + Lux ~309 µs Gate",
+      "tutorialUrl": "/tutorials/?lab=lab-21-ucb-v1-5-standards-silicon",
       "plainTitle": "Sixty-Four Checked Building Blocks for Code and a Sub-Millisecond Gate for Design",
       "oneLineHook": "Rigid app templates break the moment your problem changes, while raw AI code tokens repeat the same sixty-four ideas millions of times and break team design systems thirty-six percent of the time.",
       "everydayAnalogy": "Think of chemistry's periodic table paired with an instant laser building-code gauge: sixty-four pure elements combine into any molecule, while the laser catches crooked doorframes in less than a blink.",
       "abt": {
         "and": "Developers write across more than twelve thousand programming dialects and generate UI screens in seconds with modern prompt-to-code tools.",
         "but": "Raw token loops burn ~85% of session budgets re-reading static files, miss 95% of unprompted multi-file bugs, let 99.5% of subtle mutants slip past shared-context tests, and break design tokens or contrast on 36% of generated screens.",
-        "therefore": "We factor software into 64 orthogonal computer-science generators (`N64` `ucb-form v0.9.0` in one `u64` bitmask) backed by a 512/512 `Spec ⊥ Impl` mutant-kill crucible, unprompted `SWE-sweep` (`12/12` zero-LLM repairs), and the `Lux` deterministic design gate (`~309 µs/screen`, `0` LLM calls, `94.3%` auto-fix across W3C `DTCG`, `Figma`, `Penpot`, `DESIGN.md`, and `A2UI 1.0`)."
+        "therefore": "Across 20 `#![no_std]`, `#![forbid(unsafe_code)]` crates (`UCB v1.5.0 @ 1531882`, Guided Lab `#21` & Replication Kit `#23`), we unite the 64-atom `N64` basis (`17,920`-bit MDL-minimal across `6` zero-axiom Lean `4.36.0` proofs), `ucb-hourglass v1.0.0`, `ucb-cospan v1.1.0`, `ucb-fabric v1.2.0`, `ucb-standards v1.3.0 @ c8c3f22` (`JCR-1` `7/7` `RFC 8949` `CBOR`, `JCP v0.3`, `2,053.49×` Impedance Tax), `ucb-substrate v1.4.0 @ ab428fa` (`24/24` Open Standards closure, `11`-surface `JouleTable`, `Plant2`, Hellman $T \\cdot M^2 = N^2$), `ucb-silicon v1.5.0 @ 1531882` (`fpos` `HardwareGraph`, `9/9` zero-bit `Liquid Silicon` targets, `VAULT16` `64 KB` `7,168`-slot `LUT6` watch `SRAM`, `SKY130A`/`UCIe 2.0` safety), `JouleDB v0.37.0` (`120` MCP tools, `43`-format CAS, `1.50×` `TPC-H SF=1`, `8/8` `PG18` OLTP), `Commons Scholar v89` (`74` MCP tools), a `512/512` `Spec ⊥ Impl` mutant-kill crucible, and the `Lux` deterministic design gate (`~309 µs/screen`, `0` LLM calls, `94.3%` auto-fix)."
       },
-      "keyNumberPlain": "`64` orthogonal CS atoms (`8×8` `u64`, `0` dead bits across `24` molecules), `512/512` (`100%`) `Spec ⊥ Impl` mutant kill, `240/240` `4-ISA + Wasm32` omni parity, `~309 µs/screen` `Lux` `0`-LLM UI gate (`94.3%` auto-fix), and `9.17 nJ` net dynamic `G0` lookup on Jetson Thor `INA3221` (`measured_j` strictly separated from `reported_j`).",
-      "plainFalsifier": "Exhibit a semantic AST mutant in the 512-mutant crucible surviving its isolated EARS oracle, a clean golden screen falsely blocked by `lux-gate`, or a cross-ISA divergence across `ucb-form v0.9.0` capsules.",
+      "keyNumberPlain": "`20` `#![no_std]` crates (`@ 1531882`), `24/24` Open Standards, `64` orthogonal CS atoms (`8×8` `u64`, `0` dead bits across `24` molecules), `9/9` zero-bit `Liquid Silicon` targets, `VAULT16` `64 KB` (`7,168` `LUT6` slots), `512/512` (`100%`) `Spec ⊥ Impl` mutant kill, `JouleDB v0.37.0` (`1.50×` `TPC-H SF=1`, `8/8` `PG18` OLTP), `~309 µs/screen` `Lux` `0`-LLM UI gate, and `9.17 nJ` net dynamic `G0` lookup on Jetson Thor `INA3221` (`measured_j` strictly separated from `reported_j`).",
+      "plainFalsifier": "Exhibit a semantic AST mutant in the 512-mutant crucible surviving its isolated EARS oracle, a clean golden screen falsely blocked by `lux-gate`, or a conformance divergence across the 20-crate `UCB v1.5.0` suite (`/data/ucb-v1-5-manifest.json`).",
       "nov2026Link": {
         "arxivId": "2611.12019v1",
         "title": "Feeling Easier, Working Harder: Cognitive Load in AI-Assisted Code Comprehension",
@@ -868,18 +868,18 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 28,
       "evidenceClass": "measured_j",
-      "evidenceBadge": "🔌 7 Bit-Exact Substrates · Yosys 81,431-Cell RTL + KV Teleportation (measured_j / reported_j)",
-      "tutorialUrl": "/tutorials/?lab=lab-15-liquid-silicon-rtl-kv",
-      "plainTitle": "Computation That Flows Across Seven Substrates—All the Way to Logic Gates",
-      "oneLineHook": "Verified math flows identically across Apple, AMD, NVIDIA, and Qualcomm GPUs, bare-metal seL4, WebAssembly, and synthesized Verilog CMOS logic gates—while teleporting KV caches to a 2.9-watt edge chip for thirty-two times lower decode energy.",
-      "everydayAnalogy": "Think of water flowing effortlessly into seven differently shaped molds—including a real etched metal gear—freezing into precision parts on demand while wrong-turn drafts vanish by flipping a single page tab.",
+      "evidenceBadge": "🔌 14 Bit-Exact Targets (5 Vendors · 46,918-MOSFET SPICE) + ucb-silicon v1.5.0 (@ 1531882)",
+      "tutorialUrl": "/tutorials/?lab=lab-21-ucb-v1-5-standards-silicon",
+      "plainTitle": "Computation That Flows Across Fourteen Targets—From Five Chip Vendors to 46,918 Transistors",
+      "oneLineHook": "Verified math flows identically across five chip vendors (Apple, AMD, NVIDIA, Qualcomm, Intel), bare-metal seL4, 2^64-verified WebAssembly, neuromorphic silicon, and 46,918 post-layout analog transistors—and ships as the 20th zero-unsafe crate of the Universal Coding Basis.",
+      "everydayAnalogy": "Think of water flowing effortlessly into fourteen differently shaped molds—down to a real etched transistor layout—freezing into precision parts on demand while wrong-turn drafts vanish by flipping a single page tab.",
       "abt": {
-        "and": "Modern fleets mix workstations, servers, mobile NPUs, microcontrollers, sandboxes, and custom FPGAs/ASICs that all need to share trained models without numerical drift.",
+        "and": "Modern fleets mix workstations, servers, mobile NPUs, microcontrollers, sandboxes, neuromorphic chips, and custom FPGAs/ASICs that all need to share trained models without numerical drift.",
         "but": "Legacy stacks copy tensors through POSIX byte streams, re-launch dozens of DRAM-bound GPU passes, lock Prefill and Decode onto the same power-hungry host, and cannot lower live neural blocks directly into verified hardware gates.",
-        "therefore": "Phase-6 Liquid Silicon unites 7 bit-exact substrates (`18` `Ed25519` receipts, `10` choice-free Lean `4.36.0` proofs): 4-vendor fused shared-SRAM butterfly megakernels (`46.29×` GPU speedup), zero-float `Qwen3-8B`/`Bonsai-1.7B` GGUF solidification (`512/512` `RRNS` cosmic-ray healing), disaggregated `M3 Ultra -> QCM6490` KV teleportation (`31.74×` lower Decode joules), online `Titans` `LoRA` plasticity, and multiplier-free `Verilog-2005` `liquid_silicon_pe` synthesized via `Yosys` into `81,431` CMOS cells (`512/512` `Icarus` lanes bit-exact)."
+        "therefore": "Phases 1–9 Liquid Silicon (`@ db58d86`, `35` receipt bundles, `20` choice-free Lean `4.36.0` proofs + `6/6` `Kani 0.68.0` harnesses) unites 14 bit-exact targets across all 5 silicon vendors (`resolve_bft_quorum_5` healing `2` Byzantine faults), `1`-bit `Bonsai-1.7B` `CEGIS` English-to-`SLS` compilation (`161.65M×` faster & `4,999.8×` lower `TI INA238` `measured_j` on `Thor`), `QCM6490` `QNN HTP V68`, exhaustive `2^64` `.wasm QF_BV`, `SynSense Xylo` `SNN`, and full-chip `46,918`-`MOSFET` `SkyWater 130 nm` `GDSII + SPEF` `SPICE`—now packaged as Crate `#20` (`ucb-silicon v1.5.0 @ 1531882`, `fpos` `HardwareGraph`, `9/9` zero-bit conformance targets, `VAULT16` `64 KB` `7,168`-slot `LUT6` watch `SRAM`, and `SKY130A`/`UCIe 2.0` safety)."
       },
-      "keyNumberPlain": "`7` bit-exact substrates (`4` GPU vendors + `seL4`/`Cortex-M55` + `WASM32` + `81,431`-cell `Yosys` `Verilog-2005` PE), `31.74×` lower Decode joules (`22.4 mJ` `qcom_pmic`) via `Qwen3-8B` KV teleportation, `45.52×` GGUF Mill-Core speedup, `10` Liquid Silicon Lean `4.36.0` proofs, and `18` signed receipts (`measured_j` ⊥ `reported_j` ⊥ `est_j`).",
-      "plainFalsifier": "Exhibit `>= 1` bit of `BLAKE3` divergence across any of the 7 substrates (including `Icarus Verilog` `liquid_silicon_pe` or remote `WLIQKV01` Decode), or any writable `seL4` mapping during `PlasticMillCoreOverlay` rollback.",
+      "keyNumberPlain": "`14` bit-exact targets (`5/5` vendors, `256/256` `46,918`-`MOSFET` post-layout `SPICE` pads, `4,999.8×` lower `Thor` `INA238` `measured_j` English-to-`SLS`), plus `ucb-silicon v1.5.0 (@ 1531882)` (`20`th `#![no_std]` crate, `9/9` zero-bit targets, `VAULT16` `64 KB` `7,168` `LUT6`s, `20` Lean `4.36.0` proofs + `6/6` `Kani` harnesses; `measured_j` ⊥ `reported_j` ⊥ `est_j` ⊥ `unmetered`).",
+      "plainFalsifier": "Exhibit `>= 1` bit of `BLAKE3` divergence across any of the 14 Phase-9 targets or the `9/9` `ucb-silicon v1.5.0` conformance targets (`/data/silicon-v1-5-conformance.json`), or any writable `seL4` mapping during `PlasticMillCoreOverlay` rollback.",
       "nov2026Link": {
         "arxivId": "2611.26657v1",
         "title": "BitPrefill: W1.58A4 Tensor-Core Acceleration for Compute-Bound LLM Prefill",

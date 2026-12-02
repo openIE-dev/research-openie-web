@@ -155,6 +155,57 @@ const LAB_20 = {
   }
 };
 
+const LAB_21 = {
+  id: 'lab-21-ucb-v1-5-standards-silicon',
+  number: 21,
+  track: 'core',
+  track_label: 'Track B · Core OpenIE, Silicon & Basis Stack',
+  title: 'Lab #21 · UCB v1.5.0 20-Crate Capstone: JCR-1 CBOR, 24/24 Open Standards & VAULT16 Silicon',
+  subtitle: 'Inspect all 7 canonical & adversarial JCR-1 det-CBOR vectors (BLAKE3 64e77a1b… vs. float64/null/bool/overlong/unsorted/indefinite refusals) + 1k..10M format impedance tax, filter 24/24 Open Standards & 11-host JouleTable bindings, and probe VAULT16 64 KB Watch SRAM + 9/9 zero-bit Liquid Silicon targets.',
+  study_id: 'universal-coding-basis',
+  paper_url: '/papers/universal-coding-basis/',
+  tv_url: '/replication/#ucb-v1-5-standards-substrate-silicon',
+  figures_url: '/data/ucb-v1-5-manifest.json',
+  estimated_minutes: 8,
+  key_concept: 'UCB v1.5.0 (@ 1531882, 20 #![no_std] #![forbid(unsafe_code)] crates) seals 7/7 JCR-1 deterministic CBOR vectors (canonical length-first map BLAKE3 64e77a1b… while refusing IEEE-754 float64 0xfb, null 0xf6, bool 0xf5, overlong uint 0x1805, unsorted map keys, and indefinite 0x9f..0xff) alongside the 2,053.49× Pure-Python YAML vs. 280.4 nJ Fixed Binary Struct impedance tax (Apple M5 Max L3 reported_j), closes 24/24 Open Standards across ucb-cospan, ucb-standards, and ucb-substrate (including 11/11 JouleTable 3-seam host bindings and JouleHook compress/1 blocking cd/export/source/heredoc shell-state mutations), and verifies VAULT16 65,536 B Watch SRAM (14 × 4 KB = 57,344 B / 7,168 LUT6s + 4 KB N64 + 4 KB stack, (72,64) SECDED + 0x3C apoptosis trap), fpos-derive read-only FICR protection, and 9/9 zero-bit Liquid Silicon targets with measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered strictly un-summed.',
+  predict: {
+    question: 'Across UCB v1.5.0 (@ 1531882, 20 #![no_std] crates), how do JCR-1 deterministic CBOR, JouleHook compress/1 across the 24/24 Open Standards, and VAULT16 64 KB Watch SRAM + 9/9 Liquid Silicon targets enforce deterministic integrity and honest energy accounting?',
+    choices: [
+      {
+        label: 'JCR-1 accepts IEEE-754 binary64 floats (0xfb) and unsorted CBOR map keys by normalizing NaNs at verification time, while summing measured_j and reported_j into one fleet total',
+        ok: false,
+        why: 'JCR-1 refuses major-type 7 floats/booleans/nulls (0xfb, 0xf6, 0xf5), overlong integers (0x1805), unsorted keys, and indefinite arrays (0x9f..0xff) outright at the wire boundary, and UCB v1.5.0 strictly forbids summing across measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered.'
+      },
+      {
+        label: 'JouleHook compress/1 rewrites shell commands including cd and export to save tokens, and double-bit SRAM cosmic-ray bursts wrap around silently inside the 64 KB watch vault',
+        ok: false,
+        why: 'JouleHook compress/1 explicitly blocks cd, export, source, and heredoc shell-state mutations while compressing pure stdout with BLAKE3 integrity, and VAULT16 pairs (72,64) SECDED single-bit healing with a deterministic 0x3C apoptosis trap on 2-bit faults.'
+      },
+      {
+        label: 'JCR-1 seals length-first CBOR (BLAKE3 64e77a1b…) & refuses 6/6 malleable vectors (cutting Pure-Python YAML 2,053.49× L3 reported_j tax), 24/24 Open Standards + 11 JouleTable hosts block shell-state mutations, and 65,536 B VAULT16 + fpos + 9/9 zero-bit targets stay strictly un-summed!',
+        ok: true,
+        why: 'Exact match (/data/open-standards-v1-3-conformance.json, /data/substrate-v1-4-conformance.json, /data/silicon-v1-5-conformance.json): 7/7 JCR-1 vectors, 24/24 Open Standards & 11 JouleTable bindings, 65,536 B VAULT16 (14 banks = 7,168 LUT6s + 4 KB N64 + 4 KB stack), fpos RO FICR guard, and 9/9 zero-bit Liquid Silicon targets!'
+      }
+    ]
+  },
+  steps: [
+    { step: 1, kind: 'predict', title: 'Predict JCR-1, 24/24 Standards & VAULT16', prompt: 'Predict how JCR-1 det-CBOR, the 24/24 Open Standards + JouleHook compress/1, and VAULT16 64 KB SRAM + 9/9 Liquid Silicon targets guard the stack.' },
+    { step: 2, kind: 'break', title: 'Trigger 0xfb Float Leak, 2,053× YAML Tax & SRAM Fault', prompt: "Click ⚡ Configure Step 2 Setup (or toggle OFF 'UCB v1.5.0 Gate + SECDED + fpos' with 0xfb float64, 10M Pure-Python YAML records, cd shell mutation, 2-bit SRAM fault, and RO FICR write) to observe wire malleability, 5.76 kJ L3 reported_j parse waste, shell state drift, and silent SRAM corruption.", goal: 'Observe unguarded JCR-1 wire malleability, shell mutation, or VAULT16 SRAM/FICR fault with Gate OFF' },
+    { step: 3, kind: 'repair', title: 'Seal JCR-1 POS-01, Fixed Binary, 24/24 Stds & VAULT16', prompt: "Click ⚡ Configure Step 3 Setup (or select 'POS-01 · Canonical Length-First Map ★', 'Fixed Binary Struct' in Mode 1, clean 'cargo test' in Mode 2, and toggle ON 'UCB v1.5.0 Gate + SECDED + fpos') to lock BLAKE3 64e77a1b…, 24/24 standards, and 65,536 B VAULT16!", goal: 'Seal POS-01 canonical JCR-1 + Fixed Binary Struct + clean JouleHook + UCB v1.5.0 Gate ON' },
+    { step: 4, kind: 'verify', title: 'Verify UCB v1.5.0 Conformance Receipts', prompt: 'Compare your live telemetry against /data/open-standards-v1-3-conformance.json, /data/substrate-v1-4-conformance.json, /data/silicon-v1-5-conformance.json, and /data/ucb-v1-5-manifest.json.' }
+  ],
+  verified_receipt: {
+    suite: 'UCB v1.5.0 @ 1531882 · 20 #![no_std] Crates · Kit #23',
+    headline: '7/7 JCR-1 CBOR · 24/24 Open Standards · 11 JouleTable Hosts · 64 KB VAULT16 · 9/9 Zero-Bit Silicon',
+    metrics: [
+      ['JCR-1 Det-CBOR & Impedance Tax', 'BLAKE3 64e77a1b… + 6/6 refusals · 280.4 nJ Bin vs 575.80 µJ PyYAML (2,053.49× L3 reported_j)'],
+      ['Open Standards & JouleTable', '24/24 conformant (cospan/standards/substrate) · 11/11 hosts · compress/1 blocks cd/export'],
+      ['VAULT16 64 KB SRAM & fpos', '14×4 KB (57,344 B · 7,168 LUT6s) + 4 KB N64 + 4 KB stack · (72,64) SECDED + 0x3C · RO FICR'],
+      ['9/9 Zero-Bit Liquid Silicon', '0-bit drift across 9 targets · measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered un-summed']
+    ]
+  }
+};
+
 const enrichedLabs = rawCatalog.labs.map((lab) => {
   if (lab.id === 'lab-15-liquid-silicon-rtl-kv') {
     return {
@@ -191,6 +242,9 @@ if (!enrichedLabs.some((l) => l.id === LAB_19.id)) {
 if (!enrichedLabs.some((l) => l.id === LAB_20.id)) {
   enrichedLabs.push(LAB_20);
 }
+if (!enrichedLabs.some((l) => l.id === LAB_21.id)) {
+  enrichedLabs.push(LAB_21);
+}
 
 const totalLabsCount = enrichedLabs.length;
 const coreLabsCount = enrichedLabs.filter((l) => l.track === 'core').length;
@@ -209,8 +263,8 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
 ---
 
 <Layout
-  title="Interactive Tutorials Hub — 20 Explorable Labs"
-  description="Twenty interactive 60fps micro-courses across the OpenIE research catalog: predict quantitative outcomes, break naive baselines, engage verified gates, and inspect empirical receipts."
+  title="Interactive Tutorials Hub — 21 Explorable Labs"
+  description="Twenty-one interactive 60fps micro-courses across the OpenIE research catalog: predict quantitative outcomes, break naive baselines, engage verified gates, and inspect empirical receipts."
 >
   <Fragment slot="head">
     <link rel="stylesheet" href="/tutorials/tutorials.css" />
@@ -253,27 +307,28 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
     <div class="tut-embed-banner">
       <span>OpenIE Interactive Lab · <strong>Predict → Break → Repair → Verify Receipt</strong></span>
       <a id="tut-embed-open-full" href="/tutorials/" target="_blank" rel="noopener" style="color:var(--tut-cyan);text-decoration:none;font-weight:600">
-        Open Full 20-Lab Hub ↗
+        Open Full 21-Lab Hub ↗
       </a>
     </div>
 
     <!-- Full Hub Hero (hidden in ?embed=1 mode) -->
     <header class="tut-embed-hide" style="margin-bottom:1.35rem">
       <div class="section-label" style="margin-bottom:0.45rem">
-        OpenIE Interactive Tutorials Hub · 20 Explorable Micro-Courses
+        OpenIE Interactive Tutorials Hub · 21 Explorable Micro-Courses
       </div>
       <h1 style="font-size:clamp(1.75rem,3vw,2.5rem);letter-spacing:-0.02em;margin:0 0 0.55rem">
         Predict. Break It. Crystallize. Verify Receipt.
       </h1>
       <p style="max-width:880px;font-size:0.96rem;line-height:1.65;margin:0 0 0.85rem">
-        Twenty hands-on mathematical simulations spanning biological quorum gates, cryptographically attested orchestration,
+        Twenty-one hands-on mathematical simulations spanning biological quorum gates, cryptographically attested orchestration,
         ten-camp digital enzymatic synthesis, total state machines, Q32.32 cross-OS lockstep, Beneš-routed LUT6 fabrics,
         salted precomputation horizons, 64-codon Walsh-Hadamard wobble nuclei, fanless M.2 FPGA silicon envelopes,
         multi-substrate compiled agency, the Goodhart Spec-Fidelity Barrier, Phases 1–9 SkyWater 130nm GDSII + 46,918-MOSFET SPICE Liquid Silicon &amp; KV teleportation,
-        Post-POSIX Kulisch superaccumulators + 43-PD Horizon H65 seL4 consensus, the N64 UCB v1.2.0 (<code>ucb-hourglass</code> + WebGPU WGSL) &amp; Lux ~309 µs gate,
+        Post-POSIX Kulisch superaccumulators + 43-PD Horizon H65 seL4 consensus, the N64 UCB v1.2.0–v1.5.0 (<code>ucb-hourglass</code> + WebGPU WGSL) &amp; Lux ~309 µs gate,
         rail-shunt <code>FormJEPA</code> + <code>Admit_fabric(σ)</code> L1-fused schedule crystallization,
         Six-Tier Formulaic Mastery (<code>LLM &lt; World Model &lt; Formula &lt; Compute &lt; Searchable World &lt; LUT</code>),
-        and <code>ucb-cospan</code> link-time interface verification + the Lean 4.36.0 <code>N = 64</code> MDL optimum across <code>286</code> grammars + sub-16ms edit-time <code>LSP</code>.
+        <code>ucb-cospan</code> link-time interface verification + the Lean 4.36.0 <code>N = 64</code> MDL optimum across <code>286</code> grammars + sub-16ms edit-time <code>LSP</code>,
+        and the <code>UCB v1.5.0</code> 20-crate capstone (<code>JCR-1</code> deterministic <code>CBOR</code>, <code>24/24</code> Open Standards, <code>VAULT16</code> <code>64 KB</code> Watch SRAM &amp; <code>9/9</code> zero-bit <code>Liquid Silicon</code> targets).
       </p>
       <div style="display:flex;flex-wrap:wrap;gap:0.9rem;font-family:var(--font-mono);font-size:0.72rem">
         <span class="tone-amber">● Amber = Joules / ATP</span>
@@ -300,7 +355,7 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
 
       <div style="display:flex;flex-wrap:wrap;align-items:center;gap:0.85rem">
         <span id="tut-mastery-count" style="font-family:var(--font-mono);font-size:0.78rem;font-weight:600;color:var(--tut-emerald)">
-          0 / 20 Labs Mastered
+          0 / 21 Labs Mastered
         </span>
         <div class="tut-meter-track" aria-hidden="true">
           <div id="tut-mastery-fill" class="tut-meter-fill" style="width:0%"></div>
@@ -316,7 +371,7 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
       <aside class="tut-rail" aria-label="Interactive Labs Syllabus">
         <div style="padding:0.3rem 0.5rem 0.6rem;border-bottom:1px solid var(--tut-border);margin-bottom:0.5rem;display:flex;justify-content:space-between;align-items:center">
           <span style="font-family:var(--font-mono);font-size:0.68rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--tut-muted)">
-            Syllabus (20 Labs)
+            Syllabus (21 Labs)
           </span>
           <span style="font-family:var(--font-mono);font-size:0.65rem;color:var(--tut-muted)">
             Keys: [ ] · 1–4
@@ -340,7 +395,7 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
       <section class="tut-stage" aria-live="polite">
         <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.6rem">
           <span id="tut-track-tag" style="font-family:var(--font-mono);font-size:0.72rem;color:var(--tut-amber);text-transform:uppercase;letter-spacing:0.06em">
-            {firstLab.track_label} · Lab 01/20
+            {firstLab.track_label} · Lab 01/21
           </span>
           <div style="display:flex;gap:0.45rem;align-items:center">
             <button type="button" id="tut-pause-btn" class="tut-btn" style="padding:0.32rem 0.65rem;font-size:0.7rem">
@@ -397,6 +452,7 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
   <script is:inline src="/tutorials/lab-18.js"></script>
   <script is:inline src="/tutorials/lab-19.js"></script>
   <script is:inline src="/tutorials/lab-20.js"></script>
+  <script is:inline src="/tutorials/lab-21.js"></script>
   <script is:inline>
     if (document.readyState === 'loading') {
       document.addEventListener('DOMContentLoaded', function () { window.OE_TUTORIALS.boot(); });

@@ -37,6 +37,7 @@ States: abstract = title and abstract only (complete: false); full = whole text 
 | rust-to-lean-six-kernel-extraction | full | full | full | full | full | full | full | full |
 | mei | full | full | full | full | full | full | full | full |
 | jouleos | full | full | full | full | full | full | full | full |
+| formulaic-mastery-dreaming | full | full | full | full | full | full | full | full |
 
 ## Deploy rule
 

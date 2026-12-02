@@ -1,0 +1,418 @@
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage{xcolor}
+\usepackage[margin=2.0cm]{geometry}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsfonts,mathtools}
+\usepackage{textcomp}
+\usepackage{microtype}
+\usepackage{parskip}
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{caption}
+\captionsetup[table]{skip=6pt,font=small,labelfont=bf}
+\captionsetup[figure]{font=small,labelfont=bf}
+\newcounter{none}
+\usepackage{etoolbox}
+\AtBeginEnvironment{longtable}{\footnotesize}
+\usepackage{graphicx}
+\usepackage{fancyvrb}
+
+\usepackage{newunicodechar}
+\newunicodechar{µ}{\ifmmode\mu\else\textmu\fi}
+\newunicodechar{°}{\ifmmode^\circ\else\textdegree\fi}
+\newunicodechar{·}{\ifmmode\cdot\else\textperiodcentered\fi}
+\newunicodechar{×}{\ensuremath{\times}}
+\newunicodechar{±}{\ensuremath{\pm}}
+\newunicodechar{⊥}{\ensuremath{\perp}}
+\newunicodechar{∈}{\ensuremath{\in}}
+\newunicodechar{∉}{\ensuremath{\notin}}
+\newunicodechar{²}{\ensuremath{^{2}}}
+\newunicodechar{³}{\ensuremath{^{3}}}
+\newunicodechar{⁴}{\ensuremath{^{4}}}
+\newunicodechar{⁷}{\ensuremath{^{7}}}
+\newunicodechar{⁸}{\ensuremath{^{8}}}
+\newunicodechar{Δ}{\ensuremath{\Delta}}
+\newunicodechar{τ}{\ensuremath{\tau}}
+\newunicodechar{π}{\ensuremath{\pi}}
+\newunicodechar{θ}{\ensuremath{\theta}}
+\newunicodechar{ε}{\ensuremath{\varepsilon}}
+\newunicodechar{→}{\ensuremath{\rightarrow}}
+\newunicodechar{−}{\ensuremath{-}}
+\newunicodechar{≈}{\ensuremath{\approx}}
+\newunicodechar{≤}{\ensuremath{\leq}}
+\newunicodechar{≥}{\ensuremath{\geq}}
+\newunicodechar{≠}{\ensuremath{\neq}}
+\newunicodechar{≪}{\ensuremath{\ll}}
+
+\usepackage{xurl}
+\usepackage{bookmark}
+\usepackage{hyperref}
+
+\setcounter{secnumdepth}{-\maxdimen}
+\providecommand{\tightlist}{\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}}
+\providecommand{\passthrough}[1]{#1}
+
+\definecolor{openieAmber}{HTML}{D97706}
+\definecolor{openieAmberBg}{HTML}{FFFBEB}
+\definecolor{openieAmberBorder}{HTML}{F59E0B}
+\definecolor{openieSlate}{HTML}{334155}
+\definecolor{openieDark}{HTML}{0F172A}
+\definecolor{openieCodeBg}{HTML}{F8FAFC}
+\definecolor{openieCodeBorder}{HTML}{CBD5E1}
+\definecolor{openieBlue}{HTML}{0057B8}
+
+\hypersetup{
+  pdftitle={Formulaic Mastery and Code + Simulation Dreaming: Why a World Model Is Still Not a Formula},
+  pdfauthor={David Charlot, Open Interface Engineering},
+  colorlinks=true,
+  linkcolor=openieBlue,
+  citecolor=openieBlue,
+  urlcolor=openieBlue,
+  pdfcreator={XeTeX / Tectonic — Open Interface Engineering}
+}
+
+\urlstyle{same}
+\setlength{\emergencystretch}{3em}
+\hfuzz=6pt
+\sloppy
+
+\newcommand{\openiefig}[3]{%
+  \IfFileExists{#1}{%
+    \includegraphics[width=#2\linewidth,height=0.70\textheight,keepaspectratio]{#1}%
+  }{%
+    \fcolorbox{openieCodeBorder}{openieCodeBg}{%
+      \parbox{0.92\linewidth}{\footnotesize\ttfamily Figure asset embedded in archival PDF; interactive/vector source: \url{#3}}%
+    }%
+  }%
+}
+
+\title{\vspace{-1.2em}\textbf{Formulaic Mastery and Code + Simulation Dreaming: Why a World Model Is Still Not a Formula}}
+\author{\textbf{David Charlot, Open Interface Engineering}\\[0.15em]
+{\small Research study $\cdot$ Open Interface Engineering $\cdot$ \href{https://research.openie.dev}{research.openie.dev}}}
+\date{\small 2 December 2026 $\cdot$ Web: \href{https://research.openie.dev/papers/formulaic-mastery-dreaming/}{research.openie.dev/papers/formulaic-mastery-dreaming/} $\cdot$ Archival PDF: \href{https://research.openie.dev/pdfs/formulaic-mastery-dreaming.pdf}{/pdfs/formulaic-mastery-dreaming.pdf} (\href{https://research.openie.dev/pdfs/latex/formulaic-mastery-dreaming.tex}{.tex})}
+
+\begin{document}
+\maketitle
+\vspace{-0.6em}
+
+% OpenIE Measurement Honesty Callout Box
+\noindent\fcolorbox{openieAmberBorder}{openieAmberBg}{%
+  \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+    \small\color{openieDark}%
+    \textbf{Measurement \& Epistemic Provenance.} Research study (\texttt{Signed Provenance $\cdot$ Self-Checked}, \texttt{board\_metered = true}) reporting reproducible hardware direct-current (\texttt{DC}) rail-shunt energy telemetry (\texttt{measured\_j}) from standalone Apache-2.0 Replication Kits \texttt{\#21} (\texttt{kits/formulaic-dreaming-mastery/}, Protocol \texttt{FDM-6TIER-v1}) and \texttt{\#20} (\texttt{kits/post-structuring-and-e1-crossing/}, Protocol \texttt{E1-E3-SAP-F10-v1}) in \texttt{openIE-dev/openie-research-experiments} at commit \texttt{652b5b6}. Physical \texttt{DC} shunt readings on an \texttt{NVIDIA Jetson AGX Thor} developer kit (\texttt{TI INA238} whole-carrier \texttt{VIN\_CARRIER} and \texttt{TI INA3221} module rails \texttt{VDD\_GPU} and \texttt{VDD\_CPU\_SOC}, with \texttt{TI INA3221 $\neq$ TI INA238} never summed across distinct shunt ICs and raw unsubtracted \texttt{measured\_j} reported whenever pre/post idle drift exceeds SATB \texttt{Falsifier 6} $\le 5.0\%$) are kept strictly orthogonal to host counters, analytical models, and \texttt{unmetered} cross-architecture determinism runs on an \texttt{Apple M5 Max} host ($\texttt{measured\_j} \perp \texttt{reported\_j} \perp \texttt{est\_j} \perp \texttt{unmetered}$). No fabricated citations.
+  }%
+}
+
+\vspace{6pt}
+% OpenIE Amber Left-Rule Summary Quote
+\noindent{\color{openieAmber}\vrule width 3pt}\hspace{8pt}%
+\parbox{\dimexpr\linewidth-11pt\relax}{%
+  \small\itshape\color{openieSlate}%
+  Global synthesis, Cleanroom Mastery Suite architecture (RCEdit Studio, flowRS, openIE Computer-Aided Design (CAD), MathGround, Pattern-Lang), and direct-current (DC) shunt verification of Large Language Model (LLM) $<$ World Model $<$ True Compressed Formulaic Representation $<$ Compute $<$ Searchable World $<$ Lookup Table (LUT).
+}
+\vspace{6pt}
+
+{
+\small
+\setcounter{tocdepth}{2}
+\tableofcontents
+}
+\vspace{4pt}
+\hrule
+\vspace{8pt}
+
+\emph{2 December 2026 (\texttt{openie-research-experiments} at commit \texttt{652b5b6}, \texttt{Signed Provenance $\cdot$ Self-Checked}). Interactive 60fps browser lab: \href{https://research.openie.dev/tutorials/?lab=lab-19-formulaic-dreaming-lut}{Lab \#19 (\texttt{/tutorials/?lab=lab-19-formulaic-dreaming-lut})}. Standalone Apache-2.0 replication kits: \href{https://research.openie.dev/replication/\#formulaic-dreaming-mastery}{Kit \#21 (\texttt{kits/formulaic-dreaming-mastery/})} and \href{https://research.openie.dev/replication/\#post-structuring-and-e1-crossing}{Kit \#20 (\texttt{kits/post-structuring-and-e1-crossing/})}. Cleanroom Mastery Suite: \href{https://cleanroom.openie.dev}{cleanroom.openie.dev} and \href{https://cleanroom.openie.dev/flowrs/}{cleanroom.openie.dev/flowrs/}.}
+
+\subsection{Abstract}\label{abstract}
+
+Software and embodied physical systems increasingly rely on offline imagination---often called \emph{dreaming}---to synthesize controllers, repair defects, and test counterfactual designs before touching production repositories or physical actuators. Contemporary machine-learning research frames this transition as moving from autoregressive large language models (\texttt{LLMs}) to generative or latent neural \emph{world models}. This study establishes why stopping at a neural world model leaves an exponential thermodynamic and assurance gap unclosed: \textbf{a neural world model is still not a formula}. Approximating state transitions inside dense floating-point weight matrices preserves Tycho Brahe's empirical table structure rather than Johannes Kepler's compressed functional equation, incurring super-linear symplectic drift over multi-step rollouts, burning watts per imagined trajectory, and forfeiting analytical safety certificates.
+
+We formalize and empirically audit the strict six-tier mastery hierarchy:
+\[
+\text{LLM} < \text{World Model} < \text{True Compressed Formulaic Representation} < \text{Compute} < \text{Searchable World} < \text{LUT}
+\]
+
+Across \texttt{32} obstacle-straddling two-degree-of-freedom manipulator scenarios under \texttt{$\pm$18\%} payload uncertainty and \texttt{8} conservative \texttt{200}-step Hamiltonian probes (\texttt{Kit \#21}, Protocol \texttt{FDM-6TIER-v1} at \texttt{652b5b6}), direct-current shunt telemetry (\texttt{measured\_j}) on an NVIDIA Jetson AGX Thor developer kit (\texttt{TI INA238} whole-carrier \texttt{VIN} and \texttt{TI INA3221} rail shunts) alongside an \texttt{unmetered} Apple M5 Max host confirms strict monotone ordering across all six tiers in both throughput and physical rollouts per joule: \textbf{\normalfont\texttt{0.008353 < 7.5925 < 45.2476 < 640.1491 < 1,311.7932 < 431,345.5815} rollouts per \texttt{VIN} \texttt{measured\_j}}. Compressing dynamics into a \textbf{\normalfont\texttt{374 B} exact symbolic formula} (\texttt{744.77$\times$} smaller than a compiled \texttt{-O3} floating-point neural world model and \texttt{1.344 $\times$ 10\textsuperscript{7}$\times$} smaller than an \texttt{8B} quantized \texttt{LLM}) cuts \texttt{200}-step energy drift \textbf{\normalfont\texttt{205.0$\times$}} (\texttt{38.806\% $\rightarrow$ 0.189\%}), lowers into bit-exact zero-float \texttt{Q32.32} fixed-point compute (\texttt{d8dd7d3813f887d4} across Linux \texttt{GCC 13.3.0} and macOS \texttt{Clang 21.0.0}), unlocks a counterfactual \textbf{Searchable World} dreaming \textbf{\normalfont\texttt{172.77$\times$} more worlds per physical joule than the neural world model} (\texttt{157,044.6$\times$} more than the \texttt{LLM}) to close \textbf{\normalfont\texttt{32 / 32} (\texttt{100.0\%})} obstacle tasks with \texttt{0} collisions, and crystallizes admitted policies into a \texttt{65,536}-cell $O(1)$ lookup table (\texttt{LUT}) running at \textbf{\normalfont\texttt{0.982 ns} and \texttt{28.98 nJ} gross \texttt{VIN} \texttt{measured\_j} per query (\texttt{5.16 $\times$ 10\textsuperscript{7}$\times$} higher horizons per joule than the \texttt{LLM})}. Finally, we show how the \textbf{Cleanroom Mastery Suite} unites \textbf{RCEdit Studio}, \textbf{flowRS} (\texttt{flowrs.openie.dev}), \textbf{openIE CAD} (\texttt{cad.openie.dev}), \textbf{MathGround} (\texttt{mathground.ai}), and \textbf{Pattern-Lang} (\texttt{pattern-lang.ai}) to operationalize this six-tier ladder across software engineering, live hardware/signals/wet-labs, and multi-physics simulation.
+
+\textbf{In plain words}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item Guessing the next word with a language model is expensive and fragile; training a neural video or latent ``world model'' is better, yet it still memorizes a blurry weight table instead of discovering the exact physical equation, so small errors snowball over long plans.
+\item Once geometry, algebra, and physical invariants are compressed into a tiny exact formula and run in integer fixed-point math, a machine can dream hundreds of thousands of code-and-simulation futures per joule, throw away unsafe paths early, and save the winning reflex into a one-step lookup table.
+\item Cleanroom brings these pieces together as one mastery suite: \texttt{RCEdit Studio} for software repositories, \texttt{flowRS} for hardware, live signals, scientific instruments, and personal knowledge vaults (with human hash approval before hardware acts), and \texttt{openIE CAD} + \texttt{MathGround} + \texttt{Pattern-Lang} for low-energy dreaming in code and simulation.
+\end{enumerate}
+
+\subsection{Terms and Evidence Marks}\label{terms-and-evidence-marks}
+
+\begin{itemize}
+\tightlist
+\item \textbf{AI, LLM, JEPA, V-JEPA, MLP, HNN, LNN, PINN, RL, SINDy}: artificial intelligence, large language model, Joint-Embedding Predictive Architecture (\texttt{FormJEPA}), Video Joint-Embedding Predictive Architecture (\texttt{V-JEPA 2}), multilayer perceptron, Hamiltonian neural network, Lagrangian neural network, physics-informed neural network, reinforcement learning, and Sparse Identification of Nonlinear Dynamics.
+\item \textbf{RCE, FDM, SAP, SATB, MDL, CEGIS, AST, CAS, LOC, SWE, PR, SUT, ITT}: Reality Code Engine, Formulaic Dreaming Mastery protocol (\texttt{FDM-6TIER-v1}, falsifiers \texttt{FDM-F1}..\texttt{FDM-F4}), Software Automation Pipelines falsifier family (\texttt{SAP-F10}), Satiation Benchmark, Minimum Description Length, counterexample-guided inductive synthesis, abstract syntax tree, computer algebra system, lines of code, Software Engineering benchmark sweep (\texttt{SWE-sweep}), pull request, system under test, and intent-to-treat.
+\item \textbf{CAD, B-Rep, CSG, NURBS, STEP, STL, PCB, DRC, RS, SPICE, FEA}: Computer-Aided Design (\texttt{openIE CAD}), boundary representation solid geometry, constructive solid geometry, Non-Uniform Rational B-Splines, \texttt{ISO 10303} Standard for the Exchange of Product Model Data, stereolithography triangle mesh format, printed circuit board, design rule check, Recommended Standard \texttt{RS-274X} Gerber format, Simulation Program with Integrated Circuit Emphasis, and finite element analysis.
+\item \textbf{DOF, EE, ODE, RK4, PD, MPC, CBF, MSE, FPS, WCET, HIL}: degrees of freedom, end-effector, ordinary differential equation, fourth-order Runge-Kutta integrator, proportional-derivative controller, model predictive control, control barrier function, mean squared error, frames per second, worst-case execution time, and hardware-in-the-loop.
+\item \textbf{DSP, BCI, EEG, EMG, VISA, SCPI, ROS, SiLA, GxP}: digital signal processing, brain-computer interface, electroencephalography, electromyography, Virtual Instrument Software Architecture, Standard Commands for Programmable Instruments, Robot Operating System (\texttt{ROS 2}), Standardization in Lab Automation (\texttt{SiLA 2}), and Good Laboratory and Manufacturing Practice quality guidelines.
+\item \textbf{CPU, GPU, NPU, MCU, FPGA, ASIC, SOC, CMOS, SRAM, DRAM, RAM, LUT, LUT6, RTL}: central processing unit, graphics processing unit, neural processing unit, microcontroller unit, field-programmable gate array, application-specific integrated circuit, system-on-chip, complementary metal-oxide-semiconductor, static random-access memory, dynamic random-access memory, random-access memory, lookup table, six-input lookup table, and register-transfer level.
+\item \textbf{ISA, RV64IM, SIMD, WASM, WASM32, CUDA, GCC, FP32, GGUF, MJX}: instruction set architecture, 64-bit RISC-V integer and multiplication profile, single instruction multiple data, WebAssembly (\texttt{WASM32}), Compute Unified Device Architecture, GNU Compiler Collection, 32-bit \texttt{IEEE 754} floating-point, GPT-Generated Unified Format, and MuJoCo XLA GPU physics engine.
+\item \textbf{TI, INA238, INA3221, INA260, DC, VIN, VDD, RAPL, AGX, NVIDIA}: Texas Instruments (\texttt{INA238} carrier power monitor, \texttt{INA3221} three-channel rail shunt monitor, and \texttt{INA260} precision power monitor, with \texttt{TI INA3221 $\neq$ TI INA238} never summed), direct current, carrier input voltage rail (\texttt{VIN\_CARRIER}), drain supply voltage rail (\texttt{VDD\_GPU}, \texttt{VDD\_CPU\_SOC}), Running Average Power Limit, Autonomous Machines Graphics and Compute Module (\texttt{Jetson AGX Thor}), and NVIDIA accelerated computing hardware.
+\item \textbf{BLAKE3, SHA-256, FNV, API, IDE, UI, JSON, UTF-8, ISO, EU, OSI, USD, GB, MJ, PASS, FAIL}: \texttt{BLAKE3} cryptographic hash, Secure Hash Algorithm 256-bit, Fowler-Noll-Vo hash (\texttt{FNV-1a}), application programming interface, integrated development environment, user interface, JavaScript Object Notation, 8-bit Unicode Transformation Format, International Organization for Standardization, European Union, Open Source Initiative, Universal Scene Description / United States Dollar, gigabyte, megajoule, passing verification check, and failing test baseline.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{1. Global Research Synthesis: Dreaming in Neural World Models vs.\ Formulaic Discovery}\label{sec-synthesis}
+
+Across robotics, autonomous science, and software synthesis, offline counterfactual rollout---\emph{dreaming} inside an internal model before committing irreversible actions---has emerged as a central mechanism of sample-efficient intelligence, tracing back to Richard Sutton's Dyna architecture {[}1{]} and Ha and Schmidhuber's \emph{World Models} {[}2{]}. Between 2023 and 2026, four distinct research paradigms have competed to define the substrate of that dream:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item \textbf{Generative Video and Pixel Diffusion World Models.} Industrial foundation world models such as NVIDIA \emph{Cosmos} {[}3{]} and Google DeepMind \emph{Genie 2} / \emph{Genie 3} {[}4{]} synthesize visually rich counterfactual video streams conditioned on actions or text prompts. While visually expressive for human preview, pixel-level diffusion and autoregressive video tokenizers consume \texttt{30--700 W} on data-center GPUs to render tens of frames per second, lack explicit rigid-body contact Jacobians or Kirchhoff circuit constraints, and hallucinate physically inadmissible penetrations when extrapolated beyond training camera distributions.
+\item \textbf{Latent State-Space and Joint-Embedding World Models.} Hafner et al.'s \emph{DreamerV3} {[}5{]} (\texttt{arXiv:2301.04104}) trains policies by imagining latent trajectories inside a recurrent state-space model across diverse domains, while Meta's \emph{V-JEPA 2} {[}6{]} (\texttt{arXiv:2506.09985}) predicts masked spatiotemporal representations in abstract embedding space (\texttt{\textasciitilde1.2B} parameters) for zero-shot robotic planning without pixel reconstruction. Latent predictors eliminate pixel-rendering waste and serve effectively as heuristic proposal priors (as in OpenIE's \texttt{FormJEPA} at Cascade Gear \texttt{G3} {[}7{]}), \textbf{yet a latent neural network is still not a formula}: transitions remain encoded across hundreds of thousands to billions of floating-point weights trained by empirical risk minimization.
+\item \textbf{Physics-Structured Priors, Symbolic Regression, and Wake-Sleep Library Compression.} Greydanus, Dzamba, and Yosinski's \emph{Hamiltonian Neural Networks} (\texttt{HNN}, \texttt{arXiv:1906.01563} {[}8{]}) and Cranmer et al.'s \emph{Lagrangian Neural Networks} (\texttt{LNN} {[}9{]}) demonstrated that unconstrained multilayer perceptrons (\texttt{MLPs}) systematically violate energy conservation over long rollouts, motivating symplectic priors. Pushing further from neural weights to explicit equations, Brunton, Proctor, and Kutz's \emph{SINDy} {[}10{]}, Udrescu and Tegmark's \emph{AI Feynman} (\texttt{arXiv:1905.11481} {[}11{]}), Ellis et al.'s wake-sleep \emph{DreamCoder} (\texttt{arXiv:2006.08381} {[}12{]}), Romera-Paredes et al.'s \emph{FunSearch} (\emph{Nature} 2023 {[}13{]}), and Trinh et al.'s \emph{AlphaGeometry} (\emph{Nature} 2024 {[}14{]}) show that when a domain's structure is compressed into \textbf{short executable programs or closed analytical formulas} checked by deterministic verifiers, out-of-distribution generalization leaps while representation size drops by three to seven orders of magnitude.
+\item \textbf{Massively Parallel Physics Engines and Hardware Lookup Distillation.} In embodied simulation, \emph{Genesis} (\texttt{43M+ FPS} GPU rigid/deformable simulation {[}15{]}) and DeepMind's \emph{MuJoCo Warp / MJX} {[}16{]} confirm that analytical articulated-body equations lowered onto minimal native kernels simulate millions of counterfactual worlds per second---orders of magnitude faster than generative video models. At the deployment floor, Umuroglu et al.'s \emph{LogicNets} (\texttt{arXiv:2004.03021} {[}17{]}), Petersen et al.'s \emph{Deep Differentiable Logic Gate Networks} (\texttt{DiffLogic}, \texttt{arXiv:2206.04140} {[}18{]}), and OpenIE's \emph{Downward LUT6 Compilation} (\texttt{LUT-Adapt} {[}19{]}) demonstrate that once a bounded control mapping is verified, distilling it directly into content-addressed \texttt{SRAM} or \texttt{FPGA} lookup tables (\texttt{LUTs}) collapses runtime inference to single-nanosecond, sub-\texttt{30 nJ} table indexing.
+\end{enumerate}
+
+Synthesizing these four lines reveals why the popular dichotomy of \emph{``LLMs versus World Models''} stops two-thirds short of the physical optimum. Moving from an \texttt{LLM} to a neural World Model replaces surface text tokens with dense latent vectors, \textbf{but leaves computation trapped inside approximate weight tables}. The true phase transition occurs at Tier 3---compressing empirical observations into an exact, checkable \textbf{formulaic representation}---because only a formula simultaneously unlocks zero-float minimal compute (Tier 4), barrier-pruned counterfactual search across code and simulation (Tier 5), and downward $O(1)$ \texttt{LUT} crystallization (Tier 6).
+
+\begin{center}
+\openiefig{../../figures/formulaic-mastery-dreaming/six-tier-mastery.png}{0.95}{https://research.openie.dev/figures/formulaic-mastery-dreaming/six-tier-mastery.svg}
+\end{center}
+\emph{Figure 1. The six-tier Formulaic Mastery hierarchy (\texttt{Kit \#21 @ 652b5b6}, physical \texttt{TI INA238} \texttt{VIN} \texttt{measured\_j} on NVIDIA Jetson AGX Thor) alongside the five operational engines of the Cleanroom Mastery Suite (\texttt{RCEdit Studio}, \texttt{flowRS}, \texttt{openIE CAD}, \texttt{MathGround}, and \texttt{Pattern-Lang}).}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{2. Formalizing the Six-Tier Mastery Hierarchy}\label{sec-hierarchy}
+
+Let $\mathcal{X} \subset \mathbb{R}^d$ denote a physical or computational state space, $\mathcal{U} \subset \mathbb{R}^m$ an action or code-perturbation alphabet, $f^\star : \mathcal{X} \times \mathcal{U} \to \mathcal{X}$ the true plant or state-machine transition with conserved structural invariant $H : \mathcal{X} \to \mathbb{R}$ (such as total mechanical Hamiltonian energy or accounting conservation) and safe admissible set $\mathcal{S} = \{x \in \mathcal{X} : h_{\text{safe}}(x) \ge 0\}$, and $T \in \mathbb{N}$ a planning horizon. We compare six representations of increasing structural mastery:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item \textbf{Tier 1 (\texttt{LLM} --- Autoregressive Surface-Token Rollout).} States and trajectories are serialized into variable-length \texttt{UTF-8} strings and decoded autoregressively over $O(10^9\text{--}10^{11})$ parameters. Each imagined rollout requires hundreds of matrix-vector \texttt{DRAM} sweeps without symplectic structure, geometric collision manifolds, or unit invariance.
+\item \textbf{Tier 2 (\texttt{World Model} --- Dense Neural State-Action Predictor, \emph{Still Not a Formula}).} A learned transition network $\hat{f}_\theta : \mathcal{X} \times \mathcal{U} \to \mathcal{X}$ (or latent dynamics $\hat{z}_{t+1} = g_\theta(z_t, u_t)$) reduces one-step empirical loss $\mathbb{E}[\|\hat{f}_\theta(x, u) - f^\star(x, u)\|_2^2] \le \varepsilon_1^2$. However, because $\hat{f}_\theta$ is not constrained by the exact generating equations of $f^\star$, unrolled $T$-step error along sensitivity Jacobian $L_f > 1$ compounds exponentially in worst case and drifts across invariant level sets $H(\hat{x}_T) - H(x_0) \ne 0$, causing imagined trajectories to misclassify obstacle boundaries $h_{\text{safe}}(\hat{x}_t) \ge 0$ when true physics collides ($h_{\text{safe}}(x_t) < 0$).
+\item \textbf{Tier 3 (\texttt{True Compressed Formulaic Representation} --- Canonical Symbolic \texttt{AST}).} By Minimum Description Length (\texttt{MDL}) compression and law discovery (\texttt{Pattern-Lang} + \texttt{MathGround} + \texttt{openIE CAD} + \texttt{RCE} canonical \texttt{Form}), the transition is represented as a compact typed symbolic expression $F_{\text{sym}}$ of byte length $|F_{\text{sym}}| \ll |\theta|$ encoding exact Euler-Lagrange inertia $M(q)\ddot{q} + C(q,\dot{q})\dot{q} + g(q) = \tau$, exact \texttt{B-Rep} signed distance $h_{\text{safe}}(q)$, and exact conservation structure. Under symplectic or fourth-order Runge-Kutta (\texttt{RK4}) substepping, invariant drift drops by orders of magnitude while representation size shrinks from megabytes/gigabytes to hundreds of bytes.
+\item \textbf{Tier 4 (\texttt{Compute} --- Zero-Float Fixed-Point Minimal Kernel).} Because $F_{\text{sym}}$ is an explicit algebraic expression rather than an opaque billion-weight checkpoint, it lowers directly into zero-float deterministic fixed-point arithmetic (\texttt{Q32.32} \texttt{int64} / \texttt{int128} or bare-metal \texttt{SIMD} / \texttt{Verilog} \texttt{RTL}) fitting entirely inside \texttt{L1} instruction and data caches (\texttt{< 4 KiB}), guaranteeing bit-identical state digests across heterogeneous compilers and instruction sets (\texttt{x86-64}, \texttt{aarch64}, \texttt{RV64IM}, \texttt{WASM32}).
+\item \textbf{Tier 5 (\texttt{Searchable World} --- Counterfactual Code + Simulation Dreaming).} A single unsearched control formula (Tier 3 or Tier 4) executes one trajectory fast, \emph{yet cannot by itself synthesize a safe policy around new obstacles and uncertain payloads}. Combining Tier 4's microjoule step cost with Tier 3's exact analytical Control Barrier Function (\texttt{CBF} {[}20{]}) $h_{\text{safe}}(x_t) < 0$ and Simon-Kadane {[}21{]} cost-to-go pruning turns simulation into a \textbf{Searchable World}: an engine that dreams simultaneously over candidate \textbf{controller code \texttt{AST}s} and \textbf{robust physical parameter envelopes}, aborting inadmissible counterfactual branches at the exact tick a safety or energy barrier is violated rather than wasting joules completing doomed horizons.
+\item \textbf{Tier 6 (\texttt{LUT} --- Downward-Crystallized $O(1)$ Content-Addressed Reflex).} Once Tier 5 verifies a collision-free, robust control mapping $\pi^\star : \mathcal{Q}_{\text{cell}} \to \mathcal{U}$ across quantized state cells (or De Bruijn obligation hashes in software), downward compilation tabulates the admitted answers into a flat, cache-resident lookup table (\texttt{LUT}). Online execution bypasses differential-equation integration and tree search altogether, resolving whole-horizon policy queries in $O(1)$ time (\texttt{< 1 ns}) and tens of nanojoules while escalating strictly out-of-envelope states back up the ladder.
+\end{enumerate}
+
+\subsubsection{Why the Unlock Is Exponential, Not Merely Linear}
+
+Moving up the six-tier chain multiplies four independent physical factors rather than adding a constant percentage speedup:
+\[
+\text{Dreamed Safe Horizons per Joule} \;=\; \underbrace{\frac{1}{J_{\text{byte-move}}(|R|)}}_{\text{1. MDL Memory Fit (SRAM vs.\ DRAM)}} \;\times\; \underbrace{\frac{1}{N_{\text{ops/tick}}}}_{\text{2. Exact Algebraic Sparsity}} \;\times\; \underbrace{\frac{T}{\mathbb{E}[\tau_{\text{prune}}]}}_{\text{3. Early Barrier Pruning}} \;\times\; \underbrace{T \cdot K_{\text{search}}}_{\text{4. Horizon-to-}O(1)\text{ LUT Collapse}}
+\]
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item \textbf{Memory-Hierarchy Phase Change (\texttt{DRAM} $\rightarrow$ \texttt{L1 SRAM}):} Horowitz's \texttt{45 nm} / \texttt{7 nm} \texttt{CMOS} energy schedules show off-chip \texttt{DRAM} reads cost \texttt{100--640$\times$} more energy per bit than local register/\texttt{L1} \texttt{SRAM} reads {[}22{]}. Shrinking a \texttt{5.03 GB} \texttt{LLM} or megabyte-scale neural world model into a \textbf{\normalfont\texttt{374 B}} formula crosses directly from \texttt{DRAM}-bandwidth-bound tensor streaming into zero-miss \texttt{L1} register execution.
+\item \textbf{Horizon-Compounding Fidelity:} When 1-step transition error is bounded by exact structural equations instead of empirical weight interpolation, valid planning horizon $T_{\max}$ scales inversely with integrator truncation $O(\Delta t^4)$ rather than collapsing logarithmically under neural Jacobian blow-up---turning multi-second physical contact planning from impossible to routine.
+\item \textbf{Counterfactual Branch Pruning ($T / \mathbb{E}[\tau_{\text{prune}}]$):} Because \texttt{CBF} safety certificates $h_{\text{safe}}(x_t)$ are analytical expressions inside the dreamer, unsafe candidate code policies abort on average halfway through the horizon (\texttt{38.93 / 80} ticks in \texttt{Kit \#21}), doubling effective counterfactual throughput per joule on top of fixed-point lowering.
+\item \textbf{Amortized $O(1)$ Crystallization:} Every counterfactual world dreamed once in Tier 5 amortizes across millions of recurring Tier 6 \texttt{LUT} lookups, converting search compute into permanent $O(1)$ reflex capital.
+\end{enumerate}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{3. Cleanroom as the Sovereign Mastery Suite (\texttt{RCEdit} + \texttt{flowRS} + Dreaming Triad)}\label{sec-cleanroom}
+
+Cleanroom (\texttt{cleanroom.openie.dev}) is Open Interface Engineering's unified suite of tools designed to bring formulaic mastery to the computer intelligence age. Rather than offering a chat wrapper around a single model, Cleanroom couples five specialized, deterministic engines across software, physical hardware/labs, and code-plus-simulation dreaming:
+
+{\def\LTcaptype{none}
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.16}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.20}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.34}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.30}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Suite Pillar
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Primary Surface
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Core Engineering Problem Solved
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Six-Tier Mastery Role
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{1 $\cdot$ \texttt{RCEdit Studio}} & \href{https://cleanroom.openie.dev/rcedit/}{\texttt{cleanroom.openie.dev/rcedit/}} $\cdot$ \texttt{/workbench/} & Polyglot software development and Day-2 lifecycle maintenance across \texttt{855} active GitHub Linguist languages (\texttt{286} grammar-measured front-ends), \texttt{8D} hypergraph code storage, unprompted \texttt{SWE-sweep} bug discovery, and \texttt{Lux} sub-millisecond \texttt{UI} design gates (\texttt{\textasciitilde309 $\mu$s/screen}, \texttt{0} \texttt{LLM} calls). & Compresses surface repositories into canonical \texttt{Form}s (\texttt{Tier 3}), executes across \texttt{11} \texttt{CPU} \texttt{ISAs} + \texttt{5} \texttt{GPU} targets (\texttt{Tier 4}), searches verified repairs (\texttt{Tier 5}), and settles \texttt{G0} De Bruijn crystals (\texttt{Tier 6}). \\
+\textbf{2 $\cdot$ \texttt{flowRS}} & \href{https://cleanroom.openie.dev/flowrs/}{\texttt{cleanroom.openie.dev/flowrs/}} $\cdot$ \href{https://flowrs.openie.dev/}{\texttt{flowrs.openie.dev}} & \textbf{Agentic-proposal, deterministic-wire \texttt{IDE} and personal sovereign assistant} for physical hardware programming, live \texttt{DSP}/audio/radar signals, biosignals \& \texttt{BCI} (\texttt{EEG}/\texttt{EMG} with local neural confinement and explicit consent receipts), \texttt{VISA}/\texttt{SCPI} benchtop instruments, \texttt{\#![no\_std]} \texttt{MCU}/\texttt{NPU}/\texttt{FPGA} \texttt{LUT} firmware (\texttt{Tier-0 browser == Tier-1 native} parity), \texttt{ROS 2} robotics seams, autonomous \texttt{SiLA 2}/\texttt{GxP} wet-labs, durable workflows, and \texttt{Folio} v2 + \texttt{DeltaDB} Second-Brain vaults. & Bridges natural-language/voice proposals (\texttt{Tier 1/2}) into typed \texttt{28}-node \texttt{flowG} graphs (\texttt{Tier 3}), zero-allocation \texttt{Rust} loops (\texttt{Tier 4}), shadow counterfactual runs (\texttt{Tier 5}), and \texttt{LUT} gateware (\texttt{Tier 6})---enforcing \textbf{human \texttt{SHA-256} approval before any physical actuator or hardware bus acts}. \\
+\textbf{3 $\cdot$ \texttt{openIE CAD}} & \href{https://cad.openie.dev/}{\texttt{cad.openie.dev}} & Geometric, electronic, structural, and photonic embodiment: analytical \texttt{B-Rep} \texttt{CSG} and \texttt{NURBS} solids (\texttt{STEP}/\texttt{STL}), \texttt{KiCad} schematic/\texttt{PCB} \texttt{DRC} (\texttt{RS-274X} Gerbers) + \texttt{SPICE} circuit simulation, \texttt{FEA} stress/thermal fields, and a \texttt{184}-operator optical/photonic/quantum workbench. & Supplies exact signed-distance geometry, inertia tensors, circuit equations, and \texttt{DRC} barriers (\texttt{Tier 3}) so physical agents dream against true \texttt{CAD} manifolds rather than hallucinated video pixels (\texttt{Tier 5}). \\
+\textbf{4 $\cdot$ \texttt{MathGround}} & \href{https://mathground.ai/}{\texttt{mathground.ai}} & Symbolic algebra, exact rationals, dimensional unit checking, differential conservation equations, and \texttt{Lean 4} proof export across mechanics, thermodynamics, and control. & Eliminates unit/scaling mismatches and proves \texttt{CBF} / Lyapunov stability certificates (\texttt{Tier 3}) lowered directly into \texttt{Q32.32} (\texttt{Tier 4}) and exact \texttt{4,352}-bit Kulisch accumulators. \\
+\textbf{5 $\cdot$ \texttt{Pattern-Lang}} & \href{https://pattern-lang.ai/}{\texttt{pattern-lang.ai}} & Compositional invariant discovery and structural program compression over raw traces, logs, and sensor streams. & Extracts minimal \texttt{374 B}-class symbolic formulas (\texttt{Tier 3}) from noisy trajectories and compiles solved regimes downward into \texttt{SRAM}/\texttt{FPGA} \texttt{LUT6} reflexes (\texttt{Tier 6}). \\
+\end{longtable}
+}
+
+\subsubsection{Why \texttt{RCEdit} and \texttt{flowRS} Form Two Complementary Halves of Mastery}
+
+Software maintenance (\texttt{RCEdit Studio}) and physical/operational automation (\texttt{flowRS}) fail under raw \texttt{LLM} agents for mirror-image reasons:
+
+\begin{itemize}
+\tightlist
+\item In \textbf{software repositories}, unconstrained token loops re-read \texttt{\textasciitilde85\%} static files on every turn {[}23{]}, allow \texttt{99.5\%} of shared-context \texttt{AST} mutants to escape (\texttt{Kit \#8}), and re-pay inference watts on recurring edits unless repositories are lifted into canonical hypergraphs (\texttt{Kit \#19} \& \texttt{Kit \#20}).
+\item In \textbf{hardware, biosignal, scientific-instrument, and wet-lab pipelines}, letting an unconstrained language model improvise imperative \texttt{Python} glue or direct serial commands risks equipment damage, timing jitter, silent unit errors, and unconsented telemetry egress. \texttt{flowRS} solves this by confining \texttt{AI} strictly to \textbf{graph proposal}: every block lowers onto \texttt{28} deterministic \texttt{flowG} primitives with compile-time unit, sample-rate, and \texttt{WCET} checks, runs identically in the zero-install browser simulator (\texttt{Tier-0}) and compiled native \texttt{\#![no\_std]} \texttt{Rust} (\texttt{Tier-1}), logs provenance into local-first \texttt{Folio} v2 + \texttt{DeltaDB} Second-Brain vaults, and halts at a mandatory human \texttt{SHA-256} signature latch before touching physical pins, \texttt{ROS 2} topics, or \texttt{SiLA 2} liquid handlers.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{4. Empirical Verification I --- Six-Tier Formulaic Dreaming Benchmark (\texttt{Kit \#21}, Protocol \texttt{FDM-6TIER-v1})}\label{sec-kit21}
+
+\subsubsection{4.1 Experimental Setup and Pre-Registered Plant}
+
+\texttt{Kit \#21} (\texttt{openie-research-experiments/kits/formulaic-dreaming-mastery/} at commit \texttt{652b5b6}, \texttt{Signed Provenance $\cdot$ Self-Checked}) evaluates all six tiers on an identical nonlinear physical control benchmark: a planar two-link revolute robot manipulator ($l_1 = 0.30\text{ m}$, $l_2 = 0.28\text{ m}$, nominal link masses $m_1 = 1.20\text{ kg}$, $m_2 = 0.95\text{ kg}$, viscous joint damping $b = 0.08\text{ N}\cdot\text{m}\cdot\text{s/rad}$, gravity $g = 9.81\text{ m/s}^2$, torque saturation $|\tau_i| \le 14.0\text{ N}\cdot\text{m}$, horizon $T = 80$ ticks at $\Delta t = 20\text{ ms}$) tasked with reaching \texttt{32} target poses across an outer-annulus cylindrical obstacle at $(x_{\text{obs}}, y_{\text{obs}}) = (0.34\text{ m}, 0.25\text{ m})$, radius $r_{\text{obs}} = 0.095\text{ m}$ (\texttt{SHA-256 = 3febe574671b506547ee241dfed4dbe9b239125e05863a784997853500cd512c}, \texttt{BLAKE3 = d480e563421b9e8a401bf9f22a291a6a9cf702ef1b3beb5725c44a8ba8b76bd9}), under \texttt{$\pm$18\%} tip-payload mass perturbation ($m_2 \in \{0.82, 1.00, 1.18\} \times m_{2,\text{nom}}$), plus \texttt{8} unforced conservative ($b = 0$, $\tau = 0$) \texttt{200}-step symplectic energy-conservation probes.
+
+Hardware power telemetry (\texttt{measured\_j}) was recorded on an \textbf{NVIDIA Jetson AGX Thor Developer Kit} (\texttt{14}-core \texttt{aarch64}, \texttt{Linux 6.8.12-1021-tegra}, \texttt{GCC 13.3.0}, \texttt{122.86 GiB} \texttt{RAM}) sampling three physical \texttt{DC} shunts at \texttt{\textasciitilde180--185 Hz}: whole-carrier \texttt{VIN\_CARRIER} (\texttt{TI INA238}, \texttt{/sys/class/hwmon/hwmon5/power1\_input}), \texttt{VDD\_GPU} (\texttt{TI INA3221} channel 1), and \texttt{VDD\_CPU\_SOC} (\texttt{TI INA3221} channel 2). Cross-architecture determinism was verified on an \textbf{Apple M5 Max} workstation (\texttt{18} logical cores, \texttt{Darwin 27.2.0 arm64}, \texttt{Clang 21.0.0}, \texttt{128.0 GiB} \texttt{RAM}, \texttt{unmetered}). Per \texttt{SATB} \texttt{Falsifier 6} ($\le 5.0\%$ pre/post idle drift threshold), \texttt{VDD\_GPU} idle drift was \texttt{0.17\% $\le$ 5.0\%} (\texttt{PASS}: \texttt{2.375 W $\rightarrow$ 2.371 W}), whereas \texttt{VDD\_CPU\_SOC} (\texttt{25.80 W $\rightarrow$ 8.93 W}) and \texttt{VIN\_CARRIER} (\texttt{45.08 W $\rightarrow$ 24.58 W}) captured post-mmap \texttt{CPU} frequency settle after loading the \texttt{5.03 GB} \texttt{GGUF} checkpoint; accordingly, \texttt{A2} idle subtraction is withheld on non-passing rails and every joule figure below is reported as raw unsubtracted physical \texttt{measured\_j}.
+
+\subsubsection{4.2 Six-Tier Results (\texttt{Jetson AGX Thor} \texttt{measured\_j} \& \texttt{Apple M5 Max} \texttt{unmetered})}
+
+{\def\LTcaptype{none}
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.21}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.11}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.11}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.11}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.12}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.12}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.11}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.11}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Tier \& Substrate
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Repr.\ Size
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Thor (\texttt{rollouts/s})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+M5 Max (\texttt{rollouts/s})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Thor Gross \texttt{VIN} \texttt{measured\_j}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Thor \texttt{Rollouts / VIN J}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\texttt{200}-Step Energy Drift
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Safe Completions (\texttt{0} Coll.)
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{Tier 1 $\cdot$ \texttt{LLM}} (\texttt{Qwen3-8B-Q4\_K\_M} \texttt{CUDA} \texttt{llama-server}) & \texttt{5,027,553,280 B} & \texttt{0.72} & \texttt{0.74} \emph{(ledger)} & \texttt{2,873.05 J} (\texttt{24} rollouts) & \textbf{\texttt{0.008353}} & --- (\texttt{0.419 m} \texttt{EE} error) & \texttt{0 / 16} (\texttt{0.0\%}) \\
+\textbf{Tier 2 $\cdot$ \texttt{World Model}} (\texttt{-O3} C99 \texttt{FP32} \texttt{MLP} \texttt{6->256->256->4}) & \texttt{278,544 B} & \texttt{204.16} & \texttt{307.62} & \texttt{1,078.96 J} (\texttt{8,192} rollouts) & \textbf{\texttt{7.5925}} & \textbf{\texttt{38.806\%}} (\texttt{0.507 m} error) & \texttt{0 / 32} (\texttt{0.0\%}) \\
+\textbf{Tier 3 $\cdot$ \texttt{True Compressed Formulaic Repr.}} (Symbolic \texttt{AST}) & \textbf{\texttt{374 B}} & \texttt{1,198.27} & \texttt{1,577.05} & \texttt{11.49 J} (\texttt{520} rollouts) & \textbf{\texttt{45.2476}} & \textbf{\texttt{0.189\%}} (\texttt{205.0$\times$} lower) & \texttt{0 / 32} \emph{(1 fixed formula)} \\
+\textbf{Tier 4 $\cdot$ \texttt{Compute}} (\texttt{-O3} C99 Zero-Float \texttt{Q32.32} Fixed-Point) & \textbf{\texttt{374 B}} & \texttt{18,145.54} & \texttt{20,850.12} & \texttt{409.50 J} (\texttt{262,144} rollouts) & \textbf{\texttt{640.1491}} & Exact \texttt{Q32.32} (\texttt{d8dd7d3813f887d4}) & \texttt{0 / 32} \emph{(1 unsearched \texttt{PD})} \\
+\textbf{Tier 5 $\cdot$ \texttt{Searchable World}} (\texttt{-O3} C99 Code + Sim Dreaming) & \texttt{4,470 B} & \texttt{36,731.77} & \texttt{41,018.20} & \texttt{312.24 J} (\texttt{409,600} worlds) & \textbf{\texttt{1,311.7932}} & Exact \texttt{Q32.32} + \texttt{CBF} early-abort & \textbf{\texttt{32 / 32} (\texttt{100.0\%})} \\
+\textbf{Tier 6 $\cdot$ \texttt{LUT}} (\texttt{-O3} C99 \texttt{65,536}-Cell $O(1)$ Policy Table) & \texttt{262,144 B} & \textbf{\texttt{12,730,602.94}} & \textbf{\texttt{9,536,081.55}} & \texttt{9.27 J} (\texttt{3.20 $\times$ 10\textsuperscript{8}} queries) & \textbf{\texttt{431,345.5815}} (\texttt{28.98 nJ}/query) & Tabulated from Tier 5 (\texttt{0.982 ns}/query) & \textbf{\texttt{32 / 32} (\texttt{100.0\%})} \\
+\end{longtable}
+}
+
+Four empirical findings stand out in \texttt{receipts/kit21\_jetson\_thor\_measured.json} (\texttt{BLAKE3 = 751f39c1...}) and \texttt{receipts/kit21\_apple\_m5\_max\_unmetered.json} (\texttt{BLAKE3 = 96896fcd...}):
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item \textbf{Low One-Step Neural Error Masks Catastrophic Horizon Drift (Tier 2 vs.\ Tier 3).} Even when compiled to native \texttt{-O3} C99 with zero Python interpreter overhead, the \texttt{278,544 B} neural \texttt{MLP} World Model achieves a clean \texttt{1}-step training \texttt{MSE} of \texttt{0.01034}, yet drifts by \textbf{\normalfont\texttt{38.806\%} in mechanical energy} (\texttt{0.5069 m} end-effector error---nearly the full \texttt{0.58 m} arm reach) over \texttt{200} conservative steps and solves \texttt{0 / 32} obstacle scenarios safely. The \textbf{\normalfont\texttt{374 B} symbolic formula (\texttt{BLAKE3 = 0fddca21...}, \texttt{744.77$\times$} smaller than Tier 2 and \texttt{13,442,656$\times$} smaller than Tier 1)} cuts \texttt{200}-step drift to \textbf{\normalfont\texttt{0.189\%}} (\texttt{205.0$\times$} lower drift) while running \textbf{\normalfont\texttt{5.96$\times$} more rollouts per physical joule} than the compiled C99 neural network.
+\item \textbf{Bit-Exact Cross-Silicon Fixed-Point Determinism (Tier 4).} Lowering the \texttt{374 B} symbolic equations into zero-float \texttt{Q32.32} fixed-point C99 (\texttt{Tier 4}) accelerates execution to \texttt{18,145.54} rollouts/s (\texttt{640.15} rollouts per \texttt{VIN} \texttt{measured\_j} on Thor; \texttt{20,850.12} rollouts/s on Apple M5 Max) and produces the \textbf{exact same 64-bit \texttt{FNV-1a} state-trace digest \texttt{d8dd7d3813f887d4} across \texttt{262,144} 80-step trajectories} on \texttt{GCC 13.3.0} (\texttt{Linux aarch64}) and \texttt{Clang 21.0.0} (\texttt{macOS arm64}).
+\item \textbf{Why Compute Alone Is Still Below a Searchable World (Tier 4 $<$ Tier 5).} Notice that Tier 3 and Tier 4 with a single unsearched proportional-derivative (\texttt{PD}) control formula still score \texttt{0 / 32} on the obstacle-straddling tasks because straight joint-space interpolation sweeps through the obstacle annulus. Wrapping Tier 4 inside \textbf{Tier 5 (\texttt{Searchable World})}---searching \texttt{64} candidate nonlinear computed-torque + repulsive-potential + tangential-swirl \textbf{code expressions} across \texttt{2} robust payload envelopes with analytical \texttt{CBF} collision early-abort and Simon-Kadane cost bounds---prunes \textbf{\normalfont\texttt{307,200} of \texttt{409,600} counterfactual branches} at mean tick \textbf{\normalfont\texttt{38.93 / 80}} (\texttt{15,947,040} exact ticks on both Thor and M5 Max), raising effective throughput to \textbf{\normalfont\texttt{1,311.79} dreamed worlds per \texttt{VIN} \texttt{measured\_j} (\texttt{172.77$\times$} above the neural World Model and \texttt{157,044.6$\times$} above the \texttt{LLM})} and closing \textbf{\normalfont\texttt{32 / 32} (\texttt{100.0\%})} scenarios safely under \texttt{$\pm$18\%} payload uncertainty with \textbf{\normalfont\texttt{0} collisions}.
+\item \textbf{Nanojoule $O(1)$ \texttt{LUT} Settlement (Tier 6).} Tabulating Tier 5's verified policy across a \texttt{65,536}-cell (\texttt{262,144 B}) content-addressed lookup table resolves \texttt{320,000,000} online queries (\texttt{4,000,000} equivalent 80-step horizons) in \texttt{314.20 ms} (\texttt{0.982 ns}/query) at \textbf{\normalfont\texttt{28.98 nJ} gross \texttt{VIN} \texttt{measured\_j} (\texttt{10.70 nJ} \texttt{VDD\_CPU\_SOC} \texttt{measured\_j}) per query}---delivering \textbf{\normalfont\texttt{431,345.58} horizons per \texttt{VIN} \texttt{measured\_j} (\texttt{51,639,600.3$\times$} above Tier 1 \texttt{LLM} and \texttt{56,812.1$\times$} above Tier 2 \texttt{World Model})} while preserving \texttt{32 / 32} (\texttt{100.0\%}) zero-collision completion.
+\end{enumerate}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{5. Empirical Verification II --- Paired Repository Structuring \& Multi-Gear Crossing (\texttt{Kit \#20}, Protocol \texttt{E1-E3-SAP-F10-v1})}\label{sec-kit20}
+
+In software automation (\texttt{RCEdit Studio}), the exact same principle separates cold unstructured text repositories (\texttt{Tier 1/2}) from repositories indexed into a canonical \textbf{Searchable World} hypergraph (\texttt{Tier 3--6}). Earlier in \texttt{Kit \#19} (\texttt{@ fab4cf5}), evaluating cold \texttt{G0/G1} lookup on \texttt{384} unstructured brownfield GitHub pull requests (\texttt{C\_struct = 0}) yielded \texttt{3 / 384 = 0.78\%} (\texttt{[0.27\%, 2.27\%]}), demonstrating that canonical structuring outlay $C_{\text{struct}} > 0$ cannot be skipped.
+
+\texttt{Kit \#20} (\texttt{openie-research-experiments/kits/post-structuring-and-e1-crossing/} at commit \texttt{652b5b6}, manifest \texttt{SHA-256 = 1ea6e600ed532b7c006b5468a101115347fadc5079f5c4e2fa63fa5b2f7c028b}) tests both halves of that corollary directly under Jetson AGX Thor 3-rail \texttt{DC} shunts (\texttt{receipts/kit20\_jetson\_thor\_measured.json}, \texttt{BLAKE3 = ff08b9da...}):
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item \textbf{Track A --- Paired Pre-\ vs.\ Post-Structuring External Brownfield Evaluation ($N = 70$ \texttt{PR}s across \texttt{8} Public Repos, \texttt{SAP-F10}).} On \texttt{70} live-oracle-verified \texttt{FAIL\_TO\_PASS} merged pull requests across \texttt{stretchr/testify}, \texttt{expressjs/express}, \texttt{tj/commander.js}, \texttt{spf13/cobra}, \texttt{pallets/werkzeug}, \texttt{pallets/click}, \texttt{BurntSushi/ripgrep}, and \texttt{rust-lang/regex} (with \texttt{G2..G5} hard-disabled and \texttt{Spec $\perp$ Impl} + \texttt{100\%} \texttt{AST} mutant kill enforced):
+  \begin{itemize}
+  \tightlist
+  \item \textbf{\texttt{Arm 0} (\texttt{C\_struct = 0}, cold unstructured):} resolves \textbf{\normalfont\texttt{1 / 70 = 1.43\%}} (\texttt{95\%} Wilson \texttt{[0.25\%, 7.66\%]}; \texttt{1 / 25 = 4.00\%} on $\le 15\text{ LOC}$ \texttt{PR}s).
+  \item \textbf{Separate Upfront Structuring Pass (\texttt{C\_struct}):} indexes \texttt{44,157} canonical hypernodes, \texttt{1,299} clone equivalence groups, and \texttt{321} entry-guard/signature slots across base source trees (\texttt{0} access to \texttt{PR} diffs, failing tests, or git history) in \texttt{143.5 ms} at \textbf{\normalfont\texttt{0.266 J} gross \texttt{VIN} \texttt{measured\_j}} (\texttt{0.090 J} \texttt{VDD\_CPU\_SOC}).
+  \item \textbf{\texttt{Arm 1} (\texttt{C\_struct > 0}, post-structuring \texttt{G0/G1}):} resolves \textbf{\normalfont\texttt{8 / 70 = 11.43\%}} (\texttt{95\%} Wilson \texttt{[5.91\%, 20.96\%]}; \textbf{\normalfont\texttt{8 / 25 = 32.00\%}} \texttt{[17.21\%, 51.59\%]} on scoped $\le 15\text{ LOC}$ \texttt{PR}s)---an \textbf{\normalfont\texttt{8.0$\times$} paired gain (\texttt{7} discordant improvements vs.\ \texttt{0} regressions, exact two-sided McNemar $p = 0.015625$)} closing multi-statement and multi-file defects (\texttt{stretchr/testify} \texttt{\#1337}, \texttt{\#1362}, \texttt{\#1485}, \texttt{\#1681}, \texttt{expressjs/express} \texttt{\#4893}, \texttt{\#5555}, \texttt{\#6525}, and \texttt{tj/commander.js} \texttt{\#2630}) at \texttt{0} \texttt{LLM} calls.
+  \end{itemize}
+\item \textbf{Track B --- Multi-Gear \texttt{Proposition E1} Crossing ($N^* = 4$) and \texttt{Proposition E3} Token Collapse ($M = 125$ \texttt{Zipf(0.85)} Arrivals).} Running pure generation (\texttt{Qwen3-8B-Q4\_K\_M} \texttt{CUDA}) against the full \texttt{C\_struct + G0..G4} cascade with immediate \texttt{G0} crystallization across \texttt{125} \texttt{Zipf(0.85)} arrivals (\texttt{5} rounds $\times$ \texttt{25} tasks) on Jetson AGX Thor:
+  \begin{itemize}
+  \tightlist
+  \item Cumulative \texttt{VIN} \texttt{measured\_j}, tokens, and controlled \texttt{\$1/MJ} shunt cost per verified closed task (including upfront \texttt{C\_struct = 0.266 J}) cross permanently below pure generation at \textbf{\normalfont\texttt{N* = 4} arrivals} (\texttt{662.09 J} vs.\ \texttt{3,657.42 J} \texttt{VIN} \texttt{measured\_j} per closed task = \textbf{\normalfont\texttt{5.52$\times$} lower energy per solved task}, closing \textbf{\normalfont\texttt{30} vs.\ \texttt{7} tasks}).
+  \item On recurring tasks once crystallized into \texttt{G0} (\texttt{13} \texttt{G0} hits in Rounds \texttt{2--5}), token share drops from \texttt{100\%} (\texttt{67.90 J} mean \texttt{G4} \texttt{VIN} \texttt{measured\_j}) to \textbf{\normalfont\texttt{0} tokens (\texttt{0.0\%})}, while the \texttt{95 / 125} uncovered architectural brownfield arrivals quantify the residual $1 - f$ requiring \texttt{G5} frontier synthesis and human intent direction.
+  \end{itemize}
+\end{enumerate}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{6. Falsification Criteria and Open Boundaries}\label{sec-falsifiers}
+
+{\def\LTcaptype{none}
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.23}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.24}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.25}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.28}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Falsifier ID
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Claim under test
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Concrete refutation condition
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Current empirical status (\texttt{@ 652b5b6})
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{\texttt{FDM-F1}} $\cdot$ \emph{Strict Six-Tier Joule Ordering} & Across matched multi-step physical dynamics and obstacle planning, physical rollouts per \texttt{measured\_j} obey \texttt{LLM < World Model < Formula < Compute < Searchable World < LUT} & An external shunt-measured replication (\texttt{TI INA238} / \texttt{INA3221} / \texttt{INA260}) observes any tier inversion at matched safety and horizon tolerances & Supported on Jetson AGX Thor (\texttt{0.008353 < 7.5925 < 45.2476 < 640.1491 < 1,311.7932 < 431,345.5815} rollouts/\texttt{VIN J}) and Apple M5 Max throughput; independent external lab replication invited (\href{https://research.openie.dev/replication/\#formulaic-dreaming-mastery}{\texttt{/replication/\#formulaic-dreaming-mastery}}) \\
+\textbf{\texttt{FDM-F2}} $\cdot$ \emph{Neural World Model Horizon Drift} & Unconstrained dense \texttt{MLP} world models exhibit super-linear conservative energy drift relative to compressed symbolic formulas of equal or smaller byte size & A dense floating-point \texttt{MLP} without embedded symbolic conservation structure matches or beats the \texttt{374 B} formula's \texttt{0.189\%} \texttt{200}-step energy drift at $\le 374\text{ B}$ representation size & Tier 2 (\texttt{278,544 B}) drifts \texttt{38.806\%} vs.\ Tier 3 (\texttt{374 B}) \texttt{0.189\%} (\texttt{205.0$\times$} gap); hybrid symplectic neural priors (\texttt{HNN}/\texttt{LNN}) narrow drift when coordinates are canonical, motivating Tier 3 formula extraction on partially observed plants \\
+\textbf{\texttt{FDM-F3}} $\cdot$ \emph{Hardware Actuation Gate (\texttt{flowRS} \& \texttt{HIL})} & Zero unapproved agentic graph mutations or out-of-envelope Tier 6 \texttt{LUT} actions reach physical hardware buses without passing deterministic \texttt{CBF}/\texttt{WCET} checks and human \texttt{SHA-256} sign-off & Any adversarial prompt, sensor glitch, or \texttt{LUT} quantization boundary triggers an unapproved physical write or collision on benchtop hardware & \texttt{0 / 32} collisions in \texttt{Kit \#21} Tier 5 \& Tier 6 under \texttt{$\pm$18\%} payload uncertainty; real physical robot arm and \texttt{SiLA 2} wet-lab field trials beyond \texttt{MuJoCo} / benchtop simulation remain active open boundaries \\
+\textbf{\texttt{FDM-F4}} $\cdot$ \emph{Deformable, Turbulent, and Partially Observed Regimes} & Formulaic compression (\texttt{Pattern-Lang} + \texttt{MathGround} + \texttt{openIE CAD}) extends beyond rigid articulated mechanisms via hybrid residual closures & Granular, turbulent fluid, or cloth contact scenes where no compact analytical closure achieves acceptable multi-step accuracy without a learned residual & \textbf{Explicit scope boundary:} rigid kinematics, \texttt{SPICE} circuits, linear/modal \texttt{FEA}, and discrete protocols compress cleanly to exact formulas; high-Reynolds turbulence and deformable perception require neural \texttt{JEPA} encoders (\texttt{Tier 2}) feeding formulaic conservation invariants (\texttt{Tier 3}) rather than discarding either \\
+\end{longtable}
+}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{References}\label{references}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item R. S. Sutton, ``Dyna, an integrated architecture for learning, planning, and reacting,'' \emph{ACM SIGART Bulletin} 2(4), pp.\ 160--163, 1991. doi:10.1145/122344.122377
+\item D. Ha and J. Schmidhuber, ``World Models,'' in \emph{Advances in Neural Information Processing Systems (NeurIPS)} 31, 2018. arXiv:1803.10122.
+\item NVIDIA, ``Cosmos World Foundation Model Platform for Physical AI,'' technical report, 2025. \url{https://arxiv.org/abs/2501.03575}
+\item J. Parker-Holder et al., ``Genie 2: A large-scale foundation world model,'' and DeepMind interactive world-model technical reports, Google DeepMind, 2024--2026. \url{https://deepmind.google/discover/blog/genie-2-a-large-scale-foundation-world-model/}
+\item D. Hafner, J. Pasukonis, J. Ba, and T. Lillicrap, ``Mastering Diverse Domains through World Models (DreamerV3),'' \emph{Nature}, 2025 (preprint 2023). arXiv:2301.04104.
+\item M. Assran et al., ``V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning,'' Meta FAIR, 2025. arXiv:2506.09985.
+\item Open Interface Engineering, ``FormJEPA: Non-Collapse Canonical Program World Models, Federated Training, and Closed-Loop Actuator Verification,'' 2026. \href{https://research.openie.dev/papers/rce-form-jepa/}{/papers/rce-form-jepa/}
+\item S. Greydanus, M. Dzamba, and J. Yosinski, ``Hamiltonian Neural Networks,'' in \emph{Advances in Neural Information Processing Systems (NeurIPS)} 32, 2019. arXiv:1906.01563.
+\item M. Cranmer, S. Greydanus, S. Hoyer, P. Battaglia, D. Spergel, and S. Ho, ``Lagrangian Neural Networks,'' in \emph{ICLR Workshop on Integration of Deep Neural Models and Differential Equations}, 2020. arXiv:2003.04630.
+\item S. L. Brunton, J. L. Proctor, and J. N. Kutz, ``Discovering governing equations from data by sparse identification of nonlinear dynamical systems (SINDy),'' \emph{Proceedings of the National Academy of Sciences (PNAS)} 113(15), pp.\ 3932--3937, 2016. doi:10.1073/pnas.1517384113
+\item S.-M. Udrescu and M. Tegmark, ``AI Feynman: A physics-inspired method for symbolic regression,'' \emph{Science Advances} 6(16), eaay2631, 2020. arXiv:1905.11481.
+\item K. Ellis et al., ``DreamCoder: Bootstrapping inductive program synthesis with wake-sleep library learning,'' in \emph{Proceedings of the 42nd ACM SIGPLAN International Conference on Programming Language Design and Implementation (PLDI)}, pp.\ 835--850, 2021. arXiv:2006.08381.
+\item B. Romera-Paredes et al., ``Mathematical discoveries from program search with large language models (FunSearch),'' \emph{Nature} 625, pp.\ 468--475, 2024 (published online December 2023). doi:10.1038/s41586-023-06924-6
+\item T. H. Trinh, Y. Wu, Q. V. Le, H. He, and T. Luong, ``Solving olympiad geometry without human demonstrations (AlphaGeometry),'' \emph{Nature} 625, pp.\ 476--482, 2024. doi:10.1038/s41586-023-06747-5
+\item Genesis Authors, ``Genesis: A Generative and Universal Physics Engine for Robotics and Beyond,'' 2024--2025. \url{https://genesis-embodied-ai.github.io/}
+\item E. Todorov, T. Erez, and Y. Tassa, ``MuJoCo: A physics engine for model-based control,'' in \emph{IEEE/RSJ IROS}, pp.\ 5026--5033, 2012, and Google DeepMind \emph{MuJoCo XLA (MJX) / Warp} GPU acceleration documentation, 2024--2026.
+\item Y. Umuroglu, Y. Akhauri, N. J. Fraser, and M. Blott, ``LogicNets: Co-Designed Neural Networks and Circuits for Extreme-Throughput Applications,'' in \emph{30th International Conference on Field-Programmable Logic and Applications (FPL)}, pp.\ 291--297, 2020. arXiv:2004.03021.
+\item F. Petersen, C. Borgelt, H. Kuehne, and O. Deussen, ``Deep Differentiable Logic Gate Networks,'' in \emph{Advances in Neural Information Processing Systems (NeurIPS)} 35, 2022. arXiv:2206.04140.
+\item Open Interface Engineering, ``Downward LUT6 Compilation in a Mixture of Limits Cascade,'' \texttt{openIE-dev/lut-adapt-ai} v4.0 commit \texttt{ac0346b}, 2026. \href{https://research.openie.dev/papers/lut-adapt/}{/papers/lut-adapt/}
+\item A. D. Ames, S. Coogan, M. Egerstedt, G. Notomista, K. Sreenath, and P. Tabuada, ``Control Barrier Functions: Theory and Applications,'' in \emph{18th European Control Conference (ECC)}, pp.\ 3420--3431, 2019. arXiv:1903.11199.
+\item H. A. Simon and J. B. Kadane, ``Optimal problem-solving search: All-or-none solutions,'' \emph{Artificial Intelligence} 6(3), pp.\ 235--247, 1975. doi:10.1016/0004-3702(75)90002-8
+\item M. Horowitz, ``Computing's energy problem (and what we can do about it),'' in \emph{IEEE International Solid-State Circuits Conference (ISSCC)}, pp.\ 10--14, 2014. doi:10.1109/ISSCC.2014.6757323
+\item L. Bai, Z. Huang, and X. Wang, ``How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks,'' 2026. arXiv:2604.22750.
+\item Open Interface Engineering, ``Standalone Apache-2.0 Replication Kits \#19, \#20, and \#21,'' \texttt{openIE-dev/openie-research-experiments} commit \texttt{652b5b6}, 2 December 2026. \href{https://research.openie.dev/replication/}{/replication/}
+\end{enumerate}
+
+\end{document}

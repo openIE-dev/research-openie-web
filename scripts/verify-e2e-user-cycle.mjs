@@ -749,35 +749,35 @@ async function verifyHeadlessBrowserUserJourneys() {
       fail(`Journey 2 (/tv/) failed: ${JSON.stringify(tvCheck)}`);
     }
 
-    // Journey 3: /radio/ — Segment-End Auto-Advance (ep26 -> ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa.m4a!)
+    // Journey 3: /radio/ — Segment-End Auto-Advance (ep27 -> ep26-post-layout-spice-h65-ucb-v1-2-mdl.m4a!)
     await navigateAndSettle('/radio/', 1400);
     const radioCheck = await cdp.eval(`(async () => {
       const a = document.getElementById('radio-audio');
       await new Promise((resolve, reject) => {
         if (a.readyState >= 1) return resolve();
         a.addEventListener('loadedmetadata', resolve, { once: true });
-        a.addEventListener('error', () => reject(new Error('initial ep26 audio error')), { once: true });
-        setTimeout(() => reject(new Error('initial ep26 metadata timeout')), 7000);
+        a.addEventListener('error', () => reject(new Error('initial ep27 audio error')), { once: true });
+        setTimeout(() => reject(new Error('initial ep27 metadata timeout')), 7000);
       });
       const initialEp = window.openieRadio.getNowPlaying().studio_deck.episode_id;
-      // Simulate segment ending -> auto-advances into ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa.m4a!
+      // Simulate segment ending -> auto-advances into ep26-post-layout-spice-h65-ucb-v1-2-mdl.m4a!
       a.dispatchEvent(new Event('ended'));
       await new Promise((resolve, reject) => {
         const check = () => {
-          if (a.getAttribute('src').includes('ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa') && a.readyState >= 1) return resolve();
+          if (a.getAttribute('src').includes('ep26-post-layout-spice-h65-ucb-v1-2-mdl') && a.readyState >= 1) return resolve();
         };
         a.addEventListener('loadedmetadata', () => setTimeout(resolve, 150), { once: true });
-        a.addEventListener('error', () => reject(new Error('ep25 auto-advance audio error')), { once: true });
+        a.addEventListener('error', () => reject(new Error('ep26 auto-advance audio error')), { once: true });
         check();
-        setTimeout(() => reject(new Error('ep25 auto-advance metadata timeout: src=' + a.getAttribute('src') + ' rs=' + a.readyState)), 8000);
+        setTimeout(() => reject(new Error('ep26 auto-advance metadata timeout: src=' + a.getAttribute('src') + ' rs=' + a.readyState)), 8000);
       });
       const afterEp = window.openieRadio.getNowPlaying().studio_deck.episode_id;
       return { initialEp, afterEp, src: a.getAttribute('src'), dur: a.duration, err: a.error ? a.error.code : null };
     })()`);
     if (
       assertZeroPageFaults('Journey 3 (/radio/ segment-end auto-advance)') &&
-      radioCheck.initialEp === 'ep26-post-layout-spice-h65-ucb-v1-2-mdl' &&
-      radioCheck.afterEp === 'ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa' &&
+      radioCheck.initialEp === 'ep27-formulaic-dreaming-ucb-v1-5-20-crates' &&
+      radioCheck.afterEp === 'ep26-post-layout-spice-h65-ucb-v1-2-mdl' &&
       radioCheck.dur > 400 &&
       !radioCheck.err
     ) {

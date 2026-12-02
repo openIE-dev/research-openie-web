@@ -11,6 +11,7 @@ const gwMap = gravityWell.studies as Record<string, any>;
 const tvIds = new Set((tvCatalog.studies || []).map((t: any) => t.id));
 const clusters = gravityWell.clusters as { id: string; label: string; short: string; description: string }[];
 const capstone = gwMap['from-ephemeral-inference-to-compiled-agency'];
+const featuredDreaming = gwMap['formulaic-mastery-dreaming'];
 
 const clusterLabels: Record<string, string> = Object.fromEntries(clusters.map((c) => [c.id, c.short]));
 
@@ -81,7 +82,7 @@ const catalogLd = {
 
 const research = projects.filter((p) => p.group !== 'product');
 const products = projects.filter((p) => p.group === 'product');
-const radioBroadcastsCount = Math.max(26, coverageSummary.radio_episodes_count ?? 26);
+const radioBroadcastsCount = Math.max(27, coverageSummary.radio_episodes_count ?? 27);
 ---
 
 <Layout title="Research catalog" description="OpenIE research in plain words first, with 15-second multilingual films, interactive simulators, signed source sheets, clean Markdown, and full formal papers as a last resort.">
@@ -146,26 +147,32 @@ const radioBroadcastsCount = Math.max(26, coverageSummary.radio_episodes_count ?
       </div>
 
       <div class="mt-7 flex flex-wrap items-center gap-2 font-mono text-[11px]">
-        <a href="/papers/universal-coding-basis/" class="px-3 py-1 rounded-full border border-emerald-400/35 bg-emerald-500/[0.08] text-emerald-300 no-underline hover:bg-emerald-500/15">
-          UCB v1.2.0 &middot; 17 Crates &middot; 286 Grammars &middot; N=64 MDL
+        <a href="/papers/formulaic-mastery-dreaming/" class="px-3 py-1 rounded-full border border-emerald-400/45 bg-emerald-500/[0.10] text-emerald-300 font-semibold no-underline hover:bg-emerald-500/20">
+          Study #33 &middot; Formulaic Mastery &amp; Code+Simulation Dreaming
+        </a>
+        <a href="/standards/" class="px-3 py-1 rounded-full border border-brand-amber/40 bg-brand-amber/[0.08] text-brand-amber no-underline hover:bg-brand-amber/15">
+          UCB v1.5.0 &middot; 20 Crates &middot; 24/24 Open Standards &middot; 286 Grammars
         </a>
         <a href="/liquid-silicon/" class="px-3 py-1 rounded-full border border-brand-cyan/35 bg-brand-cyan/[0.08] text-brand-cyan no-underline hover:bg-brand-cyan/15">
-          Liquid Silicon Phases 1&ndash;9 &middot; 46,918-MOSFET SPICE &middot; 5 Vendors
+          Liquid Silicon Phases 1&ndash;9 &middot; ucb-silicon v1.5 &middot; 46,918-MOSFET SPICE
         </a>
         <a href="/hardware-constellation/" class="px-3 py-1 rounded-full border border-brand-amber/35 bg-brand-amber/[0.08] text-brand-amber no-underline hover:bg-brand-amber/15">
           Horizon H65 &middot; 43-PD seL4 &middot; 189 WaiosProofs Theorems
         </a>
         <a href="/tutorials/" class="px-3 py-1 rounded-full border border-brand-border bg-white/[0.03] text-brand-light no-underline hover:text-brand-white">
-          20 Guided Labs
+          21 Guided Labs
         </a>
         <a href="/replication/" class="px-3 py-1 rounded-full border border-brand-border bg-white/[0.03] text-brand-light no-underline hover:text-brand-white">
-          22 Replication Kits
+          23 Replication Kits
         </a>
         <a href="/radio/" class="px-3 py-1 rounded-full border border-brand-border bg-white/[0.03] text-brand-light no-underline hover:text-brand-white">
-          {radioBroadcastsCount} Radio Broadcasts
+          {radioBroadcastsCount} Research Radio Episodes
+        </a>
+        <a href="/blueprint/" class="px-3 py-1 rounded-full border border-brand-cyan/30 bg-brand-cyan/[0.06] text-brand-cyan no-underline hover:bg-brand-cyan/15">
+          256 Full Localized Editions (8 Languages)
         </a>
         <a href="/automation-pipelines/#factory-lifecycle" class="px-3 py-1 rounded-full border border-brand-border bg-white/[0.03] text-brand-slate no-underline hover:text-brand-white">
-          JouleDB v0.36.0 (116 MCP) &middot; Commons Scholar v86 (v0.60.0)
+          JouleDB v0.37.0 &middot; Commons Scholar v0.63.0 &middot; MathGround v78.0.0 (550 Lean) &middot; Pattern-Lang Wave 9
         </a>
       </div>
     </div>
@@ -179,7 +186,7 @@ const radioBroadcastsCount = Math.max(26, coverageSummary.radio_episodes_count ?
           01 · Approach Difference (Tycho vs. Kepler)
         </div>
         <p class="font-body text-base md:text-[17px] text-brand-light leading-[1.8] m-0">
-          More parameters and larger code corpora refine a denser observation table inside a training distribution’s convex hull. Once a canonical functional form exists (<a href="/constellation/" class="text-emerald-300 underline decoration-emerald-400/40 hover:decoration-emerald-300">286 measured grammars → UCB v1.2.0 N=64 MDL + 17 crates</a>), additional surface clones refine parameters rather than re-deriving the relationship.
+          More parameters and larger code corpora refine a denser observation table inside a training distribution’s convex hull. Once a canonical functional form exists (<a href="/constellation/" class="text-emerald-300 underline decoration-emerald-400/40 hover:decoration-emerald-300">286 measured grammars → UCB v1.5.0 N=64 MDL, 20 crates &amp; 24/24 Open Standards</a>), additional surface clones refine parameters rather than re-deriving the relationship.
         </p>
       </div>
 
@@ -194,10 +201,10 @@ const radioBroadcastsCount = Math.max(26, coverageSummary.radio_episodes_count ?
 
       <div class="editorial-reveal pt-7 border-t border-brand-cyan/40" style="--reveal-delay: 180ms;">
         <div class="font-mono text-[11px] tracking-[0.18em] uppercase text-brand-cyan font-semibold mb-4">
-          03 · What Remains Open (Fabric Utilization)
+          03 · What Remains Open (Fabric &amp; Dreaming)
         </div>
         <p class="font-body text-base md:text-[17px] text-brand-light leading-[1.8] m-0">
-          We do not claim the ellipse is found for all software. Once construct semantics close, open research shifts to <a href="/papers/residual-fabric-utilization/" class="text-brand-cyan underline decoration-brand-cyan/40 hover:decoration-brand-cyan">scheduling, concurrency hazards, cache dataflow, and clock domains</a>—where <code>FormJEPA</code> proposes, deterministic gates decide, and winners crystallize to nanojoule lookups.
+          We do not claim the ellipse is found for all software. Once construct semantics close, open research shifts to <a href="/papers/residual-fabric-utilization/" class="text-brand-cyan underline decoration-brand-cyan/40 hover:decoration-brand-cyan">fabric scheduling &amp; cache dataflow</a> and <a href="/papers/formulaic-mastery-dreaming/" class="text-emerald-300 underline decoration-emerald-400/40 hover:decoration-emerald-300">Code+Simulation Dreaming</a>—where formulas and searchable worlds propose, gates decide, and winners crystallize into 28.98 nJ lookups.
         </p>
       </div>
     </div>
@@ -395,7 +402,7 @@ const radioBroadcastsCount = Math.max(26, coverageSummary.radio_episodes_count ?
             Browser Simulators &amp; Guided Labs
           </h3>
           <p class="mt-4 font-body text-sm sm:text-[15px] text-brand-slate leading-[1.75] m-0">
-            Drag sliders on real hardware telemetry in <code>/living/</code> or step hands-on through 19 guided Predict → Break → Repair → Verify labs.
+            Drag sliders on real hardware telemetry in <code>/living/</code> or step hands-on through 21 guided Predict → Break → Repair → Verify labs.
           </p>
         </div>
         <div class="flex flex-wrap items-center gap-3 pt-2">
@@ -403,7 +410,7 @@ const radioBroadcastsCount = Math.max(26, coverageSummary.radio_episodes_count ?
             🔬 Living Figures
           </a>
           <a href="/tutorials/" class="inline-flex items-center font-mono text-xs text-brand-amber px-3 py-2 rounded-full no-underline hover:underline">
-            20 Guided Labs →
+            21 Guided Labs →
           </a>
         </div>
       </div>
@@ -417,22 +424,70 @@ const radioBroadcastsCount = Math.max(26, coverageSummary.radio_episodes_count ?
             {projects.length} Studies by Plain Question
           </h3>
           <p class="mt-4 font-body text-sm sm:text-[15px] text-brand-slate leading-[1.75] m-0">
-            Every study starts with a 1-minute plain-English guide and everyday analogy—keeping the dense formal paper tucked away until you ask for it.
+            Every study starts with a 1-minute plain-English guide—plus 256 full localized editions across 8 languages—keeping dense formal prose tucked away until you ask for it.
           </p>
         </div>
         <div class="flex flex-wrap items-center gap-3 pt-2">
           <a href="#catalog" class="inline-flex items-center font-mono text-xs text-emerald-200 border border-emerald-400/45 bg-emerald-500/15 px-4 py-2.5 rounded-full no-underline hover:bg-emerald-500/25 font-semibold transition-colors">
             ↓ Browse Studies
           </a>
-          <a href="/about/" class="inline-flex items-center font-mono text-xs text-brand-slate px-3 py-2 rounded-full no-underline hover:text-brand-white">
-            About →
+          <a href="/blueprint/" class="inline-flex items-center font-mono text-xs text-brand-cyan px-3 py-2 rounded-full no-underline hover:underline">
+            256 Localized Editions →
           </a>
         </div>
       </div>
     </div>
 
-    <!-- TUCKED IN PLAIN MODE: CAPSTONE DETAILS & VERIFICATION / ACCESSIBILITY SHELF (Revealed at Depth 2–4) -->
+    <!-- TUCKED IN PLAIN MODE: FEATURED STUDY #33, CAPSTONE #29 & VERIFICATION / ACCESSIBILITY SHELF (Revealed at Depth 2–4) -->
     <div class="gw-hide-in-plain mt-14 space-y-6">
+      {featuredDreaming && (
+        <div class="glass-card p-8 md:p-10 rounded-3xl border border-brand-cyan/35 bg-gradient-to-r from-brand-cyan/[0.06] via-brand-navy/50 to-emerald-500/[0.05]">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <div class="flex flex-wrap items-center gap-2.5">
+              <span class="font-mono text-[10px] tracking-[0.14em] uppercase px-3 py-1 rounded-full bg-brand-amber text-[#090b10] font-bold">
+                Featured Study (#33) &amp; UCB v1.5.0
+              </span>
+              <span class="font-mono text-[11px] text-brand-cyan">
+                {featuredDreaming.evidenceBadge}
+              </span>
+            </div>
+            <span class="font-mono text-[11px] text-brand-gray">
+              UCB v1.5.0 (@ 1531882 &middot; 20 Crates &middot; 24/24 Standards) &middot; Kits #20&ndash;#23
+            </span>
+          </div>
+
+          <h3 class="text-2xl md:text-3xl font-bold text-brand-white m-0">
+            <a href="/papers/formulaic-mastery-dreaming/" class="text-brand-white no-underline hover:text-brand-amber transition-colors">
+              {featuredDreaming.plainTitle}
+            </a>
+          </h3>
+          <p class="mt-3 font-body text-sm md:text-base text-brand-light leading-[1.75] max-w-4xl">
+            {featuredDreaming.oneLineHook} <span class="text-brand-slate">{featuredDreaming.everydayAnalogy}</span>
+          </p>
+          <p class="mt-3 font-mono text-xs text-emerald-300">
+            Headline result: {featuredDreaming.keyNumberPlain}
+          </p>
+
+          <div class="mt-6 flex flex-wrap gap-3 font-mono text-xs">
+            <a href="/papers/formulaic-mastery-dreaming/" class="min-h-[40px] inline-flex items-center px-4 py-2 rounded-full bg-brand-amber text-[#090b10] font-bold no-underline hover:bg-brand-gold">
+              Read Study #33 →
+            </a>
+            <a href="/tutorials/?lab=lab-19-formulaic-dreaming-lut" class="min-h-[40px] inline-flex items-center px-4 py-2 rounded-full border border-emerald-400/45 bg-emerald-500/10 text-emerald-300 no-underline hover:bg-emerald-500/20">
+              🎓 Lab #19 (Dreaming &rarr; LUT)
+            </a>
+            <a href="/tutorials/?lab=lab-21-ucb-v1-5-standards-silicon" class="min-h-[44px] inline-flex items-center px-4 py-2 rounded-full border border-brand-cyan/45 bg-brand-cyan/10 text-brand-cyan no-underline hover:bg-brand-cyan/20">
+              🎓 Lab #21 (UCB v1.5 &amp; Silicon)
+            </a>
+            <a href="/standards/" class="min-h-[44px] inline-flex items-center px-4 py-2 rounded-full border border-brand-amber/35 text-brand-amber no-underline hover:bg-brand-amber/10">
+              📐 24/24 Open Standards
+            </a>
+            <a href="/about/formulaic-mastery-dreaming/" class="min-h-[44px] inline-flex items-center px-4 py-2 rounded-full border border-brand-border text-brand-slate no-underline hover:text-brand-white">
+              📄 Study Overview &amp; LaTeX Twin
+            </a>
+          </div>
+        </div>
+      )}
+
       {capstone && (
         <div class="glass-card p-8 md:p-10 rounded-3xl border border-emerald-400/30 bg-gradient-to-r from-emerald-500/[0.06] via-brand-navy/50 to-brand-amber/[0.04]">
           <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
@@ -490,32 +545,38 @@ const radioBroadcastsCount = Math.max(26, coverageSummary.radio_episodes_count ?
           <a href="/sourcesheets/" class="text-emerald-300 border border-emerald-400/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-emerald-500/10">
             📑 Source Sheets ({coverageSummary.studies_count} [G0–G12])
           </a>
+          <a href="/papers/formulaic-mastery-dreaming/" class="text-emerald-300 border border-emerald-400/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-emerald-500/10">
+            🤖 Study #33 (Formulaic Mastery &amp; Code+Simulation Dreaming &middot; 28.98 nJ LUT)
+          </a>
+          <a href="/standards/" class="text-brand-amber border border-brand-amber/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-amber/10">
+            📐 Open Standards (24/24 #![no_std] Closure &middot; JCR-1 CBOR)
+          </a>
+          <a href="/constellation/" class="text-brand-cyan border border-brand-cyan/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-cyan/10">
+            🌌 Language Constellation (UCB v1.5.0 &middot; 20 Crates &middot; 286 Grammars &middot; N=64 MDL)
+          </a>
           <a href="/liquid-silicon/" class="text-brand-cyan border border-brand-cyan/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-cyan/10">
-            💧 Liquid Silicon (Phases 1&ndash;9 &middot; 46,918-MOSFET SPICE &middot; 5 Silicon Vendors)
+            💧 Liquid Silicon (ucb-silicon v1.5 &middot; Phases 1&ndash;9 &middot; 46,918-MOSFET SPICE)
           </a>
           <a href="/hardware-constellation/" class="text-brand-amber border border-brand-amber/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-amber/10">
             🪐 Silicon Constellation (Horizon H65 &middot; 43-PD seL4 &middot; 189 WaiosProofs)
           </a>
           <a href="/automation-pipelines/" class="text-brand-amber border border-brand-amber/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-amber/10">
-            ⚙️ Automation Pipelines (JouleDB v0.36.0 &middot; 116 MCP &middot; Commons Scholar v86 v0.60.0)
-          </a>
-          <a href="/constellation/" class="text-brand-cyan border border-brand-cyan/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-cyan/10">
-            🌌 Language Constellation (12,117 &middot; 286 Grammars &middot; UCB v1.2.0)
-          </a>
-          <a href="/papers/universal-coding-basis/" class="text-emerald-300 border border-emerald-400/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-emerald-500/10">
-            🧬 UCB v1.2.0 (17 Crates &middot; N=64 MDL Proof &middot; ucb-cospan + ucb-fabric)
+            ⚙️ Automation Pipelines (JouleDB v0.37.0 120 MCP &middot; Scholar v0.63.0 &middot; MathGround v78.0.0 550 Lean &middot; Pattern-Lang Wave 9)
           </a>
           <a href="/tutorials/" class="text-brand-amber border border-brand-amber/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-amber/10">
-            🎓 20 Guided Labs
+            🎓 21 Guided Labs
           </a>
           <a href="/radio/" class="text-brand-cyan border border-brand-cyan/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-cyan/10">
-            📻 {radioBroadcastsCount} Radio Broadcasts
+            📻 {radioBroadcastsCount} Research Radio Episodes
           </a>
           <a href="/papers/residual-fabric-utilization/" class="text-brand-amber border border-brand-amber/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-amber/10">
             🧭 Residual Fabric &amp; Break-Even
           </a>
           <a href="/replication/" class="text-emerald-300 border border-emerald-400/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-emerald-500/10">
-            🧪 22 Replication Kits
+            🧪 23 Replication Kits
+          </a>
+          <a href="/blueprint/" class="text-emerald-300 border border-emerald-400/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-emerald-500/10">
+            🌍 256 Full Localized Editions Across 8 Languages
           </a>
           <a href="/transcripts/" class="text-brand-cyan border border-brand-cyan/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-cyan/10">
             ⠃ Braille HTML Transcripts ({coverageSummary.totals.braille_html_transcripts_count})

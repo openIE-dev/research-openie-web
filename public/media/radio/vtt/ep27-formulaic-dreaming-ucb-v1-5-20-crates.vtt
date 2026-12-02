@@ -1,0 +1,79 @@
+WEBVTT
+Kind: captions
+Language: en
+
+1
+00:00:01.830 --> 00:00:50.351
+<v Elena>Welcome back to OpenIE Research Radio! I am Elena, joined one-on-one at the studio desk by Rohan, our hardware and compiler specialist, for Episode twenty-seven. Across robotics, wet-labs, and software automation, the industry mantra right now is moving from language models to neural World Models so machines can dream before they act. Yet Study thirty-three at commit 652b5b6 proves a sharp physical result: a neural world model is still not a formula! Alongside that, we are unpacking Universal Coding Basis v1.5.0 across twenty crates at commit 1531882, Cleanroom flowRS, and JouleDB v0.37.0. Rohan, why does a neural world model still leave intelligence trapped in Tycho Brahe's observation table?
+
+2
+00:00:50.581 --> 00:02:05.735
+<v Rohan>Because swapping text tokens for video pixels or latent vectors still stores physics inside blurry floating-point weight matrices, Elena! Tycho Brahe filled giant tables with sky measurements, whereas Johannes Kepler compressed those observations into one exact orbital formula. Whether you use pixel diffusion like Cosmos or Genie, or latent predictors like DreamerV3 or V-JEPA 2, transitions remain interpolated weights without exact conservation structure. In Kit twenty-one at commit 652b5b6, even compiled to native minus-O3 C99 with zero Python overhead, a 278,544-byte neural MLP world model had a low 0.01034 one-step error, yet over 200 conservative steps its mechanical energy drifted 38.806 percent—missing the robot arm tip by 0.507 meters! Compressing those exact Euler-Lagrange equations into a 374-byte symbolic formula cut size 744.77 times—and 13.44 million times versus an 8B LLM—while slashing 200-step energy drift 205 times down to 0.189 percent!
+
+3
+00:02:05.965 --> 00:02:24.326
+<v Elena>A 205-times drift reduction in 374 bytes is dramatic! Now check our physical metering discipline: how did Protocol FDM-6TIER-v1 measure all six dreaming tiers on NVIDIA Jetson AGX Thor DC shunts while keeping measured_j strictly separate from unmetered desktop runs?
+
+4
+00:02:24.556 --> 00:03:46.750
+<v Rohan>We sampled physical Texas Instruments INA238 whole-carrier VIN and INA3221 rail shunts at roughly 180 hertz on Jetson AGX Thor—withholding idle subtraction where GGUF loading shifted CPU idle power past our five-percent SATB Falsifier 6 threshold—and kept Apple M5 Max strictly unmetered! Across all six tiers, rollouts per physical VIN joule climb in strict monotone order: Tier 1, Qwen3-8B LLM, hits 0.008353. Tier 2, the C99 neural World Model, hits 7.5925. Tier 3, the 374-byte symbolic formula, hits 45.2476. Tier 4, zero-float Q32.32 fixed-point Compute, leaps to 640.1491 rollouts per joule—matching bit-for-bit at FNV-1a digest d8dd7d3813f887d4 across Linux GCC 13.3 and macOS Clang 21! Tier 5, the Searchable World, reaches 1,311.7932 dreamed worlds per joule. And Tier 6, the crystallized lookup table, hits 431,345.5815 horizons per VIN joule!
+
+5
+00:03:46.980 --> 00:04:04.913
+<v Elena>Hold on—why did Tier 4's fast Q32.32 compute still score zero out of thirty-two on obstacle-straddling arm tasks under plus-or-minus eighteen percent payload uncertainty, whereas Tier 5 Searchable World closed all thirty-two with zero collisions and then crystallized into Tier 6?
+
+6
+00:04:05.143 --> 00:05:14.384
+<v Rohan>Because running one unsearched PD law fast still drives straight into the obstacle cylinder! Tier 5—the Searchable World—pairs Q32.32 compute with an exact analytical Control Barrier Function, or CBF, and Simon-Kadane bounds to dream across sixty-four candidate nonlinear controller code ASTs and worst-case payload envelopes. The instant a branch breaches the CBF safety barrier, Tier 5 aborts it—pruning 307,200 of 409,600 branches at mean tick 38.93 of 80! That doubles dreaming efficiency to 1,311.79 worlds per VIN joule—172.77 times above the neural World Model—closing 32 of 32 obstacle tasks with zero collisions! Then Tier 6 tabulates the verified policy into a 65,536-cell order-one lookup table running at 0.982 nanoseconds and 28.98 nanojoules gross VIN measured_j per query—51.6 million times more horizons per joule than the LLM!
+
+7
+00:05:14.614 --> 00:05:34.090
+<v Elena>Now connect that directly to legacy software and hardware safety! After Kit nineteen showed 0.78 percent cold closure on unstructured GitHub PRs at C_struct equals zero, what happened in Kit twenty's paired brownfield experiment, and how do Cleanroom's RCEdit Studio and flowRS enforce human-latched safety?
+
+8
+00:05:34.320 --> 00:07:10.224
+<v Rohan>In Kit twenty at commit 652b5b6, across seventy live-oracle FAIL_TO_PASS pull requests in eight external repos—including testify, express, commander.js, cobra, werkzeug, click, ripgrep, and regex—with G2 to G5 disabled, cold C_struct equals zero solved 1 of 70, or 1.43 percent. Running a 143.5-millisecond, 0.266-joule Thor VIN measured_j upfront canonical hypergraph structuring pass—with zero peek at diffs or failing tests—lifted zero-LLM G0 and G1 to 8 of 70 overall, and 8 of 25, or 32.0 percent, on PRs up to fifteen lines: an 8.0-times paired gain at exact McNemar p equals 0.015625! Across 125 Zipf arrivals, the cascade crossed below pure Qwen3-8B generation at N-star equals 4 arrivals, cutting energy per closed task 5.52 times with zero tokens on recurring G0 hits! Inside Cleanroom, RCEdit Studio pairs that 855-language hypergraph with 309-microsecond Lux UI gates, while flowRS compiles agentic proposals into twenty-eight deterministic flowG primitives—bit-identical across browser and no_std Rust—satisfying EU 2023/1230 Machinery Regulation as a Proven Robot Mind with mandatory human SHA-256 sign-off before any hardware pin, ROS 2 arm, or SiLA 2 wet-lab instrument acts!
+
+9
+00:07:10.454 --> 00:07:44.617
+<v Elena>Now let us step into Segment two: the twenty-crate Universal Coding Basis version 1.5.0 milestone at commit 1531882! Growing from seventeen crates in v1.2.0 to twenty pure-Rust crates across ucb-standards v1.3.0, ucb-substrate v1.4.0, and ucb-silicon v1.5.0—start with ucb-standards v1.3.0: what is the measured Impedance Tax of YAML and JSON, and what does JCR-1 deterministic CBOR enforce?
+
+10
+00:07:44.847 --> 00:09:03.899
+<v Rohan>On Apple M5 Max L3 reported_j, reading a zero-copy Fixed Binary Struct wire record takes 280.4 nanojoules—our 1.00-times baseline. Standard UTF-8 JSON costs 7.89 times more; cl100k_base BPE over JSON costs 98.71 times; C libyaml costs 249.37 times; and Pure-Python YAML burns 575.8 microjoules—a 2,053.49-times Impedance Tax! Worse, floats and unordered JSON keys break signature determinism. So ucb-standards v1.3.0 enforces JCR-1 deterministic CBOR: length-first sorted keys, shortest integers, and hard refusal of IEEE-754 floats, booleans, nulls, and indefinite lengths across seven conformance vectors, alongside JCP v0.3 outside-the-model grants, JouleCode v0.2, JouleSpec v0.3, ARL v1.4 Fisher-Holm gates, Proof v0.1, Sandbox v0.1 C16 nine-channel isolation, and WebDSA v0.1 across 855 languages!
+
+11
+00:09:04.129 --> 00:09:21.644
+<v Elena>And right atop ucb-standards sits ucb-substrate v1.4.0, closing all twenty-four out of twenty-four Open Standards! How do JoulePlan, Pool, Mesh, Plant2, Task Satiation, and JouleTable govern all eleven coding hosts and team surfaces?
+
+12
+00:09:21.874 --> 00:10:24.299
+<v Rohan>Every single one of the twenty-four Open Standards now carries an executable Rust conformance witness! JoulePlan v0.1 verifies split-signed core and bounds DAG descriptors with InDoubt crash recovery. Pool v0.1 enforces multi-tenant microjoule-by-device reservations and refuses Estimator surplus claims. Mesh v0.1 routes to the cheapest sufficient fidelity tier with one-time Presentation nonces and StoppedAtCeiling halts, alongside Plant2 plant loops and SATB Task Satiation. And JouleTable v0.1 unifies the three-seam contract—gate outside the model, honest boundary meter, and JCR-1 receipt—across all eleven surfaces: seven JouleHook hosts—Claude Code, Cursor, Windsurf, Antigravity, OpenCode, Cline, and Zed/JetBrains/Neovim ACP, blocking shell-mutating cd, export, source, and heredoc rewrites—plus four JouleDesk surfaces: chat, forge, room, and editor!
+
+13
+00:10:24.529 --> 00:10:41.286
+<v Elena>Now take us down to the twentieth crate—ucb-silicon v1.5.0! How do fpos HardwareGraph, the nine Liquid Silicon targets, VAULT16 watch SRAM, and SKY130/UCIe 2.0 safety gates close the hardware floor?
+
+14
+00:10:41.516 --> 00:12:13.178
+<v Rohan>ucb-silicon v1.5.0 locks four silicon invariants together! First, fpos builds a zero-guess HardwareGraph with host UEFI and PCI parity and refuses illegal writes to read-only FICR registers at compile time. Second, Liquid Silicon verifies nine of nine zero-bit-drift targets across strictly separated energy regimes: Apple M3 Ultra Metal and AMD Zen 5 Radeon 8060S Vulkan in reported_j; NVIDIA Thor Blackwell INA238 and Qualcomm QCM6490 PMIC in measured_j; bare-metal seL4 Cortex-M55, cross-endian wasm32/s390x, 81,431-cell CMOS Verilog, and dual zero-DSP Artix-7 and iCE40 FPGAs in unmetered; plus the 80-step SkyWater 130nm GDSII photomask at 226.75 picojoules per vector in est_j! Third, VAULT16 packs 64 kilobytes of 14-bank watch SRAM at 100 percent utilization—4 KB nucleus, 4 KB stack, and 7,168 LUT6 slots with 0x3c apoptosis! Fourth, MathGround verifies SKY130 thin-oxide TDDB, UCIe 2.0 256-byte flit timeout safety, ISO 16750 VBUS clamping, reverse-polarity eFuse, and RaBitQ pruning with zero false negatives!
+
+15
+00:12:13.408 --> 00:12:29.823
+<v Elena>Now let us bring home Segment three: our ecosystem substrate upgrades! What shipped in JouleDB v0.37.0 across MCP tools, binary CAS formats, TPC-H analytics, and PostgreSQL 18 OLTP?
+
+16
+00:12:30.053 --> 00:13:20.522
+<v Rohan>JouleDB v0.37.0 expands to 120 MCP tools and widens its universal binary content-addressed storage from twenty-seven to forty-three formats—unifying columnar tables, tensors, AST hypernodes, CAD B-Reps, and JCR-1 receipts with zero text-parsing tax! On analytics, it delivers a 1.50-times TPC-H scale-factor-one geomean speedup with six query wins alongside 1.52-second TPC-H scale-factor-ten, and on transactions it completes an eight-of-eight PostgreSQL 18 OLTP sweep alongside 4,352-bit Kulisch exact ledgers, 48-cut Cinder zero-torn-commit partitioning, and our 1.771-microjoule M5 Max reported_j DNULLMM1 mmap anchor!
+
+17
+00:13:20.752 --> 00:13:32.591
+<v Elena>And how do Commons Scholar v89, MathGround v78.0.0, and Pattern-Lang Wave 9 complete the discovery loop, alongside our explicit falsifier scope boundaries?
+
+18
+00:13:32.821 --> 00:14:30.720
+<v Rohan>Commons Scholar v89—release v0.63.0—grows to seventy-four MCP tools across its 79,859-work Alexandria lakehouse and full-duplex Scholar Live HMI. MathGround v78.0.0 reaches 550 six-kernel Lean 4.36.0 proofs replayed across Lean paranoid, lean4lean, nanoda, con-leche, con-ron, and Lean default with zero opaque axioms! And Pattern-Lang Wave 9 compresses structural laws in PLZ22 down to 1.8377 bits per byte! At the same time, Falsifiers FDM-F3 and FDM-F4 state openly under Signed Provenance, Self-Checked that high-Reynolds turbulence and deformable perception require hybrid Tier-2 JEPA encoders feeding Tier-3 conservation formulas, while physical SiLA 2 wet-lab and multi-axis robot arm trials are our next live hardware step!
+
+19
+00:14:30.950 --> 00:15:29.120
+<v Elena>From proving why a world model is still not a formula—cutting 200-step drift 205 times in 374 bytes and climbing six Jetson Thor INA238 tiers up to 28.98-nanojoule, 0.982-nanosecond lookup tables—to Kit twenty's 8.0-times paired brownfield gain, Cleanroom flowRS, Universal Coding Basis v1.5.0 across twenty crates and twenty-four Open Standards, JouleDB v0.37.0, Commons Scholar v89, MathGround's 550 six-kernel proofs, and Pattern-Lang PLZ22! That brings OpenIE Research to forty TV studies, forty-four live HMI dossiers, two hundred films, sixty-seven zero-table Braille transcripts, and twenty-seven signed WAI1 Research Radio broadcasts. Inspect every artifact at research.openie.dev, and thank you for listening!

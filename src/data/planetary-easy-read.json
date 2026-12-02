@@ -8,7 +8,7 @@
   ],
   "arasaac_pictogram_embedded": false,
   "tv_studies_count": 40,
-  "radio_episodes_count": 26,
+  "radio_episodes_count": 27,
   "tv_studies": [
     {
       "id": "from-ephemeral-inference-to-compiled-agency",
@@ -4959,6 +4959,145 @@
     }
   ],
   "radio_episodes": [
+    {
+      "id": "ep27-formulaic-dreaming-ucb-v1-5-20-crates",
+      "number": 27,
+      "kind": "radio",
+      "title": "Episode 27: Why a World Model Is Still Not a Formula — Six-Tier Physical-AI Dreaming, Cleanroom flowRS, UCB v1.5.0 (20 Crates & 24/24 Open Standards) & JouleDB v0.37.0",
+      "easy_title": "Ep 27: Episode 27: Why a World Model Is Still Not a Formula — Six-Tier Physical-AI Dreaming, Cleanroom flowRS, UCB v1.5.0 (20 Crates & 24/24 Open Standards) & JouleDB v0.37.0",
+      "panel": [
+        "Elena",
+        "Rohan"
+      ],
+      "wcag_level": "WCAG 2.2 AA",
+      "iso_standard": "ISO 24495-1:2023",
+      "symbol_license": "CC-BY-SA-4.0",
+      "arasaac_embedded": false,
+      "concept_ids": [
+        "concept:measured-j",
+        "concept:codon-lookup-nucleus",
+        "concept:plateau",
+        "concept:source-sheet"
+      ],
+      "mulberry_symbols": [
+        {
+          "concept_id": "concept:measured-j",
+          "symbol_id": "mulberry:electric_plug",
+          "unicode": "🔌",
+          "core_word": "real",
+          "label": "measured_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:codon-lookup-nucleus",
+          "symbol_id": "mulberry:grid_cells",
+          "unicode": "🧬",
+          "core_word": "grid",
+          "label": "64-Codon Lookup Nucleus",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:plateau",
+          "symbol_id": "mulberry:finish_flag",
+          "unicode": "🏁",
+          "core_word": "done",
+          "label": "plateau",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "mulberry:checklist_sheet",
+          "unicode": "📑",
+          "core_word": "check",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        }
+      ],
+      "tawasol_symbols": [
+        {
+          "concept_id": "concept:measured-j",
+          "symbol_id": "tawasol:power_plug",
+          "unicode": "🔌",
+          "core_word": "wire",
+          "label": "measured_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:codon-lookup-nucleus",
+          "symbol_id": "tawasol:code_grid",
+          "unicode": "🧬",
+          "core_word": "small",
+          "label": "64-Codon Lookup Nucleus",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:plateau",
+          "symbol_id": "tawasol:finish_line",
+          "unicode": "🏁",
+          "core_word": "enough",
+          "label": "plateau",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "tawasol:verified_list",
+          "unicode": "📑",
+          "core_word": "source",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        }
+      ],
+      "one_idea_sentences": [
+        "Episode 27 is a three-voice research conversation with Elena, Rohan.",
+        "Topic in plain words: Elena and Rohan unpack why neural World Models drift 38.806% vs. 0.189% in a 374-byte formula (205x drift cut, 744.77x smaller), walk all six Jetson Thor TI INA238 dreaming tiers up to 28.98 nJ (0.982 ns) O(1) LUTs and Kit #20's 8.0x paired brownfield gain, tour Cleanroom flowRS + RCEdit Studio, and audit UCB v1.5.0 (20 crates, 24/24 Open Standards, 9/9 Liquid Silicon, VAULT16 7,168 LUT6s) & JouleDB v0.37.0.",
+        "Welcome back to OpenIE Research Radio!",
+        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
+        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
+      ],
+      "ranked_sound_cues": [
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 0,
+          "cue": "[broadcast tone: Episode 27 roundtable start — Elena, Rohan]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 4.83,
+          "cue": "[citation cue @ 0:04 — EPISODE 27 · WAVE 13: Why a World Model Is Still Not a Formula · UCB v1.5.0 (20 Crates) & JouleDB v0.37.0]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 54.081,
+          "cue": "[citation cue @ 0:54 — KEPLER VS. TYCHO · KIT #21: 374 B Symbolic Formula: 0.189% Drift vs. 38.806% Neural World Model (205× Lower)]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 148.056,
+          "cue": "[citation cue @ 2:28 — THOR TI INA238 · 6 TIERS: 0.008353 < 7.5925 < 45.25 < 640.15 < 1,311.79 < 431,345.58 Rollouts/VIN J]"
+        },
+        {
+          "priority": 3,
+          "rank_label": "Ambient",
+          "at_sec": 0,
+          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
+        }
+      ],
+      "source_sheet_slug": "from-ephemeral-inference-to-compiled-agency",
+      "source_sheet_url": "/sourcesheets/from-ephemeral-inference-to-compiled-agency/",
+      "braille_transcript_url": "/transcripts/ep27-formulaic-dreaming-ucb-v1-5-20-crates/"
+    },
     {
       "id": "ep26-post-layout-spice-h65-ucb-v1-2-mdl",
       "number": 26,

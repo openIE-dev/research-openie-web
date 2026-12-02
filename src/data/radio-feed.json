@@ -5,7 +5,7 @@
   "site_url": "https://research.openie.dev/radio/",
   "rss_url": "https://research.openie.dev/radio/rss.xml",
   "audio_spec": "44.1 kHz · 128 kbps Stereo AAC (-16 LUFS) · ElevenLabs eleven_v4 Studio Ensemble",
-  "generated_at_utc": "2026-12-02T09:00:00Z",
+  "generated_at_utc": "2026-12-02T15:30:00Z",
   "rotation_epoch_unix": 1763856000,
   "autonomous_cadence": "Every 6 hours (systemd --user openie-research-radio.timer + cron flock)",
   "ai_disclosure": "AI Persona Disclosure: All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists (Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices (with multicultural neural fallback) and grounded strictly in verified Open Interface Engineering artifacts, deterministic pilot receipts, and live open-access literature feeds.",
@@ -239,10 +239,413 @@
       ]
     }
   },
-  "episode_count": 26,
-  "total_duration_sec": 10906.6,
-  "total_duration_human": "181:47",
+  "episode_count": 27,
+  "total_duration_sec": 11837.6,
+  "total_duration_human": "197:18",
   "episodes": [
+    {
+      "id": "ep27-formulaic-dreaming-ucb-v1-5-20-crates",
+      "number": 27,
+      "title": "Episode 27: Why a World Model Is Still Not a Formula — Six-Tier Physical-AI Dreaming, Cleanroom flowRS, UCB v1.5.0 (20 Crates & 24/24 Open Standards) & JouleDB v0.37.0",
+      "subtitle": "Elena and Rohan unpack why neural World Models drift 38.806% vs. 0.189% in a 374-byte formula (205x drift cut, 744.77x smaller), walk all six Jetson Thor TI INA238 dreaming tiers up to 28.98 nJ (0.982 ns) O(1) LUTs and Kit #20's 8.0x paired brownfield gain, tour Cleanroom flowRS + RCEdit Studio, and audit UCB v1.5.0 (20 crates, 24/24 Open Standards, 9/9 Liquid Silicon, VAULT16 7,168 LUT6s) & JouleDB v0.37.0",
+      "summary": "Elena and Rohan conduct a two-host deep dive across Wave-13 breakthroughs spanning Formulaic Mastery & Code + Simulation Dreaming (/papers/formulaic-mastery-dreaming/, Kit #21 & Kit #20 @ 652b5b6), Universal Coding Basis v1.5.0 (/papers/universal-coding-basis/, @ 1531882), Liquid Silicon (/papers/liquid-silicon/), Software Automation Pipelines (/papers/software-automation-pipelines/), Data Systems (/papers/rce/), and Knowledge Claims (/papers/time-as-an-index/): (1) Kepler vs. Tycho in Physical AI & Software — why moving from an LLM to a neural World Model still traps physics inside an approximate floating-point weight table (38.806% mechanical energy drift over 200 conservative steps in a 278,544 B -O3 C99 MLP vs. 0.189% in a 374 B symbolic formula: 205.0x lower drift and 744.77x smaller size), strict six-tier physical DC shunt ordering on NVIDIA Jetson AGX Thor TI INA238 VIN measured_j (0.008353 < 7.5925 < 45.2476 < 640.1491 < 1,311.7932 < 431,345.5815 rollouts/VIN J), bit-exact Q32.32 fixed-point compute (d8dd7d3813f887d4 across Linux GCC 13.3 and macOS Clang 21), analytical Control Barrier Function (CBF) pruning in a Searchable World (32/32 obstacle scenarios with 0 collisions under +-18% payload uncertainty), 28.98 nJ (0.982 ns) O(1) LUT crystallization, Kit #20 paired brownfield structuring (1/70 -> 8/70 = 8.0x gain, McNemar p = 0.015625, and N* = 4 E1 crossing), and Cleanroom's RCEdit Studio + flowRS (EU 2023/1230 Proven Robot Mind with mandatory human SHA-256 latch before hardware acts); (2) Universal Coding Basis v1.5.0 across 20 pure-Rust crates (@ 1531882) — ucb-standards v1.3.0 (JCR-1 deterministic CBOR refusing floats/bools/nulls & the 2,053x Pure-Python YAML vs. 1.00x fixed binary Impedance Tax), ucb-substrate v1.4.0 (24/24 Open Standards closure across JoulePlan, Pool, Mesh, JouleTable across all 11 JouleHook + JouleDesk hosts/surfaces, Plant2, and Task Satiation), and ucb-silicon v1.5.0 (fpos zero-guess HardwareGraph, 9/9 zero-bit-drift Liquid Silicon targets, VAULT16 64 KB 14-bank watch SRAM with 7,168 LUT6 slots, and SKY130/UCIe 2.0/ISO-16750/RaBitQ 0-FN safety); and (3) Ecosystem Substrate Upgrades — JouleDB v0.37.0 (120 MCP tools, 43-format universal binary CAS, 1.50x TPC-H SF=1 geomean with 6 wins, 8/8 PostgreSQL 18 OLTP sweep), Commons Scholar v89 (v0.63.0, 74 MCP tools), MathGround v78.0.0 (550 6-kernel Lean 4.36.0 proofs), and Pattern-Lang Wave 9 (PLZ22 1.8377 bpb).",
+      "studies": [
+        "formulaic-mastery-dreaming",
+        "universal-coding-basis",
+        "liquid-silicon",
+        "software-automation-pipelines",
+        "residual-fabric-utilization",
+        "rce",
+        "time-as-an-index"
+      ],
+      "topic_tags": [
+        "world-model-still-not-a-formula",
+        "six-tier-thor-ina238-dreaming-lut",
+        "kit20-8x-paired-brownfield-mcnemar",
+        "cleanroom-flowrs-eu-2023-1230-sha256",
+        "ucb-v1-5-20-crates-24-open-standards",
+        "jcr1-cbor-2053x-yaml-impedance-tax",
+        "jouledb-v037-120-mcp-43-cas-pg18"
+      ],
+      "panel": [
+        "Elena",
+        "Rohan"
+      ],
+      "panel_profiles": [
+        {
+          "name": "Elena",
+          "group": "host",
+          "title": "Science Journalist · Hispanic/Spanish English",
+          "voice_id": "uR6zbwkKmeecuupKV18k",
+          "fallback_voice": "en-US-AvaMultilingualNeural",
+          "color": "#00D4AA",
+          "pan": [
+            0.98,
+            0.98
+          ]
+        },
+        {
+          "name": "Rohan",
+          "group": "specialist",
+          "title": "Hardware & Compiler Specialist · South Asian English",
+          "voice_id": "QtQiNi8LdZTzSJzhCvXT",
+          "fallback_voice": "en-IN-PrabhatNeural",
+          "color": "#818CF8",
+          "pan": [
+            0.9,
+            1.04
+          ]
+        }
+      ],
+      "tts_engines": [
+        "macos-neural:Ava-Premium",
+        "macos-neural:Rishi-en-IN"
+      ],
+      "published_utc": "2026-12-02T15:30:00Z",
+      "duration_sec": 931,
+      "duration_human": "15:31",
+      "byte_length": 14792557,
+      "opus_url": "/media/radio/opus/ep27-formulaic-dreaming-ucb-v1-5-20-crates.opus",
+      "opus_byte_length": 2918006,
+      "audio_url": "/media/radio/en/ep27-formulaic-dreaming-ucb-v1-5-20-crates.m4a",
+      "captions_url": "/media/radio/vtt/ep27-formulaic-dreaming-ucb-v1-5-20-crates.vtt",
+      "transcript_url": "/transcripts/ep27-formulaic-dreaming-ucb-v1-5-20-crates/",
+      "turn_count": 19,
+      "card_count": 11,
+      "ai_disclosure": "AI Persona Disclosure: All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists (Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices (with multicultural neural fallback) and grounded strictly in verified Open Interface Engineering artifacts, deterministic pilot receipts, and live open-access literature feeds.",
+      "commons_citation_url": "https://scholar.askdavidc.ai/?q=ep27-formulaic-dreaming-ucb-v1-5-20-crates",
+      "turns": [
+        {
+          "turn_index": 0,
+          "speaker": "Elena",
+          "role": "Science Journalist · Hispanic/Spanish English",
+          "group": "host",
+          "color": "#00D4AA",
+          "start_sec": 1.83,
+          "end_sec": 50.351,
+          "text": "Welcome back to OpenIE Research Radio! I am Elena, joined one-on-one at the studio desk by Rohan, our hardware and compiler specialist, for Episode twenty-seven. Across robotics, wet-labs, and software automation, the industry mantra right now is moving from language models to neural World Models so machines can dream before they act. Yet Study thirty-three at commit 652b5b6 proves a sharp physical result: a neural world model is still not a formula! Alongside that, we are unpacking Universal Coding Basis v1.5.0 across twenty crates at commit 1531882, Cleanroom flowRS, and JouleDB v0.37.0. Rohan, why does a neural world model still leave intelligence trapped in Tycho Brahe's observation table?"
+        },
+        {
+          "turn_index": 1,
+          "speaker": "Rohan",
+          "role": "Hardware & Compiler Specialist · South Asian English",
+          "group": "specialist",
+          "color": "#818CF8",
+          "start_sec": 50.581,
+          "end_sec": 125.735,
+          "text": "Because swapping text tokens for video pixels or latent vectors still stores physics inside blurry floating-point weight matrices, Elena! Tycho Brahe filled giant tables with sky measurements, whereas Johannes Kepler compressed those observations into one exact orbital formula. Whether you use pixel diffusion like Cosmos or Genie, or latent predictors like DreamerV3 or V-JEPA 2, transitions remain interpolated weights without exact conservation structure. In Kit twenty-one at commit 652b5b6, even compiled to native minus-O3 C99 with zero Python overhead, a 278,544-byte neural MLP world model had a low 0.01034 one-step error, yet over 200 conservative steps its mechanical energy drifted 38.806 percent—missing the robot arm tip by 0.507 meters! Compressing those exact Euler-Lagrange equations into a 374-byte symbolic formula cut size 744.77 times—and 13.44 million times versus an 8B LLM—while slashing 200-step energy drift 205 times down to 0.189 percent!"
+        },
+        {
+          "turn_index": 2,
+          "speaker": "Elena",
+          "role": "Science Journalist · Hispanic/Spanish English",
+          "group": "host",
+          "color": "#00D4AA",
+          "start_sec": 125.965,
+          "end_sec": 144.326,
+          "text": "A 205-times drift reduction in 374 bytes is dramatic! Now check our physical metering discipline: how did Protocol FDM-6TIER-v1 measure all six dreaming tiers on NVIDIA Jetson AGX Thor DC shunts while keeping measured_j strictly separate from unmetered desktop runs?"
+        },
+        {
+          "turn_index": 3,
+          "speaker": "Rohan",
+          "role": "Hardware & Compiler Specialist · South Asian English",
+          "group": "specialist",
+          "color": "#818CF8",
+          "start_sec": 144.556,
+          "end_sec": 226.75,
+          "text": "We sampled physical Texas Instruments INA238 whole-carrier VIN and INA3221 rail shunts at roughly 180 hertz on Jetson AGX Thor—withholding idle subtraction where GGUF loading shifted CPU idle power past our five-percent SATB Falsifier 6 threshold—and kept Apple M5 Max strictly unmetered! Across all six tiers, rollouts per physical VIN joule climb in strict monotone order: Tier 1, Qwen3-8B LLM, hits 0.008353. Tier 2, the C99 neural World Model, hits 7.5925. Tier 3, the 374-byte symbolic formula, hits 45.2476. Tier 4, zero-float Q32.32 fixed-point Compute, leaps to 640.1491 rollouts per joule—matching bit-for-bit at FNV-1a digest d8dd7d3813f887d4 across Linux GCC 13.3 and macOS Clang 21! Tier 5, the Searchable World, reaches 1,311.7932 dreamed worlds per joule. And Tier 6, the crystallized lookup table, hits 431,345.5815 horizons per VIN joule!"
+        },
+        {
+          "turn_index": 4,
+          "speaker": "Elena",
+          "role": "Science Journalist · Hispanic/Spanish English",
+          "group": "host",
+          "color": "#00D4AA",
+          "start_sec": 226.98,
+          "end_sec": 244.913,
+          "text": "Hold on—why did Tier 4's fast Q32.32 compute still score zero out of thirty-two on obstacle-straddling arm tasks under plus-or-minus eighteen percent payload uncertainty, whereas Tier 5 Searchable World closed all thirty-two with zero collisions and then crystallized into Tier 6?"
+        },
+        {
+          "turn_index": 5,
+          "speaker": "Rohan",
+          "role": "Hardware & Compiler Specialist · South Asian English",
+          "group": "specialist",
+          "color": "#818CF8",
+          "start_sec": 245.143,
+          "end_sec": 314.384,
+          "text": "Because running one unsearched PD law fast still drives straight into the obstacle cylinder! Tier 5—the Searchable World—pairs Q32.32 compute with an exact analytical Control Barrier Function, or CBF, and Simon-Kadane bounds to dream across sixty-four candidate nonlinear controller code ASTs and worst-case payload envelopes. The instant a branch breaches the CBF safety barrier, Tier 5 aborts it—pruning 307,200 of 409,600 branches at mean tick 38.93 of 80! That doubles dreaming efficiency to 1,311.79 worlds per VIN joule—172.77 times above the neural World Model—closing 32 of 32 obstacle tasks with zero collisions! Then Tier 6 tabulates the verified policy into a 65,536-cell order-one lookup table running at 0.982 nanoseconds and 28.98 nanojoules gross VIN measured_j per query—51.6 million times more horizons per joule than the LLM!"
+        },
+        {
+          "turn_index": 6,
+          "speaker": "Elena",
+          "role": "Science Journalist · Hispanic/Spanish English",
+          "group": "host",
+          "color": "#00D4AA",
+          "start_sec": 314.614,
+          "end_sec": 334.09,
+          "text": "Now connect that directly to legacy software and hardware safety! After Kit nineteen showed 0.78 percent cold closure on unstructured GitHub PRs at C_struct equals zero, what happened in Kit twenty's paired brownfield experiment, and how do Cleanroom's RCEdit Studio and flowRS enforce human-latched safety?"
+        },
+        {
+          "turn_index": 7,
+          "speaker": "Rohan",
+          "role": "Hardware & Compiler Specialist · South Asian English",
+          "group": "specialist",
+          "color": "#818CF8",
+          "start_sec": 334.32,
+          "end_sec": 430.224,
+          "text": "In Kit twenty at commit 652b5b6, across seventy live-oracle FAIL_TO_PASS pull requests in eight external repos—including testify, express, commander.js, cobra, werkzeug, click, ripgrep, and regex—with G2 to G5 disabled, cold C_struct equals zero solved 1 of 70, or 1.43 percent. Running a 143.5-millisecond, 0.266-joule Thor VIN measured_j upfront canonical hypergraph structuring pass—with zero peek at diffs or failing tests—lifted zero-LLM G0 and G1 to 8 of 70 overall, and 8 of 25, or 32.0 percent, on PRs up to fifteen lines: an 8.0-times paired gain at exact McNemar p equals 0.015625! Across 125 Zipf arrivals, the cascade crossed below pure Qwen3-8B generation at N-star equals 4 arrivals, cutting energy per closed task 5.52 times with zero tokens on recurring G0 hits! Inside Cleanroom, RCEdit Studio pairs that 855-language hypergraph with 309-microsecond Lux UI gates, while flowRS compiles agentic proposals into twenty-eight deterministic flowG primitives—bit-identical across browser and no_std Rust—satisfying EU 2023/1230 Machinery Regulation as a Proven Robot Mind with mandatory human SHA-256 sign-off before any hardware pin, ROS 2 arm, or SiLA 2 wet-lab instrument acts!"
+        },
+        {
+          "turn_index": 8,
+          "speaker": "Elena",
+          "role": "Science Journalist · Hispanic/Spanish English",
+          "group": "host",
+          "color": "#00D4AA",
+          "start_sec": 430.454,
+          "end_sec": 464.617,
+          "text": "Now let us step into Segment two: the twenty-crate Universal Coding Basis version 1.5.0 milestone at commit 1531882! Growing from seventeen crates in v1.2.0 to twenty pure-Rust crates across ucb-standards v1.3.0, ucb-substrate v1.4.0, and ucb-silicon v1.5.0—start with ucb-standards v1.3.0: what is the measured Impedance Tax of YAML and JSON, and what does JCR-1 deterministic CBOR enforce?"
+        },
+        {
+          "turn_index": 9,
+          "speaker": "Rohan",
+          "role": "Hardware & Compiler Specialist · South Asian English",
+          "group": "specialist",
+          "color": "#818CF8",
+          "start_sec": 464.847,
+          "end_sec": 543.899,
+          "text": "On Apple M5 Max L3 reported_j, reading a zero-copy Fixed Binary Struct wire record takes 280.4 nanojoules—our 1.00-times baseline. Standard UTF-8 JSON costs 7.89 times more; cl100k_base BPE over JSON costs 98.71 times; C libyaml costs 249.37 times; and Pure-Python YAML burns 575.8 microjoules—a 2,053.49-times Impedance Tax! Worse, floats and unordered JSON keys break signature determinism. So ucb-standards v1.3.0 enforces JCR-1 deterministic CBOR: length-first sorted keys, shortest integers, and hard refusal of IEEE-754 floats, booleans, nulls, and indefinite lengths across seven conformance vectors, alongside JCP v0.3 outside-the-model grants, JouleCode v0.2, JouleSpec v0.3, ARL v1.4 Fisher-Holm gates, Proof v0.1, Sandbox v0.1 C16 nine-channel isolation, and WebDSA v0.1 across 855 languages!"
+        },
+        {
+          "turn_index": 10,
+          "speaker": "Elena",
+          "role": "Science Journalist · Hispanic/Spanish English",
+          "group": "host",
+          "color": "#00D4AA",
+          "start_sec": 544.129,
+          "end_sec": 561.644,
+          "text": "And right atop ucb-standards sits ucb-substrate v1.4.0, closing all twenty-four out of twenty-four Open Standards! How do JoulePlan, Pool, Mesh, Plant2, Task Satiation, and JouleTable govern all eleven coding hosts and team surfaces?"
+        },
+        {
+          "turn_index": 11,
+          "speaker": "Rohan",
+          "role": "Hardware & Compiler Specialist · South Asian English",
+          "group": "specialist",
+          "color": "#818CF8",
+          "start_sec": 561.874,
+          "end_sec": 624.299,
+          "text": "Every single one of the twenty-four Open Standards now carries an executable Rust conformance witness! JoulePlan v0.1 verifies split-signed core and bounds DAG descriptors with InDoubt crash recovery. Pool v0.1 enforces multi-tenant microjoule-by-device reservations and refuses Estimator surplus claims. Mesh v0.1 routes to the cheapest sufficient fidelity tier with one-time Presentation nonces and StoppedAtCeiling halts, alongside Plant2 plant loops and SATB Task Satiation. And JouleTable v0.1 unifies the three-seam contract—gate outside the model, honest boundary meter, and JCR-1 receipt—across all eleven surfaces: seven JouleHook hosts—Claude Code, Cursor, Windsurf, Antigravity, OpenCode, Cline, and Zed/JetBrains/Neovim ACP, blocking shell-mutating cd, export, source, and heredoc rewrites—plus four JouleDesk surfaces: chat, forge, room, and editor!"
+        },
+        {
+          "turn_index": 12,
+          "speaker": "Elena",
+          "role": "Science Journalist · Hispanic/Spanish English",
+          "group": "host",
+          "color": "#00D4AA",
+          "start_sec": 624.529,
+          "end_sec": 641.286,
+          "text": "Now take us down to the twentieth crate—ucb-silicon v1.5.0! How do fpos HardwareGraph, the nine Liquid Silicon targets, VAULT16 watch SRAM, and SKY130/UCIe 2.0 safety gates close the hardware floor?"
+        },
+        {
+          "turn_index": 13,
+          "speaker": "Rohan",
+          "role": "Hardware & Compiler Specialist · South Asian English",
+          "group": "specialist",
+          "color": "#818CF8",
+          "start_sec": 641.516,
+          "end_sec": 733.178,
+          "text": "ucb-silicon v1.5.0 locks four silicon invariants together! First, fpos builds a zero-guess HardwareGraph with host UEFI and PCI parity and refuses illegal writes to read-only FICR registers at compile time. Second, Liquid Silicon verifies nine of nine zero-bit-drift targets across strictly separated energy regimes: Apple M3 Ultra Metal and AMD Zen 5 Radeon 8060S Vulkan in reported_j; NVIDIA Thor Blackwell INA238 and Qualcomm QCM6490 PMIC in measured_j; bare-metal seL4 Cortex-M55, cross-endian wasm32/s390x, 81,431-cell CMOS Verilog, and dual zero-DSP Artix-7 and iCE40 FPGAs in unmetered; plus the 80-step SkyWater 130nm GDSII photomask at 226.75 picojoules per vector in est_j! Third, VAULT16 packs 64 kilobytes of 14-bank watch SRAM at 100 percent utilization—4 KB nucleus, 4 KB stack, and 7,168 LUT6 slots with 0x3c apoptosis! Fourth, MathGround verifies SKY130 thin-oxide TDDB, UCIe 2.0 256-byte flit timeout safety, ISO 16750 VBUS clamping, reverse-polarity eFuse, and RaBitQ pruning with zero false negatives!"
+        },
+        {
+          "turn_index": 14,
+          "speaker": "Elena",
+          "role": "Science Journalist · Hispanic/Spanish English",
+          "group": "host",
+          "color": "#00D4AA",
+          "start_sec": 733.408,
+          "end_sec": 749.823,
+          "text": "Now let us bring home Segment three: our ecosystem substrate upgrades! What shipped in JouleDB v0.37.0 across MCP tools, binary CAS formats, TPC-H analytics, and PostgreSQL 18 OLTP?"
+        },
+        {
+          "turn_index": 15,
+          "speaker": "Rohan",
+          "role": "Hardware & Compiler Specialist · South Asian English",
+          "group": "specialist",
+          "color": "#818CF8",
+          "start_sec": 750.053,
+          "end_sec": 800.522,
+          "text": "JouleDB v0.37.0 expands to 120 MCP tools and widens its universal binary content-addressed storage from twenty-seven to forty-three formats—unifying columnar tables, tensors, AST hypernodes, CAD B-Reps, and JCR-1 receipts with zero text-parsing tax! On analytics, it delivers a 1.50-times TPC-H scale-factor-one geomean speedup with six query wins alongside 1.52-second TPC-H scale-factor-ten, and on transactions it completes an eight-of-eight PostgreSQL 18 OLTP sweep alongside 4,352-bit Kulisch exact ledgers, 48-cut Cinder zero-torn-commit partitioning, and our 1.771-microjoule M5 Max reported_j DNULLMM1 mmap anchor!"
+        },
+        {
+          "turn_index": 16,
+          "speaker": "Elena",
+          "role": "Science Journalist · Hispanic/Spanish English",
+          "group": "host",
+          "color": "#00D4AA",
+          "start_sec": 800.752,
+          "end_sec": 812.591,
+          "text": "And how do Commons Scholar v89, MathGround v78.0.0, and Pattern-Lang Wave 9 complete the discovery loop, alongside our explicit falsifier scope boundaries?"
+        },
+        {
+          "turn_index": 17,
+          "speaker": "Rohan",
+          "role": "Hardware & Compiler Specialist · South Asian English",
+          "group": "specialist",
+          "color": "#818CF8",
+          "start_sec": 812.821,
+          "end_sec": 870.72,
+          "text": "Commons Scholar v89—release v0.63.0—grows to seventy-four MCP tools across its 79,859-work Alexandria lakehouse and full-duplex Scholar Live HMI. MathGround v78.0.0 reaches 550 six-kernel Lean 4.36.0 proofs replayed across Lean paranoid, lean4lean, nanoda, con-leche, con-ron, and Lean default with zero opaque axioms! And Pattern-Lang Wave 9 compresses structural laws in PLZ22 down to 1.8377 bits per byte! At the same time, Falsifiers FDM-F3 and FDM-F4 state openly under Signed Provenance, Self-Checked that high-Reynolds turbulence and deformable perception require hybrid Tier-2 JEPA encoders feeding Tier-3 conservation formulas, while physical SiLA 2 wet-lab and multi-axis robot arm trials are our next live hardware step!"
+        },
+        {
+          "turn_index": 18,
+          "speaker": "Elena",
+          "role": "Science Journalist · Hispanic/Spanish English",
+          "group": "host",
+          "color": "#00D4AA",
+          "start_sec": 870.95,
+          "end_sec": 929.12,
+          "text": "From proving why a world model is still not a formula—cutting 200-step drift 205 times in 374 bytes and climbing six Jetson Thor INA238 tiers up to 28.98-nanojoule, 0.982-nanosecond lookup tables—to Kit twenty's 8.0-times paired brownfield gain, Cleanroom flowRS, Universal Coding Basis v1.5.0 across twenty crates and twenty-four Open Standards, JouleDB v0.37.0, Commons Scholar v89, MathGround's 550 six-kernel proofs, and Pattern-Lang PLZ22! That brings OpenIE Research to forty TV studies, forty-four live HMI dossiers, two hundred films, sixty-seven zero-table Braille transcripts, and twenty-seven signed WAI1 Research Radio broadcasts. Inspect every artifact at research.openie.dev, and thank you for listening!"
+        }
+      ],
+      "cards": [
+        {
+          "id": "ep27-formulaic-dreaming-ucb-v1-5-20-crates-card-00-0",
+          "at_sec": 4.83,
+          "end_sec": 50.351,
+          "turn_index": 0,
+          "speaker": "Elena",
+          "kind": "study",
+          "badge": "EPISODE 27 · WAVE 13",
+          "title": "Why a World Model Is Still Not a Formula · UCB v1.5.0 (20 Crates) & JouleDB v0.37.0",
+          "detail": "Six-tier physical-AI dreaming on Jetson Thor INA238 shunts, Cleanroom flowRS, 24/24 Open Standards, and 43-format CAS.",
+          "href": "/papers/formulaic-mastery-dreaming/"
+        },
+        {
+          "id": "ep27-formulaic-dreaming-ucb-v1-5-20-crates-card-01-0",
+          "at_sec": 54.081,
+          "end_sec": 125.735,
+          "turn_index": 1,
+          "speaker": "Rohan",
+          "kind": "falsifier",
+          "badge": "KEPLER VS. TYCHO · KIT #21",
+          "title": "374 B Symbolic Formula: 0.189% Drift vs. 38.806% Neural World Model (205× Lower)",
+          "detail": "744.77× smaller than compiled C99 MLP (278,544 B) and 1.344×10^7× smaller than 5.03 GB 8B quantized LLM (@ 652b5b6).",
+          "href": "/papers/formulaic-mastery-dreaming/"
+        },
+        {
+          "id": "ep27-formulaic-dreaming-ucb-v1-5-20-crates-card-03-0",
+          "at_sec": 148.056,
+          "end_sec": 226.75,
+          "turn_index": 3,
+          "speaker": "Rohan",
+          "kind": "receipt",
+          "badge": "THOR TI INA238 · 6 TIERS",
+          "title": "0.008353 < 7.5925 < 45.25 < 640.15 < 1,311.79 < 431,345.58 Rollouts/VIN J",
+          "detail": "Strict six-tier measured_j ascent on Jetson AGX Thor; Q32.32 Tier 4 bit-exact (d8dd7d3813f887d4) across GCC 13.3 & Clang 21.",
+          "href": "/replication/#formulaic-dreaming-mastery"
+        },
+        {
+          "id": "ep27-formulaic-dreaming-ucb-v1-5-20-crates-card-05-0",
+          "at_sec": 248.643,
+          "end_sec": 314.384,
+          "turn_index": 5,
+          "speaker": "Rohan",
+          "kind": "receipt",
+          "badge": "32/32 SAFE · 28.98 nJ LUT",
+          "title": "CBF Early-Abort Searchable World (0 Collisions) -> 0.982 ns O(1) LUT",
+          "detail": "Prunes 307,200/409,600 unsafe branches at tick 38.93/80; Tier 6 LUT hits 28.98 nJ gross VIN measured_j (5.16×10^7× vs. LLM).",
+          "href": "/tutorials/?lab=lab-19-formulaic-dreaming-lut"
+        },
+        {
+          "id": "ep27-formulaic-dreaming-ucb-v1-5-20-crates-card-07-0",
+          "at_sec": 337.82,
+          "end_sec": 430.224,
+          "turn_index": 7,
+          "speaker": "Rohan",
+          "kind": "receipt",
+          "badge": "KIT #20 · 8.0× GAIN · FLOWRS",
+          "title": "McNemar p = 0.015625 (0.266 J C_struct) · N* = 4 Crossing · EU 2023/1230 flowRS",
+          "detail": "32.0% zero-LLM closure on <=15 LOC external PRs after 0.266 J structuring; flowRS enforces human SHA-256 latch before actuation.",
+          "href": "/replication/#post-structuring-and-e1-crossing"
+        },
+        {
+          "id": "ep27-formulaic-dreaming-ucb-v1-5-20-crates-card-09-0",
+          "at_sec": 468.347,
+          "end_sec": 543.899,
+          "turn_index": 9,
+          "speaker": "Rohan",
+          "kind": "receipt",
+          "badge": "UCB-STANDARDS v1.3 · 2,053× TAX",
+          "title": "JCR-1 Deterministic CBOR vs. 2,053.49× Pure-Python YAML Impedance Tax",
+          "detail": "280.4 nJ fixed binary (1.00×) vs. 7.89× JSON vs. 2,053.49× Python YAML (M5 Max reported_j); JCR-1 refuses floats/bools/nulls.",
+          "href": "/data/open-standards-v1-3-conformance.json"
+        },
+        {
+          "id": "ep27-formulaic-dreaming-ucb-v1-5-20-crates-card-11-0",
+          "at_sec": 565.374,
+          "end_sec": 624.299,
+          "turn_index": 11,
+          "speaker": "Rohan",
+          "kind": "receipt",
+          "badge": "UCB-SUBSTRATE v1.4 · 24/24 STANDARDS",
+          "title": "24/24 Open Standards Conformant · 11-Surface JouleTable 3-Seam Closure",
+          "detail": "JoulePlan, Pool, Mesh, Plant2, SATB & JouleTable across 7 JouleHook IDEs + 4 JouleDesk surfaces (substrate-v1-4-conformance.json).",
+          "href": "/data/substrate-v1-4-conformance.json"
+        },
+        {
+          "id": "ep27-formulaic-dreaming-ucb-v1-5-20-crates-card-13-0",
+          "at_sec": 645.016,
+          "end_sec": 733.178,
+          "turn_index": 13,
+          "speaker": "Rohan",
+          "kind": "receipt",
+          "badge": "UCB-SILICON v1.5 · 20 CRATES",
+          "title": "fpos HardwareGraph · 9/9 Zero-Bit Liquid Silicon · VAULT16 7,168 LUT6s",
+          "detail": "64 KB 14-bank watch SRAM (7,168 LUT6s, 0x3c apoptosis) + SKY130 TDDB, UCIe 2.0 256B flit, ISO 16750 & RaBitQ 0-FN safety.",
+          "href": "/data/silicon-v1-5-conformance.json"
+        },
+        {
+          "id": "ep27-formulaic-dreaming-ucb-v1-5-20-crates-card-15-0",
+          "at_sec": 753.053,
+          "end_sec": 800.522,
+          "turn_index": 15,
+          "speaker": "Rohan",
+          "kind": "receipt",
+          "badge": "JOULEDB v0.37.0 · 120 MCP · 43 CAS",
+          "title": "1.50× TPC-H SF=1 Geomean (6 Wins) · 8/8 PG18 OLTP Sweep · 43-Format CAS",
+          "detail": "120 MCP tools, 43-format universal binary CAS, 1.52 s TPC-H SF=10, 4,352-bit Kulisch ledgers & 48-cut Cinder 0-torn-commit.",
+          "href": "/papers/rce/"
+        },
+        {
+          "id": "ep27-formulaic-dreaming-ucb-v1-5-20-crates-card-17-0",
+          "at_sec": 815.821,
+          "end_sec": 870.72,
+          "turn_index": 17,
+          "speaker": "Rohan",
+          "kind": "falsifier",
+          "badge": "SCHOLAR v89 · MATHGROUND v78 · PLZ22",
+          "title": "Scholar v89 (74 MCP) · 550 6-Kernel Lean Proofs · PLZ22 1.8377 bpb & FDM-F4 Scope",
+          "detail": "Commons Scholar v0.63.0 (74 MCP tools), MathGround v78.0.0 (550 proofs), Pattern-Lang Wave 9 (1.8377 bpb), and honest turbulence/HIL boundaries.",
+          "href": "/papers/time-as-an-index/"
+        },
+        {
+          "id": "ep27-formulaic-dreaming-ucb-v1-5-20-crates-card-18-0",
+          "at_sec": 873.95,
+          "end_sec": 929.12,
+          "turn_index": 18,
+          "speaker": "Elena",
+          "kind": "study",
+          "badge": "27 WAI1 · 67 BRAILLE · 44 HMI DOSSIERS",
+          "title": "Explore Study #33, UCB v1.5.0 (20 Crates), Lab #19 & 27 Signed WAI1 Broadcasts",
+          "detail": "Open /papers/formulaic-mastery-dreaming/, /constellation/, /tutorials/, /sourcesheets/, and /transcripts/ on research.openie.dev.",
+          "href": "/papers/formulaic-mastery-dreaming/"
+        }
+      ],
+      "canonical_id": "art:radio:ep27-formulaic-dreaming-ucb-v1-5-20-crates:77f66ae61cbfa58a",
+      "wai_envelope_url": "/media/radio/wai/ep27-formulaic-dreaming-ucb-v1-5-20-crates.wai",
+      "wai_content_blake3": "aae67f9984aa8aa4cd3bf513ada19d6adf225bda8ad6873bbfd1c99a115eb87f",
+      "wai_sha256": "1f4431fa397539d88f1ddb5efad2127a39feebaffb6eaeab2d97490f7815d2cd",
+      "wai_byte_length": 10541
+    },
     {
       "id": "ep26-post-layout-spice-h65-ucb-v1-2-mdl",
       "number": 26,
@@ -330,7 +733,7 @@
         "macos-neural:Shelley-en-GB"
       ],
       "published_utc": "2026-12-02T09:00:00Z",
-      "duration_sec": 1034.0,
+      "duration_sec": 1034,
       "duration_human": "17:14",
       "byte_length": 16486129,
       "opus_url": "/media/radio/opus/ep26-post-layout-spice-h65-ucb-v1-2-mdl.opus",
@@ -10202,6 +10605,6 @@
     }
   ],
   "wai_receipts_url": "/media/radio/wai/receipts.json",
-  "wai_merkle_root_blake3": "0f3ca7d1b0984a0d66427677d8ed71c49f977f7e055dcac661a088960dbb3788",
+  "wai_merkle_root_blake3": "7a7f42453661ee73724e0fc1f6230631af0e1cb758613a72aad5e62f9d0b072d",
   "wai_signer_pubkey_ed25519": "3289bd26e96cfaeaa3a376a729a0afe21a1b34fe92c997523a72e0b557ee3405"
 }
