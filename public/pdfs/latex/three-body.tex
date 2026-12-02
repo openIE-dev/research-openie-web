@@ -115,7 +115,7 @@
 
 \title{The Pursuit of AGI Resolves the Three-Body Problem in Computing}
 \author{David Charlot, Open Interface Engineering}
-\date{Version 1.1, 11 October 2026. HTML:
+\date{Version 1.2, 2 December 2026. HTML:
 https://research.openie.dev/papers/three-body/}
 
 \begin{document}
@@ -125,9 +125,9 @@ https://research.openie.dev/papers/three-body/}
 \setcounter{tocdepth}{2}
 \tableofcontents
 }
-\emph{Version 1.0, 11 October 2026. LaTeX PDF:
+\emph{Version 1.2, 2 December 2026. LaTeX PDF:
 \href{https://research.openie.dev/pdfs/latex/three-body.pdf}{/pdfs/latex/three-body.pdf}
-(\href{https://research.openie.dev/pdfs/latex/three-body.tex}{source})..}
+(\href{https://research.openie.dev/pdfs/latex/three-body.tex}{source}).}
 
 \subsection{Abstract}\label{abstract}
 
@@ -309,73 +309,90 @@ interfaces}\label{the-three-bodies-of-computing-and-their-interfaces}
 
 \emph{Figure 1. The three bodies and their three interfaces. Diagram.
 The bodies are drawn solid because each is coherent alone. The dashed
-bands are the unexamined assumptions where failures originate. A
+bands are the unexamined assumptions where failures originate---one
+canonical failure mode per edge: Envelope and Dimensional Drift
+(Theorist $\rightarrow$ Maker), Contract Drift and Envelope Reuse (Maker
+$\rightarrow$ User), and the Market-Selection and Hardware-Lottery Gap
+(User $\rightarrow$ Theorist). A
 \href{https://research.openie.dev/figures/three-body/three-bodies.png}{PNG
 copy} is provided.}
 
-\subsubsection{3.1 Theorist to maker}\label{theorist-to-maker}
+\subsubsection{3.1 Theorist to maker --- \emph{Envelope and Dimensional Drift}}\label{theorist-to-maker}
 
-A theorist's statement assumes a domain: units, ranges, an operating
-envelope, an idealized machine. A maker's implementation assumes the
-statement is complete. When neither writes the envelope down, the
-implementation is correct for a world that is not the one it will run
-in.
+The canonical failure mode on the \textbf{Theorist $\rightarrow$ Maker}
+edge is \textbf{Envelope and Dimensional Drift}. A theorist's statement
+assumes a domain: physical units, numeric ranges, an operating envelope,
+an idealized machine. A maker's implementation assumes the statement is
+complete. When neither writes the envelope down as a machine-evaluated
+predicate, the implementation is correct for a world that is not the one
+it will run in.
 
 The loss of Mars Climate Orbiter in 1999 is the textbook case. The
 Mishap Investigation Board found that ground software supplied thruster
-impulse data in English units (pound-force seconds) where the navigation
-software expected metric units (newton seconds), and that the error
-accumulated over the cruise until the spacecraft entered the atmosphere
-far below its planned altitude {[}12{]}. Each body did its own work. The
-unit was an interface assumption nobody checked.
+impulse data in English units (pound-force seconds, \texttt{lbf$\cdot$s})
+where the navigation software expected metric units (newton seconds,
+\texttt{N$\cdot$s}), and that the error accumulated over the cruise
+until the spacecraft entered the atmosphere far below its planned
+altitude {[}12{]}. Each body did its own work. The unit and its scale
+factor were an interface assumption nobody checked.
 
-\subsubsection{3.2 Maker to user}\label{maker-to-user}
+\subsubsection{3.2 Maker to user --- \emph{Contract Drift and Envelope Reuse}}\label{maker-to-user}
 
-A maker publishes an interface and a user depends on it. The
-documentation states some of the contract. The rest is whatever the
-implementation happens to do. Hyrum's observation states the
-consequence: with enough users of an API, every observable behavior of
-the system will be depended on by somebody, whatever the contract
-promises {[}13{]}. Spolsky's essay on leaky abstractions makes the
-complementary point: every nontrivial abstraction exposes, to some
-degree, what it was built to hide {[}14{]}.
+The canonical failure mode on the \textbf{Maker $\rightarrow$ User} edge
+is \textbf{Contract Drift and Envelope Reuse}. A maker publishes an
+interface and a user depends on it. The documentation states some of the
+contract. The rest is whatever the implementation happens to do. Hyrum's
+observation states the consequence: with enough users of an application
+programming interface (API), every observable behavior of the system
+will be depended on by somebody, whatever the contract promises
+{[}13{]}. Spolsky's essay on leaky abstractions makes the complementary
+point: every nontrivial abstraction exposes, to some degree, what it was
+built to hide {[}14{]}.
 
 The first flight of Ariane 5 in 1996 shows how a maker's assumption
-crosses to a new user. The inquiry board found that the inertial
-reference software reused from Ariane 4 converted a 64-bit floating
-point value related to horizontal velocity into a 16-bit signed integer;
-on the faster Ariane 5 trajectory the value exceeded the range, the
-conversion raised an exception, both reference units shut down, and the
-launcher broke up about 40 seconds after the start of the flight
+crosses to a new user under envelope reuse. The inquiry board found that
+the inertial reference software reused from Ariane 4 converted a 64-bit
+floating point value related to horizontal velocity into a 16-bit signed
+integer; on the faster Ariane 5 trajectory the value exceeded the range,
+the conversion raised an exception, both reference units shut down, and
+the launcher broke up about 40 seconds after the start of the flight
 sequence {[}15{]}. The software was correct for the envelope it was
 written for. The envelope was an interface assumption that traveled with
 the code without being restated or checked {[}15, 16{]}.
 
-The same pattern appears at the hardware boundary. An instruction set is
-a contract that vendors revise. RISC-V's unprivileged specification
-lists several ratified bases and a long and growing list of ratified
-extensions {[}17{]}. Apple moved the Mac from Intel processors to Apple
-silicon, announced in 2020, and supplies Rosetta as a translation layer
-for applications built for the earlier contract; Apple's page also
-states that from macOS 28 Rosetta will remain only for certain older
-games {[}18{]}. The translation layer is itself an interface with a
-published end. Software written as if the instruction contract were
-fixed meets a revision it did not expect, and the remedy is another
-interface layer.
+The same contract drift appears at the hardware boundary. An
+instruction-set architecture (ISA) is a contract that vendors revise.
+Reduced Instruction Set Computer Five (RISC-V)'s unprivileged
+specification lists several ratified bases and a long and growing list
+of ratified extensions {[}17{]}. Apple moved the Mac from Intel
+processors to Apple silicon, announced in 2020, and supplies Rosetta as
+a translation layer for applications built for the earlier contract;
+Apple's page also states that from macOS 28 Rosetta will remain only for
+certain older games {[}18{]}. The translation layer is itself an
+interface with a published end. Software written as if the instruction
+contract were fixed meets a revision it did not expect, and the remedy
+is another interface layer.
 
-\subsubsection{3.3 User to theorist}\label{user-to-theorist}
+\subsubsection{3.3 User to theorist --- \emph{The Market-Selection and Hardware-Lottery Gap}}\label{user-to-theorist}
 
-The return path is the least examined. Users learn what a system
-actually does, where it fails and what they meant to ask for. Unless
-that knowledge returns to the theorists as a revised statement, the next
-specification repeats the old assumptions. Zave and Jackson's account of
-requirements makes the gap precise: a requirement is a statement about
-the environment, a specification is a statement at the interface, and
-the domain knowledge that connects them is often unwritten {[}19{]}.
-Hooker's ``hardware lottery'' shows the return path working in reverse:
-research ideas succeed or fail according to the hardware and software
-that happen to be available, not on their merits alone, so what makers
-built shapes what theorists can think {[}20{]}.
+The canonical failure mode on the \textbf{User $\rightarrow$ Theorist}
+return edge is \textbf{The Market-Selection and Hardware-Lottery Gap}.
+Users learn what a system actually does under live workloads, where it
+fails, what energy it expends, and what they meant to ask for. Unless
+that operational knowledge returns to the theorists as a revised formal
+statement, the next specification repeats the old assumptions. Zave and
+Jackson's account of requirements makes the specification half of the
+gap precise: a requirement is a statement about the environment, a
+specification is a statement at the interface, and the domain knowledge
+that connects them is often unwritten {[}19{]}. Hooker's ``hardware
+lottery'' exposes the selection half working in reverse: research ideas
+succeed or fail according to the commercial hardware and software
+toolchains that happen to be available, not on their mathematical or
+physical merits alone {[}20{]}. Commercial market selection amplifies
+incumbent substrates and legacy surface conventions rather than
+returning observed operational intent and Landauer thermodynamic
+efficiency to theorists, so what makers happened to ship constrains what
+theorists formalize next.
 
 \subsubsection{3.4 Why the instability looks
 irreducible}\label{why-the-instability-looks-irreducible}
@@ -652,19 +669,93 @@ It does not show that the configuration extends to stacks that span
 several organizations. The protocols of Section 8 are written to test
 that.
 
-\subsection{7. The hardware side}\label{the-hardware-side}
+\subsection{7. The hardware side --- Hardware as an Active Selection Agent, Verified Historical FFT Anchors, and the Periodic Stack}\label{the-hardware-side}
 
 The hardware boundary is where interface assumptions become physical: a
 supply voltage, a thermal envelope, a memory model, an instruction
 contract. Section 3.2 gave the instruction contract as an example of a
-maker's interface that is revised over time {[}17, 18{]}. A stack that
-treats the hardware as fixed has an unexamined interface at its lowest
-level, and Proposition 2 says that a mismatch there can reach every
-level above.
+maker's interface that is revised over time {[}17, 18{]}, and Section
+3.3 named how commercial hardware availability filters which theoretical
+ideas survive {[}20{]}. A stack that treats hardware as a passive, fixed
+backdrop has an unexamined interface at its lowest level, and
+Proposition 2 says that a mismatch there can reach every level above.
 
-Within this paper, the hardware side is a set of interfaces to be made
-explicit, and a hardware result enters under the same gate and the same
-energy ranking as software.
+More strongly, \textbf{hardware acts as an active third-force selection
+agent} that constrains and selects surviving algorithms, numeric
+representations, and software abstractions:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Verified historical Fast Fourier Transform (\texttt{FFT})
+  hardware-selection anchors (\texttt{TI SPRU011} and \emph{EDN}
+  \texttt{1982}).} Early Digital Signal Processor (\texttt{DSP}) history
+  illustrates how architectural specialization selects algorithmic
+  realizations at verified microsecond scales without invoking
+  unverified sub-picosecond or femtosecond extrapolations. In Texas
+  Instruments (\texttt{TI}) \texttt{SPRU011} (\emph{TMS32010 / TMS320C25
+  Digital Signal Processor User's Guides and Application Reports})
+  {[}43{]} and the \texttt{1982} \emph{EDN} (\emph{Electronic Design
+  News}) \texttt{DSP} benchmark series {[}44{]}, a \texttt{64}-point
+  radix-2 complex \texttt{FFT} executes in \textbf{\texttt{555\,\textmu s}} on
+  the first-generation \texttt{TMS32010} (\texttt{1982}) and drops to
+  \textbf{\texttt{217\,\textmu s}} on the \texttt{TMS320C25} (\texttt{1986})---a
+  \(2.56\times\) speedup driven by single-cycle hardware
+  multiply-accumulate (\texttt{MAC}) datapaths and bit-reversed
+  addressing modes that selected radix-2 in-place formulations over
+  general-purpose microprocessor code.
+\item
+  \textbf{Canonical Periodic Stack inventory (\texttt{265} primitives
+  across \texttt{34} families; \texttt{est\_j} vs.\ \texttt{measured\_j}
+  separation).} Mapping physical and architectural substrates across the
+  Open Interface Engineering \textbf{Periodic Stack} catalogs
+  \textbf{\texttt{265} computational primitives organized across
+  \texttt{34} families, comprising \texttt{33} populated primitives and
+  \texttt{232} open structural gaps}. Every cell enforces strict
+  provenance non-mixing (\(\texttt{measured\_j} \perp \texttt{reported\_j} \perp \texttt{est\_j} \perp \texttt{unmetered}\)): in particular,
+  \textbf{superconducting vortex memory enters strictly as
+  \texttt{modeled} (\texttt{est\_j}), not \texttt{measured}
+  (\texttt{measured\_j})}, preventing analytical device projections from
+  being conflated with external direct-current (\texttt{DC}) shunt
+  measurements.
+\item
+  \textbf{Hardware-invariant Landauer-multiple efficacy and
+  \texttt{8}-Stratum Bonding (\texttt{UCB v1.6.0 @ 09e0b85}).} To
+  prevent the User $\rightarrow$ Theorist market-selection gap from
+  locking software to transient silicon quirks, the \textbf{Universal
+  Coding Basis} (\texttt{UCB v1.6.0} at commit \texttt{09e0b85},
+  \texttt{21} \texttt{\#![no\_std]}, \texttt{\#![forbid(unsafe\_code)]}
+  crates across \texttt{302} measured grammars; live observatory
+  \url{https://scholar.askdavidc.ai/quantum}) {[}46{]} anchors efficacy
+  to multiples of Landauer's physical bit-erasure limit {[}45{]} at
+  \(T = 300\text{ K}\) (\(k_B T \ln 2 \approx 2{,}871\text{ yJ/bit}\)):
+  \[
+  \eta_{\text{Landauer}}(E, b) = \frac{E}{b \cdot k_B T \ln 2}
+  \]
+  Scoring energy \(E\) per \(b\) irreversible bits in Landauer multiples
+  keeps substrate rankings hardware-invariant across eras---ordering
+  \texttt{SkyWater 130 nm} post-layout \texttt{46,918}-Metal-Oxide-Semiconductor Field-Effect Transistor (\texttt{MOSFET}) Simulation Program with Integrated Circuit Emphasis (\texttt{SPICE}) sign-off
+  (\texttt{43 pJ/vec} \texttt{est\_j}) and \texttt{NVIDIA Jetson AGX Thor}
+  \texttt{TI INA3221} canonical lookup (\texttt{9.17 nJ}
+  \texttt{measured\_j}) on their respective non-mixed ledgers while the
+  joint expressiveness-and-formalism filter
+  (\(E_{\text{expr}} \ge 0.5 \land F_{\text{form}} \ge 0.25\)) selects
+  \texttt{21} surface languages {[}46{]}. Across the \texttt{64}-element
+  Minimum Basis Nucleus (\texttt{N64}, \(8\) foundational strata
+  \(\times 8\) orthogonal generators packed into one \texttt{u64}
+  bitmask), composition is governed by the \textbf{\texttt{8}-Stratum
+  Bonding Rule}:
+  \[
+  \operatorname{strata\_mask}(\text{composed}) = \operatorname{strata\_mask}(a) \mathbin{|} \operatorname{strata\_mask}(b)
+  \]
+  Composing modules \(a\) and \(b\) must preserve every touched stratum
+  bit (\texttt{8}-bit occupancy union); dropping an occupied stratum
+  leaks an unexamined value, control, state, relational, concurrency,
+  capability, interface, or verification assumption across the handoff
+  {[}46{]}. Within this paper, hardware enters under that same
+  explicitness gate and Landauer-multiple joule ranking as software.
+\end{enumerate}
 
 \subsection{8. Protocols}\label{protocols}
 
@@ -756,6 +847,19 @@ default performance & Proposition 4 \\
 TBP-F5 & An interface inventory of a working system finds failures whose
 cause cannot be assigned to any interface assumption, with every body
 correct to its own model & The interface account of instability \\
+TBP-F6 (\texttt{TBS-F6}) & \emph{Hardware-Selection \& Landauer
+Stratum-Bonding Invariance}: composing two verified \texttt{N64} forms
+drops an occupied stratum bit
+(\texttt{strata\_mask(composed) != strata\_mask(a) | strata\_mask(b)})
+without leaking an interface assumption, or Landauer-multiple rankings
+(\(E / (b \cdot k_B T \ln 2)\) at \(300\text{ K}\)) invert across
+verified hardware generations (\texttt{TMS32010}
+\texttt{555\,\textmu s} \(\rightarrow\) \texttt{TMS320C25}
+\texttt{217\,\textmu s} \texttt{64}-point complex \texttt{FFT}
+{[}43, 44{]} \(\rightarrow\) \texttt{SkyWater 130 nm}
+\texttt{43 pJ/vec} \texttt{est\_j} {[}46{]}) at matched specification
+gates & The active hardware-selection and lossless \texttt{8}-stratum
+bonding account of Section 7 (Propositions 3 and 5) \\
 \end{longtable}
 }
 
@@ -998,5 +1102,32 @@ Deardeuff, ``How Amazon Web Services uses formal methods,''
 Practice,'' in \emph{Central European Functional Programming School},
 Lecture Notes in Computer Science 6299, Springer, 2010, pp.~268 to 305.
 \href{https://doi.org/10.1007/978-3-642-17685-2_8}{doi:10.1007/978-3-642-17685-2\_8}
+
+{[}43{]} Texas Instruments, \emph{TMS32010 and TMS320C25 Digital Signal
+Processor User's Guides and FFT Application Reports} (\texttt{SPRU011},
+\texttt{64}-point radix-2 complex \texttt{FFT} execution benchmarks:
+\texttt{555\,\textmu s} on \texttt{TMS32010}, 1982--1983;
+\texttt{217\,\textmu s} on \texttt{TMS320C25}, 1986), Texas Instruments
+Incorporated, Dallas, TX.
+
+{[}44{]} R. H. Cushman, ``DSP microprocessors: 64-point complex FFT
+benchmarks,'' \emph{EDN} (\emph{Electronic Design News}), 1982--1986 DSP
+directory series.
+
+{[}45{]} R. Landauer, ``Irreversibility and heat generation in the
+computing process,'' \emph{IBM Journal of Research and Development}
+5(3), 1961, pp.~183 to 191.
+\href{https://doi.org/10.1147/rd.53.0183}{doi:10.1147/rd.53.0183}
+
+{[}46{]} Open Interface Engineering, ``The Universal Coding Basis: An
+Orthogonal 64-Element Computational Nucleus and Deterministic Design
+Gate for Software Automation (\texttt{UCB v1.6.0} at commit
+\texttt{09e0b85}, \texttt{21} \texttt{\#![no\_std]} crates, \texttt{302}
+measured grammars, \texttt{ucb-quantum} post-layout
+\texttt{46,918}-MOSFET \texttt{SkyWater 130 nm} \texttt{SPICE}
+\texttt{43 pJ/vec} \texttt{est\_j}, Landauer-multiple efficacy, and
+\texttt{8}-stratum bonding),'' 2026.
+\url{https://research.openie.dev/papers/universal-coding-basis/} $\cdot$
+\url{https://scholar.askdavidc.ai/quantum}
 
 \end{document}

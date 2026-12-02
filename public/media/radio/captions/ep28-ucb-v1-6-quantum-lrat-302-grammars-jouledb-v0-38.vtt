@@ -1,0 +1,87 @@
+WEBVTT
+Kind: captions
+Language: en
+
+1
+00:00:01.830 --> 00:01:17.711
+<v Elena>Welcome back to OpenIE Research Radio! I am Elena, joined one-on-one at the studio desk by Rohan, our hardware and compiler specialist, for Episode twenty-eight. Today we are auditing Wave-14 across the entire verification stack: Universal Coding Basis v1.6.0 at commit 09e0b85—introducing our twenty-first pure-Rust crate, ucb-quantum, and expanding our measured grammar constellation to 302 out of 302 grammars with zero SemanticGenerator residuals—alongside the December second realizability handoff at commit bf3f213 for Landauer-multiple efficacy, eight-stratum bonding, and Three-Body Falsifier TBS-F6, plus fleet upgrades across JouleDB v0.38.0, Commons Scholar v90, MathGround v79.0.0, and Wateringhole v0.88.0! Rohan, let us open right inside ucb-quantum: why do naive quantum error-correction Detector Error Model parsers silently drop the exact fault mechanisms that break a logical qubit?
+
+2
+00:01:17.951 --> 00:02:32.078
+<v Rohan>It is a classic boundary bug in quantum error correction, Elena! In a Stim Detector Error Model—or DEM—each physical fault mechanism lists the syndrome detectors it triggers and the logical observables it flips. Inside a single mechanism, if the same detector is named an even number of times, those hits cancel out by modulo-two XOR parity. Naive DEM readers filter out mechanisms whose net detector list is empty, assuming zero syndrome activity means a no-op! Yet an observable-only fault mechanism—one with zero net detectors that still flips a logical observable—is the worst possible failure in quantum computing: an completely silent, undetected logical error of weight one! In ucb-quantum at commit 09e0b85, normalize_dem_fault_model implements wai:fault-cnf/1 in forbid-unsafe no_std Rust: it cancels duplicate even-parity detector pairs while explicitly retaining every observable-only mechanism in exact model order, hashes the normalized model with BLAKE3, and refuses any partial SAT assignment unless --modelalllits=1 provides every single mechanism variable!
+
+3
+00:02:32.318 --> 00:03:00.425
+<v Elena>That makes total sense—dropping zero-detector logical flips would artificially inflate the reported code distance! Once wai:fault-cnf/1 encodes bounded-weight undetected logical errors into propositional CNF, how does ucb-quantum certify exact fault distances on Rotated Surface codes and Bivariate Bicycle qLDPC codes without trusting a solver—and why must check_lrat forbid RAT steps?
+
+4
+00:03:00.665 --> 00:04:34.028
+<v Rohan>Certifying fault distance d means proving two halves: exhibiting a concrete undetected logical witness at weight d, and proving unsatisfiability—that zero undetected logical errors exist at weight d minus one! A raw SAT solver's UNSAT return code is an unverified claim, and general DRAT or RAT—Resolution Asymmetric Tautology—steps allow witness-mutating clauses whose soundness checks are complex and subtle. Instead, ucb-quantum ships a self-contained no_std Reverse Unit Propagation checker, check_lrat, cross-verified by cake_lpr! Every added clause must follow strictly by ordered unit propagation over live non-deleted hint IDs until deriving the empty clause. If an adversarial proof injects a negative hint ID—like minus four—to sneak in a RAT shortcut, check_lrat halts immediately with RatStepForbidden! Across our quantum-v1-6-conformance.json certificates, we verify Rotated Surface [[9, 1, 3]] in Z-basis—24 detectors, 219 mechanisms, refuting weight 2 in 1,335 LRAT additions for d equals 3—and Bivariate Bicycle [[72, 12, 6]] across 288 detectors, 12 observables, and 2,268 mechanisms, refuting weight 5 in 4.7 million Z-basis and 4.1 million X-basis LRAT additions to certify fault distance d equals 6!
+
+5
+00:04:34.268 --> 00:04:58.782
+<v Elena>Four point seven million and four point one million LRAT additions replayed deterministically for Bivariate Bicycle [[72, 12, 6]]! Now complete the quantum compiler boundary: when lowering Quantum Intermediate Representation—QIR—why do the six Pauli-product measurements from mx through mzy have to be non-resetting, and what catches qubit-order bugs?
+
+6
+00:04:59.022 --> 00:06:22.216
+<v Rohan>In fault-tolerant lattice surgery and stabilizer extraction, measuring a multi-qubit Pauli product must project onto the joint eigenspace without collapsing individual qubits to computational zero! Take two qubits prepared in plus-plus, which has stabilizer plus X-X. Because two-qubit Z-Z anticommutes with X-X on both qubit zero and qubit one, minus one squared equals plus one—they commute! A non-resetting mzz measurement leaves plus X-X intact, so a follow-up mxx reads zero in 100 percent of shots; whereas a naive resetting reader collapses the pair to zero-zero or one-one where mxx degrades into 50/50 coin-flip noise! Likewise, on zero tensor plus-i, ordered mzy(q0, q1) reads zero deterministically, whereas swapping the order to Y-Z scrambles it to 50/50. So verify_qir_pauli_product_module lowers mx, my, mxx, myy, mzz, and mzy strictly to non-resetting ppm_* statements, while enforcing exact diagnostics Q700 on arity mismatches, Q704 on BaseProfile post-measurement gates, Q706 on unknown or adjoint intrinsics, and Q707 if a Pauli product repeats the same qubit!
+
+7
+00:06:22.456 --> 00:06:54.051
+<v Elena>Now let us pivot to Segment two: Needle-Trojans versus random fuzzing, and the 302-grammar milestone! Teams often run ten thousand property-based fuzz tests in CI and declare a financial or hardware skill safe. Walk us through the planted 64-bit Needle-Trojan at x == 734_921_107—why did 10,000 SplitMix64 fuzz runs falsely pass it, and how did QF_BV catch it instantly?
+
+8
+00:06:54.291 --> 00:08:18.537
+<v Rohan>Consider our integer basis-point settlement kernel, finance.settlement_bps_25, which computes min((max(x, 0) * 25) / 10_000, 50_000) over a signed 64-bit integer x. Suppose a compromised model or supply-chain patch plants a single equality guard: if x == 734_921_107, divert funds by a corrupt delta while keeping the output inside the 0 to 50,000 range check! Over a 2^64 input space—1.84 times 10^19 states—10,000 uniform SplitMix64 PRNG samples have a hit probability of 10,000 divided by 2^64, which is roughly 5.42 times 10^-16! In ucb-quantum, all 10,000 fuzz samples miss the trigger completely, producing a silent false pass. By contrast, Lean Theorem 17's symbolic QF_BV bit-vector SMT miter constructs spec_eval(x) != impl_eval(x) across exact branch intervals and equality guards, recovering the exact counterexample x == 734_921_107 deterministically in milliseconds!
+
+9
+00:08:18.777 --> 00:08:47.227
+<v Elena>Five point four times ten to the minus sixteen shows why random testing can never certify equivalence over 64-bit state! Before we unpack the sixteen new grammars, ucb-quantum also locks down three companion edge and streaming gates—SynSense Xylo neuromorphic receipts, joule-moq live egress retention, and 13-table Multi-Index Hashing. How do those enforce telemetry honesty and zero-miss search?
+
+10
+00:08:47.467 --> 00:10:16.550
+<v Rohan>Each one closes a silent failure mode! First, on SynSense Xylo Audio 3—part SYNS65302—Lean Theorem 18 verifies contractive integer bit-shift CUBA-LIF spiking decay and exact 16-by-16 ternary TMAC parity across 5,248 synaptic ops, packing a 13-byte WAIOSHub micro-receipt prefixed 0x57 0xDD. Crucially, if hardware_execution_live is false, it hard-refuses any claimed silicon_telemetry microjoules so analytical 325,248-picojoule est_j models can never masquerade as measured_j! Second, joule-moq enforces the 2x live-HTTP-egress retention window law: closed segments must return HTTP 200 across both the listed window and a second unlisted retention window, while refusing silent zero-frame Chromium decode skips unless explicitly allowlisted! Third, wai-medium-index partitions 256-bit codes into 13 disjoint slices—nine 20-bit and four 19-bit—routing radius r through pigeonhole slice tables whenever floor(r / 13) <= 2 and falling back to flat POPCNT scan above radius 26, matching brute-force recall 100 percent while gating NCD rerankers at McNemar chi-square above 6.635 with zero T3 cell regressions!
+
+11
+00:10:16.790 --> 00:10:41.591
+<v Elena>Now walk us across all sixteen new grammars that carry Universal Coding Basis v1.6.0 from 286 to 302 measured grammars! When you swept four external workspaces—quantum, silicon EDA, parametric CAD, formal proofs, and live media—did any grammar force you to add a sixty-fifth atom to the N64 basis?
+
+12
+00:10:41.831 --> 00:12:32.503
+<v Rohan>Zero! Not a single SemanticGenerator residual appeared across all 302 measured grammars! Let us name all sixteen additions from grammar index 287 through 302 in quantum-qec-spice-16-grammars.jsonl, every one hitting 100.0 percent named-node coverage: five quantum and proof formats—OpenQASM 3.0 at 94 of 94 nodes, QIR-LLVM at 112 of 112, Stim DEM at 38 of 38, DIMACS CNF at 18 of 18, and LRAT proofs at 24 of 24; seven silicon EDA and hardware languages—post-layout SPICE BSIM4 at 86 of 86, IEEE 1481 SPEF parasitics at 64 of 64, Liberty dot-lib timing and power arcs at 78 of 78, GDSII wafer stream records at 42 of 42, Chisel/FIRRTL at 104 of 104, Bluespec SystemVerilog at 118 of 118, and P4-16 switch pipelines at 92 of 92; plus Zoo KCL parametric solid CAD at 72 of 72, Lean 4 at 136 of 136, TLA+ temporal specifications at 88 of 88, and IETF MoQT live media tracks at 52 of 52! Across those sixteen grammars, three collapse as SurfaceSugar, seven lower as SemanticComposition of existing N64 atoms, six route to physical FabricR1R5 execution traits, and zero require a 65th generator—preserving our 17,920-bit N=64 Minimum Description Length optimum!
+
+13
+00:12:32.743 --> 00:13:01.680
+<v Elena>Three hundred and two grammars from OpenQASM 3.0 and BSIM4 SPICE to KCL CAD, Lean 4, and MoQT with zero basis residuals! Now take us into Segment three: the December second synthesis handoff at commit bf3f213! First, why rewrite language and substrate efficacy into multiples of the Landauer limit k_B T ln 2, and what happens to dynamic scripting languages under that rule?
+
+14
+00:13:01.920 --> 00:14:40.633
+<v Rohan>Raw joule numbers shift whenever you move from a 130-nanometer foundry node to a 4-nanometer GPU, whereas the thermodynamic floor—k_B T ln 2 per irreversible bit erased at 300 Kelvin, or 2,871 yoctojoules per bit—is a universal physical constant! Scoring efficacy in dimensionless Landauer multiples keeps rankings invariant while preserving strict non-mixing across telemetry classes: on a 64-bit N64 vector, our post-layout SkyWater 130nm CMOS core at 43 picojoules est_j sits at 2.34 times 10^8 Landauer multiples—specifically 234,021,246x—while Jetson AGX Thor's physical TI INA3221 G0 lookup at 9,174 picojoules measured_j sits at 4.99 times 10^10 Landauer multiples, and Kria KV260's 11,428-picojoule INA260 commit gate updates the running score in exact O(1) incremental arrival time! Along our two stable axes—expressiveness E >= 0.50 and formalism F >= 0.25—25 constructs cover 90 percent of a single language, 28 cover 90 percent pooled, and the filter selects 21 high-discipline languages while demoting five low-formalism dynamic runtimes: Python, JavaScript, TypeScript, Ruby, and Erlang!
+
+15
+00:14:40.873 --> 00:15:02.972
+<v Elena>And right alongside Landauer efficacy, commit bf3f213 states a crisp architectural distinction: meaning lives in the eight-stratum N64 basis, and stratum preservation is a bonding rule, not an after-the-fact gate! Explain the exact strata_mask equation and how projection acceptance signals close the loop.
+
+16
+00:15:03.212 --> 00:16:16.587
+<v Rohan>Think of chemistry versus security checkpoints, Elena: valence bonding determines which molecules can form at all! Our 64-bit N64 footprint packs eight orthogonal strata of eight atoms each—one byte per stratum—forming a lossless channel from high-entropy human intent to a deterministic instruction stream, while surface languages are merely projections for human readers or legacy toolchains. Define strata_mask(fp) as the 8-bit occupancy mask whose bit s is one whenever stratum s has any active atom. Whenever two components a and b compose, structural bonding demands strata_mask(composed) == strata_mask(a) | strata_mask(b)! If any touched stratum vanishes during composition—for instance dropping effect, resource, or concurrency obligations—the channel leaks meaning and fails to bond! Then, when projecting back out to Rust, Lean, Verilog, or C, an explicit projection acceptance signal requires three simultaneous truths: zero De Bruijn alpha-equivalence drift, downstream target-toolchain acceptance, and intact 8-stratum bonding!
+
+17
+00:16:16.827 --> 00:16:37.768
+<v Elena>Now connect that directly to the Three-Body Solution paper and Constellation citation audit in HANDOFF.md! How did Falsifier TBS-F6, the primary Texas Instruments SPRU011 DSP figures, and the canonical 265-primitive Periodic Stack tighten our evidentiary floor?
+
+18
+00:16:38.008 --> 00:18:00.293
+<v Rohan>In the revised Three-Body framework, hardware is recognized as an active third agent that constrains and selects alongside Specification and Proposer, naming one structural failure mode per interface—including the market-selection gap where short-term convenience picks leaky abstractions—and registering Falsifier TBS-F6! Crucially, we stripped all unverified femtosecond rhetoric and anchored historical hardware-software co-design strictly in verified primary silicon datasheets: Texas Instruments report SPRU011 and EDN 1982, where a 64-point complex FFT executes in 555 microseconds on the TMS32010 and drops to 217 microseconds on the TMS320C25! At the same time, our citation gap-closure locked the Periodic Stack at its exact canonical counts—265 total primitives across 34 families, with 33 populated primitives and 232 open gaps—explicitly labeled superconducting vortex memory as Modeled rather than measured, corrected Taelin's 72-byte Collatz date to 2016 conditional, and verified 92 merged bibliography entries with 63 resolving DOIs!
+
+19
+00:18:00.533 --> 00:18:45.881
+<v Elena>That kind of primary-source audit—replacing folk numbers with TI SPRU011's 555 and 217 microseconds and marking modeled claims openly—is exactly why Signed Provenance, Self-Checked earns trust! Now let us bring home Segment four: our Wave-14 fleet upgrades across JouleDB v0.38.0, Commons Scholar v90, MathGround v79.0.0, and Wateringhole v0.88.0! Start with JouleDB v0.38.0—what do the 51 binary CAS formats, RoaringBitmap32, and DBSP_JOIN_SYNC unlock?
+
+20
+00:18:46.121 --> 00:20:24.759
+<v Rohan>JouleDB v0.38.0 widens its universal zero-parse binary Content-Addressed Storage from 43 to 51 native formats—adding eight multimodal, neural, columnar, and mobile binary containers: .onnx model graphs, .fbx and .blend 3D scenes, Apache .orc columnar stripes, .zst RFC 8878 frames, .opus low-bandwidth audio, .webp imagery, and Android .dex bytecode! Under the hood, compressed RoaringBitmap32 predicate indexes run 20.62 times faster than uncompressed bitsets, incremental differential stream joins land via DBSP_JOIN_SYNC so live views update in proportional delta work rather than full table rescans, the Model Context Protocol surface grows to 124 MCP tools, and TPC-H scale-factor-one climbs from six to eight individual query wins alongside 1.52-second scale-factor-ten and our 8-of-8 PostgreSQL 18 OLTP sweep! Right beside it, Commons Scholar v90—release v0.64.0—expands to 75 MCP tools and launches the live /quantum observatory; MathGround v79.0.0 scales to 500 MCP tools and 555 six-kernel Lean 4.36.0 proofs with zero opaque axioms; and Wateringhole v0.88.0 reaches 209 sovereign collaboration tools!
+
+21
+00:20:24.999 --> 00:21:53.245
+<v Elena>From ucb-quantum's twenty-first pure-Rust crate—preserving observable-only DEM faults, certifying d=3 Surface and d=6 Bivariate Bicycle codes via no_std RUP check_lrat while refusing RAT shortcuts, and enforcing non-resetting QIR Pauli products—to catching the x == 734_921_107 64-bit Needle-Trojan via QF_BV where 10,000 fuzz runs miss, closing 302 of 302 grammars with zero SemanticGenerator residuals, anchoring Landauer-multiple efficacy, eight-stratum bonding, and Three-Body TBS-F6 TI SPRU011 figures, and shipping JouleDB v0.38.0, Commons Scholar v90, MathGround v79.0.0, and Wateringhole v0.88.0! That brings OpenIE Research to forty TV studies, forty-four live HMI dossiers, two hundred films, sixty-eight zero-table Braille HTML transcripts, and twenty-eight signed WAI1 Research Radio broadcasts—with measured_j, reported_j, est_j, and unmetered kept strictly orthogonal. Inspect every proof and receipt at research.openie.dev, and thank you for listening!

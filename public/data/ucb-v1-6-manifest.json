@@ -1,0 +1,270 @@
+{
+  "artifacts": {
+    "basis-optimality.lean": {
+      "blake3": "5606044cc4d9b46a30a376ecb049510f278149c679a8cb3676d14af50a5dada7",
+      "bytes": 2181,
+      "sha256": "f1cc40d5f6ea9f36675fa6af1b16216f3c23744f6118e6ff4e636b710700cddb"
+    },
+    "blueprint-benchmarks.json": {
+      "blake3": "c55bbc6e1b59c08a180a0767aedd7007a618cbd2660b9c672cc98be9f1df8be7",
+      "bytes": 15029,
+      "sha256": "0e341dee4b78480ee0b00a0113a65aaa3366e3997eb71f4cf1eb7a27d92b5d7b"
+    },
+    "cleanroom-soc2-benchmarks.json": {
+      "blake3": "eddc191da297816f8f16500f1c6d53ec87f01f3226e6b91c5d711631ffd748d1",
+      "bytes": 29409,
+      "sha256": "3432ad956fb6d958bed7af762934506c6d56d01cd6630259d80c3bcb8c41408b"
+    },
+    "constellation-270.json": {
+      "blake3": "44f90b85eee54479361923ef4b8f36107a7ab09f71b5b85b3e3e08f473720f23",
+      "bytes": 113420,
+      "sha256": "0c0621372f4a240abd4d961ff062ec6b295e4b99fbff363898eff54f0ad03db9"
+    },
+    "cospan-v1-1-benchmarks.json": {
+      "blake3": "256877fa2bbca1a1c347375799619f36e815cd560665aa27b47e26f2ed595ff8",
+      "bytes": 911,
+      "sha256": "5d77c0e5f436a8fea94d3afe2a05f85841b0a22682f2ff2f2517f06142931996"
+    },
+    "fabric-v1-2-benchmarks.json": {
+      "blake3": "4df1d49f15cb13c0e37842816b415dfc25e979f69c4187136a19045330803f8a",
+      "bytes": 9186,
+      "sha256": "b6cb7dcfee8658b90c85d4725547e40da4d9c03826da5dc4243cfcdd90076251"
+    },
+    "factory-1000step-campaign.json": {
+      "blake3": "06b3c247af7781888e3096b01cb0a585b13e560c506ec72e1cba6f4c0e660842",
+      "bytes": 7459,
+      "sha256": "cc2f5fcdab09c7cc5d7050737d028a4faffa41cc48d3814b5449b568421d1409"
+    },
+    "flight-benchmarks.json": {
+      "blake3": "4933ef2c5613e4a2a9560fe516fa72797455ce9c3f03605c6faae064701f8ee3",
+      "bytes": 9763,
+      "sha256": "da190857fe6e743fef1bc064b7fbc7b3f1fecf85124c5bb84e795b2d146b9730"
+    },
+    "flight-reliability-18.jsonl": {
+      "blake3": "ac853f64a8f36ca59c5ecee788a9c7294b5199641b3c72dbd28c684351f0ab52",
+      "bytes": 15252,
+      "sha256": "eb8f42cbec0398fe37e1d94c391423538a8ebd5cd167d58ae4a80378472674b7"
+    },
+    "form-cleanroom-benchmarks.json": {
+      "blake3": "e69db887bf9fbbfc9dade02e34fc077dfecfb5624bf8578402086bf0b82a2e00",
+      "bytes": 12637,
+      "sha256": "cb3ec54255ed160f43269abfa3477c6708570cba40c81def3312652a6b990e65"
+    },
+    "hourglass-v1-benchmarks.json": {
+      "blake3": "62e4c462ab3f7b0cd95eace84ec59aa2a0be5bb917db7c24eb16ed4736ce5f55",
+      "bytes": 6660,
+      "sha256": "7bef97113c4140c87f6e8e5ede06657d517094aad74c1cdd75cd1a1247632e43"
+    },
+    "interface-economics-7.jsonl": {
+      "blake3": "96b2b423d06d1012d5db80b61431897431b0ae0355688705eb113d5249495595",
+      "bytes": 2291,
+      "sha256": "be01c36e1ca3aa7f0f8b400cd635c34a2da0032c6d4f0943a22345c481e6d48e"
+    },
+    "jcr1-det-cbor-vectors.jsonl": {
+      "blake3": "3b047c9c6be098ee9106323ba9346244917ef76c1517f940257a8f5bf848d811",
+      "bytes": 1878,
+      "sha256": "c81fd436534be4171a939bf8620ea0cda096c6f743addb80aba9072a6b3630d5"
+    },
+    "kepler-non-llm-12.jsonl": {
+      "blake3": "76475bf6691f221001f5bf44e575da5088d04d92191277d8bd9e0565abb07b64",
+      "bytes": 6503,
+      "sha256": "50262bbf0b42bae017a13628763ce6e83d6c5cecea83752646146386732c2104"
+    },
+    "kepler-synthesis-benchmarks.json": {
+      "blake3": "055719d7fc95b3c92bc0f23fcc0a8148ccff67721cc30f3585baa4224c5b5d9f",
+      "bytes": 6286,
+      "sha256": "b9115cb8c4ddaa26035589a27be5b7f66daf96d96be374037e14d67e834bebd5"
+    },
+    "langpredict-6-fabrics.jsonl": {
+      "blake3": "aaa9ccb6f51469f45e01132462eac56932334a238c70ddfc4370e29267d01b91",
+      "bytes": 995,
+      "sha256": "9fbe7301d27d92950101ca1f09fd4162758765762c76259cc7b4c76ebdc26c33"
+    },
+    "legacy-modernization-16.jsonl": {
+      "blake3": "ce6053d09dde1b46826a1b5df3004219fcde8fd570a22ba22be46dbac61b5e9b",
+      "bytes": 11182,
+      "sha256": "e3d80e64a0d6a75b4d701055b6711927fe786698a527a60a01fe8e092cdbd0c8"
+    },
+    "liquid-silicon-9-targets.jsonl": {
+      "blake3": "95ba75dfdad53780a02cc389d96657419c033b1ab0269074f6e11533c82da76a",
+      "bytes": 3082,
+      "sha256": "67f56fb600280c43f9e4063de69f9943ebd0f31aa11429930f1cd89994f41ef3"
+    },
+    "molecules-24.jsonl": {
+      "blake3": "47d38dc35efbeadfbe1338b67a5823c823eaed696f2656eed0d4a3e7d51076e8",
+      "bytes": 21399,
+      "sha256": "ca9fc98e0dae1ba08ece32a7517618ea10e29e942224f7fcb1f31b7f37403127"
+    },
+    "nucleus-64.jsonl": {
+      "blake3": "ed28530b13864903dccb9662dfd87b7620da8d215af439d985b8186c4632f789",
+      "bytes": 164450,
+      "sha256": "663f80de01a31970ff27c6779b8a3879807ad078ec687ac201849354eedaf55b"
+    },
+    "omni-fabrics-22.jsonl": {
+      "blake3": "c2464a55cbe6541fdf9028c6263fdd17c4dbb6c3161ca3e096bc7baad17c5fc8",
+      "bytes": 5740,
+      "sha256": "3039b535bfc4bdcd5c0368ed14b4239655d6422c8da52e18f0e6a2ee9e0e9a7f"
+    },
+    "open-standards-24-matrix.jsonl": {
+      "blake3": "354e6eb2dc5f79b8ee1c706135bbe386b4ac4a9557881177185be10598ee3ea0",
+      "bytes": 8957,
+      "sha256": "445606ef28f6005caab39b6102e82909f02d8cc0e0067cf3deddb0681b9da447"
+    },
+    "open-standards-v1-3-conformance.json": {
+      "blake3": "1a9bd0c9b5e268dba49e30e749c9d93302bfde2693f59e9f9b9982384cafbf5a",
+      "bytes": 4056,
+      "sha256": "b7e801661ad9f0f29d979d349fbdc6260150ad3c4e481fc36d048cb74de37373"
+    },
+    "quantum-qec-spice-16-grammars.jsonl": {
+      "blake3": "9224f95efcddd3a6f005450ad5f93f3c1fbb338f2d901178a96688f4bb72b134",
+      "bytes": 3832,
+      "sha256": "37a37a2988a42a16642c6ea11e451b08094d73e8ec10ad5731986b53c8751061"
+    },
+    "quantum-v1-6-conformance.json": {
+      "blake3": "cac4a361da0d27e5c36753ebba93eb0038272c1ec989c9e2db8f0dcc72337571",
+      "bytes": 7494,
+      "sha256": "0ceb6bf0eeaee8d883bddb47c0e332318cb2a55adfab0481eb0c87503c261a96"
+    },
+    "silicon-v1-5-conformance.json": {
+      "blake3": "2393a7395a28f892d1ff21cd0dfa8300d885e6cd1606f9f37f38c1ebdbd46306",
+      "bytes": 5249,
+      "sha256": "0ea0fa73c8b6cf1199c83c3c282b3f9b6f0dbd4238045d8f3130df0f4a2e5487"
+    },
+    "software-ecosystems-24.jsonl": {
+      "blake3": "b231e4b010afe608f70ce23fb6fd7f476eaa84e321909861c13f9754728b0a8f",
+      "bytes": 17674,
+      "sha256": "9140240262f753ab3e52824dfdcfe1ee35a68b442d49c1826f1ddc597cd532a6"
+    },
+    "substrate-v1-4-conformance.json": {
+      "blake3": "f0b769751e0c8372367e9cb46e5283224bf08c03488a2f507cc394aff7a2c3fe",
+      "bytes": 16169,
+      "sha256": "6c2b7a62265322e007f2e51517edfa1d8bca2f9c49300279f1f363e69119c21b"
+    },
+    "surface-benchmarks.json": {
+      "blake3": "2978b040c137d4ee848aecd2ef4029bff379bb2abcd1fa62ef8820b7b41bfbbd",
+      "bytes": 9413,
+      "sha256": "e9f10ca9249fe9e2670bd8ba4ac94ffa8443f0fa4acb56fad8ae04f9f989385a"
+    },
+    "surface-sync-supply-18.jsonl": {
+      "blake3": "1b4dd2b847f9e827674cbc52adb206df006fde993af4dfd93fc0148d670483dd",
+      "bytes": 15076,
+      "sha256": "c94faa6b3f836dd2d4075b6a76406493887f9da31f67c80b97b54b1e17f25ca5"
+    },
+    "swe-sweep-benchmark.json": {
+      "blake3": "5f0f729c8325476b04291488fa1dab594379cfc281466c337669957edd26fee7",
+      "bytes": 10919,
+      "sha256": "72e28722082aec50ba8919c257d9e171c3fd884470511898d7e903f44e52b087"
+    },
+    "swe-sweep-verified-repairs.jsonl": {
+      "blake3": "d871c13aa61a2eaeddb9f223f283260362e433a2875f320b10bab333e6c9bef7",
+      "bytes": 23081,
+      "sha256": "2d0a29b1e390a7a8ebd37a4f45feb518ea78648ee810cd101b8072cbf4535532"
+    },
+    "thor-ina3221-shunt-receipts.json": {
+      "blake3": "d93bf8c2c9ad48e52deb33d3eadeccc38986c60c06fe821782706230187532db",
+      "bytes": 2073,
+      "sha256": "4393c58fe00fd877606487d461bf3e74235df396e7ba8441d3b09508c9c49d9c"
+    },
+    "universal-coding-basis.wai": {
+      "blake3": "377d48680e464c0171e89d9533f297e5a2c83041216851a8b7db8f49279c1070",
+      "bytes": 393540,
+      "sha256": "1627cc2595d53129df5a6257de72ff3afc84098832740ec451f87d41dae0043e"
+    },
+    "unsilo-48-languages.jsonl": {
+      "blake3": "ed42218a5cc46016605e3092013e40568a5b3a22ee796b6998b8e06785e58f96",
+      "bytes": 18869,
+      "sha256": "d0469efd419ea7a5e1d6f3edaa6c70d9f1232f0e2922e965a8cb1fbe63c1f471"
+    },
+    "vcs-22-systems-matrix.jsonl": {
+      "blake3": "ff61e3e22604d0bbf3115684c537af8ddb728c2ae466909cbde250b9c4910907",
+      "bytes": 14015,
+      "sha256": "dffc8150ebee663bf2085a79340e9509c83cab27fd637c183f465eb335ac3c8c"
+    },
+    "vcs-ofpn-vs-git-benchmarks.json": {
+      "blake3": "5fa4126004b4ba30c01ac7c082fa1ecf8ba19421fe3ceec66d54037c5c9f28b9",
+      "bytes": 938,
+      "sha256": "dd095f0baddb62fcdc233fc45c072ff8cf1455ae12522203a72d7d78688aaa4f"
+    }
+  },
+  "counts": {
+    "active_linguist_bidirectional_languages": 855,
+    "adversarial_vibe_bugs_blocked": 4,
+    "canonical_molecules": 24,
+    "clean_blueprints_certified": 4,
+    "cleanroom_soc2_controls_verified": 8,
+    "constellation_catalogued_languages": 12117,
+    "constellation_measured_grammars": 270,
+    "crates_total": 21,
+    "dark_campaign_steps": 1000,
+    "flight_day30_incidents_auto_healed": 4,
+    "flight_systems_audited": 18,
+    "flight_vopr_seeds_simulated": 512,
+    "form_hopcroft_reference_machines": 3,
+    "kepler_lut6_bank_exact_bytes": 4096,
+    "kepler_non_llm_systems_audited": 12,
+    "kepler_regimes_synthesized_zero_llm": 8,
+    "kepler_secded_single_bit_flips_healed_72": 72,
+    "legacy_modules_certified": 16,
+    "legacy_replay_events": 128,
+    "legacy_translation_mutants_killed": 64,
+    "liquid_silicon_targets_total": 9,
+    "liquid_silicon_zero_bit_targets": 9,
+    "measured_grammars_v1_6_total": 302,
+    "molecules_spanned_bits": 64,
+    "mutants_generated": 512,
+    "mutants_killed": 512,
+    "mutants_survived": 0,
+    "nucleus_atoms": 64,
+    "ofpn_false_positive_conflicts": 0,
+    "omni_compute_fabrics": 22,
+    "omni_native_3isa_divergences": 0,
+    "omni_native_3isa_executions": 240,
+    "omni_unsiloed_languages": 48,
+    "omni_wasm32_4th_isa_executions": 80,
+    "open_standards_conformant": 24,
+    "open_standards_total": 24,
+    "polyglot_projections": 384,
+    "post_git_vcs_ingested_primitives": 7,
+    "post_git_vcs_systems_audited": 22,
+    "predicted_fabric_native_languages": 6,
+    "rce_compile_4isa_translation_vectors": 100,
+    "sap_falsifiers_passing": 8,
+    "software_ecosystems_audited": 24,
+    "surface_adversarial_bugs_blocked": 4,
+    "surface_clean_certified": 4,
+    "surface_platforms_audited": 18,
+    "swe_sweep_precision_pct": 100.0,
+    "swe_sweep_recall_pct": 100.0,
+    "swe_sweep_repaired_to_zero": 12,
+    "swe_sweep_workspaces": 20,
+    "vc5_name_free_conflict_g0_reuses": 4
+  },
+  "energy_non_mixing_policy": "measured_j != reported_j != est_j != unmetered (never summed across regimes)",
+  "energy_reference_anchors": {
+    "analytical_g0_est_uj": 1,
+    "board_metered_export_run": false,
+    "measured_j_kria_ina260_wca_gate_pj": 11428,
+    "measured_j_thor_ina3221_cold_repo_jepa_net_pj": 357259000000,
+    "measured_j_thor_ina3221_g0_net_pj": 9170
+  },
+  "license": "Apache-2.0 OR MIT",
+  "live_blueprint_hub": "https://scholar.askdavidc.ai/blueprint",
+  "live_cospan_hub": "https://scholar.askdavidc.ai/cospan",
+  "live_fabric_hub": "https://scholar.askdavidc.ai/fabric",
+  "live_factory_hub": "https://scholar.askdavidc.ai/factory",
+  "live_flight_hub": "https://scholar.askdavidc.ai/flight",
+  "live_form_hub": "https://scholar.askdavidc.ai/form",
+  "live_hourglass_hub": "https://scholar.askdavidc.ai/hourglass",
+  "live_kepler_hub": "https://scholar.askdavidc.ai/kepler",
+  "live_omni_hub": "https://scholar.askdavidc.ai/omni",
+  "live_quantum_hub": "https://scholar.askdavidc.ai/quantum",
+  "live_scholar_hub": "https://scholar.askdavidc.ai/nucleus",
+  "live_silicon_hub": "https://scholar.askdavidc.ai/silicon",
+  "live_standards_hub": "https://scholar.askdavidc.ai/standards",
+  "live_substrate_hub": "https://scholar.askdavidc.ai/substrate",
+  "live_surface_hub": "https://scholar.askdavidc.ai/surface",
+  "live_vcs_hub": "https://scholar.askdavidc.ai/vcs",
+  "repository": "https://github.com/openIE-dev/universal-coding-basis",
+  "schema": "openie.ucb.manifest.v16",
+  "version": "1.6.0"
+}

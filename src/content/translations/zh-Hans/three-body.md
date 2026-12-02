@@ -81,29 +81,34 @@ complete: true
 
 *图 1. 三体及其三条接口。示意图。各体绘制为实心，因为每个体单独是连贯的。虚线带是未检验的假设，失效由此产生。提供了一个 [PNG 副本](/figures/three-body/three-bodies.png)。*
 
+上述三条交接边界各自对应一种明确的接口失效模式：（1）理论家到制造者（运行包线与量纲漂移），（2）制造者到使用者（契约漂移与包线复用），以及（3）使用者到理论家（市场选择与硬件彩票鸿沟）。
+
 <div id="31-theorist-to-maker" class="anchor-alias" aria-hidden="true"></div>
+<div id="3-1-theorist-to-maker" class="anchor-alias" aria-hidden="true"></div>
 
-### 3.1 理论家到制造者
+### 3.1 理论家到制造者：运行包线与量纲漂移
 
-理论家的陈述假设了一个域：单位、范围、工作包线、理想化机器。制造者的实现假设该陈述是完整的。当双方都未将包线写下来时，实现只能在一个并非其实际运行环境的世界中是正确的。
+第一种接口失效模式是**运行包线与量纲漂移**。理论家的陈述默认了一个定义域：物理量纲、数值范围、运行包线以及理想化机器。制造者的实现则默认该陈述已经完备。当双方都未将包线与量纲明确记录下来时，所得实现仅在一个并非其实际运行环境的世界中才是正确的。
 
-1999 年火星气候轨道器的损失是教材式的案例。事故调查委员会发现，地面软件提供的推进剂脉冲数据使用英制单位（磅力·秒），而导航软件期望的是公制单位（牛顿·秒），且该错误在巡航阶段累计，导致飞船进入大气层时的高度远低于计划高度[12]。每一方各自完成了自己的工作。单位是一个无人检查的接口假设。
+1999 年火星气候轨道器的损毁是教科书式的案例。事故调查委员会查明，地面软件以英制单位（磅力秒，pound-force seconds）提供推进器冲量数据，而导航软件期望公制单位（牛顿秒，newton seconds）；这一量纲漂移在巡航阶段不断累积，直至探测器以远低于计划的高度冲入火星大气层 [12]。每一方都正确完成了本职工作，而量纲成了一项无人核验的接口假设。
 
 <div id="32-maker-to-user" class="anchor-alias" aria-hidden="true"></div>
+<div id="3-2-maker-to-user" class="anchor-alias" aria-hidden="true"></div>
 
-### 3.2 制造者到使用者
+### 3.2 制造者到使用者：契约漂移与包线复用
 
-制造者发布接口，用户依赖该接口。文档中说明了部分契约，剩余部分则由实现的实际行为决定。Hyrum 的观察给出其后果：只要有足够多的 API 使用者，系统的每一种可观察行为都会被某人依赖，无论契约承诺了什么 [13]。Spolsky 关于泄漏抽象的文章提出互补观点：每个非平凡抽象在某种程度上都会暴露其原本要隐藏的内容 [14]。
+第二种接口失效模式是**契约漂移与包线复用**。制造者发布接口，使用者依赖该接口。文档仅写明了契约的一部分，其余部分则取决于实现碰巧表现出的行为。Hyrum 定律指出了这一后果：只要某个 API 的用户足够多，无论契约承诺了什么，系统的每一种可观测行为最终都会被人依赖 [13]。Spolsky 关于泄漏抽象的论述给出了互补视角：任何非平凡抽象都会在一定程度上暴露其原本试图隐藏的底层细节 [14]。
 
-1996 年 Ariane 5 的首次飞行展示了制造者假设如何传递给新用户。调查委员会发现，来自 Ariane 4 的惯性参考软件将与水平速度相关的 64 位浮点值转换为 16 位有符号整数；在更快的 Ariane 5 轨道上，该值超出范围，转换引发异常，两个参考单元均关闭，发射器在飞行序列开始约 40 秒后解体 [15]。该软件对其编写时的工作包是正确的。工作包是一种随代码一起传播、未被重新声明或检查的接口假设 [15, 16]。
+1996 年阿丽亚娜 5 号（Ariane 5）的首飞展示了制造者的包线假设如何在跨代复用时传递给新用户。调查委员会发现，复用自阿丽亚娜 4 号的惯性基准软件将一个与水平速度相关的 64 位浮点数转换为 16 位有符号整数；在阿丽亚娜 5 号更快的上升弹道上，该数值超出了表示范围，类型转换触发异常，两套基准单元相继关机，运载火箭在飞行序列启动约 40 秒后解体 [15]。该软件对于其最初面向的运行包线是正确的，但这一包线作为未经重申也未经检查的接口假设随代码一同迁移 [15, 16]。
 
-相同的模式也出现在硬件边界。指令集是一种供应商会修订的契约。RISC‑V 的非特权规范列出了若干已批准的基础指令集以及一个日益增长的已批准扩展列表 [17]。Apple 在 2020 年将 Mac 从 Intel 处理器迁移到 Apple silicon，并提供 Rosetta 作为面向早期契约构建的应用程序的翻译层；Apple 的页面还说明，从 macOS 28 起 Rosetta 将仅保留用于某些较旧的游戏 [18]。翻译层本身也是一个有明确终点的接口。软件如果假设指令契约是固定的，就会遇到未预期的修订，解决办法是再添加一个接口层。
+同样的模式也出现在硬件边界。指令集是一份供应商会随时间修订的契约。RISC-V 的非特权规范列出了若干已批准的基础指令集以及不断扩充的已批准扩展列表 [17]。Apple 于 2020 年宣布将 Mac 从 Intel 处理器迁移至 Apple silicon，并提供 Rosetta 作为面向旧契约编译的应用转换层；Apple 支持文档同时指出，自 macOS 28 起 Rosetta 将仅保留用于部分旧款游戏 [18]。转换层本身也是一道带有明确终止期限的接口：把指令契约当作固定不变而编写的软件终将遭遇未曾预料的修订，而补救手段往往只是再叠加一层接口。
 
 <div id="33-user-to-theorist" class="anchor-alias" aria-hidden="true"></div>
+<div id="3-3-user-to-theorist" class="anchor-alias" aria-hidden="true"></div>
 
-### 3.3 使用者到理论家
+### 3.3 使用者到理论家：市场选择与硬件彩票鸿沟
 
-返回路径是最少被检视的环节。用户了解系统实际的行为、失效之处以及他们原本想要询问的内容。除非这些认识以修订后的陈述返回给理论家，否则下一次规格说明仍会重复旧有假设。Zave 与 Jackson 对需求的阐述将这一差距明确化：需求是关于环境的陈述，规格说明是接口层面的陈述，而连接两者的领域知识往往未被书写[19]。Hooker 的“硬件彩票”展示了返回路径的逆向工作方式：研究思路的成败取决于当时可获得的硬件和软件，而非仅凭其本身价值，因此制造者的构建方式决定了理论家能够思考的范围[20]
+第三种接口失效模式是**市场选择与硬件彩票鸿沟**，它位于最缺乏审视的回馈路径上。使用者在实际运行中了解到系统真正做了什么、在何处失效，以及他们原本真正想要表达的需求。然而，商业市场选择过滤了哪些运行反馈能够回流至理论界：除非这些经验以修订后的形式化陈述返回给理论家，否则下一轮规范仍会重复旧假设。Zave 与 Jackson 关于需求工程的分析精准刻画了这一鸿沟：需求是关于环境的陈述，规范是位于接口处的陈述，而连接两者的领域知识往往付诸阙如 [19]。Hooker 提出的“硬件彩票”（hardware lottery）则揭示了该回馈路径的逆向筛选机制：研究思想的兴衰取决于市场上恰好可得的硬件与软件生态，而非仅凭理论优劣，因此制造者造出的工具反过来筛选并限定了理论家能够探索的抽象空间 [20]。
 
 <div id="34-why-the-instability-looks-irreducible" class="anchor-alias" aria-hidden="true"></div>
 
@@ -216,9 +221,11 @@ complete: true
 
 ## 7. 硬件方面
 
-硬件边界是接口假设变为物理现实之处：供电电压、热包络、内存模型、指令契约。第 3.2 节以指令契约为例，说明了制造者接口随时间修订的情况 [17, 18]。如果一个技术栈将硬件视为固定不变，那么其最底层就存在一个未经审查的接口，而命题 2 表明，该处的失配可以波及上方的每一个层级。
+硬件并非软件之下的被动基底，而是一个主动的选择主体：它在物理预算内约束了可实现的计算形态，并筛选出哪些算法抽象能够在工程实践中存续 [20]。硬件边界正是接口假设转化为物理量的所在，涵盖供电电压、热包线、内存模型以及随时间演进的指令契约 [17, 18]。任何把硬件视为静态常量的技术栈都在最底层留下了一道未经检验的接口；依命题 2，该处的失配可向上波及每一层。
 
-在本论文中，硬件侧是一系列待明确化的接口，且硬件结果与软件在相同的准入门槛和相同的能源排名下进入系统。
+经核实的数字信号处理硬件史展示了物理运行包线如何跨代迁移而数学变换保持不变。在德州仪器（Texas Instruments）`SPRU011` 参考指南 [43] 与 *EDN* 1982 年单片 DSP 基准评测系列 [44] 中，`64` 点基 2 复数 `FFT` 在第一代 NMOS 处理器 `TMS32010`（`1982` 年）上耗时 `555 µs`，在第二代 CMOS 处理器 `TMS320C25`（`1986` 年）上缩短至 `217 µs`（得益于单周期硬件乘累加 `MAC` 数据通路与位反转寻址的 `2.56x` 加速，且绝不援引未经核实的亚皮秒级外推），并在 `UCB v1.6.0`（`@ 09e0b85`）的 `SkyWater 130 nm` 版图后 `46,918` 个 MOSFET 的 `BSIM4` `SPICE` 模拟签核中达到 `43 pJ/vec`（`est_j`）[46]。规范化的**周期栈**（*Periodic Stack*）目录将这一物理与计算空间映射为跨越 `34` 个族的 `265` 个原语，其中已填充原语 `33` 个、未闭合结构空位 `232` 个；遵循第 8 节严格的能耗不混用准则（`measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered`），超导涡旋存储器等前沿低温基底被明确标记为解析建模值（`modeled`，`est_j`），绝不冒充外部实测值（`measured_j`）。
+
+由于原始延迟与绝对焦耳数随制程节点而变，`UCB v1.6.0 (@ 09e0b85)`（`N64`：封装于 `u64` 位掩码中的 `8` 个层级、共 `64` 个正交生成元，涵盖 `21` 个 `#![no_std]` crate 与 `302` 种实测语法）[46] 以相对于 Landauer 热力学极限 [45] 的硬件无关倍数来度量效能，即 $300\text{ K}$ 下的 $E / (b \cdot k_B T \ln 2)$（其中 $k_B T \ln 2 \approx 2.871 \times 10^{-21}\text{ J/bit}$）。借此，通过正确性门限的构型排序在跨代硅片间保持不变，同时 `8` 层无损成键规则强制要求任何组合完整保留其触及的每一个层级（`strata_mask(composed) == strata_mask(a) | strata_mask(b)`），从而杜绝跨边界的静默语义泄漏 [46]。
 
 <div id="8-protocols" class="anchor-alias" aria-hidden="true"></div>
 
@@ -269,6 +276,7 @@ complete: true
 | TBP-F3 | 在跨主体协议中，共享表示在区间内定位到的接口失效数量不多于散文文档 | 显式已检查接口能稳定主体间交接的论断 |
 | TBP-F4 | 在泛化协议中，采用默认假设的智能体在匹配默认性能的条件下，通过多样化任务的比率不低于进行检查的智能体 | 命题 4 |
 | TBP-F5 | 对一个运行中系统的接口清单发现了若干失效，其成因无法归因于任何接口假设，且每个主体就其自身模型而言均正确 | 关于不稳定性的接口解释 |
+| TBP-F6 (`TBS-F6`) | 跨越经核实的硬件代际（`TMS32010` `555 µs` -> `TMS320C25` `217 µs` [43, 44] -> `SkyWater 130 nm` `43 pJ/vec` `est_j` [46]），按 $300\text{ K}$ 下的 Landauer 倍数 $E / (b \cdot k_B T \ln 2)$ [45] 计算的效能评分在接口契约未变时逆转了配对 `N64` 内核的相对排序，或者经 `UCB v1.6.0` 验证的组合违反了 `strata_mask(composed) == strata_mask(a) | strata_mask(b)` 却未被拒绝 | 第 7 节的主动硬件选择解释与 8 层无损成键规则（命题 3 与命题 5） |
 
 <div id="10-limits-of-the-argument" class="anchor-alias" aria-hidden="true"></div>
 <div id="10-scope-and-method" class="anchor-alias" aria-hidden="true"></div>
@@ -374,3 +382,11 @@ complete: true
 [41] C. Newcombe, T. Rath, F. Zhang, B. Munteanu, M. Brooker and M. Deardeuff, "How Amazon Web Services uses formal methods," *Communications of the ACM* 58(4), 2015, pp. 66 to 73. doi:10.1145/2699417
 
 [42] A. Kennedy, "Types for Units-of-Measure: Theory and Practice," in *Central European Functional Programming School*, Lecture Notes in Computer Science 6299, Springer, 2010, pp. 268 to 305. doi:10.1007/978-3-642-17685-2_8
+
+[43] Texas Instruments, *TMS32010 and TMS320C25 Digital Signal Processor User's Guides and FFT Application Reports* (`SPRU011`, `64`-point radix-2 complex `FFT` execution benchmarks: `555 µs` on `TMS32010`, 1982-1983; `217 µs` on `TMS320C25`, 1986), Texas Instruments Incorporated, Dallas, TX.
+
+[44] R. H. Cushman, "DSP microprocessors: 64-point complex FFT benchmarks," *EDN* (*Electronic Design News*), 1982-1986 DSP directory series.
+
+[45] R. Landauer, "Irreversibility and heat generation in the computing process," *IBM Journal of Research and Development* 5(3), 1961, pp. 183 to 191. doi:10.1147/rd.53.0183
+
+[46] Open Interface Engineering, "The Universal Coding Basis: An Orthogonal 64-Element Computational Nucleus and Deterministic Design Gate for Software Automation (`UCB v1.6.0 @ 09e0b85`, `21` `#![no_std]` crates, `302` measured grammars, `ucb-quantum` post-layout `46,918`-MOSFET `SkyWater 130 nm` `SPICE` `43 pJ/vec` `est_j`, Landauer-multiple efficacy, and `8`-stratum bonding)," 2026. https://research.openie.dev/papers/universal-coding-basis/ , https://scholar.askdavidc.ai/quantum , https://github.com/openIE-dev/universal-coding-basis
