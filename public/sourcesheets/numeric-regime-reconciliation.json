@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary.sourcesheet.v1",
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-01T16:45:00Z",
+  "generated_at": "2026-12-02T02:00:00Z",
   "study_slug": "numeric-regime-reconciliation",
   "title": "Where Anti-Float and Pro-Float Dogmas Fail: A Four-Regime Numeric Discipline, Systolic Tile Exactness, and Kulisch 4,352-Bit Energy Ledgers",
   "short_title": "Four-Regime Numerics & Kulisch Ledgers",
@@ -662,8 +662,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "bf3f2be1ab3a33dc288b89e5ab1c660132dd7ea6869c3ca3d5235f5f2917f2ec",
-    "ed25519_signature": "afc68e2ac8ed5e5fc54ed0f2ceeb693db041574e68bb53f71419ce855d1a4dcc45b70940dfc2592b6dcb6eb71e30b30f1f6868ae41e43197aa28216668370a00",
+    "blake3_hex": "5524e9d0e39d3a98086c34ad3ddd2c82755050e63f6ff827b9d254dfb976f16b",
+    "ed25519_signature": "b12ccfa9d686f81a7beb8814a15a76af8116a222c83048d169f3d7ceb8833c888aa005b7f670de2251653a1e8d6ab01a137af6d99a2d69c64fc24805a733140a",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

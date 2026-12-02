@@ -14,13 +14,13 @@ const RINGS = [
 ];
 
 const SEVEN_PRIMARY_PAPERS = [
-  { slug: '/papers/liquid-silicon/', sheet: '/sourcesheets/liquid-silicon/', title: 'Liquid Silicon Phase 6 (7 Substrates & CMOS RTL)', kit: 'Kit #11' },
+  { slug: '/papers/liquid-silicon/', sheet: '/sourcesheets/liquid-silicon/', title: 'Liquid Silicon Phase 7 (9 Substrates & Sky130 GDSII)', kit: 'Kit #11' },
   { slug: '/papers/post-posix-single-level-store/', sheet: '/sourcesheets/post-posix-single-level-store/', title: 'Post-POSIX Single-Level Store (2.92 ns)', kit: 'Kit #12' },
   { slug: '/papers/numeric-regime-reconciliation/', sheet: '/sourcesheets/numeric-regime-reconciliation/', title: 'Numeric Regime Reconciliation (Ring R8)', kit: 'Kit #13' },
-  { slug: '/papers/sel4-heterogeneous-hil-consensus/', sheet: '/sourcesheets/sel4-heterogeneous-hil-consensus/', title: '39-PD seL4 + PTP Servo HIL Consensus (H63)', kit: 'Kit #14' },
+  { slug: '/papers/sel4-heterogeneous-hil-consensus/', sheet: '/sourcesheets/sel4-heterogeneous-hil-consensus/', title: '41-PD seL4 + 0 ns PPS0 HIL Consensus (H64)', kit: 'Kit #14' },
   { slug: '/papers/isa-agnostic-computing/', sheet: '/sourcesheets/isa-agnostic-computing/', title: '11-ISA Agnostic Computing & 14 Fabrics', kit: 'Kit #15' },
-  { slug: '/papers/rust-to-lean-six-kernel-extraction/', sheet: '/sourcesheets/rust-to-lean-six-kernel-extraction/', title: 'Rust-to-Lean 6-Kernel MIR Extraction', kit: 'Kit #16' },
-  { slug: '/papers/universal-coding-basis/', sheet: '/sourcesheets/universal-coding-basis/', title: 'Universal Coding Basis (N64 v0.9.0 & Lux)', kit: 'Kit #17' },
+  { slug: '/papers/rust-to-lean-six-kernel-extraction/', sheet: '/sourcesheets/rust-to-lean-six-kernel-extraction/', title: 'Rust-to-Lean 6-Kernel MIR Extraction (155 Thms)', kit: 'Kit #16' },
+  { slug: '/papers/universal-coding-basis/', sheet: '/sourcesheets/universal-coding-basis/', title: 'Universal Coding Basis (UCB v1.0.0 & Lux)', kit: 'Kit #17' },
 ];
 
 const FALSIFIERS = [
@@ -40,33 +40,33 @@ const FALSIFIERS = [
     '0 ULP variance across all permutations (+2.8709267e-21 J recovered exactly vs −1.0 J in naive f64 and −5.96e-8 J in Q24).',
   ],
   [
-    'HC-F4 · 39-PD seL4 H63 Microjoule Conservation & PTP Servo',
-    'Any of the 12 cold power-loss dual-boot runs (696/696 rounds) violates I1 = 128 µJ, introduces >0 writable mappings into passive gates PD #31 / PD #32, or leaves Slot O sub-lattice drift > 0.',
-    '12 / 12 cold reboots (696/696 rounds) pass on 3.70 MiB loader.img (1,210 CapDL objs, 4.25× smaller), 24 zero-RW passive gates, PTP −24,960 ns → 40 ns (624×), and q24_raw_dist_o = 0.',
+    'HC-F4 · 41-PD seL4 H64 Microjoule Conservation, 0 ns PPS0 Trigger & Slot P',
+    'Any of the 12 cold power-loss dual-boot runs (720/720 rounds) violates I1 = 128 µJ, introduces >0 writable mappings into passive gates PD #33 / PD #34, misses 0 ns PPS0 target-time fire atop 40 ns PTP servo, or leaves Slot P drift > 0.',
+    '12 / 12 cold reboots (720/720 rounds) pass on 3.75 MiB 41-PD + 3-VM loader.img, 26 zero-RW passive gates, PTP −24,960 ns → 40 ns (624×) + Synopsys DWMAC4 PPS0 0 ns trigger, and 13-way Slot P q24_raw_dist_p = 0 (prov_p > prov_o, O(1) co-rollback).',
   ],
   [
-    'HC-F5 · Six-Kernel Proof & Tightness Witnesses (107 Quad / 148 Total)',
-    'Any of the 6 independent Lean checkers flags sorryAx, Classical.choice, or ofReduceBool on the 107 Quad-Stack / 148 total choice-free core, or boundary counterexamples fail to trigger.',
-    'All 6 kernels pass across 107 Quad-Stack / 148 total Lean 4.36.0 theorems (7/7 zero-axiom Charon/Aeneas Rust MIR specs; Theorems #104..#107 verified).',
+    'HC-F5 · Six-Kernel Proof & Tightness Witnesses (111 Quad / 155 Total)',
+    'Any of the 6 independent Lean checkers flags sorryAx, Classical.choice, or ofReduceBool on the 111 Quad-Stack / 155 total choice-free core, or boundary counterexamples fail to trigger.',
+    'All 6 kernels pass across 111 Quad-Stack / 155 total Lean 4.36.0 theorems (zero-axiom Charon/Aeneas Rust MIR specs; Horizon H64 theorems verified).',
   ],
 ];
 
 const ld = {
   '@context': 'https://schema.org',
   '@type': 'TechArticle',
-  headline: 'The Silicon Constellation (Horizon H63): Lower Cone of the Hourglass Across 11 ISAs, 14 Fabrics, 39-PD seL4 & R0–R8 Rings',
+  headline: 'The Silicon Constellation (Horizon H64): Lower Cone of the Hourglass Across 11 ISAs, 14 Fabrics, 41-PD seL4, 0 ns PPS0 & R0–R8 Rings',
   url: 'https://research.openie.dev/hardware-constellation/',
   description:
-    'Interactive bridge exploring the lower cone of the Constellation Hourglass at Horizon H63: 11 CPU instruction sets, 14 global accelerator families, 7-substrate Liquid Silicon, Kulisch 4,352-bit exact ledgers, 39-PD GC-minimized seL4 HIL consensus with bidirectional IEEE 1588 PTP servoing, and 107 Quad-Stack / 148 total Lean 4.36.0 theorems.',
+    'Interactive bridge exploring the lower cone of the Constellation Hourglass at Horizon H64 (@ 5eda7bf): 11 CPU instruction sets, 14 global accelerator families, 9-substrate Liquid Silicon, Kulisch 4,352-bit exact ledgers, 41-PD seL4 HIL consensus with multi-graph QnnContext, Synopsys DWMAC4 0 ns PPS0 trigger atop 40 ns PTP servo, 13-way Slot P, and 111 Quad-Stack / 155 total Lean 4.36.0 theorems.',
   author: { '@type': 'Organization', name: 'Open Interface Engineering, Inc.', url: 'https://openie.dev' },
   publisher: { '@type': 'Organization', name: 'Open Interface Engineering, Inc.', url: 'https://openie.dev' },
-  dateModified: '2026-12-01',
+  dateModified: '2026-12-02',
 };
 ---
 
 <Layout
-  title="The Silicon Constellation (Horizon H63): 11 ISAs, 14 Fabrics & 39-PD seL4"
-  description="The lower cone of the Constellation Hourglass at Horizon H63: 11 CPU instruction sets, 14 global compute fabrics, 7-substrate Liquid Silicon, 39-PD GC-minimized seL4 + bidirectional PTP consensus, and 148 Lean 4.36.0 theorems."
+  title="The Silicon Constellation (Horizon H64): 11 ISAs, 14 Fabrics & 41-PD seL4"
+  description="The lower cone of the Constellation Hourglass at Horizon H64 (@ 5eda7bf): 11 CPU instruction sets, 14 global compute fabrics, 9-substrate Liquid Silicon, 41-PD seL4 + 0 ns PPS0 + 40 ns PTP consensus, and 155 Lean 4.36.0 theorems."
 >
   <script slot="head" type="application/ld+json" is:inline set:html={JSON.stringify(ld)} />
 
@@ -93,7 +93,7 @@ const ld = {
     <div class="relative z-10 w-full max-w-6xl mx-auto px-6 md:px-12">
       <div class="flex flex-wrap items-center gap-2.5 mb-7">
         <span class="font-mono text-[10.5px] tracking-[0.16em] uppercase px-3.5 py-1.5 rounded-full bg-brand-amber text-[#090b10] font-bold">
-          Horizon H63 &middot; 39-PD seL4 &middot; 107 Quad / 148 Lean Theorems
+          Horizon H64 (@ 5eda7bf) &middot; 41-PD seL4 &middot; 111 Quad / 155 Lean Theorems
         </span>
         <span class="font-mono text-[11px] px-3.5 py-1.5 rounded-full border border-emerald-400/40 bg-emerald-500/10 text-emerald-300">
           Signed Provenance &middot; Self-Checked
@@ -108,7 +108,7 @@ const ld = {
       </h1>
 
       <p class="mt-7 font-body text-base sm:text-lg md:text-xl text-brand-light leading-[1.8] max-w-3xl">
-        Picture computing as a giant <strong class="text-brand-white">Hourglass</strong>. In the upper cone (<a href="/constellation/" class="text-brand-cyan hover:underline">/constellation/</a> &amp; <a href="/papers/universal-coding-basis/" class="text-brand-cyan hover:underline">N64 v0.9.0</a>), <strong class="text-brand-white">12,117 programming languages</strong> (<strong class="text-brand-cyan">270</strong> measured grammars) narrow onto <strong class="text-brand-amber">131 constructs &amp; 64 irreducible basis atoms</strong>. Here in the lower cone (<code class="text-emerald-300">Horizon H63</code>), that single verified waist fans out across <strong class="text-brand-white">11 CPU instruction sets</strong>, <strong class="text-brand-white">14 global accelerator families</strong>, <strong class="text-brand-cyan">7-substrate Liquid Silicon</strong>, and a <strong class="text-emerald-300">39-PD seL4 Microkit 2.1.0</strong> hypervisor with zero bits of drift.
+        Picture computing as a giant <strong class="text-brand-white">Hourglass</strong>. In the upper cone (<a href="/constellation/" class="text-brand-cyan hover:underline">/constellation/</a> &amp; <a href="/papers/universal-coding-basis/" class="text-brand-cyan hover:underline">UCB v1.0.0</a>), <strong class="text-brand-white">12,117 programming languages</strong> (<strong class="text-brand-cyan">270</strong> measured grammars) narrow onto <strong class="text-brand-amber">131 constructs &amp; 64 irreducible basis atoms</strong>. Here in the lower cone (<code class="text-emerald-300">Horizon H64 @ 5eda7bf</code>), that single verified waist (<code class="text-brand-cyan">ucb-hourglass</code>) fans out across <strong class="text-brand-white">11 CPU instruction sets</strong>, <strong class="text-brand-white">14 global accelerator families</strong>, <strong class="text-brand-cyan">9-substrate Liquid Silicon</strong>, and a <strong class="text-emerald-300">41-PD seL4 Microkit 2.1.0</strong> hypervisor (<code class="text-emerald-300">3.75 MiB</code>, <code class="text-brand-amber">720/720</code> rounds, <code class="text-emerald-300">0 ns PPS0</code> trigger atop <code class="text-brand-cyan">40 ns</code> PTP servo) with zero bits of drift.
       </p>
 
       <div class="hero-cta-row mt-10 flex flex-wrap items-center gap-3.5">
@@ -122,19 +122,19 @@ const ld = {
           href="#sel4-hil"
           class="hero-cta min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-medium px-5 py-3 rounded-full border border-emerald-400/45 bg-emerald-500/10 text-emerald-300 no-underline hover:bg-emerald-500/20 transition-all"
         >
-          39-PD seL4 H63 &amp; 148 Theorems ↓
+          41-PD seL4 H64, 0 ns PPS0 &amp; 155 Theorems ↓
         </a>
         <a
           href="/tutorials/?lab=lab-16-post-posix-kulisch-sel4"
           class="hero-cta min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-medium px-5 py-3 rounded-full border border-brand-cyan/50 bg-brand-cyan/10 text-brand-cyan no-underline hover:bg-brand-cyan/20 transition-all"
         >
-          🎓 Try Lab #16 (Kulisch &amp; H63 PTP) →
+          🎓 Try Lab #16 (Kulisch &amp; H64 PPS0) →
         </a>
         <a
           href="/liquid-silicon/"
           class="hero-cta min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-medium px-5 py-3 rounded-full border border-brand-border bg-white/[0.04] text-brand-white no-underline hover:border-brand-amber/60 transition-all"
         >
-          💧 Liquid Silicon (7 Substrates) →
+          💧 Liquid Silicon (9 Substrates &amp; GDSII) →
         </a>
       </div>
     </div>
@@ -463,106 +463,106 @@ const ld = {
     </div>
   </section>
 
-  <!-- INTERACTIVE WIDGET 2: 39-PD SEL4 H63 HIL CONSENSUS (#sel4-hil) & 6-KERNEL PROOF INSPECTOR (#proof-replay) -->
+  <!-- INTERACTIVE WIDGET 2: 41-PD SEL4 H64 HIL CONSENSUS (#sel4-hil) & 6-KERNEL PROOF INSPECTOR (#proof-replay) -->
   <section id="sel4-hil" aria-labelledby="hil-heading" class="py-16 md:py-24 px-6 md:px-12 border-t border-brand-border/50 scroll-mt-20">
     <div class="max-w-6xl mx-auto space-y-14">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
-        <div class="max-w-3xl">
-          <p class="section-label mb-3">04 &middot; Interactive Widget 2 &middot; Horizon H63 Hardware-in-the-Loop &amp; Proofs</p>
+        <div class="max-w-3xl min-w-0">
+          <p class="section-label mb-3">04 &middot; Interactive Widget 2 &middot; Horizon H64 (@ 5eda7bf) Hardware-in-the-Loop &amp; Proofs</p>
           <h2 id="hil-heading" class="font-display text-2xl sm:text-4xl font-bold text-brand-white tracking-tight">
-            39-PD GC-minimized seL4 + zero-compile QnnContext .bin + bidirectional PTP servo &amp; 148 Lean theorems
+            41-PD seL4 + multi-graph QnnContext .bin + 0 ns PPS0 trigger atop 40 ns PTP servo + Slot P &amp; 155 Lean theorems
           </h2>
           <p class="mt-3 font-body text-sm sm:text-base text-brand-slate leading-relaxed">
-            Inspect how <code class="text-brand-cyan">Horizon H63</code> (<code class="text-brand-light">@ 10060fb</code>) seals 7 live silicon substrates and 17 hardware execution engines into a <code class="text-emerald-300">3.70 MiB 39-PD + 3-VM seL4 Microkit 2.1.0</code> hypervisor (<code class="text-brand-amber">4.25&times; smaller</code>, <code class="text-emerald-300">12/12 cold-reboot = 696/696 rounds</code>, <code class="text-brand-amber">I1 = 128 µJ</code>).
+            Inspect how <code class="text-brand-cyan">Horizon H64</code> (<code class="text-brand-light">@ 5eda7bf</code>, advancing <code class="text-brand-light">H63 @ 10060fb</code>) seals heterogeneous edge silicon into a <code class="text-emerald-300">3.75 MiB 41-PD + 3-VM seL4 Microkit 2.1.0</code> hypervisor (<code class="text-brand-cyan">26</code> zero-write passive gates, <code class="text-emerald-300">720/720 cold-reboot rounds across 12/12 dual-boot runs</code>, <code class="text-brand-amber">I1 = 128 µJ</code>, <code class="text-emerald-300">111 Quad-Stack / 155 total Lean 4.36.0 theorems</code>).
           </p>
         </div>
         <a
           href="/tutorials/?lab=lab-16-post-posix-kulisch-sel4"
           class="min-h-[44px] self-start md:self-auto inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-brand-amber text-[#090b10] font-mono text-xs font-bold no-underline hover:bg-brand-gold transition-colors shrink-0 shadow-md shadow-brand-amber/20"
         >
-          🎓 Open Lab #16 (SLS + Kulisch + H63) →
+          🎓 Open Lab #16 (SLS + Kulisch + H64) →
         </a>
       </div>
 
       <!-- Part A: #sel4-hil Interactive Pipeline Inspector -->
       <div class="glass-card p-6 sm:p-9 rounded-3xl border border-brand-border space-y-6">
         <div class="flex flex-wrap items-center justify-between gap-3">
-          <div class="flex flex-wrap gap-2.5" role="tablist" aria-label="H63 Hardware-in-the-Loop pipeline stages">
+          <div class="flex flex-wrap gap-2.5" role="tablist" aria-label="H64 Hardware-in-the-Loop pipeline stages">
             <button type="button" role="tab" aria-selected="true" data-hil-tab="qcm" class="hc-hil-btn min-h-[44px] px-4 py-2 rounded-full font-mono text-xs bg-brand-amber text-[#090b10] border border-brand-amber font-bold cursor-pointer">
-              1 · QCM6490 (QnnContext .bin + OpSDotAccSat + WG4)
+              1 · QCM6490 PD #33 (Multi-Graph QnnContext + Wave-128 + WG5)
             </button>
             <button type="button" role="tab" aria-selected="false" data-hil-tab="alif" class="hc-hil-btn min-h-[44px] px-4 py-2 rounded-full font-mono text-xs bg-white/[0.03] text-brand-light border border-brand-border hover:text-brand-white cursor-pointer">
-              2 · Alif DK-E7 (Quad-Epoch AES + 8-Stage Vela + Bidir PTP)
+              2 · Alif E7 PD #34 (Penta-AES + 9-Stage Vela + 0 ns PPS0 / 40 ns PTP)
             </button>
             <button type="button" role="tab" aria-selected="false" data-hil-tab="sel4" class="hc-hil-btn min-h-[44px] px-4 py-2 rounded-full font-mono text-xs bg-white/[0.03] text-brand-light border border-brand-border hover:text-brand-white cursor-pointer">
-              3 · 39-PD GC seL4 + Slot O Exact Closure (3.70 MiB)
+              3 · 41-PD seL4 + 13-Way Slot P Closure (3.75 MiB)
             </button>
           </div>
           <span class="font-mono text-xs px-3 py-1.5 rounded-full border border-emerald-400/40 bg-emerald-500/10 text-emerald-300 font-semibold">
-            12 / 12 Cold Dual-Boot Runs · 696 / 696 Rounds
+            12 / 12 Cold Dual-Boot Runs · 720 / 720 Rounds
           </span>
         </div>
 
         <div data-hil-panel="qcm" class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4 border-t border-brand-border">
-          <div>
-            <div class="font-mono text-xs font-bold text-brand-amber mb-1.5">Zero-Compile QnnContext .bin (2.47×–2.69× Faster)</div>
+          <div class="min-w-0">
+            <div class="font-mono text-xs font-bold text-brand-amber mb-1.5">Multi-Graph Shared QnnContext .bin (2.07× Faster)</div>
             <p class="font-body text-xs sm:text-sm text-brand-light leading-relaxed m-0">
-              Serializes the 17-node Stage-7 graph into persistent <code class="text-brand-cyan">13,120 B waios_h63_qnn_s7_ctx17.bin</code> (<code class="text-brand-light">CRC 0x4c89c6e2, ver = 3</code>), cold-hydrating via <code class="text-brand-cyan">QnnContext_createFromBinary</code> in <strong class="text-emerald-300">466&ndash;506 µs</strong> vs. <code class="text-brand-light">1,152&ndash;1,253 µs</code> for <code class="text-brand-light">.dlc</code> IR compilation.
+              Unifies <code class="text-brand-cyan">numGraphs = 2</code> (<code class="text-brand-light">34</code> ops) inside a shared <code class="text-brand-cyan">25,544 B QnnContext .bin</code> hydrating in <strong class="text-emerald-300">1,334&ndash;1,704 µs</strong> (<code class="text-brand-amber">2.07&times; faster</code> than dual <code class="text-brand-light">.dlc</code> compilation; <code class="text-brand-light">466&ndash;506 µs</code> single-graph in H63).
             </p>
           </div>
-          <div>
-            <div class="font-mono text-xs font-bold text-brand-cyan mb-1.5">Direct Signed SPIR-V 1.6 OpSDotAccSat (4454)</div>
+          <div class="min-w-0">
+            <div class="font-mono text-xs font-bold text-brand-cyan mb-1.5">Adreno 643 Wave-128 Subgroup Scan &amp; OpSDotAccSat</div>
             <p class="font-body text-xs sm:text-sm text-brand-light leading-relaxed m-0">
-              <code class="text-brand-cyan">Adreno 643</code> executes native signed <code class="text-brand-cyan">OpSDotAccSat</code> (<code class="text-brand-light">sdot = 74</code>) in lockstep with <code class="text-brand-light">OpSUDotAccSat (41)</code>, <code class="text-brand-light">OpUDotAccSat (176)</code>, <code class="text-brand-light">FP16 Wave-128 (140.9 µs)</code>, and <code class="text-brand-cyan">Hexagon v68 HVX-128B</code> (<strong class="text-brand-white">69 µs</strong>, <code class="text-emerald-300">qflags = 0x1FFFF</code>).
+              <code class="text-brand-cyan">Adreno 643</code> runs a <code class="text-brand-cyan">Wave-128</code> cooperative subgroup scan (<strong class="text-emerald-300">scan_s8 = 463</strong>) in lockstep with signed SPIR-V 1.6 <code class="text-brand-light">OpSDotAccSat (4454, sdot = 74)</code> and <code class="text-brand-cyan">Hexagon v68 HVX-128B</code> (<strong class="text-brand-white">69 µs</strong>).
             </p>
           </div>
-          <div>
-            <div class="font-mono text-xs font-bold text-emerald-300 mb-1.5">WAIOSWG4 0-Hop 6-Capsule Tunnel → PD #31</div>
+          <div class="min-w-0">
+            <div class="font-mono text-xs font-bold text-emerald-300 mb-1.5">WAIOSWG5 7-Capsule Tunnel → PD #33 (0x88CD WAIOSMGQ)</div>
             <p class="font-body text-xs sm:text-sm text-brand-light leading-relaxed m-0">
-              Seals 6 hardware capsules (<code class="text-brand-light">768 B</code> AEAD payload inside one unfragmented <code class="text-brand-light">1,414&ndash;1,415 B &lt; 1,472 B</code> Wi-Fi MTU frame, <code class="text-emerald-300">rx_ttl = 64</code>) into zero-write <code class="text-brand-cyan">PD #31 adreno_qnn_ctx_gate</code> (<code class="text-brand-light">0x88CB WAIOSCTX</code>).
+              Seals 7 hardware capsules inside one unfragmented <strong class="text-emerald-300">1,422 B &lt; 1,472 B</strong> Wi-Fi MTU frame (<code class="text-brand-cyan">WAIOSWG5</code>) directly into zero-write passive gate <code class="text-brand-cyan">PD #33</code> (<code class="text-brand-light">0x88CD WAIOSMGQ</code>).
             </p>
           </div>
         </div>
 
         <div data-hil-panel="alif" hidden class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4 border-t border-brand-border">
-          <div>
-            <div class="font-mono text-xs font-bold text-brand-amber mb-1.5">Quad-Epoch OSPI0 AES-128 Key Rotation</div>
+          <div class="min-w-0">
+            <div class="font-mono text-xs font-bold text-brand-amber mb-1.5">Penta-Epoch OSPI0 AES-128 Key Rotation (5 Key Slots)</div>
             <p class="font-body text-xs sm:text-sm text-brand-light leading-relaxed m-0">
-              <code class="text-brand-cyan">SE-RTSS MHU0</code> rotates four pairwise-distinct <code class="text-brand-cyan">AES-128</code> hardware key slots (<code class="text-brand-light">0x00001115 → 0x00041115 → 0x000C1115 → 0x001C1115</code>, <code class="text-emerald-300">keyrot4 = 0x83041091</code>) across <code class="text-brand-light">0xA0001000..4000</code>.
+              <code class="text-brand-cyan">Alif E7 SE-RTSS MHU0</code> advances H63&rsquo;s quad-epoch rotation to a <strong class="text-brand-white">penta-epoch OSPI0 AES-128</strong> hardware schedule across <code class="text-emerald-300">5 pairwise-distinct key slots</code> with zero plaintext flash exposure.
             </p>
           </div>
-          <div>
-            <div class="font-mono text-xs font-bold text-brand-cyan mb-1.5">8-Stage Arm Vela (26 Ops · 12,544 MACs)</div>
+          <div class="min-w-0">
+            <div class="font-mono text-xs font-bold text-brand-cyan mb-1.5">9-Stage Arm Vela 5.2.0 (30 Ops · 14,656 MACs)</div>
             <p class="font-body text-xs sm:text-sm text-brand-light leading-relaxed m-0">
-              Feeds <code class="text-brand-cyan">Ethos-U55-256</code> (<code class="text-brand-light">16,061</code> HP cyc) and <code class="text-brand-cyan">Ethos-U55-128</code> (<code class="text-brand-light">6,660</code> HE cyc; <code class="text-brand-light">432</code> concurrent cyc) across an 8-stage pipeline with <strong class="text-emerald-300">0% CPU fallback</strong>.
+              Drives concurrent <code class="text-brand-cyan">Ethos-U55-256</code> and <code class="text-brand-cyan">Ethos-U55-128</code> microNPUs across a <strong class="text-brand-white">9-stage Arm Vela 5.2.0</strong> schedule (<code class="text-brand-light">30</code> ops, <code class="text-brand-light">14,656</code> MACs) with <strong class="text-emerald-300">0% CPU fallback</strong>.
             </p>
           </div>
-          <div>
-            <div class="font-mono text-xs font-bold text-emerald-300 mb-1.5">Bidirectional IEEE 1588-2008 PTP Servo (624×)</div>
+          <div class="min-w-0">
+            <div class="font-mono text-xs font-bold text-emerald-300 mb-1.5">Synopsys DWMAC4 PPS0 0 ns Trigger + 40 ns PTP Servo</div>
             <p class="font-body text-xs sm:text-sm text-brand-light leading-relaxed m-0">
-              <code class="text-brand-cyan">Synopsys DWMAC</code> captures TX (<code class="text-brand-light">TTSS</code>) + RX Context (<code class="text-brand-light">CTXT</code>, 23 descs), driving clock offset from <strong class="text-rose-300">−24,960 ns</strong> down to <strong class="text-emerald-300">40 ns</strong> (<code class="text-brand-amber">624&times; convergence</code>, <code class="text-brand-light">4,520 ns</code> path delay) across 10 J28 EtherTypes into <code class="text-brand-cyan">PD #32</code> (<code class="text-brand-light">0x88CC</code>).
+              Builds directly atop <code class="text-brand-cyan">H63</code>&rsquo;s bidirectional IEEE 1588-2008 PTP servo (<strong class="text-rose-300">−24,960 ns</strong> &rarr; <strong class="text-emerald-300">40 ns</strong>, <code class="text-brand-amber">624&times; convergence</code>) in <code class="text-brand-cyan">H64</code>: <code class="text-brand-cyan">Synopsys DWMAC4</code> arms the hardware <strong class="text-brand-white">PPS0 target-time trigger</strong> for <strong class="text-emerald-300">0 ns fire latency</strong> into zero-write <code class="text-brand-cyan">PD #34</code> (<code class="text-brand-light">0x88CE WAIOSPPS</code>).
             </p>
           </div>
         </div>
 
         <div data-hil-panel="sel4" hidden class="space-y-5 pt-4 border-t border-brand-border">
           <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div>
-              <div class="font-mono text-xs font-bold text-brand-amber mb-1.5">3.70 MiB GC-Minimized Image (4.25× Smaller)</div>
+            <div class="min-w-0">
+              <div class="font-mono text-xs font-bold text-brand-amber mb-1.5">3.75 MiB 41-PD + 3-VM seL4 Image (26 Passive Gates)</div>
               <p class="font-body text-xs sm:text-sm text-brand-light leading-relaxed m-0">
-                Linking all <code class="text-brand-cyan">39</code> <code class="text-brand-light">Microkit 2.1.0</code> PDs with <code class="text-brand-light">--gc-sections</code> shrinks <code class="text-brand-light">loader.img</code> from <code class="text-brand-light">15.72 MiB (4,225 objs)</code> to <strong class="text-emerald-300">3.70 MiB (1,210 CapDL objs)</strong> with <code class="text-brand-cyan">24</code> zero-RW passive gates and <code class="text-emerald-300">ppcall = 45.4 µs</code>.
+                GC-minimized <code class="text-brand-cyan">41-PD + 3-VM</code> <code class="text-brand-light">seL4 Microkit 2.1.0</code> image fits in <strong class="text-emerald-300">3.75 MiB</strong> with <code class="text-brand-cyan">26</code> zero-write passive gates (<code class="text-emerald-300">rwMapCount == 0</code>) across <strong class="text-brand-white">720/720 cold-reboot rounds</strong> (<code class="text-brand-light">12/12</code> dual-boot runs).
               </p>
             </div>
-            <div>
-              <div class="font-mono text-xs font-bold text-brand-cyan mb-1.5">12-Way JOUARENA Slot O Exact Q12/Q24 Closure</div>
+            <div class="min-w-0">
+              <div class="font-mono text-xs font-bold text-brand-cyan mb-1.5">13-Way Slot P Dual-Orthogonal Epoch-Freshness Closure</div>
               <p class="font-body text-xs sm:text-sm text-brand-light leading-relaxed m-0">
-                Stamping Epoch-27 provenance into the upper 56 bits of <code class="text-brand-cyan">bu_o[0..63]</code> achieves distinct lineage (<code class="text-brand-light">crc_o = 0xaa579a61</code>) with <strong class="text-emerald-300">q24_raw_dist_o = 0</strong> and <strong class="text-emerald-300">q12_subdist_o = 0 &lt; 512</strong>.
+                Extends JOUARENA to <strong class="text-brand-white">13-way Slot P</strong> dual-orthogonal epoch-freshness closure with <strong class="text-emerald-300">q24_raw_dist_p = 0</strong>, monotone lineage <strong class="text-emerald-300">prov_p &gt; prov_o</strong>, and <strong class="text-brand-amber">O(1) co-rollback</strong>.
               </p>
             </div>
-            <div>
-              <div class="font-mono text-xs font-bold text-emerald-300 mb-1.5">Exact I1 = 128 µJ Across 39 PDs &amp; 3 VMs</div>
+            <div class="min-w-0">
+              <div class="font-mono text-xs font-bold text-emerald-300 mb-1.5">Exact I1 = 128 µJ &amp; 111 Quad / 155 Lean Theorems</div>
               <p class="font-body text-xs sm:text-sm text-brand-light leading-relaxed m-0">
-                Theorem <code class="text-brand-cyan">#107</code> (<code class="text-brand-light">0 axioms</code>) certifies exact <strong class="text-emerald-300">128 µJ</strong> Cinder conservation across all <code class="text-brand-light">39</code> PDs and <code class="text-brand-light">3</code> VMs (<code class="text-brand-light">24</code> passive gates = <code class="text-emerald-300">+0 µJ</code>) over <code class="text-brand-amber">696/696</code> dual-boot rounds.
+                Machine-checked across <strong class="text-brand-white">111 Quad-Stack / 155 total Lean 4.36.0 theorems</strong> (<code class="text-brand-light">0 sorry, 0 axioms</code>), preserving exact <strong class="text-emerald-300">128 µJ</strong> Cinder conservation across all <code class="text-brand-light">41</code> PDs and <code class="text-brand-light">3</code> VMs (<code class="text-brand-light">26</code> passive gates = <code class="text-emerald-300">+0 µJ</code>).
               </p>
             </div>
           </div>
@@ -582,7 +582,7 @@ const ld = {
             </h3>
           </div>
           <span class="font-mono text-xs px-3.5 py-1.5 rounded-full bg-brand-cyan/15 border border-brand-cyan/40 text-brand-cyan font-bold">
-            107 Quad-Stack / 148 H63 Theorems · 7/7 MIR Specs · 0 sorry
+            111 Quad-Stack / 155 H64 Theorems · 7/7 MIR Specs · 0 sorry
           </span>
         </div>
 
@@ -690,7 +690,7 @@ const ld = {
             🌌 /constellation/ →
           </a>
           <a href="/liquid-silicon/" class="min-h-[44px] inline-flex items-center font-mono text-xs px-4 py-2 rounded-full border border-brand-amber/45 text-brand-amber no-underline hover:bg-brand-amber/10">
-            💧 /liquid-silicon/ (7 Substrates) →
+            💧 /liquid-silicon/ (9 Substrates &amp; GDSII) →
           </a>
           <a href="/automation-pipelines/" class="min-h-[44px] inline-flex items-center font-mono text-xs px-4 py-2 rounded-full border border-brand-border text-brand-light no-underline hover:text-brand-white">
             ⚙️ /automation-pipelines/ →
@@ -759,8 +759,8 @@ const ld = {
         { kind: 'fabric', short: 'F1 · TPUs', title: 'Family 1 · TPUs & Systolic ASICs', sub: 'Google TPU v5e/v6e Trillium · AWS Trainium · Coral', ring: 'R3 MXINT8 (K_tile ≤ 512)', endian: '128×128 / 256×256 Systolic MXU', telemetry: 'unmetered · Cloud PJRT Pure-Rust', status: 'Live TPU v6e 0-ULP Verified', hash: '97f606b7dc03…68019fd', desc: 'Partitioning K_tile ≤ 512 keeps |sum| ≤ 8,258,048 < 2^24 so BF16→FP32 systolic arrays match integer NPUs with zero float drift.' },
         { kind: 'fabric', short: 'F2 · LPUs/WSE', title: 'Family 2 · LPUs, Wafer-Scale & Dataflow', sub: 'Groq LPU · Cerebras WSE-3 · SambaNova RDU · Tenstorrent Tensix', ring: 'R1 E8 · R3 INT8 · R4 RNS', endian: 'Deterministic On-Wafer / Tile SRAM', telemetry: 'unmetered · Deterministic SRAM', status: 'API + Koyeb Tensix Connected', hash: '75c803d6c118a46f…', desc: 'Compiler-scheduled SRAM streams and 5-RISC-V Tensix tiles eliminate cache misses and run sub-2-bit Block64 / E8 tiles in SRAM.' },
         { kind: 'fabric', short: 'F3 · GPUs', title: 'Family 3 · Global SIMT & Matrix GPUs', sub: 'NVIDIA Blackwell · AMD CDNA/RDNA · Apple Metal · Adreno 643', ring: 'R3 · R8 WGSL Butterfly', endian: '4-Vendor Workgroup SRAM', telemetry: 'measured_j (Thor) · reported_j (AMU/RAPL/PMIC)', status: '4/4 Vendor GPU Quorum Live', hash: '75c803d6c118a46ff6983589f1f896850f2a969da32ec10fe57000095b272639', desc: 'Fused on-chip SRAM T-MAC + 9-layer Pythagorean Butterfly shader achieves 33.3×–46.3× speedup with 0-bit cross-vendor divergence.' },
-        { kind: 'fabric', short: 'F4 · Edge NPUs', title: 'Family 4 · Client & Edge Tile NPUs', sub: 'AMD XDNA 2 · Qualcomm Hexagon HVX/QNN .bin · Apple ANE · Hailo-8', ring: 'R3 INT8 SDOT · R0 LUT16', endian: 'VLIW / Spatial NPU Tiles', telemetry: 'reported_j · PMIC / XRT', status: 'Live H63 (466–506 µs QnnContext .bin + 69 µs WHVD)', hash: 'WAIOSCTX 0x70121d14aa5444ae', desc: 'Zero-compile 13,120 B QnnContext .bin (2.47×–2.69× faster than .dlc), Adreno 643 direct signed OpSDotAccSat (4454), Hexagon v68 HVX-128B, and 32-core Apple ANE.' },
-        { kind: 'fabric', short: 'F5 · FPGAs', title: 'Family 5 · FPGAs, CGRAs & CMOS RTL', sub: 'Kria KV260 XCK26 · Artix-7 · Yosys 81,431-Cell liquid_silicon_pe', ring: 'R0 LUT6 + R3 Dual-INT8 + CMOS PE', endian: 'Bit-Exact Verilog-2005 RTL', telemetry: 'measured_j · TI INA260 SOM Shunt', status: 'Live /dev/uio4 + Icarus 512/512 Lanes', hash: 'b46fa3c15ffebac5… (liquid_silicon_pe)', desc: 'Unites multiplierless 15,833 B Verilog-2005 liquid_silicon_pe (81,431 CMOS cells, 0 DSP48, II=1) with borrow-compensated 2×INT8 DSP48E2 slices.' },
+        { kind: 'fabric', short: 'F4 · Edge NPUs', title: 'Family 4 · Client & Edge Tile NPUs', sub: 'AMD XDNA 2 · Qualcomm Multi-Graph QnnContext .bin · Apple ANE · Hailo-8', ring: 'R3 INT8 SDOT · R0 LUT16', endian: 'VLIW / Spatial NPU Tiles', telemetry: 'reported_j · PMIC / XRT', status: 'Live H64 (numGraphs=2 25,544B 2.07× + Wave-128 scan_s8=463)', hash: 'WAIOSMGQ 0x88CD · PD #33', desc: 'Multi-graph shared 25,544 B QnnContext .bin (numGraphs=2, 34 ops, 1,334–1,704 µs = 2.07× faster), Adreno 643 Wave-128 subgroup scan (scan_s8=463) + OpSDotAccSat, Hexagon v68 HVX-128B (69 µs), and WAIOSWG5 7-capsule tunnel (1,422 B < 1,472 B MTU).' },
+        { kind: 'fabric', short: 'F5 · FPGAs/GDSII', title: 'Family 5 · FPGAs, CMOS RTL & Sky130 GDSII', sub: 'Kria KV260 · Artix-7 177.71MHz · iCE40 133.51MHz · SkyWater 130nm GDSII', ring: 'R0 LUT6 + R3 Dual-INT8 + Sky130 PE', endian: 'Bit-Exact RTL, Dual-FPGA & 67,600 µm² GDSII', telemetry: 'measured_j (INA260/INA238) · est_j (226.75 pJ/vec)', status: 'Live Dual 0-DSP FPGAs + 80-Step Sky130 GDSII (DRC/LVS=0)', hash: 'fb5b26da… (.gds 4,945,244 B) + 2^32 SMT', desc: 'Spans 81,431-cell CMOS RTL, live Artix-7 (177.71 MHz, 793 LUTs, 0 DSPs) & iCE40 (133.51 MHz, 768 LUT4s, 0 DSPs) bitstreams, 80-step SkyWater 130nm GDSII wafer sign-off (100 MHz 9-corner PVT, DRC=LVS=Antenna=0), and exhaustive 2^32 SMT proof.' },
         { kind: 'fabric', short: 'F6 · DPUs/NICs', title: 'Family 6 · In-Network DPUs & SmartNICs', sub: 'NVIDIA BlueField-3 RISC-V DPA · Pensando P4 · AWS Nitro', ring: 'R0 BenesLUT6 · R5 Tropical', endian: '400G–800G Match-Action Wire', telemetry: 'unmetered · Line-Rate Gate', status: 'Nitro Connected · P4 Minterm Map', hash: 'a541323b…46f0', desc: 'Compiles BenesLUT6 authority gates and Tropical routing tables into NIC pipelines before untrusted packets reach host DRAM.' },
         { kind: 'fabric', short: 'F7 · DRAM-PIM', title: 'Family 7 · Processing-in-Memory (PIM)', sub: 'UPMEM 2,560-DPU DDR4 · SK Hynix GDDR6-AiM · HBM-PIM', ring: 'R0 LUT6 · R1 E8 · R4 RNS', endian: '32-bit Bank-Local RISC WRAM', telemetry: 'unmetered · >2 TB/s Internal BW', status: 'LLVM #![no_std] Target Ready', hash: 'b362d29ac9b0a57f…', desc: 'Executes 10,240-bit morphic XOR+POPCNT scans and carry-free RNS inside DRAM banks without crossing the CPU memory bus.' },
         { kind: 'fabric', short: 'F8 · QPUs', title: 'Family 8 · Quantum QPUs (6 Modalities)', sub: 'IonQ Forte · IBM Heron r2 · QuEra Aquila · Quandela · D-Wave', ring: 'R7 Propose & Certify C(z*)=1', endian: 'Qubit Shot → Exact Int Witness', telemetry: 'unmetered · QPU Shot + Digital Gate', status: 'AWS Braket + Scaleway + IBM Connected', hash: 'H_res = 0 Certified Witness', desc: 'Treats trapped-ion, superconducting, neutral-atom, and photonic QPUs as low-energy proposers gated by deterministic polynomial verifiers.' },
@@ -769,7 +769,7 @@ const ld = {
         { kind: 'fabric', short: 'F11 · p-Bit', title: 'Family 11 · Thermodynamic p-Bit Silicon', sub: 'Extropic X-0 / Z-1 · Normal Computing CN101', ring: 'R7 Gibbs / Boltzmann + Certifier', endian: 'k_B T Thermal Fluctuation Sampler', telemetry: 'unmetered · Gibbs Conformance Gate', status: 'wai-quantum-landscape-fpga Parity', hash: 'H_res = 0 Certified Sample', desc: 'Harnesses sub-threshold thermal transistor noise to propose Ising/Boltzmann states verified by deterministic integer energy gates.' },
         { kind: 'fabric', short: 'F12 · FHE/TEE', title: 'Family 12 · ZKP VPUs, FHE & Confidential TEEs', sub: 'Intel TDX · AMD SEV-SNP · NVIDIA CC · Fabric VPU · ICICLE', ring: 'R4 Finite-Field NTT · R0 TFHE', endian: 'Goldilocks / BabyBear / Mersenne31', telemetry: 'reported_j · Attested Silicon Quote', status: 'GCP TDX/SEV-SNP + Nitro Live', hash: 'COSE_Sign1 + XMSS Sealed', desc: 'Seals hardware provenance quotes and maps R0 BenesLUT6 gates directly onto TFHE programmable bootstrapping.' },
         { kind: 'fabric', short: 'F13 · Wetware', title: 'Family 13 · Biocomputing & Organoid MEA', sub: 'FinalSpark Neuroplatform · Cortical Labs CL1', ring: 'R7 Strictly Contained Proposal Only', endian: 'Multi-Electrode Spike Trains', telemetry: 'unmetered · Zero Runtime Authority', status: 'R7 Containment Boundary', hash: 'C(z*) == 1 Mandatory Gate', desc: 'Demonstrates the outer boundary of R7: even biological spike reservoirs can propose candidates safely when C(z*) holds 100% authority.' },
-        { kind: 'fabric', short: 'F14 · MicroNPUs', title: 'Family 14 · Bare-Metal MCUs & Dual MicroNPUs', sub: 'Alif DK-E7 Cortex-M55 + Dual Ethos-U55 · RP2350 · ESP32-P4', ring: 'R0 · R2 PoT · R3 Vela INT8', endian: '32-bit Cycle-Exact SRAM / MRAM', telemetry: 'unmetered · Bidir IEEE 1588-2008 PTP', status: 'Live H63 HIL (8-Stage Vela + 40 ns PTP)', hash: 'WAIOSSRV 0x961c78cefed12e3e', desc: 'Quad-epoch OSPI0 AES-128 + concurrent Ethos-U55-256 || U55-128 8-stage Vela (26 ops, 12,544 MACs) + bidirectional PTP servo (−24,960 ns → 40 ns = 624×) into 39-PD seL4.' },
+        { kind: 'fabric', short: 'F14 · MicroNPUs', title: 'Family 14 · Bare-Metal MCUs & Dual MicroNPUs', sub: 'Alif DK-E7 Cortex-M55 + Dual Ethos-U55 · RP2350 · ESP32-P4', ring: 'R0 · R2 PoT · R3 Vela INT8', endian: '32-bit Cycle-Exact SRAM / MRAM', telemetry: 'unmetered · PPS0 0 ns + Bidir PTP 40 ns', status: 'Live H64 HIL (9-Stage Vela 5.2.0 + 0 ns PPS0 + 40 ns PTP)', hash: 'WAIOSPPS 0x88CE · PD #34', desc: 'Penta-epoch OSPI0 AES-128 (5 key slots) + concurrent Ethos-U55-256 || U55-128 9-stage Vela 5.2.0 (30 ops, 14,656 MACs, 0% CPU fallback) + Synopsys DWMAC4 PPS0 hardware target-time trigger (0 ns fire latency) atop H63 bidirectional PTP servo (−24,960 ns → 40 ns = 624×) into 41-PD seL4.' },
       ];
 
       var orbCv = document.getElementById('hc-orbital-chart');

@@ -8319,8 +8319,8 @@
       "study_id": "liquid-silicon",
       "flagship_slug": "liquid-silicon",
       "canonical_id": "art:easyread:liquid-silicon:0e182c8f82c8437f",
-      "short_title": "Liquid Silicon: 4-Vendor GPU & Mill-Core",
-      "easy_title": "One Exact Kernel Across Four Rival GPUs and Fast Lookup Cores",
+      "short_title": "Liquid Silicon Phase 7: SKY130A GDSII, 2^32 SMT & Titans",
+      "easy_title": "From One Exact GPU Kernel to a Verified SkyWater 130nm Chip Mask",
       "category": "Hardware, Silicon & OS",
       "reading_level": "Easy Read · One Idea Per Sentence · Zero Unexplained Acronyms",
       "wcag_level": "WCAG 2.2 AA",
@@ -8334,20 +8334,20 @@
         {
           "unicode": "⚡",
           "core_word": "solid",
-          "label": "Repeated work turns into 53x faster lookup cores"
+          "label": "3,051-byte core passes all 80 LibreLane steps into a 4.95 MB SKY130A GDSII mask"
         },
         {
           "unicode": "🛡️",
           "core_word": "clean",
-          "label": "Unused memory is wiped to zero under seL4"
+          "label": "All 4.29 billion 32-bit inputs proven exact by Bitwuzla and Z3 solvers"
         }
       ],
       "one_idea_sentences": [
-        "Graphics chips from Apple, AMD, NVIDIA, and Qualcomm usually give slightly different decimal answers.",
-        "Liquid Silicon keeps integer math inside fast on-chip memory so all four chips match bit for bit.",
-        "When tasks repeat, the system freezes them into compact lookup cores that cut Jetson Thor board energy 42 times.",
-        "Preparing four likely next steps lets matching answers finish in under five microseconds.",
-        "Bare-metal seL4 safety domains wipe unused memory back to zero right away."
+        "Graphics chips from Apple, AMD, NVIDIA, and Qualcomm run one integer kernel and match bit for bit.",
+        "Our 3,051-byte hardware core passed all 80 LibreLane checks into a 4.95-megabyte SkyWater 130-nanometer wafer mask with zero design errors.",
+        "Two open FPGA boards run the same multiplier-free core at 177.71 megahertz on Artix-7 and 133.51 megahertz on iCE40.",
+        "Math solvers Bitwuzla and Z3 checked all four billion 32-bit inputs and found zero mismatches.",
+        "Online Titans adaptation reaches 100 percent draft acceptance and cuts Jetson Thor shunt energy 2.62 times."
       ]
     },
     {
@@ -8424,8 +8424,8 @@
       "study_id": "sel4-heterogeneous-hil-consensus",
       "flagship_slug": "sel4-heterogeneous-hil-consensus",
       "canonical_id": "art:easyread:sel4-heterogeneous-hil-consensus:459bdb7f5094985d",
-      "short_title": "37-PD seL4 Edge HIL & 6-Engine Lockstep",
-      "easy_title": "Six Chip Engines Checked Safely by Read-Only Safety Domains",
+      "short_title": "Horizon H64: 41-PD seL4, Adreno Wave-128 & 0 ns PPS0",
+      "easy_title": "Forty-One Safety Domains and Zero-Nanosecond Hardware Clock Triggers",
       "category": "Hardware, Silicon & OS",
       "reading_level": "Easy Read · One Idea Per Sentence · Zero Unexplained Acronyms",
       "wcag_level": "WCAG 2.2 AA",
@@ -8434,25 +8434,25 @@
         {
           "unicode": "🔒",
           "core_word": "readonly",
-          "label": "22 safety gates read results without write access"
+          "label": "26 safety gates read results with zero shared write access"
         },
         {
           "unicode": "🤝",
           "core_word": "agree",
-          "label": "Six chip engines on one board match to the exact bit"
+          "label": "41 seL4 domains pass 720 of 720 cold-reboot consensus rounds"
         },
         {
           "unicode": "⏱️",
           "core_word": "timed",
-          "label": "Dual neural cores stamp exact hardware network time"
+          "label": "Hardware comparator fires PPS0 at 0 ns target-time jitter"
         }
       ],
       "one_idea_sentences": [
-        "Modern edge boards contain six different kinds of processors on a single chip.",
-        "Normally those processors give slightly different answers and share unsafe memory.",
-        "Under the seL4 microkernel, 22 read-only safety domains check every answer without touching shared memory.",
-        "All six Qualcomm engines and two Alif neural cores agree bit for bit across 12 cold reboots.",
-        "One hundred forty-four computer-checked Lean theorems verify the math and the 128-microjoule budget."
+        "Horizon H64 isolates 41 protection domains inside a 3.75-mebibyte seL4 microkernel image.",
+        "Twenty-six read-only safety gates verify 720 out of 720 cold-reboot consensus rounds without write access.",
+        "Qualcomm QCM6490 runs cached neural graphs 2.07 times faster alongside an Adreno Wave-128 GPU scan.",
+        "Alif Ensemble E7 rotates five flash encryption keys, runs nine neural stages, and fires a zero-nanosecond hardware clock trigger.",
+        "One hundred fifty-five computer-checked Lean 4.36.0 theorems verify 13-way Slot P agreement."
       ]
     },
     {
@@ -8527,26 +8527,26 @@
     },
     {
       "study_id": "universal-coding-basis",
-      "easy_title": "64 Software Building Blocks and a Fast Design Check",
+      "easy_title": "UCB v1.0.0: 64 Software Building Blocks, Five Native Targets, and a Fast Design Check",
       "one_idea_sentences": [
-        "This study explains Universal Coding Basis (N64 & Lux) in plain words.",
-        "Sixty-four orthogonal computer-science building blocks pack into one sixty-four-bit mask and a ten-thousand-two-hundred-forty-bit hologram, spanned completely by twenty-four canonical software molecules across forty-eight languages.",
-        "Lossless coalgebraic compilation hits two hundred forty of two hundred forty bit-exact runs, kills all five hundred twelve isolated code mutants, and repairs twelve workspace bugs using zero model tokens.",
-        "The neutral Lux design gate checks generated user interfaces against open design tokens and accessibility rules in roughly three hundred nine microseconds per screen, catching all fifty defective screens automatically.",
-        "Key finding: 64-Bit N64 Basis (240/240 Omni · 512/512 Mutants) · ~309 µs/Screen Lux Gate.",
-        "Signed Provenance · Self-Checked (ucb-form v0.9.0 & lux-gate). Jetson Thor INA3221 9.17 nJ G0 lookup vs 0.357 J cold RepoFormJepa (measured_j) stays strictly separate from ~309 µs/screen CPU checks."
+        "This study explains Universal Coding Basis v1.0.0 (ucb-hourglass & Lux) in plain words.",
+        "Sixty-four orthogonal computer-science building blocks pack into one sixty-four-bit mask and lower across ARM64, x86-64, RISC-V, WebAssembly, and WebGPU WGSL.",
+        "UCB v1.0.0 closes all four Cleanroom waist gaps—6-kernel zero-axiom Lean extraction, 4,352-bit exact sums, 11-ISA safe slices, and 48-cut fault-atomic Cinder partitions—passing all 400 spec checks.",
+        "The neutral Lux design gate checks generated user interfaces in roughly 309 microseconds per screen with zero model calls, catching all 50 defective screens automatically.",
+        "Key finding: UCB v1.0.0 (@ ca77ed8 · 4/4 GAPs Closed + WebGPU WGSL · 400/400 Spec v1) · ~309 µs Lux Gate.",
+        "Signed Provenance · Self-Checked (ucb-hourglass v1.0.0 @ ca77ed8 & lux-gate). Jetson Thor INA3221 9.17 nJ G0 lookup (measured_j) stays strictly separate from ~309 µs/screen CPU checks."
       ]
     },
     {
       "study_id": "residual-fabric-utilization",
-      "easy_title": "Seeking Kepler’s Ellipse and Mapping Open Silicon Work",
+      "easy_title": "Seeking Kepler’s Ellipse and Proving 12.2-Joule FormJEPA Hardware Schedules",
       "one_idea_sentences": [
-        "This study explains Residual Fabric Utilization & Break-Even in plain words.",
-        "Scaling model parameters builds denser Tycho observation tables, whereas seeking Kepler's ellipse maps two hundred seventy measured grammars onto known low-entropy machine instructions without re-deriving loops statistically.",
-        "Once surface language-to-machine semantics close, five non-linguistic fabric problems remain genuinely open: parallel scheduling, shared-memory hazard freedom, cache-hierarchy dataflow, nanosecond clock synchronization, and novel algorithm topologies.",
-        "The six-gear cascade keeps G0 through G2 leak-free, restricts G3 FormJEPA strictly to zero-authority search steering with zero of ninety-six false admissions, and tests real-workload break-even M-star.",
-        "Key finding: Kepler vs Tycho · R1–R5 Fabric Axes · 0/96 G3 Escape · 60–80% G0/G1 Falsifier.",
-        "Signed Provenance · Self-Checked (RFU-F1..RFU-F5). Separates Thor INA3221 9.17 nJ G0 lookup vs 0.357 J cold pass (measured_j), QCM6490 31.74x KV decode (reported_j), and M* break-even math."
+        "This study explains Residual Fabric Utilization & 12.226 J FormJEPA Schedules in plain words.",
+        "Once surface programming languages map cleanly onto known processor instructions, learned models earn their keep by searching fast parallel and cache-friendly hardware schedules.",
+        "Across 40 runs of 4.19 million items on eight threads, our deterministic safety gate rejected all four unsafe race-condition schedules with zero false admissions.",
+        "FormJEPA's verified 16-kibibyte cache-fused schedule used 12.226 joules on Jetson Thor shunts—beating LLM code by 5.705 times and beating hand-tuned parallel code by 1.152 times.",
+        "Key finding: FormJEPA 16 KiB L1D Schedule: 12.226 J Thor INA238 (5.705× vs LLM · 1.152× vs Hand-Tuned).",
+        "Signed Provenance · Self-Checked (RFU-F1..RFU-F5 & Priority-9 Receipt). Thor TI INA238 measured_j stays strictly separate from Apple M3 Ultra bit-exact 4c2f11a0… parity (unmetered)."
       ]
     }
   ],

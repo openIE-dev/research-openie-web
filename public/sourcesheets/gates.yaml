@@ -1,7 +1,7 @@
 # OpenIE Planetary Blueprint v1.0 — Signed [G0-G12] Source Sheet (CC0-1.0)
 schema: "openie.planetary.sourcesheet.v1"
 schema_version: "1.0.0"
-generated_at: "2026-12-01T16:45:00Z"
+generated_at: "2026-12-02T02:00:00Z"
 study_slug: "gates"
 title: "Metered Commit Gates: Energy-to-Correct-Completion for Agentic Systems"
 short_title: "Metered Commit Gates"
@@ -18,8 +18,8 @@ licence: "CC-BY-4.0"
 metadata_licence: "CC0-1.0"
 manifest_signature:
   algorithm: "Ed25519+BLAKE3-256"
-  blake3_hex: "da89c949a62097bbe9110265e59a197c97fa7e3f99ad0c98dd0806a0b0512e5d"
-  ed25519_signature: "50e15bdda00fd5846959597aa0a0a32fb2f6f30ee40ad84da800880f4e7da61ddc05f1a9486aabbbaed428950447bbb2306c2db78f477d04a70c9aaa2873af01"
+  blake3_hex: "5832f8155a2eda09644173fb8766f34feffc6b1d90005ef0e903b815d7d01c93"
+  ed25519_signature: "83b854226629a103c26b715238be30ad475290bf79f5e801a7d912bd4ee6eb8973745619c5d1f59b905e9675b52296f3c61fcea6bbf2a5a536f0fae873607b00"
   public_key_ed25519_hex: "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
 energy_accounting:
   orthogonality_invariant: "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered"

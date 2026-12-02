@@ -1,7 +1,7 @@
 # OpenIE Planetary Blueprint v1.0 — Signed [G0-G12] Source Sheet (CC0-1.0)
 schema: "openie.planetary.sourcesheet.v1"
 schema_version: "1.0.0"
-generated_at: "2026-12-01T16:45:00Z"
+generated_at: "2026-12-02T02:00:00Z"
 study_slug: "eco-compute"
 title: "Why Every Bit Pays Joules: The Compute Substrate"
 short_title: "Why Every Bit Pays Joules"
@@ -18,8 +18,8 @@ licence: "CC-BY-4.0"
 metadata_licence: "CC0-1.0"
 manifest_signature:
   algorithm: "Ed25519+BLAKE3-256"
-  blake3_hex: "a3a69d9fe9789d86d96b991e73f276db4ae481e2f216d6f3ffd7e175d9b30ab5"
-  ed25519_signature: "29519c675cdff9a03907f39fb9d824d71c71f22053a90e77376c83a96d600bf60113999bffd9dd6f5974890b9c4623d64818b1d4b4dd9c1e0774c390682d8b06"
+  blake3_hex: "3812dff84e28ab1205cfcea048afa9a122bd51ee27e0bbeb697f40be95e3fc63"
+  ed25519_signature: "39383e98a90452e48b2e959b22ad04dd94d147770d20a40f1d8ed8597e33909f0e15288932efd774a7fc0feab05779ac6232fb3a658c95dfd3660355fba13806"
   public_key_ed25519_hex: "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
 energy_accounting:
   orthogonality_invariant: "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered"

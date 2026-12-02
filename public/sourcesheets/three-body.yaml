@@ -1,7 +1,7 @@
 # OpenIE Planetary Blueprint v1.0 — Signed [G0-G12] Source Sheet (CC0-1.0)
 schema: "openie.planetary.sourcesheet.v1"
 schema_version: "1.0.0"
-generated_at: "2026-12-01T16:45:00Z"
+generated_at: "2026-12-02T02:00:00Z"
 study_slug: "three-body"
 title: "The Pursuit of AGI Resolves the Three-Body Problem in Computing"
 short_title: "The Three-Body Problem in Computing"
@@ -18,8 +18,8 @@ licence: "CC-BY-4.0"
 metadata_licence: "CC0-1.0"
 manifest_signature:
   algorithm: "Ed25519+BLAKE3-256"
-  blake3_hex: "c16e7609ba0ce96b9ae5cc66805f01945fe1156f15bc13df342e74798879aa02"
-  ed25519_signature: "e1ee70a9319c02daed4ae7694f39ff3cc056466da26468e57b1621c607132f6f175398c9d0410b894483a7f6d5d25473a85c6786a7dc80457cf6dc02c8f1ba0d"
+  blake3_hex: "341db3ee35334cd99db6e66dd72e13eb6339666c35dd241a6115645c8da0d85c"
+  ed25519_signature: "773b3171eb8153f928b12c19ee1dc814285d9da000932ddfba4adc4b8542f27896e691415939c0f646d68e22d7e3f635c6eb8d82be15f28804f9e1ef8ab49807"
   public_key_ed25519_hex: "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
 energy_accounting:
   orthogonality_invariant: "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered"

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T16:45:00Z",
+  "generated_at": "2026-12-02T02:00:00Z",
   "schema_version": "1.0.0",
   "blueprint_edition": "Planetary Research Media: A Blueprint for OpenIE Research (26 Nov 2026 · v1.0)",
   "provenance_status": "Signed Provenance · Self-Checked",
@@ -9,7 +9,7 @@
   "horizontal_films_count": 160,
   "vertical_films_count": 40,
   "total_films_count": 200,
-  "radio_episodes_count": 24,
+  "radio_episodes_count": 25,
   "spoken_selector_codes_count": 50,
   "sign_language_slots_count": 5,
   "speakers_reach_millions": 7787.5,
@@ -120,7 +120,7 @@
     "voiced_90s_quarantined_variants_count": 9,
     "radio_rss_feeds_on_disk_count": 31,
     "radio_rss_target_feeds_count": 31,
-    "radio_opus_24kbps_on_disk_count": 24,
+    "radio_opus_24kbps_on_disk_count": 25,
     "radio_multilang_digest_count": 31,
     "ad_extended_m4a_studies_count": 40,
     "ad_voiced_mix_m4a_studies_count": 40,
@@ -128,8 +128,8 @@
     "mobile_sub1mb_mp4_studies_count": 40,
     "mobile_lowbw_max_bytes": 677829,
     "easy_read_tv_studies_count": 40,
-    "easy_read_radio_episodes_count": 24,
-    "braille_html_transcripts_count": 64,
+    "easy_read_radio_episodes_count": 25,
+    "braille_html_transcripts_count": 65,
     "sourcesheets_count": 40,
     "aac_concepts_count": 38,
     "asr_verified_tracks_total": 1054,
@@ -9730,6 +9730,20 @@
     }
   },
   "radio_assets": {
+    "ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa": {
+      "id": "ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa",
+      "number": 25,
+      "opus_url": "/media/radio/opus/ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa.opus",
+      "opus_exists": true,
+      "opus_bytes": 2234889,
+      "source_sheet_slug": "residual-fabric-utilization",
+      "source_sheet_url": "/sourcesheets/residual-fabric-utilization/",
+      "braille_transcript_url": "/transcripts/ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa/",
+      "transcode_j_per_min": 12.41,
+      "kv260_net_j_per_min": 1.64,
+      "transcode_energy_class": "measured_j",
+      "studio_voice_energy_class": "unmetered"
+    },
     "ep24-n64-lux-liquid-phase6": {
       "id": "ep24-n64-lux-liquid-phase6",
       "number": 24,

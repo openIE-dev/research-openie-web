@@ -1,7 +1,7 @@
 # OpenIE Planetary Blueprint v1.0 — Signed [G0-G12] Source Sheet (CC0-1.0)
 schema: "openie.planetary.sourcesheet.v1"
 schema_version: "1.0.0"
-generated_at: "2026-12-01T16:45:00Z"
+generated_at: "2026-12-02T02:00:00Z"
 study_slug: "deterministic-null"
 title: "Deterministic Null: A Pre-Registered Control Experiment for Neural and Agentic Substrates"
 short_title: "Deterministic Null"
@@ -18,8 +18,8 @@ licence: "CC-BY-4.0"
 metadata_licence: "CC0-1.0"
 manifest_signature:
   algorithm: "Ed25519+BLAKE3-256"
-  blake3_hex: "15c46ec07d10be95df4d458a3640bf7a31ebb891a4db70a2acce24c26433bdc7"
-  ed25519_signature: "d06cd5dd23c859824e6156c0b513148deb47923abb470bab51d82d8cfcb689d8d86f23595f7d610f0a5947da60092280741961b49b38eb8a0c28ed0c4a113f01"
+  blake3_hex: "1020a0f88006b1f38b668f769aaa578e938962fcd774312091dbb383e753b392"
+  ed25519_signature: "e760ad4af5d60f549dc8cebb1719fc4040955f7d378344d623f3c0637c197e68ec7ab62339868ebefd0889724f5a73e725393e4daa7bf6a3fc988fb4a234490e"
   public_key_ed25519_hex: "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
 energy_accounting:
   orthogonality_invariant: "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered"

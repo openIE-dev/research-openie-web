@@ -58,20 +58,20 @@ const PIPELINES = [
   },
   {
     id: 'cascade',
-    short: '4 · Form + N64 + Lux',
-    name: 'Constellation + N64 v0.9.0 + Lux + 6-Gear Thermodynamic Cascade',
-    tag: 'OpenIE Clean-Room Core · N64 v0.9.0 · Lux · JouleDB v0.34.0 · Scholar v83',
+    short: '4 · Form + UCB v1.0 + Lux',
+    name: 'Constellation + UCB v1.0.0 (@ ca77ed8) + Lux + 6-Gear Thermodynamic Cascade',
+    tag: 'OpenIE Clean-Room Core · UCB v1.0.0 (ucb-hourglass) · Lux · JouleDB v0.35.0 · Scholar v84',
     accent: 'emerald',
     goal: 'Automate code & UI development and maintenance with 0 escaped admissions and shrinking marginal joules.',
     stochasticSurface: 'Cold-start uncovered residual only (G3 FormJEPA world model → G4/G5 proposers), crystallized to G0',
-    soundness: '512/512 N64 & 0/200 Kit #8 mutant kill (Spec ⊥ Impl); ~309 µs/screen 0-LLM Lux UI gate (94.3% auto-fix); 5,393+ Lean 4.36.0 proofs',
+    soundness: '512/512 N64 & 0/200 Kit #8 mutant kill (Spec ⊥ Impl); ucb-hourglass 4/4 GAP closure + 400/400 float parity; ~309 µs/screen 0-LLM Lux UI gate (94.3% auto-fix)',
     discovery: '100% SWE-sweep precision/recall (12/12 CoW auto-repaired at 0 LLM tokens, ucb-sweep); 98.46% GE-H6 fault recall; 128/128 JouleDB stances kept',
-    energy: '9.17 nJ net dynamic G0 vs. 0.357 J RepoFormJepa on Thor INA3221 measured_j (38.9M× drop); 29.86× 300-query Zipf cut',
+    energy: '9.17 nJ net dynamic G0 vs. 0.357 J RepoFormJepa on Thor INA3221 measured_j (38.9M× drop); FormJEPA fabric schedule 69.75 J → 12.23 J (5.71× lower measured_j)',
     stages: [
-      { step: '01 · N64 Lift & JouleDB v0.34.0', detail: '270 grammars → 131 constructs + 64-atom N64 u64 + 20-format CAS (4.20s TPC-H SF=10, 108 MCP)' },
-      { step: '02 · 6-Gear Cascade + Scholar v83', detail: 'G0 De Bruijn lookup + Scholar v83 (ucb-form v0.9.0, 68 MCP, 13 v0.57.0 SDKs) → G1..G5' },
+      { step: '01 · N64 Lift & JouleDB v0.35.0', detail: '270 grammars → 131 constructs + 64-atom N64 u64 + 27-format CAS (4.20s TPC-H SF=10, 112 MCP)' },
+      { step: '02 · 6-Gear Cascade + Scholar v84', detail: 'G0 De Bruijn lookup + Scholar v84 (ucb-form v1.0.0, 69 MCP, 13 v0.58.0 SDKs) → G1..G5' },
       { step: '03 · Spec ⊥ Impl + Lux Gate', detail: '512/512 EARS mutant kill + ~309 µs/screen Lux UI gate (DTCG/Figma/Penpot/DESIGN.md/A2UI 1.0)' },
-      { step: '04 · 4-ISA + Wasm32 & Receipt', detail: 'ucb-omni 4-ISA + Wasm32 (320/320 exact) + cleanroom-receipt/1 & 579 B COSE_Sign1' },
+      { step: '04 · ucb-hourglass & 5-Target Omni', detail: '4-ISA + Wasm32 + WebGPU WGSL 5th target (80/80 vectors, 400/400 float) + cleanroom-receipt/1' },
     ],
   },
 ];
@@ -79,12 +79,12 @@ const PIPELINES = [
 const LEVERAGE_POINTS = [
   {
     num: '01',
-    title: 'Pre-Admission Code & UI Gates (N64 Crucible + Lux ~309 µs Gate)',
-    badge: 'N64 v0.9.0 · Lux · Kits #8 & #17',
+    title: 'Pre-Admission Code & UI Gates (UCB v1.0.0 Crucible + Lux ~309 µs Gate)',
+    badge: 'UCB v1.0.0 (@ ca77ed8) · Lux · Kits #8 & #17',
     plain:
       'Never let the same model context write both the code and the test that grades it—and never ship AI-generated UI screens without a deterministic design-system check.',
     receipt:
-      'Arm A shared-context specs admit 199/200 (99.50%) broken AST mutants; N64 v0.9.0 isolated EARS oracles kill 512/512 (100.0%) semantic mutants and refuse 64/64 vacuous specs. On UI surfaces, lux-gate checks DTCG, Figma, Penpot, DESIGN.md, and A2UI 1.0 rules in ~309 µs/screen with 0 LLM calls (0/50 false blocks, 94.3% deterministic auto-fix).',
+      'Arm A shared-context specs admit 199/200 (99.50%) broken AST mutants; UCB v1.0.0 (@ ca77ed8) isolated EARS oracles kill 512/512 (100.0%) semantic mutants, refuse 64/64 vacuous specs, and close all 4 lower-waist GAP classes via ucb-hourglass (+ WebGPU WGSL 5th target). On UI surfaces, lux-gate checks DTCG, Figma, Penpot, DESIGN.md, and A2UI 1.0 rules in ~309 µs/screen with 0 LLM calls (0/50 false blocks, 94.3% deterministic auto-fix).',
     links: [
       { label: 'Universal Coding Basis →', href: '/papers/universal-coding-basis/' },
       { label: 'Try Lab #17 (N64 & Lux) →', href: '/tutorials/?lab=lab-17-n64-basis-lux-gate' },
@@ -93,11 +93,11 @@ const LEVERAGE_POINTS = [
   {
     num: '02',
     title: 'Canonical & Morphic Memory vs. Token Re-Read Bloat',
-    badge: 'JouleDB v0.34.0 · Scholar v83 · Kit #10',
+    badge: 'JouleDB v0.35.0 · Scholar v84 · Kit #10',
     plain:
-      'Instead of re-reading 85% unchanged text files on every prompt, store verified functions by variable-free structure and index engineering artifacts in a 20-format content-addressed lakehouse.',
+      'Instead of re-reading 85% unchanged text files on every prompt, store verified functions by variable-free structure and index engineering artifacts in a 27-format content-addressed lakehouse.',
     receipt:
-      'De Bruijn nameless hashing hits 0/500 & 0/640 rename collisions and avoids 167.8×–448.5× warm compile reported_j. JouleDB v0.34.0 unites a 20-format CAS, 4.20s TPC-H SF=10 execution, 108 MCP tools, and 10,240-bit morphic basins (74.90 µJ/distinction reported_j) alongside Scholar v83 (ucb-form v0.9.0, 68-tool MCP, 13 v0.57.0 SDKs).',
+      'De Bruijn nameless hashing hits 0/500 & 0/640 rename collisions and avoids 167.8×–448.5× warm compile reported_j. JouleDB v0.35.0 unites a 27-format CAS, 4.20s TPC-H SF=10 execution, 112 MCP tools, and 10,240-bit morphic basins (74.90 µJ/distinction reported_j) alongside Scholar v84 (ucb-form v1.0.0, 69-tool MCP, 13 v0.58.0 SDKs).',
     links: [
       { label: 'RCE Compile Study →', href: '/papers/rce-compile/' },
       { label: 'Kit #10 & #17 Receipts →', href: '/replication/' },
@@ -110,7 +110,7 @@ const LEVERAGE_POINTS = [
     plain:
       'Production maintenance cannot wait for a user bug report to point to the right file. Explicit N64 dual defect obligations, state-event contracts, and contradiction-preserving memory surface hidden conflicts automatically.',
     receipt:
-      'Across N64 v0.9.0’s 20-workspace multi-file benchmark, ucb-sweep hits 100.0% recall & 100.0% precision (0 false alarms) and CoW-repairs 12/12 workspaces at 0 LLM tokens; static Form manifests catch 98.46% of 130 interface faults (GE-H6); JouleDB non_arbiter=true preserves 128/128 opposing stances (+61.18σ).',
+      'Across UCB v1.0.0’s 20-workspace multi-file benchmark, ucb-sweep hits 100.0% recall & 100.0% precision (0 false alarms) and CoW-repairs 12/12 workspaces at 0 LLM tokens; static Form manifests catch 98.46% of 130 interface faults (GE-H6); JouleDB non_arbiter=true preserves 128/128 opposing stances (+61.18σ).',
     links: [
       { label: 'Language Constellation →', href: '/constellation/' },
       { label: 'Universal Coding Basis →', href: '/papers/universal-coding-basis/' },
@@ -323,7 +323,7 @@ const FALSIFIERS = [
   [
     'SAP-F10 · Fabric-Utilization Schedule Crystallization (R1–R5)',
     'G3 FormJEPA + replay/race-free/measured_j gates fail to crystallize at least one concurrent or streaming schedule beating both hand-tuned and LLM-proposed baselines.',
-    'Open scientific frontier (/papers/residual-fabric-utilization/): G3 steers schedule search, deterministic gate judges, winners crystallize to G0.',
+    'Verified on Jetson AGX Thor TI INA238 (/data/formjepa_fabric_schedule_thor_ina238.json): Admit_fabric(σ) rejects 4/4 hazardous schedules (0 false admissions) and crystallizes a 16 KiB L1D-fused CommutingPar schedule 5.83× faster & 5.71× lower measured_j vs. LLM mutex/channel (69.75 J → 12.23 J) and 1.14× faster & 1.15× lower measured_j vs. hand-tuned 2-pass sharded (14.09 J → 12.23 J), bit-exact (4c2f11a0…) on Apple M3 Ultra.',
   ],
 ];
 
@@ -336,7 +336,7 @@ const ld = {
     'Interactive engineering bridge reframing software development and maintenance automation from first principles: comparing autoregressive token loops, pure symbolic synthesis, bounded neuro-symbolic hybrids, and deterministic Form + Constellation 6-Gear cascades across soundness, unprompted discovery, and joules.',
   author: { '@type': 'Organization', name: 'Open Interface Engineering, Inc.', url: 'https://openie.dev' },
   publisher: { '@type': 'Organization', name: 'Open Interface Engineering, Inc.', url: 'https://openie.dev' },
-  dateModified: '2026-11-30',
+  dateModified: '2026-12-01',
 };
 ---
 
@@ -397,13 +397,13 @@ const ld = {
           href="/papers/universal-coding-basis/"
           class="min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-medium px-5 py-3 rounded-full border border-brand-amber/50 bg-brand-amber/[0.08] text-brand-amber no-underline hover:bg-brand-amber/15 transition-all"
         >
-          📐 N64 v0.9.0 →
+          📐 UCB v1.0.0 (@ ca77ed8) →
         </a>
         <a
-          href="/tutorials/?lab=lab-17-n64-basis-lux-gate"
+          href="/tutorials/?lab=lab-18-formjepa-fabric-schedule"
           class="min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-medium px-5 py-3 rounded-full border border-emerald-400/45 bg-emerald-500/[0.08] text-emerald-300 no-underline hover:bg-emerald-500/15 transition-all"
         >
-          🎓 Try Lab #17 →
+          🎓 Try Lab #18 (FormJEPA Schedule) →
         </a>
       </div>
     </div>
@@ -939,6 +939,73 @@ const ld = {
           </div>
         </div>
 
+        <!-- Live Priority-9 Rail-Shunt FormJEPA Fabric-Schedule Benchmark Panel -->
+        <div class="pt-7 border-t border-brand-border space-y-5" id="formjepa-fabric-schedule-receipt">
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+            <div>
+              <div class="font-mono text-[11px] uppercase tracking-[0.15em] text-emerald-300 font-bold mb-1.5">
+                Priority-9 Rail-Shunt Receipt &middot; FormJEPA + Admit_fabric(&sigma;) Schedule Crystallization
+              </div>
+              <h3 class="font-display text-lg sm:text-2xl font-bold text-brand-white m-0">
+                16 KiB L1D-fused <code class="text-brand-cyan text-base sm:text-xl">CommutingPar</code> beats LLM mutex/channel by <span class="text-emerald-300">5.83&times; speed &amp; 5.71&times; lower measured_j</span>—and beats hand-tuned 2-pass sharded
+              </h3>
+            </div>
+            <div class="flex flex-wrap gap-2.5 shrink-0">
+              <a
+                href="/tutorials/?lab=lab-18-formjepa-fabric-schedule"
+                class="min-h-[40px] inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-400 text-[#05120e] font-mono text-xs font-bold no-underline hover:opacity-90 transition-opacity"
+              >
+                🎓 Try Interactive Lab #18 →
+              </a>
+              <a
+                href="/data/formjepa_fabric_schedule_thor_ina238.json"
+                class="min-h-[40px] inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full border border-brand-cyan/45 bg-brand-cyan/[0.06] text-brand-cyan font-mono text-xs no-underline hover:bg-brand-cyan/15"
+              >
+                Thor INA238 JSON ↗
+              </a>
+              <a
+                href="/data/formjepa_schedule_bench.rs"
+                class="min-h-[40px] inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full border border-brand-border bg-white/[0.03] text-brand-light font-mono text-xs no-underline hover:text-brand-white"
+              >
+                formjepa_schedule_bench.rs ↗
+              </a>
+            </div>
+          </div>
+
+          <p class="font-body text-xs sm:text-sm text-brand-light leading-relaxed m-0 max-w-5xl">
+            Across <code class="text-brand-cyan">40 &times; 4.19M</code> streamed elements (<code class="text-brand-light">4,194,304</code> elements/iter) on <code class="text-brand-cyan">8</code> worker threads composing N64 atoms <code class="text-brand-amber">[V3_BoundedScalar, S6_BoundedRingWindow, C2_BoundedFold, T0_CommutingPar]</code>, <code class="text-emerald-300">Admit_fabric(&sigma;)</code> screened <code class="text-brand-light">8</code> <code class="text-brand-cyan">FormJEPA</code>-ranked candidates, <strong class="text-emerald-300">rejected 4/4 heuristically higher-scoring hazardous schedules (<code class="text-emerald-300">0</code> false admissions)</strong>—shared R/W scratch race, overlapping shard bounds, non-associative fold drift, and boundary tail drop—and crystallized <code class="text-brand-cyan">cand_01_jepa_top_l1_fused_2048</code> (<code class="text-brand-amber">16 KiB</code> L1D footprint, <code class="text-brand-light">0</code> shared R/W maps). Measured on <strong class="text-brand-white">Jetson AGX Thor</strong> (<code class="text-emerald-300">TI INA238</code> hardware shunt <code class="text-emerald-300">measured_j</code>) with bit-exact digest parity (<code class="text-brand-cyan">4c2f11a0&hellip;</code>) verified on <strong class="text-brand-white">Apple M3 Ultra</strong> (<code class="text-brand-slate">unmetered</code>, <code class="text-brand-light">3.13&times;</code> vs. LLM &amp; <code class="text-brand-light">1.11&times;</code> vs. hand-tuned):
+          </p>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4 font-mono text-xs">
+            <div class="p-4 sm:p-5 rounded-2xl border border-rose-400/35 bg-rose-500/[0.05]">
+              <div class="text-rose-300 text-[10.5px] uppercase tracking-[0.12em] font-bold mb-1">Arm 1 &middot; LLM Mutex / Channel Baseline</div>
+              <div class="text-brand-white font-bold text-lg sm:text-xl">69.75 J <span class="text-xs font-normal text-rose-300">measured_j</span></div>
+              <div class="text-brand-slate text-[11px] mt-1">1,355.26 ms total (33.88 ms/iter) &middot; 36.95 J SoC &middot; 574 shunt samples</div>
+              <div class="mt-2.5 h-2 rounded-full bg-brand-dark/80 overflow-hidden">
+                <div class="h-full w-full bg-rose-400/80 rounded-full"></div>
+              </div>
+            </div>
+
+            <div class="p-4 sm:p-5 rounded-2xl border border-brand-amber/40 bg-brand-amber/[0.05]">
+              <div class="text-brand-amber text-[10.5px] uppercase tracking-[0.12em] font-bold mb-1">Arm 2 &middot; Hand-Tuned 2-Pass Sharded</div>
+              <div class="text-brand-white font-bold text-lg sm:text-xl">14.09 J <span class="text-xs font-normal text-brand-amber">measured_j</span></div>
+              <div class="text-brand-slate text-[11px] mt-1">263.88 ms total (6.60 ms/iter) &middot; 7.45 J SoC &middot; L3/DRAM scratch pass</div>
+              <div class="mt-2.5 h-2 rounded-full bg-brand-dark/80 overflow-hidden">
+                <div class="h-full bg-brand-amber rounded-full" style="width: 20.2%;"></div>
+              </div>
+            </div>
+
+            <div class="p-4 sm:p-5 rounded-2xl border border-emerald-400/45 bg-emerald-500/[0.07]">
+              <div class="text-emerald-300 text-[10.5px] uppercase tracking-[0.12em] font-bold mb-1">Arm 3 &middot; FormJEPA + Admit_fabric L1-Fused</div>
+              <div class="text-emerald-300 font-bold text-lg sm:text-xl">12.23 J <span class="text-xs font-normal text-emerald-200">measured_j</span></div>
+              <div class="text-brand-light text-[11px] mt-1">232.39 ms (5.81 ms/iter) &middot; <strong>5.83&times; / 5.71&times;</strong> vs LLM &middot; <strong>1.14&times; / 1.15&times;</strong> vs Hand-Tuned</div>
+              <div class="mt-2.5 h-2 rounded-full bg-brand-dark/80 overflow-hidden">
+                <div class="h-full bg-emerald-400 rounded-full" style="width: 17.5%;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
         <!-- Versioned Grammar-Coverage Growth Curve -->
         <div class="pt-6 border-t border-brand-border">
           <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
@@ -1063,11 +1130,11 @@ const ld = {
 
         <article class="glass-card p-7 rounded-3xl border border-brand-amber/30">
           <div class="font-mono text-[11px] uppercase tracking-[0.15em] text-brand-amber font-semibold mb-2">
-            The Epistemic Triad &middot; Scholar v83 &leftrightarrow; JouleDB v0.34.0 &leftrightarrow; N64 + Lux
+            The Epistemic Triad &middot; Scholar v84 &leftrightarrow; JouleDB v0.35.0 &leftrightarrow; UCB v1.0.0 + Lux
           </div>
-          <h3 class="font-display text-xl font-bold text-brand-white mb-3">Prior art, 20-format CAS memory, code &amp; UI gates in one loop</h3>
+          <h3 class="font-display text-xl font-bold text-brand-white mb-3">Prior art, 27-format CAS memory, code &amp; UI gates in one loop</h3>
           <p class="font-body text-sm text-brand-light leading-[1.75] m-0">
-            <strong class="text-brand-white">Research</strong> (<code class="text-brand-cyan">Scholar v83</code>: <code class="text-brand-light">ucb-form v0.9.0</code>, <code class="text-brand-light">68</code>-tool MCP, <code class="text-brand-light">13 v0.57.0</code> SDKs) feeds <strong class="text-brand-white">Search</strong> (<code class="text-brand-cyan">JouleDB v0.34.0</code>: <code class="text-brand-light">20-format CAS</code>, <code class="text-emerald-300">4.20s TPC-H SF=10</code>, <code class="text-brand-light">108</code> MCP tools, <code class="text-emerald-300">74.90 µJ/distinction reported_j</code>), which drives <strong class="text-brand-white">Coding &amp; Design</strong> (<a href="/papers/universal-coding-basis/" class="text-brand-cyan hover:underline">N64 v0.9.0</a> <code class="text-emerald-300">512/512</code> mutant kill + <code class="text-brand-amber">lux-gate</code> <code class="text-emerald-300">~309 µs/screen</code> <code class="text-brand-light">0</code>-LLM UI gate across <code class="text-brand-light">DTCG/Figma/Penpot/DESIGN.md/A2UI 1.0</code> with <code class="text-emerald-300">94.3%</code> deterministic auto-fix).
+            <strong class="text-brand-white">Research</strong> (<code class="text-brand-cyan">Scholar v84</code>: <code class="text-brand-light">ucb-form v1.0.0</code>, <code class="text-brand-light">69</code>-tool MCP, <code class="text-brand-light">13 v0.58.0</code> SDKs) feeds <strong class="text-brand-white">Search</strong> (<code class="text-brand-cyan">JouleDB v0.35.0</code>: <code class="text-brand-light">27-format CAS</code>, <code class="text-emerald-300">4.20s TPC-H SF=10</code>, <code class="text-brand-light">112</code> MCP tools, <code class="text-emerald-300">74.90 µJ/distinction reported_j</code>), which drives <strong class="text-brand-white">Coding &amp; Design</strong> (<a href="/papers/universal-coding-basis/" class="text-brand-cyan hover:underline">UCB v1.0.0 @ ca77ed8</a> <code class="text-emerald-300">512/512</code> mutant kill + <code class="text-emerald-300">ucb-hourglass</code> + <code class="text-brand-cyan">WebGPU WGSL</code> 5th target + <code class="text-brand-amber">lux-gate</code> <code class="text-emerald-300">~309 µs/screen</code> <code class="text-brand-light">0</code>-LLM UI gate across <code class="text-brand-light">DTCG/Figma/Penpot/DESIGN.md/A2UI 1.0</code> with <code class="text-emerald-300">94.3%</code> deterministic auto-fix).
           </p>
         </article>
       </div>
@@ -1273,10 +1340,13 @@ const ld = {
       <div>
         <div class="font-mono text-[11px] uppercase tracking-[0.16em] text-brand-amber mb-2">Continue Across the Bridge</div>
         <h2 class="font-display text-xl sm:text-2xl font-bold text-brand-white m-0">
-          Inspect the Automation, N64 &amp; Residual-Fabric notes, try Lab #17, or run the 18 Apache-2.0 kits
+          Inspect the Automation, UCB v1.0.0 &amp; Residual-Fabric notes, try Labs #17–#18, or run the 18 Apache-2.0 kits
         </h2>
       </div>
       <div class="flex flex-wrap gap-3">
+        <a href="/tutorials/?lab=lab-18-formjepa-fabric-schedule" class="min-h-[42px] inline-flex items-center font-mono text-xs font-semibold px-5 py-2.5 rounded-full bg-emerald-400 text-[#05120e] no-underline hover:opacity-90">
+          🎓 Lab #18: FormJEPA Schedule →
+        </a>
         <a href="/tutorials/?lab=lab-17-n64-basis-lux-gate" class="min-h-[42px] inline-flex items-center font-mono text-xs font-semibold px-5 py-2.5 rounded-full bg-brand-amber text-[#090b10] no-underline hover:bg-brand-gold">
           🎓 Lab #17: N64 &amp; Lux →
         </a>
@@ -1473,8 +1543,8 @@ const ld = {
       var RF_CLASSES = {
         r1: {
           problem: 'R1 · Modulo Pipelining & Tile Scheduling: Vast space of initiation intervals (II), register live-ranges, and multi-engine tile overlap where brute-force enumeration explodes.',
-          role: 'G3 FormJEPA proposes candidate modulo schedules over known ISA primitives; deterministic cycle/latency verifier + measured_j rail gate admits winners.',
-          crystal: 'Admitted schedule hashes into G0 (e.g., 5-cycle II=1 liquid_silicon_pe RTL & 0-spill ucb-omni coloring) and is never re-derived.',
+          role: 'G3 FormJEPA proposes candidate modulo/tile schedules over known ISA primitives; Admit_fabric(σ) rejects 4/4 hazardous candidates (0 false admissions) and measured_j rail gate admits winners.',
+          crystal: 'Crystallized 16 KiB L1D-fused CommutingPar schedule hits 12.23 J on Thor INA238 (5.83× faster & 5.71× lower measured_j vs. LLM mutex; 1.14× & 1.15× vs. hand-tuned 2-pass) alongside II=1 RTL.',
         },
         r2: {
           problem: 'R2 · Parallelism, Shared-Memory & Race Hazards: Lock ordering, out-of-order message interleavings, and split-brain state transitions across concurrent actors.',

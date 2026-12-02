@@ -1,4 +1,4 @@
-/* OpenIE Interactive Tutorials Hub — Lab 17: N64 v0.9.0 Minimum Basis Nucleus & Lux ~309 µs Design Gate */
+/* OpenIE Interactive Tutorials Hub — Lab 17: N64 Minimum Basis Nucleus (UCB v1.0.0 · ucb-hourglass & WebGPU WGSL) & Lux ~309 µs Design Gate */
 (function () {
   const REG = window.OE_TUTORIALS;
   if (!REG) return;
@@ -58,10 +58,10 @@
         {
           key: 'crucibleMode',
           type: 'select',
-          label: 'Specification & Mutant Gate (N64 v0.9.0)',
+          label: 'Specification & Mutant Gate (N64 · UCB v1.0.0)',
           options: [
             ['shared_smoke', 'Shared-Context Smoke Spec (99.5% Escape)'],
-            ['n64_ears', 'Spec ⊥ Impl EARS Crucible (512/512 Killed)']
+            ['n64_ears', 'Spec ⊥ Impl EARS + ucb-hourglass (512/512 Killed)']
           ]
         },
         {
@@ -109,7 +109,7 @@
         ui.clearBg(ctx, W, H, pal);
         const st = computeState(p);
 
-        ui.badge(ctx, 10, 9, 'N64 v0.9.0 · 4-ISA+Wasm32 · Lux Gate', pal.cyan, pal);
+        ui.badge(ctx, 10, 9, 'N64 · UCB v1.0.0 (ucb-hourglass) · WebGPU WGSL', pal.cyan, pal);
         const allOk = st.isIsolated && st.isUcbSweep && st.luxOn;
         const bCol = allOk ? pal.emerald : (!st.isIsolated || !st.luxOn ? pal.rose : pal.amber);
         const bTxt = allOk
@@ -187,16 +187,16 @@
 
         ctx.fillStyle = c2;
         ctx.font = '600 9.4px "JetBrains Mono", monospace';
-        ctx.fillText('2. UNPROMPTED SWE-SWEEP & 4-ISA+WASM32 (Click)', rightX + 10, rightY + 15);
+        ctx.fillText('2. SWE-SWEEP, ucb-hourglass & WEBGPU WGSL (Click)', rightX + 10, rightY + 15);
         ctx.fillStyle = pal.ink;
         ctx.font = '8.3px "JetBrains Mono", monospace';
         ctx.fillText(`20 Workspaces: ${st.sweepTxt}`, rightX + 10, rightY + 30);
         ctx.fillStyle = pal.cyan;
         ctx.font = '8px "JetBrains Mono", monospace';
-        ctx.fillText('ucb-omni v0.9.0: ARM64 + x86-64 + RV64IM + Wasm32 (320/320)', rightX + 10, rightY + 44);
+        ctx.fillText('UCB v1.0.0: 4-ISA+Wasm32 + WebGPU WGSL 5th Target (80/80 vec)', rightX + 10, rightY + 44);
         if (p2H >= 66) {
           ctx.fillStyle = pal.muted;
-          ctx.fillText('384 -> 64 (6.0× polyglot) · 0/640 De Bruijn · cleanroom-receipt/1', rightX + 10, rightY + 58);
+          ctx.fillText('ucb-hourglass: 4/4 GAPs closed · 400/400 float · cleanroom-receipt/1', rightX + 10, rightY + 58);
         }
 
         /* PANEL 3 (BOTTOM RIGHT): Lux ~309 µs Deterministic Design Control Plane */
@@ -241,8 +241,8 @@
         const st = computeState(p);
         return [
           {
-            label: 'N64 Footprint & Collapse',
-            value: `${st.mol.count}/64 Bits · 384->64 (6.0×)`,
+            label: 'N64 · UCB v1.0.0 (ucb-hourglass)',
+            value: `${st.mol.count}/64 · +WebGPU WGSL (80/80)`,
             tone: 'cyan'
           },
           {

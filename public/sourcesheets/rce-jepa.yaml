@@ -1,7 +1,7 @@
 # OpenIE Planetary Blueprint v1.0 — Signed [G0-G12] Source Sheet (CC0-1.0)
 schema: "openie.planetary.sourcesheet.v1"
 schema_version: "1.0.0"
-generated_at: "2026-12-01T16:45:00Z"
+generated_at: "2026-12-02T02:00:00Z"
 study_slug: "rce-jepa"
 title: "RCE-JEPA: World Coding, with JEPA as Premise"
 short_title: "RCE-JEPA"
@@ -18,8 +18,8 @@ licence: "CC-BY-4.0"
 metadata_licence: "CC0-1.0"
 manifest_signature:
   algorithm: "Ed25519+BLAKE3-256"
-  blake3_hex: "d9111dbf8fb596d68047e357bc0fc0173b1c669b08ed6126f16fe9240957197a"
-  ed25519_signature: "e95d7ed381d35caecf02c38fbe1abfd4a7f0edebf93198ff10dcf16cd9139855abb90169723e8bcba51bea7d070701a0bbbab8bda10d052853a37b8588952a04"
+  blake3_hex: "bc94263a27d60d083820d2def8b12c08994984769b97bff2d3a5de21201a65db"
+  ed25519_signature: "f2bcbecb32fc07d4c8d45963bcd04db35eea7eaba9d08308b7dede5acf7fcaef58e066f633bc7804a9361dd5eff9c99986006c8cd51de3f0581a404e2eca7505"
   public_key_ed25519_hex: "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
 energy_accounting:
   orthogonality_invariant: "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered"

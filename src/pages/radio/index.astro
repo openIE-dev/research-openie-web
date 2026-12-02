@@ -23,6 +23,7 @@ const EP21_ID = 'ep21-liquid-silicon-and-post-posix-sls';
 const EP22_ID = 'ep22-numeric-reconciliation-and-eleven-isa-invariance';
 const EP23_ID = 'ep23-sel4-hil-consensus-and-six-kernel-extraction';
 const EP24_ID = 'ep24-n64-lux-liquid-phase6';
+const EP25_ID = 'ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa';
 
 const ecosystemChannels = {
   ...ecosystemChannelsRaw,
@@ -59,12 +60,15 @@ const ecosystemChannels = {
     if ((ch.id === 'synthesis' || ch.id === 'compute' || ch.id === 'stack' || ch.id === 'knowledge' || ch.id === 'avalanche') && !eps.includes(EP24_ID)) {
       eps = [EP24_ID, ...eps];
     }
+    if ((ch.id === 'compute' || ch.id === 'stack' || ch.id === 'synthesis' || ch.id === 'knowledge' || ch.id === 'database' || ch.id === 'avalanche') && !eps.includes(EP25_ID)) {
+      eps = [EP25_ID, ...eps];
+    }
     return { ...ch, radio_episodes: eps };
   }),
 };
 
 const episodes = (radioFeed as any).episodes || [];
-const epSpotlight = episodes.find((e: any) => e.id === EP24_ID) || episodes.find((e: any) => e.id === EP23_ID) || episodes.find((e: any) => e.id === EP21_ID) || episodes[0];
+const epSpotlight = episodes.find((e: any) => e.id === EP25_ID) || episodes.find((e: any) => e.id === EP24_ID) || episodes.find((e: any) => e.id === EP23_ID) || episodes.find((e: any) => e.id === EP21_ID) || episodes[0];
 const commonsSummary = (radioRadar as any).commons_prior_art_summary || {};
 const waiRoot = (radioFeed as any).wai_merkle_root_blake3 || '';
 const waiPubkey = (radioFeed as any).wai_signer_pubkey_ed25519 || '';
@@ -126,14 +130,14 @@ const pageDesc =
           <button
             type="button"
             id="spotlight-tune-ep16-btn"
-            data-ep16-id={epSpotlight?.id || EP24_ID}
+            data-ep16-id={epSpotlight?.id || EP25_ID}
             class="min-h-[38px] inline-flex items-center font-mono text-xs font-semibold px-3.5 py-2 rounded-lg bg-brand-amber text-brand-dark hover:opacity-90 cursor-pointer transition-all"
           >
-            ▶ Tune Ep {epSpotlight?.number || 24} Now
+            ▶ Tune Ep {epSpotlight?.number || 25} Now
           </button>
           <a
             id="strip-active-wai-link"
-            href={epSpotlight?.wai_envelope_url || `/media/radio/wai/${EP24_ID}.wai`}
+            href={epSpotlight?.wai_envelope_url || `/media/radio/wai/${EP25_ID}.wai`}
             download
             class="min-h-[38px] inline-flex items-center font-mono text-xs px-3 py-2 rounded-lg border border-brand-cyan/45 bg-brand-cyan/10 text-brand-cyan no-underline hover:bg-brand-cyan/20 transition-all"
           >

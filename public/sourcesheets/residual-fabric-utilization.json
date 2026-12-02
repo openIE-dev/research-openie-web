@@ -1,10 +1,10 @@
 {
   "schema": "openie.planetary.sourcesheet.v1",
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-01T16:45:00Z",
+  "generated_at": "2026-12-02T02:00:00Z",
   "study_slug": "residual-fabric-utilization",
   "title": "After the Language-to-Machine Mapping Closes: Residual Fabric Utilization, Gear-Leakage Accounting, and Workload Break-Even Falsifiers",
-  "short_title": "Residual Fabric Utilization & Break-Even",
+  "short_title": "Residual Fabric Utilization & 12.226 J FormJEPA Schedules",
   "category": "Foundations & Thermodynamics",
   "paper_url": "https://research.openie.dev/papers/residual-fabric-utilization/",
   "paper_path": "/papers/residual-fabric-utilization/",
@@ -124,7 +124,7 @@
     "orthogonality_invariant": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered",
     "study_primary_evidence_class": "measured_j",
     "study_energy_tier_label": "Board Shunt & Break-Even Ledger",
-    "study_energy_disclosure": "Signed Provenance · Self-Checked (RFU-F1..RFU-F5). Separates Thor INA3221 9.17 nJ G0 lookup vs 0.357 J cold pass (measured_j), QCM6490 31.74x KV decode (reported_j), and M* break-even math.",
+    "study_energy_disclosure": "Signed Provenance · Self-Checked (RFU-F1..RFU-F5 & Priority-9 Live Schedule Receipt). Across 40 × 4.19M elements on 8 threads, Admit_fabric(σ) rejects 4/4 invalid race candidates (0 false admissions) and crystallizes a 16 KiB L1D-fused CommutingPar schedule at 12.226 J Thor TI INA238 measured_j (vs 69.752 J LLM mutex & 14.086 J hand-tuned 2-pass sharded), kept strictly separate from Apple M3 Ultra bit-exact 4c2f11a0… parity (unmetered).",
     "media_local_pipeline_j_per_min": 794.21,
     "media_local_pipeline_kv260_net_j_per_min": 213.67,
     "media_lowbw_15s_mp4_thor_ina3221_j_per_min": 109.41,
@@ -164,11 +164,19 @@
     },
     {
       "claim_id": "RESIDUAL_FABRIC_UTILIZATION_METRIC",
-      "statement": "Headline outcome: Kepler vs Tycho · R1–R5 Fabric Axes · 0/96 G3 Escape · 60–80% G0/G1 Falsifier (Signed Provenance · Self-Checked (RFU-F1..RFU-F5). Separates Thor INA3221 9.17 nJ G0 lookup vs 0.357 J cold pass (measured_j), QCM6490 31.74x KV decode (reported_j), and M* break-even math.)",
+      "statement": "Headline outcome: FormJEPA 16 KiB L1D Schedule: 12.226 J Thor INA238 (5.705× vs LLM · 1.152× vs Hand-Tuned) (Signed Provenance · Self-Checked (RFU-F1..RFU-F5 & Priority-9 Live Schedule Receipt). Across 40 × 4.19M elements on 8 threads, Admit_fabric(σ) rejects 4/4 invalid race candidates (0 false admissions) and crystallizes a 16 KiB L1D-fused CommutingPar schedule at 12.226 J Thor TI INA238 measured_j (vs 69.752 J LLM mutex & 14.086 J hand-tuned 2-pass sharded), kept strictly separate from Apple M3 Ultra bit-exact 4c2f11a0… parity (unmetered).)",
       "paper_section": "1. Methodological Premise — Kepler's Ellipse vs. Tycho's Observation Table and the Category Error",
       "figure_or_table": "3D Studio Cutaway (17_kepler_ellipse_fabric_gears) & Data Receipts",
       "evidence_class": "measured_j",
       "verification_artifact_url": "https://github.com/openIE-dev/openie-research-experiments"
+    },
+    {
+      "claim_id": "RESIDUAL_FABRIC_PRIORITY9_FORMJEPA_12J",
+      "statement": "Live FormJEPA fabric-schedule synthesis across 40 x 4,194,304 streamed elements on 8 threads rejects 4/4 higher-scoring invalid schedules via Admit_fabric (0 false admissions) and crystallizes a 16 KiB L1D-fused CommutingPar schedule drawing 12.226 J TI INA238 measured_j on Jetson AGX Thor—beating the LLM channel/mutex baseline (69.752 J) by 5.832x speed / 5.705x lower measured_j and beating the hand-tuned 2-pass sharded baseline (14.086 J) by 1.136x speed / 1.152x lower measured_j—with bit-exact digest 4c2f11a0... on Apple M3 Ultra (unmetered).",
+      "paper_section": "Live R1-R3 FormJEPA Fabric-Schedule Synthesis & Admit_fabric Gate Receipt",
+      "figure_or_table": "Thor TI INA238 Hardware Receipt (/data/formjepa_fabric_schedule_thor_ina238.json)",
+      "evidence_class": "measured_j",
+      "verification_artifact_url": "https://research.openie.dev/data/formjepa_fabric_schedule_thor_ina238.json"
     }
   ],
   "scripts": {
@@ -234,7 +242,8 @@
         "RESIDUAL_FABRIC_UTILIZATION_C01",
         "RESIDUAL_FABRIC_UTILIZATION_C02",
         "RESIDUAL_FABRIC_UTILIZATION_C03",
-        "RESIDUAL_FABRIC_UTILIZATION_METRIC"
+        "RESIDUAL_FABRIC_UTILIZATION_METRIC",
+        "RESIDUAL_FABRIC_PRIORITY9_FORMJEPA_12J"
       ]
     },
     "90s": {
@@ -267,7 +276,8 @@
         "RESIDUAL_FABRIC_UTILIZATION_C01",
         "RESIDUAL_FABRIC_UTILIZATION_C02",
         "RESIDUAL_FABRIC_UTILIZATION_C03",
-        "RESIDUAL_FABRIC_UTILIZATION_METRIC"
+        "RESIDUAL_FABRIC_UTILIZATION_METRIC",
+        "RESIDUAL_FABRIC_PRIORITY9_FORMJEPA_12J"
       ]
     },
     "180s": {
@@ -300,19 +310,20 @@
         "RESIDUAL_FABRIC_UTILIZATION_C01",
         "RESIDUAL_FABRIC_UTILIZATION_C02",
         "RESIDUAL_FABRIC_UTILIZATION_C03",
-        "RESIDUAL_FABRIC_UTILIZATION_METRIC"
+        "RESIDUAL_FABRIC_UTILIZATION_METRIC",
+        "RESIDUAL_FABRIC_PRIORITY9_FORMJEPA_12J"
       ]
     }
   },
   "easy_read": {
-    "easy_title": "Seeking Kepler’s Ellipse and Mapping Open Silicon Work",
+    "easy_title": "Seeking Kepler’s Ellipse and Proving 12.2-Joule FormJEPA Hardware Schedules",
     "three_points_one_idea_sentences": [
-      "This study explains Residual Fabric Utilization & Break-Even in plain words.",
-      "Scaling model parameters builds denser Tycho observation tables, whereas seeking Kepler's ellipse maps two hundred seventy measured grammars onto known low-entropy machine instructions without re-deriving loops statistically.",
-      "Once surface language-to-machine semantics close, five non-linguistic fabric problems remain genuinely open: parallel scheduling, shared-memory hazard freedom, cache-hierarchy dataflow, nanosecond clock synchronization, and novel algorithm topologies.",
-      "The six-gear cascade keeps G0 through G2 leak-free, restricts G3 FormJEPA strictly to zero-authority search steering with zero of ninety-six false admissions, and tests real-workload break-even M-star.",
-      "Key finding: Kepler vs Tycho · R1–R5 Fabric Axes · 0/96 G3 Escape · 60–80% G0/G1 Falsifier.",
-      "Signed Provenance · Self-Checked (RFU-F1..RFU-F5). Separates Thor INA3221 9.17 nJ G0 lookup vs 0.357 J cold pass (measured_j), QCM6490 31.74x KV decode (reported_j), and M* break-even math."
+      "This study explains Residual Fabric Utilization & 12.226 J FormJEPA Schedules in plain words.",
+      "Once surface programming languages map cleanly onto known processor instructions, learned models earn their keep by searching fast parallel and cache-friendly hardware schedules.",
+      "Across 40 runs of 4.19 million items on eight threads, our deterministic safety gate rejected all four unsafe race-condition schedules with zero false admissions.",
+      "FormJEPA's verified 16-kibibyte cache-fused schedule used 12.226 joules on Jetson Thor shunts—beating LLM code by 5.705 times and beating hand-tuned parallel code by 1.152 times.",
+      "Key finding: FormJEPA 16 KiB L1D Schedule: 12.226 J Thor INA238 (5.705× vs LLM · 1.152× vs Hand-Tuned).",
+      "Signed Provenance · Self-Checked (RFU-F1..RFU-F5 & Priority-9 Receipt). Thor TI INA238 measured_j stays strictly separate from Apple M3 Ultra bit-exact 4c2f11a0… parity (unmetered)."
     ],
     "concept_ids": [
       "concept:cheapest-first-cascade",
@@ -644,8 +655,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "62af0aacf0e3a8c1ddd2203cd56e387cbbc80c52560a3bbf8a93f10b4dafe7b8",
-    "ed25519_signature": "de60909cdf4074e2017912cc8e11cc305b157351bbd3d52821acf3f5ec9037ae52da2a900a1f16b74b7be996615bbca21416a5416d172c3c65e733e41a288a05",
+    "blake3_hex": "d970c908235909692687b5f3c842c4c86ae7e6421a95dffa4818547fce3a45db",
+    "ed25519_signature": "9efda009f900d0dd45ae4ffdf4265e9fbd56bd44bb2ff7fa005b9617bd67ae33b4d08a4051395a74d6128beb4c8dfb9672fb732b50fcf4e363d3086ba8f4cd0f",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

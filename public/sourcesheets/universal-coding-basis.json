@@ -1,10 +1,10 @@
 {
   "schema": "openie.planetary.sourcesheet.v1",
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-01T16:45:00Z",
+  "generated_at": "2026-12-02T02:00:00Z",
   "study_slug": "universal-coding-basis",
   "title": "The 64-Element Minimum Basis Nucleus (N64) and Neutral Deterministic Design Control Plane (Lux): Irreducible Software Generators, Spec-Isolated Mutant Crucibles, and Sub-Millisecond UI Verification",
-  "short_title": "Universal Coding Basis (N64 & Lux)",
+  "short_title": "Universal Coding Basis v1.0.0 (ucb-hourglass & Lux)",
   "category": "Reality Code Engine",
   "paper_url": "https://research.openie.dev/papers/universal-coding-basis/",
   "paper_path": "/papers/universal-coding-basis/",
@@ -124,7 +124,7 @@
     "orthogonality_invariant": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered",
     "study_primary_evidence_class": "measured_j",
     "study_energy_tier_label": "Board Shunt & Sub-ms CPU Gate",
-    "study_energy_disclosure": "Signed Provenance · Self-Checked (ucb-form v0.9.0 & lux-gate). Jetson Thor INA3221 9.17 nJ G0 lookup vs 0.357 J cold RepoFormJepa (measured_j) stays strictly separate from ~309 µs/screen CPU checks.",
+    "study_energy_disclosure": "Signed Provenance · Self-Checked (ucb-hourglass v1.0.0 @ ca77ed8 & lux-gate). Closes EXTRACT (6/6 zero-axiom Lean), GPUREAL (4,352-bit Kulisch + 5th native WebGPU WGSL target), FFI (11-ISA + FfiSliceCap), and PARTITION (48-cut Cinder 0-torn-commit) with 400/400 cleanroom/spec v1 parity; Jetson Thor INA3221 9.17 nJ G0 lookup (measured_j) stays strictly separate from ~309 µs/screen CPU checks.",
     "media_local_pipeline_j_per_min": 794.21,
     "media_local_pipeline_kv260_net_j_per_min": 213.67,
     "media_lowbw_15s_mp4_thor_ina3221_j_per_min": 109.41,
@@ -164,11 +164,19 @@
     },
     {
       "claim_id": "UNIVERSAL_CODING_BASIS_METRIC",
-      "statement": "Headline outcome: 64-Bit N64 Basis (240/240 Omni · 512/512 Mutants) · ~309 µs/Screen Lux Gate (Signed Provenance · Self-Checked (ucb-form v0.9.0 & lux-gate). Jetson Thor INA3221 9.17 nJ G0 lookup vs 0.357 J cold RepoFormJepa (measured_j) stays strictly separate from ~309 µs/screen CPU checks.)",
+      "statement": "Headline outcome: UCB v1.0.0 (@ ca77ed8 · 4/4 GAPs Closed + WebGPU WGSL · 400/400 Spec v1) · ~309 µs Lux Gate (Signed Provenance · Self-Checked (ucb-hourglass v1.0.0 @ ca77ed8 & lux-gate). Closes EXTRACT (6/6 zero-axiom Lean), GPUREAL (4,352-bit Kulisch + 5th native WebGPU WGSL target), FFI (11-ISA + FfiSliceCap), and PARTITION (48-cut Cinder 0-torn-commit) with 400/400 cleanroom/spec v1 parity; Jetson Thor INA3221 9.17 nJ G0 lookup (measured_j) stays strictly separate from ~309 µs/screen CPU checks.)",
       "paper_section": "1. The Missing Formal Layer Between Syntax Trees and Application Templates",
       "figure_or_table": "3D Studio Cutaway (16_n64_lux_basis_lattice) & Data Receipts",
       "evidence_class": "measured_j",
       "verification_artifact_url": "https://github.com/openIE-dev/openie-research-experiments"
+    },
+    {
+      "claim_id": "UNIVERSAL_CODING_BASIS_V1_CA77ED8",
+      "statement": "Universal Coding Basis v1.0.0 (@ ca77ed8, ucb-hourglass) closes all 4 Cleanroom lower-waist GAP classes (EXTRACT 6/6 zero-axiom Lean kernels, GPUREAL 4,352-bit Kulisch + 5th native WebGPU WGSL target, FFI 11-ISA + FfiSliceCap, PARTITION 48-cut Cinder 0-torn-commit) with 400/400 cleanroom/spec v1 parity, paired with JouleDB v0.35.0 (27-format CAS, 1.82s TPC-H SF=10, 112 MCP tools) and Scholar v84 (69 MCP tools, 13 v0.58.0 SDKs).",
+      "paper_section": "UCB v1.0.0 Hourglass Closure (@ ca77ed8): All 4 Cleanroom GAPs & WebGPU WGSL Target",
+      "figure_or_table": "Constellation Explorer (/constellation/)",
+      "evidence_class": "unmetered",
+      "verification_artifact_url": "https://research.openie.dev/constellation/"
     }
   ],
   "scripts": {
@@ -234,7 +242,8 @@
         "UNIVERSAL_CODING_BASIS_C01",
         "UNIVERSAL_CODING_BASIS_C02",
         "UNIVERSAL_CODING_BASIS_C03",
-        "UNIVERSAL_CODING_BASIS_METRIC"
+        "UNIVERSAL_CODING_BASIS_METRIC",
+        "UNIVERSAL_CODING_BASIS_V1_CA77ED8"
       ]
     },
     "90s": {
@@ -267,7 +276,8 @@
         "UNIVERSAL_CODING_BASIS_C01",
         "UNIVERSAL_CODING_BASIS_C02",
         "UNIVERSAL_CODING_BASIS_C03",
-        "UNIVERSAL_CODING_BASIS_METRIC"
+        "UNIVERSAL_CODING_BASIS_METRIC",
+        "UNIVERSAL_CODING_BASIS_V1_CA77ED8"
       ]
     },
     "180s": {
@@ -300,19 +310,20 @@
         "UNIVERSAL_CODING_BASIS_C01",
         "UNIVERSAL_CODING_BASIS_C02",
         "UNIVERSAL_CODING_BASIS_C03",
-        "UNIVERSAL_CODING_BASIS_METRIC"
+        "UNIVERSAL_CODING_BASIS_METRIC",
+        "UNIVERSAL_CODING_BASIS_V1_CA77ED8"
       ]
     }
   },
   "easy_read": {
-    "easy_title": "64 Software Building Blocks and a Fast Design Check",
+    "easy_title": "UCB v1.0.0: 64 Software Building Blocks, Five Native Targets, and a Fast Design Check",
     "three_points_one_idea_sentences": [
-      "This study explains Universal Coding Basis (N64 & Lux) in plain words.",
-      "Sixty-four orthogonal computer-science building blocks pack into one sixty-four-bit mask and a ten-thousand-two-hundred-forty-bit hologram, spanned completely by twenty-four canonical software molecules across forty-eight languages.",
-      "Lossless coalgebraic compilation hits two hundred forty of two hundred forty bit-exact runs, kills all five hundred twelve isolated code mutants, and repairs twelve workspace bugs using zero model tokens.",
-      "The neutral Lux design gate checks generated user interfaces against open design tokens and accessibility rules in roughly three hundred nine microseconds per screen, catching all fifty defective screens automatically.",
-      "Key finding: 64-Bit N64 Basis (240/240 Omni · 512/512 Mutants) · ~309 µs/Screen Lux Gate.",
-      "Signed Provenance · Self-Checked (ucb-form v0.9.0 & lux-gate). Jetson Thor INA3221 9.17 nJ G0 lookup vs 0.357 J cold RepoFormJepa (measured_j) stays strictly separate from ~309 µs/screen CPU checks."
+      "This study explains Universal Coding Basis v1.0.0 (ucb-hourglass & Lux) in plain words.",
+      "Sixty-four orthogonal computer-science building blocks pack into one sixty-four-bit mask and lower across ARM64, x86-64, RISC-V, WebAssembly, and WebGPU WGSL.",
+      "UCB v1.0.0 closes all four Cleanroom waist gaps—6-kernel zero-axiom Lean extraction, 4,352-bit exact sums, 11-ISA safe slices, and 48-cut fault-atomic Cinder partitions—passing all 400 spec checks.",
+      "The neutral Lux design gate checks generated user interfaces in roughly 309 microseconds per screen with zero model calls, catching all 50 defective screens automatically.",
+      "Key finding: UCB v1.0.0 (@ ca77ed8 · 4/4 GAPs Closed + WebGPU WGSL · 400/400 Spec v1) · ~309 µs Lux Gate.",
+      "Signed Provenance · Self-Checked (ucb-hourglass v1.0.0 @ ca77ed8 & lux-gate). Jetson Thor INA3221 9.17 nJ G0 lookup (measured_j) stays strictly separate from ~309 µs/screen CPU checks."
     ],
     "concept_ids": [
       "concept:commit-gate",
@@ -663,8 +674,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "ea368ecb5ccc496eadcc49e5d472f0033f7cb52136b36d18d523e468dc694ee4",
-    "ed25519_signature": "7e4487fbc99e37514d9ddb66fa78bd4216bfc5230ff5295f514adcbff4fde2e9aa91ea0304b15972ab41533d0c31e6b31058b7f0643c44a63168107f5d1c8a0d",
+    "blake3_hex": "e94d59ff9598ad2d418c4a9e8ed090e58cad8dfd0cef1797c3b3f0571451ad07",
+    "ed25519_signature": "b77b850cee1040bc08401fdb5e64281bccc23be25a7b15d3436a6e8f3cea59d56220396f388f6ec84856ac242f73b29e6f332f4e5dc82372a23a6ac813c1870b",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

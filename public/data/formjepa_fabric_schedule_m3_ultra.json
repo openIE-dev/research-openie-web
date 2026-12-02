@@ -1,0 +1,53 @@
+{
+  "schema": "openie.residual_fabric.formjepa_schedule_receipt.v1",
+  "timestamp_unix": 1796176234,
+  "host_label": "Davids-Mac-Studio-M3-Ultra-256GB.local",
+  "arch_os": "aarch64-macos",
+  "energy_class": "unmetered",
+  "meter": "unmetered (cross-host bit-exactness & latency verification)",
+  "n64_atoms_composed": ["V3_BoundedScalar", "S6_BoundedRingWindow", "C2_BoundedFold", "T0_CommutingPar"],
+  "stream_elements_per_iter": 4194304,
+  "worker_threads": 8,
+  "measured_iterations": 40,
+  "admit_fabric_gate": {
+    "candidates_ranked_by_formjepa": 8,
+    "invalid_candidates_planted": 4,
+    "invalid_candidates_rejected": 4,
+    "false_admissions": 0,
+    "admitted_schedule_id": "cand_01_jepa_top_l1_fused_2048",
+    "admitted_tile_elems": 2048,
+    "admitted_l1_footprint_bytes": 16384,
+    "rw_shared_maps": 0,
+    "reverse_completion_order_bit_exact": true
+  },
+  "canonical_output_digest_hex": "4c2f11a09024876ef62c438ed90042e7193c6bfbc0344eff526c2f9f484b2c1f",
+  "arms": {
+    "llm_channel_mutex_baseline": {
+      "total_ns": 145153583,
+      "per_iter_us": 3628.84,
+      "board_measured_uj": 0,
+      "soc_measured_uj": 0,
+      "shunt_samples": 0
+    },
+    "hand_tuned_two_pass_sharded": {
+      "total_ns": 51570959,
+      "per_iter_us": 1289.27,
+      "board_measured_uj": 0,
+      "soc_measured_uj": 0,
+      "shunt_samples": 0
+    },
+    "formjepa_admitted_l1_fused_schedule": {
+      "total_ns": 46380042,
+      "per_iter_us": 1159.50,
+      "board_measured_uj": 0,
+      "soc_measured_uj": 0,
+      "shunt_samples": 0
+    }
+  },
+  "ratios": {
+    "speedup_vs_llm_baseline": 3.130,
+    "speedup_vs_hand_tuned": 1.112,
+    "measured_j_reduction_vs_llm_baseline": 0.000,
+    "measured_j_reduction_vs_hand_tuned": 0.000
+  }
+}

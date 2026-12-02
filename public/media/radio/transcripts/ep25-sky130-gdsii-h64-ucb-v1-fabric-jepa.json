@@ -1,0 +1,444 @@
+{
+  "id": "ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa",
+  "number": 25,
+  "title": "Ep 25 · From Software Forms to Wafer Photomasks: SkyWater 130nm GDSII Sign-Off, 41-PD Horizon H64 Hardware Triggering, Universal Coding Basis v1.0.0, and FormJEPA Fabric Schedules",
+  "subtitle": "Elena, Marcus, Claire, and Rohan audit Phase-7 Liquid Silicon's 4.95 MB SkyWater 130nm GDSII photomask (0 DRC/LVS/Antenna, Dual 0-DSP FPGAs, 2^32 SMT & Titans 100%-accept decode), 41-PD Horizon H64 (@ 5eda7bf, 0 ns PPS0 trigger), UCB v1.0.0 (@ ca77ed8, WebGPU WGSL + 400/400 spec parity), and live FormJEPA 12.226 J measured_j L1D-fused fabric schedules",
+  "summary": "Elena, Marcus, Claire, and Rohan audit Wave-11 convergence across OpenIE Studies #33 (/papers/liquid-silicon/), #36 (/papers/sel4-heterogeneous-hil-consensus/), #39 (/papers/universal-coding-basis/), and #40 (/papers/residual-fabric-utilization/): how Phase-7 Liquid Silicon carries the 3,051-byte II=1 Verilog liquid_mill_asic_pe through all 80 steps of LibreLane 3.0.17 into a 4.95 MB SkyWater 130nm GDSII wafer photomask (260 x 260 um, 100 MHz 9-corner PVT, 226.75 pJ/vec est_j, Magic/KLayout/Route DRC = 0, LVS = 0, Antenna = 0), synthesizes dual 0-DSP FPGA bitstreams (Artix-7 177.71 MHz and iCE40 133.51 MHz), proves exhaustive 2^32-input Bitwuzla + Z3 SMT equivalence, and achieves Titans 100%-accept adaptive speculative decode (2.76x faster and 2.62x lower TI INA238 measured_j on Jetson AGX Thor) backed by 13 Lean 4.36.0 theorems; how Horizon H64 (@ 5eda7bf) scales seL4 to 41 protection domains in 3.75 MiB (26 zero-RW gates, 720/720 cold-reboot rounds), accelerates QCM6490 multi-graph QnnContext .bin 2.07x with Adreno 643 Wave-128 cooperative scan (0x88CD), fires Alif E7 penta-epoch AES-128 XIP + 9-stage Vela + 0 ns DWMAC4 PPS0 hardware target-time triggers (0x88CE), and closes 13-way Slot P across 111/155 Lean 4.36.0 theorems; how Universal Coding Basis v1.0.0 (@ ca77ed8, ucb-hourglass) closes all 4 Cleanroom lower-waist GAP classes (EXTRACT 6/6 zero-axiom Lean kernels, GPUREAL 4,352-bit Kulisch + 5th native WebGPU WGSL target, FFI 11-ISA + FfiSliceCap, PARTITION 48-cut Cinder 0-torn-commit) and 400/400 cleanroom/spec v1 parity alongside JouleDB v0.35.0 (27-format CAS, 1.82s TPC-H SF=10, 112 MCP tools) and Scholar v84 (69 MCP tools, 13 v0.58.0 SDKs); and how live FormJEPA fabric-schedule synthesis across 40 x 4.19M streamed elements on 8 threads rejects 4/4 invalid higher-scoring race candidates via Admit_fabric (0 false admissions) and crystallizes a 16 KiB L1D-fused CommutingPar schedule beating the LLM channel/mutex baseline by 5.832x speed and 5.705x lower TI INA238 measured_j (69.752 J -> 12.226 J) and beating a hand-tuned 2-pass sharded baseline by 1.136x speed and 1.152x lower measured_j (14.086 J -> 12.226 J) on Jetson AGX Thor with bit-exact digest 4c2f11a0... on Apple M3 Ultra.",
+  "studies": [
+    "liquid-silicon",
+    "sel4-heterogeneous-hil-consensus",
+    "universal-coding-basis",
+    "residual-fabric-utilization"
+  ],
+  "topic_tags": [
+    "sky130-gdsii-photomask-signoff",
+    "bitwuzla-z3-exhaustive-smt",
+    "titans-adaptive-speculative-decode",
+    "horizon-h64-41pd-0ns-pps0",
+    "ucb-v1-hourglass-webgpu-wgsl",
+    "jouledb-v035-scholar-v84",
+    "formjepa-12j-l1d-fabric-schedule"
+  ],
+  "panel": [
+    "Elena",
+    "Marcus",
+    "Rohan",
+    "Claire"
+  ],
+  "panel_profiles": [
+    {
+      "name": "Elena",
+      "group": "host",
+      "title": "Science Journalist · Hispanic/Spanish English",
+      "voice_id": "uR6zbwkKmeecuupKV18k",
+      "fallback_voice": "en-US-AvaMultilingualNeural",
+      "color": "#00D4AA",
+      "pan": [
+        0.98,
+        0.98
+      ]
+    },
+    {
+      "name": "Marcus",
+      "group": "skeptic",
+      "title": "Empirical Foil · African American English",
+      "voice_id": "VlUmeC1Uzj3NnwiVR9K9",
+      "fallback_voice": "en-US-ChristopherNeural",
+      "color": "#F59E0B",
+      "pan": [
+        1.04,
+        0.9
+      ]
+    },
+    {
+      "name": "Rohan",
+      "group": "specialist",
+      "title": "Hardware & Compiler Specialist · South Asian English",
+      "voice_id": "QtQiNi8LdZTzSJzhCvXT",
+      "fallback_voice": "en-IN-PrabhatNeural",
+      "color": "#818CF8",
+      "pan": [
+        0.9,
+        1.04
+      ]
+    },
+    {
+      "name": "Claire",
+      "group": "specialist",
+      "title": "Formal Verification & Silicon Architect · British English",
+      "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+      "fallback_voice": "en-GB-SoniaNeural",
+      "color": "#60A5FA",
+      "pan": [
+        0.9,
+        1.04
+      ]
+    }
+  ],
+  "tts_engines": [
+    "edge-tts:en-GB-SoniaNeural",
+    "edge-tts:en-IN-PrabhatNeural",
+    "edge-tts:en-US-AvaMultilingualNeural",
+    "edge-tts:en-US-ChristopherNeural"
+  ],
+  "published_utc": "2026-12-02T02:00:00Z",
+  "duration_sec": 695.4,
+  "duration_human": "11:35",
+  "byte_length": 11008929,
+  "opus_url": "/media/radio/opus/ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa.opus",
+  "opus_byte_length": 2234889,
+  "audio_url": "/media/radio/ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa.m4a",
+  "captions_url": "/media/radio/captions/ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa.vtt",
+  "transcript_url": "/media/radio/transcripts/ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa.json",
+  "turn_count": 18,
+  "card_count": 9,
+  "ai_disclosure": "AI Persona Disclosure: All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists (Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices (with multicultural neural fallback) and grounded strictly in verified Open Interface Engineering artifacts, deterministic pilot receipts, and live open-access literature feeds.",
+  "commons_citation_url": "https://scholar.askdavidc.ai/?q=ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa",
+  "canonical_id": "art:radio:ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa:a15e4cc75ce59284",
+  "wai_envelope_url": "/media/radio/wai/ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa.wai",
+  "wai_content_blake3": "9ae1886aaab2f526cc056f072fc30eaeee948442c8f6d197b0e509a06e2afd45",
+  "wai_sha256": "66a97bd1463718bf35459bf3e1a7c696ec3aa10af17567b77ab3b895d4b75c1f",
+  "wai_byte_length": 10130,
+  "personas": {
+    "Elena": {
+      "name": "Elena",
+      "group": "host",
+      "title": "Science Journalist · Hispanic/Spanish English",
+      "voice_id": "uR6zbwkKmeecuupKV18k",
+      "fallback_voice": "en-US-AvaMultilingualNeural",
+      "color": "#00D4AA",
+      "pan": [
+        0.98,
+        0.98
+      ]
+    },
+    "Marcus": {
+      "name": "Marcus",
+      "group": "skeptic",
+      "title": "Empirical Foil · African American English",
+      "voice_id": "VlUmeC1Uzj3NnwiVR9K9",
+      "fallback_voice": "en-US-ChristopherNeural",
+      "color": "#F59E0B",
+      "pan": [
+        1.04,
+        0.9
+      ]
+    },
+    "Rohan": {
+      "name": "Rohan",
+      "group": "specialist",
+      "title": "Hardware & Compiler Specialist · South Asian English",
+      "voice_id": "QtQiNi8LdZTzSJzhCvXT",
+      "fallback_voice": "en-IN-PrabhatNeural",
+      "color": "#818CF8",
+      "pan": [
+        0.9,
+        1.04
+      ]
+    },
+    "Claire": {
+      "name": "Claire",
+      "group": "specialist",
+      "title": "Formal Verification & Silicon Architect · British English",
+      "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+      "fallback_voice": "en-GB-SoniaNeural",
+      "color": "#60A5FA",
+      "pan": [
+        0.9,
+        1.04
+      ]
+    }
+  },
+  "turns": [
+    {
+      "turn_index": 0,
+      "speaker": "Elena",
+      "role": "Science Journalist · Hispanic/Spanish English",
+      "group": "host",
+      "color": "#00D4AA",
+      "start_sec": 1.83,
+      "end_sec": 39.27,
+      "text": "Welcome back to OpenIE Research Radio! For Episode twenty-five, I am Elena, joined in the studio by Marcus—our empirical skeptic—Claire on formal verification and capability microkernels, and Rohan on silicon physical design and compiler schedules. Today we trace a continuous chain from canonical software forms all the way down to physical wafer photomasks and hardware-triggered silicon: Phase-seven Liquid Silicon's SkyWater 130-nanometer GDSII tape-out sign-off, Horizon H64's forty-one-domain seL4 image with zero-nanosecond hardware target-time triggering, Universal Coding Basis version one-point-zero's Cleanroom hourglass closure, and live FormJEPA fabric schedules measured directly on Jetson AGX Thor current shunts!"
+    },
+    {
+      "turn_index": 1,
+      "speaker": "Marcus",
+      "role": "Empirical Foil · African American English",
+      "group": "skeptic",
+      "color": "#F59E0B",
+      "start_sec": 39.465,
+      "end_sec": 63.678,
+      "text": "Put the hardest physical test on the table right away, Elena! In Episode twenty-four, Liquid Silicon Phase six stopped at gate-level Yosys synthesis across five hundred twelve simulation vectors. Any ASIC engineer knows a gate netlist is still far from a manufacturable chip: routing congests, clock trees skew across voltage and temperature corners, antenna ratios threaten gate oxides, and five hundred twelve vectors can miss bugs in a four-billion-state space. Rohan, what happened in Phase seven?"
+    },
+    {
+      "turn_index": 2,
+      "speaker": "Rohan",
+      "role": "Hardware & Compiler Specialist · South Asian English",
+      "group": "specialist",
+      "color": "#818CF8",
+      "start_sec": 63.953,
+      "end_sec": 114.197,
+      "text": "Phase seven closes that exact gap end to end, Marcus! We took liquid_mill_asic_pe—a three-thousand-fifty-one-byte synthesizable Verilog core with initiation interval equal to one and zero hardware multipliers—and ran all eighty steps of LibreLane three-point-zero-seventeen on the open SkyWater 130-nanometer SKY130A process. Placement, clock-tree synthesis, parasitic extraction, and stream-out produced a four-point-nine-five-megabyte GDSII wafer photomask measuring two hundred sixty by two hundred sixty micrometers! It closes hundred-megahertz timing across all nine PVT corners at two hundred twenty-six point seven five picojoules per vector in post-layout corner modeling—strictly labeled est_j—with Magic DRC equal to zero, KLayout DRC equal to zero, Route DRC equal to zero, LVS equal to zero, and Antenna equal to zero!"
+    },
+    {
+      "turn_index": 3,
+      "speaker": "Claire",
+      "role": "Formal Verification & Silicon Architect · British English",
+      "group": "specialist",
+      "color": "#60A5FA",
+      "start_sec": 114.472,
+      "end_sec": 144.165,
+      "text": "And we replaced five hundred twelve sampled vectors with mathematical exhaustion, Marcus! Building a miter between liquid_mill_asic_pe and our canonical integer spec, both Bitwuzla and Z3 SMT solvers independently proved UNSAT across all two-to-the-thirty-second—over four point two nine billion—32-bit inputs, backed by thirteen Lean four-point-thirty-six theorems! Simultaneously, the exact same zero-DSP RTL synthesizes into dual FPGA bitstreams: closing one hundred seventy-seven point seven one megahertz on Xilinx Artix-7 and one hundred thirty-three point five one megahertz on Lattice iCE40!"
+    },
+    {
+      "turn_index": 4,
+      "speaker": "Marcus",
+      "role": "Empirical Foil · African American English",
+      "group": "skeptic",
+      "color": "#F59E0B",
+      "start_sec": 144.36,
+      "end_sec": 163.259,
+      "text": "Okay, zero DRC, zero LVS, dual zero-DSP FPGAs, and four point two nine billion SMT-verified inputs—that handles the static datapath! What about dynamic autoregressive decoding when input distributions shift at runtime? Usually speculative draft models degrade and start rejecting tokens—burning extra verification joules!"
+    },
+    {
+      "turn_index": 5,
+      "speaker": "Rohan",
+      "role": "Hardware & Compiler Specialist · South Asian English",
+      "group": "specialist",
+      "color": "#818CF8",
+      "start_sec": 163.534,
+      "end_sec": 204.765,
+      "text": "That is where Phase seven's Titans adaptive speculative decode comes in! Instead of freezing a static drafter that drifts out of alignment on domain-specific code or telemetry streams, our integer Titans test-time plasticity updates the low-rank draft state online after each verified block so the drafter locks onto one hundred percent token acceptance! Metered directly on NVIDIA Jetson AGX Thor's physical Texas Instruments INA238 DC input shunt—strictly measured_j, never mixed with SKY130A corner est_j—Titans hundred-percent-accept speculative decode runs two point seven six times faster in wall-clock latency and cuts physical board energy two point six two times compared to standard autoregressive decoding!"
+    },
+    {
+      "turn_index": 6,
+      "speaker": "Elena",
+      "role": "Science Journalist · Hispanic/Spanish English",
+      "group": "host",
+      "color": "#00D4AA",
+      "start_sec": 205.04,
+      "end_sec": 225.293,
+      "text": "Now let us cross from custom silicon and speculative decode to distributed cyber-physical consensus in Study thirty-six: Horizon H64 at commit 5eda7bf! Claire, in Episode twenty-four, Horizon H63 had thirty-nine seL4 protection domains and a forty-nanosecond bidirectional PTP clock servo. How did H64 reach zero-nanosecond hardware target-time triggering?"
+    },
+    {
+      "turn_index": 7,
+      "speaker": "Claire",
+      "role": "Formal Verification & Silicon Architect · British English",
+      "group": "specialist",
+      "color": "#60A5FA",
+      "start_sec": 225.568,
+      "end_sec": 300.713,
+      "text": "By taking software polling completely out of the actuation critical path, Elena! First, on the hypervisor spine at commit 5eda7bf, Horizon H64 expands to forty-one capability-isolated protection domains and three Stage-2 virtual machines inside a compact three-point-seven-five-mebibyte seL4 Microkit image. Twenty-six of those forty-one protection domains are passive mixed-criticality verification gates with rwMapCount equal to zero—zero read-write shared memory mappings—passing seven hundred twenty out of seven hundred twenty cold-reboot consensus rounds! Second, on Qualcomm QCM6490 silicon, multi-graph QnnContext binary execution runs two point zero seven times faster while Adreno 643 executes a native Wave-128 subgroup cooperative scan sealing stage marker 0x88CD. And third, on physical Alif Ensemble E7 silicon, SE-RTSS rotates five distinct OSPI0 AES-128 keys—penta-epoch XIP—feeds a nine-stage dual-Ethos-U55 Vela neural graph with zero percent CPU fallback, and programs the Synopsys DWMAC4 IEEE 1588 PPS0 target-time comparator registers directly! When the hardware nanosecond counter hits target time, DWMAC4 fires PPS0 autonomously in silicon with zero-nanosecond software jitter—sealing marker 0x88CE and thirteen-way Slot P consensus across one hundred eleven Quad-Stack and one hundred fifty-five total Lean four-point-thirty-six theorems!"
+    },
+    {
+      "turn_index": 8,
+      "speaker": "Marcus",
+      "role": "Empirical Foil · African American English",
+      "group": "skeptic",
+      "color": "#F59E0B",
+      "start_sec": 300.908,
+      "end_sec": 330.868,
+      "text": "Seven hundred twenty out of seven hundred twenty cold-reboot rounds and hardware target-time comparators with zero software jitter—that is serious embedded discipline! Now bring that exact same scrutiny up to Study thirty-nine: Universal Coding Basis! In v0.9.0, you had the sixty-four-element N64 basis and four CPU plus WebAssembly targets, yet four lower-waist Cleanroom GAP classes were still open around mechanical proof extraction, exact GPU reals, foreign-function slice capabilities, and fault-atomic partitioning. Did UCB version one-point-zero actually close all four?"
+    },
+    {
+      "turn_index": 9,
+      "speaker": "Claire",
+      "role": "Formal Verification & Silicon Architect · British English",
+      "group": "specialist",
+      "color": "#60A5FA",
+      "start_sec": 331.143,
+      "end_sec": 391.846,
+      "text": "Every single one of the four, Marcus—at commit ca77ed8 in ucb-hourglass version one-point-zero-point-zero! Think of the architecture as a Cleanroom hourglass: forty-eight surface languages and design specs enter the top cone, pass through the narrow sixty-four-atom N64 waist, and lower cleanly through the bottom cone onto heterogeneous hardware. UCB v1.0.0 closes all four lower-waist GAP classes simultaneously! First, EXTRACT verifies six out of six zero-axiom Lean four-point-thirty-six kernels with zero sorry and zero trusted-compiler escape hatches. Second, GPUREAL integrates Ulf Kulisch's four-thousand-three-hundred-fifty-two-bit exact superaccumulator alongside a brand-new fifth native WebGPU WGSL compute target—joining ARM64, x86-64, RISC-V RV64IM, and Wasm32! Third, FFI seals eleven-ISA bit-invariance behind capability-bounded FfiSliceCap descriptors across both 32-bit and 64-bit little-endian and big-endian targets. And fourth, PARTITION verifies a forty-eight-cut Cinder partitioner with zero torn commits under fault injection—passing four hundred out of four hundred cleanroom/spec v1 parity checks!"
+    },
+    {
+      "turn_index": 10,
+      "speaker": "Elena",
+      "role": "Science Journalist · Hispanic/Spanish English",
+      "group": "host",
+      "color": "#00D4AA",
+      "start_sec": 392.121,
+      "end_sec": 402.787,
+      "text": "And UCB v1.0.0 plugs straight into the upgraded memory and knowledge spine across the ecosystem—Rohan, give listeners the quick snapshot on JouleDB v0.35.0 and Scholar v84!"
+    },
+    {
+      "turn_index": 11,
+      "speaker": "Rohan",
+      "role": "Hardware & Compiler Specialist · South Asian English",
+      "group": "specialist",
+      "color": "#818CF8",
+      "start_sec": 403.061,
+      "end_sec": 433.468,
+      "text": "JouleDB version zero-point-thirty-five-point-zero now unifies twenty-seven content-addressed storage formats, completes the TPC-H scale-factor-ten analytical benchmark in one point eight two seconds, and exposes one hundred twelve Model Context Protocol tools for bitemporal claim and receipt auditing—while The Commons on Scholar v84 serves sixty-nine MCP tools and thirteen polyglot v0.58.0 client SDKs so every agent workflow checks prior art and signed provenance automatically before spending synthesis joules!"
+    },
+    {
+      "turn_index": 12,
+      "speaker": "Marcus",
+      "role": "Empirical Foil · African American English",
+      "group": "skeptic",
+      "color": "#F59E0B",
+      "start_sec": 433.663,
+      "end_sec": 475.68,
+      "text": "Now we arrive at the centerpiece experiment of Study forty—Residual Fabric Utilization! In Episode twenty-four, we laid out the thesis: once surface programming constructs lower deterministically to machine code via N64 and UCB v1.0.0, G3 FormJEPA should stop wasting energy guessing syntax and instead search open non-linguistic hardware spaces—R1 parallel tiling, R2 race-free concurrency, and R3 cache-hierarchy fusion! But a skeptic asks two sharp questions. First, what stops a neural latent predictor like FormJEPA from picking an aggressive parallel schedule that looks super fast in latent space yet silently introduces a data race? Second, can it actually beat not just bloated LLM mutex-and-channel code, but a seasoned systems engineer's hand-tuned sharded parallel Rust code on physical current shunts?"
+    },
+    {
+      "turn_index": 13,
+      "speaker": "Rohan",
+      "role": "Hardware & Compiler Specialist · South Asian English",
+      "group": "specialist",
+      "color": "#818CF8",
+      "start_sec": 475.955,
+      "end_sec": 533.809,
+      "text": "We ran that exact three-way crucible live on hardware, Marcus, and published the raw receipts in /data/formjepa_fabric_schedule_thor_ina238.json! We composed four canonical N64 basis atoms—V3_BoundedScalar, S6_BoundedRingWindow, C2_BoundedFold, and T0_CommutingPar—processing forty iterations of four million, one hundred ninety-four thousand, three hundred four streamed elements across eight worker threads. FormJEPA scored eight candidate fabric schedules, and we deliberately planted four higher-scoring invalid schedules containing shared read-write aliasing or non-commuting window hazards! Every candidate had to pass our deterministic gate Admit_fabric of sigma, which enforces rw_shared_maps equal to zero and verifies bit-exact agreement under reversed thread completion order. Admit_fabric rejected all four out of four invalid schedules—zero false admissions!—and crystallized the top valid schedule: a two-thousand-forty-eight-element, sixteen-kibibyte L1-data-cache-fused CommutingPar pipeline!"
+    },
+    {
+      "turn_index": 14,
+      "speaker": "Claire",
+      "role": "Formal Verification & Silicon Architect · British English",
+      "group": "specialist",
+      "color": "#60A5FA",
+      "start_sec": 534.084,
+      "end_sec": 587.465,
+      "text": "And look at what Texas Instruments INA238 hardware rail shunts on NVIDIA Jetson AGX Thor measured across those forty iterations of four point one nine million elements! First, the idiomatic LLM concurrency baseline—spawning worker channels and mutex-guarded accumulators—took one point three five five seconds and burned sixty-nine point seven five two joules of physical board energy! Second, a careful human systems engineer's hand-tuned two-pass sharded parallel baseline—materializing the ring-window pass across threads before folding—ran in two hundred sixty-three point eight eight milliseconds and drew fourteen point zero eight six joules. Third, FormJEPA's admitted sixteen-kibibyte L1D-fused CommutingPar schedule kept every two-thousand-forty-eight-element tile hot inside L1 data cache, finishing in two hundred thirty-two point three nine milliseconds and drawing just twelve point two two six joules measured_j! That beats the LLM baseline five point eight three two times in speed and five point seven zero five times in physical shunt joules—and beats the hand-tuned sharded baseline by one point one three six times speed and one point one five two times lower measured_j!"
+    },
+    {
+      "turn_index": 15,
+      "speaker": "Marcus",
+      "role": "Empirical Foil · African American English",
+      "group": "skeptic",
+      "color": "#F59E0B",
+      "start_sec": 587.66,
+      "end_sec": 606.074,
+      "text": "Twelve point two two six joules versus fourteen point zero eight six joules hand-tuned and sixty-nine point seven five two joules LLM—because fusing the ring window and commuting fold inside sixteen kibibytes avoids writing intermediate slices out to DRAM and re-fetching them! Did that exact same schedule hold bit-exact parity on a completely different microarchitecture without mixing energy classes?"
+    },
+    {
+      "turn_index": 16,
+      "speaker": "Rohan",
+      "role": "Hardware & Compiler Specialist · South Asian English",
+      "group": "specialist",
+      "color": "#818CF8",
+      "start_sec": 606.349,
+      "end_sec": 652.376,
+      "text": "To the exact bit, Marcus! Running the identical Rust binary on Apple M3 Ultra produced the exact same canonical output digest—4c2f11a09024876e—beating the LLM mutex baseline three point one three zero times and beating the hand-tuned two-pass sharded baseline one point one one two times at one thousand one hundred fifty-nine point five microseconds per iteration! And following strict OpenIE telemetry hygiene, Apple M3 Ultra cross-host verification is recorded as unmetered, never summed or cross-ratioed with Jetson Thor's INA238 measured_j, SkyWater 130-nanometer corner est_j, or workstation RAPL reported_j—and every artifact states upfront that it is Signed Provenance, Self-Checked, inviting independent labs to replay and falsify every single receipt!"
+    },
+    {
+      "turn_index": 17,
+      "speaker": "Elena",
+      "role": "Science Journalist · Hispanic/Spanish English",
+      "group": "host",
+      "color": "#00D4AA",
+      "start_sec": 652.651,
+      "end_sec": 693.495,
+      "text": "From canonical N64 forms and UCB version one-point-zero's five-target hourglass, to FormJEPA's twelve-point-two-joule L1-fused fabric schedules, forty-one-domain Horizon H64 zero-nanosecond hardware triggers, and a four-point-nine-five-megabyte SkyWater 130-nanometer GDSII wafer photomask—that brings OpenIE Research to forty studies, two hundred plain-language films, forty Ed25519-signed G0-to-G12 source sheets, sixty-five zero-table Braille HTML transcripts, and twenty-five WAI1 Research Radio broadcasts! Inspect every proof, receipt, and GDSII metric at research.openie.dev, download Episode twenty-five's WAI1 binary container right from the Studio Deck, and thank you for listening!"
+    }
+  ],
+  "cards": [
+    {
+      "id": "ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa-card-00-0",
+      "at_sec": 5.33,
+      "end_sec": 39.27,
+      "turn_index": 0,
+      "speaker": "Elena",
+      "kind": "study",
+      "badge": "EPISODE 25 · WAVE 11",
+      "title": "Software Forms to SKY130A Photomasks, H64, UCB v1.0.0 & FormJEPA",
+      "detail": "4.95 MB GDSII (0 DRC/LVS), 41-PD seL4 + 0 ns PPS0, ucb-hourglass v1.0.0, and 12.226 J Thor INA238 schedules.",
+      "href": "/papers/liquid-silicon/"
+    },
+    {
+      "id": "ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa-card-02-0",
+      "at_sec": 68.153,
+      "end_sec": 114.197,
+      "turn_index": 2,
+      "speaker": "Rohan",
+      "kind": "receipt",
+      "badge": "SKY130A GDSII · 0 DRC/LVS",
+      "title": "4.95 MB SkyWater 130nm Photomask (260×260 µm · 80/80 LibreLane)",
+      "detail": "3,051 B II=1 Verilog PE -> 100 MHz 9-corner PVT, 226.75 pJ/vec (est_j), Magic/KLayout/Route DRC=0, LVS=0, Antenna=0.",
+      "href": "/liquid-silicon/"
+    },
+    {
+      "id": "ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa-card-03-0",
+      "at_sec": 118.272,
+      "end_sec": 144.165,
+      "turn_index": 3,
+      "speaker": "Claire",
+      "kind": "falsifier",
+      "badge": "2^32 SMT · DUAL 0-DSP FPGA",
+      "title": "Exhaustive Bitwuzla + Z3 Proof & Artix-7 (177.71 MHz) / iCE40 (133.51 MHz)",
+      "detail": "4,294,967,296/4,294,967,296 32-bit inputs proven UNSAT; 0-DSP bitstreams + 13 Lean 4.36.0 theorems.",
+      "href": "/papers/liquid-silicon/"
+    },
+    {
+      "id": "ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa-card-07-0",
+      "at_sec": 229.568,
+      "end_sec": 300.713,
+      "turn_index": 7,
+      "speaker": "Claire",
+      "kind": "receipt",
+      "badge": "HORIZON H64 · @ 5eda7bf",
+      "title": "41-PD 3.75 MiB seL4 · Adreno Wave-128 · 0 ns DWMAC4 PPS0 Trigger",
+      "detail": "26 zero-RW gates, 720/720 cold-reboot rounds, QnnContext 2.07x, Alif E7 penta-epoch AES + 9-stage Vela, 111/155 Lean proofs.",
+      "href": "/papers/sel4-heterogeneous-hil-consensus/"
+    },
+    {
+      "id": "ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa-card-09-0",
+      "at_sec": 334.643,
+      "end_sec": 391.846,
+      "turn_index": 9,
+      "speaker": "Claire",
+      "kind": "receipt",
+      "badge": "UCB v1.0.0 · @ ca77ed8",
+      "title": "ucb-hourglass Closes All 4 GAPs + 5th Native WebGPU WGSL Target",
+      "detail": "EXTRACT 6/6 Lean, GPUREAL 4,352-bit Kulisch + WGSL, FFI 11-ISA + FfiSliceCap, PARTITION 48-cut Cinder 0-torn, 400/400 spec v1.",
+      "href": "/papers/universal-coding-basis/"
+    },
+    {
+      "id": "ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa-card-11-0",
+      "at_sec": 405.861,
+      "end_sec": 433.468,
+      "turn_index": 11,
+      "speaker": "Rohan",
+      "kind": "study",
+      "badge": "JOULEDB v0.35 · SCHOLAR v84",
+      "title": "27-Format CAS · 1.82s TPC-H SF=10 · 112 + 69 MCP Tools · 13 SDKs",
+      "detail": "JouleDB v0.35.0 (112 MCP tools, 1.82s TPC-H SF=10) + Scholar v84 (69 MCP tools, 13 v0.58.0 SDKs) memory spine.",
+      "href": "/constellation/"
+    },
+    {
+      "id": "ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa-card-13-0",
+      "at_sec": 480.155,
+      "end_sec": 533.809,
+      "turn_index": 13,
+      "speaker": "Rohan",
+      "kind": "falsifier",
+      "badge": "ADMIT_FABRIC · 4/4 REJECTED",
+      "title": "0 False Admissions Across Planted Race Hazards · 16 KiB L1D Tile",
+      "detail": "40 × 4.19M elements on 8 threads: Admit_fabric(σ) enforces rw_shared_maps=0 + reverse-order bit-exactness.",
+      "href": "/papers/residual-fabric-utilization/"
+    },
+    {
+      "id": "ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa-card-14-0",
+      "at_sec": 538.584,
+      "end_sec": 587.465,
+      "turn_index": 14,
+      "speaker": "Claire",
+      "kind": "receipt",
+      "badge": "12.226 J THOR INA238",
+      "title": "5.705× Lower measured_j vs LLM · 1.152× Lower vs Hand-Tuned Sharded",
+      "detail": "69.752 J (LLM mutex) -> 14.086 J (hand-tuned 2-pass) -> 12.226 J (FormJEPA 16 KiB L1D-fused) + 4c2f11a0 M3 Ultra parity.",
+      "href": "/sourcesheets/residual-fabric-utilization/"
+    },
+    {
+      "id": "ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa-card-17-0",
+      "at_sec": 655.651,
+      "end_sec": 693.495,
+      "turn_index": 17,
+      "speaker": "Elena",
+      "kind": "study",
+      "badge": "25 WAI1 · 65 BRAILLE · 40 SHEETS",
+      "title": "Explore All 40 Studies, 200 Films & 25 Signed WAI1 Broadcasts",
+      "detail": "Open /sourcesheets/, /transcripts/, /liquid-silicon/, /hardware-constellation/, and /constellation/ on research.openie.dev.",
+      "href": "/sourcesheets/"
+    }
+  ]
+}

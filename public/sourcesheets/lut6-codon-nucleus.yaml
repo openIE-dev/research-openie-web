@@ -1,7 +1,7 @@
 # OpenIE Planetary Blueprint v1.0 — Signed [G0-G12] Source Sheet (CC0-1.0)
 schema: "openie.planetary.sourcesheet.v1"
 schema_version: "1.0.0"
-generated_at: "2026-12-01T16:45:00Z"
+generated_at: "2026-12-02T02:00:00Z"
 study_slug: "lut6-codon-nucleus"
 title: "The 64-Codon Lookup Table Nucleus, Wobble Harmonics, and Fanless M.2 Silicon"
 short_title: "64-Codon Lookup Nucleus & M.2 Silicon"
@@ -18,8 +18,8 @@ licence: "CC-BY-4.0"
 metadata_licence: "CC0-1.0"
 manifest_signature:
   algorithm: "Ed25519+BLAKE3-256"
-  blake3_hex: "f1b01ef6469bcf1dbd17640281dd686e83b32490d086c1d1e97a7b66e0b19c05"
-  ed25519_signature: "8a0de4379ca6864b5f071de0221c84879f40387cefc894e4283806677a7c36763298bff414d6ef92dd27542ebebd9a1dab713f2e14995468ab11a4c01c957103"
+  blake3_hex: "8438a29ff0445f5e35a42dcc95cf3dc19e09fd9b02eeea3ac6ba5a795b467245"
+  ed25519_signature: "925e8054ab60f8d68af6e3a8ae430b2337a3817c6fd9451c9317d3edb2c7e35e367105f7b73cef747db75df26d2521850d2e9967acc6b11d0a4872a73f8b5b05"
   public_key_ed25519_hex: "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
 energy_accounting:
   orthogonality_invariant: "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered"

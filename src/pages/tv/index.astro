@@ -174,7 +174,7 @@ const isoDuration = (sec: number) => `PT${Math.max(1, Math.round(sec))}S`;
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
-  name: 'OpenIE Research TV — 124 Plain-Language Research & Ecosystem Films Across 31 Topics',
+  name: `OpenIE Research TV — ${coverageSummary.total_films_count} Plain-Language Research & Ecosystem Films Across ${coverageSummary.studies_count} Topics`,
   description: tvCatalog.studio_disclosure,
   numberOfItems: tvCatalog.film_count,
   itemListElement: studies.flatMap((s, sIdx) =>

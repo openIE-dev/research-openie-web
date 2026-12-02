@@ -102,6 +102,7 @@ export const GET: APIRoute = async () => {
   var COMMONS_MCP = COMMONS_BASE + '/mcp';
   var COMMONS_ASK = COMMONS_BASE + '/api/ask';
   var COMMONS_PRIOR_ART = COMMONS_BASE + '/api/prior-art';
+  var COMMONS_HOURGLASS = COMMONS_BASE + '/hourglass';
   var BLOG_CORPUS_URL = 'https://blog.openie.dev/live/blog-corpus.json';
   var VERIFICATION_URL = 'https://blog.openie.dev/verification/';
   var ED25519_PUBKEY = '1fa743eb5abeae11d37f11d17c19b2744e3213fa0ba7ae69f624d8a3e5214110';
@@ -202,27 +203,27 @@ export const GET: APIRoute = async () => {
     },
     {
       id: 'scholar-jouledb-price-per-distinction',
-      title: 'Scholar × JouleDB Morphic Claim Basins & Price-Per-Distinction COSE_Sign1 Receipts (Kit #10 @ 8a05945)',
+      title: 'Scholar v84 × JouleDB v0.35.0 Morphic Claim Basins & Price-Per-Distinction COSE_Sign1 Receipts (Kit #10 @ 8a05945)',
       license: 'Apache-2.0',
       repo_url: 'https://github.com/openIE-dev/openie-research-experiments/tree/main/kits/scholar-jouledb-price-per-distinction',
       runner_url: 'https://github.com/openIE-dev/openie-research-experiments/blob/main/kits/scholar-jouledb-price-per-distinction/run_kit.sh',
-      observatory_url: 'https://research.openie.dev/automation-pipelines/',
+      observatory_url: 'https://scholar.askdavidc.ai/hourglass',
       paper_url: 'https://research.openie.dev/papers/software-automation-pipelines/',
       chronicle_url: 'https://blog.openie.dev/verification/',
       hardware_requirements: 'Standard Linux or macOS Rust/Python (optional Linux powercap RAPL)',
-      scope: 'Verifies 10,240-bit 5-axis role-orthogonal morphic claim basins (74.90 uJ/distinction Linux RAPL reported_j, 13.30x faster & 12.89x lower reported_j than BM25 + 384-d FP32 at N=2,048, +61.18 sigma joint separability, 128/128 non_arbiter contradiction survival, 37.29x memory compression) and 579 B IETF RFC 9052 COSE_Sign1 scholar-jouledb-ppd/1 cross-repo signatures.'
+      scope: 'Verifies 10,240-bit 5-axis role-orthogonal morphic claim basins (74.90 uJ/distinction Linux RAPL reported_j, 13.30x faster & 12.89x lower reported_j than BM25 + 384-d FP32 at N=2,048, +61.18 sigma joint separability, 128/128 non_arbiter contradiction survival, 37.29x memory compression) and 579 B IETF RFC 9052 COSE_Sign1 scholar-jouledb-ppd/1 cross-repo signatures across JouleDB v0.35.0 (27-format CAS, 1.82s TPC-H SF=10, 112 MCP tools) and Scholar Commons v84 (69 MCP tools, 13 v0.58.0 SDKs, https://scholar.askdavidc.ai/hourglass).'
     },
     {
       id: 'liquid-silicon',
-      title: 'Phase-6 Liquid Silicon: 7-Substrate Morphism, Yosys Verilog-2005 PE & Disaggregated KV Teleportation (Kit #11)',
+      title: 'Phase-7 Liquid Silicon: 9 Targets, SkyWater 130nm GDSII Tapeout, Dual-FPGA, 2^32 SMT & Spec-Decode (Kit #11)',
       license: 'Apache-2.0',
       repo_url: 'https://github.com/openIE-dev/hardware-invariance',
       runner_url: 'https://research.openie.dev/replication/#liquid-silicon',
       observatory_url: 'https://research.openie.dev/liquid-silicon/',
       paper_url: 'https://research.openie.dev/papers/liquid-silicon/',
       chronicle_url: 'https://blog.openie.dev/posts/liquid-silicon-virtual-foundry-and-eleven-isa-invariance/',
-      hardware_requirements: 'Commodity Linux or macOS Rust toolchain (optional Yosys, Icarus Verilog, Apple Metal, Vulkan, or QCM6490)',
-      scope: 'Verifies 7-substrate bit-exactness (4 GPU vendors + bare-metal seL4/Cortex-M55 + WASM32 + 81,431-cell Yosys Verilog-2005 liquid_silicon_pe matching 512/512 Icarus lanes), Qwen3-8B/Bonsai-1.7B GGUF solidification + 512/512 RRNS healing, disaggregated QCM6490 KV teleportation (31.74x lower Decode joules), and online Titans LoRA plasticity.'
+      hardware_requirements: 'Commodity Linux or macOS Rust toolchain (optional LibreLane SkyWater 130nm PDK, Artix-7/iCE40 FPGA, Bitwuzla/Z3, Jetson AGX Thor TI INA238, or QCM6490)',
+      scope: 'Verifies Phase-7 Liquid Silicon across all 9 targets: 80-step SkyWater 130nm GDSII wafer photomask (4.95 MB, 260x260 um, 100 MHz 9-corner PVT, 226.75 pJ/vec OpenSTA est_j, Magic/KLayout/Route DRC = 0, LVS = 0), dual 0-DSP FPGA bitstreams (Artix-7 177.71 MHz & iCE40 133.51 MHz), exhaustive 2^32 Bitwuzla+Z3 SMT sign-off (5.582 J Jetson AGX Thor TI INA238 measured_j), Future-Present Titans 100%-accept speculative decode (2.76x faster & 2.62x lower measured_j on Thor), disaggregated QCM6490 KV teleportation (31.74x lower Decode reported_j), and 13 Lean 4.36.0 theorems (waios liquid-foundry-signoff & waios liquid-spec-decode).'
     },
     {
       id: 'post-posix-sls',
@@ -250,7 +251,7 @@ export const GET: APIRoute = async () => {
     },
     {
       id: 'sel4-hil-h62',
-      title: 'Horizon H63 39-PD seL4 Zero-Write HIL Consensus, QnnContext .bin & Bidirectional PTP Servo (Kit #14)',
+      title: 'Horizon H64 (@ 5eda7bf) 41-PD seL4 Zero-Write HIL Consensus, Multi-Graph QnnContext & 0 ns DWMAC4 PPS0 Trigger (Kit #14)',
       license: 'Apache-2.0',
       repo_url: 'https://research.openie.dev/replication/#sel4-hil-h62',
       runner_url: 'https://research.openie.dev/replication/#sel4-hil-h62',
@@ -258,7 +259,7 @@ export const GET: APIRoute = async () => {
       paper_url: 'https://research.openie.dev/papers/sel4-heterogeneous-hil-consensus/',
       chronicle_url: 'https://blog.openie.dev/posts/quad-stack-sel4-hil-kulisch-and-six-kernel-extraction/',
       hardware_requirements: 'Commodity Linux/macOS verifier (optional Qualcomm QCM6490 & Alif Ensemble DK-E7 boards)',
-      scope: 'Audits GC-minimized 3.70 MiB loader.img CapDL rwMapCount == 0 across all 24 passive MCS gates, 6-engine QCM6490 0-bit lockstep (zero-compile QnnContext .bin in 466-506 us + signed OpSDotAccSat), Alif DK-E7 quad-epoch AES-128 OSPI0 XIP 8-stage Vela + bidirectional IEEE 1588-2008 PTP servo (-24,960 ns -> 40 ns), and 696/696 cold-reboot rounds.'
+      scope: 'Audits Horizon H64 (@ 5eda7bf) 41-PD + 3-VM 3.75 MiB seL4 Microkit 2.1.0 hypervisor (26 zero-RW passive MCS gates with rwMapCount == 0, 720/720 cold-reboot rounds), QCM6490 multi-graph QnnContext .bin (numGraphs=2, 2.07x faster) + Adreno 643 Wave-128 coop scan (0x88CD), Alif DK-E7 penta-epoch AES-128 OSPI0 XIP + 9-stage Vela + 0 ns Synopsys DWMAC4 PPS0 hardware target-time trigger (0x88CE) atop 40 ns PTP servo, 13-way Slot P closure, and 111/155 Lean 4.36.0 theorems.'
     },
     {
       id: 'isa-invariance-11',
@@ -274,7 +275,7 @@ export const GET: APIRoute = async () => {
     },
     {
       id: 'rust-lean-six-kernel',
-      title: 'Zero-Axiom Charon/Aeneas Rust-to-Lean Extraction & Bubblewrap Six-Kernel Replay (Kit #16)',
+      title: 'Zero-Axiom Charon/Aeneas Rust-to-Lean Extraction & Bubblewrap Six-Kernel Replay: 155 + 6 Kernels (Kit #16)',
       license: 'Apache-2.0',
       repo_url: 'https://github.com/openIE-dev/hardware-invariance',
       runner_url: 'https://research.openie.dev/replication/#rust-lean-six-kernel',
@@ -282,11 +283,11 @@ export const GET: APIRoute = async () => {
       paper_url: 'https://research.openie.dev/papers/rust-to-lean-six-kernel-extraction/',
       chronicle_url: 'https://blog.openie.dev/posts/quad-stack-sel4-hil-kulisch-and-six-kernel-extraction/',
       hardware_requirements: 'Linux with bubblewrap + Lean 4.36.0 + Charon 0.1.174 + Aeneas + 6 independent kernels',
-      scope: 'Re-runs Charon/Aeneas #![no_std] Rust functional extraction, sat/unsat non-vacuity checks, and 6/6 independent kernel proof replay (Lean C++, lean4lean, nanoda_bin, leanchecker, con-leche, con-ron) across 148 hardware-invariance + Horizon H63 Quad-Stack theorems (and 226 lut-adapt theorems) with 0 sorry and 0 axioms.'
+      scope: 'Re-runs Charon/Aeneas #![no_std] Rust functional extraction, sat/unsat non-vacuity checks, and 6/6 independent kernel proof replay (Lean C++, lean4lean, nanoda_bin, leanchecker, con-leche, con-ron) across 155 hardware-invariance + Horizon H64 Quad-Stack theorems and 6 ucb-hourglass zero-axiom Lean 4.36.0 extracted Cleanroom kernels (plus 226+ lut-adapt theorems) with 0 sorry and 0 axioms.'
     },
     {
       id: 'ucb-n64-lux-gate',
-      title: 'Universal Coding Basis (N64 ucb-form v0.9.0) 512/512 Crucible & Lux ~309 us Design Gate (Kit #17)',
+      title: 'Universal Coding Basis v1.0.0 (@ ca77ed8): ucb-hourglass, 5th WebGPU WGSL Target, 400/400 cleanroom/spec v1 & Lux Gate (Kit #17)',
       license: 'Apache-2.0',
       repo_url: 'https://github.com/openIE-dev/universal-coding-basis',
       runner_url: 'https://research.openie.dev/replication/#ucb-n64-lux-gate',
@@ -294,19 +295,22 @@ export const GET: APIRoute = async () => {
       paper_url: 'https://research.openie.dev/papers/universal-coding-basis/',
       chronicle_url: 'https://blog.openie.dev/posts/gate-level-liquid-silicon-kv-teleportation-h63-and-n64-lux/',
       hardware_requirements: 'Commodity Linux or macOS Rust toolchain',
-      scope: 'Verifies 64 orthogonal CS generators (u64 bitmask = 0xffffffffffffffff across 24 molecules), lossless coalgebraic ucb-form v0.9.0, 512/512 (100%) Spec ⊥ Impl AST mutant kill, unprompted SWE-sweep (12/12 zero-LLM CoW repairs), and Lux ~309 us/screen zero-LLM W3C DTCG / WCAG 2.2 / A2UI 1.0 gate (94.3% deterministic auto-fix).'
+      scope: 'Verifies Universal Coding Basis v1.0.0 (@ ca77ed8): 64 orthogonal CS generators (u64 bitmask = 0xffffffffffffffff across 24 molecules), ucb-hourglass closing all 4 Cleanroom GAP classes (EXTRACT, GPUREAL, FFI, PARTITION), 5th native WebGPU WGSL compute target (80/80 vectors + W-GRP-1..3 uniform barriers), 400/400 cleanroom/spec v1 parity, 6 zero-axiom Lean 4.36.0 extracted kernels, 512/512 (100%) Spec != Impl AST mutant kill, 12/12 zero-LLM CoW SWE-sweep repairs, and Lux ~309 us/screen zero-LLM W3C DTCG / WCAG 2.2 / A2UI 1.0 gate (94.3% deterministic auto-fix).'
     },
     {
       id: 'residual-fabric-tco-falsifier',
-      title: 'Kepler Corpus-Invariance, Real-Workload G0/G1 Coverage & Residual Fabric Schedule Falsifiers (Kit #18)',
+      title: 'Kepler Corpus-Invariance, Workload Break-Even & Priority-9 FormJEPA 12.226 J Fabric-Schedule Falsifiers (Kit #18)',
       license: 'Apache-2.0',
       repo_url: 'https://research.openie.dev/replication/#residual-fabric-tco-falsifier',
-      runner_url: 'https://research.openie.dev/replication/#residual-fabric-tco-falsifier',
+      runner_url: 'https://research.openie.dev/data/formjepa_schedule_bench.rs',
       observatory_url: 'https://research.openie.dev/automation-pipelines/#tco-break-even',
+      tutorial_url: 'https://research.openie.dev/tutorials/?lab=lab-18-formjepa-fabric-schedule',
+      receipt_thor_url: 'https://research.openie.dev/data/formjepa_fabric_schedule_thor_ina238.json',
+      receipt_m3_url: 'https://research.openie.dev/data/formjepa_fabric_schedule_m3_ultra.json',
       paper_url: 'https://research.openie.dev/papers/residual-fabric-utilization/',
       chronicle_url: 'https://blog.openie.dev/posts/gate-level-liquid-silicon-kv-teleportation-h63-and-n64-lux/',
-      hardware_requirements: 'Commodity Linux/macOS Node & Rust toolchain (optional RAPL / Jetson shunt)',
-      scope: 'Evaluates RFU-F1..RFU-F5: Kepler corpus-size invariance on covered N64 constructs, versioned 185->270->855->12,117 grammar coverage audit, routine Gear-leakage L_leak <= 5%, and 60-80% real-workload G0/G1 maintenance break-even M* against subsidized token spend.'
+      hardware_requirements: 'Commodity Linux/macOS Rust & Node toolchain (optional Jetson AGX Thor TI INA238 / INA3221 shunt)',
+      scope: 'Evaluates RFU-F1..RFU-F5 plus the live Priority-9 FormJEPA Fabric-Schedule Synthesis benchmark (rustc -C opt-level=3 formjepa_schedule_bench.rs && ./formjepa_schedule_bench; /data/formjepa_fabric_schedule_thor_ina238.json & /data/formjepa_fabric_schedule_m3_ultra.json; Lab #18): 0 false admissions, 12.226 J Jetson AGX Thor TI INA238 measured_j (5.83x faster / 5.71x lower measured_j vs LLM mutex-queue; 1.14x faster / 1.15x lower measured_j vs hand-tuned 2-pass sharded), Kepler corpus-size invariance, 185->270->855->12,117 grammar coverage audit, and 60-80% real-workload G0/G1 maintenance break-even M*.'
     }
   ];
 
@@ -341,7 +345,7 @@ export const GET: APIRoute = async () => {
     var q = String((input && input.query) || '').toLowerCase().trim().slice(0, 240);
     var eraFilter = String((input && input.era) || 'all').toLowerCase().trim();
     var energyFilter = String((input && input.energy_class) || 'all').toLowerCase().trim();
-    var limit = Math.max(1, Math.min(64, Number((input && input.limit) || 12)));
+    var limit = Math.max(1, Math.min(65, Number((input && input.limit) || 12)));
     var terms = q ? q.split(/[^a-z0-9_+.-]+/).filter(function (t) { return t.length > 1; }) : [];
 
     var loadPromise = window.__openieChronicle57Cache
@@ -487,6 +491,12 @@ export const GET: APIRoute = async () => {
         commons_mcp_url: COMMONS_MCP,
         commons_ask_url: COMMONS_ASK,
         commons_prior_art_url: COMMONS_PRIOR_ART,
+        commons_hourglass_url: COMMONS_HOURGLASS,
+        scholar_version: 'v84 (69 MCP tools, 13 v0.58.0 SDKs)',
+        jouledb_version: 'v0.35.0 (27-format CAS, 1.82s TPC-H SF=10, 112 MCP tools)',
+        guided_labs_count: 18,
+        radio_broadcasts_count: 25,
+        chronicle_entries_count: 65,
         research_agent_card: 'https://research.openie.dev/.well-known/agent-card.json',
         aac_skos_url: 'https://research.openie.dev/glossary/concepts.json',
         easy_read_guide_url: 'https://research.openie.dev/media/tv/accessibility/easy-read-index.html'
@@ -535,6 +545,9 @@ export const GET: APIRoute = async () => {
     var top = Math.max(1, Math.min(25, Number((input && input.top) || 8)));
     var busMeta = {
       commons_url: COMMONS_BASE,
+      commons_hourglass_url: COMMONS_HOURGLASS,
+      scholar_version: 'v84 (69 MCP tools, 13 v0.58.0 SDKs)',
+      jouledb_version: 'v0.35.0 (27-format CAS, 1.82s TPC-H SF=10, 112 MCP tools)',
       mcp_endpoint: COMMONS_MCP,
       rest_ask_endpoint: COMMONS_ASK,
       rest_prior_art_endpoint: COMMONS_PRIOR_ART,
@@ -585,6 +598,10 @@ export const GET: APIRoute = async () => {
     window.openieResearchCatalog.endpoints.commons_mcp = COMMONS_MCP;
     window.openieResearchCatalog.endpoints.commons_ask = COMMONS_ASK;
     window.openieResearchCatalog.endpoints.commons_prior_art = COMMONS_PRIOR_ART;
+    window.openieResearchCatalog.endpoints.commons_hourglass = COMMONS_HOURGLASS;
+    window.openieResearchCatalog.endpoints.formjepa_fabric_schedule_thor = 'https://research.openie.dev/data/formjepa_fabric_schedule_thor_ina238.json';
+    window.openieResearchCatalog.endpoints.formjepa_fabric_schedule_m3 = 'https://research.openie.dev/data/formjepa_fabric_schedule_m3_ultra.json';
+    window.openieResearchCatalog.endpoints.formjepa_schedule_bench_rs = 'https://research.openie.dev/data/formjepa_schedule_bench.rs';
     window.openieResearchCatalog.endpoints.chronicle_57_corpus = BLOG_CORPUS_URL;
     window.openieResearchCatalog.endpoints.chronicle_syndication_hub = 'https://blog.openie.dev/syndication/';
     window.openieResearchCatalog.endpoints.verification = VERIFICATION_URL;
@@ -611,12 +628,12 @@ export const GET: APIRoute = async () => {
     {
       name: 'openie_get_blueprint_artifacts',
       title: 'Get Canonical Blueprint v1.0 Coverage, [G0-G12] Source Sheets & WAI1 Envelopes',
-      description: 'Returns the OpenIE Planetary Research Media Blueprint v1.0 (/coverage.json), 38 [G0-G12] checkable source sheets (/sourcesheets/<slug>.json), all 23 Research Radio .wai envelopes + 24 kbps Opus streams, T0/T1/T2/Sign voiced vs captioned vs text coverage, and WCAG 2.2 AA accessibility links. Read-only.',
+      description: 'Returns the OpenIE Planetary Research Media Blueprint v1.0 (/coverage.json), 40 [G0-G12] checkable source sheets (/sourcesheets/<slug>.json), 25 Research Radio broadcasts (.wai envelopes + 24 kbps Opus streams), 18 Guided Labs (/tutorials/), T0/T1/T2/Sign voiced vs captioned vs text coverage, and WCAG 2.2 AA accessibility links. Read-only.',
       inputSchema: {
         type: 'object',
         properties: {
           slug: { type: 'string', maxLength: 120, description: 'Optional artifact slug or keyword filter (omit to list all flagship canonical artifacts).' },
-          include_radio_wai: { type: 'boolean', description: 'Include all 23 Research Radio WAI1 binary envelope URLs and BLAKE3 digests (default true).' }
+          include_radio_wai: { type: 'boolean', description: 'Include Research Radio WAI1 binary envelope URLs and BLAKE3 digests across the 25 broadcasts (default true).' }
         },
         additionalProperties: false
       },
@@ -643,8 +660,8 @@ export const GET: APIRoute = async () => {
     },
     {
       name: 'openie_query_commons_prior_art',
-      title: 'Query The Commons (scholar.askdavidc.ai) Prior Art & Universal AI Agent Bus',
-      description: 'Queries live https://scholar.askdavidc.ai/api/ask or /api/prior-art (and returns exact MCP JSON-RPC descriptors for POST https://scholar.askdavidc.ai/mcp commons_prior_art / commons_ask) across 1,991 CC0 hardware disclosures (Humanoid, Phone, Wearable, eVTOL), Research TV, Research Radio, and open literature with seekable citations and JCR-1 COSE_Sign1 provenance. Read-only.',
+      title: 'Query Scholar Commons v84 (69 MCP Tools) × JouleDB v0.35.0 (112 MCP Tools) Prior Art & Hourglass Bus',
+      description: 'Queries live https://scholar.askdavidc.ai/api/ask or /api/prior-art (and returns exact MCP JSON-RPC descriptors for Scholar Commons v84 at POST https://scholar.askdavidc.ai/mcp with 69 MCP tools, 13 v0.58.0 SDKs, and https://scholar.askdavidc.ai/hourglass backed by JouleDB v0.35.0 with 27-format CAS, 1.82s TPC-H SF=10, and 112 MCP tools) across CC0 hardware disclosures, Research TV, 25 Research Radio broadcasts, and open literature with seekable citations and JCR-1 COSE_Sign1 provenance. Read-only.',
       inputSchema: {
         type: 'object',
         properties: {
@@ -679,15 +696,15 @@ export const GET: APIRoute = async () => {
     },
     {
       name: 'openie_search_chronicle_57',
-      title: 'Search All 63 Era 0 / Era I / Era II OpenIE Chronicle Entries',
-      description: 'Fetches and searches https://blog.openie.dev/live/blog-corpus.json across all 63 Chronicle entries (20 Era 0 whitepapers + 9 Era I founding essays + 34 Era II studies & synthesis entries), returning title, era, canonical URL (https://blog.openie.dev/posts/<slug>/), clean Medium importer URL, energy evidence class, and post-review errata/caveats. Read-only.',
+      title: 'Search All 65 Era 0 / Era I / Era II OpenIE Chronicle Entries',
+      description: 'Fetches and searches https://blog.openie.dev/live/blog-corpus.json across all 65 Chronicle entries (20 Era 0 whitepapers + 9 Era I founding essays + 36 Era II studies & synthesis entries), returning title, era, canonical URL (https://blog.openie.dev/posts/<slug>/), clean Medium importer URL, energy evidence class, and post-review errata/caveats. Read-only.',
       inputSchema: {
         type: 'object',
         properties: {
-          query: { type: 'string', maxLength: 240, description: 'Keyword, slug, metric, or topic to search across all 63 entries (omit or empty string to list entries).' },
-          era: { type: 'string', enum: ['all', 'era0', 'era1', 'era2'], description: 'Optional era filter: era0 (20 whitepapers), era1 (9 founding essays), era2 (34 Nov-Dec 2026 studies + synthesis), or all.' },
+          query: { type: 'string', maxLength: 240, description: 'Keyword, slug, metric, or topic to search across all 65 entries (omit or empty string to list entries).' },
+          era: { type: 'string', enum: ['all', 'era0', 'era1', 'era2'], description: 'Optional era filter: era0 (20 whitepapers), era1 (9 founding essays), era2 (36 Nov-Dec 2026 studies + synthesis), or all.' },
           energy_class: { type: 'string', enum: ['all', 'measured_j', 'reported_j', 'est_j', 'unmetered'], description: 'Optional orthogonal energy class filter.' },
-          limit: { type: 'integer', minimum: 1, maximum: 64, description: 'Maximum entries to return (default 12).' }
+          limit: { type: 'integer', minimum: 1, maximum: 65, description: 'Maximum entries to return (default 12).' }
         },
         additionalProperties: false
       },
@@ -699,7 +716,7 @@ export const GET: APIRoute = async () => {
     {
       name: 'openie_get_replication_kits',
       title: 'Get Standalone Apache-2.0 External Replication Kits (18 Kits) & Ed25519 Key',
-      description: 'Returns all 18 standalone Apache-2.0 external replication kits (including Kits #11-#18 for Phase-6 Liquid Silicon + Yosys RTL, Post-POSIX Single-Level Stores, Numeric Regime R8 + Kulisch 4,352-Bit Ledgers, Horizon H63 39-PD seL4 HIL + PTP Servo, 11-ISA Invariance, Charon/Aeneas Six-Kernel Lean 4.36.0 Proof Replay, Universal Coding Basis N64 + Lux Gate, and Residual Fabric Utilization + Workload Break-Even Falsifiers), https://research.openie.dev/liquid-silicon/, https://research.openie.dev/hardware-constellation/, https://research.openie.dev/automation-pipelines/, https://research.openie.dev/living/compiled-agency/, the OpenIE Ed25519 publisher public key (1fa743eb5abeae11d37f11d17c19b2744e3213fa0ba7ae69f624d8a3e5214110), and https://blog.openie.dev/verification/. Read-only.',
+      description: 'Returns all 18 standalone Apache-2.0 external replication kits (including Kits #11-#18 for Phase-7 9-target Liquid Silicon + SkyWater 130nm GDSII + Dual-FPGA + 2^32 SMT, Post-POSIX Single-Level Stores, Numeric Regime R8 + Kulisch 4,352-Bit Ledgers, Horizon H64 41-PD seL4 HIL + 0 ns DWMAC4 PPS0, 11-ISA Invariance, 155 + 6 Zero-Axiom Six-Kernel Lean 4.36.0 Proof Replay, Universal Coding Basis v1.0.0 ucb-hourglass + 5th native WebGPU WGSL target + 400/400 cleanroom/spec v1 + Lux Gate, and Priority-9 FormJEPA 12.226 J measured_j Fabric-Schedule Synthesis at /data/formjepa_fabric_schedule_thor_ina238.json), 18 Guided Labs (/tutorials/), https://scholar.askdavidc.ai/hourglass, https://research.openie.dev/liquid-silicon/, https://research.openie.dev/hardware-constellation/, https://research.openie.dev/automation-pipelines/, https://research.openie.dev/living/compiled-agency/, the OpenIE Ed25519 publisher public key (1fa743eb5abeae11d37f11d17c19b2744e3213fa0ba7ae69f624d8a3e5214110), and https://blog.openie.dev/verification/. Read-only.',
       inputSchema: {
         type: 'object',
         properties: {

@@ -1,7 +1,7 @@
 # OpenIE Planetary Blueprint v1.0 — Signed [G0-G12] Source Sheet (CC0-1.0)
 schema: "openie.planetary.sourcesheet.v1"
 schema_version: "1.0.0"
-generated_at: "2026-12-01T16:45:00Z"
+generated_at: "2026-12-02T02:00:00Z"
 study_slug: "communication-avalanche"
 title: "The Communication Tool Avalanche: Thresholded Signal Externalization, Event-Driven Orchestration, and Coherence per Joule"
 short_title: "The Communication Tool Avalanche"
@@ -18,8 +18,8 @@ licence: "CC-BY-4.0"
 metadata_licence: "CC0-1.0"
 manifest_signature:
   algorithm: "Ed25519+BLAKE3-256"
-  blake3_hex: "3698f65c83f857e4f5a0220c61cb199a0914631c1d1764a0baac2527319869eb"
-  ed25519_signature: "0e21f06432e3d6f725cc5c6cadb2331274d638485f2d5a7e51d0cddf663a2912594c11912d10159207b31ade9a6e903fe3d94dbce1d0e4bc9d32767a1b496f0e"
+  blake3_hex: "31edf5de8483aec96ed983b503611eb614cc0debd2bdaf1d2abce441fd2904f6"
+  ed25519_signature: "d5f40a22dcb2c57543c44d5cc796e7eabc853fd27e250ad5555c9e7f618f4a0fcfccc455c8bcd8714cad7ec428595b2200a3249ae8ef0e9c6844208b4fa20304"
   public_key_ed25519_hex: "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
 energy_accounting:
   orthogonality_invariant: "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered"

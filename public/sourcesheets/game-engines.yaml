@@ -1,7 +1,7 @@
 # OpenIE Planetary Blueprint v1.0 — Signed [G0-G12] Source Sheet (CC0-1.0)
 schema: "openie.planetary.sourcesheet.v1"
 schema_version: "1.0.0"
-generated_at: "2026-12-01T16:45:00Z"
+generated_at: "2026-12-02T02:00:00Z"
 study_slug: "game-engines"
 title: "Writing a Game Once and Running It Everywhere: Where Exact Replay Ends and Tolerance Begins"
 short_title: "Writing a Game Once"
@@ -18,8 +18,8 @@ licence: "CC-BY-4.0"
 metadata_licence: "CC0-1.0"
 manifest_signature:
   algorithm: "Ed25519+BLAKE3-256"
-  blake3_hex: "388ac60210ff7a081594864821644fe6b9c1d49592dd939ba833db11b5543aaa"
-  ed25519_signature: "ce4f5379fcb75405d7445fa036c357f91b9b0b4abd7a502a35e0b809f46f28edfd174164ea9f4040130815fd929e0ed5703414d10dae7fb964c95a98793fe00c"
+  blake3_hex: "6b6663b47e7044e4c05b5f57ff8574205a60330832d35119ed7c294bebbf31b9"
+  ed25519_signature: "dedaa49cc90069b7e7d94c5f22ec47987af9cd57d019748c788db45231d16fa1b74a9f10ca069d86ef7d65eaccf6a97685981850d65c26aceebca1a2b49cb007"
   public_key_ed25519_hex: "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
 energy_accounting:
   orthogonality_invariant: "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered"

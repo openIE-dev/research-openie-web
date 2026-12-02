@@ -1,7 +1,7 @@
 # OpenIE Planetary Blueprint v1.0 — Signed [G0-G12] Source Sheet (CC0-1.0)
 schema: "openie.planetary.sourcesheet.v1"
 schema_version: "1.0.0"
-generated_at: "2026-12-01T16:45:00Z"
+generated_at: "2026-12-02T02:00:00Z"
 study_slug: "rust-to-lean-six-kernel-extraction"
 title: "Closing the Specification-to-Binary Trust Gap: Zero-Axiom Rust-to-Lean Functional Extraction and Six-Kernel Proof Replay"
 short_title: "Zero-Axiom Rust-to-Lean & 6-Kernel Replay"
@@ -18,8 +18,8 @@ licence: "CC-BY-4.0"
 metadata_licence: "CC0-1.0"
 manifest_signature:
   algorithm: "Ed25519+BLAKE3-256"
-  blake3_hex: "4538a7b2d2ba763adbcbe01119888d17f0962afa3593a222b13ebadb62815b78"
-  ed25519_signature: "ad3cd98e2ce1598d947c83c49cc18afad024b55e0f2895cdad94bd80e49277a8264484d74fbbd915bc01f143fdc9a221854f5878ad52e75b35e307d9a97d6904"
+  blake3_hex: "6ec31e51436998046b382c68322477d66fa9eb6e3d415d0e98994ddc4e544738"
+  ed25519_signature: "4f7ef3ac063f0116d97716c239a212b4b042cf24dfc748a53f3387c7065cb661fecabe021e64b6fbdf0dfacf5b804e1559b34989cd4902f06a9794453b35a301"
   public_key_ed25519_hex: "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
 energy_accounting:
   orthogonality_invariant: "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered"

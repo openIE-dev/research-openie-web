@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary.sourcesheet.v1",
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-01T16:45:00Z",
+  "generated_at": "2026-12-02T02:00:00Z",
   "study_slug": "time-as-an-index",
   "title": "Time as an Index: What It Would Take to Look Up Tomorrow",
   "short_title": "Time as an Index",
@@ -2653,8 +2653,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "0bf8d24b8470e76d158662b542e5b99352fbc646d45db09c05a4399077f5f320",
-    "ed25519_signature": "04a8bd63b8e89e861c3409bb5cbca4713ee2d33e8e3c13f2a2875d72fe9626671676fddc16034d5b50c0bd2be0698a33c1b80f043bfb8223713767ff0201690e",
+    "blake3_hex": "aace42934d57cb75f5e5de6029e34ce4d76367fd9f609982e177cd59ee4e0503",
+    "ed25519_signature": "f7ef8730918fd3a6bc612a996dcbb9764fdfa33b5fcdd661418bd6dcbb4a0a882fa7dd132082c74712c457e5daa2ced30c50e75eb0aab65d77ad87389b676d0d",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

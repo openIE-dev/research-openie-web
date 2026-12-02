@@ -147,22 +147,22 @@ bash kits/scholar-jouledb-price-per-distinction/run_all.sh`,
   },
   {
     id: 'liquid-silicon',
-    name: 'Kit #11 · Phase-6 Liquid Silicon: 7 Substrates, Gate-Level Verilog-2005 PE & Qwen3-8B KV Teleportation',
+    name: 'Kit #11 · Phase-7 Liquid Silicon: 9 Targets, SkyWater 130nm GDSII, Dual-FPGA, 2^32 SMT & Spec-Decode',
     substrate: 'all',
-    evidence: 'measured_j · reported_j · unmetered · 18 Ed25519 Bundles',
+    evidence: 'measured_j · reported_j · est_j · unmetered · 13 Lean Theorems',
     repo: 'https://github.com/openIE-dev/openie-research-experiments',
     paper: '/papers/liquid-silicon/',
     sheet: '/sourcesheets/liquid-silicon/',
-    bridge: '/liquid-silicon/#phase6-workbench',
+    bridge: '/liquid-silicon/',
     tutorial: '/tutorials/?lab=lab-15-liquid-silicon-rtl-kv',
     tutorialLabel: 'Interactive Lab #15 →',
     plainSummary:
-      'Reproduces Phase-6 Liquid Silicon across all 7 bit-exact physical & formal substrates (Apple M3 Ultra, AMD Zen 5, NVIDIA Jetson Thor, Qualcomm QCM6490, bare-metal seL4 Microkit 2.1.0 / Cortex-M55, portable wasm32-wasip1, and 15,833 B multiplier-free Verilog-2005 liquid_silicon_pe synthesized via Yosys into 81,431 CMOS logic cells with 512/512 Icarus Verilog lanes bit-exact → b46fa3c1…85d1), disaggregated Qwen3-8B-Q4_K_M KV teleportation (WLIQKV01, 133,473 B: M3 Ultra → QCM6490 at 22.4 mJ qcom_pmic reported_j = 31.74× lower Decode Joules vs. Zen 5 710.8 mJ, 100% bit-exact KV BLAKE3 3e59fcdab5a466a8…), online Titans rank-R integer LoRA over read-only seL4 extents, and 10 choice-free Lean 4.36.0 theorems.',
+      'Reproduces Phase-7 Liquid Silicon across all 9 physical, gateware, foundry & formal targets: 80-step SkyWater 130nm GDSII wafer photomask (4.95 MB, 260×260 µm, 100 MHz 9-corner PVT, 226.75 pJ/vec OpenSTA est_j, Magic/KLayout/Route DRC = 0, LVS = 0), dual 0-DSP FPGA bitstreams (Artix-7 177.71 MHz & iCE40 133.51 MHz), exhaustive 2^32 Bitwuzla+Z3 SMT sign-off (5.582 J Thor TI INA238 measured_j), Future-Present Titans 100%-accept speculative decode (2.76× faster & 2.62× lower measured_j on Thor), disaggregated Qwen3-8B KV teleportation (M3 Ultra → QCM6490 at 22.4 mJ qcom_pmic reported_j = 31.74× lower Decode Joules), and 13 choice-free Lean 4.36.0 theorems.',
     cmd: `git clone https://github.com/openIE-dev/openie-research-experiments.git
 cd openie-research-experiments
 ./kits/liquid-silicon/run_kit.sh
-waios liquid-rtl-tapeout --dim 16 --vectors 32 --out results/liquid_rtl_yosys_tapeout.json
-waios liquid-disagg-prefill --bind 0.0.0.0:17491 --gguf ./models/Qwen3-8B-Q4_K_M.gguf --out results/disagg.json`,
+waios liquid-foundry-signoff --out results/liquid_foundry_gdsii_fpga_smt.json
+waios liquid-spec-decode --out results/liquid_spec_decode_thor.json`,
   },
   {
     id: 'post-posix-sls',
@@ -200,9 +200,9 @@ cd openie-research-experiments
   },
   {
     id: 'sel4-hil-h62',
-    name: 'Kit #14 · 39-PD GC-Minimized seL4 + QnnContext .bin + Alif Bidirectional PTP Servo (Horizon H63)',
+    name: 'Kit #14 · 41-PD GC-Minimized seL4 + Multi-Graph QnnContext + Alif 0 ns DWMAC4 PPS0 HIL (Horizon H64)',
     substrate: 'all',
-    evidence: 'measured_j · reported_j · unmetered · H63 @ 10060fb · I1 = 128 µJ',
+    evidence: 'measured_j · reported_j · est_j · unmetered · H64 @ 5eda7bf · I1 = 128 µJ',
     repo: 'https://github.com/openIE-dev/openie-research-experiments',
     paper: '/papers/sel4-heterogeneous-hil-consensus/',
     sheet: '/sourcesheets/sel4-heterogeneous-hil-consensus/',
@@ -210,10 +210,10 @@ cd openie-research-experiments
     tutorial: '/tutorials/?lab=lab-16-post-posix-kulisch-sel4',
     tutorialLabel: 'Interactive Lab #16 →',
     plainSummary:
-      'Replays and audits Horizon H63 (@ 10060fb) hardware-in-the-loop consensus across Qualcomm QCM6490 (zero-compile 13,120 B QnnContext .bin in 466–506 µs = 2.47×–2.69× faster than .dlc + direct signed SPIR-V 1.6 OpSDotAccSat 4454 + Hexagon v68 HVX 69 µs + WAIOSWG4 0-hop 6-capsule unfragmented tunnel → PD #31), Alif DK-E7 (Quad-Epoch OSPI0 AES-128 + 8-stage Vela 26 ops / 12,544 MACs + Bidirectional IEEE 1588-2008 PTP Servo −24,960 ns → 40 ns = 624× convergence → PD #32), 12-way JOUARENA Slot O exact Q12/Q24 closure (q24_raw_dist_o = 0), and 12/12 cold-reboot runs (696/696 rounds) of the 3.70 MiB (1,210 CapDL objs, 4.25× smaller) 39-PD + 3-VM seL4 Microkit 2.1.0 hypervisor.',
+      'Replays and audits Horizon H64 (@ 5eda7bf) hardware-in-the-loop consensus across the 41-PD + 3-VM 3.75 MiB seL4 Microkit 2.1.0 hypervisor (1,262 CapDL root objects, 26 zero-RW passive MCS gates with rwMapCount == 0, 720/720 cold-reboot rounds across 12/12 dual-boot runs), Qualcomm QCM6490 (multi-graph shared QnnContext .bin numGraphs=2 running 2.07× faster + Adreno 643 Wave-128 cooperative subgroup scan 0x88CD + signed OpSDotAccSat + Hexagon v68 HVX + 0-hop 7-capsule WAIOSWG5 → PD #33), Alif DK-E7 (penta-epoch OSPI0 AES-128 + 9-stage Vela 30 ops / 14,656 MACs + 0 ns Synopsys DWMAC4 PPS0 hardware target-time trigger 0x88CE atop 40 ns PTP servo → PD #34), 13-way JOUARENA Slot P exact Q12/Q24 closure, and 111/155 choice-free Lean 4.36.0 theorems.',
     cmd: `git clone https://github.com/openIE-dev/openie-research-experiments.git
 cd openie-research-experiments
-./kits/sel4-hil-h62/run_kit.sh --horizon h63`,
+./kits/sel4-hil-h62/run_kit.sh --horizon h64`,
   },
   {
     id: 'isa-invariance-11',
@@ -232,24 +232,24 @@ cd openie-research-experiments
   },
   {
     id: 'rust-lean-six-kernel',
-    name: 'Kit #16 · Charon + Aeneas #![no_std] Rust MIR Extraction & 6-Kernel Lean 4.36 Replay',
+    name: 'Kit #16 · Charon + Aeneas #![no_std] Rust MIR Extraction & 6-Kernel Lean 4.36.0 Replay (155 + 6 Kernels)',
     substrate: 'lean',
-    evidence: 'unmetered · [T] · 6 Kernels · 148 Theorems · 0 sorry',
+    evidence: 'unmetered · [T] · 6 Kernels · 155 + 6 Zero-Axiom · 0 sorry',
     repo: 'https://github.com/openIE-dev/openie-research-experiments',
     paper: '/papers/rust-to-lean-six-kernel-extraction/',
     sheet: '/sourcesheets/rust-to-lean-six-kernel-extraction/',
     bridge: '/hardware-constellation/#proof-replay',
     plainSummary:
-      'Extracts 7/7 core #![no_std] Rust functions via Inria Charon + Aeneas with 0 external opaque axioms (WaiosRingsVerify_Spec.lean Result.ok total-correctness and panic-freedom refinement specs) and replays 107 choice-free Quad-Stack / 148 H63 Lean 4.36.0 theorems plus constructive boundary counterexamples (2^24 + 1 = 16,777,217 RNE rounding, 9-tap DSP48E2 −145,161 lane crosstalk, and ±1,890,071,541 RRNS d_H = 2) across 6 independent proof checkers (Lean 4.36 paranoid, lean4lean, nanoda, con-leche, con-ron, and default).',
+      'Extracts #![no_std] Rust kernels via Inria Charon + Aeneas with 0 external opaque axioms and 0 sorry, verifying all 155 hardware-invariance + Horizon H64 Lean 4.36.0 theorems (111 Quad-Stack + 44 substrate/Phase-7 theorems) plus 6 ucb-hourglass zero-axiom Lean 4.36.0 extracted Cleanroom LLBC/Form kernels and constructive boundary counterexamples (2^24 + 1 = 16,777,217 RNE rounding, 9-tap DSP48E2 −145,161 lane crosstalk, and ±1,890,071,541 RRNS d_H = 2) across all 6 independent proof checkers (Lean 4.36.0 paranoid, lean4lean, nanoda, con-leche, con-ron, and default).',
     cmd: `git clone https://github.com/openIE-dev/openie-research-experiments.git
 cd openie-research-experiments
 ./kits/rust-lean-six-kernel/run_kit.sh`,
   },
   {
     id: 'ucb-n64-lux-gate',
-    name: 'Kit #17 · Universal Coding Basis N64 v0.9.0 512/512 Mutant Crucible & Lux ~309 µs Design Gate',
+    name: 'Kit #17 · Universal Coding Basis v1.0.0 (@ ca77ed8): ucb-hourglass, 5th WebGPU WGSL Target & cleanroom/spec v1',
     substrate: 'cpu',
-    evidence: 'measured_j · reported_j · est_j · cleanroom-receipt/1',
+    evidence: 'measured_j · reported_j · est_j · v1.0.0 @ ca77ed8 · cleanroom/spec v1',
     repo: 'https://github.com/openIE-dev/universal-coding-basis',
     paper: '/papers/universal-coding-basis/',
     sheet: '/sourcesheets/universal-coding-basis/',
@@ -257,7 +257,7 @@ cd openie-research-experiments
     tutorial: '/tutorials/?lab=lab-17-n64-basis-lux-gate',
     tutorialLabel: 'Interactive Lab #17 →',
     plainSummary:
-      'Runs the 12-crate pure-Rust N64 v0.9.0 Minimum Basis Nucleus (8×8 u64 footprint across 24 spanning molecules = 0xffffffffffffffff): verifies 512/512 (100.0%) Spec ⊥ Impl EARS semantic mutant kills (64/64 vacuous smoke specs refused), 384 → 64 6-language polyglot collapse (0/640 De Bruijn rename drift), ucb-sweep 20-workspace multi-file SWE-sweep (100% precision/recall, 12/12 CoW auto-repaired at 0 LLM tokens), ucb-omni 4-ISA + Wasm32 byte-exact lowering (320/320 executions + 100/100 RCE-Compile corner vectors), cleanroom-receipt/1 rail-shunt alignment, and the 5-crate Lux deterministic UI gate (~309 µs/screen, 0 LLM calls, 0/50 false blocks, 94.3% deterministic auto-fix across DTCG/Figma/Penpot/DESIGN.md/A2UI 1.0).',
+      'Runs Universal Coding Basis v1.0.0 (@ ca77ed8) across the N64 Minimum Basis Nucleus (8×8 u64 = 0xffffffffffffffff across 24 spanning molecules) with ucb-hourglass closing all 4 Cleanroom GAP classes (EXTRACT, GPUREAL, FFI, PARTITION), the 5th native WebGPU WGSL compute target (80/80 vectors + W-GRP-1..3 uniform barriers alongside ARM64, x86-64, RV64IM & Wasm32), 400/400 cleanroom/spec v1 parity, 6/6 zero-axiom Lean 4.36.0 extracted kernels, 512/512 (100.0%) Spec ⊥ Impl EARS semantic mutant kills, ucb-sweep 12/12 zero-LLM CoW repairs, and the 5-crate Lux deterministic UI gate (~309 µs/screen, 0 LLM calls, 0/50 false blocks, 94.3% deterministic auto-fix).',
     cmd: `git clone https://github.com/openIE-dev/universal-coding-basis.git
 cd universal-coding-basis
 cargo test --workspace --release
@@ -265,20 +265,26 @@ cargo run -p ucb-cli -- verify`,
   },
   {
     id: 'residual-fabric-tco-falsifier',
-    name: 'Kit #18 · Kepler Corpus-Invariance, Real-Workload G0/G1 Coverage & Fabric-Schedule Falsifier Suite',
+    name: 'Kit #18 · Kepler Corpus-Invariance, Workload Break-Even & Priority-9 FormJEPA Fabric-Schedule Synthesis',
     substrate: 'all',
-    evidence: 'measured_j · reported_j · est_j · SAP-F9 & SAP-F10',
+    evidence: 'measured_j · reported_j · est_j · unmetered · 12.226 J Thor INA238',
     repo: 'https://github.com/openIE-dev/openie-research-experiments',
     paper: '/papers/residual-fabric-utilization/',
     sheet: '/sourcesheets/software-automation-pipelines/',
     bridge: '/automation-pipelines/#tco-break-even',
-    tutorial: '/tutorials/?lab=lab-17-n64-basis-lux-gate',
-    tutorialLabel: 'Interactive Lab #17 →',
+    tutorial: '/tutorials/?lab=lab-18-formjepa-fabric-schedule',
+    tutorialLabel: 'Interactive Lab #18 →',
+    dataLinks: [
+      { label: 'formjepa_schedule_bench.rs ↗', href: '/data/formjepa_schedule_bench.rs' },
+      { label: 'Thor INA238 Receipt (.json) ↗', href: '/data/formjepa_fabric_schedule_thor_ina238.json' },
+      { label: 'M3 Ultra Receipt (.json) ↗', href: '/data/formjepa_fabric_schedule_m3_ultra.json' },
+    ],
     plainSummary:
-      'Tests the three structural falsifiers separating canonical functional forms from corpus-table scaling: (1) Kepler Corpus-Invariance—verifies that once a canonical Form covers a domain, scaling external training-corpus slices produces zero change in verified solution quality or lookup joules; (2) Real-Workload G0/G1 Coverage—audits post-structuring task streams against the 60%–80% G0/G1 zero-escalation threshold and computes exact maintenance break-even M* (Accounted ⊥ Modeled); and (3) Fabric-Utilization Schedule Crystallization (R1–R5)—evaluates G3 FormJEPA schedule proposals gated by deterministic replay, race-freedom, and physical shunt measured_j.',
-    cmd: `git clone https://github.com/openIE-dev/openie-research-experiments.git
-cd openie-research-experiments
-./kits/residual-fabric-tco-falsifier/run_kit.sh`,
+      'Runs the live Priority-9 FormJEPA Fabric-Schedule Synthesis benchmark (rustc -C opt-level=3 formjepa_schedule_bench.rs && ./formjepa_schedule_bench): ranks 8 candidate schedules over 4,194,304 elements × 40 iterations, rejects 4/4 planted invalid hazard schedules (0 false admissions, rw_shared_maps = 0, bit-exact digest 4c2f11a09024876e…), and admits L1-fused 2,048-element (16 KiB) tiling—running 5.83× faster / 5.71× lower measured_j (12.226 J vs. 69.752 J) than an LLM mutex-queue and 1.14× faster / 1.15× lower measured_j (12.226 J vs. 14.086 J) than hand-tuned 2-pass sharded on Jetson AGX Thor TI INA238—alongside Kepler corpus-invariance and 60%–80% G0/G1 maintenance break-even M* falsifiers.',
+    cmd: `curl -fsSLO https://research.openie.dev/data/formjepa_schedule_bench.rs
+rustc -C opt-level=3 formjepa_schedule_bench.rs && ./formjepa_schedule_bench
+git clone https://github.com/openIE-dev/openie-research-experiments.git
+cd openie-research-experiments && ./kits/residual-fabric-tco-falsifier/run_kit.sh`,
   },
 ];
 
@@ -384,10 +390,10 @@ const ISSUE_URL =
           🧭 Standards Bridge →
         </a>
         <a
-          href="/tutorials/?lab=lab-15-liquid-silicon-rtl-kv"
+          href="/tutorials/?lab=lab-18-formjepa-fabric-schedule"
           class="gw-hide-in-plain min-h-[44px] inline-flex items-center gap-2 px-4 py-3 rounded-full border border-emerald-400/45 text-emerald-300 font-mono text-xs no-underline hover:bg-emerald-500/10 transition-colors"
         >
-          🎓 Try Labs #14–#17 →
+          🎓 Try Labs #14–#18 →
         </a>
         <a
           href="https://blog.openie.dev/verification/"
@@ -486,6 +492,14 @@ const ISSUE_URL =
                   </a>
                 </>
               )}
+              {kit.dataLinks && kit.dataLinks.map((dl) => (
+                <>
+                  <span class="text-brand-gray">·</span>
+                  <a href={dl.href} class="text-brand-cyan no-underline hover:underline">
+                    {dl.label}
+                  </a>
+                </>
+              ))}
               <span class="text-brand-gray">·</span>
               <a href={kit.repo} target="_blank" rel="noopener noreferrer" class="text-brand-slate no-underline hover:text-brand-white">
                 GitHub Repository ↗

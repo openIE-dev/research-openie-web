@@ -1,14 +1,108 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import catalog from '../../data/tutorials-catalog.json';
+import rawCatalog from '../../data/tutorials-catalog.json';
+
+const LAB_18 = {
+  id: 'lab-18-formjepa-fabric-schedule',
+  number: 18,
+  track: 'core',
+  track_label: 'Track B · Core OpenIE, Silicon & Basis Stack',
+  title: 'FormJEPA + Admit_fabric(σ): Rail-Shunt L1-Fused Fabric-Schedule Crystallization',
+  subtitle: 'Screen 8 candidate schedules on 40 × 4.19M streamed elements, reject 4/4 heuristically higher-scoring hazardous schedules (0 false admissions), and beat LLM mutex/channel by 5.83× speed & 5.71× lower Thor INA238 measured_j (69.75 J → 12.23 J).',
+  study_id: 'rce-form-jepa',
+  paper_url: '/papers/rce-form-jepa/',
+  tv_url: '/automation-pipelines/#residual-fabric-map',
+  figures_url: '/data/formjepa_fabric_schedule_thor_ina238.json',
+  estimated_minutes: 7,
+  key_concept: 'Across 40 × 4,194,304 streamed elements on 8 worker threads composing N64 atoms [V3_BoundedScalar, S6_BoundedRingWindow, C2_BoundedFold, T0_CommutingPar], Admit_fabric(σ) rejects 4/4 higher-scoring unsafe candidates (0 false admissions) and crystallizes a 16 KiB (2,048-elem) L1D-fused CommutingPar schedule running 5.83× faster & 5.71× lower measured_j vs. LLM mutex/channel (69.75 J → 12.23 J) and 1.14× faster & 1.15× lower measured_j vs. hand-tuned 2-pass sharded (14.09 J → 12.23 J) on Jetson AGX Thor (TI INA238), with bit-exact digest parity (4c2f11a0…) on Apple M3 Ultra.',
+  predict: {
+    question: 'When FormJEPA ranks 8 concurrent 8-thread streaming schedules where 4 hazardous candidates (shared R/W scratch, overlapping shards, non-associative fold, tail drop) score heuristically higher than cand_01 (16 KiB L1-fused), what happens under Admit_fabric(σ) on Jetson AGX Thor (TI INA238)?',
+    choices: [
+      {
+        label: 'Admit_fabric(σ) admits the highest-scoring schedule directly, trading occasional tail drops for ~2× lower joules',
+        ok: false,
+        why: 'Admit_fabric(σ) enforces strict capability disjointness (rw_shared_maps == 0 && disjoint_shards) plus forward & reverse completion-order replay against the sequential Form, rejecting 4/4 unsafe schedules (0 false admissions).'
+      },
+      {
+        label: 'Safe L1-fused schedules beat LLM mutex queues, but remain ~20% slower than a hand-tuned 2-pass sharded Rust implementation',
+        ok: false,
+        why: 'Hand-tuned 2-pass sharding writes a 32 MiB intermediate scratch buffer across L3/DRAM (14.09 J, 263.88 ms); fusing all 4 stages inside a 16 KiB (2,048-elem) L1D tile cuts Thor measured_j to 12.23 J (1.15× lower J, 1.14× faster)!'
+      },
+      {
+        label: 'Admit_fabric(σ) rejects 4/4 hazardous schedules (0 false admissions) and locks a 16 KiB L1D-fused schedule 5.83× faster & 5.71× lower measured_j vs. LLM mutex (69.75 J → 12.23 J) AND 1.14× / 1.15× better than hand-tuned 2-pass!',
+        ok: true,
+        why: 'Exact match (Priority-9 Thor TI INA238 receipt)! cand_01_jepa_top_l1_fused_2048 hits 12.23 J & 232.39 ms (vs. 69.75 J LLM mutex & 14.09 J hand-tuned 2-pass) with bit-exact digest 4c2f11a0… on both Thor and Apple M3 Ultra.'
+      }
+    ]
+  },
+  steps: [
+    { step: 1, kind: 'predict', title: 'Predict Fabric Gate & Joules', prompt: 'Predict how Admit_fabric(σ) handles higher-scoring hazardous schedules and how 16 KiB L1D fusion compares on TI INA238 measured_j.' },
+    { step: 2, kind: 'break', title: 'Trigger Mutex Burn & Heuristic Leak', prompt: "Select 'LLM Mutex-Queue Baseline (69.75 J)', set Tile Size to 32,768 elems (256 KiB L2 spill), keep 'All 4 Planted Hazards' active, and toggle OFF 'Admit_fabric(σ) Gate' to watch lock contention and unsafe candidate leakage.", goal: 'Observe 69.75 J LLM mutex contention + unguarded hazardous schedule admission' },
+    { step: 3, kind: 'repair', title: 'Lock Admit_fabric(σ) + 16 KiB L1-Fused', prompt: "Switch to 'FormJEPA + Admit_fabric L1-Fused (12.23 J)', select '2,048 elems (16 KiB · Optimal L1D Fit ★)', and toggle ON 'Admit_fabric(σ) Gate' with planted hazards active to reject 4/4 unsafe schedules (0 false admissions)!", goal: 'Seal 12.23 J L1-Fused schedule + 2,048-elem (16 KiB) tile + Admit_fabric(σ) 4/4 rejection' },
+    { step: 4, kind: 'verify', title: 'Verify Thor INA238 & M3U Receipts', prompt: 'Compare your live telemetry against /data/formjepa_fabric_schedule_thor_ina238.json and /data/formjepa_schedule_bench.rs.' }
+  ],
+  verified_receipt: {
+    suite: 'Priority-9 Fabric-Schedule Benchmark · Thor TI INA238 measured_j + M3 Ultra',
+    headline: '69.75 J → 12.23 J (5.71× lower J · 5.83× faster) · 4/4 hazards rejected (0 false)',
+    metrics: [
+      ['Admit_fabric(σ) Safety Gate', '8 ranked · 4/4 planted hazards rejected (100%) · 0 false admissions'],
+      ['LLM Mutex-Queue → FormJEPA L1', '69.75 J → 12.23 J (5.71× cut) · 1,355.3 → 232.4 ms (5.83× faster)'],
+      ['Hand-Tuned 2-Pass → FormJEPA L1', '14.09 J → 12.23 J (1.15× lower measured_j · 1.14× faster · 16 KiB L1D)'],
+      ['Cross-Host Bit-Exact Parity', '4c2f11a09024876e… identical on Thor aarch64-linux & M3 Ultra macOS']
+    ]
+  }
+};
+
+const enrichedLabs = rawCatalog.labs.map((lab) => {
+  if (lab.id === 'lab-15-liquid-silicon-rtl-kv') {
+    return {
+      ...lab,
+      subtitle: 'Compile quantized Form extents into Phase-7 SkyWater 130nm GDSII (DRC=0/LVS=0) + Titans 100%-accept speculative collapse, heal 512/512 cosmic-ray flips, and cut Qwen3-8B Decode energy 31.74×.',
+      key_concept: 'Phase-7 Liquid Silicon lowers solidified WAIOS-SLS-ZC1 extents into 81,431-cell Verilog-2005 & SkyWater 130nm GDSII (DRC=0/LVS=0, II=1, 0 DSP48) with Titans 100%-accept speculative collapse, heals 512/512 SRAM bit-flips via 6-moduli RRNS, and cuts disaggregated Qwen3-8B Decode joules 31.74× on Qualcomm QCM6490.'
+    };
+  }
+  if (lab.id === 'lab-16-post-posix-kulisch-sel4') {
+    return {
+      ...lab,
+      title: 'Post-POSIX Single-Level Store, 4,352-Bit Kulisch Superaccumulator & 41-PD seL4 Horizon H64 Quorum',
+      subtitle: 'Eliminate 91.98 µs POSIX deserialization in 2.92 ns, rescue [1e16, 1.0, -1e16] via [u64; 68], and lock 41-PD Horizon H64 with 0 ns PPS0 trigger + 40 ns bidirectional PTP.',
+      key_concept: 'WAIOS-SLS-ZC1 binds verified extents in 2.92 ns (31,532× vs POSIX); Ring R8 4,352-bit Kulisch ([u64; 68]) recovers exact 1.0 across all permutations; and Horizon H64 expands deterministic Microkit isolation to 41 PDs with a 0 ns PPS0 hardware trigger and 40 ns bidirectional IEEE 1588-2008 PTP servoing.'
+    };
+  }
+  if (lab.id === 'lab-17-n64-basis-lux-gate') {
+    return {
+      ...lab,
+      title: 'N64 Minimum Basis Nucleus (UCB v1.0.0 · 8×8 u64), ucb-hourglass & Lux ~309 µs Design Gate',
+      subtitle: 'Explore the 64-element orthogonal CS basis (UCB v1.0.0 @ ca77ed8), close 4/4 lower-waist GAPs via ucb-hourglass + WebGPU WGSL 5th target, kill 512/512 mutants, and auto-fix 94.3% of UI drift in ~309 µs.',
+      key_concept: 'UCB v1.0.0 (@ ca77ed8) pairs the N64 8×8 Minimum Basis Nucleus (512/512 Spec ⊥ Impl mutant kills, 12/12 0-token CoW SWE-sweep repairs) with ucb-hourglass closing all 4 lower-waist GAP classes (EXTRACT 6/6 Lean 4.36 kernels, GPUREAL [u64; 68] + 5th native WebGPU WGSL target 80/80 vectors, FFI 11-ISA + FfiSliceCap, PARTITION 48-cut Cinder + seL4 128 µJ), 400/400 canonical float parity, and Lux ~309 µs/screen 0-LLM UI gate.'
+    };
+  }
+  return lab;
+});
+
+if (!enrichedLabs.some((l) => l.id === LAB_18.id)) {
+  enrichedLabs.push(LAB_18);
+}
+
+const totalLabsCount = enrichedLabs.length;
+const coreLabsCount = enrichedLabs.filter((l) => l.track === 'core').length;
+const catalog = {
+  ...rawCatalog,
+  tracks: rawCatalog.tracks.map((tr) => {
+    if (tr.id === 'all') return { ...tr, label: `All ${totalLabsCount} Labs`, count: totalLabsCount };
+    if (tr.id === 'core') return { ...tr, label: `Core OpenIE, Silicon & Basis Stack (6–${totalLabsCount})`, count: coreLabsCount };
+    return tr;
+  }),
+  labs: enrichedLabs
+};
 
 const firstLab = catalog.labs[0];
 const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
 ---
 
 <Layout
-  title="Interactive Tutorials Hub — 17 Explorable Labs"
-  description="Seventeen interactive 60fps micro-courses across the OpenIE research catalog: predict quantitative outcomes, break naive baselines, engage verified gates, and inspect empirical receipts."
+  title="Interactive Tutorials Hub — 18 Explorable Labs"
+  description="Eighteen interactive 60fps micro-courses across the OpenIE research catalog: predict quantitative outcomes, break naive baselines, engage verified gates, and inspect empirical receipts."
 >
   <Fragment slot="head">
     <link rel="stylesheet" href="/tutorials/tutorials.css" />
@@ -26,24 +120,25 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
     <div class="tut-embed-banner">
       <span>OpenIE Interactive Lab · <strong>Predict → Break → Repair → Verify Receipt</strong></span>
       <a id="tut-embed-open-full" href="/tutorials/" target="_blank" rel="noopener" style="color:var(--tut-cyan);text-decoration:none;font-weight:600">
-        Open Full 17-Lab Hub ↗
+        Open Full 18-Lab Hub ↗
       </a>
     </div>
 
     <!-- Full Hub Hero (hidden in ?embed=1 mode) -->
     <header class="tut-embed-hide" style="margin-bottom:1.35rem">
       <div class="section-label" style="margin-bottom:0.45rem">
-        OpenIE Interactive Tutorials Hub · 17 Explorable Micro-Courses
+        OpenIE Interactive Tutorials Hub · 18 Explorable Micro-Courses
       </div>
       <h1 style="font-size:clamp(1.75rem,3vw,2.5rem);letter-spacing:-0.02em;margin:0 0 0.55rem">
         Predict. Break It. Crystallize. Verify Receipt.
       </h1>
       <p style="max-width:880px;font-size:0.96rem;line-height:1.65;margin:0 0 0.85rem">
-        Seventeen hands-on mathematical simulations spanning biological quorum gates, cryptographically attested orchestration,
+        Eighteen hands-on mathematical simulations spanning biological quorum gates, cryptographically attested orchestration,
         ten-camp digital enzymatic synthesis, total state machines, Q32.32 cross-OS lockstep, Beneš-routed LUT6 fabrics,
         salted precomputation horizons, 64-codon Walsh-Hadamard wobble nuclei, fanless M.2 FPGA silicon envelopes,
-        multi-substrate compiled agency, the Goodhart Spec-Fidelity Barrier, Phase-6 Liquid Silicon gate-level RTL &amp; KV teleportation,
-        Post-POSIX Kulisch superaccumulators + 39-PD seL4 PTP consensus, and the N64 Minimum Basis Nucleus + Lux ~309 µs design gate.
+        multi-substrate compiled agency, the Goodhart Spec-Fidelity Barrier, Phase-7 SkyWater 130nm GDSII Liquid Silicon &amp; KV teleportation,
+        Post-POSIX Kulisch superaccumulators + 41-PD Horizon H64 seL4 consensus, the N64 UCB v1.0.0 (<code>ucb-hourglass</code> + WebGPU WGSL) &amp; Lux ~309 µs gate,
+        and hardware-metered <code>FormJEPA</code> + <code>Admit_fabric(σ)</code> L1-fused schedule crystallization.
       </p>
       <div style="display:flex;flex-wrap:wrap;gap:0.9rem;font-family:var(--font-mono);font-size:0.72rem">
         <span class="tone-amber">● Amber = Joules / ATP</span>
@@ -70,7 +165,7 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
 
       <div style="display:flex;flex-wrap:wrap;align-items:center;gap:0.85rem">
         <span id="tut-mastery-count" style="font-family:var(--font-mono);font-size:0.78rem;font-weight:600;color:var(--tut-emerald)">
-          0 / 17 Labs Mastered
+          0 / 18 Labs Mastered
         </span>
         <div class="tut-meter-track" aria-hidden="true">
           <div id="tut-mastery-fill" class="tut-meter-fill" style="width:0%"></div>
@@ -86,7 +181,7 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
       <aside class="tut-rail" aria-label="Interactive Labs Syllabus">
         <div style="padding:0.3rem 0.5rem 0.6rem;border-bottom:1px solid var(--tut-border);margin-bottom:0.5rem;display:flex;justify-content:space-between;align-items:center">
           <span style="font-family:var(--font-mono);font-size:0.68rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--tut-muted)">
-            Syllabus (17 Labs)
+            Syllabus (18 Labs)
           </span>
           <span style="font-family:var(--font-mono);font-size:0.65rem;color:var(--tut-muted)">
             Keys: [ ] · 1–4
@@ -110,7 +205,7 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
       <section class="tut-stage" aria-live="polite">
         <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.6rem">
           <span id="tut-track-tag" style="font-family:var(--font-mono);font-size:0.72rem;color:var(--tut-amber);text-transform:uppercase;letter-spacing:0.06em">
-            {firstLab.track_label} · Lab 01/17
+            {firstLab.track_label} · Lab 01/18
           </span>
           <div style="display:flex;gap:0.45rem;align-items:center">
             <button type="button" id="tut-pause-btn" class="tut-btn" style="padding:0.32rem 0.65rem;font-size:0.7rem">
@@ -164,6 +259,7 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
   <script is:inline src="/tutorials/lab-15.js"></script>
   <script is:inline src="/tutorials/lab-16.js"></script>
   <script is:inline src="/tutorials/lab-17.js"></script>
+  <script is:inline src="/tutorials/lab-18.js" defer></script>
   <script is:inline>
     if (document.readyState === 'loading') {
       document.addEventListener('DOMContentLoaded', function () { window.OE_TUTORIALS.boot(); });

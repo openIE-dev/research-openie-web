@@ -1,7 +1,7 @@
 # OpenIE Planetary Blueprint v1.0 — Signed [G0-G12] Source Sheet (CC0-1.0)
 schema: "openie.planetary.sourcesheet.v1"
 schema_version: "1.0.0"
-generated_at: "2026-12-01T16:45:00Z"
+generated_at: "2026-12-02T02:00:00Z"
 study_slug: "eco-avalanche"
 title: "The Nine-Rung Computer Intelligence Avalanche"
 short_title: "Nine-Rung Intelligence Avalanche"
@@ -18,8 +18,8 @@ licence: "CC-BY-4.0"
 metadata_licence: "CC0-1.0"
 manifest_signature:
   algorithm: "Ed25519+BLAKE3-256"
-  blake3_hex: "4857445f423dfa360d246566c3b4110baf33049bc4fb5d5fb4f083b4789c6352"
-  ed25519_signature: "65cdd0d6532ce0525866ad798ac29188fe5d95b712b62c171ffef0b851fb05bc5343000f583a4f49eebf1c583caa36327d0ba419783c40e12b2ae104bd24e20d"
+  blake3_hex: "c1a2a786a6fa0e9d52b70e8d0f2426534c9c53c212a2fca588fcfc5d2f580958"
+  ed25519_signature: "11d81b4c10a17cc55b8545f40f8230a1f8c9fb12e051973b3bc97b71a58fab2d78d9e5d2b8fd237f0cac0294f4ceb7b2a81e62637e1f0d9d25ab0cfa48995d01"
   public_key_ed25519_hex: "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
 energy_accounting:
   orthogonality_invariant: "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered"

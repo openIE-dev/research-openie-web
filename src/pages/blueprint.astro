@@ -46,7 +46,7 @@ const orgLandscape = [
     org: '1. Kurzgesagt – In a Nutshell',
     model: 'Philanthropy + multi-channel audio + checkable source sheets',
     verified: '€2.97M Open Philanthropy grant (Mar 2022) + Gates Foundation grants. Correction: exited ARD/ZDF funk network in Sept 2017 for international editorial independence; pioneers public source-sheet links across YouTube & TikTok captions.',
-    adopted: 'Public [G1] source sheets (/sourcesheets/<slug>/) linked in every study card and all 38 TikTok captions.',
+    adopted: `Public [G1] source sheets (/sourcesheets/<slug>/) linked in every study card and all ${C.studies_count} TikTok captions.`,
   },
   {
     org: '2. ScienceCast',
@@ -88,13 +88,13 @@ const orgLandscape = [
     org: '8. CDCI, University of Vermont',
     model: 'Academic Easy Read science summaries',
     verified: 'Co-designs plain-language and Easy Read research translations with self-advocates with intellectual and developmental disabilities.',
-    adopted: '1-idea-per-sentence Easy Read across all 38 TV studies and all 23 Radio episodes + 90-day co-design protocol.',
+    adopted: `1-idea-per-sentence Easy Read across all ${C.studies_count} TV studies and 25 Research Radio broadcasts + 90-day co-design protocol.`,
   },
   {
     org: '9. Bridge Multimedia',
     model: 'STEM Voiced Audio Description (extended & inline mixed)',
     verified: 'Federal/WCAG benchmark for narrating visual geometry, axes, and state transitions for blind and low-vision learners.',
-    adopted: '38/38 Extended AD (.ad.m4a + .ad.vtt) plus toggleable Voiced AD Broadcast Mix (.ad-mix.m4a).',
+    adopted: `${C.studies_count}/${C.studies_count} Extended AD (.ad.m4a + .ad.vtt) plus toggleable Voiced AD Broadcast Mix (.ad-mix.m4a).`,
   },
   {
     org: '10. Univ. of Surrey (Deleanu et al., 2025)',
@@ -127,7 +127,7 @@ const jsonLd = {
   '@type': 'TechArticle',
   headline: C.blueprint_edition,
   datePublished: '2026-11-26',
-  dateModified: '2026-11-29',
+  dateModified: '2026-12-02',
   version: '1.0.0',
   license: 'https://creativecommons.org/publicdomain/zero/1.0/',
   url: `${SITE}/blueprint/`,
@@ -823,11 +823,29 @@ const clientPayload = JSON.stringify({
     <section id="sec-8-proprietary" class="scroll-mt-24 glass-card p-6 md:p-8 mb-10">
       <span class="section-label">§8 Open Commons vs. Public Benefit Stewardship</span>
       <h2 class="font-display text-2xl font-bold text-brand-white mt-1 mb-3">
-        Proprietary vs. Physics &amp; Engineering Boundary
+        Proprietary vs. Physics &amp; Engineering Boundary &amp; Hourglass Commons Spine
       </h2>
-      <p class="font-body text-sm text-brand-slate leading-relaxed m-0">
-        Physical bounds, benchmark harnesses, verification schemas, source sheets, Braille transcripts, and multilingual science primers belong in the open commons (<code class="font-mono text-brand-amber">CC0-1.0</code> data/metadata, <code class="font-mono text-brand-cyan">CC-BY-4.0</code> media, <code class="font-mono text-emerald-300">Apache-2.0</code> verifiers and replication kits, and <code class="font-mono text-brand-white">CC-BY-SA-4.0</code> Mulberry/Tawasol symbol mappings). Open Interface Engineering, Inc. differentiates not by locking research behind paywalls or opaque claims, but by operating deterministic commit-gated verification pipelines and publishing hardware-shunt receipts anyone can re-run in one command—exemplified by the <a href="/living/compiled-agency/#ca-sim-04" class="text-brand-cyan font-semibold">@ 6a22dee 6-model open-weight SOTA shunt observatory</a>.
+      <p class="font-body text-sm text-brand-slate leading-relaxed mb-4">
+        Physical bounds, benchmark harnesses, verification schemas, source sheets, Braille transcripts, and multilingual science primers belong in the open commons (<code class="font-mono text-brand-amber">CC0-1.0</code> data/metadata, <code class="font-mono text-brand-cyan">CC-BY-4.0</code> media, <code class="font-mono text-emerald-300">Apache-2.0</code> verifiers and replication kits, and <code class="font-mono text-brand-white">CC-BY-SA-4.0</code> Mulberry/Tawasol symbol mappings). Open Interface Engineering, Inc. differentiates not by locking research behind paywalls or opaque claims, but by operating deterministic commit-gated verification pipelines and publishing hardware-shunt receipts anyone can re-run in one command—exemplified by the <a href="/living/compiled-agency/#ca-sim-04" class="text-brand-cyan font-semibold">@ 6a22dee 6-model open-weight SOTA shunt observatory</a> and the live <a href="/data/formjepa_fabric_schedule_thor_ina238.json" class="text-emerald-300 font-semibold">Priority-9 FormJEPA 12.226 J Thor TI INA238 fabric-schedule receipt</a>.
       </p>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3 font-body text-xs">
+        <div class="p-3.5 rounded-xl border border-brand-border bg-[#0b1020]">
+          <div class="font-mono text-brand-amber font-bold mb-1">UCB v1.0.0 (@ ca77ed8)</div>
+          <p class="text-brand-slate m-0"><code class="font-mono">ucb-hourglass</code> closing all 4 Cleanroom <code class="font-mono">GAP</code> classes, <strong>5th native WebGPU WGSL target</strong> (<code class="font-mono">80/80</code> vectors + <code class="font-mono">W-GRP-1..3</code>), and <code class="font-mono">400/400 cleanroom/spec v1</code> parity.</p>
+        </div>
+        <div class="p-3.5 rounded-xl border border-brand-border bg-[#0b1020]">
+          <div class="font-mono text-brand-cyan font-bold mb-1">Phase-7 Silicon &amp; H64 seL4</div>
+          <p class="text-brand-slate m-0">80-step <code class="font-mono">SkyWater 130nm GDSII</code> (<code class="font-mono">4.95 MB</code>, <code class="font-mono">100 MHz</code> 9-corner PVT, <code class="font-mono">DRC/LVS = 0</code>, <code class="font-mono">226.75 pJ/vec est_j</code>), Dual-FPGA + <code class="font-mono">2^32</code> SMT (<code class="font-mono">5.582 J measured_j</code>), &amp; <code class="font-mono">Horizon H64</code> <code class="font-mono">41</code>-PD <code class="font-mono">seL4</code>.</p>
+        </div>
+        <div class="p-3.5 rounded-xl border border-brand-border bg-[#0b1020]">
+          <div class="font-mono text-emerald-300 font-bold mb-1">JouleDB v0.35.0 &amp; Scholar v84</div>
+          <p class="text-brand-slate m-0"><code class="font-mono">27</code>-format CAS, <code class="font-mono">1.82s</code> TPC-H <code class="font-mono">SF=10</code>, and <code class="font-mono">112</code> MCP tools paired with <a href="https://scholar.askdavidc.ai/hourglass" target="_blank" rel="noopener noreferrer" class="text-brand-cyan">Scholar Commons v84</a> (<code class="font-mono">69</code>-tool MCP, <code class="font-mono">13 v0.58.0</code> SDKs).</p>
+        </div>
+        <div class="p-3.5 rounded-xl border border-brand-border bg-[#0b1020]">
+          <div class="font-mono text-brand-white font-bold mb-1">18 Labs · 25 Radio · 65 Chronicle</div>
+          <p class="text-brand-slate m-0"><a href="/tutorials/" class="text-emerald-300">18 Guided Labs</a>, <a href="/replication/" class="text-brand-amber">18 Apache-2.0 Kits</a>, <a href="/radio/" class="text-brand-cyan">25 Radio broadcasts</a>, and <a href="https://blog.openie.dev" target="_blank" rel="noopener noreferrer" class="text-brand-white underline">65 Chronicle entries</a>.</p>
+        </div>
+      </div>
     </section>
 
     <!-- §9 90-DAY RECOMMENDATIONS LIVE SCORECARD -->

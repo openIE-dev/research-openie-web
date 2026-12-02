@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary.sourcesheet.v1",
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-01T16:45:00Z",
+  "generated_at": "2026-12-02T02:00:00Z",
   "study_slug": "software-automation-pipelines",
   "title": "Pipelines for Software Development & Maintenance Automation: Goal First, Substrate as Choice",
   "short_title": "Software Automation: Goal First, Substrate Choice",
@@ -662,8 +662,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "d2794af515f8b26df2c7c0786c6e7cdf6fdd7297d2e66479e54254f0a4095a34",
-    "ed25519_signature": "a3831992231adfcb8a2340696ef97239b9fc3cf83b817a5d5e31aeaf95e70442ca59daaa1ecbf494b4f3e2ed363517c086ce8aec27ffc94e58e6500fcb2fff04",
+    "blake3_hex": "7eafda6c524158da303213af924fd54187770f4460c5100a6263994057b02627",
+    "ed25519_signature": "fcf59a70096f0c838d32286aa84736a2848be56869a80b3844422da01687255c14c2b4c09143c607e3247640cfde2836a66606a8344fdd4171f818e2282bee03",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

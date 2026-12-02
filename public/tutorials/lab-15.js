@@ -1,4 +1,4 @@
-/* OpenIE Interactive Tutorials Hub — Lab 15: Phase-6 Liquid Silicon, Verilog-2005 PE & Qwen3-8B KV Teleportation */
+/* OpenIE Interactive Tutorials Hub — Lab 15: Phase-7 Liquid Silicon, SkyWater 130nm GDSII, Titans 100%-Accept & KV Teleportation */
 (function () {
   const REG = window.OE_TUTORIALS;
   if (!REG) return;
@@ -20,21 +20,21 @@
     },
     mill_core: {
       id: 'mill_core',
-      label: 'Solidified WAIOS-SLS-ZC1 Mill Core',
+      label: 'Solidified WAIOS-SLS-ZC1 + Titans 100%',
       latUs: 24.95,
-      speedup: '12.26× Qwen3-8B / 45.52× Bonsai',
+      speedup: '12.26× Qwen3-8B · Titans 100%-accept collapse',
       substratesOk: '6 / 7 Software + Bare-Metal Exact',
-      rtlCells: '41,568 B zero-copy Q24 extent',
+      rtlCells: '41,568 B Q24 · Titans 100% spec-collapse',
       digest: MILL_BLAKE3,
       exact: true
     },
     verilog_pe: {
       id: 'verilog_pe',
-      label: '7th Substrate · Verilog-2005 CMOS PE',
+      label: 'Phase-7 SkyWater 130nm GDSII PE',
       latUs: 5.0,
-      speedup: '5-cycle pipeline · II = 1 · 0 DSP48',
-      substratesOk: '7 / 7 Physical & Formal Substrates',
-      rtlCells: '81,431 Yosys CMOS cells · 2,011 DFFs',
+      speedup: 'II=1 · DRC=0/LVS=0 · Titans 100%-accept',
+      substratesOk: '7 / 7 Substrates + SkyWater 130nm GDSII',
+      rtlCells: '81,431 Cells · SkyWater 130nm GDSII (DRC=0/LVS=0)',
       digest: RTL_GOLDEN_BLAKE3,
       exact: true
     }
@@ -106,8 +106,8 @@
           label: 'Solidification & Hardware Lowering Mode',
           options: [
             ['cold_fp16', 'Cold Float / Unpack (306.0 µs · Float Drift)'],
-            ['mill_core', 'Solidified WAIOS-SLS-ZC1 Mill Core (24.95 µs)'],
-            ['verilog_pe', '7th Substrate: Verilog-2005 PE (81,431 Cells · 0 DSP48)']
+            ['mill_core', 'Solidified WAIOS-SLS-ZC1 + Titans 100%-Accept (24.95 µs)'],
+            ['verilog_pe', 'Phase-7 SkyWater 130nm GDSII PE (DRC=0/LVS=0 · 81,431 Cells)']
           ]
         },
         {
@@ -156,7 +156,7 @@
         const st = computeState(p);
 
         /* Top Status Banner */
-        ui.badge(ctx, 10, 9, 'Phase 6 · 7 Substrates · 18 Ed25519 Receipts', pal.cyan, pal);
+        ui.badge(ctx, 10, 9, 'Phase 7 · SkyWater 130nm GDSII · Titans 100%', pal.cyan, pal);
         const okAll = st.pe.exact && !st.sdcCorrupted && p.decodeTarget === 'qcm6490' && p.peMode === 'verilog_pe';
         const bannerCol = st.sdcCorrupted || !st.pe.exact ? pal.rose : (okAll ? pal.emerald : pal.amber);
         const bannerTxt = st.sdcCorrupted
@@ -228,7 +228,7 @@
         ctx.fillStyle = st.pe.exact ? pal.emerald : pal.rose;
         ctx.fillText(
           p.peMode === 'verilog_pe'
-            ? `Icarus 512/512 exact: ${RTL_GOLDEN_BLAKE3.slice(0, 16)}… (2,433 µJ AMU)`
+            ? `SkyWater 130nm GDSII (DRC=0/LVS=0) · Titans 100%-accept (${RTL_GOLDEN_BLAKE3.slice(0, 10)}…)`
             : `${st.pe.speedup} · ${st.pe.digest.slice(0, 28)}`,
           leftX + 10,
           pipeY + 52
@@ -339,8 +339,8 @@
         const st = computeState(p);
         return [
           {
-            label: '7-Substrate Lowering',
-            value: p.peMode === 'verilog_pe' ? '81,431 CMOS Cells (II=1)' : (p.peMode === 'mill_core' ? '24.95 µs Mill Core' : '306.0 µs Cold Float'),
+            label: 'Phase-7 GDSII & Titans',
+            value: p.peMode === 'verilog_pe' ? 'SkyWater 130nm DRC=0/LVS=0 · 100%' : (p.peMode === 'mill_core' ? '24.95 µs · Titans 100%-accept' : '306.0 µs Cold Float'),
             tone: p.peMode === 'verilog_pe' ? 'emerald' : (p.peMode === 'mill_core' ? 'cyan' : 'rose')
           },
           {

@@ -1,7 +1,7 @@
 # OpenIE Planetary Blueprint v1.0 — Signed [G0-G12] Source Sheet (CC0-1.0)
 schema: "openie.planetary.sourcesheet.v1"
 schema_version: "1.0.0"
-generated_at: "2026-12-01T16:45:00Z"
+generated_at: "2026-12-02T02:00:00Z"
 study_slug: "agency"
 title: "Thermodynamic Bounds and an Optimal Tempo for Goal-Holding Agents"
 short_title: "Thermodynamic Bounds & Optimal Tempo"
@@ -18,8 +18,8 @@ licence: "CC-BY-4.0"
 metadata_licence: "CC0-1.0"
 manifest_signature:
   algorithm: "Ed25519+BLAKE3-256"
-  blake3_hex: "cf37f335f1383c41515c5a926a18749a6fb0d5a5d19d606178cbe9b64129a4e3"
-  ed25519_signature: "1d11aaa753a7e0534da3341b4158f6ae32229fc052ddc0048234ee9ab85f445cc55f4db92ba64df406cc4ab7cc79a008ccfd2c7c41e445c0a2a5188da2dcf207"
+  blake3_hex: "3eb65e170428a1de85c87009050ba2d0d53eb2b1e1f73ccc4dee34f29c8c13dc"
+  ed25519_signature: "9e1986e717bb536d455941bcc810cd131ec8032e22cde7ff416d77580b7a35b64a401109f8f51618d4d93716713522a93a98787e8bd7331b07f4ade30c26b50b"
   public_key_ed25519_hex: "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
 energy_accounting:
   orthogonality_invariant: "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered"

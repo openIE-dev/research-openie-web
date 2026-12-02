@@ -105,6 +105,10 @@
 \usepackage{hyperref}
 
 \setcounter{secnumdepth}{-\maxdimen}
+\providecommand{\passthrough}[1]{#1}
+\newunicodechar{×}{\ensuremath{\times}}
+\newunicodechar{⊥}{\ensuremath{\perp}}
+\AtBeginEnvironment{longtable}{\footnotesize}
 \providecommand{\tightlist}{\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}}
 
 \definecolor{openieAmber}{HTML}{D97706}
@@ -144,7 +148,7 @@
 \title{\vspace{-1.2em}\textbf{The Search for JouleOS}}
 \author{\textbf{David Charlot, Open Interface Engineering}\\[0.15em]
 {\small Product white paper (review and design guide) $\cdot$ Open Interface Engineering $\cdot$ \href{https://research.openie.dev}{research.openie.dev}}}
-\date{\small Revision \texttt{1561a2a} (22 November 2026) $\cdot$ Web: \href{https://research.openie.dev/products/jouleos/}{research.openie.dev/products/jouleos/} $\cdot$ Archival LaTeX: \href{https://research.openie.dev/pdfs/latex/jouleos.pdf}{/pdfs/latex/jouleos.pdf} (\href{https://research.openie.dev/pdfs/latex/jouleos.tex}{.tex})}
+\date{\small 1 December 2026 (\texttt{Horizon H64 @ 5eda7bf}) $\cdot$ Web: \href{https://research.openie.dev/products/jouleos/}{research.openie.dev/products/jouleos/} $\cdot$ Archival LaTeX: \href{https://research.openie.dev/pdfs/latex/jouleos.pdf}{/pdfs/latex/jouleos.pdf} (\href{https://research.openie.dev/pdfs/latex/jouleos.tex}{.tex})}
 
 \begin{document}
 \maketitle
@@ -154,7 +158,7 @@
 \noindent\fcolorbox{openieAmberBorder}{openieAmberBg}{%
   \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
     \small\color{openieDark}%
-    \textbf{Measurement.} Product white paper (review and design guide), kept apart from the research catalog; not a journal final. Reviews operating-system, instruction-set, hypervisor, unikernel, and agent-sandbox composition, specifies checkable capability-joule requirements, and verifies the open Rust reference spine (\textbf{\texttt{jcp-satb-cad-spine}}, \textbf{\texttt{310} workspace tests}, \texttt{78,400}-pair provenance meet-semilattice) bridging \texttt{JCP} (\texttt{JCR-1} canonical \texttt{det-CBOR} + \texttt{Ed25519} receipts), \texttt{SATB-IO} (\texttt{L0--L4 $\times$ A1--N} + \texttt{Falsifier 6} drift gates), and \texttt{openie-cad} stage accounting. Host verification counters are \texttt{reported\_j} and analytical schedules are \texttt{est\_j}; no physical board rail reading is claimed (\texttt{board\_metered = false}, \texttt{measured\_j = None}). No fabricated citations.
+    \textbf{Measurement.} Product white paper (review and design guide), kept apart from the research catalog; not a journal final. Reviews operating-system, instruction-set, hypervisor, unikernel, and agent-sandbox composition, specifies checkable capability-joule requirements, verifies the open Rust reference spine (\textbf{\texttt{jcp-satb-cad-spine}}, \textbf{\texttt{310} workspace tests}, \texttt{78,400}-pair provenance meet-semilattice), and documents public hypervisor milestones through \textbf{\texttt{Horizon H64 @ 5eda7bf}} (\texttt{41-PD} + \texttt{3-VM} \texttt{3.75 MiB} \texttt{seL4 Microkit 2.1.0}, \texttt{1,262} \texttt{CapDL} root objects, \texttt{26} zero-write passive gates, \texttt{720/720} cold-reboot rounds, \texttt{PD \#33 QCM6490} multi-graph \texttt{QnnContext .bin} + \texttt{Wave-128} scan, \texttt{PD \#34 Alif E7} \texttt{5}-epoch \texttt{OSPI0 AES-128} + \texttt{9}-stage \texttt{Vela} + \texttt{PPS0} \texttt{0 ns} target-time trigger, \texttt{13}-way \texttt{Slot P} closure, and \texttt{111} Quad-Stack / \texttt{155} total choice-free \texttt{Lean 4.36.0} theorems). Host verification counters are \texttt{reported\_j} and analytical schedules ($I_1 = 128\,\mu\text{J}$) are \texttt{est\_j} (\texttt{board\_metered = false} at the white-paper wrapper level). No fabricated citations.
   }%
 }
 
@@ -230,10 +234,9 @@ study claim without board synthesis or package metering. Value of
 information is the expected gain in a decision's payoff from observing a
 quantity before deciding (R. A. Howard, ``Information Value Theory,''
 IEEE Transactions on Systems Science and Cybernetics 2(1), 1966,
-\href{https://doi.org/10.1109/TSSC.1966.300074}{doi:10.1109/TSSC.1966.300074)}).
-Where a statement rests on the OpenIE authors' unpublished analysis, the
-text says so. It is a definition or a reading, not proof by private
-path.
+doi:10.1109/TSSC.1966.300074). Where a statement rests on the OpenIE
+authors' unpublished analysis, the text says so. It is a definition or a
+reading, not proof by private path.
 
 The teaching order and the six contracts come from the OpenIE authors'
 unpublished analysis of the stack, drawn before any destination was
@@ -278,19 +281,19 @@ machine's law.
 
 Sources for this placement: NVIDIA Technical Blog, ``Add Runtime
 Controls to AI Agents with NVIDIA OpenShell,'' 28 September 2026
-(\url{https://developer.nvidia.com/blog/add-runtime-controls-to-ai-agents-with-nvidia-openshell/});
+(https://developer.nvidia.com/blog/add-runtime-controls-to-ai-agents-with-nvidia-openshell/);
 NVIDIA investor press release dated 28 September 2026
-(\url{https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Launches-Open-Agent-Safety-Platform-to-Secure-Agents-From-Testing-to-Deployment/default.aspx});
+(https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Launches-Open-Agent-Safety-Platform-to-Secure-Agents-From-Testing-to-Deployment/default.aspx);
 NVIDIA OpenShell documentation on how the gateway, supervisor, and
 sandbox split control and enforcement
-(\url{https://docs.nvidia.com/openshell/dev/about/how-it-works}).
+(https://docs.nvidia.com/openshell/dev/about/how-it-works).
 
 \subsection{2.2 OpenHuman: a Rust harness whose core stays on the
 host}\label{openhuman-a-rust-harness-whose-core-stays-on-the-host}
 
 OpenHuman is an open-source agent harness with a Rust core, licensed
 under GPL-3.0, and described by its README as early beta
-(\url{https://github.com/tinyhumansai/openhuman}). The same core runs a
+(https://github.com/tinyhumansai/openhuman). The same core runs a
 desktop app, a browser UI, a terminal client, and an embeddable library.
 The density figures in that README are memory measurements from the
 project's own fleet sweeps and cold-start timings.
@@ -308,11 +311,11 @@ host. The agent is confined where the harness chooses to confine tool
 execution. The host kernel and process model remain the floor.
 
 Sources: OpenHuman README
-(\url{https://raw.githubusercontent.com/tinyhumansai/openhuman/main/README.md});
+(https://raw.githubusercontent.com/tinyhumansai/openhuman/main/README.md);
 OpenHuman pull request 3261 describing sandbox backends and the elevated
-path (\url{https://github.com/tinyhumansai/openhuman/pull/3261});
-OpenHuman security architecture page
-(\url{https://tinyhumans.gitbook.io/openhuman/developing/architecture/security}).
+path (https://github.com/tinyhumansai/openhuman/pull/3261); OpenHuman
+security architecture page
+(https://tinyhumans.gitbook.io/openhuman/developing/architecture/security).
 
 \subsection{2.3 The class, not the brand}\label{the-class-not-the-brand}
 
@@ -791,7 +794,7 @@ capable of is denied. One check, made outside the model, sealed in a
 receipt.
 
 In the software reference spine built for this program
-(\texttt{jcp-\allowbreak{}satb-\allowbreak{}cad-\allowbreak{}spine}, \texttt{310} passing Rust tests across
+(\texttt{jcp-satb-cad-spine}, \texttt{310} passing Rust tests across
 \texttt{jcp-schema}, \texttt{jcp-grant}, \texttt{jcp-runtime},
 \texttt{jcp-receipt}, \texttt{jcp-energy}, \texttt{jcp-efficiency}, and
 the conformance suite), every decision encodes as integer-and-string
@@ -802,15 +805,15 @@ content identifiers. Two-phase enforcement (\texttt{Runtime::hold}
 reserving \texttt{held\_uj} before actuation, followed by
 \texttt{Runtime::settle} recording \texttt{settles} afterward)
 guarantees crash-safe write-ahead durability:
-\texttt{jcp\_\allowbreak{}receipt::verify\_\allowbreak{}log} and
-\texttt{jcp\_\allowbreak{}receipt::replay\_\allowbreak{}ledger} reconstruct identical grant
+\texttt{jcp\_receipt::verify\_log} and
+\texttt{jcp\_receipt::replay\_ledger} reconstruct identical grant
 balances across restarts while refusing \texttt{Trust::Data}
-tool-poisoning frames (\texttt{untrusted-\allowbreak{}control}), revoked grants
+tool-poisoning frames (\texttt{untrusted-control}), revoked grants
 (\texttt{revoked}), over-budget calls (\texttt{budget-exceeded}), and
-duplicate settlements (\texttt{already-\allowbreak{}resolved}).
+duplicate settlements (\texttt{already-resolved}).
 
 Source: \href{https://jcp.transaction.science/}{jcp.transaction.science}
-and the \texttt{jcp-\allowbreak{}satb-\allowbreak{}cad-\allowbreak{}spine} reference workspace.
+and the \texttt{jcp-satb-cad-spine} reference workspace.
 
 \subsection{11.3 JouleContract is the
 commit}\label{joulecontract-is-the-commit}
@@ -862,20 +865,20 @@ destination this study is walking toward.
 made energy a first-class resource: it allocated a unit called currentcy
 to each task and stopped a task whose currentcy ran out (Zeng, Ellis,
 Lebeck and Vahdat, ASPLOS 2002,
-\url{DOI:\%5B10.1145/605397.605411}{]}(\url{https://doi.org/10.1145/605397.605411})).
+DOI:\href{https://doi.org/10.1145/605397.605411}{10.1145/605397.605411}).
 Cinder gave every principal an energy reserve, fed by taps, and let
 reserves be delegated and subdivided like capabilities (Roy et al.,
 EuroSys 2011,
-\url{DOI:\%5B10.1145/1966445.1966459}{]}(\url{https://doi.org/10.1145/1966445.1966459})).
+DOI:\href{https://doi.org/10.1145/1966445.1966459}{10.1145/1966445.1966459}).
 Odyssey lowered the fidelity of an application's data to meet a battery
 goal (Flinn and Satyanarayanan, SOSP 1999,
-\url{DOI:\%5B10.1145/319151.319155}{]}(\url{https://doi.org/10.1145/319151.319155})).
+DOI:\href{https://doi.org/10.1145/319151.319155}{10.1145/319151.319155}).
 EnerJ typed data as precise or approximate so the approximate part could
 run on cheaper hardware (Sampson et al., PLDI 2011,
-\url{DOI:\%5B10.1145/1993498.1993518}{]}(\url{https://doi.org/10.1145/1993498.1993518})).
+DOI:\href{https://doi.org/10.1145/1993498.1993518}{10.1145/1993498.1993518}).
 Barroso and Hölzle asked servers to draw power in proportion to work
 done (\emph{Computer} 40(12), 2007,
-\url{DOI:\%5B10.1109/MC.2007.443}{]}(\url{https://doi.org/10.1109/MC.2007.443})).
+DOI:\href{https://doi.org/10.1109/MC.2007.443}{10.1109/MC.2007.443}).
 Linux places tasks by an energy model of the processor (Energy Aware
 Scheduling,
 \href{https://docs.kernel.org/scheduler/sched-energy.html}{kernel docs})
@@ -925,7 +928,7 @@ refusal is the structural proof, not a policy memo. It is a proof of
 separation by the linker. It is not a machine-checked proof of the
 kernel. The seL4 proof covers functional correctness of the kernel's C
 code against its specification (Klein et al., SOSP 2009,
-\url{DOI:\%5B10.1145/1629575.1629596}{]}(\url{https://doi.org/10.1145/1629575.1629596})).
+DOI:\href{https://doi.org/10.1145/1629575.1629596}{10.1145/1629575.1629596}).
 It says nothing about energy. No kernel today carries a proof about
 joules.
 
@@ -992,10 +995,10 @@ for joules-per-work are defined per class and are not summed across
 classes. That non-fungibility is an invariant in the project's notes.
 
 To formalize that separation in executable code,
-\texttt{jcp-\allowbreak{}satb-\allowbreak{}cad-\allowbreak{}spine} and its \texttt{openie-cad} bridge
-(\texttt{cad-\allowbreak{}joules::jcp\_\allowbreak{}satb\_\allowbreak{}bridge}) align the
+\texttt{jcp-satb-cad-spine} and its \texttt{openie-cad} bridge
+(\texttt{cad-joules::jcp\_satb\_bridge}) align the
 System-and-Task-Boundary Input/Output (\texttt{SATB-IO}) lattice
-(\texttt{L0..L4} boundaries × \texttt{A1,\allowbreak{}\ A2,\allowbreak{}\ B,\allowbreak{}\ C,\allowbreak{}\ D,\allowbreak{}\ P,\allowbreak{}\ N}
+(\texttt{L0..L4} boundaries × \texttt{A1,\ A2,\ B,\ C,\ D,\ P,\ N}
 attribution disciplines) with \texttt{JCP} \texttt{JCR-1} energy rungs:
 inline physical rail shunts at \texttt{L0..L2} with \texttt{A1..B} map
 to \texttt{HwShunt} (\texttt{Whole} or \texttt{Partial},
@@ -1007,11 +1010,11 @@ promoted to \texttt{measured\_j}); \texttt{C} utilization shares
 (\texttt{reported\_j}); \texttt{D} analytical models map to
 \texttt{Estimator} (\texttt{est\_j}); and unattested \texttt{L4} APIs
 map to \texttt{NotAvailable}. Exhaustive property tests across all
-\texttt{280\ ×\ 280\ =\ 78,\allowbreak{}400} state pairs verify that the meet
+\texttt{280\ ×\ 280\ =\ 78,400} state pairs verify that the meet
 operator never upgrades provenance or rail coverage
 (\texttt{Whole\ ∧\ Partial\ =\ Partial}), while \texttt{SATB} Falsifier
 6 (\texttt{\textless{}=\ 5.00\%} idle baseline drift) drops
-\texttt{derived\_\allowbreak{}marginal\_\allowbreak{}uj} whenever host background drift exceeds
+\texttt{derived\_marginal\_uj} whenever host background drift exceeds
 \texttt{500} basis points and \texttt{SATB} Step 7 checks sequential
 phase conservation within \texttt{1\ µJ}. On the microcontroller rung
 (Section 4.1), the companion \texttt{MEI-JCP-Tag-v1} open hardware
@@ -1019,7 +1022,7 @@ package (\href{https://research.openie.dev/products/mei/}{Metabolic
 Intelligence}, Section 4.4) pairs a \texttt{100\ mΩ} \texttt{INA238}
 shunt and \texttt{256-Kb} SPI \texttt{FRAM} \texttt{JCR-1} receipt ring
 on a DRC-clean \texttt{32\ mm\ ×\ 24\ mm} 2-layer PCB
-(\texttt{board\_\allowbreak{}metered:\ false} until physical bench assembly),
+(\texttt{board\_metered:\ false} until physical bench assembly),
 verifying across \texttt{10,000} simulated cold-chain wakeups that
 chained \texttt{hold} / \texttt{settle} sharding refuses non-essential
 radio bursts under \texttt{-20\ °C} \texttt{CR2032} sag while preserving
@@ -1114,18 +1117,17 @@ status), OpenIE analysis (stated in the OpenIE authors' unpublished
 stack or convergence analysis).
 
 {\def\LTcaptype{none} % do not increment counter
-{\footnotesize\setlength{\tabcolsep}{3.8pt}\renewcommand{\arraystretch}{1.15}
 \begin{longtable}[]{@{}
-  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.5049}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.2136}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.2816}}@{}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
-\textbf{Claim}
+Claim
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-\textbf{Kind}
+Kind
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-\textbf{Source}
+Source
 \end{minipage} \\
 \midrule\noalign{}
 \endhead
@@ -1154,15 +1156,14 @@ OpenIE analysis & Stack analysis §11; convergence analysis §4 \\
 NVIDIA Open Agent Safety Platform / OpenShell announced 28 September
 2026; sandbox, supervisor, policy, optional BlueField Sentry. & Sourced
 fact &
-\url{https://developer.nvidia.com/blog/add-runtime-controls-to-ai-agents-with-nvidia-openshell/}
+https://developer.nvidia.com/blog/add-runtime-controls-to-ai-agents-with-nvidia-openshell/
 ;
-\url{https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Launches-Open-Agent-Safety-Platform-to-Secure-Agents-From-Testing-to-Deployment/default.aspx} \\
+https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Launches-Open-Agent-Safety-Platform-to-Secure-Agents-From-Testing-to-Deployment/default.aspx \\
 OpenHuman is Rust, GPL-3.0, early beta; core on host; sandbox backends
 None / Local / Docker; ReadOnly resolves to None for jail enforcement;
 elevated tools leave the jail; README density figures are memory. &
-Sourced fact / Project claim &
-\url{https://github.com/tinyhumansai/openhuman} ;
-\url{https://github.com/tinyhumansai/openhuman/pull/3261} \\
+Sourced fact / Project claim & https://github.com/tinyhumansai/openhuman
+; https://github.com/tinyhumansai/openhuman/pull/3261 \\
 EOC pipeline is state-construct, retrieve, refine, check; not tokens. &
 Sourced fact &
 \href{https://eoc.transaction.science/}{eoc.transaction.science} \\
@@ -1199,25 +1200,106 @@ coordinate. The WebAssembly runtime is the surface that is seen. A
 virtual machine or a container is a coordinate. The bare-metal kernel is
 where the law is native, not a second product. & Definition / design
 reading of the tree & Project documentation (tree not public) \\
-\texttt{jcp-\allowbreak{}satb-\allowbreak{}cad-\allowbreak{}spine} maps \texttt{SATB-IO}
-(\texttt{L0.\allowbreak{}.\allowbreak{}L4\ ×\ A1.\allowbreak{}.\allowbreak{}N}) to \texttt{JCP} rungs (\texttt{78,400} meet
+\texttt{jcp-satb-cad-spine} maps \texttt{SATB-IO}
+(\texttt{L0..L4\ ×\ A1..N}) to \texttt{JCP} rungs (\texttt{78,400} meet
 pairs, \texttt{0} silent upgrades), enforces \texttt{Falsifier\ 6}
 (\texttt{\textless{}=\ 5.00\%} drift) and \texttt{Step\ 7}
 (\texttt{\textless{}=\ 1\ µJ} sum), and verifies Ed25519 \texttt{JCR-1}
 chains across \texttt{310} passing Rust tests. & Sourced fact (software
-reference test) & Sections 11.2, 12.5; \texttt{jcp-\allowbreak{}satb-\allowbreak{}cad-\allowbreak{}spine}
+reference test) & Sections 11.2, 12.5; \texttt{jcp-satb-cad-spine}
 bundle \\
 \texttt{MEI-JCP-Tag-v1} (\texttt{32\ mm\ ×\ 24\ mm} 2-layer PCB,
 \texttt{0} DRC violations, \texttt{INA238} + \texttt{FRAM},
-\texttt{36\ ×\ 28\ ×\ 7.\allowbreak{}5\ mm} B-Rep enclosure) preserves
+\texttt{36\ ×\ 28\ ×\ 7.5\ mm} B-Rep enclosure) preserves
 \texttt{40\ /\ 40} critical alerts across \texttt{10,000} simulated
 \texttt{-20\ °C} wakeups via \texttt{hold} / \texttt{settle} sharding;
-\texttt{board\_\allowbreak{}metered:\ false}, \texttt{measured\_\allowbreak{}j:\ null}. & Sourced
+\texttt{board\_metered:\ false}, \texttt{measured\_j:\ null}. & Sourced
 fact (CAD + simulation package) & Section 12.5;
 \href{https://research.openie.dev/products/mei/}{Metabolic Intelligence}
 §4.4 \\
+Horizon \texttt{H56} (\texttt{joule-os-sota\ @\ d744028},
+\texttt{hardware-invariance\ @\ 87b3a52},
+\texttt{joule-os-tristack\ @\ 90fa086}): \texttt{26-PD} + \texttt{3-VM}
+\texttt{seL4} hypervisor (\texttt{0} Ring-0 driver/JSON/TLS/Ed25519 LoC
+--- \texttt{netd}, \texttt{signer}, \texttt{intentd} in Ring 3), live
+Alif Ensemble DK-E7 4-CPU + dual \texttt{Ethos-U55} Vela
+(\texttt{CONV+POOL+ADD}) + bidirectional \texttt{J28\ DWMAC} hardware
+quorum, \texttt{VirtIO\ 1.2} (\texttt{Split} + \texttt{Packed} +
+\texttt{IN\_ORDER} + \texttt{RING\_RESET} + \texttt{MultiPort}),
+post-quantum \texttt{FIPS\ 203\ ML-KEM-512} / \texttt{ML-DSA-44} /
+\texttt{SLH-DSA-SHA3-128} / \texttt{NIST\ SP\ 800-232\ Ascon} gates, and
+\texttt{55} Lean \texttt{4.36.0} kernel-checked theorems. & Sourced fact
+(public reference commits) & Section 15.1;
+\texttt{openIE-dev/joule-os-sota}, \texttt{hardware-invariance},
+\texttt{joule-os-tristack} \\
+Horizon \texttt{H63} (\texttt{hardware-invariance\ @\ 10060fb},
+\href{https://research.openie.dev/papers/sel4-heterogeneous-hil-consensus/}{\texttt{/papers/sel4-heterogeneous-hil-consensus/}}):
+\texttt{39-PD} + \texttt{3-VM} GC-minimized
+\texttt{seL4\ Microkit\ 2.1.0} (\texttt{3.70\ MiB} \texttt{loader.img},
+\texttt{1,210} CapDL root objects, \texttt{24} zero-write passive MCS
+gates, \texttt{12/12} cold reboots = \texttt{696/696} rounds),
+\texttt{Qualcomm\ QCM6490} zero-compile \texttt{13,120\ B}
+\texttt{QnnContext} \texttt{.bin} (\texttt{466..506\ µs}
+vs.~\texttt{1,152..1,253\ µs} \texttt{.dlc}, \texttt{2.47x..2.69x}
+faster) + direct signed \texttt{Adreno\ 643} \texttt{OpSDotAccSat}
+(\texttt{4454}) + \texttt{0}-hop \texttt{6}-capsule \texttt{WAIOSWG4},
+\texttt{Alif\ Ensemble\ E7} quad-epoch \texttt{OSPI0\ AES-128} +
+\texttt{8}-stage Vela (\texttt{26} ops, \texttt{12,544} MACs) +
+bidirectional \texttt{IEEE\ 1588-2008} \texttt{PTP} servo
+(\texttt{-24,960\ ns\ -\textgreater{}\ 40\ ns}, \texttt{624x}
+convergence, \texttt{4,520\ ns} path delay), \texttt{Slot\ O} exact
+\texttt{Q12}/\texttt{Q24} closure (\texttt{q24\_raw\_dist\_o\ =\ 0},
+\texttt{q12\_subdist\_o\ =\ 0}), and \texttt{107} Quad-Stack /
+\texttt{148} total choice-free \texttt{Lean\ 4.36.0} theorems
+(\texttt{I1\ =\ 128\ µJ}). & Sourced fact (public reference commit) &
+Section 15.2;
+\href{https://research.openie.dev/papers/sel4-heterogeneous-hil-consensus/}{\texttt{/papers/sel4-heterogeneous-hil-consensus/}} \\
+Horizon \texttt{H64} (\texttt{hardware-invariance\ @\ 5eda7bf},
+\href{https://research.openie.dev/papers/sel4-heterogeneous-hil-consensus/}{\texttt{/papers/sel4-heterogeneous-hil-consensus/}}):
+\texttt{41-PD} + \texttt{3-VM} GC-minimized
+\texttt{seL4\ Microkit\ 2.1.0} (\texttt{3.75\ MiB} \texttt{loader.img},
+\texttt{1,262} CapDL root objects, \texttt{26} zero-write passive MCS
+gates, \texttt{12/12} cold dual-boot runs = \texttt{720/720} rounds),
+\texttt{PD\ \#33} (\texttt{0x88CD} \texttt{WAIOSMGQ}) \texttt{QCM6490}
+multi-graph shared \texttt{QnnContext} \texttt{.bin}
+(\texttt{numGraphs\ =\ 2}, \texttt{34\ =\ 17\ +\ 17} ops,
+\texttt{25,544\ B}, CRC \texttt{0x461af0e2}, \texttt{1,334–1,704\ µs}
+vs.~\texttt{2,756–3,295\ µs} = \texttt{2.07×} faster) +
+\texttt{Adreno\ 643} \texttt{Wave-128} cooperative subgroup prefix-scan
+(\texttt{scan\_s8\ =\ 463}) + \texttt{OpSDotAccSat} + \texttt{0}-hop
+\texttt{896\ B} \texttt{7}-capsule \texttt{WAIOSWG5}
+(\texttt{1,422\ B\ \textless{}\ 1,472\ B} Wi-Fi MTU), \texttt{PD\ \#34}
+(\texttt{0x88CE} \texttt{WAIOSPPS}) \texttt{Alif\ Ensemble\ E7}
+penta-epoch \texttt{OSPI0\ AES-128} (\texttt{5} key slots,
+\texttt{keyrot5\ =\ 0x83051091}) + \texttt{9}-stage
+\texttt{Arm\ Vela\ 5.2.0} (\texttt{30} NPU ops, \texttt{14,656} MACs,
+\texttt{0\%} CPU fallback) + \texttt{Synopsys\ DWMAC4}
+\texttt{IEEE\ 1588-2008} \texttt{PPS0} hardware target-time trigger
+(\texttt{0\ ns} fire latency, \texttt{TSTARGT0\ =\ 0x2},
+\texttt{TSTRGTERR0\ =\ 0}) gating \texttt{11\ ×\ 142\ B\ =\ 1,562\ B}
+\texttt{J28} burst, \texttt{13}-way \texttt{JOUARENA} \texttt{Slot\ P}
+dual-orthogonal epoch-freshness closure
+(\texttt{q24\_raw\_dist\_p\ =\ 0},
+\texttt{prov\_p\ \textgreater{}\ prov\_o},
+\texttt{crc\_p\ =\ 0xf4aaf87f\ !=\ crc\_o}, \texttt{O(1)} co-rollback),
+and \texttt{111} Quad-Stack / \texttt{155} total choice-free
+\texttt{Lean\ 4.36.0} theorems (\texttt{I1\ =\ 128\ µJ}). & Sourced fact
+(public reference commit) & Section 15.3;
+\href{https://research.openie.dev/papers/sel4-heterogeneous-hil-consensus/}{\texttt{/papers/sel4-heterogeneous-hil-consensus/}} \\
+\texttt{open-standards} (\texttt{JCP} \texttt{C17}, \texttt{C21},
+\texttt{C25}, \texttt{C36}; \texttt{JCR-1\ v1.2}): durable amendment
+acceptance streams, tainted sub-budget exact \texttt{u64} debiting,
+\texttt{RAPL\ 10\ ms} / \texttt{NVML\ 100\ ms} counter update-period
+floor (shorter spans graded \texttt{Est}, never \texttt{HwShunt}),
+\texttt{S2} Wasm fuel \& microVM energy-breach sealing, \texttt{DPoP} +
+\texttt{RFC\ 9396/8693} grant attenuation, hybrid
+\texttt{ML-DSA\ +\ Ed25519} composite receipts (\texttt{213}
+cross-language verdicts), and \texttt{JouleClaw} counterfactual
+citation-backing \& EU Machinery Regulation Annex III Merkle safety log.
+& Sourced fact (open standards suite) &
+\href{https://research.openie.dev/standards/}{/standards/}; Section
+15.1 \\
 \end{longtable}
-}
 }
 
 \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
@@ -1262,5 +1344,190 @@ library. Just-in-time compilation stays outside that base. On every
 other coordinate the same runtime is what runs. The kernel is not a
 second product.
 
+\subsection{\texorpdfstring{15.1 November 2026 Horizon \texttt{H56}
+Hypervisor, Alif DK-E7 Quorum, and Post-Quantum Receipt Spine
+(\texttt{@\ d744028} / \texttt{@\ 87b3a52} /
+\texttt{@\ 90fa086})}{15.1 November 2026 Horizon H56 Hypervisor, Alif DK-E7 Quorum, and Post-Quantum Receipt Spine (@ d744028 / @ 87b3a52 / @ 90fa086)}}\label{november-2026-horizon-h56-hypervisor-alif-dk-e7-quorum-and-post-quantum-receipt-spine-d744028-87b3a52-90fa086}
+
+Three public engineering milestones across
+\texttt{joule-os-sota\ @\ d744028},
+\texttt{hardware-invariance\ @\ 87b3a52},
+\texttt{joule-os-tristack\ @\ 90fa086}, and
+\href{https://research.openie.dev/standards/}{\texttt{open-standards}}
+instantiate the Section 13 requirements across hypervisor, embedded
+NPU/Ethernet silicon, post-quantum cryptography, and machine-checked
+proofs:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{\texttt{26-PD} + \texttt{3-VM} \texttt{seL4} hypervisor
+  (\texttt{joule-os-sota\ @\ d744028})}: Horizon \texttt{H56} partitions
+  execution across \texttt{26} \texttt{seL4} protection domains and
+  \texttt{3} isolated virtual machines with \textbf{\texttt{0} Ring-0
+  driver, JSON, TLS, or Ed25519 lines of code} --- moving \texttt{netd},
+  \texttt{signer}, and \texttt{intentd} completely into unprivileged
+  Ring-3 protection domains connected over \textbf{\texttt{VirtIO\ 1.2}}
+  (\texttt{Split} + \texttt{Packed} + \texttt{IN\_ORDER} +
+  \texttt{RING\_RESET} + \texttt{MultiPort}) rings.
+\item
+  \textbf{Live Alif Ensemble DK-E7 hardware quorum
+  (\texttt{hardware-invariance\ @\ 87b3a52},
+  \texttt{joule-os-tristack\ @\ 90fa086})}: Executes live heterogeneous
+  quorum across the \textbf{Alif Ensemble DK-E7} 4-CPU complex
+  (\texttt{Cortex-A32} + dual \texttt{Cortex-M55}), dual
+  \textbf{\texttt{Ethos-U55}} microNPUs running Vela-compiled
+  (\texttt{CONV+POOL+ADD}) operators, and bidirectional
+  \textbf{\texttt{J28\ DWMAC}} Ethernet frames.
+\item
+  \textbf{Post-quantum cryptographic gates \& \texttt{55} Lean
+  \texttt{4.36.0} theorems}: Admission and receipt boundaries enforce
+  \texttt{FIPS\ 203\ ML-KEM-512} key encapsulation, \texttt{ML-DSA-44}
+  and stateless hash-based \texttt{SLH-DSA-SHA3-128} signatures, and
+  \texttt{NIST\ SP\ 800-232\ Ascon} authenticated encryption,
+  accompanied by \textbf{\texttt{55} Lean \texttt{4.36.0} kernel-checked
+  theorems}.
+\item
+  \textbf{\texttt{open-standards} \texttt{JCP} \& \texttt{JCR-1\ v1.2}
+  alignment}: Enforces \texttt{JCP} clauses \texttt{C17}, \texttt{C21},
+  \texttt{C25}, and \texttt{C36} (durable amendment acceptance streams,
+  tainted sub-budget exact \texttt{u64} debiting, counter update-period
+  floor of \texttt{RAPL\ 10\ ms} and \texttt{NVML\ 100\ ms} with shorter
+  spans graded \texttt{Est} and never \texttt{HwShunt}, \texttt{S2}
+  WebAssembly fuel and microVM energy-breach sealing, and \texttt{DPoP}
+  + \texttt{RFC\ 9396/8693} grant attenuation), \texttt{JCR-1\ v1.2}
+  hybrid \texttt{ML-DSA\ +\ Ed25519} composite receipts (\texttt{213}
+  cross-language verdicts), and \texttt{JouleClaw} counterfactual
+  citation-backing with EU Machinery Regulation Annex III Merkle safety
+  logs.
+\end{itemize}
+
+\subsection{\texorpdfstring{15.2 December 2026 Horizon \texttt{H63}:
+\texttt{39}-PD \texttt{3.70\ MiB} GC-Minimized \texttt{seL4},
+Zero-Compile \texttt{QnnContext} \texttt{.bin}, and Bidirectional
+\texttt{IEEE\ 1588-2008} \texttt{PTP} Servo
+(\texttt{@\ 10060fb})}{15.2 December 2026 Horizon H63: 39-PD 3.70 MiB GC-Minimized seL4, Zero-Compile QnnContext .bin, and Bidirectional IEEE 1588-2008 PTP Servo (@ 10060fb)}}\label{december-2026-horizon-h63-39-pd-3.70-mib-gc-minimized-sel4-zero-compile-qnncontext-.bin-and-bidirectional-ieee-1588-2008-ptp-servo-10060fb}
+
+Advancing from Horizon \texttt{H56} (\texttt{26} protection domains) and
+Horizon \texttt{H62} (\texttt{37} protection domains), \textbf{Horizon
+\texttt{H63}} (\texttt{hardware-invariance\ @\ 10060fb}, detailed in
+\href{https://research.openie.dev/papers/sel4-heterogeneous-hil-consensus/}{\texttt{/papers/sel4-heterogeneous-hil-consensus/}})
+scales the Quad-Stack hypervisor to \textbf{\texttt{39}
+\texttt{seL4\ Microkit\ 2.1.0} protection domains and \texttt{3} Stage-2
+virtual machines} while adding \textbf{\texttt{+0} lines of code} to the
+\texttt{joule-os-kernel} Ring-0 base:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{\texttt{3.70\ MiB} GC-minimized \texttt{seL4} image \&
+  \texttt{24} zero-write passive gates}: Linking all \texttt{39}
+  protection domains with
+  \texttt{-\/-gc-sections\ -u\ microkit\_name\ -u\ microkit\_passive}
+  shrinks \texttt{loader.img} \texttt{4.25×} from \texttt{15.72\ MiB}
+  (\texttt{4,225} static CapDL objects) to \textbf{\texttt{3.70\ MiB}
+  (\texttt{1,210} static CapDL root objects,
+  \texttt{ppcall\ =\ 45.4\ µs})}, isolating untrusted edge hardware
+  ingress behind \textbf{\texttt{24} passive MCS verification gates
+  holding zero writable shared-memory mappings
+  (\texttt{rwMapCount\ =\ 0})} across \textbf{\texttt{12\ /\ 12} cold
+  power-loss reboots (\texttt{696\ /\ 696} deterministic rounds)} under
+  exact \texttt{I1\ =\ 128\ µJ}
+  (\texttt{112\ +\ 11\ +\ 1\ +\ 4\ =\ 128\ µJ}) conservation.
+\item
+  \textbf{\texttt{Qualcomm\ QCM6490} zero-compile \texttt{QnnContext}
+  \texttt{.bin} \& direct signed \texttt{OpSDotAccSat}}: Cold-hydrates a
+  persistent \texttt{13,120\ B} offline \texttt{QnnContext} binary
+  (\texttt{0x88CB} \texttt{WAIOSCTX}, \texttt{CRC-32\ =\ 0x4c89c6e2}) in
+  \textbf{\texttt{466..506\ µs}} versus \texttt{1,152..1,253\ µs}
+  \texttt{.dlc} IR compilation (\textbf{\texttt{2.47×..2.69×} faster}),
+  locking six intra-SoC engines (including \texttt{Adreno\ 643} native
+  SPIR-V 1.6 \texttt{OpSDotAccSat} \texttt{4454} \texttt{sdot\ =\ 74})
+  inside an unfragmented \texttt{0}-hop \texttt{768\ B}
+  \texttt{6}-capsule \texttt{X25519\ +\ Ascon-AEAD128} datagram
+  (\texttt{WAIOSWG4\ -\textgreater{}\ WAIOSWGU},
+  \texttt{1,414..1,415\ B\ \textless{}\ 1,472\ B} Wi-Fi MTU).
+\item
+  \textbf{\texttt{Alif\ Ensemble\ E7} bidirectional
+  \texttt{IEEE\ 1588-2008} \texttt{PTP} servo \& \texttt{Slot\ O}
+  closure}: Pairs quad-epoch \texttt{SE-RTSS} \texttt{OSPI0\ AES-128}
+  key rotation (\texttt{keyrot4\_tag\ =\ 0x83041091}) and concurrent
+  \texttt{8}-stage Vela dual-\texttt{Ethos-U55} execution (\texttt{26}
+  ops, \texttt{12,544} MACs, \texttt{0\%} CPU fallback) with a
+  \textbf{bidirectional \texttt{Synopsys\ DWMAC} hardware TX
+  (\texttt{TTSS}) + RX (\texttt{CTXT}, \texttt{23} descriptors)
+  \texttt{PTP} servo} (\texttt{0x88CC} \texttt{WAIOSSRV}) that locks
+  clock offset from \textbf{\texttt{-24,960\ ns} to \texttt{40\ ns}
+  (\texttt{624×} convergence, \texttt{4,520\ ns} path delay)} and
+  promotes \texttt{12}-way \texttt{JOUARENA} \textbf{\texttt{Slot\ O}
+  with exact zero \texttt{Q24}, \texttt{Q12}, and \texttt{Q8} distance}
+  (\texttt{q24\_raw\_dist\_o\ =\ 0}, \texttt{q12\_subdist\_o\ =\ 0}),
+  backed by \textbf{\texttt{107} Quad-Stack / \texttt{148} total
+  choice-free \texttt{Lean\ 4.36.0} theorems} (\texttt{1,592} six-kernel
+  declarations across four OpenIE repositories).
+\end{itemize}
+
+\subsection{\texorpdfstring{15.3 December 2026 Horizon \texttt{H64}:
+\texttt{41}-PD \texttt{3.75\ MiB} \texttt{seL4}, Multi-Graph Shared
+\texttt{QnnContext} \texttt{.bin} + \texttt{Wave-128} Scan, and
+\texttt{Synopsys\ DWMAC4} \texttt{PPS0} Target-Time Hardware Triggering
+(\texttt{@\ 5eda7bf})}{15.3 December 2026 Horizon H64: 41-PD 3.75 MiB seL4, Multi-Graph Shared QnnContext .bin + Wave-128 Scan, and Synopsys DWMAC4 PPS0 Target-Time Hardware Triggering (@ 5eda7bf)}}\label{december-2026-horizon-h64-41-pd-3.75-mib-sel4-multi-graph-shared-qnncontext-.bin-wave-128-scan-and-synopsys-dwmac4-pps0-target-time-hardware-triggering-5eda7bf}
+
+Advancing directly from Horizon \texttt{H63} (\texttt{39} protection
+domains), \textbf{Horizon \texttt{H64}}
+(\texttt{hardware-invariance\ @\ 5eda7bf}, detailed in
+\href{https://research.openie.dev/papers/sel4-heterogeneous-hil-consensus/}{\texttt{/papers/sel4-heterogeneous-hil-consensus/}})
+expands the Quad-Stack isolation spine to \textbf{\texttt{41}
+\texttt{seL4\ Microkit\ 2.1.0} protection domains and \texttt{3} Stage-2
+virtual machines} (\texttt{3.75\ MiB} \texttt{loader.img},
+\texttt{1,262} static CapDL root objects, \textbf{\texttt{26} zero-write
+passive verification gates} with \texttt{rwMapCount\ =\ 0},
+\textbf{\texttt{720\ /\ 720} cold-reboot rounds across
+\texttt{12\ /\ 12} dual-boot runs}, and \texttt{+0} lines added to
+Ring-0 \texttt{joule-os-kernel}):
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{\texttt{PD\ \#33} (\texttt{0x88CD} \texttt{WAIOSMGQ}) ---
+  \texttt{QCM6490} multi-graph shared \texttt{QnnContext} \texttt{.bin}
+  \& \texttt{Wave-128} cooperative scan}: Hydrates a shared
+  \texttt{25,544\ B} multi-graph \texttt{QnnContext} binary
+  (\texttt{numGraphs\ =\ 2}, \texttt{34\ =\ 17\ +\ 17} ops, CRC
+  \texttt{0x461af0e2}) in \textbf{\texttt{1,334–1,704\ µs}
+  vs.~\texttt{2,756–3,295\ µs} dual composition (\texttt{2.07×} faster)}
+  alongside \texttt{Adreno\ 643} \texttt{Wave-128} cooperative subgroup
+  prefix-scan (\texttt{scan\_s8\ =\ 463}), native signed
+  \texttt{OpSDotAccSat}, and an Epoch-5 \texttt{0}-hop
+  \textbf{\texttt{896\ B} \texttt{7}-capsule \texttt{WAIOSWG5} tunnel
+  (\texttt{1,422\ B\ \textless{}\ 1,472\ B} Wi-Fi MTU)}.
+\item
+  \textbf{\texttt{PD\ \#34} (\texttt{0x88CE} \texttt{WAIOSPPS}) ---
+  \texttt{Alif\ Ensemble\ E7} penta-epoch \texttt{AES-128} +
+  \texttt{9}-stage \texttt{Arm\ Vela\ 5.2.0} + \texttt{PPS0} target-time
+  trigger}: Rotates \texttt{5} \texttt{OSPI0\ AES-128} hardware key
+  slots (\texttt{keyrot5\ =\ 0x83051091}), executes \texttt{30} NPU ops
+  (\texttt{14,656} MACs, \texttt{0\%} CPU fallback) across concurrent
+  dual \texttt{Ethos-U55} cores, and pairs the \texttt{H63}
+  bidirectional \texttt{PTP} servo
+  (\texttt{-24,960\ ns\ -\textgreater{}\ 40\ ns}) with an active
+  \textbf{\texttt{Synopsys\ DWMAC4} \texttt{IEEE\ 1588-2008}
+  \texttt{PPS0} hardware target-time trigger (\texttt{0\ ns} fire
+  latency, \texttt{TSTARGT0\ =\ 0x2}, \texttt{TSTRGTERR0\ =\ 0})} gating
+  an \texttt{11\ ×\ 142\ B\ =\ 1,562\ B} \texttt{J28} Layer-2 burst.
+\item
+  \textbf{\texttt{13}-way \texttt{JOUARENA} \texttt{Slot\ P}
+  dual-orthogonal epoch-freshness closure \& \texttt{155} choice-free
+  \texttt{Lean\ 4.36.0} theorems}: Breaks zero-distance fixed-point ties
+  (\texttt{q24\_raw\_dist\_p\ =\ 0}, \texttt{q12\_subdist\_p\ =\ 0},
+  \texttt{dist\_p\ =\ 0}) via high-\texttt{56}-bit epoch freshness
+  (\texttt{prov\_p\ \textgreater{}\ prov\_o},
+  \texttt{crc\_p\ =\ 0xf4aaf87f\ !=\ crc\_o}) with \texttt{O(1)}
+  co-rollback
+  (\texttt{tx\_epoch:\ 28\ -\textgreater{}\ 29\ -\textgreater{}\ 30})
+  and exact \texttt{I1\ =\ 128\ µJ} conservation across
+  \textbf{\texttt{111} Quad-Stack / \texttt{155} total \texttt{waiOS}
+  choice-free \texttt{Lean\ 4.36.0} theorems}.
+\end{itemize}
 
 \end{document}

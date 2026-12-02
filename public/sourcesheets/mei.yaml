@@ -1,7 +1,7 @@
 # OpenIE Planetary Blueprint v1.0 — Signed [G0-G12] Source Sheet (CC0-1.0)
 schema: "openie.planetary.sourcesheet.v1"
 schema_version: "1.0.0"
-generated_at: "2026-12-01T16:45:00Z"
+generated_at: "2026-12-02T02:00:00Z"
 study_slug: "mei"
 title: "Metabolic Intelligence: Budget-Native Compute from Tag to Campus"
 short_title: "Metabolic Intelligence"
@@ -18,8 +18,8 @@ licence: "CC-BY-4.0"
 metadata_licence: "CC0-1.0"
 manifest_signature:
   algorithm: "Ed25519+BLAKE3-256"
-  blake3_hex: "25a80ffc508900a7f1b249204f66d40bf23c2492a7518e15463fb024604a7b2a"
-  ed25519_signature: "5b29731727ddef543ceec732df16fc7c5913bb05635ca56df3bdca9b109c366f381c89bd68fb8f56362c185ff26b923da2111289f1febc28e20ee61de0f8390f"
+  blake3_hex: "d50ef9ed122945cebd0d63aa4eb8cdc8eaa93552a59e1a6abe43498aff5bf92e"
+  ed25519_signature: "bf68778ebad7e23e21e76146e8e2315a2cdda731e7345f33b2eb53fa964c9e9be8ac6c7efbaf73702ea068a76d94008b6a5876302388f98a86b54de2403db209"
   public_key_ed25519_hex: "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
 energy_accounting:
   orthogonality_invariant: "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered"

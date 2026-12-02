@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary.sourcesheet.v1",
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-01T16:45:00Z",
+  "generated_at": "2026-12-02T02:00:00Z",
   "study_slug": "rce-form-jepa",
   "title": "FormJEPA: Non-Collapse Canonical Program World Models, Federated Training, and Closed-Loop Actuator Verification",
   "short_title": "FormJEPA: Canonical Program World Models & 500 Hz Robot Verification",
@@ -644,8 +644,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "b3743eb87aa528f77ac8be2071c2a0b709c61613dfd6ffb245f47d1c5f95b64b",
-    "ed25519_signature": "45dd7ab4820ccb25b4aab81fdc42d101289a70a356524be205544a63ce8061376c48c2bc0d3eb81b5942260308ff85e40c32fc4b33e582bac43b6c07eb661007",
+    "blake3_hex": "429c5de8a8f376a5a06110f2d33e23dcf3e11a62d3986276f06aba22fd56ce83",
+    "ed25519_signature": "0e7595bcf9a737b911f5b3bb1eaecbd50ab9156200c1be0879f2f9817016cee5d04fd885f013c9d7048b1324cfe3e00186f3a14f3f34c0e82dc90fc9897ea00a",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

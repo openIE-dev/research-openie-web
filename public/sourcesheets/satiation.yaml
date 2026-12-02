@@ -1,7 +1,7 @@
 # OpenIE Planetary Blueprint v1.0 — Signed [G0-G12] Source Sheet (CC0-1.0)
 schema: "openie.planetary.sourcesheet.v1"
 schema_version: "1.0.0"
-generated_at: "2026-12-01T16:45:00Z"
+generated_at: "2026-12-02T02:00:00Z"
 study_slug: "satiation"
 title: "Task Satiation vs. Aggregate Rebound in AI Demand"
 short_title: "Task Satiation vs. Aggregate Rebound"
@@ -18,8 +18,8 @@ licence: "CC-BY-4.0"
 metadata_licence: "CC0-1.0"
 manifest_signature:
   algorithm: "Ed25519+BLAKE3-256"
-  blake3_hex: "deb9c46c8875681731bc7453f54ed3058129a33b9e55f7aff1b178052b072e25"
-  ed25519_signature: "5680f2788711051245fa7591ffe2ed3840f883ad9eb8730f19496c18d2afaa5cecb6237790425ee62bbc4ab2d00bb3e58a90f83840543ccc263f0a2ac48a4f0e"
+  blake3_hex: "c93050dca30f1cb619512ee01a99d7d5aa42e11edb9dc60cf2a1fa79aec559c3"
+  ed25519_signature: "4ebcaccae6cf3c3020233850279e2cb52e038d395ae46a20b21abbf512922cf57b515dc2310b5fa39aff32a5525c3366a264b82fa45002944b5cc4ab9f4d790f"
   public_key_ed25519_hex: "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
 energy_accounting:
   orthogonality_invariant: "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered"

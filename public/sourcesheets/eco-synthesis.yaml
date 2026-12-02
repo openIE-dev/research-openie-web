@@ -1,7 +1,7 @@
 # OpenIE Planetary Blueprint v1.0 — Signed [G0-G12] Source Sheet (CC0-1.0)
 schema: "openie.planetary.sourcesheet.v1"
 schema_version: "1.0.0"
-generated_at: "2026-12-01T16:45:00Z"
+generated_at: "2026-12-02T02:00:00Z"
 study_slug: "eco-synthesis"
 title: "Route First, Generate Last: The Synthesis Cascade"
 short_title: "Route First, Generate Last"
@@ -18,8 +18,8 @@ licence: "CC-BY-4.0"
 metadata_licence: "CC0-1.0"
 manifest_signature:
   algorithm: "Ed25519+BLAKE3-256"
-  blake3_hex: "5cb5329141d6f429aae3f4e958664762f2cccb21cec477fe169612c54509a70a"
-  ed25519_signature: "c0fec35cf46a57aa4fe5277824c19d93c706c3873b23781699425abcfbb16af54182ea2740bc49306979648982949a1790a881b64dfbe73533ced86bae2ab50c"
+  blake3_hex: "5bd49a007fbcb0fe19a79e5c41dc8920da8bcf3afb0c8de99afcd48357e11122"
+  ed25519_signature: "31275c9cd24fbc0185f8839028c367c6fce376922765ae275cfa791b5f82cbdf5a44fc9f95aa72d5cedde1256867ad8c673ba285f4806a2f2b49e24fd9285000"
   public_key_ed25519_hex: "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
 energy_accounting:
   orthogonality_invariant: "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered"

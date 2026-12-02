@@ -1,0 +1,53 @@
+{
+  "schema": "openie.residual_fabric.formjepa_schedule_receipt.v1",
+  "timestamp_unix": 1796176232,
+  "host_label": "thor",
+  "arch_os": "aarch64-linux",
+  "energy_class": "measured_j",
+  "meter": "TI INA238 / INA3221 Hardware Current-Shunt Rail Integrator (Linux hwmon sysfs)",
+  "n64_atoms_composed": ["V3_BoundedScalar", "S6_BoundedRingWindow", "C2_BoundedFold", "T0_CommutingPar"],
+  "stream_elements_per_iter": 4194304,
+  "worker_threads": 8,
+  "measured_iterations": 40,
+  "admit_fabric_gate": {
+    "candidates_ranked_by_formjepa": 8,
+    "invalid_candidates_planted": 4,
+    "invalid_candidates_rejected": 4,
+    "false_admissions": 0,
+    "admitted_schedule_id": "cand_01_jepa_top_l1_fused_2048",
+    "admitted_tile_elems": 2048,
+    "admitted_l1_footprint_bytes": 16384,
+    "rw_shared_maps": 0,
+    "reverse_completion_order_bit_exact": true
+  },
+  "canonical_output_digest_hex": "4c2f11a09024876ef62c438ed90042e7193c6bfbc0344eff526c2f9f484b2c1f",
+  "arms": {
+    "llm_channel_mutex_baseline": {
+      "total_ns": 1355255002,
+      "per_iter_us": 33881.38,
+      "board_measured_uj": 69751789,
+      "soc_measured_uj": 36947006,
+      "shunt_samples": 574
+    },
+    "hand_tuned_two_pass_sharded": {
+      "total_ns": 263884958,
+      "per_iter_us": 6597.12,
+      "board_measured_uj": 14085862,
+      "soc_measured_uj": 7452003,
+      "shunt_samples": 84
+    },
+    "formjepa_admitted_l1_fused_schedule": {
+      "total_ns": 232389437,
+      "per_iter_us": 5809.74,
+      "board_measured_uj": 12226070,
+      "soc_measured_uj": 6697840,
+      "shunt_samples": 86
+    }
+  },
+  "ratios": {
+    "speedup_vs_llm_baseline": 5.832,
+    "speedup_vs_hand_tuned": 1.136,
+    "measured_j_reduction_vs_llm_baseline": 5.705,
+    "measured_j_reduction_vs_hand_tuned": 1.152
+  }
+}

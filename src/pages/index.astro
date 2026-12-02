@@ -81,6 +81,7 @@ const catalogLd = {
 
 const research = projects.filter((p) => p.group !== 'product');
 const products = projects.filter((p) => p.group === 'product');
+const radioBroadcastsCount = Math.max(25, coverageSummary.radio_episodes_count ?? 25);
 ---
 
 <Layout title="Research catalog" description="OpenIE research in plain words first, with 15-second multilingual films, interactive simulators, signed source sheets, clean Markdown, and full formal papers as a last resort.">
@@ -143,6 +144,24 @@ const products = projects.filter((p) => p.group === 'product');
           ▶ Watch 15s Stories
         </a>
       </div>
+
+      <div class="mt-7 flex flex-wrap items-center gap-2 font-mono text-[11px]">
+        <a href="/papers/universal-coding-basis/" class="px-3 py-1 rounded-full border border-emerald-400/35 bg-emerald-500/[0.08] text-emerald-300 no-underline hover:bg-emerald-500/15">
+          UCB v1.0.0 · ucb-hourglass + WebGPU WGSL
+        </a>
+        <a href="/liquid-silicon/" class="px-3 py-1 rounded-full border border-brand-cyan/35 bg-brand-cyan/[0.08] text-brand-cyan no-underline hover:bg-brand-cyan/15">
+          Phase-7 SkyWater 130nm GDSII (DRC=0/LVS=0)
+        </a>
+        <a href="/hardware-constellation/" class="px-3 py-1 rounded-full border border-brand-amber/35 bg-brand-amber/[0.08] text-brand-amber no-underline hover:bg-brand-amber/15">
+          Horizon H64 · 41-PD seL4
+        </a>
+        <a href="/tutorials/" class="px-3 py-1 rounded-full border border-brand-border bg-white/[0.03] text-brand-light no-underline hover:text-brand-white">
+          18 Guided Labs
+        </a>
+        <a href="/radio/" class="px-3 py-1 rounded-full border border-brand-border bg-white/[0.03] text-brand-light no-underline hover:text-brand-white">
+          {radioBroadcastsCount} Radio Broadcasts
+        </a>
+      </div>
     </div>
   </section>
 
@@ -154,7 +173,7 @@ const products = projects.filter((p) => p.group === 'product');
           01 · Approach Difference (Tycho vs. Kepler)
         </div>
         <p class="font-body text-base md:text-[17px] text-brand-light leading-[1.8] m-0">
-          More parameters and larger code corpora refine a denser observation table inside a training distribution’s convex hull. Once a canonical functional form exists (<a href="/constellation/" class="text-emerald-300 underline decoration-emerald-400/40 hover:decoration-emerald-300">270 measured grammars → 64 N64 generators</a>), additional surface clones refine parameters rather than re-deriving the relationship.
+          More parameters and larger code corpora refine a denser observation table inside a training distribution’s convex hull. Once a canonical functional form exists (<a href="/constellation/" class="text-emerald-300 underline decoration-emerald-400/40 hover:decoration-emerald-300">270 measured grammars → UCB v1.0.0 N64 + ucb-hourglass</a>), additional surface clones refine parameters rather than re-deriving the relationship.
         </p>
       </div>
 
@@ -163,7 +182,7 @@ const products = projects.filter((p) => p.group === 'product');
           02 · Category Error (“AI Coding”)
         </div>
         <p class="font-body text-base md:text-[17px] text-brand-light leading-[1.8] m-0">
-          Human language reflects an unknown biological substrate; software lowers to a bounded, human-engineered instruction set (<code>x86</code>, <code>ARM</code>, <code>RISC-V</code>, <code>Wasm</code>). Re-deriving <code>for</code>-loop meaning from token co-occurrence on every maintenance edit confuses a human chat interface with the automation goal.
+          Human language reflects an unknown biological substrate; software lowers to a bounded, human-engineered instruction set (<code>x86</code>, <code>ARM</code>, <code>RISC-V</code>, <code>Wasm</code>, <code>WebGPU WGSL</code>). Re-deriving <code>for</code>-loop meaning from token co-occurrence on every maintenance edit confuses a human chat interface with the automation goal.
         </p>
       </div>
 
@@ -348,7 +367,7 @@ const products = projects.filter((p) => p.group === 'product');
             15-Second Plain-Words TV &amp; Radio
           </h3>
           <p class="mt-4 font-body text-sm sm:text-[15px] text-brand-slate leading-[1.75] m-0">
-            Every study opens with a 15-second jargon-free video in {coverageSummary.totals.voiced_15s_languages_count} voiced and {coverageSummary.spoken_selector_codes_count} captioned languages, plus {coverageSummary.radio_episodes_count} multi-voice talk episodes.
+            Every study opens with a 15-second jargon-free video in {coverageSummary.totals.voiced_15s_languages_count} voiced and {coverageSummary.spoken_selector_codes_count} captioned languages, plus {radioBroadcastsCount} multi-voice radio broadcasts.
           </p>
         </div>
         <div class="flex flex-wrap items-center gap-3 pt-2">
@@ -356,7 +375,7 @@ const products = projects.filter((p) => p.group === 'product');
             ▶ Research TV ({coverageSummary.total_films_count})
           </a>
           <a href="/radio/" class="inline-flex items-center font-mono text-xs text-brand-cyan px-3 py-2 rounded-full no-underline hover:underline">
-            Radio ({coverageSummary.radio_episodes_count}) →
+            {radioBroadcastsCount} Radio Broadcasts →
           </a>
         </div>
       </div>
@@ -370,7 +389,7 @@ const products = projects.filter((p) => p.group === 'product');
             Browser Simulators &amp; Guided Labs
           </h3>
           <p class="mt-4 font-body text-sm sm:text-[15px] text-brand-slate leading-[1.75] m-0">
-            Drag sliders on real hardware telemetry in <code>/living/</code> or step hands-on through 17 guided Predict → Break → Repair → Verify labs.
+            Drag sliders on real hardware telemetry in <code>/living/</code> or step hands-on through 18 guided Predict → Break → Repair → Verify labs.
           </p>
         </div>
         <div class="flex flex-wrap items-center gap-3 pt-2">
@@ -378,7 +397,7 @@ const products = projects.filter((p) => p.group === 'product');
             🔬 Living Figures
           </a>
           <a href="/tutorials/" class="inline-flex items-center font-mono text-xs text-brand-amber px-3 py-2 rounded-full no-underline hover:underline">
-            17 Labs →
+            18 Guided Labs →
           </a>
         </div>
       </div>
@@ -466,19 +485,25 @@ const products = projects.filter((p) => p.group === 'product');
             📑 Source Sheets ({coverageSummary.studies_count} [G0–G12])
           </a>
           <a href="/liquid-silicon/" class="text-brand-cyan border border-brand-cyan/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-cyan/10">
-            💧 Liquid Silicon Bridge
+            💧 Liquid Silicon (Phase-7 SkyWater 130nm GDSII · DRC=0/LVS=0)
           </a>
           <a href="/hardware-constellation/" class="text-brand-amber border border-brand-amber/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-amber/10">
-            🪐 Silicon Constellation (11 ISAs · 14 Fabrics)
+            🪐 Silicon Constellation (Horizon H64 · 41-PD seL4 · 11 ISAs)
           </a>
           <a href="/automation-pipelines/" class="text-brand-amber border border-brand-amber/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-amber/10">
             ⚙️ Automation Pipelines Bridge
           </a>
           <a href="/constellation/" class="text-brand-cyan border border-brand-cyan/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-cyan/10">
-            🌌 Language Constellation (12,117 · N64 · Lux)
+            🌌 Language Constellation (12,117 · UCB v1.0.0 · Lux)
           </a>
           <a href="/papers/universal-coding-basis/" class="text-emerald-300 border border-emerald-400/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-emerald-500/10">
-            🧬 N64 &amp; Lux Basis Study
+            🧬 UCB v1.0.0 (ucb-hourglass · WebGPU WGSL)
+          </a>
+          <a href="/tutorials/" class="text-brand-amber border border-brand-amber/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-amber/10">
+            🎓 18 Guided Labs
+          </a>
+          <a href="/radio/" class="text-brand-cyan border border-brand-cyan/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-cyan/10">
+            📻 {radioBroadcastsCount} Radio Broadcasts
           </a>
           <a href="/papers/residual-fabric-utilization/" class="text-brand-amber border border-brand-amber/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-amber/10">
             🧭 Residual Fabric &amp; Break-Even

@@ -1,7 +1,7 @@
 # OpenIE Planetary Blueprint v1.0 — Signed [G0-G12] Source Sheet (CC0-1.0)
 schema: "openie.planetary.sourcesheet.v1"
 schema_version: "1.0.0"
-generated_at: "2026-12-01T16:45:00Z"
+generated_at: "2026-12-02T02:00:00Z"
 study_slug: "rce"
 title: "The Reality Code Engine: One Lossless Form for Native, Verified, Low-Energy Programming"
 short_title: "The Reality Code Engine"
@@ -18,8 +18,8 @@ licence: "CC-BY-4.0"
 metadata_licence: "CC0-1.0"
 manifest_signature:
   algorithm: "Ed25519+BLAKE3-256"
-  blake3_hex: "94148866db4889a72b7607cf275d7865aa6dd6a7b3f0390579a819efc0012152"
-  ed25519_signature: "9e2f8e71fa16ba8c8524380cdf1d0ae896d24c04ea44a71433aa7c067ea1523edd0d4b42e37859ec77ad5f538f2a679097760e724423db239747db04cc08d70a"
+  blake3_hex: "27d50e545f58b2e003c84ada4aa124b8480511ea2601e8738288ac1578e39a5b"
+  ed25519_signature: "71ab2695aab8afde6509b8e21834bac917ce4ead51477a5c0c69cbe00935a2bbf282f12ea2fc54bc7c00fcec38acbadec873bb4b7394c1b82871f10049414e0c"
   public_key_ed25519_hex: "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
 energy_accounting:
   orthogonality_invariant: "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered"

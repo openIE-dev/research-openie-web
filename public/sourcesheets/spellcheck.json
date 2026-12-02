@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary.sourcesheet.v1",
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-01T16:45:00Z",
+  "generated_at": "2026-12-02T02:00:00Z",
   "study_slug": "spellcheck",
   "title": "Spell Check is Global: The Future of Computer Intelligence in the Hands of the Many (7B+), Not the Few",
   "short_title": "Spell Check is Global",
@@ -2634,8 +2634,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "1b9a1746e51b38ab68fbea1a9493afb69f80f6c8224acc68370bee9647041e05",
-    "ed25519_signature": "7a3df4fc49510e553f57de0c83299750cf7fadb13f5d3e4f7e5159dfcccbc0daa8e516420eca3a050b60e4f236164d55abdd9bf4498328caf73a38019ab51500",
+    "blake3_hex": "6c06c2f169fe3807da78ee3d649a71c5096011226c2096341d099ddf891c1222",
+    "ed25519_signature": "9afd8ce392eafde4991f57b13ae7d700c0ed8c875b1804dc81c1a08704f20e11fedcf2cddaf622ec112f7983ded8329daeefea5732fda844e003153fa6ae6206",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

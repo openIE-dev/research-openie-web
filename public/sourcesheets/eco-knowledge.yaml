@@ -1,7 +1,7 @@
 # OpenIE Planetary Blueprint v1.0 — Signed [G0-G12] Source Sheet (CC0-1.0)
 schema: "openie.planetary.sourcesheet.v1"
 schema_version: "1.0.0"
-generated_at: "2026-12-01T16:45:00Z"
+generated_at: "2026-12-02T02:00:00Z"
 study_slug: "eco-knowledge"
 title: "Time-Indexed Claims and Six-Kernel Proof Verification"
 short_title: "Time-Indexed Claims & Six-Kernel Proofs"
@@ -18,8 +18,8 @@ licence: "CC-BY-4.0"
 metadata_licence: "CC0-1.0"
 manifest_signature:
   algorithm: "Ed25519+BLAKE3-256"
-  blake3_hex: "dc872c3f6c4bf7a37bebce3d81c8086fb1cadbb12f153090d30aa34906ba5a5c"
-  ed25519_signature: "1688116a8f77e0fb1daa05c3aa5a99de2693fcb83684eb2aebdffa0753c4ae6cb27d01e70647844df26eda3701de267ab40b104146baaea59a0ff8e886c16006"
+  blake3_hex: "6f7b50f0a67006aecf8f3fb2da7e0240c1e8e26ad61998b86654c6165f2f02e8"
+  ed25519_signature: "75a984aa336bd4fbce5a03236f51b9d408edc2dfee8b691f2a5ba6926cc783c6b0e6f474f9e3c8a570acc6bd58b1d0195fffd6ad0d35743c24f7f6c6720a4000"
   public_key_ed25519_hex: "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
 energy_accounting:
   orthogonality_invariant: "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered"

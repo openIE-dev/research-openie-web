@@ -416,7 +416,7 @@
     {
       "id": "universal-coding-basis",
       "title": "The 64-Element Minimum Basis Nucleus (N64) and Neutral Deterministic Design Control Plane (Lux): Irreducible Software Generators, Spec-Isolated Mutant Crucibles, and Sub-Millisecond UI Verification",
-      "short_title": "Universal Coding Basis (N64 & Lux)",
+      "short_title": "Universal Coding Basis v1.0.0 (ucb-hourglass & Lux)",
       "category": "Reality Code Engine",
       "paper_url": "/papers/universal-coding-basis/",
       "pdf_url": "/pdfs/universal-coding-basis.pdf",
@@ -430,14 +430,14 @@
         "Lossless coalgebraic compilation hits two hundred forty of two hundred forty bit-exact runs, kills all five hundred twelve isolated code mutants, and repairs twelve workspace bugs using zero model tokens.",
         "The neutral Lux design gate checks generated user interfaces against open design tokens and accessibility rules in roughly three hundred nine microseconds per screen, catching all fifty defective screens automatically."
       ],
-      "headline_metric": "64-Bit N64 Basis (240/240 Omni · 512/512 Mutants) · ~309 µs/Screen Lux Gate",
+      "headline_metric": "UCB v1.0.0 (@ ca77ed8 · 4/4 GAPs Closed + WebGPU WGSL · 400/400 Spec v1) · ~309 µs Lux Gate",
       "epistemic_tags": [
         "T",
         "E",
         "M"
       ],
       "energy_tier": "Board Shunt & Sub-ms CPU Gate",
-      "energy_disclosure": "Signed Provenance · Self-Checked (ucb-form v0.9.0 & lux-gate). Jetson Thor INA3221 9.17 nJ G0 lookup vs 0.357 J cold RepoFormJepa (measured_j) stays strictly separate from ~309 µs/screen CPU checks.",
+      "energy_disclosure": "Signed Provenance · Self-Checked (ucb-hourglass v1.0.0 @ ca77ed8 & lux-gate). Closes EXTRACT (6/6 zero-axiom Lean), GPUREAL (4,352-bit Kulisch + 5th native WebGPU WGSL target), FFI (11-ISA + FfiSliceCap), and PARTITION (48-cut Cinder 0-torn-commit) with 400/400 cleanroom/spec v1 parity; Jetson Thor INA3221 9.17 nJ G0 lookup (measured_j) stays strictly separate from ~309 µs/screen CPU checks.",
       "cutaway_3d": "16_n64_lux_basis_lattice",
       "poster_url": "/media/tv/posters/universal-coding-basis-poster.jpg",
       "tiers": {
@@ -794,7 +794,7 @@
     {
       "id": "residual-fabric-utilization",
       "title": "After the Language-to-Machine Mapping Closes: Residual Fabric Utilization, Gear-Leakage Accounting, and Workload Break-Even Falsifiers",
-      "short_title": "Residual Fabric Utilization & Break-Even",
+      "short_title": "Residual Fabric Utilization & 12.226 J FormJEPA Schedules",
       "category": "Foundations & Thermodynamics",
       "paper_url": "/papers/residual-fabric-utilization/",
       "pdf_url": "/pdfs/residual-fabric-utilization.pdf",
@@ -808,14 +808,14 @@
         "Once surface language-to-machine semantics close, five non-linguistic fabric problems remain genuinely open: parallel scheduling, shared-memory hazard freedom, cache-hierarchy dataflow, nanosecond clock synchronization, and novel algorithm topologies.",
         "The six-gear cascade keeps G0 through G2 leak-free, restricts G3 FormJEPA strictly to zero-authority search steering with zero of ninety-six false admissions, and tests real-workload break-even M-star."
       ],
-      "headline_metric": "Kepler vs Tycho · R1–R5 Fabric Axes · 0/96 G3 Escape · 60–80% G0/G1 Falsifier",
+      "headline_metric": "FormJEPA 16 KiB L1D Schedule: 12.226 J Thor INA238 (5.705× vs LLM · 1.152× vs Hand-Tuned)",
       "epistemic_tags": [
         "T",
         "E",
         "M"
       ],
       "energy_tier": "Board Shunt & Break-Even Ledger",
-      "energy_disclosure": "Signed Provenance · Self-Checked (RFU-F1..RFU-F5). Separates Thor INA3221 9.17 nJ G0 lookup vs 0.357 J cold pass (measured_j), QCM6490 31.74x KV decode (reported_j), and M* break-even math.",
+      "energy_disclosure": "Signed Provenance · Self-Checked (RFU-F1..RFU-F5 & Priority-9 Live Schedule Receipt). Across 40 × 4.19M elements on 8 threads, Admit_fabric(σ) rejects 4/4 invalid race candidates (0 false admissions) and crystallizes a 16 KiB L1D-fused CommutingPar schedule at 12.226 J Thor TI INA238 measured_j (vs 69.752 J LLM mutex & 14.086 J hand-tuned 2-pass sharded), kept strictly separate from Apple M3 Ultra bit-exact 4c2f11a0… parity (unmetered).",
       "cutaway_3d": "17_kepler_ellipse_fabric_gears",
       "poster_url": "/media/tv/posters/residual-fabric-utilization-poster.jpg",
       "tiers": {
@@ -1167,7 +1167,7 @@
     {
       "id": "liquid-silicon",
       "title": "From Virtual Silicon to Liquid Silicon: Confluent Morphisms, Live Mill-Core Solidification, and Future-Present Causal Speculation",
-      "short_title": "Liquid Silicon: 7 Substrates, CMOS & KV Teleport",
+      "short_title": "Liquid Silicon Phase 7: SKY130A GDSII, 2^32 SMT & Titans",
       "category": "Hardware, Silicon & OS",
       "paper_url": "/papers/liquid-silicon/",
       "pdf_url": "/pdfs/liquid-silicon.pdf",
@@ -1181,14 +1181,14 @@
         "Repeated workload patterns solidify live into compact lookup mill cores that run 53.0 times faster on Apple M3 Ultra and cut Jetson Thor circuit-board shunt energy 42.1 times.",
         "Pre-staging four likely next branches commits matching arrivals in 3.45 to 4.61 microseconds while bare-metal hypervisor domains revoke unused memory to all zeros."
       ],
-      "headline_metric": "46.29× 4-Vendor GPU · 81,431 CMOS Cells · 31.74× KV Decode Cut · 42.1× Thor Shunt",
+      "headline_metric": "4.95 MB SKY130A GDSII (0 DRC/LVS) · Artix-7 177.71 MHz · 2^32 SMT · Titans 2.62× Thor J Cut",
       "epistemic_tags": [
         "T",
         "E",
         "M"
       ],
       "energy_tier": "Board Shunt & 4-Vendor GPU",
-      "energy_disclosure": "Signed Provenance · Self-Checked (Phase 6 · 7 substrates, 18 signed receipts, 10 Lean theorems). Separates Thor TI INA238 DC shunt (measured_j), M3 Ultra AMU / Zen 5 RAPL / QCM6490 22.4 mJ PMIC KV decode (reported_j), Yosys 81,431 CMOS cells, and Cinder est_j.",
+      "energy_disclosure": "Signed Provenance · Self-Checked (Phase 7 · 13 Lean 4.36.0 theorems). Separates Jetson Thor TI INA238 DC shunt (42.1× Mill-Core & 2.62× Titans 100%-accept speculative decode @ 2.76× speed, measured_j), SkyWater 130nm 4.95 MB GDSII photomask (260 × 260 µm, 80/80 LibreLane 3.0.17, 100 MHz 9-corner PVT, 226.75 pJ/vec est_j, 0 DRC/LVS/Antenna), Artix-7 177.71 MHz & iCE40 133.51 MHz 0-DSP FPGAs, and 2^32 Bitwuzla+Z3 SMT UNSAT (unmetered).",
       "cutaway_3d": "10_liquid_silicon_4vendor_butterfly",
       "poster_url": "/media/tv/posters/liquid-silicon-poster.jpg",
       "tiers": {
@@ -2291,7 +2291,7 @@
     {
       "id": "sel4-heterogeneous-hil-consensus",
       "title": "Zero-Write Hardware-in-the-Loop Consensus Under seL4: Six-Engine QCM6490 Lockstep, Encrypted Dual-Ethos-U55 XIP, and Layer-2 Precision Time",
-      "short_title": "39-PD seL4 Edge HIL, QnnContext & 40 ns PTP",
+      "short_title": "Horizon H64: 41-PD seL4, Adreno Wave-128 & 0 ns PPS0",
       "category": "Hardware, Silicon & OS",
       "paper_url": "/papers/sel4-heterogeneous-hil-consensus/",
       "pdf_url": "/pdfs/sel4-heterogeneous-hil-consensus.pdf",
@@ -2305,14 +2305,14 @@
         "On Qualcomm QCM6490, six distinct on-chip engines—ARM cores, Hexagon vector DSP, QNN neural containers, and Adreno GPU dot-product shaders—agree with zero-bit drift inside single-packet post-quantum-ready Ascon tunnels.",
         "On Alif Ensemble E7 silicon, three-epoch AES-128 flash key rotation feeds two Ethos-U55 neural cores simultaneously in 432 cycles with hardware IEEE 1588 nanosecond timestamps and 144 Lean 4.36 theorems."
       ],
-      "headline_metric": "39-PD 3.70 MiB seL4 · QnnContext 2.69× · 40 ns Bidirectional PTP · 148 Theorems",
+      "headline_metric": "41-PD 3.75 MiB seL4 (720/720 Rounds) · QnnContext 2.07× · 0 ns DWMAC4 PPS0 · 111/155 Proofs",
       "epistemic_tags": [
         "T",
         "E",
         "M"
       ],
       "energy_tier": "Board PMIC & seL4 Cinder Ledger",
-      "energy_disclosure": "Signed Provenance · Self-Checked (Horizon H63 @ 10060fb). Separates QCM6490 USB-C PMIC & QnnContext 466–506 µs (reported_j), seL4 128 µJ Cinder budget (est_j), and Alif E7 40 ns bidirectional IEEE 1588-2008 PTP servo (unmetered).",
+      "energy_disclosure": "Signed Provenance · Self-Checked (Horizon H64 @ 5eda7bf). Separates QCM6490 USB-C PMIC & multi-graph QnnContext .bin 2.07× + Adreno 643 Wave-128 scan 0x88CD (reported_j), 41-PD 3.75 MiB seL4 (26 zero-RW gates, 720/720 cold-reboot rounds, 128 µJ Cinder est_j), and Alif E7 penta-epoch AES + 9-stage Vela + 0 ns DWMAC4 PPS0 hardware target-time trigger 0x88CE + 13-way Slot P + 111/155 Lean 4.36.0 theorems (unmetered).",
       "cutaway_3d": "13_sel4_37pd_qcm6490_alif_hil",
       "poster_url": "/media/tv/posters/sel4-heterogeneous-hil-consensus-poster.jpg",
       "tiers": {

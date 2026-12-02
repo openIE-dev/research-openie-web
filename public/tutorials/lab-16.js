@@ -1,4 +1,4 @@
-/* OpenIE Interactive Tutorials Hub — Lab 16: Post-POSIX SLS, 4,352-Bit Kulisch & 39-PD seL4 H63 PTP Quorum */
+/* OpenIE Interactive Tutorials Hub — Lab 16: Post-POSIX SLS, 4,352-Bit Kulisch & 41-PD seL4 Horizon H64 + 0 ns PPS0 Quorum */
 (function () {
   const REG = window.OE_TUTORIALS;
   if (!REG) return;
@@ -55,9 +55,9 @@
     const isKulisch = p.accumMode === 'kulisch_4352';
     const sumOut = isKulisch ? vec.kulischSum : vec.f64Sum;
     const sumBroken = !isKulisch && vec.f64Bad;
-    const ptpOffsetNs = p.ptpServo ? 40 : -24960;
-    const slotSubdist = p.ptpServo ? 'q24_raw_dist_o = 0 (Slot O)' : 'q12_subdist_n = 512 (H62)';
-    const loaderImg = p.ptpServo ? '3.70 MiB (1,210 CapDL · 4.25×)' : '15.72 MiB (4,225 CapDL)';
+    const ptpOffsetNs = p.ptpServo ? 0 : -24960;
+    const slotSubdist = p.ptpServo ? 'PPS0 0 ns · q24_raw_dist_o = 0' : 'q12_subdist_n = 512 (H62)';
+    const loaderImg = p.ptpServo ? '41-PD H64 · 3.70 MiB (0 ns PPS0)' : '15.72 MiB (Unservoed)';
     return { io, vec, isKulisch, sumOut, sumBroken, ptpOffsetNs, slotSubdist, loaderImg };
   }
 
@@ -103,7 +103,7 @@
         {
           key: 'ptpServo',
           type: 'toggle',
-          label: 'Horizon H63 39-PD + Bidir PTP'
+          label: 'Horizon H64 41-PD + 0 ns PPS0'
         }
       ],
 
@@ -126,12 +126,12 @@
         ui.clearBg(ctx, W, H, pal);
         const st = computeState(p);
 
-        ui.badge(ctx, 10, 9, 'Post-POSIX · Ring R8 · Horizon H63', pal.cyan, pal);
+        ui.badge(ctx, 10, 9, 'Post-POSIX · Ring R8 · Horizon H64 (41-PD)', pal.cyan, pal);
         const allOk = st.io.ok && st.isKulisch && p.ptpServo;
         const headCol = allOk ? pal.emerald : (st.sumBroken || !p.ptpServo ? pal.rose : pal.amber);
         const headTxt = allOk
-          ? 'SEALED · 2.92ns SLS · Exact Kulisch · 40ns H63 PTP'
-          : `UNSEALED · ${st.sumBroken ? 'f64 Rounded to 0.0' : 'Check PTP/SLS'}`;
+          ? 'SEALED · 2.92ns SLS · Exact Kulisch · 0ns PPS0 H64'
+          : `UNSEALED · ${st.sumBroken ? 'f64 Rounded to 0.0' : 'Check PPS0/SLS'}`;
         ctx.save();
         ctx.font = '600 9.6px "JetBrains Mono", monospace';
         const hw = ctx.measureText(headTxt).width + 14;
@@ -221,10 +221,10 @@
 
         ctx.fillStyle = c3;
         ctx.font = '600 9.5px "JetBrains Mono", monospace';
-        ctx.fillText('3. HORIZON H63 · 39-PD seL4 & PTP SERVO (Click)', rightX + 10, rightY + 16);
+        ctx.fillText('3. HORIZON H64 · 41-PD seL4 & 0 ns PPS0 (Click)', rightX + 10, rightY + 16);
         ctx.fillStyle = pal.muted;
         ctx.font = '8px "JetBrains Mono", monospace';
-        ctx.fillText('QnnContext .bin (466–506 µs) + Alif 8-Stage Vela + 696/696 Rounds', rightX + 10, rightY + 29);
+        ctx.fillText('41-PD Microkit + 0 ns PPS0 Trigger + Bidir PTP (40 ns) + QnnContext', rightX + 10, rightY + 29);
 
         /* PTP Clock Offset Convergence Curve */
         const plotX = rightX + 12;
@@ -265,7 +265,7 @@
         ctx.fillStyle = p.ptpServo ? pal.emerald : pal.rose;
         ctx.fillText(
           p.ptpServo
-            ? 'PTP Offset: −24,960 ns -> +40 ns (624× convergence · 23 CTXT)'
+            ? 'Horizon H64: 0 ns PPS0 trigger · Bidir PTP +40 ns (624×)'
             : 'One-Way TX Only: −24,960 ns unservoed clock offset!',
           rightX + 12,
           infoY
@@ -274,7 +274,7 @@
         ctx.fillText(`Sub-Lattice: ${st.slotSubdist}`, rightX + 12, infoY + 15);
         if (infoY + 30 < rightY + rightH - 4) {
           ctx.fillStyle = pal.cyan;
-          ctx.fillText(`seL4 Image: ${st.loaderImg} · I1=128µJ · ${H63_SRV_DIG.slice(0, 12)}…`, rightX + 12, infoY + 30);
+          ctx.fillText(`seL4: ${st.loaderImg} · I1=128µJ · ${H63_SRV_DIG.slice(0, 12)}…`, rightX + 12, infoY + 30);
         }
       },
 
@@ -292,13 +292,13 @@
             tone: st.isKulisch ? 'emerald' : (st.sumBroken ? 'rose' : 'amber')
           },
           {
-            label: 'IEEE 1588-2008 PTP Offset',
-            value: p.ptpServo ? '40 ns (624× servoed)' : '−24,960 ns (unservoed)',
+            label: 'PPS0 Trigger & PTP Servo',
+            value: p.ptpServo ? '0 ns PPS0 · 40 ns PTP (624×)' : '−24,960 ns (unservoed)',
             tone: p.ptpServo ? 'emerald' : 'rose'
           },
           {
-            label: '39-PD seL4 & Slot O',
-            value: p.ptpServo ? '3.70 MiB · q24_dist_o = 0' : '15.72 MiB · subdist = 512',
+            label: 'Horizon H64 41-PD seL4',
+            value: p.ptpServo ? '41-PD · 3.70 MiB · dist_o = 0' : '15.72 MiB · subdist = 512',
             tone: p.ptpServo ? 'emerald' : 'amber'
           }
         ];

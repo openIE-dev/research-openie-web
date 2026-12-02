@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary.sourcesheet.v1",
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-01T16:45:00Z",
+  "generated_at": "2026-12-02T02:00:00Z",
   "study_slug": "eco-stack",
   "title": "Three Sciences, One Energy-Bounded Computing Map",
   "short_title": "Three Sciences, One Computing Map",
@@ -2653,8 +2653,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "103d5b23439e6175801f1a25a6e51f64dc24e3522bc9430337ddfc85cb96f0e8",
-    "ed25519_signature": "e0aea8e404aafa56381985d593fa21a61ff51e34a85f8045a87d843020565d7f493a05d4cae926a46614303da6b65b5bd526e5154ef08ee0cf81cd7246ce5e04",
+    "blake3_hex": "59c37964df8e200f50d46b4e87f2dc05e47a86633240fb2fba3c8f53889e5701",
+    "ed25519_signature": "676a641bb3fb903d1bdf10143f14d01e4f42a5ff2641e2d76e0e51a7e26fe05eed21ffd7d808be7da19142d79af824d5746d42dd07ec74cd874c64270f468000",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

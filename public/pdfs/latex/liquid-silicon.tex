@@ -185,7 +185,7 @@
 \noindent\fcolorbox{openieAmberBorder}{openieAmberBg}{%
   \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
     \small\color{openieDark}%
-    \textbf{Measurement.} Research paper, open topic, not a journal final. Reports deterministic execution across seven bit-exact substrates at \texttt{openIE-dev/hardware-invariance} (Phase~6, \texttt{18} \texttt{Ed25519}-signed receipt bundles, \texttt{10} choice-free \texttt{Lean 4.36.0} theorems): \texttt{Apple M3 Ultra} (\texttt{Metal} + \texttt{XNU AMU} \texttt{reported\_j}), \texttt{AMD Zen 5} (\texttt{Radeon 8060S RADV Vulkan} + Linux \texttt{RAPL} \texttt{reported\_j}), \texttt{NVIDIA Jetson AGX Thor} (\texttt{Blackwell Vulkan} + \texttt{TI INA238} \texttt{measured\_j}), \texttt{Qualcomm QCM6490} (\texttt{Adreno 643 Turnip Vulkan} + \texttt{qcom\_pmic} \texttt{measured\_j}), bare-metal \texttt{seL4 Microkit 2.1.0} (\texttt{aarch64-unknown-none} + \texttt{Cortex-M55} firmware), \texttt{wasm32-wasip1}, and a synthesized \texttt{15,833 B} \texttt{Verilog-2005} \texttt{liquid\_silicon\_pe} (\texttt{512/512} \texttt{Icarus Verilog} lanes bit-exact, \texttt{81,431} \texttt{Yosys} \texttt{CMOS} cells), including disaggregated \texttt{Qwen3-8B} \texttt{KV} teleportation (\texttt{31.74$\times$} lower \texttt{QCM6490} Decode joules) and online \texttt{Titans} integer \texttt{LoRA} plasticity. Telemetry classes (\texttt{measured\_j}, \texttt{reported\_j}, \texttt{est\_j}, \texttt{unmetered}) are never summed across boundaries. No fabricated citations.
+    \textbf{Measurement.} Research paper, open topic, not a journal final. Reports deterministic execution across nine bit-exact physical, formal, and foundry targets at \texttt{openIE-dev/hardware-invariance} (Phase~7, \texttt{22} \texttt{Ed25519}-signed receipt bundles, \texttt{13} choice-free \texttt{Lean 4.36.0} theorems): \texttt{Apple M3 Ultra} (\texttt{Metal} + \texttt{XNU AMU} \texttt{reported\_j}), \texttt{AMD Zen 5} (\texttt{Radeon 8060S RADV Vulkan} + Linux \texttt{RAPL} \texttt{reported\_j}), \texttt{NVIDIA Jetson AGX Thor} (\texttt{Blackwell Vulkan} + \texttt{TI INA238} \texttt{measured\_j}), \texttt{Qualcomm QCM6490} (\texttt{Adreno 643 Turnip Vulkan} + \texttt{qcom\_pmic} \texttt{measured\_j}), bare-metal \texttt{seL4 Microkit 2.1.0} (\texttt{aarch64-unknown-none} + \texttt{Cortex-M55} firmware), cross-endian \texttt{wasm32-wasip1}/\texttt{s390x}/\texttt{powerpc64}, synthesized \texttt{Verilog-2005} \texttt{CMOS} gates, dual-vendor \texttt{Artix-7} (\texttt{177.71 MHz}) \& \texttt{iCE40HX8K} (\texttt{133.51 MHz}) \texttt{0-DSP} \texttt{FPGA} bitstreams proved exhaustively across all $2^{32}$ inputs (\texttt{Bitwuzla 0.11.0} + \texttt{Z3}/\texttt{Boolector} at \texttt{5.582 J} \texttt{measured\_j}), and an \texttt{80}-step \texttt{SkyWater 130 nm} wafer \texttt{GDSII} photomask (\texttt{4.95 MB}, \texttt{67,600 $\mu$m$^2$}, \texttt{100 MHz} 9-corner \texttt{PVT}, \texttt{22.675 mW}, \texttt{DRC = 0}, \texttt{LVS = 0}), plus adaptive \texttt{Titans} speculative multi-token collapse (\texttt{2.76$\times$} faster \& \texttt{2.62$\times$} lower \texttt{measured\_j} on \texttt{Thor}; \texttt{2.55$\times$} faster on \texttt{M3 Ultra} \texttt{Qwen3-8B}). Telemetry classes (\texttt{measured\_j}, \texttt{reported\_j}, \texttt{est\_j}, \texttt{unmetered}) are never summed across boundaries. No fabricated citations.
   }%
 }
 
@@ -194,7 +194,7 @@
 \noindent{\color{openieAmber}\vrule width 3pt}\hspace{8pt}%
 \parbox{\dimexpr\linewidth-11pt\relax}{%
   \small\itshape\color{openieSlate}%
-  Tracing the architectural transition from fixed-chip byte-stream operating substrates and coordinator-routed virtual accelerators to confluent cross-vendor computational morphisms—combining zero-copy single-level stores, on-chip workgroup butterfly megakernels, runtime mill-core solidification, online integer low-rank fast-weight plasticity, disaggregated key-value cache teleportation, and gate-level register-transfer-level synthesis across seven bit-exact substrates.
+  Tracing the architectural transition from fixed-chip byte-stream operating substrates and coordinator-routed virtual accelerators to confluent cross-vendor computational morphisms—combining zero-copy single-level stores, on-chip workgroup butterfly megakernels, runtime mill-core solidification, online integer low-rank fast-weight plasticity, adaptive speculative multi-token collapse, disaggregated key-value cache teleportation, dual-vendor field-programmable gate array bitstreams, exhaustive $2^{32}$ formal equivalence, and physical SkyWater 130 nm wafer GDSII sign-off across nine bit-exact targets.
 }
 \vspace{6pt}
 
@@ -207,13 +207,101 @@
 \hrule
 \vspace{8pt}
 
-\emph{1 December 2026. Interactive bridge: \href{https://research.openie.dev/liquid-silicon/}{/liquid-silicon/}. Data and code: \href{https://research.openie.dev/data/}{research.openie.dev/data/} · \href{https://research.openie.dev/hardware-constellation/}{Hardware Constellation}.}
+\emph{1 December 2026. Interactive bridge:
+\href{https://research.openie.dev/liquid-silicon/}{/liquid-silicon/}.
+Data and code:
+\href{https://research.openie.dev/data/}{research.openie.dev/data/} ·
+\href{https://research.openie.dev/hardware-constellation/}{Hardware
+Constellation}.}
 
 \subsection{Abstract}\label{abstract}
 
-Software infrastructure for accelerated computing has historically oscillated between two brittle regimes: a \emph{Past-Past} regime (\texttt{1970–2015}) that treats hardware as a fixed instruction-fetching chip and persistent state as serialized byte streams, and a \emph{Past-Present} regime (\texttt{2020–2026}) that wraps legacy operating-system sockets and network pipes inside coordinator-scheduled virtual accelerators. Auditing early Phase 1 virtual-silicon emulation (\texttt{vSilicon}) exposes why chip imitation over standard networking fails on dense linear algebra: while sparse state-vector and event-driven strategies won \texttt{2\ /\ 9} evaluated workloads (\texttt{vQPU} by \texttt{79,365×} on structured low-entanglement circuits and \texttt{vSNN} by \texttt{1.1×}), dense matrix strategies trailed monolithic application-specific integrated circuits (\texttt{ASICs}) by \texttt{3.4×} to \texttt{40×} because routing fine-grained systolic dependencies across \texttt{20\ µs} Transmission Control Protocol (\texttt{TCP}) hops and kernel deserialization queues violates communication-avoiding latency lower bounds.
+Software infrastructure for accelerated computing has historically
+oscillated between two brittle regimes: a \emph{Past-Past} regime
+(\texttt{1970–2015}) that treats hardware as a fixed
+instruction-fetching chip and persistent state as serialized byte
+streams, and a \emph{Past-Present} regime (\texttt{2020–2026}) that
+wraps legacy operating-system sockets and network pipes inside
+coordinator-scheduled virtual accelerators. Auditing early Phase 1
+virtual-silicon emulation (\texttt{vSilicon}) exposes why chip imitation
+over standard networking fails on dense linear algebra: while sparse
+state-vector and event-driven strategies won \texttt{2\ /\ 9} evaluated
+workloads (\texttt{vQPU} by \texttt{79,365×} on structured
+low-entanglement circuits and \texttt{vSNN} by \texttt{1.1×}), dense
+matrix strategies trailed monolithic application-specific integrated
+circuits (\texttt{ASICs}) by \texttt{3.4×} to \texttt{40×} because
+routing fine-grained systolic dependencies across \texttt{20\ µs}
+Transmission Control Protocol (\texttt{TCP}) hops and kernel
+deserialization queues violates communication-avoiding latency lower
+bounds.
 
-This paper introduces \emph{Future-Present} \textbf{Liquid Silicon} (\texttt{waios-liquid}), an execution architecture in which computation ceases to imitate any static chip topology and instead flows as a confluent, bit-exact mathematical morphism (\texttt{H\_proc\ =\ 0}) that reshapes heterogeneous processors, memory hierarchies, and algebraic representations around the live workload. Across six physical levers---zero-copy single-level-store binding (\texttt{2.92–5.07\ ns}), sub-bit lookup and exact Pythagorean Givens-butterfly operator morphing (\texttt{\textgreater{}\ 227×} arithmetic reduction at dimension \texttt{4,096}), live runtime \textbf{Liquid Mill Core} solidification (\texttt{33.1×–53.0×} latency speedup and \texttt{33.3×–50.1×} energy reduction, extending to real trained \texttt{Qwen3-8B} and \texttt{Bonsai-1.7B} weights plus online \texttt{Titans} integer Low-Rank Adaptation (\texttt{LoRA}) plasticity), capability-bounded \(K = 4\) causal speculation (\texttt{3.45–4.61\ µs} effective commit), six-dimensional orthogonal resource superimposition (\texttt{4.00×} host density), and cross-physics substrate composition---we evaluate Liquid Silicon across \textbf{seven bit-exact substrates} (\texttt{18} \texttt{Ed25519}-signed receipt bundles): a simultaneous four-vendor hardware quorum uniting \texttt{Apple\ M3\ Ultra} (\texttt{Metal}), Advanced Micro Devices (\texttt{AMD}) \texttt{Zen\ 5} (\texttt{Radeon\ 8060S} Vulkan), \texttt{NVIDIA} (\texttt{Blackwell} Vulkan) \texttt{Jetson\ Thor}, and \texttt{Qualcomm\ QCM6490} (\texttt{Adreno\ 643} Vulkan), cold-booted bare-metal \texttt{seL4\ Microkit\ 2.1.0} (\texttt{Arm\ Cortex-M55} companion firmware), portable \texttt{wasm32-wasip1} capsules, and a multiplier-free \texttt{Verilog-2005} register-transfer-level (\texttt{RTL}) processing element (\texttt{liquid\_silicon\_pe}, \texttt{81,431} synthesized complementary metal-oxide-semiconductor (\texttt{CMOS}) cells, \texttt{512\ /\ 512} \texttt{Icarus\ Verilog} lanes bit-exact), alongside disaggregated cross-vendor \texttt{Qwen3-8B} prefill-to-decode key-value (\texttt{KV}) teleportation (\texttt{31.74×} lower edge Decode joules on \texttt{QCM6490}). All \textbf{\texttt{10} mathematical, plasticity, \texttt{KV}-split, \texttt{RTL}, energy-conservation, and Byzantine quorum theorems} are constructively machine-checked in choice-free \texttt{Lean\ 4.36.0} (\texttt{0} \texttt{sorry}, \texttt{0} \texttt{Classical.choice}).
+This paper introduces \emph{Future-Present} \textbf{Liquid Silicon}
+(\texttt{waios-liquid}), an execution architecture in which computation
+ceases to imitate any static chip topology and instead flows as a
+confluent, bit-exact mathematical morphism (\texttt{H\_proc\ =\ 0}) that
+reshapes heterogeneous processors, memory hierarchies, and algebraic
+representations around the live workload. Across six physical
+levers---zero-copy single-level-store binding (\texttt{2.92–5.07\ ns}),
+sub-bit lookup and exact Pythagorean Givens-butterfly operator morphing
+(\texttt{\textgreater{}\ 227×} arithmetic reduction at dimension
+\texttt{4,096}), live runtime \textbf{Liquid Mill Core} solidification
+(\texttt{33.1×–53.0×} latency speedup and \texttt{33.3×–50.1×} energy
+reduction, extending to real trained \texttt{Qwen3-8B} and
+\texttt{Bonsai-1.7B} weights plus online \texttt{Titans} integer
+Low-Rank Adaptation (\texttt{LoRA}) plasticity), capability-bounded
+\(K = 4\) causal speculation (\texttt{3.45–4.61\ µs} effective commit,
+plus adaptive speculative multi-token collapse cutting \texttt{NVIDIA}
+(\texttt{Blackwell}) \texttt{Jetson\ Thor} decode latency
+\textbf{\texttt{2.76×}} to \textbf{\texttt{740.4\ µs/tok}} and physical
+shunt \texttt{measured\_j} \textbf{\texttt{2.62×}} to
+\textbf{\texttt{2.160\ J}}, and \texttt{Apple\ M3\ Ultra}
+\texttt{Qwen3-8B} latency \textbf{\texttt{2.55×}} to
+\textbf{\texttt{305.2\ µs/tok}}), six-dimensional orthogonal resource
+superimposition (\texttt{4.00×} host density), and cross-physics
+substrate composition---we evaluate Liquid Silicon across \textbf{nine
+bit-exact physical, formal, and foundry targets} (\texttt{22}
+\texttt{Ed25519}-signed receipt bundles): a simultaneous four-vendor
+hardware quorum uniting \texttt{Apple\ M3\ Ultra} (\texttt{Metal}),
+Advanced Micro Devices (\texttt{AMD}) \texttt{Zen\ 5}
+(\texttt{Radeon\ 8060S} Vulkan), \texttt{NVIDIA} (\texttt{Blackwell}
+Vulkan) \texttt{Jetson\ Thor}, and \texttt{Qualcomm\ QCM6490}
+(\texttt{Adreno\ 643} Vulkan); cold-booted bare-metal
+\texttt{seL4\ Microkit\ 2.1.0} (\texttt{Arm\ Cortex-M55} companion
+firmware); portable \texttt{wasm32-wasip1} and cross-endian
+(\texttt{s390x}, \texttt{powerpc64}, \texttt{riscv64gc}, \texttt{armv7},
+\texttt{riscv32imac}) capsules; multiplier-free \texttt{Verilog-2005}
+register-transfer-level (\texttt{RTL}) processing elements
+(\texttt{81,431} synthesized complementary metal-oxide-semiconductor
+(\texttt{CMOS}) cells and \texttt{3,051\ B}
+\texttt{liquid\_mill\_asic\_pe}); dual-vendor physical
+field-programmable gate array (\texttt{FPGA}) bitstreams with \texttt{0}
+digital signal processor (\texttt{DSP}) multipliers
+(\texttt{AMD/Xilinx\ Artix-7} \texttt{3,825,907\ B} \texttt{.bit} at
+\textbf{\texttt{177.71\ MHz}} and \texttt{Lattice\ iCE40HX8K}
+\texttt{135,100\ B} \texttt{.bin} at \textbf{\texttt{133.51\ MHz}})
+backed by exhaustive \(2^{32}\)-vector (\texttt{4,294,967,296} inputs)
+satisfiability modulo theories (\texttt{SMT}) bounded model checking
+(\texttt{BMC} via \texttt{Bitwuzla\ 0.11.0}, \texttt{Z3}, and
+\texttt{Boolector} at \texttt{5.582\ J} \texttt{measured\_j} on
+\texttt{Jetson\ Thor}); and an \texttt{80}-step
+\textbf{\texttt{SkyWater\ 130\ nm}} (\texttt{sky130\_fd\_sc\_hd},
+\texttt{9}-corner process-voltage-temperature (\texttt{PVT})) physical
+wafer Graphic Data System II (\texttt{GDSII}) photomask
+(\texttt{4,945,244\ B} \texttt{liquid\_mill\_asic\_pe.gds},
+\textbf{\texttt{67,600.00\ µm²}} die, \textbf{\texttt{100.00\ MHz}}
+\texttt{9}-corner \texttt{PVT} closure with worst negative slack
+(\texttt{WNS}) \texttt{+0.000\ ns}, \textbf{\texttt{22.675\ mW}} =
+\texttt{226.75\ pJ/vector} \texttt{est\_j}, and \textbf{\texttt{0}
+design-rule check (\texttt{DRC}), layout-versus-schematic
+(\texttt{LVS}), or antenna violations}), alongside disaggregated
+\texttt{Qwen3-8B} prefill-to-decode key-value (\texttt{KV})
+teleportation (\texttt{31.74×} lower edge Decode joules on
+\texttt{QCM6490}). All \textbf{\texttt{13} mathematical, plasticity,
+speculative-collapse, cross-endian, \texttt{KV}-split,
+\texttt{RTL}/\texttt{ASIC}, energy-conservation, and Byzantine quorum
+theorems} are constructively machine-checked in choice-free
+\texttt{Lean\ 4.36.0} (\texttt{0} \texttt{sorry}, \texttt{0}
+\texttt{Classical.choice}).
 
 \textbf{In plain words}
 
@@ -221,11 +309,38 @@ This paper introduces \emph{Future-Present} \textbf{Liquid Silicon} (\texttt{wai
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  Trying to make a network of ordinary computers pretend to be a single hardwired matrix chip over slow operating-system network pipes loses badly (\texttt{3.4×–40×} slower), because copying and unpacking messages across operating-system boundaries takes longer than the math itself.
+  Trying to make a network of ordinary computers pretend to be a single
+  hardwired matrix chip over slow operating-system network pipes loses
+  badly (\texttt{3.4×–40×} slower), because copying and unpacking
+  messages across operating-system boundaries takes longer than the math
+  itself.
 \item
-  Instead of imitating frozen chip layouts, Liquid Silicon changes the shape of the math and eliminates the operating-system copying tax: new tasks run once on a general model, automatically compile and self-check into tiny high-speed kernels (``Liquid Mill Cores'') in milliseconds, adapt online through bounded integer \texttt{LoRA} overlays without recompiling read-only memory, and pre-compute likely next steps before the final input arrives.
+  Instead of imitating frozen chip layouts, Liquid Silicon changes the
+  shape of the math and eliminates the operating-system copying tax: new
+  tasks run once on a general model, automatically compile and
+  self-check into tiny high-speed kernels (``Liquid Mill Cores'') in
+  milliseconds, adapt online in \texttt{86.6–106.2\ µs} through bounded
+  integer \texttt{LoRA} overlays without recompiling read-only memory
+  (collapsing \texttt{62–63} cold speculative rounds to
+  \textbf{\texttt{13} rounds at \texttt{100.00\%} token acceptance}),
+  and pre-compute likely next steps before the final input arrives.
 \item
-  Tested across \textbf{seven bit-exact substrates}---four rival chipmakers (\texttt{Apple}, \texttt{AMD}, \texttt{NVIDIA}, and \texttt{Qualcomm}), a bare-metal capability microkernel (\texttt{seL4}), \texttt{WebAssembly} (\texttt{WASM}), and synthesized \texttt{Verilog-2005} \texttt{CMOS} hardware gates (\texttt{81,431} cells)---every substrate produces the exact same cryptographic output bit-for-bit (\texttt{0}-bit drift), speeds up hot workloads by \texttt{33×–53×}, teleports real \texttt{Qwen3-8B} prefill \texttt{KV} state from \texttt{Apple\ M3\ Ultra} to \texttt{AMD\ Zen\ 5} (\texttt{5,910\ tok/s}) or \texttt{Qualcomm\ QCM6490} (\texttt{31.74×} lower edge Decode joules), and seals \texttt{18} \texttt{Ed25519} hardware receipt bundles backed by \texttt{10} choice-free \texttt{Lean\ 4.36.0} proofs.
+  Tested across \textbf{nine bit-exact physical, formal, and foundry
+  targets}---four rival chipmakers (\texttt{Apple}, \texttt{AMD},
+  \texttt{NVIDIA}, and \texttt{Qualcomm}), a bare-metal capability
+  microkernel (\texttt{seL4}), cross-endian \texttt{WebAssembly}
+  (\texttt{WASM}) capsules, synthesized \texttt{Verilog-2005}
+  \texttt{CMOS} gates, dual-vendor \texttt{Artix-7}
+  (\texttt{177.71\ MHz}) and \texttt{iCE40HX8K} (\texttt{133.51\ MHz})
+  \texttt{FPGA} bitstreams proved exhaustively across all \(2^{32}\)
+  (\texttt{4.29B}) inputs, and a physical \texttt{4.95}-megabyte
+  \textbf{\texttt{SkyWater\ 130\ nm} wafer \texttt{GDSII} photomask}
+  (\texttt{260\ ×\ 260\ µm} die, \texttt{100\ MHz} \texttt{9}-corner
+  \texttt{PVT}, \texttt{DRC\ =\ 0}, \texttt{LVS\ =\ 0})---every target
+  produces the exact same cryptographic output bit-for-bit
+  (\texttt{0}-bit drift), sealing \texttt{22} \texttt{Ed25519} hardware
+  receipt bundles backed by \texttt{13} choice-free
+  \texttt{Lean\ 4.36.0} proofs.
 \end{enumerate}
 
 \subsection{Terms and evidence labels}\label{terms-and-evidence-labels}
@@ -233,30 +348,133 @@ This paper introduces \emph{Future-Present} \textbf{Liquid Silicon} (\texttt{wai
 \begin{itemize}
 \tightlist
 \item
-  ASIC, CPU, GPU, NPU, TPU, LPU, RDU, IPU, DPU, QPU, SNN, MCU, FPGA, CGRA, SoC: application-specific integrated circuit, central processing unit, graphics processing unit, neural processing unit, tensor processing unit, language processing unit, reconfigurable dataflow unit, intelligence processing unit, data processing unit, quantum processing unit, spiking neural network, microcontroller unit, field-programmable gate array, coarse-grained reconfigurable array, and system-on-chip
+  ASIC, CPU, GPU, NPU, TPU, LPU, RDU, IPU, DPU, QPU, SNN, MCU, FPGA,
+  CGRA, SoC: application-specific integrated circuit, central processing
+  unit, graphics processing unit, neural processing unit, tensor
+  processing unit, language processing unit, reconfigurable dataflow
+  unit, intelligence processing unit, data processing unit, quantum
+  processing unit, spiking neural network, microcontroller unit,
+  field-programmable gate array, coarse-grained reconfigurable array,
+  and system-on-chip
 \item
-  POSIX, VFS, TCP, UDP, HTTP, IP, WAN, LAN, RPC, IPC, ABI, API, CLI, UI, HTML, JSON: Portable Operating System Interface, virtual filesystem, Transmission Control Protocol, User Datagram Protocol, Hypertext Transfer Protocol, Internet Protocol, wide-area network, local-area network, remote procedure call, inter-process communication, application binary interface, application programming interface, command-line interface, user interface, HyperText Markup Language, and JavaScript Object Notation
+  POSIX, VFS, TCP, UDP, HTTP, IP, WAN, LAN, RPC, IPC, ABI, API, CLI, UI,
+  HTML, JSON: Portable Operating System Interface, virtual filesystem,
+  Transmission Control Protocol, User Datagram Protocol, Hypertext
+  Transfer Protocol, Internet Protocol, wide-area network, local-area
+  network, remote procedure call, inter-process communication,
+  application binary interface, application programming interface,
+  command-line interface, user interface, HyperText Markup Language, and
+  JavaScript Object Notation
 \item
-  ISA, ARM64, SIMD, SIMT, VLIW, MIMD, BSP, NoC, DMA, IOMMU, SMMU, VT, PMIC: instruction set architecture, 64-bit Arm architecture, single instruction multiple data, single instruction multiple threads, very long instruction word, multiple instruction multiple data, bulk synchronous parallel, network-on-chip, direct memory access, input-output memory management unit, Arm System Memory Management Unit (\texttt{SMMUv3}), Virtualization Technology for Directed I/O (\texttt{VT-d}), and power management integrated circuit
+  ISA, ARM64, SIMD, SIMT, VLIW, MIMD, BSP, NoC, DMA, IOMMU, SMMU, VT,
+  PMIC: instruction set architecture, 64-bit Arm architecture, single
+  instruction multiple data, single instruction multiple threads, very
+  long instruction word, multiple instruction multiple data, bulk
+  synchronous parallel, network-on-chip, direct memory access,
+  input-output memory management unit, Arm System Memory Management Unit
+  (\texttt{SMMUv3}), Virtualization Technology for Directed I/O
+  (\texttt{VT-d}), and power management integrated circuit
 \item
-  SRAM, DRAM, HBM, UMA, DDR, LPDDR, ROM, XIP, CXL, RDMA, PCIe, OAM, NVSHMEM: static random-access memory, dynamic random-access memory, High Bandwidth Memory (\texttt{HBM3e}), unified memory architecture, double data rate memory (\texttt{DDR5}, \texttt{LPDDR5}), read-only memory, execute-in-place, Compute Express Link, remote direct memory access, Peripheral Component Interconnect Express, Open Accelerator Module, and NVIDIA OpenSHMEM library
+  SRAM, DRAM, HBM, UMA, DDR, LPDDR, ROM, XIP, CXL, RDMA, PCIe, OAM,
+  NVSHMEM: static random-access memory, dynamic random-access memory,
+  High Bandwidth Memory (\texttt{HBM3e}), unified memory architecture,
+  double data rate memory (\texttt{DDR5}, \texttt{LPDDR5}), read-only
+  memory, execute-in-place, Compute Express Link, remote direct memory
+  access, Peripheral Component Interconnect Express, Open Accelerator
+  Module, and NVIDIA OpenSHMEM library
 \item
-  CMOS, ReRAM, TCAM, DIMC, CPO, OFDMA, ICA, MPK, DSL, ILP, DP, GEMM, FLOPS, TOPS, ECC, SDC: complementary metal-oxide-semiconductor, resistive random-access memory (\texttt{L-Si}), ternary content-addressable memory, digital in-memory compute, co-packaged optics, orthogonal frequency-division multiple access, Intelligent Compute Architecture, Mirage Persistent Kernel, domain-specific language, integer linear programming, dynamic programming, general matrix multiplication, floating-point operations per second, tera-operations per second, error-correcting code memory, and silent data corruption
+  CMOS, ReRAM, TCAM, DIMC, CPO, OFDMA, ICA, MPK, DSL, ILP, DP, GEMM,
+  FLOPS, TOPS, ECC, SDC: complementary metal-oxide-semiconductor,
+  resistive random-access memory (\texttt{L-Si}), ternary
+  content-addressable memory, digital in-memory compute, co-packaged
+  optics, orthogonal frequency-division multiple access, Intelligent
+  Compute Architecture, Mirage Persistent Kernel, domain-specific
+  language, integer linear programming, dynamic programming, general
+  matrix multiplication, floating-point operations per second,
+  tera-operations per second, error-correcting code memory, and silent
+  data corruption
 \item
-  LLM, AI, HPC, FHE, KV, MLA, MoE, ONNX, MCP, WASM, WGSL, RADV, SPIR: large language model, artificial intelligence, high-performance computing, fully homomorphic encryption, key-value attention cache, multi-head latent attention, mixture of experts, Open Neural Network Exchange, Model Context Protocol, WebAssembly, WebGPU Shading Language, Mesa Radeon Vulkan driver, and Standard Portable Intermediate Representation (\texttt{SPIR-V})
+  LLM, AI, HPC, FHE, KV, MLA, MoE, ONNX, MCP, WASM, WGSL, RADV, SPIR:
+  large language model, artificial intelligence, high-performance
+  computing, fully homomorphic encryption, key-value attention cache,
+  multi-head latent attention, mixture of experts, Open Neural Network
+  Exchange, Model Context Protocol, WebAssembly, WebGPU Shading
+  Language, Mesa Radeon Vulkan driver, and Standard Portable
+  Intermediate Representation (\texttt{SPIR-V})
 \item
-  WAIOS, SLS, ZC1, JOUARENA, CALM, ACI, CRDT, BFT, RRNS, LUT, LUT4, LUT6, BPW, MAC, T-MAC, HV, DAG: Hardware-Invariant Operating Substrate (\texttt{waiOS}), single-level store, zero-copy version-1 extent format (\texttt{WAIOS-SLS-ZC1}, magic \texttt{WSLSZC01}), crash-atomic capability arena, Consistency As Logical Monotonicity, associative-commutative-idempotent semilattice properties, conflict-free replicated data type, Byzantine fault tolerance, redundant residue number system, lookup table (\texttt{SIMD-LUT4}, \texttt{JouleBit-LUT6}), bits per weight, multiply-accumulate, ternary lookup-table multiply-accumulate, hypervector (\texttt{BinaryHV}), and directed acyclic graph
+  WAIOS, SLS, ZC1, JOUARENA, CALM, ACI, CRDT, BFT, RRNS, LUT, LUT4,
+  LUT6, BPW, MAC, T-MAC, HV, DAG: Hardware-Invariant Operating Substrate
+  (\texttt{waiOS}), single-level store, zero-copy version-1 extent
+  format (\texttt{WAIOS-SLS-ZC1}, magic \texttt{WSLSZC01}), crash-atomic
+  capability arena, Consistency As Logical Monotonicity,
+  associative-commutative-idempotent semilattice properties,
+  conflict-free replicated data type, Byzantine fault tolerance,
+  redundant residue number system, lookup table (\texttt{SIMD-LUT4},
+  \texttt{JouleBit-LUT6}), bits per weight, multiply-accumulate, ternary
+  lookup-table multiply-accumulate, hypervector (\texttt{BinaryHV}), and
+  directed acyclic graph
 \item
-  PD, TCB, CDT, MCS, CapDL, EL0, CNTPCT, WLIQP2P1, WLIQCLU1, WLIQKV01, WAIOSZM1: protection domain, trusted computing base (or thread control block in \texttt{seL4} object retyping context), Capability Derivation Tree, mixed-criticality scheduling, Capability Distribution Language, Exception Level 0, Arm physical counter-timer register (\texttt{CNTPCT\_EL0}), peer-to-peer zero-copy mesh wire magic, four-vendor cluster wire magic, disaggregated integer \texttt{KV}-cache wire magic, and zero-copy mesh frame magic
+  PD, TCB, CDT, MCS, CapDL, EL0, CNTPCT, WLIQP2P1, WLIQCLU1, WLIQKV01,
+  WAIOSZM1: protection domain, trusted computing base (or thread control
+  block in \texttt{seL4} object retyping context), Capability Derivation
+  Tree, mixed-criticality scheduling, Capability Distribution Language,
+  Exception Level 0, Arm physical counter-timer register
+  (\texttt{CNTPCT\_EL0}), peer-to-peer zero-copy mesh wire magic,
+  four-vendor cluster wire magic, disaggregated integer
+  \texttt{KV}-cache wire magic, and zero-copy mesh frame magic
 \item
-  RTL, DFF, DSP48, GGUF, LoRA, SLA, WASM32, RO, M55: register-transfer level (\texttt{Verilog-2005}), D-type flip-flop, Xilinx \texttt{DSP48} multiplier slice, GPT-Generated Unified Format quantized weight container (\texttt{Q4\_K\_M}, \texttt{Q1\_0}), Low-Rank Adaptation (\texttt{PlasticMillCoreOverlay}), service-level agreement, 32-bit WebAssembly (\texttt{wasm32-wasip1}), read-only memory permission, and Arm \texttt{Cortex-M55} microcontroller core
+  RTL, DFF, DSP, DSP48, DSP48E1, SB, MAC16, IDCODE, SLICE, LUTX, FFX,
+  GDSII, PVT, STA, WNS, DRC, LVS, PDK, SMT, BMC, QF, BV, BTOR2, VCD,
+  SBY, EQY, LSB, MSB, GGUF, LoRA, SLA, WASM32, RO, M55:
+  register-transfer level (\texttt{Verilog-2005}), D-type flip-flop,
+  digital signal processor, Xilinx \texttt{DSP48}/\texttt{DSP48E1}
+  multiplier slice, Lattice \texttt{SB\_MAC16} hard multiplier block,
+  Joint Test Action Group silicon identification code, Xilinx Artix-7
+  logic resources (\texttt{SLICE\_LUTX}, \texttt{SLICE\_FFX}), Graphic
+  Data System II wafer photomask format, process-voltage-temperature
+  industrial corner envelope, static timing analysis
+  (\texttt{OpenSTA\ 2.7.0}), worst negative slack, design-rule check,
+  layout-versus-schematic check, process design kit
+  (\texttt{sky130\_fd\_sc\_hd}), satisfiability modulo theories, bounded
+  model checking, quantifier-free fixed-size bit-vector logic
+  (\texttt{QF\_BV}), \texttt{BTOR2} word-level model-checking format,
+  value-change dump waveform witness, SymbiYosys (\texttt{sby}),
+  Equivalence Checking with Yosys (\texttt{eqy}), least-significant-byte
+  and most-significant-byte endianness, GPT-Generated Unified Format
+  quantized weight container (\texttt{Q4\_K\_M}, \texttt{Q1\_0}),
+  Low-Rank Adaptation (\texttt{PlasticMillCoreOverlay}), service-level
+  agreement, 32-bit WebAssembly (\texttt{wasm32-wasip1}), read-only
+  memory permission, and Arm \texttt{Cortex-M55} microcontroller core
 \item
-  BLAKE3, SHA, XNU, AMU, RAPL, TI, INA238, DC, RTT, TTFT, QCM6490, FP32, FP16, FP8, BF16, FPU, Q24, ULP, SM, PASS, LIQ: \texttt{BLAKE3} 256-bit cryptographic hash, Secure Hash Algorithm (\texttt{SHA-256}), macOS hybrid kernel (\texttt{XNU}), Apple Activity Monitor Unit energy counters, Running Average Power Limit on-chip energy counters, Texas Instruments (\texttt{INA238} precision digital power monitor), direct current, round-trip time, time to first token, Qualcomm \texttt{QCM6490} edge SoC, 32-bit, 16-bit, and 8-bit floating point, Brain Floating Point 16, floating-point unit, signed 40.24 fixed-point ring, unit in the last place, streaming multiprocessor, passing verification status, and Liquid Silicon falsifier prefix (\texttt{LIQ-F1} to \texttt{LIQ-F6})
+  BLAKE3, SHA, XNU, AMU, RAPL, TI, INA238, DC, RTT, TTFT, QCM6490, FP32,
+  FP16, FP8, BF16, FPU, Q24, ULP, SM, PASS, LIQ: \texttt{BLAKE3} 256-bit
+  cryptographic hash, Secure Hash Algorithm (\texttt{SHA-256}), macOS
+  hybrid kernel (\texttt{XNU}), Apple Activity Monitor Unit energy
+  counters, Running Average Power Limit on-chip energy counters, Texas
+  Instruments (\texttt{INA238} precision digital power monitor), direct
+  current, round-trip time, time to first token, Qualcomm
+  \texttt{QCM6490} edge SoC, 32-bit, 16-bit, and 8-bit floating point,
+  Brain Floating Point 16, floating-point unit, signed 40.24 fixed-point
+  ring, unit in the last place, streaming multiprocessor, passing
+  verification status, and Liquid Silicon falsifier prefix
+  (\texttt{LIQ-F1} to \texttt{LIQ-F6})
 \item
-  AMD, NVIDIA, AGX, WSE, HC1, CMU, CUDA, ROCm, HVM, ACF, UTF, POST, GET, KB, MB, GB, TB: Advanced Micro Devices, NVIDIA accelerated computing, Jetson \texttt{AGX} module family, Cerebras Wafer-Scale Engine, Taalas \texttt{HC1} mask-ROM inference chip, Carnegie Mellon University, Compute Unified Device Architecture, Radeon Open Compute platform, Higher-Order Virtual Machine (\texttt{HVM2}), Enfabrica Accelerated Compute Fabric (\texttt{ACF-S}), Unicode Transformation Format (\texttt{UTF-8}), HTTP \texttt{POST} and \texttt{GET} methods, kilobyte, megabyte, gigabyte, and terabyte
+  AMD, NVIDIA, AGX, WSE, HC1, CMU, CUDA, ROCm, HVM, ACF, UTF, POST, GET,
+  KB, MB, GB, TB: Advanced Micro Devices, NVIDIA accelerated computing,
+  Jetson \texttt{AGX} module family, Cerebras Wafer-Scale Engine, Taalas
+  \texttt{HC1} mask-ROM inference chip, Carnegie Mellon University,
+  Compute Unified Device Architecture, Radeon Open Compute platform,
+  Higher-Order Virtual Machine (\texttt{HVM2}), Enfabrica Accelerated
+  Compute Fabric (\texttt{ACF-S}), Unicode Transformation Format
+  (\texttt{UTF-8}), HTTP \texttt{POST} and \texttt{GET} methods,
+  kilobyte, megabyte, gigabyte, and terabyte
 \end{itemize}
 
-Every quantitative figure in this study carries an explicit source-epistemology label, and every energy figure carries one of four strictly orthogonal telemetry classes (\texttt{measured\_j\ ⊥\ reported\_j\ ⊥\ est\_j\ ⊥\ unmetered}) that are never summed across class boundaries:
+Every quantitative figure in this study carries an explicit
+source-epistemology label, and every energy figure carries one of four
+strictly orthogonal telemetry classes
+(\texttt{measured\_j\ ⊥\ reported\_j\ ⊥\ est\_j\ ⊥\ unmetered}) that are
+never summed across class boundaries:
 
 {\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}
@@ -272,19 +490,40 @@ Epistemic scope
 \endhead
 \bottomrule\noalign{}
 \endlastfoot
-\textbf{Projection} & A forward-looking scenario or analytical bound conditioned on stated scaling assumptions \\
-\textbf{Company-reported} & A throughput, efficiency, or architectural metric stated by a hardware or cloud vendor without independent external audit \\
-\textbf{Filed} & A statutory disclosure in an audited public regulatory or procurement record \\
-\textbf{Literature / Reported} & A peer-reviewed or archival preprint measurement reported by external researchers on their own evaluation harness \\
-\textbf{Measured} & A deterministic execution trace, wall-clock timing, or energy reading from reproducible Open Interface Engineering artifacts (\texttt{Signed\ Provenance\ ·\ Self-Checked}). Energy telemetry strictly separates \texttt{measured\_j} (external physical rail shunt or board power sensor, such as \texttt{TI\ INA238} on NVIDIA Jetson AGX Thor or \texttt{qcom-battmgr} \texttt{PMIC} telemetry on Qualcomm \texttt{QCM6490}), \texttt{reported\_j} (on-die hardware energy counters, such as Linux \texttt{RAPL} + \texttt{amdgpu\ hwmon} on AMD Zen 5 or \texttt{XNU\ AMU} on Apple Silicon), \texttt{est\_j} (explicit analytical unit-cost models), and \texttt{unmetered} (bit-exactness, cycle counts, or formal kernel proofs with \texttt{board\_metered:\ false}) \\
+\textbf{Projection} & A forward-looking scenario or analytical bound
+conditioned on stated scaling assumptions \\
+\textbf{Company-reported} & A throughput, efficiency, or architectural
+metric stated by a hardware or cloud vendor without independent external
+audit \\
+\textbf{Filed} & A statutory disclosure in an audited public regulatory
+or procurement record \\
+\textbf{Literature / Reported} & A peer-reviewed or archival preprint
+measurement reported by external researchers on their own evaluation
+harness \\
+\textbf{Measured} & A deterministic execution trace, wall-clock timing,
+or energy reading from reproducible Open Interface Engineering artifacts
+(\texttt{Signed\ Provenance\ ·\ Self-Checked}). Energy telemetry
+strictly separates \texttt{measured\_j} (external physical rail shunt or
+board power sensor, such as \texttt{TI\ INA238} on NVIDIA Jetson AGX
+Thor or \texttt{qcom-battmgr} \texttt{PMIC} telemetry on Qualcomm
+\texttt{QCM6490}), \texttt{reported\_j} (on-die hardware energy
+counters, such as Linux \texttt{RAPL} + \texttt{amdgpu\ hwmon} on AMD
+Zen 5 or \texttt{XNU\ AMU} on Apple Silicon), \texttt{est\_j} (explicit
+analytical unit-cost models), and \texttt{unmetered} (bit-exactness,
+cycle counts, or formal kernel proofs with
+\texttt{board\_metered:\ false}) \\
 \end{longtable}
 }
 
 \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
 
-\subsection{1. Temporal Diagnosis --- Why Chip Imitation Over Legacy Operating Pipes Fails}\label{temporal-diagnosis-why-chip-imitation-over-legacy-operating-pipes-fails}
+\subsection{1. Temporal Diagnosis --- Why Chip Imitation Over Legacy
+Operating Pipes
+Fails}\label{temporal-diagnosis-why-chip-imitation-over-legacy-operating-pipes-fails}
 
-Computing architectures over the past five decades divide into three distinct temporal regimes according to how they couple mathematical intent, operating-system state, and silicon execution {[}1, 2{]}:
+Computing architectures over the past five decades divide into three
+distinct temporal regimes according to how they couple mathematical
+intent, operating-system state, and silicon execution {[}1, 2{]}:
 
 {\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}
@@ -306,58 +545,156 @@ Structural bottleneck
 \endhead
 \bottomrule\noalign{}
 \endlastfoot
-\textbf{1 · Past-Past} (\texttt{1970–2015}) & Hardware is a fixed instruction-fetching noun; persistent state is a flat byte file & Von Neumann instruction fetch, \texttt{POSIX} \texttt{VFS} streams, monolithic \texttt{C} kernels, vendor-locked \texttt{ISA} and \texttt{GPU} libraries & \texttt{90\%–99\%} of silicon energy spent on instruction fetch, register/HBM shuttling, and a \texttt{22,029×–31,532×} \texttt{POSIX} cold-deserialization tax (\texttt{85.34–111.73\ µs} vs.~\texttt{2.92–5.07\ ns} zero-copy bind; \texttt{Measured} {[}2{]}) \\
-\textbf{2 · Past-Present} (\texttt{2020–2026}) & Wrap legacy \texttt{POSIX} processes and \texttt{TCP} sockets in distributed schedulers or virtual chip emulators & Container orchestrators, \texttt{GPU}-over-\texttt{IP} shims, multi-process inference servers, and Phase 1 coordinator-routed \texttt{vSilicon} & Imitating on-die systolic wires across \texttt{20\ µs} \texttt{TCP} sockets and host \texttt{JSON}/\texttt{RPC} framing hits communication-avoiding latency lower bounds, trailing native \texttt{ASIC} silicon by \texttt{3.4×–40×} on dense math (\texttt{Measured}) \\
-\textbf{3 · Future-Present} (\texttt{Liquid\ Silicon}) & Computation is a confluent morphism (\texttt{H\_proc\ =\ 0}); hardware specialization is a millisecond runtime transition & \texttt{WAIOS-SLS-ZC1} zero-copy extents, persistent cross-fabric megakernels, runtime \textbf{Liquid Mill Cores}, \texttt{seL4} capabilities, and \(K = 4\) causal speculation & Legacy software serialization and kernel-launch friction eliminated; bounded by physical wire propagation, memory bandwidth, and Landauer/Margolus--Levitin limits {[}3, 4{]} \\
+\textbf{1 · Past-Past} (\texttt{1970–2015}) & Hardware is a fixed
+instruction-fetching noun; persistent state is a flat byte file & Von
+Neumann instruction fetch, \texttt{POSIX} \texttt{VFS} streams,
+monolithic \texttt{C} kernels, vendor-locked \texttt{ISA} and
+\texttt{GPU} libraries & \texttt{90\%–99\%} of silicon energy spent on
+instruction fetch, register/HBM shuttling, and a
+\texttt{22,029×–31,532×} \texttt{POSIX} cold-deserialization tax
+(\texttt{85.34–111.73\ µs} vs.~\texttt{2.92–5.07\ ns} zero-copy bind;
+\texttt{Measured} {[}2{]}) \\
+\textbf{2 · Past-Present} (\texttt{2020–2026}) & Wrap legacy
+\texttt{POSIX} processes and \texttt{TCP} sockets in distributed
+schedulers or virtual chip emulators & Container orchestrators,
+\texttt{GPU}-over-\texttt{IP} shims, multi-process inference servers,
+and Phase 1 coordinator-routed \texttt{vSilicon} & Imitating on-die
+systolic wires across \texttt{20\ µs} \texttt{TCP} sockets and host
+\texttt{JSON}/\texttt{RPC} framing hits communication-avoiding latency
+lower bounds, trailing native \texttt{ASIC} silicon by \texttt{3.4×–40×}
+on dense math (\texttt{Measured}) \\
+\textbf{3 · Future-Present} (\texttt{Liquid\ Silicon}) & Computation is
+a confluent morphism (\texttt{H\_proc\ =\ 0}); hardware specialization
+is a millisecond runtime transition & \texttt{WAIOS-SLS-ZC1} zero-copy
+extents, persistent cross-fabric megakernels, runtime \textbf{Liquid
+Mill Cores}, \texttt{seL4} capabilities, and \(K = 4\) causal
+speculation & Legacy software serialization and kernel-launch friction
+eliminated; bounded by physical wire propagation, memory bandwidth, and
+Landauer/Margolus--Levitin limits {[}3, 4{]} \\
 \end{longtable}
 }
 
-\subsubsection{\texorpdfstring{1.1 Candid Post-Mortem of Phase 1 Virtual Silicon (\texttt{2\ /\ 9} Wins vs.~\texttt{3.4×–40×} Dense Deficit)}{1.1 Candid Post-Mortem of Phase 1 Virtual Silicon (2 / 9 Wins vs.~3.4×--40× Dense Deficit)}}\label{candid-post-mortem-of-phase-1-virtual-silicon-2-9-wins-vs.-3.440-dense-deficit}
+\subsubsection{\texorpdfstring{1.1 Candid Post-Mortem of Phase 1 Virtual
+Silicon (\texttt{2\ /\ 9} Wins vs.~\texttt{3.4×–40×} Dense
+Deficit)}{1.1 Candid Post-Mortem of Phase 1 Virtual Silicon (2 / 9 Wins vs.~3.4×--40× Dense Deficit)}}\label{candid-post-mortem-of-phase-1-virtual-silicon-2-9-wins-vs.-3.440-dense-deficit}
 
-Phase 1 of the Open Interface Engineering virtual-silicon investigation asked a \emph{Past-Present} question: \emph{Can a cluster of commodity servers imitate thirteen specialized solid-state accelerators (\texttt{TPU}, \texttt{LPU}, \texttt{WSE}, \texttt{RDU}, \texttt{QPU}, \texttt{SNN}, and related architectures) over standard networking?} Empirical benchmarking across nine strategy families yielded a sharp, instructive split (\texttt{Measured}):
+Phase 1 of the Open Interface Engineering virtual-silicon investigation
+asked a \emph{Past-Present} question: \emph{Can a cluster of commodity
+servers imitate thirteen specialized solid-state accelerators
+(\texttt{TPU}, \texttt{LPU}, \texttt{WSE}, \texttt{RDU}, \texttt{QPU},
+\texttt{SNN}, and related architectures) over standard networking?}
+Empirical benchmarking across nine strategy families yielded a sharp,
+instructive split (\texttt{Measured}):
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \textbf{Where Phase 1 \texttt{vSilicon} won (\texttt{2\ /\ 9} strategies).} On low-entanglement circuit simulation (\texttt{vQPU}) and sparse event-driven spiking graphs (\texttt{vSNN}), software-defined algebraic routing outperformed baseline general-purpose execution by \textbf{\texttt{79,365×}} (\texttt{vQPU} tensor-network/state-vector compression vs.~naive dense matrix evolution) and \textbf{\texttt{1.1×}} (\texttt{vSNN} event skipping), because algorithmic sparsity bypassed exponential or silent-neuron work entirely.
+  \textbf{Where Phase 1 \texttt{vSilicon} won (\texttt{2\ /\ 9}
+  strategies).} On low-entanglement circuit simulation (\texttt{vQPU})
+  and sparse event-driven spiking graphs (\texttt{vSNN}),
+  software-defined algebraic routing outperformed baseline
+  general-purpose execution by \textbf{\texttt{79,365×}} (\texttt{vQPU}
+  tensor-network/state-vector compression vs.~naive dense matrix
+  evolution) and \textbf{\texttt{1.1×}} (\texttt{vSNN} event skipping),
+  because algorithmic sparsity bypassed exponential or silent-neuron
+  work entirely.
 \item
-  \textbf{Where Phase 1 \texttt{vSilicon} lost (\texttt{7\ /\ 9} dense strategies, trailing \texttt{3.4×–40×}).} Whenever Phase 1 attempted to emulate a monolithic systolic \texttt{TPU} or streaming \texttt{LPU} on dense \(O(N^2)\) floating-point matrix multiplications across coordinator-routed \texttt{TCP} workers, throughput per watt and tail latency fell \texttt{3.4×} to \texttt{40×} behind native silicon.
+  \textbf{Where Phase 1 \texttt{vSilicon} lost (\texttt{7\ /\ 9} dense
+  strategies, trailing \texttt{3.4×–40×}).} Whenever Phase 1 attempted
+  to emulate a monolithic systolic \texttt{TPU} or streaming
+  \texttt{LPU} on dense \(O(N^2)\) floating-point matrix multiplications
+  across coordinator-routed \texttt{TCP} workers, throughput per watt
+  and tail latency fell \texttt{3.4×} to \texttt{40×} behind native
+  silicon.
 \end{enumerate}
 
-The failure mechanism is governed by communication-avoiding lower bounds established by Ballard, Demmel, Holtz, and Schwartz {[}5{]}. Distributed dense general matrix multiplication (\texttt{GEMM}) of dimension \(N\) across \(P\) processors each holding local fast memory \(M\) requires minimum bandwidth words \(W_{\text{min}}\) and minimum synchronization messages \(S_{\text{min}}\):
+The failure mechanism is governed by communication-avoiding lower bounds
+established by Ballard, Demmel, Holtz, and Schwartz {[}5{]}. Distributed
+dense general matrix multiplication (\texttt{GEMM}) of dimension \(N\)
+across \(P\) processors each holding local fast memory \(M\) requires
+minimum bandwidth words \(W_{\text{min}}\) and minimum synchronization
+messages \(S_{\text{min}}\):
 
 \[W_{\text{min}} = \Omega\!\left(\frac{N^3}{P\sqrt{M}}\right), \qquad S_{\text{min}} = \Omega\!\left(\frac{N^3}{P M^{3/2}}\right)\]
 
-On a monolithic \texttt{ASIC}, on-die wire latency between adjacent systolic cells is sub-nanosecond (\texttt{\textasciitilde{}0.1–0.5\ ns}) at femtojoules per bit. Over a \emph{Past-Present} coordinator-routed \texttt{POSIX} + \texttt{TCP} loop, every synchronization message incurs \texttt{\textasciitilde{}20\ µs} of kernel socket traversal (\texttt{40,000×} slower wire latency), centralized coordinator bounce, global \texttt{BarrierSync} stalls, and \texttt{UTF-8}/\texttt{JSON} or heap buffer copies. Imitating fixed dense circuits over slow software pipes cannot beat fixed dense circuits.
+On a monolithic \texttt{ASIC}, on-die wire latency between adjacent
+systolic cells is sub-nanosecond (\texttt{\textasciitilde{}0.1–0.5\ ns})
+at femtojoules per bit. Over a \emph{Past-Present} coordinator-routed
+\texttt{POSIX} + \texttt{TCP} loop, every synchronization message incurs
+\texttt{\textasciitilde{}20\ µs} of kernel socket traversal
+(\texttt{40,000×} slower wire latency), centralized coordinator bounce,
+global \texttt{BarrierSync} stalls, and \texttt{UTF-8}/\texttt{JSON} or
+heap buffer copies. Imitating fixed dense circuits over slow software
+pipes cannot beat fixed dense circuits.
 
-\subsubsection{1.2 Four Testable Hypotheses for the Phase Transition to Liquid Silicon}\label{four-testable-hypotheses-for-the-phase-transition-to-liquid-silicon}
+\subsubsection{1.2 Four Testable Hypotheses for the Phase Transition to
+Liquid
+Silicon}\label{four-testable-hypotheses-for-the-phase-transition-to-liquid-silicon}
 
-\textbf{Liquid Silicon} inverts the question: rather than imitating frozen chips, computation is expressed as an instruction-free, bit-exact morphism (\texttt{H\_proc\ =\ 0}) that attacks the exact surfaces where fixed silicon paired with legacy software wastes \texttt{90\%–99.9\%} of wall-clock latency and energy. We test four falsifiable hypotheses (\texttt{H1} to \texttt{H4}) in ascending order across this paper:
+\textbf{Liquid Silicon} inverts the question: rather than imitating
+frozen chips, computation is expressed as an instruction-free, bit-exact
+morphism (\texttt{H\_proc\ =\ 0}) that attacks the exact surfaces where
+fixed silicon paired with legacy software wastes \texttt{90\%–99.9\%} of
+wall-clock latency and energy. We test four falsifiable hypotheses
+(\texttt{H1} to \texttt{H4}) in ascending order across this paper:
 
 \begin{itemize}
 \tightlist
 \item
-  \textbf{\texttt{H1} (Zero-Impedance Persistent Megakernel Hypothesis):} Eliminating \texttt{POSIX} deserialization (\texttt{WAIOS-SLS-ZC1}), CPU-to-GPU launch queues, and intermediate \texttt{HBM} round-trips inside persistent CPU/GPU SRAM megakernels yields \texttt{\textgreater{}\ 50×} end-to-end multi-paradigm latency speedup with \texttt{0}-bit cross-vendor output divergence (\texttt{H\_proc\ =\ 0}).
+  \textbf{\texttt{H1} (Zero-Impedance Persistent Megakernel
+  Hypothesis):} Eliminating \texttt{POSIX} deserialization
+  (\texttt{WAIOS-SLS-ZC1}), CPU-to-GPU launch queues, and intermediate
+  \texttt{HBM} round-trips inside persistent CPU/GPU SRAM megakernels
+  yields \texttt{\textgreater{}\ 50×} end-to-end multi-paradigm latency
+  speedup with \texttt{0}-bit cross-vendor output divergence
+  (\texttt{H\_proc\ =\ 0}).
 \item
-  \textbf{\texttt{H2} (Live Liquid Mill Core Solidification Hypothesis):} Distilling cold neural or dense traces at runtime into falsifier-checked, sub-bit \texttt{SIMD-LUT4} + exact Pythagorean butterfly \textbf{Liquid Mill Cores} achieves \texttt{\textgreater{}\ 30×} latency and joule reductions on subsequent invocations without hardware re-fabrication.
+  \textbf{\texttt{H2} (Live Liquid Mill Core Solidification
+  Hypothesis):} Distilling cold neural or dense traces at runtime into
+  falsifier-checked, sub-bit \texttt{SIMD-LUT4} + exact Pythagorean
+  butterfly \textbf{Liquid Mill Cores} achieves
+  \texttt{\textgreater{}\ 30×} latency and joule reductions on
+  subsequent invocations without hardware re-fabrication.
 \item
-  \textbf{\texttt{H3} (Future-Present Causal Speculation Hypothesis):} Pre-evaluating \(K = 4\) confluent continuation branches inside capability-isolated \texttt{Cinder} microjoule sub-reserves during upstream input arrival collapses effective commit latency below \texttt{5\ µs} while preserving exact \texttt{I1} integer microjoule conservation upon \texttt{WorldCommit} reclamation.
+  \textbf{\texttt{H3} (Future-Present Causal Speculation Hypothesis):}
+  Pre-evaluating \(K = 4\) confluent continuation branches inside
+  capability-isolated \texttt{Cinder} microjoule sub-reserves during
+  upstream input arrival collapses effective commit latency below
+  \texttt{5\ µs} while preserving exact \texttt{I1} integer microjoule
+  conservation upon \texttt{WorldCommit} reclamation.
 \item
-  \textbf{\texttt{H4} (Confluent Four-Vendor Quorum \& 6D Superimposition Hypothesis):} Combining Demmel \texttt{2.5D} memory replication (\(c^{3/2}\) message reduction), \texttt{CALM} join-semilattice peer-to-peer state convergence (\texttt{0} global barriers), and six-dimensional \texttt{OFDMA} resource placement unites four rival silicon vendors (\texttt{Apple}, \texttt{AMD}, \texttt{NVIDIA}, \texttt{Qualcomm}) and bare-metal \texttt{seL4} protection domains at \texttt{0}-bit drift while healing any single Byzantine node fault in zero retries.
+  \textbf{\texttt{H4} (Confluent Four-Vendor Quorum \& 6D
+  Superimposition Hypothesis):} Combining Demmel \texttt{2.5D} memory
+  replication (\(c^{3/2}\) message reduction), \texttt{CALM}
+  join-semilattice peer-to-peer state convergence (\texttt{0} global
+  barriers), and six-dimensional \texttt{OFDMA} resource placement
+  unites four rival silicon vendors (\texttt{Apple}, \texttt{AMD},
+  \texttt{NVIDIA}, \texttt{Qualcomm}) and bare-metal \texttt{seL4}
+  protection domains at \texttt{0}-bit drift while healing any single
+  Byzantine node fault in zero retries.
 \end{itemize}
 
 \begin{center}
 \openiefig{../../figures/liquid-silicon/temporal-phase-transition.png}{0.95}{https://research.openie.dev/figures/liquid-silicon/temporal-phase-transition.svg}
 \end{center}
 
-\emph{Figure 1. Architectural phase transition from Past-Past (\texttt{POSIX} byte files + fixed \texttt{ISA}s) and Past-Present (\texttt{TCP} coordinator chip wrappers) to Future-Present Liquid Silicon (\texttt{waios-liquid}). A \href{https://research.openie.dev/figures/liquid-silicon/temporal-phase-transition.png}{PNG copy} is provided.}
+\emph{Figure 1. Architectural phase transition from Past-Past
+(\texttt{POSIX} byte files + fixed \texttt{ISA}s) and Past-Present
+(\texttt{TCP} coordinator chip wrappers) to Future-Present Liquid
+Silicon (\texttt{waios-liquid}). A
+\href{https://research.openie.dev/figures/liquid-silicon/temporal-phase-transition.png}{PNG
+copy} is provided.}
 
 \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
 
-\subsection{2. Global Survey of Adjacent Pioneers and Structural Gaps}\label{global-survey-of-adjacent-pioneers-and-structural-gaps}
+\subsection{2. Global Survey of Adjacent Pioneers and Structural
+Gaps}\label{global-survey-of-adjacent-pioneers-and-structural-gaps}
 
-Through 2025 and 2026, six independent research and industrial lineages demonstrated individual physical ingredients relevant to Liquid Silicon, yet each stopped at a hardware-appliance silo, exotic fabrication requirement, or floating-point drift boundary:
+Through 2025 and 2026, six independent research and industrial lineages
+demonstrated individual physical ingredients relevant to Liquid Silicon,
+yet each stopped at a hardware-appliance silo, exotic fabrication
+requirement, or floating-point drift boundary:
 
 {\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}
@@ -368,7 +705,8 @@ Through 2025 and 2026, six independent research and industrial lineages demonstr
 \begin{minipage}[b]{\linewidth}\raggedright
 Lineage \& representative system
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-Demonstrated capability (\texttt{Literature\ /\ Reported} or \texttt{Company-reported})
+Demonstrated capability (\texttt{Literature\ /\ Reported} or
+\texttt{Company-reported})
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
 Structural boundary relative to Liquid Silicon
 \end{minipage} \\
@@ -376,69 +714,222 @@ Structural boundary relative to Liquid Silicon
 \endhead
 \bottomrule\noalign{}
 \endlastfoot
-\textbf{Runtime-morphing dataflow silicon} --- NextSilicon \texttt{Maverick-2} (\texttt{5\ nm} \texttt{ICA}) {[}6{]} & Monitors live execution telemetry on standard C++/Python/HPC binaries and dynamically compiles hot loops into on-die spatial \textbf{Mill Cores}, reporting up to \texttt{6×–10×} GPU speedups at \texttt{\textless{}\ 50\%} power (\texttt{Company-reported}) & Confined to a single proprietary \texttt{PCIe}/\texttt{OAM} accelerator die; cannot span heterogeneous \texttt{Apple}/\texttt{AMD}/\texttt{NVIDIA}/\texttt{Qualcomm}/\texttt{MCU} fleets or emit \texttt{seL4} capability-signed joule receipts \\
-\textbf{Instruction-free spatial fabric} --- Efficient Computer \texttt{Electron\ E1} {[}7{]} & Compiles C/C++ into producer-to-consumer spatial dataflow tiles with zero program counter and zero instruction fetch, reporting \texttt{100×–350×} energy reductions over scalar embedded CPUs (\texttt{Company-reported}) & Targets a single static embedded spatial chip rather than live runtime solidification across existing heterogeneous servers and edge SoCs \\
-\textbf{Device-level ``Liquid Silicon''} --- Zha \& Li (\texttt{L-Si} / \texttt{Meltrix} / \texttt{Re-Meltrix}) {[}8{]} & Coined \emph{Liquid Silicon} at the post-\texttt{CMOS} device layer using monolithic \(\text{HfO}_2\) \texttt{ReRAM} arrays whose cells morph in place among logic, memory, routing, and \texttt{TCAM} (\texttt{Literature\ /\ Reported}) & Requires specialized \texttt{ReRAM} wafer fabrication rather than operating as a software-defined virtual fabric over shipping commercial silicon \\
-\textbf{Temporal pipeline virtualization \& hardwired \texttt{ROM}} --- \texttt{PipeRench} {[}9{]} \& Taalas \texttt{HC1} {[}10{]} & \texttt{PipeRench} virtualized deep hardware pipelines via cycle-by-cycle stripe reconfiguration (\texttt{Literature\ /\ Reported}); Taalas \texttt{HC1} etched \texttt{Llama-3.1-8B} weights into mask-\texttt{ROM} silicon for \texttt{\textasciitilde{}17,000\ tok/s} (\texttt{Company-reported}) & Taalas \texttt{HC1} demonstrates the upper bound of zero-fetch specialization at the price of \textbf{zero fluidity} (a model change requires a new mask spin); \texttt{PipeRench} remained single-chip \texttt{CGRA} stripe swapping \\
-\textbf{Persistent GPU megakernels \& tile DSLs} --- CMU \texttt{Mirage\ MPK} {[}11{]} \& Stanford \texttt{ThunderKittens\ 2.0} {[}12{]} & \texttt{MPK} compiles multi-GPU LLM inference into a single persistent GPU megakernel with device-memory semaphores (\texttt{1.2×–6.0×} over \texttt{vLLM}/\texttt{SGLang} on identical GPUs); \texttt{ThunderKittens} fuses \texttt{16×16} SRAM tile ops (\texttt{Literature\ /\ Reported}) & Restricted to datacenter \texttt{CUDA}/\texttt{ROCm} floating-point stacks without cross-vendor bit-exactness (\texttt{H\_proc\ =\ 0}), \texttt{seL4} DMA isolation, or sub-bit \texttt{LUT} solidification \\
-\textbf{Asymmetric fleet compilers \& confluent nets} --- \texttt{Pathways} {[}13{]}, \texttt{Alpa} {[}14{]}, Lafont {[}15{]}, Taelin \texttt{HVM}/\texttt{Bend} {[}16{]} & \texttt{Alpa} partitions intra-op vs.~inter-op parallelism along bandwidth cliffs; Lafont's Interaction Combinators (\texttt{1997}) and \texttt{HVM} establish strong Church--Rosser confluence (\texttt{0} locks, \texttt{0} barriers) (\texttt{Literature\ /\ Reported}) & Lack zero-copy \texttt{WAIOS-SLS-ZC1} capability storage, hardware shunt/counter microjoule conservation (\texttt{Cinder}), and verified four-vendor GPU/MCU bit-identity \\
+\textbf{Runtime-morphing dataflow silicon} --- NextSilicon
+\texttt{Maverick-2} (\texttt{5\ nm} \texttt{ICA}) {[}6{]} & Monitors
+live execution telemetry on standard C++/Python/HPC binaries and
+dynamically compiles hot loops into on-die spatial \textbf{Mill Cores},
+reporting up to \texttt{6×–10×} GPU speedups at
+\texttt{\textless{}\ 50\%} power (\texttt{Company-reported}) & Confined
+to a single proprietary \texttt{PCIe}/\texttt{OAM} accelerator die;
+cannot span heterogeneous
+\texttt{Apple}/\texttt{AMD}/\texttt{NVIDIA}/\texttt{Qualcomm}/\texttt{MCU}
+fleets or emit \texttt{seL4} capability-signed joule receipts \\
+\textbf{Instruction-free spatial fabric} --- Efficient Computer
+\texttt{Electron\ E1} {[}7{]} & Compiles C/C++ into producer-to-consumer
+spatial dataflow tiles with zero program counter and zero instruction
+fetch, reporting \texttt{100×–350×} energy reductions over scalar
+embedded CPUs (\texttt{Company-reported}) & Targets a single static
+embedded spatial chip rather than live runtime solidification across
+existing heterogeneous servers and edge SoCs \\
+\textbf{Device-level ``Liquid Silicon''} --- Zha \& Li (\texttt{L-Si} /
+\texttt{Meltrix} / \texttt{Re-Meltrix}) {[}8{]} & Coined \emph{Liquid
+Silicon} at the post-\texttt{CMOS} device layer using monolithic
+\(\text{HfO}_2\) \texttt{ReRAM} arrays whose cells morph in place among
+logic, memory, routing, and \texttt{TCAM}
+(\texttt{Literature\ /\ Reported}) & Requires specialized \texttt{ReRAM}
+wafer fabrication rather than operating as a software-defined virtual
+fabric over shipping commercial silicon \\
+\textbf{Temporal pipeline virtualization \& hardwired \texttt{ROM}} ---
+\texttt{PipeRench} {[}9{]} \& Taalas \texttt{HC1} {[}10{]} &
+\texttt{PipeRench} virtualized deep hardware pipelines via
+cycle-by-cycle stripe reconfiguration
+(\texttt{Literature\ /\ Reported}); Taalas \texttt{HC1} etched
+\texttt{Llama-3.1-8B} weights into mask-\texttt{ROM} silicon for
+\texttt{\textasciitilde{}17,000\ tok/s} (\texttt{Company-reported}) &
+Taalas \texttt{HC1} demonstrates the upper bound of zero-fetch
+specialization at the price of \textbf{zero fluidity} (a model change
+requires a new mask spin); \texttt{PipeRench} remained single-chip
+\texttt{CGRA} stripe swapping \\
+\textbf{Persistent GPU megakernels \& tile DSLs} --- CMU
+\texttt{Mirage\ MPK} {[}11{]} \& Stanford \texttt{ThunderKittens\ 2.0}
+{[}12{]} & \texttt{MPK} compiles multi-GPU LLM inference into a single
+persistent GPU megakernel with device-memory semaphores
+(\texttt{1.2×–6.0×} over \texttt{vLLM}/\texttt{SGLang} on identical
+GPUs); \texttt{ThunderKittens} fuses \texttt{16×16} SRAM tile ops
+(\texttt{Literature\ /\ Reported}) & Restricted to datacenter
+\texttt{CUDA}/\texttt{ROCm} floating-point stacks without cross-vendor
+bit-exactness (\texttt{H\_proc\ =\ 0}), \texttt{seL4} DMA isolation, or
+sub-bit \texttt{LUT} solidification \\
+\textbf{Asymmetric fleet compilers \& confluent nets} ---
+\texttt{Pathways} {[}13{]}, \texttt{Alpa} {[}14{]}, Lafont {[}15{]},
+Taelin \texttt{HVM}/\texttt{Bend} {[}16{]} & \texttt{Alpa} partitions
+intra-op vs.~inter-op parallelism along bandwidth cliffs; Lafont's
+Interaction Combinators (\texttt{1997}) and \texttt{HVM} establish
+strong Church--Rosser confluence (\texttt{0} locks, \texttt{0} barriers)
+(\texttt{Literature\ /\ Reported}) & Lack zero-copy
+\texttt{WAIOS-SLS-ZC1} capability storage, hardware shunt/counter
+microjoule conservation (\texttt{Cinder}), and verified four-vendor
+GPU/MCU bit-identity \\
 \end{longtable}
 }
 
-\subsubsection{2.1 Rack-Scale Optical Disaggregation, Memory Fabrics, and Confluent Reduction}\label{rack-scale-optical-disaggregation-memory-fabrics-and-confluent-reduction}
+\subsubsection{2.1 Rack-Scale Optical Disaggregation, Memory Fabrics,
+and Confluent
+Reduction}\label{rack-scale-optical-disaggregation-memory-fabrics-and-confluent-reduction}
 
-Beyond compute kernels, three infrastructure shifts in 2025--2026 reshape what a software-defined virtual die can address across physical racks:
+Beyond compute kernels, three infrastructure shifts in 2025--2026
+reshape what a software-defined virtual die can address across physical
+racks:
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \textbf{Optical Interposers and Co-Packaged Optics (\texttt{CPO}).} Systems such as Celestial AI's \emph{Photonic Fabric} and Lightmatter's \texttt{Passage} three-dimensional optical interposers (\texttt{\textgreater{}\ 200\ Tbps} aggregate bisection bandwidth, \texttt{Company-reported}) flatten rack-level memory access latency, decoupling compute dies from co-located \texttt{HBM} stacks.
+  \textbf{Optical Interposers and Co-Packaged Optics (\texttt{CPO}).}
+  Systems such as Celestial AI's \emph{Photonic Fabric} and
+  Lightmatter's \texttt{Passage} three-dimensional optical interposers
+  (\texttt{\textgreater{}\ 200\ Tbps} aggregate bisection bandwidth,
+  \texttt{Company-reported}) flatten rack-level memory access latency,
+  decoupling compute dies from co-located \texttt{HBM} stacks.
 \item
-  \textbf{Direct Memory-Semantic Networking and \texttt{KV}-Centric Disaggregation.} \texttt{CXL.mem}-to-Ethernet bridges (\texttt{Enfabrica\ ACF-S} \texttt{3.2\ Tbps} memory fabric reporting \texttt{89.6\%} \texttt{TTFT} reductions on headless \texttt{DRAM} pools, \texttt{Company-reported}), \texttt{KV}-cache-disaggregated serving (\texttt{Mooncake} {[}17{]}), and peer-to-peer heterogeneous \texttt{RDMA}-over-\texttt{Thunderbolt} clustering (\texttt{Exo}-class local meshes) demonstrate that memory capacity (\texttt{\$/GB}) and matrix throughput (\texttt{\$/TOPS}) need not be purchased in a rigid single-package ratio.
+  \textbf{Direct Memory-Semantic Networking and \texttt{KV}-Centric
+  Disaggregation.} \texttt{CXL.mem}-to-Ethernet bridges
+  (\texttt{Enfabrica\ ACF-S} \texttt{3.2\ Tbps} memory fabric reporting
+  \texttt{89.6\%} \texttt{TTFT} reductions on headless \texttt{DRAM}
+  pools, \texttt{Company-reported}), \texttt{KV}-cache-disaggregated
+  serving (\texttt{Mooncake} {[}17{]}), and peer-to-peer heterogeneous
+  \texttt{RDMA}-over-\texttt{Thunderbolt} clustering (\texttt{Exo}-class
+  local meshes) demonstrate that memory capacity (\texttt{\$/GB}) and
+  matrix throughput (\texttt{\$/TOPS}) need not be purchased in a rigid
+  single-package ratio.
 \item
-  \textbf{Strong Confluence as the Elimination of Distributed Locks.} In Lafont's Interaction Combinators {[}15{]}, every computable function reduces to local rewrites over three node kinds (\emph{Constructors}, \emph{Duplicators}, and \emph{Erasers}) satisfying the \textbf{strong Church--Rosser property}: if state \(G\) reduces to \(G_1\) in one step and to \(G_2\) in an independent step, both paths rejoin in at most one step. When an operator graph is restricted to exact integer rings (\texttt{H\_proc\ =\ 0}) and monotonic join-semilattice state merges, reduction order cannot alter the resulting \texttt{BLAKE3} digest---allowing independent tiles across \texttt{Apple}, \texttt{AMD}, \texttt{NVIDIA}, and \texttt{Qualcomm} nodes to evaluate concurrently with zero distributed locks.
+  \textbf{Strong Confluence as the Elimination of Distributed Locks.} In
+  Lafont's Interaction Combinators {[}15{]}, every computable function
+  reduces to local rewrites over three node kinds (\emph{Constructors},
+  \emph{Duplicators}, and \emph{Erasers}) satisfying the \textbf{strong
+  Church--Rosser property}: if state \(G\) reduces to \(G_1\) in one
+  step and to \(G_2\) in an independent step, both paths rejoin in at
+  most one step. When an operator graph is restricted to exact integer
+  rings (\texttt{H\_proc\ =\ 0}) and monotonic join-semilattice state
+  merges, reduction order cannot alter the resulting \texttt{BLAKE3}
+  digest---allowing independent tiles across \texttt{Apple},
+  \texttt{AMD}, \texttt{NVIDIA}, and \texttt{Qualcomm} nodes to evaluate
+  concurrently with zero distributed locks.
 \end{enumerate}
 
-Synthesizing these lineages isolates the exact gap Liquid Silicon closes: achieving \emph{Taalas-style zero-fetch kernel specialization}, \emph{NextSilicon-style live runtime hotspot solidification}, \emph{Mirage/ThunderKittens-style zero-launch SRAM residency}, and \emph{Lafont/CALM lock-free confluence} simultaneously across shipping commodity \texttt{Apple}, \texttt{AMD}, \texttt{NVIDIA}, \texttt{Qualcomm}, and \texttt{Arm} bare-metal silicon under \texttt{0}-bit deterministic agreement.
+Synthesizing these lineages isolates the exact gap Liquid Silicon
+closes: achieving \emph{Taalas-style zero-fetch kernel specialization},
+\emph{NextSilicon-style live runtime hotspot solidification},
+\emph{Mirage/ThunderKittens-style zero-launch SRAM residency}, and
+\emph{Lafont/CALM lock-free confluence} simultaneously across shipping
+commodity \texttt{Apple}, \texttt{AMD}, \texttt{NVIDIA},
+\texttt{Qualcomm}, and \texttt{Arm} bare-metal silicon under
+\texttt{0}-bit deterministic agreement.
 
 \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
 
-\subsection{3. Six Physical Levers of the Liquid Silicon Architecture}\label{six-physical-levers-of-the-liquid-silicon-architecture}
+\subsection{3. Six Physical Levers of the Liquid Silicon
+Architecture}\label{six-physical-levers-of-the-liquid-silicon-architecture}
 
-\subsubsection{\texorpdfstring{3.1 Lever 1 --- Collapsing the \texttt{31,532×} Deserialization and Kernel-Launch Tax}{3.1 Lever 1 --- Collapsing the 31,532× Deserialization and Kernel-Launch Tax}}\label{lever-1-collapsing-the-31532-deserialization-and-kernel-launch-tax}
+\subsubsection{\texorpdfstring{3.1 Lever 1 --- Collapsing the
+\texttt{31,532×} Deserialization and Kernel-Launch
+Tax}{3.1 Lever 1 --- Collapsing the 31,532× Deserialization and Kernel-Launch Tax}}\label{lever-1-collapsing-the-31532-deserialization-and-kernel-launch-tax}
 
-Even a multi-kilowatt accelerator running conventional \texttt{Linux\ +\ Python} inference stacks expends a dominant fraction of \texttt{batch\ =\ 1} wall-clock latency on host-to-device launch queues, \texttt{ioctl} transitions, \texttt{POSIX} file reads, and intermediate \texttt{HBM} round-trips. Liquid Silicon mounts operators directly as immutable \texttt{BLAKE3}-sealed extents inside the \texttt{WAIOS-SLS-ZC1} Single-Level Store (\texttt{WSLSZC01}), reducing \texttt{41,824\ B} cold tensor bind latency from \texttt{91.98\ µs} to \textbf{\texttt{2.92\ ns} (\texttt{31,532×} speedup, \texttt{0} heap bytes allocated)} on Apple Silicon (\texttt{Measured} {[}2{]}). Persistent tile workers across CPU cores, \texttt{Metal}/\texttt{Vulkan} \texttt{WGSL} workgroups, and \texttt{seL4} protection domains remain continuously resident on pinned ring buffers, replacing kernel-launch syscalls with sub-microsecond cache-line or doorbell notifications.
+Even a multi-kilowatt accelerator running conventional
+\texttt{Linux\ +\ Python} inference stacks expends a dominant fraction
+of \texttt{batch\ =\ 1} wall-clock latency on host-to-device launch
+queues, \texttt{ioctl} transitions, \texttt{POSIX} file reads, and
+intermediate \texttt{HBM} round-trips. Liquid Silicon mounts operators
+directly as immutable \texttt{BLAKE3}-sealed extents inside the
+\texttt{WAIOS-SLS-ZC1} Single-Level Store (\texttt{WSLSZC01}), reducing
+\texttt{41,824\ B} cold tensor bind latency from \texttt{91.98\ µs} to
+\textbf{\texttt{2.92\ ns} (\texttt{31,532×} speedup, \texttt{0} heap
+bytes allocated)} on Apple Silicon (\texttt{Measured} {[}2{]}).
+Persistent tile workers across CPU cores, \texttt{Metal}/\texttt{Vulkan}
+\texttt{WGSL} workgroups, and \texttt{seL4} protection domains remain
+continuously resident on pinned ring buffers, replacing kernel-launch
+syscalls with sub-microsecond cache-line or doorbell notifications.
 
-\subsubsection{\texorpdfstring{3.2 Lever 2 --- Algebraic Operator Morphing (\texttt{SIMD-LUT4} + Exact Pythagorean Givens-Butterfly)}{3.2 Lever 2 --- Algebraic Operator Morphing (SIMD-LUT4 + Exact Pythagorean Givens-Butterfly)}}\label{lever-2-algebraic-operator-morphing-simd-lut4-exact-pythagorean-givens-butterfly}
+\subsubsection{\texorpdfstring{3.2 Lever 2 --- Algebraic Operator
+Morphing (\texttt{SIMD-LUT4} + Exact Pythagorean
+Givens-Butterfly)}{3.2 Lever 2 --- Algebraic Operator Morphing (SIMD-LUT4 + Exact Pythagorean Givens-Butterfly)}}\label{lever-2-algebraic-operator-morphing-simd-lut4-exact-pythagorean-givens-butterfly}
 
-Rather than brute-forcing \(2N^2\) floating-point multiply-accumulates per dense projection, Liquid Silicon transforms both the algebraic operator complexity and its bit-width representation:
+Rather than brute-forcing \(2N^2\) floating-point multiply-accumulates
+per dense projection, Liquid Silicon transforms both the algebraic
+operator complexity and its bit-width representation:
 
 \[G_{\text{alg}}(N) = \underbrace{\frac{2N^2}{3N\log_2 N}}_{\text{Butterfly vs. Dense } (227.56\times \text{ at } N = 4096)} \times \underbrace{\frac{16\text{ bits}}{0.461\text{ BPW}}}_{\text{WAIOS SIMD-LUT4 } (34.71\times \text{ bandwidth})} \times \underbrace{\frac{O(N)}{O(1)}}_{\text{BinaryHV Associative Recall}}\]
 
-To guarantee \textbf{\texttt{0}-bit cross-vendor drift (\texttt{H\_proc\ =\ 0})} across \texttt{Metal}, \texttt{RADV\ Vulkan}, \texttt{NVIDIA\ Vulkan}, \texttt{Turnip\ Adreno\ Vulkan}, and bare-metal \texttt{no\_std} CPUs without trigonometric transcendental drift (\texttt{sin}/\texttt{cos} \texttt{ULP} discrepancies), \texttt{ExactButterflyOperator} restricts structured orthogonal mixing to \textbf{eight canonical integer Pythagorean Givens triples} \((a, b, c) \in \{(3,4,5), (4,3,5), (5,12,13), (12,5,13), (8,15,17), (7,24,25), (20,21,29), (9,40,41)\}\) satisfying \(a^2 + b^2 = c^2\). For any integer pair \((x, y) \in \mathbb{Z}^2\), the unscaled Givens map \((u, v) = (ax - by,\; bx + ay)\) satisfies exact quadratic \(L_2\) norm preservation over \(\mathbb{Z}\):
+To guarantee \textbf{\texttt{0}-bit cross-vendor drift
+(\texttt{H\_proc\ =\ 0})} across \texttt{Metal}, \texttt{RADV\ Vulkan},
+\texttt{NVIDIA\ Vulkan}, \texttt{Turnip\ Adreno\ Vulkan}, and bare-metal
+\texttt{no\_std} CPUs without trigonometric transcendental drift
+(\texttt{sin}/\texttt{cos} \texttt{ULP} discrepancies),
+\texttt{ExactButterflyOperator} restricts structured orthogonal mixing
+to \textbf{eight canonical integer Pythagorean Givens triples}
+\((a, b, c) \in \{(3,4,5), (4,3,5), (5,12,13), (12,5,13), (8,15,17), (7,24,25), (20,21,29), (9,40,41)\}\)
+satisfying \(a^2 + b^2 = c^2\). For any integer pair
+\((x, y) \in \mathbb{Z}^2\), the unscaled Givens map
+\((u, v) = (ax - by,\; bx + ay)\) satisfies exact quadratic \(L_2\) norm
+preservation over \(\mathbb{Z}\):
 
 \[u^2 + v^2 = (ax - by)^2 + (bx + ay)^2 = (a^2 + b^2)(x^2 + y^2) = c^2(x^2 + y^2)\]
 
-Inside \texttt{liquid\_butterfly.wgsl}, a \texttt{512\ ×\ 512} ternary \texttt{T-MAC} projection and all \(\log_2(512) = 9\) Pythagorean Givens-butterfly layers fuse into a single GPU compute dispatch operating entirely inside on-chip workgroup \texttt{SRAM} (\texttt{var\textless{}workgroup\textgreater{}\ smem:\ array\textless{}i32,\ 512\textgreater{}}, \textbf{\texttt{0} intermediate \texttt{HBM} or \texttt{DRAM} round-trips}).
+Inside \texttt{liquid\_butterfly.wgsl}, a \texttt{512\ ×\ 512} ternary
+\texttt{T-MAC} projection and all \(\log_2(512) = 9\) Pythagorean
+Givens-butterfly layers fuse into a single GPU compute dispatch
+operating entirely inside on-chip workgroup \texttt{SRAM}
+(\texttt{var\textless{}workgroup\textgreater{}\ smem:\ array\textless{}i32,\ 512\textgreater{}},
+\textbf{\texttt{0} intermediate \texttt{HBM} or \texttt{DRAM}
+round-trips}).
 
-\subsubsection{3.3 Lever 3 --- Live Runtime Solidification into ``Liquid Mill Cores''}\label{lever-3-live-runtime-solidification-into-liquid-mill-cores}
+\subsubsection{3.3 Lever 3 --- Live Runtime Solidification into ``Liquid
+Mill
+Cores''}\label{lever-3-live-runtime-solidification-into-liquid-mill-cores}
 
-Uniting runtime hotspot specialization with deterministic downward compilation (\texttt{waios-compile} + \texttt{ib\_vsilicon::Composer}), cold or novel tasks execute once on a high-capacity dense path (\(E_{\text{cold}}\)), after which the runtime extracts the deterministic operator trace, compiles a compact \texttt{SIMD-LUT4} + \texttt{ExactButterflyOperator} \textbf{Liquid Mill Core} (\(E_{\text{distill}}\)), verifies behavioral postcondition falsifiers against held-out witnesses, and atomically mounts the resulting \texttt{WAIOS-SLS-ZC1} extent. Over \(N \ge 2\) invocations (\(N = n_{\text{tail}} + 2\)), cumulative energy strictly beats static dense execution whenever:
+Uniting runtime hotspot specialization with deterministic downward
+compilation (\texttt{waios-compile} + \texttt{ib\_vsilicon::Composer}),
+cold or novel tasks execute once on a high-capacity dense path
+(\(E_{\text{cold}}\)), after which the runtime extracts the
+deterministic operator trace, compiles a compact \texttt{SIMD-LUT4} +
+\texttt{ExactButterflyOperator} \textbf{Liquid Mill Core}
+(\(E_{\text{distill}}\)), verifies behavioral postcondition falsifiers
+against held-out witnesses, and atomically mounts the resulting
+\texttt{WAIOS-SLS-ZC1} extent. Over \(N \ge 2\) invocations
+(\(N = n_{\text{tail}} + 2\)), cumulative energy strictly beats static
+dense execution whenever:
 
 \[E_{\text{cold}} + E_{\text{distill}} + (N - 1)\,E_{\text{mill}} < N \cdot E_{\text{cold}} \iff E_{\text{distill}} + (N - 1)\,E_{\text{mill}} < (N - 1)\,E_{\text{cold}}\]
 
-\subsubsection{\texorpdfstring{3.4 Lever 4 --- Future-Present Causal Speculation and Demmel \texttt{2.5D} Confluence}{3.4 Lever 4 --- Future-Present Causal Speculation and Demmel 2.5D Confluence}}\label{lever-4-future-present-causal-speculation-and-demmel-2.5d-confluence}
+\subsubsection{\texorpdfstring{3.4 Lever 4 --- Future-Present Causal
+Speculation and Demmel \texttt{2.5D}
+Confluence}{3.4 Lever 4 --- Future-Present Causal Speculation and Demmel 2.5D Confluence}}\label{lever-4-future-present-causal-speculation-and-demmel-2.5d-confluence}
 
-Physical electromagnetic propagation obeys \(v \approx 2 \times 10^8\text{ m/s}\) (\texttt{\textasciitilde{}5\ µs/km} in optical fiber), imposing \texttt{40–250\ ms} wide-area round-trip latencies on remote cloud \texttt{ASIC} calls. Liquid Silicon hides upstream arrival latency locally through \textbf{Future-Present Causal Speculation}:
+Physical electromagnetic propagation obeys
+\(v \approx 2 \times 10^8\text{ m/s}\)
+(\texttt{\textasciitilde{}5\ µs/km} in optical fiber), imposing
+\texttt{40–250\ ms} wide-area round-trip latencies on remote cloud
+\texttt{ASIC} calls. Liquid Silicon hides upstream arrival latency
+locally through \textbf{Future-Present Causal Speculation}:
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \textbf{Capability-bounded \(K = 4\) branch pre-evaluation.} While partial tokens, sensor frames, or \texttt{/v1/liquid/prefill} context bytes are still streaming, the runtime subdivides a root \texttt{Cinder} microjoule reserve \(R_0\) across \(K = 4\) isolated speculative sandboxes (\(4g \le R_0\)), pre-evaluating the top-\(K\) confluent continuations (\(s_0, s_1, s_2, s_3 \le g\)).
+  \textbf{Capability-bounded \(K = 4\) branch pre-evaluation.} While
+  partial tokens, sensor frames, or \texttt{/v1/liquid/prefill} context
+  bytes are still streaming, the runtime subdivides a root
+  \texttt{Cinder} microjoule reserve \(R_0\) across \(K = 4\) isolated
+  speculative sandboxes (\(4g \le R_0\)), pre-evaluating the top-\(K\)
+  confluent continuations (\(s_0, s_1, s_2, s_3 \le g\)).
 \item
-  \textbf{\texttt{WorldCommit} pointer swap and exact \texttt{I1} reclamation.} When the final trigger arrives, if continuation \(k^*\) matches, commit reduces to a nanosecond \texttt{WAIOS-SLS-ZC1} capability handle swap (\texttt{1.58–4.61\ µs} end-to-end commit), while unselected speculative arenas undergo zero-scrubbing (\texttt{zero\_and\_free}) and unspent microjoules return to the root reserve:
+  \textbf{\texttt{WorldCommit} pointer swap and exact \texttt{I1}
+  reclamation.} When the final trigger arrives, if continuation \(k^*\)
+  matches, commit reduces to a nanosecond \texttt{WAIOS-SLS-ZC1}
+  capability handle swap (\texttt{1.58–4.61\ µs} end-to-end commit),
+  while unselected speculative arenas undergo zero-scrubbing
+  (\texttt{zero\_and\_free}) and unspent microjoules return to the root
+  reserve:
 \end{enumerate}
 
 \[R_{\text{final}} + \sum_{k=0}^{3} s_k = \left(R_0 - 4g + \sum_{k=0}^{3}(g - s_k)\right) + \sum_{k=0}^{3} s_k = R_0\]
@@ -448,45 +939,112 @@ Physical electromagnetic propagation obeys \(v \approx 2 \times 10^8\text{ m/s}\
 \setcounter{enumi}{2}
 \tightlist
 \item
-  \textbf{Demmel \texttt{2.5D} replication + \texttt{CALM} semilattice mesh.} Across multi-node clusters, replicating immutable \texttt{BLAKE3}-addressed \texttt{SLS} extents across \(c\) memory-rich nodes reduces synchronization messages by \(c^{3/2}\) (\(c = 4 \implies 8\times\) message reduction {[}5{]}), while peer-to-peer \texttt{WLIQP2P1} state updates merge via an associative, commutative, idempotent (\texttt{ACI}) \texttt{CALM} semilattice (\texttt{calmMax} {[}18{]}) with \textbf{\texttt{0} coordinator hops and \texttt{0} global barriers}.
+  \textbf{Demmel \texttt{2.5D} replication + \texttt{CALM} semilattice
+  mesh.} Across multi-node clusters, replicating immutable
+  \texttt{BLAKE3}-addressed \texttt{SLS} extents across \(c\)
+  memory-rich nodes reduces synchronization messages by \(c^{3/2}\)
+  (\(c = 4 \implies 8\times\) message reduction {[}5{]}), while
+  peer-to-peer \texttt{WLIQP2P1} state updates merge via an associative,
+  commutative, idempotent (\texttt{ACI}) \texttt{CALM} semilattice
+  (\texttt{calmMax} {[}18{]}) with \textbf{\texttt{0} coordinator hops
+  and \texttt{0} global barriers}.
 \end{enumerate}
 
-\subsubsection{\texorpdfstring{3.5 Levers 5 \& 6 --- Six-Dimensional \texttt{OFDMA} Superimposition, Virtual Foundry, and Cross-Physics Composition}{3.5 Levers 5 \& 6 --- Six-Dimensional OFDMA Superimposition, Virtual Foundry, and Cross-Physics Composition}}\label{levers-5-6-six-dimensional-ofdma-superimposition-virtual-foundry-and-cross-physics-composition}
+\subsubsection{\texorpdfstring{3.5 Levers 5 \& 6 --- Six-Dimensional
+\texttt{OFDMA} Superimposition, Virtual Foundry, and Cross-Physics
+Composition}{3.5 Levers 5 \& 6 --- Six-Dimensional OFDMA Superimposition, Virtual Foundry, and Cross-Physics Composition}}\label{levers-5-6-six-dimensional-ofdma-superimposition-virtual-foundry-and-cross-physics-composition}
 
-Monolithic GPU allocation strands up to \texttt{80\%} of compute units during memory-bandwidth-bound phases. Liquid Silicon models every workload \(w\) and physical host \(h\) as six-dimensional non-negative resource vectors:
+Monolithic GPU allocation strands up to \texttt{80\%} of compute units
+during memory-bandwidth-bound phases. Liquid Silicon models every
+workload \(w\) and physical host \(h\) as six-dimensional non-negative
+resource vectors:
 
 \[\mathbf{r}(w) = \bigl(r_{\text{comp}},\, r_{\text{bw}},\, r_{\text{cap}},\, r_{\text{net}},\, r_{\text{joule}},\, r_{\text{therm}}\bigr) \in \mathbb{R}_{\ge 0}^6\]
 
-Whenever complementary virtual tiles occupy orthogonal subspaces---for example, co-scheduling a compute-dense \texttt{ExactButterflyOperator} tile alongside a memory-capacity-bound \texttt{10,000}-bit \texttt{BinaryHV} associative recall shard and a network-bound \texttt{WLIQP2P1} pipeline---the \texttt{OFDMA} placement engine packs \texttt{24} virtual accelerator tiles onto \texttt{6} physical hosts (\textbf{\texttt{4.00×} host density}) while respecting per-host thermal and microjoule envelopes:
+Whenever complementary virtual tiles occupy orthogonal subspaces---for
+example, co-scheduling a compute-dense \texttt{ExactButterflyOperator}
+tile alongside a memory-capacity-bound \texttt{10,000}-bit
+\texttt{BinaryHV} associative recall shard and a network-bound
+\texttt{WLIQP2P1} pipeline---the \texttt{OFDMA} placement engine packs
+\texttt{24} virtual accelerator tiles onto \texttt{6} physical hosts
+(\textbf{\texttt{4.00×} host density}) while respecting per-host thermal
+and microjoule envelopes:
 
 \[\forall h \in \{1, \dots, 6\}, \quad \sum_{w \in \mathcal{A}(h)} \mathbf{r}(w) \preceq \mathbf{C}(h)\]
 
-Architects can also invoke the \textbf{Virtual Foundry} (\texttt{Composer::search}), scanning \texttt{33,600} candidate \texttt{(Operator,\ PrecisionRing,\ BridgeLevel)} triplets in \texttt{397–803\ µs} and taping out a composite virtual die (\texttt{IS-Hyperion-X1-Liquid}, \texttt{17,152} effective \texttt{TOPS} combining sub-bit \texttt{LUT} cores, Pythagorean butterfly units, associative \texttt{BinaryHV} pools, \texttt{vQPU} state-vector slices, and \texttt{seL4} capability gates) in \textbf{\texttt{1.08–2.80\ µs}}. No semiconductor foundry can monolithically fabricate \texttt{0\ pJ} formal capability gates, \texttt{1\ TB} coherent associative \texttt{UMA} pools, \texttt{0.461\ BPW} \texttt{SIMD-LUT4} vaults, fused \texttt{WGSL} workgroup shaders, and hardware-signed Kulisch microjoule ledgers onto one physical reticle; Liquid Silicon composes them into one instruction-free virtual die.
+Architects can also invoke the \textbf{Virtual Foundry}
+(\texttt{Composer::search}), scanning \texttt{33,600} candidate
+\texttt{(Operator,\ PrecisionRing,\ BridgeLevel)} triplets in
+\texttt{397–803\ µs} and taping out a composite virtual die
+(\texttt{IS-Hyperion-X1-Liquid}, \texttt{17,152} effective \texttt{TOPS}
+combining sub-bit \texttt{LUT} cores, Pythagorean butterfly units,
+associative \texttt{BinaryHV} pools, \texttt{vQPU} state-vector slices,
+and \texttt{seL4} capability gates) in \textbf{\texttt{1.08–2.80\ µs}}.
+No semiconductor foundry can monolithically fabricate \texttt{0\ pJ}
+formal capability gates, \texttt{1\ TB} coherent associative
+\texttt{UMA} pools, \texttt{0.461\ BPW} \texttt{SIMD-LUT4} vaults, fused
+\texttt{WGSL} workgroup shaders, and hardware-signed Kulisch microjoule
+ledgers onto one physical reticle; Liquid Silicon composes them into one
+instruction-free virtual die.
 
-\subsubsection{\texorpdfstring{3.6 Zero-Retry Fault Healing (\texttt{RRNS} Six-Moduli Code + \texttt{3-of-4} Byzantine Quorum)}{3.6 Zero-Retry Fault Healing (RRNS Six-Moduli Code + 3-of-4 Byzantine Quorum)}}\label{zero-retry-fault-healing-rrns-six-moduli-code-3-of-4-byzantine-quorum}
+\subsubsection{\texorpdfstring{3.6 Zero-Retry Fault Healing
+(\texttt{RRNS} Six-Moduli Code + \texttt{3-of-4} Byzantine
+Quorum)}{3.6 Zero-Retry Fault Healing (RRNS Six-Moduli Code + 3-of-4 Byzantine Quorum)}}\label{zero-retry-fault-healing-rrns-six-moduli-code-3-of-4-byzantine-quorum}
 
-Operating across heterogeneous consumer, edge, and workstation nodes without datacenter error-correcting memory (\texttt{ECC}) requires deterministic protection against both single-lane \texttt{SRAM} bit flips and silent node corruption (\texttt{SDC}):
+Operating across heterogeneous consumer, edge, and workstation nodes
+without datacenter error-correcting memory (\texttt{ECC}) requires
+deterministic protection against both single-lane \texttt{SRAM} bit
+flips and silent node corruption (\texttt{SDC}):
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \textbf{Intra-node \texttt{RRNS} single-cycle fault location.} Scalar accumulators and control tags encode over six pairwise-coprime moduli \(\mathcal{M} = \{251, 253, 255, 256\} \cup \{241, 247\}\), spanning a four-channel dynamic range \(M_{\text{data}} = 251 \times 253 \times 255 \times 256 = 4{,}145{,}475{,}840\) with two redundant parity moduli (\texttt{241}, \texttt{247}) that locate and heal any single corrupted residue channel in one pass (\texttt{0} retries).
+  \textbf{Intra-node \texttt{RRNS} single-cycle fault location.} Scalar
+  accumulators and control tags encode over six pairwise-coprime moduli
+  \(\mathcal{M} = \{251, 253, 255, 256\} \cup \{241, 247\}\), spanning a
+  four-channel dynamic range
+  \(M_{\text{data}} = 251 \times 253 \times 255 \times 256 = 4{,}145{,}475{,}840\)
+  with two redundant parity moduli (\texttt{241}, \texttt{247}) that
+  locate and heal any single corrupted residue channel in one pass
+  (\texttt{0} retries).
 \item
-  \textbf{Inter-vendor \texttt{3-of-4} \texttt{BFT} digest quorum.} Because all four silicon vendors satisfy \texttt{H\_proc\ =\ 0} (\texttt{d\_Apple\ =\ d\_AMD\ =\ d\_NVIDIA\ =\ d\_Qualcomm\ =\ d\^{}*}), the deterministic selector \texttt{bftQuorum4(d\_0,\ d\_1,\ d\_2,\ d\_3)} recovers \texttt{some\ d\^{}*} whenever at most one vendor node suffers arbitrary Byzantine or silent-data-corruption faults:
+  \textbf{Inter-vendor \texttt{3-of-4} \texttt{BFT} digest quorum.}
+  Because all four silicon vendors satisfy \texttt{H\_proc\ =\ 0}
+  (\texttt{d\_Apple\ =\ d\_AMD\ =\ d\_NVIDIA\ =\ d\_Qualcomm\ =\ d\^{}*}),
+  the deterministic selector
+  \texttt{bftQuorum4(d\_0,\ d\_1,\ d\_2,\ d\_3)} recovers
+  \texttt{some\ d\^{}*} whenever at most one vendor node suffers
+  arbitrary Byzantine or silent-data-corruption faults:
 \end{enumerate}
 
 \[\forall d^*, r \in \mathbb{N}, \quad \operatorname{bftQuorum4}(r, d^*, d^*, d^*) = \operatorname{bftQuorum4}(d^*, r, d^*, d^*) = \operatorname{bftQuorum4}(d^*, d^*, r, d^*) = \operatorname{bftQuorum4}(d^*, d^*, d^*, r) = \operatorname{some}(d^*)\]
 
-Conventional floating-point clusters cannot run exact digest voting across vendors because \texttt{1–4\ ULP} rounding discrepancies make every vendor's output hash distinct even in the absence of hardware faults.
+Conventional floating-point clusters cannot run exact digest voting
+across vendors because \texttt{1–4\ ULP} rounding discrepancies make
+every vendor's output hash distinct even in the absence of hardware
+faults.
 
 \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
 
-\subsection{\texorpdfstring{4. Choice-Free \texttt{Lean\ 4.36.0} Mechanization and Bare-Metal \texttt{seL4} / \texttt{Cortex-M55} Containment}{4. Choice-Free Lean 4.36.0 Mechanization and Bare-Metal seL4 / Cortex-M55 Containment}}\label{choice-free-lean-4.36.0-mechanization-and-bare-metal-sel4-cortex-m55-containment}
+\subsection{\texorpdfstring{4. Choice-Free \texttt{Lean\ 4.36.0}
+Mechanization and Bare-Metal \texttt{seL4} / \texttt{Cortex-M55}
+Containment}{4. Choice-Free Lean 4.36.0 Mechanization and Bare-Metal seL4 / Cortex-M55 Containment}}\label{choice-free-lean-4.36.0-mechanization-and-bare-metal-sel4-cortex-m55-containment}
 
-\subsubsection{\texorpdfstring{4.1 Ten Constructive Theorems (\texttt{LiquidSiliconButterflyAndSpeculativeCinder.lean})}{4.1 Ten Constructive Theorems (LiquidSiliconButterflyAndSpeculativeCinder.lean)}}\label{ten-constructive-theorems-liquidsiliconbutterflyandspeculativecinder.lean}
+\subsubsection{\texorpdfstring{4.1 Thirteen Constructive Theorems
+(\texttt{LiquidSiliconButterflyAndSpeculativeCinder.lean})}{4.1 Thirteen Constructive Theorems (LiquidSiliconButterflyAndSpeculativeCinder.lean)}}\label{thirteen-constructive-theorems-liquidsiliconbutterflyandspeculativecinder.lean}
 
-Across Phase 3, Phase 4, Phase 5, and Phase 6, every algebraic, thermodynamic, fault-tolerance, online-plasticity, disaggregated \texttt{KV}-split, and gate-level \texttt{Verilog-2005} invariant of \texttt{waios-liquid} (\texttt{\#!{[}no\_std{]}}, \texttt{\#!{[}forbid(unsafe\_code){]}}) is constructively verified across \textbf{\texttt{10} theorems} in \texttt{Lean\ 4.36.0} (\texttt{WaiosProofs/LiquidSiliconButterflyAndSpeculativeCinder.lean}) with \textbf{\texttt{0} \texttt{sorry}, \texttt{0} \texttt{Classical.choice}, and \texttt{0} \texttt{Quot.sound}}:
+Across Phase 3, Phase 4, Phase 5, Phase 6, and Phase 7, every algebraic,
+thermodynamic, fault-tolerance, online-plasticity, disaggregated
+\texttt{KV}-split, gate-level \texttt{Verilog-2005}, zero-\texttt{DSP}
+\texttt{II\ =\ 1} \texttt{ASIC} pipeline, cross-endian wire bijection,
+and adaptive speculative multi-token collapse invariant of
+\texttt{waios-liquid} (\texttt{\#!{[}no\_std{]}},
+\texttt{\#!{[}forbid(unsafe\_code){]}}) is constructively verified
+across \textbf{\texttt{13} theorems} in \texttt{Lean\ 4.36.0}
+(\texttt{WaiosProofs/LiquidSiliconButterflyAndSpeculativeCinder.lean})
+with \textbf{\texttt{0} \texttt{sorry}, \texttt{0}
+\texttt{Classical.choice}, and \texttt{0} \texttt{Quot.sound}}:
 
 {\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}
@@ -505,57 +1063,173 @@ Axiom footprint
 \endhead
 \bottomrule\noalign{}
 \endlastfoot
-\texttt{pythagorean\_rotations\_all\_eight\_exact} & All \texttt{8} canonical Givens triples \texttt{(3,4,5)..(9,40,41)} satisfy \texttt{a\^{}2\ +\ b\^{}2\ =\ c\^{}2} & \texttt{{[}{]}} (\texttt{0} axioms) \\
-\texttt{pythagorean\_givens\_norm\_exact} & \(\forall a,b,c,x,y \in \mathbb{Z}\), \(a^2+b^2=c^2 \implies (ax-by)^2 + (bx+ay)^2 = c^2(x^2+y^2)\) & \texttt{{[}propext{]}} (\texttt{0} choice) \\
-\texttt{butterfly\_4096\_and\_demmel\_25d\_dominance} & At \(N=4096\), \texttt{ExactButterflyOperator} uses \texttt{147,456} ops vs.~\texttt{33,554,432} dense ops (\texttt{\textgreater{}\ 227×} cut); \(c=4\) \texttt{2.5D} cuts \texttt{800} sync messages to \texttt{100} (\texttt{8×}) & \texttt{{[}{]}} (\texttt{0} axioms) \\
-\texttt{speculative\_cinder\_worldcommit\_and\_millcore\_dominance} & Exact \texttt{I1} conservation \texttt{rootFinal\ +\ spentTotal\ =\ root0} across \(K=4\) speculative \texttt{WorldCommit} reclamation + strict Mill-Core energy dominance & \texttt{{[}propext{]}} (\texttt{0} choice) \\
-\texttt{calm\_semilattice\_aci\_zero\_barrier} & \texttt{calmMax} over \texttt{Nat} is associative, commutative, and idempotent (\texttt{ACI}), guaranteeing lock-free convergence under arbitrary packet reordering/duplication & \texttt{{[}{]}} (\texttt{0} axioms) \\
-\texttt{rrns\_six\_moduli\_pairwise\_coprime\_and\_range} & All \texttt{15} pairs of \texttt{\{241,\ 247,\ 251,\ 253,\ 255,\ 256\}} have \(\gcd = 1\) (\texttt{4,145,475,840} dynamic range) & \texttt{{[}{]}} (\texttt{0} axioms) \\
-\texttt{bft\_four\_vendor\_quorum\_heals\_any\_single\_fault} & \texttt{bftQuorum4} heals any single rogue or silent-data-corruption vendor slot (\texttt{detected\_byzantine\_slot\ =\ 2}) in \texttt{0} retries & \texttt{{[}propext{]}} (\texttt{0} choice) \\
-\texttt{thermodynamic\_heterogeneous\_router\_strictly\_dominates\_static} & Impedance-matched \texttt{SLA} routing (\texttt{2.56\ J} fleet vs.~\texttt{4.10\ J} \texttt{AMD\ Zen\ 5} static = \texttt{1.60×} lower joules across \texttt{100} \texttt{SLA} requests) strictly dominates any single static host & \texttt{{[}{]}} (\texttt{0} axioms) \\
-\texttt{plastic\_lora\_overlay\_i64\_headroom\_and\_rollback\_exact} & Online \texttt{Titans} integer \texttt{LoRA} overlay worst-case accumulator \texttt{68,182,605,824\ \textless{}\ i64::MAX} (\texttt{\textgreater{}\ 1.35\ ×\ 10\^{}8×} headroom) and exact \texttt{O(1)} Cinder rollback to read-only base silicon & \texttt{{[}{]}} (\texttt{0} axioms) \\
-\texttt{disaggregated\_prefill\_decode\_kv\_split\_exact} \& \texttt{verilog\_rtl\_ternary\_pe\_matches\_software\_exact} & Cross-vendor disaggregated \texttt{WLIQKV01} \texttt{Prefill\ -\textgreater{}\ Decode} \texttt{KV} split equals monolithic execution bit-for-bit, and \texttt{5}-stage pipelined \texttt{Verilog-2005} \texttt{liquid\_silicon\_pe} matches Rust golden arithmetic identically & \texttt{{[}propext{]}} (\texttt{0} choice) \\
+\texttt{pythagorean\_rotations\_all\_eight\_exact} & All \texttt{8}
+canonical Givens triples \texttt{(3,4,5)..(9,40,41)} satisfy
+\texttt{a\^{}2\ +\ b\^{}2\ =\ c\^{}2} & \texttt{{[}{]}} (\texttt{0}
+axioms) \\
+\texttt{pythagorean\_givens\_norm\_exact} &
+\(\forall a,b,c,x,y \in \mathbb{Z}\),
+\(a^2+b^2=c^2 \implies (ax-by)^2 + (bx+ay)^2 = c^2(x^2+y^2)\) &
+\texttt{{[}propext{]}} (\texttt{0} choice) \\
+\texttt{butterfly\_4096\_and\_demmel\_25d\_dominance} & At \(N=4096\),
+\texttt{ExactButterflyOperator} uses \texttt{147,456} ops
+vs.~\texttt{33,554,432} dense ops (\texttt{\textgreater{}\ 227×} cut);
+\(c=4\) \texttt{2.5D} cuts \texttt{800} sync messages to \texttt{100}
+(\texttt{8×}) & \texttt{{[}{]}} (\texttt{0} axioms) \\
+\texttt{speculative\_cinder\_worldcommit\_and\_millcore\_dominance} &
+Exact \texttt{I1} conservation
+\texttt{rootFinal\ +\ spentTotal\ =\ root0} across \(K=4\) speculative
+\texttt{WorldCommit} reclamation + strict Mill-Core energy dominance &
+\texttt{{[}propext{]}} (\texttt{0} choice) \\
+\texttt{calm\_semilattice\_aci\_zero\_barrier} & \texttt{calmMax} over
+\texttt{Nat} is associative, commutative, and idempotent (\texttt{ACI}),
+guaranteeing lock-free convergence under arbitrary packet
+reordering/duplication & \texttt{{[}{]}} (\texttt{0} axioms) \\
+\texttt{rrns\_six\_moduli\_pairwise\_coprime\_and\_range} & All
+\texttt{15} pairs of \texttt{\{241,\ 247,\ 251,\ 253,\ 255,\ 256\}} have
+\(\gcd = 1\) (\texttt{4,145,475,840} dynamic range) & \texttt{{[}{]}}
+(\texttt{0} axioms) \\
+\texttt{bft\_four\_vendor\_quorum\_heals\_any\_single\_fault} &
+\texttt{bftQuorum4} heals any single rogue or silent-data-corruption
+vendor slot (\texttt{detected\_byzantine\_slot\ =\ 2}) in \texttt{0}
+retries & \texttt{{[}propext{]}} (\texttt{0} choice) \\
+\texttt{thermodynamic\_heterogeneous\_router\_strictly\_dominates\_static}
+& Impedance-matched \texttt{SLA} routing (\texttt{2.56\ J} fleet
+vs.~\texttt{4.10\ J} \texttt{AMD\ Zen\ 5} static = \texttt{1.60×} lower
+joules across \texttt{100} \texttt{SLA} requests) strictly dominates any
+single static host & \texttt{{[}{]}} (\texttt{0} axioms) \\
+\texttt{plastic\_lora\_overlay\_i64\_headroom\_and\_rollback\_exact} &
+Online \texttt{Titans} integer \texttt{LoRA} overlay worst-case
+accumulator \texttt{68,182,605,824\ \textless{}\ i64::MAX}
+(\texttt{\textgreater{}\ 1.35\ ×\ 10\^{}8×} headroom) and exact
+\texttt{O(1)} Cinder rollback to read-only base silicon &
+\texttt{{[}{]}} (\texttt{0} axioms) \\
+\texttt{disaggregated\_prefill\_decode\_kv\_split\_exact} \&
+\texttt{verilog\_rtl\_ternary\_pe\_matches\_software\_exact} &
+Cross-vendor disaggregated \texttt{WLIQKV01}
+\texttt{Prefill\ -\textgreater{}\ Decode} \texttt{KV} split equals
+monolithic execution bit-for-bit, and \texttt{5}-stage pipelined
+\texttt{Verilog-2005} \texttt{liquid\_silicon\_pe} matches Rust golden
+arithmetic identically & \texttt{{[}propext{]}} (\texttt{0} choice) \\
+\texttt{speculative\_draft\_verify\_lossless\_and\_latency\_dominance} &
+Lossless \(K = 4\) speculative draft-and-verify token/KV equivalence
+against serial decode plus strict latency dominance once \texttt{Titans}
+adaptation lifts acceptance to \texttt{100\%} & \texttt{{[}{]}}
+(\texttt{0} axioms) \\
+\texttt{canonical\_le32\_wire\_bijection\_endian\_invariant} & Canonical
+little-endian \texttt{le32} \texttt{WAIOS-SLS-ZC1} wire encoding forms
+an exact bijection invariant across
+\texttt{\{32-bit,\ 64-bit\}\ ×\ \{LSB,\ MSB\}} hosts (\texttt{s390x},
+\texttt{powerpc64}, \texttt{riscv64gc}, \texttt{armv7},
+\texttt{riscv32imac}, \texttt{wasm32}) & \texttt{{[}propext{]}}
+(\texttt{0} choice) \\
+\texttt{pipelined\_ii1\_ternary\_asic\_cycle\_and\_zero\_dsp\_dominance}
+& \texttt{3}-stage \texttt{II\ =\ 1} \texttt{liquid\_mill\_asic\_pe}
+completes \(B\) vectors in \(B + 2\) cycles with \texttt{0} \texttt{DSP}
+multiplier blocks (\texttt{0} \texttt{DSP48E1}, \texttt{0}
+\texttt{SB\_MAC16}), matching software reference lanes identically &
+\texttt{{[}propext{]}} (\texttt{0} choice) \\
 \end{longtable}
 }
 
-\subsubsection{\texorpdfstring{4.2 Cold-Booted Bare-Metal \texttt{seL4\ Microkit\ 2.1.0} (\texttt{aarch64-unknown-none}) and \texttt{Arm\ Cortex-M55}}{4.2 Cold-Booted Bare-Metal seL4 Microkit 2.1.0 (aarch64-unknown-none) and Arm Cortex-M55}}\label{cold-booted-bare-metal-sel4-microkit-2.1.0-aarch64-unknown-none-and-arm-cortex-m55}
+\subsubsection{\texorpdfstring{4.2 Cold-Booted Bare-Metal
+\texttt{seL4\ Microkit\ 2.1.0} (\texttt{aarch64-unknown-none}) and
+\texttt{Arm\ Cortex-M55}}{4.2 Cold-Booted Bare-Metal seL4 Microkit 2.1.0 (aarch64-unknown-none) and Arm Cortex-M55}}\label{cold-booted-bare-metal-sel4-microkit-2.1.0-aarch64-unknown-none-and-arm-cortex-m55}
 
-To verify that Liquid Silicon requires zero \texttt{POSIX} runtime, zero heap allocator, and zero privileged writable shared memory, the unmodified \texttt{\#!{[}no\_std{]}} \texttt{waios-liquid} crate was compiled to four restricted targets (\texttt{riscv32imac-unknown-none-elf}, \texttt{wasm32-wasip1}, \texttt{thumbv8m.main-none-eabi}, and \texttt{aarch64-unknown-none}) and cold-booted inside \texttt{seL4\ Microkit\ 2.1.0} (\texttt{crates/waios-liquid/baremetal/verify\_baremetal.sh}, \texttt{Measured}):
+To verify that Liquid Silicon requires zero \texttt{POSIX} runtime, zero
+heap allocator, and zero privileged writable shared memory, the
+unmodified \texttt{\#!{[}no\_std{]}} \texttt{waios-liquid} crate was
+compiled to four restricted targets
+(\texttt{riscv32imac-unknown-none-elf}, \texttt{wasm32-wasip1},
+\texttt{thumbv8m.main-none-eabi}, and \texttt{aarch64-unknown-none}) and
+cold-booted inside \texttt{seL4\ Microkit\ 2.1.0}
+(\texttt{crates/waios-liquid/baremetal/verify\_baremetal.sh},
+\texttt{Measured}):
 
 \begin{itemize}
 \tightlist
 \item
-  \textbf{\texttt{Arm\ Cortex-M55} firmware (\texttt{thumbv8m.main-none-eabi}):} Compiles cleanly into a \texttt{5,942,740\ B} static embedded archive (\texttt{libliquid\_fw.a}) with \texttt{\#!{[}forbid(unsafe\_code){]}}.
+  \textbf{\texttt{Arm\ Cortex-M55} firmware
+  (\texttt{thumbv8m.main-none-eabi}):} Compiles cleanly into a
+  \texttt{5,942,740\ B} static embedded archive
+  (\texttt{libliquid\_fw.a}) with
+  \texttt{\#!{[}forbid(unsafe\_code){]}}.
 \item
-  \textbf{\texttt{seL4\ Microkit\ 2.1.0} two-PD hypervisor image (\texttt{loader.img}, \texttt{9,253,036\ B}, \texttt{1,780} static \texttt{CapDL} objects):} Boots \texttt{liquid\_root\_pd} (\texttt{priority\ =\ 200}) alongside a passive \texttt{liquid\_mill\_pd} (\texttt{priority\ =\ 252}) granted \textbf{zero writable shared memory mappings} (\texttt{perms\ =\ "r"} on the \texttt{2,880\ B} \texttt{WAIOS-SLS-ZC1} extent). Invoked over synchronous \texttt{MCS} \texttt{microkit\_ppcall} (\texttt{240,750} \texttt{CNTPCT\_EL0} ticks), \texttt{liquid\_mill\_pd} executes \texttt{SIMD-LUT4} + \texttt{ExactButterflyOperator} and returns \texttt{BLAKE3} digest \texttt{c8a89b2d3cca8f9a8443b04e804b43c0ec0637c05a4945791f7f5864a0252966}---matching userspace macOS and Linux hosts bit-for-bit (\texttt{matches\_userspace\_bit\_exact\ =\ true}), while \texttt{Sel4UntypedArena} \texttt{revoke\_cdt\_and\_zeroize} scrubs all \texttt{5,696} frame bytes (\texttt{0} residual non-zero bytes) and \texttt{IommuSkyTensorTable} blocks rogue writes and out-of-bounds \texttt{DMA} reads.
+  \textbf{\texttt{seL4\ Microkit\ 2.1.0} two-PD hypervisor image
+  (\texttt{loader.img}, \texttt{9,253,036\ B}, \texttt{1,780} static
+  \texttt{CapDL} objects):} Boots \texttt{liquid\_root\_pd}
+  (\texttt{priority\ =\ 200}) alongside a passive
+  \texttt{liquid\_mill\_pd} (\texttt{priority\ =\ 252}) granted
+  \textbf{zero writable shared memory mappings} (\texttt{perms\ =\ "r"}
+  on the \texttt{2,880\ B} \texttt{WAIOS-SLS-ZC1} extent). Invoked over
+  synchronous \texttt{MCS} \texttt{microkit\_ppcall} (\texttt{240,750}
+  \texttt{CNTPCT\_EL0} ticks), \texttt{liquid\_mill\_pd} executes
+  \texttt{SIMD-LUT4} + \texttt{ExactButterflyOperator} and returns
+  \texttt{BLAKE3} digest
+  \texttt{c8a89b2d3cca8f9a8443b04e804b43c0ec0637c05a4945791f7f5864a0252966}---matching
+  userspace macOS and Linux hosts bit-for-bit
+  (\texttt{matches\_userspace\_bit\_exact\ =\ true}), while
+  \texttt{Sel4UntypedArena} \texttt{revoke\_cdt\_and\_zeroize} scrubs
+  all \texttt{5,696} frame bytes (\texttt{0} residual non-zero bytes)
+  and \texttt{IommuSkyTensorTable} blocks rogue writes and out-of-bounds
+  \texttt{DMA} reads.
 \end{itemize}
 
 \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
 
-\subsection{\texorpdfstring{5. Four-Vendor Empirical Evaluation Across \texttt{Apple}, \texttt{AMD}, \texttt{NVIDIA}, and \texttt{Qualcomm}}{5. Four-Vendor Empirical Evaluation Across Apple, AMD, NVIDIA, and Qualcomm}}\label{four-vendor-empirical-evaluation-across-apple-amd-nvidia-and-qualcomm}
+\subsection{\texorpdfstring{5. Four-Vendor Empirical Evaluation Across
+\texttt{Apple}, \texttt{AMD}, \texttt{NVIDIA}, and
+\texttt{Qualcomm}}{5. Four-Vendor Empirical Evaluation Across Apple, AMD, NVIDIA, and Qualcomm}}\label{four-vendor-empirical-evaluation-across-apple-amd-nvidia-and-qualcomm}
 
-We evaluated the complete \texttt{waios-liquid} benchmark suite (\texttt{1,000} iterations on server/workstation hosts, \texttt{500} iterations on \texttt{1.65\ W} \texttt{QCM6490} edge silicon), live cross-node \texttt{WLIQP2P1} teleportation, OpenAI-compatible HTTP gateway solidification, and simultaneous \texttt{4}-vendor cluster quorum across four physical architectures (\texttt{Measured}, \texttt{Signed\ Provenance\ ·\ Self-Checked}):
+We evaluated the complete \texttt{waios-liquid} benchmark suite
+(\texttt{1,000} iterations on server/workstation hosts, \texttt{500}
+iterations on \texttt{1.65\ W} \texttt{QCM6490} edge silicon), live
+cross-node \texttt{WLIQP2P1} teleportation, OpenAI-compatible HTTP
+gateway solidification, and simultaneous \texttt{4}-vendor cluster
+quorum across four physical architectures (\texttt{Measured},
+\texttt{Signed\ Provenance\ ·\ Self-Checked}):
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \textbf{\texttt{Apple\ M3\ Ultra} (\texttt{build}):} \texttt{ARM64} + \texttt{Apple\ Metal} GPU + \texttt{XNU\ AMU} on-die energy counters (\texttt{reported\_j}).
+  \textbf{\texttt{Apple\ M3\ Ultra} (\texttt{build}):} \texttt{ARM64} +
+  \texttt{Apple\ Metal} GPU + \texttt{XNU\ AMU} on-die energy counters
+  (\texttt{reported\_j}).
 \item
-  \textbf{\texttt{AMD\ Zen\ 5} (\texttt{fw2}):} \texttt{x86\_64} + \texttt{AMD\ Radeon\ 8060S} (\texttt{RADV\ Vulkan}) + \texttt{Linux\ RAPL} \& \texttt{amdgpu\ hwmon} counters (\texttt{reported\_j}).
+  \textbf{\texttt{AMD\ Zen\ 5} (\texttt{fw2}):} \texttt{x86\_64} +
+  \texttt{AMD\ Radeon\ 8060S} (\texttt{RADV\ Vulkan}) +
+  \texttt{Linux\ RAPL} \& \texttt{amdgpu\ hwmon} counters
+  (\texttt{reported\_j}).
 \item
-  \textbf{\texttt{NVIDIA\ Jetson\ AGX\ Thor} (\texttt{thor}):} \texttt{ARM64} + \texttt{Blackwell} GPU (\texttt{Vulkan\ 595.78}) + external \texttt{TI\ INA238} DC rail shunt (\texttt{measured\_j}).
+  \textbf{\texttt{NVIDIA\ Jetson\ AGX\ Thor} (\texttt{thor}):}
+  \texttt{ARM64} + \texttt{Blackwell} GPU (\texttt{Vulkan\ 595.78}) +
+  external \texttt{TI\ INA238} DC rail shunt (\texttt{measured\_j}).
 \item
-  \textbf{\texttt{Qualcomm\ QCM6490} (\texttt{Particle\ Tachyon}):} \texttt{ARM64} (\texttt{Kryo\ 670}) + \texttt{Adreno\ 643} (\texttt{Mesa\ Turnip\ Vulkan\ 1.3}) + \texttt{qcom-battmgr} \texttt{PMIC} (\texttt{1.65\ W} envelope, \texttt{measured\_j}).
+  \textbf{\texttt{Qualcomm\ QCM6490} (\texttt{Particle\ Tachyon}):}
+  \texttt{ARM64} (\texttt{Kryo\ 670}) + \texttt{Adreno\ 643}
+  (\texttt{Mesa\ Turnip\ Vulkan\ 1.3}) + \texttt{qcom-battmgr}
+  \texttt{PMIC} (\texttt{1.65\ W} envelope, \texttt{measured\_j}).
 \end{enumerate}
 
 \begin{center}
 \openiefig{../../figures/liquid-silicon/four-vendor-megakernel-and-millcore.png}{0.95}{https://research.openie.dev/figures/liquid-silicon/four-vendor-megakernel-and-millcore.svg}
 \end{center}
 
-\emph{Figure 2. Left: Simultaneous four-vendor CPU/GPU + bare-metal \texttt{seL4} quorum (\texttt{H\_proc\ =\ 0}) on \texttt{512\ ×\ 512} \texttt{batch\ =\ 64} fused workgroup-SRAM \texttt{T-MAC\ +\ 9-Layer\ Butterfly} (\texttt{75c803d6...}) and \texttt{128\ ×\ 128} Mill Core (\texttt{c8a89b2d...}). Right: Per-host latency and energy ratios keeping \texttt{TI\ INA238} / \texttt{PMIC} \texttt{measured\_j} orthogonal to \texttt{XNU\ AMU} and \texttt{Linux\ RAPL} \texttt{reported\_j}. A \href{https://research.openie.dev/figures/liquid-silicon/four-vendor-megakernel-and-millcore.png}{PNG copy} is provided.}
+\emph{Figure 2. Left: Simultaneous four-vendor CPU/GPU + bare-metal
+\texttt{seL4} quorum (\texttt{H\_proc\ =\ 0}) on \texttt{512\ ×\ 512}
+\texttt{batch\ =\ 64} fused workgroup-SRAM
+\texttt{T-MAC\ +\ 9-Layer\ Butterfly} (\texttt{75c803d6...}) and
+\texttt{128\ ×\ 128} Mill Core (\texttt{c8a89b2d...}). Right: Per-host
+latency and energy ratios keeping \texttt{TI\ INA238} / \texttt{PMIC}
+\texttt{measured\_j} orthogonal to \texttt{XNU\ AMU} and
+\texttt{Linux\ RAPL} \texttt{reported\_j}. A
+\href{https://research.openie.dev/figures/liquid-silicon/four-vendor-megakernel-and-millcore.png}{PNG
+copy} is provided.}
 
-\subsubsection{\texorpdfstring{5.1 Multi-Host Benchmark Telemetry (\texttt{H1} to \texttt{H4} Verification)}{5.1 Multi-Host Benchmark Telemetry (H1 to H4 Verification)}}\label{multi-host-benchmark-telemetry-h1-to-h4-verification}
+\subsubsection{\texorpdfstring{5.1 Multi-Host Benchmark Telemetry
+(\texttt{H1} to \texttt{H4}
+Verification)}{5.1 Multi-Host Benchmark Telemetry (H1 to H4 Verification)}}\label{multi-host-benchmark-telemetry-h1-to-h4-verification}
 
 {\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}
@@ -583,34 +1257,123 @@ Cross-vendor \texttt{BLAKE3} (\texttt{H\_proc\ =\ 0})
 \endhead
 \bottomrule\noalign{}
 \endlastfoot
-\textbf{1 · Future-Present Commit (\texttt{K\ =\ 4}, \texttt{H3})} & \textbf{\texttt{3.85\ µs}} (\texttt{8.2\ µJ/op} \texttt{reported\_j}) & \textbf{\texttt{3.45\ µs}} (\texttt{400\ µJ/op} \texttt{reported\_j}) & \textbf{\texttt{3.79\ µs}} (\texttt{225\ µJ/op} \texttt{measured\_j}) & \textbf{\texttt{4.61\ µs}} (\texttt{21.72×} vs.~cold) & \texttt{2b27c5fbaa181c67...} (\textbf{4/4 Exact}) \\
-\textbf{vs.~Local Reactive / \texttt{45\ ms} Cloud WAN} & \texttt{14.58×} (\texttt{17.76×} J) / \textbf{\texttt{11,679×}} & \texttt{14.79×} (\texttt{10.10×} J) / \textbf{\texttt{13,055×}} & \texttt{23.40×} (\texttt{16.80×} J) / \textbf{\texttt{11,886×}} & \texttt{21.72×} (\texttt{13.90×} J) / \textbf{\texttt{9,770×}} & \texttt{I1} conserved; \texttt{3,000} branches scrubbed \\
-\textbf{2 · Persistent 5-Paradigm Megakernel (\texttt{H1})} & \textbf{\texttt{27.32\ µs/pass}} (\texttt{100\ µJ} \texttt{reported\_j}) & \textbf{\texttt{39.38\ µs/pass}} (\texttt{3.11\ mJ} \texttt{reported\_j}) & \textbf{\texttt{53.62\ µs/pass}} (\texttt{2.35\ mJ} \texttt{measured\_j}) & \textbf{\texttt{71.55×} speedup} & \texttt{8bf11de97ca9332a...} (\textbf{4/4 Exact}) \\
-\textbf{vs.~Fragmented Stack (\texttt{JSON} + Barriers)} & \textbf{\texttt{114.74×} faster} / \texttt{123.70×} lower J & \textbf{\texttt{81.17×} faster} / \texttt{65.70×} lower J & \textbf{\texttt{77.80×} faster} / \textbf{\texttt{76.20×} lower \texttt{measured\_j}} & \textbf{\texttt{71.55×} faster} / \textbf{\texttt{61.65×} lower \texttt{measured\_j}} & \texttt{0} \texttt{JSON} · \texttt{0} syscalls · \texttt{0} barriers \\
-\textbf{\texttt{2048}-dim Butterfly vs.~Dense \(O(N^2)\)} & \texttt{19.6\ µs} vs.~\texttt{2,975\ µs} (\textbf{\texttt{151.55×}}) & \texttt{118.8\ µs} vs.~\texttt{1,712\ µs} (\textbf{\texttt{14.40×}}) & \texttt{86.9\ µs} vs.~\texttt{5,024\ µs} (\textbf{\texttt{57.80×}}) & \texttt{0}-bit \texttt{Int} Givens exactness & \texttt{14.50×–78.85×} lower J \\
-\textbf{3 · Solidified Liquid Mill Core (\texttt{H2})} & \textbf{\texttt{25.99\ µs}} (\textbf{\texttt{53.00×}}, \texttt{39.68×} J) & \textbf{\texttt{30.94\ µs}} (\textbf{\texttt{33.14×}}, \texttt{33.30×} J) & \textbf{\texttt{50.70\ µs}} (\textbf{\texttt{47.60×}}, \textbf{\texttt{42.10×} \texttt{measured\_j}}) & \textbf{\texttt{44.06×} speedup} (\textbf{\texttt{50.10×} \texttt{measured\_j}}) & \texttt{886f9f5a5814cdd7...} (\textbf{4/4 Exact}) \\
-\textbf{4 · 6D \texttt{OFDMA} + \texttt{CALM} Mesh (\texttt{H4})} & \texttt{4.00×} density · \texttt{200/200} \texttt{CALM} & \texttt{4.00×} density · \texttt{200/200} \texttt{CALM} & \texttt{4.00×} density · \texttt{200/200} \texttt{CALM} & \texttt{4.00×} density · \texttt{200/200} \texttt{CALM} & \texttt{39ed1afce9cc10b3...} (\textbf{4/4 Exact}) \\
-\textbf{5 · Virtual Foundry (\texttt{IS-Hyperion-X1})} & \textbf{\texttt{1,584\ ns}} (\texttt{397\ µs} \texttt{33.6k} scan) & \textbf{\texttt{1,082\ ns}} (\texttt{510\ µs} \texttt{33.6k} scan) & \textbf{\texttt{2,796\ ns}} (\texttt{803\ µs} \texttt{33.6k} scan) & \textbf{\texttt{1,614\ ns}} tape-out & \texttt{8d3cf0aff7c26397...} (\textbf{4/4 Exact}) \\
+\textbf{1 · Future-Present Commit (\texttt{K\ =\ 4}, \texttt{H3})} &
+\textbf{\texttt{3.85\ µs}} (\texttt{8.2\ µJ/op} \texttt{reported\_j}) &
+\textbf{\texttt{3.45\ µs}} (\texttt{400\ µJ/op} \texttt{reported\_j}) &
+\textbf{\texttt{3.79\ µs}} (\texttt{225\ µJ/op} \texttt{measured\_j}) &
+\textbf{\texttt{4.61\ µs}} (\texttt{21.72×} vs.~cold) &
+\texttt{2b27c5fbaa181c67...} (\textbf{4/4 Exact}) \\
+\textbf{vs.~Local Reactive / \texttt{45\ ms} Cloud WAN} &
+\texttt{14.58×} (\texttt{17.76×} J) / \textbf{\texttt{11,679×}} &
+\texttt{14.79×} (\texttt{10.10×} J) / \textbf{\texttt{13,055×}} &
+\texttt{23.40×} (\texttt{16.80×} J) / \textbf{\texttt{11,886×}} &
+\texttt{21.72×} (\texttt{13.90×} J) / \textbf{\texttt{9,770×}} &
+\texttt{I1} conserved; \texttt{3,000} branches scrubbed \\
+\textbf{2 · Persistent 5-Paradigm Megakernel (\texttt{H1})} &
+\textbf{\texttt{27.32\ µs/pass}} (\texttt{100\ µJ} \texttt{reported\_j})
+& \textbf{\texttt{39.38\ µs/pass}} (\texttt{3.11\ mJ}
+\texttt{reported\_j}) & \textbf{\texttt{53.62\ µs/pass}}
+(\texttt{2.35\ mJ} \texttt{measured\_j}) & \textbf{\texttt{71.55×}
+speedup} & \texttt{8bf11de97ca9332a...} (\textbf{4/4 Exact}) \\
+\textbf{vs.~Fragmented Stack (\texttt{JSON} + Barriers)} &
+\textbf{\texttt{114.74×} faster} / \texttt{123.70×} lower J &
+\textbf{\texttt{81.17×} faster} / \texttt{65.70×} lower J &
+\textbf{\texttt{77.80×} faster} / \textbf{\texttt{76.20×} lower
+\texttt{measured\_j}} & \textbf{\texttt{71.55×} faster} /
+\textbf{\texttt{61.65×} lower \texttt{measured\_j}} & \texttt{0}
+\texttt{JSON} · \texttt{0} syscalls · \texttt{0} barriers \\
+\textbf{\texttt{2048}-dim Butterfly vs.~Dense \(O(N^2)\)} &
+\texttt{19.6\ µs} vs.~\texttt{2,975\ µs} (\textbf{\texttt{151.55×}}) &
+\texttt{118.8\ µs} vs.~\texttt{1,712\ µs} (\textbf{\texttt{14.40×}}) &
+\texttt{86.9\ µs} vs.~\texttt{5,024\ µs} (\textbf{\texttt{57.80×}}) &
+\texttt{0}-bit \texttt{Int} Givens exactness & \texttt{14.50×–78.85×}
+lower J \\
+\textbf{3 · Solidified Liquid Mill Core (\texttt{H2})} &
+\textbf{\texttt{25.99\ µs}} (\textbf{\texttt{53.00×}}, \texttt{39.68×}
+J) & \textbf{\texttt{30.94\ µs}} (\textbf{\texttt{33.14×}},
+\texttt{33.30×} J) & \textbf{\texttt{50.70\ µs}}
+(\textbf{\texttt{47.60×}}, \textbf{\texttt{42.10×}
+\texttt{measured\_j}}) & \textbf{\texttt{44.06×} speedup}
+(\textbf{\texttt{50.10×} \texttt{measured\_j}}) &
+\texttt{886f9f5a5814cdd7...} (\textbf{4/4 Exact}) \\
+\textbf{4 · 6D \texttt{OFDMA} + \texttt{CALM} Mesh (\texttt{H4})} &
+\texttt{4.00×} density · \texttt{200/200} \texttt{CALM} & \texttt{4.00×}
+density · \texttt{200/200} \texttt{CALM} & \texttt{4.00×} density ·
+\texttt{200/200} \texttt{CALM} & \texttt{4.00×} density ·
+\texttt{200/200} \texttt{CALM} & \texttt{39ed1afce9cc10b3...}
+(\textbf{4/4 Exact}) \\
+\textbf{5 · Virtual Foundry (\texttt{IS-Hyperion-X1})} &
+\textbf{\texttt{1,584\ ns}} (\texttt{397\ µs} \texttt{33.6k} scan) &
+\textbf{\texttt{1,082\ ns}} (\texttt{510\ µs} \texttt{33.6k} scan) &
+\textbf{\texttt{2,796\ ns}} (\texttt{803\ µs} \texttt{33.6k} scan) &
+\textbf{\texttt{1,614\ ns}} tape-out & \texttt{8d3cf0aff7c26397...}
+(\textbf{4/4 Exact}) \\
 \end{longtable}
 }
 
-\subsubsection{\texorpdfstring{5.2 Simultaneous Four-Vendor GPU \texttt{WGSL} Quorum and Drop-In HTTP Gateway}{5.2 Simultaneous Four-Vendor GPU WGSL Quorum and Drop-In HTTP Gateway}}\label{simultaneous-four-vendor-gpu-wgsl-quorum-and-drop-in-http-gateway}
+\subsubsection{\texorpdfstring{5.2 Simultaneous Four-Vendor GPU
+\texttt{WGSL} Quorum and Drop-In HTTP
+Gateway}{5.2 Simultaneous Four-Vendor GPU WGSL Quorum and Drop-In HTTP Gateway}}\label{simultaneous-four-vendor-gpu-wgsl-quorum-and-drop-in-http-gateway}
 
-Connecting all four physical nodes simultaneously over outbound \texttt{WLIQCLU1} tunnels (\texttt{waios\ liquid-cluster-hub} + \texttt{waios\ liquid-cluster-worker}, \texttt{results/liquid\_cluster\_4vendor\_quorum.json}) completed full four-vendor parallel execution, cryptographic \texttt{Ed25519} hardware-receipt verification, and \texttt{3-of-4} \texttt{BFT} quorum sealing in \textbf{\texttt{89.74\ ms} total wall time} (\texttt{Measured}):
+Connecting all four physical nodes simultaneously over outbound
+\texttt{WLIQCLU1} tunnels (\texttt{waios\ liquid-cluster-hub} +
+\texttt{waios\ liquid-cluster-worker},
+\texttt{results/liquid\_cluster\_4vendor\_quorum.json}) completed full
+four-vendor parallel execution, cryptographic \texttt{Ed25519}
+hardware-receipt verification, and \texttt{3-of-4} \texttt{BFT} quorum
+sealing in \textbf{\texttt{89.74\ ms} total wall time}
+(\texttt{Measured}):
 
 \begin{itemize}
 \tightlist
 \item
-  \textbf{Fused On-Chip \texttt{SRAM} GPU \texttt{WGSL} Megakernel (\texttt{512\ ×\ 512}, \texttt{batch\ =\ 64}, \texttt{32,768} output \texttt{i32}s):} \texttt{AMD\ Radeon\ 8060S} (\texttt{RADV\ Vulkan}, \texttt{193.50\ µs} = \texttt{3.02\ µs/vec} standalone, up to \textbf{\texttt{46.29×} GPU speedup} in cluster mode), \texttt{NVIDIA\ Jetson\ Thor} (\texttt{Blackwell\ Vulkan\ 595.78}, \texttt{702.00\ µs}, \textbf{\texttt{28.44×}}), \texttt{Apple\ M3\ Ultra} (\texttt{Metal}, \texttt{655.92\ µs}, \textbf{\texttt{10.51×}}), and \texttt{Qualcomm\ Adreno\ 643} (\texttt{Turnip\ Vulkan\ 1.3}, \textbf{\texttt{8.66×} over \texttt{Kryo\ 670} CPU}) all emitted the \textbf{identical 256-bit \texttt{BLAKE3} digest} \texttt{75c803d6c118a46ff6983589f1f896850f2a969da32ec10fe57000095b272639}.
+  \textbf{Fused On-Chip \texttt{SRAM} GPU \texttt{WGSL} Megakernel
+  (\texttt{512\ ×\ 512}, \texttt{batch\ =\ 64}, \texttt{32,768} output
+  \texttt{i32}s):} \texttt{AMD\ Radeon\ 8060S} (\texttt{RADV\ Vulkan},
+  \texttt{193.50\ µs} = \texttt{3.02\ µs/vec} standalone, up to
+  \textbf{\texttt{46.29×} GPU speedup} in cluster mode),
+  \texttt{NVIDIA\ Jetson\ Thor} (\texttt{Blackwell\ Vulkan\ 595.78},
+  \texttt{702.00\ µs}, \textbf{\texttt{28.44×}}),
+  \texttt{Apple\ M3\ Ultra} (\texttt{Metal}, \texttt{655.92\ µs},
+  \textbf{\texttt{10.51×}}), and \texttt{Qualcomm\ Adreno\ 643}
+  (\texttt{Turnip\ Vulkan\ 1.3}, \textbf{\texttt{8.66×} over
+  \texttt{Kryo\ 670} CPU}) all emitted the \textbf{identical 256-bit
+  \texttt{BLAKE3} digest}
+  \texttt{75c803d6c118a46ff6983589f1f896850f2a969da32ec10fe57000095b272639}.
 \item
-  \textbf{Cross-Node \texttt{WAIOS-SLS-ZC1} Teleportation \& \texttt{seL4} Parity (\texttt{128\ ×\ 128} Mill Core):} Streaming \texttt{172,640\ B} of zero-copy \texttt{WSLSZC01} extents peer-to-peer across \texttt{Zen\ 5\ -\textgreater{}\ M3\ Ultra}, \texttt{Jetson\ Thor\ -\textgreater{}\ M3\ Ultra}, and \texttt{QCM6490\ -\textgreater{}\ M3\ Ultra} allocated \texttt{0} weight heap bytes and converged all four vendors plus bare-metal \texttt{seL4} \texttt{liquid\_mill\_pd} onto \texttt{c8a89b2d3cca8f9a8443b04e804b43c0ec0637c05a4945791f7f5864a0252966}.
+  \textbf{Cross-Node \texttt{WAIOS-SLS-ZC1} Teleportation \&
+  \texttt{seL4} Parity (\texttt{128\ ×\ 128} Mill Core):} Streaming
+  \texttt{172,640\ B} of zero-copy \texttt{WSLSZC01} extents
+  peer-to-peer across \texttt{Zen\ 5\ -\textgreater{}\ M3\ Ultra},
+  \texttt{Jetson\ Thor\ -\textgreater{}\ M3\ Ultra}, and
+  \texttt{QCM6490\ -\textgreater{}\ M3\ Ultra} allocated \texttt{0}
+  weight heap bytes and converged all four vendors plus bare-metal
+  \texttt{seL4} \texttt{liquid\_mill\_pd} onto
+  \texttt{c8a89b2d3cca8f9a8443b04e804b43c0ec0637c05a4945791f7f5864a0252966}.
 \item
-  \textbf{Drop-In OpenAI-Compatible HTTP Gateway (\texttt{waios\ liquid-gateway}):} Cold \texttt{/v1/chat/completions} calls (\texttt{1,328.0\ µs} on \texttt{M3\ Ultra}, \texttt{966.8\ µs} on \texttt{Zen\ 5}) automatically distilled and falsifier-checked a resident Mill Core (\texttt{47.74\ ms} / \texttt{59.14\ ms} one-time compilation), accelerating subsequent hot HTTP completions to \textbf{\texttt{28.38\ µs} (\texttt{45.63×} faster on \texttt{M3\ Ultra})} and \textbf{\texttt{44.36\ µs} (\texttt{21.79×} on \texttt{Zen\ 5})}, while \texttt{/v1/liquid/prefill} + \texttt{/v1/chat/completions} speculative commits resolved in \textbf{\texttt{1.58\ µs} (\texttt{818.06×} faster)} and \textbf{\texttt{2.35\ µs} (\texttt{412.27×} faster)} with signed \texttt{X-Liquid-Output-Blake3} headers.
+  \textbf{Drop-In OpenAI-Compatible HTTP Gateway
+  (\texttt{waios\ liquid-gateway}):} Cold \texttt{/v1/chat/completions}
+  calls (\texttt{1,328.0\ µs} on \texttt{M3\ Ultra}, \texttt{966.8\ µs}
+  on \texttt{Zen\ 5}) automatically distilled and falsifier-checked a
+  resident Mill Core (\texttt{47.74\ ms} / \texttt{59.14\ ms} one-time
+  compilation), accelerating subsequent hot HTTP completions to
+  \textbf{\texttt{28.38\ µs} (\texttt{45.63×} faster on
+  \texttt{M3\ Ultra})} and \textbf{\texttt{44.36\ µs} (\texttt{21.79×}
+  on \texttt{Zen\ 5})}, while \texttt{/v1/liquid/prefill} +
+  \texttt{/v1/chat/completions} speculative commits resolved in
+  \textbf{\texttt{1.58\ µs} (\texttt{818.06×} faster)} and
+  \textbf{\texttt{2.35\ µs} (\texttt{412.27×} faster)} with signed
+  \texttt{X-Liquid-Output-Blake3} headers.
 \end{itemize}
 
-\subsubsection{\texorpdfstring{5.3 End-to-End HTTP Gateway Lifecycle Trace (\texttt{Cold\ -\textgreater{}\ Distill\ -\textgreater{}\ Mill\ Core\ -\textgreater{}\ Speculative\ Commit})}{5.3 End-to-End HTTP Gateway Lifecycle Trace (Cold -\textgreater{} Distill -\textgreater{} Mill Core -\textgreater{} Speculative Commit)}}\label{end-to-end-http-gateway-lifecycle-trace-cold---distill---mill-core---speculative-commit}
+\subsubsection{\texorpdfstring{5.3 End-to-End HTTP Gateway Lifecycle
+Trace
+(\texttt{Cold\ -\textgreater{}\ Distill\ -\textgreater{}\ Mill\ Core\ -\textgreater{}\ Speculative\ Commit})}{5.3 End-to-End HTTP Gateway Lifecycle Trace (Cold -\textgreater{} Distill -\textgreater{} Mill Core -\textgreater{} Speculative Commit)}}\label{end-to-end-http-gateway-lifecycle-trace-cold---distill---mill-core---speculative-commit}
 
-Table 5.3 records the exact six-stage HTTP transition sequence measured across \texttt{Apple\ M3\ Ultra} (\texttt{results/liquid\_gateway\_m3\_ultra.json}) and \texttt{AMD\ Zen\ 5} (\texttt{results/liquid\_gateway\_zen5\_fw2.json}):
+Table 5.3 records the exact six-stage HTTP transition sequence measured
+across \texttt{Apple\ M3\ Ultra}
+(\texttt{results/liquid\_gateway\_m3\_ultra.json}) and
+\texttt{AMD\ Zen\ 5} (\texttt{results/liquid\_gateway\_zen5\_fw2.json}):
 
 {\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}
@@ -625,9 +1388,11 @@ Stage \& HTTP endpoint
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
 \texttt{X-Liquid-Mode} response header
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-\texttt{Apple\ M3\ Ultra} engine latency \& \texttt{AMU} \texttt{reported\_j}
+\texttt{Apple\ M3\ Ultra} engine latency \& \texttt{AMU}
+\texttt{reported\_j}
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-\texttt{AMD\ Zen\ 5} engine latency \& \texttt{RAPL} \texttt{reported\_j}
+\texttt{AMD\ Zen\ 5} engine latency \& \texttt{RAPL}
+\texttt{reported\_j}
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
 Cross-ISA \texttt{X-Liquid-Output-Blake3}
 \end{minipage} \\
@@ -635,18 +1400,46 @@ Cross-ISA \texttt{X-Liquid-Output-Blake3}
 \endhead
 \bottomrule\noalign{}
 \endlastfoot
-\textbf{1 · \texttt{POST\ /v1/chat/completions}} \emph{(Cold \#1)} & \texttt{cold\_dense\_solidify} & \texttt{1,328.0\ µs} & \texttt{966.8\ µs} & \texttt{cb3dc0a1...} (\textbf{Exact}) \\
-\textbf{2 · \texttt{POST\ /v1/chat/completions}} \emph{(Auto-Distill + Falsifier Gate)} & \texttt{cold\_dense\_solidify} \emph{(mounts \texttt{WSLSZC01})} & \texttt{47.74\ ms} (\texttt{168.8\ mJ} \texttt{reported\_j}) & \texttt{59.14\ ms} (\texttt{3.26\ J} \texttt{reported\_j}) & \texttt{bd2777a4...} (\textbf{Exact}) \\
-\textbf{3 · \texttt{POST\ /v1/chat/completions}} \emph{(Hot Resident Mill Core)} & \textbf{\texttt{solidified\_mill\_core}} & \textbf{\texttt{28.38\ µs} (\texttt{45.63×} faster)} & \textbf{\texttt{44.36\ µs} (\texttt{21.79×} faster)} & Deterministic per-session receipt \\
-\textbf{4 · \texttt{POST\ /v1/liquid/prefill} + \texttt{/v1/chat/completions}} & \textbf{\texttt{future\_present\_speculative\_commit}} & \textbf{\texttt{1.58\ µs} (\texttt{818.06×} faster)} & \textbf{\texttt{2.35\ µs} (\texttt{412.27×} faster)} & Deterministic speculative commit \\
-\textbf{5 · \texttt{POST\ /v1/liquid/tapeout}} & \texttt{virtual\_foundry\_tapeout} & \texttt{IS-Hyperion-X1-Liquid} (\texttt{17,152} \texttt{TOPS}) & \texttt{IS-Hyperion-X1-Liquid} (\texttt{17,152} \texttt{TOPS}) & \texttt{8d3cf0af...} (\textbf{Exact}) \\
-\textbf{6 · \texttt{GET\ /studio} + \texttt{/v1/liquid/sel4-pd}} & \texttt{sel4\_microkit\_pd\_proof} & \texttt{7,525\ B} Studio UI · \texttt{5,696\ B} zero-scrubbed & Verified \texttt{0} residual bytes & \texttt{c8a89b2d...} (\textbf{Exact}) \\
+\textbf{1 · \texttt{POST\ /v1/chat/completions}} \emph{(Cold \#1)} &
+\texttt{cold\_dense\_solidify} & \texttt{1,328.0\ µs} &
+\texttt{966.8\ µs} & \texttt{cb3dc0a1...} (\textbf{Exact}) \\
+\textbf{2 · \texttt{POST\ /v1/chat/completions}} \emph{(Auto-Distill +
+Falsifier Gate)} & \texttt{cold\_dense\_solidify} \emph{(mounts
+\texttt{WSLSZC01})} & \texttt{47.74\ ms} (\texttt{168.8\ mJ}
+\texttt{reported\_j}) & \texttt{59.14\ ms} (\texttt{3.26\ J}
+\texttt{reported\_j}) & \texttt{bd2777a4...} (\textbf{Exact}) \\
+\textbf{3 · \texttt{POST\ /v1/chat/completions}} \emph{(Hot Resident
+Mill Core)} & \textbf{\texttt{solidified\_mill\_core}} &
+\textbf{\texttt{28.38\ µs} (\texttt{45.63×} faster)} &
+\textbf{\texttt{44.36\ µs} (\texttt{21.79×} faster)} & Deterministic
+per-session receipt \\
+\textbf{4 · \texttt{POST\ /v1/liquid/prefill} +
+\texttt{/v1/chat/completions}} &
+\textbf{\texttt{future\_present\_speculative\_commit}} &
+\textbf{\texttt{1.58\ µs} (\texttt{818.06×} faster)} &
+\textbf{\texttt{2.35\ µs} (\texttt{412.27×} faster)} & Deterministic
+speculative commit \\
+\textbf{5 · \texttt{POST\ /v1/liquid/tapeout}} &
+\texttt{virtual\_foundry\_tapeout} & \texttt{IS-Hyperion-X1-Liquid}
+(\texttt{17,152} \texttt{TOPS}) & \texttt{IS-Hyperion-X1-Liquid}
+(\texttt{17,152} \texttt{TOPS}) & \texttt{8d3cf0af...}
+(\textbf{Exact}) \\
+\textbf{6 · \texttt{GET\ /studio} + \texttt{/v1/liquid/sel4-pd}} &
+\texttt{sel4\_microkit\_pd\_proof} & \texttt{7,525\ B} Studio UI ·
+\texttt{5,696\ B} zero-scrubbed & Verified \texttt{0} residual bytes &
+\texttt{c8a89b2d...} (\textbf{Exact}) \\
 \end{longtable}
 }
 
-\subsubsection{\texorpdfstring{5.4 Peer-to-Peer \texttt{WLIQP2P1} Mesh Teleportation Breakdown}{5.4 Peer-to-Peer WLIQP2P1 Mesh Teleportation Breakdown}}\label{peer-to-peer-wliqp2p1-mesh-teleportation-breakdown}
+\subsubsection{\texorpdfstring{5.4 Peer-to-Peer \texttt{WLIQP2P1} Mesh
+Teleportation
+Breakdown}{5.4 Peer-to-Peer WLIQP2P1 Mesh Teleportation Breakdown}}\label{peer-to-peer-wliqp2p1-mesh-teleportation-breakdown}
 
-To confirm that cross-node synchronization avoids both \texttt{POSIX} heap allocation and coordinator bottlenecks, Table 5.4 isolates the three physical peer-to-peer links tested across \texttt{172,640\ B} \texttt{WSLSZC01} extents (\texttt{batch\ =\ 64}, \texttt{32,768} \texttt{i32} outputs):
+To confirm that cross-node synchronization avoids both \texttt{POSIX}
+heap allocation and coordinator bottlenecks, Table 5.4 isolates the
+three physical peer-to-peer links tested across \texttt{172,640\ B}
+\texttt{WSLSZC01} extents (\texttt{batch\ =\ 64}, \texttt{32,768}
+\texttt{i32} outputs):
 
 {\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}
@@ -671,31 +1464,111 @@ Cross-vendor \texttt{BLAKE3} (\texttt{32,768} \texttt{i32}s)
 \endhead
 \bottomrule\noalign{}
 \endlastfoot
-\textbf{\texttt{AMD\ Zen\ 5} (\texttt{Radeon\ 8060S} \texttt{RADV\ Vulkan})} & \texttt{Apple\ M3\ Ultra} (\texttt{Metal}) & \textbf{\texttt{193.50\ µs}} (\texttt{3.02\ µs/vec}, \textbf{\texttt{33.27×}} standalone / \textbf{\texttt{46.29×}} cluster) & \texttt{655.92\ µs} (\texttt{10.25\ µs/vec}, \texttt{10.51×}, \texttt{276.9\ mJ}) & \texttt{75c803d6c118a46ff6983589...} (\textbf{AMD == Apple}) \\
-\textbf{\texttt{NVIDIA\ Jetson\ Thor} (\texttt{Blackwell} \texttt{Vulkan\ 595.78})} & \texttt{Apple\ M3\ Ultra} (\texttt{Metal}) & \textbf{\texttt{702.00\ µs}} (\texttt{10.97\ µs/vec}, \textbf{\texttt{28.44×}} vs.~CPU) & \texttt{695.88\ µs} (\texttt{10.87\ µs/vec}, \texttt{9.72×}, \texttt{295.3\ mJ}) & \texttt{75c803d6c118a46ff6983589...} (\textbf{NVIDIA == Apple}) \\
-\textbf{\texttt{Qualcomm\ QCM6490} (\texttt{Adreno\ 643} \texttt{Turnip\ Vulkan\ 1.3})} & \texttt{Apple\ M3\ Ultra} (\texttt{Metal}) & \textbf{\texttt{8.66×} GPU speedup} over \texttt{Kryo\ 670} (\texttt{1.65\ W} \texttt{PMIC}) & Verified zero-copy \texttt{WSLSZC01} bind (\texttt{0} heap B) & \texttt{75c803d6c118a46ff6983589...} (\textbf{Qualcomm == Apple}) \\
+\textbf{\texttt{AMD\ Zen\ 5} (\texttt{Radeon\ 8060S}
+\texttt{RADV\ Vulkan})} & \texttt{Apple\ M3\ Ultra} (\texttt{Metal}) &
+\textbf{\texttt{193.50\ µs}} (\texttt{3.02\ µs/vec},
+\textbf{\texttt{33.27×}} standalone / \textbf{\texttt{46.29×}} cluster)
+& \texttt{655.92\ µs} (\texttt{10.25\ µs/vec}, \texttt{10.51×},
+\texttt{276.9\ mJ}) & \texttt{75c803d6c118a46ff6983589...} (\textbf{AMD
+== Apple}) \\
+\textbf{\texttt{NVIDIA\ Jetson\ Thor} (\texttt{Blackwell}
+\texttt{Vulkan\ 595.78})} & \texttt{Apple\ M3\ Ultra} (\texttt{Metal}) &
+\textbf{\texttt{702.00\ µs}} (\texttt{10.97\ µs/vec},
+\textbf{\texttt{28.44×}} vs.~CPU) & \texttt{695.88\ µs}
+(\texttt{10.87\ µs/vec}, \texttt{9.72×}, \texttt{295.3\ mJ}) &
+\texttt{75c803d6c118a46ff6983589...} (\textbf{NVIDIA == Apple}) \\
+\textbf{\texttt{Qualcomm\ QCM6490} (\texttt{Adreno\ 643}
+\texttt{Turnip\ Vulkan\ 1.3})} & \texttt{Apple\ M3\ Ultra}
+(\texttt{Metal}) & \textbf{\texttt{8.66×} GPU speedup} over
+\texttt{Kryo\ 670} (\texttt{1.65\ W} \texttt{PMIC}) & Verified zero-copy
+\texttt{WSLSZC01} bind (\texttt{0} heap B) &
+\texttt{75c803d6c118a46ff6983589...} (\textbf{Qualcomm == Apple}) \\
 \end{longtable}
 }
 
-\subsubsection{\texorpdfstring{5.5 Seven-Substrate Closure: Real \texttt{GGUF} Solidification, \texttt{Verilog-2005} \texttt{CMOS} Synthesis, Online \texttt{Titans} Plasticity, and Disaggregated \texttt{Qwen3-8B} \texttt{KV} Teleportation}{5.5 Seven-Substrate Closure: Real GGUF Solidification, Verilog-2005 CMOS Synthesis, Online Titans Plasticity, and Disaggregated Qwen3-8B KV Teleportation}}\label{seven-substrate-closure-real-gguf-solidification-verilog-2005-cmos-synthesis-online-titans-plasticity-and-disaggregated-qwen3-8b-kv-teleportation}
+\subsubsection{\texorpdfstring{5.5 Seven-Substrate Closure: Real
+\texttt{GGUF} Solidification, \texttt{Verilog-2005} \texttt{CMOS}
+Synthesis, Online \texttt{Titans} Plasticity, and Disaggregated
+\texttt{Qwen3-8B} \texttt{KV}
+Teleportation}{5.5 Seven-Substrate Closure: Real GGUF Solidification, Verilog-2005 CMOS Synthesis, Online Titans Plasticity, and Disaggregated Qwen3-8B KV Teleportation}}\label{seven-substrate-closure-real-gguf-solidification-verilog-2005-cmos-synthesis-online-titans-plasticity-and-disaggregated-qwen3-8b-kv-teleportation}
 
-Phase 5 and Phase 6 extend the four-vendor silicon + bare-metal \texttt{seL4} verification spine to \textbf{\texttt{7} bit-exact execution substrates} and \textbf{\texttt{18} \texttt{Ed25519}-signed receipt bundles} (\texttt{Measured}, \texttt{Signed\ Provenance\ ·\ Self-Checked}):
+Phase 5 and Phase 6 extend the four-vendor silicon + bare-metal
+\texttt{seL4} verification spine to \textbf{\texttt{7} bit-exact
+execution substrates} and \textbf{\texttt{18} \texttt{Ed25519}-signed
+receipt bundles} (\texttt{Measured},
+\texttt{Signed\ Provenance\ ·\ Self-Checked}):
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \textbf{Real Trained \texttt{LLM} \texttt{GGUF} Solidification \& \texttt{WASM32} 6th Substrate (\texttt{gguf\_solidifier.rs}):} Streaming \texttt{Qwen3-8B-Q4\_K\_M.gguf} (\texttt{4,794.87\ MiB}, \texttt{399} tensors, \texttt{blk.35.ffn\_up.weight} \texttt{{[}4096,\ 12288{]}}) in pure integer \texttt{Q24} (\texttt{0} float ops) distills a \texttt{41,568\ B} \texttt{WAIOS-SLS-ZC1} Mill Core executing in \textbf{\texttt{24.95\ µs} vs.~\texttt{306.04\ µs} cold (\texttt{12.26×} faster)} while healing \texttt{512\ /\ 512} \texttt{RRNS} corruptions (\texttt{0} retries); \texttt{bonsai-1.7b-q1\_0.gguf} (\texttt{236.80\ MiB}, \texttt{310} tensors) solidifies to \textbf{\texttt{24.12\ µs} vs.~\texttt{1,098.24\ µs} cold (\texttt{45.52×} faster)}. Executing the standalone \texttt{wasm32-wasip1} capsule inside \texttt{wasmtime} emits \texttt{c8a89b2d3cca8f9a8443b04e804b43c0ec0637c05a4945791f7f5864a0252966} (\texttt{6\ /\ 6} software/firmware substrates bit-exact).
+  \textbf{Real Trained \texttt{LLM} \texttt{GGUF} Solidification \&
+  \texttt{WASM32} 6th Substrate (\texttt{gguf\_solidifier.rs}):}
+  Streaming \texttt{Qwen3-8B-Q4\_K\_M.gguf} (\texttt{4,794.87\ MiB},
+  \texttt{399} tensors, \texttt{blk.35.ffn\_up.weight}
+  \texttt{{[}4096,\ 12288{]}}) in pure integer \texttt{Q24} (\texttt{0}
+  float ops) distills a \texttt{41,568\ B} \texttt{WAIOS-SLS-ZC1} Mill
+  Core executing in \textbf{\texttt{24.95\ µs} vs.~\texttt{306.04\ µs}
+  cold (\texttt{12.26×} faster)} while healing \texttt{512\ /\ 512}
+  \texttt{RRNS} corruptions (\texttt{0} retries);
+  \texttt{bonsai-1.7b-q1\_0.gguf} (\texttt{236.80\ MiB}, \texttt{310}
+  tensors) solidifies to \textbf{\texttt{24.12\ µs}
+  vs.~\texttt{1,098.24\ µs} cold (\texttt{45.52×} faster)}. Executing
+  the standalone \texttt{wasm32-wasip1} capsule inside \texttt{wasmtime}
+  emits
+  \texttt{c8a89b2d3cca8f9a8443b04e804b43c0ec0637c05a4945791f7f5864a0252966}
+  (\texttt{6\ /\ 6} software/firmware substrates bit-exact).
 \item
-  \textbf{7th Bit-Exact Substrate --- Gate-Level \texttt{Verilog-2005} \texttt{CMOS} Synthesis (\texttt{rtl\_tapeout.rs}, \texttt{liquid\_rtl\_yosys\_tapeout.json}):} \texttt{waios\ liquid-rtl-tapeout} lowers solidified ternary matrices and \texttt{4}-stage exact Pythagorean Givens-butterfly rotations directly into a multiplier-free (\texttt{0} \texttt{DSP48} / \texttt{0} \texttt{FP16}) \texttt{15,833\ B} pipelined hardware module \texttt{liquid\_silicon\_pe} (\texttt{5}-cycle pipeline latency, initiation interval \texttt{II\ =\ 1}, \texttt{RTL} \texttt{BLAKE3} \texttt{c7829ef8bbf164a8...}). Cycle-accurate simulation via \textbf{\texttt{Icarus\ Verilog}} across \texttt{32} testbench vectors verifies \textbf{\texttt{512\ /\ 512} output lanes bit-exact} against the Rust golden digest \texttt{b46fa3c15ffebac5832d2f3875f063dd5d369162a4247bfb6199d0e2473585d1}, while \textbf{\texttt{Yosys} (\texttt{synth})} maps the design to \textbf{\texttt{81,431} \texttt{CMOS} logic cells}, \textbf{\texttt{2,011} \texttt{DFF} flip-flops}, and \textbf{\texttt{84,622} wire bits} (\texttt{2,433\ µJ} \texttt{Apple\ AMU} \texttt{reported\_j}).
+  \textbf{7th Bit-Exact Substrate --- Gate-Level \texttt{Verilog-2005}
+  \texttt{CMOS} Synthesis (\texttt{rtl\_tapeout.rs},
+  \texttt{liquid\_rtl\_yosys\_tapeout.json}):}
+  \texttt{waios\ liquid-rtl-tapeout} lowers solidified ternary matrices
+  and \texttt{4}-stage exact Pythagorean Givens-butterfly rotations
+  directly into a multiplier-free (\texttt{0} \texttt{DSP48} /
+  \texttt{0} \texttt{FP16}) \texttt{15,833\ B} pipelined hardware module
+  \texttt{liquid\_silicon\_pe} (\texttt{5}-cycle pipeline latency,
+  initiation interval \texttt{II\ =\ 1}, \texttt{RTL} \texttt{BLAKE3}
+  \texttt{c7829ef8bbf164a8...}). Cycle-accurate simulation via
+  \textbf{\texttt{Icarus\ Verilog}} across \texttt{32} testbench vectors
+  verifies \textbf{\texttt{512\ /\ 512} output lanes bit-exact} against
+  the Rust golden digest
+  \texttt{b46fa3c15ffebac5832d2f3875f063dd5d369162a4247bfb6199d0e2473585d1},
+  while \textbf{\texttt{Yosys} (\texttt{synth})} maps the design to
+  \textbf{\texttt{81,431} \texttt{CMOS} logic cells},
+  \textbf{\texttt{2,011} \texttt{DFF} flip-flops}, and
+  \textbf{\texttt{84,622} wire bits} (\texttt{2,433\ µJ}
+  \texttt{Apple\ AMU} \texttt{reported\_j}).
 \item
-  \textbf{Online \texttt{Titans} Zero-Recompile Mill Core Plasticity (\texttt{plasticity.rs}):} To support test-time continual adaptation without granting writable shared-memory permissions or recompiling frozen Mill Cores, \texttt{\#!{[}no\_std{]}} \texttt{PlasticMillCoreOverlay} mounts a bounded rank-\(R\) integer \texttt{LoRA} fast-weight delta over the read-only (\texttt{seL4} \texttt{perms\ =\ "r"}) base extent:
+  \textbf{Online \texttt{Titans} Zero-Recompile Mill Core Plasticity
+  (\texttt{plasticity.rs}):} To support test-time continual adaptation
+  without granting writable shared-memory permissions or recompiling
+  frozen Mill Cores, \texttt{\#!{[}no\_std{]}}
+  \texttt{PlasticMillCoreOverlay} mounts a bounded rank-\(R\) integer
+  \texttt{LoRA} fast-weight delta over the read-only (\texttt{seL4}
+  \texttt{perms\ =\ "r"}) base extent:
 \end{enumerate}
 
 \[y = \operatorname{Base}_{\text{RO}}(x) + \bigl((B \cdot (A \cdot x)) \gg 8\bigr)\]
 
-updated online via Hebbian sign-error steps (\texttt{adapt\_online\_step}, proved overflow-free in \texttt{Lean\ 4.36.0} with \texttt{68,182,605,824\ \textless{}\ i64::MAX}, \texttt{\textgreater{}\ 1.35\ ×\ 10\^{}8×} headroom) and equipped with \texttt{O(1)} Cinder zero-scrub rollback (\texttt{rollback\_to\_base\_silicon}) that restores exact baseline behavior instantaneously.
-4. \textbf{Disaggregated Cross-Vendor \texttt{Qwen3-8B} Prefill \(\to\) Decode \texttt{KV} Teleportation (\texttt{disaggregated\_kv.rs}):} Solidifying \texttt{4} layers of \texttt{Qwen3-8B-Q4\_K\_M.gguf}, running \texttt{16}-token prompt prefill on \textbf{\texttt{Apple\ M3\ Ultra} (\texttt{aarch64-macos})}, teleporting \texttt{133,473\ B} (\texttt{WLIQKV01} integer \texttt{KV}-cache + solidified extents), and executing \texttt{8} autoregressive Decode tokens on remote heterogeneous silicon achieves bit-exact cross-vendor parity (\texttt{3e59fcdab5a466a837ed1237dfeda3c015789e79f8b67f2bf6b1c8e3e876641b}, \texttt{tokens\_match\_bit\_exact\ =\ true}, \texttt{kv\_cache\_matches\_bit\_exact\ =\ true}):
+updated online via Hebbian sign-error steps
+(\texttt{adapt\_online\_step}, proved overflow-free in
+\texttt{Lean\ 4.36.0} with
+\texttt{68,182,605,824\ \textless{}\ i64::MAX},
+\texttt{\textgreater{}\ 1.35\ ×\ 10\^{}8×} headroom) and equipped with
+\texttt{O(1)} Cinder zero-scrub rollback
+(\texttt{rollback\_to\_base\_silicon}) that restores exact baseline
+behavior instantaneously. 4. \textbf{Disaggregated Cross-Vendor
+\texttt{Qwen3-8B} Prefill \(\to\) Decode \texttt{KV} Teleportation
+(\texttt{disaggregated\_kv.rs}):} Solidifying \texttt{4} layers of
+\texttt{Qwen3-8B-Q4\_K\_M.gguf}, running \texttt{16}-token prompt
+prefill on \textbf{\texttt{Apple\ M3\ Ultra} (\texttt{aarch64-macos})},
+teleporting \texttt{133,473\ B} (\texttt{WLIQKV01} integer
+\texttt{KV}-cache + solidified extents), and executing \texttt{8}
+autoregressive Decode tokens on remote heterogeneous silicon achieves
+bit-exact cross-vendor parity
+(\texttt{3e59fcdab5a466a837ed1237dfeda3c015789e79f8b67f2bf6b1c8e3e876641b},
+\texttt{tokens\_match\_bit\_exact\ =\ true},
+\texttt{kv\_cache\_matches\_bit\_exact\ =\ true}):
 
 {\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}
@@ -706,7 +1579,8 @@ updated online via Hebbian sign-error steps (\texttt{adapt\_online\_step}, prove
   >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
-Disaggregated \texttt{Qwen3-8B} \texttt{KV} route (\texttt{133,473\ B} \texttt{WLIQKV01})
+Disaggregated \texttt{Qwen3-8B} \texttt{KV} route (\texttt{133,473\ B}
+\texttt{WLIQKV01})
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
 Prefill host (\texttt{16} tokens on \texttt{Apple\ M3\ Ultra})
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
@@ -720,33 +1594,253 @@ Cross-vendor \texttt{KV} \& token \texttt{BLAKE3}
 \endhead
 \bottomrule\noalign{}
 \endlastfoot
-\textbf{\texttt{Apple\ M3\ Ultra} \(\to\) \texttt{AMD\ Zen\ 5}} (\texttt{x86\_64-linux}) & \texttt{2,106.6\ µs} (\texttt{314\ µJ} \texttt{AMU} \texttt{reported\_j}) & \textbf{\texttt{169.2\ µs/tok} (\texttt{5,910\ tok/s})} & \texttt{710.8\ mJ} (\texttt{710,763\ µJ}) \texttt{Linux\ RAPL} \texttt{reported\_j} & \texttt{3e59fcdab5a466a8...} (\textbf{Exact}) \\
-\textbf{\texttt{Apple\ M3\ Ultra} \(\to\) \texttt{Qualcomm\ QCM6490}} (\texttt{2.89\ W} Edge) & \texttt{2,060.3\ µs} (\texttt{524\ µJ} \texttt{AMU} \texttt{reported\_j}) & \textbf{\texttt{713.3\ µs/tok} (\texttt{1,402\ tok/s})} & \textbf{\texttt{22.4\ mJ} (\texttt{22,392\ µJ}) \texttt{qcom\_pmic} \texttt{measured\_j}} (\textbf{\texttt{31.74×} lower Decode J}) & \texttt{3e59fcdab5a466a8...} (\textbf{Exact}) \\
+\textbf{\texttt{Apple\ M3\ Ultra} \(\to\) \texttt{AMD\ Zen\ 5}}
+(\texttt{x86\_64-linux}) & \texttt{2,106.6\ µs} (\texttt{314\ µJ}
+\texttt{AMU} \texttt{reported\_j}) & \textbf{\texttt{169.2\ µs/tok}
+(\texttt{5,910\ tok/s})} & \texttt{710.8\ mJ} (\texttt{710,763\ µJ})
+\texttt{Linux\ RAPL} \texttt{reported\_j} & \texttt{3e59fcdab5a466a8...}
+(\textbf{Exact}) \\
+\textbf{\texttt{Apple\ M3\ Ultra} \(\to\) \texttt{Qualcomm\ QCM6490}}
+(\texttt{2.89\ W} Edge) & \texttt{2,060.3\ µs} (\texttt{524\ µJ}
+\texttt{AMU} \texttt{reported\_j}) & \textbf{\texttt{713.3\ µs/tok}
+(\texttt{1,402\ tok/s})} & \textbf{\texttt{22.4\ mJ}
+(\texttt{22,392\ µJ}) \texttt{qcom\_pmic} \texttt{measured\_j}}
+(\textbf{\texttt{31.74×} lower Decode J}) & \texttt{3e59fcdab5a466a8...}
+(\textbf{Exact}) \\
 \end{longtable}
 }
 
-\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+\subsubsection{\texorpdfstring{5.6 Phase 7 Nine-Target Closure:
+\texttt{SkyWater\ 130\ nm} Wafer \texttt{GDSII} Sign-Off
+(\texttt{DRC\ =\ 0}, \texttt{LVS\ =\ 0}), Dual-Vendor \texttt{FPGA}
+Bitstreams, Exhaustive \(2^{32}\) \texttt{SMT} Proof, and Adaptive
+Speculative Multi-Token
+Collapse}{5.6 Phase 7 Nine-Target Closure: SkyWater 130 nm Wafer GDSII Sign-Off (DRC = 0, LVS = 0), Dual-Vendor FPGA Bitstreams, Exhaustive 2\^{}\{32\} SMT Proof, and Adaptive Speculative Multi-Token Collapse}}\label{phase-7-nine-target-closure-skywater-130-nm-wafer-gdsii-sign-off-drc-0-lvs-0-dual-vendor-fpga-bitstreams-exhaustive-232-smt-proof-and-adaptive-speculative-multi-token-collapse}
 
-\subsection{6. Developer Ergonomics --- Three Progressive Entry Doors}\label{developer-ergonomics-three-progressive-entry-doors}
-
-To expose Liquid Silicon without requiring application engineers to hand-manage \texttt{23} operator strategies, \texttt{6D} placement vectors, or \texttt{CapDL} capability descriptors, the runtime provides three progressive interfaces (\href{https://research.openie.dev/liquid-silicon/}{\texttt{/liquid-silicon/}}):
+Phase 7 (\texttt{asic\_fpga\_tapeout.rs},
+\texttt{speculative\_decode.rs}, and
+\texttt{liquid\_endian\_capsule.rs}; \texttt{22} total
+\texttt{Ed25519}-signed receipt bundles, \texttt{Measured},
+\texttt{Signed\ Provenance\ ·\ Self-Checked}) advances Liquid Silicon
+from behavioral/synthesized \texttt{Verilog-2005} cells to physical
+foundry photomasks, routed commercial \texttt{FPGA} binaries, exhaustive
+\(2^{32}\)-input formal equivalence, and real-model speculative
+multi-token collapse across \textbf{\texttt{9} bit-exact physical,
+formal, and foundry targets}:
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \textbf{Door 1 · Zero-Code Drop-In Proxy (\texttt{waios\ liquid-gateway}):} Existing OpenAI \texttt{/v1/chat/completions} and \texttt{MCP} clients point unchanged HTTP requests at the local daemon. Repeated operator paths automatically solidify into \texttt{WAIOS-SLS-ZC1} Mill Cores and emit \texttt{X-Liquid-*} cryptographic receipt headers.
+  \textbf{\texttt{80}-Step \texttt{SkyWater\ 130\ nm}
+  (\texttt{sky130\_fd\_sc\_hd}, \texttt{9}-Corner \texttt{PVT}) Physical
+  Wafer \texttt{GDSII} Sign-Off
+  (\texttt{results/liquid\_foundry\_gdsii\_fpga\_smt.json}):}
+  \texttt{waios\ liquid-foundry-signoff} lowers the multiplier-free
+  \texttt{3}-stage \texttt{liquid\_mill\_asic\_pe} (\texttt{3,051\ B}
+  \texttt{Verilog-2005}, initiation interval \texttt{II\ =\ 1},
+  \texttt{RTL} \texttt{BLAKE3} \texttt{20786d9acacf73d7...},
+  \texttt{64\ /\ 64} \texttt{Icarus\ Verilog} vectors bit-exact against
+  Rust golden
+  \texttt{fdf3f0da8b3335996e816436e096489ddf2514861e3dadb1bf3ef7e4df259175})
+  through all \texttt{80} physical implementation steps of
+  \textbf{\texttt{LibreLane\ 3.0.17} (\texttt{Yosys} + \texttt{OpenROAD}
+  + \texttt{OpenSTA\ 2.7.0} + \texttt{Magic} + \texttt{KLayout} +
+  \texttt{netgen})}, producing a \textbf{\texttt{4,945,244\ B}
+  (\texttt{4.95\ MB}) \texttt{liquid\_mill\_asic\_pe.gds} wafer
+  photomask} (\texttt{BLAKE3}
+  \texttt{fb5b26dae96f6f1c17af65aa8ca9a0acc5842b89f4e580c64e919f9e058658d6})
+  on a \textbf{\texttt{67,600.00\ µm²} (\texttt{260\ ×\ 260\ µm})
+  silicon die} (\texttt{58,890.20\ µm²} core, \texttt{3,113}
+  \texttt{sky130\_fd\_sc\_hd} standard cells, \texttt{12,359} physical
+  instances). Across all \texttt{9} industrial \texttt{PVT} corners
+  (\texttt{-40\ °C..+100\ °C}, \texttt{1.60\ V..1.95\ V}),
+  \texttt{OpenSTA\ 2.7.0} closes \textbf{\texttt{100.00\ MHz}
+  (\texttt{10.00\ ns} clock) with \texttt{setup\ WNS\ =\ +0.000\ ns} and
+  \texttt{hold\ WNS\ =\ +0.000\ ns}} at \textbf{\texttt{22.675\ mW}
+  (\texttt{226.75\ pJ/vector} \texttt{est\_j} \texttt{OpenSTA}
+  analytical cell model; \texttt{217.55\ mJ} \texttt{reported\_j}
+  \texttt{Apple\ AMU} host sign-off run)}, with
+  \textbf{\texttt{Magic\ DRC\ =\ 0}, \texttt{KLayout\ DRC\ =\ 0},
+  \texttt{Route\ DRC\ =\ 0}, \texttt{netgen\ LVS\ =\ 0}, and
+  \texttt{Antenna\ Violations\ =\ 0}}.
 \item
-  \textbf{Door 2 · Confluent Morphism Functions (\texttt{\#{[}liquid::morphism{]}}):} Inspired by Interaction Combinators {[}15, 16{]} and tile-level \texttt{SRAM} schedules {[}12{]}, developers author pure deterministic morphisms over \texttt{BLAKE3}-addressed \texttt{SLS} handles without threads, locks, sockets, or device-copy calls.
+  \textbf{Dual-Vendor Physical \texttt{FPGA} Bitstream Synthesis
+  (\texttt{0} \texttt{DSP} Multipliers):} Without instantiating a single
+  hard multiplier block, the identical \texttt{3,051\ B}
+  \texttt{liquid\_mill\_asic\_pe} \texttt{RTL} routes cleanly into two
+  commercial \texttt{FPGA} families:
+
+  \begin{itemize}
+  \tightlist
+  \item
+    \textbf{\texttt{AMD/Xilinx\ Artix-7\ XC7A100T-1FGG484C}
+    (\texttt{Alchitry\ Pt\ V2}, \texttt{IDCODE\ 0x03631093}):} Emits a
+    \texttt{3,825,907\ B} \texttt{.bit} image (\texttt{BLAKE3}
+    \texttt{db49711ffffa386d...}) utilizing \texttt{793}
+    \texttt{SLICE\_LUTX} (\texttt{0.62\%}), \texttt{223}
+    \texttt{SLICE\_FFX}, \textbf{\texttt{0} \texttt{DSP48E1}}, and
+    closing \textbf{\texttt{177.71\ MHz} post-route \(F_{\max}\)}.
+  \item
+    \textbf{\texttt{Lattice\ iCE40HX8K-CB132}
+    (\texttt{Alchitry\ Cu\ V2}):} Emits a \texttt{135,100\ B}
+    \texttt{.bin} image (\texttt{BLAKE3} \texttt{1945a1dc3a7c81a8...})
+    utilizing \texttt{768} \texttt{LUT4}s (\texttt{10.0\%}),
+    \texttt{768} flip-flops, \textbf{\texttt{0} \texttt{SB\_MAC16}}, and
+    closing \textbf{\texttt{133.51\ MHz} post-route \(F_{\max}\)}.
+  \end{itemize}
 \item
-  \textbf{Door 3 · Instant Virtual Foundry (\texttt{/v1/liquid/tapeout}):} Systems architects specify latency, memory, and microjoule envelopes to search \texttt{33,600} triplet combinations in sub-millisecond time and mount custom virtual dies (\texttt{1.08–2.80\ µs}) across heterogeneous local and edge fleets.
+  \textbf{Exhaustive \(2^{32}\)-Vector (\texttt{4,294,967,296} Inputs)
+  \texttt{SMT} \& Gate-Netlist Sign-Off
+  (\texttt{results/liquid\_foundry\_smt\_thor.json}):} Rather than
+  relying on finite random vector sampling alone,
+  \textbf{\texttt{Bitwuzla\ 0.11.0} (\texttt{QF\_BV} \texttt{BMC})} and
+  \textbf{\texttt{Z3} / \texttt{Boolector} (\texttt{btormc\ 3.2.4}
+  \texttt{BTOR2} \texttt{BMC})} exhaustively prove \texttt{100\%}
+  cycle-accurate bit-identity across all
+  \(2^{32} = 4{,}294{,}967{,}296\) \texttt{32}-bit packed \texttt{int8}
+  input combinations (\texttt{0} unproved states;
+  \textbf{\texttt{5.582\ J} (\texttt{5,581,642,622\ nJ})
+  \texttt{measured\_j} via \texttt{TI\ INA238} DC rail shunt on
+  \texttt{NVIDIA\ Jetson\ Thor}} across the \texttt{129.64\ s} formal
+  run). Simultaneously, \texttt{SymbiYosys} (\texttt{sby}) and
+  \texttt{eqy} prove sequential equivalence between behavioral
+  \texttt{RTL} and synthesized \texttt{CMOS} gate netlists, while both
+  seeded hardware mutations (\texttt{1}-trit weight flip and
+  \texttt{1}-gate Boolean flip) are deterministically refuted
+  (\texttt{FAIL} with minimal \texttt{.vcd} waveform counterexamples).
+\item
+  \textbf{\emph{Future-Present} Adaptive Speculative Multi-Token
+  Collapse (\(K = 4\) Lookahead) \& Cross-Endian Portability
+  (\texttt{results/liquid\_spec\_decode\_thor.json},
+  \texttt{results/liquid\_spec\_decode\_m3\_ultra.json}):} Coupling
+  \(K = 4\) speculative lookahead drafting with sub-\texttt{110\ µs}
+  online \texttt{Titans} integer \texttt{LoRA} fast-weight adaptation
+  over an immutable \texttt{WAIOS-SLS-ZC1} drafter base
+  (\texttt{drafter\_base\_sls\_immutable\_verified\ =\ true}, \texttt{0}
+  recompilation) collapses multi-token autoregressive generation rounds
+  while preserving \texttt{100\%} bit-exact token and \texttt{KV}-cache
+  identity against serial execution (and
+  \texttt{liquid\_endian\_capsule} verifies identical \texttt{le32} wire
+  digests across \texttt{s390x}, \texttt{powerpc64}, \texttt{riscv64gc},
+  \texttt{armv7}, \texttt{riscv32imac}, and \texttt{wasm32}):
+\end{enumerate}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Phase 7 Foundry / Speculative Target
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Physical Artifact / Workload
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Key Hardware / Timing Closure
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Energy Telemetry (\texttt{measured\_j\ ⊥\ reported\_j\ ⊥\ est\_j})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Bit-Exact Digest / Sign-Off Witness
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{\texttt{SkyWater\ 130\ nm} Wafer \texttt{GDSII}}
+(\texttt{sky130\_fd\_sc\_hd}) & \texttt{4,945,244\ B} \texttt{.gds}
+(\texttt{67,600\ µm²}, \texttt{3,113} stdcells, \texttt{12,359} insts) &
+\textbf{\texttt{100.00\ MHz}} \texttt{9}-corner \texttt{PVT}
+(\texttt{setup/hold\ WNS\ =\ +0.000\ ns}) & \textbf{\texttt{22.675\ mW}
+(\texttt{226.75\ pJ/vec} \texttt{est\_j} \texttt{OpenSTA})};
+\texttt{217.55\ mJ} \texttt{reported\_j} \texttt{AMU} &
+\texttt{fb5b26dae96f6f1c...} (\texttt{DRC\ =\ 0}, \texttt{LVS\ =\ 0},
+\texttt{Antenna\ =\ 0}) \\
+\textbf{Dual-Vendor \texttt{FPGA} Bitstreams} (\texttt{0} \texttt{DSP}
+blocks) & \texttt{Artix-7} \texttt{3.83\ MB} \texttt{.bit} (\texttt{793}
+\texttt{LUT}, \texttt{0} \texttt{DSP48E1}) \& \texttt{iCE40HX8K}
+\texttt{135\ KB} \texttt{.bin} (\texttt{768} \texttt{LUT4}, \texttt{0}
+\texttt{SB\_MAC16}) & \textbf{\texttt{177.71\ MHz}} (\texttt{Artix-7})
+\& \textbf{\texttt{133.51\ MHz}} (\texttt{iCE40HX8K}) post-route
+\(F_{\max}\) & \texttt{unmetered} static bitstream synthesis (\texttt{0}
+hard multipliers) & \texttt{db49711f...} (\texttt{.bit}) \&
+\texttt{1945a1dc...} (\texttt{.bin}), \texttt{fdf3f0da...}
+(\texttt{64/64} \texttt{iverilog}) \\
+\textbf{Exhaustive \(2^{32}\) \texttt{SMT} + \texttt{eqy} Gate Sign-Off}
+& \texttt{4,294,967,296} inputs (\texttt{Bitwuzla\ 0.11} + \texttt{Z3} +
+\texttt{Boolector} + \texttt{eqy}) & \texttt{0} unproved states;
+\texttt{1}-trit \& \texttt{1}-gate mutants refuted (\texttt{.vcd}) &
+\textbf{\texttt{5.582\ J} \texttt{measured\_j}} (\texttt{TI\ INA238}
+shunt on \texttt{Jetson\ Thor}) & \texttt{9455d0efa93b9a03...}
+(\texttt{Ed25519} Thor receipt) \\
+\textbf{Adaptive Speculative Collapse (\texttt{NVIDIA\ Jetson\ Thor})} &
+\texttt{8} layers (\texttt{K\ =\ 4}, \texttt{64} tokens):
+\texttt{106.2\ µs} \texttt{Titans} adapt collapses \textbf{\texttt{63}
+(\texttt{0.00\%}) \(\to\) \texttt{13} rounds (\texttt{100.00\%} accept)}
+& \texttt{2,050.3} \(\to\) \textbf{\texttt{740.4\ µs/tok}
+(\texttt{2.76×} faster)} & \texttt{5.672\ J} \(\to\)
+\textbf{\texttt{2.160\ J} \texttt{measured\_j} (\texttt{TI\ INA238},
+\texttt{2.62×} lower J)} & \texttt{df189ef48414477f...} (\textbf{matches
+\texttt{AMD\ Zen\ 5} bit-for-bit}) \\
+\textbf{Adaptive Speculative Collapse (\texttt{Apple\ M3\ Ultra})} &
+\texttt{Qwen3-8B-Q4\_K\_M.gguf} (\texttt{8} solidified layers,
+\texttt{K\ =\ 4}, \texttt{64} tokens): \texttt{86.6\ µs} \texttt{Titans}
+adapt collapses \textbf{\texttt{62} (\texttt{0.41\%}) \(\to\)
+\texttt{13} rounds (\texttt{100.00\%} accept)} & \texttt{778.4} \(\to\)
+\textbf{\texttt{305.2\ µs/tok} (\texttt{2.55×} faster)} &
+\texttt{126.6\ mJ} \(\to\) \textbf{\texttt{77.2\ mJ}
+\texttt{reported\_j} (\texttt{AppleAmuCounter}, \texttt{1.64×} lower J)}
+& \texttt{56ad662bf5232258...} (tokens) \& \texttt{8a556f72...}
+(\texttt{KV}) \\
+\end{longtable}
+}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{6. Developer Ergonomics --- Three Progressive Entry
+Doors}\label{developer-ergonomics-three-progressive-entry-doors}
+
+To expose Liquid Silicon without requiring application engineers to
+hand-manage \texttt{23} operator strategies, \texttt{6D} placement
+vectors, or \texttt{CapDL} capability descriptors, the runtime provides
+three progressive interfaces
+(\href{https://research.openie.dev/liquid-silicon/}{\texttt{/liquid-silicon/}}):
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Door 1 · Zero-Code Drop-In Proxy
+  (\texttt{waios\ liquid-gateway}):} Existing OpenAI
+  \texttt{/v1/chat/completions} and \texttt{MCP} clients point unchanged
+  HTTP requests at the local daemon. Repeated operator paths
+  automatically solidify into \texttt{WAIOS-SLS-ZC1} Mill Cores and emit
+  \texttt{X-Liquid-*} cryptographic receipt headers.
+\item
+  \textbf{Door 2 · Confluent Morphism Functions
+  (\texttt{\#{[}liquid::morphism{]}}):} Inspired by Interaction
+  Combinators {[}15, 16{]} and tile-level \texttt{SRAM} schedules
+  {[}12{]}, developers author pure deterministic morphisms over
+  \texttt{BLAKE3}-addressed \texttt{SLS} handles without threads, locks,
+  sockets, or device-copy calls.
+\item
+  \textbf{Door 3 · Instant Virtual Foundry
+  (\texttt{/v1/liquid/tapeout}):} Systems architects specify latency,
+  memory, and microjoule envelopes to search \texttt{33,600} triplet
+  combinations in sub-millisecond time and mount custom virtual dies
+  (\texttt{1.08–2.80\ µs}) across heterogeneous local and edge fleets.
 \end{enumerate}
 
 \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
 
-\subsection{7. Falsification Criteria and Open Engineering Boundaries}\label{falsification-criteria-and-open-engineering-boundaries}
+\subsection{7. Falsification Criteria and Open Engineering
+Boundaries}\label{falsification-criteria-and-open-engineering-boundaries}
 
-Every claim in this study is paired with an explicit refutation condition (\texttt{LIQ-F1} to \texttt{LIQ-F6}) and candid architectural scope limits:
+Every claim in this study is paired with an explicit refutation
+condition (\texttt{LIQ-F1} to \texttt{LIQ-F6}) and candid architectural
+scope limits:
 
 {\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}
@@ -768,12 +1862,73 @@ Current empirical status \& open boundary
 \endhead
 \bottomrule\noalign{}
 \endlastfoot
-\textbf{\texttt{LIQ-F1}} · \emph{Four-Vendor GPU/CPU Bit-Identity} & Fused \texttt{WGSL} \texttt{T-MAC\ +\ 9-Layer\ Pythagorean\ Butterfly} and \texttt{SIMD-LUT4} Mill Cores satisfy \texttt{H\_proc\ =\ 0} across \texttt{Apple}, \texttt{AMD}, \texttt{NVIDIA}, \texttt{Qualcomm}, and \texttt{seL4} & Any compliant \texttt{Metal} or \texttt{Vulkan\ 1.3} GPU or bare-metal \texttt{seL4} PD produces a \texttt{BLAKE3} digest diverging from \texttt{75c803d6...} or \texttt{c8a89b2d...} on canonical inputs & \texttt{4\ /\ 4} physical vendors + bare-metal \texttt{seL4} \texttt{aarch64} matched (\texttt{0}-bit drift); scaling fused workgroup \texttt{SRAM} shaders past \texttt{48–64\ KB} per-SM shared-memory ceilings (\texttt{N\ \textgreater{}\ 4096}) requires multi-pass tiled butterfly staging \\
-\textbf{\texttt{LIQ-F2}} · \emph{Dense Non-Structured Boundary} & Liquid Silicon never claims to beat monolithic \texttt{ASIC} Tensor Cores by running identical dense \(O(N^2)\) \texttt{BF16} circuits over \texttt{TCP} & Any workload requiring incompressible, high-rank dense \(O(N^2)\) floating-point matrix multiplies at high batch where butterfly/sub-bit approximation violates task tolerance & Candidly bounded: when an operator cannot be compressed into \texttt{SIMD-LUT4}, structured butterfly, or associative recall without accuracy loss, native \texttt{Ring\ R8} \texttt{FP32}/\texttt{BF16} Tensor Cores or local \texttt{FPU}s are required (\href{https://research.openie.dev/papers/numeric-regime-reconciliation/}{\texttt{/papers/numeric-regime-reconciliation/}}) \\
-\textbf{\texttt{LIQ-F3}} · \emph{Live Mill-Core Break-Even Horizon} & Runtime solidification (\texttt{eCold\ +\ eDistill\ +\ (N-1)*eMill}) beats static dense execution after finite repeat count \(N^*\) & Distillation energy \(E_{\text{distill}}\) (\texttt{47.74–59.14\ ms} HTTP auto-distill) fails to amortize on purely one-shot (\(N = 1\)), zero-locality random token streams & Break-even occurs at \(N^* \approx 37\text{–}62\) calls on the HTTP gateway (\texttt{168.8\ mJ} distill vs.~\texttt{4.5\ mJ} cold delta on \texttt{M3\ Ultra}); strictly \texttt{N\ =\ 1} unique streams should bypass distillation \\
-\textbf{\texttt{LIQ-F4}} · \emph{Speculative Branch Miss Waste} & Capability-bounded \(K = 4\) \texttt{Future-Present} speculation conserves \texttt{I1} microjoules (\texttt{rootFinal\ +\ spentTotal\ =\ root0}) and accelerates commits when branch hit rate \(p_{\text{hit}} > 0\) & Under adversarial high-entropy inputs where \(p_{\text{hit}} \to 0\), speculative branches expend up to \(4g\) microjoules without latency gain, or leak unscrubbed bytes after \texttt{WorldCommit} & \texttt{I1} conservation and \texttt{100\%} \texttt{5,696\ B} zero-scrubbing verified; adaptive throttling of \(K \to 0\) when rolling branch hit rate drops below thermodynamic break-even remains an active runtime policy \\
-\textbf{\texttt{LIQ-F5}} · \emph{Sub-Millisecond WAN Physics Floor} & \texttt{Future-Present} hides wide-area latency via local causal pre-execution, never by violating speed-of-light propagation \(c\) & Any uncached causal trigger originating \texttt{\textgreater{}\ 1,000\ km} away with zero prior prefix entropy must still pay physical fiber propagation (\texttt{\textasciitilde{}5\ µs/km}) before local commit & Explicitly separated in all telemetry: \texttt{1.58–4.61\ µs} measures local speculative commit after trigger arrival, contrasted honestly against \texttt{45\ ms} remote cloud WAN \texttt{RTT} \\
-\textbf{\texttt{LIQ-F6}} · \emph{External Optical \& CXL Disaggregation} & \texttt{WAIOS-SLS-ZC1} zero-copy teleportation extends cleanly from \texttt{TCP}/\texttt{Thunderbolt} to \texttt{RDMA}, \texttt{CXL.mem}, and photonic interposers & Direct \texttt{CXL.mem} or optical \texttt{RDMA} hardware coherence introduces uncached snoop stalls that degrade \texttt{2.92–5.07\ ns} local \texttt{SLS} bind latency & Live \texttt{TCP} \texttt{WLIQP2P1} and \texttt{WLIQCLU1} \texttt{4}-vendor meshes verified (\texttt{89.74\ ms} \texttt{4}-node quorum); physical \texttt{CXL\ 3.0} switch and co-packaged optical interposer benchmarks remain open hardware frontiers \\
+\textbf{\texttt{LIQ-F1}} · \emph{Four-Vendor GPU/CPU Bit-Identity} &
+Fused \texttt{WGSL} \texttt{T-MAC\ +\ 9-Layer\ Pythagorean\ Butterfly}
+and \texttt{SIMD-LUT4} Mill Cores satisfy \texttt{H\_proc\ =\ 0} across
+\texttt{Apple}, \texttt{AMD}, \texttt{NVIDIA}, \texttt{Qualcomm}, and
+\texttt{seL4} & Any compliant \texttt{Metal} or \texttt{Vulkan\ 1.3} GPU
+or bare-metal \texttt{seL4} PD produces a \texttt{BLAKE3} digest
+diverging from \texttt{75c803d6...} or \texttt{c8a89b2d...} on canonical
+inputs & \texttt{4\ /\ 4} physical vendors + bare-metal \texttt{seL4}
+\texttt{aarch64} matched (\texttt{0}-bit drift); scaling fused workgroup
+\texttt{SRAM} shaders past \texttt{48–64\ KB} per-SM shared-memory
+ceilings (\texttt{N\ \textgreater{}\ 4096}) requires multi-pass tiled
+butterfly staging \\
+\textbf{\texttt{LIQ-F2}} · \emph{Dense Non-Structured Boundary} & Liquid
+Silicon never claims to beat monolithic \texttt{ASIC} Tensor Cores by
+running identical dense \(O(N^2)\) \texttt{BF16} circuits over
+\texttt{TCP} & Any workload requiring incompressible, high-rank dense
+\(O(N^2)\) floating-point matrix multiplies at high batch where
+butterfly/sub-bit approximation violates task tolerance & Candidly
+bounded: when an operator cannot be compressed into \texttt{SIMD-LUT4},
+structured butterfly, or associative recall without accuracy loss,
+native \texttt{Ring\ R8} \texttt{FP32}/\texttt{BF16} Tensor Cores or
+local \texttt{FPU}s are required
+(\href{https://research.openie.dev/papers/numeric-regime-reconciliation/}{\texttt{/papers/numeric-regime-reconciliation/}}) \\
+\textbf{\texttt{LIQ-F3}} · \emph{Live Mill-Core Break-Even Horizon} &
+Runtime solidification (\texttt{eCold\ +\ eDistill\ +\ (N-1)*eMill})
+beats static dense execution after finite repeat count \(N^*\) &
+Distillation energy \(E_{\text{distill}}\) (\texttt{47.74–59.14\ ms}
+HTTP auto-distill) fails to amortize on purely one-shot (\(N = 1\)),
+zero-locality random token streams & Break-even occurs at
+\(N^* \approx 37\text{–}62\) calls on the HTTP gateway
+(\texttt{168.8\ mJ} distill vs.~\texttt{4.5\ mJ} cold delta on
+\texttt{M3\ Ultra}); strictly \texttt{N\ =\ 1} unique streams should
+bypass distillation \\
+\textbf{\texttt{LIQ-F4}} · \emph{Speculative Branch Miss Waste} &
+Capability-bounded \(K = 4\) \texttt{Future-Present} speculation
+conserves \texttt{I1} microjoules
+(\texttt{rootFinal\ +\ spentTotal\ =\ root0}) and accelerates commits
+when branch hit rate \(p_{\text{hit}} > 0\) & Under adversarial
+high-entropy inputs where \(p_{\text{hit}} \to 0\), speculative branches
+expend up to \(4g\) microjoules without latency gain, or leak unscrubbed
+bytes after \texttt{WorldCommit} & \texttt{I1} conservation,
+\texttt{100\%} \texttt{5,696\ B} zero-scrubbing, and Phase 7 online
+\texttt{Titans} fast-weight collapse
+(\texttt{0.00\%–0.41\%\ -\textgreater{}\ 100.00\%} accept in
+\texttt{86.6–106.2\ µs}, cutting \texttt{Thor} \texttt{measured\_j}
+\texttt{2.62×} and \texttt{M3\ Ultra} \texttt{reported\_j}
+\texttt{1.64×}) verified; adaptive \(K \to 0\) throttling on
+incompressible white-noise streams remains active \\
+\textbf{\texttt{LIQ-F5}} · \emph{Sub-Millisecond WAN Physics Floor} &
+\texttt{Future-Present} hides wide-area latency via local causal
+pre-execution, never by violating speed-of-light propagation \(c\) & Any
+uncached causal trigger originating \texttt{\textgreater{}\ 1,000\ km}
+away with zero prior prefix entropy must still pay physical fiber
+propagation (\texttt{\textasciitilde{}5\ µs/km}) before local commit &
+Explicitly separated in all telemetry: \texttt{1.58–4.61\ µs} measures
+local speculative commit after trigger arrival, contrasted honestly
+against \texttt{45\ ms} remote cloud WAN \texttt{RTT} \\
+\textbf{\texttt{LIQ-F6}} · \emph{External Optical \& CXL Disaggregation}
+& \texttt{WAIOS-SLS-ZC1} zero-copy teleportation extends cleanly from
+\texttt{TCP}/\texttt{Thunderbolt} to \texttt{RDMA}, \texttt{CXL.mem},
+and photonic interposers & Direct \texttt{CXL.mem} or optical
+\texttt{RDMA} hardware coherence introduces uncached snoop stalls that
+degrade \texttt{2.92–5.07\ ns} local \texttt{SLS} bind latency & Live
+\texttt{TCP} \texttt{WLIQP2P1} and \texttt{WLIQCLU1} \texttt{4}-vendor
+meshes verified (\texttt{89.74\ ms} \texttt{4}-node quorum); physical
+\texttt{CXL\ 3.0} switch and co-packaged optical interposer benchmarks
+remain open hardware frontiers \\
 \end{longtable}
 }
 
@@ -785,41 +1940,90 @@ Current empirical status \& open boundary
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  Open Interface Engineering, ``From Virtual Silicon to Liquid Silicon: Tri-Vendor and Four-Vendor Cross-ISA \& Cross-GPU Empirical Receipts,'' \texttt{hardware-invariance} \texttt{crates/waios-liquid} and \texttt{proofs/WaiosProofs/LiquidSiliconButterflyAndSpeculativeCinder.lean}, 2026. \href{https://research.openie.dev/liquid-silicon/}{/liquid-silicon/}
+  Open Interface Engineering, ``From Virtual Silicon to Liquid Silicon:
+  Nine-Target Cross-Vendor, Bare-Metal seL4, Dual-Vendor FPGA,
+  Exhaustive 2\^{}32 SMT, and SkyWater 130 nm GDSII Empirical
+  Receipts,'' \texttt{hardware-invariance} \texttt{crates/waios-liquid}
+  and
+  \texttt{proofs/WaiosProofs/LiquidSiliconButterflyAndSpeculativeCinder.lean},
+  2026.
+  \href{https://research.openie.dev/liquid-silicon/}{/liquid-silicon/}
 \item
-  Open Interface Engineering, ``Post-POSIX Single-Level Stores and Contained Capability Kernels: Breaking the Byte-Stream Deserialization Tax and Ambient-Authority Agent Loops,'' 2026. \href{https://research.openie.dev/papers/post-posix-single-level-store/}{/papers/post-posix-single-level-store/}
+  Open Interface Engineering, ``Post-POSIX Single-Level Stores and
+  Contained Capability Kernels: Breaking the Byte-Stream Deserialization
+  Tax and Ambient-Authority Agent Loops,'' 2026.
+  \href{https://research.openie.dev/papers/post-posix-single-level-store/}{/papers/post-posix-single-level-store/}
 \item
-  R. Landauer, ``Irreversibility and heat generation in the computing process,'' \emph{IBM Journal of Research and Development} 5(3), pp.~183--191, 1961. doi:10.1147/rd.53.0183
+  R. Landauer, ``Irreversibility and heat generation in the computing
+  process,'' \emph{IBM Journal of Research and Development} 5(3),
+  pp.~183--191, 1961. doi:10.1147/rd.53.0183
 \item
-  N. Margolus and L. B. Levitin, ``The maximum speed of dynamical evolution,'' \emph{Physica D: Nonlinear Phenomena} 120(1--2), pp.~188--195, 1998. doi:10.1016/S0167-2789(98)00054-2
+  N. Margolus and L. B. Levitin, ``The maximum speed of dynamical
+  evolution,'' \emph{Physica D: Nonlinear Phenomena} 120(1--2),
+  pp.~188--195, 1998. doi:10.1016/S0167-2789(98)00054-2
 \item
-  G. Ballard, J. Demmel, O. Holtz, and O. Schwartz, ``Minimizing communication in numerical linear algebra,'' \emph{SIAM Journal on Matrix Analysis and Applications} 32(3), pp.~866--901, 2011; J. Solomonik and J. Demmel, ``Communication-optimal parallel 2.5D matrix multiplication and LU factorization algorithms,'' in \emph{Euro-Par}, pp.~90--109, 2011.
+  G. Ballard, J. Demmel, O. Holtz, and O. Schwartz, ``Minimizing
+  communication in numerical linear algebra,'' \emph{SIAM Journal on
+  Matrix Analysis and Applications} 32(3), pp.~866--901, 2011; J.
+  Solomonik and J. Demmel, ``Communication-optimal parallel 2.5D matrix
+  multiplication and LU factorization algorithms,'' in \emph{Euro-Par},
+  pp.~90--109, 2011.
 \item
-  NextSilicon, ``Maverick-2 Intelligent Compute Architecture (ICA) runtime telemetry-driven dataflow Mill Cores,'' technical architecture disclosures and Sandia National Laboratories vanguard deployment reports, 2024--2026.
+  NextSilicon, ``Maverick-2 Intelligent Compute Architecture (ICA)
+  runtime telemetry-driven dataflow Mill Cores,'' technical architecture
+  disclosures and Sandia National Laboratories vanguard deployment
+  reports, 2024--2026.
 \item
-  B. Lucia, G. Gobieski, et al.~(Efficient Computer), ``The Electron E1 spatial dataflow Fabric processor,'' IEEE Micro / Hot Chips architecture disclosures, 2024--2026.
+  B. Lucia, G. Gobieski, et al.~(Efficient Computer), ``The Electron E1
+  spatial dataflow Fabric processor,'' IEEE Micro / Hot Chips
+  architecture disclosures, 2024--2026.
 \item
-  Y. Zha and J. Li, ``Liquid Silicon: Monolithic 3D ReRAM-based nonvolatile reconfigurable architecture (\texttt{Meltrix} and \texttt{Re-Meltrix}),'' in \emph{Proceedings of the International Symposium on Microarchitecture (MICRO) / DAC}, 2018--2021.
+  Y. Zha and J. Li, ``Liquid Silicon: Monolithic 3D ReRAM-based
+  nonvolatile reconfigurable architecture (\texttt{Meltrix} and
+  \texttt{Re-Meltrix}),'' in \emph{Proceedings of the International
+  Symposium on Microarchitecture (MICRO) / DAC}, 2018--2021.
 \item
-  S. C. Goldstein, H. Schmit, M. Budiu, S. Cadambi, M. Moe, and R. R. Taylor, ``PipeRench: A reconfigurable architecture and compiler,'' \emph{IEEE Computer} 33(4), pp.~70--77, 2000. doi:10.1109/2.839324
+  S. C. Goldstein, H. Schmit, M. Budiu, S. Cadambi, M. Moe, and R. R.
+  Taylor, ``PipeRench: A reconfigurable architecture and compiler,''
+  \emph{IEEE Computer} 33(4), pp.~70--77, 2000. doi:10.1109/2.839324
 \item
-  Taalas Inc., ``HC1 hardwired mask-ROM Llama-3.1-8B silicon inference architecture,'' company technical disclosures, 2025--2026.
+  Taalas Inc., ``HC1 hardwired mask-ROM Llama-3.1-8B silicon inference
+  architecture,'' company technical disclosures, 2025--2026.
 \item
-  M. Wu, X. Cheng, Z. Jia, et al., ``Mirage: A multi-level superoptimizer for tensor programs, and Mirage Persistent Kernel (MPK),'' in \emph{OSDI}, 2025--2026.
+  M. Wu, X. Cheng, Z. Jia, et al., ``Mirage: A multi-level
+  superoptimizer for tensor programs, and Mirage Persistent Kernel
+  (MPK),'' in \emph{OSDI}, 2025--2026.
 \item
-  B. Spector, S. Arora, A. Narayan, C. Ré, et al., ``ThunderKittens: Simple, fast, and adorable AI kernels,'' in \emph{ICLR}, 2025, and \emph{ThunderKittens 2.0 / HipKittens} technical reports, Stanford Hazy Research, 2025--2026.
+  B. Spector, S. Arora, A. Narayan, C. Ré, et al., ``ThunderKittens:
+  Simple, fast, and adorable AI kernels,'' in \emph{ICLR}, 2025, and
+  \emph{ThunderKittens 2.0 / HipKittens} technical reports, Stanford
+  Hazy Research, 2025--2026.
 \item
-  P. Barham, A. Chowdhery, J. Dean, et al., ``Pathways: Asynchronous distributed dataflow for ML,'' in \emph{Proceedings of Machine Learning and Systems (MLSys)} 4, pp.~430--449, 2022.
+  P. Barham, A. Chowdhery, J. Dean, et al., ``Pathways: Asynchronous
+  distributed dataflow for ML,'' in \emph{Proceedings of Machine
+  Learning and Systems (MLSys)} 4, pp.~430--449, 2022.
 \item
-  L. Zheng, Z. Li, H. Zhang, Y. Zhuang, Z. Chen, Y. Huang, Y. Wang, Y. Xu, D. Zhuo, E. P. Xing, J. E. Gonzalez, and I. Stoica, ``Alpa: Automating inter- and intra-operator parallelism for distributed deep learning,'' in \emph{16th USENIX Symposium on Operating Systems Design and Implementation (OSDI)}, pp.~559--578, 2022.
+  L. Zheng, Z. Li, H. Zhang, Y. Zhuang, Z. Chen, Y. Huang, Y. Wang, Y.
+  Xu, D. Zhuo, E. P. Xing, J. E. Gonzalez, and I. Stoica, ``Alpa:
+  Automating inter- and intra-operator parallelism for distributed deep
+  learning,'' in \emph{16th USENIX Symposium on Operating Systems Design
+  and Implementation (OSDI)}, pp.~559--578, 2022.
 \item
-  Y. Lafont, ``Interaction Combinators,'' \emph{Information and Computation} 137(1), pp.~69--101, 1997. doi:10.1006/inco.1997.2643
+  Y. Lafont, ``Interaction Combinators,'' \emph{Information and
+  Computation} 137(1), pp.~69--101, 1997. doi:10.1006/inco.1997.2643
 \item
-  V. Taelin, ``HVM2: A parallel evaluator for interaction combinators, and the Bend high-level language,'' HigherOrderCO technical report, 2024--2025.
+  V. Taelin, ``HVM2: A parallel evaluator for interaction combinators,
+  and the Bend high-level language,'' HigherOrderCO technical report,
+  2024--2025.
 \item
-  R. Qin, Z. Li, W. He, M. Zhang, Y. Wu, W. Zheng, and X. Xu, ``Mooncake: A KVCache-centric disaggregated architecture for LLM serving,'' in \emph{23rd USENIX Conference on File and Storage Technologies (FAST)}, 2025. arXiv:2407.00079.
+  R. Qin, Z. Li, W. He, M. Zhang, Y. Wu, W. Zheng, and X. Xu,
+  ``Mooncake: A KVCache-centric disaggregated architecture for LLM
+  serving,'' in \emph{23rd USENIX Conference on File and Storage
+  Technologies (FAST)}, 2025. arXiv:2407.00079.
 \item
-  J. M. Hellerstein and P. Alvaro, ``Keeping CALM: When distributed consistency is easy,'' \emph{Communications of the ACM} 63(9), pp.~72--81, 2020. doi:10.1145/3369736
+  J. M. Hellerstein and P. Alvaro, ``Keeping CALM: When distributed
+  consistency is easy,'' \emph{Communications of the ACM} 63(9),
+  pp.~72--81, 2020. doi:10.1145/3369736
 \end{enumerate}
 
 \end{document}

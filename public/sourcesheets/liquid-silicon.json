@@ -1,10 +1,10 @@
 {
   "schema": "openie.planetary.sourcesheet.v1",
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-01T16:45:00Z",
+  "generated_at": "2026-12-02T02:00:00Z",
   "study_slug": "liquid-silicon",
   "title": "From Virtual Silicon to Liquid Silicon: Confluent Morphisms, Live Mill-Core Solidification, and Future-Present Causal Speculation",
-  "short_title": "Liquid Silicon: 7 Substrates, CMOS & KV Teleport",
+  "short_title": "Liquid Silicon Phase 7: SKY130A GDSII, 2^32 SMT & Titans",
   "category": "Hardware, Silicon & OS",
   "paper_url": "https://research.openie.dev/papers/liquid-silicon/",
   "paper_path": "/papers/liquid-silicon/",
@@ -124,7 +124,7 @@
     "orthogonality_invariant": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered",
     "study_primary_evidence_class": "measured_j",
     "study_energy_tier_label": "Board Shunt & 4-Vendor GPU",
-    "study_energy_disclosure": "Signed Provenance · Self-Checked (Phase 6 · 7 substrates, 18 signed receipts, 10 Lean theorems). Separates Thor TI INA238 DC shunt (measured_j), M3 Ultra AMU / Zen 5 RAPL / QCM6490 22.4 mJ PMIC KV decode (reported_j), Yosys 81,431 CMOS cells, and Cinder est_j.",
+    "study_energy_disclosure": "Signed Provenance · Self-Checked (Phase 7 · 13 Lean 4.36.0 theorems). Separates Jetson Thor TI INA238 DC shunt (42.1× Mill-Core & 2.62× Titans 100%-accept speculative decode @ 2.76× speed, measured_j), SkyWater 130nm 4.95 MB GDSII photomask (260 × 260 µm, 80/80 LibreLane 3.0.17, 100 MHz 9-corner PVT, 226.75 pJ/vec est_j, 0 DRC/LVS/Antenna), Artix-7 177.71 MHz & iCE40 133.51 MHz 0-DSP FPGAs, and 2^32 Bitwuzla+Z3 SMT UNSAT (unmetered).",
     "media_local_pipeline_j_per_min": 794.21,
     "media_local_pipeline_kv260_net_j_per_min": 213.67,
     "media_lowbw_15s_mp4_thor_ina3221_j_per_min": 109.41,
@@ -164,11 +164,19 @@
     },
     {
       "claim_id": "LIQUID_SILICON_METRIC",
-      "statement": "Headline outcome: 46.29× 4-Vendor GPU · 81,431 CMOS Cells · 31.74× KV Decode Cut · 42.1× Thor Shunt (Signed Provenance · Self-Checked (Phase 6 · 7 substrates, 18 signed receipts, 10 Lean theorems). Separates Thor TI INA238 DC shunt (measured_j), M3 Ultra AMU / Zen 5 RAPL / QCM6490 22.4 mJ PMIC KV decode (reported_j), Yosys 81,431 CMOS cells, and Cinder est_j.)",
+      "statement": "Headline outcome: 4.95 MB SKY130A GDSII (0 DRC/LVS) · Artix-7 177.71 MHz · 2^32 SMT · Titans 2.62× Thor J Cut (Signed Provenance · Self-Checked (Phase 7 · 13 Lean 4.36.0 theorems). Separates Jetson Thor TI INA238 DC shunt (42.1× Mill-Core & 2.62× Titans 100%-accept speculative decode @ 2.76× speed, measured_j), SkyWater 130nm 4.95 MB GDSII photomask (260 × 260 µm, 80/80 LibreLane 3.0.17, 100 MHz 9-corner PVT, 226.75 pJ/vec est_j, 0 DRC/LVS/Antenna), Artix-7 177.71 MHz & iCE40 133.51 MHz 0-DSP FPGAs, and 2^32 Bitwuzla+Z3 SMT UNSAT (unmetered).)",
       "paper_section": "1. Temporal Diagnosis — Why Chip Imitation Over Legacy Operating Pipes Fails",
       "figure_or_table": "3D Studio Cutaway (10_liquid_silicon_4vendor_butterfly) & Data Receipts",
       "evidence_class": "measured_j",
       "verification_artifact_url": "https://github.com/openIE-dev/openie-research-experiments"
+    },
+    {
+      "claim_id": "LIQUID_SILICON_PHASE7_SKY130A_GDSII",
+      "statement": "Phase-7 liquid_mill_asic_pe (3,051 B Verilog, II=1) passes all 80 steps of LibreLane 3.0.17 into a 4.95 MB SkyWater 130nm GDSII wafer photomask (260 x 260 um, 100 MHz 9-corner PVT, 226.75 pJ/vec est_j, Magic/KLayout/Route DRC = 0, LVS = 0, Antenna = 0), dual 0-DSP FPGA bitstreams (Artix-7 177.71 MHz & iCE40 133.51 MHz), exhaustive 2^32-input Bitwuzla+Z3 SMT UNSAT proof, and Titans 100%-accept adaptive speculative decode (2.76x faster & 2.62x lower TI INA238 measured_j on Jetson AGX Thor), backed by 13 Lean 4.36.0 theorems.",
+      "paper_section": "Phase 7: SkyWater 130nm GDSII Sign-Off, Dual 0-DSP FPGAs, 2^32 SMT & Titans Plasticity",
+      "figure_or_table": "Liquid Silicon Virtual Foundry Bridge (/liquid-silicon/)",
+      "evidence_class": "measured_j",
+      "verification_artifact_url": "https://research.openie.dev/liquid-silicon/"
     }
   ],
   "scripts": {
@@ -234,7 +242,8 @@
         "LIQUID_SILICON_C01",
         "LIQUID_SILICON_C02",
         "LIQUID_SILICON_C03",
-        "LIQUID_SILICON_METRIC"
+        "LIQUID_SILICON_METRIC",
+        "LIQUID_SILICON_PHASE7_SKY130A_GDSII"
       ]
     },
     "90s": {
@@ -267,7 +276,8 @@
         "LIQUID_SILICON_C01",
         "LIQUID_SILICON_C02",
         "LIQUID_SILICON_C03",
-        "LIQUID_SILICON_METRIC"
+        "LIQUID_SILICON_METRIC",
+        "LIQUID_SILICON_PHASE7_SKY130A_GDSII"
       ]
     },
     "180s": {
@@ -300,18 +310,19 @@
         "LIQUID_SILICON_C01",
         "LIQUID_SILICON_C02",
         "LIQUID_SILICON_C03",
-        "LIQUID_SILICON_METRIC"
+        "LIQUID_SILICON_METRIC",
+        "LIQUID_SILICON_PHASE7_SKY130A_GDSII"
       ]
     }
   },
   "easy_read": {
-    "easy_title": "One Exact Kernel Across Four Rival GPUs and Fast Lookup Cores",
+    "easy_title": "From One Exact GPU Kernel to a Verified SkyWater 130nm Chip Mask",
     "three_points_one_idea_sentences": [
-      "Graphics chips from Apple, AMD, NVIDIA, and Qualcomm usually give slightly different decimal answers.",
-      "Liquid Silicon keeps integer math inside fast on-chip memory so all four chips match bit for bit.",
-      "When tasks repeat, the system freezes them into compact lookup cores that cut Jetson Thor board energy 42 times.",
-      "Preparing four likely next steps lets matching answers finish in under five microseconds.",
-      "Bare-metal seL4 safety domains wipe unused memory back to zero right away."
+      "Graphics chips from Apple, AMD, NVIDIA, and Qualcomm run one integer kernel and match bit for bit.",
+      "Our 3,051-byte hardware core passed all 80 LibreLane checks into a 4.95-megabyte SkyWater 130-nanometer wafer mask with zero design errors.",
+      "Two open FPGA boards run the same multiplier-free core at 177.71 megahertz on Artix-7 and 133.51 megahertz on iCE40.",
+      "Math solvers Bitwuzla and Z3 checked all four billion 32-bit inputs and found zero mismatches.",
+      "Online Titans adaptation reaches 100 percent draft acceptance and cuts Jetson Thor shunt energy 2.62 times."
     ],
     "concept_ids": [
       "concept:deterministic-null",
@@ -662,8 +673,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "f26cb56f6ef6b2b7958283a51e60dffd10b9ff77ee12ef1c70a8595eaddc4dc2",
-    "ed25519_signature": "4c149b0bf43252c00ccbadd80562ed676dc0fe7bf23557bab928ca4cc6a08198e1eec1cb4d67e569c56d660a9d9bb2c02852e49fdb583cfd75d3d585117b4204",
+    "blake3_hex": "30200891c87335576b590a4e6687d4ee0b370dd1faeb5799779a983038658306",
+    "ed25519_signature": "1be8fca22ee5e46af7f5a3690ec3c10e6ee4c82d64997c1ed4fb49cf650698db890c87bbe9dd3c57872f17824f94b36425d8d32d6edefcf31b04d301a994bb06",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

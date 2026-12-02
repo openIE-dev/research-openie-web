@@ -1,7 +1,7 @@
 # OpenIE Planetary Blueprint v1.0 — Signed [G0-G12] Source Sheet (CC0-1.0)
 schema: "openie.planetary.sourcesheet.v1"
 schema_version: "1.0.0"
-generated_at: "2026-12-01T16:45:00Z"
+generated_at: "2026-12-02T02:00:00Z"
 study_slug: "post-posix-single-level-store"
 title: "Post-POSIX Single-Level Stores and Contained Capability Kernels: Breaking the Byte-Stream Deserialization Tax and Ambient-Authority Agent Loops"
 short_title: "Post-POSIX Single-Level Store & Cinder"
@@ -18,8 +18,8 @@ licence: "CC-BY-4.0"
 metadata_licence: "CC0-1.0"
 manifest_signature:
   algorithm: "Ed25519+BLAKE3-256"
-  blake3_hex: "0c00f8d17779eb95509231917cf3d44b80131d2a776186c084b3d1a4e273e213"
-  ed25519_signature: "86e59e33eca9a6345e2f81937972f02eac60c1ef6ca64268b13279416904cf6699d24b8afe9e0aeab40f471afe7a8ca5f3a9ceb6046f061ee36d67273df17203"
+  blake3_hex: "09821d569f3cf5d121999d262a1c420f29d3f017b2f7ff4f95f1a04dd6a094d8"
+  ed25519_signature: "b785905db054b8210282f3a7aa1bcd4fbf3bedbc65c77089d69dc337a5e7f4c347ff06d85f2f0f7205a9a1fe01f61e977cdbbffc39bdbbc43993ee9b7664bc0b"
   public_key_ed25519_hex: "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
 energy_accounting:
   orthogonality_invariant: "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered"

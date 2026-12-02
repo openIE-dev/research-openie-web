@@ -1,6 +1,6 @@
 {
   "schema": "openie.planetary.easy_read.v1.1",
-  "generated_at": "2026-12-01T16:45:00Z",
+  "generated_at": "2026-12-02T02:00:00Z",
   "licence": "CC0-1.0",
   "symbol_sets": [
     "Mulberry (CC-BY-SA-4.0)",
@@ -8,7 +8,7 @@
   ],
   "arasaac_pictogram_embedded": false,
   "tv_studies_count": 40,
-  "radio_episodes_count": 24,
+  "radio_episodes_count": 25,
   "tv_studies": [
     {
       "id": "from-ephemeral-inference-to-compiled-agency",
@@ -154,8 +154,8 @@
       "id": "universal-coding-basis",
       "kind": "tv",
       "title": "The 64-Element Minimum Basis Nucleus (N64) and Neutral Deterministic Design Control Plane (Lux): Irreducible Software Generators, Spec-Isolated Mutant Crucibles, and Sub-Millisecond UI Verification",
-      "short_title": "Universal Coding Basis (N64 & Lux)",
-      "easy_title": "64 Software Building Blocks and a Fast Design Check",
+      "short_title": "Universal Coding Basis v1.0.0 (ucb-hourglass & Lux)",
+      "easy_title": "UCB v1.0.0: 64 Software Building Blocks, Five Native Targets, and a Fast Design Check",
       "category": "Reality Code Engine",
       "wcag_level": "WCAG 2.2 AA",
       "iso_standard": "ISO 24495-1:2023",
@@ -249,12 +249,12 @@
         "The neutral Lux design gate checks generated user interfaces against open design tokens and accessibility rules in roughly three hundred nine microseconds per screen, catching all fifty defective screens automatically."
       ],
       "one_idea_sentences": [
-        "This study explains Universal Coding Basis (N64 & Lux) in plain words.",
-        "Sixty-four orthogonal computer-science building blocks pack into one sixty-four-bit mask and a ten-thousand-two-hundred-forty-bit hologram, spanned completely by twenty-four canonical software molecules across forty-eight languages.",
-        "Lossless coalgebraic compilation hits two hundred forty of two hundred forty bit-exact runs, kills all five hundred twelve isolated code mutants, and repairs twelve workspace bugs using zero model tokens.",
-        "The neutral Lux design gate checks generated user interfaces against open design tokens and accessibility rules in roughly three hundred nine microseconds per screen, catching all fifty defective screens automatically.",
-        "Key finding: 64-Bit N64 Basis (240/240 Omni · 512/512 Mutants) · ~309 µs/Screen Lux Gate.",
-        "Signed Provenance · Self-Checked (ucb-form v0.9.0 & lux-gate). Jetson Thor INA3221 9.17 nJ G0 lookup vs 0.357 J cold RepoFormJepa (measured_j) stays strictly separate from ~309 µs/screen CPU checks."
+        "This study explains Universal Coding Basis v1.0.0 (ucb-hourglass & Lux) in plain words.",
+        "Sixty-four orthogonal computer-science building blocks pack into one sixty-four-bit mask and lower across ARM64, x86-64, RISC-V, WebAssembly, and WebGPU WGSL.",
+        "UCB v1.0.0 closes all four Cleanroom waist gaps—6-kernel zero-axiom Lean extraction, 4,352-bit exact sums, 11-ISA safe slices, and 48-cut fault-atomic Cinder partitions—passing all 400 spec checks.",
+        "The neutral Lux design gate checks generated user interfaces in roughly 309 microseconds per screen with zero model calls, catching all 50 defective screens automatically.",
+        "Key finding: UCB v1.0.0 (@ ca77ed8 · 4/4 GAPs Closed + WebGPU WGSL · 400/400 Spec v1) · ~309 µs Lux Gate.",
+        "Signed Provenance · Self-Checked (ucb-hourglass v1.0.0 @ ca77ed8 & lux-gate). Jetson Thor INA3221 9.17 nJ G0 lookup (measured_j) stays strictly separate from ~309 µs/screen CPU checks."
       ],
       "visual_overview": "High-contrast 1080p60 studio view featuring an 8x8 crystal lattice of 64 N64 computer-science generators on a u64 pedestal, encircled by a 10,240-bit VSA ring and crowned by an emerald ~309-microsecond Lux verification prism.",
       "ranked_sound_cues": [
@@ -262,14 +262,14 @@
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 0,
-          "cue": "[chime: opening three-point plain-language card — Universal Coding Basis (N64 & Lux)]",
+          "cue": "[chime: opening three-point plain-language card — Universal Coding Basis v1.0.0 (ucb-hourglass & Lux)]",
           "visual_sync": "Visual scene one: Card one glows amber beside an eight-by-eight crystal lattice of sixty-four computer-science basis pillars encircled by a cyan ten-thousand-two-hundred-forty-bit holographic ring."
         },
         {
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 5,
-          "cue": "[tone: key measurement highlight — 64-Bit N64 Basis (240/240 Omni · 512/512 Mutants) · ~309 µs/Screen Lux Gate]",
+          "cue": "[tone: key measurement highlight — UCB v1.0.0 (@ ca77ed8 · 4/4 GAPs Closed + WebGPU WGSL · 400/400 Spec v1) · ~309 µs Lux Gate]",
           "visual_sync": "Visual scene two: Card two turns cyan as lossless coalgebraic compilation locks two hundred forty bit-exact polyglot runs and isolates specifications to eliminate all five hundred twelve mutants."
         },
         {
@@ -294,8 +294,8 @@
       "id": "residual-fabric-utilization",
       "kind": "tv",
       "title": "After the Language-to-Machine Mapping Closes: Residual Fabric Utilization, Gear-Leakage Accounting, and Workload Break-Even Falsifiers",
-      "short_title": "Residual Fabric Utilization & Break-Even",
-      "easy_title": "Seeking Kepler’s Ellipse and Mapping Open Silicon Work",
+      "short_title": "Residual Fabric Utilization & 12.226 J FormJEPA Schedules",
+      "easy_title": "Seeking Kepler’s Ellipse and Proving 12.2-Joule FormJEPA Hardware Schedules",
       "category": "Foundations & Thermodynamics",
       "wcag_level": "WCAG 2.2 AA",
       "iso_standard": "ISO 24495-1:2023",
@@ -370,12 +370,12 @@
         "The six-gear cascade keeps G0 through G2 leak-free, restricts G3 FormJEPA strictly to zero-authority search steering with zero of ninety-six false admissions, and tests real-workload break-even M-star."
       ],
       "one_idea_sentences": [
-        "This study explains Residual Fabric Utilization & Break-Even in plain words.",
-        "Scaling model parameters builds denser Tycho observation tables, whereas seeking Kepler's ellipse maps two hundred seventy measured grammars onto known low-entropy machine instructions without re-deriving loops statistically.",
-        "Once surface language-to-machine semantics close, five non-linguistic fabric problems remain genuinely open: parallel scheduling, shared-memory hazard freedom, cache-hierarchy dataflow, nanosecond clock synchronization, and novel algorithm topologies.",
-        "The six-gear cascade keeps G0 through G2 leak-free, restricts G3 FormJEPA strictly to zero-authority search steering with zero of ninety-six false admissions, and tests real-workload break-even M-star.",
-        "Key finding: Kepler vs Tycho · R1–R5 Fabric Axes · 0/96 G3 Escape · 60–80% G0/G1 Falsifier.",
-        "Signed Provenance · Self-Checked (RFU-F1..RFU-F5). Separates Thor INA3221 9.17 nJ G0 lookup vs 0.357 J cold pass (measured_j), QCM6490 31.74x KV decode (reported_j), and M* break-even math."
+        "This study explains Residual Fabric Utilization & 12.226 J FormJEPA Schedules in plain words.",
+        "Once surface programming languages map cleanly onto known processor instructions, learned models earn their keep by searching fast parallel and cache-friendly hardware schedules.",
+        "Across 40 runs of 4.19 million items on eight threads, our deterministic safety gate rejected all four unsafe race-condition schedules with zero false admissions.",
+        "FormJEPA's verified 16-kibibyte cache-fused schedule used 12.226 joules on Jetson Thor shunts—beating LLM code by 5.705 times and beating hand-tuned parallel code by 1.152 times.",
+        "Key finding: FormJEPA 16 KiB L1D Schedule: 12.226 J Thor INA238 (5.705× vs LLM · 1.152× vs Hand-Tuned).",
+        "Signed Provenance · Self-Checked (RFU-F1..RFU-F5 & Priority-9 Receipt). Thor TI INA238 measured_j stays strictly separate from Apple M3 Ultra bit-exact 4c2f11a0… parity (unmetered)."
       ],
       "visual_overview": "High-contrast 1080p60 studio view showing a golden Keplerian ellipse cutting cleanly through a dense Tycho point cloud above six interlocking G0-to-G5 cascade gears and five glowing R1-to-R5 silicon fabric nodes.",
       "ranked_sound_cues": [
@@ -383,14 +383,14 @@
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 0,
-          "cue": "[chime: opening three-point plain-language card — Residual Fabric Utilization & Break-Even]",
+          "cue": "[chime: opening three-point plain-language card — Residual Fabric Utilization & 12.226 J FormJEPA Schedules]",
           "visual_sync": "Visual scene one: Card one glows amber beside a golden Keplerian orbital ellipse slicing cleanly through a dense scattered Tycho observation grid."
         },
         {
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 5,
-          "cue": "[tone: key measurement highlight — Kepler vs Tycho · R1–R5 Fabric Axes · 0/96 G3 Escape · 60–80% G0/G1 Falsifier]",
+          "cue": "[tone: key measurement highlight — FormJEPA 16 KiB L1D Schedule: 12.226 J Thor INA238 (5.705× vs LLM · 1.152× vs Hand-Tuned)]",
           "visual_sync": "Visual scene two: Card two turns cyan as five silicon fabric nodes illuminate for parallel scheduling, read-only memory safety, cache dataflow, forty-nanosecond clocks, and new topologies."
         },
         {
@@ -415,8 +415,8 @@
       "id": "liquid-silicon",
       "kind": "tv",
       "title": "From Virtual Silicon to Liquid Silicon: Confluent Morphisms, Live Mill-Core Solidification, and Future-Present Causal Speculation",
-      "short_title": "Liquid Silicon: 7 Substrates, CMOS & KV Teleport",
-      "easy_title": "One Exact Kernel Across Four Rival GPUs and Fast Lookup Cores",
+      "short_title": "Liquid Silicon Phase 7: SKY130A GDSII, 2^32 SMT & Titans",
+      "easy_title": "From One Exact GPU Kernel to a Verified SkyWater 130nm Chip Mask",
       "category": "Hardware, Silicon & OS",
       "wcag_level": "WCAG 2.2 AA",
       "iso_standard": "ISO 24495-1:2023",
@@ -510,11 +510,11 @@
         "Pre-staging four likely next branches commits matching arrivals in 3.45 to 4.61 microseconds while bare-metal hypervisor domains revoke unused memory to all zeros."
       ],
       "one_idea_sentences": [
-        "Graphics chips from Apple, AMD, NVIDIA, and Qualcomm usually give slightly different decimal answers.",
-        "Liquid Silicon keeps integer math inside fast on-chip memory so all four chips match bit for bit.",
-        "When tasks repeat, the system freezes them into compact lookup cores that cut Jetson Thor board energy 42 times.",
-        "Preparing four likely next steps lets matching answers finish in under five microseconds.",
-        "Bare-metal seL4 safety domains wipe unused memory back to zero right away."
+        "Graphics chips from Apple, AMD, NVIDIA, and Qualcomm run one integer kernel and match bit for bit.",
+        "Our 3,051-byte hardware core passed all 80 LibreLane checks into a 4.95-megabyte SkyWater 130-nanometer wafer mask with zero design errors.",
+        "Two open FPGA boards run the same multiplier-free core at 177.71 megahertz on Artix-7 and 133.51 megahertz on iCE40.",
+        "Math solvers Bitwuzla and Z3 checked all four billion 32-bit inputs and found zero mismatches.",
+        "Online Titans adaptation reaches 100 percent draft acceptance and cuts Jetson Thor shunt energy 2.62 times."
       ],
       "visual_overview": "High-contrast studio canvas pairing three plain-language cards with an isometric four-vendor GPU ring (Apple, AMD, NVIDIA, Qualcomm) feeding a glowing nine-layer Pythagorean butterfly lattice and a solidified emerald Mill-Core block.",
       "ranked_sound_cues": [
@@ -522,14 +522,14 @@
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 0,
-          "cue": "[chime: opening three-point plain-language card — Liquid Silicon: 7 Substrates, CMOS & KV Teleport]",
+          "cue": "[chime: opening three-point plain-language card — Liquid Silicon Phase 7: SKY130A GDSII, 2^32 SMT & Titans]",
           "visual_sync": "Visual scene one: Card one glows amber beside four GPU nodes from Apple, AMD, NVIDIA, and Qualcomm converging through a nine-layer butterfly lattice onto digest 75c803d6."
         },
         {
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 5,
-          "cue": "[tone: key measurement highlight — 46.29× 4-Vendor GPU · 81,431 CMOS Cells · 31.74× KV Decode Cut · 42.1× Thor Shunt]",
+          "cue": "[tone: key measurement highlight — 4.95 MB SKY130A GDSII (0 DRC/LVS) · Artix-7 177.71 MHz · 2^32 SMT · Titans 2.62× Thor J Cut]",
           "visual_sync": "Visual scene two: Card two turns cyan as a flowing tensor stream solidifies into a compact lookup Mill Core labeled 53.0 times M3 Ultra speed and 42.1 times lower Thor shunt energy."
         },
         {
@@ -813,8 +813,8 @@
       "id": "sel4-heterogeneous-hil-consensus",
       "kind": "tv",
       "title": "Zero-Write Hardware-in-the-Loop Consensus Under seL4: Six-Engine QCM6490 Lockstep, Encrypted Dual-Ethos-U55 XIP, and Layer-2 Precision Time",
-      "short_title": "39-PD seL4 Edge HIL, QnnContext & 40 ns PTP",
-      "easy_title": "Six Chip Engines Checked Safely by Read-Only Safety Domains",
+      "short_title": "Horizon H64: 41-PD seL4, Adreno Wave-128 & 0 ns PPS0",
+      "easy_title": "Forty-One Safety Domains and Zero-Nanosecond Hardware Clock Triggers",
       "category": "Hardware, Silicon & OS",
       "wcag_level": "WCAG 2.2 AA",
       "iso_standard": "ISO 24495-1:2023",
@@ -889,11 +889,11 @@
         "On Alif Ensemble E7 silicon, three-epoch AES-128 flash key rotation feeds two Ethos-U55 neural cores simultaneously in 432 cycles with hardware IEEE 1588 nanosecond timestamps and 144 Lean 4.36 theorems."
       ],
       "one_idea_sentences": [
-        "Modern edge boards contain six different kinds of processors on a single chip.",
-        "Normally those processors give slightly different answers and share unsafe memory.",
-        "Under the seL4 microkernel, 22 read-only safety domains check every answer without touching shared memory.",
-        "All six Qualcomm engines and two Alif neural cores agree bit for bit across 12 cold reboots.",
-        "One hundred forty-four computer-checked Lean theorems verify the math and the 128-microjoule budget."
+        "Horizon H64 isolates 41 protection domains inside a 3.75-mebibyte seL4 microkernel image.",
+        "Twenty-six read-only safety gates verify 720 out of 720 cold-reboot consensus rounds without write access.",
+        "Qualcomm QCM6490 runs cached neural graphs 2.07 times faster alongside an Adreno Wave-128 GPU scan.",
+        "Alif Ensemble E7 rotates five flash encryption keys, runs nine neural stages, and fires a zero-nanosecond hardware clock trigger.",
+        "One hundred fifty-five computer-checked Lean 4.36.0 theorems verify 13-way Slot P agreement."
       ],
       "visual_overview": "High-contrast studio topology showing a 37-domain seL4 grid with 22 emerald read-only gates, a six-engine Qualcomm QCM6490 cluster, and an Alif DK-E7 board firing dual Ethos-U55 cores over nine IEEE 1588 Layer-2 links.",
       "ranked_sound_cues": [
@@ -901,14 +901,14 @@
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 0,
-          "cue": "[chime: opening three-point plain-language card — 39-PD seL4 Edge HIL, QnnContext & 40 ns PTP]",
+          "cue": "[chime: opening three-point plain-language card — Horizon H64: 41-PD seL4, Adreno Wave-128 & 0 ns PPS0]",
           "visual_sync": "Visual scene one: Card one glows amber beside a 37-cell seL4 capability matrix where 22 passive gates shine emerald with read-only badges and a 128-microjoule conservation meter."
         },
         {
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 5,
-          "cue": "[tone: key measurement highlight — 39-PD 3.70 MiB seL4 · QnnContext 2.69× · 40 ns Bidirectional PTP · 148 Theorems]",
+          "cue": "[tone: key measurement highlight — 41-PD 3.75 MiB seL4 (720/720 Rounds) · QnnContext 2.07× · 0 ns DWMAC4 PPS0 · 111/155 Proofs]",
           "visual_sync": "Visual scene two: Card two turns cyan as six Qualcomm QCM6490 compute blocks—ARM cores, Hexagon HVX, QNN containers, and Adreno GPU—merge into zero-bit consensus."
         },
         {
@@ -4978,6 +4978,128 @@
     }
   ],
   "radio_episodes": [
+    {
+      "id": "ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa",
+      "number": 25,
+      "kind": "radio",
+      "title": "Ep 25 · From Software Forms to Wafer Photomasks: SkyWater 130nm GDSII Sign-Off, 41-PD Horizon H64 Hardware Triggering, Universal Coding Basis v1.0.0, and FormJEPA Fabric Schedules",
+      "easy_title": "Ep 25: From Software Forms to Wafer Photomasks: SkyWater 130nm GDSII Sign-Off, 41-PD Horizon H64 Hardware Triggering, Universal Coding Basis v1.0.0, and FormJEPA Fabric Schedules",
+      "panel": [
+        "Elena",
+        "Marcus",
+        "Rohan",
+        "Claire"
+      ],
+      "wcag_level": "WCAG 2.2 AA",
+      "iso_standard": "ISO 24495-1:2023",
+      "symbol_license": "CC-BY-SA-4.0",
+      "arasaac_embedded": false,
+      "concept_ids": [
+        "concept:energy-to-correct-completion",
+        "concept:commit-gate",
+        "concept:source-sheet"
+      ],
+      "mulberry_symbols": [
+        {
+          "concept_id": "concept:energy-to-correct-completion",
+          "symbol_id": "mulberry:electricity",
+          "unicode": "⚡",
+          "core_word": "less",
+          "label": "energy to correct completion (J*)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:commit-gate",
+          "symbol_id": "mulberry:security_gate",
+          "unicode": "🛡️",
+          "core_word": "stop",
+          "label": "commit gate",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "mulberry:checklist_sheet",
+          "unicode": "📑",
+          "core_word": "check",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        }
+      ],
+      "tawasol_symbols": [
+        {
+          "concept_id": "concept:energy-to-correct-completion",
+          "symbol_id": "tawasol:electric_energy",
+          "unicode": "⚡",
+          "core_word": "power",
+          "label": "energy to correct completion (J*)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:commit-gate",
+          "symbol_id": "tawasol:safety_shield",
+          "unicode": "🛡️",
+          "core_word": "check",
+          "label": "commit gate",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "tawasol:verified_list",
+          "unicode": "📑",
+          "core_word": "source",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        }
+      ],
+      "one_idea_sentences": [
+        "Episode 25 is a four-voice research conversation with Elena, Marcus, Rohan, Claire.",
+        "Topic in plain words: Elena, Marcus, Claire, and Rohan audit Phase-7 Liquid Silicon's 4.95 MB SkyWater 130nm GDSII photomask (0 DRC/LVS/Antenna, Dual 0-DSP FPGAs, 2^32 SMT & Titans 100%-accept decode), 41-PD Horizon H64 (@ 5eda7bf, 0 ns PPS0 trigger), UCB v1.0.0 (@ ca77ed8, WebGPU WGSL + 400/400 spec parity), and live FormJEPA 12.226 J measured_j L1D-fused fabric schedules.",
+        "Welcome back to OpenIE Research Radio!",
+        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
+        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
+      ],
+      "ranked_sound_cues": [
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 0,
+          "cue": "[broadcast tone: Episode 25 roundtable start — Elena, Marcus, Rohan, Claire]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 5.33,
+          "cue": "[citation cue @ 0:05 — EPISODE 25 · WAVE 11: Software Forms to SKY130A Photomasks, H64, UCB v1.0.0 & FormJEPA]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 68.153,
+          "cue": "[citation cue @ 1:08 — SKY130A GDSII · 0 DRC/LVS: 4.95 MB SkyWater 130nm Photomask (260×260 µm · 80/80 LibreLane)]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 118.272,
+          "cue": "[citation cue @ 1:58 — 2^32 SMT · DUAL 0-DSP FPGA: Exhaustive Bitwuzla + Z3 Proof & Artix-7 (177.71 MHz) / iCE40 (133.51 MHz)]"
+        },
+        {
+          "priority": 3,
+          "rank_label": "Ambient",
+          "at_sec": 0,
+          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
+        }
+      ],
+      "source_sheet_slug": "residual-fabric-utilization",
+      "source_sheet_url": "/sourcesheets/residual-fabric-utilization/",
+      "braille_transcript_url": "/transcripts/ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa/"
+    },
     {
       "id": "ep24-n64-lux-liquid-phase6",
       "number": 24,

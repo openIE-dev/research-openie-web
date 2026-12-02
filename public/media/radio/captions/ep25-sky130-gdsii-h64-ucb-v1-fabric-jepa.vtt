@@ -1,0 +1,75 @@
+WEBVTT
+Kind: captions
+Language: en
+
+1
+00:00:01.830 --> 00:00:39.270
+<v Elena>Welcome back to OpenIE Research Radio! For Episode twenty-five, I am Elena, joined in the studio by Marcus—our empirical skeptic—Claire on formal verification and capability microkernels, and Rohan on silicon physical design and compiler schedules. Today we trace a continuous chain from canonical software forms all the way down to physical wafer photomasks and hardware-triggered silicon: Phase-seven Liquid Silicon's SkyWater 130-nanometer GDSII tape-out sign-off, Horizon H64's forty-one-domain seL4 image with zero-nanosecond hardware target-time triggering, Universal Coding Basis version one-point-zero's Cleanroom hourglass closure, and live FormJEPA fabric schedules measured directly on Jetson AGX Thor current shunts!
+
+2
+00:00:39.465 --> 00:01:03.678
+<v Marcus>Put the hardest physical test on the table right away, Elena! In Episode twenty-four, Liquid Silicon Phase six stopped at gate-level Yosys synthesis across five hundred twelve simulation vectors. Any ASIC engineer knows a gate netlist is still far from a manufacturable chip: routing congests, clock trees skew across voltage and temperature corners, antenna ratios threaten gate oxides, and five hundred twelve vectors can miss bugs in a four-billion-state space. Rohan, what happened in Phase seven?
+
+3
+00:01:03.953 --> 00:01:54.197
+<v Rohan>Phase seven closes that exact gap end to end, Marcus! We took liquid_mill_asic_pe—a three-thousand-fifty-one-byte synthesizable Verilog core with initiation interval equal to one and zero hardware multipliers—and ran all eighty steps of LibreLane three-point-zero-seventeen on the open SkyWater 130-nanometer SKY130A process. Placement, clock-tree synthesis, parasitic extraction, and stream-out produced a four-point-nine-five-megabyte GDSII wafer photomask measuring two hundred sixty by two hundred sixty micrometers! It closes hundred-megahertz timing across all nine PVT corners at two hundred twenty-six point seven five picojoules per vector in post-layout corner modeling—strictly labeled est_j—with Magic DRC equal to zero, KLayout DRC equal to zero, Route DRC equal to zero, LVS equal to zero, and Antenna equal to zero!
+
+4
+00:01:54.472 --> 00:02:24.165
+<v Claire>And we replaced five hundred twelve sampled vectors with mathematical exhaustion, Marcus! Building a miter between liquid_mill_asic_pe and our canonical integer spec, both Bitwuzla and Z3 SMT solvers independently proved UNSAT across all two-to-the-thirty-second—over four point two nine billion—32-bit inputs, backed by thirteen Lean four-point-thirty-six theorems! Simultaneously, the exact same zero-DSP RTL synthesizes into dual FPGA bitstreams: closing one hundred seventy-seven point seven one megahertz on Xilinx Artix-7 and one hundred thirty-three point five one megahertz on Lattice iCE40!
+
+5
+00:02:24.360 --> 00:02:43.259
+<v Marcus>Okay, zero DRC, zero LVS, dual zero-DSP FPGAs, and four point two nine billion SMT-verified inputs—that handles the static datapath! What about dynamic autoregressive decoding when input distributions shift at runtime? Usually speculative draft models degrade and start rejecting tokens—burning extra verification joules!
+
+6
+00:02:43.534 --> 00:03:24.765
+<v Rohan>That is where Phase seven's Titans adaptive speculative decode comes in! Instead of freezing a static drafter that drifts out of alignment on domain-specific code or telemetry streams, our integer Titans test-time plasticity updates the low-rank draft state online after each verified block so the drafter locks onto one hundred percent token acceptance! Metered directly on NVIDIA Jetson AGX Thor's physical Texas Instruments INA238 DC input shunt—strictly measured_j, never mixed with SKY130A corner est_j—Titans hundred-percent-accept speculative decode runs two point seven six times faster in wall-clock latency and cuts physical board energy two point six two times compared to standard autoregressive decoding!
+
+7
+00:03:25.040 --> 00:03:45.293
+<v Elena>Now let us cross from custom silicon and speculative decode to distributed cyber-physical consensus in Study thirty-six: Horizon H64 at commit 5eda7bf! Claire, in Episode twenty-four, Horizon H63 had thirty-nine seL4 protection domains and a forty-nanosecond bidirectional PTP clock servo. How did H64 reach zero-nanosecond hardware target-time triggering?
+
+8
+00:03:45.568 --> 00:05:00.713
+<v Claire>By taking software polling completely out of the actuation critical path, Elena! First, on the hypervisor spine at commit 5eda7bf, Horizon H64 expands to forty-one capability-isolated protection domains and three Stage-2 virtual machines inside a compact three-point-seven-five-mebibyte seL4 Microkit image. Twenty-six of those forty-one protection domains are passive mixed-criticality verification gates with rwMapCount equal to zero—zero read-write shared memory mappings—passing seven hundred twenty out of seven hundred twenty cold-reboot consensus rounds! Second, on Qualcomm QCM6490 silicon, multi-graph QnnContext binary execution runs two point zero seven times faster while Adreno 643 executes a native Wave-128 subgroup cooperative scan sealing stage marker 0x88CD. And third, on physical Alif Ensemble E7 silicon, SE-RTSS rotates five distinct OSPI0 AES-128 keys—penta-epoch XIP—feeds a nine-stage dual-Ethos-U55 Vela neural graph with zero percent CPU fallback, and programs the Synopsys DWMAC4 IEEE 1588 PPS0 target-time comparator registers directly! When the hardware nanosecond counter hits target time, DWMAC4 fires PPS0 autonomously in silicon with zero-nanosecond software jitter—sealing marker 0x88CE and thirteen-way Slot P consensus across one hundred eleven Quad-Stack and one hundred fifty-five total Lean four-point-thirty-six theorems!
+
+9
+00:05:00.908 --> 00:05:30.868
+<v Marcus>Seven hundred twenty out of seven hundred twenty cold-reboot rounds and hardware target-time comparators with zero software jitter—that is serious embedded discipline! Now bring that exact same scrutiny up to Study thirty-nine: Universal Coding Basis! In v0.9.0, you had the sixty-four-element N64 basis and four CPU plus WebAssembly targets, yet four lower-waist Cleanroom GAP classes were still open around mechanical proof extraction, exact GPU reals, foreign-function slice capabilities, and fault-atomic partitioning. Did UCB version one-point-zero actually close all four?
+
+10
+00:05:31.143 --> 00:06:31.846
+<v Claire>Every single one of the four, Marcus—at commit ca77ed8 in ucb-hourglass version one-point-zero-point-zero! Think of the architecture as a Cleanroom hourglass: forty-eight surface languages and design specs enter the top cone, pass through the narrow sixty-four-atom N64 waist, and lower cleanly through the bottom cone onto heterogeneous hardware. UCB v1.0.0 closes all four lower-waist GAP classes simultaneously! First, EXTRACT verifies six out of six zero-axiom Lean four-point-thirty-six kernels with zero sorry and zero trusted-compiler escape hatches. Second, GPUREAL integrates Ulf Kulisch's four-thousand-three-hundred-fifty-two-bit exact superaccumulator alongside a brand-new fifth native WebGPU WGSL compute target—joining ARM64, x86-64, RISC-V RV64IM, and Wasm32! Third, FFI seals eleven-ISA bit-invariance behind capability-bounded FfiSliceCap descriptors across both 32-bit and 64-bit little-endian and big-endian targets. And fourth, PARTITION verifies a forty-eight-cut Cinder partitioner with zero torn commits under fault injection—passing four hundred out of four hundred cleanroom/spec v1 parity checks!
+
+11
+00:06:32.121 --> 00:06:42.787
+<v Elena>And UCB v1.0.0 plugs straight into the upgraded memory and knowledge spine across the ecosystem—Rohan, give listeners the quick snapshot on JouleDB v0.35.0 and Scholar v84!
+
+12
+00:06:43.061 --> 00:07:13.468
+<v Rohan>JouleDB version zero-point-thirty-five-point-zero now unifies twenty-seven content-addressed storage formats, completes the TPC-H scale-factor-ten analytical benchmark in one point eight two seconds, and exposes one hundred twelve Model Context Protocol tools for bitemporal claim and receipt auditing—while The Commons on Scholar v84 serves sixty-nine MCP tools and thirteen polyglot v0.58.0 client SDKs so every agent workflow checks prior art and signed provenance automatically before spending synthesis joules!
+
+13
+00:07:13.663 --> 00:07:55.680
+<v Marcus>Now we arrive at the centerpiece experiment of Study forty—Residual Fabric Utilization! In Episode twenty-four, we laid out the thesis: once surface programming constructs lower deterministically to machine code via N64 and UCB v1.0.0, G3 FormJEPA should stop wasting energy guessing syntax and instead search open non-linguistic hardware spaces—R1 parallel tiling, R2 race-free concurrency, and R3 cache-hierarchy fusion! But a skeptic asks two sharp questions. First, what stops a neural latent predictor like FormJEPA from picking an aggressive parallel schedule that looks super fast in latent space yet silently introduces a data race? Second, can it actually beat not just bloated LLM mutex-and-channel code, but a seasoned systems engineer's hand-tuned sharded parallel Rust code on physical current shunts?
+
+14
+00:07:55.955 --> 00:08:53.809
+<v Rohan>We ran that exact three-way crucible live on hardware, Marcus, and published the raw receipts in /data/formjepa_fabric_schedule_thor_ina238.json! We composed four canonical N64 basis atoms—V3_BoundedScalar, S6_BoundedRingWindow, C2_BoundedFold, and T0_CommutingPar—processing forty iterations of four million, one hundred ninety-four thousand, three hundred four streamed elements across eight worker threads. FormJEPA scored eight candidate fabric schedules, and we deliberately planted four higher-scoring invalid schedules containing shared read-write aliasing or non-commuting window hazards! Every candidate had to pass our deterministic gate Admit_fabric of sigma, which enforces rw_shared_maps equal to zero and verifies bit-exact agreement under reversed thread completion order. Admit_fabric rejected all four out of four invalid schedules—zero false admissions!—and crystallized the top valid schedule: a two-thousand-forty-eight-element, sixteen-kibibyte L1-data-cache-fused CommutingPar pipeline!
+
+15
+00:08:54.084 --> 00:09:47.465
+<v Claire>And look at what Texas Instruments INA238 hardware rail shunts on NVIDIA Jetson AGX Thor measured across those forty iterations of four point one nine million elements! First, the idiomatic LLM concurrency baseline—spawning worker channels and mutex-guarded accumulators—took one point three five five seconds and burned sixty-nine point seven five two joules of physical board energy! Second, a careful human systems engineer's hand-tuned two-pass sharded parallel baseline—materializing the ring-window pass across threads before folding—ran in two hundred sixty-three point eight eight milliseconds and drew fourteen point zero eight six joules. Third, FormJEPA's admitted sixteen-kibibyte L1D-fused CommutingPar schedule kept every two-thousand-forty-eight-element tile hot inside L1 data cache, finishing in two hundred thirty-two point three nine milliseconds and drawing just twelve point two two six joules measured_j! That beats the LLM baseline five point eight three two times in speed and five point seven zero five times in physical shunt joules—and beats the hand-tuned sharded baseline by one point one three six times speed and one point one five two times lower measured_j!
+
+16
+00:09:47.660 --> 00:10:06.074
+<v Marcus>Twelve point two two six joules versus fourteen point zero eight six joules hand-tuned and sixty-nine point seven five two joules LLM—because fusing the ring window and commuting fold inside sixteen kibibytes avoids writing intermediate slices out to DRAM and re-fetching them! Did that exact same schedule hold bit-exact parity on a completely different microarchitecture without mixing energy classes?
+
+17
+00:10:06.349 --> 00:10:52.376
+<v Rohan>To the exact bit, Marcus! Running the identical Rust binary on Apple M3 Ultra produced the exact same canonical output digest—4c2f11a09024876e—beating the LLM mutex baseline three point one three zero times and beating the hand-tuned two-pass sharded baseline one point one one two times at one thousand one hundred fifty-nine point five microseconds per iteration! And following strict OpenIE telemetry hygiene, Apple M3 Ultra cross-host verification is recorded as unmetered, never summed or cross-ratioed with Jetson Thor's INA238 measured_j, SkyWater 130-nanometer corner est_j, or workstation RAPL reported_j—and every artifact states upfront that it is Signed Provenance, Self-Checked, inviting independent labs to replay and falsify every single receipt!
+
+18
+00:10:52.651 --> 00:11:33.495
+<v Elena>From canonical N64 forms and UCB version one-point-zero's five-target hourglass, to FormJEPA's twelve-point-two-joule L1-fused fabric schedules, forty-one-domain Horizon H64 zero-nanosecond hardware triggers, and a four-point-nine-five-megabyte SkyWater 130-nanometer GDSII wafer photomask—that brings OpenIE Research to forty studies, two hundred plain-language films, forty Ed25519-signed G0-to-G12 source sheets, sixty-five zero-table Braille HTML transcripts, and twenty-five WAI1 Research Radio broadcasts! Inspect every proof, receipt, and GDSII metric at research.openie.dev, download Episode twenty-five's WAI1 binary container right from the Studio Deck, and thank you for listening!

@@ -1,7 +1,7 @@
 # OpenIE Planetary Blueprint v1.0 — Signed [G0-G12] Source Sheet (CC0-1.0)
 schema: "openie.planetary.sourcesheet.v1"
 schema_version: "1.0.0"
-generated_at: "2026-12-01T16:45:00Z"
+generated_at: "2026-12-02T02:00:00Z"
 study_slug: "isa-agnostic-computing"
 title: "ISA-Agnostic Computing Beyond the x86 and Arm Duopoly: Eleven-Architecture Bit-Invariance Across Endianness, Word Width, and Open Vector Fabrics"
 short_title: "Eleven-ISA Bit-Invariance Beyond Duopoly"
@@ -18,8 +18,8 @@ licence: "CC-BY-4.0"
 metadata_licence: "CC0-1.0"
 manifest_signature:
   algorithm: "Ed25519+BLAKE3-256"
-  blake3_hex: "35bcb2918899dcd1813912378e5df857496ecfbd21367250d2558bb4da353199"
-  ed25519_signature: "48440d646b7d93cbbc19530ba1dd236428a5062fe26f381f90db8f85a811071c1d65af371ef48314d8f87a01f95fea14b7d0651eb1cf4a01609289681c958a00"
+  blake3_hex: "6f68300111702183a6690ee412248f3a8fd1b6b965852c1cc0778682999bc16b"
+  ed25519_signature: "c4d2e370e325e373b1b2a181b9bee43d4db60c9d8d4e876ab3dba5a5044019c51f05128b8a2fa97967528d441016bac2120b33ed329fa6d1fd2f7bb14328c707"
   public_key_ed25519_hex: "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
 energy_accounting:
   orthogonality_invariant: "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered"

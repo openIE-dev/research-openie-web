@@ -894,6 +894,7 @@ const EP_TO_STUDY_SLUG = {
   'ep22-numeric-reconciliation-and-eleven-isa-invariance': 'numeric-regime-reconciliation',
   'ep23-sel4-hil-consensus-and-six-kernel-extraction': 'sel4-heterogeneous-hil-consensus',
   'ep24-n64-lux-liquid-phase6': 'universal-coding-basis',
+  'ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa': 'residual-fabric-utilization',
 };
 
 const radioAssets = {};
@@ -1068,7 +1069,7 @@ const cuesStudiesCount = Object.values(studyAssets).filter((s) => s.cues_vtt_exi
 const mobileMp4StudiesCount = Object.values(studyAssets).filter((s) => s.mobile_mp4_exists).length;
 const totalSpeakersMillions = spokenLangs.reduce((s, l) => s + (l.speakers_millions || 0), 0);
 
-const generatedAt = '2026-12-01T16:45:00Z';
+const generatedAt = '2026-12-02T02:00:00Z';
 
 const coverageJson = {
   generated_at: generatedAt,
@@ -1508,6 +1509,54 @@ for (const st of tvStudies) {
       figure_or_table: 'Interactive Widget ca-sim-04 (/living/compiled-agency/#ca-sim-04)',
       evidence_class: 'measured_j',
       verification_artifact_url: `${SITE}/living/compiled-agency/data/shot6_multi_substrate.json`,
+    });
+  }
+
+  if (slug === 'liquid-silicon') {
+    claims.push({
+      claim_id: 'LIQUID_SILICON_PHASE7_SKY130A_GDSII',
+      statement:
+        'Phase-7 liquid_mill_asic_pe (3,051 B Verilog, II=1) passes all 80 steps of LibreLane 3.0.17 into a 4.95 MB SkyWater 130nm GDSII wafer photomask (260 x 260 um, 100 MHz 9-corner PVT, 226.75 pJ/vec est_j, Magic/KLayout/Route DRC = 0, LVS = 0, Antenna = 0), dual 0-DSP FPGA bitstreams (Artix-7 177.71 MHz & iCE40 133.51 MHz), exhaustive 2^32-input Bitwuzla+Z3 SMT UNSAT proof, and Titans 100%-accept adaptive speculative decode (2.76x faster & 2.62x lower TI INA238 measured_j on Jetson AGX Thor), backed by 13 Lean 4.36.0 theorems.',
+      paper_section: 'Phase 7: SkyWater 130nm GDSII Sign-Off, Dual 0-DSP FPGAs, 2^32 SMT & Titans Plasticity',
+      figure_or_table: 'Liquid Silicon Virtual Foundry Bridge (/liquid-silicon/)',
+      evidence_class: 'measured_j',
+      verification_artifact_url: `${SITE}/liquid-silicon/`,
+    });
+  }
+
+  if (slug === 'sel4-heterogeneous-hil-consensus') {
+    claims.push({
+      claim_id: 'SEL4_HIL_HORIZON_H64_5EDA7BF',
+      statement:
+        'Horizon H64 (@ 5eda7bf) scales seL4 Microkit 2.1.0 to 41 protection domains in 3.75 MiB (26 zero-RW gates, 720/720 cold-reboot consensus rounds), accelerates QCM6490 multi-graph QnnContext .bin 2.07x with Adreno 643 Wave-128 cooperative scan (0x88CD), fires Alif Ensemble E7 penta-epoch AES-128 XIP + 9-stage Vela + 0 ns Synopsys DWMAC4 PPS0 hardware target-time trigger (0x88CE), and closes 13-way Slot P across 111/155 Lean 4.36.0 theorems.',
+      paper_section: 'Horizon H64 (@ 5eda7bf): 41-PD seL4, Wave-128 Scan & 0 ns Hardware Target-Time Triggering',
+      figure_or_table: 'Hardware Constellation & HIL Bridge (/hardware-constellation/)',
+      evidence_class: 'reported_j',
+      verification_artifact_url: `${SITE}/hardware-constellation/`,
+    });
+  }
+
+  if (slug === 'universal-coding-basis') {
+    claims.push({
+      claim_id: 'UNIVERSAL_CODING_BASIS_V1_CA77ED8',
+      statement:
+        'Universal Coding Basis v1.0.0 (@ ca77ed8, ucb-hourglass) closes all 4 Cleanroom lower-waist GAP classes (EXTRACT 6/6 zero-axiom Lean kernels, GPUREAL 4,352-bit Kulisch + 5th native WebGPU WGSL target, FFI 11-ISA + FfiSliceCap, PARTITION 48-cut Cinder 0-torn-commit) with 400/400 cleanroom/spec v1 parity, paired with JouleDB v0.35.0 (27-format CAS, 1.82s TPC-H SF=10, 112 MCP tools) and Scholar v84 (69 MCP tools, 13 v0.58.0 SDKs).',
+      paper_section: 'UCB v1.0.0 Hourglass Closure (@ ca77ed8): All 4 Cleanroom GAPs & WebGPU WGSL Target',
+      figure_or_table: 'Constellation Explorer (/constellation/)',
+      evidence_class: 'unmetered',
+      verification_artifact_url: `${SITE}/constellation/`,
+    });
+  }
+
+  if (slug === 'residual-fabric-utilization') {
+    claims.push({
+      claim_id: 'RESIDUAL_FABRIC_PRIORITY9_FORMJEPA_12J',
+      statement:
+        'Live FormJEPA fabric-schedule synthesis across 40 x 4,194,304 streamed elements on 8 threads rejects 4/4 higher-scoring invalid schedules via Admit_fabric (0 false admissions) and crystallizes a 16 KiB L1D-fused CommutingPar schedule drawing 12.226 J TI INA238 measured_j on Jetson AGX Thor—beating the LLM channel/mutex baseline (69.752 J) by 5.832x speed / 5.705x lower measured_j and beating the hand-tuned 2-pass sharded baseline (14.086 J) by 1.136x speed / 1.152x lower measured_j—with bit-exact digest 4c2f11a0... on Apple M3 Ultra (unmetered).',
+      paper_section: 'Live R1-R3 FormJEPA Fabric-Schedule Synthesis & Admit_fabric Gate Receipt',
+      figure_or_table: 'Thor TI INA238 Hardware Receipt (/data/formjepa_fabric_schedule_thor_ina238.json)',
+      evidence_class: 'measured_j',
+      verification_artifact_url: `${SITE}/data/formjepa_fabric_schedule_thor_ina238.json`,
     });
   }
 

@@ -1,7 +1,7 @@
 # OpenIE Planetary Blueprint v1.0 — Signed [G0-G12] Source Sheet (CC0-1.0)
 schema: "openie.planetary.sourcesheet.v1"
 schema_version: "1.0.0"
-generated_at: "2026-12-01T16:45:00Z"
+generated_at: "2026-12-02T02:00:00Z"
 study_slug: "rce-compile"
 title: "RCE Compile: A Law of Compilation, Tested as a Normal Form Against Real Compilers"
 short_title: "RCE Compile"
@@ -18,8 +18,8 @@ licence: "CC-BY-4.0"
 metadata_licence: "CC0-1.0"
 manifest_signature:
   algorithm: "Ed25519+BLAKE3-256"
-  blake3_hex: "2bce33c48bd714305786981ad724466ab3554775b5fef396a3472fbd49b37d7d"
-  ed25519_signature: "609f002a0d0aafe5176a307a50e182414df33d79004523097faded35f88200f10808f175e68499a580b92278eb02168bbd1575bb77420556cc887391e8d58b0a"
+  blake3_hex: "37a06c15fcffb9890a52cc726345277b6ccfab857781243cb31c97557ba7081c"
+  ed25519_signature: "98faefde6b6345791974dd54c9c2ed29a4384b822dba8f4b2ff00ada6a5d2851d237f06167a1ca29cdf47490bde7f00883d5fc1fe96debd71dbea0c92bade806"
   public_key_ed25519_hex: "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
 energy_accounting:
   orthogonality_invariant: "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered"

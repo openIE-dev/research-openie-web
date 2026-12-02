@@ -1,7 +1,7 @@
 # OpenIE Planetary Blueprint v1.0 — Signed [G0-G12] Source Sheet (CC0-1.0)
 schema: "openie.planetary.sourcesheet.v1"
 schema_version: "1.0.0"
-generated_at: "2026-12-01T16:45:00Z"
+generated_at: "2026-12-02T02:00:00Z"
 study_slug: "lut-adapt"
 title: "Downward LUT6 Compilation in a Mixture of Limits Cascade: Beneš-Routed Boolean Fabrics, Conformal Wake Gates, and Frontier Sparse-MoE NVMe Streaming"
 short_title: "Downward Lookup Compilation"
@@ -18,8 +18,8 @@ licence: "CC-BY-4.0"
 metadata_licence: "CC0-1.0"
 manifest_signature:
   algorithm: "Ed25519+BLAKE3-256"
-  blake3_hex: "6eccaf3ceea46127f32e0e9c5818f8fd906c07bc5c0f012fe17f300f4c32ab58"
-  ed25519_signature: "65484db53a98f5c64679cef5cfb8a6d42b6f1be9728687e4940c07540dbf5d3690e1d724ced0d20190c6eecaf43570904a006a16d2967930fba579c463385002"
+  blake3_hex: "bfda59ea04833ad435211cc0ba11797ed7a868e836901844cf64491cc7c463b4"
+  ed25519_signature: "2726c237bfb6af8dcd5c6e3c2830137bac2c3630a81e13ea069be1e31b525f8d0e97449ef645d68edb4542bd385fb5768f6c7e9fd40a3d3b143eada8939efb00"
   public_key_ed25519_hex: "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
 energy_accounting:
   orthogonality_invariant: "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered"
