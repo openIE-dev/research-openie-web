@@ -4,7 +4,7 @@
   "generated_at": "2026-12-02T02:00:00Z",
   "study_slug": "liquid-silicon",
   "title": "From Virtual Silicon to Liquid Silicon: Confluent Morphisms, Live Mill-Core Solidification, and Future-Present Causal Speculation",
-  "short_title": "Liquid Silicon Phase 7: SKY130A GDSII, 2^32 SMT & Titans",
+  "short_title": "Liquid Silicon Phase 9: 46,918-MOSFET SPICE & 5-Vendor Quorum",
   "category": "Hardware, Silicon & OS",
   "paper_url": "https://research.openie.dev/papers/liquid-silicon/",
   "paper_path": "/papers/liquid-silicon/",
@@ -123,8 +123,8 @@
   "energy_accounting": {
     "orthogonality_invariant": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered",
     "study_primary_evidence_class": "measured_j",
-    "study_energy_tier_label": "Board Shunt & 4-Vendor GPU",
-    "study_energy_disclosure": "Signed Provenance · Self-Checked (Phase 7 · 13 Lean 4.36.0 theorems). Separates Jetson Thor TI INA238 DC shunt (42.1× Mill-Core & 2.62× Titans 100%-accept speculative decode @ 2.76× speed, measured_j), SkyWater 130nm 4.95 MB GDSII photomask (260 × 260 µm, 80/80 LibreLane 3.0.17, 100 MHz 9-corner PVT, 226.75 pJ/vec est_j, 0 DRC/LVS/Antenna), Artix-7 177.71 MHz & iCE40 133.51 MHz 0-DSP FPGAs, and 2^32 Bitwuzla+Z3 SMT UNSAT (unmetered).",
+    "study_energy_tier_label": "Board Shunt, 5-Vendor GPU & Post-Layout SPICE",
+    "study_energy_disclosure": "Signed Provenance · Self-Checked (Phase 9 · 20 choice-free Lean 4.36.0 theorems & 6 Kani 0.68.0 harnesses). Separates Jetson Thor TI INA238 DC shunt (4,999.8× lower measured_j & 161.6M× faster across 10,000 Bonsai-1.7B -> WAIOS-SLS English queries; 42.1× Mill-Core & 2.62× Titans decode), SkyWater 130nm post-layout ngspice 47 (46,918 BSIM4v4.5 MOSFETs, 2,296/2,296 OpenRCX SPEF nets, 256/256 analog pad bit-exact 498eb273…, 43 pJ/vec est_j), QCM6490 FastRPC DMA-BUF + QNN HTP V68 50,201 tok/s (65.15 µJ/tok reported_j), and 5-vendor 2-fault BFT quorum (Apple, AMD, NVIDIA, Qualcomm, Intel Xeon AVX-512 + Vega 64) + 2^64 .wasm QF_BV + SynSense Xylo SYNS65302 SNN (unmetered/est_j).",
     "media_local_pipeline_j_per_min": 794.21,
     "media_local_pipeline_kv260_net_j_per_min": 213.67,
     "media_lowbw_15s_mp4_thor_ina3221_j_per_min": 109.41,
@@ -140,7 +140,7 @@
   "claims": [
     {
       "claim_id": "LIQUID_SILICON_C01",
-      "statement": "Four rival graphics chips from Apple, AMD, NVIDIA, and Qualcomm run one fused on-chip memory kernel and seal the exact same cryptographic digest at up to 46.29 times higher speed.",
+      "statement": "Extracting all 46,918 BSIM4v4.5 MOSFETs and 2,296 OpenRCX SPEF parasitic nets from the SkyWater 130nm GDSII mask proves 256 of 256 post-layout ngspice 47 analog pad samples match no_std Rust bit-for-bit at 43 picojoules per vector.",
       "paper_section": "Abstract",
       "figure_or_table": "Interactive Figure (/living/compiled-agency/)",
       "evidence_class": "measured_j",
@@ -148,7 +148,7 @@
     },
     {
       "claim_id": "LIQUID_SILICON_C02",
-      "statement": "Repeated workload patterns solidify live into compact lookup mill cores that run 53.0 times faster on Apple M3 Ultra and cut Jetson Thor circuit-board shunt energy 42.1 times.",
+      "statement": "Adding Intel Xeon AVX-512 plus AMD Vega 64 as a fifth silicon vendor enables two-fault Byzantine healing across Apple, AMD, NVIDIA, Qualcomm, and Intel, while QCM6490 FastRPC DMA-BUF reaches 50,201 tokens per second.",
       "paper_section": "Terms and evidence labels",
       "figure_or_table": "Primary Benchmark / Falsifier Table",
       "evidence_class": "measured_j",
@@ -156,7 +156,7 @@
     },
     {
       "claim_id": "LIQUID_SILICON_C03",
-      "statement": "Pre-staging four likely next branches commits matching arrivals in 3.45 to 4.61 microseconds while bare-metal hypervisor domains revoke unused memory to all zeros.",
+      "statement": "Compiling 10,000 English queries via 1-bit Bonsai-1.7B into durable WAIOS-SLS runs 161.6 million times faster at 4,999.8 times lower Jetson Thor INA238 shunt energy, backed by exhaustive 2^64 WebAssembly QF_BV, SynSense Xylo spiking parity, and 20 Lean plus 6 Kani proofs.",
       "paper_section": "1. Temporal Diagnosis — Why Chip Imitation Over Legacy Operating Pipes Fails",
       "figure_or_table": "Provenance & Energy Attribution Ledger",
       "evidence_class": "measured_j",
@@ -164,7 +164,7 @@
     },
     {
       "claim_id": "LIQUID_SILICON_METRIC",
-      "statement": "Headline outcome: 4.95 MB SKY130A GDSII (0 DRC/LVS) · Artix-7 177.71 MHz · 2^32 SMT · Titans 2.62× Thor J Cut (Signed Provenance · Self-Checked (Phase 7 · 13 Lean 4.36.0 theorems). Separates Jetson Thor TI INA238 DC shunt (42.1× Mill-Core & 2.62× Titans 100%-accept speculative decode @ 2.76× speed, measured_j), SkyWater 130nm 4.95 MB GDSII photomask (260 × 260 µm, 80/80 LibreLane 3.0.17, 100 MHz 9-corner PVT, 226.75 pJ/vec est_j, 0 DRC/LVS/Antenna), Artix-7 177.71 MHz & iCE40 133.51 MHz 0-DSP FPGAs, and 2^32 Bitwuzla+Z3 SMT UNSAT (unmetered).)",
+      "statement": "Headline outcome: 46,918-MOSFET SKY130A SPICE (498eb273…) · 5-Vendor 2-Fault Quorum · 161.6M× Bonsai->SLS · 2^64 QF_BV (Signed Provenance · Self-Checked (Phase 9 · 20 choice-free Lean 4.36.0 theorems & 6 Kani 0.68.0 harnesses). Separates Jetson Thor TI INA238 DC shunt (4,999.8× lower measured_j & 161.6M× faster across 10,000 Bonsai-1.7B -> WAIOS-SLS English queries; 42.1× Mill-Core & 2.62× Titans decode), SkyWater 130nm post-layout ngspice 47 (46,918 BSIM4v4.5 MOSFETs, 2,296/2,296 OpenRCX SPEF nets, 256/256 analog pad bit-exact 498eb273…, 43 pJ/vec est_j), QCM6490 FastRPC DMA-BUF + QNN HTP V68 50,201 tok/s (65.15 µJ/tok reported_j), and 5-vendor 2-fault BFT quorum (Apple, AMD, NVIDIA, Qualcomm, Intel Xeon AVX-512 + Vega 64) + 2^64 .wasm QF_BV + SynSense Xylo SYNS65302 SNN (unmetered/est_j).)",
       "paper_section": "1. Temporal Diagnosis — Why Chip Imitation Over Legacy Operating Pipes Fails",
       "figure_or_table": "3D Studio Cutaway (10_liquid_silicon_4vendor_butterfly) & Data Receipts",
       "evidence_class": "measured_j",
@@ -325,21 +325,11 @@
       "Online Titans adaptation reaches 100 percent draft acceptance and cuts Jetson Thor shunt energy 2.62 times."
     ],
     "concept_ids": [
-      "concept:deterministic-null",
       "concept:measured-j",
-      "concept:reported-j",
+      "concept:token",
       "concept:source-sheet"
     ],
     "mulberry_symbols": [
-      {
-        "concept_id": "concept:deterministic-null",
-        "symbol_id": "mulberry:clipboard_list",
-        "unicode": "📋",
-        "core_word": "table",
-        "label": "Deterministic Null (Shape D)",
-        "license": "CC-BY-SA-4.0",
-        "source_url": "https://mulberrysymbols.org/"
-      },
       {
         "concept_id": "concept:measured-j",
         "symbol_id": "mulberry:electric_plug",
@@ -350,11 +340,11 @@
         "source_url": "https://mulberrysymbols.org/"
       },
       {
-        "concept_id": "concept:reported-j",
-        "symbol_id": "mulberry:microchip",
-        "unicode": "🔲",
-        "core_word": "chip",
-        "label": "reported_j",
+        "concept_id": "concept:token",
+        "symbol_id": "mulberry:jigsaw_piece",
+        "unicode": "🧩",
+        "core_word": "word",
+        "label": "token",
         "license": "CC-BY-SA-4.0",
         "source_url": "https://mulberrysymbols.org/"
       },
@@ -370,15 +360,6 @@
     ],
     "tawasol_symbols": [
       {
-        "concept_id": "concept:deterministic-null",
-        "symbol_id": "tawasol:lookup_table",
-        "unicode": "📋",
-        "core_word": "compare",
-        "label": "Deterministic Null (Shape D)",
-        "license": "CC-BY-SA-4.0",
-        "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-      },
-      {
         "concept_id": "concept:measured-j",
         "symbol_id": "tawasol:power_plug",
         "unicode": "🔌",
@@ -388,11 +369,11 @@
         "source_url": "https://globalsymbols.com/symbolsets/tawasol"
       },
       {
-        "concept_id": "concept:reported-j",
-        "symbol_id": "tawasol:processor_chip",
-        "unicode": "🔲",
-        "core_word": "count",
-        "label": "reported_j",
+        "concept_id": "concept:token",
+        "symbol_id": "tawasol:word_piece",
+        "unicode": "🧩",
+        "core_word": "piece",
+        "label": "token",
         "license": "CC-BY-SA-4.0",
         "source_url": "https://globalsymbols.com/symbolsets/tawasol"
       },
@@ -673,8 +654,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "30200891c87335576b590a4e6687d4ee0b370dd1faeb5799779a983038658306",
-    "ed25519_signature": "1be8fca22ee5e46af7f5a3690ec3c10e6ee4c82d64997c1ed4fb49cf650698db890c87bbe9dd3c57872f17824f94b36425d8d32d6edefcf31b04d301a994bb06",
+    "blake3_hex": "35fd806da2d7a6eac0f52250fd1626babc99a54c124f08d49cdd53a4587bf447",
+    "ed25519_signature": "862dfe54a5012f5859641db2bcbc832310c39086cbbf9fca6d75c8e4db1d982e073efa076ad2abf57f311b4ec9bc26cf317aff8b1b913608cf7a48e2092b2501",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

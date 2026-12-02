@@ -1,4 +1,4 @@
-/* OpenIE Interactive Tutorials Hub — Lab 15: Phase-7 Liquid Silicon, SkyWater 130nm GDSII, Titans 100%-Accept & KV Teleportation */
+/* OpenIE Interactive Tutorials Hub — Lab 15: Phases 1–9 Liquid Silicon, SkyWater 130nm GDSII + 46,918-MOSFET SPICE, Titans 100%-Accept & KV Teleportation */
 (function () {
   const REG = window.OE_TUTORIALS;
   if (!REG) return;

@@ -1,6 +1,6 @@
 ---
 title: "从虚拟硅到液态硅：合流态射、实时磨核固化与“未来之现在”因果投机"
-deck: "追溯计算架构从固定芯片字节流操作基底与协调器路由虚拟加速器向跨厂商合流计算态射的演进跃迁：在九种逐位精确目标之上，融汇零拷贝单级存储、片上工作组蝶形巨内核、运行时磨核固化、在线整数低秩快权重可塑性、自适应投机多词元坍缩、解耦键值缓存瞬移、双厂商现场可编程门阵列比特流、穷尽 2^32 形式化等价性证明，以及物理 SkyWater 130 nm 晶圆 GDSII 签核。"
+deck: "追溯计算架构从固定芯片字节流操作基底与协调器路由虚拟加速器向横跨五家硅芯片厂商的合流计算态射的演进跃迁：融汇零拷贝单级存储、片上工作组蝶形巨内核、运行时磨核固化、经 CEGIS 修复以 337 ns/查询执行的 Bonsai-1.7B-Q1_0 真实英语编译、达 50,201 tok/s 的第 12 基底 Qualcomm Dragonwing QCM6490 FastRPC DMA-BUF + QNN HTP V68、自愈两路并发损坏的五厂商拜占庭法定多数、穷尽 2^64 状态 WebAssembly 形式化等价性证明，以及横跨 46,918 个 MOSFET 与 2,296 条 SPEF 寄生网络的 SkyWater 130 nm 版图后 ngspice 47 KLU 模拟瞬态签核（由 20 项 Lean 4.36.0 定理与 6 个 Kani 0.68.0 符号线束支撑）。"
 lang: "zh-Hans"
 source: "liquid-silicon"
 complete: true
@@ -8,7 +8,7 @@ complete: true
 
 <div id="from-virtual-silicon-to-liquid-silicon-confluent-morphisms-live-mill-core-solidification-and-future-present-causal-speculation" class="anchor-alias" aria-hidden="true"></div>
 
-*修订版 e1f71e37，2026年12月1日。交互式桥接页：[/liquid-silicon/](/liquid-silicon/)。数据与代码：[research.openie.dev/data/](/data/) · [硬件星座（Hardware Constellation）](/hardware-constellation/)。*
+*修订版 Wave-12，2026年12月2日。交互式桥接页：[/liquid-silicon/](/liquid-silicon/)。数据与代码：[research.openie.dev/data/](/data/) · [硬件星座（Hardware Constellation）](/hardware-constellation/)。*
 
 <div id="abstract" class="anchor-alias" aria-hidden="true"></div>
 
@@ -16,13 +16,13 @@ complete: true
 
 加速计算的软件基础设施在历史上一直摇摆于两种脆弱的范式之间：其一是*“过去之过去”（Past-Past）*范式（`1970-2015`），将硬件视为固定取指的芯片，并将持久状态视为序列化字节流；其二是*“过去之现在”（Past-Present）*范式（`2020-2026`），将传统操作系统套接字与网络管道包裹在由协调器调度的虚拟加速器之内。对早期第 1 阶段虚拟硅仿真（`vSilicon`）的系统审计揭示了为何在标准网络之上模仿硬件芯片会在稠密线性代数上遭遇失败：尽管稀疏态向量与事件驱动策略在所评估的负载中赢下了 `2 / 9` 项（`vQPU` 在结构化低纠缠线路上快 `79,365×`，`vSNN` 快 `1.1×`），但稠密矩阵策略却落后于单片专用集成电路（`ASIC`）达 `3.4×` 至 `40×`，原因在于跨越 `20 µs` 的传输控制协议（`TCP`）跳数与内核反序列化队列来路由细粒度脉动阵列依赖关系，直接触犯了通信规避（communication-avoiding）延迟下界。
 
-本文提出*“未来之现在”（Future-Present）*的**液态硅（Liquid Silicon，`waios-liquid`）**执行架构：在该架构下，计算不再模仿任何静态芯片拓扑，而是作为一种合流的、逐位精确的数学态射（`H_proc = 0`）自由流动，围绕实时工作负载动态重塑异构处理器、内存层次结构与代数表示。围绕六大物理杠杆（`2.92-5.07 ns` 的零拷贝单级存储绑定、在维度 `4,096` 下削减 `> 227×` 算术运算的亚比特查找与精确毕达哥拉斯 Givens 蝶形算子变形、带来 `33.1×-53.0×` 延迟提速与 `33.3×-50.1×` 能耗降幅并延伸至真实训练 `Qwen3-8B` 与 `Bonsai-1.7B` 权重及在线 `Titans` 整数低秩自适应（`LoRA`）可塑性的实时运行时**液态磨核（Liquid Mill Core）**固化、有效提交仅 `3.45-4.61 µs` 的能力受限 $K = 4$ 因果投机（外加将 `NVIDIA`（`Blackwell`）`Jetson Thor` 解码延迟压缩 **`2.76×`** 至 **`740.4 µs/tok`** 且物理分流器 `measured_j` 降低 **`2.62×`** 至 **`2.160 J`**、将 `Apple M3 Ultra` 上 `Qwen3-8B` 延迟压缩 **`2.55×`** 至 **`305.2 µs/tok`** 的自适应投机多词元坍缩）、实现 `4.00×` 宿主机密度的六维正交资源叠加，以及跨物理机理基底合成），我们在**九种逐位精确的物理、形式化与晶圆代工目标**（共 `22` 份经 `Ed25519` 签名的收据包）上对液态硅进行了全面实证评估：联合 `Apple M3 Ultra`（`Metal`）、Advanced Micro Devices（`AMD`）`Zen 5`（`Radeon 8060S` Vulkan）、`NVIDIA`（`Blackwell` Vulkan）`Jetson Thor` 与 `Qualcomm QCM6490`（`Adreno 643` Vulkan）的四厂商同步硬件法定多数；冷启动裸机 `seL4 Microkit 2.1.0`（配 `Arm Cortex-M55` 伴生固件）；可移植 `wasm32-wasip1` 及跨字节序（`s390x`、`powerpc64`、`riscv64gc`、`armv7`、`riscv32imac`）胶囊；无乘法器的 `Verilog-2005` 寄存器传输级（`RTL`）处理单元（综合为 `81,431` 个互补金属氧化物半导体（`CMOS`）标准单元及 `3,051 B` `liquid_mill_asic_pe`）；使用 `0` 个数字信号处理器（`DSP`）乘法器的双厂商物理现场可编程门阵列（`FPGA`）比特流（运行在 **`177.71 MHz`** 下的 `AMD/Xilinx Artix-7` `3,825,907 B` `.bit` 与运行在 **`133.51 MHz`** 下的 `Lattice iCE40HX8K` `135,100 B` `.bin`），并由横跨全部 $2^{32}$ 个向量（`4,294,967,296` 组输入）的穷尽可满足性模理论（`SMT`）有界模型检验（在 `Jetson Thor` 上通过 `Bitwuzla 0.11.0`、`Z3` 与 `Boolector` 执行 `BMC`，实测 `measured_j` 为 `5.582 J`）提供形式化背书；以及经 `80` 步 **`SkyWater 130 nm`**（`sky130_fd_sc_hd`，`9` 工艺角工艺-电压-温度（`PVT`））流程签核的物理晶圆图形数据系统 II（`GDSII`）光掩模（`4,945,244 B` `liquid_mill_asic_pe.gds`，裸片面积 **`67,600.00 µm²`**，在 `9` 工艺角 `PVT` 下以最坏负裕量（`WNS`）`+0.000 ns` 达成 **`100.00 MHz`** 时序收敛，功耗 **`22.675 mW`** = `226.75 pJ/向量` `est_j`，且实现 **`0` 项设计规则检查（`DRC`）、版图与原理图一致性检查（`LVS`）或天线效应违例**），同时配合解耦 `Qwen3-8B` 预填充至解码键值（`KV`）缓存瞬移（在 `QCM6490` 上实现低 `31.74×` 的边缘解码焦耳消耗）。全部 **`13` 项涵盖数学变换、在线可塑性、投机坍缩、跨字节序、`KV` 切分、`RTL`/`ASIC`、能量守恒与拜占庭法定多数的定理**均已在无选择公理的 `Lean 4.36.0` 中完成构造性机器检验（`0` 个 `sorry`，`0` 个 `Classical.choice`）。
+本文提出*“未来之现在”（Future-Present）*的**液态硅（Liquid Silicon，`waios-liquid`）**执行架构：在该架构下，计算不再模仿任何静态芯片拓扑，而是作为一种合流的、逐位精确的数学态射（`H_proc = 0`）自由流动，围绕实时工作负载动态重塑异构处理器、内存层次结构与代数表示。围绕六大物理杠杆（`2.92-5.07 ns` 的零拷贝单级存储绑定、在维度 `4,096` 下削减 `> 227×` 算术运算的亚比特查找与精确毕达哥拉斯 Givens 蝶形算子变形、带来 `33.1×-53.0×` 延迟提速与 `33.3×-50.1×` 能耗降幅并延伸至真实训练 `Qwen3-8B` 与 `Bonsai-1.7B` 权重、在第 8 阶段通过 `CEGIS` 第 2 趟修复捕获第 1 趟常量幻觉并以 **`337 ns/查询`**（`Apple M3 Ultra`，快 `86,997,466×`）及 **`1,259 ns/查询`**（`NVIDIA Jetson AGX Thor`，`815.0 mJ` 对比 `20.51 kJ` = 快 `161,647,890×` 且 **`TI INA238` 电源轨分流器 `measured_j` 低 `4,999.8×`**，`5ac0c10d…`）执行 `10,000` 条未见真实英语查询的证伪器把关 `1`-bit `Bonsai-1.7B-Q1_0 -> WAIOS-SLS` 编译器，以及在线 `Titans` 整数低秩自适应（`LoRA`）可塑性的实时运行时**液态磨核（Liquid Mill Core）**固化、有效提交仅 `2.998-4.61 µs` 的能力受限 $K = 4$ 因果投机（外加将 `NVIDIA`（`Blackwell`）`Jetson Thor` 解码延迟压缩 **`2.76×`** 至 **`740.4 µs/tok`** 且物理分流器 `measured_j` 降低 **`2.62×`** 至 **`2.160 J`**、将 `Apple M3 Ultra` 上 `Qwen3-8B` 延迟压缩 **`2.55×`** 至 **`305.2 µs/tok`** 的自适应投机多词元坍缩）、实现 `4.00×` 宿主机密度的六维正交资源叠加，以及跨物理机理基底合成），我们直至**第 8 与第 9 阶段**在**五家硅芯片厂商及十余种逐位精确的物理、神经形态、形式化与晶圆代工基底**上全面评估了液态硅：五厂商拜占庭法定多数（`Apple M3 Ultra` `Metal`、`AMD` `Zen 5` `Radeon 8060S` Vulkan + `Radeon Pro Vega 64` `Metal 3`、`NVIDIA` `Blackwell` `Jetson Thor`、`Qualcomm Dragonwing QCM6490` `Adreno 643` Vulkan + **第 12 执行基底** FastRPC `DMA-BUF` + `QNN v2.42.0 HTP V68` + `Hexagon v68` 达 **`19.92 µs/tok` = `50,201 tok/s`** 与 `65.15 µJ/tok` `reported_j` `48536faf…`，以及**第 5 家硅芯片厂商** `Intel Xeon W-2150B AVX-512` 达 `2.998 µs` 投机提交，其中 `resolve_bft_quorum_5` 可自愈 **`2` 路并发拜占庭硅损坏**）；裸机 `seL4 Microkit 2.1.0`（`Arm Cortex-M55`）；经**穷尽 $2^{64}$ 状态 `.wasm` `QF_BV` 形式化等价性**（在 `17.4 ms` 内反驳隐藏分支 `x = 734,921,107` 的 `UNSAT` Miter AIG）证明的 `wasm32-wasip1` 及跨字节序（`s390x`、`powerpc64`、`riscv64gc`、`armv7`、`riscv32imac`）胶囊；`SynSense Xylo SYNS65302` `CuBa-LIF` 脉冲神经网络（`SNN`，`b7ab533d…`）；`0` `DSP` 双厂商 `FPGA` 比特流（**`177.71 MHz`** `Artix-7` 与 **`133.51 MHz`** `iCE40HX8K`）及穷尽 $2^{32}$ `SMT` `BMC`；以及在 **`SkyWater 130 nm`** `GDSII`（`sky130_fd_sc_hd`，`DRC = 0`，`LVS = 0`）外加 `100%`（`2,296 / 2,296`）`OpenRCX SPEF` 寄生网络（`6,583 fF`，`139,085 Ω`）上完成的**全芯片 `46,918` 个 MOSFET 版图后 `ngspice 47` `BSIM4v4.5` `KLU` 连续时间模拟瞬态签核**，严格证明 **`256 / 256` 个版图后模拟输出焊盘采样值**与 `#![no_std]` Rust 逐比特一致（`498eb273…`，`NM_min = 539 mV`，`819 ps` `clk->out_valid`，`43 pJ/vec`，拓展了第 8 阶段的 `38` 个单元与 `48 / 48` 个模拟比特 `57e064b2…`）。全部 **`20` 项无选择公理 `Lean 4.36.0` 定理**（`0` 个 `sorry`，`0` 个 `Classical.choice`）与 **`6 / 6` 个 `Kani 0.68.0` 符号 Rust `MIR` 线束**均已完成机器检验。
 
 **通俗阐释**
 
 1. 试图通过缓慢的操作系统网络管道让一群普通计算机伪装成单颗硬连线矩阵芯片会惨败（慢 `3.4×-40×`），因为跨越操作系统边界拷贝和解包消息所花的时间比数学计算本身还要长。
-2. 液态硅不再模仿冻结的芯片版图，而是直接改变数学算子的形态并彻底消除操作系统的拷贝税：新任务首次在通用模型上运行后，会在数毫秒内自动编译并自检为微小的超高速内核（“液态磨核”），在 `86.6-106.2 µs` 内通过有界整数 `LoRA` 叠加层实现在线自适应而无需重新编译只读内存（将 `62-63` 轮冷态投机直接坍缩至**词元接受率达 `100.00%` 的 `13` 轮**），并在最终输入到达之前预先计算最可能的后续步骤。
-3. 在横跨**九种逐位精确的物理、形式化与晶圆代工目标**（四家竞争芯片厂商 `Apple`、`AMD`、`NVIDIA` 与 `Qualcomm`、裸机能力微内核 `seL4`、跨字节序 `WebAssembly`（`WASM`）胶囊、综合出的 `Verilog-2005` `CMOS` 逻辑门、经全部 $2^{32}$（`42.9 亿`）组输入穷尽证明的双厂商 `Artix-7`（`177.71 MHz`）与 `iCE40HX8K`（`133.51 MHz`）`FPGA` 比特流，以及 `4.95` 兆字节的物理 **`SkyWater 130 nm` 晶圆 `GDSII` 光掩模**（`260 × 260 µm` 裸片，`100 MHz` `9` 工艺角 `PVT`，`DRC = 0`，`LVS = 0`））的实测中，每一个目标都生成了逐比特完全一致的密码学输出（`0` 比特漂移），并在 `13` 项无选择公理 `Lean 4.36.0` 证明的支撑下封存了 `22` 份 `Ed25519` 硬件收据包。
+2. 液态硅不再模仿冻结的芯片版图，而是直接改变数学算子的形态并彻底消除操作系统的拷贝税：新任务会自动编译并自检为微小的超高速内核（“液态磨核”）；在第 8 阶段，由证伪器把关的 `1`-bit `Bonsai-1.7B-Q1_0 -> WAIOS-SLS` 编译器通过 `CEGIS` 第 2 趟修复拦截第 1 趟常量幻觉，并以 **`337 ns/查询`**（`Apple M3 Ultra`，快 `86,997,466×`）和 **`1,259 ns/查询`**（`NVIDIA Jetson AGX Thor`，**`TI INA238` 电源轨分流器 `measured_j` 降低 `4,999.8×`**）回答 `10,000` 条未见英语查询，同时 `Titans` `LoRA` 在 `86.6-106.2 µs` 内在线自适应，`Qualcomm Dragonwing QCM6490` 通过 FastRPC `DMA-BUF` + `QNN HTP V68` + `Hexagon v68` 达到 **`50,201 tok/s`**（`19.92 µs/tok`）。
+3. 在直至**第 8 与第 9 阶段**横跨**五家竞争硅芯片厂商**（`Apple`、`AMD`、`NVIDIA`、`Qualcomm` 与 `Intel Xeon W-2150B AVX-512`，配合 `resolve_bft_quorum_5` 自愈 `2` 路并发拜占庭损坏）、裸机 `seL4`、经全部 **$2^{64}$ 个状态**证明的 `.wasm` 胶囊（`UNSAT` Miter AIG）、`SynSense Xylo SYNS65302` 脉冲神经形态芯片、双厂商 `FPGA` 比特流，以及**包含 `46,918` 个 MOSFET 与 `2,296 / 2,296` 条 `OpenRCX SPEF` 寄生网络的 `SkyWater 130 nm` 全芯片版图后 `ngspice 47` `KLU` 模拟瞬态签核**（`256 / 256` 个输出焊盘模拟采样与 Rust 逐比特一致，`NM_min = 539 mV`，`819 ps`，`43 pJ/vec`）的实测中，所有基底均输出完全相同的 `BLAKE3` 摘要（`0` 比特漂移），并由 **`20` 项无选择公理 `Lean 4.36.0` 定理**与 **`6 / 6` 个 `Kani 0.68.0` 符号线束**背书。
 
 <div id="terms-and-evidence-labels" class="anchor-alias" aria-hidden="true"></div>
 
@@ -222,10 +222,11 @@ $$
 ## 4. 无选择公理 `Lean 4.36.0` 机械化证明与裸机 `seL4` / `Cortex-M55` 隔离遏制
 
 <div id="41-thirteen-constructive-theorems-liquidsiliconbutterflyandspeculativecinderlean" class="anchor-alias" aria-hidden="true"></div>
+<div id="41-twenty-constructive-theorems-and-six-kani-0680-symbolic-rust-mir-harnesses" class="anchor-alias" aria-hidden="true"></div>
 
-### 4.1 十三项构造性定理（`LiquidSiliconButterflyAndSpeculativeCinder.lean`）
+### 4.1 二十项构造性定理（`Lean 4.36.0`）与六个符号验证线束（`Kani 0.68.0`）
 
-横跨第 3、第 4、第 5、第 6 与第 7 阶段，`waios-liquid`（`#![no_std]`，`#![forbid(unsafe_code)]`）的每一项代数、热力学、容错、在线可塑性、解耦 `KV` 切分、门级 `Verilog-2005`、零 `DSP` `II = 1` `ASIC` 流水线、跨字节序线格式双射，以及自适应投机多词元坍缩不变式，均已在 `Lean 4.36.0`（`WaiosProofs/LiquidSiliconButterflyAndSpeculativeCinder.lean`）中通过 **`13` 项定理**完成构造性形式化验证，全程 **`0` 个 `sorry`、`0` 个 `Classical.choice`、`0` 个 `Quot.sound`**：
+横跨第 3 至第 9 阶段，`waios-liquid`（`#![no_std]`，`#![forbid(unsafe_code)]`）的每一项代数、热力学、容错、在线可塑性、解耦 `KV` 切分、门级 `Verilog-2005`、零 `DSP` `II = 1` `ASIC` 流水线、跨字节序线格式双射、自适应投机多词元坍缩、`BSIM4v4.5` / 版图后 `SPEF` 模拟噪声容限、`Bonsai-1.7B-Q1_0 -> WAIOS-SLS` 编译器 `CEGIS` 修复、五厂商拜占庭法定多数（`resolve_bft_quorum_5`）、$2^{64}$ 状态 `.wasm` 等价性及神经形态 `CuBa-LIF` 对等不变式，均已在 `Lean 4.36.0`（`WaiosProofs/LiquidSiliconButterflyAndSpeculativeCinder.lean`，`0` 个 `sorry`、`0` 个 `Classical.choice`、`0` 个 `Quot.sound`）中通过 **`20` 项无选择公理定理**并配合 **`6 / 6` 个 `Kani 0.68.0` 符号 Rust `MIR` 线束**完成构造性验证：
 
 | 定理标识符 | 经 `Lean 4.36.0` 验证的形式化命题 | 公理足迹 |
 |---|---|---|
@@ -242,6 +243,9 @@ $$
 | `speculative_draft_verify_lossless_and_latency_dominance` | 无损 $K = 4$ 投机起草-验证相对于串行解码的词元/`KV` 严格等价性，以及 `Titans` 自适应将接受率拉升至 `100%` 后的严格延迟优势 | `[]`（`0` 条公理） |
 | `canonical_le32_wire_bijection_endian_invariant` | 规范小端序 `le32` `WAIOS-SLS-ZC1` 线格式编码在 `{32-bit, 64-bit} × {LSB, MSB}` 宿主机（`s390x`、`powerpc64`、`riscv64gc`、`armv7`、`riscv32imac`、`wasm32`）之间构成字节序不变的精确双射 | `[propext]`（`0` 选择公理） |
 | `pipelined_ii1_ternary_asic_cycle_and_zero_dsp_dominance` | `3` 级流水线 `II = 1` 的 `liquid_mill_asic_pe` 在使用 `0` 个 `DSP` 乘法器模块（`0` 个 `DSP48E1`、`0` 个 `SB_MAC16`）下以 $B + 2$ 个周期完成 $B$ 组向量处理，并与软件参考通道完全一致 | `[propext]`（`0` 选择公理） |
+| `ngspice_bsim4_noise_margin_and_postlayout_spef_pad_exact` *（定理 14-15）* | `BSIM4v4.5` 模拟噪声容限保持 `0` 禁区违例（`27 °C`/`1.80 V` 下 `NM_min = 540 mV`，`100 °C`/`1.62 V` 下 `486 mV`，版图后 `SPEF` 下 `539 mV`），且 `46,918` 个 MOSFET 的 `256 / 256` 个输出焊盘采样与参考值完全一致（`498eb273…`） | `[]` / `[propext]`（`0` 选择公理） |
+| `bonsai_cegis_pass2_repair_and_qcm6490_htp_dmabuf_parity` *（定理 16-17）* | `Bonsai-1.7B-Q1_0 -> WAIOS-SLS` 编译器证伪器拒绝第 1 趟常量幻觉，认证未见查询上的 `CEGIS` 第 2 趟修复，并在 `QCM6490` FastRPC `DMA-BUF` + `QNN HTP V68` 上保持精确对等（`48536faf…`） | `[propext]`（`0` 选择公理） |
+| `resolve_bft_quorum_5_double_fault_and_wasm64_xylo_snn_exact` *（定理 18-20 + `6 / 6` `Kani 0.68.0` 线束）* | `resolve_bft_quorum_5` 在 `5` 家厂商（`Apple`、`AMD`、`NVIDIA`、`Qualcomm`、`Intel`）之间自愈任意 `2` 路并发拜占庭损坏，`QF_BV` Miter AIG 证明 $2^{64}$ 状态 `.wasm` 等价性（`UNSAT`），且 `SynSense Xylo SYNS65302` `CuBa-LIF` 保持逐位对等（`b7ab533d…`），由 `6 / 6` 个 `Kani 0.68.0` 符号 `MIR` 线束背书 | `[propext]`（`0` 选择公理） |
 
 <div id="42-cold-booted-bare-metal-sel4-microkit-210-aarch64-unknown-none-and-arm-cortex-m55" class="anchor-alias" aria-hidden="true"></div>
 
@@ -364,6 +368,30 @@ $$
 | **自适应投机坍缩（`NVIDIA Jetson Thor`）** | `8` 层（`K = 4`，`64` 词元）：`106.2 µs` `Titans` 自适应将 **`63` 轮（`0.00%`）$\to$ 坍缩至 `13` 轮（`100.00%` 接受率）** | `2,050.3` $\to$ **`740.4 µs/tok`（快 `2.76×`）** | `5.672 J` $\to$ **`2.160 J` `measured_j`（`TI INA238`，焦耳降低 `2.62×`）** | `df189ef48414477f...`（**与 `AMD Zen 5` 逐位完全一致**） |
 | **自适应投机坍缩（`Apple M3 Ultra`）** | `Qwen3-8B-Q4_K_M.gguf`（`8` 个固化层，`K = 4`，`64` 词元）：`86.6 µs` `Titans` 自适应将 **`62` 轮（`0.41%`）$\to$ 坍缩至 `13` 轮（`100.00%` 接受率）** | `778.4` $\to$ **`305.2 µs/tok`（快 `2.55×`）** | `126.6 mJ` $\to$ **`77.2 mJ` `reported_j`（`AppleAmuCounter`，焦耳降低 `1.64×`）** | `56ad662bf5232258...`（词元）与 `8a556f72...`（`KV`） |
 
+<div id="57-phases-8-and-9-closure-46918-mosfet-post-layout-spef-ngspice-47-analog-sign-off-bonsai-17b-cegis-compiler-12th-qcm6490-htp-substrate-5-vendor-bft-quorum-and-264-wasm-miter-equivalence" class="anchor-alias" aria-hidden="true"></div>
+
+### 5.7 第 8 与第 9 阶段闭环：全芯片 `46,918` 个 MOSFET 版图后 `SPEF` `ngspice 47` `KLU` 模拟签核、`Bonsai-1.7B-Q1_0` `CEGIS` 真实英语编译器、第 12 基底 `QCM6490 HTP V68`、五厂商 `BFT` 法定多数与 $2^{64}$ 状态 `.wasm` 等价性
+
+**第 8 与第 9 阶段**（`Measured`，`Signed Provenance · Self-Checked`）全面攻克了晶体管级连续时间模拟瞬态、真实英语语义编译、零拷贝移动端 NPU 与脉冲神经形态芯片、五厂商拜占庭容错以及穷尽 $2^{64}$ 状态符号验证等终极物理与形式化边界：
+
+1. **第 8 阶段 · 连续时间 `MOSFET` 模拟瞬态验证（`ngspice 47` `BSIM4v4.5`）、经 `CEGIS` 修复的 `Bonsai-1.7B-Q1_0 -> WAIOS-SLS` 真实英语编译器与第 12 基底 `Qualcomm Dragonwing QCM6490`：**
+   - *`SkyWater 130 nm` 标准单元 `BSIM4v4.5` 模拟瞬态验证：* 使用 `ngspice 47` 对 `38` 个 `sky130_fd_sc_hd` 标准单元开展连续时间 SPICE 瞬态仿真，在标称工况（`27 °C`、`1.80 V`，最小噪声容限 **`NM_min = 540 mV`**）与高温低压角（`100 °C`、`1.62 V`，**`NM_min = 486 mV`**）下均达成 **`0` 次禁区违例**，精确恢复 **`48 / 48` 个模拟比特**（`57e064b2…`）。
+   - *由证伪器把关的 `1`-bit `Bonsai-1.7B-Q1_0 -> WAIOS-SLS` 编译器与 `CEGIS` 修复：* 从真实英语 `Bonsai-1.7B-Q1_0` 蒸馏语义核时，证伪器门槛捕获了第 1 趟常量幻觉，通过 `CEGIS` 第 2 趟自动修复生成精确内核，并在 **`10,000` 条未见真实英语查询**上实现 **`Apple M3 Ultra` 仅需 `337 ns/查询`（快 `86,997,466×`）**及 **`NVIDIA Jetson AGX Thor` 仅需 `1,259 ns/查询`**，能耗为 **`815.0 mJ` 对比 `20.51 kJ`**（**快 `161,647,890×`** 且 **`TI INA238` 电源轨分流器 `measured_j` 低 `4,999.8×`**，摘要 `5ac0c10d…`）。
+   - *第 12 执行基底（`Qualcomm Dragonwing QCM6490`）：* 依托 FastRPC `DMA-BUF` + `QNN v2.42.0 HTP V68` + `Hexagon v68` 零拷贝协同，以 **`65.15 µJ/tok` `reported_j`** 达成 **`19.92 µs/tok`（`50,201 tok/s`）** 吞吐，且输出逐位精确一致（`48536faf…`）。
+2. **第 9 阶段 · 全芯片 `46,918` 个 MOSFET 版图后 `OpenRCX SPEF` 模拟签核、第 5 家硅芯片厂商（`Intel AVX-512`）、$2^{64}$ 状态 `.wasm` 等价性、`SynSense Xylo` `SNN`、`20` 项 `Lean 4.36.0` 定理与 `6 / 6` 个 `Kani 0.68.0` 线束：**
+   - *全芯片版图后模拟签核（`46,918` 个 MOSFET）：* 直接从 `SkyWater 130 nm` `GDSII` 光掩模提取 **`100%`（`2,296 / 2,296`）的 `OpenRCX SPEF` 寄生网络**（总耦合电容 `6,583 fF`、总互连电阻 `139,085 Ω`），经 `ngspice 47` `KLU` 稀疏求解器全芯片瞬态签核，证明 **`256 / 256` 个版图后模拟输出焊盘采样值**与 `#![no_std]` Rust 逐比特一致（`498eb273…`，**`NM_min = 539 mV`**，**`819 ps` `clk->out_valid`**，**`43 pJ/vec`**）。
+   - *第 5 家硅芯片厂商与双拜占庭容错自愈（`resolve_bft_quorum_5`）：* 引入 **`Intel Xeon W-2150B AVX-512` + `AMD Radeon Pro Vega 64 Metal 3`** 实现 **`2.998 µs` 投机提交**，使全部五家厂商（`Apple`、`AMD`、`NVIDIA`、`Qualcomm`、`Intel`）输出 **`100%` 完全一致的 `BLAKE3` 摘要**，同时 `resolve_bft_quorum_5` 在零重试下自愈 **`2` 路并发拜占庭硅损坏**。
+   - *穷尽 $2^{64}$ 状态 `.wasm` 形式化等价性、`SynSense Xylo` `CuBa-LIF` 与 `Kani` 线束：* `QF_BV` Miter AIG 穷尽证明了 `.wasm` 胶囊全部 $2^{64}$ 个状态的精确等价性（`UNSAT`，并在 **`17.4 ms`** 内确定性反驳植入的隐藏分支 `x = 734,921,107`），**`SynSense Xylo SYNS65302`（`CuBa-LIF`）**脉冲神经形态芯片收敛至同一摘要 `b7ab533d…`，形式化证明体系扩展至 **`20` 项无选择公理 `Lean 4.36.0` 定理**与 **`6 / 6` 个 `Kani 0.68.0` 符号 Rust `MIR` 线束`**：
+
+| 第 8 与第 9 阶段里程碑 | 物理产物 / 执行基底 | 时序 / 吞吐指标 | 能量 / 电气遥测 | 密码学 / 形式化见证 |
+|---|---|---|---|---|
+| **第 8 阶段 · `38` 单元 `SkyWater 130 nm` 模拟瞬态** | `ngspice 47` `BSIM4v4.5`（`27 °C`/`1.80 V` 与 `100 °C`/`1.62 V`） | `0` 次禁区违例 | `NM_min = 540 mV` 与 `486 mV` | `48 / 48` 个模拟比特（`57e064b2…`） |
+| **第 8 阶段 · `Bonsai-1.7B-Q1_0 -> WAIOS-SLS`（`CEGIS`）** | `10,000` 条未见英语查询（第 2 趟修复） | **`337 ns/查询`**（`M3U`，`86,997,466×`）· **`1,259 ns/查询`**（`Thor`，`161,647,890×`） | **`815.0 mJ` 对比 `20.51 kJ`（`TI INA238` `measured_j` 低 `4,999.8×`）** | `5ac0c10d…`（捕获第 1 趟幻觉） |
+| **第 8 阶段 · 第 12 基底 `Dragonwing QCM6490`** | FastRPC `DMA-BUF` + `QNN v2.42.0 HTP V68` + `Hexagon v68` | **`19.92 µs/tok`（`50,201 tok/s`）** | **`65.15 µJ/tok` `reported_j`** | `48536faf…`（**完全精确**） |
+| **第 9 阶段 · 全芯片版图后 `46,918` 个 MOSFET** | `SkyWater 130 nm` `GDSII` + `2,296 / 2,296` 条 `OpenRCX SPEF` 网络（`ngspice 47` `KLU`） | **`819 ps` `clk->out_valid`**（`256 / 256` 焊盘采样） | **`43 pJ/vec`** · `NM_min = 539 mV`（`6,583 fF`，`139,085 Ω`） | `498eb273…`（**与 `#![no_std]` Rust 100% 一致**） |
+| **第 9 阶段 · 第 5 厂商（`Intel AVX-512`）+ 5 路 `BFT`** | `Intel Xeon W-2150B AVX-512` + `AMD Vega 64 Metal 3` + `resolve_bft_quorum_5` | **`2.998 µs`** 投机提交（`0` 次重试） | `unmetered` `5` 厂商一致性 | `Apple == AMD == NVIDIA == Qualcomm == Intel`（自愈 `2` 路故障） |
+| **第 9 阶段 · `.wasm` $2^{64}$ Miter + `SynSense Xylo` + `Lean`/`Kani`** | `QF_BV` Miter AIG + `Xylo SYNS65302` `CuBa-LIF` + `Lean 4.36.0` + `Kani 0.68.0` | **`17.4 ms`** 内反驳隐藏分支 `x = 734,921,107` | `unmetered` 符号形式化验证 | `UNSAT` $2^{64}$ · `b7ab533d…` · **`20` 项 Lean 定理 + `6/6` Kani** |
+
 ---
 
 <div id="6-developer-ergonomics--three-progressive-entry-doors" class="anchor-alias" aria-hidden="true"></div>
@@ -386,7 +414,7 @@ $$
 
 | 证伪器编号 | 受检主张 | 具体反驳条件 | 当前实证状态与开放边界 |
 |---|---|---|---|
-| **`LIQ-F1`** · *四厂商 GPU/CPU 逐位一致性* | 融合 `WGSL` `T-MAC + 9 层毕达哥拉斯蝶形变换`与 `SIMD-LUT4` 磨核在 `Apple`、`AMD`、`NVIDIA`、`Qualcomm` 与 `seL4` 上严格满足 `H_proc = 0` | 任何符合规范的 `Metal` 或 `Vulkan 1.3` GPU 或裸机 `seL4` 保护域在规范输入上生成的 `BLAKE3` 摘要偏离 `75c803d6...` 或 `c8a89b2d...` | `4 / 4` 家物理芯片厂商 + 裸机 `seL4` `aarch64` 完全一致（`0` 比特漂移）；将融合工作组 `SRAM` 着色器扩展至超出每 SM `48-64 KB` 共享内存上限（`N > 4096`）需要多趟分块蝶形暂存 |
+| **`LIQ-F1`** · *五厂商 GPU/CPU/ASIC 逐位一致性* | 融合 `WGSL` `T-MAC + 9 层毕达哥拉斯蝶形变换`、`SIMD-LUT4` 磨核与版图后硅芯片在 `Apple`、`AMD`、`NVIDIA`、`Qualcomm`、`Intel`、`seL4`、`SynSense Xylo` 与 `SkyWater 130 nm` 上严格满足 `H_proc = 0` | 任何符合规范的 GPU/CPU/NPU 或版图后模拟采样在规范输入上生成的 `BLAKE3` 摘要偏离 `75c803d6...`、`c8a89b2d...` 或 `498eb273...` | `5 / 5` 家物理芯片厂商（`resolve_bft_quorum_5` 自愈 `2` 路并发拜占庭故障）+ `QCM6490 HTP V68`（`50,201 tok/s`）+ `46,918` 个 MOSFET 的 `256 / 256` 个 `ngspice 47` `KLU` 模拟焊盘采样完全一致（`0` 比特漂移）；将融合 `SRAM` 着色器扩展至超出每 SM `48-64 KB`（`N > 4096`）需要多趟分块暂存 |
 | **`LIQ-F2`** · *稠密非结构化算子边界* | 液态硅绝不声称能通过在 `TCP` 上运行相同的稠密 $O(N^2)$ `BF16` 电路来击败单片 `ASIC` 张量核心 | 任何在大批量下要求不可压缩高秩稠密 $O(N^2)$ 浮点矩阵乘法、且蝶形/亚比特近似超出任务精度容限的工作负载 | 坦诚划界：当某个算子无法在不损失精度的前提下压缩为 `SIMD-LUT4`、结构化蝶形或联想召回时，必须使用原生 `Ring R8` `FP32`/`BF16` 张量核心或本地 `FPU`（[`/papers/numeric-regime-reconciliation/`](/papers/numeric-regime-reconciliation/)） |
 | **`LIQ-F3`** · *实时磨核盈亏平衡视野* | 运行时固化（`eCold + eDistill + (N-1)*eMill`）在有限重复调用次数 $N^*$ 之后优于静态稠密执行 | 蒸馏能耗 $E_{\text{distill}}$（HTTP 自动蒸馏耗时 `47.74-59.14 ms`）在纯一次性（$N = 1$）、零局部性的随机词元流上无法摊销 | HTTP 网关上的盈亏平衡点出现在 $N^* \approx 37\text{-}62$ 次调用处（`M3 Ultra` 上蒸馏能耗 `168.8 mJ` 对比每次冷态净节省 `4.5 mJ`）；严格 `N = 1` 的一次性唯一样本流应直接绕过蒸馏 |
 | **`LIQ-F4`** · *投机分支未命中损耗* | 能力受限的 $K = 4$ `Future-Present` 投机严格守恒 `I1` 微焦耳（`rootFinal + spentTotal = root0`），并在分支命中率 $p_{\text{hit}} > 0$ 时加速提交 | 在 $p_{\text{hit}} \to 0$ 的对抗性高熵输入下，投机分支消耗至多 $4g$ 微焦耳却无延迟收益，或在 `WorldCommit` 后泄露未擦洗字节 | 已验证 `I1` 守恒、`100%` `5,696 B` 清零擦洗，以及第 7 阶段在线 `Titans` 快权重坍缩（在 `86.6-106.2 µs` 内将接受率从 `0.00%-0.41% -> 100.00%`，把 `Thor` 的 `measured_j` 降低 `2.62×`、把 `M3 Ultra` 的 `reported_j` 降低 `1.64×`）；在不可压缩白噪声流上将 $K \to 0$ 的自适应节流策略保持启用 |

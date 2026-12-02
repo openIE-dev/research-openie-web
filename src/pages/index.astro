@@ -81,7 +81,7 @@ const catalogLd = {
 
 const research = projects.filter((p) => p.group !== 'product');
 const products = projects.filter((p) => p.group === 'product');
-const radioBroadcastsCount = Math.max(25, coverageSummary.radio_episodes_count ?? 25);
+const radioBroadcastsCount = Math.max(26, coverageSummary.radio_episodes_count ?? 26);
 ---
 
 <Layout title="Research catalog" description="OpenIE research in plain words first, with 15-second multilingual films, interactive simulators, signed source sheets, clean Markdown, and full formal papers as a last resort.">
@@ -147,19 +147,25 @@ const radioBroadcastsCount = Math.max(25, coverageSummary.radio_episodes_count ?
 
       <div class="mt-7 flex flex-wrap items-center gap-2 font-mono text-[11px]">
         <a href="/papers/universal-coding-basis/" class="px-3 py-1 rounded-full border border-emerald-400/35 bg-emerald-500/[0.08] text-emerald-300 no-underline hover:bg-emerald-500/15">
-          UCB v1.0.0 · ucb-hourglass + WebGPU WGSL
+          UCB v1.2.0 &middot; 17 Crates &middot; 286 Grammars &middot; N=64 MDL
         </a>
         <a href="/liquid-silicon/" class="px-3 py-1 rounded-full border border-brand-cyan/35 bg-brand-cyan/[0.08] text-brand-cyan no-underline hover:bg-brand-cyan/15">
-          Phase-7 SkyWater 130nm GDSII (DRC=0/LVS=0)
+          Liquid Silicon Phases 1&ndash;9 &middot; 46,918-MOSFET SPICE &middot; 5 Vendors
         </a>
         <a href="/hardware-constellation/" class="px-3 py-1 rounded-full border border-brand-amber/35 bg-brand-amber/[0.08] text-brand-amber no-underline hover:bg-brand-amber/15">
-          Horizon H64 · 41-PD seL4
+          Horizon H65 &middot; 43-PD seL4 &middot; 189 WaiosProofs Theorems
         </a>
         <a href="/tutorials/" class="px-3 py-1 rounded-full border border-brand-border bg-white/[0.03] text-brand-light no-underline hover:text-brand-white">
-          18 Guided Labs
+          20 Guided Labs
+        </a>
+        <a href="/replication/" class="px-3 py-1 rounded-full border border-brand-border bg-white/[0.03] text-brand-light no-underline hover:text-brand-white">
+          22 Replication Kits
         </a>
         <a href="/radio/" class="px-3 py-1 rounded-full border border-brand-border bg-white/[0.03] text-brand-light no-underline hover:text-brand-white">
           {radioBroadcastsCount} Radio Broadcasts
+        </a>
+        <a href="/automation-pipelines/#factory-lifecycle" class="px-3 py-1 rounded-full border border-brand-border bg-white/[0.03] text-brand-slate no-underline hover:text-brand-white">
+          JouleDB v0.36.0 (116 MCP) &middot; Commons Scholar v86 (v0.60.0)
         </a>
       </div>
     </div>
@@ -173,7 +179,7 @@ const radioBroadcastsCount = Math.max(25, coverageSummary.radio_episodes_count ?
           01 · Approach Difference (Tycho vs. Kepler)
         </div>
         <p class="font-body text-base md:text-[17px] text-brand-light leading-[1.8] m-0">
-          More parameters and larger code corpora refine a denser observation table inside a training distribution’s convex hull. Once a canonical functional form exists (<a href="/constellation/" class="text-emerald-300 underline decoration-emerald-400/40 hover:decoration-emerald-300">270 measured grammars → UCB v1.0.0 N64 + ucb-hourglass</a>), additional surface clones refine parameters rather than re-deriving the relationship.
+          More parameters and larger code corpora refine a denser observation table inside a training distribution’s convex hull. Once a canonical functional form exists (<a href="/constellation/" class="text-emerald-300 underline decoration-emerald-400/40 hover:decoration-emerald-300">286 measured grammars → UCB v1.2.0 N=64 MDL + 17 crates</a>), additional surface clones refine parameters rather than re-deriving the relationship.
         </p>
       </div>
 
@@ -389,7 +395,7 @@ const radioBroadcastsCount = Math.max(25, coverageSummary.radio_episodes_count ?
             Browser Simulators &amp; Guided Labs
           </h3>
           <p class="mt-4 font-body text-sm sm:text-[15px] text-brand-slate leading-[1.75] m-0">
-            Drag sliders on real hardware telemetry in <code>/living/</code> or step hands-on through 18 guided Predict → Break → Repair → Verify labs.
+            Drag sliders on real hardware telemetry in <code>/living/</code> or step hands-on through 19 guided Predict → Break → Repair → Verify labs.
           </p>
         </div>
         <div class="flex flex-wrap items-center gap-3 pt-2">
@@ -397,7 +403,7 @@ const radioBroadcastsCount = Math.max(25, coverageSummary.radio_episodes_count ?
             🔬 Living Figures
           </a>
           <a href="/tutorials/" class="inline-flex items-center font-mono text-xs text-brand-amber px-3 py-2 rounded-full no-underline hover:underline">
-            18 Guided Labs →
+            20 Guided Labs →
           </a>
         </div>
       </div>
@@ -485,22 +491,22 @@ const radioBroadcastsCount = Math.max(25, coverageSummary.radio_episodes_count ?
             📑 Source Sheets ({coverageSummary.studies_count} [G0–G12])
           </a>
           <a href="/liquid-silicon/" class="text-brand-cyan border border-brand-cyan/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-cyan/10">
-            💧 Liquid Silicon (Phase-7 SkyWater 130nm GDSII · DRC=0/LVS=0)
+            💧 Liquid Silicon (Phases 1&ndash;9 &middot; 46,918-MOSFET SPICE &middot; 5 Silicon Vendors)
           </a>
           <a href="/hardware-constellation/" class="text-brand-amber border border-brand-amber/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-amber/10">
-            🪐 Silicon Constellation (Horizon H64 · 41-PD seL4 · 11 ISAs)
+            🪐 Silicon Constellation (Horizon H65 &middot; 43-PD seL4 &middot; 189 WaiosProofs)
           </a>
           <a href="/automation-pipelines/" class="text-brand-amber border border-brand-amber/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-amber/10">
-            ⚙️ Automation Pipelines Bridge
+            ⚙️ Automation Pipelines (JouleDB v0.36.0 &middot; 116 MCP &middot; Commons Scholar v86 v0.60.0)
           </a>
           <a href="/constellation/" class="text-brand-cyan border border-brand-cyan/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-cyan/10">
-            🌌 Language Constellation (12,117 · UCB v1.0.0 · Lux)
+            🌌 Language Constellation (12,117 &middot; 286 Grammars &middot; UCB v1.2.0)
           </a>
           <a href="/papers/universal-coding-basis/" class="text-emerald-300 border border-emerald-400/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-emerald-500/10">
-            🧬 UCB v1.0.0 (ucb-hourglass · WebGPU WGSL)
+            🧬 UCB v1.2.0 (17 Crates &middot; N=64 MDL Proof &middot; ucb-cospan + ucb-fabric)
           </a>
           <a href="/tutorials/" class="text-brand-amber border border-brand-amber/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-amber/10">
-            🎓 18 Guided Labs
+            🎓 20 Guided Labs
           </a>
           <a href="/radio/" class="text-brand-cyan border border-brand-cyan/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-cyan/10">
             📻 {radioBroadcastsCount} Radio Broadcasts
@@ -509,7 +515,7 @@ const radioBroadcastsCount = Math.max(25, coverageSummary.radio_episodes_count ?
             🧭 Residual Fabric &amp; Break-Even
           </a>
           <a href="/replication/" class="text-emerald-300 border border-emerald-400/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-emerald-500/10">
-            🧪 18 Replication Kits
+            🧪 22 Replication Kits
           </a>
           <a href="/transcripts/" class="text-brand-cyan border border-brand-cyan/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-cyan/10">
             ⠃ Braille HTML Transcripts ({coverageSummary.totals.braille_html_transcripts_count})

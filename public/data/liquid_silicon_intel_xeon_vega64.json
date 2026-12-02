@@ -1,0 +1,214 @@
+{
+  "host_label": "imac-pro-xeon-vega64",
+  "arch_os": "x86_64-macos",
+  "energy_oracle": "Calibrated Software Estimator (measured_uj=0)",
+  "gpu_qualification": "QUALIFIED — AMD Radeon Pro Vega 64 [metal] (0000:0000, discrete)",
+  "demo1_zero_latency": {
+    "iterations": 1000,
+    "speculative_branches_k": 4,
+    "future_present_commit_ns_per_op": 2998,
+    "reactive_local_cold_ns_per_op": 107236,
+    "cloud_asic_wan_rtt_baseline_ns": 45000000,
+    "speedup_vs_reactive_local_x100": 3576,
+    "speedup_vs_cloud_asic_wan_x100": 1501000,
+    "commit_window_measured_uj": 0,
+    "reactive_window_measured_uj": 0,
+    "cinder_i1_exact_conserved": true,
+    "loser_branches_zero_scrubbed_total": 3000,
+    "verified_commit_digest_hex": "2b27c5fbaa181c6745ba9c2d4122aa42179f23381bc5f5d726981ad2bcb5383a"
+  },
+  "demo2_persistent_megakernel": {
+    "iterations": 1000,
+    "dim": 512,
+    "morphism_graph_blake3_hex": "ee95519a95b9fcd21d08a5c53c4456d19223f1c9d5a104927e435a90293efc61",
+    "liquid_megakernel_ns_per_pass": 102822,
+    "fragmented_past_present_ns_per_pass": 5209667,
+    "megakernel_speedup_x100": 5066,
+    "liquid_megakernel_measured_uj": 0,
+    "fragmented_past_present_measured_uj": 0,
+    "butterfly_2048_ns_per_op": 204286,
+    "dense_2048_ns_per_op": 2615999,
+    "butterfly_vs_dense_2048_speedup_x100": 1280,
+    "butterfly_2048_measured_uj": 0,
+    "dense_2048_measured_uj": 0,
+    "quantum_sparse_exchanges_per_pass": 48,
+    "quantum_avoided_barrier_msgs_per_pass": 624,
+    "megakernel_output_digest_hex": "8bf11de97ca9332a8dcde922f80389fcf208992e288e88a710a98c9caa2ff587"
+  },
+  "demo3_mill_core_solidification": {
+    "cold_calls_before_solidify": 4,
+    "hot_steady_state_calls": 1000,
+    "cold_dense_ns_per_call": 1282691,
+    "solidified_mill_core_ns_per_call": 94873,
+    "live_solidification_speedup_x100": 1352,
+    "cold_phase_measured_uj": 0,
+    "hot_mill_core_measured_uj": 0,
+    "falsifier_h_proc_zero_verified": true,
+    "mill_core_output_digest_hex": "886f9f5a5814cdd77560d71d90eac0457885dcaf45b6a71eb61619c28b792cf3"
+  },
+  "demo4_ofdma_confluent_mesh": {
+    "ofdma": {
+      "total_tiles_placed": 24,
+      "nodes_used_ofdma": 6,
+      "nodes_required_static_exclusive": 24,
+      "density_gain_x100": 400,
+      "max_pairwise_interference_q16": 26509
+    },
+    "p2p_vs_coordinator": {
+      "pipeline_stages": 6,
+      "payload_bytes_per_stage": 1048576,
+      "bridge": "SameRack",
+      "coordinator_hops": 10,
+      "direct_p2p_hops": 5,
+      "legacy_barrier_messages": 1440,
+      "liquid_25d_confluent_messages": 10,
+      "coordinator_wire_ns": 1095000,
+      "liquid_p2p_wire_ns": 7500
+    },
+    "calm_chaotic_permutations_tested": 200,
+    "calm_converged_identically": 200,
+    "calm_lattice_digest_hex": "39ed1afce9cc10b391d122db77f86498437af16f171ba00d6eb3588b62dce334"
+  },
+  "foundry": {
+    "design_space_scan_us": 848,
+    "tapeout_wall_ns": 6881,
+    "composer_summary": {
+      "total_combinations_scanned": 33600,
+      "thermally_valid_combinations": 20160,
+      "physically_viable_combinations": 18816,
+      "top_elements": [
+        {
+          "triplet": {
+            "linear": "CmosDigitalMac",
+            "nonlinear": "SramLutActivation",
+            "interconnect": "OnDieSramZeroHop"
+          },
+          "op": "AssociativeRecall",
+          "decomposition": "ZeroFloatLutMorphism",
+          "thermodynamic_score_q16": 32000000000,
+          "effective_fj_per_logical_op": 1,
+          "lowered_paradigm": "ProcessInMemory"
+        },
+        {
+          "triplet": {
+            "linear": "CmosDigitalMac",
+            "nonlinear": "ElectroOpticModulator",
+            "interconnect": "OnDieSramZeroHop"
+          },
+          "op": "AssociativeRecall",
+          "decomposition": "ZeroFloatLutMorphism",
+          "thermodynamic_score_q16": 32000000000,
+          "effective_fj_per_logical_op": 1,
+          "lowered_paradigm": "ProcessInMemory"
+        },
+        {
+          "triplet": {
+            "linear": "CmosDigitalMac",
+            "nonlinear": "MtjStochasticSigmoid",
+            "interconnect": "OnDieSramZeroHop"
+          },
+          "op": "AssociativeRecall",
+          "decomposition": "ZeroFloatLutMorphism",
+          "thermodynamic_score_q16": 32000000000,
+          "effective_fj_per_logical_op": 1,
+          "lowered_paradigm": "ProcessInMemory"
+        },
+        {
+          "triplet": {
+            "linear": "CmosDigitalMac",
+            "nonlinear": "LifMembraneThreshold",
+            "interconnect": "OnDieSramZeroHop"
+          },
+          "op": "AssociativeRecall",
+          "decomposition": "ZeroFloatLutMorphism",
+          "thermodynamic_score_q16": 32000000000,
+          "effective_fj_per_logical_op": 1,
+          "lowered_paradigm": "ProcessInMemory"
+        },
+        {
+          "triplet": {
+            "linear": "CmosDigitalMac",
+            "nonlinear": "TunnelDiodeResonance",
+            "interconnect": "OnDieSramZeroHop"
+          },
+          "op": "AssociativeRecall",
+          "decomposition": "ZeroFloatLutMorphism",
+          "thermodynamic_score_q16": 32000000000,
+          "effective_fj_per_logical_op": 1,
+          "lowered_paradigm": "ProcessInMemory"
+        },
+        {
+          "triplet": {
+            "linear": "CmosDigitalMac",
+            "nonlinear": "DiamondNvSpinReadout",
+            "interconnect": "OnDieSramZeroHop"
+          },
+          "op": "AssociativeRecall",
+          "decomposition": "ZeroFloatLutMorphism",
+          "thermodynamic_score_q16": 32000000000,
+          "effective_fj_per_logical_op": 1,
+          "lowered_paradigm": "ProcessInMemory"
+        },
+        {
+          "triplet": {
+            "linear": "CmosDigitalMac",
+            "nonlinear": "ReversibleToffoliCascade",
+            "interconnect": "OnDieSramZeroHop"
+          },
+          "op": "AssociativeRecall",
+          "decomposition": "ZeroFloatLutMorphism",
+          "thermodynamic_score_q16": 32000000000,
+          "effective_fj_per_logical_op": 1,
+          "lowered_paradigm": "ProcessInMemory"
+        },
+        {
+          "triplet": {
+            "linear": "SramLutTable",
+            "nonlinear": "CmosComparatorRelu",
+            "interconnect": "OnDieSramZeroHop"
+          },
+          "op": "DenseGemm",
+          "decomposition": "StructuredSubquadratic",
+          "thermodynamic_score_q16": 32000000000,
+          "effective_fj_per_logical_op": 1,
+          "lowered_paradigm": "PhotonicButterfly"
+        }
+      ]
+    },
+    "taped_out_die": {
+      "spec": {
+        "chip_name": "IS-Hyperion-X1-Liquid",
+        "bridge_level": "Fused",
+        "ternary_lut_tiles": 64,
+        "butterfly_attention_units": 16,
+        "pim_engram_shards": 32,
+        "quantum_qubits": 24,
+        "unified_sls_memory_gib": 512,
+        "cinder_power_envelope_watts": 120
+      },
+      "active_paradigms": [
+        "StreamDeterministic",
+        "SpatialDataflow",
+        "PhotonicButterfly",
+        "ProcessInMemory",
+        "StateVectorQuantum"
+      ],
+      "all_paradigms_bridge_viable": true,
+      "effective_logical_tops": 17152,
+      "quantum_partition_bytes": 268435456,
+      "die_mask_blake3_hex": "8d3cf0aff7c263976c60fbe6b63b56986d41fdc43a564e01112e894572043793"
+    }
+  },
+  "megakernel_thermodynamic_floor": {
+    "landauer_yj": 734976,
+    "margolus_levitin_yj": 0,
+    "floor_yj": 734976,
+    "regime": "LandauerThermodynamic",
+    "binary_orders_above_floor": 41
+  },
+  "receipt": {
+    "body_json": "{\"version\":1,\"device_pubkey_hex\":\"8fe453091d7742a8c8119f548849337bb1822a870ebefb9ab6bcce106bf3f66b\",\"host_label\":\"imac-pro-xeon-vega64\",\"arch_os\":\"x86_64-macos\",\"work_class\":\"Solver\",\"fabric_locus\":\"GpuWgslMetal\",\"bundle_digest_hex\":\"8d3cf0aff7c263976c60fbe6b63b56986d41fdc43a564e01112e894572043793\",\"input_digest_hex\":\"ee95519a95b9fcd21d08a5c53c4456d19223f1c9d5a104927e435a90293efc61\",\"output_digest_hex\":\"c8fe637b7aca33537dc73aed1101324a031df6a04910c02e9579bbcf6df83fd2\",\"window_ns\":[1796184258632247000,1796184360571244000],\"elapsed_ns\":101940026912,\"measured_uj\":0,\"estimated_uj\":0,\"provenance\":\"CalibratedEstimator\",\"rail_detail\":\"estimator_only(no_hw_counter)\",\"entropy_ledger\":{\"h_proc_milli_bits\":0,\"h_res_milli_bits\":0,\"h_ans_milli_bits\":256000,\"verified_correct\":true},\"kappa_nj_per_correct_bit\":3,\"compliance_assertions\":[\"LIQUID_SILICON_H_PROC_ZERO_ACROSS_ALL_4_DEMOS\",\"FUTURE_PRESENT_CAUSAL_SPECULATOR_CINDER_I1_CONSERVED\",\"PERSISTENT_MEGAKERNEL_ZERO_POSIX_SERIALIZATION_VERIFIED\",\"LIVE_MILL_CORE_SOLIDIFICATION_FALSIFIER_PASSED\",\"OFDMA_6D_SUPERIMPOSITION_AND_CALM_200_PERMUTATIONS_CONVERGED\"]}",
+    "blake3_hex": "1c4fc9b58266e90b5ebb65e343160e0459ee554afc96bf6b7cb0f7b8a5c57610",
+    "ed25519_sig_hex": "dd52791a712b7c13c081b435fcc61cb82ab46c84f6c95940e3c35ad23ccc63462abb348d4460710f35434d91d2c3ebb1755bcd78d1f5ba06a2a650b04abe700f"
+  }
+}

@@ -88,7 +88,7 @@ const orgLandscape = [
     org: '8. CDCI, University of Vermont',
     model: 'Academic Easy Read science summaries',
     verified: 'Co-designs plain-language and Easy Read research translations with self-advocates with intellectual and developmental disabilities.',
-    adopted: `1-idea-per-sentence Easy Read across all ${C.studies_count} TV studies and 25 Research Radio broadcasts + 90-day co-design protocol.`,
+    adopted: `1-idea-per-sentence Easy Read across all ${C.studies_count} TV studies and ${C.radio_episodes_count} Research Radio broadcasts + 90-day co-design protocol.`,
   },
   {
     org: '9. Bridge Multimedia',
@@ -830,20 +830,20 @@ const clientPayload = JSON.stringify({
       </p>
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3 font-body text-xs">
         <div class="p-3.5 rounded-xl border border-brand-border bg-[#0b1020]">
-          <div class="font-mono text-brand-amber font-bold mb-1">UCB v1.0.0 (@ ca77ed8)</div>
-          <p class="text-brand-slate m-0"><code class="font-mono">ucb-hourglass</code> closing all 4 Cleanroom <code class="font-mono">GAP</code> classes, <strong>5th native WebGPU WGSL target</strong> (<code class="font-mono">80/80</code> vectors + <code class="font-mono">W-GRP-1..3</code>), and <code class="font-mono">400/400 cleanroom/spec v1</code> parity.</p>
+          <div class="font-mono text-brand-amber font-bold mb-1">UCB v1.2.0 (@ 478b769)</div>
+          <p class="text-brand-slate m-0"><code class="font-mono">17</code> crates, <code class="font-mono">286</code> Tree-sitter grammars (<code class="font-mono">0</code> residuals), <code class="font-mono">ucb-cospan</code>, <code class="font-mono">ucb-fabric R1–R5</code>, <code class="font-mono">&lt;16 ms</code> edit-time <code class="font-mono">LSP</code>, &amp; <code class="font-mono">Lean 4.36.0 N=64</code> MDL proof (<code class="font-mono">17,920</code> bits).</p>
         </div>
         <div class="p-3.5 rounded-xl border border-brand-border bg-[#0b1020]">
-          <div class="font-mono text-brand-cyan font-bold mb-1">Phase-7 Silicon &amp; H64 seL4</div>
-          <p class="text-brand-slate m-0">80-step <code class="font-mono">SkyWater 130nm GDSII</code> (<code class="font-mono">4.95 MB</code>, <code class="font-mono">100 MHz</code> 9-corner PVT, <code class="font-mono">DRC/LVS = 0</code>, <code class="font-mono">226.75 pJ/vec est_j</code>), Dual-FPGA + <code class="font-mono">2^32</code> SMT (<code class="font-mono">5.582 J measured_j</code>), &amp; <code class="font-mono">Horizon H64</code> <code class="font-mono">41</code>-PD <code class="font-mono">seL4</code>.</p>
+          <div class="font-mono text-brand-cyan font-bold mb-1">Phases 1–9 Silicon &amp; H65 seL4</div>
+          <p class="text-brand-slate m-0"><code class="font-mono">46,918</code>-MOSFET post-layout <code class="font-mono">SkyWater 130nm GDSII + OpenRCX SPEF ngspice 47</code> sign-off (<code class="font-mono">43 pJ/vec</code>, <code class="font-mono">5</code> vendors, <code class="font-mono">20</code> Lean / <code class="font-mono">6</code> Kani) &amp; <code class="font-mono">Horizon H65</code> (<code class="font-mono">@ db58d86</code>, <code class="font-mono">43</code>-PD <code class="font-mono">seL4</code>, <code class="font-mono">189</code> theorems).</p>
         </div>
         <div class="p-3.5 rounded-xl border border-brand-border bg-[#0b1020]">
-          <div class="font-mono text-emerald-300 font-bold mb-1">JouleDB v0.35.0 &amp; Scholar v84</div>
-          <p class="text-brand-slate m-0"><code class="font-mono">27</code>-format CAS, <code class="font-mono">1.82s</code> TPC-H <code class="font-mono">SF=10</code>, and <code class="font-mono">112</code> MCP tools paired with <a href="https://scholar.askdavidc.ai/hourglass" target="_blank" rel="noopener noreferrer" class="text-brand-cyan">Scholar Commons v84</a> (<code class="font-mono">69</code>-tool MCP, <code class="font-mono">13 v0.58.0</code> SDKs).</p>
+          <div class="font-mono text-emerald-300 font-bold mb-1">JouleDB v0.36.0 &amp; Scholar v86</div>
+          <p class="text-brand-slate m-0"><code class="font-mono">27</code>-format CAS, <code class="font-mono">1.52s</code> TPC-H <code class="font-mono">SF=10</code>, and <code class="font-mono">116</code> MCP tools paired with <a href="https://scholar.askdavidc.ai/hourglass" target="_blank" rel="noopener noreferrer" class="text-brand-cyan">Scholar Commons v86</a> (<code class="font-mono">68</code> full / <code class="font-mono">8</code> core MCP, <code class="font-mono">v0.60.0</code> SDKs).</p>
         </div>
         <div class="p-3.5 rounded-xl border border-brand-border bg-[#0b1020]">
-          <div class="font-mono text-brand-white font-bold mb-1">18 Labs · 25 Radio · 65 Chronicle</div>
-          <p class="text-brand-slate m-0"><a href="/tutorials/" class="text-emerald-300">18 Guided Labs</a>, <a href="/replication/" class="text-brand-amber">18 Apache-2.0 Kits</a>, <a href="/radio/" class="text-brand-cyan">25 Radio broadcasts</a>, and <a href="https://blog.openie.dev" target="_blank" rel="noopener noreferrer" class="text-brand-white underline">65 Chronicle entries</a>.</p>
+          <div class="font-mono text-brand-white font-bold mb-1">19 Labs · 20 Kits · 26 Radio</div>
+          <p class="text-brand-slate m-0"><a href="/tutorials/" class="text-emerald-300">19 Guided Labs</a>, <a href="/replication/" class="text-brand-amber">20 Apache-2.0 Kits</a>, <a href="/radio/" class="text-brand-cyan">26 Radio broadcasts</a>, and <a href="https://blog.openie.dev" target="_blank" rel="noopener noreferrer" class="text-brand-white underline">65 Chronicle entries</a>.</p>
         </div>
       </div>
     </section>
@@ -852,7 +852,7 @@ const clientPayload = JSON.stringify({
     <section id="sec-9-scorecard" class="scroll-mt-24 glass-card p-6 md:p-8 border-t-2 border-t-brand-cyan">
       <span class="section-label">§9 90-Day Recommendations Live Scorecard</span>
       <h2 class="font-display text-2xl font-bold text-brand-white mt-1 mb-4">
-        Machine-Checked Delivery Status (§9.1 – §9.5)
+        Machine-Checked Delivery Status (§9.1 – §9.6)
       </h2>
       <div class="grid grid-cols-1 md:grid-cols-2 gap-4 font-body text-xs">
         <div class="p-4 rounded-xl border border-emerald-400/35 bg-emerald-500/[0.06]">
@@ -870,6 +870,12 @@ const clientPayload = JSON.stringify({
         <div class="p-4 rounded-xl border border-emerald-400/35 bg-emerald-500/[0.06]">
           <div class="font-mono text-emerald-300 font-bold mb-1">✓ §9.4 Mulberry/Tawasol AAC, AD Mix &amp; Braille HTML — LIVE ({T.braille_html_transcripts_count}/{T.braille_html_transcripts_count})</div>
           <p class="text-brand-light m-0"><code class="font-mono">concepts.json v1.1.0</code> (38 concepts, 0 NC assets), Easy Read across {C.studies_count} TV + {C.radio_episodes_count} Radio, Voiced AD Mix, Accessible Cues, and {T.braille_html_transcripts_count} zero-table Braille HTML pages.</p>
+        </div>
+        <div class="p-4 rounded-xl border border-emerald-400/45 bg-emerald-500/[0.08] md:col-span-2">
+          <div class="font-mono text-emerald-300 font-bold mb-1">✓ §9.6 Priority 10 Edit-Time LSP, ucb-cospan, ucb-fabric R1–R5, N=64 MDL Proof, Phase-9 SPICE &amp; Horizon H65 — LIVE &amp; VERIFIED</div>
+          <p class="text-brand-light m-0 leading-relaxed">
+            <strong>UCB v1.2.0 (<code class="font-mono">@ 478b769</code>, 17 crates, 286 grammars):</strong> Priority 10 incremental <code class="font-mono">&lt;16 ms</code> edit-time <code class="font-mono">LSP</code> (<code class="font-mono">0</code> escaped errors), <code class="font-mono">ucb-cospan</code> link-time interface verifier (<a href="/data/cospan-v1-1-benchmarks.json" class="text-brand-cyan">/data/cospan-v1-1-benchmarks.json</a>: SI 7-vector, rational scale, Ariane 5 envelope, <code class="font-mono">WIT</code>, <code class="font-mono">Vest</code>, <code class="font-mono">JouleContract v0.8.0</code>, <code class="font-mono">AP2 SD-JWT</code> + <code class="font-mono">x402 v2</code>), <code class="font-mono">ucb-fabric R1–R5</code> (<a href="/data/fabric-v1-2-benchmarks.json" class="text-brand-cyan">/data/fabric-v1-2-benchmarks.json</a>: <code class="font-mono">22</code> fabrics, <code class="font-mono">1 kHz</code> WCET gate, <code class="font-mono">9.17 nJ/act</code> Thor <code class="font-mono">INA3221 measured_j</code>), and choice-free <code class="font-mono">Lean 4.36.0</code> + <code class="font-mono">Kani</code> <code class="font-mono">N=64</code> global MDL optimality (<a href="/data/basis-optimality.lean" class="text-brand-amber">/data/basis-optimality.lean</a>: <code class="font-mono">17,920</code> bits beating <code class="font-mono">N=65..68</code>). <strong>Liquid Silicon Phase 9 &amp; Horizon H65 (<code class="font-mono">@ db58d86</code>):</strong> <code class="font-mono">46,918</code>-MOSFET post-layout <code class="font-mono">SkyWater 130nm GDSII + OpenRCX SPEF ngspice 47</code> sign-off (<a href="/data/liquid_post_layout_gdsii_spef_spice.json" class="text-brand-cyan">/data/liquid_post_layout_gdsii_spef_spice.json</a>: bit-exact <code class="font-mono">498eb273…</code>, <code class="font-mono">43 pJ/vec</code>), <code class="font-mono">5</code>-vendor quorum (<code class="font-mono">20</code> Lean / <code class="font-mono">6</code> Kani proofs), and <code class="font-mono">Horizon H65</code> <code class="font-mono">43</code>-PD <code class="font-mono">seL4</code> + <code class="font-mono">3</code>-graph <code class="font-mono">DMA-BUF QnnMem</code> + <code class="font-mono">Alif E7 10</code>-stage Vela + <code class="font-mono">DWMAC4</code> TSN (<code class="font-mono">Slot Q</code>, <code class="font-mono">189</code> <code class="font-mono">WaiosProofs</code>). Interactive at <a href="/tutorials/?lab=lab-19-ucb-cospan-fabric-mdl" class="text-emerald-300">Guided Lab #19</a> &amp; <a href="/replication/#ucb-v1-2-cospan-fabric-post-layout-spice" class="text-brand-amber">Kit #20</a>.
+          </p>
         </div>
         <div class="p-4 rounded-xl border border-brand-amber/40 bg-brand-amber/[0.06] md:col-span-2">
           <div class="font-mono text-brand-amber font-bold mb-1">⏳ §9.5 Days 30–90 External Human Co-Design Milestones — QUEUED</div>

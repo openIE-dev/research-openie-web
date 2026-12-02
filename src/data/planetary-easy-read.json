@@ -8,7 +8,7 @@
   ],
   "arasaac_pictogram_embedded": false,
   "tv_studies_count": 40,
-  "radio_episodes_count": 25,
+  "radio_episodes_count": 26,
   "tv_studies": [
     {
       "id": "from-ephemeral-inference-to-compiled-agency",
@@ -154,7 +154,7 @@
       "id": "universal-coding-basis",
       "kind": "tv",
       "title": "The 64-Element Minimum Basis Nucleus (N64) and Neutral Deterministic Design Control Plane (Lux): Irreducible Software Generators, Spec-Isolated Mutant Crucibles, and Sub-Millisecond UI Verification",
-      "short_title": "Universal Coding Basis v1.0.0 (ucb-hourglass & Lux)",
+      "short_title": "Universal Coding Basis v1.2.0 (17 Crates, 286 Grammars & N=64 MDL)",
       "easy_title": "UCB v1.0.0: 64 Software Building Blocks, Five Native Targets, and a Fast Design Check",
       "category": "Reality Code Engine",
       "wcag_level": "WCAG 2.2 AA",
@@ -164,7 +164,6 @@
       "concept_ids": [
         "concept:commit-gate",
         "concept:measured-j",
-        "concept:token",
         "concept:source-sheet"
       ],
       "mulberry_symbols": [
@@ -183,15 +182,6 @@
           "unicode": "🔌",
           "core_word": "real",
           "label": "measured_j",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        },
-        {
-          "concept_id": "concept:token",
-          "symbol_id": "mulberry:jigsaw_piece",
-          "unicode": "🧩",
-          "core_word": "word",
-          "label": "token",
           "license": "CC-BY-SA-4.0",
           "source_url": "https://mulberrysymbols.org/"
         },
@@ -225,15 +215,6 @@
           "source_url": "https://globalsymbols.com/symbolsets/tawasol"
         },
         {
-          "concept_id": "concept:token",
-          "symbol_id": "tawasol:word_piece",
-          "unicode": "🧩",
-          "core_word": "piece",
-          "label": "token",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        },
-        {
           "concept_id": "concept:source-sheet",
           "symbol_id": "tawasol:verified_list",
           "unicode": "📑",
@@ -244,9 +225,9 @@
         }
       ],
       "three_points_one_idea": [
-        "Sixty-four orthogonal computer-science building blocks pack into one sixty-four-bit mask and a ten-thousand-two-hundred-forty-bit hologram, spanned completely by twenty-four canonical software molecules across forty-eight languages.",
-        "Lossless coalgebraic compilation hits two hundred forty of two hundred forty bit-exact runs, kills all five hundred twelve isolated code mutants, and repairs twelve workspace bugs using zero model tokens.",
-        "The neutral Lux design gate checks generated user interfaces against open design tokens and accessibility rules in roughly three hundred nine microseconds per screen, catching all fifty defective screens automatically."
+        "A zero-axiom Lean 4.36.0 and Kani proof establishes that N=64 (17,920 bits across 24 canonical molecules) is the unique Minimum Description Length optimum spanning 286 projected grammars across 17 Rust crates with zero residuals.",
+        "Compositional ucb-cospan v1.1.0 catches Mars Climate Orbiter unit mismatches and Ariane-5 16-bit envelope overflows at link time, while ucb-fabric v1.2.0 enforces R1–R5 gates across 22 hardware fabrics.",
+        "Sub-16-millisecond edit-time LSP diagnostics, the ~309-microsecond Lux UI gate, and JouleDB v0.36.0 (1.52 s TPC-H SF=10 across 116 MCP tools) verify code, interfaces, and screens as developers type."
       ],
       "one_idea_sentences": [
         "This study explains Universal Coding Basis v1.0.0 (ucb-hourglass & Lux) in plain words.",
@@ -262,21 +243,21 @@
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 0,
-          "cue": "[chime: opening three-point plain-language card — Universal Coding Basis v1.0.0 (ucb-hourglass & Lux)]",
+          "cue": "[chime: opening three-point plain-language card — Universal Coding Basis v1.2.0 (17 Crates, 286 Grammars & N=64 MDL)]",
           "visual_sync": "Visual scene one: Card one glows amber beside an eight-by-eight crystal lattice of sixty-four computer-science basis pillars encircled by a cyan ten-thousand-two-hundred-forty-bit holographic ring."
         },
         {
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 5,
-          "cue": "[tone: key measurement highlight — UCB v1.0.0 (@ ca77ed8 · 4/4 GAPs Closed + WebGPU WGSL · 400/400 Spec v1) · ~309 µs Lux Gate]",
+          "cue": "[tone: key measurement highlight — UCB v1.2.0 (17 Crates · 286 Grammars · N=64 17,920-Bit MDL Proof · <16 ms LSP) · JouleDB v0.36]",
           "visual_sync": "Visual scene two: Card two turns cyan as lossless coalgebraic compilation locks two hundred forty bit-exact polyglot runs and isolates specifications to eliminate all five hundred twelve mutants."
         },
         {
           "priority": 2,
           "rank_label": "Contextual",
           "at_sec": 10.5,
-          "cue": "[click: commit-gate & energy-class badge lock (Board Shunt & Sub-ms CPU Gate)]",
+          "cue": "[click: commit-gate & energy-class badge lock (Board Shunt, N=64 MDL Proof & Sub-16ms LSP)]",
           "visual_sync": "Visual scene three: Card three locks in emerald as a floating Lux verification prism validates design tokens and accessibility in three hundred nine microseconds per screen."
         },
         {
@@ -294,7 +275,7 @@
       "id": "residual-fabric-utilization",
       "kind": "tv",
       "title": "After the Language-to-Machine Mapping Closes: Residual Fabric Utilization, Gear-Leakage Accounting, and Workload Break-Even Falsifiers",
-      "short_title": "Residual Fabric Utilization & 12.226 J FormJEPA Schedules",
+      "short_title": "Residual Fabric Utilization: R1–R5 v1.2, 12.226 J FormJEPA & Prop E4",
       "easy_title": "Seeking Kepler’s Ellipse and Proving 12.2-Joule FormJEPA Hardware Schedules",
       "category": "Foundations & Thermodynamics",
       "wcag_level": "WCAG 2.2 AA",
@@ -302,17 +283,17 @@
       "symbol_license": "CC-BY-SA-4.0",
       "arasaac_embedded": false,
       "concept_ids": [
-        "concept:cheapest-first-cascade",
+        "concept:commit-gate",
         "concept:measured-j",
         "concept:source-sheet"
       ],
       "mulberry_symbols": [
         {
-          "concept_id": "concept:cheapest-first-cascade",
-          "symbol_id": "mulberry:stairs_down",
-          "unicode": "🪜",
-          "core_word": "first",
-          "label": "cheapest-first cascade",
+          "concept_id": "concept:commit-gate",
+          "symbol_id": "mulberry:security_gate",
+          "unicode": "🛡️",
+          "core_word": "stop",
+          "label": "commit gate",
           "license": "CC-BY-SA-4.0",
           "source_url": "https://mulberrysymbols.org/"
         },
@@ -337,11 +318,11 @@
       ],
       "tawasol_symbols": [
         {
-          "concept_id": "concept:cheapest-first-cascade",
-          "symbol_id": "tawasol:step_ladder",
-          "unicode": "🪜",
-          "core_word": "easy",
-          "label": "cheapest-first cascade",
+          "concept_id": "concept:commit-gate",
+          "symbol_id": "tawasol:safety_shield",
+          "unicode": "🛡️",
+          "core_word": "check",
+          "label": "commit gate",
           "license": "CC-BY-SA-4.0",
           "source_url": "https://globalsymbols.com/symbolsets/tawasol"
         },
@@ -365,9 +346,9 @@
         }
       ],
       "three_points_one_idea": [
-        "Scaling model parameters builds denser Tycho observation tables, whereas seeking Kepler's ellipse maps two hundred seventy measured grammars onto known low-entropy machine instructions without re-deriving loops statistically.",
-        "Once surface language-to-machine semantics close, five non-linguistic fabric problems remain genuinely open: parallel scheduling, shared-memory hazard freedom, cache-hierarchy dataflow, nanosecond clock synchronization, and novel algorithm topologies.",
-        "The six-gear cascade keeps G0 through G2 leak-free, restricts G3 FormJEPA strictly to zero-authority search steering with zero of ninety-six false admissions, and tests real-workload break-even M-star."
+        "Across 286 projected grammars and the zero-axiom N=64 (17,920-bit) MDL proof, surface syntax maps deterministically to machine instructions while ucb-fabric v1.2.0 enforces R1–R5 gates across 22 heterogeneous fabrics.",
+        "In R1–R3, ucb-fabric blocks neural proposers inside 1 kHz real-time loops while FormJEPA + Admit_fabric crystallizes a 16 KiB L1D-fused schedule drawing 12.226 J on Jetson Thor INA238 shunts—5.705 times lower than LLM mutex code.",
+        "Proposition E4 (Kit #19 @ fab4cf5) tests 384 cold unstructured external GitHub PRs with G2–G5 disabled and measures 3/384 = 0.78% (6.671 J Thor INA3221), proving empirically that upfront canonical Form structuring is required."
       ],
       "one_idea_sentences": [
         "This study explains Residual Fabric Utilization & 12.226 J FormJEPA Schedules in plain words.",
@@ -383,14 +364,14 @@
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 0,
-          "cue": "[chime: opening three-point plain-language card — Residual Fabric Utilization & 12.226 J FormJEPA Schedules]",
+          "cue": "[chime: opening three-point plain-language card — Residual Fabric Utilization: R1–R5 v1.2, 12.226 J FormJEPA & Prop E4]",
           "visual_sync": "Visual scene one: Card one glows amber beside a golden Keplerian orbital ellipse slicing cleanly through a dense scattered Tycho observation grid."
         },
         {
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 5,
-          "cue": "[tone: key measurement highlight — FormJEPA 16 KiB L1D Schedule: 12.226 J Thor INA238 (5.705× vs LLM · 1.152× vs Hand-Tuned)]",
+          "cue": "[tone: key measurement highlight — ucb-fabric v1.2 (22 Fabrics · 1 kHz Gate) · 12.226 J Thor Schedule · Prop E4 3/384 (0.78%) Cold PRs]",
           "visual_sync": "Visual scene two: Card two turns cyan as five silicon fabric nodes illuminate for parallel scheduling, read-only memory safety, cache dataflow, forty-nanosecond clocks, and new topologies."
         },
         {
@@ -415,7 +396,7 @@
       "id": "liquid-silicon",
       "kind": "tv",
       "title": "From Virtual Silicon to Liquid Silicon: Confluent Morphisms, Live Mill-Core Solidification, and Future-Present Causal Speculation",
-      "short_title": "Liquid Silicon Phase 7: SKY130A GDSII, 2^32 SMT & Titans",
+      "short_title": "Liquid Silicon Phase 9: 46,918-MOSFET SPICE & 5-Vendor Quorum",
       "easy_title": "From One Exact GPU Kernel to a Verified SkyWater 130nm Chip Mask",
       "category": "Hardware, Silicon & OS",
       "wcag_level": "WCAG 2.2 AA",
@@ -423,21 +404,11 @@
       "symbol_license": "CC-BY-SA-4.0",
       "arasaac_embedded": false,
       "concept_ids": [
-        "concept:deterministic-null",
         "concept:measured-j",
-        "concept:reported-j",
+        "concept:token",
         "concept:source-sheet"
       ],
       "mulberry_symbols": [
-        {
-          "concept_id": "concept:deterministic-null",
-          "symbol_id": "mulberry:clipboard_list",
-          "unicode": "📋",
-          "core_word": "table",
-          "label": "Deterministic Null (Shape D)",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        },
         {
           "concept_id": "concept:measured-j",
           "symbol_id": "mulberry:electric_plug",
@@ -448,11 +419,11 @@
           "source_url": "https://mulberrysymbols.org/"
         },
         {
-          "concept_id": "concept:reported-j",
-          "symbol_id": "mulberry:microchip",
-          "unicode": "🔲",
-          "core_word": "chip",
-          "label": "reported_j",
+          "concept_id": "concept:token",
+          "symbol_id": "mulberry:jigsaw_piece",
+          "unicode": "🧩",
+          "core_word": "word",
+          "label": "token",
           "license": "CC-BY-SA-4.0",
           "source_url": "https://mulberrysymbols.org/"
         },
@@ -468,15 +439,6 @@
       ],
       "tawasol_symbols": [
         {
-          "concept_id": "concept:deterministic-null",
-          "symbol_id": "tawasol:lookup_table",
-          "unicode": "📋",
-          "core_word": "compare",
-          "label": "Deterministic Null (Shape D)",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        },
-        {
           "concept_id": "concept:measured-j",
           "symbol_id": "tawasol:power_plug",
           "unicode": "🔌",
@@ -486,11 +448,11 @@
           "source_url": "https://globalsymbols.com/symbolsets/tawasol"
         },
         {
-          "concept_id": "concept:reported-j",
-          "symbol_id": "tawasol:processor_chip",
-          "unicode": "🔲",
-          "core_word": "count",
-          "label": "reported_j",
+          "concept_id": "concept:token",
+          "symbol_id": "tawasol:word_piece",
+          "unicode": "🧩",
+          "core_word": "piece",
+          "label": "token",
           "license": "CC-BY-SA-4.0",
           "source_url": "https://globalsymbols.com/symbolsets/tawasol"
         },
@@ -505,9 +467,9 @@
         }
       ],
       "three_points_one_idea": [
-        "Four rival graphics chips from Apple, AMD, NVIDIA, and Qualcomm run one fused on-chip memory kernel and seal the exact same cryptographic digest at up to 46.29 times higher speed.",
-        "Repeated workload patterns solidify live into compact lookup mill cores that run 53.0 times faster on Apple M3 Ultra and cut Jetson Thor circuit-board shunt energy 42.1 times.",
-        "Pre-staging four likely next branches commits matching arrivals in 3.45 to 4.61 microseconds while bare-metal hypervisor domains revoke unused memory to all zeros."
+        "Extracting all 46,918 BSIM4v4.5 MOSFETs and 2,296 OpenRCX SPEF parasitic nets from the SkyWater 130nm GDSII mask proves 256 of 256 post-layout ngspice 47 analog pad samples match no_std Rust bit-for-bit at 43 picojoules per vector.",
+        "Adding Intel Xeon AVX-512 plus AMD Vega 64 as a fifth silicon vendor enables two-fault Byzantine healing across Apple, AMD, NVIDIA, Qualcomm, and Intel, while QCM6490 FastRPC DMA-BUF reaches 50,201 tokens per second.",
+        "Compiling 10,000 English queries via 1-bit Bonsai-1.7B into durable WAIOS-SLS runs 161.6 million times faster at 4,999.8 times lower Jetson Thor INA238 shunt energy, backed by exhaustive 2^64 WebAssembly QF_BV, SynSense Xylo spiking parity, and 20 Lean plus 6 Kani proofs."
       ],
       "one_idea_sentences": [
         "Graphics chips from Apple, AMD, NVIDIA, and Qualcomm run one integer kernel and match bit for bit.",
@@ -522,21 +484,21 @@
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 0,
-          "cue": "[chime: opening three-point plain-language card — Liquid Silicon Phase 7: SKY130A GDSII, 2^32 SMT & Titans]",
+          "cue": "[chime: opening three-point plain-language card — Liquid Silicon Phase 9: 46,918-MOSFET SPICE & 5-Vendor Quorum]",
           "visual_sync": "Visual scene one: Card one glows amber beside four GPU nodes from Apple, AMD, NVIDIA, and Qualcomm converging through a nine-layer butterfly lattice onto digest 75c803d6."
         },
         {
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 5,
-          "cue": "[tone: key measurement highlight — 4.95 MB SKY130A GDSII (0 DRC/LVS) · Artix-7 177.71 MHz · 2^32 SMT · Titans 2.62× Thor J Cut]",
+          "cue": "[tone: key measurement highlight — 46,918-MOSFET SKY130A SPICE (498eb273…) · 5-Vendor 2-Fault Quorum · 161.6M× Bonsai->SLS · 2^64 QF_BV]",
           "visual_sync": "Visual scene two: Card two turns cyan as a flowing tensor stream solidifies into a compact lookup Mill Core labeled 53.0 times M3 Ultra speed and 42.1 times lower Thor shunt energy."
         },
         {
           "priority": 2,
           "rank_label": "Contextual",
           "at_sec": 10.5,
-          "cue": "[click: commit-gate & energy-class badge lock (Board Shunt & 4-Vendor GPU)]",
+          "cue": "[click: commit-gate & energy-class badge lock (Board Shunt, 5-Vendor GPU & Post-Layout SPICE)]",
           "visual_sync": "Visual scene three: Card three locks in emerald as four pre-staged causal branches resolve in 3.45 microseconds while unchosen bare-metal seL4 frames zeroize."
         },
         {
@@ -813,7 +775,7 @@
       "id": "sel4-heterogeneous-hil-consensus",
       "kind": "tv",
       "title": "Zero-Write Hardware-in-the-Loop Consensus Under seL4: Six-Engine QCM6490 Lockstep, Encrypted Dual-Ethos-U55 XIP, and Layer-2 Precision Time",
-      "short_title": "Horizon H64: 41-PD seL4, Adreno Wave-128 & 0 ns PPS0",
+      "short_title": "Horizon H65: 43-PD seL4, Zero-Copy QnnMem & DWMAC4 TSN",
       "easy_title": "Forty-One Safety Domains and Zero-Nanosecond Hardware Clock Triggers",
       "category": "Hardware, Silicon & OS",
       "wcag_level": "WCAG 2.2 AA",
@@ -821,26 +783,26 @@
       "symbol_license": "CC-BY-SA-4.0",
       "arasaac_embedded": false,
       "concept_ids": [
+        "concept:energy-to-correct-completion",
         "concept:commit-gate",
-        "concept:reported-j",
         "concept:source-sheet"
       ],
       "mulberry_symbols": [
+        {
+          "concept_id": "concept:energy-to-correct-completion",
+          "symbol_id": "mulberry:electricity",
+          "unicode": "⚡",
+          "core_word": "less",
+          "label": "energy to correct completion (J*)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
         {
           "concept_id": "concept:commit-gate",
           "symbol_id": "mulberry:security_gate",
           "unicode": "🛡️",
           "core_word": "stop",
           "label": "commit gate",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        },
-        {
-          "concept_id": "concept:reported-j",
-          "symbol_id": "mulberry:microchip",
-          "unicode": "🔲",
-          "core_word": "chip",
-          "label": "reported_j",
           "license": "CC-BY-SA-4.0",
           "source_url": "https://mulberrysymbols.org/"
         },
@@ -856,20 +818,20 @@
       ],
       "tawasol_symbols": [
         {
+          "concept_id": "concept:energy-to-correct-completion",
+          "symbol_id": "tawasol:electric_energy",
+          "unicode": "⚡",
+          "core_word": "power",
+          "label": "energy to correct completion (J*)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
           "concept_id": "concept:commit-gate",
           "symbol_id": "tawasol:safety_shield",
           "unicode": "🛡️",
           "core_word": "check",
           "label": "commit gate",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        },
-        {
-          "concept_id": "concept:reported-j",
-          "symbol_id": "tawasol:processor_chip",
-          "unicode": "🔲",
-          "core_word": "count",
-          "label": "reported_j",
           "license": "CC-BY-SA-4.0",
           "source_url": "https://globalsymbols.com/symbolsets/tawasol"
         },
@@ -884,9 +846,9 @@
         }
       ],
       "three_points_one_idea": [
-        "Thirty-seven isolated protection domains and three virtual machines under seL4 pass 12 of 12 cold reboots with 22 zero-write passive gates and 128 microjoules conserved to the exact integer.",
-        "On Qualcomm QCM6490, six distinct on-chip engines—ARM cores, Hexagon vector DSP, QNN neural containers, and Adreno GPU dot-product shaders—agree with zero-bit drift inside single-packet post-quantum-ready Ascon tunnels.",
-        "On Alif Ensemble E7 silicon, three-epoch AES-128 flash key rotation feeds two Ethos-U55 neural cores simultaneously in 432 cycles with hardware IEEE 1588 nanosecond timestamps and 144 Lean 4.36 theorems."
+        "Forty-three capability-isolated protection domains and three Stage-2 virtual machines under seL4 close 14-way Slot Q consensus across 744 of 744 cold-reboot rounds with 128 microjoules conserved to the exact integer.",
+        "On Qualcomm QCM6490, zero-copy DMA-BUF QnnMem shared-buffer registration accelerates a three-graph QnnContext pipeline 2.09 times while Adreno SubgroupBallot hardware reduction seals marker 0x88CF.",
+        "On Alif Ensemble E7 silicon, six-epoch AES-128 inline XIP key rotation feeds a ten-stage dual-Ethos-U55 Arm Vela graph alongside Synopsys DWMAC4 hardware TSN gate schedules (0x88D0) and 189 WaiosProofs Lean 4.36.0 theorems."
       ],
       "one_idea_sentences": [
         "Horizon H64 isolates 41 protection domains inside a 3.75-mebibyte seL4 microkernel image.",
@@ -901,21 +863,21 @@
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 0,
-          "cue": "[chime: opening three-point plain-language card — Horizon H64: 41-PD seL4, Adreno Wave-128 & 0 ns PPS0]",
+          "cue": "[chime: opening three-point plain-language card — Horizon H65: 43-PD seL4, Zero-Copy QnnMem & DWMAC4 TSN]",
           "visual_sync": "Visual scene one: Card one glows amber beside a 37-cell seL4 capability matrix where 22 passive gates shine emerald with read-only badges and a 128-microjoule conservation meter."
         },
         {
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 5,
-          "cue": "[tone: key measurement highlight — 41-PD 3.75 MiB seL4 (720/720 Rounds) · QnnContext 2.07× · 0 ns DWMAC4 PPS0 · 111/155 Proofs]",
+          "cue": "[tone: key measurement highlight — 43-PD seL4 (744/744 Rounds · Slot Q) · QnnMem 2.09× (0x88CF) · DWMAC4 TSN (0x88D0) · 189 Proofs]",
           "visual_sync": "Visual scene two: Card two turns cyan as six Qualcomm QCM6490 compute blocks—ARM cores, Hexagon HVX, QNN containers, and Adreno GPU—merge into zero-bit consensus."
         },
         {
           "priority": 2,
           "rank_label": "Contextual",
           "at_sec": 10.5,
-          "cue": "[click: commit-gate & energy-class badge lock (Board PMIC & seL4 Cinder Ledger)]",
+          "cue": "[click: commit-gate & energy-class badge lock (Board PMIC, Hardware TSN & seL4 Cinder Ledger)]",
           "visual_sync": "Visual scene three: Card three locks in emerald as Alif E7 rotates three AES-128 flash keys, runs dual Ethos-U55 cores in parallel, and stamps nine Layer-2 PTP frames."
         },
         {
@@ -1053,7 +1015,7 @@
       "id": "rust-to-lean-six-kernel-extraction",
       "kind": "tv",
       "title": "Closing the Specification-to-Binary Trust Gap: Zero-Axiom Rust-to-Lean Functional Extraction and Six-Kernel Proof Replay",
-      "short_title": "Zero-Axiom Rust-to-Lean & 6-Kernel Replay",
+      "short_title": "Zero-Axiom Rust-to-Lean, 6-Kernel Replay & Wave-12 Proofs",
       "easy_title": "Translating Real Rust Code Into Math Checked by Six Independent Referees",
       "category": "Reality Code Engine",
       "wcag_level": "WCAG 2.2 AA",
@@ -1105,9 +1067,9 @@
         }
       ],
       "three_points_one_idea": [
-        "Instead of hand-writing a separate math model that might drift from real code, Inria Charon and Aeneas translate actual no-std Rust compiler intermediate code into Lean 4 with zero opaque axioms.",
-        "All seven extracted Rust kernels are machine-checked for total panic-freedom, integer overflow safety, and exact mathematical refinement alongside constructive counterexamples where bounds break.",
-        "Every proof term is replayed from scratch across six independent verifiers—Lean paranoid, lean4lean, nanoda, con-leche, con-ron, and Lean default—across more than 58,600 declarations."
+        "Instead of hand-writing a separate math model that can drift from shipping code, Inria Charon and Aeneas translate actual no_std Rust compiler intermediate code into Lean 4.36.0 with zero opaque axioms.",
+        "Wave-12 expands the zero-axiom formal spine with UCB v1.2.0’s Lean rfl + Kani proof of N=64 (17,920-bit) MDL optimality, Liquid Silicon’s 20 choice-free Lean theorems + 6 Kani CBMC harnesses + 2^64 Wasm QF_BV proofs, and 189 Horizon H65 theorems.",
+        "Every Lean proof term replays from scratch across six independent verifiers—Lean paranoid, lean4lean, nanoda, con-leche, con-ron, and Lean default—inside networkless sandboxes."
       ],
       "one_idea_sentences": [
         "Usually scientists prove math on paper while programmers write separate code that might still crash.",
@@ -1122,21 +1084,21 @@
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 0,
-          "cue": "[chime: opening three-point plain-language card — Zero-Axiom Rust-to-Lean & 6-Kernel Replay]",
+          "cue": "[chime: opening three-point plain-language card — Zero-Axiom Rust-to-Lean, 6-Kernel Replay & Wave-12 Proofs]",
           "visual_sync": "Visual scene one: Card one glows amber as a Rust MIR code block streams through Charon and Aeneas into pure Lean 4 with a zero-opaque-axiom seal."
         },
         {
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 5,
-          "cue": "[tone: key measurement highlight — 7 Charon+Aeneas Rust MIR Proofs · 0 Opaque Axioms · 6/6 Independent Kernels]",
+          "cue": "[tone: key measurement highlight — 7 Charon+Aeneas MIR Proofs · 6/6 Kernels · 20 Liquid Lean + 6 Kani · 189 H65 · N=64 MDL rfl]",
           "visual_sync": "Visual scene two: Card two turns cyan as seven panic-free refinement checkmarks light up beside sharp boundary markers at 2 to the 24 plus 1 and 9-tap DSP48E2 overflow."
         },
         {
           "priority": 2,
           "rank_label": "Contextual",
           "at_sec": 10.5,
-          "cue": "[click: commit-gate & energy-class badge lock (Formal Extraction & 6-Kernel Proof)]",
+          "cue": "[click: commit-gate & energy-class badge lock (Formal Extraction, Kani CBMC & 6-Kernel Proof)]",
           "visual_sync": "Visual scene three: Card three locks in emerald as all six independent proof-kernel vertices—paranoid, lean4lean, nanoda, con-leche, con-ron, and default—flash green."
         },
         {
@@ -1154,7 +1116,7 @@
       "id": "software-automation-pipelines",
       "kind": "tv",
       "title": "Pipelines for Software Development & Maintenance Automation: Goal First, Substrate as Choice",
-      "short_title": "Software Automation: Goal First, Substrate Choice",
+      "short_title": "Software Automation: Goal First, UCB v1.2 & Proposition E4",
       "easy_title": "Put Software Goals First and Choose the Right Engine for Each Step",
       "category": "Reality Code Engine",
       "wcag_level": "WCAG 2.2 AA",
@@ -1162,30 +1124,12 @@
       "symbol_license": "CC-BY-SA-4.0",
       "arasaac_embedded": false,
       "concept_ids": [
-        "concept:deterministic-null",
-        "concept:cheapest-first-cascade",
         "concept:commit-gate",
-        "concept:receipt"
+        "concept:measured-j",
+        "concept:reported-j",
+        "concept:token"
       ],
       "mulberry_symbols": [
-        {
-          "concept_id": "concept:deterministic-null",
-          "symbol_id": "mulberry:clipboard_list",
-          "unicode": "📋",
-          "core_word": "table",
-          "label": "Deterministic Null (Shape D)",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        },
-        {
-          "concept_id": "concept:cheapest-first-cascade",
-          "symbol_id": "mulberry:stairs_down",
-          "unicode": "🪜",
-          "core_word": "first",
-          "label": "cheapest-first cascade",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        },
         {
           "concept_id": "concept:commit-gate",
           "symbol_id": "mulberry:security_gate",
@@ -1196,34 +1140,34 @@
           "source_url": "https://mulberrysymbols.org/"
         },
         {
-          "concept_id": "concept:receipt",
-          "symbol_id": "mulberry:receipt",
-          "unicode": "🧾",
-          "core_word": "write",
-          "label": "receipt",
+          "concept_id": "concept:measured-j",
+          "symbol_id": "mulberry:electric_plug",
+          "unicode": "🔌",
+          "core_word": "real",
+          "label": "measured_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:reported-j",
+          "symbol_id": "mulberry:microchip",
+          "unicode": "🔲",
+          "core_word": "chip",
+          "label": "reported_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:token",
+          "symbol_id": "mulberry:jigsaw_piece",
+          "unicode": "🧩",
+          "core_word": "word",
+          "label": "token",
           "license": "CC-BY-SA-4.0",
           "source_url": "https://mulberrysymbols.org/"
         }
       ],
       "tawasol_symbols": [
-        {
-          "concept_id": "concept:deterministic-null",
-          "symbol_id": "tawasol:lookup_table",
-          "unicode": "📋",
-          "core_word": "compare",
-          "label": "Deterministic Null (Shape D)",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        },
-        {
-          "concept_id": "concept:cheapest-first-cascade",
-          "symbol_id": "tawasol:step_ladder",
-          "unicode": "🪜",
-          "core_word": "easy",
-          "label": "cheapest-first cascade",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        },
         {
           "concept_id": "concept:commit-gate",
           "symbol_id": "tawasol:safety_shield",
@@ -1234,19 +1178,37 @@
           "source_url": "https://globalsymbols.com/symbolsets/tawasol"
         },
         {
-          "concept_id": "concept:receipt",
-          "symbol_id": "tawasol:written_receipt",
-          "unicode": "🧾",
-          "core_word": "keep",
-          "label": "receipt",
+          "concept_id": "concept:measured-j",
+          "symbol_id": "tawasol:power_plug",
+          "unicode": "🔌",
+          "core_word": "wire",
+          "label": "measured_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:reported-j",
+          "symbol_id": "tawasol:processor_chip",
+          "unicode": "🔲",
+          "core_word": "count",
+          "label": "reported_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:token",
+          "symbol_id": "tawasol:word_piece",
+          "unicode": "🧩",
+          "core_word": "piece",
+          "label": "token",
           "license": "CC-BY-SA-4.0",
           "source_url": "https://globalsymbols.com/symbolsets/tawasol"
         }
       ],
       "three_points_one_idea": [
-        "Automating software creation and upkeep is the engineering goal, while neural models, formal solvers, and exact state machines are substrate choices rather than the goal itself.",
-        "Autoregressive token loops inflate code volume over a thousandfold with eighty-five percent input-context overhead, saturating prompted benchmarks while finding only four point seven percent of unprompted hidden bugs.",
-        "Shrinking the stochastic surface into canonical program forms, isolated mutant gates, lookup cascades, and signed seventy-four-point-nine microjoule memory receipts locks execution across four processor architectures."
+        "Automating software creation and upkeep is the engineering goal, while UCB v1.2.0’s 17 crates, 286 grammars, ucb-cospan v1.1.0 link-time gates, and sub-16 ms LSP turn routine semantics into deterministic checks.",
+        "Autoregressive token loops inflate code volume over a thousandfold while finding only 4.7% of unprompted hidden bugs, whereas JouleDB v0.36.0 completes TPC-H SF=10 in 1.52 seconds across 116 MCP tools.",
+        "Proposition E4 (Kit #19 @ fab4cf5) tests 384 cold unstructured external GitHub PRs with G2–G5 disabled and records 3/384 = 0.78% (6.671 J Thor INA3221), proving upfront canonical Form structuring is essential."
       ],
       "one_idea_sentences": [
         "Automating software building and long-term repair is the real engineering goal.",
@@ -1261,14 +1223,14 @@
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 0,
-          "cue": "[chime: opening three-point plain-language card — Software Automation: Goal First, Substrate Choice]",
+          "cue": "[chime: opening three-point plain-language card — Software Automation: Goal First, UCB v1.2 & Proposition E4]",
           "visual_sync": "Visual scene one: Card one glows amber beside a rotating three-dimensional substrate spine where chaotic rose token blocks halt against an emerald specification barrier wall."
         },
         {
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 5,
-          "cue": "[tone: key measurement highlight — 4.7% Unprompted Gap · 183/183 ARC-3 · 74.90 µJ/Distinction]",
+          "cue": "[tone: key measurement highlight — Prop E4: 3/384 (0.78%) Cold Brownfield PRs vs 81.7% Structured · UCB v1.2 (286 Grammars) · JouleDB v0.36]",
           "visual_sync": "Visual scene two: Card two turns cyan as two hundred seventy grammar rings converge onto a canonical De Bruijn polyhedron at zero escaped syntax mutants."
         },
         {
@@ -3853,7 +3815,7 @@
       "id": "jouleos",
       "kind": "tv",
       "title": "The Search for JouleOS",
-      "short_title": "The Search for JouleOS",
+      "short_title": "The Search for JouleOS (43-PD Horizon H65 Spine)",
       "easy_title": "An Operating System Built for Strict Energy Budgets and Zero Kernel Drivers",
       "category": "Hardware, Silicon & OS",
       "wcag_level": "WCAG 2.2 AA",
@@ -3861,11 +3823,21 @@
       "symbol_license": "CC-BY-SA-4.0",
       "arasaac_embedded": false,
       "concept_ids": [
+        "concept:commit-gate",
         "concept:communication-tool-avalanche",
         "concept:energy-to-correct-completion",
         "concept:source-sheet"
       ],
       "mulberry_symbols": [
+        {
+          "concept_id": "concept:commit-gate",
+          "symbol_id": "mulberry:security_gate",
+          "unicode": "🛡️",
+          "core_word": "stop",
+          "label": "commit gate",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
         {
           "concept_id": "concept:communication-tool-avalanche",
           "symbol_id": "mulberry:radio_mast",
@@ -3896,6 +3868,15 @@
       ],
       "tawasol_symbols": [
         {
+          "concept_id": "concept:commit-gate",
+          "symbol_id": "tawasol:safety_shield",
+          "unicode": "🛡️",
+          "core_word": "check",
+          "label": "commit gate",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
           "concept_id": "concept:communication-tool-avalanche",
           "symbol_id": "tawasol:signal_tower",
           "unicode": "📡",
@@ -3924,9 +3905,9 @@
         }
       ],
       "three_points_one_idea": [
-        "Instead of bolting AI agents onto legacy kernels, twenty-six isolated user domains and three virtual machines run atop a mathematically checked microkernel with zero kernel-mode drivers.",
-        "Every driver, network parser, and signature check stays unprivileged in user space while live four-core microcontroller silicon and dual neural accelerators enforce hardware quorum.",
-        "Before any action commits, fifty-five formal proofs, post-quantum cryptographic seals, and seventy-eight-thousand-pair budget checks refuse uncertified or over-budget work."
+        "Instead of bolting AI agents onto legacy kernels, forty-three capability-isolated user domains and three virtual machines run atop a mathematically checked seL4 microkernel with zero kernel-mode drivers.",
+        "Zero-copy QCM6490 DMA-BUF QnnMem pipelines (0x88CF) and Alif Ensemble E7 six-epoch AES-128 ten-stage Vela neural graphs with DWMAC4 hardware TSN gate schedules (0x88D0) close 14-way Slot Q across 744 of 744 cold reboots.",
+        "Before any actuation commits, 189 WaiosProofs Lean 4.36.0 theorems, post-quantum cryptographic seals, and integer Cinder budget invariants refuse uncertified or over-budget work."
       ],
       "one_idea_sentences": [
         "This study explains an Operating System Built for Strict Energy Budgets and Zero Kernel Drivers.",
@@ -3942,14 +3923,14 @@
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 0,
-          "cue": "[chime: opening three-point plain-language card — The Search for JouleOS]",
+          "cue": "[chime: opening three-point plain-language card — The Search for JouleOS (43-PD Horizon H65 Spine)]",
           "visual_sync": "Visual scene one: Card one glows amber beside an emerald separation microkernel core keeping all twenty-six driver and parser domains isolated in user space."
         },
         {
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 5,
-          "cue": "[tone: key measurement highlight — 26-PD / 3-VM seL4 (0 Ring-0 LoC) · DK-E7 Quorum · 55 Proofs]",
+          "cue": "[tone: key measurement highlight — 43-PD / 3-VM seL4 (0 Ring-0 LoC) · Slot Q 744/744 Rounds · DWMAC4 TSN · 189 Proofs]",
           "visual_sync": "Visual scene two: Card two turns cyan as dual neural accelerator blocks and a four-core microcontroller cluster exchange bidirectional Ethernet quorum pulses."
         },
         {
@@ -4978,6 +4959,147 @@
     }
   ],
   "radio_episodes": [
+    {
+      "id": "ep26-post-layout-spice-h65-ucb-v1-2-mdl",
+      "number": 26,
+      "kind": "radio",
+      "title": "Episode 26: 46,918-MOSFET Post-Layout SPICE, 5-Vendor Silicon Quorum, Horizon H65 & the N=64 MDL Proof (UCB v1.2.0)",
+      "easy_title": "Ep 26: Episode 26: 46,918-MOSFET Post-Layout SPICE, 5-Vendor Silicon Quorum, Horizon H65 & the N=64 MDL Proof (UCB v1.2.0)",
+      "panel": [
+        "Elena",
+        "Marcus",
+        "Rohan",
+        "Claire"
+      ],
+      "wcag_level": "WCAG 2.2 AA",
+      "iso_standard": "ISO 24495-1:2023",
+      "symbol_license": "CC-BY-SA-4.0",
+      "arasaac_embedded": false,
+      "concept_ids": [
+        "concept:commit-gate",
+        "concept:receipt",
+        "concept:measured-j",
+        "concept:communication-tool-avalanche"
+      ],
+      "mulberry_symbols": [
+        {
+          "concept_id": "concept:commit-gate",
+          "symbol_id": "mulberry:security_gate",
+          "unicode": "🛡️",
+          "core_word": "stop",
+          "label": "commit gate",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:receipt",
+          "symbol_id": "mulberry:receipt",
+          "unicode": "🧾",
+          "core_word": "write",
+          "label": "receipt",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:measured-j",
+          "symbol_id": "mulberry:electric_plug",
+          "unicode": "🔌",
+          "core_word": "real",
+          "label": "measured_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:communication-tool-avalanche",
+          "symbol_id": "mulberry:radio_mast",
+          "unicode": "📡",
+          "core_word": "team",
+          "label": "Communication Tool Avalanche",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        }
+      ],
+      "tawasol_symbols": [
+        {
+          "concept_id": "concept:commit-gate",
+          "symbol_id": "tawasol:safety_shield",
+          "unicode": "🛡️",
+          "core_word": "check",
+          "label": "commit gate",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:receipt",
+          "symbol_id": "tawasol:written_receipt",
+          "unicode": "🧾",
+          "core_word": "keep",
+          "label": "receipt",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:measured-j",
+          "symbol_id": "tawasol:power_plug",
+          "unicode": "🔌",
+          "core_word": "wire",
+          "label": "measured_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:communication-tool-avalanche",
+          "symbol_id": "tawasol:signal_tower",
+          "unicode": "📡",
+          "core_word": "signal",
+          "label": "Communication Tool Avalanche",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        }
+      ],
+      "one_idea_sentences": [
+        "Episode 26 is a four-voice research conversation with Elena, Marcus, Rohan, Claire.",
+        "Topic in plain words: Elena, Marcus, Rohan, and Claire audit Phase-8/9 Liquid Silicon's 46,918-MOSFET SkyWater 130nm post-layout ngspice analog parity, 5-vendor 2-fault Byzantine silicon quorum, 161.6Mx Bonsai-1.7B English-to-SLS solidification, 43-PD Horizon H65 TSN gate schedules, and UCB v1.2.0's 17-crate 286-grammar N=64 MDL proof & Proposition E4.",
+        "Welcome back to OpenIE Research Radio!",
+        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
+        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
+      ],
+      "ranked_sound_cues": [
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 0,
+          "cue": "[broadcast tone: Episode 26 roundtable start — Elena, Marcus, Rohan, Claire]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 5.33,
+          "cue": "[citation cue @ 0:05 — EPISODE 26 · WAVE 12: 46,918-MOSFET SPICE, 5-Vendor Quorum, Horizon H65 & UCB v1.2.0 MDL Proof]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 97.722,
+          "cue": "[citation cue @ 1:37 — 46,918 MOSFETS · NGSPICE 47: 2,296/2,296 OpenRCX SPEF Nets · 256/256 Analog Pads Bit-Exact (498eb273…)]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 181.079,
+          "cue": "[citation cue @ 3:01 — 5-VENDOR QUORUM · 2-FAULT BFT: Apple · AMD · NVIDIA · Qualcomm · Intel Xeon AVX-512 + Vega 64]"
+        },
+        {
+          "priority": 3,
+          "rank_label": "Ambient",
+          "at_sec": 0,
+          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
+        }
+      ],
+      "source_sheet_slug": "liquid-silicon",
+      "source_sheet_url": "/sourcesheets/liquid-silicon/",
+      "braille_transcript_url": "/transcripts/ep26-post-layout-spice-h65-ucb-v1-2-mdl/"
+    },
     {
       "id": "ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa",
       "number": 25,
@@ -6171,155 +6293,16 @@
       "braille_transcript_url": "/transcripts/ep17-compiled-agency/"
     },
     {
-      "id": "ep01-global-literature-radar",
-      "number": 1,
+      "id": "ep16-unsiloeing-planetary-wai-commons",
+      "number": 16,
       "kind": "radio",
-      "title": "Live Global Radar — Open-Access Preprints vs. OpenIE Commit Gates",
-      "easy_title": "Ep 01: Live Global Radar — Open-Access Preprints vs. OpenIE Commit Gates",
-      "panel": [
-        "Elena",
-        "Marcus",
-        "Rohan"
-      ],
-      "wcag_level": "WCAG 2.2 AA",
-      "iso_standard": "ISO 24495-1:2023",
-      "symbol_license": "CC-BY-SA-4.0",
-      "arasaac_embedded": false,
-      "concept_ids": [
-        "concept:commit-gate",
-        "concept:communication-tool-avalanche",
-        "concept:token",
-        "concept:source-sheet"
-      ],
-      "mulberry_symbols": [
-        {
-          "concept_id": "concept:commit-gate",
-          "symbol_id": "mulberry:security_gate",
-          "unicode": "🛡️",
-          "core_word": "stop",
-          "label": "commit gate",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        },
-        {
-          "concept_id": "concept:communication-tool-avalanche",
-          "symbol_id": "mulberry:radio_mast",
-          "unicode": "📡",
-          "core_word": "team",
-          "label": "Communication Tool Avalanche",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        },
-        {
-          "concept_id": "concept:token",
-          "symbol_id": "mulberry:jigsaw_piece",
-          "unicode": "🧩",
-          "core_word": "word",
-          "label": "token",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        },
-        {
-          "concept_id": "concept:source-sheet",
-          "symbol_id": "mulberry:checklist_sheet",
-          "unicode": "📑",
-          "core_word": "check",
-          "label": "Source Sheet",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        }
-      ],
-      "tawasol_symbols": [
-        {
-          "concept_id": "concept:commit-gate",
-          "symbol_id": "tawasol:safety_shield",
-          "unicode": "🛡️",
-          "core_word": "check",
-          "label": "commit gate",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        },
-        {
-          "concept_id": "concept:communication-tool-avalanche",
-          "symbol_id": "tawasol:signal_tower",
-          "unicode": "📡",
-          "core_word": "signal",
-          "label": "Communication Tool Avalanche",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        },
-        {
-          "concept_id": "concept:token",
-          "symbol_id": "tawasol:word_piece",
-          "unicode": "🧩",
-          "core_word": "piece",
-          "label": "token",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        },
-        {
-          "concept_id": "concept:source-sheet",
-          "symbol_id": "tawasol:verified_list",
-          "unicode": "📑",
-          "core_word": "source",
-          "label": "Source Sheet",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        }
-      ],
-      "one_idea_sentences": [
-        "Episode 1 is a three-voice research conversation with Elena, Marcus, Rohan.",
-        "Topic in plain words: Elena, Marcus, and Rohan audit live 2026 arXiv, Europe PMC, OpenAlex, bioRxiv, and ClinicalTrials.gov feeds.",
-        "Welcome to the launch broadcast of OpenIE Research Radio!",
-        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
-        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
-      ],
-      "ranked_sound_cues": [
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 0,
-          "cue": "[broadcast tone: Episode 01 roundtable start — Elena, Marcus, Rohan]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 2.63,
-          "cue": "[citation cue @ 0:02 — [E]: Metered Commit Gates (KV260 11,428 pJ/cycle)]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 69.824,
-          "cue": "[citation cue @ 1:09 — [M]: TokenPowerBench: Power Consumption of LLM Inference (2026)]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 100.092,
-          "cue": "[citation cue @ 1:40 — reported_j: Joules per Token vs. Energy to Correct Completion]"
-        },
-        {
-          "priority": 3,
-          "rank_label": "Ambient",
-          "at_sec": 0,
-          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
-        }
-      ],
-      "source_sheet_slug": "gates",
-      "source_sheet_url": "/sourcesheets/gates/",
-      "braille_transcript_url": "/transcripts/ep01-global-literature-radar/"
-    },
-    {
-      "id": "ep02-communication-tool-avalanche",
-      "number": 2,
-      "kind": "radio",
-      "title": "The Communication Tool Avalanche — Quorum Ratchets, 1950–2026 AI Winters & DES-10",
-      "easy_title": "Ep 02: The Communication Tool Avalanche — Quorum Ratchets, 1950–2026 AI Winters & DES-10",
+      "title": "Ep 16 · Unsiloeing Science: One Canonical WAI1 Artifact Across 50 Languages, Accessibility, & The Commons",
+      "easy_title": "Ep 16: Unsiloeing Science: One Canonical WAI1 Artifact Across 50 Languages, Accessibility, & The Commons",
       "panel": [
         "Cecily",
-        "Liam",
-        "Kenji"
+        "Marcus",
+        "Kwame",
+        "Amara"
       ],
       "wcag_level": "WCAG 2.2 AA",
       "iso_standard": "ISO 24495-1:2023",
@@ -6327,8 +6310,9 @@
       "arasaac_embedded": false,
       "concept_ids": [
         "concept:commit-gate",
-        "concept:communication-tool-avalanche",
-        "concept:source-sheet"
+        "concept:receipt",
+        "concept:impedance-tax",
+        "concept:wai1-envelope"
       ],
       "mulberry_symbols": [
         {
@@ -6340,685 +6324,6 @@
           "license": "CC-BY-SA-4.0",
           "source_url": "https://mulberrysymbols.org/"
         },
-        {
-          "concept_id": "concept:communication-tool-avalanche",
-          "symbol_id": "mulberry:radio_mast",
-          "unicode": "📡",
-          "core_word": "team",
-          "label": "Communication Tool Avalanche",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        },
-        {
-          "concept_id": "concept:source-sheet",
-          "symbol_id": "mulberry:checklist_sheet",
-          "unicode": "📑",
-          "core_word": "check",
-          "label": "Source Sheet",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        }
-      ],
-      "tawasol_symbols": [
-        {
-          "concept_id": "concept:commit-gate",
-          "symbol_id": "tawasol:safety_shield",
-          "unicode": "🛡️",
-          "core_word": "check",
-          "label": "commit gate",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        },
-        {
-          "concept_id": "concept:communication-tool-avalanche",
-          "symbol_id": "tawasol:signal_tower",
-          "unicode": "📡",
-          "core_word": "signal",
-          "label": "Communication Tool Avalanche",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        },
-        {
-          "concept_id": "concept:source-sheet",
-          "symbol_id": "tawasol:verified_list",
-          "unicode": "📑",
-          "core_word": "source",
-          "label": "Source Sheet",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        }
-      ],
-      "one_idea_sentences": [
-        "Episode 2 is a three-voice research conversation with Cecily, Liam, Kenji.",
-        "Topic in plain words: Cecily, Liam, and Kenji trace externalized signal gates from Archaean nanopores to sub-millijoule digital enzymes.",
-        "Hello and welcome to Episode Two of OpenIE Research Radio!",
-        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
-        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
-      ],
-      "ranked_sound_cues": [
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 0,
-          "cue": "[broadcast tone: Episode 02 roundtable start — Cecily, Liam, Kenji]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 2.63,
-          "cue": "[citation cue @ 0:02 — [T]: The Communication Tool Avalanche (31 Lean 4 Theorems)]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 84.455,
-          "cue": "[citation cue @ 1:24 — [M]: Model CA-M1: Cooperative Quorum ATP Savings]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 124.18,
-          "cue": "[citation cue @ 2:04 — [M]: Model CA-M2: Cyanobacterial SepJ Circuit-Breaker]"
-        },
-        {
-          "priority": 3,
-          "rank_label": "Ambient",
-          "at_sec": 0,
-          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
-        }
-      ],
-      "source_sheet_slug": "communication-avalanche",
-      "source_sheet_url": "/sourcesheets/communication-avalanche/",
-      "braille_transcript_url": "/transcripts/ep02-communication-tool-avalanche/"
-    },
-    {
-      "id": "ep03-rce-world-coding",
-      "number": 3,
-      "kind": "radio",
-      "title": "World Coding — The Reality Code Engine, FormJEPA/FormEBM & 40/40 Verified Repair",
-      "easy_title": "Ep 03: World Coding — The Reality Code Engine, FormJEPA/FormEBM & 40/40 Verified Repair",
-      "panel": [
-        "Priya",
-        "Nia",
-        "Devon"
-      ],
-      "wcag_level": "WCAG 2.2 AA",
-      "iso_standard": "ISO 24495-1:2023",
-      "symbol_license": "CC-BY-SA-4.0",
-      "arasaac_embedded": false,
-      "concept_ids": [
-        "concept:energy-to-correct-completion",
-        "concept:reality-code-engine",
-        "concept:source-sheet"
-      ],
-      "mulberry_symbols": [
-        {
-          "concept_id": "concept:energy-to-correct-completion",
-          "symbol_id": "mulberry:electricity",
-          "unicode": "⚡",
-          "core_word": "less",
-          "label": "energy to correct completion (J*)",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        },
-        {
-          "concept_id": "concept:reality-code-engine",
-          "symbol_id": "mulberry:gear_cog",
-          "unicode": "⚙️",
-          "core_word": "one",
-          "label": "Reality Code Engine (RCE)",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        },
-        {
-          "concept_id": "concept:source-sheet",
-          "symbol_id": "mulberry:checklist_sheet",
-          "unicode": "📑",
-          "core_word": "check",
-          "label": "Source Sheet",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        }
-      ],
-      "tawasol_symbols": [
-        {
-          "concept_id": "concept:energy-to-correct-completion",
-          "symbol_id": "tawasol:electric_energy",
-          "unicode": "⚡",
-          "core_word": "power",
-          "label": "energy to correct completion (J*)",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        },
-        {
-          "concept_id": "concept:reality-code-engine",
-          "symbol_id": "tawasol:code_engine",
-          "unicode": "⚙️",
-          "core_word": "plan",
-          "label": "Reality Code Engine (RCE)",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        },
-        {
-          "concept_id": "concept:source-sheet",
-          "symbol_id": "tawasol:verified_list",
-          "unicode": "📑",
-          "core_word": "source",
-          "label": "Source Sheet",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        }
-      ],
-      "one_idea_sentences": [
-        "Episode 3 is a three-voice research conversation with Priya, Nia, Devon.",
-        "Topic in plain words: Priya, Nia, and Devon examine state-machine Forms, 8.42M FormJEPA-v1, compiler payback N*, and why Rung F stayed in observe mode.",
-        "Welcome to Episode Three of OpenIE Research Radio!",
-        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
-        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
-      ],
-      "ranked_sound_cues": [
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 0,
-          "cue": "[broadcast tone: Episode 03 roundtable start — Priya, Nia, Devon]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 2.63,
-          "cue": "[citation cue @ 0:02 — [T]: The Reality Code Engine (5,537 Lean 4 Constants)]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 44.512,
-          "cue": "[citation cue @ 0:44 — [M]: RCE-JEPA: Proposer Suggests, Checker Decides]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 93.448,
-          "cue": "[citation cue @ 1:33 — reported_j: FormJEPA-v1 (8.42M) & FormEBM-v2 (5.85M)]"
-        },
-        {
-          "priority": 3,
-          "rank_label": "Ambient",
-          "at_sec": 0,
-          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
-        }
-      ],
-      "source_sheet_slug": "rce",
-      "source_sheet_url": "/sourcesheets/rce/",
-      "braille_transcript_url": "/transcripts/ep03-rce-world-coding/"
-    },
-    {
-      "id": "ep04-deterministic-null-satb",
-      "number": 4,
-      "kind": "radio",
-      "title": "Deterministic Null & SATB — Pre-Registered Baselines and INA238 Shunt Rails vs. RAPL",
-      "easy_title": "Ep 04: Deterministic Null & SATB — Pre-Registered Baselines and INA238 Shunt Rails vs. RAPL",
-      "panel": [
-        "Elena",
-        "Marcus",
-        "Tariq"
-      ],
-      "wcag_level": "WCAG 2.2 AA",
-      "iso_standard": "ISO 24495-1:2023",
-      "symbol_license": "CC-BY-SA-4.0",
-      "arasaac_embedded": false,
-      "concept_ids": [
-        "concept:measured-j",
-        "concept:reported-j",
-        "concept:source-sheet"
-      ],
-      "mulberry_symbols": [
-        {
-          "concept_id": "concept:measured-j",
-          "symbol_id": "mulberry:electric_plug",
-          "unicode": "🔌",
-          "core_word": "real",
-          "label": "measured_j",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        },
-        {
-          "concept_id": "concept:reported-j",
-          "symbol_id": "mulberry:microchip",
-          "unicode": "🔲",
-          "core_word": "chip",
-          "label": "reported_j",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        },
-        {
-          "concept_id": "concept:source-sheet",
-          "symbol_id": "mulberry:checklist_sheet",
-          "unicode": "📑",
-          "core_word": "check",
-          "label": "Source Sheet",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        }
-      ],
-      "tawasol_symbols": [
-        {
-          "concept_id": "concept:measured-j",
-          "symbol_id": "tawasol:power_plug",
-          "unicode": "🔌",
-          "core_word": "wire",
-          "label": "measured_j",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        },
-        {
-          "concept_id": "concept:reported-j",
-          "symbol_id": "tawasol:processor_chip",
-          "unicode": "🔲",
-          "core_word": "count",
-          "label": "reported_j",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        },
-        {
-          "concept_id": "concept:source-sheet",
-          "symbol_id": "tawasol:verified_list",
-          "unicode": "📑",
-          "core_word": "source",
-          "label": "Source Sheet",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        }
-      ],
-      "one_idea_sentences": [
-        "Episode 4 is a three-voice research conversation with Elena, Marcus, Tariq.",
-        "Topic in plain words: Elena, Marcus, and Tariq audit Bitcoin-anchored Shape-D controls, Jetson AGX Thor shunts, and 89.88% Kepler attribution errors.",
-        "Welcome back to Episode Four of OpenIE Research Radio!",
-        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
-        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
-      ],
-      "ranked_sound_cues": [
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 0,
-          "cue": "[broadcast tone: Episode 04 roundtable start — Elena, Marcus, Tariq]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 2.63,
-          "cue": "[citation cue @ 0:02 — [M]: Deterministic Null (Pre-Registered Shape-D Control)]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 99.904,
-          "cue": "[citation cue @ 1:39 — [M]: Track-A vs. Open Benchmarks (+45.80 to +95.00 pp)]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 155.851,
-          "cue": "[citation cue @ 2:35 — measured_j: SATB Harness Across 5 Silicon & OS Archetypes]"
-        },
-        {
-          "priority": 3,
-          "rank_label": "Ambient",
-          "at_sec": 0,
-          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
-        }
-      ],
-      "source_sheet_slug": "deterministic-null",
-      "source_sheet_url": "/sourcesheets/deterministic-null/",
-      "braille_transcript_url": "/transcripts/ep04-deterministic-null-satb/"
-    },
-    {
-      "id": "ep05-game-engines-everywhere",
-      "number": 5,
-      "kind": "radio",
-      "title": "Writing a Game Once — Q32.32 Lockstep, DirectX 12/Metal/Vulkan & Closing GE-H1..H9",
-      "easy_title": "Ep 05: Writing a Game Once — Q32.32 Lockstep, DirectX 12/Metal/Vulkan & Closing GE-H1..H9",
-      "panel": [
-        "Mei",
-        "Liam",
-        "Malik"
-      ],
-      "wcag_level": "WCAG 2.2 AA",
-      "iso_standard": "ISO 24495-1:2023",
-      "symbol_license": "CC-BY-SA-4.0",
-      "arasaac_embedded": false,
-      "concept_ids": [
-        "concept:energy-to-correct-completion",
-        "concept:source-sheet"
-      ],
-      "mulberry_symbols": [
-        {
-          "concept_id": "concept:energy-to-correct-completion",
-          "symbol_id": "mulberry:electricity",
-          "unicode": "⚡",
-          "core_word": "less",
-          "label": "energy to correct completion (J*)",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        },
-        {
-          "concept_id": "concept:source-sheet",
-          "symbol_id": "mulberry:checklist_sheet",
-          "unicode": "📑",
-          "core_word": "check",
-          "label": "Source Sheet",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        }
-      ],
-      "tawasol_symbols": [
-        {
-          "concept_id": "concept:energy-to-correct-completion",
-          "symbol_id": "tawasol:electric_energy",
-          "unicode": "⚡",
-          "core_word": "power",
-          "label": "energy to correct completion (J*)",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        },
-        {
-          "concept_id": "concept:source-sheet",
-          "symbol_id": "tawasol:verified_list",
-          "unicode": "📑",
-          "core_word": "source",
-          "label": "Source Sheet",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        }
-      ],
-      "one_idea_sentences": [
-        "Episode 5 is a three-voice research conversation with Mei, Liam, Malik.",
-        "Topic in plain words: Mei, Liam, and Malik map where bit-exact Q32.32 replay ends, where GPU tolerance begins, and why std::sin diverges in 10 ticks.",
-        "Welcome to Episode Five of OpenIE Research Radio!",
-        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
-        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
-      ],
-      "ranked_sound_cues": [
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 0,
-          "cue": "[broadcast tone: Episode 05 roundtable start — Mei, Liam, Malik]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 2.63,
-          "cue": "[citation cue @ 0:02 — [E]: Writing a Game Once (All 9 Suites GE-H1..GE-H9 Executed)]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 40.875,
-          "cue": "[citation cue @ 0:40 — GE-H2 & GE-H7: 3-OS std::sin Diverges at Ticks 10–37; FMA at Tick 192]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 100.822,
-          "cue": "[citation cue @ 1:40 — GE-H1 & GE-H8: 0/25,500 Q32.32 Mismatches & 44.6 KB 1-Hour Replay]"
-        },
-        {
-          "priority": 3,
-          "rank_label": "Ambient",
-          "at_sec": 0,
-          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
-        }
-      ],
-      "source_sheet_slug": "game-engines",
-      "source_sheet_url": "/sourcesheets/game-engines/",
-      "braille_transcript_url": "/transcripts/ep05-game-engines-everywhere/"
-    },
-    {
-      "id": "ep06-lut6-metabolic-jouleos",
-      "number": 6,
-      "kind": "radio",
-      "title": "Downward LUT6 Compilation, MEI-JCP Sovereign Hardware Tags & JouleOS",
-      "easy_title": "Ep 06: Downward LUT6 Compilation, MEI-JCP Sovereign Hardware Tags & JouleOS",
-      "panel": [
-        "Misha",
-        "Sean",
-        "Claire"
-      ],
-      "wcag_level": "WCAG 2.2 AA",
-      "iso_standard": "ISO 24495-1:2023",
-      "symbol_license": "CC-BY-SA-4.0",
-      "arasaac_embedded": false,
-      "concept_ids": [
-        "concept:cheapest-first-cascade",
-        "concept:codon-lookup-nucleus",
-        "concept:source-sheet"
-      ],
-      "mulberry_symbols": [
-        {
-          "concept_id": "concept:cheapest-first-cascade",
-          "symbol_id": "mulberry:stairs_down",
-          "unicode": "🪜",
-          "core_word": "first",
-          "label": "cheapest-first cascade",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        },
-        {
-          "concept_id": "concept:codon-lookup-nucleus",
-          "symbol_id": "mulberry:grid_cells",
-          "unicode": "🧬",
-          "core_word": "grid",
-          "label": "64-Codon Lookup Nucleus",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        },
-        {
-          "concept_id": "concept:source-sheet",
-          "symbol_id": "mulberry:checklist_sheet",
-          "unicode": "📑",
-          "core_word": "check",
-          "label": "Source Sheet",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        }
-      ],
-      "tawasol_symbols": [
-        {
-          "concept_id": "concept:cheapest-first-cascade",
-          "symbol_id": "tawasol:step_ladder",
-          "unicode": "🪜",
-          "core_word": "easy",
-          "label": "cheapest-first cascade",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        },
-        {
-          "concept_id": "concept:codon-lookup-nucleus",
-          "symbol_id": "tawasol:code_grid",
-          "unicode": "🧬",
-          "core_word": "small",
-          "label": "64-Codon Lookup Nucleus",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        },
-        {
-          "concept_id": "concept:source-sheet",
-          "symbol_id": "tawasol:verified_list",
-          "unicode": "📑",
-          "core_word": "source",
-          "label": "Source Sheet",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        }
-      ],
-      "one_idea_sentences": [
-        "Episode 6 is a three-voice research conversation with Misha, Sean, Claire.",
-        "Topic in plain words: Misha, Sean, and Claire examine 970 MB NVMe MoE streaming, 81-RAMB36E2 LUT6 fabrics, 32x24 mm PCB tags, and JouleOS.",
-        "Welcome back to Episode Six of OpenIE Research Radio!",
-        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
-        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
-      ],
-      "ranked_sound_cues": [
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 0,
-          "cue": "[broadcast tone: Episode 06 roundtable start — Misha, Sean, Claire]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 2.63,
-          "cue": "[citation cue @ 0:02 — [M]: Downward LUT6 Compilation (Mixture of Limits)]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 46.15,
-          "cue": "[citation cue @ 0:46 — [E]: Spell Check is Global & Latency Cadence Model]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 97.328,
-          "cue": "[citation cue @ 1:37 — reported_j: Qwen3.6-35B-A3B in 970.0 MB RAM (1.47% FP16)]"
-        },
-        {
-          "priority": 3,
-          "rank_label": "Ambient",
-          "at_sec": 0,
-          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
-        }
-      ],
-      "source_sheet_slug": "lut-adapt",
-      "source_sheet_url": "/sourcesheets/lut-adapt/",
-      "braille_transcript_url": "/transcripts/ep06-lut6-metabolic-jouleos/"
-    },
-    {
-      "id": "ep07-time-as-an-index",
-      "number": 7,
-      "kind": "radio",
-      "title": "Time as an Index — Closed Timelike Curves, Hellman T·M² = N² & Salted Horizons",
-      "easy_title": "Ep 07: Time as an Index — Closed Timelike Curves, Hellman T·M² = N² & Salted Horizons",
-      "panel": [
-        "Amara",
-        "Nia",
-        "Arthur"
-      ],
-      "wcag_level": "WCAG 2.2 AA",
-      "iso_standard": "ISO 24495-1:2023",
-      "symbol_license": "CC-BY-SA-4.0",
-      "arasaac_embedded": false,
-      "concept_ids": [
-        "concept:energy-to-correct-completion",
-        "concept:source-sheet"
-      ],
-      "mulberry_symbols": [
-        {
-          "concept_id": "concept:energy-to-correct-completion",
-          "symbol_id": "mulberry:electricity",
-          "unicode": "⚡",
-          "core_word": "less",
-          "label": "energy to correct completion (J*)",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        },
-        {
-          "concept_id": "concept:source-sheet",
-          "symbol_id": "mulberry:checklist_sheet",
-          "unicode": "📑",
-          "core_word": "check",
-          "label": "Source Sheet",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        }
-      ],
-      "tawasol_symbols": [
-        {
-          "concept_id": "concept:energy-to-correct-completion",
-          "symbol_id": "tawasol:electric_energy",
-          "unicode": "⚡",
-          "core_word": "power",
-          "label": "energy to correct completion (J*)",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        },
-        {
-          "concept_id": "concept:source-sheet",
-          "symbol_id": "tawasol:verified_list",
-          "unicode": "📑",
-          "core_word": "source",
-          "label": "Source Sheet",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        }
-      ],
-      "one_idea_sentences": [
-        "Episode 7 is a three-voice research conversation with Amara, Nia, Arthur.",
-        "Topic in plain words: Amara, Nia, and Arthur explore PSPACE time loops, 31 Lean 4 theorems, 65,536 SHA-256 spectral runs, and salted horizons.",
-        "Welcome to Episode Seven of OpenIE Research Radio!",
-        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
-        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
-      ],
-      "ranked_sound_cues": [
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 0,
-          "cue": "[broadcast tone: Episode 07 roundtable start — Amara, Nia, Arthur]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 2.63,
-          "cue": "[citation cue @ 0:02 — [T]: Time as an Index (31 Lean 4.36.0 Theorems, 0 sorry)]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 80.241,
-          "cue": "[citation cue @ 1:20 — [T]: CTC Complexity Collapse vs. Information-Theoretic Secrecy]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 153.972,
-          "cue": "[citation cue @ 2:33 — [E]: F5 Spectral Falsifier on 65,536 SHA-256 Digests]"
-        },
-        {
-          "priority": 3,
-          "rank_label": "Ambient",
-          "at_sec": 0,
-          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
-        }
-      ],
-      "source_sheet_slug": "time-as-an-index",
-      "source_sheet_url": "/sourcesheets/time-as-an-index/",
-      "braille_transcript_url": "/transcripts/ep07-time-as-an-index/"
-    },
-    {
-      "id": "ep08-idea-foundry-redteam",
-      "number": 8,
-      "kind": "radio",
-      "title": "The Idea Foundry Live — Pitching, Red-Teaming & Pilot-Testing 6 New Research Topics",
-      "easy_title": "Ep 08: The Idea Foundry Live — Pitching, Red-Teaming & Pilot-Testing 6 New Research Topics",
-      "panel": [
-        "Mateo",
-        "Marcus",
-        "Kwame"
-      ],
-      "wcag_level": "WCAG 2.2 AA",
-      "iso_standard": "ISO 24495-1:2023",
-      "symbol_license": "CC-BY-SA-4.0",
-      "arasaac_embedded": false,
-      "concept_ids": [
-        "concept:receipt",
-        "concept:reported-j",
-        "concept:source-sheet"
-      ],
-      "mulberry_symbols": [
         {
           "concept_id": "concept:receipt",
           "symbol_id": "mulberry:receipt",
@@ -7029,272 +6334,20 @@
           "source_url": "https://mulberrysymbols.org/"
         },
         {
-          "concept_id": "concept:reported-j",
-          "symbol_id": "mulberry:microchip",
-          "unicode": "🔲",
-          "core_word": "chip",
-          "label": "reported_j",
+          "concept_id": "concept:impedance-tax",
+          "symbol_id": "mulberry:document_text",
+          "unicode": "📄",
+          "core_word": "extra",
+          "label": "impedance tax",
           "license": "CC-BY-SA-4.0",
           "source_url": "https://mulberrysymbols.org/"
         },
         {
-          "concept_id": "concept:source-sheet",
-          "symbol_id": "mulberry:checklist_sheet",
-          "unicode": "📑",
-          "core_word": "check",
-          "label": "Source Sheet",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        }
-      ],
-      "tawasol_symbols": [
-        {
-          "concept_id": "concept:receipt",
-          "symbol_id": "tawasol:written_receipt",
-          "unicode": "🧾",
-          "core_word": "keep",
-          "label": "receipt",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        },
-        {
-          "concept_id": "concept:reported-j",
-          "symbol_id": "tawasol:processor_chip",
-          "unicode": "🔲",
-          "core_word": "count",
-          "label": "reported_j",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        },
-        {
-          "concept_id": "concept:source-sheet",
-          "symbol_id": "tawasol:verified_list",
-          "unicode": "📑",
-          "core_word": "source",
-          "label": "Source Sheet",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        }
-      ],
-      "one_idea_sentences": [
-        "Episode 8 is a three-voice research conversation with Mateo, Marcus, Kwame.",
-        "Topic in plain words: Mateo, Marcus, and Kwame audit 4 promoted pilots, 1 INA238 hardware hold, and 1 neural router crushed 63.7x by Shape D.",
-        "Welcome to Episode Eight — the season-launch finale of OpenIE Research Radio!",
-        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
-        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
-      ],
-      "ranked_sound_cues": [
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 0,
-          "cue": "[broadcast tone: Episode 08 roundtable start — Mateo, Marcus, Kwame]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 2.63,
-          "cue": "[citation cue @ 0:02 — 0.977s RUN: Autonomous 6-Topic Linux RAPL Pilot Suite]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 76.655,
-          "cue": "[citation cue @ 1:16 — PROMOTED: TF-2026-01: Conformal Prefix-LUT6 Early-Exit Gate]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 113.032,
-          "cue": "[citation cue @ 1:53 — PROMOTED: TF-2026-02: SepJ Quorum Circuit Breaker (4/4 Isolated)]"
-        },
-        {
-          "priority": 3,
-          "rank_label": "Ambient",
-          "at_sec": 0,
-          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
-        }
-      ],
-      "source_sheet_slug": "satb-harness",
-      "source_sheet_url": "/sourcesheets/satb-harness/",
-      "braille_transcript_url": "/transcripts/ep08-idea-foundry-redteam/"
-    },
-    {
-      "id": "ep09-avalanche-ratchet-desk",
-      "number": 9,
-      "kind": "radio",
-      "title": "OpenIE Avalanche Desk: The Nine Rungs and Crossing the Compilation Threshold",
-      "easy_title": "Ep 09: OpenIE Avalanche Desk: The Nine Rungs and Crossing the Compilation Threshold",
-      "panel": [
-        "Amara",
-        "Marcus",
-        "Kenji"
-      ],
-      "wcag_level": "WCAG 2.2 AA",
-      "iso_standard": "ISO 24495-1:2023",
-      "symbol_license": "CC-BY-SA-4.0",
-      "arasaac_embedded": false,
-      "concept_ids": [
-        "concept:measured-j",
-        "concept:communication-tool-avalanche",
-        "concept:source-sheet"
-      ],
-      "mulberry_symbols": [
-        {
-          "concept_id": "concept:measured-j",
-          "symbol_id": "mulberry:electric_plug",
-          "unicode": "🔌",
-          "core_word": "real",
-          "label": "measured_j",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        },
-        {
-          "concept_id": "concept:communication-tool-avalanche",
-          "symbol_id": "mulberry:radio_mast",
-          "unicode": "📡",
-          "core_word": "team",
-          "label": "Communication Tool Avalanche",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        },
-        {
-          "concept_id": "concept:source-sheet",
-          "symbol_id": "mulberry:checklist_sheet",
-          "unicode": "📑",
-          "core_word": "check",
-          "label": "Source Sheet",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        }
-      ],
-      "tawasol_symbols": [
-        {
-          "concept_id": "concept:measured-j",
-          "symbol_id": "tawasol:power_plug",
-          "unicode": "🔌",
-          "core_word": "wire",
-          "label": "measured_j",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        },
-        {
-          "concept_id": "concept:communication-tool-avalanche",
-          "symbol_id": "tawasol:signal_tower",
-          "unicode": "📡",
-          "core_word": "signal",
-          "label": "Communication Tool Avalanche",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        },
-        {
-          "concept_id": "concept:source-sheet",
-          "symbol_id": "tawasol:verified_list",
-          "unicode": "📑",
-          "core_word": "source",
-          "label": "Source Sheet",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        }
-      ],
-      "one_idea_sentences": [
-        "Episode 9 is a three-voice research conversation with Amara, Marcus, Kenji.",
-        "Topic in plain words: Amara, Marcus, and Kenji trace 3.8 billion years of signaling ratchets, why Rung 5 Tool Use stalls, and how downward compilation unlocks Rungs 6–9.",
-        "Welcome to the OpenIE Avalanche Desk on OpenIE Research Radio!",
-        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
-        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
-      ],
-      "ranked_sound_cues": [
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 0,
-          "cue": "[broadcast tone: Episode 09 roundtable start — Amara, Marcus, Kenji]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 2.63,
-          "cue": "[citation cue @ 0:02 — DESK 01: OpenIE Avalanche Desk (avalanche.openie.dev)]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 61.374,
-          "cue": "[citation cue @ 1:01 — [T]: The Communication Tool Avalanche (45 Lean 4.36.0 Theorems)]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 88.404,
-          "cue": "[citation cue @ 1:28 — [M]: Biological Gate Controls (CA-M1 & CA-M2)]"
-        },
-        {
-          "priority": 3,
-          "rank_label": "Ambient",
-          "at_sec": 0,
-          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
-        }
-      ],
-      "source_sheet_slug": "eco-avalanche",
-      "source_sheet_url": "/sourcesheets/eco-avalanche/",
-      "braille_transcript_url": "/transcripts/ep09-avalanche-ratchet-desk/"
-    },
-    {
-      "id": "ep10-stack-three-altitudes-desk",
-      "number": 10,
-      "kind": "radio",
-      "title": "OpenIE Stack Desk: Shannon, von Neumann, and Hurwicz on One Substrate",
-      "easy_title": "Ep 10: OpenIE Stack Desk: Shannon, von Neumann, and Hurwicz on One Substrate",
-      "panel": [
-        "Elena",
-        "Liam",
-        "Arthur"
-      ],
-      "wcag_level": "WCAG 2.2 AA",
-      "iso_standard": "ISO 24495-1:2023",
-      "symbol_license": "CC-BY-SA-4.0",
-      "arasaac_embedded": false,
-      "concept_ids": [
-        "concept:commit-gate",
-        "concept:landauer-bound",
-        "concept:plateau",
-        "concept:source-sheet"
-      ],
-      "mulberry_symbols": [
-        {
-          "concept_id": "concept:commit-gate",
-          "symbol_id": "mulberry:security_gate",
-          "unicode": "🛡️",
-          "core_word": "stop",
-          "label": "commit gate",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        },
-        {
-          "concept_id": "concept:landauer-bound",
-          "symbol_id": "mulberry:thermometer",
-          "unicode": "🌡️",
-          "core_word": "heat",
-          "label": "Landauer bound",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        },
-        {
-          "concept_id": "concept:plateau",
-          "symbol_id": "mulberry:finish_flag",
-          "unicode": "🏁",
-          "core_word": "done",
-          "label": "plateau",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        },
-        {
-          "concept_id": "concept:source-sheet",
-          "symbol_id": "mulberry:checklist_sheet",
-          "unicode": "📑",
-          "core_word": "check",
-          "label": "Source Sheet",
+          "concept_id": "concept:wai1-envelope",
+          "symbol_id": "mulberry:envelope_sealed",
+          "unicode": "✉️",
+          "core_word": "wrap",
+          "label": "WAI1 Envelope",
           "license": "CC-BY-SA-4.0",
           "source_url": "https://mulberrysymbols.org/"
         }
@@ -7310,37 +6363,37 @@
           "source_url": "https://globalsymbols.com/symbolsets/tawasol"
         },
         {
-          "concept_id": "concept:landauer-bound",
-          "symbol_id": "tawasol:heat_limit",
-          "unicode": "🌡️",
-          "core_word": "small",
-          "label": "Landauer bound",
+          "concept_id": "concept:receipt",
+          "symbol_id": "tawasol:written_receipt",
+          "unicode": "🧾",
+          "core_word": "keep",
+          "label": "receipt",
           "license": "CC-BY-SA-4.0",
           "source_url": "https://globalsymbols.com/symbolsets/tawasol"
         },
         {
-          "concept_id": "concept:plateau",
-          "symbol_id": "tawasol:finish_line",
-          "unicode": "🏁",
-          "core_word": "enough",
-          "label": "plateau",
+          "concept_id": "concept:impedance-tax",
+          "symbol_id": "tawasol:paper_document",
+          "unicode": "📄",
+          "core_word": "work",
+          "label": "impedance tax",
           "license": "CC-BY-SA-4.0",
           "source_url": "https://globalsymbols.com/symbolsets/tawasol"
         },
         {
-          "concept_id": "concept:source-sheet",
-          "symbol_id": "tawasol:verified_list",
-          "unicode": "📑",
-          "core_word": "source",
-          "label": "Source Sheet",
+          "concept_id": "concept:wai1-envelope",
+          "symbol_id": "tawasol:signed_envelope",
+          "unicode": "✉️",
+          "core_word": "sign",
+          "label": "WAI1 Envelope",
           "license": "CC-BY-SA-4.0",
           "source_url": "https://globalsymbols.com/symbolsets/tawasol"
         }
       ],
       "one_idea_sentences": [
-        "Episode 10 is a three-voice research conversation with Elena, Liam, Arthur.",
-        "Topic in plain words: Elena, Liam, and Arthur show how information theory, game theory, and mechanism design lock together when computation pays joules.",
-        "Welcome to the OpenIE Stack Desk on OpenIE Research Radio!",
+        "Episode 16 is a four-voice research conversation with Cecily, Marcus, Kwame, Amara.",
+        "Topic in plain words: Cecily, Marcus, Amara, and Kwame unpack the 8-field openie-artifact-v1 schema, WAI1 BLAKE3/Ed25519 envelopes, 50-language COMET/LaBSE/chrF++ gates, CC0 WCAG 2.2 AA Easy-Read/AD/SKOS AAC projections, and 1,991 prior-art disclosures in The Commons.",
+        "Welcome to Episode Sixteen of OpenIE Research Radio!",
         "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
         "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
       ],
@@ -7349,25 +6402,25 @@
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 0,
-          "cue": "[broadcast tone: Episode 10 roundtable start — Elena, Liam, Arthur]"
+          "cue": "[broadcast tone: Episode 16 roundtable start — Cecily, Marcus, Kwame, Amara]"
         },
         {
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 2.63,
-          "cue": "[citation cue @ 0:02 — DESK 02: OpenIE Stack Desk (stack.openie.dev)]"
+          "cue": "[citation cue @ 0:02 — BLUEPRINT · CC0: Unsiloeing the OpenIE Ecosystem (/blueprint/)]"
         },
         {
           "priority": 1,
           "rank_label": "Essential",
-          "at_sec": 41.756,
-          "cue": "[citation cue @ 0:41 — [T]: Thermodynamic Bounds and an Optimal Tempo]"
+          "at_sec": 60.884,
+          "cue": "[citation cue @ 1:00 — WAI1 · BLAKE3: Byte-Conforming WAI1 Envelope & Ed25519 Receipt]"
         },
         {
           "priority": 1,
           "rank_label": "Essential",
-          "at_sec": 99.875,
-          "cue": "[citation cue @ 1:39 — measured_j: Metered Commit Gate as Hurwicz Mechanism (11,428 pJ)]"
+          "at_sec": 174.664,
+          "cue": "[citation cue @ 2:54 — 2-STRIKE HALT: Zero-Human Gate: flagged_do_not_ship on Strike 2]"
         },
         {
           "priority": 3,
@@ -7376,474 +6429,9 @@
           "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
         }
       ],
-      "source_sheet_slug": "eco-stack",
-      "source_sheet_url": "/sourcesheets/eco-stack/",
-      "braille_transcript_url": "/transcripts/ep10-stack-three-altitudes-desk/"
-    },
-    {
-      "id": "ep11-compute-joule-substrate-desk",
-      "number": 11,
-      "kind": "radio",
-      "title": "OpenIE Compute Desk: Physical Shunts, Zero-Clock Wakeups, and Lookup Silicon",
-      "easy_title": "Ep 11: OpenIE Compute Desk: Physical Shunts, Zero-Clock Wakeups, and Lookup Silicon",
-      "panel": [
-        "Mei",
-        "Nia",
-        "Tariq"
-      ],
-      "wcag_level": "WCAG 2.2 AA",
-      "iso_standard": "ISO 24495-1:2023",
-      "symbol_license": "CC-BY-SA-4.0",
-      "arasaac_embedded": false,
-      "concept_ids": [
-        "concept:deterministic-null",
-        "concept:measured-j",
-        "concept:codon-lookup-nucleus",
-        "concept:source-sheet"
-      ],
-      "mulberry_symbols": [
-        {
-          "concept_id": "concept:deterministic-null",
-          "symbol_id": "mulberry:clipboard_list",
-          "unicode": "📋",
-          "core_word": "table",
-          "label": "Deterministic Null (Shape D)",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        },
-        {
-          "concept_id": "concept:measured-j",
-          "symbol_id": "mulberry:electric_plug",
-          "unicode": "🔌",
-          "core_word": "real",
-          "label": "measured_j",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        },
-        {
-          "concept_id": "concept:codon-lookup-nucleus",
-          "symbol_id": "mulberry:grid_cells",
-          "unicode": "🧬",
-          "core_word": "grid",
-          "label": "64-Codon Lookup Nucleus",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        },
-        {
-          "concept_id": "concept:source-sheet",
-          "symbol_id": "mulberry:checklist_sheet",
-          "unicode": "📑",
-          "core_word": "check",
-          "label": "Source Sheet",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        }
-      ],
-      "tawasol_symbols": [
-        {
-          "concept_id": "concept:deterministic-null",
-          "symbol_id": "tawasol:lookup_table",
-          "unicode": "📋",
-          "core_word": "compare",
-          "label": "Deterministic Null (Shape D)",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        },
-        {
-          "concept_id": "concept:measured-j",
-          "symbol_id": "tawasol:power_plug",
-          "unicode": "🔌",
-          "core_word": "wire",
-          "label": "measured_j",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        },
-        {
-          "concept_id": "concept:codon-lookup-nucleus",
-          "symbol_id": "tawasol:code_grid",
-          "unicode": "🧬",
-          "core_word": "small",
-          "label": "64-Codon Lookup Nucleus",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        },
-        {
-          "concept_id": "concept:source-sheet",
-          "symbol_id": "tawasol:verified_list",
-          "unicode": "📑",
-          "core_word": "source",
-          "label": "Source Sheet",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        }
-      ],
-      "one_idea_sentences": [
-        "Episode 11 is a three-voice research conversation with Mei, Nia, Tariq.",
-        "Topic in plain words: Mei, Nia, and Tariq separate measured_j from reported_j and est_j, put polling loops to sleep, and tour 250 MHz Beneš LUT6 pages.",
-        "Welcome to the OpenIE Compute Desk on OpenIE Research Radio!",
-        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
-        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
-      ],
-      "ranked_sound_cues": [
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 0,
-          "cue": "[broadcast tone: Episode 11 roundtable start — Mei, Nia, Tariq]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 2.63,
-          "cue": "[citation cue @ 0:02 — DESK 03: OpenIE Compute Desk (compute.openie.dev)]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 42.845,
-          "cue": "[citation cue @ 0:42 — measured_j: SATB 5-Host Telemetry & Attribution Audit]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 79.348,
-          "cue": "[citation cue @ 1:19 — 89.88% ERR: Kepler CPU Splitting & Windows Tick Aliasing Falsified]"
-        },
-        {
-          "priority": 3,
-          "rank_label": "Ambient",
-          "at_sec": 0,
-          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
-        }
-      ],
-      "source_sheet_slug": "eco-compute",
-      "source_sheet_url": "/sourcesheets/eco-compute/",
-      "braille_transcript_url": "/transcripts/ep11-compute-joule-substrate-desk/"
-    },
-    {
-      "id": "ep12-synthesis-routing-verb-desk",
-      "number": 12,
-      "kind": "radio",
-      "title": "OpenIE Synthesis Desk: Why Routing Beats Cold-Start Generation",
-      "easy_title": "Ep 12: OpenIE Synthesis Desk: Why Routing Beats Cold-Start Generation",
-      "panel": [
-        "Mateo",
-        "Marcus",
-        "Rohan"
-      ],
-      "wcag_level": "WCAG 2.2 AA",
-      "iso_standard": "ISO 24495-1:2023",
-      "symbol_license": "CC-BY-SA-4.0",
-      "arasaac_embedded": false,
-      "concept_ids": [
-        "concept:energy-to-correct-completion",
-        "concept:cheapest-first-cascade",
-        "concept:source-sheet"
-      ],
-      "mulberry_symbols": [
-        {
-          "concept_id": "concept:energy-to-correct-completion",
-          "symbol_id": "mulberry:electricity",
-          "unicode": "⚡",
-          "core_word": "less",
-          "label": "energy to correct completion (J*)",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        },
-        {
-          "concept_id": "concept:cheapest-first-cascade",
-          "symbol_id": "mulberry:stairs_down",
-          "unicode": "🪜",
-          "core_word": "first",
-          "label": "cheapest-first cascade",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        },
-        {
-          "concept_id": "concept:source-sheet",
-          "symbol_id": "mulberry:checklist_sheet",
-          "unicode": "📑",
-          "core_word": "check",
-          "label": "Source Sheet",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        }
-      ],
-      "tawasol_symbols": [
-        {
-          "concept_id": "concept:energy-to-correct-completion",
-          "symbol_id": "tawasol:electric_energy",
-          "unicode": "⚡",
-          "core_word": "power",
-          "label": "energy to correct completion (J*)",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        },
-        {
-          "concept_id": "concept:cheapest-first-cascade",
-          "symbol_id": "tawasol:step_ladder",
-          "unicode": "🪜",
-          "core_word": "easy",
-          "label": "cheapest-first cascade",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        },
-        {
-          "concept_id": "concept:source-sheet",
-          "symbol_id": "tawasol:verified_list",
-          "unicode": "📑",
-          "core_word": "source",
-          "label": "Source Sheet",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        }
-      ],
-      "one_idea_sentences": [
-        "Episode 12 is a three-voice research conversation with Mateo, Marcus, Rohan.",
-        "Topic in plain words: Mateo, Marcus, and Rohan unpack Mixture of Limits cascades, span-normalized FormEBM-v3 pre-filtering, RCE integer verification, and 0.00% broken commits.",
-        "Welcome to the OpenIE Synthesis Desk on OpenIE Research Radio!",
-        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
-        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
-      ],
-      "ranked_sound_cues": [
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 0,
-          "cue": "[broadcast tone: Episode 12 roundtable start — Mateo, Marcus, Rohan]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 2.63,
-          "cue": "[citation cue @ 0:02 — DESK 04: OpenIE Synthesis Desk (synthesis.openie.dev)]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 42.197,
-          "cue": "[citation cue @ 0:42 — [E]: Spell Check is Global & Trillion-Dollar Coding Market]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 79.018,
-          "cue": "[citation cue @ 1:19 — 1,718x GAP: RCE Checker (49.04 mJ) vs. 35B Proposal (84.25 J)]"
-        },
-        {
-          "priority": 3,
-          "rank_label": "Ambient",
-          "at_sec": 0,
-          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
-        }
-      ],
-      "source_sheet_slug": "eco-synthesis",
-      "source_sheet_url": "/sourcesheets/eco-synthesis/",
-      "braille_transcript_url": "/transcripts/ep12-synthesis-routing-verb-desk/"
-    },
-    {
-      "id": "ep13-knowledge-six-kernel-desk",
-      "number": 13,
-      "kind": "radio",
-      "title": "OpenIE Knowledge Desk: Seven-Axis Time Claims and the Lean 4.36.0 Six-Kernel Audit",
-      "easy_title": "Ep 13: OpenIE Knowledge Desk: Seven-Axis Time Claims and the Lean 4.36.0 Six-Kernel Audit",
-      "panel": [
-        "Priya",
-        "Sean",
-        "Claire"
-      ],
-      "wcag_level": "WCAG 2.2 AA",
-      "iso_standard": "ISO 24495-1:2023",
-      "symbol_license": "CC-BY-SA-4.0",
-      "arasaac_embedded": false,
-      "concept_ids": [
-        "concept:energy-to-correct-completion",
-        "concept:source-sheet"
-      ],
-      "mulberry_symbols": [
-        {
-          "concept_id": "concept:energy-to-correct-completion",
-          "symbol_id": "mulberry:electricity",
-          "unicode": "⚡",
-          "core_word": "less",
-          "label": "energy to correct completion (J*)",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        },
-        {
-          "concept_id": "concept:source-sheet",
-          "symbol_id": "mulberry:checklist_sheet",
-          "unicode": "📑",
-          "core_word": "check",
-          "label": "Source Sheet",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        }
-      ],
-      "tawasol_symbols": [
-        {
-          "concept_id": "concept:energy-to-correct-completion",
-          "symbol_id": "tawasol:electric_energy",
-          "unicode": "⚡",
-          "core_word": "power",
-          "label": "energy to correct completion (J*)",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        },
-        {
-          "concept_id": "concept:source-sheet",
-          "symbol_id": "tawasol:verified_list",
-          "unicode": "📑",
-          "core_word": "source",
-          "label": "Source Sheet",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        }
-      ],
-      "one_idea_sentences": [
-        "Episode 13 is a three-voice research conversation with Priya, Sean, Claire.",
-        "Topic in plain words: Priya, Sean, and Claire unpack tritemporal anti-laundering claims and why 5,496 theorem constants run through six independent Lean checkers inside bubblewrap.",
-        "Welcome to the OpenIE Knowledge Desk on OpenIE Research Radio!",
-        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
-        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
-      ],
-      "ranked_sound_cues": [
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 0,
-          "cue": "[broadcast tone: Episode 13 roundtable start — Priya, Sean, Claire]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 2.63,
-          "cue": "[citation cue @ 0:02 — DESK 05: OpenIE Knowledge Desk (knowledge.openie.dev)]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 60.205,
-          "cue": "[citation cue @ 1:00 — [E]: AI Reads Human & Typed Epistemic Provenance]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 92.314,
-          "cue": "[citation cue @ 1:32 — CVE HARDENED: 2026 Single-Kernel Soundness Advisories Mitigated]"
-        },
-        {
-          "priority": 3,
-          "rank_label": "Ambient",
-          "at_sec": 0,
-          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
-        }
-      ],
-      "source_sheet_slug": "eco-knowledge",
-      "source_sheet_url": "/sourcesheets/eco-knowledge/",
-      "braille_transcript_url": "/transcripts/ep13-knowledge-six-kernel-desk/"
-    },
-    {
-      "id": "ep14-database-bitemporal-state-desk",
-      "number": 14,
-      "kind": "radio",
-      "title": "OpenIE Database & Data Desk: Sub-Microsecond Memory-Mapped Stores and Hash-Chained Logs",
-      "easy_title": "Ep 14: OpenIE Database & Data Desk: Sub-Microsecond Memory-Mapped Stores and Hash-Chained Logs",
-      "panel": [
-        "Cecily",
-        "Marcus",
-        "Kwame"
-      ],
-      "wcag_level": "WCAG 2.2 AA",
-      "iso_standard": "ISO 24495-1:2023",
-      "symbol_license": "CC-BY-SA-4.0",
-      "arasaac_embedded": false,
-      "concept_ids": [
-        "concept:energy-to-correct-completion",
-        "concept:source-sheet"
-      ],
-      "mulberry_symbols": [
-        {
-          "concept_id": "concept:energy-to-correct-completion",
-          "symbol_id": "mulberry:electricity",
-          "unicode": "⚡",
-          "core_word": "less",
-          "label": "energy to correct completion (J*)",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        },
-        {
-          "concept_id": "concept:source-sheet",
-          "symbol_id": "mulberry:checklist_sheet",
-          "unicode": "📑",
-          "core_word": "check",
-          "label": "Source Sheet",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://mulberrysymbols.org/"
-        }
-      ],
-      "tawasol_symbols": [
-        {
-          "concept_id": "concept:energy-to-correct-completion",
-          "symbol_id": "tawasol:electric_energy",
-          "unicode": "⚡",
-          "core_word": "power",
-          "label": "energy to correct completion (J*)",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        },
-        {
-          "concept_id": "concept:source-sheet",
-          "symbol_id": "tawasol:verified_list",
-          "unicode": "📑",
-          "core_word": "source",
-          "label": "Source Sheet",
-          "license": "CC-BY-SA-4.0",
-          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-        }
-      ],
-      "one_idea_sentences": [
-        "Episode 14 is a three-voice research conversation with Cecily, Marcus, Kwame.",
-        "Topic in plain words: Cecily, Marcus, and Kwame examine 1.77 uJ DNULLMM1 POSIX mmap case stores, RCE-VC name-free logs, and bit-exact replay across macOS, Linux, and Windows.",
-        "Welcome to Episode Fourteen — our OpenIE Database and Data Desk roundtable on OpenIE Research Radio!",
-        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
-        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
-      ],
-      "ranked_sound_cues": [
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 0,
-          "cue": "[broadcast tone: Episode 14 roundtable start — Cecily, Marcus, Kwame]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 2.63,
-          "cue": "[citation cue @ 0:02 — DESK 06: OpenIE Database & Data Desk (database.openie.dev)]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 42.233,
-          "cue": "[citation cue @ 0:42 — reported_j: AI Reads Human: 2,053.8x Format Impedance Tax]"
-        },
-        {
-          "priority": 1,
-          "rank_label": "Essential",
-          "at_sec": 58.932,
-          "cue": "[citation cue @ 0:58 — 1.77 uJ: DNULLMM1 Zero-Copy mmap Store (0.325 us / Lookup)]"
-        },
-        {
-          "priority": 3,
-          "rank_label": "Ambient",
-          "at_sec": 0,
-          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
-        }
-      ],
-      "source_sheet_slug": "eco-database",
-      "source_sheet_url": "/sourcesheets/eco-database/",
-      "braille_transcript_url": "/transcripts/ep14-database-bitemporal-state-desk/"
+      "source_sheet_slug": "communication-avalanche",
+      "source_sheet_url": "/sourcesheets/communication-avalanche/",
+      "braille_transcript_url": "/transcripts/ep16-unsiloeing-planetary-wai-commons/"
     },
     {
       "id": "ep15-codon-lut6-m2-silicon",
@@ -7986,16 +6574,480 @@
       "braille_transcript_url": "/transcripts/ep15-codon-lut6-m2-silicon/"
     },
     {
-      "id": "ep16-unsiloeing-planetary-wai-commons",
-      "number": 16,
+      "id": "ep14-database-bitemporal-state-desk",
+      "number": 14,
       "kind": "radio",
-      "title": "Ep 16 · Unsiloeing Science: One Canonical WAI1 Artifact Across 50 Languages, Accessibility, & The Commons",
-      "easy_title": "Ep 16: Unsiloeing Science: One Canonical WAI1 Artifact Across 50 Languages, Accessibility, & The Commons",
+      "title": "OpenIE Database & Data Desk: Sub-Microsecond Memory-Mapped Stores and Hash-Chained Logs",
+      "easy_title": "Ep 14: OpenIE Database & Data Desk: Sub-Microsecond Memory-Mapped Stores and Hash-Chained Logs",
       "panel": [
         "Cecily",
         "Marcus",
-        "Kwame",
-        "Amara"
+        "Kwame"
+      ],
+      "wcag_level": "WCAG 2.2 AA",
+      "iso_standard": "ISO 24495-1:2023",
+      "symbol_license": "CC-BY-SA-4.0",
+      "arasaac_embedded": false,
+      "concept_ids": [
+        "concept:energy-to-correct-completion",
+        "concept:source-sheet"
+      ],
+      "mulberry_symbols": [
+        {
+          "concept_id": "concept:energy-to-correct-completion",
+          "symbol_id": "mulberry:electricity",
+          "unicode": "⚡",
+          "core_word": "less",
+          "label": "energy to correct completion (J*)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "mulberry:checklist_sheet",
+          "unicode": "📑",
+          "core_word": "check",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        }
+      ],
+      "tawasol_symbols": [
+        {
+          "concept_id": "concept:energy-to-correct-completion",
+          "symbol_id": "tawasol:electric_energy",
+          "unicode": "⚡",
+          "core_word": "power",
+          "label": "energy to correct completion (J*)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "tawasol:verified_list",
+          "unicode": "📑",
+          "core_word": "source",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        }
+      ],
+      "one_idea_sentences": [
+        "Episode 14 is a three-voice research conversation with Cecily, Marcus, Kwame.",
+        "Topic in plain words: Cecily, Marcus, and Kwame examine 1.77 uJ DNULLMM1 POSIX mmap case stores, RCE-VC name-free logs, and bit-exact replay across macOS, Linux, and Windows.",
+        "Welcome to Episode Fourteen — our OpenIE Database and Data Desk roundtable on OpenIE Research Radio!",
+        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
+        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
+      ],
+      "ranked_sound_cues": [
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 0,
+          "cue": "[broadcast tone: Episode 14 roundtable start — Cecily, Marcus, Kwame]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 2.63,
+          "cue": "[citation cue @ 0:02 — DESK 06: OpenIE Database & Data Desk (database.openie.dev)]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 42.233,
+          "cue": "[citation cue @ 0:42 — reported_j: AI Reads Human: 2,053.8x Format Impedance Tax]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 58.932,
+          "cue": "[citation cue @ 0:58 — 1.77 uJ: DNULLMM1 Zero-Copy mmap Store (0.325 us / Lookup)]"
+        },
+        {
+          "priority": 3,
+          "rank_label": "Ambient",
+          "at_sec": 0,
+          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
+        }
+      ],
+      "source_sheet_slug": "eco-database",
+      "source_sheet_url": "/sourcesheets/eco-database/",
+      "braille_transcript_url": "/transcripts/ep14-database-bitemporal-state-desk/"
+    },
+    {
+      "id": "ep13-knowledge-six-kernel-desk",
+      "number": 13,
+      "kind": "radio",
+      "title": "OpenIE Knowledge Desk: Seven-Axis Time Claims and the Lean 4.36.0 Six-Kernel Audit",
+      "easy_title": "Ep 13: OpenIE Knowledge Desk: Seven-Axis Time Claims and the Lean 4.36.0 Six-Kernel Audit",
+      "panel": [
+        "Priya",
+        "Sean",
+        "Claire"
+      ],
+      "wcag_level": "WCAG 2.2 AA",
+      "iso_standard": "ISO 24495-1:2023",
+      "symbol_license": "CC-BY-SA-4.0",
+      "arasaac_embedded": false,
+      "concept_ids": [
+        "concept:energy-to-correct-completion",
+        "concept:source-sheet"
+      ],
+      "mulberry_symbols": [
+        {
+          "concept_id": "concept:energy-to-correct-completion",
+          "symbol_id": "mulberry:electricity",
+          "unicode": "⚡",
+          "core_word": "less",
+          "label": "energy to correct completion (J*)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "mulberry:checklist_sheet",
+          "unicode": "📑",
+          "core_word": "check",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        }
+      ],
+      "tawasol_symbols": [
+        {
+          "concept_id": "concept:energy-to-correct-completion",
+          "symbol_id": "tawasol:electric_energy",
+          "unicode": "⚡",
+          "core_word": "power",
+          "label": "energy to correct completion (J*)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "tawasol:verified_list",
+          "unicode": "📑",
+          "core_word": "source",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        }
+      ],
+      "one_idea_sentences": [
+        "Episode 13 is a three-voice research conversation with Priya, Sean, Claire.",
+        "Topic in plain words: Priya, Sean, and Claire unpack tritemporal anti-laundering claims and why 5,496 theorem constants run through six independent Lean checkers inside bubblewrap.",
+        "Welcome to the OpenIE Knowledge Desk on OpenIE Research Radio!",
+        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
+        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
+      ],
+      "ranked_sound_cues": [
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 0,
+          "cue": "[broadcast tone: Episode 13 roundtable start — Priya, Sean, Claire]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 2.63,
+          "cue": "[citation cue @ 0:02 — DESK 05: OpenIE Knowledge Desk (knowledge.openie.dev)]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 60.205,
+          "cue": "[citation cue @ 1:00 — [E]: AI Reads Human & Typed Epistemic Provenance]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 92.314,
+          "cue": "[citation cue @ 1:32 — CVE HARDENED: 2026 Single-Kernel Soundness Advisories Mitigated]"
+        },
+        {
+          "priority": 3,
+          "rank_label": "Ambient",
+          "at_sec": 0,
+          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
+        }
+      ],
+      "source_sheet_slug": "eco-knowledge",
+      "source_sheet_url": "/sourcesheets/eco-knowledge/",
+      "braille_transcript_url": "/transcripts/ep13-knowledge-six-kernel-desk/"
+    },
+    {
+      "id": "ep12-synthesis-routing-verb-desk",
+      "number": 12,
+      "kind": "radio",
+      "title": "OpenIE Synthesis Desk: Why Routing Beats Cold-Start Generation",
+      "easy_title": "Ep 12: OpenIE Synthesis Desk: Why Routing Beats Cold-Start Generation",
+      "panel": [
+        "Mateo",
+        "Marcus",
+        "Rohan"
+      ],
+      "wcag_level": "WCAG 2.2 AA",
+      "iso_standard": "ISO 24495-1:2023",
+      "symbol_license": "CC-BY-SA-4.0",
+      "arasaac_embedded": false,
+      "concept_ids": [
+        "concept:energy-to-correct-completion",
+        "concept:cheapest-first-cascade",
+        "concept:source-sheet"
+      ],
+      "mulberry_symbols": [
+        {
+          "concept_id": "concept:energy-to-correct-completion",
+          "symbol_id": "mulberry:electricity",
+          "unicode": "⚡",
+          "core_word": "less",
+          "label": "energy to correct completion (J*)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:cheapest-first-cascade",
+          "symbol_id": "mulberry:stairs_down",
+          "unicode": "🪜",
+          "core_word": "first",
+          "label": "cheapest-first cascade",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "mulberry:checklist_sheet",
+          "unicode": "📑",
+          "core_word": "check",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        }
+      ],
+      "tawasol_symbols": [
+        {
+          "concept_id": "concept:energy-to-correct-completion",
+          "symbol_id": "tawasol:electric_energy",
+          "unicode": "⚡",
+          "core_word": "power",
+          "label": "energy to correct completion (J*)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:cheapest-first-cascade",
+          "symbol_id": "tawasol:step_ladder",
+          "unicode": "🪜",
+          "core_word": "easy",
+          "label": "cheapest-first cascade",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "tawasol:verified_list",
+          "unicode": "📑",
+          "core_word": "source",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        }
+      ],
+      "one_idea_sentences": [
+        "Episode 12 is a three-voice research conversation with Mateo, Marcus, Rohan.",
+        "Topic in plain words: Mateo, Marcus, and Rohan unpack Mixture of Limits cascades, span-normalized FormEBM-v3 pre-filtering, RCE integer verification, and 0.00% broken commits.",
+        "Welcome to the OpenIE Synthesis Desk on OpenIE Research Radio!",
+        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
+        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
+      ],
+      "ranked_sound_cues": [
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 0,
+          "cue": "[broadcast tone: Episode 12 roundtable start — Mateo, Marcus, Rohan]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 2.63,
+          "cue": "[citation cue @ 0:02 — DESK 04: OpenIE Synthesis Desk (synthesis.openie.dev)]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 42.197,
+          "cue": "[citation cue @ 0:42 — [E]: Spell Check is Global & Trillion-Dollar Coding Market]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 79.018,
+          "cue": "[citation cue @ 1:19 — 1,718x GAP: RCE Checker (49.04 mJ) vs. 35B Proposal (84.25 J)]"
+        },
+        {
+          "priority": 3,
+          "rank_label": "Ambient",
+          "at_sec": 0,
+          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
+        }
+      ],
+      "source_sheet_slug": "eco-synthesis",
+      "source_sheet_url": "/sourcesheets/eco-synthesis/",
+      "braille_transcript_url": "/transcripts/ep12-synthesis-routing-verb-desk/"
+    },
+    {
+      "id": "ep11-compute-joule-substrate-desk",
+      "number": 11,
+      "kind": "radio",
+      "title": "OpenIE Compute Desk: Physical Shunts, Zero-Clock Wakeups, and Lookup Silicon",
+      "easy_title": "Ep 11: OpenIE Compute Desk: Physical Shunts, Zero-Clock Wakeups, and Lookup Silicon",
+      "panel": [
+        "Mei",
+        "Nia",
+        "Tariq"
+      ],
+      "wcag_level": "WCAG 2.2 AA",
+      "iso_standard": "ISO 24495-1:2023",
+      "symbol_license": "CC-BY-SA-4.0",
+      "arasaac_embedded": false,
+      "concept_ids": [
+        "concept:deterministic-null",
+        "concept:measured-j",
+        "concept:codon-lookup-nucleus",
+        "concept:source-sheet"
+      ],
+      "mulberry_symbols": [
+        {
+          "concept_id": "concept:deterministic-null",
+          "symbol_id": "mulberry:clipboard_list",
+          "unicode": "📋",
+          "core_word": "table",
+          "label": "Deterministic Null (Shape D)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:measured-j",
+          "symbol_id": "mulberry:electric_plug",
+          "unicode": "🔌",
+          "core_word": "real",
+          "label": "measured_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:codon-lookup-nucleus",
+          "symbol_id": "mulberry:grid_cells",
+          "unicode": "🧬",
+          "core_word": "grid",
+          "label": "64-Codon Lookup Nucleus",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "mulberry:checklist_sheet",
+          "unicode": "📑",
+          "core_word": "check",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        }
+      ],
+      "tawasol_symbols": [
+        {
+          "concept_id": "concept:deterministic-null",
+          "symbol_id": "tawasol:lookup_table",
+          "unicode": "📋",
+          "core_word": "compare",
+          "label": "Deterministic Null (Shape D)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:measured-j",
+          "symbol_id": "tawasol:power_plug",
+          "unicode": "🔌",
+          "core_word": "wire",
+          "label": "measured_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:codon-lookup-nucleus",
+          "symbol_id": "tawasol:code_grid",
+          "unicode": "🧬",
+          "core_word": "small",
+          "label": "64-Codon Lookup Nucleus",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "tawasol:verified_list",
+          "unicode": "📑",
+          "core_word": "source",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        }
+      ],
+      "one_idea_sentences": [
+        "Episode 11 is a three-voice research conversation with Mei, Nia, Tariq.",
+        "Topic in plain words: Mei, Nia, and Tariq separate measured_j from reported_j and est_j, put polling loops to sleep, and tour 250 MHz Beneš LUT6 pages.",
+        "Welcome to the OpenIE Compute Desk on OpenIE Research Radio!",
+        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
+        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
+      ],
+      "ranked_sound_cues": [
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 0,
+          "cue": "[broadcast tone: Episode 11 roundtable start — Mei, Nia, Tariq]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 2.63,
+          "cue": "[citation cue @ 0:02 — DESK 03: OpenIE Compute Desk (compute.openie.dev)]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 42.845,
+          "cue": "[citation cue @ 0:42 — measured_j: SATB 5-Host Telemetry & Attribution Audit]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 79.348,
+          "cue": "[citation cue @ 1:19 — 89.88% ERR: Kepler CPU Splitting & Windows Tick Aliasing Falsified]"
+        },
+        {
+          "priority": 3,
+          "rank_label": "Ambient",
+          "at_sec": 0,
+          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
+        }
+      ],
+      "source_sheet_slug": "eco-compute",
+      "source_sheet_url": "/sourcesheets/eco-compute/",
+      "braille_transcript_url": "/transcripts/ep11-compute-joule-substrate-desk/"
+    },
+    {
+      "id": "ep10-stack-three-altitudes-desk",
+      "number": 10,
+      "kind": "radio",
+      "title": "OpenIE Stack Desk: Shannon, von Neumann, and Hurwicz on One Substrate",
+      "easy_title": "Ep 10: OpenIE Stack Desk: Shannon, von Neumann, and Hurwicz on One Substrate",
+      "panel": [
+        "Elena",
+        "Liam",
+        "Arthur"
       ],
       "wcag_level": "WCAG 2.2 AA",
       "iso_standard": "ISO 24495-1:2023",
@@ -8003,9 +7055,9 @@
       "arasaac_embedded": false,
       "concept_ids": [
         "concept:commit-gate",
-        "concept:receipt",
-        "concept:impedance-tax",
-        "concept:wai1-envelope"
+        "concept:landauer-bound",
+        "concept:plateau",
+        "concept:source-sheet"
       ],
       "mulberry_symbols": [
         {
@@ -8018,29 +7070,29 @@
           "source_url": "https://mulberrysymbols.org/"
         },
         {
-          "concept_id": "concept:receipt",
-          "symbol_id": "mulberry:receipt",
-          "unicode": "🧾",
-          "core_word": "write",
-          "label": "receipt",
+          "concept_id": "concept:landauer-bound",
+          "symbol_id": "mulberry:thermometer",
+          "unicode": "🌡️",
+          "core_word": "heat",
+          "label": "Landauer bound",
           "license": "CC-BY-SA-4.0",
           "source_url": "https://mulberrysymbols.org/"
         },
         {
-          "concept_id": "concept:impedance-tax",
-          "symbol_id": "mulberry:document_text",
-          "unicode": "📄",
-          "core_word": "extra",
-          "label": "impedance tax",
+          "concept_id": "concept:plateau",
+          "symbol_id": "mulberry:finish_flag",
+          "unicode": "🏁",
+          "core_word": "done",
+          "label": "plateau",
           "license": "CC-BY-SA-4.0",
           "source_url": "https://mulberrysymbols.org/"
         },
         {
-          "concept_id": "concept:wai1-envelope",
-          "symbol_id": "mulberry:envelope_sealed",
-          "unicode": "✉️",
-          "core_word": "wrap",
-          "label": "WAI1 Envelope",
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "mulberry:checklist_sheet",
+          "unicode": "📑",
+          "core_word": "check",
+          "label": "Source Sheet",
           "license": "CC-BY-SA-4.0",
           "source_url": "https://mulberrysymbols.org/"
         }
@@ -8056,6 +7108,248 @@
           "source_url": "https://globalsymbols.com/symbolsets/tawasol"
         },
         {
+          "concept_id": "concept:landauer-bound",
+          "symbol_id": "tawasol:heat_limit",
+          "unicode": "🌡️",
+          "core_word": "small",
+          "label": "Landauer bound",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:plateau",
+          "symbol_id": "tawasol:finish_line",
+          "unicode": "🏁",
+          "core_word": "enough",
+          "label": "plateau",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "tawasol:verified_list",
+          "unicode": "📑",
+          "core_word": "source",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        }
+      ],
+      "one_idea_sentences": [
+        "Episode 10 is a three-voice research conversation with Elena, Liam, Arthur.",
+        "Topic in plain words: Elena, Liam, and Arthur show how information theory, game theory, and mechanism design lock together when computation pays joules.",
+        "Welcome to the OpenIE Stack Desk on OpenIE Research Radio!",
+        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
+        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
+      ],
+      "ranked_sound_cues": [
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 0,
+          "cue": "[broadcast tone: Episode 10 roundtable start — Elena, Liam, Arthur]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 2.63,
+          "cue": "[citation cue @ 0:02 — DESK 02: OpenIE Stack Desk (stack.openie.dev)]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 41.756,
+          "cue": "[citation cue @ 0:41 — [T]: Thermodynamic Bounds and an Optimal Tempo]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 99.875,
+          "cue": "[citation cue @ 1:39 — measured_j: Metered Commit Gate as Hurwicz Mechanism (11,428 pJ)]"
+        },
+        {
+          "priority": 3,
+          "rank_label": "Ambient",
+          "at_sec": 0,
+          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
+        }
+      ],
+      "source_sheet_slug": "eco-stack",
+      "source_sheet_url": "/sourcesheets/eco-stack/",
+      "braille_transcript_url": "/transcripts/ep10-stack-three-altitudes-desk/"
+    },
+    {
+      "id": "ep09-avalanche-ratchet-desk",
+      "number": 9,
+      "kind": "radio",
+      "title": "OpenIE Avalanche Desk: The Nine Rungs and Crossing the Compilation Threshold",
+      "easy_title": "Ep 09: OpenIE Avalanche Desk: The Nine Rungs and Crossing the Compilation Threshold",
+      "panel": [
+        "Amara",
+        "Marcus",
+        "Kenji"
+      ],
+      "wcag_level": "WCAG 2.2 AA",
+      "iso_standard": "ISO 24495-1:2023",
+      "symbol_license": "CC-BY-SA-4.0",
+      "arasaac_embedded": false,
+      "concept_ids": [
+        "concept:measured-j",
+        "concept:communication-tool-avalanche",
+        "concept:source-sheet"
+      ],
+      "mulberry_symbols": [
+        {
+          "concept_id": "concept:measured-j",
+          "symbol_id": "mulberry:electric_plug",
+          "unicode": "🔌",
+          "core_word": "real",
+          "label": "measured_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:communication-tool-avalanche",
+          "symbol_id": "mulberry:radio_mast",
+          "unicode": "📡",
+          "core_word": "team",
+          "label": "Communication Tool Avalanche",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "mulberry:checklist_sheet",
+          "unicode": "📑",
+          "core_word": "check",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        }
+      ],
+      "tawasol_symbols": [
+        {
+          "concept_id": "concept:measured-j",
+          "symbol_id": "tawasol:power_plug",
+          "unicode": "🔌",
+          "core_word": "wire",
+          "label": "measured_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:communication-tool-avalanche",
+          "symbol_id": "tawasol:signal_tower",
+          "unicode": "📡",
+          "core_word": "signal",
+          "label": "Communication Tool Avalanche",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "tawasol:verified_list",
+          "unicode": "📑",
+          "core_word": "source",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        }
+      ],
+      "one_idea_sentences": [
+        "Episode 9 is a three-voice research conversation with Amara, Marcus, Kenji.",
+        "Topic in plain words: Amara, Marcus, and Kenji trace 3.8 billion years of signaling ratchets, why Rung 5 Tool Use stalls, and how downward compilation unlocks Rungs 6–9.",
+        "Welcome to the OpenIE Avalanche Desk on OpenIE Research Radio!",
+        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
+        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
+      ],
+      "ranked_sound_cues": [
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 0,
+          "cue": "[broadcast tone: Episode 09 roundtable start — Amara, Marcus, Kenji]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 2.63,
+          "cue": "[citation cue @ 0:02 — DESK 01: OpenIE Avalanche Desk (avalanche.openie.dev)]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 61.374,
+          "cue": "[citation cue @ 1:01 — [T]: The Communication Tool Avalanche (45 Lean 4.36.0 Theorems)]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 88.404,
+          "cue": "[citation cue @ 1:28 — [M]: Biological Gate Controls (CA-M1 & CA-M2)]"
+        },
+        {
+          "priority": 3,
+          "rank_label": "Ambient",
+          "at_sec": 0,
+          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
+        }
+      ],
+      "source_sheet_slug": "eco-avalanche",
+      "source_sheet_url": "/sourcesheets/eco-avalanche/",
+      "braille_transcript_url": "/transcripts/ep09-avalanche-ratchet-desk/"
+    },
+    {
+      "id": "ep08-idea-foundry-redteam",
+      "number": 8,
+      "kind": "radio",
+      "title": "The Idea Foundry Live — Pitching, Red-Teaming & Pilot-Testing 6 New Research Topics",
+      "easy_title": "Ep 08: The Idea Foundry Live — Pitching, Red-Teaming & Pilot-Testing 6 New Research Topics",
+      "panel": [
+        "Mateo",
+        "Marcus",
+        "Kwame"
+      ],
+      "wcag_level": "WCAG 2.2 AA",
+      "iso_standard": "ISO 24495-1:2023",
+      "symbol_license": "CC-BY-SA-4.0",
+      "arasaac_embedded": false,
+      "concept_ids": [
+        "concept:receipt",
+        "concept:reported-j",
+        "concept:source-sheet"
+      ],
+      "mulberry_symbols": [
+        {
+          "concept_id": "concept:receipt",
+          "symbol_id": "mulberry:receipt",
+          "unicode": "🧾",
+          "core_word": "write",
+          "label": "receipt",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:reported-j",
+          "symbol_id": "mulberry:microchip",
+          "unicode": "🔲",
+          "core_word": "chip",
+          "label": "reported_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "mulberry:checklist_sheet",
+          "unicode": "📑",
+          "core_word": "check",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        }
+      ],
+      "tawasol_symbols": [
+        {
           "concept_id": "concept:receipt",
           "symbol_id": "tawasol:written_receipt",
           "unicode": "🧾",
@@ -8065,28 +7359,28 @@
           "source_url": "https://globalsymbols.com/symbolsets/tawasol"
         },
         {
-          "concept_id": "concept:impedance-tax",
-          "symbol_id": "tawasol:paper_document",
-          "unicode": "📄",
-          "core_word": "work",
-          "label": "impedance tax",
+          "concept_id": "concept:reported-j",
+          "symbol_id": "tawasol:processor_chip",
+          "unicode": "🔲",
+          "core_word": "count",
+          "label": "reported_j",
           "license": "CC-BY-SA-4.0",
           "source_url": "https://globalsymbols.com/symbolsets/tawasol"
         },
         {
-          "concept_id": "concept:wai1-envelope",
-          "symbol_id": "tawasol:signed_envelope",
-          "unicode": "✉️",
-          "core_word": "sign",
-          "label": "WAI1 Envelope",
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "tawasol:verified_list",
+          "unicode": "📑",
+          "core_word": "source",
+          "label": "Source Sheet",
           "license": "CC-BY-SA-4.0",
           "source_url": "https://globalsymbols.com/symbolsets/tawasol"
         }
       ],
       "one_idea_sentences": [
-        "Episode 16 is a four-voice research conversation with Cecily, Marcus, Kwame, Amara.",
-        "Topic in plain words: Cecily, Marcus, Amara, and Kwame unpack the 8-field openie-artifact-v1 schema, WAI1 BLAKE3/Ed25519 envelopes, 50-language COMET/LaBSE/chrF++ gates, CC0 WCAG 2.2 AA Easy-Read/AD/SKOS AAC projections, and 1,991 prior-art disclosures in The Commons.",
-        "Welcome to Episode Sixteen of OpenIE Research Radio!",
+        "Episode 8 is a three-voice research conversation with Mateo, Marcus, Kwame.",
+        "Topic in plain words: Mateo, Marcus, and Kwame audit 4 promoted pilots, 1 INA238 hardware hold, and 1 neural router crushed 63.7x by Shape D.",
+        "Welcome to Episode Eight — the season-launch finale of OpenIE Research Radio!",
         "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
         "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
       ],
@@ -8095,25 +7389,713 @@
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 0,
-          "cue": "[broadcast tone: Episode 16 roundtable start — Cecily, Marcus, Kwame, Amara]"
+          "cue": "[broadcast tone: Episode 08 roundtable start — Mateo, Marcus, Kwame]"
         },
         {
           "priority": 1,
           "rank_label": "Essential",
           "at_sec": 2.63,
-          "cue": "[citation cue @ 0:02 — BLUEPRINT · CC0: Unsiloeing the OpenIE Ecosystem (/blueprint/)]"
+          "cue": "[citation cue @ 0:02 — 0.977s RUN: Autonomous 6-Topic Linux RAPL Pilot Suite]"
         },
         {
           "priority": 1,
           "rank_label": "Essential",
-          "at_sec": 60.884,
-          "cue": "[citation cue @ 1:00 — WAI1 · BLAKE3: Byte-Conforming WAI1 Envelope & Ed25519 Receipt]"
+          "at_sec": 76.655,
+          "cue": "[citation cue @ 1:16 — PROMOTED: TF-2026-01: Conformal Prefix-LUT6 Early-Exit Gate]"
         },
         {
           "priority": 1,
           "rank_label": "Essential",
-          "at_sec": 174.664,
-          "cue": "[citation cue @ 2:54 — 2-STRIKE HALT: Zero-Human Gate: flagged_do_not_ship on Strike 2]"
+          "at_sec": 113.032,
+          "cue": "[citation cue @ 1:53 — PROMOTED: TF-2026-02: SepJ Quorum Circuit Breaker (4/4 Isolated)]"
+        },
+        {
+          "priority": 3,
+          "rank_label": "Ambient",
+          "at_sec": 0,
+          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
+        }
+      ],
+      "source_sheet_slug": "satb-harness",
+      "source_sheet_url": "/sourcesheets/satb-harness/",
+      "braille_transcript_url": "/transcripts/ep08-idea-foundry-redteam/"
+    },
+    {
+      "id": "ep07-time-as-an-index",
+      "number": 7,
+      "kind": "radio",
+      "title": "Time as an Index — Closed Timelike Curves, Hellman T·M² = N² & Salted Horizons",
+      "easy_title": "Ep 07: Time as an Index — Closed Timelike Curves, Hellman T·M² = N² & Salted Horizons",
+      "panel": [
+        "Amara",
+        "Nia",
+        "Arthur"
+      ],
+      "wcag_level": "WCAG 2.2 AA",
+      "iso_standard": "ISO 24495-1:2023",
+      "symbol_license": "CC-BY-SA-4.0",
+      "arasaac_embedded": false,
+      "concept_ids": [
+        "concept:energy-to-correct-completion",
+        "concept:source-sheet"
+      ],
+      "mulberry_symbols": [
+        {
+          "concept_id": "concept:energy-to-correct-completion",
+          "symbol_id": "mulberry:electricity",
+          "unicode": "⚡",
+          "core_word": "less",
+          "label": "energy to correct completion (J*)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "mulberry:checklist_sheet",
+          "unicode": "📑",
+          "core_word": "check",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        }
+      ],
+      "tawasol_symbols": [
+        {
+          "concept_id": "concept:energy-to-correct-completion",
+          "symbol_id": "tawasol:electric_energy",
+          "unicode": "⚡",
+          "core_word": "power",
+          "label": "energy to correct completion (J*)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "tawasol:verified_list",
+          "unicode": "📑",
+          "core_word": "source",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        }
+      ],
+      "one_idea_sentences": [
+        "Episode 7 is a three-voice research conversation with Amara, Nia, Arthur.",
+        "Topic in plain words: Amara, Nia, and Arthur explore PSPACE time loops, 31 Lean 4 theorems, 65,536 SHA-256 spectral runs, and salted horizons.",
+        "Welcome to Episode Seven of OpenIE Research Radio!",
+        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
+        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
+      ],
+      "ranked_sound_cues": [
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 0,
+          "cue": "[broadcast tone: Episode 07 roundtable start — Amara, Nia, Arthur]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 2.63,
+          "cue": "[citation cue @ 0:02 — [T]: Time as an Index (31 Lean 4.36.0 Theorems, 0 sorry)]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 80.241,
+          "cue": "[citation cue @ 1:20 — [T]: CTC Complexity Collapse vs. Information-Theoretic Secrecy]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 153.972,
+          "cue": "[citation cue @ 2:33 — [E]: F5 Spectral Falsifier on 65,536 SHA-256 Digests]"
+        },
+        {
+          "priority": 3,
+          "rank_label": "Ambient",
+          "at_sec": 0,
+          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
+        }
+      ],
+      "source_sheet_slug": "time-as-an-index",
+      "source_sheet_url": "/sourcesheets/time-as-an-index/",
+      "braille_transcript_url": "/transcripts/ep07-time-as-an-index/"
+    },
+    {
+      "id": "ep06-lut6-metabolic-jouleos",
+      "number": 6,
+      "kind": "radio",
+      "title": "Downward LUT6 Compilation, MEI-JCP Sovereign Hardware Tags & JouleOS",
+      "easy_title": "Ep 06: Downward LUT6 Compilation, MEI-JCP Sovereign Hardware Tags & JouleOS",
+      "panel": [
+        "Misha",
+        "Sean",
+        "Claire"
+      ],
+      "wcag_level": "WCAG 2.2 AA",
+      "iso_standard": "ISO 24495-1:2023",
+      "symbol_license": "CC-BY-SA-4.0",
+      "arasaac_embedded": false,
+      "concept_ids": [
+        "concept:cheapest-first-cascade",
+        "concept:codon-lookup-nucleus",
+        "concept:source-sheet"
+      ],
+      "mulberry_symbols": [
+        {
+          "concept_id": "concept:cheapest-first-cascade",
+          "symbol_id": "mulberry:stairs_down",
+          "unicode": "🪜",
+          "core_word": "first",
+          "label": "cheapest-first cascade",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:codon-lookup-nucleus",
+          "symbol_id": "mulberry:grid_cells",
+          "unicode": "🧬",
+          "core_word": "grid",
+          "label": "64-Codon Lookup Nucleus",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "mulberry:checklist_sheet",
+          "unicode": "📑",
+          "core_word": "check",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        }
+      ],
+      "tawasol_symbols": [
+        {
+          "concept_id": "concept:cheapest-first-cascade",
+          "symbol_id": "tawasol:step_ladder",
+          "unicode": "🪜",
+          "core_word": "easy",
+          "label": "cheapest-first cascade",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:codon-lookup-nucleus",
+          "symbol_id": "tawasol:code_grid",
+          "unicode": "🧬",
+          "core_word": "small",
+          "label": "64-Codon Lookup Nucleus",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "tawasol:verified_list",
+          "unicode": "📑",
+          "core_word": "source",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        }
+      ],
+      "one_idea_sentences": [
+        "Episode 6 is a three-voice research conversation with Misha, Sean, Claire.",
+        "Topic in plain words: Misha, Sean, and Claire examine 970 MB NVMe MoE streaming, 81-RAMB36E2 LUT6 fabrics, 32x24 mm PCB tags, and JouleOS.",
+        "Welcome back to Episode Six of OpenIE Research Radio!",
+        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
+        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
+      ],
+      "ranked_sound_cues": [
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 0,
+          "cue": "[broadcast tone: Episode 06 roundtable start — Misha, Sean, Claire]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 2.63,
+          "cue": "[citation cue @ 0:02 — [M]: Downward LUT6 Compilation (Mixture of Limits)]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 46.15,
+          "cue": "[citation cue @ 0:46 — [E]: Spell Check is Global & Latency Cadence Model]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 97.328,
+          "cue": "[citation cue @ 1:37 — reported_j: Qwen3.6-35B-A3B in 970.0 MB RAM (1.47% FP16)]"
+        },
+        {
+          "priority": 3,
+          "rank_label": "Ambient",
+          "at_sec": 0,
+          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
+        }
+      ],
+      "source_sheet_slug": "lut-adapt",
+      "source_sheet_url": "/sourcesheets/lut-adapt/",
+      "braille_transcript_url": "/transcripts/ep06-lut6-metabolic-jouleos/"
+    },
+    {
+      "id": "ep05-game-engines-everywhere",
+      "number": 5,
+      "kind": "radio",
+      "title": "Writing a Game Once — Q32.32 Lockstep, DirectX 12/Metal/Vulkan & Closing GE-H1..H9",
+      "easy_title": "Ep 05: Writing a Game Once — Q32.32 Lockstep, DirectX 12/Metal/Vulkan & Closing GE-H1..H9",
+      "panel": [
+        "Mei",
+        "Liam",
+        "Malik"
+      ],
+      "wcag_level": "WCAG 2.2 AA",
+      "iso_standard": "ISO 24495-1:2023",
+      "symbol_license": "CC-BY-SA-4.0",
+      "arasaac_embedded": false,
+      "concept_ids": [
+        "concept:energy-to-correct-completion",
+        "concept:source-sheet"
+      ],
+      "mulberry_symbols": [
+        {
+          "concept_id": "concept:energy-to-correct-completion",
+          "symbol_id": "mulberry:electricity",
+          "unicode": "⚡",
+          "core_word": "less",
+          "label": "energy to correct completion (J*)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "mulberry:checklist_sheet",
+          "unicode": "📑",
+          "core_word": "check",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        }
+      ],
+      "tawasol_symbols": [
+        {
+          "concept_id": "concept:energy-to-correct-completion",
+          "symbol_id": "tawasol:electric_energy",
+          "unicode": "⚡",
+          "core_word": "power",
+          "label": "energy to correct completion (J*)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "tawasol:verified_list",
+          "unicode": "📑",
+          "core_word": "source",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        }
+      ],
+      "one_idea_sentences": [
+        "Episode 5 is a three-voice research conversation with Mei, Liam, Malik.",
+        "Topic in plain words: Mei, Liam, and Malik map where bit-exact Q32.32 replay ends, where GPU tolerance begins, and why std::sin diverges in 10 ticks.",
+        "Welcome to Episode Five of OpenIE Research Radio!",
+        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
+        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
+      ],
+      "ranked_sound_cues": [
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 0,
+          "cue": "[broadcast tone: Episode 05 roundtable start — Mei, Liam, Malik]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 2.63,
+          "cue": "[citation cue @ 0:02 — [E]: Writing a Game Once (All 9 Suites GE-H1..GE-H9 Executed)]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 40.875,
+          "cue": "[citation cue @ 0:40 — GE-H2 & GE-H7: 3-OS std::sin Diverges at Ticks 10–37; FMA at Tick 192]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 100.822,
+          "cue": "[citation cue @ 1:40 — GE-H1 & GE-H8: 0/25,500 Q32.32 Mismatches & 44.6 KB 1-Hour Replay]"
+        },
+        {
+          "priority": 3,
+          "rank_label": "Ambient",
+          "at_sec": 0,
+          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
+        }
+      ],
+      "source_sheet_slug": "game-engines",
+      "source_sheet_url": "/sourcesheets/game-engines/",
+      "braille_transcript_url": "/transcripts/ep05-game-engines-everywhere/"
+    },
+    {
+      "id": "ep04-deterministic-null-satb",
+      "number": 4,
+      "kind": "radio",
+      "title": "Deterministic Null & SATB — Pre-Registered Baselines and INA238 Shunt Rails vs. RAPL",
+      "easy_title": "Ep 04: Deterministic Null & SATB — Pre-Registered Baselines and INA238 Shunt Rails vs. RAPL",
+      "panel": [
+        "Elena",
+        "Marcus",
+        "Tariq"
+      ],
+      "wcag_level": "WCAG 2.2 AA",
+      "iso_standard": "ISO 24495-1:2023",
+      "symbol_license": "CC-BY-SA-4.0",
+      "arasaac_embedded": false,
+      "concept_ids": [
+        "concept:measured-j",
+        "concept:reported-j",
+        "concept:source-sheet"
+      ],
+      "mulberry_symbols": [
+        {
+          "concept_id": "concept:measured-j",
+          "symbol_id": "mulberry:electric_plug",
+          "unicode": "🔌",
+          "core_word": "real",
+          "label": "measured_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:reported-j",
+          "symbol_id": "mulberry:microchip",
+          "unicode": "🔲",
+          "core_word": "chip",
+          "label": "reported_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "mulberry:checklist_sheet",
+          "unicode": "📑",
+          "core_word": "check",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        }
+      ],
+      "tawasol_symbols": [
+        {
+          "concept_id": "concept:measured-j",
+          "symbol_id": "tawasol:power_plug",
+          "unicode": "🔌",
+          "core_word": "wire",
+          "label": "measured_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:reported-j",
+          "symbol_id": "tawasol:processor_chip",
+          "unicode": "🔲",
+          "core_word": "count",
+          "label": "reported_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "tawasol:verified_list",
+          "unicode": "📑",
+          "core_word": "source",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        }
+      ],
+      "one_idea_sentences": [
+        "Episode 4 is a three-voice research conversation with Elena, Marcus, Tariq.",
+        "Topic in plain words: Elena, Marcus, and Tariq audit Bitcoin-anchored Shape-D controls, Jetson AGX Thor shunts, and 89.88% Kepler attribution errors.",
+        "Welcome back to Episode Four of OpenIE Research Radio!",
+        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
+        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
+      ],
+      "ranked_sound_cues": [
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 0,
+          "cue": "[broadcast tone: Episode 04 roundtable start — Elena, Marcus, Tariq]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 2.63,
+          "cue": "[citation cue @ 0:02 — [M]: Deterministic Null (Pre-Registered Shape-D Control)]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 99.904,
+          "cue": "[citation cue @ 1:39 — [M]: Track-A vs. Open Benchmarks (+45.80 to +95.00 pp)]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 155.851,
+          "cue": "[citation cue @ 2:35 — measured_j: SATB Harness Across 5 Silicon & OS Archetypes]"
+        },
+        {
+          "priority": 3,
+          "rank_label": "Ambient",
+          "at_sec": 0,
+          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
+        }
+      ],
+      "source_sheet_slug": "deterministic-null",
+      "source_sheet_url": "/sourcesheets/deterministic-null/",
+      "braille_transcript_url": "/transcripts/ep04-deterministic-null-satb/"
+    },
+    {
+      "id": "ep03-rce-world-coding",
+      "number": 3,
+      "kind": "radio",
+      "title": "World Coding — The Reality Code Engine, FormJEPA/FormEBM & 40/40 Verified Repair",
+      "easy_title": "Ep 03: World Coding — The Reality Code Engine, FormJEPA/FormEBM & 40/40 Verified Repair",
+      "panel": [
+        "Priya",
+        "Nia",
+        "Devon"
+      ],
+      "wcag_level": "WCAG 2.2 AA",
+      "iso_standard": "ISO 24495-1:2023",
+      "symbol_license": "CC-BY-SA-4.0",
+      "arasaac_embedded": false,
+      "concept_ids": [
+        "concept:energy-to-correct-completion",
+        "concept:reality-code-engine",
+        "concept:source-sheet"
+      ],
+      "mulberry_symbols": [
+        {
+          "concept_id": "concept:energy-to-correct-completion",
+          "symbol_id": "mulberry:electricity",
+          "unicode": "⚡",
+          "core_word": "less",
+          "label": "energy to correct completion (J*)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:reality-code-engine",
+          "symbol_id": "mulberry:gear_cog",
+          "unicode": "⚙️",
+          "core_word": "one",
+          "label": "Reality Code Engine (RCE)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "mulberry:checklist_sheet",
+          "unicode": "📑",
+          "core_word": "check",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        }
+      ],
+      "tawasol_symbols": [
+        {
+          "concept_id": "concept:energy-to-correct-completion",
+          "symbol_id": "tawasol:electric_energy",
+          "unicode": "⚡",
+          "core_word": "power",
+          "label": "energy to correct completion (J*)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:reality-code-engine",
+          "symbol_id": "tawasol:code_engine",
+          "unicode": "⚙️",
+          "core_word": "plan",
+          "label": "Reality Code Engine (RCE)",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "tawasol:verified_list",
+          "unicode": "📑",
+          "core_word": "source",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        }
+      ],
+      "one_idea_sentences": [
+        "Episode 3 is a three-voice research conversation with Priya, Nia, Devon.",
+        "Topic in plain words: Priya, Nia, and Devon examine state-machine Forms, 8.42M FormJEPA-v1, compiler payback N*, and why Rung F stayed in observe mode.",
+        "Welcome to Episode Three of OpenIE Research Radio!",
+        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
+        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
+      ],
+      "ranked_sound_cues": [
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 0,
+          "cue": "[broadcast tone: Episode 03 roundtable start — Priya, Nia, Devon]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 2.63,
+          "cue": "[citation cue @ 0:02 — [T]: The Reality Code Engine (5,537 Lean 4 Constants)]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 44.512,
+          "cue": "[citation cue @ 0:44 — [M]: RCE-JEPA: Proposer Suggests, Checker Decides]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 93.448,
+          "cue": "[citation cue @ 1:33 — reported_j: FormJEPA-v1 (8.42M) & FormEBM-v2 (5.85M)]"
+        },
+        {
+          "priority": 3,
+          "rank_label": "Ambient",
+          "at_sec": 0,
+          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
+        }
+      ],
+      "source_sheet_slug": "rce",
+      "source_sheet_url": "/sourcesheets/rce/",
+      "braille_transcript_url": "/transcripts/ep03-rce-world-coding/"
+    },
+    {
+      "id": "ep02-communication-tool-avalanche",
+      "number": 2,
+      "kind": "radio",
+      "title": "The Communication Tool Avalanche — Quorum Ratchets, 1950–2026 AI Winters & DES-10",
+      "easy_title": "Ep 02: The Communication Tool Avalanche — Quorum Ratchets, 1950–2026 AI Winters & DES-10",
+      "panel": [
+        "Cecily",
+        "Liam",
+        "Kenji"
+      ],
+      "wcag_level": "WCAG 2.2 AA",
+      "iso_standard": "ISO 24495-1:2023",
+      "symbol_license": "CC-BY-SA-4.0",
+      "arasaac_embedded": false,
+      "concept_ids": [
+        "concept:commit-gate",
+        "concept:communication-tool-avalanche",
+        "concept:source-sheet"
+      ],
+      "mulberry_symbols": [
+        {
+          "concept_id": "concept:commit-gate",
+          "symbol_id": "mulberry:security_gate",
+          "unicode": "🛡️",
+          "core_word": "stop",
+          "label": "commit gate",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:communication-tool-avalanche",
+          "symbol_id": "mulberry:radio_mast",
+          "unicode": "📡",
+          "core_word": "team",
+          "label": "Communication Tool Avalanche",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "mulberry:checklist_sheet",
+          "unicode": "📑",
+          "core_word": "check",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        }
+      ],
+      "tawasol_symbols": [
+        {
+          "concept_id": "concept:commit-gate",
+          "symbol_id": "tawasol:safety_shield",
+          "unicode": "🛡️",
+          "core_word": "check",
+          "label": "commit gate",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:communication-tool-avalanche",
+          "symbol_id": "tawasol:signal_tower",
+          "unicode": "📡",
+          "core_word": "signal",
+          "label": "Communication Tool Avalanche",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "tawasol:verified_list",
+          "unicode": "📑",
+          "core_word": "source",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        }
+      ],
+      "one_idea_sentences": [
+        "Episode 2 is a three-voice research conversation with Cecily, Liam, Kenji.",
+        "Topic in plain words: Cecily, Liam, and Kenji trace externalized signal gates from Archaean nanopores to sub-millijoule digital enzymes.",
+        "Hello and welcome to Episode Two of OpenIE Research Radio!",
+        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
+        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
+      ],
+      "ranked_sound_cues": [
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 0,
+          "cue": "[broadcast tone: Episode 02 roundtable start — Cecily, Liam, Kenji]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 2.63,
+          "cue": "[citation cue @ 0:02 — [T]: The Communication Tool Avalanche (31 Lean 4 Theorems)]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 84.455,
+          "cue": "[citation cue @ 1:24 — [M]: Model CA-M1: Cooperative Quorum ATP Savings]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 124.18,
+          "cue": "[citation cue @ 2:04 — [M]: Model CA-M2: Cyanobacterial SepJ Circuit-Breaker]"
         },
         {
           "priority": 3,
@@ -8124,7 +8106,147 @@
       ],
       "source_sheet_slug": "communication-avalanche",
       "source_sheet_url": "/sourcesheets/communication-avalanche/",
-      "braille_transcript_url": "/transcripts/ep16-unsiloeing-planetary-wai-commons/"
+      "braille_transcript_url": "/transcripts/ep02-communication-tool-avalanche/"
+    },
+    {
+      "id": "ep01-global-literature-radar",
+      "number": 1,
+      "kind": "radio",
+      "title": "Live Global Radar — Open-Access Preprints vs. OpenIE Commit Gates",
+      "easy_title": "Ep 01: Live Global Radar — Open-Access Preprints vs. OpenIE Commit Gates",
+      "panel": [
+        "Elena",
+        "Marcus",
+        "Rohan"
+      ],
+      "wcag_level": "WCAG 2.2 AA",
+      "iso_standard": "ISO 24495-1:2023",
+      "symbol_license": "CC-BY-SA-4.0",
+      "arasaac_embedded": false,
+      "concept_ids": [
+        "concept:commit-gate",
+        "concept:communication-tool-avalanche",
+        "concept:token",
+        "concept:source-sheet"
+      ],
+      "mulberry_symbols": [
+        {
+          "concept_id": "concept:commit-gate",
+          "symbol_id": "mulberry:security_gate",
+          "unicode": "🛡️",
+          "core_word": "stop",
+          "label": "commit gate",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:communication-tool-avalanche",
+          "symbol_id": "mulberry:radio_mast",
+          "unicode": "📡",
+          "core_word": "team",
+          "label": "Communication Tool Avalanche",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:token",
+          "symbol_id": "mulberry:jigsaw_piece",
+          "unicode": "🧩",
+          "core_word": "word",
+          "label": "token",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "mulberry:checklist_sheet",
+          "unicode": "📑",
+          "core_word": "check",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        }
+      ],
+      "tawasol_symbols": [
+        {
+          "concept_id": "concept:commit-gate",
+          "symbol_id": "tawasol:safety_shield",
+          "unicode": "🛡️",
+          "core_word": "check",
+          "label": "commit gate",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:communication-tool-avalanche",
+          "symbol_id": "tawasol:signal_tower",
+          "unicode": "📡",
+          "core_word": "signal",
+          "label": "Communication Tool Avalanche",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:token",
+          "symbol_id": "tawasol:word_piece",
+          "unicode": "🧩",
+          "core_word": "piece",
+          "label": "token",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "tawasol:verified_list",
+          "unicode": "📑",
+          "core_word": "source",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        }
+      ],
+      "one_idea_sentences": [
+        "Episode 1 is a three-voice research conversation with Elena, Marcus, Rohan.",
+        "Topic in plain words: Elena, Marcus, and Rohan audit live 2026 arXiv, Europe PMC, OpenAlex, bioRxiv, and ClinicalTrials.gov feeds.",
+        "Welcome to the launch broadcast of OpenIE Research Radio!",
+        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
+        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
+      ],
+      "ranked_sound_cues": [
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 0,
+          "cue": "[broadcast tone: Episode 01 roundtable start — Elena, Marcus, Rohan]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 2.63,
+          "cue": "[citation cue @ 0:02 — [E]: Metered Commit Gates (KV260 11,428 pJ/cycle)]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 69.824,
+          "cue": "[citation cue @ 1:09 — [M]: TokenPowerBench: Power Consumption of LLM Inference (2026)]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 100.092,
+          "cue": "[citation cue @ 1:40 — reported_j: Joules per Token vs. Energy to Correct Completion]"
+        },
+        {
+          "priority": 3,
+          "rank_label": "Ambient",
+          "at_sec": 0,
+          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
+        }
+      ],
+      "source_sheet_slug": "gates",
+      "source_sheet_url": "/sourcesheets/gates/",
+      "braille_transcript_url": "/transcripts/ep01-global-literature-radar/"
     }
   ]
 }

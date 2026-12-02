@@ -1,4 +1,4 @@
-/* OpenIE Interactive Tutorials Hub — Lab 16: Post-POSIX SLS, 4,352-Bit Kulisch & 41-PD seL4 Horizon H64 + 0 ns PPS0 Quorum */
+/* OpenIE Interactive Tutorials Hub — Lab 16: Post-POSIX SLS, 4,352-Bit Kulisch & 43-PD seL4 Horizon H65 + 0 ns PPS0 Quorum */
 (function () {
   const REG = window.OE_TUTORIALS;
   if (!REG) return;

@@ -1,0 +1,68 @@
+{
+  "host_label": "jetson-thor-linux-arm64",
+  "arch_os": "aarch64-linux",
+  "synthesizer_backend": "Bonsai-1.7B-Q1_0",
+  "active_kernel_tier": "neon",
+  "model_bits_loaded": 1986418176,
+  "hvx_npu_telemetry": {
+    "active": false,
+    "uploaded_slots": 0,
+    "uploaded_bytes": 0,
+    "mvn_prefill_calls": 0,
+    "mv_decode_calls": 0,
+    "total_cdsp_pcycles": 0,
+    "cdsp_compute_ms_at_1440mhz": 0.0
+  },
+  "unsafe_missing_floor_candidate_rejected": true,
+  "compiled_contracts": [
+    {
+      "spec_key": "thermal.celsius_to_mk",
+      "capability": "physics.kelvin_convert",
+      "english_rule": "Convert Celsius to millikelvins (x * 1000 + 273150) / 1, valid output range 0 to 1000000000",
+      "cegis_attempts": 2,
+      "first_pass_rejected_hallucination": "AFFINE 1000 0 1 0 1000000000 [REJECTED: candidate rejected by deterministic conformance gate: witness [0] failed: got 0, expected 273150]",
+      "emitted_rce_dsl": "AFFINE 1000 273150 1 0 1000000000",
+      "prompt_tokens": 348,
+      "generated_tokens": 30,
+      "neural_token_ids_blake3_hex": "c749ea22ddeb1f37f97d4d16250ffb208953bc011dbf2df3241dad4051f4cb22",
+      "cold_synthesis_us": 225371996,
+      "cold_synthesis_uj": 11225421147,
+      "witnesses_verified": 3,
+      "adversarial_falsifiers_verified": 2
+    },
+    {
+      "spec_key": "finance.settlement_bps",
+      "capability": "finance.bps_settle",
+      "english_rule": "Basis point fee at 25 bps capped at 50000",
+      "cegis_attempts": 1,
+      "first_pass_rejected_hallucination": null,
+      "emitted_rce_dsl": "BPS 25 50000",
+      "prompt_tokens": 228,
+      "generated_tokens": 11,
+      "neural_token_ids_blake3_hex": "ad9def52968954b8ad5b5632abed5a1c71817c992053e7620a3fbd952885723a",
+      "cold_synthesis_us": 181657393,
+      "cold_synthesis_uj": 9284434537,
+      "witnesses_verified": 3,
+      "adversarial_falsifiers_verified": 2
+    }
+  ],
+  "cold_total_synthesis_us": 407029389,
+  "cold_avg_per_contract_us": 203514694,
+  "cold_total_measured_uj": 20509855684,
+  "sls_durable_remount_verified": true,
+  "sls_live_keys_after_remount": 2,
+  "unseen_english_queries_executed": 10000,
+  "runtime_corrupt_sensor_falsified": true,
+  "solidified_total_us": 12597,
+  "solidified_per_query_ns": 1259,
+  "solidified_measured_uj": 815006,
+  "latency_collapse_factor_x100": 16164789038,
+  "energy_amortization_factor_x100": 499980,
+  "combined_neural_tokens_blake3_hex": "8f19d280c5a84383016890c238a0e5af58c0f636706b300ff96467d3eebb47ba",
+  "solidified_10k_outputs_blake3_hex": "5ac0c10d5193a43d0008e6addbe08d5148721e71c385d332c152a136aa33668e",
+  "receipt": {
+    "body_json": "{\"version\":1,\"device_pubkey_hex\":\"7ff6329b1e5cb53aa17b3f0df35b2bce2cbee7709d7feddf24c323fee7c44c49\",\"host_label\":\"jetson-thor-linux-arm64\",\"arch_os\":\"aarch64-linux\",\"work_class\":\"Synthesize\",\"fabric_locus\":\"CpuSimdNeon\",\"bundle_digest_hex\":\"8f19d280c5a84383016890c238a0e5af58c0f636706b300ff96467d3eebb47ba\",\"input_digest_hex\":\"8b72d854a50cea10a32988ad961479353f21c0ca7236b68fe8d3434320163793\",\"output_digest_hex\":\"5ac0c10d5193a43d0008e6addbe08d5148721e71c385d332c152a136aa33668e\",\"window_ns\":[1796179066163945881,1796179474510402611],\"elapsed_ns\":408345135849,\"measured_uj\":20579327605,\"estimated_uj\":0,\"provenance\":\"HardwareRailModel\",\"rail_detail\":\"ina_shunt(board_mw=54256, vdd_gpu_mw=0, vdd_cpu_soc_mw=30083)\",\"entropy_ledger\":{\"h_proc_milli_bits\":0,\"h_res_milli_bits\":0,\"h_ans_milli_bits\":640000,\"verified_correct\":true},\"kappa_nj_per_correct_bit\":32155199382,\"compliance_assertions\":[\"ADVERSARIAL_MISSING_0K_REJECTED_true\",\"SLS_5BARRIER_REMOUNT_VERIFIED_true\",\"RUNTIME_CORRUPT_SENSOR_FALSIFIED_true\",\"UNSEEN_QUERIES_EXACT_10000\"]}",
+    "blake3_hex": "259f34e6d94aaf9cc151ff052e711da149e772648713aa5605c6edba2a297405",
+    "ed25519_sig_hex": "3773b7cbb913281b23677b6558b6af697ae00ae7e1c9a9e2fbb9a47088caeba8063028124309ecafbb4b7fe8470000142d587df2a41031ac4f60758f69fb0202"
+  }
+}

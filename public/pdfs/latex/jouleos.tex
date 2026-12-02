@@ -148,7 +148,7 @@
 \title{\vspace{-1.2em}\textbf{The Search for JouleOS}}
 \author{\textbf{David Charlot, Open Interface Engineering}\\[0.15em]
 {\small Product white paper (review and design guide) $\cdot$ Open Interface Engineering $\cdot$ \href{https://research.openie.dev}{research.openie.dev}}}
-\date{\small 1 December 2026 (\texttt{Horizon H64 @ 5eda7bf}) $\cdot$ Web: \href{https://research.openie.dev/products/jouleos/}{research.openie.dev/products/jouleos/} $\cdot$ Archival LaTeX: \href{https://research.openie.dev/pdfs/latex/jouleos.pdf}{/pdfs/latex/jouleos.pdf} (\href{https://research.openie.dev/pdfs/latex/jouleos.tex}{.tex})}
+\date{\small 2 December 2026 (\texttt{Horizon H65 @ db58d86 / 0166305}) $\cdot$ Web: \href{https://research.openie.dev/products/jouleos/}{research.openie.dev/products/jouleos/} $\cdot$ Archival LaTeX: \href{https://research.openie.dev/pdfs/latex/jouleos.pdf}{/pdfs/latex/jouleos.pdf} (\href{https://research.openie.dev/pdfs/latex/jouleos.tex}{.tex})}
 
 \begin{document}
 \maketitle
@@ -158,7 +158,7 @@
 \noindent\fcolorbox{openieAmberBorder}{openieAmberBg}{%
   \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
     \small\color{openieDark}%
-    \textbf{Measurement.} Product white paper (review and design guide), kept apart from the research catalog; not a journal final. Reviews operating-system, instruction-set, hypervisor, unikernel, and agent-sandbox composition, specifies checkable capability-joule requirements, verifies the open Rust reference spine (\textbf{\texttt{jcp-satb-cad-spine}}, \textbf{\texttt{310} workspace tests}, \texttt{78,400}-pair provenance meet-semilattice), and documents public hypervisor milestones through \textbf{\texttt{Horizon H64 @ 5eda7bf}} (\texttt{41-PD} + \texttt{3-VM} \texttt{3.75 MiB} \texttt{seL4 Microkit 2.1.0}, \texttt{1,262} \texttt{CapDL} root objects, \texttt{26} zero-write passive gates, \texttt{720/720} cold-reboot rounds, \texttt{PD \#33 QCM6490} multi-graph \texttt{QnnContext .bin} + \texttt{Wave-128} scan, \texttt{PD \#34 Alif E7} \texttt{5}-epoch \texttt{OSPI0 AES-128} + \texttt{9}-stage \texttt{Vela} + \texttt{PPS0} \texttt{0 ns} target-time trigger, \texttt{13}-way \texttt{Slot P} closure, and \texttt{111} Quad-Stack / \texttt{155} total choice-free \texttt{Lean 4.36.0} theorems). Host verification counters are \texttt{reported\_j} and analytical schedules ($I_1 = 128\,\mu\text{J}$) are \texttt{est\_j} (\texttt{board\_metered = false} at the white-paper wrapper level). No fabricated citations.
+    \textbf{Measurement.} Product white paper (review and design guide), kept apart from the research catalog; not a journal final. Reviews operating-system, instruction-set, hypervisor, unikernel, and agent-sandbox composition, specifies checkable capability-joule requirements, verifies the open Rust reference spine (\textbf{\texttt{jcp-satb-cad-spine}}, \textbf{\texttt{310} workspace tests}, \texttt{78,400}-pair provenance meet-semilattice), and documents public hypervisor milestones through \textbf{\texttt{Horizon H65 @ db58d86 / 0166305}} (\texttt{43-PD} + \texttt{3-VM} \texttt{3.81 MiB} \texttt{seL4 Microkit 2.1.0}, \texttt{1,323} \texttt{CapDL} root objects, \texttt{28} zero-write passive gates, \texttt{744/744} cold-reboot rounds across \texttt{12/12} dual-boot runs, \texttt{+0} Ring-0 \texttt{LoC}, \texttt{PD \#35 QCM6490} zero-copy FastRPC \texttt{DMA-BUF} \texttt{3}-graph \texttt{QnnContext} \texttt{2.09$\times$} faster + \texttt{Adreno 643 SubgroupBallot}, \texttt{PD \#36 Alif E7} \texttt{6}-epoch \texttt{OSPI0 AES-128} + \texttt{10}-stage \texttt{Vela 5.2.0} + \texttt{Synopsys DWMAC4} hardware \texttt{TSN QoS} window, \texttt{14}-way \texttt{Slot Q} closure, and \texttt{115} Quad-Stack / \texttt{189} total \texttt{WaiosProofs} choice-free \texttt{Lean 4.36.0} theorems). Host verification counters are \texttt{reported\_j} and analytical schedules ($I_1 = 128\,\mu\text{J}$) are \texttt{est\_j} (\texttt{board\_metered = false} at the white-paper wrapper level). No fabricated citations.
   }%
 }
 
@@ -1528,6 +1528,68 @@ Ring-0 \texttt{joule-os-kernel}):
   and exact \texttt{I1\ =\ 128\ µJ} conservation across
   \textbf{\texttt{111} Quad-Stack / \texttt{155} total \texttt{waiOS}
   choice-free \texttt{Lean\ 4.36.0} theorems}.
+\end{itemize}
+
+\subsection{\texorpdfstring{15.4 December 2026 Horizon \texttt{H65}:
+\texttt{43}-PD \texttt{3.81\ MiB} \texttt{seL4}, Zero-Copy FastRPC
+\texttt{DMA-BUF} \texttt{3}-Graph \texttt{QnnContext} +
+\texttt{SubgroupBallot}, and Hardware \texttt{TSN\ QoS} \texttt{10}-Stage
+\texttt{Arm\ Vela\ 5.2.0} (\texttt{@\ db58d86} /
+\texttt{@\ 0166305})}{15.4 December 2026 Horizon H65: 43-PD 3.81 MiB seL4, Zero-Copy FastRPC DMA-BUF 3-Graph QnnContext + SubgroupBallot, and Hardware TSN QoS 10-Stage Arm Vela 5.2.0 (@ db58d86 / @ 0166305)}}\label{december-2026-horizon-h65}
+
+Advancing from Horizon \texttt{H64} (\texttt{41} protection domains),
+\textbf{Horizon \texttt{H65}} (\texttt{hardware-invariance\ @\ db58d86}
+and \texttt{joule-os-sota\ @\ 0166305}, detailed in
+\href{https://research.openie.dev/papers/sel4-heterogeneous-hil-consensus/}{\texttt{/papers/sel4-heterogeneous-hil-consensus/}})
+scales the Quad-Stack hypervisor to \textbf{\texttt{43}
+\texttt{seL4\ Microkit\ 2.1.0} protection domains and \texttt{3} Stage-2
+virtual machines} (\texttt{3.81\ MiB} \texttt{loader.img}, \texttt{1,323}
+static CapDL root objects, \textbf{\texttt{28} zero-write passive
+verification gates} with \texttt{rwMapCount\ =\ 0},
+\textbf{\texttt{744\ /\ 744} cold-reboot rounds across \texttt{12\ /\ 12}
+dual-boot runs}, and \texttt{+0} lines added to Ring-0
+\texttt{joule-os-kernel}):
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{\texttt{PD\ \#35} (\texttt{0x88CF} \texttt{WAIOSMEM}) ---
+  \texttt{QCM6490} zero-copy \texttt{DMA-BUF} \texttt{QnnMem} across a
+  \texttt{3}-graph \texttt{QnnContext} \& \texttt{Adreno\ 643}
+  \texttt{SubgroupBallot}}: Pins a \texttt{4,096\ B} FastRPC
+  \texttt{rpcmem\ DMA-BUF} (\texttt{fd\ =\ 6}) across \texttt{6}
+  \texttt{QnnMem\_register} (\texttt{QNN\_MEM\_TYPE\_ION}) handles inside
+  a \textbf{\texttt{3}-graph shared \texttt{QnnContext} binary}
+  (\texttt{numGraphs\ =\ 3}, \texttt{51\ =\ 17\ ×\ 3} ops,
+  \texttt{37,944\ B}, CRC \texttt{0x55ae981c}, \textbf{\texttt{2,182\ µs}
+  vs.~\texttt{4,565\ µs} = \texttt{2.09×} faster}) and imports zero-copy
+  into \texttt{Adreno\ 643} via \texttt{VK\_EXT\_external\_memory\_dma\_buf}
+  (\texttt{0} CPU \texttt{memcpy}), fusing
+  \texttt{GL\_KHR\_shader\_subgroup\_ballot} (\texttt{0xe269964f},
+  \texttt{17\ +\ 15\ =\ 32}, \texttt{scan\_s9\ =\ 1337}) inside an Epoch-6
+  \texttt{0}-hop \textbf{\texttt{1,024\ B} \texttt{8}-capsule tunnel
+  (\texttt{1,400\ B\ <\ 1,472\ B} Wi-Fi MTU)}.
+\item
+  \textbf{\texttt{PD\ \#36} (\texttt{0x88D0} \texttt{WAIOSTSN}) ---
+  \texttt{Alif\ Ensemble\ E7} hexa-epoch \texttt{AES-128} +
+  \texttt{10}-stage \texttt{Arm\ Vela\ 5.2.0} + \texttt{Synopsys\ DWMAC4}
+  \texttt{TSN\ QoS} window}: Rotates \texttt{6} \texttt{OSPI0\ AES-128}
+  key slots (\texttt{Key1..Key6}, \texttt{keyrot6\ =\ 0x83061091}),
+  executes \texttt{34} NPU ops (\texttt{16,768} MACs, \texttt{0\%} CPU
+  fallback) across concurrent dual \texttt{Ethos-U55} cores, and gates a
+  \texttt{12\ ×\ 142\ B\ =\ 1,704\ B} \texttt{J28} Layer-2 burst via
+  \texttt{MTL\_TxQ0\_Op\_Mode\ =\ 0x0007000a}
+  (\texttt{PPS0\_Interval\ =\ 199,999}, \texttt{PPS0\_Width\ =\ 99,999}).
+\item
+  \textbf{\texttt{14}-way tri-orthogonal \texttt{JOUARENA} \texttt{Slot\ Q}
+  closure \& \texttt{189} total \texttt{WaiosProofs} choice-free
+  \texttt{Lean\ 4.36.0} theorems}: Closes \texttt{Slot\ Q} (\texttt{0xC800},
+  Epoch-31 \texttt{prov\_q\ >\ prov\_p\ >\ prov\_o},
+  \texttt{q24\_raw\_dist\_q\ =\ 0}, \texttt{O(1)} co-rollback
+  \texttt{tx\_epoch:\ 30\ -\textgreater{}\ 31\ -\textgreater{}\ 32}) under
+  exact \texttt{I1\ =\ 128\ µJ} conservation across \textbf{\texttt{115}
+  Quad-Stack / \texttt{189} total \texttt{WaiosProofs} choice-free
+  \texttt{Lean\ 4.36.0} theorems}.
 \end{itemize}
 
 \end{document}

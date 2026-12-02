@@ -1,0 +1,135 @@
+{
+  "host_label": "nvidia-jetson-thor",
+  "arch_os": "aarch64-linux",
+  "bps25_wasm_skill": {
+    "skill_id": "finance.settlement_bps_25",
+    "wasm_bytes": 130,
+    "wasm_module_blake3_hex": "f4ea0015c2884560061a50e492bab442a3f81fd34c811d1a58e3421d9ebbdfa5",
+    "cedar_authorized": true,
+    "cedar_forbid_egress_blocked": true,
+    "qfbv_equivalence": {
+      "proven_equivalent": true,
+      "arity": 1,
+      "state_space_bits": 64,
+      "aig_and_gates": 66215,
+      "cnf_clauses": 0,
+      "cdcl_conflicts": 0,
+      "solve_micros": 11539,
+      "counterexample_inputs": null
+    },
+    "qfbv_bounds": {
+      "proven_equivalent": true,
+      "arity": 1,
+      "state_space_bits": 64,
+      "aig_and_gates": 66216,
+      "cnf_clauses": 136137,
+      "cdcl_conflicts": 0,
+      "solve_micros": 25135,
+      "counterexample_inputs": null
+    },
+    "sandbox_sample_runs": 256,
+    "deterministic_fuel_per_call": 11,
+    "output_stream_blake3_hex": "debe0916eef7872c2751c9d7834985e1b7887a7d2d4e3ef381202ce9184d3dfd"
+  },
+  "kelvin_mk_wasm_skill": {
+    "skill_id": "physics.kelvin_convert_mk",
+    "wasm_bytes": 106,
+    "wasm_module_blake3_hex": "d2312faa318b12b67eae28f5086f1ef7d94fa07619982eff4474d99df42383cc",
+    "cedar_authorized": true,
+    "cedar_forbid_egress_blocked": true,
+    "qfbv_equivalence": {
+      "proven_equivalent": true,
+      "arity": 1,
+      "state_space_bits": 64,
+      "aig_and_gates": 5816,
+      "cnf_clauses": 0,
+      "cdcl_conflicts": 0,
+      "solve_micros": 466,
+      "counterexample_inputs": null
+    },
+    "qfbv_bounds": {
+      "proven_equivalent": true,
+      "arity": 1,
+      "state_space_bits": 64,
+      "aig_and_gates": 6282,
+      "cnf_clauses": 8997,
+      "cdcl_conflicts": 114,
+      "solve_micros": 9627,
+      "counterexample_inputs": null
+    },
+    "sandbox_sample_runs": 256,
+    "deterministic_fuel_per_call": 10,
+    "output_stream_blake3_hex": "1acb38463c6ea56f361b12c3c45d96a30a3629e97bf4eaad2ee967d93ccbf8fa"
+  },
+  "needle_trojan_refutation": {
+    "trigger_secret_i64": 734921107,
+    "prng_fuzz_samples_tested": 10000,
+    "prng_fuzz_false_pass": true,
+    "qfbv_refutation": {
+      "proven_equivalent": false,
+      "arity": 1,
+      "state_space_bits": 64,
+      "aig_and_gates": 66508,
+      "cnf_clauses": 136773,
+      "cdcl_conflicts": 5,
+      "solve_micros": 43198,
+      "counterexample_inputs": [
+        734921107
+      ]
+    },
+    "exact_witness_recovered": true
+  },
+  "xylo_neuromorphic": {
+    "host_label": "nvidia-jetson-thor",
+    "arch_os": "aarch64-linux",
+    "fabric_locus": "snn.synsense.xylo",
+    "xylo_part_number": "SYNS65302",
+    "hardware_execution_live": false,
+    "silicon_telemetry": null,
+    "tmac_16x16_vectors_verified": 8,
+    "tmac_16x16_unit_weight": 16,
+    "tmac_cpu_locus": "cpu.simd.neon",
+    "tmac_digest_hex": "9be29db42f5c7e02e4fbfea5ef7b705612796230452a898a47a65d9bdbb27215",
+    "tmac_xylosim_matches_cpu_exact": true,
+    "recurrent_network_shape": "16_in -> 16_ien / 32_hidden_recurrent / 16_oen -> 8_out",
+    "recurrent_timesteps": 32,
+    "recurrent_total_sops": 5248,
+    "recurrent_total_hidden_spikes": 1454,
+    "recurrent_total_output_spikes": 168,
+    "recurrent_deterministic_checksum_i32": 2103505813,
+    "recurrent_trajectory_blake3_hex": "203360d911f20ffd75c36d59fdf39f746aceb7213bf8721aeccc6518d35e748b",
+    "neuromorphic_energy": {
+      "device": "SynSense Xylo Audio 3",
+      "part": "SYNS65302",
+      "sops": 5248,
+      "active_seconds": 0.32,
+      "dynamic_joules": 5.248e-9,
+      "idle_joules": 3.2e-7,
+      "total_joules": 3.2524800000000003e-7,
+      "total_picojoules": 325248,
+      "joules_per_sop": 6.197560975609756e-11
+    },
+    "hubble_13b_micro_receipt_hex": "57d4530695f3607d0000bd1867",
+    "hubble_13b_micro_receipt": {
+      "work_class": "Route",
+      "fabric_locus": "NeuromorphicXylo",
+      "skill_slot_id": 1619,
+      "deterministic_result_i32": 2103505813,
+      "measured_energy_milli_joules": 0,
+      "blake3_tag24_hex_val": 6756541
+    },
+    "receipt": {
+      "body_json": "{\"version\":1,\"device_pubkey_hex\":\"dfe6b4bb59d15b2529ef93c19fe0435f0e59ddccf402e657b01acf597e926a78\",\"host_label\":\"nvidia-jetson-thor\",\"arch_os\":\"aarch64-linux\",\"work_class\":\"Route\",\"fabric_locus\":\"NeuromorphicXylo\",\"bundle_digest_hex\":\"9be29db42f5c7e02e4fbfea5ef7b705612796230452a898a47a65d9bdbb27215\",\"input_digest_hex\":\"450b11e71bf5c56497183c9ad3e3188c6998e911f3451e88642eb068e7e00ad2\",\"output_digest_hex\":\"203360d911f20ffd75c36d59fdf39f746aceb7213bf8721aeccc6518d35e748b\",\"window_ns\":[1796183811271382267,1796183811273657218],\"elapsed_ns\":2274951,\"measured_uj\":107274,\"estimated_uj\":1,\"provenance\":\"HardwareRailModel\",\"rail_detail\":\"ina_shunt(board_mw=47158, vdd_gpu_mw=0, vdd_cpu_soc_mw=28512)\",\"entropy_ledger\":{\"h_proc_milli_bits\":0,\"h_res_milli_bits\":0,\"h_ans_milli_bits\":32000,\"verified_correct\":true},\"kappa_nj_per_correct_bit\":3352312,\"compliance_assertions\":[\"XYLO_AUDIO3_SYNS65302_INTEGER_BITSHIFT_CUBA_LIF_H_PROC_ZERO\",\"TMAC_16X16_TERNARY_TILE_TO_XYLO_MEMBRANE_EQUIVALENCE_VERIFIED\",\"SOP_NEUROMORPHIC_ENERGY_LEDGER_PRICED\",\"WAIOSHUB_13B_NIBBLE_0XD_NEUROMORPHIC_XYLO_VERIFIED\"]}",
+      "blake3_hex": "26c79a2d4493ac0280a14e7a1d2aba487683a3f751609f21440f7033360c4cf6",
+      "ed25519_sig_hex": "57283b638f2eaf4e596fd541403f71cf6a20a7f0583a0c999b93ab1db4b83a77bf61108831687137f4c629074c54ef730d9bf7e012c52813c6d8057a45843b03"
+    }
+  },
+  "combined_deterministic_blake3_hex": "b7ab533d72714e846b22dd71a0906d0745947f9cd345e3f811291b4c75020531",
+  "total_wall_ms": 107,
+  "measured_uj": 5132827,
+  "receipt": {
+    "body_json": "{\"version\":1,\"device_pubkey_hex\":\"dfe6b4bb59d15b2529ef93c19fe0435f0e59ddccf402e657b01acf597e926a78\",\"host_label\":\"nvidia-jetson-thor\",\"arch_os\":\"aarch64-linux\",\"work_class\":\"Verify\",\"fabric_locus\":\"NeuromorphicXylo\",\"bundle_digest_hex\":\"f4ea0015c2884560061a50e492bab442a3f81fd34c811d1a58e3421d9ebbdfa5\",\"input_digest_hex\":\"9be29db42f5c7e02e4fbfea5ef7b705612796230452a898a47a65d9bdbb27215\",\"output_digest_hex\":\"b7ab533d72714e846b22dd71a0906d0745947f9cd345e3f811291b4c75020531\",\"window_ns\":[1796183811166481474,1796183811275324496],\"elapsed_ns\":107374719,\"measured_uj\":5132827,\"estimated_uj\":0,\"provenance\":\"HardwareRailModel\",\"rail_detail\":\"ina_shunt(board_mw=47158, vdd_gpu_mw=0, vdd_cpu_soc_mw=28512)\",\"entropy_ledger\":{\"h_proc_milli_bits\":0,\"h_res_milli_bits\":0,\"h_ans_milli_bits\":32768000,\"verified_correct\":true},\"kappa_nj_per_correct_bit\":156641,\"compliance_assertions\":[\"QFBV_2POW64_BPS25_PROVEN_true\",\"QFBV_2POW64_KELVIN_MK_PROVEN_true\",\"QFBV_NEEDLE_TROJAN_WITNESS_RECOVERED_true\",\"XYLO_SYNS65302_TMAC_EXACT_true\",\"XYLO_CUBA_LIF_32T_SOPS_5248\"]}",
+    "blake3_hex": "89bdf41afa3d3ac3a9407ae0d8772f3b9463408202af34d32a4b550dacef1d5b",
+    "ed25519_sig_hex": "7c0040125de68a3678775949f0799a59555850b7e9017395613a68620723f16d1534e7b6dce15c288980016c960a887b2f99832135413c371bb06cb24aac0001"
+  }
+}

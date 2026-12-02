@@ -175,7 +175,7 @@
 \title{\vspace{-1.2em}\textbf{Pipelines for Computer Automation of Software Development and Maintenance}}
 \author{\textbf{David Charlot, Open Interface Engineering}\\[0.15em]
 {\small Research paper $\cdot$ Open Interface Engineering $\cdot$ \href{https://research.openie.dev}{research.openie.dev}}}
-\date{\small 2026-12-01 $\cdot$ Web: \href{https://research.openie.dev/papers/software-automation-pipelines/}{research.openie.dev/papers/software-automation-pipelines/} $\cdot$ Archival PDF: \href{https://research.openie.dev/pdfs/software-automation-pipelines.pdf}{/pdfs/software-automation-pipelines.pdf} (\href{https://research.openie.dev/pdfs/latex/software-automation-pipelines.tex}{.tex})}
+\date{\small 2026-12-02 $\cdot$ Web: \href{https://research.openie.dev/papers/software-automation-pipelines/}{research.openie.dev/papers/software-automation-pipelines/} $\cdot$ Archival PDF: \href{https://research.openie.dev/pdfs/software-automation-pipelines.pdf}{/pdfs/software-automation-pipelines.pdf} (\href{https://research.openie.dev/pdfs/latex/software-automation-pipelines.tex}{.tex})}
 
 \begin{document}
 \maketitle
@@ -185,7 +185,7 @@
 \noindent\fcolorbox{openieAmberBorder}{openieAmberBg}{%
   \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
     \small\color{openieDark}%
-    \textbf{Measurement.} Research paper, open topic, not a journal final. Synthesizes published software-engineering measurements alongside reproducible OpenIE receipts across \texttt{openIE-dev/rce} (\texttt{@ 258cbb11}), \texttt{universal-coding-basis} \texttt{N64 v1.0.0} (\texttt{@ ca77ed8}, \texttt{ucb-hourglass} 4-gap closure), \texttt{Lux} \texttt{lux-gate} (\texttt{\textasciitilde309 $\mu$s/screen}, \texttt{94.3\%} auto-fix), \texttt{cleanroom/spec v1} (\texttt{400/400} \texttt{canon\_json} floats), \texttt{JouleDB v0.35.0} (\texttt{27}-format \texttt{CAS}, \texttt{1.82 s} \texttt{TPC-H SF=10}, \texttt{112} \texttt{MCP} tools), \texttt{Commons Scholar v84} (\texttt{69} \texttt{MCP} tools, \texttt{13} \texttt{v0.58.0} \texttt{SDK}s), \texttt{lut-adapt v4.0} (\texttt{@ ac0346b}), \texttt{JouleOS waiOS-H64} (\texttt{@ 5eda7bf}, \texttt{41-PD} \texttt{seL4}, \texttt{111/155} \texttt{Lean 4.36.0} theorems), and Replication Kits \texttt{\#1--\texttt{\#10}}. Physical DC rail shunt \texttt{measured\_j} (\texttt{Jetson AGX Thor} \texttt{TI INA3221}/\texttt{INA238} and \texttt{AMD Kria KV260} \texttt{INA260}), host \texttt{RAPL}/\texttt{IOReport} \texttt{reported\_j}, analytical \texttt{est\_j}, and \texttt{unmetered} counts are strictly segregated and never summed across boundaries. No fabricated citations.
+    \textbf{Measurement.} Research paper, open topic, not a journal final. Synthesizes published software-engineering measurements alongside reproducible OpenIE receipts across \texttt{openIE-dev/rce} (\texttt{@ 258cbb11}), \texttt{universal-coding-basis} \texttt{N64 v1.2.0} (\texttt{@ 478b769}, \texttt{17} crates: \texttt{ucb-hourglass v1.0.0} + \texttt{ucb-cospan v1.1.0 @ a443296} + \texttt{ucb-fabric v1.2.0}, \texttt{286} measured grammars, \texttt{6} zero-axiom \texttt{Lean 4.36.0} \texttt{17,920}-bit MDL optimality theorems, sub-\texttt{16 ms} edit-time \texttt{LSP}), \texttt{Lux} \texttt{lux-gate} (\texttt{\textasciitilde309 $\mu$s/screen}, \texttt{94.3\%} auto-fix), \texttt{cleanroom/spec v1} (\texttt{400/400} \texttt{canon\_json} floats + \texttt{R-PRICE-1}), \texttt{JouleDB v0.36.0} (\texttt{35}-format \texttt{CAS}, \texttt{DenseBranch} \texttt{479.1 ms SF=1} \& \texttt{1.52 s TPC-H SF=10}, \texttt{20.9k TPS OLTP}, \texttt{116} \texttt{MCP} tools), \texttt{Commons Scholar v86} (\texttt{v0.60.0}, \texttt{13} \texttt{SDK}s, \texttt{398/398 CDP}), \texttt{lut-adapt v4.0} (\texttt{@ ac0346b}), \texttt{JouleOS waiOS-H65} (\texttt{@ db58d86 / 0166305}, \texttt{43-PD} \texttt{seL4}, \texttt{28} passive gates, \texttt{115/189} \texttt{Lean 4.36.0} theorems), and Replication Kits \texttt{\#1--\texttt{\#19}} (incl.\ \texttt{Kit \#19 @ fab4cf5} \texttt{3/384 = 0.78\%} cold brownfield PR coverage). Physical DC rail shunt \texttt{measured\_j} (\texttt{Jetson AGX Thor} \texttt{TI INA3221}/\texttt{INA238}, with \texttt{TI INA3221 $\neq$ TI INA238} never summed, and \texttt{AMD Kria KV260} \texttt{INA260}), host \texttt{RAPL}/\texttt{IOReport} \texttt{reported\_j}, analytical \texttt{est\_j}, and \texttt{unmetered} counts are strictly segregated and never summed across boundaries. No fabricated citations.
   }%
 }
 
@@ -207,7 +207,7 @@
 \hrule
 \vspace{8pt}
 
-\emph{1 December 2026. Interactive bridge:
+\emph{2 December 2026. Interactive bridge:
 \href{https://research.openie.dev/automation-pipelines/}{/automation-pipelines/}.
 Companion studies:
 \href{https://research.openie.dev/papers/universal-coding-basis/}{Universal
@@ -250,14 +250,14 @@ and novel algorithm/dataflow architectures, mapped in
 Synthesizing empirical measurements from external literature and
 self-checked Open Interface Engineering reference implementations
 (\texttt{openIE-dev/rce} at commit \texttt{258cbb11},
-\texttt{openIE-dev/universal-coding-basis} \textbf{\texttt{N64\ v1.0.0}
-at \texttt{ca77ed8} (\texttt{ucb-hourglass})} in
+\texttt{openIE-dev/universal-coding-basis} \textbf{\texttt{N64\ v1.2.0}
+at \texttt{478b769} (\texttt{17} crates: \texttt{ucb-hourglass\ v1.0.0}, \texttt{ucb-cospan\ v1.1.0\ @\ a443296}, and \texttt{ucb-fabric\ v1.2.0})} in
 \href{https://research.openie.dev/papers/universal-coding-basis/}{\texttt{/papers/universal-coding-basis/}},
 \textbf{\texttt{cleanroom/spec\ v1}}, \texttt{Lux} \texttt{lux-gate},
-\textbf{\texttt{JouleDB\ v0.35.0}},
-\textbf{\texttt{Commons\ Scholar\ v84}}, and
+\textbf{\texttt{JouleDB\ v0.36.0}},
+\textbf{\texttt{Commons\ Scholar\ v86}} (\texttt{v0.60.0}), and
 \texttt{openIE-dev/openie-research-experiments} Kits \texttt{\#1}
-through \texttt{\#10}), we document a stark saturation asymmetry in the
+through \texttt{\#19}), we document a stark saturation asymmetry in the
 dominant autoregressive pipeline: frontier token loops approach
 high-\texttt{70\%} to high-\texttt{90\%} resolution on prompted,
 human-localized issue benchmarks while recovering roughly \texttt{4.7\%}
@@ -266,34 +266,20 @@ on unprompted repository-wide hidden-defect sweeps, burning
 roughly \texttt{85\%} of session traffic spent re-reading static
 repository context. Across the full eight-stage software
 lifecycle---from the \texttt{64}-element Minimum Basis Nucleus
-(\textbf{\texttt{N64\ v1.0.0}}: \texttt{512\ /\ 512} context-isolated
-semantic mutant kills, \texttt{100\%} \texttt{20}-workspace unprompted
+(\textbf{\texttt{N64\ v1.2.0}}: \texttt{512\ /\ 512} context-isolated
+semantic mutant kills, \texttt{6} zero-axiom \texttt{Lean\ 4.36.0} \texttt{17,920}-bit \texttt{MDL} optimality theorems, \texttt{286} measured grammars, \texttt{100\%} \texttt{20}-workspace unprompted
 \texttt{SWE-sweep} auto-repair at \texttt{0} \texttt{LLM} tokens,
 \textbf{\texttt{ucb-hourglass}} closure of all \texttt{4} lower-waist
-gap classes in Cleanroom's \texttt{182}-row \texttt{failure-classes.csv}
-via \texttt{6\ /\ 6} \texttt{\#!{[}no\_std{]}} Low-Level Borrow Calculus
-(\texttt{LLBC})/\texttt{Form} \(\to\) \texttt{Lean\ 4.36.0} zero-axiom
-extracted kernels, a \texttt{4,352}-bit \texttt{{[}u64;\ 68{]}} Kulisch
-exact \texttt{IEEE\ 754} \texttt{binary64} superaccumulator,
-\texttt{5}-target lowering adding WebGPU Shading Language
-(\texttt{WGSL}, \texttt{80\ /\ 80} vectors + \texttt{W-GRP-1..3})
-alongside \texttt{ARM64}, \texttt{x86-64}, \texttt{RV64IM}, and
-\texttt{Wasm32}, \texttt{11}-\texttt{ISA}
-\texttt{\{32b,\ 64b\}\ ×\ \{LSB,\ MSB\}} wire parity +
-\texttt{T6-FfiSliceCap}, \texttt{48}-cut \texttt{WAIOS-SLS-ZC1}
-\texttt{0}-torn-commit crash atomicity + \texttt{seL4} \texttt{128\ µJ}
-zero-write conservation, \texttt{400\ /\ 400}
+gap classes in Cleanroom's \texttt{182}-row \texttt{failure-classes.csv}, \textbf{\texttt{ucb-cospan\ v1.1.0}} \texttt{SI}/\texttt{Vest}/\texttt{WIT}/\texttt{JouleContract\ v0.8.0} contracts, \textbf{\texttt{ucb-fabric\ v1.2.0}} \texttt{R1}--\texttt{R5} physical-fabric certification + sub-\texttt{16\ ms} edit-time \texttt{LSP} + \texttt{R-PRICE-1}, \texttt{400\ /\ 400}
 \texttt{cleanroom/spec\ v1} \texttt{canon\_json} float vectors, and
 \texttt{16\ /\ 16} legacy
 \texttt{COBOL}/\texttt{Fortran}/\texttt{C89}/\texttt{PL-SQL} replay
 lifters) and the \texttt{\textasciitilde{}309\ µs/screen} zero-model
 \texttt{Lux} design gate (\texttt{94.3\%} deterministic auto-fix) to
-\textbf{\texttt{JouleDB\ v0.35.0} (\texttt{27}-format content-addressed
-storage, \texttt{1.82\ s} Transaction Processing Performance Council
-(\texttt{TPC})-H scale factor \texttt{10}, \texttt{112} Model Context
-Protocol (\texttt{MCP}) tools)} and \textbf{\texttt{Scholar\ v84}
-(\texttt{69}-tool \texttt{MCP}, \texttt{13} \texttt{v0.58.0} software
-development kits)}---one invariant governs both soundness and total cost
+\textbf{\texttt{JouleDB\ v0.36.0} (\texttt{35}-format universal binary content-addressed
+storage, \texttt{DenseBranch} \texttt{479.1\ ms} \texttt{TPC}-H \texttt{SF=1.0} \& \texttt{1.52\ s} \texttt{SF=10.0}, \texttt{20.9k\ TPS\ OLTP}, \texttt{116} Model Context
+Protocol (\texttt{MCP}) tools)} and \textbf{\texttt{Scholar\ v86}
+(\texttt{v0.60.0}, \texttt{13} \texttt{SDK}s, \texttt{398/398\ CDP})}---one invariant governs both soundness and total cost
 of ownership: \emph{we are not building a better Tycho table; we are
 crystallizing verified transitions into canonical forms and nanojoule
 lookups, confining generative search to genuine residual gaps}.
@@ -2233,13 +2219,11 @@ bounded-sampling labels \\
 Generated \texttt{LSP}/\texttt{DAP}/tree-sitter adapters backed by
 replay-admitted \texttt{G0} competence sustain interactive editing
 (\texttt{\textless{}=\ 16\ ms} keystroke budget) across languages &
-Extending \texttt{editor\_loop.rs} from synchronous integer Rust
-procedures to heap-allocating, asynchronous multi-crate workspaces
-across the \texttt{270} Constellation grammars breaches frame-time
-budgets or leaks runtime errors & Prototype verified on \texttt{52}-edit
-Rust loop (\texttt{0} escaped runtime errors) and \texttt{14}-editor
-\texttt{rce-lsp} packaging; full polyglot live-IDE \texttt{LSP}
-diagnostics-on-type across all \texttt{270} grammars remains open \\
+Extending \texttt{editor\_loop.rs} and \texttt{ucb-fabric} edit-time \texttt{LSP} from synchronous procedures to heap-allocating, asynchronous multi-crate workspaces
+across the \texttt{286} measured grammars breaches frame-time
+budgets or leaks runtime errors & Verified on \texttt{52}-edit
+Rust loop (\texttt{0} escaped runtime errors), \texttt{14}-editor
+\texttt{rce-lsp} packaging, and \texttt{ucb-fabric\ v1.2.0} (\texttt{@\ 478b769}) sub-\texttt{16\ ms} zero-escaped-error edit-time \texttt{LSP}; million-line asynchronous multi-crate live-IDE evaluation across all \texttt{286} grammars remains open \\
 \textbf{\texttt{SAP-F5}} · \emph{Specification Vacuity Under
 Autoformalization} & \texttt{Spec\ ⊥\ Impl} isolation + \texttt{100\%}
 AST Mutant Kill Gate blocks Goodhart specification gaming & An automated
@@ -2288,21 +2272,21 @@ synthesis & \textbf{\texttt{16\ /\ 16} legacy \texttt{COBOL-85\ COMP-3},
 \texttt{FORTRAN\ 77/90}, \texttt{ANSI\ C89}, and \texttt{PL/SQL} modules
 verified across \texttt{128\ /\ 128} replay events (\texttt{0}
 divergences, \texttt{64\ /\ 64} translation mutants killed,
-\texttt{0\ B} source egress) in \texttt{N64\ v1.0.0}
-(\texttt{@\ ca77ed8})}
+\texttt{0\ B} source egress) in \texttt{N64\ v1.2.0}
+(\texttt{@\ 478b769})}
 (\href{https://research.openie.dev/papers/universal-coding-basis/}{\texttt{/papers/universal-coding-basis/}});
 full mainframe \texttt{JCL}/CICS estates remain an active engineering
 extension \\
 \textbf{\texttt{SAP-F9}} · \emph{Kepler Corpus-Saturation vs.~Tycho
 Scaling} & Once a canonical functional \texttt{Form} (\texttt{ucb-form}
-/ \texttt{ucb-hourglass\ v1.0.0} / \texttt{RCE}) covers an obligation
+/ \texttt{ucb-hourglass} / \texttt{ucb-fabric\ v1.2.0} / \texttt{RCE}) covers an obligation
 domain, feeding additional duplicate or paraphrased surface-code clones
 yields negligible change in verified solution quality or execution
 joules & Adding \texttt{10×–100×} more surface syntax clones of
 already-covered \texttt{N64} generators materially alters \texttt{G0}
 output accuracy or is required to prevent regression on solved forms &
 Supported on \texttt{384} polyglot projections (\texttt{6.0×} collapse
-onto \texttt{64} \texttt{N64} forms, \texttt{0\ /\ 640} rename drift)
+onto \texttt{64} \texttt{N64} forms, \texttt{0\ /\ 640} rename drift), \texttt{6} zero-axiom \texttt{Lean\ 4.36.0} \texttt{OpenIE.BasisOptimality} \texttt{17,920}-bit \texttt{MDL} theorems,
 and \texttt{1,000}-step \texttt{Zipf(0.85)} campaign
 (\texttt{Good-Turing} unseen mass \(\hat{u} = 0.0\) after \texttt{64}
 unique obligations); external domain-transfer saturation curves are
@@ -2318,11 +2302,9 @@ human intervention & Audited real-world maintenance commit streams
 resolve \texttt{\textless{}\ 60\%} of routine transitions at
 \texttt{G0}/\texttt{G1} or leak routine syntax/boilerplate edits into
 \texttt{G3}--\texttt{G5} model invocations & \texttt{93.18\%}
-\texttt{G0} hit rate observed on the \texttt{1,000}-step
-\texttt{Zipf(0.85)} factory stream (\texttt{N*\ =\ 4}) and
-\texttt{51\ /\ 52} (\texttt{98.1\%}) on the Rust editor trace; versioned
-public coverage measurement across external brownfield GitHub/enterprise
-repositories is registered as the primary adoption benchmark \\
+\texttt{G0} hit rate on the \texttt{1,000}-step
+\texttt{Zipf(0.85)} factory stream (\texttt{N*\ =\ 4}),
+\texttt{51\ /\ 52} (\texttt{98.1\%}) on the Rust editor trace, and \texttt{245\ /\ 300} (\texttt{81.7\%}) in the post-structuring \texttt{Kit\ \#18} domain simulation; conversely, on \textbf{unstructured cold public brownfield GitHub repositories (\texttt{C\_struct\ =\ 0}, \texttt{Kit\ \#19} \texttt{@\ fab4cf5}, \texttt{32} repos × \texttt{12} \texttt{FAIL\_TO\_PASS} merged PRs = \texttt{384}, \texttt{N\_raw\ =\ 4,432})}, \texttt{G0}/\texttt{G1} closes \textbf{\texttt{3\ /\ 384\ =\ 0.78\%} (95\% Wilson \texttt{{[}0.27\%,\ 2.27\%{]}}; \texttt{3\ /\ 37\ =\ 8.11\%} \texttt{{[}2.80\%,\ 21.30\%{]}} on single-statement PRs; \texttt{0\ /\ 347} on multi-statement/multi-file PRs; \texttt{6.671\ J} net dynamic \texttt{TI\ INA3221} \texttt{measured\_j} on \texttt{Jetson\ AGX\ Thor})}, refuting naive transfer of structured simulation rates to unstructured repositories and leaving \emph{post-structuring} multi-repo enterprise commit streams as the open empirical gate \\
 \textbf{\texttt{SAP-F11}} · \emph{Total-System-Cost (\texttt{TCO})
 Break-Even vs.~Subsidized Tokens} & Over changes \texttt{2..n} of a
 repository's maintenance lifecycle, fully loaded substrate \texttt{TCO}
@@ -2535,10 +2517,10 @@ conflating subsidized API prices with physical joules \\
   Open Interface Engineering, ``The Search for JouleOS'' and
   ``Zero-Write Hardware-in-the-Loop Consensus Under seL4,'' Horizons
   \texttt{H56} (\texttt{joule-os-sota\ @\ d744028}), \texttt{waiOS-H63}
-  (\texttt{@\ 10060fb}), and \texttt{waiOS-H64}
-  (\texttt{hardware-invariance\ @\ 5eda7bf}, \texttt{41-PD}
-  \texttt{3.75\ MiB} \texttt{seL4}, \texttt{26} zero-write gates,
-  \texttt{111\ /\ 155} \texttt{Lean\ 4.36.0} theorems), 2026.
+  (\texttt{@\ 10060fb}), \texttt{waiOS-H64} (\texttt{@\ 5eda7bf}), and \texttt{waiOS-H65}
+  (\texttt{hardware-invariance\ @\ db58d86} / \texttt{joule-os-sota\ @\ 0166305}, \texttt{43-PD}
+  \texttt{3.81\ MiB} \texttt{seL4}, \texttt{28} zero-write gates,
+  \texttt{115\ /\ 189} \texttt{Lean\ 4.36.0} theorems), 2026.
   \href{https://research.openie.dev/products/jouleos/}{/products/jouleos/}
   ·
   \href{https://research.openie.dev/papers/sel4-heterogeneous-hil-consensus/}{/papers/sel4-heterogeneous-hil-consensus/}
@@ -2597,10 +2579,10 @@ conflating subsidized API prices with physical joules \\
 \item
   Open Interface Engineering, ``The Universal Coding Basis: An
   Orthogonal 64-Element Computational Nucleus and Deterministic Design
-  Gate for Software Automation (\texttt{N64\ v1.0.0\ @\ ca77ed8},
-  \texttt{ucb-hourglass}, \texttt{Lux} \texttt{lux-gate},
-  \texttt{cleanroom/spec\ v1}, \texttt{JouleDB\ v0.35.0}, and
-  \texttt{Scholar\ v84}),'' and companion technical study ``Residual
+  Gate for Software Automation (\texttt{N64\ v1.2.0\ @\ 478b769},
+  \texttt{17} crates: \texttt{ucb-hourglass}, \texttt{ucb-cospan}, and \texttt{ucb-fabric}, \texttt{Lux} \texttt{lux-gate},
+  \texttt{cleanroom/spec\ v1}, \texttt{JouleDB\ v0.36.0}, and
+  \texttt{Commons\ Scholar\ v86}),'' and companion technical study ``Residual
   Fabric Utilization,'' 2026.
   \href{https://research.openie.dev/papers/universal-coding-basis/}{/papers/universal-coding-basis/}
   ·

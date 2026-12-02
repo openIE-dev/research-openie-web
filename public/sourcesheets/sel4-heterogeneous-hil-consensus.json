@@ -4,7 +4,7 @@
   "generated_at": "2026-12-02T02:00:00Z",
   "study_slug": "sel4-heterogeneous-hil-consensus",
   "title": "Zero-Write Hardware-in-the-Loop Consensus Under seL4: Six-Engine QCM6490 Lockstep, Encrypted Dual-Ethos-U55 XIP, and Layer-2 Precision Time",
-  "short_title": "Horizon H64: 41-PD seL4, Adreno Wave-128 & 0 ns PPS0",
+  "short_title": "Horizon H65: 43-PD seL4, Zero-Copy QnnMem & DWMAC4 TSN",
   "category": "Hardware, Silicon & OS",
   "paper_url": "https://research.openie.dev/papers/sel4-heterogeneous-hil-consensus/",
   "paper_path": "/papers/sel4-heterogeneous-hil-consensus/",
@@ -123,8 +123,8 @@
   "energy_accounting": {
     "orthogonality_invariant": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered",
     "study_primary_evidence_class": "measured_j",
-    "study_energy_tier_label": "Board PMIC & seL4 Cinder Ledger",
-    "study_energy_disclosure": "Signed Provenance · Self-Checked (Horizon H64 @ 5eda7bf). Separates QCM6490 USB-C PMIC & multi-graph QnnContext .bin 2.07× + Adreno 643 Wave-128 scan 0x88CD (reported_j), 41-PD 3.75 MiB seL4 (26 zero-RW gates, 720/720 cold-reboot rounds, 128 µJ Cinder est_j), and Alif E7 penta-epoch AES + 9-stage Vela + 0 ns DWMAC4 PPS0 hardware target-time trigger 0x88CE + 13-way Slot P + 111/155 Lean 4.36.0 theorems (unmetered).",
+    "study_energy_tier_label": "Board PMIC, Hardware TSN & seL4 Cinder Ledger",
+    "study_energy_disclosure": "Signed Provenance · Self-Checked (Horizon H65). Separates QCM6490 USB-C PMIC & zero-copy DMA-BUF QnnMem 3-graph QnnContext 2.09× + Adreno SubgroupBallot 0x88CF (reported_j), 43-PD seL4 Microkit 2.1.0 (14-way Slot Q closure, 744/744 cold-reboot rounds, 128 µJ Cinder est_j), and Alif Ensemble E7 6-epoch AES-128 XIP + 10-stage Arm Vela + Synopsys DWMAC4 hardware TSN gate schedule 0x88D0 + 189 WaiosProofs Lean 4.36.0 theorems (unmetered).",
     "media_local_pipeline_j_per_min": 794.21,
     "media_local_pipeline_kv260_net_j_per_min": 213.67,
     "media_lowbw_15s_mp4_thor_ina3221_j_per_min": 109.41,
@@ -140,7 +140,7 @@
   "claims": [
     {
       "claim_id": "SEL4_HETEROGENEOUS_HIL_CONSENSUS_C01",
-      "statement": "Thirty-seven isolated protection domains and three virtual machines under seL4 pass 12 of 12 cold reboots with 22 zero-write passive gates and 128 microjoules conserved to the exact integer.",
+      "statement": "Forty-three capability-isolated protection domains and three Stage-2 virtual machines under seL4 close 14-way Slot Q consensus across 744 of 744 cold-reboot rounds with 128 microjoules conserved to the exact integer.",
       "paper_section": "Abstract",
       "figure_or_table": "Interactive Figure (/standards/)",
       "evidence_class": "measured_j",
@@ -148,7 +148,7 @@
     },
     {
       "claim_id": "SEL4_HETEROGENEOUS_HIL_CONSENSUS_C02",
-      "statement": "On Qualcomm QCM6490, six distinct on-chip engines—ARM cores, Hexagon vector DSP, QNN neural containers, and Adreno GPU dot-product shaders—agree with zero-bit drift inside single-packet post-quantum-ready Ascon tunnels.",
+      "statement": "On Qualcomm QCM6490, zero-copy DMA-BUF QnnMem shared-buffer registration accelerates a three-graph QnnContext pipeline 2.09 times while Adreno SubgroupBallot hardware reduction seals marker 0x88CF.",
       "paper_section": "Terms and evidence labels",
       "figure_or_table": "Primary Benchmark / Falsifier Table",
       "evidence_class": "measured_j",
@@ -156,7 +156,7 @@
     },
     {
       "claim_id": "SEL4_HETEROGENEOUS_HIL_CONSENSUS_C03",
-      "statement": "On Alif Ensemble E7 silicon, three-epoch AES-128 flash key rotation feeds two Ethos-U55 neural cores simultaneously in 432 cycles with hardware IEEE 1588 nanosecond timestamps and 144 Lean 4.36 theorems.",
+      "statement": "On Alif Ensemble E7 silicon, six-epoch AES-128 inline XIP key rotation feeds a ten-stage dual-Ethos-U55 Arm Vela graph alongside Synopsys DWMAC4 hardware TSN gate schedules (0x88D0) and 189 WaiosProofs Lean 4.36.0 theorems.",
       "paper_section": "1. The Multi-Accelerator Edge Consensus Problem and Four Testable Hypotheses",
       "figure_or_table": "Provenance & Energy Attribution Ledger",
       "evidence_class": "measured_j",
@@ -164,7 +164,7 @@
     },
     {
       "claim_id": "SEL4_HETEROGENEOUS_HIL_CONSENSUS_METRIC",
-      "statement": "Headline outcome: 41-PD 3.75 MiB seL4 (720/720 Rounds) · QnnContext 2.07× · 0 ns DWMAC4 PPS0 · 111/155 Proofs (Signed Provenance · Self-Checked (Horizon H64 @ 5eda7bf). Separates QCM6490 USB-C PMIC & multi-graph QnnContext .bin 2.07× + Adreno 643 Wave-128 scan 0x88CD (reported_j), 41-PD 3.75 MiB seL4 (26 zero-RW gates, 720/720 cold-reboot rounds, 128 µJ Cinder est_j), and Alif E7 penta-epoch AES + 9-stage Vela + 0 ns DWMAC4 PPS0 hardware target-time trigger 0x88CE + 13-way Slot P + 111/155 Lean 4.36.0 theorems (unmetered).)",
+      "statement": "Headline outcome: 43-PD seL4 (744/744 Rounds · Slot Q) · QnnMem 2.09× (0x88CF) · DWMAC4 TSN (0x88D0) · 189 Proofs (Signed Provenance · Self-Checked (Horizon H65). Separates QCM6490 USB-C PMIC & zero-copy DMA-BUF QnnMem 3-graph QnnContext 2.09× + Adreno SubgroupBallot 0x88CF (reported_j), 43-PD seL4 Microkit 2.1.0 (14-way Slot Q closure, 744/744 cold-reboot rounds, 128 µJ Cinder est_j), and Alif Ensemble E7 6-epoch AES-128 XIP + 10-stage Arm Vela + Synopsys DWMAC4 hardware TSN gate schedule 0x88D0 + 189 WaiosProofs Lean 4.36.0 theorems (unmetered).)",
       "paper_section": "1. The Multi-Accelerator Edge Consensus Problem and Four Testable Hypotheses",
       "figure_or_table": "3D Studio Cutaway (13_sel4_37pd_qcm6490_alif_hil) & Data Receipts",
       "evidence_class": "measured_j",
@@ -325,26 +325,26 @@
       "One hundred fifty-five computer-checked Lean 4.36.0 theorems verify 13-way Slot P agreement."
     ],
     "concept_ids": [
+      "concept:energy-to-correct-completion",
       "concept:commit-gate",
-      "concept:reported-j",
       "concept:source-sheet"
     ],
     "mulberry_symbols": [
+      {
+        "concept_id": "concept:energy-to-correct-completion",
+        "symbol_id": "mulberry:electricity",
+        "unicode": "⚡",
+        "core_word": "less",
+        "label": "energy to correct completion (J*)",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://mulberrysymbols.org/"
+      },
       {
         "concept_id": "concept:commit-gate",
         "symbol_id": "mulberry:security_gate",
         "unicode": "🛡️",
         "core_word": "stop",
         "label": "commit gate",
-        "license": "CC-BY-SA-4.0",
-        "source_url": "https://mulberrysymbols.org/"
-      },
-      {
-        "concept_id": "concept:reported-j",
-        "symbol_id": "mulberry:microchip",
-        "unicode": "🔲",
-        "core_word": "chip",
-        "label": "reported_j",
         "license": "CC-BY-SA-4.0",
         "source_url": "https://mulberrysymbols.org/"
       },
@@ -360,20 +360,20 @@
     ],
     "tawasol_symbols": [
       {
+        "concept_id": "concept:energy-to-correct-completion",
+        "symbol_id": "tawasol:electric_energy",
+        "unicode": "⚡",
+        "core_word": "power",
+        "label": "energy to correct completion (J*)",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+      },
+      {
         "concept_id": "concept:commit-gate",
         "symbol_id": "tawasol:safety_shield",
         "unicode": "🛡️",
         "core_word": "check",
         "label": "commit gate",
-        "license": "CC-BY-SA-4.0",
-        "source_url": "https://globalsymbols.com/symbolsets/tawasol"
-      },
-      {
-        "concept_id": "concept:reported-j",
-        "symbol_id": "tawasol:processor_chip",
-        "unicode": "🔲",
-        "core_word": "count",
-        "label": "reported_j",
         "license": "CC-BY-SA-4.0",
         "source_url": "https://globalsymbols.com/symbolsets/tawasol"
       },
@@ -654,8 +654,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "11213a41aac83bae971efb23a17de1f76cec6dd0d9df8656c379819d2f7450d8",
-    "ed25519_signature": "0b897d73f4508a59f32a31fa2959a2270b2bd624c3bbd284b40d94b46ad67c612e7a01aaa1b7da1ee525895783f77561b8f8e6fde815c874464170f6a396db05",
+    "blake3_hex": "79bb769eb8fa024de5b32c255ad9003f15f552acc7b346f9c0b1e923b0e98a83",
+    "ed25519_signature": "d97ec7f3259b5c5d8f4b2380862113cac20c74b23b5b32c9d3f163508e0340bfdeb6a29239a95ad69416f8e72a4cfa8047bf57d2caab4e0c8610dc9c14dfe00e",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

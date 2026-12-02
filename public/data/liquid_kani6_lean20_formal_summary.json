@@ -1,0 +1,48 @@
+{
+  "formal_suite": "Liquid Silicon Choice-Free Lean 4.36.0 (20 Theorems) + Kani 0.68.0 CBMC 6.11.0 (6 Harnesses)",
+  "verified_at_utc": "2026-12-02T03:41:38Z",
+  "host_label": "apple-m3-ultra",
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "lean_lake_build_jobs": 70,
+  "lean_sorry_count": 0,
+  "lean_classical_choice_count": 0,
+  "lean_quot_sound_count": 0,
+  "lean_total_theorems": 20,
+  "phase_9_new_lean_theorems": [
+    {
+      "id": 17,
+      "name": "qfbv_miter_unsat_implies_total_64bit_wasm_equivalence",
+      "axioms": []
+    },
+    {
+      "id": 18,
+      "name": "cuba_lif_bitshift_decay_contractive_and_equilibrium",
+      "axioms": ["propext"]
+    },
+    {
+      "id": 19,
+      "name": "post_layout_gdsii_spef_rc_setup_slack_exactness",
+      "axioms": ["propext"]
+    },
+    {
+      "id": 20,
+      "name": "five_vendor_quorum_tolerates_two_simultaneous_faults",
+      "axioms": []
+    }
+  ],
+  "kani_version": "0.68.0",
+  "cbmc_version": "6.11.0",
+  "sat_solver": "CaDiCaL 3.0.0",
+  "kani_harnesses_total": 6,
+  "kani_harnesses_passed": 6,
+  "kani_checks_failed": 0,
+  "kani_verification_time_s": 1.7755022,
+  "kani_harnesses": [
+    "kani_prove_pythagorean_givens_step_zero_overflow",
+    "kani_prove_mill_pe_4lane_zero_panic_and_bounded",
+    "kani_prove_calm_semilattice_aci_u32",
+    "kani_prove_bft_quorum_4_heals_all_symbolic_rogues",
+    "kani_prove_cuba_lif_bitshift_decay_contractive",
+    "kani_prove_five_vendor_quorum_heals_two_simultaneous_rogues"
+  ]
+}

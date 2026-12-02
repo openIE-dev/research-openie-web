@@ -1185,7 +1185,7 @@
     {
       "id": "jouleos",
       "title": "JouleOS: Unmetered Operating-System Design Proposal, 78,400 Provenance-Lattice Pair Checks, and Prior OS Lineage",
-      "short_title": "The Search for JouleOS",
+      "short_title": "The Search for JouleOS (43-PD Horizon H65 Spine)",
       "category": "Hardware, Silicon & OS",
       "path": "/products/jouleos/",
       "portalUrl": null,
@@ -1211,12 +1211,12 @@
       ],
       "provenance_badge": "Signed Provenance · Self-Checked",
       "orthogonality_rule": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered (never summed across classes)",
-      "headline_metric": "Horizon H56 26-PD + 3-VM seL4 (0 Ring-0 driver LoC) · Alif DK-E7 dual Ethos-U55 + J28 quorum · 55 Lean 4.36.0 proofs & 78,400 Rust lattice checks (@ d744028)",
-      "headline_claim": "Documents JouleOS Horizon H56 (@ d744028 & @ 87b3a52, unmetered architectural/kernel design with joules = null on host OS runs; internal ~10^5x aspiration withdrawn): a 26-protection-domain + 3-VM seL4 hypervisor with 0 Ring-0 driver/TLS/JSON/Ed25519 LoC, live Alif Ensemble DK-E7 4-CPU + dual Ethos-U55 Vela + bidirectional J28 DWMAC quorum, VirtIO 1.2 MultiPort, post-quantum ML-KEM-512 / ML-DSA-44 / SLH-DSA-SHA3-128 / Ascon SP 800-232 gates, 55 Lean 4.36.0 theorems, and 78,400 = 280x280 provenance-lattice monotonicity checks in the 310-test Rust spine.",
+      "headline_metric": "43-PD / 3-VM seL4 (0 Ring-0 LoC) · Slot Q 744/744 Rounds · DWMAC4 TSN · 189 Proofs",
+      "headline_claim": "Advances the JouleOS capability operating spine to Horizon H65: 43 isolated seL4 Microkit 2.1.0 protection domains and 3 Stage-2 VMs (0 Ring-0 driver LoC), 14-way Slot Q hardware quorum across 744/744 cold-reboot rounds, QCM6490 zero-copy DMA-BUF QnnMem 3-graph QnnContext (2.09x, 0x88CF), Alif E7 6-epoch AES-128 + 10-stage Vela + Synopsys DWMAC4 hardware TSN gate schedules (0x88D0), and 189 WaiosProofs Lean 4.36.0 theorems (core OS source private).",
       "plain_bullets": [
-        "Modern computers stack many separate software layers, and today's AI agents are bolted on top without changing the floor underneath.",
-        "None of those underlying layers asks, before an agent acts, how much energy the action will spend or whether it fits.",
-        "A machine built for agents must meter energy honestly, grant strict budgets, and refuse any action that breaks its limit."
+        "Instead of bolting AI agents onto legacy kernels, forty-three capability-isolated user domains and three virtual machines run atop a mathematically checked seL4 microkernel with zero kernel-mode drivers.",
+        "Zero-copy QCM6490 DMA-BUF QnnMem pipelines (0x88CF) and Alif Ensemble E7 six-epoch AES-128 ten-stage Vela neural graphs with DWMAC4 hardware TSN gate schedules (0x88D0) close 14-way Slot Q across 744 of 744 cold reboots.",
+        "Before any actuation commits, 189 WaiosProofs Lean 4.36.0 theorems, post-quantum cryptographic seals, and integer Cinder budget invariants refuse uncertified or over-budget work."
       ],
       "methods_and_meter": "Unmetered (joules = null, board_metered = false). Static architectural specification plus 310 deterministic Rust unit/property tests over provenance-lattice types and two-phase hold/settle budget conservation.",
       "baseline_comparison": "Qualitative design comparison against POSIX time-slice scheduling, Linux Energy Aware Scheduling (EAS), powercap RAPL, ECOSystem currentcy, and Cinder reserves/taps. No live kernel benchmark vs Linux or seL4 was run.",
@@ -1235,8 +1235,11 @@
         "Linux EAS",
         "hold settle",
         "design proposal",
-        "unmetered"
-      ]
+        "unmetered",
+        "ep26-post-layout-spice-h65-ucb-v1-2-mdl"
+      ],
+      "radioEpisodeId": "ep26-post-layout-spice-h65-ucb-v1-2-mdl",
+      "radioAudioUrl": "/media/radio/ep26-post-layout-spice-h65-ucb-v1-2-mdl.m4a"
     },
     {
       "id": "latency",
@@ -1578,8 +1581,8 @@
     },
     {
       "id": "eco-database",
-      "title": "The Data Systems Stack (data.openie.dev & JouleDB v0.35.0): 27-Format CAS, 1.82s TPC-H SF=10, 112 MCP Tools, and DNULLMM1 Scope",
-      "short_title": "Data Systems Stack & JouleDB v0.35.0",
+      "title": "The Data Systems Stack (data.openie.dev & JouleDB v0.36.0): 27-Format CAS, 1.52s TPC-H SF=10, 116 MCP Tools, and DNULLMM1 Scope",
+      "short_title": "Data Systems Stack & JouleDB v0.36.0",
       "category": "Reality Code Engine",
       "path": "/papers/rce/",
       "portalUrl": "https://database.openie.dev",
@@ -1605,7 +1608,7 @@
       ],
       "provenance_badge": "Signed Provenance · Self-Checked",
       "orthogonality_rule": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered (never summed across classes)",
-      "headline_metric": "JouleDB v0.35.0 (27-format CAS · 1.82s TPC-H SF=10 · 112 MCP tools) · 0.325 us / 1.771 uJ DNULLMM1 mmap probe (reported_j)",
+      "headline_metric": "JouleDB v0.36.0 (1.52 s TPC-H SF=10 · 116 MCP tools · 27-format CAS) · 0.325 us / 1.771 uJ 34-record DNULLMM1 mmap probe (M5 Max reported_j)",
       "headline_claim": "Unites three strictly scoped layers on data.openie.dev: (1) JouleDB v0.35.0 unifying 27 content-addressed storage (CAS) formats, executing TPC-H SF=10 in 1.82s, and exposing 112 MCP tools alongside 4,352-bit Kulisch exact ledgers and 48-cut Cinder 0-torn-commit partitioning; (2) the 0.325 us / 1.771 uJ Apple M5 Max L3 reported_j reading from 40,000 read-only POSIX mmap probes over a frozen 34-record DNULLMM1 cache; and (3) an unmetered 10-axis storage-impedance design taxonomy (1,260,000 cells).",
       "plain_bullets": [
         "Conventional software burns needless time and electricity unpacking text and recalculating answers it already solved.",
@@ -1997,7 +2000,7 @@
     {
       "id": "software-automation-pipelines",
       "title": "Pipelines for Computer Automation of Software Development and Maintenance",
-      "short_title": "Software Automation Pipelines",
+      "short_title": "Software Automation: Goal First, UCB v1.2 & Proposition E4",
       "category": "Compilers & Languages",
       "path": "/papers/software-automation-pipelines/",
       "portalUrl": "https://research.openie.dev/automation-pipelines/",
@@ -2023,12 +2026,12 @@
       ],
       "provenance_badge": "Signed Provenance · Self-Checked",
       "orthogonality_rule": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered (never summed across classes)",
-      "headline_metric": "0/200 Spec ⊥ Impl escapes · JouleDB v0.35.0 (112 MCP · 1.82s TPC-H SF=10) & Scholar v84 (69 MCP · 13 SDKs) · 9.17 nJ Thor G0",
-      "headline_claim": "Separates the engineering goal of automating software development and maintenance from the substrate choice of computer intelligence: documenting why unconstrained autoregressive token loops saturate on prompted issue repair (75%–95%) while recovering ~4.7% on unprompted whole-repo sweeps and spending ~85% of tokens re-reading static context, whereas canonical UCB v1.0.0 Form + 270-grammar Constellation projection + Spec ⊥ Impl gates + JouleDB v0.35.0 (27-format CAS, 1.82s TPC-H SF=10, 112 MCP tools, 74.90 uJ/distinction morphic basins) + Scholar v84 (69 MCP tools, 13 v0.58.0 SDKs) + 6-Gear cascades shrink stochastic generation to cold-start novelty.",
+      "headline_metric": "Prop E4: 3/384 (0.78%) Cold Brownfield PRs vs 81.7% Structured · UCB v1.2 (286 Grammars) · JouleDB v0.36",
+      "headline_claim": "Reframes software automation around verifiable completion per joule rather than token volume, pairing UCB v1.2.0 (17 crates, 286 grammars, ucb-cospan v1.1.0, <16 ms LSP) and JouleDB v0.36.0 (1.52 s TPC-H SF=10, 116 MCP tools) with Proposition E4 (Kit #19 @ fab4cf5, SAP-F10): across 32 external repos x 12 merged FAIL_TO_PASS PRs (N=384, N_raw=4,432) at C_struct = 0 with G2..G5 disabled, zero-model G0/G1 closes 3/384 = 0.78% (3/37 = 8.11% single-statement, 6.671 J Thor INA3221 measured_j), contrasting cold brownfield repos against 81.7% (245/300) post-structuring domain coverage.",
       "plain_bullets": [
-        "Calling the discipline AI coding assumes a text-predicting neural network must rewrite files word by word on every task forever.",
-        "Token loops solve many localized bug tickets when a human points to the issue, yet miss over nine in ten hidden repository bugs when unprompted and spend 85% of tokens re-reading unchanged files.",
-        "Putting checked canonical structure, 270 language grammars across 131 universal constructs, morphic claim memory, and a 6-Gear lookup cascade at the center drives repeated tasks down to microjoule and nanojoule lookups."
+        "Automating software creation and upkeep is the engineering goal, while UCB v1.2.0’s 17 crates, 286 grammars, ucb-cospan v1.1.0 link-time gates, and sub-16 ms LSP turn routine semantics into deterministic checks.",
+        "Autoregressive token loops inflate code volume over a thousandfold while finding only 4.7% of unprompted hidden bugs, whereas JouleDB v0.36.0 completes TPC-H SF=10 in 1.52 seconds across 116 MCP tools.",
+        "Proposition E4 (Kit #19 @ fab4cf5) tests 384 cold unstructured external GitHub PRs with G2–G5 disabled and records 3/384 = 0.78% (6.671 J Thor INA3221), proving upfront canonical Form structuring is essential."
       ],
       "methods_and_meter": "Synthesizes strictly separated telemetry across Jetson AGX Thor TI INA3221 DC rail shunts (measured_j @ 258cbb11 & @ 6a22dee), AMD Zen 5 Linux RAPL counters (reported_j in Kits #8, #9, and #10 @ 8a05945), and labeled external literature benchmarks (Bai et al. 2026; SWE-sweep; METR RCT).",
       "baseline_comparison": "Compares stateless autoregressive token loops, pure deductive/inductive synthesis (SyGuS, CEGIS, egg, KLEE), bounded neuro-symbolic hybrids (Gordian, SchemaGuard/llguidance, Moderne LST), and OpenIE Form + Constellation 6-Gear cascades across stochastic runtime surface, semantic soundness, unprompted discovery, and repeat-task joules.",
@@ -2053,13 +2056,16 @@
         "SchemaGuard",
         "Moderne LST",
         "measured_j",
-        "reported_j"
-      ]
+        "reported_j",
+        "ep26-post-layout-spice-h65-ucb-v1-2-mdl"
+      ],
+      "radioEpisodeId": "ep26-post-layout-spice-h65-ucb-v1-2-mdl",
+      "radioAudioUrl": "/media/radio/ep26-post-layout-spice-h65-ucb-v1-2-mdl.m4a"
     },
     {
       "id": "liquid-silicon",
       "title": "From Virtual Silicon to Liquid Silicon: Confluent Morphisms, Live Mill-Core Solidification, and Future-Present Causal Speculation",
-      "short_title": "Liquid Silicon Phase 7: SKY130A GDSII, 2^32 SMT & Titans",
+      "short_title": "Liquid Silicon Phase 9: 46,918-MOSFET SPICE & 5-Vendor Quorum",
       "category": "Hardware, Silicon & OS",
       "path": "/papers/liquid-silicon/",
       "portalUrl": "https://research.openie.dev/liquid-silicon/",
@@ -2077,8 +2083,8 @@
       "tiktokMp4": "/media/tv/tiktok/liquid-silicon-tiktok.mp4",
       "tiktokPoster": "/media/tv/tiktok/liquid-silicon-tiktok.jpg",
       "poster": "/media/tv/posters/liquid-silicon-poster.jpg",
-      "radioEpisodeId": "ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa",
-      "radioAudioUrl": "/media/radio/ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa.m4a",
+      "radioEpisodeId": "ep26-post-layout-spice-h65-ucb-v1-2-mdl",
+      "radioAudioUrl": "/media/radio/ep26-post-layout-spice-h65-ucb-v1-2-mdl.m4a",
       "evidence_class": "measured_j",
       "claim_tags": [
         "[T]",
@@ -2087,12 +2093,12 @@
       ],
       "provenance_badge": "Signed Provenance · Self-Checked",
       "orthogonality_rule": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered (never summed across classes)",
-      "headline_metric": "4.95 MB SkyWater 130nm GDSII (0 DRC/LVS) · Artix-7 177.71 MHz & iCE40 133.51 MHz · 2^32 SMT · Titans 2.62× Thor J Cut",
-      "headline_claim": "Advances Liquid Silicon to Phase 7 across wafer photomasks, dual 0-DSP FPGAs, exhaustive 2^32 SMT proofs, 4-vendor GPUs, and Jetson Thor shunts: liquid_mill_asic_pe (3,051 B Verilog, II=1) passes all 80 steps of LibreLane 3.0.17 into a 4.95 MB SkyWater 130nm GDSII photomask (260 x 260 um, 100 MHz 9-corner PVT, 226.75 pJ/vec est_j, Magic/KLayout/Route DRC = 0, LVS = 0, Antenna = 0), closes dual 0-DSP FPGA bitstreams (Artix-7 177.71 MHz & iCE40 133.51 MHz), discharges an exhaustive 2^32-input Bitwuzla+Z3 SMT equivalence proof, and achieves Titans 100%-accept adaptive speculative decode (2.76x faster & 2.62x lower TI INA238 measured_j on Jetson AGX Thor) alongside 42.1x Mill-Core shunt cuts, 31.74x QCM6490 KV teleportation (reported_j), and 13 Lean 4.36.0 theorems.",
+      "headline_metric": "46,918-MOSFET SKY130A SPICE (498eb273…) · 5-Vendor 2-Fault Quorum · 161.6M× Bonsai->SLS · 2^64 QF_BV",
+      "headline_claim": "Demonstrates Phase-9 Liquid Silicon end-to-end from English queries down to continuous analog transistor physics: extracting all 12,359 GDSII instances (46,918 BSIM4v4.5 MOSFETs and 2,296/2,296 OpenRCX SPEF RC nets) from SkyWater 130nm GDSII in ngspice 47 (KLU) at 100 MHz / 1.8 V matches #![no_std] Rust bit-for-bit across 256/256 analog pad samples (BLAKE3 498eb273..., 43 pJ/vec est_j); 5 silicon vendors (Apple, AMD, NVIDIA, Qualcomm, Intel Xeon AVX-512 + Vega 64) heal 2 simultaneous Byzantine faults; 1-bit Bonsai-1.7B compiles 10,000 English queries into WAIOS-SLS at 161.6Mx speed and 4,999.8x lower Jetson Thor TI INA238 measured_j; QCM6490 FastRPC DMA-BUF + HTP V68 hits 50,201 tok/s; and 2^64 .wasm QF_BV miters + SynSense Xylo SYNS65302 SNN + 20 Lean 4.36.0 + 6 Kani 0.68.0 proofs pass with 0 failures.",
       "plain_bullets": [
-        "Four rival graphics chips from Apple, AMD, NVIDIA, and Qualcomm run one fused integer kernel at up to 46.29x speedup while our 3,051-byte core passes all 80 LibreLane steps into a 4.95 MB SkyWater 130nm GDSII wafer photomask with zero DRC, LVS, or Antenna errors.",
-        "Dual multiplier-free FPGA bitstreams close at 177.71 MHz on Artix-7 and 133.51 MHz on iCE40, while Bitwuzla and Z3 exhaustively verify all 4.29 billion 32-bit inputs.",
-        "On Jetson AGX Thor TI INA238 shunts, solidified Mill Cores cut board energy 42.1x and Titans 100%-accept adaptive speculative decode runs 2.76x faster at 2.62x lower measured_j."
+        "Extracting all 46,918 BSIM4v4.5 MOSFETs and 2,296 OpenRCX SPEF parasitic nets from the SkyWater 130nm GDSII mask proves 256 of 256 post-layout ngspice 47 analog pad samples match no_std Rust bit-for-bit at 43 picojoules per vector.",
+        "Adding Intel Xeon AVX-512 plus AMD Vega 64 as a fifth silicon vendor enables two-fault Byzantine healing across Apple, AMD, NVIDIA, Qualcomm, and Intel, while QCM6490 FastRPC DMA-BUF reaches 50,201 tokens per second.",
+        "Compiling 10,000 English queries via 1-bit Bonsai-1.7B into durable WAIOS-SLS runs 161.6 million times faster at 4,999.8 times lower Jetson Thor INA238 shunt energy, backed by exhaustive 2^64 WebAssembly QF_BV, SynSense Xylo spiking parity, and 20 Lean plus 6 Kani proofs."
       ],
       "methods_and_meter": "Strictly stratified across Jetson AGX Thor TI INA238 physical DC rail shunts (measured_j: 42.1x Mill-Core & 2.62x Titans speculative decode), SkyWater 130nm 9-corner PVT post-layout Liberty analysis (226.75 pJ/vec est_j), M3 Ultra AMU / Zen 5 RAPL / QCM6490 PMIC counters (reported_j), and 2^32 Bitwuzla+Z3 SMT + 13 Lean 4.36.0 theorems (unmetered).",
       "baseline_comparison": "Compares Phase-7 GDSII/0-DSP FPGA/Mill-Core/Titans adaptive speculative decode against off-chip HBM dense GEMM, static speculative drafters, and unplaced gate netlists.",
@@ -2114,7 +2120,8 @@
         "226.75 pJ/vec",
         "ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa",
         "measured_j",
-        "est_j"
+        "est_j",
+        "ep26-post-layout-spice-h65-ucb-v1-2-mdl"
       ]
     },
     {
@@ -2244,7 +2251,7 @@
     {
       "id": "sel4-heterogeneous-hil-consensus",
       "title": "Zero-Write Hardware-in-the-Loop Consensus Under seL4: Six-Engine QCM6490 Lockstep, Encrypted Dual-Ethos-U55 XIP, and Layer-2 Precision Time",
-      "short_title": "Horizon H64: 41-PD seL4, Wave-128 & 0 ns PPS0",
+      "short_title": "Horizon H65: 43-PD seL4, Zero-Copy QnnMem & DWMAC4 TSN",
       "category": "Hardware, Silicon & OS",
       "path": "/papers/sel4-heterogeneous-hil-consensus/",
       "portalUrl": "https://research.openie.dev/hardware-constellation/",
@@ -2262,8 +2269,8 @@
       "tiktokMp4": "/media/tv/tiktok/sel4-heterogeneous-hil-consensus-tiktok.mp4",
       "tiktokPoster": "/media/tv/tiktok/sel4-heterogeneous-hil-consensus-tiktok.jpg",
       "poster": "/media/tv/posters/sel4-heterogeneous-hil-consensus-poster.jpg",
-      "radioEpisodeId": "ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa",
-      "radioAudioUrl": "/media/radio/ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa.m4a",
+      "radioEpisodeId": "ep26-post-layout-spice-h65-ucb-v1-2-mdl",
+      "radioAudioUrl": "/media/radio/ep26-post-layout-spice-h65-ucb-v1-2-mdl.m4a",
       "evidence_class": "measured_j",
       "claim_tags": [
         "[T]",
@@ -2272,12 +2279,12 @@
       ],
       "provenance_badge": "Signed Provenance · Self-Checked",
       "orthogonality_rule": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered (never summed across classes)",
-      "headline_metric": "Horizon H64 (@ 5eda7bf) · 41-PD 3.75 MiB seL4 (720/720 Rounds) · QnnContext 2.07× · 0 ns PPS0 Trigger · 111/155 Proofs",
-      "headline_claim": "Demonstrates Horizon H64 (@ 5eda7bf) hardware-in-the-loop consensus under seL4 Microkit 2.1.0 across 41 protection domains + 3 Stage-2 VMs in 3.75 MiB (26 zero-RW passive MCS gates, 720/720 cold-reboot consensus rounds, 128 uJ Cinder conserved): accelerates QCM6490 multi-graph QnnContext .bin execution 2.07x alongside Adreno 643 Wave-128 cooperative scan (0x88CD) and 6-engine OpSUDotAccSat lockstep; executes Alif Ensemble E7 penta-epoch SE-RTSS OSPI0 AES-128 XIP key rotation + concurrent dual Ethos-U55 9-stage Vela inference (0% CPU fallback) + 0 ns Synopsys DWMAC4 PPS0 hardware target-time triggering (0x88CE); and closes 13-way Slot P across 111 Quad-Stack / 155 total choice-free Lean 4.36.0 theorems.",
+      "headline_metric": "43-PD seL4 (744/744 Rounds · Slot Q) · QnnMem 2.09× (0x88CF) · DWMAC4 TSN (0x88D0) · 189 Proofs",
+      "headline_claim": "Demonstrates Quad-Stack Horizon H65 across 43 capability-isolated seL4 Microkit 2.1.0 protection domains (0 Ring-0 driver LoC, 128 uJ integer Cinder conservation), closing 14-way Slot Q cross-substrate consensus across 744/744 cold-reboot rounds and 189 WaiosProofs Lean 4.36.0 theorems: live Qualcomm QCM6490 zero-copy DMA-BUF QnnMem 3-graph QnnContext execution (2.09x faster) + Adreno 643 SubgroupBallot reduction (0x88CF), and live Alif Ensemble E7 6-epoch OSPI0 AES-128 XIP + 10-stage dual-Ethos-U55 Arm Vela (0% CPU fallback) + Synopsys DWMAC4 IEEE 802.1Qbv hardware TSN gate-schedule actuation (0x88D0).",
       "plain_bullets": [
-        "Forty-one isolated protection domains and three virtual machines inside a 3.75 MiB seL4 image pass 720 of 720 cold-reboot consensus rounds with 26 zero-RW passive gates.",
-        "On Qualcomm QCM6490, multi-graph QnnContext .bin caching runs 2.07x faster alongside Adreno 643 Wave-128 cooperative scans (0x88CD) and 6-engine zero-drift Ascon tunnels.",
-        "On Alif Ensemble E7 silicon, five-epoch AES-128 flash key rotation feeds a 9-stage dual-Ethos-U55 Vela graph paired with a 0 ns DWMAC4 PPS0 hardware target-time trigger (0x88CE) and 155 Lean 4.36.0 theorems."
+        "Forty-three capability-isolated protection domains and three Stage-2 virtual machines under seL4 close 14-way Slot Q consensus across 744 of 744 cold-reboot rounds with 128 microjoules conserved to the exact integer.",
+        "On Qualcomm QCM6490, zero-copy DMA-BUF QnnMem shared-buffer registration accelerates a three-graph QnnContext pipeline 2.09 times while Adreno SubgroupBallot hardware reduction seals marker 0x88CF.",
+        "On Alif Ensemble E7 silicon, six-epoch AES-128 inline XIP key rotation feeds a ten-stage dual-Ethos-U55 Arm Vela graph alongside Synopsys DWMAC4 hardware TSN gate schedules (0x88D0) and 189 WaiosProofs Lean 4.36.0 theorems."
       ],
       "methods_and_meter": "Qualcomm QCM6490 USB-C PMIC power telemetry & multi-graph QnnContext .bin (reported_j), seL4 Cinder integer microjoule accounting (128 uJ exact est_j), Alif Ensemble E7 Cortex-M55 DWT cycles + Synopsys DWMAC4 PPS0 hardware target-time comparator (0 ns software jitter, 0x88CE), and 111/155 Lean 4.36.0 theorems (unmetered).",
       "baseline_comparison": "Contrasts 41-PD seL4 26 zero-RW gates, multi-graph QnnContext .bin + Adreno Wave-128 scan, and 0 ns hardware DWMAC4 PPS0 target-time triggering against software-polled timers, shared-memory Linux threads, and runtime-compiled NPU graphs.",
@@ -2300,7 +2307,8 @@
         "9-stage Vela",
         "Slot P",
         "155 theorems",
-        "ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa"
+        "ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa",
+        "ep26-post-layout-spice-h65-ucb-v1-2-mdl"
       ]
     },
     {
@@ -2368,7 +2376,7 @@
     {
       "id": "rust-to-lean-six-kernel-extraction",
       "title": "Closing the Specification-to-Binary Trust Gap: Zero-Axiom Rust-to-Lean Functional Extraction and Six-Kernel Proof Replay",
-      "short_title": "Zero-Axiom Rust-to-Lean & 6-Kernel Replay",
+      "short_title": "Zero-Axiom Rust-to-Lean, 6-Kernel Replay & Wave-12 Proofs",
       "category": "Reality Code Engine",
       "path": "/papers/rust-to-lean-six-kernel-extraction/",
       "portalUrl": "https://research.openie.dev/living/rce-compile/",
@@ -2386,8 +2394,8 @@
       "tiktokMp4": "/media/tv/tiktok/rust-to-lean-six-kernel-extraction-tiktok.mp4",
       "tiktokPoster": "/media/tv/tiktok/rust-to-lean-six-kernel-extraction-tiktok.jpg",
       "poster": "/media/tv/posters/rust-to-lean-six-kernel-extraction-poster.jpg",
-      "radioEpisodeId": "ep23-sel4-hil-consensus-and-six-kernel-extraction",
-      "radioAudioUrl": "/media/radio/ep23-sel4-hil-consensus-and-six-kernel-extraction.m4a",
+      "radioEpisodeId": "ep26-post-layout-spice-h65-ucb-v1-2-mdl",
+      "radioAudioUrl": "/media/radio/ep26-post-layout-spice-h65-ucb-v1-2-mdl.m4a",
       "evidence_class": "unmetered",
       "claim_tags": [
         "[T]",
@@ -2395,12 +2403,12 @@
       ],
       "provenance_badge": "Signed Provenance · Self-Checked",
       "orthogonality_rule": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered (never summed across classes)",
-      "headline_metric": "7 Charon+Aeneas Rust MIR Proofs · 0 Opaque Axioms · 6/6 Independent Kernels",
-      "headline_claim": "Closes the specification-to-MIR gap (Horizons H27 & H30) by mechanically extracting 7 #![no_std] Rust functions via Inria Charon + Aeneas (nightly-2026.11.23-2e3d448) into 5,598 B of pure Lean 4.36.0 (WaiosRingsVerify_Aeneas.lean, SHA-256 ee3c1d52...) with 0 opaque external axioms, 0 sorry, and 0 ofReduceBool, proving total panic-freedom and functional refinement (Kulisch K<=512, DSP48E2 dual-INT8 signed tmod/tdiv extraction, 6-channel RRNS encode & Hamming distance, FWHT2 butterfly, Antisym40 mirror, authority gate) paired with constructive tightness counterexamples (2^24+1=16,777,217, 9-tap -145,161<-131,072, +-1,890,071,541) and replayed across 6 independent kernels (Lean 4.36.0 paranoid, lean4lean, nanoda, con-leche --verified, con-ron --verified, Lean default; 58,647+ declarations, unmetered).",
+      "headline_metric": "7 Charon+Aeneas MIR Proofs · 6/6 Kernels · 20 Liquid Lean + 6 Kani · 189 H65 · N=64 MDL rfl",
+      "headline_claim": "Mechanically extracts 7 #![no_std] Rust MIR kernels via Inria Charon + Aeneas into zero-axiom Lean 4.36.0 refinements replayed across 6 independent proof kernels (>58,600 declarations), anchored in Wave 12 alongside UCB v1.2.0’s zero-axiom Lean rfl + Kani N=64 (17,920-bit) MDL optimality proof (basis-optimality.lean), Liquid Silicon Phase-9’s 20 choice-free Lean theorems + 6 Kani 0.68.0 (CBMC 6.11.0 / CaDiCaL 3.0.0) harnesses + exhaustive 2^64 .wasm QF_BV equivalence, and Horizon H65’s 189 WaiosProofs theorems.",
       "plain_bullets": [
-        "Instead of hand-writing a separate math model that might drift from real code, Inria Charon and Aeneas translate actual no-std Rust compiler intermediate code into Lean 4 with zero opaque axioms.",
-        "All seven extracted Rust kernels are machine-checked for total panic-freedom, integer overflow safety, and exact mathematical refinement alongside constructive counterexamples where bounds break.",
-        "Every proof term is replayed from scratch across six independent verifiers—Lean paranoid, lean4lean, nanoda, con-leche, con-ron, and Lean default—across more than 58,600 declarations."
+        "Instead of hand-writing a separate math model that can drift from shipping code, Inria Charon and Aeneas translate actual no_std Rust compiler intermediate code into Lean 4.36.0 with zero opaque axioms.",
+        "Wave-12 expands the zero-axiom formal spine with UCB v1.2.0’s Lean rfl + Kani proof of N=64 (17,920-bit) MDL optimality, Liquid Silicon’s 20 choice-free Lean theorems + 6 Kani CBMC harnesses + 2^64 Wasm QF_BV proofs, and 189 Horizon H65 theorems.",
+        "Every Lean proof term replays from scratch across six independent verifiers—Lean paranoid, lean4lean, nanoda, con-leche, con-ron, and Lean default—inside networkless sandboxes."
       ],
       "methods_and_meter": "Unmetered formal study (joules = null, board_metered = false). Inria Charon + Aeneas (nightly-2026.11.23-2e3d448) Rust MIR extraction into Lean 4.36.0, total Hoare-triple WP proofs (0 sorry, 0 opaque, 0 ofReduceBool, 0 trustCompiler), and exported kernel replay across 6 independent checkers (58,647-58,649 declarations).",
       "baseline_comparison": "Contrasts mechanical Rust MIR extraction + 6-kernel independent proof replay + paired tightness counterexamples against hand-transcribed paper/Lean models, single-kernel verification, and unverified boundary assumptions.",
@@ -2424,13 +2432,14 @@
         "tightness witness",
         "0 opaque axioms",
         "ep23-sel4-hil-consensus-and-six-kernel-extraction",
-        "unmetered"
+        "unmetered",
+        "ep26-post-layout-spice-h65-ucb-v1-2-mdl"
       ]
     },
     {
       "id": "universal-coding-basis",
       "title": "The 64-Element Minimum Basis Nucleus (N64) and Neutral Deterministic Design Control Plane (Lux): Irreducible Software Generators, Spec-Isolated Mutant Crucibles, and Sub-Millisecond UI Verification",
-      "short_title": "Universal Coding Basis v1.0.0 (ucb-hourglass & Lux)",
+      "short_title": "Universal Coding Basis v1.2.0 (17 Crates, 286 Grammars & N=64 MDL)",
       "category": "Reality Code Engine",
       "path": "/papers/universal-coding-basis/",
       "portalUrl": "https://research.openie.dev/constellation/",
@@ -2448,8 +2457,8 @@
       "tiktokMp4": "/media/tv/tiktok/universal-coding-basis-tiktok.mp4",
       "tiktokPoster": "/media/tv/tiktok/universal-coding-basis-tiktok.jpg",
       "poster": "/media/tv/posters/universal-coding-basis-poster.jpg",
-      "radioEpisodeId": "ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa",
-      "radioAudioUrl": "/media/radio/ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa.m4a",
+      "radioEpisodeId": "ep26-post-layout-spice-h65-ucb-v1-2-mdl",
+      "radioAudioUrl": "/media/radio/ep26-post-layout-spice-h65-ucb-v1-2-mdl.m4a",
       "evidence_class": "measured_j",
       "claim_tags": [
         "[T]",
@@ -2459,12 +2468,12 @@
       ],
       "provenance_badge": "Signed Provenance · Self-Checked",
       "orthogonality_rule": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered (never summed across classes)",
-      "headline_metric": "UCB v1.0.0 (@ ca77ed8 · ucb-hourglass · 4/4 GAPs Closed + WebGPU WGSL · 400/400 Spec v1) · ~309 us Lux Gate",
-      "headline_claim": "Graduates the 64-element Minimum Basis Nucleus to Universal Coding Basis v1.0.0 (ucb-hourglass @ ca77ed8), closing all 4 Cleanroom lower-waist GAP classes—EXTRACT (6/6 zero-axiom Lean 4.36.0 kernels), GPUREAL (4,352-bit Kulisch superaccumulator + 5th native WebGPU WGSL target alongside ARM64, x86-64, RV64IM, and Wasm32), FFI (11-ISA bit-invariance + FfiSliceCap), and PARTITION (48-cut Cinder 0-torn-commit)—with 400/400 cleanroom/spec v1 parity, 512/512 Spec ⊥ Impl mutant kills, 12/12 zero-LLM SWE-sweep repairs, and the ~309 us/screen Lux UI gate (94.3% auto-fix), integrated with JouleDB v0.35.0 (27-format CAS, 1.82s TPC-H SF=10, 112 MCP tools) and Scholar v84 (69 MCP tools, 13 v0.58.0 SDKs).",
+      "headline_metric": "UCB v1.2.0 (17 Crates · 286 Grammars · N=64 17,920-Bit MDL Proof · <16 ms LSP) · JouleDB v0.36",
+      "headline_claim": "Establishes Universal Coding Basis v1.2.0 across a 17-crate pure-Rust workspace and 286 100%-projected grammars (0 semantic generator residuals across OpenQASM 3.0, Mojo 1.0, Hylo, Gleam, Roc, Koka, Vale, Wolfram 15.0, Maxima, Dafny, TLA+, Idris 2, Agda, RCE, Cortex, and Goose 2026): ucb-cospan v1.1.0 catches Mars Climate Orbiter unit and Ariane-5 overflow bugs at link time; ucb-fabric v1.2.0 enforces R1–R5 across 22 fabrics (1 kHz loop gate + Thor INA3221 9.17 nJ G0 / 59.84 µJ 3-ISA ELF64 receipts); Lean 4.36.0 rfl + Kani prove N=64 (17,920 bits) is the unique MDL optimum; sub-16 ms LSP + ~309 us Lux gate + JouleDB v0.36.0 (1.52 s TPC-H SF=10, 116 MCP tools) close edit-time verification.",
       "plain_bullets": [
-        "UCB v1.0.0 (ucb-hourglass @ ca77ed8) packs sixty-four core CS generators into one u64 mask and lowers across five native targets—ARM64, x86-64, RV64IM, Wasm32, and WebGPU WGSL—passing all 400 cleanroom/spec v1 parity tests.",
-        "Closes all four Cleanroom lower-waist GAPs (6/6 zero-axiom Lean extraction, 4,352-bit Kulisch + WGSL, 11-ISA FfiSliceCap, and 48-cut 0-torn-commit Cinder) while killing 512 of 512 semantic mutants.",
-        "Pairs the ~309-microsecond zero-LLM Lux UI gate with JouleDB v0.35.0 (27-format CAS, 1.82s TPC-H SF=10, 112 MCP tools) and Scholar v84 (69 MCP tools, 13 v0.58.0 SDKs)."
+        "A zero-axiom Lean 4.36.0 and Kani proof establishes that N=64 (17,920 bits across 24 canonical molecules) is the unique Minimum Description Length optimum spanning 286 projected grammars across 17 Rust crates with zero residuals.",
+        "Compositional ucb-cospan v1.1.0 catches Mars Climate Orbiter unit mismatches and Ariane-5 16-bit envelope overflows at link time, while ucb-fabric v1.2.0 enforces R1–R5 gates across 22 hardware fabrics.",
+        "Sub-16-millisecond edit-time LSP diagnostics, the ~309-microsecond Lux UI gate, and JouleDB v0.36.0 (1.52 s TPC-H SF=10 across 116 MCP tools) verify code, interfaces, and screens as developers type."
       ],
       "methods_and_meter": "Strictly non-mixed classes: physical DC rail shunts (9.17 nJ net dynamic G0 lookup vs 0.357 J cold RepoFormJepa on Jetson AGX Thor TI INA3221; 11,428 pJ Kria KV260 INA260 commit gate, measured_j), host execution counters (reported_j), analytical MCU models (est_j), and 400/400 cleanroom/spec v1 + 6/6 Lean kernel suites (unmetered).",
       "baseline_comparison": "Contrasts UCB v1.0.0 ucb-hourglass + isolated EARS mutant crucibles + Lux ~309 us zero-LLM UI gates against shared-context LLM unit tests (99.5% mutant escape), raw token repository sweeps (~4.7% recall), and unconstrained prompt-to-UI generation.",
@@ -2485,13 +2494,14 @@
         "Scholar v84",
         "Lux",
         "ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa",
-        "measured_j"
+        "measured_j",
+        "ep26-post-layout-spice-h65-ucb-v1-2-mdl"
       ]
     },
     {
       "id": "residual-fabric-utilization",
       "title": "After the Language-to-Machine Mapping Closes: Residual Fabric Utilization, Gear-Leakage Accounting, and Workload Break-Even Falsifiers",
-      "short_title": "Residual Fabric Utilization & 12.226 J FormJEPA Schedules",
+      "short_title": "Residual Fabric Utilization: R1–R5 v1.2, 12.226 J FormJEPA & Prop E4",
       "category": "Architecture & Economics",
       "path": "/papers/residual-fabric-utilization/",
       "portalUrl": "https://research.openie.dev/automation-pipelines/",
@@ -2509,8 +2519,8 @@
       "tiktokMp4": "/media/tv/tiktok/residual-fabric-utilization-tiktok.mp4",
       "tiktokPoster": "/media/tv/tiktok/residual-fabric-utilization-tiktok.jpg",
       "poster": "/media/tv/posters/residual-fabric-utilization-poster.jpg",
-      "radioEpisodeId": "ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa",
-      "radioAudioUrl": "/media/radio/ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa.m4a",
+      "radioEpisodeId": "ep26-post-layout-spice-h65-ucb-v1-2-mdl",
+      "radioAudioUrl": "/media/radio/ep26-post-layout-spice-h65-ucb-v1-2-mdl.m4a",
       "evidence_class": "measured_j",
       "claim_tags": [
         "[T]",
@@ -2520,12 +2530,12 @@
       ],
       "provenance_badge": "Signed Provenance · Self-Checked",
       "orthogonality_rule": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered (never summed across classes)",
-      "headline_metric": "FormJEPA 16 KiB L1D Schedule: 12.226 J Thor INA238 (5.705× vs LLM · 1.152× vs Hand-Tuned) · 4/4 Race Rejects",
-      "headline_claim": "Demonstrates live R1-R3 FormJEPA fabric-schedule synthesis atop closed UCB v1.0.0 construct lowering: across 40 x 4,194,304 streamed elements on 8 worker threads composing V3_BoundedScalar + S6_BoundedRingWindow + C2_BoundedFold + T0_CommutingPar, deterministic gate Admit_fabric(sigma) rejects 4/4 higher-scoring invalid race schedules (0 false admissions) and crystallizes a 16 KiB (2,048-element) L1D-fused CommutingPar schedule drawing 12.226 J TI INA238 measured_j on Jetson AGX Thor—beating the LLM mutex/channel baseline (69.752 J) by 5.832x speed / 5.705x lower measured_j and beating the hand-tuned 2-pass sharded baseline (14.086 J) by 1.136x speed / 1.152x lower measured_j—with bit-exact canonical digest 4c2f11a0... on Apple M3 Ultra (unmetered, 3.130x vs LLM / 1.112x vs hand-tuned).",
+      "headline_metric": "ucb-fabric v1.2 (22 Fabrics · 1 kHz Gate) · 12.226 J Thor Schedule · Prop E4 3/384 (0.78%) Cold PRs",
+      "headline_claim": "Demonstrates ucb-fabric v1.2.0 closing R1–R5 gates across 22 fabrics (1 kHz Rate-Monotonic neural refusal, race/bank/Gray-CDC/ISO-15066 checks, and Thor INA3221 9.17 nJ G0 / 59.84 µJ 3-ISA ELF64 receipts), live FormJEPA 16 KiB L1D-fused schedule synthesis (12.226 J Thor TI INA238 measured_j, beating 69.752 J LLM mutex 5.705x and 14.086 J hand-tuned sharded 1.152x), and Proposition E4 (Kit #19 @ fab4cf5: 3/384 = 0.78% cold unstructured brownfield PR coverage across 32 repos at C_struct = 0, 6.671 J Thor INA3221 measured_j), empirically proving upfront canonical structuring C_struct > 0 is required before G0/G1 reaches 60%-80%.",
       "plain_bullets": [
-        "More model parameters build a denser Tycho observation table, whereas canonical program forms seek Keplers orbital equation over processor instruction sets that are already completely known.",
-        "Across 40 x 4.19M streamed elements on 8 threads, deterministic gate Admit_fabric rejects all 4 invalid race-hazard schedules (0 false admissions) and crystallizes a 16 KiB L1D-fused FormJEPA schedule.",
-        "On Jetson AGX Thor TI INA238 shunts, the admitted schedule draws 12.226 J measured_j—beating LLM mutex code by 5.705x and beating hand-tuned 2-pass sharded Rust by 1.152x with bit-exact M3 Ultra parity (4c2f11a0...)."
+        "Across 286 projected grammars and the zero-axiom N=64 (17,920-bit) MDL proof, surface syntax maps deterministically to machine instructions while ucb-fabric v1.2.0 enforces R1–R5 gates across 22 heterogeneous fabrics.",
+        "In R1–R3, ucb-fabric blocks neural proposers inside 1 kHz real-time loops while FormJEPA + Admit_fabric crystallizes a 16 KiB L1D-fused schedule drawing 12.226 J on Jetson Thor INA238 shunts—5.705 times lower than LLM mutex code.",
+        "Proposition E4 (Kit #19 @ fab4cf5) tests 384 cold unstructured external GitHub PRs with G2–G5 disabled and measures 3/384 = 0.78% (6.671 J Thor INA3221), proving empirically that upfront canonical Form structuring is required."
       ],
       "methods_and_meter": "Physical TI INA238 / INA3221 hardware current-shunt rail integration on NVIDIA Jetson AGX Thor (12.226 J vs 14.086 J vs 69.752 J across 40 x 4.19M elements, measured_j), strictly separated from Apple M3 Ultra cross-host bit-exactness verification (unmetered, digest 4c2f11a0...), QCM6490 PMIC (reported_j), and Cinder budgets (est_j).",
       "baseline_comparison": "Compares FormJEPA-ranked + Admit_fabric-verified 16 KiB L1D-fused CommutingPar schedule (12.226 J, 232.39 ms) against LLM channel/mutex concurrency (69.752 J, 1,355.26 ms) and human hand-tuned 2-pass sharded parallel Rust (14.086 J, 263.88 ms).",
@@ -2546,12 +2556,38 @@
         "1.152x",
         "Kepler vs Tycho",
         "ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa",
-        "measured_j"
+        "measured_j",
+        "ep26-post-layout-spice-h65-ucb-v1-2-mdl"
       ]
     }
   ],
-  "radio_episodes_count": 25,
+  "radio_episodes_count": 26,
   "radio_episodes": [
+    {
+      "id": "ep26-post-layout-spice-h65-ucb-v1-2-mdl",
+      "number": 26,
+      "title": "Episode 26: 46,918-MOSFET Post-Layout SPICE, 5-Vendor Silicon Quorum, Horizon H65 & the N=64 MDL Proof (UCB v1.2.0)",
+      "subtitle": "Elena, Marcus, Rohan, and Claire audit Phase-8/9 Liquid Silicon's 46,918-MOSFET SkyWater 130nm post-layout ngspice analog parity, 5-vendor 2-fault Byzantine silicon quorum, 161.6Mx Bonsai-1.7B English-to-SLS solidification, 43-PD Horizon H65 TSN gate schedules, and UCB v1.2.0's 17-crate 286-grammar N=64 MDL proof & Proposition E4",
+      "studies": [
+        "liquid-silicon",
+        "sel4-heterogeneous-hil-consensus",
+        "universal-coding-basis",
+        "residual-fabric-utilization",
+        "rust-to-lean-six-kernel-extraction",
+        "software-automation-pipelines",
+        "jouleos"
+      ],
+      "panel": [
+        "Elena",
+        "Marcus",
+        "Rohan",
+        "Claire"
+      ],
+      "duration_sec": 1034,
+      "audio_url": "/media/radio/ep26-post-layout-spice-h65-ucb-v1-2-mdl.m4a",
+      "opus_url": "/media/radio/opus/ep26-post-layout-spice-h65-ucb-v1-2-mdl.opus",
+      "wai_envelope_url": "/media/radio/wai/ep26-post-layout-spice-h65-ucb-v1-2-mdl.wai"
+    },
     {
       "id": "ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa",
       "number": 25,

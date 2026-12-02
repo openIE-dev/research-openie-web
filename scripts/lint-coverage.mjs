@@ -44,7 +44,7 @@ if (cov.studies_count !== tv.studies.length || cov.studies_count !== 40) {
 if (cov.horizontal_films_count !== 160 || cov.vertical_films_count !== 40 || cov.total_films_count !== 200) {
   errs.push(`coverage.json film counts expected 160 + 40 = 200, got ${cov.horizontal_films_count} + ${cov.vertical_films_count} = ${cov.total_films_count}`);
 }
-if (cov.radio_episodes_count !== rf.episodes.length || cov.radio_episodes_count !== 25) {
+if (cov.radio_episodes_count !== rf.episodes.length || cov.radio_episodes_count !== 26) {
   errs.push(`coverage.json radio_episodes_count (${cov.radio_episodes_count}) mismatches radio-feed (${rf.episodes.length})`);
 }
 if (cov.tiers?.T0?.count !== 12 || cov.tiers?.T1?.count !== 19 || cov.tiers?.Sign?.count !== 5) {
@@ -141,8 +141,8 @@ const distTranscripts = path.join(ROOT, 'dist/transcripts');
 if (fs.existsSync(distTranscripts)) {
   const trHtmls = walkFiles(distTranscripts, /\.html$/);
   const expectedTr = 1 + cov.studies_count + cov.radio_episodes_count;
-  const newestBuilt = fs.existsSync(path.join(distTranscripts, 'ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa/index.html'));
-  const minTr = newestBuilt ? expectedTr : 65;
+  const newestBuilt = fs.existsSync(path.join(distTranscripts, 'ep26-post-layout-spice-h65-ucb-v1-2-mdl/index.html'));
+  const minTr = newestBuilt ? expectedTr : 66;
   if (trHtmls.length < minTr) {
     errs.push(`dist/transcripts expected >= ${minTr} HTML pages (index + ${cov.studies_count} TV + ${cov.radio_episodes_count} Radio), found ${trHtmls.length}`);
   }

@@ -4,7 +4,7 @@
   "generated_at": "2026-12-02T02:00:00Z",
   "study_slug": "rust-to-lean-six-kernel-extraction",
   "title": "Closing the Specification-to-Binary Trust Gap: Zero-Axiom Rust-to-Lean Functional Extraction and Six-Kernel Proof Replay",
-  "short_title": "Zero-Axiom Rust-to-Lean & 6-Kernel Replay",
+  "short_title": "Zero-Axiom Rust-to-Lean, 6-Kernel Replay & Wave-12 Proofs",
   "category": "Reality Code Engine",
   "paper_url": "https://research.openie.dev/papers/rust-to-lean-six-kernel-extraction/",
   "paper_path": "/papers/rust-to-lean-six-kernel-extraction/",
@@ -123,8 +123,8 @@
   "energy_accounting": {
     "orthogonality_invariant": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered",
     "study_primary_evidence_class": "unmetered",
-    "study_energy_tier_label": "Formal Extraction & 6-Kernel Proof",
-    "study_energy_disclosure": "Signed Provenance · Self-Checked (Horizons H27 & H30, SHA-256 ee3c1d52...). Formal compiler extraction and 6-kernel proof replay are strictly unmetered (joules = null).",
+    "study_energy_tier_label": "Formal Extraction, Kani CBMC & 6-Kernel Proof",
+    "study_energy_disclosure": "Signed Provenance · Self-Checked (Charon+Aeneas MIR extraction, 6-kernel Lean 4.36.0 replay & Wave-12 formal exports). Covers 7 zero-axiom extracted Rust MIR kernels, UCB v1.2.0 zero-axiom Lean rfl + Kani N=64 (17,920-bit) MDL optimality proof, Liquid Silicon Phase-9 20 choice-free Lean theorems + 6 Kani 0.68.0 CBMC harnesses + 2^64 .wasm QF_BV proofs, and 189 Horizon H65 WaiosProofs theorems—all strictly unmetered (joules = null).",
     "media_local_pipeline_j_per_min": 794.21,
     "media_local_pipeline_kv260_net_j_per_min": 213.67,
     "media_lowbw_15s_mp4_thor_ina3221_j_per_min": 109.41,
@@ -140,7 +140,7 @@
   "claims": [
     {
       "claim_id": "RUST_TO_LEAN_SIX_KERNEL_EXTRACTION_C01",
-      "statement": "Instead of hand-writing a separate math model that might drift from real code, Inria Charon and Aeneas translate actual no-std Rust compiler intermediate code into Lean 4 with zero opaque axioms.",
+      "statement": "Instead of hand-writing a separate math model that can drift from shipping code, Inria Charon and Aeneas translate actual no_std Rust compiler intermediate code into Lean 4.36.0 with zero opaque axioms.",
       "paper_section": "Abstract",
       "figure_or_table": "Interactive Figure (/living/rce-compile/)",
       "evidence_class": "unmetered",
@@ -148,7 +148,7 @@
     },
     {
       "claim_id": "RUST_TO_LEAN_SIX_KERNEL_EXTRACTION_C02",
-      "statement": "All seven extracted Rust kernels are machine-checked for total panic-freedom, integer overflow safety, and exact mathematical refinement alongside constructive counterexamples where bounds break.",
+      "statement": "Wave-12 expands the zero-axiom formal spine with UCB v1.2.0’s Lean rfl + Kani proof of N=64 (17,920-bit) MDL optimality, Liquid Silicon’s 20 choice-free Lean theorems + 6 Kani CBMC harnesses + 2^64 Wasm QF_BV proofs, and 189 Horizon H65 theorems.",
       "paper_section": "Terms and evidence labels",
       "figure_or_table": "Primary Benchmark / Falsifier Table",
       "evidence_class": "unmetered",
@@ -156,7 +156,7 @@
     },
     {
       "claim_id": "RUST_TO_LEAN_SIX_KERNEL_EXTRACTION_C03",
-      "statement": "Every proof term is replayed from scratch across six independent verifiers—Lean paranoid, lean4lean, nanoda, con-leche, con-ron, and Lean default—across more than 58,600 declarations.",
+      "statement": "Every Lean proof term replays from scratch across six independent verifiers—Lean paranoid, lean4lean, nanoda, con-leche, con-ron, and Lean default—inside networkless sandboxes.",
       "paper_section": "1. Anatomy of the Two Residual Formal-Verification Failure Modes",
       "figure_or_table": "Provenance & Energy Attribution Ledger",
       "evidence_class": "unmetered",
@@ -164,7 +164,7 @@
     },
     {
       "claim_id": "RUST_TO_LEAN_SIX_KERNEL_EXTRACTION_METRIC",
-      "statement": "Headline outcome: 7 Charon+Aeneas Rust MIR Proofs · 0 Opaque Axioms · 6/6 Independent Kernels (Signed Provenance · Self-Checked (Horizons H27 & H30, SHA-256 ee3c1d52...). Formal compiler extraction and 6-kernel proof replay are strictly unmetered (joules = null).)",
+      "statement": "Headline outcome: 7 Charon+Aeneas MIR Proofs · 6/6 Kernels · 20 Liquid Lean + 6 Kani · 189 H65 · N=64 MDL rfl (Signed Provenance · Self-Checked (Charon+Aeneas MIR extraction, 6-kernel Lean 4.36.0 replay & Wave-12 formal exports). Covers 7 zero-axiom extracted Rust MIR kernels, UCB v1.2.0 zero-axiom Lean rfl + Kani N=64 (17,920-bit) MDL optimality proof, Liquid Silicon Phase-9 20 choice-free Lean theorems + 6 Kani 0.68.0 CBMC harnesses + 2^64 .wasm QF_BV proofs, and 189 Horizon H65 WaiosProofs theorems—all strictly unmetered (joules = null).)",
       "paper_section": "1. Anatomy of the Two Residual Formal-Verification Failure Modes",
       "figure_or_table": "3D Studio Cutaway (15_charon_aeneas_six_kernel_hexagon) & Data Receipts",
       "evidence_class": "unmetered",
@@ -624,8 +624,8 @@
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "6ec31e51436998046b382c68322477d66fa9eb6e3d415d0e98994ddc4e544738",
-    "ed25519_signature": "4f7ef3ac063f0116d97716c239a212b4b042cf24dfc748a53f3387c7065cb661fecabe021e64b6fbdf0dfacf5b804e1559b34989cd4902f06a9794453b35a301",
+    "blake3_hex": "dd21f2a9684304dbcdc9ca299adf6b173789af45d867b035083205336d6d8436",
+    "ed25519_signature": "145bbe236577331422668d68bb6a77d1d654d5571f3a641e1a7c80977c01f4aaa379aa3cb78f9ad52a9955de3781148ca5f0b2b0247cda33ea61f0993b174907",
     "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
   }
 }

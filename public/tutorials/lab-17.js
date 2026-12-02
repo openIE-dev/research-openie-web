@@ -1,4 +1,4 @@
-/* OpenIE Interactive Tutorials Hub — Lab 17: N64 Minimum Basis Nucleus (UCB v1.0.0 · ucb-hourglass & WebGPU WGSL) & Lux ~309 µs Design Gate */
+/* OpenIE Interactive Tutorials Hub — Lab 17: N64 Minimum Basis Nucleus (UCB v1.2.0 · ucb-hourglass & WebGPU WGSL) & Lux ~309 µs Design Gate */
 (function () {
   const REG = window.OE_TUTORIALS;
   if (!REG) return;

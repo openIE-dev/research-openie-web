@@ -1,0 +1,188 @@
+{
+  "host_label": "apple-m3-ultra",
+  "arch_os": "aarch64-macos",
+  "ngspice_version": "ngspice-47 : Circuit level simulation program",
+  "linear_solver": "KLU Direct Sparse Solver",
+  "librelane_run_dir": "/tmp/waios-liquid-foundry-signoff/sky130_asic/runs/RUN_2026-12-01_18-57-47",
+  "gds_path": "/tmp/waios-liquid-foundry-signoff/sky130_asic/runs/RUN_2026-12-01_18-57-47/final/gds/liquid_mill_asic_pe.gds",
+  "gds_blake3_hex": "f4c8a7549d9d3cfb453f4ed08f7938e1d5642c2d3a6fea4123795af061cdd183",
+  "extracted_spice_path": "/tmp/waios-liquid-foundry-signoff/sky130_asic/runs/RUN_2026-12-01_18-57-47/68-magic-spiceextraction/liquid_mill_asic_pe.spice",
+  "total_gdsii_instances": 12359,
+  "active_logic_dff_cts_instances": 2266,
+  "decap_instances": 7800,
+  "tap_filler_diode_instances": 2293,
+  "total_bsim4_mosfets": 46918,
+  "active_switching_bsim4_mosfets": 31318,
+  "spef": {
+    "spef_path": "/tmp/waios-liquid-foundry-signoff/sky130_asic/runs/RUN_2026-12-01_18-57-47/final/spef/nom/liquid_mill_asic_pe.nom.spef",
+    "total_spef_d_nets": 2296,
+    "back_annotated_signal_caps": 2296,
+    "total_extracted_wire_cap_ff": 6583,
+    "max_single_net_cap_ff": 102,
+    "max_cap_net_name": "clknet_0_clk",
+    "total_extracted_wire_res_ohms": 139085
+  },
+  "clock_freq_mhz": 100,
+  "vdd_mv": 1800,
+  "vil_max_mv": 540,
+  "vih_min_mv": 1260,
+  "vectors_verified": 4,
+  "analog_output_pad_samples": 256,
+  "forbidden_zone_violations": 0,
+  "out_valid_handshake_exact": true,
+  "out_valid_trace_mv": [
+    0,
+    1801,
+    1800,
+    1800,
+    1800,
+    2
+  ],
+  "min_noise_margin_mv": 539,
+  "post_layout_clk_to_valid_ps": 819,
+  "post_layout_setup_slack_ps": 9061,
+  "chip_energy_picojoules_4vecs": 172,
+  "chip_energy_picojoules_per_vec": 43,
+  "rust_golden_outputs": [
+    [
+      155,
+      -26,
+      -53,
+      36
+    ],
+    [
+      -275,
+      55,
+      54,
+      4
+    ],
+    [
+      408,
+      -94,
+      -198,
+      22
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "rust_golden_blake3_hex": "498eb273fa6728499e58fcff0bde1d1b27b11ed920b6c527774007b366253e2a",
+  "post_layout_analog_blake3_hex": "498eb273fa6728499e58fcff0bde1d1b27b11ed920b6c527774007b366253e2a",
+  "post_layout_matches_rust_bit_exact": true,
+  "vector_samples": [
+    {
+      "vector_idx": 0,
+      "sample_time_ns": 28,
+      "inputs_i8": [
+        64,
+        -32,
+        48,
+        -16
+      ],
+      "expected_i16": [
+        155,
+        -26,
+        -53,
+        36
+      ],
+      "decoded_analog_i16": [
+        155,
+        -26,
+        -53,
+        36
+      ],
+      "out_valid_mv": 1801,
+      "worst_low_mv": 0,
+      "worst_high_mv": 1800,
+      "min_noise_margin_mv": 540
+    },
+    {
+      "vector_idx": 1,
+      "sample_time_ns": 38,
+      "inputs_i8": [
+        -80,
+        96,
+        -48,
+        32
+      ],
+      "expected_i16": [
+        -275,
+        55,
+        54,
+        4
+      ],
+      "decoded_analog_i16": [
+        -275,
+        55,
+        54,
+        4
+      ],
+      "out_valid_mv": 1800,
+      "worst_low_mv": 0,
+      "worst_high_mv": 1800,
+      "min_noise_margin_mv": 540
+    },
+    {
+      "vector_idx": 2,
+      "sample_time_ns": 48,
+      "inputs_i8": [
+        127,
+        -128,
+        100,
+        -100
+      ],
+      "expected_i16": [
+        408,
+        -94,
+        -198,
+        22
+      ],
+      "decoded_analog_i16": [
+        408,
+        -94,
+        -198,
+        22
+      ],
+      "out_valid_mv": 1800,
+      "worst_low_mv": 0,
+      "worst_high_mv": 1800,
+      "min_noise_margin_mv": 540
+    },
+    {
+      "vector_idx": 3,
+      "sample_time_ns": 58,
+      "inputs_i8": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected_i16": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "decoded_analog_i16": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "out_valid_mv": 1800,
+      "worst_low_mv": 1,
+      "worst_high_mv": 1800,
+      "min_noise_margin_mv": 539
+    }
+  ],
+  "ngspice_sim_ms": 185900,
+  "host_measured_uj": 134757,
+  "receipt": {
+    "body_json": "{\"version\":1,\"device_pubkey_hex\":\"82dd318fea30d194f9ebdc62a4c6b0c81517a89481071230399a467d048cce2e\",\"host_label\":\"apple-m3-ultra\",\"arch_os\":\"aarch64-macos\",\"work_class\":\"Verify\",\"fabric_locus\":\"FpgaXilinxXck26Dsp\",\"bundle_digest_hex\":\"f4c8a7549d9d3cfb453f4ed08f7938e1d5642c2d3a6fea4123795af061cdd183\",\"input_digest_hex\":\"498eb273fa6728499e58fcff0bde1d1b27b11ed920b6c527774007b366253e2a\",\"output_digest_hex\":\"498eb273fa6728499e58fcff0bde1d1b27b11ed920b6c527774007b366253e2a\",\"window_ns\":[1796186056895849000,1796186242917395000],\"elapsed_ns\":186020927166,\"measured_uj\":134757,\"estimated_uj\":0,\"provenance\":\"AppleAmuCounter\",\"rail_detail\":\"xnu_amu(p_core_uj=134243, e_core_uj=5054)\",\"entropy_ledger\":{\"h_proc_milli_bits\":0,\"h_res_milli_bits\":0,\"h_ans_milli_bits\":256000,\"verified_correct\":true},\"kappa_nj_per_correct_bit\":526394,\"compliance_assertions\":[\"POST_LAYOUT_GDSII_INSTANCES_12359\",\"POST_LAYOUT_BSIM4_MOSFETS_46918\",\"OPENRCX_SPEF_BACK_ANNOTATED_CAPS_2296\",\"OUT_VALID_HANDSHAKE_EXACT_true\",\"FORBIDDEN_ZONE_VIOLATIONS_0\",\"BIT_EXACT_PARITY_true\"]}",
+    "blake3_hex": "3361fcdcc43f745500137a8798c533f4429e03927b14fa58fdec0fa39a2696d6",
+    "ed25519_sig_hex": "52eafd428be222b7e98dae092a1ed1545a593582357f267c5ac093a684884adbc629321283837c602aab3b721cf14e0ab829fde81ddbfa3a3297aee9901b1404"
+  }
+}

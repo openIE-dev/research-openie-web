@@ -1,0 +1,58 @@
+{
+  "peer_addr": "100.111.185.107:17499",
+  "p2p_wire_roundtrip_ns": 14112202816,
+  "raw_sls_teleported_bytes": 172640,
+  "origin": {
+    "host_label": "imac-pro-xeon-vega64",
+    "arch_os": "x86_64-macos",
+    "energy_oracle": "Calibrated Software Estimator (measured_uj=0)",
+    "gpu_adapter": "AMD Radeon Pro Vega 64 [metal] (0000:0000, discrete)",
+    "gpu_locus": "GpuWgslMetal",
+    "sls_zero_copy_bind_ns": 620908,
+    "sls_lut4_digest_hex": "edc568b1fd619190c1d691a2ecff700e92c1b83a38150d6bc40fadb73e02a95b",
+    "gpu_butterfly_batch64_ns": 16226114,
+    "cpu_scalar_butterfly_batch64_ns": 13763092,
+    "gpu_vs_cpu_scalar_speedup_x100": 84,
+    "gpu_butterfly_digest_hex": "75c803d6c118a46ff6983589f1f896850f2a969da32ec10fe57000095b272639",
+    "gpu_matches_cpu_scalar_bit_exact": true,
+    "calm_lattice_digest_hex": "e7795796b181215e03acfa03dbf226f3b9b695cfbb560011c068f67afceba69c",
+    "speculative_commit_ns": 8254,
+    "speculative_commit_digest_hex": "006df6ccb57d3cfe0271594047c31e63b5c43886b11caa5f5d3be190c0e0b91a",
+    "cinder_i1_conserved": true,
+    "total_node_measured_uj": 0,
+    "receipt": {
+      "body_json": "{\"version\":1,\"device_pubkey_hex\":\"6ae1d8e22e32ddb115611c9a77a9aee3ac7a5c20d9e1c3430f809c10bfcf7903\",\"host_label\":\"imac-pro-xeon-vega64\",\"arch_os\":\"x86_64-macos\",\"work_class\":\"Verify\",\"fabric_locus\":\"GpuWgslMetal\",\"bundle_digest_hex\":\"edc568b1fd619190c1d691a2ecff700e92c1b83a38150d6bc40fadb73e02a95b\",\"input_digest_hex\":\"imac-pro-xeon-vega64\",\"output_digest_hex\":\"fa60b67b6719679844dfddcff5a294f3a0387aee34569d2ad3fa09c754680f65\",\"window_ns\":[1796185108383971000,1796185108682531000],\"elapsed_ns\":298565955,\"measured_uj\":0,\"estimated_uj\":0,\"provenance\":\"CalibratedEstimator\",\"rail_detail\":\"estimator_only(no_hw_counter)\",\"entropy_ledger\":{\"h_proc_milli_bits\":0,\"h_res_milli_bits\":0,\"h_ans_milli_bits\":256000,\"verified_correct\":true},\"kappa_nj_per_correct_bit\":3,\"compliance_assertions\":[\"LIQUID_P2P_ZERO_COPY_WSLSZC01_TELEPORT_VERIFIED\",\"GPU_WGSL_FUSED_TMAC_9LAYER_BUTTERFLY_BIT_EXACT\",\"CALM_SEMILATTICE_ZERO_BARRIER_CONVERGED\"]}",
+      "blake3_hex": "54424b99fd56448575dc9c5f3a41f1d1b59358c048f47c2dc5378b7490470c34",
+      "ed25519_sig_hex": "5f99d9427ddd6a6b72e3b320421cd3b49922d780709e638ea4075b5cd0104816f7ac68d165908cfa20b34b211ccb290c65b1d6fe47af31ff9f8aa47841fb420f"
+    }
+  },
+  "peer": {
+    "host_label": "thor",
+    "arch_os": "aarch64-linux",
+    "energy_oracle": "TI INA238 / INA3221 Hardware Current-Shunt Rail Integrator (Linux hwmon)",
+    "gpu_adapter": "NVIDIA Thor [vulkan] (10de:2b00, integrated, NVIDIA 595.78)",
+    "gpu_locus": "GpuWgslVulkan",
+    "sls_zero_copy_bind_ns": 363677,
+    "sls_lut4_digest_hex": "edc568b1fd619190c1d691a2ecff700e92c1b83a38150d6bc40fadb73e02a95b",
+    "gpu_butterfly_batch64_ns": 858863,
+    "cpu_scalar_butterfly_batch64_ns": 23844689,
+    "gpu_vs_cpu_scalar_speedup_x100": 2776,
+    "gpu_butterfly_digest_hex": "75c803d6c118a46ff6983589f1f896850f2a969da32ec10fe57000095b272639",
+    "gpu_matches_cpu_scalar_bit_exact": true,
+    "calm_lattice_digest_hex": "e7795796b181215e03acfa03dbf226f3b9b695cfbb560011c068f67afceba69c",
+    "speculative_commit_ns": 2982,
+    "speculative_commit_digest_hex": "006df6ccb57d3cfe0271594047c31e63b5c43886b11caa5f5d3be190c0e0b91a",
+    "cinder_i1_conserved": true,
+    "total_node_measured_uj": 642671925,
+    "receipt": {
+      "body_json": "{\"version\":1,\"device_pubkey_hex\":\"7ff6329b1e5cb53aa17b3f0df35b2bce2cbee7709d7feddf24c323fee7c44c49\",\"host_label\":\"thor\",\"arch_os\":\"aarch64-linux\",\"work_class\":\"Verify\",\"fabric_locus\":\"GpuWgslVulkan\",\"bundle_digest_hex\":\"edc568b1fd619190c1d691a2ecff700e92c1b83a38150d6bc40fadb73e02a95b\",\"input_digest_hex\":\"imac-pro-xeon-vega64\",\"output_digest_hex\":\"fa60b67b6719679844dfddcff5a294f3a0387aee34569d2ad3fa09c754680f65\",\"window_ns\":[1796185108890424921,1796185120027428416],\"elapsed_ns\":11135551269,\"measured_uj\":642671925,\"estimated_uj\":0,\"provenance\":\"HardwareRailModel\",\"rail_detail\":\"ina_shunt(board_mw=57706, vdd_gpu_mw=3564, vdd_cpu_soc_mw=26917)\",\"entropy_ledger\":{\"h_proc_milli_bits\":0,\"h_res_milli_bits\":0,\"h_ans_milli_bits\":256000,\"verified_correct\":true},\"kappa_nj_per_correct_bit\":2510437207,\"compliance_assertions\":[\"LIQUID_P2P_ZERO_COPY_WSLSZC01_TELEPORT_VERIFIED\",\"GPU_WGSL_FUSED_TMAC_9LAYER_BUTTERFLY_BIT_EXACT\",\"CALM_SEMILATTICE_ZERO_BARRIER_CONVERGED\"]}",
+      "blake3_hex": "a9edba720dbafc6e7dbbd45858f44ffc0e6174240937d933eb16f36358037290",
+      "ed25519_sig_hex": "6f42d6cc3b1a7374e0085e3aa926db93dd848f153d6cea6ef9e0c663f0374293a4c704cf1de3d38c01cf17f76c6e7d4ce051b8c45cde8561193edb4207d5b20e"
+    }
+  },
+  "sls_lut4_cross_isa_exact": true,
+  "gpu_wgsl_cross_vendor_exact": true,
+  "calm_lattice_cross_node_exact": true,
+  "speculative_commit_cross_isa_exact": true,
+  "all_four_fabrics_h_proc_zero": true
+}

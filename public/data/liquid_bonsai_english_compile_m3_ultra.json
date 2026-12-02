@@ -1,0 +1,68 @@
+{
+  "host_label": "m3-ultra-macos-arm64",
+  "arch_os": "aarch64-macos",
+  "synthesizer_backend": "Bonsai-1.7B-Q1_0",
+  "active_kernel_tier": "neon",
+  "model_bits_loaded": 1986418176,
+  "hvx_npu_telemetry": {
+    "active": false,
+    "uploaded_slots": 0,
+    "uploaded_bytes": 0,
+    "mvn_prefill_calls": 0,
+    "mv_decode_calls": 0,
+    "total_cdsp_pcycles": 0,
+    "cdsp_compute_ms_at_1440mhz": 0.0
+  },
+  "unsafe_missing_floor_candidate_rejected": true,
+  "compiled_contracts": [
+    {
+      "spec_key": "thermal.celsius_to_mk",
+      "capability": "physics.kelvin_convert",
+      "english_rule": "Convert Celsius to millikelvins (x * 1000 + 273150) / 1, valid output range 0 to 1000000000",
+      "cegis_attempts": 2,
+      "first_pass_rejected_hallucination": "AFFINE 1000 0 1 0 1000000000 [REJECTED: candidate rejected by deterministic conformance gate: witness [0] failed: got 0, expected 273150]",
+      "emitted_rce_dsl": "AFFINE 1000 273150 1 0 1000000000",
+      "prompt_tokens": 348,
+      "generated_tokens": 30,
+      "neural_token_ids_blake3_hex": "c749ea22ddeb1f37f97d4d16250ffb208953bc011dbf2df3241dad4051f4cb22",
+      "cold_synthesis_us": 36737011,
+      "cold_synthesis_uj": 636563115,
+      "witnesses_verified": 3,
+      "adversarial_falsifiers_verified": 2
+    },
+    {
+      "spec_key": "finance.settlement_bps",
+      "capability": "finance.bps_settle",
+      "english_rule": "Basis point fee at 25 bps capped at 50000",
+      "cegis_attempts": 1,
+      "first_pass_rejected_hallucination": null,
+      "emitted_rce_dsl": "BPS 25 50000",
+      "prompt_tokens": 228,
+      "generated_tokens": 11,
+      "neural_token_ids_blake3_hex": "ad9def52968954b8ad5b5632abed5a1c71817c992053e7620a3fbd952885723a",
+      "cold_synthesis_us": 21899282,
+      "cold_synthesis_uj": 360759979,
+      "witnesses_verified": 3,
+      "adversarial_falsifiers_verified": 2
+    }
+  ],
+  "cold_total_synthesis_us": 58636293,
+  "cold_avg_per_contract_us": 29318146,
+  "cold_total_measured_uj": 997323094,
+  "sls_durable_remount_verified": true,
+  "sls_live_keys_after_remount": 2,
+  "unseen_english_queries_executed": 10000,
+  "runtime_corrupt_sensor_falsified": true,
+  "solidified_total_us": 3373,
+  "solidified_per_query_ns": 337,
+  "solidified_measured_uj": 17505,
+  "latency_collapse_factor_x100": 8699746587,
+  "energy_amortization_factor_x100": 499991,
+  "combined_neural_tokens_blake3_hex": "8f19d280c5a84383016890c238a0e5af58c0f636706b300ff96467d3eebb47ba",
+  "solidified_10k_outputs_blake3_hex": "5ac0c10d5193a43d0008e6addbe08d5148721e71c385d332c152a136aa33668e",
+  "receipt": {
+    "body_json": "{\"version\":1,\"device_pubkey_hex\":\"693bb393972827322b794bcd3dd7ceffddc1f61227b9edddc867863acc72d67c\",\"host_label\":\"m3-ultra-macos-arm64\",\"arch_os\":\"aarch64-macos\",\"work_class\":\"Synthesize\",\"fabric_locus\":\"CpuSimdNeon\",\"bundle_digest_hex\":\"8f19d280c5a84383016890c238a0e5af58c0f636706b300ff96467d3eebb47ba\",\"input_digest_hex\":\"8b72d854a50cea10a32988ad961479353f21c0ca7236b68fe8d3434320163793\",\"output_digest_hex\":\"5ac0c10d5193a43d0008e6addbe08d5148721e71c385d332c152a136aa33668e\",\"window_ns\":[1796179028147038000,1796179087818125000],\"elapsed_ns\":59670835833,\"measured_uj\":999728731,\"estimated_uj\":0,\"provenance\":\"AppleAmuCounter\",\"rail_detail\":\"xnu_amu(p_core_uj=936780331, e_core_uj=62961700)\",\"entropy_ledger\":{\"h_proc_milli_bits\":0,\"h_res_milli_bits\":0,\"h_ans_milli_bits\":640000,\"verified_correct\":true},\"kappa_nj_per_correct_bit\":1562076142,\"compliance_assertions\":[\"ADVERSARIAL_MISSING_0K_REJECTED_true\",\"SLS_5BARRIER_REMOUNT_VERIFIED_true\",\"RUNTIME_CORRUPT_SENSOR_FALSIFIED_true\",\"UNSEEN_QUERIES_EXACT_10000\"]}",
+    "blake3_hex": "505f9aa59fb330ef74ecc27aac7cbca7d5d6551ab5cd076fca4eec890d0e6d44",
+    "ed25519_sig_hex": "1f58f5ca4acf87233f054fe69440167150ce4c539da11f636ee97438537907ac4300d9a7b46e1a9d0696012b9ddaecb778afc225b956ea7adab70974b38a1b07"
+  }
+}

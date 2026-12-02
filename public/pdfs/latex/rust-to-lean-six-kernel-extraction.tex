@@ -175,7 +175,7 @@
 \title{\vspace{-1.2em}\textbf{Closing the Specification-to-Binary Trust Gap: Zero-Axiom Rust-to-Lean Functional Extraction and Six-Kernel Proof Replay}}
 \author{\textbf{David Charlot, Open Interface Engineering}\\[0.15em]
 {\small Research paper $\cdot$ Open Interface Engineering $\cdot$ \href{https://research.openie.dev}{research.openie.dev}}}
-\date{\small 2026-12-01 $\cdot$ Web: \href{https://research.openie.dev/papers/rust-to-lean-six-kernel-extraction/}{research.openie.dev/papers/rust-to-lean-six-kernel-extraction/} $\cdot$ Archival PDF: \href{https://research.openie.dev/pdfs/rust-to-lean-six-kernel-extraction.pdf}{/pdfs/rust-to-lean-six-kernel-extraction.pdf} (\href{https://research.openie.dev/pdfs/latex/rust-to-lean-six-kernel-extraction.tex}{.tex})}
+\date{\small 2026-12-02 $\cdot$ Web: \href{https://research.openie.dev/papers/rust-to-lean-six-kernel-extraction/}{research.openie.dev/papers/rust-to-lean-six-kernel-extraction/} $\cdot$ Archival PDF: \href{https://research.openie.dev/pdfs/rust-to-lean-six-kernel-extraction.pdf}{/pdfs/rust-to-lean-six-kernel-extraction.pdf} (\href{https://research.openie.dev/pdfs/latex/rust-to-lean-six-kernel-extraction.tex}{.tex})}
 
 \begin{document}
 \maketitle
@@ -185,7 +185,7 @@
 \noindent\fcolorbox{openieAmberBorder}{openieAmberBg}{%
   \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
     \small\color{openieDark}%
-    \textbf{Measurement.} Research paper, open topic, not a journal final. Verifies zero-axiom functional Rust-to-Lean extraction via Inria \texttt{Charon} and \texttt{Aeneas} (\texttt{-backend lean}, \texttt{WaiosRingsVerify\_Aeneas.lean}, \texttt{0} external axioms) and \texttt{ucb-hourglass v1.0.0} (\texttt{@ ca77ed8}, \texttt{6/6} \texttt{\#![no\_std]} \texttt{LLBC}/\texttt{Form} zero-axiom extracted \texttt{Lean 4.36.0} kernels closing Cleanroom's \texttt{EXTRACT}, \texttt{GPUREAL}, \texttt{FFI}, and \texttt{PARTITION} lower-waist gaps) paired with constructive \texttt{+1}-step tightness/overflow witnesses and independent replay across all \texttt{6/6} \texttt{Lean 4.36.0} kernels inside isolated sandboxes (\texttt{111} Quad-Stack / \texttt{155} total \texttt{waiOS} theorems through \texttt{waiOS-H64 @ 5eda7bf} incl.\ \texttt{13} Liquid Silicon theorems, \texttt{226} \texttt{lut-adapt v4.0} theorems, and \texttt{5,393} \texttt{RCE} theorem constants; \texttt{0} \texttt{sorry}, \texttt{0} \texttt{Classical.choice}, \texttt{0} \texttt{ofReduceBool}). Physical \texttt{Jetson Thor} \texttt{TI INA238} \texttt{measured\_j} and \texttt{Zen 5 RAPL} / \texttt{M3 Ultra AMU} \texttt{reported\_j} on \texttt{ornith-1.0-9B} \texttt{JouleBit-LUT6} slices remain strictly separated from \texttt{unmetered} proof counts. No fabricated citations.
+    \textbf{Measurement.} Research paper, open topic, not a journal final. Verifies zero-axiom functional Rust-to-Lean extraction via Inria \texttt{Charon} and \texttt{Aeneas} (\texttt{-backend lean}, \texttt{WaiosRingsVerify\_Aeneas.lean}, \texttt{0} external axioms), \texttt{Universal Coding Basis v1.2.0} (\texttt{@ 478b769}, \texttt{17} crates: \texttt{6/6} \texttt{ucb-hourglass v1.0.0} \texttt{\#![no\_std]} \texttt{LLBC}/\texttt{Form} extracted \texttt{Lean 4.36.0} kernels + \texttt{6/6} \texttt{ucb-fabric v1.2.0} zero-axiom \texttt{OpenIE.BasisOptimality} \texttt{17,920}-bit MDL optimality theorems + \texttt{2} \texttt{Kani} harnesses), \texttt{6/6} Liquid Silicon \texttt{Kani 0.68.0} (\texttt{CBMC 6.11.0}) symbolic Rust \texttt{MIR} harnesses (\texttt{1.78 s}), and exhaustive $2^{64}$-state \texttt{.wasm QF\_BV} Miter AIG + CDCL SAT formal equivalence (\texttt{17.4 ms}), paired with constructive \texttt{+1}-step tightness/overflow witnesses and independent replay across all \texttt{6/6} \texttt{Lean 4.36.0} kernels inside isolated sandboxes (\texttt{115} Quad-Stack / \texttt{189} total \texttt{WaiosProofs} theorems through \texttt{waiOS-H65 @ db58d86 / 0166305} incl.\ \texttt{20} Liquid Silicon choice-free theorems across \texttt{70/70} \texttt{lake build} jobs, \texttt{226} \texttt{lut-adapt v4.0} theorems, and \texttt{5,393} \texttt{RCE} theorem constants; \texttt{0} \texttt{sorry}, \texttt{0} \texttt{Classical.choice}, \texttt{0} \texttt{ofReduceBool}). Physical \texttt{Jetson Thor} \texttt{TI INA238} \texttt{measured\_j} and \texttt{Zen 5 RAPL} / \texttt{M3 Ultra AMU} \texttt{reported\_j} on \texttt{ornith-1.0-9B} \texttt{JouleBit-LUT6} slices remain strictly separated from \texttt{unmetered} proof counts. No fabricated citations.
   }%
 }
 
@@ -207,7 +207,7 @@
 \hrule
 \vspace{8pt}
 
-\emph{1 December 2026. Companion bridge:
+\emph{2 December 2026. Companion bridge:
 \href{https://research.openie.dev/automation-pipelines/}{Software
 Automation Pipelines}. Data and code:
 \href{https://research.openie.dev/data/}{research.openie.dev/data/} ·
@@ -235,9 +235,9 @@ single proof-checking kernel.
 
 This paper presents the verification architecture developed across
 \texttt{waiOS} (\texttt{waiOS-H27} and \texttt{waiOS-H28}, extended
-through \texttt{waiOS-H64} at \texttt{@\ 5eda7bf}), \texttt{lut-adapt}
+through \texttt{waiOS-H65} at \texttt{@\ db58d86} / \texttt{0166305}), \texttt{lut-adapt}
 (\texttt{v4.0\ @\ ac0346b}), the Universal Coding Basis
-(\texttt{ucb-hourglass\ v1.0.0\ @\ ca77ed8}), and the Reality Code
+(\texttt{v1.2.0\ @\ 478b769}, \texttt{17} crates), and the Reality Code
 Engine (\texttt{RCE}) to close both trust gaps simultaneously. First,
 \texttt{\#!{[}no\_std{]}} \texttt{\#!{[}forbid(unsafe\_code){]}}
 production Rust functions are lowered directly from \texttt{rustc}
@@ -249,11 +249,11 @@ Secure Hash Algorithm \texttt{256} (\texttt{SHA-256}) digest
 \texttt{ee3c1d522d467b16ce8bd1666fafe411b2fb7f24d7075870010641038f7665c2})
 containing \textbf{\normalfont\texttt{0} external \texttt{axiom} declarations}
 across all \texttt{7} extracted core functions---complemented in
-\textbf{\normalfont\texttt{ucb-hourglass\ v1.0.0} (\texttt{@\ ca77ed8})} by
+\textbf{\normalfont\texttt{ucb-hourglass\ v1.0.0} (\texttt{@\ ca77ed8})} and \textbf{\normalfont\texttt{ucb-fabric\ v1.2.0} (\texttt{@\ 478b769})} by
 \textbf{\normalfont\texttt{6\ /\ 6} \texttt{\#!{[}no\_std{]}}
 \texttt{LLBC}/\texttt{Form} zero-axiom extracted \texttt{Lean\ 4.36.0}
-kernels} (\texttt{0} \texttt{axiom}, \texttt{0} \texttt{sorry},
-\texttt{0} vector mismatches) that close Cleanroom's lower-waist
+kernels} plus \textbf{\normalfont\texttt{6\ /\ 6} zero-axiom \texttt{Lean\ 4.36.0} \texttt{OpenIE.BasisOptimality} \texttt{17,920}-bit Minimum Description Length (\texttt{MDL}) optimality theorems} (\texttt{0} \texttt{axiom}, \texttt{0} \texttt{sorry},
+\texttt{0} vector mismatches, paired with \texttt{Kani} \texttt{\#{[}kani::proof{]}}) that close Cleanroom's lower-waist
 extraction gap alongside a \textbf{\normalfont\texttt{4,352}-bit
 (\texttt{{[}u64;\ 68{]}}) Kulisch exact Institute of Electrical and
 Electronics Engineers (\texttt{IEEE}) \texttt{754} \texttt{binary64}
@@ -277,12 +277,12 @@ one step beyond the hardware boundary (\texttt{16,777,217}
 Xilinx digital-signal-processor slice (\texttt{DSP48E2}) dual-lane
 crosstalk overflow witness), making vacuous specifications impossible.
 Third, compiled proof environments (\texttt{58,649} declarations in
-\texttt{waiOS-H27}, scaling to \textbf{\normalfont\texttt{155} \texttt{waiOS}
-theorems}---comprising \textbf{\normalfont\texttt{111} Quad-Stack \texttt{seL4}
-theorems} through \texttt{waiOS-H64}, \textbf{\normalfont\texttt{13} Liquid Silicon
-theorems} through Phase 7, and \texttt{31} ring/attention/agency
-theorems---plus \textbf{\normalfont\texttt{6} \texttt{ucb-hourglass\ v1.0.0}
-extracted \texttt{Lean\ 4.36.0} kernels} and \textbf{\normalfont\texttt{226}
+\texttt{waiOS-H27}, scaling to \textbf{\normalfont\texttt{189} \texttt{WaiosProofs}
+theorems}---comprising \textbf{\normalfont\texttt{115} Quad-Stack \texttt{seL4}
+theorems} through \texttt{waiOS-H65}, \textbf{\normalfont\texttt{20} Liquid Silicon
+choice-free theorems} across \texttt{70/70} \texttt{lake\ build} jobs paired with \textbf{\normalfont\texttt{6/6} \texttt{Kani\ 0.68.0} (\texttt{CBMC\ 6.11.0}) symbolic Rust \texttt{MIR} harnesses} (\texttt{1.78\ s}) and exhaustive \(2^{64}\)-state \texttt{.wasm\ QF\_BV} formal equivalence (\texttt{17.4\ ms}), and \texttt{54} ring/attention/agency/platform
+theorems---plus \textbf{\normalfont\texttt{12} \texttt{Universal\ Coding\ Basis\ v1.2.0}
+zero-axiom \texttt{Lean\ 4.36.0} kernels \& \texttt{MDL} theorems} and \textbf{\normalfont\texttt{226}
 \texttt{lut-adapt} theorems} alongside \texttt{5,393} \texttt{RCE}
 exported theorem constants) are replayed independently inside isolated
 sandboxes across \textbf{six distinct proof checkers}
@@ -1123,60 +1123,43 @@ clean build & Clean-room rebuild + \texttt{WaiosRingsVerify\_Aeneas}
 }
 
 This identical six-kernel discipline scales across the wider Open
-Interface Engineering proof estate: \textbf{\normalfont\texttt{155} \texttt{waiOS}
-theorems}---comprising \textbf{\normalfont\texttt{111} Quad-Stack \texttt{seL4}
-theorems} through \texttt{waiOS-H64} (\texttt{@\ 5eda7bf}, proving
-\texttt{QCM6490} multi-graph shared \texttt{QnnContext} \texttt{.bin} +
-\texttt{Wave-128} cooperative subgroup prefix-scan, \texttt{Alif\ E7}
-\texttt{5}-epoch \texttt{OSPI0\ AES-128} + \texttt{9}-stage
-\texttt{Arm\ Vela\ 5.2.0} + \texttt{Synopsys\ DWMAC4} \texttt{PPS0}
-\texttt{0\ ns} target-time trigger, \texttt{13}-way \texttt{Slot\ P}
-dual-orthogonal epoch-freshness closure, and \texttt{41}-PD +
-\texttt{3}-VM \texttt{3.75\ MiB} \texttt{128\ µJ} conservation across
-\texttt{26} zero-write gates in
+Interface Engineering proof estate: \textbf{\normalfont\texttt{189} \texttt{WaiosProofs}
+theorems}---comprising \textbf{\normalfont\texttt{115} Quad-Stack \texttt{seL4}
+theorems} through \texttt{waiOS-H65} (\texttt{@\ db58d86} / \texttt{0166305}, proving
+\texttt{PD\ \#35} \texttt{QCM6490} zero-copy FastRPC \texttt{DMA-BUF} across \texttt{6} \texttt{QnnMem\_register} handles in a \texttt{3}-graph shared \texttt{QnnContext} \texttt{2,182\ µs} = \texttt{2.09×} faster + \texttt{Adreno\ 643} subgroup ballot, \texttt{PD\ \#36} \texttt{Alif\ E7}
+\texttt{6}-epoch \texttt{OSPI0\ AES-128} + \texttt{10}-stage
+\texttt{Arm\ Vela\ 5.2.0} + \texttt{Synopsys\ DWMAC4} hardware \texttt{TSN\ QoS} window, \texttt{14}-way \texttt{Slot\ Q}
+tri-orthogonal closure, and \texttt{43}-PD +
+\texttt{3}-VM \texttt{3.81\ MiB} \texttt{128\ µJ} conservation across
+\texttt{28} zero-write gates in
 \href{https://research.openie.dev/papers/sel4-heterogeneous-hil-consensus/}{\texttt{/papers/sel4-heterogeneous-hil-consensus/}})
-plus \textbf{\normalfont\texttt{13} Liquid Silicon theorems} (proving
-\texttt{Titans} integer \texttt{LoRA} headroom, lossless \(K = 4\)
-speculative multi-token collapse, cross-endian \texttt{le32} wire
-bijection, \texttt{II\ =\ 1} zero-\texttt{DSP} \texttt{ASIC} cycle
-dominance, disaggregated \texttt{KV} split exactness, and
-\texttt{Verilog-2005} \texttt{RTL} equivalence in
+plus \textbf{\normalfont\texttt{20} Liquid Silicon choice-free theorems} (\texttt{70/70} \texttt{lake\ build} jobs, paired with \textbf{\normalfont\texttt{6/6} \texttt{Kani\ 0.68.0} (\texttt{CBMC\ 6.11.0}) symbolic Rust \texttt{MIR} harnesses} in \texttt{1.78\ s}, exhaustive \(2^{64}\)-state \texttt{.wasm\ QF\_BV} Miter AIG + CDCL SAT formal equivalence refuting \texttt{x\ =\ 734,921,107} in \texttt{17.4\ ms}, \texttt{3}-of-\texttt{5} \texttt{resolve\_bft\_quorum\_5}, \texttt{Bonsai-1.7B} \texttt{CEGIS} English-to-\texttt{SLS}, and full-chip \texttt{46,918}-MOSFET post-layout \texttt{SkyWater\ 130\ nm} \texttt{GDSII\ +\ SPEF} \texttt{SPICE} equivalence in
 \href{https://research.openie.dev/papers/liquid-silicon/}{\texttt{/papers/liquid-silicon/}})---alongside
 \textbf{\normalfont\texttt{226} \texttt{lut-adapt\ v4.0} theorems}
 (\texttt{@\ ac0346b} {[}10{]}), \textbf{\normalfont\texttt{5,393} \texttt{RCE}
 exported theorem constants} (\texttt{1,264} source declarations inside
 Linux \texttt{bubblewrap} containers {[}1{]}), and
-\textbf{\normalfont\texttt{Universal\ Coding\ Basis\ v1.0.0}
-(\texttt{ucb-hourglass\ @\ ca77ed8},
+\textbf{\normalfont\texttt{Universal\ Coding\ Basis\ v1.2.0}
+(\texttt{@\ 478b769}, \texttt{17} crates,
 \href{https://research.openie.dev/papers/universal-coding-basis/}{\texttt{/papers/universal-coding-basis/}})},
 which closes all \textbf{\normalfont\texttt{4} open lower-waist \texttt{GAP}
-classes} in Cleanroom's \texttt{182}-row \texttt{failure-classes.csv}:
-(1) \texttt{EXTRACT}: \texttt{6\ /\ 6} \texttt{\#!{[}no\_std{]}}
+classes} in Cleanroom's \texttt{182}-row \texttt{failure-classes.csv} plus cospan and fabric planes:
+(1) \texttt{EXTRACT} \& \texttt{R-PROOF-EXPORT}: \texttt{6\ /\ 6} \texttt{\#!{[}no\_std{]}}
 \texttt{LLBC}/\texttt{Form} \(\to\) \texttt{Lean\ 4.36.0} zero-axiom
-extracted kernels (\texttt{0} \texttt{axiom}, \texttt{0} \texttt{sorry},
-\texttt{0} vector mismatches); (2) \texttt{GPUREAL}: a
+extracted kernels plus \textbf{\normalfont\texttt{6\ /\ 6} zero-axiom \texttt{OpenIE.BasisOptimality} \texttt{17,920}-bit \texttt{MDL} optimality theorems + \texttt{2} \texttt{Kani} harnesses}; (2) \texttt{GPUREAL}: a
 \texttt{4,352}-bit (\texttt{{[}u64;\ 68{]}}) Kulisch exact
-\texttt{IEEE\ 754} \texttt{binary64} superaccumulator (\texttt{1}
-bit-identical output \texttt{0.25} across \texttt{6} cancellation
-permutations vs.~\texttt{3} drifted \texttt{f64} outputs) plus a
+\texttt{IEEE\ 754} \texttt{binary64} superaccumulator plus a
 \texttt{5}th sovereign \texttt{WebGPU\ WGSL} compute target
-(\texttt{80\ /\ 80} vectors + \texttt{W-GRP-1..3} uniform barrier \&
-lane-disjoint verification); (3) \texttt{FFI}: \texttt{11}-\texttt{ISA}
+(\texttt{80\ /\ 80} vectors + \texttt{W-GRP-1..3}); (3) \texttt{FFI} \& Cospan: \texttt{11}-\texttt{ISA}
 \texttt{\{32b,\ 64b\}\ ×\ \{LSB,\ MSB\}} canonical wire parity
-(\texttt{0} divergences, \texttt{7} naive host-cast corruptions caught +
-\texttt{s390x} \texttt{MSB} self-correction) + \texttt{T6-FfiSliceCap}
-membrane; and (4) \texttt{PARTITION}: \texttt{48}-cut
++ \texttt{T6-FfiSliceCap} membrane + \texttt{SI}/\texttt{Vest}/\texttt{WIT}/\texttt{JouleContract\ v0.8.0}; and (4) \texttt{PARTITION} \& Fabric: \texttt{48}-cut
 \texttt{0}-torn-commit \texttt{Cinder} \texttt{WAIOS-SLS-ZC1} crash
 atomicity + \texttt{seL4} passive zero-\texttt{RW} conservation
-(\texttt{128\ µJ}), paired with exact \texttt{cleanroom/spec\ v1} wire
-parity (\texttt{400\ /\ 400} \texttt{canon\_json} float vectors,
-\texttt{12}-member \texttt{cleanroom-receipt/1},
-\texttt{cleanroom-calibration/1}, \texttt{cleanroom-review/1}, and
-\texttt{cleanroom-agentrun/1}), \texttt{JouleDB\ v0.35.0}
-(\texttt{27}-format \texttt{CAS}, \texttt{1.82\ s} \texttt{TPC-H}
-\texttt{SF\ =\ 10}, \texttt{112} \texttt{MCP} tools), and
-\texttt{Scholar\ v84} (\texttt{69} \texttt{MCP} tools, \texttt{13}
-\texttt{v0.58.0} \texttt{SDK}s).
+(\texttt{128\ µJ}) + \texttt{R1}--\texttt{R5} physical-fabric certification, paired with \texttt{400\ /\ 400} \texttt{canon\_json} float vectors, \texttt{JouleDB\ v0.36.0}
+(\texttt{35}-format \texttt{CAS}, \texttt{DenseBranch} \texttt{1.52\ s} \texttt{TPC-H}
+\texttt{SF\ =\ 10} / \texttt{479.1\ ms\ SF\ =\ 1}, \texttt{20.9k\ TPS\ OLTP}, \texttt{116} \texttt{MCP} tools), and
+\texttt{Commons\ Scholar\ v86} (\texttt{v0.60.0}, \texttt{13}
+\texttt{SDK}s, \texttt{398/398} \texttt{CDP}).
 
 \subsubsection{\texorpdfstring{4.2 Empirical Payoff of
 \texttt{Theorem\ 19} (\texttt{JouleBit-LUT6}) on Real
@@ -1376,10 +1359,10 @@ has a reduction bug & \texttt{6\ /\ 6} independent kernels
 Across the Open Interface Engineering codebase, this multi-kernel
 discipline now governs \textbf{\normalfont\texttt{5,393} \texttt{RCE} theorem
 constants}, \textbf{\normalfont\texttt{226} \texttt{lut-adapt} theorems},
-\textbf{\normalfont\texttt{6\ /\ 6} \texttt{ucb-hourglass\ v1.0.0} zero-axiom
-extracted \texttt{Lean\ 4.36.0} kernels}, and \textbf{\normalfont\texttt{155}
-\texttt{waiOS} theorems (\texttt{111} Quad-Stack + \texttt{13} Liquid
-Silicon + \texttt{31} core)}---demonstrating that foundational,
+\textbf{\normalfont\texttt{12} \texttt{Universal\ Coding\ Basis\ v1.2.0} zero-axiom
+\texttt{Lean\ 4.36.0} kernels \& \texttt{OpenIE.BasisOptimality} \texttt{MDL} theorems}, and \textbf{\normalfont\texttt{189}
+\texttt{WaiosProofs} theorems (\texttt{115} Quad-Stack + \texttt{20} Liquid
+Silicon + \texttt{54} core/platform, plus \texttt{6/6} \texttt{Kani\ 0.68.0} \texttt{CBMC\ 6.11.0} symbolic Rust \texttt{MIR} harnesses and \(2^{64}\) \texttt{.wasm\ QF\_BV} equivalence)}---demonstrating that foundational,
 zero-choice, six-kernel verification is practical at multi-repository
 scale.
 

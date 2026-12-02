@@ -8,16 +8,17 @@ const LAYERS = [
     name: 'Execution & Sandboxing',
     critique:
       'Why build a bespoke deterministic host when WebAssembly (Wasmtime + WASI) already delivers capability-safe sandboxing, AOT/Cranelift speed, and deterministic instruction-fuel accounting?',
-    cleanRoomTitle: 'Clean-Room Lab (~5,000 SLOC RCE Host)',
+    cleanRoomTitle: 'Clean-Room Lab (~5,000 SLOC RCE Host + WAIOS-SLS Zero-Copy Store)',
     cleanRoomBody:
-      'Isolates a pure state-event fold P = (S, E, δ, D, λ) with SHA-256 log chaining and zero JIT background threads so replay determinism (10,500 streams × 6 targets, 0 mismatches) and log-hash overhead can be measured without runtime confounding. Already compiles to wasm32-wasip1.',
-    bridgeTitle: 'Drop-In Standards Bridge: Wasmtime 50.0.1 + WASI + Hardware/OS Shunts',
+      'Isolates a pure state-event fold P = (S, E, δ, D, λ) with SHA-256 log chaining, WAIOS-SLS (WAIOS-SLS-ZC1 2.92 ns zero-copy single-level store extents & durable remount), and zero JIT background threads so replay determinism (10,500 streams × 6 targets, 0 mismatches) and log-hash overhead can be measured without runtime confounding. Already compiles to wasm32-wasip1.',
+    bridgeTitle: 'Drop-In Standards Bridge: Wasmtime 50.0.1 + WASI + Component Model WIT + Hardware/OS Shunts',
     bridgeBody:
-      'Run untrusted or synthesized agent tools inside Wasmtime 50.0.1 + WASI capability sandboxes with deterministic fuel enabled—paired with physical DC shunts (TI INA260 / INA3221 measured_j) or chip counters (Linux RAPL / Apple IOReport reported_j). Measured in kits/standards-bridge/ (@ d036b64, BLAKE3: 6ee27b1d…): two kernels burning identical 330,000,004 exact Wasmtime fuel (1.000000× parity; deterministic trap at 330,000,003) across L1 ALU vs. 64 MiB DRAM thrash diverge 10.36× (1.35 J vs. 14.00 J CLI RAPL reported_j) and 9.80× (0.82 J vs. 8.04 J steady-state in-process Wasm), alongside up to 81.86× sub-bit unpack penalties on silicon. Fuel bounds termination; shunts and counters measure joules.',
+      'Run untrusted or synthesized agent tools inside Wasmtime 50.0.1 + WASI capability sandboxes with Component Model WIT cospan world linking (catching 4/4 linear-handle lifecycle/double-free bugs in ucb-cospan) and deterministic fuel enabled—paired with physical DC shunts (TI INA260 / INA3221 / INA238 measured_j, never cross-summed) or chip counters (Linux RAPL / Apple IOReport reported_j). Measured in kits/standards-bridge/ (@ d036b64, BLAKE3: 6ee27b1d…): two kernels burning identical 330,000,004 exact Wasmtime fuel (1.000000× parity; deterministic trap at 330,000,003) across L1 ALU vs. 64 MiB DRAM thrash diverge 10.36× (1.35 J vs. 14.00 J CLI RAPL reported_j) and 9.80× (0.82 J vs. 8.04 J steady-state in-process Wasm), alongside up to 81.86× sub-bit unpack penalties on silicon. Fuel bounds termination; shunts and counters measure joules.',
     kitSlug: 'kits/standards-bridge/',
     links: [
       { label: 'Metered Commit Gates →', href: '/papers/gates/' },
       { label: 'Interactive Lab #14 (Fuel vs. Joules) →', href: '/tutorials/?lab=lab-14-standards-spec-barrier' },
+      { label: 'Lab #19 (WIT & Cospan Linker) →', href: '/tutorials/?lab=lab-20-ucb-cospan-fabric-mdl' },
     ],
   },
   {
@@ -26,16 +27,16 @@ const LAYERS = [
     name: 'Formal Verification & Surface Languages',
     critique:
       'Why ask human engineers or LLMs—whose pretraining corpora contain billions of lines of Rust, Python, TypeScript, and Lean 4 but zero bespoke RCE—to author code in a custom surface syntax?',
-    cleanRoomTitle: 'Clean-Room Lab (Nameless De Bruijn + UCB v1.0.0 ucb-hourglass + 6-Kernel Lean 4.36.0 IR)',
+    cleanRoomTitle: 'Clean-Room Lab (Nameless De Bruijn + UCB v1.2.0 Cospan/Fabric + 6-Kernel Lean 4.36.0 IR)',
     cleanRoomBody:
-      'Keeps RCE and Universal Coding Basis v1.0.0 (@ ca77ed8) strictly under the hood as a canonical nameless normal form (0/500 alpha-renaming cache collisions) with ucb-hourglass closing all 4 Cleanroom GAP classes (EXTRACT, GPUREAL, FFI, PARTITION), 5 sovereign targets (including 5th native WebGPU WGSL compute target at 80/80 vectors + W-GRP-1..3 uniform barriers), 400/400 cleanroom/spec v1 parity, and 5,393 RCE + 155 hardware-invariance + 6 ucb-hourglass zero-axiom Lean 4.36.0 theorems passing all 6 independent proof kernels of lake check --paranoid.',
-    bridgeTitle: 'Drop-In Standards Bridge: Rust + Verus, Dafny, Lean 4, Python, TypeScript & WebGPU WGSL',
+      'Keeps RCE and Universal Coding Basis v1.2.0 (@ 478b769, 17 crates, 286 Tree-sitter grammars) strictly under the hood as a canonical nameless normal form (0/500 alpha-renaming cache collisions) with Lean 4.36.0 + Kani 0.68.0 proving global N=64 MDL optimality (17,920 bits < 23,720..24,224 for N ∈ {65..68}), ucb-cospan link-time SI/envelope/WIT/Vest verification, Priority 10 <16 ms incremental edit-time LSP, ucb-hourglass closing all 4 Cleanroom GAP classes (EXTRACT, GPUREAL, FFI, PARTITION), 5 sovereign targets (+ 5th native WebGPU WGSL compute target), 400/400 cleanroom/spec v1 parity, and 5,393 RCE + 189 Horizon H65 WaiosProofs + 20 Liquid Silicon Phase-9 + 6 ucb-hourglass zero-axiom Lean 4.36.0 theorems.',
+    bridgeTitle: 'Drop-In Standards Bridge: Rust + Verus, Dafny, Lean 4, Python, TypeScript, WebGPU WGSL & A2UI 1.0',
     bridgeBody:
-      'Keep authoring and prompting in mainstream high-resource languages—Rust + Verus, Dafny, Lean 4, Python, Go, or TypeScript. As The Language Constellation (/constellation/) and UCB v1.0.0 demonstrate across 12,117 catalogued languages (855/855 GitHub Linguist closure and 270 benchmarked tree-sitter grammars), mainstream languages express the same 131 universal computational constructs and 64 irreducible CS basis atoms with measured syntactic-sugar ratios (Go N/C = 1.75, Python 1.77, TypeScript 2.44, Rust 2.56, C++ 3.38, Lean 4.15). Canonical normalization belongs under the hood, not in the human editor.',
+      'Keep authoring and prompting in mainstream high-resource languages—Rust + Verus, Dafny, Lean 4, Python, Go, or TypeScript—with <16 ms edit-time LSP diagnostics and Lux (~309 µs/screen) checking Google A2UI 1.0, W3C DTCG, and WCAG 2.2 AA/AAA. As The Language Constellation (/constellation/) and UCB v1.2.0 demonstrate across 12,117 catalogued languages (855/855 GitHub Linguist closure and 286 Tree-sitter grammars projected at 0 semantic generator residuals), mainstream languages express the same universal computational constructs and 64 irreducible CS basis atoms. Canonical normalization belongs under the hood, not in the human editor.',
     kitSlug: 'kits/standards-bridge/',
     links: [
-      { label: 'Explore /constellation/ (12,117 Languages) →', href: '/constellation/' },
-      { label: 'UCB v1.0.0 & Scholar v84 Hourglass ↗', href: 'https://scholar.askdavidc.ai/hourglass' },
+      { label: 'Explore /constellation/ (286 Grammars · 12,117 Languages) →', href: '/constellation/' },
+      { label: 'UCB v1.2.0 & Scholar v86 Hourglass ↗', href: 'https://scholar.askdavidc.ai/hourglass' },
       { label: 'Automation Pipelines Bridge →', href: '/automation-pipelines/' },
     ],
   },
@@ -63,16 +64,16 @@ const LAYERS = [
     name: 'Downward Compilation & Skill Libraries',
     critique:
       'Why compile agent policies all the way down to raw FPGA LUT6 netlists when 95% of repeated software tasks are solved cleanly by verified code/skill libraries, and hardware synthesis already has LLVM MLIR + CIRCT?',
-    cleanRoomTitle: 'Clean-Room Lab (KV260 xck26 LUT6, Phase-7 SkyWater 130nm GDSII & Simon-Kadane Horizon)',
+    cleanRoomTitle: 'Clean-Room Lab (KV260 xck26 LUT6, Phases 1–9 SkyWater 130nm 46,918-MOSFET SPICE & Horizon H65)',
     cleanRoomBody:
-      'Measures the physical floor across AMD Kria KV260 (11.43 nJ/check TI INA260 measured_j), Phase-7 9-target Liquid Silicon (80-step SkyWater 130nm GDSII wafer photomask 4.95 MB / 260×260 µm / 100 MHz 9-corner PVT / 226.75 pJ/vec OpenSTA est_j / DRC = 0 / LVS = 0; dual 0-DSP Artix-7 177.71 MHz & iCE40 133.51 MHz bitstreams; exhaustive 2^32 Bitwuzla+Z3 SMT sign-off at 5.582 J Jetson Thor TI INA238 measured_j; Future-Present Titans 2.76× faster / 2.62× lower measured_j spec-decode), and Horizon H64 (@ 5eda7bf) 41-PD seL4 HIL.',
-    bridgeTitle: 'Drop-In Standards Bridge: Stop at Rungs 1–3 (95% of Workloads); Lower Rung 4 via MLIR/CIRCT & FormJEPA Schedules',
+      'Measures the physical floor across AMD Kria KV260 (11.43 nJ/check TI INA260 measured_j), Phases 1–9 Liquid Silicon (@ db58d86: 80-step SkyWater 130nm GDSII wafer photomask + Phase-9 46,918-MOSFET post-layout OpenRCX SPEF ngspice 47 KLU sign-off bit-exact to Rust BLAKE3 498eb273… at 43 pJ/vec; 5 silicon vendors; dual 0-DSP Artix-7 & iCE40 bitstreams; exhaustive 2^32 Bitwuzla+Z3 SMT at 5.582 J Thor TI INA238 measured_j; 20 Lean / 6 Kani proofs), and Horizon H65 (@ db58d86) 43-PD seL4 HIL + ISO/TS 15066 & EU 2023/1230 actuator gates.',
+    bridgeTitle: 'Drop-In Standards Bridge: Stop at Rungs 1–3 (95% of Workloads); Lower Rung 4 via MLIR/CIRCT, ucb-fabric R1–R5 & ISO/TS 15066',
     bridgeBody:
-      'Do not synthesize FPGA gates for everyday software! Stop at Rungs 1–3: Rung 1 Exact/Nameless Hash Lookup (~0.3–1.8 µJ), Rung 2 Synthesized Rust/Wasm Skill Routines + Priority-9 FormJEPA L1-fused fabric schedules (12.226 J Thor TI INA238 measured_j, 5.83× faster / 5.71× lower measured_j vs. LLM mutex-queue, 0 false admissions), and Rung 3 compact 0.5B–2B packed-integer local models—capturing 16.7×–29.9× Zipf(0.85) energy cuts on commodity CPUs. For the <5% ultra-low-latency hardware edge, kits/standards-bridge/ (@ d036b64) lowers through LLVM MLIR + CIRCT (hw + comb dialects → IEEE 1364 Verilog) with 0/64 (2^6) LUT6 and 0/1,024 (2^10) composed-cone mismatches verified under iverilog 13.0 (vvp) RTL simulation plus an Alive2-style mutation witness.',
+      'Do not synthesize FPGA gates for everyday software! Stop at Rungs 1–3: Rung 1 Exact/Nameless Hash Lookup (~9.17 nJ/act Thor INA3221 measured_j admitted inside R1 1 kHz WCET loops while refusing stochastic proposer jitter), Rung 2 Synthesized Rust/Wasm Skill Routines + Priority-9 FormJEPA & ucb-fabric R1–R5 schedules across 22 heterogeneous fabrics (12.226 J Thor TI INA238 measured_j, 5.83× faster / 5.71× lower measured_j vs. LLM mutex-queue, 0 false admissions), and Rung 3 compact 0.5B–2B packed-integer local models. For the <5% ultra-low-latency hardware/robotics edge (ISO/TS 15066 force/pressure envelopes), kits/standards-bridge/ (@ d036b64) lowers through LLVM MLIR + CIRCT (hw + comb dialects → IEEE 1364 Verilog) with 0/64 (2^6) LUT6 and 0/1,024 (2^10) composed-cone mismatches verified under iverilog 13.0.',
     kitSlug: 'kits/standards-bridge/',
     links: [
       { label: 'Compiled Agency 4-Stage Cascade →', href: '/living/compiled-agency/' },
-      { label: 'Phase-7 Liquid Silicon (SkyWater 130nm GDSII) →', href: '/liquid-silicon/' },
+      { label: 'Phases 1–9 Liquid Silicon (46,918-MOSFET SPICE) →', href: '/liquid-silicon/' },
       { label: 'Lab #18 FormJEPA Fabric Schedule →', href: '/tutorials/?lab=lab-18-formjepa-fabric-schedule' },
       { label: 'Downward LUT6 & Horizon Math →', href: '/papers/lut-adapt/' },
     ],
@@ -83,17 +84,17 @@ const LAYERS = [
     name: 'Wire Protocols & Energy Telemetry',
     critique:
       'Why introduce custom binary WAI1 envelopes or BSL-1.1 storage dependencies when production fleets already standardize on Apache-2.0 OpenTelemetry, FlatBuffers / Cap’n Proto, and IETF COSE cryptographic receipts?',
-    cleanRoomTitle: 'Clean-Room Lab (34-Workload Wire Benchmark, JouleDB v0.35.0 & Scholar Commons v84)',
+    cleanRoomTitle: 'Clean-Room Lab (34-Workload Wire Benchmark, Vest Non-Malleability, JouleDB v0.36.0 & Scholar v86)',
     cleanRoomBody:
-      'Quantifies why reparsing and retokenizing verbose UTF-8 JSON/Markdown transcripts across agent hops burns order-of-magnitude excess CPU/memory energy compared with zero-copy typed binary frames (/papers/ai-reads-human/), backed by JouleDB v0.35.0 (27-format CAS, 1.82s TPC-H SF=10, 112 MCP tools) and Scholar Commons v84 (69-tool MCP, 13 v0.58.0 SDKs, https://scholar.askdavidc.ai/hourglass).',
-    bridgeTitle: 'Drop-In Standards Bridge: Apache-2.0 OpenTelemetry Joule Conventions + IETF COSE_Sign1 + cleanroom/spec v1',
+      'Quantifies why reparsing and retokenizing verbose UTF-8 JSON/Markdown transcripts across agent hops burns order-of-magnitude excess CPU/memory energy compared with zero-copy typed binary frames (/papers/ai-reads-human/) and non-malleable Vest bijective wire combinators (4/4 adversarial mutations blocked in ucb-cospan), backed by JouleDB v0.36.0 (27-format CAS, 1.52s TPC-H SF=10, 116 MCP tools) and Scholar Commons v86 (68 full / 8 core MCP tools, v0.60.0 SDKs, https://scholar.askdavidc.ai/hourglass).',
+    bridgeTitle: 'Drop-In Standards Bridge: OTel Joule Conventions + IETF COSE_Sign1 + Vest + JouleContract v0.8.0 + AP2 SD-JWT & x402 v2',
     bridgeBody:
-      'Zero custom parser lock-in and 100% Apache-2.0 licensing. Benchmarked across 10,000 Ed25519 + BLAKE3 receipts (0 mismatches) in kits/standards-bridge/ (@ d036b64, BLAKE3: 6ee27b1d…) and 400/400 cleanroom/spec v1 canonical float vectors in UCB v1.0.0 (@ ca77ed8): IETF RFC 9052 COSE_Sign1 encodes in 144.7 B (-61.1% vs 371.6 B JSON, 86.2 µs roundtrip) and zero-copy FlatBuffers in 161.0 B (< 1.0 µs [0.65 µs] unsigned read / 83.1 µs signed) alongside clean-room WAI1 (128.0 B, 76.8 µs), while the OpenTelemetry OTLP/JSON v1 exporter blocks 3/3 cross-class energy sum violations (OrthogonalityViolationError).',
+      'Zero custom parser lock-in and 100% Apache-2.0 licensing. Benchmarked across 10,000 Ed25519 + BLAKE3 receipts (0 mismatches) in kits/standards-bridge/ (@ d036b64, BLAKE3: 6ee27b1d…), 400/400 cleanroom/spec v1 canonical float vectors, and UCB v1.2.0 (@ 478b769) ucb-cospan: IETF RFC 9052 COSE_Sign1 encodes in 144.7 B (-61.1% vs 371.6 B JSON, 86.2 µs roundtrip), zero-copy FlatBuffers in 161.0 B (0.65 µs unsigned read) alongside Vest bijective frames and WAIOS-SLS extents, JouleContract v0.8.0 demotes 22 non-measured state labels (blocking intra-batch netting), AP2 SD-JWT + HTTP x402 v2 payment mandates verify at link time, and the OpenTelemetry OTLP/JSON v1 exporter blocks 3/3 cross-class energy sum violations (OrthogonalityViolationError).',
     kitSlug: 'kits/standards-bridge/',
     links: [
       { label: '34-Workload Wire Benchmark →', href: '/papers/ai-reads-human/' },
-      { label: 'Scholar v84 Hourglass (69 MCP) & JouleDB v0.35.0 (112 MCP) ↗', href: 'https://scholar.askdavidc.ai/hourglass' },
-      { label: 'Run All 18 Apache-2.0 Kits →', href: '/replication/' },
+      { label: 'Scholar v86 (68/8 MCP) & JouleDB v0.36.0 (116 MCP) ↗', href: 'https://scholar.askdavidc.ai/hourglass' },
+      { label: 'Run All 22 Apache-2.0 Kits →', href: '/replication/' },
     ],
   },
 ];
@@ -182,16 +183,16 @@ const ld = {
           </span>
         </div>
         <div class="flex flex-wrap items-center gap-3 font-mono text-xs">
-          <a href="/tutorials/?lab=lab-18-formjepa-fabric-schedule" class="text-brand-amber no-underline hover:underline font-semibold">
-            🎓 Launch Labs #14–#18 (18 Guided Labs) →
+          <a href="/tutorials/?lab=lab-20-ucb-cospan-fabric-mdl" class="text-brand-amber no-underline hover:underline font-semibold">
+            🎓 Launch Labs #14–#20 (20 Guided Labs) →
           </a>
           <span class="text-brand-gray">·</span>
           <a href="/replication/" class="text-brand-cyan no-underline hover:underline">
-            Verify All 18 Kits →
+            Verify All 22 Kits →
           </a>
           <span class="text-brand-gray">·</span>
           <a href="https://scholar.askdavidc.ai/hourglass" target="_blank" rel="noopener noreferrer" class="text-emerald-300 no-underline hover:underline font-semibold">
-            Scholar v84 Hourglass ↗
+            Scholar v86 Hourglass ↗
           </a>
         </div>
       </div>
@@ -230,15 +231,15 @@ const ld = {
 
       <div class="mt-4 p-4 rounded-xl border border-brand-cyan/35 bg-brand-dark/70">
         <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
-          <span class="font-mono text-xs font-bold text-brand-amber">Kits #11–#18 · UCB v1.0.0 (@ ca77ed8), Phase-7 SkyWater 130nm GDSII, Horizon H64 (@ 5eda7bf), JouleDB v0.35.0 &amp; Scholar v84</span>
+          <span class="font-mono text-xs font-bold text-brand-amber">Kits #11–#20 · UCB v1.2.0 (@ 478b769), Phases 1–9 46,918-MOSFET SPICE &amp; Horizon H65 (@ db58d86), JouleDB v0.36.0 &amp; Scholar v86</span>
           <a href="/data/" class="font-mono text-[10.5px] text-brand-cyan no-underline hover:underline">Inspect Receipts on /data/ →</a>
         </div>
         <ul class="m-0 pl-4 space-y-1.5 font-body text-xs sm:text-[13px] text-brand-light leading-relaxed list-disc">
           <li>
-            <strong class="text-brand-white">UCB v1.0.0 (<code class="text-brand-cyan">ucb-hourglass</code>) &amp; Priority-9 FormJEPA Schedule:</strong> closes all <code class="text-emerald-300">4</code> Cleanroom <code class="text-brand-cyan">GAP</code> classes (<code class="text-brand-cyan">EXTRACT, GPUREAL, FFI, PARTITION</code>), adds the <strong class="text-emerald-300">5th native <code class="text-brand-cyan">WebGPU WGSL</code> compute target</strong> (<code class="text-emerald-300">80/80</code> vectors + <code class="text-brand-cyan">W-GRP-1..3</code>), seals <code class="text-emerald-300">400/400 cleanroom/spec v1</code> parity, and verifies <a href="/data/formjepa_fabric_schedule_thor_ina238.json" class="text-brand-cyan hover:underline">FormJEPA L1-fused fabric schedules</a> (<code class="text-emerald-300">0</code> false admissions, <strong class="text-emerald-300">12.226 J Thor TI INA238 <code class="text-brand-cyan">measured_j</code></strong> = <code class="text-brand-amber">5.83&times; faster / 5.71&times; lower measured_j</code> vs. LLM mutex-queue).
+            <strong class="text-brand-white">UCB v1.2.0 (<code class="text-brand-cyan">17</code> Crates, <code class="text-brand-cyan">286</code> Grammars), Cospan/WIT/Vest, Sub-16ms LSP &amp; FormJEPA:</strong> <code class="text-brand-cyan">ucb-cospan</code> verifies <code class="text-brand-cyan">WIT</code> linear handles, <code class="text-brand-cyan">Vest</code> non-malleable wire codecs, <code class="text-brand-cyan">JouleContract v0.8.0</code> (<code class="text-emerald-300">22</code> demoted states), <code class="text-brand-cyan">AP2 SD-JWT</code> + <code class="text-brand-cyan">x402 v2</code>, and <code class="text-brand-cyan">ISO/TS 15066</code> envelopes (<a href="/data/cospan-v1-1-benchmarks.json" class="text-brand-cyan hover:underline">/data/cospan-v1-1-benchmarks.json</a>); <code class="text-brand-cyan">Lean 4.36.0 + Kani</code> prove <code class="text-emerald-300">N = 64</code> global MDL optimality (<code class="text-emerald-300">17,920</code> bits, <a href="/data/basis-optimality.lean" class="text-brand-cyan hover:underline">/data/basis-optimality.lean</a>); <code class="text-brand-cyan">ucb-fabric R1–R5</code> gates <code class="text-brand-cyan">22</code> fabrics + <code class="text-emerald-300">&lt;16 ms</code> edit-time <code class="text-brand-cyan">LSP</code> + <code class="text-emerald-300">9.17 nJ/act</code> <code class="text-brand-cyan">G0</code> inside <code class="text-brand-cyan">1 kHz</code> WCET loops; Lux checks <code class="text-brand-cyan">A2UI 1.0</code> in <code class="text-emerald-300">~309 &micro;s/screen</code>; and Priority-9 <a href="/data/formjepa_fabric_schedule_thor_ina238.json" class="text-brand-cyan hover:underline">FormJEPA L1-fused schedules</a> reach <strong class="text-emerald-300">12.226 J Thor TI INA238 <code class="text-brand-cyan">measured_j</code></strong> (<code class="text-brand-amber">5.83&times; faster / 5.71&times; lower measured_j</code> vs. LLM mutex-queue).
           </li>
           <li>
-            <strong class="text-brand-white">Phase-7 Liquid Silicon, Horizon H64 &amp; Commons Spine:</strong> 80-step <code class="text-brand-cyan">SkyWater 130nm GDSII</code> wafer photomask (<code class="text-brand-cyan">4.95 MB</code>, <code class="text-brand-cyan">260&times;260 &micro;m</code>, <code class="text-emerald-300">100 MHz</code> 9-corner PVT, <code class="text-brand-amber">226.75 pJ/vec est_j</code>, <code class="text-emerald-300">DRC/LVS = 0</code>), dual <code class="text-brand-cyan">0</code>-DSP FPGAs (<code class="text-brand-cyan">Artix-7 177.71 MHz</code> &amp; <code class="text-brand-cyan">iCE40 133.51 MHz</code>), exhaustive <code class="text-brand-cyan">2^32</code> <code class="text-brand-cyan">Bitwuzla+Z3</code> SMT (<code class="text-emerald-300">5.582 J Thor TI INA238 measured_j</code>), <code class="text-emerald-300">Horizon H64 41-PD seL4</code> (<code class="text-brand-cyan">3.75 MiB</code>, <code class="text-emerald-300">720/720</code> cold-reboot rounds, <code class="text-emerald-300">0 ns DWMAC4 PPS0</code>, <code class="text-emerald-300">155 + 6</code> Lean <code class="text-brand-cyan">4.36.0</code> theorems), <code class="text-brand-cyan">JouleDB v0.35.0</code> (<code class="text-brand-cyan">27</code>-format CAS, <code class="text-emerald-300">1.82s</code> TPC-H <code class="text-brand-cyan">SF=10</code>, <code class="text-brand-cyan">112</code> MCP tools), <a href="https://scholar.askdavidc.ai/hourglass" target="_blank" rel="noopener noreferrer" class="text-brand-cyan hover:underline">Scholar Commons v84</a> (<code class="text-brand-cyan">69</code>-tool MCP, <code class="text-brand-cyan">13 v0.58.0</code> SDKs), <code class="text-emerald-300">18</code> Guided Labs, <code class="text-brand-amber">25</code> Radio broadcasts, and <code class="text-brand-cyan">65</code> Chronicle entries.
+            <strong class="text-brand-white">Phases 1–9 Liquid Silicon, Horizon H65, WAIOS-SLS &amp; Commons Spine:</strong> <code class="text-emerald-300">46,918</code>-MOSFET post-layout <code class="text-brand-cyan">SkyWater 130nm GDSII + OpenRCX SPEF ngspice 47</code> sign-off (<a href="/data/liquid_post_layout_gdsii_spef_spice.json" class="text-brand-cyan hover:underline">/data/liquid_post_layout_gdsii_spef_spice.json</a>: bit-exact <code class="text-emerald-300">498eb273…</code>, <code class="text-brand-amber">43 pJ/vec</code>, <code class="text-emerald-300">5</code> silicon vendors, <code class="text-emerald-300">20</code> Lean / <code class="text-emerald-300">6</code> Kani proofs), <code class="text-brand-cyan">WAIOS-SLS</code> (<code class="text-emerald-300">2.92 ns</code> zero-copy bind + cross-ISA mesh), <code class="text-emerald-300">Horizon H65 43-PD seL4</code> (<code class="text-brand-cyan">3</code>-graph <code class="text-brand-cyan">DMA-BUF QnnMem</code>, <code class="text-brand-cyan">Alif E7 10</code>-stage Vela + <code class="text-brand-cyan">DWMAC4</code> TSN, <code class="text-emerald-300">Slot Q</code>, <code class="text-emerald-300">189</code> <code class="text-brand-cyan">WaiosProofs</code>), <code class="text-brand-cyan">JouleDB v0.36.0</code> (<code class="text-brand-cyan">27</code>-format CAS, <code class="text-emerald-300">1.52s</code> TPC-H <code class="text-brand-cyan">SF=10</code>, <code class="text-brand-cyan">116</code> MCP tools), <a href="https://scholar.askdavidc.ai/hourglass" target="_blank" rel="noopener noreferrer" class="text-brand-cyan hover:underline">Scholar Commons v86</a> (<code class="text-brand-cyan">68</code> full / <code class="text-brand-cyan">8</code> core MCP tools, <code class="text-brand-cyan">v0.60.0</code> SDKs), <code class="text-emerald-300">19</code> Guided Labs, <code class="text-emerald-300">20</code> Kits (incl. <code class="text-brand-cyan">Kit #19 @ fab4cf5</code> Proposition E4), and <code class="text-brand-amber">26</code> Radio broadcasts.
           </li>
         </ul>
       </div>
@@ -255,7 +256,7 @@ const ld = {
             Explore 12,117-Language Constellation →
           </a>
           <a href="/replication/" class="min-h-[38px] inline-flex items-center px-3 py-1.5 rounded-full border border-emerald-400/35 bg-emerald-500/10 text-emerald-300 no-underline hover:bg-emerald-500/20 transition-colors">
-            18 Standalone Apache-2.0 Kits →
+            20 Standalone Apache-2.0 Kits →
           </a>
         </div>
       </div>
@@ -266,7 +267,7 @@ const ld = {
           💡 Everyday Analogy — Circuit Breakers &amp; Electric Meters Don&rsquo;t Require a New Wall Plug
         </div>
         <p class="font-body text-sm md:text-base text-brand-light leading-[1.8] m-0">
-          You don&rsquo;t need to build your own power grid or invent a new three-prong plug shape just to put a <strong class="text-brand-white">circuit breaker</strong> and an <strong class="text-brand-white">electric meter</strong> on your house. OpenIE&rsquo;s clean-room core isolates the physics inside a tiny ~5,000-line reference lab so every theorem and joule reading can be audited without hidden compiler noise—while our <code class="text-brand-cyan">Apache-2.0</code> <strong class="text-brand-amber">Standards Bridge</strong> snaps straight onto <code class="text-brand-cyan">Rust</code>, <code class="text-brand-cyan">Lean 4</code> / <code class="text-brand-cyan">Verus</code>, <code class="text-brand-cyan">WebAssembly</code> / <code class="text-brand-cyan">Wasmtime</code>, <code class="text-brand-cyan">WebGPU WGSL</code>, <code class="text-brand-cyan">MLIR</code> / <code class="text-brand-cyan">CIRCT</code>, <code class="text-brand-cyan">IETF COSE</code> / <code class="text-brand-cyan">FlatBuffers</code>, and <code class="text-brand-cyan">OpenTelemetry</code> today.
+          You don&rsquo;t need to build your own power grid or invent a new three-prong plug shape just to put a <strong class="text-brand-white">circuit breaker</strong> and an <strong class="text-brand-white">electric meter</strong> on your house. OpenIE&rsquo;s clean-room core isolates the physics inside a tiny ~5,000-line reference lab so every theorem and joule reading can be audited without hidden compiler noise—while our <code class="text-brand-cyan">Apache-2.0</code> <strong class="text-brand-amber">Standards Bridge</strong> snaps straight onto <code class="text-brand-cyan">Rust</code>, <code class="text-brand-cyan">Lean 4</code> / <code class="text-brand-cyan">Verus</code>, <code class="text-brand-cyan">WebAssembly</code> / <code class="text-brand-cyan">Wasmtime</code> / <code class="text-brand-cyan">WIT</code>, <code class="text-brand-cyan">Vest</code>, <code class="text-brand-cyan">WebGPU WGSL</code>, <code class="text-brand-cyan">MLIR</code> / <code class="text-brand-cyan">CIRCT</code>, <code class="text-brand-cyan">A2UI 1.0</code>, <code class="text-brand-cyan">AP2 SD-JWT</code> / <code class="text-brand-cyan">x402 v2</code>, <code class="text-brand-cyan">JouleContract v0.8.0</code>, <code class="text-brand-cyan">IETF COSE</code> / <code class="text-brand-cyan">FlatBuffers</code>, and <code class="text-brand-cyan">OpenTelemetry</code> today.
         </p>
       </div>
 
@@ -277,7 +278,7 @@ const ld = {
             01 · Setup
           </div>
           <p class="font-body text-sm text-brand-slate leading-[1.8] m-0">
-            Modern engineering teams already run mature sandboxes (<code class="text-brand-cyan">Wasmtime</code>), verified contracts (<code class="text-brand-cyan">Verus</code>, <code class="text-brand-cyan">Lean 4</code>), compiler IRs (<code class="text-brand-cyan">MLIR</code>), and telemetry (<code class="text-brand-cyan">OpenTelemetry</code>)—and <a href="/constellation/" class="text-brand-cyan hover:underline">/constellation/</a> + <a href="/papers/universal-coding-basis/" class="text-brand-cyan hover:underline">UCB v1.0.0</a> show how <strong class="text-brand-white">270 benchmarked tree-sitter grammars</strong> across <strong class="text-brand-white">12,117 languages</strong> already map onto the same <strong class="text-brand-white">131 universal constructs &amp; 64 basis atoms</strong>.
+            Modern engineering teams already run mature sandboxes (<code class="text-brand-cyan">Wasmtime + WIT</code>), verified contracts (<code class="text-brand-cyan">Verus</code>, <code class="text-brand-cyan">Lean 4</code>), compiler IRs (<code class="text-brand-cyan">MLIR</code>), and telemetry (<code class="text-brand-cyan">OpenTelemetry</code>)—and <a href="/constellation/" class="text-brand-cyan hover:underline">/constellation/</a> + <a href="/papers/universal-coding-basis/" class="text-brand-cyan hover:underline">UCB v1.2.0</a> show how <strong class="text-brand-white">286 Tree-sitter grammars</strong> across <strong class="text-brand-white">12,117 languages</strong> already map onto the same <strong class="text-brand-white">64 irreducible basis atoms</strong> (<code class="text-brand-cyan">17,920</code>-bit MDL optimum).
           </p>
         </div>
 
@@ -632,31 +633,31 @@ const ld = {
     <!-- Bottom Navigation Strip -->
     <div class="mt-12 flex flex-wrap gap-3">
       <a href="/replication/" class="inline-flex items-center font-mono text-xs text-brand-dark bg-brand-amber font-bold px-4 py-2.5 rounded-md no-underline hover:bg-brand-gold transition-colors">
-        Run All 18 Apache-2.0 Replication Kits →
+        Run All 22 Apache-2.0 Replication Kits →
       </a>
       <a href="/liquid-silicon/" class="inline-flex items-center font-mono text-xs text-brand-cyan border border-brand-cyan/45 px-4 py-2.5 rounded-md no-underline hover:bg-brand-cyan/10 transition-colors">
-        Phase-7 Liquid Silicon (SkyWater 130nm GDSII) →
+        Phases 1–9 Liquid Silicon (46,918-MOSFET SPICE) →
       </a>
       <a href="/hardware-constellation/#sel4-hil" class="inline-flex items-center font-mono text-xs text-emerald-300 border border-emerald-400/45 px-4 py-2.5 rounded-md no-underline hover:bg-emerald-500/10 transition-colors">
-        Horizon H64 41-PD seL4 HIL &amp; 11-ISA Constellation →
+        Horizon H65 43-PD seL4 HIL &amp; 11-ISA Constellation →
       </a>
       <a href="/automation-pipelines/" class="inline-flex items-center font-mono text-xs text-brand-amber border border-brand-amber/45 px-4 py-2.5 rounded-md no-underline hover:bg-brand-amber/10 transition-colors">
         Automation Pipelines Bridge →
       </a>
-      <a href="/tutorials/?lab=lab-18-formjepa-fabric-schedule" class="inline-flex items-center font-mono text-xs text-emerald-300 border border-emerald-400/45 px-4 py-2.5 rounded-md no-underline hover:bg-emerald-500/10 transition-colors">
-        🎓 Explore All 18 Guided Labs (Lab #18 FormJEPA) →
+      <a href="/tutorials/?lab=lab-20-ucb-cospan-fabric-mdl" class="inline-flex items-center font-mono text-xs text-emerald-300 border border-emerald-400/45 px-4 py-2.5 rounded-md no-underline hover:bg-emerald-500/10 transition-colors">
+        🎓 Explore All 20 Guided Labs (Lab #19 UCB v1.2.0) →
       </a>
       <a href="https://scholar.askdavidc.ai/hourglass" target="_blank" rel="noopener noreferrer" class="inline-flex items-center font-mono text-xs text-brand-cyan border border-brand-cyan/45 px-4 py-2.5 rounded-md no-underline hover:bg-brand-cyan/10 transition-colors">
-        Scholar v84 Hourglass &amp; JouleDB v0.35.0 ↗
+        Scholar v86 Hourglass (68/8 MCP) &amp; JouleDB v0.36.0 (116 MCP) ↗
       </a>
       <a href="/radio/" class="inline-flex items-center font-mono text-xs text-brand-amber border border-brand-amber/45 px-4 py-2.5 rounded-md no-underline hover:bg-brand-amber/10 transition-colors">
-        25 Research Radio Broadcasts →
+        26 Research Radio Broadcasts →
       </a>
       <a href="https://blog.openie.dev" target="_blank" rel="noopener noreferrer" class="inline-flex items-center font-mono text-xs text-brand-slate border border-brand-border px-4 py-2.5 rounded-md no-underline hover:text-brand-white transition-colors">
         65 OpenIE Chronicle Entries ↗
       </a>
       <a href="/constellation/" class="inline-flex items-center font-mono text-xs text-brand-cyan border border-brand-cyan/45 px-4 py-2.5 rounded-md no-underline hover:bg-brand-cyan/10 transition-colors">
-        Explore /constellation/ (12,117 Languages &amp; UCB v1.0.0) →
+        Explore /constellation/ (286 Grammars · UCB v1.2.0) →
       </a>
       <a href="/faq/" class="inline-flex items-center font-mono text-xs text-brand-slate border border-brand-border px-4 py-2.5 rounded-md no-underline hover:text-brand-white transition-colors">
         Read 10 Hard Questions in RCE FAQ →

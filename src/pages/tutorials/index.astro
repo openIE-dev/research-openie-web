@@ -104,28 +104,79 @@ const LAB_19 = {
   }
 };
 
+const LAB_20 = {
+  id: 'lab-20-ucb-cospan-fabric-mdl',
+  number: 20,
+  track: 'core',
+  track_label: 'Track B · Core OpenIE, Silicon & Basis Stack',
+  title: 'UCB v1.2.0: Cospan Unit Linker, N=64 MDL Proof & Sub-16ms Edit-Time LSP',
+  subtitle: 'Catch Mars Orbiter lbf·s/N·s, Ariane 5 i16 overflow, WIT linear-handle & Vest wire bugs at link time; scrub the Lean 4.36.0 N=64 MDL optimum (17,920 bits across 286 grammars); and enforce <16 ms LSP + 1 kHz R1 WCET (9.17 nJ/act G0).',
+  study_id: 'universal-coding-basis',
+  paper_url: '/papers/universal-coding-basis/',
+  tv_url: '/constellation/',
+  figures_url: '/data/fabric-v1-2-benchmarks.json',
+  estimated_minutes: 8,
+  key_concept: 'UCB v1.2.0 (@ 478b769, 17 crates, 286 Tree-sitter grammars) pairs ucb-cospan link-time pushout verification across 7-base SI dimensions, rational scales, range envelopes, WIT linear handles, and Vest non-malleable wire codecs with the Lean 4.36.0 + Kani 0.68.0 N=64 Minimum Description Length (MDL) global optimum (17,920 bits, zero leave-one-out residual across 286 grammars) and ucb-fabric R1–R5 (<16 ms incremental edit-time LSP + 1 kHz WCET physical-AI gate admitting 9.17 nJ/act Jetson Thor INA3221 measured_j G0 lookups while refusing unbounded proposer jitter).',
+  predict: {
+    question: 'When scrubbing basis cardinality N ∈ {48..72} across 286 Tree-sitter grammars while linking cross-module interfaces and a 1 kHz physical-AI control loop in UCB v1.2.0 (@ 478b769), why does N = 64 achieve the unique Lean 4.36.0-proved MDL minimum (17,920 bits) alongside 0 escaped link/edit errors?',
+    choices: [
+      {
+        label: 'Dropping to N = 56 or N = 63 lowers MDL bits below 17,920 with zero grammar residual because concurrency and capability atoms can be emulated as untyped macros',
+        ok: false,
+        why: 'Lean 4.36.0 theorem leave_one_out_64_all_nonzero_residual proves by kernel rfl that dropping ANY single atom from N = 64 leaves unspanned generators across the 24 canonical molecules and 286 Tree-sitter grammars, forcing inline AST escape overhead.'
+      },
+      {
+        label: 'Expanding to N = 65..68 lowers MDL bits monotonically, and stochastic LLM proposers can safely run inside the 1 kHz actuator loop if average latency stays low',
+        ok: false,
+        why: 'Adding a 65th atom spills the single 64-bit u64 footprint word into 128 bits (+5,800-bit jump from 17,920 to 23,720 bits; theorem mdl_n64_strictly_beats_65_to_68), and ucb-fabric R1 refuses unbounded proposer jitter inside 1 kHz (1.0 ms WCET) loops.'
+      },
+      {
+        label: 'N = 64 is the unique Lean 4.36.0 + Kani global MDL minimum (17,920 bits in one u64 mask, 0 residual across 286 grammars), ucb-cospan blocks SI/envelope/WIT/Vest mismatches at link time, and R1 admits G0 (9.17 nJ/act) under <16 ms edit-time LSP!',
+        ok: true,
+        why: 'Exact match (/data/basis-optimality.lean, /data/cospan-v1-1-benchmarks.json, /data/fabric-v1-2-benchmarks.json): N = 64 hits 17,920 bits (beating N < 64 nonzero residual and N ≥ 65 u128 spill), ucb-cospan catches all 5 interface fault classes at link time, and R1 locks 9.17 nJ/act G0 inside 1 kHz WCET.'
+      }
+    ]
+  },
+  steps: [
+    { step: 1, kind: 'predict', title: 'Predict Cospan, N=64 MDL & 1 kHz Gate', prompt: 'Predict how ucb-cospan link-time pushouts, the Lean 4.36.0 N=64 MDL curve across 286 grammars, and R1 1 kHz WCET gating interact.' },
+    { step: 2, kind: 'break', title: 'Trigger Mars Scale Drift, N=63 Residual & 1 kHz Overrun', prompt: "Select 'Mars Climate Orbiter: lbf·s → N·s', set Basis Cardinality to 'N = 63 (Leave-1-Out)', choose 'LLM Proposer in 1 kHz Loop (38.4 ms >> 1.0 ms WCET)', and toggle OFF 'ucb-cospan + R1 Gate' to observe silent 4.45× impulse drift, nonzero grammar residual, and 1 kHz deadline overrun.", goal: 'Observe unguarded interface mismatch, N ≠ 64 residual, or 1 kHz WCET overrun' },
+    { step: 3, kind: 'repair', title: 'Seal ucb-cospan + N=64 (17,920 b) + Sub-16ms LSP / G0', prompt: "Scrub Basis Cardinality to 'N = 64 (17,920 Bits · Lean 4.36.0 Global Optimum ★)', select '2.4 ms Edit-Time LSP + G0 9.17 nJ/act in 1 kHz Loop ★', and toggle ON 'ucb-cospan + R1 Gate' (with Clean Cospan admitted or any mismatch blocked at link time)!", goal: 'Lock N = 64 (17,920 bits, 286/286 grammars) + Sub-16ms LSP / 1 kHz G0 + ucb-cospan Gate ON' },
+    { step: 4, kind: 'verify', title: 'Verify UCB v1.2.0, Lean 4.36 & Thor INA3221 Receipts', prompt: 'Compare your live telemetry against /data/cospan-v1-1-benchmarks.json, /data/fabric-v1-2-benchmarks.json, and /data/basis-optimality.lean.' }
+  ],
+  verified_receipt: {
+    suite: 'UCB v1.2.0 @ 478b769 · Lean 4.36.0 + Kani 0.68.0 + Thor INA3221 measured_j',
+    headline: 'N=64 MDL = 17,920 bits (286/286 grammars) · 5/5 Cospan Pillars · <16ms LSP · 9.17 nJ/act G0',
+    metrics: [
+      ['ucb-cospan Link Verifier', 'Mars lbf·s/N·s, Ariane 5 i16, 4 WIT handle & 4 Vest wire bugs caught'],
+      ['Lean 4.36.0 + Kani N=64 MDL', '17,920 bits global optimum (< 23,720..24,896 for N=65..72 · 0 sorry)'],
+      ['Tree-sitter Grammar Closure', '286 / 286 grammars projected (0 semantic generator residuals)'],
+      ['Edit-Time LSP & R1 1 kHz Gate', '<16 ms incremental LSP (0 escaped) · G0 9.17 nJ/act Thor INA3221']
+    ]
+  }
+};
+
 const enrichedLabs = rawCatalog.labs.map((lab) => {
   if (lab.id === 'lab-15-liquid-silicon-rtl-kv') {
     return {
       ...lab,
-      subtitle: 'Compile quantized Form extents into Phase-7 SkyWater 130nm GDSII (DRC=0/LVS=0) + Titans 100%-accept speculative collapse, heal 512/512 cosmic-ray flips, and cut Qwen3-8B Decode energy 31.74×.',
-      key_concept: 'Phase-7 Liquid Silicon lowers solidified WAIOS-SLS-ZC1 extents into 81,431-cell Verilog-2005 & SkyWater 130nm GDSII (DRC=0/LVS=0, II=1, 0 DSP48) with Titans 100%-accept speculative collapse, heals 512/512 SRAM bit-flips via 6-moduli RRNS, and cuts disaggregated Qwen3-8B Decode joules 31.74× on Qualcomm QCM6490.'
+      subtitle: 'Compile quantized Form extents into Phases 1–9 SkyWater 130nm GDSII + 46,918-MOSFET post-layout ngspice 47 sign-off, Titans 100%-accept collapse, and 31.74× lower Qwen3-8B Decode joules.',
+      key_concept: 'Phases 1–9 Liquid Silicon (@ db58d86) lowers solidified WAIOS-SLS-ZC1 extents into 81,431-cell Verilog-2005 & SkyWater 130nm GDSII (DRC=0/LVS=0, 46,918 BSIM4 MOSFETs + OpenRCX SPEF post-layout ngspice 47 KLU bit-exact to Rust BLAKE3 498eb273…, 43 pJ/vec, 5 silicon vendors, 20 Lean / 6 Kani proofs) and cuts disaggregated Qwen3-8B Decode joules 31.74× on Qualcomm QCM6490.'
     };
   }
   if (lab.id === 'lab-16-post-posix-kulisch-sel4') {
     return {
       ...lab,
-      title: 'Post-POSIX Single-Level Store, 4,352-Bit Kulisch Superaccumulator & 41-PD seL4 Horizon H64 Quorum',
-      subtitle: 'Eliminate 91.98 µs POSIX deserialization in 2.92 ns, rescue [1e16, 1.0, -1e16] via [u64; 68], and lock 41-PD Horizon H64 with 0 ns PPS0 trigger + 40 ns bidirectional PTP.',
-      key_concept: 'WAIOS-SLS-ZC1 binds verified extents in 2.92 ns (31,532× vs POSIX); Ring R8 4,352-bit Kulisch ([u64; 68]) recovers exact 1.0 across all permutations; and Horizon H64 expands deterministic Microkit isolation to 41 PDs with a 0 ns PPS0 hardware trigger and 40 ns bidirectional IEEE 1588-2008 PTP servoing.'
+      title: 'Post-POSIX Single-Level Store, 4,352-Bit Kulisch Superaccumulator & 43-PD seL4 Horizon H65 Quorum',
+      subtitle: 'Eliminate 91.98 µs POSIX deserialization in 2.92 ns, rescue [1e16, 1.0, -1e16] via [u64; 68], and lock 43-PD Horizon H65 (@ db58d86) with 0 ns PPS0 trigger + 40 ns bidirectional PTP.',
+      key_concept: 'WAIOS-SLS-ZC1 binds verified extents in 2.92 ns (31,532× vs POSIX); Ring R8 4,352-bit Kulisch ([u64; 68]) recovers exact 1.0 across all permutations; and Horizon H65 (@ db58d86) expands deterministic Microkit isolation to 43 PDs (Slot Q, 3-graph DMA-BUF QnnMem, Alif E7 10-stage Vela + 0 ns DWMAC4 PPS0 trigger, 189 WaiosProofs theorems).'
     };
   }
   if (lab.id === 'lab-17-n64-basis-lux-gate') {
     return {
       ...lab,
-      title: 'N64 Minimum Basis Nucleus (UCB v1.0.0 · 8×8 u64), ucb-hourglass & Lux ~309 µs Design Gate',
-      subtitle: 'Explore the 64-element orthogonal CS basis (UCB v1.0.0 @ ca77ed8), close 4/4 lower-waist GAPs via ucb-hourglass + WebGPU WGSL 5th target, kill 512/512 mutants, and auto-fix 94.3% of UI drift in ~309 µs.',
-      key_concept: 'UCB v1.0.0 (@ ca77ed8) pairs the N64 8×8 Minimum Basis Nucleus (512/512 Spec ⊥ Impl mutant kills, 12/12 0-token CoW SWE-sweep repairs) with ucb-hourglass closing all 4 lower-waist GAP classes (EXTRACT 6/6 Lean 4.36 kernels, GPUREAL [u64; 68] + 5th native WebGPU WGSL target 80/80 vectors, FFI 11-ISA + FfiSliceCap, PARTITION 48-cut Cinder + seL4 128 µJ), 400/400 canonical float parity, and Lux ~309 µs/screen 0-LLM UI gate.'
+      title: 'N64 Minimum Basis Nucleus (UCB v1.2.0 · 8×8 u64), ucb-hourglass & Lux ~309 µs Design Gate',
+      subtitle: 'Explore the 64-element orthogonal CS basis (UCB v1.2.0 @ 478b769, 17 crates, 286 grammars), close 4/4 lower-waist GAPs via ucb-hourglass + WebGPU WGSL, kill 512/512 mutants, and auto-fix 94.3% of UI drift in ~309 µs.',
+      key_concept: 'UCB v1.2.0 (@ 478b769, 17 crates, 286 Tree-sitter grammars) pairs the N64 8×8 Minimum Basis Nucleus (512/512 Spec ⊥ Impl mutant kills, 12/12 0-token CoW SWE-sweep repairs) with ucb-hourglass closing all 4 lower-waist GAP classes (EXTRACT 6/6 Lean 4.36 kernels, GPUREAL [u64; 68] + 5th native WebGPU WGSL target 80/80 vectors, FFI 11-ISA + FfiSliceCap, PARTITION 48-cut Cinder + seL4 128 µJ), 400/400 canonical float parity, and Lux ~309 µs/screen 0-LLM UI gate.'
     };
   }
   return lab;
@@ -136,6 +187,9 @@ if (!enrichedLabs.some((l) => l.id === LAB_18.id)) {
 }
 if (!enrichedLabs.some((l) => l.id === LAB_19.id)) {
   enrichedLabs.push(LAB_19);
+}
+if (!enrichedLabs.some((l) => l.id === LAB_20.id)) {
+  enrichedLabs.push(LAB_20);
 }
 
 const totalLabsCount = enrichedLabs.length;
@@ -155,11 +209,36 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
 ---
 
 <Layout
-  title="Interactive Tutorials Hub — 19 Explorable Labs"
-  description="Nineteen interactive 60fps micro-courses across the OpenIE research catalog: predict quantitative outcomes, break naive baselines, engage verified gates, and inspect empirical receipts."
+  title="Interactive Tutorials Hub — 20 Explorable Labs"
+  description="Twenty interactive 60fps micro-courses across the OpenIE research catalog: predict quantitative outcomes, break naive baselines, engage verified gates, and inspect empirical receipts."
 >
   <Fragment slot="head">
     <link rel="stylesheet" href="/tutorials/tutorials.css" />
+    <style is:global>
+      .tut-ctrl select,
+      .tut-btn,
+      .tut-chip,
+      .tut-step-btn,
+      .tut-lab-item,
+      .tut-choice {
+        min-height: 44px;
+        max-width: 100%;
+      }
+      .tut-ctrl {
+        min-width: min(155px, 100%);
+        max-width: 100%;
+      }
+      .tut-ctrl select {
+        width: 100%;
+        text-overflow: ellipsis;
+      }
+      .tut-stage,
+      .tut-canvas-card,
+      .tut-lesson-box {
+        min-width: 0;
+        max-width: 100%;
+      }
+    </style>
     <script is:inline>
       (function () {
         if (new URLSearchParams(window.location.search).get('embed') === '1') {
@@ -174,26 +253,27 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
     <div class="tut-embed-banner">
       <span>OpenIE Interactive Lab · <strong>Predict → Break → Repair → Verify Receipt</strong></span>
       <a id="tut-embed-open-full" href="/tutorials/" target="_blank" rel="noopener" style="color:var(--tut-cyan);text-decoration:none;font-weight:600">
-        Open Full 19-Lab Hub ↗
+        Open Full 20-Lab Hub ↗
       </a>
     </div>
 
     <!-- Full Hub Hero (hidden in ?embed=1 mode) -->
     <header class="tut-embed-hide" style="margin-bottom:1.35rem">
       <div class="section-label" style="margin-bottom:0.45rem">
-        OpenIE Interactive Tutorials Hub · 19 Explorable Micro-Courses
+        OpenIE Interactive Tutorials Hub · 20 Explorable Micro-Courses
       </div>
       <h1 style="font-size:clamp(1.75rem,3vw,2.5rem);letter-spacing:-0.02em;margin:0 0 0.55rem">
         Predict. Break It. Crystallize. Verify Receipt.
       </h1>
       <p style="max-width:880px;font-size:0.96rem;line-height:1.65;margin:0 0 0.85rem">
-        Nineteen hands-on mathematical simulations spanning biological quorum gates, cryptographically attested orchestration,
+        Twenty hands-on mathematical simulations spanning biological quorum gates, cryptographically attested orchestration,
         ten-camp digital enzymatic synthesis, total state machines, Q32.32 cross-OS lockstep, Beneš-routed LUT6 fabrics,
         salted precomputation horizons, 64-codon Walsh-Hadamard wobble nuclei, fanless M.2 FPGA silicon envelopes,
-        multi-substrate compiled agency, the Goodhart Spec-Fidelity Barrier, Phase-7 SkyWater 130nm GDSII Liquid Silicon &amp; KV teleportation,
-        Post-POSIX Kulisch superaccumulators + 41-PD Horizon H64 seL4 consensus, the N64 UCB v1.0.0 (<code>ucb-hourglass</code> + WebGPU WGSL) &amp; Lux ~309 µs gate,
-        hardware-metered <code>FormJEPA</code> + <code>Admit_fabric(σ)</code> L1-fused schedule crystallization,
-        and Six-Tier Formulaic Mastery (<code>LLM &lt; World Model &lt; Formula &lt; Compute &lt; Searchable World &lt; LUT</code>).
+        multi-substrate compiled agency, the Goodhart Spec-Fidelity Barrier, Phases 1–9 SkyWater 130nm GDSII + 46,918-MOSFET SPICE Liquid Silicon &amp; KV teleportation,
+        Post-POSIX Kulisch superaccumulators + 43-PD Horizon H65 seL4 consensus, the N64 UCB v1.2.0 (<code>ucb-hourglass</code> + WebGPU WGSL) &amp; Lux ~309 µs gate,
+        rail-shunt <code>FormJEPA</code> + <code>Admit_fabric(σ)</code> L1-fused schedule crystallization,
+        Six-Tier Formulaic Mastery (<code>LLM &lt; World Model &lt; Formula &lt; Compute &lt; Searchable World &lt; LUT</code>),
+        and <code>ucb-cospan</code> link-time interface verification + the Lean 4.36.0 <code>N = 64</code> MDL optimum across <code>286</code> grammars + sub-16ms edit-time <code>LSP</code>.
       </p>
       <div style="display:flex;flex-wrap:wrap;gap:0.9rem;font-family:var(--font-mono);font-size:0.72rem">
         <span class="tone-amber">● Amber = Joules / ATP</span>
@@ -220,7 +300,7 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
 
       <div style="display:flex;flex-wrap:wrap;align-items:center;gap:0.85rem">
         <span id="tut-mastery-count" style="font-family:var(--font-mono);font-size:0.78rem;font-weight:600;color:var(--tut-emerald)">
-          0 / 19 Labs Mastered
+          0 / 20 Labs Mastered
         </span>
         <div class="tut-meter-track" aria-hidden="true">
           <div id="tut-mastery-fill" class="tut-meter-fill" style="width:0%"></div>
@@ -236,7 +316,7 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
       <aside class="tut-rail" aria-label="Interactive Labs Syllabus">
         <div style="padding:0.3rem 0.5rem 0.6rem;border-bottom:1px solid var(--tut-border);margin-bottom:0.5rem;display:flex;justify-content:space-between;align-items:center">
           <span style="font-family:var(--font-mono);font-size:0.68rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--tut-muted)">
-            Syllabus (19 Labs)
+            Syllabus (20 Labs)
           </span>
           <span style="font-family:var(--font-mono);font-size:0.65rem;color:var(--tut-muted)">
             Keys: [ ] · 1–4
@@ -260,7 +340,7 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
       <section class="tut-stage" aria-live="polite">
         <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.6rem">
           <span id="tut-track-tag" style="font-family:var(--font-mono);font-size:0.72rem;color:var(--tut-amber);text-transform:uppercase;letter-spacing:0.06em">
-            {firstLab.track_label} · Lab 01/19
+            {firstLab.track_label} · Lab 01/20
           </span>
           <div style="display:flex;gap:0.45rem;align-items:center">
             <button type="button" id="tut-pause-btn" class="tut-btn" style="padding:0.32rem 0.65rem;font-size:0.7rem">
@@ -314,8 +394,9 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
   <script is:inline src="/tutorials/lab-15.js"></script>
   <script is:inline src="/tutorials/lab-16.js"></script>
   <script is:inline src="/tutorials/lab-17.js"></script>
-  <script is:inline src="/tutorials/lab-18.js" defer></script>
-  <script is:inline src="/tutorials/lab-19.js" defer></script>
+  <script is:inline src="/tutorials/lab-18.js"></script>
+  <script is:inline src="/tutorials/lab-19.js"></script>
+  <script is:inline src="/tutorials/lab-20.js"></script>
   <script is:inline>
     if (document.readyState === 'loading') {
       document.addEventListener('DOMContentLoaded', function () { window.OE_TUTORIALS.boot(); });

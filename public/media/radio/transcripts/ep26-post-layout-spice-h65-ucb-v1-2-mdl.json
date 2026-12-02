@@ -1,0 +1,471 @@
+{
+  "id": "ep26-post-layout-spice-h65-ucb-v1-2-mdl",
+  "number": 26,
+  "title": "Episode 26: 46,918-MOSFET Post-Layout SPICE, 5-Vendor Silicon Quorum, Horizon H65 & the N=64 MDL Proof (UCB v1.2.0)",
+  "subtitle": "Elena, Marcus, Rohan, and Claire audit Phase-8/9 Liquid Silicon's 46,918-MOSFET SkyWater 130nm post-layout ngspice analog parity, 5-vendor 2-fault Byzantine silicon quorum, 161.6Mx Bonsai-1.7B English-to-SLS solidification, 43-PD Horizon H65 TSN gate schedules, and UCB v1.2.0's 17-crate 286-grammar N=64 MDL proof & Proposition E4",
+  "summary": "Elena, Marcus, Rohan, and Claire audit Wave-12 results across OpenIE Studies #33 (/papers/liquid-silicon/), #36 (/papers/sel4-heterogeneous-hil-consensus/), #37 (/papers/rust-to-lean-six-kernel-extraction/), #20 (/products/jouleos/), #39 (/papers/universal-coding-basis/), #40 (/papers/residual-fabric-utilization/), and #32 (/papers/software-automation-pipelines/): how Liquid Silicon Phases 8 and 9 extract all 12,359 GDSII physical instances (46,918 BSIM4v4.5 MOSFETs and 2,296/2,296 OpenRCX SPEF parasitic RC nets) from the SkyWater 130nm photomask and solve continuous analog differential equations in ngspice 47 (KLU) at 100 MHz (1.8 V, 819 ps clk-to-valid, 9,061 ps setup slack, 539 mV noise margin, 0 forbidden-zone violations), matching #![no_std] Rust bit-for-bit across 256/256 analog pad samples (BLAKE3 498eb273..., 43 pJ/vec est_j); add Intel Xeon AVX-512 + AMD Vega 64 as the 5th silicon vendor for 2-fault Byzantine healing across Apple, AMD, NVIDIA, Qualcomm, and Intel; compile 10,000 unseen English queries via 1-bit Bonsai-1.7B into durable WAIOS-SLS contracts running 161.6Mx faster and 4,999.8x lower TI INA238 measured_j on Jetson AGX Thor; reach 50,201 tok/s on QCM6490 FastRPC DMA-BUF + QNN HTP V68; and prove exhaustive 2^64 .wasm QF_BV equivalence (catching a 64-bit Trojan missed by 10,000 fuzz runs) alongside SynSense Xylo SYNS65302 spiking SNN parity, 20 choice-free Lean 4.36.0 theorems, and 6 Kani 0.68.0 harnesses; how Quad-Stack Horizon H65 scales seL4 to 43 protection domains, accelerates QCM6490 zero-copy DMA-BUF QnnMem 3-graph QnnContext 2.09x with Adreno SubgroupBallot (0x88CF), executes Alif Ensemble E7 6-epoch AES-128 XIP + 10-stage Arm Vela + Synopsys DWMAC4 hardware TSN gate schedules (0x88D0), and closes 14-way Slot Q across 744/744 cold-reboot rounds and 189 WaiosProofs theorems; and how Universal Coding Basis v1.2.0 (17 crates, 286 100%-projected grammars) ships ucb-cospan v1.1.0 (catching Mars Climate Orbiter and Ariane-5 interface errors at link time), ucb-fabric v1.2.0 R1-R5 across 22 fabrics (1 kHz control-loop gear gate + TI INA3221 shunt receipts), a zero-axiom Lean 4.36.0 + Kani proof that N=64 (17,920 bits) is the unique Minimum Description Length optimum, a sub-16 ms edit-time LSP, honest Proposition E4 cold brownfield PR coverage (3/384 = 0.78% at C_struct = 0, 6.671 J Thor INA3221 measured_j), and JouleDB v0.36.0 (1.52 s TPC-H SF=10, 116 MCP tools).",
+  "studies": [
+    "liquid-silicon",
+    "sel4-heterogeneous-hil-consensus",
+    "universal-coding-basis",
+    "residual-fabric-utilization",
+    "rust-to-lean-six-kernel-extraction",
+    "software-automation-pipelines",
+    "jouleos"
+  ],
+  "topic_tags": [
+    "sky130-46918-mosfet-post-layout-spice",
+    "five-vendor-byzantine-silicon-quorum",
+    "bonsai-1bit-english-to-waios-sls",
+    "qfbv-2pow64-wasm-synsense-xylo-snn",
+    "horizon-h65-43pd-tsn-gate-schedule",
+    "ucb-v1-2-cospan-286-grammars-mdl-proof",
+    "proposition-e4-brownfield-pr-honesty"
+  ],
+  "panel": [
+    "Elena",
+    "Marcus",
+    "Rohan",
+    "Claire"
+  ],
+  "panel_profiles": [
+    {
+      "name": "Elena",
+      "group": "host",
+      "title": "Science Journalist · Hispanic/Spanish English",
+      "voice_id": "uR6zbwkKmeecuupKV18k",
+      "fallback_voice": "en-US-AvaMultilingualNeural",
+      "color": "#00D4AA",
+      "pan": [
+        0.98,
+        0.98
+      ]
+    },
+    {
+      "name": "Marcus",
+      "group": "skeptic",
+      "title": "Empirical Foil · African American English",
+      "voice_id": "VlUmeC1Uzj3NnwiVR9K9",
+      "fallback_voice": "en-US-ChristopherNeural",
+      "color": "#F59E0B",
+      "pan": [
+        1.04,
+        0.9
+      ]
+    },
+    {
+      "name": "Rohan",
+      "group": "specialist",
+      "title": "Hardware & Compiler Specialist · South Asian English",
+      "voice_id": "QtQiNi8LdZTzSJzhCvXT",
+      "fallback_voice": "en-IN-PrabhatNeural",
+      "color": "#818CF8",
+      "pan": [
+        0.9,
+        1.04
+      ]
+    },
+    {
+      "name": "Claire",
+      "group": "specialist",
+      "title": "Formal Verification & Silicon Architect · British English",
+      "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+      "fallback_voice": "en-GB-SoniaNeural",
+      "color": "#60A5FA",
+      "pan": [
+        0.9,
+        1.04
+      ]
+    }
+  ],
+  "tts_engines": [
+    "macos-neural:Ava-Premium",
+    "macos-neural:Reed-en-US",
+    "macos-neural:Rishi-en-IN",
+    "macos-neural:Shelley-en-GB"
+  ],
+  "published_utc": "2026-12-02T09:00:00Z",
+  "duration_sec": 1034.0,
+  "duration_human": "17:14",
+  "byte_length": 16486129,
+  "opus_url": "/media/radio/opus/ep26-post-layout-spice-h65-ucb-v1-2-mdl.opus",
+  "opus_byte_length": 3253492,
+  "audio_url": "/media/radio/ep26-post-layout-spice-h65-ucb-v1-2-mdl.m4a",
+  "captions_url": "/media/radio/captions/ep26-post-layout-spice-h65-ucb-v1-2-mdl.vtt",
+  "transcript_url": "/media/radio/transcripts/ep26-post-layout-spice-h65-ucb-v1-2-mdl.json",
+  "turn_count": 18,
+  "card_count": 11,
+  "ai_disclosure": "AI Persona Disclosure: All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists (Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices (with multicultural neural fallback) and grounded strictly in verified Open Interface Engineering artifacts, deterministic pilot receipts, and live open-access literature feeds.",
+  "commons_citation_url": "https://scholar.askdavidc.ai/?q=ep26-post-layout-spice-h65-ucb-v1-2-mdl",
+  "canonical_id": "art:radio:ep26-post-layout-spice-h65-ucb-v1-2-mdl:f3462d00f40a808a",
+  "wai_envelope_url": "/media/radio/wai/ep26-post-layout-spice-h65-ucb-v1-2-mdl.wai",
+  "wai_content_blake3": "28c563fc9ba1e63782ae8ee676b416b9a9e99ea3673a78fa0abad3dc361e6705",
+  "wai_sha256": "94dad9efbb384d7e8ac5e66136902f8c843f173733e289c5fa5620a618062939",
+  "wai_byte_length": 12141,
+  "personas": {
+    "Elena": {
+      "name": "Elena",
+      "group": "host",
+      "title": "Science Journalist · Hispanic/Spanish English",
+      "voice_id": "uR6zbwkKmeecuupKV18k",
+      "fallback_voice": "en-US-AvaMultilingualNeural",
+      "color": "#00D4AA",
+      "pan": [
+        0.98,
+        0.98
+      ]
+    },
+    "Marcus": {
+      "name": "Marcus",
+      "group": "skeptic",
+      "title": "Empirical Foil · African American English",
+      "voice_id": "VlUmeC1Uzj3NnwiVR9K9",
+      "fallback_voice": "en-US-ChristopherNeural",
+      "color": "#F59E0B",
+      "pan": [
+        1.04,
+        0.9
+      ]
+    },
+    "Rohan": {
+      "name": "Rohan",
+      "group": "specialist",
+      "title": "Hardware & Compiler Specialist · South Asian English",
+      "voice_id": "QtQiNi8LdZTzSJzhCvXT",
+      "fallback_voice": "en-IN-PrabhatNeural",
+      "color": "#818CF8",
+      "pan": [
+        0.9,
+        1.04
+      ]
+    },
+    "Claire": {
+      "name": "Claire",
+      "group": "specialist",
+      "title": "Formal Verification & Silicon Architect · British English",
+      "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+      "fallback_voice": "en-GB-SoniaNeural",
+      "color": "#60A5FA",
+      "pan": [
+        0.9,
+        1.04
+      ]
+    }
+  },
+  "turns": [
+    {
+      "turn_index": 0,
+      "speaker": "Elena",
+      "role": "Science Journalist · Hispanic/Spanish English",
+      "group": "host",
+      "color": "#00D4AA",
+      "start_sec": 1.83,
+      "end_sec": 52.15,
+      "text": "Welcome back to OpenIE Research Radio! For Episode twenty-six, I am Elena, joined in the studio by Marcus—our empirical skeptic—Rohan on silicon physics and heterogeneous compilers, and Claire on formal verification and capability microkernels. Today we follow a single scientific question from abstract mathematical descriptions all the way down to continuous voltages on physical silicon transistors: when you replace statistical guesswork with compact, verifiable structure—moving from Tycho Brahe's massive observation tables to Johannes Kepler's exact equations—does that invariant hold under full post-layout analog SPICE physics, across five independent chipmakers, inside a forty-three-domain seL4 real-time operating spine, and out on noisy real-world codebases?"
+    },
+    {
+      "turn_index": 1,
+      "speaker": "Marcus",
+      "role": "Empirical Foil · African American English",
+      "group": "skeptic",
+      "color": "#F59E0B",
+      "start_sec": 52.34,
+      "end_sec": 93.252,
+      "text": "Start right at the transistor physics, Elena, because that is where clean digital abstractions usually meet ugly physical reality! In Episode twenty-five, Liquid Silicon Phase seven signed off a four-point-nine-five megabyte SkyWater 130-nanometer GDSII wafer photomask using digital timing corners. For listeners outside chip design: a digital netlist treats wires as clean zeros and ones, whereas real copper and aluminum wires on silicon have distributed resistance and parasitic capacitance that smear sharp edges into continuous analog waves. Rohan, when you extracted every physical transistor and parasitic wire from that GDSII mask in Phases eight and nine, did the analog waveforms still match your Rust code?"
+    },
+    {
+      "turn_index": 2,
+      "speaker": "Rohan",
+      "role": "Hardware & Compiler Specialist · South Asian English",
+      "group": "specialist",
+      "color": "#818CF8",
+      "start_sec": 93.522,
+      "end_sec": 176.809,
+      "text": "To the exact bit across every output pad, Marcus! From the placed-and-routed SkyWater 130-nanometer GDSII layout—twelve thousand, three hundred fifty-nine physical cell instances—we extracted all forty-six thousand, nine hundred eighteen BSIM4v4.5 MOSFET transistors, including thirty-one thousand, three hundred eighteen active switching transistors, and back-annotated all two thousand, two hundred ninety-six out of two thousand, two hundred ninety-six OpenRCX SPEF parasitic RC nets totaling six thousand, five hundred eighty-three femtofarads of wire capacitance and one hundred thirty-nine thousand, eighty-five ohms of wire resistance. Solving the continuous nonlinear analog differential equations in ngspice 47 with the KLU sparse solver at one hundred megahertz and one point eight volts, clock-to-valid settled in eight hundred nineteen picoseconds with nine thousand, sixty-one picoseconds of setup slack, a five-hundred-thirty-nine-millivolt minimum noise margin, and zero forbidden-zone voltage violations! Sampling all two hundred fifty-six analog output pad voltages decoded to exact 16-bit integers matching our no_std Rust reference bit-for-bit at BLAKE3 digest 498eb273, drawing forty-three picojoules per vector in post-layout transistor modeling—strictly labeled est_j!"
+    },
+    {
+      "turn_index": 3,
+      "speaker": "Claire",
+      "role": "Formal Verification & Silicon Architect · British English",
+      "group": "specialist",
+      "color": "#60A5FA",
+      "start_sec": 177.079,
+      "end_sec": 225.816,
+      "text": "And while post-layout SPICE anchored the bottom of the stack in continuous silicon physics, Phase nine also widened the cross-vendor hardware quorum at the top! Previously, four GPU vendors—Apple, AMD, NVIDIA, and Qualcomm—could heal a single Byzantine fault. We brought online a fifth distinct architecture: an x86-64 Intel Xeon workstation with AVX-512 paired with discrete AMD Radeon Pro Vega 64 Metal compute—explicitly recorded as unmetered so we never fabricate hardware counters where none are exposed. With five independent silicon lineages—Apple, AMD, NVIDIA, Qualcomm, and Intel—both Lean theorem twenty and Kani bounded model-checking harness six verify that our quorum heals two simultaneous Byzantine or radiation-corrupted silicon vendors with zero bit drift!"
+    },
+    {
+      "turn_index": 4,
+      "speaker": "Marcus",
+      "role": "Empirical Foil · African American English",
+      "group": "skeptic",
+      "color": "#F59E0B",
+      "start_sec": 226.006,
+      "end_sec": 261.821,
+      "text": "Healing two simultaneous vendor faults across five chipmakers is a strong distributed guarantee! Now let us talk about the everyday workflow question: people start with messy natural-language English rules, like converting Celsius to millikelvins or computing capped basis-point fees. If a tiny 1-bit language model translates English into code, it is bound to hallucinate edge cases—like forgetting the two-hundred-seventy-three-thousand, one-hundred-fifty millikelvin offset at zero Celsius! How did Phase eight and nine turn 1-bit Bonsai-1.7B into solidified execution across ten thousand English queries without letting hallucinations slip through?"
+    },
+    {
+      "turn_index": 5,
+      "speaker": "Rohan",
+      "role": "Hardware & Compiler Specialist · South Asian English",
+      "group": "specialist",
+      "color": "#818CF8",
+      "start_sec": 262.091,
+      "end_sec": 361.436,
+      "text": "Watch what happened on live NVIDIA Jetson AGX Thor hardware shunts, Marcus—it actually caught that exact hallucination on pass one! When 1-bit Bonsai-1.7B Q1_0 synthesized the Celsius-to-millikelvin contract, its first draft emitted zero instead of two hundred seventy-three thousand, one hundred fifty at zero degrees. Our deterministic conformance gate immediately rejected pass one, fed the counterexample back, and only admitted pass two after checking witnesses and adversarial falsifiers—then persisted the compiled contracts across a five-barrier WAIOS Single-Level Store remount and blocked a live corrupted sensor spike at runtime! Once solidified, executing ten thousand unseen English queries took twelve point six milliseconds total—one point two six microseconds per query—collapsing latency one hundred sixty-one point six million times versus cold neural synthesis and cutting physical Texas Instruments INA238 measured_j four thousand, nine hundred ninety-nine point eight times, from twenty point five one joules cold down to zero point eight one five joules for all ten thousand queries! Meanwhile on Qualcomm Dragonwing QCM6490, multi-tenant FastRPC DMA-BUF zero-copy shared memory feeding QNN version two-point-forty-two HTP V68 and our four-by-128-byte Hexagon HVX tile engine hit fifty thousand, two hundred one tokens per second at sixty-five point one five microjoules per token reported_j—fourteen point nine zero times faster than scalar CPU with bit-exact Adreno 643 Vulkan lockstep!"
+    },
+    {
+      "turn_index": 6,
+      "speaker": "Elena",
+      "role": "Science Journalist · Hispanic/Spanish English",
+      "group": "host",
+      "color": "#00D4AA",
+      "start_sec": 361.706,
+      "end_sec": 384.107,
+      "text": "Wait—Claire, let us pause on how those solidified WebAssembly skills are verified! Testing a few hundred sample inputs can still miss a hidden backdoor or overflow buried inside a sixty-four-bit integer space of eighteen point four four quintillion inputs. How did Phase nine close that gap, and how does neuromorphic spiking silicon fit into the same exactness contract?"
+    },
+    {
+      "turn_index": 7,
+      "speaker": "Claire",
+      "role": "Formal Verification & Silicon Architect · British English",
+      "group": "specialist",
+      "color": "#60A5FA",
+      "start_sec": 384.377,
+      "end_sec": 465.138,
+      "text": "By bit-blasting the compiled WebAssembly bytecode itself into an And-Inverter Graph and solving a QF_BV equivalence miter across all two to the sixty-fourth inputs, Elena! Both our one-hundred-thirty-byte basis-point skill and one-hundred-six-byte millikelvin skill—guarded by Cedar policy sandboxes that block network egress—verified with zero counterexamples across all eighteen point four four quintillion 64-bit states in milliseconds! To test the gate's teeth, we planted a needle-in-a-haystack Trojan triggered only at the exact 64-bit integer seven hundred thirty-four million, nine hundred twenty-one thousand, one hundred seven. Ten thousand random fuzzing samples completely missed it and gave a false pass—whereas our QF_BV solver recovered that exact trigger integer in five CDCL conflicts and forty-three milliseconds! Alongside it, we mapped our 16-by-16 ternary T-MAC tile onto the SynSense Xylo Audio 3 SYNS65302 integer bit-shift CUBA-LIF spiking neural architecture: five thousand, two hundred forty-eight synaptic operations across thirty-two timesteps matched CPU SIMD bit-for-bit and emitted a compact thirteen-byte Hubble micro-receipt, bringing Liquid Silicon's formal spine to twenty choice-free Lean four-point-thirty-six theorems with zero sorry and six out of six Kani 0.68.0 CBMC harnesses!"
+    },
+    {
+      "turn_index": 8,
+      "speaker": "Elena",
+      "role": "Science Journalist · Hispanic/Spanish English",
+      "group": "host",
+      "color": "#00D4AA",
+      "start_sec": 465.408,
+      "end_sec": 492.702,
+      "text": "Now let us step into Segment two: Quad-Stack Horizon H65 across Studies thirty-six, thirty-seven, and twenty! In Episode twenty-five, Horizon H64 ran forty-one seL4 protection domains and fired a hardware target-time pulse. Claire, what changed in Horizon H65 to eliminate buffer copies on Qualcomm NPU memory and enforce deterministic Ethernet time windows in silicon?"
+    },
+    {
+      "turn_index": 9,
+      "speaker": "Claire",
+      "role": "Formal Verification & Silicon Architect · British English",
+      "group": "specialist",
+      "color": "#60A5FA",
+      "start_sec": 492.972,
+      "end_sec": 585.68,
+      "text": "Horizon H65 advances every single layer of the cyber-physical Quad-Stack simultaneously, Elena! First, on the capability microkernel spine—powering both our heterogeneous HIL consensus study and the JouleOS architecture—seL4 Microkit 2.1.0 scales to forty-three isolated protection domains with zero lines of Ring-zero driver code, closing fourteen-way Slot Q cross-substrate consensus across seven hundred forty-four out of seven hundred forty-four cold-reboot rounds and one hundred eighty-nine WaiosProofs Lean four-point-thirty-six theorems, paired with our Charon and Aeneas zero-axiom Rust MIR extraction pipeline! Second, on live Qualcomm QCM6490 silicon, we registered Linux DMA-BUF descriptors directly into QnnMem so a three-graph QnnContext neural pipeline executes zero-copy at two point zero nine times higher speed, while Adreno 643 runs a hardware SubgroupBallot reduction sealing stage marker 0x88CF. And third, on physical Alif Ensemble E7 silicon, SE-RTSS rotates six distinct OSPI0 AES-128 flash keys—six-epoch inline XIP—drives a ten-stage Arm Vela graph across dual Ethos-U55 neural cores with zero percent CPU fallback, and programs the Synopsys DWMAC4 IEEE 802.1Qbv Time-Sensitive Networking hardware gate-control list directly—sealing stage marker 0x88D0 so safety-critical actuation frames own dedicated wire slots in hardware!"
+    },
+    {
+      "turn_index": 10,
+      "speaker": "Marcus",
+      "role": "Empirical Foil · African American English",
+      "group": "skeptic",
+      "color": "#F59E0B",
+      "start_sec": 585.87,
+      "end_sec": 621.218,
+      "text": "Hold on—let me connect that hardware TSN gate schedule directly to Segment three: Universal Coding Basis version one-point-two-point-zero! Historically, some of the most infamous engineering disasters in aerospace did not happen inside a single function—they happened across component boundaries: NASA's Mars Climate Orbiter mixed pound-force-seconds with newton-seconds, and Ariane-5 Flight 501 stuffed a 64-bit horizontal velocity into a 16-bit integer envelope! Rohan, how does UCB v1.2.0's seventeen-crate workspace stop interface catastrophes and real-time control hazards before a binary ever links?"
+    },
+    {
+      "turn_index": 11,
+      "speaker": "Rohan",
+      "role": "Hardware & Compiler Specialist · South Asian English",
+      "group": "specialist",
+      "color": "#818CF8",
+      "start_sec": 621.488,
+      "end_sec": 696.294,
+      "text": "That is the exact job of ucb-cospan version one-point-one-point-zero and ucb-fabric version one-point-two-point-zero across our seventeen-crate Rust workspace and two hundred eighty-six hundred-percent-projected grammars, Marcus! Adding sixteen newly projected languages—including OpenQASM 3.0 quantum assembly, Mojo 1.0, Hylo, Gleam, Roc, Koka, Vale, Wolfram 15.0, Maxima, Dafny, TLA+, Idris 2, and Agda—brought us to two hundred eighty-six grammars with zero unspanned semantic generator residuals! Across module boundaries, ucb-cospan models every interface as a typed mathematical cospan carrying physical units, numeric envelopes, WebAssembly WIT linear handles, Vest non-malleable wire codecs, and orthogonal joule contracts. In our benchmark scorecard, ucb-cospan caught the Mars Climate Orbiter pound-force-seconds mismatch at link time and synthesized a verified unit-conversion adapter, blocked the Ariane-5 16-bit envelope overflow statically, caught four WIT linear-handle bugs and four adversarial wire mutations, and refused every attempt to sum measured_j with reported_j or est_j across twenty-two demoted state vocabularies!"
+    },
+    {
+      "turn_index": 12,
+      "speaker": "Elena",
+      "role": "Science Journalist · Hispanic/Spanish English",
+      "group": "host",
+      "color": "#00D4AA",
+      "start_sec": 696.564,
+      "end_sec": 730.159,
+      "text": "And right underneath ucb-cospan sits ucb-fabric version one-point-two-point-zero, enforcing the five R1-to-R5 hardware utilization gates across twenty-two heterogeneous compute targets—from CPUs, GPUs, and WebGPU WGSL to Apple ANE, Intel AMX, Google TPU, Groq LPU, Cerebras WSE, Tenstorrent Tensix, MLIR, and StableHLO! Rohan, how do the 1-kilohertz control-loop gate and edit-time language server behave?"
+    },
+    {
+      "turn_index": 13,
+      "speaker": "Rohan",
+      "role": "Hardware & Compiler Specialist · South Asian English",
+      "group": "specialist",
+      "color": "#818CF8",
+      "start_sec": 730.429,
+      "end_sec": 801.803,
+      "text": "In R1, ucb-fabric verifies Rate-Monotonic real-time schedulability and hard-refuses any stochastic neural proposer inside a one-kilohertz control loop—only bounded deterministic gears G0 through G2 may execute inside a millisecond actuation deadline! R2 blocks shared-memory data races, R3 catches cache-line false sharing and SRAM bank conflicts, R4 verifies Gray-code clock-domain crossings alongside ISO/TS 15066 and EU 2023/1230 machinery safety envelopes, and R5 checks Synchronous Dataflow balance backed by live NVIDIA Jetson Thor Texas Instruments INA3221 shunt receipts: nine point one seven nanojoules net dynamic measured_j per G0 lookup and fifty-nine point eight four microjoules per sovereign three-ISA ELF64 compile! Better yet, developers get all of those checks live as they type via our sub-sixteen-millisecond edit-time Language Server Protocol engine with zero escaped errors, backed by JouleDB version zero-point-thirty-six-point-zero completing TPC-H scale-factor-ten in one point five two seconds across one hundred sixteen MCP tools!"
+    },
+    {
+      "turn_index": 14,
+      "speaker": "Marcus",
+      "role": "Empirical Foil · African American English",
+      "group": "skeptic",
+      "color": "#F59E0B",
+      "start_sec": 801.993,
+      "end_sec": 831.085,
+      "text": "Now I have two final skeptic challenges—one mathematical and one empirical! First, the mathematical one: why sixty-four basis atoms in N64? Why not sixty-three, or why not sixty-eight or a hundred? Was sixty-four just picked because it fits neatly into a CPU register? And second, the empirical challenge: what happens when you point G0 and G1 cold—with zero upfront structuring—at three hundred eighty-four real pull requests from thirty-two external open-source GitHub repositories?"
+    },
+    {
+      "turn_index": 15,
+      "speaker": "Claire",
+      "role": "Formal Verification & Silicon Architect · British English",
+      "group": "specialist",
+      "color": "#60A5FA",
+      "start_sec": 831.355,
+      "end_sec": 897.713,
+      "text": "Let me take the mathematical challenge first, Marcus, because ucb-fabric v1.2.0 exported a zero-axiom Lean four-point-thirty-six proof—pure kernel reflexivity rfl with zero sorry—and matching Kani symbolic proofs answering exactly why N equals sixty-four! Across the twenty-four canonical software molecules spanning all sixty-four bit positions 0xFFFFFFFFFFFFFFFF, every pair of the sixty-four atoms is bitwise orthogonal, and dropping any single atom—all sixty-four out of sixty-four leave-one-out sub-bases—leaves an unspanned non-zero residual! Conversely, under two-part Minimum Description Length accounting—charging one hundred ninety-two bits per basis atom definition plus fixed-width mask descriptors across the eighty-eight canonical constructs—N equals sixty-four achieves the unique global minimum of exactly seventeen thousand, nine hundred twenty bits! Adding even a sixty-fifth atom forces descriptor masks past a single 64-bit word boundary into 128-bit pairs, jumping total description length above seventeen thousand, nine hundred twenty bits for every superbasis from sixty-five through one hundred twenty-eight!"
+    },
+    {
+      "turn_index": 16,
+      "speaker": "Rohan",
+      "role": "Hardware & Compiler Specialist · South Asian English",
+      "group": "specialist",
+      "color": "#818CF8",
+      "start_sec": 897.983,
+      "end_sec": 975.956,
+      "text": "And on the empirical challenge, Marcus, we ran Replication Kit nineteen at commit fab4cf5—Proposition E4—and published the unfiltered truth front and center! Across thirty-two external open-source repositories in Rust, Python, TypeScript, JavaScript, Go, and C—three hundred eighty-four live-worktree merged pull requests drawn from four thousand, four hundred thirty-two raw PRs, with gears G2 through G5 hard-disabled and zero upfront canonical structuring C_struct equal to zero—zero-model G0 and G1 closed just three out of three hundred eighty-four pull requests: zero point seven eight percent, or three out of thirty-seven—eight point one one percent—on single-statement edits, drawing six point six seven one joules of net dynamic Jetson Thor INA3221 measured_j! Why is publishing zero point seven eight percent so important? Because it empirically refutes any naive claim that our eighty-one-point-seven percent post-structuring simulation transfers magically to cold unstructured legacy repos! Canonical Form structuring is a real upfront engineering investment—just like laying railway tracks before running high-speed trains—and every single artifact carries our Signed Provenance, Self-Checked disclosure!"
+    },
+    {
+      "turn_index": 17,
+      "speaker": "Elena",
+      "role": "Science Journalist · Hispanic/Spanish English",
+      "group": "host",
+      "color": "#00D4AA",
+      "start_sec": 976.226,
+      "end_sec": 1032.12,
+      "text": "From forty-six thousand, nine hundred eighteen post-layout BSIM4 MOSFETs matching Rust bit-for-bit in ngspice 47 and five-vendor two-fault silicon quorums, to forty-three-domain Horizon H65 hardware TSN schedules, UCB version one-point-two's seventeen-crate N-equals-sixty-four Minimum Description Length proof, and Proposition E4's uncompromising empirical honesty—that brings OpenIE Research to forty studies, two hundred plain-language films, forty Ed25519-signed source sheets, sixty-six zero-table Braille HTML transcripts, and twenty-six signed WAI1 Research Radio broadcasts! Inspect every SPICE waveform, Lean proof, and hardware shunt receipt at research.openie.dev, download Episode twenty-six's WAI1 container right from the Studio Deck, and thank you for listening!"
+    }
+  ],
+  "cards": [
+    {
+      "id": "ep26-post-layout-spice-h65-ucb-v1-2-mdl-card-00-0",
+      "at_sec": 5.33,
+      "end_sec": 52.15,
+      "turn_index": 0,
+      "speaker": "Elena",
+      "kind": "study",
+      "badge": "EPISODE 26 · WAVE 12",
+      "title": "46,918-MOSFET SPICE, 5-Vendor Quorum, Horizon H65 & UCB v1.2.0 MDL Proof",
+      "detail": "Post-layout SKY130A ngspice 47 parity, 2-fault BFT silicon quorum, 43-PD seL4 TSN, and N=64 17,920-bit MDL optimality.",
+      "href": "/papers/liquid-silicon/"
+    },
+    {
+      "id": "ep26-post-layout-spice-h65-ucb-v1-2-mdl-card-02-0",
+      "at_sec": 97.722,
+      "end_sec": 176.809,
+      "turn_index": 2,
+      "speaker": "Rohan",
+      "kind": "receipt",
+      "badge": "46,918 MOSFETS · NGSPICE 47",
+      "title": "2,296/2,296 OpenRCX SPEF Nets · 256/256 Analog Pads Bit-Exact (498eb273…)",
+      "detail": "12,359 GDSII instances, 100 MHz @ 1.8 V, 819 ps clk-to-valid, 539 mV noise margin, 0 violations, 43 pJ/vec (est_j).",
+      "href": "/data/liquid_post_layout_gdsii_spef_spice.json"
+    },
+    {
+      "id": "ep26-post-layout-spice-h65-ucb-v1-2-mdl-card-03-0",
+      "at_sec": 181.079,
+      "end_sec": 225.816,
+      "turn_index": 3,
+      "speaker": "Claire",
+      "kind": "falsifier",
+      "badge": "5-VENDOR QUORUM · 2-FAULT BFT",
+      "title": "Apple · AMD · NVIDIA · Qualcomm · Intel Xeon AVX-512 + Vega 64",
+      "detail": "3-of-5 honest majority heals 2 simultaneous rogue vendors; verified in Lean 4.36.0 Theorem 20 & Kani 0.68.0.",
+      "href": "/liquid-silicon/"
+    },
+    {
+      "id": "ep26-post-layout-spice-h65-ucb-v1-2-mdl-card-05-0",
+      "at_sec": 267.091,
+      "end_sec": 361.436,
+      "turn_index": 5,
+      "speaker": "Rohan",
+      "kind": "receipt",
+      "badge": "161.6M× SPEED · 4,999.8× J CUT",
+      "title": "1-Bit Bonsai-1.7B -> WAIOS-SLS (10,000 Queries) & QCM6490 50,201 tok/s",
+      "detail": "Thor INA238: 0.815 J across 10k solidified queries (measured_j); QCM6490 FastRPC DMA-BUF + HTP V68: 50,201 tok/s (reported_j).",
+      "href": "/data/liquid_bonsai_english_compile_thor.json"
+    },
+    {
+      "id": "ep26-post-layout-spice-h65-ucb-v1-2-mdl-card-07-0",
+      "at_sec": 388.577,
+      "end_sec": 465.138,
+      "turn_index": 7,
+      "speaker": "Claire",
+      "kind": "falsifier",
+      "badge": "2^64 QF_BV · XYLO SNN · 20 LEAN",
+      "title": "Trojan Witness 734,921,107 Caught in 43 ms · 20 Lean + 6 Kani Proofs",
+      "detail": "10,000 PRNG fuzz samples missed planted Trojan; QF_BV AIG/CDCL recovered exact 64-bit witness; SynSense Xylo 5,248 SOPs exact.",
+      "href": "/data/liquid_wasm_qfbv_xylo_thor.json"
+    },
+    {
+      "id": "ep26-post-layout-spice-h65-ucb-v1-2-mdl-card-09-0",
+      "at_sec": 497.472,
+      "end_sec": 585.68,
+      "turn_index": 9,
+      "speaker": "Claire",
+      "kind": "receipt",
+      "badge": "HORIZON H65 · 43-PD seL4",
+      "title": "Zero-Copy QnnMem 2.09× (0x88CF) · 6-Epoch Vela + DWMAC4 TSN (0x88D0)",
+      "detail": "43-PD seL4, 14-way Slot Q, 744/744 cold-reboot rounds, 10-stage Ethos-U55 Vela, and 189 WaiosProofs Lean 4.36.0 theorems.",
+      "href": "/papers/sel4-heterogeneous-hil-consensus/"
+    },
+    {
+      "id": "ep26-post-layout-spice-h65-ucb-v1-2-mdl-card-11-0",
+      "at_sec": 625.688,
+      "end_sec": 696.294,
+      "turn_index": 11,
+      "speaker": "Rohan",
+      "kind": "receipt",
+      "badge": "UCB v1.2.0 · 17 CRATES · 286 GRAMMARS",
+      "title": "ucb-cospan v1.1.0 Catches Mars Orbiter & Ariane-5 Bugs at Link Time",
+      "detail": "286/286 grammars with 0 semantic residuals; WIT linear handles, Vest wire non-malleability & JR4 orthogonal joule contracts.",
+      "href": "/data/cospan-v1-1-benchmarks.json"
+    },
+    {
+      "id": "ep26-post-layout-spice-h65-ucb-v1-2-mdl-card-13-0",
+      "at_sec": 734.629,
+      "end_sec": 801.803,
+      "turn_index": 13,
+      "speaker": "Rohan",
+      "kind": "receipt",
+      "badge": "UCB-FABRIC v1.2.0 · JOULEDB v0.36",
+      "title": "R1 1 kHz Loop Gate · 22 Fabrics · <16 ms LSP · 1.52 s TPC-H SF=10",
+      "detail": "Thor INA3221: 9.17 nJ G0 lookup & 59.84 µJ 3-ISA ELF64 compile (measured_j); JouleDB v0.36.0 ships 116 MCP tools.",
+      "href": "/data/fabric-v1-2-benchmarks.json"
+    },
+    {
+      "id": "ep26-post-layout-spice-h65-ucb-v1-2-mdl-card-15-0",
+      "at_sec": 835.555,
+      "end_sec": 897.713,
+      "turn_index": 15,
+      "speaker": "Claire",
+      "kind": "falsifier",
+      "badge": "N=64 MDL PROOF · 17,920 BITS",
+      "title": "Zero-Axiom Lean 4.36.0 rfl + Kani Proof of N=64 MDL Optimality",
+      "detail": "64/64 leave-one-out atoms required across 24 canonical molecules; MDL(64) = 17,920 bits strictly beats k < 64 & k > 64.",
+      "href": "/data/basis-optimality.lean"
+    },
+    {
+      "id": "ep26-post-layout-spice-h65-ucb-v1-2-mdl-card-16-0",
+      "at_sec": 902.183,
+      "end_sec": 975.956,
+      "turn_index": 16,
+      "speaker": "Rohan",
+      "kind": "falsifier",
+      "badge": "PROPOSITION E4 · KIT #19",
+      "title": "3 / 384 (0.78%) Cold Unstructured Brownfield PRs · 6.671 J Thor INA3221",
+      "detail": "32 external repos × 12 PRs (C_struct = 0, G2..G5 off): empirically proves upfront canonical Form structuring is required.",
+      "href": "/replication/#brownfield-pr-coverage"
+    },
+    {
+      "id": "ep26-post-layout-spice-h65-ucb-v1-2-mdl-card-17-0",
+      "at_sec": 979.726,
+      "end_sec": 1032.12,
+      "turn_index": 17,
+      "speaker": "Elena",
+      "kind": "study",
+      "badge": "26 WAI1 · 66 BRAILLE · 40 SHEETS",
+      "title": "Explore All 40 Studies, 200 Films & 26 Signed WAI1 Broadcasts",
+      "detail": "Open /liquid-silicon/, /hardware-constellation/, /constellation/, /sourcesheets/, and /transcripts/ on research.openie.dev.",
+      "href": "/sourcesheets/"
+    }
+  ]
+}

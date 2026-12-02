@@ -175,7 +175,7 @@
 \title{\vspace{-1.2em}\textbf{Zero-Write Hardware-in-the-Loop Consensus Under seL4: Six-Engine QCM6490 Lockstep, Encrypted Dual-Ethos-U55 XIP, and Layer-2 Precision Time}}
 \author{\textbf{David Charlot, Open Interface Engineering}\\[0.15em]
 {\small Research paper $\cdot$ Open Interface Engineering $\cdot$ \href{https://research.openie.dev}{research.openie.dev}}}
-\date{\small 2026-12-01 $\cdot$ Web: \href{https://research.openie.dev/papers/sel4-heterogeneous-hil-consensus/}{research.openie.dev/papers/sel4-heterogeneous-hil-consensus/} $\cdot$ Archival PDF: \href{https://research.openie.dev/pdfs/sel4-heterogeneous-hil-consensus.pdf}{/pdfs/sel4-heterogeneous-hil-consensus.pdf} (\href{https://research.openie.dev/pdfs/latex/sel4-heterogeneous-hil-consensus.tex}{.tex})}
+\date{\small 2026-12-02 $\cdot$ Web: \href{https://research.openie.dev/papers/sel4-heterogeneous-hil-consensus/}{research.openie.dev/papers/sel4-heterogeneous-hil-consensus/} $\cdot$ Archival PDF: \href{https://research.openie.dev/pdfs/sel4-heterogeneous-hil-consensus.pdf}{/pdfs/sel4-heterogeneous-hil-consensus.pdf} (\href{https://research.openie.dev/pdfs/latex/sel4-heterogeneous-hil-consensus.tex}{.tex})}
 
 \begin{document}
 \maketitle
@@ -185,7 +185,7 @@
 \noindent\fcolorbox{openieAmberBorder}{openieAmberBg}{%
   \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
     \small\color{openieDark}%
-    \textbf{Measurement.} Research paper, open topic, not a journal final. Reports live physical hardware-in-the-loop consensus under a \texttt{GC}-minimized \texttt{41-PD} + \texttt{3-VM} (\texttt{3.75 MiB}, \texttt{1,262} \texttt{CapDL} objects, \texttt{26} zero-write passive gates) \texttt{seL4 Microkit 2.1.0} hypervisor (\texttt{Horizon waiOS-H64 @ 5eda7bf}): \texttt{PD \#33} (\texttt{0x88CD WAIOSMGQ}) \texttt{6}-engine / \texttt{8}-path \texttt{0}-bit lockstep on \texttt{Qualcomm QCM6490} (multi-graph shared \texttt{QnnContext .bin} \texttt{numGraphs = 2}, \texttt{34 = 17+17} ops, \texttt{25,544 B}, \texttt{1,334--1,704 $\mu$s} vs.\ \texttt{2,756--3,295 $\mu$s} = \texttt{2.07$\times$} faster, \texttt{Adreno 643 Wave-128} cooperative subgroup prefix-scan \texttt{scan\_s8 = 463} + \texttt{OpSDotAccSat}, and \texttt{0}-hop \texttt{896 B} \texttt{7}-capsule \texttt{WAIOSWG5} \texttt{1,422 B < 1,472 B} Wi-Fi \texttt{MTU}), \texttt{PD \#34} (\texttt{0x88CE WAIOSPPS}) penta-epoch \texttt{OSPI0 AES-128} (\texttt{keyrot5 = 0x83051091}) + \texttt{9}-stage \texttt{Arm Vela 5.2.0} (\texttt{30} ops, \texttt{14,656} \texttt{MAC}s, \texttt{0\%} \texttt{CPU} fallback) + \texttt{Synopsys DWMAC4} \texttt{IEEE 1588-2008 PPS0} hardware target-time trigger (\texttt{0 ns} fire latency, \texttt{TSTARGT0 = 0x2}, over \texttt{-24,960 ns $\rightarrow$ 40 ns} \texttt{PTP} servo) gating \texttt{1,562 B} \texttt{J28} burst on \texttt{Alif DK-E7}, \texttt{13}-way \texttt{Slot P} dual-orthogonal closure (\texttt{q24\_raw\_dist\_p = 0}, \texttt{prov\_p > prov\_o}, \texttt{crc\_p = 0xf4aaf87f}), \texttt{720/720} cold-reboot rounds (\texttt{12/12} runs), and \texttt{111} Quad-Stack / \texttt{155} total choice-free \texttt{Lean 4.36.0} theorems ($I_1 = 128\,\mu\text{J}$ \texttt{est\_j}). No fabricated citations.
+    \textbf{Measurement.} Research paper, open topic, not a journal final. Reports live physical hardware-in-the-loop consensus under a \texttt{GC}-minimized \texttt{43-PD} + \texttt{3-VM} (\texttt{3.81 MiB}, \texttt{1,323} \texttt{CapDL} objects, \texttt{28} zero-write passive gates, \texttt{+0} Ring-0 \texttt{LoC}) \texttt{seL4 Microkit 2.1.0} hypervisor (\texttt{Horizon waiOS-H65 @ db58d86 / 0166305}): \texttt{PD \#35} (\texttt{0x88CF WAIOSMEM}) \texttt{6}-engine / \texttt{9}-path \texttt{0}-bit lockstep on \texttt{Qualcomm QCM6490} (zero-copy FastRPC \texttt{rpcmem DMA-BUF} \texttt{4,096 B} \texttt{fd = 6} across \texttt{6} \texttt{QnnMem\_register} handles in a \texttt{3}-graph shared \texttt{QnnContext .bin} \texttt{numGraphs = 3}, \texttt{51 = 17$\times$3} ops, \texttt{37,944 B}, \texttt{CRC 0x55ae981c}, \texttt{2,182 $\mu$s} vs.\ \texttt{4,565 $\mu$s} = \texttt{2.09$\times$} faster + \texttt{VK\_EXT\_external\_memory\_dma\_buf} \texttt{0} CPU \texttt{memcpy} into \texttt{Adreno 643} \texttt{GL\_KHR\_shader\_subgroup\_ballot} \texttt{0xe269964f} \texttt{17+15=32}, \texttt{scan\_s9 = 1337}, inside an Epoch-6 \texttt{0}-hop \texttt{1,024 B} \texttt{8}-capsule \texttt{WAIOSWG6} \texttt{1,400 B < 1,472 B} Wi-Fi \texttt{MTU}), \texttt{PD \#36} (\texttt{0x88D0 WAIOSTSN}) hexa-epoch \texttt{OSPI0 AES-128} (\texttt{Key1..Key6}, \texttt{keyrot6 = 0x83061091}) + \texttt{10}-stage \texttt{Arm Vela 5.2.0} (\texttt{34} ops, \texttt{16,768} \texttt{MAC}s, \texttt{0\%} \texttt{CPU} fallback) + \texttt{Synopsys DWMAC4} hardware \texttt{TSN QoS} gate-schedule window (\texttt{MTL\_TxQ0\_Op\_Mode = 0x0007000a}, \texttt{PPS0\_Interval = 199,999}, \texttt{PPS0\_Width = 99,999}, \texttt{12 $\times$ 142 B = 1,704 B} \texttt{J28} burst) on \texttt{Alif DK-E7}, \texttt{14}-way \texttt{Slot Q} tri-orthogonal closure (\texttt{0xC800}, \texttt{prov\_q > prov\_p > prov\_o}, \texttt{q24\_raw\_dist\_q = 0}), \texttt{744/744} cold-reboot rounds (\texttt{12/12} runs), and \texttt{115} Quad-Stack / \texttt{189} total \texttt{WaiosProofs} choice-free \texttt{Lean 4.36.0} theorems ($I_1 = 128\,\mu\text{J}$ \texttt{est\_j}). No fabricated citations.
   }%
 }
 
@@ -194,7 +194,7 @@
 \noindent{\color{openieAmber}\vrule width 3pt}\hspace{8pt}%
 \parbox{\dimexpr\linewidth-11pt\relax}{%
   \small\itshape\color{openieSlate}%
-  Uniting a garbage-collection-minimized 41-protection-domain, 3-virtual-machine (3.75-mebibyte) seL4 Microkit hypervisor with multi-graph Qualcomm mobile system-on-chip (QCM6490) QnnContext binary caching and Wave-128 cooperative subgroup prefix-scans, penta-epoch hardware-encrypted execute-in-place (XIP) nine-stage dual-Ethos-U55 neural cores, bidirectional Layer-2 precision time servoing and pulse-per-second target-time 0 (PPS0) hardware triggering, dual-orthogonal Slot P sub-lattice closure, and 111 Quad-Stack (155 total) choice-free Lean 4.36.0 theorems under exact 128-microjoule conservation.
+  Uniting a garbage-collection-minimized 43-protection-domain, 3-virtual-machine (3.81-mebibyte) seL4 Microkit hypervisor with zero-copy DMA-BUF 3-graph Qualcomm QCM6490 QnnContext sharing and subgroup-ballot consensus, hexa-epoch hardware-encrypted execute-in-place (XIP) ten-stage dual-Ethos-U55 neural cores, Time-Sensitive Networking (TSN) hardware gate-schedule windows over PPS0 precision time, tri-orthogonal 14-way Slot Q sub-lattice closure, and 115 Quad-Stack (189 total WaiosProofs) choice-free Lean 4.36.0 theorems under exact 128-microjoule conservation.
 }
 \vspace{6pt}
 
@@ -1747,6 +1747,54 @@ objs, \textbf{\texttt{26} zero-write gates}),
 \texttt{sel4\_l0\ =\ 0xa35e25371dd76122}, \texttt{I1\ =\ 128\ µJ} \\
 \end{longtable}
 }
+
+\subsubsection{\texorpdfstring{6.5 \texttt{waiOS-H65} (\texttt{@\ db58d86} /
+\texttt{0166305}): Zero-Copy FastRPC \texttt{DMA-BUF} \texttt{3}-Graph
+\texttt{QnnContext}, \texttt{Adreno\ 643} \texttt{SubgroupBallot},
+\texttt{Synopsys\ DWMAC4} Hardware \texttt{TSN\ QoS} \texttt{10}-Stage
+\texttt{Vela\ 5.2.0}, \texttt{14}-Way \texttt{Slot\ Q} Closure, and
+\texttt{43}-PD \texttt{3.81\ MiB}
+\texttt{seL4}}{6.5 waiOS-H65 (@ db58d86 / 0166305): Zero-Copy FastRPC DMA-BUF 3-Graph QnnContext, Adreno 643 SubgroupBallot, Synopsys DWMAC4 Hardware TSN QoS 10-Stage Vela 5.2.0, 14-Way Slot Q Closure, and 43-PD 3.81 MiB seL4}}\label{waios-h65}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{\texttt{PD\ \#35} (\texttt{0x88CF} \texttt{WAIOSMEM}) ---
+  \texttt{QCM6490} Zero-Copy FastRPC \texttt{rpcmem\ DMA-BUF}
+  (\texttt{4,096\ B}, \texttt{fd\ =\ 6}) + \texttt{3}-Graph Shared
+  \texttt{QnnContext} + \texttt{SubgroupBallot}:} Shares \texttt{6}
+  \texttt{QnnMem\_register} (\texttt{QNN\_MEM\_TYPE\_ION}) handles across
+  \texttt{numGraphs\ =\ 3} (\texttt{51\ =\ 17\ ×\ 3} ops, \texttt{37,944\ B},
+  \texttt{CRC\ 0x55ae981c}, \textbf{\texttt{2,182\ µs} vs.\ \texttt{4,565\ µs} =
+  \texttt{2.09×} faster}) and imports zero-copy into \texttt{Adreno\ 643} via
+  \texttt{VK\_EXT\_external\_memory\_dma\_buf} (\texttt{0} CPU \texttt{memcpy}),
+  fused with \texttt{GL\_KHR\_shader\_subgroup\_ballot} (\texttt{0xe269964f},
+  \texttt{17\ +\ 15\ =\ 32}, \texttt{scan\_s9\ =\ 1337}) inside an Epoch-6
+  \texttt{0}-hop \texttt{1,024\ B} \texttt{8}-capsule tunnel
+  (\texttt{1,400\ B\ <\ 1,472\ B} Wi-Fi \texttt{MTU}).
+\item
+  \textbf{\texttt{PD\ \#36} (\texttt{0x88D0} \texttt{WAIOSTSN}) ---
+  \texttt{Alif\ Ensemble\ E7} Hexa-Epoch \texttt{OSPI0\ AES-128},
+  \texttt{10}-Stage \texttt{Arm\ Vela\ 5.2.0}, and \texttt{Synopsys\ DWMAC4}
+  Hardware \texttt{TSN\ QoS} Window:} Rotates \texttt{6} key slots
+  (\texttt{Key1..Key6}, \texttt{keyrot6\ =\ 0x83061091}), executes \texttt{34}
+  NPU ops (\texttt{16,768} \texttt{MAC}s, \texttt{0\%} CPU fallback), and gates
+  a \texttt{12\ ×\ 142\ B\ =\ 1,704\ B} \texttt{J28} Layer-2 burst via
+  \texttt{MTL\_TxQ0\_Op\_Mode\ =\ 0x0007000a} (\texttt{PPS0\_Interval\ =\ 199,999},
+  \texttt{PPS0\_Width\ =\ 99,999}).
+\item
+  \textbf{\texttt{14}-Way Tri-Orthogonal \texttt{JOUARENA} \texttt{Slot\ Q}
+  Closure (\texttt{0xC800}) \& \texttt{43}-PD \texttt{3.81\ MiB}
+  \texttt{seL4}:} Closes Epoch-31 provenance (\texttt{prov\_q\ >\ prov\_p\ >\ prov\_o},
+  \texttt{q24\_raw\_dist\_q\ =\ 0}, \texttt{O(1)} co-rollback) under
+  \texttt{I1\ =\ 128\ µJ} across \texttt{1,323} \texttt{CapDL} objects,
+  \textbf{\texttt{28} zero-write passive gates}, \textbf{\texttt{744/744}
+  cold-reboot rounds (\texttt{12/12} dual-boot runs)}, \texttt{+0} Ring-0
+  \texttt{LoC}, and \textbf{\texttt{115} Quad-Stack / \texttt{189} total
+  \texttt{WaiosProofs} choice-free \texttt{Lean\ 4.36.0} theorems}
+  (Theorems \texttt{\#112..\#115}).
+\end{enumerate}
 
 \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
 

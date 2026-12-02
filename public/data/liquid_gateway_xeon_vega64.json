@@ -1,0 +1,94 @@
+{
+  "host_label": "imac-pro-xeon-vega64",
+  "bound_addr": "127.0.0.1:50979",
+  "studio_html_bytes": 7525,
+  "composer_scanned_combinations": 33600,
+  "sel4_pd_proof": {
+    "pd_argmax_class": 0,
+    "butterfly_output_digest_hex": "c8a89b2d3cca8f9a8443b04e804b43c0ec0637c05a4945791f7f5864a0252966",
+    "rogue_badge_blocked": true,
+    "iommu_rogue_write_blocked": true,
+    "iommu_oob_read_blocked": true,
+    "cinder_i1_conserved": true,
+    "scrubbed_bytes_on_revoke": 5696,
+    "arena_post_revoke_all_zero": true
+  },
+  "traces": [
+    {
+      "label": "1_openai_cold_warmup",
+      "http_status": 200,
+      "x_liquid_mode": "cold_dense_solidify",
+      "engine_latency_ns": 1293943,
+      "measured_uj": 0,
+      "output_blake3": "3c3803c81b45ef834cd2cea59f272e9ad8555ce575fbbb6273c3aa765dfec418",
+      "receipt_sig_prefix": "72c4503a3f3ed7eeefd6ceac730f19a8"
+    },
+    {
+      "label": "2_openai_auto_solidify",
+      "http_status": 200,
+      "x_liquid_mode": "cold_dense_solidify",
+      "engine_latency_ns": 92529024,
+      "measured_uj": 0,
+      "output_blake3": "3c3803c81b45ef834cd2cea59f272e9ad8555ce575fbbb6273c3aa765dfec418",
+      "receipt_sig_prefix": "12d84c6fdb3bd0c53f53694a2f0357e3"
+    },
+    {
+      "label": "3_openai_hot_mill_core",
+      "http_status": 200,
+      "x_liquid_mode": "solidified_mill_core",
+      "engine_latency_ns": 109912,
+      "measured_uj": 0,
+      "output_blake3": "fd92f56f8847c7de95aecb0200a7ed81e437d694c87fb6ed75ffa2963006b8de",
+      "receipt_sig_prefix": "9ceed4a4931c1fb3fa687ad36c50e420"
+    },
+    {
+      "label": "4_openai_future_present_speculative_commit",
+      "http_status": 200,
+      "x_liquid_mode": "future_present_speculative_commit",
+      "engine_latency_ns": 3947,
+      "measured_uj": 0,
+      "output_blake3": "37cc3c060afe5b883167c4feea485b185cd3e76ced5571f5fd196373854f3b6e",
+      "receipt_sig_prefix": "8225652fe69bedd3baba9cbb7fa5e7ea"
+    }
+  ],
+  "taped_out_die": {
+    "spec": {
+      "chip_name": "IS-Hyperion-X1-Liquid",
+      "bridge_level": "Fused",
+      "ternary_lut_tiles": 64,
+      "butterfly_attention_units": 16,
+      "pim_engram_shards": 32,
+      "quantum_qubits": 24,
+      "unified_sls_memory_gib": 512,
+      "cinder_power_envelope_watts": 120
+    },
+    "active_paradigms": [
+      "StreamDeterministic",
+      "SpatialDataflow",
+      "PhotonicButterfly",
+      "ProcessInMemory",
+      "StateVectorQuantum"
+    ],
+    "all_paradigms_bridge_viable": true,
+    "effective_logical_tops": 17152,
+    "quantum_partition_bytes": 268435456,
+    "die_mask_blake3_hex": "8d3cf0aff7c263976c60fbe6b63b56986d41fdc43a564e01112e894572043793"
+  },
+  "final_telemetry": {
+    "host_label": "imac-pro-xeon-vega64",
+    "gpu_adapter": "AMD Radeon Pro Vega 64 [metal] (0000:0000, discrete)",
+    "total_requests": 10,
+    "speculative_commits": 1,
+    "mill_core_hits": 1,
+    "cold_solidifications": 1,
+    "solidified_mill_cores": 1,
+    "cinder_i1_conserved": true
+  },
+  "cold_to_mill_core_speedup_x100": 1177,
+  "cold_to_speculative_speedup_x100": 32782,
+  "suite_receipt": {
+    "body_json": "{\"version\":1,\"device_pubkey_hex\":\"8fe453091d7742a8c8119f548849337bb1822a870ebefb9ab6bcce106bf3f66b\",\"host_label\":\"imac-pro-xeon-vega64\",\"arch_os\":\"x86_64-macos\",\"work_class\":\"Route\",\"fabric_locus\":\"CpuScalar\",\"bundle_digest_hex\":\"8d3cf0aff7c263976c60fbe6b63b56986d41fdc43a564e01112e894572043793\",\"input_digest_hex\":\"3c3803c81b45ef834cd2cea59f272e9ad8555ce575fbbb6273c3aa765dfec418\",\"output_digest_hex\":\"37cc3c060afe5b883167c4feea485b185cd3e76ced5571f5fd196373854f3b6e\",\"window_ns\":[1796184360603145000,1796184360977464000],\"elapsed_ns\":374321264,\"measured_uj\":0,\"estimated_uj\":0,\"provenance\":\"CalibratedEstimator\",\"rail_detail\":\"estimator_only(no_hw_counter)\",\"entropy_ledger\":{\"h_proc_milli_bits\":0,\"h_res_milli_bits\":0,\"h_ans_milli_bits\":256000,\"verified_correct\":true},\"kappa_nj_per_correct_bit\":3,\"compliance_assertions\":[\"LIQUID_OPENAI_HTTP_GATEWAY_MILL_CORE_AND_SPECULATIVE_COMMIT_VERIFIED\",\"INVISIBLE_INFRASTRUCTURE_TAPEOUT_HTTP_COMPATIBLE\",\"LIQUID_VIRTUAL_FOUNDRY_STUDIO_AND_SEL4_MICROKIT_PD_VERIFIED\"]}",
+    "blake3_hex": "bb072341be8ec40b295e3a226c16cfa9c519b37be3fd04ee343eda910e6e6f3a",
+    "ed25519_sig_hex": "316c486eb8ecda682c07078ec9f2372cb11987d4b40cdd4b7fa3fb70f316e46dad5d58f809b2671737ca3945dcc59b410a9fc5641ca430325c23a76dd5ad190a"
+  }
+}

@@ -58,20 +58,20 @@ const PIPELINES = [
   },
   {
     id: 'cascade',
-    short: '4 · Form + UCB v1.0 + Lux',
-    name: 'Constellation + UCB v1.0.0 (@ ca77ed8) + Lux + 6-Gear Thermodynamic Cascade',
-    tag: 'OpenIE Clean-Room Core · UCB v1.0.0 (ucb-hourglass) · Lux · JouleDB v0.35.0 · Scholar v84',
+    short: '4 · Form + UCB v1.2 + Lux',
+    name: 'Constellation + UCB v1.2.0 (@ 478b769) + Lux + 6-Gear Thermodynamic Cascade',
+    tag: 'OpenIE Clean-Room Core · UCB v1.2.0 (17 crates · ucb-cospan · ucb-fabric) · Lux · JouleDB v0.36.0 · Scholar v86',
     accent: 'emerald',
-    goal: 'Automate code & UI development and maintenance with 0 escaped admissions and shrinking marginal joules.',
-    stochasticSurface: 'Cold-start uncovered residual only (G3 FormJEPA world model → G4/G5 proposers), crystallized to G0',
-    soundness: '512/512 N64 & 0/200 Kit #8 mutant kill (Spec ⊥ Impl); ucb-hourglass 4/4 GAP closure + 400/400 float parity; ~309 µs/screen 0-LLM Lux UI gate (94.3% auto-fix)',
-    discovery: '100% SWE-sweep precision/recall (12/12 CoW auto-repaired at 0 LLM tokens, ucb-sweep); 98.46% GE-H6 fault recall; 128/128 JouleDB stances kept',
-    energy: '9.17 nJ net dynamic G0 vs. 0.357 J RepoFormJepa on Thor INA3221 measured_j (38.9M× drop); FormJEPA fabric schedule 69.75 J → 12.23 J (5.71× lower measured_j)',
+    goal: 'Automate code, UI & physical-AI pipelines from keystroke to 1 kHz control with 0 escaped admissions and shrinking marginal joules.',
+    stochasticSurface: 'Cold-start uncovered residual only (G3 HierFormJepa Q16.16 airlock → G4/G5 proposers), refused on 1 kHz WCET control paths & crystallized to G0',
+    soundness: 'Sub-16 ms edit-time LSP (0 escaped errors) + ucb-cospan SI/wire/handle linker (Mars Orbiter & Ariane 5 caught) + 512/512 mutant kill + N=64 Lean MDL proof + ~309 µs Lux gate',
+    discovery: '100% SWE-sweep precision/recall (12/12 CoW auto-repaired at 0 LLM tokens); 98.46% GE-H6 fault recall; honest Proposition E4 (3/384 = 0.78% cold brownfield vs 81.7% post-structuring)',
+    energy: '9.17 nJ/act G0 vs. 360.99 mJ/act 500 Hz HIL cert on Jetson Thor TI INA3221 measured_j; FormJEPA fabric schedule 69.75 J → 12.23 J (5.71× lower TI INA238 measured_j)',
     stages: [
-      { step: '01 · N64 Lift & JouleDB v0.35.0', detail: '270 grammars → 131 constructs + 64-atom N64 u64 + 27-format CAS (4.20s TPC-H SF=10, 112 MCP)' },
-      { step: '02 · 6-Gear Cascade + Scholar v84', detail: 'G0 De Bruijn lookup + Scholar v84 (ucb-form v1.0.0, 69 MCP, 13 v0.58.0 SDKs) → G1..G5' },
-      { step: '03 · Spec ⊥ Impl + Lux Gate', detail: '512/512 EARS mutant kill + ~309 µs/screen Lux UI gate (DTCG/Figma/Penpot/DESIGN.md/A2UI 1.0)' },
-      { step: '04 · ucb-hourglass & 5-Target Omni', detail: '4-ISA + Wasm32 + WebGPU WGSL 5th target (80/80 vectors, 400/400 float) + cleanroom-receipt/1' },
+      { step: '01 · Sub-16 ms LSP & 286 Grammars', detail: '286 Tree-sitter grammars → 131 constructs + N=64 MDL basis + JouleDB v0.36.0 (35-format CAS, 1.52s TPC-H SF=10, 116 MCP)' },
+      { step: '02 · ucb-cospan v1.1.0 Linker', detail: 'SI unit/scale/range cospans (Mars Orbiter & Ariane 5), Vest wires, WIT linear handles & JouleContract v0.8.0' },
+      { step: '03 · HierFormJepa Airlock + Lux Gate', detail: 'Proposer-independent Q16.16 replay airlock + 512/512 Spec ⊥ Impl mutant kill + ~309 µs Lux A2UI 1.0 gate' },
+      { step: '04 · ucb-fabric R1–R5 & 1 kHz WCET', detail: '1 kHz WCET gear gate refusing proposer jitter, ISO/TS 15066 robotic cell cert, ucb-hourglass & 5-Target Omni' },
     ],
   },
 ];
@@ -79,54 +79,54 @@ const PIPELINES = [
 const LEVERAGE_POINTS = [
   {
     num: '01',
-    title: 'Pre-Admission Code & UI Gates (UCB v1.0.0 Crucible + Lux ~309 µs Gate)',
-    badge: 'UCB v1.0.0 (@ ca77ed8) · Lux · Kits #8 & #17',
+    title: 'Keystroke-to-Link Gates (Sub-16 ms LSP + ucb-cospan + UCB v1.2.0 + Lux)',
+    badge: 'UCB v1.2.0 (@ 478b769) · 17 Crates · Kits #8, #17 & #20',
     plain:
-      'Never let the same model context write both the code and the test that grades it—and never ship AI-generated UI screens without a deterministic design-system check.',
+      'Catch semantic, dimensional, wire-framing, and design-system defects at edit and link time—never letting the same model context grade its own code.',
     receipt:
-      'Arm A shared-context specs admit 199/200 (99.50%) broken AST mutants; UCB v1.0.0 (@ ca77ed8) isolated EARS oracles kill 512/512 (100.0%) semantic mutants, refuse 64/64 vacuous specs, and close all 4 lower-waist GAP classes via ucb-hourglass (+ WebGPU WGSL 5th target). On UI surfaces, lux-gate checks DTCG, Figma, Penpot, DESIGN.md, and A2UI 1.0 rules in ~309 µs/screen with 0 LLM calls (0/50 false blocks, 94.3% deterministic auto-fix).',
+      'Arm A shared-context specs admit 199/200 (99.50%) broken AST mutants; UCB v1.2.0 (@ 478b769, 17 #![no_std] crates) combines sub-16 ms zero-escaped-error edit-time LSP, ucb-cospan link-time SI/Vest/WIT checks (catching Mars Orbiter lbf·s→N·s & Ariane 5 overflow), 512/512 EARS mutant kill, Lean 4.36.0 N=64 MDL optimality (OpenIE.BasisOptimality), and ~309 µs/screen 0-LLM Lux UI verification (94.3% auto-fix).',
     links: [
-      { label: 'Universal Coding Basis →', href: '/papers/universal-coding-basis/' },
-      { label: 'Try Lab #17 (N64 & Lux) →', href: '/tutorials/?lab=lab-17-n64-basis-lux-gate' },
+      { label: 'Universal Coding Basis (v1.2.0) →', href: '/papers/universal-coding-basis/' },
+      { label: 'Try Lab #19 (Cospan, Fabric & MDL) →', href: '/tutorials/?lab=lab-19-ucb-cospan-fabric-mdl' },
     ],
   },
   {
     num: '02',
     title: 'Canonical & Morphic Memory vs. Token Re-Read Bloat',
-    badge: 'JouleDB v0.35.0 · Scholar v84 · Kit #10',
+    badge: 'JouleDB v0.36.0 · Scholar v86 · Kit #10',
     plain:
-      'Instead of re-reading 85% unchanged text files on every prompt, store verified functions by variable-free structure and index engineering artifacts in a 27-format content-addressed lakehouse.',
+      'Instead of re-reading 85% unchanged text files on every prompt, store verified functions by variable-free structure and index engineering artifacts in a 35-format content-addressed lakehouse.',
     receipt:
-      'De Bruijn nameless hashing hits 0/500 & 0/640 rename collisions and avoids 167.8×–448.5× warm compile reported_j. JouleDB v0.35.0 unites a 27-format CAS, 4.20s TPC-H SF=10 execution, 112 MCP tools, and 10,240-bit morphic basins (74.90 µJ/distinction reported_j) alongside Scholar v84 (ucb-form v1.0.0, 69-tool MCP, 13 v0.58.0 SDKs).',
+      'De Bruijn nameless hashing hits 0/500 & 0/640 rename collisions and avoids 167.8×–448.5× warm compile reported_j. JouleDB v0.36.0 unites a 35-format CAS, 1.52 s TPC-H SF=10 execution, 116 MCP tools, and 10,240-bit morphic basins (74.90 µJ/distinction reported_j) alongside Commons Scholar v86 (v0.60.0).',
     links: [
       { label: 'RCE Compile Study →', href: '/papers/rce-compile/' },
-      { label: 'Kit #10 & #17 Receipts →', href: '/replication/' },
+      { label: 'Kit #10 & #20 Receipts →', href: '/replication/' },
     ],
   },
   {
     num: '03',
-    title: 'Unprompted Discrepancy Surfacing (Closing SWE-sweep at 0 Tokens)',
-    badge: 'ucb-sweep · GE-H6 · JouleDB',
+    title: 'Unprompted Discrepancy Surfacing & Honest Brownfield Boundary (Proposition E4)',
+    badge: 'ucb-sweep · GE-H6 · Kit #19 (@ fab4cf5)',
     plain:
-      'Production maintenance cannot wait for a user bug report to point to the right file. Explicit N64 dual defect obligations, state-event contracts, and contradiction-preserving memory surface hidden conflicts automatically.',
+      'Explicit N64 dual defect obligations surface multi-file conflicts at 0 tokens once structured—while transparently measuring the upfront structuring barrier on cold brownfield repositories.',
     receipt:
-      'Across UCB v1.0.0’s 20-workspace multi-file benchmark, ucb-sweep hits 100.0% recall & 100.0% precision (0 false alarms) and CoW-repairs 12/12 workspaces at 0 LLM tokens; static Form manifests catch 98.46% of 130 interface faults (GE-H6); JouleDB non_arbiter=true preserves 128/128 opposing stances (+61.18σ).',
+      'Post-structuring workspaces hit 100.0% SWE-sweep precision/recall (12/12 CoW auto-repaired at 0 LLM tokens) and 81.7% (245/300) G0/G1 closure (Kit #18); conversely, Proposition E4 (Kit #19 @ fab4cf5) measures 3/384 = 0.78% cold brownfield G0/G1 transfer across 32 unstructured GitHub repos (8.11% on single-statement PRs), quantifying why upfront structuring is essential.',
     links: [
-      { label: 'Language Constellation →', href: '/constellation/' },
+      { label: 'Language Constellation (286 Grammars) →', href: '/constellation/' },
       { label: 'Universal Coding Basis →', href: '/papers/universal-coding-basis/' },
     ],
   },
   {
     num: '04',
-    title: 'Deterministic Spine with Shrinking Neural Residual',
-    badge: 'rce @ 258cbb11 · lut-adapt v3.7',
+    title: 'Proposer-Independent Airlock & 1 kHz Physical-AI Gear Gate',
+    badge: 'ucb-fabric v1.2.0 · HierFormJepa Q16.16 · lut-adapt v3.7',
     plain:
-      'Keep developers in Rust, Python, TypeScript, Go, or C, lift under the hood into one canonical Form, and compile hot repeating decisions downward into microsecond and nanojoule lookup tables.',
+      'Gate every neural proposal through a deterministic Q16.16 replay airlock, refuse stochastic jitter on 1 kHz physical-AI control paths, and crystallize solved decisions into nanojoule lookups.',
     receipt:
-      '1,280/1,280 (100.0%) CapSandbox G0 stdlib closure & 24/24 Rosetta Code polyglot holdout (@ 258cbb11); Jetson Thor TI INA3221 measured_j drops 38.9M× from cold RepoFormJepa (0.357 J net dynamic) to G0 lookup (9.17 nJ net dynamic); lut-adapt v3.7 closes 183/183 (100.0%) ARC-AGI-3 levels across 25/25 games in 64 KB SRAM & 168.31 MB enwik9.',
+      'HierFormJepa (Q16.16) proposer-independent airlock + ucb-fabric R1–R5 enforce a 1 kHz WCET gear gate and ISO/TS 15066 robotic cell certification; on Jetson Thor TI INA3221 measured_j, crystallized G0 lookup runs at 9.17 nJ/act vs. 360.99 mJ/act 500 Hz HIL certification & 0.357 J RepoFormJepa (38.9M× drop).',
     links: [
       { label: 'FormJEPA Paper →', href: '/papers/rce-form-jepa/' },
-      { label: 'LUT-Adapt v3.7 →', href: '/papers/lut-adapt/' },
+      { label: 'Try Lab #19 →', href: '/tutorials/?lab=lab-19-ucb-cospan-fabric-mdl' },
     ],
   },
 ];
@@ -144,28 +144,28 @@ const TAXONOMY_ROWS = [
     'Autoregressive LLM (SFT + GRPO/DAPO RL) on every turn',
     'SMT (Z3), SyGuS/CEGIS, egg e-graphs, KLEE',
     'LLM + CFG masks (SchemaGuard), solver pruning (Gordian), LST recipes',
-    '6-Gear cascade: G0 De Bruijn + JouleDB → G1 RCE-VC → G2 e-graph → G3 FormJEPA → G4/G5 LLM',
+    '6-Gear cascade: G0 De Bruijn + JouleDB v0.36.0 → G1 RCE-VC → G2 e-graph → G3 HierFormJepa Q16.16 → G4/G5 LLM',
   ],
   [
     'Verification Spine',
     'Shared-context unit tests (199/200 mutant escape in Kit #8)',
     'Deductive rules, SMT unsat cores, bounded unrolling',
     '100% grammar/schema validity + deterministic LST rewrites',
-    'Spec ⊥ Impl + 100% AST Mutant Gate (0/200) + 1.04 µs M3 Wasm gate + 5,393 6-kernel Lean 4 proofs',
+    'Sub-16 ms LSP + ucb-cospan SI/wire/handle linker + Spec ⊥ Impl (512/512) + 1 kHz WCET gate + N=64 Lean MDL proof',
   ],
   [
     'Energy Trajectory',
     'Flat O(N · T_ctx): ~85% input re-read on every run',
     '0 neural tokens; exponential solver CPU past small bounds',
     '91%–96% token cut & 45.22× Zen 5 RAPL reported_j gate cut',
-    'Cold synthesis once (0.357 J net Thor INA3221 measured_j); repeats at 9.17 nJ net G0 (38.9M× cut)',
+    '9.17 nJ/act G0 vs. 360.99 mJ/act 500 Hz HIL cert & 0.357 J cold synthesis on Thor TI INA3221 measured_j',
   ],
   [
     'Surface & Standards',
     'Per-language prompt wrappers & cloud token APIs',
     'Single-language formal DSLs (SMT-LIB, SyGuS-IF)',
     'Mainstream languages via per-ecosystem AST plugins',
-    '270 verified grammars (/constellation/) + Apache-2.0 Wasmtime, MLIR/CIRCT, OTel & COSE_Sign1 + 4 ISAs',
+    '286 verified grammars (/constellation/) across 17 #![no_std] UCB v1.2.0 crates + Wasmtime, MLIR/CIRCT, OTel & 5 Omni targets',
   ],
 ];
 
@@ -223,7 +223,7 @@ const LIFECYCLE_STAGES = [
     short: '7 · Dark Sweep',
     title: 'Stage 7 · Unattended Dark Maintenance & Legacy Estates',
     tokenMode: '~4.7% unprompted SWE-sweep bug discovery, 93.75% micro-LLM prefix poisoning, and 75.0% unguarded MCPMark live state corruption.',
-    sovereignMode: '270-grammar /constellation/ lift (incl. COBOL, Fortran, Ada, Verilog, Mercury HLDS) + CoW workspace rollbacks + manifest fault sweeps.',
+    sovereignMode: '286-grammar /constellation/ lift (incl. COBOL, Fortran, Ada, Verilog, Mercury HLDS) + CoW workspace rollbacks + manifest fault sweeps.',
     receipt: '0.00% MCPMark live state corruption; 100.0% 1,000-step Vending-BALROG survival (99.82% LUT6 share); 98.46% interface fault recall (GE-H6).',
   },
   {
@@ -278,7 +278,7 @@ const FALSIFIERS = [
   [
     'SAP-F1 · External Shunt Amortization',
     'An independent external lab under calibrated DC rail shunts (measured_j, <= 5.0% idle drift) observes no finite crossing horizon N* against a stateless token loop on a realistic Zipf maintenance stream.',
-    'Supported internally at 29.86× Thor INA3221/INA238 & 21.61× KV260 INA260 (@ 6a22dee); third-party external lab shunt runs open (/replication/).',
+    'Supported internally at 29.86× Jetson Thor TI INA3221 & 21.61× KV260 INA260 (@ 6a22dee); third-party external lab shunt runs open (/replication/).',
   ],
   [
     'SAP-F2 · Unprompted Multi-File Discovery',
@@ -293,7 +293,7 @@ const FALSIFIERS = [
   [
     'SAP-F4 · Polyglot Live Editor Immersion',
     'Generated LSP/DAP/tree-sitter adapters backed by G0 competence breach <= 16 ms interactive keystroke latency or leak runtime errors when scaled across async/heap multi-crate workspaces.',
-    '52-edit Rust prototype verified (0 escaped runtime errors) + 14-editor rce-lsp; full 270-grammar live-IDE diagnostics-on-type open.',
+    'Sub-16 ms zero-escaped-error edit-time LSP verified in ucb-fabric v1.2.0 + 52-edit Rust prototype + 14-editor rce-lsp; full 286-grammar multi-crate async IDE scaling open.',
   ],
   [
     'SAP-F5 · Autoformalization Spec Vacuity',
@@ -313,12 +313,12 @@ const FALSIFIERS = [
   [
     'SAP-F8 · Legacy Lifting & Sovereign Air-Gap Parity',
     'Lifted COBOL/Fortran/PL-I/C batch modules diverge on production replay logs (e.g., COMP-3 decimal rounding) or require outbound network sockets during G0–G4 synthesis.',
-    '270 grammars at 100% named-node coverage, Mercury HLDS 6/6, & 16/16 ucb-legacy modules (128/128 bit-exact) verified; industrial mainframe JCL open.',
+    '286 grammars at 100% named-node projection (ucb-fabric v1.2.0), Mercury HLDS 6/6, & 16/16 ucb-legacy modules (128/128 bit-exact) verified; industrial mainframe JCL open.',
   ],
   [
-    'SAP-F9 · Kepler Corpus-Invariance & 60%–80% Real-Workload G0/G1 Coverage',
-    'Once a functional Form covers a domain, doubling raw training-corpus tokens materially improves verified pass rate or joules—OR post-structuring G0/G1 task resolution falls below 60%–80% on real repositories.',
-    'Registered in Kit #18 (/papers/residual-fabric-utilization/): tests functional-form invariance vs. corpus size and audits real-repo G0/G1 coverage.',
+    'SAP-F9 · Kepler Corpus-Invariance & Proposition E4 Cold Brownfield vs. Post-Structuring Boundary',
+    'Once a functional Form covers a domain, doubling raw training-corpus tokens materially improves verified pass rate or joules—OR cold unstructured brownfield PRs falsely claim high G0/G1 closure without upfront C_struct.',
+    'Kit #18 post-structuring hits 81.7% (245/300) G0/G1 (0.0% delta under 10× corpus), whereas Proposition E4 (Kit #19 @ fab4cf5) transparently records 3/384 = 0.78% cold brownfield G0/G1 across 32 repos (8.11% single-statement PRs).',
   ],
   [
     'SAP-F10 · Fabric-Utilization Schedule Crystallization (R1–R5)',
@@ -394,16 +394,22 @@ const ld = {
           🧭 Residual &amp; Fabric Map (R1–R5) ↓
         </a>
         <a
-          href="/papers/universal-coding-basis/"
+          href="#ucb-v1-2-lsp-cospan-airlock"
           class="min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-medium px-5 py-3 rounded-full border border-brand-amber/50 bg-brand-amber/[0.08] text-brand-amber no-underline hover:bg-brand-amber/15 transition-all"
         >
-          📐 UCB v1.0.0 (@ ca77ed8) →
+          📐 UCB v1.2.0 (@ 478b769 · LSP + Cospan + Fabric) ↓
+        </a>
+        <a
+          href="/tutorials/?lab=lab-19-ucb-cospan-fabric-mdl"
+          class="min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-medium px-5 py-3 rounded-full border border-emerald-400/45 bg-emerald-500/[0.08] text-emerald-300 no-underline hover:bg-emerald-500/15 transition-all"
+        >
+          🎓 Try Lab #19 (Cospan, Fabric &amp; MDL) →
         </a>
         <a
           href="/tutorials/?lab=lab-18-formjepa-fabric-schedule"
-          class="min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-medium px-5 py-3 rounded-full border border-emerald-400/45 bg-emerald-500/[0.08] text-emerald-300 no-underline hover:bg-emerald-500/15 transition-all"
+          class="min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-medium px-5 py-3 rounded-full border border-brand-border bg-white/[0.04] text-brand-light no-underline hover:text-brand-white transition-all"
         >
-          🎓 Try Lab #18 (FormJEPA Schedule) →
+          🎓 Lab #18 (FormJEPA Schedule) →
         </a>
       </div>
     </div>
@@ -427,7 +433,7 @@ const ld = {
         Explicit Scope &amp; Epistemic Boundary (&sect;3)
       </div>
       <p class="font-body text-sm sm:text-base text-brand-light leading-[1.75] m-0">
-        This program <strong class="text-brand-white">does not claim the ellipse has already been found for all of software</strong>. It claims that the search is for a canonical functional form rather than a denser observation table, that the destination instruction-set machine is known and low-entropy, and that once surface-to-machine lowering closes on measured constructs (<code class="text-brand-cyan">270 / 270</code> grammars), the true open scientific frontier shifts to <a href="/papers/residual-fabric-utilization/" class="text-emerald-300 hover:underline font-semibold">compute-fabric utilization (scheduling, concurrency hazards, cache/clock domains, and novel algorithm architectures)</a>.
+        This program <strong class="text-brand-white">does not claim the ellipse has already been found for all of software</strong>. It claims that the search is for a canonical functional form rather than a denser observation table, that the destination instruction-set machine is known and low-entropy, and that once surface-to-machine lowering closes on measured constructs (<code class="text-brand-cyan">286 / 286</code> Tree-sitter grammars onto the Lean-verified <code class="text-brand-amber">N = 64</code> MDL basis), the true open scientific frontier shifts to <a href="/papers/residual-fabric-utilization/" class="text-emerald-300 hover:underline font-semibold">compute-fabric utilization (scheduling, concurrency hazards, cache/clock domains, and novel algorithm architectures)</a>.
       </p>
     </div>
 
@@ -1006,15 +1012,95 @@ const ld = {
           </div>
         </div>
 
+        <!-- UCB v1.2.0 Keystroke-to-Physical-AI Automation Plane (#ucb-v1-2-lsp-cospan-airlock) -->
+        <div class="pt-7 border-t border-brand-border space-y-5 scroll-mt-24" id="ucb-v1-2-lsp-cospan-airlock">
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+            <div class="min-w-0">
+              <div class="font-mono text-[11px] uppercase tracking-[0.15em] text-brand-amber font-bold mb-1.5">
+                UCB v1.2.0 (@ 478b769) &middot; 17 #![no_std] Crates &middot; Keystroke-to-Physical-AI Plane
+              </div>
+              <h3 class="font-display text-lg sm:text-2xl font-bold text-brand-white m-0">
+                Sub-16 ms Edit-Time <code class="text-brand-cyan text-base sm:text-xl">LSP</code>, <code class="text-brand-amber text-base sm:text-xl">ucb-cospan</code> Linker, <code class="text-emerald-300 text-base sm:text-xl">HierFormJepa</code> Airlock &amp; <code class="text-brand-cyan text-base sm:text-xl">1 kHz</code> <code class="text-brand-cyan text-base sm:text-xl">ucb-fabric</code> Gate
+              </h3>
+            </div>
+            <div class="flex flex-wrap gap-2.5 shrink-0">
+              <a
+                href="/tutorials/?lab=lab-19-ucb-cospan-fabric-mdl"
+                class="min-h-[44px] inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-amber text-[#090b10] font-mono text-xs font-bold no-underline hover:bg-brand-gold transition-colors"
+              >
+                🎓 Try Guided Lab #19 →
+              </a>
+              <a
+                href="/data/basis-optimality.lean"
+                class="min-h-[44px] inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full border border-emerald-400/45 bg-emerald-500/[0.08] text-emerald-300 font-mono text-xs no-underline hover:bg-emerald-500/15"
+              >
+                basis-optimality.lean ↗
+              </a>
+              <a
+                href="/papers/universal-coding-basis/"
+                class="min-h-[44px] inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full border border-brand-border bg-white/[0.03] text-brand-light font-mono text-xs no-underline hover:text-brand-white"
+              >
+                UCB v1.2.0 Paper ↗
+              </a>
+            </div>
+          </div>
+
+          <p class="font-body text-xs sm:text-sm text-brand-light leading-relaxed m-0 max-w-5xl">
+            <strong class="text-brand-white">UCB v1.2.0</strong> (<code class="text-brand-cyan">@ 478b769</code>) closes the software automation pipeline from interactive editor keystrokes down to hard-real-time physical AI across <strong class="text-brand-white">17 <code class="text-brand-cyan">#![no_std]</code> Rust crates</strong> and <strong class="text-brand-cyan">286 measured Tree-sitter grammars</strong>, backed by the zero-axiom <code class="text-emerald-300">Lean 4.36.0</code> <code class="text-brand-light">OpenIE.BasisOptimality</code> proof (<code class="text-emerald-300">mdl_n64_equals_17920</code>):
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 font-mono text-xs">
+            <div class="min-w-0 p-4 rounded-2xl border border-brand-cyan/35 bg-brand-cyan/[0.05]">
+              <div class="text-brand-cyan text-[10.5px] uppercase tracking-[0.12em] font-bold mb-1">1 &middot; Edit-Time LSP</div>
+              <div class="text-brand-white font-bold text-base sm:text-lg">&lt; 16 ms / key</div>
+              <p class="font-body text-xs text-brand-slate leading-relaxed m-0 mt-1.5">
+                Zero-escaped-error replay diagnostics in-editor across <code class="text-brand-cyan">286</code> Tree-sitter grammars before a single build or runtime session starts.
+              </p>
+            </div>
+
+            <div class="min-w-0 p-4 rounded-2xl border border-brand-amber/40 bg-brand-amber/[0.05]">
+              <div class="text-brand-amber text-[10.5px] uppercase tracking-[0.12em] font-bold mb-1">2 &middot; ucb-cospan v1.1.0</div>
+              <div class="text-brand-white font-bold text-base sm:text-lg">SI + Wire + WIT</div>
+              <p class="font-body text-xs text-brand-slate leading-relaxed m-0 mt-1.5">
+                Link-time cospan verifier catches <strong class="text-brand-white">Mars Orbiter</strong> (<code class="text-rose-300">lbf&middot;s &rarr; N&middot;s</code>) &amp; <strong class="text-brand-white">Ariane 5</strong> overflow, plus <code class="text-brand-light">Vest</code> wires &amp; <code class="text-brand-light">WIT</code> linear handles.
+              </p>
+            </div>
+
+            <div class="min-w-0 p-4 rounded-2xl border border-brand-indigo/45 bg-indigo-500/[0.06]">
+              <div class="text-brand-indigo text-[10.5px] uppercase tracking-[0.12em] font-bold mb-1">3 &middot; HierFormJepa Airlock</div>
+              <div class="text-brand-white font-bold text-base sm:text-lg">Q16.16 Replay</div>
+              <p class="font-body text-xs text-brand-slate leading-relaxed m-0 mt-1.5">
+                Proposer-independent fixed-point <code class="text-brand-cyan">Q16.16</code> replay airlock quarantining stochastic <code class="text-brand-light">G3/G4</code> proposals behind isolated <code class="text-emerald-300">Spec &perp; Impl</code> gates.
+              </p>
+            </div>
+
+            <div class="min-w-0 p-4 rounded-2xl border border-emerald-400/45 bg-emerald-500/[0.07]">
+              <div class="text-emerald-300 text-[10.5px] uppercase tracking-[0.12em] font-bold mb-1">4 &middot; ucb-fabric R1&ndash;R5</div>
+              <div class="text-emerald-300 font-bold text-base sm:text-lg">1 kHz &middot; 9.17 nJ</div>
+              <p class="font-body text-xs text-brand-slate leading-relaxed m-0 mt-1.5">
+                <code class="text-emerald-300">1 kHz</code> WCET control loop refuses LLM/proposer jitter (<code class="text-emerald-300">9.17 nJ/act</code> <code class="text-brand-light">G0</code> vs. <code class="text-brand-amber">360.99 mJ/act</code> <code class="text-brand-light">500 Hz</code> HIL cert on <code class="text-emerald-300">Jetson Thor TI INA3221</code>).
+              </p>
+            </div>
+
+            <div class="min-w-0 p-4 rounded-2xl border border-rose-400/35 bg-rose-500/[0.05] sm:col-span-2 lg:col-span-1">
+              <div class="text-rose-300 text-[10.5px] uppercase tracking-[0.12em] font-bold mb-1">5 &middot; Proposition E4</div>
+              <div class="text-brand-white font-bold text-base sm:text-lg">0.78% vs. 81.7%</div>
+              <p class="font-body text-xs text-brand-slate leading-relaxed m-0 mt-1.5">
+                Honest boundary: <code class="text-rose-300">3/384 = 0.78%</code> cold brownfield PRs (<code class="text-brand-light">C_struct = 0</code>, <code class="text-brand-light">Kit #19</code>) vs. <code class="text-emerald-300">81.7%</code> (<code class="text-brand-light">245/300</code>) post-structuring (<code class="text-brand-light">Kit #18</code>).
+              </p>
+            </div>
+          </div>
+        </div>
+
         <!-- Versioned Grammar-Coverage Growth Curve -->
         <div class="pt-6 border-t border-brand-border">
           <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
             <span class="font-mono text-[11px] uppercase tracking-[0.15em] text-brand-amber font-bold">
               Versioned Grammar-Coverage Growth Artifact (Zero Invented Metrics on Unmeasured Entries)
             </span>
-            <span class="font-mono text-[11px] text-brand-slate">Auditable in /constellation/data.json</span>
+            <span class="font-mono text-[11px] text-brand-slate">Auditable in /constellation/data.json &amp; ucb-fabric v1.2.0</span>
           </div>
-          <div class="grid grid-cols-2 sm:grid-cols-5 gap-3 font-mono text-xs">
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 font-mono text-xs">
             <div class="p-3.5 rounded-xl border border-brand-border bg-brand-dark/70">
               <div class="text-brand-gray text-[10px]">Wave 1 Seed</div>
               <div class="text-brand-white font-bold text-sm mt-0.5">185 W1 Forms</div>
@@ -1025,17 +1111,22 @@ const ld = {
               <div class="text-brand-cyan font-bold text-sm mt-0.5">269 Grammars</div>
               <div class="text-brand-slate text-[10.5px]">100% named-node lift</div>
             </div>
-            <div class="p-3.5 rounded-xl border border-emerald-400/40 bg-emerald-500/[0.06]">
-              <div class="text-emerald-300 text-[10px]">Constellation v0.8+</div>
-              <div class="text-emerald-300 font-bold text-sm mt-0.5">270 / 270 Measured</div>
+            <div class="p-3.5 rounded-xl border border-brand-border bg-brand-dark/70">
+              <div class="text-brand-light text-[10px]">Constellation v0.8</div>
+              <div class="text-brand-light font-bold text-sm mt-0.5">270 / 270 Map</div>
               <div class="text-brand-slate text-[10.5px]">+ Mercury HLDS 31/31</div>
+            </div>
+            <div class="p-3.5 rounded-xl border border-emerald-400/45 bg-emerald-500/[0.07]">
+              <div class="text-emerald-300 text-[10px]">UCB v1.2.0 (@ 478b769)</div>
+              <div class="text-emerald-300 font-bold text-sm mt-0.5">286 / 286 Measured</div>
+              <div class="text-brand-slate text-[10.5px]">100% onto 64 MDL atoms</div>
             </div>
             <div class="p-3.5 rounded-xl border border-brand-amber/40 bg-brand-amber/[0.06]">
               <div class="text-brand-amber text-[10px]">Cleanroom v0.9</div>
               <div class="text-brand-amber font-bold text-sm mt-0.5">855 / 855 Linguist</div>
               <div class="text-brand-slate text-[10.5px]">100% active closure</div>
             </div>
-            <div class="p-3.5 rounded-xl border border-brand-border bg-brand-dark/70 col-span-2 sm:col-span-1">
+            <div class="p-3.5 rounded-xl border border-brand-border bg-brand-dark/70">
               <div class="text-brand-gray text-[10px]">Merged Registry</div>
               <div class="text-brand-white font-bold text-sm mt-0.5">12,117 Catalogued</div>
               <div class="text-brand-slate text-[10.5px]">0 guessed entropy/cov</div>
@@ -1130,11 +1221,11 @@ const ld = {
 
         <article class="glass-card p-7 rounded-3xl border border-brand-amber/30">
           <div class="font-mono text-[11px] uppercase tracking-[0.15em] text-brand-amber font-semibold mb-2">
-            The Epistemic Triad &middot; Scholar v84 &leftrightarrow; JouleDB v0.35.0 &leftrightarrow; UCB v1.0.0 + Lux
+            The Epistemic Triad &middot; Scholar v86 &leftrightarrow; JouleDB v0.36.0 &leftrightarrow; UCB v1.2.0 + Lux
           </div>
-          <h3 class="font-display text-xl font-bold text-brand-white mb-3">Prior art, 27-format CAS memory, code &amp; UI gates in one loop</h3>
+          <h3 class="font-display text-xl font-bold text-brand-white mb-3">Prior art, 35-format CAS memory, code, cospan &amp; UI gates in one loop</h3>
           <p class="font-body text-sm text-brand-light leading-[1.75] m-0">
-            <strong class="text-brand-white">Research</strong> (<code class="text-brand-cyan">Scholar v84</code>: <code class="text-brand-light">ucb-form v1.0.0</code>, <code class="text-brand-light">69</code>-tool MCP, <code class="text-brand-light">13 v0.58.0</code> SDKs) feeds <strong class="text-brand-white">Search</strong> (<code class="text-brand-cyan">JouleDB v0.35.0</code>: <code class="text-brand-light">27-format CAS</code>, <code class="text-emerald-300">4.20s TPC-H SF=10</code>, <code class="text-brand-light">112</code> MCP tools, <code class="text-emerald-300">74.90 µJ/distinction reported_j</code>), which drives <strong class="text-brand-white">Coding &amp; Design</strong> (<a href="/papers/universal-coding-basis/" class="text-brand-cyan hover:underline">UCB v1.0.0 @ ca77ed8</a> <code class="text-emerald-300">512/512</code> mutant kill + <code class="text-emerald-300">ucb-hourglass</code> + <code class="text-brand-cyan">WebGPU WGSL</code> 5th target + <code class="text-brand-amber">lux-gate</code> <code class="text-emerald-300">~309 µs/screen</code> <code class="text-brand-light">0</code>-LLM UI gate across <code class="text-brand-light">DTCG/Figma/Penpot/DESIGN.md/A2UI 1.0</code> with <code class="text-emerald-300">94.3%</code> deterministic auto-fix).
+            <strong class="text-brand-white">Research</strong> (<code class="text-brand-cyan">Commons Scholar v86</code>: <code class="text-brand-light">v0.60.0</code>, <code class="text-brand-light">ucb-form</code>) feeds <strong class="text-brand-white">Search</strong> (<code class="text-brand-cyan">JouleDB v0.36.0</code>: <code class="text-brand-light">35-format CAS</code>, <code class="text-emerald-300">1.52 s TPC-H SF=10</code>, <code class="text-brand-light">116</code> MCP tools, <code class="text-emerald-300">74.90 µJ/distinction reported_j</code>), which drives <strong class="text-brand-white">Coding, Link &amp; Design</strong> (<a href="/papers/universal-coding-basis/" class="text-brand-cyan hover:underline">UCB v1.2.0 @ 478b769</a> across <code class="text-brand-light">17</code> crates: sub-16 ms <code class="text-brand-cyan">LSP</code> + <code class="text-brand-amber">ucb-cospan</code> + <code class="text-emerald-300">ucb-fabric 1 kHz</code> + <code class="text-emerald-300">512/512</code> mutant kill + <code class="text-brand-amber">lux-gate</code> <code class="text-emerald-300">~309 µs/screen</code> <code class="text-brand-light">0</code>-LLM UI gate with <code class="text-emerald-300">94.3%</code> deterministic auto-fix).
           </p>
         </article>
       </div>
@@ -1340,36 +1431,39 @@ const ld = {
       <div>
         <div class="font-mono text-[11px] uppercase tracking-[0.16em] text-brand-amber mb-2">Continue Across the Bridge</div>
         <h2 class="font-display text-xl sm:text-2xl font-bold text-brand-white m-0">
-          Inspect the Automation, UCB v1.0.0 &amp; Residual-Fabric notes, try Labs #17–#18, or run the 18 Apache-2.0 kits
+          Inspect the Automation, UCB v1.2.0 &amp; Residual-Fabric notes, try Labs #17–#19, or run the 20 Apache-2.0 kits
         </h2>
       </div>
       <div class="flex flex-wrap gap-3">
-        <a href="/tutorials/?lab=lab-18-formjepa-fabric-schedule" class="min-h-[42px] inline-flex items-center font-mono text-xs font-semibold px-5 py-2.5 rounded-full bg-emerald-400 text-[#05120e] no-underline hover:opacity-90">
+        <a href="/tutorials/?lab=lab-19-ucb-cospan-fabric-mdl" class="min-h-[44px] inline-flex items-center font-mono text-xs font-semibold px-5 py-2.5 rounded-full bg-brand-amber text-[#090b10] no-underline hover:bg-brand-gold">
+          🎓 Lab #19: Cospan, Fabric &amp; MDL →
+        </a>
+        <a href="/tutorials/?lab=lab-18-formjepa-fabric-schedule" class="min-h-[44px] inline-flex items-center font-mono text-xs font-semibold px-5 py-2.5 rounded-full bg-emerald-400 text-[#05120e] no-underline hover:opacity-90">
           🎓 Lab #18: FormJEPA Schedule →
         </a>
-        <a href="/tutorials/?lab=lab-17-n64-basis-lux-gate" class="min-h-[42px] inline-flex items-center font-mono text-xs font-semibold px-5 py-2.5 rounded-full bg-brand-amber text-[#090b10] no-underline hover:bg-brand-gold">
+        <a href="/tutorials/?lab=lab-17-n64-basis-lux-gate" class="min-h-[44px] inline-flex items-center font-mono text-xs font-semibold px-5 py-2.5 rounded-full border border-brand-amber/50 text-brand-amber no-underline hover:bg-brand-amber/10">
           🎓 Lab #17: N64 &amp; Lux →
         </a>
-        <a href="/papers/residual-fabric-utilization/" class="min-h-[42px] inline-flex items-center font-mono text-xs font-semibold px-5 py-2.5 rounded-full border border-brand-cyan/45 text-brand-cyan no-underline hover:bg-brand-cyan/10">
+        <a href="/papers/residual-fabric-utilization/" class="min-h-[44px] inline-flex items-center font-mono text-xs font-semibold px-5 py-2.5 rounded-full border border-brand-cyan/45 text-brand-cyan no-underline hover:bg-brand-cyan/10">
           Residual &amp; Fabric Map →
         </a>
-        <a href="/papers/universal-coding-basis/" class="min-h-[42px] inline-flex items-center font-mono text-xs font-semibold px-5 py-2.5 rounded-full border border-brand-amber/45 text-brand-amber no-underline hover:bg-brand-amber/10">
-          Universal Coding Basis →
+        <a href="/papers/universal-coding-basis/" class="min-h-[44px] inline-flex items-center font-mono text-xs font-semibold px-5 py-2.5 rounded-full border border-brand-amber/45 text-brand-amber no-underline hover:bg-brand-amber/10">
+          Universal Coding Basis (v1.2.0) →
         </a>
-        <a href="/papers/software-automation-pipelines/" class="min-h-[42px] inline-flex items-center font-mono text-xs px-5 py-2.5 rounded-full border border-brand-border text-brand-light no-underline hover:text-brand-white">
+        <a href="/papers/software-automation-pipelines/" class="min-h-[44px] inline-flex items-center font-mono text-xs px-5 py-2.5 rounded-full border border-brand-border text-brand-light no-underline hover:text-brand-white">
           Automation Paper →
         </a>
-        <a href="/constellation/" class="min-h-[42px] inline-flex items-center font-mono text-xs px-5 py-2.5 rounded-full border border-brand-cyan/45 text-brand-cyan no-underline hover:bg-brand-cyan/10">
-          /constellation/ →
+        <a href="/constellation/" class="min-h-[44px] inline-flex items-center font-mono text-xs px-5 py-2.5 rounded-full border border-brand-cyan/45 text-brand-cyan no-underline hover:bg-brand-cyan/10">
+          /constellation/ (286 Grammars) →
         </a>
-        <a href="/liquid-silicon/" class="min-h-[42px] inline-flex items-center font-mono text-xs px-5 py-2.5 rounded-full border border-brand-cyan/45 text-brand-cyan no-underline hover:bg-brand-cyan/10">
-          /liquid-silicon/ →
+        <a href="/liquid-silicon/" class="min-h-[44px] inline-flex items-center font-mono text-xs px-5 py-2.5 rounded-full border border-brand-cyan/45 text-brand-cyan no-underline hover:bg-brand-cyan/10">
+          /liquid-silicon/ (Phases 1&ndash;9) →
         </a>
-        <a href="/hardware-constellation/" class="min-h-[42px] inline-flex items-center font-mono text-xs px-5 py-2.5 rounded-full border border-brand-amber/45 text-brand-amber no-underline hover:bg-brand-amber/10">
-          /hardware-constellation/ →
+        <a href="/hardware-constellation/" class="min-h-[44px] inline-flex items-center font-mono text-xs px-5 py-2.5 rounded-full border border-brand-amber/45 text-brand-amber no-underline hover:bg-brand-amber/10">
+          /hardware-constellation/ (H65) →
         </a>
-        <a href="/replication/" class="min-h-[42px] inline-flex items-center font-mono text-xs px-5 py-2.5 rounded-full border border-emerald-400/45 text-emerald-300 no-underline hover:bg-emerald-500/10">
-          18 Replication Kits →
+        <a href="/replication/" class="min-h-[44px] inline-flex items-center font-mono text-xs px-5 py-2.5 rounded-full border border-emerald-400/45 text-emerald-300 no-underline hover:bg-emerald-500/10">
+          20 Replication Kits →
         </a>
       </div>
     </div>

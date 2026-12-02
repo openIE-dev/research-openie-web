@@ -1,4 +1,4 @@
-/* OpenIE Interactive Tutorials Hub — Lab 18: FormJEPA + Admit_fabric Hardware-Metered Fabric-Schedule Crystallization */
+/* OpenIE Interactive Tutorials Hub — Lab 18: FormJEPA + Admit_fabric Rail-Shunt Fabric-Schedule Crystallization */
 (function () {
   const REG = window.OE_TUTORIALS;
   if (!REG) return;

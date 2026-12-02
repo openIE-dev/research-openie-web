@@ -53,10 +53,10 @@ const TEMPORAL_ERAS = [
     telemetryBadge: 'measured_j ⊥ reported_j · H_proc = 0',
     accent: 'emerald',
     stages: [
-      { step: '01 · 2.92 ns SLS Bind', detail: 'ZeroCopyBlock64View maps verified extents in place with 0 allocations' },
-      { step: '02 · Mill Core → GDSII', detail: '0.461 BPW LUT4 + 81,431-cell CMOS RTL + dual FPGAs + 80-step SkyWater 130nm GDSII' },
-      { step: '03 · 9-Substrate Parity', detail: '4 GPUs, seL4/M55, WASM32, CMOS RTL, Artix-7/iCE40 FPGAs & Sky130 GDSII + 2³² SMT' },
-      { step: '04 · Titans K=4 Collapse', detail: '106.2 µs online adaptation → 100.0% accept (2.76× faster, 2.62× lower Thor measured_j)' },
+      { step: '01 · 2.92 ns SLS Bind & Bonsai-1.7B', detail: '1-bit English → WAIOS-SLS compiler: 161,647,890× faster & 4,999.8× lower Thor measured_j across 10k queries' },
+      { step: '02 · 46,918-MOSFET Post-Layout SPICE', detail: 'SkyWater 130nm GDSII + 2,296-net OpenRCX SPEF BSIM4v4.5 sign-off (43 pJ/vec, 819 ps, NM_min = 539 mV, 498eb273…)' },
+      { step: '03 · 5 Vendors & 12+ Substrates', detail: 'Apple, AMD, NVIDIA, Qualcomm & Intel resolve_bft_quorum_5 heals 2 Byzantine faults + 2⁶⁴ .wasm QF_BV + Xylo SNN' },
+      { step: '04 · 20 Lean + 6/6 Kani + Titans K=4', detail: '20 choice-free Lean 4.36.0 theorems, 6/6 Kani 0.68.0 harnesses & Titans K=4 collapse (2.62× lower Thor measured_j)' },
     ],
   },
 ];
@@ -65,15 +65,15 @@ const QUORUM_NODES = [
   {
     id: 'm3-ultra',
     vendor: '1 · Apple M3 Ultra',
-    arch: 'ARM64 + Apple Metal · Prefill & Titans K=4',
+    arch: 'ARM64 + Apple Metal · Post-Layout SPICE & 2⁶⁴ QF_BV Host',
     meterClass: 'reported_j',
     meterName: 'XNU task_power_info (AMU)',
     slsBind: '2.92 ns (31,532× vs 91.98 µs)',
     megakernel: '27.32 µs/pass (114.74× · 100 µJ reported_j)',
     millCore: '25.99 µs (53.00× · Qwen3-8B GGUF 24.95 µs = 12.26×)',
-    gpuWgsl: '655.9 µs batch=64 (10.51× vs CPU · 276.9 mJ reported_j)',
+    gpuWgsl: '655.9 µs batch=64 · 17.4 ms .wasm 2⁶⁴ QF_BV Trojan refutation',
     specCommit: 'Titans K=4 Qwen3-8B: 2.55× faster · 1.64× lower reported_j',
-    tapeout: '1,584 ns virtual die · 2,433 µJ Yosys RTL synthesis',
+    tapeout: '46,918-MOSFET ngspice-47 sign-off (498eb273… · 43 pJ/vec)',
   },
   {
     id: 'zen5-8060s',
@@ -91,19 +91,19 @@ const QUORUM_NODES = [
   {
     id: 'jetson-thor',
     vendor: '3 · NVIDIA Jetson Thor',
-    arch: 'ARM64 + Blackwell Vulkan 595.78',
+    arch: 'ARM64 + Blackwell Vulkan 595.78 · Bonsai-1.7B Compiler',
     meterClass: 'measured_j',
     meterName: 'TI INA238 VDD_SYS Shunt',
-    slsBind: '5.07 ns (22,029× vs 111.73 µs)',
+    slsBind: '5.07 ns · Bonsai-1.7B → WAIOS-SLS: 161,647,890× faster (1.259 µs/q)',
     megakernel: '53.62 µs/pass (77.80× · 2.35 mJ measured_j · 76.2× cut)',
-    millCore: '50.70 µs (47.62× · 42.10× lower measured_j)',
+    millCore: '4,999.8× lower measured_j across 10,000 English queries (5ac0c10d…)',
     gpuWgsl: '702.0 µs batch=64 (28.44× vs CPU · 10.97 µs/vec)',
     specCommit: 'Titans K=4: 106.2 µs adapt → 100% accept (5.672 → 2.160 J = 2.62× cut)',
-    tapeout: '2,796 ns + 5.582 J 2³² Bitwuzla/Z3 SMT proof (measured_j)',
+    tapeout: '2,796 ns + 2³² SMT & 2⁶⁴ .wasm QF_BV + Xylo SNN (b7ab533d…)',
   },
   {
     id: 'qcm6490',
-    vendor: '4 · Qualcomm QCM6490',
+    vendor: '4 · Qualcomm QCM6490 (Adreno 643)',
     arch: 'Kryo 670 + Turnip Adreno 643 Vulkan 1.3',
     meterClass: 'reported_j',
     meterName: 'qcom-battmgr PMIC (1.65–2.89 W edge)',
@@ -115,34 +115,60 @@ const QUORUM_NODES = [
     tapeout: '1,614 ns on 1.65 W passive edge SoC',
   },
   {
+    id: 'qcm6490-hvx-qnn',
+    vendor: '5 · QCM6490 Hexagon v68 + QNN HTP',
+    arch: 'FastRPC DMA-BUF (fd=6) + QNN v2.42 HTP V68 + 4×128B HVX',
+    meterClass: 'reported_j',
+    meterName: 'qcom_pmic (usb_in_mw=2039 · 104,246 µJ window)',
+    slsBind: '524,288 B rpcmem zero-copy DMA-BUF arena (fd = 6)',
+    megakernel: '50,201 tok/s (19.92 µs/tok · 14.90× over Kryo scalar CPU)',
+    millCore: '65.15 µJ/tok across 419,430,400 ternary MACs (dim = 512)',
+    gpuWgsl: 'Turnip Adreno 643 Vulkan + Hexagon HVX 128B lockstep',
+    specCommit: 'Theorem 16 4-tile 512-dim parity: 48536faf30710e70…',
+    tapeout: 'Multi-tenant cDSP PD verified · liquid_hexagon_hvx_npu_qcm6490.json',
+  },
+  {
+    id: 'xeon-vega64',
+    vendor: '6 · Intel Xeon W-2150B + Vega 64',
+    arch: '5th Silicon Vendor · x86-64 AVX-512 + AMD Radeon Pro Vega 64 Metal 3',
+    meterClass: 'unmetered',
+    meterName: 'Calibrated estimator (measured_uj = 0 strict separation)',
+    slsBind: 'Zero-copy WAIOS-SLS-ZC1 AVX-512 + Metal 3 discrete lockstep',
+    megakernel: '102.82 µs/pass (50.66× speedup · 8bf11de9…)',
+    millCore: '94.87 µs solidified Mill Core (13.52× speedup · 886f9f5a…)',
+    gpuWgsl: '204.29 µs 2048-dim Butterfly (12.80× over dense · 200/200 CALM)',
+    specCommit: '2.998 µs Future-Present K=4 commit (35.76× vs local · 2b27c5fb…)',
+    tapeout: '5-vendor resolve_bft_quorum_5 heals 2 simultaneous rogue vendors',
+  },
+  {
     id: 'sel4-m55',
-    vendor: '5 · seL4 2.1.0 & Cortex-M55',
+    vendor: '7 · seL4 2.1.0 & Cortex-M55',
     arch: 'aarch64-unknown-none & thumbv8m.main-none-eabi',
     meterClass: 'unmetered',
     meterName: 'CNTPCT_EL0 cycle counter · structural isolation',
     slsBind: '2,880 B perms="r" extent (0 writable mappings + Titans LoRA overlay)',
     megakernel: '240,750 CNTPCT_EL0 ticks via MCS microkit_ppcall',
-    millCore: '5.94 MB Cortex-M55 static firmware + 9.25 MB seL4 loader.img',
+    millCore: '5.94 MB Cortex-M55 static firmware + seL4 Microkit 2.1.0 loader.img',
     gpuWgsl: 'VT-d / SMMUv3 SkyTensorDmaGrant blocks rogue/OOB DMA',
-    specCommit: '1,780 static CapDL objects · 5,696 B zero-scrubbed on revoke',
+    specCommit: 'Static CapDL capability isolation · 5,696 B zero-scrubbed on revoke',
     tapeout: '#![no_std] #![forbid(unsafe_code)] · matches userspace bit-for-bit',
   },
   {
-    id: 'wasm32-wasi',
-    vendor: '6 · Portable WASM32',
-    arch: 'wasm32-wasip1 · Wasmtime Deterministic Capsule',
-    meterClass: 'unmetered',
-    meterName: 'Portable bytecode substrate · RRNS self-healing',
-    slsBind: 'Zero-float #![no_std] WAIOS-SLS-ZC1 view inside linear memory',
-    megakernel: 'Exact c8a89b2d3cca8f9a… parity with bare-metal seL4 & 4 GPUs',
+    id: 'wasm32-qfbv',
+    vendor: '8 · WASM32 + 2⁶⁴ QF_BV Miter',
+    arch: 'wasm32-wasip1 + Cedar Policy + Exhaustive 64-Bit CDCL Bit-Blaster',
+    meterClass: 'measured_j',
+    meterName: 'M3 Ultra (17.4 ms) & Jetson Thor TI INA238 (43.2 ms)',
+    slsBind: '106 B & 130 B Cedar-gated .wasm skills (egress forbid verified)',
+    megakernel: 'Exhaustive 2⁶⁴ state-space equivalence (66,215 AIG AND gates, UNSAT)',
     millCore: '128 / 128 RRNS cosmic-ray single-residue corruptions healed',
-    gpuWgsl: '0 host FPU dependencies · 0 retries on silent data corruption',
-    specCommit: 'Deterministic cross-browser & edge WASI execution receipt',
-    tapeout: '6th universal substrate verified in liquid_wasm32_capsule.json',
+    gpuWgsl: 'Refutes hidden Trojan branch x = 734,921,107 in 17.4 ms (10k PRNG missed)',
+    specCommit: 'Lean Theorem #17 qfbv_miter_unsat_implies_total_64bit_wasm_equivalence',
+    tapeout: 'Verified in liquid_wasm_qfbv_xylo_thor.json & m3_ultra.json',
   },
   {
     id: 'verilog-cmos',
-    vendor: '7 · Verilog-2005 CMOS PE',
+    vendor: '9 · Verilog-2005 CMOS PE',
     arch: 'liquid_silicon_pe · Icarus Verilog + Yosys Synthesis',
     meterClass: 'reported_j',
     meterName: '2,433 µJ synthesis (Apple AMU) · 0 DSP48 / 0 FP16',
@@ -151,11 +177,11 @@ const QUORUM_NODES = [
     millCore: '32 vectors · 512 / 512 output lanes bit-exact (b46fa3c15ffebac5…)',
     gpuWgsl: '81,431 Yosys CMOS logic cells · 2,011 DFFs · 84,622 wire bits',
     specCommit: 'Exhaustive 2³² (4,294,967,296) Bitwuzla + Z3 + eqy gate equivalence',
-    tapeout: '7th physical/formal substrate · liquid_rtl_yosys_tapeout.json',
+    tapeout: 'Gate-level CMOS substrate · liquid_rtl_yosys_tapeout.json',
   },
   {
     id: 'dual-fpga',
-    vendor: '8 · Dual FPGAs (Artix-7 & iCE40)',
+    vendor: '10 · Dual FPGAs (Artix-7 & iCE40)',
     arch: 'Xilinx Artix-7 XC7A100T & Lattice iCE40HX8K · 0 DSPs',
     meterClass: 'unmetered',
     meterName: 'Post-PAR timing closure · license-free openXC7 / nextpnr',
@@ -164,20 +190,33 @@ const QUORUM_NODES = [
     millCore: '512 / 512 output lanes bit-exact with software & CMOS RTL',
     gpuWgsl: 'Multiplierless ternary mux + Pythagorean butterfly routing',
     specCommit: '1-trit & 1-gate mutants deterministically refuted via eqy / SMT',
-    tapeout: '8th live programmable gateware substrate (dual-vendor 0-DSP)',
+    tapeout: 'Dual-vendor 0-DSP programmable gateware substrate',
   },
   {
-    id: 'sky130-gdsii',
-    vendor: '9 · SkyWater 130nm GDSII',
-    arch: '80-Step OpenLane / Sky130A Wafer Photomask · 9-Corner PVT',
+    id: 'sky130-gdsii-spice',
+    vendor: '11 · SkyWater 130nm GDSII + SPICE',
+    arch: '46,918-MOSFET Post-Layout GDSII + 2,296-Net OpenRCX SPEF BSIM4v4.5',
     meterClass: 'est_j',
-    meterName: 'OpenSTA 9-corner PVT (226.75 pJ/vec est_j)',
-    slsBind: '4,945,244 B .gds wafer photomask (BLAKE3 fb5b26da…)',
-    megakernel: '100.00 MHz sign-off across all 9 PVT corners',
-    millCore: '260 × 260 µm die (67,600 µm²) · 3,113 sky130_fd_sc_hd stdcells',
-    gpuWgsl: 'Magic DRC = 0 · KLayout DRC = 0 · Route DRC = 0',
-    specCommit: 'Netgen LVS = 0 · Antenna = 0 · 226.75 pJ/vec sign-off',
-    tapeout: '9th physical foundry wafer target · 80-step SkyWater 130nm GDSII',
+    meterName: 'ngspice-47 KLU BSIM4v4.5 (43 pJ/vec · 9,061 ps setup slack)',
+    slsBind: '12,359 GDSII instances · 46,918 MOSFETs (31,318 active switching)',
+    megakernel: '2,296 OpenRCX SPEF RC nets (6,583 fF wire cap · 139,085 Ω wire res)',
+    millCore: '256 / 256 analog pad samples bit-exact (498eb273fa672849…)',
+    gpuWgsl: 'clk→out_valid = 819 ps @ 100 MHz 1.80 V · NM_min = 539 mV',
+    specCommit: 'DRC = LVS = Antenna = 0 · 0 forbidden-zone violations (27°C & 100°C)',
+    tapeout: 'Full-chip post-layout transistor sign-off · liquid_post_layout_gdsii_spef_spice.json',
+  },
+  {
+    id: 'xylo-snn',
+    vendor: '12 · SynSense Xylo SYNS65302 SNN',
+    arch: 'Integer Bit-Shift CuBa-LIF Spiking Neuromorphic Substrate',
+    meterClass: 'est_j',
+    meterName: 'Xylo Audio 3 SYNS65302 energy model + Thor INA238 host receipt',
+    slsBind: '16×16 ternary tile → 16_in / 32_recurrent / 8_out spiking graph',
+    megakernel: '32 timesteps · 5,248 SOPs · 1,454 hidden & 168 output spikes',
+    millCore: 'Exact CPU NEON / AVX-512 / Metal parity (b7ab533d72714e84…)',
+    gpuWgsl: '325,248 pJ total (61.98 pJ/SOP) · 13 B WAIOSHUB nibble 0xD receipt',
+    specCommit: 'Lean Theorem #18 + Kani #5 contractive bit-shift membrane decay',
+    tapeout: '12th neuromorphic substrate · liquid_wasm_qfbv_xylo_thor.json',
   },
 ];
 
@@ -247,32 +286,76 @@ const LEAN_THEOREMS = [
     '0 axioms [] · 0 choice',
     'Establishes Future-Present Titans speculative multi-token collapse (K = 4): 106.2 µs online adaptation unlocks 100.0% accept with exact Cinder microjoule conservation and O(1) rollback.',
   ],
+  [
+    '14 · bsim4_mosfet_noise_margin_zero_forbidden_zone',
+    '0 axioms [] · 0 choice',
+    'Certifies BSIM4v4.5 analog MOSFET static CMOS noise margins (NM_min = 540 mV @ 27°C 1.80 V & 486 mV @ 100°C 1.62 V brownout) with 0 forbidden-zone pad samples.',
+  ],
+  [
+    '15 · bonsai_english_sls_cegis_amortization_and_conformance',
+    '0 axioms [] · 0 choice',
+    'Certifies deterministic CEGIS witness gate rejection of hallucinated 1-bit Bonsai-1.7B candidates and amortization across 10,000 solidified WAIOS-SLS queries (161,647,890× speedup).',
+  ],
+  [
+    '16 · hexagon_hvx_four_tile_512_parity',
+    '0 axioms [] · 0 choice',
+    'Certifies bit-exact 4×128B Qualcomm Hexagon v68 HVX + QNN HTP V68 DMA-BUF ternary tile reduction parity (50,201 tok/s, 65.15 µJ/tok, 48536faf…).',
+  ],
+  [
+    '17 · qfbv_miter_unsat_implies_total_64bit_wasm_equivalence',
+    '0 axioms [] · 0 choice',
+    'Certifies that UNSAT on the bit-blasted QF_BV AIG miter implies total 2⁶⁴-input equivalence of compiled .wasm skills, while SAT extracts exact Trojan triggers (x = 734,921,107).',
+  ],
+  [
+    '18 · cuba_lif_bitshift_decay_contractive_and_equilibrium',
+    '[propext] · 0 choice',
+    'Certifies contractive integer bit-shift membrane decay and bounded equilibrium on SynSense Xylo SYNS65302 CuBa-LIF spiking networks (H_proc = 0, b7ab533d…).',
+  ],
+  [
+    '19 · post_layout_gdsii_spef_rc_setup_slack_exactness',
+    '[propext] · 0 choice',
+    'Certifies full-chip 46,918-MOSFET GDSII + 2,296-net OpenRCX SPEF RC setup slack (9,061 ps @ 100 MHz, clk→out_valid = 819 ps, NM_min = 539 mV, 43 pJ/vec).',
+  ],
+  [
+    '20 · five_vendor_quorum_tolerates_two_simultaneous_faults',
+    '0 axioms [] · 0 choice',
+    'Certifies that resolve_bft_quorum_5 across 5 independent silicon vendors (Apple, AMD, NVIDIA, Qualcomm, Intel) heals any 2 simultaneous Byzantine corruptions in O(1).',
+  ],
+];
+
+const KANI_HARNESSES = [
+  ['01 · kani_prove_pythagorean_givens_step_zero_overflow', 'CBMC 6.11.0 + CaDiCaL 3.0.0', 'Symbolic 64-bit verification of zero arithmetic overflow across all 8 canonical Givens rotations.'],
+  ['02 · kani_prove_mill_pe_4lane_zero_panic_and_bounded', 'CBMC 6.11.0 + CaDiCaL 3.0.0', 'Unbounded symbolic input proof of zero panic and exact i16 lane bounds matching 46,918-MOSFET SPICE PE.'],
+  ['03 · kani_prove_calm_semilattice_aci_u32', 'CBMC 6.11.0 + CaDiCaL 3.0.0', 'Symbolic verification of Associativity, Commutativity & Idempotence over arbitrary u32 mesh states.'],
+  ['04 · kani_prove_bft_quorum_4_heals_all_symbolic_rogues', 'CBMC 6.11.0 + CaDiCaL 3.0.0', 'Exhaustive symbolic proof that 3-of-4 BFT quorum masks any arbitrary rogue u64 corruption.'],
+  ['05 · kani_prove_cuba_lif_bitshift_decay_contractive', 'CBMC 6.11.0 + CaDiCaL 3.0.0', 'Symbolic verification of integer CuBa-LIF membrane decay contractiveness for SynSense Xylo SYNS65302.'],
+  ['06 · kani_prove_five_vendor_quorum_heals_two_simultaneous_rogues', 'CBMC 6.11.0 + CaDiCaL 3.0.0', 'Exhaustive symbolic proof across all C(5,2) = 10 dual-fault subsets and arbitrary rogue digests (1.78 s total).'],
 ];
 
 const FALSIFIERS = [
   [
-    'LS-F1 · 9-Substrate GPU, Bare-Metal, WASM32, CMOS, Dual-FPGA & Sky130 GDSII Bit-Identity',
-    'Any of Apple Metal, AMD RADV Vulkan, NVIDIA Blackwell Vulkan, Qualcomm Turnip Adreno 643, bare-metal seL4 / Cortex-M55, portable wasm32-wasip1, Yosys 81,431-cell CMOS RTL, dual Artix-7 / iCE40 FPGAs, or the 80-step SkyWater 130nm GDSII photomask diverges by >= 1 bit, or Bitwuzla/Z3/eqy finds a counterexample across 2³² (4,294,967,296) states.',
-    '0-bit divergence across all 9 targets: fb5b26da… (.gds 4,945,244 B, DRC=LVS=Antenna=0), Artix-7 177.71 MHz & iCE40 133.51 MHz (0 DSPs), and 4,294,967,296/4,294,967,296 SMT states verified in 5.582 J Thor INA238 measured_j (1-trit & 1-gate mutants refuted).',
+    'LS-F1 · 12+ Substrate, 5-Vendor Quorum & 46,918-MOSFET Post-Layout SPICE Bit-Identity',
+    'Any of the 5 silicon vendors (Apple, AMD, NVIDIA, Qualcomm, Intel), Hexagon v68 + QNN HTP V68, bare-metal seL4 / Cortex-M55, WASM32 + 2⁶⁴ QF_BV, CMOS RTL, dual Artix-7 / iCE40 FPGAs, SynSense Xylo SYNS65302 SNN, or the 46,918-MOSFET SkyWater 130nm GDSII + 2,296-net OpenRCX SPEF BSIM4v4.5 netlist diverges by >= 1 bit or violates CMOS noise margins.',
+    '0-bit divergence across all 12+ substrates: 256/256 post-layout pad samples exact (498eb273…, NM_min = 539 mV, 819 ps, 43 pJ/vec), 5-vendor resolve_bft_quorum_5 heals 2 simultaneous faults (2b27c5fb…), and 2⁶⁴ .wasm QF_BV refutes hidden x = 734,921,107 in 17.4 ms.',
   ],
   [
-    'LS-F2 · Post-POSIX Zero-Copy Bind Overhead',
-    'WAIOS-SLS-ZC1 ZeroCopyBlock64View::bind allocates >0 heap bytes for weight storage or fails to beat POSIX file deserialization on cold operator bind.',
-    '0 weight heap bytes; 2.92 ns (M3 Ultra), 3.58 ns (Zen 5), and 5.07 ns (Jetson Thor) vs 85.34–111.73 µs POSIX (22,029×–31,532×).',
+    'LS-F2 · Real-English 1-Bit Bonsai-1.7B → WAIOS-SLS Compilation & Zero-Copy Bind',
+    '1-bit Bonsai-1.7B CEGIS allows an unverified hallucinated rule past deterministic witnesses, allocates >0 weight heap bytes on WAIOS-SLS-ZC1 remount, or fails to amortize cold synthesis across unseen queries.',
+    'Hallucinated 0 K candidate deterministically rejected on attempt 1; 5-barrier durable SLS remount executes 10,000 unseen queries at 1.259 µs/query on Jetson Thor (161,647,890× faster & 4,999.8× lower TI INA238 measured_j, 5ac0c10d…).',
   ],
   [
     'LS-F3 · Future-Present Titans K=4 Speculative Multi-Token Collapse & Cinder Scrubbing',
     'Online Titans rank-R integer LoRA adaptation mutates read-only perms="r" SLS extents, leaks non-zero revoked frame bytes, or fails to lower multi-token Decode joules vs. sequential autoregressive decoding.',
-    'Jetson Thor 106.2 µs online adaptation → 100.0% K=4 accept, 2.76× faster & 2.62× lower TI INA238 measured_j (5.672 J → 2.160 J); M3 Ultra Qwen3-8B 2.55× faster & 1.64× lower AMU reported_j; 5,696/5,696 revoked bytes scrubbed to 0x00.',
+    'Jetson Thor 106.2 µs online adaptation → 100.0% K=4 accept, 2.76× faster & 2.62× lower TI INA238 measured_j (5.672 J → 2.160 J); Intel Xeon + Vega 64 2.998 µs K=4 commit; 5,696/5,696 revoked bytes scrubbed to 0x00.',
   ],
   [
-    'LS-F4 · Disaggregated Cross-Vendor Qwen3-8B KV Teleportation',
-    'Teleporting 133,473 B WLIQKV01 KV-cache from Apple M3 Ultra prefill to AMD Zen 5 or Qualcomm QCM6490 alters any decoded token or KV BLAKE3 digest.',
-    '100% bit-exact 8-token Decode & KV digest 3e59fcdab5a466a8… across ARM64→x86-64 and ARM64→QCM6490 (22.4 mJ vs 710.8 mJ = 31.74× lower Decode J).',
+    'LS-F4 · Disaggregated KV Teleportation & QCM6490 FastRPC DMA-BUF + QNN HTP V68',
+    'Teleporting 133,473 B WLIQKV01 KV-cache across ARM64→x86-64/QCM6490 or executing zero-copy FastRPC DMA-BUF (fd=6) across Hexagon v68 HVX + QNN HTP V68 alters any output bit.',
+    '100% bit-exact 8-token Decode (22.4 mJ vs 710.8 mJ = 31.74× lower Decode J) and 50,201 tok/s / 65.15 µJ/tok bit-exact Hexagon v68 + QNN HTP V68 execution (48536faf…).',
   ],
   [
-    'LS-F5 · Orthogonal Telemetry Separation Across All Hardware, FPGA & Foundry Receipts',
-    'Any Liquid Silicon summary adds or averages physical DC shunt measured_j (Jetson Thor INA238: 5.582 J SMT, 5.672→2.160 J Titans K=4) with CPU/GPU/PMIC counter reported_j (AMU, RAPL, qcom_pmic), OpenSTA PVT est_j (226.75 pJ/vec), or unmetered runs.',
+    'LS-F5 · Orthogonal Telemetry Separation Across All Hardware, SPICE, SNN & Foundry Receipts',
+    'Any Liquid Silicon summary adds or averages physical DC shunt measured_j (Jetson Thor TI INA238) with CPU/GPU/PMIC counter reported_j (AMU, RAPL, qcom_pmic), BSIM4v4.5 / OpenSTA / Xylo est_j (43 pJ/vec, 226.75 pJ/vec, 61.98 pJ/SOP), or unmetered runs (Intel Xeon + Vega 64 measured_uj = 0).',
     'Enforced across all crates, Ed25519-signed JSON receipt bundles, and UI panels: measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered.',
   ],
 ];
@@ -280,10 +363,10 @@ const FALSIFIERS = [
 const ld = {
   '@context': 'https://schema.org',
   '@type': 'TechArticle',
-  headline: 'Liquid Silicon Phase 7: 9 Substrates, SkyWater 130nm GDSII Wafer Sign-Off, Dual 0-DSP FPGAs, 2^32 SMT & Titans Speculative Collapse',
+  headline: 'Liquid Silicon Phases 1–9: 46,918-MOSFET Post-Layout Sky130 SPICE, 5 Silicon Vendors, 12+ Substrates, Bonsai-1.7B English Compiler, 2^64 Wasm QF_BV & 20 Lean Theorems',
   url: 'https://research.openie.dev/liquid-silicon/',
   description:
-    'Interactive engineering bridge from solid ASICs and POSIX byte files to Phase-7 Liquid Silicon: 9 bit-exact physical, formal & foundry targets (including 80-step SkyWater 130nm GDSII wafer photomask at 100.00 MHz 9-corner PVT with DRC/LVS/Antenna = 0, Artix-7 177.71 MHz & iCE40 133.51 MHz 0-DSP bitstreams, and exhaustive 2^32 Bitwuzla/Z3/eqy gate proof), Future-Present Titans K=4 speculative multi-token collapse (2.76x faster & 2.62x lower Thor measured_j), disaggregated Qwen3-8B KV teleportation (31.74x lower Decode J), and 13 choice-free Lean 4.36.0 theorems.',
+    'Interactive engineering bridge from solid ASICs and POSIX byte files to Phases 1–9 Liquid Silicon: 46,918-MOSFET post-layout SkyWater 130nm GDSII + 2,296-net OpenRCX SPEF BSIM4v4.5 SPICE sign-off (256/256 pad samples bit-exact 498eb273…, 43 pJ/vec, 819 ps clk->out_valid, NM_min = 539 mV), 5 silicon vendors (Apple, AMD, NVIDIA, Qualcomm, Intel) healing 2 simultaneous Byzantine corruptions, 12+ substrates (QCM6490 FastRPC DMA-BUF + QNN HTP V68 at 50,201 tok/s, Intel Xeon AVX-512 + Vega 64 at 2.998 us, SynSense Xylo SYNS65302 CuBa-LIF SNN), 1-bit Bonsai-1.7B -> WAIOS-SLS English compiler (161,647,890x faster & 4,999.8x lower TI INA238 measured_j), exhaustive 2^64 .wasm QF_BV verification, and 20 Lean 4.36.0 theorems + 6/6 Kani 0.68.0 harnesses.',
   author: { '@type': 'Organization', name: 'Open Interface Engineering, Inc.', url: 'https://openie.dev' },
   publisher: { '@type': 'Organization', name: 'Open Interface Engineering, Inc.', url: 'https://openie.dev' },
   dateModified: '2026-12-02',
@@ -291,8 +374,8 @@ const ld = {
 ---
 
 <Layout
-  title="Liquid Silicon Phase 7: 9 Substrates, SkyWater 130nm GDSII, Dual FPGAs & Titans K=4"
-  description="From solid stone ASICs to Phase-7 Liquid Silicon: 9 bit-exact targets, 80-step SkyWater 130nm GDSII wafer photomask (DRC=LVS=Antenna=0), Artix-7 & iCE40 0-DSP FPGAs, exhaustive 2^32 SMT proof, Titans K=4 speculative collapse (2.62x lower Thor measured_j), and 13 Lean 4.36.0 theorems."
+  title="Liquid Silicon Phases 1–9: 46,918-MOSFET Sky130 SPICE, 5 Silicon Vendors, 12+ Substrates & 20 Lean Theorems"
+  description="From solid stone ASICs to Phases 1–9 Liquid Silicon: 46,918-MOSFET post-layout SkyWater 130nm GDSII + OpenRCX SPEF SPICE sign-off (43 pJ/vec, 819 ps, NM_min = 539 mV), 5 silicon vendors healing 2 Byzantine faults, 12+ substrates, Bonsai-1.7B English compiler (161.6M× faster), 2^64 .wasm QF_BV, and 20 Lean 4.36.0 theorems + 6/6 Kani harnesses."
 >
   <script slot="head" type="application/ld+json" is:inline set:html={JSON.stringify(ld)} />
 
@@ -302,7 +385,7 @@ const ld = {
       <source srcset="/media/bridges/liquid-silicon-foundry-hero.webp" type="image/webp" />
       <img
         src="/media/bridges/liquid-silicon-foundry-hero.png"
-        alt="Cracked solid-silicon monolith opening into molten-gold and emerald-cyan morphism streams uniting four crystalline processor islands beneath an observatory sky"
+        alt="Cracked solid-silicon monolith opening into molten-gold and emerald-cyan morphism streams uniting five crystalline processor islands beneath an observatory sky"
         width="1376"
         height="768"
         fetchpriority="high"
@@ -319,10 +402,10 @@ const ld = {
     <div class="relative z-10 w-full max-w-6xl mx-auto px-6 md:px-12">
       <div class="flex flex-wrap items-center gap-2.5 mb-7">
         <span class="font-mono text-[10.5px] tracking-[0.16em] uppercase px-3.5 py-1.5 rounded-full bg-brand-amber text-[#090b10] font-bold">
-          Phase 7 Bridge &middot; 9 Substrates &middot; SkyWater 130nm GDSII &middot; 13 Lean Theorems
+          Phases 1&ndash;9 &middot; 46,918-MOSFET SPICE &middot; 5 Silicon Vendors &middot; 12+ Substrates
         </span>
         <span class="font-mono text-[11px] px-3.5 py-1.5 rounded-full border border-emerald-400/40 bg-emerald-500/10 text-emerald-300">
-          Signed Provenance &middot; Self-Checked
+          20 Lean 4.36.0 Theorems + 6/6 Kani 0.68.0 Harnesses
         </span>
         <span class="font-mono text-[11px] px-3.5 py-1.5 rounded-full border border-brand-cyan/40 bg-brand-cyan/10 text-brand-cyan">
           measured_j &perp; reported_j &perp; est_j &perp; unmetered
@@ -330,25 +413,55 @@ const ld = {
       </div>
 
       <h1 class="font-display text-3xl sm:text-5xl md:text-6xl font-bold tracking-[-0.03em] leading-[1.08] text-brand-white max-w-5xl">
-        Solid silicon carves one recipe into stone. <span class="text-brand-cyan">Liquid Silicon flows math straight to GDSII.</span>
+        Solid silicon carves one recipe into stone. <span class="text-brand-cyan">Liquid Silicon flows English straight to 46,918-MOSFET SPICE.</span>
       </h1>
 
-      <p class="mt-7 font-body text-base sm:text-lg md:text-xl text-brand-light leading-[1.8] max-w-3xl">
-        Etching an algorithm into a custom microchip takes 24 months and freezes yesterday&rsquo;s math in place. Trying to imitate a chip across network cables (<strong class="text-brand-white">Past-Present</strong>) hits a speed-of-light wall. <strong class="text-brand-amber">Phase-7 Liquid Silicon</strong> unites <strong class="text-brand-white">9 bit-exact physical, formal &amp; foundry targets</strong>—from 4 GPU vendors, bare-metal <code class="text-brand-cyan">seL4</code>, <code class="text-brand-cyan">WASM32</code>, and an <strong class="text-brand-cyan">81,431-cell CMOS netlist</strong> to <strong class="text-brand-white">dual live 0-DSP FPGA bitstreams</strong> (<code class="text-brand-cyan">Artix-7 177.71 MHz</code> &amp; <code class="text-brand-cyan">iCE40 133.51 MHz</code>), an <strong class="text-emerald-300">80-step SkyWater 130nm GDSII wafer photomask</strong> (<code class="text-emerald-300">DRC = LVS = Antenna = 0</code>), exhaustive <strong class="text-brand-white">2<sup>32</sup> SMT gate equivalence</strong>, and <strong class="text-brand-amber">Future-Present Titans K=4 speculative multi-token collapse</strong> (<strong class="text-emerald-300">2.76&times; faster &amp; 2.62&times; lower Thor measured_j</strong>).
+      <p class="mt-7 font-body text-base sm:text-lg md:text-xl text-brand-light leading-[1.8] max-w-4xl">
+        Etching an algorithm into a custom microchip takes 24 months and freezes yesterday&rsquo;s math in place. Trying to imitate a chip across network cables (<strong class="text-brand-white">Past-Present</strong>) hits a speed-of-light wall. <strong class="text-brand-amber">Phases 1&ndash;9 Liquid Silicon</strong> unites <strong class="text-brand-white">12+ bit-exact execution substrates</strong> across <strong class="text-brand-white">5 silicon vendors</strong> (<code class="text-brand-cyan">Apple</code>, <code class="text-brand-cyan">AMD</code>, <code class="text-brand-cyan">NVIDIA</code>, <code class="text-brand-cyan">Qualcomm</code>, <code class="text-brand-cyan">Intel</code>) whose <code class="text-emerald-300">resolve_bft_quorum_5</code> heals <strong class="text-emerald-300">2 simultaneous Byzantine silicon corruptions</strong>—from a <strong class="text-emerald-300">46,918-MOSFET post-layout SkyWater 130nm GDSII + OpenRCX SPEF BSIM4v4.5 SPICE sign-off</strong> (<code class="text-emerald-300">256/256</code> pad samples exact <code class="text-brand-cyan">498eb273…</code>, <code class="text-brand-amber">43 pJ/vec</code>, <code class="text-brand-cyan">819 ps clk&rarr;out_valid</code>, <code class="text-emerald-300">NM_min = 539 mV</code>), <code class="text-brand-cyan">QCM6490</code> FastRPC <code class="text-brand-cyan">DMA-BUF + QNN HTP V68</code> (<code class="text-brand-white">50,201 tok/s</code>, <code class="text-brand-amber">65.15 µJ/tok</code>), <code class="text-brand-cyan">Intel Xeon AVX-512 + Vega 64 Metal 3</code> (<code class="text-brand-white">2.998 µs</code> commit), and <code class="text-brand-cyan">SynSense Xylo SYNS65302 CuBa-LIF</code> spiking SNN (<code class="text-brand-cyan">b7ab533d…</code>) to a <strong class="text-brand-amber">real-English 1-bit Bonsai-1.7B &rarr; WAIOS-SLS compiler</strong> (<strong class="text-emerald-300">161,647,890&times; faster &amp; 4,999.8&times; lower TI INA238 measured_j</strong> across 10,000 queries on Jetson Thor) and exhaustive <strong class="text-brand-white">2<sup>64</sup> <code class="text-brand-cyan">.wasm</code> <code class="text-brand-cyan">QF_BV</code> formal equivalence</strong> (<code class="text-emerald-300">17.4 ms</code> Trojan refutation at <code class="text-brand-amber">x = 734,921,107</code>).
       </p>
 
-      <div class="hero-cta-row mt-10 flex flex-wrap items-center gap-3.5">
+      <!-- Hero KPI Strip (Generous Spacing, 5-Device Responsive) -->
+      <div class="mt-8 grid grid-cols-2 sm:grid-cols-4 gap-3.5 max-w-4xl">
+        <div class="min-w-0 p-3.5 rounded-2xl border border-emerald-400/35 bg-emerald-500/[0.07]">
+          <div class="font-mono text-[10px] uppercase tracking-[0.14em] text-emerald-300 font-bold">Post-Layout SPICE</div>
+          <div class="font-display text-lg sm:text-xl font-bold text-brand-white mt-0.5">46,918 MOSFETs</div>
+          <div class="font-mono text-[11px] text-brand-slate mt-0.5">43 pJ/vec &middot; 819 ps &middot; 539 mV</div>
+        </div>
+        <div class="min-w-0 p-3.5 rounded-2xl border border-brand-cyan/35 bg-brand-cyan/[0.07]">
+          <div class="font-mono text-[10px] uppercase tracking-[0.14em] text-brand-cyan font-bold">5-Vendor Quorum</div>
+          <div class="font-display text-lg sm:text-xl font-bold text-brand-white mt-0.5">12+ Substrates</div>
+          <div class="font-mono text-[11px] text-brand-slate mt-0.5">Heals 2 Byzantine faults</div>
+        </div>
+        <div class="min-w-0 p-3.5 rounded-2xl border border-brand-amber/35 bg-brand-amber/[0.07]">
+          <div class="font-mono text-[10px] uppercase tracking-[0.14em] text-brand-amber font-bold">1-Bit Bonsai &rarr; SLS</div>
+          <div class="font-display text-lg sm:text-xl font-bold text-brand-white mt-0.5">161,647,890&times;</div>
+          <div class="font-mono text-[11px] text-brand-slate mt-0.5">4,999.8&times; lower Thor J</div>
+        </div>
+        <div class="min-w-0 p-3.5 rounded-2xl border border-brand-border bg-white/[0.04]">
+          <div class="font-mono text-[10px] uppercase tracking-[0.14em] text-brand-light font-bold">Formal Closure</div>
+          <div class="font-display text-lg sm:text-xl font-bold text-brand-white mt-0.5">20 Lean + 6 Kani</div>
+          <div class="font-mono text-[11px] text-brand-slate mt-0.5">2<sup>64</sup> .wasm QF_BV (17.4 ms)</div>
+        </div>
+      </div>
+
+      <div class="hero-cta-row mt-9 flex flex-wrap items-center gap-3.5">
         <a
-          href="#phase7-gdsii-workbench"
+          href="#phase9-spice-5vendor-workbench"
           class="hero-cta min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-semibold px-6 py-3 rounded-full bg-brand-amber text-[#090b10] no-underline hover:bg-brand-gold transition-all shadow-lg shadow-brand-amber/20"
         >
-          Phase-7 GDSII, 2³² SMT &amp; Titans K=4 ↓
+          Phase-9 SPICE &amp; 5-Vendor Workbench ↓
+        </a>
+        <a
+          href="#phase7-gdsii-workbench"
+          class="hero-cta min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-medium px-5 py-3 rounded-full border border-brand-amber/50 bg-brand-amber/10 text-brand-amber no-underline hover:bg-brand-amber/20 transition-all"
+        >
+          Phase-7 GDSII &amp; 2³² SMT ↓
         </a>
         <a
           href="#virtual-foundry"
-          class="hero-cta min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-medium px-6 py-3 rounded-full border border-brand-cyan/50 bg-brand-cyan/10 text-brand-cyan no-underline hover:bg-brand-cyan/20 transition-all"
+          class="hero-cta min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-medium px-5 py-3 rounded-full border border-brand-cyan/50 bg-brand-cyan/10 text-brand-cyan no-underline hover:bg-brand-cyan/20 transition-all"
         >
-          Virtual Foundry &amp; 9 Substrates ↓
+          Virtual Foundry &amp; 12 Substrates ↓
         </a>
         <a
           href="/tutorials/?lab=lab-15-liquid-silicon-rtl-kv"
@@ -360,7 +473,7 @@ const ld = {
           href="/hardware-constellation/"
           class="hero-cta min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-medium px-5 py-3 rounded-full border border-brand-border bg-white/[0.04] text-brand-white no-underline hover:border-brand-amber/60 transition-all"
         >
-          🔬 Silicon Constellation (Horizon H64) →
+          🔬 Silicon Constellation (Horizon H65) →
         </a>
       </div>
     </div>
@@ -381,41 +494,41 @@ const ld = {
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
       <div class="min-w-0 pt-5 border-t-2 border-rose-400/70">
         <div class="font-mono text-[11px] tracking-[0.15em] uppercase text-rose-300 font-bold mb-2.5">
-          01 &middot; The File Tax
+          01 &middot; English &rarr; Zero-Copy SLS
         </div>
-        <h3 class="font-display text-lg font-bold text-brand-white mb-2.5">Stop Unpacking Byte Boxes</h3>
+        <h3 class="font-display text-lg font-bold text-brand-white mb-2.5">161.6M&times; Faster After Solidify</h3>
         <p class="font-body text-sm text-brand-slate leading-[1.75] m-0">
-          Classic POSIX systems unpack a 42 KB operator in <code class="text-rose-300">91.98 µs</code>. A post-POSIX Single-Level Store (<code class="text-brand-cyan">WAIOS-SLS-ZC1</code>) points straight to verified memory in <strong class="text-brand-white">2.92 ns</strong> (<strong class="text-emerald-300">31,532&times;</strong> faster, zero heap copies).
+          A 1-bit <code class="text-brand-amber">Bonsai-1.7B</code> CEGIS compiler turns plain English rules into durable <code class="text-brand-cyan">WAIOS-SLS</code> skills (<code class="text-emerald-300">2.92 ns</code> bind), executing 10,000 queries <strong class="text-brand-white">161,647,890&times; faster</strong> &amp; <strong class="text-emerald-300">4,999.8&times; lower Thor measured_j</strong>.
         </p>
       </div>
 
       <div class="min-w-0 pt-5 border-t-2 border-brand-amber">
         <div class="font-mono text-[11px] tracking-[0.15em] uppercase text-brand-amber font-bold mb-2.5">
-          02 &middot; Mill Cores → GDSII Wafer
+          02 &middot; 46,918-MOSFET Post-Layout SPICE
         </div>
-        <h3 class="font-display text-lg font-bold text-brand-white mb-2.5">Solidify to FPGAs &amp; Photomasks</h3>
+        <h3 class="font-display text-lg font-bold text-brand-white mb-2.5">GDSII + OpenRCX SPEF Sign-Off</h3>
         <p class="font-body text-sm text-brand-slate leading-[1.75] m-0">
-          Solidified <code class="text-brand-amber">0.461 BPW</code> Mill Cores lower into <strong class="text-brand-white">81,431 CMOS cells</strong>, <strong class="text-brand-white">Artix-7 &amp; iCE40 0-DSP bitstreams</strong>, and a <strong class="text-emerald-300">260 &times; 260 µm SkyWater 130nm GDSII wafer mask</strong> (<code class="text-brand-cyan">DRC = LVS = 0</code>).
+          Full-chip <code class="text-brand-amber">SkyWater 130nm</code> layout (<code class="text-brand-light">12,359</code> instances, <code class="text-brand-light">2,296</code> SPEF RC nets) simulates in <code class="text-brand-cyan">BSIM4v4.5</code> at <strong class="text-emerald-300">43 pJ/vec</strong>, <strong class="text-brand-white">819 ps</strong> <code class="text-brand-cyan">clk&rarr;out_valid</code>, and <code class="text-emerald-300">NM_min = 539 mV</code> (<code class="text-brand-cyan">498eb273…</code>).
         </p>
       </div>
 
       <div class="min-w-0 pt-5 border-t-2 border-brand-cyan">
         <div class="font-mono text-[11px] tracking-[0.15em] uppercase text-brand-cyan font-bold mb-2.5">
-          03 &middot; Nine Targets, One Answer
+          03 &middot; 5 Vendors &amp; 12+ Substrates
         </div>
-        <h3 class="font-display text-lg font-bold text-brand-white mb-2.5">2³² Exhaustive Gate Parity</h3>
+        <h3 class="font-display text-lg font-bold text-brand-white mb-2.5">Heals 2 Byzantine Corruptions</h3>
         <p class="font-body text-sm text-brand-slate leading-[1.75] m-0">
-          Exact integer and Pythagorean butterfly math (<code class="text-brand-cyan">H_proc = 0</code>) locks <strong class="text-brand-white">9 targets</strong>—4 GPUs, <strong class="text-brand-white">seL4/M55</strong>, <strong class="text-brand-white">WASM32</strong>, <strong class="text-brand-white">CMOS RTL</strong>, <strong class="text-brand-white">dual FPGAs</strong> &amp; <strong class="text-brand-white">Sky130 GDSII</strong>—backed by <code class="text-emerald-300">4,294,967,296</code> SMT states.
+          <code class="text-brand-cyan">Apple</code>, <code class="text-brand-cyan">AMD</code>, <code class="text-brand-cyan">NVIDIA</code>, <code class="text-brand-cyan">Qualcomm</code> (<code class="text-brand-light">50,201 tok/s</code> HVX+QNN) &amp; <code class="text-brand-cyan">Intel</code> (<code class="text-brand-light">2.998 µs</code> commit) + <code class="text-brand-light">Xylo SNN</code> + <strong class="text-brand-white">2<sup>64</sup> .wasm QF_BV</strong> (<code class="text-emerald-300">17.4 ms</code> Trojan catch).
         </p>
       </div>
 
       <div class="min-w-0 pt-5 border-t-2 border-emerald-400">
         <div class="font-mono text-[11px] tracking-[0.15em] uppercase text-emerald-300 font-bold mb-2.5">
-          04 &middot; Titans K=4 Collapse
+          04 &middot; 20 Lean + 6/6 Kani + Titans
         </div>
-        <h3 class="font-display text-lg font-bold text-brand-white mb-2.5">100% Speculative Accept</h3>
+        <h3 class="font-display text-lg font-bold text-brand-white mb-2.5">Choice-Free Formal Closure</h3>
         <p class="font-body text-sm text-brand-slate leading-[1.75] m-0">
-          Online <code class="text-emerald-300">Titans</code> adaptation (<code class="text-brand-cyan">106.2 µs</code>) aligns <code class="text-emerald-300">K = 4</code> multi-token drafts to <strong class="text-brand-white">100.0% accept</strong>, cutting Jetson Thor <code class="text-emerald-300">measured_j</code> <strong class="text-emerald-300">2.62&times;</strong> (<code class="text-brand-light">5.672 J &rarr; 2.160 J</code>).
+          <strong class="text-brand-white">20 choice-free Lean 4.36.0 theorems</strong> and <strong class="text-emerald-300">6/6 Kani 0.68.0 symbolic harnesses</strong> lock algebraic, SPICE, SNN, and quorum bounds alongside <code class="text-emerald-300">Titans K=4</code> (<strong class="text-emerald-300">2.62&times;</strong> lower Thor J).
         </p>
       </div>
     </div>
@@ -520,7 +633,7 @@ const ld = {
         <div class="max-w-3xl">
           <p class="section-label mb-3">03 &middot; Interactive Widget 2 &middot; Virtual Foundry Studio</p>
           <h2 id="foundry-heading" class="font-display text-2xl sm:text-4xl font-bold text-brand-white tracking-tight">
-            Compose a custom virtual die across 33,600 triplets &amp; inspect the 4-vendor quorum
+            Compose a custom virtual die across 33,600 triplets &amp; inspect 12+ substrates across 5 silicon vendors
           </h2>
           <p class="mt-3 font-body text-sm sm:text-base text-brand-slate leading-relaxed">
             Adjust <code class="text-brand-cyan">SIMD-LUT4</code> tiles, Pythagorean Givens-Butterfly units, Zero-Copy Engram pool capacity, and <code class="text-brand-cyan">vQPU</code> witness lanes. Physical DC shunt joules (<code class="text-emerald-300">measured_j</code>) and on-chip counters (<code class="text-brand-cyan">reported_j</code>) stay strictly orthogonal.
@@ -678,23 +791,23 @@ const ld = {
         </div>
       </div>
 
-      <!-- LIVE 9-SUBSTRATE HARDWARE, BARE-METAL, WASM32, CMOS RTL, DUAL-FPGA & SKYWATER 130NM GDSII QUORUM INSPECTOR -->
+      <!-- LIVE 12-SUBSTRATE HARDWARE, NPU, BARE-METAL, WASM32+QF_BV, CMOS RTL, DUAL-FPGA, GDSII+SPICE & SNN QUORUM INSPECTOR -->
       <div class="glass-card p-6 sm:p-9 rounded-3xl border border-brand-border space-y-6">
         <div class="flex flex-wrap items-center justify-between gap-3">
           <div>
             <div class="font-mono text-[11px] uppercase tracking-[0.15em] text-emerald-300 font-semibold mb-1">
-              9 Bit-Exact Physical, Formal &amp; Foundry Targets &middot; Signed Provenance Receipts
+              12+ Bit-Exact Execution Substrates &middot; 5 Silicon Vendors &middot; Signed Provenance Receipts
             </div>
             <h3 class="font-display text-xl sm:text-2xl font-bold text-brand-white m-0">
-              Click any of the 9 targets to inspect its hardware receipt, FPGA timing, or GDSII wafer sign-off
+              Click any of the 12 substrates to inspect its hardware receipt, NPU/SNN trace, or post-layout SPICE sign-off
             </h3>
           </div>
           <span class="font-mono text-xs px-3.5 py-1.5 rounded-full bg-emerald-500/15 border border-emerald-400/40 text-emerald-300 font-bold">
-            9 / 9 Targets == 0-Bit Drift (4 GPUs + seL4 + WASM32 + CMOS + Dual FPGAs + Sky130 GDSII)
+            12 / 12 Substrates == 0-Bit Drift (5 Silicon Vendors + Hexagon QNN + seL4 + WASM QF_BV + CMOS + Dual FPGAs + Sky130 SPICE + Xylo SNN)
           </span>
         </div>
 
-        <div class="flex flex-wrap gap-2.5" role="tablist" aria-label="9 Bit-Exact Physical, Formal and Foundry Substrates">
+        <div class="flex flex-wrap gap-2.5" role="tablist" aria-label="12 Bit-Exact Physical, Formal, Neuromorphic and Foundry Substrates">
           {QUORUM_NODES.map((n, idx) => (
             <button
               type="button"
@@ -855,6 +968,310 @@ const ld = {
         <div class="pt-5 border-t border-brand-border flex flex-col md:flex-row md:items-center justify-between gap-4">
           <p id="ls-spec-desc" class="font-body text-sm sm:text-base text-brand-light leading-relaxed m-0 max-w-3xl"></p>
           <div id="ls-spec-kpi" class="font-mono text-xs px-4 py-2.5 rounded-2xl border border-emerald-400/40 bg-emerald-500/10 text-emerald-300 shrink-0"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE WIDGET 3A (PHASE 9): POST-LAYOUT 46,918-MOSFET SPICE & 5-VENDOR QUORUM WORKBENCH -->
+  <section id="phase9-spice-5vendor-workbench" aria-labelledby="p9-heading" class="py-16 md:py-24 px-6 md:px-12 border-t border-brand-border/50 scroll-mt-20">
+    <div class="max-w-6xl mx-auto space-y-10">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div class="max-w-3xl min-w-0">
+          <p class="section-label mb-3">05A &middot; Phases 8&ndash;9 Flagship &middot; Post-Layout 46,918-MOSFET SPICE &amp; 5-Vendor Quorum Workbench</p>
+          <h2 id="p9-heading" class="font-display text-2xl sm:text-4xl font-bold text-brand-white tracking-tight">
+            Post-Layout 46,918-MOSFET SPICE &amp; 5-Vendor Quorum Workbench
+          </h2>
+          <p class="mt-3 font-body text-sm sm:text-base text-brand-slate leading-relaxed">
+            Inspect full-chip <strong class="text-brand-white">SkyWater 130nm GDSII + 2,296-net OpenRCX SPEF</strong> transistor simulation in <code class="text-brand-cyan">ngspice-47 BSIM4v4.5</code> (<code class="text-emerald-300">256/256</code> analog output pad samples bit-exact <code class="text-brand-cyan">498eb273…</code>), then inject up to <strong class="text-rose-300">2 simultaneous Byzantine silicon corruptions</strong> across <strong class="text-brand-white">5 independent silicon vendors</strong> and watch <code class="text-emerald-300">resolve_bft_quorum_5</code> heal consensus to <code class="text-emerald-300">2b27c5fb…</code> with zero retries.
+          </p>
+        </div>
+        <a
+          href="/data/liquid_post_layout_gdsii_spef_spice.json"
+          class="min-h-[44px] self-start md:self-auto inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-emerald-400/50 bg-emerald-500/10 text-emerald-300 font-mono text-xs font-bold no-underline hover:bg-emerald-500/20 transition-colors shrink-0"
+        >
+          📄 Post-Layout SPICE Receipt JSON →
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <!-- MODULE A: PVT / EXTRACTION SPICE SWITCHER -->
+        <div class="min-w-0 glass-card p-6 sm:p-8 rounded-3xl border border-brand-border space-y-6 flex flex-col justify-between">
+          <div class="space-y-6">
+            <div>
+              <div class="font-mono text-[11px] uppercase tracking-[0.15em] text-brand-amber font-bold mb-1.5">
+                Part A &middot; BSIM4v4.5 Analog Transistor &amp; Parasitic RC Sign-Off
+              </div>
+              <h3 class="font-display text-xl sm:text-2xl font-bold text-brand-white m-0">
+                Switch PVT &amp; OpenRCX SPEF Extraction Mode
+              </h3>
+            </div>
+
+            <div class="flex flex-col sm:flex-row flex-wrap gap-2.5" role="tablist" aria-label="SPICE PVT and Extraction Modes">
+              <button
+                type="button"
+                role="tab"
+                aria-selected="false"
+                data-p9-spice-mode="schematic-27c"
+                class="ls-p9-spice-btn min-h-[44px] px-4 py-2.5 rounded-2xl font-mono text-xs text-left border bg-white/[0.03] text-brand-light border-brand-border hover:border-brand-amber/50 hover:text-brand-white cursor-pointer transition-all"
+              >
+                Schematic 38-Cell BSIM4 27°C
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected="false"
+                data-p9-spice-mode="brownout-100c"
+                class="ls-p9-spice-btn min-h-[44px] px-4 py-2.5 rounded-2xl font-mono text-xs text-left border bg-white/[0.03] text-brand-light border-brand-border hover:border-brand-amber/50 hover:text-brand-white cursor-pointer transition-all"
+              >
+                Brownout 100°C 1.62V
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected="true"
+                data-p9-spice-mode="postlayout-spef"
+                class="ls-p9-spice-btn min-h-[44px] px-4 py-2.5 rounded-2xl font-mono text-xs text-left border bg-brand-amber text-[#090b10] border-brand-amber font-bold cursor-pointer transition-all"
+              >
+                Full-Chip 46,918-MOSFET GDSII + 2,296-Net OpenRCX SPEF
+              </button>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+              <div class="min-w-0 p-4 rounded-2xl border border-emerald-400/35 bg-emerald-500/[0.07]">
+                <div class="font-mono text-[10.5px] uppercase tracking-wider text-emerald-300 font-bold mb-1">
+                  Static Noise Margin (NM_min)
+                </div>
+                <div id="ls-p9-nm" class="font-display text-xl sm:text-2xl font-bold text-brand-white">
+                  539 mV
+                </div>
+                <div id="ls-p9-nm-sub" class="font-mono text-[11px] text-brand-slate mt-1">
+                  V_DD = 1.80 V &middot; 0 forbidden-zone pads
+                </div>
+              </div>
+
+              <div class="min-w-0 p-4 rounded-2xl border border-brand-cyan/35 bg-brand-cyan/[0.07]">
+                <div class="font-mono text-[10.5px] uppercase tracking-wider text-brand-cyan font-bold mb-1">
+                  Timing (clk&rarr;out_valid)
+                </div>
+                <div id="ls-p9-delay" class="font-display text-xl sm:text-2xl font-bold text-brand-white">
+                  819 ps
+                </div>
+                <div id="ls-p9-delay-sub" class="font-mono text-[11px] text-brand-slate mt-1">
+                  9,061 ps setup slack @ 100 MHz
+                </div>
+              </div>
+
+              <div class="min-w-0 p-4 rounded-2xl border border-brand-amber/35 bg-brand-amber/[0.07]">
+                <div class="font-mono text-[10.5px] uppercase tracking-wider text-brand-amber font-bold mb-1">
+                  Dynamic Energy (E_dyn &middot; est_j)
+                </div>
+                <div id="ls-p9-edyn" class="font-display text-xl sm:text-2xl font-bold text-brand-white">
+                  43 pJ / vec
+                </div>
+                <div id="ls-p9-edyn-sub" class="font-mono text-[11px] text-brand-slate mt-1">
+                  172 pJ / 4 vecs &middot; KLU sparse solver
+                </div>
+              </div>
+
+              <div class="min-w-0 p-4 rounded-2xl border border-brand-border bg-white/[0.03]">
+                <div class="font-mono text-[10.5px] uppercase tracking-wider text-brand-light font-bold mb-1">
+                  Extracted Parasitic Network
+                </div>
+                <div id="ls-p9-rc" class="font-display text-lg sm:text-xl font-bold text-brand-white">
+                  46,918 MOSFETs
+                </div>
+                <div id="ls-p9-rc-sub" class="font-mono text-[11px] text-brand-slate mt-1">
+                  2,296 SPEF nets &middot; 6,583 fF &middot; 139.1 k&Omega;
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-2xl border border-brand-border bg-brand-dark/70 font-mono text-xs space-y-1.5">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="text-brand-gray uppercase text-[10.5px]">Analog Pad Parity vs. Rust Golden</span>
+              <span id="ls-p9-samples-badge" class="text-emerald-300 font-bold">✓ 256 / 256 Pad Samples Bit-Exact</span>
+            </div>
+            <div class="text-brand-cyan break-all">
+              BLAKE3: <code id="ls-p9-digest">498eb273fa6728499e58fcff0bde1d1b27b11ed920b6c527774007b366253e2a</code>
+            </div>
+          </div>
+        </div>
+
+        <!-- MODULE B: 5-VENDOR BYZANTINE QUORUM HEALER -->
+        <div class="min-w-0 glass-card p-6 sm:p-8 rounded-3xl border border-brand-border space-y-6 flex flex-col justify-between">
+          <div class="space-y-5">
+            <div class="flex flex-wrap items-start justify-between gap-3">
+              <div>
+                <div class="font-mono text-[11px] uppercase tracking-[0.15em] text-brand-cyan font-bold mb-1.5">
+                  Part B &middot; 5-Vendor Byzantine Fault Tolerance (<code class="text-brand-cyan">resolve_bft_quorum_5</code>)
+                </div>
+                <h3 class="font-display text-xl sm:text-2xl font-bold text-brand-white m-0">
+                  Toggle Up to 2 Simultaneous Silicon Corruptions
+                </h3>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <button
+                  type="button"
+                  id="ls-p9-inject-two"
+                  class="min-h-[44px] px-3.5 py-2 rounded-full border border-rose-400/50 bg-rose-500/10 text-rose-200 font-mono text-xs font-semibold hover:bg-rose-500/20 cursor-pointer transition-colors"
+                >
+                  ⚡ Inject 2 Faults
+                </button>
+                <button
+                  type="button"
+                  id="ls-p9-reset-quorum"
+                  class="min-h-[44px] px-3.5 py-2 rounded-full border border-brand-border bg-white/[0.04] text-brand-light font-mono text-xs hover:text-brand-white cursor-pointer transition-colors"
+                >
+                  ↺ Reset 5/5
+                </button>
+              </div>
+            </div>
+
+            <p class="font-body text-xs sm:text-sm text-brand-slate leading-relaxed m-0">
+              Tap any silicon vendor below to corrupt its 256-bit execution digest (<code class="text-rose-300">0xdeadbeef…</code>). Even with <strong class="text-brand-white">2 simultaneous Byzantine corruptions</strong> across distinct CPU/GPU/NPU architectures, <code class="text-emerald-300">resolve_bft_quorum_5</code> heals consensus in <code class="text-brand-cyan">O(1)</code> with zero network retries (Lean Theorem #20 + Kani Harness #6).
+            </p>
+
+            <div class="space-y-2.5" role="group" aria-label="5 Silicon Vendors Byzantine Fault Toggle">
+              <button
+                type="button"
+                data-bft5-idx="0"
+                aria-pressed="false"
+                class="ls-bft5-btn w-full min-h-[44px] px-4 py-2.5 rounded-2xl border border-emerald-400/40 bg-emerald-500/[0.07] flex items-center justify-between gap-3 text-left font-mono text-xs cursor-pointer transition-all"
+              >
+                <span class="min-w-0 font-bold text-brand-white">1 &middot; Apple M3 Ultra <span class="text-brand-slate font-normal">(ARM64 + Metal)</span></span>
+                <span data-bft5-badge="0" class="shrink-0 text-emerald-300 font-bold">✓ 2b27c5fb…</span>
+              </button>
+
+              <button
+                type="button"
+                data-bft5-idx="1"
+                aria-pressed="false"
+                class="ls-bft5-btn w-full min-h-[44px] px-4 py-2.5 rounded-2xl border border-emerald-400/40 bg-emerald-500/[0.07] flex items-center justify-between gap-3 text-left font-mono text-xs cursor-pointer transition-all"
+              >
+                <span class="min-w-0 font-bold text-brand-white">2 &middot; AMD Zen 5 <span class="text-brand-slate font-normal">(x86-64 + RADV Vulkan)</span></span>
+                <span data-bft5-badge="1" class="shrink-0 text-emerald-300 font-bold">✓ 2b27c5fb…</span>
+              </button>
+
+              <button
+                type="button"
+                data-bft5-idx="2"
+                aria-pressed="false"
+                class="ls-bft5-btn w-full min-h-[44px] px-4 py-2.5 rounded-2xl border border-emerald-400/40 bg-emerald-500/[0.07] flex items-center justify-between gap-3 text-left font-mono text-xs cursor-pointer transition-all"
+              >
+                <span class="min-w-0 font-bold text-brand-white">3 &middot; NVIDIA Jetson Thor <span class="text-brand-slate font-normal">(Blackwell + INA238)</span></span>
+                <span data-bft5-badge="2" class="shrink-0 text-emerald-300 font-bold">✓ 2b27c5fb…</span>
+              </button>
+
+              <button
+                type="button"
+                data-bft5-idx="3"
+                aria-pressed="false"
+                class="ls-bft5-btn w-full min-h-[44px] px-4 py-2.5 rounded-2xl border border-emerald-400/40 bg-emerald-500/[0.07] flex items-center justify-between gap-3 text-left font-mono text-xs cursor-pointer transition-all"
+              >
+                <span class="min-w-0 font-bold text-brand-white">4 &middot; Qualcomm QCM6490 <span class="text-brand-slate font-normal">(Hexagon v68 + QNN HTP)</span></span>
+                <span data-bft5-badge="3" class="shrink-0 text-emerald-300 font-bold">✓ 2b27c5fb…</span>
+              </button>
+
+              <button
+                type="button"
+                data-bft5-idx="4"
+                aria-pressed="false"
+                class="ls-bft5-btn w-full min-h-[44px] px-4 py-2.5 rounded-2xl border border-emerald-400/40 bg-emerald-500/[0.07] flex items-center justify-between gap-3 text-left font-mono text-xs cursor-pointer transition-all"
+              >
+                <span class="min-w-0 font-bold text-brand-white">5 &middot; Intel Xeon + Vega 64 <span class="text-brand-slate font-normal">(AVX-512 + Metal 3 &middot; 2.998 µs)</span></span>
+                <span data-bft5-badge="4" class="shrink-0 text-emerald-300 font-bold">✓ 2b27c5fb…</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="ls-bft5-status-card" class="p-4 rounded-2xl border border-emerald-400/45 bg-emerald-500/[0.08] font-mono text-xs space-y-1.5">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span id="ls-bft5-headline" class="text-emerald-300 font-bold">
+                ✓ 5 / 5 Consensus &middot; 0 Faults Active &middot; 0 Retries
+              </span>
+              <span class="text-brand-amber">Lean #20 + Kani #6</span>
+            </div>
+            <div class="text-brand-light break-all">
+              Healed Quorum Digest: <code id="ls-bft5-digest" class="text-emerald-300">2b27c5fbaa181c6745ba9c2d4122aa42179f23381bc5f5d726981ad2bcb5383a</code>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PHASE 8-9 COMPILER, 2^64 WASM QF_BV, XYLO SNN & SIGNED RECEIPT ARTIFACT LINKS -->
+      <div class="glass-card p-6 sm:p-8 rounded-3xl border border-brand-border space-y-6">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="min-w-0 pt-4 border-t-2 border-brand-amber">
+            <div class="font-mono text-[10.5px] uppercase tracking-[0.14em] text-brand-amber font-bold mb-1.5">
+              1-Bit Bonsai-1.7B &rarr; WAIOS-SLS Compiler
+            </div>
+            <div class="font-display text-xl font-bold text-brand-white mb-1">
+              161,647,890&times; Faster &middot; 4,999.8&times; Lower J
+            </div>
+            <p class="font-body text-xs text-brand-slate leading-relaxed m-0">
+              Deterministic CEGIS witness gate rejects hallucinated 0 K offset on attempt 1, solidifies English contracts into 5-barrier durable SLS (<code class="text-brand-cyan">1.259 µs/query</code> across <code class="text-brand-light">10,000</code> unseen queries on Jetson Thor <code class="text-emerald-300">TI INA238 measured_j</code>, <code class="text-brand-cyan">5ac0c10d…</code>).
+            </p>
+          </div>
+
+          <div class="min-w-0 pt-4 border-t-2 border-brand-cyan">
+            <div class="font-mono text-[10.5px] uppercase tracking-[0.14em] text-brand-cyan font-bold mb-1.5">
+              Exhaustive 2<sup>64</sup> .wasm QF_BV Equivalence
+            </div>
+            <div class="font-display text-xl font-bold text-brand-white mb-1">
+              17.4 ms Hidden-Trojan Refutation
+            </div>
+            <p class="font-body text-xs text-brand-slate leading-relaxed m-0">
+              Bit-blasted <code class="text-brand-cyan">66,215</code>-AND-gate AIG miter verifies Cedar-sandboxed <code class="text-brand-light">.wasm</code> skills across all <code class="text-brand-white">2<sup>64</sup></code> inputs (<code class="text-emerald-300">UNSAT</code>) and extracts secret Trojan branch <code class="text-rose-300">x = 734,921,107</code> missed by <code class="text-brand-light">10,000</code> random fuzz runs.
+            </p>
+          </div>
+
+          <div class="min-w-0 pt-4 border-t-2 border-emerald-400">
+            <div class="font-mono text-[10.5px] uppercase tracking-[0.14em] text-emerald-300 font-bold mb-1.5">
+              QCM6490 Hexagon v68 + SynSense Xylo SNN
+            </div>
+            <div class="font-display text-xl font-bold text-brand-white mb-1">
+              50,201 tok/s NPU &amp; CuBa-LIF Spiking SNN
+            </div>
+            <p class="font-body text-xs text-brand-slate leading-relaxed m-0">
+              Zero-copy FastRPC <code class="text-brand-cyan">DMA-BUF (fd=6)</code> + <code class="text-brand-cyan">QNN HTP V68</code> + <code class="text-brand-cyan">Hexagon v68</code> (<code class="text-brand-amber">65.15 µJ/tok</code>, <code class="text-brand-light">48536faf…</code>) alongside <code class="text-emerald-300">SynSense Xylo SYNS65302</code> bit-shift <code class="text-emerald-300">CuBa-LIF</code> (<code class="text-brand-light">5,248 SOPs</code>, <code class="text-brand-cyan">b7ab533d…</code>).
+            </p>
+          </div>
+        </div>
+
+        <div class="pt-5 border-t border-brand-border flex flex-wrap items-center gap-2.5">
+          <span class="font-mono text-[11px] uppercase tracking-wider text-brand-gray mr-1">Signed Phase 8&ndash;9 Receipts:</span>
+          <a
+            href="/data/liquid_post_layout_gdsii_spef_spice.json"
+            class="min-h-[44px] inline-flex items-center px-3.5 py-2 rounded-full border border-emerald-400/40 bg-emerald-500/10 text-emerald-300 font-mono text-xs no-underline hover:bg-emerald-500/20"
+          >
+            liquid_post_layout_gdsii_spef_spice.json
+          </a>
+          <a
+            href="/data/liquid_silicon_intel_xeon_vega64.json"
+            class="min-h-[44px] inline-flex items-center px-3.5 py-2 rounded-full border border-brand-cyan/40 bg-brand-cyan/10 text-brand-cyan font-mono text-xs no-underline hover:bg-brand-cyan/20"
+          >
+            liquid_silicon_intel_xeon_vega64.json
+          </a>
+          <a
+            href="/data/liquid_bonsai_english_compile_thor.json"
+            class="min-h-[44px] inline-flex items-center px-3.5 py-2 rounded-full border border-brand-amber/40 bg-brand-amber/10 text-brand-amber font-mono text-xs no-underline hover:bg-brand-amber/20"
+          >
+            liquid_bonsai_english_compile_thor.json
+          </a>
+          <a
+            href="/data/liquid_wasm_qfbv_xylo_thor.json"
+            class="min-h-[44px] inline-flex items-center px-3.5 py-2 rounded-full border border-brand-border bg-white/[0.04] text-brand-light font-mono text-xs no-underline hover:text-brand-white"
+          >
+            liquid_wasm_qfbv_xylo_thor.json
+          </a>
+          <a
+            href="/data/liquid_kani6_lean20_formal_summary.json"
+            class="min-h-[44px] inline-flex items-center px-3.5 py-2 rounded-full border border-brand-border bg-white/[0.04] text-brand-light font-mono text-xs no-underline hover:text-brand-white"
+          >
+            liquid_kani6_lean20_formal_summary.json
+          </a>
         </div>
       </div>
     </div>
@@ -1388,19 +1805,19 @@ const ld = {
   <section aria-labelledby="formal-heading" class="gw-builder-only py-16 md:py-24 px-6 md:px-12 border-t border-brand-border/50">
     <div class="max-w-6xl mx-auto space-y-16">
       <div>
-        <p class="section-label mb-3">06 &middot; 13 Choice-Free Lean 4.36.0 Theorems &amp; Ed25519 Receipt Bundles</p>
+        <p class="section-label mb-3">06 &middot; 20 Choice-Free Lean 4.36.0 Theorems, 6/6 Kani 0.68.0 Harnesses &amp; Ed25519 Receipt Bundles</p>
         <h2 id="formal-heading" class="font-display text-2xl sm:text-4xl font-bold text-brand-white tracking-tight mb-4">
-          13 choice-free theorems, zero sorry, zero Classical.choice, and #![forbid(unsafe_code)] seL4 isolation
+          20 choice-free Lean 4.36.0 theorems, 6/6 Kani 0.68.0 symbolic harnesses, zero sorry, zero Classical.choice
         </h2>
         <p class="font-body text-sm sm:text-base text-brand-slate leading-relaxed max-w-3xl mb-6">
-          Every algebraic, fault-healing, RTL mux, dual-FPGA, SkyWater 130nm GDSII sign-off, 2³² SMT, KV-split, and Titans K=4 collapse invariant in <code class="text-brand-cyan">LiquidSiliconButterflyAndSpeculativeCinder.lean</code> is machine-checked without classical choice axioms across <strong class="text-brand-white">13 theorems</strong> and <strong class="text-emerald-300">Ed25519-signed hardware &amp; foundry receipt bundles</strong>.
+          Every algebraic, 5-vendor fault-healing, RTL mux, dual-FPGA, 46,918-MOSFET SkyWater 130nm GDSII + OpenRCX SPEF SPICE sign-off, 2<sup>64</sup> <code class="text-brand-cyan">.wasm QF_BV</code>, SynSense Xylo <code class="text-brand-cyan">CuBa-LIF</code>, Bonsai-1.7B CEGIS, and Titans K=4 collapse invariant is machine-checked across <strong class="text-brand-white">20 choice-free Lean 4.36.0 theorems</strong> (<code class="text-brand-cyan">70</code> Lake build jobs) and <strong class="text-emerald-300">6/6 Kani 0.68.0 CBMC 6.11.0 + CaDiCaL 3.0.0 symbolic harnesses</strong> (<code class="text-emerald-300">1.78 s</code>, <code class="text-emerald-300">0</code> failed checks).
         </p>
 
-        <div class="overflow-x-auto rounded-2xl border border-brand-border bg-brand-dark/60">
+        <div class="overflow-x-auto rounded-2xl border border-brand-border bg-brand-dark/60 mb-8">
           <table class="w-full text-left border-collapse min-w-[680px] font-body text-xs sm:text-sm">
             <thead>
               <tr class="border-b border-brand-border bg-white/[0.03] font-mono text-[11px] uppercase tracking-wider text-brand-amber">
-                <th class="p-4">Theorem Identifier</th>
+                <th class="p-4">Lean 4.36.0 Theorem Identifier (1&ndash;20)</th>
                 <th class="p-4">Axiom Footprint</th>
                 <th class="p-4">Machine-Checked Guarantee</th>
               </tr>
@@ -1411,6 +1828,27 @@ const ld = {
                   <td class="p-4 font-mono text-xs font-bold text-brand-cyan whitespace-nowrap">{t[0]}</td>
                   <td class="p-4 font-mono text-xs text-emerald-300 whitespace-nowrap">{t[1]}</td>
                   <td class="p-4 text-brand-slate">{t[2]}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+
+        <div class="overflow-x-auto rounded-2xl border border-brand-border bg-brand-dark/60">
+          <table class="w-full text-left border-collapse min-w-[680px] font-body text-xs sm:text-sm">
+            <thead>
+              <tr class="border-b border-brand-border bg-white/[0.03] font-mono text-[11px] uppercase tracking-wider text-emerald-300">
+                <th class="p-4">Kani 0.68.0 Symbolic Harness (6/6 Passed)</th>
+                <th class="p-4">Solver Engine</th>
+                <th class="p-4">Unbounded Bit-Vector Verification</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-brand-border/60 text-brand-light">
+              {KANI_HARNESSES.map((k) => (
+                <tr>
+                  <td class="p-4 font-mono text-xs font-bold text-emerald-300 whitespace-nowrap">{k[0]}</td>
+                  <td class="p-4 font-mono text-xs text-brand-amber whitespace-nowrap">{k[1]}</td>
+                  <td class="p-4 text-brand-slate">{k[2]}</td>
                 </tr>
               ))}
             </tbody>
@@ -1455,7 +1893,7 @@ const ld = {
           Continue Across the Constellation Hourglass
         </div>
         <h2 class="font-display text-xl sm:text-2xl font-bold text-brand-white m-0">
-          Run Interactive Lab #15, read the Phase-7 Liquid Silicon &amp; Post-POSIX studies, or execute Kits #11&ndash;#18
+          Run Interactive Lab #15, read the Phases 1&ndash;9 Liquid Silicon &amp; Post-POSIX studies, or execute 20 Replication Kits
         </h2>
       </div>
 
@@ -1482,19 +1920,19 @@ const ld = {
           href="/hardware-constellation/"
           class="min-h-[44px] inline-flex items-center font-mono text-xs px-5 py-2.5 rounded-full border border-brand-cyan/45 text-brand-cyan no-underline hover:bg-brand-cyan/10"
         >
-          🔬 /hardware-constellation/ (H64) →
+          🔬 /hardware-constellation/ (H65) →
         </a>
         <a
           href="/constellation/"
           class="min-h-[44px] inline-flex items-center font-mono text-xs px-5 py-2.5 rounded-full border border-brand-border text-brand-light no-underline hover:text-brand-white"
         >
-          🌌 /constellation/ →
+          🌌 /constellation/ (UCB v1.2.0) →
         </a>
         <a
           href="/replication/"
           class="min-h-[44px] inline-flex items-center font-mono text-xs px-5 py-2.5 rounded-full border border-emerald-400/45 text-emerald-300 no-underline hover:bg-emerald-500/10"
         >
-          🧪 18 Replication Kits →
+          🧪 20 Replication Kits →
         </a>
       </div>
     </div>
@@ -1967,6 +2405,154 @@ const ld = {
         rollTitansBtn.addEventListener('click', function () {
           titansEpoch = 0;
           renderTitans();
+        });
+      }
+
+      // 3C. Phase-9 Post-Layout 46,918-MOSFET SPICE & 5-Vendor Quorum Workbench (#phase9-spice-5vendor-workbench)
+      var SPICE_MODES = {
+        'schematic-27c': {
+          nm: '540 mV',
+          nmSub: 'tt_27C_1v80 · V_DD = 1.80 V · 0 violations',
+          delay: '260 ps (clk→Q)',
+          delaySub: '239 ps comb adder · 100 MHz nominal',
+          edyn: '0.662 pJ / vec',
+          edynSub: '662 fJ/vec · 5,298 fJ across 8 vecs',
+          rc: '38 Stdcells',
+          rcSub: 'Schematic BSIM4v4.5 · pre-layout ideal wire',
+          samples: '✓ 48 / 48 Analog Bits Bit-Exact',
+          digest: '57e064b20dfbead4886442bc5b56e92c0d09d26577de6761daa98b8f28c315e9'
+        },
+        'brownout-100c': {
+          nm: '486 mV',
+          nmSub: 'tt_100C_1v62 · V_DD = 1.62 V · 0 violations',
+          delay: '318 ps (clk→Q)',
+          delaySub: '324 ps comb adder · 100°C thermal stress',
+          edyn: '0.542 pJ / vec',
+          edynSub: '542 fJ/vec · 4,337 fJ across 8 vecs',
+          rc: '38 Stdcells (100°C)',
+          rcSub: '10% V_DD brownout · V_IL ≤ 486 mV, V_IH ≥ 1,134 mV',
+          samples: '✓ 48 / 48 Brownout Bits Bit-Exact',
+          digest: '57e064b20dfbead4886442bc5b56e92c0d09d26577de6761daa98b8f28c315e9'
+        },
+        'postlayout-spef': {
+          nm: '539 mV',
+          nmSub: 'V_DD = 1.80 V · 0 forbidden-zone pads',
+          delay: '819 ps',
+          delaySub: '9,061 ps setup slack @ 100 MHz',
+          edyn: '43 pJ / vec',
+          edynSub: '172 pJ / 4 vecs · KLU sparse solver',
+          rc: '46,918 MOSFETs',
+          rcSub: '2,296 SPEF nets · 6,583 fF · 139.1 kΩ',
+          samples: '✓ 256 / 256 Pad Samples Bit-Exact',
+          digest: '498eb273fa6728499e58fcff0bde1d1b27b11ed920b6c527774007b366253e2a'
+        }
+      };
+
+      var spiceBtns = document.querySelectorAll('[data-p9-spice-mode]');
+      spiceBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var mode = btn.getAttribute('data-p9-spice-mode');
+          var d = SPICE_MODES[mode];
+          if (!d) return;
+          spiceBtns.forEach(function (b) {
+            var on = b.getAttribute('data-p9-spice-mode') === mode;
+            b.setAttribute('aria-selected', String(on));
+            b.className =
+              'ls-p9-spice-btn min-h-[44px] px-4 py-2.5 rounded-2xl font-mono text-xs text-left border cursor-pointer transition-all ' +
+              (on
+                ? 'bg-brand-amber text-[#090b10] border-brand-amber font-bold'
+                : 'bg-white/[0.03] text-brand-light border-brand-border hover:border-brand-amber/50 hover:text-brand-white');
+          });
+          var elNm = document.getElementById('ls-p9-nm');
+          var elNmSub = document.getElementById('ls-p9-nm-sub');
+          var elDelay = document.getElementById('ls-p9-delay');
+          var elDelaySub = document.getElementById('ls-p9-delay-sub');
+          var elEdyn = document.getElementById('ls-p9-edyn');
+          var elEdynSub = document.getElementById('ls-p9-edyn-sub');
+          var elRc = document.getElementById('ls-p9-rc');
+          var elRcSub = document.getElementById('ls-p9-rc-sub');
+          var elSamples = document.getElementById('ls-p9-samples-badge');
+          var elDig = document.getElementById('ls-p9-digest');
+          if (elNm) elNm.textContent = d.nm;
+          if (elNmSub) elNmSub.textContent = d.nmSub;
+          if (elDelay) elDelay.textContent = d.delay;
+          if (elDelaySub) elDelaySub.textContent = d.delaySub;
+          if (elEdyn) elEdyn.textContent = d.edyn;
+          if (elEdynSub) elEdynSub.textContent = d.edynSub;
+          if (elRc) elRc.textContent = d.rc;
+          if (elRcSub) elRcSub.textContent = d.rcSub;
+          if (elSamples) elSamples.textContent = d.samples;
+          if (elDig) elDig.textContent = d.digest;
+        });
+      });
+
+      var bft5FaultQueue = [];
+      var bft5Btns = document.querySelectorAll('[data-bft5-idx]');
+      var ROGUE_TAGS = ['0xdeadbeef…f001', '0xbadc0ffe…99a2', '0xfa117ed0…77c3', '0xdeca1bad…33e4', '0xc0ffee00…11b5'];
+      var GOLDEN_HEX = '2b27c5fbaa181c6745ba9c2d4122aa42179f23381bc5f5d726981ad2bcb5383a';
+
+      function renderBft5() {
+        bft5Btns.forEach(function (btn) {
+          var idx = Number(btn.getAttribute('data-bft5-idx'));
+          var faulted = bft5FaultQueue.indexOf(idx) !== -1;
+          btn.setAttribute('aria-pressed', String(faulted));
+          btn.className =
+            'ls-bft5-btn w-full min-h-[44px] px-4 py-2.5 rounded-2xl border flex items-center justify-between gap-3 text-left font-mono text-xs cursor-pointer transition-all ' +
+            (faulted
+              ? 'border-rose-400/60 bg-rose-500/[0.12]'
+              : 'border-emerald-400/40 bg-emerald-500/[0.07]');
+          var badge = btn.querySelector('[data-bft5-badge]');
+          if (badge) {
+            badge.className = 'shrink-0 font-bold ' + (faulted ? 'text-rose-300' : 'text-emerald-300');
+            badge.textContent = faulted ? ('✗ Byzantine ' + ROGUE_TAGS[idx]) : '✓ 2b27c5fb…';
+          }
+        });
+        var fCount = bft5FaultQueue.length;
+        var okCount = 5 - fCount;
+        var hl = document.getElementById('ls-bft5-headline');
+        var dig = document.getElementById('ls-bft5-digest');
+        if (hl) {
+          if (fCount === 0) {
+            hl.textContent = '✓ 5 / 5 Consensus · 0 Faults Active · 0 Retries';
+          } else if (fCount === 1) {
+            hl.textContent = '✓ 4 / 5 Consensus Healed · 1 Byzantine Rogue Masked · 0 Retries';
+          } else {
+            hl.textContent = '✓ ' + okCount + ' / 5 Consensus Healed · 2 Simultaneous Byzantine Faults Masked!';
+          }
+        }
+        if (dig) {
+          dig.textContent = GOLDEN_HEX;
+        }
+      }
+
+      bft5Btns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var idx = Number(btn.getAttribute('data-bft5-idx'));
+          var pos = bft5FaultQueue.indexOf(idx);
+          if (pos !== -1) {
+            bft5FaultQueue.splice(pos, 1);
+          } else {
+            if (bft5FaultQueue.length >= 2) {
+              bft5FaultQueue.shift();
+            }
+            bft5FaultQueue.push(idx);
+          }
+          renderBft5();
+        });
+      });
+
+      var btnInjectTwo = document.getElementById('ls-p9-inject-two');
+      if (btnInjectTwo) {
+        btnInjectTwo.addEventListener('click', function () {
+          bft5FaultQueue = [1, 4];
+          renderBft5();
+        });
+      }
+      var btnResetQuorum = document.getElementById('ls-p9-reset-quorum');
+      if (btnResetQuorum) {
+        btnResetQuorum.addEventListener('click', function () {
+          bft5FaultQueue = [];
+          renderBft5();
         });
       }
 

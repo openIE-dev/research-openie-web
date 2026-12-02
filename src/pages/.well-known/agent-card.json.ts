@@ -8,9 +8,9 @@ export const GET: APIRoute = async () => {
   const card = {
     name: 'OpenIE Research',
     aliases: ['research.openie.dev', 'Open Interface Engineering Research'],
-    version: '1.6.0',
+    version: '1.7.0',
     description:
-      'Open-access 31-study research catalog (with 248 full 8-language translated editions across zh-Hans, es, fr, de, ja, pt, hi, ar), full-text Markdown & LaTeX twins, stamped PDFs, reproducibility digests, RCE language specification chapters, Kepler-vs-Tycho Residual Fabric Utilization, Workload Break-Even & Priority-9 FormJEPA 12.226 J measured_j Fabric-Schedule Synthesis (/automation-pipelines/#tco-break-even, /papers/residual-fabric-utilization/, & /data/formjepa_fabric_schedule_thor_ina238.json), Phase-7 9-target Liquid Silicon bridge (/liquid-silicon/, 80-step SkyWater 130nm GDSII wafer photomask, Artix-7/iCE40 0-DSP bitstreams, 2^32 Bitwuzla+Z3 SMT sign-off & Future-Present Titans speculative decode), Silicon Constellation (/hardware-constellation/, 11 CPU ISAs, 14 compute fabrics, 155 + 6 zero-axiom Lean 4.36.0 kernels & Horizon H64 41-PD seL4 HIL), Language Constellation & Universal Coding Basis v1.0.0 (/constellation/ & /papers/universal-coding-basis/, 12,117 languages / 270 grammars / ucb-hourglass / 5th native WebGPU WGSL target / 400/400 cleanroom/spec v1 / Lux ~309 us Design Control Plane), JouleDB v0.35.0 (27-format CAS, 1.82s TPC-H SF=10, 112 MCP tools) & Scholar Commons v84 (69-tool MCP, 13 v0.58.0 SDKs, https://scholar.askdavidc.ai/hourglass), 18 guided interactive labs (/tutorials/), 18 standalone Apache-2.0 Replication Kits (/replication/), 25 Research Radio broadcasts (/radio/), interactive /living/ observatories, Sovereign Multimodal Voice/Vision Co-Pilot (/live/ & openie-ecosystem-dock.js), and companion 65-entry Chronicle (blog.openie.dev) under Signed Provenance · Self-Checked and strict measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered non-mixing.',
+      'Open-access 40-entry research & media catalog (32 papers + 2 whitepaper products, with 248+ full 8-language translated editions across zh-Hans, es, fr, de, ja, pt, hi, ar), full-text Markdown & LaTeX twins, stamped PDFs, reproducibility digests, RCE language specification chapters, Kepler-vs-Tycho Residual Fabric Utilization, Six-Tier Formulaic Mastery & Code+Simulation Dreaming (/papers/formulaic-mastery-dreaming/, Kits #20 & #21 @ 652b5b6), Proposition E4 cold brownfield PR benchmark (@ fab4cf5) & Priority-9 FormJEPA 12.226 J measured_j Fabric-Schedule Synthesis (/automation-pipelines/#tco-break-even, /papers/residual-fabric-utilization/, & /data/formjepa_fabric_schedule_thor_ina238.json), Phases 1–9 Liquid Silicon bridge (/liquid-silicon/, @ db58d86: 80-step SkyWater 130nm GDSII wafer photomask + 46,918-MOSFET post-layout OpenRCX SPEF ngspice 47 sign-off, 5 silicon vendors, Artix-7/iCE40 0-DSP bitstreams, 2^32 Bitwuzla+Z3 SMT sign-off, Future-Present Titans speculative decode, & 20 Lean / 6 Kani proofs), Silicon Constellation (/hardware-constellation/, 11 CPU ISAs, 14 compute fabrics, Horizon H65 43-PD seL4 HIL + 3-graph DMA-BUF QnnMem + Alif E7 10-stage Vela + DWMAC4 TSN + Slot Q & 189 WaiosProofs Lean 4.36.0 theorems), Language Constellation & Universal Coding Basis v1.2.0 (/constellation/ & /papers/universal-coding-basis/, @ 478b769: 17 crates / 12,117 languages / 286 Tree-sitter grammars / Lean 4.36.0 N=64 17,920-bit MDL proof / ucb-cospan / ucb-fabric R1–R5 / <16 ms edit-time LSP / ucb-hourglass / WebGPU WGSL / Lux ~309 us Design Control Plane), JouleDB v0.36.0 (35-format CAS, 1.52s TPC-H SF=10, 116 MCP tools) & Scholar Commons v86 (68 full / 8 core MCP tools, v0.60.0 SDKs, https://scholar.askdavidc.ai/hourglass), 20 guided interactive labs (/tutorials/), 22 standalone Apache-2.0 Replication Kits (/replication/), 26 Research Radio broadcasts (/radio/), interactive /living/ observatories, Sovereign Multimodal Voice/Vision Co-Pilot (/live/ & openie-ecosystem-dock.js), and companion 66-entry Chronicle (blog.openie.dev) under Signed Provenance · Self-Checked and strict measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered non-mixing.',
     documentationUrl: `${BASE}/llms.txt`,
     provider: {
       organization: 'Open Interface Engineering, Inc.',
@@ -80,6 +80,7 @@ export const GET: APIRoute = async () => {
           `${BASE}/tv/`,
           `${BASE}/radio/`,
           `${BASE}/tutorials/`,
+          `${BASE}/tutorials/?lab=lab-20-ucb-cospan-fabric-mdl`,
           `${BASE}/tutorials/?lab=lab-18-formjepa-fabric-schedule`,
           'https://scholar.askdavidc.ai/hourglass',
           `${BASE}/living/fpga-sim/`,
@@ -90,13 +91,18 @@ export const GET: APIRoute = async () => {
         id: 'verify_data_and_reproducibility',
         name: 'Inspect cryptographic pre-registrations, PDF stamps, and energy labels',
         description:
-          'Read /data/ and /replication/ (18 standalone Apache-2.0 kits including Kits #11-#18 for Phase-7 9-target Liquid Silicon + SkyWater 130nm GDSII + Dual-FPGA + 2^32 SMT, Post-POSIX Single-Level Stores, Numeric Regime R8 + Kulisch 4,352-Bit Ledgers, Horizon H64 41-PD seL4 HIL + 0 ns DWMAC4 PPS0, 11-ISA Invariance, 155 + 6 Zero-Axiom Six-Kernel Lean 4.36.0 Extraction, Universal Coding Basis v1.0.0 ucb-hourglass + 5th native WebGPU WGSL target + 400/400 cleanroom/spec v1 + Lux Design Gate, and Priority-9 FormJEPA 12.226 J measured_j Fabric-Schedule Synthesis + Workload Break-Even Falsifiers) for repository paths, SHA-256/BLAKE3 digests, IETF RFC 9052 COSE_Sign1 receipts, OpenTimestamps and drand pre-registrations, and energy measurement class separation (est_j, reported_j, measured_j), and /pdfs/stamps.json for page-to-PDF hashes.',
+          'Read /data/ and /replication/ (22 standalone Apache-2.0 kits across the 40-entry / 32-paper + 2-product catalog, including Kits #11-#22 for Phases 1–9 Liquid Silicon 46,918-MOSFET post-layout SkyWater 130nm SPICE + 5 silicon vendors + 20 Lean / 6 Kani proofs, Post-POSIX Single-Level Stores, Numeric Regime R8 + Kulisch 4,352-Bit Ledgers, Horizon H65 43-PD seL4 HIL + 3-graph DMA-BUF QnnMem + Alif E7 10-stage Vela + DWMAC4 TSN + Slot Q + 189 WaiosProofs, 11-ISA Invariance, Zero-Axiom Six-Kernel Lean 4.36.0 Extraction, Universal Coding Basis v1.2.0 @ 478b769 across 17 crates / 286 grammars / N=64 MDL Lean proof / ucb-cospan / ucb-fabric R1–R5 / <16 ms LSP / Lux Gate, Priority-9 FormJEPA 12.226 J measured_j Fabric-Schedule Synthesis, Proposition E4 @ fab4cf5 cold brownfield PR benchmark, Paired Structuring & E1/E3 Crossing @ 652b5b6, and Six-Tier Formulaic Mastery Dreaming @ 652b5b6) for repository paths, SHA-256/BLAKE3 digests, IETF RFC 9052 COSE_Sign1 receipts, OpenTimestamps and drand pre-registrations, and energy measurement class separation (est_j, reported_j, measured_j, with TI INA3221 and TI INA238 never summed), and /pdfs/stamps.json for page-to-PDF hashes.',
         inputModes: ['text/plain'],
         outputModes: ['text/html', 'application/json'],
         tags: ['reproducibility', 'preregistration', 'drand', 'opentimestamps', 'energy', 'cose-sign1'],
         examples: [
           `${BASE}/data/`,
           `${BASE}/replication/`,
+          `${BASE}/data/cospan-v1-1-benchmarks.json`,
+          `${BASE}/data/fabric-v1-2-benchmarks.json`,
+          `${BASE}/data/basis-optimality.lean`,
+          `${BASE}/data/liquid_post_layout_gdsii_spef_spice.json`,
+          `${BASE}/data/liquid_kani6_lean20_formal_summary.json`,
           `${BASE}/data/formjepa_fabric_schedule_thor_ina238.json`,
           `${BASE}/data/formjepa_fabric_schedule_m3_ultra.json`,
           `${BASE}/data/formjepa_schedule_bench.rs`,
@@ -111,9 +117,9 @@ export const GET: APIRoute = async () => {
       },
       {
         id: 'engage_multimodal_live_copilot_and_chronicle',
-        name: 'Launch Sovereign Multimodal Voice/Vision Co-Pilot, Scholar v84 / JouleDB v0.35.0 Bus, 25 Radio Broadcasts & 65-Entry Chronicle',
+        name: 'Launch Sovereign Multimodal Voice/Vision Co-Pilot, Scholar v86 / JouleDB v0.36.0 Bus, 26 Radio Broadcasts & 66-Entry Chronicle',
         description:
-          'Fetch /live/hmi-corpus.json (study & hub cards with Clopper-Pearson bounds, fired falsifiers, and Measured/Reported/Estimated/Unmetered separation) and https://blog.openie.dev/live/blog-corpus.json (65 Chronicle entries), connect to Scholar Commons v84 (69 MCP tools, 13 v0.58.0 SDKs, https://scholar.askdavidc.ai/hourglass) and JouleDB v0.35.0 (27-format CAS, 1.82s TPC-H SF=10, 112 MCP tools), browse 18 Guided Labs (/tutorials/) and 25 Research Radio broadcasts (/radio/), embed https://research.openie.dev/live/openie-ecosystem-dock.js across *.openie.dev, or inspect canonical syndication at /syndication/ and /syndication/medium/<slug>/.',
+          'Fetch /live/hmi-corpus.json (study & hub cards across 40 catalog entries / 32 papers + 2 products with Clopper-Pearson bounds, fired falsifiers, and Measured/Reported/Estimated/Unmetered separation) and https://blog.openie.dev/live/blog-corpus.json (66 Chronicle entries), connect to Scholar Commons v86 (68 full / 8 core MCP tools, v0.60.0 SDKs, https://scholar.askdavidc.ai/hourglass) and JouleDB v0.36.0 (35-format CAS, 1.52s TPC-H SF=10, 116 MCP tools), browse 20 Guided Labs (/tutorials/), 22 Replication Kits (/replication/), and 26 Research Radio broadcasts (/radio/), embed https://research.openie.dev/live/openie-ecosystem-dock.js across *.openie.dev, or inspect canonical syndication at /syndication/ and /syndication/medium/<slug>/.',
         inputModes: ['text/plain', 'application/json'],
         outputModes: ['application/json', 'text/html', 'text/markdown'],
         tags: ['multimodal', 'voice', 'vision', 'copilot', 'chronicle', 'provenance', 'scholar', 'jouledb'],

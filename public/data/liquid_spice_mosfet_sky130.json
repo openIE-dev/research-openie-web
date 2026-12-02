@@ -1,0 +1,395 @@
+{
+  "host_label": "m3-ultra-macos-arm64",
+  "arch_os": "aarch64-macos",
+  "ngspice_version": "** ngspice-47 : Circuit level simulation program",
+  "pdk_model_path": "/Users/dcharlot/.volare/sky130A/libs.tech/ngspice/sky130.lib.spice",
+  "stdcell_spice_path": "/Users/dcharlot/.volare/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_fd_sc_hd.spice",
+  "stdcell_count": 38,
+  "clock_freq_mhz": 100,
+  "rust_golden_outputs": [
+    14,
+    -18,
+    30,
+    -30,
+    0,
+    -10,
+    -3,
+    5
+  ],
+  "rust_golden_blake3_hex": "57e064b20dfbead4886442bc5b56e92c0d09d26577de6761daa98b8f28c315e9",
+  "nominal_27c_1v80": {
+    "corner_label": "tt_27C_1v80",
+    "pdk_corner": "tt",
+    "temperature_c": 27,
+    "vdd_mv": 1800,
+    "vil_max_mv": 540,
+    "vih_min_mv": 1260,
+    "vectors_verified": 8,
+    "analog_bits_sampled": 48,
+    "forbidden_zone_violations": 0,
+    "worst_low_mv": 0,
+    "worst_high_mv": 1800,
+    "min_noise_margin_mv": 540,
+    "clk_to_q_delay_ps": 260,
+    "comb_adder_delay_ps": 239,
+    "supply_charge_femtocoulombs": 2943,
+    "energy_femtojoules_total": 5298,
+    "energy_femtojoules_per_vector": 662,
+    "analog_decoded_blake3_hex": "57e064b20dfbead4886442bc5b56e92c0d09d26577de6761daa98b8f28c315e9",
+    "matches_rust_golden_bit_exact": true,
+    "vector_samples": [
+      {
+        "cycle_idx": 0,
+        "inputs_i4": [
+          5,
+          -3,
+          4,
+          -2
+        ],
+        "expected_i6": 14,
+        "decoded_analog_i6": 14,
+        "bit_voltages_mv": [
+          0,
+          1800,
+          1800,
+          1800,
+          0,
+          0
+        ],
+        "min_noise_margin_mv": 540
+      },
+      {
+        "cycle_idx": 1,
+        "inputs_i4": [
+          -6,
+          5,
+          -4,
+          3
+        ],
+        "expected_i6": -18,
+        "decoded_analog_i6": -18,
+        "bit_voltages_mv": [
+          0,
+          1800,
+          1800,
+          1800,
+          0,
+          1800
+        ],
+        "min_noise_margin_mv": 540
+      },
+      {
+        "cycle_idx": 2,
+        "inputs_i4": [
+          7,
+          -8,
+          7,
+          -8
+        ],
+        "expected_i6": 30,
+        "decoded_analog_i6": 30,
+        "bit_voltages_mv": [
+          0,
+          1800,
+          1800,
+          1800,
+          1800,
+          0
+        ],
+        "min_noise_margin_mv": 540
+      },
+      {
+        "cycle_idx": 3,
+        "inputs_i4": [
+          -8,
+          7,
+          -8,
+          7
+        ],
+        "expected_i6": -30,
+        "decoded_analog_i6": -30,
+        "bit_voltages_mv": [
+          0,
+          1800,
+          0,
+          0,
+          0,
+          1800
+        ],
+        "min_noise_margin_mv": 540
+      },
+      {
+        "cycle_idx": 4,
+        "inputs_i4": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected_i6": 0,
+        "decoded_analog_i6": 0,
+        "bit_voltages_mv": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "min_noise_margin_mv": 540
+      },
+      {
+        "cycle_idx": 5,
+        "inputs_i4": [
+          -1,
+          2,
+          -3,
+          4
+        ],
+        "expected_i6": -10,
+        "decoded_analog_i6": -10,
+        "bit_voltages_mv": [
+          0,
+          1800,
+          1800,
+          0,
+          1800,
+          1800
+        ],
+        "min_noise_margin_mv": 540
+      },
+      {
+        "cycle_idx": 6,
+        "inputs_i4": [
+          6,
+          7,
+          -1,
+          1
+        ],
+        "expected_i6": -3,
+        "decoded_analog_i6": -3,
+        "bit_voltages_mv": [
+          1800,
+          0,
+          1800,
+          1800,
+          1800,
+          1800
+        ],
+        "min_noise_margin_mv": 540
+      },
+      {
+        "cycle_idx": 7,
+        "inputs_i4": [
+          -7,
+          -2,
+          6,
+          -4
+        ],
+        "expected_i6": 5,
+        "decoded_analog_i6": 5,
+        "bit_voltages_mv": [
+          1800,
+          0,
+          1800,
+          0,
+          0,
+          0
+        ],
+        "min_noise_margin_mv": 540
+      }
+    ]
+  },
+  "stress_100c_1v62_brownout": {
+    "corner_label": "tt_100C_1v62_brownout",
+    "pdk_corner": "tt",
+    "temperature_c": 100,
+    "vdd_mv": 1620,
+    "vil_max_mv": 486,
+    "vih_min_mv": 1134,
+    "vectors_verified": 8,
+    "analog_bits_sampled": 48,
+    "forbidden_zone_violations": 0,
+    "worst_low_mv": 0,
+    "worst_high_mv": 1620,
+    "min_noise_margin_mv": 486,
+    "clk_to_q_delay_ps": 318,
+    "comb_adder_delay_ps": 324,
+    "supply_charge_femtocoulombs": 2677,
+    "energy_femtojoules_total": 4337,
+    "energy_femtojoules_per_vector": 542,
+    "analog_decoded_blake3_hex": "57e064b20dfbead4886442bc5b56e92c0d09d26577de6761daa98b8f28c315e9",
+    "matches_rust_golden_bit_exact": true,
+    "vector_samples": [
+      {
+        "cycle_idx": 0,
+        "inputs_i4": [
+          5,
+          -3,
+          4,
+          -2
+        ],
+        "expected_i6": 14,
+        "decoded_analog_i6": 14,
+        "bit_voltages_mv": [
+          0,
+          1620,
+          1620,
+          1620,
+          0,
+          0
+        ],
+        "min_noise_margin_mv": 486
+      },
+      {
+        "cycle_idx": 1,
+        "inputs_i4": [
+          -6,
+          5,
+          -4,
+          3
+        ],
+        "expected_i6": -18,
+        "decoded_analog_i6": -18,
+        "bit_voltages_mv": [
+          0,
+          1620,
+          1620,
+          1620,
+          0,
+          1620
+        ],
+        "min_noise_margin_mv": 486
+      },
+      {
+        "cycle_idx": 2,
+        "inputs_i4": [
+          7,
+          -8,
+          7,
+          -8
+        ],
+        "expected_i6": 30,
+        "decoded_analog_i6": 30,
+        "bit_voltages_mv": [
+          0,
+          1620,
+          1620,
+          1620,
+          1620,
+          0
+        ],
+        "min_noise_margin_mv": 486
+      },
+      {
+        "cycle_idx": 3,
+        "inputs_i4": [
+          -8,
+          7,
+          -8,
+          7
+        ],
+        "expected_i6": -30,
+        "decoded_analog_i6": -30,
+        "bit_voltages_mv": [
+          0,
+          1620,
+          0,
+          0,
+          0,
+          1620
+        ],
+        "min_noise_margin_mv": 486
+      },
+      {
+        "cycle_idx": 4,
+        "inputs_i4": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "expected_i6": 0,
+        "decoded_analog_i6": 0,
+        "bit_voltages_mv": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "min_noise_margin_mv": 486
+      },
+      {
+        "cycle_idx": 5,
+        "inputs_i4": [
+          -1,
+          2,
+          -3,
+          4
+        ],
+        "expected_i6": -10,
+        "decoded_analog_i6": -10,
+        "bit_voltages_mv": [
+          0,
+          1620,
+          1620,
+          0,
+          1620,
+          1620
+        ],
+        "min_noise_margin_mv": 486
+      },
+      {
+        "cycle_idx": 6,
+        "inputs_i4": [
+          6,
+          7,
+          -1,
+          1
+        ],
+        "expected_i6": -3,
+        "decoded_analog_i6": -3,
+        "bit_voltages_mv": [
+          1620,
+          0,
+          1620,
+          1620,
+          1620,
+          1620
+        ],
+        "min_noise_margin_mv": 486
+      },
+      {
+        "cycle_idx": 7,
+        "inputs_i4": [
+          -7,
+          -2,
+          6,
+          -4
+        ],
+        "expected_i6": 5,
+        "decoded_analog_i6": 5,
+        "bit_voltages_mv": [
+          1620,
+          0,
+          1620,
+          0,
+          0,
+          0
+        ],
+        "min_noise_margin_mv": 486
+      }
+    ]
+  },
+  "mutant_polarity_control_refuted": true,
+  "mutant_analog_blake3_hex": "848139ac6687dd5dd1fb08cde76c14d8d96f1636b2442386b0ade2637400cf48",
+  "total_sim_ms": 49908,
+  "measured_uj": 9130,
+  "receipt": {
+    "body_json": "{\"version\":1,\"device_pubkey_hex\":\"693bb393972827322b794bcd3dd7ceffddc1f61227b9edddc867863acc72d67c\",\"host_label\":\"m3-ultra-macos-arm64\",\"arch_os\":\"aarch64-macos\",\"work_class\":\"Verify\",\"fabric_locus\":\"FpgaXilinxXck26Dsp\",\"bundle_digest_hex\":\"b5a5202e646f1f9b199319b446c729882976140eb23c9e1172a26611ee526440\",\"input_digest_hex\":\"57e064b20dfbead4886442bc5b56e92c0d09d26577de6761daa98b8f28c315e9\",\"output_digest_hex\":\"57e064b20dfbead4886442bc5b56e92c0d09d26577de6761daa98b8f28c315e9\",\"window_ns\":[1796176902794149000,1796176952702894000],\"elapsed_ns\":49908543334,\"measured_uj\":9130,\"estimated_uj\":0,\"provenance\":\"AppleAmuCounter\",\"rail_detail\":\"xnu_amu(p_core_uj=10176, e_core_uj=4090)\",\"entropy_ledger\":{\"h_proc_milli_bits\":0,\"h_res_milli_bits\":0,\"h_ans_milli_bits\":96000,\"verified_correct\":true},\"kappa_nj_per_correct_bit\":95104,\"compliance_assertions\":[\"BSIM4_NOMINAL_27C_1V80_BIT_EXACT_true\",\"BSIM4_BROWNOUT_100C_1V62_BIT_EXACT_true\",\"THEOREM14_ZERO_FORBIDDEN_ZONE_true\",\"BSIM4_MUTANT_CONTROL_REFUTED_true\"]}",
+    "blake3_hex": "e09fb11bdbb1b4b0bc05427f52317fe82653938a51e0ec22d735e7150cebd671",
+    "ed25519_sig_hex": "ac4909b2f6983c62d00c40380aacfeda1c39c0130d940b9f025c32264bf069a9e8b9f8842006861d5d65eef946456d91760269c51f7fef8c0ae2ca4a10c0900b"
+  }
+}
