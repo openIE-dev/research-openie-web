@@ -740,6 +740,31 @@
         "alternative hardware",
         "geography of compute"
       ]
+    },
+    {
+      "id": "formulaic-mastery-dreaming",
+      "title": "Formulaic Mastery and Code + Simulation Dreaming: Why a World Model Is Still Not a Formula",
+      "short_title": "Formulaic Mastery and Code + Simulation Dreaming",
+      "kind": "Research study",
+      "group": "research",
+      "url": "https://research.openie.dev/papers/formulaic-mastery-dreaming/",
+      "pdf": "https://research.openie.dev/pdfs/formulaic-mastery-dreaming.pdf",
+      "figures": "/figures/formulaic-mastery-dreaming/six-tier-mastery.svg",
+      "author": "David Charlot, Open Interface Engineering",
+      "summary": "Formalizes and DC-shunt audits the six-tier hierarchy LLM < World Model < True Compressed Formulaic Representation < Compute < Searchable World < LUT across 32 obstacle-straddling 2-DOF manipulator tasks (±18% payload uncertainty) and 8 conservative 200-step Hamiltonian probes on NVIDIA Jetson AGX Thor (TI INA238 VIN + TI INA3221 measured_j) and Apple M5 Max (unmetered, Kit #21 @ 652b5b6), alongside the Cleanroom Mastery Suite uniting RCEdit Studio, flowRS (flowrs.openie.dev), openIE CAD (cad.openie.dev), MathGround (mathground.ai), and Pattern-Lang (pattern-lang.ai). Plain words: a neural world model is still an approximate weight table that drifts 38.806% over 200 steps; compressing physics and geometry into a 374 B exact formula cuts drift 205x to 0.189%, runs bit-identically in Q32.32 fixed-point (d8dd7d3813f887d4), dreams 172.77x more counterfactual worlds per joule than a compiled C99 neural world model (32/32 safe completions, 0 collisions), and tabulates into an O(1) lookup table running at 0.982 ns and 28.98 nJ VIN measured_j per query (5.16 x 10^7x higher horizons per joule than an 8B LLM).",
+      "about": "https://research.openie.dev/about/formulaic-mastery-dreaming/",
+      "keywords": [
+        "formulaic mastery",
+        "world models",
+        "physical AI dreaming",
+        "searchable world",
+        "lookup table",
+        "Cleanroom",
+        "flowRS",
+        "openIE CAD",
+        "MathGround",
+        "Pattern-Lang"
+      ]
     }
   ]
 }

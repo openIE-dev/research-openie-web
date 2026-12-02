@@ -1011,6 +1011,31 @@
         "url": "https://arxiv.org/abs/2611.18220v1",
         "whyItMatters": "Shows how machine-checked Lean formalization exposes unstated boundary assumptions that informal reasoning misses."
       }
+    },
+    "formulaic-mastery-dreaming": {
+      "id": "formulaic-mastery-dreaming",
+      "cluster": "stop-repeating",
+      "readingMinutesPlain": 1,
+      "readingMinutesFull": 24,
+      "evidenceClass": "measured_j",
+      "evidenceBadge": "⚡ 6-Tier Formulaic Mastery · Jetson Thor TI INA238 measured_j (Kit #21 @ 652b5b6)",
+      "tutorialUrl": "/replication/#formulaic-dreaming-mastery",
+      "plainTitle": "Why a World Model Is Still Not a Formula: Six Rungs of Code and Simulation Dreaming",
+      "oneLineHook": "A neural world model still memorizes a blurry floating-point weight table that drifts thirty-nine percent over two hundred steps—compressing dynamics into a 374-byte exact formula dreams 173 times more counterfactual worlds per joule and tabulates into a 29-nanojoule lookup reflex.",
+      "everydayAnalogy": "Think of guessing where a thrown ball lands from flipbook drawings (a world model) versus writing Newton's three-line trajectory equation, testing sixty-four wind-safe throws in a blink, and saving the winning angle on an index card.",
+      "abt": {
+        "and": "Physical robots, autonomous labs, and software factories need to dream counterfactual plans offline before touching real hardware or repositories.",
+        "but": "Token LLMs burn ~120 joules per rollout without physics, and dense neural world models still drift 38.806% in conserved energy over 200 steps despite low one-step training error.",
+        "therefore": "We audit `LLM < World Model < True Compressed Formulaic Representation < Compute < Searchable World < LUT` on NVIDIA Jetson AGX Thor DC shunts (`Kit #21 @ 652b5b6`) and unite `RCEdit Studio`, `flowRS`, `openIE CAD`, `MathGround`, and `Pattern-Lang` as the Cleanroom Mastery Suite."
+      },
+      "keyNumberPlain": "`0.0084 -> 7.59 -> 45.25 -> 640.15 -> 1,311.79 -> 431,345.6` rollouts/horizons per `VIN` `measured_j` on Jetson AGX Thor (`374 B` formula = `205×` lower drift than `278 KB` World Model; `172.77×` more dreamed worlds/J; `32/32` safe obstacle completions; `28.98 nJ` `LUT` query = `5.16 × 10^7×` vs `8B` LLM).",
+      "plainFalsifier": "Exhibit an external DC-shunt run inverting the six-tier joule ordering at matched safety (`FDM-F1`), a `<= 374 B` unconstrained MLP matching `0.189%` 200-step drift (`FDM-F2`), or an unapproved `flowRS` hardware write bypassing human `SHA-256` gating (`FDM-F3`).",
+      "nov2026Link": {
+        "arxivId": "2506.09985",
+        "title": "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+        "url": "https://arxiv.org/abs/2506.09985",
+        "whyItMatters": "Demonstrates the strength of latent world models for heuristic planning while illustrating why exact conservation formulas and barrier-pruned simulation remain required for zero-collision physical mastery."
+      }
     }
   }
 }

@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" role="img" aria-label="Six-tier Formulaic Mastery and Physical-AI Dreaming hierarchy measured on NVIDIA Jetson AGX Thor DC shunts">
+  <defs>
+    <style>
+      .bg { fill: #090b10; }
+      .panel { fill: #0e131b; stroke: #222c3c; stroke-width: 1.5; }
+      .warn-box { fill: #161015; stroke: #e11d48; stroke-width: 1.5; stroke-dasharray: 5 3; }
+      .good-box { fill: #0c1718; stroke: #10b981; stroke-width: 1.5; }
+      .lut-box { fill: #13160c; stroke: #f59e0b; stroke-width: 2; }
+      .suite-box { fill: #0e1420; stroke: #38bdf8; stroke-width: 1.25; }
+      .title { font: 700 21px ui-sans-serif, system-ui, -apple-system, sans-serif; fill: #f8fafc; }
+      .sub { font: 500 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #94a3b8; }
+      .tier-h { font: 700 14.5px ui-sans-serif, system-ui, -apple-system, sans-serif; fill: #f8fafc; }
+      .mono { font: 500 11.5px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #cbd5e1; }
+      .muted { font: 400 11px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #94a3b8; }
+      .rose { fill: #fb7185; }
+      .emerald { fill: #34d399; }
+      .amber { fill: #fbbf24; }
+      .cyan { fill: #38bdf8; }
+    </style>
+  </defs>
+
+  <rect width="1120" height="620" class="bg" />
+  <rect x="18" y="18" width="1084" height="584" rx="12" class="panel" />
+
+  <text x="42" y="54" class="title">Six-Tier Formulaic Mastery &amp; Code + Simulation Dreaming (Kit #21 @ 652b5b6)</text>
+  <text x="42" y="76" class="sub">LLM &lt; World Model &lt; True Compressed Formulaic Representation &lt; Compute &lt; Searchable World &lt; LUT · NVIDIA Jetson AGX Thor TI INA238 VIN measured_j</text>
+
+  <!-- Tier 1 -->
+  <rect x="42" y="100" width="670" height="66" rx="8" class="warn-box" />
+  <text x="58" y="124" class="tier-h">Tier 1 · LLM (Autoregressive Token Rollout — Qwen3-8B-Q4_K_M CUDA)</text>
+  <text x="58" y="144" class="mono">5.03 GB weights · 0.72 rollouts/s · <tspan class="rose">0.008353 rollouts / VIN J</tspan> (119.71 J/rollout) · 0 / 16 safe</text>
+  <text x="58" y="159" class="muted">Flat UTF-8 token guessing without conservation invariants, 3D contact geometry, or bounded horizon replay</text>
+
+  <!-- Tier 2 -->
+  <rect x="42" y="178" width="670" height="68" rx="8" class="warn-box" />
+  <text x="58" y="202" class="tier-h">Tier 2 · Neural World Model (Still Not a Formula — -O3 C99 FP32 MLP)</text>
+  <text x="58" y="222" class="mono">278,544 B weights · 204.16 rollouts/s · <tspan class="rose">7.5925 rollouts / VIN J</tspan> · <tspan class="rose">38.806% 200-step drift</tspan> · 0 / 32 safe</text>
+  <text x="58" y="238" class="muted">Low 1-step MSE (0.01034) hides super-linear symplectic energy drift (0.507 m position error) over long horizons</text>
+
+  <!-- Tier 3 -->
+  <rect x="42" y="258" width="670" height="68" rx="8" class="good-box" />
+  <text x="58" y="282" class="tier-h">Tier 3 · True Compressed Formulaic Representation (Exact Symbolic AST)</text>
+  <text x="58" y="302" class="mono"><tspan class="emerald">374 B canonical formula</tspan> (744.77x smaller than Tier 2) · 1,198.27 r/s · <tspan class="emerald">45.2476 rollouts / VIN J</tspan></text>
+  <text x="58" y="318" class="muted">0.189% 200-step symplectic drift (205.0x lower drift than Neural World Model) · 0 false safety admissions</text>
+
+  <!-- Tier 4 -->
+  <rect x="42" y="338" width="670" height="68" rx="8" class="good-box" />
+  <text x="58" y="362" class="tier-h">Tier 4 · Deterministic Minimal Compute (-O3 C99 Zero-Float Q32.32 Kernel)</text>
+  <text x="58" y="382" class="mono">374 B lowered to 64-bit integer fixed-point · 18,145.54 r/s · <tspan class="emerald">640.1491 rollouts / VIN J</tspan></text>
+  <text x="58" y="398" class="muted">Bit-exact FNV-1a state-trace digest d8dd7d3813f887d4 across GCC 13.3 Linux aarch64 == Clang 21.0 macOS arm64</text>
+
+  <!-- Tier 5 -->
+  <rect x="42" y="418" width="670" height="72" rx="8" class="good-box" />
+  <text x="58" y="442" class="tier-h">Tier 5 · Searchable World (Counterfactual Code + Multi-Physics Simulation Dreaming)</text>
+  <text x="58" y="462" class="mono">36,731.77 worlds/s · <tspan class="emerald">1,311.7932 worlds / VIN J</tspan> (<tspan class="amber">172.77x vs World Model</tspan> · 157,044.6x vs LLM)</text>
+  <text x="58" y="479" class="muted">CBF barrier + Simon-Kadane bound abort 307,200 / 409,600 branches at tick 38.93/80 · 32 / 32 (100%) safe, 0 collisions</text>
+
+  <!-- Tier 6 -->
+  <rect x="42" y="502" width="670" height="76" rx="8" class="lut-box" />
+  <text x="58" y="527" class="tier-h">Tier 6 · Crystallized LUT (-O3 C99 65,536-Cell O(1) Content-Addressed Policy Table)</text>
+  <text x="58" y="548" class="mono">262,144 B table · <tspan class="amber">12,730,602.94 horizons/s</tspan> (0.982 ns/query) · <tspan class="amber">431,345.5815 horizons / VIN J</tspan></text>
+  <text x="58" y="565" class="muted">28.98 nJ VIN / 10.70 nJ VDD_CPU_SOC per query · 5.16 x 10^7x vs Tier 1 LLM · 32 / 32 (100%) safe, 0 collisions</text>
+
+  <!-- Right Column: Cleanroom Mastery Suite -->
+  <rect x="736" y="100" width="342" height="478" rx="10" class="suite-box" />
+  <text x="756" y="128" class="tier-h cyan">Cleanroom Mastery Suite</text>
+  <text x="756" y="147" class="muted">Sovereign Engines for Code, Hardware &amp; Simulation</text>
+
+  <line x1="756" y1="162" x2="1058" y2="162" stroke="#1e293b" stroke-width="1" />
+  <text x="756" y="185" class="mono amber">1 · RCEdit Studio (cleanroom.openie.dev)</text>
+  <text x="756" y="203" class="muted">855 Linguist languages · 8D hypergraph · Day-2</text>
+  <text x="756" y="218" class="muted">maintenance · Kit #20 paired 8.0x lift (N* = 4)</text>
+
+  <line x1="756" y1="234" x2="1058" y2="234" stroke="#1e293b" stroke-width="1" />
+  <text x="756" y="257" class="mono cyan">2 · flowRS (flowrs.openie.dev)</text>
+  <text x="756" y="275" class="muted">Agentic-proposal, deterministic-wire hardware,</text>
+  <text x="756" y="290" class="muted">DSP, biosignals/BCI, MCU/FPGA LUTs, ROS 2,</text>
+  <text x="756" y="305" class="muted">SiLA 2 wet-labs &amp; Folio v2 Second-Brain vaults.</text>
+  <text x="756" y="320" class="muted">Human SHA-256 gate before physical hardware.</text>
+
+  <line x1="756" y1="336" x2="1058" y2="336" stroke="#1e293b" stroke-width="1" />
+  <text x="756" y="359" class="mono emerald">3 · openIE CAD (cad.openie.dev)</text>
+  <text x="756" y="377" class="muted">Analytical B-Rep CSG, KiCad PCB/SPICE, FEA,</text>
+  <text x="756" y="392" class="muted">184-op optical/quantum workbench &amp; STEP/Gerber.</text>
+
+  <line x1="756" y1="408" x2="1058" y2="408" stroke="#1e293b" stroke-width="1" />
+  <text x="756" y="431" class="mono emerald">4 · MathGround (mathground.ai)</text>
+  <text x="756" y="449" class="muted">Exact rational/symbolic CAS, Lean 4 proof export,</text>
+  <text x="756" y="464" class="muted">dimensional units &amp; multi-physics energy balance.</text>
+
+  <line x1="756" y1="480" x2="1058" y2="480" stroke="#1e293b" stroke-width="1" />
+  <text x="756" y="503" class="mono emerald">5 · Pattern-Lang (pattern-lang.ai)</text>
+  <text x="756" y="521" class="muted">Compositional invariant discovery &amp; structural</text>
+  <text x="756" y="536" class="muted">compression turning observations into 374 B ASTs</text>
+  <text x="756" y="551" class="muted">that dream in Q32.32 and crystallize to O(1) LUTs.</text>
+</svg>

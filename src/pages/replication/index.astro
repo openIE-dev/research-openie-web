@@ -301,6 +301,35 @@ cd openie-research-experiments && ./kits/residual-fabric-tco-falsifier/run_kit.s
 cd openie-research-experiments
 ./kits/brownfield-pr-coverage/run_kit.sh`,
   },
+  {
+    id: 'post-structuring-and-e1-crossing',
+    name: 'Kit #20 · Paired Canonical Structuring (SAP-F10) & Multi-Gear Proposition E1/E3 Crossing (N* = 4)',
+    substrate: 'all',
+    evidence: 'measured_j · unmetered · @ 652b5b6 · BLAKE3 ff08b9da…',
+    repo: 'https://github.com/openIE-dev/openie-research-experiments',
+    paper: '/papers/ai-coding-market/',
+    sheet: '/sourcesheets/software-automation-pipelines/',
+    bridge: '/automation-pipelines/#tco-break-even',
+    plainSummary:
+      'Measured @ 652b5b6 (Signed Provenance · Self-Checked, manifest SHA-256: 1ea6e600ed532b7c006b5468a101115347fadc5079f5c4e2fa63fa5b2f7c028b): (Track A, SAP-F10) evaluates N = 70 paired live-oracle-verified FAIL_TO_PASS merged pull requests across 8 public brownfield repositories (stretchr/testify, expressjs/express, tj/commander.js, spf13/cobra, pallets/werkzeug, pallets/click, BurntSushi/ripgrep, rust-lang/regex; Spec ⊥ Impl + 100% AST mutant kill, G2..G5 hard-disabled), logging upfront canonical repository hypergraph indexing separately (C_struct = 0.266 J gross VIN measured_j, 44,157 hypernodes, 1,299 clone equivalence groups) and raising deterministic G0/G1 closure 8.0× from 1 / 70 = 1.43% [0.25%, 7.66%] to 8 / 70 = 11.43% [5.91%, 20.96%] (8 / 25 = 32.00% on <= 15 LOC PRs; exact two-sided McNemar p = 0.015625, 0 regressions); (Track B, Propositions E1 & E3) runs M = 125 Zipf(0.85) arrivals across 5 rounds on NVIDIA Jetson AGX Thor (Qwen3-8B-Q4_K_M CUDA + TI INA238/INA3221 measured_j), crossing permanently below pure generation at N* = 4 (662.09 J vs. 3,657.42 J gross VIN measured_j per closed task, 30 vs. 7 closed) and collapsing recurring G0 token share to 0%.',
+    cmd: `git clone https://github.com/openIE-dev/openie-research-experiments.git
+cd openie-research-experiments
+./kits/post-structuring-and-e1-crossing/run_kit.sh`,
+  },
+  {
+    id: 'formulaic-dreaming-mastery',
+    name: 'Kit #21 · Six-Tier Formulaic Mastery & Physical-AI Code + Simulation Dreaming (LLM < World Model < Formula < Compute < Searchable World < LUT)',
+    substrate: 'all',
+    evidence: 'measured_j · unmetered · @ 652b5b6 · BLAKE3 751f39c1…',
+    repo: 'https://github.com/openIE-dev/openie-research-experiments',
+    paper: '/papers/formulaic-mastery-dreaming/',
+    sheet: '/sourcesheets/lut-adapt/',
+    plainSummary:
+      'Measured @ 652b5b6 (Signed Provenance · Self-Checked, formula BLAKE3: 0fddca21…, scenarios SHA-256: 3febe574…) across 32 obstacle-straddling 2-DOF manipulator tasks (±18% payload uncertainty) and 8 conservative 200-step Hamiltonian probes on NVIDIA Jetson AGX Thor (TI INA238 VIN + TI INA3221 measured_j) and Apple M5 Max (unmetered): confirms strict 6-tier ordering in rollouts/s and rollouts per VIN measured_j (0.008353 < 7.5925 < 45.2476 < 640.1491 < 1,311.7932 < 431,345.5815). Compressing dynamics into a 374 B symbolic formula (744.77× smaller than the 278,544 B C99 FP32 neural World Model, 1.344 × 10^7× smaller than Qwen3-8B) cuts 200-step energy drift 205.0× (38.806% → 0.189%), replays bit-identically in Q32.32 fixed-point (d8dd7d3813f887d4 across GCC 13.3 Linux aarch64 == Clang 21.0 macOS arm64), dreams 172.77× more counterfactual worlds per joule than the World Model (157,044.6× vs. LLM, 32 / 32 = 100.0% safe completions, 0 collisions), and tabulates into a 65,536-cell O(1) LUT running at 0.982 ns and 28.98 nJ gross VIN measured_j per query (5.16 × 10^7× higher horizons/J than LLM, 32 / 32 safe).',
+    cmd: `git clone https://github.com/openIE-dev/openie-research-experiments.git
+cd openie-research-experiments
+./kits/formulaic-dreaming-mastery/run_kit.sh`,
+  },
 ];
 
 const ISSUE_URL =
@@ -308,8 +337,8 @@ const ISSUE_URL =
 ---
 
 <Layout
-  title="Independent External Replication & Falsification Portal (19 Kits)"
-  description="Run Open Interface Engineering's 19 standalone Apache-2.0 replication kits in one command on any laptop, Linux server, NVIDIA Jetson, Qualcomm QCM6490, Alif DK-E7, or AMD Kria KV260—and submit an independent replication or falsification receipt."
+  title="Independent External Replication & Falsification Portal (21 Kits)"
+  description="Run Open Interface Engineering's 21 standalone Apache-2.0 replication kits in one command on any laptop, Linux server, NVIDIA Jetson, Qualcomm QCM6490, Alif DK-E7, or AMD Kria KV260—and submit an independent replication or falsification receipt."
 >
   <section class="page-aurora max-w-6xl mx-auto px-6 md:px-12 pt-20 pb-28 md:pt-28 md:pb-36">
     <!-- Top Epistemic Badge Strip -->
@@ -339,7 +368,7 @@ const ISSUE_URL =
         💡 In Plain Words — How Graduation from &ldquo;Self-Checked&rdquo; Works
       </div>
       <p class="font-body text-sm md:text-base text-brand-light leading-[1.8] mb-8">
-        Think of a bakery printing its exact recipe, ingredient weights, and oven thermometer log on the box: we sign what came out of our own kitchen (<strong class="text-brand-white">Self-Checked</strong>), <strong class="text-brand-cyan">and</strong> we publish all 19 recipe kits openly, <strong class="text-brand-amber">but</strong> a dish only earns an <strong class="text-emerald-300">Externally Replicated</strong> badge after an unaffiliated kitchen bakes it independently and reports what happened—including if a step fails.
+        Think of a bakery printing its exact recipe, ingredient weights, and oven thermometer log on the box: we sign what came out of our own kitchen (<strong class="text-brand-white">Self-Checked</strong>), <strong class="text-brand-cyan">and</strong> we publish all 21 recipe kits openly, <strong class="text-brand-amber">but</strong> a dish only earns an <strong class="text-emerald-300">Externally Replicated</strong> badge after an unaffiliated kitchen bakes it independently and reports what happened—including if a step fails.
       </p>
 
       <div class="grid md:grid-cols-3 gap-8">
@@ -348,7 +377,7 @@ const ISSUE_URL =
             Step 1 · Clone &amp; Check SHA-256
           </div>
           <p class="font-body text-sm text-brand-slate leading-[1.8] m-0">
-            Verify all <code class="text-brand-cyan">5,193 / 5,193</code> raw telemetry logs and scripts against <code class="text-brand-cyan">CHECKSUMS.sha256</code> on any Mac or Linux laptop in under 30 seconds.
+            Verify all <code class="text-brand-cyan">5,219 / 5,219</code> raw telemetry logs and scripts against <code class="text-brand-cyan">CHECKSUMS.sha256</code> on any Mac or Linux laptop in under 30 seconds.
           </p>
         </div>
         <div class="pt-5 border-t border-brand-amber/35">
@@ -426,7 +455,7 @@ const ISSUE_URL =
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
         <div>
           <p class="font-mono text-[10.5px] uppercase tracking-[0.16em] text-brand-cyan font-semibold mb-2">
-            19 Standalone Apache-2.0 Replication Harnesses
+            21 Standalone Apache-2.0 Replication Harnesses
           </p>
           <h2 class="font-display text-2xl sm:text-4xl font-bold text-brand-white m-0">
             Pick the Hardware Sitting on Your Desk
@@ -435,7 +464,7 @@ const ISSUE_URL =
 
         <div class="flex flex-wrap gap-2" role="group" aria-label="Filter replication kits by hardware">
           <button type="button" data-rep-filter="all" aria-pressed="true" class="rep-filter-btn min-h-[44px] px-3.5 py-2 rounded-full font-mono text-xs border border-brand-amber bg-brand-amber text-[#090b10] font-bold cursor-pointer">
-            All 19 Kits
+            All 21 Kits
           </button>
           <button type="button" data-rep-filter="cpu" aria-pressed="false" class="rep-filter-btn min-h-[44px] px-3.5 py-2 rounded-full font-mono text-xs border border-brand-border text-brand-slate hover:text-brand-white cursor-pointer">
             Laptop / CPU Only

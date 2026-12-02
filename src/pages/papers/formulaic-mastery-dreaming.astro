@@ -1,0 +1,22 @@
+---
+import PaperLayout from '../../layouts/PaperLayout.astro';
+import { Content, getHeadings, frontmatter } from '../../content/papers/formulaic-mastery-dreaming.md';
+
+const headings = getHeadings();
+---
+
+<PaperLayout
+  title={frontmatter.title}
+  deck={frontmatter.deck}
+  status={frontmatter.status}
+  author={frontmatter.author}
+  figuresHref={frontmatter.figures}
+  pdfHref={frontmatter.pdf}
+  description="Why a neural world model is still not a formula: global synthesis, Cleanroom Mastery Suite architecture (RCEdit Studio, flowRS, openIE CAD, MathGround, Pattern-Lang), and Jetson AGX Thor DC-shunt verification of LLM < World Model < True Compressed Formulaic Representation < Compute < Searchable World < LUT."
+  headings={headings}
+  paperId={frontmatter.id}
+  basePath="/papers/"
+  genre="Research study"
+>
+  <Content />
+</PaperLayout>
