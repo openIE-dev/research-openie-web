@@ -324,6 +324,8 @@ cd openie-research-experiments
     repo: 'https://github.com/openIE-dev/openie-research-experiments',
     paper: '/papers/formulaic-mastery-dreaming/',
     sheet: '/sourcesheets/lut-adapt/',
+    tutorial: '/tutorials/?lab=lab-19-formulaic-dreaming-lut',
+    tutorialLabel: 'Interactive Lab #19 →',
     plainSummary:
       'Measured @ 652b5b6 (Signed Provenance · Self-Checked, formula BLAKE3: 0fddca21…, scenarios SHA-256: 3febe574…) across 32 obstacle-straddling 2-DOF manipulator tasks (±18% payload uncertainty) and 8 conservative 200-step Hamiltonian probes on NVIDIA Jetson AGX Thor (TI INA238 VIN + TI INA3221 measured_j) and Apple M5 Max (unmetered): confirms strict 6-tier ordering in rollouts/s and rollouts per VIN measured_j (0.008353 < 7.5925 < 45.2476 < 640.1491 < 1,311.7932 < 431,345.5815). Compressing dynamics into a 374 B symbolic formula (744.77× smaller than the 278,544 B C99 FP32 neural World Model, 1.344 × 10^7× smaller than Qwen3-8B) cuts 200-step energy drift 205.0× (38.806% → 0.189%), replays bit-identically in Q32.32 fixed-point (d8dd7d3813f887d4 across GCC 13.3 Linux aarch64 == Clang 21.0 macOS arm64), dreams 172.77× more counterfactual worlds per joule than the World Model (157,044.6× vs. LLM, 32 / 32 = 100.0% safe completions, 0 collisions), and tabulates into a 65,536-cell O(1) LUT running at 0.982 ns and 28.98 nJ gross VIN measured_j per query (5.16 × 10^7× higher horizons/J than LLM, 32 / 32 safe).',
     cmd: `git clone https://github.com/openIE-dev/openie-research-experiments.git

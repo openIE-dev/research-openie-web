@@ -1019,7 +1019,7 @@
       "readingMinutesFull": 24,
       "evidenceClass": "measured_j",
       "evidenceBadge": "⚡ 6-Tier Formulaic Mastery · Jetson Thor TI INA238 measured_j (Kit #21 @ 652b5b6)",
-      "tutorialUrl": "/replication/#formulaic-dreaming-mastery",
+      "tutorialUrl": "/tutorials/?lab=lab-19-formulaic-dreaming-lut",
       "plainTitle": "Why a World Model Is Still Not a Formula: Six Rungs of Code and Simulation Dreaming",
       "oneLineHook": "A neural world model still memorizes a blurry floating-point weight table that drifts thirty-nine percent over two hundred steps—compressing dynamics into a 374-byte exact formula dreams 173 times more counterfactual worlds per joule and tabulates into a 29-nanojoule lookup reflex.",
       "everydayAnalogy": "Think of guessing where a thrown ball lands from flipbook drawings (a world model) versus writing Newton's three-line trajectory equation, testing sixty-four wind-safe throws in a blink, and saving the winning angle on an index card.",

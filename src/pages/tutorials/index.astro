@@ -53,6 +53,57 @@ const LAB_18 = {
   }
 };
 
+const LAB_19 = {
+  id: 'lab-19-formulaic-dreaming-lut',
+  number: 19,
+  track: 'core',
+  track_label: 'Track B · Core OpenIE, Silicon & Basis Stack',
+  title: 'Six-Tier Formulaic Mastery: World Model Drift vs. Q32.32 Searchable World & O(1) LUT',
+  subtitle: 'Watch a 278.5 KB neural World Model drift 38.806% and crash into a 2-DOF manipulator obstacle, then compress dynamics into a 374 B formula, dream 172.77× more worlds/J with CBF pruning, and settle a 28.98 nJ O(1) LUT (Kit #21 @ 652b5b6).',
+  study_id: 'formulaic-mastery-dreaming',
+  paper_url: '/papers/formulaic-mastery-dreaming/',
+  tv_url: '/replication/#formulaic-dreaming-mastery',
+  figures_url: '/figures/formulaic-mastery-dreaming/six-tier-mastery.svg',
+  estimated_minutes: 7,
+  key_concept: 'A neural World Model is still not a formula: across 32 obstacle-straddling 2-DOF manipulator tasks (±18% payload uncertainty) and 8 conservative 200-step Hamiltonian probes on NVIDIA Jetson AGX Thor (TI INA238 VIN measured_j, Kit #21 @ 652b5b6), a compiled -O3 C99 FP32 neural MLP (278,544 B, 1-step MSE 0.01034) drifts 38.806% in energy and solves 0/32 safely, whereas a 374 B exact formula cuts drift 205× to 0.189%, lowers to bit-exact Q32.32 (d8dd7d3813f887d4), dreams 1,311.79 worlds/J (172.77× vs. World Model; 32/32 safe, 0 collisions), and tabulates into a 65,536-cell O(1) LUT at 0.982 ns and 28.98 nJ VIN measured_j/query (5.16 × 10^7× vs. 8B LLM).',
+  predict: {
+    question: 'When a compiled -O3 C99 FP32 neural World Model (278,544 B) achieves a low 1-step training MSE of 0.01034 on a 2-DOF manipulator, how does it perform across 200 conservative steps and 32 obstacle-straddling reach scenarios compared to the 374 B Formula -> Q32.32 -> Searchable World -> O(1) LUT chain?',
+    choices: [
+      {
+        label: 'Low 1-step MSE (0.01034) keeps long-horizon neural rollouts accurate enough to solve ~80% of obstacle tasks without a symbolic formula',
+        ok: false,
+        why: 'Without exact Euler-Lagrange conservation invariants, small 1-step weight errors compound super-linearly to 38.806% mechanical energy drift (0.507 m end-effector error) over 200 steps, solving 0 / 32 obstacle scenarios safely.'
+      },
+      {
+        label: 'Compressing dynamics into a 374 B formula and Q32.32 kernel alone solves all 32 obstacle tasks without needing counterfactual search',
+        ok: false,
+        why: 'Tier 3/4 cuts 200-step drift 205× (to 0.189%) and runs bit-identically (d8dd7d3813f887d4), but a single unsearched PD formula still sweeps straight into the obstacle (0/32) until Tier 5 searches counterfactual controller expressions!'
+      },
+      {
+        label: 'The 374 B formula cuts drift 205× (0.189%), Tier 5 Searchable World + CBF early-abort dreams 172.77× more worlds/J to solve 32/32 (0 collisions), and Tier 6 LUT runs at 28.98 nJ/query (5.16 × 10^7× vs. LLM)!',
+        ok: true,
+        why: 'Exact match with Kit #21 (@ 652b5b6, Jetson AGX Thor TI INA238 VIN measured_j): 0.008353 < 7.5925 < 45.2476 < 640.1491 < 1,311.7932 < 431,345.5815 rollouts/J!'
+      }
+    ]
+  },
+  steps: [
+    { step: 1, kind: 'predict', title: 'Predict World Model vs. Formula', prompt: 'Predict why a 278.5 KB neural World Model with 0.01034 1-step MSE fails multi-step obstacle planning and why Compute < Searchable World < LUT.' },
+    { step: 2, kind: 'break', title: 'Trigger 38.8% World Model Drift', prompt: "Select 'Tier 2 · Neural World Model' and '+18% Heavy Payload' to watch the amber hallucinated path clear the obstacle while actual physics drifts 38.806% and crashes!", goal: 'Observe Tier 2 Neural World Model 38.806% drift & obstacle collision under +18% payload' },
+    { step: 3, kind: 'repair', title: 'Dream & Settle O(1) LUT Reflex', prompt: "Switch to 'Tier 6 · Crystallized O(1) LUT ★' with 'CBF + Simon-Kadane Early Abort' ON and '+18% Heavy Payload' to lock 32/32 safe obstacle bypass at 28.98 nJ/query!", goal: 'Seal Tier 6 O(1) LUT + CBF Pruning ON under +18% Heavy Payload (32/32 safe, 0 collisions)' },
+    { step: 4, kind: 'verify', title: 'Verify Kit #21 Thor INA238 Receipt', prompt: 'Audit all 6 tiers against openie-research-experiments/kits/formulaic-dreaming-mastery (@ 652b5b6) and Cleanroom Mastery Suite.' }
+  ],
+  verified_receipt: {
+    suite: 'Kit #21 (FDM-6TIER-v1 @ 652b5b6) · Jetson AGX Thor TI INA238 measured_j + Apple M5 Max',
+    headline: '0.0084 → 7.59 → 45.25 → 640.15 → 1,311.79 → 431,345.6 rollouts/J · 32/32 Safe (0 Hits)',
+    metrics: [
+      ['Tier 2 World Model vs. Tier 3 Formula', '278,544 B (38.806% drift) → 374 B (0.189% drift · 744.8× smaller · 205× lower drift)'],
+      ['Tier 4 Q32.32 Cross-Silicon Parity', '18,145.5 rps · 640.15 r/J · FNV-1a d8dd7d3813f887d4 (GCC 13.3 == Clang 21.0)'],
+      ['Tier 5 Searchable World Dreamer', '1,311.79 worlds/J (172.77× vs World Model) · 307,200/409,600 CBF-pruned · 32/32 safe'],
+      ['Tier 6 Crystallized O(1) LUT', '65,536 cells · 0.982 ns · 28.98 nJ VIN/query (5.16 × 10^7× vs Qwen3-8B LLM)']
+    ]
+  }
+};
+
 const enrichedLabs = rawCatalog.labs.map((lab) => {
   if (lab.id === 'lab-15-liquid-silicon-rtl-kv') {
     return {
@@ -83,6 +134,9 @@ const enrichedLabs = rawCatalog.labs.map((lab) => {
 if (!enrichedLabs.some((l) => l.id === LAB_18.id)) {
   enrichedLabs.push(LAB_18);
 }
+if (!enrichedLabs.some((l) => l.id === LAB_19.id)) {
+  enrichedLabs.push(LAB_19);
+}
 
 const totalLabsCount = enrichedLabs.length;
 const coreLabsCount = enrichedLabs.filter((l) => l.track === 'core').length;
@@ -101,8 +155,8 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
 ---
 
 <Layout
-  title="Interactive Tutorials Hub — 18 Explorable Labs"
-  description="Eighteen interactive 60fps micro-courses across the OpenIE research catalog: predict quantitative outcomes, break naive baselines, engage verified gates, and inspect empirical receipts."
+  title="Interactive Tutorials Hub — 19 Explorable Labs"
+  description="Nineteen interactive 60fps micro-courses across the OpenIE research catalog: predict quantitative outcomes, break naive baselines, engage verified gates, and inspect empirical receipts."
 >
   <Fragment slot="head">
     <link rel="stylesheet" href="/tutorials/tutorials.css" />
@@ -120,25 +174,26 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
     <div class="tut-embed-banner">
       <span>OpenIE Interactive Lab · <strong>Predict → Break → Repair → Verify Receipt</strong></span>
       <a id="tut-embed-open-full" href="/tutorials/" target="_blank" rel="noopener" style="color:var(--tut-cyan);text-decoration:none;font-weight:600">
-        Open Full 18-Lab Hub ↗
+        Open Full 19-Lab Hub ↗
       </a>
     </div>
 
     <!-- Full Hub Hero (hidden in ?embed=1 mode) -->
     <header class="tut-embed-hide" style="margin-bottom:1.35rem">
       <div class="section-label" style="margin-bottom:0.45rem">
-        OpenIE Interactive Tutorials Hub · 18 Explorable Micro-Courses
+        OpenIE Interactive Tutorials Hub · 19 Explorable Micro-Courses
       </div>
       <h1 style="font-size:clamp(1.75rem,3vw,2.5rem);letter-spacing:-0.02em;margin:0 0 0.55rem">
         Predict. Break It. Crystallize. Verify Receipt.
       </h1>
       <p style="max-width:880px;font-size:0.96rem;line-height:1.65;margin:0 0 0.85rem">
-        Eighteen hands-on mathematical simulations spanning biological quorum gates, cryptographically attested orchestration,
+        Nineteen hands-on mathematical simulations spanning biological quorum gates, cryptographically attested orchestration,
         ten-camp digital enzymatic synthesis, total state machines, Q32.32 cross-OS lockstep, Beneš-routed LUT6 fabrics,
         salted precomputation horizons, 64-codon Walsh-Hadamard wobble nuclei, fanless M.2 FPGA silicon envelopes,
         multi-substrate compiled agency, the Goodhart Spec-Fidelity Barrier, Phase-7 SkyWater 130nm GDSII Liquid Silicon &amp; KV teleportation,
         Post-POSIX Kulisch superaccumulators + 41-PD Horizon H64 seL4 consensus, the N64 UCB v1.0.0 (<code>ucb-hourglass</code> + WebGPU WGSL) &amp; Lux ~309 µs gate,
-        and hardware-metered <code>FormJEPA</code> + <code>Admit_fabric(σ)</code> L1-fused schedule crystallization.
+        hardware-metered <code>FormJEPA</code> + <code>Admit_fabric(σ)</code> L1-fused schedule crystallization,
+        and Six-Tier Formulaic Mastery (<code>LLM &lt; World Model &lt; Formula &lt; Compute &lt; Searchable World &lt; LUT</code>).
       </p>
       <div style="display:flex;flex-wrap:wrap;gap:0.9rem;font-family:var(--font-mono);font-size:0.72rem">
         <span class="tone-amber">● Amber = Joules / ATP</span>
@@ -165,7 +220,7 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
 
       <div style="display:flex;flex-wrap:wrap;align-items:center;gap:0.85rem">
         <span id="tut-mastery-count" style="font-family:var(--font-mono);font-size:0.78rem;font-weight:600;color:var(--tut-emerald)">
-          0 / 18 Labs Mastered
+          0 / 19 Labs Mastered
         </span>
         <div class="tut-meter-track" aria-hidden="true">
           <div id="tut-mastery-fill" class="tut-meter-fill" style="width:0%"></div>
@@ -181,7 +236,7 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
       <aside class="tut-rail" aria-label="Interactive Labs Syllabus">
         <div style="padding:0.3rem 0.5rem 0.6rem;border-bottom:1px solid var(--tut-border);margin-bottom:0.5rem;display:flex;justify-content:space-between;align-items:center">
           <span style="font-family:var(--font-mono);font-size:0.68rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--tut-muted)">
-            Syllabus (18 Labs)
+            Syllabus (19 Labs)
           </span>
           <span style="font-family:var(--font-mono);font-size:0.65rem;color:var(--tut-muted)">
             Keys: [ ] · 1–4
@@ -205,7 +260,7 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
       <section class="tut-stage" aria-live="polite">
         <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.6rem">
           <span id="tut-track-tag" style="font-family:var(--font-mono);font-size:0.72rem;color:var(--tut-amber);text-transform:uppercase;letter-spacing:0.06em">
-            {firstLab.track_label} · Lab 01/18
+            {firstLab.track_label} · Lab 01/19
           </span>
           <div style="display:flex;gap:0.45rem;align-items:center">
             <button type="button" id="tut-pause-btn" class="tut-btn" style="padding:0.32rem 0.65rem;font-size:0.7rem">
@@ -260,6 +315,7 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
   <script is:inline src="/tutorials/lab-16.js"></script>
   <script is:inline src="/tutorials/lab-17.js"></script>
   <script is:inline src="/tutorials/lab-18.js" defer></script>
+  <script is:inline src="/tutorials/lab-19.js" defer></script>
   <script is:inline>
     if (document.readyState === 'loading') {
       document.addEventListener('DOMContentLoaded', function () { window.OE_TUTORIALS.boot(); });

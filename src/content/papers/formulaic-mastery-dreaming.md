@@ -118,7 +118,7 @@ board_metered: true
   <li>WCET: Worst-Case Execution Time</li>
 </ul>
 
-*2 December 2026 (`openie-research-experiments` at commit `652b5b6`, `Signed Provenance · Self-Checked`). Standalone Apache-2.0 replication kits: [Kit #21 (`kits/formulaic-dreaming-mastery/`)](/replication/#formulaic-dreaming-mastery) and [Kit #20 (`kits/post-structuring-and-e1-crossing/`)](/replication/#post-structuring-and-e1-crossing). Cleanroom Mastery Suite: [cleanroom.openie.dev](https://cleanroom.openie.dev) and [cleanroom.openie.dev/flowrs/](https://cleanroom.openie.dev/flowrs/).*
+*2 December 2026 (`openie-research-experiments` at commit `652b5b6`, `Signed Provenance · Self-Checked`). Interactive 60fps browser lab: [Lab #19 (`/tutorials/?lab=lab-19-formulaic-dreaming-lut`)](/tutorials/?lab=lab-19-formulaic-dreaming-lut). Standalone Apache-2.0 replication kits: [Kit #21 (`kits/formulaic-dreaming-mastery/`)](/replication/#formulaic-dreaming-mastery) and [Kit #20 (`kits/post-structuring-and-e1-crossing/`)](/replication/#post-structuring-and-e1-crossing). Cleanroom Mastery Suite: [cleanroom.openie.dev](https://cleanroom.openie.dev) and [cleanroom.openie.dev/flowrs/](https://cleanroom.openie.dev/flowrs/).*
 
 ## Abstract
 
