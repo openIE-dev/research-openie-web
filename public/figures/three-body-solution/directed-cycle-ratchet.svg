@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 680" role="img" aria-labelledby="tbs-fig1-title tbs-fig1-desc">
+  <title id="tbs-fig1-title">The Three-Body Solution: Directed Cycle, Three Interface Failure Modes, and Station-Keeping Ratchet</title>
+  <desc id="tbs-fig1-desc">Diagram of computing as a directed cycle across three bodies: People (intent and language users), Software (languages as encoded theory), and Hardware (compute fabric that constrains and selects). Each directed edge carries an interface failure mode when left unexamined: the intent-language gap between People and Software, the language-fabric gap between Software and Hardware, and the market-selection gap between Hardware and People/Theory. At the center sits the station-keeping ratchet driven by the Language Constellation, the Periodic Stack (265 primitives, 34 families, 33 silicon cells, 232 gaps), and provenance-labeled joule and Landauer-multiple receipts.</desc>
+  <defs>
+    <style>
+      .bg { fill: #090b10; }
+      .panel { fill: #0e131b; stroke: #222c3c; stroke-width: 1.5; }
+      .node-people { fill: #0d1d2a; stroke: #38bdf8; stroke-width: 2.2; }
+      .node-soft { fill: #0d211b; stroke: #10b981; stroke-width: 2.2; }
+      .node-hw { fill: #23190d; stroke: #f59e0b; stroke-width: 2.2; }
+      .center-box { fill: #111827; stroke: #a78bfa; stroke-width: 2; }
+      .gap-box { fill: #181118; stroke: #fb7185; stroke-width: 1.4; stroke-dasharray: 5 3; }
+      .title { font: 700 22px ui-sans-serif, system-ui, -apple-system, sans-serif; fill: #f8fafc; }
+      .sub { font: 500 12.5px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #94a3b8; }
+      .body-h { font: 700 17px ui-sans-serif, system-ui, -apple-system, sans-serif; fill: #f8fafc; }
+      .gap-h { font: 700 13px ui-sans-serif, system-ui, -apple-system, sans-serif; fill: #fda4af; }
+      .center-h { font: 700 15px ui-sans-serif, system-ui, -apple-system, sans-serif; fill: #ddd6fe; }
+      .mono { font: 500 11.5px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #cbd5e1; }
+      .muted { font: 400 11px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #94a3b8; }
+      .cyan { fill: #38bdf8; }
+      .emerald { fill: #34d399; }
+      .amber { fill: #fbbf24; }
+      .rose { fill: #fb7185; }
+    </style>
+    <marker id="arr-cyan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#38bdf8" />
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#10b981" />
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#f59e0b" />
+    </marker>
+  </defs>
+
+  <rect width="1160" height="680" class="bg" />
+  <rect x="18" y="18" width="1124" height="644" rx="14" class="panel" />
+
+  <text x="42" y="54" class="title">The Three-Body Solution: Directed Cycle &amp; Three-Interface Ratchet</text>
+  <text x="42" y="76" class="sub">Theory proposes -> Language encodes -> Hardware constrains-and-selects -> Use &amp; silicon refusals revise theory</text>
+
+  <!-- Top Body: People / Theory & Intent -->
+  <rect x="410" y="102" width="340" height="96" rx="12" class="node-people" />
+  <text x="580" y="130" text-anchor="middle" class="body-h cyan">Body 1 · People (Intent &amp; Theory)</text>
+  <text x="580" y="152" text-anchor="middle" class="mono">Domain intent, formal models, task specs</text>
+  <text x="580" y="172" text-anchor="middle" class="muted">Predecessor roles: Theorists + Human/Agent Users</text>
+  <text x="580" y="189" text-anchor="middle" class="muted">Proposes structure; reads field &amp; fabric receipts</text>
+
+  <!-- Bottom-Right Body: Software (Languages as Encoded Theory) -->
+  <rect x="742" y="486" width="368" height="108" rx="12" class="node-soft" />
+  <text x="926" y="514" text-anchor="middle" class="body-h emerald">Body 2 · Software (Encoded Theory)</text>
+  <text x="926" y="536" text-anchor="middle" class="mono">Languages as channels · N_core(theta, gamma, S)</text>
+  <text x="926" y="555" text-anchor="middle" class="muted">N = 64 orthogonal nucleus · BondWord(u32) ports</text>
+  <text x="926" y="572" text-anchor="middle" class="muted">Expressiveness E(L,f), Landauer F(L,f), Redundancy R(L)</text>
+
+  <!-- Bottom-Left Body: Hardware (Constraining & Selecting Agent) -->
+  <rect x="50" y="486" width="368" height="108" rx="12" class="node-hw" />
+  <text x="234" y="514" text-anchor="middle" class="body-h amber">Body 3 · Hardware (Selecting Agent)</text>
+  <text x="234" y="536" text-anchor="middle" class="mono">Physical floor (k_B T ln 2) + Vendor market filter</text>
+  <text x="234" y="555" text-anchor="middle" class="muted">Periodic Stack: 265 primitives · 34 families</text>
+  <text x="234" y="572" text-anchor="middle" class="muted">33 shipping silicon cells vs. 232 unbuilt gaps</text>
+
+  <!-- Directed Cycle Arcs -->
+  <path d="M 752 162 Q 930 236 936 476" fill="none" stroke="#38bdf8" stroke-width="3" marker-end="url(#arr-cyan)" />
+  <path d="M 738 552 L 428 552" fill="none" stroke="#10b981" stroke-width="3" marker-end="url(#arr-emerald)" />
+  <path d="M 224 478 Q 232 236 400 162" fill="none" stroke="#f59e0b" stroke-width="3" marker-end="url(#arr-amber)" />
+
+  <!-- Interface 1 Box: Intent-Language Gap -->
+  <rect x="802" y="254" width="318" height="104" rx="9" class="gap-box" />
+  <text x="818" y="278" class="gap-h">Edge 1 · Intent-Language Gap</text>
+  <text x="818" y="298" class="mono">People -> Software (encodes)</text>
+  <text x="818" y="316" class="muted">Unwritten units, envelopes &amp; library-hidden</text>
+  <text x="818" y="332" class="muted">concurrency/verification (&lt;0.5% syntax nodes).</text>
+  <text x="818" y="348" class="mono emerald">Check: EARS + SI cospans + honest residual</text>
+
+  <!-- Interface 2 Box: Language-Fabric Gap -->
+  <rect x="424" y="566" width="312" height="82" rx="9" class="gap-box" />
+  <text x="440" y="588" class="gap-h">Edge 2 · Language-Fabric Gap</text>
+  <text x="440" y="606" class="mono">Software -> Hardware (lowers &amp; runs)</text>
+  <text x="440" y="623" class="muted">ISA drift, word-width overflow, stratum leaks.</text>
+  <text x="440" y="639" class="mono emerald">Check: BondWord(u32) + Arrival + Landed(m,L)</text>
+
+  <!-- Interface 3 Box: Market-Selection Gap -->
+  <rect x="40" y="254" width="326" height="104" rx="9" class="gap-box" />
+  <text x="56" y="278" class="gap-h">Edge 3 · Market-Selection Gap (New)</text>
+  <text x="56" y="298" class="mono">Hardware -> Theory (constrains &amp; selects)</text>
+  <text x="56" y="316" class="muted">Vendors ship popular GEMM slice (33/265 cells),</text>
+  <text x="56" y="332" class="muted">leaving 232 gaps unbuilt; shapes next theory.</text>
+  <text x="56" y="348" class="mono amber">Check: Periodic Stack gap audit + TBS-F6</text>
+
+  <!-- Center Station-Keeping Frame / Ratchet -->
+  <rect x="394" y="246" width="372" height="202" rx="12" class="center-box" />
+  <text x="580" y="275" text-anchor="middle" class="center-h">Lagrange Station-Keeping Ratchet</text>
+  <text x="580" y="296" text-anchor="middle" class="muted">Instruments, never admission walls</text>
+  <line x1="416" y1="309" x2="744" y2="309" stroke="#2d3748" stroke-width="1" />
+  <text x="416" y="331" class="mono cyan">1. Language Constellation (/constellation/)</text>
+  <text x="416" y="348" class="muted">411 grammars · Heaps beta ~0.8 · N_core saturates</text>
+  <text x="416" y="372" class="mono amber">2. Periodic Stack (compute.openie.dev/stack)</text>
+  <text x="416" y="389" class="muted">265 ops · 34 families · 232 silicon moat gaps</text>
+  <text x="416" y="413" class="mono emerald">3. Joule &amp; Landauer Receipts (TBS-F1..F6)</text>
+  <text x="416" y="431" class="muted">measured_j != reported_j != est_j · 9.17 nJ G0</text>
+</svg>

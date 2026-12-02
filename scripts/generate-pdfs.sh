@@ -441,6 +441,7 @@ gen_one rust-to-lean-six-kernel-extraction
 gen_one rce-compile
 gen_one rce-vc
 gen_one three-body
+gen_one three-body-solution
 gen_one game-engines
 gen_one latency
 gen_one interface-economics

@@ -11,7 +11,7 @@ board_metered: false
 
 # The Pursuit of AGI Resolves the Three-Body Problem in Computing
 
-*{{revision}}. LaTeX PDF: [/pdfs/latex/three-body.pdf](/pdfs/latex/three-body.pdf) ([source](/pdfs/latex/three-body.tex)).*
+*{{revision}}. LaTeX PDF: [/pdfs/latex/three-body.pdf](/pdfs/latex/three-body.pdf) ([source](/pdfs/latex/three-body.tex)). Sequel prescription: [The Three-Body Solution](/papers/three-body-solution/).*
 
 ## Abstract
 
@@ -189,8 +189,8 @@ The hardware boundary is where interface assumptions become physical: a supply v
 
 Hardware is an active agent in this configuration: it **constrains** what can execute within bounded time and energy, and it **selects** which software abstractions survive in practice [20]. Treating that boundary as a lossless channel from intent to instruction stream [44]—isolated behind explicit hexagonal ports and checked adapters [45]—requires verifiable historical and physical anchors rather than extrapolated rhetoric:
 
-- **Verified digital signal processing (`DSP`) timing anchors.** On a `64`-point complex Fast Fourier Transform (`FFT`), primary manufacturer documentation reports **`555 µs` on the Texas Instruments `TMS32010`** and **`217 µs` on the `TMS320C25`** [46], consistent with contemporaneous *EDN* single-chip `DSP` benchmarks from `1982` [47]. Microsecond-class datasheet measurements of this kind—never unverified sub-picosecond or femtosecond extrapolations—anchor cross-generation latency comparisons.
-- **Canonical Periodic Stack inventory and modeled-versus-measured separation.** Across the companion Periodic Stack table of computational and substrate mechanisms, **`265` primitives span `34` families**, with **`33` occupied cells and `232` explicit structural gaps** where interface or substrate realizations remain open. Prospective cryogenic or **superconducting vortex memory entries enter strictly as *modeled*, not *measured*** (`est_j`, never `measured_j`), until external power-rail instrumentation is attached.
+- **Verified digital signal processing (`DSP`) timing anchors.** On a `256`-point complex Fast Fourier Transform (`FFT`), compiled `1987` C code required **`440 ms` on an Intel `8088` (`4.77 MHz`)** and **`110 ms` on a Motorola `68010` (`10 MHz`)** [48], whereas dedicated single-chip `DSP` assembly ran in **`16 ms` on the Texas Instruments `TMS32010`** and **`3.44 ms` on the `TMS320C25`** (`555 µs` and `217 µs` at `64` points) [46], alongside `272 µs` for a `32`-point complex `FFT` reported in *EDN* (`1982`) [47]—a `27.5×` to `127.9×` platform-plus-code reduction resting strictly on measured millisecond-to-microsecond figures (note: microprocessor timings measure compiled C whereas `DSP` timings report vendor hand-coded assembly).
+- **Canonical Periodic Stack inventory and modeled-versus-measured separation.** Across the companion Periodic Stack table of computational and substrate mechanisms ([`compute.openie.dev/stack`](https://compute.openie.dev/stack)), **`265` primitives span `34` families**, with **`33` cells having shipping silicon and `232` explicit hardware gaps** where dedicated realizations remain open (expanded in the sequel study, [*The Three-Body Solution*](/papers/three-body-solution/)). Prospective cryogenic or **superconducting vortex memory erasure entries enter strictly as *modeled*, not *measured*** (`est_j`, never `measured_j`), until external power-rail instrumentation is attached.
 - **Hardware-invariant ranking via Landauer multiples.** Because absolute energy shrinks across process nodes while $k_B T \ln 2$ fixes the thermodynamic floor at temperature $T$ [43], expressing efficacy as multiples of the Landauer limit keeps candidate rankings invariant under uniform silicon scaling while exposing genuine algorithmic and boxing overhead.
 
 Within this paper, the hardware side is an explicit selecting interface, and a hardware result enters under the same gate and the same provenance-labeled energy ranking as software.
@@ -338,6 +338,8 @@ The three-body problem taught physics that instability can come from the relatio
 
 [45] A. Cockburn, "Hexagonal architecture (Ports and Adapters)," Alistair Cockburn Technical Essays, 2005. https://alistair.cockburn.us/hexagonal-architecture/
 
-[46] Texas Instruments, *TMS32010 User's Guide* (`SPRU011`) and *Digital Signal Processing Applications with the TMS320 Family*, Texas Instruments Incorporated, 1983–1986 (`64`-point complex radix-2 `FFT` benchmarks: `555 µs` on `TMS32010`, `217 µs` on `TMS320C25`).
+[46] Texas Instruments, *TMS320 Family Development Support Reference Guide* (`SPRU011`), Table 2-3, p. 2-13, 1986 (`256`-point complex `FFT`: `16 ms` `TMS32010`, `3.44 ms` `TMS320C25` radix-2 looped; `64`-point: `555 µs` `TMS32010`, `217 µs` `TMS320C25`). https://bitsavers.org/components/ti/TMS320xx/tools/TI_TMS320_Development_Support_Reference_Guide_1986.pdf
 
-[47] R. H. Cushman, "DSP chip directory and single-chip digital signal processor benchmarks," *EDN*, 1982.
+[47] R. H. Cushman, "EDN Product Showcase: ICs and semiconductors," *EDN*, 16 July 1982 (publisher online reprint; `TMS320` `32`-point complex `FFT` in `272 µs`). https://www.edn.com/edn-product-showcase-ics-and-semiconductors/
+
+[48] J. A. S. Angus and M. T. Whitaker, "Parameter extraction using the Winograd Fourier transform," *Proceedings of the European Conference on Speech Technology (ECST)*, Edinburgh, pp. 1144 to 1147, 1987. doi:10.21437/ECST.1987-59

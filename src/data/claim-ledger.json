@@ -150,10 +150,11 @@
       "id": "ref-titles-three-body",
       "status": "reference title",
       "files": [
-        "src/content/papers/three-body.md"
+        "src/content/papers/three-body.md",
+        "src/content/papers/three-body-solution.md"
       ],
       "pattern": "Hyrum's Law|The Law of Leaky Abstractions|hyrumslaw|the-law-of-leaky-abstractions",
-      "note": "Titles of cited works in the three-body paper."
+      "note": "Titles of cited works in the three-body papers."
     },
     {
       "id": "laws-of-coding-proposal",

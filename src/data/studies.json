@@ -765,6 +765,31 @@
         "MathGround",
         "Pattern-Lang"
       ]
+    },
+    {
+      "id": "three-body-solution",
+      "title": "The Three-Body Solution",
+      "short_title": "The Three-Body Solution",
+      "kind": "Research paper",
+      "group": "research",
+      "url": "https://research.openie.dev/papers/three-body-solution/",
+      "pdf": "https://research.openie.dev/pdfs/three-body-solution.pdf",
+      "figures": "/figures/three-body-solution/directed-cycle-ratchet.svg",
+      "author": "David Charlot, Open Interface Engineering",
+      "summary": "Sequel to The Pursuit of AGI Resolves the Three-Body Problem in Computing (/papers/three-body/) turning interface failure diagnosis into a buildable prescription. Models computing as a directed cycle—theory proposes, language encodes, hardware constrains-and-selects, and surviving runs plus silicon refusals revise theory—across people, software (languages as encoded theory), and hardware as an active constraining and selecting agent. Isolates three interface failure modes: the intent-language gap, the language-fabric gap, and the market-selection gap, where silicon vendors ship the kernel slice that already has a customer base (dense matrix multiply for deep learning) rather than the unbuilt primitive cells. Uses the Language Constellation (/constellation/, 411 unique grammars across 12,117 catalogued languages, deriving saturating frequency-threshold cores N_core(theta, gamma, S) against Heaps-divergent N_cover ~ K * n^beta with beta ~ 0.79-0.87, and typing the 64-atom UCB nucleus via BondWord(u32) port-and-effect composition with explicit arrival residuals) and the Periodic Stack (compute.openie.dev/stack: 265 irreducible primitives across 34 algebraic families, 33 with shipping silicon, 232 hardware gaps) as measuring instruments rather than exclusionary gates. Defines joint expressiveness E(L, f), Landauer-normalized efficacy F(L, f) in multiples of k_B T ln 2 (2.871 x 10^-21 J/bit at 300 K; contrasting the 21-language Pereira 2021 Table 4 suite selection against the 23-language raw-log geometric-mean sensitivity), and Shannon plus zstd canonical-DAG Kolmogorov redundancy proxies. Anchors hardware selection on verified primary FFT timings (256-point complex FFT: 440 ms Intel 8088 and 110 ms Motorola 68010 in 1987 C vs 16 ms TI TMS32010 and 3.44 ms TMS320C25 in TI SPRU011 assembly = 27.5x-127.9x platform-plus-code reduction; 64-point 555 us / 217 us; 32-point 272 us in EDN 1982), traces one complete ratchet turn on existing Jetson AGX Thor DC-shunt receipts (0.357 J RepoFormJepa synthesis -> 9.17 nJ G0 lookup on TI INA3221 measured_j, never summed with TI INA238, reported_j, or modeled superconducting vortex est_j), and registers six falsifiers (TBS-F1 to TBS-F6) testing primitive completeness in hardware as a competitive moat. Plain words: chip makers build what already sells and leave 232 of 265 basic computing operations without silicon; measuring languages and hardware gaps openly, checking every handoff, and closing the missing hardware cells wins computation on joules and speed.",
+      "about": "https://research.openie.dev/about/three-body-solution/",
+      "keywords": [
+        "Three-Body Solution",
+        "market-selection gap",
+        "hardware lottery",
+        "Periodic Stack",
+        "Language Constellation",
+        "Universal Coding Basis",
+        "Landauer limit",
+        "ratchet",
+        "DSP FFT",
+        "falsifiers"
+      ]
     }
   ]
 }

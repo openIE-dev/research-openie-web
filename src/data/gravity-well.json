@@ -1036,6 +1036,31 @@
         "url": "https://arxiv.org/abs/2506.09985",
         "whyItMatters": "Demonstrates the strength of latent world models for heuristic planning while illustrating why exact conservation formulas and barrier-pruned simulation remain required for zero-collision physical mastery."
       }
+    },
+    "three-body-solution": {
+      "id": "three-body-solution",
+      "cluster": "check-first",
+      "readingMinutesPlain": 1,
+      "readingMinutesFull": 22,
+      "evidenceClass": "unmetered",
+      "evidenceBadge": "🧭 Prescription & 6 Falsifiers (TBS-F1..TBS-F6) · Constellation (411 Grammars) × Periodic Stack (265 Ops / 232 Gaps)",
+      "tutorialUrl": "/constellation/#constellation-n64-basis",
+      "plainTitle": "What to Build When Chip Markets Only Fund One Slice of Computing",
+      "oneLineHook": "Computing is a loop—people propose, languages encode, and hardware constrains-and-selects—and because chip makers fund popular matrix math while leaving 232 of 265 basic operations unbuilt, whoever builds hardware for the missing cells wins computation.",
+      "everydayAnalogy": "Imagine a kitchen store that only manufactures blenders because smoothies are trendy: chefs slowly stop inventing recipes that need knives, ovens, or scales—until someone builds the missing tools and cooks ten times faster on a fraction of the power.",
+      "abt": {
+        "and": "Our first Three-Body paper showed that major computer failures begin at unwritten guesses between theorists, builders, and users.",
+        "but": "Diagnosis alone misses a third failure mode—the market-selection gap—where silicon vendors ship what already has buyers (dense matrix multiply for neural networks) and leave 232 of 265 basic computing primitives without dedicated hardware.",
+        "therefore": "We turn the diagnosis into a directed-cycle prescription measured by the Language Constellation (N_core saturation across 411 grammars + 64-atom BondWord nucleus) and the Periodic Stack (265 primitives across 34 families), pricing every turn in joules and Landauer multiples under six falsifiers (TBS-F1 to TBS-F6)."
+      },
+      "keyNumberPlain": "`265` Periodic Stack primitives across `34` families (`33` shipping silicon cells vs. `232` hardware gaps); `27.5×–127.9×` verified `256`-point `FFT` platform-plus-code latency drop (`440 ms` `8088` / `110 ms` `68010` C to `16 ms` `TMS32010` / `3.44 ms` `TMS320C25` `SPRU011`); `38.9M×` dynamic `INA3221` `measured_j` drop (`0.357 J` synthesis to `9.17 nJ` `G0` lookup).",
+      "plainFalsifier": "Show that fabrics closing more of the Periodic Stack's `232` gap cells gain no `measured_j` or downstream latency advantage over fabrics that only deepen dense matrix multiply (`TBS-F6`), or exhibit a multi-body loop failure outside the three named interfaces (`TBS-F5`).",
+      "nov2026Link": {
+        "arxivId": "2510.14567",
+        "title": "Scaling Instruction-Selection Verification against Authoritative ISA Semantics (Arrival, OOPSLA 2025)",
+        "url": "https://doi.org/10.1145/3764383",
+        "whyItMatters": "Demonstrates machine-checked verification of 10,807 AArch64 lowering paths (and discovery of a real sdiv bug) at the language-fabric boundary."
+      }
     }
   }
 }

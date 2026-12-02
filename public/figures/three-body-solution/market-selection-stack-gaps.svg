@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 560" role="img" aria-labelledby="tbs-fig2-title tbs-fig2-desc">
+  <title id="tbs-fig2-title">Hardware as a Selecting Agent: Measured FFT Silicon Precedent and the 232-Cell Periodic Stack Moat</title>
+  <desc id="tbs-fig2-desc">Two-panel diagram. Left panel shows verified historical 256-point complex FFT execution times comparing 1987 C code on microprocessors (Intel 8088 at 4.77 MHz: 440 ms; Motorola 68010 at 10 MHz: 110 ms, Angus and Whitaker 1987) against dedicated single-chip DSP assembly benchmarks (TI TMS32010: 16 ms; TI TMS320C25 radix-2 looped: 3.44 ms, TI SPRU011 1986; plus 32-point complex FFT in 272 microseconds in EDN 1982), illustrating a 27.5x to 127.9x platform-plus-code latency reduction. Right panel shows the Periodic Stack inventory (265 irreducible primitives across 34 algebraic families: 33 cells with shipping dedicated silicon vs. 232 hardware gaps) and how market selection concentrates capital on dense matrix multiply while leaving 232 thermodynamically favorable cells open as a completeness moat tested by falsifier TBS-F6.</desc>
+  <defs>
+    <style>
+      .bg { fill: #090b10; }
+      .panel { fill: #0e131b; stroke: #222c3c; stroke-width: 1.5; }
+      .card { fill: #111824; stroke: #283548; stroke-width: 1.3; }
+      .bar-sw { fill: #475569; }
+      .bar-dsp { fill: #10b981; }
+      .bar-c25 { fill: #f59e0b; }
+      .cell-on { fill: #f59e0b; opacity: 0.9; }
+      .cell-gap { fill: #1e293b; stroke: #38bdf8; stroke-width: 1; }
+      .title { font: 700 21px ui-sans-serif, system-ui, -apple-system, sans-serif; fill: #f8fafc; }
+      .sub { font: 500 12px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #94a3b8; }
+      .sec-h { font: 700 15.5px ui-sans-serif, system-ui, -apple-system, sans-serif; fill: #f8fafc; }
+      .mono { font: 500 11.5px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #cbd5e1; }
+      .muted { font: 400 10.8px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #94a3b8; }
+      .amber { fill: #fbbf24; }
+      .emerald { fill: #34d399; }
+      .cyan { fill: #38bdf8; }
+      .rose { fill: #fb7185; }
+    </style>
+  </defs>
+
+  <rect width="1160" height="560" class="bg" />
+  <rect x="18" y="18" width="1124" height="524" rx="14" class="panel" />
+
+  <text x="42" y="54" class="title">Hardware Constrains &amp; Selects: Measured DSP Precedent vs. The 232-Gap Completeness Moat</text>
+  <text x="42" y="76" class="sub">Verified primary timings only (Angus &amp; Whitaker 1987; TI SPRU011 1986; EDN 1982) · Periodic Stack canonical inventory (2026-04-08)</text>
+
+  <!-- Left Card: Measured FFT Precedent -->
+  <rect x="42" y="98" width="528" height="420" rx="10" class="card" />
+  <text x="64" y="128" class="sec-h">A · Historical Precedent: 256-Point Complex FFT</text>
+  <text x="64" y="147" class="muted">When an operation moves from general software into native silicon</text>
+
+  <!-- Bars -->
+  <text x="64" y="184" class="mono">Intel 8088 @ 4.77 MHz (C, 1987)</text>
+  <rect x="64" y="192" width="460" height="22" rx="4" class="bar-sw" />
+  <text x="532" y="208" text-anchor="end" class="mono">440.0 ms (1.0x)</text>
+
+  <text x="64" y="240" class="mono">Motorola 68010 @ 10 MHz (C, 1987)</text>
+  <rect x="64" y="248" width="115" height="22" rx="4" class="bar-sw" />
+  <text x="190" y="264" class="mono">110.0 ms (4.0x)</text>
+
+  <text x="64" y="296" class="mono emerald">TI TMS32010 @ 20 MHz (DSP asm, SPRU011)</text>
+  <rect x="64" y="304" width="22" height="22" rx="4" class="bar-dsp" />
+  <text x="96" y="320" class="mono emerald">16.0 ms (27.5x vs 8088)</text>
+
+  <text x="64" y="352" class="mono amber">TI TMS320C25 (DSP asm radix-2 looped, SPRU011)</text>
+  <rect x="64" y="360" width="8" height="22" rx="3" class="bar-c25" />
+  <text x="82" y="376" class="mono amber">3.44 ms (127.9x vs 8088 · 32.0x vs 68010)</text>
+
+  <line x1="64" y1="402" x2="546" y2="402" stroke="#222c3c" stroke-width="1" />
+  <text x="64" y="424" class="mono cyan">Smaller transforms in microseconds (same primary tables):</text>
+  <text x="64" y="444" class="muted">· 64-pt complex FFT: 555 us (TMS32010) -> 217 us (TMS320C25, TI SPRU011)</text>
+  <text x="64" y="462" class="muted">· 32-pt complex FFT: 272 us on TMS320 (Cushman, EDN 16 July 1982)</text>
+  <text x="64" y="486" class="muted rose">Caveat: 8088/68010 = measured C; TMS320 = vendor assembly (platform + code).</text>
+  <text x="64" y="503" class="muted">No unmeasured sub-nanosecond extrapolations enter the argument.</text>
+
+  <!-- Right Card: Periodic Stack & Market Selection -->
+  <rect x="592" y="98" width="526" height="420" rx="10" class="card" />
+  <text x="614" y="128" class="sec-h">B · Periodic Stack: Market Slice vs. 232-Gap Moat</text>
+  <text x="614" y="147" class="muted">265 irreducible primitives · 34 algebraic families (compute.openie.dev/stack)</text>
+
+  <!-- Proportional 16x17 conceptual cell strip (33 amber + gap cells) -->
+  <rect x="614" y="168" width="482" height="96" rx="8" fill="#0b1018" stroke="#1e293b" />
+  <rect x="628" y="182" width="60" height="68" rx="6" class="cell-on" />
+  <text x="658" y="213" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#090b10">33</text>
+  <text x="658" y="231" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#090b10">SILICON</text>
+
+  <rect x="698" y="182" width="384" height="68" rx="6" class="cell-gap" />
+  <text x="890" y="212" text-anchor="middle" class="mono cyan">232 UNBUILT HARDWARE GAPS (87.5% of basis)</text>
+  <text x="890" y="231" text-anchor="middle" class="muted">Mendeleev empty-cell neighbors · reversible &amp; structural ops</text>
+
+  <text x="614" y="292" class="mono amber">Why market selection leaves 232 gaps open:</text>
+  <text x="614" y="312" class="muted">1. Vendors fund what already has a mass buyer pool (dense GEMM for LLMs).</text>
+  <text x="614" y="330" class="muted">2. Unshipped cells cap realized language-fabric expressiveness E(L, f).</text>
+  <text x="614" y="348" class="muted">3. Vortex memory erasure stays labeled modeled (~5x k_B T ln 2, est_j).</text>
+
+  <line x1="614" y1="368" x2="1096" y2="368" stroke="#222c3c" stroke-width="1" />
+  <text x="614" y="392" class="mono emerald">Completeness as a competitive moat (Section 8 &amp; TBS-F6):</text>
+  <text x="614" y="412" class="muted">· Formula over enumeration: solve shape once -> 9.17 nJ G0 / 28.98 nJ LUT.</text>
+  <text x="614" y="430" class="muted">· Rank fabrics by gap cells closed &amp; joules to completion, not GEMM TOPS.</text>
+  <text x="614" y="448" class="muted">· Falsifier TBS-F6: defeated if gap-closing fabrics show no joule or</text>
+  <text x="614" y="466" class="muted">  downstream latency gain over fabrics that only deepen matrix multiply.</text>
+  <text x="614" y="494" class="mono cyan">Instrument: https://compute.openie.dev/stack · /constellation/</text>
+</svg>

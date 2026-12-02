@@ -1,0 +1,47 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import AboutPlainLead from '../../components/AboutPlainLead.astro';
+---
+
+<Layout
+  title="The Three-Body Solution"
+  description="About: The Three-Body Solution. Turning the interface diagnosis of computing failures into a buildable prescription across people, software (languages as encoded theory), and hardware as a constraining and selecting agent."
+>
+  <section class="px-6 md:px-10 pt-16 md:pt-24 pb-20 max-w-3xl mx-auto">
+    <p class="section-label mb-4">Research paper · about</p>
+    <h1 class="text-3xl md:text-5xl font-bold text-brand-white tracking-tight">
+      The Three-Body Solution
+    </h1>
+    <AboutPlainLead id="three-body-solution" />
+    <p class="mt-6 font-body text-base text-brand-slate leading-relaxed">
+      Sequel to <a href="/papers/three-body/" class="text-brand-amber hover:underline">The Pursuit of AGI Resolves the Three-Body Problem in Computing</a>. Where the predecessor paper diagnosed why computing fails at unwritten handoffs, this paper prescribes what to build: a directed cycle across <strong>people</strong>, <strong>software</strong> (languages as encoded theory), and <strong>hardware</strong> (fabric that constrains physically and selects commercially), measured by <a href="/constellation/" class="text-brand-cyan hover:underline">The Language Constellation</a> and <a href="https://compute.openie.dev/stack" class="text-brand-amber hover:underline">The Periodic Stack</a> (<code>265</code> irreducible primitives, <code>34</code> families, <code>33</code> cells with shipping silicon, and <code>232</code> unbuilt gaps), and governed by six pre-registered falsifiers (<code>TBS-F1</code> to <code>TBS-F6</code>).
+    </p>
+
+    <div class="mt-8 glass-card p-6">
+      <p class="font-mono text-[10px] tracking-[2px] uppercase text-brand-gray mb-3">In plain words</p>
+      <ol class="list-decimal pl-5 space-y-2 font-body text-sm text-brand-slate leading-relaxed">
+        <li>Our first three-body paper located big computer failures at unwritten guesses between teams and layers; this sequel states what to build to close the loop.</li>
+        <li>Chip makers are active selectors, not passive plumbing: they ship what already has a mass buyer pool (dense matrix math for neural networks) and leave <code>232</code> of <code>265</code> basic computing operations without dedicated silicon, which then biases what researchers and software try next.</li>
+        <li>Measuring languages with the Constellation, exposing missing hardware cells with the Periodic Stack, checking every boundary predicate automatically, and pricing work in joules and Landauer multiples turns each pass into a tightening ratchet—and makes hardware primitive completeness a competitive moat.</li>
+      </ol>
+    </div>
+
+    <div class="mt-10 flex flex-wrap gap-3">
+      <a href="/papers/three-body-solution/" class="inline-flex font-mono text-xs text-brand-dark bg-brand-amber px-4 py-2.5 rounded-md no-underline hover:bg-brand-gold transition-colors">
+        Read → /papers/three-body-solution/
+      </a>
+      <a href="/papers/three-body/" class="inline-flex font-mono text-xs text-emerald-300 border border-emerald-400/40 px-4 py-2.5 rounded-md no-underline hover:bg-emerald-500/10 transition-colors">
+        Predecessor → /papers/three-body/
+      </a>
+      <a href="/constellation/" class="inline-flex font-mono text-xs text-brand-cyan border border-brand-cyan/40 px-4 py-2.5 rounded-md no-underline hover:bg-brand-cyan/10 transition-colors">
+        Explore Constellation →
+      </a>
+      <a href="/pdfs/three-body-solution.pdf" class="inline-flex font-mono text-xs text-brand-amber border border-brand-amber/40 px-4 py-2.5 rounded-md no-underline hover:bg-brand-amber/10 transition-colors" download>
+        Download PDF
+      </a>
+      <a href="/" class="inline-flex font-mono text-xs text-brand-slate border border-brand-border px-4 py-2.5 rounded-md no-underline hover:text-brand-white transition-colors">
+        ← Catalog
+      </a>
+    </div>
+  </section>
+</Layout>

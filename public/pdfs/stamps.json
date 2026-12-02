@@ -28,7 +28,8 @@
  "sel4-heterogeneous-hil-consensus": "cbc7a1e0645c8ad4d84e618240099ccc47815d8f40fa1706d871993b03e9c285",
  "software-automation-pipelines": "1ed21f2d8990956a95f6023fd09525ab0c41f7e399d6e102307fd367ac6840ce",
  "spellcheck": "bbae6dba06df974a9de0fd3e115a8a344358c28cb903a6d3a941c4d7fab2db2e",
- "three-body": "57e6dd21058dfd77c6f4dbc79b332b09717b601a80da4ef28555d56852f54970",
+ "three-body": "8fc8823a01cd01b7d66a806f8eb53013661f00fb0bd7dc62f5cb04da08c42c6c",
+ "three-body-solution": "c91dd32e9d34d43530d9d09bccb767b909253b76d46bf171b940378623d8125d",
  "time-as-an-index": "0b659437df2db5dd24f451b5d0c81ba342063c495f634f604d55077396b703de",
- "universal-coding-basis": "de37f3087946f619c213f628014cc0231458e24e294632c8a8151bb7d6818cc3"
+ "universal-coding-basis": "b1b2a718246bad2e077ef54e37a4d71b3d1b00e92acb70340fe76bce03f3600f"
 }

@@ -1,0 +1,22 @@
+---
+import PaperLayout from '../../layouts/PaperLayout.astro';
+import { Content, getHeadings, frontmatter } from '../../content/papers/three-body-solution.md';
+
+const headings = getHeadings();
+---
+
+<PaperLayout
+  title={frontmatter.title}
+  deck={frontmatter.deck}
+  status={frontmatter.status}
+  author={frontmatter.author}
+  figuresHref={frontmatter.figures}
+  pdfHref={frontmatter.pdf}
+  description="Sequel prescription to The Pursuit of AGI Resolves the Three-Body Problem in Computing: computing as a directed cycle across people, software (languages as encoded theory), and hardware as a constraining and selecting agent, measured by the Language Constellation and the Periodic Stack (265 primitives, 34 families, 232 gaps)."
+  headings={headings}
+  paperId={frontmatter.id}
+  basePath="/papers/"
+  genre="Research paper · engineering and theory"
+>
+  <Content />
+</PaperLayout>
