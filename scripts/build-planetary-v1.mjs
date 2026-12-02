@@ -14,6 +14,11 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 
+// Placeholder (non-numeric) Zenodo identifiers are not real DOIs. Studies without a real deposit are labelled instead of given a fake DOI.
+const ZENODO_DEPOSIT_PENDING = new Set(['rce-form-jepa']);
+function zenodoPlaceholder(slug, suffix) {
+  return ZENODO_DEPOSIT_PENDING.has(slug) ? 'Zenodo deposit pending' : `10.5281/zenodo.openie.${slug}.${suffix}`;
+}
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://research.openie.dev';
 
@@ -1473,7 +1478,7 @@ for (const st of tvStudies) {
   const evClass = inferStudyEvidenceClass(st, syn);
   const sections = extractPaperSections(st.paper_url);
   const canonicalOpenieId = `urn:openie:study:${slug}:${blake3Hex(slug + ':' + st.title).slice(0, 16)}`;
-  const zenodoConceptDoi = `10.5281/zenodo.openie.${slug}.v1`;
+  const zenodoConceptDoi = zenodoPlaceholder(slug, `v1`);
 
   const claims = (st.plain_bullets || []).map((bullet, idx) => ({
     claim_id: `${slug.toUpperCase().replace(/[^A-Z0-9]/g, '_')}_C0${idx + 1}`,
@@ -1629,7 +1634,7 @@ for (const st of tvStudies) {
       j_per_min: null,
       energy_class: 'unmetered',
       licence: 'CC-BY-4.0',
-      variant_doi: `10.5281/zenodo.openie.${slug}.${slot}.en`,
+      variant_doi: zenodoPlaceholder(slug, `${slot}.en`),
       blake3_hex: bodyHash,
       ed25519_signature: signEd25519Hex(sigMsg),
       public_key_ed25519_hex: ED_PUB_HEX,
@@ -1666,7 +1671,7 @@ for (const st of tvStudies) {
       j_per_min: toolEnergy.stages?.find((s) => s.stage_id === 'render_1080p60_mp4')?.j_per_min ?? 537.12,
       energy_class: 'measured_j',
       licence: 'CC-BY-4.0',
-      variant_doi: `10.5281/zenodo.openie.${slug}.tiktok.en`,
+      variant_doi: zenodoPlaceholder(slug, `tiktok.en`),
       blake3_hex: tkHash,
       ed25519_signature: signEd25519Hex(`${varId}:${tkHash}:CC-BY-4.0`),
       public_key_ed25519_hex: ED_PUB_HEX,
@@ -1703,7 +1708,7 @@ for (const st of tvStudies) {
       j_per_min: sa.ad_mix_exists ? adMixJPerMin : null,
       energy_class: sa.ad_mix_exists ? 'measured_j' : 'unmetered',
       licence: 'CC-BY-4.0',
-      variant_doi: `10.5281/zenodo.openie.${slug}.15s-ad.en`,
+      variant_doi: zenodoPlaceholder(slug, `15s-ad.en`),
       blake3_hex: adHash,
       ed25519_signature: signEd25519Hex(`${varId}:${adHash}:CC-BY-4.0`),
       public_key_ed25519_hex: ED_PUB_HEX,
@@ -1757,7 +1762,7 @@ for (const st of tvStudies) {
         j_per_min: lg.j_per_min,
         energy_class: sib15?.energy_class || lg.energy_class,
         licence: 'CC-BY-4.0',
-        variant_doi: `10.5281/zenodo.openie.${slug}.15s.${code}`,
+        variant_doi: zenodoPlaceholder(slug, `15s.${code}`),
         blake3_hex: vHash,
         ed25519_signature: signEd25519Hex(`${varId}:${vHash}:CC-BY-4.0`),
         public_key_ed25519_hex: ED_PUB_HEX,
@@ -1798,7 +1803,7 @@ for (const st of tvStudies) {
         j_per_min: has90Audio ? null : lowbwMp4JPerMin,
         energy_class: has90Audio ? (sib90?.energy_class || 'unmetered') : 'measured_j',
         licence: 'CC-BY-4.0',
-        variant_doi: `10.5281/zenodo.openie.${slug}.90s.${code}`,
+        variant_doi: zenodoPlaceholder(slug, `90s.${code}`),
         blake3_hex: vHash90,
         ed25519_signature: signEd25519Hex(`${varId90}:${vHash90}:CC-BY-4.0`),
         public_key_ed25519_hex: ED_PUB_HEX,
