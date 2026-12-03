@@ -1,26 +1,26 @@
 WEBVTT
-NOTE OpenIE Planetary 90s v1.0 — from-ephemeral-inference-to-compiled-agency (jv) · microsoft-edge-neural
+NOTE OpenIE Planetary 90s v1.0 — from-ephemeral-inference-to-compiled-agency (jv) · Repaired Scientific Translation
 
 1
-00:00:00.120 --> 00:00:16.219
-<v Narrator>Ing jaman biyèn, para ahli wis nganggep yèn wangun-wangun iki minangka wujud kang paling umum saka basa, nanging saiki wis ana bukti sing luwih kuat manawa basa iku wujud kang paling umum saka basa.
+00:00:00.320 --> 00:00:20.135
+<v Narrator>Kapisan, komputasi maju dadi terjangkau kanggo kabeh wong nalika model saraf sing larang mung dianggo minangka pilihan pungkasan ing mburi tabel goleki lokal sing cepet, indeks telusuran, lan pemecah eksak. Kapindho, mampet bobot ing ngisor siji bit ngirit memori, nanging mbukak maneh dadi angka floating-point nalika mlaku mbuwang luwih saka 80 tikel energi papan sirkuit tinimbang nglakokake logika integer langsung.
 
 2
-00:00:16.299 --> 00:00:30.600
-<v Narrator>Ing jaman saiki, komputer wis bisa digawé kanthi cara-cara kang béda kaya ta: komputer pribadi, komputer kantor, komputer sekolah, lan malah komputer kanggo gawé piranti lunak.
+00:00:20.295 --> 00:00:32.082
+<v Narrator>Katelu, siji kernel integer sing dipriksa nganggo hash kriptografi ngasilake wangsulan sing persis padha ing prosesor, kertu grafis, WebAssembly, logika piranti keras, lan mikrokontroler, mandheg seketika yen ana siji bobot sing owah.
 
 3
-00:00:30.680 --> 00:00:47.187
-<v Narrator>Ing taun 2015, angkatan laut Amérika Sarékat nglaporaké yèn kapal-kapal selam iki bisa ngasilake udakara 68.000 ton minyak mentah saben dinané kanthi kapasitas produksi rata-rata 1.4 juta barel per dina.
+00:00:32.242 --> 00:00:50.475
+<v Narrator>Ing 1.500 tugas kontrol deterministik, tabel goleki tanpa model ngalahake baseline saraf nganti 61,60 poin persentase ing skema piranti terstruktur lan 20,80 poin ing kepuasan Boolean kanthi energi shunt bersih 1,41 nganti 2,09 mikrojoule, misahake kesenjangan kode terbuka 12,80 poin kanthi resik.
 
 4
-00:00:47.267 --> 00:01:09.820
-<v Narrator>Ing taun 2013, angkatan laut Amérika Sarékat ngasilaké udakara 56.879 ton minyak mentah lan gas alam kanthi nilai rata-rata taunan antarané US$ 14.000 yuta nganti AS$ 21.500 milyar (US$ 3.3 triliun - US$3.5 triliunan) ing taun 1990 lan US$18.800 miliar ing taun-taun sabanjuré.
+00:00:50.635 --> 00:01:16.546
+<v Narrator>Ing shunt papan lima volt AMD Kria kanthi drift idle 0,09 nganti 0,11 persen, mbukak matriks 0,1517 bit saben bobot dadi float 32-bit ngobong 63.335,56 mikrojoule kotor—81,86 tikel luwih boros tinimbang integer 8-bit—dene logika integer Walsh-Hadamard, XNOR, popcount, lan tabel nibble mudhun dadi 187,49 mikrojoule kotor lan 10,30 mikrojoule bersih.
 
 5
-00:01:09.900 --> 00:01:29.431
-<v Narrator>Ing taun 1960-an, panjenenganipun dados salah satunggaling pangripta ingkang misuwur amargi karyanipun wonten ing filem-filem Hollywood kados ta: The Great Gatsby (1958), A Midsummer Night's Dream (2003) lan One Flew Over the Cuckoo's Nest.
+00:01:16.706 --> 00:01:37.000
+<v Narrator>Siji kernel integer sing diverifikasi hash cocog bit-demi-bit ing sepuluh jalur lan enem piranti—prosesor, grafis Radeon 8060S Vulkan, prosesor-grafis terpisah, vektor WebAssembly, logika piranti keras Verilog, lan mikrokontroler 1.444-byte—mandheg yen ana owah-owahan siji bobot bebarengan karo 1.315 resep kompilasi Planetary Digital Well.
 
 6
-00:01:29.511 --> 00:01:53.290
-<v Narrator>Ing taun 1984, dhèwèké ngrampungaké karyané kang judhulé "The Fourth Dimension" (Katelu Dimensi), ing ngendi dhèwèké nerangake babagan kaluwihan lan kekurangan saka telung dimensi, lan ngenalake konsep-konsep anyar kaya ta: dimensi, dimensi sing ora bisa diukur, lan dimensi sing bisa diukur.
+00:01:37.160 --> 00:01:58.456
+<v Narrator>Saka wiwitan nganti pungkasan, kaskade papat tahap ngurangi energi shunt Kria 26,58 tikel kotor lan 24,49 tikel bersih, ngurangi energi shunt Jetson Thor 16,26 tikel, lan nyegah 38,46 tikel panggilan tahap papat. Kabeh kuitansi minangka Signed Provenance, Self-Checked, kanthi ukuran joule shunt, chip-counter, estimasi, lan unmetered dipisahake kanthi ketat.

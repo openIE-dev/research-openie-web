@@ -2,7 +2,17 @@
   "schema": "openie.planetary.sourcesheets_index.v1",
   "generated_at": "2026-12-02T02:00:00Z",
   "studies_count": 41,
-  "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+  "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+  "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+  "synthetic_media_provenance": {
+    "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+    "gb_45438_2025_aigc": {
+      "label": "1",
+      "content_producer": "OpenIE Research Studio",
+      "produce_id": "sourcesheets-index"
+    },
+    "perth_or_wai1_attested": true
+  },
   "gates_definition": [
     {
       "gate": "G0",
@@ -83,11 +93,21 @@
       "evidence_class": "measured_j",
       "claims_count": 5,
       "variants_count": 105,
-      "voiced_15s_langs": 28,
-      "voiced_90s_langs": 28,
-      "blake3_hex": "d5ab7062aa71cb7f9d2d7c907413c62e423303f350d645fcfc29808ec90b4b7d",
-      "ed25519_signature": "75e1da32c49a50bea00aeb7365a9741d2b9d54fcfb6c93225857f73f8f51866da932bb101d720ea79fcf7a8fed153577c36622eee609989a85f24e592cc07509",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "voiced_15s_langs": 27,
+      "voiced_90s_langs": 25,
+      "blake3_hex": "23497c26f004ced8d59540b5e9470211d3e1452e9a963c0a00cf9f2be449a424",
+      "ed25519_signature": "d7876f871711ccdc1066e47cf5c9bf5a304e9d78160c715d90f911c7b3c38e89d1926ba47395df06ae99fe721ab59c8dcc87abe6eb831462691eb65641e50e00",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "from-ephemeral-inference-to-compiled-agency"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/from-ephemeral-inference-to-compiled-agency.json",
       "page_url": "/sourcesheets/from-ephemeral-inference-to-compiled-agency/",
       "braille_url": "/transcripts/from-ephemeral-inference-to-compiled-agency/"
@@ -106,9 +126,19 @@
       "variants_count": 7,
       "voiced_15s_langs": 1,
       "voiced_90s_langs": 1,
-      "blake3_hex": "7695b9474590c549b3888c10c9f0d52b1181bb63a7637e4a87cee58e72d515b8",
-      "ed25519_signature": "9f3c5e45bd7c7b02fbd4e8f0a68008b1840ccba764732699bff69efdedb0e87cef1be5f27814b586db5d28e67c436d8a253c9126b08f875aefebda1913988102",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "blake3_hex": "84a36d07c87d94e7b955479ed93f5aaba37077e7c8025c127782ba3d67c2372e",
+      "ed25519_signature": "88227ac3c8e8798aa34557444fbfa1d0ecd46f17589a547f006444f14b160476371011f45c09e90ae494fd0399bcddbd23dddebe0e5c4043f5587cdaa9dab808",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "universal-coding-basis"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/universal-coding-basis.json",
       "page_url": "/sourcesheets/universal-coding-basis/",
       "braille_url": "/transcripts/universal-coding-basis/"
@@ -127,9 +157,19 @@
       "variants_count": 7,
       "voiced_15s_langs": 1,
       "voiced_90s_langs": 1,
-      "blake3_hex": "21f442c1ab06ba60b135598e34e09e6f3117221e83c3ebbdbab5ed5e5ebcbb3b",
-      "ed25519_signature": "db4ce9610c1ecbb425c2abf3727786a88f5b5ebb712d187de292cc6dbdbcea46be4e43ccc6e860e6da7a06fd1cf3db9cd7ba7a113994ba6b7858573dd1761a0a",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "blake3_hex": "a17723b2f6992c32cd2205a6a0ffbacae25da258bdc26b4bf018035f70b10f4e",
+      "ed25519_signature": "eb37583cb94ed86eeafd94db156053c5f2446b2158fec366424478143c69fe866442d8e5bfe6dfc7fcefdfaa6fd895e3921af3739557595a988de34bd8024b0e",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "ideal-language-derivation"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/ideal-language-derivation.json",
       "page_url": "/sourcesheets/ideal-language-derivation/",
       "braille_url": "/transcripts/ideal-language-derivation/"
@@ -148,9 +188,19 @@
       "variants_count": 7,
       "voiced_15s_langs": 1,
       "voiced_90s_langs": 1,
-      "blake3_hex": "dc4db82d1e06de7bb80643b3400dab3f9f5eb9c314b6d1e080220903b3371a67",
-      "ed25519_signature": "3fab0c85dac14f6390eb6a5754ee3e03ea2eccd3d37ba3b05a41b3f68b2fa5fea30ef8d9f35220c4ede8daab83790b943b0105fadf8d9ba663145f3dc90fad0b",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "blake3_hex": "fd5d2581035e1d9630b21b8c9a7bdca722f59db93103b73e1fc6f2da8c4f060c",
+      "ed25519_signature": "3f51df48125c07beb7905a91ffed97260502b2478a4439671399ce709070f293f879020c8629db0877332260043aca156eb429b15346d4ae1bacc5e7ed6ad701",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "residual-fabric-utilization"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/residual-fabric-utilization.json",
       "page_url": "/sourcesheets/residual-fabric-utilization/",
       "braille_url": "/transcripts/residual-fabric-utilization/"
@@ -169,9 +219,19 @@
       "variants_count": 7,
       "voiced_15s_langs": 1,
       "voiced_90s_langs": 1,
-      "blake3_hex": "35fd806da2d7a6eac0f52250fd1626babc99a54c124f08d49cdd53a4587bf447",
-      "ed25519_signature": "862dfe54a5012f5859641db2bcbc832310c39086cbbf9fca6d75c8e4db1d982e073efa076ad2abf57f311b4ec9bc26cf317aff8b1b913608cf7a48e2092b2501",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "blake3_hex": "1a0ea4f1f4f6f5a7c99e5bbdcd4b05ba261ea6ed880290369b15cd98bb8a0686",
+      "ed25519_signature": "f44537b1581362880ae8b4325e1c2a8e465a205394b8d70c202175d70ac9e7703e11079e749a0aefe05474d9785060167df9a44ebc8970f92aab7644936af605",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "liquid-silicon"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/liquid-silicon.json",
       "page_url": "/sourcesheets/liquid-silicon/",
       "braille_url": "/transcripts/liquid-silicon/"
@@ -190,9 +250,19 @@
       "variants_count": 7,
       "voiced_15s_langs": 1,
       "voiced_90s_langs": 1,
-      "blake3_hex": "09821d569f3cf5d121999d262a1c420f29d3f017b2f7ff4f95f1a04dd6a094d8",
-      "ed25519_signature": "b785905db054b8210282f3a7aa1bcd4fbf3bedbc65c77089d69dc337a5e7f4c347ff06d85f2f0f7205a9a1fe01f61e977cdbbffc39bdbbc43993ee9b7664bc0b",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "blake3_hex": "3fb34a1281e38f3acaed4b0a04a1b891c41cb797c1fb73fbebfdb340f8c410e6",
+      "ed25519_signature": "02d571292bfc56a863f3420c9122a34db6e09ded4776df4f2f8a12eeb7215dc7b5f3478258f6bf2e563fc0a8afa78964efe2ca6a8e83c8cf4ee4d28c91f59702",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "post-posix-single-level-store"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/post-posix-single-level-store.json",
       "page_url": "/sourcesheets/post-posix-single-level-store/",
       "braille_url": "/transcripts/post-posix-single-level-store/"
@@ -211,9 +281,19 @@
       "variants_count": 7,
       "voiced_15s_langs": 1,
       "voiced_90s_langs": 1,
-      "blake3_hex": "5524e9d0e39d3a98086c34ad3ddd2c82755050e63f6ff827b9d254dfb976f16b",
-      "ed25519_signature": "b12ccfa9d686f81a7beb8814a15a76af8116a222c83048d169f3d7ceb8833c888aa005b7f670de2251653a1e8d6ab01a137af6d99a2d69c64fc24805a733140a",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "blake3_hex": "652bee35dd6035cfb913cf4751079b0afc2ea815bda796e458ffd27539841095",
+      "ed25519_signature": "37cdc70fe646f7d787a9e87b127593ed48a5e4773d0d2a65a8b552aaa3a34e0c35caa54cf076b9387e9951fa2d18e851bb8878c1d7d41c9cbdf890963061020e",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "numeric-regime-reconciliation"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/numeric-regime-reconciliation.json",
       "page_url": "/sourcesheets/numeric-regime-reconciliation/",
       "braille_url": "/transcripts/numeric-regime-reconciliation/"
@@ -232,9 +312,19 @@
       "variants_count": 7,
       "voiced_15s_langs": 1,
       "voiced_90s_langs": 1,
-      "blake3_hex": "79bb769eb8fa024de5b32c255ad9003f15f552acc7b346f9c0b1e923b0e98a83",
-      "ed25519_signature": "d97ec7f3259b5c5d8f4b2380862113cac20c74b23b5b32c9d3f163508e0340bfdeb6a29239a95ad69416f8e72a4cfa8047bf57d2caab4e0c8610dc9c14dfe00e",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "blake3_hex": "2b7531072f7e244f610a9e4800f67b7dabf9a128b3a5af48c4d02fd5865a86ca",
+      "ed25519_signature": "7693973bc6e5eda0cbc0b0e5fa3d551f62d91beaa2956890b755a53aebd764f316f1616fff57dae8ebb38dd34fd767a38eff54234c7e8a0cd6ba9ff759bf3201",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "sel4-heterogeneous-hil-consensus"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/sel4-heterogeneous-hil-consensus.json",
       "page_url": "/sourcesheets/sel4-heterogeneous-hil-consensus/",
       "braille_url": "/transcripts/sel4-heterogeneous-hil-consensus/"
@@ -253,9 +343,19 @@
       "variants_count": 7,
       "voiced_15s_langs": 1,
       "voiced_90s_langs": 1,
-      "blake3_hex": "6f68300111702183a6690ee412248f3a8fd1b6b965852c1cc0778682999bc16b",
-      "ed25519_signature": "c4d2e370e325e373b1b2a181b9bee43d4db60c9d8d4e876ab3dba5a5044019c51f05128b8a2fa97967528d441016bac2120b33ed329fa6d1fd2f7bb14328c707",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "blake3_hex": "b3757f60ccac361857c13463d7abd6f49828403ba6e995aeb301a5f28d897ad1",
+      "ed25519_signature": "52780613357f0cc787a150ef57478c54637cfb5f4bac3c4c5b21e11af53ba5904c025431a8d467612dc2ccc71076498fc4992614721ebfc365a6e0038ff4e407",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "isa-agnostic-computing"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/isa-agnostic-computing.json",
       "page_url": "/sourcesheets/isa-agnostic-computing/",
       "braille_url": "/transcripts/isa-agnostic-computing/"
@@ -274,9 +374,19 @@
       "variants_count": 7,
       "voiced_15s_langs": 1,
       "voiced_90s_langs": 1,
-      "blake3_hex": "dd21f2a9684304dbcdc9ca299adf6b173789af45d867b035083205336d6d8436",
-      "ed25519_signature": "145bbe236577331422668d68bb6a77d1d654d5571f3a641e1a7c80977c01f4aaa379aa3cb78f9ad52a9955de3781148ca5f0b2b0247cda33ea61f0993b174907",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "blake3_hex": "98728f135c64da9a2bffe0a122697765a2e9ce499a65be974e7b12dcc8d599a3",
+      "ed25519_signature": "33729d42428b33ebbf8bd5af7a49e64bd884c4eb40cb705174aa9899fe15e7faf1ba94463ea532d609ff224962604cb2bae6ad99ef4c2f7f386957cdad4fd105",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "rust-to-lean-six-kernel-extraction"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/rust-to-lean-six-kernel-extraction.json",
       "page_url": "/sourcesheets/rust-to-lean-six-kernel-extraction/",
       "braille_url": "/transcripts/rust-to-lean-six-kernel-extraction/"
@@ -295,9 +405,19 @@
       "variants_count": 7,
       "voiced_15s_langs": 1,
       "voiced_90s_langs": 1,
-      "blake3_hex": "3e4c633105b7317965f8d7758702632d1c67f35a49e4a7605ee364950ec9e374",
-      "ed25519_signature": "369c2e268eb140f18f61b42ed769bedaec63930f463a7c04fc7cbf34c32f2678e62816e5aa229e4de69918b24ea2adbefa946cde0459cc98070926abe0a01706",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "blake3_hex": "558456720fe58b8258ec7acae4bcf9403abc73654782e8dc620ad0c95c74e774",
+      "ed25519_signature": "a7f45c7418b5a8ddb6f6e799fc5bdb32add6e7e97f3679abe96f9f2bc024de1811f129cbaaefc341ebe15212a13ec50f6444452f196bc0184c5a86bda494d00f",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "software-automation-pipelines"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/software-automation-pipelines.json",
       "page_url": "/sourcesheets/software-automation-pipelines/",
       "braille_url": "/transcripts/software-automation-pipelines/"
@@ -316,9 +436,19 @@
       "variants_count": 7,
       "voiced_15s_langs": 1,
       "voiced_90s_langs": 1,
-      "blake3_hex": "87c58a91b6dfb3c41d7e75fd2aa952791ef3ef363aa5b7d6cca314d940a9fcf0",
-      "ed25519_signature": "5f2a11bf91a32dc56ea5527d1471f8e951ea52c55f5b8e09de702cdf8130d520e391d27705d80fb284e3fc8060d3a82cd2b34b348874e197fb14379782f31204",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "blake3_hex": "b56ace25d7582291a2e7d5ec4ee7e5dd9ed280179d0dd57a72ab100e210bdc44",
+      "ed25519_signature": "b89626d5d05f6518cddf6ccdb6c9d8da1795b1e6a1653df831169a64e4f905b04c8c4fbb5a12da32382cf0afd6e9d7bfc4a948a9b80bc8b6484fae51e6c70000",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "rce-form-jepa"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/rce-form-jepa.json",
       "page_url": "/sourcesheets/rce-form-jepa/",
       "braille_url": "/transcripts/rce-form-jepa/"
@@ -337,9 +467,19 @@
       "variants_count": 7,
       "voiced_15s_langs": 1,
       "voiced_90s_langs": 1,
-      "blake3_hex": "2d8bdf45f9c06a87f046d8608f14f20fd583dcecfc35e1e5e7b0c45f0cc693b7",
-      "ed25519_signature": "700491b1ed956be4d1f4bb61915da1df26dc913ecc807def0f19ca4a18b47cc3b08c92eeb68d8d7dee12f1ab48aa137558d7267c1f5d804688a0c214f4983d04",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "blake3_hex": "fe502a3721cb391fa6a7c4224da25b8e9b3ff29fc185ff64e96d6ef8f249dfbc",
+      "ed25519_signature": "f3e7c423ba3e9229a9c8f854c8a9f534a9b40e789841df57a7b1947ec778d5969c03f592c71da17b7b97ce039e11814bb1256d6c7e466da31b54f10fea1b7706",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "standards-spec-barrier"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/standards-spec-barrier.json",
       "page_url": "/sourcesheets/standards-spec-barrier/",
       "braille_url": "/transcripts/standards-spec-barrier/"
@@ -358,9 +498,19 @@
       "variants_count": 56,
       "voiced_15s_langs": 28,
       "voiced_90s_langs": 1,
-      "blake3_hex": "3eb65e170428a1de85c87009050ba2d0d53eb2b1e1f73ccc4dee34f29c8c13dc",
-      "ed25519_signature": "9e1986e717bb536d455941bcc810cd131ec8032e22cde7ff416d77580b7a35b64a401109f8f51618d4d93716713522a93a98787e8bd7331b07f4ade30c26b50b",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "blake3_hex": "ea7c3b75e6ee4c8d1d81a25094decabcf8630f940874630ec88503716f704836",
+      "ed25519_signature": "780d0bd2dd0cb21dd39f8ca2e5ce7c9ed7fb25ea9f994fd76b03b0ccddfa4139e8faed32eef33cab737c8e6159ca13945d49ec11d2f9a59a169c391fce8f240a",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "agency"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/agency.json",
       "page_url": "/sourcesheets/agency/",
       "braille_url": "/transcripts/agency/"
@@ -379,9 +529,19 @@
       "variants_count": 56,
       "voiced_15s_langs": 29,
       "voiced_90s_langs": 1,
-      "blake3_hex": "5832f8155a2eda09644173fb8766f34feffc6b1d90005ef0e903b815d7d01c93",
-      "ed25519_signature": "83b854226629a103c26b715238be30ad475290bf79f5e801a7d912bd4ee6eb8973745619c5d1f59b905e9675b52296f3c61fcea6bbf2a5a536f0fae873607b00",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "blake3_hex": "0c641dd35483654c6b68a1fd03b54698158cd85496922ac3645b928764515c96",
+      "ed25519_signature": "edef91bd8f7db263c4f2dee504dd91b8b8149a70a4e60317f94d52cca2e1a18ac68226586955c7b32e0ad6b84c5fb0d7546586bc556f871688ebbf45378b0009",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "gates"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/gates.json",
       "page_url": "/sourcesheets/gates/",
       "braille_url": "/transcripts/gates/"
@@ -399,10 +559,20 @@
       "claims_count": 5,
       "variants_count": 105,
       "voiced_15s_langs": 29,
-      "voiced_90s_langs": 29,
-      "blake3_hex": "1020a0f88006b1f38b668f769aaa578e938962fcd774312091dbb383e753b392",
-      "ed25519_signature": "e760ad4af5d60f549dc8cebb1719fc4040955f7d378344d623f3c0637c197e68ec7ab62339868ebefd0889724f5a73e725393e4daa7bf6a3fc988fb4a234490e",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "voiced_90s_langs": 26,
+      "blake3_hex": "ae2e69a3f480218be32cf8d9b9edfa4c6d7773fe521bdcac6eb05a138f23037e",
+      "ed25519_signature": "f26355b86044f2049ab5e215be30af07802cdf5719e9e4aee5e44c477ee62eaf1abb3a5adc9c795d6d5cfdb0c9cb1723684d3a91432723decae82cf554f0630d",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "deterministic-null"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/deterministic-null.json",
       "page_url": "/sourcesheets/deterministic-null/",
       "braille_url": "/transcripts/deterministic-null/"
@@ -421,9 +591,19 @@
       "variants_count": 56,
       "voiced_15s_langs": 28,
       "voiced_90s_langs": 1,
-      "blake3_hex": "5bd960b021548146aa062eee0f4be27e39ceece8a5941871c7c37a2df64d9246",
-      "ed25519_signature": "ecfc68fff6000e98089e10fa260438beff2c4ae9af14b3145344aed1354f52b2118ca2cfc9c0d572bc522508237ffb59787cf5ba46a6c568732b34233c9bcc04",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "blake3_hex": "b106be884e3b1f3e986eeb12490a592e58d845aec7acb4cca690de2a5c4ca60c",
+      "ed25519_signature": "65f7dccda86018205863829362e1dac4ab8a50ae70116ec54682e21c482fdb5e8582787df9236933f0e3759a776c3f11b47c4cf9890cf97e93fe7aa3c0ff1d04",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "satb-harness"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/satb-harness.json",
       "page_url": "/sourcesheets/satb-harness/",
       "braille_url": "/transcripts/satb-harness/"
@@ -442,9 +622,19 @@
       "variants_count": 56,
       "voiced_15s_langs": 29,
       "voiced_90s_langs": 1,
-      "blake3_hex": "aace42934d57cb75f5e5de6029e34ce4d76367fd9f609982e177cd59ee4e0503",
-      "ed25519_signature": "f7ef8730918fd3a6bc612a996dcbb9764fdfa33b5fcdd661418bd6dcbb4a0a882fa7dd132082c74712c457e5daa2ced30c50e75eb0aab65d77ad87389b676d0d",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "blake3_hex": "0649717cbfa95c13b730c90f15b156a4ecc365123f209d1e57ff528ce25f42e6",
+      "ed25519_signature": "a38820bf6d1b7fd581cbd47f544a6b0dc3dc7c51d02e47394ce6ba44104daa33cf46d774bd6d814c6b145e49f0d581413a6bb8ffb88d1d9e127124d2e9b7a60e",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "time-as-an-index"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/time-as-an-index.json",
       "page_url": "/sourcesheets/time-as-an-index/",
       "braille_url": "/transcripts/time-as-an-index/"
@@ -463,9 +653,19 @@
       "variants_count": 56,
       "voiced_15s_langs": 28,
       "voiced_90s_langs": 1,
-      "blake3_hex": "31edf5de8483aec96ed983b503611eb614cc0debd2bdaf1d2abce441fd2904f6",
-      "ed25519_signature": "d5f40a22dcb2c57543c44d5cc796e7eabc853fd27e250ad5555c9e7f618f4a0fcfccc455c8bcd8714cad7ec428595b2200a3249ae8ef0e9c6844208b4fa20304",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "blake3_hex": "7bf069f03a96e7bc455f1390fe58b9f3996b367fa43ba678883d8b98f7bede5b",
+      "ed25519_signature": "acb3c8f6da7e919fc046a23bda19f6f2b9cfb99484edbb95de33c075fdab9513e41683d899d098d4f3dab1aeb83262b5f4c0359409af3a70866d951def714a06",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "communication-avalanche"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/communication-avalanche.json",
       "page_url": "/sourcesheets/communication-avalanche/",
       "braille_url": "/transcripts/communication-avalanche/"
@@ -484,9 +684,19 @@
       "variants_count": 56,
       "voiced_15s_langs": 29,
       "voiced_90s_langs": 1,
-      "blake3_hex": "bfda59ea04833ad435211cc0ba11797ed7a868e836901844cf64491cc7c463b4",
-      "ed25519_signature": "2726c237bfb6af8dcd5c6e3c2830137bac2c3630a81e13ea069be1e31b525f8d0e97449ef645d68edb4542bd385fb5768f6c7e9fd40a3d3b143eada8939efb00",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "blake3_hex": "b817afe67adfe6260ba8ce9e5b565116834a3f896633cb37d245ad402f648259",
+      "ed25519_signature": "ca796003e249693fadf8c0b53b18bf318d0da43b376e9dd0a5b9fa3c31a7ffb76de2172a67bac5daaf68b42e8aad4b9178254d7e42ab1c9934b3aab7faff5408",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "lut-adapt"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/lut-adapt.json",
       "page_url": "/sourcesheets/lut-adapt/",
       "braille_url": "/transcripts/lut-adapt/"
@@ -505,9 +715,19 @@
       "variants_count": 56,
       "voiced_15s_langs": 29,
       "voiced_90s_langs": 1,
-      "blake3_hex": "c93050dca30f1cb619512ee01a99d7d5aa42e11edb9dc60cf2a1fa79aec559c3",
-      "ed25519_signature": "4ebcaccae6cf3c3020233850279e2cb52e038d395ae46a20b21abbf512922cf57b515dc2310b5fa39aff32a5525c3366a264b82fa45002944b5cc4ab9f4d790f",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "blake3_hex": "84602af677ae79c189d62ad7ffdd93dd01609356874996d88d652f6f61ce8564",
+      "ed25519_signature": "1c0b9e25bef16a6df373053728e238b036dc1ea202dc910178a9821ef8c438a011d69af02afdf933695ca342236bef4b05c740bbd07dd0477ab0b314848c430f",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "satiation"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/satiation.json",
       "page_url": "/sourcesheets/satiation/",
       "braille_url": "/transcripts/satiation/"
@@ -526,9 +746,19 @@
       "variants_count": 56,
       "voiced_15s_langs": 28,
       "voiced_90s_langs": 1,
-      "blake3_hex": "27d50e545f58b2e003c84ada4aa124b8480511ea2601e8738288ac1578e39a5b",
-      "ed25519_signature": "71ab2695aab8afde6509b8e21834bac917ce4ead51477a5c0c69cbe00935a2bbf282f12ea2fc54bc7c00fcec38acbadec873bb4b7394c1b82871f10049414e0c",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "blake3_hex": "b776a29d7a98fed6f6a4f0160dd8f78b577f8aa2234156584b015c4c60c2aaf9",
+      "ed25519_signature": "cdedf5dc1646a6ce5cddaaab955eac19d2cc2d0be942281809465296758c758b48e89d66f0010c210691874bacd771abc5aa5ef6015b9e7072d3c9a91eaa390c",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "rce"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/rce.json",
       "page_url": "/sourcesheets/rce/",
       "braille_url": "/transcripts/rce/"
@@ -547,9 +777,19 @@
       "variants_count": 56,
       "voiced_15s_langs": 29,
       "voiced_90s_langs": 1,
-      "blake3_hex": "bc94263a27d60d083820d2def8b12c08994984769b97bff2d3a5de21201a65db",
-      "ed25519_signature": "f2bcbecb32fc07d4c8d45963bcd04db35eea7eaba9d08308b7dede5acf7fcaef58e066f633bc7804a9361dd5eff9c99986006c8cd51de3f0581a404e2eca7505",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "blake3_hex": "55767dc513a35cbee5bde5d2f904d268966f5a4ba733db732e11ec95436aa5ba",
+      "ed25519_signature": "a9950673b24d19b434b619df733831e5d790eb2f795c8558be08a150f0dc9aa70d31ec80290d52074ea6993fdc93c2dacb568ebb6e285434ccac2ba197954108",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "rce-jepa"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/rce-jepa.json",
       "page_url": "/sourcesheets/rce-jepa/",
       "braille_url": "/transcripts/rce-jepa/"
@@ -567,10 +807,20 @@
       "claims_count": 4,
       "variants_count": 105,
       "voiced_15s_langs": 27,
-      "voiced_90s_langs": 29,
-      "blake3_hex": "37a06c15fcffb9890a52cc726345277b6ccfab857781243cb31c97557ba7081c",
-      "ed25519_signature": "98faefde6b6345791974dd54c9c2ed29a4384b822dba8f4b2ff00ada6a5d2851d237f06167a1ca29cdf47490bde7f00883d5fc1fe96debd71dbea0c92bade806",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "voiced_90s_langs": 26,
+      "blake3_hex": "3a17e0bad36857cd0677a30b83c8c45ce8e4369ca392d66ee6d51712b99bdd6d",
+      "ed25519_signature": "b9a14dab06ba04f799adfa12404d8aabed3b5795697b27fe1face2ebf0f70b767fbc0bf31910b96416a82b936c99464f1b9ac785f99ec57ce7613a52dc33ac07",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "rce-compile"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/rce-compile.json",
       "page_url": "/sourcesheets/rce-compile/",
       "braille_url": "/transcripts/rce-compile/"
@@ -589,9 +839,19 @@
       "variants_count": 56,
       "voiced_15s_langs": 26,
       "voiced_90s_langs": 1,
-      "blake3_hex": "db04e2faa1937234c355afa0dcd49be5ed9f02463fba7aa4a812ac3155522c5a",
-      "ed25519_signature": "078cdbaaacc26942be0534375c2f525111e024d42a376f053ccbc8939f98111d9f69680134da9203ef3f45d3e6468fc13836578e2f08992fecbf74433033e70c",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "blake3_hex": "8d1b605df28e7d1da252ede4ae27998b5be123bd21401785e02839a19c3b0060",
+      "ed25519_signature": "b6bfdb04efc461ff30cf860387a23818a9964a540ac8b0cf66a642380d6cc4fb09e454ce40bc939dfa0ce9ee9bb9ae68f75f53c32584928ff6019604bcf84a09",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "rce-vc"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/rce-vc.json",
       "page_url": "/sourcesheets/rce-vc/",
       "braille_url": "/transcripts/rce-vc/"
@@ -610,9 +870,19 @@
       "variants_count": 56,
       "voiced_15s_langs": 28,
       "voiced_90s_langs": 1,
-      "blake3_hex": "6b6663b47e7044e4c05b5f57ff8574205a60330832d35119ed7c294bebbf31b9",
-      "ed25519_signature": "dedaa49cc90069b7e7d94c5f22ec47987af9cd57d019748c788db45231d16fa1b74a9f10ca069d86ef7d65eaccf6a97685981850d65c26aceebca1a2b49cb007",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "blake3_hex": "2fb0f848d3a83f38229f475ad4add44f21e2043753381f2d02a6c6b69ebd6de2",
+      "ed25519_signature": "97908af906c8c6777bb9c606b6007e9430ed5aaa88effdd3aec3cee37c2421d9d873255e59d6750d043db1aa4087327240afa99411fd8713abe39c890e79a307",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "game-engines"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/game-engines.json",
       "page_url": "/sourcesheets/game-engines/",
       "braille_url": "/transcripts/game-engines/"
@@ -631,9 +901,19 @@
       "variants_count": 56,
       "voiced_15s_langs": 29,
       "voiced_90s_langs": 1,
-      "blake3_hex": "341db3ee35334cd99db6e66dd72e13eb6339666c35dd241a6115645c8da0d85c",
-      "ed25519_signature": "773b3171eb8153f928b12c19ee1dc814285d9da000932ddfba4adc4b8542f27896e691415939c0f646d68e22d7e3f635c6eb8d82be15f28804f9e1ef8ab49807",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "blake3_hex": "f3b98a98451e96c07002ed3dda2b27d02a224c1cf5782a16950230ad8f3c8008",
+      "ed25519_signature": "51914e2013c483e4b75fcb3263324b59f4bbf23fd8ff1c0bc15519e4d7a5d60e56788268dc8736a85575d3431184840ced45d161c14f6424bcc30ed774526f03",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "three-body"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/three-body.json",
       "page_url": "/sourcesheets/three-body/",
       "braille_url": "/transcripts/three-body/"
@@ -651,10 +931,20 @@
       "claims_count": 4,
       "variants_count": 105,
       "voiced_15s_langs": 28,
-      "voiced_90s_langs": 29,
-      "blake3_hex": "7e1fc181a29cbea232aa2d061349e65ea250323329b41eb0b86b109f7b599c8c",
-      "ed25519_signature": "bfef57b2449400bf12d5733da46aef73bc027992e737b352b84323a73d50a51612ecd364c18d4e4857da6b849d019954471ffa8c93329aad154e02b10132aa01",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "voiced_90s_langs": 26,
+      "blake3_hex": "a7393b122bcaac2798f4c54d42e23e19e73fee1a152c58ec8ee3dee4e536c8cc",
+      "ed25519_signature": "c3c4d2405b1eaea74f287fbd3baca4f455998d26350a75b27f63e47ae62f4e00c13252e867de74db9742613fbab4a722bfa361d3d622ebfb0a0c9ca9d7146200",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "ai-reads-human"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/ai-reads-human.json",
       "page_url": "/sourcesheets/ai-reads-human/",
       "braille_url": "/transcripts/ai-reads-human/"
@@ -673,9 +963,19 @@
       "variants_count": 56,
       "voiced_15s_langs": 28,
       "voiced_90s_langs": 1,
-      "blake3_hex": "6c06c2f169fe3807da78ee3d649a71c5096011226c2096341d099ddf891c1222",
-      "ed25519_signature": "9afd8ce392eafde4991f57b13ae7d700c0ed8c875b1804dc81c1a08704f20e11fedcf2cddaf622ec112f7983ded8329daeefea5732fda844e003153fa6ae6206",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "blake3_hex": "2c4eca9f90fff63590d71ff99eca7c544207b6d8233496d69f7a6756c99f41bb",
+      "ed25519_signature": "45eadd245b7cddff2c9901e2ecb3479c3a5b0d76c07a613a2b809e52719829f2b47cef896d1fb3c531397ca41124141f610e77a14e38eb91dbbb78849ff6f203",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "spellcheck"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/spellcheck.json",
       "page_url": "/sourcesheets/spellcheck/",
       "braille_url": "/transcripts/spellcheck/"
@@ -694,9 +994,19 @@
       "variants_count": 56,
       "voiced_15s_langs": 29,
       "voiced_90s_langs": 1,
-      "blake3_hex": "beb5ced76c674ff03f8554008bbf3f2c41be8e4e5859a5a7070cb0b6ac6def81",
-      "ed25519_signature": "447839312be77f789ecf67c817987bda63c5651dcc052e0eaed65b4ddaf5b3040fccbb02c6ba1cfcead1c720866476f2042de0275a7fcf115b1ba5a76d67890d",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "blake3_hex": "638bd3b230a1e539e8367a49cf4c154d19c511b875f57baaa0044f078f30499d",
+      "ed25519_signature": "fc525d6dc2926d1fae380d0f90acc6b8173d6ca478b61ec0eef9284506246b37a8dbab494b8847933f8f9599ea0e4c6d3aedf6aa6bdedacc74a3b6ef9cb1b409",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "ai-coding-market"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/ai-coding-market.json",
       "page_url": "/sourcesheets/ai-coding-market/",
       "braille_url": "/transcripts/ai-coding-market/"
@@ -715,9 +1025,19 @@
       "variants_count": 56,
       "voiced_15s_langs": 29,
       "voiced_90s_langs": 1,
-      "blake3_hex": "f95ecc1046381c0121d4b35d88225c25967be0340347d36fcb3aa775cf133407",
-      "ed25519_signature": "fcda93b4b1cb2a2c6fd81620fd9185720da5a560c107f4d1fa08a72dc1c6302c4a6c15a4ab3e25867958ebdefa677781ce7dd87a8501818dae09feb2c803a706",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "blake3_hex": "e8499e5f02aede396a55e2642acea03ae6b2046a8a7983e3fc0e410c5b26052b",
+      "ed25519_signature": "7175c4e65864a2a97c41f5944e07407fb12f1d53f67d0fb942ebd8bc5e53051f30f6111372a040b25618ba1bf28e16f41dac6ba9d13ffab3837a7e1e2ac63b07",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "interface-economics"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/interface-economics.json",
       "page_url": "/sourcesheets/interface-economics/",
       "braille_url": "/transcripts/interface-economics/"
@@ -736,9 +1056,19 @@
       "variants_count": 56,
       "voiced_15s_langs": 29,
       "voiced_90s_langs": 1,
-      "blake3_hex": "d50ef9ed122945cebd0d63aa4eb8cdc8eaa93552a59e1a6abe43498aff5bf92e",
-      "ed25519_signature": "bf68778ebad7e23e21e76146e8e2315a2cdda731e7345f33b2eb53fa964c9e9be8ac6c7efbaf73702ea068a76d94008b6a5876302388f98a86b54de2403db209",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "blake3_hex": "195d40fe07953d9a6b09d2b7ee7dd4896ab85954b2e2431988f701ef5da56853",
+      "ed25519_signature": "e0d9486b9ebedd37c43a2f3e103be0b985c3c312726196832edfcded29dfbe6952b4eacfbf0ada03aa96bbb755cf6a191fb1cb149dc02fc65b00d5156094fa02",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "mei"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/mei.json",
       "page_url": "/sourcesheets/mei/",
       "braille_url": "/transcripts/mei/"
@@ -757,9 +1087,19 @@
       "variants_count": 56,
       "voiced_15s_langs": 29,
       "voiced_90s_langs": 1,
-      "blake3_hex": "e1f40ff6dcc6c53f5a98397c0a5b2cb93764d043955db133bed98b7f062b388b",
-      "ed25519_signature": "9be09ef8609a38ab3eb25d6ce59993bc12a422f961d5058fb3f2fd760342c8b0dc245dd8349b5e404066c37c06599af1eec097153756a27caa121ce6141b0e07",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "blake3_hex": "ed1cfcf0ddad9ea4ab790d7b2ec1840c01b308f44f40b9e0fde4a2c46617317d",
+      "ed25519_signature": "8288a0e97eb3a5d1881c7ddcd2a44edb6073369a13801dab8554772928a57477795ce8a5b58eafde4f7e61925195f503b8d1ee662a51a3560324c5fed7024502",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "jouleos"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/jouleos.json",
       "page_url": "/sourcesheets/jouleos/",
       "braille_url": "/transcripts/jouleos/"
@@ -778,9 +1118,19 @@
       "variants_count": 56,
       "voiced_15s_langs": 28,
       "voiced_90s_langs": 1,
-      "blake3_hex": "2fcc4d068b4d94cd154f3c8684767534249503ce859e21802cb53609d9e6ef5e",
-      "ed25519_signature": "090217beb65030fabd07c5292032beca4e87c56db46482467659298dcfee1c1722a2bbb8008330093a1d00ccdf0a783142f30fa8009bf10d95f4bac2a514d501",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "blake3_hex": "906934a92cd85be80589e47e4fcbe103a00b3101b4b39962eb81e01ab327ea6c",
+      "ed25519_signature": "9ac93a28ff57fbd475ad80c4f40166894c3ae35e0ad09f9a59d32cb08872c22986edd1f4098a48ee5cc41a6c1447afd99164e5505861377195a07bcb1e45da05",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "latency"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/latency.json",
       "page_url": "/sourcesheets/latency/",
       "braille_url": "/transcripts/latency/"
@@ -799,9 +1149,19 @@
       "variants_count": 56,
       "voiced_15s_langs": 26,
       "voiced_90s_langs": 1,
-      "blake3_hex": "c1a2a786a6fa0e9d52b70e8d0f2426534c9c53c212a2fca588fcfc5d2f580958",
-      "ed25519_signature": "11d81b4c10a17cc55b8545f40f8230a1f8c9fb12e051973b3bc97b71a58fab2d78d9e5d2b8fd237f0cac0294f4ceb7b2a81e62637e1f0d9d25ab0cfa48995d01",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "blake3_hex": "62e01330165bbe13fed563d2f7e73c67dbc26cf5be1041686fb4a37b71775c1c",
+      "ed25519_signature": "742226dae68630f9e8ce13b326cb9e8ade1087752d026bf027fa76432ae6289ca43963ab113ab145e963b17865c100d1ceed7906206450ffde3f305e8203ef0f",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "eco-avalanche"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/eco-avalanche.json",
       "page_url": "/sourcesheets/eco-avalanche/",
       "braille_url": "/transcripts/eco-avalanche/"
@@ -820,9 +1180,19 @@
       "variants_count": 56,
       "voiced_15s_langs": 29,
       "voiced_90s_langs": 1,
-      "blake3_hex": "59c37964df8e200f50d46b4e87f2dc05e47a86633240fb2fba3c8f53889e5701",
-      "ed25519_signature": "676a641bb3fb903d1bdf10143f14d01e4f42a5ff2641e2d76e0e51a7e26fe05eed21ffd7d808be7da19142d79af824d5746d42dd07ec74cd874c64270f468000",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "blake3_hex": "13bedc4f1735397334cf21e416981b3d3f209ef19b5949cefedb96cdcc390251",
+      "ed25519_signature": "372f2f5cd887ea7c0764c9b51c5e34921e4e077055906bb9aa27768fc74b21f35e1d2f0044d29faeef28ef6332032ebb9c405c6de493e704dd29d8a4a8e7230a",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "eco-stack"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/eco-stack.json",
       "page_url": "/sourcesheets/eco-stack/",
       "braille_url": "/transcripts/eco-stack/"
@@ -841,9 +1211,19 @@
       "variants_count": 56,
       "voiced_15s_langs": 28,
       "voiced_90s_langs": 1,
-      "blake3_hex": "3812dff84e28ab1205cfcea048afa9a122bd51ee27e0bbeb697f40be95e3fc63",
-      "ed25519_signature": "39383e98a90452e48b2e959b22ad04dd94d147770d20a40f1d8ed8597e33909f0e15288932efd774a7fc0feab05779ac6232fb3a658c95dfd3660355fba13806",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "blake3_hex": "14e693d8d989f32811d0e3ea98b739bdfa7f9fb40f535a25fd065e5517707d36",
+      "ed25519_signature": "41660f626b8d76c29e3b6eaf3edfc63276619b2e13ecd07bdb98624e75f9003c6c5897bc575d121b3b51920b551f10b5c15cec640e73bdf661cb0e4898f9a90c",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "eco-compute"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/eco-compute.json",
       "page_url": "/sourcesheets/eco-compute/",
       "braille_url": "/transcripts/eco-compute/"
@@ -862,9 +1242,19 @@
       "variants_count": 56,
       "voiced_15s_langs": 28,
       "voiced_90s_langs": 1,
-      "blake3_hex": "5bd49a007fbcb0fe19a79e5c41dc8920da8bcf3afb0c8de99afcd48357e11122",
-      "ed25519_signature": "31275c9cd24fbc0185f8839028c367c6fce376922765ae275cfa791b5f82cbdf5a44fc9f95aa72d5cedde1256867ad8c673ba285f4806a2f2b49e24fd9285000",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "blake3_hex": "a92a1e5ffaef804c85bda72a41d99a63d208b82870bfd01d2d99ca04547b55ae",
+      "ed25519_signature": "c4f823486742f4151daf4164fe4d68af42111ee37c12f2b272690effaaf5b112258f5a06e395d8e17ac65c80a69f57b9734c6f9034269ccfc8ae2c619a04bd09",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "eco-synthesis"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/eco-synthesis.json",
       "page_url": "/sourcesheets/eco-synthesis/",
       "braille_url": "/transcripts/eco-synthesis/"
@@ -883,9 +1273,19 @@
       "variants_count": 56,
       "voiced_15s_langs": 27,
       "voiced_90s_langs": 1,
-      "blake3_hex": "6f7b50f0a67006aecf8f3fb2da7e0240c1e8e26ad61998b86654c6165f2f02e8",
-      "ed25519_signature": "75a984aa336bd4fbce5a03236f51b9d408edc2dfee8b691f2a5ba6926cc783c6b0e6f474f9e3c8a570acc6bd58b1d0195fffd6ad0d35743c24f7f6c6720a4000",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "blake3_hex": "bb35dcdb5a6e827c3094d509270fb0ef27acdac14b335d1afa647274c8eaf9c2",
+      "ed25519_signature": "01b120fb8ddaa47782dc1e75b4087cf73cc9422865d5a4f70ba68cc9a9d26469865a1c96b69751d3e0351ba984da58375e8e8bb93bb84dbab740dd5e8b5b3b04",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "eco-knowledge"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/eco-knowledge.json",
       "page_url": "/sourcesheets/eco-knowledge/",
       "braille_url": "/transcripts/eco-knowledge/"
@@ -904,9 +1304,19 @@
       "variants_count": 56,
       "voiced_15s_langs": 28,
       "voiced_90s_langs": 1,
-      "blake3_hex": "f94cb6185e878bbc1ac74fa55b8ed80ecfae3d0a0f08e906ba6f5c8ec75e4366",
-      "ed25519_signature": "23163d8ff4fddc03d1ca6090739420af1647ee1751cb1e226cb0af0f99149ce19b5f17391dfd72b066e25195d3cc57d942b564edd85ba0308abdfa9c86dca807",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "blake3_hex": "3f8e433c474f16dee4c593a55a6b754bacb963b5a53943faf2a30dcb813f051b",
+      "ed25519_signature": "7e570ce086a0894cb46f8c4b8963b3b66be5895fc15cfac9b3cbe99ed58ef4eb450a4fec15d1c87f28012f120034f46ff174cebf945676124d22a505b4031f00",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "eco-database"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/eco-database.json",
       "page_url": "/sourcesheets/eco-database/",
       "braille_url": "/transcripts/eco-database/"
@@ -925,9 +1335,19 @@
       "variants_count": 56,
       "voiced_15s_langs": 26,
       "voiced_90s_langs": 1,
-      "blake3_hex": "8438a29ff0445f5e35a42dcc95cf3dc19e09fd9b02eeea3ac6ba5a795b467245",
-      "ed25519_signature": "925e8054ab60f8d68af6e3a8ae430b2337a3817c6fd9451c9317d3edb2c7e35e367105f7b73cef747db75df26d2521850d2e9967acc6b11d0a4872a73f8b5b05",
-      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "blake3_hex": "93574a202010275f6a4798d028d4319095363f0eeb3510e1729d41dbed1e60c2",
+      "ed25519_signature": "8965f70531c47d4cae0ccee837b2bb7c3396ed3ce76f21fbc9b6c2530170e7275b05362936ae2a83f5940407eb8c3e88ec0017c15a319897f8f6b2258bfba003",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "lut6-codon-nucleus"
+        },
+        "perth_or_wai1_attested": true
+      },
       "json_url": "/sourcesheets/lut6-codon-nucleus.json",
       "page_url": "/sourcesheets/lut6-codon-nucleus/",
       "braille_url": "/transcripts/lut6-codon-nucleus/"

@@ -2944,12 +2944,17 @@ export class OpenIEEcosystemSDK {
     const reduced =
       typeof window !== 'undefined' &&
       window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches;
+    if (reduced) {
+      for (const c of this.orbCanvases) this._drawOrb(c, 0.08);
+      this.orbRaf = null;
+      return;
+    }
     const tick = () => {
       if (!this.orbCanvases.size) {
         this.orbRaf = null;
         return;
       }
-      this.orbPhase += reduced ? 0.005 : 0.032;
+      this.orbPhase += 0.032;
       let amp = 0.08;
       if (this.state === 'speaking' && this.ttsAnalyser && this.ttsFreqBins) {
         this.ttsAnalyser.getByteFrequencyData(this.ttsFreqBins);
@@ -3076,6 +3081,7 @@ const SHADOW_CSS = `
   @keyframes oePing { 75%, 100% { transform: scale(2.1); opacity: 0; } }
   .pill-label { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; font-weight: 600; color: #6EE7B7; }
   .pill-kbd { font-family: ui-monospace, monospace; font-size: 10px; padding: 2px 6px; border-radius: 5px; background: rgba(255,255,255,0.09); color: #94A3B8; }
+  .pill-mobile-ico { display: none; font-size: 15px; line-height: 1; }
 
   .panel {
     width: min(430px, calc(100vw - 24px)); max-height: min(770px, calc(100dvh - 36px));
@@ -3156,9 +3162,19 @@ const SHADOW_CSS = `
   @media (max-width: 1024px), (pointer: coarse) {
     .ask-inp, .sel { font-size: 16px !important; }
   }
-  @media (max-width: 640px) {
-    .pill-kbd { display: none; }
-    .pill-btn { padding: 9px 14px; }
+  @media (max-width: 767px) {
+    :host {
+      right: max(12px, env(safe-area-inset-right, 12px));
+      bottom: max(12px, env(safe-area-inset-bottom, 12px));
+    }
+    .pill-btn {
+      width: 44px; height: 44px; min-height: 44px; padding: 0; gap: 0;
+      justify-content: center; position: relative;
+    }
+    .pill-label, .pill-kbd { display: none; }
+    .pill-mobile-ico { display: inline-block; }
+    .pill-btn .dot-wrap { position: absolute; top: 5px; right: 5px; width: 8px; height: 8px; }
+    .pill-btn .dot-core { width: 8px; height: 8px; }
   }
   @media (max-width: 400px) {
     .selectors { flex-wrap: wrap; }
@@ -3168,6 +3184,10 @@ const SHADOW_CSS = `
   @media (pointer: coarse) {
     .pill-btn { min-height: 44px; }
     .cbtn, .mode-btn, .eng-btn, .close-btn, .ask-btn { min-height: 36px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .dot-ping { animation: none; }
+    .pill-btn { transition: none; }
   }
   @media (prefers-reduced-transparency: reduce) {
     .pill-btn, .panel {
@@ -3264,10 +3284,11 @@ export function mountOpenIEEcosystemDock(options = {}) {
   const wrap = document.createElement('nav');
   wrap.setAttribute('aria-label', `${sdk.surface.name} Studio 24 kHz Voice & Vision Co-Pilot`);
   wrap.innerHTML = `
-    <button id="oe-pill" class="pill-btn" type="button" aria-expanded="false" aria-controls="oe-panel" title="Open Studio 24 kHz Voice & Vision Co-Pilot (Cmd/Ctrl + Shift + V)">
+    <button id="oe-pill" class="pill-btn" type="button" aria-label="Open Live Research Studio" aria-expanded="false" aria-controls="oe-panel" title="Open Studio 24 kHz Voice & Vision Co-Pilot (Cmd/Ctrl + Shift + V)">
+      <span class="pill-mobile-ico" aria-hidden="true">📞</span>
       <span class="dot-wrap"><span class="dot-ping"></span><span class="dot-core"></span></span>
       <span class="pill-label">📞 Live Call · Video</span>
-      <kbd class="pill-kbd">⌘⇧V</kbd>
+      <kbd class="pill-kbd" dir="ltr">⌘⇧V</kbd>
     </button>
     <div id="oe-panel" class="panel hidden" role="dialog" aria-label="${escHtml(sdk.surface.name)} Studio Co-Pilot"></div>
   `;
@@ -3307,11 +3328,11 @@ export function mountOpenIEEcosystemDock(options = {}) {
           <button type="button" class="eng-btn" data-eng="sovereign_gpu" title="Local WebGPU FP32 Kokoro-82M (32 kHz + Perth mark)">🛡️ Sovereign GPU · Kokoro FP32</button>
         </div>
 
-        <div class="modes" role="tablist" aria-label="Interaction mode">
-          <button type="button" class="mode-btn active" data-mode="call">📞 Live Call</button>
-          <button type="button" class="mode-btn" data-mode="vision">📹 Vision</button>
-          <button type="button" class="mode-btn" data-mode="copilot">🧭 Co-Pilot</button>
-          <button type="button" class="mode-btn" data-mode="debate">⚖️ Debate</button>
+        <div class="modes" role="group" aria-label="Interaction mode">
+          <button type="button" class="mode-btn active" data-mode="call" aria-pressed="true">📞 Live Call</button>
+          <button type="button" class="mode-btn" data-mode="vision" aria-pressed="false">📹 Vision</button>
+          <button type="button" class="mode-btn" data-mode="copilot" aria-pressed="false">🧭 Co-Pilot</button>
+          <button type="button" class="mode-btn" data-mode="debate" aria-pressed="false">⚖️ Debate</button>
         </div>
 
         <div class="selectors">
@@ -3461,7 +3482,9 @@ export function mountOpenIEEcosystemDock(options = {}) {
         b.classList.toggle('active', b.getAttribute('data-eng') === snap.engineMode);
       });
       panel.querySelectorAll('[data-mode]').forEach((b) => {
-        b.classList.toggle('active', b.getAttribute('data-mode') === snap.mode);
+        const on = b.getAttribute('data-mode') === snap.mode;
+        b.classList.toggle('active', on);
+        b.setAttribute('aria-pressed', String(on));
       });
     });
 

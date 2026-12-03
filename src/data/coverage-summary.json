@@ -109,15 +109,15 @@
     "voiced_target_languages_count": 31,
     "captioned_15s_languages_count": 50,
     "selector_codes_count": 50,
-    "voiced_90s_languages_count": 29,
+    "voiced_90s_languages_count": 26,
     "voiced_90s_synthesized_languages_count": 31,
-    "voiced_15s_variants_count": 828,
+    "voiced_15s_variants_count": 827,
     "voiced_15s_synthesized_variants_count": 899,
-    "voiced_15s_quarantined_variants_count": 83,
+    "voiced_15s_quarantined_variants_count": 84,
     "captioned_15s_variants_count": 1462,
-    "voiced_90s_variants_count": 152,
+    "voiced_90s_variants_count": 140,
     "voiced_90s_synthesized_variants_count": 124,
-    "voiced_90s_quarantined_variants_count": 9,
+    "voiced_90s_quarantined_variants_count": 21,
     "radio_rss_feeds_on_disk_count": 31,
     "radio_rss_target_feeds_count": 31,
     "radio_opus_24kbps_on_disk_count": 29,
@@ -321,6 +321,126 @@
       }
     ]
   },
+  "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+  "quarantined_audio_variants": [
+    {
+      "study_slug": "from-ephemeral-inference-to-compiled-agency",
+      "length": "15s",
+      "lang": "sw",
+      "audio_url": "/media/tv/planetary-15s/audio/from-ephemeral-inference-to-compiled-agency/sw.m4a",
+      "vtt_url": "/media/tv/planetary-15s/captions/from-ephemeral-inference-to-compiled-agency/sw.vtt",
+      "gate_status": "quarantined_caption_only",
+      "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired"
+    },
+    {
+      "study_slug": "from-ephemeral-inference-to-compiled-agency",
+      "length": "90s",
+      "lang": "sw",
+      "audio_url": "/media/tv/planetary-90s/audio/from-ephemeral-inference-to-compiled-agency/sw.m4a",
+      "vtt_url": "/media/tv/planetary-90s/captions/from-ephemeral-inference-to-compiled-agency/sw.vtt",
+      "gate_status": "quarantined_caption_only",
+      "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired"
+    },
+    {
+      "study_slug": "from-ephemeral-inference-to-compiled-agency",
+      "length": "90s",
+      "lang": "mr",
+      "audio_url": "/media/tv/planetary-90s/audio/from-ephemeral-inference-to-compiled-agency/mr.m4a",
+      "vtt_url": "/media/tv/planetary-90s/captions/from-ephemeral-inference-to-compiled-agency/mr.vtt",
+      "gate_status": "quarantined_caption_only",
+      "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired"
+    },
+    {
+      "study_slug": "from-ephemeral-inference-to-compiled-agency",
+      "length": "90s",
+      "lang": "jv",
+      "audio_url": "/media/tv/planetary-90s/audio/from-ephemeral-inference-to-compiled-agency/jv.m4a",
+      "vtt_url": "/media/tv/planetary-90s/captions/from-ephemeral-inference-to-compiled-agency/jv.vtt",
+      "gate_status": "quarantined_caption_only",
+      "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired"
+    },
+    {
+      "study_slug": "deterministic-null",
+      "length": "90s",
+      "lang": "sw",
+      "audio_url": "/media/tv/planetary-90s/audio/deterministic-null/sw.m4a",
+      "vtt_url": "/media/tv/planetary-90s/captions/deterministic-null/sw.vtt",
+      "gate_status": "quarantined_caption_only",
+      "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired"
+    },
+    {
+      "study_slug": "deterministic-null",
+      "length": "90s",
+      "lang": "mr",
+      "audio_url": "/media/tv/planetary-90s/audio/deterministic-null/mr.m4a",
+      "vtt_url": "/media/tv/planetary-90s/captions/deterministic-null/mr.vtt",
+      "gate_status": "quarantined_caption_only",
+      "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired"
+    },
+    {
+      "study_slug": "deterministic-null",
+      "length": "90s",
+      "lang": "jv",
+      "audio_url": "/media/tv/planetary-90s/audio/deterministic-null/jv.m4a",
+      "vtt_url": "/media/tv/planetary-90s/captions/deterministic-null/jv.vtt",
+      "gate_status": "quarantined_caption_only",
+      "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired"
+    },
+    {
+      "study_slug": "rce-compile",
+      "length": "90s",
+      "lang": "sw",
+      "audio_url": "/media/tv/planetary-90s/audio/rce-compile/sw.m4a",
+      "vtt_url": "/media/tv/planetary-90s/captions/rce-compile/sw.vtt",
+      "gate_status": "quarantined_caption_only",
+      "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired"
+    },
+    {
+      "study_slug": "rce-compile",
+      "length": "90s",
+      "lang": "mr",
+      "audio_url": "/media/tv/planetary-90s/audio/rce-compile/mr.m4a",
+      "vtt_url": "/media/tv/planetary-90s/captions/rce-compile/mr.vtt",
+      "gate_status": "quarantined_caption_only",
+      "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired"
+    },
+    {
+      "study_slug": "rce-compile",
+      "length": "90s",
+      "lang": "jv",
+      "audio_url": "/media/tv/planetary-90s/audio/rce-compile/jv.m4a",
+      "vtt_url": "/media/tv/planetary-90s/captions/rce-compile/jv.vtt",
+      "gate_status": "quarantined_caption_only",
+      "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired"
+    },
+    {
+      "study_slug": "ai-reads-human",
+      "length": "90s",
+      "lang": "sw",
+      "audio_url": "/media/tv/planetary-90s/audio/ai-reads-human/sw.m4a",
+      "vtt_url": "/media/tv/planetary-90s/captions/ai-reads-human/sw.vtt",
+      "gate_status": "quarantined_caption_only",
+      "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired"
+    },
+    {
+      "study_slug": "ai-reads-human",
+      "length": "90s",
+      "lang": "mr",
+      "audio_url": "/media/tv/planetary-90s/audio/ai-reads-human/mr.m4a",
+      "vtt_url": "/media/tv/planetary-90s/captions/ai-reads-human/mr.vtt",
+      "gate_status": "quarantined_caption_only",
+      "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired"
+    },
+    {
+      "study_slug": "ai-reads-human",
+      "length": "90s",
+      "lang": "jv",
+      "audio_url": "/media/tv/planetary-90s/audio/ai-reads-human/jv.m4a",
+      "vtt_url": "/media/tv/planetary-90s/captions/ai-reads-human/jv.vtt",
+      "gate_status": "quarantined_caption_only",
+      "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired"
+    }
+  ],
   "languages": [
     {
       "code": "en",
@@ -898,9 +1018,10 @@
       "mean_lufs": -16.61,
       "mean_labse_cosine": 0.8653,
       "15s": {
-        "voiced_count": 29,
+        "voiced_count": 28,
         "voiced_synthesized_count": 29,
-        "voiced_quarantined_count": 0,
+        "voiced_quarantined_count": 1,
+        "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired",
         "captioned_count": 29,
         "text_count": 29,
         "review_status": "machine",
@@ -914,9 +1035,10 @@
         "reviewer_orcid": null
       },
       "90s": {
-        "voiced_count": 4,
+        "voiced_count": 0,
         "voiced_synthesized_count": 4,
-        "voiced_quarantined_count": 0,
+        "voiced_quarantined_count": 4,
+        "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired",
         "captioned_count": 4,
         "text_count": 4,
         "review_status": "machine",
@@ -1067,9 +1189,10 @@
         "reviewer_orcid": null
       },
       "90s": {
-        "voiced_count": 4,
+        "voiced_count": 0,
         "voiced_synthesized_count": 4,
-        "voiced_quarantined_count": 0,
+        "voiced_quarantined_count": 4,
+        "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired",
         "captioned_count": 4,
         "text_count": 4,
         "review_status": "machine",
@@ -1781,9 +1904,10 @@
         "reviewer_orcid": null
       },
       "90s": {
-        "voiced_count": 4,
+        "voiced_count": 0,
         "voiced_synthesized_count": 4,
-        "voiced_quarantined_count": 0,
+        "voiced_quarantined_count": 4,
+        "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired",
         "captioned_count": 4,
         "text_count": 4,
         "review_status": "machine",
@@ -3162,7 +3286,6 @@
         "ru",
         "ur",
         "id",
-        "sw",
         "de",
         "ja",
         "mr",
@@ -3244,10 +3367,8 @@
         "ru",
         "ur",
         "id",
-        "sw",
         "de",
         "ja",
-        "mr",
         "te",
         "tr",
         "ta",
@@ -3258,7 +3379,6 @@
         "fa",
         "tl",
         "th",
-        "jv",
         "ig",
         "zu"
       ],
@@ -3274,7 +3394,6 @@
         "ru": "/media/tv/planetary-15s/audio/from-ephemeral-inference-to-compiled-agency/ru.m4a",
         "ur": "/media/tv/planetary-15s/audio/from-ephemeral-inference-to-compiled-agency/ur.m4a",
         "id": "/media/tv/planetary-15s/audio/from-ephemeral-inference-to-compiled-agency/id.m4a",
-        "sw": "/media/tv/planetary-15s/audio/from-ephemeral-inference-to-compiled-agency/sw.m4a",
         "de": "/media/tv/planetary-15s/audio/from-ephemeral-inference-to-compiled-agency/de.m4a",
         "ja": "/media/tv/planetary-15s/audio/from-ephemeral-inference-to-compiled-agency/ja.m4a",
         "mr": "/media/tv/planetary-15s/audio/from-ephemeral-inference-to-compiled-agency/mr.m4a",
@@ -3356,10 +3475,8 @@
         "ru": "/media/tv/planetary-90s/audio/from-ephemeral-inference-to-compiled-agency/ru.m4a",
         "ur": "/media/tv/planetary-90s/audio/from-ephemeral-inference-to-compiled-agency/ur.m4a",
         "id": "/media/tv/planetary-90s/audio/from-ephemeral-inference-to-compiled-agency/id.m4a",
-        "sw": "/media/tv/planetary-90s/audio/from-ephemeral-inference-to-compiled-agency/sw.m4a",
         "de": "/media/tv/planetary-90s/audio/from-ephemeral-inference-to-compiled-agency/de.m4a",
         "ja": "/media/tv/planetary-90s/audio/from-ephemeral-inference-to-compiled-agency/ja.m4a",
-        "mr": "/media/tv/planetary-90s/audio/from-ephemeral-inference-to-compiled-agency/mr.m4a",
         "te": "/media/tv/planetary-90s/audio/from-ephemeral-inference-to-compiled-agency/te.m4a",
         "tr": "/media/tv/planetary-90s/audio/from-ephemeral-inference-to-compiled-agency/tr.m4a",
         "ta": "/media/tv/planetary-90s/audio/from-ephemeral-inference-to-compiled-agency/ta.m4a",
@@ -3370,7 +3487,6 @@
         "fa": "/media/tv/planetary-90s/audio/from-ephemeral-inference-to-compiled-agency/fa.m4a",
         "tl": "/media/tv/planetary-90s/audio/from-ephemeral-inference-to-compiled-agency/tl.m4a",
         "th": "/media/tv/planetary-90s/audio/from-ephemeral-inference-to-compiled-agency/th.m4a",
-        "jv": "/media/tv/planetary-90s/audio/from-ephemeral-inference-to-compiled-agency/jv.m4a",
         "ig": "/media/tv/planetary-90s/audio/from-ephemeral-inference-to-compiled-agency/ig.m4a",
         "zu": "/media/tv/planetary-90s/audio/from-ephemeral-inference-to-compiled-agency/zu.m4a"
       },
@@ -3426,6 +3542,44 @@
         "sv": "/media/tv/planetary-90s/captions/from-ephemeral-inference-to-compiled-agency/sv.vtt",
         "uk": "/media/tv/planetary-90s/captions/from-ephemeral-inference-to-compiled-agency/uk.vtt"
       },
+      "quarantined_audio_variants": [
+        {
+          "study_slug": "from-ephemeral-inference-to-compiled-agency",
+          "length": "15s",
+          "lang": "sw",
+          "audio_url": "/media/tv/planetary-15s/audio/from-ephemeral-inference-to-compiled-agency/sw.m4a",
+          "vtt_url": "/media/tv/planetary-15s/captions/from-ephemeral-inference-to-compiled-agency/sw.vtt",
+          "gate_status": "quarantined_caption_only",
+          "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired"
+        },
+        {
+          "study_slug": "from-ephemeral-inference-to-compiled-agency",
+          "length": "90s",
+          "lang": "sw",
+          "audio_url": "/media/tv/planetary-90s/audio/from-ephemeral-inference-to-compiled-agency/sw.m4a",
+          "vtt_url": "/media/tv/planetary-90s/captions/from-ephemeral-inference-to-compiled-agency/sw.vtt",
+          "gate_status": "quarantined_caption_only",
+          "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired"
+        },
+        {
+          "study_slug": "from-ephemeral-inference-to-compiled-agency",
+          "length": "90s",
+          "lang": "mr",
+          "audio_url": "/media/tv/planetary-90s/audio/from-ephemeral-inference-to-compiled-agency/mr.m4a",
+          "vtt_url": "/media/tv/planetary-90s/captions/from-ephemeral-inference-to-compiled-agency/mr.vtt",
+          "gate_status": "quarantined_caption_only",
+          "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired"
+        },
+        {
+          "study_slug": "from-ephemeral-inference-to-compiled-agency",
+          "length": "90s",
+          "lang": "jv",
+          "audio_url": "/media/tv/planetary-90s/audio/from-ephemeral-inference-to-compiled-agency/jv.m4a",
+          "vtt_url": "/media/tv/planetary-90s/captions/from-ephemeral-inference-to-compiled-agency/jv.vtt",
+          "gate_status": "quarantined_caption_only",
+          "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired"
+        }
+      ],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",
@@ -3470,6 +3624,7 @@
       "planetary_90s_vtt": {
         "en": "/media/tv/captions/universal-coding-basis-90s.vtt"
       },
+      "quarantined_audio_variants": [],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",
@@ -3514,6 +3669,7 @@
       "planetary_90s_vtt": {
         "en": "/media/tv/captions/ideal-language-derivation-90s.vtt"
       },
+      "quarantined_audio_variants": [],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",
@@ -3558,6 +3714,7 @@
       "planetary_90s_vtt": {
         "en": "/media/tv/captions/residual-fabric-utilization-90s.vtt"
       },
+      "quarantined_audio_variants": [],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",
@@ -3602,6 +3759,7 @@
       "planetary_90s_vtt": {
         "en": "/media/tv/captions/liquid-silicon-90s.vtt"
       },
+      "quarantined_audio_variants": [],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",
@@ -3646,6 +3804,7 @@
       "planetary_90s_vtt": {
         "en": "/media/tv/captions/post-posix-single-level-store-90s.vtt"
       },
+      "quarantined_audio_variants": [],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",
@@ -3690,6 +3849,7 @@
       "planetary_90s_vtt": {
         "en": "/media/tv/captions/numeric-regime-reconciliation-90s.vtt"
       },
+      "quarantined_audio_variants": [],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",
@@ -3734,6 +3894,7 @@
       "planetary_90s_vtt": {
         "en": "/media/tv/captions/sel4-heterogeneous-hil-consensus-90s.vtt"
       },
+      "quarantined_audio_variants": [],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",
@@ -3778,6 +3939,7 @@
       "planetary_90s_vtt": {
         "en": "/media/tv/captions/isa-agnostic-computing-90s.vtt"
       },
+      "quarantined_audio_variants": [],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",
@@ -3822,6 +3984,7 @@
       "planetary_90s_vtt": {
         "en": "/media/tv/captions/rust-to-lean-six-kernel-extraction-90s.vtt"
       },
+      "quarantined_audio_variants": [],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",
@@ -3866,6 +4029,7 @@
       "planetary_90s_vtt": {
         "en": "/media/tv/captions/software-automation-pipelines-90s.vtt"
       },
+      "quarantined_audio_variants": [],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",
@@ -3910,6 +4074,7 @@
       "planetary_90s_vtt": {
         "en": "/media/tv/captions/rce-form-jepa-90s.vtt"
       },
+      "quarantined_audio_variants": [],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",
@@ -3954,6 +4119,7 @@
       "planetary_90s_vtt": {
         "en": "/media/tv/captions/standards-spec-barrier-90s.vtt"
       },
+      "quarantined_audio_variants": [],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",
@@ -4150,6 +4316,7 @@
       "planetary_90s_vtt": {
         "en": "/media/tv/captions/agency-90s.vtt"
       },
+      "quarantined_audio_variants": [],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",
@@ -4348,6 +4515,7 @@
       "planetary_90s_vtt": {
         "en": "/media/tv/captions/gates-90s.vtt"
       },
+      "quarantined_audio_variants": [],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",
@@ -4466,10 +4634,8 @@
         "ru",
         "ur",
         "id",
-        "sw",
         "de",
         "ja",
-        "mr",
         "te",
         "tr",
         "ta",
@@ -4481,7 +4647,6 @@
         "pa",
         "tl",
         "th",
-        "jv",
         "ig",
         "zu"
       ],
@@ -4580,10 +4745,8 @@
         "ru": "/media/tv/planetary-90s/audio/deterministic-null/ru.m4a",
         "ur": "/media/tv/planetary-90s/audio/deterministic-null/ur.m4a",
         "id": "/media/tv/planetary-90s/audio/deterministic-null/id.m4a",
-        "sw": "/media/tv/planetary-90s/audio/deterministic-null/sw.m4a",
         "de": "/media/tv/planetary-90s/audio/deterministic-null/de.m4a",
         "ja": "/media/tv/planetary-90s/audio/deterministic-null/ja.m4a",
-        "mr": "/media/tv/planetary-90s/audio/deterministic-null/mr.m4a",
         "te": "/media/tv/planetary-90s/audio/deterministic-null/te.m4a",
         "tr": "/media/tv/planetary-90s/audio/deterministic-null/tr.m4a",
         "ta": "/media/tv/planetary-90s/audio/deterministic-null/ta.m4a",
@@ -4595,7 +4758,6 @@
         "pa": "/media/tv/planetary-90s/audio/deterministic-null/pa.m4a",
         "tl": "/media/tv/planetary-90s/audio/deterministic-null/tl.m4a",
         "th": "/media/tv/planetary-90s/audio/deterministic-null/th.m4a",
-        "jv": "/media/tv/planetary-90s/audio/deterministic-null/jv.m4a",
         "ig": "/media/tv/planetary-90s/audio/deterministic-null/ig.m4a",
         "zu": "/media/tv/planetary-90s/audio/deterministic-null/zu.m4a"
       },
@@ -4651,6 +4813,35 @@
         "sv": "/media/tv/planetary-90s/captions/deterministic-null/sv.vtt",
         "uk": "/media/tv/planetary-90s/captions/deterministic-null/uk.vtt"
       },
+      "quarantined_audio_variants": [
+        {
+          "study_slug": "deterministic-null",
+          "length": "90s",
+          "lang": "sw",
+          "audio_url": "/media/tv/planetary-90s/audio/deterministic-null/sw.m4a",
+          "vtt_url": "/media/tv/planetary-90s/captions/deterministic-null/sw.vtt",
+          "gate_status": "quarantined_caption_only",
+          "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired"
+        },
+        {
+          "study_slug": "deterministic-null",
+          "length": "90s",
+          "lang": "mr",
+          "audio_url": "/media/tv/planetary-90s/audio/deterministic-null/mr.m4a",
+          "vtt_url": "/media/tv/planetary-90s/captions/deterministic-null/mr.vtt",
+          "gate_status": "quarantined_caption_only",
+          "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired"
+        },
+        {
+          "study_slug": "deterministic-null",
+          "length": "90s",
+          "lang": "jv",
+          "audio_url": "/media/tv/planetary-90s/audio/deterministic-null/jv.m4a",
+          "vtt_url": "/media/tv/planetary-90s/captions/deterministic-null/jv.vtt",
+          "gate_status": "quarantined_caption_only",
+          "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired"
+        }
+      ],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",
@@ -4847,6 +5038,7 @@
       "planetary_90s_vtt": {
         "en": "/media/tv/captions/satb-harness-90s.vtt"
       },
+      "quarantined_audio_variants": [],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",
@@ -5045,6 +5237,7 @@
       "planetary_90s_vtt": {
         "en": "/media/tv/captions/time-as-an-index-90s.vtt"
       },
+      "quarantined_audio_variants": [],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",
@@ -5241,6 +5434,7 @@
       "planetary_90s_vtt": {
         "en": "/media/tv/captions/communication-avalanche-90s.vtt"
       },
+      "quarantined_audio_variants": [],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",
@@ -5439,6 +5633,7 @@
       "planetary_90s_vtt": {
         "en": "/media/tv/captions/lut-adapt-90s.vtt"
       },
+      "quarantined_audio_variants": [],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",
@@ -5637,6 +5832,7 @@
       "planetary_90s_vtt": {
         "en": "/media/tv/captions/satiation-90s.vtt"
       },
+      "quarantined_audio_variants": [],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",
@@ -5833,6 +6029,7 @@
       "planetary_90s_vtt": {
         "en": "/media/tv/captions/rce-90s.vtt"
       },
+      "quarantined_audio_variants": [],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",
@@ -6031,6 +6228,7 @@
       "planetary_90s_vtt": {
         "en": "/media/tv/captions/rce-jepa-90s.vtt"
       },
+      "quarantined_audio_variants": [],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",
@@ -6147,10 +6345,8 @@
         "ru",
         "ur",
         "id",
-        "sw",
         "de",
         "ja",
-        "mr",
         "te",
         "tr",
         "ta",
@@ -6162,7 +6358,6 @@
         "pa",
         "tl",
         "th",
-        "jv",
         "ig",
         "zu"
       ],
@@ -6259,10 +6454,8 @@
         "ru": "/media/tv/planetary-90s/audio/rce-compile/ru.m4a",
         "ur": "/media/tv/planetary-90s/audio/rce-compile/ur.m4a",
         "id": "/media/tv/planetary-90s/audio/rce-compile/id.m4a",
-        "sw": "/media/tv/planetary-90s/audio/rce-compile/sw.m4a",
         "de": "/media/tv/planetary-90s/audio/rce-compile/de.m4a",
         "ja": "/media/tv/planetary-90s/audio/rce-compile/ja.m4a",
-        "mr": "/media/tv/planetary-90s/audio/rce-compile/mr.m4a",
         "te": "/media/tv/planetary-90s/audio/rce-compile/te.m4a",
         "tr": "/media/tv/planetary-90s/audio/rce-compile/tr.m4a",
         "ta": "/media/tv/planetary-90s/audio/rce-compile/ta.m4a",
@@ -6274,7 +6467,6 @@
         "pa": "/media/tv/planetary-90s/audio/rce-compile/pa.m4a",
         "tl": "/media/tv/planetary-90s/audio/rce-compile/tl.m4a",
         "th": "/media/tv/planetary-90s/audio/rce-compile/th.m4a",
-        "jv": "/media/tv/planetary-90s/audio/rce-compile/jv.m4a",
         "ig": "/media/tv/planetary-90s/audio/rce-compile/ig.m4a",
         "zu": "/media/tv/planetary-90s/audio/rce-compile/zu.m4a"
       },
@@ -6330,6 +6522,35 @@
         "sv": "/media/tv/planetary-90s/captions/rce-compile/sv.vtt",
         "uk": "/media/tv/planetary-90s/captions/rce-compile/uk.vtt"
       },
+      "quarantined_audio_variants": [
+        {
+          "study_slug": "rce-compile",
+          "length": "90s",
+          "lang": "sw",
+          "audio_url": "/media/tv/planetary-90s/audio/rce-compile/sw.m4a",
+          "vtt_url": "/media/tv/planetary-90s/captions/rce-compile/sw.vtt",
+          "gate_status": "quarantined_caption_only",
+          "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired"
+        },
+        {
+          "study_slug": "rce-compile",
+          "length": "90s",
+          "lang": "mr",
+          "audio_url": "/media/tv/planetary-90s/audio/rce-compile/mr.m4a",
+          "vtt_url": "/media/tv/planetary-90s/captions/rce-compile/mr.vtt",
+          "gate_status": "quarantined_caption_only",
+          "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired"
+        },
+        {
+          "study_slug": "rce-compile",
+          "length": "90s",
+          "lang": "jv",
+          "audio_url": "/media/tv/planetary-90s/audio/rce-compile/jv.m4a",
+          "vtt_url": "/media/tv/planetary-90s/captions/rce-compile/jv.vtt",
+          "gate_status": "quarantined_caption_only",
+          "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired"
+        }
+      ],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",
@@ -6522,6 +6743,7 @@
       "planetary_90s_vtt": {
         "en": "/media/tv/captions/rce-vc-90s.vtt"
       },
+      "quarantined_audio_variants": [],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",
@@ -6718,6 +6940,7 @@
       "planetary_90s_vtt": {
         "en": "/media/tv/captions/game-engines-90s.vtt"
       },
+      "quarantined_audio_variants": [],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",
@@ -6916,6 +7139,7 @@
       "planetary_90s_vtt": {
         "en": "/media/tv/captions/three-body-90s.vtt"
       },
+      "quarantined_audio_variants": [],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",
@@ -7033,10 +7257,8 @@
         "ru",
         "ur",
         "id",
-        "sw",
         "de",
         "ja",
-        "mr",
         "te",
         "tr",
         "ta",
@@ -7048,7 +7270,6 @@
         "pa",
         "tl",
         "th",
-        "jv",
         "ig",
         "zu"
       ],
@@ -7146,10 +7367,8 @@
         "ru": "/media/tv/planetary-90s/audio/ai-reads-human/ru.m4a",
         "ur": "/media/tv/planetary-90s/audio/ai-reads-human/ur.m4a",
         "id": "/media/tv/planetary-90s/audio/ai-reads-human/id.m4a",
-        "sw": "/media/tv/planetary-90s/audio/ai-reads-human/sw.m4a",
         "de": "/media/tv/planetary-90s/audio/ai-reads-human/de.m4a",
         "ja": "/media/tv/planetary-90s/audio/ai-reads-human/ja.m4a",
-        "mr": "/media/tv/planetary-90s/audio/ai-reads-human/mr.m4a",
         "te": "/media/tv/planetary-90s/audio/ai-reads-human/te.m4a",
         "tr": "/media/tv/planetary-90s/audio/ai-reads-human/tr.m4a",
         "ta": "/media/tv/planetary-90s/audio/ai-reads-human/ta.m4a",
@@ -7161,7 +7380,6 @@
         "pa": "/media/tv/planetary-90s/audio/ai-reads-human/pa.m4a",
         "tl": "/media/tv/planetary-90s/audio/ai-reads-human/tl.m4a",
         "th": "/media/tv/planetary-90s/audio/ai-reads-human/th.m4a",
-        "jv": "/media/tv/planetary-90s/audio/ai-reads-human/jv.m4a",
         "ig": "/media/tv/planetary-90s/audio/ai-reads-human/ig.m4a",
         "zu": "/media/tv/planetary-90s/audio/ai-reads-human/zu.m4a"
       },
@@ -7217,6 +7435,35 @@
         "sv": "/media/tv/planetary-90s/captions/ai-reads-human/sv.vtt",
         "uk": "/media/tv/planetary-90s/captions/ai-reads-human/uk.vtt"
       },
+      "quarantined_audio_variants": [
+        {
+          "study_slug": "ai-reads-human",
+          "length": "90s",
+          "lang": "sw",
+          "audio_url": "/media/tv/planetary-90s/audio/ai-reads-human/sw.m4a",
+          "vtt_url": "/media/tv/planetary-90s/captions/ai-reads-human/sw.vtt",
+          "gate_status": "quarantined_caption_only",
+          "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired"
+        },
+        {
+          "study_slug": "ai-reads-human",
+          "length": "90s",
+          "lang": "mr",
+          "audio_url": "/media/tv/planetary-90s/audio/ai-reads-human/mr.m4a",
+          "vtt_url": "/media/tv/planetary-90s/captions/ai-reads-human/mr.vtt",
+          "gate_status": "quarantined_caption_only",
+          "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired"
+        },
+        {
+          "study_slug": "ai-reads-human",
+          "length": "90s",
+          "lang": "jv",
+          "audio_url": "/media/tv/planetary-90s/audio/ai-reads-human/jv.m4a",
+          "vtt_url": "/media/tv/planetary-90s/captions/ai-reads-human/jv.vtt",
+          "gate_status": "quarantined_caption_only",
+          "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired"
+        }
+      ],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",
@@ -7413,6 +7660,7 @@
       "planetary_90s_vtt": {
         "en": "/media/tv/captions/spellcheck-90s.vtt"
       },
+      "quarantined_audio_variants": [],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",
@@ -7611,6 +7859,7 @@
       "planetary_90s_vtt": {
         "en": "/media/tv/captions/ai-coding-market-90s.vtt"
       },
+      "quarantined_audio_variants": [],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",
@@ -7809,6 +8058,7 @@
       "planetary_90s_vtt": {
         "en": "/media/tv/captions/interface-economics-90s.vtt"
       },
+      "quarantined_audio_variants": [],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",
@@ -8007,6 +8257,7 @@
       "planetary_90s_vtt": {
         "en": "/media/tv/captions/mei-90s.vtt"
       },
+      "quarantined_audio_variants": [],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",
@@ -8205,6 +8456,7 @@
       "planetary_90s_vtt": {
         "en": "/media/tv/captions/jouleos-90s.vtt"
       },
+      "quarantined_audio_variants": [],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",
@@ -8401,6 +8653,7 @@
       "planetary_90s_vtt": {
         "en": "/media/tv/captions/latency-90s.vtt"
       },
+      "quarantined_audio_variants": [],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",
@@ -8593,6 +8846,7 @@
       "planetary_90s_vtt": {
         "en": "/media/tv/captions/eco-avalanche-90s.vtt"
       },
+      "quarantined_audio_variants": [],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",
@@ -8791,6 +9045,7 @@
       "planetary_90s_vtt": {
         "en": "/media/tv/captions/eco-stack-90s.vtt"
       },
+      "quarantined_audio_variants": [],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",
@@ -8987,6 +9242,7 @@
       "planetary_90s_vtt": {
         "en": "/media/tv/captions/eco-compute-90s.vtt"
       },
+      "quarantined_audio_variants": [],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",
@@ -9183,6 +9439,7 @@
       "planetary_90s_vtt": {
         "en": "/media/tv/captions/eco-synthesis-90s.vtt"
       },
+      "quarantined_audio_variants": [],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",
@@ -9377,6 +9634,7 @@
       "planetary_90s_vtt": {
         "en": "/media/tv/captions/eco-knowledge-90s.vtt"
       },
+      "quarantined_audio_variants": [],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",
@@ -9573,6 +9831,7 @@
       "planetary_90s_vtt": {
         "en": "/media/tv/captions/eco-database-90s.vtt"
       },
+      "quarantined_audio_variants": [],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",
@@ -9765,6 +10024,7 @@
       "planetary_90s_vtt": {
         "en": "/media/tv/captions/lut6-codon-nucleus-90s.vtt"
       },
+      "quarantined_audio_variants": [],
       "local_pipeline_j_per_min": 794.21,
       "local_pipeline_energy_class": "measured_j",
       "studio_en_energy_class": "unmetered",

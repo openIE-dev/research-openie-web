@@ -1,26 +1,26 @@
 WEBVTT
-NOTE OpenIE Planetary 90s v1.0 — ai-reads-human (sw) · microsoft-edge-neural
+NOTE OpenIE Planetary 90s v1.0 — ai-reads-human (sw) · Repaired Scientific Translation
 
 1
-00:00:00.120 --> 00:00:18.438
-<v Narrator>Kwanza, kompyuta mara nyingi swap data katika maandishi formats iliyoandikwa kwa macho ya binadamu, kulazimisha mashine kutumia kazi ya ziada. Pili, kusoma indented configuration maandishi alichukua zaidi ya elfu mbili zaidi chip nishati kuliko kusoma idadi compact mashine.
+00:00:00.320 --> 00:00:16.158
+[key chime: binary schema frame arrives] <v Narrator>Kwanza, kompyuta mara nyingi hubadilishana data katika miundo ya maandishi iliyoandikwa kwa macho ya mwanadamu, na kulazimisha mashine kufanya kazi ya ziada. Pili, kusoma maandishi ya usanidi yaliyoingizwa ndani kulichukua nishati ya chipu zaidi ya mara 2,000 kuliko kusoma nambari fupi za mashine.
 
 2
-00:00:18.518 --> 00:00:26.630
-<v Narrator>Kwa mfano, kuandika maneno 12 kwa kutumia herufi za Kigiriki ni sawa na kuandika maneno 12 kwa kutumia herufi za Kilatini.
+00:00:16.658 --> 00:00:24.468
+[low pulse: chip counter tracks parse cost] <v Narrator>Tatu, kukatakata maandishi yaliyopangwa kuwa vipande vya maneno vya akiliunde kulichoma nishati mara 12 zaidi kuliko kuchambua maandishi yenyewe.
 
 3
-00:00:26.710 --> 00:00:47.312
-<v Narrator>Formats kamili ya braces curly, koma, na nafasi indented walikuwa iliyoundwa ili watu wanaweza kukagua faili kwa urahisi katika wahariri maandishi. Hata hivyo kisasa AI zana mifumo ya kusafirisha mamilioni ya rekodi hizo maneno marefu maandiko vikali kutoka mashine kwa mashine bila binadamu kamwe kuangalia.
+00:00:24.968 --> 00:00:41.722
+[lock tone: compact integer record committed] <v Narrator>Miundo iliyojaa mabano yenye mikunjo, koma, na nafasi zilizoingizwa ndani iliundwa ili watu waweze kukagua faili kwa urahisi kwenye vihariri vya maandishi. Hata hivyo mifumo ya kisasa ya zana za akiliunde hupitisha mamilioni ya rekodi hizo ndefu za maandishi kutoka mashine hadi mashine bila mwanadamu kutazama kamwe.
 
 4
-00:00:47.392 --> 00:01:07.523
-<v Narrator>Sisi jina hili kazi ya ziada ya kodi impedance na kupimwa thelathini na nne parsing na neno-kugawanya workloads zaidi ya rekodi ishirini elfu. Running kila kupita ndani ya mchakato wafanyakazi kujitenga juu ya Apple processor safi tofauti ndogo parsing gharama kutoka background noisy laptop shughuli.
+00:00:42.222 --> 00:00:59.589
+<v Narrator>Tuliita kazi hii ya ziada kodi ya ukinzani wa muundo na tukapima mizigo 34 ya uchanganuzi na ugawaji wa maneno kwenye rekodi 20,000. Kuendesha kila jaribio ndani ya mchakato uliotengwa wa mfanyakazi kwenye kichakataji cha Apple kulitenganisha kwa usahihi gharama ndogo za uchanganuzi kutokana na kelele za shughuli za nyuma za kompyuta mpakato.
 
 5
-00:01:07.603 --> 00:01:29.077
-<v Narrator>Unpacking ishirini na tatu-byte binary rekodi kutumika mia mbili themanini nanojoules. Standard bracketed maandishi kutumika karibu mara nane zaidi, compiled indented maandiko kutumika mia mbili arobaini na tisa mara zaidi, na safi Python indented maandishi alichoma elfu mbili hamsini nne mara nyingi zaidi chip nishati.
+00:01:00.089 --> 00:01:17.771
+<v Narrator>Kufungua rekodi ya jozi ya baiti 23 kulitumia nanojuli 280. Maandishi ya kawaida yenye mabano yalitumia karibu mara 8 zaidi, maandishi yaliyoingizwa ndani yaliyokusanywa yalitumia mara 249 zaidi, na maandishi yaliyoingizwa ndani ya Python tupu yalichoma nishati ya chipu mara 2,054 zaidi.
 
 6
-00:01:29.157 --> 00:01:44.790
-<v Narrator>Hata kuongeza nafasi mbili za indentation pretty zaidi ya mara mbili AI neno-kugawanya nishati kwa sabini na moja microjoules kwa rekodi. Kuhifadhi mabomba ya ndani mashine compact na binary, na format maandishi tu wakati watu kusoma.
+00:01:18.271 --> 00:01:31.355
+<v Narrator>Hata kuongeza nafasi mbili za mpangilio wa kupendeza kuliongeza zaidi ya mara mbili nishati ya ugawaji wa maneno wa akiliunde hadi mikrojuli 71 kwa kila rekodi. Weka mabomba ya ndani ya mashine yakiwa mafupi na ya kibainari, na panga maandishi pale tu watu wanaposoma.

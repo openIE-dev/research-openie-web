@@ -4,8 +4,9 @@ import 'katex/dist/katex.min.css';
 import ThemeToggle from '../components/ThemeToggle.astro';
 import GravityWellDepthBar from '../components/GravityWellDepthBar.astro';
 import LiveCallDock from '../components/live/LiveCallDock.astro';
-import { LANGS, NAV_EN } from '../i18n';
+import { getShellStrings } from '../i18n';
 import { studies } from '../data/studyList';
+import coverageSummary from '../data/coverage-summary.json';
 
 interface Props {
   title: string;
@@ -13,6 +14,8 @@ interface Props {
   lang?: string;
   dir?: string;
   alternates?: { hreflang: string; href: string }[];
+  ogImage?: string;
+  ogType?: string;
 }
 
 const {
@@ -21,10 +24,18 @@ const {
   lang = 'en',
   dir = 'ltr',
   alternates = [],
+  ogImage = 'https://research.openie.dev/media/tv/posters/universal-coding-basis-poster.jpg',
+  ogType = 'website',
 } = Astro.props;
 
-const N: typeof NAV_EN = (LANGS as any)[lang]?.nav ?? NAV_EN;
+const N = getShellStrings(lang);
+const enAttr = lang !== 'en' ? { lang: 'en', dir: 'ltr' } : {};
 const canonical = new URL(Astro.url.pathname, Astro.site ?? 'https://research.openie.dev').href;
+const totalFilmsCount = coverageSummary.total_films_count ?? 205;
+const radioEpisodesCount = coverageSummary.radio_episodes_count ?? 29;
+const sourceSheetsCount = coverageSummary.studies_count ?? 41;
+const brailleTranscriptsCount = (coverageSummary as any).totals?.braille_html_transcripts_count ?? (sourceSheetsCount + radioEpisodesCount);
+const ftrLinkCls = 'py-1 min-h-[24px] flex items-center font-body text-[12px] no-underline transition-colors';
 ---
 
 <!DOCTYPE html>
@@ -42,8 +53,9 @@ const canonical = new URL(Astro.url.pathname, Astro.site ?? 'https://research.op
 
     <meta property="og:title" content={`${title} | OpenIE Research`} />
     <meta property="og:description" content={description} />
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={ogType} />
     <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
     <meta property="og:site_name" content="OpenIE Research" />
     <link rel="canonical" href={canonical} />
     {alternates.map((a) => <link rel="alternate" hreflang={a.hreflang} href={a.href} />)}
@@ -54,10 +66,18 @@ const canonical = new URL(Astro.url.pathname, Astro.site ?? 'https://research.op
     <link rel="alternate" type="application/atom+xml" title="OpenIE Research Atom Feed" href="/feed.xml" />
     <link rel="alternate" type="application/rss+xml" title="OpenIE Research Radio Podcast" href="/radio/rss.xml" />
     <link rel="alternate" type="application/rss+xml" title="OpenIE Research Medium Canonical Syndication Feed" href="/feeds/medium.xml" />
-    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={`${title} | OpenIE Research`} />
     <meta name="twitter:description" content={description} />
-    <script is:inline src="/webmcp-tools.js" defer></script>
+    <meta name="twitter:image" content={ogImage} />
+    <script is:inline>
+      if (typeof navigator !== 'undefined' && ('modelContext' in navigator || window.location.search.includes('webmcp=1'))) {
+        var wm = document.createElement('script');
+        wm.src = '/webmcp-tools.js';
+        wm.defer = true;
+        document.head.appendChild(wm);
+      }
+    </script>
     <slot name="head" />
 
     <script is:inline>
@@ -84,8 +104,14 @@ const canonical = new URL(Astro.url.pathname, Astro.site ?? 'https://research.op
     </script>
   </head>
   <body class="min-h-screen flex flex-col noise-overlay grid-bg overflow-x-clip">
+    <a
+      href="#main-content"
+      class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:start-4 focus:z-150 focus:px-4 focus:py-2.5 focus:rounded-full focus:bg-brand-amber focus:text-[#090b10] focus:font-mono focus:text-xs focus:font-bold focus:no-underline shadow-xl"
+    >
+      {N.skipToContent}
+    </a>
     <nav id="nav" aria-label="Main navigation" class="nav-glass fixed top-0 left-0 right-0 z-100 px-6 md:px-12 h-16 flex justify-between items-center transition-colors duration-300">
-      <a href="/" aria-label="OpenIE Research home" class="font-display text-[21px] font-bold tracking-tight text-brand-white no-underline hover:no-underline shrink-0">
+      <a href="/" aria-label="OpenIE Research home" {...enAttr} class="font-display text-[21px] font-bold tracking-tight text-brand-white no-underline hover:no-underline shrink-0">
         Open<span class="text-brand-cyan">IE</span> <span class="text-brand-amber">Research</span>
       </a>
 
@@ -96,62 +122,62 @@ const canonical = new URL(Astro.url.pathname, Astro.site ?? 'https://research.op
       </button>
 
       <div id="nav-links" class="hidden md:flex gap-7 lg:gap-9 items-center max-md:fixed max-md:inset-0 max-md:top-16 max-md:bg-brand-dark/96 max-md:backdrop-blur-2xl max-md:flex-col max-md:items-stretch max-md:px-6 max-md:z-50">
-        <a href="/#catalog" class="font-body text-sm max-md:text-base font-medium text-brand-light/90 no-underline hover:text-brand-white transition-colors">{lang === 'en' ? 'Studies' : N.papers}</a>
-        <a href="/living/" class="font-body text-sm max-md:text-base font-medium text-brand-light/90 no-underline hover:text-brand-white transition-colors">{lang === 'en' ? 'Interactive' : N.figures}</a>
-        <a href="/tv/" class="font-body text-sm max-md:text-base font-medium text-brand-light/90 no-underline hover:text-brand-white transition-colors">TV &amp; Radio</a>
-        <a href="/live/" class="font-body text-sm max-md:text-base font-medium text-emerald-400 no-underline hover:text-emerald-300 transition-colors inline-flex items-center gap-2"><span class="inline-block w-1.5 h-1.5 rounded-full bg-emerald-400 pulse"></span>Live</a>
+        <a href="/#catalog" class="font-body text-sm max-md:text-base font-medium text-brand-light/90 no-underline hover:text-brand-white transition-colors min-h-[28px] inline-flex items-center">{N.papers}</a>
+        <a href="/living/" class="font-body text-sm max-md:text-base font-medium text-brand-light/90 no-underline hover:text-brand-white transition-colors min-h-[28px] inline-flex items-center">{N.figures}</a>
+        <a href="/tv/" class="font-body text-sm max-md:text-base font-medium text-brand-light/90 no-underline hover:text-brand-white transition-colors min-h-[28px] inline-flex items-center">{N.tvRadio}</a>
+        <a href="/live/" class="font-body text-sm max-md:text-base font-medium text-emerald-400 no-underline hover:text-emerald-300 transition-colors min-h-[28px] inline-flex items-center gap-2"><span class="inline-block w-1.5 h-1.5 rounded-full bg-emerald-400 pulse"></span>{N.live}</a>
 
         <details id="nav-explore-menu" class="relative max-md:w-full">
-          <summary class="list-none [&::-webkit-details-marker]:hidden font-body text-sm max-md:text-base font-medium text-brand-slate hover:text-brand-white transition-colors cursor-pointer select-none inline-flex items-center gap-1.5 py-1.5 px-2.5 rounded-full hover:bg-white/[0.04]">
-            <span>Explore</span>
+          <summary class="list-none [&::-webkit-details-marker]:hidden font-body text-sm max-md:text-base font-medium text-brand-slate hover:text-brand-white transition-colors cursor-pointer select-none inline-flex items-center gap-1.5 py-1.5 px-2.5 min-h-[32px] rounded-full hover:bg-white/[0.04]">
+            <span>{N.explore}</span>
             <span class="text-[11px] opacity-75 transition-transform duration-200" id="nav-explore-caret">▾</span>
           </summary>
 
-          <div class="nav-explore-panel md:absolute md:right-0 md:top-full md:mt-3 md:w-[440px] max-md:mt-2 rounded-2xl p-5 border border-brand-border shadow-2xl backdrop-blur-2xl z-120">
+          <div class="nav-explore-panel md:absolute md:end-0 md:top-full md:mt-3 md:w-[440px] max-md:mt-2 rounded-2xl p-5 border border-brand-border shadow-2xl backdrop-blur-2xl z-120">
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-              <div>
+              <div {...enAttr}>
                 <div class="font-mono text-[10px] tracking-[0.18em] uppercase text-brand-amber mb-2.5">Research &amp; Tools</div>
                 <div class="flex flex-col gap-1">
-                  <a href="/liquid-silicon/" class="font-body text-[13px] py-1.5 px-2.5 rounded-lg text-brand-light no-underline hover:text-brand-cyan hover:bg-white/[0.04] transition-colors">Liquid Silicon</a>
-                  <a href="/hardware-constellation/" class="font-body text-[13px] py-1.5 px-2.5 rounded-lg text-brand-light no-underline hover:text-brand-amber hover:bg-white/[0.04] transition-colors">Silicon Constellation</a>
-                  <a href="/automation-pipelines/" class="font-body text-[13px] py-1.5 px-2.5 rounded-lg text-brand-light no-underline hover:text-brand-amber hover:bg-white/[0.04] transition-colors">Automation Pipelines</a>
-                  <a href="/constellation/" class="font-body text-[13px] py-1.5 px-2.5 rounded-lg text-brand-light no-underline hover:text-brand-cyan hover:bg-white/[0.04] transition-colors">Constellation</a>
-                  <a href="/standards/" class="font-body text-[13px] py-1.5 px-2.5 rounded-lg text-brand-light no-underline hover:text-brand-amber hover:bg-white/[0.04] transition-colors">Standards</a>
-                  <a href="/replication/" class="font-body text-[13px] py-1.5 px-2.5 rounded-lg text-brand-light no-underline hover:text-emerald-300 hover:bg-white/[0.04] transition-colors">Replicate</a>
-                  <a href="/radio/" class="font-body text-[13px] py-1.5 px-2.5 rounded-lg text-brand-light no-underline hover:text-brand-cyan hover:bg-white/[0.04] transition-colors">Radio</a>
-                  <a href="/tutorials/" class="font-body text-[13px] py-1.5 px-2.5 rounded-lg text-brand-light no-underline hover:text-brand-white hover:bg-white/[0.04] transition-colors">Tutorials</a>
-                  <a href="/data/" class="font-body text-[13px] py-1.5 px-2.5 rounded-lg text-brand-light no-underline hover:text-brand-white hover:bg-white/[0.04] transition-colors">Data</a>
+                  <a href="/liquid-silicon/" class="font-body text-[13px] py-1.5 px-2.5 min-h-[28px] inline-flex items-center rounded-lg text-brand-light no-underline hover:text-brand-cyan hover:bg-white/[0.04] transition-colors">Liquid Silicon</a>
+                  <a href="/hardware-constellation/" class="font-body text-[13px] py-1.5 px-2.5 min-h-[28px] inline-flex items-center rounded-lg text-brand-light no-underline hover:text-brand-amber hover:bg-white/[0.04] transition-colors">Silicon Constellation</a>
+                  <a href="/automation-pipelines/" class="font-body text-[13px] py-1.5 px-2.5 min-h-[28px] inline-flex items-center rounded-lg text-brand-light no-underline hover:text-brand-amber hover:bg-white/[0.04] transition-colors">Automation Pipelines</a>
+                  <a href="/constellation/" class="font-body text-[13px] py-1.5 px-2.5 min-h-[28px] inline-flex items-center rounded-lg text-brand-light no-underline hover:text-brand-cyan hover:bg-white/[0.04] transition-colors">Constellation</a>
+                  <a href="/standards/" class="font-body text-[13px] py-1.5 px-2.5 min-h-[28px] inline-flex items-center rounded-lg text-brand-light no-underline hover:text-brand-amber hover:bg-white/[0.04] transition-colors">Standards</a>
+                  <a href="/replication/" class="font-body text-[13px] py-1.5 px-2.5 min-h-[28px] inline-flex items-center rounded-lg text-brand-light no-underline hover:text-emerald-300 hover:bg-white/[0.04] transition-colors">Replicate</a>
+                  <a href="/radio/" class="font-body text-[13px] py-1.5 px-2.5 min-h-[28px] inline-flex items-center rounded-lg text-brand-light no-underline hover:text-brand-cyan hover:bg-white/[0.04] transition-colors">Radio</a>
+                  <a href="/tutorials/" class="font-body text-[13px] py-1.5 px-2.5 min-h-[28px] inline-flex items-center rounded-lg text-brand-light no-underline hover:text-brand-white hover:bg-white/[0.04] transition-colors">Tutorials</a>
+                  <a href="/data/" class="font-body text-[13px] py-1.5 px-2.5 min-h-[28px] inline-flex items-center rounded-lg text-brand-light no-underline hover:text-brand-white hover:bg-white/[0.04] transition-colors">Data</a>
                 </div>
               </div>
 
               <div>
-                <div class="font-mono text-[10px] tracking-[0.18em] uppercase text-brand-cyan mb-2.5">Context &amp; Ecosystem</div>
+                <div {...enAttr} class="font-mono text-[10px] tracking-[0.18em] uppercase text-brand-cyan mb-2.5">Context &amp; Ecosystem</div>
                 <div class="flex flex-col gap-1">
-                  <a href="https://blog.openie.dev" class="font-body text-[13px] py-1.5 px-2.5 rounded-lg text-brand-light no-underline hover:text-brand-amber hover:bg-white/[0.04] transition-colors">Chronicle</a>
-                  <a href="/syndication/" class="font-body text-[13px] py-1.5 px-2.5 rounded-lg text-brand-light no-underline hover:text-brand-white hover:bg-white/[0.04] transition-colors">Syndication</a>
-                  <a href="/about/" class="font-body text-[13px] py-1.5 px-2.5 rounded-lg text-brand-light no-underline hover:text-brand-white hover:bg-white/[0.04] transition-colors">{N.about}</a>
-                  <a href="/glossary/" class="font-body text-[13px] py-1.5 px-2.5 rounded-lg text-brand-light no-underline hover:text-brand-white hover:bg-white/[0.04] transition-colors">{N.glossary}</a>
-                  <a href="/faq/" class="font-body text-[13px] py-1.5 px-2.5 rounded-lg text-brand-light no-underline hover:text-brand-white hover:bg-white/[0.04] transition-colors">FAQ</a>
-                  <a href="https://avalanche.openie.dev" class="font-mono text-xs py-1.5 px-2.5 rounded-lg text-brand-amber no-underline hover:bg-brand-amber/10 transition-colors">Avalanche ↗</a>
-                  <a href="https://openie.dev" class="font-mono text-xs py-1.5 px-2.5 rounded-lg text-brand-cyan no-underline hover:bg-brand-cyan/10 transition-colors">openie.dev ↗</a>
+                  <a href="https://blog.openie.dev" {...enAttr} class="font-body text-[13px] py-1.5 px-2.5 min-h-[28px] inline-flex items-center rounded-lg text-brand-light no-underline hover:text-brand-amber hover:bg-white/[0.04] transition-colors">Chronicle</a>
+                  <a href="/syndication/" {...enAttr} class="font-body text-[13px] py-1.5 px-2.5 min-h-[28px] inline-flex items-center rounded-lg text-brand-light no-underline hover:text-brand-white hover:bg-white/[0.04] transition-colors">Syndication</a>
+                  <a href="/about/" class="font-body text-[13px] py-1.5 px-2.5 min-h-[28px] inline-flex items-center rounded-lg text-brand-light no-underline hover:text-brand-white hover:bg-white/[0.04] transition-colors">{N.about}</a>
+                  <a href="/glossary/" class="font-body text-[13px] py-1.5 px-2.5 min-h-[28px] inline-flex items-center rounded-lg text-brand-light no-underline hover:text-brand-white hover:bg-white/[0.04] transition-colors">{N.glossary}</a>
+                  <a href="/faq/" {...enAttr} class="font-body text-[13px] py-1.5 px-2.5 min-h-[28px] inline-flex items-center rounded-lg text-brand-light no-underline hover:text-brand-white hover:bg-white/[0.04] transition-colors">FAQ</a>
+                  <a href="https://avalanche.openie.dev" {...enAttr} class="font-mono text-xs py-1.5 px-2.5 min-h-[28px] inline-flex items-center rounded-lg text-brand-amber no-underline hover:bg-brand-amber/10 transition-colors">Avalanche ↗</a>
+                  <a href="https://openie.dev" {...enAttr} class="font-mono text-xs py-1.5 px-2.5 min-h-[28px] inline-flex items-center rounded-lg text-brand-cyan no-underline hover:bg-brand-cyan/10 transition-colors">openie.dev ↗</a>
                 </div>
               </div>
             </div>
           </div>
         </details>
 
-        <div class="flex items-center gap-2 md:pl-3 md:border-l md:border-brand-border max-md:pt-2 max-md:border-t max-md:border-brand-border">
+        <div class="flex items-center gap-2 md:ps-3 md:border-s md:border-brand-border max-md:pt-2 max-md:border-t max-md:border-brand-border">
           <ThemeToggle />
         </div>
       </div>
     </nav>
 
-    <main class="flex-1 pt-16 relative z-10">
-      <GravityWellDepthBar />
+    <main id="main-content" class="flex-1 pt-16 relative z-10">
+      <GravityWellDepthBar lang={lang} />
       <slot />
     </main>
 
-    <footer class="relative z-2 border-t border-brand-border px-6 md:px-12 py-16 md:py-24 mt-12" role="contentinfo">
+    <footer {...enAttr} class="relative z-2 border-t border-brand-border px-6 md:px-12 py-16 md:py-24 mt-12" role="contentinfo">
       <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start gap-8">
         <div>
           <div class="font-display text-sm text-brand-white mb-3">
@@ -165,61 +191,61 @@ const canonical = new URL(Astro.url.pathname, Astro.site ?? 'https://research.op
         <div class="grid grid-cols-2 sm:grid-cols-3 gap-8 md:gap-12">
           <div>
             <div class="font-mono text-[10px] text-brand-gray tracking-[2px] uppercase mb-3">Papers</div>
-            <div class="space-y-2">
-              {studies.map((s) => <a href={s.path} class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">{s.short_title}</a>)}
-              <a href="/rce/download/" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">RCE download</a>
-              <a href="/living/" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">Figures</a>
-              <a href="/tv/" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">Research TV (200 films)</a>
-              <a href="/radio/" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">Research Radio (24 WAI1)</a>
-              <a href="/sourcesheets/" class="block font-body text-[12px] text-brand-amber no-underline hover:text-brand-cyan transition-colors">Source sheets (40 [G0–G12])</a>
-              <a href="/transcripts/" class="block font-body text-[12px] text-brand-cyan no-underline hover:text-brand-white transition-colors">Braille HTML transcripts (64)</a>
-              <a href="/live/" class="block font-body text-[12px] text-emerald-300 no-underline hover:text-brand-cyan transition-colors">Research Live (Voice &amp; Video)</a>
-              <a href="/syndication/" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">Syndication (X · Medium · TikTok)</a>
-              <a href="/blueprint/" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">Planetary media blueprint v1.0</a>
-              <a href="/tutorials/" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">Interactive tutorials (17 labs)</a>
-              <a href="/liquid-silicon/" class="block font-body text-[12px] text-brand-cyan no-underline hover:text-brand-white transition-colors">Liquid Silicon Bridge (7 Substrates)</a>
-              <a href="/hardware-constellation/" class="block font-body text-[12px] text-brand-amber no-underline hover:text-brand-white transition-colors">Silicon Constellation (11 ISAs · 14 Fabrics)</a>
-              <a href="/constellation/" class="block font-body text-[12px] text-brand-cyan no-underline hover:text-brand-white transition-colors">Language Constellation (12,117 · N64 · Lux)</a>
-              <a href="/automation-pipelines/" class="block font-body text-[12px] text-brand-amber no-underline hover:text-brand-white transition-colors">Software Automation Pipelines &amp; TCO</a>
-              <a href="/standards/" class="block font-body text-[12px] text-brand-amber no-underline hover:text-brand-white transition-colors">Clean-Room vs. Standards Bridge</a>
-              <a href="/replication/" class="block font-body text-[12px] text-emerald-300 no-underline hover:text-brand-cyan transition-colors">External replication kits (18)</a>
-              <a href="/about/" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">About</a>
-              <a href="/glossary/" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">Glossary</a>
-              <a href="/faq/" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">RCE FAQ</a>
+            <div class="space-y-1">
+              {studies.map((s) => <a href={s.path} class={`${ftrLinkCls} text-brand-slate hover:text-brand-cyan`}>{s.short_title}</a>)}
+              <a href="/rce/download/" class={`${ftrLinkCls} text-brand-slate hover:text-brand-cyan`}>RCE download</a>
+              <a href="/living/" class={`${ftrLinkCls} text-brand-slate hover:text-brand-cyan`}>Figures</a>
+              <a href="/tv/" class={`${ftrLinkCls} text-brand-slate hover:text-brand-cyan`}>Research TV ({totalFilmsCount} films)</a>
+              <a href="/radio/" class={`${ftrLinkCls} text-brand-slate hover:text-brand-cyan`}>Research Radio ({radioEpisodesCount} WAI1)</a>
+              <a href="/sourcesheets/" class={`${ftrLinkCls} text-brand-amber hover:text-brand-cyan`}>Source sheets ({sourceSheetsCount} [G0–G12])</a>
+              <a href="/transcripts/" class={`${ftrLinkCls} text-brand-cyan hover:text-brand-white`}>Braille HTML transcripts ({brailleTranscriptsCount})</a>
+              <a href="/live/" class={`${ftrLinkCls} text-emerald-300 hover:text-brand-cyan`}>Research Live (Voice &amp; Video)</a>
+              <a href="/syndication/" class={`${ftrLinkCls} text-brand-slate hover:text-brand-cyan`}>Syndication (X · Medium · TikTok)</a>
+              <a href="/blueprint/" class={`${ftrLinkCls} text-brand-slate hover:text-brand-cyan`}>Planetary media blueprint v1.0</a>
+              <a href="/tutorials/" class={`${ftrLinkCls} text-brand-slate hover:text-brand-cyan`}>Interactive tutorials (22 labs)</a>
+              <a href="/liquid-silicon/" class={`${ftrLinkCls} text-brand-cyan hover:text-brand-white`}>Liquid Silicon Bridge (7 Substrates)</a>
+              <a href="/hardware-constellation/" class={`${ftrLinkCls} text-brand-amber hover:text-brand-white`}>Silicon Constellation (11 ISAs · 14 Fabrics)</a>
+              <a href="/constellation/" class={`${ftrLinkCls} text-brand-cyan hover:text-brand-white`}>Language Constellation (12,117 · N64 · Lux)</a>
+              <a href="/automation-pipelines/" class={`${ftrLinkCls} text-brand-amber hover:text-brand-white`}>Software Automation Pipelines &amp; TCO</a>
+              <a href="/standards/" class={`${ftrLinkCls} text-brand-amber hover:text-brand-white`}>Clean-Room vs. Standards Bridge</a>
+              <a href="/replication/" class={`${ftrLinkCls} text-emerald-300 hover:text-brand-cyan`}>External replication kits (24)</a>
+              <a href="/about/" class={`${ftrLinkCls} text-brand-slate hover:text-brand-cyan`}>About</a>
+              <a href="/glossary/" class={`${ftrLinkCls} text-brand-slate hover:text-brand-cyan`}>Glossary</a>
+              <a href="/faq/" class={`${ftrLinkCls} text-brand-slate hover:text-brand-cyan`}>RCE FAQ</a>
             </div>
           </div>
           <div>
             <div class="font-mono text-[10px] text-brand-gray tracking-[2px] uppercase mb-3">PDFs</div>
-            <div class="space-y-2">
-              {studies.map((s) => <a href={s.pdfPath} class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">{s.short_title}</a>)}
-              <a href="/data/" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">Data and code</a>
-              <a href="/changelog/" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">Changelog</a>
-              <a href="/opportunity-map/" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">Opportunity map</a>
-              <a href="/llms.txt" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">llms.txt</a>
-              <a href="/llms-full.txt" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">llms-full.txt</a>
-              <a href="/catalog.json" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">catalog.json</a>
-              <a href="/feed.xml" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">Atom feed</a>
-              <a href="/radio/rss.xml" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">Podcast RSS</a>
-              <a href="/feeds/medium.xml" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">Medium canonical RSS</a>
+            <div class="space-y-1">
+              {studies.map((s) => <a href={s.pdfPath} class={`${ftrLinkCls} text-brand-slate hover:text-brand-cyan`}>{s.short_title}</a>)}
+              <a href="/data/" class={`${ftrLinkCls} text-brand-slate hover:text-brand-cyan`}>Data and code</a>
+              <a href="/changelog/" class={`${ftrLinkCls} text-brand-slate hover:text-brand-cyan`}>Changelog</a>
+              <a href="/opportunity-map/" class={`${ftrLinkCls} text-brand-slate hover:text-brand-cyan`}>Opportunity map</a>
+              <a href="/llms.txt" class={`${ftrLinkCls} text-brand-slate hover:text-brand-cyan`}>llms.txt</a>
+              <a href="/llms-full.txt" class={`${ftrLinkCls} text-brand-slate hover:text-brand-cyan`}>llms-full.txt</a>
+              <a href="/catalog.json" class={`${ftrLinkCls} text-brand-slate hover:text-brand-cyan`}>catalog.json</a>
+              <a href="/feed.xml" class={`${ftrLinkCls} text-brand-slate hover:text-brand-cyan`}>Atom feed</a>
+              <a href="/radio/rss.xml" class={`${ftrLinkCls} text-brand-slate hover:text-brand-cyan`}>Podcast RSS</a>
+              <a href="/feeds/medium.xml" class={`${ftrLinkCls} text-brand-slate hover:text-brand-cyan`}>Medium canonical RSS</a>
             </div>
           </div>
           <div>
             <div class="font-mono text-[10px] text-brand-gray tracking-[2px] uppercase mb-3">Family (*.openie.dev)</div>
-            <div class="space-y-2">
-              <a href="https://openie.dev" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">OpenIE</a>
-              <a href="https://blog.openie.dev" class="block font-body text-[12px] text-brand-amber no-underline hover:text-brand-white transition-colors">Chronicle (64 Entries)</a>
-              <a href="https://blog.openie.dev/verification/" class="block font-body text-[12px] text-brand-cyan no-underline hover:text-brand-white transition-colors">Verification &amp; Errata</a>
-              <a href="https://avalanche.openie.dev" class="block font-body text-[12px] text-brand-amber no-underline hover:text-brand-white transition-colors">Avalanche (9 Rungs)</a>
-              <a href="https://stack.openie.dev" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">Stack</a>
-              <a href="https://compute.openie.dev" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">Compute</a>
-              <a href="https://synthesis.openie.dev" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">Synthesis</a>
-              <a href="https://knowledge.openie.dev" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">Knowledge</a>
-              <a href="https://database.openie.dev" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">Database &amp; Data</a>
-              <a href="https://state.openie.dev" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">State</a>
-              <a href="https://communication.openie.dev" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">Communication</a>
-              <a href="https://memory.openie.dev" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">Memory</a>
-              <a href="https://agent.openie.dev" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">Agent</a>
-              <a href="https://proof.openie.dev" class="block font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan transition-colors">Verify</a>
+            <div class="space-y-1">
+              <a href="https://openie.dev" class={`${ftrLinkCls} text-brand-slate hover:text-brand-cyan`}>OpenIE</a>
+              <a href="https://blog.openie.dev" class={`${ftrLinkCls} text-brand-amber hover:text-brand-white`}>Chronicle (64 Entries)</a>
+              <a href="https://blog.openie.dev/verification/" class={`${ftrLinkCls} text-brand-cyan hover:text-brand-white`}>Verification &amp; Errata</a>
+              <a href="https://avalanche.openie.dev" class={`${ftrLinkCls} text-brand-amber hover:text-brand-white`}>Avalanche (9 Rungs)</a>
+              <a href="https://stack.openie.dev" class={`${ftrLinkCls} text-brand-slate hover:text-brand-cyan`}>Stack</a>
+              <a href="https://compute.openie.dev" class={`${ftrLinkCls} text-brand-slate hover:text-brand-cyan`}>Compute</a>
+              <a href="https://synthesis.openie.dev" class={`${ftrLinkCls} text-brand-slate hover:text-brand-cyan`}>Synthesis</a>
+              <a href="https://knowledge.openie.dev" class={`${ftrLinkCls} text-brand-slate hover:text-brand-cyan`}>Knowledge</a>
+              <a href="https://database.openie.dev" class={`${ftrLinkCls} text-brand-slate hover:text-brand-cyan`}>Database &amp; Data</a>
+              <a href="https://state.openie.dev" class={`${ftrLinkCls} text-brand-slate hover:text-brand-cyan`}>State</a>
+              <a href="https://communication.openie.dev" class={`${ftrLinkCls} text-brand-slate hover:text-brand-cyan`}>Communication</a>
+              <a href="https://memory.openie.dev" class={`${ftrLinkCls} text-brand-slate hover:text-brand-cyan`}>Memory</a>
+              <a href="https://agent.openie.dev" class={`${ftrLinkCls} text-brand-slate hover:text-brand-cyan`}>Agent</a>
+              <a href="https://proof.openie.dev" class={`${ftrLinkCls} text-brand-slate hover:text-brand-cyan`}>Verify</a>
             </div>
           </div>
           <div>

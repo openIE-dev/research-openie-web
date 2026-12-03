@@ -101,7 +101,7 @@ const counts = foundry.counts_by_status || {};
                 <span class="font-mono text-[10px] text-red-400 uppercase block mb-0.5">Pre-Registered Kill Criterion</span>
                 <span class="text-brand-slate">{tp.kill_criterion}</span>
               </div>
-              <div class="p-2.5 rounded bg-black/30 border border-brand-amber/25">
+              <div class="p-2.5 rounded bg-brand-navy/60 border border-brand-amber/25">
                 <div class="flex flex-wrap items-center justify-between gap-2 font-mono text-[10px] text-brand-amber mb-1">
                   <span>EXECUTION RECEIPT · SHA-256: {r.receipt_sha256}</span>
                   <span>{r.baseline_ms} ms → {r.candidate_ms} ms</span>
@@ -118,7 +118,7 @@ const counts = foundry.counts_by_status || {};
             <div class="font-mono text-[10px] text-brand-gray mb-1.5">Inspired by live open-access intake:</div>
             <div class="flex flex-col gap-1">
               {(tp.inspired_by_urls || []).map((u: any) => (
-                <a href={u.url} target="_blank" rel="noopener noreferrer" class="font-mono text-[10px] text-brand-cyan no-underline hover:underline truncate block">
+                <a href={u.url} target="_blank" rel="noopener noreferrer" class="min-h-[24px] py-0.5 font-mono text-[10px] text-brand-cyan no-underline hover:underline truncate block">
                   [{u.source}] {u.title} ↗
                 </a>
               ))}

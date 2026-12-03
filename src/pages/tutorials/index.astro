@@ -360,7 +360,7 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
     <!-- Chromeless iframe header (visible only when ?embed=1&lab=<id>) -->
     <div class="tut-embed-banner">
       <span>OpenIE Interactive Lab · <strong>Predict → Break → Repair → Verify Receipt</strong></span>
-      <a id="tut-embed-open-full" href="/tutorials/" target="_blank" rel="noopener" style="color:var(--tut-cyan);text-decoration:none;font-weight:600">
+      <a id="tut-embed-open-full" href="/tutorials/" target="_blank" rel="noopener" style="color:var(--tut-cyan);text-decoration:none;font-weight:600;min-height:28px;display:inline-flex;align-items:center">
         Open Full 22-Lab Hub ↗
       </a>
     </div>
@@ -374,16 +374,7 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
         Predict. Break It. Crystallize. Verify Receipt.
       </h1>
       <p style="max-width:880px;font-size:0.96rem;line-height:1.65;margin:0 0 0.85rem">
-        Twenty-two hands-on mathematical simulations spanning biological quorum gates, cryptographically attested orchestration,
-        ten-camp digital enzymatic synthesis, total state machines, Q32.32 cross-OS lockstep, Beneš-routed LUT6 fabrics,
-        salted precomputation horizons, 64-codon Walsh-Hadamard wobble nuclei, fanless M.2 FPGA silicon envelopes,
-        multi-substrate compiled agency, the Goodhart Spec-Fidelity Barrier, Phases 1–9 SkyWater 130nm GDSII + 46,918-MOSFET SPICE Liquid Silicon &amp; KV teleportation,
-        Post-POSIX Kulisch superaccumulators + 43-PD Horizon H65 seL4 consensus, the N64 UCB v1.2.0–v1.6.0 (<code>ucb-hourglass</code> + WebGPU WGSL) &amp; Lux ~309 µs gate,
-        rail-shunt <code>FormJEPA</code> + <code>Admit_fabric(σ)</code> L1-fused schedule crystallization,
-        Six-Tier Formulaic Mastery (<code>LLM &lt; World Model &lt; Formula &lt; Compute &lt; Searchable World &lt; LUT</code>),
-        <code>ucb-cospan</code> link-time interface verification + the Lean 4.36.0 <code>N = 64</code> MDL optimum across <code>286–302</code> grammars + sub-16ms edit-time <code>LSP</code>,
-        the <code>UCB v1.5.0</code> 20-crate milestone (<code>JCR-1</code> deterministic <code>CBOR</code>, <code>24/24</code> Open Standards, <code>VAULT16</code> <code>64 KB</code> Watch SRAM &amp; <code>9/9</code> zero-bit <code>Liquid Silicon</code> targets),
-        and the <code>UCB v1.6.0</code> 21-crate capstone (<code>wai-quantum</code> <code>LRAT</code> <code>d = 3, 6</code> &amp; <code>QIR</code> Pauli-product guard, <code>64</code>-bit <code>QF_BV</code> <code>x == 734_921_107</code> needle-Trojan miter, and <code>300 K</code> Landauer-multiple 8-stratum bonding across <code>302</code> grammars).
+        Step through twenty-two hands-on browser simulations that test every claim in the catalog: predict the outcome, trigger a baseline failure, engage the verified gate, and compare live numbers against hardware receipts. Each micro-course pairs interactive parameter sliders with reproducible formulas across biological quorum circuits, compiled lookup tables, deterministic wire formats, silicon layouts, and formal basis checks.<span class="gw-builder-only"> Technical coverage spans <code>Q32.32</code> cross-OS lockstep, Bene&scaron;-routed <code>LUT6</code> fabrics, Phases 1&ndash;9 SkyWater 130nm GDSII + <code>46,918-MOSFET</code> SPICE <code>Liquid Silicon</code>, <code>43-PD</code> Horizon H65 <code>seL4</code>, <code>FormJEPA</code> + <code>Admit_fabric(&sigma;)</code> L1-fused scheduling, Six-Tier Formulaic Mastery, <code>JCR-1</code> deterministic <code>CBOR</code>, <code>VAULT16</code> <code>64 KB</code> Watch SRAM, and <code>wai-quantum</code> <code>LRAT</code> + <code>64</code>-bit <code>QF_BV</code> (<code>x == 734_921_107</code>) needle-Trojan refutation.</span>
       </p>
       <div style="display:flex;flex-wrap:wrap;gap:0.9rem;font-family:var(--font-mono);font-size:0.72rem">
         <span class="tone-amber">● Amber = Joules / ATP</span>
@@ -474,7 +465,7 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
         </div>
 
         <!-- 4-Step Guided Lesson Stepper -->
-        <div id="tut-stepper" class="tut-stepper" role="tablist" aria-label="Four-step guided lesson"></div>
+        <div id="tut-stepper" class="tut-stepper" role="group" aria-label="Four-step guided lesson"></div>
 
         <!-- 60fps HiDPI Interactive Simulation Canvas + Live Telemetry -->
         <div class="tut-canvas-card">

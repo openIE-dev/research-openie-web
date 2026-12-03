@@ -172,14 +172,14 @@ const pageDesc =
 
       <!-- 31-Language Podcast RSS Feeds (/radio/<lang>/rss.xml) + 24 kbps Opus Low-Bitrate Directory -->
       <div class="mt-4 pt-4 border-t border-brand-border/70 flex flex-col md:flex-row md:items-center justify-between gap-3">
-        <div class="flex flex-wrap items-center gap-2">
+        <div class="flex flex-wrap items-center gap-2 min-w-0">
           <label for="radio-lang-rss-select" class="font-mono text-[11px] uppercase tracking-wider text-brand-cyan font-semibold">
             🌐 {rssLangs31.length} Per-Language RSS Feeds + 24 kbps Opus:
           </label>
           <select
             id="radio-lang-rss-select"
             aria-label="Choose a per-language Podcast RSS feed"
-            class="font-mono text-xs px-2.5 py-1.5 rounded-lg bg-[#0b1020] border border-brand-border text-brand-white"
+            class="max-w-full w-full sm:w-auto truncate font-mono text-xs px-2.5 py-1.5 min-h-[34px] rounded-lg bg-brand-navy border border-brand-border text-brand-white"
           >
             {rssLangs31.map((lg) => (
               <option value={lg.radio_rss_url || `/radio/${lg.code}/rss.xml`} data-exists={String(Boolean(lg.radio_rss_exists))}>
@@ -190,7 +190,7 @@ const pageDesc =
           <button
             id="radio-copy-lang-rss"
             type="button"
-            class="font-mono text-[11px] px-2.5 py-1.5 rounded-lg border border-brand-amber/45 text-brand-amber bg-brand-amber/10 hover:bg-brand-amber/20 cursor-pointer"
+            class="min-h-[32px] inline-flex items-center font-mono text-[11px] px-2.5 py-1.5 rounded-lg border border-brand-amber/45 text-brand-amber bg-brand-amber/10 hover:bg-brand-amber/20 cursor-pointer"
           >
             Copy Feed URL
           </button>
@@ -202,12 +202,12 @@ const pageDesc =
           {liveRssLangs.slice(0, 8).map((lg) => (
             <a
               href={lg.radio_rss_url}
-              class="px-2 py-0.5 rounded border border-brand-cyan/35 bg-brand-cyan/10 text-brand-cyan no-underline hover:bg-brand-cyan/20"
+              class="inline-flex items-center min-h-[28px] px-2.5 py-1 rounded border border-brand-cyan/35 bg-brand-cyan/10 text-brand-cyan no-underline hover:bg-brand-cyan/20"
             >
               {lg.code} RSS
             </a>
           ))}
-          <a href="/transcripts/#radio-transcripts" class="px-2 py-0.5 rounded border border-brand-border text-brand-light no-underline hover:border-brand-amber">
+          <a href="/transcripts/#radio-transcripts" class="inline-flex items-center min-h-[28px] px-2.5 py-1 rounded border border-brand-border text-brand-light no-underline hover:border-brand-amber">
             {episodes.length} Braille Transcripts →
           </a>
         </div>
@@ -288,11 +288,11 @@ const pageDesc =
         rightWrap.className = 'flex items-center gap-2';
         var ssLink = document.createElement('a');
         ssLink.href = ssHref;
-        ssLink.className = 'text-brand-amber no-underline hover:underline font-semibold';
+        ssLink.className = 'inline-flex items-center min-h-[26px] py-0.5 text-brand-amber no-underline hover:underline font-semibold';
         ssLink.textContent = 'Source Sheet ↗';
         var brLink = document.createElement('a');
         brLink.href = brHref;
-        brLink.className = 'text-brand-cyan no-underline hover:underline';
+        brLink.className = 'inline-flex items-center min-h-[26px] py-0.5 text-brand-cyan no-underline hover:underline';
         brLink.textContent = 'Braille';
         rightWrap.appendChild(ssLink);
         rightWrap.appendChild(brLink);
@@ -326,14 +326,14 @@ const pageDesc =
       opusDeckLink = document.createElement('a');
       opusDeckLink.id = 'deck-opus-link';
       opusDeckLink.setAttribute('download', '');
-      opusDeckLink.className = 'hidden font-mono text-[11px] px-2.5 py-1.5 rounded border border-emerald-400/45 bg-emerald-500/10 text-emerald-300 no-underline hover:bg-emerald-500/20 text-center';
+      opusDeckLink.className = 'hidden inline-flex items-center min-h-[30px] font-mono text-[11px] px-2.5 py-1.5 rounded border border-emerald-400/45 bg-emerald-500/10 text-emerald-300 no-underline hover:bg-emerald-500/20 text-center';
       opusDeckLink.textContent = '.opus (24k)';
       wrap.appendChild(opusDeckLink);
 
       waiDeckLink = document.createElement('a');
       waiDeckLink.id = 'deck-wai-link';
       waiDeckLink.setAttribute('download', '');
-      waiDeckLink.className = 'font-mono text-[11px] px-2.5 py-1.5 rounded border border-brand-cyan/40 bg-brand-cyan/10 text-brand-cyan no-underline hover:bg-brand-cyan/20 text-center';
+      waiDeckLink.className = 'inline-flex items-center min-h-[30px] font-mono text-[11px] px-2.5 py-1.5 rounded border border-brand-cyan/40 bg-brand-cyan/10 text-brand-cyan no-underline hover:bg-brand-cyan/20 text-center';
       waiDeckLink.textContent = '.wai';
       wrap.appendChild(waiDeckLink);
 
@@ -341,7 +341,7 @@ const pageDesc =
       commonsDeckLink.id = 'deck-commons-link';
       commonsDeckLink.target = '_blank';
       commonsDeckLink.rel = 'noopener noreferrer';
-      commonsDeckLink.className = 'font-mono text-[11px] px-2.5 py-1.5 rounded border border-brand-amber/35 bg-brand-amber/10 text-brand-amber no-underline hover:bg-brand-amber/20 text-center';
+      commonsDeckLink.className = 'inline-flex items-center min-h-[30px] font-mono text-[11px] px-2.5 py-1.5 rounded border border-brand-amber/35 bg-brand-amber/10 text-brand-amber no-underline hover:bg-brand-amber/20 text-center';
       commonsDeckLink.textContent = 'Commons ↗';
       wrap.appendChild(commonsDeckLink);
     }
@@ -514,7 +514,7 @@ const pageDesc =
       a.href = corr.top_citation_url || corr.top_commons_permalink || 'https://scholar.askdavidc.ai';
       a.target = '_blank';
       a.rel = 'noopener noreferrer';
-      a.className = 'inline-flex items-center gap-1 font-mono text-[10px] px-2 py-0.5 rounded border border-brand-cyan/35 bg-brand-cyan/10 text-brand-cyan no-underline hover:bg-brand-cyan/20';
+      a.className = 'inline-flex items-center gap-1 min-h-[26px] font-mono text-[10px] px-2 py-0.5 rounded border border-brand-cyan/35 bg-brand-cyan/10 text-brand-cyan no-underline hover:bg-brand-cyan/20';
       a.textContent = '§6 Commons (' + (corr.hit_count || 0) + ' hits) ↗';
       if (corr.top_statement_excerpt) a.title = corr.top_statement_excerpt;
       return a;

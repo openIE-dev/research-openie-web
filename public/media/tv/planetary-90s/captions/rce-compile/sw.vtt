@@ -1,26 +1,26 @@
 WEBVTT
-NOTE OpenIE Planetary 90s v1.0 — rce-compile (sw) · microsoft-edge-neural
+NOTE OpenIE Planetary 90s v1.0 — rce-compile (sw) · Repaired Scientific Translation
 
 1
-00:00:00.120 --> 00:00:17.427
-<v Narrator>Kwanza, compilers halisi kuvunja sheria yoyote moja maelezo, hivyo utafiti huu inaelezea yardstick sehemu saba badala yake. Pili, optimization compiler juu huteketeza nishati upfront kwamba kamwe kulipa nyuma katika asilimia thelathini ya mipango ya mtihani.
+00:00:00.320 --> 00:00:15.332
+[key chime: seven-part compiler check starts] <v Narrator>Kwanza, vikusanyaji halisi huvunja sheria yoyote moja ya maelezo, hivyo utafiti huu unafafanua kipimo cha sehemu saba badala yake. Pili, uboreshaji wa juu zaidi wa kikusanyaji hutumia nishati ya awali ambayo hailipi tena kwenye asilimia 30 ya programu za majaribio.
 
 2
-00:00:17.507 --> 00:00:26.389
-<v Narrator>Tatu, fingerprinting kanuni na nafasi ya kubadilika reuses inajenga na sifuri mix-ups, kukata Rust kukusanya nishati nne hundredfold.
+00:00:15.832 --> 00:00:24.406
+[low pulse: build energy horizon tracked] <v Narrator>Tatu, kuweka alama ya kidijitali kwenye msimbo kwa nafasi ya kigezo hutumia tena miundo bila mchanganyiko wowote, na kupunguza nishati ya kukusanya Rust mara 400.
 
 3
-00:00:26.469 --> 00:00:46.539
-<v Narrator>Sisi kupima madai ya kufuta-ya kwamba kila compiler hupunguza fomu canonical wakati kufuatilia nishati na kudumisha maana-kukabiliana kumi na mbili familia halisi compiler. Katika mazoezi, hakuna tracks joules, hakuna hashes jina-free code, na fuzzers otomatiki wamegundua maelfu ya C bugs compiler.
+00:00:24.906 --> 00:00:42.841
+[lock tone: position-indexed cache hit] <v Narrator>Tulijaribu dai pana—kwamba kila kikusanyaji hushusha maumbo sanifu huku kikifuatilia nishati na kuhifadhi maana—dhidi ya familia 12 za vikusanyaji halisi. Kivitendo, hakuna kinachofuatilia juli, hakuna kinachoheshi msimbo usio na majina, na zana za kiotomatiki za kupima hitilafu zimefichua maelfu ya kasoro kwenye vikusanyaji vya C.
 
 4
-00:00:46.619 --> 00:01:06.284
-<v Narrator>Kupumzika kukusanya kama sehemu saba kiwango inaruhusu sisi kupima payback halisi maono katika kernels ishirini na kumi na tano toolchain ngazi: optimized C beats Python baada ya ishirini na nne mia tisa tisini mbio, wakati kushiriki Rust runtime maktaba kukatwa kujenga nishati mara ishirini.
+00:00:43.341 --> 00:01:00.384
+<v Narrator>Kufafanua upya ukusanyaji kama kiwango cha sehemu saba hutuwezesha kupima mipaka kamili ya marejesho ya nishati kwenye viini 20 na ngazi 15 za zana: C iliyoboreshwa huishinda Python baada ya mizunguko 2,490, huku maktaba shirikishi za wakati wa utekelezaji za Rust zikipunguza nishati ya ujenzi mara 20.
 
 5
-00:01:06.364 --> 00:01:26.771
-<v Narrator>Tu kufuta majina ya kutofautiana kusababisha mia hamsini hatari cache migongano wakati wote vigezo mbili swapped majukumu. Kubadilisha majina na De Bruijn nafasi za kufunga hit sifuri mechi uongo katika mutants mia tano kuthibitishwa na kukatwa joto C na Rust rebuilds hadi mia nne arobaini na nane mara.
+00:01:00.884 --> 00:01:18.984
+<v Narrator>Kufuta tu majina ya vigezo kulisababisha migongano hatari 150 ya hifadhi ya muda kila vigezo viwili vilipobadilishana majukumu. Kubadilisha majina kwa nafasi za ufungaji za De Bruijn kulipata makosa sifuri kwenye vibadala 500 vilivyothibitishwa na kupunguza ujenzi upya wa C na Rust hadi mara 448.
 
 6
-00:01:26.851 --> 00:01:37.890
-<v Narrator>Kila kipande cha ubongo kina shughuli zake za kawaida, lakini kila seli ya mwili ina kazi yake maalumu na hakuna kiungo kinachoweza kudhibitisha kazi zote za ubongo.
+00:01:19.484 --> 00:01:29.440
+<v Narrator>Takwimu zote za nishati zinatokana na kaunta za ndani za kichakataji cha Linux badala ya mita ya nje ya ukutani ya wati, na kila nukuu ya nje hubeba beji wazi ya uthibitisho.

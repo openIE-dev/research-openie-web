@@ -118,15 +118,15 @@ const clsCounts = radar.counts_by_classification || {};
               {it.rationale}
             </p>
 
-            <div class="p-2.5 rounded-lg bg-black/25 border border-brand-border font-mono text-[10px] text-brand-light mb-3">
+            <div class="p-2.5 rounded-lg bg-brand-navy/60 border border-brand-border font-mono text-[10px] text-brand-light mb-3">
               <span class="text-brand-amber">Telemetry &amp; Null Audit:</span> {it.telemetry_audit.audit_summary}
             </div>
           </div>
 
           <div class="flex flex-wrap items-center gap-1.5 pt-2 border-t border-brand-border">
-            <span class="font-mono text-[10px] text-brand-gray mr-1">OpenIE links:</span>
+            <span class="font-mono text-[10px] text-brand-gray me-1">OpenIE links:</span>
             {(it.matched_openie_studies || []).map((ms: any) => (
-              <a href={ms.path} class="font-mono text-[10px] px-2 py-0.5 rounded border border-brand-cyan/25 bg-brand-cyan/5 text-brand-cyan no-underline hover:bg-brand-cyan/15">
+              <a href={ms.path} class="inline-flex items-center min-h-[26px] font-mono text-[10px] px-2 py-0.5 rounded border border-brand-cyan/25 bg-brand-cyan/5 text-brand-cyan no-underline hover:bg-brand-cyan/15">
                 {ms.short_title}
               </a>
             ))}

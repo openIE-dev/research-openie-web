@@ -1,26 +1,26 @@
 WEBVTT
-NOTE OpenIE Planetary 90s v1.0 — deterministic-null (sw) · microsoft-edge-neural
+NOTE OpenIE Planetary 90s v1.0 — deterministic-null (sw) · Repaired Scientific Translation
 
 1
-00:00:00.120 --> 00:00:16.368
-<v Narrator>Kwanza, wengi AI vigezo kuvuka sifuri-mfano kundi la kudhibiti kwamba vipimo nini rahisi lookup tayari ufumbuzi. Pili, juu ya bounded hisabati na database majukumu, frozen tabaka lookup alicheza wingu AI katika tisa ya vipimo kumi.
+00:00:00.320 --> 00:00:14.882
+[key chime: zero-model lookup resolves control task] <v Narrator>Kwanza, vipimo vingi vya akiliunde huruka kikundi cha udhibiti kisicho na mfumo kinachopima kile ambacho utafutaji rahisi tayari unatatua. Pili, kwenye kazi zenye mipaka za hesabu na hifadhidata, jedwali lililogandishwa la kutafuta lililingana na akiliunde ya mawinguni kwenye majaribio 9 kati ya 10.
 
 2
-00:00:16.448 --> 00:00:25.415
-<v Narrator>Tatu, juu ya wazi coding kazi AI kilio mbele, wakati caching kuthibitishwa majibu kukatwa kurudia nishati pointi tatu mara sita.
+00:00:15.382 --> 00:00:23.382
+[low pulse: microjoule shunt baseline] <v Narrator>Tatu, kwenye kazi wazi za uandishi wa programu akiliunde iliongoza mbele, huku kuhifadhi majibu yaliyothibitishwa kukipunguza nishati ya marudio mara 3.6.
 
 3
-00:00:25.495 --> 00:00:44.500
-<v Narrator>Kama mbili mia moja bilioni-parameter mifano wote alama asilimia tisini na tisa juu ya muundo benchmark, alifanya ama moja kweli haja ya mtandao wa neva wakati wa uamuzi? Bila sifuri-mfano kudhibiti kundi katika mtihani huo huo halisi, hakuna mtu anaweza kusema tofauti.
+00:00:23.882 --> 00:00:37.954
+[lock tone: bit-exact replay verified] <v Narrator>Iwapo mifumo miwili yenye vigezo bilioni mia moja inapata asilimia 99 kwenye kipimo kilichopangwa, je, mmojawapo ulihitaji kweli mtandao wa neva wakati wa kufanya uamuzi? Bila kikundi cha udhibiti kisicho na mfumo kwenye mtihani huohuo, hakuna anayeweza kutambua tofauti hiyo.
 
 4
-00:00:44.580 --> 00:01:04.998
-<v Narrator>Sisi kujengwa hatua nane integer lookup meza iliyothibitishwa bit-kwa-bit juu ya Rust, Go, Python, Julia, na C plus plus, kisha anchored alama za vidole yake digital juu ya umma Bitcoin kalenda ushahidi kabla ya umma randomness beacons ilizalisha elfu nne thelathini safi held-out matatizo.
+00:00:38.454 --> 00:00:54.882
+<v Narrator>Tulijenga jedwali la utafutaji la nambari kamili la hatua nane lililothibitishwa biti-kwa-biti kwenye Rust, Go, Python, Julia, na C++, kisha tukafunga alama zake za kidijitali kwenye uthibitisho wa kalenda ya umma ya Bitcoin kabla ya minara ya umma ya nasibu kuzalisha maswali mapya 4,030 yaliyotengwa kwa majaribio.
 
 5
-00:01:05.078 --> 00:01:21.962
-<v Narrator>Katika miaka ya 1980, utafiti wa kisayansi ulionyesha kuwa viwango vya juu vya homoni za kuchochea misuli na homoni za kuchochea tezi zilihusishwa na kiwango cha chini cha maambukizi ya VVU katika watu waliokuwa na umri wa miaka 25 hadi 44.
+00:00:55.382 --> 00:01:11.222
+<v Narrator>Katika matatizo 2,840 yenye mipaka ya hesabu na hifadhidata, mifumo ya mawinguni ilishinda jedwali lililogandishwa kwenye misemo ya wateja isiyoorodheshwa pekee, lakini ikaruka mbele kwa alama za asilimia 44 hadi 95 kwenye vipimo vinne vya uhandisi wa programu vilivyoandikwa nje.
 
 6
-00:01:22.042 --> 00:01:34.190
-<v Narrator>Wakati wa kugundua ugonjwa huu, vipimo vya damu hufanywa ili kubaini kiwango cha sukari ya damu na kwa kawaida kipimo hiki kinapimwa katika miezi 3 hadi 9 baada ya kuzaliwa.
+00:01:11.722 --> 00:01:21.953
+<v Narrator>Pale marekebisho mapya ya neva yaliyothibitishwa yanapoandikwa tena kwenye hifadhi ya kutafuta, mizigo halisi ya kazi yenye marudio hupunguza miito inayojirudia ya mifumo na nishati ya chipu ya ndani kwa mara 3.59.

@@ -1,0 +1,1356 @@
+{
+  "schema": "openie.planetary.sourcesheets_index.v1",
+  "generated_at": "2026-12-02T02:00:00Z",
+  "studies_count": 41,
+  "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+  "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+  "synthetic_media_provenance": {
+    "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+    "gb_45438_2025_aigc": {
+      "label": "1",
+      "content_producer": "OpenIE Research Studio",
+      "produce_id": "sourcesheets-index"
+    },
+    "perth_or_wai1_attested": true
+  },
+  "gates_definition": [
+    {
+      "gate": "G0",
+      "name": "Primary Artifact & Commit Lock",
+      "check": "Frozen git commit + SHA-256/BLAKE3 paper & receipt pin + claim-ledger.json status-word licence check"
+    },
+    {
+      "gate": "G1",
+      "name": "Structured Source-Sheet Extraction",
+      "check": "Every spoken takeaway mapped 1:1 to primary paper section, figure/table, and orthogonal energy class"
+    },
+    {
+      "gate": "G2",
+      "name": "ISO 24495-1:2023 Plain-Language Script Gate",
+      "check": "3-point plain-word opening across 15s/45s/90s/180s; zero unexplained acronyms; 5-reader panel protocol queued"
+    },
+    {
+      "gate": "G3",
+      "name": "W3C COGA 8-Objective & Easy-Read Gate",
+      "check": "One idea per sentence + Mulberry & Tawasol (CC BY-SA 4.0) AAC symbol mappings; zero embedded NC pictograms"
+    },
+    {
+      "gate": "G4",
+      "name": "Clean-Licence Open-Weight MT Gate",
+      "check": "Apache-2.0 MADLAD-400 translation pipeline; zero CC-BY-NC MT/TTS weights in published outputs"
+    },
+    {
+      "gate": "G5",
+      "name": "Dual Neural Semantic & Round-Trip Gate",
+      "check": "LaBSE + multilingual-e5 cosine + back-translation chrF++ >= 38.0 with 2-strike automatic quarantine"
+    },
+    {
+      "gate": "G6",
+      "name": "Numerical & Energy-Class Invariance Gate",
+      "check": "numbers_exact == true; measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered never summed or cross-ratioed"
+    },
+    {
+      "gate": "G7",
+      "name": "Broadcast Loudness & Low-Bitrate Codec Gate",
+      "check": "-16 LUFS stereo AAC (.m4a), -14 LUFS 9:16 vertical MP4, <1 MB mobile MP4, and 24 kbps Opus"
+    },
+    {
+      "gate": "G8",
+      "name": "Independent ASR Round-Trip Verifier",
+      "check": "Whisper-large-v3-turbo (MIT) independent transcription WER & spoken-number match"
+    },
+    {
+      "gate": "G9",
+      "name": "Multimodal Accessibility Gate",
+      "check": "WCAG 2.2 AA captions, Voiced AD (.ad.m4a + .ad-mix.m4a), Surrey Accessible Cues, and zero-table Braille HTML"
+    },
+    {
+      "gate": "G10",
+      "name": "Media Production J/min Metering Gate",
+      "check": "Per-variant production J/min stamped by orthogonal evidence class (Thor INA238 / KV260 INA260 measured_j vs L4 reported_j vs unmetered)"
+    },
+    {
+      "gate": "G11",
+      "name": "Cryptographic WAI1 & Ed25519 Signature",
+      "check": "Deterministic BLAKE3-256 content digest + Ed25519 signature under Signed Provenance · Self-Checked"
+    },
+    {
+      "gate": "G12",
+      "name": "Open-Archive & Multi-Channel Readiness",
+      "check": "CC-BY-4.0 media + CC0-1.0 metadata, Zenodo IsVariantFormOf/IsTranslationOf, IA + Wikimedia Commons, YouTube auto-dub OFF, TikTok source-sheet link"
+    }
+  ],
+  "studies": [
+    {
+      "study_slug": "from-ephemeral-inference-to-compiled-agency",
+      "title": "From Ephemeral Inference to Compiled Agency: A Position Paper on Verifiable, Energy-Accounted Computing",
+      "short_title": "From Ephemeral Inference to Compiled Agency",
+      "category": "Hardware, Silicon & OS",
+      "paper_path": "/syndication/medium/from-ephemeral-inference-to-compiled-agency/",
+      "figures_path": "/living/compiled-agency/",
+      "headline_metric": "26.58× Kria & 16.26× Thor Shunt Cascade Cut · 81.86× Float Unpack Tax (@ cb5b641)",
+      "energy_tier": "Board Power Sensor (DC Shunts)",
+      "evidence_class": "measured_j",
+      "claims_count": 5,
+      "variants_count": 105,
+      "voiced_15s_langs": 27,
+      "voiced_90s_langs": 25,
+      "blake3_hex": "23497c26f004ced8d59540b5e9470211d3e1452e9a963c0a00cf9f2be449a424",
+      "ed25519_signature": "d7876f871711ccdc1066e47cf5c9bf5a304e9d78160c715d90f911c7b3c38e89d1926ba47395df06ae99fe721ab59c8dcc87abe6eb831462691eb65641e50e00",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "from-ephemeral-inference-to-compiled-agency"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/from-ephemeral-inference-to-compiled-agency.json",
+      "page_url": "/sourcesheets/from-ephemeral-inference-to-compiled-agency/",
+      "braille_url": "/transcripts/from-ephemeral-inference-to-compiled-agency/"
+    },
+    {
+      "study_slug": "universal-coding-basis",
+      "title": "The 64-Element Minimum Basis Nucleus (N64) and Neutral Deterministic Design Control Plane (Lux): Irreducible Software Generators, Spec-Isolated Mutant Crucibles, and Sub-Millisecond UI Verification",
+      "short_title": "Universal Coding Basis v1.2.0 (17 Crates, 286 Grammars & N=64 MDL)",
+      "category": "Reality Code Engine",
+      "paper_path": "/papers/universal-coding-basis/",
+      "figures_path": "/constellation/",
+      "headline_metric": "UCB v1.2.0 (17 Crates · 286 Grammars · N=64 17,920-Bit MDL Proof · <16 ms LSP) · JouleDB v0.36",
+      "energy_tier": "Board Shunt, N=64 MDL Proof & Sub-16ms LSP",
+      "evidence_class": "measured_j",
+      "claims_count": 5,
+      "variants_count": 7,
+      "voiced_15s_langs": 1,
+      "voiced_90s_langs": 1,
+      "blake3_hex": "84a36d07c87d94e7b955479ed93f5aaba37077e7c8025c127782ba3d67c2372e",
+      "ed25519_signature": "88227ac3c8e8798aa34557444fbfa1d0ecd46f17589a547f006444f14b160476371011f45c09e90ae494fd0399bcddbd23dddebe0e5c4043f5587cdaa9dab808",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "universal-coding-basis"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/universal-coding-basis.json",
+      "page_url": "/sourcesheets/universal-coding-basis/",
+      "braille_url": "/transcripts/universal-coding-basis/"
+    },
+    {
+      "study_slug": "ideal-language-derivation",
+      "title": "The Prototypical Ideal Language: A Derived Formula and Multi-Strategy Research Plan",
+      "short_title": "The Prototypical Ideal Language",
+      "category": "Foundations & Thermodynamics",
+      "paper_path": "/papers/ideal-language-derivation/",
+      "figures_path": "/constellation/",
+      "headline_metric": "10 Core Primitives (6/6 Tracks) · 64/64 Holdouts · Candidate Open",
+      "energy_tier": "Chip Energy Counter",
+      "evidence_class": "reported_j",
+      "claims_count": 4,
+      "variants_count": 7,
+      "voiced_15s_langs": 1,
+      "voiced_90s_langs": 1,
+      "blake3_hex": "a17723b2f6992c32cd2205a6a0ffbacae25da258bdc26b4bf018035f70b10f4e",
+      "ed25519_signature": "eb37583cb94ed86eeafd94db156053c5f2446b2158fec366424478143c69fe866442d8e5bfe6dfc7fcefdfaa6fd895e3921af3739557595a988de34bd8024b0e",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "ideal-language-derivation"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/ideal-language-derivation.json",
+      "page_url": "/sourcesheets/ideal-language-derivation/",
+      "braille_url": "/transcripts/ideal-language-derivation/"
+    },
+    {
+      "study_slug": "residual-fabric-utilization",
+      "title": "After the Language-to-Machine Mapping Closes: Residual Fabric Utilization, Gear-Leakage Accounting, and Workload Break-Even Falsifiers",
+      "short_title": "Residual Fabric Utilization: R1–R5 v1.2, 12.226 J FormJEPA & Prop E4",
+      "category": "Foundations & Thermodynamics",
+      "paper_path": "/papers/residual-fabric-utilization/",
+      "figures_path": "/constellation/",
+      "headline_metric": "ucb-fabric v1.2 (22 Fabrics · 1 kHz Gate) · 12.226 J Thor Schedule · Prop E4 3/384 (0.78%) Cold PRs",
+      "energy_tier": "Board Shunt & Break-Even Ledger",
+      "evidence_class": "measured_j",
+      "claims_count": 5,
+      "variants_count": 7,
+      "voiced_15s_langs": 1,
+      "voiced_90s_langs": 1,
+      "blake3_hex": "fd5d2581035e1d9630b21b8c9a7bdca722f59db93103b73e1fc6f2da8c4f060c",
+      "ed25519_signature": "3f51df48125c07beb7905a91ffed97260502b2478a4439671399ce709070f293f879020c8629db0877332260043aca156eb429b15346d4ae1bacc5e7ed6ad701",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "residual-fabric-utilization"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/residual-fabric-utilization.json",
+      "page_url": "/sourcesheets/residual-fabric-utilization/",
+      "braille_url": "/transcripts/residual-fabric-utilization/"
+    },
+    {
+      "study_slug": "liquid-silicon",
+      "title": "From Virtual Silicon to Liquid Silicon: Confluent Morphisms, Live Mill-Core Solidification, and Future-Present Causal Speculation",
+      "short_title": "Liquid Silicon Phase 9: 46,918-MOSFET SPICE & 5-Vendor Quorum",
+      "category": "Hardware, Silicon & OS",
+      "paper_path": "/papers/liquid-silicon/",
+      "figures_path": "/living/compiled-agency/",
+      "headline_metric": "46,918-MOSFET SKY130A SPICE (498eb273…) · 5-Vendor 2-Fault Quorum · 161.6M× Bonsai->SLS · 2^64 QF_BV",
+      "energy_tier": "Board Shunt, 5-Vendor GPU & Post-Layout SPICE",
+      "evidence_class": "measured_j",
+      "claims_count": 5,
+      "variants_count": 7,
+      "voiced_15s_langs": 1,
+      "voiced_90s_langs": 1,
+      "blake3_hex": "1a0ea4f1f4f6f5a7c99e5bbdcd4b05ba261ea6ed880290369b15cd98bb8a0686",
+      "ed25519_signature": "f44537b1581362880ae8b4325e1c2a8e465a205394b8d70c202175d70ac9e7703e11079e749a0aefe05474d9785060167df9a44ebc8970f92aab7644936af605",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "liquid-silicon"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/liquid-silicon.json",
+      "page_url": "/sourcesheets/liquid-silicon/",
+      "braille_url": "/transcripts/liquid-silicon/"
+    },
+    {
+      "study_slug": "post-posix-single-level-store",
+      "title": "Post-POSIX Single-Level Stores and Contained Capability Kernels: Breaking the Byte-Stream Deserialization Tax and Ambient-Authority Agent Loops",
+      "short_title": "Post-POSIX Single-Level Store & Cinder",
+      "category": "Hardware, Silicon & OS",
+      "paper_path": "/papers/post-posix-single-level-store/",
+      "figures_path": "/living/satb-harness/",
+      "headline_metric": "2.92–5.07 ns SLS Bind (31,532×) · 17.09× Thor INA238 Cut · +0 Ring-0 LoC",
+      "energy_tier": "Board Power Sensor (Thor INA238)",
+      "evidence_class": "measured_j",
+      "claims_count": 4,
+      "variants_count": 7,
+      "voiced_15s_langs": 1,
+      "voiced_90s_langs": 1,
+      "blake3_hex": "3fb34a1281e38f3acaed4b0a04a1b891c41cb797c1fb73fbebfdb340f8c410e6",
+      "ed25519_signature": "02d571292bfc56a863f3420c9122a34db6e09ded4776df4f2f8a12eeb7215dc7b5f3478258f6bf2e563fc0a8afa78964efe2ca6a8e83c8cf4ee4d28c91f59702",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "post-posix-single-level-store"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/post-posix-single-level-store.json",
+      "page_url": "/sourcesheets/post-posix-single-level-store/",
+      "braille_url": "/transcripts/post-posix-single-level-store/"
+    },
+    {
+      "study_slug": "numeric-regime-reconciliation",
+      "title": "Where Anti-Float and Pro-Float Dogmas Fail: A Four-Regime Numeric Discipline, Systolic Tile Exactness, and Kulisch 4,352-Bit Energy Ledgers",
+      "short_title": "Four-Regime Numerics & Kulisch Ledgers",
+      "category": "Foundations & Thermodynamics",
+      "paper_path": "/papers/numeric-regime-reconciliation/",
+      "figures_path": "/living/lut-adapt/",
+      "headline_metric": "1.18× LUT6 L2-Spill vs 4.75× FPU Batch · K≤512 Exact · 4,352b Kulisch",
+      "energy_tier": "Board Shunt & Chip Counters",
+      "evidence_class": "measured_j",
+      "claims_count": 4,
+      "variants_count": 7,
+      "voiced_15s_langs": 1,
+      "voiced_90s_langs": 1,
+      "blake3_hex": "652bee35dd6035cfb913cf4751079b0afc2ea815bda796e458ffd27539841095",
+      "ed25519_signature": "37cdc70fe646f7d787a9e87b127593ed48a5e4773d0d2a65a8b552aaa3a34e0c35caa54cf076b9387e9951fa2d18e851bb8878c1d7d41c9cbdf890963061020e",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "numeric-regime-reconciliation"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/numeric-regime-reconciliation.json",
+      "page_url": "/sourcesheets/numeric-regime-reconciliation/",
+      "braille_url": "/transcripts/numeric-regime-reconciliation/"
+    },
+    {
+      "study_slug": "sel4-heterogeneous-hil-consensus",
+      "title": "Zero-Write Hardware-in-the-Loop Consensus Under seL4: Six-Engine QCM6490 Lockstep, Encrypted Dual-Ethos-U55 XIP, and Layer-2 Precision Time",
+      "short_title": "Horizon H65: 43-PD seL4, Zero-Copy QnnMem & DWMAC4 TSN",
+      "category": "Hardware, Silicon & OS",
+      "paper_path": "/papers/sel4-heterogeneous-hil-consensus/",
+      "figures_path": "/standards/",
+      "headline_metric": "43-PD seL4 (744/744 Rounds · Slot Q) · QnnMem 2.09× (0x88CF) · DWMAC4 TSN (0x88D0) · 189 Proofs",
+      "energy_tier": "Board PMIC, Hardware TSN & seL4 Cinder Ledger",
+      "evidence_class": "measured_j",
+      "claims_count": 5,
+      "variants_count": 7,
+      "voiced_15s_langs": 1,
+      "voiced_90s_langs": 1,
+      "blake3_hex": "2b7531072f7e244f610a9e4800f67b7dabf9a128b3a5af48c4d02fd5865a86ca",
+      "ed25519_signature": "7693973bc6e5eda0cbc0b0e5fa3d551f62d91beaa2956890b755a53aebd764f316f1616fff57dae8ebb38dd34fd767a38eff54234c7e8a0cd6ba9ff759bf3201",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "sel4-heterogeneous-hil-consensus"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/sel4-heterogeneous-hil-consensus.json",
+      "page_url": "/sourcesheets/sel4-heterogeneous-hil-consensus/",
+      "braille_url": "/transcripts/sel4-heterogeneous-hil-consensus/"
+    },
+    {
+      "study_slug": "isa-agnostic-computing",
+      "title": "ISA-Agnostic Computing Beyond the x86 and Arm Duopoly: Eleven-Architecture Bit-Invariance Across Endianness, Word Width, and Open Vector Fabrics",
+      "short_title": "Eleven-ISA Bit-Invariance Beyond Duopoly",
+      "category": "Hardware, Silicon & OS",
+      "paper_path": "/papers/isa-agnostic-computing/",
+      "figures_path": "/constellation/",
+      "headline_metric": "11 ELF/Mach-O Targets · {32b,64b}×{LSB,MSB} · 0-Bit Drift (840d67d0...)",
+      "energy_tier": "Multi-ISA Execution & Host Counters",
+      "evidence_class": "reported_j",
+      "claims_count": 4,
+      "variants_count": 7,
+      "voiced_15s_langs": 1,
+      "voiced_90s_langs": 1,
+      "blake3_hex": "b3757f60ccac361857c13463d7abd6f49828403ba6e995aeb301a5f28d897ad1",
+      "ed25519_signature": "52780613357f0cc787a150ef57478c54637cfb5f4bac3c4c5b21e11af53ba5904c025431a8d467612dc2ccc71076498fc4992614721ebfc365a6e0038ff4e407",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "isa-agnostic-computing"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/isa-agnostic-computing.json",
+      "page_url": "/sourcesheets/isa-agnostic-computing/",
+      "braille_url": "/transcripts/isa-agnostic-computing/"
+    },
+    {
+      "study_slug": "rust-to-lean-six-kernel-extraction",
+      "title": "Closing the Specification-to-Binary Trust Gap: Zero-Axiom Rust-to-Lean Functional Extraction and Six-Kernel Proof Replay",
+      "short_title": "Zero-Axiom Rust-to-Lean, 6-Kernel Replay & Wave-12 Proofs",
+      "category": "Reality Code Engine",
+      "paper_path": "/papers/rust-to-lean-six-kernel-extraction/",
+      "figures_path": "/living/rce-compile/",
+      "headline_metric": "7 Charon+Aeneas MIR Proofs · 6/6 Kernels · 20 Liquid Lean + 6 Kani · 189 H65 · N=64 MDL rfl",
+      "energy_tier": "Formal Extraction, Kani CBMC & 6-Kernel Proof",
+      "evidence_class": "unmetered",
+      "claims_count": 4,
+      "variants_count": 7,
+      "voiced_15s_langs": 1,
+      "voiced_90s_langs": 1,
+      "blake3_hex": "98728f135c64da9a2bffe0a122697765a2e9ce499a65be974e7b12dcc8d599a3",
+      "ed25519_signature": "33729d42428b33ebbf8bd5af7a49e64bd884c4eb40cb705174aa9899fe15e7faf1ba94463ea532d609ff224962604cb2bae6ad99ef4c2f7f386957cdad4fd105",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "rust-to-lean-six-kernel-extraction"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/rust-to-lean-six-kernel-extraction.json",
+      "page_url": "/sourcesheets/rust-to-lean-six-kernel-extraction/",
+      "braille_url": "/transcripts/rust-to-lean-six-kernel-extraction/"
+    },
+    {
+      "study_slug": "software-automation-pipelines",
+      "title": "Pipelines for Software Development & Maintenance Automation: Goal First, Substrate as Choice",
+      "short_title": "Software Automation: Goal First, UCB v1.2 & Proposition E4",
+      "category": "Reality Code Engine",
+      "paper_path": "/papers/software-automation-pipelines/",
+      "figures_path": "/automation-pipelines/",
+      "headline_metric": "Prop E4: 3/384 (0.78%) Cold Brownfield PRs vs 81.7% Structured · UCB v1.2 (286 Grammars) · JouleDB v0.36",
+      "energy_tier": "Board Shunt & Chip Counters",
+      "evidence_class": "reported_j",
+      "claims_count": 4,
+      "variants_count": 7,
+      "voiced_15s_langs": 1,
+      "voiced_90s_langs": 1,
+      "blake3_hex": "558456720fe58b8258ec7acae4bcf9403abc73654782e8dc620ad0c95c74e774",
+      "ed25519_signature": "a7f45c7418b5a8ddb6f6e799fc5bdb32add6e7e97f3679abe96f9f2bc024de1811f129cbaaefc341ebe15212a13ec50f6444452f196bc0184c5a86bda494d00f",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "software-automation-pipelines"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/software-automation-pipelines.json",
+      "page_url": "/sourcesheets/software-automation-pipelines/",
+      "braille_url": "/transcripts/software-automation-pipelines/"
+    },
+    {
+      "study_slug": "rce-form-jepa",
+      "title": "FormJEPA: Non-Collapse Canonical Program World Models, Federated Training, and Closed-Loop Actuator Verification",
+      "short_title": "FormJEPA: Canonical Program World Models & 500 Hz Robot Verification",
+      "category": "Reality Code Engine",
+      "paper_path": "/papers/rce-form-jepa/",
+      "figures_path": "/constellation/",
+      "headline_metric": "23.99/24 Rank · 96/96 Verified · 0.48 mm @ 500 Hz (@ 8efcd0b0)",
+      "energy_tier": "On-Chip Counters (IOReport & RAPL)",
+      "evidence_class": "reported_j",
+      "claims_count": 4,
+      "variants_count": 7,
+      "voiced_15s_langs": 1,
+      "voiced_90s_langs": 1,
+      "blake3_hex": "b56ace25d7582291a2e7d5ec4ee7e5dd9ed280179d0dd57a72ab100e210bdc44",
+      "ed25519_signature": "b89626d5d05f6518cddf6ccdb6c9d8da1795b1e6a1653df831169a64e4f905b04c8c4fbb5a12da32382cf0afd6e9d7bfc4a948a9b80bc8b6484fae51e6c70000",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "rce-form-jepa"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/rce-form-jepa.json",
+      "page_url": "/sourcesheets/rce-form-jepa/",
+      "braille_url": "/transcripts/rce-form-jepa/"
+    },
+    {
+      "study_slug": "standards-spec-barrier",
+      "title": "From Clean-Room Proofs to Drop-In Standards: Spec-Fidelity Barriers and Sub-Millijoule Wasmtime Gates",
+      "short_title": "Drop-In Standards & The Spec-Fidelity Barrier",
+      "category": "Foundations & Thermodynamics",
+      "paper_path": "/standards/",
+      "figures_path": "/standards/#recommender",
+      "headline_metric": "199/200 -> 0/200 Escapes · 45.22× Cut · 777.8 µJ Wasm Gate",
+      "energy_tier": "On-Chip Counters (AMD Zen 5 RAPL)",
+      "evidence_class": "reported_j",
+      "claims_count": 4,
+      "variants_count": 7,
+      "voiced_15s_langs": 1,
+      "voiced_90s_langs": 1,
+      "blake3_hex": "fe502a3721cb391fa6a7c4224da25b8e9b3ff29fc185ff64e96d6ef8f249dfbc",
+      "ed25519_signature": "f3e7c423ba3e9229a9c8f854c8a9f534a9b40e789841df57a7b1947ec778d5969c03f592c71da17b7b97ce039e11814bb1256d6c7e466da31b54f10fea1b7706",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "standards-spec-barrier"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/standards-spec-barrier.json",
+      "page_url": "/sourcesheets/standards-spec-barrier/",
+      "braille_url": "/transcripts/standards-spec-barrier/"
+    },
+    {
+      "study_slug": "agency",
+      "title": "Thermodynamic Bounds and an Optimal Tempo for Goal-Holding Agents",
+      "short_title": "Thermodynamic Bounds & Optimal Tempo",
+      "category": "Foundations & Thermodynamics",
+      "paper_path": "/papers/agency/",
+      "figures_path": "/living/",
+      "headline_metric": "Finish Right First, Then Rank by Joules",
+      "energy_tier": "Chip Energy Counter",
+      "evidence_class": "reported_j",
+      "claims_count": 4,
+      "variants_count": 56,
+      "voiced_15s_langs": 28,
+      "voiced_90s_langs": 1,
+      "blake3_hex": "ea7c3b75e6ee4c8d1d81a25094decabcf8630f940874630ec88503716f704836",
+      "ed25519_signature": "780d0bd2dd0cb21dd39f8ca2e5ce7c9ed7fb25ea9f994fd76b03b0ccddfa4139e8faed32eef33cab737c8e6159ca13945d49ec11d2f9a59a169c391fce8f240a",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "agency"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/agency.json",
+      "page_url": "/sourcesheets/agency/",
+      "braille_url": "/transcripts/agency/"
+    },
+    {
+      "study_slug": "gates",
+      "title": "Metered Commit Gates: Energy-to-Correct-Completion for Agentic Systems",
+      "short_title": "Metered Commit Gates",
+      "category": "Foundations & Thermodynamics",
+      "paper_path": "/papers/gates/",
+      "figures_path": "/living/ni/",
+      "headline_metric": "11,428 Picojoules per Hardware Gate Check",
+      "energy_tier": "Board Power Sensor",
+      "evidence_class": "measured_j",
+      "claims_count": 4,
+      "variants_count": 56,
+      "voiced_15s_langs": 29,
+      "voiced_90s_langs": 1,
+      "blake3_hex": "0c641dd35483654c6b68a1fd03b54698158cd85496922ac3645b928764515c96",
+      "ed25519_signature": "edef91bd8f7db263c4f2dee504dd91b8b8149a70a4e60317f94d52cca2e1a18ac68226586955c7b32e0ad6b84c5fb0d7546586bc556f871688ebbf45378b0009",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "gates"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/gates.json",
+      "page_url": "/sourcesheets/gates/",
+      "braille_url": "/transcripts/gates/"
+    },
+    {
+      "study_slug": "deterministic-null",
+      "title": "Deterministic Null: A Pre-Registered Control Experiment for Neural and Agentic Substrates",
+      "short_title": "Deterministic Null",
+      "category": "Null & Benchmarks",
+      "paper_path": "/papers/deterministic-null/",
+      "figures_path": "/living/deterministic-null/",
+      "headline_metric": "9 of 10 Bounded Ties · 3.59x Repeat Energy Cut",
+      "energy_tier": "Chip Energy Counter",
+      "evidence_class": "reported_j",
+      "claims_count": 5,
+      "variants_count": 105,
+      "voiced_15s_langs": 29,
+      "voiced_90s_langs": 26,
+      "blake3_hex": "ae2e69a3f480218be32cf8d9b9edfa4c6d7773fe521bdcac6eb05a138f23037e",
+      "ed25519_signature": "f26355b86044f2049ab5e215be30af07802cdf5719e9e4aee5e44c477ee62eaf1abb3a5adc9c795d6d5cfdb0c9cb1723684d3a91432723decae82cf554f0630d",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "deterministic-null"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/deterministic-null.json",
+      "page_url": "/sourcesheets/deterministic-null/",
+      "braille_url": "/transcripts/deterministic-null/"
+    },
+    {
+      "study_slug": "satb-harness",
+      "title": "Satiation Benchmark: Reference Harness, Adapters, and Telemetry Attribution",
+      "short_title": "Satiation Benchmark Harness",
+      "category": "Null & Benchmarks",
+      "paper_path": "/papers/satb-harness/",
+      "figures_path": "/living/satb-harness/",
+      "headline_metric": "12 of 12 Checks · 5 Computers · 0 Replay Drift",
+      "energy_tier": "Board Sensor + Chip Counter",
+      "evidence_class": "measured_j",
+      "claims_count": 4,
+      "variants_count": 56,
+      "voiced_15s_langs": 28,
+      "voiced_90s_langs": 1,
+      "blake3_hex": "b106be884e3b1f3e986eeb12490a592e58d845aec7acb4cca690de2a5c4ca60c",
+      "ed25519_signature": "65f7dccda86018205863829362e1dac4ab8a50ae70116ec54682e21c482fdb5e8582787df9236933f0e3759a776c3f11b47c4cf9890cf97e93fe7aa3c0ff1d04",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "satb-harness"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/satb-harness.json",
+      "page_url": "/sourcesheets/satb-harness/",
+      "braille_url": "/transcripts/satb-harness/"
+    },
+    {
+      "study_slug": "time-as-an-index",
+      "title": "Time as an Index: What It Would Take to Look Up Tomorrow",
+      "short_title": "Time as an Index",
+      "category": "Foundations & Thermodynamics",
+      "paper_path": "/papers/time-as-an-index/",
+      "figures_path": "/living/time-as-an-index/",
+      "headline_metric": "31 Machine-Checked Proofs · 0 Time Shortcuts",
+      "energy_tier": "Physics Math Bound",
+      "evidence_class": "unmetered",
+      "claims_count": 4,
+      "variants_count": 56,
+      "voiced_15s_langs": 29,
+      "voiced_90s_langs": 1,
+      "blake3_hex": "0649717cbfa95c13b730c90f15b156a4ecc365123f209d1e57ff528ce25f42e6",
+      "ed25519_signature": "a38820bf6d1b7fd581cbd47f544a6b0dc3dc7c51d02e47394ce6ba44104daa33cf46d774bd6d814c6b145e49f0d581413a6bb8ffb88d1d9e127124d2e9b7a60e",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "time-as-an-index"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/time-as-an-index.json",
+      "page_url": "/sourcesheets/time-as-an-index/",
+      "braille_url": "/transcripts/time-as-an-index/"
+    },
+    {
+      "study_slug": "communication-avalanche",
+      "title": "The Communication Tool Avalanche: Thresholded Signal Externalization, Event-Driven Orchestration, and Coherence per Joule",
+      "short_title": "The Communication Tool Avalanche",
+      "category": "Communication Avalanche & Bio",
+      "paper_path": "/papers/communication-avalanche/",
+      "figures_path": "/living/communication-avalanche/",
+      "headline_metric": "59 of 60 Fixes · 0 Bad Commits · 98% Combined",
+      "energy_tier": "Board Sensor + Chip Counter",
+      "evidence_class": "measured_j",
+      "claims_count": 4,
+      "variants_count": 56,
+      "voiced_15s_langs": 28,
+      "voiced_90s_langs": 1,
+      "blake3_hex": "7bf069f03a96e7bc455f1390fe58b9f3996b367fa43ba678883d8b98f7bede5b",
+      "ed25519_signature": "acb3c8f6da7e919fc046a23bda19f6f2b9cfb99484edbb95de33c075fdab9513e41683d899d098d4f3dab1aeb83262b5f4c0359409af3a70866d951def714a06",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "communication-avalanche"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/communication-avalanche.json",
+      "page_url": "/sourcesheets/communication-avalanche/",
+      "braille_url": "/transcripts/communication-avalanche/"
+    },
+    {
+      "study_slug": "lut-adapt",
+      "title": "Downward LUT6 Compilation in a Mixture of Limits Cascade: Beneš-Routed Boolean Fabrics, Conformal Wake Gates, and Frontier Sparse-MoE NVMe Streaming",
+      "short_title": "Downward Lookup Compilation",
+      "category": "Hardware, Silicon & OS",
+      "paper_path": "/papers/lut-adapt/",
+      "figures_path": "/living/lut-adapt/",
+      "headline_metric": "175.07 MB enwik9 (1.4006 bpb) · 25/25 ARC-AGI-3 · 393× Shunt",
+      "energy_tier": "Board Power Sensor (Thor Shunts)",
+      "evidence_class": "measured_j",
+      "claims_count": 4,
+      "variants_count": 56,
+      "voiced_15s_langs": 29,
+      "voiced_90s_langs": 1,
+      "blake3_hex": "b817afe67adfe6260ba8ce9e5b565116834a3f896633cb37d245ad402f648259",
+      "ed25519_signature": "ca796003e249693fadf8c0b53b18bf318d0da43b376e9dd0a5b9fa3c31a7ffb76de2172a67bac5daaf68b42e8aad4b9178254d7e42ab1c9934b3aab7faff5408",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "lut-adapt"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/lut-adapt.json",
+      "page_url": "/sourcesheets/lut-adapt/",
+      "braille_url": "/transcripts/lut-adapt/"
+    },
+    {
+      "study_slug": "satiation",
+      "title": "Task Satiation vs. Aggregate Rebound in AI Demand",
+      "short_title": "Task Satiation vs. Aggregate Rebound",
+      "category": "Economics & Cadence",
+      "paper_path": "/papers/satiation/",
+      "figures_path": "/living/satiation/",
+      "headline_metric": "One Job Finishes · Total Jobs Still Grow",
+      "energy_tier": "Theory + Price Audit",
+      "evidence_class": "unmetered",
+      "claims_count": 4,
+      "variants_count": 56,
+      "voiced_15s_langs": 29,
+      "voiced_90s_langs": 1,
+      "blake3_hex": "84602af677ae79c189d62ad7ffdd93dd01609356874996d88d652f6f61ce8564",
+      "ed25519_signature": "1c0b9e25bef16a6df373053728e238b036dc1ea202dc910178a9821ef8c438a011d69af02afdf933695ca342236bef4b05c740bbd07dd0477ab0b314848c430f",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "satiation"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/satiation.json",
+      "page_url": "/sourcesheets/satiation/",
+      "braille_url": "/transcripts/satiation/"
+    },
+    {
+      "study_slug": "rce",
+      "title": "The Reality Code Engine: One Lossless Form for Native, Verified, Low-Energy Programming",
+      "short_title": "The Reality Code Engine",
+      "category": "Reality Code Engine",
+      "paper_path": "/papers/rce/",
+      "figures_path": "/figures/rce/intent-entropy.svg",
+      "headline_metric": "270/270 Grammars · 3-ISA Native Codegen · 5,393 6-Kernel Proofs",
+      "energy_tier": "On-Chip Counter (Apple M5 Max)",
+      "evidence_class": "reported_j",
+      "claims_count": 4,
+      "variants_count": 56,
+      "voiced_15s_langs": 28,
+      "voiced_90s_langs": 1,
+      "blake3_hex": "b776a29d7a98fed6f6a4f0160dd8f78b577f8aa2234156584b015c4c60c2aaf9",
+      "ed25519_signature": "cdedf5dc1646a6ce5cddaaab955eac19d2cc2d0be942281809465296758c758b48e89d66f0010c210691874bacd771abc5aa5ef6015b9e7072d3c9a91eaa390c",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "rce"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/rce.json",
+      "page_url": "/sourcesheets/rce/",
+      "braille_url": "/transcripts/rce/"
+    },
+    {
+      "study_slug": "rce-jepa",
+      "title": "RCE-JEPA: World Coding, with JEPA as Premise",
+      "short_title": "RCE-JEPA",
+      "category": "Reality Code Engine",
+      "paper_path": "/papers/rce-jepa/",
+      "figures_path": "/living/rce-jepa/",
+      "headline_metric": "40/40 Hard Tasks Solved · 16.7x Fewer Big Calls",
+      "energy_tier": "Chip Energy Counter",
+      "evidence_class": "reported_j",
+      "claims_count": 4,
+      "variants_count": 56,
+      "voiced_15s_langs": 29,
+      "voiced_90s_langs": 1,
+      "blake3_hex": "55767dc513a35cbee5bde5d2f904d268966f5a4ba733db732e11ec95436aa5ba",
+      "ed25519_signature": "a9950673b24d19b434b619df733831e5d790eb2f795c8558be08a150f0dc9aa70d31ec80290d52074ea6993fdc93c2dacb568ebb6e285434ccac2ba197954108",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "rce-jepa"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/rce-jepa.json",
+      "page_url": "/sourcesheets/rce-jepa/",
+      "braille_url": "/transcripts/rce-jepa/"
+    },
+    {
+      "study_slug": "rce-compile",
+      "title": "RCE Compile: A Law of Compilation, Tested as a Normal Form Against Real Compilers",
+      "short_title": "RCE Compile",
+      "category": "Reality Code Engine",
+      "paper_path": "/papers/rce-compile/",
+      "figures_path": "/living/rce-compile/",
+      "headline_metric": "448.5x Rebuild Energy Cut · 0/500 Mix-Ups",
+      "energy_tier": "Chip Energy Counter",
+      "evidence_class": "reported_j",
+      "claims_count": 4,
+      "variants_count": 105,
+      "voiced_15s_langs": 27,
+      "voiced_90s_langs": 26,
+      "blake3_hex": "3a17e0bad36857cd0677a30b83c8c45ce8e4369ca392d66ee6d51712b99bdd6d",
+      "ed25519_signature": "b9a14dab06ba04f799adfa12404d8aabed3b5795697b27fe1face2ebf0f70b767fbc0bf31910b96416a82b936c99464f1b9ac785f99ec57ce7613a52dc33ac07",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "rce-compile"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/rce-compile.json",
+      "page_url": "/sourcesheets/rce-compile/",
+      "braille_url": "/transcripts/rce-compile/"
+    },
+    {
+      "study_slug": "rce-vc",
+      "title": "RCE-VC: Law of Version Control",
+      "short_title": "RCE-VC",
+      "category": "Reality Code Engine",
+      "paper_path": "/papers/rce-vc/",
+      "figures_path": "/figures/rce-vc/swarm-and-timing.svg",
+      "headline_metric": "70 µs & 317 µJ Admission @ 100,000 Items",
+      "energy_tier": "Chip Energy Counter",
+      "evidence_class": "reported_j",
+      "claims_count": 4,
+      "variants_count": 56,
+      "voiced_15s_langs": 26,
+      "voiced_90s_langs": 1,
+      "blake3_hex": "8d1b605df28e7d1da252ede4ae27998b5be123bd21401785e02839a19c3b0060",
+      "ed25519_signature": "b6bfdb04efc461ff30cf860387a23818a9964a540ac8b0cf66a642380d6cc4fb09e454ce40bc939dfa0ce9ee9bb9ae68f75f53c32584928ff6019604bcf84a09",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "rce-vc"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/rce-vc.json",
+      "page_url": "/sourcesheets/rce-vc/",
+      "braille_url": "/transcripts/rce-vc/"
+    },
+    {
+      "study_slug": "game-engines",
+      "title": "Writing a Game Once and Running It Everywhere: Where Exact Replay Ends and Tolerance Begins",
+      "short_title": "Writing a Game Once",
+      "category": "Reality Code Engine",
+      "paper_path": "/papers/game-engines/",
+      "figures_path": "/living/game-engines/",
+      "headline_metric": "0 Replay Drift Across 3 OSes · 9/9 Suites Pass",
+      "energy_tier": "Chip Energy Counter",
+      "evidence_class": "unmetered",
+      "claims_count": 4,
+      "variants_count": 56,
+      "voiced_15s_langs": 28,
+      "voiced_90s_langs": 1,
+      "blake3_hex": "2fb0f848d3a83f38229f475ad4add44f21e2043753381f2d02a6c6b69ebd6de2",
+      "ed25519_signature": "97908af906c8c6777bb9c606b6007e9430ed5aaa88effdd3aec3cee37c2421d9d873255e59d6750d043db1aa4087327240afa99411fd8713abe39c890e79a307",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "game-engines"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/game-engines.json",
+      "page_url": "/sourcesheets/game-engines/",
+      "braille_url": "/transcripts/game-engines/"
+    },
+    {
+      "study_slug": "three-body",
+      "title": "The Pursuit of AGI Resolves the Three-Body Problem in Computing",
+      "short_title": "The Three-Body Problem in Computing",
+      "category": "Foundations & Thermodynamics",
+      "paper_path": "/papers/three-body/",
+      "figures_path": "/figures/three-body/three-bodies.svg",
+      "headline_metric": "Checked Handoffs Stop Bug Cascades Cold",
+      "energy_tier": "Theory + Case Audit",
+      "evidence_class": "unmetered",
+      "claims_count": 4,
+      "variants_count": 56,
+      "voiced_15s_langs": 29,
+      "voiced_90s_langs": 1,
+      "blake3_hex": "f3b98a98451e96c07002ed3dda2b27d02a224c1cf5782a16950230ad8f3c8008",
+      "ed25519_signature": "51914e2013c483e4b75fcb3263324b59f4bbf23fd8ff1c0bc15519e4d7a5d60e56788268dc8736a85575d3431184840ced45d161c14f6424bcc30ed774526f03",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "three-body"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/three-body.json",
+      "page_url": "/sourcesheets/three-body/",
+      "braille_url": "/transcripts/three-body/"
+    },
+    {
+      "study_slug": "ai-reads-human",
+      "title": "\"AI\" Reads Human: Human Language Encoding at Machine Speed and the Energy Cost",
+      "short_title": "\"AI\" Reads Human",
+      "category": "Null & Benchmarks",
+      "paper_path": "/papers/ai-reads-human/",
+      "figures_path": "/living/ai-reads-human/",
+      "headline_metric": "Up to 2,054x Extra Chip Energy Reading Human Text",
+      "energy_tier": "Chip Energy Counter",
+      "evidence_class": "reported_j",
+      "claims_count": 4,
+      "variants_count": 105,
+      "voiced_15s_langs": 28,
+      "voiced_90s_langs": 26,
+      "blake3_hex": "a7393b122bcaac2798f4c54d42e23e19e73fee1a152c58ec8ee3dee4e536c8cc",
+      "ed25519_signature": "c3c4d2405b1eaea74f287fbd3baca4f455998d26350a75b27f63e47ae62f4e00c13252e867de74db9742613fbab4a722bfa361d3d622ebfb0a0c9ca9d7146200",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "ai-reads-human"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/ai-reads-human.json",
+      "page_url": "/sourcesheets/ai-reads-human/",
+      "braille_url": "/transcripts/ai-reads-human/"
+    },
+    {
+      "study_slug": "spellcheck",
+      "title": "Spell Check is Global: The Future of Computer Intelligence in the Hands of the Many (7B+), Not the Few",
+      "short_title": "Spell Check is Global",
+      "category": "Economics & Cadence",
+      "paper_path": "/papers/spellcheck/",
+      "figures_path": "/living/spellcheck/",
+      "headline_metric": "$200 Standalone Box -> $0 Feature for 7B+ People",
+      "energy_tier": "Historical Price Audit",
+      "evidence_class": "unmetered",
+      "claims_count": 4,
+      "variants_count": 56,
+      "voiced_15s_langs": 28,
+      "voiced_90s_langs": 1,
+      "blake3_hex": "2c4eca9f90fff63590d71ff99eca7c544207b6d8233496d69f7a6756c99f41bb",
+      "ed25519_signature": "45eadd245b7cddff2c9901e2ecb3479c3a5b0d76c07a613a2b809e52719829f2b47cef896d1fb3c531397ca41124141f610e77a14e38eb91dbbb78849ff6f203",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "spellcheck"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/spellcheck.json",
+      "page_url": "/sourcesheets/spellcheck/",
+      "braille_url": "/transcripts/spellcheck/"
+    },
+    {
+      "study_slug": "ai-coding-market",
+      "title": "The Promised Trillion Dollar AI-Coding Market",
+      "short_title": "The Promised Trillion Dollar AI-Coding Market",
+      "category": "Economics & Cadence",
+      "paper_path": "/papers/ai-coding-market/",
+      "figures_path": "/figures/rce/intent-entropy.svg",
+      "headline_metric": "$1T Forecasts Assume Zero Verified Code Reuse",
+      "energy_tier": "Market Forecast Audit",
+      "evidence_class": "unmetered",
+      "claims_count": 4,
+      "variants_count": 56,
+      "voiced_15s_langs": 29,
+      "voiced_90s_langs": 1,
+      "blake3_hex": "638bd3b230a1e539e8367a49cf4c154d19c511b875f57baaa0044f078f30499d",
+      "ed25519_signature": "fc525d6dc2926d1fae380d0f90acc6b8173d6ca478b61ec0eef9284506246b37a8dbab494b8847933f8f9599ea0e4c6d3aedf6aa6bdedacc74a3b6ef9cb1b409",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "ai-coding-market"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/ai-coding-market.json",
+      "page_url": "/sourcesheets/ai-coding-market/",
+      "braille_url": "/transcripts/ai-coding-market/"
+    },
+    {
+      "study_slug": "interface-economics",
+      "title": "The Price of the Unexamined Interface",
+      "short_title": "The Price of the Unexamined Interface",
+      "category": "Economics & Cadence",
+      "paper_path": "/papers/interface-economics/",
+      "figures_path": "/figures/interface-economics/estimates-by-kind.svg",
+      "headline_metric": "$327.6M Mars Loss vs Cheap Automated Handoff Checks",
+      "energy_tier": "Historical + Economic Audit",
+      "evidence_class": "unmetered",
+      "claims_count": 4,
+      "variants_count": 56,
+      "voiced_15s_langs": 29,
+      "voiced_90s_langs": 1,
+      "blake3_hex": "e8499e5f02aede396a55e2642acea03ae6b2046a8a7983e3fc0e410c5b26052b",
+      "ed25519_signature": "7175c4e65864a2a97c41f5944e07407fb12f1d53f67d0fb942ebd8bc5e53051f30f6111372a040b25618ba1bf28e16f41dac6ba9d13ffab3837a7e1e2ac63b07",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "interface-economics"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/interface-economics.json",
+      "page_url": "/sourcesheets/interface-economics/",
+      "braille_url": "/transcripts/interface-economics/"
+    },
+    {
+      "study_slug": "mei",
+      "title": "Metabolic Intelligence: Budget-Native Compute from Tag to Campus",
+      "short_title": "Metabolic Intelligence",
+      "category": "Hardware, Silicon & OS",
+      "paper_path": "/products/mei/",
+      "figures_path": "/living/mei/",
+      "headline_metric": "8-Yr Coin-Cell Schedule · 100% Cold Alerts Saved",
+      "energy_tier": "Electro-Thermal Model",
+      "evidence_class": "est_j",
+      "claims_count": 4,
+      "variants_count": 56,
+      "voiced_15s_langs": 29,
+      "voiced_90s_langs": 1,
+      "blake3_hex": "195d40fe07953d9a6b09d2b7ee7dd4896ab85954b2e2431988f701ef5da56853",
+      "ed25519_signature": "e0d9486b9ebedd37c43a2f3e103be0b985c3c312726196832edfcded29dfbe6952b4eacfbf0ada03aa96bbb755cf6a191fb1cb149dc02fc65b00d5156094fa02",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "mei"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/mei.json",
+      "page_url": "/sourcesheets/mei/",
+      "braille_url": "/transcripts/mei/"
+    },
+    {
+      "study_slug": "jouleos",
+      "title": "The Search for JouleOS",
+      "short_title": "The Search for JouleOS (43-PD Horizon H65 Spine)",
+      "category": "Hardware, Silicon & OS",
+      "paper_path": "/products/jouleos/",
+      "figures_path": "/living/",
+      "headline_metric": "43-PD / 3-VM seL4 (0 Ring-0 LoC) · Slot Q 744/744 Rounds · DWMAC4 TSN · 189 Proofs",
+      "energy_tier": "Hardware Bench Quorum + OS Spine",
+      "evidence_class": "unmetered",
+      "claims_count": 4,
+      "variants_count": 56,
+      "voiced_15s_langs": 29,
+      "voiced_90s_langs": 1,
+      "blake3_hex": "ed1cfcf0ddad9ea4ab790d7b2ec1840c01b308f44f40b9e0fde4a2c46617317d",
+      "ed25519_signature": "8288a0e97eb3a5d1881c7ddcd2a44edb6073369a13801dab8554772928a57477795ce8a5b58eafde4f7e61925195f503b8d1ee662a51a3560324c5fed7024502",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "jouleos"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/jouleos.json",
+      "page_url": "/sourcesheets/jouleos/",
+      "braille_url": "/transcripts/jouleos/"
+    },
+    {
+      "study_slug": "latency",
+      "title": "The Gap Between Possible and Deployed: A Cadence Model of Computer Intelligence and the Forcing Function of Automation Tools",
+      "short_title": "The Gap Between Possible and Deployed",
+      "category": "Economics & Cadence",
+      "paper_path": "/papers/latency/",
+      "figures_path": "/living/latency/",
+      "headline_metric": "Electricity < 12% of Task Cost · Switching Is the Moat",
+      "energy_tier": "Historical + Market Audit",
+      "evidence_class": "unmetered",
+      "claims_count": 4,
+      "variants_count": 56,
+      "voiced_15s_langs": 28,
+      "voiced_90s_langs": 1,
+      "blake3_hex": "906934a92cd85be80589e47e4fcbe103a00b3101b4b39962eb81e01ab327ea6c",
+      "ed25519_signature": "9ac93a28ff57fbd475ad80c4f40166894c3ae35e0ad09f9a59d32cb08872c22986edd1f4098a48ee5cc41a6c1447afd99164e5505861377195a07bcb1e45da05",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "latency"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/latency.json",
+      "page_url": "/sourcesheets/latency/",
+      "braille_url": "/transcripts/latency/"
+    },
+    {
+      "study_slug": "eco-avalanche",
+      "title": "The Nine-Rung Computer Intelligence Avalanche",
+      "short_title": "Nine-Rung Intelligence Avalanche",
+      "category": "Communication Avalanche & Bio",
+      "paper_path": "/papers/communication-avalanche/",
+      "figures_path": "https://avalanche.openie.dev",
+      "headline_metric": "98 / 100 Verified Synthesis · 9x–27x Board Power Gain",
+      "energy_tier": "Board Power Sensor",
+      "evidence_class": "measured_j",
+      "claims_count": 4,
+      "variants_count": 56,
+      "voiced_15s_langs": 26,
+      "voiced_90s_langs": 1,
+      "blake3_hex": "62e01330165bbe13fed563d2f7e73c67dbc26cf5be1041686fb4a37b71775c1c",
+      "ed25519_signature": "742226dae68630f9e8ce13b326cb9e8ade1087752d026bf027fa76432ae6289ca43963ab113ab145e963b17865c100d1ceed7906206450ffde3f305e8203ef0f",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "eco-avalanche"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/eco-avalanche.json",
+      "page_url": "/sourcesheets/eco-avalanche/",
+      "braille_url": "/transcripts/eco-avalanche/"
+    },
+    {
+      "study_slug": "eco-stack",
+      "title": "Three Sciences, One Energy-Bounded Computing Map",
+      "short_title": "Three Sciences, One Computing Map",
+      "category": "Foundations & Thermodynamics",
+      "paper_path": "/papers/agency/",
+      "figures_path": "https://stack.openie.dev",
+      "headline_metric": "3 Sciences · 9 Periodic Stacks · 1 Joule Ledger",
+      "energy_tier": "Physics + Chip Counter",
+      "evidence_class": "unmetered",
+      "claims_count": 4,
+      "variants_count": 56,
+      "voiced_15s_langs": 29,
+      "voiced_90s_langs": 1,
+      "blake3_hex": "13bedc4f1735397334cf21e416981b3d3f209ef19b5949cefedb96cdcc390251",
+      "ed25519_signature": "372f2f5cd887ea7c0764c9b51c5e34921e4e077055906bb9aa27768fc74b21f35e1d2f0044d29faeef28ef6332032ebb9c405c6de493e704dd29d8a4a8e7230a",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "eco-stack"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/eco-stack.json",
+      "page_url": "/sourcesheets/eco-stack/",
+      "braille_url": "/transcripts/eco-stack/"
+    },
+    {
+      "study_slug": "eco-compute",
+      "title": "Why Every Bit Pays Joules: The Compute Substrate",
+      "short_title": "Why Every Bit Pays Joules",
+      "category": "Hardware, Silicon & OS",
+      "paper_path": "/papers/rce-compile/",
+      "figures_path": "https://compute.openie.dev",
+      "headline_metric": "927 Microjoules Shunt Edge · 20x Compile Cut",
+      "energy_tier": "Board Power Sensor",
+      "evidence_class": "measured_j",
+      "claims_count": 4,
+      "variants_count": 56,
+      "voiced_15s_langs": 28,
+      "voiced_90s_langs": 1,
+      "blake3_hex": "14e693d8d989f32811d0e3ea98b739bdfa7f9fb40f535a25fd065e5517707d36",
+      "ed25519_signature": "41660f626b8d76c29e3b6eaf3edfc63276619b2e13ecd07bdb98624e75f9003c6c5897bc575d121b3b51920b551f10b5c15cec640e73bdf661cb0e4898f9a90c",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "eco-compute"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/eco-compute.json",
+      "page_url": "/sourcesheets/eco-compute/",
+      "braille_url": "/transcripts/eco-compute/"
+    },
+    {
+      "study_slug": "eco-synthesis",
+      "title": "Route First, Generate Last: The Synthesis Cascade",
+      "short_title": "Route First, Generate Last",
+      "category": "Reality Code Engine",
+      "paper_path": "/papers/lut-adapt/",
+      "figures_path": "https://synthesis.openie.dev",
+      "headline_metric": "90.6% Open Coding · 0.00% Broken Commits · 970 MB RAM",
+      "energy_tier": "Chip Energy Counter",
+      "evidence_class": "reported_j",
+      "claims_count": 4,
+      "variants_count": 56,
+      "voiced_15s_langs": 28,
+      "voiced_90s_langs": 1,
+      "blake3_hex": "a92a1e5ffaef804c85bda72a41d99a63d208b82870bfd01d2d99ca04547b55ae",
+      "ed25519_signature": "c4f823486742f4151daf4164fe4d68af42111ee37c12f2b272690effaaf5b112258f5a06e395d8e17ac65c80a69f57b9734c6f9034269ccfc8ae2c619a04bd09",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "eco-synthesis"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/eco-synthesis.json",
+      "page_url": "/sourcesheets/eco-synthesis/",
+      "braille_url": "/transcripts/eco-synthesis/"
+    },
+    {
+      "study_slug": "eco-knowledge",
+      "title": "Time-Indexed Claims and Six-Kernel Proof Verification",
+      "short_title": "Time-Indexed Claims & Six-Kernel Proofs",
+      "category": "Null & Benchmarks",
+      "paper_path": "/papers/time-as-an-index/",
+      "figures_path": "https://knowledge.openie.dev",
+      "headline_metric": "5,496 Six-Kernel Theorems · 0 Skipped Proofs",
+      "energy_tier": "Chip Energy Counter",
+      "evidence_class": "unmetered",
+      "claims_count": 4,
+      "variants_count": 56,
+      "voiced_15s_langs": 27,
+      "voiced_90s_langs": 1,
+      "blake3_hex": "bb35dcdb5a6e827c3094d509270fb0ef27acdac14b335d1afa647274c8eaf9c2",
+      "ed25519_signature": "01b120fb8ddaa47782dc1e75b4087cf73cc9422865d5a4f70ba68cc9a9d26469865a1c96b69751d3e0351ba984da58375e8e8bb93bb84dbab740dd5e8b5b3b04",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "eco-knowledge"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/eco-knowledge.json",
+      "page_url": "/sourcesheets/eco-knowledge/",
+      "braille_url": "/transcripts/eco-knowledge/"
+    },
+    {
+      "study_slug": "eco-database",
+      "title": "Sub-Microsecond State, Memory, and Verifiable Logs",
+      "short_title": "Sub-Microsecond State & Verifiable Logs",
+      "category": "Reality Code Engine",
+      "paper_path": "/papers/rce/",
+      "figures_path": "https://database.openie.dev",
+      "headline_metric": "0.325 Microsecond Lookup · 1.77 Microjoules · 0 Drift",
+      "energy_tier": "Chip Energy Counter",
+      "evidence_class": "reported_j",
+      "claims_count": 4,
+      "variants_count": 56,
+      "voiced_15s_langs": 28,
+      "voiced_90s_langs": 1,
+      "blake3_hex": "3f8e433c474f16dee4c593a55a6b754bacb963b5a53943faf2a30dcb813f051b",
+      "ed25519_signature": "7e570ce086a0894cb46f8c4b8963b3b66be5895fc15cfac9b3cbe99ed58ef4eb450a4fec15d1c87f28012f120034f46ff174cebf945676124d22a505b4031f00",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "eco-database"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/eco-database.json",
+      "page_url": "/sourcesheets/eco-database/",
+      "braille_url": "/transcripts/eco-database/"
+    },
+    {
+      "study_slug": "lut6-codon-nucleus",
+      "title": "The 64-Codon Lookup Table Nucleus, Wobble Harmonics, and Fanless M.2 Silicon",
+      "short_title": "64-Codon Lookup Nucleus & M.2 Silicon",
+      "category": "Hardware, Silicon & OS",
+      "paper_path": "/papers/lut-adapt/",
+      "figures_path": "/living/lut-adapt/",
+      "headline_metric": "125–176 nJ Board Sensor · 38 ns Cycle · 55.2 °C M.2 Bound",
+      "energy_tier": "Board Sensor + Thermal Bound",
+      "evidence_class": "measured_j",
+      "claims_count": 4,
+      "variants_count": 56,
+      "voiced_15s_langs": 26,
+      "voiced_90s_langs": 1,
+      "blake3_hex": "93574a202010275f6a4798d028d4319095363f0eeb3510e1729d41dbed1e60c2",
+      "ed25519_signature": "8965f70531c47d4cae0ccee837b2bb7c3396ed3ce76f21fbc9b6c2530170e7275b05362936ae2a83f5940407eb8c3e88ec0017c15a319897f8f6b2258bfba003",
+      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "synthetic_media_provenance": {
+        "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+        "gb_45438_2025_aigc": {
+          "label": "1",
+          "content_producer": "OpenIE Research Studio",
+          "produce_id": "lut6-codon-nucleus"
+        },
+        "perth_or_wai1_attested": true
+      },
+      "json_url": "/sourcesheets/lut6-codon-nucleus.json",
+      "page_url": "/sourcesheets/lut6-codon-nucleus/",
+      "braille_url": "/transcripts/lut6-codon-nucleus/"
+    }
+  ]
+}

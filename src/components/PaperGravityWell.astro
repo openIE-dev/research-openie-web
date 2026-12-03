@@ -168,7 +168,7 @@ const easySentences = (easyEntry?.three_points_one_idea || []).slice(0, 3);
                     type="button"
                     data-gw-audio-src={`/media/tv/planetary-15s/audio/${paperId}/${al.code}.m4a`}
                     data-gw-audio-lang={al.code}
-                    class={`gw-lang-audio-btn font-mono text-[10px] px-2.5 py-1 rounded-full border cursor-pointer transition-colors ${
+                    class={`gw-lang-audio-btn inline-flex items-center min-h-[26px] font-mono text-[10px] px-2.5 py-1 rounded-full border cursor-pointer transition-colors ${
                       al.code === initialAudioLang
                         ? 'border-brand-amber text-brand-amber bg-brand-amber/15'
                         : 'border-brand-border text-brand-slate bg-transparent hover:text-brand-white'
@@ -202,7 +202,7 @@ const easySentences = (easyEntry?.three_points_one_idea || []).slice(0, 3);
                 )}
               </video>
               {availableAudioLangs.length > 0 && (
-                <div class="px-3.5 py-2.5 bg-[#090d16] border-t border-brand-border flex items-center gap-2">
+                <div data-dark-surface class="px-3.5 py-2.5 bg-[#090d16] border-t border-brand-border flex items-center gap-2">
                   <span id="gw-audio-lang-badge" class="font-mono text-[10px] text-brand-cyan shrink-0">
                     🔊 {availableAudioLangs.find((l) => l.code === initialAudioLang)?.label ?? 'English'} (15s)
                   </span>

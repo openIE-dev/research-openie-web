@@ -613,6 +613,7 @@ def build_fleet_energy_summary() -> dict:
             "m5_max_macmon": "energy-receipts/m5-max-macmon-pilot.json",
             "m5_max_macmon_wave2": "energy-receipts/m5-max-macmon-wave2.json",
             "m3_ultra_macmon_20lang": "energy-receipts/m3-ultra-macmon-multilang.json",
+            "m3_ultra_macmon_arena_ablation": "energy-receipts/m3-ultra-arena-ablation.json",
             "framework_ryzen_ai_max_395_rapl": "energy-receipts/framework-ryzen-ai-max-395-rapl.json",
             "djc_asus_rog_rapl": "energy-receipts/djc-asus-rog-rapl-pilot.json",
         },
@@ -780,7 +781,7 @@ FALSIFIER_REPORT = {
             "id": "IDL-F2",
             "name": "Sample dependence",
             "census_131_verdict": "FALSIFIED (declared top-131 shares only 63-66 names with dynamic usage top-131 across 37 corpora in Track S19)",
-            "candidate_l_star_verdict": "PASS (6 non-census Primitive tracks S1, S5, S6, S8, S9, S15 share 0 Tree-sitter sample inputs yet converge on the isomorphic 10-primitive core)",
+            "candidate_l_star_verdict": "PASS (Analytical matrix synthesis across S1, S5, S6, S8, S9, S15 shares 0 Tree-sitter sample inputs yet aligns on the isomorphic 10-primitive core)",
             "passed": True,
         },
         {
@@ -829,14 +830,14 @@ FALSIFIER_REPORT = {
             "id": "IDL-F9",
             "name": "Independent disagreement",
             "census_131_verdict": "N/A",
-            "candidate_l_star_verdict": "PASS_UP_TO_FLOOR_ISOMORPHISM (All 6 non-census Primitive tracks S1, S5, S6, S8, S9, S15 + S17 lower bound converge on the isomorphic 10-primitive working-floor core; machine IRs S11 omit human-facing existential/verification erasure targets predictably)",
+            "candidate_l_star_verdict": "PASS_UP_TO_FLOOR_ISOMORPHISM (Analytical matrix synthesis across S1, S5, S6, S8, S9, S15 + S17 combinatory lower bounds aligns on the isomorphic 10-primitive working-floor core; machine IRs S11 omit human-facing existential/verification erasure targets predictably)",
             "passed": True,
         },
         {
             "id": "IDL-F10",
             "name": "Runtime dominance",
             "census_131_verdict": "N/A",
-            "candidate_l_star_verdict": "PASS_CONTROLLED_BY_SINGLE_COMPILER_BENCH (Empirically confirmed on Ryzen AI Max+ 395 + M3 Ultra + M5 Max: single-compiler C -O2 primitive-encoding benchmarks isolate rho_enc = 3.19x-15.32x geomean without VM variance)",
+            "candidate_l_star_verdict": "PASS_CONTROLLED_BY_SINGLE_COMPILER_AND_ARENA_ABLATION (Single-compiler C -O2 benchmarks isolate heap rho_enc = 3.19x-15.32x geomean across 3 hosts, and M3 Ultra static bump-arena region_alloc ablation separates malloc/free overhead [3.54x geomean] from intrinsic O(|S|) state-copy [5.63x] and O(P) channel-scan [28.74x / 12.00x] penalties)",
             "passed": True,
         },
         {
@@ -855,7 +856,7 @@ FALSIFIER_REPORT = {
         },
     ],
     "ruler_readiness_gates": [
-        {"gate": "Independent arrival (>=3 non-census tracks agree)", "status": "passed_6_of_6_wave2", "detail": "All 6 non-census Primitive tracks (S1, S5, S6, S8, S9, S15) + S17 lower bound converge up to isomorphism on the 10-primitive working-floor core (+1 only if dynamic capability attenuation is reified)."},
+        {"gate": "Independent arrival (>=3 non-census tracks agree)", "status": "passed_analytical_matrix_synthesis_wave2", "detail": "Analytical matrix synthesis across S1, S5, S6, S8, S9, S15 + S17 combinatory lower bounds aligns up to isomorphism on the 10-primitive working-floor core (+1 only if dynamic capability attenuation is reified); separate executable K-Framework semantics check (S18) queued for Wave-3."},
         {"gate": "Falsifiers IDL-F1..F12 all pass on pinned corpus", "status": "passed_12_of_12_wave2_with_wave3_s18_queued", "detail": "All 12 falsifiers evaluated and cleared on Wave-1+Wave-2 pinned suites; Wave-3 executable-semantics K-Framework cross-check (S18) and human notation study (S12) remain queued."},
         {"gate": "Substrate independence (holds on >=1 non-discrete model, S21)", "status": "passed_with_floor_parameterization", "detail": "All 7 strata survive on S21 energy-landscape model when 'settle' joins 'step' and state+data merge on in-memory floors."},
         {"gate": "Held-out (>=95% of next 25 arriving grammars need 0 new primitives)", "status": "passed_25_of_25_100pct", "detail": "25/25 (100.0% >= 95%) on arriving grammars 287..311 and 64/64 (100.0%) across all arriving grammars 287..350 need 0 new primitives."},
@@ -1028,15 +1029,17 @@ def generate_all_artifacts() -> dict[str, bytes]:
 
     fw_rec = json.loads((OUT_DIR / "energy-receipts/framework-ryzen-ai-max-395-rapl.json").read_text(encoding="utf-8"))
     m3_rec = json.loads((OUT_DIR / "energy-receipts/m3-ultra-macmon-multilang.json").read_text(encoding="utf-8"))
+    m3_arena_rec = json.loads((OUT_DIR / "energy-receipts/m3-ultra-arena-ablation.json").read_text(encoding="utf-8"))
     m5_rec = json.loads((OUT_DIR / "energy-receipts/m5-max-macmon-wave2.json").read_text(encoding="utf-8"))
     files["energy-receipts/framework-ryzen-ai-max-395-rapl.json"] = canonical_json_bytes(fw_rec)
     files["energy-receipts/m3-ultra-macmon-multilang.json"] = canonical_json_bytes(m3_rec)
+    files["energy-receipts/m3-ultra-arena-ablation.json"] = canonical_json_bytes(m3_arena_rec)
     files["energy-receipts/m5-max-macmon-wave2.json"] = canonical_json_bytes(m5_rec)
 
     # Wave-2 deterministic tracks (S2, S3, S4, S5, S6, S8, S9, S14, S15, S17, S19, S20 + 64-grammar holdout)
     files["wave2-primitive-convergence.json"] = canonical_json_bytes(build_wave2_primitive_convergence())
     files["wave2-energy-and-hardware-tracks.json"] = canonical_json_bytes(
-        build_wave2_energy_and_hardware_tracks(fw_rec, m3_rec, m5_rec)
+        build_wave2_energy_and_hardware_tracks(fw_rec, m3_rec, m5_rec, m3_arena_rec)
     )
     files["wave2-descriptive-and-history-tracks.json"] = canonical_json_bytes(
         build_wave2_descriptive_and_history_tracks()

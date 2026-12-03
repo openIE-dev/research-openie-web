@@ -143,7 +143,7 @@ const payloadJson = JSON.stringify({ feed, radar, foundry, ecosystem }).replace(
 
   function updateLiveBanner() {
     var st = getLiveRotationState();
-    if (liveTitleEl) liveTitleEl.textContent = 'EP 0' + st.episode.number + ' · ' + st.episode.title;
+    if (liveTitleEl) liveTitleEl.textContent = 'EP ' + String(st.episode.number).padStart(2, '0') + ' · ' + st.episode.title;
     if (liveClockEl) liveClockEl.textContent = fmtSec(st.offset_sec) + ' / ' + fmtSec(st.episode.duration_sec);
     if (liveSpeakerEl) {
       var pf = PERSONAS[st.speaker];
@@ -187,15 +187,16 @@ const payloadJson = JSON.stringify({ feed, radar, foundry, ecosystem }).replace(
 
     document.querySelectorAll('.ep-select-btn').forEach(function (b) {
       var active = b.getAttribute('data-ep-id') === ep.id;
-      b.className = 'ep-select-btn w-full text-left p-3 rounded-lg border transition-all cursor-pointer block ' +
+      b.className = 'ep-select-btn w-full text-start p-3 rounded-lg border transition-all cursor-pointer block ' +
         (active ? 'border-brand-amber/60 bg-brand-amber/10' : 'border-brand-border bg-white/[0.015] hover:border-brand-cyan/40');
     });
 
     if (transcriptBox) {
       transcriptBox.innerHTML = '';
       (ep.turns || []).forEach(function (t) {
-        var row = document.createElement('div');
-        row.className = 'transcript-turn p-3 rounded-lg border border-brand-border bg-white/[0.015] hover:border-brand-cyan/40 cursor-pointer transition-all';
+        var row = document.createElement('button');
+        row.type = 'button';
+        row.className = 'transcript-turn w-full text-start p-3 rounded-lg border border-brand-border bg-white/[0.015] hover:border-brand-cyan/40 cursor-pointer transition-all block';
         row.setAttribute('data-turn-idx', String(t.turn_index));
         row.setAttribute('data-start', String(t.start_sec));
         var hdr = document.createElement('div');
@@ -235,7 +236,7 @@ const payloadJson = JSON.stringify({ feed, radar, foundry, ecosystem }).replace(
         bdg.textContent = c.badge;
         var jump = document.createElement('button');
         jump.type = 'button';
-        jump.className = 'text-brand-cyan hover:underline cursor-pointer bg-transparent border-0 p-0 font-mono text-[10px]';
+        jump.className = 'inline-flex items-center min-h-[26px] py-0.5 px-1 text-brand-cyan hover:underline cursor-pointer bg-transparent border-0 font-mono text-[10px]';
         jump.textContent = '@' + fmtSec(c.at_sec);
         jump.addEventListener('click', function () { seekAndPlay(c.at_sec); });
         top.appendChild(bdg);
@@ -253,7 +254,7 @@ const payloadJson = JSON.stringify({ feed, radar, foundry, ecosystem }).replace(
           lnk.target = '_blank';
           lnk.rel = 'noopener noreferrer';
         }
-        lnk.className = 'font-mono text-[10px] text-brand-cyan no-underline hover:underline';
+        lnk.className = 'inline-flex items-center min-h-[26px] py-0.5 font-mono text-[10px] text-brand-cyan no-underline hover:underline';
         lnk.textContent = 'Inspect artifact →';
 
         card.appendChild(top);
@@ -410,7 +411,7 @@ const payloadJson = JSON.stringify({ feed, radar, foundry, ecosystem }).replace(
       if (audio) audio.playbackRate = currentRate;
       document.querySelectorAll('.speed-btn').forEach(function (b) {
         var on = b === btn;
-        b.className = 'speed-btn font-mono text-xs px-2.5 py-1 rounded border cursor-pointer transition-colors ' +
+        b.className = 'speed-btn min-h-[28px] inline-flex items-center font-mono text-xs px-2.5 py-1 rounded border cursor-pointer transition-colors ' +
           (on ? 'border-brand-cyan bg-brand-cyan/15 text-brand-cyan' : 'border-brand-border text-brand-slate hover:text-brand-white');
       });
     });
@@ -437,7 +438,7 @@ const payloadJson = JSON.stringify({ feed, radar, foundry, ecosystem }).replace(
             var match = parseInt(row.getAttribute('data-turn-idx') || '-1', 10) === activeTurn.turn_index;
             row.classList.toggle('border-brand-cyan', match);
             row.classList.toggle('bg-brand-cyan/10', match);
-            if (match) row.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+            if (match) row.scrollIntoView({ block: 'nearest', behavior: window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
           });
         }
       }
@@ -475,8 +476,8 @@ const payloadJson = JSON.stringify({ feed, radar, foundry, ecosystem }).replace(
 
   if (canvas) {
     var ctx = canvas.getContext('2d'), phase = 0;
-    (function drawFrame() {
-      requestAnimationFrame(drawFrame);
+    var reduceMotionMql = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+    function renderVisualizerOnce() {
       if (!ctx) return;
       var w = canvas.width, h = canvas.height;
       ctx.clearRect(0, 0, w, h);
@@ -508,7 +509,14 @@ const payloadJson = JSON.stringify({ feed, radar, foundry, ecosystem }).replace(
         }
         ctx.stroke();
       }
-    })();
+    }
+    function drawFrame() {
+      renderVisualizerOnce();
+      if (!reduceMotionMql || !reduceMotionMql.matches) {
+        requestAnimationFrame(drawFrame);
+      }
+    }
+    drawFrame();
   }
 
   var copyBtn = document.getElementById('copy-rss-btn');
@@ -529,7 +537,8 @@ const payloadJson = JSON.stringify({ feed, radar, foundry, ecosystem }).replace(
     if (pFoundry) pFoundry.classList.toggle('hidden', tab !== 'all' && tab !== 'foundry');
     document.querySelectorAll('.radio-tab-btn').forEach(function (b) {
       var on = (b.getAttribute('data-radio-tab') || 'all') === tab;
-      b.className = 'radio-tab-btn font-mono text-xs px-3.5 py-2 rounded-lg border cursor-pointer ' +
+      b.setAttribute('aria-pressed', String(on));
+      b.className = 'radio-tab-btn min-h-[36px] inline-flex items-center font-mono text-xs px-3.5 py-2 rounded-lg border cursor-pointer ' +
         (on ? 'border-brand-amber/50 bg-brand-amber/15 text-brand-amber' : 'border-brand-border text-brand-slate hover:text-brand-white');
     });
   }

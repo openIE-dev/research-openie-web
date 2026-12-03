@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """
-Deterministic Wave-2 Multi-Strategy Modules for `candidate L*_phi` (v0.2):
-  - Primitive Cluster:   S5 (Category), S6 (Kolmogorov/MDL), S8 (Proof/Linear Logic),
-                         S9 (Process/Interaction), S15 (Program Synthesis), S17 (SKI/OISC Lower Bounds)
+Deterministic Wave-2 Analytical Matrix Synthesis & Multi-Strategy Modules for `candidate L*_phi` (v0.2):
+  - Primitive Cluster:   Analytical matrix synthesis aligning S5 (Category), S6 (Kolmogorov/MDL),
+                         S8 (Proof/Linear Logic), S9 (Process/Interaction), S15 (Program Synthesis),
+                         and S17 (SKI/OISC Lower Bounds) with S1 — deterministic formal correspondence
+                         table + closed-form MDL/combinatory bounds (NOT 6 separate compiler binaries).
   - Energy Cluster:      S3 (Physics/Thermodynamics), S4 (Hardware/Periodic Stack 265), S14 (Reversible/Quantum)
   - Descriptive Cluster: S2 (Census Compression Sweep), S19 (Dynamic Usage vs Declared), S20 (Substrate History)
   - Prospective Holdout: 64 post-286 arriving grammars (287..350), including exact N=25 gate (287..311)
-  - Cross-Host S16 v2.1: Spearman rank correlations & kappa = 4.0 empirical threshold validation
+  - Cross-Host S16 v2.1: Spearman rank correlations, bump-arena (`region_alloc`) ablation & kappa = 4.0 validation
 
 Zero stochastic generation. All outputs are pure deterministic functions of pinned inputs.
 """
@@ -46,7 +48,13 @@ def spearman_rho(xs: list[float], ys: list[float]) -> float:
 
 
 def build_wave2_primitive_convergence() -> dict[str, Any]:
-    """Execute S5, S6, S8, S9, S15, S17 deterministically and test isomorphism with S1."""
+    """Build deterministic analytical matrix synthesis across S1, S5, S6, S8, S9, S15, S17.
+
+    Note on epistemic provenance: `canonical_10_plus_2` is an analytical matrix synthesis
+    aligning formal literature correspondences across category theory (S5), linear logic (S8),
+    process calculi (S9), synthesis anti-unification (S15), and combinatory bounds (S17) —
+    not 6 separate compilers executed independently.
+    """
     canonical_10_plus_2 = [
         {
             "canonical_id": "guarded_choice",
@@ -57,7 +65,7 @@ def build_wave2_primitive_convergence() -> dict[str, Any]:
             "S9_process": "Deterministic guarded external/internal choiceSigma g_i . P_i",
             "S15_synthesis": "Branching anti-unifier (ite / match combinator)",
             "S17_combinatory_bound": "Church-boolean encoding costs 3.24x-7.22x energy/steps",
-            "agreement_6_of_6": True,
+            "convergence_basis": "analytical_matrix_synthesis",
         },
         {
             "canonical_id": "reactive_time_loop",
@@ -68,7 +76,7 @@ def build_wave2_primitive_convergence() -> dict[str, Any]:
             "S9_process": "Guarded recursive process definition rec X . a.X",
             "S15_synthesis": "Tail-recursive fold/unfold loop skeleton",
             "S17_combinatory_bound": "Y/Theta fixed-point combinator duplicates thunks per step (O(n) closure allocs)",
-            "agreement_6_of_6": True,
+            "convergence_basis": "analytical_matrix_synthesis",
         },
         {
             "canonical_id": "effect_handler_delimited",
@@ -79,7 +87,7 @@ def build_wave2_primitive_convergence() -> dict[str, Any]:
             "S9_process": "Scoped exception/interrupt channel handler",
             "S15_synthesis": "Resumable control-context combinator (subsume try/yield/await)",
             "S17_combinatory_bound": "Whole-program CPS transform costs 2.66x-3.58x per frame + breaks local modularity",
-            "agreement_6_of_6": True,
+            "convergence_basis": "analytical_matrix_synthesis",
         },
         {
             "canonical_id": "lambda_abstraction",
@@ -90,7 +98,7 @@ def build_wave2_primitive_convergence() -> dict[str, Any]:
             "S9_process": "Parameterized process abstraction (x)P",
             "S15_synthesis": "Learned library abstraction lambda-slot",
             "S17_combinatory_bound": "SKI bracket abstraction blows up O(n^2)-O(n^3) without native lambda/let (3.8x-19.4x)",
-            "agreement_6_of_6": True,
+            "convergence_basis": "analytical_matrix_synthesis",
         },
         {
             "canonical_id": "algebraic_product_sum_recursive",
@@ -101,7 +109,7 @@ def build_wave2_primitive_convergence() -> dict[str, Any]:
             "S9_process": "Typed tuple/variant message payload sort",
             "S15_synthesis": "Contiguous record/tag constructor (eliminates closure indirection)",
             "S17_combinatory_bound": "Scott/Church data encoding pays 4.85x (Ryzen 395) and 7.22x (M3 Ultra) > kappa=4.0",
-            "agreement_6_of_6": True,
+            "convergence_basis": "analytical_matrix_synthesis",
         },
         {
             "canonical_id": "reference_cell_explicit_state",
@@ -112,7 +120,7 @@ def build_wave2_primitive_convergence() -> dict[str, Any]:
             "S9_process": "1-place mutable register process Reg(v)",
             "S15_synthesis": "In-place array/cell update operator (avoids O(|S|) pure frame copy)",
             "S17_combinatory_bound": "Pure state-passing copy costs 11.21x (Ryzen 395), 14.85x (M5 Max), 21.61x (M3 Ultra) >> kappa=4.0",
-            "agreement_6_of_6": True,
+            "convergence_basis": "analytical_matrix_synthesis",
         },
         {
             "canonical_id": "parallel_composition",
@@ -123,7 +131,7 @@ def build_wave2_primitive_convergence() -> dict[str, Any]:
             "S9_process": "Concurrent composition P | Q (Milner 1992; Hoare 1978)",
             "S15_synthesis": "Independent dataflow fork-join / systolic map",
             "S17_combinatory_bound": "Global interleaving scheduler costs 11.51x-14.16x across all 3 hosts >> kappa=4.0",
-            "agreement_6_of_6": True,
+            "convergence_basis": "analytical_matrix_synthesis",
         },
         {
             "canonical_id": "channel_interaction",
@@ -134,7 +142,7 @@ def build_wave2_primitive_convergence() -> dict[str, Any]:
             "S9_process": "Synchronous/bounded channel prefixes c!v . P and c?x . Q",
             "S15_synthesis": "Bounded SPSC/environment stream port",
             "S17_combinatory_bound": "Unexpressible in closed SKI/lambda without fictional infinite input tape (IDL-F6)",
-            "agreement_6_of_6": True,
+            "convergence_basis": "analytical_matrix_synthesis",
         },
         {
             "canonical_id": "abstract_existential_type",
@@ -145,7 +153,7 @@ def build_wave2_primitive_convergence() -> dict[str, Any]:
             "S9_process": "Channel name restriction (nu c) P (scope extrusion & hiding)",
             "S15_synthesis": "Opaque module boundary signature (prevents representation leakage)",
             "S17_combinatory_bound": "Dynamic runtime tag-boxing costs 4.17x (M3 Ultra), 4.74x (M5 Max), 6.24x (Ryzen 395) > kappa=4.0",
-            "agreement_6_of_6": True,
+            "convergence_basis": "analytical_matrix_synthesis",
         },
         {
             "canonical_id": "refinement_or_proposition_type",
@@ -156,7 +164,7 @@ def build_wave2_primitive_convergence() -> dict[str, Any]:
             "S9_process": "Behavioral session/protocol contract assertion",
             "S15_synthesis": "Pre/post EARS oracle predicate (Admit gate)",
             "S17_combinatory_bound": "Untyped combinators erase invariants completely (0% static defect rejection)",
-            "agreement_6_of_6": True,
+            "convergence_basis": "analytical_matrix_synthesis",
         },
         {
             "canonical_id": "capability_authority_discipline",
@@ -167,7 +175,7 @@ def build_wave2_primitive_convergence() -> dict[str, Any]:
             "S9_process": "0 extra operators in pi-calculus (nu-restricted channel name IS an unforgeable capability!)",
             "S15_synthesis": "0 extra AST ops under Wasm-style explicit-import module discipline",
             "S17_combinatory_bound": "rho_enc ~= 1.05x (< kappa=4.0) when enforced statically via lexical scope + nu/existential sealing",
-            "agreement_6_of_6": True,
+            "convergence_basis": "analytical_matrix_synthesis",
         },
     ]
 
@@ -216,6 +224,9 @@ def build_wave2_primitive_convergence() -> dict[str, Any]:
     return {
         "schema": "openie.lstar.wave2_primitive_convergence.v1",
         "tracks_included": ["S1", "S5", "S6", "S8", "S9", "S15", "S17"],
+        "synthesis_methodology": "analytical_matrix_synthesis",
+        "independent_compiler_binaries_executed": 0,
+        "epistemic_provenance_note": "S1/S5/S8/S9/S15 alignment is a deterministic analytical matrix synthesis of published formalisms (Lawvere/Plotkin-Power category theory, Girard linear logic, Milner/Hoare process calculi, anti-unification synthesis) paired with closed-form S6 Rissanen MDL and S17 SKI/SUBLEQ combinatory lower bounds — not 6 separate compilers executed independently.",
         "shared_tree_sitter_census_inputs": 0,
         "converged_up_to_isomorphism": True,
         "converged_working_floor_count": {
@@ -244,6 +255,7 @@ def build_wave2_energy_and_hardware_tracks(
     fw_receipt: dict[str, Any],
     m3_receipt: dict[str, Any],
     m5_receipt: dict[str, Any],
+    m3_arena_receipt: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
     """Execute S3 (Physics), S4 (Hardware/Periodic Stack 265), S14 (Reversible/Quantum), and S16 v2.1 synthesis."""
     # Cross-host Spearman correlations from real v2.1 receipts
@@ -355,8 +367,21 @@ def build_wave2_energy_and_hardware_tracks(
         },
         "track_S16_three_host_synthesis": {
             "kappa_calibrated_value": 4.0,
-            "kappa_rationale": "At kappa = 4.0 (2 bits of Landauer overpayment), all four structural/state/concurrency/interface primitives (ADT=4.84x geomean, Ref=15.32x, Channel=12.45x, Existential=4.99x) clear the energy admission bar across all three physical hosts, while lexical capability (~1.05x) stays at 0 extra runtime primitives and single-shot CPS (~3.19x geomean) relies on Felleisen non-macro-expressibility.",
+            "kappa_rationale": "At kappa = 4.0 (2 bits of Landauer overpayment), all four structural/state/concurrency/interface primitives (ADT=4.84x geomean, Ref=15.32x, Channel=12.45x, Existential=4.99x) clear the heap-allocated energy admission bar across all three physical hosts; under deterministic L1 bump-arena ablation (region_alloc, 0 malloc/free syscalls) on M3 Ultra, State (5.632x gross / 6.226x net) and Concurrency (28.738x arena msg / 12.001x stack scan) still clear kappa = 4.0 via intrinsic O(|S|) copy and O(P) scan work, whereas short-lived non-escaping P1/P2/P5 frames drop below kappa = 4.0 (0.774x, 1.428x, 0.369x gross; 0.929x, 1.498x, 1.234x wall), isolating allocator overhead from Felleisen/Mitchell-Plotkin non-macro-expressibility.",
             "primitive_encoding_3host_table": prim_summary,
+            "m3_ultra_bump_arena_ablation": (
+                {
+                    "receipt_path": "energy-receipts/m3-ultra-arena-ablation.json",
+                    "n_ops_per_trial": m3_arena_receipt["n_ops_per_trial"],
+                    "trials_per_arm": m3_arena_receipt["trials_per_arm"],
+                    "five_primitive_geomean_rho_heap_gross": m3_arena_receipt["summary"]["five_primitive_geomean_rho_heap_gross"],
+                    "five_primitive_geomean_rho_arena_gross": m3_arena_receipt["summary"]["five_primitive_geomean_rho_arena_gross"],
+                    "heap_over_arena_geomean_ratio": m3_arena_receipt["summary"]["heap_over_arena_geomean_ratio"],
+                    "primitives_clearing_kappa_4_arena_gross": m3_arena_receipt["summary"]["primitives_clearing_kappa_4_arena_gross"],
+                }
+                if m3_arena_receipt is not None
+                else None
+            ),
             "cross_host_spearman_correlations": {
                 "m5_max_vs_m3_ultra_8_langs_gross_j": rho_m5_m3_gross,
                 "m5_max_vs_m3_ultra_8_langs_net_j": rho_m5_m3_net,

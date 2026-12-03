@@ -2,7 +2,9 @@
 (function () {
   const STORAGE_KEY = 'oe-tutorials-v1', registry = new Map();
   let catalog = [], activeTrack = 'all', activeId = 'lab-01-quorum-sepj', activeStep = 1;
-  let activeInstance = null, paused = false, hitBoxes = [], lastTs = 0, simTime = 0, lastTelemAt = 0;
+  let activeInstance = null, paused = false, hitBoxes = [], lastTs = 0, simTime = 0, lastTelemAt = 0, rafId = 0;
+  const reducedMotionQuery = typeof window !== 'undefined' && window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+  function prefersReducedMotion() { return Boolean(reducedMotionQuery && reducedMotionQuery.matches); }
 
   function loadProgress() {
     try {
@@ -93,7 +95,7 @@
           const nv = Number(inp.value); activeInstance.params[c.key] = nv;
           div.querySelector(`#val-${c.key}`).textContent = c.fmt ? c.fmt(nv) : String(nv);
           if (activeInstance.onParamChange) activeInstance.onParamChange(c.key, nv);
-          evaluateGoal();
+          evaluateGoal(); renderStaticIfReduced();
         });
       } else if (c.type === 'select') {
         const cur = String(activeInstance.params[c.key]);
@@ -102,7 +104,7 @@
         sel.addEventListener('change', () => {
           const parsed = c.numeric ? Number(sel.value) : sel.value; activeInstance.params[c.key] = parsed;
           if (activeInstance.onParamChange) activeInstance.onParamChange(c.key, parsed);
-          evaluateGoal();
+          evaluateGoal(); renderStaticIfReduced();
         });
       } else if (c.type === 'toggle') {
         const on = Boolean(activeInstance.params[c.key]); div.style.minWidth = 'auto'; div.style.flex = '0 0 auto';
@@ -110,12 +112,12 @@
         div.querySelector('button').addEventListener('click', () => {
           activeInstance.params[c.key] = !activeInstance.params[c.key];
           if (activeInstance.onParamChange) activeInstance.onParamChange(c.key, activeInstance.params[c.key]);
-          renderControls(); evaluateGoal();
+          renderControls(); evaluateGoal(); renderStaticIfReduced();
         });
       } else if (c.type === 'action') {
         div.style.minWidth = 'auto'; div.style.flex = '0 0 auto';
         div.innerHTML = `<button type="button" class="tut-btn tut-btn-action">${c.label}</button>`;
-        div.querySelector('button').addEventListener('click', () => { c.onClick(activeInstance.params); renderControls(); evaluateGoal(); });
+        div.querySelector('button').addEventListener('click', () => { c.onClick(activeInstance.params); renderControls(); evaluateGoal(); renderStaticIfReduced(); });
       }
       wrap.appendChild(div);
     });
@@ -125,7 +127,7 @@
     const meta = currentMeta(), el = document.getElementById('tut-stepper');
     if (!el || !meta) return;
     const doneSteps = progress.steps[meta.id] || [];
-    el.innerHTML = meta.steps.map((s) => `<button type="button" class="tut-step-btn ${s.step === activeStep ? 'active' : ''} ${doneSteps.includes(s.step) ? 'completed' : ''}" data-step="${s.step}"><div style="opacity:0.75;font-size:0.64rem;text-transform:uppercase">Step ${s.step} · ${s.kind}</div><div style="font-weight:600;margin-top:2px">${s.title}</div></button>`).join('');
+    el.innerHTML = meta.steps.map((s) => `<button type="button" class="tut-step-btn ${s.step === activeStep ? 'active' : ''} ${doneSteps.includes(s.step) ? 'completed' : ''}" data-step="${s.step}" aria-pressed="${s.step === activeStep ? 'true' : 'false'}"><div style="opacity:0.75;font-size:0.64rem;text-transform:uppercase">Step ${s.step} · ${s.kind}</div><div style="font-weight:600;margin-top:2px">${s.title}</div></button>`).join('');
     el.querySelectorAll('[data-step]').forEach((b) => b.addEventListener('click', () => setStep(Number(b.getAttribute('data-step')))));
   }
 
@@ -161,7 +163,7 @@
       box.innerHTML = `<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:0.5rem;align-items:center"><span style="font-family:var(--font-mono);font-size:0.7rem;text-transform:uppercase" class="${activeStep === 2 ? 'tone-rose' : 'tone-emerald'}">Step ${activeStep} · ${stepObj.title}</span><span id="tut-goal-status" style="font-family:var(--font-mono);font-size:0.74rem" class="${done ? 'tone-emerald' : 'tone-amber'}">${done ? '✓ Objective Verified!' : '⚡ Mission: ' + stepObj.goal}</span></div>
         <p style="margin:0.55rem 0 0.85rem;font-size:0.92rem;line-height:1.6;color:var(--tut-text)">${stepObj.prompt}</p>
         <div style="display:flex;flex-wrap:wrap;gap:0.6rem;align-items:center"><button type="button" class="tut-btn tut-btn-action" id="tut-preset-btn">⚡ Configure Step ${activeStep} Setup</button><button type="button" class="tut-btn tut-btn-primary" id="tut-adv-btn">${activeStep === 2 ? 'Step 3: Engage Verified Mechanism →' : 'Step 4: Verify Receipt & Claim Badge →'}</button></div>`;
-      document.getElementById('tut-preset-btn')?.addEventListener('click', () => { if (activeInstance?.applyPreset) activeInstance.applyPreset(activeStep, activeInstance.params); renderControls(); evaluateGoal(); });
+      document.getElementById('tut-preset-btn')?.addEventListener('click', () => { if (activeInstance?.applyPreset) activeInstance.applyPreset(activeStep, activeInstance.params); renderControls(); evaluateGoal(); renderStaticIfReduced(); });
       document.getElementById('tut-adv-btn')?.addEventListener('click', () => setStep(activeStep + 1));
       evaluateGoal();
     } else {
@@ -186,7 +188,7 @@
     const u = new URL(window.location.href); u.searchParams.set('lab', activeId); u.searchParams.set('step', String(activeStep));
     window.history.replaceState({}, '', u.pathname + u.search);
   }
-  function setStep(stepNum) { activeStep = Math.max(1, Math.min(4, stepNum)); renderStepper(); renderLessonBox(); syncUrl(); }
+  function setStep(stepNum) { activeStep = Math.max(1, Math.min(4, stepNum)); renderStepper(); renderLessonBox(); syncUrl(); renderStaticIfReduced(); }
 
   function openLab(id, step = 1) {
     const meta = catalog.find((l) => l.id === id) || catalog[0];
@@ -198,26 +200,38 @@
     setTxt('tut-track-tag', `${meta.track_label} · Lab ${String(meta.number).padStart(2, '0')}/${String(catalog.length || 12).padStart(2, '0')}`);
     setTxt('tut-title', meta.title); setTxt('tut-subtitle', meta.subtitle); setTxt('tut-concept', meta.key_concept);
     const fullLink = document.getElementById('tut-embed-open-full'); if (fullLink) fullLink.href = `/tutorials/?lab=${meta.id}`;
-    renderRail(); renderControls(); renderStepper(); renderLessonBox(); renderTelemetry(); syncUrl();
+    renderRail(); renderControls(); renderStepper(); renderLessonBox(); renderTelemetry(); syncUrl(); renderStaticIfReduced();
     return { id: meta.id, title: meta.title, step: activeStep };
   }
 
-  function frame(ts) {
-    const dt = lastTs ? Math.min(0.05, (ts - lastTs) / 1000) : 0.016; lastTs = ts;
+  function drawCanvasOnce(dt, advanceSim) {
     const canvas = document.getElementById('tut-canvas');
-    if (canvas && activeInstance) {
-      const rect = canvas.parentElement.getBoundingClientRect(), dpr = Math.min(window.devicePixelRatio || 1, 2);
-      const cw = Math.max(300, Math.floor(rect.width)), ch = Math.max(240, Math.floor(rect.height));
-      if (canvas.width !== cw * dpr || canvas.height !== ch * dpr) { canvas.width = cw * dpr; canvas.height = ch * dpr; }
-      const ctx = canvas.getContext('2d'); ctx.save(); ctx.scale(dpr, dpr);
-      if (!paused && activeInstance.step) { simTime += dt; activeInstance.step(dt, simTime, activeInstance.params); }
-      hitBoxes = []; activeInstance.draw(ctx, cw, ch, getPalette(), activeInstance.params, drawHelpers, simTime); ctx.restore();
-      if (ts - lastTelemAt > 120) { lastTelemAt = ts; renderTelemetry(); evaluateGoal(); }
-    }
-    requestAnimationFrame(frame);
+    if (!canvas || !activeInstance) return;
+    const rect = canvas.parentElement.getBoundingClientRect(), dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const cw = Math.max(300, Math.floor(rect.width)), ch = Math.max(240, Math.floor(rect.height));
+    if (canvas.width !== cw * dpr || canvas.height !== ch * dpr) { canvas.width = cw * dpr; canvas.height = ch * dpr; }
+    const ctx = canvas.getContext('2d'); ctx.save(); ctx.scale(dpr, dpr);
+    if (advanceSim && !paused && activeInstance.step) { simTime += dt; activeInstance.step(dt, simTime, activeInstance.params); }
+    hitBoxes = []; activeInstance.draw(ctx, cw, ch, getPalette(), activeInstance.params, drawHelpers, simTime); ctx.restore();
   }
 
-  function resetAllProgress() { progress = { mastered: [], steps: {}, choices: {} }; saveProgress(progress); renderProgressHeader(); renderRail(); renderStepper(); renderLessonBox(); }
+  function renderStaticIfReduced() {
+    if (!prefersReducedMotion()) return;
+    if (activeInstance?.step && simTime === 0) { simTime = 0.016; activeInstance.step(0.016, simTime, activeInstance.params); }
+    drawCanvasOnce(0, false);
+    renderTelemetry();
+    evaluateGoal();
+  }
+
+  function frame(ts) {
+    if (prefersReducedMotion()) { rafId = 0; renderStaticIfReduced(); return; }
+    const dt = lastTs ? Math.min(0.05, (ts - lastTs) / 1000) : 0.016; lastTs = ts;
+    drawCanvasOnce(dt, true);
+    if (ts - lastTelemAt > 120) { lastTelemAt = ts; renderTelemetry(); evaluateGoal(); }
+    rafId = requestAnimationFrame(frame);
+  }
+
+  function resetAllProgress() { progress = { mastered: [], steps: {}, choices: {} }; saveProgress(progress); renderProgressHeader(); renderRail(); renderStepper(); renderLessonBox(); renderStaticIfReduced(); }
 
   function init() {
     const catEl = document.getElementById('oe-tutorials-catalog'); if (!catEl) return;
@@ -238,19 +252,27 @@
     const canvas = document.getElementById('tut-canvas');
     canvas?.addEventListener('click', (e) => {
       const r = canvas.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
-      for (let i = hitBoxes.length - 1; i >= 0; i--) { const b = hitBoxes[i]; if (x >= b.x && x <= b.x + b.w && y >= b.y && y <= b.y + b.h) { b.fn(); renderControls(); renderTelemetry(); evaluateGoal(); break; } }
+      for (let i = hitBoxes.length - 1; i >= 0; i--) { const b = hitBoxes[i]; if (x >= b.x && x <= b.x + b.w && y >= b.y && y <= b.y + b.h) { b.fn(); renderControls(); renderTelemetry(); evaluateGoal(); renderStaticIfReduced(); break; } }
     });
     canvas?.addEventListener('mousemove', (e) => {
       const r = canvas.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
       canvas.style.cursor = hitBoxes.some((b) => x >= b.x && x <= b.x + b.w && y >= b.y && y <= b.y + b.h) ? 'pointer' : 'default';
     });
     document.addEventListener('keydown', (e) => {
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
       if (['INPUT', 'SELECT', 'TEXTAREA'].includes(document.activeElement?.tagName)) return;
       if (e.key >= '1' && e.key <= '4') setStep(Number(e.key));
       else if (e.key === '[' || e.key === ']') openLab(catalog[(catalog.findIndex((x) => x.id === activeId) + (e.key === ']' ? 1 : catalog.length - 1)) % catalog.length].id, 1);
     });
+    window.addEventListener('resize', () => renderStaticIfReduced());
+    if (reducedMotionQuery?.addEventListener) {
+      reducedMotionQuery.addEventListener('change', (ev) => {
+        if (ev.matches) renderStaticIfReduced();
+        else if (!rafId) { lastTs = 0; rafId = requestAnimationFrame(frame); }
+      });
+    }
     openLab(params.get('lab') || catalog[0]?.id, Number(params.get('step')) || 1);
-    requestAnimationFrame(frame);
+    if (!prefersReducedMotion()) { rafId = requestAnimationFrame(frame); } else { renderStaticIfReduced(); }
   }
 
   window.OE_TUTORIALS = { register(id, factory) { registry.set(id, factory); }, _registry: registry, _helpers: drawHelpers, boot: init };
@@ -259,6 +281,6 @@
     openLab: (id, step = 1) => openLab(id, step),
     getProgress: () => ({ masteredCount: progress.mastered.length, total: catalog.length, masteredIds: [...progress.mastered], steps: { ...progress.steps } }),
     resetProgress: () => resetAllProgress(),
-    setParam: (k, v) => { if (activeInstance) { activeInstance.params[k] = v; if (activeInstance.onParamChange) activeInstance.onParamChange(k, v); renderControls(); evaluateGoal(); } }
+    setParam: (k, v) => { if (activeInstance) { activeInstance.params[k] = v; if (activeInstance.onParamChange) activeInstance.onParamChange(k, v); renderControls(); evaluateGoal(); renderStaticIfReduced(); } }
   };
 })();

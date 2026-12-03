@@ -109,15 +109,15 @@
     "voiced_target_languages_count": 31,
     "captioned_15s_languages_count": 50,
     "selector_codes_count": 50,
-    "voiced_90s_languages_count": 29,
+    "voiced_90s_languages_count": 26,
     "voiced_90s_synthesized_languages_count": 31,
-    "voiced_15s_variants_count": 828,
+    "voiced_15s_variants_count": 827,
     "voiced_15s_synthesized_variants_count": 899,
-    "voiced_15s_quarantined_variants_count": 83,
+    "voiced_15s_quarantined_variants_count": 84,
     "captioned_15s_variants_count": 1462,
-    "voiced_90s_variants_count": 152,
+    "voiced_90s_variants_count": 140,
     "voiced_90s_synthesized_variants_count": 124,
-    "voiced_90s_quarantined_variants_count": 9,
+    "voiced_90s_quarantined_variants_count": 21,
     "radio_rss_feeds_on_disk_count": 31,
     "radio_rss_target_feeds_count": 31,
     "radio_opus_24kbps_on_disk_count": 29,
@@ -321,6 +321,126 @@
       }
     ]
   },
+  "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+  "quarantined_audio_variants": [
+    {
+      "study_slug": "from-ephemeral-inference-to-compiled-agency",
+      "length": "15s",
+      "lang": "sw",
+      "audio_url": "/media/tv/planetary-15s/audio/from-ephemeral-inference-to-compiled-agency/sw.m4a",
+      "vtt_url": "/media/tv/planetary-15s/captions/from-ephemeral-inference-to-compiled-agency/sw.vtt",
+      "gate_status": "quarantined_caption_only",
+      "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired"
+    },
+    {
+      "study_slug": "from-ephemeral-inference-to-compiled-agency",
+      "length": "90s",
+      "lang": "sw",
+      "audio_url": "/media/tv/planetary-90s/audio/from-ephemeral-inference-to-compiled-agency/sw.m4a",
+      "vtt_url": "/media/tv/planetary-90s/captions/from-ephemeral-inference-to-compiled-agency/sw.vtt",
+      "gate_status": "quarantined_caption_only",
+      "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired"
+    },
+    {
+      "study_slug": "from-ephemeral-inference-to-compiled-agency",
+      "length": "90s",
+      "lang": "mr",
+      "audio_url": "/media/tv/planetary-90s/audio/from-ephemeral-inference-to-compiled-agency/mr.m4a",
+      "vtt_url": "/media/tv/planetary-90s/captions/from-ephemeral-inference-to-compiled-agency/mr.vtt",
+      "gate_status": "quarantined_caption_only",
+      "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired"
+    },
+    {
+      "study_slug": "from-ephemeral-inference-to-compiled-agency",
+      "length": "90s",
+      "lang": "jv",
+      "audio_url": "/media/tv/planetary-90s/audio/from-ephemeral-inference-to-compiled-agency/jv.m4a",
+      "vtt_url": "/media/tv/planetary-90s/captions/from-ephemeral-inference-to-compiled-agency/jv.vtt",
+      "gate_status": "quarantined_caption_only",
+      "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired"
+    },
+    {
+      "study_slug": "deterministic-null",
+      "length": "90s",
+      "lang": "sw",
+      "audio_url": "/media/tv/planetary-90s/audio/deterministic-null/sw.m4a",
+      "vtt_url": "/media/tv/planetary-90s/captions/deterministic-null/sw.vtt",
+      "gate_status": "quarantined_caption_only",
+      "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired"
+    },
+    {
+      "study_slug": "deterministic-null",
+      "length": "90s",
+      "lang": "mr",
+      "audio_url": "/media/tv/planetary-90s/audio/deterministic-null/mr.m4a",
+      "vtt_url": "/media/tv/planetary-90s/captions/deterministic-null/mr.vtt",
+      "gate_status": "quarantined_caption_only",
+      "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired"
+    },
+    {
+      "study_slug": "deterministic-null",
+      "length": "90s",
+      "lang": "jv",
+      "audio_url": "/media/tv/planetary-90s/audio/deterministic-null/jv.m4a",
+      "vtt_url": "/media/tv/planetary-90s/captions/deterministic-null/jv.vtt",
+      "gate_status": "quarantined_caption_only",
+      "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired"
+    },
+    {
+      "study_slug": "rce-compile",
+      "length": "90s",
+      "lang": "sw",
+      "audio_url": "/media/tv/planetary-90s/audio/rce-compile/sw.m4a",
+      "vtt_url": "/media/tv/planetary-90s/captions/rce-compile/sw.vtt",
+      "gate_status": "quarantined_caption_only",
+      "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired"
+    },
+    {
+      "study_slug": "rce-compile",
+      "length": "90s",
+      "lang": "mr",
+      "audio_url": "/media/tv/planetary-90s/audio/rce-compile/mr.m4a",
+      "vtt_url": "/media/tv/planetary-90s/captions/rce-compile/mr.vtt",
+      "gate_status": "quarantined_caption_only",
+      "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired"
+    },
+    {
+      "study_slug": "rce-compile",
+      "length": "90s",
+      "lang": "jv",
+      "audio_url": "/media/tv/planetary-90s/audio/rce-compile/jv.m4a",
+      "vtt_url": "/media/tv/planetary-90s/captions/rce-compile/jv.vtt",
+      "gate_status": "quarantined_caption_only",
+      "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired"
+    },
+    {
+      "study_slug": "ai-reads-human",
+      "length": "90s",
+      "lang": "sw",
+      "audio_url": "/media/tv/planetary-90s/audio/ai-reads-human/sw.m4a",
+      "vtt_url": "/media/tv/planetary-90s/captions/ai-reads-human/sw.vtt",
+      "gate_status": "quarantined_caption_only",
+      "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired"
+    },
+    {
+      "study_slug": "ai-reads-human",
+      "length": "90s",
+      "lang": "mr",
+      "audio_url": "/media/tv/planetary-90s/audio/ai-reads-human/mr.m4a",
+      "vtt_url": "/media/tv/planetary-90s/captions/ai-reads-human/mr.vtt",
+      "gate_status": "quarantined_caption_only",
+      "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired"
+    },
+    {
+      "study_slug": "ai-reads-human",
+      "length": "90s",
+      "lang": "jv",
+      "audio_url": "/media/tv/planetary-90s/audio/ai-reads-human/jv.m4a",
+      "vtt_url": "/media/tv/planetary-90s/captions/ai-reads-human/jv.vtt",
+      "gate_status": "quarantined_caption_only",
+      "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired"
+    }
+  ],
   "languages": [
     {
       "code": "en",
@@ -898,9 +1018,10 @@
       "mean_lufs": -16.61,
       "mean_labse_cosine": 0.8653,
       "15s": {
-        "voiced_count": 29,
+        "voiced_count": 28,
         "voiced_synthesized_count": 29,
-        "voiced_quarantined_count": 0,
+        "voiced_quarantined_count": 1,
+        "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired",
         "captioned_count": 29,
         "text_count": 29,
         "review_status": "machine",
@@ -914,9 +1035,10 @@
         "reviewer_orcid": null
       },
       "90s": {
-        "voiced_count": 4,
+        "voiced_count": 0,
         "voiced_synthesized_count": 4,
-        "voiced_quarantined_count": 0,
+        "voiced_quarantined_count": 4,
+        "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired",
         "captioned_count": 4,
         "text_count": 4,
         "review_status": "machine",
@@ -1067,9 +1189,10 @@
         "reviewer_orcid": null
       },
       "90s": {
-        "voiced_count": 4,
+        "voiced_count": 0,
         "voiced_synthesized_count": 4,
-        "voiced_quarantined_count": 0,
+        "voiced_quarantined_count": 4,
+        "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired",
         "captioned_count": 4,
         "text_count": 4,
         "review_status": "machine",
@@ -1781,9 +1904,10 @@
         "reviewer_orcid": null
       },
       "90s": {
-        "voiced_count": 4,
+        "voiced_count": 0,
         "voiced_synthesized_count": 4,
-        "voiced_quarantined_count": 0,
+        "voiced_quarantined_count": 4,
+        "quarantine_reason": "mt_domain_hallucination_purged_vtt_repaired",
         "captioned_count": 4,
         "text_count": 4,
         "review_status": "machine",
