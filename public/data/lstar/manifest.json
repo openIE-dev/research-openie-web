@@ -1,5 +1,5 @@
 {
-  "artifact_count": 25,
+  "artifact_count": 26,
   "artifacts": [
     {
       "bytes": 242074,
@@ -12,14 +12,19 @@
       "sha256": "712b1d73fc648c34f14d4381ade93aec46ffca532fac4d0b7e974fa8513f0b83"
     },
     {
-      "bytes": 15319,
+      "bytes": 15405,
       "path": "/data/lstar/energy-receipts/fleet-landauer-summary.json",
-      "sha256": "720ec5419b902c6b1d44faa6a2a5d29222f054542f63ddd9bfbf799209598a15"
+      "sha256": "6ec8f5515473b0aac36c6433b2ec96d820c8dbb15f069039b7a4f282e2d716d6"
     },
     {
       "bytes": 12190,
       "path": "/data/lstar/energy-receipts/framework-ryzen-ai-max-395-rapl.json",
       "sha256": "a81f31c42a019efdddd076bec1ff2cfaa5b17817d0c1d422412c6806976d3429"
+    },
+    {
+      "bytes": 10415,
+      "path": "/data/lstar/energy-receipts/m3-ultra-arena-ablation.json",
+      "sha256": "6398307c5e592945c7a31be4c3c99b276415eb0f122d3fc107b332ccc05f662a"
     },
     {
       "bytes": 18934,
@@ -37,9 +42,9 @@
       "sha256": "4ea4379e4b24fe143cefac9e0280519930d049f90421eab25b4dfdd1eba54cdb"
     },
     {
-      "bytes": 7931,
+      "bytes": 8173,
       "path": "/data/lstar/falsifier-report-candidate-lstar.json",
-      "sha256": "3680b790ef5085bb48079540fa8b9e350faab02c0487d4776fc34eb906233e1e"
+      "sha256": "3cad51388f680cdab32dddeaafaf8634e9202a3b2c1b2190e273e54554db16cc"
     },
     {
       "bytes": 30511,
@@ -117,14 +122,14 @@
       "sha256": "78275ba1d37b606755cc37475a75d5df08648c2e2a2118aa0523c5091dbf7e53"
     },
     {
-      "bytes": 7408,
+      "bytes": 8192,
       "path": "/data/lstar/wave2-energy-and-hardware-tracks.json",
-      "sha256": "36266d24c3c1dcc573074c2e740a74061e333b8f187e23b6a74892ee1e309d21"
+      "sha256": "11e80a1c378c9d90bcf5c1c8b0841416dd0ae8e5adaccbb2121ce45d283ca39c"
     },
     {
-      "bytes": 14143,
+      "bytes": 14921,
       "path": "/data/lstar/wave2-primitive-convergence.json",
-      "sha256": "dd302eaa08efac4af597936e6591248a268cde5c9e9d3901b7a0a88c2710621c"
+      "sha256": "dc8b718a64e792a6329e27756137b45660d72fcb9a5580697183633525c1434d"
     }
   ],
   "energy_langs_commit_pin": "1356528",

@@ -2,12 +2,18 @@
 // Global 4-Altitude Reading Depth Bar ("Simplest First, Complex Last Resort").
 // Whisper-quiet floating glass pill bar: syncs html[data-reading-depth="plain|visual|builder|formal"],
 // persists in localStorage('oe-reading-depth'), and honors ?depth=plain|visual|builder|formal URL overrides.
+interface Props {
+  lang?: string;
+}
+const { lang = 'en' } = Astro.props;
 ---
 
 <nav
   id="gw-depth-bar"
   data-gw-bar
   data-active-depth="plain"
+  lang={lang !== 'en' ? 'en' : undefined}
+  dir={lang !== 'en' ? 'ltr' : undefined}
   aria-label="Reading depth selector"
   class="gw-depth-nav sticky top-16 z-80 px-2.5 sm:px-3 py-1.5 flex justify-center pointer-events-none print:hidden"
 >

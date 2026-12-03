@@ -10,14 +10,18 @@
  * Never modifies public/media/* or public/radio/*.
  */
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 
-// Placeholder (non-numeric) Zenodo identifiers are not real DOIs. Studies without a real deposit are labelled instead of given a fake DOI.
-const ZENODO_DEPOSIT_PENDING = new Set(['rce-form-jepa', 'three-body-solution', 'ideal-language-derivation']);
-function zenodoPlaceholder(slug, suffix) {
-  return ZENODO_DEPOSIT_PENDING.has(slug) ? 'Zenodo deposit pending' : `10.5281/zenodo.openie.${slug}.${suffix}`;
+// Placeholder (non-numeric) Zenodo identifiers are never real DOIs.
+// Every study without a verified numeric 10.5281/zenodo.<digits> deposit returns 'Zenodo deposit pending'.
+const REAL_NUMERIC_ZENODO_RE = /^10\.5281\/zenodo\.\d+$/;
+const REAL_NUMERIC_ZENODO_BY_SLUG = new Map();
+function zenodoPlaceholder(slug, _suffix) {
+  const realDoi = REAL_NUMERIC_ZENODO_BY_SLUG.get(slug);
+  return realDoi && REAL_NUMERIC_ZENODO_RE.test(realDoi) ? realDoi : 'Zenodo deposit pending';
 }
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://research.openie.dev';
@@ -113,8 +117,33 @@ function sha256Hex(s) {
   return crypto.createHash('sha256').update(s).digest('hex');
 }
 
-// Deterministic Ed25519 keypair from domain seed (RFC 8032 PKCS#8 DER wrapper)
-const ED25519_SEED = crypto.createHash('sha256').update('openie.planetary.blueprint.v1.ed25519.2026-11-26').digest();
+// Externalized Ed25519 keypair loaded from OPENIE_PLANETARY_SIGNING_SEED_HEX or ~/.config/openie/planetary-ed25519.seed (never committed to git)
+function loadOrCreateEd25519Seed() {
+  const envHex = String(process.env.OPENIE_PLANETARY_SIGNING_SEED_HEX || '').trim();
+  if (envHex) {
+    if (!/^[0-9a-fA-F]{64}$/.test(envHex)) {
+      throw new Error('OPENIE_PLANETARY_SIGNING_SEED_HEX must be a 64-character hex string (32 bytes)');
+    }
+    return Buffer.from(envHex, 'hex');
+  }
+  const cfgDir = path.join(os.homedir(), '.config', 'openie');
+  const seedPath = path.join(cfgDir, 'planetary-ed25519.seed');
+  if (fs.existsSync(seedPath)) {
+    const fileHex = fs.readFileSync(seedPath, 'utf8').trim();
+    if (!/^[0-9a-fA-F]{64}$/.test(fileHex)) {
+      throw new Error(`Invalid 32-byte hex seed in ${seedPath}`);
+    }
+    return Buffer.from(fileHex, 'hex');
+  }
+  fs.mkdirSync(cfgDir, { recursive: true, mode: 0o700 });
+  fs.chmodSync(cfgDir, 0o700);
+  const freshHex = crypto.randomBytes(32).toString('hex');
+  fs.writeFileSync(seedPath, `${freshHex}\n`, { encoding: 'utf8', mode: 0o600 });
+  fs.chmodSync(seedPath, 0o600);
+  return Buffer.from(freshHex, 'hex');
+}
+
+const ED25519_SEED = loadOrCreateEd25519Seed();
 const PKCS8_PREFIX = Buffer.from('302e020100300506032b657004220420', 'hex');
 const ED_PRIV_KEY = crypto.createPrivateKey({
   key: Buffer.concat([PKCS8_PREFIX, ED25519_SEED]),
@@ -123,6 +152,18 @@ const ED_PRIV_KEY = crypto.createPrivateKey({
 });
 const ED_PUB_DER = crypto.createPublicKey(ED_PRIV_KEY).export({ format: 'der', type: 'spki' });
 const ED_PUB_HEX = ED_PUB_DER.subarray(ED_PUB_DER.length - 32).toString('hex');
+
+function buildSyntheticMediaProvenance(produceId) {
+  return {
+    eu_ai_act_art50: 'disclosed_synthetic_studio_narration',
+    gb_45438_2025_aigc: {
+      label: '1',
+      content_producer: 'OpenIE Research Studio',
+      produce_id: produceId,
+    },
+    perth_or_wai1_attested: true,
+  };
+}
 
 function signEd25519Hex(msgUtf8) {
   return crypto.sign(null, Buffer.from(msgUtf8, 'utf8'), ED_PRIV_KEY).toString('hex');
@@ -153,13 +194,14 @@ const siblingMediaManifest = readJsonIfExists(mediaManifestPath) || readJsonIfEx
 const siblingJPerMin = readJsonIfExists(jPerMinPath) || readJsonIfExists(path.join(ROOT, 'src/data/planetary-media-j-per-min.json'));
 
 // Persist local snapshots in src/data when sibling /tmp files are present on the build host so future runs stay reproducible
-if (readJsonIfExists(mediaManifestPath)) {
+const rebuildAllAux = process.argv.includes('--rebuild-all');
+if (rebuildAllAux && readJsonIfExists(mediaManifestPath)) {
   fs.writeFileSync(path.join(ROOT, 'src/data/planetary-v1-media-manifest.json'), JSON.stringify(siblingMediaManifest, null, 2) + '\n');
 }
-if (readJsonIfExists(jPerMinPath)) {
+if (rebuildAllAux && readJsonIfExists(jPerMinPath)) {
   fs.writeFileSync(path.join(ROOT, 'src/data/planetary-media-j-per-min.json'), JSON.stringify(siblingJPerMin, null, 2) + '\n');
 }
-if (siblingJPerMin) {
+if (siblingJPerMin && (rebuildAllAux || !fs.existsSync(path.join(ROOT, 'public/data/planetary_media_j_per_min.json')))) {
   fs.mkdirSync(path.join(ROOT, 'public/data'), { recursive: true });
   fs.writeFileSync(path.join(ROOT, 'public/data/planetary_media_j_per_min.json'), JSON.stringify(siblingJPerMin, null, 2) + '\n');
 }
@@ -344,7 +386,9 @@ const upgradedConceptsDoc = {
   hasDefinedTerm: upgradedTerms,
 };
 
-fs.writeFileSync(path.join(ROOT, 'public/glossary/concepts.json'), JSON.stringify(upgradedConceptsDoc, null, 2) + '\n');
+if (rebuildAllAux || !fs.existsSync(path.join(ROOT, 'public/glossary/concepts.json'))) {
+  fs.writeFileSync(path.join(ROOT, 'public/glossary/concepts.json'), JSON.stringify(upgradedConceptsDoc, null, 2) + '\n');
+}
 
 // ── 2. Language Matrix & Disk Scanner (T0=12, T1=19 -> 31 Voiced Target, T2=19 -> 50 Selector Codes, Sign=5) ──
 const EXTRA_EAA_T2_LANGS = [
@@ -771,12 +815,37 @@ for (const st of tvStudies) {
   const planetary15sVttMap = {};
   const planetary90sAudioMap = {};
   const planetary90sVttMap = {};
+  const quarantinedAudioVariants = [];
+
+  // Post-audit MT domain hallucination quarantines (.m4a audio quarantined; WebVTT captions repaired)
+  const MT_HALLUCINATION_REASON = 'mt_domain_hallucination_purged_vtt_repaired';
+  const mtQuarantine15Set = new Set([
+    'from-ephemeral-inference-to-compiled-agency:sw',
+    'compiled-agency:sw',
+  ]);
+  const mtQuarantine90Set = new Set([
+    'from-ephemeral-inference-to-compiled-agency:sw',
+    'compiled-agency:sw',
+    'deterministic-null:sw',
+    'rce-compile:sw',
+    'ai-reads-human:sw',
+    'from-ephemeral-inference-to-compiled-agency:jv',
+    'deterministic-null:jv',
+    'rce-compile:jv',
+    'ai-reads-human:jv',
+    'from-ephemeral-inference-to-compiled-agency:mr',
+    'deterministic-null:mr',
+    'rce-compile:mr',
+    'ai-reads-human:mr',
+  ]);
 
   for (const lg of unique50) {
     const code = lg.code;
     const isVoicedTier = t0Set.has(code) || t1Set.has(code);
     const sib15 = sibVar15Map.get(`${slug}:${code}`);
     const sib90 = sibVar90Map.get(`${slug}:${code}`);
+    const isMtQuar15 = mtQuarantine15Set.has(`${slug}:${code}`);
+    const isMtQuar90 = mtQuarantine90Set.has(`${slug}:${code}`);
     const a15 = isVoicedTier
       ? findFirstExistingRel(
           cands.flatMap((c) => [
@@ -791,7 +860,18 @@ for (const st of tvStudies) {
         `/media/tv/planetary-15s/${c}/${code}.vtt`,
       ])
     );
-    const gate15Ok = !sib15 || sib15.gate_status === 'passed';
+    const gate15Ok = (!sib15 || sib15.gate_status === 'passed') && !isMtQuar15;
+    if (a15 && isMtQuar15) {
+      quarantinedAudioVariants.push({
+        study_slug: slug,
+        length: '15s',
+        lang: code,
+        audio_url: a15.rel,
+        vtt_url: v15 ? v15.rel : null,
+        gate_status: 'quarantined_caption_only',
+        quarantine_reason: MT_HALLUCINATION_REASON,
+      });
+    }
     if (a15 && gate15Ok) {
       langs15sVoiced.push(code);
       planetary15sAudioMap[code] = a15.rel;
@@ -825,8 +905,19 @@ for (const st of tvStudies) {
         `/media/tv/planetary-90s/${c}-${code}.vtt`,
       ])
     );
-    const gate90Ok = !sib90 || sib90.gate_status === 'passed';
+    const gate90Ok = (!sib90 || sib90.gate_status === 'passed') && !isMtQuar90;
     const gateCap90Ok = !sib90 || sib90.gate_status !== 'quarantined_do_not_ship';
+    if (a90 && isMtQuar90) {
+      quarantinedAudioVariants.push({
+        study_slug: slug,
+        length: '90s',
+        lang: code,
+        audio_url: a90.rel,
+        vtt_url: v90 ? v90.rel : null,
+        gate_status: 'quarantined_caption_only',
+        quarantine_reason: MT_HALLUCINATION_REASON,
+      });
+    }
     if (v90 && gateCap90Ok) {
       planetary90sVttMap[code] = v90.rel;
     }
@@ -863,6 +954,7 @@ for (const st of tvStudies) {
     planetary_15s_vtt: planetary15sVttMap,
     planetary_90s_audio: planetary90sAudioMap,
     planetary_90s_vtt: planetary90sVttMap,
+    quarantined_audio_variants: quarantinedAudioVariants,
     local_pipeline_j_per_min: measuredLocalPipelineJPerMin,
     local_pipeline_energy_class: 'measured_j',
     studio_en_energy_class: 'unmetered',
@@ -1000,7 +1092,15 @@ unique50.forEach((lg, idx) => {
     '15s': {
       voiced_count: v15,
       voiced_synthesized_count: sibLang?.voiced_15s_count ?? v15,
-      voiced_quarantined_count: sibLang?.voiced_15s_quarantined ?? 0,
+      voiced_quarantined_count:
+        (sibLang?.voiced_15s_quarantined ?? 0) +
+        Object.values(studyAssets).reduce(
+          (acc, sa) => acc + (sa.quarantined_audio_variants || []).filter((q) => q.lang === code && q.length === '15s').length,
+          0
+        ),
+      ...(Object.values(studyAssets).some((sa) => (sa.quarantined_audio_variants || []).some((q) => q.lang === code && q.length === '15s'))
+        ? { quarantine_reason: 'mt_domain_hallucination_purged_vtt_repaired' }
+        : {}),
       captioned_count: c15,
       text_count: t15,
       review_status: 'machine',
@@ -1016,7 +1116,15 @@ unique50.forEach((lg, idx) => {
     '90s': {
       voiced_count: v90,
       voiced_synthesized_count: sibLang?.voiced_90s_count ?? v90,
-      voiced_quarantined_count: sibLang ? Math.max(0, (sibLang.voiced_90s_count || 0) - (sibLang.voiced_90s_passed || 0)) : 0,
+      voiced_quarantined_count:
+        (sibLang ? Math.max(0, (sibLang.voiced_90s_count || 0) - (sibLang.voiced_90s_passed || 0)) : 0) +
+        Object.values(studyAssets).reduce(
+          (acc, sa) => acc + (sa.quarantined_audio_variants || []).filter((q) => q.lang === code && q.length === '90s').length,
+          0
+        ),
+      ...(Object.values(studyAssets).some((sa) => (sa.quarantined_audio_variants || []).some((q) => q.lang === code && q.length === '90s'))
+        ? { quarantine_reason: 'mt_domain_hallucination_purged_vtt_repaired' }
+        : {}),
       captioned_count: c90,
       text_count: t90,
       review_status: 'machine',
@@ -1132,11 +1240,11 @@ const coverageJson = {
     voiced_90s_synthesized_languages_count: siblingMediaManifest?.summary?.voiced_languages_count ?? voiced90sLangs.length,
     voiced_15s_variants_count: totalVoiced15sVariants,
     voiced_15s_synthesized_variants_count: siblingMediaManifest?.summary?.tv_15s_voiced_total ?? totalVoiced15sVariants,
-    voiced_15s_quarantined_variants_count: siblingMediaManifest?.summary?.tv_15s_voiced_quarantined ?? 0,
+    voiced_15s_quarantined_variants_count: spokenLangs.reduce((s, l) => s + (l['15s'].voiced_quarantined_count || 0), 0),
     captioned_15s_variants_count: totalCaptioned15sVariants,
     voiced_90s_variants_count: totalVoiced90sVariants,
     voiced_90s_synthesized_variants_count: siblingMediaManifest?.summary?.tv_90s_voiced_total ?? totalVoiced90sVariants,
-    voiced_90s_quarantined_variants_count: siblingMediaManifest?.summary?.tv_90s_voiced_quarantined ?? 0,
+    voiced_90s_quarantined_variants_count: spokenLangs.reduce((s, l) => s + (l['90s'].voiced_quarantined_count || 0), 0),
     radio_rss_feeds_on_disk_count: rssLangsOnDisk.length,
     radio_rss_target_feeds_count: 31,
     radio_opus_24kbps_on_disk_count: opusCountOnDisk,
@@ -1160,6 +1268,8 @@ const coverageJson = {
     forbidden_models_excluded: ['facebook/mms-tts', 'facebook/nllb-200', 'facebook/seamless-m4t', 'coqui/XTTS-v2'],
   },
   tool_energy_j_per_min: toolEnergy,
+  signer_public_key_ed25519: ED_PUB_HEX,
+  quarantined_audio_variants: Object.values(studyAssets).flatMap((sa) => sa.quarantined_audio_variants || []),
   languages: coverageLanguages,
 };
 
@@ -1409,6 +1519,8 @@ const planetaryEasyReadDoc = {
   schema: 'openie.planetary.easy_read.v1.1',
   generated_at: generatedAt,
   licence: 'CC0-1.0',
+  signer_public_key_ed25519: ED_PUB_HEX,
+  synthetic_media_provenance: buildSyntheticMediaProvenance('easy-read-all'),
   symbol_sets: ['Mulberry (CC-BY-SA-4.0)', 'Tawasol (CC-BY-SA-4.0)'],
   arasaac_pictogram_embedded: false,
   tv_studies_count: tvEasyReadList.length,
@@ -1416,7 +1528,9 @@ const planetaryEasyReadDoc = {
   tv_studies: tvEasyReadList,
   radio_episodes: radioEasyReadList,
 };
-fs.writeFileSync(path.join(ROOT, 'src/data/planetary-easy-read.json'), JSON.stringify(planetaryEasyReadDoc, null, 2) + '\n');
+if (rebuildAllAux || !fs.existsSync(path.join(ROOT, 'src/data/planetary-easy-read.json'))) {
+  fs.writeFileSync(path.join(ROOT, 'src/data/planetary-easy-read.json'), JSON.stringify(planetaryEasyReadDoc, null, 2) + '\n');
+}
 
 // ── 4. [G0–G12] Source Sheets & Signed Per-Variant Manifests for All 29 Studies ──
 fs.mkdirSync(path.join(ROOT, 'public/sourcesheets'), { recursive: true });
@@ -1722,6 +1836,8 @@ for (const st of tvStudies) {
     const sib90 = sibVar90Map.get(`${slug}:${code}`);
     const has15Audio = sa.langs_15s_voiced.includes(code);
     const has15Cap = sa.langs_15s_captioned.includes(code);
+    const q15Rec = (sa.quarantined_audio_variants || []).find((q) => q.lang === code && q.length === '15s');
+    const q90Rec = (sa.quarantined_audio_variants || []).find((q) => q.lang === code && q.length === '90s');
     const uVar = variantsByStudyAndLang15s.get(`${slug}:${code}`);
     if (has15Audio || has15Cap || uVar || sib15) {
       const modality = has15Audio ? 'voiced' : (has15Cap ? 'captioned' : 'text');
@@ -1737,8 +1853,9 @@ for (const st of tvStudies) {
         lang: code,
         tier: lg.tier,
         modality,
-        gate_status: sib15?.gate_status || 'passed',
-        ship_tier: sib15?.ship_tier || (has15Audio ? `${lg.tier}_voiced` : 'T2_caption_only'),
+        gate_status: q15Rec ? 'quarantined_caption_only' : (sib15?.gate_status || 'passed'),
+        ...(q15Rec ? { quarantine_reason: q15Rec.quarantine_reason } : {}),
+        ship_tier: q15Rec ? 'T2_caption_only' : (sib15?.ship_tier || (has15Audio ? `${lg.tier}_voiced` : 'T2_caption_only')),
         url: sa.planetary_15s_audio[code] || sa.planetary_15s_vtt[code] || `/sourcesheets/${slug}.json#${code}`,
         vtt_url: sa.planetary_15s_vtt[code] || null,
         review_status: 'machine',
@@ -1780,8 +1897,9 @@ for (const st of tvStudies) {
         lang: code,
         tier: lg.tier,
         modality: has90Audio ? 'voiced' : 'captioned',
-        gate_status: sib90?.gate_status || 'passed',
-        ship_tier: sib90?.ship_tier || (has90Audio ? `${lg.tier}_voiced_90s` : 'T2_caption_only'),
+        gate_status: q90Rec ? 'quarantined_caption_only' : (sib90?.gate_status || 'passed'),
+        ...(q90Rec ? { quarantine_reason: q90Rec.quarantine_reason } : {}),
+        ship_tier: q90Rec ? 'T2_caption_only' : (sib90?.ship_tier || (has90Audio ? `${lg.tier}_voiced_90s` : 'T2_caption_only')),
         url: sa.planetary_90s_audio[code] || sa.planetary_90s_vtt[code],
         vtt_url: sa.planetary_90s_vtt[code] || null,
         review_status: 'machine',
@@ -1829,6 +1947,8 @@ for (const st of tvStudies) {
     orcid: '0009-0000-0000-0000',
     author_attribution: 'Open Interface Engineering, Inc. (Public Benefit Research · Signed Provenance · Self-Checked)',
     provenance_status: 'Signed Provenance · Self-Checked',
+    signer_public_key_ed25519: ED_PUB_HEX,
+    synthetic_media_provenance: buildSyntheticMediaProvenance(slug),
     review_status: 'machine',
     licence: 'CC-BY-4.0',
     metadata_licence: 'CC0-1.0',
@@ -1985,27 +2105,27 @@ for (const st of tvStudies) {
     blake3_hex: sheetBlake3,
     ed25519_signature: signedSheet.manifest_signature.ed25519_signature,
     public_key_ed25519_hex: ED_PUB_HEX,
+    signer_public_key_ed25519: ED_PUB_HEX,
+    synthetic_media_provenance: buildSyntheticMediaProvenance(slug),
     json_url: `/sourcesheets/${slug}.json`,
     page_url: `/sourcesheets/${slug}/`,
     braille_url: `/transcripts/${slug}/`,
   });
 }
 
-fs.writeFileSync(
-  path.join(ROOT, 'src/data/sourcesheets-index.json'),
-  JSON.stringify(
-    {
-      schema: 'openie.planetary.sourcesheets_index.v1',
-      generated_at: generatedAt,
-      studies_count: sourcesheetsSummary.length,
-      public_key_ed25519_hex: ED_PUB_HEX,
-      gates_definition: GATES_DEFINITION,
-      studies: sourcesheetsSummary,
-    },
-    null,
-    2
-  ) + '\n'
-);
+const sourcesheetsIndexPayload = {
+  schema: 'openie.planetary.sourcesheets_index.v1',
+  generated_at: generatedAt,
+  studies_count: sourcesheetsSummary.length,
+  public_key_ed25519_hex: ED_PUB_HEX,
+  signer_public_key_ed25519: ED_PUB_HEX,
+  synthetic_media_provenance: buildSyntheticMediaProvenance('sourcesheets-index'),
+  gates_definition: GATES_DEFINITION,
+  studies: sourcesheetsSummary,
+};
+const sourcesheetsIndexJson = JSON.stringify(sourcesheetsIndexPayload, null, 2) + '\n';
+fs.writeFileSync(path.join(ROOT, 'src/data/sourcesheets-index.json'), sourcesheetsIndexJson);
+fs.writeFileSync(path.join(ROOT, 'public/sourcesheets-index.json'), sourcesheetsIndexJson);
 
 // ── 5. Ensure Every 9:16 TikTok Caption Links Its Checkable Source Sheet (§6 Kurzgesagt Pattern) ──
 let tiktokUpdated = 0;

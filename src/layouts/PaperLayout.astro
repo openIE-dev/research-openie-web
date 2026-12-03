@@ -1,11 +1,15 @@
 ---
+import fs from 'node:fs';
+import path from 'node:path';
 import Layout from './Layout.astro';
 import StudyJsonLd from '../components/StudyJsonLd.astro';
 import PaperGravityWell from '../components/PaperGravityWell.astro';
 import gravityWell from '../data/gravity-well.json';
+import studiesData from '../data/studies.json';
+import { revisionOf } from '../lib/revision.mjs';
 import 'katex/dist/katex.min.css';
 import { getCollection } from 'astro:content';
-import { LANGS } from '../i18n';
+import { LANGS, getShellStrings } from '../i18n';
 
 interface Props {
   title: string;
@@ -37,16 +41,43 @@ const {
   lang = 'en',
 } = Astro.props;
 const L = lang === 'en' ? null : (LANGS as any)[lang];
+const UI = getShellStrings(lang);
 const dir = L ? L.dir : 'ltr';
+const enBadgeAttr = lang !== 'en' ? { lang: 'en', dir: 'ltr' } : {};
 const SITE = 'https://research.openie.dev';
+const ROOT = process.cwd();
 const avail = paperId ? (await getCollection('translations')).filter((t) => t.data.source === paperId).map((t) => t.data.lang).sort() : [];
 const enPath = `${basePath}${paperId}/`;
 const alternates = avail.length ? [{ hreflang: 'en', href: SITE + enPath }, ...avail.map((l) => ({ hreflang: l, href: `${SITE}/${l}/papers/${paperId}/` })), { hreflang: 'x-default', href: SITE + enPath }] : [];
 
-const citeUrl = paperId ? `https://research.openie.dev${basePath}${paperId}/` : 'https://research.openie.dev/';
-const pdfUrl = paperId ? `https://research.openie.dev/pdfs/${paperId}.pdf` : pdfHref;
+const canonicalUrl = paperId ? (lang === 'en' ? `${SITE}${basePath}${paperId}/` : `${SITE}/${lang}/papers/${paperId}/`) : `${SITE}/`;
+const citeUrl = canonicalUrl;
+const pdfUrl = paperId ? `${SITE}/pdfs/${paperId}.pdf` : pdfHref;
+const pdfOnDisk = paperId ? fs.existsSync(path.join(ROOT, 'public/pdfs', `${paperId}.pdf`)) : false;
+const posterOnDisk = paperId ? fs.existsSync(path.join(ROOT, 'public/media/tv/posters', `${paperId}-poster.jpg`)) : false;
+const ogImage = posterOnDisk
+  ? `${SITE}/media/tv/posters/${paperId}-poster.jpg`
+  : `${SITE}/media/tv/posters/universal-coding-basis-poster.jpg`;
 const mdHref = paperId && lang === 'en' ? `${basePath.replace(/\/$/, '')}/${paperId}.md` : null;
-const mdUrl = mdHref ? `https://research.openie.dev${mdHref}` : null;
+const mdUrl = mdHref ? `${SITE}${mdHref}` : null;
+
+const studyMeta = paperId ? studiesData.studies.find((x) => x.id === paperId) : null;
+const isProduct = Boolean(studyMeta && (studyMeta.group === 'product' || studyMeta.url.includes('/products/')));
+function resolveStudyIsoDate(): string {
+  const raw = (studyMeta as any)?.date;
+  if (typeof raw === 'string' && /^\d{4}-\d{2}-\d{2}/.test(raw)) return raw.slice(0, 10);
+  if (!paperId) return '2026-11-29';
+  const revSource = paperId === 'rce-jepa' ? 'src/components/RceJepaPaper.astro' : `src/content/${isProduct ? 'products' : 'papers'}/${paperId}.md`;
+  const rev = revisionOf(revSource);
+  const months: Record<string, string> = {
+    January: '01', February: '02', March: '03', April: '04', May: '05', June: '06',
+    July: '07', August: '08', September: '09', October: '10', November: '11', December: '12',
+  };
+  const dm = String(rev?.date || '').match(/^(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})$/);
+  return dm ? `${dm[3]}-${months[dm[2]] ?? '11'}-${dm[1].padStart(2, '0')}` : '2026-11-29';
+}
+const isoDate = resolveStudyIsoDate();
+const scholarDate = isoDate.replace(/-/g, '/');
 
 const gw = paperId ? ((gravityWell.studies as Record<string, any>)[paperId] ?? null) : null;
 const evidencePillText = gw?.evidenceBadge ?? '📖 Open Research Manuscript · Self-Checked';
@@ -70,17 +101,33 @@ const toc = [
 ].sort((a, b) => headings.indexOf(a) - headings.indexOf(b));
 ---
 
-<Layout title={title} description={description ?? deck} lang={lang} dir={dir} alternates={alternates}>
-  {paperId && <StudyJsonLd slot="head" id={paperId} />}
+<Layout title={title} description={description ?? deck} lang={lang} dir={dir} alternates={alternates} ogImage={ogImage} ogType="article">
+  {paperId && (
+    <StudyJsonLd
+      slot="head"
+      id={paperId}
+      lang={lang}
+      title={title}
+      description={description ?? deck}
+      canonicalUrl={canonicalUrl}
+      datePublished={isoDate}
+    />
+  )}
+  <meta slot="head" name="citation_title" content={title} />
+  <meta slot="head" name="citation_author" content="David Charlot" />
+  <meta slot="head" name="citation_publication_date" content={scholarDate} />
+  <meta slot="head" name="citation_language" content={lang} />
+  <meta slot="head" name="citation_public_url" content={canonicalUrl} />
+  {pdfOnDisk && <meta slot="head" name="citation_pdf_url" content={`${SITE}/pdfs/${paperId}.pdf`} />}
   {mdHref && <link slot="head" rel="alternate" type="text/markdown" title={`${title} (Markdown)`} href={mdHref} />}
   <article class="page-aurora px-6 md:px-12 pt-20 pb-28 md:pt-28 md:pb-36">
     <div class="max-w-6xl mx-auto grid lg:grid-cols-[minmax(0,1fr)_230px] gap-12 lg:gap-16">
       <div class="min-w-0 paper-col">
         <div class="flex flex-wrap items-center gap-2.5 mb-5">
-          <span class="font-mono text-[10px] tracking-[2px] uppercase text-brand-dark bg-brand-amber px-3 py-1 rounded-full font-semibold">
+          <span {...enBadgeAttr} class="font-mono text-[10px] tracking-[2px] uppercase text-brand-dark bg-brand-amber px-3 py-1 rounded-full font-semibold">
             {status}
           </span>
-          <span class={`font-mono text-[10.5px] px-3 py-1 rounded-full border ${evidencePillClass}`}>
+          <span {...enBadgeAttr} class={`font-mono text-[10.5px] px-3 py-1 rounded-full border ${evidencePillClass}`}>
             {evidencePillText}
           </span>
         </div>
@@ -99,18 +146,18 @@ const toc = [
           {deck}
         </p>
 
-        <header class="paper-pre-manuscript" aria-label="Plain-language study guide and metadata">
-          <p class="mt-4 font-mono text-xs text-brand-gray">{author}</p>
+        <header class="paper-pre-manuscript" aria-label="Study guide and metadata">
+          <p {...enBadgeAttr} class="mt-4 font-mono text-xs text-brand-gray">{author}</p>
 
           {avail.length > 0 && (
-            <nav class="mt-5 flex flex-wrap gap-2.5 items-center" aria-label="Languages">
-              <span class="font-mono text-[10px] tracking-[2px] uppercase text-brand-gray">{L ? L.languages : 'Languages'}</span>
-              <a href={enPath} hreflang="en" lang="en" class={`font-body text-xs no-underline ${lang === 'en' ? 'text-brand-amber' : 'text-brand-cyan hover:underline'}`}>English</a>
-              {avail.map((l) => <a href={`/${l}/papers/${paperId}/`} hreflang={l} lang={l} class={`font-body text-xs no-underline ${lang === l ? 'text-brand-amber' : 'text-brand-cyan hover:underline'}`}>{(LANGS as any)[l].name}</a>)}
+            <nav class="mt-5 flex flex-wrap gap-2 items-center" aria-label={L ? L.languages : 'Languages'}>
+              <span class="font-mono text-[10px] tracking-[2px] uppercase text-brand-gray me-1">{L ? L.languages : 'Languages'}</span>
+              <a href={enPath} hreflang="en" lang="en" dir="ltr" class={`inline-flex items-center min-h-[28px] px-2.5 py-1 rounded-full border font-body text-xs no-underline transition-colors ${lang === 'en' ? 'border-brand-amber bg-brand-amber/12 text-brand-amber font-semibold' : 'border-brand-border text-brand-cyan hover:border-brand-cyan/50'}`}>English</a>
+              {avail.map((l) => <a href={`/${l}/papers/${paperId}/`} hreflang={l} lang={l} dir={(LANGS as any)[l].dir} class={`inline-flex items-center min-h-[28px] px-2.5 py-1 rounded-full border font-body text-xs no-underline transition-colors ${lang === l ? 'border-brand-amber bg-brand-amber/12 text-brand-amber font-semibold' : 'border-brand-border text-brand-cyan hover:border-brand-cyan/50'}`}>{(LANGS as any)[l].name}</a>)}
             </nav>
           )}
           {L && (
-            <p class="mt-5 glass-card p-4 font-body text-xs text-brand-slate max-w-[70ch]">{L.banner} <a href={enPath} hreflang="en" lang="en" class="text-brand-cyan">{L.original}</a>.</p>
+            <p class="mt-5 glass-card p-4 font-body text-xs text-brand-slate max-w-[70ch]">{L.banner} <a href={enPath} hreflang="en" class="text-brand-cyan">{L.original}</a>.</p>
           )}
 
           <div class="mt-8 flex flex-wrap gap-3">
@@ -118,21 +165,22 @@ const toc = [
               href={figuresHref}
               class="inline-flex items-center font-mono text-xs text-[#090b10] bg-brand-amber px-5 py-3 rounded-full no-underline hover:bg-brand-gold font-semibold transition-colors"
             >
-              🔬 Interactive Figures
+              🔬 {UI.interactiveFigures}
             </a>
             <button
               type="button"
               data-openie-discuss-paper={paperId ?? ''}
+              data-discuss-section-label={UI.discussSection}
               class="inline-flex items-center gap-1.5 font-mono text-xs text-emerald-300 border border-emerald-400/45 bg-emerald-500/10 px-5 py-3 rounded-full hover:bg-emerald-500/20 cursor-pointer transition-colors"
             >
-              📞 Discuss in Plain Words
+              📞 {UI.discussPlain}
             </button>
             <a
               href={pdfHref}
-              class="gw-builder-only inline-flex items-center font-mono text-xs text-brand-amber border border-brand-amber/40 px-4 py-3 rounded-full no-underline hover:bg-brand-amber/10 transition-colors"
+              class={`${lang === 'en' ? 'gw-builder-only ' : ''}inline-flex items-center font-mono text-xs text-brand-amber border border-brand-amber/40 px-4 py-3 rounded-full no-underline hover:bg-brand-amber/10 transition-colors`}
               download
             >
-              Download PDF
+              {UI.downloadPdf}
             </a>
             {mdHref && (
               <a
@@ -148,6 +196,7 @@ const toc = [
                 data-openie-medium-paper-pill={paperId}
                 target="_blank"
                 rel="noopener"
+                {...enBadgeAttr}
                 class="hidden items-center gap-1.5 font-mono text-xs text-emerald-200 border border-emerald-400/55 bg-emerald-500/15 px-4 py-3 rounded-full no-underline hover:bg-emerald-500/25 transition-colors"
               >
                 🟢 Read / Discuss on Medium ↗
@@ -157,109 +206,129 @@ const toc = [
               href="/"
               class="inline-flex items-center font-mono text-xs text-brand-slate border border-brand-border px-4 py-3 rounded-full no-underline hover:text-brand-white transition-colors"
             >
-              ← Studies
+              {dir === 'rtl' ? '→' : '←'} {UI.studies}
             </a>
           </div>
 
-          {paperId && gw ? (
-            <PaperGravityWell
-              paperId={paperId}
-              lang={lang}
-              figuresHref={figuresHref}
-              pdfHref={pdfHref}
-              mdHref={mdHref}
-              citeUrl={citeUrl}
-              pdfUrl={pdfUrl}
-              mdUrl={mdUrl}
-              author={author}
-              title={title}
-              genre={genre}
-            />
-          ) : (
-            <div class="mt-8 glass-card p-6 rounded-2xl max-w-[70ch]" id="cite-this">
-              <p class="font-mono text-[10px] tracking-[2px] uppercase text-brand-gray mb-2">Cite this</p>
-              {genre && (
-                <p class="font-body text-xs text-brand-slate mb-2">Genre: {genre}</p>
+          {lang === 'en' && (
+            <>
+              {paperId && gw ? (
+                <PaperGravityWell
+                  paperId={paperId}
+                  lang={lang}
+                  figuresHref={figuresHref}
+                  pdfHref={pdfHref}
+                  mdHref={mdHref}
+                  citeUrl={citeUrl}
+                  pdfUrl={pdfUrl}
+                  mdUrl={mdUrl}
+                  author={author}
+                  title={title}
+                  genre={genre}
+                />
+              ) : (
+                <div class="mt-8 glass-card p-6 rounded-2xl max-w-[70ch]" id="cite-this">
+                  <p class="font-mono text-[10px] tracking-[2px] uppercase text-brand-gray mb-2">{UI.citeThis}</p>
+                  {genre && (
+                    <p class="font-body text-xs text-brand-slate mb-2">Genre: {genre}</p>
+                  )}
+                  <p class="font-body text-xs text-brand-slate leading-relaxed">
+                    {author}. <em class="text-brand-light">{title}</em>. Open Interface Engineering.
+                    Web: <a href={citeUrl} class="text-brand-cyan no-underline hover:underline">{citeUrl}</a>.
+                    PDF: <a href={pdfUrl} class="text-brand-cyan no-underline hover:underline">{pdfUrl}</a>.
+                    {mdUrl && <> Markdown: <a href={mdHref!} class="text-brand-cyan no-underline hover:underline">{mdUrl}</a>.</>}
+                  </p>
+                </div>
               )}
-              <p class="font-body text-xs text-brand-slate leading-relaxed">
-                {author}. <em class="text-brand-light">{title}</em>. Open Interface Engineering.
-                Web: <a href={citeUrl} class="text-brand-cyan no-underline hover:underline">{citeUrl}</a>.
-                PDF: <a href={pdfUrl} class="text-brand-cyan no-underline hover:underline">{pdfUrl}</a>.
-                {mdUrl && <> Markdown: <a href={mdHref!} class="text-brand-cyan no-underline hover:underline">{mdUrl}</a>.</>}
+
+              <p class="gw-hide-in-plain mt-8 font-body text-xs text-brand-gray leading-relaxed max-w-[70ch]">
+                Research studies, not journal finals. Notation is defined in the paper. Energy classes stay strictly separate (<code class="text-brand-cyan">measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered</code>). Interactive figures live under <a href={figuresHref} class="text-brand-cyan no-underline hover:underline">/living/</a>.
+                Shared terms: <a href="/glossary/" class="text-brand-cyan no-underline hover:underline">glossary</a>.
               </p>
-            </div>
-          )}
 
-          <p class="gw-hide-in-plain mt-8 font-body text-xs text-brand-gray leading-relaxed max-w-[70ch]">
-            Research studies, not journal finals. Notation is defined in the paper. Energy classes stay strictly separate (<code class="text-brand-cyan">measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered</code>). Interactive figures live under <a href={figuresHref} class="text-brand-cyan no-underline hover:underline">/living/</a>.
-            Shared terms: <a href="/glossary/" class="text-brand-cyan no-underline hover:underline">glossary</a>.
-          </p>
-
-          <!-- RUNG 4 PROGRESSIVE DISCLOSURE HEADER BAR -->
-          <div
-            id="full-manuscript"
-            class="mt-14 glass-card p-6 md:p-8 rounded-3xl border border-brand-border flex flex-col sm:flex-row sm:items-center justify-between gap-4 print:hidden"
-          >
-            <div>
-              <div class="font-mono text-[10.5px] tracking-[0.16em] uppercase text-brand-amber font-semibold">
-                Depth 4 · Full Technical Paper (Last Resort)
+              <!-- RUNG 4 PROGRESSIVE DISCLOSURE HEADER BAR -->
+              <div
+                id="full-manuscript"
+                class="mt-14 glass-card p-6 md:p-8 rounded-3xl border border-brand-border flex flex-col sm:flex-row sm:items-center justify-between gap-4 print:hidden"
+              >
+                <div>
+                  <div class="font-mono text-[10.5px] tracking-[0.16em] uppercase text-brand-amber font-semibold">
+                    Depth 4 · Full Technical Paper (Last Resort)
+                  </div>
+                  <p class="font-body text-sm text-brand-slate mt-1.5 leading-relaxed m-0">
+                    You already have the plain-words guide above. Expand the formal manuscript whenever you want every equation, table, and proof.
+                  </p>
+                </div>
+                <button
+                  type="button"
+                  id="gw-toggle-manuscript-btn"
+                  aria-expanded="false"
+                  aria-controls="gw-prose-shell"
+                  class="font-mono text-xs font-semibold px-5 py-3 rounded-full border border-brand-amber bg-brand-amber/15 text-brand-amber hover:bg-brand-amber hover:text-[#090b10] cursor-pointer transition-colors shrink-0"
+                >
+                  Expand Full Technical Paper ▾
+                </button>
               </div>
-              <p class="font-body text-sm text-brand-slate mt-1.5 leading-relaxed m-0">
-                You already have the plain-words guide above. Expand the formal manuscript whenever you want every equation, table, and proof.
-              </p>
-            </div>
-            <button
-              type="button"
-              id="gw-toggle-manuscript-btn"
-              aria-expanded="false"
-              aria-controls="gw-prose-shell"
-              class="font-mono text-xs font-semibold px-5 py-3 rounded-full border border-brand-amber bg-brand-amber/15 text-brand-amber hover:bg-brand-amber hover:text-[#090b10] cursor-pointer transition-colors shrink-0"
-            >
-              Expand Full Technical Paper ▾
-            </button>
-          </div>
+            </>
+          )}
         </header>
 
-        <div id="gw-prose-shell" class="gw-prose-shell mt-12">
+        <div
+          id="gw-prose-shell"
+          data-acronyms-label={UI.acronymsRef}
+          class={`gw-prose-shell mt-12${lang !== 'en' ? ' gw-force-open' : ''}`}
+        >
           <div class="paper-prose max-w-[70ch]">
             <slot />
           </div>
-          <div id="gw-prose-fade" class="gw-prose-fade print:hidden">
-            <button
-              type="button"
-              id="gw-expand-fade-btn"
-              class="font-mono text-xs font-bold px-5 py-2.5 rounded-full bg-brand-amber text-brand-dark shadow-xl hover:bg-brand-gold cursor-pointer transition-colors"
-            >
-              Read Full Technical Paper (All Sections, Math &amp; Proofs) ▾
-            </button>
-          </div>
+          {lang === 'en' && (
+            <div id="gw-prose-fade" class="gw-prose-fade print:hidden">
+              <button
+                type="button"
+                id="gw-expand-fade-btn"
+                class="font-mono text-xs font-bold px-5 py-2.5 rounded-full bg-brand-amber text-brand-dark shadow-xl hover:bg-brand-gold cursor-pointer transition-colors"
+              >
+                Read Full Technical Paper (All Sections, Math &amp; Proofs) ▾
+              </button>
+            </div>
+          )}
         </div>
 
-        <div class="mt-16 pt-8 border-t border-brand-border flex flex-wrap gap-3">
-          <a href={pdfHref} class="font-mono text-xs text-brand-amber no-underline hover:text-brand-gold" download>Download PDF</a>
+        {lang !== 'en' && (
+          <div class="mt-12 glass-card p-6 rounded-2xl max-w-[70ch]" id="cite-this">
+            <p class="font-mono text-[10px] tracking-[2px] uppercase text-brand-gray mb-2">{UI.citeThis}</p>
+            <p class="font-body text-xs text-brand-slate leading-relaxed m-0">
+              <span dir="ltr" lang="en">{author}</span>. <strong class="text-brand-light">{title}</strong>. <span dir="ltr" lang="en">Open Interface Engineering</span>.
+              <span dir="ltr" lang="en">Web: <a href={citeUrl} class="text-brand-cyan no-underline hover:underline">{citeUrl}</a>. PDF: <a href={pdfUrl} class="text-brand-cyan no-underline hover:underline">{pdfUrl}</a>.</span>
+            </p>
+          </div>
+        )}
+
+        <div class="mt-16 pt-8 border-t border-brand-border flex flex-wrap items-center gap-3">
+          <a href={pdfHref} class="inline-flex items-center min-h-[28px] py-1 font-mono text-xs text-brand-amber no-underline hover:text-brand-gold" download>{UI.downloadPdf}</a>
           {mdHref && (
             <>
               <span class="text-brand-gray">·</span>
-              <a href={mdHref} class="font-mono text-xs text-brand-cyan no-underline hover:text-brand-teal">Markdown (.md)</a>
+              <a href={mdHref} class="inline-flex items-center min-h-[28px] py-1 font-mono text-xs text-brand-cyan no-underline hover:text-brand-teal">Markdown (.md)</a>
             </>
           )}
           <span class="text-brand-gray">·</span>
-          <a href={figuresHref} class="font-mono text-xs text-brand-cyan no-underline hover:text-brand-teal">Interactive figures</a>
+          <a href={figuresHref} class="inline-flex items-center min-h-[28px] py-1 font-mono text-xs text-brand-cyan no-underline hover:text-brand-teal">{UI.interactiveFigures}</a>
           <span class="text-brand-gray">·</span>
-          <a href="/" class="font-mono text-xs text-brand-slate no-underline hover:text-brand-white">Catalog</a>
+          <a href="/" class="inline-flex items-center min-h-[28px] py-1 font-mono text-xs text-brand-slate no-underline hover:text-brand-white">{UI.catalog}</a>
         </div>
       </div>
 
       {toc.length > 0 && (
         <aside class="hidden lg:block">
-          <nav class="sticky top-28 max-h-[calc(100vh-8rem)] overflow-y-auto pr-2" aria-label="Table of contents">
-            <p class="font-mono text-[10px] tracking-[2px] uppercase text-brand-gray mb-3">Contents (Unfolds Paper)</p>
-            <ul class="space-y-1.5 list-none p-0 m-0">
+          <nav class="sticky top-28 max-h-[calc(100vh-8rem)] overflow-y-auto pe-2" aria-label={UI.contents}>
+            <p class="font-mono text-[10px] tracking-[2px] uppercase text-brand-gray mb-3">{UI.contents}</p>
+            <ul class="space-y-1 list-none p-0 m-0">
               {toc.map((h) => (
-                <li class={h.depth === 3 ? 'pl-3' : ''}>
+                <li class={h.depth === 3 ? 'ps-3' : ''}>
                   <a
                     href={`#${h.slug}`}
-                    class="font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan leading-snug block"
+                    class="font-body text-[12px] text-brand-slate no-underline hover:text-brand-cyan leading-snug py-1 min-h-[24px] flex items-center"
                   >
                     {h.text}
                   </a>
@@ -428,8 +497,8 @@ const toc = [
           document.querySelectorAll('.gw-lang-audio-btn').forEach(function (b) {
             var on = b === btn;
             b.className = on
-              ? 'gw-lang-audio-btn font-mono text-[10px] px-2 py-0.5 rounded border cursor-pointer transition-colors border-brand-amber text-brand-amber bg-brand-amber/15'
-              : 'gw-lang-audio-btn font-mono text-[10px] px-2 py-0.5 rounded border cursor-pointer transition-colors border-brand-border text-brand-slate bg-transparent hover:text-brand-white';
+              ? 'gw-lang-audio-btn inline-flex items-center min-h-[26px] font-mono text-[10px] px-2.5 py-1 rounded-full border cursor-pointer transition-colors border-brand-amber text-brand-amber bg-brand-amber/15'
+              : 'gw-lang-audio-btn inline-flex items-center min-h-[26px] font-mono text-[10px] px-2.5 py-1 rounded-full border cursor-pointer transition-colors border-brand-border text-brand-slate bg-transparent hover:text-brand-white';
           });
           if (audioBadge) audioBadge.textContent = '🔊 ' + label + ' (15s)';
           audioEl.src = src;
@@ -447,10 +516,13 @@ const toc = [
           if (window.location.hash === '#terms') drawer.open = true;
           var sum = document.createElement('summary');
           sum.className = 'cursor-pointer font-mono text-xs text-brand-amber flex items-center justify-between gap-2 select-none';
+          var acrLabel = (proseShell && proseShell.getAttribute('data-acronyms-label')) || 'Acronyms & Measurement Symbols Reference';
           sum.innerHTML =
-            '<span>📖 Acronyms &amp; Measurement Symbols Reference (' +
+            '<span>📖 ' +
+            acrLabel.replace(/&/g, '&amp;').replace(/</g, '&lt;') +
+            ' (' +
             itemsCount +
-            ' definitions — click to expand)</span><span class="text-brand-gray">▾</span>';
+            ')</span><span class="text-brand-gray">▾</span>';
           termsList.parentNode.insertBefore(drawer, termsList);
           drawer.appendChild(sum);
           drawer.appendChild(termsList);
@@ -727,7 +799,7 @@ const toc = [
   .paper-prose p { margin: 1.15rem 0; }
   .paper-prose ul, .paper-prose ol {
     margin: 1.15rem 0;
-    padding-left: 1.45rem;
+    padding-inline-start: 1.45rem;
   }
   .paper-prose li { margin: 0.45rem 0; }
   .paper-prose a {
@@ -763,8 +835,11 @@ const toc = [
   }
   .paper-prose blockquote {
     margin: 1.1rem 0;
-    padding: 0.35rem 0 0.35rem 1rem;
-    border-left: 3px solid var(--color-brand-amber);
+    padding-block: 0.35rem;
+    padding-inline-start: 1rem;
+    padding-inline-end: 0;
+    border-left: none;
+    border-inline-start: 3px solid var(--color-brand-amber);
     color: var(--color-brand-light);
   }
   .paper-prose hr {
@@ -784,7 +859,7 @@ const toc = [
   .paper-prose th, .paper-prose td {
     border: 1px solid var(--color-brand-border);
     padding: 0.5rem 0.65rem;
-    text-align: left;
+    text-align: start;
     vertical-align: top;
   }
   .paper-prose th {

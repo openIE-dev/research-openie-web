@@ -1,8 +1,18 @@
 {
-  "version": "1.0.0",
-  "updated": "2026-11-23",
-  "headline": "OpenIE Ecosystem Broadcast Network (*.openie.dev)",
-  "summary": "Every OpenIE research film on /tv/ and multi-voice roundtable on /radio/ maps directly onto the OpenIE Avalanche 9-Rung Ratchet and the Periodic Stack family across *.openie.dev.",
+  "version": "2.0.0",
+  "updated": "2026-12-03",
+  "headline": "OpenIE Ecosystem Broadcast Network (*.openie.dev) · 35 Studies · 205 Films · 29 Episodes",
+  "summary": "Every OpenIE research study (35 Studies: 34 Research Studies + 1 Living Capstone), 205 films on /tv/, and 29 multi-voice roundtables on /radio/ map directly onto the OpenIE Avalanche 9-Rung Ratchet and the 265-Primitive · 34-Family Periodic Stack across *.openie.dev.",
+  "catalog_totals": {
+    "studies_count": 35,
+    "research_studies_count": 34,
+    "living_capstones_count": 1,
+    "tv_study_sets_count": 41,
+    "tv_films_count": 205,
+    "radio_episodes_count": 29,
+    "periodic_stack_primitives": 265,
+    "periodic_stack_families": 34
+  },
   "channels": [
     {
       "id": "avalanche",
@@ -79,10 +89,10 @@
         "ecad.openie.dev"
       ],
       "accent": "#F59E0B",
-      "kicker": "258 Primitives · 33 Families · Thermodynamic Floor",
+      "kicker": "265 Primitives · 34 Families · Thermodynamic Floor",
       "rungs": "Rung 6 (Zero-Clock Idle) · Rung 7 (LUT6 Silicon) · Rung 9 (JouleOS)",
-      "plain_summary": "Defines the permitted-act substrate where bits pay joules—connecting physical board current-shunt sensors, processor energy counters, 250 MHz paged Boolean lookup circuits, and sovereign hardware tags.",
-      "key_metric": "258 primitives · 927.3 µJ Tegra shunt edge · 20.07× compile cut · 15.59 est_mW CE-gated LUT6",
+      "plain_summary": "Defines the permitted-act substrate where bits pay joules—connecting physical board current-shunt sensors, processor energy counters, 250 MHz paged Boolean lookup circuits, and sovereign hardware tags across 265 primitives and 34 mathematical families.",
+      "key_metric": "265 primitives · 34 families · 927.3 µJ Tegra shunt edge · 20.07× compile cut · 15.59 est_mW CE-gated LUT6",
       "tv_studies": [
         "eco-compute",
         "rce-compile",

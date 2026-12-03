@@ -2,6 +2,16 @@
   "schema": "openie.planetary.easy_read.v1.1",
   "generated_at": "2026-12-02T02:00:00Z",
   "licence": "CC0-1.0",
+  "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+  "synthetic_media_provenance": {
+    "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
+    "gb_45438_2025_aigc": {
+      "label": "1",
+      "content_producer": "OpenIE Research Studio",
+      "produce_id": "easy-read-all"
+    },
+    "perth_or_wai1_attested": true
+  },
   "symbol_sets": [
     "Mulberry (CC-BY-SA-4.0)",
     "Tawasol (CC-BY-SA-4.0)"
@@ -5084,8 +5094,8 @@
       "id": "ep29-ideal-language-derivation-lstar-wave2",
       "number": 29,
       "kind": "radio",
-      "title": "Ep. 29: Retiring the 131 Census, Deriving Candidate L*_phi Across 17 of 21 Tracks, and The Three-Body Solution",
-      "easy_title": "Ep 29: Ep. 29: Retiring the 131 Census, Deriving Candidate L*_phi Across 17 of 21 Tracks, and The Three-Body Solution",
+      "title": "Retiring the 131 Census, Deriving Candidate L*_phi Across 17 of 21 Tracks, and The Three-Body Solution",
+      "easy_title": "Ep 29: Retiring the 131 Census, Deriving Candidate L*_phi Across 17 of 21 Tracks, and The Three-Body Solution",
       "panel": [
         "Priya",
         "Nia",
@@ -5224,8 +5234,8 @@
       "id": "ep28-ucb-v1-6-quantum-lrat-302-grammars-jouledb-v0-38",
       "number": 28,
       "kind": "radio",
-      "title": "Episode 28: UCB v1.6.0 (21 Crates & 302 Grammars) — Quantum Fault-Distance LRAT Proofs, QF_BV Needle-Trojans, Landauer Stratum Bonding, Three-Body TBS-F6 & JouleDB v0.38.0",
-      "easy_title": "Ep 28: Episode 28: UCB v1.6.0 (21 Crates & 302 Grammars) — Quantum Fault-Distance LRAT Proofs, QF_BV Needle-Trojans, Landauer Stratum Bonding, Three-Body TBS-F6 & JouleDB v0.38.0",
+      "title": "UCB v1.6.0 (21 Crates & 302 Grammars) — Quantum Fault-Distance LRAT Proofs, QF_BV Needle-Trojans, Landauer Stratum Bonding, Three-Body TBS-F6 & JouleDB v0.38.0",
+      "easy_title": "Ep 28: UCB v1.6.0 (21 Crates & 302 Grammars) — Quantum Fault-Distance LRAT Proofs, QF_BV Needle-Trojans, Landauer Stratum Bonding, Three-Body TBS-F6 & JouleDB v0.38.0",
       "panel": [
         "Elena",
         "Rohan"
@@ -5344,8 +5354,8 @@
       "id": "ep27-formulaic-dreaming-ucb-v1-5-20-crates",
       "number": 27,
       "kind": "radio",
-      "title": "Episode 27: Why a World Model Is Still Not a Formula — Six-Tier Physical-AI Dreaming, Cleanroom flowRS, UCB v1.5.0 (20 Crates & 24/24 Open Standards) & JouleDB v0.37.0",
-      "easy_title": "Ep 27: Episode 27: Why a World Model Is Still Not a Formula — Six-Tier Physical-AI Dreaming, Cleanroom flowRS, UCB v1.5.0 (20 Crates & 24/24 Open Standards) & JouleDB v0.37.0",
+      "title": "Why a World Model Is Still Not a Formula — Six-Tier Physical-AI Dreaming, Cleanroom flowRS, UCB v1.5.0 (20 Crates & 24/24 Open Standards) & JouleDB v0.37.0",
+      "easy_title": "Ep 27: Why a World Model Is Still Not a Formula — Six-Tier Physical-AI Dreaming, Cleanroom flowRS, UCB v1.5.0 (20 Crates & 24/24 Open Standards) & JouleDB v0.37.0",
       "panel": [
         "Elena",
         "Rohan"
@@ -5483,8 +5493,8 @@
       "id": "ep26-post-layout-spice-h65-ucb-v1-2-mdl",
       "number": 26,
       "kind": "radio",
-      "title": "Episode 26: 46,918-MOSFET Post-Layout SPICE, 5-Vendor Silicon Quorum, Horizon H65 & the N=64 MDL Proof (UCB v1.2.0)",
-      "easy_title": "Ep 26: Episode 26: 46,918-MOSFET Post-Layout SPICE, 5-Vendor Silicon Quorum, Horizon H65 & the N=64 MDL Proof (UCB v1.2.0)",
+      "title": "46,918-MOSFET Post-Layout SPICE, 5-Vendor Silicon Quorum, Horizon H65 & the N=64 MDL Proof (UCB v1.2.0)",
+      "easy_title": "Ep 26: 46,918-MOSFET Post-Layout SPICE, 5-Vendor Silicon Quorum, Horizon H65 & the N=64 MDL Proof (UCB v1.2.0)",
       "panel": [
         "Elena",
         "Marcus",
@@ -5624,7 +5634,7 @@
       "id": "ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa",
       "number": 25,
       "kind": "radio",
-      "title": "Ep 25 · From Software Forms to Wafer Photomasks: SkyWater 130nm GDSII Sign-Off, 41-PD Horizon H64 Hardware Triggering, Universal Coding Basis v1.0.0, and FormJEPA Fabric Schedules",
+      "title": "From Software Forms to Wafer Photomasks: SkyWater 130nm GDSII Sign-Off, 41-PD Horizon H64 Hardware Triggering, Universal Coding Basis v1.0.0, and FormJEPA Fabric Schedules",
       "easy_title": "Ep 25: From Software Forms to Wafer Photomasks: SkyWater 130nm GDSII Sign-Off, 41-PD Horizon H64 Hardware Triggering, Universal Coding Basis v1.0.0, and FormJEPA Fabric Schedules",
       "panel": [
         "Elena",
@@ -5746,7 +5756,7 @@
       "id": "ep24-n64-lux-liquid-phase6",
       "number": 24,
       "kind": "radio",
-      "title": "Ep 24 · Seeking Kepler's Ellipse: N64 Basis, Sub-Millisecond Lux Gate, R1–R5 Fabric Utilization, Gate-Level Liquid Silicon & 40 ns H63 PTP",
+      "title": "Seeking Kepler's Ellipse: N64 Basis, Sub-Millisecond Lux Gate, R1–R5 Fabric Utilization, Gate-Level Liquid Silicon & 40 ns H63 PTP",
       "easy_title": "Ep 24: Seeking Kepler's Ellipse: N64 Basis, Sub-Millisecond Lux Gate, R1–R5 Fabric Utilization, Gate-Level Liquid Silicon & 40 ns H63 PTP",
       "panel": [
         "Cecily",
@@ -5887,7 +5897,7 @@
       "id": "ep23-sel4-hil-consensus-and-six-kernel-extraction",
       "number": 23,
       "kind": "radio",
-      "title": "Ep 23 · Zero-Write 37-PD seL4 Edge Consensus & Six-Kernel Rust-to-Lean Replay",
+      "title": "Zero-Write 37-PD seL4 Edge Consensus & Six-Kernel Rust-to-Lean Replay",
       "easy_title": "Ep 23: Zero-Write 37-PD seL4 Edge Consensus & Six-Kernel Rust-to-Lean Replay",
       "panel": [
         "Elena",
@@ -6009,7 +6019,7 @@
       "id": "ep22-numeric-reconciliation-and-eleven-isa-invariance",
       "number": 22,
       "kind": "radio",
-      "title": "Ep 22 · Four-Regime Numerics, Kulisch Ledgers & Eleven-ISA Bit-Invariance",
+      "title": "Four-Regime Numerics, Kulisch Ledgers & Eleven-ISA Bit-Invariance",
       "easy_title": "Ep 22: Four-Regime Numerics, Kulisch Ledgers & Eleven-ISA Bit-Invariance",
       "panel": [
         "Mei",
@@ -6131,7 +6141,7 @@
       "id": "ep21-liquid-silicon-and-post-posix-sls",
       "number": 21,
       "kind": "radio",
-      "title": "Ep 21 · Liquid Silicon & the Post-POSIX Single-Level Store",
+      "title": "Liquid Silicon & the Post-POSIX Single-Level Store",
       "easy_title": "Ep 21: Liquid Silicon & the Post-POSIX Single-Level Store",
       "panel": [
         "Cecily",
@@ -6253,7 +6263,7 @@
       "id": "ep20-software-automation-pipelines",
       "number": 20,
       "kind": "radio",
-      "title": "Ep 20 · Software Development & Maintenance Automation Pipelines: Goal First, Substrate as Choice, 100% ARC-AGI-3 v3.7 & Price-Per-Distinction",
+      "title": "Software Development & Maintenance Automation Pipelines: Goal First, Substrate as Choice, 100% ARC-AGI-3 v3.7 & Price-Per-Distinction",
       "easy_title": "Ep 20: Software Development & Maintenance Automation Pipelines: Goal First, Substrate as Choice, 100% ARC-AGI-3 v3.7 & Price-Per-Distinction",
       "panel": [
         "Elena",
@@ -6394,7 +6404,7 @@
       "id": "ep19-ltcb-cm7-standards-sel4-h56",
       "number": 19,
       "kind": "radio",
-      "title": "Ep 19 · Sub-180 MB enwik9, Zero-Lock-In Standards & 26-PD seL4: MoL-LTCB-CM7, M3 Wasmtime Gates, Horizon H56, and Commons v65",
+      "title": "Sub-180 MB enwik9, Zero-Lock-In Standards & 26-PD seL4: MoL-LTCB-CM7, M3 Wasmtime Gates, Horizon H56, and Commons v65",
       "easy_title": "Ep 19: Sub-180 MB enwik9, Zero-Lock-In Standards & 26-PD seL4: MoL-LTCB-CM7, M3 Wasmtime Gates, Horizon H56, and Commons v65",
       "panel": [
         "Amara",
@@ -6535,7 +6545,7 @@
       "id": "ep18-form-jepa-constellation-270",
       "number": 18,
       "kind": "radio",
-      "title": "Ep 18 · FormJEPA, RepoFormJepa & 270/270 Grammars: Non-Collapse World Models, 3-ISA Native Codegen, and 500 Hz MuJoCo Actuator Loops",
+      "title": "FormJEPA, RepoFormJepa & 270/270 Grammars: Non-Collapse World Models, 3-ISA Native Codegen, and 500 Hz MuJoCo Actuator Loops",
       "easy_title": "Ep 18: FormJEPA, RepoFormJepa & 270/270 Grammars: Non-Collapse World Models, 3-ISA Native Codegen, and 500 Hz MuJoCo Actuator Loops",
       "panel": [
         "Cecily",
@@ -6676,7 +6686,7 @@
       "id": "ep17-compiled-agency",
       "number": 17,
       "kind": "radio",
-      "title": "Ep 17 · From Ephemeral Inference to Compiled Agency: The 6 Shots on Goal & Physical Shunt Receipts",
+      "title": "From Ephemeral Inference to Compiled Agency: The 6 Shots on Goal & Physical Shunt Receipts",
       "easy_title": "Ep 17: From Ephemeral Inference to Compiled Agency: The 6 Shots on Goal & Physical Shunt Receipts",
       "panel": [
         "Cecily",
@@ -6816,7 +6826,7 @@
       "id": "ep16-unsiloeing-planetary-wai-commons",
       "number": 16,
       "kind": "radio",
-      "title": "Ep 16 · Unsiloeing Science: One Canonical WAI1 Artifact Across 50 Languages, Accessibility, & The Commons",
+      "title": "Unsiloeing Science: One Canonical WAI1 Artifact Across 50 Languages, Accessibility, & The Commons",
       "easy_title": "Ep 16: Unsiloeing Science: One Canonical WAI1 Artifact Across 50 Languages, Accessibility, & The Commons",
       "panel": [
         "Cecily",
@@ -6957,7 +6967,7 @@
       "id": "ep15-codon-lut6-m2-silicon",
       "number": 15,
       "kind": "radio",
-      "title": "Ep 15 · Why 64 Codons Match 6-Input Lookup Tables: Wobble Harmonics, ReTrace, & Fanless M.2 Silicon",
+      "title": "Why 64 Codons Match 6-Input Lookup Tables: Wobble Harmonics, ReTrace, & Fanless M.2 Silicon",
       "easy_title": "Ep 15: Why 64 Codons Match 6-Input Lookup Tables: Wobble Harmonics, ReTrace, & Fanless M.2 Silicon",
       "panel": [
         "Mei",

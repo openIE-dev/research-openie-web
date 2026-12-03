@@ -1,26 +1,26 @@
 WEBVTT
-NOTE OpenIE Planetary 90s v1.0 — deterministic-null (jv) · microsoft-edge-neural
+NOTE OpenIE Planetary 90s v1.0 — deterministic-null (jv) · Repaired Scientific Translation
 
 1
-00:00:00.120 --> 00:00:18.788
-<v Narrator>Ing wiwitan, kathah benchmarks AI nglewati kelompok kontrol model nol ingkang nguji apa ingkang sampun dipun-ginakaken ing lookup sederhana. Kaping kalih, ing tugas matematika lan database bounded, tabel lookup frozen cocog cloud AI ing9saka sepuluh tes.
+00:00:00.320 --> 00:00:14.882
+<v Narrator>Kapisan, akeh tolok ukur AI ngliwati klompok kontrol tanpa model sing nguji apa sing wis bisa dirampungake dening tabel goleki prasaja. Kapindho, ing tugas matematika lan basis data sing diwatesi, tabel goleki beku imbang karo AI awan ing 9 saka 10 tes.
 
 2
-00:00:18.868 --> 00:00:27.276
-<v Narrator>Ing wektu iku, dhèwèké wis bisa ngrampungaké 100% tugas-tugas kang dibutuhaké lan uga bisa ngasilake 600 jam kerja.
+00:00:15.382 --> 00:00:23.382
+<v Narrator>Katelu, ing tugas pemrograman terbuka AI unggul adoh, dene nyimpen wangsulan sing wis diverifikasi ngurangi energi balenan ping 3,6.
 
 3
-00:00:27.356 --> 00:00:38.938
-<v Narrator>Nalika iku, 90% saka populasi ing donya wis nganggep yèn ora ana sing bisa ngasilaké produk kang padha, lan 80% wong sing ora duwe akses marang informasi iki.
+00:00:23.882 --> 00:00:37.954
+<v Narrator>Yen rong model satus milyar parameter padha entuk skor 99 persen ing tolok ukur terstruktur, apa salah sijine pancen butuh jaringan saraf nalika mutusake? Tanpa klompok kontrol tanpa model ing ujian sing padha, ora ana sing bisa mbedakake.
 
 4
-00:00:39.018 --> 00:00:57.538
-<v Narrator>Ing taun 1980-an, panjenenganipun dados juru main bal-balan ingkang misuwur ing donya lan dipunsebat "The Big Four" (B4), inggih punika John Terry, Paul Scholes, Gary Lineker, lan David Beckham, ingkang ugi gadhah peran wonten ing tim nasional Inggris.
+00:00:38.454 --> 00:00:54.882
+<v Narrator>Kita mbangun tabel goleki integer wolu langkah sing diverifikasi bit-demi-bit ing Rust, Go, Python, Julia, lan C++, banjur nyathet sidik jari digitale ing bukti tanggalan Bitcoin sadurunge suar acak publik nggawe 4.030 soal uji anyar.
 
 5
-00:00:57.618 --> 00:01:15.400
-<v Narrator>Ing taun 1980-an, panjenenganipun dados salah satunggaling juru main ingkang paling misuwur ing donya lan dipunanggep minangka salah satunggaling juru main ingkang paling misuwur ing donya kanthi skor rata-rata 4.5/5 ing situs web resmi FIFA.
+00:00:55.382 --> 00:01:11.222
+<v Narrator>Ing 2.840 soal matematika lan basis data sing diwatesi, model awan mung ngalahake tabel beku ing ukara pelanggan sing durung diindeks, nanging unggul 44 nganti 95 poin persentase ing papat tolok ukur rekayasa piranti lunak eksternal.
 
 6
-00:01:15.480 --> 00:01:28.390
-<v Narrator>Nalika rampung, panjenenganipun dipunparingi gelar lan dipunangkat dados pangrèh ing wewengkon ingkang dipunpimpin déning piyambakipun, lan dipunangkat dados raja ing taun 953.
+00:01:11.722 --> 00:01:21.953
+<v Narrator>Nalika dandan saraf anyar sing wis diverifikasi ditulis maneh menyang panyimpenan tabel goleki, beban kerja nyata ngurangi panggilan model balenan lan energi chip lokal ping 3,59.

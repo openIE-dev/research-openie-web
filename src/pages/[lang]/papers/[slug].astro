@@ -33,7 +33,7 @@ const L = (LANGS as any)[t.data.lang];
   lang={t.data.lang}
 >
   {!t.data.complete && (
-    <p><em>{L.partial} <a href={`${enPrefix}${t.data.source}/`} hreflang="en" lang="en">{`https://research.openie.dev${enPrefix}${t.data.source}/`}</a></em></p>
+    <p class="glass-card p-4 my-4 font-body text-sm text-brand-light">{L.partial} <a href={`${enPrefix}${t.data.source}/`} hreflang="en" lang="en" dir="ltr">{`https://research.openie.dev${enPrefix}${t.data.source}/`}</a></p>
   )}
   <Content />
 </PaperLayout>

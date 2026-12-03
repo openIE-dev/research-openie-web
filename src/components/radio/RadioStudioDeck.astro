@@ -30,8 +30,8 @@ const firstEp = episodes[0] || {
   <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-6">
     <div>
       <div class="section-label mb-2 flex items-center gap-2">
-        <span class="inline-block w-2 h-2 rounded-full bg-red-500 pulse"></span>
-        <span>24/7 Synchronized Broadcast · {personaList.length}-Voice Global Studio Ensemble · 6h Autonomous Loop</span>
+        <span class="inline-block w-2 h-2 rounded-full bg-brand-cyan"></span>
+        <span>Synchronized Rotation · {personaList.length}-Voice Studio Ensemble · {episodes.length} Episodes</span>
       </div>
       <h1 class="font-display text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-brand-white">
         Open<span class="text-brand-cyan">IE</span> Research <span class="text-brand-amber">Radio</span>
@@ -82,13 +82,13 @@ const firstEp = episodes[0] || {
     </div>
   </div>
 
-  <!-- LIVE ON AIR Synchronized Global Rotation Bar -->
-  <div class="glass-card p-4 sm:p-5 mb-6 border border-red-500/30 bg-gradient-to-r from-red-500/10 via-brand-navy/60 to-brand-cyan/5">
+  <!-- Synchronized Global Rotation Bar -->
+  <div class="glass-card p-4 sm:p-5 mb-6 border border-brand-cyan/30 bg-gradient-to-r from-brand-cyan/[0.08] via-brand-navy/60 to-brand-amber/[0.05]">
     <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
       <div class="flex items-start sm:items-center gap-3.5">
-        <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-red-500/20 border border-red-500/50 font-mono text-[11px] font-semibold text-red-400 shrink-0">
-          <span class="w-2 h-2 rounded-full bg-red-500 pulse"></span>
-          LIVE ON AIR
+        <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-brand-cyan/15 border border-brand-cyan/45 font-mono text-[11px] font-semibold text-brand-cyan shrink-0">
+          <span class="w-2 h-2 rounded-full bg-brand-cyan"></span>
+          SYNCHRONIZED ROTATION · {episodes.length} EPISODES
         </span>
         <div>
           <div class="font-display text-sm sm:text-base font-bold text-brand-white" id="live-ep-title">
@@ -123,21 +123,21 @@ const firstEp = episodes[0] || {
     </div>
   </div>
 
-  <!-- Section Navigation Tabs -->
-  <div class="flex flex-wrap gap-2 mb-6 border-b border-brand-border pb-3" role="tablist" aria-label="Research Radio Views">
-    <button type="button" data-radio-tab="all" class="radio-tab-btn font-mono text-xs px-3.5 py-2 rounded-lg border border-brand-amber/50 bg-brand-amber/15 text-brand-amber cursor-pointer">
+  <!-- Section Navigation Filter Bar -->
+  <div class="flex flex-wrap gap-2 mb-6 border-b border-brand-border pb-3" role="group" aria-label="Research Radio Views">
+    <button type="button" data-radio-tab="all" aria-pressed="true" class="radio-tab-btn min-h-[36px] inline-flex items-center font-mono text-xs px-3.5 py-2 rounded-lg border border-brand-amber/50 bg-brand-amber/15 text-brand-amber cursor-pointer">
       All Studio Views
     </button>
-    <button type="button" data-radio-tab="studio" class="radio-tab-btn font-mono text-xs px-3.5 py-2 rounded-lg border border-brand-border text-brand-slate hover:text-brand-white cursor-pointer">
+    <button type="button" data-radio-tab="studio" aria-pressed="false" class="radio-tab-btn min-h-[36px] inline-flex items-center font-mono text-xs px-3.5 py-2 rounded-lg border border-brand-border text-brand-slate hover:text-brand-white cursor-pointer">
       1 · Broadcast Deck &amp; Transcript ({episodes.length})
     </button>
-    <button type="button" data-radio-tab="radar" class="radio-tab-btn font-mono text-xs px-3.5 py-2 rounded-lg border border-brand-border text-brand-slate hover:text-brand-white cursor-pointer">
+    <button type="button" data-radio-tab="radar" aria-pressed="false" class="radio-tab-btn min-h-[36px] inline-flex items-center font-mono text-xs px-3.5 py-2 rounded-lg border border-brand-border text-brand-slate hover:text-brand-white cursor-pointer">
       2 · Active Global Literature Radar ({radarCount})
     </button>
-    <button type="button" data-radio-tab="foundry" class="radio-tab-btn font-mono text-xs px-3.5 py-2 rounded-lg border border-brand-border text-brand-slate hover:text-brand-white cursor-pointer">
+    <button type="button" data-radio-tab="foundry" aria-pressed="false" class="radio-tab-btn min-h-[36px] inline-flex items-center font-mono text-xs px-3.5 py-2 rounded-lg border border-brand-border text-brand-slate hover:text-brand-white cursor-pointer">
       3 · Topic Idea Foundry &amp; &lt;60s Pilots ({foundryCount})
     </button>
-    <button type="button" data-radio-tab="ecosystem" class="radio-tab-btn font-mono text-xs px-3.5 py-2 rounded-lg border border-brand-border text-brand-cyan hover:text-brand-white cursor-pointer">
+    <button type="button" data-radio-tab="ecosystem" aria-pressed="false" class="radio-tab-btn min-h-[36px] inline-flex items-center font-mono text-xs px-3.5 py-2 rounded-lg border border-brand-border text-brand-cyan hover:text-brand-white cursor-pointer">
       4 · *.openie.dev Ecosystem Desks ({ecosystemCount})
     </button>
   </div>
@@ -163,7 +163,7 @@ const firstEp = episodes[0] || {
             <button
               type="button"
               data-speed={sp}
-              class={`speed-btn font-mono text-xs px-2.5 py-1 rounded border cursor-pointer transition-colors ${sp === 1 ? 'border-brand-cyan bg-brand-cyan/15 text-brand-cyan' : 'border-brand-border text-brand-slate hover:text-brand-white'}`}
+              class={`speed-btn min-h-[28px] inline-flex items-center font-mono text-xs px-2.5 py-1 rounded border cursor-pointer transition-colors ${sp === 1 ? 'border-brand-cyan bg-brand-cyan/15 text-brand-cyan' : 'border-brand-border text-brand-slate hover:text-brand-white'}`}
             >
               {sp}x
             </button>
@@ -183,14 +183,14 @@ const firstEp = episodes[0] || {
       </div>
 
       <!-- Real-Time WebAudio Canvas Spectrum + Stereo Waveform -->
-      <div class="relative rounded-xl overflow-hidden border border-brand-border bg-black/40 mb-4">
+      <div data-dark-surface class="relative rounded-xl overflow-hidden border border-brand-border bg-[#090d16] mb-4">
         <canvas id="radio-visualizer" width="960" height="116" class="w-full h-[96px] sm:h-[116px] block"></canvas>
-        <div class="absolute top-2.5 left-3 flex items-center gap-2 pointer-events-none">
+        <div class="absolute top-2.5 start-3 flex items-center gap-2 pointer-events-none">
           <span id="active-turn-speaker-chip" class="font-mono text-[11px] px-2.5 py-0.5 rounded bg-brand-cyan/20 border border-brand-cyan/40 text-brand-cyan">
             {(firstEp.panel || ['Elena'])[0]} · Ready
           </span>
         </div>
-        <div class="absolute top-2.5 right-3 font-mono text-[10px] text-brand-gray pointer-events-none">
+        <div class="absolute top-2.5 end-3 font-mono text-[10px] text-brand-gray pointer-events-none">
           44.1 kHz Stereo AAC 128k (-16 LUFS) · ElevenLabs eleven_v4
         </div>
       </div>
@@ -202,31 +202,31 @@ const firstEp = episodes[0] || {
 
       <div class="flex flex-col sm:flex-row sm:items-center gap-3">
         <div class="flex flex-wrap items-center gap-2">
-          <button id="play-pause-btn" type="button" class="font-mono text-xs font-bold px-4 py-2 rounded-lg bg-brand-cyan text-brand-dark hover:opacity-90 cursor-pointer min-w-[92px]">
+          <button id="play-pause-btn" type="button" class="min-h-[36px] font-mono text-xs font-bold px-4 py-2 rounded-lg bg-brand-cyan text-brand-dark hover:opacity-90 cursor-pointer min-w-[92px]">
             ▶ Play
           </button>
-          <button id="seek-back-btn" type="button" class="font-mono text-xs px-2.5 py-2 rounded-lg border border-brand-border text-brand-slate hover:text-brand-white cursor-pointer" title="Back 15 seconds">
+          <button id="seek-back-btn" type="button" class="min-h-[36px] font-mono text-xs px-2.5 py-2 rounded-lg border border-brand-border text-brand-slate hover:text-brand-white cursor-pointer" title="Back 15 seconds">
             -15s
           </button>
-          <button id="seek-fwd-btn" type="button" class="font-mono text-xs px-2.5 py-2 rounded-lg border border-brand-border text-brand-slate hover:text-brand-white cursor-pointer" title="Forward 15 seconds">
+          <button id="seek-fwd-btn" type="button" class="min-h-[36px] font-mono text-xs px-2.5 py-2 rounded-lg border border-brand-border text-brand-slate hover:text-brand-white cursor-pointer" title="Forward 15 seconds">
             +15s
           </button>
           <button
             id="radio-call-studio-btn"
             type="button"
-            class="font-mono text-xs font-semibold px-3.5 py-2 rounded-lg border border-emerald-400/50 bg-emerald-500/15 text-emerald-300 hover:bg-emerald-500/25 hover:border-emerald-300 cursor-pointer transition-all"
+            class="min-h-[36px] font-mono text-xs font-semibold px-3.5 py-2 rounded-lg border border-emerald-400/50 bg-emerald-500/15 text-emerald-300 hover:bg-emerald-500/25 hover:border-emerald-300 cursor-pointer transition-all"
           >
             📞 Call Into Studio · Challenge Hosts (Voice + Video)
           </button>
         </div>
 
         <div class="flex-1 flex items-center gap-3">
-          <span id="deck-cur-time" class="font-mono text-xs text-brand-light w-12 text-right">0:00</span>
-          <input id="deck-scrubber" type="range" min="0" max="1000" value="0" aria-label="Seek episode timeline" class="flex-1 accent-amber-500 cursor-pointer h-1.5" />
+          <span id="deck-cur-time" class="font-mono text-xs text-brand-light w-12 text-end">0:00</span>
+          <input id="deck-scrubber" type="range" min="0" max="1000" value="0" aria-label="Seek episode timeline" class="flex-1 accent-amber-500 cursor-pointer min-h-[28px] py-2" />
           <span id="deck-dur-time" class="font-mono text-xs text-brand-gray w-12">{firstEp.duration_human}</span>
         </div>
 
-        <a id="deck-download-link" href={firstEp.audio_url} download class="font-mono text-[11px] px-3 py-1.5 rounded border border-brand-border text-brand-slate no-underline hover:border-brand-amber hover:text-brand-amber text-center">
+        <a id="deck-download-link" href={firstEp.audio_url} download class="inline-flex items-center justify-center min-h-[30px] font-mono text-[11px] px-3 py-1.5 rounded border border-brand-border text-brand-slate no-underline hover:border-brand-amber hover:text-brand-amber text-center">
           .m4a
         </a>
       </div>
@@ -265,10 +265,10 @@ const firstEp = episodes[0] || {
           <span id="radio-j-per-min-badge" class="px-2 py-1 rounded border border-emerald-400/35 bg-emerald-500/10 text-emerald-300">
             24k Opus: 12.42 J/min Thor · 22.76 J/min (1.64 net) KV260 (measured_j) · Cloud Voice: unmetered
           </span>
-          <a id="radio-sourcesheet-link" href="/sourcesheets/from-ephemeral-inference-to-compiled-agency/" class="px-2.5 py-1 rounded border border-brand-amber/45 bg-brand-amber/10 text-brand-amber font-semibold no-underline hover:bg-brand-amber/20">
+          <a id="radio-sourcesheet-link" href="/sourcesheets/from-ephemeral-inference-to-compiled-agency/" class="inline-flex items-center min-h-[28px] px-2.5 py-1 rounded border border-brand-amber/45 bg-brand-amber/10 text-brand-amber font-semibold no-underline hover:bg-brand-amber/20">
             Source Sheet ↗
           </a>
-          <a id="radio-braille-link" href={`/transcripts/${firstEp.id}/`} class="px-2.5 py-1 rounded border border-brand-cyan/40 bg-brand-cyan/10 text-brand-cyan no-underline hover:bg-brand-cyan/20">
+          <a id="radio-braille-link" href={`/transcripts/${firstEp.id}/`} class="inline-flex items-center min-h-[28px] px-2.5 py-1 rounded border border-brand-cyan/40 bg-brand-cyan/10 text-brand-cyan no-underline hover:bg-brand-cyan/20">
             Braille HTML
           </a>
         </div>
@@ -301,18 +301,18 @@ const firstEp = episodes[0] || {
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
       <div class="lg:col-span-4 glass-card p-4">
         <div class="flex items-center justify-between mb-3">
-          <h3 class="font-mono text-xs uppercase tracking-wider text-brand-amber">8 Launch Episodes</h3>
+          <h3 class="font-mono text-xs uppercase tracking-wider text-brand-amber">{episodes.length} Broadcast Episodes</h3>
           <span class="font-mono text-[11px] text-brand-gray">{feed.total_duration_human} total</span>
         </div>
-        <div class="space-y-2 max-h-[540px] overflow-y-auto pr-1" id="episode-list">
+        <div class="space-y-2 max-h-[540px] overflow-y-auto pe-1" id="episode-list">
           {episodes.map((ep: any, i: number) => (
             <button
               type="button"
               data-ep-id={ep.id}
-              class={`ep-select-btn w-full text-left p-3 rounded-lg border transition-all cursor-pointer block ${i === 0 ? 'border-brand-amber/60 bg-brand-amber/10' : 'border-brand-border bg-white/[0.015] hover:border-brand-cyan/40'}`}
+              class={`ep-select-btn w-full text-start p-3 rounded-lg border transition-all cursor-pointer block ${i === 0 ? 'border-brand-amber/60 bg-brand-amber/10' : 'border-brand-border bg-white/[0.015] hover:border-brand-cyan/40'}`}
             >
               <div class="flex items-center justify-between font-mono text-[10px] text-brand-gray mb-1">
-                <span class="text-brand-cyan font-semibold">EP 0{ep.number} · {(ep.panel || []).join(' · ')}</span>
+                <span class="text-brand-cyan font-semibold">EP {String(ep.number).padStart(2, '0')} · {(ep.panel || []).join(' · ')}</span>
                 <span>{ep.duration_human}</span>
               </div>
               <div class="font-display text-xs sm:text-[13px] font-semibold text-brand-white leading-snug">
@@ -328,12 +328,13 @@ const firstEp = episodes[0] || {
           <h3 class="font-mono text-xs uppercase tracking-wider text-brand-cyan">Turn-Synced Transcript</h3>
           <span class="font-mono text-[10px] text-brand-gray">Click any line to seek</span>
         </div>
-        <div id="transcript-container" class="space-y-2.5 max-h-[540px] overflow-y-auto pr-1.5">
+        <div id="transcript-container" class="space-y-2.5 max-h-[540px] overflow-y-auto pe-1.5">
           {firstEp.turns.map((t: any) => (
-            <div
+            <button
+              type="button"
               data-turn-idx={t.turn_index}
               data-start={t.start_sec}
-              class="transcript-turn p-3 rounded-lg border border-brand-border bg-white/[0.015] hover:border-brand-cyan/40 cursor-pointer transition-all"
+              class="transcript-turn w-full text-start p-3 rounded-lg border border-brand-border bg-white/[0.015] hover:border-brand-cyan/40 cursor-pointer transition-all block"
             >
               <div class="flex items-center justify-between font-mono text-[10px] mb-1">
                 <span class="font-bold" style={`color:${t.color || '#00D4AA'}`}>
@@ -342,7 +343,7 @@ const firstEp = episodes[0] || {
                 <span class="text-brand-gray">{Math.floor(t.start_sec / 60)}:{String(Math.floor(t.start_sec % 60)).padStart(2, '0')}</span>
               </div>
               <p class="font-body text-xs sm:text-[13px] text-brand-light leading-relaxed m-0">{t.text}</p>
-            </div>
+            </button>
           ))}
         </div>
       </div>
@@ -352,18 +353,18 @@ const firstEp = episodes[0] || {
           <h3 class="font-mono text-xs uppercase tracking-wider text-brand-indigo">Citation &amp; Falsifier Deck</h3>
           <span id="active-card-indicator" class="font-mono text-[10px] text-brand-amber">Synced</span>
         </div>
-        <div id="cards-container" class="space-y-2.5 max-h-[540px] overflow-y-auto pr-1">
+        <div id="cards-container" class="space-y-2.5 max-h-[540px] overflow-y-auto pe-1">
           {firstEp.cards.map((c: any) => (
             <div data-card-id={c.id} data-at={c.at_sec} class="citation-card p-3 rounded-lg border border-brand-border bg-white/[0.02] transition-all">
               <div class="flex items-center justify-between gap-1 font-mono text-[10px] mb-1.5">
                 <span class="px-1.5 py-0.5 rounded bg-brand-amber/15 text-brand-amber border border-brand-amber/30">{c.badge}</span>
-                <button type="button" data-seek-sec={c.at_sec} class="text-brand-cyan hover:underline cursor-pointer bg-transparent border-0 p-0 font-mono text-[10px]">
+                <button type="button" data-seek-sec={c.at_sec} class="inline-flex items-center min-h-[26px] py-0.5 text-brand-cyan hover:underline cursor-pointer bg-transparent border-0 px-1 font-mono text-[10px]">
                   @{Math.floor(c.at_sec / 60)}:{String(Math.floor(c.at_sec % 60)).padStart(2, '0')}
                 </button>
               </div>
               <div class="font-display text-xs font-bold text-brand-white mb-1">{c.title}</div>
               <p class="font-body text-[11px] text-brand-slate leading-snug mb-2">{c.detail}</p>
-              <a href={c.href} target={c.href.startsWith('http') ? '_blank' : undefined} rel={c.href.startsWith('http') ? 'noopener noreferrer' : undefined} class="font-mono text-[10px] text-brand-cyan no-underline hover:underline">
+              <a href={c.href} target={c.href.startsWith('http') ? '_blank' : undefined} rel={c.href.startsWith('http') ? 'noopener noreferrer' : undefined} class="inline-flex items-center min-h-[26px] py-0.5 font-mono text-[10px] text-brand-cyan no-underline hover:underline">
                 Inspect artifact →
               </a>
             </div>

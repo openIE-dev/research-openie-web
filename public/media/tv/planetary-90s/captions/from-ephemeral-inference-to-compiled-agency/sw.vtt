@@ -1,26 +1,26 @@
 WEBVTT
-NOTE OpenIE Planetary 90s v1.0 — from-ephemeral-inference-to-compiled-agency (sw) · microsoft-edge-neural
+NOTE OpenIE Planetary 90s v1.0 — from-ephemeral-inference-to-compiled-agency (sw) · Repaired Scientific Translation
 
 1
-00:00:00.120 --> 00:00:34.631
-<v Narrator>Kwanza, advanced computing inakuwa nafuu kwa kila mtu wakati ghali neuronal mifano kutenda kama njia ya mwisho nyuma ya haraka mitaa lookup meza, search viwango, na solvers halisi. Pili, compressing uzito chini ya bit moja anaokoa kumbukumbu, bado unpacking yao nyuma kwa namba floating-point katika runtime taka zaidi ya mara themanini zaidi mzunguko bodi nishati kuliko kukimbia packed integer mantiki moja kwa moja.
+00:00:00.320 --> 00:00:20.135
+[key chime: lookup cascade intercepts query] <v Narrator>Kwanza, kompyuta za hali ya juu zinakuwa nafuu kwa kila mtu pale mifumo ghali ya neva inapotumika kama njia ya mwisho nyuma ya majedwali ya haraka ya kutafuta ya ndani, faharasa za utafutaji, na vitatuzi kamili. Pili, kubana uzito chini ya biti moja huokoa kumbukumbu, lakini kuufungua tena kuwa nambari za nukta-inayoelea wakati wa utekelezaji hupoteza nishati ya bodi ya saketi zaidi ya mara 80 kuliko kuendesha mantiki ya nambari kamili zilizofungashwa moja kwa moja.
 
 2
-00:00:34.711 --> 00:00:49.279
-<v Narrator>Kwa mfano, utafiti wa kisayansi unaonyesha kuwa shughuli za mwili kama vile kuvuta sigara, kutumia pombe, na matumizi ya dawa za kulevya huathiri viwango vya homoni katika damu.
+00:00:20.295 --> 00:00:32.082
+[low pulse: 5V board shunt baseline holds steady] <v Narrator>Tatu, kiini kimoja cha nambari kamili kinachokaguliwa kwa alama za kriptografia hutoa jibu lilelile kamili kwenye vichakataji, kadi za michoro, WebAssembly, mantiki ya maunzi, na vidhibiti vidogo, kikisimama mara moja iwapo uzito mmoja utabadilika.
 
 3
-00:00:49.359 --> 00:01:16.753
-<v Narrator>Katika kazi za kudhibiti za kijumla mia tano kumi na tano, utafutaji wa mfano wa sifuri ulishinda mipaka ya neva kwa asilimia 61.60 katika vigezo vya zana zilizopangwa na pointi 20.80 kwenye usawa wa Boolean katika 1.41 hadi 2.09 microjoules nishati ya shunt safi, iliyotengana vizuri na pengo la triage la nambari ya wazi ya 12.80.
+00:00:32.242 --> 00:00:50.475
+[lock tone: cryptographic kernel hash verified] <v Narrator>Katika majukumu 1,500 ya udhibiti thabiti, utafutaji usio na mfumo ulishinda misingi ya neva kwa alama za asilimia 61.60 kwenye miundo ya zana iliyopangwa na alama 20.80 kwenye uridhishaji wa Boolean kwa mikrojuli 1.41 hadi 2.09 za nishati halisi ya kipima-mkondo, ukitenganisha kwa uwazi pengo la alama 12.80 kwenye uandishi wazi wa programu.
 
 4
-00:01:16.833 --> 00:01:47.124
-<v Narrator>Katika AMD Kria bodi ya volti tano shunt na 0.09 hadi asilimia 0.11 ya kusonga, unpacking 0.1517 bits-kwa-uzito matrices kwa 32-bit floats alichoma 63,335.56 microjoules jumla—81.86 mara mbaya kuliko integers nane-bit — wakati packed integer Walsh-Hadamard, kipekee-NOR, bit-hesabu, na nibble kuangalia kuanguka kwa 187.49 microjoules jumla na 10.30 microjoules safi.
+00:00:50.635 --> 00:01:16.546
+<v Narrator>Kwenye kipima-mkondo cha bodi ya volti tano cha AMD Kria chenye mchepuko wa kutofanya kazi wa asilimia 0.09 hadi 0.11, kufungua majedwali ya biti 0.1517 kwa kila uzito kuwa nambari za nukta-inayoelea za biti 32 kulichoma mikrojuli 63,335.56 kwa jumla—mara 81.86 vibaya zaidi kuliko nambari kamili za biti nane—wakati mantiki iliyofungashwa ya Walsh-Hadamard, XNOR, kuhesabu biti, na utafutaji wa biti nne ilishuka hadi mikrojuli 187.49 jumla na mikrojuli 10.30 halisi.
 
 5
-00:01:47.204 --> 00:02:14.267
-<v Narrator>Msingi mmoja wa hash-kuthibitishwa ulilingana bit-kwa-bit katika njia kumi na nguo sita—mchakato, Radeon 8060S Vulkan graphic, kugawa processor-graphic, WebAssembly vector, Verilog hardware logic, na 1,444-byte bare-metal microcontroller—kuacha juu ya uzito mmoja tamper pamoja na 1,315 Planetary Digital Well kupunguza mapishi.
+00:01:16.706 --> 00:01:37.000
+<v Narrator>Kiini kimoja cha nambari kamili kilichothibitishwa kwa heshi kililingana biti-kwa-biti kwenye njia kumi na maunzi sita—kichakataji, michoro ya Radeon 8060S Vulkan, kichakataji na michoro vilivyogawanywa, vekta za WebAssembly, mantiki ya maunzi ya Verilog, na kidhibiti kidogo cha baiti 1,444—kikisimama pindi uzito mmoja unapoguswa pamoja na kanuni 1,315 za kushusha za Kisima cha Kidijitali cha Sayari.
 
 6
-00:02:14.347 --> 00:02:44.390
-<v Narrator>Mwisho hadi mwisho, nne-awamu spellcheck cascade kukatwa Kria shunt nishati 26.58 mara jumla na 24.49 mara netto, kukata Jetson Thor shunt nishati 16.26 mara, na kuzuia 38.46 mara ya hatua ya nne wito. risiti zote ni Saini Provenience, Self-Checked—si nje ya wenzake-kuchunguza—na shunt, chip-counter, makadirio, na unmetered joules kuhifadhiwa kikamilifu tofauti.
+00:01:37.160 --> 00:01:58.456
+<v Narrator>Kuanzia mwanzo hadi mwisho, mfuatano wa hatua nne wa ukaguzi wa tahajia ulipunguza nishati ya kipima-mkondo cha Kria mara 26.58 jumla na mara 24.49 halisi, ukapunguza nishati ya kipima-mkondo cha Jetson Thor mara 16.26, na kuepusha mara 38.46 ya miito ya hatua ya nne. Risiti zote zina Asili Iliyosainiwa na Kukaguliwa Ndani—hazijapitiwa na maabara za nje—huku juli za kipima-mkondo, kaunta za chipu, makadirio, na zisizopimwa zikiwekwa tofauti kabisa.

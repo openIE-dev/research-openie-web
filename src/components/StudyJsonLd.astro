@@ -2,16 +2,50 @@
 // Renders ScholarlyArticle / TechArticle JSON-LD for one study, advertising web, Markdown twin,
 // PDF edition, interactive living figures, about page, and data/reproducibility ledger entry.
 import studies from '../data/studies.json';
+import { revisionOf } from '../lib/revision.mjs';
 
-interface Props { id: string }
-const { id } = Astro.props;
+interface Props {
+  id: string;
+  lang?: string;
+  title?: string;
+  description?: string;
+  canonicalUrl?: string;
+  datePublished?: string;
+}
+
+const {
+  id,
+  lang = 'en',
+  title,
+  description,
+  canonicalUrl,
+  datePublished,
+} = Astro.props;
+
 const s = studies.studies.find((x) => x.id === id);
 if (!s) throw new Error(`StudyJsonLd: unknown study id ${id}`);
 
 const BASE = 'https://research.openie.dev';
 const DRAFT = ['gates', 'satiation', 'mei'];
-const headline = s.title.length > 110 ? s.title.split(':')[0].trim() : s.title;
 const isProduct = s.group === 'product' || s.url.includes('/products/');
+
+function resolveIsoDate(rawDate?: string): string {
+  if (rawDate && /^\d{4}-\d{2}-\d{2}/.test(rawDate)) return rawDate.slice(0, 10);
+  const revSource = s.id === 'rce-jepa' ? 'src/components/RceJepaPaper.astro' : `src/content/${isProduct ? 'products' : 'papers'}/${s.id}.md`;
+  const rev = revisionOf(revSource);
+  const months: Record<string, string> = {
+    January: '01', February: '02', March: '03', April: '04', May: '05', June: '06',
+    July: '07', August: '08', September: '09', October: '10', November: '11', December: '12',
+  };
+  const dm = String(rev?.date || '').match(/^(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})$/);
+  return dm ? `${dm[3]}-${months[dm[2]] ?? '11'}-${dm[1].padStart(2, '0')}` : '2026-11-29';
+}
+
+const resolvedTitle = title || s.title;
+const resolvedAbstract = description || s.summary;
+const resolvedUrl = canonicalUrl || (lang === 'en' ? s.url : `${BASE}/${lang}/papers/${s.id}/`);
+const resolvedDate = resolveIsoDate(datePublished || (s as any).date);
+const headline = resolvedTitle.length > 110 ? resolvedTitle.split(/[:：]/)[0].trim() : resolvedTitle;
 const mdUrl = `${BASE}/${isProduct ? 'products' : 'papers'}/${s.id}.md`;
 const figRaw = (s as any).figures || '/living/';
 const figUrl = figRaw.startsWith('http') ? figRaw : `${BASE}${figRaw}`;
@@ -21,17 +55,27 @@ const doc = {
   '@graph': [
     {
       '@type': isProduct ? 'TechArticle' : 'ScholarlyArticle',
-      '@id': `${s.url}#article`,
+      '@id': `${resolvedUrl}#article`,
       headline,
-      name: s.title,
-      abstract: s.summary,
+      name: resolvedTitle,
+      abstract: resolvedAbstract,
+      datePublished: resolvedDate,
       genre: s.kind,
       author: { '@id': `${BASE}/#david-charlot` },
       publisher: { '@id': 'https://openie.dev/#org' },
       isPartOf: { '@id': `${BASE}/#site` },
-      url: s.url,
-      mainEntityOfPage: s.url,
-      inLanguage: 'en',
+      url: resolvedUrl,
+      mainEntityOfPage: resolvedUrl,
+      inLanguage: lang,
+      ...(lang !== 'en'
+        ? {
+            translationOfWork: {
+              '@id': `${s.url}#article`,
+              url: s.url,
+              inLanguage: 'en',
+            },
+          }
+        : {}),
       keywords: s.keywords.join(', '),
       ...(DRAFT.includes(s.id) ? { creativeWorkStatus: 'Draft' } : {}),
       isAccessibleForFree: true,
@@ -39,15 +83,15 @@ const doc = {
         { '@type': 'MediaObject', contentUrl: s.pdf, encodingFormat: 'application/pdf' },
         { '@type': 'MediaObject', contentUrl: mdUrl, encodingFormat: 'text/markdown' },
       ],
-      hasPart: { '@type': 'WebPage', url: figUrl, name: `Figures for ${headline}` },
+      hasPart: { '@type': 'WebPage', url: figUrl, name: `Figures for ${s.short_title || headline}` },
       subjectOf: [
-        { '@type': 'WebPage', url: s.about, name: `About ${headline}` },
-        { '@type': 'Dataset', url: `${BASE}/data/#${s.id}`, name: `Data and digests for ${headline}` },
+        { '@type': 'WebPage', url: s.about, name: `About ${s.short_title || headline}` },
+        { '@type': 'Dataset', url: `${BASE}/data/#${s.id}`, name: `Data and digests for ${s.short_title || headline}` },
       ],
     },
     { '@type': 'Person', '@id': `${BASE}/#david-charlot`, name: 'David Charlot', affiliation: { '@id': 'https://openie.dev/#org' } },
     { '@type': 'Organization', '@id': 'https://openie.dev/#org', name: 'Open Interface Engineering, Inc.', alternateName: 'OpenIE', url: 'https://openie.dev' },
-    { '@type': 'WebSite', '@id': `${BASE}/#site`, name: 'OpenIE Research', url: `${BASE}/`, publisher: { '@id': 'https://openie.dev/#org' }, inLanguage: 'en' },
+    { '@type': 'WebSite', '@id': `${BASE}/#site`, name: 'OpenIE Research', url: `${BASE}/`, publisher: { '@id': 'https://openie.dev/#org' }, inLanguage: lang },
   ],
 };
 ---

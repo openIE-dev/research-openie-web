@@ -50,14 +50,14 @@ const epById = Object.fromEntries((episodes || []).map((e: any) => [e.id, e]));
                 href={ch.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                class="font-mono text-[11px] font-semibold px-2.5 py-0.5 rounded border no-underline hover:opacity-90 transition-opacity"
+                class="inline-flex items-center min-h-[26px] font-mono text-[11px] font-semibold px-2.5 py-0.5 rounded border no-underline hover:opacity-90 transition-opacity"
                 style={`color:${ch.accent}; border-color:${ch.accent}55; background:${ch.accent}14;`}
               >
                 {ch.domain} ↗
               </a>
               <a
                 href={`/tv/?channel=${ch.id}#ecosystem-channels`}
-                class="font-mono text-[10px] text-brand-amber hover:underline no-underline"
+                class="inline-flex items-center min-h-[26px] py-0.5 font-mono text-[10px] text-brand-amber hover:underline no-underline"
               >
                 TV Channel ({ch.tv_studies.length * 4} films) →
               </a>
@@ -89,10 +89,10 @@ const epById = Object.fromEntries((episodes || []).map((e: any) => [e.id, e]));
                     type="button"
                     data-desk-tune-ep={ep.id}
                     data-desk-name={ch.name}
-                    class="w-full text-left px-2.5 py-2 rounded-lg border border-brand-border bg-white/[0.025] hover:border-brand-cyan hover:bg-brand-cyan/10 cursor-pointer transition-all flex items-center justify-between gap-2"
+                    class="w-full text-start px-2.5 py-2 rounded-lg border border-brand-border bg-white/[0.025] hover:border-brand-cyan hover:bg-brand-cyan/10 cursor-pointer transition-all flex items-center justify-between gap-2"
                   >
                     <span class="font-body text-xs text-brand-light truncate">
-                      <strong class="font-mono text-[10.5px] text-brand-cyan mr-1">EP 0{ep.number}</strong>
+                      <strong class="font-mono text-[10.5px] text-brand-cyan me-1">EP {String(ep.number).padStart(2, '0')}</strong>
                       {ep.title.split('—')[0].trim()}
                     </span>
                     <span class="font-mono text-[10px] text-brand-amber shrink-0">
@@ -112,7 +112,7 @@ const epById = Object.fromEntries((episodes || []).map((e: any) => [e.id, e]));
                   href={cs.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="text-brand-slate hover:text-brand-cyan no-underline"
+                  class="inline-flex items-center min-h-[24px] py-0.5 text-brand-slate hover:text-brand-cyan no-underline"
                 >
                   {cs.label} ↗
                 </a>
@@ -139,7 +139,7 @@ const epById = Object.fromEntries((episodes || []).map((e: any) => [e.id, e]));
                   href={item.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="font-mono text-[11px] font-semibold text-brand-white hover:text-brand-cyan no-underline block truncate"
+                  class="min-h-[24px] py-0.5 font-mono text-[11px] font-semibold text-brand-white hover:text-brand-cyan no-underline block truncate"
                 >
                   {item.name} · <span class="text-brand-amber">{item.domain}</span> ↗
                 </a>
@@ -151,7 +151,7 @@ const epById = Object.fromEntries((episodes || []).map((e: any) => [e.id, e]));
                 type="button"
                 data-desk-tune-ep={leadEp}
                 data-desk-name={item.name}
-                class="font-mono text-[10px] px-2 py-1 rounded border border-brand-border text-brand-slate hover:border-brand-cyan hover:text-brand-cyan cursor-pointer bg-transparent shrink-0"
+                class="min-h-[28px] inline-flex items-center font-mono text-[10px] px-2.5 py-1 rounded border border-brand-border text-brand-slate hover:border-brand-cyan hover:text-brand-cyan cursor-pointer bg-transparent shrink-0"
               >
                 ◉ Tune
               </button>

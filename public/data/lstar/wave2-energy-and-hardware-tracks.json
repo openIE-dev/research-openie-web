@@ -21,7 +21,19 @@
       "m5_max_vs_ryzen_ai_max_395_5_langs_gross_j": 0.9
     },
     "kappa_calibrated_value": 4.0,
-    "kappa_rationale": "At kappa = 4.0 (2 bits of Landauer overpayment), all four structural/state/concurrency/interface primitives (ADT=4.84x geomean, Ref=15.32x, Channel=12.45x, Existential=4.99x) clear the energy admission bar across all three physical hosts, while lexical capability (~1.05x) stays at 0 extra runtime primitives and single-shot CPS (~3.19x geomean) relies on Felleisen non-macro-expressibility.",
+    "kappa_rationale": "At kappa = 4.0 (2 bits of Landauer overpayment), all four structural/state/concurrency/interface primitives (ADT=4.84x geomean, Ref=15.32x, Channel=12.45x, Existential=4.99x) clear the heap-allocated energy admission bar across all three physical hosts; under deterministic L1 bump-arena ablation (region_alloc, 0 malloc/free syscalls) on M3 Ultra, State (5.632x gross / 6.226x net) and Concurrency (28.738x arena msg / 12.001x stack scan) still clear kappa = 4.0 via intrinsic O(|S|) copy and O(P) scan work, whereas short-lived non-escaping P1/P2/P5 frames drop below kappa = 4.0 (0.774x, 1.428x, 0.369x gross; 0.929x, 1.498x, 1.234x wall), isolating allocator overhead from Felleisen/Mitchell-Plotkin non-macro-expressibility.",
+    "m3_ultra_bump_arena_ablation": {
+      "five_primitive_geomean_rho_arena_gross": 2.312,
+      "five_primitive_geomean_rho_heap_gross": 8.181,
+      "heap_over_arena_geomean_ratio": 3.539,
+      "n_ops_per_trial": 45000000,
+      "primitives_clearing_kappa_4_arena_gross": [
+        "P3_ref_cell_state",
+        "P4_channel_step"
+      ],
+      "receipt_path": "energy-receipts/m3-ultra-arena-ablation.json",
+      "trials_per_arm": 5
+    },
     "primitive_encoding_3host_table": [
       {
         "clears_kappa_4_geomean": true,

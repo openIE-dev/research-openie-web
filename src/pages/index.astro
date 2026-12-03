@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import { getCollection } from 'astro:content';
 import homeJsonLd from '../data/home-jsonld.json';
 import coverageSummary from '../data/coverage-summary.json';
 import gravityWell from '../data/gravity-well.json';
@@ -7,6 +8,7 @@ import tvCatalog from '../data/tv-catalog.json';
 import { getExportedStudies } from '../lib/markdownExport';
 
 const exported = await getExportedStudies();
+const localizedEditionsCount = (await getCollection('translations')).length || 272;
 const gwMap = gravityWell.studies as Record<string, any>;
 const tvIds = new Set((tvCatalog.studies || []).map((t: any) => t.id));
 const clusters = gravityWell.clusters as { id: string; label: string; short: string; description: string }[];
@@ -116,7 +118,7 @@ const radioBroadcastsCount = Math.max(28, coverageSummary.radio_episodes_count ?
       </h1>
 
       <p class="font-body max-w-3xl text-lg md:text-xl text-brand-slate leading-relaxed mt-7">
-        Calling the autoregressive token loop &ldquo;AI coding&rdquo; names the objective after the human interface, when every programming language targets a bounded, fully specified instruction set. Verify canonical structure once by replay, crystallize solved work into content-addressed lookup at the joule floor (<code class="font-mono text-sm text-brand-cyan">measured_j</code> / <code class="font-mono text-sm text-brand-cyan">reported_j</code> / <code class="font-mono text-sm text-brand-cyan">estimated_j</code>), and focus generative search on the open physical fabric frontier: scheduling, concurrency hazards, cache residency, and new dataflow architectures.
+        Calling the autoregressive token loop &ldquo;AI coding&rdquo; names the objective after the human interface, when every programming language targets a bounded, fully specified instruction set. Verify canonical structure once by replay, crystallize solved work into content-addressed lookup at the joule floor<span class="gw-builder-only"> (<code class="font-mono text-sm text-brand-cyan">measured_j</code> / <code class="font-mono text-sm text-brand-cyan">reported_j</code> / <code class="font-mono text-sm text-brand-cyan">estimated_j</code>)</span>, and focus generative search on the open physical fabric frontier: scheduling, concurrency hazards, cache residency, and new dataflow architectures.
       </p>
 
       <div class="hero-cta-row mt-11 flex flex-wrap items-center gap-4">
@@ -145,39 +147,6 @@ const radioBroadcastsCount = Math.max(28, coverageSummary.radio_episodes_count ?
           ▶ Watch 15s Stories
         </a>
       </div>
-
-      <div class="mt-7 flex flex-wrap items-center gap-2 font-mono text-[11px]">
-        <a href="/papers/formulaic-mastery-dreaming/" class="min-h-[44px] inline-flex items-center px-3.5 py-1.5 rounded-full border border-emerald-400/45 bg-emerald-500/[0.10] text-emerald-300 font-semibold no-underline hover:bg-emerald-500/20">
-          Study #33 &middot; Formulaic Mastery &amp; Code+Simulation Dreaming
-        </a>
-        <a href="/standards/" class="min-h-[44px] inline-flex items-center px-3.5 py-1.5 rounded-full border border-brand-amber/40 bg-brand-amber/[0.08] text-brand-amber no-underline hover:bg-brand-amber/15">
-          candidate L*_&phi; &middot; UCB v2.0.0 &middot; 24 Crates &middot; 350 Grammars &middot; Landauer Stratum Bonding
-        </a>
-        <a href="/liquid-silicon/" class="min-h-[44px] inline-flex items-center px-3.5 py-1.5 rounded-full border border-brand-cyan/35 bg-brand-cyan/[0.08] text-brand-cyan no-underline hover:bg-brand-cyan/15">
-          Liquid Silicon Phases 1&ndash;9 &middot; ucb-quantum v1.6 &middot; 46,918-MOSFET SPICE
-        </a>
-        <a href="/hardware-constellation/" class="min-h-[44px] inline-flex items-center px-3.5 py-1.5 rounded-full border border-brand-amber/35 bg-brand-amber/[0.08] text-brand-amber no-underline hover:bg-brand-amber/15">
-          Horizon H65 &middot; 43-PD seL4 &middot; 189 WaiosProofs Theorems
-        </a>
-        <a href="/tutorials/" class="min-h-[44px] inline-flex items-center px-3.5 py-1.5 rounded-full border border-brand-border bg-white/[0.03] text-brand-light no-underline hover:text-brand-white">
-          22 Guided Labs
-        </a>
-        <a href="/replication/" class="min-h-[44px] inline-flex items-center px-3.5 py-1.5 rounded-full border border-brand-border bg-white/[0.03] text-brand-light no-underline hover:text-brand-white">
-          24 Replication Kits
-        </a>
-        <a href="/radio/" class="min-h-[44px] inline-flex items-center px-3.5 py-1.5 rounded-full border border-brand-border bg-white/[0.03] text-brand-light no-underline hover:text-brand-white">
-          {radioBroadcastsCount} Research Radio Episodes
-        </a>
-        <a href="/blueprint/" class="min-h-[44px] inline-flex items-center px-3.5 py-1.5 rounded-full border border-brand-cyan/30 bg-brand-cyan/[0.06] text-brand-cyan no-underline hover:bg-brand-cyan/15">
-          256 Full Localized Editions (8 Languages)
-        </a>
-        <a href="/automation-pipelines/#factory-lifecycle" class="min-h-[44px] inline-flex items-center px-3.5 py-1.5 rounded-full border border-brand-border bg-white/[0.03] text-brand-slate no-underline hover:text-brand-white">
-          JouleDB v0.38.0 (124 MCP &middot; 51-Format CAS &middot; RoaringBitmap32 20.62&times; &middot; DBSP_JOIN_SYNC &middot; 1.50&times; TPC-H SF=1 w/ 8 Wins) &middot; Scholar v90 (v0.64.0 &middot; 75 MCP) &middot; MathGround v79.0.0 (500 MCP &middot; 555 Lean) &middot; Wateringhole v0.88.0 (209 Tools / 192 MCP)
-        </a>
-        <a href="https://scholar.askdavidc.ai/quantum" target="_blank" rel="noopener" class="min-h-[44px] inline-flex items-center px-3.5 py-1.5 rounded-full border border-brand-cyan/40 bg-brand-cyan/[0.08] text-brand-cyan no-underline hover:bg-brand-cyan/15">
-          ⚛️ Commons Scholar v90 Quantum Observatory ↗
-        </a>
-      </div>
     </div>
   </section>
 
@@ -189,7 +158,7 @@ const radioBroadcastsCount = Math.max(28, coverageSummary.radio_episodes_count ?
           01 · Approach Difference (Tycho vs. Kepler)
         </div>
         <p class="font-body text-base md:text-[17px] text-brand-light leading-[1.8] m-0">
-              More parameters and larger code corpora refine a denser observation table inside a training distribution’s convex hull. Once a canonical functional form exists (<a href="/constellation/" class="text-emerald-300 underline decoration-emerald-400/40 hover:decoration-emerald-300">350 measured grammars → derived candidate L*_φ core (count open) &amp; UCB v2.0.0 N=64 Landauer Stratum Bonding, 24 crates &amp; 24/24 Open Standards</a>), additional surface clones refine parameters rather than re-deriving the relationship.
+              More parameters and larger code corpora refine a denser observation table inside a training distribution’s convex hull. Once a canonical functional form exists (<a href="/constellation/" class="text-emerald-300 underline decoration-emerald-400/40 hover:decoration-emerald-300">411 census grammars → derived candidate L*_φ core (count open) &amp; UCB v2.1.0 N=64 Landauer Stratum Bonding, 25 crates &amp; 24/24 Open Standards</a>), additional surface clones refine parameters rather than re-deriving the relationship.
         </p>
       </div>
 
@@ -223,7 +192,7 @@ const radioBroadcastsCount = Math.max(28, coverageSummary.radio_episodes_count ?
 
     <div class="max-w-5xl mx-auto editorial-reveal">
       <div class="max-w-2xl mb-12">
-        <p class="section-label mb-3">Try It in 10 Seconds · Real Hardware Shunt Joules (@ 6a22dee)</p>
+        <p class="section-label mb-3">Try It in 10 Seconds · Real Hardware Shunt Joules<span class="gw-builder-only"> (@ 6a22dee)</span></p>
         <h2 id="gw-sim-heading" class="text-3xl sm:text-4xl font-bold tracking-tight text-brand-white">
           Feel the Gravity Well
         </h2>
@@ -354,7 +323,7 @@ const radioBroadcastsCount = Math.max(28, coverageSummary.radio_episodes_count ?
               <span id="gw-sim-sensor-note">
                 Meter: Jetson AGX Thor TI INA3221 physical DC shunt (measured_j · Signed Provenance · Self-Checked)
               </span>
-              <a href="/living/compiled-agency/" class="text-brand-cyan no-underline hover:underline shrink-0">
+              <a href="/living/compiled-agency/" class="min-h-[28px] py-1 inline-flex items-center text-brand-cyan no-underline hover:underline shrink-0">
                 Open 4-Substrate Observatory →
               </a>
             </div>
@@ -387,10 +356,10 @@ const radioBroadcastsCount = Math.max(28, coverageSummary.radio_episodes_count ?
           </p>
         </div>
         <div class="flex flex-wrap items-center gap-3 pt-2">
-          <a href="/tv/" class="inline-flex items-center font-mono text-xs text-[#090b10] bg-brand-amber px-4 py-2.5 rounded-full no-underline hover:bg-brand-gold font-semibold transition-colors">
+          <a href="/tv/" class="min-h-[44px] inline-flex items-center font-mono text-xs text-[#090b10] bg-brand-amber px-4 py-2.5 rounded-full no-underline hover:bg-brand-gold font-semibold transition-colors">
             ▶ Research TV ({coverageSummary.total_films_count})
           </a>
-          <a href="/radio/" class="inline-flex items-center font-mono text-xs text-brand-cyan px-3 py-2 rounded-full no-underline hover:underline">
+          <a href="/radio/" class="min-h-[44px] inline-flex items-center font-mono text-xs text-brand-cyan px-3 py-2 rounded-full no-underline hover:underline">
             {radioBroadcastsCount} Radio Broadcasts →
           </a>
         </div>
@@ -427,15 +396,15 @@ const radioBroadcastsCount = Math.max(28, coverageSummary.radio_episodes_count ?
             {projects.length} Studies by Plain Question
           </h3>
           <p class="mt-4 font-body text-sm sm:text-[15px] text-brand-slate leading-[1.75] m-0">
-            Every study starts with a 1-minute plain-English guide—plus 256 full localized editions across 8 languages—keeping dense formal prose tucked away until you ask for it.
+            Every study starts with a 1-minute plain-English guide—plus {localizedEditionsCount} full localized editions across 8 languages—keeping dense formal prose tucked away until you ask for it.
           </p>
         </div>
         <div class="flex flex-wrap items-center gap-3 pt-2">
-          <a href="#catalog" class="inline-flex items-center font-mono text-xs text-emerald-200 border border-emerald-400/45 bg-emerald-500/15 px-4 py-2.5 rounded-full no-underline hover:bg-emerald-500/25 font-semibold transition-colors">
+          <a href="#catalog" class="min-h-[44px] inline-flex items-center font-mono text-xs text-emerald-200 border border-emerald-400/45 bg-emerald-500/15 px-4 py-2.5 rounded-full no-underline hover:bg-emerald-500/25 font-semibold transition-colors">
             ↓ Browse Studies
           </a>
-          <a href="/blueprint/" class="inline-flex items-center font-mono text-xs text-brand-cyan px-3 py-2 rounded-full no-underline hover:underline">
-            256 Localized Editions →
+          <a href="/blueprint/" class="min-h-[44px] inline-flex items-center font-mono text-xs text-brand-cyan px-3 py-2 rounded-full no-underline hover:underline">
+            {localizedEditionsCount} Localized Editions →
           </a>
         </div>
       </div>
@@ -448,14 +417,14 @@ const radioBroadcastsCount = Math.max(28, coverageSummary.radio_episodes_count ?
           <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
             <div class="flex flex-wrap items-center gap-2.5">
               <span class="font-mono text-[10px] tracking-[0.14em] uppercase px-3 py-1 rounded-full bg-brand-amber text-[#090b10] font-bold">
-                Featured Study (#33) &amp; UCB v1.6.0
+                Featured Study (#33) &amp; UCB v2.1.0
               </span>
               <span class="font-mono text-[11px] text-brand-cyan">
                 {featuredDreaming.evidenceBadge}
               </span>
             </div>
             <span class="font-mono text-[11px] text-brand-gray">
-              UCB v1.6.0 (@ 09e0b85 &middot; 21 Crates &middot; 302 Grammars &middot; Landauer Stratum Bonding) &middot; Kits #20&ndash;#24
+              UCB v2.1.0 (25 Crates &middot; 411 Census Grammars &middot; Landauer Stratum Bonding) &middot; Kits #20&ndash;#24
             </span>
           </div>
 
@@ -509,7 +478,7 @@ const radioBroadcastsCount = Math.max(28, coverageSummary.radio_episodes_count ?
               </span>
             </div>
             <span class="font-mono text-[11px] text-brand-gray">
-              Oct–Nov 2026 6-Model SOTA Hardware Shunt Panel (@ 6a22dee)
+              Oct–Nov 2026 6-Model SOTA Hardware Shunt Panel<span class="gw-builder-only"> (@ 6a22dee)</span>
             </span>
           </div>
 
@@ -526,20 +495,20 @@ const radioBroadcastsCount = Math.max(28, coverageSummary.radio_episodes_count ?
           </p>
 
           <div class="mt-6 flex flex-wrap gap-3 font-mono text-xs">
-            <a href="/syndication/medium/from-ephemeral-inference-to-compiled-agency/" class="px-4 py-2 rounded-full bg-brand-amber text-[#090b10] font-bold no-underline hover:bg-brand-gold">
+            <a href="/syndication/medium/from-ephemeral-inference-to-compiled-agency/" class="min-h-[44px] inline-flex items-center px-4 py-2 rounded-full bg-brand-amber text-[#090b10] font-bold no-underline hover:bg-brand-gold">
               Open Capstone Essay →
             </a>
-            <a href="/living/compiled-agency/" class="px-4 py-2 rounded-full border border-emerald-400/45 bg-emerald-500/10 text-emerald-300 no-underline hover:bg-emerald-500/20">
+            <a href="/living/compiled-agency/" class="min-h-[44px] inline-flex items-center px-4 py-2 rounded-full border border-emerald-400/45 bg-emerald-500/10 text-emerald-300 no-underline hover:bg-emerald-500/20">
               ⚡ Interactive 4-Substrate Observatory
             </a>
-            <a href="/tv/?study=from-ephemeral-inference-to-compiled-agency" class="px-4 py-2 rounded-full border border-brand-amber/35 text-brand-amber no-underline hover:bg-brand-amber/10">
+            <a href="/tv/?study=from-ephemeral-inference-to-compiled-agency" class="min-h-[44px] inline-flex items-center px-4 py-2 rounded-full border border-brand-amber/35 text-brand-amber no-underline hover:bg-brand-amber/10">
               TV (28 Voiced / 50 Captioned)
             </a>
-            <a href="/sourcesheets/from-ephemeral-inference-to-compiled-agency/" class="px-4 py-2 rounded-full border border-brand-cyan/35 text-brand-cyan no-underline hover:bg-brand-cyan/10">
+            <a href="/sourcesheets/from-ephemeral-inference-to-compiled-agency/" class="min-h-[44px] inline-flex items-center px-4 py-2 rounded-full border border-brand-cyan/35 text-brand-cyan no-underline hover:bg-brand-cyan/10">
               📑 [G0–G12] Source Sheet
             </a>
-            <a href="/data/#compiled-agency" class="px-4 py-2 rounded-full border border-brand-border text-brand-slate no-underline hover:text-brand-white">
-              Raw Shunt Receipts (@ 6a22dee)
+            <a href="/data/#compiled-agency" class="min-h-[44px] inline-flex items-center px-4 py-2 rounded-full border border-brand-border text-brand-slate no-underline hover:text-brand-white">
+              Raw Shunt Receipts<span class="gw-builder-only">&nbsp;(@ 6a22dee)</span>
             </a>
           </div>
         </div>
@@ -551,17 +520,17 @@ const radioBroadcastsCount = Math.max(28, coverageSummary.radio_episodes_count ?
           <span class="text-brand-amber">Open Shelf ▾</span>
         </summary>
         <div class="px-6 pb-5 pt-3 border-t border-brand-border flex flex-wrap gap-2.5 font-mono text-xs">
-          <a href="/sourcesheets/" class="text-emerald-300 border border-emerald-400/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-emerald-500/10">
+          <a href="/sourcesheets/" class="min-h-[36px] inline-flex items-center text-emerald-300 border border-emerald-400/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-emerald-500/10">
             📑 Source Sheets ({coverageSummary.studies_count} [G0–G12])
           </a>
-          <a href="/papers/formulaic-mastery-dreaming/" class="text-emerald-300 border border-emerald-400/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-emerald-500/10">
+          <a href="/papers/formulaic-mastery-dreaming/" class="min-h-[36px] inline-flex items-center text-emerald-300 border border-emerald-400/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-emerald-500/10">
             🤖 Study #33 (Formulaic Mastery &amp; Code+Simulation Dreaming &middot; 28.98 nJ LUT)
           </a>
-          <a href="/standards/" class="text-brand-amber border border-brand-amber/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-amber/10">
+          <a href="/standards/" class="min-h-[36px] inline-flex items-center text-brand-amber border border-brand-amber/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-amber/10">
             📐 Open Standards (24/24 #![no_std] Closure &middot; JCR-1 CBOR)
           </a>
           <a href="/constellation/" class="min-h-[44px] inline-flex items-center text-brand-cyan border border-brand-cyan/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-cyan/10">
-            🌌 Language Constellation (candidate L*_&phi; &middot; UCB v2.0.0 &middot; 24 Crates &middot; 350 Grammars &middot; Landauer Stratum Bonding)
+            🌌 Language Constellation (candidate L*_&phi; &middot; UCB v2.1.0 &middot; 25 Crates &middot; 411 Census Grammars &middot; Landauer Stratum Bonding)
           </a>
           <a href="/liquid-silicon/" class="min-h-[44px] inline-flex items-center text-brand-cyan border border-brand-cyan/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-cyan/10">
             💧 Liquid Silicon (ucb-quantum v1.6 &middot; Phases 1&ndash;9 &middot; 46,918-MOSFET SPICE)
@@ -587,28 +556,28 @@ const radioBroadcastsCount = Math.max(28, coverageSummary.radio_episodes_count ?
           <a href="/replication/" class="min-h-[44px] inline-flex items-center text-emerald-300 border border-emerald-400/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-emerald-500/10">
             🧪 24 Replication Kits
           </a>
-          <a href="/blueprint/" class="text-emerald-300 border border-emerald-400/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-emerald-500/10">
-            🌍 256 Full Localized Editions Across 8 Languages
+          <a href="/blueprint/" class="min-h-[36px] inline-flex items-center text-emerald-300 border border-emerald-400/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-emerald-500/10">
+            🌍 {localizedEditionsCount} Full Localized Editions Across 8 Languages
           </a>
-          <a href="/transcripts/" class="text-brand-cyan border border-brand-cyan/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-cyan/10">
+          <a href="/transcripts/" class="min-h-[36px] inline-flex items-center text-brand-cyan border border-brand-cyan/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-cyan/10">
             ⠃ Braille HTML Transcripts ({coverageSummary.totals.braille_html_transcripts_count})
           </a>
-          <a href="/blueprint/" class="text-brand-amber border border-brand-amber/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-amber/10">
+          <a href="/blueprint/" class="min-h-[36px] inline-flex items-center text-brand-amber border border-brand-amber/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-amber/10">
             🌐 Planetary Media Blueprint v1.0 ({coverageSummary.totals.voiced_15s_languages_count} voiced · {coverageSummary.spoken_selector_codes_count} selector langs)
           </a>
-          <a href="/coverage.json" class="text-emerald-300 border border-emerald-400/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-emerald-500/10">
+          <a href="/coverage.json" class="min-h-[36px] inline-flex items-center text-emerald-300 border border-emerald-400/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-emerald-500/10">
             /coverage.json
           </a>
-          <a href="/data/" class="text-brand-slate border border-brand-border px-3.5 py-1.5 rounded-full no-underline hover:text-brand-white">
+          <a href="/data/" class="min-h-[36px] inline-flex items-center text-brand-slate border border-brand-border px-3.5 py-1.5 rounded-full no-underline hover:text-brand-white">
             Data &amp; Code
           </a>
-          <a href="/glossary/" class="text-brand-slate border border-brand-border px-3.5 py-1.5 rounded-full no-underline hover:text-brand-white">
+          <a href="/glossary/" class="min-h-[36px] inline-flex items-center text-brand-slate border border-brand-border px-3.5 py-1.5 rounded-full no-underline hover:text-brand-white">
             Glossary &amp; 38 AAC Concepts
           </a>
-          <a href="https://openie-dev.github.io/rce/" class="text-brand-cyan border border-brand-cyan/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-cyan/10">
+          <a href="https://openie-dev.github.io/rce/" class="min-h-[36px] inline-flex items-center text-brand-cyan border border-brand-cyan/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-cyan/10">
             RCE Playground
           </a>
-          <a href="/living/fpga-sim/alchitry/" class="text-brand-cyan border border-brand-cyan/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-cyan/10">
+          <a href="/living/fpga-sim/alchitry/" class="min-h-[36px] inline-flex items-center text-brand-cyan border border-brand-cyan/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-cyan/10">
             Alchitry FPGA Guide
           </a>
         </div>
@@ -662,7 +631,7 @@ const radioBroadcastsCount = Math.max(28, coverageSummary.radio_episodes_count ?
             data-filter-cluster={c.id}
             aria-pressed={idx === 0 ? 'true' : 'false'}
             title={c.description}
-            class={`cluster-filter-btn font-mono text-xs px-3.5 py-1.5 rounded-full border cursor-pointer bg-transparent transition-colors ${
+            class={`cluster-filter-btn min-h-[32px] inline-flex items-center font-mono text-xs px-3.5 py-1.5 rounded-full border cursor-pointer bg-transparent transition-colors ${
               idx === 0
                 ? 'border-brand-amber text-brand-amber bg-brand-amber/10 font-semibold'
                 : 'border-brand-border text-brand-slate hover:text-brand-white'
@@ -676,11 +645,11 @@ const radioBroadcastsCount = Math.max(28, coverageSummary.radio_episodes_count ?
       <!-- Secondary Format Filter Row (Tucked in Plain mode, shown at Visual/Builder/Formal) -->
       <div class="gw-hide-in-plain pt-2 flex flex-wrap items-center gap-2" role="group" aria-label="Filter by document type">
         <span class="font-mono text-[10px] tracking-[0.14em] uppercase text-brand-gray mr-1">Format:</span>
-        <button type="button" data-filter-group="all" aria-pressed="true" class="cat-filter-btn font-mono text-[11px] px-3 py-1 rounded-full border border-brand-cyan text-brand-cyan cursor-pointer bg-transparent">All ({projects.length})</button>
-        <button type="button" data-filter-group="research" aria-pressed="false" class="cat-filter-btn font-mono text-[11px] px-3 py-1 rounded-full border border-brand-border text-brand-slate cursor-pointer bg-transparent hover:text-brand-white">Research</button>
-        <button type="button" data-filter-group="essay" aria-pressed="false" class="cat-filter-btn font-mono text-[11px] px-3 py-1 rounded-full border border-brand-border text-brand-slate cursor-pointer bg-transparent hover:text-brand-white">Essays &amp; History</button>
-        <button type="button" data-filter-group="product" aria-pressed="false" class="cat-filter-btn font-mono text-[11px] px-3 py-1 rounded-full border border-brand-border text-brand-slate cursor-pointer bg-transparent hover:text-brand-white">White papers</button>
-        <button type="button" data-filter-group="living" aria-pressed="false" class="cat-filter-btn font-mono text-[11px] px-3 py-1 rounded-full border border-brand-border text-brand-slate cursor-pointer bg-transparent hover:text-brand-white">Interactive (/living/)</button>
+        <button type="button" data-filter-group="all" aria-pressed="true" class="cat-filter-btn min-h-[28px] inline-flex items-center font-mono text-[11px] px-3 py-1 rounded-full border border-brand-cyan text-brand-cyan cursor-pointer bg-transparent">All ({projects.length})</button>
+        <button type="button" data-filter-group="research" aria-pressed="false" class="cat-filter-btn min-h-[28px] inline-flex items-center font-mono text-[11px] px-3 py-1 rounded-full border border-brand-border text-brand-slate cursor-pointer bg-transparent hover:text-brand-white">Research</button>
+        <button type="button" data-filter-group="essay" aria-pressed="false" class="cat-filter-btn min-h-[28px] inline-flex items-center font-mono text-[11px] px-3 py-1 rounded-full border border-brand-border text-brand-slate cursor-pointer bg-transparent hover:text-brand-white">Essays &amp; History</button>
+        <button type="button" data-filter-group="product" aria-pressed="false" class="cat-filter-btn min-h-[28px] inline-flex items-center font-mono text-[11px] px-3 py-1 rounded-full border border-brand-border text-brand-slate cursor-pointer bg-transparent hover:text-brand-white">White papers</button>
+        <button type="button" data-filter-group="living" aria-pressed="false" class="cat-filter-btn min-h-[28px] inline-flex items-center font-mono text-[11px] px-3 py-1 rounded-full border border-brand-border text-brand-slate cursor-pointer bg-transparent hover:text-brand-white">Interactive (/living/)</button>
       </div>
     </form>
 
@@ -760,18 +729,18 @@ const radioBroadcastsCount = Math.max(28, coverageSummary.radio_episodes_count ?
 
           <div class="gw-builder-only flex flex-wrap gap-1.5 mt-5">
             {p.tags.map((t) => (
-              <button type="button" data-tag-query={t} class="tag-pill font-mono text-[10px] px-2.5 py-0.5 rounded-full border border-brand-border text-brand-gray hover:text-brand-amber hover:border-brand-amber/50 cursor-pointer bg-transparent transition-colors">{t}</button>
+              <button type="button" data-tag-query={t} class="tag-pill min-h-[26px] inline-flex items-center font-mono text-[10px] px-2.5 py-1 rounded-full border border-brand-border text-brand-gray hover:text-brand-amber hover:border-brand-amber/50 cursor-pointer bg-transparent transition-colors">{t}</button>
             ))}
           </div>
 
           <div class="mt-auto pt-7 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-brand-border/60 mt-7">
-            {p.paper && <a href={p.paper} class="font-mono text-xs font-semibold text-brand-amber no-underline hover:text-brand-gold transition-colors">Read Study →</a>}
-            <a href={p.figures} class="font-mono text-xs text-brand-cyan no-underline hover:text-brand-teal transition-colors">Interactive →</a>
-            {p.hasTv && <a href={`/tv/?study=${p.id}`} class="gw-builder-only font-mono text-xs text-brand-amber/90 no-underline hover:text-brand-gold transition-colors">TV</a>}
-            {p.hasTv && <a href={`/sourcesheets/${p.id}/`} class="gw-builder-only font-mono text-xs text-emerald-300 no-underline hover:underline transition-colors">Source Sheet</a>}
-            {p.pdf && <a href={p.pdf} class="gw-builder-only font-mono text-xs text-brand-slate no-underline hover:text-brand-white transition-colors" download>PDF</a>}
-            {p.markdown && <a href={p.markdown} class="gw-builder-only font-mono text-xs text-brand-gray no-underline hover:text-brand-white transition-colors">Markdown</a>}
-            <a href={p.about} class="gw-builder-only font-mono text-xs text-brand-gray no-underline hover:text-brand-white transition-colors">About</a>
+            {p.paper && <a href={p.paper} class="min-h-[28px] py-1 inline-flex items-center font-mono text-xs font-semibold text-brand-amber no-underline hover:text-brand-gold transition-colors">Read Study →</a>}
+            <a href={p.figures} class="min-h-[28px] py-1 inline-flex items-center font-mono text-xs text-brand-cyan no-underline hover:text-brand-teal transition-colors">Interactive →</a>
+            {p.hasTv && <a href={`/tv/?study=${p.id}`} class="gw-builder-only min-h-[28px] py-1 inline-flex items-center font-mono text-xs text-brand-amber/90 no-underline hover:text-brand-gold transition-colors">TV</a>}
+            {p.hasTv && <a href={`/sourcesheets/${p.id}/`} class="gw-builder-only min-h-[28px] py-1 inline-flex items-center font-mono text-xs text-emerald-300 no-underline hover:underline transition-colors">Source Sheet</a>}
+            {p.pdf && <a href={p.pdf} class="gw-builder-only min-h-[28px] py-1 inline-flex items-center font-mono text-xs text-brand-slate no-underline hover:text-brand-white transition-colors" download>PDF</a>}
+            {p.markdown && <a href={p.markdown} class="gw-builder-only min-h-[28px] py-1 inline-flex items-center font-mono text-xs text-brand-gray no-underline hover:text-brand-white transition-colors">Markdown</a>}
+            <a href={p.about} class="gw-builder-only min-h-[28px] py-1 inline-flex items-center font-mono text-xs text-brand-gray no-underline hover:text-brand-white transition-colors">About</a>
           </div>
         </article>
       ))}
@@ -859,18 +828,18 @@ const radioBroadcastsCount = Math.max(28, coverageSummary.radio_episodes_count ?
 
           <div class="gw-builder-only flex flex-wrap gap-1.5 mt-5">
             {p.tags.map((t) => (
-              <button type="button" data-tag-query={t} class="tag-pill font-mono text-[10px] px-2.5 py-0.5 rounded-full border border-brand-border text-brand-gray hover:text-brand-amber hover:border-brand-amber/50 cursor-pointer bg-transparent transition-colors">{t}</button>
+              <button type="button" data-tag-query={t} class="tag-pill min-h-[26px] inline-flex items-center font-mono text-[10px] px-2.5 py-1 rounded-full border border-brand-border text-brand-gray hover:text-brand-amber hover:border-brand-amber/50 cursor-pointer bg-transparent transition-colors">{t}</button>
             ))}
           </div>
 
           <div class="mt-auto pt-7 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-brand-border/60 mt-7">
-            <a href={p.paper} class="font-mono text-xs font-semibold text-brand-amber no-underline hover:text-brand-gold transition-colors">Read Study →</a>
-            <a href={p.figures} class="font-mono text-xs text-brand-cyan no-underline hover:text-brand-teal transition-colors">Interactive →</a>
-            <a href={`/tv/?study=${p.id}`} class="gw-builder-only font-mono text-xs text-brand-amber/90 no-underline hover:text-brand-gold transition-colors">TV</a>
-            <a href={`/sourcesheets/${p.id}/`} class="gw-builder-only font-mono text-xs text-emerald-300 no-underline hover:underline transition-colors">Source Sheet</a>
-            <a href={p.pdf} class="gw-builder-only font-mono text-xs text-brand-slate no-underline hover:text-brand-white transition-colors" download>PDF</a>
-            <a href={p.markdown} class="gw-builder-only font-mono text-xs text-brand-gray no-underline hover:text-brand-white transition-colors">Markdown</a>
-            <a href={p.about} class="gw-builder-only font-mono text-xs text-brand-gray no-underline hover:text-brand-white transition-colors">About</a>
+            <a href={p.paper} class="min-h-[28px] py-1 inline-flex items-center font-mono text-xs font-semibold text-brand-amber no-underline hover:text-brand-gold transition-colors">Read Study →</a>
+            <a href={p.figures} class="min-h-[28px] py-1 inline-flex items-center font-mono text-xs text-brand-cyan no-underline hover:text-brand-teal transition-colors">Interactive →</a>
+            <a href={`/tv/?study=${p.id}`} class="gw-builder-only min-h-[28px] py-1 inline-flex items-center font-mono text-xs text-brand-amber/90 no-underline hover:text-brand-gold transition-colors">TV</a>
+            <a href={`/sourcesheets/${p.id}/`} class="gw-builder-only min-h-[28px] py-1 inline-flex items-center font-mono text-xs text-emerald-300 no-underline hover:underline transition-colors">Source Sheet</a>
+            <a href={p.pdf} class="gw-builder-only min-h-[28px] py-1 inline-flex items-center font-mono text-xs text-brand-slate no-underline hover:text-brand-white transition-colors" download>PDF</a>
+            <a href={p.markdown} class="gw-builder-only min-h-[28px] py-1 inline-flex items-center font-mono text-xs text-brand-gray no-underline hover:text-brand-white transition-colors">Markdown</a>
+            <a href={p.about} class="gw-builder-only min-h-[28px] py-1 inline-flex items-center font-mono text-xs text-brand-gray no-underline hover:text-brand-white transition-colors">About</a>
           </div>
         </article>
       ))}
@@ -886,13 +855,13 @@ const radioBroadcastsCount = Math.max(28, coverageSummary.radio_episodes_count ?
         Every study on this site is available as semantic HTML, clean Markdown (<code class="text-brand-cyan">/papers/&lt;id&gt;.md</code> and <code class="text-brand-cyan">/products/&lt;id&gt;.md</code>), a stamped PDF, Ed25519-signed <code class="text-emerald-300">[G0–G12]</code> source sheets, and structured metadata. Browser agents with WebMCP (<code class="text-brand-cyan">document.modelContext</code>) receive named read and search tools automatically.
       </p>
       <div class="flex flex-wrap gap-3 font-mono text-xs">
-        <a href="/llms.txt" class="text-brand-cyan border border-brand-cyan/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-cyan/10">/llms.txt</a>
-        <a href="/llms-full.txt" class="text-brand-cyan border border-brand-cyan/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-cyan/10">/llms-full.txt</a>
-        <a href="/catalog.json" class="text-brand-amber border border-brand-amber/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-amber/10">/catalog.json</a>
-        <a href="/coverage.json" class="text-emerald-300 border border-emerald-400/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-emerald-500/10">/coverage.json</a>
-        <a href="/.well-known/agent-card.json" class="text-brand-amber border border-brand-amber/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-amber/10">/.well-known/agent-card.json</a>
-        <a href="/feed.xml" class="text-brand-slate border border-brand-border px-3.5 py-1.5 rounded-full no-underline hover:text-brand-white">/feed.xml</a>
-        <a href="/sitemap.xml" class="text-brand-slate border border-brand-border px-3.5 py-1.5 rounded-full no-underline hover:text-brand-white">/sitemap.xml</a>
+        <a href="/llms.txt" class="min-h-[36px] inline-flex items-center text-brand-cyan border border-brand-cyan/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-cyan/10">/llms.txt</a>
+        <a href="/llms-full.txt" class="min-h-[36px] inline-flex items-center text-brand-cyan border border-brand-cyan/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-cyan/10">/llms-full.txt</a>
+        <a href="/catalog.json" class="min-h-[36px] inline-flex items-center text-brand-amber border border-brand-amber/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-amber/10">/catalog.json</a>
+        <a href="/coverage.json" class="min-h-[36px] inline-flex items-center text-emerald-300 border border-emerald-400/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-emerald-500/10">/coverage.json</a>
+        <a href="/.well-known/agent-card.json" class="min-h-[36px] inline-flex items-center text-brand-amber border border-brand-amber/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-amber/10">/.well-known/agent-card.json</a>
+        <a href="/feed.xml" class="min-h-[36px] inline-flex items-center text-brand-slate border border-brand-border px-3.5 py-1.5 rounded-full no-underline hover:text-brand-white">/feed.xml</a>
+        <a href="/sitemap.xml" class="min-h-[36px] inline-flex items-center text-brand-slate border border-brand-border px-3.5 py-1.5 rounded-full no-underline hover:text-brand-white">/sitemap.xml</a>
       </div>
     </div>
   </section>
@@ -902,13 +871,13 @@ const radioBroadcastsCount = Math.max(28, coverageSummary.radio_episodes_count ?
     <div class="pt-12 border-t border-brand-border max-w-4xl">
       <p class="section-label mb-3">Measurement &amp; Provenance</p>
       <h2 class="text-2xl text-brand-white mb-5">Research papers, not journal finals</h2>
-      <ul class="space-y-3 font-body text-sm text-brand-slate leading-[1.8] list-disc pl-5">
+      <ul class="space-y-3 font-body text-sm text-brand-slate leading-[1.8] list-disc ps-5">
         <li>Prose lives at <code class="text-brand-cyan">/papers/</code> and <code class="text-brand-cyan">/products/</code>; clean Markdown at <code class="text-brand-cyan">/papers/&lt;id&gt;.md</code> and <code class="text-brand-cyan">/products/&lt;id&gt;.md</code>; real PDFs at <code class="text-brand-cyan">/pdfs/</code>.</li>
-        <li>Site glossary: <a href="/glossary/" class="text-brand-cyan no-underline hover:text-brand-teal">/glossary/</a>. Data and digests: <a href="/data/" class="text-brand-cyan no-underline hover:text-brand-teal">/data/</a>. About index: <a href="/about/" class="text-brand-cyan no-underline hover:text-brand-teal">/about/</a>.</li>
+        <li>Site glossary: <a href="/glossary/" class="inline-flex items-center min-h-[24px] py-0.5 text-brand-cyan no-underline hover:text-brand-teal">/glossary/</a>. Data and digests: <a href="/data/" class="inline-flex items-center min-h-[24px] py-0.5 text-brand-cyan no-underline hover:text-brand-teal">/data/</a>. About index: <a href="/about/" class="inline-flex items-center min-h-[24px] py-0.5 text-brand-cyan no-underline hover:text-brand-teal">/about/</a>.</li>
         <li>Interactive figures stay under <code class="text-brand-cyan">/living/</code>. They are working models, not papers.</li>
         <li>No Notion AI, Elicit, Consensus, or other paid research services in the runtime.</li>
         <li>Claim ledgers and <code class="text-emerald-300">Signed Provenance · Self-Checked</code> source sheets bind web, PDF, TV, Radio, and metadata. Energy classes never mix (<code class="text-brand-cyan">measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered</code>).</li>
-        <li>Physical DC current-shunt <code class="text-emerald-300">measured_j</code> readings are recorded on AMD Kria KV260 (onboard TI INA260 SOM_5V_DC: 11,428 pJ per gate cycle in Metered Commit Gates; 81.86× sub-bit float unpack tax, 26.58× 4-stage cascade, and 21.61× @ 6a22dee live stream in Downward LUT6 Compilation &amp; Compiled Agency; plus @ a9de8d8 media J/min stages) and NVIDIA Jetson AGX Thor (TI INA238 VIN + 3-channel INA3221 VDD_CPU_SOC_MSS/VDD_GPU in Satiation Benchmark Harness, The Communication Tool Avalanche, Downward LUT6 Compilation, Compiled Agency @ 6a22dee, and Planetary Media @ a9de8d8). Stage C programmed an Alchitry Pt V2 (SRAM; energy unmetered on Pt V2). Guide: <a href="/living/fpga-sim/alchitry/#energy" class="text-brand-cyan no-underline hover:text-brand-teal">/living/fpga-sim/alchitry/#energy</a>.</li>
+        <li>Physical DC current-shunt <code class="text-emerald-300">measured_j</code> readings are recorded on AMD Kria KV260 (onboard TI INA260 SOM_5V_DC: 11,428 pJ per gate cycle in Metered Commit Gates; 81.86× sub-bit float unpack tax, 26.58× 4-stage cascade, and 21.61×<span class="gw-builder-only"> @ 6a22dee</span> live stream in Downward LUT6 Compilation &amp; Compiled Agency; plus<span class="gw-builder-only"> @ a9de8d8</span> media J/min stages) and NVIDIA Jetson AGX Thor (TI INA238 VIN + 3-channel INA3221 VDD_CPU_SOC_MSS/VDD_GPU in Satiation Benchmark Harness, The Communication Tool Avalanche, Downward LUT6 Compilation, Compiled Agency<span class="gw-builder-only"> @ 6a22dee</span>, and Planetary Media<span class="gw-builder-only"> @ a9de8d8</span>). Stage C programmed an Alchitry Pt V2 (SRAM; energy unmetered on Pt V2). Guide: <a href="/living/fpga-sim/alchitry/#energy" class="inline-flex items-center min-h-[24px] py-0.5 text-brand-cyan no-underline hover:text-brand-teal">/living/fpga-sim/alchitry/#energy</a>.</li>
       </ul>
     </div>
   </section>

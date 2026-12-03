@@ -475,7 +475,7 @@ function relationChipClass(rel: string): string {
                 href={it.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                class="px-2 py-0.5 rounded border border-brand-cyan/35 bg-brand-cyan/10 text-brand-cyan no-underline hover:bg-brand-cyan/20"
+                class="inline-flex items-center min-h-[26px] px-2 py-0.5 rounded border border-brand-cyan/35 bg-brand-cyan/10 text-brand-cyan no-underline hover:bg-brand-cyan/20"
               >
                 {it.source} &#8599;
               </a>
@@ -484,7 +484,7 @@ function relationChipClass(rel: string): string {
                   href={doiHref}
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="px-2 py-0.5 rounded border border-brand-border bg-brand-white/[0.03] text-brand-slate no-underline hover:text-brand-white"
+                  class="inline-flex items-center min-h-[26px] px-2 py-0.5 rounded border border-brand-border bg-brand-white/[0.03] text-brand-slate no-underline hover:text-brand-white"
                 >
                   DOI: {it.doi} &#8599;
                 </a>
@@ -494,7 +494,7 @@ function relationChipClass(rel: string): string {
               {(it.matched_openie_studies || []).slice(0, 2).map((ms: any) => (
                 <a
                   href={ms.path}
-                  class="px-2 py-0.5 rounded border border-brand-amber/30 bg-brand-amber/10 text-brand-amber no-underline hover:bg-brand-amber/20"
+                  class="inline-flex items-center min-h-[26px] px-2 py-0.5 rounded border border-brand-amber/30 bg-brand-amber/10 text-brand-amber no-underline hover:bg-brand-amber/20"
                 >
                   {ms.short_title}
                 </a>
@@ -790,13 +790,13 @@ function relationChipClass(rel: string): string {
         rel === 'CHALLENGES_ASSUMPTION' ? 'rrr-chip-rose' : rel === 'NEW_FRONTIER_GAP' ? 'rrr-chip-indigo' : 'rrr-chip-cyan';
       const hay = `${it.title} ${it.plain_takeaway} ${it.formal_mechanism || ''} ${it.falsifier_test || ''} ${it.external_id} ${it.doi || ''} ${it.source} ${it.rung_code} ${it.rung_name} ${it.target_tier} ${(it.authors || []).join(' ')} ${it.linked_study_title || ''}`.toLowerCase();
       const doiLink = it.doi
-        ? `<a href="https://doi.org/${escHtml(it.doi)}" target="_blank" rel="noopener noreferrer" class="px-2 py-0.5 rounded border border-brand-border bg-brand-white/[0.03] text-brand-slate no-underline hover:text-brand-white">DOI: ${escHtml(it.doi)} &#8599;</a>`
+        ? `<a href="https://doi.org/${escHtml(it.doi)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center min-h-[26px] px-2 py-0.5 rounded border border-brand-border bg-brand-white/[0.03] text-brand-slate no-underline hover:text-brand-white">DOI: ${escHtml(it.doi)} &#8599;</a>`
         : '';
       const studiesHtml = (it.matched_openie_studies || [])
         .slice(0, 2)
         .map(
           (ms: any) =>
-            `<a href="${escHtml(ms.path)}" class="px-2 py-0.5 rounded border border-brand-amber/30 bg-brand-amber/10 text-brand-amber no-underline hover:bg-brand-amber/20">${escHtml(ms.short_title)}</a>`
+            `<a href="${escHtml(ms.path)}" class="inline-flex items-center min-h-[26px] px-2 py-0.5 rounded border border-brand-amber/30 bg-brand-amber/10 text-brand-amber no-underline hover:bg-brand-amber/20">${escHtml(ms.short_title)}</a>`
         )
         .join('');
 

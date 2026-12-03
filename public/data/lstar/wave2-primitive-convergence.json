@@ -14,8 +14,8 @@
       "S5_category": "Distributive coproduct elimination [f, g] : A + B -> C",
       "S8_proof_linear": "Additive disjunction elimination (A (+) B)",
       "S9_process": "Deterministic guarded external/internal choiceSigma g_i . P_i",
-      "agreement_6_of_6": true,
       "canonical_id": "guarded_choice",
+      "convergence_basis": "analytical_matrix_synthesis",
       "stratum": "control"
     },
     {
@@ -25,8 +25,8 @@
       "S5_category": "Terminal coalgebra anamorphism [(h)] : X -> nu F (coinductive stream)",
       "S8_proof_linear": "Coinductive nu-fixpoint / bounded clock modality",
       "S9_process": "Guarded recursive process definition rec X . a.X",
-      "agreement_6_of_6": true,
       "canonical_id": "reactive_time_loop",
+      "convergence_basis": "analytical_matrix_synthesis",
       "stratum": "control"
     },
     {
@@ -36,8 +36,8 @@
       "S5_category": "Free Lawvere-theory algebra homomorphism handle_E : T_E(A) -> B (Plotkin-Power 2003)",
       "S8_proof_linear": "Classical delimited Reset/Shift (Danvy-Filinski / polarized focalization)",
       "S9_process": "Scoped exception/interrupt channel handler",
-      "agreement_6_of_6": true,
       "canonical_id": "effect_handler_delimited",
+      "convergence_basis": "analytical_matrix_synthesis",
       "stratum": "control"
     },
     {
@@ -47,8 +47,8 @@
       "S5_category": "Cartesian closed exponential curry(f) : A -> B^C",
       "S8_proof_linear": "Implication introduction (A -> B / linear A -o B)",
       "S9_process": "Parameterized process abstraction (x)P",
-      "agreement_6_of_6": true,
       "canonical_id": "lambda_abstraction",
+      "convergence_basis": "analytical_matrix_synthesis",
       "stratum": "data"
     },
     {
@@ -58,8 +58,8 @@
       "S5_category": "Finite products (1, x), coproducts (0, +), initial F-algebra mu F (Goguen 1977)",
       "S8_proof_linear": "Multiplicative/additive conjunction & inductive mu-types (otimes, &, mu)",
       "S9_process": "Typed tuple/variant message payload sort",
-      "agreement_6_of_6": true,
       "canonical_id": "algebraic_product_sum_recursive",
+      "convergence_basis": "analytical_matrix_synthesis",
       "stratum": "data"
     },
     {
@@ -69,8 +69,8 @@
       "S5_category": "Store comonad / local state monad T_S(A) = (S x A)^S (Moggi 1991)",
       "S8_proof_linear": "Linear state token S -o (S otimes A); explicit weakening (!) prices Landauer erase",
       "S9_process": "1-place mutable register process Reg(v)",
-      "agreement_6_of_6": true,
       "canonical_id": "reference_cell_explicit_state",
+      "convergence_basis": "analytical_matrix_synthesis",
       "stratum": "state"
     },
     {
@@ -80,8 +80,8 @@
       "S5_category": "Symmetric monoidal tensor f (x) g : A1 (x) A2 -> B1 (x) B2",
       "S8_proof_linear": "Multiplicative tensor / par cut reduction (Girard proof nets)",
       "S9_process": "Concurrent composition P | Q (Milner 1992; Hoare 1978)",
-      "agreement_6_of_6": true,
       "canonical_id": "parallel_composition",
+      "convergence_basis": "analytical_matrix_synthesis",
       "stratum": "concurrency"
     },
     {
@@ -91,8 +91,8 @@
       "S5_category": "Coalgebraic I/O functor Hom(In, Out x -) / session duality",
       "S8_proof_linear": "Dual linear session endpoints (A / A^perp) (Wadler 2015)",
       "S9_process": "Synchronous/bounded channel prefixes c!v . P and c?x . Q",
-      "agreement_6_of_6": true,
       "canonical_id": "channel_interaction",
+      "convergence_basis": "analytical_matrix_synthesis",
       "stratum": "concurrency"
     },
     {
@@ -102,8 +102,8 @@
       "S5_category": "Existential quantifier functor Sigma_pi : E -> B (Mitchell-Plotkin 1988)",
       "S8_proof_linear": "Second-order existential introduction/elimination (exists X . A)",
       "S9_process": "Channel name restriction (nu c) P (scope extrusion & hiding)",
-      "agreement_6_of_6": true,
       "canonical_id": "abstract_existential_type",
+      "convergence_basis": "analytical_matrix_synthesis",
       "stratum": "interface"
     },
     {
@@ -113,8 +113,8 @@
       "S5_category": "Subobject fibration / comprehension {x : A | phi(x)}",
       "S8_proof_linear": "Dependent Sigma/Pi proposition-as-type witness (Wadler 2015)",
       "S9_process": "Behavioral session/protocol contract assertion",
-      "agreement_6_of_6": true,
       "canonical_id": "refinement_or_proposition_type",
+      "convergence_basis": "analytical_matrix_synthesis",
       "stratum": "verification"
     },
     {
@@ -124,13 +124,16 @@
       "S5_category": "0 extra objects in affine/lexical CCC without global terminal ambient morphism; +1 if dynamic sealer/unsealer morphism added",
       "S8_proof_linear": "0 extra connectives in linear/affine logic (linear handle cannot be forged); +1 if sub-structural attenuation modality added",
       "S9_process": "0 extra operators in pi-calculus (nu-restricted channel name IS an unforgeable capability!)",
-      "agreement_6_of_6": true,
       "canonical_id": "capability_authority_discipline",
+      "convergence_basis": "analytical_matrix_synthesis",
       "stratum": "capability"
     }
   ],
+  "epistemic_provenance_note": "S1/S5/S8/S9/S15 alignment is a deterministic analytical matrix synthesis of published formalisms (Lawvere/Plotkin-Power category theory, Girard linear logic, Milner/Hoare process calculi, anti-unification synthesis) paired with closed-form S6 Rissanen MDL and S17 SKI/SUBLEQ combinatory lower bounds — not 6 separate compilers executed independently.",
+  "independent_compiler_binaries_executed": 0,
   "schema": "openie.lstar.wave2_primitive_convergence.v1",
   "shared_tree_sitter_census_inputs": 0,
+  "synthesis_methodology": "analytical_matrix_synthesis",
   "track_S17_combinatory_and_oisc_lower_bounds": {
     "citations": [
       "Schonfinkel 1924",

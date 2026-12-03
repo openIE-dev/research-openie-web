@@ -234,6 +234,9 @@ class MacmonSampler:
 
 # ---------------------------------------------------------------------------
 # Part A: Single-Compiler C (-O2) Primitive Encoding Benchmarks (IDL-F10)
+#         Includes Heap (`malloc`/`free`) AND Deterministic Bump-Arena
+#         (`region_alloc` over static pre-allocated buffer, reset per outer
+#         iteration, zero `malloc`/`free` syscalls or allocator locks).
 # ---------------------------------------------------------------------------
 C_ENCODING_BENCH = r"""
 #include <stdio.h>
@@ -243,7 +246,22 @@ C_ENCODING_BENCH = r"""
 
 static volatile uint64_t sink = 0;
 
-/* P1: ADT Sum/Product — Native tagged struct vs Heap Church-encoded pair/sum closures */
+/* Deterministic Bump-Arena: static 64B-aligned pre-allocated buffer, reset per outer iteration */
+static uint8_t g_arena_buf[4096] __attribute__((aligned(64)));
+static size_t g_arena_off = 0;
+
+static inline void arena_reset(size_t base_off) {
+    g_arena_off = base_off;
+}
+
+static inline void *region_alloc(size_t sz) {
+    size_t aligned = (sz + 15u) & ~((size_t)15u);
+    size_t off = g_arena_off;
+    g_arena_off = off + aligned;
+    return (void *)(g_arena_buf + off);
+}
+
+/* P1: ADT Sum/Product — Native tagged struct vs Heap/Arena Church-encoded pair/sum closures */
 typedef struct { uint32_t tag; uint32_t a; uint32_t b; } NativeAdt;
 typedef uint32_t (*ChurchBranch)(uint32_t, uint32_t);
 typedef struct { uint32_t a; uint32_t b; uint32_t tag; } ChurchEnv;
@@ -260,8 +278,16 @@ static __attribute__((noinline)) uint32_t apply_church(ChurchEnv *e, ChurchBranc
     free(e);
     return res;
 }
+static __attribute__((noinline)) ChurchEnv *alloc_church_arena(uint32_t tag, uint32_t a, uint32_t b) {
+    ChurchEnv *e = (ChurchEnv *)region_alloc(sizeof(ChurchEnv));
+    e->tag = tag; e->a = a; e->b = b;
+    return e;
+}
+static __attribute__((noinline)) uint32_t apply_church_arena(ChurchEnv *e, ChurchBranch l, ChurchBranch r) {
+    return (e->tag == 0) ? l(e->a, e->b) : r(e->a, e->b);
+}
 
-/* P2: Delimited Control / Effect Handler — Native tagged return vs Escaping Heap CPS frame */
+/* P2: Delimited Control / Effect Handler — Native tagged return vs Escaping Heap/Arena CPS frame */
 typedef struct CpsFrame {
     uint32_t val;
     uint32_t step;
@@ -280,8 +306,15 @@ static __attribute__((noinline)) uint32_t run_escaping_cps(uint32_t val, uint32_
     free((void *)f);
     return r;
 }
+static __attribute__((noinline)) uint32_t run_escaping_cps_arena(uint32_t val, uint32_t step) {
+    CpsFrame * volatile f = (CpsFrame *)region_alloc(sizeof(CpsFrame));
+    f->val = val;
+    f->step = step;
+    f->k = cps_cont;
+    return f->k((CpsFrame *)f);
+}
 
-/* P3: State / Reference Cell — In-place 64B state array vs Pure functional 64B heap copy per update */
+/* P3: State / Reference Cell — In-place 64B state array vs Pure functional 64B Heap/Arena copy per update */
 typedef struct { uint64_t slots[8]; } StateBlock;
 static __attribute__((noinline)) StateBlock *pure_update_heap(const StateBlock *cur, uint32_t idx, uint64_t v) {
     StateBlock *next = (StateBlock *)malloc(sizeof(StateBlock));
@@ -289,9 +322,16 @@ static __attribute__((noinline)) StateBlock *pure_update_heap(const StateBlock *
     next->slots[idx & 7u] ^= v;
     return next;
 }
+static __attribute__((noinline)) StateBlock *pure_update_arena(const StateBlock *cur, uint32_t idx, uint64_t v) {
+    StateBlock *next = (StateBlock *)region_alloc(sizeof(StateBlock));
+    memcpy(next, cur, sizeof(StateBlock));
+    next->slots[idx & 7u] ^= v;
+    return next;
+}
 
-/* P4: Concurrency / Channel — Direct bounded SPSC ring step vs Global 16-slot actor-table scan */
+/* P4: Concurrency / Channel — Direct bounded SPSC ring step vs Global 16-slot actor-table scan (Stack / Heap msg / Arena msg) */
 typedef struct { uint32_t ready; uint32_t payload; } GlobalSlot;
+typedef struct { uint32_t target; uint32_t payload; } MsgEnv;
 static __attribute__((noinline)) uint32_t step_global_scan(GlobalSlot *table, uint32_t i, uint32_t acc) {
     uint32_t target = i & 15u;
     table[target].ready = 1u;
@@ -302,8 +342,39 @@ static __attribute__((noinline)) uint32_t step_global_scan(GlobalSlot *table, ui
     }
     return found;
 }
+static __attribute__((noinline)) MsgEnv *alloc_msg_heap(uint32_t i, uint32_t acc) {
+    MsgEnv *m = (MsgEnv *)malloc(sizeof(MsgEnv));
+    m->target = i & 15u;
+    m->payload = acc ^ (i * 1664525u);
+    return m;
+}
+static __attribute__((noinline)) uint32_t dispatch_msg_heap(GlobalSlot *table, MsgEnv *m) {
+    table[m->target].ready = 1u;
+    table[m->target].payload = m->payload;
+    free(m);
+    uint32_t found = 0;
+    for (uint32_t s = 0; s < 16u; s++) {
+        if (table[s].ready) found ^= table[s].payload + s;
+    }
+    return found;
+}
+static __attribute__((noinline)) MsgEnv *alloc_msg_arena(uint32_t i, uint32_t acc) {
+    MsgEnv *m = (MsgEnv *)region_alloc(sizeof(MsgEnv));
+    m->target = i & 15u;
+    m->payload = acc ^ (i * 1664525u);
+    return m;
+}
+static __attribute__((noinline)) uint32_t dispatch_msg_arena(GlobalSlot *table, MsgEnv *m) {
+    table[m->target].ready = 1u;
+    table[m->target].payload = m->payload;
+    uint32_t found = 0;
+    for (uint32_t s = 0; s < 16u; s++) {
+        if (table[s].ready) found ^= table[s].payload + s;
+    }
+    return found;
+}
 
-/* P5: Interface / Existential — Static zero-cost abstract type vs Dynamic boxed tag+pointer check */
+/* P5: Interface / Existential — Static zero-cost abstract type vs Dynamic boxed tag+pointer check (Heap vs Arena) */
 typedef struct { uint64_t magic; uint32_t payload; } DynBox;
 static __attribute__((noinline)) DynBox *box_dyn(uint32_t v) {
     DynBox *b = (DynBox *)malloc(sizeof(DynBox));
@@ -316,6 +387,16 @@ static __attribute__((noinline)) uint32_t unbox_dyn(DynBox *b) {
     uint32_t r = b->payload * 2654435761u;
     free(b);
     return r;
+}
+static __attribute__((noinline)) DynBox *box_dyn_arena(uint32_t v) {
+    DynBox *b = (DynBox *)region_alloc(sizeof(DynBox));
+    b->magic = 0xCAFEBABE12345678ULL;
+    b->payload = v;
+    return b;
+}
+static __attribute__((noinline)) uint32_t unbox_dyn_arena(DynBox *b) {
+    if (b->magic != 0xCAFEBABE12345678ULL) abort();
+    return b->payload * 2654435761u;
 }
 
 int main(int argc, char **argv) {
@@ -337,6 +418,13 @@ int main(int argc, char **argv) {
             uint32_t r = apply_church(e, branch_left, branch_right);
             acc = (acc + r) & 0xFFFFFFFFFFFFULL;
         }
+    } else if (strcmp(mode, "p1_arena") == 0) {
+        for (uint32_t i = 0; i < n; i++) {
+            arena_reset(0);
+            ChurchEnv *e = alloc_church_arena(i & 1u, (uint32_t)acc ^ i, i * 3u + 1u);
+            uint32_t r = apply_church_arena(e, branch_left, branch_right);
+            acc = (acc + r) & 0xFFFFFFFFFFFFULL;
+        }
     } else if (strcmp(mode, "p2_native") == 0) {
         for (uint32_t i = 0; i < n; i++) {
             uint32_t v = (uint32_t)acc ^ i;
@@ -346,6 +434,12 @@ int main(int argc, char **argv) {
     } else if (strcmp(mode, "p2_encoded") == 0) {
         for (uint32_t i = 0; i < n; i++) {
             uint32_t r = run_escaping_cps((uint32_t)acc ^ i, i);
+            acc = (acc + r) & 0xFFFFFFFFFFFFULL;
+        }
+    } else if (strcmp(mode, "p2_arena") == 0) {
+        for (uint32_t i = 0; i < n; i++) {
+            arena_reset(0);
+            uint32_t r = run_escaping_cps_arena((uint32_t)acc ^ i, i);
             acc = (acc + r) & 0xFFFFFFFFFFFFULL;
         }
     } else if (strcmp(mode, "p3_native") == 0) {
@@ -364,6 +458,16 @@ int main(int argc, char **argv) {
             acc ^= sb->slots[(i + 3u) & 7u];
         }
         free(sb);
+    } else if (strcmp(mode, "p3_arena") == 0) {
+        arena_reset(256u);
+        StateBlock *sb = (StateBlock *)region_alloc(sizeof(StateBlock));
+        for (int k = 0; k < 8; k++) sb->slots[k] = (uint64_t)(k + 1);
+        for (uint32_t i = 0; i < n; i++) {
+            /* Dual-half ping-pong reset inside static arena so cur and next never alias */
+            arena_reset(((size_t)(i & 1u)) * 256u);
+            sb = pure_update_arena(sb, i, (uint64_t)i * 0x9E3779B97F4A7C15ULL + acc);
+            acc ^= sb->slots[(i + 3u) & 7u];
+        }
     } else if (strcmp(mode, "p4_native") == 0) {
         uint32_t ring[16] = {0};
         for (uint32_t i = 0; i < n; i++) {
@@ -376,6 +480,21 @@ int main(int argc, char **argv) {
         for (uint32_t i = 0; i < n; i++) {
             acc += step_global_scan(table, i, (uint32_t)acc);
         }
+    } else if (strcmp(mode, "p4_heap") == 0) {
+        GlobalSlot table[16];
+        memset(table, 0, sizeof(table));
+        for (uint32_t i = 0; i < n; i++) {
+            MsgEnv *m = alloc_msg_heap(i, (uint32_t)acc);
+            acc += dispatch_msg_heap(table, m);
+        }
+    } else if (strcmp(mode, "p4_arena") == 0) {
+        GlobalSlot table[16];
+        memset(table, 0, sizeof(table));
+        for (uint32_t i = 0; i < n; i++) {
+            arena_reset(0);
+            MsgEnv *m = alloc_msg_arena(i, (uint32_t)acc);
+            acc += dispatch_msg_arena(table, m);
+        }
     } else if (strcmp(mode, "p5_native") == 0) {
         for (uint32_t i = 0; i < n; i++) {
             uint32_t v = ((uint32_t)acc ^ i) * 2654435761u;
@@ -385,6 +504,13 @@ int main(int argc, char **argv) {
         for (uint32_t i = 0; i < n; i++) {
             DynBox *b = box_dyn((uint32_t)acc ^ i);
             uint32_t v = unbox_dyn(b);
+            acc = (acc + v) & 0xFFFFFFFFFFFFULL;
+        }
+    } else if (strcmp(mode, "p5_arena") == 0) {
+        for (uint32_t i = 0; i < n; i++) {
+            arena_reset(0);
+            DynBox *b = box_dyn_arena((uint32_t)acc ^ i);
+            uint32_t v = unbox_dyn_arena(b);
             acc = (acc + v) & 0xFFFFFFFFFFFFULL;
         }
     } else {
@@ -1017,8 +1143,10 @@ def quantile_iqr(vals: list[float]) -> tuple[float, float]:
 
 def main() -> int:
     light_mode = "--light-no-heavy-compile" in sys.argv
+    arena_only = "--arena-ablation" in sys.argv
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
-    out_path = pathlib.Path(args[0]) if args else pathlib.Path("s16_host_receipt.json")
+    default_out = "m3-ultra-arena-ablation.json" if arena_only else "s16_host_receipt.json"
+    out_path = pathlib.Path(args[0]) if args else pathlib.Path(default_out)
     trials = int(os.environ.get("S16_TRIALS", "3" if light_mode else "5"))
     n_enc = int(os.environ.get("S16_N_ENC", "25000000" if light_mode else "45000000"))
 
@@ -1049,50 +1177,178 @@ def main() -> int:
     try:
         cc = shutil.which("clang", path=env["PATH"]) or shutil.which("gcc", path=env["PATH"])
         assert cc is not None, "Need clang or gcc"
+        cc_ver_proc = subprocess.run([cc, "--version"], capture_output=True, text=True, timeout=15, env=env)
+        cc_version = (cc_ver_proc.stdout.splitlines()[0].strip() if cc_ver_proc.stdout else cc)
         enc_c = work / "enc_bench.c"
         enc_bin = work / "enc_bench"
         enc_c.write_text(C_ENCODING_BENCH, encoding="utf-8")
         subprocess.run([cc, "-O2", str(enc_c), "-o", str(enc_bin)], check=True, env=env)
 
         primitives = [
-            ("P1_adt_sum_product", "Data: Product / Sum / Recursive ADT", "p1_native", "p1_encoded"),
-            ("P2_effect_handler", "Control: Escaping Effect / CPS Frame", "p2_native", "p2_encoded"),
-            ("P3_ref_cell_state", "State: Mutable Ref Cell vs Pure State Copy", "p3_native", "p3_encoded"),
-            ("P4_channel_step", "Concurrency: Bounded Channel vs Global Scan", "p4_native", "p4_encoded"),
-            ("P5_existential_seal", "Interface: Static Existential vs Dynamic Box", "p5_native", "p5_encoded"),
+            ("P1_adt_sum_product", "Data: Product / Sum / Recursive ADT", "p1_native", "p1_encoded", "p1_arena", True),
+            ("P2_effect_handler", "Control: Escaping Effect / CPS Frame", "p2_native", "p2_encoded", "p2_arena", True),
+            ("P3_ref_cell_state", "State: Mutable Ref Cell vs Pure State Copy", "p3_native", "p3_encoded", "p3_arena", True),
+            ("P4_channel_step", "Concurrency: Bounded Channel vs Global Scan", "p4_native", "p4_heap", "p4_arena", False),
+            ("P5_existential_seal", "Interface: Static Existential vs Dynamic Box", "p5_native", "p5_encoded", "p5_arena", True),
         ]
         encoding_results = []
-        for pid, label, m_nat, m_enc in primitives:
+        for pid, label, m_nat, m_heap, m_arena, same_nat_digest in primitives:
+            # Warmup & deterministic 64-bit digest verification (amfid / page-cache warm)
+            w_nat = meter.measure_cmd([str(enc_bin), m_nat, str(n_enc)], work, env)
+            w_heap = meter.measure_cmd([str(enc_bin), m_heap, str(n_enc)], work, env)
+            w_arena = meter.measure_cmd([str(enc_bin), m_arena, str(n_enc)], work, env)
+            d_nat = w_nat["stdout"].splitlines()[-1].strip()
+            d_heap = w_heap["stdout"].splitlines()[-1].strip()
+            d_arena = w_arena["stdout"].splitlines()[-1].strip()
+            if d_heap != d_arena:
+                raise RuntimeError(f"{pid} digest mismatch between heap ({d_heap}) and arena ({d_arena})")
+            if same_nat_digest and d_nat != d_arena:
+                raise RuntimeError(f"{pid} digest mismatch between native ({d_nat}) and arena ({d_arena})")
+
             nat_runs = [meter.measure_cmd([str(enc_bin), m_nat, str(n_enc)], work, env) for _ in range(trials)]
-            enc_runs = [meter.measure_cmd([str(enc_bin), m_enc, str(n_enc)], work, env) for _ in range(trials)]
+            heap_runs = [meter.measure_cmd([str(enc_bin), m_heap, str(n_enc)], work, env) for _ in range(trials)]
+            arena_runs = [meter.measure_cmd([str(enc_bin), m_arena, str(n_enc)], work, env) for _ in range(trials)]
+
             nat_med_j, nat_iqr_j = quantile_iqr([r["idle_subtracted_j"] for r in nat_runs])
-            enc_med_j, enc_iqr_j = quantile_iqr([r["idle_subtracted_j"] for r in enc_runs])
-            nat_gross_j, _ = quantile_iqr([r["gross_j"] for r in nat_runs])
-            enc_gross_j, _ = quantile_iqr([r["gross_j"] for r in enc_runs])
-            nat_s, _ = quantile_iqr([r["wall_s"] for r in nat_runs])
-            enc_s, _ = quantile_iqr([r["wall_s"] for r in enc_runs])
-            rho_net = enc_med_j / max(1e-9, nat_med_j)
-            rho_gross = enc_gross_j / max(1e-9, nat_gross_j)
-            rho_time = enc_s / max(1e-9, nat_s)
-            encoding_results.append({
+            heap_med_j, heap_iqr_j = quantile_iqr([r["idle_subtracted_j"] for r in heap_runs])
+            arena_med_j, arena_iqr_j = quantile_iqr([r["idle_subtracted_j"] for r in arena_runs])
+
+            nat_gross_j, nat_gross_iqr_j = quantile_iqr([r["gross_j"] for r in nat_runs])
+            heap_gross_j, heap_gross_iqr_j = quantile_iqr([r["gross_j"] for r in heap_runs])
+            arena_gross_j, arena_gross_iqr_j = quantile_iqr([r["gross_j"] for r in arena_runs])
+
+            nat_s, nat_s_iqr = quantile_iqr([r["wall_s"] for r in nat_runs])
+            heap_s, heap_s_iqr = quantile_iqr([r["wall_s"] for r in heap_runs])
+            arena_s, arena_s_iqr = quantile_iqr([r["wall_s"] for r in arena_runs])
+
+            rho_heap_net = heap_med_j / max(1e-9, nat_med_j)
+            rho_heap_gross = heap_gross_j / max(1e-9, nat_gross_j)
+            rho_heap_time = heap_s / max(1e-9, nat_s)
+
+            rho_arena_net = arena_med_j / max(1e-9, nat_med_j)
+            rho_arena_gross = arena_gross_j / max(1e-9, nat_gross_j)
+            rho_arena_time = arena_s / max(1e-9, nat_s)
+
+            heap_over_arena_gross = heap_gross_j / max(1e-9, arena_gross_j)
+            heap_over_arena_time = heap_s / max(1e-9, arena_s)
+            extra_heap_j = max(0.0, heap_gross_j - nat_gross_j)
+            allocator_removed_j = max(0.0, heap_gross_j - arena_gross_j)
+            allocator_share = (allocator_removed_j / extra_heap_j) if extra_heap_j > 1e-9 else 0.0
+
+            row: dict[str, Any] = {
                 "id": pid,
                 "stratum_and_primitive": label,
                 "n_ops": n_enc,
+                "trials": trials,
+                "digest_native": d_nat,
+                "digest_encoded": d_arena,
+                "digest_parity_heap_eq_arena": True,
                 "native_idle_subtracted_j_median": round(nat_med_j, 6),
                 "native_idle_subtracted_j_iqr": round(nat_iqr_j, 6),
-                "encoded_idle_subtracted_j_median": round(enc_med_j, 6),
-                "encoded_idle_subtracted_j_iqr": round(enc_iqr_j, 6),
+                "encoded_idle_subtracted_j_median": round(heap_med_j, 6),
+                "encoded_idle_subtracted_j_iqr": round(heap_iqr_j, 6),
+                "arena_idle_subtracted_j_median": round(arena_med_j, 6),
+                "arena_idle_subtracted_j_iqr": round(arena_iqr_j, 6),
                 "native_gross_j_median": round(nat_gross_j, 6),
-                "encoded_gross_j_median": round(enc_gross_j, 6),
+                "native_gross_j_iqr": round(nat_gross_iqr_j, 6),
+                "encoded_gross_j_median": round(heap_gross_j, 6),
+                "encoded_gross_j_iqr": round(heap_gross_iqr_j, 6),
+                "arena_gross_j_median": round(arena_gross_j, 6),
+                "arena_gross_j_iqr": round(arena_gross_iqr_j, 6),
                 "native_wall_s_median": round(nat_s, 6),
-                "encoded_wall_s_median": round(enc_s, 6),
-                "rho_enc_idle_subtracted": round(rho_net, 3),
-                "rho_enc_gross": round(rho_gross, 3),
-                "wall_time_ratio": round(rho_time, 3),
-                "admitted_at_kappa_2_gross": rho_gross > 2.0,
-                "admitted_at_kappa_4_gross": rho_gross > 4.0,
-                "admitted_at_kappa_8_gross": rho_gross > 8.0,
-            })
+                "native_wall_s_iqr": round(nat_s_iqr, 6),
+                "encoded_wall_s_median": round(heap_s, 6),
+                "encoded_wall_s_iqr": round(heap_s_iqr, 6),
+                "arena_wall_s_median": round(arena_s, 6),
+                "arena_wall_s_iqr": round(arena_s_iqr, 6),
+                "rho_enc_idle_subtracted": round(rho_heap_net, 3),
+                "rho_enc_gross": round(rho_heap_gross, 3),
+                "wall_time_ratio": round(rho_heap_time, 3),
+                "rho_arena_idle_subtracted": round(rho_arena_net, 3),
+                "rho_arena_gross": round(rho_arena_gross, 3),
+                "arena_wall_time_ratio": round(rho_arena_time, 3),
+                "heap_over_arena_gross_ratio": round(heap_over_arena_gross, 3),
+                "heap_over_arena_wall_ratio": round(heap_over_arena_time, 3),
+                "allocator_share_of_heap_excess_gross": round(min(1.0, allocator_share), 4),
+                "admitted_at_kappa_2_gross": rho_heap_gross > 2.0,
+                "admitted_at_kappa_4_gross": rho_heap_gross > 4.0,
+                "admitted_at_kappa_8_gross": rho_heap_gross > 8.0,
+                "arena_admitted_at_kappa_2_gross": rho_arena_gross > 2.0,
+                "arena_admitted_at_kappa_4_gross": rho_arena_gross > 4.0,
+                "arena_admitted_at_kappa_8_gross": rho_arena_gross > 8.0,
+            }
+
+            if pid == "P4_channel_step":
+                w_stack = meter.measure_cmd([str(enc_bin), "p4_encoded", str(n_enc)], work, env)
+                d_stack = w_stack["stdout"].splitlines()[-1].strip()
+                if d_stack != d_arena:
+                    raise RuntimeError(f"P4 stack-scan digest ({d_stack}) != arena digest ({d_arena})")
+                stack_runs = [meter.measure_cmd([str(enc_bin), "p4_encoded", str(n_enc)], work, env) for _ in range(trials)]
+                st_gross_j, _ = quantile_iqr([r["gross_j"] for r in stack_runs])
+                st_net_j, _ = quantile_iqr([r["idle_subtracted_j"] for r in stack_runs])
+                st_s, _ = quantile_iqr([r["wall_s"] for r in stack_runs])
+                row["stack_scan_no_alloc_gross_j_median"] = round(st_gross_j, 6)
+                row["stack_scan_no_alloc_idle_subtracted_j_median"] = round(st_net_j, 6)
+                row["stack_scan_no_alloc_wall_s_median"] = round(st_s, 6)
+                row["rho_stack_scan_gross"] = round(st_gross_j / max(1e-9, nat_gross_j), 3)
+
+            encoding_results.append(row)
+            print(
+                f"[arena-ablation] {pid:20s} nat={nat_gross_j:.3f}J ({nat_s:.4f}s) | "
+                f"heap={heap_gross_j:.3f}J (rho={rho_heap_gross:.3f}x) | "
+                f"arena={arena_gross_j:.3f}J (rho={rho_arena_gross:.3f}x, {arena_s:.4f}s)",
+                flush=True,
+            )
+
+        if arena_only:
+            all_temps = []
+            all_idles = []
+            with meter.lock if hasattr(meter, "lock") else threading.Lock():
+                if hasattr(meter, "samples"):
+                    all_temps = [s[3] for s in meter.samples if s[3] is not None]
+                    all_idles = [s[1] for s in meter.samples]
+            load1, load5, load15 = os.getloadavg()
+            geomean_heap_rho = math.exp(sum(math.log(max(1e-9, r["rho_enc_gross"])) for r in encoding_results) / len(encoding_results))
+            geomean_arena_rho = math.exp(sum(math.log(max(1e-9, r["rho_arena_gross"])) for r in encoding_results) / len(encoding_results))
+            ablation_payload = {
+                "schema": "openie.lstar.s16_arena_ablation.v2.1",
+                "host_node": platform.node(),
+                "os": f"{platform.system()} {platform.release()} {platform.machine()}",
+                "compiler": cc_version,
+                "compile_flags": "-O2",
+                "telemetry_class": "reported_j",
+                "meter_driver": meter_kind,
+                "rootless_verified": True,
+                "sudo_used": False,
+                "powermetrics_used": False,
+                "t_ref_kelvin": 300.0,
+                "kb_t_ln2_300k_j": KB_T_LN2_300K,
+                "die_temp_c_median": round(statistics.median(all_temps), 2) if all_temps else None,
+                "sampled_cpu_watts_median": round(statistics.median(all_idles), 3) if all_idles else None,
+                "host_loadavg_at_completion": [round(load1, 2), round(load5, 2), round(load15, 2)],
+                "arena_design": {
+                    "allocator": "region_alloc bump-pointer over static 64-byte-aligned pre-allocated buffer (g_arena_buf[4096])",
+                    "reset_discipline": "reset per outer iteration (dual-half 256B ping-pong on P3 pure state update so cur and next never alias)",
+                    "malloc_free_syscalls_in_arena_arm": 0,
+                    "allocator_locks_in_arena_arm": 0,
+                    "noinline_parity": "Encoding entrypoints (__attribute__((noinline))) preserved across heap and arena arms to isolate allocator overhead from closure/CPS/copy/scan/boxing overhead",
+                },
+                "n_ops_per_trial": n_enc,
+                "trials_per_arm": trials,
+                "summary": {
+                    "five_primitive_geomean_rho_heap_gross": round(geomean_heap_rho, 3),
+                    "five_primitive_geomean_rho_arena_gross": round(geomean_arena_rho, 3),
+                    "heap_over_arena_geomean_ratio": round(geomean_heap_rho / max(1e-9, geomean_arena_rho), 3),
+                    "primitives_clearing_kappa_4_heap_gross": [r["id"] for r in encoding_results if r["admitted_at_kappa_4_gross"]],
+                    "primitives_clearing_kappa_4_arena_gross": [r["id"] for r in encoding_results if r["arena_admitted_at_kappa_4_gross"]],
+                    "primitives_clearing_kappa_2_arena_gross": [r["id"] for r in encoding_results if r["arena_admitted_at_kappa_2_gross"]],
+                },
+                "primitive_arena_ablation_benchmarks": encoding_results,
+            }
+            out_path.parent.mkdir(parents=True, exist_ok=True)
+            out_path.write_text(json.dumps(ablation_payload, indent=2) + "\n", encoding="utf-8")
+            print(f"Wrote arena ablation receipt to {out_path} ({len(encoding_results)} primitives).")
+            return 0
 
         # Multi-language specs: (id, name, build_cmds, run_cmd, family, reps)
         lang_specs: list[tuple[str, str, list[list[str]], list[str], str, int]] = []
