@@ -749,35 +749,35 @@ async function verifyHeadlessBrowserUserJourneys() {
       fail(`Journey 2 (/tv/) failed: ${JSON.stringify(tvCheck)}`);
     }
 
-    // Journey 3: /radio/ — Segment-End Auto-Advance (ep30 -> ep29-ideal-language-derivation-lstar-wave2.m4a!)
+    // Journey 3: /radio/ — Segment-End Auto-Advance (ep31 -> ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82.m4a!)
     await navigateAndSettle('/radio/', 1400);
     const radioCheck = await cdp.eval(`(async () => {
       const a = document.getElementById('radio-audio');
       await new Promise((resolve, reject) => {
         if (a.readyState >= 1) return resolve();
         a.addEventListener('loadedmetadata', resolve, { once: true });
-        a.addEventListener('error', () => reject(new Error('initial ep30 audio error')), { once: true });
-        setTimeout(() => reject(new Error('initial ep30 metadata timeout')), 7000);
+        a.addEventListener('error', () => reject(new Error('initial ep31 audio error')), { once: true });
+        setTimeout(() => reject(new Error('initial ep31 metadata timeout')), 7000);
       });
       const initialEp = window.openieRadio.getNowPlaying().studio_deck.episode_id;
-      // Simulate segment ending -> auto-advances into ep29-ideal-language-derivation-lstar-wave2.m4a!
+      // Simulate segment ending -> auto-advances into ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82.m4a!
       a.dispatchEvent(new Event('ended'));
       await new Promise((resolve, reject) => {
         const check = () => {
-          if (a.getAttribute('src').includes('ep29-ideal-language-derivation-lstar-wave2') && a.readyState >= 1) return resolve();
+          if (a.getAttribute('src').includes('ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82') && a.readyState >= 1) return resolve();
         };
         a.addEventListener('loadedmetadata', () => setTimeout(resolve, 150), { once: true });
-        a.addEventListener('error', () => reject(new Error('ep29 auto-advance audio error')), { once: true });
+        a.addEventListener('error', () => reject(new Error('ep30 auto-advance audio error')), { once: true });
         check();
-        setTimeout(() => reject(new Error('ep29 auto-advance metadata timeout: src=' + a.getAttribute('src') + ' rs=' + a.readyState)), 8000);
+        setTimeout(() => reject(new Error('ep30 auto-advance metadata timeout: src=' + a.getAttribute('src') + ' rs=' + a.readyState)), 8000);
       });
       const afterEp = window.openieRadio.getNowPlaying().studio_deck.episode_id;
       return { initialEp, afterEp, src: a.getAttribute('src'), dur: a.duration, err: a.error ? a.error.code : null };
     })()`);
     if (
       assertZeroPageFaults('Journey 3 (/radio/ segment-end auto-advance)') &&
-      radioCheck.initialEp === 'ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82' &&
-      radioCheck.afterEp === 'ep29-ideal-language-derivation-lstar-wave2' &&
+      radioCheck.initialEp === 'ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42' &&
+      radioCheck.afterEp === 'ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82' &&
       radioCheck.dur > 400 &&
       !radioCheck.err
     ) {

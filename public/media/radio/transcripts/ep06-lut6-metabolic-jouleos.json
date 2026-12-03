@@ -342,8 +342,8 @@
   ],
   "canonical_id": "art:radio:ep06-lut6-metabolic-jouleos:4b12daa87c43c3bd",
   "wai_envelope_url": "/media/radio/wai/ep06-lut6-metabolic-jouleos.wai",
-  "wai_content_blake3": "692904b7c2e7a3e89fdf191d93a03cc0c9b46f904c456f1aef32eaf188405686",
-  "wai_sha256": "50c88427b991e0e9d4aa5e4e9181130c36c8bb1aac10fd2ad053e4820c45a9e4",
-  "wai_byte_length": 5221,
+  "wai_content_blake3": "941c1308f1007ea34140de534303769eef4515aa64ddeb62e7cd5f978c58af2b",
+  "wai_sha256": "7dde163571c6c33e4ebab3c2fae521ffc0123abde911368bc5eced8b8d6dd753",
+  "wai_byte_length": 5119,
   "commons_citation_url": "https://scholar.askdavidc.ai/idea?id=cf468e5a90065590"
 }

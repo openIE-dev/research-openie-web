@@ -19,7 +19,7 @@ const LAYERS = [
       { label: 'Metered Commit Gates →', href: '/papers/gates/' },
       { label: 'Interactive Lab #14 (Fuel vs. Joules) →', href: '/tutorials/?lab=lab-14-standards-spec-barrier' },
       { label: 'Lab #20 (WIT & Cospan Linker) →', href: '/tutorials/?lab=lab-20-ucb-cospan-fabric-mdl' },
-      { label: 'Lab #23 (UCB v2.0 & candidate L*_φ) →', href: '/tutorials/?lab=lab-23-ucb-v2-0-threebody-arrive-lstar' },
+      { label: 'Lab #25 (UCB v2.3, @sense, RAID & H66) →', href: '/tutorials/?lab=lab-25-ucb-v2-3-sensory-bci-raid-h66' },
     ],
   },
   {
@@ -28,17 +28,17 @@ const LAYERS = [
     name: 'Formal Verification & Surface Languages',
     critique:
       'Why ask human engineers or LLMs—whose pretraining corpora contain billions of lines of Rust, Python, TypeScript, and Lean 4 but zero bespoke RCE—to author code in a custom surface syntax?',
-    cleanRoomTitle: 'Clean-Room Lab (Nameless De Bruijn + UCB v2.0.0 24-Crate Workspace + 6-Kernel Lean 4.36.0 IR)',
+    cleanRoomTitle: 'Clean-Room Lab (Nameless De Bruijn + UCB v2.3.0 27-Crate Workspace + 6-Kernel Lean 4.36.0 IR)',
     cleanRoomBody:
-      'Keeps RCE and Universal Coding Basis v2.0.0 (@ 26f9f2a, 24 #![no_std] #[forbid(unsafe_code)] crates, 24/24 executable Open Standards, 350 measured grammars with 270/270 Constellation names closed via ucb-arrive, BondWord(u32) 8-stratum channel bonding, and derived candidate L*_φ in Study #35) strictly under the hood as a canonical nameless normal form (0/500 alpha-renaming cache collisions) with Lean 4.36.0 + Kani 0.68.0 verifying global N=64 MDL optimality (10 zero-axiom theorems in handoff_realizability v1.8.0 + 4 Lean 4 arrival/bond modules in ucb-arrive v1.9.0), ucb-cospan link-time SI/envelope/WIT/Vest verification, ucb-standards v1.3.0 + ucb-substrate v1.4.0 + ucb-silicon v1.5.0 + ucb-quantum v1.6.0 + ucb-dreaming v1.7.0 + ucb-threebody v2.0.0 (selected23 Landauer v3, Study #34 TBS-F1..TBS-F6 265/34/232, perm-codes apm:128 d=6, D424 JPEG IDCT 252/253, JouleDB SuRF), <16 ms incremental edit-time LSP, ucb-hourglass closing all 4 Cleanroom GAP classes (EXTRACT, GPUREAL, FFI, PARTITION), 400/400 cleanroom/spec v1 parity, and 5,393 RCE + 570 MathGround v82.0.0 + 189 Horizon H65 WaiosProofs + 20 Liquid Silicon Phase-9 + 6 ucb-hourglass zero-axiom Lean 4.36.0 theorems.',
+      'Keeps RCE and Universal Coding Basis v2.3.0 (@ 3514d91, 27 #![forbid(unsafe_code)] crates: 19 #![no_std] core + C-linked ucb-treesitter, 24/24 executable Open Standards, 366 measured grammars + 6 C tree-sitter 0.26 CST grammars covering 690 concrete productions at 100%, BondWord(u32) 8-stratum channel bonding, rank-5 Λ* + @sense 32/32 Referent Triangle in Studies #36–#37, and derived candidate L*_φ in Study #35) strictly under the hood as a canonical nameless normal form (0/500 alpha-renaming cache collisions) with Lean 4.36.0 + Kani 0.68.0 verifying global N=64 MDL optimality (59 UCB + 13 BasisOptimality theorems incl. Liquid L1..L10), ucb-silicon::raid Computational RAID (Study #38: Freivalds Fp61, LCC K=4/N=8, 10/10 Liquid Silicon targets), <16 ms incremental edit-time LSP, ucb-hourglass closing all 4 Cleanroom GAP classes, 400/400 cleanroom/spec v1 parity, and 5,393 RCE + 585 MathGround v85.0.0 + 201 Horizon H66 WaiosProofs + 20 Liquid Silicon Phase-9 + 59 UCB zero-sorry Lean 4.36.0 theorems.',
     bridgeTitle: 'Drop-In Standards Bridge: Rust + Verus, Dafny, Lean 4, Python, TypeScript, WebGPU WGSL & LUX A2UI 1.0',
     bridgeBody:
-      'Keep authoring and prompting in mainstream high-resource languages—Rust + Verus, Dafny, Lean 4, Python, Go, F#, or TypeScript—with <16 ms edit-time LSP diagnostics and LUX 1.0 (~309 µs/screen) checking Google A2UI 1.0, W3C DTCG, and WCAG 2.2 AA/AAA. As The Language Constellation (/constellation/) and UCB v2.0.0 (@ 26f9f2a) demonstrate across 12,117 catalogued languages (855/855 GitHub Linguist & WebDSA v0.1 16-archetype closure and 350 measured grammars projected at 0 SemanticGenerator residuals—keeping census v1’s 131 surface names strictly as an intermediate mapping table distinct from the 64 N64 BondWord(u32) compiler generators and derived candidate L*_φ), mainstream languages express the same universal computational constructs. Canonical normalization belongs under the hood, not in the human editor.',
+      'Keep authoring and prompting in mainstream high-resource languages—Rust + Verus, Dafny, Lean 4, Python, Go, F#, or TypeScript—with <16 ms edit-time LSP diagnostics and LUX 1.0 (~309 µs/screen) checking Google A2UI 1.0, W3C DTCG, and WCAG 2.2 AA/AAA. As The Language Constellation (/constellation/) and UCB v2.3.0 (@ 3514d91) demonstrate across 12,117 catalogued languages (855/855 GitHub Linguist & WebDSA v0.1 16-archetype closure and 366 measured + 6 C CST grammars projected at 0 SemanticGenerator residuals—keeping census v1’s 131 surface names strictly as an intermediate mapping table distinct from the 64 N64 BondWord(u32) compiler generators and derived candidate L*_φ), mainstream languages express the same universal computational constructs. Canonical normalization belongs under the hood, not in the human editor.',
     kitSlug: 'kits/standards-bridge/',
     links: [
-      { label: 'Explore /constellation/ (24 Crates · 350 Grammars) →', href: '/constellation/' },
-      { label: 'Study #35 (Derived candidate L*_φ) →', href: '/papers/ideal-language-derivation/' },
-      { label: 'Scholar Three-Body Observatory (v93) ↗', href: 'https://scholar.askdavidc.ai/threebody' },
+      { label: 'Explore /constellation/ (27 Crates · 366 + 6 C CST) →', href: '/constellation/' },
+      { label: 'Studies #35–#38 (L*_φ, Λ*, @sense & RAID) →', href: '/papers/computational-raid-liquid-silicon/' },
+      { label: 'Scholar Liquid Observatory (v96) ↗', href: 'https://scholar.askdavidc.ai/liquid' },
       { label: 'Automation Pipelines Bridge →', href: '/automation-pipelines/' },
     ],
   },
@@ -66,9 +66,9 @@ const LAYERS = [
     name: 'Downward Compilation & Skill Libraries',
     critique:
       'Why compile agent policies all the way down to raw FPGA LUT6 netlists when 95% of repeated software tasks are solved cleanly by verified code/skill libraries, and hardware synthesis already has LLVM MLIR + CIRCT?',
-    cleanRoomTitle: 'Clean-Room Lab (KV260 xck26 LUT6, Phases 1–9 SkyWater 130nm 46,918-MOSFET SPICE & Horizon H65)',
+    cleanRoomTitle: 'Clean-Room Lab (KV260 xck26 LUT6, 10/10 Liquid Silicon + Computational RAID, 46,918-MOSFET SPICE & Horizon H66)',
     cleanRoomBody:
-      'Measures the physical floor across AMD Kria KV260 (11.43 nJ/check TI INA260 measured_j), Phases 1–9 Liquid Silicon (@ db58d86: 80-step SkyWater 130nm GDSII wafer photomask + Phase-9 46,918-MOSFET post-layout OpenRCX SPEF ngspice 47 KLU sign-off bit-exact to Rust BLAKE3 498eb273… at 43 pJ/vec; 5 silicon vendors; dual 0-DSP Artix-7 & iCE40 bitstreams; exhaustive 2^32 Bitwuzla+Z3 SMT at 5.582 J Thor TI INA238 measured_j; 20 Lean / 6 Kani proofs), and Horizon H65 (@ db58d86) 43-PD seL4 HIL + ISO/TS 15066 & EU 2023/1230 actuator gates.',
+      'Measures the physical floor across AMD Kria KV260 (11.43 nJ/check TI INA260 measured_j), 10/10 Liquid Silicon targets + Study #38 ucb-silicon::raid (@ 3514d91: Freivalds Fp61, LCC K=4/N=8, resolve_bft_quorum_5, 80-step SkyWater 130nm GDSII wafer photomask + Phase-9 46,918-MOSFET post-layout OpenRCX SPEF ngspice 47 KLU sign-off bit-exact to Rust BLAKE3 498eb273… at 43 pJ/vec; 750 pJ est_j Carnot floor; dual 0-DSP Artix-7 & iCE40 bitstreams; exhaustive 2^32 Bitwuzla+Z3 SMT at 5.582 J Thor TI INA238 measured_j; 20 Lean / 6 Kani proofs), and Horizon H66 (@ 5b0bbc2) 44-PD seL4 EpochMux + 7-board ARMv8/RV64 + 5-cipher CryptoProfile + 201 WaiosProofs + ISO/TS 15066 & EU 2023/1230 actuator gates.',
     bridgeTitle: 'Drop-In Standards Bridge: Stop at Rungs 1–3 (95% of Workloads); Lower Rung 4 via MLIR/CIRCT, ucb-fabric R1–R5 & ISO/TS 15066',
     bridgeBody:
       'Do not synthesize FPGA gates for everyday software! Stop at Rungs 1–3: Rung 1 Exact/Nameless Hash Lookup (~9.17 nJ/act Thor INA3221 measured_j admitted inside R1 1 kHz WCET loops while refusing stochastic proposer jitter), Rung 2 Synthesized Rust/Wasm Skill Routines + Priority-9 FormJEPA & ucb-fabric R1–R5 schedules across 22 heterogeneous fabrics (12.226 J Thor TI INA238 measured_j, 5.83× faster / 5.71× lower measured_j vs. LLM mutex-queue, 0 false admissions), and Rung 3 compact 0.5B–2B packed-integer local models. For the <5% ultra-low-latency hardware/robotics edge (ISO/TS 15066 force/pressure envelopes), kits/standards-bridge/ (@ d036b64) lowers through LLVM MLIR + CIRCT (hw + comb dialects → IEEE 1364 Verilog) with 0/64 (2^6) LUT6 and 0/1,024 (2^10) composed-cone mismatches verified under iverilog 13.0.',
@@ -86,17 +86,17 @@ const LAYERS = [
     name: 'Wire Protocols & Energy Telemetry',
     critique:
       'Why introduce custom binary WAI1 envelopes or BSL-1.1 storage dependencies when production fleets already standardize on Apache-2.0 OpenTelemetry, FlatBuffers / Cap’n Proto, and IETF COSE cryptographic receipts?',
-    cleanRoomTitle: 'Clean-Room Lab (34-Workload Wire Benchmark, JCR-1 CBOR, Vest, JouleDB v0.40.0 & Scholar v93)',
+    cleanRoomTitle: 'Clean-Room Lab (34-Workload Wire Benchmark, JCR-1 CBOR, 64B LIQB1 @sense, JouleDB v0.42.0 & Scholar v96)',
     cleanRoomBody:
-      'Quantifies why reparsing and retokenizing verbose UTF-8 JSON/YAML/Markdown transcripts across agent hops burns up to 2,053.49× excess CPU/memory energy compared with zero-copy typed binary frames (/papers/ai-reads-human/), JCR-1 deterministic CBOR (7/7 vectors, float/bool/null refused in ucb-standards v1.3.0), non-malleable Vest bijective wire combinators (4/4 adversarial mutations blocked in ucb-cospan), BondWord(u32) 256 B port-and-effect envelopes (ucb-arrive v1.9.0), and joule-moq 2× live-HTTP-egress window retention (ucb-quantum v1.6.0), backed by JouleDB v0.40.0 (@ 0ecbd2c: 132 MCP tools, 67-format universal binary CAS, FastLanes-1024, SuccinctRangeFilter SuRF, Binary Fuse Filter + PTHash 11.42×, 3-table CDC DBSP 101×, 298.9 ms SF=1 & 1.34× SF=10 TPC-H), Commons Scholar v93 (v0.67.0, 78 MCP tools, 13 SDKs, https://scholar.askdavidc.ai/threebody), MathGround v82.0.0 (512 MCP, 570 Lean proofs), Wateringhole v0.91.0 (221 tools / 204 MCP), Ferrum v68.0.0 (556 MCP), waibrowser v62.0.0 (64/64 postures), and PSCI Wave 10.',
+      'Quantifies why reparsing and retokenizing verbose UTF-8 JSON/YAML/Markdown transcripts across agent hops burns up to 2,053.49× excess CPU/memory energy compared with zero-copy typed binary frames (/papers/ai-reads-human/), JCR-1 deterministic CBOR (7/7 vectors, float/bool/null refused in ucb-standards v1.3.0), bijective 64B LIQB1 + @sense 7-carrier biophysical frames (32/32 Referent Triangle passes in ucb-liquid v2.3.0), non-malleable Vest bijective wire combinators (4/4 adversarial mutations blocked in ucb-cospan), and BondWord(u32) 256 B port-and-effect envelopes (ucb-arrive v1.9.0), backed by JouleDB v0.42.0 (@ 0a37edb: 140 MCP tools, 83-format universal binary CAS, DynamicPGM, JMDL zero-scan CDC DBSP, 270.4 ms SF=1 & 1.21× SF=10 TPC-H), Commons Scholar v96 (v0.70.0 @ bb7c13d, 80 MCP tools, 55 discovery / 36 OA langs, https://scholar.askdavidc.ai/liquid), MathGround v85.0.0 (524 MCP, 585 Lean proofs), Wateringhole v0.94.0 (233 tools / 216 MCP), Ferrum v70.0.0, waibrowser v64.0.0, and PSCI Wave 12.',
     bridgeTitle: 'Drop-In Standards Bridge: OTel Joule Conventions + JCR-1 CBOR + IETF COSE_Sign1 + Vest + 24/24 Open Standards',
     bridgeBody:
-      'Zero custom parser lock-in and 100% Apache-2.0 licensing. Benchmarked across 10,000 Ed25519 + BLAKE3 receipts (0 mismatches) in kits/standards-bridge/ (@ d036b64, BLAKE3: 6ee27b1d…), 400/400 cleanroom/spec v1 canonical float vectors, and UCB v2.0.0 (@ 26f9f2a, 24 crates, 350 grammars, 24/24 Open Standards): JCR-1 deterministic CBOR (RFC 8949 §4.2.1) enforces 7/7 positive/negative vectors while fixed binary structs avoid the 7.89× JSON / 98.71× BPE / 249.37× libyaml / 2,053.49× Python YAML Impedance Tax; IETF RFC 9052 COSE_Sign1 encodes in 144.7 B (-61.1% vs 371.6 B JSON, 86.2 µs roundtrip); zero-copy FlatBuffers reads in 0.65 µs; JouleTable binds Gate/Meter/Receipt across 11 editor/chat/forge/room hosts; JouleContract v0.8.0 demotes 22 non-measured state labels; and the OpenTelemetry OTLP/JSON v1 exporter blocks 3/3 cross-class energy sum violations (OrthogonalityViolationError).',
+      'Zero custom parser lock-in and 100% Apache-2.0 licensing. Benchmarked across 10,000 Ed25519 + BLAKE3 receipts (0 mismatches) in kits/standards-bridge/ (@ d036b64, BLAKE3: 6ee27b1d…), 400/400 cleanroom/spec v1 canonical float vectors, and UCB v2.3.0 (@ 3514d91, 27 crates, 366 measured + 6 C CST grammars, 24/24 Open Standards): JCR-1 deterministic CBOR (RFC 8949 §4.2.1) enforces 7/7 positive/negative vectors while fixed binary structs avoid the 7.89× JSON / 98.71× BPE / 249.37× libyaml / 2,053.49× Python YAML Impedance Tax; IETF RFC 9052 COSE_Sign1 encodes in 144.7 B (-61.1% vs 371.6 B JSON, 86.2 µs roundtrip); zero-copy FlatBuffers reads in 0.65 µs; JouleTable binds Gate/Meter/Receipt across 11 editor/chat/forge/room hosts; JouleContract v0.8.0 demotes 22 non-measured state labels; and the OpenTelemetry OTLP/JSON v1 exporter blocks 3/3 cross-class energy sum violations (OrthogonalityViolationError).',
     kitSlug: 'kits/standards-bridge/',
     links: [
       { label: '34-Workload Wire Benchmark →', href: '/papers/ai-reads-human/' },
-      { label: 'Scholar Three-Body & Standards (v93 · 78 MCP) ↗', href: 'https://scholar.askdavidc.ai/threebody' },
-      { label: 'Run All 25 Apache-2.0 Kits →', href: '/replication/#ucb-v2-0-threebody-arrive-lstar' },
+      { label: 'Scholar Liquid & Standards (v96 · 80 MCP) ↗', href: 'https://scholar.askdavidc.ai/liquid' },
+      { label: 'Run All 27 Apache-2.0 Kits →', href: '/replication/#ucb-v2-3-sensory-bci-computational-raid-h66' },
     ],
   },
 ];
@@ -242,7 +242,7 @@ const ld = {
     <!-- Top Epistemic & Licensing Badge Strip -->
     <div class="flex flex-wrap items-center gap-2.5 mb-6">
       <span class="font-mono text-[10.5px] tracking-[0.14em] uppercase px-3 py-1 rounded-full bg-brand-amber text-[#090b10] font-bold">
-        24 / 24 (100%) Executable #![no_std] Conformance &middot; UCB v2.0.0 (@ 26f9f2a &middot; 24 Crates &middot; 350 Grammars)
+        24 / 24 (100%) Executable #![no_std] Conformance &middot; UCB v2.3.0 (@ 3514d91 &middot; 27 Crates &middot; 366 + 6 C CST Grammars)
       </span>
       <span class="font-mono text-[11px] px-3 py-1 rounded-full border border-emerald-400/45 bg-emerald-500/12 text-emerald-300">
         Zero Custom Syntax or BSL-1.1 Lock-In &middot; 100% Apache-2.0 Bridge
@@ -257,46 +257,46 @@ const ld = {
     </h1>
 
     <p class="mt-6 font-body text-base md:text-xl text-brand-slate leading-[1.8] max-w-4xl">
-      A candid engineering map answering the five toughest architectural questions about Open Interface Engineering&rsquo;s research—now backed by <strong class="text-emerald-300">24 / 24 (100%) executable <code class="text-brand-cyan">#![no_std]</code> Open Standards conformance</strong> in <a href="/constellation/#constellation-n64-basis" class="text-brand-amber hover:underline font-semibold">UCB v2.0.0 (@ 26f9f2a)</a> (<code class="text-brand-cyan">ucb-cospan</code> + <code class="text-brand-cyan">ucb-standards v1.3.0</code> + <code class="text-brand-cyan">ucb-substrate v1.4.0</code> + <code class="text-brand-cyan">ucb-silicon v1.5.0</code> + <code class="text-brand-cyan">ucb-quantum v1.6.0</code> + <code class="text-brand-cyan">ucb-dreaming v1.7.0</code> + <code class="text-brand-cyan">handoff_realizability v1.8.0</code> + <code class="text-brand-cyan">ucb-arrive v1.9.0</code> + <code class="text-brand-cyan">ucb-threebody v2.0.0</code> across <code class="text-brand-white">24</code> crates &amp; <code class="text-brand-white">350</code> grammars): why our papers isolate minimal clean-room kernels to measure physical floors, and how production teams get the exact same safety gates, Zipfian lookup savings, and <code class="text-brand-cyan">JCR-1</code> / <code class="text-brand-cyan">IETF COSE</code> / <code class="text-brand-cyan">OpenTelemetry</code> joule receipts <strong class="text-brand-white">this week</strong> on top of <code class="text-brand-cyan">Rust</code>, <code class="text-brand-cyan">Lean 4</code> / <code class="text-brand-cyan">Verus</code>, <code class="text-brand-cyan">Wasmtime</code>, and <code class="text-brand-cyan">MLIR/CIRCT</code>.
+      A candid engineering map answering the five toughest architectural questions about Open Interface Engineering&rsquo;s research—now backed by <strong class="text-emerald-300">24 / 24 (100%) executable <code class="text-brand-cyan">#![no_std]</code> Open Standards conformance</strong> in <a href="/constellation/#constellation-n64-basis" class="text-brand-amber hover:underline font-semibold">UCB v2.3.0 (@ 3514d91)</a> (<code class="text-brand-cyan">ucb-cospan</code> + <code class="text-brand-cyan">ucb-standards v1.3.0</code> + <code class="text-brand-cyan">ucb-substrate v1.4.0</code> + <code class="text-brand-cyan">ucb-silicon::raid v2.3.0</code> + <code class="text-brand-cyan">ucb-liquid v2.3.0</code> + <code class="text-brand-cyan">ucb-treesitter</code> across <code class="text-brand-white">27</code> crates &amp; <code class="text-brand-white">366 + 6 C CST</code> grammars): why our papers isolate minimal clean-room kernels to measure physical floors, and how production teams get the exact same safety gates, Zipfian lookup savings, and <code class="text-brand-cyan">JCR-1</code> / <code class="text-brand-cyan">IETF COSE</code> / <code class="text-brand-cyan">OpenTelemetry</code> joule receipts <strong class="text-brand-white">this week</strong> on top of <code class="text-brand-cyan">Rust</code>, <code class="text-brand-cyan">Lean 4</code> / <code class="text-brand-cyan">Verus</code>, <code class="text-brand-cyan">Wasmtime</code>, and <code class="text-brand-cyan">MLIR/CIRCT</code>.
     </p>
 
     <div class="mt-7 flex flex-wrap items-center gap-3">
       <a href="#open-standards-24-closure" class="min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-semibold px-5 py-2.5 rounded-full bg-brand-amber text-[#090b10] no-underline hover:bg-brand-gold transition-all shadow-md shadow-brand-amber/20">
-        🛡️ Explore 24 / 24 Open Standards &amp; UCB v2.0.0 Showcase ↓
+        🛡️ Explore 24 / 24 Open Standards &amp; UCB v2.3.0 Showcase ↓
       </a>
-      <a href="/tutorials/?lab=lab-23-ucb-v2-0-threebody-arrive-lstar" class="min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-medium px-5 py-2.5 rounded-full border border-emerald-400/45 bg-emerald-500/10 text-emerald-300 no-underline hover:bg-emerald-500/20 transition-all">
-        🎓 Launch Lab #23 (UCB v2.0 &amp; candidate L*_&phi;) →
+      <a href="/tutorials/?lab=lab-25-ucb-v2-3-sensory-bci-raid-h66" class="min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-medium px-5 py-2.5 rounded-full border border-emerald-400/45 bg-emerald-500/10 text-emerald-300 no-underline hover:bg-emerald-500/20 transition-all">
+        🎓 Launch Lab #25 (UCB v2.3, @sense, RAID &amp; H66) →
       </a>
-      <a href="https://scholar.askdavidc.ai/threebody" target="_blank" rel="noopener noreferrer" class="min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-medium px-5 py-2.5 rounded-full border border-brand-cyan/45 bg-brand-cyan/10 text-brand-cyan no-underline hover:bg-brand-cyan/20 transition-all">
-        Scholar Three-Body Observatory (v93) ↗
+      <a href="https://scholar.askdavidc.ai/liquid" target="_blank" rel="noopener noreferrer" class="min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-medium px-5 py-2.5 rounded-full border border-brand-cyan/45 bg-brand-cyan/10 text-brand-cyan no-underline hover:bg-brand-cyan/20 transition-all">
+        Scholar Liquid Observatory (v96) ↗
       </a>
       <a href="https://scholar.askdavidc.ai/standards" target="_blank" rel="noopener noreferrer" class="min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-medium px-5 py-2.5 rounded-full border border-brand-border bg-white/[0.03] text-brand-light no-underline hover:text-brand-white transition-all">
         Scholar Standards &amp; Substrate (24/24) ↗
       </a>
     </div>
 
-    <!-- MEASURED EMPIRICAL RECEIPTS STRIP (@ d036b64 & @ 26f9f2a) — Tucked in Plain mode, shown at Visual/Builder/Formal -->
+    <!-- MEASURED EMPIRICAL RECEIPTS STRIP (@ d036b64 & @ 3514d91) — Tucked in Plain mode, shown at Visual/Builder/Formal -->
     <div id="measured-receipts" class="gw-hide-in-plain mt-14 glass-card p-7 md:p-9 rounded-3xl border border-emerald-400/35 bg-emerald-500/[0.04]">
       <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-brand-border">
         <div class="flex flex-wrap items-center gap-2">
           <span class="font-mono text-[10.5px] tracking-[0.13em] uppercase px-2.5 py-0.5 rounded bg-emerald-400 text-brand-dark font-bold">
-            Measured Empirical Receipts (@ d036b64 &amp; UCB v2.0.0 @ 26f9f2a)
+            Measured Empirical Receipts (@ d036b64 &amp; UCB v2.3.0 @ 3514d91)
           </span>
           <span class="font-mono text-[11px] text-emerald-300">
             Signed Provenance &middot; Self-Checked &middot; Apache-2.0
           </span>
         </div>
         <div class="flex flex-wrap items-center gap-3 font-mono text-xs">
-          <a href="/tutorials/?lab=lab-23-ucb-v2-0-threebody-arrive-lstar" class="text-brand-amber no-underline hover:underline font-semibold">
-            🎓 Launch Labs #14–#23 (23 Guided Labs) →
+          <a href="/tutorials/?lab=lab-25-ucb-v2-3-sensory-bci-raid-h66" class="text-brand-amber no-underline hover:underline font-semibold">
+            🎓 Launch Labs #14–#25 (25 Guided Labs) →
           </a>
           <span class="text-brand-gray">·</span>
-          <a href="/replication/#ucb-v2-0-threebody-arrive-lstar" class="text-brand-cyan no-underline hover:underline">
-            Verify All 25 Kits →
+          <a href="/replication/#ucb-v2-3-sensory-bci-computational-raid-h66" class="text-brand-cyan no-underline hover:underline">
+            Verify All 27 Kits →
           </a>
           <span class="text-brand-gray">·</span>
-          <a href="https://scholar.askdavidc.ai/threebody" target="_blank" rel="noopener noreferrer" class="text-emerald-300 no-underline hover:underline font-semibold">
-            Scholar v93 /threebody ↗
+          <a href="https://scholar.askdavidc.ai/liquid" target="_blank" rel="noopener noreferrer" class="text-emerald-300 no-underline hover:underline font-semibold">
+            Scholar v96 /liquid ↗
           </a>
         </div>
       </div>
@@ -335,30 +335,30 @@ const ld = {
 
       <div class="mt-4 p-4 rounded-xl border border-brand-cyan/35 bg-brand-dark/70">
         <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
-          <span class="font-mono text-xs font-bold text-brand-amber">Kits #11–#25 · UCB v2.0.0 (@ 26f9f2a · 24 Crates · 350 Grammars · 24/24 Standards), Studies #33–#35, JouleDB v0.40.0 &amp; Scholar v93</span>
-          <a href="/data/ucb-v2-0-manifest.json" class="font-mono text-[10.5px] text-brand-cyan no-underline hover:underline">Inspect ucb-v2-0-manifest.json →</a>
+          <span class="font-mono text-xs font-bold text-brand-amber">Kits #11–#27 · UCB v2.3.0 (@ 3514d91 · 27 Crates · 366 + 6 C CST Grammars · 24/24 Standards), Studies #33–#38, JouleDB v0.42.0 &amp; Scholar v96</span>
+          <a href="/data/ucb-v2-3-manifest.json" class="font-mono text-[10.5px] text-brand-cyan no-underline hover:underline">Inspect ucb-v2-3-manifest.json →</a>
         </div>
         <ul class="m-0 pl-4 space-y-1.5 font-body text-xs sm:text-[13px] text-brand-light leading-relaxed list-disc">
           <li>
-            <strong class="text-brand-white">UCB v2.0.0 (<code class="text-brand-cyan">24</code> Crates, <code class="text-emerald-300">24/24</code> Open Standards, <code class="text-brand-cyan">350</code> Grammars):</strong> <code class="text-brand-cyan">ucb-standards v1.3.0</code> (<a href="/data/open-standards-v1-3-conformance.json" class="text-brand-cyan hover:underline">/data/open-standards-v1-3-conformance.json</a>) verifies <code class="text-emerald-300">7/7</code> <code class="text-brand-cyan">JCR-1</code> deterministic CBOR vectors &amp; the <code class="text-brand-amber">1.00&times; vs. 2,053.49&times;</code> YAML Impedance Tax; <code class="text-brand-cyan">ucb-substrate v1.4.0</code> (<a href="/data/substrate-v1-4-conformance.json" class="text-brand-cyan hover:underline">/data/substrate-v1-4-conformance.json</a>) closes all <code class="text-emerald-300">24/24</code> Open Standards incl. <code class="text-brand-cyan">JouleTable</code> across <code class="text-emerald-300">11</code> hosts; <code class="text-brand-cyan">ucb-silicon v1.5.0</code> + <code class="text-brand-cyan">ucb-quantum v1.6.0</code> + <code class="text-brand-cyan">ucb-dreaming v1.7.0</code> (<a href="/data/dreaming-v1-7-conformance.json" class="text-brand-cyan hover:underline">/data/dreaming-v1-7-conformance.json</a>) + <code class="text-brand-cyan">handoff_realizability v1.8.0</code> (<code class="text-emerald-300">576/576</code> pairs, <code class="text-emerald-300">10</code> Lean theorems) + <code class="text-brand-cyan">ucb-arrive v1.9.0</code> (<a href="/data/bonding-arrive-v1-9-conformance.json" class="text-brand-cyan hover:underline">/data/bonding-arrive-v1-9-conformance.json</a>: <code class="text-brand-amber">BondWord(u32)</code> <code class="text-emerald-300">144/144</code> mutants killed, <code class="text-emerald-300">270/270</code> Constellation names closed, <code class="text-emerald-300">4</code> Lean modules, <code class="text-brand-light">bb:144 Relay-BP</code>) + <code class="text-brand-cyan">ucb-threebody v2.0.0</code> (<a href="/data/threebody-v2-0-conformance.json" class="text-brand-cyan hover:underline">/data/threebody-v2-0-conformance.json</a>: <code class="text-emerald-300">selected23</code> Landauer v3, <a href="/papers/three-body-solution/" class="text-brand-cyan hover:underline">Study #34 TBS-F1..F6</a>, <a href="/papers/ideal-language-derivation/" class="text-brand-amber hover:underline">Study #35 candidate L*_&phi;</a>, <code class="text-brand-light">apm:128 d=6</code>, <code class="text-brand-light">D424 IDCT 252/253</code>) reach <code class="text-emerald-300">350</code> grammars (<code class="text-emerald-300">0</code> <code class="text-brand-light">SemanticGenerator</code> residuals).
+            <strong class="text-brand-white">UCB v2.3.0 (<code class="text-brand-cyan">27</code> Crates, <code class="text-emerald-300">24/24</code> Open Standards, <code class="text-brand-cyan">366 + 6 C CST</code> Grammars):</strong> <code class="text-brand-cyan">ucb-standards v1.3.0</code> (<a href="/data/open-standards-v1-3-conformance.json" class="text-brand-cyan hover:underline">/data/open-standards-v1-3-conformance.json</a>) verifies <code class="text-emerald-300">7/7</code> <code class="text-brand-cyan">JCR-1</code> deterministic CBOR vectors &amp; the <code class="text-brand-amber">1.00&times; vs. 2,053.49&times;</code> YAML Impedance Tax; <code class="text-brand-cyan">ucb-substrate v1.4.0</code> (<a href="/data/substrate-v1-4-conformance.json" class="text-brand-cyan hover:underline">/data/substrate-v1-4-conformance.json</a>) closes all <code class="text-emerald-300">24/24</code> Open Standards incl. <code class="text-brand-cyan">JouleTable</code> across <code class="text-emerald-300">11</code> hosts; <code class="text-brand-cyan">ucb-silicon::raid v2.3.0</code> (<a href="/data/computational-raid-conformance.json" class="text-brand-cyan hover:underline">/data/computational-raid-conformance.json</a>: <code class="text-emerald-300">Freivalds Fp61</code>, <code class="text-emerald-300">LCC K=4/N=8</code>, <code class="text-emerald-300">10/10</code> Liquid Silicon targets) + <code class="text-brand-cyan">ucb-liquid v2.3.0</code> (<a href="/data/liquid-sensory-channels-conformance.json" class="text-brand-cyan hover:underline">/data/liquid-sensory-channels-conformance.json</a>: <code class="text-emerald-300">32/32</code> <code class="text-brand-light">@sense</code> Referent Triangle + <code class="text-brand-light">ERN</code> veto + <code class="text-brand-light">64B LIQB1</code>) + <code class="text-brand-cyan">ucb-treesitter</code> (<a href="/data/treesitter-cst-conformance.json" class="text-brand-cyan hover:underline">/data/treesitter-cst-conformance.json</a>: <code class="text-emerald-300">690</code> concrete CST productions) reach <code class="text-emerald-300">366</code> measured + <code class="text-emerald-300">6</code> C CST grammars (<code class="text-emerald-300">0</code> <code class="text-brand-light">SemanticGenerator</code> residuals).
           </li>
           <li>
-            <strong class="text-brand-white">Phases 1–9 Liquid Silicon, Horizon H65, Studies #33–#35 &amp; Commons Spine:</strong> <code class="text-emerald-300">46,918</code>-MOSFET post-layout <code class="text-brand-cyan">SkyWater 130nm GDSII + OpenRCX SPEF ngspice 47</code> sign-off (<a href="/data/liquid_post_layout_gdsii_spef_spice.json" class="text-brand-cyan hover:underline">/data/liquid_post_layout_gdsii_spef_spice.json</a>: <code class="text-emerald-300">498eb273…</code>, <code class="text-brand-amber">43 pJ/vec</code>), <code class="text-emerald-300">Horizon H65 43-PD seL4</code> (<code class="text-emerald-300">189</code> <code class="text-brand-cyan">WaiosProofs</code>), <a href="/papers/formulaic-mastery-dreaming/" class="text-brand-amber hover:underline">Study #33 Six-Tier Mastery</a> (<code class="text-emerald-300">28.98 nJ</code> <code class="text-brand-cyan">O(1) LUT</code>), <code class="text-brand-cyan">JouleDB v0.40.0</code> (<code class="text-brand-cyan">132</code> MCP, <code class="text-brand-cyan">67</code>-format CAS, <code class="text-emerald-300">FastLanes-1024 + SuRF</code>, <code class="text-emerald-300">PTHash 11.42&times;</code>, <code class="text-emerald-300">3-table CDC DBSP 101&times;</code>, <code class="text-emerald-300">298.9 ms SF=1 &amp; 1.34&times; SF=10 TPC-H</code>), <a href="https://scholar.askdavidc.ai/threebody" target="_blank" rel="noopener noreferrer" class="text-brand-cyan hover:underline">Commons Scholar v93</a> (<code class="text-brand-cyan">v0.67.0</code>, <code class="text-brand-cyan">78</code> MCP, <code class="text-brand-light">13</code> SDKs), <code class="text-brand-cyan">MathGround v82.0.0</code> (<code class="text-emerald-300">512</code> MCP, <code class="text-emerald-300">1,032</code> pillars, <code class="text-emerald-300">570</code> Lean), <code class="text-brand-cyan">Wateringhole v0.91.0</code> (<code class="text-brand-cyan">221</code> tools / <code class="text-brand-cyan">204</code> MCP), <code class="text-brand-cyan">Ferrum v68.0.0</code> (<code class="text-brand-cyan">556</code> MCP), <code class="text-brand-cyan">waibrowser v62.0.0</code>, <code class="text-brand-cyan">PSCI Wave 10</code>, <code class="text-emerald-300">23</code> Guided Labs, <code class="text-emerald-300">25</code> Kits, and <code class="text-brand-amber">29</code> Radio broadcasts.
+            <strong class="text-brand-white">10/10 Liquid Silicon + RAID, Horizon H66, Studies #33–#38 &amp; Commons Spine:</strong> <code class="text-emerald-300">46,918</code>-MOSFET post-layout <code class="text-brand-cyan">SkyWater 130nm GDSII + OpenRCX SPEF ngspice 47</code> sign-off (<code class="text-emerald-300">498eb273…</code>, <code class="text-brand-amber">43 pJ/vec</code>), <code class="text-emerald-300">Horizon H66 44-PD seL4</code> (<code class="text-emerald-300">201</code> <code class="text-brand-cyan">WaiosProofs</code>), <a href="/papers/formulaic-mastery-dreaming/" class="text-brand-amber hover:underline">Study #33 Six-Tier Mastery</a> (<code class="text-emerald-300">28.98 nJ</code> <code class="text-brand-cyan">O(1) LUT</code>), <code class="text-brand-cyan">JouleDB v0.42.0 @ 0a37edb</code> (<code class="text-brand-cyan">140</code> MCP, <code class="text-brand-cyan">83</code>-format CAS, <code class="text-emerald-300">DynamicPGM + JMDL CDC DBSP</code>, <code class="text-emerald-300">270.4 ms SF=1 &amp; 1.21&times; SF=10 TPC-H</code>), <a href="https://scholar.askdavidc.ai/liquid" target="_blank" rel="noopener noreferrer" class="text-brand-cyan hover:underline">Commons Scholar v96</a> (<code class="text-brand-cyan">v0.70.0 @ bb7c13d</code>, <code class="text-brand-cyan">80</code> MCP), <code class="text-brand-cyan">MathGround v85.0.0</code> (<code class="text-emerald-300">524</code> MCP, <code class="text-emerald-300">1,080</code> pillars, <code class="text-emerald-300">585</code> Lean), <code class="text-brand-cyan">Wateringhole v0.94.0</code> (<code class="text-brand-cyan">233</code> tools / <code class="text-brand-cyan">216</code> MCP), <code class="text-brand-cyan">Ferrum v70.0.0</code>, <code class="text-brand-cyan">waibrowser v64.0.0</code>, <code class="text-brand-cyan">PSCI Wave 12</code>, <code class="text-emerald-300">25</code> Guided Labs, <code class="text-emerald-300">27</code> Kits, and <code class="text-brand-amber">31</code> Radio broadcasts.
           </li>
         </ul>
       </div>
     </div>
 
-    <!-- UCB v2.0.0 SHOWCASE: 24/24 OPEN STANDARDS CLOSURE MATRIX, JCR-1 CBOR (7/7), BONDWORD & WIRE IMPEDANCE TAX -->
+    <!-- UCB v2.3.0 SHOWCASE: 24/24 OPEN STANDARDS CLOSURE MATRIX, JCR-1 CBOR (7/7), BONDWORD & WIRE IMPEDANCE TAX -->
     <section id="open-standards-24-closure" aria-labelledby="os24-heading" class="mt-16 md:mt-20 glass-card p-6 sm:p-9 rounded-3xl border border-brand-amber/40 bg-gradient-to-br from-brand-amber/[0.05] via-brand-dark/80 to-emerald-500/[0.04] space-y-9 scroll-mt-24">
       <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-5 pb-6 border-b border-brand-border">
         <div class="min-w-0 max-w-3xl">
           <div class="flex flex-wrap items-center gap-2 mb-3">
             <span class="font-mono text-[10.5px] tracking-[0.14em] uppercase px-3 py-1 rounded-full bg-emerald-400 text-[#05120e] font-bold">
-              UCB v2.0.0 (@ 26f9f2a) &middot; 24 Crates &middot; 350 Grammars &middot; 24 / 24 (100%) #![no_std] Closure
+              UCB v2.3.0 (@ 3514d91) &middot; 27 Crates &middot; 366 + 6 C CST Grammars &middot; 24 / 24 (100%) #![no_std] Closure
             </span>
             <span class="font-mono text-[11px] px-3 py-1 rounded-full border border-brand-cyan/40 bg-brand-cyan/10 text-brand-cyan">
-              ucb-cospan + ucb-standards v1.3 + ucb-substrate v1.4 + Crates #20&ndash;#24 (v1.5&rarr;v2.0)
+              ucb-cospan + ucb-standards v1.3 + ucb-substrate v1.4 + Crates #20&ndash;#27 (v1.5&rarr;v2.3)
             </span>
           </div>
           <h2 id="os24-heading" class="font-display text-2xl sm:text-4xl font-bold text-brand-white m-0 tracking-tight">
@@ -541,14 +541,17 @@ const ld = {
         <!-- Direct Artifact & Observatory Bar -->
         <div class="pt-2 flex flex-wrap items-center gap-2.5 font-mono text-xs">
           <span class="text-brand-gray uppercase text-[10.5px] mr-1">Download &amp; Verify:</span>
-          <a href="/data/ucb-v2-0-manifest.json" class="min-h-[44px] inline-flex items-center px-3.5 py-2 rounded-full border border-brand-amber/40 bg-brand-amber/10 text-brand-amber no-underline hover:bg-brand-amber/20">
-            /data/ucb-v2-0-manifest.json
+          <a href="/data/ucb-v2-3-manifest.json" class="min-h-[44px] inline-flex items-center px-3.5 py-2 rounded-full border border-brand-amber/40 bg-brand-amber/10 text-brand-amber no-underline hover:bg-brand-amber/20">
+            /data/ucb-v2-3-manifest.json
           </a>
-          <a href="/data/threebody-v2-0-conformance.json" class="min-h-[44px] inline-flex items-center px-3.5 py-2 rounded-full border border-emerald-400/40 bg-emerald-500/10 text-emerald-300 no-underline hover:bg-emerald-500/20">
-            /data/threebody-v2-0-conformance.json
+          <a href="/data/computational-raid-conformance.json" class="min-h-[44px] inline-flex items-center px-3.5 py-2 rounded-full border border-emerald-400/40 bg-emerald-500/10 text-emerald-300 no-underline hover:bg-emerald-500/20">
+            /data/computational-raid-conformance.json
           </a>
-          <a href="/data/bonding-arrive-v1-9-conformance.json" class="min-h-[44px] inline-flex items-center px-3.5 py-2 rounded-full border border-emerald-400/40 bg-emerald-500/10 text-emerald-300 no-underline hover:bg-emerald-500/20">
-            /data/bonding-arrive-v1-9-conformance.json
+          <a href="/data/liquid-sensory-channels-conformance.json" class="min-h-[44px] inline-flex items-center px-3.5 py-2 rounded-full border border-brand-cyan/40 bg-brand-cyan/10 text-brand-cyan no-underline hover:bg-brand-cyan/20">
+            /data/liquid-sensory-channels-conformance.json
+          </a>
+          <a href="/data/treesitter-cst-conformance.json" class="min-h-[44px] inline-flex items-center px-3.5 py-2 rounded-full border border-emerald-400/40 bg-emerald-500/10 text-emerald-300 no-underline hover:bg-emerald-500/20">
+            /data/treesitter-cst-conformance.json
           </a>
           <a href="/data/open-standards-24-matrix.jsonl" class="min-h-[44px] inline-flex items-center px-3.5 py-2 rounded-full border border-emerald-400/40 bg-emerald-500/10 text-emerald-300 no-underline hover:bg-emerald-500/20">
             /data/open-standards-24-matrix.jsonl
@@ -556,17 +559,11 @@ const ld = {
           <a href="/data/jcr1-det-cbor-vectors.jsonl" class="min-h-[44px] inline-flex items-center px-3.5 py-2 rounded-full border border-brand-cyan/40 bg-brand-cyan/10 text-brand-cyan no-underline hover:bg-brand-cyan/20">
             /data/jcr1-det-cbor-vectors.jsonl
           </a>
-          <a href="/data/open-standards-v1-3-conformance.json" class="min-h-[44px] inline-flex items-center px-3.5 py-2 rounded-full border border-brand-amber/40 bg-brand-amber/10 text-brand-amber no-underline hover:bg-brand-amber/20">
-            /data/open-standards-v1-3-conformance.json
+          <a href="/tutorials/?lab=lab-25-ucb-v2-3-sensory-bci-raid-h66" class="min-h-[44px] inline-flex items-center px-4 py-2 rounded-full bg-brand-amber text-[#090b10] font-bold no-underline hover:bg-brand-gold">
+            🎓 Guided Lab #25 →
           </a>
-          <a href="/data/substrate-v1-4-conformance.json" class="min-h-[44px] inline-flex items-center px-3.5 py-2 rounded-full border border-brand-border bg-white/[0.03] text-brand-light no-underline hover:text-brand-white">
-            /data/substrate-v1-4-conformance.json
-          </a>
-          <a href="/tutorials/?lab=lab-23-ucb-v2-0-threebody-arrive-lstar" class="min-h-[44px] inline-flex items-center px-4 py-2 rounded-full bg-brand-amber text-[#090b10] font-bold no-underline hover:bg-brand-gold">
-            🎓 Guided Lab #23 →
-          </a>
-          <a href="https://scholar.askdavidc.ai/threebody" target="_blank" rel="noopener noreferrer" class="min-h-[44px] inline-flex items-center px-3.5 py-2 rounded-full border border-brand-cyan/45 text-brand-cyan no-underline hover:bg-brand-cyan/10">
-            Scholar /threebody (v93) ↗
+          <a href="https://scholar.askdavidc.ai/liquid" target="_blank" rel="noopener noreferrer" class="min-h-[44px] inline-flex items-center px-3.5 py-2 rounded-full border border-brand-cyan/45 text-brand-cyan no-underline hover:bg-brand-cyan/10">
+            Scholar /liquid (v96) ↗
           </a>
           <a href="https://scholar.askdavidc.ai/standards" target="_blank" rel="noopener noreferrer" class="min-h-[44px] inline-flex items-center px-3.5 py-2 rounded-full border border-brand-cyan/45 text-brand-cyan no-underline hover:bg-brand-cyan/10">
             Scholar /standards ↗
@@ -965,41 +962,44 @@ const ld = {
 
     <!-- Bottom Navigation Strip -->
     <div class="mt-12 flex flex-wrap gap-3">
-      <a href="/replication/#ucb-v2-0-threebody-arrive-lstar" class="min-h-[44px] inline-flex items-center font-mono text-xs text-brand-dark bg-brand-amber font-bold px-4 py-2.5 rounded-md no-underline hover:bg-brand-gold transition-colors">
-        Run All 25 Apache-2.0 Replication Kits (Kit #25 UCB v2.0) →
+      <a href="/replication/#ucb-v2-3-sensory-bci-computational-raid-h66" class="min-h-[44px] inline-flex items-center font-mono text-xs text-brand-dark bg-brand-amber font-bold px-4 py-2.5 rounded-md no-underline hover:bg-brand-gold transition-colors">
+        Run All 27 Apache-2.0 Replication Kits (Kit #27 UCB v2.3) →
       </a>
-      <a href="/tutorials/?lab=lab-23-ucb-v2-0-threebody-arrive-lstar" class="min-h-[44px] inline-flex items-center font-mono text-xs text-emerald-300 border border-emerald-400/45 px-4 py-2.5 rounded-md no-underline hover:bg-emerald-500/10 transition-colors">
-        🎓 Explore All 23 Guided Labs (Lab #23 UCB v2.0.0) →
+      <a href="/tutorials/?lab=lab-25-ucb-v2-3-sensory-bci-raid-h66" class="min-h-[44px] inline-flex items-center font-mono text-xs text-emerald-300 border border-emerald-400/45 px-4 py-2.5 rounded-md no-underline hover:bg-emerald-500/10 transition-colors">
+        🎓 Explore All 25 Guided Labs (Lab #25 UCB v2.3.0) →
+      </a>
+      <a href="/papers/computational-raid-liquid-silicon/" class="min-h-[44px] inline-flex items-center font-mono text-xs text-emerald-300 border border-emerald-400/45 px-4 py-2.5 rounded-md no-underline hover:bg-emerald-500/10 transition-colors">
+        🛡️ Study #38: Computational RAID →
+      </a>
+      <a href="/papers/sensory-channel-collapse-bci-intent/" class="min-h-[44px] inline-flex items-center font-mono text-xs text-brand-cyan border border-brand-cyan/45 px-4 py-2.5 rounded-md no-underline hover:bg-brand-cyan/10 transition-colors">
+        🧠 Study #37: Sensory Channels (@sense) →
+      </a>
+      <a href="/papers/liquid-language/" class="min-h-[44px] inline-flex items-center font-mono text-xs text-emerald-300 border border-emerald-400/45 px-4 py-2.5 rounded-md no-underline hover:bg-emerald-500/10 transition-colors">
+        🌊 Study #36: Liquid Language (&Lambda;*) →
       </a>
       <a href="/papers/ideal-language-derivation/" class="min-h-[44px] inline-flex items-center font-mono text-xs text-brand-amber border border-brand-amber/45 px-4 py-2.5 rounded-md no-underline hover:bg-brand-amber/10 transition-colors">
-        ★ Study #35: Derived Ideal Language (candidate L*_&phi;) →
-      </a>
-      <a href="/papers/three-body-solution/" class="min-h-[44px] inline-flex items-center font-mono text-xs text-brand-cyan border border-brand-cyan/45 px-4 py-2.5 rounded-md no-underline hover:bg-brand-cyan/10 transition-colors">
-        🧭 Study #34: The Three-Body Solution →
-      </a>
-      <a href="/papers/formulaic-mastery-dreaming/" class="min-h-[44px] inline-flex items-center font-mono text-xs text-brand-amber border border-brand-amber/45 px-4 py-2.5 rounded-md no-underline hover:bg-brand-amber/10 transition-colors">
-        📖 Study #33: Formulaic Mastery &amp; Dreaming →
+        ★ Study #35: candidate L*_&phi; →
       </a>
       <a href="/liquid-silicon/" class="min-h-[44px] inline-flex items-center font-mono text-xs text-brand-cyan border border-brand-cyan/45 px-4 py-2.5 rounded-md no-underline hover:bg-brand-cyan/10 transition-colors">
-        Phases 1–9 Liquid Silicon &amp; UCB v2.0.0 →
+        10/10 Liquid Silicon Targets &amp; RAID (UCB v2.3.0) →
       </a>
       <a href="/hardware-constellation/#sel4-hil" class="min-h-[44px] inline-flex items-center font-mono text-xs text-emerald-300 border border-emerald-400/45 px-4 py-2.5 rounded-md no-underline hover:bg-emerald-500/10 transition-colors">
-        Horizon H65 43-PD seL4 HIL &amp; 11-ISA Constellation →
+        Horizon H66 44-PD seL4 HIL &amp; 11-ISA Constellation →
       </a>
       <a href="/automation-pipelines/" class="min-h-[44px] inline-flex items-center font-mono text-xs text-brand-amber border border-brand-amber/45 px-4 py-2.5 rounded-md no-underline hover:bg-brand-amber/10 transition-colors">
         Automation Pipelines Bridge →
       </a>
-      <a href="https://scholar.askdavidc.ai/threebody" target="_blank" rel="noopener noreferrer" class="min-h-[44px] inline-flex items-center font-mono text-xs text-brand-cyan border border-brand-cyan/45 px-4 py-2.5 rounded-md no-underline hover:bg-brand-cyan/10 transition-colors">
-        Scholar v93 /threebody (78 MCP) + JouleDB v0.40.0 (132 MCP) + MathGround v82 (512 MCP) ↗
+      <a href="https://scholar.askdavidc.ai/liquid" target="_blank" rel="noopener noreferrer" class="min-h-[44px] inline-flex items-center font-mono text-xs text-brand-cyan border border-brand-cyan/45 px-4 py-2.5 rounded-md no-underline hover:bg-brand-cyan/10 transition-colors">
+        Scholar v96 /liquid (80 MCP) + JouleDB v0.42.0 (140 MCP) + MathGround v85 (524 MCP) ↗
       </a>
       <a href="/radio/" class="min-h-[44px] inline-flex items-center font-mono text-xs text-brand-amber border border-brand-amber/45 px-4 py-2.5 rounded-md no-underline hover:bg-brand-amber/10 transition-colors">
-        30 Research Radio Broadcasts →
+        31 Research Radio Broadcasts →
       </a>
       <a href="https://blog.openie.dev" target="_blank" rel="noopener noreferrer" class="min-h-[44px] inline-flex items-center font-mono text-xs text-brand-slate border border-brand-border px-4 py-2.5 rounded-md no-underline hover:text-brand-white transition-colors">
         OpenIE Chronicle ↗
       </a>
       <a href="/constellation/" class="min-h-[44px] inline-flex items-center font-mono text-xs text-brand-cyan border border-brand-cyan/45 px-4 py-2.5 rounded-md no-underline hover:bg-brand-cyan/10 transition-colors">
-        Explore /constellation/ (24 Crates · 350 Grammars · UCB v2.0.0) →
+        Explore /constellation/ (27 Crates · 366 + 6 C CST · UCB v2.3.0) →
       </a>
       <a href="/faq/" class="min-h-[44px] inline-flex items-center font-mono text-xs text-brand-slate border border-brand-border px-4 py-2.5 rounded-md no-underline hover:text-brand-white transition-colors">
         Read 10 Hard Questions in RCE FAQ →

@@ -93,9 +93,9 @@
   "commons_citation_url": "https://scholar.askdavidc.ai/?q=ep21-liquid-silicon-and-post-posix-sls",
   "canonical_id": "art:radio:ep21-liquid-silicon-and-post-posix-sls:e1c943cb3346f4ef",
   "wai_envelope_url": "/media/radio/wai/ep21-liquid-silicon-and-post-posix-sls.wai",
-  "wai_content_blake3": "5260162c5e8a6bb920dc81fdf37d11795aaa68b81ce9d09a04e41f90f569b422",
-  "wai_sha256": "7577416f50e803e1a0ea6cac819161a047a9fc3b22aaa093ea00f9404f23af74",
-  "wai_byte_length": 8045,
+  "wai_content_blake3": "b01e8793c381f5a417f69eb45c41c998171e63606dbfcab43b2628ef5e288886",
+  "wai_sha256": "c77d099d9ef40250342e29f4fb7d8c24a15c64c6ff460ac455868638dbe8f671",
+  "wai_byte_length": 7842,
   "personas": {
     "Cecily": {
       "name": "Cecily",

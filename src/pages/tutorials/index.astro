@@ -360,52 +360,52 @@ const LAB_24 = {
 };
 
 const LAB_25 = {
-  id: 'lab-25-sensory-channels-computational-raid',
+  id: 'lab-25-ucb-v2-3-sensory-bci-raid-h66',
   number: 25,
   track: 'core',
   track_label: 'Track B · Core OpenIE, Silicon & Basis Stack',
-  title: 'Lab #25 · @sense 7-Carrier Biophysical Atlas, Optional @joule, Computational RAID & Tree-sitter C CST (UCB v2.3.0)',
-  subtitle: 'Explore the 7x4 biophysical sensory atlas (42 DOIs, 120/120 LIQB1 vs 4/120 1D words), trigger the 80-150 ms ERN veto, verify Lean 4 L9 optional @joule parity, test p = 2^61 - 1 Freivalds vs nullspace ABFT forgery, and compare LP striping across live M3 Ultra + AMD Zen 5 + Intel i9-13900H digests.',
-  study_id: 'sensory-channel-collapse-bci-intent',
-  paper_url: '/papers/sensory-channel-collapse-bci-intent/',
-  tv_url: '/replication/#ucb-v2-3-sensory-treesitter-craid',
-  figures_url: '/data/sensory-channels/manifest.json',
+  title: 'Lab #25 · UCB v2.3.0 (27 Crates): @sense 7-Carrier BCI + ERN Veto, Computational RAID (Fp61 & LCC) & Horizon H66 44-PD seL4',
+  subtitle: 'Contrast 64B LIQB1 @sense Referent Triangle + sub-150ms biological ERN veto (32/32 vs 0/32 1D keyboard collapse), catch adversarial Huang-Abraham ABFT nullspace forgeries via Mersenne Freivalds Fp61 + K=4/N=8 Lagrange Coded Computing across 10/10 zero-bit targets, and inspect ucb-treesitter (6 C CST grammars, 690 productions) + Horizon H66 44-PD O(1) EpochMux.',
+  study_id: 'computational-raid-liquid-silicon',
+  paper_url: '/papers/computational-raid-liquid-silicon/',
+  tv_url: '/replication/#ucb-v2-3-sensory-bci-computational-raid-h66',
+  figures_url: '/data/ucb-v2-3-manifest.json',
   estimated_minutes: 9,
-  key_concept: 'UCB v2.3.0 (@ 3514d91, 27 crates, 59 zero-sorry Lean 4.36 theorems, 6 linked C Tree-sitter CST grammars + 411 census) unifies Studies #37 and #38: (1) first-class @sense 7-carrier biophysical channels achieve 120/120 Referent-Triangle LIQB1 accuracy vs 4/120 bare 1D words while coupling biological 80-150 ms ERN error-vetoes to C(z)=0 and keeping @joule optional (Lean L9..L10); and (2) #![no_std] ucb-silicon::raid runs O(n^2) Mersenne Fp61 Freivalds checks catching 10,000/10,000 fixed-vector ABFT bypasses, heals all 28 two-fault pairs in LCC K=4/N=8, cuts LP stripe makespan from 102 ms to 10 ms, rejects sub-Landauer meter bugs, and verifies bit-identical SHA-256/BLAKE3 digests across M3 Ultra, Zen 5, and i9-13900H (reported_j).',
+  key_concept: 'UCB v2.3.0 (@ 3514d91, 27 #![forbid(unsafe_code)] crates, 366 measured grammars + ucb-treesitter linking 6 C tree-sitter 0.26 CST grammars across 690 concrete named productions and 411 deduplicated census grammars) unites Study #37 (/papers/sensory-channel-collapse-bci-intent/: @sense 7-carrier biophysical channels, Lean 4.36.0 L9-L10 proving optional @joule runtime separation and Referent Triangle 32/32 vs 0/32 1D word collapse, 8/8 biological ERN error-potential vetoes, and 4 .liq bijective 64B LIQB1 examples), Study #38 (/papers/computational-raid-liquid-silicon/: #![no_std] ucb-silicon::raid post-commit secret-seed Freivalds over F_{2^61-1} catching 10,000/10,000 adversarial ABFT nullspace bypasses at 1.0057x energy, LCC K=4/N=8 healing all 28 two-vendor Byzantine pairs at 0.4004x of 5-way energy, resolve_bft_quorum_5, 10/10 zero-bit Liquid Silicon targets, and live 3-vendor Apple M3 Ultra + AMD Zen 5 + Intel i9-13900H reported_j digest parity), and Horizon H66 (@ 5b0bbc2: 44-PD seL4 O(1) EpochMux, 64-slot VirtIO TX reclaim, 7-board ARMv8-EL2/RISC-V64 boot parity, 5-cipher Sovereign CryptoProfile, and 201 WaiosProofs Lean theorems).',
   predict: {
-    question: 'When combining Study #37 (@sense + optional @joule) with Study #38 (Computational RAID), which invariants hold together?',
+    question: 'When combining Study #37 @sense multi-channel intent, Study #38 Computational RAID across heterogeneous silicon, and UCB v2.3.0 + Horizon H66 (@ 3514d91 / @ 5b0bbc2), what happens to 1D BCI keyboard streams and fixed-vector Huang-Abraham ABFT checksums under adversarial or ambiguous inputs?',
     choices: [
       {
-        label: 'Omitting @joule corrupts LIQB1 semantic intent, and fixed-ones ABFT catches zero-sum matrix deltas',
+        label: 'Serializing wrist sEMG, 3D pointing, and neural signals into 1D words preserves full Referent Triangle intent, and fixed-vector ABFT checksums stop every adversarial matrix fault',
         ok: false,
-        why: 'Lean 4 L9 proves @sense/@root/@flux/@epist/@tempo intent is bit-exact without @joule (defaulting cleanly to unmetered), while secret-seed Mersenne Fp61 Freivalds catches zero-sum [+1,-1;-1,+1] deltas that fool fixed-1s ABFT.'
+        why: 'Serializing multi-channel physiology into 1D text destroys 86.26% mean capacity (0/32 Referent Triangle passes in ucb-liquid; 4/120 in Study #37) and drops 80-150 ms ERN vetoes, while a Byzantine node knowing the fixed ABFT weight vector injects a nonzero error in its right nullspace that passes 100% of fixed checksums.'
       },
       {
-        label: '@sense preserves 120/120 Referent-Triangle intents regardless of @joule omission, ERN vetoes halt C(z)=1 commits, and Fp61 Freivalds + LCC K=4,N=8 catches 10,000/10,000 ABFT bypasses while healing all 28 two-fault pairs!',
+        label: 'Making @joule mandatory in every .liq source file is required for core intent injectivity, and linear parity coding safely protects branchy commit gates',
+        ok: false,
+        why: 'Lean 4 theorem L9_core_intent_injective_without_joule proves core intent is injective with @joule = None (meter-optional runtime separation), and the 7-step RAID policy compiler routes branchy commit kernels away from linear parity into escalating quorums (10,000/10,000 Negative Control PASS).'
+      },
+      {
+        label: '64B LIQB1 @sense passes 32/32 Referent Triangle + 8/8 ERN vetoes (with optional @joule), secret-seed Freivalds Fp61 catches 10,000/10,000 forged ABFT attacks while LCC K=4/N=8 heals all 28 two-fault pairs, and ucb-treesitter (690 CST productions) + H66 44-PD O(1) EpochMux hold!',
         ok: true,
-        why: 'Exact match across /data/sensory-channels/manifest.json (sha256 0249f0c2...), /data/liquid-raid/manifest.json (sha256 5f6b9299...), and UCB v2.3.0 @ 3514d91!'
-      },
-      {
-        label: 'Equal-split striping across heterogeneous chips minimizes energy under tight deadlines',
-        ok: false,
-        why: 'Equal-split bottlenecks on the slowest link (102 ms vs 10 ms LP capability-proportional striping), burning 45.02% less energy under tight deadlines when sized proportionally.'
+        why: 'Exact match (/data/ucb-v2-3-manifest.json, /data/liquid-sensory-channels-conformance.json, /data/computational-raid-conformance.json, /data/treesitter-cst-conformance.json): 32/32 @sense + 8/8 ERN, 0 forged escapes under Fp61 Freivalds, all 28 two-vendor faults healed by LCC K=4/N=8 across 10/10 zero-bit targets, 690/690 CST productions, and 44-PD H66 O(1) EpochMux!'
       }
     ]
   },
   steps: [
-    { step: 1, kind: 'predict', title: 'Predict @sense & RAID Invariants', prompt: 'Predict how optional @joule, ERN error-vetoes, and Mersenne Fp61 Freivalds respond under missing counters and adversarial deltas.' },
-    { step: 2, kind: 'break', title: 'Inject 1D Word Collapse, Fixed ABFT & Sub-Landauer Bug', prompt: 'Click ⚡ Configure Step 2 Setup to drop from LIQB1 to 1D words, switch to naive fixed-1s ABFT, and trigger a sub-Landauer meter fault!', goal: 'Observe 4/120 1D word collapse, ABFT bypass risk, or sub-Landauer meter refusal' },
-    { step: 3, kind: 'repair', title: 'Enable @sense LIQB1, ERN Veto, Optional @joule & Fp61 RAID', prompt: 'Click ⚡ Configure Step 3 Setup to recover 120/120 Referent-Triangle accuracy without @joule counters and catch 10,000/10,000 ABFT bypasses!', goal: 'Restore 120/120 @sense LIQB1 + Fp61 Freivalds + valid Landauer meter' },
-    { step: 4, kind: 'verify', title: 'Verify UCB v2.3.0 & Studies #37-#38 Receipts', prompt: 'Audit /data/ucb-v2-3-manifest.json, /data/sensory-channels/manifest.json, /data/liquid-raid/manifest.json, and /data/ucb/examples/01_cupboard_cup_deictic.liq.' }
+    { step: 1, kind: 'predict', title: 'Predict @sense, RAID Fp61 & H66', prompt: 'Predict how 64B LIQB1 @sense + ERN vetoes, post-commit secret-seed Freivalds Fp61 + LCC K=4/N=8, and H66 44-PD EpochMux handle 1D collapse and adversarial faults.' },
+    { step: 2, kind: 'break', title: 'Trigger 1D BCI Collapse & ABFT Nullspace Forgery', prompt: 'Click ⚡ Configure Step 2 Setup (1D Text Keyboard Collapse + Fixed-Vector ABFT Checksum + Gate OFF with 2 Byzantine faults) to observe 86.26% BCI capacity loss, 0/32 Referent passes, 10,000 forged ABFT escapes, and 102 ms equal-split stall!', goal: 'Observe 1D BCI channel collapse, unblocked ERN error, or forged ABFT nullspace escape' },
+    { step: 3, kind: 'repair', title: 'Seal 64B @sense + ERN, Freivalds Fp61 + LCC & H66', prompt: 'Click ⚡ Configure Step 3 Setup (64B LIQB1 @sense + Freivalds Fp61 & LCC K=4/N=8 + CNSA 2.0 + UCB v2.3.0 Gate ON) to lock 32/32 Referent + 8/8 ERN veto, heal f = 2 vendor faults in 10 ms, and engage O(1) 44-PD EpochMux!', goal: 'Seal 64B @sense + Freivalds Fp61/LCC + UCB v2.3.0 Gate ON with f <= 2 faults healed' },
+    { step: 4, kind: 'verify', title: 'Verify UCB v2.3.0, Study #37/#38 & H66 Receipts', prompt: 'Audit live numbers against /data/ucb-v2-3-manifest.json, /data/liquid-sensory-channels-conformance.json, /data/computational-raid-conformance.json, and /data/treesitter-cst-conformance.json.' }
   ],
   verified_receipt: {
-    suite: 'UCB v2.3.0 @ 3514d91 (27 Crates · 366+6 C CST Grammars) + Studies #37 & #38 · Kit #27',
-    headline: '120/120 @sense LIQB1 · ERN Veto C(z)=0 · Optional @joule L9 · Fp61 10,000/10,000 · 3-Vendor Bit-Exact',
+    suite: 'UCB v2.3.0 @ 3514d91 (27 Crates) + Studies #37 & #38 + Horizon H66 @ 5b0bbc2 · Kit #27',
+    headline: '32/32 @sense + 8/8 ERN · Freivalds Fp61 + LCC K=4/N=8 (10/10 Targets) · 690 CST Prods · 44-PD H66',
     metrics: [
-      ['7x4 Sensory Atlas (Study #37)', '28 physical cells · 34 modalities · 42/42 DOIs · 120/120 LIQB1 vs 4/120 1D words'],
-      ['Lean 4 L9-L10 & Optional @joule', 'CoreIntent5 injective without @joule · 80-150 ms ERN veto blocks solid commit'],
-      ['Computational RAID (Study #38)', 'Fp61 Freivalds catches 10k/10k ABFT bypass · LCC K=4,N=8 heals all 28 2-fault pairs'],
-      ['3-Vendor Silicon & Tree-sitter', 'M3 Ultra == AMD Zen 5 == Intel i9-13900H (reported_j) · 6 C CST grammars (690 prods)']
+      ['Study #37 @sense & ERN Veto', '7 carriers (28 cells, 42 DOIs) · 32/32 (120/120) vs 0/32 1D · 8/8 ERN · Lean L9-L10'],
+      ['Study #38 Computational RAID', 'Freivalds Fp61 (0/10k forged) · LCC K=4/N=8 heals all 28 2-fault pairs · 10/10 0-bit targets'],
+      ['ucb-treesitter C CST Census', '6 C tree-sitter 0.26 grammars · 690/690 named productions · 411 census / 366 UCB grammars'],
+      ['Horizon H66 (@ 5b0bbc2)', '44-PD seL4 O(1) EpochMux · 64-slot VirtIO TX · 7-board boot · 5 CryptoProfiles · 201 Proofs']
     ]
   }
 };
@@ -511,8 +511,13 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
     </style>
     <script is:inline>
       (function () {
-        if (new URLSearchParams(window.location.search).get('embed') === '1') {
+        var sp = new URLSearchParams(window.location.search);
+        if (sp.get('embed') === '1') {
           document.documentElement.classList.add('oe-embed-mode');
+        }
+        if (sp.get('lab') === 'lab-25-sensory-channels-computational-raid') {
+          sp.set('lab', 'lab-25-ucb-v2-3-sensory-bci-raid-h66');
+          window.history.replaceState(null, '', window.location.pathname + '?' + sp.toString() + window.location.hash);
         }
       })();
     </script>
@@ -523,7 +528,7 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
     <div class="tut-embed-banner">
       <span>OpenIE Interactive Lab · <strong>Predict → Break → Repair → Verify Receipt</strong></span>
       <a id="tut-embed-open-full" href="/tutorials/" target="_blank" rel="noopener" style="color:var(--tut-cyan);text-decoration:none;font-weight:600;min-height:28px;display:inline-flex;align-items:center">
-        Open Full 24-Lab Hub ↗
+        Open Full 25-Lab Hub ↗
       </a>
     </div>
 
@@ -540,15 +545,15 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
         ten-camp digital enzymatic synthesis, total state machines, Q32.32 cross-OS lockstep, Beneš-routed LUT6 fabrics,
         salted precomputation horizons, 64-codon Walsh-Hadamard wobble nuclei, fanless M.2 FPGA silicon envelopes,
         multi-substrate compiled agency, the Goodhart Spec-Fidelity Barrier, Phases 1–9 SkyWater 130nm GDSII + 46,918-MOSFET SPICE Liquid Silicon &amp; KV teleportation,
-        Post-POSIX Kulisch superaccumulators + 43-PD Horizon H65 seL4 consensus, the N64 UCB v1.2.0–v2.2.0 (<code>ucb-hourglass</code> + WebGPU WGSL + <code>ucb-liquid</code>) &amp; Lux ~309 µs gate,
+        Post-POSIX Kulisch superaccumulators + 44-PD Horizon H66 seL4 consensus, the N64 UCB v1.2.0–v2.3.0 (<code>ucb-hourglass</code> + WebGPU WGSL + <code>ucb-liquid</code> + <code>ucb-treesitter</code>) &amp; Lux ~309 µs gate,
         rail-shunt <code>FormJEPA</code> + <code>Admit_fabric(σ)</code> L1-fused schedule crystallization,
         Six-Tier Formulaic Mastery (<code>LLM &lt; World Model &lt; Formula &lt; Compute &lt; Searchable World &lt; LUT</code>),
         <code>ucb-cospan</code> link-time interface verification + the Lean 4.36.0 <code>N = 64</code> MDL optimum across <code>286–366</code> grammars + sub-16ms edit-time <code>LSP</code>,
-        the <code>UCB v1.5.0</code> 20-crate milestone (<code>JCR-1</code> deterministic <code>CBOR</code>, <code>24/24</code> Open Standards, <code>VAULT16</code> <code>64 KB</code> Watch SRAM &amp; <code>9/9</code> zero-bit <code>Liquid Silicon</code> targets),
+        the <code>UCB v1.5.0</code> 20-crate milestone (<code>JCR-1</code> deterministic <code>CBOR</code>, <code>24/24</code> Open Standards, <code>VAULT16</code> <code>64 KB</code> Watch SRAM &amp; zero-bit <code>Liquid Silicon</code> targets),
         the <code>UCB v1.6.0</code> 21-crate milestone (<code>wai-quantum</code> <code>LRAT</code> <code>d = 3, 6</code> &amp; <code>QIR</code> Pauli-product guard, blind <code>64</code>-bit <code>QF_BV + LRAT</code> needle-Trojan miter, and <code>300 K</code> Landauer-multiple 8-stratum bonding),
         the <code>UCB v2.0.0</code> 24-crate &amp; Study #35 milestone (<code>BondWord(u32)</code> port-and-effect calculus + <code>144/144</code> <code>BOND-F3</code> mutant kills + <code>144/144</code> <code>Landed(m, L)</code> round-trips + <code>ucb-arrive</code> <code>270/270</code> closure, <code>ucb-threebody</code> Fleming–Wallace Landauer <code>v3</code> <code>selected23</code> &amp; <code>TBS-F1..TBS-F6</code>, and derived <code>candidate L*_&phi;</code>),
-        the <code>UCB v2.2.0</code> (@ <code>06e8d17</code>, <code>26</code> crates, <code>366</code> grammars) &amp; Study #36 capstone (partition-invariant rank-5 formula <code>&Lambda;*</code>, <code>64B LIQB1</code> frames with <code>0/32</code> vs <code>11/32</code> BPE collisions, <code>1/N</code> bitplanes, clockless <code>NCL TH22</code> silicon, <code>47</code> zero-sorry Lean 4.36 theorems, executable <code>L*_&phi; &rarr; C99</code>, and <code>37/37</code> verified DOIs),
-        and the <code>UCB v2.3.0</code> (@ <code>3514d91</code>, <code>27</code> crates, <code>6</code> linked C CST grammars + <code>411</code> census, <code>59</code> zero-sorry Lean 4.36 theorems) &amp; Studies #37-#38 capstone (<code>@sense</code> <code>7</code>-carrier biophysical channels, <code>120/120</code> Referent-Triangle <code>LIQB1</code> vs <code>4/120</code> 1D words, <code>80-150 ms</code> <code>ERN</code> error-veto, optional <code>@joule</code> Lean <code>L9</code>, <code>p = 2^61 - 1</code> Freivalds ABFT forgery defense, <code>LCC K=4,N=8</code> healing all <code>28</code> two-fault pairs, and live 3-vendor bit-exact digests across <code>Apple M3 Ultra</code>, <code>AMD Zen 5</code>, and <code>Intel i9-13900H</code>).
+        the <code>UCB v2.2.0</code> (@ <code>06e8d17</code>) &amp; Study #36 milestone (partition-invariant rank-5 formula <code>&Lambda;*</code>, <code>64B LIQB1</code> frames with <code>0/32</code> vs <code>11/32</code> BPE collisions, <code>1/N</code> bitplanes, clockless <code>NCL TH22</code> silicon, executable <code>L*_&phi; &rarr; C99</code>, and <code>37/37</code> verified DOIs),
+        and the <code>UCB v2.3.0</code> (@ <code>3514d91</code>, <code>27</code> crates, <code>ucb-treesitter</code> <code>6</code> C CST grammars / <code>690</code> productions / <code>411</code> census grammars), Study #37 (<code>@sense</code> <code>7</code>-carrier Referent Triangle + biological <code>ERN</code> veto, Lean 4 <code>L9–L10</code>), Study #38 (<code>#![no_std]</code> Computational RAID: <code>Freivalds Fp61</code>, <code>LCC K=4/N=8</code>, <code>resolve_bft_quorum_5</code>, <code>10/10</code> zero-bit targets), &amp; <code>Horizon H66</code> (@ <code>5b0bbc2</code>, <code>44-PD</code> <code>seL4</code> <code>O(1) EpochMux</code>, <code>201</code> <code>WaiosProofs</code>) capstone.
       </p>
       <div style="display:flex;flex-wrap:wrap;gap:0.9rem;font-family:var(--font-mono);font-size:0.72rem">
         <span class="tone-amber">● Amber = Joules / ATP</span>
@@ -575,7 +580,7 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
 
       <div style="display:flex;flex-wrap:wrap;align-items:center;gap:0.85rem">
         <span id="tut-mastery-count" style="font-family:var(--font-mono);font-size:0.78rem;font-weight:600;color:var(--tut-emerald)">
-          0 / 24 Labs Mastered
+          0 / 25 Labs Mastered
         </span>
         <div class="tut-meter-track" aria-hidden="true">
           <div id="tut-mastery-fill" class="tut-meter-fill" style="width:0%"></div>
@@ -591,7 +596,7 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
       <aside class="tut-rail" aria-label="Interactive Labs Syllabus">
         <div style="padding:0.3rem 0.5rem 0.6rem;border-bottom:1px solid var(--tut-border);margin-bottom:0.5rem;display:flex;justify-content:space-between;align-items:center">
           <span style="font-family:var(--font-mono);font-size:0.68rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--tut-muted)">
-            Syllabus (24 Labs)
+            Syllabus (25 Labs)
           </span>
           <span style="font-family:var(--font-mono);font-size:0.65rem;color:var(--tut-muted)">
             Keys: [ ] · 1–4
@@ -615,7 +620,7 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
       <section class="tut-stage" aria-live="polite">
         <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.6rem">
           <span id="tut-track-tag" style="font-family:var(--font-mono);font-size:0.72rem;color:var(--tut-amber);text-transform:uppercase;letter-spacing:0.06em">
-            {firstLab.track_label} · Lab 01/24
+            {firstLab.track_label} · Lab 01/25
           </span>
           <div style="display:flex;gap:0.45rem;align-items:center">
             <button type="button" id="tut-pause-btn" class="tut-btn" style="padding:0.32rem 0.65rem;font-size:0.7rem">

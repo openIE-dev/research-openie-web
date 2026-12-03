@@ -447,8 +447,8 @@
   ],
   "canonical_id": "art:radio:ep13-knowledge-six-kernel-desk:2170c889a5701d22",
   "wai_envelope_url": "/media/radio/wai/ep13-knowledge-six-kernel-desk.wai",
-  "wai_content_blake3": "6cc8e1ec236aeafff6bbaee03e99b99c3683ac7377ae5fb60f94695d9a1067c0",
-  "wai_sha256": "d9e1e15dd58df3e90b0ce2b09a8ecd920ab021f6bbf83fbf0ed1a39740780a51",
-  "wai_byte_length": 5180,
+  "wai_content_blake3": "4063b165f484fe15f3ca12a211f30c4bf2cd84cf09498c16769f6fd8d44ebca4",
+  "wai_sha256": "c818fdfd3a3f2c168ab9c20fcfa59bc7346fb519d1e27ea021f3f3ab26948a6b",
+  "wai_byte_length": 5063,
   "commons_citation_url": "https://scholar.askdavidc.ai/idea?id=47226b4b8edef141"
 }

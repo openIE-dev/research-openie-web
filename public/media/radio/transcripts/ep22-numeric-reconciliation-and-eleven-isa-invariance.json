@@ -93,9 +93,9 @@
   "commons_citation_url": "https://scholar.askdavidc.ai/?q=ep22-numeric-reconciliation-and-eleven-isa-invariance",
   "canonical_id": "art:radio:ep22-numeric-reconciliation-and-eleven-isa-invariance:6778e7e78f537070",
   "wai_envelope_url": "/media/radio/wai/ep22-numeric-reconciliation-and-eleven-isa-invariance.wai",
-  "wai_content_blake3": "e322bf1ad4548a676758a5ae6fe8f5c6a667ead4fabab1cd18e0ff894b581084",
-  "wai_sha256": "f5c6eed7ae6003ff51a82ec98c18c5c8e56edbe187c571788272bdda2413580a",
-  "wai_byte_length": 7768,
+  "wai_content_blake3": "98e0080b02a9431784d943dda5e13656924b86496935a7dfc9a0202eded245a0",
+  "wai_sha256": "7ef296dc00373abb6f06c37e3327e31f855e4d19c081ff6dfaf678745dc25512",
+  "wai_byte_length": 7553,
   "personas": {
     "Mei": {
       "name": "Mei",

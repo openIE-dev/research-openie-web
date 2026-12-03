@@ -210,11 +210,25 @@ def zstd_compress_single_segment(raw: bytes) -> bytes:
         cctx = zstd.ZstdCompressor(compression_params=params)
         return cctx.compress(raw)
     except Exception:
+        pass
+    try:
+        from compression import zstd as std_zstd  # type: ignore
+
+        return std_zstd.compress(
+            raw,
+            options={
+                std_zstd.CompressionParameter.compression_level: 15,
+                std_zstd.CompressionParameter.content_size_flag: 1,
+                std_zstd.CompressionParameter.checksum_flag: 1,
+                std_zstd.CompressionParameter.window_log: min(22, max(10, (len(raw) - 1).bit_length())),
+            },
+        )
+    except Exception:
         zstd_bin = shutil.which("zstd")
         if not zstd_bin:
-            raise RuntimeError("Neither python `zstandard` nor `zstd` binary is installed.")
+            raise RuntimeError("Neither python `zstandard`, stdlib `compression.zstd`, nor `zstd` binary is installed.")
         proc = subprocess.run(
-            [zstd_bin, "-15", "--single-segment", "-c"],
+            [zstd_bin, "-15", f"--stream-size={len(raw)}", "-c"],
             input=raw,
             capture_output=True,
             check=True,
@@ -228,6 +242,15 @@ def zstd_decompress(compressed: bytes) -> bytes:
 
         dctx = zstd.ZstdDecompressor()
         return dctx.decompress(compressed, max_output_size=1 << 27)
+    except Exception:
+        pass
+    try:
+        from compression import zstd as std_zstd  # type: ignore
+
+        out = std_zstd.decompress(compressed)
+        if len(out) > (1 << 27):
+            raise ValueError("Decompressed payload exceeds 2^27 limit")
+        return out
     except Exception:
         zstd_bin = shutil.which("zstd")
         if not zstd_bin:

@@ -8,7 +8,7 @@
     "measured_j": 15,
     "reported_j": 18,
     "est_j": 1,
-    "unmetered": 13
+    "unmetered": 14
   },
   "voices": [
     {
@@ -2519,11 +2519,11 @@
     {
       "id": "universal-coding-basis",
       "title": "The 64-Element Minimum Basis Nucleus (N64) and Neutral Deterministic Design Control Plane (Lux): Irreducible Software Generators, Spec-Isolated Mutant Crucibles, and Sub-Millisecond UI Verification",
-      "short_title": "Universal Coding Basis v2.2.0 (26 Crates, 366 Grammars, Liquid LIQB1 & 47 Lean 4 Theorems)",
+      "short_title": "Universal Coding Basis v2.3.0 (27 Crates, 366 Grammars, @sense BCI, Computational RAID & ucb-treesitter)",
       "category": "Reality Code Engine",
       "path": "/papers/universal-coding-basis/",
       "portalUrl": "https://research.openie.dev/constellation/",
-      "livingPath": "/tutorials/?lab=lab-24-liquid-language-liqb1-ncl",
+      "livingPath": "/tutorials/?lab=lab-25-sensory-raid-treesitter",
       "figuresUrl": "/media/universal-coding-basis/fig1-n64-eight-by-eight-lattice.svg",
       "aboutPath": "/about/universal-coding-basis/",
       "pdfPath": "/pdfs/universal-coding-basis.pdf",
@@ -2537,8 +2537,8 @@
       "tiktokMp4": "/media/tv/tiktok/universal-coding-basis-tiktok.mp4",
       "tiktokPoster": "/media/tv/tiktok/universal-coding-basis-tiktok.jpg",
       "poster": "/media/tv/posters/universal-coding-basis-poster.jpg",
-      "radioEpisodeId": "ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82",
-      "radioAudioUrl": "/media/radio/en/ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82.m4a",
+      "radioEpisodeId": "ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42",
+      "radioAudioUrl": "/media/radio/en/ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42.m4a",
       "evidence_class": "measured_j",
       "claim_tags": [
         "[T]",
@@ -2548,8 +2548,8 @@
       ],
       "provenance_badge": "Signed Provenance · Self-Checked",
       "orthogonality_rule": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered (never summed across classes)",
-      "headline_metric": "UCB v2.0.0 (@ 26f9f2a · 24 Crates · 350/350 Grammars [0 Residuals] · ucb-threebody Landauer v3 selected23 · BondWord(u32) 144/144 · ucb-arrive 270/270) · JouleDB v0.40",
-      "headline_claim": "Advances Universal Coding Basis to v2.0.0 (@ 26f9f2a) across a 24-crate #![no_std] #![forbid(unsafe_code)] Rust workspace and 350/350 measured grammars at 100.0% named-node coverage with 0 SemanticGenerator residuals (separating census v1's 131 surface names from N64 compiler generators and Study #35's derived candidate L*_phi): ucb-dreaming v1.7.0 verifies FDM-6TIER-v1, 12T DICE/TMR, and PEC/ZNE; ucb-arrive & BondWord(u32) v1.9.0 close 270/270 Constellation names, kill 144/144 BOND-F3 mutants, and verify 144/144 Landed(m, L) round-trips; and ucb-threebody v2.0.0 verifies Fleming-Wallace geometric-mean Landauer v3 selected23, Felleisen macro expressibility, TBS-F1..TBS-F6 over the 265/34/232 Periodic Stack, perm-codes apm:128 d=6, Weyl/OTOC/Glynn, D424 JPEG IDCT, and SuRF alongside JouleDB v0.40.0 (67-format CAS, 132 MCP), Scholar v93 (78 MCP, /threebody), MathGround v82.0.0 (512 MCP, 570 Lean proofs), and Wateringhole v0.91.0 (221 tools).",
+      "headline_metric": "UCB v2.3.0 (@ 3514d91 · 27 Crates · 366/366 Grammars [0 Residuals] · @sense 32/32 & 8/8 ERN · CRAID-F0..F6 Freivalds Fp61 · ucb-treesitter 690/690 CST) · JouleDB v0.42",
+      "headline_claim": "Advances Universal Coding Basis to v2.3.0 (@ 3514d91) across a 27-crate #![no_std] #![forbid(unsafe_code)] Rust workspace, 366 measured grammars at 100.0% named-node coverage with 0 SemanticGenerator residuals, and 411 census grammars (keeping 131 census v1 retired as a headline): @sense passes 32/32 Referent Triangle trials vs 0/32 1D word baseline and 8/8 biological ERN vetoes with Option<JouleEnvelope> runtime separation; Computational RAID verifies resolve_bft_quorum_5, LCC K=4/N=8, secret-seed Freivalds Fp61 catching 10,000/10,000 ABFT bypasses across CRAID-F0..CRAID-F6, and 10/10 zero-bit Liquid Silicon targets; and ucb-treesitter (27th crate) links 6 real C tree-sitter 0.26 CST grammars across 690 concrete named productions at 100% coverage alongside Horizon H66 (@ 5b0bbc2), JouleDB v0.42.0 (140 MCP, 83-format CAS, 270.4 ms SF=1 TPC-H), Commons Scholar v96 (80 MCP, /liquid, 478/478 CDP), and MathGround v85.0.0 (524 MCP, 585 Lean proofs).",
       "plain_bullets": [
         "UCB v1.6.0 (@ 09e0b85) adds ucb-quantum as its 21st pure-Rust crate—preserving zero-detector observable-only quantum faults, certifying d=3 Surface and d=6 Bivariate Bicycle codes via #![no_std] RUP check_lrat, and catching a 64-bit x == 734_921_107 Needle-Trojan missed by 10,000 fuzz tests.",
         "Sixteen new quantum (OpenQASM 3.0, QIR, Stim DEM, CNF, LRAT), EDA (SPICE BSIM4, SPEF, Liberty, GDSII, Chisel/FIRRTL, Bluespec, P4-16), KCL CAD, Lean 4, TLA+, and MoQT grammars expand UCB to 302/302 measured grammars with zero SemanticGenerator residuals.",
@@ -2741,7 +2741,7 @@
       "category": "Foundations & Thermodynamics",
       "path": "/papers/liquid-language/",
       "portalUrl": "https://cleanroom.openie.dev/how/",
-      "livingPath": "/tutorials/?lab=lab-24-liquid-language-liqb1-ncl",
+      "livingPath": "/tutorials/?lab=lab-25-sensory-raid-treesitter",
       "figuresUrl": "/figures/liquid-language/derived-channel-formula-and-ncl-silicon.svg",
       "aboutPath": "/about/liquid-language/",
       "pdfPath": "/pdfs/liquid-language.pdf",
@@ -2783,19 +2783,19 @@
         "37/37 Crossref DOIs",
         "UCB v2.2.0"
       ],
-      "radioEpisodeId": "ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82",
-      "radioAudioUrl": "/media/radio/en/ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82.m4a"
+      "radioEpisodeId": "ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42",
+      "radioAudioUrl": "/media/radio/en/ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42.m4a"
     },
     {
       "id": "sensory-channel-collapse-bci-intent",
       "title": "Beyond Sensory Channel Collapse: A Complete 7×4 Biophysical Input Atlas, the Referent Triangle Theorem, and Multi-Channel Intent in Liquid Language",
-      "short_title": "Beyond Sensory Channel Collapse (BCI & Intent)",
+      "short_title": "28-Cell Biophysical Input Atlas & BCI Referent Triangle",
       "category": "Foundations & Thermodynamics",
       "path": "/papers/sensory-channel-collapse-bci-intent/",
-      "portalUrl": "https://cleanroom.openie.dev/how/",
+      "portalUrl": "https://research.openie.dev/living/liquid-channels/",
       "livingPath": "/living/liquid-channels/",
-      "figuresUrl": "/figures/sensory-channels/seven-carrier-transduction-atlas.svg",
-      "aboutPath": "/about/sensory-channel-collapse-bci-intent/",
+      "figuresUrl": "/figures/sensory-channel-collapse/seven-carrier-transduction-atlas.svg",
+      "aboutPath": "/papers/sensory-channel-collapse-bci-intent/",
       "pdfPath": "/pdfs/sensory-channel-collapse-bci-intent.pdf",
       "tv15s": null,
       "tv15sVtt": null,
@@ -2815,39 +2815,40 @@
       ],
       "provenance_badge": "Signed Provenance · Self-Checked",
       "orthogonality_rule": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered (never summed across classes)",
-      "headline_metric": "7x4 Physical Atlas (28 Cells, 34 Modalities) · 120/120 @sense LIQB1 vs 4/120 1D Text · 42/42 DOIs",
-      "headline_claim": "Derives the complete 7x4 = 28-cell physical carrier-by-depth biophysical input space (34 modalities, 42/42 Crossref-verified DOIs), audits 9 flagship BCI-to-text baselines losing 72.5%-98.1% (mean 86.26%) capacity, mechanizes the Referent Triangle Theorem and optional @joule separation in Lean 4.36.0 (L9 & L10 -> 59 zero-sorry Lean theorems), couples biological 80-150 ms ERN error-vetoes to C(z)=0, and achieves 120/120 (100.0%) Referent-Triangle LIQB1 reconstruction vs 4/120 (3.33%) bare 1D text (SCBI-F1..SCBI-F8 PASS).",
+      "headline_metric": "86.3% Mean BCI Text Capacity Loss · 7×4 = 28-Cell Input Atlas · 120/120 LIQB1 vs 4/120 1D Text · 8/8 ERN Veto",
+      "headline_claim": "Derives the complete 7×4 = 28-cell physical and neurobiological space of organism-to-silicon input channels across 7 energy/field carriers and 4 causal transduction depths, audits 86.3% mean capacity loss (72.5%–98.1%) across 9 contemporary BCI-to-text pipelines, formalizes the Referent Triangle I = Phi(c_sense, o in S_t, G_t) reconstructing 120/120 (100.0%) multi-channel 64-byte LIQB1 intent trials vs 4/120 (3.33%) for 1D text, and verifies UCB v2.3.0 @sense (32/32 passes vs 0/32 1D baseline, 8/8 sub-150 ms ERN conflict vetoes blocking premature solid actuation, and Option<JouleEnvelope> runtime separation across 8/8 meter-optional replays).",
       "plain_bullets": [
-        "Auditing nine brain-computer interface and sEMG text pipelines shows 86.26% average channel capacity lost when forcing spatial pointing, grip stiffness, and neural error vetoes into 1D characters.",
-        "Deriving the seven non-ionizing physical carriers across four transduction depths defines a complete 28-cell atlas anchored by 42 verified DOIs.",
-        "Encoding @sense alongside @root, @flux, @epist, and @tempo in 64-byte LIQB1 solves 120 of 120 Referent-Triangle and ERN veto trials while keeping @joule strictly optional and defaulting to unmetered."
+        "Funneling 3D gaze, continuous wrist sEMG grip, and cortical neural signals into 1D text strings discards 86.3% mean channel capacity across 9 flagship BCI systems.",
+        "Crossing all 7 physical energy and field carriers with 4 causal transduction depths maps the complete 28-cell space of organism-to-silicon input without gadget enumeration.",
+        "Binding gesture, shared scene, and goal in 64-byte LIQB1 frames reconstructs 120 of 120 intent trials (vs 4 of 120 in 1D text) while honoring 80–150 ms biological ERN vetoes."
       ],
-      "methods_and_meter": "Deterministic Python replay suite (/data/sensory-channels/manifest.json sha256 0249f0c24adb7694...) paired with Rust UCB v2.3.0 (@ 3514d91) ucb-liquid::sensory (32/32 vs 0/32) and Lean 4.36.0 Liquid.lean L9..L10 (unmetered).",
-      "baseline_comparison": "120/120 (100.0%) @sense LIQB1 Referent-Triangle reconstruction vs 4/120 (3.33%) bare 1D text and 35/120 (29.17%) LLM-guessed text.",
-      "limitations_and_scope": "Benchmarked in deterministic physical-model harness (unmetered) alongside synthetic deictic, sEMG, and ERN test streams; closed-loop live human intracortical patient trials are cited literature baselines.",
-      "skeptic_question": "Does omitting hardware power counters (@joule) break LIQB1 biophysical intent decoding?",
-      "architect_answer": "No. Lean 4.36.0 Theorem L9_core_intent_injective_without_joule proves CoreIntent5 (@sense, @root, @flux, @epist, @tempo) is injective and bit-exact with joule = None defaulting cleanly to unmetered.",
+      "methods_and_meter": "Deterministic replay suite (/data/sensory-channels/manifest.json sha256 0249f0c2... across 6 files and 42 verified DOIs) paired with UCB v2.3.0 (@ 3514d91) liquid-sensory-channels-conformance.json (unmetered).",
+      "baseline_comparison": "120/120 (100.0%) multi-channel LIQB1 Referent Triangle reconstruction vs 4/120 (3.33%) 1D text serialization; 32/32 vs 0/32 in UCB v2.3.0 @sense conformance.",
+      "limitations_and_scope": "Biophysical channel capacities synthesize published peer-reviewed human and BCI telemetry; UCB v2.3.0 @sense and LIQB1 checks are deterministic software conformance replays (unmetered) prior to clinical closed-loop wetware trials.",
+      "skeptic_question": "Why does pointing at a closed cupboard defeat a 1D text command?",
+      "architect_answer": "Because a single bare noun either names the cupboard and loses the cup inside, or names the cup and drops the closed container path—whereas the Referent Triangle binds deictic ray, scene containment, and common ground to resolve Retrieve(ceramic_cup, via=Open(cupboard)) across 120 of 120 trials!",
       "key_terms": [
-        "@sense 7 carriers",
-        "Referent Triangle Theorem",
-        "ERN 80-150 ms veto",
-        "optional @joule L9",
-        "42/42 Crossref DOIs",
-        "UCB v2.3.0"
+        "sensory channel collapse",
+        "86.3% BCI loss",
+        "7x4 28-cell input atlas",
+        "Referent Triangle",
+        "ERN error veto",
+        "Option<JouleEnvelope>",
+        "UCB v2.3.0 @sense"
       ],
-      "radioEpisodeId": "ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82",
-      "radioAudioUrl": "/media/radio/en/ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82.m4a"
+      "radioEpisodeId": "ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42",
+      "radioAudioUrl": "/media/radio/en/ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42.m4a"
     },
     {
       "id": "computational-raid-liquid-silicon",
       "title": "Computational RAID for Liquid Silicon: Capability-Sandboxed Striping, Escalating Quorums, Coded Linear Algebra, and Thermodynamic Scheme Selection Across Heterogeneous Hardware",
-      "short_title": "Computational RAID for Liquid Silicon",
-      "category": "Distributed & Substrate Architecture",
+      "short_title": "Computational RAID Across Heterogeneous Silicon",
+      "category": "Hardware, Silicon & OS",
       "path": "/papers/computational-raid-liquid-silicon/",
-      "portalUrl": "https://cleanroom.openie.dev/how/",
-      "livingPath": "/hardware-constellation/",
+      "portalUrl": "https://compute.openie.dev/",
+      "livingPath": "/tutorials/?lab=lab-25-sensory-raid-treesitter",
       "figuresUrl": "/figures/computational-raid/raid-compute-taxonomy-and-granularity.svg",
-      "aboutPath": "/about/computational-raid-liquid-silicon/",
+      "aboutPath": "/papers/computational-raid-liquid-silicon/",
       "pdfPath": "/pdfs/computational-raid-liquid-silicon.pdf",
       "tv15s": null,
       "tv15sVtt": null,
@@ -2861,38 +2862,65 @@
       "poster": null,
       "evidence_class": "reported_j",
       "claim_tags": [
-        "[M]",
         "[T]",
-        "[E]"
+        "[E]",
+        "[M]",
+        "[S]"
       ],
       "provenance_badge": "Signed Provenance · Self-Checked",
       "orthogonality_rule": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered (never summed across classes)",
-      "headline_metric": "Live 3-Vendor Digests (M3 Ultra == Zen 5 == i9-13900H reported_j) · Fp61 10k/10k · LCC all 28 pairs · 72.89% Vote Cut",
-      "headline_claim": "Runs live deterministic W1-W4 workloads across Apple M3 Ultra (macmon IOReport reported_j), AMD Ryzen AI Max+ 395 Zen 5 (powercap RAPL reported_j), and Intel Core i9-13900H (powercap RAPL reported_j) at 100% SHA-256/BLAKE3 bit identity while proving 7/7 10,000-trial RAID hypotheses (ucb-silicon::raid @ 3514d91): Compare-3 -> Escalate-5 saves 72.89% heterogeneous 5-way energy, LCC (K=4,N=8) heals all 28 two-fault pairs at 0.4004x, p = 2^61 - 1 secret-seed Freivalds catches 10,000/10,000 nullspace ABFT forgeries at 1.0057x, and capability LP striping cuts makespan from 102 ms to 10 ms.",
+      "headline_metric": "3-Vendor Bit-Exact (Apple ARM64 · AMD Zen 5 · Intel x86_64) · Freivalds Fp61 10,000/10,000 ABFT Kills (1.0057×) · LCC K=4/N=8",
+      "headline_claim": "Replaces static 5-way Byzantine replication and peak-TOPS silos with capability-sandboxed Computational RAID across live Apple M3 Ultra ARM64 (macmon IOReport), AMD Ryzen AI Max+ 395 Zen 5 (RAPL + amdgpu), and Intel Core i9-13900H x86_64 (RAPL) emitting 100% identical SHA-256/BLAKE3 digests while workload energy winners flip 4.4×–6.0×: across 10,000 fault trials per falsifier (CRAID-F0..CRAID-F6), escalating Compare-3 -> 3-of-5 quorums save 39.90%–72.89% energy (resolve_bft_quorum_5 heals 2 faults), LCC K=4/N=8 heals all 28 two-fault pairs (RS K=8/N=12 at 0.301× of 5-way), secret-seed Freivalds Fp61 O(n^2) catches 10,000/10,000 nullspace-forged ABFT bypasses at 1.0057× energy, LP striping cuts 102 ms -> 10 ms (45.02% joules saved), and 10/10 Liquid Silicon targets hold 0-bit drift.",
       "plain_bullets": [
-        "Executing every kernel five ways wastes up to 73% energy, while fixed-ones ABFT checksums miss zero-sum [+1,-1;-1,+1] nullspace matrix forgeries.",
-        "Live Mac, AMD Zen 5, and Intel Raptor Lake hardware produce 100% identical SHA-256 and BLAKE3 outputs while reversing peak-TOPS chip energy rankings across workloads.",
-        "Computational RAID routes linear algebra through Mersenne Fp61 Freivalds and LCC K=4,N=8 while gating branchy kernels to Compare-3 -> Escalate-5 quorums."
+        "Owned computers join capability-sandboxed seL4 and WASI compute pools with instant revocation and 100% identical SHA-256/BLAKE3 digests across Apple ARM64, AMD Zen 5, and Intel x86_64.",
+        "Secret-seed Freivalds verification over Mersenne prime Fp61 catches 10,000 of 10,000 adversarial matrix corruptions that bypass fixed-checksum ABFT at just 1.0057x single-run energy.",
+        "Escalating quorums and Lagrange/Reed-Solomon coded linear algebra replace 5.0x brute-force replication with 1.006x–1.503x verified compute while keeping Carnot 750 pJ cryo strictly in est_j."
       ],
-      "methods_and_meter": "Live 3-vendor hardware digests (macmon IOReport + Linux powercap RAPL reported_j; measured_j unset) + 10,000-trial simulation suite (/data/liquid-raid/manifest.json sha256 5f6b929907099915...) + Rust UCB v2.3.0 (@ 3514d91) ucb-silicon::raid.",
-      "baseline_comparison": "0.2711x Compare-3->5 heterogeneous energy and 0.4004x LCC K=4,N=8 energy vs 1.00x static 5-way replication; 10,000/10,000 Fp61 Freivalds forgery catches vs 0/10,000 fixed-1s ABFT; 10 ms LP striping vs 102 ms equal-split.",
-      "limitations_and_scope": "On-host energy telemetry uses reported_j (macmon IOReport and powercap RAPL; external DC rail shunt measured_j unset for these 3-vendor runs); branchy untrusted execution requires ZKP/re-execution rather than linear parity.",
-      "skeptic_question": "Why not reuse fixed-ones Huang-Abraham ABFT checksums for all matrix verification?",
-      "architect_answer": "An adversary adding a zero-row-sum [+1, -1; -1, +1] block leaves fixed-1s checksums completely unchanged (0/10,000 caught), whereas post-commit secret-seed Mersenne Fp61 Freivalds detects 10,000/10,000 at 0.57% overhead.",
+      "methods_and_meter": "Live 3-vendor hardware execution (/data/liquid-raid/manifest.json sha256 5f6b9299... across 9 files) under rootless macOS IOReport macmon and Linux powercap RAPL + amdgpu hwmon (reported_j), strictly separated from Jetson Thor TI INA238 (measured_j), 750 pJ Carnot cryo (est_j), and 10,000-trial CRAID-F0..F6 conformance replays (unmetered).",
+      "baseline_comparison": "Compare-3 -> 3-of-5 saves 39.90% homogeneous / 72.89% joule-sorted vs Always-5; RS MDS GEMM runs at 0.301x (K=8,N=12) and 0.400x (K=4,N=8) of 5-way mirror; Freivalds Fp61 catches 100% vs 0% for fixed-vector ABFT on nullspace forgeries; LP striping saves 45.02% energy (2.53x faster makespan) vs equal-split.",
+      "limitations_and_scope": "Private sensitive or BCI data incurs 10^3x–10^5x FHE/zkML overhead on untrusted third-party nodes and therefore stays on owner-controlled metal with ~1.01x local Freivalds verification; sharding a 66 GB model across 3 LAN Macs slows 40 -> 22 tok/s when it fits on 1 node.",
+      "skeptic_question": "Why not just use classical Huang–Abraham ABFT row-and-column checksums to verify untrusted matrix workers?",
+      "architect_answer": "Because fixed checksum vectors have a known nullspace! An adversarial worker can inject a structured perturbation Delta with w^T Delta = 0 that passes fixed ABFT 100% of the time—whereas drawing a fresh CSPRNG Freivalds seed over Fp61 after output hashes commit caught 10,000 out of 10,000 nullspace forgeries at 1.0057x energy!",
       "key_terms": [
         "Computational RAID",
-        "Freivalds p=2^61-1",
-        "Lagrange Coded Computing",
-        "Compare-3 Escalate-5",
-        "LP capability striping",
-        "UCB v2.3.0"
+        "Freivalds Fp61",
+        "LCC K=4/N=8",
+        "resolve_bft_quorum_5",
+        "CRAID-F0..CRAID-F6",
+        "3-vendor bit-exact",
+        "750 pJ Carnot est_j",
+        "reported_j"
       ],
-      "radioEpisodeId": "ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82",
-      "radioAudioUrl": "/media/radio/en/ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82.m4a"
+      "radioEpisodeId": "ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42",
+      "radioAudioUrl": "/media/radio/en/ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42.m4a"
     }
   ],
-  "radio_episodes_count": 30,
+  "radio_episodes_count": 31,
   "radio_episodes": [
+    {
+      "id": "ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42",
+      "number": 31,
+      "title": "Liquid Language & Sensory BCI Intent, Computational RAID Across Heterogeneous Silicon, UCB v2.3.0 (27 Crates & 366 Grammars), Horizon H66 & JouleDB v0.42",
+      "subtitle": "Priya, Nia, and Devon unpack Study #36 (Liquid Language Lambda*(T, epsilon, O), 37/37 Crossref/Handle DOIs, 64 B LIQB1 wire frames, clockless dual-rail NCL TH22 SystemVerilog) and Study #37 (86.3% sensory channel collapse, 7x4 28-cell biophysical input atlas, Referent Triangle 120/120 vs 4/120, UCB v2.3.0 @sense 32/32 & 8/8 ERN veto), audit Study #38's Computational RAID across Apple ARM64, AMD Zen 5 & Intel x86_64 (resolve_bft_quorum_5, LCC K=4/N=8, secret-seed Freivalds Fp61 catching ABFT bypasses across CRAID-F0..F6, 10/10 zero-bit Liquid Silicon targets, ucb-treesitter 27th crate linking 6 C tree-sitter 0.26 CST grammars & 690 productions alongside 366 measured and 411 census grammars), and tour Horizon H66 (@ 5b0bbc2), JouleDB v0.42.0, Commons Scholar v96, MathGround v85.0.0 (524 MCP), Wateringhole v0.94.0, Ferrum v70.0.0 & waibrowser v64.0.0",
+      "studies": [
+        "liquid-language",
+        "sensory-channel-collapse-bci-intent",
+        "computational-raid-liquid-silicon",
+        "universal-coding-basis",
+        "liquid-silicon",
+        "ideal-language-derivation",
+        "rce"
+      ],
+      "panel": [
+        "Priya",
+        "Nia",
+        "Devon"
+      ],
+      "duration_sec": 1261.2,
+      "audio_url": "/media/radio/en/ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42.m4a",
+      "opus_url": "/media/radio/opus/ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42.opus",
+      "wai_envelope_url": "/media/radio/wai/ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42.wai"
+    },
     {
       "id": "ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82",
       "number": 30,
@@ -2919,7 +2947,7 @@
     {
       "id": "ep29-ideal-language-derivation-lstar-wave2",
       "number": 29,
-      "title": "Ep. 29: Retiring the 131 Census, Deriving Candidate L*_phi Across 17 of 21 Tracks, and The Three-Body Solution",
+      "title": "Retiring the 131 Census, Deriving Candidate L*_phi Across 17 of 21 Tracks, and The Three-Body Solution",
       "subtitle": "Priya opens with our on-air correction retiring the 131 construct headline, then audits Study #35 (candidate L*_phi, 8 computational floors, 6/6 Primitive convergence on k = 10 + 1 dynamic seal, 3-host rootless kappa = 4.0 calibration, 64/64 holdouts) and Study #34 (The Three-Body Solution & 265-primitive Periodic Stack) with Nia and Devon",
       "studies": [
         "ideal-language-derivation",
@@ -2940,7 +2968,7 @@
     {
       "id": "ep28-ucb-v1-6-quantum-lrat-302-grammars-jouledb-v0-38",
       "number": 28,
-      "title": "Episode 28: UCB v1.6.0 (21 Crates & 302 Grammars) — Quantum Fault-Distance LRAT Proofs, QF_BV Needle-Trojans, Landauer Stratum Bonding, Three-Body TBS-F6 & JouleDB v0.38.0",
+      "title": "UCB v1.6.0 (21 Crates & 302 Grammars) — Quantum Fault-Distance LRAT Proofs, QF_BV Needle-Trojans, Landauer Stratum Bonding, Three-Body TBS-F6 & JouleDB v0.38.0",
       "subtitle": "Elena and Rohan audit ucb-quantum (21st crate @ 09e0b85), why naive DEM parsers drop observable-only faults, #![no_std] RUP check_lrat certificates on surface:3 (d=3) & Bivariate Bicycle bb:72 (d=6), QIR mx..mzy non-resetting Pauli products, QF_BV x == 734_921_107 Needle-Trojan recovery vs. 10,000-sample fuzzing, 302/302 measured grammars, Landauer-multiple efficacy & 8-stratum bonding (@ bf3f213), Three-Body TBS-F6 TI SPRU011 anchors, and JouleDB v0.38.0 (51-format CAS, 124 MCP)",
       "studies": [
         "universal-coding-basis",
@@ -2963,7 +2991,7 @@
     {
       "id": "ep27-formulaic-dreaming-ucb-v1-5-20-crates",
       "number": 27,
-      "title": "Episode 27: Why a World Model Is Still Not a Formula — Six-Tier Physical-AI Dreaming, Cleanroom flowRS, UCB v1.5.0 (20 Crates & 24/24 Open Standards) & JouleDB v0.37.0",
+      "title": "Why a World Model Is Still Not a Formula — Six-Tier Physical-AI Dreaming, Cleanroom flowRS, UCB v1.5.0 (20 Crates & 24/24 Open Standards) & JouleDB v0.37.0",
       "subtitle": "Elena and Rohan unpack why neural World Models drift 38.806% vs. 0.189% in a 374-byte formula (205x drift cut, 744.77x smaller), walk all six Jetson Thor TI INA238 dreaming tiers up to 28.98 nJ (0.982 ns) O(1) LUTs and Kit #20's 8.0x paired brownfield gain, tour Cleanroom flowRS + RCEdit Studio, and audit UCB v1.5.0 (20 crates, 24/24 Open Standards, 9/9 Liquid Silicon, VAULT16 7,168 LUT6s) & JouleDB v0.37.0",
       "studies": [
         "formulaic-mastery-dreaming",
@@ -2986,7 +3014,7 @@
     {
       "id": "ep26-post-layout-spice-h65-ucb-v1-2-mdl",
       "number": 26,
-      "title": "Episode 26: 46,918-MOSFET Post-Layout SPICE, 5-Vendor Silicon Quorum, Horizon H65 & the N=64 MDL Proof (UCB v1.2.0)",
+      "title": "46,918-MOSFET Post-Layout SPICE, 5-Vendor Silicon Quorum, Horizon H65 & the N=64 MDL Proof (UCB v1.2.0)",
       "subtitle": "Elena, Marcus, Rohan, and Claire audit Phase-8/9 Liquid Silicon's 46,918-MOSFET SkyWater 130nm post-layout ngspice analog parity, 5-vendor 2-fault Byzantine silicon quorum, 161.6Mx Bonsai-1.7B English-to-SLS solidification, 43-PD Horizon H65 TSN gate schedules, and UCB v1.2.0's 17-crate 286-grammar N=64 MDL proof & Proposition E4",
       "studies": [
         "liquid-silicon",
@@ -3011,7 +3039,7 @@
     {
       "id": "ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa",
       "number": 25,
-      "title": "Ep 25 · From Software Forms to Wafer Photomasks: SkyWater 130nm GDSII Sign-Off, 41-PD Horizon H64 Hardware Triggering, Universal Coding Basis v1.0.0, and FormJEPA Fabric Schedules",
+      "title": "From Software Forms to Wafer Photomasks: SkyWater 130nm GDSII Sign-Off, 41-PD Horizon H64 Hardware Triggering, Universal Coding Basis v1.0.0, and FormJEPA Fabric Schedules",
       "subtitle": "Elena, Marcus, Claire, and Rohan audit Phase-7 Liquid Silicon's 4.95 MB SkyWater 130nm GDSII photomask (0 DRC/LVS/Antenna, Dual 0-DSP FPGAs, 2^32 SMT & Titans 100%-accept decode), 41-PD Horizon H64 (@ 5eda7bf, 0 ns PPS0 trigger), UCB v1.0.0 (@ ca77ed8, WebGPU WGSL + 400/400 spec parity), and live FormJEPA 12.226 J measured_j L1D-fused fabric schedules",
       "studies": [
         "liquid-silicon",
@@ -3033,7 +3061,7 @@
     {
       "id": "ep24-n64-lux-liquid-phase6",
       "number": 24,
-      "title": "Ep 24 · Seeking Kepler's Ellipse: N64 Basis, Sub-Millisecond Lux Gate, R1–R5 Fabric Utilization, Gate-Level Liquid Silicon & 40 ns H63 PTP",
+      "title": "Seeking Kepler's Ellipse: N64 Basis, Sub-Millisecond Lux Gate, R1–R5 Fabric Utilization, Gate-Level Liquid Silicon & 40 ns H63 PTP",
       "subtitle": "Cecily, Marcus, Devon, and Claire connect Kepler vs. Tycho & the 'AI coding' category error (Study #40) with the 64-element N64 nucleus + ~309 µs/screen Lux UI gate (Study #39), Phase-6 CMOS Liquid Silicon + 31.74x KV teleportation, and Horizon H63's 3.70 MiB seL4 + 40 ns IEEE 1588 PTP servo",
       "studies": [
         "universal-coding-basis",
@@ -3055,7 +3083,7 @@
     {
       "id": "ep23-sel4-hil-consensus-and-six-kernel-extraction",
       "number": 23,
-      "title": "Ep 23 · Zero-Write 37-PD seL4 Edge Consensus & Six-Kernel Rust-to-Lean Replay",
+      "title": "Zero-Write 37-PD seL4 Edge Consensus & Six-Kernel Rust-to-Lean Replay",
       "subtitle": "Elena, Sean, Claire, and Tariq audit Horizon H62 (37-PD + 3-VM seL4, 6-engine QCM6490 lockstep, Alif E7 tri-epoch AES-128 + dual Ethos-U55 + IEEE 1588 PTP, 144 Lean theorems) and Horizons H27/H30 (zero-axiom Charon + Aeneas Rust MIR extraction & 6-kernel replay)",
       "studies": [
         "sel4-heterogeneous-hil-consensus",
@@ -3077,7 +3105,7 @@
     {
       "id": "ep22-numeric-reconciliation-and-eleven-isa-invariance",
       "number": 22,
-      "title": "Ep 22 · Four-Regime Numerics, Kulisch Ledgers & Eleven-ISA Bit-Invariance",
+      "title": "Four-Regime Numerics, Kulisch Ledgers & Eleven-ISA Bit-Invariance",
       "subtitle": "Mei, Liam, Rohan, and Kwame audit the Horizon H33 qemu-s390x self-correction, LUT6 vs f32 cache crossover, K<=512 systolic exactness, 4,352-bit Kulisch superaccumulators, and 11-architecture bit-invariance (BLAKE3 840d67d0...) across {32b,64b}×{LSB,MSB}",
       "studies": [
         "numeric-regime-reconciliation",
@@ -3099,7 +3127,7 @@
     {
       "id": "ep21-liquid-silicon-and-post-posix-sls",
       "number": 21,
-      "title": "Ep 21 · Liquid Silicon & the Post-POSIX Single-Level Store",
+      "title": "Liquid Silicon & the Post-POSIX Single-Level Store",
       "subtitle": "Cecily, Marcus, Devon, and Claire audit 4-vendor GPU SRAM Liquid Silicon (BLAKE3 75c803d6..., 46.29× GPU speedup, 53.0× Mill-Core, 42.1× Thor INA238 cut) alongside WAIOS-SLS-ZC1 zero-copy binding (2.92–5.07 ns = 31,532×) and Cinder containment (+0 Ring-0 LoC)",
       "studies": [
         "liquid-silicon",
@@ -3121,7 +3149,7 @@
     {
       "id": "ep20-software-automation-pipelines",
       "number": 20,
-      "title": "Ep 20 · Software Development & Maintenance Automation Pipelines: Goal First, Substrate as Choice, 100% ARC-AGI-3 v3.7 & Price-Per-Distinction",
+      "title": "Software Development & Maintenance Automation Pipelines: Goal First, Substrate as Choice, 100% ARC-AGI-3 v3.7 & Price-Per-Distinction",
       "subtitle": "Elena, Marcus, Claire, and Liam examine why software automation is the goal while intelligence substrates are engineering choices, auditing the 99% SWE-bench vs 4.7% SWE-sweep gap, 270-grammar Constellation + RCE Form G0-G5, lut-adapt v3.7 183/183 ARC-AGI-3 & 168.31 MB enwik9, and Scholar × JouleDB 74.90 µJ/distinction COSE_Sign1 receipts",
       "studies": [
         "software-automation-pipelines",
@@ -3144,7 +3172,7 @@
     {
       "id": "ep19-ltcb-cm7-standards-sel4-h56",
       "number": 19,
-      "title": "Ep 19 · Sub-180 MB enwik9, Zero-Lock-In Standards & 26-PD seL4: MoL-LTCB-CM7, M3 Wasmtime Gates, Horizon H56, and Commons v65",
+      "title": "Sub-180 MB enwik9, Zero-Lock-In Standards & 26-PD seL4: MoL-LTCB-CM7, M3 Wasmtime Gates, Horizon H56, and Commons v65",
       "subtitle": "Amara, Nia, Devon, and Tariq audit MoL-LTCB-CM7 breaking <180 MB on 1.00 GB enwik9 (175.07 MB = 1.4006 bpb), Spec ⊥ Impl 0/200 AST mutant gates, 1.04 µs M3 Wasmtime 50.0.1 fuel-vs-DRAM joule divergence, 26-PD seL4 JouleOS H56, OpenIE-CAD, Mathground v58.0, and Commons Scholar v65",
       "studies": [
         "lut-adapt",
@@ -3168,7 +3196,7 @@
     {
       "id": "ep18-form-jepa-constellation-270",
       "number": 18,
-      "title": "Ep 18 · FormJEPA, RepoFormJepa & 270/270 Grammars: Non-Collapse World Models, 3-ISA Native Codegen, and 500 Hz MuJoCo Actuator Loops",
+      "title": "FormJEPA, RepoFormJepa & 270/270 Grammars: Non-Collapse World Models, 3-ISA Native Codegen, and 500 Hz MuJoCo Actuator Loops",
       "subtitle": "Cecily, Marcus, Priya, and Kwame examine De Bruijn canonical program forms, 4-node FedAvg FormJEPA (23.99/24.0 rank, 96/96 holdout, 0 false admissions), RepoFormJepa 35/35 polyglot modules, 500 Hz MuJoCo 4.0.1 control, 270/270 grammars with ARM64/x86-64/RV64IM native codegen, and Pattern-Lang SKY130A + KV260 HIL closure",
       "studies": [
         "rce-form-jepa",
@@ -3192,7 +3220,7 @@
     {
       "id": "ep17-compiled-agency",
       "number": 17,
-      "title": "Ep 17 · From Ephemeral Inference to Compiled Agency: The 6 Shots on Goal & Physical Shunt Receipts",
+      "title": "From Ephemeral Inference to Compiled Agency: The 6 Shots on Goal & Physical Shunt Receipts",
       "subtitle": "Cecily, Marcus, and Devon audit the Spellcheck Goal, the 81.86x KV260 sub-bit FP32 decompression trap vs. 187.49 µJ packed integer WHT+XNOR, waiOS cross-ISA determinism, and the 25 Nov 2026 outside-review guardrails",
       "studies": [
         "lut-adapt",
@@ -3215,7 +3243,7 @@
     {
       "id": "ep16-unsiloeing-planetary-wai-commons",
       "number": 16,
-      "title": "Ep 16 · Unsiloeing Science: One Canonical WAI1 Artifact Across 50 Languages, Accessibility, & The Commons",
+      "title": "Unsiloeing Science: One Canonical WAI1 Artifact Across 50 Languages, Accessibility, & The Commons",
       "subtitle": "Cecily, Marcus, Amara, and Kwame unpack the 8-field openie-artifact-v1 schema, WAI1 BLAKE3/Ed25519 envelopes, 50-language COMET/LaBSE/chrF++ gates, CC0 WCAG 2.2 AA Easy-Read/AD/SKOS AAC projections, and 1,991 prior-art disclosures in The Commons",
       "studies": [
         "communication-avalanche",
@@ -3238,7 +3266,7 @@
     {
       "id": "ep15-codon-lut6-m2-silicon",
       "number": 15,
-      "title": "Ep 15 · Why 64 Codons Match 6-Input Lookup Tables: Wobble Harmonics, ReTrace, & Fanless M.2 Silicon",
+      "title": "Why 64 Codons Match 6-Input Lookup Tables: Wobble Harmonics, ReTrace, & Fanless M.2 Silicon",
       "subtitle": "Mei, Nia, and Rohan audit the 4^3 = 2^6 = 64 codon-LUT6 isomorphism, 20 six-kernel NucleusWobble.lean proofs, ReTrace & DiffLUT-Net -64.06% pruning, and Thor shunt vs. Alif DWT vs. fanless M.2 55.2 est_C bounds",
       "studies": [
         "lut-adapt",

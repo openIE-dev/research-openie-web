@@ -1,0 +1,1060 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+\documentclass[
+  10pt,
+]{article}
+\usepackage{xcolor}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{longtable,booktabs,array}
+\usepackage{caption}
+\captionsetup[table]{skip=6pt}
+\newcounter{none} % for unnumbered tables
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage{fontspec}
+\setmainfont{STIX Two Text}
+\setmonofont{Menlo}[Scale=0.85]
+\usepackage{xeCJK}
+\setCJKmainfont{Songti SC}
+\setCJKmonofont{Songti SC}
+\usepackage{microtype}
+\usepackage{etoolbox}
+\AtBeginEnvironment{longtable}{\footnotesize}
+\usepackage{xurl}
+\setlength{\emergencystretch}{3em}
+\hfuzz=8pt
+\sloppy
+\usepackage{unicode-math}
+\setmathfont{STIX Two Math}
+\usepackage{newunicodechar}
+\newunicodechar{→}{\ensuremath{\rightarrow}}
+\newunicodechar{∎}{\ensuremath{\blacksquare}}
+\newunicodechar{≠}{\ensuremath{\neq}}
+\newunicodechar{≈}{\ensuremath{\approx}}
+\newunicodechar{↔}{\ensuremath{\leftrightarrow}}
+\newunicodechar{≪}{\ensuremath{\ll}}
+\newunicodechar{≫}{\ensuremath{\gg}}
+\newunicodechar{↛}{\ensuremath{\nrightarrow}}
+\newunicodechar{・}{\textperiodcentered}
+\newunicodechar{⇒}{\ensuremath{\Rightarrow}}
+\newunicodechar{⇔}{\ensuremath{\Leftrightarrow}}
+\newunicodechar{∪}{\ensuremath{\cup}}
+\newunicodechar{∩}{\ensuremath{\cap}}
+\newunicodechar{⊂}{\ensuremath{\subset}}
+\newunicodechar{⊆}{\ensuremath{\subseteq}}
+\newunicodechar{∈}{\ensuremath{\in}}
+\newunicodechar{∉}{\ensuremath{\notin}}
+\newunicodechar{∃}{\ensuremath{\exists}}
+\newunicodechar{∀}{\ensuremath{\forall}}
+\newunicodechar{∧}{\ensuremath{\land}}
+\newunicodechar{∨}{\ensuremath{\lor}}
+\newunicodechar{¬}{\ensuremath{\neg}}
+\newunicodechar{≡}{\ensuremath{\equiv}}
+\newunicodechar{⊥}{\ensuremath{\perp}}
+\newunicodechar{⊕}{\ensuremath{\oplus}}
+\newunicodechar{⊗}{\ensuremath{\otimes}}
+\newunicodechar{≥}{\ensuremath{\geq}}
+\newunicodechar{≤}{\ensuremath{\leq}}
+\newunicodechar{⌈}{\ensuremath{\lceil}}
+\newunicodechar{⌉}{\ensuremath{\rceil}}
+\newunicodechar{⌊}{\ensuremath{\lfloor}}
+\newunicodechar{⌋}{\ensuremath{\rfloor}}
+\newunicodechar{⟨}{\ensuremath{\langle}}
+\newunicodechar{⟩}{\ensuremath{\rangle}}
+\newunicodechar{★}{\ensuremath{\bigstar}}
+\newunicodechar{✦}{\ensuremath{\bigstar}}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+% fallback for those not using the hyperref driver hyperxmp:
+\makeatletter
+\@ifundefined{xmpquote}{\newcommand{\xmpquote}[1]{#1}}{}
+\makeatother
+\hypersetup{
+  pdftitle={Liquid Language: A Derived Multi-Channel Formula{,} Fluid Binary Wire Format (LIQB1){,} and Clockless Dual-Rail Silicon Architecture},
+  pdfauthor={David Charlot, Open Interface Engineering},
+  colorlinks=true,
+  linkcolor={blue},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={blue},
+  pdfcreator={LaTeX via pandoc}}
+
+\title{Liquid Language: A Derived Multi-Channel Formula, Fluid Binary
+Wire Format (LIQB1), and Clockless Dual-Rail Silicon Architecture}
+\author{David Charlot, Open Interface Engineering}
+\date{3 December 2026. HTML:
+https://research.openie.dev/papers/liquid-language/}
+
+\begin{document}
+\maketitle
+
+{
+\setcounter{tocdepth}{2}
+\tableofcontents
+}
+Archival print editions:
+\href{https://research.openie.dev/pdfs/liquid-language.pdf}{HTML-to-PDF}
+·
+\href{https://research.openie.dev/pdfs/latex/liquid-language.pdf}{Typeset
+LaTeX PDF}
+(\href{https://research.openie.dev/pdfs/latex/liquid-language.tex}{.tex})
+·
+\href{https://research.openie.dev/tutorials/?lab=lab-24-liquid-language-liqb1-ncl}{Guided
+Lab \#24} ·
+\href{https://research.openie.dev/tutorials/?lab=lab-25-ucb-v2-3-sensory-bci-raid-h66}{Guided
+Lab \#25} ·
+\href{https://research.openie.dev/replication/\#ucb-v2-3-sensory-bci-computational-raid-h66}{Replication
+Kit \#27} · Executable \texttt{UCB\ v2.3.0\ (@\ 3514d91)} crate
+receipts:
+\href{https://research.openie.dev/data/liquid-v2-2-conformance.json}{/data/liquid-v2-2-conformance.json}
+\&
+\href{https://research.openie.dev/data/liquid-sensory-channels-conformance.json}{/data/liquid-sensory-channels-conformance.json}
+· Deterministic study receipts (\texttt{9\ /\ 9} files, SHA-256 verified
+via \texttt{-\/-verify-replay}):
+\href{https://research.openie.dev/data/liquid-language/manifest.json}{/data/liquid-language/manifest.json}
+(\texttt{sha256:\ 56a8fc6142f9303b...}) · Live DOI Registry
+(\texttt{37\ /\ 37} verified):
+\href{https://research.openie.dev/data/liquid-language/citation-registry-verified.json}{/data/liquid-language/citation-registry-verified.json}
+
+\begin{quote}
+\textbf{Bottom line --- A derived physical basis, not a finite tradition
+count or a flat token histogram.} Contemporary \texttt{AI} systems
+serialize physical invariants, units, epistemic uncertainty, and timing
+constraints through 1D frequency-merged \texttt{BPE} tokens and
+quantized cosine vectors. That histogram pipeline collapses critical
+pairs (\texttt{11\ /\ 32} collisions under \texttt{BPE} + \texttt{int8}
+cosine), inflates representations \texttt{4.625×–7.375×}, and erases
+contradictory evidence. Rather than imposing an arbitrary census count
+of traditions (\texttt{7}, \texttt{8}, \texttt{9}, or \texttt{1,000}),
+\textbf{Liquid Language} (\texttt{.liq} source score and \texttt{LIQB1}
+\texttt{64}-byte binary wire format) derives its minimal five-axis
+channel basis \texttt{Λ*(T,\ ε,\ O)} directly from physical conservation
+principles and proves taxonomic partition invariance
+(\texttt{B*(Π\_1)\ =\ B*(Π\_2)}) plus five-axis minimality inside
+\texttt{Lean\ 4.36.0}. Lowered to \texttt{LIQB1}, it yields
+\texttt{0\ /\ 32} false collisions, reversible zero-erasure \texttt{XOR}
+exploration, clockless dual-rail \texttt{NCL} \texttt{TH22} hysteresis
+without clock skew, and exact \texttt{300\ K} Landauer erasure
+(\texttt{2.870979\ zJ/bit}) solely at verified \texttt{C(z)\ =\ 1}
+crystallization.
+\end{quote}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Abstract}\label{abstract}
+
+Standard \texttt{LLM} tokenizers and classical synchronous computer
+architectures share a foundational bottleneck: both collapse
+multi-channel intent onto a single rigid 1D sequence governed either by
+Shannon-only channel entropy {[}1{]} without semantic or pragmatic
+rails, or by globally clocked Boolean bit-erasure constrained by
+Landauer's physical dissipation floor \texttt{k\_B\ T\ ln\ 2} {[}2{]}.
+While logically reversible computation avoids mandatory heat dissipation
+prior to readout {[}3{]} and algorithmic structure theory separates
+deterministic invariant cores from statistical noise ensembles {[}4{]},
+modern software interfaces still flatten cross-channel meaning---such as
+articulatory rate coupled to information density across spoken human
+languages {[}5{]}---into linear \texttt{BPE} subword frequency
+histograms {[}6{]} and anisotropic cosine vector spaces {[}7{]}.
+
+To eliminate both frequency-histogram erosion and arbitrary taxonomic
+enumeration (\texttt{7}, \texttt{8}, \texttt{9}, or \texttt{N} named
+schools), Section 1 formalizes the \textbf{Universal Liquid Channel
+Formula \texttt{Λ*(T,\ ε,\ O)}} from constrained physical observables
+(\texttt{@root}, \texttt{@flux}, \texttt{@epist}, \texttt{@tempo},
+\texttt{@joule}), proving in \texttt{Lean\ 4}
+(\texttt{lean/UCB/Liquid.lean}, theorems \texttt{L1}--\texttt{L8}) that
+\textbf{taxonomic partition invariance} guarantees identical derived
+bases regardless of how empirical literature is grouped, while strict
+drop-minimality proves no 4-axis subset is injective. Section 2
+instantiates an open, monotone-extensible empirical witness set
+(\texttt{37} primary studies spanning global linguistics, cybernetics,
+non-concatenative morphology, non-lexical speech surrogates,
+paraconsistent logic, and unconventional/clockless silicon {[}8--37{]},
+with \texttt{37\ /\ 37} Crossref-verified \texttt{DOI}s). Section 3
+measures \textbf{histogram erosion} across \texttt{32} critical
+invariant pairs (\texttt{11\ /\ 32} collisions under \texttt{BPE} +
+\texttt{int8} cosine vs.~\texttt{0\ /\ 32} in \texttt{LIQB1}). Section 4
+quantifies \textbf{redundancy versus fluidity} across \texttt{16}
+canonical specifications (\texttt{4.625×–7.375×} 1D expansion
+vs.~\texttt{64}-byte \texttt{LIQB1}, \texttt{100\%} silent corruption at
+\texttt{d\_H\ =\ 1} vs.~\texttt{0\%} in \texttt{LIQB1}, and
+\texttt{1\ /\ N} progressive \texttt{@flux} decay). Section 5 defines
+the \texttt{64}-byte \texttt{LIQB1} binary wire format and gate
+operators. Section 6 specifies \textbf{clockless dual-rail \texttt{NCL}
+silicon synthesis} (\texttt{liqb1-ncl-fluid-alu.sv}) and objective
+non-histogram causal channel indexing. Sections 7 and 8 present
+pre-registered falsifiers (\texttt{LIQL-F1}--\texttt{LIQL-F8}),
+deterministic replay digests (\texttt{sha256:\ 56a8fc6142f9303b...}),
+and meter-class orthogonality boundaries.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{1. Formula Over Enumeration: Deriving Λ*(T, ε, O) and
+Proving Partition
+Invariance}\label{formula-over-enumeration-deriving-ux3bbt-ux3b5-o-and-proving-partition-invariance}
+
+Whenever a multi-disciplinary synthesis announces a fixed count of
+schools (``\texttt{8} traditions''), it invites a fatal strawman
+objection: \emph{why not \texttt{7}, \texttt{9}, or \texttt{1,000}
+traditions?} Finite enumerated lists measure bibliographic curation
+boundaries rather than structural necessity (a methodological failure
+examined in companion work on minimal programming primitives at
+\href{https://research.openie.dev/papers/ideal-language-derivation/}{\texttt{/papers/ideal-language-derivation/}}).
+Physical and algorithmic communication systems avoid census bias only by
+deriving the channel basis from a \textbf{variational formula} and
+proving that taxonomic regrouping leaves the derived basis invariant.
+
+Let \texttt{W} be an open empirical set of linguistic, semiotic, and
+physical-hardware witness mechanisms, and let
+\texttt{ν(w)\ ∈\ P(A\ ∪\ O)} map each witness \texttt{w} to the
+orthogonal physical observables it requires. For physical temperature
+\texttt{T}, target approximation precision \texttt{ε}, and optional
+domain extension observables \texttt{O}, the \textbf{Universal Liquid
+Channel Formula} solves:
+
+\texttt{Λ*(T,\ ε,\ O)\ =\ argmin\_\{B\ ⊆\ A\ ∪\ O\}\ Σ\_\{a\ ∈\ B\}\ w\_a\ ·\ I\_erased(a)\ ·\ k\_B\ T\ ln\ 2\ \ \ subject\ to\ \ \ d\_eff(B)\ ≥\ ⌈log₂(1\ /\ ε)⌉\ \ and\ \ H(S\_ext\ \textbar{}\ B)\ =\ 0}
+
+where \texttt{I\_erased(a)} measures logically irreversible bits erased
+along axis \texttt{a} prior to terminal readout {[}2, 3{]},
+\texttt{d\_eff(B)} is the effective bitplane depth preserving continuous
+precision \texttt{ε}, and \texttt{H(S\_ext\ \textbar{}\ B)\ =\ 0}
+requires zero residual entropy on invariance constraints across
+structure, magnitude, polarity, causal ordering, and energy accounting
+{[}4{]}.
+
+Evaluating \texttt{Λ*} isolates five irreducible core physical
+observables \texttt{A\_5}:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{\texttt{@root} (\texttt{Bit\ 0} --- Reversible Structural
+  Invariant):} Bijective role-filler / relational skeleton index where
+  \texttt{XOR} algebraic composition incurs zero logical bit erasure
+  (\texttt{(x\ ⊕\ r)\ ⊕\ r\ =\ x}).
+\item
+  \textbf{\texttt{@flux} (\texttt{Bit\ 1} --- Progressive Continuum
+  Dispersion):} Bounded bitplane depth preserving \texttt{1\ /\ N}
+  graceful precision scaling under single-bit noise without exponent
+  overflow {[}5{]}.
+\item
+  \textbf{\texttt{@epist} (\texttt{Bit\ 2} --- Four-State Paraconsistent
+  Polarity):} Dual-rail \texttt{(μ,\ λ)} evidence vs.~refutation
+  distinguishing \texttt{NULL\ (0,0)}, \texttt{AFFIRMED\ (1,0)},
+  \texttt{REFUTED\ (0,1)}, and \texttt{CONFLICT\ (1,1)} without scalar
+  collapsing {[}6, 7{]}.
+\item
+  \textbf{\texttt{@tempo} (\texttt{Bit\ 3} --- Non-Commutative Causal
+  Arrival \& Phase):} Delay-insensitive wavefront / temporal
+  synchronization separation {[}5{]}.
+\item
+  \textbf{\texttt{@joule} (\texttt{Bit\ 4} --- Physical Dissipation \&
+  Meter-Class Lattice):} Monotone semilattice enforcing strict physical
+  measurement boundaries
+  (\texttt{measured\_j\ !=\ reported\_j\ !=\ est\_j\ !=\ unmetered}) and
+  pricing irreversible readout in \texttt{k\_B\ T\ ln\ 2} {[}2{]}.
+\end{enumerate}
+
+\subsubsection{1.1 Mechanized Lean 4 Proof of Partition Invariance and
+Rank-5
+Minimality}\label{mechanized-lean-4-proof-of-partition-invariance-and-rank-5-minimality}
+
+The mathematical claim that \texttt{Λ*} does not depend on any chosen
+tradition count is mechanized without axioms or placeholders
+(\texttt{0\ sorry}, \texttt{0} custom axioms) in \texttt{Lean\ 4.36.0}
+(\texttt{lean/UCB/Liquid.lean}, theorems \texttt{L1}--\texttt{L8}) and
+empirically re-verified in
+\href{https://research.openie.dev/data/liquid-language/universal-channel-formula.json}{\texttt{/data/liquid-language/universal-channel-formula.json}}:
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Theorem ID
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Formal Statement (\texttt{lean/UCB/Liquid.lean})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Scientific Guarantee
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{\texttt{L1\_partition\_invariance}} &
+\texttt{p1.flatten\ =\ p2.flatten\ -\textgreater{}\ basisOfPartition\ p1\ =\ basisOfPartition\ p2}
+& Grouping witnesses into \texttt{1,\ 3,\ 5,\ 7,\ 8,\ 9,\ 12,\ 18,} or
+\texttt{37} clusters produces the exact same \texttt{0x1F} basis. \\
+\textbf{\texttt{L2\_idempotent\_witness\_saturation}} &
+\texttt{join\ w\ b\ =\ b\ -\textgreater{}\ join\ b\ w\ =\ b} & Adding
+further empirical literatures covered by \texttt{A\_5} adds zero
+redundant axes; outside axes extend \texttt{ext\_mask}. \\
+\textbf{\texttt{L3a}--\texttt{L3e}} &
+\texttt{∃\ s1\ s2,\ s1\ ≠\ s2\ ∧\ dropAxis\_k\ s1\ =\ dropAxis\_k\ s2} &
+Dropping any single tier (\texttt{@root}, \texttt{@flux},
+\texttt{@epist}, \texttt{@tempo}, or \texttt{@joule}) creates colliding
+physical states; \texttt{rank\ =\ 5} is minimal. \\
+\textbf{\texttt{L4\_xor\_reversible\_zero\_erasure}} &
+\texttt{(filler\ \^{}\^{}\^{}\ role)\ \^{}\^{}\^{}\ role\ =\ filler} &
+Reversible algebraic composition preserves complete information at
+\texttt{0} erased bits prior to commit. \\
+\textbf{\texttt{L5\_dual\_rail\_crystallizes\_iff\_xor}} &
+\texttt{dualRailCrystallizes\ (mu,\ lam)\ ↔\ mu\ !=\ lam} & Neither void
+\texttt{(0,0)} nor contradiction \texttt{(1,1)} prematurely freezes into
+solid lookup logic. \\
+\textbf{\texttt{L6\_ncl\_th22\_spacer\_hysteresis}} & \texttt{TH22}
+reset, assert, and arrival-skew hold & Clockless asynchronous dual-rail
+gates eliminate global clock skew glitches natively. \\
+\textbf{\texttt{L7\_meter\_lattice\_non\_promotion}} &
+\texttt{combineMeter\ a\ b\ =\ .measured\_j\ ↔\ a\ =\ .measured\_j\ ∧\ b\ =\ .measured\_j}
+& Software/Analytical estimates can never be laundered as hardware shunt
+telemetry. \\
+\textbf{\texttt{L8\_one\_d\_projection\_non\_injective}} &
+\texttt{∃\ s1\ s2,\ s1\ ≠\ s2\ ∧\ projectRigid1D\ s1\ =\ projectRigid1D\ s2}
+& Any 1D flattening of \texttt{Λ*} onto syntax alone provably erases
+distinct physical meanings. \\
+\end{longtable}
+}
+
+\IfFileExists{fig/five-tier-liquid-score.png}{\includegraphics[width=0.95\linewidth,height=\textheight,keepaspectratio]{fig/five-tier-liquid-score.png}}{\emph{[Figure: fig/five-tier-liquid-score.png]}}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{2. Open Global Empirical Witness Corpus (37 DOI-Verified
+Sources)}\label{open-global-empirical-witness-corpus-37-doi-verified-sources}
+
+Instead of locking scholarship into an arbitrary numbered club,
+\href{https://research.openie.dev/data/liquid-language/global-witness-corpus.json}{\texttt{/data/liquid-language/global-witness-corpus.json}}
+indexes an open, appendable empirical witness corpus (\texttt{37}
+primary peer-reviewed and archival works across continents,
+communicative modalities, and unconventional physical computing
+substrates, with \texttt{37\ /\ 37} verified live via Crossref and
+Handle \texttt{DOI} resolution).
+
+\subsubsection{2.1 Semantic-Pragmatic Foundations and Topologies Beyond
+1D Token
+Tapes}\label{semantic-pragmatic-foundations-and-topologies-beyond-1d-token-tapes}
+
+Several independent information-theoretic programs identified why purely
+statistical channel transmission breaks meaning and context: -
+\textbf{Syntactic-Semantic-Pragmatic Triads and Uncertainty Clouds
+(China):} Zhong {[}8{]} proved that syntactic Shannon bits must be bound
+jointly to semantic content and pragmatic utility
+(\texttt{@root\ +\ @flux\ +\ @epist\ +\ @tempo}), while Li, Liu, and Gan
+{[}9{]} formalized smooth qualitative-to-quantitative concept dispersion
+via three-parameter cloud drops \texttt{(Ex,\ En,\ He)}. -
+\textbf{Pragmatic \& Qualitative Information in Cybernetics (Germany,
+Poland, Italy):} Following von Weizsäcker's novelty-times-confirmation
+duality, Atmanspacher and Scheingraber {[}10{]} measured pragmatic
+information at dynamical instabilities, Mazur's Polish cybernetic school
+analyzed by Kiełpiński {[}11{]} separated transinformation from
+parainformation and pseudoinformation in autonomous control loops, and
+Floridi {[}12{]} established strongly semantic alethic truth-witnessing
+(\texttt{@epist}). - \textbf{Resource Conservation and Dynamic Field
+Semantics (France, Japan):} Girard's linear logic {[}13{]} replaced
+unbounded copying and silent erasure with linear physical resource
+accounting (\texttt{@joule\ +\ @root}), while Tsuda {[}14{]} formalized
+dynamic neural \emph{Ba} fields coupling state trajectories with
+contextual stance in continuous phase space rather than concatenated
+token strings.
+
+\subsubsection{2.2 Non-Concatenative, Multi-Modal, and Non-Lexical Human
+Coding
+Systems}\label{non-concatenative-multi-modal-and-non-lexical-human-coding-systems}
+
+Human natural and formal communication evolved diverse strategies
+showing that 1D linear text is only one lossy projection of
+multi-channel signaling: - \textbf{Relational Grammar, Jaina
+Predication, Multi-Tape Semitic Morphology, and Featural Geometry:}
+Kiparsky's formal reconstruction of Pāṇini's \emph{Vyākaraṇa} {[}15{]}
+decouples relational \emph{kāraka} structural graphs from linear word
+order (\texttt{@root}); Priest {[}16{]} formalized Jaina \emph{Syādvāda
+/ Saptabhaṅgī} parameterized truth assertions preserving affirmed,
+refuted, both, and indeterminate states (\texttt{@epist}); Kiraz
+{[}17{]} modeled Arabic/Syriac nonlinear root-and-pattern morphology as
+synchronized parallel finite-state tapes (\texttt{@root\ +\ @tempo});
+and Taylor {[}18{]} analyzed Korean \emph{Hunminjeongeum} where physical
+articulatory geometry maps directly into sub-glyph feature bits. -
+\textbf{Visuospatial Signed, Drummed, Whistled, Cord-Knotted, and
+Evidential Systems:} Brentari {[}19{]} demonstrated that signed
+languages (\texttt{ASL} and congeners) transmit concurrent manual
+articulators synchronized with non-manual prosodic grammatical tiers
+(\texttt{@root\ +\ @flux\ +\ @tempo}). Seifart et al.~{[}20{]} measured
+how Amazonian \emph{Bora} \emph{Manguaré} slit-log drums compress spoken
+utterances into rhythmic vowel-to-vowel intervals and lexical tones
+(\texttt{@flux\ +\ @tempo}), while Stern's classic cross-cultural
+surrogate study {[}21{]} documented why truncating spectral channels
+forces compensatory expansion of \texttt{5×–8×}. Rialland {[}22{]} and
+Carreiras et al.~{[}23{]} (\emph{Silbo Gomero} fMRI neuroimaging) proved
+that neural language circuitry natively decodes continuous non-lexical
+frequency modulations. Hyland {[}24{]} documented how Andean
+\emph{Khipu} cords encode multi-tier chromatic, spin/ply, and knot
+registers beyond planar 1D script (\texttt{@root\ +\ @flux\ +\ @epist}).
+Barnes {[}25{]} established how Amazonian \emph{Tuyuca} embeds an
+obligatory five-way epistemic witness rail on every finite verb
+(\texttt{@epist}), and Levinson {[}26{]} demonstrated cross-linguistic
+geometric frame invariance (\texttt{@root\ +\ @flux}).
+
+\subsubsection{2.3 Non-Classical Logic and Physical Silicon Computation
+Without Clocks or IEEE
+Floats}\label{non-classical-logic-and-physical-silicon-computation-without-clocks-or-ieee-floats}
+
+Independent streams of logic and hardware engineering implemented liquid
+primitives natively in binary circuits: - \textbf{Paraconsistent Formal
+Calculi \& 2-Rail \texttt{MAP} Hardware:} da Costa {[}27{]} constructed
+non-explosive logics preventing local contradictions from trivializing
+global state, and Abe, Akama, and Nakamatsu {[}28{]} translated
+annotated two-rail \texttt{(μ,\ λ)} lattices directly into hardware
+\texttt{MAP} \texttt{CMOS} circuits separating unsettled \texttt{(0,0)},
+affirmed \texttt{(1,0)}, refuted \texttt{(0,1)}, and conflicted
+\texttt{(1,1)} signals. - \textbf{Reversible \texttt{XOR} Binding,
+Stochastic Bitplanes, Infinite Prefixes, and Fluid Reservoirs:} Kanerva
+{[}29{]} introduced fixed-width \texttt{XOR} binary spatter coding with
+\texttt{0}-erasure algebraic inversion (\texttt{@root}). Gaines {[}30{]}
+proved single-gate \texttt{AND}/\texttt{MUX} stochastic computing
+streams achieve smooth continuum blending with \texttt{1\ /\ N} fault
+tolerance. Escardó {[}31{]} showed exact real computation on lazy
+\texttt{2\^{}N} prefix streams avoids premature float truncation, and
+Maass, Natschläger, and Markram {[}32{]} formalized dynamic Liquid State
+Machines (\texttt{LSM}) separating transient perturbations before linear
+readout crystallization. - \textbf{Phase-Encoded, Clockless Dual-Rail,
+Adiabatic, and Stochastic Spin Hardware:} Goto's Japanese Parametron
+{[}33{]} represented binary values as bistable subharmonic oscillation
+phase shifts (\texttt{0} vs.~\texttt{π}). Fant and Brandt {[}34{]}
+introduced clockless dual-rail \textbf{Null Convention Logic
+(\texttt{NCL})}, eliminating global clock-tree skew through self-timed
+\texttt{(NULL,\ DATA\_0,\ DATA\_1)} completion detection (\texttt{TH22}
+hysteresis gates). Takeuchi, Yamanashi, and Yoshikawa {[}35{]}
+demonstrated adiabatic quantum-flux-parametron (\texttt{AQFP})
+superconducting gates operating below static \texttt{k\_B\ T\ ln\ 2}
+switching dissipation bounds, while Camsari et al.~{[}36{]} and Borders
+et al.~{[}37{]} implemented invertible bidirectional probabilistic
+\texttt{p-bit} / \texttt{MTJ} Ising logic natively driven by thermal
+noise.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{3. Quantifying Histogram Erosion: BPE + Cosine Collisions
+vs.~LIQB1}\label{quantifying-histogram-erosion-bpe-cosine-collisions-vs.-liqb1}
+
+Deterministic evaluation across \texttt{32} critical invariant pairs in
+\href{https://research.openie.dev/data/liquid-language/anti-histogram-erosion.json}{\texttt{/data/liquid-language/anti-histogram-erosion.json}}
+contrasts corpus-frequency tokenization (\texttt{BPE} + \texttt{int8}
+quantized bag embeddings evaluated at cosine threshold \texttt{0.92})
+against direct \texttt{LIQB1} lowering across five hazard families: -
+\textbf{Comparator boundary inversions} (\texttt{x\ \textless{}\ 100}
+vs.~\texttt{x\ \textless{}=\ 100}, \texttt{v\ \textgreater{}\ 0}
+vs.~\texttt{v\ \textgreater{}=\ 0}). - \textbf{Hardware part-identifier
+near-neighbors} (\texttt{INA3221} vs.~\texttt{INA238}, \texttt{STM32H7}
+vs.~\texttt{STM32F7}, \texttt{QCM6490} vs.~\texttt{QCM6498}). -
+\textbf{Physical \texttt{SI} vs.~Imperial dimensional tags}
+(\texttt{unit=lbf\_s} vs.~\texttt{unit=N\_s}, \texttt{torque=mN\_m}
+vs.~\texttt{torque=N\_m}). - \textbf{Paraconsistent rail and
+wrap/checked arithmetic invariants} (\texttt{confirmed(1,0)}
+vs.~\texttt{conflicted(1,1)}, \texttt{u32\_wrapping\_add}
+vs.~\texttt{i32\_checked\_add}). - \textbf{Meter-class authority
+separation} (\texttt{measured\_j} vs.~\texttt{reported\_j},
+\texttt{measured\_j} vs.~\texttt{est\_j}, \texttt{est\_j}
+vs.~\texttt{unmetered}).
+
+Under deterministic \texttt{BPE} + \texttt{int8} cosine aggregation,
+\textbf{\texttt{11\ /\ 32} (\texttt{34.38\%})} of invariant pairs
+collide above cosine \texttt{0.92}---treating opposite safety bounds,
+hardware monitors, or energy regimes as indistinguishable neighbors.
+Lowered into \texttt{LIQB1} (\texttt{@root} featural bits +
+\texttt{16}-byte \texttt{BLAKE3} prefix), \textbf{\texttt{0\ /\ 32}
+(\texttt{0.00\%})} pairs collide (\texttt{min\ d\_H\ =\ 197} bits across
+identical-length \texttt{64}-byte frames).
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{4. Redundancy vs.~Fluidity and Graceful 1/N Bitplane
+Scaling}\label{redundancy-vs.-fluidity-and-graceful-1n-bitplane-scaling}
+
+Evaluating \texttt{16} canonical multi-tier system specifications
+(\texttt{S01}--\texttt{S16}) in
+\href{https://research.openie.dev/data/liquid-language/redundancy-vs-fluidity.json}{\texttt{/data/liquid-language/redundancy-vs-fluidity.json}}
+quantifies both sides of the classical 1D representation trap:
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Representation Regime
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Payload vs.~\texttt{64\ B} \texttt{LIQB1}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Single-Bit Flip Silent Corruption
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Soft Continuum Error (\texttt{8..256} bits)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Catastrophic Exponent/INF Rate
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{1D Concatenative Token Text} & \texttt{4.625×\ –\ 7.375×} (mean
+\texttt{5.703×}, matching speech surrogates {[}21{]}) & Variable
+(unprotected string tokens) & Requires verbose ASCII parsing & High on
+float parser mismatch \\
+\textbf{1D Dense Packed (\texttt{d\_H\ =\ 1})} &
+\texttt{0.219×\ –\ 0.312×} (\texttt{14–20\ B}) & \texttt{100.0\%} silent
+corruption (valid-looking alias) & N/A & N/A \\
+\textbf{IEEE-754 Fixed Float Planes} & Fixed \texttt{32} or \texttt{64}
+bit scalar & Bit-position asymmetric & Up to \texttt{43.8\%}
+(\texttt{\textgreater{}=\ 2×} jump or \texttt{NAN}/\texttt{INF}
+{[}30{]}) & \texttt{28.1\%\ –\ 62.5\%} \\
+\textbf{Five-Tier Liquid (\texttt{LIQB1})} & \texttt{1.000×}
+(\texttt{64\ B} fixed cache line) & \texttt{0.0\%} (\texttt{100\%}
+\texttt{BLAKE3} prefix detection) & Strict \textbf{\texttt{1\ /\ N}}
+(\texttt{{[}0.125,\ 0.0625,\ 0.03125,\ 0.015625,\ 0.003906{]}}) &
+\textbf{\texttt{0.0\%}} across \texttt{8..256} bits \\
+\end{longtable}
+}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{\texorpdfstring{5. Wire Format (\texttt{LIQB1}) and
+Zero-Erasure vs.~Crystallization
+Operations}{5. Wire Format (LIQB1) and Zero-Erasure vs.~Crystallization Operations}}\label{wire-format-liqb1-and-zero-erasure-vs.-crystallization-operations}
+
+Every \texttt{.liq} score compiles deterministically into a
+\texttt{64}-byte cache-line binary frame (\texttt{LIQB1}), whose
+bit-exact golden vectors reside in
+\href{https://research.openie.dev/data/liquid-language/liqb1-fluid-binary-vectors.json}{\texttt{/data/liquid-language/liqb1-fluid-binary-vectors.json}}:
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Byte Offset
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Width
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Tier
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Field Contents
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\texttt{0..8} & \texttt{8\ B} & Header & Magic
+\texttt{LIQB\textbackslash{}x01\textbackslash{}x00\textbackslash{}x00\textbackslash{}x00}
++ schema version \\
+\texttt{8..16} & \texttt{8\ B} & \texttt{@root} & Featural
+\texttt{L*\_φ} combinator bits, stratum, relational op, \texttt{SI} unit
+code \\
+\texttt{16..24} & \texttt{8\ B} & \texttt{@flux} & Stochastic bitplane
+continuum density word (\texttt{1\ /\ N} Hamming-weight encoding) \\
+\texttt{24..32} & \texttt{8\ B} & \texttt{@epist} (μ) & Positive
+affirmative evidence bitmask \\
+\texttt{32..40} & \texttt{8\ B} & \texttt{@epist} (λ) & Negative
+refutation evidence bitmask \\
+\texttt{40..48} & \texttt{8\ B} & \texttt{@tempo} + \texttt{@joule} &
+Phase index, \texttt{SC-1} spectral bound, meter-class ID, Landauer cap,
+viscosity policy \\
+\texttt{48..64} & \texttt{16\ B} & Integrity & Domain-separated causal
+\texttt{BLAKE3} verification prefix \\
+\end{longtable}
+}
+
+During reversible structural exploration, role-filler composition
+computes \texttt{C\ =\ A\ ⊕\ rotl(B,\ r)} (\texttt{0} bits logically
+erased = \texttt{0\ k\_B\ T\ ln\ 2} irreversible heat {[}3, 29{]}).
+Irreversible Landauer dissipation is isolated strictly to terminal solid
+crystallization (\texttt{C(z)\ =\ 1}), where \texttt{448} fluid bits
+collapse to a committed \texttt{64}-bit lookup key
+(\texttt{448\ ×\ 2.870979\ zJ/bit\ =\ 1,286.198592\ zJ\ =\ 1.286199\ aJ}
+\texttt{CODATA\ 2022} lower bound at \texttt{300\ K}).
+
+\subsubsection{\texorpdfstring{5.1 Optional \texttt{@joule}
+Runtime/Procurement Metadata and Sensory-Channel
+Orthogonality}{5.1 Optional @joule Runtime/Procurement Metadata and Sensory-Channel Orthogonality}}\label{optional-joule-runtimeprocurement-metadata-and-sensory-channel-orthogonality}
+
+While Theorem \texttt{L3e} establishes that \texttt{@joule} is
+structurally non-redundant whenever physical dissipation classes must be
+distinguished
+(\texttt{measured\_j\ !=\ reported\_j\ !=\ est\_j\ !=\ unmetered}),
+\textbf{\texttt{@joule} is strictly optional runtime and procurement
+metadata in \texttt{.liq} source programs---never a syntactic or
+hardware prerequisite on expressing human or agent intent}:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Default \texttt{unmetered} lowering without hardware
+  counters.} Any \texttt{.liq} score authored without an explicit
+  \texttt{@joule} annotation compiles cleanly into a canonical
+  \texttt{64}-byte \texttt{LIQB1} frame with
+  \texttt{meter\_class\_id\ =\ unmetered} (\texttt{0x00}) inside bytes
+  \texttt{40..48}. Commodity hosts, browsers, microcontrollers, and
+  assistive devices lacking external \texttt{INA238} rail shunts or
+  on-chip \texttt{RAPL} / \texttt{IOReport} counters execute identical
+  \texttt{@root}, \texttt{@flux}, \texttt{@epist}, and \texttt{@tempo}
+  semantics with zero expressive loss and zero \texttt{BLAKE3} payload
+  divergence on semantic tiers.
+\item
+  \textbf{Procurement and scheduling lens rather than authoring gate.}
+  Within Open Interface Engineering's runtime stack, \texttt{@joule}
+  serves as an execution and hardware-procurement lens---ordering
+  equivalent candidate substrates, fault-tolerant \texttt{RAID} schemes
+  (\href{https://research.openie.dev/papers/computational-raid-liquid-silicon/}{\texttt{/papers/computational-raid-liquid-silicon/}},
+  Study \#38), and crystallization budgets once correctness gates
+  pass---rather than restricting which intents may be written or
+  transmitted.
+\item
+  \textbf{First-class sensory and \texttt{BCI} intent preservation.}
+  Keeping \texttt{@joule} optional and orthogonal ensures that
+  high-dimensional human sensory, visuospatial, prosodic, and neural
+  \texttt{BCI} intent channels lower directly into
+  \texttt{@root\ +\ @flux\ +\ @epist\ +\ @tempo} without serialization
+  bottlenecks or counter coupling, aligning \texttt{.liq} directly with
+  the sensory-channel preservation architecture established in
+  \href{https://research.openie.dev/papers/sensory-channel-collapse-bci-intent/}{\texttt{/papers/sensory-channel-collapse-bci-intent/}}
+  (Study \#37).
+\end{enumerate}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{6. Clockless Dual-Rail NCL Silicon Synthesis and
+Non-Histogram Causal
+Indexing}\label{clockless-dual-rail-ncl-silicon-synthesis-and-non-histogram-causal-indexing}
+
+Clocked CMOS registers force every intermediate liquid signal to obey a
+global worst-case critical-path clock pulse---re-introducing timing
+hazards whenever multi-channel arrival differs. Lowering \texttt{.liq} /
+\texttt{LIQB1} to \textbf{clockless dual-rail \texttt{NCL}}
+(\texttt{fant\_brandt\_1996} {[}34{]}, mechanized in Theorem
+\texttt{L6\_ncl\_th22\_spacer\_hysteresis}) encodes both data polarity
+and completion detection on the same differential rails
+\texttt{(μ,\ λ)}: - \texttt{NULL\_WAIT\ (0,0)}: incomplete arrival /
+insufficient evidence spacer. - \texttt{AFFIRMED\ (1,0)} and
+\texttt{REFUTED\ (0,1)}: complete single-winner settlement
+(\texttt{C(z)\ =\ μ\ ⊕\ λ\ =\ 1}). - \texttt{CONFLICT\ (1,1)}:
+paraconsistent tension (\texttt{μ\ ∧\ λ\ =\ 1}), blocked from premature
+lookup commit until external synthesis or measurement resolves tension
+{[}28{]}.
+
+Because \texttt{TH22} hysteresis holds prior output on partial
+transitions \texttt{(1,0)} or \texttt{(0,1)} until both rails arrive
+cleanly, \texttt{16\ /\ 16} verified gate transition vectors execute
+skew-glitch-free (\texttt{causal-channel-index-benchmark.json}), emitted
+directly as synthesizable SystemVerilog (\texttt{liqb1\_ncl\_fluid\_alu}
+in \texttt{ucb-liquid}). Alongside physical gates, 5-tier causal
+indexing preserves \texttt{0\ /\ 32} aliasing where classical
+\texttt{BM25} term-frequency bags suffer \texttt{11\ /\ 32}
+invariant-flip collisions
+(\href{https://research.openie.dev/data/liquid-language/causal-channel-index-benchmark.json}{\texttt{/data/liquid-language/causal-channel-index-benchmark.json}}).
+
+\IfFileExists{fig/derived-channel-formula-and-ncl-silicon.png}{\includegraphics[width=0.95\linewidth,height=\textheight,keepaspectratio]{fig/derived-channel-formula-and-ncl-silicon.png}}{\emph{[Figure: fig/derived-channel-formula-and-ncl-silicon.png]}}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{\texorpdfstring{7. Pre-Registered Falsifiers
+(\texttt{LIQL-F1}--\texttt{LIQL-F8}) and Bit-Exact
+Replay}{7. Pre-Registered Falsifiers (LIQL-F1--LIQL-F8) and Bit-Exact Replay}}\label{pre-registered-falsifiers-liql-f1liql-f8-and-bit-exact-replay}
+
+All eight pre-registered falsifiers in
+\href{https://research.openie.dev/data/liquid-language/falsifier-report-liql.json}{\texttt{/data/liquid-language/falsifier-report-liql.json}}
+replay bit-identically via
+\texttt{scripts/liquid-language/run\_liquid\_experiments.py\ -\/-verify-replay}:
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Falsifier
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Hypothesis Under Test
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Measured Outcome
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Verdict
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{\texttt{LIQL-F1}} & \texttt{\textgreater{}=\ 9\ /\ 32} critical
+pairs collide under \texttt{BPE} + \texttt{int8} cosine
+vs.~\texttt{0\ /\ 32} in \texttt{LIQB1} & \texttt{11\ /\ 32}
+vs.~\texttt{0\ /\ 32} (\texttt{min\ d\_H\ =\ 197} bits) &
+\texttt{PASS} \\
+\textbf{\texttt{LIQL-F2}} & 1D concatenative token streams expand
+\texttt{4.6×–7.4×} over \texttt{64}-byte \texttt{LIQB1} &
+\texttt{4.625×–7.375×} (mean \texttt{5.703×}) & \texttt{PASS} \\
+\textbf{\texttt{LIQL-F3}} & \texttt{d\_H\ =\ 1} serial packing suffers
+\texttt{100\%} \texttt{1}-bit silent corruption vs.~\texttt{0\%} in
+\texttt{LIQB1} & \texttt{100\%} vs.~\texttt{0.0\%} (\texttt{BLAKE3}
+prefix catches \texttt{100\%}) & \texttt{PASS} \\
+\textbf{\texttt{LIQL-F4}} & \texttt{@flux} bitplanes degrade strictly as
+\texttt{1\ /\ N} across \texttt{8..256} bits (\texttt{0\%}
+\texttt{NAN}/\texttt{INF}) & \texttt{{[}0.125\ ..\ 0.003906{]}},
+\texttt{0.0\%} spikes & \texttt{PASS} \\
+\textbf{\texttt{LIQL-F5}} & \texttt{2}-rail \texttt{(μ,\ λ)}
+\texttt{MAP} \texttt{CMOS} gates preserve \texttt{(1,1)} conflict and
+\texttt{(0,0)} void & \texttt{16\ /\ 16} gate vectors exact &
+\texttt{PASS} \\
+\textbf{\texttt{LIQL-F6}} & \texttt{XOR} binding erases \texttt{0} bits;
+\texttt{C(z)\ =\ 1} commit erases \texttt{448} bits at \texttt{300\ K} &
+\texttt{A\_recovered\ ==\ A}; \texttt{1,286.198592\ zJ} floor &
+\texttt{PASS} \\
+\textbf{\texttt{LIQL-F7}} & Derived \texttt{Λ*} is partition-invariant
+over \texttt{K\ ∈\ \{1,3,5,7,8,9,12,18,37\}}, rank \texttt{5},
+\texttt{37/37} \texttt{DOI}s & \texttt{0x1F} across all \texttt{K};
+\texttt{5} drop pairs; \texttt{37/37} \texttt{DOI}s & \texttt{PASS} \\
+\textbf{\texttt{LIQL-F8}} & Clockless \texttt{NCL} \texttt{TH22}
+hysteresis glitch-free; causal non-histogram index separates
+\texttt{4}-state phase \& meters & \texttt{16\ /\ 16} \texttt{TH22}
+skew-safe; \texttt{0\ /\ 32} index collisions & \texttt{PASS} \\
+\end{longtable}
+}
+
+\subsubsection{\texorpdfstring{Complete Verified Artifact Manifest
+(\texttt{/data/liquid-language/})}{Complete Verified Artifact Manifest (/data/liquid-language/)}}\label{complete-verified-artifact-manifest-dataliquid-language}
+
+All \texttt{9} deterministic JSON files under
+\texttt{/data/liquid-language/} reproduce bit-for-bit
+(\texttt{REPLAY\_OK:\ 9/9}, manifest
+\texttt{sha256:\ 56a8fc6142f9303bb68dc35229d77653eee0c531e09a4240637bed84f9e68c35}):
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Artifact Path
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Size (B)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+SHA-256 Prefix
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Scientific Contents
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\href{https://research.openie.dev/data/liquid-language/universal-channel-formula.json}{\texttt{/data/liquid-language/universal-channel-formula.json}}
+& \texttt{3,308} & \texttt{f6c747904a04a306...} & Variational derivation
+\texttt{Λ*}, \texttt{Lean\ 4} \texttt{L1}--\texttt{L8} proofs, partition
+invariance \texttt{K\ ∈\ \{1..37\}}, rank-\texttt{5} minimality \\
+\href{https://research.openie.dev/data/liquid-language/global-witness-corpus.json}{\texttt{/data/liquid-language/global-witness-corpus.json}}
+& \texttt{23,358} & \texttt{e44e1961491b3628...} & Open \texttt{37}-work
+global modality \& unconventional-hardware witness set
+(\texttt{37\ /\ 37} verified \texttt{DOI}s) \\
+\href{https://research.openie.dev/data/liquid-language/citation-registry-verified.json}{\texttt{/data/liquid-language/citation-registry-verified.json}}
+& \texttt{22,700} & \texttt{dab21a3d0729a1c1...} & Crossref + Handle
+\texttt{200\ OK} live verification record for all \texttt{37}
+bibliographic citations \\
+\href{https://research.openie.dev/data/liquid-language/anti-histogram-erosion.json}{\texttt{/data/liquid-language/anti-histogram-erosion.json}}
+& \texttt{19,260} & \texttt{5c8849fde9ecfc9b...} & \texttt{32} critical
+invariant pairs (\texttt{11/32} \texttt{BPE}+\texttt{int8} collisions
+vs.~\texttt{0/32} \texttt{LIQB1}) \\
+\href{https://research.openie.dev/data/liquid-language/redundancy-vs-fluidity.json}{\texttt{/data/liquid-language/redundancy-vs-fluidity.json}}
+& \texttt{8,308} & \texttt{effc87dbb3b2621f...} & \texttt{16} specs
+(\texttt{4.625×–7.375×} 1D vs.~\texttt{LIQB1}, \texttt{d\_H\ =\ 1}) +
+\texttt{8..256} bit \texttt{1\ /\ N} curve \\
+\href{https://research.openie.dev/data/liquid-language/liqb1-fluid-binary-vectors.json}{\texttt{/data/liquid-language/liqb1-fluid-binary-vectors.json}}
+& \texttt{11,364} & \texttt{d9463d6e92c0f613...} & Golden
+\texttt{64}-byte \texttt{LIQB1} frames, \texttt{0}-erasure \texttt{XOR},
+\texttt{16} \texttt{2}-rail \texttt{CMOS} vectors, \texttt{300\ K}
+Landauer \\
+\href{https://research.openie.dev/data/liquid-language/causal-channel-index-benchmark.json}{\texttt{/data/liquid-language/causal-channel-index-benchmark.json}}
+& \texttt{2,956} & \texttt{27a8e00e4baaa8a9...} & Clockless \texttt{NCL}
+\texttt{TH22} hysteresis transitions + non-histogram causal index
+vs.~\texttt{BM25} \\
+\href{https://research.openie.dev/data/liquid-language/falsifier-report-liql.json}{\texttt{/data/liquid-language/falsifier-report-liql.json}}
+& \texttt{3,129} & \texttt{c9612688c9895d4a...} &
+\texttt{LIQL-F1}--\texttt{LIQL-F8} deterministic evaluation
+(\texttt{8\ /\ 8\ PASS}) \\
+\href{https://research.openie.dev/data/liquid-language/manifest.json}{\texttt{/data/liquid-language/manifest.json}}
+& --- & \texttt{56a8fc6142f9303b...} & Content-addressed
+\texttt{SHA-256} digest ledger across all \texttt{8} data files \\
+\end{longtable}
+}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{8. Scope Boundaries and Measurement
+Orthogonality}\label{scope-boundaries-and-measurement-orthogonality}
+
+All empirical benchmarks computed by
+\texttt{scripts/liquid-language/run\_liquid\_experiments.py} represent
+deterministic software executions (\texttt{unmetered}) alongside exact
+analytical physical constants (\texttt{2.870979\ zJ/bit} =
+\texttt{CODATA\ 2022} \texttt{k\_B\ T\ ln\ 2} at \texttt{300\ K},
+yielding \texttt{1,286.198592\ zJ} per \texttt{448}-bit collapse). By
+Theorem \texttt{L7\_meter\_lattice\_non\_promotion}, no analytical lower
+bound or simulated software execution is labeled as board wall-power
+(\texttt{measured\_j}), nor summed or ratioed against chip counters
+(\texttt{reported\_j}) or switching estimates (\texttt{est\_j}).
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{References (100\% Live-Verified Crossref \& Handle
+DOIs)}\label{references-100-live-verified-crossref-handle-dois}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  C. E. Shannon, ``A Mathematical Theory of Communication,'' \emph{Bell
+  System Technical Journal}, vol.~27, no. 3, pp.~379--423, 1948.
+  doi:\href{https://doi.org/10.1002/j.1538-7305.1948.tb01338.x}{10.1002/j.1538-7305.1948.tb01338.x}
+\item
+  R. Landauer, ``Irreversibility and Heat Generation in the Computing
+  Process,'' \emph{IBM Journal of Research and Development}, vol.~5, no.
+  3, pp.~183--191, 1961.
+  doi:\href{https://doi.org/10.1147/rd.53.0183}{10.1147/rd.53.0183}
+\item
+  C. H. Bennett, ``Logical Reversibility of Computation,'' \emph{IBM
+  Journal of Research and Development}, vol.~17, no. 6, pp.~525--532,
+  1973.
+  doi:\href{https://doi.org/10.1147/rd.176.0525}{10.1147/rd.176.0525}
+\item
+  A. N. Kolmogorov, ``Three Approaches to the Quantitative Definition of
+  Information,'' \emph{International Journal of Computer Mathematics},
+  vol.~2, no. 1--4, pp.~157--168, 1968.
+  doi:\href{https://doi.org/10.1080/00207166808803030}{10.1080/00207166808803030}
+\item
+  C. Coupé, Y. M. Oh, D. Dediu, and F. Pellegrino, ``Different
+  languages, similar encoding efficiency: Comparable information rates
+  across the human communicative niche,'' \emph{Science Advances},
+  vol.~5, no. 9, eaaw2594, 2019.
+  doi:\href{https://doi.org/10.1126/sciadv.aaw2594}{10.1126/sciadv.aaw2594}
+\item
+  R. Sennrich, B. Haddow, and A. Birch, ``Neural Machine Translation of
+  Rare Words with Subword Units,'' in \emph{Proceedings of ACL},
+  pp.~1715--1725, 2016.
+  doi:\href{https://doi.org/10.18653/v1/P16-1162}{10.18653/v1/P16-1162}
+\item
+  K. Ethayarajh, ``How Contextual are Contextualized Word
+  Representations? Comparing the Geometry of BERT, ELMo, and GPT-2
+  Embeddings,'' in \emph{Proceedings of EMNLP-IJCNLP}, pp.~55--65, 2019.
+  doi:\href{https://doi.org/10.18653/v1/D19-1006}{10.18653/v1/D19-1006}
+\item
+  Y. Zhong, ``A theory of semantic information,'' \emph{China
+  Communications}, vol.~14, no. 1, pp.~1--17, 2017.
+  doi:\href{https://doi.org/10.1109/CC.2017.7839754}{10.1109/CC.2017.7839754}
+\item
+  D. Li, C. Liu, and W. Gan, ``A new cognitive model: Cloud model,''
+  \emph{International Journal of Intelligent Systems}, vol.~24, no. 3,
+  pp.~357--375, 2009.
+  doi:\href{https://doi.org/10.1002/int.20340}{10.1002/int.20340}
+\item
+  H. Atmanspacher and H. Scheingraber, ``Pragmatic information and
+  dynamical instabilities in a multimode continuous-wave dye laser,''
+  \emph{Canadian Journal of Physics}, vol.~68, no. 7--8, pp.~728--737,
+  1990. doi:\href{https://doi.org/10.1139/p90-105}{10.1139/p90-105}
+\item
+  K. Kiełpiński, ``Informacja pozorna i fałszywa w jakościowej teorii
+  informacji (Marian Mazur's Qualitative Information Theory),''
+  \emph{ISSN 2658-1493}, vol.~10, no. 2, 2023.
+  doi:\href{https://doi.org/10.35467/cal/169305}{10.35467/cal/169305}
+\item
+  L. Floridi, ``Outline of a Theory of Strongly Semantic Information,''
+  \emph{Minds and Machines}, vol.~14, no. 2, pp.~197--222, 2004.
+  doi:\href{https://doi.org/10.1023/B:MIND.0000021684.50925.c9}{10.1023/B:MIND.0000021684.50925.c9}
+\item
+  J.-Y. Girard, ``Linear logic,'' \emph{Theoretical Computer Science},
+  vol.~50, no. 1, pp.~1--101, 1987.
+  doi:\href{https://doi.org/10.1016/0304-3975(87)90045-4}{10.1016/0304-3975(87)90045-4}
+\item
+  I. Tsuda, ``Toward an interpretation of dynamic neural activity in
+  terms of chaotic dynamical systems,'' \emph{Behavioral and Brain
+  Sciences}, vol.~24, no. 5, pp.~793--810, 2001.
+  doi:\href{https://doi.org/10.1017/S0140525X01000097}{10.1017/S0140525X01000097}
+\item
+  P. Kiparsky, ``On the Architecture of Pāṇini's Grammar,'' in
+  \emph{Sanskrit Computational Linguistics}, LNCS, Springer, pp.~33--94,
+  2009.
+  doi:\href{https://doi.org/10.1007/978-3-642-00155-0_2}{10.1007/978-3-642-00155-0\_2}
+\item
+  G. Priest, ``Jaina Logic: A Contemporary Perspective,'' \emph{History
+  and Philosophy of Logic}, vol.~29, no. 3, pp.~263--278, 2008.
+  doi:\href{https://doi.org/10.1080/01445340701690233}{10.1080/01445340701690233}
+\item
+  G. A. Kiraz, ``Multitiered Nonlinear Morphology Using Multitape Finite
+  Automata: A Case Study on Syriac and Arabic,'' \emph{Computational
+  Linguistics}, vol.~26, no. 1, pp.~77--105, 2000.
+  doi:\href{https://doi.org/10.1162/089120100561647}{10.1162/089120100561647}
+\item
+  I. Taylor, ``The Korean Writing System: An Alphabet? A Syllabary? A
+  Logography?,'' in \emph{Processing of Visible Language}, Springer,
+  pp.~67--82, 1980.
+  doi:\href{https://doi.org/10.1007/978-1-4684-1068-6_5}{10.1007/978-1-4684-1068-6\_5}
+\item
+  D. Brentari, \emph{A Prosodic Model of Sign Language Phonology}, MIT
+  Press, 1998.
+  doi:\href{https://doi.org/10.7551/mitpress/5644.001.0001}{10.7551/mitpress/5644.001.0001}
+\item
+  F. Seifart, J. Meyer, S. Grawunder, and L. Dentel, ``Reducing language
+  to rhythm: Amazonian Bora drummed language exploits speech rhythm for
+  long-distance communication,'' \emph{Royal Society Open Science},
+  vol.~5, 170354, 2018.
+  doi:\href{https://doi.org/10.1098/rsos.170354}{10.1098/rsos.170354}
+\item
+  T. Stern, ``Drum and Whistle Languages: An Analysis of Speech
+  Surrogates,'' \emph{American Anthropologist}, vol.~59, no. 3,
+  pp.~487--506, 1957.
+  doi:\href{https://doi.org/10.1525/aa.1957.59.3.02a00070}{10.1525/aa.1957.59.3.02a00070}
+\item
+  A. Rialland, ``Phonological and phonetic aspects of whistled
+  languages,'' \emph{Phonology}, vol.~22, no. 2, pp.~237--271, 2005.
+  doi:\href{https://doi.org/10.1017/S0952675705000552}{10.1017/S0952675705000552}
+\item
+  M. Carreiras, J. López, F. Rivero, and D. Corina, ``Neural processing
+  of a whistled language,'' \emph{Nature}, vol.~433, pp.~31--32, 2005.
+  doi:\href{https://doi.org/10.1038/433031a}{10.1038/433031a}
+\item
+  S. Hyland, ``Writing with Twisted Cords: The Inscriptive Capacity of
+  Andean Khipus,'' \emph{Current Anthropology}, vol.~58, no. 3,
+  pp.~412--419, 2017.
+  doi:\href{https://doi.org/10.1086/691682}{10.1086/691682}
+\item
+  J. Barnes, ``Evidentials in the Tuyuca Verb,'' \emph{International
+  Journal of American Linguistics}, vol.~50, no. 3, pp.~255--271, 1984.
+  doi:\href{https://doi.org/10.1086/465835}{10.1086/465835}
+\item
+  S. C. Levinson, \emph{Space in Language and Cognition: Explorations in
+  Cognitive Diversity}, Cambridge University Press, 2003.
+  doi:\href{https://doi.org/10.1017/CBO9780511613609}{10.1017/CBO9780511613609}
+\item
+  N. C. A. da Costa, ``On the theory of inconsistent formal systems,''
+  \emph{Notre Dame Journal of Formal Logic}, vol.~15, no. 4,
+  pp.~497--510, 1974.
+  doi:\href{https://doi.org/10.1305/ndjfl/1093891487}{10.1305/ndjfl/1093891487}
+\item
+  J. M. Abe, S. Akama, and K. Nakamatsu, \emph{Introduction to Annotated
+  Logics: Foundations for Paracomplete and Paraconsistent Reasoning},
+  Springer, 2015.
+  doi:\href{https://doi.org/10.1007/978-3-319-17912-4}{10.1007/978-3-319-17912-4}
+\item
+  P. Kanerva, ``Binary spatter-coding of ordered k-tuples,'' in
+  \emph{Artificial Neural Networks (ICANN 96)}, LNCS vol.~1112,
+  pp.~869--873, 1996.
+  doi:\href{https://doi.org/10.1007/3-540-61510-5_146}{10.1007/3-540-61510-5\_146}
+\item
+  B. R. Gaines, ``Stochastic Computing Systems,'' in \emph{Advances in
+  Information Systems Science}, vol.~2, pp.~37--172, 1969.
+  doi:\href{https://doi.org/10.1007/978-1-4899-5841-9_2}{10.1007/978-1-4899-5841-9\_2}
+\item
+  M. H. Escardó, ``Infinite sets that admit fast exhaustive search,'' in
+  \emph{Proceedings of the 22nd IEEE Symposium on Logic in Computer
+  Science (LICS)}, pp.~443--452, 2007.
+  doi:\href{https://doi.org/10.1109/LICS.2007.25}{10.1109/LICS.2007.25}
+\item
+  W. Maass, T. Natschläger, and H. Markram, ``Real-Time Computing
+  Without Stable States: A New Framework for Neural Computation Based on
+  Perturbations,'' \emph{Neural Computation}, vol.~14, no. 11,
+  pp.~2531--2560, 2002.
+  doi:\href{https://doi.org/10.1162/089976602760407955}{10.1162/089976602760407955}
+\item
+  E. Goto, ``The Parametron, a Digital Computing Element which Utilizes
+  Parametric Oscillation,'' \emph{Proceedings of the IRE}, vol.~47, no.
+  8, pp.~1304--1316, 1959.
+  doi:\href{https://doi.org/10.1109/JRPROC.1959.287195}{10.1109/JRPROC.1959.287195}
+\item
+  K. M. Fant and S. A. Brandt, ``NULL Convention Logic: A Complete and
+  Consistent Logic for Asynchronous Digital Circuit Synthesis,'' in
+  \emph{Proceedings of IEEE ASAP}, pp.~261--273, 1996.
+  doi:\href{https://doi.org/10.1109/ASAP.1996.542821}{10.1109/ASAP.1996.542821}
+\item
+  N. Takeuchi, Y. Yamanashi, and N. Yoshikawa, ``Energy efficiency of
+  adiabatic superconductor logic,'' \emph{Superconductor Science and
+  Technology}, vol.~28, no. 1, 015003, 2015.
+  doi:\href{https://doi.org/10.1088/0953-2048/28/1/015003}{10.1088/0953-2048/28/1/015003}
+\item
+  K. Y. Camsari, R. Faria, B. M. Sutton, and S. Datta, ``Stochastic
+  p-Bits for Invertible Logic,'' \emph{Physical Review X}, vol.~7, no.
+  3, 031014, 2017.
+  doi:\href{https://doi.org/10.1103/PhysRevX.7.031014}{10.1103/PhysRevX.7.031014}
+\item
+  W. A. Borders, A. Z. Pervaiz, S. Fukami, K. Y. Camsari, H. Ohno, and
+  S. Datta, ``Integer factorization using stochastic magnetic tunnel
+  junctions,'' \emph{Nature}, vol.~573, pp.~390--393, 2019.
+  doi:\href{https://doi.org/10.1038/s41586-019-1557-9}{10.1038/s41586-019-1557-9}
+\end{enumerate}
+
+\end{document}

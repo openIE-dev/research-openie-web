@@ -1,0 +1,1638 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+\documentclass[
+  10pt,
+]{article}
+\usepackage{xcolor}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{longtable,booktabs,array}
+\usepackage{caption}
+\captionsetup[table]{skip=6pt}
+\newcounter{none} % for unnumbered tables
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage{fontspec}
+\setmainfont{STIX Two Text}
+\setmonofont{Menlo}[Scale=0.85]
+\usepackage{xeCJK}
+\setCJKmainfont{Songti SC}
+\setCJKmonofont{Songti SC}
+\usepackage{microtype}
+\usepackage{etoolbox}
+\AtBeginEnvironment{longtable}{\footnotesize}
+\usepackage{xurl}
+\setlength{\emergencystretch}{3em}
+\hfuzz=8pt
+\sloppy
+\usepackage{unicode-math}
+\setmathfont{STIX Two Math}
+\usepackage{newunicodechar}
+\newunicodechar{→}{\ensuremath{\rightarrow}}
+\newunicodechar{∎}{\ensuremath{\blacksquare}}
+\newunicodechar{≠}{\ensuremath{\neq}}
+\newunicodechar{≈}{\ensuremath{\approx}}
+\newunicodechar{↔}{\ensuremath{\leftrightarrow}}
+\newunicodechar{≪}{\ensuremath{\ll}}
+\newunicodechar{≫}{\ensuremath{\gg}}
+\newunicodechar{↛}{\ensuremath{\nrightarrow}}
+\newunicodechar{・}{\textperiodcentered}
+\newunicodechar{⇒}{\ensuremath{\Rightarrow}}
+\newunicodechar{⇔}{\ensuremath{\Leftrightarrow}}
+\newunicodechar{∪}{\ensuremath{\cup}}
+\newunicodechar{∩}{\ensuremath{\cap}}
+\newunicodechar{⊂}{\ensuremath{\subset}}
+\newunicodechar{⊆}{\ensuremath{\subseteq}}
+\newunicodechar{∈}{\ensuremath{\in}}
+\newunicodechar{∉}{\ensuremath{\notin}}
+\newunicodechar{∃}{\ensuremath{\exists}}
+\newunicodechar{∀}{\ensuremath{\forall}}
+\newunicodechar{∧}{\ensuremath{\land}}
+\newunicodechar{∨}{\ensuremath{\lor}}
+\newunicodechar{¬}{\ensuremath{\neg}}
+\newunicodechar{≡}{\ensuremath{\equiv}}
+\newunicodechar{⊥}{\ensuremath{\perp}}
+\newunicodechar{⊕}{\ensuremath{\oplus}}
+\newunicodechar{⊗}{\ensuremath{\otimes}}
+\newunicodechar{≥}{\ensuremath{\geq}}
+\newunicodechar{≤}{\ensuremath{\leq}}
+\newunicodechar{⌈}{\ensuremath{\lceil}}
+\newunicodechar{⌉}{\ensuremath{\rceil}}
+\newunicodechar{⌊}{\ensuremath{\lfloor}}
+\newunicodechar{⌋}{\ensuremath{\rfloor}}
+\newunicodechar{⟨}{\ensuremath{\langle}}
+\newunicodechar{⟩}{\ensuremath{\rangle}}
+\newunicodechar{★}{\ensuremath{\bigstar}}
+\newunicodechar{✦}{\ensuremath{\bigstar}}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+% fallback for those not using the hyperref driver hyperxmp:
+\makeatletter
+\@ifundefined{xmpquote}{\newcommand{\xmpquote}[1]{#1}}{}
+\makeatother
+\hypersetup{
+  pdftitle={Computational RAID for Liquid Silicon: Capability-Sandboxed Striping{,} Escalating Quorums{,} Coded Linear Algebra{,} and Thermodynamic Scheme Selection Across Heterogeneous Hardware},
+  pdfauthor={David Charlot, Open Interface Engineering},
+  colorlinks=true,
+  linkcolor={blue},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={blue},
+  pdfcreator={LaTeX via pandoc}}
+
+\title{Computational RAID for Liquid Silicon: Capability-Sandboxed
+Striping, Escalating Quorums, Coded Linear Algebra, and Thermodynamic
+Scheme Selection Across Heterogeneous Hardware}
+\author{David Charlot, Open Interface Engineering}
+\date{3 December 2026. HTML:
+https://research.openie.dev/papers/computational-raid-liquid-silicon/}
+
+\begin{document}
+\maketitle
+
+{
+\setcounter{tocdepth}{2}
+\tableofcontents
+}
+\emph{3 December 2026. Companion Liquid track studies:
+\href{https://research.openie.dev/papers/liquid-language/}{Liquid
+Language (Study \#36)} ·
+\href{https://research.openie.dev/papers/sensory-channel-collapse-bci-intent/}{Sensory
+Channel Architecture (Study \#37)} ·
+\href{https://research.openie.dev/papers/liquid-silicon/}{From Virtual
+Silicon to Liquid Silicon}. Reproducible receipts:
+\href{https://research.openie.dev/data/liquid-raid/manifest.json}{/data/liquid-raid/manifest.json}.}
+
+Archival print editions:
+\href{https://research.openie.dev/pdfs/computational-raid-liquid-silicon.pdf}{HTML-to-PDF}
+·
+\href{https://research.openie.dev/pdfs/latex/computational-raid-liquid-silicon.pdf}{Typeset
+LaTeX PDF}
+(\href{https://research.openie.dev/pdfs/latex/computational-raid-liquid-silicon.tex}{.tex})
+·
+\href{https://research.openie.dev/tutorials/?lab=lab-25-ucb-v2-3-sensory-bci-raid-h66}{Guided
+Lab \#25} ·
+\href{https://research.openie.dev/replication/\#ucb-v2-3-sensory-bci-computational-raid-h66}{Replication
+Kit \#27} · Executable \texttt{UCB\ v2.3.0\ (@\ 3514d91)}
+\texttt{\#!{[}no\_std{]}} crate receipt:
+\href{https://research.openie.dev/data/computational-raid-conformance.json}{/data/computational-raid-conformance.json}
+(\texttt{6,203\ B}, \texttt{SHA-256\ 766253fe...},
+\texttt{BLAKE3\ b8664825...}) · Deterministic \& live cross-vendor
+receipts (\texttt{9\ /\ 9} files, SHA-256 verified via
+\texttt{-\/-verify-replay}):
+\href{https://research.openie.dev/data/liquid-raid/manifest.json}{/data/liquid-raid/manifest.json}
+(\texttt{sha256:\ 5f6b929907099915...}) · Live 3-vendor digests:
+\href{https://research.openie.dev/data/liquid-raid/live-cross-vendor-digests.json}{/data/liquid-raid/live-cross-vendor-digests.json}
+
+\begin{quote}
+\textbf{Governing principle --- Compute access is the product. A moat is
+not.} Across an estimated \textbf{\texttt{8.301\ billion}} people in
+mid-2026 (\texttt{UN\ WPP\ 2024}), billions of capable laptops,
+desktops, workstations, and edge modules sit idle or locked behind
+single-vendor software silos while centralized datacenters ration
+frontier inference behind hardware supply bottlenecks and
+\texttt{2.5\ kW}-per-server specialization. Open Interface Engineering
+builds \textbf{Computational RAID} so owned metal stays unconditionally
+with whoever owns it, deny-by-default capability sandboxes
+(\texttt{seL4} protection domains and \texttt{WASI} capsules) serve as
+the sole unit of scheduling rather than host root access, and
+fault-tolerant execution across rival chipmakers costs
+\textbf{\texttt{1.006×} to \texttt{1.503×}} single-run energy where
+algebraic verification or parity applies---rather than
+\textbf{\texttt{5.000×}} brute-force Byzantine replication.
+\end{quote}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Abstract}\label{abstract}
+
+Combining heterogeneous computers into a dependable, high-throughput
+pool has repeatedly failed at two opposite extremes: transparent Single
+System Image (\texttt{SSI}) kernels collapse when fine-grained page
+faults or systolic activations cross local-area interconnects
+\texttt{250×} to \texttt{14,124×} slower than on-package wires, while
+naive Byzantine fault tolerance (\texttt{BFT}) multiplies compute energy
+by \texttt{2f\ +\ 1} (\texttt{5.0×} at \(f = 2\)) and breaks entirely
+under \texttt{1–4\ ULP} cross-vendor floating-point drift. Conversely,
+cryptographic outsourcing (\texttt{FHE} and \texttt{zkML}) inflates
+prover energy by \textbf{\(10^3\times\) to \(10^5\times\)}, pricing
+everyday private computation out of reach.
+
+This study formalizes and empirically validates \textbf{Computational
+RAID for Liquid Silicon}: a capability-sandboxed discipline mapping
+classical storage-array redundancy concepts (\texttt{RAID\ 0},
+\texttt{RAID\ 1}, \texttt{RAID\ 5}, \texttt{RAID\ 6}, background
+\texttt{Scrub}, and \texttt{Hot\ Spare} failover) onto exact-integer
+computational morphisms (\(H_{\text{proc}} = 0\)). Replacing synthetic
+\texttt{TDP\ ×\ utilization} approximations (\texttt{Phase\ 0} telemetry
+upgrade) and fixture strings (\texttt{"mill-core-step-canonical"}) with
+\textbf{live multi-vendor hardware execution (\texttt{Phase\ 1})} across
+three physical silicon
+architectures---\textbf{\texttt{Apple\ M3\ Ultra}} (\texttt{arm64}
+macOS, rootless \texttt{IOReport} via \texttt{macmon\ pipe}),
+\textbf{\texttt{AMD\ Ryzen\ AI\ Max+\ 395}} (\texttt{x86\_64} Linux,
+\texttt{RAPL} \texttt{energy\_uj} + \texttt{amdgpu} hwmon), and
+\textbf{\texttt{Intel\ Core\ i9-13900H}} (\texttt{x86\_64} Linux,
+\texttt{RAPL} \texttt{energy\_uj})---all five evaluated workloads
+(\texttt{W1} canonical \texttt{(3,4,5)} and sustained \texttt{8}-triple
+Pythagorean Givens butterflies, \texttt{W2} \texttt{512×512}
+\texttt{int8}/ternary \texttt{GEMM}, \texttt{W3} \texttt{4096}-scale
+tiled \texttt{GEMM}, and \texttt{W4} \texttt{64}-token autoregressive
+decode) emit \textbf{100\% identical \texttt{SHA-256} and
+\texttt{BLAKE3} digests} across all three chipmakers while flipping
+energy winners by \textbf{\texttt{4.4×} to \texttt{6.0×}} across
+workload shapes. Across \textbf{\texttt{10,000} deterministic
+fault-injection trials per hypothesis (\texttt{H0} to \texttt{H4} plus
+Negative Control)}, escalating
+\texttt{Compare-3\ -\textgreater{}\ 3-of-5} quorums (\texttt{H0}) cut
+\texttt{Always-5} energy by \textbf{\texttt{39.90\%} homogeneous /
+\texttt{72.89\%} joule-sorted} (\texttt{0\ /\ 10,000} missed faults);
+Reed--Solomon \texttt{MDS} coded \texttt{GEMM} (\texttt{H1}) runs at
+\textbf{\texttt{0.301×} (\(K=8, N=12\)) and \texttt{0.400×}
+(\(K=4, N=8\))} of \texttt{5}-way mirror energy (\texttt{0\ /\ 10,000}
+missed Byzantine or erasure corruptions); post-commit secret-seed
+Freivalds checks (\texttt{H2}) catch \textbf{\texttt{10,000\ /\ 10,000}
+(\texttt{100\%})} nullspace-forged matrices that fool fixed-vector
+Huang--Abraham \texttt{ABFT} (\texttt{100\%} false accept) at
+\textbf{\texttt{1.0057×}} (\(n = 4096\)) single-run energy;
+capability-sized \texttt{LP} striping (\texttt{H3}) explains
+\texttt{mac-ssi}'s \texttt{40\ -\textgreater{}\ 22\ tok/s}
+\texttt{3}-node slowdown under loose capacity and saves
+\textbf{\texttt{45.02\%} energy (\texttt{2.53×} faster makespan)} over
+equal-split under tight deadlines; single-chip \texttt{1.5×} shocks
+(\texttt{H4}) obey the exact \(1 + 0.5/N\) pool bound
+(\textbf{\texttt{+10.00\%} at \(N = 5\)} vs.~\texttt{+50.0\%}
+single-chip, \texttt{100\%} digest invariance); and a \texttt{7}-step
+ordered policy compiler routes \textbf{\texttt{10,000\ /\ 10,000}}
+branchy parser/commit kernels strictly to
+\texttt{parity\_eligible\ =\ false}.
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Label
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Epistemic and telemetry scope
+(\texttt{measured\_j\ ⊥\ reported\_j\ ⊥\ est\_j\ ⊥\ unmetered})
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{Measured (Live Fleet)} & Reproducible Open Interface Engineering
+executions with cryptographic digests (\texttt{SHA-256} +
+\texttt{BLAKE3}). Hardware telemetry in this study belongs strictly to
+\texttt{reported\_j} (\texttt{macOS} rootless \texttt{IOReport} via
+\texttt{macmon\ pipe} on \texttt{Apple\ M3\ Ultra}; \texttt{Linux}
+\texttt{powercap} \texttt{intel-rapl:0/energy\_uj} and \texttt{amdgpu}
+hwmon on \texttt{AMD\ Zen\ 5} and \texttt{Intel\ Core\ i9-13900H}),
+never summed or conflated with external DC shunt \texttt{measured\_j}
+(\texttt{TI\ INA238} on \texttt{Jetson\ Thor}), \texttt{SPICE} model
+\texttt{est\_j}, or \texttt{unmetered} software replays. \\
+\textbf{Literature / Reported} & Peer-reviewed systems, fault-tolerance,
+or circuit measurements reported by external authors on their own
+testbeds (\texttt{uBFT}, \texttt{Chop\ Chop}, \texttt{Contagion},
+\texttt{HeteroMosaic}, \texttt{ParaVerser}, \texttt{MEEK},
+\texttt{CENTAUR}, \texttt{Occamy}). \\
+\textbf{Company-reported} & Vendor-disclosed silicon specifications,
+pricing, or rack envelopes (\texttt{Apple}, \texttt{AMD} /
+\texttt{Taalas}, \texttt{Marvell} / \texttt{Penguin\ Solutions}),
+explicitly flagging unverified informal claims where primary disclosures
+omit them. \\
+\textbf{Projection} & Analytical scaling bounds conditioned on stated
+parameters (such as \texttt{Apple\ M6} generational uplift or
+\texttt{UN\ WPP\ 2024} mid-2026 demographic denominators). \\
+\end{longtable}
+}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{1. Ownership, Capability Boundaries, and Forty Years of
+Single-System-Image
+Lessons}\label{ownership-capability-boundaries-and-forty-years-of-single-system-image-lessons}
+
+\subsubsection{1.1 Why Compute Access Beats Artificial Moats---and How
+Private Data Changes the Cost
+Equation}\label{why-compute-access-beats-artificial-moatsand-how-private-data-changes-the-cost-equation}
+
+Treating compute orchestration as a proprietary rent-extraction layer
+repeats the central mistake of cloud lock-in: users surrender custody of
+both their hardware and their private context to rent back batch
+endpoints. Under the Liquid Silicon architecture, \textbf{compute access
+is the product and a moat is not}:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Owned metal remains under local owner sovereignty.}
+  Participation in a household, lab, enterprise, or civic pool never
+  transfers root credentials or ambient \texttt{POSIX} filesystem
+  visibility. Every participant retains instantaneous unilateral
+  revocation (\texttt{revoke\_cdt\_and\_zeroize}).
+\item
+  \textbf{Deny-by-default capability sandboxes are the sole unit of
+  scheduling.} Work arrives only as bounded \texttt{64}-byte
+  \texttt{LIQB1}
+  (\href{https://research.openie.dev/papers/liquid-language/}{\texttt{/papers/liquid-language/}})
+  or \texttt{WAIOS-SLS-ZC1}
+  (\href{https://research.openie.dev/papers/liquid-silicon/}{\texttt{/papers/liquid-silicon/}})
+  morphisms executing inside \texttt{seL4} protection domains
+  (\texttt{perms\ =\ "r"} on input extents, zero ambient network
+  sockets) or deterministic \texttt{wasm32-wasip1} capsules.
+\item
+  \textbf{Candid private-data thermodynamics (\texttt{10\^{}3×–10\^{}5×}
+  cryptographic tax vs.~\texttt{\textasciitilde{}1.01×} local
+  verify-first).} When inputs are public or shared within an owner's
+  trusted local fleet (such as a studio's Macs and Linux workstations),
+  work shards freely across nodes via \texttt{MDS} parity or escalating
+  quorums. When inputs contain sensitive personal, clinical, or
+  \texttt{BCI} sensory state
+  (\href{https://research.openie.dev/papers/sensory-channel-collapse-bci-intent/}{\texttt{/papers/sensory-channel-collapse-bci-intent/}}),
+  outsourcing raw shards to untrusted third-party nodes leaks plaintext,
+  whereas wrapping dense \texttt{GEMM} inside Fully Homomorphic
+  Encryption (\texttt{FHE}) or zero-knowledge machine-learning proofs
+  (\texttt{zkML}) inflates energy and latency by \textbf{\(10^3\times\)
+  to \(10^5\times\)} {[}1{]}. Computational RAID states this boundary
+  plainly rather than hiding it: private workloads stay on
+  owner-controlled metal (using public weights or public Mill Cores
+  fetched via \texttt{CAS}) and rely on local
+  \texttt{\textasciitilde{}1.01×} Freivalds scrubbing or trusted-enclave
+  capability isolation rather than burning \texttt{10,000×} prover
+  joules on untrusted peers.
+\end{enumerate}
+
+\subsubsection{\texorpdfstring{1.2 Historical Audit: Nine
+Single-System-Image (\texttt{SSI}) and Pool Architectures
+(\texttt{1985–2026})}{1.2 Historical Audit: Nine Single-System-Image (SSI) and Pool Architectures (1985--2026)}}\label{historical-audit-nine-single-system-image-ssi-and-pool-architectures-19852026}
+
+Before designing a distributed compute pool, fifty years of
+operating-system history must be confronted honestly. Every system that
+tried to make separate computers pretend to share uniform nanosecond RAM
+over commodity wires hit the same physical wall; every system that
+endured respected explicit coupling boundaries:
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+System \& era
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Architectural mechanism
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Where it succeeded
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Why it stalled or where its physical boundary lies
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{\texttt{MOSIX}} (\texttt{1985–2018}) {[}2{]} & Kernel-level
+transparent UNIX/Linux process migration (\texttt{fork} + dynamic load
+balancing) & Coarse CPU-bound batch processes migrated cleanly across
+university clusters & Shared-memory threads, \texttt{mmap} regions, GPU
+contexts, and active \texttt{IPC} sockets pinned processes to their home
+node \\
+\textbf{\texttt{Sprite}} (\texttt{UC\ Berkeley}, \texttt{1988}) {[}3{]}
+& Shared network filesystem + process eviction/migration onto idle
+desktop workstations & Harvested idle workstation cycles with fast
+remote file caching & Every remote system call forwarded back to a home
+workstation, creating coordinator bottlenecks under I/O-heavy loads \\
+\textbf{\texttt{Amoeba}} (\texttt{1990}) {[}4{]} & Microkernel +
+cryptographic capability objects + shared rack processor pool & Clean
+capability security (\texttt{port\ +\ rights\ +\ random\ check\ field})
+and fast \texttt{RPC} & Required abandoning \texttt{POSIX} applications;
+lacked zero-copy accelerator memory or algebraic fault coding \\
+\textbf{\texttt{Plan\ 9}} (\texttt{Bell\ Labs}, \texttt{1990–1995})
+{[}5{]} & Per-process namespaces mounting remote \texttt{CPU}, storage,
+and device servers over \texttt{9P} & Survived conceptually into Linux
+namespaces and \texttt{WASI} by keeping distribution explicit & Never
+attempted sub-kernel tensor sharding, GPU working-set planning, or
+Byzantine silicon verification \\
+\textbf{\texttt{Kerrighed} / \texttt{OpenSSI}} (\texttt{2001–2010})
+{[}6{]} & Full single-Linux-kernel illusion (\texttt{PID}s,
+\texttt{IPC}, software page-fault \texttt{DSM}) & Ran unmodified
+multi-process scripts as one virtual machine & Collapsed under deep
+Linux kernel patch churn and \texttt{4\ KB} page-fault ping-pong
+(\texttt{false\ sharing}) across Ethernet \\
+\textbf{\texttt{SGI\ Altix}} (\texttt{NUMAlink}, \texttt{2003–2011}) &
+Proprietary hardware cache-coherent \texttt{ccNUMA} fabric spanning
+hundreds of sockets & Sub-microsecond remote cache-line loads for
+\texttt{HPC} shared-memory codes & Extreme proprietary fabric cost and
+\textbf{zero fault containment}: a single unrecoverable \texttt{ECC} or
+kernel fault crashed the entire multi-rack \texttt{SSI} \\
+\textbf{\texttt{HTCondor}} (\texttt{1988–present}) {[}7{]} & ClassAd
+capability matchmaking + whole-job checkpoint/migration over idle
+machines & \texttt{38}-year production longevity across national labs on
+coarse independent jobs & Schedules whole jobs (\texttt{minutes–hours}),
+not sub-second interactive inference or coded matrix tiles \\
+\textbf{\texttt{BOINC}} (\texttt{2004–present}) {[}8{]} & Planetary
+volunteer pool using redundant multi-host replication
+(\texttt{Compare-2/3}) & Validated untrusted consumer hardware pooling
+across millions of hosts & Restricted to embarrassingly parallel tasks;
+IEEE-754 float discrepancies forced fuzzy ad-hoc validators
+(\texttt{homogeneous\ redundancy}) \\
+\textbf{\texttt{mac-ssi}} (\texttt{OpenIE}, \texttt{2026},
+\texttt{Measured}) & \texttt{ssi\ run} whole-process dispatch;
+\texttt{ssi\ serve} Metal working-set shard planner (\texttt{75\%–93\%}
+\texttt{RAM}); \texttt{ssi-memory} \texttt{SIGBUS} \texttt{MOESI}
+\texttt{DSM}; \texttt{g52} single-node Metal engine & \texttt{608\ GB}
+\texttt{4}-Mac pool; \texttt{120B-Q3} at \textbf{\texttt{40\ tok/s}
+(\texttt{1}-node \texttt{M3\ Ultra})} \& \texttt{22\ tok/s}
+(\texttt{3}-node); \texttt{MOESI} \texttt{DSM} hardware-verified at
+\textbf{\texttt{177\ MB/s}}; \texttt{g52} \texttt{DSA} single-node
+kernel speed & Proved empirically that sharding a \texttt{66\ GB} model
+that fits inside \texttt{1} node across \texttt{3} nodes loses
+\textbf{\texttt{45\%} speed (\texttt{40\ -\textgreater{}\ 22\ tok/s})},
+and \texttt{177\ MB/s} \texttt{TCP} \texttt{DSM} sits
+\textbf{\texttt{14,124×} below} \texttt{2.5\ TB/s}
+\texttt{UltraFusion} \\
+\end{longtable}
+}
+
+The historical verdict is unambiguous: \textbf{\texttt{mac-ssi}'s
+\texttt{g52} single-node Metal engine and \texttt{ssi\ run} coarse
+placement succeed for the exact same physical reason \texttt{Plan\ 9},
+\texttt{HTCondor}, and \texttt{BOINC} succeeded, while naive 3-node
+pipeline sharding of a 1-node-resident model loses speed for the exact
+reason \texttt{Kerrighed} page-fault \texttt{DSM} stalled.} Interconnect
+physics forbids treating a \texttt{10\ GB/s} cable as
+\texttt{2,500\ GB/s} silicon.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{2. Computational RAID Matrix, Granularity Boundaries, and
+Freedom to
+Operate}\label{computational-raid-matrix-granularity-boundaries-and-freedom-to-operate}
+
+\subsubsection{2.1 Mapping Storage RAID onto Exact-Ring Computational
+Morphisms}\label{mapping-storage-raid-onto-exact-ring-computational-morphisms}
+
+Classical storage RAID (Patterson, Gibson, and Katz, 1988 {[}9{]})
+replaced single expensive mainframe disks with arrays of commodity
+drives governed by explicit striping, mirroring, parity, and scrubbing
+rules. Generalizing RAID from passive byte blocks to active
+\textbf{computational morphisms} \(y = F(x)\) requires one foundational
+prerequisite established in Liquid Silicon
+(\href{https://research.openie.dev/papers/liquid-silicon/}{\texttt{/papers/liquid-silicon/}}):
+\textbf{exact integer/rational rings (\(H_{\text{proc}} = 0\))} so that
+independent silicon vendors emit bit-identical outputs on identical
+inputs. Once \(H_{\text{proc}} = 0\) holds, six distinct
+\textbf{Computational RAID} levels emerge (\texttt{Figure\ 1}):
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Computational RAID Level
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Storage analog
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Compute mechanism over \(H_{\text{proc}} = 0\) morphisms
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Byzantine / straggler tolerance
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Nominal compute energy vs.~\texttt{1×} single run
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Eligible kernel class
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{\texttt{RAID\ 0}} · \emph{Capability \texttt{LP} Stripe} & Block
+striping & Partition independent tiles/batches \(x_i\) via linear
+program \(\min \sum x_i (e_{\text{comp},i} + e_{\text{move},i})\) s.t.
+\(x_i / r_i \le D\) & \(f = 0\) (deadline \& memory-spill accelerator;
+pair with \texttt{Scrub} or \texttt{RAID\ 5}) & \texttt{1.00×} local;
+\texttt{1.05×} under tight \(D\) (\texttt{45.0\%} below equal-split) &
+Data-parallel tiles, batch prefill, or models exceeding single-host
+working set (\(W_{\text{mem}} > M_1\)) \\
+\textbf{\texttt{RAID\ 1}} · \emph{Escalating Quorum} & Disk mirroring &
+\texttt{Compare-3} across 3 distinct vendors; escalate to
+\texttt{3-of-5} (\texttt{resolve\_bft\_quorum\_5}) only on digest
+mismatch & Heals \(f = 2\) arbitrary/colluding Byzantine faults
+(\texttt{2f\ +\ 1\ =\ 5} pool) & \textbf{\texttt{3.005×}}
+(\texttt{39.9\%} homo / \textbf{\texttt{72.9\%} hetero} cut
+vs.~\texttt{5.0×} \texttt{Always-5}) & \textbf{Universal} across all
+deterministic kernels, including branchy parsers,
+\texttt{SAT}/\texttt{LRAT} gates, and \texttt{seL4} commits \\
+\textbf{\texttt{RAID\ 5}} · \emph{\texttt{MDS} Coded Parity} &
+Single/multi-parity stripes & Systematic Reed--Solomon / Cauchy
+\texttt{MDS} row-block coding \(N = K + 2f\) over
+\(\mathbb{F}_{2^{61}-1}\) {[}10, 11{]} + Berlekamp--Welch decode
+{[}12{]} & Heals \(f\) unknown Byzantine corruptions \textbf{or} \(2f\)
+straggler erasures in \texttt{0} retries & \textbf{\texttt{1.503×}}
+(\(K=8,N=12\)) to \textbf{\texttt{2.002×}} (\(K=4,N=8\)) at \(f = 2\) &
+Linear and bilinear operators (\texttt{int8} / ternary \texttt{GEMM},
+convolutions, \texttt{KV} projections; \(\deg = 1\)) \\
+\textbf{\texttt{RAID\ 6}} · \emph{Lagrange \texttt{LCC}} &
+Dual/generalized polynomial parity & \texttt{Lagrange\ Coded\ Computing}
+{[}13{]} evaluating degree-\(\deg\) polynomial \(F\) at
+\(N \ge (K-1)\deg + S + 2A + 1\) points & Heals \(A\) Byzantine
+adversaries \textbf{and} \(S\) stragglers simultaneously &
+\textbf{\texttt{2.750×}} at \(K=4, \deg=2, A=2, S=0\) (\(N = 11\)) &
+Bounded-degree polynomial kernels (\(\deg = 2\) quadratic norm /
+bilinear forms; switches to \texttt{RAID\ 1} at \(\deg \ge 3\)) \\
+\textbf{\texttt{Scrub}} · \emph{Secret-Seed Freivalds} & Background
+media scrub & Single worker computes \(C = AB\); verifier checks
+\(A(Br^{(t)}) \equiv Cr^{(t)} \pmod{2^{61}-1}\) for \(2f+1\) post-commit
+secret seeds {[}14{]} & Catches \textbf{any} forged matrix with
+probability \(1 - (2^{61}-1)^{-(2f+1)}\), escalating on failure &
+\textbf{\texttt{1.0057×}} (\(n = 4096\)) to \textbf{\texttt{1.031×}}
+(\(n = 512\)) at \(p_{\text{fault}} = 10^{-3}\) & Asymmetric
+compute-heavy verification-cheap tasks (\texttt{GEMM},
+\texttt{SAT}-\textgreater{}\texttt{LRAT},
+synthesis-\textgreater{}\texttt{CEGIS} witness check) \\
+\textbf{\texttt{Hot\ Spare}} · \emph{\texttt{CAS} Replay \& Shield} &
+Standby spare drive rebuild & Content-addressed \texttt{BLAKE3}
+\texttt{WAIOS-SLS-ZC1} extents (\texttt{2.92\ ns} bind) +
+\(1 + (\alpha - 1)/N\) heterogeneous pool substitution & Instantaneous
+state-free failover across \texttt{ARM64} and \texttt{x86\_64} nodes &
+\texttt{0} standby compute; \texttt{1\ +\ 0.5/N} fleet variance shield &
+Stateless/checkpointed Mill Cores, solidified \texttt{SLS} skills, and
+disaggregated \texttt{WLIQKV01} caches \\
+\end{longtable}
+}
+
+\IfFileExists{fig/raid-compute-taxonomy-and-granularity.png}{\includegraphics[width=0.95\linewidth,height=\textheight,keepaspectratio]{fig/raid-compute-taxonomy-and-granularity.png}}{\emph{[Figure: fig/raid-compute-taxonomy-and-granularity.png]}}
+
+\subsubsection{\texorpdfstring{2.2 Four-Level Coupling Granularity
+Principle
+(\texttt{Instruction\ /\ Kernel\ /\ Function\ /\ Program})}{2.2 Four-Level Coupling Granularity Principle (Instruction / Kernel / Function / Program)}}\label{four-level-coupling-granularity-principle-instruction-kernel-function-program}
+
+Whether a Computational RAID primitive wins or regresses is governed by
+the ratio of arithmetic work to interconnect transfer across four
+physical granularities:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Level 1 --- Instruction / Cache-Line / Page-Fault \texttt{DSM}
+  (\texttt{\textless{}\ 1\ ns} compute vs.~\texttt{10–200\ µs} wire
+  fault):} An \texttt{Apple\ M3\ Ultra} moves data across its on-package
+  \texttt{UltraFusion} interposer at \textbf{\texttt{2,500\ GB/s}}
+  (\texttt{2.5\ TB/s}). A direct \texttt{Thunderbolt\ 5} (\texttt{TB5})
+  cable delivers \texttt{80\ Gbps} (\textbf{\texttt{10\ GB/s} each
+  way}---a \textbf{\texttt{250×} bandwidth cliff}), \texttt{USB4}
+  (\texttt{30\ Gbps}) delivers \textbf{\texttt{3.75\ GB/s}}
+  (\texttt{667×} cliff), and \texttt{mac-ssi}'s \texttt{SIGBUS}
+  \texttt{MOESI} page-fault \texttt{DSM} over \texttt{IP}/\texttt{TCP}
+  achieves \textbf{\texttt{177\ MB/s}} (\textbf{\texttt{14,124×} below
+  \texttt{UltraFusion}}). Consequently, instruction-level fault
+  tolerance belongs strictly on-die via \texttt{6}-channel \texttt{RRNS}
+  moduli \(\{241, 247, 251, 253, 255, 256\}\)
+  (\href{https://research.openie.dev/papers/liquid-silicon/}{\texttt{/papers/liquid-silicon/}}),
+  never over network sockets.
+\item
+  \textbf{Level 2 --- Coarse Operator Kernel
+  (\texttt{n\ \textgreater{}=\ 4096} \texttt{GEMM} Tile or
+  Capacity-Spill Layer):} An \(n \times n\) \texttt{GEMM} performs
+  \(2n^3\) operations over \(3n^2\) bytes (\(O(n)\) arithmetic
+  intensity). Sharding across \texttt{TB5} or \texttt{USB4} loses speed
+  and energy whenever the model already fits inside one host's GPU
+  working set (\texttt{mac-ssi} \texttt{120B-Q3}
+  \texttt{40\ -\textgreater{}\ 22\ tok/s}), but wins decisively when
+  either \textbf{memory capacity spills} (\(W_{\text{mem}} > M_1\), such
+  as \texttt{400B–600B} models across \texttt{608\ GB}) or a
+  \textbf{tight latency deadline} (\(D < W / r_1\)) requires parallel
+  tile throughput paired with \texttt{Scrub} (\texttt{Freivalds}) or
+  \texttt{RAID\ 5} (\texttt{MDS} parity).
+\item
+  \textbf{Level 3 --- Capability Function / Skill Morphism
+  (\texttt{LIQB1} / \texttt{WAIOS-SLS-ZC1} Sandbox):} Self-contained
+  morphisms (\texttt{64\ B} to \texttt{256\ KB} inputs, \texttt{32\ B}
+  \texttt{BLAKE3} receipts) executing inside \texttt{seL4} protection
+  domains or \texttt{WASI} capsules represent the \textbf{primary sweet
+  spot} for \texttt{RAID\ 1} escalating quorums, \(K = 4\) speculative
+  continuations, and \texttt{Hot\ Spare} cross-ISA replay.
+\item
+  \textbf{Level 4 --- Whole Program / Batch Workunit (\texttt{ssi\ run},
+  \texttt{HTCondor}, \texttt{BOINC}):} Zero mid-execution network
+  barriers; whole-job placement onto the lowest-energy idle host incurs
+  near-zero interconnect overhead.
+\end{enumerate}
+
+\subsubsection{\texorpdfstring{2.3 Freedom-to-Operate (\texttt{FTO})
+Boundary: Storage/Server \texttt{RAIS} vs.~Algebraic Coded
+Compute}{2.3 Freedom-to-Operate (FTO) Boundary: Storage/Server RAIS vs.~Algebraic Coded Compute}}\label{freedom-to-operate-fto-boundary-storageserver-rais-vs.-algebraic-coded-compute}
+
+Clear technical and legal demarcation separates storage/appliance server
+redundancy from algebraic Computational RAID:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Storage and virtual-server appliance redundancy
+  (\texttt{RAIS}):} Granted patent \texttt{US\ 12,710,880\ B2} and
+  continuation \texttt{US\ 2026/0377069\ A1} assigned to \emph{Deeply
+  Human Inc.} (``Redundant Array of Independent Servers'') address
+  distributing and reconstructing \textbf{stored data blocks,
+  virtual-server state volumes, and storage-controller parity stripes}
+  across network-attached server appliances as a hardware/storage
+  failover substitute for disk-level RAID.
+\item
+  \textbf{Algebraic Computational RAID on exact-ring morphisms:} None of
+  the primitives in this study stripe passive disk volumes or
+  virtual-machine block images. Instead, Computational RAID rests
+  directly on \textbf{decades-old public-domain mathematical computer
+  science}: randomized polynomial-identity matrix verification
+  (\texttt{Freivalds}, \texttt{1979} {[}14{]}), finite-field polynomial
+  interpolation and error-locator decoding (\texttt{Reed\ \&\ Solomon},
+  \texttt{1960} {[}10{]}; \texttt{Berlekamp\ \&\ Welch}, \texttt{1986}
+  {[}12{]}), matrix checksum \texttt{ABFT} (\texttt{Huang\ \&\ Abraham},
+  \texttt{1984} {[}15{]}), MDS coded distributed linear algebra
+  (\texttt{Lee\ et\ al.}, \texttt{2018} {[}11{]}),
+  \texttt{Lagrange\ Coded\ Computing} (\texttt{Yu\ et\ al.},
+  \texttt{2019} {[}13{]}), and formally verified capability microkernels
+  (\texttt{seL4}, \texttt{Klein\ et\ al.}, \texttt{2009} {[}16{]}).
+  Operating over stateless capability-bounded morphisms with
+  \texttt{BLAKE3} receipt verification and Landauer energy scheduling
+  occupies an orthogonal, prior-art-grounded mathematical domain.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{3. Thermodynamic Selection Rule, Crossover Inequalities, and
+the 7-Step Policy
+Compiler}\label{thermodynamic-selection-rule-crossover-inequalities-and-the-7-step-policy-compiler}
+
+\subsubsection{\texorpdfstring{3.1 Landauer Multiple Objective
+(\texttt{Equations\ 1–2}) and Three Exact Crossover
+Inequalities}{3.1 Landauer Multiple Objective (Equations 1--2) and Three Exact Crossover Inequalities}}\label{landauer-multiple-objective-equations-12-and-three-exact-crossover-inequalities}
+
+To rank fault-tolerance schemes without arbitrary heuristics, every
+candidate scheme \(s\) that satisfies the target fault/straggler
+contract \((f, S)\) and confidentiality boundary \(\mathcal{C}\) is
+priced by its dimensionless \textbf{Landauer Multiple} \(\Lambda_s\)
+relative to the \texttt{CODATA\ 2022} room-temperature (\texttt{300\ K})
+thermodynamic bit-commitment floor
+(\(k_B T_{\text{amb}} \ln 2 = 2.870979\text{ zJ/bit}\)) {[}17{]}:
+
+\[\Lambda_s = \frac{E_s}{B \cdot k_B T_{\text{amb}} \ln 2} \tag{1}\]
+
+where \(B\) denotes the number of useful output bits committed to the
+caller and \(E_s\) is the total expected energy of scheme \(s\) within a
+single homogeneous telemetry class (\texttt{measured\_j},
+\texttt{reported\_j}, or \texttt{est\_j}). Among valid schemes
+\(\mathcal{S}_{\text{valid}}(f, S, \mathcal{C})\) meeting residual
+undetected-fault ceiling \(\varepsilon_{\text{accept}}\) and latency
+deadline \(D\), the optimal scheme \(s^*\) solves:
+
+\[s^* = \arg\min_{s \in \mathcal{S}_{\text{valid}}(f, S, \mathcal{C})} \Lambda_s \quad \text{subject to} \quad P_{\text{undetected}}(s) \le \varepsilon_{\text{accept}}, \quad T_{\text{makespan}}(s) \le D \tag{2}\]
+
+Evaluating Equation \texttt{(2)} yields \textbf{three closed-form
+crossover inequalities}
+(\texttt{/data/liquid-raid/policy-compiler-and-landauer.json}):
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Inequality 1 --- Verify-First (\texttt{Scrub}) dominates Coded
+  Parity (\texttt{RAID\ 5}) whenever cheap asymmetric verification
+  exists:}
+  \[E_{\text{single}} + (2f + 1)E_{\text{verify}} + p_{\text{fault}} E_{\text{recover}} < \frac{K + 2f}{K} E_{\text{single}} + E_{\text{encode}} + p_{\text{fault}} E_{\text{decode}}\]
+  For \(n \times n\) \texttt{GEMM} at \(n = 4096\), \(f = 2\), and
+  \(p_{\text{fault}} = 10^{-3}\), \((2f+1) = 5\) Freivalds checks cost
+  \(\frac{15}{4096} E_{\text{single}} = 0.00366 E_{\text{single}}\) plus
+  \(0.002 E_{\text{single}}\) expected recovery =
+  \textbf{\texttt{1.0057×}}, beating \(K = 8, N = 12\) \texttt{MDS}
+  (\texttt{1.503×}) by \textbf{\texttt{33.1\%}} and static
+  \texttt{5}-way mirroring (\texttt{5.000×}) by
+  \textbf{\texttt{79.89\%}}.
+\item
+  \textbf{Inequality 2 --- Coded Parity (\texttt{RAID\ 5} /
+  \texttt{RAID\ 6} \texttt{LCC}) dominates Escalating Mirror
+  (\texttt{RAID\ 1}) when verification requires re-evaluation and
+  polynomial degree \(\deg\) is small:}
+  \[\frac{(K - 1)\deg + S + 2f + 1}{K} E_{\text{single}} + E_{\text{codec}} < \Bigl(3 + 2\bigl(1 - (1 - p_{\text{fault}})^3\bigr)\Bigr) E_{\text{single}}\]
+  When no sub-cubic verifier exists (for example, matrix-vector streams
+  or multi-layer polynomial blocks where output check equals full
+  evaluation), linear \texttt{MDS}
+  (\(\deg = 1, S = 0, f = 2 \implies (K+4)/K = 1.50\times\text{–}2.00\times\))
+  and quadratic \texttt{LCC}
+  (\(\deg = 2, K = 4, f = 2 \implies 11/4 = 2.75\times\)) beat
+  \texttt{Compare-3\ -\textgreater{}\ 5} (\texttt{3.005×}), whereas
+  cubic or higher polynomials
+  (\(\deg \ge 3 \implies 14/4 = 3.50\times > 3.005\times\)) and
+  non-polynomial branches cross over to \textbf{\texttt{RAID\ 1}
+  Escalating Mirror}.
+\item
+  \textbf{Inequality 3 --- Capability \texttt{LP} Striping
+  (\texttt{RAID\ 0}) activates solely on capacity spill or tight
+  deadlines:}
+  \[\text{Stripe to node } i > 1 \iff \bigl(W_{\text{mem}} > M_1\bigr) \;\lor\; \left(\frac{W}{r_1} > D\right), \quad x^* = \arg\min_{x \ge 0} \sum_{i=1}^{m} x_i (e_{\text{comp},i} + e_{\text{move},i}) \;\;\text{s.t.}\;\; \frac{x_i}{r_i} \le D,\; \sum_{i=1}^{m} x_i = W\]
+  Because
+  \(\sum_i (x_i / W)(e_{\text{comp},i} + e_{\text{move},i}) \ge \min_i e_{\text{comp},i}\),
+  striping across remote links with \(e_{\text{move},i} > 0\)
+  \textbf{never} lowers unconstrained energy when node \(1\) already
+  holds the lowest \(e_{\text{comp},1}\) and meets deadline \(D\).
+\end{enumerate}
+
+\subsubsection{\texorpdfstring{3.2 Seven-Step Ordered Policy Compiler
+(\texttt{Contract\ -\textgreater{}\ Energy\ -\textgreater{}\ Latency\ -\textgreater{}\ Supply})}{3.2 Seven-Step Ordered Policy Compiler (Contract -\textgreater{} Energy -\textgreater{} Latency -\textgreater{} Supply)}}\label{seven-step-ordered-policy-compiler-contract---energy---latency---supply}
+
+The runtime compiles every \texttt{.liq} or \texttt{WAIOS-SLS-ZC1}
+kernel descriptor through a deterministic \texttt{7}-step lexicographic
+pipeline enforcing strict priority order
+(\textbf{\texttt{1.\ Contract\ \&\ Capabilities\ -\textgreater{}\ 2.\ Energy\ -\textgreater{}\ 3.\ Latency\ -\textgreater{}\ 4.\ Supply}}):
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Step 1 (\texttt{Contract\ /\ Capability\ Gate}):} Verify
+  explicit \texttt{seL4} \texttt{CapDL} or \texttt{WASI} resource
+  bounds; refuse ambient \texttt{POSIX} authority immediately
+  (\texttt{admitted\ =\ false}).
+\item
+  \textbf{Step 2 (\texttt{Exact-Ring\ Determinism\ Gate}):} Check
+  \(H_{\text{proc}} = 0\). Floating-point kernels with \texttt{ULP}
+  associativity drift cannot use exact cross-vendor hash voting and are
+  pinned to single-architecture execution or interval bounds
+  (\href{https://research.openie.dev/papers/numeric-regime-reconciliation/}{\texttt{/papers/numeric-regime-reconciliation/}}).
+\item
+  \textbf{Step 3 (\texttt{Confidentiality\ Gate}):} If inputs carry
+  private/sensitive tags, forbid untrusted external sharding; select
+  local owned-metal \texttt{Scrub} (\texttt{\textasciitilde{}1.01×})
+  unless an explicit \texttt{FHE}/\texttt{zkML} budget
+  (\(10^3\text{–}10^5\times\)) is authorized.
+\item
+  \textbf{Step 4
+  (\texttt{Algebraic\ Linearity\ \&\ Parity-Eligibility\ Gate}):}
+  Inspect AST branch entropy and polynomial degree. Any data-dependent
+  branch (\texttt{if}, clamp, lookup-table control flow, tokenizer
+  merge, \texttt{SAT}/\texttt{LRAT} step) forces
+  \textbf{\texttt{parity\_eligible\ =\ false}}, excluding
+  \texttt{RAID\ 5} and \texttt{RAID\ 6} unconditionally.
+\item
+  \textbf{Step 5 (\texttt{Landauer\ Energy\ Minimization}):} Among all
+  schemes surviving Steps 1--4, pick \(s^*\) minimizing \(\Lambda_s\)
+  (\texttt{Scrub} \(<\) \texttt{MDS} \(<\) \texttt{deg-2\ LCC} \(<\)
+  \texttt{Escalating\ Compare-3-\textgreater{}5} \(<\)
+  \texttt{Static\ Always-5}).
+\item
+  \textbf{Step 6 (\texttt{Deadline\ LP\ Striping}):} Solve Inequality 3
+  (\texttt{solve\_capability\_lp}), waking remote nodes strictly in
+  ascending order of \(e_{\text{comp},i} + e_{\text{move},i}\) only
+  until \(D\) and \(M_i\) close.
+\item
+  \textbf{Step 7
+  (\texttt{Multi-Vendor\ Supply\ \&\ Hot-Spare\ Diversity}):} Assign
+  distinct silicon vendors (\texttt{Apple}, \texttt{AMD},
+  \texttt{Intel}, \texttt{NVIDIA}, \texttt{Qualcomm}) to independent
+  quorum slots so no correlated microarchitectural erratum or
+  single-chip supply shock compromises the pool.
+\end{enumerate}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{\texorpdfstring{4. Live Three-Vendor Hardware Execution
+(\texttt{Phase\ 0} Telemetry \& \texttt{Phase\ 1}
+Digests)}{4. Live Three-Vendor Hardware Execution (Phase 0 Telemetry \& Phase 1 Digests)}}\label{live-three-vendor-hardware-execution-phase-0-telemetry-phase-1-digests}
+
+\subsubsection{\texorpdfstring{4.1 Replacing
+\texttt{TDP\ ×\ Utilization} (\texttt{Phase\ 0}) and Fixture Strings
+(\texttt{Phase\ 1}) on Live Fleet
+Metal}{4.1 Replacing TDP × Utilization (Phase 0) and Fixture Strings (Phase 1) on Live Fleet Metal}}\label{replacing-tdp-utilization-phase-0-and-fixture-strings-phase-1-on-live-fleet-metal}
+
+Prior preliminary cluster estimates often approximated energy via
+\texttt{TDP\ ×\ utilization} and tested standalone
+\texttt{\#!{[}no\_std{]}} quorum combinators in \texttt{ucb-silicon} on
+deterministic fixture strings (\texttt{"mill-core-step-canonical"}). To
+close both gaps simultaneously:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{\texttt{Phase\ 0} (Rootless Hardware Counter Telemetry):} On
+  \texttt{macOS\ arm64}, our harness streams \texttt{100\ ms}
+  \texttt{IOReport} hardware energy telemetry rootlessly via
+  \texttt{macmon\ pipe} (\texttt{chip\_power}, \texttt{cpu\_power},
+  \texttt{gpu\_power}, \texttt{sys\_power} -\textgreater{}
+  \texttt{reported\_j}). On \texttt{Linux\ x86\_64}, it reads exact
+  hardware package microjoule counters before and after kernel execution
+  from \texttt{/sys/class/powercap/intel-rapl:0/energy\_uj} alongside
+  \texttt{25\ ms} \texttt{/sys/class/hwmon/*/power1\_average}
+  \texttt{amdgpu} telemetry (\texttt{reported\_j}), cleaning up all
+  temporary compilation artifacts in \texttt{/tmp} upon exit.
+\item
+  \textbf{\texttt{Phase\ 1} (Live Three-Vendor \texttt{W1}--\texttt{W4}
+  Execution \& Quorum):} On \texttt{2026-12-03\ UTC}, identical C11
+  integer kernels (\texttt{-O3}, native \texttt{ARM64\ NEON} on
+  \texttt{Apple\ clang\ 21.0.0} vs.~\texttt{x86\_64\ AVX2} on
+  \texttt{Ubuntu\ clang\ 21.1.8}) executed live over \texttt{SSH} across
+  three physical machines from three rival silicon vendors
+  (\texttt{/data/liquid-raid/live-cross-vendor-digests.json}):
+
+  \begin{enumerate}
+  \def\labelenumi{\arabic{enumi}.}
+  \tightlist
+  \item
+    \textbf{Vendor 1 (\texttt{Apple}):}
+    \texttt{Davids-Mac-Studio-M3-Ultra-256GB.local}
+    (\texttt{Darwin\ 27.2.0\ arm64}, \textbf{\texttt{Apple\ M3\ Ultra}},
+    \texttt{256\ GiB} \texttt{UMA}).
+  \item
+    \textbf{Vendor 2 (\texttt{AMD}):} \texttt{framework-128gb-0001}
+    (\texttt{Linux\ 7.0.0-44-generic\ x86\_64},
+    \textbf{\texttt{AMD\ Ryzen\ AI\ Max+\ 395\ w/\ Radeon\ 8060S}},
+    \texttt{128\ GiB}).
+  \item
+    \textbf{Vendor 3 (\texttt{Intel}):} \texttt{djc-asus-rog}
+    (\texttt{Linux\ 7.0.0-43-generic\ x86\_64},
+    \textbf{\texttt{13th\ Gen\ Intel\ Core\ i9-13900H}}).
+  \end{enumerate}
+\end{itemize}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Live Workload (\texttt{Phase\ 1})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\texttt{Apple\ M3\ Ultra} (\texttt{arm64} \texttt{IOReport}
+\texttt{reported\_j})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\texttt{AMD\ Ryzen\ AI\ Max+\ 395} (\texttt{x86\_64} \texttt{RAPL}
+\texttt{reported\_j})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\texttt{Intel\ Core\ i9-13900H} (\texttt{x86\_64} \texttt{RAPL}
+\texttt{reported\_j})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Live 3-Vendor Identical \texttt{BLAKE3} \& \texttt{SHA-256}
+(\texttt{0}-Bit Drift)
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{\texttt{W1} Canonical \texttt{(3,4,5)} Butterfly}
+(\texttt{dim\ =\ 4096}, \texttt{12} layers, \texttt{32\ KB}) &
+\textbf{\texttt{0.027\ ms}} (\texttt{0.0028\ J} \texttt{reported\_j}) &
+\texttt{0.095\ ms} (\texttt{0.0888\ J} \texttt{reported\_j}) &
+\texttt{0.075\ ms} (\texttt{0.1182\ J} \texttt{reported\_j}) &
+\texttt{BLAKE3}: \texttt{bd46d6925ab260c7...} · \texttt{SHA-256}:
+\texttt{e9a284015ea76a99...} (\textbf{3/3 + Python Exact}) \\
+\textbf{\texttt{W1} Sustained \texttt{8}-Triple Butterfly}
+(\texttt{dim\ =\ 4096}, \texttt{25,000} chained passes) &
+\textbf{\texttt{906.69\ ms}} (\textbf{\texttt{99.31\ J}},
+\texttt{3.97\ mJ/pass}) & \texttt{5,737.56\ ms} (\texttt{331.15\ J},
+\texttt{13.25\ mJ/pass}) & \texttt{5,509.07\ ms} (\texttt{307.61\ J},
+\texttt{12.30\ mJ/pass}) & \texttt{BLAKE3}: \texttt{8211a656f4e2e71d...}
+· \texttt{SHA-256}: \texttt{572ddcff86c5ac60...} (\textbf{3/3 Exact}) \\
+\textbf{\texttt{W2} \texttt{Int8\ ×\ Ternary\ GEMM}}
+(\texttt{n\ =\ 512}, \texttt{160} passes, \texttt{1.05\ MB}) &
+\textbf{\texttt{360.31\ ms}} (\textbf{\texttt{37.65\ J}},
+\textbf{\texttt{0.235\ J/GEMM}}) & \texttt{2,822.83\ ms}
+(\texttt{224.79\ J}, \texttt{1.405\ J/GEMM}) & \texttt{3,092.31\ ms}
+(\texttt{105.98\ J}, \texttt{0.662\ J/GEMM}) & \texttt{BLAKE3}:
+\texttt{b65079d3e187634f...} · \texttt{SHA-256}:
+\texttt{97727dd81e7eefdd...} (\textbf{3/3 Exact}) \\
+\textbf{\texttt{W3} Tiled \texttt{Int8\ ×\ Ternary\ GEMM}}
+(\texttt{512\ ×\ 4096\ ×\ 4096} tile, \texttt{2} passes,
+\texttt{8.39\ MB}) & \textbf{\texttt{391.41\ ms}}
+(\textbf{\texttt{37.33\ J}}, \textbf{\texttt{18.66\ J/tile}}) &
+\texttt{2,129.22\ ms} (\texttt{130.59\ J}, \texttt{65.30\ J/tile}) &
+\texttt{2,478.74\ ms} (\texttt{109.73\ J}, \texttt{54.86\ J/tile}) &
+\texttt{BLAKE3}: \texttt{b607557df922a974...} · \texttt{SHA-256}:
+\texttt{f15262d9b22491bf...} (\textbf{3/3 Exact}) \\
+\textbf{\texttt{W4} \texttt{64}-Token Mill-Core Decode}
+(\texttt{d\ =\ 512}, \texttt{vocab\ =\ 4096}, \texttt{120} streams =
+\texttt{7,680} tok) & \texttt{8,981.39\ ms} (\texttt{922.39\ J},
+\texttt{120.1\ mJ/tok}) & \texttt{5,761.30\ ms} (\texttt{363.51\ J},
+\texttt{47.3\ mJ/tok}) & \textbf{\texttt{5,167.70\ ms}}
+(\textbf{\texttt{209.30\ J}}, \textbf{\texttt{27.3\ mJ/tok}}) &
+\texttt{BLAKE3}: \texttt{18db1da15ca03b7f...} · \texttt{SHA-256}:
+\texttt{de87a83f8651ec3a...} (\textbf{3/3 Exact}, tokens
+\texttt{{[}8,7,7,0,0,9,8,12...{]}}) \\
+\end{longtable}
+}
+
+Two empirical results stand out immediately (\texttt{Figure\ 2}):
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Real 3-vendor \texttt{3-of-4} (\(f = 1\)) and \texttt{3-of-5}
+  (\(f = 2\)) quorum closure (\texttt{10,000\ /\ 10,000} trials):}
+  Because \texttt{Apple}, \texttt{AMD}, and \texttt{Intel} independently
+  produce identical \texttt{256}-bit digests across all five workloads
+  (and \texttt{W1} matches an independent pure-Python reference
+  lane-for-lane:
+  \texttt{{[}497,\ 2661,\ -3975,\ 12552,\ -44752,\ -1273,\ -17272,\ 71496{]}}),
+  feeding those three live physical vendor digests directly into
+  \texttt{resolve\_bft\_quorum\_4} (\texttt{3} live vendors + \texttt{1}
+  Byzantine fault) and \texttt{resolve\_bft\_quorum\_5} (\texttt{3} live
+  vendors + \texttt{2} simultaneous colluding or independent Byzantine
+  faults) heals \textbf{\texttt{10,000\ /\ 10,000} (\texttt{100.0\%})}
+  random slot permutations while refusing \texttt{100\%} of
+  \texttt{2-of-4} splits and \texttt{2-of-5} three-fault breaches.
+\item
+  \textbf{Live proof that Peak \texttt{TOPS} fails across workload
+  shapes:} \texttt{Apple\ M3\ Ultra} dominates SIMD-vectorizable
+  \texttt{GEMM} and \texttt{4096}-wide butterfly workloads
+  (\texttt{W1}--\texttt{W3}) by \textbf{\texttt{5.4×} to \texttt{7.8×}
+  wall speed} and \textbf{\texttt{3.3×} to \texttt{6.0×} lower
+  \texttt{reported\_j}} (\texttt{0.235\ J} vs.~\texttt{1.405\ J} on
+  \texttt{W2}). Yet on \texttt{W4}---a strictly single-core serial
+  autoregressive loop bottlenecked by \texttt{64}-bit truncating integer
+  division---high-boost \texttt{x86\_64} cores
+  (\texttt{Intel\ Core\ i9-13900H} at \textbf{\texttt{209.30\ J}} and
+  \texttt{AMD\ Ryzen\ AI\ Max+\ 395} at \textbf{\texttt{363.51\ J}})
+  beat \texttt{M3\ Ultra} (\texttt{922.39\ J}, where keeping a
+  \texttt{32}-core \texttt{256\ GB} \texttt{UMA} package awake for one
+  scalar thread burns \texttt{\textasciitilde{}102.7\ W} chip power) by
+  \textbf{\texttt{4.41×} and \texttt{2.54×} lower \texttt{reported\_j}}.
+  Only live workload-indexed \texttt{reported\_j} / \texttt{measured\_j}
+  tables---never Peak \texttt{TOPS}---route both \texttt{W3} and
+  \texttt{W4} to their true energy minimum.
+\end{enumerate}
+
+\IfFileExists{fig/live-cross-vendor-quorum-and-falsifiers.png}{\includegraphics[width=0.95\linewidth,height=\textheight,keepaspectratio]{fig/live-cross-vendor-quorum-and-falsifiers.png}}{\emph{[Figure: fig/live-cross-vendor-quorum-and-falsifiers.png]}}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{\texorpdfstring{5. Falsifiable Evaluation:
+\texttt{H0}--\texttt{H4} and Negative Control (\texttt{10,000} Trials
+Each)}{5. Falsifiable Evaluation: H0--H4 and Negative Control (10,000 Trials Each)}}\label{falsifiable-evaluation-h0h4-and-negative-control-10000-trials-each}
+
+Every hypothesis in
+\texttt{scripts/liquid-raid/run\_computational\_raid\_experiments.py}
+(\texttt{master\_seed\ =\ 20261203}, \texttt{10,000} trials per scheme,
+deterministic replay verified via \texttt{-\/-verify-replay}) tests a
+concrete quantitative gate:
+
+\subsubsection{\texorpdfstring{5.1 \texttt{H0} Escalating Mirror
+(\texttt{Compare-3\ -\textgreater{}\ Escalate-5}
+vs.~\texttt{Always-5})}{5.1 H0 Escalating Mirror (Compare-3 -\textgreater{} Escalate-5 vs.~Always-5)}}\label{h0-escalating-mirror-compare-3---escalate-5-vs.-always-5}
+
+Under an \(f = 2\) Byzantine threat model across a \texttt{5}-vendor
+pool, running only \texttt{2} replicas initially is unsafe against
+collusion because two colluding Byzantine nodes could agree on a forged
+digest. Running \textbf{\texttt{3} independent vendor nodes
+(\texttt{Compare-3})} closes that loophole by pigeonhole arithmetic: if
+at most \(f = 2\) nodes in the \texttt{5}-node pool are faulty, any
+\texttt{3} unanimous nodes contain at least \(3 - 2 = 1\) honest node,
+making \texttt{3}-way unanimous agreement exact without false
+acceptance. Only when Stage 1 observes disagreement does the coordinator
+wake nodes \texttt{4} and \texttt{5} to execute
+\texttt{resolve\_bft\_quorum\_5}
+(\texttt{/data/liquid-raid/h0-escalating-mirror.json}):
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Nominal \texttt{SDC} (\(p_{\text{fault}} = 10^{-3}\)):}
+  Escalates on \texttt{26\ /\ 10,000} trials (\texttt{3.0052×}
+  vs.~\texttt{5.000×} homogeneous energy = \textbf{\texttt{39.90\%}
+  reduction}, surpassing the \texttt{\textgreater{}=\ 35\%} gate; and
+  \textbf{\texttt{72.89\%} \texttt{reported\_j} reduction}
+  {[}\texttt{1.196\ J} vs.~\texttt{4.413\ J}{]} when ordering the
+  \texttt{3} lowest-joule fleet hosts first), with
+  \textbf{\texttt{0\ /\ 10,000} undetected faults}.
+\item
+  \textbf{Hostile \texttt{5\%} colluding \texttt{f\ =\ 2} Byzantine
+  attacks + \(10^{-2}\) random faults:} Escalates on
+  \texttt{765\ /\ 10,000} trials, still saving \textbf{\texttt{36.94\%}
+  homogeneous} and \textbf{\texttt{67.49\%} heterogeneous} energy with
+  \textbf{\texttt{0\ /\ 10,000} undetected faults}. (In \(f = 1\)
+  non-colluding pools, \texttt{Compare-2\ -\textgreater{}\ Escalate-3}
+  uses \texttt{2.0022} replicas = \textbf{\texttt{49.95\%} below
+  \texttt{4}-way \texttt{BFT}} and \texttt{33.26\%} below
+  \texttt{Always-3}.)
+\end{itemize}
+
+\subsubsection{\texorpdfstring{5.2 \texttt{H1} Coded Parity
+(\texttt{MDS} Coded Integer/Ternary \texttt{GEMM} over
+\(\mathbb{F}_{2^{61}-1}\))}{5.2 H1 Coded Parity (MDS Coded Integer/Ternary GEMM over \textbackslash mathbb\{F\}\_\{2\^{}\{61\}-1\})}}\label{h1-coded-parity-mds-coded-integerternary-gemm-over-mathbbf_261-1}
+
+Partitioning \texttt{int8} activations \(A\) into \(K\) row-blocks and
+evaluating polynomial shards
+\(\tilde{A}_s = \sum_{m=0}^{K-1} A_m x_s^m \pmod{2^{61}-1}\) across
+\(N = K + 2f\) workers (\(f = 2\)) enables every worker to compute
+\texttt{1\ /\ K} of a \texttt{GEMM}. Upon return, a fresh random column
+projection \(r \in \mathbb{F}_{2^{61}-1}^{n}\) collapses matrix
+syndromes into a 1D Reed--Solomon codeword solved via Berlekamp--Welch
+error localization (\texttt{berlekamp\_welch\_locate\_2\_errors})
+followed by exact Lagrange interpolation
+(\texttt{/data/liquid-raid/h1-coded-matmul-mds.json}):
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{\texttt{K\ =\ 4,\ N\ =\ 8} (\(f = 2\) Byzantine or \(2f = 4\)
+  stragglers):} Costs \textbf{\texttt{2.0020×}} single-\texttt{GEMM} ops
+  = \textbf{\texttt{0.4004×} of \texttt{5}-way mirror energy}
+  (\texttt{59.96\%} savings, \texttt{\textless{}=\ 0.5×} gate passed),
+  recovering exact signed integers on
+  \textbf{\texttt{10,000\ /\ 10,000}} unknown-location Byzantine and
+  \texttt{4}-shard erasure trials (\texttt{0} undetected corruptions).
+\item
+  \textbf{\texttt{K\ =\ 8,\ N\ =\ 12} (\(f = 2\) Byzantine or \(2f = 4\)
+  stragglers):} Costs \textbf{\texttt{1.5029×}} single-\texttt{GEMM} ops
+  = \textbf{\texttt{0.3006×} of \texttt{5}-way mirror energy}
+  (\texttt{69.94\%} savings), again achieving
+  \textbf{\texttt{10,000\ /\ 10,000}} bit-exact recoveries (\texttt{0}
+  undetected corruptions).
+\end{itemize}
+
+\subsubsection{\texorpdfstring{5.3 \texttt{H2} Verify-First
+(\texttt{Secret-Seed\ Freivalds} vs.~Forged
+\texttt{Huang–Abraham\ ABFT})}{5.3 H2 Verify-First (Secret-Seed Freivalds vs.~Forged Huang--Abraham ABFT)}}\label{h2-verify-first-secret-seed-freivalds-vs.-forged-huangabraham-abft}
+
+Classical Huang--Abraham \texttt{ABFT} {[}15{]} checks row and column
+sums using a \textbf{fixed, publicly known weight vector}
+\(\mathbf{1} = (1, \dots, 1)^T\). Across \texttt{10,000} adversarial
+trials (\texttt{/data/liquid-raid/h2-freivalds-verify-first.json}), an
+attacker injects balanced \(2 \times 2\) checkerboard perturbations
+(\(\Delta_{i_1,j_1} = +\delta, \Delta_{i_1,j_2} = -\delta, \Delta_{i_2,j_1} = -\delta, \Delta_{i_2,j_2} = +\delta\))
+lying inside both the right and left nullspaces of \(\mathbf{1}\):
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Fixed-vector Huang--Abraham \texttt{ABFT}:} Suffers
+  \textbf{\texttt{10,000\ /\ 10,000} (\texttt{100.0\%}) false
+  accepts}---every single corrupted matrix passes both row-sum and
+  column-sum invariants silently.
+\item
+  \textbf{Post-commit secret-seed Freivalds (\(2f + 1 = 5\) checks
+  \(\pmod{2^{61}-1}\)):} Because \(r^{(1)}, \dots, r^{(5)}\) are drawn
+  from a CSPRNG \emph{after} the worker commits \(C'\), the adversary
+  has soundness probability at most
+  \((2^{61}-1)^{-5} = 1.53 \times 10^{-92}\). Secret-seed Freivalds
+  catches \textbf{\texttt{10,000\ /\ 10,000} (\texttt{100.0\%})} forged
+  matrices (\texttt{0} false accepts) at \textbf{\texttt{1.0057×}}
+  single-run energy for \(n = 4096\) (\texttt{18.768\ J}
+  vs.~\texttt{18.663\ J} on \texttt{M3\ Ultra}, \textbf{\texttt{79.89\%}
+  below \texttt{Always-5}}) and \textbf{\texttt{1.0313×}} at \(n = 512\)
+  (\texttt{\textless{}\textless{}\ 1.2×} gate).
+\end{itemize}
+
+\subsubsection{\texorpdfstring{5.4 \texttt{H3} Capability-Sized
+\texttt{LP} Striping vs.~Equal-Split and \texttt{mac-ssi}
+Grounding}{5.4 H3 Capability-Sized LP Striping vs.~Equal-Split and mac-ssi Grounding}}\label{h3-capability-sized-lp-striping-vs.-equal-split-and-mac-ssi-grounding}
+
+Solving the capability \texttt{LP} across measured fleet \texttt{W3}
+rates (\texttt{Apple\ M3\ Ultra} local \texttt{UltraFusion} host at
+\texttt{5.110\ tiles/s}, \texttt{18.663\ J/tile};
+\texttt{Apple\ M5\ Max} over \texttt{10\ GB/s} \texttt{TB5} at
+\texttt{3.450\ tiles/s}, \texttt{21.820\ J/tile} including
+\texttt{0.42\ J} \texttt{TB5} move energy;
+\texttt{AMD\ Ryzen\ AI\ Max+\ 395} over \texttt{30\ Gbps} \texttt{USB4}
+at \texttt{0.939\ tiles/s}, \texttt{66.247\ J/tile} including
+\texttt{0.95\ J} move energy;
+\texttt{/data/liquid-raid/h3-lp-capability-striping.json}) demonstrates
+both halves of Inequality 3:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Loose deadline (\(W = 100\) tiles,
+  \(D = 25.0\text{ s} \ge 19.57\text{ s}\)):} The \texttt{LP} assigns
+  \textbf{\texttt{100.0\%} to \texttt{M3\ Ultra} and \texttt{0.0\%} to
+  remote nodes} (\texttt{1,866.3\ J}), quantitatively explaining why
+  \texttt{mac-ssi} \texttt{ssi\ serve} dropped from
+  \textbf{\texttt{40\ tok/s} (\texttt{1}-node \texttt{M3\ Ultra})} to
+  \textbf{\texttt{22\ tok/s} (\texttt{3}-node \texttt{ggml-rpc})} when
+  \texttt{Super-120B-Q3} (\texttt{\textasciitilde{}66\ GB}) already fit
+  inside one \texttt{256\ GB} Studio's \texttt{\textasciitilde{}238\ GB}
+  Metal working set.
+\item
+  \textbf{Tight deadline (\(W = 100\) tiles,
+  \(D = 14.0\text{ s} < 19.57\text{ s}\)):} Single-node execution cannot
+  meet \(D\). Naive \texttt{Equal-Split} (\texttt{33.33} tiles each)
+  stalls behind the slowest node (\texttt{35.49\ s} makespan =
+  \textbf{\texttt{2.818\ tiles/s}}, missing the \texttt{14.0\ s}
+  \texttt{SLA}!) while burning \texttt{3,557.7\ J}. Capability
+  \texttt{LP} assigns \texttt{71.54} tiles to \texttt{M3\ Ultra},
+  \texttt{28.46} tiles to \texttt{M5\ Max} (\texttt{TB5}), and
+  \texttt{0.0} to the \texttt{USB4} node---meeting \(D = 14.0\text{ s}\)
+  exactly (\textbf{\texttt{7.143\ tiles/s} = \texttt{2.535×} faster than
+  equal-split min-bound}) at \textbf{\texttt{1,956.1\ J}
+  (\texttt{45.02\%} energy reduction}, and \textbf{\texttt{44.83\%} mean
+  savings} across \texttt{10,000} randomized tight deadlines, well above
+  the \texttt{\textgreater{}\ 15\%} gate).
+\end{enumerate}
+
+\subsubsection{\texorpdfstring{5.5 \texttt{H4} \texttt{1.5×} Single-Chip
+Swap Shield and \texttt{10,000}-Trial Branchy Negative
+Control}{5.5 H4 1.5× Single-Chip Swap Shield and 10,000-Trial Branchy Negative Control}}\label{h4-1.5-single-chip-swap-shield-and-10000-trial-branchy-negative-control}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{\texttt{H4} (\texttt{1\ +\ 0.5/N} Fleet Perturbation Shield,
+  \texttt{/data/liquid-raid/h4-chip-swap-shield.json}):} Subjecting
+  \texttt{1} node to a \texttt{1.5×} generational speedup or
+  \texttt{1/1.5×} (\texttt{0.667×}) throttle/supply substitution swings
+  a single-chip architecture (\(N = 1\)) by \textbf{\texttt{+50.00\%} /
+  \texttt{-33.33\%}} (\texttt{\textgreater{}=\ 30\%} swing). Across an
+  \(N\)-node capability-striped Liquid RAID pool, fleet capacity obeys
+  \(1 + (\alpha - 1)/N\): \textbf{\texttt{+16.67\%} / \texttt{-11.11\%}
+  at \(N = 3\)} and \textbf{\texttt{+10.00\%} / \texttt{-6.67\%} at
+  \(N = 5\)}, with \textbf{\texttt{10,000\ /\ 10,000} (\texttt{100.0\%})
+  golden \texttt{BLAKE3} digest invariance}. Even \texttt{Apple\ M6}'s
+  projected \texttt{\textasciitilde{}10\%–12\%} \texttt{1T} and
+  \texttt{\textasciitilde{}21\%–27\%} \texttt{MT} uplift over
+  \texttt{M5} shifts a \texttt{5}-node pool by just
+  \texttt{+4.2\%–5.4\%}, neutralizing single-vendor upgrade ransom.
+\item
+  \textbf{Negative Control
+  (\texttt{Branchy\ Kernel\ Parity\ Exclusion}):} Testing
+  \texttt{10,000} non-linear branchy kernels
+  (\texttt{json\_wai2\_strict\_parser},
+  \texttt{sel4\_capdl\_commit\_gate}, \texttt{bpe\_branch\_tokenizer},
+  \texttt{rup\_lrat\_clause\_checker},
+  \texttt{conditional\_cinder\_rollback}), Step 4 of the policy compiler
+  sets \textbf{\texttt{parity\_eligible\ =\ false} on
+  \texttt{10,000\ /\ 10,000} (\texttt{100.0\%})} (\texttt{0} misroutes),
+  whereas forcing linear parity
+  \(g(x_1 + x_2) \stackrel{?}{=} g(x_1) + g(x_2)\) onto
+  piecewise-branching operators fails \textbf{\texttt{10,000\ /\ 10,000}
+  (\texttt{100.0\%})} algebraic checks.
+\end{itemize}
+
+\IfFileExists{fig/landauer-policy-compiler-and-procurement.png}{\includegraphics[width=0.95\linewidth,height=\textheight,keepaspectratio]{fig/landauer-policy-compiler-and-procurement.png}}{\emph{[Figure: fig/landauer-policy-compiler-and-procurement.png]}}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{6. Post-TOPS Hardware Procurement Rubric and 2026 Frontier
+Landscape}\label{post-tops-hardware-procurement-rubric-and-2026-frontier-landscape}
+
+\subsubsection{\texorpdfstring{6.1 Replacing Peak \texttt{TOPS} with a
+Five-Axis Procurement
+Rubric}{6.1 Replacing Peak TOPS with a Five-Axis Procurement Rubric}}\label{replacing-peak-tops-with-a-five-axis-procurement-rubric}
+
+Peak \texttt{TOPS} omits memory residency, interconnect cliffs,
+verification cost, and idle package power. Computational RAID replaces
+Peak \texttt{TOPS} with five measurable procurement coordinates
+(\texttt{Figure\ 3}):
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Verified Joules per Task (\(J_{\text{verified}}\) by Workload
+  Class):} Measure \texttt{measured\_j} or \texttt{reported\_j}
+  inclusive of Freivalds/MDS/quorum verification on both dense tiles
+  (\texttt{W3}) and serial control (\texttt{W4}).
+\item
+  \textbf{Usable Accelerator Working-Set Dollars
+  (\texttt{\$\ /\ Working-Set\ GB}):} As \texttt{mac-ssi}'s
+  \texttt{plan\_shards} proved in hardware, macOS Metal caps usable GPU
+  buffer working sets at \texttt{75\%–93\%} of physical \texttt{RAM}
+  minus \texttt{KV} and scratch headroom. Procurement must price
+  \textbf{usable non-\texttt{OOM} working-set gigabytes}, never raw
+  sticker \texttt{RAM}---and enforce exact arithmetic: an
+  \textbf{\texttt{Apple\ M5\ Ultra} Mac Studio with \texttt{512\ GB}
+  (\texttt{\$22,299}, \texttt{Company-reported})} matches the raw memory
+  of \textbf{\texttt{8} \texttt{64\ GB} \texttt{M5\ Pro} Mac minis
+  (\texttt{8\ ×\ 64\ GB\ =\ 512\ GB}; whereas
+  \texttt{5\ ×\ 64\ GB\ =\ 320\ GB}, not \texttt{512\ GB})}, while
+  avoiding \texttt{7} external \texttt{TB5} \texttt{250×} bandwidth
+  cliffs whenever a \texttt{350B–450B} model fits inside one
+  \texttt{512\ GB} \texttt{UltraFusion} package!
+\item
+  \textbf{Package-to-Fabric Bandwidth Ratio \& Move Energy
+  (\(B_{\text{pkg}} / B_{\text{link}}, e_{\text{move}}\)):} Contrast
+  \texttt{2.5\ TB/s} on-package \texttt{UltraFusion} against
+  \texttt{10\ GB/s} direct \texttt{TB5} (\texttt{hop\_limit\ =\ 1} for
+  \texttt{RDMA}, zero hubs) and rack-scale optical memory pools such as
+  the \textbf{\texttt{SC26} \texttt{Marvell} /
+  \texttt{Penguin\ Solutions} \texttt{16\ TB} photonic \texttt{CXL}
+  memory pool} (\texttt{Company-reported}).
+\item
+  \textbf{Rootless Telemetry \& Exact-Ring Integer Throughput:} Require
+  accessible \texttt{IOReport}, \texttt{RAPL}, or \texttt{INA238} rails
+  alongside fast \texttt{int8}/\texttt{int32}/\texttt{int64} pipelines
+  free of float \texttt{FMA} non-associativity.
+\item
+  \textbf{Cross-Vendor Fault Independence (\texttt{\textgreater{}=\ 3}
+  Distinct Silicon Makers):} Never populate all slots of a
+  \texttt{RAID\ 1} or \texttt{RAID\ 5} quorum from a single foundry,
+  microarchitecture, or compiler backend.
+\end{enumerate}
+
+\subsubsection{6.2 Situating Computational RAID Against 2024--2026
+Research and Silicon
+Milestones}\label{situating-computational-raid-against-20242026-research-and-silicon-milestones}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+2024--2026 Benchmark / System
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Primary metric \& disclosure class
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Structural relationship to Computational RAID
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{\texttt{Taalas\ HC1} (\texttt{AMD} \texttt{\$2.9B} acquisition,
+Nov 17, 2026)} {[}18{]} & \texttt{53B} transistors, \texttt{815\ mm²}
+reticle, mask-\texttt{ROM} \texttt{3/6-bit} weights,
+\texttt{2.5\ kW/server} (\texttt{Company-reported}; informal
+\texttt{200\ W/chip} figures remain \textbf{unverified}) & Proves the
+physical limit of zero-fetch specialization
+(\texttt{\textasciitilde{}17,000\ tok/s}), but sacrifices \textbf{all
+fluidity} (any weight edit requires new wafer masks); Liquid Mill Cores
++ \texttt{RAID} capture runtime specialization on general-purpose owned
+silicon \\
+\textbf{\texttt{HeteroMosaic}} (\texttt{UIUC-ChenLab},
+\texttt{MICRO\ 2026}) {[}19{]} & Architectural upper-bound modeling of
+heterogeneous accelerator mosaics (\texttt{Literature\ /\ Reported}) &
+Establishes theoretical heterogeneous scheduling ceilings in simulation;
+Computational RAID adds live physical \texttt{H\_proc\ =\ 0}
+cross-vendor digests, \texttt{TB5}/\texttt{USB4} move penalties, and
+Byzantine recovery \\
+\textbf{\texttt{EPFL\ uBFT}} (\texttt{ASPLOS\ 2023}) {[}20{]} \&
+\textbf{\texttt{Chop\ Chop}} (\texttt{OSDI\ 2024}) {[}21{]} &
+\texttt{uBFT}: \textbf{\texttt{\textasciitilde{}10\ µs}} \texttt{RDMA}
+tail-latency BFT state-machine replication; \texttt{Chop\ Chop}:
+\textbf{\texttt{43.6M\ msg/s}} BFT ordering at \textbf{\texttt{3.6\ s}}
+batch latency (\texttt{Literature\ /\ Reported}) & Solve
+\textbf{consensus/message-ordering} at opposite latency-vs-throughput
+poles, but still require replicas to execute state transitions
+\texttt{2f\ +\ 1} times; \texttt{RAID\ 5} (\texttt{MDS}) and
+\texttt{Scrub} (\texttt{Freivalds}) cut \emph{compute execution} from
+\texttt{5×} down to \texttt{1.006×–1.503×} \\
+\textbf{\texttt{Contagion}} (\texttt{DISC\ 2019}) {[}22{]} & Leaderless
+probabilistic Byzantine agreement in \textbf{\texttt{O(log\ N)}} message
+samples without deterministic global locks
+(\texttt{Literature\ /\ Reported}) & Complements \texttt{CALM}
+semilattice dissemination when scaling
+\texttt{Compare-3\ -\textgreater{}\ 5} receipt gossip to large peer
+pools without coordinator bottlenecks \\
+\textbf{\texttt{ParaVerser}} (\texttt{2025}) {[}23{]} \&
+\textbf{\texttt{MEEK}} (\texttt{DAC\ 2025}) {[}24{]} &
+Multi-core/heterogeneous core-level execution checking (\texttt{MEEK})
+and parallel diverse verification (\texttt{ParaVerser}) against silicon
+\texttt{SDC} (\texttt{Literature\ /\ Reported}) & Catch intra-chip
+\texttt{SDC} via local checker cores; Computational RAID elevates
+checking across independent chipmakers
+(\texttt{Apple\ +\ AMD\ +\ Intel}) and algebraic
+\texttt{GF(2\^{}\{61\}-1)} codes \\
+\textbf{\texttt{CENTAUR}} (\texttt{IEEE\ A-SSCC\ 2025}) {[}25{]} \&
+\textbf{\texttt{Occamy}} (\texttt{ETH\ Zürich}, \texttt{2024–2025})
+{[}26{]} & \texttt{CENTAUR}: \textbf{\texttt{38.5\ TFLOPS/W}}
+mixed-precision \texttt{CIM} macro; \texttt{Occamy}: dual-chiplet
+\textbf{\texttt{432} \texttt{RV32G} cores} + \texttt{HBM2e}
+(\texttt{Literature\ /\ Reported}) & Next-generation
+ultra-low-\(\Lambda_s\) compute chiplets and open \texttt{RISC-V}
+manycores slot directly into Step 5 and Step 7 of the Computational RAID
+policy compiler without rewriting \texttt{.liq} contracts \\
+\end{longtable}
+}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{\texorpdfstring{7. Pre-Registered Falsifiers
+(\texttt{CRAID-F0}--\texttt{CRAID-F6}) and Reproducible
+Manifest}{7. Pre-Registered Falsifiers (CRAID-F0--CRAID-F6) and Reproducible Manifest}}\label{pre-registered-falsifiers-craid-f0craid-f6-and-reproducible-manifest}
+
+All \texttt{7} pre-registered falsifiers and \texttt{9}
+content-addressed JSON artifacts under \texttt{/data/liquid-raid/}
+reproduce bit-identically via
+\texttt{python3\ scripts/liquid-raid/run\_computational\_raid\_experiments.py\ -\/-verify-replay}
+(\texttt{REPLAY\_OK:\ 9/9}, manifest
+\texttt{sha256:\ 5f6b92990709991529d448eef14ecad70ec30d07d7e90f452b4d6d1f40c3dd52}),
+paired directly with \texttt{\#!{[}no\_std{]}} crate module
+\texttt{ucb-silicon::raid} in
+\href{https://research.openie.dev/papers/universal-coding-basis/}{\texttt{UCB\ v2.3.0\ (@\ 3514d91)}}
+(\href{https://research.openie.dev/data/computational-raid-conformance.json}{\texttt{/data/computational-raid-conformance.json}},
+\texttt{6,203\ B}, \texttt{SHA-256\ 766253fe...},
+\texttt{BLAKE3\ b8664825...}: \texttt{Freivalds\ Fp61} \(O(n^2)\) matrix
+check catching adversarial \texttt{ABFT} fixed-checksum bypass,
+\texttt{LCC\ K\ =\ 4\ /\ N\ =\ 8} healing all \texttt{28} two-fault
+pairs, \texttt{resolve\_bft\_quorum\_5} healing \texttt{2} Byzantine
+faults, \texttt{10\ /\ 10} zero-bit Liquid Silicon targets, modeled
+\texttt{est\_j} \texttt{750\ pJ} Carnot cryo floor, and executable
+\texttt{.liq} score \texttt{examples/04\_raid\_verify\_first\_gemm.liq}
+with bijective \texttt{64\ B} \texttt{LIQB1} round-trip),
+\href{https://research.openie.dev/tutorials/?lab=lab-25-ucb-v2-3-sensory-bci-raid-h66}{Guided
+Lab \#25
+(\texttt{/tutorials/?lab=lab-25-ucb-v2-3-sensory-bci-raid-h66})}, and
+\href{https://research.openie.dev/replication/\#ucb-v2-3-sensory-bci-computational-raid-h66}{Replication
+Kit \#27
+(\texttt{/replication/\#ucb-v2-3-sensory-bci-computational-raid-h66})}:
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Falsifier ID
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Hypothesis \& Concrete Refutation Gate
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Measured Outcome (\texttt{10,000} Trials / Live Hardware)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Verdict
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{\texttt{CRAID-F0}} & Live \texttt{W1}--\texttt{W4} execution
+across \texttt{Apple\ ARM64}, \texttt{AMD\ Zen\ 5}, and
+\texttt{Intel\ x86\_64} must match \texttt{0}-bit (\texttt{SHA-256} \&
+\texttt{BLAKE3}) and heal \texttt{10,000\ /\ 10,000} \texttt{3-of-4} and
+\texttt{3-of-5} live-digest quorums & \texttt{5\ /\ 5} live workloads
+bit-exact across \texttt{3} vendors + Python ref;
+\texttt{10,000\ /\ 10,000} \texttt{BFT} heals; \texttt{IOReport} \&
+\texttt{RAPL} \texttt{reported\_j} captured & \texttt{PASS} \\
+\textbf{\texttt{CRAID-F1}} & \texttt{H0}
+\texttt{Compare-3\ -\textgreater{}\ Escalate-5} must cut
+\texttt{Always-5} energy by \texttt{\textgreater{}=\ 35\%} with
+\texttt{0\ /\ 10,000} undetected faults under \(f \le 2\) collusion &
+\textbf{\texttt{39.90\%} homogeneous} \& \textbf{\texttt{72.89\%}
+joule-sorted} reduction (\(p = 10^{-3}\)); \texttt{36.94\%} under
+\texttt{5\%} active collusion; \texttt{0\ /\ 10,000} missed &
+\texttt{PASS} \\
+\textbf{\texttt{CRAID-F2}} & \texttt{H1} \texttt{MDS} coded
+\texttt{GEMM} (\(K=4,N=8\) \& \(K=8,N=12\)) must run at
+\texttt{\textless{}=\ 0.5×} of \texttt{5}-way mirror energy with
+\texttt{0\ /\ 10,000} missed corruptions & \textbf{\texttt{0.4004×}}
+(\(K=4,N=8\)) and \textbf{\texttt{0.3006×}} (\(K=8,N=12\)) of
+\texttt{5}-way mirror; \textbf{\texttt{0\ /\ 10,000}} Byzantine or
+\texttt{4}-erasure failures & \texttt{PASS} \\
+\textbf{\texttt{CRAID-F3}} & \texttt{H2} nullspace-forged matrices must
+fool fixed-vector \texttt{ABFT} while \texttt{2f+1} secret-seed
+Freivalds catches \texttt{10,000\ /\ 10,000} at
+\texttt{\textless{}\ 1.2×} energy & Fixed \texttt{ABFT}:
+\textbf{\texttt{10,000\ /\ 10,000} false accepts (\texttt{100\%})};
+Secret Freivalds: \textbf{\texttt{10,000\ /\ 10,000} caught} at
+\textbf{\texttt{1.0057×}} (\(n=4096\)) / \textbf{\texttt{1.0313×}}
+(\(n=512\)) & \texttt{PASS} \\
+\textbf{\texttt{CRAID-F4}} & \texttt{H3} capability \texttt{LP} must
+assign \texttt{0} remote stripes under loose \(D\) and beat equal-split
+by \texttt{\textgreater{}\ 15\%} energy + higher throughput under tight
+\(D\) & \texttt{0\%} remote under loose \(D\) (diagnosing
+\texttt{mac-ssi} \texttt{40\ -\textgreater{}\ 22\ tok/s});
+\textbf{\texttt{45.02\%} energy cut} (\texttt{44.83\%}
+\texttt{10k}-sweep mean) \& \textbf{\texttt{2.535×} throughput} over
+equal-split & \texttt{PASS} \\
+\textbf{\texttt{CRAID-F5}} & \texttt{H4} \texttt{1.5×} / \texttt{0.667×}
+chip swap must swing \(N=1\) by \texttt{\textgreater{}=\ 30\%} while
+bounding \(N=3, 5\) to \(1 + (\alpha - 1)/N\) with \texttt{100\%} digest
+invariance & \(N=1\): \texttt{+50.0\%\ /\ -33.3\%}; \(N=3\):
+\textbf{\texttt{+16.67\%\ /\ -11.11\%}}; \(N=5\):
+\textbf{\texttt{+10.00\%\ /\ -6.67\%}};
+\textbf{\texttt{10,000\ /\ 10,000} exact \texttt{BLAKE3}} &
+\texttt{PASS} \\
+\textbf{\texttt{CRAID-F6}} & Negative Control: \texttt{7}-step compiler
+must route \texttt{10,000\ /\ 10,000} branchy parser/commit kernels to
+\texttt{parity\_eligible\ =\ false} & \textbf{\texttt{0\ /\ 10,000}
+misroutes} (\texttt{100\%} \texttt{parity\_eligible\ =\ false}); forced
+linear parity failed \texttt{10,000\ /\ 10,000} algebraic checks &
+\texttt{PASS} \\
+\end{longtable}
+}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Artifact Path (\texttt{/data/liquid-raid/})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Size (\texttt{B})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\texttt{SHA-256} Prefix
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Scientific \& Hardware Contents
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\href{https://research.openie.dev/data/liquid-raid/live-cross-vendor-digests.json}{\texttt{/data/liquid-raid/live-cross-vendor-digests.json}}
+& \texttt{16,285} & \texttt{25f9f065b9b77afc...} & Live \texttt{SSH}
+hardware receipts (\texttt{Apple\ M3\ Ultra},
+\texttt{AMD\ Ryzen\ AI\ Max+\ 395}, \texttt{Intel\ Core\ i9-13900H}),
+\texttt{IOReport}/\texttt{RAPL} \texttt{reported\_j},
+\texttt{10,000}-trial \texttt{3-of-4} \& \texttt{3-of-5} live-digest
+quorums \\
+\href{https://research.openie.dev/data/liquid-raid/h0-escalating-mirror.json}{\texttt{/data/liquid-raid/h0-escalating-mirror.json}}
+& \texttt{2,469} & \texttt{f3218a9a963ad503...} & \texttt{H0}
+\texttt{Compare-3\ -\textgreater{}\ Escalate-5} vs.~\texttt{Always-5}
+(\texttt{39.90\%} homo / \texttt{72.89\%} hetero savings,
+\texttt{0\ /\ 10,000} missed) \\
+\href{https://research.openie.dev/data/liquid-raid/h1-coded-matmul-mds.json}{\texttt{/data/liquid-raid/h1-coded-matmul-mds.json}}
+& \texttt{1,633} & \texttt{a32a8c9c6f12880b...} & \texttt{H1}
+Reed--Solomon \texttt{MDS} coded \texttt{GEMM} over
+\(\mathbb{F}_{2^{61}-1}\) (\texttt{0.3006×} \& \texttt{0.4004×} of
+\texttt{5}-way, Berlekamp--Welch \texttt{10,000\ /\ 10,000}) \\
+\href{https://research.openie.dev/data/liquid-raid/h2-freivalds-verify-first.json}{\texttt{/data/liquid-raid/h2-freivalds-verify-first.json}}
+& \texttt{1,074} & \texttt{757719cf0f02eb46...} & \texttt{H2}
+\texttt{10,000} nullspace-forged matrices (\texttt{100\%} fixed
+\texttt{ABFT} failure vs.~\texttt{100\%} secret-seed Freivalds catch at
+\texttt{1.0057×}) \\
+\href{https://research.openie.dev/data/liquid-raid/h3-lp-capability-striping.json}{\texttt{/data/liquid-raid/h3-lp-capability-striping.json}}
+& \texttt{2,946} & \texttt{57c59402349ee3cf...} & \texttt{H3} capability
+\texttt{LP} solver, \texttt{TB5}/\texttt{USB4} move energy,
+\texttt{mac-ssi} \texttt{40\ -\textgreater{}\ 22\ tok/s} diagnosis,
+\texttt{10,000} tight-deadline trials \\
+\href{https://research.openie.dev/data/liquid-raid/h4-chip-swap-shield.json}{\texttt{/data/liquid-raid/h4-chip-swap-shield.json}}
+& \texttt{1,932} & \texttt{c84507a1f1d33120...} & \texttt{H4}
+\texttt{1.5×} and \texttt{1/1.5×} single-chip perturbation sweep across
+\(N = 1, 3, 5\) (\texttt{100\%} golden digest invariance) \\
+\href{https://research.openie.dev/data/liquid-raid/policy-compiler-and-landauer.json}{\texttt{/data/liquid-raid/policy-compiler-and-landauer.json}}
+& \texttt{3,214} & \texttt{48dc7747ca9b1227...} & \texttt{300\ K}
+Landauer multiples \(\Lambda_s\), \texttt{3} crossover inequalities,
+\texttt{7}-step compiler, and \texttt{10,000}-trial branchy Negative
+Control \\
+\href{https://research.openie.dev/data/liquid-raid/falsifier-report-craid.json}{\texttt{/data/liquid-raid/falsifier-report-craid.json}}
+& \texttt{3,189} & \texttt{881454e59bdf442f...} &
+\texttt{CRAID-F0}--\texttt{CRAID-F6} master verification verdict ledger
+(\texttt{7\ /\ 7\ PASS}) \\
+\href{https://research.openie.dev/data/liquid-raid/manifest.json}{\texttt{/data/liquid-raid/manifest.json}}
+& --- & \texttt{5f6b929907099915...} & Content-addressed
+\texttt{SHA-256} and \texttt{BLAKE3} manifest across all \texttt{8} data
+artifacts \\
+\end{longtable}
+}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{References}\label{references}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  C. Gentry, ``Fully homomorphic encryption using ideal lattices,'' in
+  \emph{Proceedings of the 41st Annual ACM Symposium on Theory of
+  Computing (STOC)}, pp.~169--178, 2009.
+  doi:\href{https://doi.org/10.1145/1536414.1536440}{10.1145/1536414.1536440}
+\item
+  A. Barak and A. Shiloh, ``A distributed load-balancing policy for a
+  multicomputer,'' \emph{Software: Practice and Experience}, vol.~15,
+  no. 9, pp.~901--913, 1985.
+  doi:\href{https://doi.org/10.1002/spe.4380150905}{10.1002/spe.4380150905}
+\item
+  J. K. Ousterhout, A. R. Cherenson, F. Douglis, M. N. Nelson, and B. B.
+  Welch, ``The Sprite network operating system,'' \emph{IEEE Computer},
+  vol.~21, no. 2, pp.~23--36, 1988.
+  doi:\href{https://doi.org/10.1109/2.16}{10.1109/2.16}
+\item
+  A. S. Tanenbaum, R. van Renesse, H. van Staveren, G. J. Sharp, and S.
+  J. Mullender, ``Experiences with the Amoeba distributed operating
+  system,'' \emph{Communications of the ACM}, vol.~33, no. 12,
+  pp.~46--63, 1990.
+  doi:\href{https://doi.org/10.1145/96267.96281}{10.1145/96267.96281}
+\item
+  R. Pike, D. Presotto, S. Dorward, B. Flandrena, K. Thompson, H.
+  Trickey, and P. Winterbottom, ``Plan 9 from Bell Labs,''
+  \emph{Computing Systems}, vol.~8, no. 3, pp.~221--254, 1995.
+\item
+  C. Morin, R. Lottiaux, G. Vallée, P. Gallard, G. Utard, R. Badrinath,
+  and L. Rilling, ``Kerrighed: A single system image cluster operating
+  system for high performance computing,'' in \emph{Euro-Par 2003
+  Parallel Processing}, Springer LNCS vol.~2790, pp.~1291--1294, 2003.
+  doi:\href{https://doi.org/10.1007/978-3-540-45209-6_175}{10.1007/978-3-540-45209-6\_175}
+\item
+  M. J. Litzkow, M. Livny, and M. W. Mutka, ``Condor---A hunter of idle
+  workstations,'' in \emph{Proceedings of the 8th International
+  Conference on Distributed Computing Systems (ICDCS)}, pp.~104--111,
+  1988.
+  doi:\href{https://doi.org/10.1109/DCS.1988.12507}{10.1109/DCS.1988.12507}
+\item
+  D. P. Anderson, ``BOINC: A system for public-resource computing and
+  storage,'' in \emph{Proceedings of the 5th IEEE/ACM International
+  Workshop on Grid Computing}, pp.~4--10, 2004.
+  doi:\href{https://doi.org/10.1109/GRID.2004.14}{10.1109/GRID.2004.14}
+\item
+  D. A. Patterson, G. Gibson, and R. H. Katz, ``A case for redundant
+  arrays of inexpensive disks (RAID),'' in \emph{Proceedings of ACM
+  SIGMOD}, pp.~109--116, 1988.
+  doi:\href{https://doi.org/10.1145/50202.50214}{10.1145/50202.50214}
+\item
+  I. S. Reed and G. Solomon, ``Polynomial codes over certain finite
+  fields,'' \emph{Journal of the Society for Industrial and Applied
+  Mathematics}, vol.~8, no. 2, pp.~300--304, 1960.
+  doi:\href{https://doi.org/10.1137/0108018}{10.1137/0108018}
+\item
+  K. Lee, M. Lam, R. Pedarsani, D. Papailiopoulos, and K. Ramchandran,
+  ``Speeding up distributed machine learning using codes,'' \emph{IEEE
+  Transactions on Information Theory}, vol.~64, no. 3, pp.~1514--1529,
+  2018.
+  doi:\href{https://doi.org/10.1109/TIT.2017.2736066}{10.1109/TIT.2017.2736066}
+\item
+  E. R. Berlekamp and L. R. Welch, ``Error correction for algebraic
+  block codes,'' U.S. Patent 4,633,470, Dec.~30, 1986 (expired into
+  public domain).
+\item
+  Q. Yu, S. Li, N. Raviv, S. M. M. Kalan, M. Soltanolkotabi, and S. A.
+  Avestimehr, ``Lagrange coded computing: Optimal design for resiliency,
+  security, and privacy,'' in \emph{Proceedings of AISTATS}, PMLR
+  vol.~89, pp.~1215--1225, 2019.
+\item
+  R. Freivalds, ``Fast probabilistic algorithms,'' in \emph{Mathematical
+  Foundations of Computer Science (MFCS)}, Springer LNCS vol.~74,
+  pp.~57--69, 1979.
+  doi:\href{https://doi.org/10.1007/3-540-09526-8_5}{10.1007/3-540-09526-8\_5}
+\item
+  K.-H. Huang and J. A. Abraham, ``Algorithm-based fault tolerance for
+  matrix operations,'' \emph{IEEE Transactions on Computers}, vol.~C-33,
+  no. 6, pp.~518--528, 1984.
+  doi:\href{https://doi.org/10.1109/TC.1984.1676475}{10.1109/TC.1984.1676475}
+\item
+  G. Klein et al., ``seL4: Formal verification of an OS kernel,'' in
+  \emph{Proceedings of the ACM SIGOPS 22nd Symposium on Operating
+  Systems Principles (SOSP)}, pp.~207--220, 2009.
+  doi:\href{https://doi.org/10.1145/1629575.1629596}{10.1145/1629575.1629596}
+\item
+  R. Landauer, ``Irreversibility and heat generation in the computing
+  process,'' \emph{IBM Journal of Research and Development}, vol.~5, no.
+  3, pp.~183--191, 1961.
+  doi:\href{https://doi.org/10.1147/rd.53.0183}{10.1147/rd.53.0183}
+\item
+  Advanced Micro Devices (AMD) and Taalas Inc., ``AMD acquisition of
+  Taalas (\$2.9B, Nov.~17, 2026) and HC1 53B-transistor 815 mm² mask-ROM
+  3/6-bit inference server disclosures (2.5 kW/server),'' corporate and
+  technical disclosures, 2025--2026.
+\item
+  UIUC ChenLab, ``HeteroMosaic: Upper-bound modeling and scheduling
+  across heterogeneous accelerator mosaics,'' in \emph{Proceedings of
+  the 59th IEEE/ACM International Symposium on Microarchitecture
+  (MICRO)}, 2026.
+\item
+  M. K. Aguilera, R. Guerraoui, A. Murat, A. Xygkis, I. Zablotchi, et
+  al., ``uBFT: Microsecond-scale BFT using disaggregated memory,'' in
+  \emph{Proceedings of ACM ASPLOS}, vol.~2, pp.~862--877, 2023.
+  doi:\href{https://doi.org/10.1145/3575693.3575732}{10.1145/3575693.3575732}
+\item
+  M. Chambon, R. Guerraoui, M. Pavlovic, and A. Xygkis, ``Chop Chop:
+  Byzantine atomic broadcast to the network limit,'' in \emph{18th
+  USENIX Symposium on Operating Systems Design and Implementation
+  (OSDI)}, pp.~429--447, 2024.
+\item
+  R. Guerraoui, P. Kuznetsov, M. Monti, M. Pavlovic, and D.-A.
+  Seredinschi, ``Scalable Byzantine reliable broadcast ( and Contagion
+  probabilistic consensus),'' in \emph{33rd International Symposium on
+  Distributed Computing (DISC)}, LIPIcs vol.~146, pp.~22:1--22:16, 2019.
+  doi:\href{https://doi.org/10.4230/LIPIcs.DISC.2019.22}{10.4230/LIPIcs.DISC.2019.22}
+\item
+  ParaVerser Authors, ``ParaVerser: Parallelized diverse verification
+  for silent data corruption resilience,'' architecture and
+  dependability technical report, 2025.
+\item
+  MEEK Authors, ``MEEK: Low-overhead heterogeneous core execution
+  checking against silent data corruption,'' in \emph{Proceedings of the
+  62nd ACM/IEEE Design Automation Conference (DAC)}, 2025.
+\item
+  CENTAUR Authors, ``CENTAUR: A 38.5-TFLOPS/W energy-efficient
+  compute-in-memory accelerator,'' in \emph{Proceedings of the IEEE
+  Asian Solid-State Circuits Conference (A-SSCC)}, 2025.
+\item
+  G. Paulin, P. Scheffler, T. Benz, M. Cavalcante, T. Fischer, M.
+  Eggimann, Y. Zhang, N. Wistoff, L. Bertaccini, L. Colagrande, G.
+  Ottavi, F. K. Gürkaynak, D. Rossi, and L. Benini, ``Occamy: A 432-core
+  28.1-DP-GFLOP/s/W 83\%-FPU-utilization dual-chiplet, dual-HBM2E
+  RISC-V-based accelerator for stencil and sparse linear algebra
+  Computations in 12-nm FinFET,'' \emph{IEEE Journal of Solid-State
+  Circuits}, vol.~60, no. 1, pp.~181--195, 2025.
+  doi:\href{https://doi.org/10.1109/JSSC.2024.3443235}{10.1109/JSSC.2024.3443235}
+\item
+  United Nations Department of Economic and Social Affairs, Population
+  Division, \emph{World Population Prospects 2024 (WPP 2024)}, mid-2026
+  global population series (8.301 billion), 2024; Marvell Technology and
+  Penguin Solutions, ``16 TB optical CXL photonic memory pool
+  demonstration,'' \emph{Supercomputing (SC26)} disclosures, Nov.~2026.
+\end{enumerate}
+
+\end{document}

@@ -18,7 +18,7 @@
   ],
   "arasaac_pictogram_embedded": false,
   "tv_studies_count": 41,
-  "radio_episodes_count": 30,
+  "radio_episodes_count": 31,
   "tv_studies": [
     {
       "id": "from-ephemeral-inference-to-compiled-agency",
@@ -5090,6 +5090,127 @@
     }
   ],
   "radio_episodes": [
+    {
+      "id": "ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42",
+      "number": 31,
+      "kind": "radio",
+      "title": "Liquid Language & Sensory BCI Intent, Computational RAID Across Heterogeneous Silicon, UCB v2.3.0 (27 Crates & 366 Grammars), Horizon H66 & JouleDB v0.42",
+      "easy_title": "Ep 31: Liquid Language & Sensory BCI Intent, Computational RAID Across Heterogeneous Silicon, UCB v2.3.0 (27 Crates & 366 Grammars), Horizon H66 & JouleDB v0.42",
+      "panel": [
+        "Priya",
+        "Nia",
+        "Devon"
+      ],
+      "wcag_level": "WCAG 2.2 AA",
+      "iso_standard": "ISO 24495-1:2023",
+      "symbol_license": "CC-BY-SA-4.0",
+      "arasaac_embedded": false,
+      "concept_ids": [
+        "concept:commit-gate",
+        "concept:communication-tool-avalanche",
+        "concept:source-sheet"
+      ],
+      "mulberry_symbols": [
+        {
+          "concept_id": "concept:commit-gate",
+          "symbol_id": "mulberry:security_gate",
+          "unicode": "🛡️",
+          "core_word": "stop",
+          "label": "commit gate",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:communication-tool-avalanche",
+          "symbol_id": "mulberry:radio_mast",
+          "unicode": "📡",
+          "core_word": "team",
+          "label": "Communication Tool Avalanche",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "mulberry:checklist_sheet",
+          "unicode": "📑",
+          "core_word": "check",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        }
+      ],
+      "tawasol_symbols": [
+        {
+          "concept_id": "concept:commit-gate",
+          "symbol_id": "tawasol:safety_shield",
+          "unicode": "🛡️",
+          "core_word": "check",
+          "label": "commit gate",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:communication-tool-avalanche",
+          "symbol_id": "tawasol:signal_tower",
+          "unicode": "📡",
+          "core_word": "signal",
+          "label": "Communication Tool Avalanche",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:source-sheet",
+          "symbol_id": "tawasol:verified_list",
+          "unicode": "📑",
+          "core_word": "source",
+          "label": "Source Sheet",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        }
+      ],
+      "one_idea_sentences": [
+        "Episode 31 is a three-voice research conversation with Priya, Nia, Devon.",
+        "Topic in plain words: Priya, Nia, and Devon unpack Study #36 (Liquid Language Lambda*(T, epsilon, O), 37/37 Crossref/Handle DOIs, 64 B LIQB1 wire frames, clockless dual-rail NCL TH22 SystemVerilog) and Study #37 (86.3% sensory channel collapse, 7x4 28-cell biophysical input atlas, Referent Triangle 120/120 vs 4/120, UCB v2.3.0 @sense 32/32 & 8/8 ERN veto), audit Study #38's Computational RAID across Apple ARM64, AMD Zen 5 & Intel x86_64 (resolve_bft_quorum_5, LCC K=4/N=8, secret-seed Freivalds Fp61 catching ABFT bypasses across CRAID-F0..F6, 10/10 zero-bit Liquid Silicon targets, ucb-treesitter 27th crate linking 6 C tree-sitter 0.26 CST grammars & 690 productions alongside 366 measured and 411 census grammars), and tour Horizon H66 (@ 5b0bbc2), JouleDB v0.42.0, Commons Scholar v96, MathGround v85.0.0 (524 MCP), Wateringhole v0.94.0, Ferrum v70.0.0 & waibrowser v64.0.0.",
+        "Welcome back to OpenIE Research Radio!",
+        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
+        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
+      ],
+      "ranked_sound_cues": [
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 0,
+          "cue": "[broadcast tone: Episode 31 roundtable start — Priya, Nia, Devon]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 4.83,
+          "cue": "[citation cue @ 0:04 — EPISODE 31 · WAVE 17: Liquid Language (LIQB1), 28-Cell Sensory BCI Atlas, Computational RAID & UCB v2.3.0 (27 Crates)]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 84.341,
+          "cue": "[citation cue @ 1:24 — 86.3% CAPACITY LOSS · 11/32 BPE COLLISIONS: Sensory Channel Collapse Across 9 Flagship BCI-to-Text & BPE Histogram Pipelines]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 189.691,
+          "cue": "[citation cue @ 3:09 — STUDY #36 · 37/37 DOIs · 64 B LIQB1 · NCL TH22: Derived Liquid Language Formula Lambda*(T, epsilon, O) & Clockless Dual-Rail Silicon]"
+        },
+        {
+          "priority": 3,
+          "rank_label": "Ambient",
+          "at_sec": 0,
+          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
+        }
+      ],
+      "source_sheet_slug": "from-ephemeral-inference-to-compiled-agency",
+      "source_sheet_url": "/sourcesheets/from-ephemeral-inference-to-compiled-agency/",
+      "braille_transcript_url": "/transcripts/ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42/"
+    },
     {
       "id": "ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82",
       "number": 30,

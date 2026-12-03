@@ -1,15 +1,369 @@
 ---
-title: "感覚チャネル崩壊を超えて：完全な 7×4 生物物理入力アトラス、指示三角形定理、および Liquid Language における多チャネル意図表現"
-deck: "7 種の物理エネルギー・場キャリアと 4 段階の因果変換深度からなる 28 セルの生体・シリコン間入力空間を第一原理から導出し、現行 BCI テキスト化パイプラインにおける平均 86.26% の容量損失を監査するとともに、Lean 4.36.0 による指示三角形定理と任意 @joule 分離の証明、64 バイト LIQB1 フレームでの 120/120 試行再構成を検証する。"
+title: "感覚チャネル崩壊を超えて：完全な 7×4 生物物理入力アトラス、指示三角形定理、および Liquid Language における多チャネル意図"
+deck: "7種のエネルギー・場キャリアと4段階の因果変換深度にわたる生体・シリコン間入力チャネルの28セル物理・神経生物学空間を導出し、現代のブレイン・コンピュータ・インタフェース（BCI）からテキストへのパイプラインにおける平均86.3%の容量損失を監査するとともに、指示三角形と任意の @joule 実行時分離を定式化し、64バイトの Liquid Language バイナリ線形式バージョン1（LIQB1）フレームにおいて 120/120 の多チャネル意図試行を検証する。"
 lang: "ja"
 source: "sensory-channel-collapse-bci-intent"
-complete: false
+complete: true
+---
+
+<div id="beyond-sensory-channel-collapse-a-complete-74-biophysical-input-atlas-the-referent-triangle-theorem-and-multi-channel-intent-in-liquid-language" class="anchor-alias" aria-hidden="true"></div>
+
+<ul id="terms" class="sr-only" aria-label="定義された頭字語と略語">
+  <li>AAC: 拡大代替コミュニケーション（Augmentative and Alternative Communication）</li>
+  <li>ACh: アセチルコリン神経修飾物質（Acetylcholine）</li>
+  <li>ACM: 計算機学会（Association for Computing Machinery）</li>
+  <li>AI: 人工知能（Artificial Intelligence）</li>
+  <li>ALS: 筋萎縮性側索硬化症（Amyotrophic Lateral Sclerosis）</li>
+  <li>ASAP: 特定用途向けシステム・アーキテクチャ・プロセッサ会議（Application-Specific Systems, Architectures and Processors）</li>
+  <li>ASCII: 情報交換用米国標準コード（American Standard Code for Information Interchange）</li>
+  <li>ASHA: 米国言語聴覚学会（American Speech-Language-Hearing Association）</li>
+  <li>BCG: 心弾図・機械的心拍反動計測（Ballistocardiography）</li>
+  <li>BCI: ブレイン・コンピュータ・インタフェース（Brain-Computer Interface）</li>
+  <li>BLAKE3: 16バイト LIQB1 因果フレーム完全性に用いる暗号学的ハッシュ関数</li>
+  <li>BOLD: 血中酸素濃度依存性磁気共鳴コントラスト（Blood-Oxygen-Level-Dependent）</li>
+  <li>BPE: バイト対符号化（Byte Pair Encoding）</li>
+  <li>CACM: Communications of the ACM</li>
+  <li>CER: 文字誤り率（Character Error Rate）</li>
+  <li>CMOS: 相補型金属酸化膜半導体（Complementary Metal-Oxide-Semiconductor）</li>
+  <li>CO2: 二酸化炭素（Carbon Dioxide）</li>
+  <li>CODATA: 国際科学会議データ委員会（Committee on Data of the International Science Council）</li>
+  <li>CONFLICT: 矛盾許容二線式 (1,1) の肯定・反駁同時成立状態</li>
+  <li>CPU: 中央演算処理装置（Central Processing Unit）</li>
+  <li>CTRL: 神経筋制御研究ラボ接頭辞（CTRL-labs）</li>
+  <li>DA: ドーパミン神経修飾物質（Dopamine）</li>
+  <li>DOF: 自由度（Degrees of Freedom）</li>
+  <li>DOI: デジタルオブジェクト識別子（Digital Object Identifier）</li>
+  <li>DVS: 動的ビジョンセンサ非同期イベントカメラ（Dynamic Vision Sensor）</li>
+  <li>ECG: 心電図（Electrocardiography）</li>
+  <li>ECoG: 皮質脳波・硬膜下皮質表面記録（Electrocorticography）</li>
+  <li>EDA: 皮膚電気活動（Electrodermal Activity）</li>
+  <li>EEG: 脳波（Electroencephalography）</li>
+  <li>EGG: 胃電図・腸管緩徐波記録（Electrogastrography）</li>
+  <li>EMG: 筋電図（Electromyography）</li>
+  <li>EOG: 眼電図・角膜網膜双極子計測（Electrooculography）</li>
+  <li>ERN: エラー関連陰性電位・前頭中心部葛藤電位（Error-Related Negativity）</li>
+  <li>FAIR: Fundamental AI Research</li>
+  <li>FSCV: 高速掃引サイクリックボルタンメトリー（Fast-Scan Cyclic Voltammetry）</li>
+  <li>GEVI: 遺伝学的にコード化された膜電位指示薬（Genetically Encoded Voltage Indicator）</li>
+  <li>GPT: 生成的事前学習トランスフォーマ（Generative Pre-trained Transformer）</li>
+  <li>HbO2: 酸素化ヘモグロビン（Oxygenated Hemoglobin）</li>
+  <li>HbR: 脱酸素化ヘモグロビン（Deoxygenated Hemoglobin）</li>
+  <li>HCI: ヒューマン・コンピュータ・インタラクション（Human-Computer Interaction）</li>
+  <li>HRV: 心拍変動（Heart Rate Variability）</li>
+  <li>HTML: ハイパーテキストマークアップ言語（HyperText Markup Language）</li>
+  <li>IEEE: 電気電子技術者協会（Institute of Electrical and Electronics Engineers）</li>
+  <li>INF: IEEE-754 浮動小数点無限大例外状態</li>
+  <li>JSON: JavaScript Object Notation</li>
+  <li>LC: 青斑核・脳幹ノルアドレナリン作動性核（Locus Coeruleus）</li>
+  <li>LFP: 局所場電位（Local Field Potential）</li>
+  <li>LIQB: Liquid Language バイナリ・マジックヘッダ接頭辞</li>
+  <li>LIQB1: Liquid Language バイナリ線形式バージョン1（64バイトフレーム）</li>
+  <li>LLM: 大規模言語モデル（Large Language Model）</li>
+  <li>LM: 言語モデル（Language Model）</li>
+  <li>MAE: 平均絶対誤差（Mean Absolute Error）</li>
+  <li>MAP: 2値注釈付き矛盾許容論理（Paraconsistent Annotated Logic with Annotation of Two Values）</li>
+  <li>MCG: 心磁図（Magnetocardiography）</li>
+  <li>MEA: 微小電極アレイ（Microelectrode Array）</li>
+  <li>MEG: 脳磁図（Magnetoencephalography）</li>
+  <li>MMG: 筋音図・筋側面圧計測（Mechanomyography）</li>
+  <li>MUAP: 運動単位活動電位（Motor-Unit Action Potential）</li>
+  <li>NAN: 非数（Not-a-Number）IEEE-754 浮動小数点例外状態</li>
+  <li>NCL: ヌル規約論理（Null Convention Logic）クロックレス二線式ハードウェアファミリ</li>
+  <li>NE: ノルエピネフリン（Norepinephrine）</li>
+  <li>NEJM: New England Journal of Medicine</li>
+  <li>NULL: 二線式 (0,0) 証拠不十分待機スペーサ</li>
+  <li>NV: ダイヤモンド中窒素・空孔量子スピン欠陥（Nitrogen-Vacancy）</li>
+  <li>OD: 光学密度（Optical Density）</li>
+  <li>OPM: 光ポンピング磁力計（Optically Pumped Magnetometer）</li>
+  <li>P300: 約300 ms付近の頭頂部陽性事象関連電位</li>
+  <li>PASS: 事前登録反証試験合格</li>
+  <li>PNAS: Proceedings of the National Academy of Sciences</li>
+  <li>RAPL: オンチップエネルギーカウンタインタフェース（Running Average Power Limit）</li>
+  <li>REFUTED: 二線式 (0,1) 否定拒否・反駁状態</li>
+  <li>REPLAY: 決定論的ビット完全一致検証検査接頭辞</li>
+  <li>REST: Representational State Transfer</li>
+  <li>RNN: 回帰型ニューラルネットワーク（Recurrent Neural Network）</li>
+  <li>ROI: 関心領域（Region of Interest）</li>
+  <li>ROLE: 代数的 Kanerva 超高次元ロールベクトル接頭辞</li>
+  <li>SCBI: 感覚チャネル崩壊・BCI意図反証試験ファミリ</li>
+  <li>SCR: 皮膚コンダクタンス反応（Skin Conductance Response）</li>
+  <li>SHA: セキュアハッシュアルゴリズム（Secure Hash Algorithm）</li>
+  <li>SI: 国際単位系（International System of Units）</li>
+  <li>SIGGRAPH: Special Interest Group on Computer Graphics and Interactive Techniques</li>
+  <li>SQUID: 超伝導量子干渉素子（Superconducting Quantum Interference Device）</li>
+  <li>SSVEP: 定常視覚誘発電位（Steady-State Visually Evoked Potential）</li>
+  <li>TH22: 2-of-2 ヌル規約論理ヒステリシスゲート</li>
+  <li>TPAMI: IEEE Transactions on Pattern Analysis and Machine Intelligence</li>
+  <li>TTS: 音声合成（Text-to-Speech synthesis）</li>
+  <li>UCB: 普遍符号化基底（Universal Coding Basis）</li>
+  <li>URL: 統一資源位置指定子（Uniform Resource Locator）</li>
+  <li>US: 超音波機械的イメージング（Ultrasound）</li>
+  <li>VOC: 揮発性有機化合物（Volatile Organic Compound）</li>
+  <li>VSA: ベクトル記号アーキテクチャ（Vector Symbolic Architecture）</li>
+  <li>XOR: 排他的論理和・可逆ビット単位結合演算子</li>
+</ul>
+
+<p class="font-mono text-xs text-brand-slate mb-6">
+  対話型シミュレータ: <a href="/living/liquid-channels/">/living/liquid-channels/</a> · 決定論的レシート（<code>6 / 6</code> ファイル、<code>--verify-replay</code> で SHA-256 検証済み）: <a href="/data/sensory-channels/manifest.json">/data/sensory-channels/manifest.json</a> (<code>sha256: 0249f0c24adb7694...</code>) · 28セル入力アトラス: <a href="/data/sensory-channels/theoretical-input-channel-atlas.json">/data/sensory-channels/theoretical-input-channel-atlas.json</a> · 検証済み引用文献（<code>42</code> 件の DOI + <code>2</code> 件の一次アーカイブ）: <a href="/data/sensory-channels/citation-registry-verified.json">/data/sensory-channels/citation-registry-verified.json</a>
+</p>
+
+> **結論: 多チャネルの人間・神経の意図を `1D` のキーボード文字列へ崩壊させるのをやめよ。** 現代のほぼすべての `BCI`、神経運動リストバンド、およびマルチモーダル `AI` パイプラインは、`3D` の視線・指差しレイ、連続的な手首 `sEMG` 運動単位スパイク列、皮質 `ECoG`/`MEA` ダイナミクス、そして `150 ms` 未満の前頭中心部 `ERN` 葛藤電位といった豊かな時空間生理信号を復号しながら、最終的にそれらを `1D` の文字列へと絞り込んでいる（代表的な `9` システムで `72.5%-98.1%` の容量損失）。本研究はガジェットを場当たり的に列挙する代わりに、**生体からシリコンへの入力チャネルの完全な `7 × 4 = 28` セル物理・神経生物学空間**を導出し、意図が**指示三角形（Referent Triangle）** $\mathcal{I} = \Phi(c_{\text{sense}}, o \in \mathcal{S}_t, \mathcal{G}_t)$ の中に存在することを証明する（したがって喉が渇いているときに閉じた食器棚を指差す行為は決定論的に `Retrieve(ceramic_cup, via=Open(cupboard))` へと解決されるのに対し、単なる名詞だけでは容器の経路か対象物のいずれかが失われる）。さらに、エネルギーメタデータ（`@joule`）は言語ゲートではなく厳密に `Option<JouleEnvelope>` であることを確立し、`1D` テキストの **`4 / 120`（`3.33%`）** に対し、`64` バイト `LIQB1` フレームにおける **`120 / 120`（`100.0%`）** の意図再構成を検証する。
+
 ---
 
 <div id="abstract" class="anchor-alias" aria-hidden="true"></div>
 
 ## 要旨
 
-現代のブレイン・コンピュータ・インタフェース (`BCI`) や手首神経筋電 (`sEMG`) システムは、3D 視線・指差し光線、運動単位スパイク列、皮質脳波 (`ECoG`)、および 80 から 150 ms で生じる前頭中心部エラー関連陰性電位 (`ERN`) といった豊かな時空間生理信号を復号しながら、最終出力を一次元の文字列へ直列化することで、主要 9 システムにおいて 72.5% から 98.1% (平均 `86.26%`) の生理学的チャネル容量を失っている。
+Bolt による1980年の *"Put-That-There"* メディアルーム [1] や乳児の前言語的指差し [2] から Oviatt のマルチモーダル相互作用原理 [3] に至るまで、人間のコミュニケーションは低エントロピーの身体ジェスチャを共有空間シーン $\mathcal{S}_t$ と語用論的共通基盤 $\mathcal{G}_t$ [4, 5] に結び付けている。それにもかかわらず、手首運動単位 `sEMG` [17]、硬膜下発話 `ECoG` [22, 23, 38]、皮質内 `MEA` 手書き・発話デコーダ [25, 26]、ウェアラブル `OPM`-`MEG` タイピング（`Brain2Qwerty`）[28, 30]、`P300`+`LLM` スペラ（`ChatBCI`）[39]、および `fMRI` 意味再構成 [32] にわたる現代の神経・神経運動インタフェースは、一様に **`1D` テキスト直列化**で終端している。多チャネル生理信号を文字へと崩壊させると、連続的な把持インピーダンスが破棄され、発話語数 `0` の空間的曖昧性解消が消去され、意識的な音声 `"stop"` 命令より数百ミリ秒早く発火する自動的な `80-150 ms` の `ERN` 生体エラー拒否信号 [20, 21] が無視される。
 
-本研究はガジェットの列挙を排し、300 K 非電離領域における 7 つの物理キャリアと 4 つの因果変換深度の直積から閉じた `7 x 4 = 28` セル入力アトラス (`34` モダリティ、DOI 実証済み文献 `42` 件) を導出する。さらに `Lean 4.36.0` 上で**指示三角形定理** (`L10_referent_triangle_beats_1d_word_collapse`) と**言語・実行時分離規則** (`L9_core_intent_injective_without_joule`: `@joule` は `Option<ThermodynamicEnvelopeTier>` であり言語要件ではない) を機械検証し、`@sense` チャネルを 64 バイト `LIQB1` フレームへ降ろすことで、1D テキストの `4 / 120` (`3.33%`) に対し `120 / 120` (`100.0%`) の多チャネル意図再構成を達成した (`unmetered`; シミュレータ [/living/liquid-channels/](/living/liquid-channels/)、検証証跡 [/data/sensory-channels/manifest.json](/data/sensory-channels/manifest.json))。
+ガジェット一覧と `1D` トークンのボトルネックを第一原理の物理的基盤に置き換えるため、第1節では**生体からシリコンへの完全な `7 × 4` 入力チャネル行列**（物理エネルギー・場キャリア `7` 種 × 因果変換深度 `4` 段階 = `34` モダリティにわたる `28 / 28` の実在生物物理セル）を導出し、姉妹研究 [液体言語（`/papers/liquid-language/`）](/papers/liquid-language/) の中核意味階層（`@root`、`@flux`、`@epist`、`@tempo`）への分割不変な飽和を検証する。第2節では、全キャリアにわたり空間分解能、レイテンシ、生の生理学的帯域幅（`bits/s`）、および侵襲度（`T0-ambient` から `T3-intracortical`）を定量化する [6-37]。第3節では**感覚チャネル崩壊**（代表的な `9` システムで平均 `86.26%` の容量損失）を監査し、LeCun の表現批判 [43] と `AAC` の臨床エビデンス [5, 44] を統合して**指示三角形定理**を証明するとともに、**言語・実行時分離規則**（`Option<JouleEnvelope>`）を確立する。第4節では `@sense` から `LIQB1` `64` バイト線形式への降下を定義する。第5節では、テキスト崩壊の4つの失敗スイートにわたる決定論的な **`120` 試行の指差し・文脈＋多チャネルベンチマーク**を評価する（Liquid の `120 / 120` に対し、`1D` テキストは `4 / 120`、`LLM` 事前分布付きテキストは `35 / 120`）。第6節では事前登録された8つの反証試験（`SCBI-F1`-`SCBI-F8`、すべて `PASS`）と内容アドレス指定レシート（`sha256: 0249f0c24adb7694...`）を報告し、第7節では臨床的・物理的適用範囲の境界を明記する。
+
+---
+
+<div id="1-first-principles-physical-derivation-of-organism-to-silicon-input-channels" class="anchor-alias" aria-hidden="true"></div>
+
+## 1. 生体からシリコンへの入力チャネルの第一原理物理導出
+
+市販の入力デバイス（*マウス、マイクロフォン、アイトラッカ、`EEG` キャップ、リストバンド*）を列挙することは、一時的な工業製品のパッケージングと物理的能力とを混同している。生体からシリコン受信機への意図のいかなる因果的伝達も、**物理エネルギーまたは場のキャリア**を介して空間と組織を横断して結合し、明確に定義された**因果変換深度**において生体の行為・知覚ループから信号を取り出さなければならない。
+
+生体温度（`300 K`、非電離領域）で利用可能な**7つの基本物理エネルギー・場キャリア**と**4つの因果変換深度**を直積すると、閉じた `7 × 4 = 28` セルの物理空間が得られる。
+
+- **7つの物理エネルギー・場キャリア（`C1`-`C7`）：**
+  1. **`C1` 機械・運動学・粘弾性音響：** 応力テンソル $\sigma_{ij}$、骨格変位 $\mathbf{u}(t)$、剪断・滑り力、および声道・筋圧力波 $\Delta p(t)$。
+  2. **`C2` 光学・光子・放射計測：** 環境光・能動光子放射輝度 $L_\lambda(\mathbf{r}, \boldsymbol{\omega}, t)$、血行動態光学密度 $\Delta\text{OD}$、および膜電位/$\text{Ca}^{2+}$ 蛍光 $\Delta F / F$。
+  3. **`C3` 生体電気・電気生理：** 膜貫通活動電位、α運動単位スパイク列、自律神経双極子、および体積伝導頭蓋・皮質電位 $\Phi(\mathbf{r}, t)$。
+  4. **`C4` 磁気生理・量子スピン：** 細胞内樹状突起・軸索の一次磁気誘導 $\mathbf{B}(\mathbf{r}, t)$（`fT`-`pT` の `OPM`/`SQUID`/`NV` ダイヤモンド）および核スピン磁化 $\mathbf{M}(t)$（`fMRI` `BOLD`）。
+  5. **`C5` 超音波・脳深部音響：** ミリメートルから `100 µm` の弾性波後方散乱、メタマテリアルによるモード分離、および微小血管パワードップラーシフト $\Delta f_D$。
+  6. **`C6` 生化学・代謝・内受容感覚：** 化学ポテンシャル $\mu_i$、汗・間質液の分析物濃度 $c_i(t)$、揮発性プルーム、呼吸位相、および `0.05 Hz` 腸管緩徐波。
+  7. **`C7` 共有世界空間・語用論的文脈（$\mathcal{S}_t \times \mathcal{G}_t$）：** 計量3Dシーン包含トポロジー（`inside(o, c)`）、近接空間学（プロクセミクス）、恒常性・概日事前分布、および内容アドレス指定された共通基盤。
+- **4つの因果変換深度（`D1`-`D4`）：**
+  - **`D1` 外受容・環境境界：** 環境シーン、光学波面、または接触面境界で結合される信号。
+  - **`D2` 体性・顕在運動：** 随意的な筋骨格運動学、両眼眼球運動レイ、および声道調音。
+  - **`D3` 自律神経・内臓・生化学：** 不随意の交感・迷走神経、瞳孔 `LC`-`NE`、血管、呼吸、および代謝変調。
+  - **`D4` 末梢神経筋および頭蓋・皮質内神経：** 脊髄α運動プール（`sEMG`/`MMG`）、頭蓋電場・磁場・超音波場、および硬膜下・皮質内神経集団。
+
+侵襲度は4つの臨床階層へと明確に直交化される。すなわち、**`T0-ambient`**（非侵襲ウェアラブル、光学、または環境センサ）、**`T1-epidural`**（硬膜穿刺を伴わない経皮間質パッチまたは頭蓋窓・硬膜外超音波結合）、**`T2-subdural`**（実質侵入を伴わない血管内静脈ステント電極または硬膜下皮質表面グリッド）、および **`T3-intracortical`**（実質内微小電極、光学 `GEVI`、または神経化学マイクロプローブ）である。
+
+[`/data/sensory-channels/theoretical-input-channel-atlas.json`](/data/sensory-channels/theoretical-input-channel-atlas.json) を評価すると、**`28 / 28` すべてのキャリア×深度セル**が物理的に実現された査読済み変換チャネル（`34` 種の異なるモダリティ）に対応していることが確認される。さらに、研究 #36 の普遍液体チャネル射影（`lean/UCB/Liquid.lean` の `Theorem L1` および `Theorem L2`）を大域プール（`K = 1`）、変換深度（`K = 4`）、物理キャリア（`K = 7`）、または個別セル（`K = 28`）ごとのグループ化に適用すると、任意の実行時エネルギーメタデータ `Option<@joule>` と対になった**完全に同一の4軸中核意味基底** `{@root, @flux, @epist, @tempo}` が導出される。
+
+![図1：物理エネルギーキャリア7種×因果変換深度4段階による完全な入力アトラス](/figures/sensory-channel-collapse/seven-carrier-transduction-atlas.svg)
+
+---
+
+<div id="2-biophysical-master-survey-across-all-seven-energy-and-field-carriers" class="anchor-alias" aria-hidden="true"></div>
+
+## 2. 全7種のエネルギー・場キャリアにわたる生物物理マスター調査
+
+各キャリアクラスは、`1D` テキスト直列化によって体系的に破壊される固有の時空間・帯域幅物理特性を備えている。
+
+1. **`C1` 機械・運動学・粘弾性音響（`C1_D1`-`C1_D4`）：** 直示的な手・指の指差しレイ（角度精度 `0.8°-1.5°`、レイテンシ `8-25 ms`、`45-160 bits/s`）は、発話語数 `0` で複数物体の指示対象を接地させる [1, 2]。指先の機械受容器は初期滑りや脆弱物の圧潰を防ぐため `5-15 ms` 以内に法線・剪断把持力を調整し（`60-240 bits/s`）[6]、`8-12 Hz` の生理的微小振戦は中枢運動ループ利得を追跡する [7]。音声言語は語彙スループット約 `~39 bits/s` 付近に収束しつつ [8]、`15-45 bits/s` の非語彙的 $F_0$ 輪郭・スペクトル傾斜・吸着音・呼気手がかり、あるいは無声舌超音波運動学（`25-60 ms`）[9] の上に乗っており、筋側面の `MMG`（`10-30 ms`、`20-80 bits/s`）は皮膚・電極間インピーダンスドリフトなしに機械的筋線維動員を捉える [10]。
+2. **`C2` 光学・光子・放射計測（`C2_D1`-`C2_D4`）：** 非同期イベント駆動型 `DVS` 網膜はフレームぶれなしにマイクロ秒（`20 µs-1 ms`）の運動エッジを `250-4,000 bits/s` で捕捉する [15]。両眼 `3D` 視線・輻輳奥行き（`0.3°-0.8°`、`2-15 ms`、`35-120 bits/s`）と固視マイクロサッカード [12] は発話開始前に中心窩共同注意を表出させる。瞳孔径（`200-800 ms`、`2-10 bits/s`）は皮膚 `rPPG` 脈波 [13] と並んで一過性の脳幹 `LC`-`NE` 驚きおよび認知負荷を指標化し [11]、皮質 `fNIRS` は $\text{HbO}_2/\text{HbR}$ 作業負荷を追跡し（`T0-ambient`）[14]、化学遺伝学的 `GEVI` 指示薬は単一細胞体のミリ秒膜電位軌道を分解する（`T3-intracortical`）[16]。
+3. **`C3` 生体電気・電気生理（`C3_D1`-`C3_D4`）：** 近接場静電容量プリタッチ、`EOG`、心臓 `ECG` `HRV` [18]、および一過性 `EDA` `SCR` [19] に加え、`C3_D4` は4つの神経・神経筋階層に広がる。
+   - *末梢運動単位（`T0-ambient`）：* 高密度手首 `sEMG`（`Kaifosh et al. / CTRL-labs`, *Nature* 2025 [17]）は、指の動きより `15-45 ms` *先行して*脊髄α運動単位スパイク列を分解する（`80-300 bits/s` の連続 `6`-`DOF` 力・剛性多様体）。
+   - *非侵襲頭蓋（`T0-ambient`）：* 頭皮・耳介 `EEG` は `SSVEP`/`P300` 選択に加え、**前頭中心部 `ERN`（`Error-Related Negativity`、`80-150 ms`）**を運ぶ。これは動作の滑りや `BCI` の誤選択が生じた瞬間に背側前帯状皮質で発生する自動的葛藤電位であり、意識的な音声訂正より `250-500 ms` *前に*発火する [20, 21]。
+   - *硬膜下・血管内（`T2-subdural`）：* 高密度発話・運動・声調 `ECoG`（`1-3 mm`、`10-40 ms` 高$\gamma$帯、`50-260 bits/s`）[22, 23, 38] および静脈内 `Stentrode` アレイ [24]。
+   - *皮質内（`T3-intracortical`）：* 刺入型 `MEA` 単一ユニットスパイク＋`LFP`（`0.05-0.4 mm`、`1-15 ms`、`200-1,500 bits/s`）[25, 26, 27]。
+4. **`C4` 磁気生理・量子スピン（`C4_D1`-`C4_D4`）：** 磁場は導電率による滲みをほぼゼロに抑えて頭蓋骨と組織を透過し、遮蔽のない `6`-`DOF` 指コイル、非接触の筋・心臓 `OPM`、ウェアラブル室温 `OPM`-`MEG`（`3-8 mm`、`5-30 ms`、`15-80 bits/s`）[28, 29, 30]、`NV` ダイヤモンド単一軸索量子磁力計測（`0.5-2 ms`）[31]、および全脳 `fMRI` `BOLD` 意味多様体（`1.5 mm`、`4-10 s` 遅延）[32] に及ぶ。
+5. **`C5` 超音波・脳深部音響（`C5_D1`-`C5_D4`）：** 空中フェーズドアレイソナーおよび**ハードウェア符号化機械的メタマテリアル・モダリティ分離**（`Kim, Avila et al., Rice University`, *Science Advances* [34]）は法線圧力・剪断・振動モードを `2-25 ms` で受動的に分解し（`T0-ambient`）、一方で**機能的超音波（`fUS`）**（`Norman, Maresca, Shapiro & Andersen`, *Neuron* 2021 [33]）は **`100 µm` の深部組織微小血管分解能**（`100-400 ms`）を達成し、硬膜や皮質を穿刺することなく単一試行の運動前到達・サッカード意図を復号する（`T1-epidural`）。
+6. **`C6` 生化学・代謝・内受容感覚（`C6_D1`-`C6_D4`）：** 環境 `VOC` 危険プルーム、大脳辺縁系に引き込まれる鼻呼吸位相（`0.15-0.35 Hz`）[36]、多重化汗電気化学バイオセンサ（`lactate`、`glucose`、`cortisol`）[35]、`0.05 Hz` 腸管 `EGG` 胃リズム [37]、およびサブ秒 `FSCV` 神経修飾物質（`DA`/`ACh`）過渡応答は、恒常性事前分布と符号付き報酬予測誤差を条件付ける。
+7. **`C7` 共有世界空間・語用論的文脈（`C7_D1`-`C7_D4`）：** シーン包含グラフ $\mathcal{S}_t$（`inside(cup, cupboard)`）、近接到達可能性、食後・水分補給事前分布、および `BLAKE3` 索引付きエピソード共通基盤 $\mathcal{G}_t$ [4, 5] は、最小限の生体信号が一義的な命令となるための関係的環境を供給する。
+
+| キャリア（各 `4` 深度） | 空間限界 | レイテンシ（`ms`） | 生レート（`bits/s`） | 侵襲度 | `1D` テキストボトルネックで消去される情報 | Liquid（`@sense` → `LIQB1`）で保持される情報 |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **`C1` 機械・音響** [1,2,6-10] | `0.01-15 mm` / `0.8°` | `1 - 180` | `4 - 600` | `T0-ambient` | `3D` 指差しレイ、把持ニュートン、滑り位相、$F_0$ 韻律 | `@root` 対象 + `@flux` 力/$F_0$ + `@tempo` ストローク |
+| **`C2` 光学・光子** [11-16] | `1 µm - 20 mm` / `0.3°` | `0.02 - 2,500` | `2 - 4,000` | `T0-ambient`..`T3-intracortical` | `3D` 輻輳面、`DVS` 運動スパイク、`LC`-`NE` 驚き | `@root` 中心窩 ID + `@flux` 奥行き + `@epist` 驚き |
+| **`C3` 生体電気（`sEMG`/`ERN`/`MEA`）** [17-27] | `0.05 - 40 mm` | `1 - 2,500` | `1 - 1,500` | `T0-ambient`..`T3-intracortical` | 手首 `6`-`DOF` 剛性、`80-150 ms` `ERN` 拒否、集団多様体 | `@flux` ニュートン + `@epist` `(1,1)` `ERN` 拒否 + `@root` |
+| **`C4` 磁気・スピン（`MEG`/`NV`/`fMRI`）** [28-32] | `0.02 - 25 mm` | `1 - 6,000` | `2 - 180` | `T0-ambient`..`T1-epidural` | 遮蔽された指姿勢、厳密な空間座標、`MEG` 位相 | `@root` + `@flux` 軌道 + `@epist` `(μ, λ)` 確信度 |
+| **`C5` 超音波（`fUS`・メタマテリアル）** [33,34] | `0.1 - 8 mm`（`100 µm` `fUS`） | `2 - 400` | `2 - 160` | `T0-ambient`..`T1-epidural` | ハードウェア剪断/法線固有モード・運動前到達ベクトル | `@root` モード ID + 流体 `C(z)=0` 内の `@flux` 到達ベクトル |
+| **`C6` 生化学・内受容感覚** [35-37] | `0.01 - 500 mm` | `50 - 25,000` | `0.05 - 40` | `T0-ambient`..`T3-intracortical` | 水分・血糖状態、吸気位相、`DA` 誤差符号 | `@tempo` 緩徐時間軸 + `@epist` 符号付き誤差 + $\mathcal{G}_t$ 事前分布 |
+| **`C7` 空間・共通基盤** [1,4,5] | `1 - 50 mm` / `O(1)` ハッシュ | `0.01 - 1,000` | `0.2 - 1,000` | `T0-ambient` | `inside(cup, cupboard)` 経路、語数 `0` の双子識別、履歴 | `64 B` `LIQB1` 内の消去 `0` `XOR` `(Container ⊕ G_t)` |
+
+---
+
+<div id="3-critique-of-sensory-channel-collapse-across-contemporary-bci-and-ai" class="anchor-alias" aria-hidden="true"></div>
+
+## 3. 現代の BCI および AI における感覚チャネル崩壊の批判的検討
+
+<div id="31-quantitative-audit-of-nine-flagship-bci-to-text-pipelines" class="anchor-alias" aria-hidden="true"></div>
+
+### 3.1 主要9種の BCI-テキスト変換パイプラインの定量監査
+
+[`/data/sensory-channels/bci-channel-collapse-survey.json`](/data/sensory-channels/bci-channel-collapse-survey.json) に収録された現代の主要な `BCI` および神経運動基盤モデルはすべて、`1D` テキストトークンを普遍的な目標表現として扱っており、根底にある生理学的チャネル容量の **`72.50%` から `98.08%`（平均 `86.26%`）**を破棄している。
+
+- **非侵襲磁気・電気生理 → キーストロークおよびトークン：** `Meta` `FAIR` の `Brain2Qwerty`（`Lévy et al.`, *Nature Neuroscience* 2026 [30]；`Défossez et al.` [29] を発展）は、非侵襲 `MEG`/`EEG` を直接 `Qwerty` 文字列へと復号し（`MEG` `CER` 約 `~29%-32%`）、約 `~65 bits/s` の感覚運動・意味場活動を約 `~11.5 bits/s` の `1D` テキストへと崩壊させている（`-82.3%`）。同様に、`ChatBCI`（`Hong et al.` [39]）は `P300` 頭皮 `EEG` を `LLM` の文自動補完へと流し込み（`-72.5%`；神経拒否レールがないため `LLM` 事前分布が少数派のユーザ意図を頻繁に上書きする）、`BrainMosaic`（`Li et al.` [40]）は `EEG` 意味グラフを離散トークンへと絞り込み（`-80.9%`）、`Tang et al.` [32] は `fMRI` `BOLD` 軌道を `GPT` ビームサーチへ射影して（`-80.0%`）厳密な空間指示対象とサブ秒のタイミングを失っている。
+- **末梢運動単位 `sEMG` → `21 wpm` テキスト：** `CTRL-labs at Reality Labs`（`Kaifosh et al.`, *Nature* 2025 [17]）は画期的な非侵襲 `16` チャネル手首神経運動インタフェースを実証した。しかし、手首運動単位スパイク列（`6`-`DOF` 指先力、共収縮剛性、および `15-45 ms` の運動前先行にわたる約 `~240 bits/s`）をテキスト専用の `LLM` エージェントに入力するために離散的な手書き文字（`20.9 wpm` $\approx$ `11.6 bits/s`）へと直列化した瞬間、連続的な機械的制御（`@flux`）の **`95.17%`** が消失する。
+- **侵襲的 `ECoG`・`MEA` および深部 `fUS` → 文字ストリーム：** 皮質内手書き入力（`Willett et al.` 2021 [25]、約 `~650 bits/s` の `MEA` スパイクから `90 char/min` $\approx$ `12.5 bits/s`、`-98.08%`）、発話神経補綴（`Moses et al.` [22]；`Willett et al.` 2023 [26]、`62 wpm`）、および `Huashan / StairMed` のデュアルアレイ中国語声調・調音 `ECoG` システム（`Liu et al.` [38]、`256` ch `ECoG` から約 `~110 char/min` で想像発話 `>90%`、`-89.09%`）は卓越した臨床的発話再建を達成している。しかし `Metzger et al.`（*Nature* 2023 [23]）が `78 wpm` のテキストと並列に非テキストの顔アバター作動層を追加して実証した通り、**テキスト単独では身体化された韻律、表情態度、および空間直示が脱落する**。同様に、`Norman et al.` の `100 µm` `fUS` デコーダ [33] は連続的な運動前到達ベクトルを本来的に抽出できるにもかかわらず、`1D` テキストラベルがそれを不必要に離散化してしまう（`-88.57%`）。
+
+<div id="32-world-observation-vs-linguistic-articulation" class="anchor-alias" aria-hidden="true"></div>
+
+### 3.2 世界観察 対 言語的調音
+
+この経験的ボトルネックは、AI理論、ヒューマン・コンピュータ・インタラクション、および臨床リハビリテーション実践のすべてにおいて一致している。
+1. **知覚世界モデル 対 近似的言語圧縮：** *Lex Fridman Podcast #416*（2024年3月7日）[43] において、Yann LeCun は逐語的に *"Language is a very approximate representation of percepts and/or mental models"*（言語は知覚やメンタルモデルの極めて大まかな近似表現にすぎない）、また *"most of what we learn and most of our knowledge is through our observation and interaction with the real world, not through language"*（我々が学ぶことと知識の大半は言語ではなく実世界の観察と相互作用を通じたものだ）と指摘した。*（方法論的注記：広く流布している警句 `"language is articulation, not intelligence"` はこの区別を概念的に言い換えたものであり、逐語的な引用ではない。）* 直列化されたテキストを人間・機械知能の内部バスとして扱うことは、損失のある放送用コーデックを根底の知覚運動状態と取り違える誤りである。
+2. **マルチモーダル相補性（`Oviatt 1999`）および `AAC` 臨床実践（`ASHA`）：** マルチモーダルに関する通説を経験的に反駁した Oviatt の古典的研究 [3] は、発話とジェスチャが**冗長ではなく相補的**であることを確立した。人間は空間的位置や対象識別を担わせるために自発的に指差しを行い、ジェスチャで示せない内容のみを発話または発声することで、指示エラーと認知負荷を削減している。Light と McNaughton [5] および `ASHA` Practice Portal [44] に記録された臨床 `AAC` 実践においても、`3D` 視線、眉・しかめ面の `sEMG`、呼吸位相、および共有された室内文脈によってすでに指示対象が特定されているにもかかわらず、`ALS`、脳幹卒中、または脳性麻痺のある人々に `1D` の一文字ずつのスペリングを強いることは、深刻な疲労とコミュニケーションからの排除をもたらす。
+
+<div id="33-the-referent-triangle-theorem" class="anchor-alias" aria-hidden="true"></div>
+
+### 3.3 指示三角形定理（The Referent Triangle Theorem）
+
+$c_{\text{sense}} \in \mathcal{C}$ を非テキスト多チャネル感覚フレーム、$\mathcal{S}_t = (V_t, E_{\text{contain}}, A_t)$ を有向包含辺 $(o_i, c_j) \in E_{\text{contain}}$（`inside(o_i, c_j)`）およびアフォーダンス述語 $A_t$ を持つ物理・仮想シーングラフ、そして $\mathcal{G}_t$ を共有語用論的文脈（現在有効な課題・恒常性レジームおよび先行コミットメント）[4] とする。
+
+**定理1（指示三角形の非分解可能性）。** *意図解決は既約な三項演算子*
+$$\mathcal{I}^* = \Phi(c_{\text{sense}},\, o \in \mathcal{S}_t,\, \mathcal{G}_t)$$
+*であり、包含辺 $E_{\text{contain}} \subset \mathcal{S}_t$ または有効な共通基盤 $\mathcal{G}_t$ のいずれかを欠くいかなる `1D` 語彙射影 $\pi_{\text{1D}}(c_{\text{sense}}) \in \Sigma^*$ も、物理的に異なる行為計画に対して単射とはならない。*
+
+*構成的証人（閉じた食器棚の包含直示）：* 台所シーン $\mathcal{S}_t$ に2つの不透明な閉じた食器棚（`{ceramic_cup, espresso_demitasse, dinner_plate}` を収めた `cupboard_oak` と、`{electrolyte_bottle, coffee_tin, napkin}` を収めた `pantry_left`）があり、ユーザがレジーム $\mathcal{G}_t = \text{hydration\_thirst}$ にある状態で、`cupboard_oak` へ発話語数 `0` の `3D` 視線＋指差しレイ $\mathbf{r}(t)$ を向けたとする。
+- **単独の `1D` 容器名詞（`"cupboard"`）：** `Open(cupboard_oak)` は特定できるが、内部に隠れた3つの物体 `{ceramic_cup, espresso_demitasse, dinner_plate}` を区別できない（`1 / 3` の曖昧性）。
+- **単独の `1D` 対象名詞（`"cup"` または `"drink"`）：** 遮蔽された対象クラスは名指しできるが、閉じた不透明容器（`cupboard_oak` 対 `pantry_left`）のどちらを先に開けるべきかを指定できない。
+- **Liquid 指示三角形（`LIQB1`）：** レイ $\mathbf{r}(t)$ が `@root` 内で `cupboard_oak` を束縛し、消去ゼロの可逆 Kanerva `XOR` 合成 [研究 #36 の文献 29] が $Q = (\text{rotl}(\text{cupboard\_oak}, 5) \oplus \text{ROLE\_CONTAINER}) \oplus (\text{rotl}(\text{hydration\_thirst}, 13) \oplus \text{ROLE\_CONTEXT})$ を計算して、`1 × 64 B` フレーム内で `Retrieve(target=ceramic_cup, via=Open(cupboard_oak), context=hydration_thirst)` と一意に照合する（発話語数 `0`、コミット前の消去ビット `0`）。
+
+<div id="34-language-vs-runtime-separation-rule-optionjouleenvelope" class="anchor-alias" aria-hidden="true"></div>
+
+### 3.4 言語・実行時分離規則（`Option<JouleEnvelope>`）
+
+よくあるアーキテクチャ上の誤解として、Liquid Language の5階層仕様があらゆるエッジセンサにハードウェア電力計測器の搭載を義務付けているというものがある。ここで正確な境界を明示する。
+
+> **規則1（`@joule` の言語・実行時分離）。** Liquid Language および `LIQB1` において、4つの意味・因果階層（`@root`、`@flux`、`@epist`、`@tempo`）が多チャネル意図再構成、矛盾許容葛藤保持、および `BLAKE3` 因果リプレイの `100%` を担う。エネルギー会計（`@joule`）は `Option<JouleEnvelope>` として型付けされた**任意の実行時メタデータ**である（不在時は `header.has_joule_flag = 0`、`meter_class = unmetered`）。シャント抵抗や `RAPL`/`IOReport` カウンタを持たない民生用ヘッドセット、ブラウザ、臨床用 `AAC` タブレット、および `BCI` 装置であっても、**`0` ビットのドリフトかつ `0` の意味劣化**で `LIQB1` 多チャネル意図を実行・検証・リプレイできる。実行環境が `Some(JouleEnvelope)` を付与する場合には、`Theorem L7_meter_lattice_non_promotion` により、解析的推定値（`est_j`）やオンチップカウンタ（`reported_j`）がボード実測シャントテレメトリ（`measured_j`）へと昇格されることが厳密に阻止される [41]。
+
+![図2：現代の BCI-テキスト変換システムにおける感覚チャネル崩壊 対 Liquid 指示三角形](/figures/sensory-channel-collapse/sensory-collapse-vs-referent-triangle.svg)
+
+---
+
+<div id="4-point-and-context-and-multi-channel-intent-architecture-in-liqb1" class="anchor-alias" aria-hidden="true"></div>
+
+## 4. LIQB1 における指差し・文脈および多チャネル意図アーキテクチャ
+
+多チャネル `@sense` 観測を単一の `64` バイト（`512` ビット）キャッシュライン `LIQB1` フレームへ降下させることで、可変長 `JSON` パースや浮動小数点 `NAN`/`INF` の危険を伴うことなく全 `7` 種の物理キャリアを写像できる。
+
+| バイトオフセット | 幅 | `LIQB1` フィールド | 多チャネル `@sense` 降下内容 |
+| :--- | :--- | :--- | :--- |
+| `0..8` | `8 B` | `magic_flags` | `"LIQB\x01"` + `has_joule_flag (0\|1)` + `7`ビット `carrier_mask (C1..C7)` + `2`ビット `meter_code` |
+| `8..16` | `8 B` | `@root` | 可逆 `XOR` 束縛された動作オペコード $\oplus$ 指差し/中心窩指示対象 ID $\oplus$ 容器辺 $\oplus$ $\mathcal{G}_t$ |
+| `16..24` | `8 B` | `@flux` | `64`ビット Bresenham 拡散確率密度ワード（`1/64` 刻み）：`sEMG` 把持ニュートン、レイ余裕、または $F_0$ |
+| `24..32` | `8 B` | `@epist` ($\mu$) | 肯定証拠ビットマスク（視線固視ロック＋運動意図開始） |
+| `32..40` | `8 B` | `@epist` ($\lambda$) | 否定反駁・拒否ビットマスク（前頭中心部 `ERN` またはしかめ面/滑りにより `86-142 ms` 以内にアサート） |
+| `40..48` | `8 B` | `@tempo` + `Option<@joule>` | 下位 `32 b`：因果位相インデックス・キャリアマスク；上位 `32 b`：`0`（`unmetered`）または隔離された `JouleEnvelope` |
+| `48..64` | `16 B` | `blake3_prefix` | `BLAKE3(bytes[0..48])[0..16]`（単一ビット破損検出 `100%`、内容アドレス指定リプレイ鍵） |
+
+クロックレス二線式 `NCL` 結晶化（`Fant & Brandt` [42]；`lean/UCB/Liquid.lean` の `Theorem L5` および `Theorem L6`）は、$C(z) = (\mu \neq \lambda) \land (\mu = 1)$ のときかつそのときに限りアクチュエータ命令を転送する。`ERN` スパイクが $(\mu, \lambda) = (1, 1)$（`CONFLICT`）または $(0, 1)$（`REFUTED`）を駆動すると、$C(z) = 0$ がフレームを物理的作動の前の可逆な流体保留状態に維持する。
+
+---
+
+<div id="5-evaluation-120-trial-multi-channel-benchmark-across-four-text-collapse-regimes" class="anchor-alias" aria-hidden="true"></div>
+
+## 5. 評価：4つのテキスト崩壊レジームにわたる120試行多チャネルベンチマーク
+
+`scripts/sensory-channels/run_channel_survey_and_intent_prototype.py` に実装され、[`/data/sensory-channels/point-and-context-benchmark.json`](/data/sensory-channels/point-and-context-benchmark.json) にアーカイブされた評価では、（1）**単独 `1D` テキスト**、（2）**`1D` テキスト + 非接地 `LLM` 事前分布**、（3）**Liquid 多チャネル（`unmetered`、`@joule = None`）**、および（4）**Liquid 多チャネル（`+ Optional @joule`）**の4つのパイプラインにわたり、**`120` 回の決定論的パラメータ化試行**（`4` スイート × `30` 試行）を検証した。
+
+| ベンチマークスイート（各 `30` 試行） | 単独 `1D` テキスト | `1D` テキスト + `LLM` 事前分布 | Liquid（`unmetered`） | Liquid（`+ @joule`） | 主要な物理的診断 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **`Suite A` · 容器・遮蔽直示** | `0 / 30` (`0.00%`) | `4 / 30` (`13.33%`) | **`30 / 30` (`100.0%`)** | **`30 / 30` (`100.0%`)** | `XOR` `(Container ⊕ G_t)` が遮蔽物＋扉経路を解決 |
+| **`Suite B` · 双子指示対象の曖昧性解消** | `0 / 30` (`0.00%`) | `9 / 30` (`30.00%`) | **`30 / 30` (`100.0%`)** | **`30 / 30` (`100.0%`)** | 追加語数 `0`（`64 B`）対 `2.711×` 冗長な座標テキスト |
+| **`Suite C` · 連続 `sEMG` 把持 `@flux`** | `4 / 30` (`13.33%`) | `22 / 30` (`73.33%`) | **`30 / 30` (`100.0%`)** | **`30 / 30` (`100.0%`)** | `0.3-22.0 N` 全域で `MAE = 0.0968 N`（圧潰 `0`、滑り `0`） |
+| **`Suite D` · `150 ms` 未満の `ERN` 拒否 `@epist`** | `0 / 30` (`0.00%`) | `0 / 30` (`0.00%`) | **`30 / 30` (`100.0%`)** | **`30 / 30` (`100.0%`)** | `86-142 ms` の `ERN` が `220 ms` コミットに平均 `105.85 ms` 先行 |
+| **合計（決定論的 `120` 試行）** | **`4 / 120` (`3.33%`)** | **`35 / 120` (`29.17%`)** | **`120 / 120` (`100.0%`)** | **`120 / 120` (`100.0%`)** | **意味乖離 `0`（`unmetered` == `+ @joule`）** |
+
+- **合格・指示対象解決（`120 / 120` 対 `4 / 120`）：** 単独 `1D` テキストが成功するのは、無変調のデフォルト把持力 `5.0 N` がたまたま `[4.4, 8.6] N` の許容窓に収まる `Suite C` の陶器マグ試行 `4 / 30` 件のみである。非接地 `LLM` 事前分布を追加すると、`Suite C` の静的クラス推測は `22 / 30`（`73.33%`；ただし濡れた物体や重心移動負荷の `8 / 30` 試行で依然として圧潰または落下）に上がり、家庭内デフォルト事前分布やスロット `0` 当て推量によって `Suite A` で `4 / 30`、`Suite B` で `9 / 30` を得るものの、`Suite D` では音声 `"stop!"` やバックスペース入力が `395-609 ms`（`220 ms` のアクチュエータ期限のはるか後）に到着するため `0 / 30` に終わる。
+- **合格・リプレイ（`120 / 120` ビット完全一致）：** 全試行の `64` バイト `LIQB1` フレーム（末尾 `16 B` `BLAKE3`）および全 `6` 個のリポジトリ JSON レシートは `--verify-replay` により `SHA-256` ドリフト `0` ビットで再現され、全 `120` 試行にわたりバイト `8..40`（`@root`、`@flux`、`@epist`）は `unmetered` フレームと `@joule` 注釈付きフレームの間でビット単位で完全に一致する。
+- **合格・レイテンシ（`1.0 ms` ゲートに対し `< 0.15 ms`）：** Apple M5 Max リファレンスホスト上でのシングルスレッド Python による `LIQB1` パッキング＋`BLAKE3` 検証は、1フレームあたり**中央値 `~0.054 ms`（`p99` `~0.145 ms`）**で実行される（`1.0 ms` のリアルタイムループ予算より `> 6.8×` 高速であり、ネイティブ Rust やシリコンではサブマイクロ秒となる）。
+
+![図3：120試行多チャネル意図ベンチマークおよび150 ms未満の ERN 生体拒否タイムライン](/figures/sensory-channel-collapse/point-context-ern-benchmark.svg)
+
+---
+
+<div id="6-pre-registered-falsifiers-scbi-f1scbi-f8-and-bit-exact-artifact-manifest" class="anchor-alias" aria-hidden="true"></div>
+
+## 6. 事前登録反証試験（`SCBI-F1`-`SCBI-F8`）およびビット完全一致アーティファクトマニフェスト
+
+[`/data/sensory-channels/falsifier-report-scbi.json`](/data/sensory-channels/falsifier-report-scbi.json) に定義された8つの事前登録反証試験はすべて決定論的にリプレイされる（`python3 scripts/sensory-channels/run_channel_survey_and_intent_prototype.py --verify-replay`）。
+
+| 反証試験 | 検証対象の仮説 | 実測結果 | 判定 |
+| :--- | :--- | :--- | :--- |
+| **`SCBI-F1`** | `7 × 4` 物理キャリア×深度アトラスが `28 / 28` セル（`34` モダリティ）を埋め、`{@root, @flux, @epist, @tempo}` へ分割不変に射影される | `28 / 28` セル充足；`K ∈ {1, 4, 7, 28}` 全域で同一の `4` 軸意味基底 | `PASS` |
+| **`SCBI-F2`** | 主要な `BCI`/神経運動-テキスト変換パイプライン（監査対象 `9` システム）が `1D` テキストボトルネックで生の生理学的容量の `>= 70%` を破棄する | `72.50%` から `98.08%` の容量破棄（平均 `86.26%`） | `PASS` |
+| **`SCBI-F3`** | 容器・遮蔽直示（`Suite A`、`30` 試行）：指示三角形が `30 / 30` を解決するのに対し、`1D` テキスト / `LLM` 事前分布は `<= 10 / 30` にとどまる | `30 / 30`（`100.0%`）対 `1D` `0 / 30`（`0.00%`）・`LLM` 事前分布 `4 / 30`（`13.33%`） | `PASS` |
+| **`SCBI-F4`** | 双子指示対象の空間的曖昧性解消（`Suite B`、`30` 試行）：`3D` レイが追加語数 `0` で `30 / 30` を解決するのに対し、厳密 `1D` テキストは `0 / 30` | `30 / 30`（`100.0%`、`64 B`）対 厳密 `0 / 30`（スロット `0` で `9 / 30`）；テキスト肥大を `2.711×` 削減 | `PASS` |
+| **`SCBI-F5`** | 連続 `sEMG` 把持 `@flux`（`Suite C`、`30` 試行）：`64`ビット確率的ビットプレーンが安全な把持 `30 / 30`（圧潰 `0`、滑り `0`）を達成する | `30 / 30`（`100.0%`、`MAE = 0.0968 N`）対 `1D` `4 / 30`（`13.33%`）・静的 `LLM` `22 / 30`（`73.33%`） | `PASS` |
+| **`SCBI-F6`** | `150 ms` 未満の `ERN` 拒否（`Suite D`、`30` 試行）：前頭中心部 `ERN`（`86-142 ms`）が `220 ms` コミット前に `30 / 30` の滑りを中止させる | `30 / 30`（`100.0%`、平均先行 `105.85 ms`）対 `395-609 ms` 音声 `"stop!"` の `0 / 30` | `PASS` |
+| **`SCBI-F7`** | 言語・実行時分離：`@joule` 省略（`unmetered`）と `Some(JouleEnvelope)` 付与の間で意味乖離が `0` である | `120 / 120` でビット完全一致の意味スライス（`bytes 8..40`）および動作結果（乖離 `0`） | `PASS` |
+| **`SCBI-F8`** | `120 / 120` フレームにわたるビット完全一致 `BLAKE3` + `SHA-256` リプレイおよびフレームあたり `< 1.0 ms` の再構成レイテンシ | `120 / 120` ビット完全一致（`REPLAY_OK: 6/6`）；フレームあたり中央値 `~0.054 ms`（`p99` `~0.145 ms`） | `PASS` |
+
+<div id="complete-verified-artifact-manifest-datasensory-channels--livingliquid-channels" class="anchor-alias" aria-hidden="true"></div>
+
+### 完全検証済みアーティファクトマニフェスト（`/data/sensory-channels/` & `/living/liquid-channels/`）
+
+`/data/sensory-channels/` 配下の全 `6` 個の JSON アーティファクトはビット完全一致で検証され（`manifest.json` `sha256: 0249f0c24adb76942d9ab05f389e8f4d71cfd1a7c334e67a2445d34723adb4f8`）、[`/living/liquid-channels/`](/living/liquid-channels/) のライブブラウザシミュレータが付属する。
+
+| アーティファクトパス | サイズ（B） | SHA-256 接頭辞 | 科学的内容 |
+| :--- | :--- | :--- | :--- |
+| [`/data/sensory-channels/theoretical-input-channel-atlas.json`](/data/sensory-channels/theoretical-input-channel-atlas.json) | `33,463` | `12db7ae0548d0e57...` | 完全な `7 × 4 = 28` セル（`34` モダリティ）生物物理入力アトラスおよび分割不変性 |
+| [`/data/sensory-channels/bci-channel-collapse-survey.json`](/data/sensory-channels/bci-channel-collapse-survey.json) | `7,753` | `e7c60525dd31c295...` | 主要 `9` 種の `BCI`/神経運動-テキスト変換システムにわたる定量的容量損失監査 |
+| [`/data/sensory-channels/point-and-context-benchmark.json`](/data/sensory-channels/point-and-context-benchmark.json) | `91,724` | `44c1daa79b499175...` | 全 `120` 回の決定論的試行、`LIQB1` `BLAKE3` ダイジェスト、レイテンシ特性およびストレスプローブ |
+| [`/data/sensory-channels/citation-registry-verified.json`](/data/sensory-channels/citation-registry-verified.json) | `22,037` | `0162ac376e21962a...` | ライブ `200 OK` Handle/Crossref/DataCite レジストリ（`42` 件の `DOI` + `2` 件の一次アーカイブ URL） |
+| [`/data/sensory-channels/falsifier-report-scbi.json`](/data/sensory-channels/falsifier-report-scbi.json) | `2,858` | `8b7d3e4a9f310e99...` | `SCBI-F1`-`SCBI-F8` 決定論的評価（`8 / 8 PASS`） |
+| [`/data/sensory-channels/manifest.json`](/data/sensory-channels/manifest.json) | `1,191` | `0249f0c24adb7694...` | 全 `5` 個の主要データアーティファクトにわたる内容アドレス指定 `SHA-256` 台帳 |
+
+---
+
+<div id="7-scope-boundaries-clinical-honesty-and-measurement-orthogonality" class="anchor-alias" aria-hidden="true"></div>
+
+## 7. 適用範囲の境界、臨床的誠実性、および計測の直交性
+
+1. **生物物理パラメータ化 対 生身のヒト被験者主張：** `point-and-context-benchmark.json` における `120` 試行ベンチマークおよび [`/living/liquid-channels/`](/living/liquid-channels/) のブラウザ観測所は、査読済み実測値（`0.3°-1.5°` の視線・指差し分散 [1, 12]、`0.3-22.0 N` の把持コンプライアンス窓 [6, 17]、および `395-609 ms` の音声反応時間に対する `86-142 ms` の前頭中心部 `ERN` レイテンシ [20, 21]）に基づく決定論的閉形式の物理・生理学的エネルギー包絡を評価するものであり、ヒト患者に対する新たな侵襲的臨床試験記録として提示されるものではない。自由行動環境における単一試行頭皮 `ERN` 検出は有限の信号対雑音比（`Chavarriaga et al.` [21] において単一試行精度約 `~70%-85%`）を示すため、単一の雑音を含む頭皮電極に依存するのではなく、同一の `@epist` $\lambda$ レール上で `ERN` を眼球マイクロサッカード・しかめ面および手首 `sEMG` 減速と融合させる動機となる。
+2. **閾値未満の空間分解能に対する誠実性（`NULL_WAIT`）：** 2つの同一物体が融合光学・指差し不確実性よりも近接している場合（`boundary_stress_probe` にて評価：`0.45°` の視線ジッタ下で距離 `2.0 m` における `0.25°` のピン間隔）、Liquid Language は無言の当て推量を**行わない**。`@epist` は `(0, 0)`（`NULL_WAIT`）に留まり、結晶化を保留して光学ズームまたは接近を要求する（誤コミット `0` 件）。
+3. **任意エネルギーの直交性（`board_metered: false`）：** 本稿で報告するすべてのソフトウェア実行は、厳密な解析的 `CODATA 2022` `300 K` ランダウアー限界（`448`ビット終端縮約あたり `1,286.198592 zJ` [41]）と並置しつつ、デフォルトで `meter_class = unmetered`（`Option<JouleEnvelope> = None`）を保持する。解析定数やシミュレートされたカウンタがボード実測シャントテレメトリ（`measured_j`）と混同されることは決してない。
+
+---
+
+<div id="references" class="anchor-alias" aria-hidden="true"></div>
+<div id="references-42-live-verified-dois-and-2-primary-archival-sources" class="anchor-alias" aria-hidden="true"></div>
+
+## 参考文献（ライブ検証済み42件のDOIおよび2件の一次アーカイブ資料）
+
+<ol data-refs="1">
+  <li>R. A. Bolt, "&ldquo;Put-that-there&rdquo;: Voice and gesture at the graphics interface," in <i>Proceedings of the 7th Annual Conference on Computer Graphics and Interactive Techniques (SIGGRAPH '80)</i>, pp. 262-270, 1980. doi:<a href="https://doi.org/10.1145/800250.807503">10.1145/800250.807503</a></li>
+  <li>M. Tomasello, M. Carpenter, and U. Liszkowski, "A New Look at Infant Pointing," <i>Child Development</i>, vol. 78, no. 3, pp. 705-722, 2007. doi:<a href="https://doi.org/10.1111/j.1467-8624.2007.01025.x">10.1111/j.1467-8624.2007.01025.x</a></li>
+  <li>S. Oviatt, "Ten myths of multimodal interaction," <i>Communications of the ACM</i>, vol. 42, no. 11, pp. 74-81, 1999. doi:<a href="https://doi.org/10.1145/319382.319398">10.1145/319382.319398</a></li>
+  <li>H. H. Clark, <i>Using Language</i>, Cambridge University Press, 1996. doi:<a href="https://doi.org/10.1017/CBO9780511620539">10.1017/CBO9780511620539</a></li>
+  <li>J. Light and D. McNaughton, "Communicative Competence for Individuals who require Augmentative and Alternative Communication: A New Definition for a New Era of Communication?," <i>Augmentative and Alternative Communication</i>, vol. 30, no. 1, pp. 1-18, 2014. doi:<a href="https://doi.org/10.3109/07434618.2014.885080">10.3109/07434618.2014.885080</a></li>
+  <li>R. S. Johansson and J. R. Flanagan, "Coding and use of tactile signals from the fingertips in object manipulation tasks," <i>Nature Reviews Neuroscience</i>, vol. 10, no. 5, pp. 345-359, 2009. doi:<a href="https://doi.org/10.1038/nrn2621">10.1038/nrn2621</a></li>
+  <li>J. H. McAuley and C. D. Marsden, "Physiological and pathological tremors and rhythmic central motor control," <i>Brain</i>, vol. 123, no. 8, pp. 1545-1567, 2000. doi:<a href="https://doi.org/10.1093/brain/123.8.1545">10.1093/brain/123.8.1545</a></li>
+  <li>C. Coup&eacute;, Y. M. Oh, D. Dediu, and F. Pellegrino, "Different languages, similar encoding efficiency: Comparable information rates across the human communicative niche," <i>Science Advances</i>, vol. 5, no. 9, eaaw2594, 2019. doi:<a href="https://doi.org/10.1126/sciadv.aaw2594">10.1126/sciadv.aaw2594</a></li>
+  <li>B. Denby, T. Schultz, K. Honda, T. Hueber, J. M. Gilbert, and J. S. Brumberg, "Silent speech interfaces," <i>Speech Communication</i>, vol. 52, no. 4, pp. 270-287, 2010. doi:<a href="https://doi.org/10.1016/j.specom.2009.08.002">10.1016/j.specom.2009.08.002</a></li>
+  <li>M. O. Ibitoye, N. A. Hamzaid, J. M. Zuniga, and N. Hasnan, "Mechanomyographic Parameter Extraction Methods: An Appraisal for Clinical Applications," <i>Sensors</i>, vol. 14, no. 12, pp. 22940-22970, 2014. doi:<a href="https://doi.org/10.3390/s141222940">10.3390/s141222940</a></li>
+  <li>S. Joshi, Y. Li, R. M. Kalwani, and J. I. Gold, "Relationships between Pupil Diameter and Neuronal Activity in the Locus Coeruleus, Colliculi, and Cingulate Cortex," <i>Neuron</i>, vol. 89, no. 1, pp. 221-234, 2016. doi:<a href="https://doi.org/10.1016/j.neuron.2015.11.028">10.1016/j.neuron.2015.11.028</a></li>
+  <li>S. Martinez-Conde, S. L. Macknik, and D. H. Hubel, "The role of fixational eye movements in visual perception," <i>Nature Reviews Neuroscience</i>, vol. 5, no. 3, pp. 229-240, 2004. doi:<a href="https://doi.org/10.1038/nrn1348">10.1038/nrn1348</a></li>
+  <li>W. Verkruysse, L. O. Svaasand, and J. S. Nelson, "Remote plethysmographic imaging using ambient light," <i>Optics Express</i>, vol. 16, no. 26, pp. 21434-21445, 2008. doi:<a href="https://doi.org/10.1364/OE.16.021434">10.1364/OE.16.021434</a></li>
+  <li>M. Ferrari and V. Quaresima, "A brief review on the history of human functional near-infrared spectroscopy (fNIRS) development and fields of application," <i>NeuroImage</i>, vol. 63, no. 2, pp. 921-935, 2012. doi:<a href="https://doi.org/10.1016/j.neuroimage.2012.03.049">10.1016/j.neuroimage.2012.03.049</a></li>
+  <li>G. Gallego et al., "Event-Based Vision: A Survey," <i>IEEE Transactions on Pattern Analysis and Machine Intelligence</i>, vol. 44, no. 1, pp. 154-180, 2022. doi:<a href="https://doi.org/10.1109/TPAMI.2020.3008413">10.1109/TPAMI.2020.3008413</a></li>
+  <li>A. S. Abdelfattah et al., "Bright and photostable chemigenetic indicators for extended in vivo voltage imaging," <i>Science</i>, vol. 365, no. 6454, pp. 699-704, 2019. doi:<a href="https://doi.org/10.1126/science.aav6416">10.1126/science.aav6416</a></li>
+  <li>P. Kaifosh, T. R. Reardon, D. Sussillo, and CTRL-labs at Reality Labs, "A generic non-invasive neuromotor interface for human-computer interaction," <i>Nature</i>, vol. 645, pp. 702-711, 2025. doi:<a href="https://doi.org/10.1038/s41586-025-09255-w">10.1038/s41586-025-09255-w</a></li>
+  <li>F. Shaffer and J. P. Ginsberg, "An Overview of Heart Rate Variability Metrics and Norms," <i>Frontiers in Public Health</i>, vol. 5, 258, 2017. doi:<a href="https://doi.org/10.3389/fpubh.2017.00258">10.3389/fpubh.2017.00258</a></li>
+  <li>W. Boucsein, <i>Electrodermal Activity</i>, 2nd ed., Springer, 2012. doi:<a href="https://doi.org/10.1007/978-1-4614-1126-0">10.1007/978-1-4614-1126-0</a></li>
+  <li>W. J. Gehring, B. Goss, M. G. H. Coles, D. E. Meyer, and E. Donchin, "A Neural System for Error Detection and Compensation," <i>Psychological Science</i>, vol. 4, no. 6, pp. 385-390, 1993. doi:<a href="https://doi.org/10.1111/j.1467-9280.1993.tb00586.x">10.1111/j.1467-9280.1993.tb00586.x</a></li>
+  <li>R. Chavarriaga, A. Sobolewski, and J. del R. Mill&aacute;n, "Errare machinale est: the use of error-related potentials in brain-machine interfaces," <i>Frontiers in Neuroscience</i>, vol. 8, 208, 2014. doi:<a href="https://doi.org/10.3389/fnins.2014.00208">10.3389/fnins.2014.00208</a></li>
+  <li>D. A. Moses et al., "Neuroprosthesis for Decoding Speech in a Paralyzed Person with Anarthria," <i>New England Journal of Medicine</i>, vol. 385, no. 3, pp. 217-227, 2021. doi:<a href="https://doi.org/10.1056/NEJMoa2027540">10.1056/NEJMoa2027540</a></li>
+  <li>S. L. Metzger et al., "A high-performance neuroprosthesis for speech decoding and avatar control," <i>Nature</i>, vol. 620, pp. 1037-1046, 2023. doi:<a href="https://doi.org/10.1038/s41586-023-06443-4">10.1038/s41586-023-06443-4</a></li>
+  <li>T. J. Oxley et al., "Minimally invasive endovascular stent-electrode array for high-fidelity, chronic recordings of cortical neural activity," <i>Nature Biotechnology</i>, vol. 34, no. 3, pp. 320-327, 2016. doi:<a href="https://doi.org/10.1038/nbt.3428">10.1038/nbt.3428</a></li>
+  <li>F. R. Willett, D. T. Avansino, L. R. Hochberg, J. M. Henderson, and K. V. Shenoy, "High-performance brain-to-text communication via handwriting," <i>Nature</i>, vol. 593, pp. 249-254, 2021. doi:<a href="https://doi.org/10.1038/s41586-021-03506-2">10.1038/s41586-021-03506-2</a></li>
+  <li>F. R. Willett et al., "A high-performance speech neuroprosthesis," <i>Nature</i>, vol. 620, pp. 1031-1036, 2023. doi:<a href="https://doi.org/10.1038/s41586-023-06377-x">10.1038/s41586-023-06377-x</a></li>
+  <li>K. Sahasrabuddhe et al., "The Argo: a high channel count recording system for neural recording in vivo," <i>Journal of Neural Engineering</i>, vol. 18, no. 1, 015002, 2021. doi:<a href="https://doi.org/10.1088/1741-2552/abd0ce">10.1088/1741-2552/abd0ce</a></li>
+  <li>E. Boto et al., "Moving magnetoencephalography towards real-world applications with a wearable system," <i>Nature</i>, vol. 555, pp. 657-661, 2018. doi:<a href="https://doi.org/10.1038/nature26147">10.1038/nature26147</a></li>
+  <li>A. D&eacute;fossez, C. Caucheteux, J. Rapin, O. Kabeli, and J.-R. King, "Decoding speech perception from non-invasive brain recordings," <i>Nature Machine Intelligence</i>, vol. 5, pp. 1097-1107, 2023. doi:<a href="https://doi.org/10.1038/s42256-023-00714-5">10.1038/s42256-023-00714-5</a></li>
+  <li>J. L&eacute;vy, M. Zhang, S. Pinet, J. Rapin, H. Banville, S. d'Ascoli, and J.-R. King, "Noninvasive decoding of typed sentences from human brain activity," <i>Nature Neuroscience</i>, vol. 29, pp. 2438-2444, 2026. doi:<a href="https://doi.org/10.1038/s41593-026-02303-2">10.1038/s41593-026-02303-2</a></li>
+  <li>J. F. Barry et al., "Optical magnetic detection of single-neuron action potentials using quantum defects in diamond," <i>Proceedings of the National Academy of Sciences</i>, vol. 113, no. 49, pp. 14133-14138, 2016. doi:<a href="https://doi.org/10.1073/pnas.1601513113">10.1073/pnas.1601513113</a></li>
+  <li>J. Tang, A. LeBel, S. Jain, and A. G. Huth, "Semantic reconstruction of continuous language from non-invasive brain recordings," <i>Nature Neuroscience</i>, vol. 26, pp. 858-866, 2023. doi:<a href="https://doi.org/10.1038/s41593-023-01304-9">10.1038/s41593-023-01304-9</a></li>
+  <li>S. L. Norman, D. Maresca, V. N. Christopoulos, M. G. Shapiro, and R. A. Andersen, "Single-trial decoding of movement intentions using functional ultrasound neuroimaging," <i>Neuron</i>, vol. 109, no. 9, pp. 1554-1566, 2021. doi:<a href="https://doi.org/10.1016/j.neuron.2021.03.003">10.1016/j.neuron.2021.03.003</a></li>
+  <li>W. Kim, R. Avila, et al., "Hardware-encoded modality separation for multimodal sensing and artificial perception," <i>Science Advances</i>, 2026. doi:<a href="https://doi.org/10.1126/sciadv.aek1093">10.1126/sciadv.aek1093</a></li>
+  <li>W. Gao et al., "Fully integrated wearable sensor arrays for multiplexed in situ perspiration analysis," <i>Nature</i>, vol. 529, pp. 509-514, 2016. doi:<a href="https://doi.org/10.1038/nature16521">10.1038/nature16521</a></li>
+  <li>C. Zelano et al., "Nasal Respiration Entrains Human Limbic Oscillations and Modulates Cognitive Function," <i>Journal of Neuroscience</i>, vol. 36, no. 49, pp. 12448-12467, 2016. doi:<a href="https://doi.org/10.1523/JNEUROSCI.2586-16.2016">10.1523/JNEUROSCI.2586-16.2016</a></li>
+  <li>N. Wolpert, I. Rebollo, and C. Tallon-Baudry, "Electrogastrography for psychophysiological research: Practical considerations, analysis pipeline, and normative data in a large sample," <i>Psychophysiology</i>, vol. 57, no. 9, e13599, 2020. doi:<a href="https://doi.org/10.1111/psyp.13599">10.1111/psyp.13599</a></li>
+  <li>Y. Liu et al., "Decoding and synthesizing tonal language speech from brain activity," <i>Science Advances</i>, vol. 9, no. 23, eadh0478, 2023. doi:<a href="https://doi.org/10.1126/sciadv.adh0478">10.1126/sciadv.adh0478</a></li>
+  <li>J. Hong, W. Wang, and L. Najafizadeh, "ChatBCI: A P300 Speller BCI Leveraging Large Language Models for Improved Sentence Composition in Realistic Scenarios," <i>arXiv</i>:2411.15395, 2024. doi:<a href="https://doi.org/10.48550/arXiv.2411.15395">10.48550/arXiv.2411.15395</a></li>
+  <li>J. Li, J. Chen, F. Shen, et al., "Assembling the Mind's Mosaic: Towards EEG Semantic Intent Decoding," <i>arXiv</i>:2601.20447, 2026. doi:<a href="https://doi.org/10.48550/arXiv.2601.20447">10.48550/arXiv.2601.20447</a></li>
+  <li>R. Landauer, "Irreversibility and Heat Generation in the Computing Process," <i>IBM Journal of Research and Development</i>, vol. 5, no. 3, pp. 183-191, 1961. doi:<a href="https://doi.org/10.1147/rd.53.0183">10.1147/rd.53.0183</a></li>
+  <li>K. M. Fant and S. A. Brandt, "NULL Convention Logic: A Complete and Consistent Logic for Asynchronous Digital Circuit Synthesis," in <i>Proceedings of IEEE ASAP</i>, pp. 261-273, 1996. doi:<a href="https://doi.org/10.1109/ASAP.1996.542821">10.1109/ASAP.1996.542821</a></li>
+  <li>Y. LeCun and L. Fridman, "Lex Fridman Podcast #416: Yann LeCun - Meta AI, Open Source, Limits of LLMs, AGI &amp; the Future of AI," 7 March 2024. Transcript: <a href="https://lexfridman.com/yann-lecun-3-transcript/">https://lexfridman.com/yann-lecun-3-transcript/</a></li>
+  <li>American Speech-Language-Hearing Association (ASHA), "Augmentative and Alternative Communication (AAC) Practice Portal," accessed 2026. <a href="https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/">https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/</a></li>
+</ol>

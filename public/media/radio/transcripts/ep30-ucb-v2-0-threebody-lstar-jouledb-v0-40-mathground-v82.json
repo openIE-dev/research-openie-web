@@ -635,7 +635,7 @@
   ],
   "canonical_id": "art:radio:ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82:72d030c630018b0a",
   "wai_envelope_url": "/media/radio/wai/ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82.wai",
-  "wai_content_blake3": "9306b534d5b4193cc41cec0d68cfe6d709ed49697b3d99c6e7d65eaa25fe9ef7",
-  "wai_sha256": "7b873b01c6d868531b54e2a0beeb946173b3340516e50c56ae4a8c4ecd6542aa",
-  "wai_byte_length": 14122
+  "wai_content_blake3": "1e20b8adda7cab8838fe4b92e39a8ad790bb1c3e83edec6da936bb4d81fd108a",
+  "wai_sha256": "f61df9f6727b644bbbbc959c75753ea43f4c0888c84258ec1d5e69e87c7568e1",
+  "wai_byte_length": 13720
 }

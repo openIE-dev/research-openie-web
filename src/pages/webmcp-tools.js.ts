@@ -108,6 +108,8 @@ export const GET: APIRoute = async () => {
   var COMMONS_SILICON = COMMONS_BASE + '/silicon';
   var COMMONS_QUANTUM = COMMONS_BASE + '/quantum';
   var COMMONS_THREEBODY = COMMONS_BASE + '/threebody';
+  var COMMONS_LIQUID = COMMONS_BASE + '/liquid';
+  var COMMONS_TREESITTER = COMMONS_BASE + '/treesitter';
   var BLOG_CORPUS_URL = 'https://blog.openie.dev/live/blog-corpus.json';
   var VERIFICATION_URL = 'https://blog.openie.dev/verification/';
   var ED25519_PUBKEY = '1fa743eb5abeae11d37f11d17c19b2744e3213fa0ba7ae69f624d8a3e5214110';
@@ -402,6 +404,32 @@ export const GET: APIRoute = async () => {
       chronicle_url: 'https://blog.openie.dev/verification/',
       hardware_requirements: 'Commodity Linux/macOS Rust toolchain (git checkout 26f9f2a && cargo test --workspace && cargo run -p ucb-cli -- verify)',
       scope: 'Verifies UCB v2.0.0 (@ 26f9f2a, 24 #![no_std] #![forbid(unsafe_code)] crates, 350 measured grammars w/ 0 SemanticGenerator residuals; /data/ucb-v2-0-manifest.json SHA-256 3b5d5377...): ucb-dreaming v1.7.0 (/data/dreaming-v1-7-conformance.json BLAKE3 40e1f2b9...), BondWord(u32) 256 B port-and-effect calculus + ucb-arrive v1.9.0 (/data/bonding-arrive-v1-9-conformance.json BLAKE3 6501f169...: 144/144 BOND-F3 bond mutants killed, 270/270 Constellation names closed, 144/144 Landed(m, L) 6-language round-trips, D410-D412 bb:144 Relay-BP quotient QEC), ucb-threebody v2.0.0 (/data/threebody-v2-0-conformance.json BLAKE3 9536eec2... & /data/landauer-v3-40.jsonl BLAKE3 71aeb3cd...: Fleming-Wallace geomean Landauer v3 selected23 promoting F# 2.67 / JS 3.26 / TS 3.74 & demoting Dart 4.48, Felleisen macro-expressibility kernel, TBS-F1..TBS-F6 over 265/34/232 Periodic Stack, perm-codes apm:128 d=6 + Pelagos + Weyl/OTOC/Glynn, D424 picture-dct/2, JouleDB SuRF), and Study #35 candidate L*_phi Wave-1 receipts (/data/lstar/manifest.json: 19 artifacts, 323 scored (U, O, R) deltas across 12,117 catalogued languages, retiring 131 as a universal headline in favor of Three Distinct Objects).'
+    },
+    {
+      id: 'ucb-v2-2-liquid-liqb1-ncl',
+      title: 'UCB v2.2.0 (@ 06e8d17, 26 Crates, 366 Grammars): ucb-liquid .liq & 64B LIQB1, Executable L*_phi -> C99, 47 Lean 4.36 Theorems, 37 DOIs & Clockless NCL TH22 (Kit #26)',
+      license: 'Apache-2.0',
+      repo_url: 'https://github.com/openIE-dev/universal-coding-basis',
+      runner_url: 'https://research.openie.dev/replication/#ucb-v2-2-liquid-liqb1-ncl',
+      observatory_url: 'https://scholar.askdavidc.ai/liquid',
+      tutorial_url: 'https://research.openie.dev/tutorials/?lab=lab-24-liquid-language-liqb1-ncl',
+      paper_url: 'https://research.openie.dev/papers/liquid-language/',
+      chronicle_url: 'https://blog.openie.dev/verification/',
+      hardware_requirements: 'Commodity Linux/macOS Rust + Lean 4.36.0 toolchain',
+      scope: 'Verifies UCB v2.2.0 (@ 06e8d17, 26 crates, 366 grammars) & Study #36 (/papers/liquid-language/, /data/liquid-language/manifest.json sha256 56a8fc61...): partition-invariant rank-5 formula Lambda* (Lean 4 L1..L8), 64B LIQB1 frames (0/32 collisions vs 11/32 BPE + int8 cosine), 1/N bitplanes (0.0% IEEE-754 spikes), clockless dual-rail NCL TH22 SystemVerilog (/data/liqb1-ncl-fluid-alu.sv), 37/37 verified DOIs, and 24/24 executable L*_phi -> C99 molecules (/data/lstar-executable-molecules.json).'
+    },
+    {
+      id: 'ucb-v2-3-sensory-bci-computational-raid-h66',
+      title: 'UCB v2.3.0 (@ 3514d91, 27 Crates): ucb-treesitter 6 C CST / 690 Productions, Study #37 @sense 7-Carrier BCI + ERN Veto, Study #38 Computational RAID Fp61/LCC across 10/10 Targets & Horizon H66 44-PD seL4 (Kit #27)',
+      license: 'Apache-2.0',
+      repo_url: 'https://github.com/openIE-dev/universal-coding-basis',
+      runner_url: 'https://research.openie.dev/replication/#ucb-v2-3-sensory-bci-computational-raid-h66',
+      observatory_url: 'https://scholar.askdavidc.ai/liquid',
+      tutorial_url: 'https://research.openie.dev/tutorials/?lab=lab-25-ucb-v2-3-sensory-bci-raid-h66',
+      paper_url: 'https://research.openie.dev/papers/computational-raid-liquid-silicon/',
+      chronicle_url: 'https://blog.openie.dev/verification/',
+      hardware_requirements: 'Commodity Linux/macOS Rust + Lean 4.36.0 toolchain (optional Apple macmon / Linux powercap RAPL)',
+      scope: 'Verifies UCB v2.3.0 (@ 3514d91, 27 #![forbid(unsafe_code)] crates; /data/ucb-v2-3-manifest.json SHA-256 701276ef..., BLAKE3 bf763292...): ucb-treesitter (/data/treesitter-cst-conformance.json: 6 C tree-sitter 0.26 CST grammars, 690 concrete named productions, 411 deduplicated census grammars), Study #37 & ucb-liquid v2.3 (/papers/sensory-channel-collapse-bci-intent/, /data/sensory-channels/manifest.json & /data/liquid-sensory-channels-conformance.json: 7x4 biophysical input atlas across all 28 cells / 34 modalities / 42 DOIs, Lean 4 L9-L10, @sense 32/32 vs 0/32 1D word & 120/120 vs 4/120 w/ 8/8 ERN veto), Study #38 & #![no_std] ucb-silicon::raid (/papers/computational-raid-liquid-silicon/, /data/liquid-raid/manifest.json & /data/computational-raid-conformance.json: live 3-vendor Apple M3 Ultra + AMD Zen 5 + Intel i9-13900H reported_j digests, Freivalds Fp61 catching 10k/10k forged ABFT attacks, LCC K=4/N=8 healing all 28 two-fault pairs, resolve_bft_quorum_5, 10/10 zero-bit Liquid Silicon targets), and Horizon H66 (@ 5b0bbc2: 44-PD seL4 O(1) EpochMux, 64-slot VirtIO TX reclaim, 7-board ARMv8-EL2/RISC-V64 boot parity, 5-cipher Sovereign CryptoProfile, 201 WaiosProofs theorems).'
     }
   ];
 
@@ -436,7 +464,7 @@ export const GET: APIRoute = async () => {
     var q = String((input && input.query) || '').toLowerCase().trim().slice(0, 240);
     var eraFilter = String((input && input.era) || 'all').toLowerCase().trim();
     var energyFilter = String((input && input.energy_class) || 'all').toLowerCase().trim();
-    var limit = Math.max(1, Math.min(65, Number((input && input.limit) || 12)));
+    var limit = Math.max(1, Math.min(70, Number((input && input.limit) || 12)));
     var terms = q ? q.split(/[^a-z0-9_+.-]+/).filter(function (t) { return t.length > 1; }) : [];
 
     var loadPromise = window.__openieChronicle57Cache
@@ -550,12 +578,12 @@ export const GET: APIRoute = async () => {
       one_command_runner: 'git clone https://github.com/openIE-dev/openie-research-experiments.git && cd openie-research-experiments && ./replicate/run_replication.sh && ./kits/deterministic-null-suite/run_kit.sh && ./kits/littlebit-joule/run_kit.sh && ./kits/waios-mosaic-cascade/run_kit.sh',
       replicate_tree_url: 'https://github.com/openIE-dev/openie-research-experiments/tree/main/replicate',
       latest_experiments_commit: '652b5b6',
-      ucb_commit: '26f9f2a',
-      ucb_version: '2.0.0',
-      hardware_invariance_commit: 'db58d86',
+      ucb_commit: '3514d91',
+      ucb_version: '2.3.0',
+      hardware_invariance_commit: '5b0bbc2',
       shot6_commit: '813eb9698ff179fd34d6877c5247bb2b9125ca86',
       compiled_agency_observatory_url: 'https://research.openie.dev/living/compiled-agency/',
-      total_replication_kits: 25,
+      total_replication_kits: 27,
       kit_count: kits.length,
       kits: kits
     };
@@ -592,29 +620,36 @@ export const GET: APIRoute = async () => {
         commons_silicon_url: COMMONS_SILICON,
         commons_quantum_url: COMMONS_QUANTUM,
         commons_threebody_url: COMMONS_THREEBODY,
-        scholar_version: 'v93 (v0.67.0 @ 3ac6b9b: 78 MCP tools, 13 v0.67.0 zero-dep SDKs, /threebody + /quantum + /standards + /substrate + /silicon observatories, 454/454 CDP)',
-        jouledb_version: 'v0.40.0 @ 0ecbd2c (132 MCP tools, 67-format universal binary CAS, FastLanes-1024, SuccinctRangeFilter SuRF, 3-table CDC DBSP 101x, 298.9 ms SF=1 & 1.34x SF=10 TPC-H, 8/8 PG18 OLTP sweep)',
-        ucb_version: 'v2.0.0 @ 26f9f2a (24 #![no_std] crates, 350 measured grammars w/ 0 SemanticGenerator residuals, 24/24 Open Standards, ucb-threebody selected23 Landauer v3 + Felleisen kernel + TBS-F1..F6 + perm-codes + Weyl/OTOC/Glynn + picture-dct/2 + SuRF, BondWord(u32) 144/144 mutants + ucb-arrive 270/270 names + 144/144 Landed(m, L), Study #35 candidate L*_phi)',
-        mathground_version: 'v82.0.0 @ 741afa4 (HMI 10.6: 512 MCP tools, 1,032 pillars, 356 waves, 81 gates, 570 6-kernel Lean proofs)',
-        wateringhole_version: 'v0.91.0 @ 320bea83 (221 tools, 204 MCP, 102 apps, 91 OpenAPI paths)',
-        ferrum_version: 'v68.0.0 @ 12c06b5d (556 checked MCP tools, 35-route 5-device Studio)',
-        waibrowser_version: 'v62.0.0 @ ee99172 (64/64 postures, 1,345/1,345)',
+        commons_liquid_url: COMMONS_LIQUID,
+        commons_treesitter_url: COMMONS_TREESITTER,
+        scholar_version: 'v96 (v0.70.0 @ bb7c13d: 80 MCP tools, 55 discovery / 36 OA langs, /liquid + /watch + /truth-lock + /treesitter + /threebody + /quantum + /standards + /substrate + /silicon observatories, 478/478 CDP)',
+        jouledb_version: 'v0.42.0 @ 0a37edb (140 MCP tools, 83-format universal binary CAS, DynamicPGM 736.34x, JMDL\\x01/JMJD\\x01 zero-scan CDC DBSP 10,045.9x lower write amp, 270.4 ms 1.32x SF=1 & 1.21x SF=10 TPC-H, 8/8 PG18.7 OLTP 23,206 TPS & 4.70x F_FULLFSYNC)',
+        ucb_version: 'v2.3.0 @ 3514d91 (27 #![forbid(unsafe_code)] crates, 366 measured grammars w/ 0 SemanticGenerator residuals + ucb-treesitter 6 C CST / 690 productions / 411 census, 24/24 Open Standards, ucb-liquid v2.3 @sense 32/32 + 8/8 ERN + 64B LIQB1 + Lean L1..L10, ucb-silicon::raid Freivalds Fp61 + LCC K=4/N=8 + 10/10 zero-bit targets, executable L*_phi -> C99, 59 Lean 4.36 theorems)',
+        mathground_version: 'v85.0.0 @ e6a67ec / 8be6222 (Phase LXXX HMI 10.9: 524 MCP tools + 8-tool --core, 1,080 pillars, 368 waves, 84 gates, 585 6-kernel Lean proofs)',
+        wateringhole_version: 'v0.94.0 @ d765bfdf (Wave 78 z=51: 233 tools, 216 MCP, 108 apps, 103 OpenAPI paths)',
+        ferrum_version: 'v70.0.0 @ 3e4613b1 (Wave 28: 572 checked MCP tools across 149/149 strict crates, 31 WGSL @compute Studio kernels)',
+        waibrowser_version: 'v64.0.0 @ a7101fe (68/68 postures, 36-locale RTL, 208/208 WPT, 1,385/1,385 C1-C688)',
+        psci_version: 'Wave 12 @ de75223 / 7bb0251 (Phases 133-136, 168 tools, 98 skills)',
+        post_binary_version: 'v1.8.0 @ e17c106 (BitNet b1.58-2B-4T W1.58A8 + Q8_G64 0-ULP lm_head, P2.4 100k wgpu RNS-1024, Check #50)',
         three_body_tbs_f6: 'TI SPRU011 (555 us / 217 us 64-pt FFT) & Periodic Stack (265 primitives / 34 families / 232 gaps)',
         cleanroom_version: 'Cleanroom (/physical/ verified Robot Mind + ?power=dreaming + flowRS Gate EU 2023/1230)',
-        liquid_silicon_version: 'Phases 1–9 @ db58d86 (46,918-MOSFET SPICE, 5 vendors, 9/9 zero-bit targets, 20 Lean / 6 Kani)',
-        horizon_version: 'H65 @ db58d86 (43-PD seL4, 189 WaiosProofs)',
-        catalog_entries_count: 40,
-        research_studies_count: 35,
-        localized_editions_count: 272,
-        papers_count: 33,
+        liquid_silicon_version: 'Phases 1–9 @ db58d86 + Computational RAID v2.3.0 (46,918-MOSFET SPICE, 5 vendors, 10/10 zero-bit targets, 20 Lean / 6 Kani)',
+        horizon_version: 'H66 @ 5b0bbc2 (44-PD seL4 O(1) EpochMux, 64-slot VirtIO TX, 7-board boot, 5 CryptoProfiles, 201 WaiosProofs)',
+        primary_study_routes_count: 38,
+        research_studies_count: 37,
+        languages_total_count: 15,
+        full_text_localized_pages_count: 353,
+        localized_editions_count: 518,
+        papers_count: 35,
         products_count: 2,
-        guided_labs_count: 23,
-        replication_kits_count: 25,
-        primary_data_artifacts_count: 65,
-        radio_broadcasts_count: 29,
-        tv_study_sets_count: 40,
-        tv_films_count: 200,
-        chronicle_entries_count: 69,
+        guided_labs_count: 25,
+        replication_kits_count: 27,
+        primary_data_artifacts_count: 100,
+        radio_broadcasts_count: 31,
+        braille_transcripts_count: 72,
+        tv_study_sets_count: 41,
+        tv_films_count: 205,
+        chronicle_entries_count: 70,
         research_agent_card: 'https://research.openie.dev/.well-known/agent-card.json',
         aac_skos_url: 'https://research.openie.dev/glossary/concepts.json',
         easy_read_guide_url: 'https://research.openie.dev/media/tv/accessibility/easy-read-index.html'
@@ -669,8 +704,10 @@ export const GET: APIRoute = async () => {
       commons_silicon_url: COMMONS_SILICON,
       commons_quantum_url: COMMONS_QUANTUM,
       commons_threebody_url: COMMONS_THREEBODY,
-      scholar_version: 'v93 (v0.67.0 @ 3ac6b9b: 78 MCP tools, 13 v0.67.0 zero-dep SDKs, /threebody + /quantum + /standards + /substrate + /silicon)',
-      jouledb_version: 'v0.40.0 @ 0ecbd2c (132 MCP tools, 67-format universal binary CAS, FastLanes-1024, SuccinctRangeFilter SuRF, 3-table CDC DBSP 101x, 298.9 ms SF=1 & 1.34x SF=10 TPC-H, 8/8 PG18 OLTP sweep)',
+      commons_liquid_url: COMMONS_LIQUID,
+      commons_treesitter_url: COMMONS_TREESITTER,
+      scholar_version: 'v96 (v0.70.0 @ bb7c13d: 80 MCP tools, 55 discovery / 36 OA langs, /liquid + /watch + /truth-lock + /treesitter + /threebody, 478/478 CDP)',
+      jouledb_version: 'v0.42.0 @ 0a37edb (140 MCP tools, 83-format universal binary CAS, DynamicPGM 736.34x, zero-scan CDC DBSP 10,045.9x, 270.4 ms 1.32x SF=1 & 1.21x SF=10 TPC-H, 8/8 PG18.7 OLTP 23,206 TPS)',
       mcp_endpoint: COMMONS_MCP,
       rest_ask_endpoint: COMMONS_ASK,
       rest_prior_art_endpoint: COMMONS_PRIOR_ART,
@@ -727,6 +764,21 @@ export const GET: APIRoute = async () => {
     window.openieResearchCatalog.endpoints.commons_silicon = COMMONS_SILICON;
     window.openieResearchCatalog.endpoints.commons_quantum = COMMONS_QUANTUM;
     window.openieResearchCatalog.endpoints.commons_threebody = COMMONS_THREEBODY;
+    window.openieResearchCatalog.endpoints.commons_liquid = COMMONS_LIQUID;
+    window.openieResearchCatalog.endpoints.commons_treesitter = COMMONS_TREESITTER;
+    window.openieResearchCatalog.endpoints.lab_25_ucb_v2_3 = 'https://research.openie.dev/tutorials/?lab=lab-25-ucb-v2-3-sensory-bci-raid-h66';
+    window.openieResearchCatalog.endpoints.kit_27_ucb_v2_3 = 'https://research.openie.dev/replication/#ucb-v2-3-sensory-bci-computational-raid-h66';
+    window.openieResearchCatalog.endpoints.lab_24_ucb_v2_2 = 'https://research.openie.dev/tutorials/?lab=lab-24-liquid-language-liqb1-ncl';
+    window.openieResearchCatalog.endpoints.kit_26_ucb_v2_2 = 'https://research.openie.dev/replication/#ucb-v2-2-liquid-liqb1-ncl';
+    window.openieResearchCatalog.endpoints.study_38_computational_raid = 'https://research.openie.dev/papers/computational-raid-liquid-silicon/';
+    window.openieResearchCatalog.endpoints.study_37_sensory_bci = 'https://research.openie.dev/papers/sensory-channel-collapse-bci-intent/';
+    window.openieResearchCatalog.endpoints.study_36_liquid_language = 'https://research.openie.dev/papers/liquid-language/';
+    window.openieResearchCatalog.endpoints.ucb_v2_3_manifest = 'https://research.openie.dev/data/ucb-v2-3-manifest.json';
+    window.openieResearchCatalog.endpoints.treesitter_cst_conformance = 'https://research.openie.dev/data/treesitter-cst-conformance.json';
+    window.openieResearchCatalog.endpoints.liquid_sensory_channels_conformance = 'https://research.openie.dev/data/liquid-sensory-channels-conformance.json';
+    window.openieResearchCatalog.endpoints.computational_raid_conformance = 'https://research.openie.dev/data/computational-raid-conformance.json';
+    window.openieResearchCatalog.endpoints.sensory_channels_manifest = 'https://research.openie.dev/data/sensory-channels/manifest.json';
+    window.openieResearchCatalog.endpoints.liquid_raid_manifest = 'https://research.openie.dev/data/liquid-raid/manifest.json';
     window.openieResearchCatalog.endpoints.lab_23_ucb_v2_0 = 'https://research.openie.dev/tutorials/?lab=lab-23-ucb-v2-0-threebody-arrive-lstar';
     window.openieResearchCatalog.endpoints.kit_25_ucb_v2_0 = 'https://research.openie.dev/replication/#ucb-v2-0-threebody-arrive-lstar';
     window.openieResearchCatalog.endpoints.study_35_ideal_language = 'https://research.openie.dev/papers/ideal-language-derivation/';
@@ -788,12 +840,12 @@ export const GET: APIRoute = async () => {
     {
       name: 'openie_get_blueprint_artifacts',
       title: 'Get Canonical Blueprint v1.0 Coverage, [G0-G12] Source Sheets & WAI1 Envelopes',
-      description: 'Returns the OpenIE Planetary Research Media Blueprint v1.0 (/coverage.json), 41 [G0-G12] checkable source sheets (/sourcesheets/<slug>.json across 35 research study routes / 272 full-text localized editions / 41 TV study sets / 205 16:9 & 9:16 films), 30 WAI1 Merkle-signed Research Radio episodes (ep01..ep30 .wai envelopes + 24 kbps Opus streams), 23 Guided Labs (/tutorials/ Lab #1..#23), 25 Replication Kits (/replication/ Kit #1..#25), 72 primary /data/ conformance & telemetry artifacts, UCB v2.0.0 (@ 26f9f2a, 24 #![no_std] crates, 350 grammars, candidate L*_phi & 24/24 Open Standards), T0/T1/T2/Sign voiced vs captioned vs text coverage, and WCAG 2.2 AA accessibility links. Read-only.',
+      description: 'Returns the OpenIE Planetary Research Media Blueprint v1.0 (/coverage.json), 41 [G0-G12] checkable source sheets (/sourcesheets/<slug>.json across 38 research study routes / 15 languages / 353 full-text / 518 localized pages / 41 TV study sets / 205 16:9 & 9:16 films), 31 WAI1 Merkle-signed Research Radio episodes (ep01..ep31 .wai envelopes + 24 kbps Opus streams incl. ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42), 25 Guided Labs (/tutorials/ Lab #1..#25), 27 Replication Kits (/replication/ Kit #1..#27), 100+ primary /data/ conformance & telemetry artifacts, UCB v2.3.0 (@ 3514d91, 27 crates, 366 grammars + ucb-treesitter 6 C CST / 690 productions / 411 census, ucb-liquid v2.3 @sense, ucb-silicon::raid 10/10 targets & 24/24 Open Standards), Horizon H66 (@ 5b0bbc2, 44-PD seL4), T0/T1/T2/Sign voiced vs captioned vs text coverage, and WCAG 2.2 AA accessibility links. Read-only.',
       inputSchema: {
         type: 'object',
         properties: {
           slug: { type: 'string', maxLength: 120, description: 'Optional artifact slug or keyword filter (omit to list all flagship canonical artifacts).' },
-          include_radio_wai: { type: 'boolean', description: 'Include Research Radio WAI1 binary envelope URLs and BLAKE3 digests across the 29 episodes (default true).' }
+          include_radio_wai: { type: 'boolean', description: 'Include Research Radio WAI1 binary envelope URLs and BLAKE3 digests across the 31 episodes (default true).' }
         },
         additionalProperties: false
       },
@@ -820,8 +872,8 @@ export const GET: APIRoute = async () => {
     },
     {
       name: 'openie_query_commons_prior_art',
-      title: 'Query Commons Scholar v93 (78 MCP Tools, 13 SDKs, /threebody) × JouleDB v0.40.0 (132 MCP Tools, 67-Format CAS) Prior Art & Observatories',
-      description: 'Queries live https://scholar.askdavidc.ai/api/ask or /api/prior-art (and returns exact MCP JSON-RPC descriptors for Commons Scholar v93 / v0.67.0 @ 3ac6b9b at POST https://scholar.askdavidc.ai/mcp with 78 MCP tools, 13 v0.67.0 zero-dep SDKs, and /threebody + /quantum + /standards + /substrate + /silicon + /hourglass observatories backed by JouleDB v0.40.0 @ 0ecbd2c with 132 MCP tools, 67-format universal binary CAS, FastLanes-1024, SuccinctRangeFilter SuRF, 3-table CDC DBSP 101x, 298.9 ms SF=1 & 1.34x SF=10 TPC-H, and 8/8 PG18 OLTP sweep, alongside MathGround v82.0.0 512 MCP tools / 1,032 pillars / 570 Lean proofs and Wateringhole v0.91.0 221 tools / 204 MCP) across CC0 hardware disclosures, Research TV (41 sets / 205 films), 30 WAI1 Research Radio episodes (ep01..ep30), and open literature with seekable citations and JCR-1 COSE_Sign1 provenance. Read-only.',
+      title: 'Query Commons Scholar v96 (80 MCP Tools, /liquid, /watch, /truth-lock) × JouleDB v0.42.0 (140 MCP Tools, 83-Format CAS) Prior Art & Observatories',
+      description: 'Queries live https://scholar.askdavidc.ai/api/ask or /api/prior-art (and returns exact MCP JSON-RPC descriptors for Commons Scholar v96 / v0.70.0 @ bb7c13d at POST https://scholar.askdavidc.ai/mcp with 80 MCP tools, 55 discovery / 36 OA langs, and /liquid + /watch + /truth-lock + /treesitter + /threebody + /quantum + /standards + /substrate + /silicon observatories backed by JouleDB v0.42.0 @ 0a37edb with 140 MCP tools, 83-format universal binary CAS, DynamicPGM 736.34x, zero-scan CDC DBSP 10,045.9x, 270.4 ms 1.32x SF=1 & 1.21x SF=10 TPC-H, and 8/8 PG18.7 OLTP 23,206 TPS, alongside MathGround v85.0.0 524 MCP tools / 1,080 pillars / 585 Lean proofs and Wateringhole v0.94.0 233 tools / 216 MCP / 108 apps) across CC0 hardware disclosures, Research TV (41 sets / 205 films), 31 WAI1 Research Radio episodes (ep01..ep31), and open literature with seekable citations and JCR-1 COSE_Sign1 provenance. Read-only.',
       inputSchema: {
         type: 'object',
         properties: {
@@ -856,15 +908,15 @@ export const GET: APIRoute = async () => {
     },
     {
       name: 'openie_search_chronicle_57',
-      title: 'Search All 69 Era 0 / Era I / Era II OpenIE Chronicle Entries',
-      description: 'Fetches and searches https://blog.openie.dev/live/blog-corpus.json across all 69 Chronicle entries (20 Era 0 whitepapers + 9 Era I founding essays + 40 Era II studies & synthesis entries), returning title, era, canonical URL (https://blog.openie.dev/posts/<slug>/), clean Medium importer URL, energy evidence class, and post-review errata/caveats. Read-only.',
+      title: 'Search All 70 Era 0 / Era I / Era II OpenIE Chronicle Entries',
+      description: 'Fetches and searches https://blog.openie.dev/live/blog-corpus.json across all 70 Chronicle entries (20 Era 0 whitepapers + 9 Era I founding essays + 41 Era II studies & synthesis entries), returning title, era, canonical URL (https://blog.openie.dev/posts/<slug>/), clean Medium importer URL, energy evidence class, and post-review errata/caveats. Read-only.',
       inputSchema: {
         type: 'object',
         properties: {
-          query: { type: 'string', maxLength: 240, description: 'Keyword, slug, metric, or topic to search across all 69 entries (omit or empty string to list entries).' },
-          era: { type: 'string', enum: ['all', 'era0', 'era1', 'era2'], description: 'Optional era filter: era0 (20 whitepapers), era1 (9 founding essays), era2 (40 Nov-Dec 2026 studies + synthesis), or all.' },
+          query: { type: 'string', maxLength: 240, description: 'Keyword, slug, metric, or topic to search across all 70 entries (omit or empty string to list entries).' },
+          era: { type: 'string', enum: ['all', 'era0', 'era1', 'era2'], description: 'Optional era filter: era0 (20 whitepapers), era1 (9 founding essays), era2 (41 Nov-Dec 2026 studies + synthesis), or all.' },
           energy_class: { type: 'string', enum: ['all', 'measured_j', 'reported_j', 'est_j', 'unmetered'], description: 'Optional orthogonal energy class filter.' },
-          limit: { type: 'integer', minimum: 1, maximum: 69, description: 'Maximum entries to return (default 12).' }
+          limit: { type: 'integer', minimum: 1, maximum: 70, description: 'Maximum entries to return (default 12).' }
         },
         additionalProperties: false
       },
@@ -875,12 +927,12 @@ export const GET: APIRoute = async () => {
     },
     {
       name: 'openie_get_replication_kits',
-      title: 'Get Standalone Apache-2.0 External Replication Kits (25 Kits) & Ed25519 Key',
-      description: 'Returns all 25 standalone Apache-2.0 external replication kits (Kit #1..#25 across 35 research study routes & 72 primary /data/ receipts, including Kit #25 UCB v2.0.0 @ 26f9f2a across 24 #![no_std] crates / 350 grammars / ucb-threebody Landauer v3 selected23 + Felleisen kernel + TBS-F1..F6 / BondWord(u32) + ucb-arrive 270/270 closure / Study #35 candidate L*_phi Wave-1+2 17/21 tracks across 26 receipts, Kit #24 UCB v1.6.0 @ 09e0b85 ucb-quantum LRAT d=3,6 & QIR PPM / QF_BV x==734_921_107, Kit #23 UCB v1.5.0 @ 1531882 24/24 Open Standards & VAULT16 64 KB SRAM, Kit #22 UCB v1.2.0 Cospan + Fabric R1–R5 & Phase-9 46,918-MOSFET SPICE, Kit #21 Study #33 Formulaic Mastery, and Kits #1-#20), 23 Guided Labs (/tutorials/ Lab #1..#23), 30 WAI1 Research Radio episodes (/radio/ ep01..ep30), Commons Scholar v93 (/threebody + /quantum + /standards + /substrate + /silicon), JouleDB v0.40.0 (132 MCP tools, 67-format CAS, FastLanes-1024, SuRF), MathGround v82.0.0 (512 MCP tools, 1,032 pillars, 570 Lean proofs), Wateringhole v0.91.0 (221 tools / 204 MCP / 102 apps), Cleanroom (/physical/ + ?power=dreaming + flowRS Gate EU 2023/1230), the OpenIE Ed25519 publisher public key (1fa743eb5abeae11d37f11d17c19b2744e3213fa0ba7ae69f624d8a3e5214110), and https://blog.openie.dev/verification/. Read-only.',
+      title: 'Get Standalone Apache-2.0 External Replication Kits (27 Kits) & Ed25519 Key',
+      description: 'Returns all 27 standalone Apache-2.0 external replication kits (Kit #1..#27 across 38 research study routes & 100+ primary /data/ receipts, including Kit #27 UCB v2.3.0 @ 3514d91 across 27 crates / ucb-treesitter 6 C CST & 690 productions / Study #37 @sense 7-carrier BCI + ERN veto / Study #38 Computational RAID Fp61 & LCC across 10/10 zero-bit targets / Horizon H66 @ 5b0bbc2 44-PD seL4, Kit #26 UCB v2.2.0 @ 06e8d17 Study #36 Liquid Language Lambda* & 64B LIQB1, Kit #25 UCB v2.0.0 @ 26f9f2a Study #35 candidate L*_phi, and Kits #1-#24), 25 Guided Labs (/tutorials/ Lab #1..#25), 31 WAI1 Research Radio episodes (/radio/ ep01..ep31), Commons Scholar v96 (/liquid + /watch + /truth-lock + /threebody), JouleDB v0.42.0 (140 MCP tools, 83-format CAS, DynamicPGM 736.34x), MathGround v85.0.0 (524 MCP tools, 1,080 pillars, 585 Lean proofs), Wateringhole v0.94.0 (233 tools / 216 MCP / 108 apps), Cleanroom (/physical/ + ?power=dreaming + flowRS Gate EU 2023/1230), the OpenIE Ed25519 publisher public key (1fa743eb5abeae11d37f11d17c19b2744e3213fa0ba7ae69f624d8a3e5214110), and https://blog.openie.dev/verification/. Read-only.',
       inputSchema: {
         type: 'object',
         properties: {
-          kit_id: { type: 'string', enum: ['all', 'ai-reads-human', 'deterministic-null', 'satb-harness', 'deterministic-null-suite', 'littlebit-joule', 'waios-mosaic-cascade', 'spec-fidelity-barrier', 'standards-bridge', 'scholar-jouledb-price-per-distinction', 'liquid-silicon', 'post-posix-sls', 'numeric-regime-r8', 'sel4-hil-h62', 'isa-invariance-11', 'rust-lean-six-kernel', 'ucb-n64-lux-gate', 'residual-fabric-tco-falsifier', 'brownfield-pr-coverage', 'post-structuring-and-e1-crossing', 'formulaic-dreaming-mastery', 'ucb-v1-2-cospan-fabric-post-layout-spice', 'ucb-v1-5-standards-substrate-silicon', 'ucb-v1-6-quantum-spice-landauer', 'ucb-v2-0-threebody-arrive-lstar'], description: 'Optional kit filter (default "all").' }
+          kit_id: { type: 'string', enum: ['all', 'ai-reads-human', 'deterministic-null', 'satb-harness', 'deterministic-null-suite', 'littlebit-joule', 'waios-mosaic-cascade', 'spec-fidelity-barrier', 'standards-bridge', 'scholar-jouledb-price-per-distinction', 'liquid-silicon', 'post-posix-sls', 'numeric-regime-r8', 'sel4-hil-h62', 'isa-invariance-11', 'rust-lean-six-kernel', 'ucb-n64-lux-gate', 'residual-fabric-tco-falsifier', 'brownfield-pr-coverage', 'post-structuring-and-e1-crossing', 'formulaic-dreaming-mastery', 'ucb-v1-2-cospan-fabric-post-layout-spice', 'ucb-v1-5-standards-substrate-silicon', 'ucb-v1-6-quantum-spice-landauer', 'ucb-v2-0-threebody-arrive-lstar', 'ucb-v2-2-liquid-liqb1-ncl', 'ucb-v2-3-sensory-bci-computational-raid-h66'], description: 'Optional kit filter (default "all").' }
         },
         additionalProperties: false
       },

@@ -423,8 +423,8 @@
   ],
   "canonical_id": "art:radio:ep12-synthesis-routing-verb-desk:9aaa492fec0a79a5",
   "wai_envelope_url": "/media/radio/wai/ep12-synthesis-routing-verb-desk.wai",
-  "wai_content_blake3": "cf706adbe2187708642a1a89a970cd41b74186009d94f90b440e0966ff468364",
-  "wai_sha256": "e1a570691bb5dc22028e050fc25ee737d079de86c5fdaf5c218eaa15f3cf945f",
-  "wai_byte_length": 5045,
+  "wai_content_blake3": "35ff16fcf2bcd335657130bda8a358ae5ef768ebd5b5d6a73e8216ed6df331a3",
+  "wai_sha256": "ce56acd721a2a1be62331d13938b032d12b3fed16f5022e3497c8c87b7a5e760",
+  "wai_byte_length": 4948,
   "commons_citation_url": "https://scholar.askdavidc.ai/idea?id=1922bea6508a8f41"
 }
