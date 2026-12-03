@@ -1,0 +1,38 @@
+{
+  "artifact_count": 6,
+  "artifacts": [
+    {
+      "bytes": 19260,
+      "path": "/data/liquid-language/anti-histogram-erosion.json",
+      "sha256": "5c8849fde9ecfc9b0e11e49dc66960bc17ecfb69d3d8a3d62ae8d4cc61ec0a02"
+    },
+    {
+      "bytes": 2918,
+      "path": "/data/liquid-language/falsifier-report-liql.json",
+      "sha256": "5150a88181b15f11a4cfa2f8bcccb32b3da790a2d3b884bab421c70e3f049f97"
+    },
+    {
+      "bytes": 9042,
+      "path": "/data/liquid-language/global-8-traditions-matrix.json",
+      "sha256": "2ff587df138dd46d4cbe9750063125ec20a1ae966fd9e32138e52fa8ba5847ce"
+    },
+    {
+      "bytes": 11364,
+      "path": "/data/liquid-language/liqb1-fluid-binary-vectors.json",
+      "sha256": "d9463d6e92c0f613a9d392f1293267ae67dd72b66955a3561130faa0c4748003"
+    },
+    {
+      "bytes": 8306,
+      "path": "/data/liquid-language/redundancy-vs-fluidity.json",
+      "sha256": "a0bf377e743b0124a23832e9ea5f5a40f2f9b232022835e2d22a9d089ba62f61"
+    },
+    {
+      "bytes": 2431,
+      "path": "/data/liquid-language/scholar-clutch-warehouse.json",
+      "sha256": "663d468b5796d86ddd5295f1e43421cb1f8295f8b0c0620c2f6354541df6a66d"
+    }
+  ],
+  "pinned_date": "2026-12-03",
+  "schema": "openie.liquid_language.manifest.v1",
+  "suite": "OpenIE Study #36 Liquid Language & LIQB1 Deterministic Receipts"
+}

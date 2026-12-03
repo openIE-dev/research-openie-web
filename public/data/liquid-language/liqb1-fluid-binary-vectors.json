@@ -1,0 +1,585 @@
+{
+  "frame_size_bits": 512,
+  "frame_size_bytes": 64,
+  "golden_frames": [
+    {
+      "blake3_verified": true,
+      "causal_blake3_prefix_hex": "66d686b45202e1e1aaefb81663f1d3bf",
+      "featural_root_word_hex": "0100000100010001",
+      "flux_bitplane_hex": "aaaaaaaaaaaaaaaa",
+      "frame_hex": "4c495142010000000100000100010001aaaaaaaaaaaaaaaaffffffffffffffff000000000000000001000a000100000066d686b45202e1e1aaefb81663f1d3bf",
+      "lambda_bitplane_hex": "0000000000000000",
+      "length_bytes": 64,
+      "magic_ascii": "LIQB\\x01\\x00\\x00\\x00",
+      "mu_bitplane_hex": "ffffffffffffffff",
+      "tempo_joule_word_hex": "01000a0001000000",
+      "vector_id": "V1_settled_lut_commit"
+    },
+    {
+      "blake3_verified": true,
+      "causal_blake3_prefix_hex": "9b93889a0060f5e8017f3bcdebbeff78",
+      "featural_root_word_hex": "0101000300010404",
+      "flux_bitplane_hex": "5555555555555555",
+      "frame_hex": "4c4951420100000001010003000104045555555555555555ffffffffffffffffffffffffffffffff01000c00020000009b93889a0060f5e8017f3bcdebbeff78",
+      "lambda_bitplane_hex": "ffffffffffffffff",
+      "length_bytes": 64,
+      "magic_ascii": "LIQB\\x01\\x00\\x00\\x00",
+      "mu_bitplane_hex": "ffffffffffffffff",
+      "tempo_joule_word_hex": "01000c0002000000",
+      "vector_id": "V2_conflicted_sensor_pair"
+    },
+    {
+      "blake3_verified": true,
+      "causal_blake3_prefix_hex": "c69ca927ba322fdab2cd87c07c371aa8",
+      "featural_root_word_hex": "0100000000020404",
+      "flux_bitplane_hex": "0f0f0f0f0f0f0f0f",
+      "frame_hex": "4c4951420100000001000000000204040f0f0f0f0f0f0f0f0000000000000000000000000000000000000e0003000000c69ca927ba322fdab2cd87c07c371aa8",
+      "lambda_bitplane_hex": "0000000000000000",
+      "length_bytes": 64,
+      "magic_ascii": "LIQB\\x01\\x00\\x00\\x00",
+      "mu_bitplane_hex": "0000000000000000",
+      "tempo_joule_word_hex": "00000e0003000000",
+      "vector_id": "V3_unknown_cold_probe"
+    },
+    {
+      "blake3_verified": true,
+      "causal_blake3_prefix_hex": "584b7a2c85d6d049be595f33c2d74977",
+      "featural_root_word_hex": "0103000200010303",
+      "flux_bitplane_hex": "3333333333333333",
+      "frame_hex": "4c49514201000000010300020001030333333333333333330000000000000000ffffffffffffffff02000b0004000000584b7a2c85d6d049be595f33c2d74977",
+      "lambda_bitplane_hex": "ffffffffffffffff",
+      "length_bytes": 64,
+      "magic_ascii": "LIQB\\x01\\x00\\x00\\x00",
+      "mu_bitplane_hex": "0000000000000000",
+      "tempo_joule_word_hex": "02000b0004000000",
+      "vector_id": "V4_cospan_lbfs_ns_refusal"
+    },
+    {
+      "blake3_verified": true,
+      "causal_blake3_prefix_hex": "37ddcd3c6c111103a4fa76ad8e9c5ab5",
+      "featural_root_word_hex": "0104000100070202",
+      "flux_bitplane_hex": "a5a5a5a5a5a5a5a5",
+      "frame_hex": "4c495142010000000104000100070202a5a5a5a5a5a5a5a50000ffff0000ffffffff000000000000020009000500000037ddcd3c6c111103a4fa76ad8e9c5ab5",
+      "lambda_bitplane_hex": "ffff000000000000",
+      "length_bytes": 64,
+      "magic_ascii": "LIQB\\x01\\x00\\x00\\x00",
+      "mu_bitplane_hex": "0000ffff0000ffff",
+      "tempo_joule_word_hex": "0200090005000000",
+      "vector_id": "V5_flux_stochastic_mix"
+    },
+    {
+      "blake3_verified": true,
+      "causal_blake3_prefix_hex": "1833ede9ad2acb7e23b3329139da5633",
+      "featural_root_word_hex": "0109000100090505",
+      "flux_bitplane_hex": "ffffffffffffffff",
+      "frame_hex": "4c495142010000000109000100090505ffffffffffffffffffffffffffffffff000000000000000001000800060000001833ede9ad2acb7e23b3329139da5633",
+      "lambda_bitplane_hex": "0000000000000000",
+      "length_bytes": 64,
+      "magic_ascii": "LIQB\\x01\\x00\\x00\\x00",
+      "mu_bitplane_hex": "ffffffffffffffff",
+      "tempo_joule_word_hex": "0100080006000000",
+      "vector_id": "V6_crystallized_solid_gate"
+    }
+  ],
+  "landauer_crystallization_300k": {
+    "crystallization_erased_bits": 448,
+    "crystallization_floor_aj": 1.286199,
+    "crystallization_floor_zj": 1286.198592,
+    "k_b_exact_j_per_k": 1.380649e-23,
+    "k_b_t_ln2_zj_per_bit": 2.870979,
+    "liquid_frame_bits": 512,
+    "reversible_xor_erased_bits": 0,
+    "solid_lut_key_bits": 64,
+    "temperature_k": 300.0
+  },
+  "layout_offsets_bytes": {
+    "causal_blake3_prefix": [
+      48,
+      64
+    ],
+    "featural_root_word": [
+      8,
+      16
+    ],
+    "flux_bitplane": [
+      16,
+      24
+    ],
+    "lambda_bitplane": [
+      32,
+      40
+    ],
+    "magic": [
+      0,
+      8
+    ],
+    "mu_bitplane": [
+      24,
+      32
+    ],
+    "tempo_joule_word": [
+      40,
+      48
+    ]
+  },
+  "paraconsistent_2rail_cmos_vectors": [
+    {
+      "and_out": [
+        0,
+        0
+      ],
+      "consensus_out": [
+        0,
+        0
+      ],
+      "in_a": [
+        0,
+        0
+      ],
+      "in_a_label": "unknown_void(0,0)",
+      "in_b": [
+        0,
+        0
+      ],
+      "in_b_label": "unknown_void(0,0)",
+      "not_a": [
+        0,
+        0
+      ],
+      "or_out": [
+        0,
+        0
+      ]
+    },
+    {
+      "and_out": [
+        0,
+        0
+      ],
+      "consensus_out": [
+        1,
+        0
+      ],
+      "in_a": [
+        0,
+        0
+      ],
+      "in_a_label": "unknown_void(0,0)",
+      "in_b": [
+        1,
+        0
+      ],
+      "in_b_label": "settled_true(1,0)",
+      "not_a": [
+        0,
+        0
+      ],
+      "or_out": [
+        1,
+        0
+      ]
+    },
+    {
+      "and_out": [
+        0,
+        1
+      ],
+      "consensus_out": [
+        0,
+        1
+      ],
+      "in_a": [
+        0,
+        0
+      ],
+      "in_a_label": "unknown_void(0,0)",
+      "in_b": [
+        0,
+        1
+      ],
+      "in_b_label": "refuted_false(0,1)",
+      "not_a": [
+        0,
+        0
+      ],
+      "or_out": [
+        0,
+        0
+      ]
+    },
+    {
+      "and_out": [
+        0,
+        1
+      ],
+      "consensus_out": [
+        1,
+        1
+      ],
+      "in_a": [
+        0,
+        0
+      ],
+      "in_a_label": "unknown_void(0,0)",
+      "in_b": [
+        1,
+        1
+      ],
+      "in_b_label": "conflicted_paraconsistent(1,1)",
+      "not_a": [
+        0,
+        0
+      ],
+      "or_out": [
+        1,
+        0
+      ]
+    },
+    {
+      "and_out": [
+        0,
+        0
+      ],
+      "consensus_out": [
+        1,
+        0
+      ],
+      "in_a": [
+        1,
+        0
+      ],
+      "in_a_label": "settled_true(1,0)",
+      "in_b": [
+        0,
+        0
+      ],
+      "in_b_label": "unknown_void(0,0)",
+      "not_a": [
+        0,
+        1
+      ],
+      "or_out": [
+        1,
+        0
+      ]
+    },
+    {
+      "and_out": [
+        1,
+        0
+      ],
+      "consensus_out": [
+        1,
+        0
+      ],
+      "in_a": [
+        1,
+        0
+      ],
+      "in_a_label": "settled_true(1,0)",
+      "in_b": [
+        1,
+        0
+      ],
+      "in_b_label": "settled_true(1,0)",
+      "not_a": [
+        0,
+        1
+      ],
+      "or_out": [
+        1,
+        0
+      ]
+    },
+    {
+      "and_out": [
+        0,
+        1
+      ],
+      "consensus_out": [
+        1,
+        1
+      ],
+      "in_a": [
+        1,
+        0
+      ],
+      "in_a_label": "settled_true(1,0)",
+      "in_b": [
+        0,
+        1
+      ],
+      "in_b_label": "refuted_false(0,1)",
+      "not_a": [
+        0,
+        1
+      ],
+      "or_out": [
+        1,
+        0
+      ]
+    },
+    {
+      "and_out": [
+        1,
+        1
+      ],
+      "consensus_out": [
+        1,
+        1
+      ],
+      "in_a": [
+        1,
+        0
+      ],
+      "in_a_label": "settled_true(1,0)",
+      "in_b": [
+        1,
+        1
+      ],
+      "in_b_label": "conflicted_paraconsistent(1,1)",
+      "not_a": [
+        0,
+        1
+      ],
+      "or_out": [
+        1,
+        0
+      ]
+    },
+    {
+      "and_out": [
+        0,
+        1
+      ],
+      "consensus_out": [
+        0,
+        1
+      ],
+      "in_a": [
+        0,
+        1
+      ],
+      "in_a_label": "refuted_false(0,1)",
+      "in_b": [
+        0,
+        0
+      ],
+      "in_b_label": "unknown_void(0,0)",
+      "not_a": [
+        1,
+        0
+      ],
+      "or_out": [
+        0,
+        0
+      ]
+    },
+    {
+      "and_out": [
+        0,
+        1
+      ],
+      "consensus_out": [
+        1,
+        1
+      ],
+      "in_a": [
+        0,
+        1
+      ],
+      "in_a_label": "refuted_false(0,1)",
+      "in_b": [
+        1,
+        0
+      ],
+      "in_b_label": "settled_true(1,0)",
+      "not_a": [
+        1,
+        0
+      ],
+      "or_out": [
+        1,
+        0
+      ]
+    },
+    {
+      "and_out": [
+        0,
+        1
+      ],
+      "consensus_out": [
+        0,
+        1
+      ],
+      "in_a": [
+        0,
+        1
+      ],
+      "in_a_label": "refuted_false(0,1)",
+      "in_b": [
+        0,
+        1
+      ],
+      "in_b_label": "refuted_false(0,1)",
+      "not_a": [
+        1,
+        0
+      ],
+      "or_out": [
+        0,
+        1
+      ]
+    },
+    {
+      "and_out": [
+        0,
+        1
+      ],
+      "consensus_out": [
+        1,
+        1
+      ],
+      "in_a": [
+        0,
+        1
+      ],
+      "in_a_label": "refuted_false(0,1)",
+      "in_b": [
+        1,
+        1
+      ],
+      "in_b_label": "conflicted_paraconsistent(1,1)",
+      "not_a": [
+        1,
+        0
+      ],
+      "or_out": [
+        1,
+        1
+      ]
+    },
+    {
+      "and_out": [
+        0,
+        1
+      ],
+      "consensus_out": [
+        1,
+        1
+      ],
+      "in_a": [
+        1,
+        1
+      ],
+      "in_a_label": "conflicted_paraconsistent(1,1)",
+      "in_b": [
+        0,
+        0
+      ],
+      "in_b_label": "unknown_void(0,0)",
+      "not_a": [
+        1,
+        1
+      ],
+      "or_out": [
+        1,
+        0
+      ]
+    },
+    {
+      "and_out": [
+        1,
+        1
+      ],
+      "consensus_out": [
+        1,
+        1
+      ],
+      "in_a": [
+        1,
+        1
+      ],
+      "in_a_label": "conflicted_paraconsistent(1,1)",
+      "in_b": [
+        1,
+        0
+      ],
+      "in_b_label": "settled_true(1,0)",
+      "not_a": [
+        1,
+        1
+      ],
+      "or_out": [
+        1,
+        0
+      ]
+    },
+    {
+      "and_out": [
+        0,
+        1
+      ],
+      "consensus_out": [
+        1,
+        1
+      ],
+      "in_a": [
+        1,
+        1
+      ],
+      "in_a_label": "conflicted_paraconsistent(1,1)",
+      "in_b": [
+        0,
+        1
+      ],
+      "in_b_label": "refuted_false(0,1)",
+      "not_a": [
+        1,
+        1
+      ],
+      "or_out": [
+        1,
+        1
+      ]
+    },
+    {
+      "and_out": [
+        1,
+        1
+      ],
+      "consensus_out": [
+        1,
+        1
+      ],
+      "in_a": [
+        1,
+        1
+      ],
+      "in_a_label": "conflicted_paraconsistent(1,1)",
+      "in_b": [
+        1,
+        1
+      ],
+      "in_b_label": "conflicted_paraconsistent(1,1)",
+      "not_a": [
+        1,
+        1
+      ],
+      "or_out": [
+        1,
+        1
+      ]
+    }
+  ],
+  "pinned_date": "2026-12-03",
+  "schema": "openie.liquid_language.liqb1_vectors.v1",
+  "xor_zero_erasure_binding": {
+    "bound_hex": "000000000000000000040000000602030f0f0f0f0f0f0f0fffff0000ffff0000ffff0000000000000300030004000000510b4b883e13f0e20e15cebbed6d890a",
+    "logical_bits_erased": 0,
+    "logical_landauer_zj": 0.0,
+    "operand_a": "V1_settled_lut_commit",
+    "operand_b": "V5_flux_stochastic_mix",
+    "unbound_equals_a": true
+  }
+}

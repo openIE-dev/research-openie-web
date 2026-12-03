@@ -1086,6 +1086,31 @@
         "url": "https://doi.org/10.1109/ASE63991.2025.00131",
         "whyItMatters": "Demonstrates how runtime, GC, and compiler implementation choices dominate inter-language benchmarks—motivating IDL-F10 and single-toolchain primitive-encoding ratios ρ_enc(c)."
       }
+    },
+    "liquid-language": {
+      "id": "liquid-language",
+      "cluster": "check-first",
+      "readingMinutesPlain": 1,
+      "readingMinutesFull": 20,
+      "evidenceClass": "unmetered",
+      "evidenceBadge": "🌊 5-Tier Score & LIQB1 (64 B) · 8/8 Falsifiers PASS · 0/32 Collisions (sha256: 09d7a18d...)",
+      "tutorialUrl": "/data/#liquid-language",
+      "plainTitle": "Polyphonic Meaning Over Flat Token Histograms: Five Parallel Tiers in 64 Bytes",
+      "oneLineHook": "Chopping code and telemetry into common BPE word chunks collides 11 of 32 safety-critical pairs—packing five parallel tiers into a 64-byte LIQB1 frame drops collisions to zero and keeps doubt explicit.",
+      "everydayAnalogy": "A symphony score keeps melody, rhythm, harmony, and dynamics on synchronized parallel staves instead of shuffling all notes into one flat alphabetical list—so one wrong note never impersonates another instrument.",
+      "abt": {
+        "and": "Modern AI interfaces serialize software invariants, hardware part numbers, physical units, and uncertainty through 1D BPE frequency-merge tokens and quantized cosine vectors.",
+        "but": "Frequency histograms erode critical boundary distinctions (11 / 32 pairs collide under BPE + int8 cosine), inflate payloads 4.625×–7.375×, and collapse contradictory evidence into false averages.",
+        "therefore": "We synthesize eight global linguistic and unconventional-computing traditions into the 5-tier .liq score and 64-byte LIQB1 binary frame (0 / 32 collisions, 1 / N graceful viscosity, 0-erasure XOR exploration, 2-rail (μ, λ) conflict preservation, and C(z) = 1 Landauer crystallization inside the Three-Body Flywheel)."
+      },
+      "keyNumberPlain": "`0 / 32` `LIQB1` collisions (`min d_H = 197` bits) vs. `11 / 32` (`34.38%`) `BPE` + `int8` cosine collisions; `4.625×–7.375×` (mean `5.703×`) 1D token expansion; `0.0%` catastrophic spikes across `8..256`-bit `@flux` `1 / N` planes; `1,286.198592 zJ` (`448` bits × `2.870979 zJ/bit` at `300 K`) crystallization floor; `8 / 8` `LIQL-F1..F8` PASS (`sha256: 09d7a18d...`).",
+      "plainFalsifier": "Show that critical invariant pairs collide in `LIQB1` (`LIQL-F1`), that `@flux` suffers IEEE-style exponent spikes (`LIQL-F4`), that `(1,1)` contradictions collapse on `2`-rail `CMOS` (`LIQL-F5`), or that any of the 8 global traditions leaves an unmapped structural residual (`LIQL-F7`).",
+      "nov2026Link": {
+        "arxivId": "2510.14567",
+        "title": "How Contextual Are Contextualized Word Representations? (Ethayarajh, EMNLP 2019)",
+        "url": "https://doi.org/10.18653/v1/D19-1006",
+        "whyItMatters": "Establishes cosine-space anisotropy in contextual embeddings—motivating LIQB1's non-histogram 5-tier wire geometry."
+      }
     }
   }
 }

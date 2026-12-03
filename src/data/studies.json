@@ -815,6 +815,31 @@
         "Language Constellation",
         "falsifiers"
       ]
+    },
+    {
+      "id": "liquid-language",
+      "title": "Liquid Language: A Non-Histogram Five-Tier Score, Binary Wire Format (LIQB1), and Three-Body Information Clutch",
+      "short_title": "Liquid Language & LIQB1 Wire Score",
+      "kind": "Research paper",
+      "group": "research",
+      "url": "https://research.openie.dev/papers/liquid-language/",
+      "pdf": "https://research.openie.dev/pdfs/liquid-language.pdf",
+      "figures": "/figures/liquid-language/five-tier-liquid-score.svg",
+      "author": "David Charlot, Open Interface Engineering",
+      "summary": "Synthesizes eight global traditions of linguistics, cybernetics, and unconventional computation (China Zhong Yixin & Li Deyi Cloud Model; Russia Nalimov & Kolmogorov; Germany/Poland von Weizsacker & Mazur; France Culioli & Thom/Petitot; Japan Tokieda Shi/Ji & Shimizu/Tsuda Ba; India Bhartrhari Sphota vs apoddhara; Korea Hunminjeongeum, Arabic root-and-pattern, Yoruba Dundun 5-8x vs Ithkuil d_H=1; Latin America/Europe Atamiri, da Costa/Abe 2-rail paraconsistent MAP CMOS, Kanerva XOR spatter codes, Gaines stochastic computing, Escardo 2^N streams, Maass Liquid State Machines) into a five-tier phase-locked autosegmental representation (.liq) and fixed 64-byte binary wire frame (LIQB1: magic, featural_root_word, flux_bitplane, mu_bitplane, lambda_bitplane, tempo_joule_word, causal_blake3_prefix). Eliminates BPE + int8 cosine histogram erosion across 32 critical invariant pairs (11/32 = 34.38% BPE collisions vs 0/32 LIQB1, min d_H = 197 bits), avoids 4.625x-7.375x (mean 5.703x) 1D concatenative token expansion and d_H = 1 serial silent corruption, degrades smoothly at 1/N across 8..256-bit @flux planes with 0% IEEE-754 catastrophe, supports 0-erasure XOR exploration and 2-rail (mu, lambda) conflict preservation, prices Liquid->Solid C(z)=1 crystallization at 2.870979 zJ/bit (448 erased bits = 1,286.198592 zJ at 300 K), and couples research.openie.dev, scholar.askdavidc.ai, and cleanroom.openie.dev across 8/8 passing falsifiers (LIQL-F1..LIQL-F8, manifest sha256 09d7a18d746e747a...). Plain words: standard AI tokenizers blur tiny critical differences like < vs <= or INA3221 vs INA238 into look-alike chunks; LIQB1 packs identity, smooth uncertainty, explicit doubt, timing, and energy class into five parallel tracks inside 64 bytes so nothing critical collides.",
+      "about": "https://research.openie.dev/about/liquid-language/",
+      "keywords": [
+        "Liquid Language",
+        "LIQB1",
+        "autosegmental representation",
+        "non-histogram encoding",
+        "paraconsistent logic",
+        "Kanerva XOR binding",
+        "stochastic bitplane",
+        "Landauer crystallization",
+        "Commons Scholar clutch",
+        "Three-Body Flywheel"
+      ]
     }
   ]
 }

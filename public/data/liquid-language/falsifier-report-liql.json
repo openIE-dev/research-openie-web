@@ -1,0 +1,85 @@
+{
+  "all_passed": true,
+  "falsifier_count": 8,
+  "falsifiers": [
+    {
+      "hypothesis": ">= 9 / 32 critical invariant pairs collide under BPE + int8 cosine while 0 / 32 collide in LIQB1",
+      "id": "LIQL-F1",
+      "measured_bpe_collisions": "11 / 32",
+      "measured_liqb1_collisions": "0 / 32",
+      "title": "Anti-Histogram Erosion (BPE + int8 cosine vs. LIQB1)",
+      "verdict": "PASS"
+    },
+    {
+      "hypothesis": "1D concatenative token streams expand 4.6x-7.4x over 64-byte LIQB1 (matching Yoruba Dùndún 5-8x)",
+      "id": "LIQL-F2",
+      "measured_mean": 5.703,
+      "measured_range": [
+        4.625,
+        7.375
+      ],
+      "title": "1D Concatenative Redundancy Multiplier vs. 5-Tier Score",
+      "verdict": "PASS"
+    },
+    {
+      "hypothesis": "Ithkuil-style dense packing has 100% 1-bit silent corruption vs 0% in LIQB1",
+      "id": "LIQL-F3",
+      "measured_ithkuil_silent_rate": 1.0,
+      "measured_liqb1_silent_rate": 0.0,
+      "title": "1D Packed Serial Fragility (d_H = 1) vs. Causal BLAKE3 Prefix",
+      "verdict": "PASS"
+    },
+    {
+      "hypothesis": "Stochastic @flux bitplanes degrade strictly as 1/N with 0% NaN/Inf catastrophe across 8..256 bits",
+      "id": "LIQL-F4",
+      "measured_catastrophic_rates": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "measured_deltas": [
+        0.125,
+        0.0625,
+        0.03125,
+        0.015625,
+        0.003906
+      ],
+      "title": "Progressive Bitplane Viscosity (1/N) vs. IEEE-754 Catastrophe",
+      "verdict": "PASS"
+    },
+    {
+      "conflict_preserved": true,
+      "hypothesis": "2-rail MAP CMOS gates preserve (1,1) conflict and (0,0) gap without boolean collapse",
+      "id": "LIQL-F5",
+      "title": "Paraconsistent 2-Rail (mu, lambda) Conflict Preservation",
+      "verdict": "PASS"
+    },
+    {
+      "crystallization_floor_zj": 1286.198592,
+      "hypothesis": "XOR unbinding recovers operand A with 0 bits erased; Liquid->Solid crystallization prices 448 erased bits at 2.870979 zJ/bit",
+      "id": "LIQL-F6",
+      "title": "Zero-Erasure XOR Reversibility & 300 K Landauer Crystallization",
+      "verdict": "PASS",
+      "xor_roundtrip_ok": true
+    },
+    {
+      "hypothesis": "All 8 global linguistic/cybernetic traditions map onto @root, @flux, @epist, @tempo, @joule with 0 residuals",
+      "id": "LIQL-F7",
+      "title": "Cross-Tradition Structural Isomorphism (8 Global Traditions)",
+      "tradition_count": 8,
+      "verdict": "PASS",
+      "zero_residual": true
+    },
+    {
+      "hypothesis": "scholar.askdavidc.ai clutch separates C(z)=1 solids from C(z)=0 liquids and never mixes meter classes",
+      "id": "LIQL-F8",
+      "sample_records": 3,
+      "title": "Three-Body Flywheel Clutch & Meter Orthogonality",
+      "verdict": "PASS"
+    }
+  ],
+  "pinned_date": "2026-12-03",
+  "schema": "openie.liquid_language.falsifier_report.v1"
+}

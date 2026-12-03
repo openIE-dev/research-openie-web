@@ -40,6 +40,7 @@ States: abstract = title and abstract only (complete: false); full = whole text 
 | formulaic-mastery-dreaming | full | full | full | full | full | full | full | full |
 | three-body-solution | full | full | full | full | full | full | full | full |
 | ideal-language-derivation | full | full | full | full | full | full | full | full |
+| liquid-language | full | full | full | full | full | full | full | full |
 
 ## Deploy rule
 

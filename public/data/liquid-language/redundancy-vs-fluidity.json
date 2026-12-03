@@ -1,0 +1,234 @@
+{
+  "concatenative_multiplier_max": 7.375,
+  "concatenative_multiplier_mean": 5.703,
+  "concatenative_multiplier_min": 4.625,
+  "ithkuil_1d_packed_d_H": 1,
+  "liqb1_1bit_silent_corruption_rate": 0.0,
+  "pinned_date": "2026-12-03",
+  "progressive_bitplane_viscosity_curve": [
+    {
+      "degradation_law": "1/8 = 0.125000",
+      "ieee_float_catastrophic_jump_rate": 0.625,
+      "ieee_float_sign_exp_bits": 5,
+      "stochastic_bitplane_single_bit_delta": 0.125,
+      "stochastic_catastrophic_spike_rate": 0.0,
+      "width_bits": 8
+    },
+    {
+      "degradation_law": "1/16 = 0.062500",
+      "ieee_float_catastrophic_jump_rate": 0.375,
+      "ieee_float_sign_exp_bits": 6,
+      "stochastic_bitplane_single_bit_delta": 0.0625,
+      "stochastic_catastrophic_spike_rate": 0.0,
+      "width_bits": 16
+    },
+    {
+      "degradation_law": "1/32 = 0.031250",
+      "ieee_float_catastrophic_jump_rate": 0.2812,
+      "ieee_float_sign_exp_bits": 9,
+      "stochastic_bitplane_single_bit_delta": 0.03125,
+      "stochastic_catastrophic_spike_rate": 0.0,
+      "width_bits": 32
+    },
+    {
+      "degradation_law": "1/64 = 0.015625",
+      "ieee_float_catastrophic_jump_rate": 0.1406,
+      "ieee_float_sign_exp_bits": 9,
+      "stochastic_bitplane_single_bit_delta": 0.015625,
+      "stochastic_catastrophic_spike_rate": 0.0,
+      "width_bits": 64
+    },
+    {
+      "degradation_law": "1/256 = 0.003906",
+      "ieee_float_catastrophic_jump_rate": 0.0352,
+      "ieee_float_sign_exp_bits": 9,
+      "stochastic_bitplane_single_bit_delta": 0.003906,
+      "stochastic_catastrophic_spike_rate": 0.0,
+      "width_bits": 256
+    }
+  ],
+  "schema": "openie.liquid_language.redundancy_vs_fluidity.v1",
+  "spec_count": 16,
+  "specs": [
+    {
+      "concatenative_1d_bytes": 296,
+      "concatenative_redundancy_multiplier": 4.625,
+      "ithkuil_1bit_silent_corruption_rate": 1.0,
+      "ithkuil_1d_packed_bytes": 16,
+      "ithkuil_min_hamming_distance_dH": 1,
+      "liqb1_1bit_silent_corruption_rate": 0.0,
+      "liqb1_5tier_bytes": 64,
+      "liqb1_causal_blake3_detection_rate": 1.0,
+      "spec_id": "S01_shunt_thor_ina3221"
+    },
+    {
+      "concatenative_1d_bytes": 352,
+      "concatenative_redundancy_multiplier": 5.5,
+      "ithkuil_1bit_silent_corruption_rate": 1.0,
+      "ithkuil_1d_packed_bytes": 16,
+      "ithkuil_min_hamming_distance_dH": 1,
+      "liqb1_1bit_silent_corruption_rate": 0.0,
+      "liqb1_5tier_bytes": 64,
+      "liqb1_causal_blake3_detection_rate": 1.0,
+      "spec_id": "S02_cospan_lbfs_ns_guard"
+    },
+    {
+      "concatenative_1d_bytes": 312,
+      "concatenative_redundancy_multiplier": 4.875,
+      "ithkuil_1bit_silent_corruption_rate": 1.0,
+      "ithkuil_1d_packed_bytes": 14,
+      "ithkuil_min_hamming_distance_dH": 1,
+      "liqb1_1bit_silent_corruption_rate": 0.0,
+      "liqb1_5tier_bytes": 64,
+      "liqb1_causal_blake3_detection_rate": 1.0,
+      "spec_id": "S03_epist_paraconsistent_mux"
+    },
+    {
+      "concatenative_1d_bytes": 368,
+      "concatenative_redundancy_multiplier": 5.75,
+      "ithkuil_1bit_silent_corruption_rate": 1.0,
+      "ithkuil_1d_packed_bytes": 16,
+      "ithkuil_min_hamming_distance_dH": 1,
+      "liqb1_1bit_silent_corruption_rate": 0.0,
+      "liqb1_5tier_bytes": 64,
+      "liqb1_causal_blake3_detection_rate": 1.0,
+      "spec_id": "S04_sel4_cap_read_only_gate"
+    },
+    {
+      "concatenative_1d_bytes": 336,
+      "concatenative_redundancy_multiplier": 5.25,
+      "ithkuil_1bit_silent_corruption_rate": 1.0,
+      "ithkuil_1d_packed_bytes": 16,
+      "ithkuil_min_hamming_distance_dH": 1,
+      "liqb1_1bit_silent_corruption_rate": 0.0,
+      "liqb1_5tier_bytes": 64,
+      "liqb1_causal_blake3_detection_rate": 1.0,
+      "spec_id": "S05_lut_crystallize_commit"
+    },
+    {
+      "concatenative_1d_bytes": 416,
+      "concatenative_redundancy_multiplier": 6.5,
+      "ithkuil_1bit_silent_corruption_rate": 1.0,
+      "ithkuil_1d_packed_bytes": 18,
+      "ithkuil_min_hamming_distance_dH": 1,
+      "liqb1_1bit_silent_corruption_rate": 0.0,
+      "liqb1_5tier_bytes": 64,
+      "liqb1_causal_blake3_detection_rate": 1.0,
+      "spec_id": "S06_riscv_rv64im_alu_fence"
+    },
+    {
+      "concatenative_1d_bytes": 384,
+      "concatenative_redundancy_multiplier": 6.0,
+      "ithkuil_1bit_silent_corruption_rate": 1.0,
+      "ithkuil_1d_packed_bytes": 16,
+      "ithkuil_min_hamming_distance_dH": 1,
+      "liqb1_1bit_silent_corruption_rate": 0.0,
+      "liqb1_5tier_bytes": 64,
+      "liqb1_causal_blake3_detection_rate": 1.0,
+      "spec_id": "S07_ariane5_i16_envelope"
+    },
+    {
+      "concatenative_1d_bytes": 304,
+      "concatenative_redundancy_multiplier": 4.75,
+      "ithkuil_1bit_silent_corruption_rate": 1.0,
+      "ithkuil_1d_packed_bytes": 14,
+      "ithkuil_min_hamming_distance_dH": 1,
+      "liqb1_1bit_silent_corruption_rate": 0.0,
+      "liqb1_5tier_bytes": 64,
+      "liqb1_causal_blake3_detection_rate": 1.0,
+      "spec_id": "S08_arabic_root_pattern_tier"
+    },
+    {
+      "concatenative_1d_bytes": 448,
+      "concatenative_redundancy_multiplier": 7.0,
+      "ithkuil_1bit_silent_corruption_rate": 1.0,
+      "ithkuil_1d_packed_bytes": 20,
+      "ithkuil_min_hamming_distance_dH": 1,
+      "liqb1_1bit_silent_corruption_rate": 0.0,
+      "liqb1_5tier_bytes": 64,
+      "liqb1_causal_blake3_detection_rate": 1.0,
+      "spec_id": "S09_dundun_tonal_contour"
+    },
+    {
+      "concatenative_1d_bytes": 320,
+      "concatenative_redundancy_multiplier": 5.0,
+      "ithkuil_1bit_silent_corruption_rate": 1.0,
+      "ithkuil_1d_packed_bytes": 16,
+      "ithkuil_min_hamming_distance_dH": 1,
+      "liqb1_1bit_silent_corruption_rate": 0.0,
+      "liqb1_5tier_bytes": 64,
+      "liqb1_causal_blake3_detection_rate": 1.0,
+      "spec_id": "S10_tokieda_shi_ji_envelope"
+    },
+    {
+      "concatenative_1d_bytes": 344,
+      "concatenative_redundancy_multiplier": 5.375,
+      "ithkuil_1bit_silent_corruption_rate": 1.0,
+      "ithkuil_1d_packed_bytes": 16,
+      "ithkuil_min_hamming_distance_dH": 1,
+      "liqb1_1bit_silent_corruption_rate": 0.0,
+      "liqb1_5tier_bytes": 64,
+      "liqb1_causal_blake3_detection_rate": 1.0,
+      "spec_id": "S11_culioli_notional_boundary"
+    },
+    {
+      "concatenative_1d_bytes": 360,
+      "concatenative_redundancy_multiplier": 5.625,
+      "ithkuil_1bit_silent_corruption_rate": 1.0,
+      "ithkuil_1d_packed_bytes": 16,
+      "ithkuil_min_hamming_distance_dH": 1,
+      "liqb1_1bit_silent_corruption_rate": 0.0,
+      "liqb1_5tier_bytes": 64,
+      "liqb1_causal_blake3_detection_rate": 1.0,
+      "spec_id": "S12_cloud_model_ex_en_he"
+    },
+    {
+      "concatenative_1d_bytes": 400,
+      "concatenative_redundancy_multiplier": 6.25,
+      "ithkuil_1bit_silent_corruption_rate": 1.0,
+      "ithkuil_1d_packed_bytes": 18,
+      "ithkuil_min_hamming_distance_dH": 1,
+      "liqb1_1bit_silent_corruption_rate": 0.0,
+      "liqb1_5tier_bytes": 64,
+      "liqb1_causal_blake3_detection_rate": 1.0,
+      "spec_id": "S13_landauer_300k_erasure_gate"
+    },
+    {
+      "concatenative_1d_bytes": 296,
+      "concatenative_redundancy_multiplier": 4.625,
+      "ithkuil_1bit_silent_corruption_rate": 1.0,
+      "ithkuil_1d_packed_bytes": 14,
+      "ithkuil_min_hamming_distance_dH": 1,
+      "liqb1_1bit_silent_corruption_rate": 0.0,
+      "liqb1_5tier_bytes": 64,
+      "liqb1_causal_blake3_detection_rate": 1.0,
+      "spec_id": "S14_stochastic_flux_filter"
+    },
+    {
+      "concatenative_1d_bytes": 472,
+      "concatenative_redundancy_multiplier": 7.375,
+      "ithkuil_1bit_silent_corruption_rate": 1.0,
+      "ithkuil_1d_packed_bytes": 20,
+      "ithkuil_min_hamming_distance_dH": 1,
+      "liqb1_1bit_silent_corruption_rate": 0.0,
+      "liqb1_5tier_bytes": 64,
+      "liqb1_causal_blake3_detection_rate": 1.0,
+      "spec_id": "S15_wasm_qfbv_branch_miter"
+    },
+    {
+      "concatenative_1d_bytes": 432,
+      "concatenative_redundancy_multiplier": 6.75,
+      "ithkuil_1bit_silent_corruption_rate": 1.0,
+      "ithkuil_1d_packed_bytes": 18,
+      "ithkuil_min_hamming_distance_dH": 1,
+      "liqb1_1bit_silent_corruption_rate": 0.0,
+      "liqb1_5tier_bytes": 64,
+      "liqb1_causal_blake3_detection_rate": 1.0,
+      "spec_id": "S16_scholar_clutch_witness"
+    }
+  ],
+  "yoruba_dundun_empirical_redundancy_range": [
+    5.0,
+    8.0
+  ]
+}

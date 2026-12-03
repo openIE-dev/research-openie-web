@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="liql-fig1-title liql-fig1-desc">
+  <title id="liql-fig1-title">Figure 1: Five-Tier Liquid Score, LIQB1 64-Byte Frame, and Liquid-to-Solid Crystallization Gate</title>
+  <desc id="liql-fig1-desc">Architecture diagram of the five phase-locked autosegmental tiers (@root, @flux, @epist, @tempo, @joule), the 64-byte LIQB1 fluid binary frame (magic, featural_root_word, flux_bitplane, mu_bitplane, lambda_bitplane, tempo_joule_word, causal_blake3_prefix), and the reversible zero-erasure XOR loop vs. the Landauer-priced C(z)=1 Liquid-to-Solid crystallization gate.</desc>
+  <defs>
+    <linearGradient id="bg-liql1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="cyan-band" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#083344" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="emerald-band" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#064e3b" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="amber-band" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#451a03" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#1e293b" stop-opacity="0.92"/>
+    </linearGradient>
+    <marker id="arrow-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#22d3ee"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="720" rx="16" fill="url(#bg-liql1)" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="40" y="46" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700">Liquid Language: Five-Tier Autosegmental Score &amp; LIQB1 64-Byte Frame</text>
+  <text x="40" y="70" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">Parallel phase-locked tiers defeat BPE histogram erosion (0/32 collisions) and d_H = 1 serial fragility</text>
+
+  <!-- Section 1: Five Phase-Locked Tiers -->
+  <text x="40" y="108" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1.2">1. FIVE PHASE-LOCKED AUTOSEGMENTAL TIERS (.liq POLYPHONIC SCORE)</text>
+
+  <!-- Tier 0: @root -->
+  <rect x="40" y="122" width="1120" height="46" rx="8" fill="#0b1324" stroke="#38bdf8" stroke-width="1.3"/>
+  <text x="58" y="150" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="13.5" font-weight="700">@root</text>
+  <text x="155" y="150" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Featural Root &amp; Stratum Geometry</text>
+  <text x="460" y="150" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12">Arabic root · Hunminjeongeum · Shi (詞) · UCB/N64 opcode + unit code (no BPE split)</text>
+
+  <!-- Tier 1: @flux -->
+  <rect x="40" y="176" width="1120" height="46" rx="8" fill="#0b1324" stroke="#22d3ee" stroke-width="1.3"/>
+  <text x="58" y="204" fill="#22d3ee" font-family="ui-monospace, monospace" font-size="13.5" font-weight="700">@flux</text>
+  <text x="155" y="204" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Continuous Stochastic Bitplane</text>
+  <text x="460" y="204" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12">Cloud Model (Ex, En, He) · Nalimov continuum · Gaines 1/N viscosity · Escardó 2^ℕ prefix</text>
+
+  <!-- Tier 2: @epist -->
+  <rect x="40" y="230" width="1120" height="46" rx="8" fill="#0b1324" stroke="#a78bfa" stroke-width="1.3"/>
+  <text x="58" y="258" fill="#c4b5fd" font-family="ui-monospace, monospace" font-size="13.5" font-weight="700">@epist</text>
+  <text x="155" y="258" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Paraconsistent 2-Rail (μ, λ)</text>
+  <text x="460" y="258" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12">da Costa/Abe MAP CMOS · Culioli (I, E, F, ∅) · Ji (辞) · Atamiri modal state (no collapse)</text>
+
+  <!-- Tier 3: @tempo -->
+  <rect x="40" y="284" width="1120" height="46" rx="8" fill="#0b1324" stroke="#34d399" stroke-width="1.3"/>
+  <text x="58" y="312" fill="#34d399" font-family="ui-monospace, monospace" font-size="13.5" font-weight="700">@tempo</text>
+  <text x="155" y="312" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Phase-Lock &amp; Horizon Cadence</text>
+  <text x="460" y="312" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12">Dùndún rhythmic envelope · McCarthy CV template · Maass fading-memory index</text>
+
+  <!-- Tier 4: @joule -->
+  <rect x="40" y="338" width="1120" height="46" rx="8" fill="#0b1324" stroke="#f59e0b" stroke-width="1.3"/>
+  <text x="58" y="366" fill="#fbbf24" font-family="ui-monospace, monospace" font-size="13.5" font-weight="700">@joule</text>
+  <text x="155" y="366" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Landauer Budget &amp; Meter Class</text>
+  <text x="460" y="366" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12">k_B T ln 2 (2.870979 zJ/bit at 300 K) · strict measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered</text>
+
+  <!-- Section 2: LIQB1 64-Byte Frame -->
+  <text x="40" y="418" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1.2">2. LIQB1 64-BYTE (512-BIT) FLUID BINARY WIRE FRAME (FIXED CACHE-LINE GEOMETRY)</text>
+
+  <rect x="40" y="432" width="1120" height="96" rx="10" fill="url(#cyan-band)" stroke="#22d3ee" stroke-width="1.4"/>
+
+  <!-- 7 Fields summing to 64 bytes: widths proportional inside 1096px (56..1136) -->
+  <!-- 8B=136px, 8B=148px, 8B=148px, 8B=136px, 8B=148px, 8B=148px, 16B=216px -> gap 4px each -->
+  <rect x="52" y="446" width="136" height="68" rx="6" fill="#0f172a" stroke="#64748b" stroke-width="1.1"/>
+  <text x="120" y="469" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700">magic</text>
+  <text x="120" y="487" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.5">LIQB\x01\0\0\0</text>
+  <text x="120" y="504" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, monospace" font-size="10">0..8 (8 B)</text>
+
+  <rect x="194" y="446" width="150" height="68" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="269" y="469" text-anchor="middle" fill="#bae6fd" font-family="ui-monospace, monospace" font-size="11" font-weight="700">featural_root_word</text>
+  <text x="269" y="487" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.5">@root (64-bit)</text>
+  <text x="269" y="504" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="10">8..16 (8 B)</text>
+
+  <rect x="350" y="446" width="144" height="68" rx="6" fill="#0f172a" stroke="#22d3ee" stroke-width="1.2"/>
+  <text x="422" y="469" text-anchor="middle" fill="#a5f3fc" font-family="ui-monospace, monospace" font-size="11" font-weight="700">flux_bitplane</text>
+  <text x="422" y="487" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.5">@flux (1/N bits)</text>
+  <text x="422" y="504" text-anchor="middle" fill="#22d3ee" font-family="ui-monospace, monospace" font-size="10">16..24 (8 B)</text>
+
+  <rect x="500" y="446" width="136" height="68" rx="6" fill="#0f172a" stroke="#a78bfa" stroke-width="1.2"/>
+  <text x="568" y="469" text-anchor="middle" fill="#ddd6fe" font-family="ui-monospace, monospace" font-size="11" font-weight="700">mu_bitplane</text>
+  <text x="568" y="487" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.5">@epist + rail (μ)</text>
+  <text x="568" y="504" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace, monospace" font-size="10">24..32 (8 B)</text>
+
+  <rect x="642" y="446" width="144" height="68" rx="6" fill="#0f172a" stroke="#a78bfa" stroke-width="1.2"/>
+  <text x="714" y="469" text-anchor="middle" fill="#ddd6fe" font-family="ui-monospace, monospace" font-size="11" font-weight="700">lambda_bitplane</text>
+  <text x="714" y="487" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.5">@epist - rail (λ)</text>
+  <text x="714" y="504" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace, monospace" font-size="10">32..40 (8 B)</text>
+
+  <rect x="792" y="446" width="150" height="68" rx="6" fill="#0f172a" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="867" y="469" text-anchor="middle" fill="#fde68a" font-family="ui-monospace, monospace" font-size="11" font-weight="700">tempo_joule_word</text>
+  <text x="867" y="487" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.5">@tempo + @joule</text>
+  <text x="867" y="504" text-anchor="middle" fill="#fbbf24" font-family="ui-monospace, monospace" font-size="10">40..48 (8 B)</text>
+
+  <rect x="948" y="446" width="200" height="68" rx="6" fill="#06281e" stroke="#10b981" stroke-width="1.4"/>
+  <text x="1048" y="469" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="11" font-weight="700">causal_blake3_prefix</text>
+  <text x="1048" y="487" text-anchor="middle" fill="#a7f3d0" font-family="ui-monospace, monospace" font-size="10.5">BLAKE3(0..48)[0..16]</text>
+  <text x="1048" y="504" text-anchor="middle" fill="#34d399" font-family="ui-monospace, monospace" font-size="10">48..64 (16 B · 0% silent)</text>
+
+  <!-- Section 3: Liquid <-> Solid Crystallization Gate -->
+  <text x="40" y="562" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1.2">3. REVERSIBLE LIQUID PHASE vs. C(z) = 1 LANDAUER CRYSTALLIZATION GATE</text>
+
+  <rect x="40" y="576" width="470" height="114" rx="10" fill="url(#cyan-band)" stroke="#22d3ee" stroke-width="1.4"/>
+  <text x="60" y="604" fill="#ecfeff" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Liquid Exploration State (C(z) = 0)</text>
+  <text x="60" y="628" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="12.5">0-erasure Kanerva XOR binding: Bind(A, B) = A ⊕ B</text>
+  <text x="60" y="649" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="12">Preserves (1,1) conflicts &amp; (0,0) gaps on 2-rail CMOS.</text>
+  <text x="60" y="672" fill="#67e8f9" font-family="ui-monospace, monospace" font-size="11.5">ΔI_erased = 0 bits  ·  Logical Landauer = 0.000 zJ</text>
+
+  <!-- Bidirectional / Gate Arrow -->
+  <rect x="530" y="592" width="140" height="82" rx="10" fill="#1e1b4b" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="600" y="619" text-anchor="middle" fill="#ddd6fe" font-family="ui-monospace, monospace" font-size="13" font-weight="700">C(z) = 1</text>
+  <text x="600" y="639" text-anchor="middle" fill="#c4b5fd" font-family="system-ui, sans-serif" font-size="11.5">Commit Gate</text>
+  <text x="600" y="658" text-anchor="middle" fill="#a78bfa" font-family="ui-monospace, monospace" font-size="10.5">448 bits erased</text>
+
+  <line x1="510" y1="622" x2="528" y2="622" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrow-cyan)"/>
+  <line x1="670" y1="622" x2="688" y2="622" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow-amber)"/>
+  <line x1="690" y1="646" x2="672" y2="646" stroke="#22d3ee" stroke-width="1.6" stroke-dasharray="4,3" marker-end="url(#arrow-cyan)"/>
+
+  <rect x="690" y="576" width="470" height="114" rx="10" fill="url(#amber-band)" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="710" y="604" fill="#fef3c7" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Solid Crystallized Artifact (C(z) = 1)</text>
+  <text x="710" y="628" fill="#fde68a" font-family="system-ui, sans-serif" font-size="12.5">Collapses 512-bit liquid score to 64-bit O(1) LUT key</text>
+  <text x="710" y="649" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="12">Deterministic compilation into Cleanroom / Silicon targets.</text>
+  <text x="710" y="672" fill="#fbbf24" font-family="ui-monospace, monospace" font-size="11.5">448 × 2.870979 zJ = 1,286.199 zJ (1.286 aJ floor @ 300 K)</text>
+</svg>

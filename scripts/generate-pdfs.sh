@@ -443,6 +443,7 @@ gen_one rce-vc
 gen_one three-body
 gen_one three-body-solution
 gen_one ideal-language-derivation
+gen_one liquid-language
 gen_one game-engines
 gen_one latency
 gen_one interface-economics
