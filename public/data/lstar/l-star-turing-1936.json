@@ -1,0 +1,68 @@
+{
+  "floor": {
+    "citations": [
+      "Turing 1936",
+      "Church 1936",
+      "Kleene 1936",
+      "Post 1936"
+    ],
+    "core_claim": "Unbounded tape or unrestricted recursion defines effective calculability.",
+    "discrete_assumed": true,
+    "floor_id": "turing-1936",
+    "label": "Turing / Church / Kleene / Post (1936)",
+    "omitted_or_global_encodings": [
+      "concurrency (requires global interleaving scheduler transformation)",
+      "environment_interaction (encoded only by fictional infinite pre-populated input tape)",
+      "existential_interface (erased in untyped core)",
+      "verification_refinement (external meta-theory only)"
+    ],
+    "primitive_count_expressiveness_only": 5,
+    "primitive_count_with_energy_kap4": 7,
+    "primitives": [
+      {
+        "id": "lambda_abstraction",
+        "reason": "Composition and naming of behavior; single primitive suffices in untyped theory.",
+        "status": "derived",
+        "stratum": "data"
+      },
+      {
+        "id": "guarded_choice",
+        "reason": "State-dependent branching; Church booleans encode it at >2.7x runtime/energy cost.",
+        "status": "derived_or_church_encoded",
+        "stratum": "control"
+      },
+      {
+        "id": "unbounded_recursion_or_loop",
+        "reason": "Unbounded space+time tape traversal or Y-combinator fixed point.",
+        "status": "derived",
+        "stratum": "control"
+      },
+      {
+        "id": "reference_cell",
+        "reason": "Destructive state update is not locally macro-expressible in pure lambda calculus (Felleisen 1991).",
+        "status": "derived",
+        "stratum": "state"
+      },
+      {
+        "id": "control_operator_delimited",
+        "reason": "Non-local control/continuations are not locally macro-expressible from lambda + state (Felleisen 1991).",
+        "status": "derived",
+        "stratum": "control"
+      }
+    ],
+    "status": "historical_candidate_floor",
+    "turing_survival_verdict": "fails_tests_1_2_4_on_shipped_silicon"
+  },
+  "formula": "L*_phi = argmin_{C <= U} Lambda(C) s.t. cover(C) = S, Floor_phi(C), forall c in C: Indep(c, C)",
+  "pinned_date": "2026-12-02",
+  "strata_S": [
+    "control",
+    "state",
+    "data",
+    "concurrency",
+    "capability",
+    "interface",
+    "verification"
+  ],
+  "track": "S1"
+}

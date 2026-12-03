@@ -1061,6 +1061,31 @@
         "url": "https://doi.org/10.1145/3764383",
         "whyItMatters": "Demonstrates machine-checked verification of 10,807 AArch64 lowering paths (and discovery of a real sdiv bug) at the language-fabric boundary."
       }
+    },
+    "ideal-language-derivation": {
+      "id": "ideal-language-derivation",
+      "cluster": "check-first",
+      "readingMinutesPlain": 1,
+      "readingMinutesFull": 24,
+      "evidenceClass": "reported_j",
+      "evidenceBadge": "📐 Formula Over Enumeration · Wave-1 S1/S10/S11/S16/S21 (19 Hashed Receipts) · candidate L*_φ (Still Refining)",
+      "tutorialUrl": "/constellation/#constellation-n64-basis",
+      "plainTitle": "Formula Over Enumeration: Finding Software's Fewest Needed Building Blocks",
+      "oneLineHook": "We used to count 131 software building blocks using a frequency cutoff we chose—now we derive the core from first principles (candidate L*_φ), keeping a primitive only if nothing else can do its job locally or if faking it wastes energy.",
+      "everydayAnalogy": "Counting the 131 most common tools in mechanics' garages tells you fashion and habit; deriving the minimal wrench-and-lever set from torque and energy physics tells you what every workshop actually needs—and exposes bloated toolkits immediately.",
+      "abt": {
+        "and": "Across more than twelve thousand programming languages and 350 measured grammars, our earlier census v1 snapshot counted 131 construct names at an 8.8% cutoff (and 45 ± 1 at 25%).",
+        "but": "Any count that moves when you slide a cutoff is a census snapshot, not a first-principles invariant—and assuming 1936 infinite-tape Turing machines or transistor switching hides interaction and energy costs.",
+        "therefore": "We define candidate L*_φ via constrained Landauer minimization over Felleisen-independent primitives across 8 candidate floors, run 5 deterministic Wave-1 tracks (S1, S10, S11, S16 rootless macmon + RAPL, S21 energy landscapes) out of 21 strategies, and score 12,117 languages via replayable (U, O, R) deltas while keeping count open (~10–12 on the working floor) until all 7 Ruler Gates close."
+      },
+      "keyNumberPlain": "`candidate L*_φ` (`~5` primitives on untyped Turing floor; `~10–12` open on working finite-state + interaction + Landauer floor); `7.08×` warm `M5 Max` `macmon` `reported_j` Church-pair encoding penalty (`> κ = 4.0`); `5 / 5` compiler-IR convergence (`LLVM`, `MLIR`, `Wasm`, `SPIR-V`, `eBPF`); `19 / 19` bit-identical Wave-1 receipts (`sha256: 4c3c9d57...`).",
+      "plainFalsifier": "Show that candidate L*_φ shifts under a frequency-threshold sweep (`IDL-F1`), admits a primitive whose local macro encoding costs `<= κ` (`IDL-F4`), fails on reactive tasks without tape encoding (`IDL-F6`), or holds only under binary CMOS switching with no energy-landscape counterpart (`IDL-F12`).",
+      "nov2026Link": {
+        "arxivId": "2511.00001",
+        "title": "It's Not Easy Being Green: On the Energy Efficiency of Programming Languages (van Kempen et al., ASE 2025)",
+        "url": "https://doi.org/10.1109/ASE63991.2025.00131",
+        "whyItMatters": "Demonstrates how runtime, GC, and compiler implementation choices dominate inter-language benchmarks—motivating IDL-F10 and single-toolchain primitive-encoding ratios ρ_enc(c)."
+      }
     }
   }
 }

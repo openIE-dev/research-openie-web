@@ -1,0 +1,83 @@
+{
+  "floor": {
+    "citations": [
+      "Shannon 1941",
+      "Blum, Shub & Smale 1989",
+      "Bournez, Graca & Pouly 2017",
+      "Sarpeshkar 1998"
+    ],
+    "core_claim": "Differential analyzers (GPAC) and polynomial ODEs compute continuously over state trajectories; polynomial-length polynomial ODEs equal P (Bournez, Graca, Pouly 2017), while exact infinite-precision BSS reals are unphysical below thermal noise.",
+    "discrete_assumed": false,
+    "floor_id": "continuous-analog",
+    "label": "Continuous / Analog Floor (GPAC 1941 / BSS 1989)",
+    "omitted_or_global_encodings": [
+      "infinite_precision_exact_real_equality (unphysical under k_B T Johnson-Nyquist noise)"
+    ],
+    "primitive_count_expressiveness_only": 8,
+    "primitive_count_with_energy_kap4": 10,
+    "primitives": [
+      {
+        "id": "threshold_or_regime_guard",
+        "reason": "Zero-crossing / hybrid mode switch; requires hysteresis or restoration under thermal noise (Sarpeshkar 1998).",
+        "status": "derived",
+        "stratum": "control"
+      },
+      {
+        "id": "continuous_time_integration",
+        "reason": "Shannon GPAC integrator dy = u dv replacing discrete clock-step loop.",
+        "status": "derived",
+        "stratum": "control"
+      },
+      {
+        "id": "operator_composition",
+        "reason": "Continuous signal-flow / functional block composition.",
+        "status": "derived",
+        "stratum": "data"
+      },
+      {
+        "id": "bounded_precision_vector_manifold",
+        "reason": "SNR-bounded continuous product space.",
+        "status": "derived",
+        "stratum": "data"
+      },
+      {
+        "id": "capacitor_or_state_trajectory",
+        "reason": "Physical continuous state storage.",
+        "status": "derived",
+        "stratum": "state"
+      },
+      {
+        "id": "coupled_port_network",
+        "reason": "Simultaneous coupled ODE evolution + boundary port exchange.",
+        "status": "derived",
+        "stratum": "concurrency"
+      },
+      {
+        "id": "port_contract_interface",
+        "reason": "Impedance/range-typed boundary.",
+        "status": "derived",
+        "stratum": "interface"
+      },
+      {
+        "id": "lyapunov_barrier_certificate",
+        "reason": "Continuous invariant / CBF safety certificate replacing discrete inductive loop invariant.",
+        "status": "candidate",
+        "stratum": "verification"
+      }
+    ],
+    "status": "continuous_candidate_floor",
+    "turing_survival_verdict": "same_computability_different_cost_and_noise_profile"
+  },
+  "formula": "L*_phi = argmin_{C <= U} Lambda(C) s.t. cover(C) = S, Floor_phi(C), forall c in C: Indep(c, C)",
+  "pinned_date": "2026-12-02",
+  "strata_S": [
+    "control",
+    "state",
+    "data",
+    "concurrency",
+    "capability",
+    "interface",
+    "verification"
+  ],
+  "track": "S1"
+}

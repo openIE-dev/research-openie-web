@@ -1,0 +1,38 @@
+{
+  "floor": {
+    "citations": [
+      "Copeland 2002",
+      "Lloyd 2000",
+      "Margolus & Levitin 1998"
+    ],
+    "core_claim": "Halting oracles, infinite-time Turing machines, or exact infinite-precision real constants surpass Turing decidability, violating Bekenstein/Lloyd finite energy-time-volume bounds.",
+    "discrete_assumed": false,
+    "floor_id": "hypercomputation-falsifier",
+    "label": "Hypercomputation Boundary Marker (Copeland 2002)",
+    "omitted_or_global_encodings": [],
+    "primitive_count_expressiveness_only": null,
+    "primitive_count_with_energy_kap4": null,
+    "primitives": [
+      {
+        "id": "halting_oracle_query",
+        "reason": "Requires unbounded operations in finite time/energy, violating Margolus-Levitin (1998) and Lloyd (2000).",
+        "status": "rejected_unphysical",
+        "stratum": "verification"
+      }
+    ],
+    "status": "falsifier_only_never_build_target",
+    "turing_survival_verdict": "unphysical_upper_fence"
+  },
+  "formula": "L*_phi = argmin_{C <= U} Lambda(C) s.t. cover(C) = S, Floor_phi(C), forall c in C: Indep(c, C)",
+  "pinned_date": "2026-12-02",
+  "strata_S": [
+    "control",
+    "state",
+    "data",
+    "concurrency",
+    "capability",
+    "interface",
+    "verification"
+  ],
+  "track": "S1"
+}

@@ -3149,7 +3149,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 677829,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 5001756,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -3448,7 +3448,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 649545,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 6880390,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en"
       ],
@@ -3492,7 +3492,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 608207,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 5872229,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en"
       ],
@@ -3536,7 +3536,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 487584,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 4467542,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en"
       ],
@@ -3580,7 +3580,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 397796,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 3347618,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en"
       ],
@@ -3624,7 +3624,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 647640,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 5831554,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en"
       ],
@@ -3668,7 +3668,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 615651,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 6375910,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en"
       ],
@@ -3712,7 +3712,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 506967,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 4875762,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en"
       ],
@@ -3756,7 +3756,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 468252,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 4752692,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en"
       ],
@@ -3800,7 +3800,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 827356,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 8233543,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en"
       ],
@@ -3844,7 +3844,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 669071,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 4728957,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en"
       ],
@@ -3888,7 +3888,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 742111,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 5048618,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en"
       ],
@@ -3932,7 +3932,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 595234,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 1516735,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -4128,7 +4128,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 595516,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 1474983,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -4326,7 +4326,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 609570,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 1404795,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -4629,7 +4629,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 555734,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 1294137,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -4825,7 +4825,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 641538,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 1823765,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -5023,7 +5023,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 590908,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 1485303,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -5219,7 +5219,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 665527,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 4810186,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -5417,7 +5417,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 554040,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 1424223,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -5615,7 +5615,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 704670,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 4712082,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -5811,7 +5811,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 596782,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 1410696,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -6009,7 +6009,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 613218,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 1456223,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -6308,7 +6308,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 616701,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 1461580,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -6500,7 +6500,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 623149,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 1688274,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -6696,7 +6696,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 598909,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 1639752,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -6894,7 +6894,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 549098,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 1232146,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -7195,7 +7195,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 585537,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 1792886,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -7391,7 +7391,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 640187,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 1942919,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -7589,7 +7589,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 532275,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 1210704,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -7787,7 +7787,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 539935,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 1219620,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -7985,7 +7985,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 557819,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 3765076,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -8183,7 +8183,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 588450,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 1840684,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -8379,7 +8379,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 579825,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 1520712,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -8571,7 +8571,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 579327,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 1571898,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -8769,7 +8769,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 599474,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 1578145,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -8965,7 +8965,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 607072,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 1487241,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -9161,7 +9161,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 581948,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 1780680,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -9355,7 +9355,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 560529,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 1433982,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",
@@ -9551,7 +9551,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 645619,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 3651943,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en",
         "zh-Hans",

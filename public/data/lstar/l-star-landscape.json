@@ -1,0 +1,108 @@
+{
+  "computability_anchor": {
+    "citation": "Bournez, Graca & Pouly 2017 (JACM)",
+    "finding": "Polynomial-length General Purpose Analog Computer (GPAC) / polynomial ODE systems compute exactly P over compact domains; non-discrete substrates change energy cost, concurrency native-ness, and error restoration, NOT Turing computability ceilings."
+  },
+  "noise_restoration_constraint": {
+    "citation": "Sarpeshkar 1998 (Neural Computation)",
+    "finding": "CMOS digital won deep composition because every bistable gate restores noisy signals to {0, 1} at O(log(SNR)) cost per bit, whereas un-restored analog cascades accumulate thermal/1/f noise linearly with depth. Composed 'settle' primitives require explicit attractor barrier height Delta_E >> k_B T or periodic boundary quantization."
+  },
+  "pinned_date": "2026-12-02",
+  "primitive_survival_table": [
+    {
+      "binary_only_artifact": false,
+      "discrete_role": "MUX / branch on {0,1}",
+      "landscape_counterpart": "Attractor bifurcation / pitchfork threshold",
+      "primitive": "guarded_choice",
+      "survival": "survives_transformed"
+    },
+    {
+      "binary_only_artifact": false,
+      "discrete_role": "Clocked state-machine step loop",
+      "landscape_counterpart": "Splits into inner continuous 'settle' (dx/dt = -grad H) + outer clocked 'epoch_step'",
+      "primitive": "reactive_time_loop",
+      "survival": "splits_into_settle_plus_step"
+    },
+    {
+      "artifact_note": "Call-stack delimited continuations presuppose discrete sequential activation records; on hybrid CPU+Ising fabrics they live solely in the outer discrete orchestrator.",
+      "binary_only_artifact": true,
+      "discrete_role": "Stack-frame continuation capture",
+      "landscape_counterpart": "Regime-abort / boundary clamp reset (no call-stack frame in pure relaxation)",
+      "primitive": "effect_handler_delimited",
+      "survival": "outer_host_only"
+    },
+    {
+      "binary_only_artifact": false,
+      "discrete_role": "Closure / parameterized block",
+      "landscape_counterpart": "Parameterized sub-Hamiltonian / coupling template H_theta(x, y)",
+      "primitive": "lambda_abstraction",
+      "survival": "survives_as_coupling_template"
+    },
+    {
+      "binary_only_artifact": false,
+      "discrete_role": "Struct / tagged union / pointer tree",
+      "landscape_counterpart": "Product = direct sum of state coordinates; Sum = mutually inhibitory winner-take-all basins; unbounded pointer trees require discrete address indirection",
+      "primitive": "algebraic_product_sum_recursive",
+      "survival": "product_sum_survive_recursive_pointer_is_discrete"
+    },
+    {
+      "binary_only_artifact": false,
+      "discrete_role": "RAM / register destructive store",
+      "landscape_counterpart": "Merges with Data in memristive/oscillator state medium; irreversible erasure deferred to readout latch",
+      "primitive": "reference_cell_explicit_state",
+      "survival": "merges_with_data_erasure_at_readout"
+    },
+    {
+      "binary_only_artifact": false,
+      "discrete_role": "Multi-core threads / SIMD",
+      "landscape_counterpart": "Zero-overhead physical simultaneity across all coupled spins/oscillators",
+      "primitive": "parallel_composition",
+      "survival": "becomes_zero_cost_default"
+    },
+    {
+      "binary_only_artifact": false,
+      "discrete_role": "Message queue / DMA ring",
+      "landscape_counterpart": "Boundary field clamping + terminal readout port",
+      "primitive": "channel_interaction",
+      "survival": "survives"
+    },
+    {
+      "binary_only_artifact": false,
+      "discrete_role": "Unforgeable handle / CapDL slot",
+      "landscape_counterpart": "Physical/electrical domain isolation & clamp-masking",
+      "primitive": "capability_authority_token",
+      "survival": "survives_as_boundary_restriction"
+    },
+    {
+      "binary_only_artifact": false,
+      "discrete_role": "Sealed module / opaque representation",
+      "landscape_counterpart": "Sealed macro-tile with guaranteed spectral gap & loading impedance",
+      "primitive": "abstract_existential_type",
+      "survival": "survives"
+    },
+    {
+      "binary_only_artifact": false,
+      "discrete_role": "Pre/post type refinement",
+      "landscape_counterpart": "Lyapunov / spectral-gap / passivity certificate",
+      "primitive": "refinement_or_proposition_type",
+      "survival": "survives_generalized"
+    }
+  ],
+  "settle_composition_rules": [
+    "Rule SC-1 (Passive Coupling): Two settled sub-Hamiltonians H_A(x) and H_B(y) compose monotonically iff interface coupling ||J_AB||_2 < min(Delta_gap(A), Delta_gap(B)) / 2.",
+    "Rule SC-2 (Readout Erasure Accounting): Continuous/Ising relaxation inside an isolated trajectory pays physical bath dissipation E_bath, while logical bit erasure (>= N_out * k_B T ln 2) is charged deterministically at each terminal bistable readout boundary.",
+    "Rule SC-3 (No Unrestored Deep Analog Chains): Past depth D_max(SNR), composed continuous stages must insert a bistable/attractor restoration boundary (Sarpeshkar 1998)."
+  ],
+  "substrate_independence_verdict": {
+    "decision": "Keep candidate L*_phi parameterized by floor phi; publish both finite-interaction-landauer (digital/hybrid) and energy-landscape (post-discrete) instantiations side by side.",
+    "flagged_discrete_assumptions": [
+      "effect_handler_delimited (presupposes discrete activation stack; valid only on outer control plane)",
+      "separate_state_vs_data_load_store (merges on in-memory/oscillator substrates)",
+      "step_only_iteration (must admit 'settle' alongside 'step' when pricing Ising/thermodynamic accelerators)"
+    ],
+    "holds_at_stratum_level": true,
+    "holds_without_modification_at_primitive_level": false
+  },
+  "title": "Non-Discrete / Energy-Landscape Floor & Substrate-Independence Verdict",
+  "track": "S21"
+}

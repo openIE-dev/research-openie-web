@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" role="img" aria-labelledby="idl-fig2-title idl-fig2-desc">
+  <title id="idl-fig2-title">Figure 2: Multi-Strategy 21-Track Convergence Pipeline, Wave-1 Receipts, and Differential Ruler Gate</title>
+  <desc id="idl-fig2-desc">Diagram of the four track clusters (Primitive S1/S5/S6/S8/S9/S15/S17, Energy S3/S4/S13/S14/S16/S21, Descriptive S2/S7/S11/S12/S19/S20, and Adversarial S10/S18) converging on candidate L*_phi, passing through the 12 falsifiers IDL-F1 to IDL-F12 and the 7 Ruler Readiness Gates to score 12,117 catalogued languages via deterministic (U, O, R) delta vectors.</desc>
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#22d3ee"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fbbf24"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="660" rx="16" fill="url(#bg2)" stroke="#1e293b" stroke-width="2"/>
+
+  <text x="36" y="42" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="21" font-weight="700">21 Deterministic Strategies Converging on candidate L*_φ and the (U, O, R) Ruler</text>
+  <text x="36" y="65" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">Enumeration proposes · Independent derivations confirm · Landauer joules decide ties · S10/S18 try to break every candidate</text>
+
+  <!-- Left Column: Four Strategy Families -->
+  <rect x="36" y="88" width="380" height="126" rx="10" fill="#091e1a" stroke="#10b981" stroke-width="1.6"/>
+  <text x="52" y="112" fill="#6ee7b7" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Primitive Cluster (Derives C ⊆ U)</text>
+  <text x="52" y="133" fill="#ecfdf5" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700">★ S1 Strata-First [Wave 1 Executed]</text>
+  <text x="52" y="153" fill="#a7f3d0" font-family="system-ui, sans-serif" font-size="11.5">Wave 2: S5 Category · S6 Kolmogorov/MDL · S8 Proof</text>
+  <text x="52" y="171" fill="#a7f3d0" font-family="system-ui, sans-serif" font-size="11.5">Wave 2: S9 Process/Interaction · S15 Synthesis · S17 SKI</text>
+  <text x="52" y="194" fill="#34d399" font-family="ui-monospace, monospace" font-size="11">Target: isomorphic primitive core with 0 shared corpus</text>
+
+  <rect x="36" y="228" width="380" height="134" rx="10" fill="#271705" stroke="#f59e0b" stroke-width="1.6"/>
+  <text x="52" y="252" fill="#fde68a" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Energy Cluster (Prices Λ &amp; Threshold κ)</text>
+  <text x="52" y="273" fill="#fffbeb" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700">★ S16 Fleet Energy + ★ S21 Landscape [Wave 1]</text>
+  <text x="52" y="293" fill="#fcd34d" font-family="system-ui, sans-serif" font-size="11.5">M5 Max macmon (7.08× warm Church-pair tax) + RAPL</text>
+  <text x="52" y="311" fill="#fcd34d" font-family="system-ui, sans-serif" font-size="11.5">+ Thor INA3221 shunt (9.17 nJ G0; meters never mixed)</text>
+  <text x="52" y="331" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11.5">Wave 2–3: S3 Physics · S4 All ISAs · S13 Bio · S14 Quantum</text>
+
+  <rect x="36" y="376" width="380" height="126" rx="10" fill="#082032" stroke="#38bdf8" stroke-width="1.6"/>
+  <text x="52" y="400" fill="#bae6fd" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Descriptive Cluster (Predicted, Not Source)</text>
+  <text x="52" y="421" fill="#e0f2fe" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700">★ S11 Compiler-IR Convergence [Wave 1 Executed]</text>
+  <text x="52" y="441" fill="#7dd3fc" font-family="system-ui, sans-serif" font-size="11.5">LLVM · MLIR · Wasm · SPIR-V · eBPF (6/6 machine core;</text>
+  <text x="52" y="459" fill="#7dd3fc" font-family="system-ui, sans-serif" font-size="11.5">eBPF bounded loops prove non-Turing decidable floor)</text>
+  <text x="52" y="481" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11.5">Wave 2–3: S2 Tycho Census · S7 Evolution · S12 · S19 · S20</text>
+
+  <rect x="36" y="516" width="380" height="114" rx="10" fill="#2a0a12" stroke="#f43f5e" stroke-width="1.6"/>
+  <text x="52" y="540" fill="#fecdd3" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Adversarial Cluster (Red-Team Refutation)</text>
+  <text x="52" y="561" fill="#ffe4e6" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700">★ S10 Falsifier Suite IDL-F1..F12 [Wave 1 Executed]</text>
+  <text x="52" y="581" fill="#fda4af" font-family="system-ui, sans-serif" font-size="11.5">Refutes 131 census on IDL-F1/F2/F4/F5/F11/F12.</text>
+  <text x="52" y="599" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11.5">Wave 3: S18 K-Framework / Executable-Semantics Check</text>
+
+  <!-- Arrows into Center Gate -->
+  <line x1="416" y1="150" x2="478" y2="260" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrCyan)"/>
+  <line x1="416" y1="295" x2="478" y2="310" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrAmber)"/>
+  <line x1="416" y1="438" x2="478" y2="365" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrCyan)"/>
+  <line x1="416" y1="572" x2="478" y2="415" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrAmber)"/>
+
+  <!-- Center Column: Candidate L*_phi & Ruler Gate -->
+  <rect x="486" y="136" width="320" height="420" rx="14" fill="#0f172a" stroke="#22d3ee" stroke-width="2"/>
+  <rect x="506" y="154" width="280" height="30" rx="6" fill="#451a03" stroke="#f59e0b" stroke-width="1"/>
+  <text x="646" y="174" text-anchor="middle" fill="#fde68a" font-family="ui-monospace, monospace" font-size="12" font-weight="700">STATUS: candidate L*_φ (STILL REFINING)</text>
+
+  <text x="506" y="208" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Working-Floor Core (~10–12 Open)</text>
+  <text x="506" y="230" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11.5">• Control: choice, time-loop, [handler]</text>
+  <text x="506" y="249" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11.5">• Data: λ, product/sum/rec (ρ_enc &gt; κ)</text>
+  <text x="506" y="268" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11.5">• State: ref cell (or reversible+erase)</text>
+  <text x="506" y="287" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11.5">• Concurrency: parallel + channel</text>
+  <text x="506" y="306" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11.5">• Capability: open (0 discipline or 1)</text>
+  <text x="506" y="325" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11.5">• Interface: existential type sealing</text>
+  <text x="506" y="344" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11.5">• Verification: refinement / spec</text>
+
+  <line x1="506" y1="364" x2="786" y2="364" stroke="#334155" stroke-width="1"/>
+  <text x="506" y="388" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">7 Ruler Readiness Gates</text>
+  <text x="506" y="410" fill="#34d399" font-family="ui-monospace, monospace" font-size="11">✓ 100% bit-exact replay (19 artifacts)</text>
+  <text x="506" y="429" fill="#34d399" font-family="ui-monospace, monospace" font-size="11">✓ S21 landscape strata survival</text>
+  <text x="506" y="448" fill="#34d399" font-family="ui-monospace, monospace" font-size="11">✓ All 7 reconciliation items closed</text>
+  <text x="506" y="467" fill="#fbbf24" font-family="ui-monospace, monospace" font-size="11">◐ ≥3 non-census Primitive tracks (W2)</text>
+  <text x="506" y="486" fill="#fbbf24" font-family="ui-monospace, monospace" font-size="11">◐ IDL-F4/F7/F8/F9 open refining</text>
+  <text x="506" y="505" fill="#fbbf24" font-family="ui-monospace, monospace" font-size="11">◐ Quiet M5 Max + Ryzen AI Max+ 395</text>
+  <text x="506" y="524" fill="#fbbf24" font-family="ui-monospace, monospace" font-size="11">◐ Next 25 prospective grammars</text>
+
+  <!-- Arrow to Right Column -->
+  <line x1="806" y1="346" x2="856" y2="346" stroke="#22d3ee" stroke-width="2.2" marker-end="url(#arrCyan)"/>
+
+  <!-- Right Column: Differential Assessment & Three-Body Anchor -->
+  <rect x="864" y="136" width="300" height="245" rx="12" fill="#0b1324" stroke="#38bdf8" stroke-width="1.6"/>
+  <text x="882" y="164" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Differential Ruler (12,117 Langs)</text>
+  <text x="882" y="188" fill="#7dd3fc" font-family="ui-monospace, monospace" font-size="12" font-weight="700">U · Under-expression</text>
+  <text x="882" y="206" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11.5">Native, local macro, global, or absent</text>
+  <text x="882" y="232" fill="#fbbf24" font-family="ui-monospace, monospace" font-size="12" font-weight="700">O · Overpayment = log₂ ρ(L)</text>
+  <text x="882" y="250" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11.5">Landauer ratio vs C / L*_φ on same host</text>
+  <text x="882" y="276" fill="#c4b5fd" font-family="ui-monospace, monospace" font-size="12" font-weight="700">R · Redundant Surface</text>
+  <text x="882" y="294" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11.5">Extra non-orthogonal spellings &gt; 1</text>
+  <text x="882" y="324" fill="#34d399" font-family="ui-monospace, monospace" font-size="11">323 grammar/LUT languages scored</text>
+  <text x="882" y="343" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11">11,794 catalogued &amp; unscored</text>
+  <text x="882" y="362" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">(0 invented energy or AST values)</text>
+
+  <rect x="864" y="400" width="300" height="156" rx="12" fill="#0b1324" stroke="#f59e0b" stroke-width="1.4"/>
+  <text x="882" y="428" fill="#fef3c7" font-family="system-ui, sans-serif" font-size="14.5" font-weight="700">Three-Body Fixed Point</text>
+  <text x="882" y="450" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="12">Market selection is an outer boundary</text>
+  <text x="882" y="468" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="12">condition rewarding adoption velocity.</text>
+  <text x="882" y="492" fill="#fde68a" font-family="system-ui, sans-serif" font-size="12">L*_φ gives Theorists &amp; Implementers</text>
+  <text x="882" y="510" fill="#fde68a" font-family="system-ui, sans-serif" font-size="12">a fixed Landauer + expressiveness</text>
+  <text x="882" y="528" fill="#fde68a" font-family="system-ui, sans-serif" font-size="12">reference to correct against.</text>
+</svg>

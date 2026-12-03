@@ -1,0 +1,1419 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+\documentclass[
+  10pt,
+]{article}
+\usepackage{xcolor}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{longtable,booktabs,array}
+\usepackage{caption}
+\captionsetup[table]{skip=6pt}
+\newcounter{none} % for unnumbered tables
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage{fontspec}
+\setmainfont{STIX Two Text}
+\setmonofont{Menlo}[Scale=0.85]
+\usepackage{xeCJK}
+\setCJKmainfont{Songti SC}
+\usepackage{microtype}
+\usepackage{etoolbox}
+\AtBeginEnvironment{longtable}{\footnotesize}
+\usepackage{xurl}
+\setlength{\emergencystretch}{3em}
+\sloppy
+\setCJKmonofont{Songti SC}
+\usepackage{unicode-math}
+\setmathfont{STIX Two Math}
+\usepackage{newunicodechar}
+\newunicodechar{→}{\ensuremath{\rightarrow}}
+\newunicodechar{∎}{\ensuremath{\blacksquare}}
+\newunicodechar{≠}{\ensuremath{\neq}}
+\newunicodechar{≈}{\ensuremath{\approx}}
+\newunicodechar{↔}{\ensuremath{\leftrightarrow}}
+\newunicodechar{≪}{\ensuremath{\ll}}
+\newunicodechar{↛}{\ensuremath{\nrightarrow}}
+\newunicodechar{・}{\textperiodcentered}
+\newunicodechar{⇒}{\ensuremath{\Rightarrow}}
+\newunicodechar{∪}{\ensuremath{\cup}}
+\newunicodechar{≥}{\ensuremath{\geq}}
+\newunicodechar{≤}{\ensuremath{\leq}}
+\newunicodechar{⟨}{\ensuremath{\langle}}
+\newunicodechar{⟩}{\ensuremath{\rangle}}
+\newunicodechar{★}{\ensuremath{\bigstar}}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+% fallback for those not using the hyperref driver hyperxmp:
+\makeatletter
+\@ifundefined{xmpquote}{\newcommand{\xmpquote}[1]{#1}}{}
+\makeatother
+\hypersetup{
+  pdftitle={The Prototypical Ideal Language: A Derived Formula and Multi-Strategy Research Plan},
+  pdfauthor={David Charlot, Open Interface Engineering},
+  colorlinks=true,
+  linkcolor={blue},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={blue},
+  pdfcreator={LaTeX via pandoc}}
+
+\title{The Prototypical Ideal Language: A Derived Formula and
+Multi-Strategy Research Plan}
+\author{David Charlot, Open Interface Engineering}
+\date{2 December 2026. HTML:
+https://research.openie.dev/papers/ideal-language-derivation/}
+
+\begin{document}
+\maketitle
+
+{
+\setcounter{tocdepth}{2}
+\tableofcontents
+}
+Archival print editions: HTML-to-PDF · Typeset LaTeX PDF (.tex source) ·
+Wave-1 deterministic receipts: /data/lstar/manifest.json (sha256:
+4c3c9d57ca7e7c47\ldots{})
+
+\begin{quote}
+\textbf{Bottom line --- Formula over enumeration.} \texttt{131} was a
+census result: the number of surface construct names that cleared an
+\texttt{8.8\%} frequency cutoff across measured Tree-sitter grammars
+(\texttt{45\ ±\ 1} at \texttt{25\%}). It was never a destination. The
+ideal language is a fixed point we derive, \(L^*_\varphi\). Its size
+comes out of the derivation rather than being chosen in advance. Turing
+completeness is one historical candidate floor under \(L^*_\varphi\),
+tested rather than assumed against energy-bounded, finite, interactive
+silicon. Discrete binary switching is not presupposed either: if a
+primitive holds only because transistors made bistable switching cheap,
+it is a transistor-era artifact rather than a substrate-independent
+computational invariant. Every primitive must earn admission twice: once
+by local expressiveness and once by joules.
+\end{quote}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Abstract}\label{abstract}
+
+Earlier iterations of
+\href{https://research.openie.dev/constellation/}{The Language
+Constellation} and companion studies projected measured Tree-sitter
+grammars onto \texttt{131} syntactic constructs and proved conditional
+Minimum Description Length (\texttt{MDL}) compression properties over
+that input matrix inside the \texttt{64}-generator Universal Coding
+Basis (\texttt{UCB} / \texttt{N64}). Auditing that pipeline exposes a
+foundational distinction between \textbf{dense observation} (Tycho
+Brahe's star catalog) and \textbf{first-principles derivation} (Johannes
+Kepler's orbital equation): filtering AST node frequencies by an
+editorial cutoff \(\theta\) counts what historical language designers
+copied most often (\texttt{131} names at \(\theta \approx 8.8\%\) on
+\texttt{G1} declared grammars; \texttt{45\ ±\ 1} at \(\theta = 25\%\)),
+not what a physically realizable computing system is required to
+express.
+
+This paper formulates the prototypical ideal language as a constrained
+Landauer-energy minimization problem,
+
+\[L^*_\varphi = \arg\min_{C \subseteq U} \Lambda(C) \quad \text{subject to} \quad \text{cover}(C) = S,\; \text{Floor}_\varphi(C),\; \forall c \in C : \text{Indep}(c, C),\]
+
+where independence requires either Felleisen non-macro-expressibility
+\(c \notin \text{MacroExp}(C \setminus \{c\})\) or an energy-overpayment
+ratio \(\rho_{\text{enc}}(c) > \kappa\) across pinned tasks. Rather than
+treating Church--Turing completeness as an axiom, Section 1 evaluates
+\textbf{eight candidate computational floors} \(\varphi \in \Phi\) side
+by side---from Turing/Church/Kleene/Post (\texttt{1936},
+\texttt{\textasciitilde{}5} untyped primitives) and Gandy mechanisms
+(\texttt{1980}, \texttt{\textasciitilde{}6} primitives) to our working
+choice, the \textbf{finite-state + interaction floor with Landauer
+erasure accounting} (\texttt{\textasciitilde{}10–12} open primitives),
+alongside reversible, continuous analog (\texttt{GPAC}/\texttt{BSS}),
+energy-landscape (\texttt{Hopfield}/\texttt{Ising} adding
+\texttt{\textquotesingle{}settle\textquotesingle{}} beside
+\texttt{\textquotesingle{}step\textquotesingle{}}), and
+thermodynamic/in-memory floors, fenced above by hypercomputation
+(\texttt{Copeland\ 2002}) strictly as an unphysical falsifier.
+
+To prevent any single methodology from smuggling census bias back into
+\(L^*_\varphi\), Section 2 retires \texttt{131} as a \texttt{census\ v1}
+cutoff, Section 3 formalizes the constrained Landauer cost model,
+Section 4 sets seven \textbf{Ruler Readiness Gates}, and Section 5
+registers a \textbf{twenty-one-strategy deterministic research plan
+(\texttt{S1}--\texttt{S21})} partitioned across \texttt{Primitive},
+\texttt{Energy}, \texttt{Descriptive}, and \texttt{Adversarial}
+clusters. Section 6 reports the complete \textbf{Wave-1 execution
+(\texttt{S1}, \texttt{S10}, \texttt{S11}, \texttt{S16}, \texttt{S21})}
+across \texttt{19} bit-reproducible content-addressed artifacts
+(\texttt{sha256:\ 4c3c9d57...}), including \texttt{5}-IR convergence
+(\texttt{LLVM}, \texttt{MLIR}, \texttt{WebAssembly}, \texttt{SPIR-V},
+\texttt{Linux\ eBPF}), rootless fleet energy pilots on
+\texttt{Apple\ M5\ Max} (\texttt{macmon} IOReport, \texttt{0}
+\texttt{sudo}/\texttt{powermetrics}, measuring a \texttt{7.08×} warm
+Church-pair encoding penalty) and \texttt{x86\_64}
+\texttt{Intel\ i9-13900H} (\texttt{Linux\ powercap} RAPL, \texttt{0}
+privilege escalation), non-discrete landscape survival (\texttt{S21}),
+and deterministic \texttt{(U,\ O,\ R)} differential scoring across all
+\texttt{12,117} catalogued languages (\texttt{323} grammar/LUT-scored,
+\texttt{11,794} marked \texttt{catalogued\ and\ unscored} with
+\texttt{0} invented values). Section 7 states twelve falsifiers
+(\texttt{IDL-F1}--\texttt{IDL-F12}), Section 8 closes all seven
+cross-site reconciliation items, and Section 9 records the five-step
+rollout order. Because Wave-2 primitive tracks and quiet-host
+\texttt{25}-language cross-checks remain open, the derived core stays
+strictly labeled \textbf{\texttt{candidate\ L*\_φ\ (still\ refining)}}.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{1. The Ideal Language as a Derivable
+Formula}\label{the-ideal-language-as-a-derivable-formula}
+
+\subsubsection{1.1 Moving Beyond the 1936 Clerk
+Model}\label{moving-beyond-the-1936-clerk-model}
+
+The central question of language design is no longer \emph{``what does
+Turing completeness require?''} It is \emph{``what must any physically
+realizable computational system express, and at what thermodynamic
+cost?''}
+
+In \texttt{1936}, Alan Turing {[}1{]} answered Hilbert's
+\emph{Entscheidungsproblem} by idealizing a human clerk working with
+finite local attention and an unbounded supply of paper tape. Alonzo
+Church (\texttt{\textbackslash{}lambda}-calculus {[}2{]}), Stephen
+Kleene (\(\mu\)-recursive functions {[}3{]}), and Emil Post (combinatory
+rewrite rules {[}4{]}) arrived at extensionally equivalent classes of
+computable integer functions in the same year. Their convergence is
+strong evidence about the limits of mechanical symbol manipulation over
+unbounded scratch space. It is \textbf{not} evidence about what a
+finite, energy-budgeted machine coupled to physical sensors, networks,
+and actuators should be built to express natively.
+
+Every real computing system performs six irreducible physical acts: it
+\textbf{distinguishes states}, \textbf{holds state across time},
+\textbf{repeats transitions}, \textbf{composes modular parts},
+\textbf{exchanges information with an external environment}, and
+\textbf{dissipates at least \(k_B T \ln 2\) of heat per erased bit}.
+Whatever minimal formal floor captures those operations is a testable
+parameter \(\varphi\), not an unquestioned inheritance from
+\texttt{1936}.
+
+\subsubsection{1.2 Eight Candidate Computational Floors Side by
+Side}\label{eight-candidate-computational-floors-side-by-side}
+
+Table 1 evaluates the eight candidate floors in \(\Phi\) executed in
+Track \texttt{S1}
+(\href{https://research.openie.dev/data/lstar/manifest.json}{\texttt{/data/lstar/}}).
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Floor \(\varphi\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Primary Sources
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Core Claim
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Construct-Set Implication (\texttt{S1} Output)
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{\(\varphi_1\) · Turing / Church / Kleene / Post (\texttt{1936})}
+& Turing {[}1{]}, Church {[}2{]}, Kleene {[}3{]}, Post {[}4{]} &
+Unbounded tape or unrestricted recursion defines effective calculability
+& Needs conditional, unbounded recursion/loop, and unbounded state.
+Untyped \(\lambda\) alone suffices in principle;
+\texttt{\textasciitilde{}5} primitives (\texttt{\textbackslash{}lambda},
+choice, loop, ref, control) before energy pricing; concurrency and types
+become global encodings \\
+\textbf{\(\varphi_2\) · Gandy Mechanisms (\texttt{1980})} & Gandy
+{[}5{]}, Deutsch {[}6{]} & Physical discrete machines obey finite state
+density, causal locality, and bounded signal speed, computing no more
+than Turing machines & Same asymptotic decidability as \(\varphi_1\),
+but causal locality promotes \textbf{bounded parallel composition}
+(\texttt{\textasciitilde{}6} primitives) from a global interleaving
+encoding to structural necessity \\
+\textbf{\(\varphi_3\) · Finite-State + Interaction + Landauer (Working
+Choice)} & Milner {[}7{]}, Wegner {[}8{]}, Landauer {[}9{]} & Real
+silicon is a finite-state transducer coupled to an environment;
+unbounded storage is an external allocation request, and bit erasure
+pays \(k_B T \ln 2\) & Unbounded internal tape becomes \textbf{channel
+interaction}; loops are unbounded in \textbf{time}, not internal space;
+adding Landauer encoding bounds (\texttt{\textbackslash{}kappa}) + typed
+sealing + specs yields \textbf{\texttt{\textasciitilde{}10–12} open
+primitives} \\
+\textbf{\(\varphi_4\) · Reversible / Landauer-Bounded
+(\texttt{1961–1973})} & Landauer {[}9{]}, Bennett {[}10{]}, Bérut et
+al.~{[}11{]} & Only logical bit erasure carries a mandatory
+\(k_B T \ln 2\) floor; bijective updates avoid fundamental erasure heat
+& Destructive assignment decomposes into \textbf{reversible update}
+(\texttt{x\ \^{}=\ f(y)}) plus an \textbf{explicit priced \texttt{erase}
+construct}, making thermodynamic dissipation visible in syntax \\
+\textbf{\(\varphi_5\) · Continuous / Analog (\texttt{GPAC} /
+\texttt{BSS})} & Shannon {[}12{]}, Blum--Shub--Smale {[}13{]} &
+Differential analyzers (\texttt{GPAC}) integrate continuous
+trajectories; \texttt{BSS} machines compute over exact reals & Adds
+continuous integration (\texttt{dy\ =\ u\ dv}); matters for control and
+physics, though infinite-precision \texttt{BSS} reals are unphysical
+below thermal noise \\
+\textbf{\(\varphi_6\) · Energy Landscape (\texttt{S21})} & Hopfield
+{[}14{]}, Inagaki et al.~(\texttt{CIM}) {[}15{]} & Computation as
+physical relaxation into minima of an objective Hamiltonian \(H(x)\) &
+Adds \textbf{\texttt{settle}} beside \textbf{\texttt{step}}; constraints
+and objectives become first-class, and Landauer erasure is deferred to
+terminal bistable readout \\
+\textbf{\(\varphi_7\) · Thermodynamic, Oscillator \& In-Memory} & Csaba
+\& Porod {[}16{]}, Sebastian et al.~{[}17{]} & Thermal fluctuations,
+coupled phase, and memristive conductance compute directly inside
+storage & \textbf{\texttt{State} and \texttt{Data} strata merge} because
+storage is where computing occurs; flags separate
+\texttt{load}/\texttt{store} transfer as a von Neumann bus artifact \\
+\textbf{\(\varphi_8\) · Hypercomputation (Falsifier Fence)} & Copeland
+{[}18{]} & Halting oracles or infinite-time machines exceeding Turing
+decidability & \textbf{Kept strictly as a falsifier, never a build
+target.} No physical realization; marks the unphysical outer fence of
+\(\Phi\) \\
+\end{longtable}
+}
+
+\textbf{Working choice:} We adopt \(\varphi_3\) (\textbf{finite-state +
+interaction with Landauer accounting}) as the primary working floor,
+recognizing Turing's model \(\varphi_1\) as the singular limit of
+\(\varphi_3\) when the external environment supplies unbounded free
+storage. Every \(L^*_\varphi\) claim carries its explicit floor
+subscript, and no candidate primitive set may be promoted without also
+passing non-discrete landscape evaluation under \(\varphi_6/\varphi_7\)
+(\texttt{Track\ S21}).
+
+\includegraphics[width=0.95\linewidth,height=\textheight,keepaspectratio]{fig/candidate-floors-and-formula.png}
+
+\subsubsection{1.3 Six Tests the Turing Framing Must
+Survive}\label{six-tests-the-turing-framing-must-survive}
+
+Before retaining any construct whose sole justification is classical
+Turing completeness, Track \texttt{S1} subjects the Turing framing to
+six operational tests:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Finite state:} Does any construct's justification depend on
+  infinite internal memory? Removing the infinite-tape assumption
+  changes zero instructions on shipped finite-RAM silicon; bounded
+  internal state plus environmental \texttt{allocate} channels do the
+  actual work.
+\item
+  \textbf{Energy per erased bit:} Price each primitive in multiples of
+  \(k_B T \ln 2\) (\texttt{2.871\ ×\ 10⁻²¹\ J/bit} at \texttt{300\ K}).
+  If a construct required only by unbounded-tape encodings costs more
+  energy than a bounded state-machine or lookup equivalent
+  (\texttt{RCE\ G0} at \texttt{9.17\ nJ}), the energy term rejects it.
+\item
+  \textbf{Time and physical action bounds:} Fundamental limits on
+  operations per joule-second (Margolus \& Levitin {[}19{]}; Lloyd
+  {[}20{]}) bound what any finite physical volume can execute. Decidable
+  bounded-time fragments (\texttt{Linux\ eBPF}, total \texttt{RCE}
+  rings) already cover packet engines, codecs, and safety gates without
+  unrestricted halting-undecidable loops.
+\item
+  \textbf{Interaction:} Reactive servers, hypervisors, and closed-loop
+  controllers cannot be written as closed tape-to-tape functions without
+  encoding the entire external world as a pre-computed infinite input
+  tape (Milner {[}7{]}; Wegner {[}8{]}). Interaction is therefore
+  primitive, not an encoding.
+\item
+  \textbf{Substrate independence:} Continuous polynomial ordinary
+  differential equations (\texttt{ODE}s) compute the exact complexity
+  class \texttt{P} over compact domains---nothing beyond discrete Turing
+  machines in computability (Bournez, Graça \& Pouly {[}21{]})---while
+  analog gates trade bit-level signal restoration against thermal noise
+  (Sarpeshkar {[}22{]}). Re-deriving \(L^*_\varphi\) on \(\varphi_6\)
+  tests cost and abstraction shape rather than hyper-Turing power.
+\item
+  \textbf{Decision rule:} Whenever \(\varphi_1\) fails a test on real
+  silicon (as it fails Tests 1, 2, and 4), \(L^*_\varphi\) is re-derived
+  on \(\varphi_3\) and \(\varphi_6\), and both sets are published side
+  by side (\texttt{l-star-turing-1936.json}
+  vs.~\texttt{l-star-finite-interaction-landauer.json}) so the exact
+  cost of choosing a floor stays visible.
+\end{enumerate}
+
+\subsubsection{1.4 Seven Semantic Strata and Necessary
+Primitives}\label{seven-semantic-strata-and-necessary-primitives}
+
+Starting from Böhm \& Jacopini's structured-control baseline {[}23{]}
+and strengthening local expressiveness via Felleisen's
+macro-eliminability framework {[}24{]}, Plotkin \& Pretnar's algebraic
+effect handlers {[}25{]}, Mitchell \& Plotkin's existential sealing
+theorem {[}26{]}, and Wadler's propositions-as-types correspondence
+{[}27{]}, Table 2 records the working-floor
+(\texttt{\textbackslash{}varphi\_3}) derivation across the seven
+non-lexical semantic strata \(S\).
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Stratum
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Candidate Primitive
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Necessity \& Independence Argument
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Wave-1 Status
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{\texttt{control}} & \texttt{guarded\_choice} (case on sum) &
+Without sum case analysis, subsequent behavior cannot branch on observed
+state; Church-boolean encodings pay \texttt{2.72×–7.08×} overhead &
+\textbf{Derived} \\
+\textbf{\texttt{control}} & \texttt{reactive\_time\_loop} (iteration
+over time) & Required on every floor; unbounded in space+time on
+\(\varphi_1\), unbounded in \textbf{time only} on \(\varphi_3\), bounded
+per event in \texttt{eBPF} / \texttt{RCE} & \textbf{Derived (shape
+depends on \(\varphi\))} \\
+\textbf{\texttt{control}} & \texttt{effect\_handler\_delimited} &
+Exceptions, generators, and \texttt{async} suspension are not locally
+macro-expressible in a pure core {[}24{]}; handlers unify all three
+{[}25{]}, though \texttt{S21} flags call-stack capture as
+discrete-host-specific & \textbf{Candidate} \\
+\textbf{\texttt{data}} & \texttt{lambda\_abstraction} & Parametric
+naming and composition of behavior; combinator elimination
+(\texttt{SKI}) blows up term size super-linearly & \textbf{Derived} \\
+\textbf{\texttt{data}} & \texttt{algebraic\_product\_sum\_recursive} &
+Locally macro-expressible in untyped \(\lambda\) via Church encodings,
+\textbf{but} warm compiled closure encodings pay \texttt{7.08×} on
+\texttt{M5\ Max}
+(\texttt{\textgreater{}\ \textbackslash{}kappa\ =\ 4.0}) &
+\textbf{Admitted by energy term (\(\kappa\) open)} \\
+\textbf{\texttt{state}} & \texttt{reference\_cell}
+(\texttt{reversible\_update\ +\ erase} on \(\varphi_4\)) & Mutable state
+cell assignment is not locally macro-expressible without a global
+state-passing rewrite of unrelated callers ({[}24{]}, Theorem 3.10) &
+\textbf{Derived} \\
+\textbf{\texttt{concurrency}} & \texttt{parallel\_composition} +
+\texttt{channel\_interaction} & Structural on Gandy (\(\varphi_2\)) and
+interaction (\(\varphi_3\)) floors {[}5, 7{]}; reducible only via global
+scheduler transformation on \(\varphi_1\) & \textbf{Derived on working
+floor} \\
+\textbf{\texttt{capability}} & \texttt{capability\_authority\_token} (no
+ambient authority) & Prevents forged authority; open whether \texttt{0}
+new primitives (lexical discipline over \texttt{\textbackslash{}lambda}
++ \texttt{ref} + sealing, as in \texttt{Wasm} imports) or \texttt{1}
+attenuation primitive & \textbf{Open (\texttt{0} or \texttt{1})} \\
+\textbf{\texttt{interface}} & \texttt{abstract\_existential\_type}
+(module sealing) & Representation hiding is provably undefinable without
+existential type quantification \(\exists t.\,\tau\) (Mitchell \&
+Plotkin {[}26{]}) & \textbf{Derived} \\
+\textbf{\texttt{verification}} &
+\texttt{refinement\_or\_proposition\_type} & Static behavioral
+guarantees require machine-checkable specifications {[}27{]}; under
+\texttt{0.5\%} of surface AST nodes because mainstream grammars push
+specs into libraries/comments & \textbf{Candidate (language
+vs.~toolchain)} \\
+\end{longtable}
+}
+
+\subsubsection{1.5 The Formula and Where the Count
+Lands}\label{the-formula-and-where-the-count-lands}
+
+Collecting the expressiveness and thermodynamic conditions yields the
+exact fixed-point specification:
+
+\[L^*_\varphi = \arg\min_{C \subseteq U} \Lambda(C) \quad \text{subject to} \quad \text{cover}(C) = S,\; \text{Floor}_\varphi(C),\; \forall c \in C : \text{Indep}(c, C)\]
+
+\[\text{Indep}(c, C) \iff c \notin \text{MacroExp}(C \setminus \{c\}) \;\lor\; \rho_{\text{enc}}(c) > \kappa\]
+
+Here \(S\) denotes the seven semantic strata (\texttt{control},
+\texttt{state}, \texttt{data}, \texttt{concurrency},
+\texttt{capability}, \texttt{interface}, \texttt{verification}), \(U\)
+is the universe of candidate primitives proposed by measured grammars,
+compiler IRs, and semantic atoms, \(\varphi \in \Phi\) is the tested
+computational floor, \(\text{MacroExp}\) denotes Felleisen local
+syntactic macro-expressibility (translations that do not rewrite
+unrelated modules {[}24{]}), \(\rho_{\text{enc}}(c)\) is the
+Landauer-multiple energy cost of the best macro encoding of \(c\)
+divided by native lowering of \(c\) on the same substrate, \(\kappa\) is
+the published editorial energy admission threshold
+(\texttt{\textbackslash{}kappa\ =\ 4.0} proposed in Wave 1), and
+\(\Lambda(C)\) is aggregate Landauer-multiple cost across the pinned
+task suite.
+
+Four structural properties govern \(L^*_\varphi\): 1.
+\textbf{Necessity:} Removing any \(c \in L^*_\varphi\) either leaves a
+stratum in \(S\) uncovered, forces a global whole-program encoding
+(\texttt{CPS} or global state threading), or multiplies energy cost by
+more than \(\kappa\). 2. \textbf{Sufficiency:} Every stratum in \(S\) is
+covered natively under floor \(\varphi\), and every pinned benchmark
+program admits a local compositional translation into \(L^*_\varphi\).
+3. \textbf{Floor relativity:} Sufficiency always carries subscript
+\(\varphi\); \texttt{"ideal"} means optimal relative to
+\texttt{(S,\ \textbackslash{}varphi,\ \textbackslash{}kappa,\ \textbackslash{}mathcal\{T\})}.
+4. \textbf{Non-retuning invariance:} \(L^*_\varphi\) changes
+\textbf{only} when \(S\), \(\varphi\), \(\kappa\), or the pinned task
+suite changes---never to flatter a popular surface language.
+
+\textbf{Where the count lands today:} Under expressiveness alone on an
+untyped Turing floor (\(\varphi_1\)), the core shrinks to roughly
+\textbf{five} primitives (\texttt{\textbackslash{}lambda}, guarded
+choice, unbounded recursion, reference cell, control operator---or fewer
+if parallel channels stay encoded). Restoring the Landauer energy term
+(\(\rho_{\text{enc}} > \kappa\)), open reactive channels, existential
+interface sealing, and verification on the working floor (\(\varphi_3\))
+places \textbf{\texttt{candidate\ L*\_φ} near ten to twelve primitives}
+(\texttt{11} in Table 2, with \texttt{capability} contributing
+\texttt{0} or \texttt{1}, and \texttt{verification} +
+\texttt{effect\_handler} contingent on the language-versus-toolchain and
+discrete-stack boundaries).
+
+\begin{quote}
+\textbf{Three different objects.} \texttt{131} counts surface AST
+construct names at an \texttt{8.8\%} \texttt{G1} census cutoff
+(\texttt{census\ v1}). The \texttt{64} \texttt{N64} atoms
+(\texttt{UCB\ v2.0.0\ @\ 26f9f2a}) are fixed-width
+\texttt{BondWord(u32)} compiler generators arranged across \texttt{8}
+algebraic strata (\texttt{Data} split into \texttt{Value} +
+\texttt{Relational}). \texttt{candidate\ L*\_φ} counts independent
+language primitives derived from
+\texttt{(S,\ \textbackslash{}varphi,\ \textbackslash{}kappa)}. None of
+these three numbers is wrong, and none of the first two should ever be
+presented as the size of the ideal language.
+\end{quote}
+
+\subsubsection{1.6 Substrate, Not
+Switching}\label{substrate-not-switching}
+
+Discrete Boolean switching was never the intrinsic goal of computation;
+it was an engineering consequence of what electromechanical relays
+(Shannon \texttt{1938} {[}28{]}), vacuum tubes (von Neumann
+\texttt{1945} {[}29{]}), and point-contact/CMOS transistors (Bardeen \&
+Brattain \texttt{1948} {[}30{]}) made reliable and cheap. Each dominant
+prototyping material froze a programming paradigm around itself. Because
+CMOS bistable gates restore noisy analog voltages to \texttt{\{0,\ 1\}}
+at every stage, deep sequential composition became nearly free
+(Sarpeshkar {[}22{]}), hiding the von Neumann bus tax and per-gate
+capacitance dissipation. Standing rule \texttt{IDL-F12} requires every
+\(L^*_\varphi\) candidate to be tested on at least one non-discrete
+energy-landscape substrate (\texttt{Track\ S21}) so transistor-era
+conveniences are separated from substrate-independent requirements.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{2. Differential Assessment of 12,117
+Languages}\label{differential-assessment-of-12117-languages}
+
+Once \texttt{candidate\ L*\_φ} serves as the reference origin, every
+existing programming language \(L\) becomes a deterministic
+\textbf{delta vector} \texttt{(U(L),\ O(L),\ R(L))} rather than an
+ad-hoc leaderboard rank:
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Delta Component
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Mathematical Definition
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Primary Data Source
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{\texttt{U} · Under-expression} & Per-stratum vector over \(S\)
+recording whether \(L\) covers each stratum via \texttt{native}
+primitive, \texttt{local\_macro}, \texttt{global\_encoding} / library
+convention, or \texttt{absent} & Grammar node \(\to\)
+\texttt{census\ v1} intermediate map \(\to\) \(L^*_\varphi\) primitive
+map; unmapped nodes go to an explicit \texttt{residual}, never a silent
+catch-all \\
+\textbf{\texttt{O} · Overpayment} &
+\(\log_2 \rho(L, f) = \log_2 \big(\Lambda(L, f) / \Lambda(\text{ref}, f)\big)\)
+in bits of energy overpayment above reference lowering (\texttt{C\ -O3}
+baseline until native \(L^*_\varphi\) lowering closes) &
+Measured/restated joules (\texttt{measured\_j} or \texttt{reported\_j}
+on identical silicon); \texttt{null} where unmeasured---\textbf{zero
+invented values} \\
+\textbf{\texttt{R} · Redundant surface} & Non-orthogonal surface forms
+per \(L^*_\varphi\) primitive beyond \texttt{1}, paired with
+\texttt{census\ v1} Shannon redundancy
+\(1 - H_{\text{struct}} / \log_2 C\) & Measured Tree-sitter grammar node
+inventory and \texttt{Rosetta\ Code} usage profiles \\
+\end{longtable}
+}
+
+Executing the five-step deterministic protocol (\textbf{Pin \(\to\) Map
+\(\to\) Score \(\to\) Cover \(\to\) Replay}) in
+\href{https://research.openie.dev/data/lstar/differential-12117-scores.json}{\texttt{/data/lstar/differential-12117-scores.json}}
+partitions the entire \texttt{12,117}-language registry without
+fabrication: - \textbf{\texttt{323} languages} with verified Tree-sitter
+grammars, construct lookup tables (\texttt{256} \texttt{lut}
+projections), or \texttt{AI-native} grammar audits receive
+content-addressed \texttt{(U,\ O,\ R)} delta cards (\texttt{21} carrying
+Class-A/B raw-RAPL
+\texttt{O\ =\ \textbackslash{}log\_2\ \textbackslash{}rho} bit scores,
+such as \texttt{C\ =\ 0.00\ bits}, \texttt{Rust\ =\ +0.057\ bits},
+\texttt{Ada\ =\ +0.722\ bits}, \texttt{Go\ =\ +1.287\ bits},
+\texttt{OCaml\ =\ +1.328\ bits}, \texttt{JavaScript\ =\ +1.705\ bits},
+\texttt{TypeScript\ =\ +1.903\ bits}, \texttt{Haskell\ =\ +1.934\ bits},
+\texttt{Erlang\ =\ +4.695\ bits}, and \texttt{Python\ =\ +4.991\ bits},
+while \texttt{Lean} and \texttt{Agda} achieve \texttt{native}
+\texttt{verification} coverage with \texttt{O\ =\ null} pending pinned
+benchmark parity). - \textbf{\texttt{11,794} languages} (\texttt{11,744}
+star-map entries without a measured grammar plus \texttt{50} catalogued
+symbolic/template records without star-map coordinates, reconciling
+\texttt{12,067\ +\ 50\ =\ 12,117}) are explicitly labeled
+\textbf{\texttt{catalogued\_and\_unscored}}.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{3. The Landauer-Normalized Energy
+Axis}\label{the-landauer-normalized-energy-axis}
+
+For language \(L\) executing pinned task \(t\) on physical substrate
+\(f\) at declared reference temperature \(T = 300\text{ K}\),
+thermodynamic cost in Landauer multiples is:
+
+\[\Lambda(L, t, f) = \frac{E_{\text{meas}}(L, t, f)}{k_B T \ln 2}, \qquad k_B T \ln 2 = 2.871 \times 10^{-21}\text{ J/bit at } 300\text{ K}.\]
+
+Task efficacy and same-substrate overpayment ratio follow directly:
+
+\[F(L, t, f) = \frac{M(t)}{\Lambda(L, t, f)}, \qquad \rho(L, f) = \frac{\Lambda(L, f)}{\Lambda(\text{ref}, f)},\]
+
+where \(M(t)\) is task specification complexity (meaning units) and
+\(\Lambda \approx N_{\text{ops}}(L, t) \times \sigma_f\) factors
+language-and-runtime operation count from the substrate dissipation
+factor \(\sigma_f\). Because \(\rho(L, f)\) divides two runs on the
+\textbf{same} host \(f\) at the same reference temperature,
+\(k_B T \ln 2\) and \(\sigma_f\) cancel to first order, making rank
+orderings comparable across \texttt{x86\_64}, \texttt{ARM64}, and
+\texttt{RISC-V}.
+
+Five measurement invariants govern every energy table in this program:
+1. \textbf{Temperature separation:} Declare
+\(T_{\text{ref}} = 300\text{ K}\) for the Landauer constant and report
+actual die temperature (\texttt{60.0\ °C} on \texttt{i9-13900H},
+\texttt{65.85–66.03\ °C} on \texttt{M5\ Max}) in a separate field. 2.
+\textbf{Multiples, not erased-bit claims:} Hardware counters measure
+joules, not logical bit erasures; \(\Lambda\) is strictly a
+dimensionless multiple of the \(300\text{ K}\) Landauer unit
+(\texttt{\textasciitilde{}10⁹} to \texttt{10¹²} on current CMOS). 3.
+\textbf{Reversible sub-floor awareness:} Landauer's bound {[}9, 11{]}
+constrains irreversible erasure only; adiabatic or reversible gates
+{[}10, 49, 50{]} can drop below \(k_B T \ln 2\) per logical gate step,
+which is why \(\varphi_4\) prices \texttt{erase} separately. 4.
+\textbf{Runtime dominance accounting:} As Pereira et al.~{[}31{]}
+measured and van Kempen et al.~(\texttt{ASE\ 2025} {[}32{]})
+demonstrated, garbage collection, JIT warmup, and runtime representation
+often dominate syntax differences. Two-factor decomposition
+(\(\lambda_I \times \sigma_{\text{runtime}}\) in
+\texttt{ucb-threebody\ v2.0.0\ @\ 26f9f2a}) plus single-compiler
+\texttt{C} native-versus-encoded micro-benchmarks isolate primitive
+encoding cost \(\rho_{\text{enc}}(c)\) from VM overhead. 5.
+\textbf{Disjoint meter classes:} Inline DC rail shunts
+(\texttt{measured\_j}: \texttt{TI\ INA3221} vs.~\texttt{TI\ INA238}),
+silicon counters (\texttt{reported\_j}: \texttt{Linux\ powercap\ RAPL},
+rootless \texttt{macmon} \texttt{IOReport}), analytical gate priors
+(\texttt{est\_j}), and sibling imputations (\texttt{Class\ C}) are
+\textbf{never summed or mixed}.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{\texorpdfstring{4. Reconciling the Three-Body Cycle with
+\(L^*_\varphi\)}{4. Reconciling the Three-Body Cycle with L\^{}*\_\textbackslash varphi}}\label{reconciling-the-three-body-cycle-with-l_varphi}
+
+In our companion paper
+\href{https://research.openie.dev/papers/three-body-solution/}{The
+Three-Body Solution}, computing's failures were traced across
+\textbf{people} (intent and theory), \textbf{software} (languages as
+encoded theory), and \textbf{hardware} (fabric that constrains
+physically and selects commercially), naming commercial hardware
+concentration a \emph{market-selection gap} (\texttt{232} of
+\texttt{265} Periodic Stack primitives lacking dedicated silicon).
+
+Introducing \(L^*_\varphi\) sharpens and reconciles that picture without
+contradiction: - \textbf{Viewed from outside the engineering loop},
+market selection is an \textbf{outer boundary condition}, not an
+internal conspiracy or moral failure. Because software notations are
+synthetic artifacts, commercial ecosystems naturally amplify whatever
+maximizes near-term adoption velocity (Meyerovich \& Rabkin {[}55{]};
+Valverde \& Solé {[}54{]}). - \textbf{Viewed at the
+hardware--mathematics interface}, mistaking that adoption boundary
+condition for computational optimality produces the measurable
+\texttt{232}-cell Periodic Stack gap (\texttt{TBS-F6}). - \textbf{Role
+of \(L^*_\varphi\):} Just as relativistic kinematics bounds where
+Newtonian mechanics applies without discarding Newton, \(L^*_\varphi\)
+supplies \textbf{Theorists} and \textbf{Implementers} with a fixed,
+substrate-tested coordinate origin against which market-selected
+languages and accelerators can correct on each turn of the ratchet.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{\texorpdfstring{5. Multi-Strategy Research Plan: Twenty-One
+Independent Tracks
+(\texttt{S1}--\texttt{S21})}{5. Multi-Strategy Research Plan: Twenty-One Independent Tracks (S1--S21)}}\label{multi-strategy-research-plan-twenty-one-independent-tracks-s1s21}
+
+A candidate formula is genuine only when methodologies that share
+\textbf{zero input corpora} converge on the same primitive set up to
+isomorphism, stay invariant across \(\theta \in [5\%, 50\%]\) threshold
+sweeps, and predict held-out grammars without adding core primitives.
+Table 3 registers all \texttt{21} deterministic tracks across four
+functional families.
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Track
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Strategy Name
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Family
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Wave
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Checks / Expected Triangulation
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{\texttt{S1} ★} & \textbf{Strata-first derivation}
+(\texttt{Felleisen} + \(\kappa\) across \(\varphi_1..\varphi_8\)) &
+\texttt{Primitive} & \textbf{Wave 1 (Done)} & Predicts
+\texttt{S2,\ S7,\ S19}; triangulates
+\texttt{S5,\ S8,\ S9,\ S15,\ S17} \\
+\texttt{S2} & Census compression (\texttt{Tycho} table over
+\texttt{350–411} grammars) & \texttt{Descriptive} & Wave 2 & Proposes
+candidates only; checked by \texttt{S7,\ S19,\ S6} \\
+\texttt{S3} & Physics-first thermodynamic action \& erasure bounds &
+\texttt{Energy} & Wave 2 & Bounds \texttt{S16} silicon readings;
+triangulates \texttt{S14,\ S4} \\
+\texttt{S4} & Hardware-first across \texttt{11} CPU ISAs \& \texttt{14}
+accelerator fabrics & \texttt{Energy} & Wave 2 & Tests native
+realizability of \texttt{S1}; triangulates \texttt{S11,\ S16} \\
+\texttt{S5} & Category-theoretic universal properties (\texttt{Lawvere}
+/ monads / handlers) {[}33--36{]} & \texttt{Primitive} & Wave 2 & Checks
+\texttt{S1} minimality \& \texttt{S9} effects; triangulates
+\texttt{S1,\ S8} \\
+\texttt{S6} & Information-theoretic (\texttt{Kolmogorov} /
+\texttt{Solomonoff} / \texttt{MDL}) {[}37--39{]} & \texttt{Primitive} &
+Wave 2 & Links \texttt{S1} theory to \texttt{S2} corpus; triangulates
+\texttt{S15,\ S17} \\
+\texttt{S7} & Empirical-evolutionary phylogeny (\texttt{convergent}
+vs.~\texttt{inherited} syntax) {[}54, 55{]} & \texttt{Descriptive} &
+Wave 3 & Distinguishes evolutionary accidents in \texttt{S2} from
+\texttt{S11} convergence \\
+\texttt{S8} & Proof-theoretic (\texttt{Curry–Howard} / linear logic
+resource typing) {[}27, 40{]} & \texttt{Primitive} & Wave 2 & Checks
+\texttt{S1} verification \& \texttt{S14} linear state; triangulates
+\texttt{S1,\ S5} \\
+\texttt{S9} & Process-calculus / interaction-first (\texttt{CSP} /
+\(\pi\)-calculus) {[}7, 41, 42{]} & \texttt{Primitive} & Wave 2 &
+Derives \texttt{S1} concurrency stratum; triangulates
+\texttt{S1,\ S5} \\
+\textbf{\texttt{S10} ★} & \textbf{Adversarial / falsification-first
+red-team (\texttt{IDL-F1}--\texttt{IDL-F12})} & \texttt{Adversarial} &
+\textbf{Wave 1 (Done)} & Attacks every candidate set; can only refute,
+never confirm \\
+\textbf{\texttt{S11} ★} & \textbf{Compiler-IR convergence
+(\texttt{LLVM}, \texttt{MLIR}, \texttt{Wasm}, \texttt{SPIR-V},
+\texttt{eBPF})} {[}43--45{]} & \texttt{Descriptive} & \textbf{Wave 1
+(Done)} & Non-census arrival test on \texttt{S1} \& \texttt{S4} \\
+\texttt{S12} & Human cognition / notation-as-tool-of-thought
+(\texttt{Iverson}) {[}46{]} & \texttt{Descriptive} & Wave 3 & Usability
+gate on ruler deployment \\
+\texttt{S13} & Biological \& chemical reaction network computation
+{[}47, 48{]} & \texttt{Energy} & Wave 3 & Tests \texttt{S1} substrate
+independence alongside \texttt{S14,\ S21} \\
+\texttt{S14} & Reversible \& quantum circuit lower bounds
+(\texttt{Toffoli} / \texttt{Deutsch}) {[}6, 49, 50{]} & \texttt{Energy}
+& Wave 2 & Checks \texttt{S3} erasure floor and \texttt{S1} state
+stratum \\
+\texttt{S15} & Program-synthesis search over minimal instruction bases
+{[}51{]} & \texttt{Primitive} & Wave 2 & Exhaustive small-basis check on
+\texttt{S1,\ S5,\ S11} \\
+\textbf{\texttt{S16} ★} & \textbf{Energy-measured differential fleet
+benchmarking (\texttt{macmon} + \texttt{RAPL} + shunts)} &
+\texttt{Energy} & \textbf{Wave 1 (Done)} & Calibrates \(\kappa\) in
+\texttt{S1} and cross-checks \texttt{S3,\ S4} \\
+\texttt{S17} & Combinatory (\texttt{SKI} {[}52{]}) \& one-instruction
+(\texttt{SUBLEQ} / \texttt{MLISP}) lower bounds & \texttt{Primitive} &
+Wave 2 & Establishes untyped floor lower bound vs.~\(\rho_{\text{enc}}\)
+blowup \\
+\texttt{S18} & Executable-semantics cross-check (\texttt{K\ Framework}
+{[}53{]} / Lämmel ontology {[}56{]}) & \texttt{Adversarial} & Wave 3 &
+Audits \texttt{S2} mappings and \(L^*_\varphi\) operational semantics \\
+\texttt{S19} & Dynamic AST \& runtime execution profiling
+(\texttt{declared} vs.~\texttt{used}) & \texttt{Descriptive} & Wave 2 &
+Audits \texttt{S2} static grammar bias (\texttt{ucb-threebody}
+\texttt{37}-lang \texttt{Rosetta} sweep) \\
+\texttt{S20} & Substrate history \& paradigm-freezing audit
+(\texttt{relay} \(\to\) \texttt{tube} \(\to\) \texttt{CMOS})
+{[}28--30{]} & \texttt{Descriptive} & Wave 2 & Flags transistor-era
+artifacts in \texttt{S1} and \texttt{S2} \\
+\textbf{\texttt{S21} ★} & \textbf{Non-discrete / energy-landscape floor
+(\texttt{Hopfield}, \texttt{CIM}, \texttt{in-memory})} {[}14--17{]} &
+\texttt{Energy} & \textbf{Wave 1 (Done)} & Mandatory
+substrate-independence gate on every candidate \\
+\end{longtable}
+}
+
+\includegraphics[width=0.95\linewidth,height=\textheight,keepaspectratio]{fig/twenty-one-track-convergence.png}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{\texorpdfstring{6. Wave-1 Deterministic Execution and
+Receipts (\texttt{S1}, \texttt{S10}, \texttt{S11}, \texttt{S16},
+\texttt{S21})}{6. Wave-1 Deterministic Execution and Receipts (S1, S10, S11, S16, S21)}}\label{wave-1-deterministic-execution-and-receipts-s1-s10-s11-s16-s21}
+
+All five First-Wave tracks were executed deterministically via
+\texttt{scripts/lstar/run\_wave1\_tracks.py} (\texttt{-\/-verify-replay}
+bit-exact across \texttt{19\ /\ 19} artifacts in
+\href{https://research.openie.dev/data/lstar/manifest.json}{\texttt{/data/lstar/manifest.json}},
+\texttt{sha256:\ 4c3c9d57ca7e7c47e573a5251d29384b8e2ac5a45704567d3cf357c7701e08b3}).
+
+\subsubsection{\texorpdfstring{6.1 Track \texttt{S11} Findings:
+Independent Compiler-IR
+Convergence}{6.1 Track S11 Findings: Independent Compiler-IR Convergence}}\label{track-s11-findings-independent-compiler-ir-convergence}
+
+Comparing five independently engineered production IRs at pinned
+specifications---\texttt{LLVM\ IR\ 19} {[}43{]}, \texttt{MLIR} core
+dialects {[}44{]}, \texttt{WebAssembly\ 2.0\ +\ WasmGC} {[}45{]},
+\texttt{Khronos\ SPIR-V\ 1.6}, and \texttt{Linux\ eBPF\ (RFC\ 9669)}
+(\href{https://research.openie.dev/data/lstar/ir-convergence.csv}{\texttt{/data/lstar/ir-convergence.csv}})---confirms
+\textbf{\texttt{5\ /\ 5} non-census convergence} on six core primitives:
+1. \textbf{\texttt{guarded\_choice}} (\texttt{br\ i1}/\texttt{switch},
+\texttt{scf.if}, \texttt{br\_if}/\texttt{select},
+\texttt{OpBranchConditional}, \texttt{BPF\_JMP}). 2.
+\textbf{\texttt{reactive\_time\_loop}}---with a decisive natural
+experiment in \textbf{\texttt{Linux\ eBPF}}: the in-kernel verifier
+deliberately \textbf{rejects unbounded Turing loops} while admitting
+bounded \texttt{bpf\_loop} iteration triggered per network/trace event,
+proving on billions of shipped Linux kernels that finite-state reactive
+iteration (\(\varphi_3\)) rather than unbounded Turing recursion
+(\(\varphi_1\)) powers production systems code. 3.
+\textbf{\texttt{lambda\_abstraction}} (callable procedures + indirect
+function references). 4.
+\textbf{\texttt{algebraic\_product\_sum\_recursive}}
+(\texttt{struct}/\texttt{array}/vector layouts materialized natively in
+\texttt{5\ /\ 5} IRs rather than Church-encoded closures). 5.
+\textbf{\texttt{reference\_cell\_explicit\_state}}
+(\texttt{load}/\texttt{store}/\texttt{atomicrmw} alongside \texttt{SSA}
+values). 6. \textbf{\texttt{parallel\_composition} +
+\texttt{channel\_interaction}} (\texttt{MLIR}
+\texttt{scf.forall}/\texttt{async}, \texttt{SPIR-V} workgroups/barriers,
+\texttt{Wasm} host imports, \texttt{eBPF} ring buffers and maps).
+
+Equally informative is \texttt{S11}'s predicted blind spot: machine IRs
+erase \texttt{abstract\_existential\_type} (\texttt{interface}) and drop
+source-level \texttt{verification} refinements to optional
+metadata---\textbf{except} where untrusted multi-tenant sandboxing is
+mandatory (\texttt{WebAssembly} module/Component imports eliminating
+ambient authority, and \texttt{eBPF}'s mandatory abstract-interpretation
+verifier).
+
+\subsubsection{\texorpdfstring{6.2 Track \texttt{S16} Findings: Rootless
+Fleet Energy \& Encoding
+Ratios}{6.2 Track S16 Findings: Rootless Fleet Energy \& Encoding Ratios}}\label{track-s16-findings-rootless-fleet-energy-encoding-ratios}
+
+Following the strict rootless fleet protocol (\texttt{macmon} IOReport
+on \texttt{Apple\ M5\ Max}, zero \texttt{sudo} or \texttt{powermetrics};
+rootless \texttt{/sys/class/powercap/intel-rapl:0/energy\_uj} on
+\texttt{x86\_64} \texttt{djc-asus-rog} \texttt{Intel\ Core\ i9-13900H}
+while \texttt{Framework\ Ryzen\ AI\ Max+\ 395} at \texttt{100.91.234.7}
+was asleep on SSH; stopping without escalation when
+\texttt{Ubuntu\ 26.04.1} reported
+\texttt{kernel.perf\_event\_paranoid\ =\ 4}), Wave 1 executed
+bit-identical \texttt{64}-bit Collatz state-pair reductions
+(\texttt{checksum\ =\ 3929879728201029281} at \(N = 2 \times 10^6\);
+warm \texttt{checksum\ =\ 329904985870251696} at \(N = 10^7\)):
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Target / Encoding Variant
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\texttt{M5\ Max} (\texttt{arm64} \texttt{macmon} \texttt{reported\_j},
+\texttt{65.9\ °C})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\texttt{djc-asus-rog} (\texttt{x86\_64} \texttt{RAPL}
+\texttt{reported\_j}, \texttt{60.0\ °C})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Primitive / Language Takeaway
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{\texttt{c\_native} (\texttt{struct\ Pair} + branch)} &
+\texttt{0.0181\ s} warm (\texttt{10M}); \texttt{0.1022\ s} cold
+first-exec (\texttt{amfid}) & \texttt{0.00749\ s} (\texttt{2M}),
+\texttt{0.4489\ J} gross (\texttt{1.56\ ×\ 10²⁰} \(E_L\)) & Native
+product layout + register state baseline (\texttt{1.00×}) \\
+\textbf{\texttt{c\_church\_encoded\_pair} (heap closure dispatch)} &
+\texttt{0.1284\ s} warm (\texttt{10M}) = \textbf{\texttt{7.08×} warm
+penalty} & \texttt{0.02421\ s} (\texttt{2M}), \texttt{1.2197\ J} gross =
+\textbf{\texttt{2.72×} gross / \texttt{3.23×} time} & Empirically
+justifies admitting \texttt{algebraic\_product\_sum} via energy gate
+(\(\rho_{\text{enc}} > \kappa = 4.0\) on \texttt{arm64} warm) \\
+\textbf{\texttt{javascript\_node} (\texttt{V8\ BigInt})} &
+\texttt{0.2412\ s} (\texttt{2M}), \texttt{8.7006\ J} gross &
+\texttt{0.45229\ s} (\texttt{2M}), \texttt{24.0436\ J} gross
+(\texttt{53.56×} gross) & Exact \texttt{64}-bit mask arithmetic in
+\texttt{BigInt} incurs boxed-allocation tax \\
+\textbf{\texttt{python3} (\texttt{CPython} \texttt{int})} &
+\texttt{0.6416\ s} (\texttt{2M}), \texttt{21.6375\ J} gross &
+\texttt{0.54589\ s} (\texttt{2M}), \texttt{28.5353\ J} gross
+(\texttt{63.57×} gross) & Interpreter dispatch + arbitrary-precision
+\texttt{PyLong} allocation
+(\texttt{\textbackslash{}lambda\_I\ \textbackslash{}approx\ 73×}) \\
+\end{longtable}
+}
+
+Warm runtime/energy ordering
+(\texttt{c\_native\ \textless{}\ c\_church\_encoded\_pair\ \textless{}\ javascript\_node\ \textless{}\ python3})
+achieves \textbf{Spearman \(\rho_s = 1.00\)} across \texttt{arm64} and
+\texttt{x86\_64}. At the same time, capturing these pilots on active
+shared hosts (\texttt{background\_cpu\_active\_ratio\ =\ 0.5656} on
+\texttt{M5\ Max}; \texttt{loadavg\ =\ 11.82} on \texttt{djc-asus-rog})
+demonstrated two real-world artifacts documented in
+\href{https://research.openie.dev/data/lstar/energy-receipts/djc-asus-rog-rapl-pilot.json}{\texttt{/data/lstar/energy-receipts/}}:
+(a) cold macOS \texttt{amfid} binary verification adds
+\texttt{\textasciitilde{}84\ ms} to first-spawn \texttt{C} runs if
+unwarmed, and (b) \texttt{52\ W} package-wide CI load introduces
+\(\pm 3\text{ W}\) idle-subtraction variance on sub-\texttt{25\ ms}
+binaries. Consequently, the Ruler substrate gate remains open pending
+quiet-host \texttt{25}-language replay on \texttt{M5\ Max} and
+\texttt{Framework\ Ryzen\ AI\ Max+\ 395}.
+
+\subsubsection{\texorpdfstring{6.3 Track \texttt{S21} Findings:
+Non-Discrete Landscape
+Survival}{6.3 Track S21 Findings: Non-Discrete Landscape Survival}}\label{track-s21-findings-non-discrete-landscape-survival}
+
+Re-deriving \texttt{candidate\ L*\_φ} over Hopfield/Ising relaxation
+(\texttt{\textbackslash{}varphi\_6}) and coupled-oscillator / memristive
+in-memory substrates (\texttt{\textbackslash{}varphi\_7}) in
+\href{https://research.openie.dev/data/lstar/l-star-landscape.json}{\texttt{/data/lstar/l-star-landscape.json}}
+establishes three structural results: 1. \textbf{All seven semantic
+strata survive}, confirming that \texttt{control}, \texttt{state},
+\texttt{data}, \texttt{concurrency}, \texttt{capability},
+\texttt{interface}, and \texttt{verification} are not binary-transistor
+inventions. 2. \textbf{Three discrete assumptions transform or flag:}
+inner search iteration splits into physical \textbf{\texttt{settle}}
+(\(dx/dt = -\nabla H(x)\)) beside outer clocked \textbf{\texttt{step}};
+\texttt{State} and \texttt{Data} merge inside memristive crossbars
+(\texttt{Sebastian\ et\ al.} {[}17{]}), exposing separate
+\texttt{load}/\texttt{store} instructions as von Neumann bus artifacts;
+and stack-copying \textbf{\texttt{effect\_handler\_delimited}} is
+flagged as a \textbf{discrete activation-record construct} valid only on
+the outer digital host. 3. \textbf{Composition requires restoration
+(\texttt{SC-1}--\texttt{SC-3}):} Composed sub-Hamiltonians preserve
+attractor basins only when coupling norm \(\|J_{AB}\|_2\) stays below
+half the minimum spectral gap, and deep continuous chains require
+periodic bistable restoration boundaries to defeat thermal noise
+accumulation (Sarpeshkar {[}22{]}), where terminal readout pays the
+irreversible \(k_B T \ln 2\) erasure cost.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{\texorpdfstring{7. Falsifier Suite
+(\texttt{IDL-F1}--\texttt{IDL-F12}) and Ruler Readiness
+Gate}{7. Falsifier Suite (IDL-F1--IDL-F12) and Ruler Readiness Gate}}\label{falsifier-suite-idl-f1idl-f12-and-ruler-readiness-gate}
+
+Track \texttt{S10}
+(\href{https://research.openie.dev/data/lstar/falsifier-report-candidate-lstar.json}{\texttt{/data/lstar/falsifier-report-candidate-lstar.json}})
+evaluates twelve falsifiers comparing the retired \texttt{131} census
+headline against \texttt{candidate\ L*\_φ}:
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+ID
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Falsifier
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\texttt{131} Census Headline Verdict
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\texttt{candidate\ L*\_φ} Wave-1 Verdict
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{\texttt{IDL-F1}} & \textbf{Threshold dependence}
+(\(\theta \in [5\%, 50\%]\)) & \textbf{FALSIFIED} (\texttt{131} at
+\texttt{8.8\%} \(\to\) \texttt{45\ ±\ 1} at \texttt{25\%}) &
+\textbf{PASS} (\(\theta\) does not appear in \(L^*_\varphi\)) \\
+\textbf{\texttt{IDL-F2}} & \textbf{Sample dependence} (grammar
+resampling) & \textbf{FALSIFIED} (declared vs.~used top-\texttt{131}
+share \texttt{63–66} names) & \textbf{PASS} (\texttt{S1} and
+\texttt{S11} share \texttt{0} Tree-sitter inputs) \\
+\textbf{\texttt{IDL-F3}} & \textbf{Missing stratum} (global encoding
+forced) & \textbf{WARNING} (\texttt{concurrency}/\texttt{verification}
+\texttt{\textless{}\ 0.5\%} AST share) & \textbf{PASS on pilot}
+(\texttt{7} strata covered; \texttt{60}-repo red-team in Wave 2) \\
+\textbf{\texttt{IDL-F4}} & \textbf{Redundant primitive}
+(\(\rho_{\text{enc}} \le \kappa\)) & \textbf{FALSIFIED}
+(\texttt{for}/\texttt{while}/\texttt{do-while} duplicate loops) &
+\textbf{OPEN REFINING} (\texttt{capability} \texttt{0} vs.~\texttt{1}
+primitive under test) \\
+\textbf{\texttt{IDL-F5}} & \textbf{Floor not load-bearing} &
+\textbf{FALSIFIED} (unqualified \texttt{"Turing-complete"} prose) &
+\textbf{PASS} (\(\varphi_1 \to \varphi_3\) promotes channels + matches
+\texttt{eBPF}) \\
+\textbf{\texttt{IDL-F6}} & \textbf{Interaction gap} (reactive
+environment as tape) & Not tested by static AST census & \textbf{PASS on
+\(\varphi_3\)} (\(\varphi_1\) fails; \(\varphi_3\) native
+\texttt{channel\_interaction}) \\
+\textbf{\texttt{IDL-F7}} & \textbf{Substrate inversion} (\(\rho\) flips
+across hosts) & Not tested & \textbf{OPEN REFINING}
+(\texttt{\textbackslash{}rho\_s\ =\ 1.0} on \texttt{4}-target warm
+pilot; quiet \texttt{25}-lang sweep pending) \\
+\textbf{\texttt{IDL-F8}} & \textbf{Held-out failure} (new grammar needs
+new primitive) & Heaps-scaling \(N_{\text{cover}} \sim n^{0.83}\) grows
+without bound & \textbf{REGISTERED}
+(\texttt{334\ \textbackslash{}to\ 350} grammars needed \texttt{0} new
+strata; next \texttt{25} tracked) \\
+\textbf{\texttt{IDL-F9}} & \textbf{Independent disagreement} across
+non-census tracks & Single-track census & \textbf{OPEN REFINING}
+(\texttt{effect\_handler} \& syntax \texttt{verification} split
+\texttt{S1} vs.~\texttt{S11}) \\
+\textbf{\texttt{IDL-F10}} & \textbf{Runtime dominance}
+(\texttt{van\ Kempen\ 2025} {[}32{]}) & Unpriced & \textbf{ACTIVE GUARD}
+(\texttt{C} native-vs-encoded isolates \(\rho_{\text{enc}}\) from
+VM/GC) \\
+\textbf{\texttt{IDL-F11}} & \textbf{Census leakage} (tracks top-\(k\)
+AST frequency) & \textbf{FALSIFIED} (is top-\(k\) census) &
+\textbf{PASS} (admits \texttt{\textless{}\ 0.5\%} verification/sealing;
+prunes \texttt{\textgreater{}\ 115} sugars) \\
+\textbf{\texttt{IDL-F12}} & \textbf{Transistor-era artifact}
+(\texttt{S21} landscape check) & \textbf{FALSIFIED} (sequential
+\texttt{for}/assign bias) & \textbf{PARAMETERIZED} (\texttt{S21}
+isolates stack handlers \& adds
+\texttt{\textquotesingle{}settle\textquotesingle{}}) \\
+\end{longtable}
+}
+
+\textbf{Ruler Readiness Gate Verdict:} Because four gates
+(\texttt{\textgreater{}=\ 3} Primitive-cluster derivations in Wave 2,
+\texttt{IDL-F4/F7/F8/F9} closure, quiet-host \texttt{M5\ Max} +
+\texttt{Framework\ Ryzen\ AI\ Max+\ 395} \texttt{25}-language sweep, and
+\texttt{95\%} pass over \texttt{25} prospective blind grammars) remain
+actively in flight while three gates (\texttt{100\%} bit-identical
+replay, \texttt{S21} stratum survival, and \texttt{7/7} cross-site
+reconciliations) have closed, \textbf{the formula remains strictly
+labeled \texttt{candidate\ L*\_φ\ (still\ refining)}}.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{8. Closing the Seven Cross-Site Reconciliation
+Items}\label{closing-the-seven-cross-site-reconciliation-items}
+
+To ensure zero contradiction across
+\href{https://research.openie.dev/constellation/}{\texttt{/constellation/}},
+\href{https://research.openie.dev/papers/three-body-solution/}{\texttt{/papers/three-body-solution/}},
+\href{https://compute.openie.dev/stack}{\texttt{compute.openie.dev}},
+and \href{https://cleanroom.openie.dev/}{\texttt{cleanroom.openie.dev}},
+\href{https://research.openie.dev/data/lstar/reconciliation-ledger.json}{\texttt{/data/lstar/reconciliation-ledger.json}}
+records seven explicit resolutions:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Frequency cutoff behind \texttt{131}:} \texttt{131} comes from
+  \(\theta \approx 8.8\%\) on \texttt{G1} declared names
+  (\texttt{21\ /\ 240} grammars in \texttt{census\ v1}), \textbf{never}
+  from \(\theta = 25\%\) (where \texttt{G1} declared
+  \(N_{\text{core}} = 45 \pm 1\), and dynamic \texttt{Rosetta} usage
+  \(N_{\text{core}}\) is \texttt{17–19} at \texttt{G1} and
+  \texttt{14–16} at \texttt{G2}).
+\item
+  \textbf{Strata count (\texttt{7} vs.~\texttt{8} vs.~\texttt{9}):} This
+  formula uses \texttt{7} non-lexical semantic strata (\texttt{control},
+  \texttt{state}, \texttt{data}, \texttt{concurrency},
+  \texttt{capability}, \texttt{interface}, \texttt{verification}).
+  \texttt{UCB/N64} uses \texttt{8} generator strata because
+  \texttt{data} splits into \texttt{I:Value} and \texttt{IV:Relational}.
+  \texttt{G3} census tables list \texttt{9} rows because raw Tree-sitter
+  trees also emit \texttt{lexical/punctuation} tokens and
+  \texttt{unclassified} residuals.
+\item
+  \textbf{Grammar counts (\texttt{270}, \texttt{286}, \texttt{318},
+  \texttt{334}, \texttt{350}, \texttt{411}):} Every surface now states
+  its dated commit snapshot: \texttt{270} (\texttt{rce\ @\ 258cbb11}),
+  \texttt{286} (\texttt{Constellation\ v1} /
+  \texttt{UCB\ v1.5.0\ @\ 1531882}), \texttt{318}
+  (\texttt{UCB\ v1.7.0\ @\ d1e96a2}), \texttt{334}
+  (\texttt{UCB\ v1.9.0\ @\ ee516a5}), \textbf{\texttt{350}
+  (\texttt{UCB\ v2.0.0\ @\ 26f9f2a}, canonical \texttt{24}-crate
+  release)}, and \texttt{411} (offline saturation sweep including
+  config/markup grammars).
+\item
+  \textbf{Language counts (\texttt{12,067} vs.~\texttt{12,117}):}
+  \texttt{12,117} is the merged catalog total (\texttt{PLDB} +
+  \texttt{855/855} \texttt{GitHub\ Linguist} + \texttt{Wikipedia} +
+  \texttt{Rosetta} + \texttt{HOPL} + \texttt{AI-native}/symbolic
+  ledgers); \texttt{12,067} is the subset plotted on the 2D star map
+  (\texttt{50} \texttt{AI-native}/symbolic/template entries render in
+  dedicated side tables rather than duplicate coordinates).
+\item
+  \textbf{Periodic Stack counts (\texttt{258/33/229}
+  vs.~\texttt{265/34/232}):} Canonical \texttt{stack.json\ v0.2} on
+  \texttt{compute.openie.dev} contains \textbf{\texttt{265} primitives
+  across \texttt{34} families (\texttt{33} silicon-backed, \texttt{232}
+  hardware gaps, \texttt{416} dependency edges)}; stale
+  \texttt{258/33/229} strings on \texttt{/learn}, \texttt{/course},
+  \texttt{/products}, and \texttt{/lesson/*} have been updated to match
+  \texttt{stack.json}.
+\item
+  \textbf{Market selection (gap vs.~boundary condition):} Reconciled in
+  \href{https://research.openie.dev/papers/ideal-language-derivation/\#4-reconciling-the-three-body-cycle-with-l_varphi}{Section
+  4}: commercial adoption acts externally as a non-malicious boundary
+  condition on synthetic tools, and internally manifests as the
+  \texttt{232}-primitive hardware gap whenever popularity is mistaken
+  for optimality.
+\item
+  \textbf{Turing completeness vs.~\texttt{RCE} termination:} Resolved by
+  indexing every completeness claim by its floor \(\varphi\): total
+  \texttt{RCE} verification rings (\texttt{G0..G4}) inhabit decidable
+  bounded-time sub-floors (just like \texttt{Linux\ eBPF}), reactive
+  loops inhabit \(\varphi_3\) (unbounded in time, finite in state), and
+  \(\varphi_1\) denotes the unbounded-environment limit.
+\end{enumerate}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{9. Retiring the 131 Census Headline Across OpenIE
+Surfaces}\label{retiring-the-131-census-headline-across-openie-surfaces}
+
+Following the five-stage rollout protocol
+(\texttt{Constellation\ \&\ data.json} \(\to\)
+\texttt{llms.txt\ \&\ catalog} \(\to\)
+\texttt{paper\ abstracts\ \&\ bodies} \(\to\)
+\texttt{Radio\ Ep.\ 20\ correction} \(\to\)
+\texttt{Changelog\ \&\ short-film\ scripts}), \texttt{131} is retired as
+a headline or \texttt{"universal"} destination across OpenIE surfaces
+and retained solely as a dated historical footnote
+(\texttt{census\ v1,\ θ\ ≈\ 8.8\%\ G1}) where Shannon entropy
+\(H_{\text{struct}}\) over that \texttt{131}-bin histogram is defined.
+Unqualified \texttt{"Turing-complete"} goal phrasing is similarly
+retired in favor of explicit floor-indexed capability statements.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{References}\label{references}
+
+A. M. Turing, ``On computable numbers, with an application to the
+Entscheidungsproblem,'' Proceedings of the London Mathematical Society,
+ser. 2, vol.~42, pp.~230--265, 1936. doi:10.1112/plms/s2-42.1.230
+
+A. Church, ``An unsolvable problem of elementary number theory,''
+American Journal of Mathematics, vol.~58, no. 2, pp.~345--363, 1936.
+doi:10.2307/2371045
+
+S. C. Kleene, ``General recursive functions of natural numbers,''
+Mathematische Annalen, vol.~112, pp.~727--742, 1936.
+doi:10.1007/BF01565439
+
+E. L. Post, ``Finite combinatory processes---formulation 1,'' Journal of
+Symbolic Logic, vol.~1, no. 3, pp.~103--105, 1936. doi:10.2307/2269031
+
+R. Gandy, ``Church's thesis and principles for mechanisms,'' in The
+Kleene Symposium, Studies in Logic and the Foundations of Mathematics,
+vol.~101, pp.~123--148, 1980. doi:10.1016/S0049-237X(08)71257-6
+
+D. Deutsch, ``Quantum theory, the Church--Turing principle and the
+universal quantum computer,'' Proceedings of the Royal Society of London
+A, vol.~400, no. 1818, pp.~97--117, 1985. doi:10.1098/rspa.1985.0070
+
+R. Milner, ``Elements of interaction: Turing Award lecture,''
+Communications of the ACM, vol.~36, no. 1, pp.~78--89, 1993.
+doi:10.1145/151233.151240
+
+P. Wegner, ``Why interaction is more powerful than algorithms,''
+Communications of the ACM, vol.~40, no. 5, pp.~80--91, 1997.
+doi:10.1145/253769.253801
+
+R. Landauer, ``Irreversibility and heat generation in the computing
+process,'' IBM Journal of Research and Development, vol.~5, no. 3,
+pp.~183--191, 1961. doi:10.1147/rd.53.0183
+
+C. H. Bennett, ``Logical reversibility of computation,'' IBM Journal of
+Research and Development, vol.~17, no. 6, pp.~525--532, 1973.
+doi:10.1147/rd.176.0525
+
+A. Bérut, A. Arakelyan, A. Petrosyan, S. Ciliberto, R. Dillenschneider,
+and E. Lutz, ``Experimental verification of Landauer's principle linking
+information and thermodynamics,'' Nature, vol.~483, pp.~187--189, 2012.
+doi:10.1038/nature10872
+
+C. E. Shannon, ``Mathematical theory of the differential analyzer,''
+Journal of Mathematics and Physics, vol.~20, no. 1--4, pp.~337--354,
+1941. doi:10.1002/sapm1941201337
+
+L. Blum, M. Shub, and S. Smale, ``On a theory of computation and
+complexity over the real numbers: NP-completeness, recursive functions
+and universal machines,'' Bulletin of the American Mathematical Society,
+vol.~21, no. 1, pp.~1--46, 1989. doi:10.1090/S0273-0979-1989-15750-9
+
+J. J. Hopfield, ``Neural networks and physical systems with emergent
+collective computational abilities,'' Proceedings of the National
+Academy of Sciences, vol.~79, no. 8, pp.~2554--2558, 1982.
+doi:10.1073/pnas.79.8.2554
+
+T. Inagaki et al., ``A coherent Ising machine for 2000-node optimization
+problems,'' Science, vol.~354, no. 6312, pp.~603--606, 2016.
+doi:10.1126/science.aah4243
+
+G. Csaba and W. Porod, ``Coupled oscillators for computing: A review and
+perspective,'' Applied Physics Reviews, vol.~7, no. 1, p.~011302, 2020.
+doi:10.1063/1.5120412
+
+A. Sebastian, M. Le Gallo, R. Khaddam-Aljameh, and E. Eleftheriou,
+``Memory devices and applications for in-memory computing,'' Nature
+Nanotechnology, vol.~15, pp.~529--544, 2020.
+doi:10.1038/s41565-020-0655-z
+
+B. J. Copeland, ``Hypercomputation,'' Minds and Machines, vol.~12, no.
+4, pp.~461--502, 2002. doi:10.1023/A:1021105915386
+
+N. Margolus and L. B. Levitin, ``The maximum speed of dynamical
+evolution,'' Physica D: Nonlinear Phenomena, vol.~120, no. 1--2,
+pp.~188--195, 1998. doi:10.1016/S0167-2789(98)00054-2
+
+S. Lloyd, ``Ultimate physical limits to computation,'' Nature, vol.~406,
+pp.~1047--1054, 2000. doi:10.1038/35023282
+
+O. Bournez, D. S. Graça, and A. Pouly, ``Polynomial time corresponds to
+solutions of polynomial ordinary differential equations of polynomial
+length,'' Journal of the ACM, vol.~64, no. 6, art. 38, 2017.
+doi:10.1145/3127496
+
+R. Sarpeshkar, ``Analog versus digital: Extrapolating from electronics
+to neurobiology,'' Neural Computation, vol.~10, no. 7, pp.~1601--1638,
+1998. doi:10.1162/089976698300017052
+
+C. Böhm and G. Jacopini, ``Flow diagrams, Turing machines and languages
+with only two formation rules,'' Communications of the ACM, vol.~9, no.
+5, pp.~366--371, 1966. doi:10.1145/355592.365646
+
+M. Felleisen, ``On the expressive power of programming languages,''
+Science of Computer Programming, vol.~17, no. 1--3, pp.~35--75, 1991.
+doi:10.1016/0167-6423(91)90036-W
+
+G. D. Plotkin and M. Pretnar, ``Handling algebraic effects,'' Logical
+Methods in Computer Science, vol.~9, no. 4, paper 23, 2013.
+doi:10.2168/LMCS-9(4:23)2013
+
+J. C. Mitchell and G. D. Plotkin, ``Abstract types have existential
+type,'' ACM Transactions on Programming Languages and Systems, vol.~10,
+no. 3, pp.~470--502, 1988. doi:10.1145/44501.45065
+
+P. Wadler, ``Propositions as types,'' Communications of the ACM,
+vol.~58, no. 12, pp.~75--84, 2015. doi:10.1145/2699407
+
+C. E. Shannon, ``A symbolic analysis of relay and switching circuits,''
+Transactions of the American Institute of Electrical Engineers, vol.~57,
+no. 12, pp.~713--723, 1938. doi:10.1109/T-AIEE.1938.5057767
+
+J. von Neumann, ``First draft of a report on the EDVAC,'' Moore School
+of Electrical Engineering, 1945; reprinted in IEEE Annals of the History
+of Computing, vol.~15, no. 4, pp.~27--75, 1993. doi:10.1109/85.238389
+
+J. Bardeen and W. H. Brattain, ``The transistor, a semi-conductor
+triode,'' Physical Review, vol.~74, no. 2, pp.~230--231, 1948.
+doi:10.1103/PhysRev.74.230
+
+R. Pereira, M. Couto, F. Ribeiro, R. Rua, J. Cunha, J. P. Fernandes, and
+J. Saraiva, ``Ranking programming languages by energy efficiency,''
+Science of Computer Programming, vol.~205, p.~102609, 2021.
+doi:10.1016/j.scico.2021.102609
+
+N. van Kempen, H. Kwon, D. T. Nguyen, and E. D. Berger, ``It's not easy
+being green: On the energy efficiency of programming languages,''
+Proceedings of the IEEE/ACM International Conference on Automated
+Software Engineering (ASE), 2025. doi:10.1109/ASE63991.2025.00131
+
+J. A. Goguen, J. W. Thatcher, E. G. Wagner, and J. B. Wright, ``Initial
+algebra semantics and continuous algebras,'' Journal of the ACM,
+vol.~24, no. 1, pp.~68--95, 1977. doi:10.1145/321992.321997
+
+E. Moggi, ``Notions of computation and monads,'' Information and
+Computation, vol.~93, no. 1, pp.~55--92, 1991.
+doi:10.1016/0890-5401(91)90052-4
+
+G. D. Plotkin and J. Power, ``Algebraic operations and generic
+effects,'' Applied Categorical Structures, vol.~11, pp.~69--94, 2003.
+doi:10.1023/A:1023064908962
+
+M. Hyland and J. Power, ``The category theoretic understanding of
+universal algebra: Lawvere theories and monads,'' Electronic Notes in
+Theoretical Computer Science, vol.~172, pp.~437--458, 2007.
+doi:10.1016/j.entcs.2007.02.019
+
+A. N. Kolmogorov, ``Three approaches to the quantitative definition of
+information,'' International Journal of Computer Mathematics, vol.~2,
+no. 1--4, pp.~157--168, 1968. doi:10.1080/00207166808803030
+
+R. J. Solomonoff, ``A formal theory of inductive inference, Part I,''
+Information and Control, vol.~7, no. 1, pp.~1--22, 1964.
+doi:10.1016/S0019-9958(64)90223-2
+
+J. Rissanen, ``Modeling by shortest data description,'' Automatica,
+vol.~14, no. 5, pp.~465--471, 1978. doi:10.1016/0005-1098(78)90005-5
+
+J.-Y. Girard, ``Linear logic,'' Theoretical Computer Science, vol.~50,
+no. 1, pp.~1--101, 1987. doi:10.1016/0304-3975(87)90045-4
+
+C. A. R. Hoare, ``Communicating sequential processes,'' Communications
+of the ACM, vol.~21, no. 8, pp.~666--677, 1978.
+doi:10.1145/359576.359585
+
+R. Milner, J. Parrow, and D. Walker, ``A calculus of mobile processes, I
+\& II,'' Information and Computation, vol.~100, no. 1, pp.~1--77, 1992.
+doi:10.1016/0890-5401(92)90008-4
+
+C. Lattner and V. Adve, ``LLVM: A compilation framework for lifelong
+program analysis \& transformation,'' Proceedings of CGO, pp.~75--86,
+2004. doi:10.1109/CGO.2004.1281665
+
+C. Lattner et al., ``MLIR: Scaling compiler infrastructure for domain
+specific computation,'' Proceedings of CGO, pp.~2--14, 2021.
+doi:10.1109/CGO51591.2021.9370308
+
+A. Haas et al., ``Bringing the web up to speed with WebAssembly,''
+Proceedings of PLDI, pp.~185--200, 2017. doi:10.1145/3062341.3062363
+
+K. E. Iverson, ``Notation as a tool of thought,'' Communications of the
+ACM, vol.~23, no. 8, pp.~444--465, 1980. doi:10.1145/358896.358899
+
+L. M. Adleman, ``Molecular computation of solutions to combinatorial
+problems,'' Science, vol.~266, no. 5187, pp.~1021--1024, 1994.
+doi:10.1126/science.7973651
+
+D. Soloveichik, M. Cook, E. Winfree, and J. Bruck, ``Computation with
+finite stochastic chemical reaction networks,'' Natural Computing,
+vol.~7, pp.~615--633, 2008. doi:10.1007/s11047-008-9067-y
+
+T. Toffoli, ``Reversible computing,'' Proceedings of ICALP, Lecture
+Notes in Computer Science, vol.~85, pp.~632--644, 1980.
+doi:10.1007/3-540-10003-2\_104
+
+E. Fredkin and T. Toffoli, ``Conservative logic,'' International Journal
+of Theoretical Physics, vol.~21, pp.~219--253, 1982.
+doi:10.1007/BF01857727
+
+S. Gulwani, O. Polozov, and R. Singh, ``Program synthesis,'' Foundations
+and Trends in Programming Languages, vol.~4, no. 1--2, pp.~1--119, 2017.
+doi:10.1561/2500000010
+
+M. Schönfinkel, ``Über die Bausteine der mathematischen Logik,''
+Mathematische Annalen, vol.~92, pp.~305--316, 1924.
+doi:10.1007/BF01448013
+
+G. Roșu and T. F. Șerbănuță, ``An overview of the K semantic
+framework,'' Journal of Logic and Algebraic Programming, vol.~79, no. 6,
+pp.~397--434, 2010. doi:10.1016/j.jlap.2010.03.012
+
+S. Valverde and R. V. Solé, ``Punctuated equilibrium in the large-scale
+evolution of programming languages,'' Journal of the Royal Society
+Interface, vol.~12, no. 107, p.~20150249, 2015.
+doi:10.1098/rsif.2015.0249
+
+L. A. Meyerovich and A. S. Rabkin, ``Empirical analysis of programming
+language adoption,'' Proceedings of OOPSLA, pp.~1--18, 2013.
+doi:10.1145/2509136.2509515
+
+R. Lämmel, Software Languages: Syntax, Semantics, and Metaprogramming,
+Springer, 2018. doi:10.1007/978-3-319-90800-7
+
+\end{document}

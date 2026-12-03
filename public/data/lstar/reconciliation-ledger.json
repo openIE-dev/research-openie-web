@@ -1,0 +1,60 @@
+{
+  "closed_reconciliation_items": [
+    {
+      "item": 1,
+      "resolution": "131 comes from theta ~= 8.8% on G1 declared names (21/240 grammars), NOT theta = 25%. At theta = 25%, G1 declared N_core is 45 +- 1 (and usage-weighted N_core on 37 languages is 17-19 at G1, 14-16 at G2).",
+      "topic": "Threshold behind 131"
+    },
+    {
+      "item": 2,
+      "resolution": "7 strata in the Ideal Language formula (control, state, data, concurrency, capability, interface, verification); 8 strata in UCB/N64 because 'data' splits into 'I:Value' and 'IV:Relational'; 9 buckets in G3 census granularity because surface grammars also emit non-semantic 'lexical/punctuation' and 'unclassified residual' nodes.",
+      "topic": "Strata count (7 vs 8 vs 9)"
+    },
+    {
+      "item": 3,
+      "resolution": "Dated lineage stated explicitly per surface: 270 grammars = RCE @ 258cbb11 (Oct 2026); 286 grammars = Constellation v1 / UCB v1.5.0 @ 1531882; 318 = UCB v1.7.0 @ d1e96a2; 334 = UCB v1.9.0 @ ee516a5; 350 = UCB v2.0.0 @ 26f9f2a (2 Dec 2026 canonical crate count); 411 = separate offline compression-curve sweep including markup/config grammars.",
+      "topic": "Grammar counts (270, 286, 318, 334, 350, 411)"
+    },
+    {
+      "item": 4,
+      "resolution": "12,117 is the merged language registry total (PLDB + Linguist 855/855 + Wikipedia + Rosetta + HOPL + AI-native/symbolic catalogs); 12,067 is the subset with distinct 2D Constellation star-map coordinates (50 AI-native/symbolic/template records live in dedicated side panels rather than duplicate star dots).",
+      "topic": "Language counts (12,067 vs 12,117)"
+    },
+    {
+      "item": 5,
+      "resolution": "Canonical stack.json v0.2 holds 265 primitives across 34 mathematical families (33 silicon-backed primitives, 232 hardware gaps, 343 edges (297 composition + 26 Bennett + 20 thermodynamic inheritance)). Remaining 258/33/229 prose strings on compute.openie.dev (/learn, /course, /products, /lesson/*) updated to 265/34/232.",
+      "topic": "Periodic Stack primitive counts on compute.openie.dev (258/33/229 vs 265/34/232)"
+    },
+    {
+      "item": 6,
+      "resolution": "Both views describe the same mechanism from inside vs outside the engineering loop: externally, commercial market selection acts as a non-malicious outer boundary condition rewarding adoption velocity; internally at the Hardware<->Mathematics edge, treating adoption popularity as computational optimality creates the measurable 232-primitive Periodic Stack gap corrected by L*_phi.",
+      "topic": "Market selection: gap vs boundary condition"
+    },
+    {
+      "item": 7,
+      "resolution": "Resolved by indexing every completeness claim by its floor phi: total/terminating RCE fragments target bounded-space-and-time decidable sub-floors (where G0/LUT verification closes), while open reactive loops live on the finite-state + interaction floor (unbounded in time, finite in state), with Turing's infinite-tape floor retained strictly as the theoretical limit when environment storage goes to infinity.",
+      "topic": "Turing completeness vs RCE termination"
+    }
+  ],
+  "pinned_date": "2026-12-02",
+  "three_different_objects": [
+    {
+      "exact_rule": "Cleared theta ~= 8.8% G1 declared-grammar frequency cutoff (21 of 240 grammars in G1 sweep; at theta = 25%, count is 45 +- 1).",
+      "kind": "Empirical Tree-sitter AST node-name census snapshot",
+      "object": "131 Surface Construct Names (Census v1)",
+      "role": "Historical intermediate mapping table and Shannon entropy baseline (census v1); retired as a headline or 'universal' destination."
+    },
+    {
+      "exact_rule": "8 strata x 8 orthogonal generators spanned by 24 software molecules, with Lean 4.36.0 conditional MDL proofs over the pinned 131-row census input matrix.",
+      "kind": "Fixed-width BondWord(u32) compiler/algebraic IR generator basis",
+      "object": "64 N64 Semantic Generators (UCB v2.0.0 @ 26f9f2a)",
+      "role": "Deterministic intermediate lowering algebra in Cleanroom / UCB; conditional on its input matrix, not a claim that the ideal language has 64 user-level primitives."
+    },
+    {
+      "exact_rule": "L*_phi = argmin_{C <= U} Lambda(C) s.t. cover(C) = S, Floor_phi(C), forall c in C: Indep(c, C), where Indep(c, C) <=> c notin MacroExp(C \\ {c}) or rho_enc(c) > kappa.",
+      "kind": "First-principles optimization fixed point parameterized by computational floor phi and energy admission threshold kappa",
+      "object": "candidate L*_phi (Derived Ideal Language Formula)",
+      "role": "Differential ruler across all 12,117 languages and hardware substrates (~5 primitives on untyped Turing floor; ~10-12 on finite-interaction-landauer floor; count open while refining)."
+    }
+  ]
+}

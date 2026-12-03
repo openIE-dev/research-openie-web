@@ -1,0 +1,102 @@
+{
+  "floor": {
+    "citations": [
+      "Landauer 1961",
+      "Bennett 1973",
+      "Toffoli 1980",
+      "Fredkin & Toffoli 1982",
+      "Berut et al. 2012"
+    ],
+    "core_claim": "Logically bijective updates have zero fundamental k_B T ln 2 floor; only bit erasure dissipates mandatory heat, so erasure becomes a distinct priced primitive.",
+    "discrete_assumed": false,
+    "floor_id": "reversible-landauer",
+    "label": "Reversible / Landauer-Bounded Floor (1961 / 1973)",
+    "omitted_or_global_encodings": [
+      "unpriced_destructive_overwrite (rejected; must decompose into reversible_update + explicit_priced_erase)"
+    ],
+    "primitive_count_expressiveness_only": 9,
+    "primitive_count_with_energy_kap4": 12,
+    "primitives": [
+      {
+        "id": "bijective_guarded_swap",
+        "reason": "Fredkin/Toffoli reversible conditional with post-assertion.",
+        "status": "derived",
+        "stratum": "control"
+      },
+      {
+        "id": "reversible_time_loop",
+        "reason": "Entry+exit predicate symmetric loop (Janus/Bennett uncompute pattern).",
+        "status": "derived",
+        "stratum": "control"
+      },
+      {
+        "id": "linear_lambda_abstraction",
+        "reason": "Linear/affine variable use preventing silent duplication or drop (Girard 1987).",
+        "status": "derived",
+        "stratum": "data"
+      },
+      {
+        "id": "linear_product_sum",
+        "reason": "Zero-copy reversible algebraic decomposition.",
+        "status": "admitted_by_energy_term",
+        "stratum": "data"
+      },
+      {
+        "id": "reversible_update_xor_add",
+        "reason": "In-place invertible state transformation (x ^= f(y)).",
+        "status": "derived",
+        "stratum": "state"
+      },
+      {
+        "id": "explicit_priced_erase",
+        "reason": "Explicit irreversible sink priced at >= k_B T ln 2 per erased bit.",
+        "status": "derived_thermodynamic",
+        "stratum": "state"
+      },
+      {
+        "id": "parallel_composition",
+        "reason": "Disjoint linear state evolution.",
+        "status": "derived",
+        "stratum": "concurrency"
+      },
+      {
+        "id": "linear_channel_exchange",
+        "reason": "Conservation-preserving handoff.",
+        "status": "derived",
+        "stratum": "concurrency"
+      },
+      {
+        "id": "capability_linear_handle",
+        "reason": "Linear non-droppable token natively enforces non-forgeable authority.",
+        "status": "merged_with_linear_state",
+        "stratum": "capability"
+      },
+      {
+        "id": "abstract_existential_type",
+        "reason": "Sealed representation boundary.",
+        "status": "derived",
+        "stratum": "interface"
+      },
+      {
+        "id": "invertibility_and_refinement_spec",
+        "reason": "Bijectivity / orthogonality proof obligation.",
+        "status": "derived",
+        "stratum": "verification"
+      }
+    ],
+    "status": "thermodynamic_candidate_floor",
+    "turing_survival_verdict": "exposes_hidden_erasure_tax_in_destructive_assignment"
+  },
+  "formula": "L*_phi = argmin_{C <= U} Lambda(C) s.t. cover(C) = S, Floor_phi(C), forall c in C: Indep(c, C)",
+  "pinned_date": "2026-12-02",
+  "strata_S": [
+    "control",
+    "state",
+    "data",
+    "concurrency",
+    "capability",
+    "interface",
+    "verification"
+  ],
+  "track": "S1"
+}

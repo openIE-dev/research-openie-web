@@ -1,0 +1,66 @@
+{
+  "ambient_host_condition": "shared_ci_host_loadavg_11.82",
+  "arch": "x86_64",
+  "cpu": "13th Gen Intel(R) Core(TM) i9-13900H",
+  "declared_reference_temp_k": 300.0,
+  "die_temp_c_end": 60.0,
+  "die_temp_c_start": 60.0,
+  "framework_ryzen_ai_max_395_status": "ssh_timeout_100.91.234.7_at_capture_time_pending_quiet_host_wakeup",
+  "host": "djc-asus-rog",
+  "idle_power_w_median": 51.944,
+  "landauer_floor_j_per_bit_300k": 2.871e-21,
+  "meter": "linux_powercap_intel_rapl_pkg_0",
+  "meter_class": "reported_j",
+  "perf_escalation_attempted": false,
+  "perf_event_paranoid": 4,
+  "perf_note": "Ubuntu 26.04.1 LTS sets kernel.perf_event_paranoid=4; stopped and reported without privilege escalation per Track S16 protocol.",
+  "receipt_id": "s16-djc-asus-rog-rapl-20261202",
+  "rootless": true,
+  "runs": {
+    "c_church_encoded_pair": {
+      "gross_landauer_multiples_300k": 4.2484256356670145e+20,
+      "median_duration_s": 0.024206,
+      "median_gross_reported_j": 1.219723,
+      "repeats": 5,
+      "rho_gross_vs_c_native": 2.7171
+    },
+    "c_native": {
+      "gross_landauer_multiples_300k": 1.5636084987809124e+20,
+      "median_duration_s": 0.00749,
+      "median_gross_reported_j": 0.448912,
+      "repeats": 5,
+      "rho_gross_vs_c_native": 1.0
+    },
+    "javascript_node": {
+      "gross_landauer_multiples_300k": 8.374656913967259e+21,
+      "median_duration_s": 0.452293,
+      "median_gross_reported_j": 24.04364,
+      "repeats": 3,
+      "rho_gross_vs_c_native": 53.5598
+    },
+    "python3": {
+      "gross_landauer_multiples_300k": 9.939159526297456e+21,
+      "median_duration_s": 0.545885,
+      "median_gross_reported_j": 28.535327,
+      "repeats": 3,
+      "rho_gross_vs_c_native": 63.5655
+    }
+  },
+  "task_2m_collatz_pair_checksum": "3929879728201029281",
+  "warm_rank_order_arm64_vs_x86_64": {
+    "arm64_warm_order": [
+      "c_native",
+      "c_church_encoded_pair",
+      "javascript_node",
+      "python3"
+    ],
+    "caveat": "Both hosts carried active background load during pilot capture; quiet-host idle-subtracted multi-task replay on M5 Max + Framework Ryzen AI Max+ 395 remains required before closing the Ruler substrate gate.",
+    "spearman_rho_4_targets": 1.0,
+    "x86_64_gross_order": [
+      "c_native",
+      "c_church_encoded_pair",
+      "javascript_node",
+      "python3"
+    ]
+  }
+}

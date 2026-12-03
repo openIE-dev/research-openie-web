@@ -35,7 +35,7 @@ export const GET: APIRoute = async () => {
 
 ## Machine-Readable Endpoints for Agents and Search
 
-- [Full Corpus Text (llms-full.txt)](https://research.openie.dev/llms-full.txt): Complete resolved Markdown text of all ${exported.length} full-text papers/products on this site in one file (within the 33 Research Studies & 256 full-text localized editions).
+- [Full Corpus Text (llms-full.txt)](https://research.openie.dev/llms-full.txt): Complete resolved Markdown text of all ${exported.length} full-text papers/products on this site in one file (within the 35 Research Studies & 272 full-text localized editions).
 - [Structured Catalog JSON](https://research.openie.dev/catalog.json): Machine-readable index of all studies, section anchors, keywords, revisions, RCE spec chapters, and interactive instruments.
 - [A2A Agent Card (v1.8.0)](https://research.openie.dev/.well-known/agent-card.json): Agent capabilities, skills, and protocol bindings (llms.txt, JSON catalog, WebMCP, Atom).
 - [Atom Feed](https://research.openie.dev/feed.xml): Syndication feed of published studies and revisions.

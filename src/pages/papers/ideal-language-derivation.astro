@@ -1,0 +1,22 @@
+---
+import PaperLayout from '../../layouts/PaperLayout.astro';
+import { Content, getHeadings, frontmatter } from '../../content/papers/ideal-language-derivation.md';
+
+const headings = getHeadings();
+---
+
+<PaperLayout
+  title={frontmatter.title}
+  deck={frontmatter.deck}
+  status={frontmatter.status}
+  author={frontmatter.author}
+  figuresHref={frontmatter.figures}
+  pdfHref={frontmatter.pdf}
+  description="Formulaic derivation and 21-strategy research plan for candidate L*_phi: replacing threshold-dependent surface construct counts with a floor-parameterized Landauer minimization over Felleisen-independent primitives across 12,117 languages and discrete plus energy-landscape substrates."
+  headings={headings}
+  paperId={frontmatter.id}
+  basePath="/papers/"
+  genre="Research paper · language theory and physical computation"
+>
+  <Content />
+</PaperLayout>

@@ -1,0 +1,473 @@
+{
+  "clbg_class_c_and_d_unmeasured_or_imputed_15": {
+    "AWK": {
+      "boundary_flip_sensitive": false,
+      "clbg_tasks": 0,
+      "decision": "low_expressiveness_below_050",
+      "expressiveness_7stratum": 0.378,
+      "overpayment_O_bits_v3": 4.5236,
+      "provenance_class": "C_imputed_class_median",
+      "v2_table4_arith_rho_vs_c": null,
+      "v3_geomean_rho_vs_c": 23.0
+    },
+    "Bash": {
+      "boundary_flip_sensitive": false,
+      "clbg_tasks": 0,
+      "decision": "low_expressiveness_below_050",
+      "expressiveness_7stratum": 0.4,
+      "overpayment_O_bits_v3": 4.5236,
+      "provenance_class": "C_imputed_class_median",
+      "v2_table4_arith_rho_vs_c": null,
+      "v3_geomean_rho_vs_c": 23.0
+    },
+    "Clojure": {
+      "boundary_flip_sensitive": false,
+      "clbg_tasks": 0,
+      "decision": "selected23",
+      "expressiveness_7stratum": 0.644,
+      "overpayment_O_bits_v3": 0.9855,
+      "provenance_class": "C_imputed_jvm_sibling",
+      "v2_table4_arith_rho_vs_c": null,
+      "v3_geomean_rho_vs_c": 1.98
+    },
+    "D": {
+      "boundary_flip_sensitive": false,
+      "clbg_tasks": 0,
+      "decision": "selected23",
+      "expressiveness_7stratum": 0.756,
+      "overpayment_O_bits_v3": 0.9561,
+      "provenance_class": "C_imputed_class_median",
+      "v2_table4_arith_rho_vs_c": null,
+      "v3_geomean_rho_vs_c": 1.94
+    },
+    "Elixir": {
+      "boundary_flip_sensitive": false,
+      "clbg_tasks": 0,
+      "decision": "demoted_past_rho4",
+      "expressiveness_7stratum": 0.733,
+      "overpayment_O_bits_v3": 4.6949,
+      "provenance_class": "C_imputed_beam_sibling",
+      "v2_table4_arith_rho_vs_c": null,
+      "v3_geomean_rho_vs_c": 25.9
+    },
+    "Elm": {
+      "boundary_flip_sensitive": false,
+      "clbg_tasks": 0,
+      "decision": "demoted_past_rho4",
+      "expressiveness_7stratum": 0.6,
+      "overpayment_O_bits_v3": 2.1699,
+      "provenance_class": "C_imputed_class_median",
+      "v2_table4_arith_rho_vs_c": null,
+      "v3_geomean_rho_vs_c": 4.5
+    },
+    "Gleam": {
+      "boundary_flip_sensitive": false,
+      "clbg_tasks": 0,
+      "decision": "demoted_past_rho4",
+      "expressiveness_7stratum": 0.689,
+      "overpayment_O_bits_v3": 4.6949,
+      "provenance_class": "C_imputed_beam_sibling",
+      "v2_table4_arith_rho_vs_c": null,
+      "v3_geomean_rho_vs_c": 25.9
+    },
+    "Kotlin": {
+      "boundary_flip_sensitive": false,
+      "clbg_tasks": 0,
+      "decision": "selected23",
+      "expressiveness_7stratum": 0.778,
+      "overpayment_O_bits_v3": 0.9855,
+      "provenance_class": "C_imputed_jvm_sibling",
+      "v2_table4_arith_rho_vs_c": null,
+      "v3_geomean_rho_vs_c": 1.98
+    },
+    "Nim": {
+      "boundary_flip_sensitive": false,
+      "clbg_tasks": 0,
+      "decision": "selected23",
+      "expressiveness_7stratum": 0.733,
+      "overpayment_O_bits_v3": 0.9561,
+      "provenance_class": "C_imputed_class_median",
+      "v2_table4_arith_rho_vs_c": null,
+      "v3_geomean_rho_vs_c": 1.94
+    },
+    "R": {
+      "boundary_flip_sensitive": false,
+      "clbg_tasks": 0,
+      "decision": "low_expressiveness_below_050",
+      "expressiveness_7stratum": 0.444,
+      "overpayment_O_bits_v3": 4.5236,
+      "provenance_class": "C_imputed_class_median",
+      "v2_table4_arith_rho_vs_c": null,
+      "v3_geomean_rho_vs_c": 23.0
+    },
+    "SQL": {
+      "boundary_flip_sensitive": false,
+      "clbg_tasks": 0,
+      "decision": "non_convertible_dsl",
+      "expressiveness_7stratum": 0.511,
+      "overpayment_O_bits_v3": null,
+      "provenance_class": "D_nonconvertible_dsl",
+      "v2_table4_arith_rho_vs_c": null,
+      "v3_geomean_rho_vs_c": null
+    },
+    "Scala": {
+      "boundary_flip_sensitive": false,
+      "clbg_tasks": 0,
+      "decision": "selected23",
+      "expressiveness_7stratum": 0.8,
+      "overpayment_O_bits_v3": 0.9855,
+      "provenance_class": "C_imputed_jvm_sibling",
+      "v2_table4_arith_rho_vs_c": null,
+      "v3_geomean_rho_vs_c": 1.98
+    },
+    "Scheme": {
+      "boundary_flip_sensitive": false,
+      "clbg_tasks": 0,
+      "decision": "demoted_past_rho4",
+      "expressiveness_7stratum": 0.622,
+      "overpayment_O_bits_v3": 2.4594,
+      "provenance_class": "C_imputed_sibling",
+      "v2_table4_arith_rho_vs_c": null,
+      "v3_geomean_rho_vs_c": 5.5
+    },
+    "Tcl": {
+      "boundary_flip_sensitive": false,
+      "clbg_tasks": 0,
+      "decision": "low_expressiveness_below_050",
+      "expressiveness_7stratum": 0.422,
+      "overpayment_O_bits_v3": 4.5236,
+      "provenance_class": "C_imputed_class_median",
+      "v2_table4_arith_rho_vs_c": null,
+      "v3_geomean_rho_vs_c": 23.0
+    },
+    "Zig": {
+      "boundary_flip_sensitive": false,
+      "clbg_tasks": 0,
+      "decision": "selected23",
+      "expressiveness_7stratum": 0.711,
+      "overpayment_O_bits_v3": 0.9561,
+      "provenance_class": "C_imputed_class_median",
+      "v2_table4_arith_rho_vs_c": null,
+      "v3_geomean_rho_vs_c": 1.94
+    }
+  },
+  "clbg_restated_v3_rapl_measured_only_25": {
+    "Ada": {
+      "boundary_flip_sensitive": false,
+      "clbg_tasks": 9,
+      "decision": "selected23",
+      "expressiveness_7stratum": 0.778,
+      "overpayment_O_bits_v3": 0.7225,
+      "provenance_class": "A_restated_raw_rapl",
+      "v2_table4_arith_rho_vs_c": 1.7,
+      "v3_geomean_rho_vs_c": 1.65
+    },
+    "C": {
+      "boundary_flip_sensitive": false,
+      "clbg_tasks": 10,
+      "decision": "selected23",
+      "expressiveness_7stratum": 0.622,
+      "overpayment_O_bits_v3": 0.0,
+      "provenance_class": "A_restated_raw_rapl",
+      "v2_table4_arith_rho_vs_c": 1.0,
+      "v3_geomean_rho_vs_c": 1.0
+    },
+    "C#": {
+      "boundary_flip_sensitive": false,
+      "clbg_tasks": 10,
+      "decision": "selected23",
+      "expressiveness_7stratum": 0.8,
+      "overpayment_O_bits_v3": 1.516,
+      "provenance_class": "A_restated_raw_rapl",
+      "v2_table4_arith_rho_vs_c": 3.14,
+      "v3_geomean_rho_vs_c": 2.86
+    },
+    "C++": {
+      "boundary_flip_sensitive": false,
+      "clbg_tasks": 10,
+      "decision": "selected23",
+      "expressiveness_7stratum": 0.8,
+      "overpayment_O_bits_v3": 0.3785,
+      "provenance_class": "A_restated_raw_rapl",
+      "v2_table4_arith_rho_vs_c": 1.34,
+      "v3_geomean_rho_vs_c": 1.3
+    },
+    "Common Lisp": {
+      "boundary_flip_sensitive": false,
+      "clbg_tasks": 9,
+      "decision": "selected23",
+      "expressiveness_7stratum": 0.689,
+      "overpayment_O_bits_v3": 1.5607,
+      "provenance_class": "A_restated_raw_rapl",
+      "v2_table4_arith_rho_vs_c": 2.27,
+      "v3_geomean_rho_vs_c": 2.95
+    },
+    "Dart": {
+      "boundary_flip_sensitive": true,
+      "clbg_tasks": 9,
+      "decision": "demoted_past_rho4",
+      "expressiveness_7stratum": 0.711,
+      "overpayment_O_bits_v3": 2.1635,
+      "provenance_class": "A_restated_raw_rapl",
+      "v2_table4_arith_rho_vs_c": 3.83,
+      "v3_geomean_rho_vs_c": 4.48
+    },
+    "Erlang": {
+      "boundary_flip_sensitive": false,
+      "clbg_tasks": 9,
+      "decision": "demoted_past_rho4",
+      "expressiveness_7stratum": 0.711,
+      "overpayment_O_bits_v3": 4.6949,
+      "provenance_class": "A_restated_raw_rapl",
+      "v2_table4_arith_rho_vs_c": 42.23,
+      "v3_geomean_rho_vs_c": 25.9
+    },
+    "F#": {
+      "boundary_flip_sensitive": false,
+      "clbg_tasks": 9,
+      "decision": "selected23",
+      "expressiveness_7stratum": 0.756,
+      "overpayment_O_bits_v3": 1.4168,
+      "provenance_class": "A_restated_raw_rapl",
+      "v2_table4_arith_rho_vs_c": 4.13,
+      "v3_geomean_rho_vs_c": 2.67
+    },
+    "Fortran": {
+      "boundary_flip_sensitive": false,
+      "clbg_tasks": 9,
+      "decision": "selected23",
+      "expressiveness_7stratum": 0.578,
+      "overpayment_O_bits_v3": 0.9107,
+      "provenance_class": "A_restated_raw_rapl",
+      "v2_table4_arith_rho_vs_c": 2.52,
+      "v3_geomean_rho_vs_c": 1.88
+    },
+    "Go": {
+      "boundary_flip_sensitive": false,
+      "clbg_tasks": 10,
+      "decision": "selected23",
+      "expressiveness_7stratum": 0.733,
+      "overpayment_O_bits_v3": 1.2869,
+      "provenance_class": "A_restated_raw_rapl",
+      "v2_table4_arith_rho_vs_c": 3.23,
+      "v3_geomean_rho_vs_c": 2.44
+    },
+    "Haskell": {
+      "boundary_flip_sensitive": true,
+      "clbg_tasks": 9,
+      "decision": "selected23",
+      "expressiveness_7stratum": 0.8,
+      "overpayment_O_bits_v3": 1.9336,
+      "provenance_class": "A_restated_raw_rapl",
+      "v2_table4_arith_rho_vs_c": 3.1,
+      "v3_geomean_rho_vs_c": 3.82
+    },
+    "Java": {
+      "boundary_flip_sensitive": false,
+      "clbg_tasks": 10,
+      "decision": "selected23",
+      "expressiveness_7stratum": 0.756,
+      "overpayment_O_bits_v3": 0.9855,
+      "provenance_class": "B_aggregate_table4",
+      "v2_table4_arith_rho_vs_c": 1.98,
+      "v3_geomean_rho_vs_c": 1.98
+    },
+    "JavaScript": {
+      "boundary_flip_sensitive": true,
+      "clbg_tasks": 10,
+      "decision": "selected23",
+      "expressiveness_7stratum": 0.689,
+      "overpayment_O_bits_v3": 1.7049,
+      "provenance_class": "A_restated_raw_rapl",
+      "v2_table4_arith_rho_vs_c": 4.45,
+      "v3_geomean_rho_vs_c": 3.26
+    },
+    "Julia": {
+      "boundary_flip_sensitive": false,
+      "clbg_tasks": 9,
+      "decision": "selected23",
+      "expressiveness_7stratum": 0.711,
+      "overpayment_O_bits_v3": 0.8319,
+      "provenance_class": "A_restated_raw_rapl",
+      "v2_table4_arith_rho_vs_c": 1.82,
+      "v3_geomean_rho_vs_c": 1.78
+    },
+    "Lua": {
+      "boundary_flip_sensitive": false,
+      "clbg_tasks": 8,
+      "decision": "low_expressiveness_below_050",
+      "expressiveness_7stratum": 0.467,
+      "overpayment_O_bits_v3": 4.591,
+      "provenance_class": "A_restated_raw_rapl",
+      "v2_table4_arith_rho_vs_c": 45.98,
+      "v3_geomean_rho_vs_c": 24.1
+    },
+    "OCaml": {
+      "boundary_flip_sensitive": false,
+      "clbg_tasks": 9,
+      "decision": "selected23",
+      "expressiveness_7stratum": 0.778,
+      "overpayment_O_bits_v3": 1.3277,
+      "provenance_class": "A_restated_raw_rapl",
+      "v2_table4_arith_rho_vs_c": 2.4,
+      "v3_geomean_rho_vs_c": 2.51
+    },
+    "PHP": {
+      "boundary_flip_sensitive": false,
+      "clbg_tasks": 9,
+      "decision": "demoted_past_rho4",
+      "expressiveness_7stratum": 0.644,
+      "overpayment_O_bits_v3": 4.0875,
+      "provenance_class": "A_restated_raw_rapl",
+      "v2_table4_arith_rho_vs_c": 29.3,
+      "v3_geomean_rho_vs_c": 17.0
+    },
+    "Pascal": {
+      "boundary_flip_sensitive": false,
+      "clbg_tasks": 9,
+      "decision": "selected23",
+      "expressiveness_7stratum": 0.556,
+      "overpayment_O_bits_v3": 1.0704,
+      "provenance_class": "A_restated_raw_rapl",
+      "v2_table4_arith_rho_vs_c": 2.14,
+      "v3_geomean_rho_vs_c": 2.1
+    },
+    "Perl": {
+      "boundary_flip_sensitive": false,
+      "clbg_tasks": 8,
+      "decision": "demoted_past_rho4",
+      "expressiveness_7stratum": 0.6,
+      "overpayment_O_bits_v3": 4.858,
+      "provenance_class": "A_restated_raw_rapl",
+      "v2_table4_arith_rho_vs_c": 79.58,
+      "v3_geomean_rho_vs_c": 29.0
+    },
+    "Python": {
+      "boundary_flip_sensitive": false,
+      "clbg_tasks": 10,
+      "decision": "demoted_past_rho4",
+      "expressiveness_7stratum": 0.733,
+      "overpayment_O_bits_v3": 4.991,
+      "provenance_class": "A_restated_raw_rapl",
+      "v2_table4_arith_rho_vs_c": 75.88,
+      "v3_geomean_rho_vs_c": 31.8
+    },
+    "Racket": {
+      "boundary_flip_sensitive": false,
+      "clbg_tasks": 9,
+      "decision": "demoted_past_rho4",
+      "expressiveness_7stratum": 0.689,
+      "overpayment_O_bits_v3": 2.4594,
+      "provenance_class": "A_restated_raw_rapl",
+      "v2_table4_arith_rho_vs_c": 7.91,
+      "v3_geomean_rho_vs_c": 5.5
+    },
+    "Ruby": {
+      "boundary_flip_sensitive": false,
+      "clbg_tasks": 9,
+      "decision": "demoted_past_rho4",
+      "expressiveness_7stratum": 0.689,
+      "overpayment_O_bits_v3": 5.2365,
+      "provenance_class": "A_restated_raw_rapl",
+      "v2_table4_arith_rho_vs_c": 69.91,
+      "v3_geomean_rho_vs_c": 37.7
+    },
+    "Rust": {
+      "boundary_flip_sensitive": false,
+      "clbg_tasks": 10,
+      "decision": "selected23",
+      "expressiveness_7stratum": 0.867,
+      "overpayment_O_bits_v3": 0.0566,
+      "provenance_class": "A_restated_raw_rapl",
+      "v2_table4_arith_rho_vs_c": 1.03,
+      "v3_geomean_rho_vs_c": 1.04
+    },
+    "Swift": {
+      "boundary_flip_sensitive": false,
+      "clbg_tasks": 9,
+      "decision": "selected23",
+      "expressiveness_7stratum": 0.822,
+      "overpayment_O_bits_v3": 1.189,
+      "provenance_class": "A_restated_raw_rapl",
+      "v2_table4_arith_rho_vs_c": 2.79,
+      "v3_geomean_rho_vs_c": 2.28
+    },
+    "TypeScript": {
+      "boundary_flip_sensitive": true,
+      "clbg_tasks": 6,
+      "decision": "selected23",
+      "expressiveness_7stratum": 0.778,
+      "overpayment_O_bits_v3": 1.903,
+      "provenance_class": "A_restated_raw_rapl",
+      "v2_table4_arith_rho_vs_c": 21.5,
+      "v3_geomean_rho_vs_c": 3.74
+    }
+  },
+  "declared_reference_temp_k": 300.0,
+  "inline_dc_shunt_measured_j_anchors": {
+    "cold_repo_form_jepa_synthesis_net_j": 0.357259,
+    "g0_form_lookup_net_nj": 9.17,
+    "g0_landauer_multiples_300k": 3194009056078.0,
+    "host": "Jetson AGX Thor",
+    "meter": "TI INA3221 3-rail DC shunt (VDD_GPU / VDD_CPU_SOC_MSS / VIN_SYS_5V0; never summed with carrier INA238)",
+    "tier6_lut_dreaming_net_nj": 28.98
+  },
+  "landauer_floor_j_per_bit_300k": 2.871e-21,
+  "meter_separation_invariant": "measured_j (inline DC rail shunt), reported_j (RAPL / macmon IOReport), est_j (Horowitz analytical), and Class-C sibling imputations are stored in disjoint tables and NEVER summed or mixed.",
+  "on_chip_counter_reported_j_pilots": {
+    "djc_asus_rog_rapl": "energy-receipts/djc-asus-rog-rapl-pilot.json",
+    "m5_max_macmon": "energy-receipts/m5-max-macmon-pilot.json"
+  },
+  "pinned_date": "2026-12-02",
+  "track": "S16",
+  "two_factor_decomposition_samples": [
+    {
+      "implied_rho": 1.0,
+      "lambda_I_insn_ratio": 1.0,
+      "language": "C",
+      "sigma_runtime_ratio": 1.0
+    },
+    {
+      "implied_rho": 1.04,
+      "lambda_I_insn_ratio": 1.3,
+      "language": "Rust",
+      "sigma_runtime_ratio": 0.8
+    },
+    {
+      "implied_rho": 2.45,
+      "lambda_I_insn_ratio": 1.63,
+      "language": "Go",
+      "sigma_runtime_ratio": 1.5
+    },
+    {
+      "implied_rho": 3.28,
+      "lambda_I_insn_ratio": 5.37,
+      "language": "JavaScript",
+      "sigma_runtime_ratio": 0.61
+    },
+    {
+      "implied_rho": 25.87,
+      "lambda_I_insn_ratio": 9.8,
+      "language": "Erlang",
+      "sigma_runtime_ratio": 2.64
+    },
+    {
+      "implied_rho": 24.0,
+      "lambda_I_insn_ratio": 40.0,
+      "language": "Lua",
+      "sigma_runtime_ratio": 0.6
+    },
+    {
+      "implied_rho": 37.44,
+      "lambda_I_insn_ratio": 72.0,
+      "language": "Ruby",
+      "sigma_runtime_ratio": 0.52
+    },
+    {
+      "implied_rho": 32.12,
+      "lambda_I_insn_ratio": 73.0,
+      "language": "Python",
+      "sigma_runtime_ratio": 0.44
+    }
+  ]
+}

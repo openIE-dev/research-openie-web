@@ -1,0 +1,91 @@
+{
+  "floor": {
+    "citations": [
+      "Hopfield 1982",
+      "Inagaki et al. 2016"
+    ],
+    "core_claim": "Computation as physical relaxation into low-energy attractors of a programmed Hamiltonian H(x); adds 'settle' beside 'step', shifting Landauer erasure to terminal readout.",
+    "discrete_assumed": false,
+    "floor_id": "energy-landscape",
+    "label": "Energy-Landscape Relaxation Floor (Hopfield 1982 / Ising 2016)",
+    "omitted_or_global_encodings": [],
+    "primitive_count_expressiveness_only": 9,
+    "primitive_count_with_energy_kap4": 10,
+    "primitives": [
+      {
+        "id": "energy_barrier_branch",
+        "reason": "Attractor basin selection / bifurcation.",
+        "status": "derived",
+        "stratum": "control"
+      },
+      {
+        "id": "settle_relaxation",
+        "reason": "Physical relaxation dx/dt = -grad H(x) + noise to local/global minimum; coexists with outer 'step'.",
+        "status": "derived_landscape",
+        "stratum": "control"
+      },
+      {
+        "id": "outer_epoch_step",
+        "reason": "Multi-stage schedule / annealing coupling updates across settles.",
+        "status": "derived",
+        "stratum": "control"
+      },
+      {
+        "id": "hamiltonian_coupling_operator",
+        "reason": "Composable quadratic/higher-order coupling graph (J_ij, h_i).",
+        "status": "derived",
+        "stratum": "data"
+      },
+      {
+        "id": "spin_or_phase_state_field",
+        "reason": "Continuous amplitude/phase state evolving before readout.",
+        "status": "derived",
+        "stratum": "state"
+      },
+      {
+        "id": "readout_threshold_erase",
+        "reason": "Terminal bistable latch quantization where irreversible bit erasure is paid.",
+        "status": "derived_thermodynamic",
+        "stratum": "state"
+      },
+      {
+        "id": "coupled_field_parallelism",
+        "reason": "All coupled degrees of freedom relax simultaneously via physical dynamics.",
+        "status": "native_merged",
+        "stratum": "concurrency"
+      },
+      {
+        "id": "boundary_clamp_channel",
+        "reason": "Clamping input spins/potentials and reading terminal attractors.",
+        "status": "derived",
+        "stratum": "concurrency"
+      },
+      {
+        "id": "sealed_sub_hamiltonian_interface",
+        "reason": "Spectral/coupling margin contract enabling modular composition without basin destruction.",
+        "status": "derived",
+        "stratum": "interface"
+      },
+      {
+        "id": "spectral_gap_or_objective_bound",
+        "reason": "Energy-gap / convergence witness.",
+        "status": "candidate",
+        "stratum": "verification"
+      }
+    ],
+    "status": "non_discrete_validation_floor_s21",
+    "turing_survival_verdict": "replaces_inner_search_loops_with_settle_keeps_outer_composition"
+  },
+  "formula": "L*_phi = argmin_{C <= U} Lambda(C) s.t. cover(C) = S, Floor_phi(C), forall c in C: Indep(c, C)",
+  "pinned_date": "2026-12-02",
+  "strata_S": [
+    "control",
+    "state",
+    "data",
+    "concurrency",
+    "capability",
+    "interface",
+    "verification"
+  ],
+  "track": "S1"
+}

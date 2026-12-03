@@ -1,0 +1,135 @@
+{
+  "converged_core_count_5_of_5": 7,
+  "irs_compared": [
+    "LLVM IR 19",
+    "MLIR Core Dialects",
+    "WebAssembly 2.0",
+    "Khronos SPIR-V 1.6",
+    "Linux eBPF (RFC 9669)"
+  ],
+  "pinned_date": "2026-12-02",
+  "rows": [
+    {
+      "converged_5_of_5": true,
+      "deliberate_omissions_or_notes": "Universal across all 5 IRs; hardware-invariant conditional selection.",
+      "ebpf_rfc9669": "BPF_JMP (JEQ/JGT/JSET)",
+      "l_star_primitive": "guarded_choice",
+      "llvm_ir_19": "br i1 / switch / select",
+      "mlir_core": "scf.if / cf.cond_br / arith.select",
+      "spirv_1_6": "OpBranchConditional / OpSwitch / OpSelect",
+      "stratum": "control",
+      "wasm_2_0": "if..else / br_if / br_table / select"
+    },
+    {
+      "converged_5_of_5": true,
+      "deliberate_omissions_or_notes": "Crucial S11 evidence: Linux eBPF deliberately forbids unbounded Turing loops in-kernel while retaining bounded iteration, proving shipped systems separate finite-state iteration from Turing unboundedness.",
+      "ebpf_rfc9669": "verifier-bounded loop / bpf_loop helper (unbounded rejected)",
+      "l_star_primitive": "reactive_time_loop",
+      "llvm_ir_19": "back-edge br + phi",
+      "mlir_core": "scf.while / scf.for / cf.br",
+      "spirv_1_6": "OpLoopMerge + back-edge",
+      "stratum": "control",
+      "wasm_2_0": "loop + br / br_if"
+    },
+    {
+      "converged_5_of_5": false,
+      "deliberate_omissions_or_notes": "Present on general-purpose CPU/VM IRs as split exception+coroutine machinery; absent on GPU/kernel IRs.",
+      "ebpf_rfc9669": "absent (bpf_exit / tail_call bounded)",
+      "l_star_primitive": "effect_handler_delimited",
+      "llvm_ir_19": "invoke / landingpad / coro.* intrinsics",
+      "mlir_core": "async.execute / cf.assert (no unified handler op)",
+      "spirv_1_6": "absent (structured shader/kernel execution only)",
+      "stratum": "control",
+      "wasm_2_0": "exception-handling + stack-switching (wasmfx proposal)"
+    },
+    {
+      "converged_5_of_5": true,
+      "deliberate_omissions_or_notes": "All 5 IRs provide parameterized callable abstraction; lexical environment capture is lowered into explicit product+pointer.",
+      "ebpf_rfc9669": "BPF-to-BPF subprog call + bpf_tail_call",
+      "l_star_primitive": "lambda_abstraction",
+      "llvm_ir_19": "define + function ptr (closure env lowered to struct)",
+      "mlir_core": "func.func / func.call_indirect",
+      "spirv_1_6": "OpFunction + OpFunctionCall",
+      "stratum": "data",
+      "wasm_2_0": "func + call_indirect / funcref"
+    },
+    {
+      "converged_5_of_5": true,
+      "deliberate_omissions_or_notes": "Every machine IR materializes native product/aggregate layouts rather than Church encodings because pointer-free layout saves >2.7x-7.1x energy.",
+      "ebpf_rfc9669": "BTF struct / union / array layouts",
+      "l_star_primitive": "algebraic_product_sum_recursive",
+      "llvm_ir_19": "{ T1, T2 } / [N x T] / <N x T> (tagged union manual)",
+      "mlir_core": "tuple / tensor / memref / dialect ADTs",
+      "spirv_1_6": "OpTypeStruct / OpTypeArray / OpTypeVector",
+      "stratum": "data",
+      "wasm_2_0": "WasmGC struct / array / i31ref + value tuples"
+    },
+    {
+      "converged_5_of_5": true,
+      "deliberate_omissions_or_notes": "Explicit mutable state cells appear in 5/5 IRs alongside SSA value edges.",
+      "ebpf_rfc9669": "stack load/store + bpf_map_lookup/update_elem",
+      "l_star_primitive": "reference_cell_explicit_state",
+      "llvm_ir_19": "alloca / load / store / atomicrmw",
+      "mlir_core": "memref.load / memref.store",
+      "spirv_1_6": "OpVariable / OpLoad / OpStore",
+      "stratum": "state",
+      "wasm_2_0": "local.set / global.set / i32.load / i32.store"
+    },
+    {
+      "converged_5_of_5": true,
+      "deliberate_omissions_or_notes": "First-class in MLIR and SPIR-V; split between atomics + host/OS interaction in LLVM, Wasm, and eBPF.",
+      "ebpf_rfc9669": "per-CPU map concurrency + bpf_spin_lock",
+      "l_star_primitive": "parallel_composition",
+      "llvm_ir_19": "atomic fences / thread intrinsics (OS/runtime spawn)",
+      "mlir_core": "scf.forall / gpu.launch / async.execute",
+      "spirv_1_6": "ExecutionModel workgroup/invocation + OpControlBarrier",
+      "stratum": "concurrency",
+      "wasm_2_0": "threads shared memory + atomic.notify/wait (host spawn)"
+    },
+    {
+      "converged_5_of_5": true,
+      "deliberate_omissions_or_notes": "Every IR separates internal state from explicit environment/channel boundary ports.",
+      "ebpf_rfc9669": "BPF ringbuf / perf_event_output / kfunc helpers",
+      "l_star_primitive": "channel_interaction",
+      "llvm_ir_19": "external call / volatile MMIO / fence",
+      "mlir_core": "memref.dma_start / async.token / stream dialect",
+      "spirv_1_6": "OpTypePipe / descriptor bindings / subgroup shuffle",
+      "stratum": "concurrency",
+      "wasm_2_0": "host imports / Component Model canonical ABI"
+    },
+    {
+      "converged_5_of_5": false,
+      "deliberate_omissions_or_notes": "Sandboxed IRs (Wasm, SPIR-V, eBPF) eliminate ambient authority structurally, supporting S1's hypothesis that capability can be a restriction (0 extra ops) or handle discipline.",
+      "ebpf_rfc9669": "verifier-tracked trusted ptr_to_btf_id / map fd tokens",
+      "l_star_primitive": "capability_authority_token",
+      "llvm_ir_19": "absent in stock LLVM (CHERI addrspace(200) extension only)",
+      "mlir_core": "absent in core dialects",
+      "spirv_1_6": "descriptor set bindings (no arbitrary pointer deref by default)",
+      "stratum": "capability",
+      "wasm_2_0": "module import sandboxing (no ambient syscall table!)"
+    },
+    {
+      "converged_5_of_5": false,
+      "deliberate_omissions_or_notes": "Confirms S11 blind spot: low-level IRs erase existential sealing after front-end typechecking unless targeting multi-language sandboxes (Wasm Component Model).",
+      "ebpf_rfc9669": "BTF-typed extern kfuncs",
+      "l_star_primitive": "abstract_existential_type",
+      "llvm_ir_19": "opaque ptr (types erased at link boundary)",
+      "mlir_core": "dialect opaque types / symbol visibility",
+      "spirv_1_6": "OpTypeOpaque / linkage attributes",
+      "stratum": "interface",
+      "wasm_2_0": "Component Model wit interface / externref"
+    },
+    {
+      "converged_5_of_5": false,
+      "deliberate_omissions_or_notes": "eBPF and Wasm bake decidable verification into bytecode admission; LLVM drops source refinements to optional hints.",
+      "ebpf_rfc9669": "mandatory in-kernel abstract-interpretation verifier (range/null/bounds)",
+      "l_star_primitive": "refinement_or_proposition_type",
+      "llvm_ir_19": "assume / nonnull / range metadata (advisory, droppable)",
+      "mlir_core": "cf.assert / presburger affine constraints",
+      "spirv_1_6": "spirv-val structural + layout rules",
+      "stratum": "verification",
+      "wasm_2_0": "structural stack+memory bounds validation"
+    }
+  ],
+  "track": "S11"
+}

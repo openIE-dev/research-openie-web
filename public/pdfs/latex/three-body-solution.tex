@@ -1,0 +1,1361 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+\documentclass[
+  10pt,
+]{article}
+\usepackage{xcolor}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{longtable,booktabs,array}
+\usepackage{caption}
+\captionsetup[table]{skip=6pt}
+\newcounter{none} % for unnumbered tables
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage{fontspec}
+\setmainfont{STIX Two Text}
+\setmonofont{Menlo}[Scale=0.85]
+\usepackage{xeCJK}
+\setCJKmainfont{Songti SC}
+\usepackage{microtype}
+\usepackage{etoolbox}
+\AtBeginEnvironment{longtable}{\footnotesize}
+\usepackage{xurl}
+\setlength{\emergencystretch}{3em}
+\sloppy
+\setCJKmonofont{Songti SC}
+\usepackage{unicode-math}
+\setmathfont{STIX Two Math}
+\usepackage{newunicodechar}
+\newunicodechar{→}{\ensuremath{\rightarrow}}
+\newunicodechar{∎}{\ensuremath{\blacksquare}}
+\newunicodechar{≠}{\ensuremath{\neq}}
+\newunicodechar{≈}{\ensuremath{\approx}}
+\newunicodechar{↔}{\ensuremath{\leftrightarrow}}
+\newunicodechar{≪}{\ensuremath{\ll}}
+\newunicodechar{↛}{\ensuremath{\nrightarrow}}
+\newunicodechar{・}{\textperiodcentered}
+\newunicodechar{⇒}{\ensuremath{\Rightarrow}}
+\newunicodechar{∪}{\ensuremath{\cup}}
+\newunicodechar{≥}{\ensuremath{\geq}}
+\newunicodechar{≤}{\ensuremath{\leq}}
+\newunicodechar{⟨}{\ensuremath{\langle}}
+\newunicodechar{⟩}{\ensuremath{\rangle}}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+% fallback for those not using the hyperref driver hyperxmp:
+\makeatletter
+\@ifundefined{xmpquote}{\newcommand{\xmpquote}[1]{#1}}{}
+\makeatother
+\hypersetup{
+  pdftitle={The Three-Body Solution},
+  pdfauthor={David Charlot, Open Interface Engineering},
+  colorlinks=true,
+  linkcolor={blue},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={blue},
+  pdfcreator={LaTeX via pandoc}}
+
+\title{The Three-Body Solution}
+\author{David Charlot, Open Interface Engineering}
+\date{2 December 2026. HTML:
+https://research.openie.dev/papers/three-body-solution/}
+
+\begin{document}
+\maketitle
+
+{
+\setcounter{tocdepth}{2}
+\tableofcontents
+}
+\emph{\{\{revision\}\}. Sequel to
+\href{https://research.openie.dev/papers/three-body/}{The Pursuit of AGI
+Resolves the Three-Body Problem in Computing}.}
+
+\subsection{Abstract}\label{abstract}
+
+The predecessor paper,
+\href{https://research.openie.dev/papers/three-body/}{\emph{The Pursuit
+of AGI Resolves the Three-Body Problem in Computing}} {[}1{]}, located
+computing failures at unexamined handoffs between roles. This paper
+turns that diagnosis into an engineering prescription. Computing is a
+directed cycle rather than a static stack: theory proposes, language
+encodes, and hardware constrains-and-selects, returning what
+survived---and what silicon refused to build---as revised theory.
+Hardware is an active agent with its own physical constraints and
+commercial incentives, not a passive floor. The three bodies of the
+prescription are \textbf{people} (intent and domain models),
+\textbf{software} (languages as encoded theory), and \textbf{hardware}
+(compute fabric that constrains and selects). Three failure modes sit on
+the three interfaces between them: the \textbf{intent-language gap}, the
+\textbf{language-fabric gap}, and the \textbf{market-selection gap}, in
+which vendors fund the thin slice of the primitive tensor that already
+has a customer base (today, dense matrix multiplication for deep
+learning) while leaving thermodynamically superior primitives unbuilt.
+Two open instruments measure the cycle without acting as exclusionary
+walls: \href{https://research.openie.dev/constellation/}{The Language
+Constellation} (\texttt{411} normalized grammars across \texttt{12,117}
+catalogued languages, deriving core construct sets via a
+frequency-threshold function
+\(N_{\text{core}}(\theta, \gamma, \mathcal{S})\) over an \(N = 64\)
+orthogonal generator nucleus under test) and
+\href{https://compute.openie.dev/stack}{The Periodic Stack}
+(\texttt{265} irreducible computational primitives across \texttt{34}
+algebraic families, of which \texttt{33} cells have shipping dedicated
+silicon and \texttt{232} remain open hardware gaps). Expressiveness,
+Landauer-normalized efficacy, and redundancy operate as diagnostic
+instruments rather than admission gates. Completeness of primitives in
+computable hardware forms a structural moat: whoever closes the
+\texttt{232} gaps wins downstream computation in joules to completion.
+Six pre-registered falsifiers (\texttt{TBS-F1} to \texttt{TBS-F6}) and
+four open theoretical questions bound every claim.
+
+\textbf{In plain words}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Our first three-body paper showed \emph{where} big computer failures
+  start: at the unwritten guesses between teams and layers. This sequel
+  states \emph{what to build} to fix the loop.
+\item
+  Computer chips are not neutral background plumbing. Chip makers build
+  what already sells in volume---right now, matrix math for neural
+  networks---and leave \texttt{232} out of \texttt{265} basic computing
+  building blocks without dedicated hardware. What gets built in silicon
+  then limits what software and researchers try next.
+\item
+  By measuring languages with the Constellation, mapping missing chip
+  operations with the Periodic Stack, checking every handoff
+  automatically, and pricing work in joules and Landauer units, each
+  turn of the loop gets tighter---and whoever builds hardware for the
+  missing building blocks wins on energy and speed.
+\end{enumerate}
+
+\subsection{1. From diagnosis to
+prescription}\label{from-diagnosis-to-prescription}
+
+The predecessor study {[}1{]} established a structural diagnosis: when
+internally coherent participants---theorists, makers, and
+users---exchange specifications, binaries, and operational feedback
+across unexamined boundaries, small mismatches in units, numeric
+envelopes, or instruction contracts propagate upward through every
+consuming layer (Mars Climate Orbiter {[}2{]}; Ariane 5 Flight 501
+{[}3{]}; Hyrum's observation {[}4{]}; leaky abstractions {[}5{]};
+requirements-domain gaps {[}6{]}). Drawing on organizational mirroring
+{[}7{]}, information-hiding design rules {[}8{]}, and Lagrange's
+co-rotating three-body equilibria {[}9, 10{]}, that paper showed that
+checking every boundary predicate confines corrections to the level
+where they are made
+(\href{https://research.openie.dev/papers/three-body/}{\texttt{/papers/three-body/}},
+Propositions 1 to 5).
+
+Diagnosis alone does not tell an engineering group what to build when
+the underlying compute substrate is itself moving. Treating computing as
+three stacked layers leaves out the return edge that closes the loop. In
+practice, computing operates as a \textbf{directed cycle}:
+
+\[\text{Theory proposes} \;\longrightarrow\; \text{Language encodes} \;\longrightarrow\; \text{Hardware constrains-and-selects} \;\longrightarrow\; \text{Revised theory.}\]
+
+Hardware is not a fixed floor waiting passively underneath software.
+Through both physical limits and commercial capital allocation, silicon
+selects which abstractions run cheaply and which starve---a mechanism
+Hooker named the \emph{hardware lottery} {[}11{]}. Those selections feed
+straight back into what theorists propose next. Keeping the Lagrange
+station-keeping image from {[}1{]}, dynamic stability belongs to the
+relations among all three bodies held inside a shared, continuously
+checked frame. The prescription developed across
+\href{https://research.openie.dev/papers/three-body-solution/\#2-the-three-bodies-redefined}{Section
+2},
+\href{https://research.openie.dev/papers/three-body-solution/\#3-the-directed-cycle-and-the-ratchet}{Section
+3},
+\href{https://research.openie.dev/papers/three-body-solution/\#4-three-failure-modes-one-per-interface}{Section
+4},
+\href{https://research.openie.dev/papers/three-body-solution/\#5-the-constellation-as-the-map}{Section
+5},
+\href{https://research.openie.dev/papers/three-body-solution/\#6-expressiveness-efficacy-and-redundancy-as-measuring-tools}{Section
+6},
+\href{https://research.openie.dev/papers/three-body-solution/\#7-hardware-as-an-agent-constrains-and-selects}{Section
+7},
+\href{https://research.openie.dev/papers/three-body-solution/\#8-closing-all-three-gaps-completeness-as-a-moat}{Section
+8},
+\href{https://research.openie.dev/papers/three-body-solution/\#9-conclusion}{Section
+9}, and
+\href{https://research.openie.dev/papers/three-body-solution/\#10-open-questions-and-falsifiers}{Section
+10} closes all three edges of that cycle, including the market-selection
+edge between silicon and mathematics.
+
+\includegraphics[width=0.95\linewidth,height=\textheight,keepaspectratio]{fig/directed-cycle-ratchet.png}
+
+\emph{Figure 1. The Three-Body Solution as a directed cycle and
+station-keeping ratchet. People propose intent and formal models;
+Software encodes theory as structured language projections; Hardware
+constrains physically and selects commercially, returning surviving runs
+and missing-cell refusals to revise theory. Dashed red boxes name the
+three interface failure modes; the center frame names the measuring
+instruments.}
+
+\subsection{2. The three bodies,
+redefined}\label{the-three-bodies-redefined}
+
+To move from organizational failure analysis to buildable instruments,
+we redefine the three bodies around the concrete artifacts that carry
+computation: \textbf{people}, \textbf{software} (languages as encoded
+theory), and \textbf{hardware} (compute fabric that constrains and
+selects). The mapping back to the predecessor's role-based bodies
+(\emph{theorists}, \emph{makers}, \emph{users} {[}1{]}) is informative
+precisely where it is \textbf{not one-to-one}:
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Redefined body in this prescription
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Core artifact \& agency
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Relation to predecessor's \emph{Theorists / Makers / Users} {[}1{]}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Where the mapping is not one-to-one
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{1. People} & Human and agent principals holding domain intent,
+mathematical models, safety envelopes, and task goals & Spans
+\emph{Theorists} (originating models) and \emph{Users} (originating
+tasks and observing field outcomes) & One person or autonomous agent
+routinely alternates between specifying a model and consuming its output
+within minutes; intent lives here before formal encoding \\
+\textbf{2. Software (Languages as Encoded Theory)} & Formal grammars,
+type/effect calculi, canonical intermediate forms, and lowering
+compilers & Encodes \emph{Theorist} mathematics into executable notation
+built and maintained by software \emph{Makers} & A programming language
+is neither pure human prose nor bare silicon; it is Frozen Theory acting
+as a communication channel {[}12{]} from high-entropy intent to
+deterministic state transitions \\
+\textbf{3. Hardware (Constraining \& Selecting Fabric)} & Transistors,
+clocks, memory hierarchies, specialized datapaths, and vendor product
+roadmaps & Built by silicon \emph{Makers}, operated under physical
+envelopes by \emph{Users}, and shaping \emph{Theorist} agendas {[}11{]}
+& The predecessor treated hardware briefly as ``a set of interfaces to
+be made explicit.'' Here hardware is a full third body whose
+thermodynamic floor and vendor selection actively filter the other
+two \\
+\end{longtable}
+}
+
+Each directed edge in
+\href{https://research.openie.dev/papers/three-body-solution/\#1-from-diagnosis-to-prescription}{Figure
+1} is an operational interface:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Intent \(\to\) Language (\texttt{People} \(\to\)
+  \texttt{Software}):} Domain requirements, physical units, and
+  invariants are projected into a codifiable grammar and semantic
+  nucleus.
+\item
+  \textbf{Language \(\to\) Fabric (\texttt{Software} \(\to\)
+  \texttt{Hardware}):} Structured terms are lowered across an
+  instruction-set, memory-ordering, or configurable-logic contract onto
+  physical switches.
+\item
+  \textbf{Fabric \(\to\) Theory (\texttt{Hardware} \(\to\)
+  \texttt{People}):} What silicon executes cheaply---and what it refuses
+  to implement or prices out of reach---returns to human and machine
+  theorists as empirical cost signals, reshaping which algorithms appear
+  viable {[}11{]}.
+\end{enumerate}
+
+\subsection{3. The directed cycle and the
+ratchet}\label{the-directed-cycle-and-the-ratchet}
+
+Let \(s_k = (\mathcal{A}_k, \mathcal{G}_k, \mathcal{C}_k)\) denote the
+state of a computing ecosystem at cycle pass \(k\), where
+\(\mathcal{A}_k\) is the set of interface assumptions across the three
+edges, \(\mathcal{G}_k \subseteq \{1, \dots, 265\}\) is the subset of
+irreducible computational primitives realized in verified hardware or
+constant-time lookup fabric, and \(\mathcal{C}_k\) is the
+content-addressed catalog of verified software molecules with
+provenance-labeled energy receipts.
+
+On pass \(k \to k+1\), theory proposes candidate abstractions, language
+encodes them into structured terms, and hardware applies a compound
+survival filter
+
+\[\Phi_{\text{hw}} = \Phi_{\text{phys}} \cap \Phi_{\text{mkt}},\]
+
+where \(\Phi_{\text{phys}}\) enforces physical conservation, timing
+closure, and Landauer's erasure bound (\(E_L = k_B T \ln 2\) per
+irreversible bit erased at temperature \(T\) {[}13, 14{]}), while
+\(\Phi_{\text{mkt}}\) reflects which datapaths vendors choose to tape
+out and ship. Left uninstrumented, \(\Phi_{\text{mkt}}\) silently
+discards mathematically valid, low-energy designs simply because
+incumbent hardware lacks native support for their primitives.
+
+When all three interfaces are instrumented, each pass operates instead
+as a \textbf{monotone station-keeping ratchet}
+\(\mathcal{R}(s_k) = s_{k+1}\), analogous to the non-regression quorum
+ratchets analyzed in
+\href{https://research.openie.dev/papers/communication-avalanche/}{\texttt{/papers/communication-avalanche/}}
+{[}15{]}.
+
+\textbf{Definition 1 (one turn of the ratchet).} A cycle transition
+\(s_k \to s_{k+1}\) constitutes one tightening turn of the ratchet on a
+fixed task benchmark \(\mathcal{T}\) if all three measurable conditions
+hold simultaneously:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Fewer unchecked assumptions:} The fraction of unexamined
+  interface predicates
+  \(u(s_k) = |\mathcal{A}_k^{\text{unexamined}}| / |\mathcal{A}_k|\)
+  falls (\(u(s_{k+1}) \le u(s_k)\)), while previously verified canonical
+  molecules and mutant-kill certificates never regress
+  (\(\mathcal{C}_k^{\text{verified}} \subseteq \mathcal{C}_{k+1}^{\text{verified}}\)).
+\item
+  \textbf{Greater primitive completeness:} Occupied and verified
+  primitive cells across the substrate inventory do not shrink
+  (\(|\mathcal{G}_{k+1}| \ge |\mathcal{G}_k|\)), with newly closed gap
+  cells explicitly registered.
+\item
+  \textbf{Lower joules to completion:} On tasks \(t \in \mathcal{T}\) at
+  matched correctness and identical telemetry class
+  (\texttt{measured\_j} compared only with \texttt{measured\_j} on the
+  same rail; \texttt{reported\_j} only with \texttt{reported\_j}),
+  energy to completion \(J_{k+1}(t) \le J_k(t)\), with strict inequality
+  on at least one task or interface.
+\end{enumerate}
+
+\textbf{Approaching Turing completeness from total step forms.} A subtle
+theoretical tension arises when we state that the ratchet tightens
+\emph{toward Turing completeness}: in the Reality Code Engine
+(\href{https://research.openie.dev/papers/rce/}{\texttt{/papers/rce/}}
+{[}16{]}), a canonical \texttt{Form} \(P = (S, E, \delta, D, \lambda)\)
+requires total, terminating single-step transitions
+\(\delta : S \times E \to S\) and deliberately adds zero unguarded
+divergence so that equivalence and boundary predicates stay decidable.
+In this paper, ``ratcheting toward Turing completeness'' means
+\textbf{monotonically expanding the fuel-indexed family of total,
+replay-verified step transitions and hardware primitives} (\texttt{C2}
+explicit clock/fuel variants over arbitrary bounded horizons
+\(B \in \mathbb{N}\)), closing expressive and substrate gaps so any
+computable trace of bounded physical budget \(J_{\max} < \infty\) is
+realizable without re-introducing unverified non-termination inside a
+single step. How fuel-indexed totality and unbounded Turing universality
+relate in the infinite-budget limit remains an explicit open question in
+\href{https://research.openie.dev/papers/three-body-solution/\#10-open-questions-and-falsifiers}{Section
+10}.
+
+\subsection{4. Three failure modes, one per
+interface}\label{three-failure-modes-one-per-interface}
+
+Coupled open parameters (changing environments, evolving workloads,
+shifting hardware targets) and closed parameters (frozen binary
+contracts, baked-in unit conventions, rigid silicon masks) make the
+three-body loop brittle. Pursuing artificial general intelligence
+(AGI)---defined operational-wide across diverse environments and
+capability levels {[}17, 18{]}---demands generality across all three
+bodies simultaneously, guaranteeing collision with every unexamined
+mismatch
+(\href{https://research.openie.dev/papers/three-body/}{\texttt{/papers/three-body/}},
+Proposition 4 {[}1{]}). Writing each exposed mismatch as a
+machine-evaluated predicate isolates three distinct failure modes, one
+per edge of
+\href{https://research.openie.dev/papers/three-body-solution/\#1-from-diagnosis-to-prescription}{Figure
+1}:
+
+\subsubsection{\texorpdfstring{4.1 Intent-language gap (People
+\(\leftrightarrow\)
+Software)}{4.1 Intent-language gap (People \textbackslash leftrightarrow Software)}}\label{intent-language-gap-people-leftrightarrow-software}
+
+The \textbf{intent-language gap} comprises unwritten assumptions between
+what a human or agent principal meant in the physical or mathematical
+domain and what the chosen programming language explicitly represents
+and checks. It unifies the predecessor's theorist-to-maker and
+user-to-theorist failures: omitted physical units (\texttt{lbf·s} versus
+\texttt{N·s} in Mars Climate Orbiter {[}2{]}), unstated environmental
+invariants {[}6{]}, and \textbf{library-hidden semantics}. Empirical
+analysis across \texttt{240} programming-language grammars and
+\texttt{37}-language usage corpora
+(\href{https://research.openie.dev/papers/three-body-solution/\#5-the-constellation-as-the-map}{Section
+5}) reveals that concurrency and verification occupy
+\texttt{\textless{}\ 0.5\%} of structural syntax nodes
+(\texttt{0.06\%–0.10\%} and \texttt{0.14\%–0.50\%} respectively) because
+mainstream languages bury them inside untyped library calls
+(\texttt{spawn}, \texttt{lock}, \texttt{assert}). Surface parsing sees
+an ordinary function call while the concurrency or safety obligation
+crosses unspoken.
+
+\subsubsection{\texorpdfstring{4.2 Language-fabric gap (Software
+\(\leftrightarrow\)
+Hardware)}{4.2 Language-fabric gap (Software \textbackslash leftrightarrow Hardware)}}\label{language-fabric-gap-software-leftrightarrow-hardware}
+
+The \textbf{language-fabric gap} comprises unwritten assumptions between
+a language's abstract execution contract and what the target compiler
+and silicon fabric actually perform. It encompasses silent integer
+overflow across trajectory envelopes (Ariane 5 {[}3{]}), instruction-set
+contract revisions and translation-layer sunsets (RISC-V extension
+profiles {[}19{]}; binary translation lifecycles {[}1{]}),
+non-associative floating-point reductions across thread schedules, and
+\textbf{non-homomorphic projection drift}. When canonical multi-stratum
+software molecules are projected into legacy surface code and lifted
+back by heuristic keyword matchers rather than structure-preserving
+port-and-effect tables, spurious capability bits appear and declared
+invariants drop (\texttt{0\ /\ 24} exact footprint round-trips under
+naive concatenation probes before homomorphic tree-sitter lifting).
+Closing this edge requires both compositional port-and-effect typing and
+authoritative ISA lowering verification of the kind demonstrated for
+\texttt{10,807} verified Cranelift AArch64 paths in \emph{Arrival}
+{[}20{]}.
+
+\subsubsection{\texorpdfstring{4.3 Market-selection gap (Hardware
+\(\leftrightarrow\)
+Mathematics)}{4.3 Market-selection gap (Hardware \textbackslash leftrightarrow Mathematics)}}\label{market-selection-gap-hardware-leftrightarrow-mathematics}
+
+The \textbf{market-selection gap} sits on the return edge from hardware
+to mathematical theory---a third failure mode that the predecessor paper
+did not name. Silicon vendors do not sample the tensor of mathematical
+primitives uniformly; they allocate mask budgets, packaging, and
+compiler teams to the narrow slice that already commands mass commercial
+demand. Today that slice is dense low-precision matrix multiplication
+(\texttt{GEMM}) for autoregressive neural workloads.
+
+The remaining \texttt{232} primitive cells of the \texttt{265}-op
+Periodic Stack---reversible permutations, exact Kulisch
+superaccumulators, content-addressed \texttt{LUT6} routing banks,
+lattice/poset joins, bounded capability tags, and deterministic dataflow
+barriers---remain unbuilt in commodity silicon, even where their
+thermodynamic floor approaches zero bit erasure. Researchers then
+benchmark new theories on \texttt{GEMM}-optimized GPUs, observe poor
+wall-clock speed on unaccelerated structural algorithms, and mistakenly
+conclude that stochastic dense-matrix models are mathematically superior
+to exact symbolic or lookup formulations {[}11{]}. Market popularity
+masquerades as fundamental computational optimality.
+
+\subsection{5. The Constellation as the
+map}\label{the-constellation-as-the-map}
+
+Mapping the path from
+\texttt{human\ intent\ →\ codifiable\ language\ →\ computable\ fabric}
+requires an empirical cartography rather than anecdotal language
+advocacy. \href{https://research.openie.dev/constellation/}{The Language
+Constellation} provides that map using five explicit components: a
+\texttt{12,117}-language catalog, normalized Tree-sitter and
+compiler-oracle (\texttt{HLDS}) grammar measurements, analytical lenses,
+a 3-axis semantic manifold, and deterministic replay receipts---isolated
+behind hexagonal ports and checked adapters {[}21{]}.
+
+\subsubsection{5.1 Core vocabulary as a derivation function, not a
+dogma}\label{core-vocabulary-as-a-derivation-function-not-a-dogma}
+
+A central methodological finding of our cross-grammar compression study
+(\texttt{411} unique deduplicated grammars covering \texttt{263} of
+\texttt{270} named OpenIE entries, with \texttt{n\ =\ 240} qualifying as
+general programming languages and \texttt{7} lacking public Tree-sitter
+grammars: \texttt{Austral}, \texttt{Ezhil}, \texttt{Nadeshiko},
+\texttt{Alusus}, \texttt{PARI/GP}, \texttt{FORM}, and \texttt{Cadabra},
+of which \texttt{Austral}, \texttt{PARI/GP}, and \texttt{FORM} resolve
+via \texttt{Menhir}, \texttt{Bison}, and \texttt{tree-sitter-form}) is
+that \textbf{full-coverage surface vocabulary diverges while
+frequency-threshold cores saturate}:
+
+\[N_{\text{core}}(\theta, \gamma, \mathcal{S}) = \bigl|\{\, c \;:\; \text{df}_{\mathcal{S}}(c) \ge \theta \,\}\bigr|, \qquad N_{\text{cover}}(t, \gamma, n) \approx K_\gamma \cdot n^\beta \quad (\beta \approx 0.79\text{--}0.87).\]
+
+Here \(\mathcal{S}\) is the grammar sample,
+\(\gamma \in \{\text{G0}, \text{G1}, \text{GF}, \text{G2}, \text{G3}\}\)
+is normalization granularity, and \(\text{df}_{\mathcal{S}}(c)\) is the
+document frequency (share of grammars declaring construct \(c\)):
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1250}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1250}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1250}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1250}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1250}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1250}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1250}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 14\tabcolsep) * \real{0.1250}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Granularity \(\gamma\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Full union \(V\) (\texttt{n\ =\ 240} PLs)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Sublinear exponent \(\beta\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\(\text{df} \ge 50\%\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\(\text{df} \ge 25\%\) (\texttt{20}-draw stability)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\(\text{df} \ge 10\%\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\texttt{95\%} mean coverage
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Two-part MDL knee
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\texttt{G0} raw node types & \texttt{14,815} & \texttt{0.81} &
+\texttt{3} & \texttt{23} & \texttt{102} & \texttt{10,534} &
+\texttt{1,599} \\
+\texttt{G1} canonical names & \texttt{11,506} & \texttt{0.79} &
+\texttt{18} & \texttt{45\ ±\ 1} & \texttt{123} & \texttt{7,692} &
+\texttt{939} \\
+\texttt{GF} field-role signatures & \texttt{5,262} & \texttt{0.80} &
+\texttt{19} & \texttt{44\ ±\ 1} & \texttt{70} & \texttt{3,433} &
+\texttt{432} \\
+\texttt{G2} concepts + open residual & \texttt{3,731} & \texttt{0.80} &
+\texttt{24} & \texttt{36\ ±\ 0} & \texttt{48} & \texttt{2,048} &
+\texttt{282} \\
+\texttt{G3} semantic strata & \texttt{9} & \texttt{0.00} & \texttt{7} &
+\texttt{9} & \texttt{9} & \texttt{9} & \texttt{9} \\
+\end{longtable}
+}
+
+Between \texttt{65\%} and \texttt{78\%} of raw or canonicalized surface
+constructs appear in only a single grammar. Demanding \texttt{100\%}
+unbucketed surface coverage creates a moving target that grows as
+\(n^\beta\) with every arriving grammar, whereas
+\(N_{\text{core}}(\theta, \gamma, \mathcal{S})\) flattens by
+\(n \approx 25\). Under this derivation function, \textbf{\texttt{131}
+is not an axiom}: it is the empirical evaluation of \(N_{\text{core}}\)
+at \(\theta \approx 8.8\%\) on \texttt{G1} declared names (\texttt{21}
+of \texttt{240} grammars) and simultaneously matches \texttt{99\%}
+pooled concept usage coverage (\(N_{99} = 120\text{--}137\) at
+\texttt{G2}) across \texttt{37} languages parsed over \emph{Rosetta
+Code} {[}22{]} and \texttt{60} pinned open-source repositories, where a
+median single language spends \texttt{90\%} of its AST nodes on just
+\texttt{25–26} constructs (\texttt{28–29} concepts pooled) and declared
+top-\texttt{131} shares only \texttt{63–66} names with usage
+top-\texttt{131}.
+
+\subsubsection{5.2 The 64-atom nucleus, port-and-effect bonding, and
+honest
+residuals}\label{the-64-atom-nucleus-port-and-effect-bonding-and-honest-residuals}
+
+Beneath surface syntax sits the \textbf{Universal Coding Basis
+(\texttt{UCB} / \texttt{N64})}
+(\href{https://research.openie.dev/papers/universal-coding-basis/}{\texttt{/papers/universal-coding-basis/}}
+{[}23{]}): \texttt{64} orthogonal semantic generators organized across
+\texttt{8} computer-science strata (\texttt{Value}, \texttt{Control},
+\texttt{State}, \texttt{Relational}, \texttt{Concurrency},
+\texttt{Capability}, \texttt{Interface}, \texttt{Verification}), spanned
+by \texttt{24} canonical software molecules (\texttt{0} dead atoms).
+Both the \texttt{131}-construct surface core and the \texttt{64}-atom
+semantic nucleus are presented here strictly as \textbf{working
+hypotheses under test} (\texttt{TBS-F4}), never as unassailable
+constants.
+
+Two structural safeguards keep this map honest:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Answering semantic ontology relativity (Turner \& Eden).}
+  Turner and Eden {[}24, 25{]} demonstrate that a programming language's
+  ontology shifts depending on whether one adopts set-theoretic
+  denotational semantics or constructive type-theoretic semantics. The
+  \texttt{N64} nucleus resolves this ambiguity by typing each atom
+  \(a \in \{0, \dots, 63\}\) via a concrete \texttt{32}-bit operational
+  \textbf{interface word}
+  \(\iota(a) = \langle \sigma, \text{in}, \text{out}, \text{rd}, \text{wr}, \text{ext}\rangle\)
+  (\texttt{BondWord(u32)}) over small-step state transitions {[}26{]}
+  and four compositional bonds---sequence \texttt{;}, Bernstein-disjoint
+  parallel \(\otimes\) {[}27{]}, single-owner fused carrier \(\&\), and
+  verification witness \(\langle g \rangle\)---decided in
+  \(O(|\text{term}|)\) mask operations without combinatorial
+  enumeration.
+\item
+  \textbf{Measurement without admission walls.} The Constellation
+  \textbf{measures; it never rejects or censors arriving languages}. In
+  the append-only arrival pipeline (\texttt{ucb-arrive}), any grammar
+  node type not mapped by the invertible construct-to-term table enters
+  an \textbf{explicit, published residual set} rather than being
+  silently folded into a catch-all bucket that manufactures tautological
+  \texttt{100\%} coverage. Completeness means nothing essential was
+  silently discarded.
+\end{enumerate}
+
+\subsection{6. Expressiveness, efficacy, and redundancy as measuring
+tools}\label{expressiveness-efficacy-and-redundancy-as-measuring-tools}
+
+Rather than treating language comparisons as tribal debates or
+exclusionary gates, the Three-Body Solution defines three quantitative
+coordinates over language \(L\), task \(t\), and compute fabric \(f\):
+
+\subsubsection{\texorpdfstring{6.1 Expressiveness \(E(L, f)\): capped by
+shipped
+silicon}{6.1 Expressiveness E(L, f): capped by shipped silicon}}\label{expressiveness-el-f-capped-by-shipped-silicon}
+
+At the language level, stratum-balanced expressiveness
+\(E(L) \in [0, 1]\) measures the mean coverage of declared (\(D_L\)) and
+actively used (\(U_L\), node share \(\ge 10^{-4}\)) concepts across the
+seven non-lexical semantic strata (\texttt{control}, \texttt{state},
+\texttt{data}, \texttt{concurrency}, \texttt{capability},
+\texttt{interface}, \texttt{verification}):
+
+\[E(L) = \frac{1}{7} \sum_{s=1}^{7} \frac{|(D_L \cup U_L) \cap K_s|}{|K_s|}.\]
+
+Crucially, \textbf{realized system expressiveness} is a joint function
+of language and fabric:
+
+\[E(L, f) = \frac{1}{7} \sum_{s=1}^{7} \frac{|(D_L \cup U_L) \cap \text{Native}(f) \cap K_s|}{|K_s|},\]
+
+where \(\text{Native}(f)\) is the subset of primitives supported
+directly by fabric \(f\) without software emulation traps. Vendor market
+selection
+(\href{https://research.openie.dev/papers/three-body-solution/\#43-market-selection-gap-hardware--mathematics}{Section
+4.3}) shrinks \(\text{Native}(f)\): even if a language cleanly expresses
+exact interval accumulators, capability-tagged pointers, or fine-grained
+deterministic barriers, realized expressiveness \(E(L, f)\) is capped by
+what silicon vendors have actually shipped, not only by what physics
+permits.
+
+\subsubsection{\texorpdfstring{6.2 Efficacy \(F(L, f)\): Landauer
+multiples per unit of
+meaning}{6.2 Efficacy F(L, f): Landauer multiples per unit of meaning}}\label{efficacy-fl-f-landauer-multiples-per-unit-of-meaning}
+
+Extending Proposition 5 of {[}1{]} (\emph{correctness is the
+precondition; joules order passing candidates}) to languages requires a
+denominator that does not go stale every time CMOS lithography shrinks.
+Following Landauer {[}13{]} and experimental verification by Bérut et
+al.~{[}14{]} (alongside recent nonequilibrium feedback baths {[}28{]}
+and silicon DRAM erasure limits {[}29{]}), we express energy in
+dimensionless \textbf{Landauer multiples} at bath temperature \(T\):
+
+\[\Lambda(L, t, f) = \frac{E_{\text{meas}}(L, t, f)}{k_B T \ln 2}, \qquad E_L(300\text{ K}) = 2.870979 \times 10^{-21}\text{ J/bit},\]
+
+normalized per non-fungible \textbf{unit of meaning} \(M(t)\) (the
+canonical construct count or required output information \(I(t)\) of
+task specification \(t\)). Decomposing
+\(\Lambda(L, t, f) = N_{\text{ops}}(L, t) \cdot \sigma_f\) separates
+language/toolchain work \(N_{\text{ops}}\) from the substrate factor
+\(\sigma_f = J_{\text{op}}(f) / E_L\). Relative efficacy against a C
+baseline on common substrate \(f\) is \(F(L, f) = 1 / \rho(L, f)\),
+where \(\rho(L, f) = \Lambda(L, f) / \Lambda(\text{C}, f)\).
+
+Applying the explicit editorial lens
+\(E(L) \ge 0.50 \land \rho(L, f) \le 4.0\) (\(F \ge 0.25\)) across the
+\texttt{40}-language Computer Language Benchmarks Game (\texttt{CLBG})
+cohort of Pereira et al.~{[}30{]} (\texttt{Haswell\ i5-4460}
+\texttt{RAPL} CPU + DRAM) exposes both strong separation and aggregation
+sensitivity that must be stated transparently:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Suite-total table (\texttt{Pereira\ 2021} Table 4 arithmetic
+  energy sum):} Selects \textbf{\texttt{21} languages}---\texttt{14}
+  directly measured (\texttt{C} \(\rho = 1.00\) at
+  \(2.02 \times 10^{22}\) \(E_L\)/task, \texttt{Rust} \(1.03\),
+  \texttt{C++} \(1.34\), \texttt{Ada} \(1.70\), \texttt{Java} \(1.98\),
+  \texttt{Pascal} \(2.14\), \texttt{Common\ Lisp} \(2.27\),
+  \texttt{OCaml} \(2.40\), \texttt{Fortran} \(2.52\), \texttt{Swift}
+  \(2.79\), \texttt{Haskell} \(3.10\), \texttt{C\#} \(3.14\),
+  \texttt{Go} \(3.23\), \texttt{Dart} \(3.83\)) plus \texttt{7}
+  provisional inclusions flagged \texttt{needs\_measurement}
+  (\texttt{D}, \texttt{Nim}, \texttt{Scala}, \texttt{Kotlin},
+  \texttt{Zig}, \texttt{Clojure}, \texttt{Julia})---while demoting
+  \texttt{F\#} (\(4.13\)), \texttt{JavaScript} (\(4.45\)),
+  \texttt{Racket} (\(7.91\)), \texttt{TypeScript} (\(21.50\)),
+  \texttt{PHP} (\(29.30\)), \texttt{Erlang} (\(42.23\)), \texttt{Ruby}
+  (\(69.91\)), \texttt{Python} (\(75.88\)), and \texttt{Perl}
+  (\(79.58\)).
+\item
+  \textbf{Raw-log geometric-mean sensitivity {[}31{]}:} Re-computing
+  geometric means over raw per-task \texttt{RAPL} logs (\texttt{6–10}
+  tasks, dropping counter wraps so no single heavy benchmark dominates)
+  selects \textbf{\texttt{23} languages}: \texttt{F\#}
+  (\(4.13 \to 2.67\)), \texttt{JavaScript} (\(4.45 \to 3.26\)), and
+  \texttt{TypeScript} (\(21.50 \to 3.74\) across \texttt{6} tasks) cross
+  below \(\rho = 4.0\), whereas \texttt{Dart} moves to \(4.48\), with
+  \texttt{Haskell}, \texttt{JavaScript}, \texttt{TypeScript}, and
+  \texttt{Dart} sitting on the leave-one-task-out boundary.
+\item
+  \textbf{Runtime and toolchain caveat:} As van Kempen et al.~{[}32{]}
+  show in controlled re-analyses, language energy differences largely
+  track runtime, memory traffic, and implementation choices rather than
+  syntax labels in isolation; imputed siblings must never be mixed with
+  direct \texttt{RAPL} or DC-shunt measurements.
+\end{itemize}
+
+\subsubsection{\texorpdfstring{6.3 Redundancy \(R(L)\): Shannon and
+Kolmogorov
+proxies}{6.3 Redundancy R(L): Shannon and Kolmogorov proxies}}\label{redundancy-rl-shannon-and-kolmogorov-proxies}
+
+The third coordinate measures surface variety that adds syntactic sugar
+{[}33, 34{]} rather than semantic distinction:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Measured Shannon structural redundancy {[}12{]}:} Across the
+  Constellation's measured grammars with \(C(L)\) occupied constructs
+  and construct-usage entropy \(H(L) = -\sum_c p_c \log_2 p_c\), surface
+  redundancy is \(R_{\text{Shannon}}(L) = 1 - H(L) / \log_2 C(L)\).
+\item
+  \textbf{Proposed Kolmogorov-style algorithmic redundancy:} Because
+  Shannon entropy over AST node labels cannot tell whether ten distinct
+  loop keywords compile to one state machine, we propose an algorithmic
+  companion \(R_K(L; P) = 1 - K(\text{Form}(P)) / |P_L|\),
+  operationalized upfront by a \textbf{computable proxy}:
+\end{enumerate}
+
+\[\widehat{R}_K(L; P) = 1 - \frac{\bigl|\text{zstd}\bigl(\text{canon\_dag}(\text{lift}_L(P))\bigr)\bigr|}{\bigl|\text{zstd}(\text{norm\_ast}_L(P))\bigr|},\]
+
+comparing compressed canonical \texttt{BondWord} DAG bytes against
+compressed normalized surface AST bytes on matched Rosetta task corpora
+(\texttt{TBS-F3}). All three coordinates---\(E\), \(F\), and \(R\)---are
+instruments for seeing trade-offs clearly, never walls that forbid using
+a high-redundancy or dynamically typed notation at the human boundary
+when its projection lands cleanly onto the verified nucleus.
+
+\subsection{7. Hardware as an agent: constrains and
+selects}\label{hardware-as-an-agent-constrains-and-selects}
+
+Hardware is neither neutral sand nor an implementation detail. Every
+commercial chip family embodies a thesis about which operations deserve
+dedicated wires and which operations must pay a \texttt{100×–10,000×}
+instruction-fetch, register-file, and DRAM-traffic tax on
+general-purpose cores. When deep-learning \texttt{GEMM} dominates
+venture and hyperscaler capital, silicon roadmaps deepen dense
+low-precision multiply-accumulate arrays while starving the rest of the
+computational basis.
+
+\subsubsection{7.1 Verified historical precedent: dedicated FFT
+silicon}\label{verified-historical-precedent-dedicated-fft-silicon}
+
+Computing history already records what happens when a fundamental
+mathematical transform moves out of general-purpose software loops into
+dedicated architecture. Resting strictly on verified primary timings:
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Platform \& execution regime
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+32-pt complex \texttt{FFT}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+64-pt complex \texttt{FFT}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+128-pt complex \texttt{FFT}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+256-pt complex \texttt{FFT}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Speedup on 256-pt vs.~\texttt{8088} / \texttt{68010}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Primary source
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{Intel \texttt{8088} @ \texttt{4.77\ MHz}} (compiled C, general
+microprocessor) & --- & --- & \texttt{190\ ms} &
+\textbf{\texttt{440\ ms}} & \texttt{1.0×} / \texttt{0.25×} & Angus \&
+Whitaker \texttt{1987}, p.~\texttt{1145} {[}35{]} \\
+\textbf{Motorola \texttt{68010} @ \texttt{10\ MHz}} (compiled C, general
+microprocessor) & --- & --- & \texttt{50\ ms} &
+\textbf{\texttt{110\ ms}} & \texttt{4.0×} / \texttt{1.0×} & Angus \&
+Whitaker \texttt{1987}, p.~\texttt{1145} {[}35{]} \\
+\textbf{TI \texttt{TMS32010} @ \texttt{20\ MHz}} (single-chip
+\texttt{DSP}, hand-coded assembly) & \textbf{\texttt{272\ µs}}
+(\emph{EDN} \texttt{1982} {[}36{]}) & \textbf{\texttt{555\ µs}} &
+\texttt{7\ ms} & \textbf{\texttt{16\ ms}} & \textbf{\texttt{27.5×}} /
+\textbf{\texttt{6.9×}} & TI \texttt{SPRU011} \texttt{1986}, Table
+\texttt{2-3} {[}37{]}; {[}35{]} \\
+\textbf{TI \texttt{TMS320C25}} (\texttt{CMOS} single-chip \texttt{DSP},
+radix-2 looped / radix-4) & --- & \textbf{\texttt{217\ µs}} & --- &
+\textbf{\texttt{3.44\ ms}} (\texttt{1.5\ ms} radix-4) &
+\textbf{\texttt{127.9×}} / \textbf{\texttt{32.0×}} (\texttt{293×}
+radix-4) & TI \texttt{SPRU011} \texttt{1986}, Table \texttt{2-3},
+p.~\texttt{2-13} {[}37{]} \\
+\end{longtable}
+}
+
+Moving modest-size complex Fourier transforms onto early \texttt{TMS320}
+digital signal processors collapsed execution latency from hundreds of
+milliseconds on general-purpose microprocessors into single-digit
+milliseconds for \texttt{256}-point frames (\texttt{440\ ms} and
+\texttt{110\ ms} down to \texttt{16\ ms} and \texttt{3.44\ ms}---a
+\textbf{\texttt{27.5×} to \texttt{127.9×} reduction}) and into
+\textbf{hundreds of microseconds} for \texttt{32}- and \texttt{64}-point
+frames (\texttt{272\ µs} {[}36{]}; \texttt{555\ µs} and \texttt{217\ µs}
+{[}37{]}), unlocking real-time speech coding, sonar, modems, and medical
+imaging downstream.
+
+\textbf{Methodological caveat:} The \texttt{8088} and \texttt{68010}
+timings in Angus and Whitaker {[}35{]} measure compiled \texttt{1987} C
+programs, whereas the \texttt{TMS320} timings in \texttt{SPRU011}
+{[}37{]} and Cushman {[}36{]} are manufacturer benchmarks for
+hand-written assembly routines. Each ratio therefore compares a
+\textbf{platform plus its idiomatic toolchain}, not bare transistor
+physics in isolation. Even with that caveat stated plainly, the
+structural lesson holds: native datapaths for an irreducible primitive
+change which downstream applications are physically feasible.
+
+\includegraphics[width=0.95\linewidth,height=\textheight,keepaspectratio]{fig/market-selection-stack-gaps.png}
+
+\emph{Figure 2. Left: verified primary \texttt{FFT} timings ({[}35, 36,
+37{]}) showing the \texttt{27.5×–127.9×} platform-plus-code latency
+collapse when an algorithm gains dedicated datapath silicon. Right: the
+canonical Periodic Stack inventory (\texttt{265} primitives across
+\texttt{34} algebraic families: \texttt{33} occupied silicon cells
+vs.~\texttt{232} unbuilt gaps), exposing the market-selection gap.}
+
+\subsubsection{7.2 The Periodic Stack and provenance-labeled energy
+observability}\label{the-periodic-stack-and-provenance-labeled-energy-observability}
+
+To see what today's \texttt{GEMM}-centric market leaves behind,
+\href{https://compute.openie.dev/stack}{The Periodic Stack} (canonical
+reference \texttt{2026-04-08}) classifies computational operations along
+six algebraic and thermodynamic coordinates:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{\texttt{265} irreducible primitives} organized into
+  \textbf{\texttt{34} algebraic families};
+\item
+  \textbf{\texttt{33} cells (\texttt{12.5\%}) with shipping dedicated
+  silicon}, heavily clustered around dense linear algebra, standard
+  integer/IEEE floating-point arithmetic, cryptographic hashes, and
+  packet framing;
+\item
+  \textbf{\texttt{232} explicit hardware gaps (\texttt{87.5\%})},
+  supporting Mendeleev-style empty-cell predictions wherever an unbuilt
+  cell sits directly adjacent to occupied neighbors in coordinate space.
+\end{itemize}
+
+At the foundation of every substrate comparison sits \textbf{strict
+energy provenance}. Every figure in the ecosystem carries one of four
+non-interchangeable tags---\texttt{measured\_j} (external physical DC
+rail shunt such as \texttt{TI\ INA3221}, \texttt{TI\ INA238}, or
+\texttt{TI\ INA260}, never summed across distinct shunt ICs),
+\texttt{reported\_j} (on-chip \texttt{RAPL} or \texttt{IOReport}
+counters), \texttt{est\_j} (analytical gate/capacitance or Monte Carlo
+models), or \texttt{unmetered} (formal proof and syntax counts). For
+example, recent \texttt{2026} superconducting vortex memory work
+{[}38{]} measures continuous-drive dissipation below \(k_B T \ln 2\)
+while deriving bit-erasure work from numerical simulation
+(\texttt{\textasciitilde{}5×} the Landauer floor at \texttt{150\ kHz});
+in our ledger it enters strictly as \emph{modeled} (\texttt{est\_j}),
+never \texttt{measured\_j}. Wherever a recurring construct admits a
+verified canonical table or circuit form, deterministic lookup
+(\texttt{9.17\ nJ} net dynamic \texttt{TI\ INA3221} \texttt{measured\_j}
+in
+\href{https://research.openie.dev/papers/rce-form-jepa/}{\texttt{/papers/rce-form-jepa/}}
+{[}39{]}; \texttt{28.98\ nJ} \texttt{VIN} \texttt{TI\ INA238}
+\texttt{measured\_j} in
+\href{https://research.openie.dev/papers/formulaic-mastery-dreaming/}{\texttt{/papers/formulaic-mastery-dreaming/}}
+{[}40{]}) beats stochastic token generation by more than seven orders of
+magnitude, reserving generative inference strictly for novel unseen
+residuals.
+
+\subsection{8. Closing all three gaps; completeness as a
+moat}\label{closing-all-three-gaps-completeness-as-a-moat}
+
+Two engineering principles govern the prescription: \textbf{formula over
+enumeration} (discover and verify the canonical invariant once, then
+execute or look it up in \(O(1)\) rather than re-sampling tokens on
+every call {[}40, 41{]}) and \textbf{minimalism} (maintain the smallest
+orthogonal basis whose typed compositions span the target domain without
+silent semantic loss {[}23{]}).
+
+Closing all three edges of
+\href{https://research.openie.dev/papers/three-body-solution/\#1-from-diagnosis-to-prescription}{Figure
+1} pairs each failure mode with a concrete machine check:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Closing Intent \(\leftrightarrow\) Language:} Context-isolated
+  \texttt{EARS} specifications (\texttt{Spec} \(\perp\) \texttt{Impl})
+  paired with \texttt{7}-base \texttt{SI} dimensional and scale-envelope
+  cospans (\texttt{ucb-cospan}, catching unit mismatches at link time)
+  and a \texttt{512\ /\ 512} semantic AST mutant-kill crucible, while
+  \texttt{ucb-arrive} logs every unmapped construct in an explicit
+  residual ledger.
+\item
+  \textbf{Closing Language \(\leftrightarrow\) Fabric:} Compositional
+  \texttt{BondWord(u32)} port-and-effect checking (\texttt{I1} footprint
+  homomorphism, \texttt{I2} stratum-local writes, \texttt{I3}
+  guard-dominated complete mediation, \texttt{I4} witness typing,
+  \texttt{I5} \texttt{BLAKE3} canonical-form uniqueness) paired with a
+  five-part projection receipt \texttt{Landed(m,\ L)} requiring
+  stratum-exact round-trip lifting
+  \(\pi_\sigma(\text{lift}_L(\text{project}_L(m))) = \pi_\sigma(\text{fp}(m))\),
+  \texttt{CID} equality, bond-mutant kill in \(L\), \texttt{10}-rename
+  alpha invariance, and an \texttt{M6} energy provenance tag.
+\item
+  \textbf{Closing Hardware \(\leftrightarrow\) Mathematics (completeness
+  as a competitive moat):} The Periodic Stack makes the market-selection
+  gap visible: \textbf{commercial popularity is not basis completeness}.
+  We state the central strategic claim and testable prediction of this
+  paper: \emph{whoever implements the missing primitive cells in
+  verifiable, low-energy computable hardware---across FPGA overlays
+  (\texttt{VAULT16} \texttt{LUT6} banks {[}41{]}), open-foundry ASIC
+  macros (\texttt{Liquid\ Silicon} across \texttt{14} targets down to
+  post-layout \texttt{SkyWater\ 130\ nm} {[}42{]}), and deterministic
+  scheduling fabrics---wins general computation on joules to completion
+  and downstream latency}. Fabrics should be ranked by Periodic Stack
+  gap cells closed and verified joules to completion, not by peak
+  \texttt{TOPS} on whichever single kernel already sells.
+\end{enumerate}
+
+\subsubsection{8.1 One worked turn of the ratchet on existing
+receipts}\label{one-worked-turn-of-the-ratchet-on-existing-receipts}
+
+To demonstrate Definition 1 without inventing prospective numbers, we
+trace one completed turn of the ratchet using existing audited artifacts
+across
+\href{https://research.openie.dev/papers/rce-form-jepa/}{\texttt{/papers/rce-form-jepa/}}
+{[}39{]},
+\href{https://research.openie.dev/papers/residual-fabric-utilization/}{\texttt{/papers/residual-fabric-utilization/}}
+{[}43{]}, and
+\href{https://research.openie.dev/papers/lut-adapt/}{\texttt{/papers/lut-adapt/}}
+{[}41{]}:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Pass entry (\(s_k\)):} An incoming specification arrives as an
+  unseen residual task (cold \texttt{RepoFormJepa} synthesis on NVIDIA
+  Jetson AGX Thor \texttt{TI\ INA3221} physical DC rail shunts:
+  \textbf{\texttt{0.357\ J} net dynamic \texttt{measured\_j}},
+  \texttt{3.619\ J} gross; or for a \texttt{167.77M}-element
+  \texttt{8}-thread dataflow schedule on \texttt{R5}, \texttt{LLM}
+  baseline schedules consume \texttt{5.705×} higher \texttt{TI\ INA238}
+  \texttt{measured\_j} while four higher-scoring candidate schedules
+  harbor shared-memory race or bank-conflict hazards {[}43{]}).
+\item
+  \textbf{Three-interface check:} (i) \emph{Intent--language:} candidate
+  programs are stripped to identifier-free De Bruijn \texttt{Form}s
+  (\texttt{0.0} alpha-rename drift across Rust, Python, and C) and
+  checked against \texttt{EARS} input/output probes; (ii)
+  \emph{Language--fabric:} \texttt{ucb-fabric} R1--R5 static analyzers
+  reject all \texttt{4\ /\ 4} hazardous high-scoring schedules before
+  execution {[}43{]}; (iii) \emph{Hardware--mathematics:} the surviving
+  verified artifact is content-addressed by \texttt{BLAKE3} and lowered
+  into constant-time \texttt{G0} / \texttt{VAULT16} \texttt{LUT6}
+  \texttt{SRAM} slots rather than left in autoregressive token space
+  {[}39, 41{]}.
+\item
+  \textbf{Pass exit (\(s_{k+1}\)):} Unchecked interface hazards on the
+  admitted path drop to \texttt{0} (\texttt{4\ /\ 4} race/conflict
+  candidates refused); the Periodic Stack lookup/routing cell is
+  exercised directly (\texttt{VAULT16} \texttt{64.00\ KB}
+  \texttt{Beneš-LUT6} \texttt{SRAM} vault replaying
+  \texttt{1,464\ /\ 1,464} crystallized perturbations {[}41{]}); and
+  recurring execution energy on the identical Jetson AGX Thor
+  \texttt{TI\ INA3221} rail drops from \textbf{\texttt{0.357\ J} to
+  \texttt{9.17\ nJ} net dynamic \texttt{measured\_j}}
+  (\texttt{0.164\ µJ} gross---a \textbf{\texttt{38.9M×} dynamic
+  \texttt{measured\_j} reduction} on the same meter, while keeping
+  \texttt{TI\ INA3221}, \texttt{TI\ INA238} \texttt{12.226\ J} schedule
+  \texttt{measured\_j}, host \texttt{RAPL} \texttt{reported\_j}, and
+  analytical \texttt{est\_j} strictly unmixed). Every subsequent caller
+  inherits the verified receipt in \(O(1)\).
+\end{itemize}
+
+\subsection{9. Conclusion}\label{conclusion}
+
+The three bodies of computing---people, software as encoded theory, and
+hardware as a constraining and selecting agent---hold a stable
+configuration only when every interface between them is explicit,
+machine-checked, and priced in provenance-labeled joules. That
+requirement extends squarely to the \textbf{market-selection gap}
+between silicon and mathematics, where vendor focus on one popular
+kernel leaves \texttt{232} of \texttt{265} computational primitives
+unbuilt and quietly biases what theory tries next. Closing those
+gaps---rather than merely deepening the incumbent \texttt{GEMM}
+slice---is the physical forcing function of efficient general
+intelligence. \href{https://research.openie.dev/constellation/}{The
+Language Constellation} and \href{https://compute.openie.dev/stack}{The
+Periodic Stack} supply the open instruments that show, turn by turn, how
+much of the cycle is closed and how much remains open to build.
+
+\subsection{10. Open questions and
+falsifiers}\label{open-questions-and-falsifiers}
+
+All six falsifiers are fixed prior to the experimental runs designed to
+test them:
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+ID
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Pre-registered observation
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+What it defeats
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{TBS-F1} & Across successive passes on a fixed multi-body
+workload, neither provenance-matched joules to completion \(J_k\) nor
+the unexamined interface-assumption fraction \(u(s_k)\) decreases & The
+ratchet-tightening model in
+\href{https://research.openie.dev/papers/three-body-solution/\#3-the-directed-cycle-and-the-ratchet}{Section
+3} \\
+\textbf{TBS-F2} & Joint language-fabric expressiveness \(E(L, f)\)
+orders languages on downstream defect and energy outcomes no better than
+a trivial baseline (raw construct count \(C(L)\) alone) & Expressiveness
+in
+\href{https://research.openie.dev/papers/three-body-solution/\#61-expressiveness-elf-capped-by-shipped-silicon}{Section
+6.1} as a diagnostic instrument \\
+\textbf{TBS-F3} & Neither Shannon redundancy \(R_{\text{Shannon}}(L)\)
+nor the compressed canonical-DAG proxy \(\widehat{R}_K(L; P)\) separates
+languages beyond raw surface-to-construct ratio \(N/C\) & The redundancy
+coordinate and Kolmogorov proxy in
+\href{https://research.openie.dev/papers/three-body-solution/\#63-redundancy-rl-shannon-and-kolmogorov-proxies}{Section
+6.3} \\
+\textbf{TBS-F4} & A semantic primitive required by a measured production
+program cannot be represented over the \texttt{131}-construct surface
+core or typed over the \texttt{64}-atom \texttt{BondWord} nucleus
+without silent semantic loss (\texttt{BOND-F1} / \texttt{BOND-F5}) & The
+current \texttt{131}-construct / \texttt{64}-atom basis hypothesis as
+stated in
+\href{https://research.openie.dev/papers/three-body-solution/\#5-the-constellation-as-the-map}{Section
+5} (requires basis revision, not abandonment of the measurement
+framework) \\
+\textbf{TBS-F5} & An empirical failure audit of a multi-body computing
+loop uncovers systemic failures that cannot be assigned to any of the
+three interfaces (\texttt{intent-language}, \texttt{language-fabric},
+\texttt{market-selection}) when each body is internally consistent & The
+three-body interface account in
+\href{https://research.openie.dev/papers/three-body-solution/\#2-the-three-bodies-redefined}{Section
+2} and
+\href{https://research.openie.dev/papers/three-body-solution/\#4-three-failure-modes-one-per-interface}{Section
+4} \\
+\textbf{TBS-F6} & Compute fabrics that implement a larger fraction of
+the Periodic Stack's \texttt{232} gap cells exhibit no measurable
+advantage in joules to completion (\texttt{measured\_j}) or downstream
+application latency over fabrics that solely deepen dense matrix
+multiplication at matched silicon area/power budget & The
+completeness-as-a-moat claim and prescription in
+\href{https://research.openie.dev/papers/three-body-solution/\#7-hardware-as-an-agent-constrains-and-selects}{Section
+7} and
+\href{https://research.openie.dev/papers/three-body-solution/\#8-closing-all-three-gaps-completeness-as-a-moat}{Section
+8} \\
+\end{longtable}
+}
+
+Four open foundational questions accompany these falsifiers for ongoing
+investigation:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Total step forms versus floor-indexed completeness (addressed
+  in
+  \href{https://research.openie.dev/papers/ideal-language-derivation/}{Study
+  \#35}).} A canonical \texttt{RCE} \texttt{Form} enforces termination
+  on every transition and adds no unbounded internal-tape power, whereas
+  classical prose often conflates expressiveness with \texttt{1936}
+  Turing completeness (\(\varphi_1\)). Indexing completeness explicitly
+  by its computational floor \(\varphi\) resolves that tension: total
+  \texttt{RCE} verification rings (\texttt{G0..G4}) and
+  \texttt{Linux\ eBPF} inhabit bounded-time decidable sub-floors, open
+  event loops inhabit the finite-state + interaction floor
+  (\(\varphi_3\), unbounded in time while finite in internal state), and
+  market selection acts externally as a non-malicious adoption boundary
+  condition corrected against \texttt{candidate\ L*\_φ}.
+\item
+  \textbf{Granularity of the Software body.} Is
+  \texttt{Software\ =\ languages\ as\ encoded\ theory} a single clean
+  body, or do empirical failure modes force splitting it into a
+  four-body system separating \emph{declarative language specifications}
+  from \emph{optimizing lowering compilers}?
+\item
+  \textbf{Directly computable \(E(L, f)\) and \(F(L, f)\) without
+  imputation.} Given library-hidden concurrency/verification
+  (\texttt{\textless{}\ 0.5\%} of syntax nodes) and toolchain variance
+  across benchmarks {[}32{]}, what minimal call-resolved static analysis
+  plus rootless hardware-counter protocol (\texttt{perf} instructions
+  paired with physical DC shunts) makes \(E(L, f)\) and
+  Landauer-normalized \(F(L, f)\) directly computable across all
+  \texttt{240} programming languages with zero imputed rows?
+\item
+  \textbf{Vendor incentive mechanism for gap closure.} What open
+  disclosure, benchmark procurement rule, or multi-project silicon
+  shuttle economics (\texttt{SKY130}, \texttt{SG13G2}, \texttt{GF180},
+  or reconfigurable \texttt{LUT6} overlays) makes closing
+  \texttt{Periodic\ Stack} gap cells commercially cheaper for a hardware
+  vendor than taping out one more generation of dense \texttt{GEMM}
+  tiles?
+\end{enumerate}
+
+\subsection{References}\label{references}
+
+Open Interface Engineering, ``The Pursuit of AGI Resolves the Three-Body
+Problem in Computing,'' 2026. /papers/three-body/
+
+Mars Climate Orbiter Mishap Investigation Board, Phase I Report,
+National Aeronautics and Space Administration, November 1999.
+https://llis.nasa.gov/llis\_lib/pdf/1009464main1\_0641-mr.pdf
+
+J.-L. Lions et al., Ariane 5: Flight 501 Failure, Report by the Inquiry
+Board, Paris, 19 July 1996.
+https://esamultimedia.esa.int/docs/esa-x-1819eng.pdf
+
+H. Wright, ``Hyrum's Law,'' in T. Winters, T. Manshreck, and H. Wright
+(eds.), Software Engineering at Google, O'Reilly, 2020, ch.~1 and ch.~8.
+https://www.hyrumslaw.com/
+
+J. Spolsky, ``The Law of Leaky Abstractions,'' Joel on Software, 11
+November 2002.
+https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/
+
+P. Zave and M. Jackson, ``Four dark corners of requirements
+engineering,'' ACM Transactions on Software Engineering and Methodology
+6(1), pp.~1--30, 1997. doi:10.1145/237432.237434
+
+M. E. Conway, ``How do committees invent?,'' Datamation 14(4),
+pp.~28--31, April 1968.
+
+D. L. Parnas, ``On the criteria to be used in decomposing systems into
+modules,'' Communications of the ACM 15(12), pp.~1053--1058, 1972.
+doi:10.1145/361598.361623
+
+H. Poincaré, ``Sur le problème des trois corps et les équations de la
+dynamique,'' Acta Mathematica 13, pp.~1--270, 1890.
+
+J. Barrow-Green, Poincaré and the Three Body Problem, History of
+Mathematics, vol.~11, American Mathematical Society, 1997.
+
+S. Hooker, ``The hardware lottery,'' Communications of the ACM 64(12),
+pp.~58--65, 2021. doi:10.1145/3467017
+
+C. E. Shannon, ``A mathematical theory of communication,'' Bell System
+Technical Journal 27(3), pp.~379--423 and 27(4), pp.~623--656, 1948.
+doi:10.1002/j.1538-7305.1948.tb01338.x
+
+R. Landauer, ``Irreversibility and heat generation in the computing
+process,'' IBM Journal of Research and Development 5(3), pp.~183--191,
+1961. doi:10.1147/rd.53.0183
+
+A. Bérut, A. Arakelyan, A. Petrosyan, S. Ciliberto, R. Dillenschneider,
+and E. Lutz, ``Experimental verification of Landauer's principle linking
+information and thermodynamics,'' Nature 483, pp.~187--189, 2012.
+doi:10.1038/nature10872
+
+Open Interface Engineering, ``The Communication Tool Avalanche:
+Biophysical Thresholds, Attested Multi-Agent Orchestration, and Physical
+Shunt Telemetry,'' 2026 (45 Lean 4.36.0 theorems in
+openie-research-experiments/communication-avalanche/\{QuorumRatchet,OrchestrationFlow,EnzymaticSynthesis\}.lean).
+/papers/communication-avalanche/
+
+Open Interface Engineering, ``Reality Code Engine (RCE): Deterministic
+Total Step Forms and Verified Replay,'' 2026. /papers/rce/
+
+S. Legg and M. Hutter, ``Universal intelligence: A definition of machine
+intelligence,'' Minds and Machines 17(4), pp.~391--444, 2007.
+doi:10.1007/s11023-007-9079-x
+
+M. R. Morris et al., ``Position: Levels of AGI for operationalizing
+progress on the path to AGI,'' Proceedings of the 41st International
+Conference on Machine Learning, PMLR 235, 2024.
+https://arxiv.org/abs/2311.02462
+
+RISC-V International, The RISC-V Instruction Set Manual, Volume I:
+Unprivileged Architecture, ratified specification, 2024.
+https://riscv.org/technical/specifications/
+
+M. McLoughlin, A. Sheng, C. Fallin, B. Parno, F. Brown, and A.
+VanHattum, ``Scaling instruction-selection verification against
+authoritative ISA semantics,'' Proceedings of the ACM on Programming
+Languages 9(OOPSLA2), Article 418, pp.~4064--4090, 2025.
+doi:10.1145/3764383
+
+A. Cockburn, ``Hexagonal architecture,'' Alistair Cockburn practitioner
+article, 2005. https://alistair.cockburn.us/hexagonal-architecture/
+
+S. Nanz and C. A. Furia, ``A comparative study of programming languages
+in Rosetta Code,'' Proceedings of the 37th International Conference on
+Software Engineering (ICSE), pp.~778--788, 2015.
+https://arxiv.org/abs/1409.0252
+
+Open Interface Engineering, ``The 64-Element Minimum Basis Nucleus (N64)
+and Neutral Deterministic Design Control Plane (Lux),'' 2026.
+/papers/universal-coding-basis/
+
+R. Turner and A. H. Eden, ``Towards a programming language ontology,''
+in G. Dodig-Crnkovic and S. Stuart (eds.), Computation, Information,
+Cognition: The Nexus and the Liminal, Cambridge Scholars Publishing,
+pp.~147--159, 2007. https://eden-study.org/pubs/2007ontology/
+
+A. H. Eden and R. Turner, ``Problems in the ontology of computer
+programs,'' Applied Ontology 2(1), pp.~13--36, 2007.
+doi:10.3233/APO-2007-026
+
+G. D. Plotkin, ``A structural approach to operational semantics,'' The
+Journal of Logic and Algebraic Programming 60--61, pp.~17--139, 2004
+(original Aarhus technical report DAIMI FN-19, 1981).
+doi:10.1016/j.jlap.2004.05.001
+
+A. J. Bernstein, ``Analysis of programs for parallel processing,'' IEEE
+Transactions on Electronic Computers EC-15(5), pp.~757--763, 1966.
+doi:10.1109/PGEC.1966.264565
+
+S. Dago and L. Bellon, ``Shifting erasure cost below the Landauer bound
+with a demon-biased thermal bath,'' Physical Review Letters 137(14),
+147101, 2026. doi:10.1103/rw6w-bskc
+
+T. Shimizu, K. Chida, G. Yamahata, and K. Nishiguchi, ``Thermodynamic
+constraints in dynamic random-access memory cells: Experimental
+verification of energy efficiency limits in information erasure,''
+Physical Review Letters 136(11), 117103, 2026. doi:10.1103/1sgm-dhys
+
+R. Pereira, M. Couto, F. Ribeiro, R. Rua, J. Cunha, J. P. Fernandes, and
+J. Saraiva, ``Ranking programming languages by energy efficiency,''
+Science of Computer Programming 205, 102609, 2021.
+doi:10.1016/j.scico.2021.102609
+
+P. J. Fleming and J. J. Wallace, ``How not to lie with statistics: The
+correct way to summarize benchmark results,'' Communications of the ACM
+29(3), pp.~218--221, 1986. doi:10.1145/5666.5673
+
+N. van Kempen, H. Kwon, D. T. Nguyen, and E. D. Berger, ``It's not easy
+being green: On the energy efficiency of programming languages,''
+Proceedings of the IEEE/ACM International Conference on Automated
+Software Engineering (ASE), 2025. doi:10.1109/ASE63991.2025.00131
+
+C. Böhm and G. Jacopini, ``Flow diagrams, Turing machines and languages
+with only two formation rules,'' Communications of the ACM 9(5),
+pp.~366--371, 1966. doi:10.1145/355592.365646
+
+M. Felleisen, ``On the expressive power of programming languages,''
+Science of Computer Programming 17(1--3), pp.~35--75, 1991.
+doi:10.1016/0167-6423(91)90036-W
+
+J. A. S. Angus and M. T. Whitaker, ``Parameter extraction using the
+Winograd Fourier transform,'' Proceedings of the European Conference on
+Speech Technology (ECST), Edinburgh, pp.~1144--1147, 1987.
+doi:10.21437/ECST.1987-59
+
+R. H. Cushman, ``EDN product showcase: ICs and semiconductors,'' EDN, 16
+July 1982 (online publisher reprint; print page unverified).
+https://www.edn.com/edn-product-showcase-ics-and-semiconductors/
+
+Texas Instruments, TMS320 Family Development Support Reference Guide
+(SPRU011), Table 2-3, p.~2-13, 1986.
+https://bitsavers.org/components/ti/TMS320xx/tools/TI\_TMS320\_Development\_Support\_Reference\_Guide\_1986.pdf
+
+N. Fridman, I. Keren, A. Noah, Y. Zur, M. E. Huber, N. Katz, R. Willa,
+H. Steinberg, and Y. Anahory, ``Approaching Landauer's limit in a single
+superconducting vortex memory bit,'' Nature Communications 17, 11101,
+2026. doi:10.1038/s41467-026-77988-x
+
+Open Interface Engineering, ``FormJEPA: Non-Collapse Canonical Program
+World Models, Federated Training, and Closed-Loop Actuator
+Verification,'' 2026. /papers/rce-form-jepa/
+
+Open Interface Engineering, ``Formulaic Mastery and Code + Simulation
+Dreaming: Why a World Model Is Still Not a Formula,'' 2026.
+/papers/formulaic-mastery-dreaming/
+
+Open Interface Engineering, ``Downward Compilation of Admitted
+Intelligence into Lookup Tables and Reconfigurable Logic (lut-adapt),''
+2026. /papers/lut-adapt/
+
+Open Interface Engineering, ``Liquid Silicon: Bit-Exact Portable
+Hardware Lowering Across Open Foundries and Reconfigurable Fabrics,''
+2026. /papers/liquid-silicon/
+
+Open Interface Engineering, ``After the Language-to-Machine Mapping
+Closes: Residual Fabric Utilization, Gear-Leakage Accounting, and
+Workload Break-Even Falsifiers,'' 2026.
+/papers/residual-fabric-utilization/
+
+\end{document}

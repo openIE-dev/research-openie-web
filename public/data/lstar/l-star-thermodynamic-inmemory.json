@@ -1,0 +1,81 @@
+{
+  "floor": {
+    "citations": [
+      "Csaba & Porod 2020",
+      "Sebastian et al. 2020"
+    ],
+    "core_claim": "Thermal fluctuations, phase locking, and memristive/crossbar conductance perform computation directly inside memory; State and Data merge, eliminating the von Neumann bus tax.",
+    "discrete_assumed": false,
+    "floor_id": "thermodynamic-inmemory",
+    "label": "Thermodynamic, Oscillator & In-Memory Floor (2020)",
+    "omitted_or_global_encodings": [
+      "separate_load_store_register_transfer (flagged as von Neumann bus artifact)"
+    ],
+    "primitive_count_expressiveness_only": 8,
+    "primitive_count_with_energy_kap4": 9,
+    "primitives": [
+      {
+        "id": "phase_or_conductance_gate",
+        "reason": "Sub-harmonic injection locking / thresholded readout.",
+        "status": "derived",
+        "stratum": "control"
+      },
+      {
+        "id": "thermal_or_oscillator_settle",
+        "reason": "Stochastic/phase equilibration driven by ambient thermal bath or pump.",
+        "status": "derived",
+        "stratum": "control"
+      },
+      {
+        "id": "in_situ_conductance_operator",
+        "reason": "Kirchhoff Ohm-sum matrix-vector / coupling operator lives in the state medium itself.",
+        "status": "merged_state_and_data",
+        "stratum": "data"
+      },
+      {
+        "id": "physical_boundary_transduction",
+        "reason": "Native analog/spike/wave coupling with physical environment.",
+        "status": "derived",
+        "stratum": "concurrency"
+      },
+      {
+        "id": "domain_isolation_clamp",
+        "reason": "Electrical/optical isolation preventing unauthorized crossbar sneak paths.",
+        "status": "open_0_or_1",
+        "stratum": "capability"
+      },
+      {
+        "id": "calibrated_tile_interface",
+        "reason": "Drift- and SNR-bounded macro tile abstraction.",
+        "status": "derived",
+        "stratum": "interface"
+      },
+      {
+        "id": "readout_adc_erasure",
+        "reason": "Discreteness and Landauer bit erasure enter only at boundary quantization.",
+        "status": "derived_thermodynamic",
+        "stratum": "state"
+      },
+      {
+        "id": "distribution_or_passivity_contract",
+        "reason": "KL-divergence / passivity / drift bound.",
+        "status": "candidate",
+        "stratum": "verification"
+      }
+    ],
+    "status": "non_discrete_merged_state_data_floor",
+    "turing_survival_verdict": "exposes_von_neumann_state_data_split_as_bus_artifact"
+  },
+  "formula": "L*_phi = argmin_{C <= U} Lambda(C) s.t. cover(C) = S, Floor_phi(C), forall c in C: Indep(c, C)",
+  "pinned_date": "2026-12-02",
+  "strata_S": [
+    "control",
+    "state",
+    "data",
+    "concurrency",
+    "capability",
+    "interface",
+    "verification"
+  ],
+  "track": "S1"
+}

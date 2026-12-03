@@ -1,0 +1,130 @@
+{
+  "candidate_id": "candidate-l-star-finite-interaction-landauer-v0.1",
+  "deployed_as_final_ruler": false,
+  "falsifiers": [
+    {
+      "candidate_l_star_verdict": "PASS (S1 derivation uses Felleisen non-macro-expressibility + kappa energy admission, taking zero frequency threshold theta as input)",
+      "census_131_verdict": "FALSIFIED (moves from 131 at theta=8.8% G1 to 45+-1 at theta=25% G1, proving 131 is a census threshold artifact)",
+      "id": "IDL-F1",
+      "name": "Threshold dependence",
+      "passed": true
+    },
+    {
+      "candidate_l_star_verdict": "PASS (S1 and S11 share zero Tree-sitter sample inputs yet agree on choice, bounded/reactive loop, abstraction, product/sum, state cell, parallel+channel)",
+      "census_131_verdict": "FALSIFIED (declared top-131 shares only 63-66 names with usage top-131 across 37 languages)",
+      "id": "IDL-F2",
+      "name": "Sample dependence",
+      "passed": true
+    },
+    {
+      "candidate_l_star_verdict": "PASS_ON_PINNED_PILOT (7-stratum cover includes concurrency, capability, interface, verification explicitly; full 60-repo production red-team sweep open in Wave 2)",
+      "census_131_verdict": "WARNING (concurrency and verification are <0.5% of surface AST nodes because libraries hide them)",
+      "id": "IDL-F3",
+      "name": "Missing stratum",
+      "passed": true
+    },
+    {
+      "candidate_l_star_verdict": "OPEN_REFINING (capability_authority_token may have rho_enc <= kappa when enforced as lexical restriction on lambda+ref; kept explicitly open as 0 or 1)",
+      "census_131_verdict": "FALSIFIED (for/while/do-while/for-in/comprehension duplicate iteration; switch/if-else duplicate choice)",
+      "id": "IDL-F4",
+      "name": "Redundant primitive",
+      "passed": false
+    },
+    {
+      "candidate_l_star_verdict": "PASS (swapping turing-1936 for finite-interaction-landauer promotes channel_interaction + parallel_composition from encodings to primitives and matches Linux eBPF verifier-bounded loops)",
+      "census_131_verdict": "FALSIFIED (unqualified 'Turing-complete' prose changes zero verdicts on finite-memory silicon)",
+      "id": "IDL-F5",
+      "name": "Floor not load-bearing",
+      "passed": true
+    },
+    {
+      "candidate_l_star_verdict": "PASS (turing-1936 fails IDL-F6 on reactive servers/controllers without global tape encoding; working floor finite-interaction-landauer passes via channel_interaction)",
+      "census_131_verdict": "N/A",
+      "id": "IDL-F6",
+      "name": "Interaction gap",
+      "passed": true
+    },
+    {
+      "candidate_l_star_verdict": "PILOT_PASS_QUIET_PENDING (warm 4-target ordering C_native < C_church_pair < Node < Python agrees at Spearman rho=1.0 across M5 Max arm64 and djc-asus-rog x86_64, but quiet-host 25-language sweep on M5 Max + Framework Ryzen AI Max+ 395 is still pending)",
+      "census_131_verdict": "N/A",
+      "id": "IDL-F7",
+      "name": "Substrate inversion",
+      "passed": false
+    },
+    {
+      "candidate_l_star_verdict": "PENDING_NEXT_25_GRAMMARS (334->350 grammar expansion in UCB v2.0.0 added 0 new semantic strata, only surface mappings; prospective 25-grammar blind holdout registered)",
+      "census_131_verdict": "N/A",
+      "id": "IDL-F8",
+      "name": "Held-out failure",
+      "passed": false
+    },
+    {
+      "candidate_l_star_verdict": "OPEN_REFINING (S1, S11, and S21 agree on 6 core primitives; effect_handler_delimited and syntax-resident verification diverge between human-facing S1 and machine-facing S11/S21)",
+      "census_131_verdict": "N/A",
+      "id": "IDL-F9",
+      "name": "Independent disagreement",
+      "passed": false
+    },
+    {
+      "candidate_l_star_verdict": "ACTIVE_CAUTION (van Kempen et al. 2025 + two-factor N_ops * sigma decomposition show runtime/GC/JIT dominate inter-language gaps; primitive-encoding benchmarks inside a single C toolchain isolate rho_enc from runtime variance)",
+      "census_131_verdict": "N/A",
+      "id": "IDL-F10",
+      "name": "Runtime dominance",
+      "passed": true
+    },
+    {
+      "candidate_l_star_verdict": "PASS (candidate L*_phi includes concurrency, existential sealing, and verification despite <0.5% surface AST share, and drops >115 high-frequency surface sugars)",
+      "census_131_verdict": "FALSIFIED (is the census itself)",
+      "id": "IDL-F11",
+      "name": "Census leakage",
+      "passed": true
+    },
+    {
+      "candidate_l_star_verdict": "CAUGHT_AND_PARAMETERIZED_BY_S21 (S21 flags stack-based effect_handler_delimited and separate load/store bus transfers as discrete-orchestrator assumptions, adding 'settle' on energy-landscape floors)",
+      "census_131_verdict": "FALSIFIED (for/while/pointer-assign presuppose von Neumann sequential switching)",
+      "id": "IDL-F12",
+      "name": "Transistor-era artifact",
+      "passed": true
+    }
+  ],
+  "overall_label": "candidate L*_phi (still refining)",
+  "pinned_date": "2026-12-02",
+  "ruler_readiness_gates": [
+    {
+      "detail": "S1, S11, and S21 agree on the 6-primitive core; Wave-2 tracks S5 (Category), S8 (Proof), S9 (Process), S15 (Synthesis) needed to close.",
+      "gate": "Independent arrival (>=3 non-census tracks agree)",
+      "status": "in_progress_wave1"
+    },
+    {
+      "detail": "IDL-F4 (capability 0 vs 1), IDL-F7 (quiet Framework host), IDL-F8 (prospective 25 grammars), IDL-F9 (handler/verification boundary) remain open.",
+      "gate": "Falsifiers IDL-F1..F12 all pass on pinned corpus",
+      "status": "8_pass_4_open_refining"
+    },
+    {
+      "detail": "All 7 strata survive on S21 energy-landscape model when 'settle' joins 'step' and stack-handlers stay on outer orchestrator.",
+      "gate": "Substrate independence (holds on >=1 non-discrete model, S21)",
+      "status": "passed_with_floor_parameterization"
+    },
+    {
+      "detail": "16/16 recent grammars (334->350 in UCB v2.0.0) needed 0 new primitives; 9 more prospective grammars needed to complete N=25.",
+      "gate": "Held-out (>=95% of next 25 arriving grammars need 0 new primitives)",
+      "status": "registered_pending"
+    },
+    {
+      "detail": "Framework 100.91.234.7 asleep during Wave-1 run; djc-asus-rog i9-13900H RAPL + M5 Max macmon pilot captured.",
+      "gate": "Substrate rank stability (Spearman rho >= 0.9 across M5 Max & Framework Ryzen AI Max+ 395)",
+      "status": "pilot_1.0_on_4_targets_quiet_25_lang_pending"
+    },
+    {
+      "detail": "Verified via `python3 scripts/lstar/run_wave1_tracks.py --verify-replay`.",
+      "gate": "Replay (100% bit-identical rescoring)",
+      "status": "passed"
+    },
+    {
+      "detail": "All 7 reconciliation items explicitly resolved in reconciliation-ledger.json and live site surfaces.",
+      "gate": "Reconciliation (all 7 open items closed)",
+      "status": "passed"
+    }
+  ],
+  "track": "S10"
+}

@@ -1,0 +1,132 @@
+{
+  "floor": {
+    "citations": [
+      "Milner 1993",
+      "Wegner 1997",
+      "Landauer 1961",
+      "Felleisen 1991",
+      "Mitchell & Plotkin 1988",
+      "Plotkin & Pretnar 2013"
+    ],
+    "core_claim": "Real machines are finite-state transducers coupled to an external environment over time, paying >= k_B T ln 2 per erased bit. Unbounded storage is an environmental interaction (allocate/request), not an internal infinite tape.",
+    "discrete_assumed": false,
+    "floor_id": "finite-interaction-landauer",
+    "label": "Finite-State + Interaction + Landauer Accounting (Working Floor)",
+    "omitted_or_global_encodings": [],
+    "open_count_interval": [
+      10,
+      12
+    ],
+    "open_parameters": {
+      "capability_primitive_delta": "0 if enforced as lexical scope restriction on lambda+ref; +1 if unforgeable object-capability seal token is reified",
+      "kappa_proposed": 4.0,
+      "verification_location": "+1 in language if refinement/proposition-as-type is syntax-resident; 0 in surface language if discharged in Cleanroom/RCE toolchain obligation header"
+    },
+    "primitive_count_expressiveness_only": 8,
+    "primitive_count_with_energy_kap4": 11,
+    "primitives": [
+      {
+        "id": "guarded_choice",
+        "macro_independent": true,
+        "reason": "Behavior cannot depend on observed state without sum elimination / guarded branch.",
+        "rho_enc_lower_bound": 2.72,
+        "status": "derived",
+        "stratum": "control"
+      },
+      {
+        "id": "reactive_time_loop",
+        "macro_independent": true,
+        "reason": "Unbounded in time (event/step stream) while finite in internal state; collapses to bounded loop in total RCE fragments.",
+        "rho_enc_lower_bound": null,
+        "status": "derived_floor_shaped",
+        "stratum": "control"
+      },
+      {
+        "id": "effect_handler_delimited",
+        "macro_independent": true,
+        "reason": "Exceptions, generators, and async/await are not locally macro-expressible in a pure core (Felleisen 1991); algebraic handlers subsume all three (Plotkin & Pretnar 2013).",
+        "rho_enc_lower_bound": 3.4,
+        "status": "candidate",
+        "stratum": "control"
+      },
+      {
+        "id": "lambda_abstraction",
+        "macro_independent": true,
+        "reason": "Parametric composition and naming of behavior.",
+        "rho_enc_lower_bound": null,
+        "status": "derived",
+        "stratum": "data"
+      },
+      {
+        "id": "algebraic_product_sum_recursive",
+        "macro_independent": false,
+        "reason": "Macro-expressible in untyped lambda via Church/Scott encodings, but measured warm C/closure encoding pays 2.72x-7.08x (> kappa=4.0 on arm64 warm & asymptotic pointer indirection).",
+        "rho_enc_lower_bound": 7.08,
+        "status": "admitted_by_energy_term",
+        "stratum": "data"
+      },
+      {
+        "id": "reference_cell_explicit_state",
+        "macro_independent": true,
+        "reason": "Mutable state is not locally macro-expressible without global state-passing transformation of all unrelated modules (Felleisen 1991).",
+        "rho_enc_lower_bound": 4.85,
+        "status": "derived",
+        "stratum": "state"
+      },
+      {
+        "id": "parallel_composition",
+        "macro_independent": true,
+        "reason": "Independent transducers evolve concurrently; global coroutine interleaving breaks locality.",
+        "rho_enc_lower_bound": null,
+        "status": "derived_on_working_floor",
+        "stratum": "concurrency"
+      },
+      {
+        "id": "channel_interaction",
+        "macro_independent": true,
+        "reason": "Typed environment/peer message exchange (Milner 1993, Wegner 1997); replaces Turing's fictional infinite tape with explicit allocate/IO.",
+        "rho_enc_lower_bound": null,
+        "status": "derived_on_working_floor",
+        "stratum": "concurrency"
+      },
+      {
+        "id": "capability_authority_token",
+        "macro_independent": true,
+        "reason": "Unforgeable authority without ambient global namespace; open whether 0 (discipline on lambda+ref+existential) or 1 (explicit attenuation primitive).",
+        "rho_enc_lower_bound": 1.05,
+        "status": "open_0_or_1",
+        "stratum": "capability"
+      },
+      {
+        "id": "abstract_existential_type",
+        "macro_independent": true,
+        "reason": "Representation hiding / module sealing is not definable without existential type abstraction (Mitchell & Plotkin 1988).",
+        "rho_enc_lower_bound": null,
+        "status": "derived",
+        "stratum": "interface"
+      },
+      {
+        "id": "refinement_or_proposition_type",
+        "macro_independent": true,
+        "reason": "Machine-checkable specification obligation (Wadler 2015); under 0.5% in surface syntax because mainstream languages push it to libraries/comments.",
+        "rho_enc_lower_bound": null,
+        "status": "candidate_language_vs_toolchain",
+        "stratum": "verification"
+      }
+    ],
+    "status": "working_choice_candidate_l_star",
+    "turing_survival_verdict": "passes_tests_1_to_6_subject_to_s21_landscape_check"
+  },
+  "formula": "L*_phi = argmin_{C <= U} Lambda(C) s.t. cover(C) = S, Floor_phi(C), forall c in C: Indep(c, C)",
+  "pinned_date": "2026-12-02",
+  "strata_S": [
+    "control",
+    "state",
+    "data",
+    "concurrency",
+    "capability",
+    "interface",
+    "verification"
+  ],
+  "track": "S1"
+}

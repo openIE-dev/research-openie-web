@@ -1,0 +1,70 @@
+{
+  "floor": {
+    "citations": [
+      "Gandy 1980",
+      "Deutsch 1985"
+    ],
+    "core_claim": "Finite causal neighborhood density and bounded signal propagation speed bound discrete mechanisms to Turing computability while making parallel state update structural.",
+    "discrete_assumed": true,
+    "floor_id": "gandy-1980",
+    "label": "Gandy Physical Mechanisms (1980)",
+    "omitted_or_global_encodings": [
+      "energy_erasure_pricing (not priced in Gandy's four principles)",
+      "open_environment_channels (closed mechanism transition)"
+    ],
+    "primitive_count_expressiveness_only": 6,
+    "primitive_count_with_energy_kap4": 8,
+    "primitives": [
+      {
+        "id": "guarded_choice",
+        "reason": "Local causal transition rule conditioned on bounded neighborhood.",
+        "status": "derived",
+        "stratum": "control"
+      },
+      {
+        "id": "bounded_step_iteration",
+        "reason": "Synchronous causal step evolution over time.",
+        "status": "derived",
+        "stratum": "control"
+      },
+      {
+        "id": "lambda_abstraction",
+        "reason": "Local rule abstraction and reuse.",
+        "status": "derived",
+        "stratum": "data"
+      },
+      {
+        "id": "local_product_neighborhood",
+        "reason": "Bounded-degree structural state tuple (hereditarily finite sets of bounded rank).",
+        "status": "admitted_by_locality",
+        "stratum": "data"
+      },
+      {
+        "id": "local_state_cell",
+        "reason": "Finite local state carrier.",
+        "status": "derived",
+        "stratum": "state"
+      },
+      {
+        "id": "structural_parallel_composition",
+        "reason": "Disjoint causal neighborhoods update in parallel without global serialization.",
+        "status": "derived",
+        "stratum": "concurrency"
+      }
+    ],
+    "status": "physical_discrete_candidate_floor",
+    "turing_survival_verdict": "passes_locality_fails_energy_erasure_and_open_interaction"
+  },
+  "formula": "L*_phi = argmin_{C <= U} Lambda(C) s.t. cover(C) = S, Floor_phi(C), forall c in C: Indep(c, C)",
+  "pinned_date": "2026-12-02",
+  "strata_S": [
+    "control",
+    "state",
+    "data",
+    "concurrency",
+    "capability",
+    "interface",
+    "verification"
+  ],
+  "track": "S1"
+}

@@ -38,6 +38,8 @@ States: abstract = title and abstract only (complete: false); full = whole text 
 | mei | full | full | full | full | full | full | full | full |
 | jouleos | full | full | full | full | full | full | full | full |
 | formulaic-mastery-dreaming | full | full | full | full | full | full | full | full |
+| three-body-solution | full | full | full | full | full | full | full | full |
+| ideal-language-derivation | full | full | full | full | full | full | full | full |
 
 ## Deploy rule
 

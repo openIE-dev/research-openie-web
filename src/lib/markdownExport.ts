@@ -299,7 +299,7 @@ export const LIVING_INSTRUMENTS = [
       'depth (plain, visual, builder, formal)',
     ],
     description:
-      'Interactive ontology and grammar-derived information-theory explorer across 12,117 catalogued programming languages and 75 benchmarked tree-sitter grammars (expanded to 267 measured grammars in the live dataset) mapped onto 113 universal constructs—measuring cross-language surface-per-construct (N/C) ratios, Shannon structural entropy, syntactic redundancy, construct-by-construct translation bridges, lineage, and editor LSP/DAP tooling maintenance.',
+      'Interactive ontology and grammar-derived information-theory explorer across 12,117 catalogued programming languages and 350 measured Tree-sitter/domain grammars (UCB v2.0.0 @ 26f9f2a, 24 crates) evaluated against a derived core of independent primitives (candidate L*_phi, count open; with census v1 (131 surface names at theta ~= 8.8% G1) retained as an intermediate mapping layer)—measuring (U, O, R) differential vectors, surface-per-construct (N/C) ratios, Shannon structural entropy, syntactic redundancy, construct-by-construct translation bridges, lineage, and editor LSP/DAP tooling maintenance.',
   },
   {
     id: 'compiled-agency',

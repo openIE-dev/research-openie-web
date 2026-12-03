@@ -1,0 +1,48 @@
+{
+  "ambient_host_condition": "shared_dev_host_active_load_pilot_only",
+  "arch": "arm64",
+  "background_chip_power_w": 35.4026,
+  "background_cpu_active_ratio": 0.5656,
+  "cold_spawn_2m_runs": {
+    "c_church_encoded_pair": {
+      "duration_s": 0.080678,
+      "gross_reported_j": 3.015658,
+      "macmon_chip_power_w": 37.3791
+    },
+    "c_native": {
+      "duration_s": 0.102249,
+      "gross_reported_j": 3.633272,
+      "macmon_chip_power_w": 35.5336,
+      "note": "Includes first-exec macOS amfid signature check (~94 ms)."
+    },
+    "javascript_node": {
+      "duration_s": 0.241162,
+      "gross_reported_j": 8.700587,
+      "macmon_chip_power_w": 36.0778
+    },
+    "python3": {
+      "duration_s": 0.641562,
+      "gross_reported_j": 21.637533,
+      "macmon_chip_power_w": 33.7263
+    }
+  },
+  "cpu": "Apple M5 Max",
+  "declared_reference_temp_k": 300.0,
+  "die_temp_c_end": 66.03,
+  "die_temp_c_start": 65.85,
+  "host": "m5-max-dev",
+  "landauer_floor_j_per_bit_300k": 2.871e-21,
+  "meter": "macmon_ioreport_rootless",
+  "meter_class": "reported_j",
+  "receipt_id": "s16-m5-max-macmon-20261202",
+  "rootless": true,
+  "sudo_or_powermetrics_used": false,
+  "task_2m_collatz_pair_checksum": "3929879728201029281",
+  "warm_10m_primitive_encoding_check": {
+    "c_church_encoded_pair_median_s": 0.12836,
+    "c_native_product_pair_median_s": 0.018134,
+    "checksum": "329904985870251696",
+    "exceeds_proposed_kappa_4": true,
+    "rho_enc_time_and_constant_power_ratio": 7.0784
+  }
+}

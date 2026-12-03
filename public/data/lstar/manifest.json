@@ -1,0 +1,108 @@
+{
+  "artifact_count": 18,
+  "artifacts": [
+    {
+      "bytes": 242074,
+      "path": "/data/lstar/differential-12117-scores.json",
+      "sha256": "9cd8283cc18a345a910f243a80753a67278bee5eba968442989273d1cb586f2b"
+    },
+    {
+      "bytes": 2341,
+      "path": "/data/lstar/energy-receipts/djc-asus-rog-rapl-pilot.json",
+      "sha256": "712b1d73fc648c34f14d4381ade93aec46ffca532fac4d0b7e974fa8513f0b83"
+    },
+    {
+      "bytes": 15073,
+      "path": "/data/lstar/energy-receipts/fleet-landauer-summary.json",
+      "sha256": "d2d5c1d9918045e9af4797c171fb813aa6089b2a8e481484e2aa6db955e19189"
+    },
+    {
+      "bytes": 1498,
+      "path": "/data/lstar/energy-receipts/m5-max-macmon-pilot.json",
+      "sha256": "667b1754b0f72bed93fb356228412ab065020f9782a4a4f658f23558e494f44d"
+    },
+    {
+      "bytes": 6821,
+      "path": "/data/lstar/falsifier-report-candidate-lstar.json",
+      "sha256": "4ca2e734dc3ab73f3bd5502e83abeffe22057fb28dbb856cde02e6e7969e43af"
+    },
+    {
+      "bytes": 5708,
+      "path": "/data/lstar/independence-proofs.md",
+      "sha256": "11bbaf0e9f36854f688c2e5d081df6fa72adb5de227d70bdadb78152590d651f"
+    },
+    {
+      "bytes": 4205,
+      "path": "/data/lstar/ir-convergence.csv",
+      "sha256": "bf33ab3961a3a11fb82b4c2ef925467c418ca72598adf73e9b3996bd8d9bb4e8"
+    },
+    {
+      "bytes": 6993,
+      "path": "/data/lstar/ir-convergence.json",
+      "sha256": "3971a33ecda3e9a69c0e362b229a22deafa402222b606941bbbb8d638bfe16f9"
+    },
+    {
+      "bytes": 2852,
+      "path": "/data/lstar/l-star-continuous-analog.json",
+      "sha256": "bd4c973c74939b7476c8f5144818794d3e3dbc1b12bd87600f69d3184f6ca1b4"
+    },
+    {
+      "bytes": 3122,
+      "path": "/data/lstar/l-star-energy-landscape.json",
+      "sha256": "3a3e69163df8d2b8327acb728dcffc4cc5c23f6e888e731647abe46c1290fe21"
+    },
+    {
+      "bytes": 5424,
+      "path": "/data/lstar/l-star-finite-interaction-landauer.json",
+      "sha256": "8934d49d1451c7cd505cb26f5db1cf9f3b85088c567a5d36bc5aa6ca4eef0d27"
+    },
+    {
+      "bytes": 2271,
+      "path": "/data/lstar/l-star-gandy-1980.json",
+      "sha256": "770a31969499188337b5ce5c4395200037f8fab94a00fa5b7d758002b0375d4e"
+    },
+    {
+      "bytes": 1282,
+      "path": "/data/lstar/l-star-hypercomputation-falsifier.json",
+      "sha256": "a027848e57d173d2653ac7eaef51b7bf0ca6a8c0c21eb848a20e02f2e8ab59c3"
+    },
+    {
+      "bytes": 5874,
+      "path": "/data/lstar/l-star-landscape.json",
+      "sha256": "638419ccbad8e3d180ad49fb1d52286e2f554532e315df8bba818acb6158519c"
+    },
+    {
+      "bytes": 3345,
+      "path": "/data/lstar/l-star-reversible-landauer.json",
+      "sha256": "c367cde55dab4c0651fdefb5e156e96c9395e9e90aa7467b393393cef6f3473c"
+    },
+    {
+      "bytes": 2794,
+      "path": "/data/lstar/l-star-thermodynamic-inmemory.json",
+      "sha256": "2ae412cbaad6dc541da3327bc5396f9d479b29fa8421e0671102890f375d78df"
+    },
+    {
+      "bytes": 2308,
+      "path": "/data/lstar/l-star-turing-1936.json",
+      "sha256": "ac43be0365cc4543b9575ce4490d17de15689bc997243fe76e5d54ed671b5304"
+    },
+    {
+      "bytes": 4762,
+      "path": "/data/lstar/reconciliation-ledger.json",
+      "sha256": "4d67c0ef118ae6f89cbaa73b9a709d733a835f02c0d14275e61ea0de579a5737"
+    }
+  ],
+  "energy_langs_commit_pin": "1356528",
+  "pinned_date": "2026-12-02",
+  "rosetta_commit_pin": "1d475861",
+  "status": "candidate L*_phi (still refining)",
+  "suite": "OpenIE Formulaic Ideal Language Wave-1 Artifacts",
+  "tracks_executed": [
+    "S1",
+    "S10",
+    "S11",
+    "S16",
+    "S21"
+  ],
+  "ucb_commit_pin": "26f9f2a"
+}
