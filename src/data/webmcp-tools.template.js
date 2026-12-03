@@ -142,18 +142,72 @@
       });
   }
 
+  var WAVE15_SPINE = {
+    agent_card_version: '2.0.0',
+    primary_study_routes_count: 35,
+    studies_json_entries_count: 34,
+    localized_editions_count: 272,
+    guided_labs_count: 23,
+    replication_kits_count: 25,
+    primary_data_artifacts_count: 72,
+    radio_broadcasts_count: 30,
+    tv_studies_count: 41,
+    tv_films_count: 205,
+    latest_radio_episode: 'ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82',
+    ucb_version: 'v2.0.0 (@ 26f9f2a, 24 #![no_std] crates, 350 grammars, ucb-threebody Landauer v3 selected23, BondWord(u32) 144/144, ucb-arrive 270/270, ucb-dreaming, 24/24 Open Standards)',
+    study_34_three_body_solution: BASE + '/papers/three-body-solution/',
+    study_35_ideal_language: {
+      url: BASE + '/papers/ideal-language-derivation/',
+      status: 'candidate L*_phi (Wave-1+2 17/21 tracks across 26 bit-identical artifacts, k = 10 + 1 seal at kappa = 4.0, 64/64 holdouts, still refining)',
+      census_v1_note: '131 AST surface names (theta ~= 8.8% G1 cutoff; 45 +- 1 at 25%) retired as universal headline and kept strictly as historical intermediate mapping table distinct from 64 N64 IR generators and candidate L*_phi'
+    },
+    jouledb_version: 'v0.40.0 (@ 0ecbd2c, 132 MCP, 67-format CAS, FastLanes-1024, SuRF, 3-table CDC DBSP, 298.9 ms SF=1 & 1.34x SF=10 TPC-H)',
+    scholar_version: 'v93 (v0.67.0 @ 3ac6b9b, 78 MCP, https://scholar.askdavidc.ai/threebody)',
+    mathground_version: 'v82.0.0 (@ 741afa4, HMI 10.6, 512 MCP, 1,032 pillars, 356 waves, 81 gates, 570 Lean proofs)',
+    wateringhole_version: 'v0.91.0 (@ 320bea83, 221 tools, 204 MCP, 102 apps)',
+    ferrum_version: 'v68.0.0 (556 MCP)',
+    waibrowser_version: 'v62.0.0 (64/64 postures)',
+    psci_version: 'Wave 10',
+    orthogonality_rule: 'measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered'
+  };
+
   // Expose synchronous/Promise JS helper on window for Playwright, CDP, and browser-use agents
   window.openieResearchCatalog = {
+    version: '2.0.0',
+    wave15_spine: WAVE15_SPINE,
     endpoints: {
       llms_txt: BASE + '/llms.txt',
       llms_full_txt: BASE + '/llms-full.txt',
       catalog_json: BASE + '/catalog.json',
       agent_card: BASE + '/.well-known/agent-card.json',
+      agent_json: BASE + '/.well-known/agent.json',
+      webmcp_static: BASE + '/js/webmcp.js',
       feed_xml: BASE + '/feed.xml',
       research_tv: BASE + '/tv/',
       research_radio: BASE + '/radio/',
       radio_rss: BASE + '/radio/rss.xml',
-      tutorials: BASE + '/tutorials/'
+      radio_ep29: BASE + '/radio/#ep29-ideal-language-derivation-lstar-wave2',
+      radio_ep30: BASE + '/radio/#ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82',
+      tutorials: BASE + '/tutorials/',
+      lab_23_ucb_v2_0: BASE + '/tutorials/?lab=lab-23-ucb-v2-0-threebody-arrive-lstar',
+      kit_25_ucb_v2_0: BASE + '/replication/#ucb-v2-0-threebody-arrive-lstar',
+      study_34_three_body_solution: BASE + '/papers/three-body-solution/',
+      study_35_ideal_language: BASE + '/papers/ideal-language-derivation/',
+      ucb_v2_0_manifest: BASE + '/data/ucb-v2-0-manifest.json',
+      threebody_v2_0_conformance: BASE + '/data/threebody-v2-0-conformance.json',
+      threebody_grammars_16: BASE + '/data/threebody-grammars-16.jsonl',
+      landauer_v3_40: BASE + '/data/landauer-v3-40.jsonl',
+      bonding_arrive_v1_9_conformance: BASE + '/data/bonding-arrive-v1-9-conformance.json',
+      bond_interfaces_64: BASE + '/data/bond-interfaces-64.jsonl',
+      arrivals_ledger: BASE + '/data/arrivals.jsonl',
+      arrival_bonding_16_grammars: BASE + '/data/arrival-bonding-16-grammars.jsonl',
+      landauer_40_cohort: BASE + '/data/landauer-40-cohort.jsonl',
+      dreaming_v1_7_conformance: BASE + '/data/dreaming-v1-7-conformance.json',
+      dreaming_radhard_dma_16_grammars: BASE + '/data/dreaming-radhard-dma-16-grammars.jsonl',
+      lstar_manifest: BASE + '/data/lstar/manifest.json',
+      commons_threebody: 'https://scholar.askdavidc.ai/threebody',
+      commons_bonding: 'https://scholar.askdavidc.ai/bonding',
+      commons_dreaming: 'https://scholar.askdavidc.ai/dreaming'
     },
     studies: STUDIES,
     living_instruments: LIVING,
@@ -304,6 +358,19 @@
           return window.__openieApplyCatalogFilter((input && input.query) || '', (input && input.group) || 'all');
         }
         return { note: 'Not currently on the catalog home page (/). Use search_studies or navigate to ' + BASE + '/?q=' + encodeURIComponent((input && input.query) || '') };
+      },
+      annotations: READ_ONLY
+    },
+    {
+      name: 'get_wave15_ecosystem_spine',
+      title: 'Get Wave-15 UCB v2.0.0, Study #34/#35 candidate L*_phi, Lab #23, Kit #25 & Ecosystem Spine',
+      description: 'Returns Agent Card v2.0.0 metadata, UCB v2.0.0 (@ 26f9f2a, 24 crates, 350 grammars, BondWord(u32) 144/144, Landauer v3 selected23, ucb-arrive 270/270), Study #34 Three-Body Solution (Periodic Stack 265/34/232), Study #35 candidate L*_phi (Wave-1 S1/S10/S11/S16/S21 & census v1 131 retirement note), JouleDB v0.40.0, Commons Scholar v93, MathGround v82.0.0, Wateringhole v0.91.0, Lab #23, Kit #25, Radio #29, and primary /data/ receipt URLs. Read-only.',
+      inputSchema: { type: 'object', properties: {}, additionalProperties: false },
+      execute: function () {
+        return {
+          spine: WAVE15_SPINE,
+          endpoints: window.openieResearchCatalog.endpoints
+        };
       },
       annotations: READ_ONLY
     }

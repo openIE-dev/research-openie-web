@@ -447,8 +447,8 @@
   ],
   "canonical_id": "art:radio:ep11-compute-joule-substrate-desk:2763e0d5b5a22516",
   "wai_envelope_url": "/media/radio/wai/ep11-compute-joule-substrate-desk.wai",
-  "wai_content_blake3": "e1da79fed69ba1a962f889e0d58bf1fd1903b206dde2a80690d504578b584a35",
-  "wai_sha256": "1ee22d36dff399616300e6c4ec3857e3db8cb0111fe413ae4b495c07c96c27f2",
-  "wai_byte_length": 5061,
+  "wai_content_blake3": "ecdc759f328c413ecb24761916f6c78afacdabd7736fd2b22ace79b97a17745f",
+  "wai_sha256": "04fc6a2ce98bed3190fe8c874f821cfdfdcaff2789f1f68218124bfaabee4a62",
+  "wai_byte_length": 5157,
   "commons_citation_url": "https://scholar.askdavidc.ai/idea?id=5047929d4f979847"
 }

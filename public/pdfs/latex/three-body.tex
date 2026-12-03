@@ -96,6 +96,7 @@
 \newunicodechar{≤}{\ensuremath{\leq}}
 \newunicodechar{⟨}{\ensuremath{\langle}}
 \newunicodechar{⟩}{\ensuremath{\rangle}}
+\newunicodechar{★}{\ensuremath{\bigstar}}
 \usepackage{bookmark}
 \IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
 \urlstyle{same}
@@ -115,7 +116,7 @@
 
 \title{The Pursuit of AGI Resolves the Three-Body Problem in Computing}
 \author{David Charlot, Open Interface Engineering}
-\date{Version 1.2, 2 December 2026. HTML:
+\date{2 December 2026. HTML:
 https://research.openie.dev/papers/three-body/}
 
 \begin{document}
@@ -125,9 +126,22 @@ https://research.openie.dev/papers/three-body/}
 \setcounter{tocdepth}{2}
 \tableofcontents
 }
-\emph{Version 1.2, 2 December 2026. LaTeX PDF:
+\emph{\{\{revision\}\}. LaTeX PDF:
 \href{https://research.openie.dev/pdfs/latex/three-body.pdf}{/pdfs/latex/three-body.pdf}
-(\href{https://research.openie.dev/pdfs/latex/three-body.tex}{source}).}
+(\href{https://research.openie.dev/pdfs/latex/three-body.tex}{source}).
+Sequel prescription:
+\href{https://research.openie.dev/papers/three-body-solution/}{The
+Three-Body Solution} · Floor-indexed completeness \&
+\texttt{candidate\ L*\_φ}:
+\href{https://research.openie.dev/papers/ideal-language-derivation/}{Study
+\#35} · Companion realization:
+\href{https://research.openie.dev/papers/universal-coding-basis/}{Universal
+Coding Basis (\texttt{UCB\ v2.0.0\ @\ 26f9f2a})} ·
+\href{https://research.openie.dev/tutorials/?lab=lab-23-ucb-v2-0-threebody-arrive-lstar}{Guided
+Lab \#23} ·
+\href{https://research.openie.dev/replication/\#ucb-v2-0-threebody-arrive-lstar}{Replication
+Kit \#25} · \href{https://scholar.askdavidc.ai/threebody}{Commons
+Scholar \texttt{v93} (\texttt{/threebody})}.}
 
 \subsection{Abstract}\label{abstract}
 
@@ -309,97 +323,105 @@ interfaces}\label{the-three-bodies-of-computing-and-their-interfaces}
 
 \emph{Figure 1. The three bodies and their three interfaces. Diagram.
 The bodies are drawn solid because each is coherent alone. The dashed
-bands are the unexamined assumptions where failures originate---one
-canonical failure mode per edge: Envelope and Dimensional Drift
-(Theorist $\rightarrow$ Maker), Contract Drift and Envelope Reuse (Maker
-$\rightarrow$ User), and the Market-Selection and Hardware-Lottery Gap
-(User $\rightarrow$ Theorist). A
+bands are the unexamined assumptions where failures originate. A
 \href{https://research.openie.dev/figures/three-body/three-bodies.png}{PNG
 copy} is provided.}
 
-\subsubsection{3.1 Theorist to maker --- \emph{Envelope and Dimensional Drift}}\label{theorist-to-maker}
+\subsubsection{3.1 Theorist to maker}\label{theorist-to-maker}
 
-The canonical failure mode on the \textbf{Theorist $\rightarrow$ Maker}
-edge is \textbf{Envelope and Dimensional Drift}. A theorist's statement
-assumes a domain: physical units, numeric ranges, an operating envelope,
-an idealized machine. A maker's implementation assumes the statement is
-complete. When neither writes the envelope down as a machine-evaluated
-predicate, the implementation is correct for a world that is not the one
-it will run in.
+A theorist's statement assumes a domain: units, ranges, an operating
+envelope, an idealized machine. A maker's implementation assumes the
+statement is complete. When neither writes the envelope down, the
+implementation is correct for a world that is not the one it will run
+in.
 
 The loss of Mars Climate Orbiter in 1999 is the textbook case. The
 Mishap Investigation Board found that ground software supplied thruster
-impulse data in English units (pound-force seconds, \texttt{lbf$\cdot$s})
-where the navigation software expected metric units (newton seconds,
-\texttt{N$\cdot$s}), and that the error accumulated over the cruise
-until the spacecraft entered the atmosphere far below its planned
-altitude {[}12{]}. Each body did its own work. The unit and its scale
-factor were an interface assumption nobody checked.
+impulse data in English units (pound-force seconds) where the navigation
+software expected metric units (newton seconds), and that the error
+accumulated over the cruise until the spacecraft entered the atmosphere
+far below its planned altitude {[}12{]}. Each body did its own work. The
+unit was an interface assumption nobody checked.
 
-\subsubsection{3.2 Maker to user --- \emph{Contract Drift and Envelope Reuse}}\label{maker-to-user}
+\subsubsection{3.2 Maker to user}\label{maker-to-user}
 
-The canonical failure mode on the \textbf{Maker $\rightarrow$ User} edge
-is \textbf{Contract Drift and Envelope Reuse}. A maker publishes an
-interface and a user depends on it. The documentation states some of the
-contract. The rest is whatever the implementation happens to do. Hyrum's
-observation states the consequence: with enough users of an application
-programming interface (API), every observable behavior of the system
-will be depended on by somebody, whatever the contract promises
-{[}13{]}. Spolsky's essay on leaky abstractions makes the complementary
-point: every nontrivial abstraction exposes, to some degree, what it was
-built to hide {[}14{]}.
+A maker publishes an interface and a user depends on it. The
+documentation states some of the contract. The rest is whatever the
+implementation happens to do. Hyrum's observation states the
+consequence: with enough users of an API, every observable behavior of
+the system will be depended on by somebody, whatever the contract
+promises {[}13{]}. Spolsky's essay on leaky abstractions makes the
+complementary point: every nontrivial abstraction exposes, to some
+degree, what it was built to hide {[}14{]}.
 
 The first flight of Ariane 5 in 1996 shows how a maker's assumption
-crosses to a new user under envelope reuse. The inquiry board found that
-the inertial reference software reused from Ariane 4 converted a 64-bit
-floating point value related to horizontal velocity into a 16-bit signed
-integer; on the faster Ariane 5 trajectory the value exceeded the range,
-the conversion raised an exception, both reference units shut down, and
-the launcher broke up about 40 seconds after the start of the flight
+crosses to a new user. The inquiry board found that the inertial
+reference software reused from Ariane 4 converted a 64-bit floating
+point value related to horizontal velocity into a 16-bit signed integer;
+on the faster Ariane 5 trajectory the value exceeded the range, the
+conversion raised an exception, both reference units shut down, and the
+launcher broke up about 40 seconds after the start of the flight
 sequence {[}15{]}. The software was correct for the envelope it was
 written for. The envelope was an interface assumption that traveled with
 the code without being restated or checked {[}15, 16{]}.
 
-The same contract drift appears at the hardware boundary. An
-instruction-set architecture (ISA) is a contract that vendors revise.
-Reduced Instruction Set Computer Five (RISC-V)'s unprivileged
-specification lists several ratified bases and a long and growing list
-of ratified extensions {[}17{]}. Apple moved the Mac from Intel
-processors to Apple silicon, announced in 2020, and supplies Rosetta as
-a translation layer for applications built for the earlier contract;
-Apple's page also states that from macOS 28 Rosetta will remain only for
-certain older games {[}18{]}. The translation layer is itself an
-interface with a published end. Software written as if the instruction
-contract were fixed meets a revision it did not expect, and the remedy
-is another interface layer.
+The same pattern appears at the hardware boundary. An instruction set is
+a contract that vendors revise. RISC-V's unprivileged specification
+lists several ratified bases and a long and growing list of ratified
+extensions {[}17{]}. Apple moved the Mac from Intel processors to Apple
+silicon, announced in 2020, and supplies Rosetta as a translation layer
+for applications built for the earlier contract; Apple's page also
+states that from macOS 28 Rosetta will remain only for certain older
+games {[}18{]}. The translation layer is itself an interface with a
+published end. Software written as if the instruction contract were
+fixed meets a revision it did not expect, and the remedy is another
+interface layer.
 
-\subsubsection{3.3 User to theorist --- \emph{The Market-Selection and Hardware-Lottery Gap}}\label{user-to-theorist}
+\subsubsection{3.3 User to theorist}\label{user-to-theorist}
 
-The canonical failure mode on the \textbf{User $\rightarrow$ Theorist}
-return edge is \textbf{The Market-Selection and Hardware-Lottery Gap}.
-Users learn what a system actually does under live workloads, where it
-fails, what energy it expends, and what they meant to ask for. Unless
-that operational knowledge returns to the theorists as a revised formal
-statement, the next specification repeats the old assumptions. Zave and
-Jackson's account of requirements makes the specification half of the
-gap precise: a requirement is a statement about the environment, a
-specification is a statement at the interface, and the domain knowledge
-that connects them is often unwritten {[}19{]}. Hooker's ``hardware
-lottery'' exposes the selection half working in reverse: research ideas
-succeed or fail according to the commercial hardware and software
-toolchains that happen to be available, not on their mathematical or
-physical merits alone {[}20{]}. Commercial market selection amplifies
-incumbent substrates and legacy surface conventions rather than
-returning observed operational intent and Landauer thermodynamic
-efficiency to theorists, so what makers happened to ship constrains what
-theorists formalize next.
+The return path is the least examined. Users learn what a system
+actually does, where it fails and what they meant to ask for. Unless
+that knowledge returns to the theorists as a revised statement, the next
+specification repeats the old assumptions. Zave and Jackson's account of
+requirements makes the gap precise: a requirement is a statement about
+the environment, a specification is a statement at the interface, and
+the domain knowledge that connects them is often unwritten {[}19{]}.
+Hooker's ``hardware lottery'' shows the return path working in reverse:
+research ideas succeed or fail according to the hardware and software
+that happen to be available, not on their merits alone, so what makers
+built shapes what theorists can think {[}20{]}.
 
-\subsubsection{3.4 Why the instability looks
-irreducible}\label{why-the-instability-looks-irreducible}
+\subsubsection{3.4 Three named failure modes and why the instability
+looks
+irreducible}\label{three-named-failure-modes-and-why-the-instability-looks-irreducible}
+
+Taken together, Sections 3.1 to 3.3 isolate one characteristic failure
+mode on each of the three interfaces:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Theorist-to-maker: envelope erasure.} Units, numeric ranges,
+  and physical operating envelopes assumed by the specification are
+  omitted at implementation time (Mars Climate Orbiter {[}12{]}).
+\item
+  \textbf{Maker-to-user: contract and revision drift.} Callers bind to
+  incidental implementation behavior {[}13, 14{]} while makers revise
+  instruction sets, word widths, or trajectory envelopes underneath
+  existing code (Ariane 5 {[}15, 16{]}; ISA transitions {[}17, 18{]}).
+\item
+  \textbf{User-to-theorist: the market-selection gap.} Production
+  workloads and deployed hardware filter which tools and abstractions
+  survive in the market before field failure modes or true workload
+  invariants return to the specification {[}19, 20{]}. What wins
+  adoption by convenience or incumbent hardware fit is mistaken for
+  theoretical sufficiency.
+\end{enumerate}
 
 Each body sees only its own coherent model. From inside any one body,
-the failures above look like bad luck or someone else's mistake, because
-the cause lies on an edge no body owns. This is the computing
+these three failure modes look like bad luck or someone else's mistake,
+because the cause lies on an edge no body owns. This is the computing
 counterpart of the claim that three bodies have no simple formula: no
 single participant's model predicts the whole. Sculley and colleagues
 found the same structure inside machine learning systems, where the
@@ -669,93 +691,95 @@ It does not show that the configuration extends to stacks that span
 several organizations. The protocols of Section 8 are written to test
 that.
 
-\subsection{7. The hardware side --- Hardware as an Active Selection Agent, Verified Historical FFT Anchors, and the Periodic Stack}\label{the-hardware-side}
+\subsection{7. Hardware as a constraining and selecting
+agent}\label{hardware-as-a-constraining-and-selecting-agent}
 
 The hardware boundary is where interface assumptions become physical: a
 supply voltage, a thermal envelope, a memory model, an instruction
-contract. Section 3.2 gave the instruction contract as an example of a
-maker's interface that is revised over time {[}17, 18{]}, and Section
-3.3 named how commercial hardware availability filters which theoretical
-ideas survive {[}20{]}. A stack that treats hardware as a passive, fixed
-backdrop has an unexamined interface at its lowest level, and
+contract, and the thermodynamic cost of erasing state (\(k_B T \ln 2\)
+per irreversible bit erased at temperature \(T\) {[}43{]}). Section 3.2
+gave the instruction contract as an example of a maker's interface that
+is revised over time {[}17, 18{]}. A stack that treats hardware as a
+passive recipient has an unexamined interface at its lowest level, and
 Proposition 2 says that a mismatch there can reach every level above.
 
-More strongly, \textbf{hardware acts as an active third-force selection
-agent} that constrains and selects surviving algorithms, numeric
-representations, and software abstractions:
+Hardware is an active agent in this configuration: it
+\textbf{constrains} what can execute within bounded time and energy, and
+it \textbf{selects} which software abstractions survive in practice
+{[}20{]}. Treating that boundary as a lossless channel from intent to
+instruction stream {[}44{]}---isolated behind explicit hexagonal ports
+and checked adapters {[}45{]}---requires verifiable historical and
+physical anchors rather than extrapolated rhetoric:
 
-\begin{enumerate}
-\def\labelenumi{\arabic{enumi}.}
+\begin{itemize}
 \tightlist
 \item
-  \textbf{Verified historical Fast Fourier Transform (\texttt{FFT})
-  hardware-selection anchors (\texttt{TI SPRU011} and \emph{EDN}
-  \texttt{1982}).} Early Digital Signal Processor (\texttt{DSP}) history
-  illustrates how architectural specialization selects algorithmic
-  realizations at verified microsecond scales without invoking
-  unverified sub-picosecond or femtosecond extrapolations. In Texas
-  Instruments (\texttt{TI}) \texttt{SPRU011} (\emph{TMS32010 / TMS320C25
-  Digital Signal Processor User's Guides and Application Reports})
-  {[}43{]} and the \texttt{1982} \emph{EDN} (\emph{Electronic Design
-  News}) \texttt{DSP} benchmark series {[}44{]}, a \texttt{64}-point
-  radix-2 complex \texttt{FFT} executes in \textbf{\texttt{555\,\textmu s}} on
-  the first-generation \texttt{TMS32010} (\texttt{1982}) and drops to
-  \textbf{\texttt{217\,\textmu s}} on the \texttt{TMS320C25} (\texttt{1986})---a
-  \(2.56\times\) speedup driven by single-cycle hardware
-  multiply-accumulate (\texttt{MAC}) datapaths and bit-reversed
-  addressing modes that selected radix-2 in-place formulations over
-  general-purpose microprocessor code.
+  \textbf{Verified digital signal processing (\texttt{DSP}) timing
+  anchors.} On a \texttt{256}-point complex Fast Fourier Transform
+  (\texttt{FFT}), compiled \texttt{1987} C code required
+  \textbf{\texttt{440\ ms} on an Intel \texttt{8088}
+  (\texttt{4.77\ MHz})} and \textbf{\texttt{110\ ms} on a Motorola
+  \texttt{68010} (\texttt{10\ MHz})} {[}48{]}, whereas dedicated
+  single-chip \texttt{DSP} assembly ran in \textbf{\texttt{16\ ms} on
+  the Texas Instruments \texttt{TMS32010}} and \textbf{\texttt{3.44\ ms}
+  on the \texttt{TMS320C25}} (\texttt{555\ µs} and \texttt{217\ µs} at
+  \texttt{64} points) {[}46{]}, alongside \texttt{272\ µs} for a
+  \texttt{32}-point complex \texttt{FFT} reported in \emph{EDN}
+  (\texttt{1982}) {[}47{]}---a \texttt{27.5×} to \texttt{127.9×}
+  platform-plus-code reduction resting strictly on measured
+  millisecond-to-microsecond figures (note: microprocessor timings
+  measure compiled C whereas \texttt{DSP} timings report vendor
+  hand-coded assembly).
 \item
-  \textbf{Canonical Periodic Stack inventory (\texttt{265} primitives
-  across \texttt{34} families; \texttt{est\_j} vs.\ \texttt{measured\_j}
-  separation).} Mapping physical and architectural substrates across the
-  Open Interface Engineering \textbf{Periodic Stack} catalogs
-  \textbf{\texttt{265} computational primitives organized across
-  \texttt{34} families, comprising \texttt{33} populated primitives and
-  \texttt{232} open structural gaps}. Every cell enforces strict
-  provenance non-mixing (\(\texttt{measured\_j} \perp \texttt{reported\_j} \perp \texttt{est\_j} \perp \texttt{unmetered}\)): in particular,
-  \textbf{superconducting vortex memory enters strictly as
-  \texttt{modeled} (\texttt{est\_j}), not \texttt{measured}
-  (\texttt{measured\_j})}, preventing analytical device projections from
-  being conflated with external direct-current (\texttt{DC}) shunt
-  measurements.
+  \textbf{Canonical Periodic Stack inventory and modeled-versus-measured
+  separation.} Across the companion Periodic Stack table of
+  computational and substrate mechanisms
+  (\href{https://compute.openie.dev/stack}{\texttt{compute.openie.dev/stack}}),
+  \textbf{\texttt{265} primitives span \texttt{34} families}, with
+  \textbf{\texttt{33} cells having shipping silicon and \texttt{232}
+  explicit hardware gaps} where dedicated realizations remain open
+  (expanded in the sequel study,
+  \href{https://research.openie.dev/papers/three-body-solution/}{\emph{The
+  Three-Body Solution}}, and indexed across computational floors via
+  \textbf{\texttt{candidate\ L*\_φ}} in
+  \href{https://research.openie.dev/papers/ideal-language-derivation/}{Study
+  \#35}). Prospective cryogenic or \textbf{superconducting vortex memory
+  erasure entries enter strictly as \emph{modeled}, not \emph{measured}}
+  (\texttt{est\_j}, never \texttt{measured\_j}), until external
+  power-rail instrumentation is attached.
 \item
-  \textbf{Hardware-invariant Landauer-multiple efficacy and
-  \texttt{8}-Stratum Bonding (\texttt{UCB v1.6.0 @ 09e0b85}).} To
-  prevent the User $\rightarrow$ Theorist market-selection gap from
-  locking software to transient silicon quirks, the \textbf{Universal
-  Coding Basis} (\texttt{UCB v1.6.0} at commit \texttt{09e0b85},
-  \texttt{21} \texttt{\#![no\_std]}, \texttt{\#![forbid(unsafe\_code)]}
-  crates across \texttt{302} measured grammars; live observatory
-  \url{https://scholar.askdavidc.ai/quantum}) {[}46{]} anchors efficacy
-  to multiples of Landauer's physical bit-erasure limit {[}45{]} at
-  \(T = 300\text{ K}\) (\(k_B T \ln 2 \approx 2{,}871\text{ yJ/bit}\)):
-  \[
-  \eta_{\text{Landauer}}(E, b) = \frac{E}{b \cdot k_B T \ln 2}
-  \]
-  Scoring energy \(E\) per \(b\) irreversible bits in Landauer multiples
-  keeps substrate rankings hardware-invariant across eras---ordering
-  \texttt{SkyWater 130 nm} post-layout \texttt{46,918}-Metal-Oxide-Semiconductor Field-Effect Transistor (\texttt{MOSFET}) Simulation Program with Integrated Circuit Emphasis (\texttt{SPICE}) sign-off
-  (\texttt{43 pJ/vec} \texttt{est\_j}) and \texttt{NVIDIA Jetson AGX Thor}
-  \texttt{TI INA3221} canonical lookup (\texttt{9.17 nJ}
-  \texttt{measured\_j}) on their respective non-mixed ledgers while the
-  joint expressiveness-and-formalism filter
-  (\(E_{\text{expr}} \ge 0.5 \land F_{\text{form}} \ge 0.25\)) selects
-  \texttt{21} surface languages {[}46{]}. Across the \texttt{64}-element
-  Minimum Basis Nucleus (\texttt{N64}, \(8\) foundational strata
-  \(\times 8\) orthogonal generators packed into one \texttt{u64}
-  bitmask), composition is governed by the \textbf{\texttt{8}-Stratum
-  Bonding Rule}:
-  \[
-  \operatorname{strata\_mask}(\text{composed}) = \operatorname{strata\_mask}(a) \mathbin{|} \operatorname{strata\_mask}(b)
-  \]
-  Composing modules \(a\) and \(b\) must preserve every touched stratum
-  bit (\texttt{8}-bit occupancy union); dropping an occupied stratum
-  leaks an unexamined value, control, state, relational, concurrency,
-  capability, interface, or verification assumption across the handoff
-  {[}46{]}. Within this paper, hardware enters under that same
-  explicitness gate and Landauer-multiple joule ranking as software.
-\end{enumerate}
+  \textbf{Hardware-invariant ranking via Landauer multiples
+  (\texttt{UCB\ v2.0.0\ @\ 26f9f2a}).} Because absolute energy shrinks
+  across process nodes while \(k_B T \ln 2\) fixes the thermodynamic
+  floor at temperature \(T\) {[}43{]}, expressing efficacy as multiples
+  of the Landauer limit keeps candidate rankings invariant under uniform
+  silicon scaling while exposing genuine algorithmic and boxing
+  overhead. In
+  \href{https://research.openie.dev/papers/universal-coding-basis/}{\texttt{UCB\ v2.0.0}
+  (\texttt{@\ 26f9f2a}, \texttt{24} \texttt{\#!{[}no\_std{]}}
+  \texttt{\#!{[}forbid(unsafe\_code){]}} crates, \texttt{350} measured
+  grammars with \texttt{0} \texttt{SemanticGenerator} residuals)},
+  \texttt{ucb-threebody}
+  (\href{https://research.openie.dev/data/threebody-v2-0-conformance.json}{\texttt{/data/threebody-v2-0-conformance.json}},
+  \href{https://research.openie.dev/data/landauer-v3-40.jsonl}{\texttt{/data/landauer-v3-40.jsonl}})
+  evaluates Fleming--Wallace geometric-mean Landauer \texttt{v3}
+  multiples across raw
+  \texttt{greensoftwarelab/Energy-Languages\ @\ 1356528} \texttt{RAPL}
+  logs (\texttt{selected23} alongside \texttt{21} Table-4
+  \texttt{selected21}), coupled across \texttt{Commons\ Scholar\ v93}
+  (\href{https://scholar.askdavidc.ai/threebody}{\texttt{https://scholar.askdavidc.ai/threebody}}),
+  \texttt{JouleDB\ v0.40.0}, \texttt{MathGround\ v82.0.0} (\texttt{512}
+  \texttt{MCP} tools), and \texttt{Wateringhole\ v0.91.0} (\texttt{221}
+  tools), and packaged in
+  \href{https://research.openie.dev/tutorials/?lab=lab-23-ucb-v2-0-threebody-arrive-lstar}{Guided
+  Lab \#23} and
+  \href{https://research.openie.dev/replication/\#ucb-v2-0-threebody-arrive-lstar}{Replication
+  Kit \#25}.
+\end{itemize}
+
+Within this paper, the hardware side is an explicit selecting interface,
+and a hardware result enters under the same gate and the same
+provenance-labeled energy ranking as software.
 
 \subsection{8. Protocols}\label{protocols}
 
@@ -847,19 +871,18 @@ default performance & Proposition 4 \\
 TBP-F5 & An interface inventory of a working system finds failures whose
 cause cannot be assigned to any interface assumption, with every body
 correct to its own model & The interface account of instability \\
-TBP-F6 (\texttt{TBS-F6}) & \emph{Hardware-Selection \& Landauer
-Stratum-Bonding Invariance}: composing two verified \texttt{N64} forms
-drops an occupied stratum bit
-(\texttt{strata\_mask(composed) != strata\_mask(a) | strata\_mask(b)})
-without leaking an interface assumption, or Landauer-multiple rankings
-(\(E / (b \cdot k_B T \ln 2)\) at \(300\text{ K}\)) invert across
-verified hardware generations (\texttt{TMS32010}
-\texttt{555\,\textmu s} \(\rightarrow\) \texttt{TMS320C25}
-\texttt{217\,\textmu s} \texttt{64}-point complex \texttt{FFT}
-{[}43, 44{]} \(\rightarrow\) \texttt{SkyWater 130 nm}
-\texttt{43 pJ/vec} \texttt{est\_j} {[}46{]}) at matched specification
-gates & The active hardware-selection and lossless \texttt{8}-stratum
-bonding account of Section 7 (Propositions 3 and 5) \\
+TBP-F6 (\texttt{TBS-F6}) & Moving a checked representation across two
+verified hardware generations (such as the \texttt{TMS32010}
+\texttt{555\ µs} to \texttt{TMS320C25} \texttt{217\ µs}
+\texttt{64}-point \texttt{FFT} contract {[}46{]} or modern silicon nodes
+in \texttt{ucb-threebody} \texttt{UCB\ v2.0.0\ @\ 26f9f2a},
+\href{https://research.openie.dev/data/threebody-v2-0-conformance.json}{\texttt{/data/threebody-v2-0-conformance.json}}
+/ \texttt{selected23}
+\href{https://research.openie.dev/data/landauer-v3-40.jsonl}{\texttt{/data/landauer-v3-40.jsonl}})
+inverts Landauer-multiple ordering without a change in irreversible bit
+erasure, or admits a modeled substrate cell (\texttt{265} primitives /
+\texttt{34} families / \texttt{232} gaps) as \texttt{measured\_j} &
+Proposition 5 and the hardware-selection account of Section 7 \\
 \end{longtable}
 }
 
@@ -1103,31 +1126,38 @@ Practice,'' in \emph{Central European Functional Programming School},
 Lecture Notes in Computer Science 6299, Springer, 2010, pp.~268 to 305.
 \href{https://doi.org/10.1007/978-3-642-17685-2_8}{doi:10.1007/978-3-642-17685-2\_8}
 
-{[}43{]} Texas Instruments, \emph{TMS32010 and TMS320C25 Digital Signal
-Processor User's Guides and FFT Application Reports} (\texttt{SPRU011},
-\texttt{64}-point radix-2 complex \texttt{FFT} execution benchmarks:
-\texttt{555\,\textmu s} on \texttt{TMS32010}, 1982--1983;
-\texttt{217\,\textmu s} on \texttt{TMS320C25}, 1986), Texas Instruments
-Incorporated, Dallas, TX.
-
-{[}44{]} R. H. Cushman, ``DSP microprocessors: 64-point complex FFT
-benchmarks,'' \emph{EDN} (\emph{Electronic Design News}), 1982--1986 DSP
-directory series.
-
-{[}45{]} R. Landauer, ``Irreversibility and heat generation in the
-computing process,'' \emph{IBM Journal of Research and Development}
+{[}43{]} R. Landauer, ``Irreversibility and Heat Generation in the
+Computing Process,'' \emph{IBM Journal of Research and Development}
 5(3), 1961, pp.~183 to 191.
 \href{https://doi.org/10.1147/rd.53.0183}{doi:10.1147/rd.53.0183}
 
-{[}46{]} Open Interface Engineering, ``The Universal Coding Basis: An
-Orthogonal 64-Element Computational Nucleus and Deterministic Design
-Gate for Software Automation (\texttt{UCB v1.6.0} at commit
-\texttt{09e0b85}, \texttt{21} \texttt{\#![no\_std]} crates, \texttt{302}
-measured grammars, \texttt{ucb-quantum} post-layout
-\texttt{46,918}-MOSFET \texttt{SkyWater 130 nm} \texttt{SPICE}
-\texttt{43 pJ/vec} \texttt{est\_j}, Landauer-multiple efficacy, and
-\texttt{8}-stratum bonding),'' 2026.
-\url{https://research.openie.dev/papers/universal-coding-basis/} $\cdot$
-\url{https://scholar.askdavidc.ai/quantum}
+{[}44{]} C. E. Shannon, ``A Mathematical Theory of Communication,''
+\emph{Bell System Technical Journal} 27(3), 1948, pp.~379 to 423 and 623
+to 656.
+\href{https://doi.org/10.1002/j.1538-7305.1948.tb01338.x}{doi:10.1002/j.1538-7305.1948.tb01338.x}
+
+{[}45{]} A. Cockburn, ``Hexagonal architecture (Ports and Adapters),''
+Alistair Cockburn Technical Essays, 2005.
+https://alistair.cockburn.us/hexagonal-architecture/
+
+{[}46{]} Texas Instruments, \emph{TMS320 Family Development Support
+Reference Guide} (\texttt{SPRU011}), Table 2-3, p.~2-13, 1986
+(\texttt{256}-point complex \texttt{FFT}: \texttt{16\ ms}
+\texttt{TMS32010}, \texttt{3.44\ ms} \texttt{TMS320C25} radix-2 looped;
+\texttt{64}-point: \texttt{555\ µs} \texttt{TMS32010}, \texttt{217\ µs}
+\texttt{TMS320C25}).
+https://bitsavers.org/components/ti/TMS320xx/tools/TI\_TMS320\_Development\_Support\_Reference\_Guide\_1986.pdf
+
+{[}47{]} R. H. Cushman, ``EDN Product Showcase: ICs and
+semiconductors,'' \emph{EDN}, 16 July 1982 (publisher online reprint;
+\texttt{TMS320} \texttt{32}-point complex \texttt{FFT} in
+\texttt{272\ µs}).
+https://www.edn.com/edn-product-showcase-ics-and-semiconductors/
+
+{[}48{]} J. A. S. Angus and M. T. Whitaker, ``Parameter extraction using
+the Winograd Fourier transform,'' \emph{Proceedings of the European
+Conference on Speech Technology (ECST)}, Edinburgh, pp.~1144 to 1147,
+1987.
+\href{https://doi.org/10.21437/ECST.1987-59}{doi:10.21437/ECST.1987-59}
 
 \end{document}

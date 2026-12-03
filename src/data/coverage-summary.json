@@ -9,7 +9,7 @@
   "horizontal_films_count": 164,
   "vertical_films_count": 41,
   "total_films_count": 205,
-  "radio_episodes_count": 29,
+  "radio_episodes_count": 30,
   "spoken_selector_codes_count": 50,
   "sign_language_slots_count": 5,
   "speakers_reach_millions": 7787.5,
@@ -120,7 +120,7 @@
     "voiced_90s_quarantined_variants_count": 9,
     "radio_rss_feeds_on_disk_count": 31,
     "radio_rss_target_feeds_count": 31,
-    "radio_opus_24kbps_on_disk_count": 29,
+    "radio_opus_24kbps_on_disk_count": 30,
     "radio_multilang_digest_count": 31,
     "ad_extended_m4a_studies_count": 41,
     "ad_voiced_mix_m4a_studies_count": 41,
@@ -128,8 +128,8 @@
     "mobile_sub1mb_mp4_studies_count": 41,
     "mobile_lowbw_max_bytes": 677829,
     "easy_read_tv_studies_count": 41,
-    "easy_read_radio_episodes_count": 29,
-    "braille_html_transcripts_count": 70,
+    "easy_read_radio_episodes_count": 30,
+    "braille_html_transcripts_count": 71,
     "sourcesheets_count": 41,
     "aac_concepts_count": 38,
     "asr_verified_tracks_total": 1054,
@@ -3492,7 +3492,7 @@
       "mobile_mp4_exists": true,
       "mobile_mp4_bytes": 237426,
       "mobile_mp4_j_per_min": 109.41,
-      "film_15s_bytes": 1712089,
+      "film_15s_bytes": null,
       "langs_15s_voiced": [
         "en"
       ],
@@ -9774,6 +9774,20 @@
     }
   },
   "radio_assets": {
+    "ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82": {
+      "id": "ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82",
+      "number": 30,
+      "opus_url": "/media/radio/opus/ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82.opus",
+      "opus_exists": true,
+      "opus_bytes": 4108609,
+      "source_sheet_slug": "ideal-language-derivation",
+      "source_sheet_url": "/sourcesheets/ideal-language-derivation/",
+      "braille_transcript_url": "/transcripts/ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82/",
+      "transcode_j_per_min": 12.41,
+      "kv260_net_j_per_min": 1.64,
+      "transcode_energy_class": "measured_j",
+      "studio_voice_energy_class": "unmetered"
+    },
     "ep29-ideal-language-derivation-lstar-wave2": {
       "id": "ep29-ideal-language-derivation-lstar-wave2",
       "number": 29,

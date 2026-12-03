@@ -8,7 +8,7 @@ complete: true
 
 <div id="the-pursuit-of-agi-resolves-the-three-body-problem-in-computing" class="anchor-alias" aria-hidden="true"></div>
 
-リビジョン 395f081、2026年11月4日。LaTeX PDF: [/pdfs/latex/three-body.pdf](/pdfs/latex/three-body.pdf) ([source](/pdfs/latex/three-body.tex)).
+*{{revision}}。LaTeX PDF：[/pdfs/latex/three-body.pdf](/pdfs/latex/three-body.pdf)（[ソース](/pdfs/latex/three-body.tex)）。続編処方箋：[『三体ソリューション』](/papers/three-body-solution/) · フロア指標付き完全性と `candidate L*_φ`：[研究 #35](/papers/ideal-language-derivation/) · 姉妹実装：[普遍コーディング基底（`UCB v2.0.0 @ 26f9f2a`）](/papers/universal-coding-basis/) · [ガイド付きラボ #23](/tutorials/?lab=lab-23-ucb-v2-0-threebody-arrive-lstar) · [再現キット #25](/replication/#ucb-v2-0-threebody-arrive-lstar) · [Commons Scholar `v93`（`/threebody`）](https://scholar.askdavidc.ai/threebody)。*
 
 <div id="abstract" class="anchor-alias" aria-hidden="true"></div>
 
@@ -34,7 +34,7 @@ complete: true
 
 **核心的主張。** 計算システムの不安定性は主体そのものではなく、検証されていないインタフェースに位置する。人工汎用知能（AGI）を、すべての主体とスタックのすべての層で正しく動作すべきシステムとして真剣に追求することは、すべてのインタフェース仮定を明示し検証することを要求する。すべてのインタフェース仮定が明示かつ検証されたスタックは、厳密な意味で安定である。すなわち、ある層で行われた修正はその層で正しく保たれ、上位のすべての層に伝播する。これがタイトルが示す解決策である。
 
-この主張は工学的かつ理論的である。定義は[Section 5](#5-definitions-and-propositions)に示し、インタフェース文献は[Section 4](#4-the-interface-literature)でレビューし、証拠は独立にテストされた検証済みシステムから得た（[Section 6](#6-the-stabilized-configuration)）。さらに、主張を打ち負かすプロトコルと反証手段は[Section 8](#8-protocols)および[Section 9](#9-falsifiers)に示す。
+この主張は工学的かつ理論的である。定義は[第5節](#5-definitions-and-propositions)に示し、インタフェース文献は[第4節](#4-the-interface-literature)でレビューし、証拠は独立にテストされた検証済みシステムから得た（[第6節](#6-the-stabilized-configuration)）。さらに、主張を打ち負かすプロトコルと反証手段は[第8節](#8-protocols)および[第9節](#9-falsifiers)に示す。
 
 <div id="2-the-three-body-problem-and-what-the-analogy-carries" class="anchor-alias" aria-hidden="true"></div>
 
@@ -77,7 +77,7 @@ complete: true
 
 ## 3. 計算の三体とそのインターフェース
 
-![Diagram of three bodies, theorists, makers and users, drawn as circles at the corners of a triangle. Each edge between two bodies is an interface drawn as a band, labeled with the assumptions that cross it: theorist to maker carries the specification, its units and its operating envelope; maker to user carries the API, the version and the voltage and timing limits; user to theorist carries the actual use, the observed failures and the intent that was never written. Dashed portions of each band mark assumptions that no body writes down or checks.](/figures/three-body/three-bodies.svg)
+![三角形の頂点に円として描かれた三つの主体（理論家、製作者、利用者）の図。二つの主体の間の各エッジは帯として描かれたインタフェースであり、そこを越える仮定がラベル付けされている：理論家から製作者へは仕様、その単位、動作エンベロープを運び、製作者から利用者へはAPI、バージョン、電圧およびタイミング上限を運び、利用者から理論家へは実運用、観測された失敗、書かれなかった意図を運ぶ。各帯の破線部分は、どの主体も書き留めず検証もしない仮定を示す。](/figures/three-body/three-bodies.svg)
 
 *図 1. 三つの主体とその三つのインタフェース。図。各主体は単独で整合的であるため実線で描かれる。破線のバンドは検証されない仮定であり、失敗が生じる場所である。[PNG コピー](/figures/three-body/three-bodies.png) が提供されている。*
 
@@ -111,10 +111,17 @@ complete: true
 第三のインタフェース故障モードは、最も検証が手薄な還流経路に生じる**市場淘汰およびハードウェア・ロッタリーの乖離**である。利用者は実運用を通じて、システムが実際に何を行い、どこで破綻し、本来何を要求すべきであったかを学習する。しかし市場の商業的淘汰は、どの運用知見が理論側へ還流するかをフィルタリングしてしまう。その知見が改訂された仕様記述として理論家へ戻らない限り、次世代の仕様は古い前提を反復する。Zave と Jackson による要求工学の定式化はこの乖離を厳密に捉えている：要求とは環境に関する言明であり、仕様とはインタフェースにおける言明であって、両者を媒介するドメイン知識は多くの場合書かれないままである [19]。Hooker の「ハードウェア・ロッタリー」（hardware lottery）はこの還流経路が逆向きにも働くことを示す：研究アイデアの成否は理論的優劣だけでなく、たまたま市場で利用可能なハードウェアおよびソフトウェア基盤との適合性に左右されるため、製作者が作ったものが理論家の思考可能な範囲を規定してしまう [20]。
 
 <div id="34-why-the-instability-looks-irreducible" class="anchor-alias" aria-hidden="true"></div>
+<div id="34-three-named-failure-modes-and-why-the-instability-looks-irreducible" class="anchor-alias" aria-hidden="true"></div>
 
-### 3.4 なぜ不安定性が還元不可能に見えるのか
+### 3.4 三つの名づけられた故障モード、およびなぜ不安定性が還元不可能に見えるのか
 
-各主体は自らの一貫したモデルしか認識できない。任意の主体の内部から見ると、上記の失敗は不運や他者のミスのように見える。なぜなら原因はどの主体も所有しない境界に存在するからである。これは、三つの主体が単純な式で表せないという主張の計算論的対応物であり、単一の参加者のモデルが全体を予測できないことを示す。Sculleyらは機械学習システム内でも同様の構造を発見した。そこではモデルコードはシステムのごく一部に過ぎず、保守コストの大部分は接着コード、設定、データ依存性、未宣言のコンシューマ、すなわちインタフェース[21]に存在する。
+第 3.1 節から第 3.3 節を合わせると、三つのインタフェースのそれぞれに固有の故障モードが一つずつ分離される。
+
+1. **理論家から製作者へ：エンベロープ消去。** 仕様が前提とした物理単位、数値範囲、および物理的動作エンベロープが実装時に脱落する（マーズ・クライメート・オービター [12]）。
+2. **製作者から利用者へ：契約および改訂ドリフト。** 呼び出し側が偶発的な実装挙動に結合する一方で [13, 14]、製作者が既存コードの足元で命令セット、語長、または軌道エンベロープを改訂する（アリアン 5 [15, 16]；命令セット移行 [17, 18]）。
+3. **利用者から理論家へ：市場選択ギャップ。** 本番ワークロードと配備済みハードウェアは、現場の故障モードや真のワークロード不変条件が仕様へと還流する前に、どのツールや抽象化が市場で生き残るかをフィルタリングしてしまう [19, 20]。利便性や既存ハードウェアとの適合によって採用を勝ち取ったものが、理論的十分性と取り違えられる。
+
+各主体は自らの一貫したモデルしか認識できない。任意の主体の内部から見ると、これら三つの故障モードは不運や他者のミスのように見える。なぜなら原因はどの主体も所有しない境界に存在するからである。これは、三つの主体が単純な式で表せないという主張の計算論的対応物であり、単一の参加者のモデルが全体を予測できないことを示す。Sculley らは機械学習システム内でも同様の構造を発見した。そこではモデルコードはシステムのごく一部に過ぎず、保守コストの大部分は接着コード、設定、データ依存性、未宣言のコンシューマ、すなわちインタフェース [21] に存在する。
 
 <div id="4-the-interface-literature" class="anchor-alias" aria-hidden="true"></div>
 
@@ -184,7 +191,7 @@ complete: true
 
 ## 6. 安定化された配置
 
-![Diagram of the same three bodies, now arranged at the corners of an equilateral triangle inside a rotating frame, in the manner of the Lagrange configuration. Each interface band is solid and carries a check mark and a short label: the specification written once, the gate at entry, and the trace and receipt that return to the theorist. At the centre sits a shared frame labeled one specification, one gate, joules as the ranking.](/figures/three-body/stabilized.svg)
+![ラグランジュ配置にならい、回転座標系の内部で正三角形の頂点に配置された三つの主体の図。各インタフェースの帯は実線であり、チェックマークと短いラベル（一度だけ書かれた仕様、入口のゲート、理論家へ戻るトレースとレシート）を備える。中央には「一つの仕様、一つのゲート、順位付けとしてのジュール」と記された共有フレームが位置する。](/figures/three-body/stabilized.svg)
 
 *図 2. 安定化された構成。図。物理学では、三つの物体が回転フレーム内で相対位置を保つ。計算科学では、共有フレームが明示的で機械検査可能な意図の記述となり、すべてのインタフェース仮定が検証されるため、三つの物体はシステムが変化しても関係を保つ。[PNG コピー](/figures/three-body/stabilized.png) が提供されている。*
 
@@ -198,9 +205,9 @@ complete: true
 
 ### 6.2 すべてのインターフェース仮定の明示
 
-![Diagram of a stack with six levels from intent at the top through specification, gate, projections and runtime to hardware and energy. Between each pair of adjacent levels sits an interface drawn as a small gate with its assumption and its check written beside it. A correction made at the runtime level is drawn with arrows rising through each checked interface to the levels above.](/figures/three-body/stack-checks.svg)
+![最上位の意図から、仕様、ゲート、射影、ランタイムを経てハードウェアとエネルギーに至る6層のスタックの図。隣接する各2層の間には小さなゲートとして描かれたインタフェースがあり、その横に仮定と検査が記されている。ランタイム層で行われた修正は、検査された各インタフェースを上向きの矢印で通過し、上位の層へと継承される。](/figures/three-body/stack-checks.svg)
 
-*Figure 3. The stack with every interface checked. Diagram. A [PNG copy](/figures/three-body/stack-checks.png) is provided.*
+*図 3. すべてのインタフェースが検査されたスタック。図。[PNG コピー](/figures/three-body/stack-checks.png) が提供されている。*
 
 この手法は三つのステップからなる。スタックのすべての境界を列挙せよ。各境界について、受信側が依拠する仮定を述語として記述し、その仮定を各通過時に評価するメカニズムに名前を付けよ。チェックが失敗した場合、その破綻は該当境界に位置し、修正はそのレベルで行われ、該当境界のチェックを通過して上位レベルへ継承される。
 
@@ -218,14 +225,19 @@ complete: true
 この証拠は、チェックを前提に構築された単一システムから得られたものである。 安定化された構成が存在し、維持可能であることを示しているが、構成が複数組織にまたがるスタックに拡張できることは示していない。 第8節のプロトコルはそれをテストするために記述されている。
 
 <div id="7-the-hardware-side" class="anchor-alias" aria-hidden="true"></div>
+<div id="7-hardware-as-a-constraining-and-selecting-agent" class="anchor-alias" aria-hidden="true"></div>
 
-## 7. ハードウェア側
+## 7. 制約し選択する主体としてのハードウェア
 
-ハードウェアはソフトウェアの下に横たわる受動的な基層ではなく、物理的制約の中で実現可能な計算を規定し、どのアルゴリズム的抽象が実世界で生き残るかを選別する能動的な選択主体である [20]。ハードウェア境界において、インタフェース仮定は電源電圧、熱エンベロープ、メモリモデル、そして時代とともに改訂される命令契約といった物理的実体となる [17, 18]。ハードウェアを固定不変とみなすスタックは最下層に未検証のインタフェースを抱え込み、命題 2 が示す通り、そこでの不一致は上位のあらゆる層へ波及し得る。
+ハードウェア境界において、インタフェース仮定は物理的実体となる。すなわち、電源電圧、熱エンベロープ、メモリモデル、命令契約、そして状態を消去する熱力学的コスト（温度 $T$ において不可逆に消去される 1 ビットあたり $k_B T \ln 2$ [43]）である。第 3.2 節では、時代とともに改訂される製作者のインタフェースの例として命令契約を挙げた [17, 18]。ハードウェアを受動的な受け手とみなすスタックは最下層に未検証のインタフェースを抱え込み、命題 2 が示す通り、そこでの不一致は上位のあらゆる層へ到達し得る。
 
-デジタル信号処理の検証済み歴史データは、数学的変換が不変のまま物理エンベロープがいかに世代間で移動するかを明確に示している。Texas Instruments のリファレンスガイド `SPRU011` [43] および 1982 年以降の *EDN* 単一チップ DSP ベンチマーク系列 [44] において、`64` 点基数 2 複素 `FFT` の実行時間は第一世代 NMOS `TMS32010`（`1982` 年）の `555 µs` から第二世代 CMOS `TMS320C25`（`1986` 年）の `217 µs` へと短縮された（単一サイクルのハードウェア積和演算 `MAC` データパスとビット逆順アドレッシングによる `2.56x` の高速化であり、未検証のサブピコ秒外挿を一切伴わない）。さらに `UCB v1.6.0`（`@ 09e0b85`）における `SkyWater 130 nm` ポストレイアウト `46,918` MOSFET `BSIM4` `SPICE` アナログサインオフでは `43 pJ/vec`（`est_j`）に達している [46]。正準**周期スタック**（*Periodic Stack*）のインベントリは、この物理・計算領域を `34` ファミリーにわたる `265` プリミティブ（実装済み `33`、未充足の構造的ギャップ `232`）として体系化する。第 8 節の厳格なエネルギー非混同規律（`measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered`）に従い、超伝導ボルテックスメモリのような探索的極低温デバイスは解析的モデル値（`modeled`、`est_j`）として明記され、外部計測値（`measured_j`）と混同されることはない。
+この構成においてハードウェアは能動的な主体である。すなわち、有界な時間とエネルギーの内部で何が実行可能かを**制約**し、どのソフトウェア抽象が実世界で生き残るかを**選択**する [20]。その境界を明示的なヘキサゴナル・ポートと検査済みアダプタ [45] の背後に隔離し、意図から命令列へと至る可逆な通信路 [44] として扱うには、外挿された修辞ではなく検証可能な歴史的・物理的アンカーが不可欠である。
 
-生のレイテンシや絶対ジュール値はプロセスノードごとに変動するため、`UCB v1.6.0 (@ 09e0b85)`（`N64`：`u64` フットプリント内に `8` 層・`64` 個の直交生成元を格納し、`21` 個の `#![no_std]` クレートと `302` の実測文法を網羅）[46] は、実効性を $300\text{ K}$ におけるランダウアーの熱力学的限界 [45]（$k_B T \ln 2 \approx 2.871 \times 10^{-21}\text{ J/bit}$）に対するハードウェア不変な倍数 $E / (b \cdot k_B T \ln 2)$ として評価する。これにより、正確性ゲートを通過した構成の相対順位はシリコン世代を超えて保たれ、さらに `8` 層の無損失結合則があらゆる合成において関与する全層の保持（`strata_mask(composed) == strata_mask(a) | strata_mask(b)`）を強制することで、境界を越えた暗黙の仮定漏洩を遮断する [46]。
+- **検証済みのデジタル信号処理（`DSP`）タイミング・アンカー。** `256` 点複素高速フーリエ変換（`FFT`）において、`1987` 年のコンパイル済み C コードは **Intel `8088`（`4.77 MHz`）上で `440 ms`**、**Motorola `68010`（`10 MHz`）上で `110 ms`** を要したのに対し [48]、専用シングルチップ `DSP` のアセンブリは **Texas Instruments `TMS32010` 上で `16 ms`**、**`TMS320C25` 上で `3.44 ms`**（`64` 点ではそれぞれ `555 µs` および `217 µs`）で動作し [46]、さらに *EDN*（`1982` 年）で報告された `32` 点複素 `FFT` の `272 µs` [47] と並び、ミリ秒からマイクロ秒の実測値に厳密に依拠した `27.5×` から `127.9×` のプラットフォーム＋コード短縮を示している（注：マイクロプロセッサのタイミングはコンパイル済み C の計測値であるのに対し、`DSP` のタイミングはベンダ公表の手書きアセンブリ値である）。
+- **正準 Periodic Stack インベントリとモデル値対実測値の分離。** 計算および基盤メカニズムを体系化した姉妹表 Periodic Stack（[`compute.openie.dev/stack`](https://compute.openie.dev/stack)）では、**`34` ファミリにわたる `265` 個のプリミティブ**のうち、**`33` セルに出荷済みシリコンが存在し、`232` 個の明示的なハードウェア・ギャップ**で専用実装が未解決のまま残されている（続編研究[『三体ソリューション』](/papers/three-body-solution/)で展開され、[研究 #35](/papers/ideal-language-derivation/) において **`candidate L*_φ`** を介して計算フロアごとに索引付けされている）。将来的な極低温デバイスや**超伝導渦メモリの消去エントリは、外部電源レール計測器が接続されるまで厳格に*実測値*ではなく*モデル値*として扱われる**（`est_j` であり、決して `measured_j` ではない）。
+- **ランダウアー倍数によるハードウェア不変な順位付け（`UCB v2.0.0 @ 26f9f2a`）。** プロセスノードの微細化とともに絶対エネルギーは縮小する一方、温度 $T$ における熱力学的下限は $k_B T \ln 2$ によって固定されるため [43]、効力をランダウアー限界の倍数として表現することで、一様なシリコン微細化の下でも候補の順位が不変に保たれ、真のアルゴリズム的オーバーヘッドおよびボクシング・オーバーヘッドが露わになる。[`UCB v2.0.0`（`@ 26f9f2a`、`24` 個の `#![no_std]` `#![forbid(unsafe_code)]` クレート、`SemanticGenerator` 残差 `0` 件の実測 `350` 文法）](/papers/universal-coding-basis/) において、`ucb-threebody`（[`/data/threebody-v2-0-conformance.json`](/data/threebody-v2-0-conformance.json)、[`/data/landauer-v3-40.jsonl`](/data/landauer-v3-40.jsonl)）は生の `greensoftwarelab/Energy-Languages @ 1356528` `RAPL` ログ上で Fleming-Wallace 幾何平均ランダウアー `v3` 倍数を評価し（表 4 の `21` 言語 `selected21` と並行して `selected23` を選出）、`Commons Scholar v93`（[`https://scholar.askdavidc.ai/threebody`](https://scholar.askdavidc.ai/threebody)）、`JouleDB v0.40.0`、`MathGround v82.0.0`（`512` 個の `MCP` ツール）、および `Wateringhole v0.91.0`（`221` ツール）と連携し、[ガイド付きラボ #23](/tutorials/?lab=lab-23-ucb-v2-0-threebody-arrive-lstar) および[再現キット #25](/replication/#ucb-v2-0-threebody-arrive-lstar) にパッケージ化されている。
+
+本稿においてハードウェア側は明示的な選択インタフェースであり、ハードウェアの結果もソフトウェアと同一のゲートおよび同一の出自ラベル付きエネルギー順位付けの下で扱われる。
 
 <div id="8-protocols" class="anchor-alias" aria-hidden="true"></div>
 
@@ -276,7 +288,7 @@ complete: true
 | TBP-F3 | cross-body プロトコルにおいて、共有表現は区間内で文書記述と同程度のインタフェース失敗しか特定しない | 明示的に検査されたインタフェースが主体間のハンドオフを安定化させるという主張 |
 | TBP-F4 | generality プロトコルにおいて、デフォルトを仮定するエージェントは、チェックを行うエージェントと同等のデフォルト性能で、様々なタスクを同等以上の成功率で通過する | 命題 4 |
 | TBP-F5 | 稼働中システムのインタフェースインベントリは、原因をいかなるインタフェース仮定にも帰属できない失敗を検出し、各主体は自身のモデルに対して正しい | インタフェースによる不安定性の説明 |
-| TBP-F6 (`TBS-F6`) | 検証済みハードウェア世代間（`TMS32010` `555 µs` -> `TMS320C25` `217 µs` [43, 44] -> `SkyWater 130 nm` `43 pJ/vec` `est_j` [46]）において、$300\text{ K}$ でのランダウアー倍数 $E / (b \cdot k_B T \ln 2)$ [45] による実効性評価がインタフェース契約の変更なしに同一 `N64` カーネル群の相対順位を逆転させる、または `UCB v1.6.0` の検証済み合成が拒否されることなく `strata_mask(composed) == strata_mask(a) | strata_mask(b)` に違反する | 第 7 節の能動的ハードウェア選択および 8 層無損失結合則（命題 3 および命題 5） |
+| TBP-F6 (`TBS-F6`) | 検査済み表現を検証済みの 2 つのハードウェア世代間（`TMS32010` `555 µs` から `TMS320C25` `217 µs` への `64` 点 `FFT` 契約 [46]、あるいは `ucb-threebody` `UCB v2.0.0 @ 26f9f2a` の [`/data/threebody-v2-0-conformance.json`](/data/threebody-v2-0-conformance.json) / `selected23` [`/data/landauer-v3-40.jsonl`](/data/landauer-v3-40.jsonl) における現代シリコンノードなど）で移行させた際、不可逆ビット消去の変化なしにランダウアー倍数の順序が逆転する、あるいはモデル化された基盤セル（`265` プリミティブ / `34` ファミリ / `232` ギャップ）を `measured_j` として受容する | 命題 5 および第 7 節のハードウェア選択による説明 |
 
 <div id="10-limits-of-the-argument" class="anchor-alias" aria-hidden="true"></div>
 <div id="10-scope-and-method" class="anchor-alias" aria-hidden="true"></div>
@@ -383,10 +395,14 @@ complete: true
 
 [42] A. Kennedy, "Types for Units-of-Measure: Theory and Practice," in *Central European Functional Programming School*, Lecture Notes in Computer Science 6299, Springer, 2010, pp. 268 to 305. doi:10.1007/978-3-642-17685-2_8
 
-[43] Texas Instruments, *TMS32010 and TMS320C25 Digital Signal Processor User's Guides and FFT Application Reports* (`SPRU011`, `64`-point radix-2 complex `FFT` execution benchmarks: `555 µs` on `TMS32010`, 1982-1983; `217 µs` on `TMS320C25`, 1986), Texas Instruments Incorporated, Dallas, TX.
+[43] R. Landauer, "Irreversibility and Heat Generation in the Computing Process," *IBM Journal of Research and Development* 5(3), 1961, pp. 183 to 191. doi:10.1147/rd.53.0183
 
-[44] R. H. Cushman, "DSP microprocessors: 64-point complex FFT benchmarks," *EDN* (*Electronic Design News*), 1982-1986 DSP directory series.
+[44] C. E. Shannon, "A Mathematical Theory of Communication," *Bell System Technical Journal* 27(3), 1948, pp. 379 to 423 and 623 to 656. doi:10.1002/j.1538-7305.1948.tb01338.x
 
-[45] R. Landauer, "Irreversibility and heat generation in the computing process," *IBM Journal of Research and Development* 5(3), 1961, pp. 183 to 191. doi:10.1147/rd.53.0183
+[45] A. Cockburn, "Hexagonal architecture (Ports and Adapters)," Alistair Cockburn Technical Essays, 2005. https://alistair.cockburn.us/hexagonal-architecture/
 
-[46] Open Interface Engineering, "The Universal Coding Basis: An Orthogonal 64-Element Computational Nucleus and Deterministic Design Gate for Software Automation (`UCB v1.6.0 @ 09e0b85`, `21` `#![no_std]` crates, `302` measured grammars, `ucb-quantum` post-layout `46,918`-MOSFET `SkyWater 130 nm` `SPICE` `43 pJ/vec` `est_j`, Landauer-multiple efficacy, and `8`-stratum bonding)," 2026. https://research.openie.dev/papers/universal-coding-basis/ , https://scholar.askdavidc.ai/quantum , https://github.com/openIE-dev/universal-coding-basis
+[46] Texas Instruments, *TMS320 Family Development Support Reference Guide* (`SPRU011`), Table 2-3, p. 2-13, 1986 (`256`-point complex `FFT`: `16 ms` `TMS32010`, `3.44 ms` `TMS320C25` radix-2 looped; `64`-point: `555 µs` `TMS32010`, `217 µs` `TMS320C25`). https://bitsavers.org/components/ti/TMS320xx/tools/TI_TMS320_Development_Support_Reference_Guide_1986.pdf
+
+[47] R. H. Cushman, "EDN Product Showcase: ICs and semiconductors," *EDN*, 16 July 1982 (publisher online reprint; `TMS320` `32`-point complex `FFT` in `272 µs`). https://www.edn.com/edn-product-showcase-ics-and-semiconductors/
+
+[48] J. A. S. Angus and M. T. Whitaker, "Parameter extraction using the Winograd Fourier transform," *Proceedings of the European Conference on Speech Technology (ECST)*, Edinburgh, pp. 1144 to 1147, 1987. doi:10.21437/ECST.1987-59

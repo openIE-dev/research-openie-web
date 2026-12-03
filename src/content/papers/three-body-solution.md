@@ -29,16 +29,19 @@ board_metered: false
   <li>AST: Abstract Syntax Tree</li>
   <li>BLAKE3: BLAKE3 cryptographic hash function</li>
   <li>BLC: Binary Lambda Calculus</li>
+  <li>BOND: BondWord compositional interface falsifier family</li>
   <li>C2: Well-founded loop variant and clock atom</li>
   <li>C4: Explicit fast-fail guard atom</li>
   <li>C25: Texas Instruments TMS320C25 digital signal processor</li>
-  <li>CAS: Compare-And-Swap atomic coordination</li>
+  <li>CAS: Compare-And-Swap coordination and Content-Addressed Storage</li>
+  <li>CDC: Change-Data-Capture and Clock-Domain Crossing</li>
   <li>CI: Confidence Interval</li>
   <li>CID: Content Identifier</li>
   <li>CLBG: Computer Language Benchmarks Game</li>
   <li>CMOS: Complementary Metal-Oxide-Semiconductor</li>
   <li>CPU: Central Processing Unit</li>
   <li>DAG: Directed Acyclic Graph</li>
+  <li>DBSP: Database Stream Processor incremental view maintenance</li>
   <li>DC: Direct Current</li>
   <li>DFS: Depth-First Search</li>
   <li>DOI: Digital Object Identifier</li>
@@ -61,11 +64,13 @@ board_metered: false
   <li>G1: Canonicalized construct-name granularity</li>
   <li>G2: Concept-lexicon granularity</li>
   <li>G3: Stratum-level granularity</li>
+  <li>G4: Bounded verification ring four</li>
   <li>GC: Garbage Collection</li>
   <li>GEMM: General Matrix Multiply</li>
   <li>GF: Structural field-role signature granularity</li>
   <li>HIL: Hardware-in-the-Loop</li>
   <li>HLDS: High-Level Data Structure</li>
+  <li>HMI: Human-Machine Interface</li>
   <li>I1: Footprint homomorphism invariant</li>
   <li>I2: Stratum-local writes invariant</li>
   <li>I3: Complete mediation invariant</li>
@@ -86,6 +91,7 @@ board_metered: false
   <li>LUT: Lookup Table</li>
   <li>LUT6: Six-Input Lookup Table</li>
   <li>M6: Provenance-tagged energy receipt atom</li>
+  <li>MCP: Model Context Protocol</li>
   <li>MCU: Microcontroller Unit</li>
   <li>MDL: Minimum Description Length</li>
   <li>MHz: Megahertz</li>
@@ -98,8 +104,10 @@ board_metered: false
   <li>NBER: National Bureau of Economic Research</li>
   <li>NEC: Nippon Electric Company</li>
   <li>OEIS: On-Line Encyclopedia of Integer Sequences</li>
+  <li>OLTP: Online Transaction Processing</li>
   <li>OOPSLA: Object-Oriented Programming, Systems, Languages, and Applications</li>
   <li>PACMPL: Proceedings of the ACM on Programming Languages</li>
+  <li>PG18: PostgreSQL 18</li>
   <li>PL: Programming Language</li>
   <li>PMIC: Power Management Integrated Circuit</li>
   <li>QMA: Quantum Merlin-Arthur complexity class</li>
@@ -113,12 +121,14 @@ board_metered: false
   <li>S5: Append-only monotone log atom</li>
   <li>S6: Internal ring-state carrier atom</li>
   <li>SDF: Synchronous Dataflow</li>
+  <li>SF: Scale Factor</li>
   <li>SI: International System of Units</li>
   <li>SKI: S, K, I combinator calculus</li>
   <li>SOS: Structural Operational Semantics</li>
   <li>SPRU011: Texas Instruments TMS320 Family Development Support Reference Guide</li>
   <li>SQL: Structured Query Language</li>
   <li>SRAM: Static Random-Access Memory</li>
+  <li>SURF: Succinct Range Filter</li>
   <li>SWE: Software Engineering</li>
   <li>TBP: Three-Body Problem predecessor falsifier family</li>
   <li>TBS: Three-Body Solution falsifier family</li>
@@ -129,6 +139,8 @@ board_metered: false
   <li>TMS32020: Second-generation Texas Instruments TMS320 processor</li>
   <li>TMS320C25: CMOS Texas Instruments TMS320C25 processor</li>
   <li>TOPS: Tera-Operations Per Second</li>
+  <li>TPC: Transaction Processing Performance Council</li>
+  <li>TPS: Transactions Per Second</li>
   <li>TS: TypeScript</li>
   <li>UCB: Universal Coding Basis</li>
   <li>V2: Explicit sum-variant elimination atom</li>
@@ -140,7 +152,7 @@ board_metered: false
   <li>WCET: Worst-Case Execution Time</li>
 </ul>
 
-*{{revision}}. Sequel to [The Pursuit of AGI Resolves the Three-Body Problem in Computing](/papers/three-body/).*
+*{{revision}}. Sequel to [The Pursuit of AGI Resolves the Three-Body Problem in Computing](/papers/three-body/). Companion realizations: [Universal Coding Basis (`UCB v2.0.0 @ 26f9f2a`)](/papers/universal-coding-basis/) · [Study #35 (`candidate L*_φ`)](/papers/ideal-language-derivation/) · [Guided Lab #23](/tutorials/?lab=lab-23-ucb-v2-0-threebody-arrive-lstar) · [Replication Kit #25](/replication/#ucb-v2-0-threebody-arrive-lstar) · [Commons Scholar `v93` (`/threebody`)](https://scholar.askdavidc.ai/threebody).*
 
 ## Abstract
 
@@ -226,7 +238,7 @@ Mapping the path from `human intent → codifiable language → computable fabri
 
 ### 5.1 Core vocabulary as a derivation function, not a dogma
 
-A central methodological finding of our cross-grammar compression study (`411` unique deduplicated grammars covering `263` of `270` named OpenIE entries, with `n = 240` qualifying as general programming languages and `7` lacking public Tree-sitter grammars: `Austral`, `Ezhil`, `Nadeshiko`, `Alusus`, `PARI/GP`, `FORM`, and `Cadabra`, of which `Austral`, `PARI/GP`, and `FORM` resolve via `Menhir`, `Bison`, and `tree-sitter-form`) is that **full-coverage surface vocabulary diverges while frequency-threshold cores saturate**:
+A central methodological finding of our cross-grammar compression study (`411` unique deduplicated grammars initially covering `263` of `270` named OpenIE entries with `n = 240` general programming languages, after which `ucb-arrive v1.9.0 @ ee516a5` closed all `7` missing Constellation names—`Austral`, `Ezhil`, `Nadeshiko`, `Alusus`, `PARI/GP`, `FORM`, and `Cadabra`—to `270 / 270` in an append-only `prev_cid` arrival ledger and `ucb-threebody v2.0.0 @ 26f9f2a` expanded `#![no_std]` measured grammars to **`350` across `24` `#![no_std]` `#![forbid(unsafe_code)]` crates with `0` `SemanticGenerator` residuals** in [`/data/threebody-v2-0-conformance.json`](/data/threebody-v2-0-conformance.json) and [`/data/ucb-v2-0-manifest.json`](/data/ucb-v2-0-manifest.json)) is that **full-coverage surface vocabulary diverges while frequency-threshold cores saturate**:
 
 $$N_{\text{core}}(\theta, \gamma, \mathcal{S}) = \bigl|\{\, c \;:\; \text{df}_{\mathcal{S}}(c) \ge \theta \,\}\bigr|, \qquad N_{\text{cover}}(t, \gamma, n) \approx K_\gamma \cdot n^\beta \quad (\beta \approx 0.79\text{--}0.87).$$
 
@@ -240,16 +252,16 @@ Here $\mathcal{S}$ is the grammar sample, $\gamma \in \{\text{G0}, \text{G1}, \t
 | `G2` concepts + open residual | `3,731` | `0.80` | `24` | `36 ± 0` | `48` | `2,048` | `282` |
 | `G3` semantic strata | `9` | `0.00` | `7` | `9` | `9` | `9` | `9` |
 
-Between `65%` and `78%` of raw or canonicalized surface constructs appear in only a single grammar. Demanding `100%` unbucketed surface coverage creates a moving target that grows as $n^\beta$ with every arriving grammar, whereas $N_{\text{core}}(\theta, \gamma, \mathcal{S})$ flattens by $n \approx 25$. Under this derivation function, **`131` is not an axiom**: it is the empirical evaluation of $N_{\text{core}}$ at $\theta \approx 8.8\%$ on `G1` declared names (`21` of `240` grammars) and simultaneously matches `99%` pooled concept usage coverage ($N_{99} = 120\text{--}137$ at `G2`) across `37` languages parsed over *Rosetta Code* [22] and `60` pinned open-source repositories, where a median single language spends `90%` of its AST nodes on just `25–26` constructs (`28–29` concepts pooled) and declared top-`131` shares only `63–66` names with usage top-`131`.
+Between `65%` and `78%` of raw or canonicalized surface constructs appear in only a single grammar. Demanding `100%` unbucketed surface coverage creates a moving target that grows as $n^\beta$ with every arriving grammar, whereas $N_{\text{core}}(\theta, \gamma, \mathcal{S})$ flattens by $n \approx 25$. Under this derivation function, **`131` is not an axiom**: it is the empirical evaluation of $N_{\text{core}}$ at $\theta \approx 8.8\%$ on `G1` declared names (`21` of `240` grammars) and simultaneously matches `99%` pooled concept usage coverage ($N_{99} = 120\text{--}137$ at `G2`) across `37` languages parsed over *Rosetta Code* (`RosettaCodeData @ 1d475861` [22]) and `60` pinned open-source repositories, where a median single language spends `90%` of its AST nodes on just `25–26` constructs (`28–29` concepts pooled) and declared top-`131` shares only `63–66` names with usage top-`131`. [Study #35 (`/papers/ideal-language-derivation/`)](/papers/ideal-language-derivation/) makes this stratification explicit by separating `census v1`'s `131` surface names (kept strictly as an intermediate surface mapping table) from the `64` `N64` `BondWord(u32)` compiler generators and the floor-indexed derived core **`candidate L*_φ`** (`count open`).
 
 ### 5.2 The 64-atom nucleus, port-and-effect bonding, and honest residuals
 
-Beneath surface syntax sits the **Universal Coding Basis (`UCB` / `N64`)** ([`/papers/universal-coding-basis/`](/papers/universal-coding-basis/) [23]): `64` orthogonal semantic generators organized across `8` computer-science strata (`Value`, `Control`, `State`, `Relational`, `Concurrency`, `Capability`, `Interface`, `Verification`), spanned by `24` canonical software molecules (`0` dead atoms). Both the `131`-construct surface core and the `64`-atom semantic nucleus are presented here strictly as **working hypotheses under test** (`TBS-F4`), never as unassailable constants.
+Beneath surface syntax sits the **Universal Coding Basis (`UCB v2.0.0 @ 26f9f2a` / `N64`)** ([`/papers/universal-coding-basis/`](/papers/universal-coding-basis/) [23]): `64` orthogonal semantic generators organized across `8` computer-science strata (`Value`, `Control`, `State`, `Relational`, `Concurrency`, `Capability`, `Interface`, `Verification`), spanned by `24` canonical software molecules (`0` dead atoms) across **`24` `#![no_std]` `#![forbid(unsafe_code)]` crates** (`ucb-dreaming v1.7.0 @ d1e96a2`, `v1.8.0 @ 37af56b`, `ucb-arrive v1.9.0 @ ee516a5`, and `ucb-threebody v2.0.0 @ 26f9f2a`) and **`350` measured grammars**. Both the `131`-construct surface core (`census v1`) and the `64`-atom semantic nucleus are presented here strictly as **working hypotheses under test** (`TBS-F4`), never as unassailable constants.
 
 Two structural safeguards keep this map honest:
 
-1. **Answering semantic ontology relativity (Turner & Eden).** Turner and Eden [24, 25] demonstrate that a programming language's ontology shifts depending on whether one adopts set-theoretic denotational semantics or constructive type-theoretic semantics. The `N64` nucleus resolves this ambiguity by typing each atom $a \in \{0, \dots, 63\}$ via a concrete `32`-bit operational **interface word** $\iota(a) = \langle \sigma, \text{in}, \text{out}, \text{rd}, \text{wr}, \text{ext}\rangle$ (`BondWord(u32)`) over small-step state transitions [26] and four compositional bonds—sequence `;`, Bernstein-disjoint parallel $\otimes$ [27], single-owner fused carrier $\&$, and verification witness $\langle g \rangle$—decided in $O(|\text{term}|)$ mask operations without combinatorial enumeration.
-2. **Measurement without admission walls.** The Constellation **measures; it never rejects or censors arriving languages**. In the append-only arrival pipeline (`ucb-arrive`), any grammar node type not mapped by the invertible construct-to-term table enters an **explicit, published residual set** rather than being silently folded into a catch-all bucket that manufactures tautological `100%` coverage. Completeness means nothing essential was silently discarded.
+1. **Answering semantic ontology relativity (Turner & Eden).** Turner and Eden [24, 25] demonstrate that a programming language's ontology shifts depending on whether one adopts set-theoretic denotational semantics or constructive type-theoretic semantics. The `N64` nucleus resolves this ambiguity by typing each atom $a \in \{0, \dots, 63\}$ via a concrete `32`-bit operational **interface word** $\iota(a) = \langle \sigma, \text{in}, \text{out}, \text{rd}, \text{wr}, \text{ext}\rangle$ (`BondWord(u32)`, packing all `64` words in `256 B` over `11` sorts `Unit..Any`) over small-step state transitions [26] and four compositional bonds—sequence `;`, Bernstein-disjoint parallel $\otimes$ [27], single-owner fused carrier $\&$, and verification witness $\langle g \rangle$—decided in $O(|\text{term}|)$ mask operations without combinatorial enumeration, backed by `4` zero-axiom Lean `4.36.0` modules (`Bond`, `BondCert`, `Arrive`, `Necessity`), `144 / 144` (`100.0% >= 95%`, Clopper–Pearson `0.0206`) `BOND-F3` bond mutants killed, and `144 / 144` `Landed(m, L)` round-trip acceptance receipts across `6` languages (`BOND-F5`, [`/data/bonding-arrive-v1-9-conformance.json`](/data/bonding-arrive-v1-9-conformance.json)).
+2. **Measurement without admission walls.** The Constellation **measures; it never rejects or censors arriving languages**. In the append-only arrival pipeline (`ucb-arrive v1.9.0 @ ee516a5`), any grammar node type not mapped by the invertible construct-to-term table enters an **explicit, published residual set** rather than being silently folded into a catch-all bucket that manufactures tautological `100%` coverage. Completeness means nothing essential was silently discarded.
 
 ## 6. Expressiveness, efficacy, and redundancy as measuring tools
 
@@ -277,8 +289,8 @@ normalized per non-fungible **unit of meaning** $M(t)$ (the canonical construct 
 
 Applying the explicit editorial lens $E(L) \ge 0.50 \land \rho(L, f) \le 4.0$ ($F \ge 0.25$) across the `40`-language Computer Language Benchmarks Game (`CLBG`) cohort of Pereira et al. [30] (`Haswell i5-4460` `RAPL` CPU + DRAM) exposes both strong separation and aggregation sensitivity that must be stated transparently:
 
-- **Suite-total table (`Pereira 2021` Table 4 arithmetic energy sum):** Selects **`21` languages**—`14` directly measured (`C` $\rho = 1.00$ at $2.02 \times 10^{22}$ $E_L$/task, `Rust` $1.03$, `C++` $1.34$, `Ada` $1.70$, `Java` $1.98$, `Pascal` $2.14$, `Common Lisp` $2.27$, `OCaml` $2.40$, `Fortran` $2.52$, `Swift` $2.79$, `Haskell` $3.10$, `C#` $3.14$, `Go` $3.23$, `Dart` $3.83$) plus `7` provisional inclusions flagged `needs_measurement` (`D`, `Nim`, `Scala`, `Kotlin`, `Zig`, `Clojure`, `Julia`)—while demoting `F#` ($4.13$), `JavaScript` ($4.45$), `Racket` ($7.91$), `TypeScript` ($21.50$), `PHP` ($29.30$), `Erlang` ($42.23$), `Ruby` ($69.91$), `Python` ($75.88$), and `Perl` ($79.58$).
-- **Raw-log geometric-mean sensitivity [31]:** Re-computing geometric means over raw per-task `RAPL` logs (`6–10` tasks, dropping counter wraps so no single heavy benchmark dominates) selects **`23` languages**: `F#` ($4.13 \to 2.67$), `JavaScript` ($4.45 \to 3.26$), and `TypeScript` ($21.50 \to 3.74$ across `6` tasks) cross below $\rho = 4.0$, whereas `Dart` moves to $4.48$, with `Haskell`, `JavaScript`, `TypeScript`, and `Dart` sitting on the leave-one-task-out boundary.
+- **Suite-total table (`Pereira 2021` Table 4 arithmetic energy sum, `selected21`):** Selects **`21` languages**—`14` directly measured (`C` $\rho = 1.00$ at $2.02 \times 10^{22}$ $E_L$/task, `Rust` $1.03$, `C++` $1.34$, `Ada` $1.70$, `Java` $1.98$, `Pascal` $2.14$, `Common Lisp` $2.27$, `OCaml` $2.40$, `Fortran` $2.52$, `Swift` $2.79$, `Haskell` $3.10$, `C#` $3.14$, `Go` $3.23$, `Dart` $3.83$) plus `7` provisional inclusions flagged `needs_measurement` (`D`, `Nim`, `Scala`, `Kotlin`, `Zig`, `Clojure`, `Julia`)—while demoting `F#` ($4.13$), `JavaScript` ($4.45$), `Racket` ($7.91$), `TypeScript` ($21.50$), `PHP` ($29.30$), `Erlang` ($42.23$), `Ruby` ($69.91$), `Python` ($75.88$), and `Perl` ($79.58$).
+- **Raw-log geometric-mean sensitivity (`selected23` in `ucb-threebody`, [`/data/landauer-v3-40.jsonl`](/data/landauer-v3-40.jsonl)) [31]:** Re-computing Fleming–Wallace geometric means over raw `greensoftwarelab/Energy-Languages @ 1356528` per-task `RAPL` logs (`6–10` tasks, dropping counter wraps so no single heavy benchmark dominates) selects **`23` languages** (`selected23`): `F#` ($4.13 \to 2.67$), `JavaScript` ($4.45 \to 3.26$), and `TypeScript` ($21.50 \to 3.74$ across `6` tasks) cross below $\rho = 4.0$, whereas `Dart` moves to $4.48$, with `Haskell`, `JavaScript`, `TypeScript`, and `Dart` sitting on the leave-one-task-out boundary.
 - **Runtime and toolchain caveat:** As van Kempen et al. [32] show in controlled re-analyses, language energy differences largely track runtime, memory traffic, and implementation choices rather than syntax labels in isolation; imputed siblings must never be mixed with direct `RAPL` or DC-shunt measurements.
 
 ### 6.3 Redundancy $R(L)$: Shannon and Kolmogorov proxies
@@ -341,7 +353,7 @@ To demonstrate Definition 1 without inventing prospective numbers, we trace one 
 
 - **Pass entry ($s_k$):** An incoming specification arrives as an unseen residual task (cold `RepoFormJepa` synthesis on NVIDIA Jetson AGX Thor `TI INA3221` physical DC rail shunts: **`0.357 J` net dynamic `measured_j`**, `3.619 J` gross; or for a `167.77M`-element `8`-thread dataflow schedule on `R5`, `LLM` baseline schedules consume `5.705×` higher `TI INA238` `measured_j` while four higher-scoring candidate schedules harbor shared-memory race or bank-conflict hazards [43]).
 - **Three-interface check:** (i) *Intent–language:* candidate programs are stripped to identifier-free De Bruijn `Form`s (`0.0` alpha-rename drift across Rust, Python, and C) and checked against `EARS` input/output probes; (ii) *Language–fabric:* `ucb-fabric` R1–R5 static analyzers reject all `4 / 4` hazardous high-scoring schedules before execution [43]; (iii) *Hardware–mathematics:* the surviving verified artifact is content-addressed by `BLAKE3` and lowered into constant-time `G0` / `VAULT16` `LUT6` `SRAM` slots rather than left in autoregressive token space [39, 41].
-- **Pass exit ($s_{k+1}$):** Unchecked interface hazards on the admitted path drop to `0` (`4 / 4` race/conflict candidates refused); the Periodic Stack lookup/routing cell is exercised directly (`VAULT16` `64.00 KB` `Beneš-LUT6` `SRAM` vault replaying `1,464 / 1,464` crystallized perturbations [41]); and recurring execution energy on the identical Jetson AGX Thor `TI INA3221` rail drops from **`0.357 J` to `9.17 nJ` net dynamic `measured_j`** (`0.164 µJ` gross—a **`38.9M×` dynamic `measured_j` reduction** on the same meter, while keeping `TI INA3221`, `TI INA238` `12.226 J` schedule `measured_j`, host `RAPL` `reported_j`, and analytical `est_j` strictly unmixed). Every subsequent caller inherits the verified receipt in $O(1)$.
+- **Pass exit ($s_{k+1}$):** Unchecked interface hazards on the admitted path drop to `0` (`4 / 4` race/conflict candidates refused); the Periodic Stack lookup/routing cell is exercised directly (`VAULT16` `64.00 KB` `Beneš-LUT6` `SRAM` vault replaying `1,464 / 1,464` crystallized perturbations [41]); and recurring execution energy on the identical Jetson AGX Thor `TI INA3221` rail drops from **`0.357 J` to `9.17 nJ` net dynamic `measured_j`** (`0.164 µJ` gross—a **`38.9M×` dynamic `measured_j` reduction** on the same meter, while keeping `TI INA3221`, `TI INA238` `12.226 J` schedule `measured_j`, host `RAPL` `reported_j`, and analytical `est_j` strictly unmixed). Every subsequent caller inherits the verified receipt in $O(1)$. All six falsifiers (`TBS-F1..TBS-F6`), the Felleisen [34] macro-expressibility kernel stratification, and the `selected21`/`selected23` Landauer `v3` tables execute deterministically in `ucb-threebody` (`UCB v2.0.0 @ 26f9f2a`, [`/data/threebody-v2-0-conformance.json`](/data/threebody-v2-0-conformance.json), [Guided Lab #23](/tutorials/?lab=lab-23-ucb-v2-0-threebody-arrive-lstar), [Replication Kit #25](/replication/#ucb-v2-0-threebody-arrive-lstar)) and surface live across `Commons Scholar v93` (`v0.67.0 @ 3ac6b9b`, `78` Model Context Protocol (`MCP`) tools, [`https://scholar.askdavidc.ai/threebody`](https://scholar.askdavidc.ai/threebody)), `JouleDB v0.40.0` (`@ 0ecbd2c`, `132` `MCP` tools, `67`-format `CAS`, Succinct Range Filter (`SURF` / `SuRF`), `FastLanes-1024`, `3`-table `CDC` `DBSP`, `298.9 ms` `TPC`-H `SF = 1.0` & `1.34×` `SF = 10.0`, `8 / 8` `PG18` `OLTP` at `20.9k TPS`), `MathGround v82.0.0` (`@ 741afa4`, `HMI` `10.6`, `512` `MCP` tools, `1,032` pillars, `356` waves, `81` gates, `570` six-kernel Lean `4.36.0` proofs), and `Wateringhole v0.91.0` (`@ 320bea83`, `221` tools, `204` `MCP` tools, `102` apps).
 
 ## 9. Conclusion
 
@@ -392,7 +404,7 @@ Four open foundational questions accompany these falsifiers for ongoing investig
 <li>M. McLoughlin, A. Sheng, C. Fallin, B. Parno, F. Brown, and A. VanHattum, "Scaling instruction-selection verification against authoritative ISA semantics," <i>Proceedings of the ACM on Programming Languages</i> 9(OOPSLA2), Article 418, pp. 4064–4090, 2025. doi:<a href="https://doi.org/10.1145/3764383">10.1145/3764383</a></li>
 <li>A. Cockburn, "Hexagonal architecture," Alistair Cockburn practitioner article, 2005. <a href="https://alistair.cockburn.us/hexagonal-architecture/">https://alistair.cockburn.us/hexagonal-architecture/</a></li>
 <li>S. Nanz and C. A. Furia, "A comparative study of programming languages in Rosetta Code," <i>Proceedings of the 37th International Conference on Software Engineering (ICSE)</i>, pp. 778–788, 2015. <a href="https://arxiv.org/abs/1409.0252">https://arxiv.org/abs/1409.0252</a></li>
-<li>Open Interface Engineering, "The 64-Element Minimum Basis Nucleus (N64) and Neutral Deterministic Design Control Plane (Lux)," 2026. <a href="/papers/universal-coding-basis/">/papers/universal-coding-basis/</a></li>
+<li>Open Interface Engineering, "The Universal Coding Basis: An Orthogonal 64-Element Computational Nucleus and Deterministic Design Gate for Software Automation (<code>UCB v2.0.0 @ 26f9f2a</code>, <code>24</code> <code>#![no_std]</code> crates, <code>350</code> measured grammars, <code>ucb-arrive</code> <code>BondWord(u32)</code>, and <code>ucb-threebody</code> <code>selected23</code>)," 2026. <a href="/papers/universal-coding-basis/">/papers/universal-coding-basis/</a> · <a href="/papers/ideal-language-derivation/">/papers/ideal-language-derivation/</a> · <a href="/tutorials/?lab=lab-23-ucb-v2-0-threebody-arrive-lstar">Guided Lab #23</a> · <a href="/replication/#ucb-v2-0-threebody-arrive-lstar">Replication Kit #25</a> · <a href="https://scholar.askdavidc.ai/threebody">https://scholar.askdavidc.ai/threebody</a></li>
 <li>R. Turner and A. H. Eden, "Towards a programming language ontology," in G. Dodig-Crnkovic and S. Stuart (eds.), <i>Computation, Information, Cognition: The Nexus and the Liminal</i>, Cambridge Scholars Publishing, pp. 147–159, 2007. <a href="https://eden-study.org/pubs/2007ontology/">https://eden-study.org/pubs/2007ontology/</a></li>
 <li>A. H. Eden and R. Turner, "Problems in the ontology of computer programs," <i>Applied Ontology</i> 2(1), pp. 13–36, 2007. doi:<a href="https://doi.org/10.3233/APO-2007-026">10.3233/APO-2007-026</a></li>
 <li>G. D. Plotkin, "A structural approach to operational semantics," <i>The Journal of Logic and Algebraic Programming</i> 60–61, pp. 17–139, 2004 (original Aarhus technical report DAIMI FN-19, 1981). doi:<a href="https://doi.org/10.1016/j.jlap.2004.05.001">10.1016/j.jlap.2004.05.001</a></li>

@@ -2535,8 +2535,8 @@
       "tiktokMp4": "/media/tv/tiktok/universal-coding-basis-tiktok.mp4",
       "tiktokPoster": "/media/tv/tiktok/universal-coding-basis-tiktok.jpg",
       "poster": "/media/tv/posters/universal-coding-basis-poster.jpg",
-      "radioEpisodeId": "ep28-ucb-v1-6-quantum-lrat-302-grammars-jouledb-v0-38",
-      "radioAudioUrl": "/media/radio/en/ep28-ucb-v1-6-quantum-lrat-302-grammars-jouledb-v0-38.m4a",
+      "radioEpisodeId": "ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82",
+      "radioAudioUrl": "/media/radio/en/ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82.m4a",
       "evidence_class": "measured_j",
       "claim_tags": [
         "[T]",
@@ -2584,6 +2584,9 @@
         "Wateringhole v0.88.0",
         "measured_j",
         "ep28-ucb-v1-6-quantum-lrat-302-grammars-jouledb-v0-38"
+      ],
+      "radioEpisodes": [
+        "ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82"
       ]
     },
     {

@@ -87,9 +87,9 @@
   "ai_disclosure": "AI Persona Disclosure: All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists (Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices (with multicultural neural fallback) and grounded strictly in verified Open Interface Engineering artifacts, deterministic pilot receipts, and live open-access literature feeds.",
   "canonical_id": "art:radio:ep24-n64-lux-liquid-phase6:6c9cb181152823e6",
   "wai_envelope_url": "/media/radio/wai/ep24-n64-lux-liquid-phase6.wai",
-  "wai_content_blake3": "9160b847db2ef7258f633d98137cbf0247c1885b830cdac73b547ae3748f2035",
-  "wai_sha256": "05e419bea70ab68281aebfdcb77e5400ae2748d1ee2fbfa38124af44ba4d0420",
-  "wai_byte_length": 7931,
+  "wai_content_blake3": "d95541cac6dee76a5a2b7a804b1a80e591aa5ff622d272bfeae45710f5796ed0",
+  "wai_sha256": "afcf38d50017a96bbd63278bb3642fbb4217783a20e6a0b64e64abdde3e5e3bf",
+  "wai_byte_length": 8135,
   "personas": {
     "Cecily": {
       "name": "Cecily",

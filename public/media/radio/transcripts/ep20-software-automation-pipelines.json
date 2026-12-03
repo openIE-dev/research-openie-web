@@ -94,9 +94,9 @@
   "commons_citation_url": "https://scholar.askdavidc.ai/?q=software-automation-pipelines",
   "canonical_id": "art:radio:ep20-software-automation-pipelines:5009b12bb704a708",
   "wai_envelope_url": "/media/radio/wai/ep20-software-automation-pipelines.wai",
-  "wai_content_blake3": "ba1a8e9a28fd571feec651fd5ebdcab09b33474d728ca87e5f476ce682d162cd",
-  "wai_sha256": "d00ae05f8c7de90c98c056aba32e23c333bcf41ef2251b3a3fe23bc37c5357a9",
-  "wai_byte_length": 7524,
+  "wai_content_blake3": "ef08db5d50e0a8e2a7424ff3b1b6ec529ddec061695c84db71e881f83fd4cd24",
+  "wai_sha256": "a08b59c6eafb3a7b580ce51f30f1c8cb720d1ab1649e45f909d905249150c87d",
+  "wai_byte_length": 7689,
   "personas": {
     "Elena": {
       "name": "Elena",

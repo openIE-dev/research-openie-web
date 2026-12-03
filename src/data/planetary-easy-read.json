@@ -8,7 +8,7 @@
   ],
   "arasaac_pictogram_embedded": false,
   "tv_studies_count": 41,
-  "radio_episodes_count": 29,
+  "radio_episodes_count": 30,
   "tv_studies": [
     {
       "id": "from-ephemeral-inference-to-compiled-agency",
@@ -5080,6 +5080,145 @@
     }
   ],
   "radio_episodes": [
+    {
+      "id": "ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82",
+      "number": 30,
+      "kind": "radio",
+      "title": "Episode 30: UCB v2.0.0 (24 Crates & 350 Grammars) — ucb-threebody Landauer v3, BondWord(u32) & ucb-arrive, Candidate L*_phi, JouleDB v0.40 & MathGround v82 (512 MCP)",
+      "easy_title": "Ep 30: Episode 30: UCB v2.0.0 (24 Crates & 350 Grammars) — ucb-threebody Landauer v3, BondWord(u32) & ucb-arrive, Candidate L*_phi, JouleDB v0.40 & MathGround v82 (512 MCP)",
+      "panel": [
+        "Elena",
+        "Rohan"
+      ],
+      "wcag_level": "WCAG 2.2 AA",
+      "iso_standard": "ISO 24495-1:2023",
+      "symbol_license": "CC-BY-SA-4.0",
+      "arasaac_embedded": false,
+      "concept_ids": [
+        "concept:commit-gate",
+        "concept:reported-j",
+        "concept:landauer-bound",
+        "concept:impedance-tax"
+      ],
+      "mulberry_symbols": [
+        {
+          "concept_id": "concept:commit-gate",
+          "symbol_id": "mulberry:security_gate",
+          "unicode": "🛡️",
+          "core_word": "stop",
+          "label": "commit gate",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:reported-j",
+          "symbol_id": "mulberry:microchip",
+          "unicode": "🔲",
+          "core_word": "chip",
+          "label": "reported_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:landauer-bound",
+          "symbol_id": "mulberry:thermometer",
+          "unicode": "🌡️",
+          "core_word": "heat",
+          "label": "Landauer bound",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        },
+        {
+          "concept_id": "concept:impedance-tax",
+          "symbol_id": "mulberry:document_text",
+          "unicode": "📄",
+          "core_word": "extra",
+          "label": "impedance tax",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://mulberrysymbols.org/"
+        }
+      ],
+      "tawasol_symbols": [
+        {
+          "concept_id": "concept:commit-gate",
+          "symbol_id": "tawasol:safety_shield",
+          "unicode": "🛡️",
+          "core_word": "check",
+          "label": "commit gate",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:reported-j",
+          "symbol_id": "tawasol:processor_chip",
+          "unicode": "🔲",
+          "core_word": "count",
+          "label": "reported_j",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:landauer-bound",
+          "symbol_id": "tawasol:heat_limit",
+          "unicode": "🌡️",
+          "core_word": "small",
+          "label": "Landauer bound",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        },
+        {
+          "concept_id": "concept:impedance-tax",
+          "symbol_id": "tawasol:paper_document",
+          "unicode": "📄",
+          "core_word": "work",
+          "label": "impedance tax",
+          "license": "CC-BY-SA-4.0",
+          "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+        }
+      ],
+      "one_idea_sentences": [
+        "Episode 30 is a three-voice research conversation with Elena, Rohan.",
+        "Topic in plain words: Elena and Rohan trace Universal Coding Basis v1.7 -> v1.9 -> v2.0.0 (@ 26f9f2a: 24 crates, 350 grammars, ucb-threebody Fleming-Wallace Landauer v3 selected23, apm:128 d=6, Weyl/OTOC/Glynn, D424 IDCT, BondWord(u32) 144/144 BOND-F3 kills, ucb-arrive 270/270 & 144/144 Landed), connect Study #34's Three-Body Solution (Periodic Stack 265/34/232, TI SPRU011 FFT) and Study #35's candidate L*_phi (Wave-1+2 17/21 tracks across 26 /data/lstar/ files, k = 10 + 1 seal at kappa = 4.0, 64/64 holdouts, 131 census v1 retired as headline), and audit JouleDB v0.40.0, Commons Scholar v93, MathGround v82.0.0 (512 MCP), Wateringhole v0.91.0, Ferrum v68.0.0 & waibrowser v62.0.0.",
+        "Welcome back to OpenIE Research Radio!",
+        "Every claim links to a public source sheet and cryptographic WAI1 receipt.",
+        "Energy readings keep board sensors, chip counters, and math estimates strictly separate."
+      ],
+      "ranked_sound_cues": [
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 0,
+          "cue": "[broadcast tone: Episode 30 roundtable start — Elena, Rohan]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 4.83,
+          "cue": "[citation cue @ 0:04 — EPISODE 29 · WAVE 15: Derived Ideal Language (candidate L*_φ), Three-Body Solution & UCB v2.0.0 (24 Crates · 350 Grammars)]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 87.955,
+          "cue": "[citation cue @ 1:27 — STUDY #35 · RETIRING 131 CENSUS v1: Formula Over Enumeration: Why θ ≈ 8.8% G1 (131) & θ = 25% (45 ± 1) Measure Imitation, Not Necessity]"
+        },
+        {
+          "priority": 1,
+          "rank_label": "Essential",
+          "at_sec": 179.186,
+          "cue": "[citation cue @ 2:59 — THREE DISTINCT OBJECTS · 131 ≠ 64 ≠ L*_φ: 131 (census v1 Surface Table) · 64 (N64 BondWord(u32) Compiler Generators) · candidate L*_φ (Derived Core)]"
+        },
+        {
+          "priority": 3,
+          "rank_label": "Ambient",
+          "at_sec": 0,
+          "cue": "[clean studio voice bus: -16 LUFS stereo AAC + 24 kbps Opus low-bitrate stream, zero competing background music]"
+        }
+      ],
+      "source_sheet_slug": "ideal-language-derivation",
+      "source_sheet_url": "/sourcesheets/ideal-language-derivation/",
+      "braille_transcript_url": "/transcripts/ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82/"
+    },
     {
       "id": "ep29-ideal-language-derivation-lstar-wave2",
       "number": 29,

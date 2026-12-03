@@ -96,6 +96,7 @@
 \newunicodechar{≤}{\ensuremath{\leq}}
 \newunicodechar{⟨}{\ensuremath{\langle}}
 \newunicodechar{⟩}{\ensuremath{\rangle}}
+\newunicodechar{★}{\ensuremath{\bigstar}}
 \usepackage{bookmark}
 \IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
 \urlstyle{same}
@@ -127,7 +128,16 @@ https://research.openie.dev/papers/three-body-solution/}
 }
 \emph{\{\{revision\}\}. Sequel to
 \href{https://research.openie.dev/papers/three-body/}{The Pursuit of AGI
-Resolves the Three-Body Problem in Computing}.}
+Resolves the Three-Body Problem in Computing}. Companion realizations:
+\href{https://research.openie.dev/papers/universal-coding-basis/}{Universal
+Coding Basis (\texttt{UCB\ v2.0.0\ @\ 26f9f2a})} ·
+\href{https://research.openie.dev/papers/ideal-language-derivation/}{Study
+\#35 (\texttt{candidate\ L*\_φ})} ·
+\href{https://research.openie.dev/tutorials/?lab=lab-23-ucb-v2-0-threebody-arrive-lstar}{Guided
+Lab \#23} ·
+\href{https://research.openie.dev/replication/\#ucb-v2-0-threebody-arrive-lstar}{Replication
+Kit \#25} · \href{https://scholar.askdavidc.ai/threebody}{Commons
+Scholar \texttt{v93} (\texttt{/threebody})}.}
 
 \subsection{Abstract}\label{abstract}
 
@@ -518,14 +528,23 @@ behind hexagonal ports and checked adapters {[}21{]}.
 dogma}\label{core-vocabulary-as-a-derivation-function-not-a-dogma}
 
 A central methodological finding of our cross-grammar compression study
-(\texttt{411} unique deduplicated grammars covering \texttt{263} of
-\texttt{270} named OpenIE entries, with \texttt{n\ =\ 240} qualifying as
-general programming languages and \texttt{7} lacking public Tree-sitter
-grammars: \texttt{Austral}, \texttt{Ezhil}, \texttt{Nadeshiko},
-\texttt{Alusus}, \texttt{PARI/GP}, \texttt{FORM}, and \texttt{Cadabra},
-of which \texttt{Austral}, \texttt{PARI/GP}, and \texttt{FORM} resolve
-via \texttt{Menhir}, \texttt{Bison}, and \texttt{tree-sitter-form}) is
-that \textbf{full-coverage surface vocabulary diverges while
+(\texttt{411} unique deduplicated grammars initially covering
+\texttt{263} of \texttt{270} named OpenIE entries with
+\texttt{n\ =\ 240} general programming languages, after which
+\texttt{ucb-arrive\ v1.9.0\ @\ ee516a5} closed all \texttt{7} missing
+Constellation names---\texttt{Austral}, \texttt{Ezhil},
+\texttt{Nadeshiko}, \texttt{Alusus}, \texttt{PARI/GP}, \texttt{FORM},
+and \texttt{Cadabra}---to \texttt{270\ /\ 270} in an append-only
+\texttt{prev\_cid} arrival ledger and
+\texttt{ucb-threebody\ v2.0.0\ @\ 26f9f2a} expanded
+\texttt{\#!{[}no\_std{]}} measured grammars to \textbf{\texttt{350}
+across \texttt{24} \texttt{\#!{[}no\_std{]}}
+\texttt{\#!{[}forbid(unsafe\_code){]}} crates with \texttt{0}
+\texttt{SemanticGenerator} residuals} in
+\href{https://research.openie.dev/data/threebody-v2-0-conformance.json}{\texttt{/data/threebody-v2-0-conformance.json}}
+and
+\href{https://research.openie.dev/data/ucb-v2-0-manifest.json}{\texttt{/data/ucb-v2-0-manifest.json}})
+is that \textbf{full-coverage surface vocabulary diverges while
 frequency-threshold cores saturate}:
 
 \[N_{\text{core}}(\theta, \gamma, \mathcal{S}) = \bigl|\{\, c \;:\; \text{df}_{\mathcal{S}}(c) \ge \theta \,\}\bigr|, \qquad N_{\text{cover}}(t, \gamma, n) \approx K_\gamma \cdot n^\beta \quad (\beta \approx 0.79\text{--}0.87).\]
@@ -595,28 +614,40 @@ at \(\theta \approx 8.8\%\) on \texttt{G1} declared names (\texttt{21}
 of \texttt{240} grammars) and simultaneously matches \texttt{99\%}
 pooled concept usage coverage (\(N_{99} = 120\text{--}137\) at
 \texttt{G2}) across \texttt{37} languages parsed over \emph{Rosetta
-Code} {[}22{]} and \texttt{60} pinned open-source repositories, where a
-median single language spends \texttt{90\%} of its AST nodes on just
-\texttt{25–26} constructs (\texttt{28–29} concepts pooled) and declared
-top-\texttt{131} shares only \texttt{63–66} names with usage
-top-\texttt{131}.
+Code} (\texttt{RosettaCodeData\ @\ 1d475861} {[}22{]}) and \texttt{60}
+pinned open-source repositories, where a median single language spends
+\texttt{90\%} of its AST nodes on just \texttt{25–26} constructs
+(\texttt{28–29} concepts pooled) and declared top-\texttt{131} shares
+only \texttt{63–66} names with usage top-\texttt{131}.
+\href{https://research.openie.dev/papers/ideal-language-derivation/}{Study
+\#35 (\texttt{/papers/ideal-language-derivation/})} makes this
+stratification explicit by separating \texttt{census\ v1}'s \texttt{131}
+surface names (kept strictly as an intermediate surface mapping table)
+from the \texttt{64} \texttt{N64} \texttt{BondWord(u32)} compiler
+generators and the floor-indexed derived core
+\textbf{\texttt{candidate\ L*\_φ}} (\texttt{count\ open}).
 
 \subsubsection{5.2 The 64-atom nucleus, port-and-effect bonding, and
 honest
 residuals}\label{the-64-atom-nucleus-port-and-effect-bonding-and-honest-residuals}
 
 Beneath surface syntax sits the \textbf{Universal Coding Basis
-(\texttt{UCB} / \texttt{N64})}
+(\texttt{UCB\ v2.0.0\ @\ 26f9f2a} / \texttt{N64})}
 (\href{https://research.openie.dev/papers/universal-coding-basis/}{\texttt{/papers/universal-coding-basis/}}
 {[}23{]}): \texttt{64} orthogonal semantic generators organized across
 \texttt{8} computer-science strata (\texttt{Value}, \texttt{Control},
 \texttt{State}, \texttt{Relational}, \texttt{Concurrency},
 \texttt{Capability}, \texttt{Interface}, \texttt{Verification}), spanned
-by \texttt{24} canonical software molecules (\texttt{0} dead atoms).
-Both the \texttt{131}-construct surface core and the \texttt{64}-atom
-semantic nucleus are presented here strictly as \textbf{working
-hypotheses under test} (\texttt{TBS-F4}), never as unassailable
-constants.
+by \texttt{24} canonical software molecules (\texttt{0} dead atoms)
+across \textbf{\texttt{24} \texttt{\#!{[}no\_std{]}}
+\texttt{\#!{[}forbid(unsafe\_code){]}} crates}
+(\texttt{ucb-dreaming\ v1.7.0\ @\ d1e96a2}, \texttt{v1.8.0\ @\ 37af56b},
+\texttt{ucb-arrive\ v1.9.0\ @\ ee516a5}, and
+\texttt{ucb-threebody\ v2.0.0\ @\ 26f9f2a}) and \textbf{\texttt{350}
+measured grammars}. Both the \texttt{131}-construct surface core
+(\texttt{census\ v1}) and the \texttt{64}-atom semantic nucleus are
+presented here strictly as \textbf{working hypotheses under test}
+(\texttt{TBS-F4}), never as unassailable constants.
 
 Two structural safeguards keep this map honest:
 
@@ -632,19 +663,28 @@ Two structural safeguards keep this map honest:
   \(a \in \{0, \dots, 63\}\) via a concrete \texttt{32}-bit operational
   \textbf{interface word}
   \(\iota(a) = \langle \sigma, \text{in}, \text{out}, \text{rd}, \text{wr}, \text{ext}\rangle\)
-  (\texttt{BondWord(u32)}) over small-step state transitions {[}26{]}
-  and four compositional bonds---sequence \texttt{;}, Bernstein-disjoint
-  parallel \(\otimes\) {[}27{]}, single-owner fused carrier \(\&\), and
-  verification witness \(\langle g \rangle\)---decided in
-  \(O(|\text{term}|)\) mask operations without combinatorial
-  enumeration.
+  (\texttt{BondWord(u32)}, packing all \texttt{64} words in
+  \texttt{256\ B} over \texttt{11} sorts \texttt{Unit..Any}) over
+  small-step state transitions {[}26{]} and four compositional
+  bonds---sequence \texttt{;}, Bernstein-disjoint parallel \(\otimes\)
+  {[}27{]}, single-owner fused carrier \(\&\), and verification witness
+  \(\langle g \rangle\)---decided in \(O(|\text{term}|)\) mask
+  operations without combinatorial enumeration, backed by \texttt{4}
+  zero-axiom Lean \texttt{4.36.0} modules (\texttt{Bond},
+  \texttt{BondCert}, \texttt{Arrive}, \texttt{Necessity}),
+  \texttt{144\ /\ 144} (\texttt{100.0\%\ \textgreater{}=\ 95\%},
+  Clopper--Pearson \texttt{0.0206}) \texttt{BOND-F3} bond mutants
+  killed, and \texttt{144\ /\ 144} \texttt{Landed(m,\ L)} round-trip
+  acceptance receipts across \texttt{6} languages (\texttt{BOND-F5},
+  \href{https://research.openie.dev/data/bonding-arrive-v1-9-conformance.json}{\texttt{/data/bonding-arrive-v1-9-conformance.json}}).
 \item
   \textbf{Measurement without admission walls.} The Constellation
   \textbf{measures; it never rejects or censors arriving languages}. In
-  the append-only arrival pipeline (\texttt{ucb-arrive}), any grammar
-  node type not mapped by the invertible construct-to-term table enters
-  an \textbf{explicit, published residual set} rather than being
-  silently folded into a catch-all bucket that manufactures tautological
+  the append-only arrival pipeline
+  (\texttt{ucb-arrive\ v1.9.0\ @\ ee516a5}), any grammar node type not
+  mapped by the invertible construct-to-term table enters an
+  \textbf{explicit, published residual set} rather than being silently
+  folded into a catch-all bucket that manufactures tautological
   \texttt{100\%} coverage. Completeness means nothing essential was
   silently discarded.
 \end{enumerate}
@@ -718,9 +758,9 @@ sensitivity that must be stated transparently:
 \tightlist
 \item
   \textbf{Suite-total table (\texttt{Pereira\ 2021} Table 4 arithmetic
-  energy sum):} Selects \textbf{\texttt{21} languages}---\texttt{14}
-  directly measured (\texttt{C} \(\rho = 1.00\) at
-  \(2.02 \times 10^{22}\) \(E_L\)/task, \texttt{Rust} \(1.03\),
+  energy sum, \texttt{selected21}):} Selects \textbf{\texttt{21}
+  languages}---\texttt{14} directly measured (\texttt{C} \(\rho = 1.00\)
+  at \(2.02 \times 10^{22}\) \(E_L\)/task, \texttt{Rust} \(1.03\),
   \texttt{C++} \(1.34\), \texttt{Ada} \(1.70\), \texttt{Java} \(1.98\),
   \texttt{Pascal} \(2.14\), \texttt{Common\ Lisp} \(2.27\),
   \texttt{OCaml} \(2.40\), \texttt{Fortran} \(2.52\), \texttt{Swift}
@@ -735,13 +775,17 @@ sensitivity that must be stated transparently:
   (\(69.91\)), \texttt{Python} (\(75.88\)), and \texttt{Perl}
   (\(79.58\)).
 \item
-  \textbf{Raw-log geometric-mean sensitivity {[}31{]}:} Re-computing
-  geometric means over raw per-task \texttt{RAPL} logs (\texttt{6–10}
-  tasks, dropping counter wraps so no single heavy benchmark dominates)
-  selects \textbf{\texttt{23} languages}: \texttt{F\#}
-  (\(4.13 \to 2.67\)), \texttt{JavaScript} (\(4.45 \to 3.26\)), and
-  \texttt{TypeScript} (\(21.50 \to 3.74\) across \texttt{6} tasks) cross
-  below \(\rho = 4.0\), whereas \texttt{Dart} moves to \(4.48\), with
+  \textbf{Raw-log geometric-mean sensitivity (\texttt{selected23} in
+  \texttt{ucb-threebody},
+  \href{https://research.openie.dev/data/landauer-v3-40.jsonl}{\texttt{/data/landauer-v3-40.jsonl}})
+  {[}31{]}:} Re-computing Fleming--Wallace geometric means over raw
+  \texttt{greensoftwarelab/Energy-Languages\ @\ 1356528} per-task
+  \texttt{RAPL} logs (\texttt{6–10} tasks, dropping counter wraps so no
+  single heavy benchmark dominates) selects \textbf{\texttt{23}
+  languages} (\texttt{selected23}): \texttt{F\#} (\(4.13 \to 2.67\)),
+  \texttt{JavaScript} (\(4.45 \to 3.26\)), and \texttt{TypeScript}
+  (\(21.50 \to 3.74\) across \texttt{6} tasks) cross below
+  \(\rho = 4.0\), whereas \texttt{Dart} moves to \(4.48\), with
   \texttt{Haskell}, \texttt{JavaScript}, \texttt{TypeScript}, and
   \texttt{Dart} sitting on the leave-one-task-out boundary.
 \item
@@ -1038,7 +1082,32 @@ across
   \texttt{TI\ INA3221}, \texttt{TI\ INA238} \texttt{12.226\ J} schedule
   \texttt{measured\_j}, host \texttt{RAPL} \texttt{reported\_j}, and
   analytical \texttt{est\_j} strictly unmixed). Every subsequent caller
-  inherits the verified receipt in \(O(1)\).
+  inherits the verified receipt in \(O(1)\). All six falsifiers
+  (\texttt{TBS-F1..TBS-F6}), the Felleisen {[}34{]} macro-expressibility
+  kernel stratification, and the \texttt{selected21}/\texttt{selected23}
+  Landauer \texttt{v3} tables execute deterministically in
+  \texttt{ucb-threebody} (\texttt{UCB\ v2.0.0\ @\ 26f9f2a},
+  \href{https://research.openie.dev/data/threebody-v2-0-conformance.json}{\texttt{/data/threebody-v2-0-conformance.json}},
+  \href{https://research.openie.dev/tutorials/?lab=lab-23-ucb-v2-0-threebody-arrive-lstar}{Guided
+  Lab \#23},
+  \href{https://research.openie.dev/replication/\#ucb-v2-0-threebody-arrive-lstar}{Replication
+  Kit \#25}) and surface live across \texttt{Commons\ Scholar\ v93}
+  (\texttt{v0.67.0\ @\ 3ac6b9b}, \texttt{78} Model Context Protocol
+  (\texttt{MCP}) tools,
+  \href{https://scholar.askdavidc.ai/threebody}{\texttt{https://scholar.askdavidc.ai/threebody}}),
+  \texttt{JouleDB\ v0.40.0} (\texttt{@\ 0ecbd2c}, \texttt{132}
+  \texttt{MCP} tools, \texttt{67}-format \texttt{CAS}, Succinct Range
+  Filter (\texttt{SURF} / \texttt{SuRF}), \texttt{FastLanes-1024},
+  \texttt{3}-table \texttt{CDC} \texttt{DBSP}, \texttt{298.9\ ms}
+  \texttt{TPC}-H \texttt{SF\ =\ 1.0} \& \texttt{1.34×}
+  \texttt{SF\ =\ 10.0}, \texttt{8\ /\ 8} \texttt{PG18} \texttt{OLTP} at
+  \texttt{20.9k\ TPS}), \texttt{MathGround\ v82.0.0}
+  (\texttt{@\ 741afa4}, \texttt{HMI} \texttt{10.6}, \texttt{512}
+  \texttt{MCP} tools, \texttt{1,032} pillars, \texttt{356} waves,
+  \texttt{81} gates, \texttt{570} six-kernel Lean \texttt{4.36.0}
+  proofs), and \texttt{Wateringhole\ v0.91.0} (\texttt{@\ 320bea83},
+  \texttt{221} tools, \texttt{204} \texttt{MCP} tools, \texttt{102}
+  apps).
 \end{itemize}
 
 \subsection{9. Conclusion}\label{conclusion}
@@ -1266,9 +1335,13 @@ in Rosetta Code,'' Proceedings of the 37th International Conference on
 Software Engineering (ICSE), pp.~778--788, 2015.
 https://arxiv.org/abs/1409.0252
 
-Open Interface Engineering, ``The 64-Element Minimum Basis Nucleus (N64)
-and Neutral Deterministic Design Control Plane (Lux),'' 2026.
-/papers/universal-coding-basis/
+Open Interface Engineering, ``The Universal Coding Basis: An Orthogonal
+64-Element Computational Nucleus and Deterministic Design Gate for
+Software Automation (UCB v2.0.0 @ 26f9f2a, 24 \#!{[}no\_std{]} crates,
+350 measured grammars, ucb-arrive BondWord(u32), and ucb-threebody
+selected23),'' 2026. /papers/universal-coding-basis/ ·
+/papers/ideal-language-derivation/ · Guided Lab \#23 · Replication Kit
+\#25 · https://scholar.askdavidc.ai/threebody
 
 R. Turner and A. H. Eden, ``Towards a programming language ontology,''
 in G. Dodig-Crnkovic and S. Stuart (eds.), Computation, Information,

@@ -14,14 +14,16 @@ const RINGS = [
 ];
 
 const SEVEN_PRIMARY_PAPERS = [
-  { slug: '/papers/liquid-silicon/', sheet: '/sourcesheets/liquid-silicon/', title: 'Liquid Silicon Phases 1–9 (46,918-MOSFET SPICE & 5 Vendors)', kit: 'Kits #11, #23 & #24' },
+  { slug: '/papers/liquid-silicon/', sheet: '/sourcesheets/liquid-silicon/', title: 'Liquid Silicon Phases 1–9 (46,918-MOSFET SPICE & 5 Vendors)', kit: 'Kits #11, #23–#25' },
   { slug: '/papers/post-posix-single-level-store/', sheet: '/sourcesheets/post-posix-single-level-store/', title: 'Post-POSIX Single-Level Store (2.92 ns)', kit: 'Kit #12' },
   { slug: '/papers/numeric-regime-reconciliation/', sheet: '/sourcesheets/numeric-regime-reconciliation/', title: 'Numeric Regime Reconciliation (Ring R8)', kit: 'Kit #13' },
   { slug: '/papers/sel4-heterogeneous-hil-consensus/', sheet: '/sourcesheets/sel4-heterogeneous-hil-consensus/', title: '43-PD seL4 + Zero-Copy DMA-BUF & TSN HIL Consensus (H65)', kit: 'Kit #14' },
   { slug: '/papers/isa-agnostic-computing/', sheet: '/sourcesheets/isa-agnostic-computing/', title: '11-ISA Agnostic Computing & 14 Fabrics', kit: 'Kit #15' },
   { slug: '/papers/rust-to-lean-six-kernel-extraction/', sheet: '/sourcesheets/rust-to-lean-six-kernel-extraction/', title: 'Rust-to-Lean 6-Kernel MIR Extraction (189 Thms)', kit: 'Kit #16' },
-  { slug: '/papers/universal-coding-basis/', sheet: '/sourcesheets/universal-coding-basis/', title: 'Universal Coding Basis (UCB v1.6.0 · 21 Crates, 302 Grammars & 24/24 Standards)', kit: 'Kits #17, #23 & #24' },
+  { slug: '/papers/universal-coding-basis/', sheet: '/sourcesheets/universal-coding-basis/', title: 'Universal Coding Basis (UCB v2.0.0 · 24 Crates, 350 Grammars & 24/24 Standards)', kit: 'Kits #17, #23–#25' },
   { slug: '/papers/formulaic-mastery-dreaming/', sheet: '/about/formulaic-mastery-dreaming/', title: 'Study #33 · Formulaic Mastery & Code+Simulation Dreaming (Six-Tier Mastery & 28.98 nJ LUT)', kit: 'Kits #20–#21' },
+  { slug: '/papers/three-body-solution/', sheet: '/about/three-body-solution/', title: 'Study #34 · The Three-Body Solution (TBS-F1..TBS-F6 · 265 Primitives / 34 Families / 232 Gaps)', kit: 'Kit #25' },
+  { slug: '/papers/ideal-language-derivation/', sheet: '/about/ideal-language-derivation/', title: 'Study #35 · Deriving an Ideal Programming Language (candidate L*_φ · Three Distinct Objects)', kit: 'Kit #25' },
 ];
 
 const FALSIFIERS = [
@@ -51,9 +53,9 @@ const FALSIFIERS = [
     'All 6 kernels pass across 115 Quad-Stack / 189 total WaiosProofs choice-free Lean 4.36.0 theorems (@ db58d86 / 0166305; zero-axiom Charon/Aeneas Rust MIR specs).',
   ],
   [
-    'HC-F6 · UCB v1.6.0 (ucb-silicon + ucb-quantum) & Study #33 Six-Tier Mastery LUT Floor',
-    'ucb-silicon / ucb-quantum (@ 09e0b85) diverges between UEFI and seL4 17.0.0 MMIO HardwareGraph views, admits an FICR write, fails 46,918-MOSFET BSIM4 SPICE / 5-vendor f=2 quorum / 64-bit QF_BV x == 734_921_107 refutation / SynSense Xylo CUBA-LIF / LRAT d=3,6, or Study #33 inverts LLM < World Model < Formula < Compute < Searchable World < LUT.',
-    'UCB v1.6.0 (@ 09e0b85, 21 crates, 302 grammars) passes UEFI + seL4 17.0.0 parity, 46,918-MOSFET BSIM4 SPICE (43 pJ/vec ≈ 2.34 × 10^8× k_B T ln 2), 5-vendor f=2 quorum, 64-bit QF_BV x == 734_921_107 refutation, SynSense Xylo CUBA-LIF, wai-quantum LRAT/QIR, & VAULT16 64 KB SRAM; Study #33 (@ 652b5b6) verifies 0.982 ns & 28.98 nJ O(1) LUT measured_j/query.',
+    'HC-F6 · UCB v2.0.0 (Crates #20–#24), Rad-Hard/QEC Spine & Studies #33–#35',
+    'UCB v2.0.0 (@ 26f9f2a) diverges between UEFI and seL4 17.0.0 MMIO HardwareGraph views, admits an FICR write, fails 46,918-MOSFET BSIM4 SPICE / 12T DICE+TMR / bb:144 Relay-BP / apm:128 d=6 / BondWord(u32) 144/144 mutant kill, or Study #33 inverts LLM < World Model < Formula < Compute < Searchable World < LUT.',
+    'UCB v2.0.0 (@ 26f9f2a, 24 crates, 350 grammars, 270/270 Constellation names closed via ucb-arrive) passes UEFI + seL4 17.0.0 parity, 46,918-MOSFET BSIM4 SPICE (43 pJ/vec ≈ 2.34 × 10^8× k_B T ln 2), 12T DICE + TMR + DMA/IOMMU, bb:144 Relay-BP + apm:128 d=6, selected23 Landauer v3, TBS-F1..TBS-F6 (265/34/232), & VAULT16 64 KB SRAM; Study #33 verifies 0.982 ns & 28.98 nJ O(1) LUT measured_j/query.',
   ],
 ];
 
@@ -63,10 +65,10 @@ const ld = {
   headline: 'The Silicon Constellation (Horizon H65 @ db58d86): Lower Cone of the Hourglass Across 11 ISAs, 14 Fabrics, 43-PD seL4, Zero-Copy DMA-BUF, DWMAC4 TSN & 189 Lean Theorems',
   url: 'https://research.openie.dev/hardware-constellation/',
   description:
-    'Interactive bridge exploring the lower cone of the Constellation Hourglass at Horizon H65 (@ db58d86 / 0166305): 11 CPU instruction sets, 14 global accelerator families, Phases 1–9 Liquid Silicon (46,918-MOSFET SPICE & 5 silicon vendors), Kulisch 4,352-bit exact ledgers, 43-PD + 3-VM seL4 Microkit 2.1.0 HIL consensus (3.81 MiB, 1,323 CapDL objects, 28 zero-write passive gates, 744/744 cold-reboot rounds across 12/12 dual-boot runs, +0 Ring-0 LoC) with PD #35 (0x88CF WAIOSMEM) QCM6490 zero-copy FastRPC DMA-BUF + 3-Graph QnnContext + Adreno subgroup ballot, PD #36 (0x88D0 WAIOSTSN) Alif E7 6-epoch AES-128 + 10-Stage Arm Vela 5.2.0 + Synopsys DWMAC4 TSN gate-schedule, 14-way JOUARENA Slot Q (0xC800) Epoch-31 provenance closure, and 115 Quad-Stack / 189 total WaiosProofs choice-free Lean 4.36.0 theorems.',
+    'Interactive bridge exploring the lower cone of the Constellation Hourglass at Horizon H65 (@ db58d86 / 0166305) and UCB v2.0.0 (@ 26f9f2a, 24 crates, 350 grammars): 11 CPU instruction sets, 14 global accelerator families, Phases 1–9 Liquid Silicon (46,918-MOSFET SPICE & 5 silicon vendors), Kulisch 4,352-bit exact ledgers, 43-PD + 3-VM seL4 Microkit 2.1.0 HIL consensus (3.81 MiB, 1,323 CapDL objects, 28 zero-write passive gates, 744/744 cold-reboot rounds across 12/12 dual-boot runs, +0 Ring-0 LoC), and 115 Quad-Stack / 189 total WaiosProofs choice-free Lean 4.36.0 theorems.',
   author: { '@type': 'Organization', name: 'Open Interface Engineering, Inc.', url: 'https://openie.dev' },
   publisher: { '@type': 'Organization', name: 'Open Interface Engineering, Inc.', url: 'https://openie.dev' },
-  dateModified: '2026-12-02',
+  dateModified: '2026-12-03',
 };
 ---
 
@@ -114,7 +116,7 @@ const ld = {
       </h1>
 
       <p class="mt-7 font-body text-base sm:text-lg md:text-xl text-brand-light leading-[1.8] max-w-4xl">
-Picture computing as a giant <strong class="text-brand-white">Hourglass</strong>. In the upper cone (<a href="/constellation/" class="text-brand-cyan hover:underline">/constellation/</a> &amp; <a href="/standards/" class="text-brand-amber hover:underline">UCB v2.0.0</a>), <strong class="text-brand-white">12,117 programming languages</strong> (<strong class="text-brand-cyan">350</strong> measured Tree-sitter grammars across <code class="text-brand-cyan">24</code> <code class="text-brand-light">#![no_std]</code> crates &amp; <code class="text-emerald-300">24/24</code> Open Standards) narrow onto <strong class="text-brand-amber">a derived core of independent primitives (<code>candidate L*_&phi;</code>, count open) &amp; 64 N64 compiler generators</strong> (with <code>131</code> surface names in <code>census v1</code> kept as an intermediate AST layer) scored in hardware-invariant <strong class="text-brand-white">Landauer <code class="text-brand-amber">k_B T ln 2</code> multiples</strong>. Here in the lower cone (<code class="text-emerald-300">Horizon H65 @ db58d86 / 0166305</code> + <code class="text-brand-cyan">ucb-silicon v1.5.0</code> + <code class="text-emerald-300">ucb-quantum v1.6.0 @ 09e0b85</code>), that single verified waist (<code class="text-brand-cyan">ucb-hourglass</code>) fans out across <strong class="text-brand-white">11 CPU instruction sets</strong>, <strong class="text-brand-white">14 global accelerator families</strong>, <strong class="text-brand-cyan">46,918-MOSFET BSIM4 SPICE + 5-vendor f=2 quorum + 64-bit QF_BV + SynSense Xylo CUBA-LIF + wai-quantum LRAT/QIR</strong>, <a href="/papers/formulaic-mastery-dreaming/" class="text-emerald-300 hover:underline font-semibold">Study #33&rsquo;s 28.98 nJ O(1) LUT</a>, and a <strong class="text-emerald-300">43-PD + 3-VM seL4 Microkit 2.1.0</strong> hypervisor (<code class="text-emerald-300">3.81 MiB</code>, <code class="text-brand-light">1,323</code> CapDL objects, <code class="text-brand-cyan">28</code> zero-write passive gates, <code class="text-brand-amber">744/744</code> cold-reboot rounds across <code class="text-brand-light">12/12</code> dual-boot runs, <code class="text-emerald-300">+0 Ring-0 LoC</code>, and <strong class="text-brand-white">115 Quad-Stack / 189 total WaiosProofs</strong> choice-free Lean 4.36.0 theorems).
+Picture computing as a giant <strong class="text-brand-white">Hourglass</strong>. In the upper cone (<a href="/constellation/" class="text-brand-cyan hover:underline">/constellation/</a> &amp; <a href="/standards/" class="text-brand-amber hover:underline">UCB v2.0.0 @ 26f9f2a</a>), <strong class="text-brand-white">12,117 programming languages</strong> (<strong class="text-brand-cyan">350</strong> measured grammars across <code class="text-brand-cyan">24</code> <code class="text-brand-light">#![no_std]</code> crates &amp; <code class="text-emerald-300">24/24</code> Open Standards; <code class="text-emerald-300">270/270</code> canonical Constellation names closed via <code class="text-brand-cyan">ucb-arrive</code>) narrow onto <strong class="text-brand-amber">a derived core of independent primitives (<a href="/papers/ideal-language-derivation/" class="text-brand-amber hover:underline">Study #35: candidate L*_&phi;</a>, count open) &amp; 64 N64 BondWord(u32) compiler generators</strong> (keeping <code>131</code> surface names in <code>census v1</code> strictly as an intermediate AST mapping table) scored in <strong class="text-brand-white">300 K Landauer <code class="text-brand-amber">k_B T ln 2 = 2.871 zJ/bit</code> multiples</strong> (<code class="text-brand-light">selected23</code>). Here in the lower cone (<code class="text-emerald-300">Horizon H65 @ db58d86 / 0166305</code> + Crates #20&ndash;#24 <code class="text-brand-cyan">ucb-silicon</code> &rarr; <code class="text-emerald-300">ucb-threebody v2.0.0</code>), that verified waist (<code class="text-brand-cyan">ucb-hourglass</code>) fans out across <strong class="text-brand-white">11 CPU instruction sets</strong>, <strong class="text-brand-white">14 global accelerator families</strong>, <strong class="text-brand-cyan">46,918-MOSFET BSIM4 SPICE + 12T DICE/TMR + bb:144 Relay-BP + apm:128 d=6 + PSCI Wave 10 DFT/JTAG/BIST</strong>, <a href="/papers/formulaic-mastery-dreaming/" class="text-emerald-300 hover:underline font-semibold">Study #33&rsquo;s 28.98 nJ O(1) LUT</a>, and a <strong class="text-emerald-300">43-PD + 3-VM seL4 Microkit 2.1.0</strong> hypervisor (<code class="text-emerald-300">3.81 MiB</code>, <code class="text-brand-light">1,323</code> CapDL objects, <code class="text-brand-cyan">28</code> zero-write passive gates, <code class="text-brand-amber">744/744</code> cold-reboot rounds across <code class="text-brand-light">12/12</code> dual-boot runs, <code class="text-emerald-300">+0 Ring-0 LoC</code>, and <strong class="text-brand-white">115 Quad-Stack / 189 total WaiosProofs</strong> choice-free Lean 4.36.0 theorems).
       </p>
 
       <div class="hero-cta-row mt-10 flex flex-wrap items-center gap-3.5">
@@ -128,13 +130,13 @@ Picture computing as a giant <strong class="text-brand-white">Hourglass</strong>
           href="#ucb-silicon-mastery"
           class="hero-cta min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-medium px-5 py-3 rounded-full border border-emerald-400/45 bg-emerald-500/10 text-emerald-300 no-underline hover:bg-emerald-500/20 transition-all"
         >
-          UCB v1.6 Quantum/Silicon &amp; Study #33 ↓
+          UCB v2.0.0 (24 Crates) &amp; Studies #33&ndash;#35 ↓
         </a>
         <a
-          href="/tutorials/?lab=lab-22-ucb-v1-6-quantum-landauer-bonding"
+          href="/tutorials/?lab=lab-23-ucb-v2-0-threebody-arrive-lstar"
           class="hero-cta min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-medium px-5 py-3 rounded-full border border-brand-cyan/50 bg-brand-cyan/10 text-brand-cyan no-underline hover:bg-brand-cyan/20 transition-all"
         >
-          🎓 Lab #22 (UCB v1.6 Quantum &amp; Landauer) →
+          🎓 Lab #23 (UCB v2.0 &amp; L*_&phi;) →
         </a>
         <a
           href="/tutorials/?lab=lab-19-formulaic-dreaming-lut"
@@ -644,23 +646,23 @@ Picture computing as a giant <strong class="text-brand-white">Hourglass</strong>
         </div>
       </div>
 
-      <!-- Part C: #ucb-silicon-mastery — UCB v1.6.0 (21 Crates · 302 Grammars · ucb-silicon + ucb-quantum) & Study #33 Six-Tier Mastery -->
+      <!-- Part C: #ucb-silicon-mastery — UCB v2.0.0 (24 Crates · 350 Grammars · Crates #20–#24) & Studies #33–#35 -->
       <div id="ucb-silicon-mastery" class="glass-card p-6 sm:p-9 rounded-3xl border border-emerald-400/35 bg-emerald-500/[0.03] space-y-6 scroll-mt-24">
         <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-5 border-b border-brand-border">
           <div class="min-w-0">
             <div class="font-mono text-[11px] uppercase tracking-[0.15em] text-emerald-300 font-bold mb-1">
-              UCB v1.6.0 (@ 09e0b85) &middot; 21 Crates &middot; 302 Grammars &middot; 24/24 Open Standards &amp; Study #33 (@ 652b5b6)
+              UCB v2.0.0 (@ 26f9f2a) &middot; 24 Crates &middot; 350 Grammars &middot; 24/24 Open Standards &amp; Studies #33&ndash;#35
             </div>
             <h3 class="font-display text-xl sm:text-2xl font-bold text-brand-white m-0">
-              <code class="text-brand-cyan">ucb-silicon</code> + <code class="text-emerald-300">ucb-quantum</code> (<code class="text-brand-amber">2.34 &times; 10<sup>8</sup>&times;</code> Landauer) &amp; Six-Tier Mastery (<code class="text-emerald-300">28.98 nJ</code> <code class="text-emerald-300">O(1) LUT</code>)
+              Crates #20&ndash;#24 (<code class="text-brand-cyan">ucb-silicon</code> &rarr; <code class="text-emerald-300">ucb-threebody</code>), <code class="text-brand-amber">MathGround v82 (512 MCP)</code> &amp; <code class="text-emerald-300">28.98 nJ O(1) LUT</code>
             </h3>
           </div>
           <div class="flex flex-wrap gap-2.5 shrink-0">
             <a
-              href="/tutorials/?lab=lab-22-ucb-v1-6-quantum-landauer-bonding"
+              href="/tutorials/?lab=lab-23-ucb-v2-0-threebody-arrive-lstar"
               class="min-h-[44px] inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-brand-amber text-[#090b10] font-mono text-xs font-bold no-underline hover:bg-brand-gold transition-colors"
             >
-              🎓 Lab #22 (UCB v1.6 Quantum &amp; Landauer) →
+              🎓 Lab #23 (UCB v2.0 &amp; L*_&phi;) →
             </a>
             <a
               href="/tutorials/?lab=lab-19-formulaic-dreaming-lut"
@@ -669,10 +671,10 @@ Picture computing as a giant <strong class="text-brand-white">Hourglass</strong>
               🎓 Lab #19 (Dreaming &rarr; LUT) →
             </a>
             <a
-              href="https://scholar.askdavidc.ai/quantum"
+              href="https://scholar.askdavidc.ai/threebody"
               class="min-h-[44px] inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-emerald-400/45 bg-emerald-500/[0.08] text-emerald-300 font-mono text-xs font-semibold no-underline hover:bg-emerald-500/15"
             >
-              Scholar /quantum ↗
+              Scholar /threebody (v93) ↗
             </a>
             <a
               href="https://scholar.askdavidc.ai/silicon"
@@ -685,26 +687,26 @@ Picture computing as a giant <strong class="text-brand-white">Hourglass</strong>
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 font-mono text-xs">
           <div class="min-w-0 p-5 rounded-2xl border border-brand-cyan/35 bg-brand-cyan/[0.04]">
-            <div class="text-brand-cyan text-[10.5px] uppercase tracking-[0.12em] font-bold mb-1.5">Crate #20 &middot; ucb-silicon v1.5.0</div>
-            <div class="font-display text-lg font-bold text-brand-white mb-2">fpos + VAULT16 64 KB SRAM</div>
+            <div class="text-brand-cyan text-[10.5px] uppercase tracking-[0.12em] font-bold mb-1.5">Crates #20 &amp; #22 &middot; Silicon + Dreaming</div>
+            <div class="font-display text-lg font-bold text-brand-white mb-2">fpos, VAULT16 &amp; 12T DICE/TMR</div>
             <p class="font-body text-xs text-brand-light leading-relaxed m-0">
-              Zero-guess <code class="text-brand-cyan">fpos</code> <code class="text-brand-light">HardwareGraph</code> (<code class="text-emerald-300">UEFI + seL4 17.0.0</code> parity, <code class="text-rose-300">FICR</code> writes refused), <code class="text-emerald-300">9/9</code> zero-bit targets, <code class="text-brand-amber">VAULT16</code> (<code class="text-emerald-300">7,168</code> <code class="text-brand-cyan">LUT6</code> + <code class="text-rose-300">0x3C</code> apoptosis), &amp; <code class="text-brand-light">SKY130/ISO 16750-2/UCIe 2.0</code> (<a href="/data/silicon-v1-5-conformance.json" class="text-brand-cyan hover:underline">silicon-v1-5-conformance.json</a>).
+              <code class="text-brand-cyan">ucb-silicon v1.5.0</code> (<code class="text-emerald-300">UEFI + seL4 17.0.0</code>, <code class="text-brand-amber">VAULT16 64 KB SRAM</code>) + <code class="text-emerald-300">ucb-dreaming v1.7.0</code> (<code class="text-brand-light">12T DICE + Temporal TMR + 10-Yr EM + DMA/IOMMU</code>, <a href="/data/dreaming-v1-7-conformance.json" class="text-brand-cyan hover:underline">dreaming-v1-7-conformance.json</a>) + <code class="text-brand-cyan">PSCI Wave 10</code> (<code class="text-brand-light">DFT/JTAG/BIST</code>, <code class="text-brand-light">ISR/WCET</code>).
             </p>
           </div>
 
           <div class="min-w-0 p-5 rounded-2xl border border-emerald-400/45 bg-emerald-500/[0.06]">
-            <div class="text-emerald-300 text-[10.5px] uppercase tracking-[0.12em] font-bold mb-1.5">Crate #21 &middot; ucb-quantum v1.6.0</div>
-            <div class="font-display text-lg font-bold text-brand-white mb-2">SPICE &middot; f=2 Quorum &middot; QF_BV &middot; Xylo</div>
+            <div class="text-emerald-300 text-[10.5px] uppercase tracking-[0.12em] font-bold mb-1.5">Crates #21 &amp; #23 &middot; Quantum + Arrive</div>
+            <div class="font-display text-lg font-bold text-brand-white mb-2">SPICE &middot; Relay-BP &middot; BondWord(u32)</div>
             <p class="font-body text-xs text-brand-light leading-relaxed m-0">
-              <code class="text-emerald-300">46,918</code>-MOSFET <code class="text-brand-cyan">BSIM4 SPICE</code> + <code class="text-emerald-300">5</code>-vendor <code class="text-brand-cyan">f = 2</code> quorum + <code class="text-brand-cyan">64</code>-bit <code class="text-brand-amber">QF_BV</code> <code class="text-rose-300">x == 734_921_107</code> needle-Trojan refutation + <code class="text-brand-cyan">SynSense Xylo CUBA-LIF</code> + <code class="text-brand-light">wai-quantum LRAT/QIR</code> across <code class="text-emerald-300">302</code> grammars (<a href="/data/quantum-v1-6-conformance.json" class="text-emerald-300 hover:underline">quantum-v1-6-conformance.json</a> &middot; <a href="/replication/#ucb-v1-6-quantum-spice-landauer" class="text-brand-amber hover:underline">Kit #24</a>).
+              <code class="text-emerald-300">46,918</code>-MOSFET <code class="text-brand-cyan">BSIM4 SPICE</code> + <code class="text-brand-cyan">64-bit QF_BV</code> + <code class="text-emerald-300">ucb-arrive v1.9.0</code> (<code class="text-brand-amber">BondWord(u32)</code> <code class="text-emerald-300">144/144</code> mutants killed, <code class="text-emerald-300">270/270</code> Constellation names closed, <code class="text-emerald-300">4</code> Lean modules, <code class="text-brand-light">bb:144 Relay-BP</code>, <a href="/data/bonding-arrive-v1-9-conformance.json" class="text-emerald-300 hover:underline">bonding-arrive-v1-9-conformance.json</a>).
             </p>
           </div>
 
           <div class="min-w-0 p-5 rounded-2xl border border-brand-amber/40 bg-brand-amber/[0.05]">
-            <div class="text-brand-amber text-[10.5px] uppercase tracking-[0.12em] font-bold mb-1.5">Landauer Multiples &amp; Bonding</div>
-            <div class="font-display text-lg font-bold text-brand-white mb-2">2.34 &times; 10<sup>8</sup>&times; k_B T ln 2</div>
+            <div class="text-brand-amber text-[10.5px] uppercase tracking-[0.12em] font-bold mb-1.5">Crate #24 &middot; ucb-threebody + Spine</div>
+            <div class="font-display text-lg font-bold text-brand-white mb-2">selected23 &middot; TBS &middot; 512 MCP</div>
             <p class="font-body text-xs text-brand-light leading-relaxed m-0">
-              Scores efficacy in hardware-invariant <code class="text-brand-amber">k_B T ln 2</code> multiples (<code class="text-brand-light">~2,871 yJ/bit</code> at <code class="text-brand-light">300 K</code>: <code class="text-brand-cyan">Sky130 43 pJ/64b</code> <code class="text-brand-amber">est_j</code> &approx; <code class="text-emerald-300">2.34 &times; 10<sup>8</sup>&times;</code>; <code class="text-brand-cyan">Thor G0</code> <code class="text-emerald-300">measured_j</code> &approx; <code class="text-brand-light">4.99 &times; 10<sup>10</sup>&times;</code>) with lossless 8-stratum bonding (<a href="/constellation/#landauer-stratum-bonding" class="text-brand-amber hover:underline">inspect in /constellation/</a>).
+              <code class="text-brand-amber">ucb-threebody v2.0.0</code> (<a href="/data/threebody-v2-0-conformance.json" class="text-brand-amber hover:underline">threebody-v2-0-conformance.json</a>: <code class="text-emerald-300">selected23</code> Landauer v3, <a href="/papers/three-body-solution/" class="text-brand-cyan hover:underline">Study #34 TBS-F1..F6</a>, <a href="/papers/ideal-language-derivation/" class="text-brand-amber hover:underline">Study #35 candidate L*_&phi;</a>, <code class="text-brand-light">apm:128 d=6</code>, <code class="text-brand-cyan">JouleDB v0.40.0 SuRF</code>) + <code class="text-brand-cyan">MathGround v82.0.0</code> (<code class="text-emerald-300">512</code> MCP, <code class="text-emerald-300">570</code> Lean <code class="text-brand-light">SKY130A CMTI/STO</code>) + <code class="text-brand-cyan">Ferrum v68.0.0</code> (<code class="text-brand-light">556</code> MCP).
             </p>
           </div>
 
@@ -750,21 +752,21 @@ Picture computing as a giant <strong class="text-brand-white">Hourglass</strong>
     </div>
   </section>
 
-  <!-- ALL 8 PRIMARY RESEARCH STUDIES + ECOSYSTEM CROSS-LINKS -->
+  <!-- ALL 10 PRIMARY RESEARCH STUDIES + ECOSYSTEM CROSS-LINKS -->
   <section class="py-16 md:py-24 px-6 md:px-12 border-t border-brand-border/60 bg-white/[0.015]">
     <div class="max-w-6xl mx-auto space-y-10">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
         <div>
           <div class="font-mono text-[11px] uppercase tracking-[0.16em] text-brand-amber mb-2">
-            8 Companion Research Studies &amp; [G0–G12] Source Sheets
+            10 Companion Research Studies &amp; [G0–G12] Source Sheets
           </div>
           <h2 class="font-display text-2xl sm:text-3xl font-bold text-brand-white m-0">
-            Read the companion papers, try Labs #16, #19 &amp; #22, or run 24 Replication Kits
+            Read the companion papers, try Labs #16, #19 &amp; #23, or run 25 Replication Kits
           </h2>
         </div>
         <div class="flex flex-wrap gap-2.5">
-          <a href="/tutorials/?lab=lab-22-ucb-v1-6-quantum-landauer-bonding" class="min-h-[44px] inline-flex items-center font-mono text-xs font-semibold px-4 py-2 rounded-full bg-brand-amber text-[#090b10] no-underline hover:bg-brand-gold">
-            🎓 Lab #22 (UCB v1.6) →
+          <a href="/tutorials/?lab=lab-23-ucb-v2-0-threebody-arrive-lstar" class="min-h-[44px] inline-flex items-center font-mono text-xs font-semibold px-4 py-2 rounded-full bg-brand-amber text-[#090b10] no-underline hover:bg-brand-gold">
+            🎓 Lab #23 (UCB v2.0 &amp; L*_&phi;) →
           </a>
           <a href="/tutorials/?lab=lab-19-formulaic-dreaming-lut" class="min-h-[44px] inline-flex items-center font-mono text-xs font-semibold px-4 py-2 rounded-full bg-emerald-400 text-[#05120e] no-underline hover:opacity-90">
             🎓 Lab #19 (Dreaming &rarr; LUT) →
@@ -772,23 +774,29 @@ Picture computing as a giant <strong class="text-brand-white">Hourglass</strong>
           <a href="/tutorials/?lab=lab-16-post-posix-kulisch-sel4" class="min-h-[44px] inline-flex items-center font-mono text-xs px-4 py-2 rounded-full border border-brand-amber/45 text-brand-amber no-underline hover:bg-brand-amber/10">
             🎓 Lab #16 (H65 seL4) →
           </a>
-          <a href="/papers/formulaic-mastery-dreaming/" class="min-h-[44px] inline-flex items-center font-mono text-xs px-4 py-2 rounded-full border border-emerald-400/45 text-emerald-300 no-underline hover:bg-emerald-500/10">
-            📄 Study #33 (Formulaic Mastery) →
+          <a href="/papers/ideal-language-derivation/" class="min-h-[44px] inline-flex items-center font-mono text-xs px-4 py-2 rounded-full border border-brand-amber/45 text-brand-amber no-underline hover:bg-brand-amber/10">
+            ★ Study #35 (candidate L*_&phi;) →
+          </a>
+          <a href="/papers/three-body-solution/" class="min-h-[44px] inline-flex items-center font-mono text-xs px-4 py-2 rounded-full border border-brand-cyan/45 text-brand-cyan no-underline hover:bg-brand-cyan/10">
+            🧭 Study #34 (Three-Body) →
           </a>
           <a href="/standards/" class="min-h-[44px] inline-flex items-center font-mono text-xs px-4 py-2 rounded-full border border-brand-cyan/45 text-brand-cyan no-underline hover:bg-brand-cyan/10">
             📐 24/24 Open Standards →
           </a>
           <a href="/constellation/" class="min-h-[44px] inline-flex items-center font-mono text-xs px-4 py-2 rounded-full border border-brand-cyan/45 text-brand-cyan no-underline hover:bg-brand-cyan/10">
-            🌌 /constellation/ (UCB v1.6.0 &middot; 21 Crates &middot; 302 Grammars) →
+            🌌 /constellation/ (UCB v2.0.0 &middot; 24 Crates &middot; 350 Grammars) →
           </a>
           <a href="/liquid-silicon/" class="min-h-[44px] inline-flex items-center font-mono text-xs px-4 py-2 rounded-full border border-brand-amber/45 text-brand-amber no-underline hover:bg-brand-amber/10">
-            💧 /liquid-silicon/ (ucb-quantum v1.6) →
+            💧 /liquid-silicon/ (UCB v2.0.0) →
           </a>
           <a href="/automation-pipelines/" class="min-h-[44px] inline-flex items-center font-mono text-xs px-4 py-2 rounded-full border border-brand-border text-brand-light no-underline hover:text-brand-white">
             ⚙️ /automation-pipelines/ →
           </a>
-          <a href="/replication/#ucb-v1-6-quantum-spice-landauer" class="min-h-[44px] inline-flex items-center font-mono text-xs px-4 py-2 rounded-full border border-emerald-400/45 text-emerald-300 no-underline hover:bg-emerald-500/10">
-            🧪 24 Replication Kits (Kit #24) →
+          <a href="/replication/#ucb-v2-0-threebody-arrive-lstar" class="min-h-[44px] inline-flex items-center font-mono text-xs px-4 py-2 rounded-full border border-emerald-400/45 text-emerald-300 no-underline hover:bg-emerald-500/10">
+            🧪 25 Replication Kits (Kit #25) →
+          </a>
+          <a href="/radio/" class="min-h-[44px] inline-flex items-center font-mono text-xs px-4 py-2 rounded-full border border-brand-border text-brand-light no-underline hover:text-brand-white">
+            🎙️ 30 Research Radio Broadcasts →
           </a>
         </div>
       </div>

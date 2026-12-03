@@ -8,7 +8,7 @@ complete: true
 
 <div id="the-pursuit-of-agi-resolves-the-three-body-problem-in-computing" class="anchor-alias" aria-hidden="true"></div>
 
-*修订版 395f081，2026 年 11 月 4 日。LaTeX PDF：[/pdfs/latex/three-body.pdf](/pdfs/latex/three-body.pdf) ([源文件](/pdfs/latex/three-body.tex)).*
+*{{revision}}。LaTeX PDF：[/pdfs/latex/three-body.pdf](/pdfs/latex/three-body.pdf)（[源文件](/pdfs/latex/three-body.tex)）。续篇工程处方：[《三体解决方案》](/papers/three-body-solution/) · 按计算底线索引的完备性与 `candidate L*_φ`：[研究 #35](/papers/ideal-language-derivation/) · 配套实现：[通用编码基底（`UCB v2.0.0 @ 26f9f2a`）](/papers/universal-coding-basis/) · [引导式实验 #23](/tutorials/?lab=lab-23-ucb-v2-0-threebody-arrive-lstar) · [复现套件 #25](/replication/#ucb-v2-0-threebody-arrive-lstar) · [Commons Scholar `v93`（`/threebody`）](https://scholar.askdavidc.ai/threebody)。*
 
 <div id="abstract" class="anchor-alias" aria-hidden="true"></div>
 
@@ -111,10 +111,17 @@ complete: true
 第三种接口失效模式是**市场选择与硬件彩票鸿沟**，它位于最缺乏审视的回馈路径上。使用者在实际运行中了解到系统真正做了什么、在何处失效，以及他们原本真正想要表达的需求。然而，商业市场选择过滤了哪些运行反馈能够回流至理论界：除非这些经验以修订后的形式化陈述返回给理论家，否则下一轮规范仍会重复旧假设。Zave 与 Jackson 关于需求工程的分析精准刻画了这一鸿沟：需求是关于环境的陈述，规范是位于接口处的陈述，而连接两者的领域知识往往付诸阙如 [19]。Hooker 提出的“硬件彩票”（hardware lottery）则揭示了该回馈路径的逆向筛选机制：研究思想的兴衰取决于市场上恰好可得的硬件与软件生态，而非仅凭理论优劣，因此制造者造出的工具反过来筛选并限定了理论家能够探索的抽象空间 [20]。
 
 <div id="34-why-the-instability-looks-irreducible" class="anchor-alias" aria-hidden="true"></div>
+<div id="34-three-named-failure-modes-and-why-the-instability-looks-irreducible" class="anchor-alias" aria-hidden="true"></div>
 
-### 3.4 为什么不稳定性看起来不可约简
+### 3.4 三种具名失效模式以及为何不稳定性看似不可约简
 
-每个主体只能看到其自身连贯的模型。从任一主体内部来看，上述失效表现为运气不佳或他人的错误，因为原因位于没有任何主体拥有的边界上。这是对“三体没有简单公式”这一论断的计算对应：没有单一参与者的模型能够预测整体。Sculley 等人发现机器学习系统内部存在相同的结构，其中模型代码仅是系统的一小部分，而大部分维护成本存在于胶水代码、配置、数据依赖以及未声明的消费者，即接口[21]。
+综合第 3.1 至 3.3 节，可以在三条接口上各自分离出一种典型失效模式：
+
+1. **理论家到制造者：包线擦除。** 规范所预设的物理单位、数值范围与物理运行包线在实现阶段被遗漏（火星气候轨道器 [12]）。
+2. **制造者到使用者：契约与修订漂移。** 调用方绑定了偶然的实现行为 [13, 14]，而制造者在既有代码之下修订指令集、字宽或弹道包线（阿丽亚娜 5 号 [15, 16]；指令集迁移 [17, 18]）。
+3. **使用者到理论家：市场选择鸿沟。** 生产工作负载与已部署硬件在现场失效模式或真实负载不变式反馈回规范之前，就先行筛选了哪些工具和抽象能在市场上存续 [19, 20]。因便利性或契合在位硬件而赢得采纳的方案，被误认为具有理论完备性。
+
+每个主体只能看到其自身连贯的模型。从任一主体内部来看，上述三种失效模式表现为运气不佳或他人的错误，因为原因位于没有任何主体拥有的边界上。这是对“三体没有简单公式”这一论断的计算对应：没有单一参与者的模型能够预测整体。Sculley 等人发现机器学习系统内部存在相同的结构，其中模型代码仅是系统的一小部分，而大部分维护成本存在于胶水代码、配置、数据依赖以及未声明的消费者，即接口 [21]。
 
 <div id="4-the-interface-literature" class="anchor-alias" aria-hidden="true"></div>
 
@@ -184,9 +191,9 @@ complete: true
 
 ## 6. 稳定构型
 
-![Diagram of the same three bodies, now arranged at the corners of an equilateral triangle inside a rotating frame, in the manner of the Lagrange configuration. Each interface band is solid and carries a check mark and a short label: the specification written once, the gate at entry, and the trace and receipt that return to the theorist. At the centre sits a shared frame labeled one specification, one gate, joules as the ranking.](/figures/three-body/stabilized.svg)
+![三体排列在旋转参考系内等边三角形三个顶点处的示意图，仿照拉格朗日构型。每条接口带均为实线，带有核验标记与简短标签：一次性写定的规范、入口处的门槛，以及返回理论家的轨迹与收据。中心坐落着一个共享框架，标有：单一规范、单一门槛、以焦耳排序。](/figures/three-body/stabilized.svg)
 
-*图 2. 稳定配置。示意图。在物理学中，三体在随它们一起旋转的坐标系中保持相对位置不变。在计算中，共享框架是一种显式、机器可检验的意图声明，所有接口假设均已检查，从而三体在系统变化时保持其关系。提供了一个 [PNG copy](/figures/three-body/stabilized.png)。*
+*图 2. 稳定构型。示意图。在物理学中，三体在随它们一起旋转的坐标系中保持相对位置不变。在计算中，共享框架是一种显式、机器可检验的意图声明，所有接口假设均已检查，从而三体在系统变化时保持其关系。另提供 [PNG 副本](/figures/three-body/stabilized.png)。*
 
 <div id="61-the-shared-frame" class="anchor-alias" aria-hidden="true"></div>
 
@@ -198,9 +205,9 @@ complete: true
 
 ### 6.2 每个接口假设都明确
 
-![Diagram of a stack with six levels from intent at the top through specification, gate, projections and runtime to hardware and energy. Between each pair of adjacent levels sits an interface drawn as a small gate with its assumption and its check written beside it. A correction made at the runtime level is drawn with arrows rising through each checked interface to the levels above.](/figures/three-body/stack-checks.svg)
+![包含六个层级的堆栈示意图，自顶向下依次为意图、规范、门槛、投影、运行时直至硬件与能量。每对相邻层级之间坐落着一道绘作小门的接口，旁注其假设与检查。在运行时层所做的修正以向上箭头穿过每一道已检查接口传递至上层。](/figures/three-body/stack-checks.svg)
 
-*图 3. 每个接口均已检查的堆栈。图示。提供了一个 [PNG copy](/figures/three-body/stack-checks.png)。*
+*图 3. 每个接口均已检查的堆栈。示意图。另提供 [PNG 副本](/figures/three-body/stack-checks.png)。*
 
 该方法包括三步。列出堆栈的每一个边界。对于每个边界，写出接收方依赖的假设（以谓词形式），并命名在每次跨越时评估该假设的机制。当检查失败时，断点位于该边界；在该层进行纠正，通过该边界的检查后，纠正结果被上层继承。
 
@@ -218,14 +225,19 @@ complete: true
 这些证据来自于每个单独系统，且在构建时已考虑检查。它表明稳定配置确实存在并且可以维持。但它并未表明该配置能够扩展到跨越多个组织的堆栈。第 8 节的协议正是为此而编写的，以进行测试。
 
 <div id="7-the-hardware-side" class="anchor-alias" aria-hidden="true"></div>
+<div id="7-hardware-as-a-constraining-and-selecting-agent" class="anchor-alias" aria-hidden="true"></div>
 
-## 7. 硬件方面
+## 7. 作为约束与选择主体的硬件
 
-硬件并非软件之下的被动基底，而是一个主动的选择主体：它在物理预算内约束了可实现的计算形态，并筛选出哪些算法抽象能够在工程实践中存续 [20]。硬件边界正是接口假设转化为物理量的所在，涵盖供电电压、热包线、内存模型以及随时间演进的指令契约 [17, 18]。任何把硬件视为静态常量的技术栈都在最底层留下了一道未经检验的接口；依命题 2，该处的失配可向上波及每一层。
+硬件边界正是接口假设转化为物理量的所在：供电电压、热包线、内存模型、指令契约，以及擦除状态的热力学代价（在温度 $T$ 下每不可逆擦除一比特耗散 $k_B T \ln 2$ [43]）。第 3.2 节以指令契约为例，说明了制造者的接口如何随时间修订 [17, 18]。任何把硬件视为被动接收方的技术栈都在最底层留下了一道未经检验的接口；依命题 2，该处的失配可波及之上的每一层。
 
-经核实的数字信号处理硬件史展示了物理运行包线如何跨代迁移而数学变换保持不变。在德州仪器（Texas Instruments）`SPRU011` 参考指南 [43] 与 *EDN* 1982 年单片 DSP 基准评测系列 [44] 中，`64` 点基 2 复数 `FFT` 在第一代 NMOS 处理器 `TMS32010`（`1982` 年）上耗时 `555 µs`，在第二代 CMOS 处理器 `TMS320C25`（`1986` 年）上缩短至 `217 µs`（得益于单周期硬件乘累加 `MAC` 数据通路与位反转寻址的 `2.56x` 加速，且绝不援引未经核实的亚皮秒级外推），并在 `UCB v1.6.0`（`@ 09e0b85`）的 `SkyWater 130 nm` 版图后 `46,918` 个 MOSFET 的 `BSIM4` `SPICE` 模拟签核中达到 `43 pJ/vec`（`est_j`）[46]。规范化的**周期栈**（*Periodic Stack*）目录将这一物理与计算空间映射为跨越 `34` 个族的 `265` 个原语，其中已填充原语 `33` 个、未闭合结构空位 `232` 个；遵循第 8 节严格的能耗不混用准则（`measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered`），超导涡旋存储器等前沿低温基底被明确标记为解析建模值（`modeled`，`est_j`），绝不冒充外部实测值（`measured_j`）。
+在这一构型中，硬件是一个主动施动主体：它**约束**了哪些计算能够在有界时间与能量内执行，并**选择**了哪些软件抽象能够在工程实践中存续 [20]。将这一边界视为从意图通往指令流的无损信道 [44]（隔离在显式六边形端口与受检适配器之后 [45]），需要可核实的历史与物理锚点，而非凭空外推的修辞：
 
-由于原始延迟与绝对焦耳数随制程节点而变，`UCB v1.6.0 (@ 09e0b85)`（`N64`：封装于 `u64` 位掩码中的 `8` 个层级、共 `64` 个正交生成元，涵盖 `21` 个 `#![no_std]` crate 与 `302` 种实测语法）[46] 以相对于 Landauer 热力学极限 [45] 的硬件无关倍数来度量效能，即 $300\text{ K}$ 下的 $E / (b \cdot k_B T \ln 2)$（其中 $k_B T \ln 2 \approx 2.871 \times 10^{-21}\text{ J/bit}$）。借此，通过正确性门限的构型排序在跨代硅片间保持不变，同时 `8` 层无损成键规则强制要求任何组合完整保留其触及的每一个层级（`strata_mask(composed) == strata_mask(a) | strata_mask(b)`），从而杜绝跨边界的静默语义泄漏 [46]。
+- **经核实的数字信号处理（`DSP`）时序锚点。** 在 `256` 点复数快速傅里叶变换（`FFT`）上，`1987` 年编译型 C 代码在 **Intel `8088`（`4.77 MHz`）上耗时 `440 ms`**，在 **Motorola `68010`（`10 MHz`）上耗时 `110 ms`** [48]；而专用单芯片 `DSP` 汇编在 **Texas Instruments `TMS32010` 上仅耗时 `16 ms`**，在 **`TMS320C25` 上仅耗时 `3.44 ms`**（在 `64` 点下分别为 `555 µs` 与 `217 µs`）[46]，并伴有 *EDN*（`1982` 年）报告的 `32` 点复数 `FFT` `272 µs` 记录 [47]：这一 `27.5×` 至 `127.9×` 的“平台加代码”时延缩减完全建立在毫秒至微秒级实测数据之上（注：微处理器时序测量的是编译型 C 代码，而 `DSP` 时序报告的是厂商手写汇编例程）。
+- **规范周期栈清单与建模对比实测分离。** 在配套的计算与基底机制周期栈总表（[`compute.openie.dev/stack`](https://compute.openie.dev/stack)）中，**`265` 个原语横跨 `34` 个族**，其中 **`33` 个单元拥有量产出货硅片，另有 `232` 个显式硬件缺口**尚待专用硬件实现（详见续篇研究[《三体解决方案》](/papers/three-body-solution/)，并在[研究 #35](/papers/ideal-language-derivation/) 中通过 **`candidate L*_φ`** 按计算底线加以索引）。在接入外部电源轨测量仪器之前，前瞻性低温或**超导涡旋存储器擦除条目严格作为*建模值*而非*实测值*入账**（`est_j`，绝不标为 `measured_j`）。
+- **基于 Landauer 倍数的硬件无关排序（`UCB v2.0.0 @ 26f9f2a`）。** 由于绝对能耗随工艺制程微缩而下降，而 $k_B T \ln 2$ 固定了温度 $T$ 下的热力学下限 [43]，将效能表示为 Landauer 极限的倍数能够使候选方案的相对排序在均匀硅片微缩下保持不变，同时暴露出真实的算法与装箱开销。在 [`UCB v2.0.0`（`@ 26f9f2a`，`24` 个 `#![no_std]` `#![forbid(unsafe_code)]` crate，`350` 个实测语法且 `0` 个 `SemanticGenerator` 残差）](/papers/universal-coding-basis/)中，`ucb-threebody`（[`/data/threebody-v2-0-conformance.json`](/data/threebody-v2-0-conformance.json)、[`/data/landauer-v3-40.jsonl`](/data/landauer-v3-40.jsonl)）在原始 `greensoftwarelab/Energy-Languages @ 1356528` `RAPL` 日志上计算 Fleming-Wallace 几何平均 Landauer `v3` 倍数（选出 `selected23`，与表 4 的 `21` 种语言 `selected21` 并列对照），并与 `Commons Scholar v93`（[`https://scholar.askdavidc.ai/threebody`](https://scholar.askdavidc.ai/threebody)）、`JouleDB v0.40.0`、`MathGround v82.0.0`（`512` 个 `MCP` 工具）及 `Wateringhole v0.91.0`（`221` 个工具）联动，统一打包于[引导式实验 #23](/tutorials/?lab=lab-23-ucb-v2-0-threebody-arrive-lstar) 与[复现套件 #25](/replication/#ucb-v2-0-threebody-arrive-lstar) 之中。
+
+在本文中，硬件一侧是一道显式的选择性接口，硬件结果与软件一样，在相同的正确性门槛与带溯源标签的能耗排序规则下接受评估。
 
 <div id="8-protocols" class="anchor-alias" aria-hidden="true"></div>
 
@@ -276,7 +288,7 @@ complete: true
 | TBP-F3 | 在跨主体协议中，共享表示在区间内定位到的接口失效数量不多于散文文档 | 显式已检查接口能稳定主体间交接的论断 |
 | TBP-F4 | 在泛化协议中，采用默认假设的智能体在匹配默认性能的条件下，通过多样化任务的比率不低于进行检查的智能体 | 命题 4 |
 | TBP-F5 | 对一个运行中系统的接口清单发现了若干失效，其成因无法归因于任何接口假设，且每个主体就其自身模型而言均正确 | 关于不稳定性的接口解释 |
-| TBP-F6 (`TBS-F6`) | 跨越经核实的硬件代际（`TMS32010` `555 µs` -> `TMS320C25` `217 µs` [43, 44] -> `SkyWater 130 nm` `43 pJ/vec` `est_j` [46]），按 $300\text{ K}$ 下的 Landauer 倍数 $E / (b \cdot k_B T \ln 2)$ [45] 计算的效能评分在接口契约未变时逆转了配对 `N64` 内核的相对排序，或者经 `UCB v1.6.0` 验证的组合违反了 `strata_mask(composed) == strata_mask(a) | strata_mask(b)` 却未被拒绝 | 第 7 节的主动硬件选择解释与 8 层无损成键规则（命题 3 与命题 5） |
+| TBP-F6 (`TBS-F6`) | 将受检表示迁移跨越两代经核实的硬件（例如从 `TMS32010` `555 µs` 迁至 `TMS320C25` `217 µs` 的 `64` 点 `FFT` 契约 [46]，或 `ucb-threebody` `UCB v2.0.0 @ 26f9f2a` [`/data/threebody-v2-0-conformance.json`](/data/threebody-v2-0-conformance.json) / `selected23` [`/data/landauer-v3-40.jsonl`](/data/landauer-v3-40.jsonl) 中的现代硅工艺节点）时，在不可逆比特擦除未发生改变的情况下逆转了 Landauer 倍数排序，或者将仅完成建模的基底单元（`265` 个原语 / `34` 个族 / `232` 个缺口）准入标记为 `measured_j` | 命题 5 以及第 7 节的硬件选择解释 |
 
 <div id="10-limits-of-the-argument" class="anchor-alias" aria-hidden="true"></div>
 <div id="10-scope-and-method" class="anchor-alias" aria-hidden="true"></div>
@@ -383,10 +395,14 @@ complete: true
 
 [42] A. Kennedy, "Types for Units-of-Measure: Theory and Practice," in *Central European Functional Programming School*, Lecture Notes in Computer Science 6299, Springer, 2010, pp. 268 to 305. doi:10.1007/978-3-642-17685-2_8
 
-[43] Texas Instruments, *TMS32010 and TMS320C25 Digital Signal Processor User's Guides and FFT Application Reports* (`SPRU011`, `64`-point radix-2 complex `FFT` execution benchmarks: `555 µs` on `TMS32010`, 1982-1983; `217 µs` on `TMS320C25`, 1986), Texas Instruments Incorporated, Dallas, TX.
+[43] R. Landauer, "Irreversibility and Heat Generation in the Computing Process," *IBM Journal of Research and Development* 5(3), 1961, pp. 183 to 191. doi:10.1147/rd.53.0183
 
-[44] R. H. Cushman, "DSP microprocessors: 64-point complex FFT benchmarks," *EDN* (*Electronic Design News*), 1982-1986 DSP directory series.
+[44] C. E. Shannon, "A Mathematical Theory of Communication," *Bell System Technical Journal* 27(3), 1948, pp. 379 to 423 and 623 to 656. doi:10.1002/j.1538-7305.1948.tb01338.x
 
-[45] R. Landauer, "Irreversibility and heat generation in the computing process," *IBM Journal of Research and Development* 5(3), 1961, pp. 183 to 191. doi:10.1147/rd.53.0183
+[45] A. Cockburn, "Hexagonal architecture (Ports and Adapters)," Alistair Cockburn Technical Essays, 2005. https://alistair.cockburn.us/hexagonal-architecture/
 
-[46] Open Interface Engineering, "The Universal Coding Basis: An Orthogonal 64-Element Computational Nucleus and Deterministic Design Gate for Software Automation (`UCB v1.6.0 @ 09e0b85`, `21` `#![no_std]` crates, `302` measured grammars, `ucb-quantum` post-layout `46,918`-MOSFET `SkyWater 130 nm` `SPICE` `43 pJ/vec` `est_j`, Landauer-multiple efficacy, and `8`-stratum bonding)," 2026. https://research.openie.dev/papers/universal-coding-basis/ , https://scholar.askdavidc.ai/quantum , https://github.com/openIE-dev/universal-coding-basis
+[46] Texas Instruments, *TMS320 Family Development Support Reference Guide* (`SPRU011`), Table 2-3, p. 2-13, 1986 (`256`-point complex `FFT`: `16 ms` `TMS32010`, `3.44 ms` `TMS320C25` radix-2 looped; `64`-point: `555 µs` `TMS32010`, `217 µs` `TMS320C25`). https://bitsavers.org/components/ti/TMS320xx/tools/TI_TMS320_Development_Support_Reference_Guide_1986.pdf
+
+[47] R. H. Cushman, "EDN Product Showcase: ICs and semiconductors," *EDN*, 16 July 1982 (publisher online reprint; `TMS320` `32`-point complex `FFT` in `272 µs`). https://www.edn.com/edn-product-showcase-ics-and-semiconductors/
+
+[48] J. A. S. Angus and M. T. Whitaker, "Parameter extraction using the Winograd Fourier transform," *Proceedings of the European Conference on Speech Technology (ECST)*, Edinburgh, pp. 1144 to 1147, 1987. doi:10.21437/ECST.1987-59
