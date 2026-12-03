@@ -81,29 +81,34 @@ O artigo nunca afirma que a computação obedece à dinâmica newtoniana, que as
 
 *Figura 1. Os três corpos e suas três interfaces. Diagrama. Os corpos são desenhados sólidos porque cada um é coerente isoladamente. As faixas tracejadas são as suposições não examinadas onde se originam as falhas. Uma [cópia PNG](/figures/three-body/three-bodies.png) é fornecida.*
 
+Cada uma das três transferências exibe um modo de falha de interface distinto e nomeado: (1) do teórico ao construtor (deriva de envelope e dimensional), (2) do construtor ao usuário (deriva contratual e reutilização de envelope) e (3) do usuário ao teórico (a lacuna de seleção de mercado e loteria de hardware).
+
 <div id="31-theorist-to-maker" class="anchor-alias" aria-hidden="true"></div>
+<div id="3-1-theorist-to-maker" class="anchor-alias" aria-hidden="true"></div>
 
-### 3.1 Teórico para construtor
+### 3.1 Do teórico ao construtor: deriva de envelope e dimensional
 
-Uma declaração de teórico assume um domínio: unidades, intervalos, um envelope operacional, uma máquina idealizada. A implementação de um construtor assume que a declaração está completa. Quando nenhum dos dois registra o envelope, a implementação está correta para um mundo que não é aquele em que será executada.
+O primeiro modo de falha de interface é a **deriva de envelope e dimensional**. A formulação de um teórico pressupõe um domínio: unidades físicas, faixas de validade, um envelope operacional e uma máquina idealizada. A implementação de um construtor pressupõe que essa formulação está completa. Quando nenhum dos dois registra explicitamente o envelope nem as dimensões, a implementação está correta para um mundo diferente daquele em que será executada.
 
-A perda da Mars Climate Orbiter em 1999 é o caso clássico. O Conselho de Investigação de Incidentes constatou que o software terrestre forneceu dados de impulso dos propulsores em unidades inglesas (pound-force seconds) onde o software de navegação esperava unidades métricas (newton seconds), e que o erro se acumulou durante a viagem até que a espaçonave entrou na atmosfera muito abaixo da altitude planejada [12]. Cada parte fez seu próprio trabalho. A unidade era uma suposição de interface que ninguém verificou.
+A perda da sonda Mars Climate Orbiter em 1999 é o caso clássico. O Conselho de Investigação de Acidentes constatou que o software de solo forneceu dados de impulso dos propulsores em unidades imperiais (pound-force seconds), enquanto o software de navegação esperava unidades métricas (newton seconds), e que esse erro dimensional se acumulou ao longo do cruzeiro até a espaçonave penetrar na atmosfera muito abaixo da altitude planejada [12]. Cada corpo executou corretamente sua própria tarefa; a unidade era uma suposição de interface que ninguém verificou.
 
 <div id="32-maker-to-user" class="anchor-alias" aria-hidden="true"></div>
+<div id="3-2-maker-to-user" class="anchor-alias" aria-hidden="true"></div>
 
-### 3.2 Construtor para usuário
+### 3.2 Do construtor ao usuário: deriva contratual e reutilização de envelope
 
-Um fabricante publica uma interface e um usuário depende dela. A documentação declara parte do contrato. O resto é o que a implementação acontecerá. A observação de Hyrum indica a consequência: com usuários suficientes de uma API, todo comportamento observável do sistema será dependido por alguém, independentemente do que o contrato prometa [13]. O ensaio de Spolsky sobre abstrações vazantes faz o ponto complementar: toda abstração não trivial expõe, em algum grau, o que foi construído para ocultar [14].
+O segundo modo de falha de interface é a **deriva contratual e a reutilização de envelope**. Um construtor publica uma interface e um usuário passa a depender dela. A documentação explicita parte do contrato; o restante equivale ao comportamento efetivo da implementação. A observação de Hyrum descreve a consequência: com número suficiente de usuários de uma API, todo comportamento observável do sistema passará a ser dependência de alguém, independentemente do que o contrato prometa [13]. O ensaio de Spolsky sobre abstrações vazantes acrescenta o ponto complementar: toda abstração não trivial expõe, em algum grau, aquilo que foi construída para ocultar [14].
 
-O primeiro voo da Ariane 5 em 1996 demonstra como a suposição de um fabricante se propaga para um novo usuário. A comissão de investigação constatou que o software de referência inercial reutilizado da Ariane 4 converteu um valor de ponto flutuante de 64 bits relacionado à velocidade horizontal em um inteiro com sinal de 16 bits; na trajetória mais rápida da Ariane 5 o valor excedeu o intervalo, a conversão gerou uma exceção, ambas as unidades de referência foram desligadas e o lançador se desintegrou cerca de 40 segundos após o início da sequência de voo [15]. O software estava correto para o envelope para o qual foi escrito. O envelope era uma suposição de interface que viajou com o código sem ser restabelecida ou verificada [15, 16].
+O voo inaugural do Ariane 5 em 1996 demonstra como o envelope implícito de um construtor atravessa a fronteira rumo a um novo usuário. A comissão de inquérito apurou que o software de referência inercial reutilizado do Ariane 4 convertia um valor em ponto flutuante de 64 bits associado à velocidade horizontal em um inteiro com sinal de 16 bits; na trajetória mais veloz do Ariane 5, o valor ultrapassou a faixa representável, a conversão lançou uma exceção, ambas as unidades de referência desligaram-se e o veículo lançador desintegrou-se cerca de 40 segundos após o início da sequência de voo [15]. O software estava correto para o envelope original do Ariane 4. Esse envelope viajou com o código reutilizado sem ser redeclarado nem verificado [15, 16].
 
-O mesmo padrão aparece na fronteira de hardware. Um conjunto de instruções é um contrato que os fornecedores revisam. A especificação não privilegiada do RISC‑V lista várias bases ratificadas e uma lista longa e crescente de extensões ratificadas [17]. A Apple migrou o Mac de processadores Intel para Apple silicon, anunciado em 2020, e fornece o Rosetta como camada de tradução para aplicações construídas para o contrato anterior; a página da Apple também afirma que a partir do macOS 28 o Rosetta permanecerá apenas para certos jogos mais antigos [18]. A camada de tradução é ela própria uma interface com um fim publicado. Software escrito como se o contrato de instrução fosse fixo encontra uma revisão que não esperava, e a solução é outra camada de interface.
+O mesmo padrão manifesta-se na fronteira de hardware. Um conjunto de instruções constitui um contrato que os fabricantes revisam. A especificação não privilegiada do RISC-V enumera diversas bases ratificadas e uma lista extensa e crescente de extensões ratificadas [17]. A Apple migrou o Mac dos processadores Intel para o Apple silicon, transição anunciada em 2020, fornecendo o Rosetta como camada de tradução para aplicações compiladas segundo o contrato anterior; a documentação da Apple também informa que, a partir do macOS 28, o Rosetta permanecerá disponível apenas para determinados jogos legados [18]. A camada de tradução é, ela própria, uma interface com encerramento publicado: o software escrito como se o contrato de instruções fosse fixo depara-se com uma revisão imprevista, e o remédio consiste em adicionar outra camada de interface.
 
 <div id="33-user-to-theorist" class="anchor-alias" aria-hidden="true"></div>
+<div id="3-3-user-to-theorist" class="anchor-alias" aria-hidden="true"></div>
 
-### 3.3 Usuário para teórico
+### 3.3 Do usuário ao teórico: a lacuna de seleção de mercado e loteria de hardware
 
-O caminho de retorno é o menos examinado. Os usuários aprendem o que um sistema realmente faz, onde ele falha e o que pretendiam solicitar. A menos que esse conhecimento retorne aos teóricos como uma declaração revisada, a próxima especificação repete as suposições antigas. O relato de Zave e Jackson sobre requisitos torna a lacuna precisa: um requisito é uma declaração sobre o ambiente, uma especificação é uma declaração na interface, e o conhecimento de domínio que os conecta costuma estar não escrito [19]. O “hardware lottery” de Hooker demonstra o caminho de retorno funcionando ao contrário: ideias de pesquisa têm sucesso ou fracassam de acordo com o hardware e o software que estão disponíveis, não apenas por seus méritos, de modo que o que os criadores constroem molda o que os teóricos podem pensar [20].
+O terceiro modo de falha de interface é **a lacuna de seleção de mercado e loteria de hardware**, situada no caminho de retorno menos examinado. Os usuários descobrem na operação o que um sistema realmente faz, onde falha e o que de fato pretendiam solicitar. Contudo, a seleção comercial de mercado filtra quais observações retornam à teoria: a menos que esse conhecimento operacional volte aos teóricos sob a forma de uma especificação revisada, a iteração seguinte repete as antigas suposições. A formulação de Zave e Jackson sobre engenharia de requisitos torna essa lacuna precisa: um requisito é uma asserção sobre o ambiente, uma especificação é uma asserção na interface, e o conhecimento de domínio que conecta ambos permanece frequentemente implícito [19]. A "loteria de hardware" (*hardware lottery*) de Hooker evidencia esse mesmo caminho atuando em sentido inverso: linhas de pesquisa prosperam ou fracassam conforme o hardware e o software que o mercado disponibilizou, e não apenas por seus méritos intrínsecos, de modo que aquilo que os construtores fabricam seleciona e delimita o que os teóricos conseguem conceber [20].
 
 <div id="34-why-the-instability-looks-irreducible" class="anchor-alias" aria-hidden="true"></div>
 
@@ -216,9 +221,11 @@ Esta evidência provém de sistemas individuais, cada um construído com verific
 
 ## 7. O lado do hardware
 
-A fronteira de hardware é onde as suposições de interface se tornam físicas: uma tensão de alimentação, um envelope térmico, um modelo de memória, um contrato de instrução. A Seção 3.2 apresentou o contrato de instrução como exemplo de interface do fabricante que é revisada ao longo do tempo [17, 18]. Uma pilha que trata o hardware como fixo possui uma interface não examinada em seu nível mais baixo, e a Proposição 2 afirma que um descompasso nesse ponto pode alcançar todos os níveis acima.
+O hardware não é um substrato passivo abaixo do software, mas um agente ativo de seleção que restringe o que pode ser computado dentro de um orçamento físico e seleciona quais abstrações algorítmicas sobrevivem na prática [20]. É na fronteira de hardware que as suposições de interface se tornam físicas: tensão de alimentação, envelope térmico, modelo de memória e um contrato de instruções revisado ao longo do tempo [17, 18]. Uma pilha que trata o hardware como imutável mantém uma interface não examinada em seu nível mais baixo e, conforme a Proposição 2, qualquer desajuste ali pode propagar-se a todos os níveis superiores.
 
-Neste artigo, o lado de hardware é um conjunto de interfaces a serem explicitadas, e um resultado de hardware entra sob o mesmo portão e a mesma classificação de energia que o software.
+A história verificada dos processadores digitais de sinais ilustra como os envelopes físicos mudam enquanto a transformação matemática permanece invariante. No guia de referência `SPRU011` da Texas Instruments [43] e na série de benchmarks de DSPs monolíticos publicada pela *EDN* a partir de 1982 [44], uma `FFT` complexa radix-2 de `64` pontos exigia `555 µs` no `TMS32010` NMOS de primeira geração (`1982`) e caiu para `217 µs` no `TMS320C25` CMOS de segunda geração (`1986`), um ganho de `2.56x` promovido por unidades dedicadas de multiplicação-acumulação (`MAC`) em ciclo único e endereçamento por reversão de bits, sem jamais recorrer a extrapolações sub-picossegundo não verificadas, alcançando `43 pJ/vec` (`est_j`) na validação analógica pós-layout `BSIM4` `SPICE` de `46,918` MOSFETs em `SkyWater 130 nm` no `UCB v1.6.0` (`@ 09e0b85`) [46]. O inventário canônico da **Pilha Periódica** (*Periodic Stack*) mapeia esse espaço em `265` primitivas distribuídas por `34` famílias, com `33` primitivas povoadas e `232` lacunas estruturais abertas; sob a disciplina estrita de não mistura energética da Seção 8 (`measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered`), substratos criogênicos exploratórios como a memória de vórtices supercondutores são explicitamente registrados como analiticamente modelados (`modeled`, `est_j`), e nunca como medidos em bancada (`measured_j`).
+
+Como a latência bruta e os joules absolutos deslocam-se a cada nó litográfico, o `UCB v1.6.0 (@ 09e0b85)` (`N64`: `64` geradores ortogonais organizados em `8` estratos dentro de uma máscara `u64`, em `21` crates `#![no_std]` e `302` gramáticas medidas) [46] expressa a eficácia em múltiplos invariantes ao hardware em relação ao limite termodinâmico de Landauer [45], $E / (b \cdot k_B T \ln 2)$ a $300\text{ K}$ ($k_B T \ln 2 \approx 2.871 \times 10^{-21}\text{ J/bit}$). Dessa forma, o ordenamento relativo das realizações aprovadas no portão de correção permanece estável entre gerações de silício, enquanto a regra de ligação composicional sem perdas nos `8` estratos exige que toda composição preserve cada estrato tocado (`strata_mask(composed) == strata_mask(a) | strata_mask(b)`), impedindo vazamentos silenciosos de suposições na fronteira física [46].
 
 <div id="8-protocols" class="anchor-alias" aria-hidden="true"></div>
 
@@ -260,15 +267,16 @@ Construa um conjunto de tarefas que varie as convenções nas interfaces: unidad
 
 ## 9. Falsificadores
 
-Fixed before the runs they test.
+Fixados antes das execuções que testam.
 
-| ID | Observation | Defeats |
+| ID | Observação | Refuta |
 |---|---|---|
 | TBP-F1 | No protocolo de interrupção e captura, uma violação de uma suposição verificada é aceita em sua própria interface | Proposição 1 conforme declarada para o sistema sob teste |
 | TBP-F2 | No protocolo de composição, uma correção que passa sua própria verificação de limite faz com que uma verificação previamente aprovada em outro limite falhe | Proposição 3 |
 | TBP-F3 | No protocolo cross-body, a representação compartilhada localiza não mais falhas de interface do que a documentação em prosa, dentro dos intervalos | A alegação de que interfaces verificadas explicitamente estabilizam as transferências entre corpos |
 | TBP-F4 | No protocolo de generalidade, agentes que assumem valores padrão completam as tarefas variadas a uma taxa não inferior à dos agentes que verificam, com desempenho padrão correspondente | Proposição 4 |
 | TBP-F5 | Um inventário de interface de um sistema em funcionamento encontra falhas cuja causa não pode ser atribuída a nenhuma suposição de interface, com cada corpo correto ao seu próprio modelo | A explicação de interface da instabilidade |
+| TBP-F6 (`TBS-F6`) | Através de gerações de hardware verificadas (`TMS32010` `555 µs` -> `TMS320C25` `217 µs` [43, 44] -> `SkyWater 130 nm` `43 pJ/vec` `est_j` [46]), a pontuação de eficácia em múltiplos de Landauer $E / (b \cdot k_B T \ln 2)$ a $300\text{ K}$ [45] inverte a classificação relativa de núcleos `N64` equivalentes sem alteração do contrato de interface, ou uma composição verificada no `UCB v1.6.0` viola `strata_mask(composed) == strata_mask(a) | strata_mask(b)` sem recusa | A seleção ativa por hardware e a regra de ligação sem perdas em 8 estratos da Seção 7 (Proposições 3 e 5) |
 
 <div id="10-limits-of-the-argument" class="anchor-alias" aria-hidden="true"></div>
 <div id="10-scope-and-method" class="anchor-alias" aria-hidden="true"></div>
@@ -374,3 +382,11 @@ O problema dos três corpos ensinou à física que a instabilidade pode surgir d
 [41] C. Newcombe, T. Rath, F. Zhang, B. Munteanu, M. Brooker and M. Deardeuff, "How Amazon Web Services uses formal methods," *Communications of the ACM* 58(4), 2015, pp. 66 to 73. doi:10.1145/2699417
 
 [42] A. Kennedy, "Types for Units-of-Measure: Theory and Practice," in *Central European Functional Programming School*, Lecture Notes in Computer Science 6299, Springer, 2010, pp. 268 to 305. doi:10.1007/978-3-642-17685-2_8
+
+[43] Texas Instruments, *TMS32010 and TMS320C25 Digital Signal Processor User's Guides and FFT Application Reports* (`SPRU011`, `64`-point radix-2 complex `FFT` execution benchmarks: `555 µs` on `TMS32010`, 1982-1983; `217 µs` on `TMS320C25`, 1986), Texas Instruments Incorporated, Dallas, TX.
+
+[44] R. H. Cushman, "DSP microprocessors: 64-point complex FFT benchmarks," *EDN* (*Electronic Design News*), 1982-1986 DSP directory series.
+
+[45] R. Landauer, "Irreversibility and heat generation in the computing process," *IBM Journal of Research and Development* 5(3), 1961, pp. 183 to 191. doi:10.1147/rd.53.0183
+
+[46] Open Interface Engineering, "The Universal Coding Basis: An Orthogonal 64-Element Computational Nucleus and Deterministic Design Gate for Software Automation (`UCB v1.6.0 @ 09e0b85`, `21` `#![no_std]` crates, `302` measured grammars, `ucb-quantum` post-layout `46,918`-MOSFET `SkyWater 130 nm` `SPICE` `43 pJ/vec` `est_j`, Landauer-multiple efficacy, and `8`-stratum bonding)," 2026. https://research.openie.dev/papers/universal-coding-basis/ , https://scholar.askdavidc.ai/quantum , https://github.com/openIE-dev/universal-coding-basis

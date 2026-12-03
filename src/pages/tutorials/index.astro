@@ -206,6 +206,57 @@ const LAB_21 = {
   }
 };
 
+const LAB_22 = {
+  id: 'lab-22-ucb-v1-6-quantum-landauer-bonding',
+  number: 22,
+  track: 'core',
+  track_label: 'Track B · Core OpenIE, Silicon & Basis Stack',
+  title: 'Lab #22 · UCB v1.6.0 21-Crate Capstone: wai-quantum LRAT Fault-Distance, QF_BV Needle-Trojan & Landauer Stratum Bonding',
+  subtitle: 'Toggle Rotated Surface [[9,1,3]] (d=3, 1,335 LRAT) & Bivariate Bicycle [[72,12,6]] (d=6, 4.7M/4.1M LRAT) + QIR 6-op Pauli-product guard, catch needle-Trojan x == 734_921_107 (0x2bcdf273) missed by 10,000 PRNG samples, and test 300 K Landauer multiples + 8-stratum bonding across 302 grammars.',
+  study_id: 'universal-coding-basis',
+  paper_url: '/papers/universal-coding-basis/',
+  tv_url: '/replication/#ucb-v1-6-quantum-spice-landauer',
+  figures_url: '/data/quantum-v1-6-conformance.json',
+  estimated_minutes: 9,
+  key_concept: 'UCB v1.6.0 (@ 09e0b85, 21 #![no_std] #![forbid(unsafe_code)] crates, 302 measured grammars with 0 SemanticGenerator residuals) adds ucb-quantum: (1) wai-quantum DEM XOR parity normalization retaining observable-only mechanisms, #![no_std] RUP check_lrat verifying Surface [[9,1,3]] (d = 3, 24 detectors, 1,335 LRAT additions) and Bivariate Bicycle [[72,12,6]] (d = 6, 288 detectors, 4.7M Z / 4.1M X LRAT additions) while refusing negative RAT steps, and QIR F01 admitting 6 non-resetting Pauli-product ops (mx, my, mxx, myy, mzz, mzy -> ppm_*) while refusing Q700/Q704/Q706/Q707; (2) exhaustive 64-bit QF_BV SMT branch-miter recovering exact needle-Trojan witness x == 734_921_107 (0x2bcdf273) where 10,000 SplitMix64 PRNG samples falsely pass (P_hit ≈ 5.42 × 10^-16), alongside SynSense Xylo SYNS65302 CUBA-LIF (13B WAIOSHub 0x57dd0653…) and 5-vendor f = 2 BFT quorum healing; and (3) 300 K Landauer-multiple efficacy (k_B T ln 2 ≈ 2,871 yJ/bit: SkyWater 130 nm 43 pJ/64b = 2.34 × 10^8× vs. Thor G0 9.174 nJ/64b = 4.99 × 10^10×), 8-stratum u64 bonding (strata_mask(composed) == strata_mask(a) | strata_mask(b)), E ≥ 0.5 ∧ F ≥ 0.25 21-language selection, and 16 new quantum/EDA/formal/media grammars (287..302).',
+  predict: {
+    question: 'Across UCB v1.6.0 (@ 09e0b85, 21 #![no_std] crates, 302 measured grammars), why do 10,000 PRNG fuzz samples, naive DEM readers, and unchecked u64 compositions fail where ucb-quantum RUP LRAT, 64-bit QF_BV miter, and 8-stratum Landauer bonding succeed?',
+    choices: [
+      {
+        label: '10,000 SplitMix64 PRNG samples reliably detect a 64-bit equality needle-Trojan, and dropping zero-detector DEM mechanisms preserves exact QEC fault distance',
+        ok: false,
+        why: 'Over 2^64 inputs, 10,000 random samples hit x == 734_921_107 with probability 5.42 × 10^-16 (falsely reporting 100% PASS), and dropping observable-only DEM mechanisms (d_odd == [] with o_odd != []) hides weight-1 undetected logical errors.'
+      },
+      {
+        label: 'Adding OpenQASM 3.0, QIR, BSIM4 SPICE, SPEF, Chisel, Lean 4, TLA+, and MoQT forces expanding the N = 64 basis beyond 64 atoms because of new SemanticGenerator residuals',
+        ok: false,
+        why: 'All 16 new v1.6.0 grammars (indices 287..302) project at 100.0% named-node coverage across SemanticComposition (7), FabricR1R5 (6), and SurfaceSugar (3) with 0 SemanticGenerator residuals across all 302 measured grammars!'
+      },
+      {
+        label: 'check_lrat verifies RUP d=3 (1,335) & BB [[72,12,6]] d=6 (4.7M/4.1M) while refusing RAT/Q700..Q707, 64-bit QF_BV catches x == 734_921_107 (0x2bcdf273) + f=2 BFT heals in 0 retries, and 8-stratum bonding + 300 K Landauer multiples close 302/302 grammars with 0 residuals!',
+        ok: true,
+        why: 'Exact match (/data/quantum-v1-6-conformance.json, /data/quantum-qec-spice-16-grammars.jsonl, /data/ucb-v1-6-manifest.json): 3 cake_lpr QEC certificates, 6 QIR PPM ops, exact 64-bit Trojan witness 734,921,107, Sky130 2.34 × 10^8× vs. Thor G0 4.99 × 10^10× Landauer multiples, 8-stratum union preservation, and 302/302 grammars!'
+      }
+    ]
+  },
+  steps: [
+    { step: 1, kind: 'predict', title: 'Predict LRAT, 64b QF_BV & Bonding', prompt: 'Predict how wai-quantum RUP LRAT + QIR PPM, 64-bit QF_BV needle-Trojan refutation, and 300 K Landauer 8-stratum bonding close UCB v1.6.0.' },
+    { step: 2, kind: 'break', title: 'Trigger 10k PRNG False Pass, RAT Hint & S7 Leak', prompt: "Click ⚡ Configure Step 2 Setup (or toggle OFF 'UCB v1.6.0 LRAT + QF_BV + Bonding Gate' with planted Trojan x == 734_921_107, negative RAT hint -4, and dropped stratum S7) to watch 10,000 PRNG samples falsely pass, unsound RAT hints slip through, and stratum S7 leak!", goal: 'Observe 10,000-sample PRNG false pass on x == 734_921_107, QEC fault, or S7 stratum leak with Gate OFF' },
+    { step: 3, kind: 'repair', title: 'Seal BB [[72,12,6]] d=6, QF_BV 0x2bcdf273 & 302/302', prompt: "Click ⚡ Configure Step 3 Setup (or select 'Clean RUP LRAT + 6 QIR PPM Ops ★', 'Valid 8-Stratum Union ★', f <= 2 BFT quorum, and toggle ON 'UCB v1.6.0 LRAT + QF_BV + Bonding Gate') to catch x == 734_921_107, heal f = 2 rogue vendors, and lock 302/302 grammars!", goal: 'Seal clean RUP LRAT + QIR PPM, valid 8-stratum union (0x9D), f <= 2 BFT healing, and UCB v1.6.0 Gate ON' },
+    { step: 4, kind: 'verify', title: 'Verify UCB v1.6.0 Quantum & Landauer Receipts', prompt: 'Compare your live telemetry against /data/quantum-v1-6-conformance.json, /data/quantum-qec-spice-16-grammars.jsonl, and /data/ucb-v1-6-manifest.json.' }
+  ],
+  verified_receipt: {
+    suite: 'UCB v1.6.0 @ 09e0b85 · 21 #![no_std] Crates · 302 Grammars · Kit #24',
+    headline: 'Surface d=3 & BB [[72,12,6]] d=6 LRAT · QF_BV x==734,921,107 · Sky130 2.34e8× Landauer · 302/302 Grammars',
+    metrics: [
+      ['wai-quantum LRAT & QIR PPM', 'Surface [[9,1,3]] d=3 (1,335) & BB [[72,12,6]] d=6 (4.7M/4.1M LRAT) · 6 PPM ops · Q700..Q707 refused'],
+      ['64-Bit QF_BV vs 10k PRNG Fuzz', 'Witness x == 734_921_107 (0x2bcdf273) caught where 10,000 PRNG samples false-pass (P=5.4e-16)'],
+      ['Xylo CUBA-LIF & 5-Vendor BFT', 'SYNS65302 5,248 ops · 13B WAIOSHub 0x57dd0653… · f=2 (3/5) 0-retry BFT healed · 46,918-MOSFET SPICE'],
+      ['Landauer Bonding & 302 Grammars', 'Sky130 43 pJ=2.34e8× vs Thor G0 9.174 nJ=4.99e10× · 8-stratum union · 21 langs · 302/302 (0 SemGen)']
+    ]
+  }
+};
+
 const enrichedLabs = rawCatalog.labs.map((lab) => {
   if (lab.id === 'lab-15-liquid-silicon-rtl-kv') {
     return {
@@ -245,6 +296,9 @@ if (!enrichedLabs.some((l) => l.id === LAB_20.id)) {
 if (!enrichedLabs.some((l) => l.id === LAB_21.id)) {
   enrichedLabs.push(LAB_21);
 }
+if (!enrichedLabs.some((l) => l.id === LAB_22.id)) {
+  enrichedLabs.push(LAB_22);
+}
 
 const totalLabsCount = enrichedLabs.length;
 const coreLabsCount = enrichedLabs.filter((l) => l.track === 'core').length;
@@ -263,8 +317,8 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
 ---
 
 <Layout
-  title="Interactive Tutorials Hub — 21 Explorable Labs"
-  description="Twenty-one interactive 60fps micro-courses across the OpenIE research catalog: predict quantitative outcomes, break naive baselines, engage verified gates, and inspect empirical receipts."
+  title="Interactive Tutorials Hub — 22 Explorable Labs"
+  description="Twenty-two interactive 60fps micro-courses across the OpenIE research catalog: predict quantitative outcomes, break naive baselines, engage verified gates, and inspect empirical receipts."
 >
   <Fragment slot="head">
     <link rel="stylesheet" href="/tutorials/tutorials.css" />
@@ -307,28 +361,29 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
     <div class="tut-embed-banner">
       <span>OpenIE Interactive Lab · <strong>Predict → Break → Repair → Verify Receipt</strong></span>
       <a id="tut-embed-open-full" href="/tutorials/" target="_blank" rel="noopener" style="color:var(--tut-cyan);text-decoration:none;font-weight:600">
-        Open Full 21-Lab Hub ↗
+        Open Full 22-Lab Hub ↗
       </a>
     </div>
 
     <!-- Full Hub Hero (hidden in ?embed=1 mode) -->
     <header class="tut-embed-hide" style="margin-bottom:1.35rem">
       <div class="section-label" style="margin-bottom:0.45rem">
-        OpenIE Interactive Tutorials Hub · 21 Explorable Micro-Courses
+        OpenIE Interactive Tutorials Hub · 22 Explorable Micro-Courses
       </div>
       <h1 style="font-size:clamp(1.75rem,3vw,2.5rem);letter-spacing:-0.02em;margin:0 0 0.55rem">
         Predict. Break It. Crystallize. Verify Receipt.
       </h1>
       <p style="max-width:880px;font-size:0.96rem;line-height:1.65;margin:0 0 0.85rem">
-        Twenty-one hands-on mathematical simulations spanning biological quorum gates, cryptographically attested orchestration,
+        Twenty-two hands-on mathematical simulations spanning biological quorum gates, cryptographically attested orchestration,
         ten-camp digital enzymatic synthesis, total state machines, Q32.32 cross-OS lockstep, Beneš-routed LUT6 fabrics,
         salted precomputation horizons, 64-codon Walsh-Hadamard wobble nuclei, fanless M.2 FPGA silicon envelopes,
         multi-substrate compiled agency, the Goodhart Spec-Fidelity Barrier, Phases 1–9 SkyWater 130nm GDSII + 46,918-MOSFET SPICE Liquid Silicon &amp; KV teleportation,
-        Post-POSIX Kulisch superaccumulators + 43-PD Horizon H65 seL4 consensus, the N64 UCB v1.2.0–v1.5.0 (<code>ucb-hourglass</code> + WebGPU WGSL) &amp; Lux ~309 µs gate,
+        Post-POSIX Kulisch superaccumulators + 43-PD Horizon H65 seL4 consensus, the N64 UCB v1.2.0–v1.6.0 (<code>ucb-hourglass</code> + WebGPU WGSL) &amp; Lux ~309 µs gate,
         rail-shunt <code>FormJEPA</code> + <code>Admit_fabric(σ)</code> L1-fused schedule crystallization,
         Six-Tier Formulaic Mastery (<code>LLM &lt; World Model &lt; Formula &lt; Compute &lt; Searchable World &lt; LUT</code>),
-        <code>ucb-cospan</code> link-time interface verification + the Lean 4.36.0 <code>N = 64</code> MDL optimum across <code>286</code> grammars + sub-16ms edit-time <code>LSP</code>,
-        and the <code>UCB v1.5.0</code> 20-crate capstone (<code>JCR-1</code> deterministic <code>CBOR</code>, <code>24/24</code> Open Standards, <code>VAULT16</code> <code>64 KB</code> Watch SRAM &amp; <code>9/9</code> zero-bit <code>Liquid Silicon</code> targets).
+        <code>ucb-cospan</code> link-time interface verification + the Lean 4.36.0 <code>N = 64</code> MDL optimum across <code>286–302</code> grammars + sub-16ms edit-time <code>LSP</code>,
+        the <code>UCB v1.5.0</code> 20-crate milestone (<code>JCR-1</code> deterministic <code>CBOR</code>, <code>24/24</code> Open Standards, <code>VAULT16</code> <code>64 KB</code> Watch SRAM &amp; <code>9/9</code> zero-bit <code>Liquid Silicon</code> targets),
+        and the <code>UCB v1.6.0</code> 21-crate capstone (<code>wai-quantum</code> <code>LRAT</code> <code>d = 3, 6</code> &amp; <code>QIR</code> Pauli-product guard, <code>64</code>-bit <code>QF_BV</code> <code>x == 734_921_107</code> needle-Trojan miter, and <code>300 K</code> Landauer-multiple 8-stratum bonding across <code>302</code> grammars).
       </p>
       <div style="display:flex;flex-wrap:wrap;gap:0.9rem;font-family:var(--font-mono);font-size:0.72rem">
         <span class="tone-amber">● Amber = Joules / ATP</span>
@@ -355,7 +410,7 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
 
       <div style="display:flex;flex-wrap:wrap;align-items:center;gap:0.85rem">
         <span id="tut-mastery-count" style="font-family:var(--font-mono);font-size:0.78rem;font-weight:600;color:var(--tut-emerald)">
-          0 / 21 Labs Mastered
+          0 / 22 Labs Mastered
         </span>
         <div class="tut-meter-track" aria-hidden="true">
           <div id="tut-mastery-fill" class="tut-meter-fill" style="width:0%"></div>
@@ -371,7 +426,7 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
       <aside class="tut-rail" aria-label="Interactive Labs Syllabus">
         <div style="padding:0.3rem 0.5rem 0.6rem;border-bottom:1px solid var(--tut-border);margin-bottom:0.5rem;display:flex;justify-content:space-between;align-items:center">
           <span style="font-family:var(--font-mono);font-size:0.68rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--tut-muted)">
-            Syllabus (21 Labs)
+            Syllabus (22 Labs)
           </span>
           <span style="font-family:var(--font-mono);font-size:0.65rem;color:var(--tut-muted)">
             Keys: [ ] · 1–4
@@ -395,7 +450,7 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
       <section class="tut-stage" aria-live="polite">
         <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.6rem">
           <span id="tut-track-tag" style="font-family:var(--font-mono);font-size:0.72rem;color:var(--tut-amber);text-transform:uppercase;letter-spacing:0.06em">
-            {firstLab.track_label} · Lab 01/21
+            {firstLab.track_label} · Lab 01/22
           </span>
           <div style="display:flex;gap:0.45rem;align-items:center">
             <button type="button" id="tut-pause-btn" class="tut-btn" style="padding:0.32rem 0.65rem;font-size:0.7rem">
@@ -453,6 +508,7 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
   <script is:inline src="/tutorials/lab-19.js"></script>
   <script is:inline src="/tutorials/lab-20.js"></script>
   <script is:inline src="/tutorials/lab-21.js"></script>
+  <script is:inline src="/tutorials/lab-22.js"></script>
   <script is:inline>
     if (document.readyState === 'loading') {
       document.addEventListener('DOMContentLoaded', function () { window.OE_TUTORIALS.boot(); });
