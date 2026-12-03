@@ -1,14 +1,14 @@
 {
   "schema": "openie.live_hmi_corpus.v1",
   "generated_date": "2026-12-03",
-  "study_count": 46,
+  "study_count": 48,
   "provenance_status": "Signed Provenance · Self-Checked",
   "evidence_orthogonality": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered — never summed or directly ratioed across classes",
   "evidence_class_counts": {
     "measured_j": 15,
-    "reported_j": 17,
+    "reported_j": 18,
     "est_j": 1,
-    "unmetered": 12
+    "unmetered": 13
   },
   "voices": [
     {
@@ -2782,6 +2782,110 @@
         "NCL TH22 dual-rail",
         "37/37 Crossref DOIs",
         "UCB v2.2.0"
+      ],
+      "radioEpisodeId": "ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82",
+      "radioAudioUrl": "/media/radio/en/ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82.m4a"
+    },
+    {
+      "id": "sensory-channel-collapse-bci-intent",
+      "title": "Beyond Sensory Channel Collapse: A Complete 7×4 Biophysical Input Atlas, the Referent Triangle Theorem, and Multi-Channel Intent in Liquid Language",
+      "short_title": "Beyond Sensory Channel Collapse (BCI & Intent)",
+      "category": "Foundations & Thermodynamics",
+      "path": "/papers/sensory-channel-collapse-bci-intent/",
+      "portalUrl": "https://cleanroom.openie.dev/how/",
+      "livingPath": "/living/liquid-channels/",
+      "figuresUrl": "/figures/sensory-channels/seven-carrier-transduction-atlas.svg",
+      "aboutPath": "/about/sensory-channel-collapse-bci-intent/",
+      "pdfPath": "/pdfs/sensory-channel-collapse-bci-intent.pdf",
+      "tv15s": null,
+      "tv15sVtt": null,
+      "tv45s": null,
+      "tv45sVtt": null,
+      "tv90s": null,
+      "tv90sVtt": null,
+      "tv180s": null,
+      "tiktokMp4": null,
+      "tiktokPoster": null,
+      "poster": null,
+      "evidence_class": "unmetered",
+      "claim_tags": [
+        "[T]",
+        "[E]",
+        "[M]"
+      ],
+      "provenance_badge": "Signed Provenance · Self-Checked",
+      "orthogonality_rule": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered (never summed across classes)",
+      "headline_metric": "7x4 Physical Atlas (28 Cells, 34 Modalities) · 120/120 @sense LIQB1 vs 4/120 1D Text · 42/42 DOIs",
+      "headline_claim": "Derives the complete 7x4 = 28-cell physical carrier-by-depth biophysical input space (34 modalities, 42/42 Crossref-verified DOIs), audits 9 flagship BCI-to-text baselines losing 72.5%-98.1% (mean 86.26%) capacity, mechanizes the Referent Triangle Theorem and optional @joule separation in Lean 4.36.0 (L9 & L10 -> 59 zero-sorry Lean theorems), couples biological 80-150 ms ERN error-vetoes to C(z)=0, and achieves 120/120 (100.0%) Referent-Triangle LIQB1 reconstruction vs 4/120 (3.33%) bare 1D text (SCBI-F1..SCBI-F8 PASS).",
+      "plain_bullets": [
+        "Auditing nine brain-computer interface and sEMG text pipelines shows 86.26% average channel capacity lost when forcing spatial pointing, grip stiffness, and neural error vetoes into 1D characters.",
+        "Deriving the seven non-ionizing physical carriers across four transduction depths defines a complete 28-cell atlas anchored by 42 verified DOIs.",
+        "Encoding @sense alongside @root, @flux, @epist, and @tempo in 64-byte LIQB1 solves 120 of 120 Referent-Triangle and ERN veto trials while keeping @joule strictly optional and defaulting to unmetered."
+      ],
+      "methods_and_meter": "Deterministic Python replay suite (/data/sensory-channels/manifest.json sha256 0249f0c24adb7694...) paired with Rust UCB v2.3.0 (@ 3514d91) ucb-liquid::sensory (32/32 vs 0/32) and Lean 4.36.0 Liquid.lean L9..L10 (unmetered).",
+      "baseline_comparison": "120/120 (100.0%) @sense LIQB1 Referent-Triangle reconstruction vs 4/120 (3.33%) bare 1D text and 35/120 (29.17%) LLM-guessed text.",
+      "limitations_and_scope": "Benchmarked in deterministic physical-model harness (unmetered) alongside synthetic deictic, sEMG, and ERN test streams; closed-loop live human intracortical patient trials are cited literature baselines.",
+      "skeptic_question": "Does omitting hardware power counters (@joule) break LIQB1 biophysical intent decoding?",
+      "architect_answer": "No. Lean 4.36.0 Theorem L9_core_intent_injective_without_joule proves CoreIntent5 (@sense, @root, @flux, @epist, @tempo) is injective and bit-exact with joule = None defaulting cleanly to unmetered.",
+      "key_terms": [
+        "@sense 7 carriers",
+        "Referent Triangle Theorem",
+        "ERN 80-150 ms veto",
+        "optional @joule L9",
+        "42/42 Crossref DOIs",
+        "UCB v2.3.0"
+      ],
+      "radioEpisodeId": "ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82",
+      "radioAudioUrl": "/media/radio/en/ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82.m4a"
+    },
+    {
+      "id": "computational-raid-liquid-silicon",
+      "title": "Computational RAID for Liquid Silicon: Capability-Sandboxed Striping, Escalating Quorums, Coded Linear Algebra, and Thermodynamic Scheme Selection Across Heterogeneous Hardware",
+      "short_title": "Computational RAID for Liquid Silicon",
+      "category": "Distributed & Substrate Architecture",
+      "path": "/papers/computational-raid-liquid-silicon/",
+      "portalUrl": "https://cleanroom.openie.dev/how/",
+      "livingPath": "/hardware-constellation/",
+      "figuresUrl": "/figures/computational-raid/raid-compute-taxonomy-and-granularity.svg",
+      "aboutPath": "/about/computational-raid-liquid-silicon/",
+      "pdfPath": "/pdfs/computational-raid-liquid-silicon.pdf",
+      "tv15s": null,
+      "tv15sVtt": null,
+      "tv45s": null,
+      "tv45sVtt": null,
+      "tv90s": null,
+      "tv90sVtt": null,
+      "tv180s": null,
+      "tiktokMp4": null,
+      "tiktokPoster": null,
+      "poster": null,
+      "evidence_class": "reported_j",
+      "claim_tags": [
+        "[M]",
+        "[T]",
+        "[E]"
+      ],
+      "provenance_badge": "Signed Provenance · Self-Checked",
+      "orthogonality_rule": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered (never summed across classes)",
+      "headline_metric": "Live 3-Vendor Digests (M3 Ultra == Zen 5 == i9-13900H reported_j) · Fp61 10k/10k · LCC all 28 pairs · 72.89% Vote Cut",
+      "headline_claim": "Runs live deterministic W1-W4 workloads across Apple M3 Ultra (macmon IOReport reported_j), AMD Ryzen AI Max+ 395 Zen 5 (powercap RAPL reported_j), and Intel Core i9-13900H (powercap RAPL reported_j) at 100% SHA-256/BLAKE3 bit identity while proving 7/7 10,000-trial RAID hypotheses (ucb-silicon::raid @ 3514d91): Compare-3 -> Escalate-5 saves 72.89% heterogeneous 5-way energy, LCC (K=4,N=8) heals all 28 two-fault pairs at 0.4004x, p = 2^61 - 1 secret-seed Freivalds catches 10,000/10,000 nullspace ABFT forgeries at 1.0057x, and capability LP striping cuts makespan from 102 ms to 10 ms.",
+      "plain_bullets": [
+        "Executing every kernel five ways wastes up to 73% energy, while fixed-ones ABFT checksums miss zero-sum [+1,-1;-1,+1] nullspace matrix forgeries.",
+        "Live Mac, AMD Zen 5, and Intel Raptor Lake hardware produce 100% identical SHA-256 and BLAKE3 outputs while reversing peak-TOPS chip energy rankings across workloads.",
+        "Computational RAID routes linear algebra through Mersenne Fp61 Freivalds and LCC K=4,N=8 while gating branchy kernels to Compare-3 -> Escalate-5 quorums."
+      ],
+      "methods_and_meter": "Live 3-vendor hardware digests (macmon IOReport + Linux powercap RAPL reported_j; measured_j unset) + 10,000-trial simulation suite (/data/liquid-raid/manifest.json sha256 5f6b929907099915...) + Rust UCB v2.3.0 (@ 3514d91) ucb-silicon::raid.",
+      "baseline_comparison": "0.2711x Compare-3->5 heterogeneous energy and 0.4004x LCC K=4,N=8 energy vs 1.00x static 5-way replication; 10,000/10,000 Fp61 Freivalds forgery catches vs 0/10,000 fixed-1s ABFT; 10 ms LP striping vs 102 ms equal-split.",
+      "limitations_and_scope": "On-host energy telemetry uses reported_j (macmon IOReport and powercap RAPL; external DC rail shunt measured_j unset for these 3-vendor runs); branchy untrusted execution requires ZKP/re-execution rather than linear parity.",
+      "skeptic_question": "Why not reuse fixed-ones Huang-Abraham ABFT checksums for all matrix verification?",
+      "architect_answer": "An adversary adding a zero-row-sum [+1, -1; -1, +1] block leaves fixed-1s checksums completely unchanged (0/10,000 caught), whereas post-commit secret-seed Mersenne Fp61 Freivalds detects 10,000/10,000 at 0.57% overhead.",
+      "key_terms": [
+        "Computational RAID",
+        "Freivalds p=2^61-1",
+        "Lagrange Coded Computing",
+        "Compare-3 Escalate-5",
+        "LP capability striping",
+        "UCB v2.3.0"
       ],
       "radioEpisodeId": "ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82",
       "radioAudioUrl": "/media/radio/en/ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82.m4a"

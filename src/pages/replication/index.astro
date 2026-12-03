@@ -36,8 +36,8 @@ interface KitEntry {
 const GROUP_META = [
   {
     id: 'derivation-ucb',
-    kicker: 'Group I · Liquid Language (Λ* & LIQB1), Derived Ideal Language, Three-Body & UCB (v1.1 → v2.2)',
-    title: 'Liquid Language (Study #36), Ideal Language (candidate L*_φ), Three-Body Solution & Universal Coding Basis',
+    kicker: 'Group I · Sensory Channels & RAID (v2.3), Liquid Language (Λ* & LIQB1), Derived Ideal Language, Three-Body & UCB (v1.1 → v2.3)',
+    title: 'Sensory Channels (#37), Computational RAID (#38), Liquid Language (#36), Ideal Language (#35) & UCB v2.3.0',
   },
   {
     id: 'automation-dreaming',
@@ -719,6 +719,39 @@ curl -fsSLO https://research.openie.dev/data/ucb-v2-2-manifest.json
 curl -fsSLO https://research.openie.dev/data/liquid-v2-2-conformance.json
 curl -fsSLO https://research.openie.dev/data/liquid-language/manifest.json`,
   },
+  {
+    id: 'ucb-v2-3-sensory-treesitter-craid',
+    extraAnchors: ['sensory-channel-collapse-bci-intent', 'computational-raid-liquid-silicon', 'kit-27'],
+    group: 'derivation-ucb',
+    name: 'Kit #27 · UCB v2.3.0 (@ 3514d91, 27 Crates, 6 Linked C CST Grammars + 411 Census: @sense 7-Carrier Channels, Optional @joule Lean L9–L10, Computational RAID Fp61 + LCC K=4,N=8 & Live 3-Vendor Digests)',
+    substrate: 'jetson',
+    evidence: 'reported_j + unmetered · [M][T][E] · v2.3.0 @ 3514d91 · 59 Zero-Sorry Lean · 42/42 DOIs · sha256 0249f0c2… / 5f6b9299…',
+    repo: 'https://github.com/openIE-dev/universal-coding-basis',
+    paper: '/papers/sensory-channel-collapse-bci-intent/',
+    sheet: '/sourcesheets/universal-coding-basis/',
+    bridge: '/living/liquid-channels/',
+    tutorial: '/tutorials/?lab=lab-25-sensory-channels-computational-raid',
+    tutorialLabel: 'Interactive Lab #25 →',
+    dataLinks: [
+      { label: 'Study #37 Sensory Atlas Paper →', href: '/papers/sensory-channel-collapse-bci-intent/' },
+      { label: 'Study #38 Computational RAID Paper →', href: '/papers/computational-raid-liquid-silicon/' },
+      { label: 'ucb-v2-3-manifest.json ↗', href: '/data/ucb-v2-3-manifest.json' },
+      { label: 'sensory-channels/manifest.json ↗', href: '/data/sensory-channels/manifest.json' },
+      { label: 'liquid-sensory-channels-conformance.json ↗', href: '/data/ucb/liquid-sensory-channels-conformance.json' },
+      { label: 'liquid-raid/manifest.json ↗', href: '/data/liquid-raid/manifest.json' },
+      { label: 'computational-raid-conformance.json ↗', href: '/data/ucb/computational-raid-conformance.json' },
+      { label: 'treesitter-cst-conformance.json ↗', href: '/data/ucb/treesitter-cst-conformance.json' },
+    ],
+    plainSummary:
+      'Verifies openIE-dev/universal-coding-basis v2.3.0 (@ 3514d91, 27 #![no_std] #![forbid(unsafe_code)] crates, 59 zero-sorry Lean 4.36.0 theorems) across Study #37 (/papers/sensory-channel-collapse-bci-intent/) and Study #38 (/papers/computational-raid-liquid-silicon/): (1) ucb-treesitter links 6 upstream C Tree-sitter CST grammars (Rust, Python, C, JavaScript, Go, Bash; 690 concrete named productions 100% covered) and cryptographically verifies the 411-grammar deduplicated census (/data/ucb/treesitter-cst-conformance.json); (2) ucb-liquid v2.3 encodes 7 biophysical @sense carriers across the 7x4 (28 physical cells, 34 modalities, 42/42 verified DOIs) Sensory Atlas, achieves 120/120 Referent-Triangle LIQB1 intent passes vs 4/120 bare 1D words (32/32 in Rust vs 0/32 1D baseline), halts solid commits under biological 80-150 ms ERN error-vetoes (C(z)=0), and proves optional @joule separation defaulting cleanly to unmetered across examples/01..04.liq (Lean 4 L9_core_intent_injective_without_joule & L10_referent_triangle_beats_1d_word_collapse); and (3) ucb-silicon::raid runs p = 2^61 - 1 secret-seed Freivalds catching 10,000/10,000 fixed-vector Huang-Abraham ABFT nullspace forgeries, heals all 28 two-fault pairs in LCC K=4,N=8 at 0.4004x 5-way energy, cuts equal-split makespan from 102 ms to 10 ms via capability LP striping, rejects sub-Landauer meter bugs (lambda < 1.0), and reproduces 100% bit-identical SHA-256/BLAKE3 digests across live Apple M3 Ultra (macmon IOReport reported_j), AMD Ryzen AI Max+ 395 (powercap RAPL reported_j), and Intel Core i9-13900H (powercap RAPL reported_j) hardware alongside 10 zero-bit Liquid Silicon targets.',
+    cmd: `git clone https://github.com/openIE-dev/universal-coding-basis.git
+cd universal-coding-basis && git checkout 3514d91
+lake build
+cargo test --workspace
+python3 scripts/sensory-channels/run_channel_survey_and_intent_prototype.py --verify-replay
+python3 scripts/liquid-raid/run_computational_raid_experiments.py --verify-replay
+curl -fsSLO https://research.openie.dev/data/ucb-v2-3-manifest.json`,
+  },
 ];
 
 const ISSUE_URL =
@@ -726,14 +759,14 @@ const ISSUE_URL =
 ---
 
 <Layout
-  title={`Independent External Replication & Falsification Portal (${KITS.length} Harnesses · Kit #1–#26 · 36 Routes)`}
-  description={`Run Open Interface Engineering's ${KITS.length} standalone Apache-2.0 replication harnesses (Kits #1–#26 covering 36 study routes across UCB v2.2.0, Liquid Language Lambda* & LIQB1, candidate L*_phi, Three-Body Solution, FormJEPA, Liquid Silicon, and core RCE suites) in one command on any laptop, Linux server, NVIDIA Jetson, Qualcomm QCM6490, Alif DK-E7, or AMD Kria KV260.`}
+  title={`Independent External Replication & Falsification Portal (${KITS.length} Harnesses · Kit #1–#27 · 38 Routes)`}
+  description={`Run Open Interface Engineering's ${KITS.length} standalone Apache-2.0 replication harnesses (Kits #1–#27 covering 38 study routes across UCB v2.3.0, 7x4 Sensory Atlas, Computational RAID, Liquid Language Lambda* & LIQB1, candidate L*_phi, Three-Body Solution, FormJEPA, Liquid Silicon, and core RCE suites) in one command on any laptop, Linux server, NVIDIA Jetson, Qualcomm QCM6490, Alif DK-E7, or AMD Kria KV260.`}
 >
   <section class="page-aurora max-w-6xl mx-auto px-6 md:px-12 pt-20 pb-28 md:pt-28 md:pb-36">
     <!-- Top Epistemic Badge Strip -->
     <div class="flex flex-wrap items-center gap-2.5 mb-6">
       <span class="font-mono text-[10.5px] tracking-[0.14em] uppercase px-3 py-1 rounded-full bg-brand-amber text-[#090b10] font-bold">
-        Open Science · Apache-2.0 Harnesses · 36/36 Routes Covered
+        Open Science · Apache-2.0 Harnesses · 38/38 Routes Covered
       </span>
       <span class="font-mono text-[11px] px-3 py-1 rounded-full border border-emerald-400/45 bg-emerald-500/12 text-emerald-300">
         Current Status: Signed Provenance · Self-Checked (0 External Lab Reviews Yet)
@@ -748,7 +781,7 @@ const ISSUE_URL =
     </h1>
 
     <p class="mt-6 font-body text-base md:text-xl text-brand-slate leading-[1.8] max-w-3xl">
-      Every study across our <strong class="text-brand-white">36-route catalog</strong> (<code class="text-brand-cyan">35</code> <code class="text-brand-cyan">studies.json</code> studies + Constellation, <code class="text-brand-cyan">280</code> localized full-text editions) is marked <strong class="text-brand-white">Signed Provenance &middot; Self-Checked</strong>: cryptographically hashed and checked by internal hardware and software gates, <strong class="text-brand-amber">not yet replicated by an independent outside lab</strong>. Below are runnable one-command harnesses covering every empirical and derivation study—with UCB&rsquo;s <code class="text-brand-cyan">v1.1 → v2.2</code> lineage consolidated cleanly and all legacy <code class="text-brand-cyan">#kit-*</code> anchors preserved.
+      Every study across our <strong class="text-brand-white">38-route catalog</strong> (<code class="text-brand-cyan">37</code> <code class="text-brand-cyan">studies.json</code> studies + Constellation, <code class="text-brand-cyan">15</code>-language corpus with <code class="text-brand-cyan">335</code> full / <code class="text-brand-cyan">518</code> localized pages) is marked <strong class="text-brand-white">Signed Provenance &middot; Self-Checked</strong>: cryptographically hashed and checked by internal hardware and software gates, <strong class="text-brand-amber">not yet replicated by an independent outside lab</strong>. Below are runnable one-command harnesses covering every empirical and derivation study—with UCB&rsquo;s <code class="text-brand-cyan">v1.1 → v2.3</code> lineage consolidated cleanly and all legacy <code class="text-brand-cyan">#kit-*</code> anchors preserved.
     </p>
 
     <!-- Depth 1: Plain-Words Everyday Analogy + ABT -->
@@ -757,7 +790,7 @@ const ISSUE_URL =
         💡 In Plain Words — How Graduation from &ldquo;Self-Checked&rdquo; Works
       </div>
       <p class="font-body text-sm md:text-base text-brand-light leading-[1.8] mb-8">
-        Think of a bakery printing its exact recipe, ingredient weights, and oven thermometer log on the box: we sign what came out of our own kitchen (<strong class="text-brand-white">Self-Checked</strong>), <strong class="text-brand-cyan">and</strong> we publish all {KITS.length} recipe kits openly across Kits #1–#26, <strong class="text-brand-amber">but</strong> a dish only earns an <strong class="text-emerald-300">Externally Replicated</strong> badge after an unaffiliated kitchen bakes it independently and reports what happened—including if a step fails.
+        Think of a bakery printing its exact recipe, ingredient weights, and oven thermometer log on the box: we sign what came out of our own kitchen (<strong class="text-brand-white">Self-Checked</strong>), <strong class="text-brand-cyan">and</strong> we publish all {KITS.length} recipe kits openly across Kits #1–#27, <strong class="text-brand-amber">but</strong> a dish only earns an <strong class="text-emerald-300">Externally Replicated</strong> badge after an unaffiliated kitchen bakes it independently and reports what happened—including if a step fails.
       </p>
 
       <div class="grid md:grid-cols-3 gap-8">
@@ -810,7 +843,7 @@ const ISSUE_URL =
           rel="noopener noreferrer"
           class="min-h-[44px] inline-flex items-center gap-2 px-5 py-3 rounded-full border border-brand-cyan/40 text-brand-cyan font-mono text-xs no-underline hover:bg-brand-cyan/10 transition-colors"
         >
-          🦀 universal-coding-basis (v2.2.0 @ 06e8d17) ↗
+          🦀 universal-coding-basis (v2.3.0 @ 3514d91) ↗
         </a>
         <a
           href="/liquid-silicon/"
