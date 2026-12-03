@@ -21,31 +21,31 @@
 
   <!-- Left Column: Four Strategy Families -->
   <rect x="36" y="88" width="380" height="126" rx="10" fill="#091e1a" stroke="#10b981" stroke-width="1.6"/>
-  <text x="52" y="112" fill="#6ee7b7" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Primitive Cluster (7 / 7 Executed — Isomorphic!)</text>
-  <text x="52" y="133" fill="#ecfdf5" font-family="ui-monospace, monospace" font-size="11" font-weight="700">★ S1 Strata · ★ S5 Category · ★ S6 MDL (1,412.6 b)</text>
-  <text x="52" y="153" fill="#a7f3d0" font-family="system-ui, sans-serif" font-size="11.5">★ S8 Linear/Proof · ★ S9 π/CSP · ★ S15 Synthesis</text>
-  <text x="52" y="171" fill="#a7f3d0" font-family="system-ui, sans-serif" font-size="11.5">★ S17 SKI/SUBLEQ Bound (3.8×–34.2× blowup &lt; k=10)</text>
-  <text x="52" y="194" fill="#34d399" font-family="ui-monospace, monospace" font-size="10.5">0 shared Tree-sitter inputs · converges on k = 10 (+1 seal)</text>
+  <text x="52" y="112" fill="#6ee7b7" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Primitive Cluster (6 / 7 Executed — Converged!)</text>
+  <text x="52" y="133" fill="#ecfdf5" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">★ S1 Strata · ★ S5 Category · ★ S6 MDL (1,412.6 b)</text>
+  <text x="52" y="153" fill="#a7f3d0" font-family="system-ui, sans-serif" font-size="11.5">★ S8 Minimal Core · ★ S9 Felleisen · ★ S15 Separation</text>
+  <text x="52" y="171" fill="#a7f3d0" font-family="system-ui, sans-serif" font-size="11">Wave 3 queued: S7 CompCert / CakeML Lowering</text>
+  <text x="52" y="194" fill="#34d399" font-family="ui-monospace, monospace" font-size="10">0 shared Tree-sitter inputs · k = 10 core (+1 seal)</text>
 
   <rect x="36" y="228" width="380" height="134" rx="10" fill="#271705" stroke="#f59e0b" stroke-width="1.6"/>
-  <text x="52" y="252" fill="#fde68a" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Energy Cluster (5 / 6 Executed — κ = 4.0)</text>
-  <text x="52" y="273" fill="#fffbeb" font-family="ui-monospace, monospace" font-size="11" font-weight="700">★ S3 Physics · ★ S4 11-ISA/265 · ★ S14 QIR · ★ S16 · ★ S21</text>
+  <text x="52" y="252" fill="#fde68a" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Energy Cluster (5 / 5 Executed — κ = 4.0)</text>
+  <text x="52" y="273" fill="#fffbeb" font-family="ui-monospace, monospace" font-size="10.2" font-weight="700">★ S3 Floor · ★ S4 Rev · ★ S14 Silicon · ★ S16 · ★ S21</text>
   <text x="52" y="293" fill="#fcd34d" font-family="system-ui, sans-serif" font-size="11.5">Ryzen AI Max+ 395 RAPL + M3 Ultra (20 langs) + M5 Max</text>
   <text x="52" y="311" fill="#fcd34d" font-family="system-ui, sans-serif" font-size="11.5">ρ_enc geomean 3.19×–15.32× · Spearman ρ = 0.90–1.00</text>
-  <text x="52" y="331" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11.5">Wave 3 queued: S13 Biological / Chemical CRNs</text>
+  <text x="52" y="331" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">Quiet Ryzen + RISC-V hardware sweeps open for freeze</text>
 
   <rect x="36" y="376" width="380" height="126" rx="10" fill="#082032" stroke="#38bdf8" stroke-width="1.6"/>
-  <text x="52" y="400" fill="#bae6fd" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Descriptive Cluster (4 / 6 Executed)</text>
-  <text x="52" y="421" fill="#e0f2fe" font-family="ui-monospace, monospace" font-size="11" font-weight="700">★ S2 Census · ★ S11 5-IR · ★ S19 Dynamic · ★ S20 History</text>
+  <text x="52" y="400" fill="#bae6fd" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Descriptive Cluster (4 / 5 Executed)</text>
+  <text x="52" y="421" fill="#e0f2fe" font-family="ui-monospace, monospace" font-size="10.2" font-weight="700">★ S2 Info · ★ S11 5-IR · ★ S19 Dynamic · ★ S20 History</text>
   <text x="52" y="441" fill="#7dd3fc" font-family="system-ui, sans-serif" font-size="11.5">LLVM · MLIR · Wasm · SPIR-V · eBPF (bounded loops);</text>
   <text x="52" y="459" fill="#7dd3fc" font-family="system-ui, sans-serif" font-size="11.5">S19 proves concurrency &amp; verification &lt; 0.5% AST tokens</text>
-  <text x="52" y="481" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11.5">Wave 3 queued: S7 Phylogeny · S12 Iverson Usability</text>
+  <text x="52" y="481" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11.5">Wave 3 queued: S13 60-Task Translation Audit</text>
 
   <rect x="36" y="516" width="380" height="114" rx="10" fill="#2a0a12" stroke="#f43f5e" stroke-width="1.6"/>
-  <text x="52" y="540" fill="#fecdd3" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Adversarial Cluster (1 / 2 Executed)</text>
-  <text x="52" y="561" fill="#ffe4e6" font-family="ui-monospace, monospace" font-size="11" font-weight="700">★ S10 Falsifier Suite IDL-F1..F12 [12/12 Cleared W2]</text>
-  <text x="52" y="581" fill="#fda4af" font-family="system-ui, sans-serif" font-size="11.5">Refutes 131 census on F1/F2/F4/F5/F11/F12; 64/64 holdout.</text>
-  <text x="52" y="599" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11.5">Wave 3 queued: S18 K-Framework Executable Semantics</text>
+  <text x="52" y="540" fill="#fecdd3" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Adversarial Cluster (2 / 4 Executed)</text>
+  <text x="52" y="561" fill="#ffe4e6" font-family="ui-monospace, monospace" font-size="10.2" font-weight="700">★ S10 IDL-F1..F12 · ★ S17 SKI/SUBLEQ (3.8×–34.2×)</text>
+  <text x="52" y="581" fill="#fda4af" font-family="system-ui, sans-serif" font-size="11.5">Refutes 131 census; 25/25 &amp; 64/64 holdouts pass (100%).</text>
+  <text x="52" y="599" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">Wave 3 queued: S12 Lean 4 Proof · S18 60-Repo Red-Team</text>
 
   <!-- Arrows into Center Gate -->
   <line x1="416" y1="150" x2="478" y2="260" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrCyan)"/>
@@ -68,7 +68,7 @@
   <text x="506" y="344" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11">• Verification: Σ refinement / spec</text>
 
   <line x1="506" y1="364" x2="786" y2="364" stroke="#334155" stroke-width="1"/>
-  <text x="506" y="386" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Ruler Readiness Gates (7/7 Technical)</text>
+  <text x="506" y="386" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Ruler Readiness Gates (5/7 Technical)</text>
   <text x="506" y="407" fill="#34d399" font-family="ui-monospace, monospace" font-size="10.5">✓ 6/6 non-census Primitive tracks agree</text>
   <text x="506" y="425" fill="#34d399" font-family="ui-monospace, monospace" font-size="10.5">✓ IDL-F1..F12 cleared on Wave-2 suite</text>
   <text x="506" y="443" fill="#34d399" font-family="ui-monospace, monospace" font-size="10.5">✓ S21 landscape survival (settle+step)</text>
