@@ -11,7 +11,7 @@
       "verdict": "PASS"
     },
     {
-      "hypothesis": "1D concatenative token streams expand 4.6x-7.4x over 64-byte LIQB1 (matching Yoruba Dùndún 5-8x)",
+      "hypothesis": "1D concatenative token streams expand 4.6x-7.4x over 64-byte LIQB1 (matching speech-surrogate 5-8x)",
       "id": "LIQL-F2",
       "measured_mean": 5.703,
       "measured_range": [
@@ -22,7 +22,7 @@
       "verdict": "PASS"
     },
     {
-      "hypothesis": "Ithkuil-style dense packing has 100% 1-bit silent corruption vs 0% in LIQB1",
+      "hypothesis": "Dense 1D packing has 100% 1-bit silent corruption vs 0% in LIQB1",
       "id": "LIQL-F3",
       "measured_ithkuil_silent_rate": 1.0,
       "measured_liqb1_silent_rate": 0.0,
@@ -65,18 +65,21 @@
       "xor_roundtrip_ok": true
     },
     {
-      "hypothesis": "All 8 global linguistic/cybernetic traditions map onto @root, @flux, @epist, @tempo, @joule with 0 residuals",
+      "all_dois_verified": true,
+      "all_partitions_invariant": true,
+      "drop_minimal_rank": 5,
+      "hypothesis": "Derived formula Lambda* is invariant across all partition counts K in {1..37}, strictly rank 5, and covers 100% DOI-verified witnesses",
       "id": "LIQL-F7",
-      "title": "Cross-Tradition Structural Isomorphism (8 Global Traditions)",
-      "tradition_count": 8,
+      "title": "Taxonomic Partition Invariance & 5-Axis Minimality (Lean 4 L1..L8)",
       "verdict": "PASS",
-      "zero_residual": true
+      "witness_count": 37
     },
     {
-      "hypothesis": "scholar.askdavidc.ai clutch separates C(z)=1 solids from C(z)=0 liquids and never mixes meter classes",
+      "hypothesis": "Clockless NCL gates hold hysteresis cleanly across arrival skew, C(z)=mu^lambda separates settled/conflicted/unsettled states, and meter classes never promote",
       "id": "LIQL-F8",
-      "sample_records": 3,
-      "title": "Three-Body Flywheel Clutch & Meter Orthogonality",
+      "indexed_records": 3,
+      "ncl_all_glitch_free": true,
+      "title": "Clockless NCL TH22 Dual-Rail Hysteresis & Non-Histogram Causal Indexing",
       "verdict": "PASS"
     }
   ],

@@ -818,7 +818,7 @@
     },
     {
       "id": "liquid-language",
-      "title": "Liquid Language: A Non-Histogram Five-Tier Score, Binary Wire Format (LIQB1), and Three-Body Information Clutch",
+      "title": "Liquid Language: A Derived Multi-Channel Formula, Fluid Binary Wire Format (LIQB1), and Clockless Dual-Rail Silicon Architecture",
       "short_title": "Liquid Language & LIQB1 Wire Score",
       "kind": "Research paper",
       "group": "research",
@@ -826,19 +826,19 @@
       "pdf": "https://research.openie.dev/pdfs/liquid-language.pdf",
       "figures": "/figures/liquid-language/five-tier-liquid-score.svg",
       "author": "David Charlot, Open Interface Engineering",
-      "summary": "Synthesizes eight global traditions of linguistics, cybernetics, and unconventional computation (China Zhong Yixin & Li Deyi Cloud Model; Russia Nalimov & Kolmogorov; Germany/Poland von Weizsacker & Mazur; France Culioli & Thom/Petitot; Japan Tokieda Shi/Ji & Shimizu/Tsuda Ba; India Bhartrhari Sphota vs apoddhara; Korea Hunminjeongeum, Arabic root-and-pattern, Yoruba Dundun 5-8x vs Ithkuil d_H=1; Latin America/Europe Atamiri, da Costa/Abe 2-rail paraconsistent MAP CMOS, Kanerva XOR spatter codes, Gaines stochastic computing, Escardo 2^N streams, Maass Liquid State Machines) into a five-tier phase-locked autosegmental representation (.liq) and fixed 64-byte binary wire frame (LIQB1: magic, featural_root_word, flux_bitplane, mu_bitplane, lambda_bitplane, tempo_joule_word, causal_blake3_prefix). Eliminates BPE + int8 cosine histogram erosion across 32 critical invariant pairs (11/32 = 34.38% BPE collisions vs 0/32 LIQB1, min d_H = 197 bits), avoids 4.625x-7.375x (mean 5.703x) 1D concatenative token expansion and d_H = 1 serial silent corruption, degrades smoothly at 1/N across 8..256-bit @flux planes with 0% IEEE-754 catastrophe, supports 0-erasure XOR exploration and 2-rail (mu, lambda) conflict preservation, prices Liquid->Solid C(z)=1 crystallization at 2.870979 zJ/bit (448 erased bits = 1,286.198592 zJ at 300 K), and couples research.openie.dev, scholar.askdavidc.ai, and cleanroom.openie.dev across 8/8 passing falsifiers (LIQL-F1..LIQL-F8, manifest sha256 09d7a18d746e747a...). Plain words: standard AI tokenizers blur tiny critical differences like < vs <= or INA3221 vs INA238 into look-alike chunks; LIQB1 packs identity, smooth uncertainty, explicit doubt, timing, and energy class into five parallel tracks inside 64 bytes so nothing critical collides.",
+      "summary": "Derives the partition-invariant five-axis Universal Liquid Channel Formula Lambda*(T, eps, O) mathematically against arbitrary taxonomic tradition counts and mechanizes eight proofs (L1-L8, zero sorry) in Lean 4.36.0 (lean/UCB/Liquid.lean), proving B*(Pi_1) = B*(Pi_2) = 0x1F across partitions K in {1,3,5,7,8,9,12,18,37} and strict rank-5 drop-minimality. Pairs the formula with an open 37-work empirical witness corpus (100% live Crossref+Handle verified DOIs spanning Chinese Comprehensive Info/Cloud Model, Russian Kolmogorov structure, German/Polish pragmatic cybernetics, Italian strongly semantic info, French linear logic, Japanese Ba dynamics, Sanskrit Panini/Jaina logic, Arabic multi-tape morphology, Korean featural script, signed phonology, Bora drums, whistled Silbo Gomero, Andean Khipus, Tuyuca evidentials, spatial frames, paraconsistent MAP hardware, Kanerva XOR binding, Gaines stochastic computing, Escardo 2^N streams, Maass LSM, Goto Parametron, Fant-Brandt clockless NCL TH22 CMOS, Takeuchi AQFP, and Camsari/Borders p-bits/MTJs) lowered into five phase-locked autosegmental tiers (@root, @flux, @epist, @tempo, @joule) inside a 64-byte LIQB1 frame. Eliminates BPE + int8 cosine collisions across 32 critical invariant pairs (11/32 vs 0/32, min d_H = 197 bits), avoids 4.625x-7.375x (mean 5.703x) 1D expansion and d_H = 1 serial silent corruption, scales smoothly as 1/N with 0% IEEE-754 spikes, synthesizes clockless dual-rail NCL SystemVerilog (liqb1_ncl_fluid_alu), prices 300 K Landauer crystallization at 2.870979 zJ/bit (1,286.198592 zJ per 448 bits), and passes 8/8 falsifiers (LIQL-F1..LIQL-F8, manifest sha256 56a8fc6142f9303b...). Plain words: instead of choosing an arbitrary number of traditions or chopping invariants into BPE chunks, a proved physical formula locks identity, precision, doubt, timing, and energy into 64 bytes with zero false collisions.",
       "about": "https://research.openie.dev/about/liquid-language/",
       "keywords": [
         "Liquid Language",
         "LIQB1",
+        "Universal Channel Formula",
+        "Lean 4 partition invariance",
         "autosegmental representation",
         "non-histogram encoding",
+        "Null Convention Logic",
         "paraconsistent logic",
         "Kanerva XOR binding",
-        "stochastic bitplane",
-        "Landauer crystallization",
-        "Commons Scholar clutch",
-        "Three-Body Flywheel"
+        "stochastic p-bits"
       ]
     }
   ]

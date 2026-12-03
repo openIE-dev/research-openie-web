@@ -1093,23 +1093,23 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 20,
       "evidenceClass": "unmetered",
-      "evidenceBadge": "🌊 5-Tier Score & LIQB1 (64 B) · 8/8 Falsifiers PASS · 0/32 Collisions (sha256: 09d7a18d...)",
+      "evidenceBadge": "🌊 Derived Rank-5 Formula Λ* & LIQB1 (64 B) · Lean 4 L1–L8 · 8/8 Falsifiers PASS · 37/37 DOIs (sha256: 56a8fc61...)",
       "tutorialUrl": "/data/#liquid-language",
-      "plainTitle": "Polyphonic Meaning Over Flat Token Histograms: Five Parallel Tiers in 64 Bytes",
-      "oneLineHook": "Chopping code and telemetry into common BPE word chunks collides 11 of 32 safety-critical pairs—packing five parallel tiers into a 64-byte LIQB1 frame drops collisions to zero and keeps doubt explicit.",
-      "everydayAnalogy": "A symphony score keeps melody, rhythm, harmony, and dynamics on synchronized parallel staves instead of shuffling all notes into one flat alphabetical list—so one wrong note never impersonates another instrument.",
+      "plainTitle": "Derived Five-Channel Physics Over Arbitrary Censuses and Flat Histograms",
+      "oneLineHook": "Chopping code and telemetry into common BPE chunks collides 11 of 32 safety-critical pairs—deriving the partition-invariant 5-axis basis Λ* in Lean 4 and packing it into 64 bytes drops collisions to zero without relying on any fixed tradition count.",
+      "everydayAnalogy": "A mathematical conservation law explains why five physical channels suffice identically whether historians split literature into 7, 8, 9, or 1,000 schools—just as a musical score synchronizes melody, rhythm, harmony, and dynamics without counting orchestras.",
       "abt": {
-        "and": "Modern AI interfaces serialize software invariants, hardware part numbers, physical units, and uncertainty through 1D BPE frequency-merge tokens and quantized cosine vectors.",
+        "and": "Modern AI interfaces serialize software invariants, hardware identifiers, physical units, and uncertainty through 1D BPE frequency-merge tokens and quantized cosine vectors.",
         "but": "Frequency histograms erode critical boundary distinctions (11 / 32 pairs collide under BPE + int8 cosine), inflate payloads 4.625×–7.375×, and collapse contradictory evidence into false averages.",
-        "therefore": "We synthesize eight global linguistic and unconventional-computing traditions into the 5-tier .liq score and 64-byte LIQB1 binary frame (0 / 32 collisions, 1 / N graceful viscosity, 0-erasure XOR exploration, 2-rail (μ, λ) conflict preservation, and C(z) = 1 Landauer crystallization inside the Three-Body Flywheel)."
+        "therefore": "We derive the partition-invariant channel formula Λ*(T, ε, O) in Lean 4.36.0 (L1–L8, zero sorry), ground it in 37 live-verified DOI studies across global linguistics and hardware physics, lower it into the 64-byte LIQB1 wire format (0 / 32 collisions, 1 / N viscosity, 0-erasure XOR exploration, clockless dual-rail NCL TH22 hysteresis, and 300 K Landauer crystallization)."
       },
-      "keyNumberPlain": "`0 / 32` `LIQB1` collisions (`min d_H = 197` bits) vs. `11 / 32` (`34.38%`) `BPE` + `int8` cosine collisions; `4.625×–7.375×` (mean `5.703×`) 1D token expansion; `0.0%` catastrophic spikes across `8..256`-bit `@flux` `1 / N` planes; `1,286.198592 zJ` (`448` bits × `2.870979 zJ/bit` at `300 K`) crystallization floor; `8 / 8` `LIQL-F1..F8` PASS (`sha256: 09d7a18d...`).",
-      "plainFalsifier": "Show that critical invariant pairs collide in `LIQB1` (`LIQL-F1`), that `@flux` suffers IEEE-style exponent spikes (`LIQL-F4`), that `(1,1)` contradictions collapse on `2`-rail `CMOS` (`LIQL-F5`), or that any of the 8 global traditions leaves an unmapped structural residual (`LIQL-F7`).",
+      "keyNumberPlain": "`0 / 32` `LIQB1` collisions (`min d_H = 197` bits) vs. `11 / 32` (`34.38%`) `BPE` + `int8` cosine collisions; `4.625×–7.375×` (mean `5.703×`) 1D token expansion; `0.0%` catastrophic spikes across `8..256`-bit `@flux` `1 / N` planes; `37 / 37` verified DOIs; `8 / 8` Lean 4 theorems (`L1`–`L8`) + `8 / 8` `LIQL-F1..F8` PASS (`sha256: 56a8fc61...`).",
+      "plainFalsifier": "Show that the derived basis shifts under any regrouping `K ∈ {1,3,5,7,8,9,12,18,37}` (`LIQL-F7`), that critical invariant pairs collide in `LIQB1` (`LIQL-F1`), that `@flux` suffers IEEE exponent spikes (`LIQL-F4`), or that clockless `NCL TH22` glitches under skew (`LIQL-F8`).",
       "nov2026Link": {
-        "arxivId": "2510.14567",
+        "arxivId": "1909.00512",
         "title": "How Contextual Are Contextualized Word Representations? (Ethayarajh, EMNLP 2019)",
         "url": "https://doi.org/10.18653/v1/D19-1006",
-        "whyItMatters": "Establishes cosine-space anisotropy in contextual embeddings—motivating LIQB1's non-histogram 5-tier wire geometry."
+        "whyItMatters": "Establishes cosine-space anisotropy in contextual embeddings—quantifying why histogram embeddings collapse distinct invariants into overlapping vectors."
       }
     }
   }

@@ -224,7 +224,7 @@
       "liqb1_1bit_silent_corruption_rate": 0.0,
       "liqb1_5tier_bytes": 64,
       "liqb1_causal_blake3_detection_rate": 1.0,
-      "spec_id": "S16_scholar_clutch_witness"
+      "spec_id": "S16_ncl_dual_rail_hysteresis"
     }
   ],
   "yoruba_dundun_empirical_redundancy_range": [

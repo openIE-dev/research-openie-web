@@ -1,0 +1,641 @@
+{
+  "all_witnesses_verified_doi_and_url": true,
+  "arbitrary_tradition_count_imposed": false,
+  "monotone_extensible": true,
+  "pinned_date": "2026-12-03",
+  "schema": "openie.liquid_language.witness_corpus.v1",
+  "verified_doi_count": 37,
+  "witness_count": 37,
+  "witnesses": [
+    {
+      "authors": "C. E. Shannon",
+      "covered_axes": [
+        "@root",
+        "@flux"
+      ],
+      "covered_mask_int": 3,
+      "doi": "10.1002/j.1538-7305.1948.tb01338.x",
+      "doi_url": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x",
+      "physical_mechanism": "Statistical channel capacity baseline contrasting ensemble entropy against semantic/pragmatic invariants",
+      "ref_num": 1,
+      "region_or_modality": "USA",
+      "title": "A Mathematical Theory of Communication",
+      "verified": true,
+      "witness_id": "shannon_1948",
+      "year": 1948
+    },
+    {
+      "authors": "R. Landauer",
+      "covered_axes": [
+        "@joule"
+      ],
+      "covered_mask_int": 16,
+      "doi": "10.1147/rd.53.0183",
+      "doi_url": "https://doi.org/10.1147/rd.53.0183",
+      "physical_mechanism": "Physical lower bound k_B T ln 2 joules dissipated per logically irreversible bit erasure",
+      "ref_num": 2,
+      "region_or_modality": "USA",
+      "title": "Irreversibility and Heat Generation in the Computing Process",
+      "verified": true,
+      "witness_id": "landauer_1961",
+      "year": 1961
+    },
+    {
+      "authors": "C. H. Bennett",
+      "covered_axes": [
+        "@root",
+        "@joule"
+      ],
+      "covered_mask_int": 17,
+      "doi": "10.1147/rd.176.0525",
+      "doi_url": "https://doi.org/10.1147/rd.176.0525",
+      "physical_mechanism": "Logical reversibility eliminates mandatory dissipation prior to terminal readout erasure",
+      "ref_num": 3,
+      "region_or_modality": "USA",
+      "title": "Logical Reversibility of Computation",
+      "verified": true,
+      "witness_id": "bennett_1973",
+      "year": 1973
+    },
+    {
+      "authors": "A. N. Kolmogorov",
+      "covered_axes": [
+        "@root"
+      ],
+      "covered_mask_int": 1,
+      "doi": "10.1080/00207166808803030",
+      "doi_url": "https://doi.org/10.1080/00207166808803030",
+      "physical_mechanism": "Algorithmic structure theory separating individual deterministic invariant core K(x) from ensemble statistics",
+      "ref_num": 4,
+      "region_or_modality": "Russia",
+      "title": "Three Approaches to the Quantitative Definition of Information",
+      "verified": true,
+      "witness_id": "kolmogorov_1968",
+      "year": 1968
+    },
+    {
+      "authors": "C. Coupé, Y. M. Oh, D. Dediu, and F. Pellegrino",
+      "covered_axes": [
+        "@flux",
+        "@tempo"
+      ],
+      "covered_mask_int": 10,
+      "doi": "10.1126/sciadv.aaw2594",
+      "doi_url": "https://doi.org/10.1126/sciadv.aaw2594",
+      "physical_mechanism": "Empirical ~39 bit/s channel rate homeostasis coupling per-syllable information density and articulation tempo across 17 languages",
+      "ref_num": 5,
+      "region_or_modality": "France / Global 17-Language Sample",
+      "title": "Different languages, similar encoding efficiency: Comparable information rates across the human communicative niche",
+      "verified": true,
+      "witness_id": "coupe_2019",
+      "year": 2019
+    },
+    {
+      "authors": "R. Sennrich, B. Haddow, and A. Birch",
+      "covered_axes": [
+        "@root"
+      ],
+      "covered_mask_int": 1,
+      "doi": "10.18653/v1/P16-1162",
+      "doi_url": "https://doi.org/10.18653/v1/P16-1162",
+      "physical_mechanism": "Corpus-frequency byte-pair subword merges documenting 1D histogram tokenization aliasing",
+      "ref_num": 6,
+      "region_or_modality": "UK / Switzerland",
+      "title": "Neural Machine Translation of Rare Words with Subword Units",
+      "verified": true,
+      "witness_id": "sennrich_2016",
+      "year": 2016
+    },
+    {
+      "authors": "K. Ethayarajh",
+      "covered_axes": [
+        "@flux",
+        "@epist"
+      ],
+      "covered_mask_int": 6,
+      "doi": "10.18653/v1/D19-1006",
+      "doi_url": "https://doi.org/10.18653/v1/D19-1006",
+      "physical_mechanism": "Anisotropy measurement proving contextualized vector spaces collapse into narrow cones under cosine similarity",
+      "ref_num": 7,
+      "region_or_modality": "Canada / USA",
+      "title": "How Contextual are Contextualized Word Representations? Comparing the Geometry of BERT, ELMo, and GPT-2 Embeddings",
+      "verified": true,
+      "witness_id": "ethayarajh_2019",
+      "year": 2019
+    },
+    {
+      "authors": "Y. Zhong",
+      "covered_axes": [
+        "@root",
+        "@flux",
+        "@epist",
+        "@tempo"
+      ],
+      "covered_mask_int": 15,
+      "doi": "10.1109/CC.2017.7839754",
+      "doi_url": "https://doi.org/10.1109/CC.2017.7839754",
+      "physical_mechanism": "Comprehensive information theory jointly binding syntactic form, semantic content, and pragmatic utility",
+      "ref_num": 8,
+      "region_or_modality": "China",
+      "title": "A theory of semantic information",
+      "verified": true,
+      "witness_id": "zhong_2017",
+      "year": 2017
+    },
+    {
+      "authors": "D. Li, C. Liu, and W. Gan",
+      "covered_axes": [
+        "@flux",
+        "@epist"
+      ],
+      "covered_mask_int": 6,
+      "doi": "10.1002/int.20340",
+      "doi_url": "https://doi.org/10.1002/int.20340",
+      "physical_mechanism": "Cloud model (Ex, En, He) bridging qualitative linguistic concepts with bounded continuous dispersion",
+      "ref_num": 9,
+      "region_or_modality": "China",
+      "title": "A new cognitive model: Cloud model",
+      "verified": true,
+      "witness_id": "li_2009",
+      "year": 2009
+    },
+    {
+      "authors": "H. Atmanspacher and H. Scheingraber",
+      "covered_axes": [
+        "@flux",
+        "@epist",
+        "@tempo"
+      ],
+      "covered_mask_int": 14,
+      "doi": "10.1139/p90-105",
+      "doi_url": "https://doi.org/10.1139/p90-105",
+      "physical_mechanism": "Formalization of pragmatic information (novelty x confirmation) at dynamical instability thresholds",
+      "ref_num": 10,
+      "region_or_modality": "Germany",
+      "title": "Pragmatic information and dynamical instabilities in a multimode continuous-wave dye laser",
+      "verified": true,
+      "witness_id": "atmanspacher_1990",
+      "year": 1990
+    },
+    {
+      "authors": "K. Kiełpiński",
+      "covered_axes": [
+        "@epist",
+        "@tempo",
+        "@joule"
+      ],
+      "covered_mask_int": 28,
+      "doi": "10.35467/cal/169305",
+      "doi_url": "https://doi.org/10.35467/cal/169305",
+      "physical_mechanism": "Polish qualitative cybernetic taxonomy isolating transinformation, parainformation, and pseudoinformation",
+      "ref_num": 11,
+      "region_or_modality": "Poland",
+      "title": "Pseudoinformation and false information in Qualitative Information Theory (Marian Mazur's cybernetic framework)",
+      "verified": true,
+      "witness_id": "kielpinski_2023",
+      "year": 2023
+    },
+    {
+      "authors": "L. Floridi",
+      "covered_axes": [
+        "@epist"
+      ],
+      "covered_mask_int": 4,
+      "doi": "10.1023/B:MIND.0000021684.50925.c9",
+      "doi_url": "https://doi.org/10.1023/B:MIND.0000021684.50925.c9",
+      "physical_mechanism": "Strongly semantic information requiring alethic truthfulness and falsity separation rather than frequency count",
+      "ref_num": 12,
+      "region_or_modality": "Italy / UK",
+      "title": "Outline of a Theory of Strongly Semantic Information",
+      "verified": true,
+      "witness_id": "floridi_2004",
+      "year": 2004
+    },
+    {
+      "authors": "J.-Y. Girard",
+      "covered_axes": [
+        "@root",
+        "@epist",
+        "@joule"
+      ],
+      "covered_mask_int": 21,
+      "doi": "10.1016/0304-3975(87)90045-4",
+      "doi_url": "https://doi.org/10.1016/0304-3975(87)90045-4",
+      "physical_mechanism": "Linear logic enforcing resource conservation over copying and physical erasure",
+      "ref_num": 13,
+      "region_or_modality": "France",
+      "title": "Linear logic",
+      "verified": true,
+      "witness_id": "girard_1987",
+      "year": 1987
+    },
+    {
+      "authors": "I. Tsuda",
+      "covered_axes": [
+        "@flux",
+        "@tempo"
+      ],
+      "covered_mask_int": 10,
+      "doi": "10.1017/S0140525X01000097",
+      "doi_url": "https://doi.org/10.1017/S0140525X01000097",
+      "physical_mechanism": "Dynamic Ba semantic fields and chaotic itinerancy coupling utterance trajectory to shared context",
+      "ref_num": 14,
+      "region_or_modality": "Japan",
+      "title": "Toward an interpretation of dynamic neural activity in terms of chaotic dynamical systems",
+      "verified": true,
+      "witness_id": "tsuda_2001",
+      "year": 2001
+    },
+    {
+      "authors": "P. Kiparsky",
+      "covered_axes": [
+        "@root"
+      ],
+      "covered_mask_int": 1,
+      "doi": "10.1007/978-3-642-00155-0_2",
+      "doi_url": "https://doi.org/10.1007/978-3-642-00155-0_2",
+      "physical_mechanism": "Paninian relational karaka architecture decoupling structural predicate-argument geometry from surface word order",
+      "ref_num": 15,
+      "region_or_modality": "India / USA (Sanskrit Vyākaraṇa)",
+      "title": "On the Architecture of Pāṇini's Grammar",
+      "verified": true,
+      "witness_id": "kiparsky_2009",
+      "year": 2009
+    },
+    {
+      "authors": "G. Priest",
+      "covered_axes": [
+        "@epist"
+      ],
+      "covered_mask_int": 4,
+      "doi": "10.1080/01445340701690233",
+      "doi_url": "https://doi.org/10.1080/01445340701690233",
+      "physical_mechanism": "Jaina Syadvada sevenfold parameterized predication preserving affirmed, refuted, both, and indeterminate states",
+      "ref_num": 16,
+      "region_or_modality": "India / Australia",
+      "title": "Jaina Logic: A Contemporary Perspective",
+      "verified": true,
+      "witness_id": "priest_2008",
+      "year": 2008
+    },
+    {
+      "authors": "G. A. Kiraz",
+      "covered_axes": [
+        "@root",
+        "@tempo"
+      ],
+      "covered_mask_int": 9,
+      "doi": "10.1162/089120100561647",
+      "doi_url": "https://doi.org/10.1162/089120100561647",
+      "physical_mechanism": "Multi-tape finite-state nonlinear morphology aligning consonant roots, prosodic templates, and vocalisms in parallel",
+      "ref_num": 17,
+      "region_or_modality": "Middle East / Semitic Morphology",
+      "title": "Multitiered Nonlinear Morphology Using Multitape Finite Automata: A Case Study on Syriac and Arabic",
+      "verified": true,
+      "witness_id": "kiraz_2000",
+      "year": 2000
+    },
+    {
+      "authors": "I. Taylor",
+      "covered_axes": [
+        "@root"
+      ],
+      "covered_mask_int": 1,
+      "doi": "10.1007/978-1-4684-1068-6_5",
+      "doi_url": "https://doi.org/10.1007/978-1-4684-1068-6_5",
+      "physical_mechanism": "Korean Hunminjeongeum featural orthography encoding articulatory geometry directly into glyph sub-elements",
+      "ref_num": 18,
+      "region_or_modality": "Korea",
+      "title": "The Korean Writing System: An Alphabet? A Syllabary? A Logography?",
+      "verified": true,
+      "witness_id": "taylor_1980",
+      "year": 1980
+    },
+    {
+      "authors": "D. Brentari",
+      "covered_axes": [
+        "@root",
+        "@flux",
+        "@tempo"
+      ],
+      "covered_mask_int": 11,
+      "doi": "10.7551/mitpress/5644.001.0001",
+      "doi_url": "https://doi.org/10.7551/mitpress/5644.001.0001",
+      "physical_mechanism": "Sign language prosodic model synchronizing concurrent manual configurations with non-manual grammatical trajectories",
+      "ref_num": 19,
+      "region_or_modality": "Signed Visuospatial Modality",
+      "title": "A Prosodic Model of Sign Language Phonology",
+      "verified": true,
+      "witness_id": "brentari_1998",
+      "year": 1998
+    },
+    {
+      "authors": "F. Seifart, J. Meyer, S. Grawunder, and L. Dentel",
+      "covered_axes": [
+        "@flux",
+        "@tempo"
+      ],
+      "covered_mask_int": 10,
+      "doi": "10.1098/rsos.170354",
+      "doi_url": "https://doi.org/10.1098/rsos.170354",
+      "physical_mechanism": "Amazonian Bora Manguare drummed surrogate preserving vowel-to-vowel rhythm and lexical tone across distance",
+      "ref_num": 20,
+      "region_or_modality": "Amazonia (Bora Manguaré)",
+      "title": "Reducing language to rhythm: Amazonian Bora drummed language exploits speech rhythm for long-distance communication",
+      "verified": true,
+      "witness_id": "seifart_2018",
+      "year": 2018
+    },
+    {
+      "authors": "T. Stern",
+      "covered_axes": [
+        "@flux",
+        "@tempo",
+        "@joule"
+      ],
+      "covered_mask_int": 26,
+      "doi": "10.1525/aa.1957.59.3.02a00070",
+      "doi_url": "https://doi.org/10.1525/aa.1957.59.3.02a00070",
+      "physical_mechanism": "Global speech-surrogate analysis documenting 5x-8x compensatory expansion when parallel articulatory tiers are truncated",
+      "ref_num": 21,
+      "region_or_modality": "West Africa / Global Surrogates",
+      "title": "Drum and Whistle Languages: An Analysis of Speech Surrogates",
+      "verified": true,
+      "witness_id": "stern_1957",
+      "year": 1957
+    },
+    {
+      "authors": "A. Rialland",
+      "covered_axes": [
+        "@flux",
+        "@tempo"
+      ],
+      "covered_mask_int": 10,
+      "doi": "10.1017/S0952675705000552",
+      "doi_url": "https://doi.org/10.1017/S0952675705000552",
+      "physical_mechanism": "Cross-linguistic whistled language transmission encoding contrastive phonology over continuous acoustic frequency contours",
+      "ref_num": 22,
+      "region_or_modality": "Global Whistled Languages",
+      "title": "Phonological and phonetic aspects of whistled languages",
+      "verified": true,
+      "witness_id": "rialland_2005",
+      "year": 2005
+    },
+    {
+      "authors": "M. Carreiras, J. López, F. Rivero, and D. Corina",
+      "covered_axes": [
+        "@flux",
+        "@tempo"
+      ],
+      "covered_mask_int": 10,
+      "doi": "10.1038/433031a",
+      "doi_url": "https://doi.org/10.1038/433031a",
+      "physical_mechanism": "Neuroimaging confirmation in Silbo Gomero that language networks decode continuous non-lexical whistled carriers",
+      "ref_num": 23,
+      "region_or_modality": "Canary Islands (Silbo Gomero)",
+      "title": "Neural processing of a whistled language",
+      "verified": true,
+      "witness_id": "carreiras_2005",
+      "year": 2005
+    },
+    {
+      "authors": "S. Hyland",
+      "covered_axes": [
+        "@root",
+        "@flux",
+        "@epist"
+      ],
+      "covered_mask_int": 7,
+      "doi": "10.1086/691682",
+      "doi_url": "https://doi.org/10.1086/691682",
+      "physical_mechanism": "Andean Khipu twisted-cord, color-band, and ply-direction inscriptions encoding parallel non-linear registers",
+      "ref_num": 24,
+      "region_or_modality": "Andes (Peru)",
+      "title": "Writing with Twisted Cords: The Inscriptive Capacity of Andean Khipus",
+      "verified": true,
+      "witness_id": "hyland_2017",
+      "year": 2017
+    },
+    {
+      "authors": "J. Barnes",
+      "covered_axes": [
+        "@epist"
+      ],
+      "covered_mask_int": 4,
+      "doi": "10.1086/465835",
+      "doi_url": "https://doi.org/10.1086/465835",
+      "physical_mechanism": "Obligatory five-way Tuyuca evidential suffixes fusing provenance witness class directly into verb inflection",
+      "ref_num": 25,
+      "region_or_modality": "Colombia / Brazil (Tuyuca)",
+      "title": "Evidentials in the Tuyuca Verb",
+      "verified": true,
+      "witness_id": "barnes_1984",
+      "year": 1984
+    },
+    {
+      "authors": "S. C. Levinson",
+      "covered_axes": [
+        "@root",
+        "@flux"
+      ],
+      "covered_mask_int": 3,
+      "doi": "10.1017/CBO9780511613609",
+      "doi_url": "https://doi.org/10.1017/CBO9780511613609",
+      "physical_mechanism": "Cross-linguistic spatial frame typology spanning intrinsic, relative, and geocentric coordinate invariants",
+      "ref_num": 26,
+      "region_or_modality": "Cross-Linguistic Spatial Typology",
+      "title": "Space in Language and Cognition: Explorations in Cognitive Diversity",
+      "verified": true,
+      "witness_id": "levinson_2003",
+      "year": 2003
+    },
+    {
+      "authors": "N. C. A. da Costa",
+      "covered_axes": [
+        "@epist"
+      ],
+      "covered_mask_int": 4,
+      "doi": "10.1305/ndjfl/1093891487",
+      "doi_url": "https://doi.org/10.1305/ndjfl/1093891487",
+      "physical_mechanism": "Paraconsistent formal calculi isolating local contradictions without global explosive trivialization",
+      "ref_num": 27,
+      "region_or_modality": "Brazil",
+      "title": "On the theory of inconsistent formal systems",
+      "verified": true,
+      "witness_id": "dacosta_1974",
+      "year": 1974
+    },
+    {
+      "authors": "J. M. Abe, S. Akama, and K. Nakamatsu",
+      "covered_axes": [
+        "@epist",
+        "@joule"
+      ],
+      "covered_mask_int": 20,
+      "doi": "10.1007/978-3-319-17912-4",
+      "doi_url": "https://doi.org/10.1007/978-3-319-17912-4",
+      "physical_mechanism": "Annotated 2-rail (mu, lambda) lattices and hardware MAP CMOS primitives representing uncertainty and conflict explicitly",
+      "ref_num": 28,
+      "region_or_modality": "Brazil / Japan",
+      "title": "Introduction to Annotated Logics: Foundations for Paracomplete and Paraconsistent Reasoning",
+      "verified": true,
+      "witness_id": "abe_2015",
+      "year": 2015
+    },
+    {
+      "authors": "P. Kanerva",
+      "covered_axes": [
+        "@root",
+        "@joule"
+      ],
+      "covered_mask_int": 17,
+      "doi": "10.1007/3-540-61510-5_146",
+      "doi_url": "https://doi.org/10.1007/3-540-61510-5_146",
+      "physical_mechanism": "Binary Spatter Coding binding fixed-width distributed roles and fillers invertibly via bitwise XOR",
+      "ref_num": 29,
+      "region_or_modality": "Finland / USA",
+      "title": "Binary spatter-coding of ordered k-tuples",
+      "verified": true,
+      "witness_id": "kanerva_1996",
+      "year": 1996
+    },
+    {
+      "authors": "B. R. Gaines",
+      "covered_axes": [
+        "@flux",
+        "@joule"
+      ],
+      "covered_mask_int": 18,
+      "doi": "10.1007/978-1-4899-5841-9_2",
+      "doi_url": "https://doi.org/10.1007/978-1-4899-5841-9_2",
+      "physical_mechanism": "Stochastic computing bitstreams computing continuous arithmetic via single AND/MUX gates with graceful 1/N decay",
+      "ref_num": 30,
+      "region_or_modality": "UK / Canada",
+      "title": "Stochastic Computing Systems",
+      "verified": true,
+      "witness_id": "gaines_1969",
+      "year": 1969
+    },
+    {
+      "authors": "M. H. Escardó",
+      "covered_axes": [
+        "@flux",
+        "@tempo"
+      ],
+      "covered_mask_int": 10,
+      "doi": "10.1109/LICS.2007.25",
+      "doi_url": "https://doi.org/10.1109/LICS.2007.25",
+      "physical_mechanism": "Searchable infinite prefix spaces enabling progressive arbitrary-precision computation without premature float rounding",
+      "ref_num": 31,
+      "region_or_modality": "Argentina / UK",
+      "title": "Infinite sets that admit fast exhaustive search",
+      "verified": true,
+      "witness_id": "escardo_2007",
+      "year": 2007
+    },
+    {
+      "authors": "W. Maass, T. Natschläger, and H. Markram",
+      "covered_axes": [
+        "@flux",
+        "@tempo"
+      ],
+      "covered_mask_int": 10,
+      "doi": "10.1162/089976602760407955",
+      "doi_url": "https://doi.org/10.1162/089976602760407955",
+      "physical_mechanism": "Liquid State Machines preserving high-dimensional excitable perturbation histories prior to linear readout crystallization",
+      "ref_num": 32,
+      "region_or_modality": "Austria / Switzerland",
+      "title": "Real-Time Computing Without Stable States: A New Framework for Neural Computation Based on Perturbations",
+      "verified": true,
+      "witness_id": "maass_2002",
+      "year": 2002
+    },
+    {
+      "authors": "E. Goto",
+      "covered_axes": [
+        "@tempo",
+        "@joule"
+      ],
+      "covered_mask_int": 24,
+      "doi": "10.1109/JRPROC.1959.287195",
+      "doi_url": "https://doi.org/10.1109/JRPROC.1959.287195",
+      "physical_mechanism": "Japanese Parametron architecture encoding digital logic as continuous bistable oscillation phases (0 vs pi)",
+      "ref_num": 33,
+      "region_or_modality": "Japan",
+      "title": "The Parametron, a Digital Computing Element which Utilizes Parametric Oscillation",
+      "verified": true,
+      "witness_id": "goto_1959",
+      "year": 1959
+    },
+    {
+      "authors": "K. M. Fant and S. A. Brandt",
+      "covered_axes": [
+        "@epist",
+        "@tempo",
+        "@joule"
+      ],
+      "covered_mask_int": 28,
+      "doi": "10.1109/ASAP.1996.542821",
+      "doi_url": "https://doi.org/10.1109/ASAP.1996.542821",
+      "physical_mechanism": "Clockless dual-rail Null Convention Logic encoding DATA_0, DATA_1, and NULL spacers with hysteresis TH22 gates",
+      "ref_num": 34,
+      "region_or_modality": "USA (Clockless Dual-Rail Silicon)",
+      "title": "NULL Convention Logic: A Complete and Consistent Logic for Asynchronous Digital Circuit Synthesis",
+      "verified": true,
+      "witness_id": "fant_brandt_1996",
+      "year": 1996
+    },
+    {
+      "authors": "N. Takeuchi, Y. Yamanashi, and N. Yoshikawa",
+      "covered_axes": [
+        "@tempo",
+        "@joule"
+      ],
+      "covered_mask_int": 24,
+      "doi": "10.1088/0953-2048/28/1/015003",
+      "doi_url": "https://doi.org/10.1088/0953-2048/28/1/015003",
+      "physical_mechanism": "Adiabatic quantum-flux-parametron (AQFP) superconductor logic operating below static k_B T ln 2 switching dissipation bounds",
+      "ref_num": 35,
+      "region_or_modality": "Japan (Adiabatic Flux Silicon)",
+      "title": "Energy efficiency of adiabatic superconductor logic",
+      "verified": true,
+      "witness_id": "takeuchi_2015",
+      "year": 2015
+    },
+    {
+      "authors": "K. Y. Camsari, R. Faria, B. M. Sutton, and S. Datta",
+      "covered_axes": [
+        "@flux",
+        "@epist",
+        "@joule"
+      ],
+      "covered_mask_int": 22,
+      "doi": "10.1103/PhysRevX.7.031014",
+      "doi_url": "https://doi.org/10.1103/PhysRevX.7.031014",
+      "physical_mechanism": "Stochastic three-terminal p-bits executing invertible bidirectional logic natively from thermal fluctuations",
+      "ref_num": 36,
+      "region_or_modality": "USA (Probabilistic Silicon)",
+      "title": "Stochastic p-Bits for Invertible Logic",
+      "verified": true,
+      "witness_id": "camsari_2017",
+      "year": 2017
+    },
+    {
+      "authors": "W. A. Borders, A. Z. Pervaiz, S. Fukami, K. Y. Camsari, H. Ohno, and S. Datta",
+      "covered_axes": [
+        "@flux",
+        "@joule"
+      ],
+      "covered_mask_int": 18,
+      "doi": "10.1038/s41586-019-1557-9",
+      "doi_url": "https://doi.org/10.1038/s41586-019-1557-9",
+      "physical_mechanism": "Asynchronous stochastic magnetic tunnel junction hardware solving combinatorial factorization via physical relaxation",
+      "ref_num": 37,
+      "region_or_modality": "Japan / USA (MTJ Hardware)",
+      "title": "Integer factorization using stochastic magnetic tunnel junctions",
+      "verified": true,
+      "witness_id": "borders_2019",
+      "year": 2019
+    }
+  ]
+}

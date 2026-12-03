@@ -1,0 +1,115 @@
+{
+  "bm25_token_bag_collisions_on_32_pairs": 11,
+  "indexed_phase_records": [
+    {
+      "c_z": 1,
+      "channel_phase": "CRYSTALLIZED_SETTLED",
+      "energy_class": "measured_j",
+      "epistemic_rails": [
+        1,
+        0
+      ],
+      "liqb1_prefix_hex": "a4c9e10277b18f3d",
+      "primary_doi_url": "https://doi.org/10.1147/rd.53.0183",
+      "record_id": "IDX-0001",
+      "summary": "Confirmed deterministic guard key settled at C(z)=1 via physical shunt meter."
+    },
+    {
+      "c_z": 0,
+      "channel_phase": "LIQUID_CONFLICTED",
+      "energy_class": "reported_j",
+      "epistemic_rails": [
+        1,
+        1
+      ],
+      "liqb1_prefix_hex": "5f18d44a9c0e221b",
+      "primary_doi_url": "https://doi.org/10.1007/978-3-319-17912-4",
+      "record_id": "IDX-0002",
+      "summary": "Contradictory readings held natively in (1,1) paraconsistent cell without averaging."
+    },
+    {
+      "c_z": 0,
+      "channel_phase": "LIQUID_NULL_WAIT",
+      "energy_class": "unmetered",
+      "epistemic_rails": [
+        0,
+        0
+      ],
+      "liqb1_prefix_hex": "0081c3e9712a4d09",
+      "primary_doi_url": "https://doi.org/10.1109/ASAP.1996.542821",
+      "record_id": "IDX-0003",
+      "summary": "Unsettled (0,0) NCL spacer state held liquid until evidence rails complete."
+    }
+  ],
+  "liqb1_causal_index_collisions_on_32_pairs": 0,
+  "meter_class_join_semilattice": "measured_j != reported_j != est_j != unmetered (strict non-promotion Theorem L7)",
+  "ncl_th22_hysteresis_all_glitch_free": true,
+  "ncl_th22_transition_vectors": [
+    {
+      "in_a": false,
+      "in_b": false,
+      "mode": "NULL_SPACER_RESET",
+      "out": false,
+      "prev": false,
+      "skew_glitch_free": true
+    },
+    {
+      "in_a": true,
+      "in_b": true,
+      "mode": "COMPLETE_DATA_ASSERT",
+      "out": true,
+      "prev": false,
+      "skew_glitch_free": true
+    },
+    {
+      "in_a": true,
+      "in_b": false,
+      "mode": "SKEW_HYSTERESIS_HOLD",
+      "out": false,
+      "prev": false,
+      "skew_glitch_free": true
+    },
+    {
+      "in_a": false,
+      "in_b": true,
+      "mode": "SKEW_HYSTERESIS_HOLD",
+      "out": false,
+      "prev": false,
+      "skew_glitch_free": true
+    },
+    {
+      "in_a": false,
+      "in_b": false,
+      "mode": "NULL_SPACER_RESET",
+      "out": false,
+      "prev": true,
+      "skew_glitch_free": true
+    },
+    {
+      "in_a": true,
+      "in_b": true,
+      "mode": "COMPLETE_DATA_ASSERT",
+      "out": true,
+      "prev": true,
+      "skew_glitch_free": true
+    },
+    {
+      "in_a": true,
+      "in_b": false,
+      "mode": "SKEW_HYSTERESIS_HOLD",
+      "out": true,
+      "prev": true,
+      "skew_glitch_free": true
+    },
+    {
+      "in_a": false,
+      "in_b": true,
+      "mode": "SKEW_HYSTERESIS_HOLD",
+      "out": true,
+      "prev": true,
+      "skew_glitch_free": true
+    }
+  ],
+  "pinned_date": "2026-12-03",
+  "schema": "openie.liquid_language.causal_channel_index.v1"
+}

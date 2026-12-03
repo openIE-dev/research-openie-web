@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 560" width="1120" height="560" role="img" aria-labelledby="fig2-title fig2-desc">
+  <title id="fig2-title">Universal Channel Formula and Clockless Dual-Rail NCL Silicon Architecture</title>
+  <desc id="fig2-desc">Left panel shows the derived variational basis Lambda*(T, eps, O) achieving partition invariance B*(Pi_1) = B*(Pi_2) = 0x1F across arbitrary groupings of 37 DOI-verified global works. Right panel shows the clockless dual-rail NCL TH22 + paraconsistent (mu, lambda) fluid binary ALU.</desc>
+  <defs>
+    <style>
+      .bg { fill: #0d121a; }
+      .card { fill: #141c28; stroke: #2c3a4f; stroke-width: 1.5; rx: 10; }
+      .hdr { fill: #f59e0b; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; font-weight: 700; letter-spacing: 1px; }
+      .txt { fill: #e2e8f0; font-family: ui-sans-serif, system-ui, sans-serif; font-size: 13px; }
+      .mut { fill: #94a3b8; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11.5px; }
+      .cyan { fill: #22d3ee; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12.5px; font-weight: 700; }
+      .grn { fill: #34d399; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; font-weight: 700; }
+      .box { fill: #0b1017; stroke: #334155; stroke-width: 1.2; rx: 6; }
+      .wire { stroke: #38bdf8; stroke-width: 2; fill: none; }
+      .wireG { stroke: #34d399; stroke-width: 2; fill: none; }
+      .wireA { stroke: #f59e0b; stroke-width: 2; fill: none; stroke-dasharray: 4 3; }
+    </style>
+  </defs>
+  <rect class="bg" width="1120" height="560"/>
+
+  <!-- Left Panel: Formula vs Census Strawman -->
+  <rect class="card" x="24" y="24" width="520" height="512"/>
+  <text class="hdr" x="44" y="54">A. FORMULA OVER CENSUS: PARTITION INVARIANCE</text>
+  <text class="mut" x="44" y="76">Variational Law Lambda*(T, eps, O) — Zero Fixed Tradition Count</text>
+
+  <rect class="box" x="44" y="96" width="480" height="72"/>
+  <text class="cyan" x="60" y="122">B* = argmin sum_a w_a * I_erased_a * k_B T ln 2</text>
+  <text class="mut" x="60" y="144">subject to d_eff &gt;= ceil(log2(1/eps)) and H(S_ext | B) = 0</text>
+  <text class="grn" x="60" y="160">Lean 4.36 (lean/UCB/Liquid.lean): Theorem L1..L8 proved, 0 sorry</text>
+
+  <rect class="box" x="44" y="184" width="480" height="128"/>
+  <text class="txt" x="60" y="208" font-weight="700">Why 1, 7, 8, 9, or 1,000 Groupings Give the Exact Same Result:</text>
+  <text class="mut" x="60" y="232">P_1 (K = 7 buckets)  --join--&gt; { @root, @flux, @epist, @tempo, @joule }</text>
+  <text class="mut" x="60" y="252">P_2 (K = 8 buckets)  --join--&gt; { @root, @flux, @epist, @tempo, @joule }</text>
+  <text class="mut" x="60" y="272">P_3 (K = 9 buckets)  --join--&gt; { @root, @flux, @epist, @tempo, @joule }</text>
+  <text class="mut" x="60" y="292">P_4 (K = 37 atomic)  --join--&gt; mask = 0x1F (rank = 5 minimal axes)</text>
+
+  <rect class="box" x="44" y="328" width="480" height="106"/>
+  <text class="txt" x="60" y="352" font-weight="700">Open Empirical Witness Set W_t (Monotone Saturation Theorem L2)</text>
+  <text class="mut" x="60" y="374">37 / 37 primary studies with Crossref + doi.org verified DOIs:</text>
+  <text class="mut" x="60" y="394">Signed (Brentari), Drums/Whistles (Seifart, Stern, Rialland, Carreiras),</text>
+  <text class="mut" x="60" y="414">Khipu (Hyland), Tuyuca (Barnes), Panini/Jaina, Arabic, Korea, CN, JP, EU, LatAm</text>
+
+  <rect class="box" x="44" y="450" width="480" height="66"/>
+  <text class="grn" x="60" y="476">Strict 5-Axis Minimality (Theorems L3a..L3e + L8):</text>
+  <text class="mut" x="60" y="498">Dropping any single axis forces distinct physical states to collide.</text>
+
+  <!-- Right Panel: Clockless Dual-Rail NCL Silicon Crystallizer -->
+  <rect class="card" x="576" y="24" width="520" height="512"/>
+  <text class="hdr" x="596" y="54">B. CLOCKLESS DUAL-RAIL NCL FLUID SILICON (LIQB1)</text>
+  <text class="mut" x="596" y="76">Zero Global Clock Skew · Holds (0,0) and (1,1) Without False Commit</text>
+
+  <rect class="box" x="596" y="96" width="220" height="110"/>
+  <text class="cyan" x="612" y="122">Input Tier Rails (LIQB1)</text>
+  <text class="mut" x="612" y="146">mu_rail[63:0]     (evidence +)</text>
+  <text class="mut" x="612" y="166">lambda_rail[63:0] (evidence -)</text>
+  <text class="mut" x="612" y="186">root_word ^ flux  (XOR 0-erase)</text>
+
+  <rect class="box" x="856" y="96" width="220" height="110"/>
+  <text class="cyan" x="872" y="122">TH22 Hysteresis Gate (L6)</text>
+  <text class="mut" x="872" y="146">(0, 0) -&gt; NULL spacer reset</text>
+  <text class="mut" x="872" y="166">(1, 0) / (0, 1) -&gt; Skew hold</text>
+  <text class="mut" x="872" y="186">(1, 1) -&gt; DATA / Tension detect</text>
+
+  <path class="wire" d="M 816 150 L 856 150"/>
+
+  <rect class="box" x="596" y="230" width="480" height="148"/>
+  <text class="txt" x="612" y="254" font-weight="700">Four-State Crystallization Guard: C(z) = mu_rail XOR lambda_rail</text>
+  <text class="mut" x="612" y="280">(0, 0) NULL_WAIT   -&gt; stay liquid (insufficient physical evidence)</text>
+  <text class="mut" x="612" y="302">(1, 1) CONFLICT    -&gt; stay liquid (da Costa / Abe MAP trap; no average)</text>
+  <text class="grn" x="612" y="324">(1, 0) AFFIRMED    -&gt; crystallize_ready = 1 -&gt; LUT commit @ k_B T ln 2</text>
+  <text class="mut" x="612" y="346">(0, 1) REFUTED     -&gt; indexed negative invariant (deterministic exclusion)</text>
+  <text class="mut" x="612" y="366">Synthesizable RTL: data/liqb1-ncl-fluid-alu.sv (SystemVerilog)</text>
+
+  <rect class="box" x="596" y="400" width="480" height="116"/>
+  <text class="txt" x="612" y="424" font-weight="700">Non-Clocked Hardware Substrates Mapped Identically</text>
+  <text class="mut" x="612" y="448">1. Clockless NCL Dual-Rail CMOS (Fant &amp; Brandt 1996, doi:10.1109/ASAP.1996.542821)</text>
+  <text class="mut" x="612" y="468">2. Subharmonic Parametron &amp; AQFP (Goto 1959; Takeuchi 2015, doi:10.1088/0953-2048/28/1/015003)</text>
+  <text class="mut" x="612" y="488">3. Stochastic p-Bit / MTJ Ising Silicon (Camsari 2017; Borders 2019, doi:10.1038/s41586-019-1557-9)</text>
+  <text class="mut" x="612" y="504">Meter Lattice (L7): measured_j != reported_j != est_j != unmetered</text>
+</svg>

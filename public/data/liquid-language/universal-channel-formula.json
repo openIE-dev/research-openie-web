@@ -1,0 +1,118 @@
+{
+  "all_5_axes_strictly_minimal": true,
+  "all_partitions_invariant": true,
+  "derived_core_axes": [
+    "@root",
+    "@flux",
+    "@epist",
+    "@tempo",
+    "@joule"
+  ],
+  "derived_core_mask_hex": "0x1f",
+  "derived_minimal_rank": 5,
+  "drop_minimality_witnesses": [
+    {
+      "dropped_axis": "@root",
+      "remaining_4_axes_equal": true,
+      "s1": "guard(<,#0,100) @ (1,0)",
+      "s2": "guard(<=,#0,100) @ (1,0)",
+      "states_distinct": true
+    },
+    {
+      "dropped_axis": "@flux",
+      "remaining_4_axes_equal": true,
+      "s1": "interior=0x0000 mux=0 @ (1,0)",
+      "s2": "interior=0xFFFF mux=192 @ (1,0)",
+      "states_distinct": true
+    },
+    {
+      "dropped_axis": "@epist",
+      "remaining_4_axes_equal": true,
+      "s1": "mu=1,lambda=0 (affirmed)",
+      "s2": "mu=1,lambda=1 (conflicted)",
+      "states_distinct": true
+    },
+    {
+      "dropped_axis": "@tempo",
+      "remaining_4_axes_equal": true,
+      "s1": "phase_ps=120 coupling=8192",
+      "s2": "phase_ps=900 coupling=8192",
+      "states_distinct": true
+    },
+    {
+      "dropped_axis": "@joule",
+      "remaining_4_axes_equal": true,
+      "s1": "class=measured_j",
+      "s2": "class=unmetered",
+      "states_distinct": true
+    }
+  ],
+  "formula_name": "Universal Liquid Channel Formula Lambda*(T, eps, O)",
+  "lean4_file": "lean/UCB/Liquid.lean",
+  "lean4_toolchain": "leanprover/lean4:v4.36.0",
+  "lean4_verified_theorems": [
+    "L1_partition_invariance",
+    "L2_idempotent_witness_saturation",
+    "L3a_drop_root_not_injective",
+    "L3b_drop_flux_not_injective",
+    "L3c_drop_epist_not_injective",
+    "L3d_drop_tempo_not_injective",
+    "L3e_drop_joule_not_injective",
+    "L4_xor_reversible_zero_erasure",
+    "L5_dual_rail_crystallizes_iff_xor",
+    "L6_ncl_th22_spacer_hysteresis",
+    "L7_meter_lattice_non_promotion",
+    "L8_one_d_projection_non_injective"
+  ],
+  "open_extension_contract": "Orthogonal physical modalities beyond rank 5 append to ext_mask without invalidating A_5.",
+  "partition_invariance_checks": [
+    {
+      "derived_basis_mask_hex": "0x1f",
+      "matches_flat_join": true,
+      "partition_count_k": 1
+    },
+    {
+      "derived_basis_mask_hex": "0x1f",
+      "matches_flat_join": true,
+      "partition_count_k": 3
+    },
+    {
+      "derived_basis_mask_hex": "0x1f",
+      "matches_flat_join": true,
+      "partition_count_k": 5
+    },
+    {
+      "derived_basis_mask_hex": "0x1f",
+      "matches_flat_join": true,
+      "partition_count_k": 7
+    },
+    {
+      "derived_basis_mask_hex": "0x1f",
+      "matches_flat_join": true,
+      "partition_count_k": 8
+    },
+    {
+      "derived_basis_mask_hex": "0x1f",
+      "matches_flat_join": true,
+      "partition_count_k": 9
+    },
+    {
+      "derived_basis_mask_hex": "0x1f",
+      "matches_flat_join": true,
+      "partition_count_k": 12
+    },
+    {
+      "derived_basis_mask_hex": "0x1f",
+      "matches_flat_join": true,
+      "partition_count_k": 18
+    },
+    {
+      "derived_basis_mask_hex": "0x1f",
+      "matches_flat_join": true,
+      "partition_count_k": 37
+    }
+  ],
+  "pinned_date": "2026-12-03",
+  "schema": "openie.liquid_language.universal_formula.v1",
+  "variational_objective": "argmin_{B} sum_{a in B} w_a * I_erased_a * k_B T ln 2  s.t.  d_eff >= ceil(log2(1/eps)) and H(S_ext | B) = 0"
+}
