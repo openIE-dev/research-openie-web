@@ -142,7 +142,9 @@
         "8 computational floors",
         "UCB v2.0.0",
         "350 grammars"
-      ]
+      ],
+      "radioEpisodeId": "ep29-ideal-language-derivation-lstar-wave2",
+      "radioAudioUrl": "/media/radio/en/ep29-ideal-language-derivation-lstar-wave2.m4a"
     },
     {
       "id": "agency",
@@ -2077,7 +2079,7 @@
     {
       "id": "software-automation-pipelines",
       "title": "Pipelines for Computer Automation of Software Development and Maintenance",
-      "short_title": "Software Automation: UCB v1.6.0 (21 Crates & 302 Grammars), Landauer Bonding & Kit #20",
+      "short_title": "Software Automation: UCB v2.0.0 (24 Crates & 350 Grammars), BondWord(u32) & Kit #25",
       "category": "Compilers & Languages",
       "path": "/papers/software-automation-pipelines/",
       "portalUrl": "https://research.openie.dev/automation-pipelines/",
@@ -2103,8 +2105,8 @@
       ],
       "provenance_badge": "Signed Provenance · Self-Checked",
       "orthogonality_rule": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered (never summed across classes)",
-      "headline_metric": "UCB v1.6.0 (@ 09e0b85 · 21 Crates · 302 Grammars · 0 Residuals) · Landauer 8-Stratum Bonding (@ bf3f213) · Kit #20 8.0× PR Gain · JouleDB v0.38",
-      "headline_claim": "Reframes software automation around a lossless 8-stratum N64 channel from human intent to deterministic instruction streams (@ bf3f213: strata_mask(composed) == strata_mask(a) | strata_mask(b) structural bonding and hardware-invariant Landauer-multiple efficacy E / (bits * k_B T ln 2) at 300 K selecting 21 E>=0.5 & F>=0.25 languages), pairing UCB v1.6.0 (@ 09e0b85: 21 crates incl. ucb-quantum, 302/302 measured grammars at 100% named-node coverage with 0 SemanticGenerator residuals, QF_BV x == 734_921_107 Needle-Trojan miter, 24/24 Open Standards, and <16 ms LSP), JouleDB v0.38.0 (124 MCP tools, 51-format CAS, RoaringBitmap32 20.62×, DBSP_JOIN_SYNC, 8 TPC-H SF=1 wins), Commons Scholar v90 (v0.64.0, 75 MCP tools, /quantum hub), and MathGround v79.0.0 (500 MCP, 555 Lean proofs) with Kit #20's 8.0× paired brownfield PR gain (McNemar p = 0.015625, N* = 4).",
+      "headline_metric": "UCB v2.0.0 (@ 26f9f2a · 24 Crates · 350 Grammars · 0 Residuals) · BondWord(u32) 144/144 & Landauer v3 selected23 · JouleDB v0.40 · MathGround v82 (512 MCP)",
+      "headline_claim": "Reframes software automation around a lossless 8-stratum N64 channel from human intent to deterministic instruction streams (UCB v2.0.0 @ 26f9f2a: 24 #![no_std] crates incl. ucb-threebody, ucb-arrive & ucb-dreaming, 350/350 measured grammars at 100% named-node coverage with 0 SemanticGenerator residuals, 270/270 Constellation closure, BondWord(u32) 144/144 BOND-F3 mutant kills & 144/144 Landed(m, L) round-trips, Fleming-Wallace Landauer v3 selected23, Study #35 candidate L*_phi retiring 131 census v1 as a headline, and 24/24 Open Standards), paired with JouleDB v0.40.0 (132 MCP tools, 67-format CAS, FastLanes-1024, SuRF, 298.9 ms SF=1 & 1.34x SF=10 TPC-H), Commons Scholar v93 (78 MCP tools, /threebody), MathGround v82.0.0 (512 MCP tools, 1,032 pillars, 570 Lean proofs), Wateringhole v0.91.0 (221 tools / 204 MCP / 102 apps), and Kit #20's 8.0x paired brownfield PR gain.",
       "plain_bullets": [
         "Meaning lives in the 64-element 8-stratum N64 basis—where composing modules must preserve every touched stratum (strata_mask(composed) == strata_mask(a) | strata_mask(b)) and efficacy is scored in hardware-invariant multiples of k_B T ln 2.",
         "UCB v1.6.0 (@ 09e0b85) spans 21 pure-Rust crates and 302 measured grammars (100% named-node coverage across quantum, SPICE/SPEF/Liberty/GDSII/FIRRTL/BSV/P4, KCL, Lean 4, TLA+, and MoQT with 0 SemanticGenerator residuals), backed by JouleDB v0.38.0 (51-format CAS, 124 MCP tools).",
@@ -2137,8 +2139,8 @@
         "reported_j",
         "ep28-ucb-v1-6-quantum-lrat-302-grammars-jouledb-v0-38"
       ],
-      "radioEpisodeId": "ep28-ucb-v1-6-quantum-lrat-302-grammars-jouledb-v0-38",
-      "radioAudioUrl": "/media/radio/en/ep28-ucb-v1-6-quantum-lrat-302-grammars-jouledb-v0-38.m4a"
+      "radioEpisodeId": "ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82",
+      "radioAudioUrl": "/media/radio/en/ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82.m4a"
     },
     {
       "id": "liquid-silicon",
@@ -2517,7 +2519,7 @@
     {
       "id": "universal-coding-basis",
       "title": "The 64-Element Minimum Basis Nucleus (N64) and Neutral Deterministic Design Control Plane (Lux): Irreducible Software Generators, Spec-Isolated Mutant Crucibles, and Sub-Millisecond UI Verification",
-      "short_title": "Universal Coding Basis v1.6.0 (21 Crates, 302 Grammars, Quantum LRAT & Landauer Bonding)",
+      "short_title": "Universal Coding Basis v2.0.0 (24 Crates, 350 Grammars, BondWord(u32) & Landauer v3)",
       "category": "Reality Code Engine",
       "path": "/papers/universal-coding-basis/",
       "portalUrl": "https://research.openie.dev/constellation/",
@@ -2546,8 +2548,8 @@
       ],
       "provenance_badge": "Signed Provenance · Self-Checked",
       "orthogonality_rule": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered (never summed across classes)",
-      "headline_metric": "UCB v1.6.0 (@ 09e0b85 · 21 Crates · 302/302 Grammars [0 Residuals] · ucb-quantum LRAT/QIR · QF_BV Needle-Trojan · Landauer Bonding @ bf3f213) · JouleDB v0.38",
-      "headline_claim": "Advances Universal Coding Basis to v1.6.0 (@ 09e0b85 & HANDOFF.md @ bf3f213) across a 21-crate pure-Rust workspace and 302/302 measured grammars at 100.0% named-node coverage with 0 SemanticGenerator residuals (preserving the zero-axiom Lean 4.36.0 + Kani N=64 17,920-bit MDL optimum): ucb-quantum (21st crate, #![no_std]) retains observable-only DEM fault mechanisms, verifies Rotated Surface [[9,1,3]] (d=3) and Bivariate Bicycle [[72,12,6]] (d=6) fault distances via RUP check_lrat (refusing RAT shortcuts), lowers QIR mx..mzy to non-resetting ppm_*, recovers the x == 734_921_107 64-bit Needle-Trojan via QF_BV where 10,000 SplitMix64 fuzz runs falsely pass (p ≈ 5.4×10^-16), and enforces hardware-invariant Landauer-multiple efficacy (2.34×10^8× on SKY130 43 pJ est_j) plus 8-stratum bonding (strata_mask(composed) == strata_mask(a) | strata_mask(b)) alongside JouleDB v0.38.0 (51-format CAS, 124 MCP), Scholar v90 (75 MCP, /quantum), MathGround v79.0.0 (500 MCP, 555 Lean proofs), and Wateringhole v0.88.0 (209 tools).",
+      "headline_metric": "UCB v2.0.0 (@ 26f9f2a · 24 Crates · 350/350 Grammars [0 Residuals] · ucb-threebody Landauer v3 selected23 · BondWord(u32) 144/144 · ucb-arrive 270/270) · JouleDB v0.40",
+      "headline_claim": "Advances Universal Coding Basis to v2.0.0 (@ 26f9f2a) across a 24-crate #![no_std] #![forbid(unsafe_code)] Rust workspace and 350/350 measured grammars at 100.0% named-node coverage with 0 SemanticGenerator residuals (separating census v1's 131 surface names from N64 compiler generators and Study #35's derived candidate L*_phi): ucb-dreaming v1.7.0 verifies FDM-6TIER-v1, 12T DICE/TMR, and PEC/ZNE; ucb-arrive & BondWord(u32) v1.9.0 close 270/270 Constellation names, kill 144/144 BOND-F3 mutants, and verify 144/144 Landed(m, L) round-trips; and ucb-threebody v2.0.0 verifies Fleming-Wallace geometric-mean Landauer v3 selected23, Felleisen macro expressibility, TBS-F1..TBS-F6 over the 265/34/232 Periodic Stack, perm-codes apm:128 d=6, Weyl/OTOC/Glynn, D424 JPEG IDCT, and SuRF alongside JouleDB v0.40.0 (67-format CAS, 132 MCP), Scholar v93 (78 MCP, /threebody), MathGround v82.0.0 (512 MCP, 570 Lean proofs), and Wateringhole v0.91.0 (221 tools).",
       "plain_bullets": [
         "UCB v1.6.0 (@ 09e0b85) adds ucb-quantum as its 21st pure-Rust crate—preserving zero-detector observable-only quantum faults, certifying d=3 Surface and d=6 Bivariate Bicycle codes via #![no_std] RUP check_lrat, and catching a 64-bit x == 734_921_107 Needle-Trojan missed by 10,000 fuzz tests.",
         "Sixteen new quantum (OpenQASM 3.0, QIR, Stim DEM, CNF, LRAT), EDA (SPICE BSIM4, SPEF, Liberty, GDSII, Chisel/FIRRTL, Bluespec, P4-16), KCL CAD, Lean 4, TLA+, and MoQT grammars expand UCB to 302/302 measured grammars with zero SemanticGenerator residuals.",
@@ -2558,8 +2560,8 @@
       "limitations_and_scope": "Equivalence checking outside decidable QF_BV/polynomial fragments falls back to bounded sampling per Richardson undecidability; 11,262 historical/DSL entries in the 12,117-language catalog remain unmeasured; SynSense Xylo SYNS65302 CUBA-LIF refuses silicon_telemetry claims unless hardware_execution_live is true.",
       "skeptic_question": "Why does ucb-quantum refuse RAT hints inside check_lrat and why did 10,000 PRNG fuzz runs miss the x == 734_921_107 Trojan?",
       "architect_answer": "General RAT clauses mutate witnesses and complicate minimal checkers, so #![no_std] check_lrat requires pure Reverse Unit Propagation (cross-checked by cake_lpr) across all 1,335 Surface [[9,1,3]] and 4.7M + 4.1M Bivariate Bicycle [[72,12,6]] steps! And over 2^64 inputs, 10,000 fuzz samples hit x == 734_921_107 with probability 5.4×10^-16, whereas symbolic QF_BV miter solving recovers it deterministically!",
-      "skeptic_followup": "And how do the 302 grammars, Landauer Stratum Bonding, JouleDB v0.38.0, Scholar v90, and MathGround v79.0.0 fit together?",
-      "architect_rebuttal": "All 302 grammars lower onto N64 with 0 SemanticGenerator residuals under strata_mask(composed) == strata_mask(a) | strata_mask(b) bonding and k_B T ln 2 scoring, backed by JouleDB v0.38.0 (51-format CAS, RoaringBitmap32 20.62×, DBSP_JOIN_SYNC, 124 MCP), Commons Scholar v90 (75 MCP, /quantum), MathGround v79.0.0 (500 MCP, 555 Lean proofs), and Wateringhole v0.88.0 (209 tools)!",
+      "skeptic_followup": "How do 131 in census v1, 64 in N64, and candidate L*_phi stay distinct across 350 grammars and UCB v2.0.0?",
+      "architect_rebuttal": "131 is census v1's historical surface-syntax cutoff table (theta ~= 8.8% G1; 45 +- 1 at 25%), 64 is N64's fixed-width u64 BondWord(u32) compiler lowering IR (17,920-bit MDL optimum), and candidate L*_phi is Study #35's floor-parameterized Landauer minimal language core!",
       "key_terms": [
         "universal-coding-basis",
         "UCB v1.6.0",
@@ -2587,6 +2589,25 @@
       ],
       "radioEpisodes": [
         "ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82"
+      ],
+      "plain_points": [
+        "UCB v2.0.0 (@ 26f9f2a) spans 24 #![no_std] Rust crates and 350 measured grammars with 0 SemanticGenerator residuals, closing 270/270 Constellation names via ucb-arrive and killing 144/144 BOND-F3 mutants in BondWord(u32).",
+        "ucb-threebody v2.0.0 scores languages in Fleming-Wallace geometric-mean Landauer v3 multiples (selected23), checks TBS-F1..TBS-F6 across the 265/34/232 Periodic Stack, and separates 131 census v1 surface names from N64 and Study #35's candidate L*_phi.",
+        "Paired with JouleDB v0.40.0 (67-format CAS, FastLanes-1024, SuRF, 298.9 ms TPC-H SF=1, 132 MCP), Commons Scholar v93 (78 MCP, /threebody), MathGround v82.0.0 (512 MCP, 570 Lean proofs), and Lux (~309 us/screen, 0 LLM calls)."
+      ],
+      "tags": [
+        "UCB v2.0.0",
+        "26f9f2a",
+        "24 crates",
+        "350 grammars",
+        "BondWord(u32)",
+        "ucb-threebody",
+        "ucb-arrive",
+        "candidate L*_phi",
+        "JouleDB v0.40.0",
+        "Scholar v93",
+        "MathGround v82.0.0",
+        "Wateringhole v0.91.0"
       ]
     },
     {
@@ -2714,8 +2735,52 @@
       ]
     }
   ],
-  "radio_episodes_count": 28,
+  "radio_episodes_count": 30,
   "radio_episodes": [
+    {
+      "id": "ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82",
+      "number": 30,
+      "title": "Episode 30: UCB v2.0.0 (24 Crates & 350 Grammars) — ucb-threebody Landauer v3, BondWord(u32) & ucb-arrive, Candidate L*_phi, JouleDB v0.40 & MathGround v82 (512 MCP)",
+      "subtitle": "Elena and Rohan trace Universal Coding Basis v1.7 -> v1.9 -> v2.0.0 (@ 26f9f2a: 24 crates, 350 grammars, ucb-threebody Fleming-Wallace Landauer v3 selected23, apm:128 d=6, Weyl/OTOC/Glynn, D424 IDCT, BondWord(u32) 144/144 BOND-F3 kills, ucb-arrive 270/270 & 144/144 Landed), connect Study #34's Three-Body Solution (Periodic Stack 265/34/232, TI SPRU011 FFT) and Study #35's candidate L*_phi (Wave-1+2 17/21 tracks across 26 /data/lstar/ files, k = 10 + 1 seal at kappa = 4.0, 64/64 holdouts, 131 census v1 retired as headline), and audit JouleDB v0.40.0, Commons Scholar v93, MathGround v82.0.0 (512 MCP), Wateringhole v0.91.0, Ferrum v68.0.0 & waibrowser v62.0.0",
+      "studies": [
+        "ideal-language-derivation",
+        "three-body-solution",
+        "universal-coding-basis",
+        "software-automation-pipelines",
+        "liquid-silicon",
+        "rce",
+        "time-as-an-index"
+      ],
+      "panel": [
+        "Elena",
+        "Rohan"
+      ],
+      "duration_sec": 1291,
+      "audio_url": "/media/radio/en/ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82.m4a",
+      "opus_url": "/media/radio/opus/ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82.opus",
+      "wai_envelope_url": "/media/radio/wai/ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82.wai"
+    },
+    {
+      "id": "ep29-ideal-language-derivation-lstar-wave2",
+      "number": 29,
+      "title": "Ep. 29: Retiring the 131 Census, Deriving Candidate L*_phi Across 17 of 21 Tracks, and The Three-Body Solution",
+      "subtitle": "Priya opens with our on-air correction retiring the 131 construct headline, then audits Study #35 (candidate L*_phi, 8 computational floors, 6/6 Primitive convergence on k = 10 + 1 dynamic seal, 3-host rootless kappa = 4.0 calibration, 64/64 holdouts) and Study #34 (The Three-Body Solution & 265-primitive Periodic Stack) with Nia and Devon",
+      "studies": [
+        "ideal-language-derivation",
+        "three-body-solution",
+        "universal-coding-basis",
+        "three-body"
+      ],
+      "panel": [
+        "Priya",
+        "Nia",
+        "Devon"
+      ],
+      "duration_sec": 650.8,
+      "audio_url": "/media/radio/en/ep29-ideal-language-derivation-lstar-wave2.m4a",
+      "opus_url": "/media/radio/opus/ep29-ideal-language-derivation-lstar-wave2.opus",
+      "wai_envelope_url": "/media/radio/wai/ep29-ideal-language-derivation-lstar-wave2.wai"
+    },
     {
       "id": "ep28-ucb-v1-6-quantum-lrat-302-grammars-jouledb-v0-38",
       "number": 28,
@@ -2808,6 +2873,28 @@
       "audio_url": "/media/radio/ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa.m4a",
       "opus_url": "/media/radio/opus/ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa.opus",
       "wai_envelope_url": "/media/radio/wai/ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa.wai"
+    },
+    {
+      "id": "ep24-n64-lux-liquid-phase6",
+      "number": 24,
+      "title": "Ep 24 · Seeking Kepler's Ellipse: N64 Basis, Sub-Millisecond Lux Gate, R1–R5 Fabric Utilization, Gate-Level Liquid Silicon & 40 ns H63 PTP",
+      "subtitle": "Cecily, Marcus, Devon, and Claire connect Kepler vs. Tycho & the 'AI coding' category error (Study #40) with the 64-element N64 nucleus + ~309 µs/screen Lux UI gate (Study #39), Phase-6 CMOS Liquid Silicon + 31.74x KV teleportation, and Horizon H63's 3.70 MiB seL4 + 40 ns IEEE 1588 PTP servo",
+      "studies": [
+        "universal-coding-basis",
+        "residual-fabric-utilization",
+        "liquid-silicon",
+        "sel4-heterogeneous-hil-consensus"
+      ],
+      "panel": [
+        "Cecily",
+        "Marcus",
+        "Claire",
+        "Devon"
+      ],
+      "duration_sec": 522.6,
+      "audio_url": "/media/radio/ep24-n64-lux-liquid-phase6.m4a",
+      "opus_url": "/media/radio/opus/ep24-n64-lux-liquid-phase6.opus",
+      "wai_envelope_url": "/media/radio/wai/ep24-n64-lux-liquid-phase6.wai"
     },
     {
       "id": "ep23-sel4-hil-consensus-and-six-kernel-extraction",
@@ -2970,242 +3057,48 @@
       "wai_envelope_url": "/media/radio/wai/ep17-compiled-agency.wai"
     },
     {
-      "id": "ep01-global-literature-radar",
-      "number": 1,
-      "title": "Live Global Radar — Open-Access Preprints vs. OpenIE Commit Gates",
-      "subtitle": "Elena, Marcus, and Rohan audit live 2026 arXiv, Europe PMC, OpenAlex, bioRxiv, and ClinicalTrials.gov feeds",
-      "studies": [],
-      "panel": [
-        "Elena",
-        "Marcus",
-        "Rohan"
-      ],
-      "duration_sec": 328.5,
-      "audio_url": "/media/radio/episodes/ep01-global-literature-radar.m4a",
-      "opus_url": "/media/radio/opus/ep01-global-literature-radar.opus",
-      "wai_envelope_url": "/media/radio/wai/ep01-global-literature-radar.wai"
-    },
-    {
-      "id": "ep02-communication-tool-avalanche",
-      "number": 2,
-      "title": "The Communication Tool Avalanche — Quorum Ratchets, 1950–2026 AI Winters & DES-10",
-      "subtitle": "Cecily, Liam, and Kenji trace externalized signal gates from Archaean nanopores to sub-millijoule digital enzymes",
-      "studies": [],
-      "panel": [
-        "Cecily",
-        "Liam",
-        "Kenji"
-      ],
-      "duration_sec": 350.7,
-      "audio_url": "/media/radio/episodes/ep02-communication-tool-avalanche.m4a",
-      "opus_url": "/media/radio/opus/ep02-communication-tool-avalanche.opus",
-      "wai_envelope_url": "/media/radio/wai/ep02-communication-tool-avalanche.wai"
-    },
-    {
-      "id": "ep03-rce-world-coding",
-      "number": 3,
-      "title": "World Coding — The Reality Code Engine, FormJEPA/FormEBM & 40/40 Verified Repair",
-      "subtitle": "Priya, Nia, and Devon examine state-machine Forms, 8.42M FormJEPA-v1, compiler payback N*, and why Rung F stayed in observe mode",
-      "studies": [],
-      "panel": [
-        "Priya",
-        "Nia",
-        "Devon"
-      ],
-      "duration_sec": 312.1,
-      "audio_url": "/media/radio/episodes/ep03-rce-world-coding.m4a",
-      "opus_url": "/media/radio/opus/ep03-rce-world-coding.opus",
-      "wai_envelope_url": "/media/radio/wai/ep03-rce-world-coding.wai"
-    },
-    {
-      "id": "ep04-deterministic-null-satb",
-      "number": 4,
-      "title": "Deterministic Null & SATB — Pre-Registered Baselines and INA238 Shunt Rails vs. RAPL",
-      "subtitle": "Elena, Marcus, and Tariq audit Bitcoin-anchored Shape-D controls, Jetson AGX Thor shunts, and 89.88% Kepler attribution errors",
-      "studies": [],
-      "panel": [
-        "Elena",
-        "Marcus",
-        "Tariq"
-      ],
-      "duration_sec": 313.3,
-      "audio_url": "/media/radio/episodes/ep04-deterministic-null-satb.m4a",
-      "opus_url": "/media/radio/opus/ep04-deterministic-null-satb.opus",
-      "wai_envelope_url": "/media/radio/wai/ep04-deterministic-null-satb.wai"
-    },
-    {
-      "id": "ep05-game-engines-everywhere",
-      "number": 5,
-      "title": "Writing a Game Once — Q32.32 Lockstep, DirectX 12/Metal/Vulkan & Closing GE-H1..H9",
-      "subtitle": "Mei, Liam, and Malik map where bit-exact Q32.32 replay ends, where GPU tolerance begins, and why std::sin diverges in 10 ticks",
-      "studies": [],
-      "panel": [
-        "Mei",
-        "Liam",
-        "Malik"
-      ],
-      "duration_sec": 291,
-      "audio_url": "/media/radio/episodes/ep05-game-engines-everywhere.m4a",
-      "opus_url": "/media/radio/opus/ep05-game-engines-everywhere.opus",
-      "wai_envelope_url": "/media/radio/wai/ep05-game-engines-everywhere.wai"
-    },
-    {
-      "id": "ep06-lut6-metabolic-jouleos",
-      "number": 6,
-      "title": "Downward LUT6 Compilation, MEI-JCP Sovereign Hardware Tags & JouleOS",
-      "subtitle": "Misha, Sean, and Claire examine 970 MB NVMe MoE streaming, 81-RAMB36E2 LUT6 fabrics, 32x24 mm PCB tags, and JouleOS",
-      "studies": [],
-      "panel": [
-        "Misha",
-        "Sean",
-        "Claire"
-      ],
-      "duration_sec": 297.8,
-      "audio_url": "/media/radio/episodes/ep06-lut6-metabolic-jouleos.m4a",
-      "opus_url": "/media/radio/opus/ep06-lut6-metabolic-jouleos.opus",
-      "wai_envelope_url": "/media/radio/wai/ep06-lut6-metabolic-jouleos.wai"
-    },
-    {
-      "id": "ep07-time-as-an-index",
-      "number": 7,
-      "title": "Time as an Index — Closed Timelike Curves, Hellman T·M² = N² & Salted Horizons",
-      "subtitle": "Amara, Nia, and Arthur explore PSPACE time loops, 31 Lean 4 theorems, 65,536 SHA-256 spectral runs, and salted horizons",
-      "studies": [],
-      "panel": [
-        "Amara",
-        "Nia",
-        "Arthur"
-      ],
-      "duration_sec": 297.7,
-      "audio_url": "/media/radio/episodes/ep07-time-as-an-index.m4a",
-      "opus_url": "/media/radio/opus/ep07-time-as-an-index.opus",
-      "wai_envelope_url": "/media/radio/wai/ep07-time-as-an-index.wai"
-    },
-    {
-      "id": "ep08-idea-foundry-redteam",
-      "number": 8,
-      "title": "The Idea Foundry Live — Pitching, Red-Teaming & Pilot-Testing 6 New Research Topics",
-      "subtitle": "Mateo, Marcus, and Kwame audit 4 promoted pilots, 1 INA238 hardware hold, and 1 neural router crushed 63.7x by Shape D",
-      "studies": [],
-      "panel": [
-        "Mateo",
-        "Marcus",
-        "Kwame"
-      ],
-      "duration_sec": 336.5,
-      "audio_url": "/media/radio/episodes/ep08-idea-foundry-redteam.m4a",
-      "opus_url": "/media/radio/opus/ep08-idea-foundry-redteam.opus",
-      "wai_envelope_url": "/media/radio/wai/ep08-idea-foundry-redteam.wai"
-    },
-    {
-      "id": "ep09-avalanche-ratchet-desk",
-      "number": 9,
-      "title": "OpenIE Avalanche Desk: The Nine Rungs and Crossing the Compilation Threshold",
-      "subtitle": "Amara, Marcus, and Kenji trace 3.8 billion years of signaling ratchets, why Rung 5 Tool Use stalls, and how downward compilation unlocks Rungs 6–9",
+      "id": "ep16-unsiloeing-planetary-wai-commons",
+      "number": 16,
+      "title": "Ep 16 · Unsiloeing Science: One Canonical WAI1 Artifact Across 50 Languages, Accessibility, & The Commons",
+      "subtitle": "Cecily, Marcus, Amara, and Kwame unpack the 8-field openie-artifact-v1 schema, WAI1 BLAKE3/Ed25519 envelopes, 50-language COMET/LaBSE/chrF++ gates, CC0 WCAG 2.2 AA Easy-Read/AD/SKOS AAC projections, and 1,991 prior-art disclosures in The Commons",
       "studies": [
         "communication-avalanche",
-        "lut-adapt",
-        "deterministic-null",
-        "rce-jepa",
-        "latency"
-      ],
-      "panel": [
-        "Amara",
-        "Marcus",
-        "Kenji"
-      ],
-      "duration_sec": 271.4,
-      "audio_url": "/media/radio/episodes/ep09-avalanche-ratchet-desk.m4a",
-      "opus_url": "/media/radio/opus/ep09-avalanche-ratchet-desk.opus",
-      "wai_envelope_url": "/media/radio/wai/ep09-avalanche-ratchet-desk.wai"
-    },
-    {
-      "id": "ep10-stack-three-altitudes-desk",
-      "number": 10,
-      "title": "OpenIE Stack Desk: Shannon, von Neumann, and Hurwicz on One Substrate",
-      "subtitle": "Elena, Liam, and Arthur show how information theory, game theory, and mechanism design lock together when computation pays joules",
-      "studies": [
-        "agency",
+        "ai-reads-human",
         "gates",
-        "three-body",
-        "satiation",
+        "deterministic-null",
         "interface-economics"
       ],
       "panel": [
-        "Elena",
-        "Liam",
-        "Arthur"
+        "Cecily",
+        "Marcus",
+        "Kwame",
+        "Amara"
       ],
-      "duration_sec": 257.1,
-      "audio_url": "/media/radio/episodes/ep10-stack-three-altitudes-desk.m4a",
-      "opus_url": "/media/radio/opus/ep10-stack-three-altitudes-desk.opus",
-      "wai_envelope_url": "/media/radio/wai/ep10-stack-three-altitudes-desk.wai"
+      "duration_sec": 495.8,
+      "audio_url": "/media/radio/ep16-unsiloeing-planetary-wai-commons.m4a",
+      "opus_url": "/media/radio/opus/ep16-unsiloeing-planetary-wai-commons.opus",
+      "wai_envelope_url": "/media/radio/wai/ep16-unsiloeing-planetary-wai-commons.wai"
     },
     {
-      "id": "ep11-compute-joule-substrate-desk",
-      "number": 11,
-      "title": "OpenIE Compute Desk: Physical Shunts, Zero-Clock Wakeups, and Lookup Silicon",
-      "subtitle": "Mei, Nia, and Tariq separate measured_j from reported_j and est_j, put polling loops to sleep, and tour 250 MHz Beneš LUT6 pages",
+      "id": "ep15-codon-lut6-m2-silicon",
+      "number": 15,
+      "title": "Ep 15 · Why 64 Codons Match 6-Input Lookup Tables: Wobble Harmonics, ReTrace, & Fanless M.2 Silicon",
+      "subtitle": "Mei, Nia, and Rohan audit the 4^3 = 2^6 = 64 codon-LUT6 isomorphism, 20 six-kernel NucleusWobble.lean proofs, ReTrace & DiffLUT-Net -64.06% pruning, and Thor shunt vs. Alif DWT vs. fanless M.2 55.2 est_C bounds",
       "studies": [
-        "rce-compile",
-        "satb-harness",
         "lut-adapt",
-        "mei",
+        "communication-avalanche",
+        "gates",
         "jouleos"
       ],
       "panel": [
         "Mei",
         "Nia",
-        "Tariq"
-      ],
-      "duration_sec": 253.7,
-      "audio_url": "/media/radio/episodes/ep11-compute-joule-substrate-desk.m4a",
-      "opus_url": "/media/radio/opus/ep11-compute-joule-substrate-desk.opus",
-      "wai_envelope_url": "/media/radio/wai/ep11-compute-joule-substrate-desk.wai"
-    },
-    {
-      "id": "ep12-synthesis-routing-verb-desk",
-      "number": 12,
-      "title": "OpenIE Synthesis Desk: Why Routing Beats Cold-Start Generation",
-      "subtitle": "Mateo, Marcus, and Rohan unpack Mixture of Limits cascades, span-normalized FormEBM-v3 pre-filtering, RCE integer verification, and 0.00% broken commits",
-      "studies": [
-        "lut-adapt",
-        "rce-jepa",
-        "deterministic-null",
-        "spellcheck",
-        "ai-coding-market"
-      ],
-      "panel": [
-        "Mateo",
-        "Marcus",
         "Rohan"
       ],
-      "duration_sec": 233.9,
-      "audio_url": "/media/radio/episodes/ep12-synthesis-routing-verb-desk.m4a",
-      "opus_url": "/media/radio/opus/ep12-synthesis-routing-verb-desk.opus",
-      "wai_envelope_url": "/media/radio/wai/ep12-synthesis-routing-verb-desk.wai"
-    },
-    {
-      "id": "ep13-knowledge-six-kernel-desk",
-      "number": 13,
-      "title": "OpenIE Knowledge Desk: Seven-Axis Time Claims and the Lean 4.36.0 Six-Kernel Audit",
-      "subtitle": "Priya, Sean, and Claire unpack tritemporal anti-laundering claims and why 5,496 theorem constants run through six independent Lean checkers inside bubblewrap",
-      "studies": [
-        "time-as-an-index",
-        "ai-reads-human",
-        "three-body",
-        "rce",
-        "deterministic-null"
-      ],
-      "panel": [
-        "Priya",
-        "Sean",
-        "Claire"
-      ],
-      "duration_sec": 256.8,
-      "audio_url": "/media/radio/episodes/ep13-knowledge-six-kernel-desk.m4a",
-      "opus_url": "/media/radio/opus/ep13-knowledge-six-kernel-desk.opus",
-      "wai_envelope_url": "/media/radio/wai/ep13-knowledge-six-kernel-desk.wai"
+      "duration_sec": 444,
+      "audio_url": "/media/radio/ep15-codon-lut6-m2-silicon.m4a",
+      "opus_url": "/media/radio/opus/ep15-codon-lut6-m2-silicon.opus",
+      "wai_envelope_url": "/media/radio/wai/ep15-codon-lut6-m2-silicon.wai"
     },
     {
       "id": "ep14-database-bitemporal-state-desk",
@@ -3231,70 +3124,242 @@
       "wai_envelope_url": "/media/radio/wai/ep14-database-bitemporal-state-desk.wai"
     },
     {
-      "id": "ep15-codon-lut6-m2-silicon",
-      "number": 15,
-      "title": "Ep 15 · Why 64 Codons Match 6-Input Lookup Tables: Wobble Harmonics, ReTrace, & Fanless M.2 Silicon",
-      "subtitle": "Mei, Nia, and Rohan audit the 4^3 = 2^6 = 64 codon-LUT6 isomorphism, 20 six-kernel NucleusWobble.lean proofs, ReTrace & DiffLUT-Net -64.06% pruning, and Thor shunt vs. Alif DWT vs. fanless M.2 55.2 est_C bounds",
+      "id": "ep13-knowledge-six-kernel-desk",
+      "number": 13,
+      "title": "OpenIE Knowledge Desk: Seven-Axis Time Claims and the Lean 4.36.0 Six-Kernel Audit",
+      "subtitle": "Priya, Sean, and Claire unpack tritemporal anti-laundering claims and why 5,496 theorem constants run through six independent Lean checkers inside bubblewrap",
+      "studies": [
+        "time-as-an-index",
+        "ai-reads-human",
+        "three-body",
+        "rce",
+        "deterministic-null"
+      ],
+      "panel": [
+        "Priya",
+        "Sean",
+        "Claire"
+      ],
+      "duration_sec": 256.8,
+      "audio_url": "/media/radio/episodes/ep13-knowledge-six-kernel-desk.m4a",
+      "opus_url": "/media/radio/opus/ep13-knowledge-six-kernel-desk.opus",
+      "wai_envelope_url": "/media/radio/wai/ep13-knowledge-six-kernel-desk.wai"
+    },
+    {
+      "id": "ep12-synthesis-routing-verb-desk",
+      "number": 12,
+      "title": "OpenIE Synthesis Desk: Why Routing Beats Cold-Start Generation",
+      "subtitle": "Mateo, Marcus, and Rohan unpack Mixture of Limits cascades, span-normalized FormEBM-v3 pre-filtering, RCE integer verification, and 0.00% broken commits",
       "studies": [
         "lut-adapt",
-        "communication-avalanche",
-        "gates",
+        "rce-jepa",
+        "deterministic-null",
+        "spellcheck",
+        "ai-coding-market"
+      ],
+      "panel": [
+        "Mateo",
+        "Marcus",
+        "Rohan"
+      ],
+      "duration_sec": 233.9,
+      "audio_url": "/media/radio/episodes/ep12-synthesis-routing-verb-desk.m4a",
+      "opus_url": "/media/radio/opus/ep12-synthesis-routing-verb-desk.opus",
+      "wai_envelope_url": "/media/radio/wai/ep12-synthesis-routing-verb-desk.wai"
+    },
+    {
+      "id": "ep11-compute-joule-substrate-desk",
+      "number": 11,
+      "title": "OpenIE Compute Desk: Physical Shunts, Zero-Clock Wakeups, and Lookup Silicon",
+      "subtitle": "Mei, Nia, and Tariq separate measured_j from reported_j and est_j, put polling loops to sleep, and tour 250 MHz Beneš LUT6 pages",
+      "studies": [
+        "rce-compile",
+        "satb-harness",
+        "lut-adapt",
+        "mei",
         "jouleos"
       ],
       "panel": [
         "Mei",
         "Nia",
-        "Rohan"
+        "Tariq"
       ],
-      "duration_sec": 444,
-      "audio_url": "/media/radio/ep15-codon-lut6-m2-silicon.m4a",
-      "opus_url": "/media/radio/opus/ep15-codon-lut6-m2-silicon.opus",
-      "wai_envelope_url": "/media/radio/wai/ep15-codon-lut6-m2-silicon.wai"
+      "duration_sec": 253.7,
+      "audio_url": "/media/radio/episodes/ep11-compute-joule-substrate-desk.m4a",
+      "opus_url": "/media/radio/opus/ep11-compute-joule-substrate-desk.opus",
+      "wai_envelope_url": "/media/radio/wai/ep11-compute-joule-substrate-desk.wai"
     },
     {
-      "id": "ep16-unsiloeing-planetary-wai-commons",
-      "number": 16,
-      "title": "Ep 16 · Unsiloeing Science: One Canonical WAI1 Artifact Across 50 Languages, Accessibility, & The Commons",
-      "subtitle": "Cecily, Marcus, Amara, and Kwame unpack the 8-field openie-artifact-v1 schema, WAI1 BLAKE3/Ed25519 envelopes, 50-language COMET/LaBSE/chrF++ gates, CC0 WCAG 2.2 AA Easy-Read/AD/SKOS AAC projections, and 1,991 prior-art disclosures in The Commons",
+      "id": "ep10-stack-three-altitudes-desk",
+      "number": 10,
+      "title": "OpenIE Stack Desk: Shannon, von Neumann, and Hurwicz on One Substrate",
+      "subtitle": "Elena, Liam, and Arthur show how information theory, game theory, and mechanism design lock together when computation pays joules",
       "studies": [
-        "communication-avalanche",
-        "ai-reads-human",
+        "agency",
         "gates",
-        "deterministic-null",
+        "three-body",
+        "satiation",
         "interface-economics"
       ],
       "panel": [
-        "Cecily",
-        "Marcus",
-        "Kwame",
-        "Amara"
+        "Elena",
+        "Liam",
+        "Arthur"
       ],
-      "duration_sec": 495.8,
-      "audio_url": "/media/radio/ep16-unsiloeing-planetary-wai-commons.m4a",
-      "opus_url": "/media/radio/opus/ep16-unsiloeing-planetary-wai-commons.opus",
-      "wai_envelope_url": "/media/radio/wai/ep16-unsiloeing-planetary-wai-commons.wai"
+      "duration_sec": 257.1,
+      "audio_url": "/media/radio/episodes/ep10-stack-three-altitudes-desk.m4a",
+      "opus_url": "/media/radio/opus/ep10-stack-three-altitudes-desk.opus",
+      "wai_envelope_url": "/media/radio/wai/ep10-stack-three-altitudes-desk.wai"
     },
     {
-      "id": "ep24-n64-lux-liquid-phase6",
-      "number": 24,
-      "title": "Ep 24 · Seeking Kepler's Ellipse: N64 Basis, Sub-Millisecond Lux Gate, R1–R5 Fabric Utilization, Gate-Level Liquid Silicon & 40 ns H63 PTP",
-      "subtitle": "Cecily, Marcus, Devon, and Claire connect Kepler vs. Tycho & the 'AI coding' category error (Study #40) with the 64-element N64 nucleus + ~309 µs/screen Lux UI gate (Study #39), Phase-6 CMOS Liquid Silicon + 31.74x KV teleportation, and Horizon H63's 3.70 MiB seL4 + 40 ns IEEE 1588 PTP servo",
+      "id": "ep09-avalanche-ratchet-desk",
+      "number": 9,
+      "title": "OpenIE Avalanche Desk: The Nine Rungs and Crossing the Compilation Threshold",
+      "subtitle": "Amara, Marcus, and Kenji trace 3.8 billion years of signaling ratchets, why Rung 5 Tool Use stalls, and how downward compilation unlocks Rungs 6–9",
       "studies": [
-        "universal-coding-basis",
-        "residual-fabric-utilization",
-        "liquid-silicon",
-        "sel4-heterogeneous-hil-consensus"
+        "communication-avalanche",
+        "lut-adapt",
+        "deterministic-null",
+        "rce-jepa",
+        "latency"
       ],
       "panel": [
-        "Cecily",
+        "Amara",
         "Marcus",
-        "Claire",
+        "Kenji"
+      ],
+      "duration_sec": 271.4,
+      "audio_url": "/media/radio/episodes/ep09-avalanche-ratchet-desk.m4a",
+      "opus_url": "/media/radio/opus/ep09-avalanche-ratchet-desk.opus",
+      "wai_envelope_url": "/media/radio/wai/ep09-avalanche-ratchet-desk.wai"
+    },
+    {
+      "id": "ep08-idea-foundry-redteam",
+      "number": 8,
+      "title": "The Idea Foundry Live — Pitching, Red-Teaming & Pilot-Testing 6 New Research Topics",
+      "subtitle": "Mateo, Marcus, and Kwame audit 4 promoted pilots, 1 INA238 hardware hold, and 1 neural router crushed 63.7x by Shape D",
+      "studies": [],
+      "panel": [
+        "Mateo",
+        "Marcus",
+        "Kwame"
+      ],
+      "duration_sec": 336.5,
+      "audio_url": "/media/radio/episodes/ep08-idea-foundry-redteam.m4a",
+      "opus_url": "/media/radio/opus/ep08-idea-foundry-redteam.opus",
+      "wai_envelope_url": "/media/radio/wai/ep08-idea-foundry-redteam.wai"
+    },
+    {
+      "id": "ep07-time-as-an-index",
+      "number": 7,
+      "title": "Time as an Index — Closed Timelike Curves, Hellman T·M² = N² & Salted Horizons",
+      "subtitle": "Amara, Nia, and Arthur explore PSPACE time loops, 31 Lean 4 theorems, 65,536 SHA-256 spectral runs, and salted horizons",
+      "studies": [],
+      "panel": [
+        "Amara",
+        "Nia",
+        "Arthur"
+      ],
+      "duration_sec": 297.7,
+      "audio_url": "/media/radio/episodes/ep07-time-as-an-index.m4a",
+      "opus_url": "/media/radio/opus/ep07-time-as-an-index.opus",
+      "wai_envelope_url": "/media/radio/wai/ep07-time-as-an-index.wai"
+    },
+    {
+      "id": "ep06-lut6-metabolic-jouleos",
+      "number": 6,
+      "title": "Downward LUT6 Compilation, MEI-JCP Sovereign Hardware Tags & JouleOS",
+      "subtitle": "Misha, Sean, and Claire examine 970 MB NVMe MoE streaming, 81-RAMB36E2 LUT6 fabrics, 32x24 mm PCB tags, and JouleOS",
+      "studies": [],
+      "panel": [
+        "Misha",
+        "Sean",
+        "Claire"
+      ],
+      "duration_sec": 297.8,
+      "audio_url": "/media/radio/episodes/ep06-lut6-metabolic-jouleos.m4a",
+      "opus_url": "/media/radio/opus/ep06-lut6-metabolic-jouleos.opus",
+      "wai_envelope_url": "/media/radio/wai/ep06-lut6-metabolic-jouleos.wai"
+    },
+    {
+      "id": "ep05-game-engines-everywhere",
+      "number": 5,
+      "title": "Writing a Game Once — Q32.32 Lockstep, DirectX 12/Metal/Vulkan & Closing GE-H1..H9",
+      "subtitle": "Mei, Liam, and Malik map where bit-exact Q32.32 replay ends, where GPU tolerance begins, and why std::sin diverges in 10 ticks",
+      "studies": [],
+      "panel": [
+        "Mei",
+        "Liam",
+        "Malik"
+      ],
+      "duration_sec": 291,
+      "audio_url": "/media/radio/episodes/ep05-game-engines-everywhere.m4a",
+      "opus_url": "/media/radio/opus/ep05-game-engines-everywhere.opus",
+      "wai_envelope_url": "/media/radio/wai/ep05-game-engines-everywhere.wai"
+    },
+    {
+      "id": "ep04-deterministic-null-satb",
+      "number": 4,
+      "title": "Deterministic Null & SATB — Pre-Registered Baselines and INA238 Shunt Rails vs. RAPL",
+      "subtitle": "Elena, Marcus, and Tariq audit Bitcoin-anchored Shape-D controls, Jetson AGX Thor shunts, and 89.88% Kepler attribution errors",
+      "studies": [],
+      "panel": [
+        "Elena",
+        "Marcus",
+        "Tariq"
+      ],
+      "duration_sec": 313.3,
+      "audio_url": "/media/radio/episodes/ep04-deterministic-null-satb.m4a",
+      "opus_url": "/media/radio/opus/ep04-deterministic-null-satb.opus",
+      "wai_envelope_url": "/media/radio/wai/ep04-deterministic-null-satb.wai"
+    },
+    {
+      "id": "ep03-rce-world-coding",
+      "number": 3,
+      "title": "World Coding — The Reality Code Engine, FormJEPA/FormEBM & 40/40 Verified Repair",
+      "subtitle": "Priya, Nia, and Devon examine state-machine Forms, 8.42M FormJEPA-v1, compiler payback N*, and why Rung F stayed in observe mode",
+      "studies": [],
+      "panel": [
+        "Priya",
+        "Nia",
         "Devon"
       ],
-      "duration_sec": 522.6,
-      "audio_url": "/media/radio/ep24-n64-lux-liquid-phase6.m4a",
-      "opus_url": "/media/radio/opus/ep24-n64-lux-liquid-phase6.opus",
-      "wai_envelope_url": "/media/radio/wai/ep24-n64-lux-liquid-phase6.wai"
+      "duration_sec": 312.1,
+      "audio_url": "/media/radio/episodes/ep03-rce-world-coding.m4a",
+      "opus_url": "/media/radio/opus/ep03-rce-world-coding.opus",
+      "wai_envelope_url": "/media/radio/wai/ep03-rce-world-coding.wai"
+    },
+    {
+      "id": "ep02-communication-tool-avalanche",
+      "number": 2,
+      "title": "The Communication Tool Avalanche — Quorum Ratchets, 1950–2026 AI Winters & DES-10",
+      "subtitle": "Cecily, Liam, and Kenji trace externalized signal gates from Archaean nanopores to sub-millijoule digital enzymes",
+      "studies": [],
+      "panel": [
+        "Cecily",
+        "Liam",
+        "Kenji"
+      ],
+      "duration_sec": 350.7,
+      "audio_url": "/media/radio/episodes/ep02-communication-tool-avalanche.m4a",
+      "opus_url": "/media/radio/opus/ep02-communication-tool-avalanche.opus",
+      "wai_envelope_url": "/media/radio/wai/ep02-communication-tool-avalanche.wai"
+    },
+    {
+      "id": "ep01-global-literature-radar",
+      "number": 1,
+      "title": "Live Global Radar — Open-Access Preprints vs. OpenIE Commit Gates",
+      "subtitle": "Elena, Marcus, and Rohan audit live 2026 arXiv, Europe PMC, OpenAlex, bioRxiv, and ClinicalTrials.gov feeds",
+      "studies": [],
+      "panel": [
+        "Elena",
+        "Marcus",
+        "Rohan"
+      ],
+      "duration_sec": 328.5,
+      "audio_url": "/media/radio/episodes/ep01-global-literature-radar.m4a",
+      "opus_url": "/media/radio/opus/ep01-global-literature-radar.opus",
+      "wai_envelope_url": "/media/radio/wai/ep01-global-literature-radar.wai"
     }
   ]
 }
