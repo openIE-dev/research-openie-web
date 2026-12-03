@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:18.679
+Una, hindi laging tama sa lahat ng pagkakataon ang dogmang integer-lamang o float-lamang: nananalo nang 1.18 ulit ang sub-bit lookup tables sa shunt energy ng Jetson Thor kapag lumalampas sa cache ang weights, habang nananalo nang 1.66 hanggang 4.75 ulit ang pinned floating-point units kapag nasa cache o naka-batch.
+
+2
+00:00:19.019 --> 00:00:34.398
+Pangalawa, ipinakita ng pagsusuri sa dati naming mainframe test na isang emulator bug noong 2020—hindi IEEE-754 decimals—ang nagdulot ng paglihis, at pinananatiling bit-identical ng vertical pairwise trees ang native floating-point sa sampung arkitektura.
+
+3
+00:00:34.738 --> 00:00:52.185
+Pangatlo, nananatiling eksakto sa loob ng 24-bit float mantissas ang paglilimita ng systolic tiles sa 512 taps, habang binubuo ng 4,352-bit Kulisch superaccumulator ang enerhiya sa 616 antas ng laki nang walang negative-joule cancellation.

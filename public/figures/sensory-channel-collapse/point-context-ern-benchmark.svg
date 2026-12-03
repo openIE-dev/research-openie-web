@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" role="img" aria-labelledby="scbi-fig3-title scbi-fig3-desc">
+  <title id="scbi-fig3-title">Figure 3: 120-Trial Multi-Channel Intent Benchmark and Sub-150ms ERN Biological Veto Timeline</title>
+  <desc id="scbi-fig3-desc">Top panel compares accuracy across 120 trials (4 suites of 30 trials): 1D Text-Only achieves 3.33% (4/120), 1D Text + LLM Prior achieves 29.17% (35/120), and both Unmetered and @joule-tagged Liquid Multi-Channel achieve 100.0% (120/120). Bottom panel shows the millisecond causal timeline where 86 to 142 ms frontocentral ERN blocks actuator commit at 220 ms with 105.85 ms mean safety margin while verbal stop arrives too late at 395 to 609 ms.</desc>
+  <defs>
+    <linearGradient id="bg-scbi3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="700" rx="16" fill="url(#bg-scbi3)" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="40" y="42" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="21" font-weight="700">120-Trial Multi-Channel Intent Benchmark &amp; Sub-150 ms ERN Veto Gate</text>
+  <text x="40" y="65" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">Deterministic LIQB1 receipts: 120/120 (100.0%) vs 4/120 (3.33%) bare 1D text · 0-bit SHA-256 replay drift · ~0.054 ms/frame</text>
+
+  <!-- TOP PANEL: 4 Suites + Overall Accuracy Cards (x=40, y=84, w=1120, h=300) -->
+  <rect x="40" y="84" width="1120" height="300" rx="12" fill="#0b1324" stroke="#334155" stroke-width="1.3"/>
+  <text x="60" y="112" fill="#67e8f9" font-family="ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="0.8">1. ACCURACY ACROSS FOUR CANONICAL TEXT-BOTTLENECK FAILURE SUITES (N = 120 TRIALS)</text>
+
+  <!-- Legend -->
+  <rect x="650" y="98" width="12" height="12" rx="2" fill="#ef4444"/>
+  <text x="668" y="109" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="11">1D Text</text>
+  <rect x="730" y="98" width="12" height="12" rx="2" fill="#f59e0b"/>
+  <text x="748" y="109" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="11">Text + LLM Prior</text>
+  <rect x="862" y="98" width="12" height="12" rx="2" fill="#22d3ee"/>
+  <text x="880" y="109" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="11">Liquid (Unmetered)</text>
+  <rect x="1005" y="98" width="12" height="12" rx="2" fill="#10b981"/>
+  <text x="1023" y="109" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="11">Liquid (+ @joule)</text>
+
+  <!-- 5 Suite Cards: x=58, 276, 494, 712, 930 (width=206 each, gap=12) -->
+  <!-- Suite A -->
+  <rect x="58" y="128" width="206" height="238" rx="8" fill="#09101f" stroke="#1e293b"/>
+  <text x="161" y="150" text-anchor="middle" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Suite A · Container</text>
+  <text x="161" y="166" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">cupboard -&gt; cup (n=30)</text>
+  <!-- Baseline y=320, max bar height=130 -->
+  <line x1="74" y1="320" x2="248" y2="320" stroke="#475569" stroke-width="1"/>
+  <rect x="82" y="317" width="30" height="3" fill="#ef4444"/>
+  <text x="97" y="311" text-anchor="middle" fill="#fca5a5" font-family="ui-monospace, monospace" font-size="9.5">0%</text>
+  <rect x="122" y="303" width="30" height="17" fill="#f59e0b"/>
+  <text x="137" y="297" text-anchor="middle" fill="#fde68a" font-family="ui-monospace, monospace" font-size="9.5">13%</text>
+  <rect x="162" y="190" width="30" height="130" fill="#22d3ee"/>
+  <text x="177" y="184" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, monospace" font-size="9.5">100%</text>
+  <rect x="202" y="190" width="30" height="130" fill="#10b981"/>
+  <text x="217" y="184" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="9.5">100%</text>
+  <text x="161" y="346" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">0/30 · 4/30 · 30/30</text>
+
+  <!-- Suite B -->
+  <rect x="276" y="128" width="206" height="238" rx="8" fill="#09101f" stroke="#1e293b"/>
+  <text x="379" y="150" text-anchor="middle" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Suite B · Twin Spatial</text>
+  <text x="379" y="166" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">0 extra words (n=30)</text>
+  <line x1="292" y1="320" x2="466" y2="320" stroke="#475569" stroke-width="1"/>
+  <rect x="300" y="317" width="30" height="3" fill="#ef4444"/>
+  <text x="315" y="311" text-anchor="middle" fill="#fca5a5" font-family="ui-monospace, monospace" font-size="9.5">0%</text>
+  <rect x="340" y="281" width="30" height="39" fill="#f59e0b"/>
+  <text x="355" y="275" text-anchor="middle" fill="#fde68a" font-family="ui-monospace, monospace" font-size="9.5">30%</text>
+  <rect x="380" y="190" width="30" height="130" fill="#22d3ee"/>
+  <text x="395" y="184" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, monospace" font-size="9.5">100%</text>
+  <rect x="420" y="190" width="30" height="130" fill="#10b981"/>
+  <text x="435" y="184" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="9.5">100%</text>
+  <text x="379" y="346" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">Saves 2.71x text bloat</text>
+
+  <!-- Suite C -->
+  <rect x="494" y="128" width="206" height="238" rx="8" fill="#09101f" stroke="#1e293b"/>
+  <text x="597" y="150" text-anchor="middle" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Suite C · sEMG @flux</text>
+  <text x="597" y="166" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">Grip Newtons (n=30)</text>
+  <line x1="510" y1="320" x2="684" y2="320" stroke="#475569" stroke-width="1"/>
+  <rect x="518" y="303" width="30" height="17" fill="#ef4444"/>
+  <text x="533" y="297" text-anchor="middle" fill="#fca5a5" font-family="ui-monospace, monospace" font-size="9.5">13%</text>
+  <rect x="558" y="225" width="30" height="95" fill="#f59e0b"/>
+  <text x="573" y="219" text-anchor="middle" fill="#fde68a" font-family="ui-monospace, monospace" font-size="9.5">73%</text>
+  <rect x="598" y="190" width="30" height="130" fill="#22d3ee"/>
+  <text x="613" y="184" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, monospace" font-size="9.5">100%</text>
+  <rect x="638" y="190" width="30" height="130" fill="#10b981"/>
+  <text x="653" y="184" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="9.5">100%</text>
+  <text x="597" y="346" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">MAE = 0.097 N (0 crush)</text>
+
+  <!-- Suite D -->
+  <rect x="712" y="128" width="206" height="238" rx="8" fill="#09101f" stroke="#1e293b"/>
+  <text x="815" y="150" text-anchor="middle" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Suite D · ERN @epist</text>
+  <text x="815" y="166" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">Sub-150ms Veto (n=30)</text>
+  <line x1="728" y1="320" x2="902" y2="320" stroke="#475569" stroke-width="1"/>
+  <rect x="736" y="317" width="30" height="3" fill="#ef4444"/>
+  <text x="751" y="311" text-anchor="middle" fill="#fca5a5" font-family="ui-monospace, monospace" font-size="9.5">0%</text>
+  <rect x="776" y="317" width="30" height="3" fill="#f59e0b"/>
+  <text x="791" y="311" text-anchor="middle" fill="#fde68a" font-family="ui-monospace, monospace" font-size="9.5">0%</text>
+  <rect x="816" y="190" width="30" height="130" fill="#22d3ee"/>
+  <text x="831" y="184" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, monospace" font-size="9.5">100%</text>
+  <rect x="856" y="190" width="30" height="130" fill="#10b981"/>
+  <text x="871" y="184" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="9.5">100%</text>
+  <text x="815" y="346" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">105.9 ms mean lead</text>
+
+  <!-- Overall Total -->
+  <rect x="930" y="128" width="212" height="238" rx="8" fill="#06281e" stroke="#34d399" stroke-width="1.4"/>
+  <text x="1036" y="150" text-anchor="middle" fill="#ecfdf5" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700">OVERALL (N = 120)</text>
+  <text x="1036" y="166" text-anchor="middle" fill="#a7f3d0" font-family="ui-monospace, monospace" font-size="10">Unmetered == +@joule</text>
+  <line x1="946" y1="320" x2="1126" y2="320" stroke="#34d399" stroke-width="1"/>
+  <rect x="954" y="315" width="32" height="5" fill="#ef4444"/>
+  <text x="970" y="309" text-anchor="middle" fill="#fca5a5" font-family="ui-monospace, monospace" font-size="9.5">3.3%</text>
+  <rect x="996" y="282" width="32" height="38" fill="#f59e0b"/>
+  <text x="1012" y="276" text-anchor="middle" fill="#fde68a" font-family="ui-monospace, monospace" font-size="9.5">29.2%</text>
+  <rect x="1038" y="190" width="32" height="130" fill="#22d3ee"/>
+  <text x="1054" y="184" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, monospace" font-size="9.5">100%</text>
+  <rect x="1080" y="190" width="32" height="130" fill="#10b981"/>
+  <text x="1096" y="184" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="9.5">100%</text>
+  <text x="1036" y="346" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="10" font-weight="700">120/120 · 0 divergence</text>
+
+  <!-- BOTTOM PANEL: Sub-150ms ERN Biological Veto vs Verbal Text Delay (x=40, y=402, w=1120, h=266) -->
+  <rect x="40" y="402" width="1120" height="266" rx="12" fill="#0b1324" stroke="#a78bfa" stroke-width="1.3"/>
+  <text x="60" y="430" fill="#d8b4fe" font-family="ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="0.8">2. CAUSAL TIMELINE: SUB-150 MS ERN DUAL-RAIL VETO vs. POST-COMMIT VERBAL / TEXT STOP</text>
+
+  <!-- Time Axis (0 ms at x=160 to 650 ms at x=1110 -> scale = 950 / 650 = 1.4615 px/ms) -->
+  <line x1="160" y1="620" x2="1110" y2="620" stroke="#64748b" stroke-width="1.5"/>
+  <!-- Ticks: 0ms=160, 100ms=306, 150ms=379, 220ms=482, 400ms=745, 600ms=1037 -->
+  <text x="160" y="642" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.5">0 ms (Slip)</text>
+  <text x="306" y="642" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace, monospace" font-size="10.5">100 ms</text>
+  <text x="379" y="642" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace, monospace" font-size="10.5">150 ms</text>
+  <text x="482" y="642" text-anchor="middle" fill="#fbbf24" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">220 ms Commit</text>
+  <text x="745" y="642" text-anchor="middle" fill="#fca5a5" font-family="ui-monospace, monospace" font-size="10.5">400 ms</text>
+  <text x="1037" y="642" text-anchor="middle" fill="#fca5a5" font-family="ui-monospace, monospace" font-size="10.5">600 ms</text>
+
+  <!-- Actuator Commit Deadline Vertical Line at x=482 -->
+  <line x1="482" y1="446" x2="482" y2="624" stroke="#f59e0b" stroke-width="2.2" stroke-dasharray="6 4"/>
+  <rect x="408" y="444" width="148" height="22" rx="4" fill="#451a03" stroke="#f59e0b"/>
+  <text x="482" y="459" text-anchor="middle" fill="#fde68a" font-family="ui-monospace, monospace" font-size="10" font-weight="700">C(z) Gate @ 220 ms</text>
+
+  <!-- Track 1: Liquid Dual-Rail @epist (y=478..532) -->
+  <text x="60" y="502" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700">Liquid @epist</text>
+  <text x="60" y="519" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">2-Rail (μ, λ)</text>
+
+  <!-- 0..86ms: Fluid exploration (1,0) -->
+  <rect x="160" y="482" width="126" height="44" rx="6" fill="#083344" stroke="#22d3ee"/>
+  <text x="223" y="502" text-anchor="middle" fill="#a5f3fc" font-family="ui-monospace, monospace" font-size="10" font-weight="600">(1,0) Fluid</text>
+  <text x="223" y="518" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, monospace" font-size="9.5">0 Erasure</text>
+
+  <!-- 86..142ms: Frontocentral ERN fires -> λ=1 -> (1,1) CONFLICT -->
+  <rect x="286" y="482" width="82" height="44" rx="6" fill="#2e1065" stroke="#c084fc" stroke-width="1.5"/>
+  <text x="327" y="502" text-anchor="middle" fill="#f3e8ff" font-family="ui-monospace, monospace" font-size="10" font-weight="700">ERN λ=1</text>
+  <text x="327" y="518" text-anchor="middle" fill="#d8b4fe" font-family="ui-monospace, monospace" font-size="9.5">86–142 ms</text>
+
+  <!-- 142..482ms..850px: Held safe in CONFLICT C(z)=0 -->
+  <rect x="368" y="482" width="490" height="44" rx="6" fill="#06281e" stroke="#34d399" stroke-width="1.4"/>
+  <text x="613" y="501" text-anchor="middle" fill="#6ee7b7" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700">CONFLICT (1,1) Blocks Crystallization: C(z) = (μ != λ) = 0 -&gt; 30 / 30 Vetoed</text>
+  <text x="613" y="518" text-anchor="middle" fill="#a7f3d0" font-family="ui-monospace, monospace" font-size="10">Mean safety lead = 105.85 ms before 220 ms actuator horizon (0 wrong commits)</text>
+
+  <!-- Track 2: 1D Text / Verbal Pipeline (y=552..606) -->
+  <text x="60" y="576" fill="#fca5a5" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700">1D Text / LLM</text>
+  <text x="60" y="593" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">Single Scalar</text>
+
+  <rect x="160" y="556" width="322" height="44" rx="6" fill="#3b0764" stroke="#f59e0b"/>
+  <text x="321" y="576" text-anchor="middle" fill="#fef3c7" font-family="system-ui, sans-serif" font-size="11" font-weight="600">Unchecked Slip Tokenized as Valid Intent</text>
+  <text x="321" y="592" text-anchor="middle" fill="#fde68a" font-family="ui-monospace, monospace" font-size="9.5">No neural λ rail -&gt; commits at 220 ms!</text>
+
+  <rect x="482" y="556" width="255" height="44" rx="6" fill="#450a0a" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="609" y="576" text-anchor="middle" fill="#fecaca" font-family="system-ui, sans-serif" font-size="11" font-weight="700">IRREVERSIBLE WRONG COMMIT</text>
+  <text x="609" y="592" text-anchor="middle" fill="#fca5a5" font-family="ui-monospace, monospace" font-size="9.5">30 / 30 hazards executed (0% veto)</text>
+
+  <rect x="737" y="556" width="365" height="44" rx="6" fill="#1f2937" stroke="#ef4444" stroke-dasharray="5 3"/>
+  <text x="919" y="576" text-anchor="middle" fill="#fca5a5" font-family="system-ui, sans-serif" font-size="11" font-weight="600">Verbal "Stop!" / Backspace Text (395–609 ms)</text>
+  <text x="919" y="592" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="9.5">Arrives 175–389 ms TOO LATE after physical commit</text>
+</svg>

@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:13.845
+Kwanza, vikoa thelathini na saba vya ulinzi vilivyotengwa na mashine tatu pepe chini ya seL4 vinafaulu uanzishaji upya baridi 12 kati ya 12 vikiwa na milango tulivu 22 isiyoandika na mikrojuli 128 zilizohifadhiwa hadi nambari kamili.
+
+2
+00:00:14.185 --> 00:00:31.596
+Pili, kwenye Qualcomm QCM6490, injini sita tofauti ndani ya chipu—viini vya ARM, DSP ya vekta ya Hexagon, makontena ya neva ya QNN, na vivuli vya dot-product vya Adreno GPU—vinakubaliana bila mkengeuko wa biti hata moja ndani ya mahandaki ya Ascon ya pakiti moja yaliyo tayari kwa zama za baada ya kwanta.
+
+3
+00:00:31.936 --> 00:00:49.880
+Tatu, kwenye silikoni ya Alif Ensemble E7, mzunguko wa funguo za flashi za AES-128 wa vipindi vitatu hulisha viini viwili vya neva vya Ethos-U55 kwa wakati mmoja katika mizunguko 432 pamoja na mihuri ya muda ya nanosekunde ya maunzi ya IEEE 1588 na nadharia 144 za Lean 4.36.

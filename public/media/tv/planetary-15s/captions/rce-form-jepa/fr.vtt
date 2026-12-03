@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:12.803
+Premièrement, les modèles de code ordinaires gaspillent leur capacité à deviner les noms de variables et la ponctuation, alors que la structure positionnelle canonique projette du code Rust, Python et C équivalent exactement au même point.
+
+2
+00:00:13.143 --> 00:00:28.202
+Deuxièmement, sur quatre machines fédérées, les modèles du monde préservant la variance conservent un rang presque complet à vingt-quatre dimensions et synthétisent les quatre-vingt-seize programmes inédits sans aucun bogue échappé et avec un gain de recherche d'un facteur cinq mille.
+
+3
+00:00:28.542 --> 00:00:40.362
+Troisièmement, les programmes vérifiés exécutent 94,4 pour cent des opérations de la bibliothèque standard directement en mémoire et guident un actionneur robotique simulé à 500 hertz à un demi-millimètre près.

@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" role="img" aria-labelledby="scbi-fig2-title scbi-fig2-desc">
+  <title id="scbi-fig2-title">Figure 2: Sensory Channel Collapse in Modern BCI-to-Text Systems versus the Liquid Referent Triangle</title>
+  <desc id="scbi-fig2-desc">Left panel shows 9 contemporary BCI and neuromotor interfaces collapsing 12 to 800 bits/s of multi-channel physiological activity into a 1D text keyhole (mean 86.26% capacity loss). Right panel illustrates the Referent Triangle I = Phi(c_sense, o in S_t, G_t) resolving cupboard-to-cup containment deixis deterministically with optional @joule separation.</desc>
+  <defs>
+    <linearGradient id="bg-scbi2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="red-collapse" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#450a0a" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="tri-card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#083344" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#0b1324" stop-opacity="0.95"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="700" rx="16" fill="url(#bg-scbi2)" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="40" y="42" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="21" font-weight="700">Sensory Channel Collapse (86.3% Mean Loss) vs. The Liquid Referent Triangle</text>
+  <text x="40" y="65" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">Why funneling neural &amp; neuromotor signals into 1D characters erases spatial referents, continuous force, and pre-verbal veto</text>
+
+  <!-- LEFT PANEL: Contemporary BCI-to-Text Bottleneck (x=40, y=86, w=548, h=578) -->
+  <rect x="40" y="86" width="548" height="578" rx="12" fill="#0b1324" stroke="#ef4444" stroke-width="1.4"/>
+  <text x="60" y="114" fill="#fca5a5" font-family="ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="0.8">A. CONTEMPORARY BCI &amp; NEUROMOTOR 1D TEXT COLLAPSE</text>
+  <text x="60" y="134" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11.5">9 flagship pipelines discard 72.5%–98.1% of raw physiological information:</text>
+
+  <!-- 6 Representative Bars / Cards inside Left Panel -->
+  <rect x="58" y="150" width="512" height="54" rx="7" fill="#111827" stroke="#334155"/>
+  <text x="72" y="171" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Willett / Metzger Speech &amp; Handwriting (MEA / ECoG)</text>
+  <text x="72" y="191" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.5">650–800 b/s spikes -&gt; 12.5–38 b/s ASCII/words (-95.3% to -98.1%)</text>
+
+  <rect x="58" y="212" width="512" height="54" rx="7" fill="#111827" stroke="#334155"/>
+  <text x="72" y="233" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="12" font-weight="600">CTRL-labs / Meta Wristband (16-ch sEMG, Nature 2025)</text>
+  <text x="72" y="253" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.5">240 b/s 6-DOF motor pools -&gt; 20.9 wpm (~11.6 b/s) text (-95.2%)</text>
+
+  <rect x="58" y="274" width="512" height="54" rx="7" fill="#111827" stroke="#334155"/>
+  <text x="72" y="295" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Huashan / StairMed Dual-Array Mandarin Speech BCI</text>
+  <text x="72" y="315" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.5">220 b/s tonal+motor ECoG -&gt; ~110 char/min text (-89.1%)</text>
+
+  <rect x="58" y="336" width="512" height="54" rx="7" fill="#111827" stroke="#334155"/>
+  <text x="72" y="357" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Meta Brain2Qwerty (Non-Invasive MEG / EEG -&gt; Qwerty)</text>
+  <text x="72" y="377" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.5">65 b/s neuromagnetic field -&gt; ~29–32% CER keystrokes (-82.3%)</text>
+
+  <rect x="58" y="398" width="512" height="54" rx="7" fill="#111827" stroke="#334155"/>
+  <text x="72" y="419" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="12" font-weight="600">ChatBCI (P300+LLM) · BrainMosaic · Tang fMRI-&gt;GPT</text>
+  <text x="72" y="439" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.5">12–22 b/s neural state -&gt; LLM-hallucinated prose (-72.5% to -80.9%)</text>
+
+  <rect x="58" y="460" width="512" height="54" rx="7" fill="#111827" stroke="#334155"/>
+  <text x="72" y="481" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Norman et al. 100 um Functional Ultrasound (fUS, Neuron)</text>
+  <text x="72" y="501" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.5">35 b/s pre-movement reach vector -&gt; discrete label (-88.6%)</text>
+
+  <!-- Red Bottleneck Summary Box -->
+  <rect x="58" y="528" width="512" height="118" rx="8" fill="url(#red-collapse)" stroke="#f87171" stroke-width="1.3"/>
+  <text x="74" y="552" fill="#fecaca" font-family="system-ui, sans-serif" font-size="13" font-weight="700">1D Keyhole Bottleneck: projectRigid1D(c_sense) -&gt; Tokens</text>
+  <text x="74" y="574" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="11.5">1. Bare noun "cup" drops closed container path; "cupboard" drops target.</text>
+  <text x="74" y="594" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="11.5">2. "the cup" cannot disambiguate identical twins without 2.7x word bloat.</text>
+  <text x="74" y="614" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="11.5">3. Discrete verbs erase sEMG grip Newtons &amp; miss 86–142 ms ERN veto.</text>
+  <text x="74" y="634" fill="#fca5a5" font-family="ui-monospace, monospace" font-size="10.5">LeCun (#416, 2024): language is an "approximate representation of percepts"</text>
+
+  <!-- RIGHT PANEL: Referent Triangle Theorem (x=612, y=86, w=548, h=578) -->
+  <rect x="612" y="86" width="548" height="578" rx="12" fill="url(#tri-card)" stroke="#22d3ee" stroke-width="1.5"/>
+  <text x="632" y="114" fill="#67e8f9" font-family="ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="0.8">B. REFERENT TRIANGLE THEOREM: I = Φ(c_sense, o in S_t, G_t)</text>
+  <text x="632" y="134" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="11.5">Intent lives in the relation across non-text signal, world container, and context:</text>
+
+  <!-- Triangle Connecting Lines -->
+  <line x1="886" y1="226" x2="736" y2="366" stroke="#38bdf8" stroke-width="2.2" stroke-dasharray="6 4"/>
+  <line x1="886" y1="226" x2="1036" y2="366" stroke="#a78bfa" stroke-width="2.2" stroke-dasharray="6 4"/>
+  <line x1="736" y1="416" x2="1036" y2="416" stroke="#f59e0b" stroke-width="2.2" stroke-dasharray="6 4"/>
+
+  <!-- Top Vertex: Non-Text Signal c_sense -->
+  <rect x="746" y="152" width="280" height="76" rx="9" fill="#0f172a" stroke="#22d3ee" stroke-width="1.5"/>
+  <text x="886" y="175" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, monospace" font-size="12" font-weight="700">1. Signal c_sense (@flux + @epist)</text>
+  <text x="886" y="194" text-anchor="middle" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="11">3D Gaze + Pointing Ray r(t) (0 words)</text>
+  <text x="886" y="212" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">sEMG 1.85 N + ERN λ=0 clear</text>
+
+  <!-- Bottom-Left Vertex: Scene Containment Graph S_t -->
+  <rect x="630" y="366" width="242" height="92" rx="9" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="751" y="389" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700">2. World Object o in S_t</text>
+  <text x="751" y="408" text-anchor="middle" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="11">Ray hits: cupboard_oak</text>
+  <text x="751" y="426" text-anchor="middle" fill="#fde68a" font-family="ui-monospace, monospace" font-size="10">inside: {cup, plate, mug}</text>
+  <text x="751" y="444" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="10">Occluded containment edge</text>
+
+  <!-- Bottom-Right Vertex: Common Ground G_t -->
+  <rect x="900" y="366" width="242" height="92" rx="9" fill="#0f172a" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="1021" y="389" text-anchor="middle" fill="#fbbf24" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700">3. Common Ground G_t</text>
+  <text x="1021" y="408" text-anchor="middle" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="11">Regime: hydration_thirst</text>
+  <text x="1021" y="426" text-anchor="middle" fill="#a7f3d0" font-family="ui-monospace, monospace" font-size="10">Prior: post-exercise / meal</text>
+  <text x="1021" y="444" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="10">O(1) BLAKE3 ledger state</text>
+
+  <!-- Center Synthesis Pill -->
+  <rect x="772" y="268" width="228" height="68" rx="34" fill="#06281e" stroke="#10b981" stroke-width="1.8"/>
+  <text x="886" y="295" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700">0-Erasure XOR Bind</text>
+  <text x="886" y="315" text-anchor="middle" fill="#ecfdf5" font-family="ui-monospace, monospace" font-size="10.5">(Container ⊕ G_t) -&gt; cup</text>
+
+  <!-- Resolved Output Box -->
+  <rect x="630" y="476" width="512" height="78" rx="8" fill="#06281e" stroke="#34d399" stroke-width="1.4"/>
+  <text x="646" y="500" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="12" font-weight="700">Deterministic LIQB1 Resolution (30 / 30 Container Deixis):</text>
+  <text x="646" y="521" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="11.5">Retrieve(target=ceramic_cup, via=Open(cupboard_oak), F=1.85N)</text>
+  <text x="646" y="541" fill="#a7f3d0" font-family="system-ui, sans-serif" font-size="11">Preserves both container path AND occluded target in 1 × 64-byte frame.</text>
+
+  <!-- Language vs Runtime Separation Box -->
+  <rect x="630" y="566" width="512" height="80" rx="8" fill="#1e1b4b" stroke="#c084fc" stroke-width="1.3"/>
+  <text x="646" y="589" fill="#e9d5ff" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700">Language vs. Runtime Separation Rule (Option&lt;JouleEnvelope&gt;)</text>
+  <text x="646" y="610" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="11">Energy (@joule) is optional runtime metadata, NEVER a language requirement:</text>
+  <text x="646" y="629" fill="#fde68a" font-family="ui-monospace, monospace" font-size="10.5">unmetered (None) == Some(reported_j): 120 / 120 identical intent &amp; replay!</text>
+</svg>

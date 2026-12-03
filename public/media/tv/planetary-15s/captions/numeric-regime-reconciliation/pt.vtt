@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:18.679
+Primeiro, nem o dogma de apenas inteiros nem o de apenas ponto flutuante vale em todo lugar: tabelas de busca sub-bit vencem por 1,18 vez na energia de derivação do Jetson Thor quando os pesos extrapolam o cache, enquanto unidades fixadas de ponto flutuante vencem de 1,66 a 4,75 vezes com cache quente ou em lote.
+
+2
+00:00:19.019 --> 00:00:34.398
+Segundo, auditar nosso teste anterior em mainframe mostrou que um erro de emulador de 2020 — e não os decimais IEEE-754 — causou o desvio, e árvores verticais em pares mantêm o ponto flutuante nativo idêntico bit a bit em dez arquiteturas.
+
+3
+00:00:34.738 --> 00:00:52.185
+Terceiro, limitar blocos sistólicos a 512 estágios permanece exato dentro de mantissas float de 24 bits, enquanto um superacumulador de Kulisch de 4.352 bits soma energia ao longo de 616 ordens de grandeza sem cancelamento de joules negativos.

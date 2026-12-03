@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:18.679
+Primer, ni el dogma de només enters ni el de només coma flotant valen arreu: les taules de cerca sub-bit guanyen 1,18 vegades en energia de derivació de Jetson Thor quan els pesos desborden la memòria cau, mentre que les unitats fixades de coma flotant guanyen d'1,66 a 4,75 vegades amb cau calenta o per lots.
+
+2
+00:00:19.019 --> 00:00:34.398
+Segon, auditar la nostra prova anterior en mainframe va demostrar que un error d'emulador del 2020 —i no pas els decimals IEEE-754— causava la deriva, i els arbres verticals per parelles mantenen la coma flotant nativa idèntica bit a bit en deu arquitectures.
+
+3
+00:00:34.738 --> 00:00:52.185
+Tercer, acotar les tessel·les sistòliques a 512 preses manté l'exactitud dins les mantisses flotants de 24 bits, mentre que un superacumulador de Kulisch de 4.352 bits suma energia a través de 616 ordres de magnitud sense cancel·lació de joules negatius.

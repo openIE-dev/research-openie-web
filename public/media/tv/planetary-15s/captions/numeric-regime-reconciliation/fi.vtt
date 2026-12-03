@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:18.679
+Ensiksi sen paremmin pelkkien kokonaislukujen kuin pelkkien liukulukujenkaan oppi ei päde kaikkialla: alibittiset hakutaulukot voittavat Jetson Thorin shunttienergiassa 1,18-kertaisesti painojen vuotaessa välimuistista, kun taas kiinnitetyt liukulukuyksiköt voittavat 1,66–4,75-kertaisesti lämpimällä välimuistilla tai eräajossa.
+
+2
+00:00:19.019 --> 00:00:34.398
+Toiseksi aiemman keskustietokonetestimme tarkastus osoitti vuoden 2020 emulaattorivirheen — ei IEEE-754-desimaalien — aiheuttaneen ryöminnän, ja pystysuuntaiset paripuut pitävät natiivin liukulukulaskennan bittitarkasti samana kymmenessä arkkitehtuurissa.
+
+3
+00:00:34.738 --> 00:00:52.185
+Kolmanneksi systolisten laattojen rajaaminen 512 askeleeseen pysyy tarkkana 24-bittisten liukulukumantissojen sisällä, kun taas 4 352-bittinen Kulisch-superakkumulaattori summaa energiaa 616 suuruusluokan yli ilman negatiivisten joulejen kumoutumista.

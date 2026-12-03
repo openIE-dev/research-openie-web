@@ -1,0 +1,58 @@
+{
+  "all_passed": true,
+  "falsifiers": [
+    {
+      "gate": "0-bit SHA-256 & BLAKE3 agreement across live Apple M3 Ultra (arm64), AMD Ryzen AI Max+ 395 (x86_64), and Intel Core i9-13900H (x86_64) on W1..W4; 10,000/10,000 3-of-4 and 3-of-5 BFT quorum heals using real live digests.",
+      "id": "CRAID-F0",
+      "measured": "5/5 workloads bit-exact across all 3 live vendors + pure-Python reference; 10,000/10,000 quorum heals; IOReport & RAPL reported_j recorded.",
+      "name": "Live Cross-Vendor Hardware Bit-Identity & Real Digest Quorum",
+      "verdict": "PASS"
+    },
+    {
+      "gate": ">= 35% energy reduction vs 5.0x Always-5 mirror with 0 / 10,000 undetected faults under f <= 2 Byzantine collusion.",
+      "id": "CRAID-F1",
+      "measured": "39.896% homogeneous & 72.894% heterogeneous reduction at p=1e-3; 0 / 10,000 undetected faults.",
+      "name": "H0 Escalating Mirror Energy & Safety",
+      "verdict": "PASS"
+    },
+    {
+      "gate": "<= 0.5x of 5-way mirror energy on K=4,N=8 and K=8,N=12 coded integer/ternary GEMM with 0 / 10,000 undetected corruptions.",
+      "id": "CRAID-F2",
+      "measured": "K=4,N=8: 0.400391x of 5-way; K=8,N=12: 0.300586x of 5-way; 0 / 10,000 corruptions missed.",
+      "name": "H1 MDS Coded Parity Energy & Byzantine Recovery",
+      "verdict": "PASS"
+    },
+    {
+      "gate": "Fixed-vector ABFT suffers false accepts on nullspace-forged matrices while 2f+1 secret-seed Freivalds catches 10,000 / 10,000 at < 1.2x single-run energy.",
+      "id": "CRAID-F3",
+      "measured": "Fixed ABFT: 10000/10,000 false accepts (100%); Secret Freivalds: 10000/10,000 caught at 1.005662x (n=4096) / 1.031297x (n=512).",
+      "name": "H2 Secret-Seed Freivalds vs Forged Huang-Abraham ABFT",
+      "verdict": "PASS"
+    },
+    {
+      "gate": "LP saves > 15% energy vs equal-split under tight deadline D, beats min-bound throughput, and assigns 0 remote stripes under loose deadline.",
+      "id": "CRAID-F4",
+      "measured": "45.0164% energy saved (canonical D=14s), 44.8331% mean across 10,000 tight deadlines, 2.5348x throughput vs equal-split min-bound.",
+      "name": "H3 Capability-Sized LP Striping & Link Cliff Diagnosis",
+      "verdict": "PASS"
+    },
+    {
+      "gate": "Single-chip 1.5x / 0.667x perturbation swings N=1 by >= 30% while N=3 and N=5 pools obey 1 + 0.5/N (+16.67% / +10.00%) with 100% golden digest invariance.",
+      "id": "CRAID-F5",
+      "measured": "N=1: +50.0% / -33.3%; N=3: +16.669% / -11.1127%; N=5: +9.9988% / -6.6658%; 10,000/10,000 bit-exact digests.",
+      "name": "H4 1.5x Single-Chip Swap Shield",
+      "verdict": "PASS"
+    },
+    {
+      "gate": "7-step policy compiler sets parity_eligible = false on 10,000 / 10,000 branchy commit/parser kernels where linear parity fails.",
+      "id": "CRAID-F6",
+      "measured": "0 / 10,000 misroutes (100% parity_eligible = false); 10,000 / 10,000 forced linear parity checks failed as predicted.",
+      "name": "Negative Control: Branchy Kernel Parity Exclusion",
+      "verdict": "PASS"
+    }
+  ],
+  "master_seed": 20261203,
+  "pinned_date": "2026-12-03",
+  "schema": "openie.computational_raid.falsifiers.v1",
+  "trials_per_hypothesis": 10000
+}

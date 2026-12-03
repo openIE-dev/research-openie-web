@@ -1,0 +1,27 @@
+{
+  "adversarial_trials": 10000,
+  "checks_2f_plus_1": 5,
+  "energy_overhead_at_p_fault_1e_3": {
+    "m3_ultra_n4096_single_tile_reported_j": 18.662563,
+    "m3_ultra_n4096_verify_first_expected_reported_j": 18.768232,
+    "n4096_energy_multiplier": 1.005662,
+    "n512_energy_multiplier": 1.031297,
+    "p_fault": 0.001,
+    "vs_5way_mirror_savings_n4096_pct": 79.8868
+  },
+  "field": "GF(2^61 - 1)",
+  "gate_passed": true,
+  "huang_abraham_fixed_checksum": {
+    "detections": 0,
+    "false_accept_rate_pct": 100.0,
+    "false_accepts": 10000
+  },
+  "hypothesis": "H2: Verify-First (Post-commit secret-seed Freivalds check A(Br) = Cr mod (2^61 - 1) catches 100% of adversarial ABFT-nullspace corruptions where fixed-vector Huang-Abraham ABFT suffers 100% false acceptance, at ~1.01x << 1.2x single-run energy).",
+  "schema": "openie.computational_raid.h2_freivalds_verify_first.v1",
+  "secret_seed_freivalds_5check": {
+    "detection_rate_pct": 100.0,
+    "detections": 10000,
+    "false_accepts": 0
+  },
+  "theoretical_false_accept_bound": "(2^61 - 1)^(-5) = 1.53e-92"
+}

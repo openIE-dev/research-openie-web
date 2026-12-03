@@ -301,6 +301,8 @@ let marker = null;
 let manifest = null;
 let dict = null;
 let home = null;
+let loadedBase = null;
+let activeDevice = 'wasm';
 const styles = new Map();
 
 async function modelDir(base, create) {
@@ -364,14 +366,14 @@ async function status(base) {
   const dir = await modelDir(base, false);
   if (dir && (await readJson(dir, 'ok.json'))) {
     const m = await readJson(dir, 'manifest.json');
-    if (m) return { type: 'status', state: 'ready', done: m.bytes, total: m.bytes, gpu };
+    if (m) return { type: 'status', base, state: 'ready', done: m.bytes, total: m.bytes, gpu };
   }
   const r = await fetch(`${base}manifest.json`);
   if (!r.ok) throw new Error(`manifest HTTP ${r.status}`);
   const m = await r.json();
   const have = new Set(dir ? ((await readJson(dir, 'parts.json')) ?? []) : []);
   const done = filesOf(m).filter((p) => have.has(p.sha256)).reduce((s, p) => s + p.bytes, 0);
-  return { type: 'status', state: done ? 'partial' : 'absent', done, total: m.bytes, gpu };
+  return { type: 'status', base, state: done ? 'partial' : 'absent', done, total: m.bytes, gpu };
 }
 
 async function download(base) {
@@ -390,18 +392,32 @@ async function download(base) {
       await writeFile(dir, 'parts.json', textEnc(JSON.stringify([...have])));
     }
     done += p.bytes;
-    post({ type: 'progress', done, total: m.bytes });
+    post({ type: 'progress', base, done, total: m.bytes });
   }
   await writeFile(dir, 'manifest.json', textEnc(JSON.stringify(m)));
   await writeFile(dir, 'ok.json', textEnc(JSON.stringify({ model: m.model, bytes: m.bytes })));
-  post({ type: 'downloaded', bytes: m.bytes });
+  post({ type: 'downloaded', base, bytes: m.bytes });
 }
 
-async function load(base, vendor) {
+async function load(base, vendor, fallbackBase) {
   const t0 = performance.now();
   const jspi = typeof WebAssembly.Suspending === 'function';
-  if (kokoro && marker && manifest) {
-    return { type: 'loaded', ms: 0, voices: manifest.voices.map(({ id, name, lang }) => ({ id, name, lang })) };
+  if (kokoro && marker && manifest && loadedBase === base) {
+    return {
+      type: 'loaded',
+      base,
+      ms: 0,
+      device: activeDevice,
+      model: manifest.model,
+      voices: manifest.voices.map(({ id, name, lang }) => ({ id, name, lang })),
+    };
+  }
+  if (kokoro || marker) {
+    await kokoro?.release?.().catch(() => {});
+    await marker?.release?.().catch(() => {});
+    kokoro = null;
+    marker = null;
+    styles.clear();
   }
   if (!ort) {
     const runtime = await import(`${vendor}${jspi ? 'ort.jspi.bundle.min.mjs' : 'ort.webgpu.bundle.min.mjs'}`);
@@ -414,30 +430,96 @@ async function load(base, vendor) {
   const m = dir && (await readJson(dir, 'ok.json')) ? await readJson(dir, 'manifest.json') : null;
   if (!m) throw new Error('Kokoro voice pack not downloaded in OPFS yet');
 
+  const isInt8 = /int8/i.test(base) || /int8/i.test(m.model || '');
   const urls = [];
   try {
-    const adapter = navigator.gpu && (await navigator.gpu.requestAdapter());
-    const useGpu = !!adapter;
-    let epList = ['wasm'];
-    if (useGpu) {
-      const requiredLimits = {};
-      for (const k in adapter.limits) if (typeof adapter.limits[k] === 'number') requiredLimits[k] = adapter.limits[k];
-      gpuDevice = await adapter.requestDevice({ requiredFeatures: [...adapter.features], requiredLimits }).catch(() => adapter.requestDevice());
-      epList = [{ name: 'webgpu', device: gpuDevice }];
-    }
-    const opts = { executionProviders: epList, graphOptimizationLevel: 'all', logSeverityLevel: 3 };
     const externalData = [];
     for (const d of m.data) {
       const u = URL.createObjectURL(await (await dir.getFileHandle(d.file)).getFile());
       urls.push(u);
       externalData.push({ path: d.name, data: u });
     }
-    kokoro = await ort.InferenceSession.create(await bytesOf(dir, m.graph.file), { ...opts, externalData });
-    marker = await ort.InferenceSession.create(await bytesOf(dir, m.marker.file), opts);
+    const graphBytes = await bytesOf(dir, m.graph.file);
+    const markerBytes = await bytesOf(dir, m.marker.file);
+
+    if (isInt8) {
+      const wasmOpts = {
+        executionProviders: ['wasm'],
+        graphOptimizationLevel: 'all',
+        enableCpuMemArena: false,
+        logSeverityLevel: 3,
+      };
+      kokoro = await ort.InferenceSession.create(graphBytes, { ...wasmOpts, externalData });
+      marker = await ort.InferenceSession.create(markerBytes, wasmOpts);
+      activeDevice = 'wasm-int8';
+    } else {
+      try {
+        const adapter = navigator.gpu && (await navigator.gpu.requestAdapter());
+        if (!adapter) throw new Error('WebGPU adapter unavailable');
+        const requiredLimits = {};
+        for (const k in adapter.limits) if (typeof adapter.limits[k] === 'number') requiredLimits[k] = adapter.limits[k];
+        gpuDevice = await adapter
+          .requestDevice({ requiredFeatures: [...adapter.features], requiredLimits })
+          .catch(() => adapter.requestDevice());
+        if (!gpuDevice) throw new Error('WebGPU requestDevice failed');
+        const gpuOpts = {
+          executionProviders: [{ name: 'webgpu', device: gpuDevice }],
+          graphOptimizationLevel: 'all',
+          logSeverityLevel: 3,
+        };
+        kokoro = await ort.InferenceSession.create(graphBytes, { ...gpuOpts, externalData });
+        marker = await ort.InferenceSession.create(markerBytes, gpuOpts);
+        activeDevice = 'webgpu-fp32';
+      } catch (gpuErr) {
+        await kokoro?.release?.().catch(() => {});
+        await marker?.release?.().catch(() => {});
+        kokoro = null;
+        marker = null;
+        const int8Base = fallbackBase || base.replace(/kokoro-v1-[^/]+\/?$/, 'kokoro-v1-int8/');
+        if (int8Base && int8Base !== base) {
+          post({
+            type: 'warning',
+            state: 'fallback-int8',
+            code: 'WEBGPU_FALLBACK_INT8',
+            message: `WebGPU unavailable (${String(gpuErr?.message || gpuErr)}) — falling back to Kokoro-82M INT8 WASM.`,
+          });
+          const int8Dir = await modelDir(int8Base, false);
+          if (!(int8Dir && (await readJson(int8Dir, 'ok.json')))) {
+            try {
+              await download(int8Base);
+            } catch {
+              // Offline fallback: run already-cached FP32 pack on WASM below
+            }
+          }
+          const readyInt8Dir = await modelDir(int8Base, false);
+          if (readyInt8Dir && (await readJson(readyInt8Dir, 'ok.json'))) {
+            return await load(int8Base, vendor, null);
+          }
+        }
+        const wasmOpts = {
+          executionProviders: ['wasm'],
+          graphOptimizationLevel: 'all',
+          enableCpuMemArena: false,
+          logSeverityLevel: 3,
+        };
+        kokoro = await ort.InferenceSession.create(graphBytes, { ...wasmOpts, externalData });
+        marker = await ort.InferenceSession.create(markerBytes, wasmOpts);
+        activeDevice = 'wasm-fp32';
+      }
+    }
+
     dict = parseDict(new TextDecoder().decode(await bytesOf(dir, m.dict.file)));
     manifest = m;
     home = dir;
-    return { type: 'loaded', ms: Math.round(performance.now() - t0), voices: m.voices.map(({ id, name, lang }) => ({ id, name, lang })) };
+    loadedBase = base;
+    return {
+      type: 'loaded',
+      base,
+      ms: Math.round(performance.now() - t0),
+      device: activeDevice,
+      model: m.model,
+      voices: m.voices.map(({ id, name, lang }) => ({ id, name, lang })),
+    };
   } finally {
     for (const u of urls) URL.revokeObjectURL(u);
   }
@@ -477,10 +559,17 @@ async function encodeMark(mag, frames) {
 }
 
 async function say(id, line, speedIn, voice) {
-  if (!ort || !kokoro || !marker || !manifest || !dict) throw new Error('Kokoro WebGPU voice not loaded');
+  if (!ort || !kokoro || !marker || !manifest || !dict) throw new Error('Kokoro voice session not loaded');
   const t0 = performance.now();
+  const rawLine = String(line ?? '').trim();
+  if (rawLine && !/[A-Za-z0-9]/.test(rawLine) && /[^\s\p{P}\p{S}]/u.test(rawLine)) {
+    const message =
+      'Sovereign local Kokoro-82M v1.0 synthesizes Latin/English text only; switch to Studio Live 24 kHz S2S for native non-Latin speech.';
+    post({ type: 'warning', id, state: 'unsupported-script', code: 'NON_LATIN_UNSUPPORTED', message });
+    return post({ type: 'said', id, pcm: new Float32Array(0), sampleRate: MARK_RATE, ms: 0, warning: message });
+  }
   const speed = Math.min(Math.max(Number(speedIn) || 1.04, 0.75), 1.35);
-  const parts = chunks(toKokoro(textToIpa(line, dict), manifest.vocab));
+  const parts = chunks(toKokoro(textToIpa(rawLine, dict), manifest.vocab));
   if (!parts.length) {
     return post({ type: 'said', id, pcm: new Float32Array(0), sampleRate: MARK_RATE, ms: 0 });
   }
@@ -503,7 +592,7 @@ self.onmessage = (e) => {
     try {
       if (m.type === 'status') post(await status(m.base));
       else if (m.type === 'download') await download(m.base);
-      else if (m.type === 'load') post(await load(m.base, m.vendor));
+      else if (m.type === 'load') post(await load(m.base, m.vendor, m.fallbackBase));
       else if (m.type === 'say') await say(m.id, m.text, m.speed, m.voice);
     } catch (err) {
       post({ type: 'error', id: m.id, message: String(err?.message || err) });

@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:13.845
+Erstens bestehen siebenunddreißig isolierte Schutzdomänen und drei virtuelle Maschinen unter seL4 12 von 12 Kaltstarts mit 22 schreibfreien passiven Gattern und 128 auf die exakte Ganzzahl erhaltenen Mikrojoule.
+
+2
+00:00:14.185 --> 00:00:31.596
+Zweitens stimmen auf dem Qualcomm QCM6490 sechs verschiedene On-Chip-Engines – ARM-Kerne, Hexagon-Vektor-DSP, neuronale QNN-Container und Skalarprodukt-Shader der Adreno GPU – ohne jegliche Bit-Abweichung innerhalb post-quanten-fähiger Einzelpaket-Ascon-Tunnel überein.
+
+3
+00:00:31.936 --> 00:00:49.880
+Drittens versorgt auf Alif Ensemble E7-Silizium eine Drei-Epochen-AES-128-Flash-Schlüsselrotation zwei neuronale Ethos-U55-Kerne gleichzeitig in 432 Zyklen mit Hardware-Nanosekunden-Zeitstempeln nach IEEE 1588 und 144 Lean 4.36-Theoremen.

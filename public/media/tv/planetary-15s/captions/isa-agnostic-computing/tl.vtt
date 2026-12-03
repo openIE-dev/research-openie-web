@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:11.775
+Una, labing-isang na-compile na binary na sumasaklaw sa 32-bit at 64-bit na lapad ng salita pati little-endian at big-endian na ayos ng byte ang nagtatatak ng eksaktong parehong 256-bit cryptographic digest nang walang bit drift.
+
+2
+00:00:12.115 --> 00:00:25.891
+Pangalawa, sa 100 porsiyentong ligtas na Rust nang walang vendor C library, naglalabas ang RISC-V RVA23 ng 632 native na vector at bit-manipulation instruction kasabay ng LoongArch64, OpenPOWER, IBM Z, at OpenSPARC V9.
+
+3
+00:00:26.231 --> 00:00:36.866
+Pangatlo, ang mga Gosset lattice matrix product, 10,000-bit hyperdimensional lookup, at Merkle weight bundle ay nananatiling byte-identical sa lahat ng labing-isang CPU target at labing-apat na pandaigdigang pamilya ng accelerator.

@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:12.803
+Zaprvé, běžné modely kódu plýtvají kapacitou na hádání názvů proměnných a interpunkce, zatímco kanonická poziční struktura mapuje ekvivalentní kód v jazycích Rust, Python a C do naprosto stejného bodu.
+
+2
+00:00:13.143 --> 00:00:28.202
+Zadruhé, napříč čtyřmi federovanými stroji si modely světa zachovávající rozptyl udržují téměř plnou čtyřiadvacetirozměrnou hodnost a syntetizují všech devadesát šest neviděných programů s nulovým počtem uniklých chyb a pětitisícinásobnou úsporou vyhledávání.
+
+3
+00:00:28.542 --> 00:00:40.362
+Zatřetí, zkontrolované programy spouštějí 94,4 procenta operací standardní knihovny přímo v paměti a navádějí 500hertzový simulovaný robotický aktuátor s přesností na půl milimetru.

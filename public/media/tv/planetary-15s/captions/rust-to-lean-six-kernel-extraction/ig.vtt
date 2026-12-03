@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:12.197
+Nke mbụ, kama iji aka dee ụdị mgbakọ na mwepụ dị iche nke nwere ike ịpụ n'ezi koodu, Inria Charon na Aeneas na-atụgharị ezigbo koodu etiti nke ihe nchịkọta no-std Rust gaa na Lean 4 n'enweghị iwu ọ bụla zoro ezo.
+
+2
+00:00:12.537 --> 00:00:24.427
+Nke abụọ, a na-eji igwe enyocha kernel Rust asaa niile ewepụtara maka enweghị ụjọ ọ bụla, nchekwa megide njupụta ọnụọgụ zuru ezu, na nhazi mgbakọ na mwepụ kpọmkwem tinyere ọmụmaatụ megidere ebe ókè mebiri.
+
+3
+00:00:24.767 --> 00:00:38.429
+Nke atọ, a na-emegharị okwu akaebe ọ bụla site na mmalite gafee ihe nyocha isii nọọrọ onwe ha—Lean paranoid, lean4lean, nanoda, con-leche, con-ron, na Lean default—n'ofe nkwupụta karịrị 58,600.

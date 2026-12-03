@@ -1,0 +1,63 @@
+{
+  "f1_non_colluding_compare2_escalate3": {
+    "mean_replicas": 2.0022,
+    "savings_vs_4way_bft_pct": 49.945,
+    "savings_vs_always3_pct": 33.26,
+    "trials": 10000,
+    "undetected_faults": 0
+  },
+  "f2_byzantine_regimes": [
+    {
+      "adversarial_f2_collusion_rate": 0.0,
+      "always_5_energy_multiplier": 5.0,
+      "escalation_rate": 0.0026,
+      "escalations_triggered": 26,
+      "heterogeneous_always_5_j_per_op": 4.412631,
+      "heterogeneous_energy_reduction_pct": 72.894,
+      "heterogeneous_mean_j_per_op": 1.196088,
+      "homogeneous_energy_reduction_pct": 39.896,
+      "homogeneous_mean_energy_multiplier": 3.0052,
+      "p_node_fault": 0.001,
+      "regime": "nominal_sdc_p_1e_3",
+      "resolved_exact_count": 10000,
+      "trials": 10000,
+      "undetected_faults": 0
+    },
+    {
+      "adversarial_f2_collusion_rate": 0.0,
+      "always_5_energy_multiplier": 5.0,
+      "escalation_rate": 0.0281,
+      "escalations_triggered": 281,
+      "heterogeneous_always_5_j_per_op": 4.412631,
+      "heterogeneous_energy_reduction_pct": 71.0304,
+      "heterogeneous_mean_j_per_op": 1.278323,
+      "homogeneous_energy_reduction_pct": 38.876,
+      "homogeneous_mean_energy_multiplier": 3.0562,
+      "p_node_fault": 0.01,
+      "regime": "elevated_fault_p_1e_2",
+      "resolved_exact_count": 10000,
+      "trials": 10000,
+      "undetected_faults": 0
+    },
+    {
+      "adversarial_f2_collusion_rate": 0.05,
+      "always_5_energy_multiplier": 5.0,
+      "escalation_rate": 0.0765,
+      "escalations_triggered": 765,
+      "heterogeneous_always_5_j_per_op": 4.412631,
+      "heterogeneous_energy_reduction_pct": 67.4931,
+      "heterogeneous_mean_j_per_op": 1.43441,
+      "homogeneous_energy_reduction_pct": 36.94,
+      "homogeneous_mean_energy_multiplier": 3.153,
+      "p_node_fault": 0.01,
+      "regime": "hostile_mixed_f2_collusion_5pct",
+      "resolved_exact_count": 10000,
+      "trials": 10000,
+      "undetected_faults": 0
+    }
+  ],
+  "gate_passed": true,
+  "hypothesis": "H0: Escalating Mirror (Compare-3 escalating to 3-of-5 on mismatch achieves >= 35% energy reduction vs Always-5 with 0 undetected faults under f <= 2 Byzantine collusion).",
+  "pigeonhole_safety_invariant": "Among any 3 independent vendor nodes under <= 2 pool faults, at least 1 of the 3 is honest; unanimous 3-way agreement therefore implies exact ground truth without false acceptance.",
+  "schema": "openie.computational_raid.h0_escalating_mirror.v1"
+}

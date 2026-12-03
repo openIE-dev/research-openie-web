@@ -1,0 +1,47 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import AboutPlainLead from '../../components/AboutPlainLead.astro';
+---
+
+<Layout
+  title="Computational RAID for Liquid Silicon: Capability-Sandboxed Striping, Escalating Quorums, Coded Linear Algebra, and Thermodynamic Scheme Selection Across Heterogeneous Hardware"
+  description="About: Computational RAID for Liquid Silicon. Live 3-vendor bit-exact execution across Apple M3 Ultra, AMD Zen 5, and Intel Raptor Lake paired with escalating quorums, Lagrange coded GEMM, secret-seed Freivalds verification, and LP deadline striping."
+>
+  <section class="px-6 md:px-10 pt-16 md:pt-24 pb-20 max-w-3xl mx-auto">
+    <p class="section-label mb-4">Research paper · about</p>
+    <h1 class="text-3xl md:text-5xl font-bold text-brand-white tracking-tight">
+      Computational RAID for Liquid Silicon: Capability-Sandboxed Striping, Escalating Quorums, Coded Linear Algebra, and Thermodynamic Scheme Selection Across Heterogeneous Hardware
+    </h1>
+    <AboutPlainLead id="computational-raid-liquid-silicon" />
+    <p class="mt-6 font-body text-base text-brand-slate leading-relaxed">
+      Companion to <a href="/papers/liquid-silicon/" class="text-brand-amber hover:underline">From Virtual Silicon to Liquid Silicon</a> and <a href="/papers/liquid-language/" class="text-brand-cyan hover:underline">Liquid Language (LIQB1)</a>. Hardware stays with whoever owns it; capability-wrapped sandboxes are scheduled across heterogeneous chips without trusting peak <code>TOPS</code> marketing or paying a static <code>5&times;</code> replication tax. Live execution across <code>Apple M3 Ultra</code> (<code>ARM64</code>), <code>AMD Ryzen AI Max+ 395</code> (<code>Zen 5</code>), and <code>Intel Core i9-13900H</code> (<code>Raptor Lake</code>) proves <code>100%</code> bit-identical <code>SHA-256</code> and <code>BLAKE3</code> digests across five workloads while verifying <code>7 / 7</code> <code>10,000</code>-trial Computational RAID falsifiers in <code>ucb-silicon</code> v2.3.0.
+    </p>
+
+    <div class="mt-8 glass-card p-6">
+      <p class="font-mono text-[10px] tracking-[2px] uppercase text-brand-gray mb-3">In plain words</p>
+      <ol class="list-decimal pl-5 space-y-2 font-body text-sm text-brand-slate leading-relaxed">
+        <li>Apple, AMD, and Intel processors produce the exact same cryptographic answer bit-for-bit on integer and Mill-core math—yet which chip uses fewer joules flips completely depending on workload shape, proving peak <code>TOPS</code> is a broken yardstick.</li>
+        <li>Escalating <code>3-to-5</code> quorums cut heterogeneous energy by <code>72.89%</code>, Lagrange/Reed-Solomon coded matrix math heals two-vendor faults at <code>0.30&times;&ndash;0.40&times;</code> of five-way energy, and post-commit secret-seed Freivalds checks catch <code>10,000 / 10,000</code> forged checksums at <code>1.0057&times;</code> energy.</li>
+        <li>Capability-sized linear programming respects the <code>250&times;</code> bandwidth cliff between on-package memory and Thunderbolt/network links, striping remotely only when deadlines require it (<code>-45.02%</code> energy, <code>2.535&times;</code> speedup).</li>
+      </ol>
+    </div>
+
+    <div class="mt-10 flex flex-wrap gap-3">
+      <a href="/papers/computational-raid-liquid-silicon/" class="inline-flex font-mono text-xs text-brand-dark bg-brand-amber px-4 py-2.5 rounded-md no-underline hover:bg-brand-gold transition-colors">
+        Read → /papers/computational-raid-liquid-silicon/
+      </a>
+      <a href="/papers/liquid-silicon/" class="inline-flex font-mono text-xs text-emerald-300 border border-emerald-400/40 px-4 py-2.5 rounded-md no-underline hover:bg-emerald-500/10 transition-colors">
+        Companion → /papers/liquid-silicon/
+      </a>
+      <a href="/data/liquid-raid/manifest.json" class="inline-flex font-mono text-xs text-brand-cyan border border-brand-cyan/40 px-4 py-2.5 rounded-md no-underline hover:bg-brand-cyan/10 transition-colors">
+        Explore Receipts →
+      </a>
+      <a href="/pdfs/computational-raid-liquid-silicon.pdf" class="inline-flex font-mono text-xs text-brand-amber border border-brand-amber/40 px-4 py-2.5 rounded-md no-underline hover:bg-brand-amber/10 transition-colors" download>
+        Download PDF
+      </a>
+      <a href="/" class="inline-flex font-mono text-xs text-brand-slate border border-brand-border px-4 py-2.5 rounded-md no-underline hover:text-brand-white transition-colors">
+        ← Catalog
+      </a>
+    </div>
+  </section>
+</Layout>

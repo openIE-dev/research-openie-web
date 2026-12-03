@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:13.845
+Na farko, yankunan kariya guda talatin da bakwai da aka ware da na'urori masu kama-da-wane guda uku a ƙarƙashin seL4 sun tsallake sake kunnawa daga sanyi 12 cikin 12 tare da ƙofofi marasa rubutu 22 da makamashin microjoule 128 da aka kiyaye zuwa cikakken lamba.
+
+2
+00:00:14.185 --> 00:00:31.596
+Na biyu, a kan Qualcomm QCM6490, injina shida daban-daban a kan guntu—cibiyoyin ARM, Hexagon vector DSP, kwantenonin jijiyoyi na QNN, da manhajojin dot-product na Adreno GPU—suna cimma matsaya ba tare da karkacewar bit ko ɗaya ba a cikin hanyoyin Ascon mai fakiti ɗaya da ke shirye don bayan-kwantam.
+
+3
+00:00:31.936 --> 00:00:49.880
+Na uku, a kan sinadarin silicon na Alif Ensemble E7, juyawar maɓallin flash na AES-128 mai matakai uku yana ciyar da cibiyoyin jijiyoyi biyu na Ethos-U55 a lokaci guda cikin zagaye 432 tare da tambarin lokaci na nanosecond na IEEE 1588 da ka'idojin Lean 4.36 guda 144.

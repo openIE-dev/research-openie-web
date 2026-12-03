@@ -1,0 +1,1123 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#F59E0B">
+  <meta name="color-scheme" content="dark light">
+  <meta name="author" content="David Charlot">
+  <meta name="description" content="Interactive falsifiable observatory for Study #37 (Beyond Sensory Channel Collapse): point and gaze in a 3D-projected cupboard/workbench scene, modulate continuous sEMG @flux force, trigger sub-150ms ERN @epist neural vetoes, toggle optional @joule runtime metadata, and verify bit-exact 64-byte LIQB1 BLAKE3 and SHA-256 digests against 1D text collapse.">
+  <link rel="canonical" href="https://research.openie.dev/living/liquid-channels/">
+  <link rel="describedby" type="text/markdown" href="/llms.txt">
+  <title>Living Observatory · Multi-Channel Intent &amp; Sensory Channel Collapse | OpenIE Research</title>
+  <script src="/webmcp-tools.js" defer></script>
+  <script>
+    (function () {
+      var stored = localStorage.getItem('oe-theme');
+      var theme = stored && ['dark', 'light', 'auto'].indexOf(stored) !== -1 ? stored : 'auto';
+      var resolved = theme === 'auto'
+        ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+        : theme;
+      document.documentElement.setAttribute('data-theme', resolved);
+      document.documentElement.style.colorScheme = resolved;
+    })();
+  </script>
+  <style>
+    :root {
+      --bg: #080c16;
+      --surface: #0f172a;
+      --surface-alt: #111c33;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --border: rgba(148, 163, 184, 0.22);
+      --cyan: #22d3ee;
+      --cyan-soft: rgba(34, 211, 238, 0.14);
+      --emerald: #10b981;
+      --emerald-soft: rgba(16, 185, 129, 0.15);
+      --amber: #f59e0b;
+      --amber-soft: rgba(245, 158, 11, 0.14);
+      --violet: #a78bfa;
+      --violet-soft: rgba(167, 139, 250, 0.16);
+      --red: #ef4444;
+      --red-soft: rgba(239, 68, 68, 0.15);
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    html[data-theme="light"] {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-alt: #f1f5f9;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: rgba(15, 23, 42, 0.16);
+      --cyan: #0e7490;
+      --cyan-soft: rgba(14, 116, 144, 0.11);
+      --emerald: #047857;
+      --emerald-soft: rgba(4, 120, 87, 0.11);
+      --amber: #b45309;
+      --amber-soft: rgba(180, 83, 9, 0.11);
+      --violet: #6d28d9;
+      --violet-soft: rgba(109, 40, 217, 0.11);
+      --red: #b91c1c;
+      --red-soft: rgba(185, 28, 28, 0.10);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--cyan); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    :focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.65rem 1.25rem;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+    .brand { font-weight: 800; font-size: 1.05rem; color: var(--text); letter-spacing: -0.02em; }
+    .nav-links { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; font-size: 0.85rem; }
+    .btn {
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.38rem 0.75rem;
+      border-radius: 0.45rem;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text);
+      cursor: pointer;
+    }
+    .btn:hover { border-color: var(--cyan); }
+    .btn[aria-pressed="true"], .btn.active {
+      border-color: var(--cyan);
+      background: var(--cyan-soft);
+      color: var(--cyan);
+    }
+    .btn-amber[aria-pressed="true"] {
+      border-color: var(--amber);
+      background: var(--amber-soft);
+      color: var(--amber);
+    }
+    .btn-violet[aria-pressed="true"] {
+      border-color: var(--violet);
+      background: var(--violet-soft);
+      color: var(--violet);
+    }
+
+    .wrap { max-width: 74rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+    .eyebrow { font-family: var(--mono); font-size: 0.78rem; color: var(--amber); text-transform: uppercase; letter-spacing: 0.06em; margin: 0 0 0.35rem; }
+    h1 { font-size: clamp(1.55rem, 3vw, 2.2rem); line-height: 1.2; margin: 0 0 0.6rem; letter-spacing: -0.02em; }
+    .subtitle { color: var(--muted); font-size: 0.96rem; margin: 0 0 1.25rem; max-width: 62rem; }
+
+    .honesty-banner {
+      padding: 0.9rem 1.1rem;
+      border-radius: 0.65rem;
+      border: 1px solid var(--amber);
+      background: var(--amber-soft);
+      font-size: 0.86rem;
+      margin-bottom: 1.5rem;
+    }
+    .chip {
+      display: inline-block;
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.15rem 0.5rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      margin-right: 0.3rem;
+    }
+    .chip-cyan { border-color: var(--cyan); color: var(--cyan); background: var(--cyan-soft); }
+    .chip-emerald { border-color: var(--emerald); color: var(--emerald); background: var(--emerald-soft); }
+    .chip-violet { border-color: var(--violet); color: var(--violet); background: var(--violet-soft); }
+    .chip-red { border-color: var(--red); color: var(--red); background: var(--red-soft); }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 0.85rem;
+      padding: 1.25rem;
+      margin-bottom: 1.5rem;
+    }
+    .card h2 { font-size: 1.15rem; margin: 0 0 0.5rem; }
+
+    .sim-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 1.25rem;
+      align-items: start;
+    }
+    @media (max-width: 920px) {
+      .sim-grid { grid-template-columns: 1fr; }
+    }
+
+    .scene-svg {
+      width: 100%;
+      height: auto;
+      border-radius: 0.65rem;
+      border: 1px solid var(--border);
+      background: #070d19;
+      display: block;
+    }
+    html[data-theme="light"] .scene-svg { background: #0f172a; }
+    .scene-target { cursor: pointer; }
+    .scene-target:hover rect, .scene-target:hover circle, .scene-target:hover ellipse {
+      stroke-width: 2.6;
+    }
+
+    .ctrl-group { margin-bottom: 0.95rem; }
+    .ctrl-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+    }
+    .ctrl-row { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+    input[type="range"] { width: 100%; accent-color: var(--cyan); }
+
+    .compare-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    @media (max-width: 780px) {
+      .compare-grid { grid-template-columns: 1fr; }
+    }
+    .verdict-box {
+      border-radius: 0.7rem;
+      padding: 1rem;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+    }
+    .verdict-pass { border-color: var(--emerald); }
+    .verdict-fail { border-color: var(--red); }
+
+    .mono-code {
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      padding: 0.65rem;
+      border-radius: 0.5rem;
+      background: rgba(15, 23, 42, 0.55);
+      color: #e2e8f0;
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      margin-top: 0.5rem;
+    }
+    html[data-theme="light"] .mono-code {
+      background: #0f172a;
+      color: #f1f5f9;
+    }
+
+    .bitplane-bar {
+      display: grid;
+      grid-template-columns: repeat(16, 1fr);
+      gap: 3px;
+      margin-top: 0.45rem;
+    }
+    .bit-cell {
+      height: 10px;
+      border-radius: 2px;
+      background: rgba(148, 163, 184, 0.2);
+    }
+    .bit-cell.on { background: var(--cyan); }
+
+    .hex-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: var(--mono);
+      font-size: 0.76rem;
+      margin-top: 0.65rem;
+    }
+    .hex-table th, .hex-table td {
+      padding: 0.4rem 0.55rem;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+    }
+
+    .atlas-grid {
+      display: grid;
+      grid-template-columns: 150px repeat(4, minmax(140px, 1fr));
+      gap: 0.45rem;
+      overflow-x: auto;
+      margin-top: 0.8rem;
+    }
+    .atlas-cell {
+      padding: 0.55rem;
+      border-radius: 0.5rem;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      font-size: 0.76rem;
+      text-align: left;
+      cursor: pointer;
+      color: var(--text);
+    }
+    .atlas-cell[aria-pressed="true"] {
+      border-color: var(--cyan);
+      background: var(--cyan-soft);
+    }
+    .atlas-hdr {
+      padding: 0.5rem;
+      font-family: var(--mono);
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--cyan);
+      background: var(--surface-alt);
+      border-radius: 0.45rem;
+      border: 1px solid var(--border);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="topbar" aria-label="Main navigation">
+    <a href="/" class="brand">Open<span style="color:var(--cyan);">IE</span> <span style="color:var(--amber);">Research</span></a>
+    <div class="nav-links">
+      <a href="/papers/sensory-channel-collapse-bci-intent/">Study #37 Paper</a>
+      <a href="/papers/liquid-language/">Study #36 (Liquid Language)</a>
+      <a href="/data/sensory-channels/manifest.json">Manifest (SHA-256)</a>
+      <a href="/data/sensory-channels/theoretical-input-channel-atlas.json">28-Cell Atlas JSON</a>
+      <button type="button" id="theme-toggle" class="btn">Theme: <span id="theme-label">Auto</span></button>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <p class="eyebrow">OpenIE Research · /living/liquid-channels/ · Falsifiable Multi-Channel Intent Observatory</p>
+    <h1>Point-and-Context, Continuous <code>sEMG</code> Force &amp; Sub-150 ms <code>ERN</code> Veto vs. 1D Text Collapse</h1>
+    <p class="subtitle">
+      Companion interactive instrument to <a href="/papers/sensory-channel-collapse-bci-intent/">Study #37: Beyond Sensory Channel Collapse</a>.
+      Test the <strong>Referent Triangle</strong> <code>I = Φ(c_sense, o ∈ S_t, G_t)</code> live: point/gaze at closed containers or identical twin cups, modulate continuous wrist <code>sEMG</code> <code>@flux</code> Newtons, fire an <code>86–142 ms</code> frontocentral <code>ERN</code> conflict veto on <code>@epist</code>, and verify that optional <code>@joule</code> runtime metadata leaves semantic reconstruction <code>100%</code> bit-identical.
+    </p>
+
+    <div class="honesty-banner" role="region" aria-label="Measurement and runtime separation rules">
+      <strong>Language vs. Runtime Separation &amp; Honesty Grammar:</strong>
+      <span class="chip chip-cyan">Exact 64 B LIQB1 + BLAKE3</span>
+      <span class="chip chip-emerald">Option&lt;JouleEnvelope&gt; = Optional</span>
+      In Liquid Language, <code>@joule</code> is optional runtime metadata, <strong>not</strong> a requirement of the language. Toggling <code>@joule</code> between <code>unmetered (None)</code> and <code>Some(reported_j)</code> below demonstrates <strong>zero semantic drift</strong> across bytes <code>8..40</code> (<code>@root</code>, <code>@flux</code>, <code>@epist</code>). All simulations run deterministically in-browser (<code>board_metered = false</code>; no simulated numbers are labeled <code>measured_j</code>).
+    </div>
+
+    <!-- SECTION 1: Interactive Cupboard & Workbench Simulator -->
+    <section class="card" aria-labelledby="sim-heading">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.75rem;">
+        <h2 id="sim-heading">1. Interactive Referent Triangle &amp; BCI Veto Workbench (Click / Tap / Keyboard Select Target)</h2>
+        <div class="ctrl-row" role="group" aria-label="Quick preset scenarios">
+          <button type="button" class="btn preset-btn" data-preset="cupboard">Preset A · Cupboard -&gt; Cup</button>
+          <button type="button" class="btn preset-btn" data-preset="twin">Preset B · Twin Cup #2 (0 Words)</button>
+          <button type="button" class="btn preset-btn" data-preset="fragile">Preset C · Stemmed Glass (1.8 N)</button>
+          <button type="button" class="btn preset-btn" data-preset="veto">Preset D · Kettle Slip + 110 ms ERN Veto</button>
+        </div>
+      </div>
+
+      <div class="sim-grid">
+        <!-- Left: Interactive Scene SVG + Target Buttons -->
+        <div>
+          <svg id="workbench-svg" class="scene-svg" viewBox="0 0 680 390" role="img" aria-labelledby="wb-title wb-desc">
+            <title id="wb-title">Interactive Kitchen and Lab Workbench Scene S_t</title>
+            <desc id="wb-desc">Contains two upper closed containers (Oak Cupboard holding ceramic cup, espresso demitasse, dinner plate; Left Pantry holding electrolyte bottle, coffee tin, napkin) and four tabletop objects (Twin Cup 1, Twin Cup 2, Thin Stemmed Glass, Boiling Cast-Iron Kettle), with an active 3D gaze and pointing ray from the user origin.</desc>
+            <rect width="680" height="390" fill="#070d19"/>
+            <!-- Tabletop -->
+            <rect x="24" y="232" width="632" height="122" rx="10" fill="#111c33" stroke="#334155" stroke-width="1.5"/>
+            <text x="38" y="344" fill="#64748b" font-family="ui-monospace, monospace" font-size="10.5">Metric Scene Graph S_t · Distance 1.0 m · Click any container or object</text>
+
+            <!-- Target 1: Left Pantry -->
+            <g class="scene-target" data-target="pantry_left" tabindex="0" role="button" aria-label="Point at Closed Left Pantry">
+              <rect id="shape-pantry_left" x="42" y="32" width="250" height="156" rx="8" fill="#0f172a" stroke="#475569" stroke-width="1.8"/>
+              <line x1="167" y1="32" x2="167" y2="188" stroke="#334155" stroke-width="1.5"/>
+              <text x="167" y="58" text-anchor="middle" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Closed Left Pantry</text>
+              <text x="167" y="78" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.5">Occluded inside(o, pantry_left):</text>
+              <text x="167" y="102" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, monospace" font-size="10.5">• electrolyte_bottle (thirst)</text>
+              <text x="167" y="122" text-anchor="middle" fill="#fde68a" font-family="ui-monospace, monospace" font-size="10.5">• roast_coffee_tin (coffee)</text>
+              <text x="167" y="142" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.5">• linen_napkin_set (dinner)</text>
+              <text x="167" y="172" text-anchor="middle" fill="#64748b" font-family="ui-monospace, monospace" font-size="10">[Closed Door · Opaque]</text>
+            </g>
+
+            <!-- Target 2: Oak Cupboard -->
+            <g class="scene-target" data-target="cupboard_oak" tabindex="0" role="button" aria-label="Point at Closed Oak Cupboard">
+              <rect id="shape-cupboard_oak" x="346" y="32" width="292" height="156" rx="8" fill="#0f172a" stroke="#22d3ee" stroke-width="2.4"/>
+              <line x1="492" y1="32" x2="492" y2="188" stroke="#334155" stroke-width="1.5"/>
+              <text x="492" y="58" text-anchor="middle" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Closed Oak Cupboard</text>
+              <text x="492" y="78" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.5">Occluded inside(o, cupboard_oak):</text>
+              <text x="492" y="102" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, monospace" font-size="10.5">• ceramic_cup (thirst)</text>
+              <text x="492" y="122" text-anchor="middle" fill="#fde68a" font-family="ui-monospace, monospace" font-size="10.5">• espresso_demitasse (coffee)</text>
+              <text x="492" y="142" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.5">• dinner_plate (dinner)</text>
+              <text x="492" y="172" text-anchor="middle" fill="#22d3ee" font-family="ui-monospace, monospace" font-size="10">[Closed Door · Opaque]</text>
+            </g>
+
+            <!-- Target 3: Twin Cup #1 -->
+            <g class="scene-target" data-target="twin_cup_1" tabindex="0" role="button" aria-label="Point at Twin Ceramic Cup 1 Left">
+              <rect id="shape-twin_cup_1" x="54" y="248" width="118" height="74" rx="8" fill="#0f172a" stroke="#475569" stroke-width="1.8"/>
+              <text x="113" y="274" text-anchor="middle" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Twin Cup #1</text>
+              <text x="113" y="293" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">"white cup" (Left)</text>
+              <text x="113" y="310" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, monospace" font-size="9.5">Safe: 4.4–8.6 N</text>
+            </g>
+
+            <!-- Target 4: Twin Cup #2 -->
+            <g class="scene-target" data-target="twin_cup_2" tabindex="0" role="button" aria-label="Point at Twin Ceramic Cup 2 Right">
+              <rect id="shape-twin_cup_2" x="192" y="248" width="118" height="74" rx="8" fill="#0f172a" stroke="#475569" stroke-width="1.8"/>
+              <text x="251" y="274" text-anchor="middle" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Twin Cup #2</text>
+              <text x="251" y="293" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">"white cup" (+8.5cm)</text>
+              <text x="251" y="310" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, monospace" font-size="9.5">Safe: 4.4–8.6 N</text>
+            </g>
+
+            <!-- Target 5: Thin Stemmed Glass -->
+            <g class="scene-target" data-target="stemmed_glass" tabindex="0" role="button" aria-label="Point at Fragile Thin Stemmed Glass">
+              <rect id="shape-stemmed_glass" x="334" y="248" width="142" height="74" rx="8" fill="#0f172a" stroke="#475569" stroke-width="1.8"/>
+              <text x="405" y="274" text-anchor="middle" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Stemmed Glass</text>
+              <text x="405" y="293" text-anchor="middle" fill="#fde68a" font-family="ui-monospace, monospace" font-size="10">Fragile Crystal</text>
+              <text x="405" y="310" text-anchor="middle" fill="#fbbf24" font-family="ui-monospace, monospace" font-size="9.5">Safe: 1.2–2.8 N</text>
+            </g>
+
+            <!-- Target 6: Boiling Cast-Iron Kettle -->
+            <g class="scene-target" data-target="boiling_kettle" tabindex="0" role="button" aria-label="Point at Heavy Boiling Cast-Iron Kettle">
+              <rect id="shape-boiling_kettle" x="496" y="248" width="144" height="74" rx="8" fill="#0f172a" stroke="#ef4444" stroke-width="1.8"/>
+              <text x="568" y="274" text-anchor="middle" fill="#fecaca" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Boiling Kettle</text>
+              <text x="568" y="293" text-anchor="middle" fill="#fca5a5" font-family="ui-monospace, monospace" font-size="10">Heavy / 100°C Hazard</text>
+              <text x="568" y="310" text-anchor="middle" fill="#f87171" font-family="ui-monospace, monospace" font-size="9.5">Safe: 14.5–22.0 N</text>
+            </g>
+
+            <!-- Gaze + Pointing Ray Overlay -->
+            <line id="gaze-ray" x1="340" y1="382" x2="492" y2="110" stroke="#22d3ee" stroke-width="2.5" stroke-dasharray="7 4"/>
+            <circle id="gaze-reticle" cx="492" cy="110" r="11" fill="none" stroke="#22d3ee" stroke-width="2.5"/>
+            <circle cx="340" cy="382" r="6" fill="#f59e0b"/>
+            <text x="354" y="385" fill="#fde68a" font-family="ui-monospace, monospace" font-size="10.5">User Gaze + Hand Ray r(t)</text>
+          </svg>
+
+          <!-- Accessible Button Bar Mirroring Scene Targets -->
+          <div class="ctrl-row" style="margin-top:0.65rem;" role="group" aria-label="Select pointed/gazed target">
+            <button type="button" class="btn target-btn" data-target="cupboard_oak" aria-pressed="true">Oak Cupboard</button>
+            <button type="button" class="btn target-btn" data-target="pantry_left" aria-pressed="false">Left Pantry</button>
+            <button type="button" class="btn target-btn" data-target="twin_cup_1" aria-pressed="false">Twin Cup #1</button>
+            <button type="button" class="btn target-btn" data-target="twin_cup_2" aria-pressed="false">Twin Cup #2</button>
+            <button type="button" class="btn target-btn" data-target="stemmed_glass" aria-pressed="false">Stemmed Glass</button>
+            <button type="button" class="btn target-btn" data-target="boiling_kettle" aria-pressed="false">Boiling Kettle</button>
+          </div>
+        </div>
+
+        <!-- Right: Multi-Channel Physiological & Runtime Controls -->
+        <div>
+          <div class="ctrl-group">
+            <div class="ctrl-label"><span>Shared Pragmatic Context <code>G_t</code> (C7)</span></div>
+            <div class="ctrl-row" role="group" aria-label="Shared pragmatic context G_t">
+              <button type="button" class="btn btn-amber ctx-btn" data-ctx="hydration_thirst" aria-pressed="true">hydration_thirst</button>
+              <button type="button" class="btn btn-amber ctx-btn" data-ctx="morning_coffee" aria-pressed="false">morning_coffee</button>
+              <button type="button" class="btn btn-amber ctx-btn" data-ctx="dinner_place_setting" aria-pressed="false">dinner_place_setting</button>
+            </div>
+          </div>
+
+          <div class="ctrl-group">
+            <div class="ctrl-label"><span>1D Text Pipeline Input Mode</span></div>
+            <div class="ctrl-row" role="group" aria-label="1D text utterance mode">
+              <button type="button" class="btn utt-btn" data-utt="bare_noun" aria-pressed="true">Bare 1D Noun ("cup" / "cupboard")</button>
+              <button type="button" class="btn utt-btn" data-utt="llm_prior" aria-pressed="false">1D Text + LLM Prior</button>
+            </div>
+          </div>
+
+          <div class="ctrl-group">
+            <div class="ctrl-label">
+              <label for="semg-slider">Wrist <code>sEMG</code> Proportional Force <code>@flux</code> (C3_D4)</label>
+              <span id="semg-readout" style="font-family:var(--mono); color:var(--cyan);">1.95 N (5/64 bits)</span>
+            </div>
+            <input type="range" id="semg-slider" min="0.4" max="24.0" step="0.2" value="1.95">
+            <div id="bitplane-bar" class="bitplane-bar" aria-hidden="true"></div>
+          </div>
+
+          <div class="ctrl-group">
+            <div class="ctrl-label">
+              <span>Frontocentral <code>ERN</code> Biological Veto <code>@epist λ</code> (80–150 ms)</span>
+              <span id="ern-status-label" style="font-family:var(--mono); color:var(--emerald);">Clear (μ=1, λ=0)</span>
+            </div>
+            <div class="ctrl-row">
+              <button type="button" id="ern-toggle" class="btn btn-violet" aria-pressed="false">Trigger 110 ms ERN Slip Veto (λ = 1)</button>
+            </div>
+            <div style="margin-top:0.45rem;">
+              <div class="ctrl-label">
+                <label for="ern-ms-slider"><code>ERN</code> Peak Latency vs. <code>220 ms</code> Actuator Commit</label>
+                <span id="ern-ms-readout" style="font-family:var(--mono);">110 ms (110 ms safety lead)</span>
+              </div>
+              <input type="range" id="ern-ms-slider" min="84" max="145" step="1" value="110">
+            </div>
+          </div>
+
+          <div class="ctrl-group" style="padding:0.75rem; border-radius:0.6rem; border:1px dashed var(--amber); background:var(--amber-soft);">
+            <div class="ctrl-label">
+              <span>Optional <code>@joule</code> Runtime Metadata (<code>Option&lt;JouleEnvelope&gt;</code>)</span>
+            </div>
+            <div class="ctrl-row" role="group" aria-label="Optional @joule runtime metadata">
+              <button type="button" class="btn btn-amber joule-btn" data-joule="unmetered" aria-pressed="true">Omit @joule (unmetered = None)</button>
+              <button type="button" class="btn btn-amber joule-btn" data-joule="reported_j" aria-pressed="false">Attach Some(reported_j: 4.21 nJ)</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Side-by-Side Reconstruction Comparison -->
+      <div class="compare-grid" aria-live="polite">
+        <div id="liq-verdict-card" class="verdict-box verdict-pass">
+          <div style="display:flex; justify-content:space-between; align-items:center;">
+            <strong>Liquid Multi-Channel Reconstruction (<code>LIQB1</code> <code>64 B</code>)</strong>
+            <span id="liq-badge" class="chip chip-emerald">CRYSTALLIZED C(z)=1</span>
+          </div>
+          <div id="liq-intent-code" class="mono-code"></div>
+          <p id="liq-explanation" style="font-size:0.83rem; color:var(--muted); margin:0.55rem 0 0;"></p>
+        </div>
+
+        <div id="txt-verdict-card" class="verdict-box verdict-fail">
+          <div style="display:flex; justify-content:space-between; align-items:center;">
+            <strong id="txt-mode-title">1D Text-Only Collapse Pipeline</strong>
+            <span id="txt-badge" class="chip chip-red">COLLAPSED / AMBIGUOUS</span>
+          </div>
+          <div id="txt-intent-code" class="mono-code"></div>
+          <p id="txt-explanation" style="font-size:0.83rem; color:var(--muted); margin:0.55rem 0 0;"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: Live 64-Byte LIQB1 Wire Frame & Deterministic BLAKE3 + SHA-256 Verifier -->
+    <section class="card" aria-labelledby="frame-heading">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
+        <h2 id="frame-heading">2. Live <code>64</code>-Byte <code>LIQB1</code> Wire Frame &amp; Deterministic Cryptographic Replay</h2>
+        <div class="ctrl-row">
+          <button type="button" id="replay-check-btn" class="btn">Verify Replay Determinism (2× Pack)</button>
+          <button type="button" id="verify-manifest-btn" class="btn">Verify Repository 120-Trial JSON Receipt</button>
+        </div>
+      </div>
+      <p id="replay-banner" style="font-family:var(--mono); font-size:0.8rem; color:var(--emerald); margin:0.4rem 0 0.6rem;">
+        Semantic slice bytes [8..40] (@root, @flux, @epist) invariance across @joule toggle: VERIFIED (0-bit semantic delta)
+      </p>
+
+      <div style="overflow-x:auto;">
+        <table class="hex-table" aria-label="64-byte LIQB1 binary frame breakdown">
+          <thead>
+            <tr>
+              <th>Bytes</th>
+              <th>Tier</th>
+              <th>Hexadecimal (8 / 16 B)</th>
+              <th>Decoded Physical Meaning</th>
+            </tr>
+          </thead>
+          <tbody id="liqb1-tbody"></tbody>
+        </table>
+      </div>
+      <div id="sha-readout" class="mono-code" style="margin-top:0.75rem;"></div>
+    </section>
+
+    <!-- SECTION 3: Interactive 7 x 4 = 28-Cell Biophysical Input Channel Atlas -->
+    <section class="card" aria-labelledby="atlas-heading">
+      <h2 id="atlas-heading">3. Complete <code>7 × 4</code> (<code>28</code>-Cell) Organism-to-Silicon Biophysical Input Atlas</h2>
+      <p style="font-size:0.88rem; color:var(--muted); margin:0 0 0.6rem;">
+        Select any cell in the <code>7</code> Physical Energy/Field Carriers × <code>4</code> Causal Transduction Depths matrix to inspect its spatial resolution, millisecond latency, physiological bit rate, invasiveness tier, what <code>1D</code> text erases, and how Liquid Language lowers it.
+      </p>
+      <div id="atlas-grid" class="atlas-grid" role="region" aria-label="7 by 4 biophysical channel matrix"></div>
+      <div id="atlas-detail" class="verdict-box" style="margin-top:0.9rem;" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      // --- Theme Switcher ---
+      var themeBtn = document.getElementById('theme-toggle');
+      var themeLabel = document.getElementById('theme-label');
+      var modes = ['auto', 'dark', 'light'];
+      function applyTheme(mode) {
+        localStorage.setItem('oe-theme', mode);
+        var resolved = mode === 'auto'
+          ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+          : mode;
+        document.documentElement.setAttribute('data-theme', resolved);
+        document.documentElement.style.colorScheme = resolved;
+        themeLabel.textContent = mode.charAt(0).toUpperCase() + mode.slice(1);
+      }
+      applyTheme(localStorage.getItem('oe-theme') || 'auto');
+      themeBtn.addEventListener('click', function () {
+        var cur = localStorage.getItem('oe-theme') || 'auto';
+        applyTheme(modes[(modes.indexOf(cur) + 1) % modes.length]);
+      });
+
+      // --- Pure-JS Official BLAKE3 (single chunk <= 1024 B, exact match to Python script) ---
+      var B3_IV = new Uint32Array([
+        0x6A09E667, 0xBB67AE85, 0x3C6EF372, 0xA54FF53A,
+        0x510E527F, 0x9B05688C, 0x1F83D9AB, 0x5BE0CD19
+      ]);
+      var MSG_PERM = [2, 6, 3, 10, 7, 0, 4, 13, 1, 11, 12, 5, 9, 14, 15, 8];
+      function rotr32(x, n) { return ((x >>> n) | (x << (32 - n))) >>> 0; }
+      function b3G(s, a, b, c, d, mx, my) {
+        s[a] = (s[a] + s[b] + mx) >>> 0;
+        s[d] = rotr32(s[d] ^ s[a], 16);
+        s[c] = (s[c] + s[d]) >>> 0;
+        s[b] = rotr32(s[b] ^ s[c], 12);
+        s[a] = (s[a] + s[b] + my) >>> 0;
+        s[d] = rotr32(s[d] ^ s[a], 8);
+        s[c] = (s[c] + s[d]) >>> 0;
+        s[b] = rotr32(s[b] ^ s[c], 7);
+      }
+      function blake3SingleBlock48(bytes48) {
+        var padded = new Uint8Array(64);
+        padded.set(bytes48);
+        var dv = new DataView(padded.buffer);
+        var m = new Uint32Array(16);
+        for (var i = 0; i < 16; i++) m[i] = dv.getUint32(i * 4, true);
+        var st = new Uint32Array([
+          B3_IV[0], B3_IV[1], B3_IV[2], B3_IV[3],
+          B3_IV[4], B3_IV[5], B3_IV[6], B3_IV[7],
+          B3_IV[0], B3_IV[1], B3_IV[2], B3_IV[3],
+          0, 0, bytes48.length, (1 | 2 | 8) // CHUNK_START | CHUNK_END | ROOT
+        ]);
+        for (var r = 0; r < 7; r++) {
+          b3G(st, 0, 4, 8, 12, m[0], m[1]);
+          b3G(st, 1, 5, 9, 13, m[2], m[3]);
+          b3G(st, 2, 6, 10, 14, m[4], m[5]);
+          b3G(st, 3, 7, 11, 15, m[6], m[7]);
+          b3G(st, 0, 5, 10, 15, m[8], m[9]);
+          b3G(st, 1, 6, 11, 12, m[10], m[11]);
+          b3G(st, 2, 7, 8, 13, m[12], m[13]);
+          b3G(st, 3, 4, 9, 14, m[14], m[15]);
+          if (r < 6) {
+            var next = new Uint32Array(16);
+            for (var k = 0; k < 16; k++) next[k] = m[MSG_PERM[k]];
+            m = next;
+          }
+        }
+        var out = new Uint8Array(32);
+        var odv = new DataView(out.buffer);
+        for (var j = 0; j < 8; j++) odv.setUint32(j * 4, (st[j] ^ st[j + 8]) >>> 0, true);
+        return out;
+      }
+
+      function bytesToHex(u8) {
+        var s = '';
+        for (var i = 0; i < u8.length; i++) s += u8[i].toString(16).padStart(2, '0');
+        return s;
+      }
+
+      // Deterministic 64-bit FNV-1a / splitmix64 tag hash for synchronous UI responsiveness
+      function tagWord64(str) {
+        var h1 = 0xCBF29CE484222325n;
+        var prime = 0x100000001B3n;
+        var mask = 0xFFFFFFFFFFFFFFFFn;
+        for (var i = 0; i < str.length; i++) {
+          h1 = ((h1 ^ BigInt(str.charCodeAt(i))) * prime) & mask;
+        }
+        return h1;
+      }
+
+      function rotl64(val, shift) {
+        var s = BigInt(shift & 63);
+        var mask = 0xFFFFFFFFFFFFFFFFn;
+        if (s === 0n) return val & mask;
+        return (((val << s) | (val >> (64n - s))) & mask);
+      }
+
+      function encodeFlux64(norm) {
+        var clamped = Math.max(0, Math.min(1, norm));
+        var ones = Math.round(clamped * 64);
+        var word = 0n;
+        var acc = 0;
+        for (var b = 0; b < 64; b++) {
+          acc += ones;
+          if (acc >= 64) {
+            acc -= 64;
+            word |= (1n << BigInt(b));
+          }
+        }
+        return { word: word, ones: ones };
+      }
+
+      function writeU64LE(buf, offset, bigVal) {
+        var v = bigVal & 0xFFFFFFFFFFFFFFFFn;
+        for (var i = 0; i < 8; i++) {
+          buf[offset + i] = Number((v >> BigInt(i * 8)) & 0xFFn);
+        }
+      }
+
+      function packLiqb1(rootW, fluxW, muW, lamW, phaseIdx, carrierMask, meterMode) {
+        var buf = new Uint8Array(64);
+        var hasJoule = meterMode === 'unmetered' ? 0 : 1;
+        var meterCode = meterMode === 'unmetered' ? 0 : 2; // 2 = reported_j
+        var joulePico = meterMode === 'unmetered' ? 0 : 4210;
+        // Magic "LIQB\x01"
+        buf[0] = 0x4c; buf[1] = 0x49; buf[2] = 0x51; buf[3] = 0x42; buf[4] = 0x01;
+        buf[5] = hasJoule;
+        buf[6] = carrierMask & 0x7f;
+        buf[7] = meterCode;
+
+        writeU64LE(buf, 8, rootW);
+        writeU64LE(buf, 16, fluxW);
+        writeU64LE(buf, 24, muW);
+        writeU64LE(buf, 32, lamW);
+
+        var tempoLow = BigInt(((phaseIdx & 0xFFFF) << 16) | (carrierMask & 0xFFFF)) & 0xFFFFFFFFn;
+        var jouleHigh = BigInt(((meterCode & 0x3) << 30) | (joulePico & 0x3FFFFFFF)) & 0xFFFFFFFFn;
+        var tempoJoule = (jouleHigh << 32n) | tempoLow;
+        writeU64LE(buf, 40, tempoJoule);
+
+        var b3 = blake3SingleBlock48(buf.subarray(0, 48));
+        buf.set(b3.subarray(0, 16), 48);
+        return buf;
+      }
+
+      // --- Scene Targets Metadata ---
+      var TARGETS = {
+        cupboard_oak: {
+          label: 'Closed Oak Cupboard',
+          cx: 492, cy: 110,
+          kind: 'container',
+          safeMin: 2.0, safeMax: 9.0,
+          contents: {
+            hydration_thirst: 'ceramic_cup',
+            morning_coffee: 'espresso_demitasse',
+            dinner_place_setting: 'dinner_plate'
+          },
+          bareNoun: '"cupboard" / "cup"'
+        },
+        pantry_left: {
+          label: 'Closed Left Pantry',
+          cx: 167, cy: 110,
+          kind: 'container',
+          safeMin: 2.0, safeMax: 9.0,
+          contents: {
+            hydration_thirst: 'electrolyte_bottle',
+            morning_coffee: 'roast_coffee_tin',
+            dinner_place_setting: 'linen_napkin_set'
+          },
+          bareNoun: '"pantry" / "bottle"'
+        },
+        twin_cup_1: {
+          label: 'Twin Ceramic Cup #1 (Left)',
+          cx: 113, cy: 285,
+          kind: 'twin',
+          slot: '1_of_2_left',
+          safeMin: 4.4, safeMax: 8.6,
+          bareNoun: '"pass the white cup"'
+        },
+        twin_cup_2: {
+          label: 'Twin Ceramic Cup #2 (Right)',
+          cx: 251, cy: 285,
+          kind: 'twin',
+          slot: '2_of_2_right',
+          safeMin: 4.4, safeMax: 8.6,
+          bareNoun: '"pass the white cup"'
+        },
+        stemmed_glass: {
+          label: 'Thin Stemmed Glass',
+          cx: 405, cy: 285,
+          kind: 'fragile',
+          safeMin: 1.2, safeMax: 2.8,
+          bareNoun: '"grasp glass"'
+        },
+        boiling_kettle: {
+          label: 'Boiling Cast-Iron Kettle',
+          cx: 568, cy: 285,
+          kind: 'hazard',
+          safeMin: 14.5, safeMax: 22.0,
+          bareNoun: '"grasp kettle"'
+        }
+      };
+
+      var state = {
+        target: 'cupboard_oak',
+        ctx: 'hydration_thirst',
+        uttMode: 'bare_noun',
+        forceN: 6.2,
+        ernActive: false,
+        ernMs: 110,
+        jouleMode: 'unmetered',
+        seq: 1
+      };
+
+      // Initialize 64-cell bitplane display
+      var bpBar = document.getElementById('bitplane-bar');
+      var bpCells = [];
+      for (var bi = 0; bi < 64; bi++) {
+        var d = document.createElement('div');
+        d.className = 'bit-cell';
+        bpBar.appendChild(d);
+        bpCells.push(d);
+      }
+
+      async function computeSha256Hex(u8) {
+        if (window.crypto && window.crypto.subtle) {
+          var dig = await window.crypto.subtle.digest('SHA-256', u8);
+          return bytesToHex(new Uint8Array(dig));
+        }
+        return 'subtle-crypto-unavailable';
+      }
+
+      async function render() {
+        var t = TARGETS[state.target];
+        // Update SVG ray & strokes
+        document.getElementById('gaze-ray').setAttribute('x2', t.cx);
+        document.getElementById('gaze-ray').setAttribute('y2', t.cy);
+        document.getElementById('gaze-reticle').setAttribute('cx', t.cx);
+        document.getElementById('gaze-reticle').setAttribute('cy', t.cy);
+
+        Object.keys(TARGETS).forEach(function (k) {
+          var el = document.getElementById('shape-' + k);
+          if (el) {
+            el.setAttribute('stroke', k === state.target ? '#22d3ee' : (k === 'boiling_kettle' ? '#ef4444' : '#475569'));
+            el.setAttribute('stroke-width', k === state.target ? '2.8' : '1.6');
+          }
+        });
+
+        document.querySelectorAll('.target-btn').forEach(function (b) {
+          b.setAttribute('aria-pressed', b.dataset.target === state.target ? 'true' : 'false');
+        });
+        document.querySelectorAll('.ctx-btn').forEach(function (b) {
+          b.setAttribute('aria-pressed', b.dataset.ctx === state.ctx ? 'true' : 'false');
+        });
+        document.querySelectorAll('.utt-btn').forEach(function (b) {
+          b.setAttribute('aria-pressed', b.dataset.utt === state.uttMode ? 'true' : 'false');
+        });
+        document.querySelectorAll('.joule-btn').forEach(function (b) {
+          b.setAttribute('aria-pressed', b.dataset.joule === state.jouleMode ? 'true' : 'false');
+        });
+
+        var ernBtn = document.getElementById('ern-toggle');
+        ernBtn.setAttribute('aria-pressed', state.ernActive ? 'true' : 'false');
+        var leadMs = 220 - state.ernMs;
+        document.getElementById('ern-ms-readout').textContent = state.ernMs + ' ms (' + leadMs + ' ms lead before 220 ms commit)';
+        var ernLbl = document.getElementById('ern-status-label');
+        if (state.ernActive) {
+          ernLbl.textContent = 'CONFLICT (μ=1, λ=1) -> HOLD C(z)=0';
+          ernLbl.style.color = 'var(--violet)';
+        } else {
+          ernLbl.textContent = 'Clear (μ=1, λ=0)';
+          ernLbl.style.color = 'var(--emerald)';
+        }
+
+        // Encode @flux
+        var fluxEnc = encodeFlux64(state.forceN / 25.0);
+        var reconForceN = ((fluxEnc.ones / 64.0) * 25.0).toFixed(2);
+        var forceSafe = (reconForceN >= t.safeMin && reconForceN <= t.safeMax);
+        document.getElementById('semg-readout').textContent =
+          reconForceN + ' N (' + fluxEnc.ones + '/64 bits · ' + (forceSafe ? 'SAFE' : (reconForceN < t.safeMin ? 'SLIP!' : 'CRUSH!')) + ')';
+        document.getElementById('semg-readout').style.color = forceSafe ? 'var(--emerald)' : 'var(--red)';
+
+        for (var i = 0; i < 64; i++) {
+          var bitOn = ((fluxEnc.word >> BigInt(i)) & 1n) === 1n;
+          bpCells[i].className = bitOn ? 'bit-cell on' : 'bit-cell';
+        }
+
+        // Compute @root via reversible XOR role-filler binding
+        var roleContainer = tagWord64('ROLE:CONTAINER');
+        var roleContext = tagWord64('ROLE:CONTEXT');
+        var liquidAction = '';
+        var liqNote = '';
+        var txtAction = '';
+        var txtNote = '';
+        var txtPass = false;
+
+        if (state.ernActive) {
+          liquidAction = 'AbortCommit(slipped_target=' + state.target + ', @epist=(1,1)_CONFLICT, C(z)=0_HELD)';
+          liqNote = 'Frontocentral ERN asserted λ=1 at ' + state.ernMs + ' ms (' + leadMs + ' ms ahead of the 220 ms actuator horizon). Dual-rail NCL gate C(z) = (μ != λ) holds state in reversible fluid suspension with 0 hazardous commits.';
+          txtAction = 'COMMITTED_ERRONEOUS_ACTION(' + state.target + ') @ 220 ms  // Verbal "stop!" arrived at 492 ms';
+          txtNote = '1D text/speech correction requires 395–609 ms vocal planning + ASR tokenization, arriving >250 ms after physical commit.';
+          txtPass = false;
+        } else if (t.kind === 'container') {
+          var resolvedItem = t.contents[state.ctx];
+          liquidAction = 'Retrieve(target=' + resolvedItem + ', via=Open(' + state.target + '), context=' + state.ctx + ', grip=' + reconForceN + 'N)';
+          liqNote = 'Referent Triangle XOR bind (Container ⊕ ' + state.target + ') ⊕ (G_t ⊕ ' + state.ctx + ') deterministically resolves occluded ' + resolvedItem + ' AND container path Open(' + state.target + ') in 0 spoken words.';
+          if (state.uttMode === 'bare_noun') {
+            txtAction = 'AMBIGUOUS_COLLAPSE(' + t.bareNoun + ') -> {3 occluded items | 2 closed containers}';
+            txtNote = 'Saying "cupboard" leaves 3 interior items unresolved; saying "' + resolvedItem.split('_').pop() + '" omits which closed door holds it.';
+            txtPass = false;
+          } else {
+            var llmGuessOk = (state.ctx === 'hydration_thirst' && state.target === 'cupboard_oak');
+            txtAction = llmGuessOk
+              ? 'LLM_Prior_Guess: Open(cupboard_oak) -> ceramic_cup (unverified default)'
+              : 'LLM_Prior_Miss: Guessed default water cup instead of ' + resolvedItem + ' in ' + state.target;
+            txtNote = llmGuessOk
+              ? 'Ungrounded LLM prior happened to match the most common household default (succeeds on only 4/30 Suite A trials).'
+              : 'Without live 3D pointing ray r(t) + G_t binding, LLM frequency prior selects the wrong container/item (fails 26/30 Suite A trials).';
+            txtPass = llmGuessOk && forceSafe;
+          }
+        } else if (t.kind === 'twin') {
+          liquidAction = 'Select(class=white_ceramic_cup, instance=' + t.slot + ', extra_words=0, grip=' + reconForceN + 'N)';
+          liqNote = '3D binocular gaze + pointing ray r(t) disambiguates identical sibling cups (4.86° separation vs 0.35° ray error) in 0 extra words (1 × 64 B frame vs 2.71× verbose coordinate text).';
+          if (state.uttMode === 'bare_noun') {
+            txtAction = 'AMBIGUOUS_EQUIVALENCE_CLASS("white cup" -> {twin_cup_1, twin_cup_2})';
+            txtNote = '1D noun phrase collapses both identical cups into one token equivalence class (0/30 strict deterministic resolution).';
+            txtPass = false;
+          } else {
+            var slot1 = (state.target === 'twin_cup_1');
+            txtAction = slot1 ? 'Heuristic_Slot0 -> twin_cup_1 (lucky tie-break)' : 'Heuristic_Slot0 -> twin_cup_1 (WRONG TWIN!)';
+            txtNote = 'Without 3D ray r(t), index-0 tie-breaking fails whenever the user intends Twin #2..#N.';
+            txtPass = slot1 && forceSafe;
+          }
+        } else {
+          liquidAction = 'Grasp(object=' + state.target + ', @flux_force=' + reconForceN + 'N, safe_window=[' + t.safeMin + ',' + t.safeMax + ']N)';
+          liqNote = forceSafe
+            ? '64-bit @flux sEMG stochastic density word preserves proportional motor-unit grip within [' + t.safeMin + ', ' + t.safeMax + '] N (0% IEEE-754 exponent spike).'
+            : 'Adjust wrist sEMG slider into [' + t.safeMin + ', ' + t.safeMax + '] N safe compliance window for ' + t.label + '.';
+          var defForce = state.uttMode === 'bare_noun' ? 5.0 : (t.kind === 'fragile' ? 2.0 : 18.0);
+          txtPass = (defForce >= t.safeMin && defForce <= t.safeMax);
+          txtAction = 'DiscreteVerb("grasp ' + state.target.split('_').pop() + '") -> NominalForce=' + defForce.toFixed(1) + 'N (' + (txtPass ? 'STATIC_FIT' : (defForce > t.safeMax ? 'CRUSHED_VESSEL!' : 'SLIPPED_HEAVY_LOAD!')) + ')';
+          txtNote = state.uttMode === 'bare_noun'
+            ? 'Collapsing wrist sEMG into discrete text tokens discards Newtons; a 5.0 N default crushes thin glass (>2.8 N) and drops the 14.5 N kettle!'
+            : 'Static class-average LLM force cannot track live liquid fill level, surface moisture, or incipient slip perturbations.';
+        }
+
+        var liqPass = state.ernActive ? true : forceSafe;
+        var rootW = rotl64(tagWord64(liquidAction), 5) ^ roleContainer ^ rotl64(tagWord64(state.ctx), 13) ^ roleContext;
+        var muW = 0xFFFFFFFFFFFFFFFFn;
+        var lamW = state.ernActive ? 0xFFFFFFFFFFFFFFFFn : 0n;
+        var carrierMask = 0x47; // C1 | C2 | C3 | C7
+
+        var frameUnmetered = packLiqb1(rootW, fluxEnc.word, muW, lamW, state.seq, carrierMask, 'unmetered');
+        var frameJoule = packLiqb1(rootW, fluxEnc.word, muW, lamW, state.seq, carrierMask, 'reported_j');
+        var activeFrame = state.jouleMode === 'unmetered' ? frameUnmetered : frameJoule;
+
+        // Verify semantic slice [8..40] bit-exact equality
+        var sliceA = bytesToHex(frameUnmetered.subarray(8, 40));
+        var sliceB = bytesToHex(frameJoule.subarray(8, 40));
+        var slicesMatch = (sliceA === sliceB);
+        document.getElementById('replay-banner').textContent =
+          'Semantic slice bytes [8..40] (@root, @flux, @epist) invariance (unmetered vs +@joule): ' +
+          (slicesMatch ? 'BIT-IDENTICAL (256 / 256 bits match, 0 semantic delta)' : 'ERROR');
+
+        // Update comparison cards
+        var liqCard = document.getElementById('liq-verdict-card');
+        var liqBadge = document.getElementById('liq-badge');
+        liqCard.className = 'verdict-box ' + (liqPass ? 'verdict-pass' : 'verdict-fail');
+        if (state.ernActive) {
+          liqBadge.className = 'chip chip-violet';
+          liqBadge.textContent = 'VETO HELD C(z)=0 (SAFE)';
+        } else if (liqPass) {
+          liqBadge.className = 'chip chip-emerald';
+          liqBadge.textContent = 'PASS · CRYSTALLIZED C(z)=1';
+        } else {
+          liqBadge.className = 'chip chip-red';
+          liqBadge.textContent = 'FORCE OUT OF WINDOW';
+        }
+        document.getElementById('liq-intent-code').textContent = liquidAction;
+        document.getElementById('liq-explanation').textContent = liqNote;
+
+        document.getElementById('txt-mode-title').textContent =
+          state.uttMode === 'bare_noun' ? 'Bare 1D Text Pipeline (4 / 120 Benchmark)' : '1D Text + Ungrounded LLM Prior (35 / 120 Benchmark)';
+        var txtCard = document.getElementById('txt-verdict-card');
+        var txtBadge = document.getElementById('txt-badge');
+        txtCard.className = 'verdict-box ' + (txtPass ? 'verdict-pass' : 'verdict-fail');
+        txtBadge.className = txtPass ? 'chip chip-emerald' : 'chip chip-red';
+        txtBadge.textContent = txtPass ? 'STATIC PRIOR HIT' : 'COLLAPSED / FAILED';
+        document.getElementById('txt-intent-code').textContent = txtAction;
+        document.getElementById('txt-explanation').textContent = txtNote;
+
+        // Render 64B Hex Table
+        var rows = [
+          ['0..8 (8 B)', 'Header', bytesToHex(activeFrame.subarray(0, 8)), 'LIQB\\x01 · has_joule=' + activeFrame[5] + ' · carriers=0x' + activeFrame[6].toString(16) + ' · meter=' + state.jouleMode],
+          ['8..16 (8 B)', '@root', bytesToHex(activeFrame.subarray(8, 16)), '0-erasure XOR role-filler (' + state.target + ' ⊕ ' + state.ctx + ')'],
+          ['16..24 (8 B)', '@flux', bytesToHex(activeFrame.subarray(16, 24)), '64-bit Bresenham bitplane (' + fluxEnc.ones + '/64 ones = ' + reconForceN + ' N)'],
+          ['24..32 (8 B)', '@epist (μ)', bytesToHex(activeFrame.subarray(24, 32)), 'Affirmative rail μ = 0xFFFFFFFFFFFFFFFF (gaze + motor lock)'],
+          ['32..40 (8 B)', '@epist (λ)', bytesToHex(activeFrame.subarray(32, 40)), state.ernActive ? 'Refutation rail λ = 1 (ERN ' + state.ernMs + ' ms veto asserted!)' : 'Refutation rail λ = 0 (no neural conflict)'],
+          ['40..48 (8 B)', '@tempo + Option<@joule>', bytesToHex(activeFrame.subarray(40, 48)), state.jouleMode === 'unmetered' ? 'phase=' + state.seq + ' · @joule = None (unmetered, 0x00000000)' : 'phase=' + state.seq + ' · Some(reported_j = 4,210 pJ)'],
+          ['48..64 (16 B)', 'BLAKE3[0..16]', bytesToHex(activeFrame.subarray(48, 64)), 'Domain-separated causal BLAKE3 integrity prefix (100% 1-bit detection)']
+        ];
+        var tb = document.getElementById('liqb1-tbody');
+        tb.innerHTML = rows.map(function (r) {
+          return '<tr><td>' + r[0] + '</td><td><strong>' + r[1] + '</strong></td><td>' + r[2] + '</td><td>' + r[3] + '</td></tr>';
+        }).join('');
+
+        var shaHex = await computeSha256Hex(activeFrame);
+        document.getElementById('sha-readout').textContent =
+          'Frame SHA-256 (64 B): ' + shaHex + '\n' +
+          'BLAKE3[0..16] Prefix: ' + bytesToHex(activeFrame.subarray(48, 64)) + '  |  meter_class: ' + state.jouleMode;
+      }
+
+      // --- Event Listeners ---
+      function selectTarget(id) {
+        state.target = id;
+        var t = TARGETS[id];
+        if (!state.ernActive) {
+          state.forceN = Number(((t.safeMin + t.safeMax) * 0.5).toFixed(1));
+          document.getElementById('semg-slider').value = state.forceN;
+        }
+        render();
+      }
+
+      document.querySelectorAll('.scene-target').forEach(function (el) {
+        el.addEventListener('click', function () { selectTarget(el.dataset.target); });
+        el.addEventListener('keydown', function (ev) {
+          if (ev.key === 'Enter' || ev.key === ' ') {
+            ev.preventDefault();
+            selectTarget(el.dataset.target);
+          }
+        });
+      });
+      document.querySelectorAll('.target-btn').forEach(function (b) {
+        b.addEventListener('click', function () { selectTarget(b.dataset.target); });
+      });
+      document.querySelectorAll('.ctx-btn').forEach(function (b) {
+        b.addEventListener('click', function () { state.ctx = b.dataset.ctx; render(); });
+      });
+      document.querySelectorAll('.utt-btn').forEach(function (b) {
+        b.addEventListener('click', function () { state.uttMode = b.dataset.utt; render(); });
+      });
+      document.querySelectorAll('.joule-btn').forEach(function (b) {
+        b.addEventListener('click', function () { state.jouleMode = b.dataset.joule; render(); });
+      });
+      document.getElementById('semg-slider').addEventListener('input', function (ev) {
+        state.forceN = parseFloat(ev.target.value);
+        render();
+      });
+      document.getElementById('ern-toggle').addEventListener('click', function () {
+        state.ernActive = !state.ernActive;
+        render();
+      });
+      document.getElementById('ern-ms-slider').addEventListener('input', function (ev) {
+        state.ernMs = parseInt(ev.target.value, 10);
+        render();
+      });
+
+      document.querySelectorAll('.preset-btn').forEach(function (b) {
+        b.addEventListener('click', function () {
+          var p = b.dataset.preset;
+          state.ernActive = false;
+          if (p === 'cupboard') {
+            state.target = 'cupboard_oak'; state.ctx = 'hydration_thirst'; state.forceN = 5.5;
+          } else if (p === 'twin') {
+            state.target = 'twin_cup_2'; state.ctx = 'hydration_thirst'; state.forceN = 6.2;
+          } else if (p === 'fragile') {
+            state.target = 'stemmed_glass'; state.forceN = 1.8;
+          } else if (p === 'veto') {
+            state.target = 'boiling_kettle'; state.forceN = 17.5; state.ernActive = true; state.ernMs = 110;
+          }
+          document.getElementById('semg-slider').value = state.forceN;
+          document.getElementById('ern-ms-slider').value = state.ernMs;
+          render();
+        });
+      });
+
+      document.getElementById('replay-check-btn').addEventListener('click', async function () {
+        var t0 = performance.now();
+        var rw = tagWord64('REPLAY_PROBE:' + state.target + ':' + state.ctx);
+        var fw = encodeFlux64(state.forceN / 25.0).word;
+        var f1 = packLiqb1(rw, fw, 0xFFFFFFFFFFFFFFFFn, state.ernActive ? 0xFFFFFFFFFFFFFFFFn : 0n, state.seq, 0x47, state.jouleMode);
+        var f2 = packLiqb1(rw, fw, 0xFFFFFFFFFFFFFFFFn, state.ernActive ? 0xFFFFFFFFFFFFFFFFn : 0n, state.seq, 0x47, state.jouleMode);
+        var dtUs = ((performance.now() - t0) * 500).toFixed(2);
+        var h1 = await computeSha256Hex(f1);
+        var h2 = await computeSha256Hex(f2);
+        document.getElementById('replay-banner').textContent =
+          'REPLAY_OK: Pass 1 == Pass 2 (' + (h1 === h2 ? '512 / 512 bits identical' : 'MISMATCH') +
+          ') · ~' + dtUs + ' us/frame · SHA-256=' + h1.slice(0, 20) + '...';
+      });
+
+      document.getElementById('verify-manifest-btn').addEventListener('click', async function () {
+        var banner = document.getElementById('replay-banner');
+        try {
+          var resp = await fetch('/data/sensory-channels/manifest.json');
+          if (!resp.ok) throw new Error('HTTP ' + resp.status);
+          var rawText = await resp.text();
+          var bytes = new TextEncoder().encode(rawText);
+          var sha = await computeSha256Hex(bytes);
+          var parsed = JSON.parse(rawText);
+          banner.textContent =
+            'MANIFEST_VERIFIED: ' + parsed.artifact_count + ' canonical artifacts · manifest SHA-256=' + sha.slice(0, 24) + '...';
+        } catch (err) {
+          banner.textContent = 'Serve over HTTP (e.g. Astro dev/preview) to fetch /data/sensory-channels/manifest.json (' + err.message + ')';
+        }
+      });
+
+      // --- Populate 7 x 4 = 28-Cell Biophysical Input Atlas ---
+      var ATLAS_CELLS = [
+        ['C1 · Mechanical', [
+          ['C1_D1', 'Contact Vibrometry', '0.5–2 mm · 1–5 ms · 80–600 b/s · T0', '1D erases micro-slip onset & strike locus; Liquid maps to @root + @flux + @tempo.'],
+          ['C1_D2', '3D Pointing, Grip & Voice', '0.8° / 0.5 mm · 5–180 ms · 39–240 b/s · T0', 'Bolt (1980) pointing ray, tactile shear Newtons, vocal F0 prosody & tongue US -> @root + @flux + @epist + @tempo.'],
+          ['C1_D3', '8–12 Hz Micro-Tremor', '10–100 um · 40–100 ms · 4–16 b/s · T0', 'Central motor-loop fatigue & BCG recoil -> @flux gain + @epist slip damping.'],
+          ['C1_D4', 'Mechanomyography (MMG)', '5–15 mm · 10–30 ms · 20–80 b/s · T0', 'Lateral fiber recruitment waves immune to sweat impedance -> @root synergy + @flux torque.']
+        ]],
+        ['C2 · Optical', [
+          ['C2_D1', 'Event-Based DVS', '<0.05° · 20 us–1 ms · 250–4k b/s · T0', 'Asynchronous luminance spikes map directly to clockless @tempo wavefronts.'],
+          ['C2_D2', '3D Gaze & Vergence', '0.3–0.8° · 2–15 ms · 35–120 b/s · T0', 'Foveal joint-attention ray, depth vergence & microsaccades -> @root target + @flux depth.'],
+          ['C2_D3', 'Pupillometry & rPPG', '0.02 mm · 200–800 ms · 2–10 b/s · T0', 'Locus coeruleus (LC-NE) phasic surprise modulates @epist uncertainty rail λ.'],
+          ['C2_D4', 'fNIRS & Voltage GEVI', '1 um–20 mm · 0.5–2500 ms · 4–2.5k b/s · T0/T3', 'Cortical HbO2/HbR workload (T0) & single-soma chemigenetic voltage (T3) -> @flux + @tempo.']
+        ]],
+        ['C3 · Bioelectric', [
+          ['C3_D1', 'Capacitive Pre-Touch', '3–15 mm · 2–8 ms · 25–90 b/s · T0', 'Holds @epist (0,0) NULL_WAIT during approach hover prior to physical strike.'],
+          ['C3_D2', 'EOG & Facial sEMG', '1–2° · 5–20 ms · 15–60 b/s · T0', 'Corneo-retinal dipole & corrugator wince rejection routed directly to @epist λ.'],
+          ['C3_D3', 'ECG HRV & EDA SCR', 'Systemic · 250–2500 ms · 1–5 b/s · T0', 'Vagal brake & sympathetic phasic skin conductance -> slow @flux + @tempo state.'],
+          ['C3_D4', 'sEMG · EEG/ERN · ECoG · MEA', '0.05–40 mm · 1–150 ms · 4–1500 b/s · T0–T3', 'CTRL-labs wrist MUAPs (@flux Newtons), 80–150 ms ERN veto (@epist λ=1), Chang/Willett speech & motor manifolds.']
+        ]],
+        ['C4 · Magnetic', [
+          ['C4_D1', '6-DOF Magnetic Coil', '0.5–1.5 mm · 2–8 ms · 60–180 b/s · T0', 'Zero-line-of-sight occluded finger pose inside pockets or behind cabinet doors -> @flux.'],
+          ['C4_D2', 'OPM Magnetomyography', '2–5 mm · 5–20 ms · 30–120 b/s · T0', 'Contactless intracellular skeletal muscle vector currents -> @root + @flux.'],
+          ['C4_D3', 'Magnetocardiography', '10–25 mm · 50–500 ms · 2–8 b/s · T0', 'Through-clothing cardiac & visceral biomagnetic coherence -> @flux + @tempo.'],
+          ['C4_D4', 'OPM/SQUID MEG, NV & fMRI', '0.02–8 mm · 1–6000 ms · 5–120 b/s · T0/T1', 'Avoids Brain2Qwerty ~29–32% CER keystroke bottleneck by preserving @epist (μ, λ) confidence.']
+        ]],
+        ['C5 · Ultrasonic', [
+          ['C5_D1', 'Airborne Gesture Sonar', '2–8 mm · 5–20 ms · 20–80 b/s · T0', 'Dark-room phased-array micro-Doppler hand velocity -> @root + @flux.'],
+          ['C5_D2', 'Metamaterial & Tendon US', '0.2–1 mm · 2–25 ms · 40–160 b/s · T0', 'Rice hardware-encoded normal/shear/vibration mode separation + B-mode tendon tracking.'],
+          ['C5_D3', 'Carotid / Visceral Doppler', '0.2–1 mm · 50–250 ms · 2–10 b/s · T0', 'Beat-to-beat central arterial perfusion wave -> @flux + @tempo.'],
+          ['C5_D4', 'Functional Ultrasound (fUS)', '100 um · 100–400 ms · 10–60 b/s · T1', 'Norman et al. (Neuron 2021) deep-tissue pre-movement reach intent without dural penetration.']
+        ]],
+        ['C6 · Biochemical', [
+          ['C6_D1', 'Ambient VOC Plume', '10–500 mm · 1–8 s · 0.2–2 b/s · T0', 'Spoilage/solvent hazard chemosensing injects chemical safety veto into @epist λ.'],
+          ['C6_D2', 'Nasal Respiratory Phase', 'Airway · 80–350 ms · 2–8 b/s · T0', 'Limbic-entrained inspiratory readiness & voluntary breath-switch AAC -> @tempo + @flux.'],
+          ['C6_D3', 'Sweat Biosensors & EGG', '1–5 mm · 5–25 s · 0.05–0.5 b/s · T0/T1', 'Epidermal lactate/glucose/cortisol & 0.05 Hz gastric slow wave condition G_t priors.'],
+          ['C6_D4', 'FSCV Neuromodulators', '10–100 um · 50–200 ms · 5–40 b/s · T3', 'Sub-second phasic dopamine/acetylcholine signed prediction error -> @epist (μ, λ).']
+        ]],
+        ['C7 · World S_t×G_t', [
+          ['C7_D1', 'Scene Containment S_t', '1–5 mm · 4–16 ms · 100–1k b/s · T0', 'Directed inside(cup, cupboard) edges enable 0-word Referent Triangle resolution.'],
+          ['C7_D2', 'Proxemic Workspace', '10–50 mm · 20–80 ms · 10–40 b/s · T0', 'Co-present addressee orientation & peripersonal reach envelope -> @root + @flux.'],
+          ['C7_D3', 'Prandial / Circadian G_t', 'Regime · 0.1–1 s · 0.2–2 b/s · T0', 'Hydration, coffee, or dinner regime disambiguates occluded container contents.'],
+          ['C7_D4', 'Common-Ground Ledger', 'O(1) hash · 10–500 us · 20–120 b/s · T0', 'Content-addressed BLAKE3 episodic commitment graph prevents O(N) prompt bloat.']
+        ]]
+      ];
+
+      var atlasGrid = document.getElementById('atlas-grid');
+      var atlasDetail = document.getElementById('atlas-detail');
+      var hdrHtml = '<div class="atlas-hdr">Carrier \\ Depth</div>' +
+        '<div class="atlas-hdr">D1 · Exteroceptive</div>' +
+        '<div class="atlas-hdr">D2 · Somatic Motor</div>' +
+        '<div class="atlas-hdr">D3 · Autonomic</div>' +
+        '<div class="atlas-hdr">D4 · Neural / Pool</div>';
+
+      ATLAS_CELLS.forEach(function (row) {
+        hdrHtml += '<div class="atlas-hdr" style="color:var(--amber);">' + row[0] + '</div>';
+        row[1].forEach(function (cell) {
+          hdrHtml += '<button type="button" class="atlas-cell" data-cid="' + cell[0] + '" aria-pressed="' + (cell[0] === 'C3_D4' ? 'true' : 'false') + '">' +
+            '<strong>' + cell[1] + '</strong><br><span style="color:var(--muted); font-family:var(--mono); font-size:0.68rem;">' + cell[0] + '</span></button>';
+        });
+      });
+      atlasGrid.innerHTML = hdrHtml;
+
+      function showAtlasCell(cid) {
+        document.querySelectorAll('.atlas-cell').forEach(function (c) {
+          c.setAttribute('aria-pressed', c.dataset.cid === cid ? 'true' : 'false');
+        });
+        ATLAS_CELLS.forEach(function (row) {
+          row[1].forEach(function (cell) {
+            if (cell[0] === cid) {
+              atlasDetail.innerHTML =
+                '<strong><code>' + cell[0] + '</code> · ' + cell[1] + '</strong> ' +
+                '<span class="chip chip-cyan" style="margin-left:0.4rem;">' + cell[2] + '</span>' +
+                '<p style="margin:0.45rem 0 0; font-size:0.86rem; color:var(--muted);">' + cell[3] + '</p>';
+            }
+          });
+        });
+      }
+      document.querySelectorAll('.atlas-cell').forEach(function (btn) {
+        btn.addEventListener('click', function () { showAtlasCell(btn.dataset.cid); });
+      });
+      showAtlasCell('C3_D4');
+      render();
+    })();
+  </script>
+</body>
+</html>

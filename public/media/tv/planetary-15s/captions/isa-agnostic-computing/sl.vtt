@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:11.775
+Prvič, enajst prevedenih binarnih datotek, ki zajemajo 32- in 64-bitne širine besed ter vrstna reda bajtov little-endian in big-endian, zapečati natanko isti 256-bitni kriptografski izvleček brez bitnega odstopanja.
+
+2
+00:00:12.115 --> 00:00:25.891
+Drugič, v 100-odstotno varnem jeziku Rust brez proizvajalčevih knjižnic C arhitektura RISC-V RVA23 odda 632 domorodnih vektorskih ukazov in ukazov za delo z biti ob boku LoongArch64, OpenPOWER, IBM Z in OpenSPARC V9.
+
+3
+00:00:26.231 --> 00:00:36.866
+Tretjič, matrični produkti Gossetove mreže, 10.000-bitna hiperdimenzionalna iskanja in svežnji uteži Merkle ostajajo bajtno enaki na vseh enajstih ciljnih procesorjih CPU in štirinajstih svetovnih družinah pospeševalnikov.

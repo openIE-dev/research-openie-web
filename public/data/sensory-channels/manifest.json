@@ -1,0 +1,33 @@
+{
+  "artifact_count": 5,
+  "artifacts": [
+    {
+      "bytes": 7753,
+      "path": "/data/sensory-channels/bci-channel-collapse-survey.json",
+      "sha256": "e7c60525dd31c2951453ceb9be546bc8c446711dd78ef948f7191323a802b0f9"
+    },
+    {
+      "bytes": 22037,
+      "path": "/data/sensory-channels/citation-registry-verified.json",
+      "sha256": "0162ac376e21962aded523e4f9b963d7ed64264b4839e9b149ad9b8ab0523cf8"
+    },
+    {
+      "bytes": 2858,
+      "path": "/data/sensory-channels/falsifier-report-scbi.json",
+      "sha256": "8b7d3e4a9f310e99fd6d8c99ef8742f9a5b91cc6f1668ea616e3dc45bd45fdab"
+    },
+    {
+      "bytes": 91724,
+      "path": "/data/sensory-channels/point-and-context-benchmark.json",
+      "sha256": "44c1daa79b499175c7f630c6c65ccc7bf85d4026c29cf3b82f1f480f193445bb"
+    },
+    {
+      "bytes": 33463,
+      "path": "/data/sensory-channels/theoretical-input-channel-atlas.json",
+      "sha256": "12db7ae0548d0e57e1bbfb529cc32e17a5e823cba88737303e6c14970d9da569"
+    }
+  ],
+  "pinned_date": "2026-12-03",
+  "schema": "openie.sensory_channels.manifest.v1",
+  "suite": "Study #37 Sensory Channel Collapse, 28-Cell Input Atlas & 120-Trial Multi-Channel Intent Receipts"
+}

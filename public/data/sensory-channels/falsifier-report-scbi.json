@@ -1,0 +1,58 @@
+{
+  "all_passed": true,
+  "falsifiers": [
+    {
+      "hypothesis": "7 physical energy/field carriers x 4 causal transduction depths populate 28/28 cells (34 modalities) and project partition-invariantly onto Liquid's 4 core semantic axes (+ optional @joule)",
+      "id": "SCBI-F1",
+      "measured": "28/28 cells populated; K in {1, 4, 7, 28} yield identical {@epist, @flux, @root, @tempo} semantic basis",
+      "verdict": "PASS"
+    },
+    {
+      "hypothesis": "All 9 audited flagship BCI/neuromotor-to-text systems discard >= 70% of raw physiological channel capacity at the 1D character bottleneck",
+      "id": "SCBI-F2",
+      "measured": "72.50% to 98.08% discarded capacity (mean 86.26% across 9 systems)",
+      "verdict": "PASS"
+    },
+    {
+      "hypothesis": "Container/occlusion deixis (Suite A, 30 trials): Referent Triangle resolves 30/30 vs <= 10/30 for 1D text / ungrounded LLM prior",
+      "id": "SCBI-F3",
+      "measured": "Liquid 30/30 (100.0%) vs 1D text 0/30 (0.00%) & LLM prior 4/30 (13.33%)",
+      "verdict": "PASS"
+    },
+    {
+      "hypothesis": "Twin-referent spatial disambiguation (Suite B, 30 trials): 3D gaze/pointing ray resolves 30/30 in 0 extra words vs 0/30 strict 1D text",
+      "id": "SCBI-F4",
+      "measured": "Liquid 30/30 (100.0%, 64 B) vs 0/30 strict 1D (9/30 = 30.00% slot-0 heuristic); avoids 2.711x verbose text",
+      "verdict": "PASS"
+    },
+    {
+      "hypothesis": "Continuous sEMG force/impedance (@flux, Suite C, 30 trials): 64-bit stochastic bitplane achieves 30/30 safe grasps (0 crushes, 0 slips)",
+      "id": "SCBI-F5",
+      "measured": "Liquid 30/30 (100.0%, MAE = 0.0968 N) vs 1D verb 4/30 (13.33%) & static LLM 22/30 (73.33%)",
+      "verdict": "PASS"
+    },
+    {
+      "hypothesis": "Sub-150 ms biological error veto (ERN -> @epist, Suite D, 30 trials): frontocentral ERN aborts 30/30 hazardous slips before 220 ms commit",
+      "id": "SCBI-F6",
+      "measured": "Liquid 30/30 vetoed (mean 105.85 ms lead margin) vs 0/30 for 395-609 ms verbal text stop",
+      "verdict": "PASS"
+    },
+    {
+      "hypothesis": "Language vs Runtime Separation: omitting @joule (unmetered) vs attaching Some(JouleEnvelope) produces 0 semantic divergence across all 120 trials",
+      "id": "SCBI-F7",
+      "measured": "120/120 identical semantic slices (bytes 8..40) & action resolutions (0 divergences)",
+      "verdict": "PASS"
+    },
+    {
+      "hypothesis": "Bit-exact deterministic replay across 120/120 LIQB1 frames and < 1.0 ms per-frame reconstruction latency",
+      "id": "SCBI-F8",
+      "measured": "120/120 BLAKE3 + SHA-256 bit-identical replay; ~0.054 ms median (~0.145 ms p99) per frame",
+      "verdict": "PASS"
+    }
+  ],
+  "family": "SCBI-F1..SCBI-F8",
+  "passed_count": 8,
+  "pinned_date": "2026-12-03",
+  "schema": "openie.sensory_channels.falsifiers.v1",
+  "total_count": 8
+}

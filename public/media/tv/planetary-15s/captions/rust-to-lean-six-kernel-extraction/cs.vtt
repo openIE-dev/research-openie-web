@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:12.197
+Zaprvé, namísto ručního psaní odděleného matematického modelu, který by se mohl odchýlit od skutečného kódu, překládají Inria Charon a Aeneas skutečný mezikód překladače no-std Rust do Lean 4 s nulovým počtem neprůhledných axiomů.
+
+2
+00:00:12.537 --> 00:00:24.427
+Zadruhé, všech sedm extrahovaných jader v Rustu je strojově zkontrolováno na úplnou absenci panik, bezpečnost proti přetečení celých čísel a přesné matematické zjemnění spolu s konstruktivními protipříklady tam, kde jsou překročeny meze.
+
+3
+00:00:24.767 --> 00:00:38.429
+Zatřetí, každý důkazový term je od základu znovu přehrán napříč šesti nezávislými verifikátory — Lean paranoid, lean4lean, nanoda, con-leche, con-ron a Lean default — přes více než 58 600 deklarací.

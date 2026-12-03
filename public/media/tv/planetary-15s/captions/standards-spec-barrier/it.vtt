@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:13.745
+Primo, i test IA a contesto condiviso mancano 199 bug su 200, mentre isolare le specifiche dietro una porta elimina-mutanti azzera le fughe e riduce di quarantacinque volte l'energia del chip.
+
+2
+00:00:14.085 --> 00:00:29.329
+Secondo, le regole di sicurezza clean-room si mappano direttamente su standard industriali aperti — ricevute binarie compatte firmate, buffer zero-copy sotto il microsecondo, guardie di telemetria e compilatori hardware verificati — con zero vincoli proprietari.
+
+3
+00:00:29.669 --> 00:00:43.816
+Terzo, una porta WebAssembly autonoma da 1.882 byte applica tutti e quattro gli invarianti di sicurezza in un microsecondo e sotto un millijoule, mostrando al contempo che il conteggio delle istruzioni diverge di dieci volte dall'energia di memoria.

@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:13.745
+Pertama, pengujian AI berkonteks bersama melewatkan 199 dari 200 bug, sedangkan mengisolasi spesifikasi di balik gerbang pembasmi mutan menekan kebocoran hingga nol dan memangkas energi chip empat puluh lima kali lipat.
+
+2
+00:00:14.085 --> 00:00:29.329
+Kedua, aturan keselamatan ruang bersih dipetakan langsung ke standar industri terbuka—tanda terima biner ringkas bertanda tangan, buffer salin-nol sub-mikrodetik, penjaga telemetri, dan kompilator perangkat keras terverifikasi—tanpa penguncian kepemilikan.
+
+3
+00:00:29.669 --> 00:00:43.816
+Ketiga, gerbang WebAssembly mandiri berukuran 1.882 byte menegakkan keempat invarian keamanan dalam satu mikrodetik dan di bawah satu milijoule, sekaligus menunjukkan jumlah instruksi menyimpang sepuluh kali lipat dari energi memori.

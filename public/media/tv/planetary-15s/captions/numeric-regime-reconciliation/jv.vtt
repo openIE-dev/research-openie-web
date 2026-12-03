@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:18.679
+Sepisan, paham mung-angka-wutuh utawa mung-titik-ambang ora berlaku ing ngendi-endi: tabèl panggolèkan sub-bit unggul 1,18 tikel ing ènergi shunt Jetson Thor nalika bobot lubèr saka cache, déné unit titik-ambang unggul 1,66 nganti 4,75 tikel nalika anget ing cache utawa diprosès barengan.
+
+2
+00:00:19.019 --> 00:00:34.398
+Kapindho, mriksa manèh uji mainframe kita sadurungé nuduhaké yèn bug emulator taun 2020 — dudu desimal IEEE-754 — sing njalari gèsèh, lan wit pasang-pasangan vertikal njaga titik-ambang asli persis-bit ing sepuluh arsitèktur.
+
+3
+00:00:34.738 --> 00:00:52.185
+Katelu, matesi kothak sistolik nganti 512 langkah tetep èksak ing jero mantisa float 24-bit, déné superakumulator Kulisch 4.352-bit nggunggung ènergi ngliwati 616 tataran gedhéné tanpa pambatalan joule négatif.

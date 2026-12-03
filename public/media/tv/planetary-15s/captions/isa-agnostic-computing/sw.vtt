@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:11.775
+Kwanza, faili kumi na moja za bainari zilizokusanywa zinazojumuisha upana wa maneno wa biti-32 na biti-64 pamoja na mpangilio wa baiti wa little-endian na big-endian zote zinafunga muhtasari uleule wa kriptografia wa biti-256 bila mkengeuko wa biti.
+
+2
+00:00:12.115 --> 00:00:25.891
+Pili, katika Rust salama kwa asilimia 100 bila maktaba za C za wauzaji, RISC-V RVA23 hutoa maagizo 632 ya asili ya vekta na uchezea-biti sambamba na LoongArch64, OpenPOWER, IBM Z, na OpenSPARC V9.
+
+3
+00:00:26.231 --> 00:00:36.866
+Tatu, zao la matriki za kimiani cha Gosset, utafutaji wa vipimo vya juu wa biti 10,000, na vifurushi vya uzito vya Merkle hubaki sawa baiti kwa baiti kwenye shabaha zote kumi na moja za CPU na familia kumi na nne za vichapuzi duniani.

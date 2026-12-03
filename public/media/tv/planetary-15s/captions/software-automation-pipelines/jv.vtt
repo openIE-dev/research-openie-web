@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:12.065
+Sepisan, ngotomatisasi panggawéan lan pangopènan piranti alus iku ancas rekayasa, déné model neural, pamécah formal, lan mesin kahanan eksak iku pilihan substrat dudu ancas iku dhéwé.
+
+2
+00:00:12.405 --> 00:00:27.205
+Kapindho, puteran token autoregresif nglembungaké volume kode luwih saka sewu tikel kanthi overhead konteks lebon 85 persen, ngebaki tolok ukur sing dituntun nanging mung nemokaké 4,7 persen bug sing ndhelik tanpa tuntunan.
+
+3
+00:00:27.545 --> 00:00:42.358
+Katelu, nyilikaké lumah stokastik dadi wujud program kanonis, gerbang mutan terisolasi, kaskade panggolèkan, lan kuitansi memori mawa tapak asta 74,9 mikrojoule ngunci eksekusi ing patang arsitektur prosesor.

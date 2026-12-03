@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:15.880
+Thứ nhất, việc ánh xạ trực tiếp các tensor có cấu trúc từ kho bộ nhớ một cấp giúp gắn kết các toán tử trong 2,92 đến 5,07 nano-giây — nhanh hơn tới 31.532 lần so với giải tuần tự tệp truyền thống mà không tốn bất kỳ bản sao heap nào.
+
+2
+00:00:16.220 --> 00:00:28.644
+Thứ hai, việc tách biệt các bộ đề xuất nơ-ron khỏi các bộ định đoạt tất định và giới hạn tác vụ bằng quỹ dự trữ micro-joule Cinder giúp cắt giảm 17,09 lần năng lượng shunt trên bo mạch Jetson Thor đồng thời chặn đứng các vòng lặp tác nhân mất kiểm soát.
+
+3
+00:00:28.984 --> 00:00:39.833
+Thứ ba, cả sáu nguyên hàm hậu POSIX về lưu trữ, định tuyến và sổ cái Kulisch đều được hợp thành trong Rust Ring-3 an toàn mà không thêm một dòng mã nào vào nhân đặc quyền gồm 28.001 dòng.

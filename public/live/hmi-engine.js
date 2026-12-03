@@ -15,6 +15,8 @@ const LIVE_ORIGIN =
 const CORPUS_URL = '/live/hmi-corpus.json';
 const SCHOLAR_KOKORO_WORKER_URL = '/live/scholar-kokoro-worker.js';
 const KOKORO_PACK_BASE = `${LIVE_ORIGIN}/voice-packs/kokoro-v1-ee135e148c3e/`;
+const KOKORO_PACK_INT8_PATH = '/voice-packs/kokoro-v1-int8/';
+const KOKORO_PACK_INT8_BASE = `${LIVE_ORIGIN}${KOKORO_PACK_INT8_PATH}`;
 const ORT_VENDOR_BASE = `${LIVE_ORIGIN}/voice-packs/ort-web-1.30.0-s1/`;
 const ASR_WORKER_URL = '/live/hmi-asr-worker.js';
 const VISION_WORKER_URL = '/live/hmi-vision-worker.js';
@@ -93,6 +95,16 @@ export function mapToKokoroFp32Voice(v) {
   if (raw === 'af_heart' || raw === 'bf_emma' || raw === 'am_michael') return raw;
   const studio = STUDIO_VOICES[normalizeStudioVoice(raw)];
   return studio?.kokoroVoice || 'af_heart';
+}
+
+export function shouldUseKokoroInt8() {
+  if (typeof navigator === 'undefined') return false;
+  return Boolean(
+    (navigator.deviceMemory && navigator.deviceMemory <= 4) ||
+      navigator.connection?.saveData ||
+      !navigator.gpu ||
+      /Android|iPhone|iPad|iPod/i.test(navigator.userAgent || '')
+  );
 }
 
 const DUPLEX_CAPTURE_WORKLET = `
@@ -283,10 +295,12 @@ export class OpenIELiveHMI {
     this.ttfaMs = null;
     this.estJoulesHeuristic = 0;
 
-    // Sovereign Kokoro-82M FP32 + Perth 32 kHz Worker
+    // Sovereign Kokoro-82M (FP32 WebGPU / INT8 Mobile WASM) + Perth 32 kHz Worker
+    this.kokoroPackBase = shouldUseKokoroInt8() ? KOKORO_PACK_INT8_BASE : KOKORO_PACK_BASE;
     this.kokoroWorker = null;
     this.kokoroReady = false;
     this.kokoroLoading = false;
+    this.lastKokoroProgressAt = 0;
     this.kokoroSayId = 1;
     this.kokoroPending = new Map();
     this.kokoroInfo = null;
@@ -412,14 +426,17 @@ export class OpenIELiveHMI {
   }
 
   getTelemetry() {
+    const isInt8Kokoro =
+      /int8/i.test(this.kokoroInfo?.dtype || '') || this.kokoroPackBase === KOKORO_PACK_INT8_BASE;
+    const kokoroTag = isInt8Kokoro ? 'Kokoro-82M INT8 WASM' : 'Kokoro-82M FP32 WebGPU';
     let ttsBackend =
       this.engineMode === 'studio_s2s'
         ? `Studio Live 24 kHz S2S (${this.voice})`
         : this.kokoroReady
-        ? 'Kokoro-82M FP32 WebGPU (32 kHz + Perth)'
+        ? `${kokoroTag} (32 kHz + Perth)`
         : this.kokoroLoading
-        ? 'Caching Kokoro-82M FP32 to OPFS...'
-        : 'Kokoro-82M FP32 WebGPU (Standby)';
+        ? `Caching ${isInt8Kokoro ? 'Kokoro-82M INT8' : 'Kokoro-82M FP32'} to OPFS...`
+        : `${kokoroTag} (Standby)`;
 
     let sttBackend =
       this.engineMode === 'studio_s2s'
@@ -1299,7 +1316,7 @@ export class OpenIELiveHMI {
       id: `turn-${++this.turnCounter}`,
       role: 'assistant',
       speakerName: persona.name,
-      speakerRole: `${persona.role} · Kokoro FP32`,
+      speakerRole: `${persona.role} · ${/int8/i.test(this.kokoroPackBase) ? 'Kokoro INT8' : 'Kokoro FP32'}`,
       voice: this.voice,
       text: spokenReply,
       citations,
@@ -1555,27 +1572,57 @@ export class OpenIELiveHMI {
     this.emit('turn', turnItem);
   }
 
-  // ---------- Tier-C Toggle: `sovereign_gpu` Local Kokoro-82M FP32 + Perth 32 kHz ----------
+  // ---------- Tier-C Toggle: `sovereign_gpu` Local Kokoro-82M (FP32 WebGPU / INT8 Mobile WASM) + Perth 32 kHz ----------
   async ensureKokoroWorker() {
     if (this.kokoroWorker) return this.kokoroWorker;
-    const w = new Worker(SCHOLAR_KOKORO_WORKER_URL, { type: 'module', name: 'openie-kokoro-fp32' });
+    const w = new Worker(SCHOLAR_KOKORO_WORKER_URL, { type: 'module', name: 'openie-kokoro-sovereign' });
     w.onmessage = (ev) => {
       const m = ev.data || {};
       if (m.type === 'progress') {
+        this.lastKokoroProgressAt = performance.now();
+        if (m.base) this.kokoroPackBase = m.base;
         const pct = Math.round((m.done / Math.max(1, m.total)) * 100);
+        const tierLabel = /int8/i.test(this.kokoroPackBase) ? 'INT8 Mobile' : 'FP32';
         this.emit('engine-progress', {
           engine: 'kokoro-tts',
-          status: `OPFS SHA-256 caching (${pct}%)`,
+          status: `OPFS SHA-256 caching ${tierLabel} (${pct}%)`,
           progress: pct,
         });
       } else if (m.type === 'downloaded') {
-        w.postMessage({ type: 'load', base: KOKORO_PACK_BASE, vendor: ORT_VENDOR_BASE });
+        this.lastKokoroProgressAt = performance.now();
+        if (m.base) this.kokoroPackBase = m.base;
+        w.postMessage({
+          type: 'load',
+          base: this.kokoroPackBase,
+          fallbackBase: KOKORO_PACK_INT8_BASE,
+          vendor: ORT_VENDOR_BASE,
+        });
       } else if (m.type === 'loaded') {
+        if (m.base) this.kokoroPackBase = m.base;
+        const isInt8 = /int8/i.test(m.model || '') || /int8/i.test(this.kokoroPackBase);
         this.kokoroReady = true;
         this.kokoroLoading = false;
-        this.kokoroInfo = { device: 'webgpu-fp32', dtype: 'fp32-32kHz-perth', loadMs: m.ms };
+        this.kokoroInfo = {
+          device: m.device || (isInt8 ? 'wasm-int8' : 'webgpu-fp32'),
+          dtype: isInt8 ? 'int8-32kHz-perth' : 'fp32-32kHz-perth',
+          model: m.model || (isInt8 ? 'Kokoro-82M v1.0 INT8' : 'Kokoro-82M v1.0'),
+          loadMs: m.ms,
+        };
         this.emit('engine-progress', { engine: 'kokoro-tts', status: 'ready', progress: 100, info: this.kokoroInfo });
         this._emitState();
+        this._emitTelemetry();
+      } else if (m.type === 'warning') {
+        if (m.code === 'WEBGPU_FALLBACK_INT8') {
+          this.kokoroPackBase = KOKORO_PACK_INT8_BASE;
+          this.lastKokoroProgressAt = performance.now();
+        }
+        this.emit('engine-progress', {
+          engine: 'kokoro-tts',
+          status: m.message || 'Kokoro voice status update',
+          progress: 100,
+          warning: true,
+        });
+        this.emit('error', { scope: 'sovereign-kokoro', message: m.message || 'Kokoro warning' });
         this._emitTelemetry();
       } else if (m.type === 'said') {
         const pend = this.kokoroPending.get(m.id);
@@ -1593,7 +1640,7 @@ export class OpenIELiveHMI {
           pend.rej(new Error(m.message || 'Kokoro error'));
         }
         this.kokoroLoading = false;
-        this.emit('error', { scope: 'sovereign-kokoro', message: m.message || 'Kokoro FP32 worker error' });
+        this.emit('error', { scope: 'sovereign-kokoro', message: m.message || 'Kokoro worker error' });
       }
     };
     this.kokoroWorker = w;
@@ -1603,24 +1650,42 @@ export class OpenIELiveHMI {
   async warmupKokoro() {
     if (this.kokoroReady) return this.kokoroInfo;
     if (this.kokoroLoading) return null;
+    if (shouldUseKokoroInt8()) {
+      this.kokoroPackBase = KOKORO_PACK_INT8_BASE;
+    }
     this.kokoroLoading = true;
+    this.lastKokoroProgressAt = performance.now();
     this._emitTelemetry();
     try {
       const w = await this.ensureKokoroWorker();
-      const st = await new Promise((resolve) => {
-        const onMsg = (ev) => {
-          if (ev.data?.type === 'status' || ev.data?.type === 'error') {
-            w.removeEventListener('message', onMsg);
-            resolve(ev.data);
-          }
-        };
-        w.addEventListener('message', onMsg);
-        w.postMessage({ type: 'status', base: KOKORO_PACK_BASE });
-      });
+      const queryStatus = (packBase) =>
+        new Promise((resolve) => {
+          const onMsg = (ev) => {
+            if (ev.data?.type === 'status' || ev.data?.type === 'error') {
+              w.removeEventListener('message', onMsg);
+              resolve(ev.data);
+            }
+          };
+          w.addEventListener('message', onMsg);
+          w.postMessage({ type: 'status', base: packBase });
+        });
+
+      let st = await queryStatus(this.kokoroPackBase);
+      if (st?.gpu === false && this.kokoroPackBase === KOKORO_PACK_BASE) {
+        this.kokoroPackBase = KOKORO_PACK_INT8_BASE;
+        this._emitTelemetry();
+        st = await queryStatus(this.kokoroPackBase);
+      }
+      this.lastKokoroProgressAt = performance.now();
       if (st?.state === 'ready') {
-        w.postMessage({ type: 'load', base: KOKORO_PACK_BASE, vendor: ORT_VENDOR_BASE });
+        w.postMessage({
+          type: 'load',
+          base: this.kokoroPackBase,
+          fallbackBase: KOKORO_PACK_INT8_BASE,
+          vendor: ORT_VENDOR_BASE,
+        });
       } else {
-        w.postMessage({ type: 'download', base: KOKORO_PACK_BASE });
+        w.postMessage({ type: 'download', base: this.kokoroPackBase });
       }
       return st;
     } catch (err) {
@@ -1636,11 +1701,16 @@ export class OpenIELiveHMI {
     await this._ensureAudioContext();
     if (!this.kokoroReady) {
       await this.warmupKokoro();
-      // Wait briefly if OPFS cache is already loading
-      let waited = 0;
-      while (!this.kokoroReady && this.kokoroLoading && waited < 12000 && !signal?.aborted) {
+      // Keep waiting while OPFS download progress is actively advancing (< 15s since last chunk, up to 90s max)
+      const waitStartedAt = performance.now();
+      while (!this.kokoroReady && this.kokoroLoading && !signal?.aborted) {
+        const now = performance.now();
+        const totalWaited = now - waitStartedAt;
+        const sinceProgress = this.lastKokoroProgressAt > 0 ? now - this.lastKokoroProgressAt : totalWaited;
+        if (totalWaited >= 90000 || (totalWaited >= 12000 && sinceProgress >= 15000)) {
+          break;
+        }
         await new Promise((r) => setTimeout(r, 150));
-        waited += 150;
       }
     }
     if (!this.kokoroReady || !this.kokoroWorker || signal?.aborted) return;
@@ -2198,7 +2268,7 @@ export class OpenIELiveHMI {
       id: `turn-${++this.turnCounter}`,
       role: 'assistant',
       speakerName: persona.name,
-      speakerRole: `${persona.role} · Kokoro FP32`,
+      speakerRole: `${persona.role} · ${/int8/i.test(this.kokoroPackBase) ? 'Kokoro INT8' : 'Kokoro FP32'}`,
       voice: this.voice,
       text: spokenReply || 'Ready.',
       citations,

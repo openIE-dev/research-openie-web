@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:11.775
+Pertama, sebelas biner terkompilasi yang mencakup lebar kata 32-bit dan 64-bit serta urutan byte little-endian dan big-endian semuanya menyegel intisari kriptografi 256-bit yang persis sama tanpa pergeseran bit.
+
+2
+00:00:12.115 --> 00:00:25.891
+Kedua, dalam Rust yang 100 persen aman tanpa pustaka C bawaan vendor, RISC-V RVA23 menghasilkan 632 instruksi vektor dan manipulasi bit asli berdampingan dengan LoongArch64, OpenPOWER, IBM Z, dan OpenSPARC V9.
+
+3
+00:00:26.231 --> 00:00:36.866
+Ketiga, hasil kali matriks kisi Gosset, pencarian hiperdimensi 10.000-bit, dan bundel bobot Merkle tetap identik byte demi byte di seluruh sebelas target CPU dan empat belas keluarga akselerator global.

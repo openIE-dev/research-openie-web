@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:15.880
+Okokuqala, ukuxhumanisa ama-tensor ahleliwe ngqo kusuka esitolo sememori sezinga elilodwa kubopha ama-operator ngama-nanosecond angu-2.92 kuya kwangu-5.07—ngokushesha okufika ezikhathini ezingu-31,532 kunokufunda amafayela obudala ngaphandle kwamakhophi e-heap.
+
+2
+00:00:16.220 --> 00:00:28.644
+Okwesibili, ukuhlukanisa abaphakamisi be-neural kubanqumi abaqinisekile nokukhawulela imisebenzi ngezinqolobane ze-microjoule ze-Cinder kunciphisa amandla ebhodi le-Jetson Thor izikhathi ezingu-17.09 ngenkathi kumisa izimpinda zama-ejenti ezingalawuleki.
+
+3
+00:00:28.984 --> 00:00:39.833
+Okwesithathu, zonke izisekelo eziyisithupha ze-post-POSIX zokugcina, ukuhambisa, kanyeencwadi ye-Kulisch zihlangana ku-Ring-3 Rust ephephile ngaphandle kokwengeza umugqa owodwa wekhodi ku-kernel enamalungelo anemigqa engu-28,001.

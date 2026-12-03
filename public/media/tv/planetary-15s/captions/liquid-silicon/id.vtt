@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:12.563
+Pertama, empat cip grafis pesaing dari Apple, AMD, NVIDIA, dan Qualcomm menjalankan satu kernel memori terpadu di dalam cip dan menyegel intisari kriptografi yang persis sama hingga 46,29 kali lebih cepat.
+
+2
+00:00:12.903 --> 00:00:25.390
+Kedua, pola beban kerja berulang memadat secara langsung menjadi inti penggilingan tabel pencarian ringkas yang berjalan 53,0 kali lebih cepat pada Apple M3 Ultra dan memangkas energi shunt papan sirkuit Jetson Thor sebesar 42,1 kali.
+
+3
+00:00:25.730 --> 00:00:36.883
+Ketiga, penyiapan awal empat cabang berikutnya yang paling mungkin mengesahkan kedatangan yang cocok dalam 3,45 hingga 4,61 mikrodetik sementara domain hipervisor bare-metal mencabut memori tak terpakai menjadi seluruhnya nol.

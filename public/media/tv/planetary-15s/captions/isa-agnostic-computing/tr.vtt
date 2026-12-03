@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:11.775
+Birincisi, 32 bit ve 64 bit kelime genişlikleri ile little-endian ve big-endian bayt dizilimlerini kapsayan derlenmiş on bir ikili dosya, sıfır bit kaymasıyla tıpatıp aynı 256 bitlik kriptografik özeti mühürler.
+
+2
+00:00:12.115 --> 00:00:25.891
+İkincisi, üretici C kütüphaneleri olmadan yüzde 100 güvenli Rust içinde RISC-V RVA23; LoongArch64, OpenPOWER, IBM Z ve OpenSPARC V9 ile birlikte 632 yerel vektör ve bit işleme buyruğu üretir.
+
+3
+00:00:26.231 --> 00:00:36.866
+Üçüncüsü, Gosset kafesi matris çarpımları, 10.000 bitlik hiperboyutlu aramalar ve Merkle ağırlık paketleri on bir CPU hedefinin tamamında ve on dört küresel hızlandırıcı ailesinde bayt bazında birebir aynı kalır.

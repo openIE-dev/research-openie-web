@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:12.197
+Sepisan, tinimbang nulis model matematika pisah kanthi manual sing bisa nyimpang saka kode asli, Inria Charon lan Aeneas nerjemahake kode perantara kompilator Rust no-std sing nyata menyang Lean 4 tanpa aksioma samar.
+
+2
+00:00:12.537 --> 00:00:24.427
+Kapindho, kabeh pitung kernel Rust sing diekstrak dipriksa nganggo mesin kanggo bebas panik sawutuhe, keamanan luapan angka wutuh, lan panyempurnaan matematis eksak bebarengan karo tuladha pambantah konstruktif nalika wates dilanggar.
+
+3
+00:00:24.767 --> 00:00:38.429
+Katelu, saben suku bukti diputer maneh saka wiwitan liwat enem pamriksa independen—Lean paranoid, lean4lean, nanoda, con-leche, con-ron, lan Lean default—ing luwih saka 58.600 deklarasi.

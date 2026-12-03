@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:13.745
+Àkọ́kọ́, àwọn àyẹ̀wò AI oní-àyíká àjọpín ń tàsé 199 nínú àṣìṣe 200, nígbà tí yíya àwọn ìlànà sọ́tọ̀ lẹ́yìn ẹnu-ọ̀nà apamutant ń mú kí àṣìṣe tí ó bọ́ dín kù sí òdo, ó sì ń gé agbára ṣíìpù kù ní ìlọ́po márùndínláàádọ́ta.
+
+2
+00:00:14.085 --> 00:00:29.329
+Èkejì, àwọn òfin ààbò yàrá-mímọ́ bá àwọn ìlànà ilé-iṣẹ́ ṣíṣí mu ní tààràtà—ìwé-ẹ̀rí binary kékeré tí a fọwọ́ sí, àpótí zero-copy abẹ́-microsecond, olùṣọ́ telemetry, àti olùṣàkójọ ohun-èlò tí a fìdí rẹ̀ múlẹ̀—láìsí ìdè ohun-ìní àdáni kankan.
+
+3
+00:00:29.669 --> 00:00:43.816
+Ẹ̀kẹta, ẹnu-ọ̀nà WebAssembly aládàádúró oní-byte 1,882 ń mú gbogbo òfin ààbò mẹ́rẹ̀ẹ̀rin tí kì í yí padà ṣẹ ní microsecond kan àti lábẹ́ millijoule kan, nígbà tí ó ń fi hàn pé iye ìlànà yàtọ̀ ní ìlọ́po mẹ́wàá sí agbára ìrántí.

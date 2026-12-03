@@ -1,0 +1,58 @@
+{
+  "artifacts": [
+    {
+      "blake3": "9da9f9320505362fd05f82120fbf1bd7f08c1e16d32fadd4a6b87e652cbfeabf",
+      "bytes": 3189,
+      "file": "falsifier-report-craid.json",
+      "sha256": "881454e59bdf442f48887698b0a20e78776b77a69915bbd931e9f15197e9311b"
+    },
+    {
+      "blake3": "b8db36cf4e89b48304e978a09fd1319fac4a0dd535ddc32104cc1ea36fac3e62",
+      "bytes": 2469,
+      "file": "h0-escalating-mirror.json",
+      "sha256": "f3218a9a963ad50317aebf4b8d156d7276b9883fd6d107c7b82a169a3346f95a"
+    },
+    {
+      "blake3": "5ab766a6ccc9cfff0a0cbaa81a9b1e717c51dc75b205bcb29dfb75eae2939308",
+      "bytes": 1633,
+      "file": "h1-coded-matmul-mds.json",
+      "sha256": "a32a8c9c6f12880b54a54e6aebaf1e4681fc6a6ff989e19918cef8dee5f96b01"
+    },
+    {
+      "blake3": "12a8b25776031554fb7aff84e1b6bb5a6811d7075a441da435a9d28faf9d3d43",
+      "bytes": 1074,
+      "file": "h2-freivalds-verify-first.json",
+      "sha256": "757719cf0f02eb464412cc21c580e96f9615cc221e1d97b87c289ec84f70ae43"
+    },
+    {
+      "blake3": "258ba018ecccb250a7fc8df7bc5725ebb9471bbb5bb9d397721e60fad1c263e8",
+      "bytes": 2946,
+      "file": "h3-lp-capability-striping.json",
+      "sha256": "57c59402349ee3cf03cec8f0200d040c27909aa592e6f933a695d51a585da258"
+    },
+    {
+      "blake3": "ef16c9761bdbb307ea55d2accf75c97c69e7cd9bea364e3376251d7aea463de1",
+      "bytes": 1932,
+      "file": "h4-chip-swap-shield.json",
+      "sha256": "c84507a1f1d3312000434eea7177f3b64a7e80dfffbbc786c307451afb06aec8"
+    },
+    {
+      "blake3": "47dca7aba32b6a3b137e346c5b0b7138568b6a621068df9804110cb81081412a",
+      "bytes": 16285,
+      "file": "live-cross-vendor-digests.json",
+      "sha256": "25f9f065b9b77afc4f66d0fc4ceb9f4c174c8f5677c3d6e467f93bcd2f3e5234"
+    },
+    {
+      "blake3": "0fba671c51fa447826dea2a1c811a2c6e673be1dfab065fa77d832dc0cd6c919",
+      "bytes": 3214,
+      "file": "policy-compiler-and-landauer.json",
+      "sha256": "48dc7747ca9b12274f3e72b4af082be945d33feae27d36bae341d5792cf42dbe"
+    }
+  ],
+  "master_seed": 20261203,
+  "pinned_date": "2026-12-03",
+  "schema": "openie.computational_raid.manifest.v1",
+  "study_id": "computational-raid-liquid-silicon",
+  "study_number": 38,
+  "trials_per_hypothesis": 10000
+}

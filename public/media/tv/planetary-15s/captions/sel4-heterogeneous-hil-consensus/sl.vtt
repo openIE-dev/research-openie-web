@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:13.845
+Prvič, sedemintrideset izoliranih zaščitnih domen in trije navidezni stroji pod seL4 prestanejo 12 od 12 hladnih ponovnih zagonov z 22 pasivnimi vrati brez pisanja in 128 mikrodžuli, ohranjenimi do natančnega celega števila.
+
+2
+00:00:14.185 --> 00:00:31.596
+Drugič, na čipu Qualcomm QCM6490 se šest različnih pogonov na čipu — jedra ARM, vektorski DSP Hexagon, nevronski vsebniki QNN in senčilniki skalarnega produkta Adreno GPU — ujema brez bitnega odstopanja znotraj enopaketnih postkvantno pripravljenih predorov Ascon.
+
+3
+00:00:31.936 --> 00:00:49.880
+Tretjič, na siliciju Alif Ensemble E7 triepohna rotacija bliskovnih ključev AES-128 hkrati napaja dve nevronski jedri Ethos-U55 v 432 ciklih s strojnimi nanosekundnimi časovnimi žigi IEEE 1588 in 144 izreki Lean 4.36.

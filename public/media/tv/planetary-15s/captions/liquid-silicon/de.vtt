@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:12.563
+Erstens führen vier konkurrierende Grafikchips von Apple, AMD, NVIDIA und Qualcomm denselben fusionierten On-Chip-Speicherkern aus und versiegeln exakt denselben kryptografischen Digest mit bis zu 46,29-facher Geschwindigkeit.
+
+2
+00:00:12.903 --> 00:00:25.390
+Zweitens verfestigen sich wiederkehrende Lastmuster im Betrieb zu kompakten Lookup-Kernen, die auf dem Apple M3 Ultra 53,0-mal schneller laufen und die Shunt-Energie auf der Jetson-Thor-Platine um das 42,1-Fache senken.
+
+3
+00:00:25.730 --> 00:00:36.883
+Drittens bestätigt das Vorbereitstellen von vier wahrscheinlichen Folgepfaden passende Eingänge in 3,45 bis 4,61 Mikrosekunden, während Bare-Metal-Hypervisor-Domänen ungenutzten Speicher vollständig auf null setzen.

@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:13.745
+Esiteks jätavad jagatud kontekstiga tehisintellekti testid märkamata 199 viga 200-st, samas kui spetsifikatsioonide isoleerimine mutante hävitava värava taha viib lekked nullini ja vähendab kiibi energiatarvet nelikümmend viis korda.
+
+2
+00:00:14.085 --> 00:00:29.329
+Teiseks kanduvad puhta ruumi ohutusreeglid otse avatud tööstusstandarditesse — kompaktsed allkirjastatud binaarkviitungid, alla mikrosekundilised nullkoopia puhvrid, telemeetriavalvurid ja verifitseeritud riistvarakompilaatorid — ilma igasuguse omandusliku lukustuseta.
+
+3
+00:00:29.669 --> 00:00:43.816
+Kolmandaks jõustab eraldiseisev 1882-baidine WebAssembly värav kõik neli turvainvarianti ühe mikrosekundiga ja alla ühe millidžauli, näidates ühtlasi, et käskude arv lahkneb mäluenergiast kümnekordselt.

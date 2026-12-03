@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:13.099
+Àkọ́kọ́, ọmọ ìkọ́lé ìmọ̀ kọ̀ǹpútà mẹ́rìnlélọ́gọ́ta tó dúró lọ́tọ̀ọ̀tọ̀ wọ inú ìbòjú bit 64 kan ṣoṣo àti àwòrán hologram bit 10,240, tí àwọn ègé sọ́fítíwẹ́ẹ̀rì ìpilẹ̀ mẹ́rìnlélógún bo pátápátá ní èdè mẹ́jìdínláàádọ́ta.
+
+2
+00:00:13.439 --> 00:00:26.314
+Èkejì, ìṣàkójọpọ̀ coalgebraic tí kò ní àdánù ṣàṣeyọrí ìṣiṣẹ́ 240 nínú 240 tó péye sí bit, ó pa gbogbo àyípadà kóòdù 512 tí a ya sọ́tọ̀, ó sì tún àṣìṣe ibi-iṣẹ́ méjìlá ṣe láìlo token àwòṣe kankan.
+
+3
+00:00:26.654 --> 00:00:39.406
+Ẹ̀kẹta, ẹnu-ọ̀nà ìṣàpẹẹrẹ Lux tó dúró láàárín ń yẹ àwọn ojú-ìṣiṣẹ́ olùmúlò wò lábẹ́ àwọn ìlànà ìṣàpẹẹrẹ ṣíṣí àti òfin ìrọ̀rùn-lílo ní ìṣẹ́jú-àáyá míkrò 309 fún ojú-ìwòrán kọ̀ọ̀kan, ó sì ń mú gbogbo ojú-ìwòrán àbùkù 50 náà fúnra rẹ̀.

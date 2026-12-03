@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:12.803
+Po pierwsze, zwykłe modele kodu marnują pojemność na zgadywanie nazw zmiennych i interpunkcji, podczas gdy kanoniczna struktura pozycyjna odwzorowuje równoważny kod w językach Rust, Python i C w dokładnie ten sam punkt.
+
+2
+00:00:13.143 --> 00:00:28.202
+Po drugie, na czterech sfederowanych maszynach zachowujące wariancję modele świata utrzymują niemal pełny dwudziestoczterowymiarowy rząd i syntetyzują wszystkie dziewięćdziesiąt sześć niewidzianych wcześniej programów przy zerowej liczbie przepuszczonych błędów oraz pięciotysięcznej oszczędności wyszukiwania.
+
+3
+00:00:28.542 --> 00:00:40.362
+Po trzecie, zweryfikowane programy wykonują 94,4 procent operacji biblioteki standardowej bezpośrednio w pamięci i prowadzą symulowany siłownik robotyczny o częstotliwości 500 herców z dokładnością do pół milimetra.

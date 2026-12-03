@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:15.880
+Primer, projectar tensors estructurats directament des d'un magatzem de memòria d'un sol nivell vincula els operadors en 2,92 a 5,07 nanosegons, fins a 31.532 vegades més ràpid que la deserialització clàssica de fitxers amb zero còpies al munt.
+
+2
+00:00:16.220 --> 00:00:28.644
+Segon, separar els proposants neuronals dels decisors deterministes i acotar les tasques amb reserves de microjoules Cinder redueix 17,09 vegades l'energia de derivació a la placa Jetson Thor mentre atura els bucles descontrolats d'agents.
+
+3
+00:00:28.984 --> 00:00:39.833
+Tercer, les sis primitives post-POSIX d'emmagatzematge, encaminament i llibre major de Kulisch es componen en Rust segur d'anell 3 sense afegir cap línia de codi al nucli privilegiat de 28.001 línies.

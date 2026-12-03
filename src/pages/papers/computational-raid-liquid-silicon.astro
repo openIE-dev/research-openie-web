@@ -1,0 +1,22 @@
+---
+import PaperLayout from '../../layouts/PaperLayout.astro';
+import { Content, getHeadings, frontmatter } from '../../content/papers/computational-raid-liquid-silicon.md';
+
+const headings = getHeadings();
+---
+
+<PaperLayout
+  title={frontmatter.title}
+  deck={frontmatter.deck}
+  status={frontmatter.status}
+  author={frontmatter.author}
+  figuresHref={frontmatter.figures}
+  pdfHref={frontmatter.pdf}
+  description="Computational RAID for Liquid Silicon: capability-sandboxed striping, escalating Byzantine quorums, Reed-Solomon and Lagrange coded matrix multiplication, secret-seed Freivalds verification, Landauer scheme selection, and live three-vendor bit-exact execution across Apple ARM64, AMD Zen 5, and Intel x86_64."
+  headings={headings}
+  paperId={frontmatter.id}
+  basePath="/papers/"
+  genre="Research paper · fault-tolerant distributed computation, coded linear algebra, and thermodynamic scheduling"
+>
+  <Content />
+</PaperLayout>

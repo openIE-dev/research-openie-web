@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:12.065
+Primeiro, automatizar a criação e a manutenção de software é o objetivo de engenharia, enquanto modelos neurais, solucionadores formais e máquinas de estados exatas são escolhas de substrato, e não o objetivo em si.
+
+2
+00:00:12.405 --> 00:00:27.205
+Segundo, laços autorregressivos de tokens inflam o volume de código em mais de mil vezes com 85 por cento de sobrecarga de contexto de entrada, saturando benchmarks guiados mas encontrando apenas 4,7 por cento dos bugs ocultos não sugeridos.
+
+3
+00:00:27.545 --> 00:00:42.358
+Terceiro, encolher a superfície estocástica em formas canônicas de programa, portas mutantes isoladas, cascatas de busca e recibos de memória assinados de 74,9 microjoules trava a execução em quatro arquiteturas de processador.

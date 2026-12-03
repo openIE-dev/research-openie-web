@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:12.197
+Erstens übersetzen Inria Charon und Aeneas anstelle eines handgeschriebenen separaten mathematischen Modells, das vom echten Code abweichen könnte, tatsächlichen Zwischencode des no-std-Rust-Compilers ohne intransparente Axiome nach Lean 4.
+
+2
+00:00:12.537 --> 00:00:24.427
+Zweitens werden alle sieben extrahierten Rust-Kernel maschinell auf vollständige Panikfreiheit, Schutz vor Ganzzahlüberlauf und exakte mathematische Verfeinerung geprüft, ergänzt durch konstruktive Gegenbeispiele dort, wo Schranken verletzt werden.
+
+3
+00:00:24.767 --> 00:00:38.429
+Drittens wird jeder Beweisterm über mehr als 58.600 Deklarationen hinweg von Grund auf durch sechs unabhängige Verifizierer – Lean paranoid, lean4lean, nanoda, con-leche, con-ron und Lean default – erneut geprüft.

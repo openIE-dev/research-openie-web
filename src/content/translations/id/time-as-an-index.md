@@ -1,0 +1,23 @@
+---
+title: "Waktu sebagai Indeks: Apa yang Dibutuhkan untuk Mencari Hari Esok"
+deck: "Sebuah audit formal, numerik, dan empiris atas perlakuan waktu sebagai dimensi yang dapat dikueri melintasi teori kompleksitas, fondasi kuantum, perangkat keras relaksasi analog, kriptografi, model cakrawala terperiksa-kernel Lean 4 (C1 hingga C4, M1 hingga M8), serta 195 anomali dan paradoks terkatalog. Tidak ada pemantau daya dinding atau rel eksternal yang dipasang (board_metered bernilai false)."
+lang: "id"
+source: "time-as-an-index"
+complete: false
+---
+
+<div id="time-as-an-index-what-it-would-take-to-look-up-tomorrow" class="anchor-alias" aria-hidden="true"></div>
+<div id="0-overview" class="anchor-alias" aria-hidden="true"></div>
+<div id="abstract" class="anchor-alias" aria-hidden="true"></div>
+
+## Abstrak
+
+Seandainya keadaan masa depan dari suatu sistem fisik atau komputasional dapat dikueri secara langsung layaknya baris berindeks di dalam tabel relasional, pencarian paksa berurutan, seperti pemulihan kunci kriptografis, pembalikan prabayangan hash, dan pemecahan teka-teki bukti-kerja (*proof-of-work*), akan berhenti melindungi rahasia karena saksi sasaran sesungguhnya tidak pernah absen, melainkan hanya belum terindeks. Studi ini menguji premis tersebut melintasi teori kompleksitas komputasional, retrokausalitas kuantum, perangkat keras relaksasi fisik, reduksi permainan kriptografis, verifikasi formal dalam Lean 4 (`31` teorema terperiksa-kernel dengan nol aksioma `sorry`), model numerik serta simbolik deterministik (`seed = 20261122`), dan tiga katalog publik terstruktur yang berjumlah total `195` entri (`81` laporan anomali temporal, `40` kasus batas ranah-frekuensi fisik, dan `74` paradoks fondasional). Tidak ada alat ukur daya rel perangkat keras maupun arus bolak-balik dinding yang dipasang (`board_metered = false`).
+
+Keputusannya terbelah secara tajam tepat di sepanjang batas antara kurva mirip-waktu tertutup (*closed timelike curves*, CTC) formal dan fisika laboratorium yang telah dikenal. Di dalam model kurva mirip-waktu tertutup titik-tetap Deutsch, komputer klasik maupun kuantum berwaktu polinomial sama-sama mencapai daya komputasi ruang-polinomial penuh, sehingga meruntuhkan tanda tangan kurva eliptik, sandi blok simetris, hash kriptografis, teka-teki bukti-kerja, dan distribusi kunci kuantum siapkan-dan-ukur (QKD) hanya dalam satu kueri titik-tetap tunggal sambil menyisakan skema teoretis-informasi seperti sandi sekali-pakai (*one-time pad*). Sebaliknya, di luar putaran waktu formal, tidak ada satu pun proses fisika yang dikenal yang memberikan pencarian dini: tafsir retrokausal kuantum mewarisi teorema tanpa-pensinyalan (*no-signalling*), putaran teleportasi pasca-seleksi harus membayar tagihan pengulangan berprobabilitas terbalik ($\sim 1/p$, mencapai $1/d^2$ pada rangkaian saksi berkeadaan-$d$), pemecah dinamik analog menukar jumlah langkah dengan fluktuasi energi eksponensial atau presisi frekuensi eksponensial, dan setiap "indeks masa depan" yang dapat diwujudkan secara fisik mereduksi menjadi prakomputasi yang dibatasi oleh pertukaran Hellman $T \cdot M^2 = N^2$ sesudah pengisian sepanjang $N$ langkah yang digagalkan oleh garam acak (*salt*) serta tantangan segar sebelum pembangunan tabel bahkan dapat dimulai.
+
+**Dalam bahasa sederhana**
+
+1. **Di dalam putaran waktu matematis, hampir setiap kunci berbasis matematika terbuka seketika.** Seandainya perangkat keras mampu memaksa sebuah register yang dikirim ke masa lalunya sendiri untuk kembali tanpa berubah, syarat konsistensi semata akan memaksa jawaban nondeterministik dan ruang-polinomial muncul dalam cacah gerbang polinomial; hanya rahasia teoretis-informasi seperti sandi sekali-pakai yang bertahan.
+2. **Dalam fisika yang dikenal saat ini, tidak ada apa pun yang mengirimkan jawaban terbaca mundur melintasi waktu.** Model kuantum pilihan-tertunda dan retrokausal mematuhi kaidah tanpa-pensinyalan marjinal secara eksak, pasca-seleksi membuang kira-kira $1/p$ eksekusi gagal demi mempertahankan satu eksekusi yang konsisten, dan dari `81` laporan anomali temporal teraudit serta `40` anomali atlas frekuensi, nol kasus Kelas A maupun Kelas B bertahan sebagai penerimaan sinyal masa depan yang tak terjelaskan.
+3. **Setiap "pencarian hari esok" yang bekerja dewasa ini adalah prakomputasi yang dibayar di muka.** Membangun tabel hanya menggeser waktu pencarian lebih awal dengan biaya pengisian $N$, tunduk pada batas $T \cdot M^2 = N^2$, mendisipasikan sekurang-kurangnya $k_B T \ln 2$ per bit terhapus, dan gagal total kapan pun garam acak baru atau hash blok sebelumnya menahan pertanyaan hingga tepat pada saat pemakaian.

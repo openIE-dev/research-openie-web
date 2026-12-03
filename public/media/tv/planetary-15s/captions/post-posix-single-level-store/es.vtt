@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:15.880
+Primero, proyectar tensores estructurados directamente desde un almacén de memoria de nivel único vincula operadores en 2,92 a 5,07 nanosegundos, hasta 31.532 veces más rápido que la deserialización heredada de archivos y con cero copias en el montículo.
+
+2
+00:00:16.220 --> 00:00:28.644
+Segundo, separar los proponentes neuronales de los decisores deterministas y acotar las tareas con reservas de microjulios Cinder reduce 17,09 veces la energía de derivación en placa de Jetson Thor mientras detiene bucles desbocados de agentes.
+
+3
+00:00:28.984 --> 00:00:39.833
+Tercero, las seis primitivas post-POSIX de almacenamiento, enrutamiento y libro mayor de Kulisch se componen en Rust seguro de anillo 3 sin añadir una sola línea de código al núcleo privilegiado de 28.001 líneas.

@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:13.845
+Ensiksi kolmekymmentäseitsemän eristettyä suojausaluetta ja kolme virtuaalikonetta seL4-ytimen alaisuudessa läpäisevät 12 kylmäkäynnistystä 12:sta 22 kirjoittamattomalla passiivisella portilla ja täsmälleen kokonaisluvuksi säilytetyllä 128 mikrojoulella.
+
+2
+00:00:14.185 --> 00:00:31.596
+Toiseksi Qualcomm QCM6490 -piirillä kuusi erillistä sirunsisäistä yksikköä – ARM-ytimet, Hexagon-vektori-DSP, QNN-neurokontit ja Adreno GPU:n pistetulovarjostimet – pääsevät yksimielisyyteen ilman bittiryömintää yksipakettisissa kvanttiturvallisissa Ascon-tunneleissa.
+
+3
+00:00:31.936 --> 00:00:49.880
+Kolmanneksi Alif Ensemble E7 -piillä kolmen epookin AES-128-flash-avaimenkierto syöttää kahta Ethos-U55-neuroydintä samanaikaisesti 432 jaksolla laitteistopohjaisilla IEEE 1588 -nanosekuntiaikaleimoilla ja 144 Lean 4.36 -lauseella.

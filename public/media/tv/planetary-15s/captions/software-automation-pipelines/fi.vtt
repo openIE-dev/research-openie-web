@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:12.065
+Ensiksi ohjelmistojen luomisen ja ylläpidon automatisointi on varsinainen insinööritavoite, kun taas neuromallit, formaalit ratkaisijat ja tarkat tilakoneet ovat alustavalintoja eivätkä itse tavoite.
+
+2
+00:00:12.405 --> 00:00:27.205
+Toiseksi autoregressiiviset token-silmukat paisuttavat koodimäärän yli tuhatkertaiseksi 85 prosentin syötekontekstin yleiskustannuksella, mikä kyllästää ohjatut vertailutestit mutta löytää vain 4,7 prosenttia ohjaamattomista piilevistä virheistä.
+
+3
+00:00:27.545 --> 00:00:42.358
+Kolmanneksi stokastisen pinnan supistaminen kanonisiin ohjelmamuotoihin, eristettyihin mutanttiportteihin, hakukaskadeihin ja allekirjoitettuihin 74,9 mikrojoulen muistikuittauksiin lukitsee suorituksen neljällä suoritinarkkitehtuurilla.

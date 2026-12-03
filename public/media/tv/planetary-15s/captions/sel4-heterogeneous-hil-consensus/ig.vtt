@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:13.845
+Nke mbụ, ngalaba nchebe iri atọ na asaa dịpụrụ adịpụ na igwe mebere atọ n'okpuru seL4 gafere mmalite oyi 12 n'ime 12 site n'ọnụ ụzọ na-adịghị ede ihe 22 na microjoule 128 echekwara ruo n'ọnụọgụ zuru ezu.
+
+2
+00:00:14.185 --> 00:00:31.596
+Nke abụọ, na Qualcomm QCM6490, injin isii dị iche iche dị n'ime mgbawa—isi ARM, Hexagon vector DSP, igbe akwara QNN, na Adreno GPU dot-product shaders—na-ekwekọrịta n'enweghị ndọpụ bit ọ bụla n'ime ọwara Ascon nke otu ngwugwu dị njikere maka oge post-quantum.
+
+3
+00:00:31.936 --> 00:00:49.880
+Nke atọ, na silicon Alif Ensemble E7, ntụgharị igodo flash AES-128 nke oge atọ na-enye isi akwara Ethos-U55 abụọ nri n'otu oge n'ime okirikiri 432 yana akara oge nanosecond nke akụrụngwa IEEE 1588 na usoro ọmụmụ Lean 4.36 dị 144.

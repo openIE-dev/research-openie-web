@@ -1,0 +1,176 @@
+{
+  "audited_system_count": 9,
+  "discarded_capacity_fraction_max": 0.9808,
+  "discarded_capacity_fraction_mean": 0.8688,
+  "discarded_capacity_fraction_min": 0.725,
+  "lecun_epistemic_attribution": {
+    "paraphrase_note": "The shorthand 'language is articulation, not intelligence' is explicitly documented as a conceptual paraphrase summarizing this representational separation, NOT a verbatim quotation.",
+    "source_ref": "lecun_fridman_2024",
+    "verbatim_observation_1": "Language is a very approximate representation of percepts and/or mental models.",
+    "verbatim_observation_2": "Most of what we learn and most of our knowledge is through our observation and interaction with the real world, not through language."
+  },
+  "pinned_date": "2026-12-03",
+  "schema": "openie.sensory_channels.bci_collapse.v1",
+  "systems": [
+    {
+      "collapse_bottleneck": "1D Qwerty character stream",
+      "collapsed_text_bps": 11.5,
+      "discarded_information_fraction": 0.8231,
+      "erased_dimensions": [
+        "Spatial referent ray",
+        "Continuous motor force (@flux)",
+        "Pre-commit neural conflict (@epist)",
+        "Prosodic cadence (@tempo)"
+      ],
+      "name": "Meta Brain2Qwerty (Scalp MEG / EEG -> Qwerty Text)",
+      "physical_carrier": "C4 Magnetophysiological + C3 Bioelectric (T0)",
+      "primary_refs": [
+        "defossez_2023",
+        "levy_brain2qwerty_2026"
+      ],
+      "raw_physiological_bps": 65.0,
+      "reported_metric": "~29-32% MEG character error rate (CER) on non-invasive typed sentence decoding",
+      "system_id": "meta_brain2qwerty_meg"
+    },
+    {
+      "collapse_bottleneck": "1D discrete character sequence + cloned TTS readout",
+      "collapsed_text_bps": 24.0,
+      "discarded_information_fraction": 0.8909,
+      "erased_dimensions": [
+        "Affective/pragmatic pitch nuance beyond 4 lexical tones",
+        "Spatial container deixis",
+        "Graded hesitation certainty (@epist)"
+      ],
+      "name": "Huashan / StairMed Dual-Stream Mandarin Speech BCI (256-ch ECoG -> Mandarin Characters)",
+      "physical_carrier": "C3 Subdural High-Density ECoG (T2)",
+      "primary_refs": [
+        "liu_mandarin_2023"
+      ],
+      "raw_physiological_bps": 220.0,
+      "reported_metric": ">95% attempted (~80 char/min) & >90% imagined (~110 char/min) Mandarin character decoding",
+      "system_id": "huashan_stairmed_mandarin_ecog"
+    },
+    {
+      "collapse_bottleneck": "1D LLM-prior-biased English sentence tokens",
+      "collapsed_text_bps": 3.3,
+      "discarded_information_fraction": 0.725,
+      "erased_dimensions": [
+        "Substitutes ungrounded LLM corpus priors for true user referent",
+        "Erases ERN veto against plausible-looking wrong suggestions"
+      ],
+      "name": "ChatBCI-Assist (Scalp EEG P300 Speller + LLM Autocomplete -> Text)",
+      "physical_carrier": "C3 Non-Invasive Scalp EEG P300 (T0)",
+      "primary_refs": [
+        "hong_chatbci_2024"
+      ],
+      "raw_physiological_bps": 12.0,
+      "reported_metric": "P300 character selection accelerated by LLM word/sentence suggestions",
+      "system_id": "chatbci_p300_llm"
+    },
+    {
+      "collapse_bottleneck": "1D autoregressive language-model text beam search",
+      "collapsed_text_bps": 2.8,
+      "discarded_information_fraction": 0.8,
+      "erased_dimensions": [
+        "Exact spatial coordinates & twin-object identity",
+        "Sub-second causal timing (@tempo)",
+        "Sub-150 ms motor/error veto"
+      ],
+      "name": "Non-Invasive fMRI BOLD Semantic Reconstruction (BOLD -> GPT Prose)",
+      "physical_carrier": "C4 Nuclear Spin / Hemodynamic BOLD fMRI (T0)",
+      "primary_refs": [
+        "tang_2023"
+      ],
+      "raw_physiological_bps": 14.0,
+      "reported_metric": "Continuous narrative gist reconstruction across 4-10 s hemodynamic window",
+      "system_id": "tang_fmri_semantic_llm"
+    },
+    {
+      "collapse_bottleneck": "1D vocabulary token sequence",
+      "collapsed_text_bps": 4.2,
+      "discarded_information_fraction": 0.8091,
+      "erased_dimensions": [
+        "Physical scene containment S_t",
+        "Continuous actuator force (@flux)",
+        "Paraconsistent (1,1) conflict retention"
+      ],
+      "name": "BrainMosaic (Scalp EEG Semantic Graph -> Text Tokens)",
+      "physical_carrier": "C3 Non-Invasive Scalp EEG (T0)",
+      "primary_refs": [
+        "li_brainmosaic_2026"
+      ],
+      "raw_physiological_bps": 22.0,
+      "reported_metric": "EEG semantic fragment assembly into discrete lexical tokens",
+      "system_id": "brainmosaic_eeg_tokens"
+    },
+    {
+      "collapse_bottleneck": "1D character sequence when serialized into text/LLM prompts",
+      "collapsed_text_bps": 11.6,
+      "discarded_information_fraction": 0.9517,
+      "erased_dimensions": [
+        "Continuous 6-DOF grip Newtons & tendon co-contraction stiffness (@flux)",
+        "15-45 ms pre-movement electromechanical lead (@tempo)"
+      ],
+      "name": "CTRL-labs / Meta Neuromotor Wristband (16-ch Wrist sEMG -> 20.9 wpm Handwriting Text)",
+      "physical_carrier": "C3 Peripheral Motor-Unit sEMG (T0)",
+      "primary_refs": [
+        "kaifosh_ctrllabs_2025"
+      ],
+      "raw_physiological_bps": 240.0,
+      "reported_metric": "20.9 wpm (~21 wpm) discrete handwriting text entry alongside separate cursor/pinch primitives",
+      "system_id": "ctrllabs_meta_wrist_semg"
+    },
+    {
+      "collapse_bottleneck": "1D ASCII character string",
+      "collapsed_text_bps": 12.5,
+      "discarded_information_fraction": 0.9808,
+      "erased_dimensions": [
+        "Pen pressure/velocity continuum",
+        "3D spatial target rays",
+        "Direct reversible object manipulation"
+      ],
+      "name": "Intracortical Motor-Cortex Handwriting BCI (192-ch Utah Array -> ASCII)",
+      "physical_carrier": "C3 Intracortical Single-Unit / Multi-Unit Spikes (T3)",
+      "primary_refs": [
+        "willett_2021"
+      ],
+      "raw_physiological_bps": 650.0,
+      "reported_metric": "90 characters/min (~18 wpm, 94.1% raw / 99% with LM) ASCII character stream",
+      "system_id": "willett_intracortical_handwriting"
+    },
+    {
+      "collapse_bottleneck": "1D word transcript whenever downstream AI consumes only the decoded text channel",
+      "collapsed_text_bps": 38.0,
+      "discarded_information_fraction": 0.9525,
+      "erased_dimensions": [
+        "Non-lexical vocal prosody, affective facial gesture (when text-only), and physical scene deixis"
+      ],
+      "name": "Intracortical & Subdural Speech Neuroprostheses (62-78 wpm Text vs Avatar)",
+      "physical_carrier": "C3 Intracortical MEA (T3) & Subdural 253-ch ECoG (T2)",
+      "primary_refs": [
+        "moses_2021",
+        "willett_2023",
+        "metzger_2023"
+      ],
+      "raw_physiological_bps": 800.0,
+      "reported_metric": "62 wpm (Willett 2023) & 78 wpm (Metzger 2023) text; Metzger adds parallel non-text facial avatar tier",
+      "system_id": "willett_metzger_speech_neuroprostheses"
+    },
+    {
+      "collapse_bottleneck": "Discrete class label / command string in conventional agent interfaces",
+      "collapsed_text_bps": 4.0,
+      "discarded_information_fraction": 0.8857,
+      "erased_dimensions": [
+        "Continuous 2D/3D target manifold (@flux) and pre-execution planning lead window (@tempo)"
+      ],
+      "name": "Posterior Parietal Functional Ultrasound BCI (100 um fUS Pre-Movement Intent)",
+      "physical_carrier": "C5 Deep-Brain Functional Ultrasound (T1)",
+      "primary_refs": [
+        "norman_2021"
+      ],
+      "raw_physiological_bps": 35.0,
+      "reported_metric": "Single-trial 8-direction reach/saccade motor planning decoded prior to movement execution",
+      "system_id": "norman_fus_pre_movement"
+    }
+  ]
+}

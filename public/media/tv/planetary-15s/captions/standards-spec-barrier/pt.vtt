@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:13.745
+Primeiro, testes de IA com contexto compartilhado deixam passar 199 de 200 bugs, enquanto isolar especificações atrás de uma porta eliminadora de mutantes reduz as fugas a zero e corta a energia do chip em quarenta e cinco vezes.
+
+2
+00:00:14.085 --> 00:00:29.329
+Segundo, regras de segurança de sala limpa mapeiam-se diretamente em padrões abertos da indústria — recibos binários compactos assinados, buffers zero-copy abaixo de um microssegundo, guardas de telemetria e compiladores de hardware verificados — sem aprisionamento proprietário.
+
+3
+00:00:29.669 --> 00:00:43.816
+Terceiro, uma porta WebAssembly autônoma de 1.882 bytes impõe todos os quatro invariantes de segurança em um microssegundo e abaixo de um milijoule, demonstrando que a contagem de instruções diverge dez vezes da energia de memória.

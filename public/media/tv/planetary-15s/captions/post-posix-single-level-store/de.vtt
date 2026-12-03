@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:15.880
+Erstens bindet das direkte Einblenden strukturierter Tensoren aus einem einstufigen Speichersystem Operatoren in 2,92 bis 5,07 Nanosekunden – bis zu 31.532-mal schneller als klassische Dateideserialisierung bei null Heap-Kopien.
+
+2
+00:00:16.220 --> 00:00:28.644
+Zweitens senkt die Trennung neuronaler Vorschlagsmodule von deterministischen Entscheidungsmodulen samt Aufgabenbegrenzung durch Cinder-Mikrojoule-Reserven die Shunt-Energie der Jetson-Thor-Platine um das 17,09-Fache und stoppt endlose Agentenschleifen.
+
+3
+00:00:28.984 --> 00:00:39.833
+Drittens fügen sich alle sechs Post-POSIX-Primitiven für Speicherung, Routing und Kulisch-Hauptbuch in sicherem Ring-3-Rust zusammen, ohne dem 28.001 Zeilen umfassenden privilegierten Kernel eine einzige Codezeile hinzuzufügen.

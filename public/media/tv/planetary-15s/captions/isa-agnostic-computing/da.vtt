@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:11.775
+For det første forsegler elleve kompilerede binære filer på tværs af 32-bit og 64-bit ordbredder samt little-endian og big-endian byterækkefølger nøjagtigt det samme 256-bit kryptografiske fingeraftryk med nul bitafvigelse.
+
+2
+00:00:12.115 --> 00:00:25.891
+For det andet udsender RISC-V RVA23 i 100 procent sikker Rust uden leverandør-C-biblioteker 632 native vektor- og bitmanipulationsinstruktioner sideløbende med LoongArch64, OpenPOWER, IBM Z og OpenSPARC V9.
+
+3
+00:00:26.231 --> 00:00:36.866
+For det tredje forbliver Gosset-gittermatrixprodukter, 10.000-bit hyperdimensionelle opslag og Merkle-vægtbundter byte-identiske på tværs af alle elleve CPU-mål og fjorten globale acceleratorfamilier.

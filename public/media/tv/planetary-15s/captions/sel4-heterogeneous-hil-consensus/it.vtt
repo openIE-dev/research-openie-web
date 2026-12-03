@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:13.845
+Primo, trentasette domini di protezione isolati e tre macchine virtuali sotto seL4 superano 12 riavvii a freddo su 12 con 22 porte passive a zero scritture e 128 microjoule conservati all'intero esatto.
+
+2
+00:00:14.185 --> 00:00:31.596
+Secondo, su Qualcomm QCM6490, sei distinti motori su chip — core ARM, DSP vettoriale Hexagon, container neurali QNN e shader di prodotto scalare Adreno GPU — concordano con deriva di zero bit all'interno di tunnel Ascon a pacchetto singolo pronti per il post-quantistico.
+
+3
+00:00:31.936 --> 00:00:49.880
+Terzo, su silicio Alif Ensemble E7, la rotazione delle chiavi flash AES-128 a tre epoche alimenta simultaneamente due core neurali Ethos-U55 in 432 cicli con timestamp hardware al nanosecondo IEEE 1588 e 144 teoremi Lean 4.36.

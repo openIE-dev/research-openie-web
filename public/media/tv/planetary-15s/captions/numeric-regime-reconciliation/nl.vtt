@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:18.679
+Ten eerste geldt noch het alleen-gehele-getallen-, noch het alleen-drijvendekommadogma overal: sub-bit-opzoektabelen winnen 1,18 keer op Jetson Thor-shuntenergie wanneer gewichten buiten de cache vallen, terwijl vastgezette drijvendekomma-eenheden 1,66 tot 4,75 keer winnen bij warme cache of batchverwerking.
+
+2
+00:00:19.019 --> 00:00:34.398
+Ten tweede wees controle van onze eerdere mainframetest uit dat een emulatorfout uit 2020 — niet IEEE-754-decimalen — de afwijking veroorzaakte, en houden verticale paarsgewijze bomen native drijvendekommagetallen bit-identiek over tien architecturen.
+
+3
+00:00:34.738 --> 00:00:52.185
+Ten derde blijft het begrenzen van systolische tegels op 512 stappen exact binnen 24-bits float-mantisses, terwijl een 4.352-bits Kulisch-superaccumulator energie optelt over 616 grootteordes zonder negatieve joule-uitdoving.

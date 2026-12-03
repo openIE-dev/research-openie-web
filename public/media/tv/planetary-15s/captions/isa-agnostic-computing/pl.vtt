@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:11.775
+Po pierwsze, jedenaście skompilowanych plików binarnych obejmujących szerokości słowa 32- i 64-bitowe oraz porządki bajtów little-endian i big-endian pieczętuje dokładnie ten sam 256-bitowy skrót kryptograficzny z zerowym dryfem bitowym.
+
+2
+00:00:12.115 --> 00:00:25.891
+Po drugie, w 100-procentowo bezpiecznym języku Rust bez zewnętrznych bibliotek C dostawców, architektura RISC-V RVA23 emituje 632 natywne instrukcje wektorowe i manipulacji bitami obok LoongArch64, OpenPOWER, IBM Z oraz OpenSPARC V9.
+
+3
+00:00:26.231 --> 00:00:36.866
+Po trzecie, iloczyny macierzowe na kracie Gosseta, 10 000-bitowe wyszukiwania hiperwymiarowe i pakiety wag Merkle'a pozostają identyczne co do bajtu na wszystkich jedenastu docelowych architekturach CPU i czternastu globalnych rodzinach akceleratorów.

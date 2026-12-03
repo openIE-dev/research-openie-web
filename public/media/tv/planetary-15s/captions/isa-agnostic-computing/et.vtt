@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:11.775
+Esiteks pitseerivad üksteist kompileeritud binaari, mis hõlmavad 32- ja 64-bitiseid sõnalaiusi ning little-endian ja big-endian baidijärjestusi, nullbitise triiviga täpselt sama 256-bitise krüptograafilise räsi.
+
+2
+00:00:12.115 --> 00:00:25.891
+Teiseks väljastab RISC-V RVA23 100 protsenti turvalises Rustis ilma tootjate C-teekideta 632 loomulikku vektori- ja bititöötluskäsku kõrvuti LoongArch64, OpenPOWERi, IBM Z ja OpenSPARC V9 arhitektuuridega.
+
+3
+00:00:26.231 --> 00:00:36.866
+Kolmandaks püsivad Gosset' võre maatriksikorrutised, 10 000-bitised hüpermõõtmelised otsingud ja Merkle'i kaalukimbud bait-baidilt identsed kõigi üheteistkümne CPU-sihtmärgi ja neljateistkümne üleilmse kiirendiperekonna lõikes.

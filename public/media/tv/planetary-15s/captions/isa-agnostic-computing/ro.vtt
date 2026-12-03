@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:11.775
+În primul rând, unsprezece fișiere binare compilate care acoperă lățimi de cuvânt pe 32 și 64 de biți plus ordini ale octeților little-endian și big-endian sigilează exact același rezumat criptografic pe 256 de biți, cu derivă de zero biți.
+
+2
+00:00:12.115 --> 00:00:25.891
+În al doilea rând, în Rust 100 la sută sigur, fără biblioteci C ale furnizorilor, RISC-V RVA23 emite 632 de instrucțiuni native vectoriale și de manipulare a biților alături de LoongArch64, OpenPOWER, IBM Z și OpenSPARC V9.
+
+3
+00:00:26.231 --> 00:00:36.866
+În al treilea rând, produsele matriciale pe rețeaua Gosset, căutările hiperdimensionale pe 10.000 de biți și pachetele de ponderi Merkle rămân identice la nivel de octet pe toate cele unsprezece ținte CPU și paisprezece familii globale de acceleratoare.

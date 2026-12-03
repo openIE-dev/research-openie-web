@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:12.197
+Na farko, maimakon rubuta samfurin lissafi daban da hannu wanda zai iya kaucewa daga ainihin lambar, Inria Charon da Aeneas suna fassara ainihin lambar tsakiya ta mai haɗa no-std Rust zuwa Lean 4 ba tare da wata ka'ida mai duhu ba.
+
+2
+00:00:12.537 --> 00:00:24.427
+Na biyu, dukkan cibiyoyin Rust guda bakwai da aka ciro ana bincika su da na'ura don tabbatar da rashin firgici kwata-kwata, kariya daga cikar lambobi, da ingantaccen gyaran lissafi tare da misalai masu ma'ana inda iyakoki suka karye.
+
+3
+00:00:24.767 --> 00:00:38.429
+Na uku, ana sake gwada kowane zaren hujja tun daga farko a cikin masu tantancewa shida masu zaman kansu—Lean paranoid, lean4lean, nanoda, con-leche, con-ron, da Lean default—a cikin bayanan ayyana fiye da 58,600.

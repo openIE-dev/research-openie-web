@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:12.065
+Una, ang pag-automate sa paggawa at pagpapanatili ng software ang layuning pang-inhinyeriya, samantalang ang mga neural model, formal solver, at eksaktong state machine ay mga pagpipiliang pundasyon lamang at hindi ang mismong layunin.
+
+2
+00:00:12.405 --> 00:00:27.205
+Pangalawa, pinalolobo nang mahigit sanlibong ulit ng mga autoregressive token loop ang dami ng code na may 85 porsiyentong input-context overhead, na pumupuno sa mga may-gabay na benchmark ngunit nakahahanap lamang ng 4.7 porsiyento ng mga nakatagong bug na walang gabay.
+
+3
+00:00:27.545 --> 00:00:42.358
+Pangatlo, ang pagpapaliit sa stochastic surface tungo sa mga canonical program form, nakahiwalay na mutant gate, lookup cascade, at nilagdaang 74.9-microjoule memory receipt ay nagbubuklod ng pagpapatakbo sa apat na arkitektura ng processor.

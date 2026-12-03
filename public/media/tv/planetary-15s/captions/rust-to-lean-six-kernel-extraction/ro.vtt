@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:12.197
+În primul rând, în loc să scriem manual un model matematic separat care s-ar putea abate de la codul real, Inria Charon și Aeneas traduc codul intermediar efectiv al compilatorului Rust no-std în Lean 4 cu zero axiome opace.
+
+2
+00:00:12.537 --> 00:00:24.427
+În al doilea rând, toate cele șapte nuclee Rust extrase sunt verificate automat pentru absența totală a panicilor, siguranța la depășirea întregilor și rafinarea matematică exactă, alături de contraexemple constructive acolo unde limitele cedează.
+
+3
+00:00:24.767 --> 00:00:38.429
+În al treilea rând, fiecare termen de demonstrație este rulat din nou de la zero prin șase verificatoare independente — Lean paranoid, lean4lean, nanoda, con-leche, con-ron și Lean default — pe parcursul a peste 58.600 de declarații.

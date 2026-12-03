@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:12.197
+Okokuqala, esikhundleni sokubhala ngesandla imodeli yezibalo ehlukile engase iphambuke kukhodi yangempela, i-Inria Charon ne-Aeneas zihumushela ikhodi yangempela ephakathi ye-compiler ye-no-std Rust ku-Lean 4 ngaphandle kwama-axiom angacaci.
+
+2
+00:00:12.537 --> 00:00:24.427
+Okwesibili, wonke ama-kernel ayisikhombisa e-Rust akhishiwe ahlolwa ngomshini ukuze aqinisekise ukungabi bikho nhlobo kwe-panic, ukuphepha ekuchichimeni kwezinamba eziphelele, nokucwengwa okuqondile kwezibalo kanye nezibonelo eziphikisayo ezakhayo lapho imingcele yephuka khona.
+
+3
+00:00:24.767 --> 00:00:38.429
+Okwesithathu, lonke igama lobufakazi lidlalwa kabusha kusukela phansi kuzo zonke iziqinisekisi eziyisithupha ezizimele—i-Lean paranoid, i-lean4lean, i-nanoda, i-con-leche, i-con-ron, ne-Lean default—ezitatimendeni ezingaphezu kuka-58,600.

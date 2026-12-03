@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:18.679
+Àkọ́kọ́, ìgbàgbọ́ nọ́ńbà-odidi nìkan tàbí float-nìkan kò ṣiṣẹ́ níbi gbogbo: àtẹ ìwádìí abẹ́-bit ń bori ní ìlọ́po 1.18 lórí agbára Jetson Thor nígbà tí ìwọ̀n bá kọjá cache, nígbà tí ẹ̀yà floating-point ń bori ní ìlọ́po 1.66 sí 4.75 nígbà tí cache bá gbóná tàbí ní ìdìpọ̀.
+
+2
+00:00:19.019 --> 00:00:34.398
+Èkejì, àyẹ̀wò ìdánwò mainframe wa ti tẹ́lẹ̀ fi hàn pé àṣìṣe emulator ọdún 2020—kì í ṣe IEEE-754—ló fa ìyàtọ̀ náà, àti pé igi ìsopọ̀-méjìméjì òòró ń pa floating-point mọ́ láìyàtọ̀ ní bit kan lórí ọ̀nà-ìkọ́ ẹ̀rọ mẹ́wàá.
+
+3
+00:00:34.738 --> 00:00:52.185
+Ẹ̀kẹta, dídè àwọn táìlì systolic mọ́ ìgbésẹ̀ 512 ń dúróore gan-an nínú mantissa bit 24, nígbà tí àkójọpọ̀-ńlá Kulisch oní-bit 4,352 ń ròpọ̀ agbára kọjá ìpele 616 láìsí ìparẹ́ joule òdì.

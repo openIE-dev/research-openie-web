@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:18.679
+Premièrement, ni le dogme du tout-entier ni celui du tout-flottant ne vaut partout : les tables de consultation sous-bit gagnent d'un facteur 1,18 sur l'énergie de shunt Jetson Thor quand les poids débordent du cache, tandis que les unités flottantes épinglées gagnent d'un facteur 1,66 à 4,75 à chaud dans le cache ou par lots.
+
+2
+00:00:19.019 --> 00:00:34.398
+Deuxièmement, l'audit de notre ancien test sur grand système a montré qu'un bogue d'émulateur de 2020 — et non les décimaux IEEE-754 — causait la dérive, et les arbres verticaux par paires gardent le flottant natif identique au bit près sur dix architectures.
+
+3
+00:00:34.738 --> 00:00:52.185
+Troisièmement, borner les tuiles systoliques à 512 prises reste exact dans les mantisses flottantes de 24 bits, tandis qu'un superaccumulateur de Kulisch de 4 352 bits somme l'énergie sur 616 ordres de grandeur sans annulation à joules négatifs.

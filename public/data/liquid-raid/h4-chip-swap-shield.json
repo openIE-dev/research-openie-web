@@ -1,0 +1,42 @@
+{
+  "apple_m6_generational_context": "At projected Apple M6 gains (~10-12% 1T, ~21-27% MT over M5), single-node replacement moves a 5-node pool by only +4.2% to +5.4%, eliminating vendor upgrade lock-in.",
+  "gate_passed": true,
+  "hypothesis": "H4: 1.5x Chip-Swap Shield (Replacing 1 node in an N-node capability-striped pool with a 1.5x faster or 1/1.5x slower chip bounds fleet throughput delta to 1 + (alpha - 1)/N — +16.67%/-11.11% at N=3 and +10.00%/-6.67% at N=5 vs +50.0%/-33.3% single-chip swing — with 100% golden digest invariance).",
+  "pool_N3": {
+    "analytical_1_5x_upgrade_factor": 1.166667,
+    "analytical_inv_1_5x_degrade_factor": 0.888889,
+    "degrade_outcome_delta_pct": -11.1127,
+    "golden_digest_invariance_count": 10000,
+    "golden_digest_invariance_pct": 100.0,
+    "measured_mean_1_5x_upgrade_factor": 1.16669,
+    "measured_mean_inv_1_5x_degrade_factor": 0.888873,
+    "pool_size_N": 3,
+    "trials": 10000,
+    "upgrade_outcome_delta_pct": 16.669
+  },
+  "pool_N5": {
+    "analytical_1_5x_upgrade_factor": 1.1,
+    "analytical_inv_1_5x_degrade_factor": 0.933333,
+    "degrade_outcome_delta_pct": -6.6658,
+    "golden_digest_invariance_count": 10000,
+    "golden_digest_invariance_pct": 100.0,
+    "measured_mean_1_5x_upgrade_factor": 1.099988,
+    "measured_mean_inv_1_5x_degrade_factor": 0.933342,
+    "pool_size_N": 5,
+    "trials": 10000,
+    "upgrade_outcome_delta_pct": 9.9988
+  },
+  "schema": "openie.computational_raid.h4_chip_swap_shield.v1",
+  "single_chip_baseline_N1": {
+    "analytical_1_5x_upgrade_factor": 1.5,
+    "analytical_inv_1_5x_degrade_factor": 0.666667,
+    "degrade_outcome_delta_pct": -33.3333,
+    "golden_digest_invariance_count": 10000,
+    "golden_digest_invariance_pct": 100.0,
+    "measured_mean_1_5x_upgrade_factor": 1.5,
+    "measured_mean_inv_1_5x_degrade_factor": 0.666667,
+    "pool_size_N": 1,
+    "trials": 10000,
+    "upgrade_outcome_delta_pct": 50.0
+  }
+}

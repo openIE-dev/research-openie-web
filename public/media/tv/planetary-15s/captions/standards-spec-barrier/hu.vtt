@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:13.745
+Először: a megosztott kontextusú MI-tesztek 200 hibából 199-et elvétenek, míg a specifikációk mutánsirtó kapu mögé szigetelése nullára csökkenti a kiszökő hibákat, és negyvenötszörösére mérsékli a chip energiaigényét.
+
+2
+00:00:14.085 --> 00:00:29.329
+Másodszor: a tisztatéri biztonsági szabályok közvetlenül nyílt iparági szabványokra képezhetők le — kompakt, aláírt bináris nyugtákra, mikroszekundum alatti másolásmentes pufferekre, telemetriai őrökre és igazolt hardverfordítókra — nulla gyártói bezártsággal.
+
+3
+00:00:29.669 --> 00:00:43.816
+Harmadszor: egy 1882 bájtos önálló WebAssembly-kapu egyetlen mikroszekundum és kevesebb mint egy millijoule alatt érvényesíti mind a négy biztonsági invariánst, miközben megmutatja, hogy az utasításszám tízszeresen eltér a memóriaenergiától.

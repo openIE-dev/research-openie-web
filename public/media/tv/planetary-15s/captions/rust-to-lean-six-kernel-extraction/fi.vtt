@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:12.197
+Ensiksi sen sijaan, että kirjoitettaisiin käsin erillinen matemaattinen malli, joka voisi erkaantua todellisesta koodista, Inria Charon ja Aeneas kääntävät no-std Rust -kääntäjän todellisen välikoodin Lean 4 -muotoon ilman yhtäkään läpinäkymätöntä aksioomaa.
+
+2
+00:00:12.537 --> 00:00:24.427
+Toiseksi kaikki seitsemän poimittua Rust-ydintä tarkistetaan koneellisesti täydellisen paniikittomuuden, kokonaislukujen ylivuototurvallisuuden ja tarkan matemaattisen jalostuksen osalta yhdessä konstruktiivisten vastaesimerkkien kanssa siellä, missä rajat rikkoutuvat.
+
+3
+00:00:24.767 --> 00:00:38.429
+Kolmanneksi jokainen todistustermi toistetaan alusta alkaen kuudessa riippumattomassa tarkistimessa – Lean paranoid, lean4lean, nanoda, con-leche, con-ron ja Lean default – yli 58 600 määrittelyn laajuudelta.

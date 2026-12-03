@@ -14,6 +14,7 @@ const STATIC = [
   '/faq/',
   '/standards/',
   '/replication/',
+  '/offline/',
   '/living/',
   '/living/fpga-sim/alchitry/',
   '/live/',

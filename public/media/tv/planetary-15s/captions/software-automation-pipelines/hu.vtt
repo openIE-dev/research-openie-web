@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:12.065
+Először: a szoftveralkotás és -karbantartás automatizálása a mérnöki cél, míg a neurális modellek, a formális megoldók és a pontos állapotgépek hordozóválasztások, nem pedig maga a cél.
+
+2
+00:00:12.405 --> 00:00:27.205
+Másodszor: az autoregresszív tokenhurkok több mint ezerszeresére duzzasztják a kódterjedelmet 85 százalékos bemeneti kontextustöbblettel, telítve az irányított teszteket, miközben a nem irányított rejtett hibáknak csupán 4,7 százalékát találják meg.
+
+3
+00:00:27.545 --> 00:00:42.358
+Harmadszor: a sztochasztikus felület kanonikus programformákra, izolált mutánskapukra, keresési kaszkádokra és aláírt, 74,9 mikrojoule-os memórianyugtákra zsugorítása négy processzorarchitektúrán rögzíti a végrehajtást.

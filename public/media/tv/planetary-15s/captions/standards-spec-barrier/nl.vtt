@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:13.745
+Ten eerste missen AI-tests met gedeelde context 199 van de 200 bugs, terwijl het isoleren van specificaties achter een mutantdodende poort het aantal ontsnappingen tot nul terugbrengt en de chipenergie vijfenveertig keer verlaagt.
+
+2
+00:00:14.085 --> 00:00:29.329
+Ten tweede sluiten cleanroom-veiligheidsregels zonder enige propriëtaire lock-in rechtstreeks aan op open industriestandaarden — compacte ondertekende binaire bewijzen, zero-copy-buffers onder de microseconde, telemetriebewakers en geverifieerde hardwarecompilers.
+
+3
+00:00:29.669 --> 00:00:43.816
+Ten derde dwingt een zelfstandige WebAssembly-poort van 1.882 bytes alle vier beveiligingsinvarianten af in één microseconde en onder één millijoule, terwijl hij aantoont dat instructieaantallen een factor tien afwijken van geheugenenergie.

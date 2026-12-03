@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:13.745
+Premièrement, les tests d'IA à contexte partagé manquent 199 bogues sur 200, tandis que l'isolement des spécifications derrière une porte éliminatrice de mutants ramène les fuites à zéro et divise par quarante-cinq l'énergie de la puce.
+
+2
+00:00:14.085 --> 00:00:29.329
+Deuxièmement, les règles de sûreté en salle blanche se transposent directement vers des standards industriels ouverts — reçus binaires compacts signés, tampons sans copie sous la microseconde, gardes de télémétrie et compilateurs matériels vérifiés — sans aucun verrouillage propriétaire.
+
+3
+00:00:29.669 --> 00:00:43.816
+Troisièmement, une porte WebAssembly autonome de 1 882 octets applique les quatre invariants de sécurité en une microseconde et moins d'un millijoule, tout en montrant que le nombre d'instructions diverge d'un facteur dix de l'énergie mémoire.

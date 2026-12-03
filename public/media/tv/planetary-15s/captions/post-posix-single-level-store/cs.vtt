@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:15.880
+Zaprvé, přímé mapování strukturovaných tenzorů z jednoúrovňového paměťového úložiště navazuje operátory za 2,92 až 5,07 nanosekundy, tedy až 31 532krát rychleji než klasická deserializace souborů a s nulovým kopírováním na haldě.
+
+2
+00:00:16.220 --> 00:00:28.644
+Zadruhé, oddělení neuronových navrhovatelů od deterministických rozhodovačů a omezení úloh mikrojoulovými rezervami Cinder snižuje bočníkovou energii desky Jetson Thor 17,09krát a zastavuje neřízené smyčky agentů.
+
+3
+00:00:28.984 --> 00:00:39.833
+Zatřetí, všech šest post-POSIX primitiv pro ukládání, směrování a Kulischovu účetní knihu se skládá v bezpečném Rustu v kruhu Ring-3 bez přidání jediného řádku kódu do privilegovaného jádra o 28 001 řádcích.

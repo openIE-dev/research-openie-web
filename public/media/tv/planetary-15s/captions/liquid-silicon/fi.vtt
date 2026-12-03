@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:12.563
+Ensiksi neljä kilpailevaa grafiikkapiiriä Applelta, AMD:ltä, NVIDIAlta ja Qualcommilta ajaa yhtä sulautettua piirinsisäistä muistiydintä ja sinetöi täsmälleen saman kryptografisen tiivisteen jopa 46,29 kertaa nopeammin.
+
+2
+00:00:12.903 --> 00:00:25.390
+Toiseksi toistuvat kuormituskuviot kiteytyvät ajon aikana tiiviiksi hakumylly-ytimiksi, jotka toimivat 53,0 kertaa nopeammin Apple M3 Ultralla ja leikkaavat Jetson Thor -piirilevyn shunttienergian 42,1-kertaiseksi.
+
+3
+00:00:25.730 --> 00:00:36.883
+Kolmanneksi neljän todennäköisen seuraavan haaran esivalmistelu vahvistaa täsmäävät saapumiset 3,45–4,61 mikrosekunnissa samalla kun paljaan raudan hypervisor-alueet nollaavat käyttämättömän muistin.

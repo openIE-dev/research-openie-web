@@ -454,4 +454,13 @@ export const LIVING_INSTRUMENTS = [
     controls: ['Historical price-to-bundling timeline'],
     description: 'Dated historical price and bundling figures for Spell Check is Global.',
   },
+  {
+    id: 'liquid-channels',
+    title: 'Liquid Sensory Channels & Referent Triangle Observatory',
+    path: '/living/liquid-channels/',
+    url: `${BASE}/living/liquid-channels/`,
+    paper_id: 'sensory-channel-collapse-bci-intent',
+    controls: ['7x4 physical carrier-by-depth channel matrix (T0..T3)', '9-system BCI 1D collapse vs LIQB1 retention comparator', 'Referent Triangle (cupboard/cup + ERN veto) live 64-byte LIQB1 frame inspector'],
+    description: 'Interactive 28-cell biophysical input channel explorer, 9-system BCI capacity-retention comparator, and live 64-byte LIQB1 Referent-Triangle + sub-150 ms ERN veto frame builder.',
+  },
 ];

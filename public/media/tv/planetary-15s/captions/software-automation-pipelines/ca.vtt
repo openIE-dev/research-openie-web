@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:12.065
+Primer, automatitzar la creació i el manteniment del programari és l'objectiu d'enginyeria, mentre que els models neuronals, els resolutors formals i les màquines d'estats exactes són eleccions de substrat i no pas l'objectiu en si.
+
+2
+00:00:12.405 --> 00:00:27.205
+Segon, els bucles autoregressius de testimonis inflen el volum de codi més de mil vegades amb un 85 per cent de sobrecàrrega de context d'entrada, saturant els bancs de proves guiats però trobant només el 4,7 per cent dels errors ocults no guiats.
+
+3
+00:00:27.545 --> 00:00:42.358
+Tercer, reduir la superfície estocàstica a formes canòniques de programa, portes de mutants aïllades, cascades de cerca i rebuts de memòria signats de 74,9 microjoules fixa l'execució en quatre arquitectures de processador.

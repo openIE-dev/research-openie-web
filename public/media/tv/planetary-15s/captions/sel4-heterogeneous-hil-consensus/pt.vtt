@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:13.845
+Primeiro, trinta e sete domínios de proteção isolados e três máquinas virtuais sob o seL4 passam em 12 de 12 reinicializações a frio com 22 portas passivas sem escrita e 128 microjoules conservados até o inteiro exato.
+
+2
+00:00:14.185 --> 00:00:31.596
+Segundo, no Qualcomm QCM6490, seis motores distintos no chip — núcleos ARM, DSP vetorial Hexagon, contêineres neurais QNN e shaders de produto escalar da Adreno GPU — concordam com desvio de zero bit dentro de túneis Ascon de pacote único prontos para a era pós-quântica.
+
+3
+00:00:31.936 --> 00:00:49.880
+Terceiro, no silício Alif Ensemble E7, a rotação de chaves flash AES-128 de três épocas alimenta simultaneamente dois núcleos neurais Ethos-U55 em 432 ciclos com carimbos de tempo em nanossegundos por hardware IEEE 1588 e 144 teoremas em Lean 4.36.

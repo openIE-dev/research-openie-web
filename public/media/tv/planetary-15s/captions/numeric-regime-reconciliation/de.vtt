@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:18.679
+Erstens gilt weder das Nur-Integer- noch das Nur-Gleitkomma-Dogma überall: Sub-Bit-Lookup-Tabellen gewinnen beim Jetson-Thor-Shunt-Energieverbrauch um das 1,18-Fache, wenn Gewichte den Cache sprengen, während fixierte Gleitkommaeinheiten bei warmem Cache oder Batch-Betrieb um das 1,66- bis 4,75-Fache gewinnen.
+
+2
+00:00:19.019 --> 00:00:34.398
+Zweitens zeigte die Nachprüfung unseres früheren Mainframe-Tests, dass ein Emulatorfehler von 2020 – nicht IEEE-754-Dezimalzahlen – die Abweichung verursachte, und vertikale Paar-Bäume halten native Gleitkommazahlen über zehn Architekturen hinweg bitidentisch.
+
+3
+00:00:34.738 --> 00:00:52.185
+Drittens bleibt die Begrenzung systolischer Kacheln auf 512 Abgriffe innerhalb von 24-Bit-Gleitkommamantissen exakt, während ein 4.352-Bit-Kulisch-Superakkumulator Energie über 616 Größenordnungen ohne negative Joule-Auslöschung summiert.

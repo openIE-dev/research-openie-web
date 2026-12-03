@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:11.775
+Premièrement, onze binaires compilés couvrant des largeurs de mot de 32 et 64 bits ainsi que les ordres d'octets little-endian et big-endian scellent exactement la même empreinte cryptographique de 256 bits sans aucune dérive binaire.
+
+2
+00:00:12.115 --> 00:00:25.891
+Deuxièmement, en Rust 100 pour cent sûr et sans bibliothèques C propriétaires, RISC-V RVA23 émet 632 instructions natives vectorielles et de manipulation de bits aux côtés de LoongArch64, OpenPOWER, IBM Z et OpenSPARC V9.
+
+3
+00:00:26.231 --> 00:00:36.866
+Troisièmement, les produits matriciels du réseau de Gosset, les recherches hyperdimensionnelles de 10 000 bits et les paquets de poids de Merkle restent identiques à l'octet près sur les onze cibles CPU et quatorze familles mondiales d'accélérateurs.

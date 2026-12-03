@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:12.563
+Primeiro, quatro chips gráficos rivais da Apple, AMD, NVIDIA e Qualcomm executam um único kernel fundido de memória no chip e selam exatamente o mesmo resumo criptográfico com velocidade até 46,29 vezes maior.
+
+2
+00:00:12.903 --> 00:00:25.390
+Segundo, padrões repetidos de carga solidificam-se ao vivo em núcleos compactos de consulta que rodam 53,0 vezes mais rápido no Apple M3 Ultra e reduzem em 42,1 vezes a energia de derivação na placa Jetson Thor.
+
+3
+00:00:25.730 --> 00:00:36.883
+Terceiro, pré-preparar quatro desvios seguintes prováveis confirma chegadas correspondentes em 3,45 a 4,61 microssegundos enquanto domínios de hipervisor bare-metal revogam a memória não usada para zeros.

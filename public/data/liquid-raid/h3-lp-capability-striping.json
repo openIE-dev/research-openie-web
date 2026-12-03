@@ -1,0 +1,79 @@
+{
+  "fleet_capability_table": [
+    {
+      "e_comp_j": 18.662563,
+      "e_eff_j": 18.662563,
+      "e_move_j": 0.0,
+      "link": "on_package_ultrafusion_2500_GBps",
+      "name": "apple_m3_ultra_host",
+      "rate_s": 5.1097
+    },
+    {
+      "e_comp_j": 21.4,
+      "e_eff_j": 21.82,
+      "e_move_j": 0.42,
+      "link": "thunderbolt5_10_GBps_each_way",
+      "name": "apple_m5_max_tb5",
+      "rate_s": 3.45
+    },
+    {
+      "e_comp_j": 65.297275,
+      "e_eff_j": 66.247275,
+      "e_move_j": 0.95,
+      "link": "usb4_30_Gbps_3_75_GBps",
+      "name": "amd_ryzen_ai_max_395_usb4",
+      "rate_s": 0.9393
+    }
+  ],
+  "gate_passed": true,
+  "hypothesis": "H3: Capability-Sized LP Striping (min sum x_i e_i s.t. x_i / r_i <= D, sum x_i = W) assigns 0 remote stripes when D >= W / r_best (explaining mac-ssi's 40 -> 22 tok/s drop) and beats Equal-Split by > 15% energy and > 2x throughput under tight deadline D.",
+  "loose_deadline_W100_D25s": {
+    "allocation": {
+      "amd_ryzen_ai_max_395_usb4": 0.0,
+      "apple_m3_ultra_host": 100.0,
+      "apple_m5_max_tb5": 0.0
+    },
+    "feasible": true,
+    "makespan_s": 19.570621,
+    "total_j": 1866.2563
+  },
+  "mac_ssi_empirical_grounding": {
+    "bandwidth_cliff_ratio": 250.0,
+    "model": "Super-120B-Q3 (~66 GB weights)",
+    "physical_root_cause": "Pipeline-sharding a 66 GB model that already fits inside one 256 GB M3 Ultra's ~238 GB Metal working set replaces 0-hop 2.5 TB/s UltraFusion reads with per-token ggml-rpc network round-trips across a 250x bandwidth cliff (and 14,124x cliff on 177 MB/s TCP SIGBUS page-fault DSM). Striping is justified ONLY when capacity W_mem > M_single (e.g., 400B-600B across 608 GB) or deadline D < W / r_best.",
+    "single_node_m3_ultra_256gb_tok_s": 40.0,
+    "speed_loss_pct": 45.0,
+    "ssi_memory_ip_page_fault_dsm_mb_s": 177.0,
+    "three_node_ggml_rpc_sharded_tok_s": 22.0,
+    "thunderbolt5_link_bw_gbps_each_way": 10.0,
+    "ultrafusion_on_package_bw_gbps": 2500.0
+  },
+  "monte_carlo_10000_tight_deadlines": {
+    "equal_split_deadline_violations": 10000,
+    "lp_feasible_count": 10000,
+    "max_energy_savings_pct": 46.8323,
+    "mean_energy_savings_vs_equal_split_pct": 44.8331,
+    "min_energy_savings_pct": 35.7944,
+    "trials": 10000
+  },
+  "schema": "openie.computational_raid.h3_lp_capability_striping.v1",
+  "tight_deadline_W100_D14s": {
+    "energy_savings_vs_equal_split_pct": 45.0164,
+    "equal_split_makespan_s": 35.48742,
+    "equal_split_min_bound_throughput_tiles_s": 2.8179,
+    "equal_split_total_j": 3557.661267,
+    "equal_split_violates_deadline": true,
+    "lp_effective_throughput_tiles_s": 7.142857,
+    "lp_solution": {
+      "allocation": {
+        "amd_ryzen_ai_max_395_usb4": 0.0,
+        "apple_m3_ultra_host": 71.5358,
+        "apple_m5_max_tb5": 28.4642
+      },
+      "feasible": true,
+      "makespan_s": 14.0,
+      "total_j": 1956.130218
+    },
+    "throughput_gain_over_min_bound": 2.5348
+  }
+}

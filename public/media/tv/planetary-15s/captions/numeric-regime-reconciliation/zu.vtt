@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:18.679
+Okokuqala, inkolelo yezinombolo eziphelele kuphela noma ye-float kuphela ayisebenzi yonke indawo: amathebula okubheka angaphansi kwebhithi anqoba izikhathi ezingu-1.18 kumandla e-Jetson Thor lapho izisindo ziphuphuma ku-cache, kanti amayunithi e-floating-point anqoba izikhathi ezingu-1.66 kuya ku-4.75 uma i-cache ishisa noma kuqoqwe ndawonye.
+
+2
+00:00:19.019 --> 00:00:34.398
+Okwesibili, ukuhlola ukuhlolwa kwethu kwangaphambilini kwe-mainframe kwakhombisa ukuthi iphutha le-emulator lango-2020—hhayi amadesimali e-IEEE-754—elibangele ukuphambuka, futhi izihlahla zezithako ezime mpo zigcina i-floating-point ifana ngokwebhithi kuzo zonke izakhiwo eziyishumi.
+
+3
+00:00:34.738 --> 00:00:52.185
+Okwesithathu, ukukhawulela amathayela e-systolic kumathaphu angu-512 kuhlala kunembile ngaphakathi kwe-mantissa ye-float enamabhithi angu-24, ngenkathi i-superaccumulator ka-Kulisch enamabhithi angu-4,352 ihlanganisa amandla kuzo zonke izigaba ezingu-616 ngaphandle kokukhanselwa kwe-joule engaphansi kukaziro.

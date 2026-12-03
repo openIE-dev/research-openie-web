@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:13.745
+Nke mbụ, ule AI nwere otu ihe ndabere na-ehie ụzọ ịchọta mperi 199 n'ime 200, ebe ịkewapụ nkọwapụta n'azụ ọnụ ụzọ na-egbu mutant na-ewetu mgbapụ mperi ruo efu ma na-ebelata ike mgbawa okpukpu iri anọ na ise.
+
+2
+00:00:14.085 --> 00:00:29.329
+Nke abụọ, iwu nchekwa clean-room na-adaba ozugbo n'ụkpụrụ ụlọ ọrụ mepere emepe—akwụkwọ nnata binary dị mkpirikpi ebinyere aka, ihe nchekwa zero-copy dị n'okpuru microsecond, ndị nche telemetry, na ihe nchịkọta akụrụngwa enyochara—n'enweghị mkpọchi nke onwe ọ bụla.
+
+3
+00:00:29.669 --> 00:00:43.816
+Nke atọ, ọnụ ụzọ WebAssembly kwụụrụ onwe ya nke byte 1,882 na-amanye iwu nchekwa anọ niile na-adịghị agbanwe agbanwe n'ime otu microsecond na n'okpuru otu millijoule, ebe ọ na-egosi na ọnụọgụ ntụziaka dị iche okpukpu iri site n'ike nchekwa.

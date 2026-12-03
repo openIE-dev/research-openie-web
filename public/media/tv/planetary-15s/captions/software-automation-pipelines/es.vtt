@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:12.065
+Primero, automatizar la creación y el mantenimiento del software es la meta de ingeniería, mientras que los modelos neuronales, los solucionadores formales y las máquinas de estados exactas son elecciones de sustrato y no la meta en sí.
+
+2
+00:00:12.405 --> 00:00:27.205
+Segundo, los bucles autorregresivos de tokens inflan el volumen de código más de mil veces con un 85 por ciento de sobrecarga de contexto de entrada, saturando las pruebas guiadas pero hallando solo el 4,7 por ciento de los errores ocultos no guiados.
+
+3
+00:00:27.545 --> 00:00:42.358
+Tercero, reducir la superficie estocástica a formas canónicas de programa, compuertas de mutantes aisladas, cascadas de búsqueda y recibos de memoria firmados de 74,9 microjulios asegura la ejecución en cuatro arquitecturas de procesador.

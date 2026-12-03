@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:18.679
+Esiteks ei kehti ei ainult täisarvude ega ainult ujukoma dogma kõikjal: alam-bitised otsingutabelid võidavad Jetson Thori šundienergias 1,18 korda, kui kaalud ei mahu vahemällu, ent fikseeritud ujukomaüksused võidavad kuuma vahemälu või pakktöötluse korral 1,66 kuni 4,75 korda.
+
+2
+00:00:19.019 --> 00:00:34.398
+Teiseks näitas meie varasema suurarvutitesti audit, et triivi põhjustas 2020. aasta emulaatoriviga — mitte IEEE-754 kümnendarvud — ning vertikaalsed paaripuud hoiavad loomuliku ujukoma bititäpselt identse kümnel arhitektuuril.
+
+3
+00:00:34.738 --> 00:00:52.185
+Kolmandaks püsib süstoolsete plaatide piiramine 512 sammuga täpne 24-bitiste ujukomamantisside sees, samal ajal kui 4352-bitine Kulischi superakumulaator liidab energiat üle 616 suurusjärgu ilma negatiivse džauli tühistumiseta.

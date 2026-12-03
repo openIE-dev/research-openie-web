@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:13.745
+Okokuqala, ukuhlola kwe-AI komongo owabiwe kuphuthelwa amaphutha angu-199 kwangu-200, kanti ukuhlukanisa imininingwane ngemuva kwesango elibulala ama-mutant kwehlisa ukuphunyuka kube yiqanda futhi kunciphise amandla e-chip izikhathi ezingamashumi amane nanhlanu.
+
+2
+00:00:14.085 --> 00:00:29.329
+Okwesibili, imithetho yokuphepha ye-clean-room iqondana ngqo nezindinganiso zemboni ezivulekile—amarisidi e-binary ahlangene asayiniwe, ama-buffer e-zero-copy angaphansi kwe-microsecond, abaqaphi be-telemetry, nama-compiler ehadiwe aqinisekisiwe—ngaphandle kokukhiyelwa kubanikazi.
+
+3
+00:00:29.669 --> 00:00:43.816
+Okwesithathu, isango elizimele le-WebAssembly elingama-byte angu-1,882 liphoqelela zozine izimiso zokuphepha ezingaguquki nge-microsecond eyodwa nangaphansi kwe-millijoule eyodwa, ngesikhathi libonisa ukuthi isibalo semiyalo siphambuka ngokuphindwe kashumi emandleni enkumbulo.

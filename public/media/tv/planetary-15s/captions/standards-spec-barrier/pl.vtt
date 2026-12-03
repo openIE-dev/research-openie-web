@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:13.745
+Po pierwsze, testy AI ze współdzielonym kontekstem przeoczają 199 z 200 błędów, natomiast odizolowanie specyfikacji za bramką eliminującą mutanty redukuje wycieki do zera i czterdziestopięciokrotnie obniża energię układu.
+
+2
+00:00:14.085 --> 00:00:29.329
+Po drugie, reguły bezpieczeństwa typu clean-room przekładają się wprost na otwarte standardy branżowe — zwarte podpisane pokwitowania binarne, submikrosekundowe bufory bez kopiowania, strażników telemetrii i zweryfikowane kompilatory sprzętowe — bez jakiegokolwiek uzależnienia od własnościowych rozwiązań.
+
+3
+00:00:29.669 --> 00:00:43.816
+Po trzecie, samodzielna 1882-bajtowa bramka WebAssembly egzekwuje wszystkie cztery niezmienniki bezpieczeństwa w jedną mikrosekundę i poniżej jednego milidżula, wykazując jednocześnie dziesięciokrotną rozbieżność między liczbą instrukcji a energią pamięci.

@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:12.065
+Po pierwsze, automatyzacja tworzenia i utrzymania oprogramowania jest celem inżynierskim, natomiast modele neuronowe, solwery formalne i dokładne automaty stanów są wyborem substratu, a nie celem samym w sobie.
+
+2
+00:00:12.405 --> 00:00:27.205
+Po drugie, autoregresyjne pętle tokenów ponad tysiąckrotnie rozdęwają objętość kodu przy 85-procentowym narzucie kontekstu wejściowego, nasycając podpowiadane benchmarki, lecz wykrywając zaledwie 4,7 procent niepodpowiedzianych ukrytych błędów.
+
+3
+00:00:27.545 --> 00:00:42.358
+Po trzecie, zawężenie powierzchni stochastycznej do kanonicznych postaci programów, izolowanych bramek mutantów, kaskad wyszukiwania i podpisanych pokwitowań pamięciowych na 74,9 mikrodżula blokuje deterministyczne wykonanie na czterech architekturach procesorów.

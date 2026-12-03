@@ -444,6 +444,8 @@ gen_one three-body
 gen_one three-body-solution
 gen_one ideal-language-derivation
 gen_one liquid-language
+gen_one sensory-channel-collapse-bci-intent
+gen_one computational-raid-liquid-silicon
 gen_one game-engines
 gen_one latency
 gen_one interface-economics

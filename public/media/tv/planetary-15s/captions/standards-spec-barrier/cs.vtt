@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:13.745
+Zaprvé, AI testy se sdíleným kontextem přehlédnou 199 ze 200 chyb, zatímco izolace specifikací za bránou likvidující mutanty snižuje úniky na nulu a sráží spotřebu čipu pětačtyřicetkrát.
+
+2
+00:00:14.085 --> 00:00:29.329
+Zadruhé, bezpečnostní pravidla čistého návrhu se přímo promítají do otevřených průmyslových standardů — kompaktních podepsaných binárních potvrzenek, submikrosekundových bezkopírovacích vyrovnávacích pamětí, telemetrických strážců a verifikovaných hardwarových překladačů — s nulovým proprietárním uzamčením.
+
+3
+00:00:29.669 --> 00:00:43.816
+Zatřetí, samostatná 1 882bajtová brána ve WebAssembly vynucuje všechny čtyři bezpečnostní invarianty za jednu mikrosekundu a pod jeden milijoul, přičemž ukazuje, že počty instrukcí se desetinásobně rozcházejí s energií paměti.

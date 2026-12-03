@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:13.745
+Prvič, testi umetne inteligence z deljenim kontekstom zgrešijo 199 od 200 napak, medtem ko osamitev specifikacij za vrati, ki uničujejo mutante, zniža pobegle napake na nič in petinštiridesetkrat zmanjša porabo energije čipa.
+
+2
+00:00:14.085 --> 00:00:29.329
+Drugič, varnostna pravila čiste sobe se neposredno preslikajo v odprte industrijske standarde — kompaktna podpisana binarna potrdila, podmikrosekundne medpomnilnike brez kopiranja, telemetrične varovalke in preverjene strojne prevajalnike — brez lastniškega zaklepanja.
+
+3
+00:00:29.669 --> 00:00:43.816
+Tretjič, samostojna 1882-bajtna vrata WebAssembly uveljavijo vse štiri varnostne invariante v eni mikrosekundi in pod enim milidžulom ter pokažejo, da število ukazov desetkratno odstopa od energije pomnilnika.

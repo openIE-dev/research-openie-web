@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:15.880
+În primul rând, maparea directă a tensorilor structurați dintr-un depozit de memorie pe un singur nivel leagă operatorii în 2,92 până la 5,07 nanosecunde — de până la 31.532 ori mai rapid decât deserializarea clasică a fișierelor, cu zero copii pe heap.
+
+2
+00:00:16.220 --> 00:00:28.644
+În al doilea rând, separarea propunătorilor neuronali de decidenții determiniști și limitarea sarcinilor prin rezerve de microjouli Cinder reduc energia de șunt pe placa Jetson Thor de 17,09 ori și opresc buclele scăpate de sub control ale agenților.
+
+3
+00:00:28.984 --> 00:00:39.833
+În al treilea rând, toate cele șase primitive post-POSIX de stocare, rutare și registru Kulisch se compun în Rust sigur din inelul 3 fără a adăuga nicio linie de cod la nucleul privilegiat de 28.001 linii.

@@ -4,43 +4,45 @@ Source: src/content/papers/<slug>.md (English). Target: src/content/translations
 Rules: keep math, citations [n], code, numbers and link targets; English anchor ids kept as anchor-alias divs before each heading; reference list kept in its original language; no en or em dashes.
 States: abstract = title and abstract only (complete: false); full = whole text (complete: true), committed and deployed; stale = whole text was full, but the English source was revised afterwards, so the translation must be redone against the current English before it returns to full.
 
-| paper | zh-Hans | es | fr | de | ja | pt | hi | ar |
-|---|---|---|---|---|---|---|---|---|
-| rce | full | full | full | full | full | full | full | full |
-| agency | full | full | full | full | full | full | full | full |
-| ai-coding-market | full | full | full | full | full | full | full | full |
-| interface-economics | full | full | full | full | full | full | full | full |
-| latency | full | full | full | full | full | full | full | full |
-| deterministic-null | full | full | full | full | full | full | full | full |
-| lut-adapt | full | full | full | full | full | full | full | full |
-| satiation | full | full | full | full | full | full | full | full |
-| gates | full | full | full | full | full | full | full | full |
-| satb-harness | full | full | full | full | full | full | full | full |
-| time-as-an-index | full | full | full | full | full | full | full | full |
-| rce-jepa | full | full | full | full | full | full | full | full |
-| rce-compile | full | full | full | full | full | full | full | full |
-| rce-vc | full | full | full | full | full | full | full | full |
-| game-engines | full | full | full | full | full | full | full | full |
-| three-body | full | full | full | full | full | full | full | full |
-| ai-reads-human | full | full | full | full | full | full | full | full |
-| spellcheck | full | full | full | full | full | full | full | full |
-| communication-avalanche | full | full | full | full | full | full | full | full |
-| rce-form-jepa | full | full | full | full | full | full | full | full |
-| software-automation-pipelines | full | full | full | full | full | full | full | full |
-| universal-coding-basis | full | full | full | full | full | full | full | full |
-| residual-fabric-utilization | full | full | full | full | full | full | full | full |
-| liquid-silicon | full | full | full | full | full | full | full | full |
-| post-posix-single-level-store | full | full | full | full | full | full | full | full |
-| numeric-regime-reconciliation | full | full | full | full | full | full | full | full |
-| sel4-heterogeneous-hil-consensus | full | full | full | full | full | full | full | full |
-| isa-agnostic-computing | full | full | full | full | full | full | full | full |
-| rust-to-lean-six-kernel-extraction | full | full | full | full | full | full | full | full |
-| mei | full | full | full | full | full | full | full | full |
-| jouleos | full | full | full | full | full | full | full | full |
-| formulaic-mastery-dreaming | full | full | full | full | full | full | full | full |
-| three-body-solution | full | full | full | full | full | full | full | full |
-| ideal-language-derivation | full | full | full | full | full | full | full | full |
-| liquid-language | full | full | full | full | full | full | full | full |
+| paper | zh-Hans | zh-Hant | es | fr | de | ja | pt | hi | ar | ko | ru | id | vi | tr |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| rce | full | full | full | full | full | full | full | full | full | abstract | abstract | abstract | abstract | abstract |
+| agency | full | full | full | full | full | full | full | full | full | abstract | abstract | abstract | abstract | abstract |
+| ai-coding-market | full | full | full | full | full | full | full | full | full | abstract | abstract | abstract | abstract | abstract |
+| interface-economics | full | full | full | full | full | full | full | full | full | abstract | abstract | abstract | abstract | abstract |
+| latency | full | full | full | full | full | full | full | full | full | abstract | abstract | abstract | abstract | abstract |
+| deterministic-null | full | full | full | full | full | full | full | full | full | abstract | abstract | abstract | abstract | abstract |
+| lut-adapt | full | full | full | full | full | full | full | full | full | abstract | abstract | abstract | abstract | abstract |
+| satiation | full | full | full | full | full | full | full | full | full | abstract | abstract | abstract | abstract | abstract |
+| gates | full | full | full | full | full | full | full | full | full | abstract | abstract | abstract | abstract | abstract |
+| satb-harness | full | full | full | full | full | full | full | full | full | abstract | abstract | abstract | abstract | abstract |
+| time-as-an-index | full | full | full | full | full | full | full | full | full | abstract | abstract | abstract | abstract | abstract |
+| rce-jepa | full | full | full | full | full | full | full | full | full | abstract | abstract | abstract | abstract | abstract |
+| rce-compile | full | full | full | full | full | full | full | full | full | abstract | abstract | abstract | abstract | abstract |
+| rce-vc | full | full | full | full | full | full | full | full | full | abstract | abstract | abstract | abstract | abstract |
+| game-engines | full | full | full | full | full | full | full | full | full | abstract | abstract | abstract | abstract | abstract |
+| three-body | full | full | full | full | full | full | full | full | full | abstract | abstract | abstract | abstract | abstract |
+| ai-reads-human | full | full | full | full | full | full | full | full | full | abstract | abstract | abstract | abstract | abstract |
+| spellcheck | full | full | full | full | full | full | full | full | full | abstract | abstract | abstract | abstract | abstract |
+| communication-avalanche | full | full | full | full | full | full | full | full | full | abstract | abstract | abstract | abstract | abstract |
+| rce-form-jepa | full | full | full | full | full | full | full | full | full | abstract | abstract | abstract | abstract | abstract |
+| software-automation-pipelines | full | full | full | full | full | full | full | full | full | abstract | abstract | abstract | abstract | abstract |
+| universal-coding-basis | full | full | full | full | full | full | full | full | full | full | full | full | full | full |
+| residual-fabric-utilization | full | full | full | full | full | full | full | full | full | abstract | abstract | abstract | abstract | abstract |
+| liquid-silicon | full | full | full | full | full | full | full | full | full | abstract | abstract | abstract | abstract | abstract |
+| post-posix-single-level-store | full | full | full | full | full | full | full | full | full | abstract | abstract | abstract | abstract | abstract |
+| numeric-regime-reconciliation | full | full | full | full | full | full | full | full | full | abstract | abstract | abstract | abstract | abstract |
+| sel4-heterogeneous-hil-consensus | full | full | full | full | full | full | full | full | full | abstract | abstract | abstract | abstract | abstract |
+| isa-agnostic-computing | full | full | full | full | full | full | full | full | full | abstract | abstract | abstract | abstract | abstract |
+| rust-to-lean-six-kernel-extraction | full | full | full | full | full | full | full | full | full | abstract | abstract | abstract | abstract | abstract |
+| mei | full | full | full | full | full | full | full | full | full | abstract | abstract | abstract | abstract | abstract |
+| jouleos | full | full | full | full | full | full | full | full | full | abstract | abstract | abstract | abstract | abstract |
+| formulaic-mastery-dreaming | full | full | full | full | full | full | full | full | full | abstract | abstract | abstract | abstract | abstract |
+| three-body-solution | full | full | full | full | full | full | full | full | full | full | full | full | full | full |
+| ideal-language-derivation | full | full | full | full | full | full | full | full | full | full | full | full | full | full |
+| liquid-language | full | full | full | full | full | full | full | full | full | full | full | full | full | full |
+| sensory-channel-collapse-bci-intent | abstract | abstract | abstract | abstract | abstract | abstract | abstract | abstract | abstract | abstract | abstract | abstract | abstract | abstract |
+| computational-raid-liquid-silicon | abstract | abstract | abstract | abstract | abstract | abstract | abstract | abstract | abstract | abstract | abstract | abstract | abstract | abstract |
 
 ## Deploy rule
 

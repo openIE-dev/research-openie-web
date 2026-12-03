@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:13.845
+Primer, trenta-set dominis de protecció aïllats i tres màquines virtuals sota seL4 superen 12 de 12 reinicis en fred amb 22 portes passives sense escriptura i 128 microjoules conservats fins a l'enter exacte.
+
+2
+00:00:14.185 --> 00:00:31.596
+Segon, al Qualcomm QCM6490, sis motors diferents dins el xip —nuclis ARM, DSP vectorial Hexagon, contenidors neuronals QNN i shaders de producte escalar d'Adreno GPU— coincideixen amb zero deriva de bits dins de túnels Ascon d'un sol paquet preparats per a la postquàntica.
+
+3
+00:00:31.936 --> 00:00:49.880
+Tercer, al silici Alif Ensemble E7, la rotació de claus flash AES-128 de tres èpoques alimenta simultàniament dos nuclis neuronals Ethos-U55 en 432 cicles amb marques de temps en nanosegons per maquinari IEEE 1588 i 144 teoremes de Lean 4.36.

@@ -1,0 +1,23 @@
+---
+title: "명세와 바이너리 사이의 신뢰 간극 닫기: 무공리 Rust-to-Lean 함수적 추출과 6-커널 증명 리플레이"
+deck: "정형 검증에 남아 있는 두 가지 잔여 실패 양상인 인간의 모델-코드 전사 표류와 단일 검사기 커널·공리 사각지대를 무공리 Charon/Aeneas Rust 추출, 쌍을 이루는 구성적 경계 증인, 그리고 6개 독립 커널의 Lean 4.36.0 증명 리플레이를 통해 해결한다."
+lang: "ko"
+source: "rust-to-lean-six-kernel-extraction"
+complete: false
+---
+
+<div id="closing-the-specification-to-binary-trust-gap-zero-axiom-rust-to-lean-functional-extraction-and-six-kernel-proof-replay" class="anchor-alias" aria-hidden="true"></div>
+
+<div id="abstract" class="anchor-alias" aria-hidden="true"></div>
+
+## 초록
+
+대화형 정리 증명기(`Lean 4`, `Rocq`/`Coq`, Isabelle 고차 논리(`HOL`), `Agda`)에서의 기계 검증 정형 증명은 명시된 정의에 대한 논리적 연역 오류를 제거하지만, 실제 고신뢰 시스템은 여전히 **두 가지 잔여 신뢰 간극**을 통해 미묘한 의미론적 실패를 겪는다. 첫째는 *모델-구현 전사 표류*로서, 엔지니어나 자동 정형화 언어 모델이 증명 보조기 안에는 이상화된 수학 모델을 작성하면서 실제 배포는 고정 폭 정수 캐스팅, 모듈로 부호 규칙, 오버플로 분기가 이상화된 명세와 어긋나는 별도의 `Rust`나 `C` 구현으로 수행할 때 발생한다. 둘째는 *단일 검사기 및 은닉 공리 사각지대*로서, 증명이 검증되지 않은 외부 `axiom` 선언, 컴파일러를 신뢰하는 리플렉션(`native_decide` / `Lean.ofReduceBool`), 비구성적 고전 선택 공리(`Classical.choice`), 공허한 전제 조건(`false -> P`), 또는 단일 증명 검사 커널 내부의 구현 버그에 조용히 의존할 때 발생한다.
+
+본 논문은 이 두 가지 신뢰 간극을 동시에 닫기 위해 `waiOS`(`waiOS-H27` 및 `waiOS-H28`, **`@ db58d86` / `0166305`의 `waiOS-H65`**까지 확장), `lut-adapt`(`v4.0 @ ac0346b`), 보편 코딩 기저(`ucb-cospan v1.1.0 @ a443296` 및 `ucb-hourglass v1.0.0 @ ca77ed8`을 통합한 **`@ 478b769`의 `v1.2.0`, `17`개 크레이트**), 그리고 Reality Code Engine(`RCE`) 전반에 걸쳐 구축된 검증 아키텍처를 제시한다. 첫째, `#![no_std]` `#![forbid(unsafe_code)]` 상용 Rust 함수들은 Inria의 `Charon`을 통해 `rustc` 중간 수준 중간 표현(`MIR`)에서 직접 저수준 대여 미적분(`LLBC`)으로 로워링되고 `Aeneas -backend lean`에 의해 추출된 핵심 함수 `7`개 전체에 걸쳐 **외부 `axiom` 선언이 `0`개**인 순수 모나드 `Lean 4` 정의(`WaiosRingsVerify_Aeneas.lean`, Secure Hash Algorithm `256`(`SHA-256`) 다이제스트 `ee3c1d522d467b16ce8bd1666fafe411b2fb7f24d7075870010641038f7665c2`)로 번역되며, **`ucb-hourglass v1.0.0`(`@ ca77ed8`)** 및 **`ucb-fabric v1.2.0`(`@ 478b769`)**에서는 **`6 / 6`개의 `#![no_std]` `LLBC`/`Form` 무공리 추출 `Lean 4.36.0` 커널**과 **`6 / 6`개의 무공리 `Lean 4.36.0` `OpenIE.BasisOptimality` 최소 기술 길이(`MDL`) `17,920`비트 최적성 정리**(`0` `axiom`, `0` `sorry`, 벡터 불일치 `0`건, `Kani` C 유계 모델 검사기(`CBMC`) `#[kani::proof]` 하니스와 결합)로 보완되어, **`4,352`비트(`[u64; 68]`) Kulisch 정밀 Institute of Electrical and Electronics Engineers(`IEEE`) `754` `binary64` 슈퍼어큐뮬레이터**, 제`5` 독립 WebGPU Shading Language(`WGSL`) 연산 타깃(`80 / 80` 벡터), `11`개 명령어 집합 아키텍처(`ISA`) `{32b, 64b} ×` 최하위 바이트(`LSB`) 및 최상위 바이트(`MSB`) 외부 함수 인터페이스(`FFI`) 권한 멤브레인(`T6-FfiSliceCap`), `48`절단점 불완전 커밋 `0`건의 단일 수준 저장소(`SLS`) 크래시 원자성, `400 / 400` `cleanroom/spec v1` 부동소수점 동등성과 함께 Cleanroom의 하부 허리 추출 간극을 닫는다. 둘째, 모든 수학적 안전 한계는 **선택 공리 없는 구성적 규율**(`0` `sorry`, `0` `Classical.choice`, `0` `Quot.sound`, `0` `ofReduceBool`) 아래 강제되며 하드웨어 경계를 정확히 한 단계 넘어서는 **명시적 구성적 실패·긴밀성 증인**(`16,777,217` `binary32` 최근접 짝수 반올림 증인, `±1,890,071,541` 잉여 나머지 해밍 거리 붕괴 $d_H = 2$, `9`탭 `-145,161 < -131,072` Xilinx 디지털 신호 처리기 슬라이스(`DSP48E2`) 이중 레인 누화 오버플로 증인)과 쌍을 이루어 공허한 명세를 원천 차단한다. 셋째, 컴파일된 증명 환경(`waiOS-H27`의 `58,649`개 선언에서 `waiOS-H65`(`43`개 보호 도메인, `28`개 무쓰기 수동 게이트)까지의 **Quad-Stack `seL4` 정리 `115`개**, **Liquid Silicon 무선택 정리 `20`개**(`70 / 70` `lake build` 잡, `1.78 s` 내 **`6 / 6` `Kani 0.68.0`(`CBMC 6.11.0`) 기호적 Rust `MIR` 하니스** 및 `17.4 ms` 만에 $2^{64}$분의 `1` 은닉 분기를 반박하는 완전 탐색 **$2^{64}$ 상태 `.wasm` 양화사 제거 비트벡터(`QF_BV`) 동치성**과 결합), 그리고 `54`개 링·어텐션·행위성·플랫폼 정리를 포괄하는 **`WaiosProofs` 정리 `189`개**, 더불어 **`Universal Coding Basis v1.2.0` 무공리 `Lean 4.36.0` 커널 및 `MDL` 정리 `12`개**와 **`lut-adapt` 정리 `226`개**, `5,393`개 `RCE` 내보내기 정리 상수)은 격리된 샌드박스 내부에서 **6개의 서로 다른 증명 검사기**(`Lean v4.36.0` 패러노이드 커널, `lean4lean`, `nanoda`, `con-leche --verified`, `con-ron --verified`, `Lean v4.36.0` 기본 커널)에 의해 독립적으로 리플레이된다. 실제 `ornith-1.0-9B` Layer-0 가중치 슬라이스 상의 `JouleBit-LUT6` `6`열 무곱셈 슬래브(`Theorem 19`)에 적용한 결과, 추출·증명된 커널은 비트슬라이스 기준선 대비 `2.05×-2.47×` 가속과 밀집 Brain Floating Point 16(`BF16`) 대비 **`3.55×-4.37×` 낮은 `Linux` Running Average Power Limit(`RAPL`) `reported_j`**를 호스트 간 `0`비트 드리프트(`256`비트 암호화 해시(`BLAKE3`) 다이제스트 `7af8ecc1...b4ce`)로 달성한다.
+
+**쉬운 말로**
+
+1. 프로젝트가 "수학적 증명"을 내세우더라도 실제 현장에서는 흔히 두 가지가 잘못된다. 사람이 실제 상용 환경에서 도는 `Rust`나 `C` 코드(특히 정수 오버플로와 음수 나머지 연산)와 일치하지 않는 단순화된 수학 스케치에 대해 정리를 증명하거나, 증명이 검증되지 않은 가정, 공허한 "불가능한 조건이면 무엇이든 참" 규칙, 혹은 단일 증명 검사기의 버그를 몰래 들여오는 경우다.
+2. 본 연구는 실제 `#![no_std]` Rust 컴파일러 중간 코드(`MIR`)를 `Charon`과 `Aeneas`를 통해 **미검증 공리 0개**로 `Lean 4`로 자동 번역하여 수작업 전사 표류를 제거하고, 모든 긍정적 하드웨어 안전 증명에 하드웨어 한계가 실제로 깨지는 정확한 숫자(`16,777,217`, `1,890,071,541`, 또는 탭 `9`)를 보여 주는 구체적 반례를 짝지음으로써 공허한 정리를 차단한다.
+3. 마지막으로 컴파일된 모든 증명(`58,649`개 선언)을 서로 다른 언어로 작성된 **6개의 독립된 증명 커널**(`Lean C++`, `Lean-in-Lean`, `Rust`, 최소 검증기들)로 각각 검증하여 단일 검사기 버그가 빠져나갈 수 없게 하며, 이를 통해 `Apple`, Advanced Micro Devices(`AMD`), `NVIDIA`(`Blackwell`) 호스트 전반에서 `0`비트 드리프트로 `Zen 5` `RAPL` 칩 에너지를 `3.55×-4.37×` 절감하는 실제 `9B` 파라미터 신경망 계층을 뒷받침한다.

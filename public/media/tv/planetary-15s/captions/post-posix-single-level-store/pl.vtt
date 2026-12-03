@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:15.880
+Po pierwsze, bezpośrednie odwzorowanie ustrukturyzowanych tensorów z jednopoziomowego magazynu pamięci wiąże operatory w czasie od 2,92 do 5,07 nanosekundy — do 31 532 razy szybciej niż tradycyjna deserializacja plików i przy zerowej liczbie kopii na stercie.
+
+2
+00:00:16.220 --> 00:00:28.644
+Po drugie, oddzielenie neuronowych modułów proponujących od deterministycznych dysponentów oraz ograniczenie zadań rezerwami mikrodżuli Cinder obniża energię bocznikową płytki Jetson Thor 17,09 raza i zatrzymuje niekontrolowane pętle agentów.
+
+3
+00:00:28.984 --> 00:00:39.833
+Po trzecie, wszystkie sześć post-POSIX-owych prymitywów składowania, routingu i księgi głównej Kulischa komponuje się w bezpiecznym Ruście pierścienia Ring-3, nie dodając ani jednej linii kodu do uprzywilejowanego jądra liczącego 28 001 linii.

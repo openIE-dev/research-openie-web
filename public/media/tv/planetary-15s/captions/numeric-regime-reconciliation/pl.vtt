@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:18.679
+Po pierwsze, ani dogmat wyłącznie całkowitoliczbowy, ani wyłącznie zmiennoprzecinkowy nie sprawdza się wszędzie: podbitowe tablice wyszukiwania wygrywają 1,18 raza pod względem energii bocznikowej Jetson Thor przy wypadaniu wag z pamięci podręcznej, natomiast przypięte jednostki zmiennoprzecinkowe wygrywają od 1,66 do 4,75 raza przy gorącej pamięci podręcznej lub przetwarzaniu wsadowym.
+
+2
+00:00:19.019 --> 00:00:34.398
+Po drugie, audyt naszego wcześniejszego testu na komputerze mainframe wykazał, że dryf wywołał błąd emulatora z 2020 roku — a nie liczby dziesiętne IEEE-754 — zaś pionowe drzewa parzyste utrzymują natywną arytmetykę zmiennoprzecinkową bitowo identyczną na dziesięciu architekturach.
+
+3
+00:00:34.738 --> 00:00:52.185
+Po trzecie, ograniczenie kafelków systolicznych do 512 odczepów zachowuje dokładność w obrębie 24-bitowych mantys, podczas gdy 4352-bitowy superakumulator Kulischa sumuje energię w zakresie 616 rzędów wielkości bez ujemnej redukcji dżuli.

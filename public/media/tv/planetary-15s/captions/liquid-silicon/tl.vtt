@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:12.563
+Una, apat na magkakakompitensiyang graphics chip mula sa Apple, AMD, NVIDIA, at Qualcomm ang nagpapatakbo ng iisang pinagsamang on-chip memory kernel at nagseselyo ng eksaktong parehong cryptographic digest nang hanggang 46.29 ulit na mas mabilis.
+
+2
+00:00:12.903 --> 00:00:25.390
+Pangalawa, ang nauulit na mga pattern ng workload ay agad namumuo bilang siksik na lookup mill cores na tumatakbo nang 53.0 ulit na mas mabilis sa Apple M3 Ultra at nagbabawas ng shunt energy sa circuit board ng Jetson Thor nang 42.1 ulit.
+
+3
+00:00:25.730 --> 00:00:36.883
+Pangatlo, ang maagang paghahanda ng apat na malamang na susunod na sangay ay nagpapatibay sa tumutugmang pagdating sa loob ng 3.45 hanggang 4.61 mikrosegundo habang binubura tungong sero ng bare-metal hypervisor domains ang hindi nagagamit na memorya.

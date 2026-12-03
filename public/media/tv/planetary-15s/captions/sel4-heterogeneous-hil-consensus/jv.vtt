@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:13.845
+Sepisan, telung puluh pitu domain pangayoman terisolasi lan telung mesin virtual ing sangisore seL4 lulus 12 saka 12 wiwitan ulang adhem kanthi 22 gerbang pasif tanpa tulis lan 128 mikrojoule sing kajaga pas nganti angka wutuh.
+
+2
+00:00:14.185 --> 00:00:31.596
+Kapindho, ing Qualcomm QCM6490, enem mesin on-chip sing beda—inti ARM, DSP vektor Hexagon, kontainer neural QNN, lan shader dot-product Adreno GPU—sarujuk tanpa geseh bit ing jero terowongan Ascon paket tunggal sing siyap pascakuantum.
+
+3
+00:00:31.936 --> 00:00:49.880
+Katelu, ing silikon Alif Ensemble E7, rotasi kunci flash AES-128 telung epok nyuplai rong inti neural Ethos-U55 bebarengan sajrone 432 siklus kanthi stempel wektu nanodetik piranti keras IEEE 1588 lan 144 teorema Lean 4.36.

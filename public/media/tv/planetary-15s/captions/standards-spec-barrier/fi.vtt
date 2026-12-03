@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:13.745
+Ensiksi jaetun kontekstin tekoälytestit ohittavat 199 virhettä 200:sta, kun taas määrittelyjen eristäminen mutantit tuhoavan portin taakse pudottaa karkaavat virheet nollaan ja leikkaa sirun energiankulutusta neljäkymmentäviisinkertaisesti.
+
+2
+00:00:14.085 --> 00:00:29.329
+Toiseksi puhdashuoneturvallisuussäännöt kytkeytyvät suoraan avoimiin teollisuusstandardeihin – tiiviisiin allekirjoitettuihin binäärikuittauksiin, alle mikrosekunnin nollakopiopuskureihin, telemetriavahteihin ja todennettuihin laitteistokääntäjiin – ilman valmistajalukitusta.
+
+3
+00:00:29.669 --> 00:00:43.816
+Kolmanneksi itsenäinen 1 882 tavun WebAssembly-portti valvoo kaikkia neljää turvainvarianttia yhdessä mikrosekunnissa ja alle yhdellä millijoulella osoittaen samalla, että käskymäärät poikkeavat kymmenkertaisesti muistienergiasta.

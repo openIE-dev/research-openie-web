@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:13.745
+Erstens übersehen KI-Tests mit geteiltem Kontext 199 von 200 Fehlern, während die Isolierung von Spezifikationen hinter einem mutanteneliminierenden Gatter durchrutschende Fehler auf null senkt und die Chipenergie um das Fünfundvierzigfache reduziert.
+
+2
+00:00:14.085 --> 00:00:29.329
+Zweitens lassen sich Clean-Room-Sicherheitsregeln ohne proprietären Lock-in direkt auf offene Industriestandards abbilden – kompakte signierte Binärquittungen, Sub-Mikrosekunden-Zero-Copy-Puffer, Telemetriewächter und verifizierte Hardware-Compiler.
+
+3
+00:00:29.669 --> 00:00:43.816
+Drittens setzt ein eigenständiges 1.882-Byte-WebAssembly-Gatter alle vier Sicherheitsinvarianten in einer Mikrosekunde und unter einem Millijoule durch und zeigt zugleich, dass Befehlszahlen um das Zehnfache von der Speicherenergie abweichen.

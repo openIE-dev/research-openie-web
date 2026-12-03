@@ -1,0 +1,23 @@
+---
+title: "Thời Gian Như Một Chỉ Mục: Cần Gì Để Tra Cứu Ngày Mai"
+deck: "Một cuộc kiểm toán hình thức, giải tích số và thực nghiệm đối với việc xem thời gian như một chiều có thể truy vấn trực tiếp xuyên suốt lý thuyết độ phức tạp, nền tảng cơ học lượng tử, phần cứng hồi phục tương tự, mật mã học, các mô hình chân trời kiểm chứng hạt nhân Lean 4 (C1 đến C4, M1 đến M8) và 195 dị thường cùng nghịch lý được lập danh mục. Không gắn thiết bị đo công suất ổ cắm hay đường nguồn phần cứng (board_metered là false)."
+lang: "vi"
+source: "time-as-an-index"
+complete: false
+---
+
+<div id="time-as-an-index-what-it-would-take-to-look-up-tomorrow" class="anchor-alias" aria-hidden="true"></div>
+<div id="0-overview" class="anchor-alias" aria-hidden="true"></div>
+<div id="abstract" class="anchor-alias" aria-hidden="true"></div>
+
+## Tóm tắt
+
+Nếu trạng thái tương lai của một hệ thống vật lý hay tính toán có thể được truy vấn trực tiếp giống như một hàng đã lập chỉ mục trong bảng cơ sở dữ liệu quan hệ, các bài toán vét cạn tuần tự (khôi phục khóa mật mã, tìm nghịch ảnh hàm băm và giải câu đố bằng chứng công việc) sẽ lập tức mất khả năng bảo vệ bí mật, bởi chứng nhân mục tiêu vốn chưa từng vắng mặt mà chỉ chưa được lập chỉ mục. Nghiên cứu này kiểm định tiền đề đó xuyên suốt lý thuyết độ phức tạp tính toán, tính nhân quả ngược lượng tử, phần cứng hồi phục vật lý, các phép quy dẫn trò chơi mật mã, kiểm chứng hình thức trong Lean 4 (`31` định lý được hạt nhân kiểm tra với không một tiên đề `sorry` nào), các mô hình số học và ký hiệu tất định (`seed = 20261122`), cùng ba danh mục công khai có cấu trúc gồm tổng cộng `195` mục (`81` báo cáo dị thường thời gian, `40` trường hợp biên vật lý miền tần số và `74` nghịch lý nền tảng). Không có thiết bị đo công suất đường nguồn phần cứng hay ổ cắm xoay chiều nào được gắn vào (`board_metered = false`).
+
+Phán quyết phân tách rành mạch dọc theo ranh giới giữa các đường cong đóng kiểu thời gian (CTC) hình thức và vật lý phòng thí nghiệm đã biết. Bên trong mô hình đường cong đóng kiểu thời gian điểm bất động của Deutsch, cả máy tính cổ điển lẫn máy tính lượng tử thời gian đa thức đều vươn tới toàn bộ sức mạnh tính toán không gian đa thức (`PSPACE`), làm sụp đổ chữ ký đường cong elip, mã khối đối xứng, hàm băm mật mã, câu đố bằng chứng công việc và phân phối khóa lượng tử chuẩn bị-và-đo (QKD) chỉ trong một truy vấn điểm bất động duy nhất, chỉ chừa lại các lược đồ bảo mật lý thuyết thông tin như mật mã dùng một lần (one-time pad). Bên ngoài các vòng lặp thời gian hình thức, không một quá trình vật lý đã biết nào ban tặng khả năng tra cứu sớm: các cách diễn giải nhân quả ngược lượng tử vẫn tuân thủ định lý cấm truyền tín hiệu siêu vượt sáng, các vòng viễn tải hậu chọn lọc phải trả hóa đơn lặp lại tỷ lệ nghịch xác suất ($\sim 1/p$, lên tới $1/d^2$ trên mạch chứng nhân $d$ trạng thái), các bộ giải động lực tương tự đánh đổi số bước lấy dao động năng lượng hàm mũ hoặc độ chính xác tần số hàm mũ, và mọi "chỉ mục tương lai" hiện thực hóa được về mặt vật lý đều quy về tiền tính toán bị chặn bởi đánh đổi Hellman $T \cdot M^2 = N^2$ sau một pha nạp $N$ bước mà muối ngẫu nhiên (salt) cùng các thách thức tươi sẽ vô hiệu hóa ngay trước khi kịp khởi tạo bảng.
+
+**Giải thích dễ hiểu**
+
+1. **Bên trong một vòng lặp thời gian toán học, hầu như mọi ổ khóa dựa trên độ khó toán học đều bung mở cùng lúc.** Nếu phần cứng có thể ép một thanh ghi gửi ngược về quá khứ của chính nó phải quay lại nguyên vẹn không đổi, riêng điều kiện tự nhất quán đã đủ cưỡng bức các câu trả lời phi tất định và không gian đa thức xuất hiện chỉ sau số cổng đa thức; duy nhất những bí mật lý thuyết thông tin như bảng mã dùng một lần còn trụ vững.
+2. **Trong vật lý đã biết, không có gì gửi được câu trả lời đọc được ngược dòng thời gian.** Các mô hình lượng tử lựa chọn trễ và nhân quả ngược đều tuân theo định lý bất khả truyền tín hiệu biên chính xác, phép hậu chọn lọc phải vứt bỏ xấp xỉ $1/p$ lượt chạy thất bại mới giữ được một lượt tự nhất quán, và trong số `81` báo cáo dị thường thời gian cùng `40` dị thường miền tần số được kiểm toán, không có bất kỳ trường hợp Hạng A hay Hạng B nào trụ lại được như một tín hiệu thu từ tương lai chưa có lời giải.
+3. **Mọi phép "tra cứu ngày mai" hoạt động được hiện nay thực chất đều là tiền tính toán trả chi phí trước.** Việc dựng bảng chỉ đẩy công việc tìm kiếm về sớm hơn với chi phí nạp $N$, tuân thủ nghiêm ngặt quy luật $T \cdot M^2 = N^2$, tiêu tán tối thiểu $k_B T \ln 2$ trên mỗi bit bị xóa, và thất bại hoàn toàn bất cứ khi nào một chuỗi muối tươi hoặc mã băm khối liền trước giữ kín câu hỏi cho đến tận thời khắc sử dụng.

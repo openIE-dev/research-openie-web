@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:15.880
+Nke mbụ, ijikọ tensor haziri ahazi ozugbo site n'ebe nchekwa otu ọkwa na-ejikọ ndị ọrụ n'ime nanosekọnd 2.92 ruo 5.07—ruo okpukpu 31,532 karịa ịgụ faịlụ ochie na-enweghị mbipụta heap ọ bụla.
+
+2
+00:00:16.220 --> 00:00:28.644
+Nke abụọ, ikewa ndị na-atụ aro neural site na ndị na-ekpebi ihe n'ụzọ doro anya na ijide ọrụ site na nchekwa mikrojoule Cinder na-ebelata ike bọọdụ Jetson Thor okpukpu 17.09 ma na-akwụsị usoro ndị nnọchi anya na-agba ọsọ.
+
+3
+00:00:28.984 --> 00:00:39.833
+Nke atọ, ụkpụrụ isii niile nke post-POSIX maka nchekwa, ụzọ, na akwụkwọ ndekọ Kulisch na-ejikọ na Ring-3 Rust dị nchebe na-agbakwunyere ahịrị koodu efu na kernel nwere ahịrị 28,001.

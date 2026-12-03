@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="820" viewBox="0 0 1240 820" role="img" aria-labelledby="craid2-t craid2-d">
+  <title id="craid2-t">Figure 2: Live Three-Vendor Hardware Bit-Identity Receipts and H0–H4 Fault-Injection Benchmarks</title>
+  <desc id="craid2-d">Left panel displays live hardware execution receipts captured across Apple M3 Ultra (arm64 macOS, IOReport reported_j), AMD Ryzen AI Max+ 395 (x86_64 Linux, RAPL and amdgpu hwmon reported_j), and Intel Core i9-13900H (x86_64 Linux, RAPL reported_j), achieving 0-bit BLAKE3 and SHA-256 agreement across W1..W4 and 10,000/10,000 3-of-4 and 3-of-5 BFT quorum heals. Right panel plots the 10,000-trial H0–H4 empirical results.</desc>
+  <defs>
+    <linearGradient id="bg-craid2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#040814"/>
+      <stop offset="52%" stop-color="#07182d"/>
+      <stop offset="100%" stop-color="#042422"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1240" height="820" rx="16" fill="url(#bg-craid2)" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="34" y="42" fill="#f8fafc" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="19.5" font-weight="800">Live Cross-Vendor Digest Receipts (Apple + AMD + Intel) &amp; H0–H4 Empirical Benchmarks</text>
+  <text x="34" y="65" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.2">Real SSH fleet execution (2026-12-03 UTC) · Rootless IOReport &amp; RAPL reported_j (orthogonal to measured_j) · 10,000 trials per hypothesis</text>
+  <rect x="1028" y="22" width="178" height="32" rx="16" fill="#0d1729" stroke="#34d399" stroke-width="1.5"/>
+  <text x="1117" y="43" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">EMPIRICAL · FIG 2</text>
+
+  <!-- LEFT PANEL: Live 3-Vendor Fleet Execution -->
+  <rect x="30" y="84" width="578" height="706" rx="14" fill="#0d1729" stroke="#22d3ee" stroke-opacity="0.6" stroke-width="1.6"/>
+  <text x="50" y="112" fill="#22d3ee" font-family="Inter, system-ui, sans-serif" font-size="14.5" font-weight="800">A. Live Three-Vendor Hardware Receipts (H_proc = 0)</text>
+  <text x="50" y="132" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.6">Replaces synthetic &quot;mill-core-step-canonical&quot; with real physical digests</text>
+
+  <!-- Vendor 1: Apple -->
+  <rect x="50" y="148" width="538" height="114" rx="10" fill="#132038" stroke="#38bdf8" stroke-width="1.3"/>
+  <text x="68" y="172" fill="#7dd3fc" font-family="Inter, system-ui, sans-serif" font-size="12.2" font-weight="800">Vendor 1 · Apple M3 Ultra (Davids-Mac-Studio-M3-Ultra-256GB.local)</text>
+  <text x="68" y="192" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.4">Darwin 27.2.0 arm64 · macmon pipe IOReport (meter_class = reported_j)</text>
+  <text x="68" y="213" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="10.4">W1 Givens (25k): 906.7 ms, 99.31 J  |  W2 GEMM-512 (160x): 360.3 ms, 37.65 J</text>
+  <text x="68" y="232" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="10.4">W3 Tile-4096:    391.4 ms, 37.33 J  |  W4 64-Tok (120x): 8,981.4 ms, 922.39 J</text>
+  <text x="68" y="251" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="10.3" font-weight="700">Dominates SIMD GEMM/Butterfly by 3.3x–6.0x lower reported_j</text>
+
+  <!-- Vendor 2: AMD -->
+  <rect x="50" y="274" width="538" height="114" rx="10" fill="#132038" stroke="#34d399" stroke-width="1.3"/>
+  <text x="68" y="298" fill="#6ee7b7" font-family="Inter, system-ui, sans-serif" font-size="12.2" font-weight="800">Vendor 2 · AMD Ryzen AI Max+ 395 (framework-128gb-0001)</text>
+  <text x="68" y="318" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.4">Linux 7.0.0-44 x86_64 · RAPL energy_uj + amdgpu hwmon (reported_j)</text>
+  <text x="68" y="339" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="10.4">W1 Givens (25k): 5,737.6 ms, 331.15 J | W2 GEMM-512 (160x): 2,822.8 ms, 224.79 J</text>
+  <text x="68" y="358" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="10.4">W3 Tile-4096:    2,129.2 ms, 130.59 J | W4 64-Tok (120x): 5,761.3 ms, 363.51 J</text>
+  <text x="68" y="377" fill="#fde68a" font-family="ui-monospace, monospace" font-size="10.3" font-weight="700">53.4–74.8 W APU telemetry · 2.54x lower W4 scalar serial J than M3U</text>
+
+  <!-- Vendor 3: Intel -->
+  <rect x="50" y="400" width="538" height="114" rx="10" fill="#132038" stroke="#fbbf24" stroke-width="1.3"/>
+  <text x="68" y="424" fill="#fde68a" font-family="Inter, system-ui, sans-serif" font-size="12.2" font-weight="800">Vendor 3 · Intel Core i9-13900H (djc-asus-rog)</text>
+  <text x="68" y="444" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.4">Linux 7.0.0-43 x86_64 · intel-rapl:0 package-0 energy_uj (reported_j)</text>
+  <text x="68" y="465" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="10.4">W1 Givens (25k): 5,509.1 ms, 307.61 J | W2 GEMM-512 (160x): 3,092.3 ms, 105.98 J</text>
+  <text x="68" y="484" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="10.4">W3 Tile-4096:    2,478.7 ms, 109.73 J | W4 64-Tok (120x): 5,167.7 ms, 209.30 J</text>
+  <text x="68" y="503" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="10.3" font-weight="700">Fastest &amp; lowest-reported_j host on scalar serial W4 (27.3 mJ/tok)</text>
+
+  <!-- Bit-Exact Digest & Quorum Seal -->
+  <rect x="50" y="528" width="538" height="242" rx="10" fill="#062922" stroke="#10b981" stroke-width="1.7"/>
+  <text x="319" y="554" fill="#6ee7b7" font-family="Inter, system-ui, sans-serif" font-size="13.5" font-weight="800" text-anchor="middle">3 / 3 Live Silicon Vendors + Pure-Python Reference: 0-Bit Drift</text>
+  <text x="68" y="580" fill="#7dd3fc" font-family="ui-monospace, monospace" font-size="10.4">W1 (3,4,5) BLAKE3: bd46d6925ab260c727e92a6d91ff91d8ea9dfaf109eebbcc...</text>
+  <text x="68" y="600" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.4">W1 8-Rot   BLAKE3: 8211a656f4e2e71d40003b01efc4d0ebfc139f89c4f49abb...</text>
+  <text x="68" y="620" fill="#7dd3fc" font-family="ui-monospace, monospace" font-size="10.4">W2 GEMM512 BLAKE3: b65079d3e187634f1b79d97fb2f1415284ebf1c1cd41ee1a...</text>
+  <text x="68" y="640" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.4">W3 GEMM4k  BLAKE3: b607557df922a974772992c04a69626b609a533fe75c063e...</text>
+  <text x="68" y="660" fill="#fde68a" font-family="ui-monospace, monospace" font-size="10.4">W4 Tok-64  BLAKE3: 18db1da15ca03b7fba0221b196262a4bc20e62169d775a07...</text>
+  <line x1="68" y1="676" x2="568" y2="676" stroke="#10b981" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="68" y="698" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="10.6" font-weight="700">Live-Digest Quorum Verification (10,000 Permuted Fault Trials):</text>
+  <text x="68" y="719" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="10.4">• 3-of-4 (resolve_bft_quorum_4, f=1): 10,000 / 10,000 healed; 2-of-4 refused</text>
+  <text x="68" y="739" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="10.4">• 3-of-5 (resolve_bft_quorum_5, f=2): 10,000 / 10,000 colluding pairs healed</text>
+  <text x="68" y="758" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">Finding: No single vendor wins all shapes (M3U wins W1–W3; Intel/AMD win W4)</text>
+
+  <!-- RIGHT PANEL: H0-H4 Falsifiable Benchmarks -->
+  <rect x="632" y="84" width="578" height="706" rx="14" fill="#0d1729" stroke="#34d399" stroke-opacity="0.6" stroke-width="1.6"/>
+  <text x="652" y="112" fill="#34d399" font-family="Inter, system-ui, sans-serif" font-size="14.5" font-weight="800">B. H0–H4 Computational RAID Suite (10,000 Trials / Scheme)</text>
+  <text x="652" y="132" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.6">Deterministic seed = 20261203 · Replay verified via --verify-replay</text>
+
+  <!-- Energy Multiplier Comparison Bars (Scale: 5.0x = 420px -> 84px per 1.0x) -->
+  <rect x="652" y="148" width="538" height="228" rx="10" fill="#111c30" stroke="#334155" stroke-width="1.3"/>
+  <text x="670" y="172" fill="#f8fafc" font-family="Inter, system-ui, sans-serif" font-size="12.5" font-weight="800">Fault-Tolerant Compute Energy Multiplier (f = 2 Byzantine Target)</text>
+
+  <text x="670" y="198" fill="#fda4af" font-family="ui-monospace, monospace" font-size="10.5">Static Always-5 BFT</text>
+  <rect x="836" y="186" width="290" height="15" rx="4" fill="#f43f5e"/>
+  <text x="1134" y="198" fill="#fda4af" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">5.000x</text>
+
+  <text x="670" y="226" fill="#c4b5fd" font-family="ui-monospace, monospace" font-size="10.5">H0 Compare-3-&gt;5</text>
+  <rect x="836" y="214" width="174" height="15" rx="4" fill="#a78bfa"/>
+  <text x="1018" y="226" fill="#c4b5fd" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">3.006x (-39.9%)</text>
+
+  <text x="670" y="254" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="10.5">RAID 6 LCC (deg=2)</text>
+  <rect x="836" y="242" width="160" height="15" rx="4" fill="#38bdf8"/>
+  <text x="1004" y="254" fill="#7dd3fc" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">2.750x (-45.0%)</text>
+
+  <text x="670" y="282" fill="#22d3ee" font-family="ui-monospace, monospace" font-size="10.5">H1 MDS (K=4, N=8)</text>
+  <rect x="836" y="270" width="116" height="15" rx="4" fill="#06b6d4"/>
+  <text x="960" y="282" fill="#67e8f9" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">2.004x (0.401x)</text>
+
+  <text x="670" y="310" fill="#34d399" font-family="ui-monospace, monospace" font-size="10.5">H1 MDS (K=8, N=12)</text>
+  <rect x="836" y="298" width="87" height="15" rx="4" fill="#10b981"/>
+  <text x="931" y="310" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">1.506x (0.301x)</text>
+
+  <text x="670" y="338" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="10.5">H2 Freivalds (n=4k)</text>
+  <rect x="836" y="326" width="58" height="15" rx="4" fill="#34d399"/>
+  <text x="902" y="338" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">1.006x (-79.9%!)</text>
+
+  <text x="670" y="364" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">Joule-sorted 5-node fleet H0 Compare-3-&gt;5 cuts Always-5 reported_j by 72.9%</text>
+
+  <!-- H2 Adversarial ABFT vs Secret-Seed Freivalds Box -->
+  <rect x="652" y="390" width="538" height="118" rx="10" fill="#1b1812" stroke="#fbbf24" stroke-width="1.3"/>
+  <text x="670" y="414" fill="#fde68a" font-family="Inter, system-ui, sans-serif" font-size="12.5" font-weight="800">H2 · Forged Nullspace Attack on Huang–Abraham ABFT (10,000 Trials)</text>
+  <text x="670" y="436" fill="#fda4af" font-family="ui-monospace, monospace" font-size="10.6">• Fixed-vector row+col ABFT (w = 1): 10,000 / 10,000 FALSE ACCEPTS (100%)</text>
+  <text x="670" y="458" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="10.6" font-weight="700">• Secret-seed Freivalds (2f+1 = 5 checks mod 2^61-1): 10,000 / 10,000 CAUGHT</text>
+  <text x="670" y="480" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.4">Overhead at p_fault = 10^-3: 1.031x (n=512) and 1.0057x (n=4096) &lt;&lt; 1.2x gate</text>
+  <text x="670" y="498" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">Soundness bound per 5-check scrub: (2^61 - 1)^-5 = 1.53 x 10^-92</text>
+
+  <!-- H3 LP Striping Box -->
+  <rect x="652" y="522" width="538" height="118" rx="10" fill="#0f1f33" stroke="#38bdf8" stroke-width="1.3"/>
+  <text x="670" y="546" fill="#7dd3fc" font-family="Inter, system-ui, sans-serif" font-size="12.5" font-weight="800">H3 · Capability-Sized LP Striping vs. Equal-Split (D = 14 s Tight SLA)</text>
+  <text x="670" y="568" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.5">Fleet: M3 Ultra (5.11 tile/s, 18.7 J) + M5 Max TB5 (3.45/s) + Zen 5 (0.94/s)</text>
+  <text x="670" y="589" fill="#fda4af" font-family="ui-monospace, monospace" font-size="10.5">• Equal-Split (33.3 each): 3,558 J, 35.49 s makespan (MISSES D=14s by 2.53x!)</text>
+  <text x="670" y="610" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">• Capability LP (71.5 / 28.5 / 0): 1,956 J (-45.0% J, 2.53x faster, MEETS D!)</text>
+  <text x="670" y="628" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">10,000-deadline sweep: 100% LP feasible, 44.8% mean J savings vs Equal-Split</text>
+
+  <!-- H4 Chip-Swap Shield & Negative Control Box -->
+  <rect x="652" y="654" width="538" height="116" rx="10" fill="#072822" stroke="#10b981" stroke-width="1.4"/>
+  <text x="670" y="678" fill="#6ee7b7" font-family="Inter, system-ui, sans-serif" font-size="12.5" font-weight="800">H4 · 1.5x Chip-Swap Shield &amp; Branchy Negative Control (10,000 Trials)</text>
+  <text x="670" y="700" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="10.5">• 1.5x / 0.67x chip shock: N=1 swings +50.0% / -33.3%; N=3 -&gt; +16.7% / -11.1%;</text>
+  <text x="670" y="720" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">  N=5 pool bounded to +10.0% / -6.7% (1 + 0.5/N), 10,000/10,000 exact BLAKE3</text>
+  <text x="670" y="741" fill="#fde68a" font-family="ui-monospace, monospace" font-size="10.4">• Negative Control: 10,000/10,000 branchy parsers/commits -&gt; parity_eligible=false</text>
+  <text x="670" y="758" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">  (Forcing linear parity onto branchy ops failed 10,000/10,000 algebraic checks)</text>
+</svg>

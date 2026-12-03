@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:12.197
+Primer, en lloc d'escriure a mà un model matemàtic separat que podria desviar-se del codi real, Inria Charon i Aeneas tradueixen el codi intermedi real del compilador Rust no-std a Lean 4 amb zero axiomes opacs.
+
+2
+00:00:12.537 --> 00:00:24.427
+Segon, els set nuclis de Rust extrets es verifiquen automàticament per garantir l'absència total de pànics, la seguretat davant desbordaments d'enters i el refinament matemàtic exacte, juntament amb contraexemples constructius allà on es trenquen els límits.
+
+3
+00:00:24.767 --> 00:00:38.429
+Tercer, cada terme de prova es reprodueix des de zero en sis verificadors independents —Lean paranoid, lean4lean, nanoda, con-leche, con-ron i Lean default— al llarg de més de 58.600 declaracions.

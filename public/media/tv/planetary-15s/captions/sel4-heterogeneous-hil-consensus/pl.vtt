@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:13.845
+Po pierwsze, trzydzieści siedem izolowanych domen ochrony i trzy maszyny wirtualne pod kontrolą seL4 przechodzą 12 z 12 zimnych restartów przy 22 pasywnych bramkach bez zapisu oraz 128 mikrodżulach zachowanych z dokładnością do liczby całkowitej.
+
+2
+00:00:14.185 --> 00:00:31.596
+Po drugie, w układzie Qualcomm QCM6490 sześć odrębnych silników na chipie — rdzenie ARM, wektorowy DSP Hexagon, kontenery neuronowe QNN i shadery iloczynu skalarnego Adreno GPU — osiąga zgodność z zerowym dryfem bitowym wewnątrz jednopakietowych, postkwantowych tuneli Ascon.
+
+3
+00:00:31.936 --> 00:00:49.880
+Po trzecie, w krzemie Alif Ensemble E7 trzyepokowa rotacja kluczy flash AES-128 zasila jednocześnie dwa rdzenie neuronowe Ethos-U55 w 432 cyklach ze sprzętowymi nanosekundowymi znacznikami czasu IEEE 1588 oraz 144 twierdzeniami Lean 4.36.

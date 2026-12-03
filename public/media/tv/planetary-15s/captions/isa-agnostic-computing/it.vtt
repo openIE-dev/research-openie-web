@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:11.775
+Primo, undici binari compilati che spaziano tra ampiezze di parola a 32 e 64 bit e ordini di byte little-endian e big-endian sigillano tutti esattamente lo stesso digest crittografico a 256 bit con deriva di zero bit.
+
+2
+00:00:12.115 --> 00:00:25.891
+Secondo, in Rust sicuro al 100 percento senza librerie C dei fornitori, RISC-V RVA23 emette 632 istruzioni native vettoriali e di manipolazione dei bit accanto a LoongArch64, OpenPOWER, IBM Z e OpenSPARC V9.
+
+3
+00:00:26.231 --> 00:00:36.866
+Terzo, i prodotti matriciali su reticolo di Gosset, le ricerche iperdimensionali a 10.000 bit e i pacchetti di pesi di Merkle restano identici al byte su tutti gli undici target CPU e quattordici famiglie globali di acceleratori.

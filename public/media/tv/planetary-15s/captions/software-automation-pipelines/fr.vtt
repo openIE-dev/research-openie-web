@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:12.065
+Premièrement, automatiser la création et la maintenance des logiciels est l'objectif d'ingénierie, tandis que les modèles neuronaux, les solveurs formels et les machines à états exactes sont des choix de substrat plutôt que l'objectif lui-même.
+
+2
+00:00:12.405 --> 00:00:27.205
+Deuxièmement, les boucles autorégressives de jetons gonflent le volume de code de plus d'un facteur mille avec 85 pour cent de surcoût de contexte d'entrée, saturant les bancs d'essai guidés tout en ne détectant que 4,7 pour cent des bogues cachés non signalés.
+
+3
+00:00:27.545 --> 00:00:42.358
+Troisièmement, réduire la surface stochastique à des formes canoniques de programmes, des portes mutantes isolées, des cascades de recherche et des reçus mémoire signés de 74,9 microjoules verrouille l'exécution sur quatre architectures de processeurs.

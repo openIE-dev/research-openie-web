@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:15.880
+Először: a strukturált tenzorok közvetlen leképezése egy egyszintű memóriatárból 2,92–5,07 nanoszekundum alatt köti össze az operátorokat — nulla kupacmásolással, akár 31 532-szer gyorsabban a hagyományos fájldeszerializációnál.
+
+2
+00:00:16.220 --> 00:00:28.644
+Másodszor: a neurális javaslattevők szétválasztása a determinisztikus döntéshozóktól, valamint a feladatok Cinder-mikrojoule-tartalékokkal való korlátozása 17,09-szeresére csökkenti a Jetson Thor áramköri söntenergiáját, és megállítja az elszabadult ágensciklusokat.
+
+3
+00:00:28.984 --> 00:00:39.833
+Harmadszor: mind a hat poszt-POSIX tárolási, útválasztási és Kulisch-főkönyvi alapművelet biztonságos Ring-3 Rustban épül össze, miközben egyetlen kódsorral sem növeli a 28 001 soros privilegizált rendszermagot.

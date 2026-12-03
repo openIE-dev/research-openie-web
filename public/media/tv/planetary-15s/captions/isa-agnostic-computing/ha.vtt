@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:11.775
+Na farko, fayilolin binary goma sha ɗaya da aka haɗa waɗanda suka haɗa da faɗin kalma na bit-32 da bit-64 tare da tsarin byte na little-endian da big-endian duk suna rufe takamaiman taƙaitaccen bayanin sirri na bit-256 iri ɗaya ba tare da karkacewar bit ba.
+
+2
+00:00:12.115 --> 00:00:25.891
+Na biyu, a cikin amintaccen Rust mai kashi 100 cikin 100 ba tare da ɗakunan karatu na C na masana'anta ba, RISC-V RVA23 yana fitar da umarnin vector da sarrafa bit na asali guda 632 tare da LoongArch64, OpenPOWER, IBM Z, da OpenSPARC V9.
+
+3
+00:00:26.231 --> 00:00:36.866
+Na uku, sakamakon lissafin matrix na Gosset lattice, binciken hyperdimensional mai bit 10,000, da damin nauyi na Merkle suna kasancewa iri ɗaya byte-da-byte a duk nau'ikan CPU goma sha ɗaya da dangogin na'urorin haɓaka gudu goma sha huɗu na duniya.

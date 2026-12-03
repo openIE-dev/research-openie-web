@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:11.775
+Thứ nhất, mười một tệp nhị phân biên dịch trải rộng trên độ rộng từ 32-bit và 64-bit cùng thứ tự byte little-endian và big-endian đều niêm phong cùng một mã băm mật mã 256-bit với độ lệch không bit.
+
+2
+00:00:12.115 --> 00:00:25.891
+Thứ hai, trong Rust an toàn 100 phần trăm không dùng thư viện C của nhà cung cấp, RISC-V RVA23 phát ra 632 tập lệnh vector và thao tác bit bản địa song hành cùng LoongArch64, OpenPOWER, IBM Z và OpenSPARC V9.
+
+3
+00:00:26.231 --> 00:00:36.866
+Thứ ba, các tích ma trận mạng tinh thể Gosset, phép tra cứu siêu chiều 10.000-bit và gói trọng số Merkle giữ nguyên tính đồng nhất từng byte trên cả mười một đích CPU và mười bốn họ bộ tăng tốc toàn cầu.

@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:13.845
+Pertama, tiga puluh tujuh domain proteksi terisolasi dan tiga mesin virtual di bawah seL4 lulus 12 dari 12 boot ulang dingin dengan 22 gerbang pasif tanpa tulis dan 128 mikrojoule yang terjaga tepat hingga bilangan bulat eksak.
+
+2
+00:00:14.185 --> 00:00:31.596
+Kedua, pada Qualcomm QCM6490, enam mesin on-chip berbeda—inti ARM, DSP vektor Hexagon, kontainer neural QNN, dan shader produk titik Adreno GPU—bersepakat tanpa pergeseran bit di dalam terowongan Ascon paket tunggal yang siap pascakuantum.
+
+3
+00:00:31.936 --> 00:00:49.880
+Ketiga, pada silikon Alif Ensemble E7, rotasi kunci flash AES-128 tiga-epok menyuplai dua inti neural Ethos-U55 secara bersamaan dalam 432 siklus dengan stempel waktu nanodetik perangkat keras IEEE 1588 dan 144 teorema Lean 4.36.

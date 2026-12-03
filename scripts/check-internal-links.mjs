@@ -64,9 +64,13 @@ function existsInDist(rel) {
     return fs.existsSync(resolved);
   });
   if (inDist) return true;
-  if (clean.startsWith('/media/') && fs.existsSync(CANON_MEDIA)) {
-    const mediaCandidate = path.join(CANON_MEDIA, clean.slice('/media/'.length));
-    if (fs.existsSync(mediaCandidate)) return true;
+  if (clean.startsWith('/media/')) {
+    const localMedia = path.join(ROOT, 'public/media', clean.slice('/media/'.length));
+    if (fs.existsSync(localMedia)) return true;
+    if (fs.existsSync(CANON_MEDIA)) {
+      const mediaCandidate = path.join(CANON_MEDIA, clean.slice('/media/'.length));
+      if (fs.existsSync(mediaCandidate)) return true;
+    }
   }
   return false;
 }

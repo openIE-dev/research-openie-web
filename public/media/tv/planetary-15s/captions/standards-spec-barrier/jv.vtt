@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:13.745
+Sepisan, pangujian AI kanthi konteks bareng nglewataké 199 saka 200 bug, déné misahaké spesifikasi ing mburi gerbang pamèjèh mutan mudhunaké bug ucul dadi nol lan ngurangi energi chip patang puluh lima tikel.
+
+2
+00:00:14.085 --> 00:00:29.329
+Kapindho, aturan keamanan clean-room langsung nyambung menyang standar industri terbuka—kuitansi biner ringkes mawa tapak asta, buffer tanpa salin sub-mikrosekon, panjaga telemetri, lan kompilator piranti keras sing wis kabukti—tanpa kuncèn kepemilikan.
+
+3
+00:00:29.669 --> 00:00:43.816
+Katelu, gerbang WebAssembly mandiri ukuran 1.882 byte ngetrapaké kabèh patang invarian keamanan sajrone sak mikrosekon lan ing sangisore sak milijoule, sarta nuduhaké yèn cacah instruksi nyimpang sepuluh tikel saka energi memori.

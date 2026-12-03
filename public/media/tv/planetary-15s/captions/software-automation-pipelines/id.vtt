@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:12.065
+Pertama, mengotomatiskan pembuatan dan pemeliharaan perangkat lunak adalah tujuan rekayasa, sedangkan model neural, pemecah formal, dan mesin keadaan eksak adalah pilihan substrat, bukan tujuan itu sendiri.
+
+2
+00:00:12.405 --> 00:00:27.205
+Kedua, putaran token autoregresif menggembungkan volume kode lebih dari seribu kali lipat dengan overhead konteks masukan 85 persen, menjenuhkan tolok ukur terpandu namun hanya menemukan 4,7 persen bug tersembunyi tanpa panduan.
+
+3
+00:00:27.545 --> 00:00:42.358
+Ketiga, menyusutkan permukaan stokastik menjadi bentuk program kanonis, gerbang mutan terisolasi, kaskade pencarian, dan tanda terima memori bertanda tangan sebesar 74,9 mikrojoule mengunci eksekusi di empat arsitektur prosesor.

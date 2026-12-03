@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:18.679
+Prvič, niti dogma samo celih števil niti dogma samo plavajoče vejice ne velja povsod: podbitne iskalne tabele zmagajo za 1,18-krat pri souporovni energiji Jetson Thor, ko uteži presežejo predpomnilnik, medtem ko pripete enote s plavajočo vejico zmagajo za 1,66- do 4,75-krat pri vročem predpomnilniku ali paketni obdelavi.
+
+2
+00:00:19.019 --> 00:00:34.398
+Drugič, revizija našega starejšega preizkusa na osrednjem računalniku je pokazala, da je odmik povzročil hrošč v emulatorju iz leta 2020 — ne desetiška števila IEEE-754 — navpična parna drevesa pa ohranjajo izvorno plavajočo vejico bitno enako na desetih arhitekturah.
+
+3
+00:00:34.738 --> 00:00:52.185
+Tretjič, omejitev sistoličnih ploščic na 512 korakov ostane natančna znotraj 24-bitnih mantis, medtem ko 4.352-bitni Kulischev superakumulator sešteva energijo čez 616 velikostnih redov brez izničevanja v negativne joule.

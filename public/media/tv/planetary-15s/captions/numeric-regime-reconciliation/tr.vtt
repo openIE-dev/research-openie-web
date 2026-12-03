@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:18.679
+Birincisi, ne yalnızca tamsayı ne de yalnızca kayan nokta dogması her yerde geçerlidir: ağırlıklar önbellekten taştığında alt-bit başvuru tabloları Jetson Thor şönt enerjisinde 1,18 kat kazanırken, sıcak önbellekte veya toplu işlemde sabitlenmiş kayan nokta birimleri 1,66 ila 4,75 kat kazanır.
+
+2
+00:00:19.019 --> 00:00:34.398
+İkincisi, önceki ana bilgisayar testimizi denetlememiz sapmaya IEEE-754 ondalıklarının değil 2020 tarihli bir öykünücü hatasının yol açtığını gösterdi ve dikey ikili ağaçlar doğal kayan noktayı on mimaride bit düzeyinde özdeş tutar.
+
+3
+00:00:34.738 --> 00:00:52.185
+Üçüncüsü, sistolik karoları 512 adımla sınırlamak 24 bitlik kayan nokta mantisi içinde tam kalırken, 4.352 bitlik Kulisch süper-toplayıcısı negatif joule sönümlenmesi olmadan 616 büyüklük mertebesi boyunca enerjiyi toplar.

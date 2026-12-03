@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:12.197
+Àkọ́kọ́, dípò kíkọ àwòṣe ìṣirò ọ̀tọ̀ pẹ̀lú ọwọ́ tí ó lè yapa kúrò nínú kóòdù gidi, Inria Charon àti Aeneas ń túmọ̀ kóòdù àárín gidi ti olùṣàkójọ no-std Rust sí Lean 4 láìsí ìlànà àdììtú kankan.
+
+2
+00:00:12.537 --> 00:00:24.427
+Èkejì, gbogbo mojuto Rust méje tí a yọ jáde ni ẹ̀rọ ń yẹ̀ wò fún àìsí ìdààmú rárá, ààbò lọ́wọ́ àkúnwọ́sílẹ̀ nọ́ńbà odidi, àti ìṣàtúnṣe ìṣirò pípé pẹ̀lú àpẹẹrẹ ìtakora tí ó ṣe kedere níbi tí ààlà bá ti já.
+
+3
+00:00:24.767 --> 00:00:38.429
+Ẹ̀kẹta, gbogbo gbólóhùn ẹ̀rí ni a tún ṣàyẹ̀wò láti ìpilẹ̀ káàkiri olùṣàyẹ̀wò mẹ́fà olómìnira—Lean paranoid, lean4lean, nanoda, con-leche, con-ron, àti Lean default—nínú ìkéde tí ó lé ní 58,600.

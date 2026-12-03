@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:15.880
+Birincisi, yapılandırılmış tensörleri tek düzeyli bir bellek deposundan doğrudan eşlemek operatörleri 2,92 ila 5,07 nanosaniyede bağlar; sıfır yığın kopyasıyla eski dosya seriden çıkarma işleminden 31.532 kata kadar daha hızlıdır.
+
+2
+00:00:16.220 --> 00:00:28.644
+İkincisi, sinirsel önericileri deterministik karar vericilerden ayırmak ve görevleri Cinder mikrojoule rezervleriyle sınırlamak Jetson Thor devre kartı şönt enerjisini 17,09 kat azaltırken kontrolden çıkan etmen döngülerini durdurur.
+
+3
+00:00:28.984 --> 00:00:39.833
+Üçüncüsü, altı post-POSIX depolama, yönlendirme ve Kulisch defteri ilkelinin tamamı güvenli Ring-3 Rust içinde birleşir ve 28.001 satırlık ayrıcalıklı çekirdeğe tek bir satır kod eklemez.

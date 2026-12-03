@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:12.563
+För det första kör fyra rivaliserande grafikchip från Apple, AMD, NVIDIA och Qualcomm en gemensam sammanslagen minneskärna på chipet och förseglar exakt samma kryptografiska kontrollsumma upp till 46,29 gånger snabbare.
+
+2
+00:00:12.903 --> 00:00:25.390
+För det andra stelnar upprepade arbetsmönster i realtid till kompakta uppslagskärnor som kör 53,0 gånger snabbare på Apple M3 Ultra och sänker shuntenergin på Jetson Thor-kortet 42,1 gånger.
+
+3
+00:00:25.730 --> 00:00:36.883
+För det tredje bekräftar förhandsberedning av fyra sannolika nästa grenar matchande ankomster på 3,45 till 4,61 mikrosekunder medan bare-metal-hypervisordomäner nollställer oanvänt minne helt.

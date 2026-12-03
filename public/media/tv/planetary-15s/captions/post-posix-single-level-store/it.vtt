@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:15.880
+Primo: mappare tensori strutturati direttamente da uno store di memoria a singolo livello collega gli operatori in 2,92–5,07 nanosecondi, fino a 31.532 volte più velocemente della deserializzazione tradizionale dei file e con zero copie sull'heap.
+
+2
+00:00:16.220 --> 00:00:28.644
+Secondo: separare i proponenti neurali dai decisori deterministici e vincolare i compiti con riserve in microjoule Cinder riduce di 17,09 volte l'energia di shunt sulla scheda Jetson Thor fermando i cicli fuori controllo degli agenti.
+
+3
+00:00:28.984 --> 00:00:39.833
+Terzo: tutte e sei le primitive post-POSIX di archiviazione, instradamento e registro di Kulisch si compongono in Rust sicuro Ring-3 senza aggiungere alcuna riga di codice al kernel privilegiato da 28.001 righe.

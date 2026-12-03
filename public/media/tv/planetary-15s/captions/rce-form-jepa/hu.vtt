@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:12.803
+Először: a hagyományos kódmodellek változónevek és írásjelek találgatására pazarolják a kapacitást, míg a kanonikus pozicionális szerkezet az egyenértékű Rust-, Python- és C-kódot pontosan ugyanarra a pontra képezi le.
+
+2
+00:00:13.143 --> 00:00:28.202
+Másodszor: négy föderált gépen a varianciamegőrző világmodellek közel teljes, huszonnégy dimenziós rangot tartanak fenn, és mind a kilencvenhat nem látott programot szintetizálják nulla kiszökött hibával és ötezerszeres keresési megtakarítással.
+
+3
+00:00:28.542 --> 00:00:40.362
+Harmadszor: az ellenőrzött programok a szabványos könyvtári műveletek 94,4 százalékát közvetlenül a memóriában futtatják, és fél milliméteren belül vezérelnek egy 500 hertzes szimulált robotaktuátort.

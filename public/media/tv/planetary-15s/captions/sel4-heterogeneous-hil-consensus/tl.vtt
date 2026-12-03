@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:13.845
+Una, tatlumpu't pitong nakahiwalay na domain ng proteksiyon at tatlong virtual machine sa ilalim ng seL4 ang pumapasa sa 12 sa 12 cold reboot na may 22 zero-write passive gate at 128 microjoule na napanatili hanggang sa eksaktong integer.
+
+2
+00:00:14.185 --> 00:00:31.596
+Pangalawa, sa Qualcomm QCM6490, anim na magkakaibang on-chip engine—mga ARM core, Hexagon vector DSP, mga QNN neural container, at mga dot-product shader ng Adreno GPU—ang nagkakasundo nang walang bit drift sa loob ng single-packet post-quantum-ready na mga tunnel ng Ascon.
+
+3
+00:00:31.936 --> 00:00:49.880
+Pangatlo, sa silicon ng Alif Ensemble E7, ang tatlong-epoch na pag-ikot ng flash key ng AES-128 ay sabay na nagpapagana sa dalawang Ethos-U55 neural core sa loob ng 432 cycle na may hardware IEEE 1588 nanosecond timestamp at 144 na teorema sa Lean 4.36.

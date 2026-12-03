@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:12.197
+Először: ahelyett, hogy kézzel írnának egy külön matematikai modellt, amely eltérhet a valódi kódtól, az Inria Charon és az Aeneas a tényleges no-std Rust fordító köztes kódját fordítja Lean 4-be, nulla átlátszatlan axiómával.
+
+2
+00:00:12.537 --> 00:00:24.427
+Másodszor: mind a hét kinyert Rust-kernelt gépi ellenőrzés vizsgálja a teljes pánikmentességre, az egészszám-túlcsordulás elleni biztonságra és a pontos matematikai finomításra, konstruktív ellenpéldákkal ott, ahol a korlátok sérülnek.
+
+3
+00:00:24.767 --> 00:00:38.429
+Harmadszor: minden bizonyítási kifejezést az alapoktól újrajátszik hat független ellenőrző — Lean paranoid, lean4lean, nanoda, con-leche, con-ron és Lean default — több mint 58 600 deklaráción keresztül.

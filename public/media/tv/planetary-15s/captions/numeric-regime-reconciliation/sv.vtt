@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:18.679
+För det första gäller varken dogmen om enbart heltal eller enbart flyttal överallt: sub-bit-uppslagstabeller vinner med 1,18 gånger i shuntenergi på Jetson Thor när vikter spiller ur cachen, medan låsta flyttalsenheter vinner med 1,66 till 4,75 gånger vid varm cache eller batchkörning.
+
+2
+00:00:19.019 --> 00:00:34.398
+För det andra visade en granskning av vårt tidigare stordatorprov att en emulatorbugg från 2020 — inte IEEE-754-decimaler — orsakade avvikelsen, och vertikala parvisa träd håller nativ flyttalsberäkning bitidentisk över tio arkitekturer.
+
+3
+00:00:34.738 --> 00:00:52.185
+För det tredje förblir begränsning av systoliska plattor till 512 steg exakt inom 24-bitars flyttalsmantissor, medan en 4 352-bitars Kulisch-superackumulator summerar energi över 616 storleksordningar utan negativ joule-utsläckning.

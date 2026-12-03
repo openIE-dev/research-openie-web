@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:11.775
+Primer, onze binaris compilats que abasten amplades de paraula de 32 i 64 bits més ordres de bytes little-endian i big-endian segellen exactament el mateix resum criptogràfic de 256 bits sense cap deriva de bits.
+
+2
+00:00:12.115 --> 00:00:25.891
+Segon, en Rust 100 per cent segur sense biblioteques C de proveïdors, RISC-V RVA23 emet 632 instruccions natives vectorials i de manipulació de bits juntament amb LoongArch64, OpenPOWER, IBM Z i OpenSPARC V9.
+
+3
+00:00:26.231 --> 00:00:36.866
+Tercer, els productes matricials de xarxa de Gosset, les cerques hiperdimensionals de 10.000 bits i els paquets de pesos de Merkle es mantenen idèntics byte per byte en els onze objectius de CPU i catorze famílies globals d'acceleradors.

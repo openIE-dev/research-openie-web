@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:12.065
+Ten eerste is het automatiseren van softwarecreatie en -onderhoud het technische doel, terwijl neurale modellen, formele solvers en exacte toestandsmachines substraatkeuzes zijn in plaats van het doel zelf.
+
+2
+00:00:12.405 --> 00:00:27.205
+Ten tweede blazen autoregressieve tokenlussen het codevolume meer dan duizendvoudig op met 85 procent overhead aan invoercontext, waardoor gestuurde benchmarks verzadigd raken maar slechts 4,7 procent van de ongestuurde verborgen bugs wordt gevonden.
+
+3
+00:00:27.545 --> 00:00:42.358
+Ten derde vergrendelt het verkleinen van het stochastische oppervlak tot canonieke programmavormen, geïsoleerde mutantpoorten, opzoekcascades en ondertekende geheugenbewijzen van 74,9 microjoule de uitvoering over vier processorarchitecturen.

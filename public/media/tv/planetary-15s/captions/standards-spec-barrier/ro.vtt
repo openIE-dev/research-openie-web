@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:13.745
+În primul rând, testele IA cu context partajat ratează 199 din 200 de erori, în timp ce izolarea specificațiilor în spatele unei porți care elimină mutanții reduce scăpările la zero și scade energia cipului de patruzeci și cinci de ori.
+
+2
+00:00:14.085 --> 00:00:29.329
+În al doilea rând, regulile de siguranță de tip cameră curată se transpun direct în standarde industriale deschise — chitanțe binare compacte semnate, buffere fără copiere sub o microsecundă, gărzi de telemetrie și compilatoare hardware verificate — fără niciun blocaj proprietar.
+
+3
+00:00:29.669 --> 00:00:43.816
+În al treilea rând, o poartă WebAssembly autonomă de 1.882 de octeți impune toți cei patru invarianți de securitate într-o microsecundă și sub un milijoule, arătând totodată că numărul de instrucțiuni diverge de zece ori față de energia memoriei.

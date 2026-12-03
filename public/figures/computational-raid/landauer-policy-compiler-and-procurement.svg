@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="800" viewBox="0 0 1240 800" role="img" aria-labelledby="craid3-t craid3-d">
+  <title id="craid3-t">Figure 3: Landauer Multiple Scheme Selection, 7-Step Ordered Policy Compiler, and Post-TOPS Procurement Rubric</title>
+  <desc id="craid3-d">Top section shows the 7-step ordered Computational RAID policy compiler (1. Capability/Contract, 2. Exact Ring H_proc=0, 3. Confidentiality 10^3-10^5x FHE/zkML tax vs local verify-first, 4. Linearity/Parity Gate routing branchy kernels strictly to parity_eligible=false, 5. Landauer Multiple Lambda_s minimization, 6. Deadline LP, 7. Vendor Supply Diversity). Bottom section compares Landauer multiples on M3 Ultra n=4096 tiles and defines the 5-axis Post-TOPS Procurement Rubric across 2026 silicon.</desc>
+  <defs>
+    <linearGradient id="bg-craid3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#040814"/>
+      <stop offset="54%" stop-color="#08172b"/>
+      <stop offset="100%" stop-color="#062321"/>
+    </linearGradient>
+    <marker id="arr-c3" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M0 1 L9 5 L0 9 z" fill="#22d3ee"/>
+    </marker>
+  </defs>
+
+  <rect width="1240" height="800" rx="16" fill="url(#bg-craid3)" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="36" y="44" fill="#f8fafc" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="19.5" font-weight="800">Landauer Scheme Selection (Lambda_s), 7-Step Policy Compiler &amp; Post-TOPS Procurement</text>
+  <text x="36" y="67" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.3">Priority order: 1. Contract &amp; Capabilities -&gt; 2. Energy (Lambda_s) -&gt; 3. Latency (Deadline LP) -&gt; 4. Supply Diversity</text>
+  <rect x="1026" y="22" width="178" height="32" rx="16" fill="#0d1729" stroke="#fbbf24" stroke-width="1.5"/>
+  <text x="1115" y="43" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="middle">COMPILER · FIG 3</text>
+
+  <!-- SECTION A: 7-Step Ordered Policy Compiler -->
+  <text x="36" y="102" fill="#67e8f9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1">A. SEVEN-STEP ORDERED COMPUTATIONAL RAID POLICY COMPILER (LEXICOGRAPHIC PRIORITY)</text>
+
+  <rect x="36" y="116" width="1168" height="252" rx="12" fill="#0b1324" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Top Row of Steps: Steps 1..4 -->
+  <rect x="54" y="134" width="268" height="98" rx="8" fill="#132038" stroke="#38bdf8" stroke-width="1.3"/>
+  <text x="68" y="156" fill="#7dd3fc" font-family="Inter, system-ui, sans-serif" font-size="12.2" font-weight="800">Step 1 · Capability Sandbox</text>
+  <text x="68" y="176" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.2">seL4 PD / WASI deny-by-default</text>
+  <text x="68" y="195" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.2">Refuse ambient POSIX authority</text>
+  <text x="68" y="215" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="10.2" font-weight="700">Unit of scheduling = Sandbox</text>
+
+  <line x1="322" y1="183" x2="342" y2="183" stroke="#22d3ee" stroke-width="2" marker-end="url(#arr-c3)"/>
+
+  <rect x="346" y="134" width="268" height="98" rx="8" fill="#132038" stroke="#22d3ee" stroke-width="1.3"/>
+  <text x="360" y="156" fill="#67e8f9" font-family="Inter, system-ui, sans-serif" font-size="12.2" font-weight="800">Step 2 · Exact Ring Gate</text>
+  <text x="360" y="176" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.2">Require H_proc = 0 integer ring</text>
+  <text x="360" y="195" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.2">Float ULP drift -&gt; pin 1 vendor</text>
+  <text x="360" y="215" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="10.2" font-weight="700">Unlocks cross-vendor digests</text>
+
+  <line x1="614" y1="183" x2="634" y2="183" stroke="#22d3ee" stroke-width="2" marker-end="url(#arr-c3)"/>
+
+  <rect x="638" y="134" width="268" height="98" rx="8" fill="#1d1b14" stroke="#fbbf24" stroke-width="1.3"/>
+  <text x="652" y="156" fill="#fde68a" font-family="Inter, system-ui, sans-serif" font-size="12.2" font-weight="800">Step 3 · Confidentiality Gate</text>
+  <text x="652" y="176" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.2">FHE / zkML costs 10^3–10^5x J!</text>
+  <text x="652" y="195" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.2">Private data -&gt; owned metal +</text>
+  <text x="652" y="215" fill="#fde68a" font-family="ui-monospace, monospace" font-size="10.2" font-weight="700">local verify-first (~1.01x J)</text>
+
+  <line x1="906" y1="183" x2="926" y2="183" stroke="#22d3ee" stroke-width="2" marker-end="url(#arr-c3)"/>
+
+  <rect x="930" y="134" width="256" height="98" rx="8" fill="#26121c" stroke="#f43f5e" stroke-width="1.4"/>
+  <text x="944" y="156" fill="#fda4af" font-family="Inter, system-ui, sans-serif" font-size="12.2" font-weight="800">Step 4 · Parity Eligibility</text>
+  <text x="944" y="176" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.1">branch_entropy == 0 &amp; deg &lt; inf</text>
+  <text x="944" y="195" fill="#fda4af" font-family="ui-monospace, monospace" font-size="10.1" font-weight="700">Branchy -&gt; parity_eligible=false</text>
+  <text x="944" y="215" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="9.9">Neg. Control: 10,000/10,000 exact</text>
+
+  <!-- Bottom Row of Steps: Steps 5..7 -->
+  <rect x="54" y="250" width="388" height="100" rx="8" fill="#072822" stroke="#10b981" stroke-width="1.5"/>
+  <text x="70" y="274" fill="#6ee7b7" font-family="Inter, system-ui, sans-serif" font-size="12.5" font-weight="800">Step 5 · Minimize Landauer Multiple Lambda_s</text>
+  <text x="70" y="295" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="10.5">Lambda_s = E_s / (B * k_B * T_amb * ln 2)  at 300 K</text>
+  <text x="70" y="315" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.2">Order: Scrub (1.006x) &lt; MDS (1.51x) &lt; LCC (2.75x)</text>
+  <text x="70" y="334" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="10.2" font-weight="700">&lt; Compare-3-&gt;5 (3.006x) &lt; Static 5-Way (5.000x)</text>
+
+  <line x1="442" y1="300" x2="466" y2="300" stroke="#22d3ee" stroke-width="2" marker-end="url(#arr-c3)"/>
+
+  <rect x="470" y="250" width="352" height="100" rx="8" fill="#132038" stroke="#38bdf8" stroke-width="1.3"/>
+  <text x="486" y="274" fill="#7dd3fc" font-family="Inter, system-ui, sans-serif" font-size="12.5" font-weight="800">Step 6 · Deadline LP Striping</text>
+  <text x="486" y="295" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="10.4">Stripe ONLY if W_mem &gt; M_1 or W/r_1 &gt; D</text>
+  <text x="486" y="315" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.2">Respects E_move across TB5 / USB4 cliffs</text>
+  <text x="486" y="334" fill="#fde68a" font-family="ui-monospace, monospace" font-size="10.2" font-weight="700">Prevents mac-ssi 40 -&gt; 22 tok/s regression</text>
+
+  <line x1="822" y1="300" x2="846" y2="300" stroke="#22d3ee" stroke-width="2" marker-end="url(#arr-c3)"/>
+
+  <rect x="850" y="250" width="336" height="100" rx="8" fill="#132038" stroke="#a78bfa" stroke-width="1.3"/>
+  <text x="866" y="274" fill="#c4b5fd" font-family="Inter, system-ui, sans-serif" font-size="12.5" font-weight="800">Step 7 · Supply &amp; Vendor Diversity</text>
+  <text x="866" y="295" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="10.4">Span Apple + AMD + Intel + NVIDIA + QCOM</text>
+  <text x="866" y="315" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.2">1 + 0.5/N chip-swap shield (+10% at N=5)</text>
+  <text x="866" y="334" fill="#c4b5fd" font-family="ui-monospace, monospace" font-size="10.2" font-weight="700">Zero single-foundry / vendor ransom</text>
+
+  <!-- SECTION B: Left = Landauer Multiples; Right = Post-TOPS Procurement Rubric -->
+  <!-- Left Card -->
+  <rect x="36" y="388" width="564" height="382" rx="12" fill="#0d1729" stroke="#34d399" stroke-opacity="0.6" stroke-width="1.5"/>
+  <text x="56" y="416" fill="#34d399" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="800">B. Landauer Multiple Lambda_s (300 K, B = 67.1M bits)</text>
+  <text x="56" y="436" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.4">k_B T ln 2 = 2.870979 zJ/bit · Floor B*k_B T ln 2 = 0.1927 pJ/tile</text>
+
+  <rect x="56" y="452" width="524" height="196" rx="8" fill="#111c30" stroke="#334155" stroke-width="1.2"/>
+  <text x="72" y="476" fill="#67e8f9" font-family="ui-monospace, monospace" font-size="10.6" font-weight="700">Scheme (f = 2 Target)             M3U Tile J     Lambda_s (300 K)</text>
+  <line x1="72" y1="486" x2="564" y2="486" stroke="#334155" stroke-width="1"/>
+  <text x="72" y="508" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="10.6">1. Secret Freivalds (5-check)     18.768 J      9.741 x 10^13</text>
+  <text x="72" y="532" fill="#34d399" font-family="ui-monospace, monospace" font-size="10.6">2. MDS Coded GEMM (K=8, N=12)     28.103 J      1.459 x 10^14</text>
+  <text x="72" y="556" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="10.6">3. MDS Coded GEMM (K=4, N=8)      37.398 J      1.941 x 10^14</text>
+  <text x="72" y="580" fill="#7dd3fc" font-family="ui-monospace, monospace" font-size="10.6">4. Lagrange LCC (deg=2, K=4,N=11) 51.322 J      2.664 x 10^14</text>
+  <text x="72" y="604" fill="#c4b5fd" font-family="ui-monospace, monospace" font-size="10.6">5. Escalating Compare-3-&gt;5        56.099 J      2.912 x 10^14</text>
+  <text x="72" y="628" fill="#fda4af" font-family="ui-monospace, monospace" font-size="10.6">6. Static 5-Way BFT Mirror        93.313 J      4.843 x 10^14</text>
+
+  <rect x="56" y="662" width="524" height="92" rx="8" fill="#072822" stroke="#10b981" stroke-width="1.3"/>
+  <text x="72" y="685" fill="#fde68a" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="800">Planetary Compute Access Lens (8.301B Mid-2026 UN WPP 2024)</text>
+  <text x="72" y="706" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.3">Cutting 5.0x static BFT down to 1.006x–1.51x reclaims 70%–80% of</text>
+  <text x="72" y="725" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.3">verification joules on citizen-owned laptops, desktops &amp; Studios</text>
+  <text x="72" y="743" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="10.2" font-weight="700">(Compare: CENTAUR 38.5 TFLOPS/W; Taalas HC1 mask-ROM zero fluidity)</text>
+
+  <!-- Right Card: Post-TOPS Procurement Rubric -->
+  <rect x="620" y="388" width="584" height="382" rx="12" fill="#0d1729" stroke="#fbbf24" stroke-opacity="0.6" stroke-width="1.5"/>
+  <text x="640" y="416" fill="#fde68a" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="800">C. Post-TOPS Hardware Procurement Rubric (2026 Market)</text>
+  <text x="640" y="436" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.4">Why Peak TOPS misleads: live W1–W4 flips winners across workload shapes</text>
+
+  <rect x="640" y="452" width="544" height="196" rx="8" fill="#111c30" stroke="#334155" stroke-width="1.2"/>
+  <text x="656" y="476" fill="#fde68a" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="700">1. Verified Joules / Task (J_verified, never raw Peak TOPS):</text>
+  <text x="656" y="495" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.2">   M3 Ultra wins W2 GEMM by 6.0x lower J; Intel wins serial W4 by 4.4x.</text>
+  <text x="656" y="518" fill="#fde68a" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="700">2. Usable GPU Working-Set Capacity ($ / Working-Set GB):</text>
+  <text x="656" y="537" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.2">   Metal working set = 75%–93% of RAM (plan_shards OOM boundary).</text>
+  <text x="656" y="560" fill="#fde68a" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="700">3. Package vs. Fabric Bandwidth Cliff (GB/s &amp; E_move):</text>
+  <text x="656" y="579" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.2">   UltraFusion 2.5 TB/s vs TB5 10 GB/s (250x) vs SC26 16 TB optical pool.</text>
+  <text x="656" y="602" fill="#fde68a" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="700">4. Rootless Telemetry &amp; Exact Integer RingThroughput:</text>
+  <text x="656" y="621" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.2">   Require rootless IOReport/RAPL/INA238 + H_proc=0 int8/int32/int64.</text>
+  <text x="656" y="640" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="10.2" font-weight="700">5. Multi-Vendor Quorum Independence (&gt;= 3 distinct chipmakers).</text>
+
+  <rect x="640" y="662" width="544" height="92" rx="8" fill="#1b1812" stroke="#fbbf24" stroke-width="1.3"/>
+  <text x="656" y="685" fill="#fde68a" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="800">2026 Worked Procurement Comparison (512 GB Unified Pool)</text>
+  <text x="656" y="706" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.2">• 1x Apple M5 Ultra Studio (512 GB, $22,299): 0-cliff single-box winner.</text>
+  <text x="656" y="725" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="10.2">• 8x M5 Pro Mac minis (64 GB ea = 512 GB; note 5x = 320 GB, not 512 GB!)</text>
+  <text x="656" y="743" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.1">• Taalas HC1 ($2.9B AMD acq. Nov 17 2026, 53B tr., 815 mm², 2.5 kW/srv)</text>
+</svg>

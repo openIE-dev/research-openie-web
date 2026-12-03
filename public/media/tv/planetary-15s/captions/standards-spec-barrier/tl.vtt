@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:13.745
+Una, nakaliligtaan ng mga shared-context AI test ang 199 sa 200 bug, samantalang ang paghihiwalay ng mga ispesipikasyon sa likod ng mutant-killing gate ay nagpapababa ng nakalulusot sa sero at nagbabawas ng enerhiya ng chip nang apatnapu't limang ulit.
+
+2
+00:00:14.085 --> 00:00:29.329
+Pangalawa, direktang tumutugma ang mga patakarang pangkaligtasan ng clean-room sa mga bukas na pamantayan ng industriya—mga siksik at nilagdaang binary receipt, sub-microsecond zero-copy buffer, telemetry guard, at napatunayang hardware compiler—nang walang proprietary lock-in.
+
+3
+00:00:29.669 --> 00:00:43.816
+Pangatlo, ipinatutupad ng isang 1,882-byte na standalone WebAssembly gate ang lahat ng apat na security invariant sa loob ng isang microsecond at mas mababa sa isang millijoule, habang ipinakikitang sampung ulit na nagkakalayo ang bilang ng instruction at enerhiya ng memorya.

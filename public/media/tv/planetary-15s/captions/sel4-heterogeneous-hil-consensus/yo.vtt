@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:13.845
+Àkọ́kọ́, àwọn agbègbè ààbò mẹ́tàdínlógójì tí a ya sọ́tọ̀ àti ẹ̀rọ foju mẹ́ta lábẹ́ seL4 yege nínú ìtúnṣíbẹ̀rẹ̀ tutù 12 nínú 12 pẹ̀lú ẹnu-ọ̀nà aláìkọ̀wé 22 àti microjoule 128 tí a pa mọ́ dé nọ́ńbà odidi gangan.
+
+2
+00:00:14.185 --> 00:00:31.596
+Èkejì, lórí Qualcomm QCM6490, ẹ́ńjìnì mẹ́fà ọ̀tọ̀ọ̀tọ̀ lórí ṣíìpù—àwọn mojuto ARM, Hexagon vector DSP, àpótí iṣan QNN, àti Adreno GPU dot-product shaders—fẹnu kò láìsí ìyàtọ̀ bit kankan nínú ọ̀nà abẹ́lẹ̀ Ascon onípákẹ́ẹ̀tì kan tí ó múra sílẹ̀ fún ìgbà lẹ́yìn-kuantọmu.
+
+3
+00:00:31.936 --> 00:00:49.880
+Ẹ̀kẹta, lórí sílíkọ́nù Alif Ensemble E7, ìyípo bọ́tìnnì flash AES-128 onípele mẹ́ta ń bọ́ mojuto iṣan Ethos-U55 méjì ní ẹ̀ẹ̀kan ṣoṣo láàárín ìyípo 432 pẹ̀lú àmì-àkókò nanosecond ti ohun-èlò IEEE 1588 àti àgbékalẹ̀ ìmọ̀ Lean 4.36 mẹ́rìnlélógóje.

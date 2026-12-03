@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:18.679
+Primero, ni el dogma de solo enteros ni el de solo punto flotante se cumple en todas partes: las tablas de búsqueda sub-bit ganan 1,18 veces en energía de derivación de Jetson Thor cuando los pesos desbordan la caché, mientras que las unidades fijadas de punto flotante ganan de 1,66 a 4,75 veces con caché caliente o por lotes.
+
+2
+00:00:19.019 --> 00:00:34.398
+Segundo, auditar nuestra prueba anterior en mainframe demostró que un error de emulador de 2020 —y no los decimales IEEE-754— causó la deriva, y los árboles verticales por pares mantienen el punto flotante nativo idéntico bit a bit en diez arquitecturas.
+
+3
+00:00:34.738 --> 00:00:52.185
+Tercero, acotar los mosaicos sistólicos a 512 tomas mantiene la exactitud dentro de mantisas flotantes de 24 bits, mientras que un superacumulador de Kulisch de 4.352 bits suma energía a lo largo de 616 órdenes de magnitud sin cancelación de julios negativos.

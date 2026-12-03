@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:13.745
+For det første overser AI-test med delt kontekst 199 ud af 200 fejl, hvorimod isolering af specifikationer bag en mutantdræbende port sænker undslupne fejl til nul og reducerer chipenergien femogfyrre gange.
+
+2
+00:00:14.085 --> 00:00:29.329
+For det andet kobles clean-room-sikkerhedsregler direkte til åbne industristandarder — kompakte signerede binære kvitteringer, sub-mikrosekund nul-kopi-buffere, telemetrivagter og verificerede hardwarekompilere — helt uden proprietær fastlåsning.
+
+3
+00:00:29.669 --> 00:00:43.816
+For det tredje håndhæver en fritstående WebAssembly-port på 1.882 byte alle fire sikkerhedsinvarianter på ét mikrosekund og under én millijoule, samtidig med at den viser, at instruktionstal afviger ti gange fra hukommelsesenergi.

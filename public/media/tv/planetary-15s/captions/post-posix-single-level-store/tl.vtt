@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:15.880
+Una, ang direktang pagmamapa ng mga nakabalangkas na tensor mula sa isang single-level memory store ay nagbubuklod ng mga operator sa loob ng 2.92 hanggang 5.07 nanosegundo—hanggang 31,532 ulit na mas mabilis kaysa sa lumang file deserialization nang walang kopya sa heap.
+
+2
+00:00:16.220 --> 00:00:28.644
+Pangalawa, ang paghihiwalay ng mga neural proposer mula sa mga deterministikong disposer at paglilimita ng mga gawain gamit ang Cinder microjoule reserves ay nagbabawas ng shunt energy sa circuit board ng Jetson Thor nang 17.09 ulit habang pinatitigil ang walang-patid na agent loops.
+
+3
+00:00:28.984 --> 00:00:39.833
+Pangatlo, ang lahat ng anim na post-POSIX primitive sa storage, routing, at Kulisch ledger ay nabubuo sa ligtas na Ring-3 Rust nang walang idinaragdag na kahit isang linya ng code sa 28,001-linyang privileged kernel.

@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:12.065
+Birincisi, yazılım üretimini ve bakımını otomatikleştirmek mühendislik hedefidir; sinirsel modeller, biçimsel çözücüler ve kesin durum makineleri ise hedefin kendisi değil altkatman tercihleridir.
+
+2
+00:00:12.405 --> 00:00:27.205
+İkincisi, özbağlanımlı belirteç döngüleri yüzde 85 girdi bağlamı ek yüküyle kod hacmini bin kattan fazla şişirerek yönlendirmeli kıyaslamaları doyurur, ancak yönlendirmesiz gizli hataların yalnızca yüzde 4,7'sini bulur.
+
+3
+00:00:27.545 --> 00:00:42.358
+Üçüncüsü, olasılıksal yüzeyi kurallı program biçimlerine, yalıtılmış mutant kapılarına, arama kademelerine ve imzalı 74,9 mikrojoule bellek makbuzlarına daraltmak yürütmeyi dört işlemci mimarisinde kilitler.

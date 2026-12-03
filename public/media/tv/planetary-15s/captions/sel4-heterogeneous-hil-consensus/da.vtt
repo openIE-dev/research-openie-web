@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:13.845
+For det første består syvogtredive isolerede beskyttelsesdomæner og tre virtuelle maskiner under seL4 12 ud af 12 koldstarter med 22 skrivefri passive porte og 128 mikrojoule bevaret til det nøjagtige heltal.
+
+2
+00:00:14.185 --> 00:00:31.596
+For det andet opnår seks forskellige on-chip-motorer på Qualcomm QCM6490 — ARM-kerner, Hexagon vektor-DSP, QNN neurale containere og Adreno GPU prikprodukt-shadere — enighed med nul bitafvigelse i enkeltpakke post-kvante-klare Ascon-tunneler.
+
+3
+00:00:31.936 --> 00:00:49.880
+For det tredje føder tre-epokers AES-128 flash-nøglerotation på Alif Ensemble E7-silicium to Ethos-U55 neurale kerner samtidigt på 432 cyklusser med hardwarebaserede IEEE 1588-nanosekundtidsstempler og 144 Lean 4.36-sætninger.

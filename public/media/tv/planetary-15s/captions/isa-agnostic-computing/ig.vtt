@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:11.775
+Nke mbụ, faịlụ binary iri na otu achịkọtara nke gụnyere obosara okwu 32-bit na 64-bit tinyere usoro byte little-endian na big-endian niile na-emechi otu nchịkọta nzuzo 256-bit ahụ kpọmkwem n'enweghị ndọpụ bit ọ bụla.
+
+2
+00:00:12.115 --> 00:00:25.891
+Nke abụọ, n'ime Rust dị nchebe pasent 100 na-enweghị ọbá akwụkwọ C nke ndị nrụpụta, RISC-V RVA23 na-ewepụta ntụziaka vector na nhazi bit 632 nke ala ya n'akụkụ LoongArch64, OpenPOWER, IBM Z, na OpenSPARC V9.
+
+3
+00:00:26.231 --> 00:00:36.866
+Nke atọ, ngụkọta matriks Gosset lattice, ọchụchọ hyperdimensional nke 10,000-bit, na ngwugwu ịdị arọ Merkle na-anọgide bụrụ otu byte-na-byte n'ofe ebumnuche CPU iri na otu niile na ezinụlọ iri na anọ nke ngwaọrụ mmụba ọsọ n'ụwa niile.

@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:18.679
+În primul rând, nici dogma exclusiv pe întregi și nici cea exclusiv în virgulă mobilă nu este valabilă peste tot: tabelele de căutare sub-bit câștigă de 1,18 ori la energia de șunt pe Jetson Thor când ponderile depășesc memoria cache, în timp ce unitățile fixate în virgulă mobilă câștigă de 1,66 până la 4,75 ori cu cache cald sau în loturi.
+
+2
+00:00:19.019 --> 00:00:34.398
+În al doilea rând, auditarea testului nostru anterior pe mainframe a arătat că o eroare de emulator din 2020 — nu zecimalele IEEE-754 — a provocat deriva, iar arborii verticali pe perechi păstrează virgula mobilă nativă identică la nivel de bit pe zece arhitecturi.
+
+3
+00:00:34.738 --> 00:00:52.185
+În al treilea rând, limitarea dalelor sistolice la 512 pași rămâne exactă în interiorul mantisei float de 24 de biți, în timp ce un superacumulator Kulisch de 4.352 de biți însumează energia pe 616 ordine de mărime fără anulare cu jouli negativi.

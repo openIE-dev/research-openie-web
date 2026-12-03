@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:12.065
+For det første er automatisering af softwareudvikling og vedligeholdelse selve ingeniørmålet, mens neurale modeller, formelle løsere og eksakte tilstandsmaskiner er valg af substrat snarere end målet i sig selv.
+
+2
+00:00:12.405 --> 00:00:27.205
+For det andet puster autoregressive token-løkker kodevolumenet mere end tusindfold op med 85 procent inputkontekst-overhead, hvilket mætter guidede benchmarks, men kun finder 4,7 procent af uvarslede skjulte fejl.
+
+3
+00:00:27.545 --> 00:00:42.358
+For det tredje låser en indsnævring af den stokastiske overflade til kanoniske programformer, isolerede mutantporte, opslagskaskader og signerede hukommelseskvitteringer på 74,9 mikrojoule afviklingen fast på tværs af fire processorarkitekturer.

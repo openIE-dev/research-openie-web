@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:18.679
+Zaprvé, ani čistě celočíselné, ani čistě plovoucí dogma neplatí všude: subbitové vyhledávací tabulky vyhrávají 1,18krát na bočníkové energii Jetson Thor při přetečení vah z cache, zatímco připnuté jednotky plovoucí řádové čárky vyhrávají 1,66 až 4,75krát při horké cache nebo dávkování.
+
+2
+00:00:19.019 --> 00:00:34.398
+Zadruhé, audit našeho dřívějšího sálového testu ukázal, že posun způsobila chyba emulátoru z roku 2020 — nikoli desítková čísla IEEE-754 — a svislé párové stromy udržují nativní plovoucí čárku bitově shodnou napříč deseti architekturami.
+
+3
+00:00:34.738 --> 00:00:52.185
+Zatřetí, omezení systolických dlaždic na 512 kroků zůstává přesné uvnitř 24bitových mantis, zatímco 4 352bitový Kulischův superakumulátor sčítá energii přes 616 řádů velikosti bez záporného joulového vyrušení.

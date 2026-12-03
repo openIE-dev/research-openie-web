@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:11.775
+Zaprvé, jedenáct zkompilovaných binárních souborů pokrývajících 32bitové i 64bitové šířky slova a pořadí bajtů little-endian i big-endian uzavírá naprosto stejný 256bitový kryptografický otisk s nulovým bitovým posunem.
+
+2
+00:00:12.115 --> 00:00:25.891
+Zadruhé, ve 100procentně bezpečném jazyce Rust bez dodavatelských knihoven v C generuje RISC-V RVA23 632 nativních vektorových a bitových instrukcí po boku architektur LoongArch64, OpenPOWER, IBM Z a OpenSPARC V9.
+
+3
+00:00:26.231 --> 00:00:36.866
+Zatřetí, maticové součiny na Gossetově mřížce, 10 000bitová hyperdimenzionální vyhledávání a svazky vah Merkle zůstávají bajtově identické napříč všemi jedenácti cílovými CPU a čtrnácti globálními rodinami akcelerátorů.

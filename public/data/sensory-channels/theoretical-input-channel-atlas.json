@@ -1,0 +1,1084 @@
+{
+  "carrier_count": 7,
+  "carriers": [
+    {
+      "code": 1,
+      "field_quantity": "Stress tensor σ_ij, displacement u(t), acoustic pressure Δp",
+      "id": "C1",
+      "name": "Mechanical, Kinematic & Viscoelastic-Acoustic"
+    },
+    {
+      "code": 2,
+      "field_quantity": "Photon radiance L_λ(r, ω, t), differential absorbance ΔOD, fluorescence ΔF/F",
+      "id": "C2",
+      "name": "Optical, Photonic & Radiometric"
+    },
+    {
+      "code": 4,
+      "field_quantity": "Transmembrane & volume-conducted potential Φ(r, t), ionic current J_ion",
+      "id": "C3",
+      "name": "Bioelectric & Electrophysiological"
+    },
+    {
+      "code": 8,
+      "field_quantity": "Intracellular primary-current magnetic induction B(r, t), nuclear spin M(t)",
+      "id": "C4",
+      "name": "Magnetophysiological & Quantum-Spin"
+    },
+    {
+      "code": 16,
+      "field_quantity": "High-frequency elastic wave backscatter & microvascular Doppler Δf_D",
+      "id": "C5",
+      "name": "Ultrasonic & Deep-Brain Acoustic"
+    },
+    {
+      "code": 32,
+      "field_quantity": "Chemical potential μ_i, analyte concentration c_i(t), slow-wave depolarization",
+      "id": "C6",
+      "name": "Biochemical, Metabolic & Interoceptive"
+    },
+    {
+      "code": 64,
+      "field_quantity": "Scene containment graph S_t, proxemic manifold, common-ground state G_t",
+      "id": "C7",
+      "name": "Shared-World Spatial & Pragmatic Context (S_t × G_t)"
+    }
+  ],
+  "depth_count": 4,
+  "depths": [
+    {
+      "id": "D1",
+      "locus": "Ambient surface, optical ray, or scene boundary prior to body interior",
+      "name": "Exteroceptive / Environmental"
+    },
+    {
+      "id": "D2",
+      "locus": "Voluntary musculoskeletal posture, gaze, articulation, and contact mechanics",
+      "name": "Somatic / Overt Motor"
+    },
+    {
+      "id": "D3",
+      "locus": "Involuntary sympathetic/vagal, vascular, respiratory, and metabolic state",
+      "name": "Autonomic / Visceral / Biochemical"
+    },
+    {
+      "id": "D4",
+      "locus": "Spinal α-motor pools, cranial fields, deep neurovascular & cortical ensembles",
+      "name": "Peripheral Neuromuscular & Cranial / Intracortical Neural"
+    }
+  ],
+  "invasiveness_scale": {
+    "T0": "Non-invasive ambient, optical, acoustic, or epidermal wearable",
+    "T1": "Minimally invasive dermal interstitial or epidural/cranial-window acoustic (no dural/cortical penetration)",
+    "T2": "Endovascular venous sinus or subdural epicortical surface array (no parenchymal penetration)",
+    "T3": "Intracortical parenchymal microelectrode, optical GEVI, or neurochemical probe"
+  },
+  "language_vs_runtime_rule": {
+    "core_semantic_axes": [
+      "@root",
+      "@flux",
+      "@epist",
+      "@tempo"
+    ],
+    "guarantee": "Platforms without power meters encode @joule = None (unmetered) with 0 semantic loss and 100% bit-exact LIQB1 replay.",
+    "optional_runtime_metadata": "Option<JouleEnvelope> (@joule)"
+  },
+  "matrix_cell_count": 28,
+  "modalities": [
+    {
+      "carrier_id": "C1",
+      "cell_id": "C1_D1",
+      "depth_id": "D1",
+      "erased_by_1d_text": "Micro-slip onset phase, continuous strike velocity, and contact locus geometry",
+      "invasiveness_tier": "T0",
+      "latency_ms_range": [
+        1.0,
+        5.0
+      ],
+      "liquid_axes": [
+        "@root",
+        "@flux",
+        "@tempo"
+      ],
+      "liquid_preservation": "@root binds contact surface ID; @flux encodes continuous impact/shear envelope; @tempo preserves ms-scale arrival order",
+      "modality_id": "surface_acoustic_contact_vibrometry",
+      "name": "Surface Acoustic & Tangential Contact Vibrometry",
+      "primary_refs": [
+        "johansson_flanagan_2009"
+      ],
+      "raw_bandwidth_bps_range": [
+        80.0,
+        600.0
+      ],
+      "spatial_resolution": "0.5-2.0 mm"
+    },
+    {
+      "carrier_id": "C1",
+      "cell_id": "C1_D2",
+      "depth_id": "D2",
+      "erased_by_1d_text": "Continuous 3D ray intersection with S_t, bimanual frame orientation, and 0-word spatial deixis",
+      "invasiveness_tier": "T0",
+      "latency_ms_range": [
+        8.0,
+        25.0
+      ],
+      "liquid_axes": [
+        "@root",
+        "@flux",
+        "@tempo"
+      ],
+      "liquid_preservation": "@root binds pointed referent via S_t x G_t; @flux encodes ray vector & aperture; @tempo aligns gesture stroke to speech/gaze",
+      "modality_id": "skeletal_pose_deictic_pointing",
+      "name": "3D Skeletal/Hand Pose & Deictic Pointing Ray r(t)",
+      "primary_refs": [
+        "bolt_1980",
+        "tomasello_2007"
+      ],
+      "raw_bandwidth_bps_range": [
+        45.0,
+        160.0
+      ],
+      "spatial_resolution": "0.5-3.0 mm joint / 0.8-1.5 deg ray"
+    },
+    {
+      "carrier_id": "C1",
+      "cell_id": "C1_D2",
+      "depth_id": "D2",
+      "erased_by_1d_text": "Proportional grasp Newtons, incipient slip margin, and viscoelastic compliance targets",
+      "invasiveness_tier": "T0",
+      "latency_ms_range": [
+        5.0,
+        15.0
+      ],
+      "liquid_axes": [
+        "@root",
+        "@flux",
+        "@tempo"
+      ],
+      "liquid_preservation": "@flux 64-bit stochastic bitplane preserves 1/N force & stiffness continuum with 0% exponent spike",
+      "modality_id": "tactile_shear_grip_impedance",
+      "name": "Tactile Normal/Shear Force & Grip Impedance",
+      "primary_refs": [
+        "johansson_flanagan_2009"
+      ],
+      "raw_bandwidth_bps_range": [
+        60.0,
+        240.0
+      ],
+      "spatial_resolution": "0.5-2.0 mm mechanoreceptor"
+    },
+    {
+      "carrier_id": "C1",
+      "cell_id": "C1_D2",
+      "depth_id": "D2",
+      "erased_by_1d_text": "F0 pitch contour, spectral tilt urgency, hesitation epistemic doubt, and paralinguistic clicks/sighs",
+      "invasiveness_tier": "T0",
+      "latency_ms_range": [
+        25.0,
+        180.0
+      ],
+      "liquid_axes": [
+        "@root",
+        "@flux",
+        "@epist",
+        "@tempo"
+      ],
+      "liquid_preservation": "@root carries lexical/featural skeleton (~39 bits/s); @flux carries prosodic F0/tilt; @epist encodes vocalic doubt/certainty; @tempo locks syllable cadence",
+      "modality_id": "overt_speech_prosody_subvocal_ultrasound",
+      "name": "Overt Speech, Non-Lexical Vocal Prosody (F0, Tilt, Clicks) & Sub-Vocal Tongue Ultrasound",
+      "primary_refs": [
+        "coupe_2019",
+        "denby_2010"
+      ],
+      "raw_bandwidth_bps_range": [
+        39.0,
+        85.0
+      ],
+      "spatial_resolution": "1.0-3.0 mm articulatory"
+    },
+    {
+      "carrier_id": "C1",
+      "cell_id": "C1_D3",
+      "depth_id": "D3",
+      "erased_by_1d_text": "Central motor-loop fatigue, neuromuscular load gain, and involuntary tremor phase",
+      "invasiveness_tier": "T0",
+      "latency_ms_range": [
+        40.0,
+        100.0
+      ],
+      "liquid_axes": [
+        "@flux",
+        "@epist",
+        "@tempo"
+      ],
+      "liquid_preservation": "@flux tracks tremor amplitude envelope; @epist down-weights unintended micro-slips; @tempo locks 8-12 Hz motor rhythm",
+      "modality_id": "physiological_micro_tremor_bcg",
+      "name": "8-12 Hz Physiological Micro-Tremor & Ballistocardiography",
+      "primary_refs": [
+        "mcauley_marsden_2000"
+      ],
+      "raw_bandwidth_bps_range": [
+        4.0,
+        16.0
+      ],
+      "spatial_resolution": "0.01-0.1 mm micro-displacement"
+    },
+    {
+      "carrier_id": "C1",
+      "cell_id": "C1_D4",
+      "depth_id": "D4",
+      "erased_by_1d_text": "Mechanical motor-unit recruitment curve and isometric torque intent without electrode impedance drift",
+      "invasiveness_tier": "T0",
+      "latency_ms_range": [
+        10.0,
+        30.0
+      ],
+      "liquid_axes": [
+        "@root",
+        "@flux",
+        "@tempo"
+      ],
+      "liquid_preservation": "@root identifies muscle synergy group; @flux encodes recruitment force density; @tempo captures contraction onset",
+      "modality_id": "mechanomyography_mmg",
+      "name": "Mechanomyography (MMG) Lateral Muscle Fiber Pressure Waves",
+      "primary_refs": [
+        "ibitoye_2014"
+      ],
+      "raw_bandwidth_bps_range": [
+        20.0,
+        80.0
+      ],
+      "spatial_resolution": "5.0-15.0 mm muscle belly"
+    },
+    {
+      "carrier_id": "C2",
+      "cell_id": "C2_D1",
+      "depth_id": "D1",
+      "erased_by_1d_text": "Asynchronous microsecond motion wavefronts and zero-blur high-speed gesture kinematics",
+      "invasiveness_tier": "T0",
+      "latency_ms_range": [
+        0.02,
+        1.0
+      ],
+      "liquid_axes": [
+        "@root",
+        "@flux",
+        "@tempo"
+      ],
+      "liquid_preservation": "Asynchronous polarity spikes map natively to clockless @tempo wavefronts and @flux velocity planes",
+      "modality_id": "event_based_dvs_vision",
+      "name": "Microsecond Event-Based Dynamic Vision Sensor (DVS) Streams",
+      "primary_refs": [
+        "gallego_2022"
+      ],
+      "raw_bandwidth_bps_range": [
+        250.0,
+        4000.0
+      ],
+      "spatial_resolution": "0.1-0.5 mm / <0.05 deg"
+    },
+    {
+      "carrier_id": "C2",
+      "cell_id": "C2_D2",
+      "depth_id": "D2",
+      "erased_by_1d_text": "3D foveated joint-attention target, depth plane selection (surface vs inside container), and covert attentional shift direction",
+      "invasiveness_tier": "T0",
+      "latency_ms_range": [
+        2.0,
+        15.0
+      ],
+      "liquid_axes": [
+        "@root",
+        "@flux",
+        "@epist",
+        "@tempo"
+      ],
+      "liquid_preservation": "@root binds 3D foveated object ID; @flux encodes vergence depth & dwell stability; @epist tracks fixation certainty",
+      "modality_id": "binocular_gaze_vergence_microsaccades",
+      "name": "Binocular 3D Gaze Ray, Vergence Depth & Fixational Microsaccades",
+      "primary_refs": [
+        "martinez_conde_2004"
+      ],
+      "raw_bandwidth_bps_range": [
+        35.0,
+        120.0
+      ],
+      "spatial_resolution": "0.3-0.8 deg visual angle / 2-6 cm vergence"
+    },
+    {
+      "carrier_id": "C2",
+      "cell_id": "C2_D3",
+      "depth_id": "D3",
+      "erased_by_1d_text": "Noradrenergic phasic surprise, cognitive load saturation, and autonomic arousal pulse",
+      "invasiveness_tier": "T0",
+      "latency_ms_range": [
+        200.0,
+        800.0
+      ],
+      "liquid_axes": [
+        "@flux",
+        "@epist",
+        "@tempo"
+      ],
+      "liquid_preservation": "@epist modulates uncertainty rail λ under high LC-NE surprise; @flux records load fraction",
+      "modality_id": "pupillometry_lc_ne_and_rppg",
+      "name": "Pupillometry (Locus Coeruleus LC-NE Surprise/Load) & Dermal rPPG",
+      "primary_refs": [
+        "joshi_2016",
+        "verkruysse_2008"
+      ],
+      "raw_bandwidth_bps_range": [
+        2.0,
+        10.0
+      ],
+      "spatial_resolution": "0.02 mm pupil / 10 mm dermal ROI"
+    },
+    {
+      "carrier_id": "C2",
+      "cell_id": "C2_D4",
+      "depth_id": "D4",
+      "erased_by_1d_text": "Prefrontal hemodynamic workload (fNIRS) and single-soma subthreshold membrane trajectories (GEVI)",
+      "invasiveness_tier": "T0-T3",
+      "latency_ms_range": [
+        0.5,
+        2500.0
+      ],
+      "liquid_axes": [
+        "@root",
+        "@flux",
+        "@epist",
+        "@tempo"
+      ],
+      "liquid_preservation": "@flux preserves graded subthreshold optical potential; @tempo separates sub-ms GEVI spikes from s-scale hemodynamic envelopes",
+      "modality_id": "cortical_fnirs_and_cellular_voltage_ca_imaging",
+      "name": "Cortical fNIRS (HbO2/HbR) & Cellular Voltage / Ca2+ Optical Neuro-Imaging",
+      "primary_refs": [
+        "ferrari_quaresima_2012",
+        "abdelfattah_2019"
+      ],
+      "raw_bandwidth_bps_range": [
+        4.0,
+        2500.0
+      ],
+      "spatial_resolution": "10-20 mm (fNIRS T0) / 1-10 um (GEVI/Ca2+ T3)"
+    },
+    {
+      "carrier_id": "C3",
+      "cell_id": "C3_D1",
+      "depth_id": "D1",
+      "erased_by_1d_text": "Approach trajectory vector and pre-contact hover hesitation prior to physical button strike",
+      "invasiveness_tier": "T0",
+      "latency_ms_range": [
+        2.0,
+        8.0
+      ],
+      "liquid_axes": [
+        "@root",
+        "@flux",
+        "@epist",
+        "@tempo"
+      ],
+      "liquid_preservation": "@epist remains (0,0) NULL_WAIT during hover exploration, crystallizing to (1,0) only upon confirmed strike",
+      "modality_id": "capacitive_near_field_pre_touch",
+      "name": "Capacitive Near-Field Bioelectric Pre-Touch & Hover Array",
+      "primary_refs": [
+        "oviatt_1999"
+      ],
+      "raw_bandwidth_bps_range": [
+        25.0,
+        90.0
+      ],
+      "spatial_resolution": "3.0-15.0 mm"
+    },
+    {
+      "carrier_id": "C3",
+      "cell_id": "C3_D2",
+      "depth_id": "D2",
+      "erased_by_1d_text": "Eyes-closed/dark saccadic vector and affective/pragmatic facial stance (wince, brow furrow)",
+      "invasiveness_tier": "T0",
+      "latency_ms_range": [
+        5.0,
+        20.0
+      ],
+      "liquid_axes": [
+        "@root",
+        "@flux",
+        "@epist",
+        "@tempo"
+      ],
+      "liquid_preservation": "@root binds ocular target; @epist routes corrugator/wince rejection directly into negative rail λ",
+      "modality_id": "eog_and_facial_semg",
+      "name": "Electrooculography (EOG) Corneo-Retinal Dipole & Facial Expression sEMG",
+      "primary_refs": [
+        "light_mcnaughton_2014"
+      ],
+      "raw_bandwidth_bps_range": [
+        15.0,
+        60.0
+      ],
+      "spatial_resolution": "1.0-2.0 deg ocular / muscle-group"
+    },
+    {
+      "carrier_id": "C3",
+      "cell_id": "C3_D3",
+      "depth_id": "D3",
+      "erased_by_1d_text": "Sympathetic orienting response, stress escalation, and vagal brake modulation",
+      "invasiveness_tier": "T0",
+      "latency_ms_range": [
+        250.0,
+        2500.0
+      ],
+      "liquid_axes": [
+        "@flux",
+        "@epist",
+        "@tempo"
+      ],
+      "liquid_preservation": "@flux encodes tonic/phasic autonomic state; @tempo tags slow homeostatic window",
+      "modality_id": "autonomic_ecg_hrv_eda_scr",
+      "name": "Autonomic ECG Vagal HRV & Phasic Electrodermal Activity (EDA / SCR)",
+      "primary_refs": [
+        "shaffer_ginsberg_2017",
+        "boucsein_2012"
+      ],
+      "raw_bandwidth_bps_range": [
+        1.0,
+        5.0
+      ],
+      "spatial_resolution": "Systemic cardiac / eccrine sweat gland"
+    },
+    {
+      "carrier_id": "C3",
+      "cell_id": "C3_D4",
+      "depth_id": "D4",
+      "erased_by_1d_text": "Collapsing wrist MUAP spikes to ~20.9 wpm discrete handwriting text discards >90% of continuous 6-DOF grip force, stiffness, and pre-movement intent",
+      "invasiveness_tier": "T0",
+      "latency_ms_range": [
+        15.0,
+        45.0
+      ],
+      "liquid_axes": [
+        "@root",
+        "@flux",
+        "@epist",
+        "@tempo"
+      ],
+      "liquid_preservation": "@root encodes discrete gesture/digit invariant while @flux preserves continuous proportional motor-unit force/stiffness in the same 64 B frame",
+      "modality_id": "wrist_hd_semg_motor_units",
+      "name": "Peripheral High-Density Wrist/Forearm sEMG Motor-Unit Spike Trains",
+      "primary_refs": [
+        "kaifosh_ctrllabs_2025"
+      ],
+      "raw_bandwidth_bps_range": [
+        80.0,
+        300.0
+      ],
+      "spatial_resolution": "2.0-5.0 mm α-motor pool"
+    },
+    {
+      "carrier_id": "C3",
+      "cell_id": "C3_D4",
+      "depth_id": "D4",
+      "erased_by_1d_text": "Frontocentral Error-Related Negativity (ERN, 80-150 ms) fires 250-500 ms BEFORE conscious verbal 'stop' text, lost by 1D tokenizers",
+      "invasiveness_tier": "T0",
+      "latency_ms_range": [
+        80.0,
+        300.0
+      ],
+      "liquid_axes": [
+        "@root",
+        "@epist",
+        "@tempo"
+      ],
+      "liquid_preservation": "ERN spike asserts @epist negative rail λ = 1 within <150 ms, driving (1,1) CONFLICT / (0,1) VETO before C(z)=1 actuator commit",
+      "modality_id": "cranial_eeg_ssvep_p300_ern_veto",
+      "name": "Non-Invasive Scalp/Ear EEG (δ..high-γ, SSVEP, P300 & 80-150 ms ERN Error Veto)",
+      "primary_refs": [
+        "gehring_1993",
+        "chavarriaga_2014",
+        "hong_chatbci_2024",
+        "li_brainmosaic_2026"
+      ],
+      "raw_bandwidth_bps_range": [
+        4.0,
+        30.0
+      ],
+      "spatial_resolution": "20.0-40.0 mm scalp Laplacian"
+    },
+    {
+      "carrier_id": "C3",
+      "cell_id": "C3_D4",
+      "depth_id": "D4",
+      "erased_by_1d_text": "Continuous vocal-tract articulatory kinematics, Mandarin lexical/affective pitch contours, and parallel facial avatar expression",
+      "invasiveness_tier": "T2",
+      "latency_ms_range": [
+        10.0,
+        50.0
+      ],
+      "liquid_axes": [
+        "@root",
+        "@flux",
+        "@epist",
+        "@tempo"
+      ],
+      "liquid_preservation": "@root carries phonemic/action opcodes; @flux carries tonal F0 & avatar kinematics; @epist gates decoder confidence",
+      "modality_id": "subdural_ecog_and_endovascular_stentrode",
+      "name": "Subdural High-Density ECoG (Speech/Motor/Tonal) & Endovascular Stentrode",
+      "primary_refs": [
+        "moses_2021",
+        "metzger_2023",
+        "oxley_2016",
+        "liu_mandarin_2023"
+      ],
+      "raw_bandwidth_bps_range": [
+        25.0,
+        260.0
+      ],
+      "spatial_resolution": "1.0-4.0 mm cortical/venous"
+    },
+    {
+      "carrier_id": "C3",
+      "cell_id": "C3_D4",
+      "depth_id": "D4",
+      "erased_by_1d_text": "High-dimensional neural population dynamics (200-1,500 bits/s) funnelled into ~18-78 wpm (~10-42 bits/s) 1D text transcripts",
+      "invasiveness_tier": "T3",
+      "latency_ms_range": [
+        1.0,
+        15.0
+      ],
+      "liquid_axes": [
+        "@root",
+        "@flux",
+        "@epist",
+        "@tempo"
+      ],
+      "liquid_preservation": "Preserves multi-effector continuous velocity/force manifolds (@flux) alongside discrete symbolic @root selections and neural error veto (@epist)",
+      "modality_id": "intracortical_mea_spikes_lfp",
+      "name": "Intracortical Microelectrode Arrays (Single-Unit Action Potentials + LFP)",
+      "primary_refs": [
+        "willett_2021",
+        "willett_2023",
+        "sahasrabuddhe_2021"
+      ],
+      "raw_bandwidth_bps_range": [
+        200.0,
+        1500.0
+      ],
+      "spatial_resolution": "0.05-0.4 mm single-unit"
+    },
+    {
+      "carrier_id": "C4",
+      "cell_id": "C4_D1",
+      "depth_id": "D1",
+      "erased_by_1d_text": "Line-of-sight-occluded finger pose (e.g. hand inside pocket or behind container door)",
+      "invasiveness_tier": "T0",
+      "latency_ms_range": [
+        2.0,
+        8.0
+      ],
+      "liquid_axes": [
+        "@root",
+        "@flux",
+        "@tempo"
+      ],
+      "liquid_preservation": "Maintains continuous @flux 3D pointing/grasp trajectory even under complete optical occlusion",
+      "modality_id": "magnetic_6dof_near_field_pose",
+      "name": "Occlusion-Free 6-DOF Near-Field Magnetic Pose Tracking",
+      "primary_refs": [
+        "bolt_1980"
+      ],
+      "raw_bandwidth_bps_range": [
+        60.0,
+        180.0
+      ],
+      "spatial_resolution": "0.5-1.5 mm"
+    },
+    {
+      "carrier_id": "C4",
+      "cell_id": "C4_D2",
+      "depth_id": "D2",
+      "erased_by_1d_text": "Vectorial intracellular muscle current flow without skin-contact impedance artifacts",
+      "invasiveness_tier": "T0",
+      "latency_ms_range": [
+        5.0,
+        20.0
+      ],
+      "liquid_axes": [
+        "@root",
+        "@flux",
+        "@tempo"
+      ],
+      "liquid_preservation": "@flux encodes vector muscle torque density; @tempo tracks motor-unit synchronization",
+      "modality_id": "magnetomyography_opm_muscle",
+      "name": "Contactless Magnetomyography (OPM Skeletal Muscle Biomagnetism)",
+      "primary_refs": [
+        "boto_2018"
+      ],
+      "raw_bandwidth_bps_range": [
+        30.0,
+        120.0
+      ],
+      "spatial_resolution": "2.0-5.0 mm"
+    },
+    {
+      "carrier_id": "C4",
+      "cell_id": "C4_D3",
+      "depth_id": "D3",
+      "erased_by_1d_text": "Through-clothing autonomic cardiac phase and visceral slow-wave coherence",
+      "invasiveness_tier": "T0",
+      "latency_ms_range": [
+        50.0,
+        500.0
+      ],
+      "liquid_axes": [
+        "@flux",
+        "@tempo"
+      ],
+      "liquid_preservation": "Provides ambient zero-contact @flux + @tempo autonomic baseline",
+      "modality_id": "magnetocardiography_visceral_biomagnetism",
+      "name": "Magnetocardiography (MCG) & Contactless Visceral Biomagnetic Fields",
+      "primary_refs": [
+        "boto_2018"
+      ],
+      "raw_bandwidth_bps_range": [
+        2.0,
+        8.0
+      ],
+      "spatial_resolution": "10.0-25.0 mm"
+    },
+    {
+      "carrier_id": "C4",
+      "cell_id": "C4_D4",
+      "depth_id": "D4",
+      "erased_by_1d_text": "Brain2Qwerty collapses ms-resolved MEG into Qwerty keystrokes (~29-32% CER); fMRI BOLD->LLM paraphrases erase exact spatial/numeric referents",
+      "invasiveness_tier": "T0-T1",
+      "latency_ms_range": [
+        1.0,
+        6000.0
+      ],
+      "liquid_axes": [
+        "@root",
+        "@flux",
+        "@epist",
+        "@tempo"
+      ],
+      "liquid_preservation": "Binds MEG/fMRI semantic manifold to @root + @flux while keeping decoder ambiguity explicit on @epist (μ, λ)",
+      "modality_id": "opm_squid_meg_nv_diamond_fmri",
+      "name": "Wearable OPM-MEG, SQUID-MEG, NV-Diamond Magnetometry & fMRI BOLD",
+      "primary_refs": [
+        "boto_2018",
+        "defossez_2023",
+        "levy_brain2qwerty_2026",
+        "barry_2016",
+        "tang_2023"
+      ],
+      "raw_bandwidth_bps_range": [
+        5.0,
+        120.0
+      ],
+      "spatial_resolution": "0.02 mm (NV) / 3-8 mm (OPM-MEG) / 1.5 mm (fMRI)"
+    },
+    {
+      "carrier_id": "C5",
+      "cell_id": "C5_D1",
+      "depth_id": "D1",
+      "erased_by_1d_text": "Privacy-preserving dark-room spatial hand velocity and respiratory chest excursion",
+      "invasiveness_tier": "T0",
+      "latency_ms_range": [
+        5.0,
+        20.0
+      ],
+      "liquid_axes": [
+        "@root",
+        "@flux",
+        "@tempo"
+      ],
+      "liquid_preservation": "@flux encodes radial Doppler velocity; @root binds proximal spatial zone",
+      "modality_id": "airborne_ultrasonic_gesture_sonar",
+      "name": "Airborne Ultrasonic Phased-Array Micro-Doppler Gesture Sonar",
+      "primary_refs": [
+        "oviatt_1999"
+      ],
+      "raw_bandwidth_bps_range": [
+        20.0,
+        80.0
+      ],
+      "spatial_resolution": "2.0-8.0 mm"
+    },
+    {
+      "carrier_id": "C5",
+      "cell_id": "C5_D2",
+      "depth_id": "D2",
+      "erased_by_1d_text": "Hardware-separated normal pressure vs shear vs vibration modes and deep finger-flexor tendon displacement",
+      "invasiveness_tier": "T0",
+      "latency_ms_range": [
+        2.0,
+        25.0
+      ],
+      "liquid_axes": [
+        "@root",
+        "@flux",
+        "@tempo"
+      ],
+      "liquid_preservation": "Maps orthogonal mechanical eigenmodes directly into @root mode IDs and @flux bitplanes at 0 digital filtering overhead",
+      "modality_id": "metamaterial_modality_separation_tendon_us",
+      "name": "Material-Encoded Mechanical Modality Separation & Musculoskeletal Ultrasound",
+      "primary_refs": [
+        "kim_avila_rice_2026"
+      ],
+      "raw_bandwidth_bps_range": [
+        40.0,
+        160.0
+      ],
+      "spatial_resolution": "0.2-1.0 mm fascicle/metamaterial"
+    },
+    {
+      "carrier_id": "C5",
+      "cell_id": "C5_D3",
+      "depth_id": "D3",
+      "erased_by_1d_text": "Beat-to-beat central hemodynamic pressure wave and autonomic perfusion shift",
+      "invasiveness_tier": "T0",
+      "latency_ms_range": [
+        50.0,
+        250.0
+      ],
+      "liquid_axes": [
+        "@flux",
+        "@tempo"
+      ],
+      "liquid_preservation": "@flux tracks vascular flow envelope; @tempo indexes cardiac-cycle phase",
+      "modality_id": "visceral_carotid_doppler_ultrasound",
+      "name": "Deep Vascular & Carotid Baroreceptor Doppler Ultrasound",
+      "primary_refs": [
+        "norman_2021"
+      ],
+      "raw_bandwidth_bps_range": [
+        2.0,
+        10.0
+      ],
+      "spatial_resolution": "0.2-1.0 mm vessel lumen"
+    },
+    {
+      "carrier_id": "C5",
+      "cell_id": "C5_D4",
+      "depth_id": "D4",
+      "erased_by_1d_text": "Single-trial pre-movement directional reach/saccade intent decoded across cm-deep tissue without cortical penetration",
+      "invasiveness_tier": "T1",
+      "latency_ms_range": [
+        100.0,
+        400.0
+      ],
+      "liquid_axes": [
+        "@root",
+        "@flux",
+        "@epist",
+        "@tempo"
+      ],
+      "liquid_preservation": "Pre-movement fUS vector populates @root + @flux in liquid exploration (C(z)=0) prior to overt motor execution",
+      "modality_id": "functional_ultrasound_fus_deep_brain",
+      "name": "Functional Ultrasound (fUS) Deep-Tissue Neuroimaging (100 um Power-Doppler)",
+      "primary_refs": [
+        "norman_2021"
+      ],
+      "raw_bandwidth_bps_range": [
+        10.0,
+        60.0
+      ],
+      "spatial_resolution": "0.1 mm (100 um) deep cortical/subcortical"
+    },
+    {
+      "carrier_id": "C6",
+      "cell_id": "C6_D1",
+      "depth_id": "D1",
+      "erased_by_1d_text": "Environmental smoke/solvent/spoilage chemical context conditioning safe action affordances",
+      "invasiveness_tier": "T0",
+      "latency_ms_range": [
+        1000.0,
+        8000.0
+      ],
+      "liquid_axes": [
+        "@root",
+        "@flux",
+        "@epist"
+      ],
+      "liquid_preservation": "Injects chemical hazard veto into @epist λ when handling spoiled or volatile containers",
+      "modality_id": "ambient_voc_plume_chemosensing",
+      "name": "Exteroceptive Volatile Organic Compound (VOC) & Hazard Chemosensing",
+      "primary_refs": [
+        "gao_2016"
+      ],
+      "raw_bandwidth_bps_range": [
+        0.2,
+        2.0
+      ],
+      "spatial_resolution": "10-500 mm plume"
+    },
+    {
+      "carrier_id": "C6",
+      "cell_id": "C6_D2",
+      "depth_id": "D2",
+      "erased_by_1d_text": "Inspiratory phase-locked memory/attentional readiness window and voluntary breath-switch AAC control",
+      "invasiveness_tier": "T0",
+      "latency_ms_range": [
+        80.0,
+        350.0
+      ],
+      "liquid_axes": [
+        "@flux",
+        "@tempo"
+      ],
+      "liquid_preservation": "@tempo aligns cognitive prompt delivery to inspiratory phase peak; @flux encodes airflow pressure",
+      "modality_id": "nasal_respiratory_phase_entrainment",
+      "name": "Nasal/Oral Respiratory Phase & Limbic-Entrained Sniff/Breath Control",
+      "primary_refs": [
+        "zelano_2016",
+        "light_mcnaughton_2014"
+      ],
+      "raw_bandwidth_bps_range": [
+        2.0,
+        8.0
+      ],
+      "spatial_resolution": "Nasal/oral airway"
+    },
+    {
+      "carrier_id": "C6",
+      "cell_id": "C6_D3",
+      "depth_id": "D3",
+      "erased_by_1d_text": "Metabolic hydration/glycemic state and 0.05 Hz interoceptive gastric rhythm conditioning prandial/hydration priors",
+      "invasiveness_tier": "T0-T1",
+      "latency_ms_range": [
+        5000.0,
+        25000.0
+      ],
+      "liquid_axes": [
+        "@flux",
+        "@epist",
+        "@tempo"
+      ],
+      "liquid_preservation": "Updates G_t homeostatic priors (hydration/mealtime) via bounded @flux + @tempo slow-horizon state",
+      "modality_id": "sweat_biosensors_and_enteric_egg",
+      "name": "Sweat/Interstitial Electrochemical Biosensors (Lactate, Glucose, Cortisol) & Enteric EGG (0.05 Hz)",
+      "primary_refs": [
+        "gao_2016",
+        "wolpert_2020"
+      ],
+      "raw_bandwidth_bps_range": [
+        0.05,
+        0.5
+      ],
+      "spatial_resolution": "1-5 mm epidermal patch / gastric antrum"
+    },
+    {
+      "carrier_id": "C6",
+      "cell_id": "C6_D4",
+      "depth_id": "D4",
+      "erased_by_1d_text": "Signed reward-prediction-error (phasic dopamine) and cholinergic attentional gain",
+      "invasiveness_tier": "T3",
+      "latency_ms_range": [
+        50.0,
+        200.0
+      ],
+      "liquid_axes": [
+        "@flux",
+        "@epist",
+        "@tempo"
+      ],
+      "liquid_preservation": "Maps signed reward-prediction error directly onto dual-rail @epist (μ, λ) confirmation/refutation",
+      "modality_id": "fscv_neurochemical_transduction",
+      "name": "Sub-Second Neurochemical Voltammetry & Optical Neuromodulator Sensing (DA / ACh / Glu)",
+      "primary_refs": [
+        "abdelfattah_2019"
+      ],
+      "raw_bandwidth_bps_range": [
+        5.0,
+        40.0
+      ],
+      "spatial_resolution": "0.01-0.1 mm micro-probe"
+    },
+    {
+      "carrier_id": "C7",
+      "cell_id": "C7_D1",
+      "depth_id": "D1",
+      "erased_by_1d_text": "Bare noun 'cup' loses container path inside(cup, cupboard); bare 'cupboard' loses occluded target cup",
+      "invasiveness_tier": "T0",
+      "latency_ms_range": [
+        4.0,
+        16.0
+      ],
+      "liquid_axes": [
+        "@root",
+        "@flux",
+        "@epist"
+      ],
+      "liquid_preservation": "Reversible XOR role-filler binding (Container ⊕ cupboard) ⊕ (Goal ⊕ G_t) resolves Retrieve(cup, inside(cupboard)) deterministically",
+      "modality_id": "scene_containment_affordance_graph",
+      "name": "3D Scene Topology, Object Containment (inside(o, c)) & Affordance Graph S_t",
+      "primary_refs": [
+        "bolt_1980",
+        "clark_1996"
+      ],
+      "raw_bandwidth_bps_range": [
+        100.0,
+        1000.0
+      ],
+      "spatial_resolution": "1.0-5.0 mm metric scene graph"
+    },
+    {
+      "carrier_id": "C7",
+      "cell_id": "C7_D2",
+      "depth_id": "D2",
+      "erased_by_1d_text": "Whether an utterance addresses a co-present human vs agent, or refers to peripersonal vs extrapersonal space",
+      "invasiveness_tier": "T0",
+      "latency_ms_range": [
+        20.0,
+        80.0
+      ],
+      "liquid_axes": [
+        "@root",
+        "@flux",
+        "@tempo"
+      ],
+      "liquid_preservation": "@root binds addressee/frame; @flux encodes reachability distance margin",
+      "modality_id": "proxemics_reachability_workspace",
+      "name": "Proxemic Stance, Reachability Envelope & Co-Present Body Orientation",
+      "primary_refs": [
+        "clark_1996",
+        "tomasello_2007"
+      ],
+      "raw_bandwidth_bps_range": [
+        10.0,
+        40.0
+      ],
+      "spatial_resolution": "10.0-50.0 mm workspace"
+    },
+    {
+      "carrier_id": "C7",
+      "cell_id": "C7_D3",
+      "depth_id": "D3",
+      "erased_by_1d_text": "Unstated pragmatic background (pointing at cupboard at 07:30 coffee vs 19:00 dinner cleanup)",
+      "invasiveness_tier": "T0",
+      "latency_ms_range": [
+        100.0,
+        1000.0
+      ],
+      "liquid_axes": [
+        "@root",
+        "@epist",
+        "@tempo"
+      ],
+      "liquid_preservation": "Supplies G_t context word in Referent Triangle Φ(c_sense, o in S_t, G_t) without requiring verbose text preambles",
+      "modality_id": "circadian_prandial_situational_priors",
+      "name": "Circadian, Prandial (Mealtime/Hydration) & Environmental Regime Priors",
+      "primary_refs": [
+        "clark_1996",
+        "tomasello_2007"
+      ],
+      "raw_bandwidth_bps_range": [
+        0.2,
+        2.0
+      ],
+      "spatial_resolution": "Room / schedule context"
+    },
+    {
+      "carrier_id": "C7",
+      "cell_id": "C7_D4",
+      "depth_id": "D4",
+      "erased_by_1d_text": "Stateless 1D prompt strings lose verified prior referent bindings or bloat token context O(N) per turn",
+      "invasiveness_tier": "T0",
+      "latency_ms_range": [
+        0.01,
+        0.5
+      ],
+      "liquid_axes": [
+        "@root",
+        "@epist",
+        "@tempo"
+      ],
+      "liquid_preservation": "O(1) 64 B LIQB1 BLAKE3-indexed common-ground pointer resolves anaphoric/deictic continuity at 0 extra words",
+      "modality_id": "common_ground_episodic_commitment_ledger",
+      "name": "Shared Interaction History & Common-Ground Commitment Ledger G_t",
+      "primary_refs": [
+        "clark_1996",
+        "light_mcnaughton_2014"
+      ],
+      "raw_bandwidth_bps_range": [
+        20.0,
+        120.0
+      ],
+      "spatial_resolution": "Content-addressed causal graph"
+    }
+  ],
+  "modality_count": 33,
+  "partition_invariance_verified": {
+    "K_1_global": [
+      "@epist",
+      "@flux",
+      "@root",
+      "@tempo"
+    ],
+    "K_28_cells": [
+      "@epist",
+      "@flux",
+      "@root",
+      "@tempo"
+    ],
+    "K_4_depths": [
+      "@epist",
+      "@flux",
+      "@root",
+      "@tempo"
+    ],
+    "K_7_carriers": [
+      "@epist",
+      "@flux",
+      "@root",
+      "@tempo"
+    ]
+  },
+  "pinned_date": "2026-12-03",
+  "populated_cell_count": 28,
+  "schema": "openie.sensory_channels.atlas.v1",
+  "union_axes_by_carrier": {
+    "C1": [
+      "@epist",
+      "@flux",
+      "@root",
+      "@tempo"
+    ],
+    "C2": [
+      "@epist",
+      "@flux",
+      "@root",
+      "@tempo"
+    ],
+    "C3": [
+      "@epist",
+      "@flux",
+      "@root",
+      "@tempo"
+    ],
+    "C4": [
+      "@epist",
+      "@flux",
+      "@root",
+      "@tempo"
+    ],
+    "C5": [
+      "@epist",
+      "@flux",
+      "@root",
+      "@tempo"
+    ],
+    "C6": [
+      "@epist",
+      "@flux",
+      "@root",
+      "@tempo"
+    ],
+    "C7": [
+      "@epist",
+      "@flux",
+      "@root",
+      "@tempo"
+    ]
+  }
+}

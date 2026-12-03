@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:12.197
+För det första översätter Inria Charon och Aeneas faktisk mellankod från no-std Rust-kompilatorn till Lean 4 med noll ogenomskinliga axiom, i stället för att handskriva en separat matematisk modell som kan glida ifrån den riktiga koden.
+
+2
+00:00:12.537 --> 00:00:24.427
+För det andra maskinkontrolleras alla sju extraherade Rust-kärnor för total panikfrihet, säkerhet mot heltalsöverflöde och exakt matematisk förfining tillsammans med konstruktiva motexempel där gränser bryts.
+
+3
+00:00:24.767 --> 00:00:38.429
+För det tredje spelas varje bevisterm upp från grunden genom sex oberoende verifierare — Lean paranoid, lean4lean, nanoda, con-leche, con-ron och Lean default — över mer än 58 600 deklarationer.

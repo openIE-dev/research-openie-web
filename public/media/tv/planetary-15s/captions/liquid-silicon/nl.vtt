@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:12.563
+Ten eerste draaien vier concurrerende grafische chips van Apple, AMD, NVIDIA en Qualcomm één samengesmolten on-chip geheugenkernel en verzegelen exact dezelfde cryptografische digest tot 46,29 keer sneller.
+
+2
+00:00:12.903 --> 00:00:25.390
+Ten tweede stollen herhaalde werklastpatronen live tot compacte opzoekkernen die 53,0 keer sneller draaien op Apple M3 Ultra en de shuntenergie op de Jetson Thor-printplaat 42,1 keer verlagen.
+
+3
+00:00:25.730 --> 00:00:36.883
+Ten derde legt het vooraf klaarzetten van vier waarschijnlijke vervolgtakken overeenkomende aankomsten vast in 3,45 tot 4,61 microseconden, terwijl bare-metal hypervisordomeinen ongebruikt geheugen volledig op nul zetten.

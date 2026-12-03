@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:13.845
+Esiteks läbivad kolmkümmend seitse isoleeritud kaitsevaldkonda ja kolm virtuaalmasinat seL4 all 12 külmkäivitust 12-st koos 22 nullkirjutusega passiivse värava ja täpse täisarvuni säilitatud 128 mikrodžauliga.
+
+2
+00:00:14.185 --> 00:00:31.596
+Teiseks jõuavad Qualcomm QCM6490 kiibil kuus erinevat mootorit — ARM-tuumad, Hexagoni vektor-DSP, QNN-i neurokonteinerid ja Adreno GPU skalaarkorrutise varjutajad — nullbitise triiviga üksmeelele ühepaketilistes postkvantvalmis Asconi tunnelites.
+
+3
+00:00:31.936 --> 00:00:49.880
+Kolmandaks toidab Alif Ensemble E7 ränil kolme epohhi AES-128 välkmälu võtmerotatsioon kahte Ethos-U55 neurotuuma korraga 432 tsükliga koos riistvaraliste IEEE 1588 nanosekundiliste ajatemplite ja 144 Lean 4.36 teoreemiga.

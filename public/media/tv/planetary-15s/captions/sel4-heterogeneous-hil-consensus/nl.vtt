@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:13.845
+Ten eerste doorstaan zevenendertig geïsoleerde beschermingsdomeinen en drie virtuele machines onder seL4 12 van de 12 koude herstarts met 22 schrijfvrije passieve poorten en 128 microjoule die tot op het exacte gehele getal behouden blijft.
+
+2
+00:00:14.185 --> 00:00:31.596
+Ten tweede bereiken op de Qualcomm QCM6490 zes afzonderlijke on-chip engines — ARM-kernen, Hexagon vector-DSP, QNN neurale containers en Adreno GPU inproduct-shaders — overeenstemming zonder enige bitafwijking binnen post-quantum-klare Ascon-tunnels van één pakket.
+
+3
+00:00:31.936 --> 00:00:49.880
+Ten derde voedt op Alif Ensemble E7-silicium een AES-128 flash-sleutelrotatie over drie tijdvakken gelijktijdig twee neurale Ethos-U55-kernen in 432 cycli met hardwarematige IEEE 1588-nanosecondetijdstempels en 144 Lean 4.36-stellingen.

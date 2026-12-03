@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:13.845
+Thứ nhất, ba mươi bảy miền bảo vệ cô lập và ba máy ảo dưới seL4 vượt qua 12 trên 12 lần khởi động lại nguội với 22 cổng thụ động không ghi và 128 microjoule được bảo toàn chính xác đến từng số nguyên.
+
+2
+00:00:14.185 --> 00:00:31.596
+Thứ hai, trên Qualcomm QCM6490, sáu bộ xử lý riêng biệt trên vi mạch—nhân ARM, DSP vector Hexagon, container nơ-ron QNN và trình đổ bóng tích vô hướng Adreno GPU—đồng thuận với độ lệch không bit bên trong các đường hầm Ascon đơn gói sẵn sàng cho hậu lượng tử.
+
+3
+00:00:31.936 --> 00:00:49.880
+Thứ ba, trên vi mạch Alif Ensemble E7, cơ chế xoay vòng khóa flash AES-128 ba kỷ nguyên cấp dữ liệu đồng thời cho hai nhân nơ-ron Ethos-U55 trong 432 chu kỳ cùng dấu thời gian nano giây phần cứng IEEE 1588 và 144 định lý Lean 4.36.

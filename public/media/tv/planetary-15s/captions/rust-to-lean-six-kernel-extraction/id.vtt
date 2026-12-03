@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:12.197
+Pertama, alih-alih menulis model matematika terpisah secara manual yang dapat menyimpang dari kode asli, Inria Charon dan Aeneas menerjemahkan kode perantara kompilator Rust no-std yang sesungguhnya ke Lean 4 tanpa aksioma buram.
+
+2
+00:00:12.537 --> 00:00:24.427
+Kedua, ketujuh kernel Rust yang diekstraksi diperiksa secara mesin untuk menjamin bebas panik sepenuhnya, keamanan luapan bilangan bulat, dan penghalusan matematis eksak beserta contoh penyangkal konstruktif saat batas dilanggar.
+
+3
+00:00:24.767 --> 00:00:38.429
+Ketiga, setiap suku pembuktian diputar ulang dari awal melalui enam pemverifikasi independen—Lean paranoid, lean4lean, nanoda, con-leche, con-ron, dan Lean default—di lebih dari 58.600 deklarasi.

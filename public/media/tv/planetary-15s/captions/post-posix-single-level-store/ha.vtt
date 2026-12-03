@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:15.880
+Na farko, haɗa tsararrun tensors kai tsaye daga ma'ajiyar ƙwaƙwalwa mai mataki ɗaya yana ɗaura ma'aikata cikin nanosekwan 2.92 zuwa 5.07—har sau 31,532 mafi sauri fiye da tsohuwar hanyar karanta fayil ba tare da kwafin heap ko ɗaya ba.
+
+2
+00:00:16.220 --> 00:00:28.644
+Na biyu, raba masu ba da shawara na neural daga masu yanke hukunci na lissafi da iyakance ayyuka da ajiyar mikrojoule na Cinder yana rage makamashin katin Jetson Thor sau 17.09 tare da dakatar da zagayen wakilai marasa iyaka.
+
+3
+00:00:28.984 --> 00:00:39.833
+Na uku, dukkan ginshiƙai shida na bayan-POSIX don ajiya, kewayawa, da littafin Kulisch suna haɗuwa a cikin amintaccen Ring-3 Rust ba tare da ƙara layin lamba ko ɗaya ga kwayar kernel mai layuka 28,001 ba.

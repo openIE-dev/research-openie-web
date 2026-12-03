@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:11.775
+Àkọ́kọ́, àwọn fáìlì binary mọ́kànlá tí a ṣàkójọ tí ó bo ìbú ọ̀rọ̀ 32-bit àti 64-bit pẹ̀lú ìtòlẹ́sẹẹsẹ byte little-endian àti big-endian gbogbo wọn fi èdìdí di àkópọ̀ ìkọ̀kọ̀ 256-bit kan náà gangan láìsí ìyàtọ̀ bit kankan.
+
+2
+00:00:12.115 --> 00:00:25.891
+Èkejì, nínú Rust tí ó ní ààbò ìdá ọgọ́rùn-ún láìsí àkójọpọ̀ C ti olùpèsè, RISC-V RVA23 ń mú ìlànà vector àti ìṣàkóso bit abínibí 632 jáde ní ẹ̀gbẹ́ LoongArch64, OpenPOWER, IBM Z, àti OpenSPARC V9.
+
+3
+00:00:26.231 --> 00:00:36.866
+Ẹ̀kẹta, ìṣirò mátírísì Gosset lattice, ìwádìí onípele-gíga 10,000-bit, àti ìdìpọ̀ ìwọ̀n Merkle dúró bákannáà ní byte-sí-byte káàkiri gbogbo ibi-àfojúsùn CPU mọ́kànlá àti ìdílé ohun-èlò ìyára kárí-ayé mẹ́rìnlá.

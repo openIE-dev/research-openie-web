@@ -1,0 +1,22 @@
+---
+import PaperLayout from '../../layouts/PaperLayout.astro';
+import { Content, getHeadings, frontmatter } from '../../content/papers/sensory-channel-collapse-bci-intent.md';
+
+const headings = getHeadings();
+---
+
+<PaperLayout
+  title={frontmatter.title}
+  deck={frontmatter.deck}
+  status={frontmatter.status}
+  author={frontmatter.author}
+  figuresHref={frontmatter.figures}
+  pdfHref={frontmatter.pdf}
+  description="Beyond Sensory Channel Collapse: deriving the complete 7x4 (28-cell) physical and neurobiological atlas of organism-to-silicon input channels, auditing 86.3% mean capacity loss across contemporary BCI-to-text systems, proving the Referent Triangle and optional @joule separation, and verifying 120/120 multi-channel intent trials in 64-byte LIQB1 frames."
+  headings={headings}
+  paperId={frontmatter.id}
+  basePath="/papers/"
+  genre="Research paper · biophysical input channel theory, BCI critique, and multi-channel intent reconstruction"
+>
+  <Content />
+</PaperLayout>

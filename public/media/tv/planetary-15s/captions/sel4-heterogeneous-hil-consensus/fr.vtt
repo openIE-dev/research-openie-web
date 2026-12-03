@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:13.845
+Premièrement, trente-sept domaines de protection isolés et trois machines virtuelles sous seL4 réussissent 12 redémarrages à froid sur 12 avec 22 portes passives sans écriture et 128 microjoules conservés à l'entier exact.
+
+2
+00:00:14.185 --> 00:00:31.596
+Deuxièmement, sur Qualcomm QCM6490, six moteurs distincts sur puce — cœurs ARM, DSP vectoriel Hexagon, conteneurs neuronaux QNN et shaders de produit scalaire Adreno GPU — s'accordent sans aucune dérive binaire dans des tunnels Ascon post-quantiques à paquet unique.
+
+3
+00:00:31.936 --> 00:00:49.880
+Troisièmement, sur le silicium Alif Ensemble E7, la rotation de clés flash AES-128 à trois époques alimente simultanément deux cœurs neuronaux Ethos-U55 en 432 cycles avec des horodatages matériels IEEE 1588 à la nanoseconde et 144 théorèmes Lean 4.36.

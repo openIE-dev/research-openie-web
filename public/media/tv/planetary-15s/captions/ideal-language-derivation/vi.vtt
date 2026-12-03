@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:05.241
+Trước đây chúng ta đếm các khối cấu tạo của phần mềm và đếm được 131 khối.
+
+2
+00:00:05.541 --> 00:00:10.716
+Con số đó bắt nguồn từ ngưỡng cắt do chính chúng ta chọn. Giờ đây, chúng ta dẫn xuất các khối từ những nguyên lý đầu tiên.
+
+3
+00:00:11.016 --> 00:00:17.456
+Mỗi khối phải chứng minh vị trí của mình hai lần: ít thành phần nhất, tốn ít năng lượng nhất và không thiếu thứ gì.

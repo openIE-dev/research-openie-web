@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:12.563
+Prvič, štirje konkurenčni grafični čipi podjetij Apple, AMD, NVIDIA in Qualcomm izvajajo eno združeno pomnilniško jedro na čipu in zapečatijo popolnoma enak kriptografski izvleček do 46,29-krat hitreje.
+
+2
+00:00:12.903 --> 00:00:25.390
+Drugič, ponavljajoči se vzorci obremenitve se v živo strdijo v kompaktna iskalna jedra, ki na Apple M3 Ultra tečejo 53,0-krat hitreje in na vezju Jetson Thor znižajo souporovno energijo za 42,1-krat.
+
+3
+00:00:25.730 --> 00:00:36.883
+Tretjič, vnaprejšnja priprava štirih verjetnih naslednjih vej potrdi ujemajoče se prihode v 3,45 do 4,61 mikrosekunde, medtem ko domene strojnega hipervizorja neuporabljeni pomnilnik v celoti postavijo na nič.

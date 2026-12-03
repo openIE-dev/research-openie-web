@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:13.845
+Birincisi, seL4 altındaki otuz yedi yalıtılmış koruma alanı ve üç sanal makine, 22 sıfır yazmalı pasif kapı ve tam sayıya kadar korunan 128 mikrojoule ile 12 soğuk yeniden başlatmanın 12'sinden de geçer.
+
+2
+00:00:14.185 --> 00:00:31.596
+İkincisi, Qualcomm QCM6490 üzerinde altı farklı yonga üstü motor — ARM çekirdekleri, Hexagon vektör DSP'si, QNN sinirsel kapsayıcıları ve Adreno GPU nokta çarpım gölgelendiricileri — tek paketli kuantum sonrası hazır Ascon tünelleri içinde sıfır bit kaymasıyla uzlaşır.
+
+3
+00:00:31.936 --> 00:00:49.880
+Üçüncüsü, Alif Ensemble E7 silikonunda üç dönemli AES-128 flash anahtar rotasyonu, donanım tabanlı IEEE 1588 nanosaniye zaman damgaları ve 144 Lean 4.36 teoremiyle 432 döngüde iki Ethos-U55 sinirsel çekirdeğini aynı anda besler.

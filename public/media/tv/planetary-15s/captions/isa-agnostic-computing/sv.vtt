@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:11.775
+För det första förseglar elva kompilerade binärer över 32-bitars och 64-bitars ordbredder samt little-endian och big-endian byteordningar exakt samma 256-bitars kryptografiska kontrollsumma med noll bitavvikelse.
+
+2
+00:00:12.115 --> 00:00:25.891
+För det andra genererar RISC-V RVA23 i 100 procent säker Rust utan leverantörers C-bibliotek 632 inbyggda vektor- och bitmanipuleringsinstruktioner vid sidan av LoongArch64, OpenPOWER, IBM Z och OpenSPARC V9.
+
+3
+00:00:26.231 --> 00:00:36.866
+För det tredje förblir Gosset-gittermatrisprodukter, 10 000-bitars hyperdimensionella uppslagningar och Merkle-viktknippen byte-identiska över alla elva CPU-mål och fjorton globala acceleratorfamiljer.

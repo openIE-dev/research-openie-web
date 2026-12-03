@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:12.197
+Birincisi, gerçek koddan sapabilecek ayrı bir matematiksel modeli elle yazmak yerine Inria Charon ve Aeneas, gerçek no-std Rust derleyicisinin ara kodunu sıfır belirsiz aksiyomla Lean 4'e çevirir.
+
+2
+00:00:12.537 --> 00:00:24.427
+İkincisi, çıkarılan yedi Rust çekirdeğinin tamamı; sınırların aşıldığı yerlerdeki yapıcı karşı örneklerle birlikte tam paniksizlik, tamsayı taşma güvenliği ve kesin matematiksel iyileştirme açısından makine tarafından denetlenir.
+
+3
+00:00:24.767 --> 00:00:38.429
+Üçüncüsü, her kanıt terimi 58.600'den fazla bildirim boyunca altı bağımsız doğrulayıcıda — Lean paranoid, lean4lean, nanoda, con-leche, con-ron ve Lean default — sıfırdan yeniden çalıştırılır.

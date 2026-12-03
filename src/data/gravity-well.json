@@ -1111,6 +1111,56 @@
         "url": "https://doi.org/10.18653/v1/D19-1006",
         "whyItMatters": "Establishes cosine-space anisotropy in contextual embeddings—quantifying why histogram embeddings collapse distinct invariants into overlapping vectors."
       }
+    },
+    "sensory-channel-collapse-bci-intent": {
+      "id": "sensory-channel-collapse-bci-intent",
+      "cluster": "check-first",
+      "readingMinutesPlain": 1,
+      "readingMinutesFull": 22,
+      "evidenceClass": "unmetered",
+      "evidenceBadge": "🧠 7×4 Biophysical Input Atlas (34 Modalities) · Lean 4 L9–L10 · 120/120 Referent-Triangle + ERN Trials · 42/42 DOIs",
+      "tutorialUrl": "/living/liquid-channels/",
+      "plainTitle": "Stop Squeezing Brain, Muscle, and Pointing Signals Through a 1D Keyboard",
+      "oneLineHook": "Modern brain-computer interfaces and neuromotor wristbands read rich 3D gaze, muscle force, and split-second neural error signals—then throw away 86% of that capacity by turning everything into typed words.",
+      "everydayAnalogy": "Imagine a toddler pointing at a closed cupboard when thirsty: any parent opens the cupboard and hands over the cup without a single spoken word, whereas forcing the child to type 'cup' or 'cupboard' onto a telegraph tape loses either where to look or what they actually want.",
+      "abt": {
+        "and": "Breakthrough neural and wearable sensors—from wrist motor-unit sEMG and wearable OPM-MEG to subdural and intracortical decoders—can now read rich motor, spatial, and error-monitoring signals from the human body.",
+        "but": "Almost every flagship BCI pipeline funnels those parallel physiological streams into 1D text characters, destroying 72.5%–98.1% (mean 86.26%) of channel capacity, erasing grip stiffness and 3D pointing, and ignoring automatic 80–150 ms ERN brain error-vetoes.",
+        "therefore": "We derive the complete 7×4 = 28-cell physical and neurobiological input space from first principles, prove the Referent Triangle Theorem and optional @joule runtime separation (L9–L10 in Lean 4.36.0), and lower @sense channels into 64-byte LIQB1 frames—reconstructing 120 of 120 multi-channel intent trials versus 4 of 120 for bare 1D text."
+      },
+      "keyNumberPlain": "`28 / 28` physical carrier-by-depth cells (`34` modalities, `42 / 42` live-verified DOIs); `86.26%` mean capacity loss across `9` flagship BCI-to-text systems; `120 / 120` (`100.0%`) Liquid `LIQB1` intent reconstruction + `ERN` veto vs. `4 / 120` (`3.33%`) bare 1D text (`sha256: 0249f0c2...`).",
+      "plainFalsifier": "Exhibit a non-ionizing biological-to-silicon input channel outside the `7 × 4` physical carrier-depth space (`SCBI-F1`), reconstruct Referent-Triangle spatial+goal intent from bare 1D nouns without losing target or path (`SCBI-F3`), or show that omitting `@joule` alters core intent decoding (`SCBI-F5`).",
+      "nov2026Link": {
+        "arxivId": "nature-s41586-025-09255-w",
+        "title": "A Generic Non-Invasive Neuromotor Interface for Human-Computer Interaction (Kaifosh et al., Nature 2025)",
+        "url": "https://doi.org/10.1038/s41586-025-09255-w",
+        "whyItMatters": "Demonstrates high-bandwidth non-invasive wrist sEMG motor-unit decoding across thousands of participants while illustrating how downstream keyboard/gesture collapse underuses continuous neuromotor manifolds."
+      }
+    },
+    "computational-raid-liquid-silicon": {
+      "id": "computational-raid-liquid-silicon",
+      "cluster": "real-joules",
+      "readingMinutesPlain": 1,
+      "readingMinutesFull": 26,
+      "evidenceClass": "reported_j",
+      "evidenceBadge": "⚡ Live 3-Vendor Silicon Digests (Apple M3 Ultra + AMD Zen 5 + Intel i9-13900H reported_j) · 7/7 10k-Trial RAID Suite · UCB v2.3.0",
+      "tutorialUrl": "/hardware-constellation/",
+      "plainTitle": "RAID for Computing: Reliable Speed Across Everyday Chips Without Running Everything Five Times",
+      "oneLineHook": "Running every task five times wastes electricity, and buying chips by peak TOPS lies about real work—Computational RAID picks the cheapest mathematical check or stripe across Mac, AMD, and Intel machines people already own.",
+      "everydayAnalogy": "Just as disk RAID protects photos across inexpensive hard drives using smart parity math instead of buying five identical luxury vaults, Computational RAID verifies or stripes math across different computer brands at a fraction of five-way power.",
+      "abt": {
+        "and": "Capabilities-sandboxed Liquid Silicon lets heterogeneous personal, lab, and edge computers pool idle capacity without surrendering host ownership ('Compute access is the product; a moat is not').",
+        "but": "Naive five-way Byzantine voting burns 5× energy on every kernel, classic fixed-vector ABFT checksums can be 100% forged by a malicious node, and naive equal striping across Thunderbolt or TCP slows models down across a 250× bandwidth cliff.",
+        "therefore": "We prove live bit-exact SHA-256/BLAKE3 agreement across Apple ARM64, AMD Zen 5, and Intel Raptor Lake hardware across 5 workloads, and build a 7-step Landauer-governed RAID compiler uniting escalating 3-to-5 quorums (-72.89% joules), Lagrange/MDS coded GEMM (0.30×–0.40× of 5-way), secret-seed Freivalds verification (1.0057× energy, 0/10,000 forged escapes), and LP deadline striping (-45.02% energy, 2.535× speedup)."
+      },
+      "keyNumberPlain": "`5 / 5` workloads `100%` bit-identical (`SHA-256` + `BLAKE3`) across live `Apple M3 Ultra`, `AMD Ryzen AI Max+ 395`, and `Intel Core i9-13900H` (`reported_j`); `-72.89%` escalating quorum energy (`H0`); `0.3006×` (`K=8,N=12`) coded parity vs. `5`-way (`H1`); `10,000 / 10,000` forged-ABFT catches at `1.0057×` energy (`H2`); `7 / 7` hypotheses `PASS` (`sha256: 5f6b9299...`).",
+      "plainFalsifier": "Produce a live cross-vendor digest mismatch on exact integer `W1–W4` (`CRAID-F1`), an undetected two-node forgery escaping `2f+1` post-commit secret-seed Freivalds above `(2/p)` (`H2`), or a branchy commit kernel passing linear parity coding (`Negative Control`).",
+      "nov2026Link": {
+        "arxivId": "1806.00939",
+        "title": "Lagrange Coded Computing: Optimal Design for Resiliency, Security, and Privacy (Yu, Maddah-Ali, Avestimehr, AISTATS 2019)",
+        "url": "https://arxiv.org/abs/1806.00939",
+        "whyItMatters": "Provides the algebraic Reed-Solomon/Lagrange interpolation foundation that lets K=4,N=8 and K=8,N=12 coded linear algebra heal multi-vendor Byzantine faults at 1.5x–2.0x instead of 5x energy."
+      }
     }
   }
 }

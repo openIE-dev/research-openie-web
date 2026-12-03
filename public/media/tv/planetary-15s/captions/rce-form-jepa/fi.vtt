@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:12.803
+Ensiksi tavalliset koodimallit tuhlaavat kapasiteettia muuttujanimien ja välimerkkien arvaamiseen, kun taas kanoninen sijaintirakenne kuvaa vastaavan Rust-, Python- ja C-koodin täsmälleen samaan pisteeseen.
+
+2
+00:00:13.143 --> 00:00:28.202
+Toiseksi neljällä hajautetulla koneella varianssin säilyttävät maailmanmallit pitävät lähes täyden 24-ulotteisen asteensa ja syntetisoivat kaikki 96 ennennäkemätöntä ohjelmaa ilman yhtäkään läpipäässyttä virhettä ja viisituhatkertaisella hakusäästöllä.
+
+3
+00:00:28.542 --> 00:00:40.362
+Kolmanneksi tarkistetut ohjelmat suorittavat 94,4 prosenttia vakiokirjaston operaatioista suoraan muistissa ja ohjaavat 500 hertsin simuloitua robottitoimilaitetta puolen millimetrin tarkkuudella.

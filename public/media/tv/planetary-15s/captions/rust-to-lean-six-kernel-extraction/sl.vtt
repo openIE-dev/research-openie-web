@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:12.197
+Prvič, namesto ročnega pisanja ločenega matematičnega modela, ki bi lahko zašel od dejanske kode, Inria Charon in Aeneas prevedeta dejansko vmesno kodo prevajalnika no-std Rust v Lean 4 brez nepreglednih aksiomov.
+
+2
+00:00:12.537 --> 00:00:24.427
+Drugič, vseh sedem izluščenih jeder Rust je strojno preverjenih glede popolne odsotnosti panik, varnosti pred prekoračitvijo celih števil in natančne matematične izpopolnitve skupaj s konstruktivnimi protiprimeri tam, kjer se meje porušijo.
+
+3
+00:00:24.767 --> 00:00:38.429
+Tretjič, vsak dokazni člen se od začetka znova preveri v šestih neodvisnih preverjalnikih — Lean paranoid, lean4lean, nanoda, con-leche, con-ron in Lean default — prek več kot 58.600 deklaracij.

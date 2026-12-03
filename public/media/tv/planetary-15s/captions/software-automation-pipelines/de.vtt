@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:12.065
+Erstens ist die Automatisierung von Softwareerstellung und -pflege das technische Ziel, während neuronale Modelle, formale Solver und exakte Zustandsautomaten Substratentscheidungen und nicht das Ziel selbst sind.
+
+2
+00:00:12.405 --> 00:00:27.205
+Zweitens blähen autoregressive Token-Schleifen das Codevolumen bei 85 Prozent Eingabekontext-Overhead um mehr als das Tausendfache auf, sättigen angeleitete Benchmarks, finden aber nur 4,7 Prozent der nicht angeleiteten versteckten Fehler.
+
+3
+00:00:27.545 --> 00:00:42.358
+Drittens verriegelt das Schrumpfen der stochastischen Angriffsfläche auf kanonische Programmformen, isolierte Mutantengatter, Lookup-Kaskaden und signierte 74,9-Mikrojoule-Speicherquittungen die Ausführung über vier Prozessorarchitekturen hinweg.

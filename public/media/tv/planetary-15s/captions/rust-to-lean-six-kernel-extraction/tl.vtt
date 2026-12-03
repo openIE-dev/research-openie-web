@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:12.197
+Una, sa halip na magsulat nang mano-mano ng hiwalay na modelong matematikal na maaaring lumihis sa totoong code, isinasalin ng Inria Charon at Aeneas ang aktuwal na intermediate code ng no-std Rust compiler tungo sa Lean 4 nang walang malabong axiom.
+
+2
+00:00:12.537 --> 00:00:24.427
+Pangalawa, ang lahat ng pitong hinalaw na Rust kernel ay sinusuri ng makina para sa ganap na kawalan ng panic, kaligtasan sa integer overflow, at eksaktong matematikal na pagpipino kasabay ng mga konstruktibong kontra-halimbawa kung saan nasisira ang mga hangganan.
+
+3
+00:00:24.767 --> 00:00:38.429
+Pangatlo, bawat proof term ay muling pinatatakbo mula sa simula sa anim na malayang verifier—Lean paranoid, lean4lean, nanoda, con-leche, con-ron, at Lean default—sa mahigit 58,600 deklarasyon.

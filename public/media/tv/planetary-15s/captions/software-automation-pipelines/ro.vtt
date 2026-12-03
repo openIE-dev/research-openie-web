@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:12.065
+În primul rând, automatizarea creării și întreținerii software-ului este obiectivul ingineresc, în timp ce modelele neuronale, rezolvitoarele formale și automatele cu stări exacte sunt alegeri de substrat, nu obiectivul în sine.
+
+2
+00:00:12.405 --> 00:00:27.205
+În al doilea rând, buclele autoregresive de tokenuri umflă volumul de cod de peste o mie de ori cu o regie a contextului de intrare de 85 la sută, saturând testele ghidate, dar găsind doar 4,7 la sută dintre erorile ascunse neghidate.
+
+3
+00:00:27.545 --> 00:00:42.358
+În al treilea rând, restrângerea suprafeței stocastice la forme canonice de program, porți mutante izolate, cascade de căutare și chitanțe de memorie semnate de 74,9 microjouli blochează execuția pe patru arhitecturi de procesoare.

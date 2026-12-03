@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:18.679
+Először: sem a kizárólag egész számos, sem a kizárólag lebegőpontos dogma nem érvényes mindenütt: a szubbites keresőtáblák 1,18-szoros előnyt adnak a Jetson Thor söntenergiáján, ha a súlyok kicsordulnak a gyorsítótárból, míg a rögzített lebegőpontos egységek meleg gyorsítótárnál vagy kötegelve 1,66–4,75-ször jobbak.
+
+2
+00:00:19.019 --> 00:00:34.398
+Másodszor: korábbi nagyszámítógépes tesztünk felülvizsgálata kimutatta, hogy egy 2020-as emulátorhiba — nem pedig az IEEE-754 decimálisok — okozta az eltérést, a függőleges páronkénti fák pedig tíz architektúrán tartják bitazonosan a natív lebegőpontos számítást.
+
+3
+00:00:34.738 --> 00:00:52.185
+Harmadszor: a szisztolés csempék 512 lépésre korlátozása pontos marad a 24 bites lebegőpontos mantisszákon belül, míg egy 4352 bites Kulisch-szuperakkumulátor 616 nagyságrenden át összegzi az energiát negatív joule-kioltás nélkül.

@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:18.679
+Thứ nhất, cả giáo điều chỉ dùng số nguyên lẫn chỉ dùng dấu phẩy động đều không đúng ở mọi nơi: bảng tra dưới mức bit thắng 1,18 lần về năng lượng shunt trên Jetson Thor khi trọng số tràn bộ nhớ đệm, trong khi các khối dấu phẩy động ghim cố định thắng từ 1,66 đến 4,75 lần khi nằm nóng trong đệm hoặc xử lý theo lô.
+
+2
+00:00:19.019 --> 00:00:34.398
+Thứ hai, việc kiểm toán bài thử máy chủ lớn trước đây của chính chúng tôi cho thấy lỗi trình giả lập năm 2020 — chứ không phải số thập phân IEEE-754 — đã gây sai lệch, và cây ghép cặp dọc giữ cho dấu phẩy động bản địa trùng khớp từng bit trên mười kiến trúc.
+
+3
+00:00:34.738 --> 00:00:52.185
+Thứ ba, giới hạn các ô tâm thu ở 512 nhịp giữ độ chính xác tuyệt đối bên trong phần định trị thực 24 bit, trong khi bộ siêu tích lũy Kulisch 4.352 bit cộng tổng năng lượng qua 616 bậc độ lớn mà không bị triệt tiêu thành joule âm.

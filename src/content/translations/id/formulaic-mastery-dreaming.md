@@ -1,0 +1,26 @@
+---
+title: "Penguasaan Terumus dan Pemimpian Kode + Simulasi: Mengapa Model Dunia Masih Bukanlah Sebuah Rumus"
+deck: "Sintesis global, arsitektur Cleanroom Mastery Suite (RCEdit Studio, flowRS, desain berbantuan komputer (CAD) openIE, MathGround, Pattern-Lang), serta verifikasi shunt arus searah (DC) atas hierarki Large Language Model (LLM) < World Model < True Compressed Formulaic Representation < Compute < Searchable World < Lookup Table (LUT)."
+lang: "id"
+source: "formulaic-mastery-dreaming"
+complete: false
+---
+
+<div id="formulaic-mastery-and-code--simulation-dreaming-why-a-world-model-is-still-not-a-formula" class="anchor-alias" aria-hidden="true"></div>
+<div id="abstract" class="anchor-alias" aria-hidden="true"></div>
+
+## Abstrak
+
+Perangkat lunak maupun sistem fisik bertubuh kian mengandalkan imajinasi luring, yang kerap disebut *pemimpian* (*dreaming*), untuk menyintesiskan pengendali, memperbaiki cacat, serta menguji rancangan kontrafaktual sebelum menyentuh repositori produksi atau aktuator fisik. Riset pembelajaran mesin masa kini membingkai peralihan ini sebagai gerak dari model bahasa besar (LLM) autoregresif menuju *model dunia* saraf tiruan yang generatif atau laten. Studi ini menetapkan alasan mengapa berhenti pada model dunia saraf tiruan masih menyisakan kesenjangan termodinamika dan jaminan formal yang bersifat eksponensial: **model dunia saraf tiruan tetap bukanlah sebuah rumus**. Menghampiri transisi keadaan di dalam matriks bobot titik-ambang yang padat masih mempertahankan struktur tabel pengamatan empiris Tycho Brahe alih-alih persamaan fungsional terkompresi Johannes Kepler, sehingga menimbulkan pergeseran simplektik super-linear sepanjang guliran multi-langkah, membakar watt untuk setiap lintasan yang dibayangkan, dan menanggalkan sertifikat keselamatan analitis.
+
+Kami memformalkan dan mengaudit secara empiris hierarki ketat penguasaan enam-tingkat:
+
+$$\text{LLM} < \text{World Model} < \text{True Compressed Formulaic Representation} < \text{Compute} < \text{Searchable World} < \text{LUT}$$
+
+Di seluruh `32` skenario manipulator dua-derajat-kebebasan pelintas-rintangan di bawah ketidakpastian muatan `±18%` serta `8` kuar Hamiltonian konservatif `200`-langkah (`Kit #21`, Protokol `FDM-6TIER-v1` pada `652b5b6`), telemetri shunt arus searah (`measured_j`) pada kit pengembang NVIDIA Jetson AGX Thor (`TI INA238` `VIN` papan-pembawa utuh dan shunt rel `TI INA3221`) berdampingan dengan inang Apple M5 Max `unmetered` mengukuhkan pengurutan monoton tegas melintasi keenam tingkat baik dalam laju alir maupun guliran fisik per joule: **`0.008353 < 7.5925 < 45.2476 < 640.1491 < 1,311.7932 < 431,345.5815` guliran per `measured_j` `VIN`**. Pemadatan dinamika ke dalam **rumus simbolik eksak berukuran `374 B`** (`744.77×` lebih kecil daripada model dunia saraf titik-ambang terkompilasi `-O3` dan `1.344 × 10^7×` lebih kecil daripada LLM terkuantisasi `8B`) memangkas pergeseran energi `200`-langkah sebesar **`205.0×`** (`38.806% -> 0.189%`), menurun ke komputasi titik-tetap `Q32.32` nol-titik-ambang eksak-bit (`d8dd7d3813f887d4` lintas Linux `GCC 13.3.0` dan macOS `Clang 21.0.0`), membuka **Dunia Terjelajahi** (*Searchable World*) kontrafaktual yang mampu memimpikan **`172.77×` lebih banyak dunia per joule fisik dibandingkan model dunia saraf** (`157,044.6×` lebih banyak daripada LLM) hingga menuntaskan **`32 / 32` (`100.0%`)** tugas rintangan dengan `0` tumbukan, serta mengkristalisasi kebijakan yang diterima ke dalam tabel pencarian (`LUT`) $O(1)$ berkapasitas `65,536` sel yang berjalan pada **`0.982 ns` dan `28.98 nJ` kotor `measured_j` `VIN` per kueri (`5.16 × 10^7×` lebih tinggi cakrawala per joule daripada LLM)**. Terakhir, kami memperlihatkan bagaimana **Cleanroom Mastery Suite** menyatukan **RCEdit Studio**, **flowRS** (`flowrs.openie.dev`), **openIE CAD** (`cad.openie.dev`), **MathGround** (`mathground.ai`), dan **Pattern-Lang** (`pattern-lang.ai`) untuk mengoperasionalkan tangga enam-tingkat ini di seluruh rekayasa perangkat lunak, perangkat keras/sinyal/laboratorium-basah langsung, dan simulasi multi-fisika.
+
+**Dalam bahasa sederhana**
+
+1. Menebak kata berikutnya menggunakan model bahasa itu mahal dan rapuh; melatih "model dunia" saraf tiruan berbasis video atau ruang laten memang lebih baik, tetapi ia masih menghafal tabel bobot yang kabur alih-alih menemukan persamaan fisika eksaknya, sehingga galat kecil membesar bagaikan bola salju pada rencana berjangka panjang.
+2. Begitu geometri, aljabar, dan invarian fisika dipadatkan menjadi sebuah rumus eksak mungil lalu dijalankan dengan matematika bilangan bulat titik-tetap, sebuah mesin sanggup memimpikan ratusan ribu kemungkinan masa depan kode-dan-simulasi per joule, membuang jalur berbahaya sejak dini, serta menyimpan refleks pemenangnya ke dalam tabel pencarian satu-langkah.
+3. Cleanroom menyatukan kepingan-kepingan ini sebagai satu rangkaian penguasaan terpadu: `RCEdit Studio` untuk repositori perangkat lunak, `flowRS` untuk perangkat keras, sinyal langsung, instrumen ilmiah, dan kubah pengetahuan pribadi (disertai persetujuan hash manusia sebelum perangkat keras bergerak), serta `openIE CAD` + `MathGround` + `Pattern-Lang` untuk pemimpian berenergi rendah dalam kode dan simulasi.

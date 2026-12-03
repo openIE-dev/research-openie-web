@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:13.845
+Okokuqala, izizinda zokuvikela ezingamashumi amathathu nesikhombisa ezihlukanisiwe nemishini emithathu ebonakalayo ngaphansi kwe-seL4 ziphasa ukuqalisa kabusha okubandayo okungu-12 kwangu-12 ngamasango angabhali lutho angu-22 kanye nama-microjoule angu-128 agcinwe ngqo enambeni ephelele.
+
+2
+00:00:14.185 --> 00:00:31.596
+Okwesibili, ku-Qualcomm QCM6490, izinjini eziyisithupha ezihlukene kwi-chip—ama-core e-ARM, i-Hexagon vector DSP, iziqukathi ze-neural ze-QNN, nama-dot-product shader e-Adreno GPU—ziyavumelana ngaphandle kokuphambuka kwe-bit ngaphakathi kwemigudu ye-Ascon yephakethe elilodwa elungele inkathi yangemva kwe-quantum.
+
+3
+00:00:31.936 --> 00:00:49.880
+Okwesithathu, ku-silicon ye-Alif Ensemble E7, ukujikeleziswa kokhiye we-flash we-AES-128 wezinkathi ezintathu kondla ama-core amabili e-neural e-Ethos-U55 kanyekanye ngemijikelezo engu-432 nezitembu zesikhathi ze-nanosecond zehadiwe ye-IEEE 1588 kanye namathiyoremu angu-144 e-Lean 4.36.

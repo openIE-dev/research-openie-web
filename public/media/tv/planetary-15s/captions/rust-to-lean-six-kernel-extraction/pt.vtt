@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:12.197
+Primeiro, em vez de escrever à mão um modelo matemático separado que possa divergir do código real, o Inria Charon e o Aeneas traduzem o código intermediário real do compilador Rust no-std para Lean 4 com zero axiomas opacos.
+
+2
+00:00:12.537 --> 00:00:24.427
+Segundo, todos os sete kernels Rust extraídos são verificados por máquina quanto à ausência total de pânico, segurança contra estouro de inteiros e refinamento matemático exato, juntamente com contraexemplos construtivos onde os limites se rompem.
+
+3
+00:00:24.767 --> 00:00:38.429
+Terceiro, cada termo de prova é reproduzido do zero em seis verificadores independentes — Lean paranoid, lean4lean, nanoda, con-leche, con-ron e Lean default — ao longo de mais de 58.600 declarações.

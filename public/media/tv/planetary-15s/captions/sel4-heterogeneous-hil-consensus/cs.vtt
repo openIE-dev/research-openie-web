@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:13.845
+Zaprvé, sedmatřicet izolovaných ochranných domén a tři virtuální stroje pod seL4 projdou 12 ze 12 studených restartů s 22 pasivními branami s nulovým zápisem a 128 mikrojouly zachovanými na přesné celé číslo.
+
+2
+00:00:14.185 --> 00:00:31.596
+Zadruhé, na čipu Qualcomm QCM6490 se šest odlišných jednotek — jádra ARM, vektorový DSP Hexagon, neuronové kontejnery QNN a shadery skalárního součinu Adreno GPU — shoduje s nulovým bitovým posunem uvnitř jednopaketových postkvantově připravených tunelů Ascon.
+
+3
+00:00:31.936 --> 00:00:49.880
+Zatřetí, na křemíku Alif Ensemble E7 tříepochová rotace flash klíčů AES-128 napájí dvě neuronová jádra Ethos-U55 současně za 432 cyklů s hardwarovými nanosekundovými časovými značkami IEEE 1588 a 144 větami v Lean 4.36.

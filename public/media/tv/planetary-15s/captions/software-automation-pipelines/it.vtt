@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:12.065
+Primo, automatizzare la creazione e la manutenzione del software è l'obiettivo ingegneristico, mentre i modelli neurali, i risolutori formali e le macchine a stati esatte sono scelte di substrato e non l'obiettivo stesso.
+
+2
+00:00:12.405 --> 00:00:27.205
+Secondo, i cicli autoregressivi di token gonfiano il volume del codice di oltre mille volte con l'85 percento di overhead del contesto di input, saturando i benchmark guidati ma trovando solo il 4,7 percento dei bug nascosti non suggeriti.
+
+3
+00:00:27.545 --> 00:00:42.358
+Terzo, restringere la superficie stocastica in forme canoniche di programma, porte mutanti isolate, cascate di ricerca e ricevute di memoria firmate da 74,9 microjoule blinda l'esecuzione su quattro architetture di processore.

@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:12.065
+Prvič, avtomatizacija ustvarjanja in vzdrževanja programske opreme je inženirski cilj, medtem ko so nevronski modeli, formalni reševalniki in natančni avtomati stanj izbira podlage, ne pa cilj sam.
+
+2
+00:00:12.405 --> 00:00:27.205
+Drugič, avtoregresivne zanke žetonov napihnejo obseg kode za več kot tisočkrat ob 85-odstotni režiji vhodnega konteksta, s čimer nasitijo vodena merila, a odkrijejo le 4,7 odstotka neizzvanih skritih napak.
+
+3
+00:00:27.545 --> 00:00:42.358
+Tretjič, skrčenje stohastične površine v kanonične oblike programov, izolirana mutantska vrata, iskalne kaskade in podpisane pomnilniške potrdke pri 74,9 mikrodžula zaklene izvajanje na štirih procesorskih arhitekturah.

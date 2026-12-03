@@ -1,0 +1,483 @@
+{
+  "live_digest_bft_quorum_audit_10000_trials": {
+    "w1_pure": {
+      "canonical_live_blake3": "bd46d6925ab260c727e92a6d91ff91d8ea9dfaf109eebbcc78e55e9944313d4d",
+      "canonical_live_sha256": "e9a284015ea76a99199e9c3a04e5061475bfcf4a828ce7749a1b75fa447d0b88",
+      "live_vendors_agreeing": [
+        "Apple M3 Ultra (arm64)",
+        "AMD Ryzen AI Max+ 395 (x86_64)",
+        "Intel Core i9-13900H (x86_64)"
+      ],
+      "quorum_2of4_split_refused": 2000,
+      "quorum_2of5_distinct_f3_refused": 2000,
+      "quorum_3of4_f1_healed": 2000,
+      "quorum_3of5_f2_healed_including_colluding_pairs": 2000,
+      "trials": 2000
+    },
+    "w1_sustained": {
+      "canonical_live_blake3": "8211a656f4e2e71d40003b01efc4d0ebfc139f89c4f49abb984e7cf6475720d8",
+      "canonical_live_sha256": "572ddcff86c5ac6011d38dbbc22718e944a1b2962d0c709ed5beec594749ed35",
+      "live_vendors_agreeing": [
+        "Apple M3 Ultra (arm64)",
+        "AMD Ryzen AI Max+ 395 (x86_64)",
+        "Intel Core i9-13900H (x86_64)"
+      ],
+      "quorum_2of4_split_refused": 2000,
+      "quorum_2of5_distinct_f3_refused": 2000,
+      "quorum_3of4_f1_healed": 2000,
+      "quorum_3of5_f2_healed_including_colluding_pairs": 2000,
+      "trials": 2000
+    },
+    "w2_gemm512": {
+      "canonical_live_blake3": "b65079d3e187634f1b79d97fb2f1415284ebf1c1cd41ee1addd1b05378a488d7",
+      "canonical_live_sha256": "97727dd81e7eefddda9f60f0cb331e240e18bf3742cd8ccbca12fab896f0310e",
+      "live_vendors_agreeing": [
+        "Apple M3 Ultra (arm64)",
+        "AMD Ryzen AI Max+ 395 (x86_64)",
+        "Intel Core i9-13900H (x86_64)"
+      ],
+      "quorum_2of4_split_refused": 2000,
+      "quorum_2of5_distinct_f3_refused": 2000,
+      "quorum_3of4_f1_healed": 2000,
+      "quorum_3of5_f2_healed_including_colluding_pairs": 2000,
+      "trials": 2000
+    },
+    "w3_gemm4096": {
+      "canonical_live_blake3": "b607557df922a974772992c04a69626b609a533fe75c063e30eb4c3d81d71b18",
+      "canonical_live_sha256": "f15262d9b22491bfcf014ccc75b9ed96ece3b18db1f6684855b4af7c8e6d0d30",
+      "live_vendors_agreeing": [
+        "Apple M3 Ultra (arm64)",
+        "AMD Ryzen AI Max+ 395 (x86_64)",
+        "Intel Core i9-13900H (x86_64)"
+      ],
+      "quorum_2of4_split_refused": 2000,
+      "quorum_2of5_distinct_f3_refused": 2000,
+      "quorum_3of4_f1_healed": 2000,
+      "quorum_3of5_f2_healed_including_colluding_pairs": 2000,
+      "trials": 2000
+    },
+    "w4_tokens64": {
+      "canonical_live_blake3": "18db1da15ca03b7fba0221b196262a4bc20e62169d775a0776b7cc682e7b8463",
+      "canonical_live_sha256": "de87a83f8651ec3aec1a6cac39e50837e82d64dabde15e5983579e8651155090",
+      "live_vendors_agreeing": [
+        "Apple M3 Ultra (arm64)",
+        "AMD Ryzen AI Max+ 395 (x86_64)",
+        "Intel Core i9-13900H (x86_64)"
+      ],
+      "quorum_2of4_split_refused": 2000,
+      "quorum_2of5_distinct_f3_refused": 2000,
+      "quorum_3of4_f1_healed": 2000,
+      "quorum_3of5_f2_healed_including_colluding_pairs": 2000,
+      "trials": 2000
+    }
+  },
+  "live_hosts": {
+    "amd_ryzen_ai_max_395_x86_64": {
+      "compiler": "Ubuntu clang version 21.1.8 (6ubuntu1)",
+      "cpu_model": "AMD RYZEN AI MAX+ 395 w/ Radeon 8060S",
+      "hostname": "framework-128gb-0001",
+      "kernel_release": "7.0.0-44-generic",
+      "os": "Linux",
+      "ram_bytes": 131191296000,
+      "timestamp_utc": "2026-12-03T15:45:32.532217+00:00",
+      "uname_m": "x86_64",
+      "vendor": "AMD",
+      "workloads": {
+        "w1_pure": {
+          "blake3": "bd46d6925ab260c727e92a6d91ff91d8ea9dfaf109eebbcc78e55e9944313d4d",
+          "first_8_lanes": [
+            497,
+            2661,
+            -3975,
+            12552,
+            -44752,
+            -1273,
+            -17272,
+            71496
+          ],
+          "output_bytes": 32768,
+          "sha256": "e9a284015ea76a99199e9c3a04e5061475bfcf4a828ce7749a1b75fa447d0b88",
+          "telemetry": {
+            "amdgpu_hwmon_avg_watts": 41.978,
+            "counter_source": "linux_powercap_intel_rapl_0_energy_uj",
+            "kernel_ms": 0.095,
+            "meter_class": "reported_j",
+            "rapl_delta_uj": 88756,
+            "reported_j": 0.088756
+          }
+        },
+        "w1_sustained": {
+          "blake3": "8211a656f4e2e71d40003b01efc4d0ebfc139f89c4f49abb984e7cf6475720d8",
+          "output_bytes": 32768,
+          "passes": 25000,
+          "sha256": "572ddcff86c5ac6011d38dbbc22718e944a1b2962d0c709ed5beec594749ed35",
+          "telemetry": {
+            "amdgpu_hwmon_avg_watts": 53.426,
+            "avg_package_watts": 57.705,
+            "counter_source": "linux_powercap_intel_rapl_0_energy_uj",
+            "kernel_ms": 5737.562,
+            "meter_class": "reported_j",
+            "per_pass_mj": 13.245987,
+            "rapl_delta_uj": 331149684,
+            "reported_j": 331.149684
+          }
+        },
+        "w2_gemm512": {
+          "blake3": "b65079d3e187634f1b79d97fb2f1415284ebf1c1cd41ee1addd1b05378a488d7",
+          "output_bytes": 1048576,
+          "passes": 160,
+          "sha256": "97727dd81e7eefddda9f60f0cb331e240e18bf3742cd8ccbca12fab896f0310e",
+          "telemetry": {
+            "amdgpu_hwmon_avg_watts": 74.755,
+            "avg_package_watts": 79.57,
+            "counter_source": "linux_powercap_intel_rapl_0_energy_uj",
+            "kernel_ms": 2822.829,
+            "meter_class": "reported_j",
+            "per_gemm_j": 1.404928,
+            "rapl_delta_uj": 224788546,
+            "reported_j": 224.788546
+          }
+        },
+        "w3_gemm4096": {
+          "blake3": "b607557df922a974772992c04a69626b609a533fe75c063e30eb4c3d81d71b18",
+          "output_bytes": 8388608,
+          "passes": 2,
+          "sha256": "f15262d9b22491bfcf014ccc75b9ed96ece3b18db1f6684855b4af7c8e6d0d30",
+          "shape": [
+            512,
+            4096,
+            4096
+          ],
+          "telemetry": {
+            "amdgpu_hwmon_avg_watts": 66.104,
+            "avg_package_watts": 60.805,
+            "counter_source": "linux_powercap_intel_rapl_0_energy_uj",
+            "kernel_ms": 2129.218,
+            "meter_class": "reported_j",
+            "per_tile_j": 65.297275,
+            "rapl_delta_uj": 130594550,
+            "reported_j": 130.59455
+          }
+        },
+        "w4_tokens64": {
+          "blake3": "18db1da15ca03b7fba0221b196262a4bc20e62169d775a0776b7cc682e7b8463",
+          "output_bytes": 4224,
+          "replays": 120,
+          "sha256": "de87a83f8651ec3aec1a6cac39e50837e82d64dabde15e5983579e8651155090",
+          "telemetry": {
+            "amdgpu_hwmon_avg_watts": 59.332,
+            "avg_package_watts": 63.045,
+            "counter_source": "linux_powercap_intel_rapl_0_energy_uj",
+            "kernel_ms": 5761.298,
+            "meter_class": "reported_j",
+            "per_token_mj": 47.332485,
+            "rapl_delta_uj": 363513488,
+            "reported_j": 363.513488
+          },
+          "tokens_first_16": [
+            8,
+            7,
+            7,
+            0,
+            0,
+            9,
+            8,
+            12,
+            7,
+            1,
+            14,
+            1,
+            13,
+            1,
+            0,
+            13
+          ],
+          "tokens_last_8": [
+            2,
+            10,
+            6,
+            2,
+            10,
+            0,
+            8,
+            14
+          ],
+          "tokens_per_stream": 64
+        }
+      }
+    },
+    "apple_m3_ultra_arm64": {
+      "compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+      "cpu_model": "Apple M3 Ultra",
+      "hostname": "Davids-Mac-Studio-M3-Ultra-256GB.local",
+      "kernel_release": "27.2.0",
+      "os": "Darwin",
+      "ram_bytes": 274877906944,
+      "timestamp_utc": "2026-12-03T15:45:09.241231+00:00",
+      "uname_m": "arm64",
+      "vendor": "Apple",
+      "workloads": {
+        "w1_pure": {
+          "blake3": "bd46d6925ab260c727e92a6d91ff91d8ea9dfaf109eebbcc78e55e9944313d4d",
+          "first_8_lanes": [
+            497,
+            2661,
+            -3975,
+            12552,
+            -44752,
+            -1273,
+            -17272,
+            71496
+          ],
+          "output_bytes": 32768,
+          "sha256": "e9a284015ea76a99199e9c3a04e5061475bfcf4a828ce7749a1b75fa447d0b88",
+          "telemetry": {
+            "avg_chip_watts": 102.901,
+            "counter_source": "macos_ioreport_macmon_pipe",
+            "kernel_ms": 0.027,
+            "meter_class": "reported_j",
+            "reported_j": 0.002778
+          }
+        },
+        "w1_sustained": {
+          "blake3": "8211a656f4e2e71d40003b01efc4d0ebfc139f89c4f49abb984e7cf6475720d8",
+          "output_bytes": 32768,
+          "passes": 25000,
+          "sha256": "572ddcff86c5ac6011d38dbbc22718e944a1b2962d0c709ed5beec594749ed35",
+          "telemetry": {
+            "avg_chip_watts": 109.526,
+            "counter_source": "macos_ioreport_macmon_pipe",
+            "kernel_ms": 906.693,
+            "meter_class": "reported_j",
+            "per_pass_mj": 3.972249,
+            "reported_j": 99.306222
+          }
+        },
+        "w2_gemm512": {
+          "blake3": "b65079d3e187634f1b79d97fb2f1415284ebf1c1cd41ee1addd1b05378a488d7",
+          "output_bytes": 1048576,
+          "passes": 160,
+          "sha256": "97727dd81e7eefddda9f60f0cb331e240e18bf3742cd8ccbca12fab896f0310e",
+          "telemetry": {
+            "avg_chip_watts": 104.491,
+            "counter_source": "macos_ioreport_macmon_pipe",
+            "kernel_ms": 360.305,
+            "meter_class": "reported_j",
+            "per_gemm_j": 0.235305,
+            "reported_j": 37.648807
+          }
+        },
+        "w3_gemm4096": {
+          "blake3": "b607557df922a974772992c04a69626b609a533fe75c063e30eb4c3d81d71b18",
+          "output_bytes": 8388608,
+          "passes": 2,
+          "sha256": "f15262d9b22491bfcf014ccc75b9ed96ece3b18db1f6684855b4af7c8e6d0d30",
+          "shape": [
+            512,
+            4096,
+            4096
+          ],
+          "telemetry": {
+            "avg_chip_watts": 95.361,
+            "counter_source": "macos_ioreport_macmon_pipe",
+            "kernel_ms": 391.41,
+            "meter_class": "reported_j",
+            "per_tile_j": 18.662563,
+            "reported_j": 37.325126
+          }
+        },
+        "w4_tokens64": {
+          "blake3": "18db1da15ca03b7fba0221b196262a4bc20e62169d775a0776b7cc682e7b8463",
+          "output_bytes": 4224,
+          "replays": 120,
+          "sha256": "de87a83f8651ec3aec1a6cac39e50837e82d64dabde15e5983579e8651155090",
+          "telemetry": {
+            "avg_chip_watts": 102.7,
+            "counter_source": "macos_ioreport_macmon_pipe",
+            "kernel_ms": 8981.386,
+            "meter_class": "reported_j",
+            "per_token_mj": 120.102434,
+            "reported_j": 922.386695
+          },
+          "tokens_first_16": [
+            8,
+            7,
+            7,
+            0,
+            0,
+            9,
+            8,
+            12,
+            7,
+            1,
+            14,
+            1,
+            13,
+            1,
+            0,
+            13
+          ],
+          "tokens_last_8": [
+            2,
+            10,
+            6,
+            2,
+            10,
+            0,
+            8,
+            14
+          ],
+          "tokens_per_stream": 64
+        }
+      }
+    },
+    "intel_core_i9_13900h_x86_64": {
+      "compiler": "Ubuntu clang version 21.1.8 (6ubuntu1)",
+      "cpu_model": "13th Gen Intel(R) Core(TM) i9-13900H",
+      "hostname": "djc-asus-rog",
+      "kernel_release": "7.0.0-43-generic",
+      "os": "Linux",
+      "ram_bytes": 15032385536,
+      "timestamp_utc": "2026-12-03T15:46:03.589693+00:00",
+      "uname_m": "x86_64",
+      "vendor": "Intel",
+      "workloads": {
+        "w1_pure": {
+          "blake3": "bd46d6925ab260c727e92a6d91ff91d8ea9dfaf109eebbcc78e55e9944313d4d",
+          "first_8_lanes": [
+            497,
+            2661,
+            -3975,
+            12552,
+            -44752,
+            -1273,
+            -17272,
+            71496
+          ],
+          "output_bytes": 32768,
+          "sha256": "e9a284015ea76a99199e9c3a04e5061475bfcf4a828ce7749a1b75fa447d0b88",
+          "telemetry": {
+            "counter_source": "linux_powercap_intel_rapl_0_energy_uj",
+            "kernel_ms": 0.075,
+            "meter_class": "reported_j",
+            "rapl_delta_uj": 118225,
+            "reported_j": 0.118225
+          }
+        },
+        "w1_sustained": {
+          "blake3": "8211a656f4e2e71d40003b01efc4d0ebfc139f89c4f49abb984e7cf6475720d8",
+          "output_bytes": 32768,
+          "passes": 25000,
+          "sha256": "572ddcff86c5ac6011d38dbbc22718e944a1b2962d0c709ed5beec594749ed35",
+          "telemetry": {
+            "avg_package_watts": 55.823,
+            "counter_source": "linux_powercap_intel_rapl_0_energy_uj",
+            "kernel_ms": 5509.066,
+            "meter_class": "reported_j",
+            "per_pass_mj": 12.304383,
+            "rapl_delta_uj": 307609564,
+            "reported_j": 307.609564
+          }
+        },
+        "w2_gemm512": {
+          "blake3": "b65079d3e187634f1b79d97fb2f1415284ebf1c1cd41ee1addd1b05378a488d7",
+          "output_bytes": 1048576,
+          "passes": 160,
+          "sha256": "97727dd81e7eefddda9f60f0cb331e240e18bf3742cd8ccbca12fab896f0310e",
+          "telemetry": {
+            "avg_package_watts": 34.242,
+            "counter_source": "linux_powercap_intel_rapl_0_energy_uj",
+            "kernel_ms": 3092.308,
+            "meter_class": "reported_j",
+            "per_gemm_j": 0.662398,
+            "rapl_delta_uj": 105983615,
+            "reported_j": 105.983615
+          }
+        },
+        "w3_gemm4096": {
+          "blake3": "b607557df922a974772992c04a69626b609a533fe75c063e30eb4c3d81d71b18",
+          "output_bytes": 8388608,
+          "passes": 2,
+          "sha256": "f15262d9b22491bfcf014ccc75b9ed96ece3b18db1f6684855b4af7c8e6d0d30",
+          "shape": [
+            512,
+            4096,
+            4096
+          ],
+          "telemetry": {
+            "avg_package_watts": 43.959,
+            "counter_source": "linux_powercap_intel_rapl_0_energy_uj",
+            "kernel_ms": 2478.736,
+            "meter_class": "reported_j",
+            "per_tile_j": 54.863355,
+            "rapl_delta_uj": 109726709,
+            "reported_j": 109.726709
+          }
+        },
+        "w4_tokens64": {
+          "blake3": "18db1da15ca03b7fba0221b196262a4bc20e62169d775a0776b7cc682e7b8463",
+          "output_bytes": 4224,
+          "replays": 120,
+          "sha256": "de87a83f8651ec3aec1a6cac39e50837e82d64dabde15e5983579e8651155090",
+          "telemetry": {
+            "avg_package_watts": 40.46,
+            "counter_source": "linux_powercap_intel_rapl_0_energy_uj",
+            "kernel_ms": 5167.7,
+            "meter_class": "reported_j",
+            "per_token_mj": 27.252286,
+            "rapl_delta_uj": 209297560,
+            "reported_j": 209.29756
+          },
+          "tokens_first_16": [
+            8,
+            7,
+            7,
+            0,
+            0,
+            9,
+            8,
+            12,
+            7,
+            1,
+            14,
+            1,
+            13,
+            1,
+            0,
+            13
+          ],
+          "tokens_last_8": [
+            2,
+            10,
+            6,
+            2,
+            10,
+            0,
+            8,
+            14
+          ],
+          "tokens_per_stream": 64
+        }
+      }
+    }
+  },
+  "pinned_date": "2026-12-03",
+  "pure_python_w1_pure_345_verification": {
+    "blake3": "bd46d6925ab260c727e92a6d91ff91d8ea9dfaf109eebbcc78e55e9944313d4d",
+    "first_8_lanes": [
+      497,
+      2661,
+      -3975,
+      12552,
+      -44752,
+      -1273,
+      -17272,
+      71496
+    ],
+    "matches_all_3_live_silicon_vendors": true,
+    "sha256": "e9a284015ea76a99199e9c3a04e5061475bfcf4a828ce7749a1b75fa447d0b88"
+  },
+  "replaces_canned_string": "mill-core-step-canonical",
+  "schema": "openie.computational_raid.live_cross_vendor.v1",
+  "telemetry_orthogonality_note": "All hardware counters below belong strictly to meter_class='reported_j' (macOS IOReport via macmon pipe on M3 Ultra; Linux powercap intel-rapl:0 energy_uj + amdgpu hwmon on AMD Zen 5 and Intel i9-13900H) and are never summed with board-shunt measured_j or analytical est_j."
+}

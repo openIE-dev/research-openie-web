@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:13.845
+Először: harminchét izolált védelmi tartomány és három virtuális gép az seL4 alatt 12-ből 12 hideg újraindítást teljesít 22 írásmentes passzív kapuval és pontos egész számra megőrzött 128 mikrojoule-lal.
+
+2
+00:00:14.185 --> 00:00:31.596
+Másodszor: a Qualcomm QCM6490 lapkán hat különböző chipen belüli egység — ARM-magok, Hexagon vektoros DSP, QNN neurális konténerek és Adreno GPU skaláris szorzat shaderek — nulla bites eltéréssel jut konszenzusra egycsomagos, posztkvantum-kész Ascon-alagutakban.
+
+3
+00:00:31.936 --> 00:00:49.880
+Harmadszor: az Alif Ensemble E7 szilíciumon a háromkorszakos AES-128 flash kulcsrotáció egyszerre két Ethos-U55 neurális magot lát el 432 órajelciklus alatt, hardveres IEEE 1588 nanoszekundumos időbélyegekkel és 144 Lean 4.36 tétellel.

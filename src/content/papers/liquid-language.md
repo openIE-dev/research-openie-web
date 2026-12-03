@@ -24,6 +24,7 @@ board_metered: false
   <li>ASL: American Sign Language</li>
   <li>AST: Abstract Syntax Tree</li>
   <li>BLAKE3: Cryptographic hash function used for causal frame verification</li>
+  <li>BCI: Brain-Computer Interface</li>
   <li>BM25: Best Matching 25 lexical term-frequency ranking function</li>
   <li>BPE: Byte Pair Encoding</li>
   <li>CAD: Computer-Aided Design</li>
@@ -71,6 +72,8 @@ board_metered: false
   <li>PDF: Portable Document Format</li>
   <li>QCM6490: Qualcomm Dragonwing industrial system-on-chip</li>
   <li>QCM6498: Companion Qualcomm industrial system-on-chip SKU</li>
+  <li>RAID: Redundant Array of Independent Disks (generalized to Computational RAID)</li>
+  <li>RAPL: Running Average Power Limit hardware energy counter</li>
   <li>RTL: Register-Transfer Level hardware description</li>
   <li>SC: Spectral Coupling stability bound prefix (SC-1)</li>
   <li>SHA: Secure Hash Algorithm</li>
@@ -208,6 +211,14 @@ Every `.liq` score compiles deterministically into a `64`-byte cache-line binary
 | `48..64` | `16 B` | Integrity | Domain-separated causal `BLAKE3` verification prefix |
 
 During reversible structural exploration, role-filler composition computes `C = A ⊕ rotl(B, r)` (`0` bits logically erased = `0 k_B T ln 2` irreversible heat [3, 29]). Irreversible Landauer dissipation is isolated strictly to terminal solid crystallization (`C(z) = 1`), where `448` fluid bits collapse to a committed `64`-bit lookup key (`448 × 2.870979 zJ/bit = 1,286.198592 zJ = 1.286199 aJ` `CODATA 2022` lower bound at `300 K`).
+
+### 5.1 Optional `@joule` Runtime/Procurement Metadata and Sensory-Channel Orthogonality
+
+While Theorem `L3e` establishes that `@joule` is structurally non-redundant whenever physical dissipation classes must be distinguished (`measured_j != reported_j != est_j != unmetered`), **`@joule` is strictly optional runtime and procurement metadata in `.liq` source programs—never a syntactic or hardware prerequisite on expressing human or agent intent**:
+
+1. **Default `unmetered` lowering without hardware counters.** Any `.liq` score authored without an explicit `@joule` annotation compiles cleanly into a canonical `64`-byte `LIQB1` frame with `meter_class_id = unmetered` (`0x00`) inside bytes `40..48`. Commodity hosts, browsers, microcontrollers, and assistive devices lacking external `INA238` rail shunts or on-chip `RAPL` / `IOReport` counters execute identical `@root`, `@flux`, `@epist`, and `@tempo` semantics with zero expressive loss and zero `BLAKE3` payload divergence on semantic tiers.
+2. **Procurement and scheduling lens rather than authoring gate.** Within Open Interface Engineering's runtime stack, `@joule` serves as an execution and hardware-procurement lens—ordering equivalent candidate substrates, fault-tolerant `RAID` schemes ([`/papers/computational-raid-liquid-silicon/`](/papers/computational-raid-liquid-silicon/), Study #38), and crystallization budgets once correctness gates pass—rather than restricting which intents may be written or transmitted.
+3. **First-class sensory and `BCI` intent preservation.** Keeping `@joule` optional and orthogonal ensures that high-dimensional human sensory, visuospatial, prosodic, and neural `BCI` intent channels lower directly into `@root + @flux + @epist + @tempo` without serialization bottlenecks or counter coupling, aligning `.liq` directly with the sensory-channel preservation architecture established in [`/papers/sensory-channel-collapse-bci-intent/`](/papers/sensory-channel-collapse-bci-intent/) (Study #37).
 
 ---
 

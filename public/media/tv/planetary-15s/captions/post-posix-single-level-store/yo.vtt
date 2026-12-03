@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:15.880
+Àkọ́kọ́, síso àwọn tensor tí a ṣètò pọ̀ tààrà láti inú ilé-ìpamọ́ ìrántí ìpele-kan ń de àwọn òṣìṣẹ́ pọ̀ láàárín nanosekọ́ńdì 2.92 sí 5.07—ó yára tó ìlọ́po 31,532 ju kíka fáìlì àtijọ́ lọ láìsí àdàkọ heap kankan.
+
+2
+00:00:16.220 --> 00:00:28.644
+Èkejì, yíya àwọn olùdámọ̀ràn neural sọ́tọ̀ kúrò lọ́dọ̀ àwọn olùpinnu tó dájú àti dídè iṣẹ́ mọ́ ìpamọ́ míkrójúùlù Cinder ń dín agbára pátákó Jetson Thor kù ní ìlọ́po 17.09, ó sì ń dá ìyípo aṣojú tí kò ní ìjánu dúró.
+
+3
+00:00:28.984 --> 00:00:39.833
+Ẹ̀kẹta, gbogbo ìpilẹ̀ mẹ́fà ti ẹ̀yìn-POSIX fún ìpamọ́, ìtọ́sọ́nà, àti ìwé-ìṣirò Kulisch ń sopọ̀ nínú Ring-3 Rust aláàbò láìfikún ìlà kóòdù kankan mọ́ kókó kernel oní-ìlà 28,001.

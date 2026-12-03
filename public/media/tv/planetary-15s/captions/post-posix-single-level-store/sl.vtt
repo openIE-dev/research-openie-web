@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:15.880
+Prvič, neposredna preslikava strukturiranih tenzorjev iz enonivojskega pomnilniškega skladišča poveže operatorje v 2,92 do 5,07 nanosekunde — do 31.532-krat hitreje od klasične deserializacije datotek in brez ene same kopije na kopici.
+
+2
+00:00:16.220 --> 00:00:28.644
+Drugič, ločitev nevronskih predlagateljev od determinističnih odločevalcev ter omejevanje nalog z mikrojoulskimi rezervami Cinder zmanjša souporovno energijo vezja Jetson Thor za 17,09-krat in ustavi pobegle zančne klice agentov.
+
+3
+00:00:28.984 --> 00:00:39.833
+Tretjič, vseh šest post-POSIX gradnikov za shranjevanje, usmerjanje in Kulischevo glavno knjigo se sestavlja v varnem Rustu obroča Ring-3, ne da bi privilegiranemu jedru z 28.001 vrsticami dodali eno samo vrstico kode.

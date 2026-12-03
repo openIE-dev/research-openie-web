@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:15.880
+Pertama, memetakan tensor terstruktur langsung dari penyimpanan memori satu-tingkat mengikat operator dalam 2,92 hingga 5,07 nanodetik, hingga 31.532 kali lebih cepat daripada deserialisasi berkas warisan dengan nol salinan heap.
+
+2
+00:00:16.220 --> 00:00:28.644
+Kedua, memisahkan pengusul neural dari penentu deterministik dan membatasi tugas dengan cadangan mikrojoule Cinder memangkas energi shunt papan sirkuit Jetson Thor sebesar 17,09 kali sekaligus menghentikan putaran agen yang lepas kendali.
+
+3
+00:00:28.984 --> 00:00:39.833
+Ketiga, keenam primitif penyimpanan, perutean, dan buku besar Kulisch pasca-POSIX tersusun dalam Rust Ring-3 yang aman tanpa menambahkan satu baris kode pun ke kernel berhak istimewa sepanjang 28.001 baris.

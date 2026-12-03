@@ -840,6 +840,56 @@
         "Kanerva XOR binding",
         "stochastic p-bits"
       ]
+    },
+    {
+      "id": "sensory-channel-collapse-bci-intent",
+      "title": "Beyond Sensory Channel Collapse: A Complete 7×4 Biophysical Input Atlas, the Referent Triangle Theorem, and Multi-Channel Intent in Liquid Language",
+      "short_title": "Beyond Sensory Channel Collapse (BCI & Intent)",
+      "kind": "Research paper",
+      "group": "research",
+      "url": "https://research.openie.dev/papers/sensory-channel-collapse-bci-intent/",
+      "pdf": "https://research.openie.dev/pdfs/sensory-channel-collapse-bci-intent.pdf",
+      "figures": "/living/liquid-channels/",
+      "author": "David Charlot, Open Interface Engineering",
+      "summary": "Derives the complete 7x4 = 28-cell physical and neurobiological space of organism-to-silicon input channels across seven physical energy and field carriers (mechanical/viscoelastic-acoustic, optical/photonic, bioelectric/electrophysiological, magnetophysiological/quantum-spin, ultrasonic/deep-brain acoustic, biochemical/interoceptive, and shared-world spatial/pragmatic context) crossed with four causal transduction depths (exteroceptive, somatic motor, autonomic/visceral, and peripheral neuromuscular/cranial/intracortical neural) across 34 realized modalities and 42 live-verified DOI references. Quantifies Sensory Channel Collapse across nine flagship BCI and neuromotor systems (Brain2Qwerty OPM-MEG, StairMed ECoG, ChatBCI P300+LLM, CTRL-labs/Meta wrist sEMG, BrainMosaic, Willett intracortical handwriting/speech, Moses/Metzger ECoG speech, Tang fMRI semantic decoding, and Norman fUS), measuring 72.5%-98.1% (mean 86.26%) physiological capacity destruction when multi-channel motor, gaze, and neural signals are serialized through 1D text strings. Proves the Referent Triangle Theorem (I = Phi(c_sense, o in S_t, G_t), mechanized in Lean 4.36.0 as L10_referent_triangle_beats_1d_word_collapse) and the Language vs. Runtime Separation Rule (L9_core_intent_injective_without_joule: @joule is optional runtime metadata Option<ThermodynamicEnvelopeTier>, never a language requirement), lowers first-class @sense declarations into 64-byte LIQB1 frames in ucb-liquid v2.3.0 (@ 3514d91), and verifies 120/120 (100.0%) intent reconstruction including sub-150 ms ERN biological error vetoes versus 4/120 (3.33%) for bare 1D text and 35/120 (29.17%) for LLM-guessed text across eight falsifiers (SCBI-F1..SCBI-F8, manifest sha256 0249f0c24adb7694...). Plain words: brain-computer interfaces and wristbands read rich muscle, eye, and brain signals only to squeeze them into slow keyboard typing that throws away 86% of the signal; keeping pointing, grip, scene context, and split-second brain error-vetoes together in 64 bytes solves 120 of 120 real-world intent cases where plain words guess right only 4 times.",
+      "about": "https://research.openie.dev/about/sensory-channel-collapse-bci-intent/",
+      "keywords": [
+        "sensory channel collapse",
+        "brain-computer interfaces",
+        "Referent Triangle",
+        "biophysical input atlas",
+        "wrist sEMG",
+        "Error-Related Negativity",
+        "AAC",
+        "Liquid Language",
+        "LIQB1",
+        "falsifiers"
+      ]
+    },
+    {
+      "id": "computational-raid-liquid-silicon",
+      "title": "Computational RAID for Liquid Silicon: Capability-Sandboxed Striping, Escalating Quorums, Coded Linear Algebra, and Thermodynamic Scheme Selection Across Heterogeneous Hardware",
+      "short_title": "Computational RAID for Liquid Silicon",
+      "kind": "Research paper",
+      "group": "research",
+      "url": "https://research.openie.dev/papers/computational-raid-liquid-silicon/",
+      "pdf": "https://research.openie.dev/pdfs/computational-raid-liquid-silicon.pdf",
+      "figures": "/figures/computational-raid/raid-compute-taxonomy-and-granularity.svg",
+      "author": "David Charlot, Open Interface Engineering",
+      "summary": "Replaces static five-way Byzantine replication and peak-TOPS hardware procurement with a complete algebraic and thermodynamic Computational RAID discipline for capability-sandboxed Liquid Silicon workloads across heterogeneous owned computers ('Compute access is the product; a moat is not'). Executes five deterministic integer and Mill-core workloads (W1 canonical (3,4,5) Givens butterfly, W1 sustained 8-triple ExactButterflyOperator, W2 Int8 x Ternary GEMM, W3 512x4096x4096 tiled GEMM, and W4 64-token Mill-core stream) live across three rival silicon vendors—Apple M3 Ultra (Darwin ARM64, macmon IOReport reported_j), AMD Ryzen AI Max+ 395 Zen 5 (Linux x86_64, powercap RAPL reported_j), and Intel Core i9-13900H Raptor Lake (Linux x86_64, powercap RAPL reported_j)—achieving 100% bit-identical SHA-256 and BLAKE3 digests across all three vendors while exposing workload-dependent energy inversions that refute peak-TOPS ranking. Evaluates 10,000 fault-injected trials per hypothesis (seed 20261203, 7/7 PASS) paired with #![no_std] Rust primitives in ucb-silicon v2.3.0 (@ 3514d91): H0 escalating Compare-3 -> Escalate-5 quorum cuts homogeneous 5-way energy by 39.90% and joule-sorted heterogeneous energy by 72.89% with 0/10,000 undetected faults; H1 Reed-Solomon/Lagrange coded GEMM over F_{2^61-1} heals all 28/28 two-vendor Byzantine pairs at 0.4004x (K=4,N=8) and 0.3006x (K=8,N=12) of 5-way energy; H2 post-commit secret-seed Freivalds catches 10,000/10,000 nullspace-forged Huang-Abraham ABFT attacks at 1.0057x single-run energy; H3 capability-sized LP striping diagnoses the 250x UltraFusion-to-Thunderbolt-5 bandwidth cliff and cuts tight-deadline equal-split energy by 45.02% at 2.535x throughput; H4 bounds 1.5x single-chip swaps by 1+(alpha-1)/N with 100% BLAKE3 invariance; and the 7-step ordered RAID placement compiler gates branchy commit kernels away from linear parity (10,000/10,000) while enforcing Carnot cryogenic cooling accounting and sub-Landauer meter-bug rejection (manifest sha256 5f6b929907099915...). Plain words: instead of running every job five times or buying chips by advertised peak speed, Computational RAID matches each calculation to the cheapest check that mathematically catches errors across Mac, AMD, and Intel machines people already own.",
+      "about": "https://research.openie.dev/about/computational-raid-liquid-silicon/",
+      "keywords": [
+        "Computational RAID",
+        "Liquid Silicon",
+        "coded computation",
+        "Lagrange Coded Computing",
+        "Freivalds verification",
+        "Byzantine quorum",
+        "capability sandboxing",
+        "Landauer efficacy",
+        "heterogeneous computing",
+        "reported_j"
+      ]
     }
   ]
 }

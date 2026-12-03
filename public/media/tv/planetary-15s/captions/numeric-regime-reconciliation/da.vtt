@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:18.679
+For det første holder hverken rent heltals- eller rent flydende-komma-dogme overalt: sub-bit-opslagstabeller vinder 1,18 gange på Jetson Thor-shuntenergi, når vægte løber ud af cachen, mens fastlåste flydende-komma-enheder vinder 1,66 til 4,75 gange ved varm cache eller batchkørsel.
+
+2
+00:00:19.019 --> 00:00:34.398
+For det andet viste en revision af vores tidligere mainframe-test, at en emulatorfejl fra 2020 — ikke IEEE-754-decimaler — forårsagede afvigelsen, og lodrette parvise træer holder nativ flydende komma bit-identisk på tværs af ti arkitekturer.
+
+3
+00:00:34.738 --> 00:00:52.185
+For det tredje forbliver begrænsning af systoliske fliser til 512 trin eksakt inden for 24-bit flydende mantisser, mens en 4.352-bit Kulisch-superakkumulator summerer energi over 616 størrelsesordener uden negativ joule-udligning.

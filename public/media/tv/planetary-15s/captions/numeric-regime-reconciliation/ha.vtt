@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:18.679
+Na farko, ra'ayin lamba-zalla ko float-zalla ba ya aiki a ko'ina: teburan bincike na ƙasa-da-bit suna cin nasara sau 1.18 a makamashin Jetson Thor idan nauyi ya wuce cache, yayin da na'urorin floating-point ke cin nasara sau 1.66 zuwa 4.75 idan suna cikin cache ko a rukuni.
+
+2
+00:00:19.019 --> 00:00:34.398
+Na biyu, bincikar gwajinmu na baya na mainframe ya nuna cewa kuskuren kwaikwayo na 2020—ba lissafin IEEE-754 ba—ne ya jawo karkata, kuma bishiyoyin haɗin-biyu na tsaye suna kiyaye floating-point iri ɗaya daidai da bit a tsarin gine-gine goma.
+
+3
+00:00:34.738 --> 00:00:52.185
+Na uku, iyakance fale-falen systolic zuwa matakai 512 yana zama daidai a cikin mantissa mai bit 24, yayin da babban ma'ajin Kulisch mai bit 4,352 ke tara makamashi a matakai 616 ba tare da soke joule mara kyau ba.

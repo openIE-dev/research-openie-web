@@ -1,0 +1,80 @@
+{
+  "gate_passed": true,
+  "landauer_300K_j_per_bit": 2.870978885078724e-21,
+  "landauer_300K_zj_per_bit": 2.870979,
+  "negative_control_branchy_kernels_10000_trials": {
+    "forced_linear_parity_algebraic_failures": 10000,
+    "kernel_families_tested": [
+      "json_wai2_strict_parser",
+      "sel4_capdl_commit_gate",
+      "bpe_branch_tokenizer",
+      "rup_lrat_clause_checker",
+      "conditional_cinder_rollback"
+    ],
+    "misrouted_to_parity_count": 0,
+    "routed_to_parity_eligible_false_count": 10000,
+    "trials": 10000
+  },
+  "schema": "openie.computational_raid.policy_compiler_and_landauer.v1",
+  "scheme_landauer_multiples_on_m3_ultra_n4096_tile": [
+    {
+      "energy_multiplier_vs_single": 1.005662,
+      "landauer_floor_300K_j": 1.926681315456197e-13,
+      "landauer_multiple_Lambda_s": 97412220075752.8,
+      "log10_Lambda_s": 13.988613,
+      "m3_ultra_tile_reported_j": 18.76823,
+      "scheme": "verify_first_freivalds_5check",
+      "useful_bits_committed": 67108864
+    },
+    {
+      "energy_multiplier_vs_single": 1.505859,
+      "landauer_floor_300K_j": 1.926681315456197e-13,
+      "landauer_multiple_Lambda_s": 145863190924041.12,
+      "log10_Lambda_s": 14.163946,
+      "m3_ultra_tile_reported_j": 28.103188,
+      "scheme": "mds_coded_parity_K8_N12_f2",
+      "useful_bits_committed": 67108864
+    },
+    {
+      "energy_multiplier_vs_single": 2.003906,
+      "landauer_floor_300K_j": 1.926681315456197e-13,
+      "landauer_multiple_Lambda_s": 194105904650987.62,
+      "log10_Lambda_s": 14.288039,
+      "m3_ultra_tile_reported_j": 37.398022,
+      "scheme": "mds_coded_parity_K4_N8_f2",
+      "useful_bits_committed": 67108864
+    },
+    {
+      "energy_multiplier_vs_single": 2.75,
+      "landauer_floor_300K_j": 1.926681315456197e-13,
+      "landauer_multiple_Lambda_s": 266375387762807.2,
+      "log10_Lambda_s": 14.425494,
+      "m3_ultra_tile_reported_j": 51.322048,
+      "scheme": "lcc_degree2_poly_K4_N11_f2",
+      "useful_bits_committed": 67108864
+    },
+    {
+      "energy_multiplier_vs_single": 3.005994,
+      "landauer_floor_300K_j": 1.926681315456197e-13,
+      "landauer_multiple_Lambda_s": 291171933586426.1,
+      "log10_Lambda_s": 14.46415,
+      "m3_ultra_tile_reported_j": 56.099552,
+      "scheme": "escalating_mirror_compare3_to_5_f2",
+      "useful_bits_committed": 67108864
+    },
+    {
+      "energy_multiplier_vs_single": 5.0,
+      "landauer_floor_300K_j": 1.926681315456197e-13,
+      "landauer_multiple_Lambda_s": 484318886841467.7,
+      "log10_Lambda_s": 14.685131,
+      "m3_ultra_tile_reported_j": 93.312815,
+      "scheme": "static_5way_bft_mirror_f2",
+      "useful_bits_committed": 67108864
+    }
+  ],
+  "three_selection_inequalities": {
+    "ineq_1_verify_first_beats_parity": "E_verify + p_fault * E_recovery < (N / K) * E_single + E_encode + p_fault * E_decode",
+    "ineq_2_mds_parity_beats_escalating_mirror": "(K + 2f) / K * E_single + E_codec < (3 + 2 * P_disagree) * E_single   (holds for K >= 2 at f = 2: 1.5x..2.0x < 3.006x)",
+    "ineq_3_remote_striping_deadline_condition": "Stripe across node i > 1 ONLY IF W_mem > M_1 (capacity spill) OR W / r_1 > D (tight deadline), subject to min sum x_i (e_comp_i + e_move_i)"
+  }
+}

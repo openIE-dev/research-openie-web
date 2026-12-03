@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:13.745
+Na farko, gwaje-gwajen AI masu mahalli ɗaya suna kuskure gano kurakurai 199 cikin 200, yayin da ware ƙa'idodi a bayan ƙofar kashe mutant ke saukar da tserewar kurakurai zuwa sifili tare da rage makamashin guntu sau arba'in da biyar.
+
+2
+00:00:14.085 --> 00:00:29.329
+Na biyu, dokokin aminci na clean-room suna dacewa kai tsaye da buɗaɗɗun ma'aunin masana'antu—ƙananan takardun shaidar binary masu sa-hannu, ma'ajiyar zero-copy ƙasa da microsecond, masu tsaron telemetry, da ingantattun masu haɗa kayan aiki—ba tare da kullewar mallaka ba.
+
+3
+00:00:29.669 --> 00:00:43.816
+Na uku, ƙofar WebAssembly mai zaman kanta mai byte 1,882 tana tabbatar da dukkan ƙa'idodin tsaro guda huɗu a cikin microsecond ɗaya da ƙasa da millijoule ɗaya, yayin da take nuna cewa ƙidayar umarni tana bambanta sau goma daga makamashin ƙwaƙwalwa.

@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:12.563
+Thứ nhất, bốn chip đồ họa đối thủ từ Apple, AMD, NVIDIA và Qualcomm cùng chạy một nhân bộ nhớ hợp nhất ngay trên chip và niêm phong chính xác cùng một mã băm mật mã với tốc độ nhanh hơn tới 46,29 lần.
+
+2
+00:00:12.903 --> 00:00:25.390
+Thứ hai, các mẫu tải công việc lặp lại kết tinh trực tiếp thành những lõi tra cứu gọn nhẹ chạy nhanh hơn 53,0 lần trên Apple M3 Ultra và cắt giảm 42,1 lần năng lượng shunt trên bo mạch Jetson Thor.
+
+3
+00:00:25.730 --> 00:00:36.883
+Thứ ba, việc dàn sẵn bốn nhánh kế tiếp có khả năng cao giúp chốt các luồng đến trùng khớp trong 3,45 đến 4,61 micro-giây trong khi các miền hypervisor trên phần cứng trần thu hồi bộ nhớ chưa dùng về toàn số không.

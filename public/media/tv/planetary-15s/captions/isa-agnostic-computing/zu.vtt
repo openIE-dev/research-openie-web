@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:11.775
+Okokuqala, amafayela e-binary ahlanganisiwe ayishumi nanye ahlanganisa ububanzi begama be-32-bit ne-64-bit kanye nokuhleleka kwama-byte kwe-little-endian ne-big-endian wonke avala isifinyezo esifanayo ngqo se-cryptographic se-256-bit ngaphandle kokuphambuka kwe-bit.
+
+2
+00:00:12.115 --> 00:00:25.891
+Okwesibili, ku-Rust ephephe ngamaphesenti angu-100 ngaphandle kwemitapo yolwazi ye-C yabathengisi, i-RISC-V RVA23 ikhipha imiyalo yomdabu engu-632 ye-vector nokuguqulwa kwama-bit eceleni kwe-LoongArch64, i-OpenPOWER, i-IBM Z, ne-OpenSPARC V9.
+
+3
+00:00:26.231 --> 00:00:36.866
+Okwesithathu, imikhiqizo ye-matrix ye-Gosset lattice, ukubheka kwe-hyperdimensional kwe-10,000-bit, namaphakethe esisindo se-Merkle kuhlala kufana ncamashi nge-byte kuzo zonke izinhloso eziyishumi nanye ze-CPU kanye nemindeni eyishumi nane yama-accelerator omhlaba.

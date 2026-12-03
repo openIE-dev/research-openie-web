@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:13.845
+În primul rând, treizeci și șapte de domenii de protecție izolate și trei mașini virtuale sub seL4 trec 12 din 12 reporniri la rece cu 22 de porți pasive fără scriere și 128 de microjouli conservați până la întregul exact.
+
+2
+00:00:14.185 --> 00:00:31.596
+În al doilea rând, pe Qualcomm QCM6490, șase motoare distincte pe cip — nuclee ARM, DSP vectorial Hexagon, containere neuronale QNN și shadere de produs scalar Adreno GPU — ajung la consens cu derivă de zero biți în tuneluri Ascon cu un singur pachet, pregătite post-cuantic.
+
+3
+00:00:31.936 --> 00:00:49.880
+În al treilea rând, pe siliciul Alif Ensemble E7, rotația cheilor flash AES-128 în trei epoci alimentează simultan două nuclee neuronale Ethos-U55 în 432 de cicluri cu marcaje temporale hardware IEEE 1588 la nivel de nanosecundă și 144 de teoreme Lean 4.36.

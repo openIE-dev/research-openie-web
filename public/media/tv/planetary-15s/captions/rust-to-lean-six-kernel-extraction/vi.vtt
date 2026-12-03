@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:12.197
+Thứ nhất, thay vì viết tay một mô hình toán học riêng biệt dễ lệch khỏi mã thực tế, Inria Charon và Aeneas dịch thẳng mã trung gian thực của trình biên dịch Rust no-std sang Lean 4 mà không dùng bất kỳ tiên đề mờ đục nào.
+
+2
+00:00:12.537 --> 00:00:24.427
+Thứ hai, cả bảy nhân Rust trích xuất đều được máy kiểm tra về tính không hoảng loạn tuyệt đối, an toàn tràn số nguyên và tinh chỉnh toán học chính xác cùng các phản ví dụ kiến tạo tại nơi biên bị phá vỡ.
+
+3
+00:00:24.767 --> 00:00:38.429
+Thứ ba, mọi hạng tử chứng minh đều được chạy lại từ đầu qua sáu trình kiểm chứng độc lập—Lean paranoid, lean4lean, nanoda, con-leche, con-ron và Lean default—trên hơn 58.600 khai báo.

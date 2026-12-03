@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:12.563
+Zaprvé, čtyři konkurenční grafické čipy od společností Apple, AMD, NVIDIA a Qualcomm spouštějí jediné sloučené paměťové jádro na čipu a pečetí tentýž kryptografický otisk až 46,29krát vyšší rychlostí.
+
+2
+00:00:12.903 --> 00:00:25.390
+Zadruhé, opakované vzorce zátěže za běhu krystalizují do kompaktních vyhledávacích jader, která na Apple M3 Ultra běží 53,0krát rychleji a na desce Jetson Thor snižují bočníkovou energii 42,1krát.
+
+3
+00:00:25.730 --> 00:00:36.883
+Zatřetí, předběžná příprava čtyř pravděpodobných následujících větví potvrzuje shodné příchody za 3,45 až 4,61 mikrosekundy, zatímco domény holého hypervizoru nulují nevyužitou paměť.

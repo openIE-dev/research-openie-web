@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:12.563
+For det første kører fire rivaliserende grafikchips fra Apple, AMD, NVIDIA og Qualcomm én sammensmeltet on-chip-hukommelseskerne og forsegler nøjagtig samme kryptografiske kontrolsum med op til 46,29 gange højere hastighed.
+
+2
+00:00:12.903 --> 00:00:25.390
+For det andet størkner gentagne belastningsmønstre live til kompakte opslagskerner, der kører 53,0 gange hurtigere på Apple M3 Ultra og skærer Jetson Thor-printkortets shuntenergi ned med 42,1 gange.
+
+3
+00:00:25.730 --> 00:00:36.883
+For det tredje bekræfter forhåndsklargøring af fire sandsynlige næste grene matchende ankomster på 3,45 til 4,61 mikrosekunder, mens bare-metal-hypervisordomæner nulstiller ubrugt hukommelse fuldstændigt.

@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:12.197
+Kwanza, badala ya kuandika kwa mkono modeli tofauti ya kihisabati inayoweza kupotoka kutoka kwenye msimbo halisi, Inria Charon na Aeneas hutafsiri msimbo halisi wa kati wa kikompayla cha no-std Rust kwenda Lean 4 bila misingi yoyote isiyoeleweka.
+
+2
+00:00:12.537 --> 00:00:24.427
+Pili, viini vyote saba vya Rust vilivyotolewa hukaguliwa kwa mashine ili kuthibitisha kutokuwepo kabisa kwa mkwamo wa ghafla, usalama dhidi ya ufurikaji wa nambari kamili, na uboreshaji sahihi wa kihisabati pamoja na mifano kinzani inayojenga pale mipaka inapovunjika.
+
+3
+00:00:24.767 --> 00:00:38.429
+Tatu, kila kipengele cha uthibitisho huchezwa upya tangu mwanzo kupitia vithibitishaji sita huru—Lean paranoid, lean4lean, nanoda, con-leche, con-ron, na Lean default—katika matamko zaidi ya 58,600.

@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:12.197
+Esiteks tõlgivad Inria Charon ja Aeneas tegelikust koodist lahkneda võiva eraldi matemaatilise mudeli käsitsi kirjutamise asemel no-std Rusti kompilaatori tegeliku vahekoodi Lean 4 keelde nulli läbipaistmatu aksioomiga.
+
+2
+00:00:12.537 --> 00:00:24.427
+Teiseks kontrollitakse kõiki seitset eraldatud Rusti tuuma masinaga täieliku paanikavabaduse, täisarvu ületäitumise ohutuse ja täpse matemaatilise täpsustuse suhtes koos konstruktiivsete vastunäidetega seal, kus piirid purunevad.
+
+3
+00:00:24.767 --> 00:00:38.429
+Kolmandaks mängitakse iga tõestusterm algusest peale uuesti läbi kuues sõltumatus verifitseerijas — Lean paranoid, lean4lean, nanoda, con-leche, con-ron ja Lean default — enam kui 58 600 deklaratsiooni ulatuses.

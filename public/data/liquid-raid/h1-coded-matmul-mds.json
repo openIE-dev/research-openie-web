@@ -1,0 +1,38 @@
+{
+  "configurations": {
+    "K4_N8_f2": {
+      "byzantine_fault_tolerance_f": 2,
+      "byzantine_unknown_location_trials": 6667,
+      "energy_vs_5way_mirror_ratio": 0.400391,
+      "energy_vs_single_gemm_multiplier": 2.001953,
+      "erasure_4shard_straggler_trials": 3333,
+      "erasure_straggler_tolerance_2f": 4,
+      "exact_bit_for_bit_recoveries": 10000,
+      "field": "GF(2^61 - 1)",
+      "k_data_shards": 4,
+      "n_total_shards": 8,
+      "savings_vs_5way_mirror_pct": 59.9609,
+      "trials": 10000,
+      "undetected_or_misdecoded_corruptions": 0
+    },
+    "K8_N12_f2": {
+      "byzantine_fault_tolerance_f": 2,
+      "byzantine_unknown_location_trials": 6667,
+      "energy_vs_5way_mirror_ratio": 0.300586,
+      "energy_vs_single_gemm_multiplier": 1.50293,
+      "erasure_4shard_straggler_trials": 3333,
+      "erasure_straggler_tolerance_2f": 4,
+      "exact_bit_for_bit_recoveries": 10000,
+      "field": "GF(2^61 - 1)",
+      "k_data_shards": 8,
+      "n_total_shards": 12,
+      "savings_vs_5way_mirror_pct": 69.9414,
+      "trials": 10000,
+      "undetected_or_misdecoded_corruptions": 0
+    }
+  },
+  "gate_passed": true,
+  "hypothesis": "H1: Coded Parity (Reed-Solomon / Lagrange MDS coded integer/ternary GEMM N = K + 2f achieves <= 0.5x of 5-way mirror energy with 0 / 10,000 undetected Byzantine or erasure corruptions).",
+  "lcc_raid6_degree_bound_note": "For general degree-deg polynomial kernels, Lagrange Coded Computing (Yu et al. 2019) requires N >= (K - 1) * deg + S + 2A + 1 workers (at deg=1 linear GEMM, S=0, A=2: N = K + 4).",
+  "schema": "openie.computational_raid.h1_coded_matmul_mds.v1"
+}

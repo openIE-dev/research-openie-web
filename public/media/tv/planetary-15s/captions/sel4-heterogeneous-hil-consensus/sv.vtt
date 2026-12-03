@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:13.845
+För det första klarar trettiosju isolerade skyddsdomäner och tre virtuella maskiner under seL4 12 av 12 kallstarter med 22 skrivfria passiva grindar och 128 mikrojoule bevarade till exakt heltal.
+
+2
+00:00:14.185 --> 00:00:31.596
+För det andra enas sex separata chippbaserade motorer på Qualcomm QCM6490 — ARM-kärnor, Hexagon vektor-DSP, QNN neurala containrar och Adreno GPU skalärprodukt-shaders — med noll bitavvikelse inuti enpakets postkvantredo Ascon-tunnlar.
+
+3
+00:00:31.936 --> 00:00:49.880
+För det tredje matar treepokers AES-128-flashnyckelrotation på Alif Ensemble E7-kisel två Ethos-U55 neurala kärnor samtidigt på 432 cykler med hårdvarubaserade IEEE 1588-nanosekundtidsstämplar och 144 Lean 4.36-satser.

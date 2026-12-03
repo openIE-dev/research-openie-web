@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:12.803
+Prvič, običajni modeli kode tratijo zmogljivost z ugibanjem imen spremenljivk in ločil, medtem ko kanonična položajna struktura preslika enakovredno kodo v jezikih Rust, Python in C v natanko isto točko.
+
+2
+00:00:13.143 --> 00:00:28.202
+Drugič, v štirih federiranih strojih modeli sveta, ki ohranjajo varianco, obdržijo skoraj poln štiriindvajsetrazsežni rang in sintetizirajo vseh šestindevetdeset še nevidenih programov brez ušlih napak ter s pettisočkratnim prihrankom pri iskanju.
+
+3
+00:00:28.542 --> 00:00:40.362
+Tretjič, preverjeni programi izvajajo 94,4 odstotka operacij standardne knjižnice neposredno v pomnilniku in vodijo 500-herčni simulirani robotski aktuator z natančnostjo pol milimetra.

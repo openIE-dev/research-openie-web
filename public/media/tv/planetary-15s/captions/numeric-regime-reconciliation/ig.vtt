@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:18.679
+Nke mbụ, nkwenkwe nke ọnụọgụ-zuru-oke naanị ma ọ bụ float-naanị anaghị arụ ọrụ ebe niile: tebụl nchọta sub-bit na-emeri okpukpu 1.18 n'ike Jetson Thor mgbe ịdị arọ gafere cache, ebe ngalaba floating-point na-emeri okpukpu 1.66 ruo 4.75 mgbe ọ dị na cache ma ọ bụ n'ìgwè.
+
+2
+00:00:19.019 --> 00:00:34.398
+Nke abụọ, nyocha nke ule mainframe anyị gara aga gosiri na njehie emulator nke afọ 2020—ọ bụghị ọnụọgụ IEEE-754—kpataara ndịiche ahụ, ma osisi abụọ-abụọ kwụ ọtọ na-edebe floating-point ka ọ bụrụ otu na bit n'ụdị igwe iri.
+
+3
+00:00:34.738 --> 00:00:52.185
+Nke atọ, ijide taịlị systolic na nzọụkwụ 512 na-anọgide na-ezighi ezi n'ime mantissa float bit 24, ebe nnukwu ihe mgbakọ Kulisch bit 4,352 na-agbakọ ike gafee ọkwa 616 na-enweghị mwepụ joule na-adịghị mma.

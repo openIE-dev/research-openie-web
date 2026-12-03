@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.240 --> 00:00:12.563
+Premièrement, quatre puces graphiques concurrentes d'Apple, AMD, NVIDIA et Qualcomm exécutent un même noyau mémoire fusionné sur puce et scellent exactement la même empreinte cryptographique jusqu'à 46,29 fois plus vite.
+
+2
+00:00:12.903 --> 00:00:25.390
+Deuxièmement, les motifs de charge répétés se solidifient à chaud en cœurs compacts de consultation qui tournent 53,0 fois plus vite sur Apple M3 Ultra et réduisent de 42,1 fois l'énergie de shunt sur carte Jetson Thor.
+
+3
+00:00:25.730 --> 00:00:36.883
+Troisièmement, prépositionner quatre branches suivantes probables valide les arrivées correspondantes en 3,45 à 4,61 microsecondes tandis que les domaines d'hyperviseur nu remettent la mémoire inutilisée entièrement à zéro.

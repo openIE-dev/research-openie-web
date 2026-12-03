@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:12.065
+Zaprvé, automatizace tvorby a údržby softwaru je inženýrským cílem, zatímco neuronové modely, formální řešiče a přesné stavové automaty jsou volbou substrátu, nikoli cílem samotným.
+
+2
+00:00:12.405 --> 00:00:27.205
+Zadruhé, autoregresivní tokenové smyčky nafukují objem kódu více než tisícinásobně s 85procentní režií vstupního kontextu, čímž nasycují návodné benchmarky, ale odhalují pouhých 4,7 procenta nenávodných skrytých chyb.
+
+3
+00:00:27.545 --> 00:00:42.358
+Zatřetí, zúžení stochastického povrchu na kanonické tvary programů, izolované mutantní brány, vyhledávací kaskády a podepsané paměťové potvrzenky o hodnotě 74,9 mikrojoulu uzamyká vykonávání napříč čtyřmi procesorovými architekturami.

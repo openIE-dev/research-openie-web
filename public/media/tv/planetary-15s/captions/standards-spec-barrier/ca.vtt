@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.220 --> 00:00:13.745
+Primer, les proves d'IA amb context compartit passen per alt 199 de 200 errors, mentre que aïllar les especificacions darrere d'una porta eliminadora de mutants redueix les fuites a zero i retalla quaranta-cinc vegades l'energia del xip.
+
+2
+00:00:14.085 --> 00:00:29.329
+Segon, les regles de seguretat de sala blanca es corresponen directament amb estàndards oberts de la indústria —rebuts binaris compactes signats, memòries intermèdies de còpia zero per sota del microsegon, guardes de telemetria i compiladors de maquinari verificats— sense cap bloqueig propietari.
+
+3
+00:00:29.669 --> 00:00:43.816
+Tercer, una porta WebAssembly autònoma de 1.882 bytes aplica els quatre invariants de seguretat en un microsegon i menys d'un mil·lijoule, mostrant alhora que el recompte d'instruccions divergeix deu vegades de l'energia de memòria.
