@@ -1,0 +1,129 @@
+{
+  "causal_channel_index_records": [
+    {
+      "causal_root_key_hex": "ef5ef41164320d616db3bec0c3297ec83fd05de66e7a95b5b8e084ccd0d279f8",
+      "epist_intent_phase": "Affirmed",
+      "flux_envelope_tag": "int:65536/front:81920/bits:64",
+      "joule_evidence_class": "MeasuredShunt",
+      "liqb1_frame_hex": "4c495142010000003126000000000000ddbb77efddbb77efffffffffffffffff00000000000000004030fa0000207800ef5ef41164320d616db3bec0c3297ec8",
+      "primary_doi_url": "https://doi.org/10.1147/rd.53.0183",
+      "record_id": "causal-idx-liq-01",
+      "solid_g0_digest_hex": "939c97ea90745e0e8dbf5532f4d6f0c80c7a185ec1370406868701be87e3ff7e"
+    },
+    {
+      "causal_root_key_hex": "a68f058b679352aa825c1849dc48462808d9706055ccbf5e736b6cda21b2ce0c",
+      "epist_intent_phase": "CrossChannelTension",
+      "flux_envelope_tag": "int:65536/front:90000/bits:64",
+      "joule_evidence_class": "ReportedCounter",
+      "liqb1_frame_hex": "4c4951420100000033260000000000005555555555555555ffffffff00000000ffff0000000000004020fa000040f000a68f058b679352aa825c1849dc484628",
+      "primary_doi_url": "https://doi.org/10.1007/978-3-319-17912-4",
+      "record_id": "causal-idx-liq-02",
+      "solid_g0_digest_hex": null
+    },
+    {
+      "causal_root_key_hex": "c3af76f149f8fec3a704208c1835c7d324d03fb99dccb1ef2ab99acc117abc99",
+      "epist_intent_phase": "Affirmed",
+      "flux_envelope_tag": "int:32768/front:49152/bits:128",
+      "joule_evidence_class": "MeasuredShunt",
+      "liqb1_frame_hex": "4c495142010000001701840800000000fd7ebfdfeff7fbfdffffffffffffff0000000000000000008030780000105000c3af76f149f8fec3a704208c1835c7d3",
+      "primary_doi_url": "https://doi.org/10.1109/ASAP.1996.542821",
+      "record_id": "causal-idx-liq-03",
+      "solid_g0_digest_hex": "b2f301c045e9228fe64a644d4ba0f59f5eccacb9fae729addd9eb6e0cb37081d"
+    }
+  ],
+  "global_witness_works_count": 37,
+  "liquid_v2_2_scorecard": {
+    "all_liquid_gates_admitted": true,
+    "all_witness_dois_present": true,
+    "crates_total": 26,
+    "critical_pairs_tested": 16,
+    "derived_minimal_rank": 5,
+    "falsifiers": [
+      {
+        "detail": "rank=5, witnesses=37, liq_collisions=0, bpe_cosine_collisions=9",
+        "falsifier_id": "LIQL-F1",
+        "hypothesis": "Derived Lambda*(T, eps, O) is invariant over K={1,3,5,7,8,9,13,|W|} partitions with 100% DOI+URL witnesses",
+        "passed": true
+      },
+      {
+        "detail": "5-tier score round-trip verified; 1D shadow bloat 5.40x recorded",
+        "falsifier_id": "LIQL-F2",
+        "hypothesis": "Multi-tier score syntax eliminates 1D compensatory redundancy without d_H=1 collapse",
+        "passed": true
+      },
+      {
+        "detail": "64B LIQB1 roundtrip_exact=true",
+        "falsifier_id": "LIQL-F3",
+        "hypothesis": "LIQB1 lowers all 5 tiers into an exact 64-byte binary frame without ASCII text ABI",
+        "passed": true
+      },
+      {
+        "detail": "bijective_unbind_exact=true",
+        "falsifier_id": "LIQL-F4",
+        "hypothesis": "XOR+rotate role-filler binding preserves 0-bit logical erasure (0 k_B T ln 2)",
+        "passed": true
+      },
+      {
+        "detail": "v8=5000, v16=5000, v32=5000, v64=5000",
+        "falsifier_id": "LIQL-F5",
+        "hypothesis": "Elastic prefix viscosity scales 8..64 bits monotonically with graceful 1/N noise degradation",
+        "passed": true
+      },
+      {
+        "detail": "tension_refused=true, solid_admitted=true",
+        "falsifier_id": "LIQL-F6",
+        "hypothesis": "Paraconsistent (1,1) cross-channel tension blocks premature solid hallucination",
+        "passed": true
+      },
+      {
+        "detail": "lost_tiers=4",
+        "falsifier_id": "LIQL-F7",
+        "hypothesis": "1D projection explicitly accounts lost fluid channels and non-mixing energy class",
+        "passed": true
+      },
+      {
+        "detail": "ncl_hyst=true, sv_ok=true, idx_records=3",
+        "falsifier_id": "LIQL-F8",
+        "hypothesis": "Clockless NCL TH22 hysteresis, SystemVerilog RTL, and non-histogram causal index hold without meter mixing",
+        "passed": true
+      }
+    ],
+    "formula_id": "Lambda_star(T, eps, O) = min sum_a (w_a * I_erased_a * k_B T ln 2) s.t. d_eff >= ceil(log2(1/eps)) and H(S_ext) preserved",
+    "global_witness_works_count": 37,
+    "histogram_false_collisions": 9,
+    "liq_false_collisions": 0,
+    "liqb1_roundtrip_exact": true,
+    "ncl_clockless_hysteresis_verified": true,
+    "partition_invariant_all_counts": true,
+    "premature_crystallization_refused": true,
+    "rigid_1d_shadow_loss_captured": true,
+    "schema": "openie.ucb.liquid.v2.2",
+    "settled_crystallization_admitted": true,
+    "version": "2.2.0",
+    "viscosity_monotone_verified": true,
+    "xor_zero_erasure_reversible": true
+  },
+  "universal_channel_formula": {
+    "all_witnesses_have_doi_and_url": true,
+    "core_axis_mask_hex": "0x1f",
+    "derived_minimal_rank": 5,
+    "drop_axis_collisions_verified": 5,
+    "extension_mask_hex": "0x00",
+    "formula_id": "Lambda_star(T, eps, O) = min sum_a (w_a * I_erased_a * k_B T ln 2) s.t. d_eff >= ceil(log2(1/eps)) and H(S_ext) preserved",
+    "lean4_theorems_count": 8,
+    "lean4_theorems_file": "lean/UCB/Liquid.lean",
+    "partition_counts_tested": [
+      1,
+      3,
+      5,
+      7,
+      8,
+      9,
+      13,
+      37
+    ],
+    "partition_invariant_all_counts": true,
+    "variational_equation": "B*(Pi_1) = join_{w in W} nu(w) = B*(Pi_2) for any partition count K in {1, 3, 5, 7, 8, 9, 13, |W|}",
+    "witness_count": 37
+  }
+}

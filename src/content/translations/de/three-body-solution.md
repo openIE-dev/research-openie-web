@@ -26,16 +26,19 @@ complete: true
   <li>AST: Abstrakter Syntaxbaum</li>
   <li>BLAKE3: Kryptografische Hashfunktion BLAKE3</li>
   <li>BLC: Binärer Lambda-Kalkül</li>
+  <li>BOND: Kompositionelle BondWord-Schnittstellen-Falsifikatorenfamilie</li>
   <li>C2: Wohlfundiertes Schleifenvarianten- und Taktatom</li>
   <li>C4: Explizites Fast-Fail-Wächteratom</li>
   <li>C25: Digitaler Signalprozessor Texas Instruments TMS320C25</li>
-  <li>CAS: Atomare Compare-And-Swap-Koordination</li>
+  <li>CAS: Atomare Compare-And-Swap-Koordination und inhaltsadressierter Speicher (Content-Addressed Storage)</li>
+  <li>CDC: Änderungsdatenerfassung (Change-Data-Capture) und Taktdomänenübergang (Clock-Domain Crossing)</li>
   <li>CI: Konfidenzintervall</li>
   <li>CID: Inhaltsbezeichner (Content Identifier)</li>
   <li>CLBG: Computer Language Benchmarks Game</li>
   <li>CMOS: Komplementärer Metall-Oxid-Halbleiter</li>
   <li>CPU: Zentrale Verarbeitungseinheit</li>
   <li>DAG: Gerichteter azyklischer Graph</li>
+  <li>DBSP: Inkrementelle Sichtpflege mittels Database Stream Processor</li>
   <li>DC: Gleichstrom</li>
   <li>DFS: Tiefensuche (Depth-First Search)</li>
   <li>DOI: Digitaler Objektbezeichner (Digital Object Identifier)</li>
@@ -58,11 +61,13 @@ complete: true
   <li>G1: Granularität kanonisierter Konstruktnamen</li>
   <li>G2: Granularität des Konzeptlexikons</li>
   <li>G3: Granularität auf Schichtebene</li>
+  <li>G4: Beschränkter Verifikationsring vier</li>
   <li>GC: Automatische Speicherbereinigung (Garbage Collection)</li>
   <li>GEMM: Allgemeine Matrixmultiplikation (General Matrix Multiply)</li>
   <li>GF: Granularität struktureller Feldrollensignaturen</li>
   <li>HIL: Hardware-in-the-Loop</li>
   <li>HLDS: Übergeordnete Datenstruktur (High-Level Data Structure)</li>
+  <li>HMI: Mensch-Maschine-Schnittstelle (Human-Machine Interface)</li>
   <li>I1: Invariante des Footprint-Homomorphismus</li>
   <li>I2: Invariante schichtlokaler Schreibzugriffe</li>
   <li>I3: Invariante vollständiger Vermittlung</li>
@@ -83,6 +88,7 @@ complete: true
   <li>LUT: Nachschlagetabelle</li>
   <li>LUT6: Nachschlagetabelle mit sechs Eingängen</li>
   <li>M6: Atom für provenienzetikettierte Energiebelege</li>
+  <li>MCP: Model Context Protocol</li>
   <li>MCU: Mikrocontrollereinheit</li>
   <li>MDL: Minimale Beschreibungslänge</li>
   <li>MHz: Megahertz</li>
@@ -95,8 +101,10 @@ complete: true
   <li>NBER: National Bureau of Economic Research</li>
   <li>NEC: Nippon Electric Company</li>
   <li>OEIS: Online-Enzyklopädie der Zahlenfolgen</li>
+  <li>OLTP: Online-Transaktionsverarbeitung (Online Transaction Processing)</li>
   <li>OOPSLA: Konferenz Object-Oriented Programming, Systems, Languages, and Applications</li>
   <li>PACMPL: Proceedings of the ACM on Programming Languages</li>
+  <li>PG18: PostgreSQL 18</li>
   <li>PL: Programmiersprache</li>
   <li>PMIC: Integrierte Leistungsverwaltungsschaltung</li>
   <li>QMA: Quanten-Komplexitätsklasse Merlin-Arthur</li>
@@ -110,12 +118,14 @@ complete: true
   <li>S5: Atom für monotone Append-Only-Protokolle</li>
   <li>S6: Trägeratom für internen Ringzustand</li>
   <li>SDF: Synchroner Datenfluss (Synchronous Dataflow)</li>
+  <li>SF: Skalierungsfaktor (Scale Factor)</li>
   <li>SI: Internationales Einheitensystem</li>
   <li>SKI: Kombinatorkalkül über S, K, I</li>
   <li>SOS: Strukturelle operationelle Semantik</li>
   <li>SPRU011: Referenzhandbuch zur Entwicklungsunterstützung der Familie Texas Instruments TMS320</li>
   <li>SQL: Strukturierte Abfragesprache (Structured Query Language)</li>
   <li>SRAM: Statischer Speicher mit wahlfreiem Zugriff</li>
+  <li>SURF: Kompakter Bereichsfilter (Succinct Range Filter)</li>
   <li>SWE: Software Engineering</li>
   <li>TBP: Vorgängerfamilie von Falsifikatoren zum Dreikörperproblem</li>
   <li>TBS: Falsifikatorenfamilie zur Dreikörperlösung</li>
@@ -126,6 +136,8 @@ complete: true
   <li>TMS32020: Prozessor der zweiten Generation Texas Instruments TMS320</li>
   <li>TMS320C25: CMOS-Prozessor Texas Instruments TMS320C25</li>
   <li>TOPS: Tera-Operationen pro Sekunde</li>
+  <li>TPC: Transaction Processing Performance Council</li>
+  <li>TPS: Transaktionen pro Sekunde</li>
   <li>TS: TypeScript</li>
   <li>UCB: Universal Coding Basis</li>
   <li>V2: Atom zur expliziten Elimination von Summenvarianten</li>
@@ -137,7 +149,7 @@ complete: true
   <li>WCET: Maximale Ausführungszeit im ungünstigsten Fall</li>
 </ul>
 
-*Revision 9998f351, 2. Dezember 2026. Fortsetzung von [Das Streben nach AGI löst das Dreikörperproblem im Computing](/papers/three-body/).*
+*Überarbeitung 26f9f2a (Wave-15), 3. Dezember 2026. Fortsetzung von [Das Streben nach AGI löst das Dreikörperproblem im Computing](/papers/three-body/). Begleitrealisierungen: [Universal Coding Basis (`UCB v2.0.0 @ 26f9f2a`)](/papers/universal-coding-basis/) · [Studie #35 (`candidate L*_φ`)](/papers/ideal-language-derivation/) · [Geführtes Labor #23](/tutorials/?lab=lab-23-ucb-v2-0-threebody-arrive-lstar) · [Replikations-Kit #25](/replication/#ucb-v2-0-threebody-arrive-lstar) · [Commons Scholar `v93` (`/threebody`)](https://scholar.askdavidc.ai/threebody).*
 
 <div id="abstract" class="anchor-alias" aria-hidden="true"></div>
 
@@ -243,7 +255,7 @@ Den Pfad von `menschlicher Absicht → codierbarer Sprache → berechenbarer Fab
 
 ### 5.1 Kernvokabular als Ableitungsfunktion, nicht als Dogma
 
-Ein zentraler methodischer Befund unserer grammatikübergreifenden Kompressionsstudie (`411` eindeutige, deduplizierte Grammatiken über `263` von `270` benannten OpenIE-Einträgen, davon `n = 240` als allgemeine Programmiersprachen qualifiziert und `7` ohne öffentliche Tree-sitter-Grammatik: `Austral`, `Ezhil`, `Nadeshiko`, `Alusus`, `PARI/GP`, `FORM` und `Cadabra`, wovon `Austral`, `PARI/GP` und `FORM` über `Menhir`, `Bison` und `tree-sitter-form` aufgelöst werden) lautet, dass **das Oberflächenvokabular bei Vollabdeckung divergiert, während Kerne über Häufigkeitsschwellen sättigen**:
+Ein zentraler methodischer Befund unserer grammatikübergreifenden Kompressionsstudie (`411` eindeutige, deduplizierte Grammatiken, die anfänglich `263` von `270` benannten OpenIE-Einträgen mit `n = 240` allgemeinen Programmiersprachen abdeckten, woraufhin `ucb-arrive v1.9.0 @ ee516a5` sämtliche `7` fehlenden Konstellationsnamen, nämlich `Austral`, `Ezhil`, `Nadeshiko`, `Alusus`, `PARI/GP`, `FORM` und `Cadabra`, in einem reinen Append-Only-`prev_cid`-Ankunftsbuch auf `270 / 270` schloss und `ucb-threebody v2.0.0 @ 26f9f2a` die `#![no_std]`-vermessenen Grammatiken auf **`350` über `24` `#![no_std]`- und `#![forbid(unsafe_code)]`-Crates mit `0` `SemanticGenerator`-Residuen** in [`/data/threebody-v2-0-conformance.json`](/data/threebody-v2-0-conformance.json) und [`/data/ucb-v2-0-manifest.json`](/data/ucb-v2-0-manifest.json) ausbaute) lautet, dass **das Oberflächenvokabular bei Vollabdeckung divergiert, während Kerne über Häufigkeitsschwellen sättigen**:
 
 $$N_{\text{core}}(\theta, \gamma, \mathcal{S}) = \bigl|\{\, c \;:\; \text{df}_{\mathcal{S}}(c) \ge \theta \,\}\bigr|, \qquad N_{\text{cover}}(t, \gamma, n) \approx K_\gamma \cdot n^\beta \quad (\beta \approx 0.79\text{--}0.87).$$
 
@@ -257,18 +269,18 @@ Hierbei ist $\mathcal{S}$ die Grammatikstichprobe, $\gamma \in \{\text{G0}, \tex
 | `G2` Konzepte + offenes Residuum | `3,731` | `0.80` | `24` | `36 ± 0` | `48` | `2,048` | `282` |
 | `G3` semantische Schichten | `9` | `0.00` | `7` | `9` | `9` | `9` | `9` |
 
-Zwischen `65%` und `78%` aller rohen oder kanonisierten Oberflächenkonstrukte treten in nur einer einzigen Grammatik auf. Eine ungruppierte Oberflächenabdeckung von `100%` zu verlangen schafft ein bewegliches Ziel, das mit jeder neu eintreffenden Grammatik wie $n^\beta$ anwächst, wohingegen $N_{\text{core}}(\theta, \gamma, \mathcal{S})$ bereits ab $n \approx 25$ abflacht. Unter dieser Ableitungsfunktion ist **`131` kein Axiom**: Es ist der empirische Funktionswert von $N_{\text{core}}$ bei $\theta \approx 8.8\%$ auf deklarierten `G1`-Namen (`21` von `240` Grammatiken) und deckt sich zugleich mit `99%` gepoolter Konzeptnutzungsabdeckung ($N_{99} = 120\text{--}137$ auf `G2`) über `37` Sprachen hinweg, geparst auf *Rosetta Code* [22] und `60` fixierten Open-Source-Repositories, wobei eine einzelne Sprache im Median `90%` ihrer AST-Knoten für lediglich `25-26` Konstrukte aufwendet (`28-29` gepoolte Konzepte) und die deklarierten Top-`131` nur `63-66` Namen mit den genutzten Top-`131` teilen.
+Zwischen `65%` und `78%` aller rohen oder kanonisierten Oberflächenkonstrukte treten in nur einer einzigen Grammatik auf. Eine ungruppierte Oberflächenabdeckung von `100%` zu verlangen schafft ein bewegliches Ziel, das mit jeder neu eintreffenden Grammatik wie $n^\beta$ anwächst, wohingegen $N_{\text{core}}(\theta, \gamma, \mathcal{S})$ bereits ab $n \approx 25$ abflacht. Unter dieser Ableitungsfunktion ist **`131` kein Axiom**: Es ist der empirische Funktionswert von $N_{\text{core}}$ bei $\theta \approx 8.8\%$ auf deklarierten `G1`-Namen (`21` von `240` Grammatiken) und deckt sich zugleich mit `99%` gepoolter Konzeptnutzungsabdeckung ($N_{99} = 120\text{--}137$ auf `G2`) über `37` Sprachen hinweg, geparst auf *Rosetta Code* (`RosettaCodeData @ 1d475861` [22]) und `60` fixierten Open-Source-Repositories, wobei eine einzelne Sprache im Median `90%` ihrer AST-Knoten für lediglich `25-26` Konstrukte aufwendet (`28-29` gepoolte Konzepte) und die deklarierten Top-`131` nur `63-66` Namen mit den genutzten Top-`131` teilen. [Studie #35 (`/papers/ideal-language-derivation/`)](/papers/ideal-language-derivation/) macht diese Schichtung explizit, indem sie die `131` Oberflächennamen aus `census v1` (strikt als nachgelagerte Oberflächen-Abbildungstabelle beibehalten) von den `64` `N64`-`BondWord(u32)`-Compilergeneratoren und dem bodenindizierten abgeleiteten Kern **`candidate L*_φ`** (`count open`) trennt.
 
 <div id="52-the-64-atom-nucleus-port-and-effect-bonding-and-honest-residuals" class="anchor-alias" aria-hidden="true"></div>
 
 ### 5.2 Der 64-Atome-Kern, Port-und-Effekt-Bindung und ehrliche Residuen
 
-Unterhalb der Oberflächensyntax liegt die **Universal Coding Basis (`UCB` / `N64`)** ([`/papers/universal-coding-basis/`](/papers/universal-coding-basis/) [23]): `64` orthogonale semantische Generatoren, gegliedert über `8` Schichten der Informatik (`Value`, `Control`, `State`, `Relational`, `Concurrency`, `Capability`, `Interface`, `Verification`) und aufgespannt durch `24` kanonische Softwaremoleküle (`0` tote Atome). Sowohl der `131`-Konstrukte-Oberflächenkern als auch der semantische `64`-Atome-Kern werden hier strikt als **geprüfte Arbeitshypothesen** (`TBS-F4`) geführt, niemals als unantastbare Naturkonstanten.
+Unterhalb der Oberflächensyntax liegt die **Universal Coding Basis (`UCB v2.0.0 @ 26f9f2a` / `N64`)** ([`/papers/universal-coding-basis/`](/papers/universal-coding-basis/) [23]): `64` orthogonale semantische Generatoren, gegliedert über `8` Schichten der Informatik (`Value`, `Control`, `State`, `Relational`, `Concurrency`, `Capability`, `Interface`, `Verification`) und aufgespannt durch `24` kanonische Softwaremoleküle (`0` tote Atome) über **`24` `#![no_std]`- und `#![forbid(unsafe_code)]`-Crates** (`ucb-dreaming v1.7.0 @ d1e96a2`, `v1.8.0 @ 37af56b`, `ucb-arrive v1.9.0 @ ee516a5` und `ucb-threebody v2.0.0 @ 26f9f2a`) sowie **`350` vermessene Grammatiken**. Sowohl der `131`-Konstrukte-Oberflächenkern (`census v1`) als auch der semantische `64`-Atome-Kern werden hier strikt als **geprüfte Arbeitshypothesen** (`TBS-F4`) geführt, niemals als unantastbare Naturkonstanten.
 
 Zwei strukturelle Sicherungen halten diese Karte ehrlich:
 
-1. **Antwort auf die Relativität semantischer Ontologie (Turner &amp; Eden).** Turner und Eden [24, 25] zeigen, dass sich die Ontologie einer Programmiersprache verschiebt, je nachdem, ob man eine mengentheoretische denotationelle Semantik oder eine konstruktive typtheoretische Semantik zugrunde legt. Der `N64`-Kern löst diese Mehrdeutigkeit auf, indem er jedes Atom $a \in \{0, \dots, 63\}$ über ein konkretes operationelles `32`-Bit-**Schnittstellenwort** $\iota(a) = \langle \sigma, \text{in}, \text{out}, \text{rd}, \text{wr}, \text{ext}\rangle$ (`BondWord(u32)`) auf Kleinschritt-Zustandsübergängen [26] sowie vier kompositionelle Bindungen typisiert (Sequenz `;`, Bernstein-disjunkte Parallelität $\otimes$ [27], verschmolzener Einzelbesitzer-Träger $\&$ und Verifikationszeuge $\langle g \rangle$), entscheidbar in $O(|\text{term}|)$ Maskenoperationen ohne kombinatorische Aufzählung.
-2. **Messung ohne Zulassungsmauern.** Die Konstellation **misst; sie weist eintreffende Sprachen niemals ab und zensiert sie nicht**. In der Append-Only-Ankunftspipeline (`ucb-arrive`) wandert jeder Grammatikknotentyp, der nicht durch die invertierbare Konstrukt-zu-Term-Tabelle abgebildet wird, in eine **explizite, veröffentlichte Residualmenge**, statt stillschweigend in einen Sammelbehälter gefaltet zu werden, der eine tautologische `100%`-Abdeckung vortäuscht. Vollständigkeit heißt, dass nichts Wesentliches stillschweigend verworfen wurde.
+1. **Antwort auf die Relativität semantischer Ontologie (Turner &amp; Eden).** Turner und Eden [24, 25] zeigen, dass sich die Ontologie einer Programmiersprache verschiebt, je nachdem, ob man eine mengentheoretische denotationelle Semantik oder eine konstruktive typtheoretische Semantik zugrunde legt. Der `N64`-Kern löst diese Mehrdeutigkeit auf, indem er jedes Atom $a \in \{0, \dots, 63\}$ über ein konkretes operationelles `32`-Bit-**Schnittstellenwort** $\iota(a) = \langle \sigma, \text{in}, \text{out}, \text{rd}, \text{wr}, \text{ext}\rangle$ (`BondWord(u32)`, das alle `64` Wörter in `256 B` über `11` Sorten `Unit..Any` packt) auf Kleinschritt-Zustandsübergängen [26] sowie vier kompositionelle Bindungen typisiert (Sequenz `;`, Bernstein-disjunkte Parallelität $\otimes$ [27], verschmolzener Einzelbesitzer-Träger $\&$ und Verifikationszeuge $\langle g \rangle$), entscheidbar in $O(|\text{term}|)$ Maskenoperationen ohne kombinatorische Aufzählung, gestützt durch `4` axiomfreie Module in Lean `4.36.0` (`Bond`, `BondCert`, `Arrive`, `Necessity`), `144 / 144` (`100.0% >= 95%`, Clopper-Pearson `0.0206`) eliminierte `BOND-F3`-Bindungsmutanten und `144 / 144` `Landed(m, L)`-Rundreise-Akzeptanzbelege über `6` Sprachen hinweg (`BOND-F5`, [`/data/bonding-arrive-v1-9-conformance.json`](/data/bonding-arrive-v1-9-conformance.json)).
+2. **Messung ohne Zulassungsmauern.** Die Konstellation **misst; sie weist eintreffende Sprachen niemals ab und zensiert sie nicht**. In der Append-Only-Ankunftspipeline (`ucb-arrive v1.9.0 @ ee516a5`) wandert jeder Grammatikknotentyp, der nicht durch die invertierbare Konstrukt-zu-Term-Tabelle abgebildet wird, in eine **explizite, veröffentlichte Residualmenge**, statt stillschweigend in einen Sammelbehälter gefaltet zu werden, der eine tautologische `100%`-Abdeckung vortäuscht. Vollständigkeit heißt, dass nichts Wesentliches stillschweigend verworfen wurde.
 
 <div id="6-expressiveness-efficacy-and-redundancy-as-measuring-tools" class="anchor-alias" aria-hidden="true"></div>
 
@@ -302,8 +314,8 @@ normiert pro nicht-fungibler **Bedeutungseinheit** $M(t)$ (der kanonischen Konst
 
 Wendet man die explizite redaktionelle Linse $E(L) \ge 0.50 \land \rho(L, f) \le 4.0$ ($F \ge 0.25$) auf die `40`-Sprachen-Kohorte des Computer Language Benchmarks Game (`CLBG`) von Pereira et al. [30] (`Haswell i5-4460`, `RAPL` CPU + DRAM) an, zeigen sich sowohl eine scharfe Trennung als auch eine Aggregationssensitivität, die transparent benannt werden muss:
 
-- **Suiten-Gesamttabelle (arithmetische Energiesumme nach `Pereira 2021`, Tabelle 4):** Wählt **`21` Sprachen** aus, nämlich `14` direkt vermessene (`C` $\rho = 1.00$ bei $2.02 \times 10^{22}$ $E_L$/Aufgabe, `Rust` $1.03$, `C++` $1.34$, `Ada` $1.70$, `Java` $1.98$, `Pascal` $2.14$, `Common Lisp` $2.27$, `OCaml` $2.40$, `Fortran` $2.52$, `Swift` $2.79$, `Haskell` $3.10$, `C#` $3.14$, `Go` $3.23$, `Dart` $3.83$) zuzüglich `7` vorläufiger, als `needs_measurement` gekennzeichneter Aufnahmen (`D`, `Nim`, `Scala`, `Kotlin`, `Zig`, `Clojure`, `Julia`), während `F#` ($4.13$), `JavaScript` ($4.45$), `Racket` ($7.91$), `TypeScript` ($21.50$), `PHP` ($29.30$), `Erlang` ($42.23$), `Ruby` ($69.91$), `Python` ($75.88$) und `Perl` ($79.58$) zurückgestuft werden.
-- **Sensitivität des geometrischen Mittels auf Rohprotokollen [31]:** Berechnet man geometrische Mittelwerte über die rohen aufgabenbezogenen `RAPL`-Protokolle neu (`6-10` Aufgaben unter Ausschluss von Zählerüberläufen, damit kein einzelner schwerer Benchmark dominiert), werden **`23` Sprachen** ausgewählt: `F#` ($4.13 \to 2.67$), `JavaScript` ($4.45 \to 3.26$) und `TypeScript` ($21.50 \to 3.74$ über `6` Aufgaben) fallen unter $\rho = 4.0$, während `Dart` auf $4.48$ steigt und `Haskell`, `JavaScript`, `TypeScript` sowie `Dart` genau auf der Leave-one-task-out-Grenze liegen.
+- **Suiten-Gesamttabelle (arithmetische Energiesumme nach `Pereira 2021`, Tabelle 4, `selected21`):** Wählt **`21` Sprachen** aus, nämlich `14` direkt vermessene (`C` $\rho = 1.00$ bei $2.02 \times 10^{22}$ $E_L$/Aufgabe, `Rust` $1.03$, `C++` $1.34$, `Ada` $1.70$, `Java` $1.98$, `Pascal` $2.14$, `Common Lisp` $2.27$, `OCaml` $2.40$, `Fortran` $2.52$, `Swift` $2.79$, `Haskell` $3.10$, `C#` $3.14$, `Go` $3.23$, `Dart` $3.83$) zuzüglich `7` vorläufiger, als `needs_measurement` gekennzeichneter Aufnahmen (`D`, `Nim`, `Scala`, `Kotlin`, `Zig`, `Clojure`, `Julia`), während `F#` ($4.13$), `JavaScript` ($4.45$), `Racket` ($7.91$), `TypeScript` ($21.50$), `PHP` ($29.30$), `Erlang` ($42.23$), `Ruby` ($69.91$), `Python` ($75.88$) und `Perl` ($79.58$) zurückgestuft werden.
+- **Sensitivität des geometrischen Mittels auf Rohprotokollen (`selected23` in `ucb-threebody`, [`/data/landauer-v3-40.jsonl`](/data/landauer-v3-40.jsonl)) [31]:** Berechnet man geometrische Mittelwerte nach Fleming-Wallace über die rohen aufgabenbezogenen `RAPL`-Protokolle aus `greensoftwarelab/Energy-Languages @ 1356528` neu (`6-10` Aufgaben unter Ausschluss von Zählerüberläufen, damit kein einzelner schwerer Benchmark dominiert), werden **`23` Sprachen** (`selected23`) ausgewählt: `F#` ($4.13 \to 2.67$), `JavaScript` ($4.45 \to 3.26$) und `TypeScript` ($21.50 \to 3.74$ über `6` Aufgaben) fallen unter $\rho = 4.0$, während `Dart` auf $4.48$ steigt und `Haskell`, `JavaScript`, `TypeScript` sowie `Dart` genau auf der Leave-one-task-out-Grenze liegen.
 - **Laufzeit- und Toolchain-Vorbehalt:** Wie van Kempen et al. [32] in kontrollierten Nachanalysen zeigen, folgen energetische Unterschiede zwischen Sprachen weitgehend der Laufzeitumgebung, dem Speicherverkehr und Implementierungsentscheidungen statt isolierten Syntaxetiketten; imputierte Nachbarsprachen dürfen niemals mit direkten `RAPL`- oder Gleichstrom-Shunt-Messungen vermischt werden.
 
 <div id="63-redundancy-rl-shannon-and-kolmogorov-proxies" class="anchor-alias" aria-hidden="true"></div>
@@ -378,7 +390,7 @@ Um Definition 1 ohne erfundene Planzahlen zu demonstrieren, verfolgen wir eine a
 
 - **Durchlaufeingang ($s_k$):** Eine eingehende Spezifikation trifft als ungesehene Residualaufgabe ein (kalte `RepoFormJepa`-Synthese an physischen Gleichstrom-Schienen-Shunts `TI INA3221` auf NVIDIA Jetson AGX Thor: **`0.357 J` dynamisches Netto-`measured_j`**, `3.619 J` brutto; oder bei einem `8`-Thread-Datenfluss-Ablaufplan über `167.77M` Elemente auf `R5`, bei dem `LLM`-Basislinienpläne das `5.705×`-Fache an `TI INA238`-`measured_j` verbrauchen, während vier höher bewertete Kandidatenpläne Shared-Memory-Races oder Bankkonflikt-Gefahren bergen [43]).
 - **Drei-Schnittstellen-Prüfung:** (i) *Intent-Sprache:* Kandidatenprogramme werden auf bezeichnerfreie De-Bruijn-`Form`en reduziert (`0.0` Alpha-Umbenennungsdrift über Rust, Python und C hinweg) und gegen `EARS`-Ein-/Ausgabesonden geprüft; (ii) *Sprache-Fabric:* Die statischen `R1-R5`-Analysatoren in `ucb-fabric` weisen sämtliche `4 / 4` gefährlichen, hoch bewerteten Ablaufpläne vor der Ausführung ab [43]; (iii) *Hardware-Mathematik:* Das überlebende verifizierte Artefakt wird per `BLAKE3` inhaltsadressiert und in zeitkonstante `G0`- / `VAULT16`-`LUT6`-`SRAM`-Plätze abgesenkt, statt im autoregressiven Token-Raum zu verbleiben [39, 41].
-- **Durchlaufausgang ($s_{k+1}$):** Ungeprüfte Schnittstellengefahren auf dem zugelassenen Pfad sinken auf `0` (`4 / 4` Race-/Konfliktkandidaten abgewiesen); die Nachschlage- und Routingzelle des Periodischen Stacks wird direkt genutzt (`64.00 KB` großer `VAULT16`-`Beneš-LUT6`-`SRAM`-Tresor mit Replay von `1,464 / 1,464` kristallisierten Störfällen [41]); und die wiederkehrende Ausführungsenergie auf exakt derselben `TI INA3221`-Schiene des Jetson AGX Thor fällt von **`0.357 J` auf `9.17 nJ` dynamisches Netto-`measured_j`** (`0.164 µJ` brutto, eine **dynamische `measured_j`-Reduktion um den Faktor `38.9M×`** am selben Messgerät, während `TI INA3221`, die `12.226 J` Ablaufplan-`measured_j` auf `TI INA238`, Host-`RAPL`-`reported_j` und analytisches `est_j` strikt unvermischt bleiben). Jeder nachfolgende Aufrufer erbt den verifizierten Beleg in $O(1)$.
+- **Durchlaufausgang ($s_{k+1}$):** Ungeprüfte Schnittstellengefahren auf dem zugelassenen Pfad sinken auf `0` (`4 / 4` Race-/Konfliktkandidaten abgewiesen); die Nachschlage- und Routingzelle des Periodischen Stacks wird direkt genutzt (`64.00 KB` großer `VAULT16`-`Beneš-LUT6`-`SRAM`-Tresor mit Replay von `1,464 / 1,464` kristallisierten Störfällen [41]); und die wiederkehrende Ausführungsenergie auf exakt derselben `TI INA3221`-Schiene des Jetson AGX Thor fällt von **`0.357 J` auf `9.17 nJ` dynamisches Netto-`measured_j`** (`0.164 µJ` brutto, eine **dynamische `measured_j`-Reduktion um den Faktor `38.9M×`** am selben Messgerät, während `TI INA3221`, die `12.226 J` Ablaufplan-`measured_j` auf `TI INA238`, Host-`RAPL`-`reported_j` und analytisches `est_j` strikt unvermischt bleiben). Jeder nachfolgende Aufrufer erbt den verifizierten Beleg in $O(1)$. Alle sechs Falsifikatoren (`TBS-F1..TBS-F6`), die Schichtung des Makro-Ausdruckskraftkerns nach Felleisen [34] sowie die Landauer-`v3`-Tabellen `selected21`/`selected23` werden in `ucb-threebody` deterministisch ausgeführt (`UCB v2.0.0 @ 26f9f2a`, [`/data/threebody-v2-0-conformance.json`](/data/threebody-v2-0-conformance.json), [Geführtes Labor #23](/tutorials/?lab=lab-23-ucb-v2-0-threebody-arrive-lstar), [Replikations-Kit #25](/replication/#ucb-v2-0-threebody-arrive-lstar)) und live über `Commons Scholar v93` (`v0.67.0 @ 3ac6b9b`, `78` Werkzeuge für das Model Context Protocol (`MCP`), [`https://scholar.askdavidc.ai/threebody`](https://scholar.askdavidc.ai/threebody)), `JouleDB v0.40.0` (`@ 0ecbd2c`, `132` `MCP`-Werkzeuge, `67`-Format-`CAS`, Succinct Range Filter (`SURF` / `SuRF`), `FastLanes-1024`, `3`-Tabellen-`CDC`-`DBSP`, `298.9 ms` auf `TPC`-H `SF = 1.0` & `1.34×` auf `SF = 10.0`, `8 / 8` `PG18`-`OLTP` bei `20.9k TPS`), `MathGround v82.0.0` (`@ 741afa4`, `HMI` `10.6`, `512` `MCP`-Werkzeuge, `1,032` Säulen, `356` Wellen, `81` Tore, `570` Sechs-Kernel-Beweise in Lean `4.36.0`) und `Wateringhole v0.91.0` (`@ 320bea83`, `221` Werkzeuge, `204` `MCP`-Werkzeuge, `102` Apps) bereitgestellt.
 
 <div id="9-conclusion" class="anchor-alias" aria-hidden="true"></div>
 
@@ -418,36 +430,36 @@ Vier offene Grundlagenfragen begleiten diese Falsifikatoren für die laufende Fo
 <li>J.-L. Lions et al., <i>Ariane 5: Flight 501 Failure, Report by the Inquiry Board</i>, Paris, 19 July 1996. <a href="https://esamultimedia.esa.int/docs/esa-x-1819eng.pdf">https://esamultimedia.esa.int/docs/esa-x-1819eng.pdf</a></li>
 <li>H. Wright, "Hyrum's Law," in T. Winters, T. Manshreck, and H. Wright (eds.), <i>Software Engineering at Google</i>, O'Reilly, 2020, ch. 1 and ch. 8. <a href="https://www.hyrumslaw.com/">https://www.hyrumslaw.com/</a></li>
 <li>J. Spolsky, "The Law of Leaky Abstractions," <i>Joel on Software</i>, 11 November 2002. <a href="https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/">https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/</a></li>
-<li>P. Zave and M. Jackson, "Four dark corners of requirements engineering," <i>ACM Transactions on Software Engineering and Methodology</i> 6(1), pp. 1–30, 1997. doi:<a href="https://doi.org/10.1145/237432.237434">10.1145/237432.237434</a></li>
-<li>M. E. Conway, "How do committees invent?," <i>Datamation</i> 14(4), pp. 28–31, April 1968.</li>
-<li>D. L. Parnas, "On the criteria to be used in decomposing systems into modules," <i>Communications of the ACM</i> 15(12), pp. 1053–1058, 1972. doi:<a href="https://doi.org/10.1145/361598.361623">10.1145/361598.361623</a></li>
-<li>H. Poincaré, "Sur le problème des trois corps et les équations de la dynamique," <i>Acta Mathematica</i> 13, pp. 1–270, 1890.</li>
+<li>P. Zave and M. Jackson, "Four dark corners of requirements engineering," <i>ACM Transactions on Software Engineering and Methodology</i> 6(1), pp. 1-30, 1997. doi:<a href="https://doi.org/10.1145/237432.237434">10.1145/237432.237434</a></li>
+<li>M. E. Conway, "How do committees invent?," <i>Datamation</i> 14(4), pp. 28-31, April 1968.</li>
+<li>D. L. Parnas, "On the criteria to be used in decomposing systems into modules," <i>Communications of the ACM</i> 15(12), pp. 1053-1058, 1972. doi:<a href="https://doi.org/10.1145/361598.361623">10.1145/361598.361623</a></li>
+<li>H. Poincaré, "Sur le problème des trois corps et les équations de la dynamique," <i>Acta Mathematica</i> 13, pp. 1-270, 1890.</li>
 <li>J. Barrow-Green, <i>Poincaré and the Three Body Problem</i>, History of Mathematics, vol. 11, American Mathematical Society, 1997.</li>
-<li>S. Hooker, "The hardware lottery," <i>Communications of the ACM</i> 64(12), pp. 58–65, 2021. doi:<a href="https://doi.org/10.1145/3467017">10.1145/3467017</a></li>
-<li>C. E. Shannon, "A mathematical theory of communication," <i>Bell System Technical Journal</i> 27(3), pp. 379–423 and 27(4), pp. 623–656, 1948. doi:<a href="https://doi.org/10.1002/j.1538-7305.1948.tb01338.x">10.1002/j.1538-7305.1948.tb01338.x</a></li>
-<li>R. Landauer, "Irreversibility and heat generation in the computing process," <i>IBM Journal of Research and Development</i> 5(3), pp. 183–191, 1961. doi:<a href="https://doi.org/10.1147/rd.53.0183">10.1147/rd.53.0183</a></li>
-<li>A. Bérut, A. Arakelyan, A. Petrosyan, S. Ciliberto, R. Dillenschneider, and E. Lutz, "Experimental verification of Landauer's principle linking information and thermodynamics," <i>Nature</i> 483, pp. 187–189, 2012. doi:<a href="https://doi.org/10.1038/nature10872">10.1038/nature10872</a></li>
+<li>S. Hooker, "The hardware lottery," <i>Communications of the ACM</i> 64(12), pp. 58-65, 2021. doi:<a href="https://doi.org/10.1145/3467017">10.1145/3467017</a></li>
+<li>C. E. Shannon, "A mathematical theory of communication," <i>Bell System Technical Journal</i> 27(3), pp. 379-423 and 27(4), pp. 623-656, 1948. doi:<a href="https://doi.org/10.1002/j.1538-7305.1948.tb01338.x">10.1002/j.1538-7305.1948.tb01338.x</a></li>
+<li>R. Landauer, "Irreversibility and heat generation in the computing process," <i>IBM Journal of Research and Development</i> 5(3), pp. 183-191, 1961. doi:<a href="https://doi.org/10.1147/rd.53.0183">10.1147/rd.53.0183</a></li>
+<li>A. Bérut, A. Arakelyan, A. Petrosyan, S. Ciliberto, R. Dillenschneider, and E. Lutz, "Experimental verification of Landauer's principle linking information and thermodynamics," <i>Nature</i> 483, pp. 187-189, 2012. doi:<a href="https://doi.org/10.1038/nature10872">10.1038/nature10872</a></li>
 <li>Open Interface Engineering, "The Communication Tool Avalanche: Biophysical Thresholds, Attested Multi-Agent Orchestration, and Physical Shunt Telemetry," 2026 (45 Lean 4.36.0 theorems in <code>openie-research-experiments/communication-avalanche/{QuorumRatchet,OrchestrationFlow,EnzymaticSynthesis}.lean</code>). <a href="/papers/communication-avalanche/">/papers/communication-avalanche/</a></li>
 <li>Open Interface Engineering, "Reality Code Engine (RCE): Deterministic Total Step Forms and Verified Replay," 2026. <a href="/papers/rce/">/papers/rce/</a></li>
-<li>S. Legg and M. Hutter, "Universal intelligence: A definition of machine intelligence," <i>Minds and Machines</i> 17(4), pp. 391–444, 2007. doi:<a href="https://doi.org/10.1007/s11023-007-9079-x">10.1007/s11023-007-9079-x</a></li>
+<li>S. Legg and M. Hutter, "Universal intelligence: A definition of machine intelligence," <i>Minds and Machines</i> 17(4), pp. 391-444, 2007. doi:<a href="https://doi.org/10.1007/s11023-007-9079-x">10.1007/s11023-007-9079-x</a></li>
 <li>M. R. Morris et al., "Position: Levels of AGI for operationalizing progress on the path to AGI," <i>Proceedings of the 41st International Conference on Machine Learning</i>, PMLR 235, 2024. <a href="https://arxiv.org/abs/2311.02462">https://arxiv.org/abs/2311.02462</a></li>
 <li>RISC-V International, <i>The RISC-V Instruction Set Manual, Volume I: Unprivileged Architecture</i>, ratified specification, 2024. <a href="https://riscv.org/technical/specifications/">https://riscv.org/technical/specifications/</a></li>
-<li>M. McLoughlin, A. Sheng, C. Fallin, B. Parno, F. Brown, and A. VanHattum, "Scaling instruction-selection verification against authoritative ISA semantics," <i>Proceedings of the ACM on Programming Languages</i> 9(OOPSLA2), Article 418, pp. 4064–4090, 2025. doi:<a href="https://doi.org/10.1145/3764383">10.1145/3764383</a></li>
+<li>M. McLoughlin, A. Sheng, C. Fallin, B. Parno, F. Brown, and A. VanHattum, "Scaling instruction-selection verification against authoritative ISA semantics," <i>Proceedings of the ACM on Programming Languages</i> 9(OOPSLA2), Article 418, pp. 4064-4090, 2025. doi:<a href="https://doi.org/10.1145/3764383">10.1145/3764383</a></li>
 <li>A. Cockburn, "Hexagonal architecture," Alistair Cockburn practitioner article, 2005. <a href="https://alistair.cockburn.us/hexagonal-architecture/">https://alistair.cockburn.us/hexagonal-architecture/</a></li>
-<li>S. Nanz and C. A. Furia, "A comparative study of programming languages in Rosetta Code," <i>Proceedings of the 37th International Conference on Software Engineering (ICSE)</i>, pp. 778–788, 2015. <a href="https://arxiv.org/abs/1409.0252">https://arxiv.org/abs/1409.0252</a></li>
-<li>Open Interface Engineering, "The 64-Element Minimum Basis Nucleus (N64) and Neutral Deterministic Design Control Plane (Lux)," 2026. <a href="/papers/universal-coding-basis/">/papers/universal-coding-basis/</a></li>
-<li>R. Turner and A. H. Eden, "Towards a programming language ontology," in G. Dodig-Crnkovic and S. Stuart (eds.), <i>Computation, Information, Cognition: The Nexus and the Liminal</i>, Cambridge Scholars Publishing, pp. 147–159, 2007. <a href="https://eden-study.org/pubs/2007ontology/">https://eden-study.org/pubs/2007ontology/</a></li>
-<li>A. H. Eden and R. Turner, "Problems in the ontology of computer programs," <i>Applied Ontology</i> 2(1), pp. 13–36, 2007. doi:<a href="https://doi.org/10.3233/APO-2007-026">10.3233/APO-2007-026</a></li>
-<li>G. D. Plotkin, "A structural approach to operational semantics," <i>The Journal of Logic and Algebraic Programming</i> 60–61, pp. 17–139, 2004 (original Aarhus technical report DAIMI FN-19, 1981). doi:<a href="https://doi.org/10.1016/j.jlap.2004.05.001">10.1016/j.jlap.2004.05.001</a></li>
-<li>A. J. Bernstein, "Analysis of programs for parallel processing," <i>IEEE Transactions on Electronic Computers</i> EC-15(5), pp. 757–763, 1966. doi:<a href="https://doi.org/10.1109/PGEC.1966.264565">10.1109/PGEC.1966.264565</a></li>
+<li>S. Nanz and C. A. Furia, "A comparative study of programming languages in Rosetta Code," <i>Proceedings of the 37th International Conference on Software Engineering (ICSE)</i>, pp. 778-788, 2015. <a href="https://arxiv.org/abs/1409.0252">https://arxiv.org/abs/1409.0252</a></li>
+<li>Open Interface Engineering, "The Universal Coding Basis: An Orthogonal 64-Element Computational Nucleus and Deterministic Design Gate for Software Automation (<code>UCB v2.0.0 @ 26f9f2a</code>, <code>24</code> <code>#![no_std]</code> crates, <code>350</code> measured grammars, <code>ucb-arrive</code> <code>BondWord(u32)</code>, and <code>ucb-threebody</code> <code>selected23</code>)," 2026. <a href="/papers/universal-coding-basis/">/papers/universal-coding-basis/</a> · <a href="/papers/ideal-language-derivation/">/papers/ideal-language-derivation/</a> · <a href="/tutorials/?lab=lab-23-ucb-v2-0-threebody-arrive-lstar">Guided Lab #23</a> · <a href="/replication/#ucb-v2-0-threebody-arrive-lstar">Replication Kit #25</a> · <a href="https://scholar.askdavidc.ai/threebody">https://scholar.askdavidc.ai/threebody</a></li>
+<li>R. Turner and A. H. Eden, "Towards a programming language ontology," in G. Dodig-Crnkovic and S. Stuart (eds.), <i>Computation, Information, Cognition: The Nexus and the Liminal</i>, Cambridge Scholars Publishing, pp. 147-159, 2007. <a href="https://eden-study.org/pubs/2007ontology/">https://eden-study.org/pubs/2007ontology/</a></li>
+<li>A. H. Eden and R. Turner, "Problems in the ontology of computer programs," <i>Applied Ontology</i> 2(1), pp. 13-36, 2007. doi:<a href="https://doi.org/10.3233/APO-2007-026">10.3233/APO-2007-026</a></li>
+<li>G. D. Plotkin, "A structural approach to operational semantics," <i>The Journal of Logic and Algebraic Programming</i> 60-61, pp. 17-139, 2004 (original Aarhus technical report DAIMI FN-19, 1981). doi:<a href="https://doi.org/10.1016/j.jlap.2004.05.001">10.1016/j.jlap.2004.05.001</a></li>
+<li>A. J. Bernstein, "Analysis of programs for parallel processing," <i>IEEE Transactions on Electronic Computers</i> EC-15(5), pp. 757-763, 1966. doi:<a href="https://doi.org/10.1109/PGEC.1966.264565">10.1109/PGEC.1966.264565</a></li>
 <li>S. Dago and L. Bellon, "Shifting erasure cost below the Landauer bound with a demon-biased thermal bath," <i>Physical Review Letters</i> 137(14), 147101, 2026. doi:<a href="https://doi.org/10.1103/rw6w-bskc">10.1103/rw6w-bskc</a></li>
 <li>T. Shimizu, K. Chida, G. Yamahata, and K. Nishiguchi, "Thermodynamic constraints in dynamic random-access memory cells: Experimental verification of energy efficiency limits in information erasure," <i>Physical Review Letters</i> 136(11), 117103, 2026. doi:<a href="https://doi.org/10.1103/1sgm-dhys">10.1103/1sgm-dhys</a></li>
 <li>R. Pereira, M. Couto, F. Ribeiro, R. Rua, J. Cunha, J. P. Fernandes, and J. Saraiva, "Ranking programming languages by energy efficiency," <i>Science of Computer Programming</i> 205, 102609, 2021. doi:<a href="https://doi.org/10.1016/j.scico.2021.102609">10.1016/j.scico.2021.102609</a></li>
-<li>P. J. Fleming and J. J. Wallace, "How not to lie with statistics: The correct way to summarize benchmark results," <i>Communications of the ACM</i> 29(3), pp. 218–221, 1986. doi:<a href="https://doi.org/10.1145/5666.5673">10.1145/5666.5673</a></li>
+<li>P. J. Fleming and J. J. Wallace, "How not to lie with statistics: The correct way to summarize benchmark results," <i>Communications of the ACM</i> 29(3), pp. 218-221, 1986. doi:<a href="https://doi.org/10.1145/5666.5673">10.1145/5666.5673</a></li>
 <li>N. van Kempen, H. Kwon, D. T. Nguyen, and E. D. Berger, "It's not easy being green: On the energy efficiency of programming languages," <i>Proceedings of the IEEE/ACM International Conference on Automated Software Engineering (ASE)</i>, 2025. doi:<a href="https://doi.org/10.1109/ASE63991.2025.00131">10.1109/ASE63991.2025.00131</a></li>
-<li>C. Böhm and G. Jacopini, "Flow diagrams, Turing machines and languages with only two formation rules," <i>Communications of the ACM</i> 9(5), pp. 366–371, 1966. doi:<a href="https://doi.org/10.1145/355592.365646">10.1145/355592.365646</a></li>
-<li>M. Felleisen, "On the expressive power of programming languages," <i>Science of Computer Programming</i> 17(1–3), pp. 35–75, 1991. doi:<a href="https://doi.org/10.1016/0167-6423(91)90036-W">10.1016/0167-6423(91)90036-W</a></li>
-<li>J. A. S. Angus and M. T. Whitaker, "Parameter extraction using the Winograd Fourier transform," <i>Proceedings of the European Conference on Speech Technology (ECST)</i>, Edinburgh, pp. 1144–1147, 1987. doi:<a href="https://doi.org/10.21437/ECST.1987-59">10.21437/ECST.1987-59</a></li>
+<li>C. Böhm and G. Jacopini, "Flow diagrams, Turing machines and languages with only two formation rules," <i>Communications of the ACM</i> 9(5), pp. 366-371, 1966. doi:<a href="https://doi.org/10.1145/355592.365646">10.1145/355592.365646</a></li>
+<li>M. Felleisen, "On the expressive power of programming languages," <i>Science of Computer Programming</i> 17(1-3), pp. 35-75, 1991. doi:<a href="https://doi.org/10.1016/0167-6423(91)90036-W">10.1016/0167-6423(91)90036-W</a></li>
+<li>J. A. S. Angus and M. T. Whitaker, "Parameter extraction using the Winograd Fourier transform," <i>Proceedings of the European Conference on Speech Technology (ECST)</i>, Edinburgh, pp. 1144-1147, 1987. doi:<a href="https://doi.org/10.21437/ECST.1987-59">10.21437/ECST.1987-59</a></li>
 <li>R. H. Cushman, "EDN product showcase: ICs and semiconductors," <i>EDN</i>, 16 July 1982 (online publisher reprint; print page unverified). <a href="https://www.edn.com/edn-product-showcase-ics-and-semiconductors/">https://www.edn.com/edn-product-showcase-ics-and-semiconductors/</a></li>
 <li>Texas Instruments, <i>TMS320 Family Development Support Reference Guide (SPRU011)</i>, Table 2-3, p. 2-13, 1986. <a href="https://bitsavers.org/components/ti/TMS320xx/tools/TI_TMS320_Development_Support_Reference_Guide_1986.pdf">https://bitsavers.org/components/ti/TMS320xx/tools/TI_TMS320_Development_Support_Reference_Guide_1986.pdf</a></li>
 <li>N. Fridman, I. Keren, A. Noah, Y. Zur, M. E. Huber, N. Katz, R. Willa, H. Steinberg, and Y. Anahory, "Approaching Landauer's limit in a single superconducting vortex memory bit," <i>Nature Communications</i> 17, 11101, 2026. doi:<a href="https://doi.org/10.1038/s41467-026-77988-x">10.1038/s41467-026-77988-x</a></li>

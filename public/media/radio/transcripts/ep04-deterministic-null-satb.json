@@ -330,8 +330,8 @@
   ],
   "canonical_id": "art:radio:ep04-deterministic-null-satb:c85c7f3749da4638",
   "wai_envelope_url": "/media/radio/wai/ep04-deterministic-null-satb.wai",
-  "wai_content_blake3": "3779241947599c37a62c6d8199096dc510c264c3ec600bd954ae901707e02b54",
-  "wai_sha256": "53809452503a35cc7bb1bd4c52a0d9639451b1dee88e21154162ff713b399178",
-  "wai_byte_length": 5227,
+  "wai_content_blake3": "f105b2595db1a17263e8e9dd967f5f53384920c1d666b64fcb2541ab94494e67",
+  "wai_sha256": "78560e760cd2d3b7cfb90a2520eb9e7106abac966c82f394bc9f5a0c4c7ddb97",
+  "wai_byte_length": 5326,
   "commons_citation_url": "https://scholar.askdavidc.ai/idea?id=4da0da5a6dc1f0cc"
 }

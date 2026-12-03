@@ -654,6 +654,69 @@ cd openie-research-experiments
 ./kits/waios-mosaic-cascade/run_kit.sh
 ./kits/planetary-media-joule/run_kit.sh`,
   },
+  {
+    id: 'ucb-v2-0-threebody-arrive-lstar',
+    name: 'Kit #25 · UCB v2.0.0 (@ 26f9f2a, 24 Crates, 350 Grammars: ucb-threebody, ucb-arrive, BondWord(u32), Landauer v3 selected23 & Study #35 candidate L*_φ Wave-1 S1/S10/S11/S16/S21)',
+    substrate: 'all',
+    evidence: 'measured_j · reported_j · est_j · unmetered · v2.0.0 @ 26f9f2a · BLAKE3 9536eec2…',
+    repo: 'https://github.com/openIE-dev/universal-coding-basis',
+    paper: '/papers/ideal-language-derivation/',
+    sheet: '/sourcesheets/universal-coding-basis/',
+    bridge: 'https://scholar.askdavidc.ai/threebody',
+    tutorial: '/tutorials/?lab=lab-23-ucb-v2-0-threebody-arrive-lstar',
+    tutorialLabel: 'Interactive Lab #23 →',
+    dataLinks: [
+      { label: 'Study #34 Three-Body Solution →', href: '/papers/three-body-solution/' },
+      { label: 'Universal Coding Basis Paper →', href: '/papers/universal-coding-basis/' },
+      { label: 'ucb-v2-0-manifest.json ↗', href: '/data/ucb-v2-0-manifest.json' },
+      { label: 'threebody-v2-0-conformance.json ↗', href: '/data/threebody-v2-0-conformance.json' },
+      { label: 'bonding-arrive-v1-9-conformance.json ↗', href: '/data/bonding-arrive-v1-9-conformance.json' },
+      { label: 'landauer-v3-40.jsonl ↗', href: '/data/landauer-v3-40.jsonl' },
+      { label: 'lstar/manifest.json ↗', href: '/data/lstar/manifest.json' },
+    ],
+    plainSummary:
+      'Verifies openIE-dev/universal-coding-basis v2.0.0 (@ 26f9f2a, 24 #![no_std] #![forbid(unsafe_code)] crates, 350 measured grammars with 0 explicit residuals, 24/24 Open Standards; /data/ucb-v2-0-manifest.json SHA-256 3b5d5377…) alongside Studies #34 & #35: (1) ucb-threebody (/data/threebody-v2-0-conformance.json BLAKE3 9536eec2…, SHA-256 497504ec… & /data/landauer-v3-40.jsonl BLAKE3 71aeb3cd…) restating Pereira Table-4 arithmetic means (selected21) as Fleming–Wallace raw-log geometric means across 40 languages (Class A=24, B=1, C=14, D=1 -> selected23: promoting F# 2.67, JavaScript 3.26, TypeScript 3.74; demoting Dart 4.48; boundary-sensitive {Haskell, JavaScript, TypeScript, Dart}), checking all 6 Three-Body ratchet falsifiers TBS-F1..TBS-F6 across the 265/34/232 Periodic Stack (357,259 µJ -> 9.17 nJ G0 reuse, 440 ms 8088 -> 217 µs TMS320C25 FFT, 28.98 nJ Tier-6 LUT), 37-language Rosetta (@ 1d475861) usage-weighted N_core (17–19 G1, 14–16 G2), Felleisen BondWord(u32) macro kernel, perm-codes CSS APM-128 d=6 + Pelagos, Weyl/OTOC/Glynn, picture-dct/2, SuRF LOUDS 0-FN filter, and 16 Three-Body grammars (/data/threebody-grammars-16.jsonl BLAKE3 f8d45e1b…); (2) ucb-arrive & BondWord(u32) v1.9.0 (@ ee516a5, /data/bonding-arrive-v1-9-conformance.json BLAKE3 6501f169…, /data/bond-interfaces-64.jsonl BLAKE3 2e55870f…, & /data/arrivals.jsonl BLAKE3 624cae62…) verifying the 256 B port-and-effect calculus (invariants I1–I5 across 24 molecules), killing 144/144 BOND-F3 single-edit bond mutants (120 check_bond + 24 G1, 0 survived, 95% Clopper–Pearson <= 0.0206), sealing 144/144 Landed(m,L) 24×6 round-trips (Rust, Python, TypeScript, C, Go, WAT), closing all 7 missing Constellation-270 names (270/270 covered, ledger head BLAKE3 61511511…), and checking 12 zero-axiom Lean 4.36.0 theorems; (3) ucb-dreaming v1.7.0 (@ d1e96a2, /data/dreaming-v1-7-conformance.json BLAKE3 40e1f2b9…); and (4) Study #35 Wave-1 candidate L*_φ tracks S1, S10, S11, S16, and S21 (/data/lstar/manifest.json, 19 bit-identical artifacts, 323/(12,117) (U, O, R) language deltas, warm Apple M5 Max macmon 7.08× Church-pair penalty > κ = 4.0, and retirement of the 131 θ ≈ 8.8% census headline).',
+    cmd: `git clone https://github.com/openIE-dev/universal-coding-basis.git
+cd universal-coding-basis && git checkout 26f9f2a
+cargo test --workspace
+cargo run -p ucb-cli -- verify
+curl -fsSLO https://research.openie.dev/data/ucb-v2-0-manifest.json
+curl -fsSLO https://research.openie.dev/data/threebody-v2-0-conformance.json
+curl -fsSLO https://research.openie.dev/data/lstar/manifest.json`,
+  },
+  {
+    id: 'ucb-v2-2-liquid-liqb1-ncl',
+    extraAnchors: ['liquid-language', 'kit-26'],
+    group: 'basis-standards',
+    name: 'Kit #26 · UCB v2.2.0 (@ 06e8d17, 26 Crates, 366 Grammars: ucb-liquid .liq & 64B LIQB1, Executable L*_φ -> C99, 47 Lean 4.36 Theorems, 37 DOI Witnesses & Clockless NCL TH22)',
+    substrate: 'lean',
+    evidence: 'unmetered · [T][E][M] · v2.2.0 @ 06e8d17 · 47 Zero-Sorry Lean · 37/37 DOIs · sha256 56a8fc61…',
+    repo: 'https://github.com/openIE-dev/universal-coding-basis',
+    paper: '/papers/liquid-language/',
+    sheet: '/sourcesheets/universal-coding-basis/',
+    bridge: 'https://scholar.askdavidc.ai/liquid',
+    tutorial: '/tutorials/?lab=lab-24-liquid-language-liqb1-ncl',
+    tutorialLabel: 'Interactive Lab #24 →',
+    dataLinks: [
+      { label: 'Study #36 Liquid Language Paper →', href: '/papers/liquid-language/' },
+      { label: 'ucb-v2-2-manifest.json ↗', href: '/data/ucb-v2-2-manifest.json' },
+      { label: 'liquid-v2-2-conformance.json ↗', href: '/data/liquid-v2-2-conformance.json' },
+      { label: 'liquid-language/manifest.json ↗', href: '/data/liquid-language/manifest.json' },
+      { label: 'citation-registry-verified.json ↗', href: '/data/liquid-language/citation-registry-verified.json' },
+      { label: 'liqb1-ncl-fluid-alu.sv ↗', href: '/data/liqb1-ncl-fluid-alu.sv' },
+      { label: 'lstar-executable-molecules.json ↗', href: '/data/lstar-executable-molecules.json' },
+    ],
+    plainSummary:
+      'Verifies openIE-dev/universal-coding-basis v2.2.0 (@ 06e8d17, 26 #![no_std] #![forbid(unsafe_code)] crates, 366 measured grammars with 0 explicit residuals, 24/24 Open Standards) alongside Study #36 (/papers/liquid-language/): (1) ucb-liquid & /data/liquid-v2-2-conformance.json prove partition invariance of Lambda*(T, eps, O) (rank = 5 across @root, @flux, @epist, @tempo, @joule for every K in {1,3,5,7,8,9,12,18,37}) and verify 47 zero-sorry Lean 4.36.0 theorems (including L1..L8 in lean/UCB/Liquid.lean and 13 OpenIE.BasisOptimality theorems); (2) 64-byte LIQB1 wire frames eliminate all 11/32 (34.38%) BPE + int8 cosine invariant collisions (0/32 collisions, min d_H = 197 bits), avoid 4.625x-7.375x 1D token expansion (mean 5.703x) and d_H = 1 silent corruption, scale smoothly along @flux 1/N bitplanes with 0.0% IEEE-754 exponent spikes, synthesize clockless dual-rail NCL TH22 SystemVerilog (/data/liqb1-ncl-fluid-alu.sv, 16/16 skew-safe transitions across 0..500 ps), price 300 K Landauer crystallization at 2.870979 zJ/bit, pass 8/8 pre-registered falsifiers (LIQL-F1..LIQL-F8), and verify 37/37 Crossref+Handle DOIs; and (3) ucb-lstar lowers 24/24 executable candidate L*_phi molecules to ISO C99 (/data/lstar-executable-molecules.json), ucb-quantum upgrades to a blind 64-bit QF_BV + LRAT miter, and ucb-standards verifies real RFC 8032 Ed25519 signatures.',
+    cmd: `git clone https://github.com/openIE-dev/universal-coding-basis.git
+cd universal-coding-basis && git checkout 06e8d17
+lake build
+cargo test --workspace
+cargo run -p ucb-cli -- liquid-verify
+curl -fsSLO https://research.openie.dev/data/ucb-v2-2-manifest.json
+curl -fsSLO https://research.openie.dev/data/liquid-v2-2-conformance.json
+curl -fsSLO https://research.openie.dev/data/liquid-language/manifest.json`,
+  },
 ];
 
 const ISSUE_URL =
@@ -661,14 +724,14 @@ const ISSUE_URL =
 ---
 
 <Layout
-  title={`Independent External Replication & Falsification Portal (${KITS.length} Kits · 35 Studies)`}
-  description={`Run Open Interface Engineering's ${KITS.length} Apache-2.0 replication harnesses covering all 35 studies (including consolidated UCB v1.1..v2.1, candidate L*_phi derivation, Three-Body Solution, FormJEPA, Liquid Silicon, and core RCE suites) in one command.`}
+  title={`Independent External Replication & Falsification Portal (${KITS.length} Harnesses · Kit #1–#26 · 36 Routes)`}
+  description={`Run Open Interface Engineering's ${KITS.length} standalone Apache-2.0 replication harnesses (Kits #1–#26 covering 36 study routes across UCB v2.2.0, Liquid Language Lambda* & LIQB1, candidate L*_phi, Three-Body Solution, FormJEPA, Liquid Silicon, and core RCE suites) in one command on any laptop, Linux server, NVIDIA Jetson, Qualcomm QCM6490, Alif DK-E7, or AMD Kria KV260.`}
 >
   <section class="page-aurora max-w-6xl mx-auto px-6 md:px-12 pt-20 pb-28 md:pt-28 md:pb-36">
     <!-- Top Epistemic Badge Strip -->
     <div class="flex flex-wrap items-center gap-2.5 mb-6">
       <span class="font-mono text-[10.5px] tracking-[0.14em] uppercase px-3 py-1 rounded-full bg-brand-amber text-[#090b10] font-bold">
-        Open Science · Apache-2.0 Harnesses · 35/35 Studies Covered
+        Open Science · Apache-2.0 Harnesses · 36/36 Routes Covered
       </span>
       <span class="font-mono text-[11px] px-3 py-1 rounded-full border border-emerald-400/45 bg-emerald-500/12 text-emerald-300">
         Current Status: Signed Provenance · Self-Checked (0 External Lab Reviews Yet)
@@ -683,7 +746,7 @@ const ISSUE_URL =
     </h1>
 
     <p class="mt-6 font-body text-base md:text-xl text-brand-slate leading-[1.8] max-w-3xl">
-      Every study across our <strong class="text-brand-white">35-study catalog</strong> (<code class="text-brand-cyan">34</code> research papers + <code class="text-brand-cyan">1</code> living capstone, <code class="text-brand-cyan">272</code> localized full-text editions) is marked <strong class="text-brand-white">Signed Provenance &middot; Self-Checked</strong>: cryptographically hashed and checked by internal hardware and software gates, <strong class="text-brand-amber">not yet replicated by an independent outside lab</strong>. Below are runnable one-command harnesses covering every empirical and derivation study—with UCB&rsquo;s <code class="text-brand-cyan">v1.1 → v2.1</code> lineage consolidated into one clean workspace card and all legacy <code class="text-brand-cyan">#kit-*</code> anchors preserved.
+      Every study across our <strong class="text-brand-white">36-route catalog</strong> (<code class="text-brand-cyan">35</code> <code class="text-brand-cyan">studies.json</code> studies + Constellation, <code class="text-brand-cyan">280</code> localized full-text editions) is marked <strong class="text-brand-white">Signed Provenance &middot; Self-Checked</strong>: cryptographically hashed and checked by internal hardware and software gates, <strong class="text-brand-amber">not yet replicated by an independent outside lab</strong>. Below are runnable one-command harnesses covering every empirical and derivation study—with UCB&rsquo;s <code class="text-brand-cyan">v1.1 → v2.2</code> lineage consolidated cleanly and all legacy <code class="text-brand-cyan">#kit-*</code> anchors preserved.
     </p>
 
     <!-- Depth 1: Plain-Words Everyday Analogy + ABT -->
@@ -692,7 +755,7 @@ const ISSUE_URL =
         💡 In Plain Words — How Graduation from &ldquo;Self-Checked&rdquo; Works
       </div>
       <p class="font-body text-sm md:text-base text-brand-light leading-[1.8] mb-8">
-        Think of a bakery printing its exact recipe, ingredient weights, and oven thermometer log on the box: we sign what came out of our own kitchen (<strong class="text-brand-white">Self-Checked</strong>), <strong class="text-brand-cyan">and</strong> we publish all {KITS.length} recipe kits openly across our 35 studies, <strong class="text-brand-amber">but</strong> a dish only earns an <strong class="text-emerald-300">Externally Replicated</strong> badge after an unaffiliated kitchen bakes it independently and reports what happened—including if a step fails.
+        Think of a bakery printing its exact recipe, ingredient weights, and oven thermometer log on the box: we sign what came out of our own kitchen (<strong class="text-brand-white">Self-Checked</strong>), <strong class="text-brand-cyan">and</strong> we publish all {KITS.length} recipe kits openly across Kits #1–#26, <strong class="text-brand-amber">but</strong> a dish only earns an <strong class="text-emerald-300">Externally Replicated</strong> badge after an unaffiliated kitchen bakes it independently and reports what happened—including if a step fails.
       </p>
 
       <div class="grid md:grid-cols-3 gap-8">
@@ -701,7 +764,7 @@ const ISSUE_URL =
             Step 1 · Clone &amp; Check SHA-256
           </div>
           <p class="font-body text-sm text-brand-slate leading-[1.8] m-0">
-            Verify raw telemetry logs, <code class="text-brand-cyan">/data/lstar/manifest.json</code>, and scripts against <code class="text-brand-cyan">CHECKSUMS.sha256</code> on any Mac or Linux laptop in under 30 seconds.
+            Verify raw telemetry logs, <code class="text-brand-cyan">/data/liquid-language/manifest.json</code>, <code class="text-brand-cyan">/data/lstar/manifest.json</code>, and scripts against <code class="text-brand-cyan">CHECKSUMS.sha256</code> on any Mac or Linux laptop in under 30 seconds.
           </p>
         </div>
         <div class="pt-5 border-t border-brand-amber/35">
@@ -745,7 +808,7 @@ const ISSUE_URL =
           rel="noopener noreferrer"
           class="min-h-[44px] inline-flex items-center gap-2 px-5 py-3 rounded-full border border-brand-cyan/40 text-brand-cyan font-mono text-xs no-underline hover:bg-brand-cyan/10 transition-colors"
         >
-          🦀 universal-coding-basis (v2.0 / v2.1 @ 26f9f2a) ↗
+          🦀 universal-coding-basis (v2.2.0 @ 06e8d17) ↗
         </a>
         <a
           href="/liquid-silicon/"
@@ -760,20 +823,34 @@ const ISSUE_URL =
           🔬 Silicon Constellation →
         </a>
         <a
-          href="/tutorials/?lab=lab-22-ucb-v1-6-quantum-landauer-bonding"
+          href="/standards/"
+          class="min-h-[44px] inline-flex items-center gap-2 px-5 py-3 rounded-full border border-brand-border text-brand-light font-mono text-xs no-underline hover:text-brand-white transition-colors"
+        >
+          🧭 Standards Bridge →
+        </a>
+        <a
+          href="/tutorials/?lab=lab-24-liquid-language-liqb1-ncl"
           class="gw-hide-in-plain min-h-[44px] inline-flex items-center gap-2 px-4 py-3 rounded-full border border-emerald-400/45 text-emerald-300 font-mono text-xs no-underline hover:bg-emerald-500/10 transition-colors"
         >
-          🎓 Try Guided Labs #1–#22 →
+          🎓 Try Guided Labs #1–#24 →
+        </a>
+        <a
+          href="https://blog.openie.dev/verification/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="gw-hide-in-plain min-h-[44px] inline-flex items-center gap-2 px-4 py-3 rounded-full border border-brand-border text-brand-slate font-mono text-xs no-underline hover:text-brand-white transition-colors"
+        >
+          Verification &amp; AI-Use Disclosure ↗
         </a>
       </div>
     </div>
 
-    <!-- Interactive Substrate Filter + Grouped Apache-2.0 Kits -->
+    <!-- Interactive Substrate Filter + {KITS.length} Standalone Apache-2.0 Kits -->
     <div class="mt-20 md:mt-28">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
         <div>
           <p class="font-mono text-[10.5px] uppercase tracking-[0.16em] text-brand-cyan font-semibold mb-2">
-            {KITS.length} Standalone Apache-2.0 Replication Harnesses · Consolidated by Domain
+            {KITS.length} Standalone Apache-2.0 Replication Harnesses (Kits #1–#26)
           </p>
           <h2 class="font-display text-2xl sm:text-4xl font-bold text-brand-white m-0">
             Pick the Hardware Sitting on Your Desk

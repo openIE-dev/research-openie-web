@@ -24,6 +24,11 @@ const EP22_ID = 'ep22-numeric-reconciliation-and-eleven-isa-invariance';
 const EP23_ID = 'ep23-sel4-hil-consensus-and-six-kernel-extraction';
 const EP24_ID = 'ep24-n64-lux-liquid-phase6';
 const EP25_ID = 'ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa';
+const EP26_ID = 'ep26-post-layout-spice-h65-ucb-v1-2-mdl';
+const EP27_ID = 'ep27-formulaic-dreaming-ucb-v1-5-20-crates';
+const EP28_ID = 'ep28-ucb-v1-6-quantum-lrat-302-grammars-jouledb-v0-38';
+const EP29_ID = 'ep29-ideal-language-derivation-lstar-wave2';
+const EP30_ID = 'ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82';
 
 const ecosystemChannels = {
   ...ecosystemChannelsRaw,
@@ -63,12 +68,27 @@ const ecosystemChannels = {
     if ((ch.id === 'compute' || ch.id === 'stack' || ch.id === 'synthesis' || ch.id === 'knowledge' || ch.id === 'database' || ch.id === 'avalanche') && !eps.includes(EP25_ID)) {
       eps = [EP25_ID, ...eps];
     }
+    if ((ch.id === 'compute' || ch.id === 'stack' || ch.id === 'synthesis' || ch.id === 'knowledge') && !eps.includes(EP26_ID)) {
+      eps = [EP26_ID, ...eps];
+    }
+    if ((ch.id === 'compute' || ch.id === 'stack' || ch.id === 'synthesis' || ch.id === 'database' || ch.id === 'avalanche') && !eps.includes(EP27_ID)) {
+      eps = [EP27_ID, ...eps];
+    }
+    if ((ch.id === 'compute' || ch.id === 'stack' || ch.id === 'synthesis' || ch.id === 'knowledge' || ch.id === 'database') && !eps.includes(EP28_ID)) {
+      eps = [EP28_ID, ...eps];
+    }
+    if ((ch.id === 'compute' || ch.id === 'stack' || ch.id === 'synthesis' || ch.id === 'knowledge' || ch.id === 'database' || ch.id === 'avalanche') && !eps.includes(EP29_ID)) {
+      eps = [EP29_ID, ...eps];
+    }
+    if ((ch.id === 'compute' || ch.id === 'stack' || ch.id === 'synthesis' || ch.id === 'knowledge' || ch.id === 'database' || ch.id === 'avalanche') && !eps.includes(EP30_ID)) {
+      eps = [EP30_ID, ...eps];
+    }
     return { ...ch, radio_episodes: eps };
   }),
 };
 
 const episodes = (radioFeed as any).episodes || [];
-const epSpotlight = episodes.find((e: any) => e.id === EP25_ID) || episodes.find((e: any) => e.id === EP24_ID) || episodes.find((e: any) => e.id === EP23_ID) || episodes.find((e: any) => e.id === EP21_ID) || episodes[0];
+const epSpotlight = episodes.find((e: any) => e.id === EP30_ID) || episodes.find((e: any) => e.id === EP29_ID) || episodes.find((e: any) => e.id === EP28_ID) || episodes.find((e: any) => e.id === EP27_ID) || episodes.find((e: any) => e.id === EP25_ID) || episodes[0];
 const commonsSummary = (radioRadar as any).commons_prior_art_summary || {};
 const waiRoot = (radioFeed as any).wai_merkle_root_blake3 || '';
 const waiPubkey = (radioFeed as any).wai_signer_pubkey_ed25519 || '';
@@ -112,7 +132,7 @@ const pageDesc =
               NEW · EP 21–{episodes.length} ROUNDTABLES
             </span>
             <span class="px-2 py-0.5 rounded bg-brand-cyan/15 border border-brand-cyan/40 text-brand-cyan">
-              {episodes.length}/{episodes.length} WAI1 Binary Envelopes · BLAKE3 + Ed25519
+              {episodes.length} Signed WAI1 Binary Envelopes · BLAKE3 + Ed25519
             </span>
             <span class="px-2 py-0.5 rounded bg-white/[0.04] border border-brand-border text-brand-light">
               §6 Commons Pre-Check: {commonsSummary.radar_works_with_prior_art ?? (radioRadar.items || []).length}/{(radioRadar.items || []).length} Corroborated
@@ -130,14 +150,14 @@ const pageDesc =
           <button
             type="button"
             id="spotlight-tune-ep16-btn"
-            data-ep16-id={epSpotlight?.id || EP25_ID}
+            data-ep16-id={epSpotlight?.id || EP30_ID}
             class="min-h-[38px] inline-flex items-center font-mono text-xs font-semibold px-3.5 py-2 rounded-lg bg-brand-amber text-brand-dark hover:opacity-90 cursor-pointer transition-all"
           >
-            ▶ Tune Ep {epSpotlight?.number || 25} Now
+            ▶ Tune Ep {epSpotlight?.number || 30} Now
           </button>
           <a
             id="strip-active-wai-link"
-            href={epSpotlight?.wai_envelope_url || `/media/radio/wai/${EP25_ID}.wai`}
+            href={epSpotlight?.wai_envelope_url || `/media/radio/wai/${EP30_ID}.wai`}
             download
             class="min-h-[38px] inline-flex items-center font-mono text-xs px-3 py-2 rounded-lg border border-brand-cyan/45 bg-brand-cyan/10 text-brand-cyan no-underline hover:bg-brand-cyan/20 transition-all"
           >

@@ -257,6 +257,108 @@ const LAB_22 = {
   }
 };
 
+const LAB_23 = {
+  id: 'lab-23-ucb-v2-0-threebody-arrive-lstar',
+  number: 23,
+  track: 'core',
+  track_label: 'Track B · Core OpenIE, Silicon & Basis Stack',
+  title: 'Lab #23 · UCB v2.0.0 24-Crate Capstone & Derived Ideal Language (candidate L*_φ): BondWord(u32) Port-and-Effect Calculus, ucb-arrive 270/270 Closure & Landauer v3 selected23',
+  subtitle: 'Test BondWord(u32) port-and-effect composition + 144/144 BOND-F3 mutant kills & 144/144 Landed(m,L) 6-language round-trips, toggle Table 4 (selected21) vs. Fleming–Wallace geometric-mean Landauer v3 (selected23) across TBS-F1..TBS-F6 (265/34/232), and compare Study #35’s Three Distinct Objects (131 census v1 vs. 64 N64 IR vs. candidate L*_φ).',
+  study_id: 'ideal-language-derivation',
+  paper_url: '/papers/ideal-language-derivation/',
+  tv_url: '/replication/#ucb-v2-0-threebody-arrive-lstar',
+  figures_url: '/data/threebody-v2-0-conformance.json',
+  estimated_minutes: 9,
+  key_concept: 'UCB v2.0.0 (@ 26f9f2a, 24 #![no_std] #![forbid(unsafe_code)] crates, 350 measured grammars with 0 explicit residuals) and Studies #34–#35 unite three checks: (1) BondWord(u32) packs port sorts, stratum read/write masks, and external-mediation bits into 256 B across all 64 generators (invariants I1–I5 across 24 molecules, killing 144/144 single-edit BOND-F3 mutants with 0 escapes, verifying 144/144 Landed(m,L) round-trips across Rust/Python/TypeScript/C/Go/WAT, and closing 270/270 Constellation names via ucb-arrive); (2) ucb-threebody replaces Pereira Table-4 arithmetic means (selected21) with Fleming–Wallace raw-log geometric means across 40 languages (selected23: promoting F# 2.67, JavaScript 3.26, TypeScript 3.74; demoting Dart 4.48; boundary-sensitive {Haskell, JavaScript, TypeScript, Dart}) while verifying TBS-F1..TBS-F6 over the 265/34/232 Periodic Stack; and (3) Study #35 separates historical census v1 (131 AST names at θ ≈ 8.8% G1 cutoff) and the 64-generator N64 compiler IR from derived candidate L*_φ (~5 primitives on untyped Turing vs. ~10–12 on the finite-state + interaction + Landauer floor where warm Church-pair encoding pays 7.08× > κ = 4.0).',
+  predict: {
+    question: 'When evaluating UCB v2.0.0 (@ 26f9f2a, 24 crates, 350 grammars) alongside Studies #34 and #35, what happens when you replace unweighted Table-4 arithmetic means and the 131-construct AST frequency cutoff with BondWord(u32), Fleming–Wallace geometric-mean Landauer v3, and candidate L*_φ?',
+    choices: [
+      {
+        label: 'The 131 census count stays invariant across all grammar thresholds θ, and Table-4 arithmetic means select the exact same cohort as raw-log geometric means',
+        ok: false,
+        why: 'Falsifier IDL-F1 shows 131 is a threshold artifact of θ ≈ 8.8% G1 (21/240 grammars), dropping to 45 ± 1 at θ = 25% and 17–19 usage-weighted; meanwhile Fleming–Wallace geometric means promote F# (2.67), JavaScript (3.26), and TypeScript (3.74) while demoting Dart (4.48) -> selected23.'
+      },
+      {
+        label: 'Pure u64 footprint bitmasks alone catch all single-edit wiring and witness bugs without needing a port-and-effect interface word or behavioral gate',
+        ok: false,
+        why: 'Footprint bitmasks track which atoms appear, not how ports wire together: BondWord(u32) (256 B table, invariants I1–I5) kills 120/144 single-edit mutants by pure check_bond and G1 kills the remaining 24/144 same-sort swaps (144/144 = 100.0%, 0 survived).'
+      },
+      {
+        label: 'BondWord(u32) + G1 kills 144/144 BOND-F3 mutants & seals 144/144 Landed(m,L) round-trips (270/270 arrive -> 350 grammars), Landauer v3 selects 23 languages across TBS-F1..F6 (265/34/232), and candidate L*_φ derives ~5 (Turing) to ~10–12 (Finite+Interaction+Landauer) primitives!',
+        ok: true,
+        why: 'Exact match (/data/threebody-v2-0-conformance.json, /data/bonding-arrive-v1-9-conformance.json, /data/lstar/manifest.json): 144/144 bond mutants killed, 144/144 6-language Landed(m,L) exact, selected23 Fleming–Wallace geomean, 6/6 TBS-F1..F6 passing, and 19 bit-identical Wave-1 candidate L*_φ artifacts!'
+      }
+    ]
+  },
+  steps: [
+    { step: 1, kind: 'predict', title: 'Predict BondWord, v3 & L*_φ', prompt: 'Predict how BondWord(u32) + BOND-F3, Fleming–Wallace Landauer v3 (selected23), and Study #35 candidate L*_φ resolve wiring hazards, ratio skew, and threshold dependence.' },
+    { step: 2, kind: 'break', title: 'Trigger I3 Escape, Table-4 Skew & 131 Conflation', prompt: "Click ⚡ Configure Step 2 Setup (or toggle OFF 'UCB v2.0.0 Gate' with 'Unmediated ext=true Boundary (I3)', 'Legacy Table 4 (selected21)', and 'Object 1 · Census v1: 131') to observe unmediated external effects, arithmetic-mean outlier skew (TS 21.50×), and θ ≈ 8.8% census conflation!", goal: 'Observe unguarded BOND-F3 mutant escape, Table-4 skew, or 131 census conflation with Gate OFF' },
+    { step: 3, kind: 'repair', title: 'Seal 144/144 BondWord, selected23 & candidate L*_φ', prompt: "Click ⚡ Configure Step 3 Setup (or select 'Clean BondWord(u32) DAG ★', 'Fleming–Wallace Geomean v3 (selected23 ★)', 'Object 3 · candidate L*_φ ★', 'Finite-State + Interaction + Landauer ★', and toggle ON 'UCB v2.0.0 Gate') to lock 144/144 checks, selected23, and candidate L*_φ!", goal: 'Seal Clean BondWord(u32) + Landauer v3 selected23 + candidate L*_φ Working Floor + Gate ON' },
+    { step: 4, kind: 'verify', title: 'Verify UCB v2.0.0 & Wave-1 L*_φ Receipts', prompt: 'Audit live metrics against /data/ucb-v2-0-manifest.json, /data/threebody-v2-0-conformance.json, /data/bonding-arrive-v1-9-conformance.json, /data/landauer-v3-40.jsonl, and /data/lstar/manifest.json.' }
+  ],
+  verified_receipt: {
+    suite: 'UCB v2.0.0 @ 26f9f2a (24 Crates · 350 Grammars) + Study #35 Wave-1 · Kit #25',
+    headline: '144/144 BOND-F3 Killed · 144/144 Landed(m,L) · 270/270 Arrive · Landauer v3 selected23 · candidate L*_φ',
+    metrics: [
+      ['BondWord(u32) & BOND-F3 Crucible', '256 B table · I1–I5 (24/24) · 144/144 killed (120 check_bond + 24 G1 · 0 survived)'],
+      ['Landed(m,L) & ucb-arrive Closure', '144/144 exact (24×6: Rust/Py/TS/C/Go/WAT) · 270/270 Constellation · 350 grammars'],
+      ['ucb-threebody Landauer v3 & TBS', 'selected23 (F# 2.67, JS 3.26, TS 3.74 in; Dart 4.48 out) · TBS-F1..F6 · 265/34/232'],
+      ['Study #35 candidate L*_φ (Wave-1)', '131 (θ≈8.8%) ⊥ 64 N64 IR ⊥ L*_φ (~5 Turing vs ~10–12 Working · Church 7.08× > κ=4)']
+    ]
+  }
+};
+
+const LAB_24 = {
+  id: 'lab-24-liquid-language-liqb1-ncl',
+  number: 24,
+  track: 'core',
+  track_label: 'Track B · Core OpenIE, Silicon & Basis Stack',
+  title: 'Lab #24 · Liquid Language (.liq / 64B LIQB1), Derived Formula Λ* & Clockless NCL TH22 (UCB v2.2.0)',
+  subtitle: 'Verify partition invariance of the derived 5-axis basis Lambda*(T, eps, O) across any literature grouping K in {1, 5, 7, 8, 9, 37}, compare 64B LIQB1 (0/32 collisions) vs 1D BPE + int8 cosine (11/32 collisions, 5.703x expansion), test 1/N bitplanes with 0.0% IEEE-754 spikes, and verify clockless NCL TH22 completion under wire skew.',
+  study_id: 'liquid-language',
+  paper_url: '/papers/liquid-language/',
+  tv_url: '/replication/#ucb-v2-2-liquid-liqb1-ncl',
+  figures_url: '/data/liquid-language/manifest.json',
+  estimated_minutes: 9,
+  key_concept: 'UCB v2.2.0 (@ 06e8d17, 26 crates, 366 measured grammars) formalizes ucb-liquid: (1) deriving rank-5 channel optimality Lambda* in Lean 4.36.0 (L1..L8, zero sorry) across all K partitions, eliminating arbitrary tradition counts; (2) packing @root, @flux, @epist, @tempo, and @joule into 64B LIQB1 frames with 0/32 invariant collisions (min d_H = 197 bits vs 11/32 BPE + int8 cosine) and 0-erasure XOR role binding; and (3) compiling to clockless dual-rail NCL TH22 SystemVerilog (liqb1_ncl_fluid_alu) with 0 glitches up to 500 ps wire skew and 37/37 verified DOIs.',
+  predict: {
+    question: 'When replacing 1D BPE tokens and fixed tradition counts with Lambda*(T, eps, O) and 64-byte LIQB1 frames under clockless NCL TH22 execution, which invariants hold simultaneously?',
+    choices: [
+      {
+        label: 'Changing literature grouping from K = 8 to K = 37 forces the channel basis rank to jump from 5 to 37',
+        ok: false,
+        why: 'Lean 4 theorems L1..L8 prove Lambda* stays rank-5 (bitmask 0x1F) under every taxonomic refinement K in {1,3,5,7,8,9,12,18,37}.'
+      },
+      {
+        label: 'Rank-5 Lambda* stays invariant across every K, 64B LIQB1 drops critical-pair collisions from 11/32 to 0/32 (min d_H = 197 bits) with 0% IEEE-754 prefix spikes, and NCL TH22 completes with 0 glitches under 500 ps skew!',
+        ok: true,
+        why: 'Exact match (/data/liquid-language/manifest.json sha256 56a8fc61... & /data/liquid-v2-2-conformance.json): 0/32 collisions, 1/N smooth truncation, 0 skew glitches, and 37/37 verified DOIs!'
+      },
+      {
+        label: 'Chopping a packed IEEE-754 stream mid-exponent degrades accuracy smoothly at 1/N',
+        ok: false,
+        why: 'Bitwise truncation across packed float exponents produces catastrophic magnitude spikes (100% on sign/exp flips), whereas @flux bitplane prefixes degrade smoothly at 1/N (0.0% spikes).'
+      }
+    ]
+  },
+  steps: [
+    { step: 1, kind: 'predict', title: 'Predict Lambda*, LIQB1 & NCL TH22', prompt: 'Predict how derived rank-5 channels, 64B LIQB1 framing, and clockless NCL TH22 respond to K regrouping, BPE erosion, and silicon wire skew.' },
+    { step: 2, kind: 'break', title: 'Trigger BPE Collisions, IEEE Spikes & Clock Skew Fault', prompt: 'Click ⚡ Configure Step 2 Setup (or select 1D BPE + int8, IEEE-754 truncation, and toggle NCL TH22 OFF) to observe 11/32 invariant collisions and skew hazards!', goal: 'Observe BPE collisions, IEEE-754 spike hazard, or unguarded skew glitches' },
+    { step: 3, kind: 'repair', title: 'Seal 64B LIQB1, @flux 1/N & Clockless NCL TH22', prompt: 'Click ⚡ Configure Step 3 Setup (64B LIQB1 + @flux 1/N bitplanes + NCL TH22 Gate ON at 500 ps skew) to achieve 0/32 collisions and 0 glitches across K = 37!', goal: 'Seal LIQB1 + @flux + NCL TH22 Gate ON with 0/32 collisions' },
+    { step: 4, kind: 'verify', title: 'Verify UCB v2.2.0 & Study #36 Receipts', prompt: 'Audit live numbers against /data/ucb-v2-2-manifest.json, /data/liquid-v2-2-conformance.json, /data/liqb1-ncl-fluid-alu.sv, and /data/liquid-language/manifest.json.' }
+  ],
+  verified_receipt: {
+    suite: 'UCB v2.2.0 @ 06e8d17 (26 Crates · 366 Grammars) + Study #36 · Kit #26',
+    headline: 'Rank-5 Lambda* (0x1F) · 0/32 LIQB1 Collisions (min d_H = 197b) · 0% Spikes · NCL TH22 · 37/37 DOIs',
+    metrics: [
+      ['Partition-Invariant Formula Lambda*', 'Rank 5 (@root/@flux/@epist/@tempo/@joule) · 0x1F across all K · Lean 4 L1..L8'],
+      ['Anti-Histogram & Expansion', '0/32 LIQB1 collisions vs 11/32 (34.38%) BPE+int8 · 1.00x vs 5.703x 1D expansion'],
+      ['Prefix & Clockless Silicon', '0.0% IEEE-754 spikes on @flux 1/N · 16/16 NCL TH22 skew-safe · 1,286.199 zJ @ 300 K'],
+      ['Global Witness & Compiler', '37/37 Crossref+Handle DOIs · 24/24 L*_phi -> C99 · 47 zero-sorry Lean 4.36 theorems']
+    ]
+  }
+};
+
 const enrichedLabs = rawCatalog.labs.map((lab) => {
   if (lab.id === 'lab-15-liquid-silicon-rtl-kv') {
     return {
@@ -299,6 +401,12 @@ if (!enrichedLabs.some((l) => l.id === LAB_21.id)) {
 if (!enrichedLabs.some((l) => l.id === LAB_22.id)) {
   enrichedLabs.push(LAB_22);
 }
+if (!enrichedLabs.some((l) => l.id === LAB_23.id)) {
+  enrichedLabs.push(LAB_23);
+}
+if (!enrichedLabs.some((l) => l.id === LAB_24.id)) {
+  enrichedLabs.push(LAB_24);
+}
 
 const totalLabsCount = enrichedLabs.length;
 const coreLabsCount = enrichedLabs.filter((l) => l.track === 'core').length;
@@ -317,8 +425,8 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
 ---
 
 <Layout
-  title="Interactive Tutorials Hub — 22 Explorable Labs"
-  description="Twenty-two interactive 60fps micro-courses across the OpenIE research catalog: predict quantitative outcomes, break naive baselines, engage verified gates, and inspect empirical receipts."
+  title="Interactive Tutorials Hub — 24 Explorable Labs"
+  description="Twenty-four interactive 60fps micro-courses across the OpenIE research catalog: predict quantitative outcomes, break naive baselines, engage verified gates, and inspect empirical receipts."
 >
   <Fragment slot="head">
     <link rel="stylesheet" href="/tutorials/tutorials.css" />
@@ -361,20 +469,31 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
     <div class="tut-embed-banner">
       <span>OpenIE Interactive Lab · <strong>Predict → Break → Repair → Verify Receipt</strong></span>
       <a id="tut-embed-open-full" href="/tutorials/" target="_blank" rel="noopener" style="color:var(--tut-cyan);text-decoration:none;font-weight:600;min-height:28px;display:inline-flex;align-items:center">
-        Open Full 22-Lab Hub ↗
+        Open Full 24-Lab Hub ↗
       </a>
     </div>
 
     <!-- Full Hub Hero (hidden in ?embed=1 mode) -->
     <header class="tut-embed-hide" style="margin-bottom:1.35rem">
       <div class="section-label" style="margin-bottom:0.45rem">
-        OpenIE Interactive Tutorials Hub · 22 Explorable Micro-Courses
+        OpenIE Interactive Tutorials Hub · 24 Explorable Micro-Courses
       </div>
       <h1 style="font-size:clamp(1.75rem,3vw,2.5rem);letter-spacing:-0.02em;margin:0 0 0.55rem">
         Predict. Break It. Crystallize. Verify Receipt.
       </h1>
       <p style="max-width:880px;font-size:0.96rem;line-height:1.65;margin:0 0 0.85rem">
-        Step through twenty-two hands-on browser simulations that test every claim in the catalog: predict the outcome, trigger a baseline failure, engage the verified gate, and compare live numbers against hardware receipts. Each micro-course pairs interactive parameter sliders with reproducible formulas across biological quorum circuits, compiled lookup tables, deterministic wire formats, silicon layouts, and formal basis checks.<span class="gw-builder-only"> Technical coverage spans <code>Q32.32</code> cross-OS lockstep, Bene&scaron;-routed <code>LUT6</code> fabrics, Phases 1&ndash;9 SkyWater 130nm GDSII + <code>46,918-MOSFET</code> SPICE <code>Liquid Silicon</code>, <code>43-PD</code> Horizon H65 <code>seL4</code>, <code>FormJEPA</code> + <code>Admit_fabric(&sigma;)</code> L1-fused scheduling, Six-Tier Formulaic Mastery, <code>JCR-1</code> deterministic <code>CBOR</code>, <code>VAULT16</code> <code>64 KB</code> Watch SRAM, and <code>wai-quantum</code> <code>LRAT</code> + <code>64</code>-bit <code>QF_BV</code> (<code>x == 734_921_107</code>) needle-Trojan refutation.</span>
+        Twenty-four hands-on mathematical simulations spanning biological quorum gates, cryptographically attested orchestration,
+        ten-camp digital enzymatic synthesis, total state machines, Q32.32 cross-OS lockstep, Beneš-routed LUT6 fabrics,
+        salted precomputation horizons, 64-codon Walsh-Hadamard wobble nuclei, fanless M.2 FPGA silicon envelopes,
+        multi-substrate compiled agency, the Goodhart Spec-Fidelity Barrier, Phases 1–9 SkyWater 130nm GDSII + 46,918-MOSFET SPICE Liquid Silicon &amp; KV teleportation,
+        Post-POSIX Kulisch superaccumulators + 43-PD Horizon H65 seL4 consensus, the N64 UCB v1.2.0–v2.2.0 (<code>ucb-hourglass</code> + WebGPU WGSL + <code>ucb-liquid</code>) &amp; Lux ~309 µs gate,
+        rail-shunt <code>FormJEPA</code> + <code>Admit_fabric(σ)</code> L1-fused schedule crystallization,
+        Six-Tier Formulaic Mastery (<code>LLM &lt; World Model &lt; Formula &lt; Compute &lt; Searchable World &lt; LUT</code>),
+        <code>ucb-cospan</code> link-time interface verification + the Lean 4.36.0 <code>N = 64</code> MDL optimum across <code>286–366</code> grammars + sub-16ms edit-time <code>LSP</code>,
+        the <code>UCB v1.5.0</code> 20-crate milestone (<code>JCR-1</code> deterministic <code>CBOR</code>, <code>24/24</code> Open Standards, <code>VAULT16</code> <code>64 KB</code> Watch SRAM &amp; <code>9/9</code> zero-bit <code>Liquid Silicon</code> targets),
+        the <code>UCB v1.6.0</code> 21-crate milestone (<code>wai-quantum</code> <code>LRAT</code> <code>d = 3, 6</code> &amp; <code>QIR</code> Pauli-product guard, blind <code>64</code>-bit <code>QF_BV + LRAT</code> needle-Trojan miter, and <code>300 K</code> Landauer-multiple 8-stratum bonding),
+        the <code>UCB v2.0.0</code> 24-crate &amp; Study #35 milestone (<code>BondWord(u32)</code> port-and-effect calculus + <code>144/144</code> <code>BOND-F3</code> mutant kills + <code>144/144</code> <code>Landed(m, L)</code> round-trips + <code>ucb-arrive</code> <code>270/270</code> closure, <code>ucb-threebody</code> Fleming–Wallace Landauer <code>v3</code> <code>selected23</code> &amp; <code>TBS-F1..TBS-F6</code>, and derived <code>candidate L*_&phi;</code>),
+        and the <code>UCB v2.2.0</code> (@ <code>06e8d17</code>, <code>26</code> crates, <code>366</code> grammars) &amp; Study #36 capstone (partition-invariant rank-5 formula <code>&Lambda;*</code>, <code>64B LIQB1</code> frames with <code>0/32</code> vs <code>11/32</code> BPE collisions, <code>1/N</code> bitplanes, clockless <code>NCL TH22</code> silicon, <code>47</code> zero-sorry Lean 4.36 theorems, executable <code>L*_&phi; &rarr; C99</code>, and <code>37/37</code> verified DOIs).
       </p>
       <div style="display:flex;flex-wrap:wrap;gap:0.9rem;font-family:var(--font-mono);font-size:0.72rem">
         <span class="tone-amber">● Amber = Joules / ATP</span>
@@ -401,7 +520,7 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
 
       <div style="display:flex;flex-wrap:wrap;align-items:center;gap:0.85rem">
         <span id="tut-mastery-count" style="font-family:var(--font-mono);font-size:0.78rem;font-weight:600;color:var(--tut-emerald)">
-          0 / 22 Labs Mastered
+          0 / 24 Labs Mastered
         </span>
         <div class="tut-meter-track" aria-hidden="true">
           <div id="tut-mastery-fill" class="tut-meter-fill" style="width:0%"></div>
@@ -417,7 +536,7 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
       <aside class="tut-rail" aria-label="Interactive Labs Syllabus">
         <div style="padding:0.3rem 0.5rem 0.6rem;border-bottom:1px solid var(--tut-border);margin-bottom:0.5rem;display:flex;justify-content:space-between;align-items:center">
           <span style="font-family:var(--font-mono);font-size:0.68rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--tut-muted)">
-            Syllabus (22 Labs)
+            Syllabus (24 Labs)
           </span>
           <span style="font-family:var(--font-mono);font-size:0.65rem;color:var(--tut-muted)">
             Keys: [ ] · 1–4
@@ -441,7 +560,7 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
       <section class="tut-stage" aria-live="polite">
         <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.6rem">
           <span id="tut-track-tag" style="font-family:var(--font-mono);font-size:0.72rem;color:var(--tut-amber);text-transform:uppercase;letter-spacing:0.06em">
-            {firstLab.track_label} · Lab 01/22
+            {firstLab.track_label} · Lab 01/24
           </span>
           <div style="display:flex;gap:0.45rem;align-items:center">
             <button type="button" id="tut-pause-btn" class="tut-btn" style="padding:0.32rem 0.65rem;font-size:0.7rem">
@@ -500,6 +619,8 @@ const safeCatalogJson = JSON.stringify(catalog).replace(/</g, '\\u003c');
   <script is:inline src="/tutorials/lab-20.js"></script>
   <script is:inline src="/tutorials/lab-21.js"></script>
   <script is:inline src="/tutorials/lab-22.js"></script>
+  <script is:inline src="/tutorials/lab-23.js"></script>
+  <script is:inline src="/tutorials/lab-24.js"></script>
   <script is:inline>
     if (document.readyState === 'loading') {
       document.addEventListener('DOMContentLoaded', function () { window.OE_TUTORIALS.boot(); });
