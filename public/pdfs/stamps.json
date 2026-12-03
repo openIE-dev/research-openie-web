@@ -7,7 +7,7 @@
  "formulaic-mastery-dreaming": "0e000ffb8b9120616129c03946c085ebfff65089601190f003f6f9181e88f152",
  "game-engines": "3f2b8a9fd4c1ec44fa7e0e81002caa9677811278527571b2f3f0d2ac55a27a8b",
  "gates": "1fc4c89013fc79ed0a368bd05ddb5d8103fd9d8f5d67d966e4dbea286e4fbad7",
- "ideal-language-derivation": "11ad062e7e21c1cce42bd38e9f184170a4ccdd8ae8c534639efb2393b2ac3d9b",
+ "ideal-language-derivation": "469a3f398404ee914be4837c90b7018880bb17d3969956293dc8642b3b9953df",
  "interface-economics": "e09efbedb7bfe23ffec0a11e70881309ca309979da8e01049aa662f130f32c13",
  "isa-agnostic-computing": "43563eef034c39e1479181de32dcb4f908de8904c187458810e4ac0555656c6f",
  "jouleos": "3d4bbaa7874f24607ad5dc2f3d49ac23c3e56277c18fc65e1f5ee778bc235f47",
@@ -27,10 +27,10 @@
  "satb-harness": "5e172593ee97ffb91dacba3af869ed5fcab760b6aab5ca3e39a2821a78b2e38c",
  "satiation": "8991f01441df119ae4d7788130e1c0135ce6ef90d16a9567545af2d79fdfa600",
  "sel4-heterogeneous-hil-consensus": "cbc7a1e0645c8ad4d84e618240099ccc47815d8f40fa1706d871993b03e9c285",
- "software-automation-pipelines": "227ddc030ab9920032f5ff02a4345cb5e7882389c152a05f9486140d0398e001",
+ "software-automation-pipelines": "fa24b2162ac22c903667df1ac46142dfa73c3ef68e4c47d73395f45c5f3e43e6",
  "spellcheck": "bbae6dba06df974a9de0fd3e115a8a344358c28cb903a6d3a941c4d7fab2db2e",
  "three-body": "2abc294b211456590a338277eecd8dacbd4a5f5acc11b5da1de973f848c2b0e1",
  "three-body-solution": "246dd5c72f0aff64ab7c62a5082132480080bfe16f61bdc1b376fa5fce9abb57",
  "time-as-an-index": "0b659437df2db5dd24f451b5d0c81ba342063c495f634f604d55077396b703de",
- "universal-coding-basis": "0ddf63ffa4ed7c4beee9ea44fddc60aa9e9bb6adc7e88fbe0f753c735be28380"
+ "universal-coding-basis": "29549a3f71a42660f33be661b57fb95f6812732165d5c258e482088c6c897dd5"
 }

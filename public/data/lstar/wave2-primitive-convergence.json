@@ -1,0 +1,292 @@
+{
+  "converged_up_to_isomorphism": true,
+  "converged_working_floor_count": {
+    "capability_resolution": "S5 (affine CCC), S8 (Girard linear logic), and S9 (pi-calculus nu-restriction) all prove static object-capability safety adds 0 primitives once ambient global authority is excluded; +1 primitive is needed only for runtime sealer/unsealer attenuation.",
+    "core_derived_and_energy_admitted": 10,
+    "verification_resolution": "S5 (comprehension fibration), S8 (Sigma/Pi propositions-as-types), and S15 (EARS oracle gate) agree checkable specifications are irreducible; syntax-resident (10/11) vs sidecar Form header (9/10) is a representation split, not a semantic omission.",
+    "with_explicit_dynamic_capability_seal": 11
+  },
+  "cross_track_isomorphism_table": [
+    {
+      "S15_synthesis": "Branching anti-unifier (ite / match combinator)",
+      "S17_combinatory_bound": "Church-boolean encoding costs 3.24x-7.22x energy/steps",
+      "S1_strata": "Guarded choice (case on sum)",
+      "S5_category": "Distributive coproduct elimination [f, g] : A + B -> C",
+      "S8_proof_linear": "Additive disjunction elimination (A (+) B)",
+      "S9_process": "Deterministic guarded external/internal choiceSigma g_i . P_i",
+      "agreement_6_of_6": true,
+      "canonical_id": "guarded_choice",
+      "stratum": "control"
+    },
+    {
+      "S15_synthesis": "Tail-recursive fold/unfold loop skeleton",
+      "S17_combinatory_bound": "Y/Theta fixed-point combinator duplicates thunks per step (O(n) closure allocs)",
+      "S1_strata": "Iteration over time (reactive stream/loop; floor-shaped)",
+      "S5_category": "Terminal coalgebra anamorphism [(h)] : X -> nu F (coinductive stream)",
+      "S8_proof_linear": "Coinductive nu-fixpoint / bounded clock modality",
+      "S9_process": "Guarded recursive process definition rec X . a.X",
+      "agreement_6_of_6": true,
+      "canonical_id": "reactive_time_loop",
+      "stratum": "control"
+    },
+    {
+      "S15_synthesis": "Resumable control-context combinator (subsume try/yield/await)",
+      "S17_combinatory_bound": "Whole-program CPS transform costs 2.66x-3.58x per frame + breaks local modularity",
+      "S1_strata": "Algebraic effect handler (delimited control; outer discrete floor)",
+      "S5_category": "Free Lawvere-theory algebra homomorphism handle_E : T_E(A) -> B (Plotkin-Power 2003)",
+      "S8_proof_linear": "Classical delimited Reset/Shift (Danvy-Filinski / polarized focalization)",
+      "S9_process": "Scoped exception/interrupt channel handler",
+      "agreement_6_of_6": true,
+      "canonical_id": "effect_handler_delimited",
+      "stratum": "control"
+    },
+    {
+      "S15_synthesis": "Learned library abstraction lambda-slot",
+      "S17_combinatory_bound": "SKI bracket abstraction blows up O(n^2)-O(n^3) without native lambda/let (3.8x-19.4x)",
+      "S1_strata": "Lambda abstraction & lexical binding",
+      "S5_category": "Cartesian closed exponential curry(f) : A -> B^C",
+      "S8_proof_linear": "Implication introduction (A -> B / linear A -o B)",
+      "S9_process": "Parameterized process abstraction (x)P",
+      "agreement_6_of_6": true,
+      "canonical_id": "lambda_abstraction",
+      "stratum": "data"
+    },
+    {
+      "S15_synthesis": "Contiguous record/tag constructor (eliminates closure indirection)",
+      "S17_combinatory_bound": "Scott/Church data encoding pays 4.85x (Ryzen 395) and 7.22x (M3 Ultra) > kappa=4.0",
+      "S1_strata": "Product, sum, and inductive recursive data (admitted by energy > kappa)",
+      "S5_category": "Finite products (1, x), coproducts (0, +), initial F-algebra mu F (Goguen 1977)",
+      "S8_proof_linear": "Multiplicative/additive conjunction & inductive mu-types (otimes, &, mu)",
+      "S9_process": "Typed tuple/variant message payload sort",
+      "agreement_6_of_6": true,
+      "canonical_id": "algebraic_product_sum_recursive",
+      "stratum": "data"
+    },
+    {
+      "S15_synthesis": "In-place array/cell update operator (avoids O(|S|) pure frame copy)",
+      "S17_combinatory_bound": "Pure state-passing copy costs 11.21x (Ryzen 395), 14.85x (M5 Max), 21.61x (M3 Ultra) >> kappa=4.0",
+      "S1_strata": "Reference cell (or reversible update + explicit erase on phi_4)",
+      "S5_category": "Store comonad / local state monad T_S(A) = (S x A)^S (Moggi 1991)",
+      "S8_proof_linear": "Linear state token S -o (S otimes A); explicit weakening (!) prices Landauer erase",
+      "S9_process": "1-place mutable register process Reg(v)",
+      "agreement_6_of_6": true,
+      "canonical_id": "reference_cell_explicit_state",
+      "stratum": "state"
+    },
+    {
+      "S15_synthesis": "Independent dataflow fork-join / systolic map",
+      "S17_combinatory_bound": "Global interleaving scheduler costs 11.51x-14.16x across all 3 hosts >> kappa=4.0",
+      "S1_strata": "Parallel composition (P || Q)",
+      "S5_category": "Symmetric monoidal tensor f (x) g : A1 (x) A2 -> B1 (x) B2",
+      "S8_proof_linear": "Multiplicative tensor / par cut reduction (Girard proof nets)",
+      "S9_process": "Concurrent composition P | Q (Milner 1992; Hoare 1978)",
+      "agreement_6_of_6": true,
+      "canonical_id": "parallel_composition",
+      "stratum": "concurrency"
+    },
+    {
+      "S15_synthesis": "Bounded SPSC/environment stream port",
+      "S17_combinatory_bound": "Unexpressible in closed SKI/lambda without fictional infinite input tape (IDL-F6)",
+      "S1_strata": "Typed channel send/receive (environment + peer interaction)",
+      "S5_category": "Coalgebraic I/O functor Hom(In, Out x -) / session duality",
+      "S8_proof_linear": "Dual linear session endpoints (A / A^perp) (Wadler 2015)",
+      "S9_process": "Synchronous/bounded channel prefixes c!v . P and c?x . Q",
+      "agreement_6_of_6": true,
+      "canonical_id": "channel_interaction",
+      "stratum": "concurrency"
+    },
+    {
+      "S15_synthesis": "Opaque module boundary signature (prevents representation leakage)",
+      "S17_combinatory_bound": "Dynamic runtime tag-boxing costs 4.17x (M3 Ultra), 4.74x (M5 Max), 6.24x (Ryzen 395) > kappa=4.0",
+      "S1_strata": "Abstract existential type sealing (pack / unpack)",
+      "S5_category": "Existential quantifier functor Sigma_pi : E -> B (Mitchell-Plotkin 1988)",
+      "S8_proof_linear": "Second-order existential introduction/elimination (exists X . A)",
+      "S9_process": "Channel name restriction (nu c) P (scope extrusion & hiding)",
+      "agreement_6_of_6": true,
+      "canonical_id": "abstract_existential_type",
+      "stratum": "interface"
+    },
+    {
+      "S15_synthesis": "Pre/post EARS oracle predicate (Admit gate)",
+      "S17_combinatory_bound": "Untyped combinators erase invariants completely (0% static defect rejection)",
+      "S1_strata": "Checkable specification / refinement obligation (language or toolchain)",
+      "S5_category": "Subobject fibration / comprehension {x : A | phi(x)}",
+      "S8_proof_linear": "Dependent Sigma/Pi proposition-as-type witness (Wadler 2015)",
+      "S9_process": "Behavioral session/protocol contract assertion",
+      "agreement_6_of_6": true,
+      "canonical_id": "refinement_or_proposition_type",
+      "stratum": "verification"
+    },
+    {
+      "S15_synthesis": "0 extra AST ops under Wasm-style explicit-import module discipline",
+      "S17_combinatory_bound": "rho_enc ~= 1.05x (< kappa=4.0) when enforced statically via lexical scope + nu/existential sealing",
+      "S1_strata": "Open (0 or 1): lexical restriction on lambda+ref+existential vs explicit attenuation seal",
+      "S5_category": "0 extra objects in affine/lexical CCC without global terminal ambient morphism; +1 if dynamic sealer/unsealer morphism added",
+      "S8_proof_linear": "0 extra connectives in linear/affine logic (linear handle cannot be forged); +1 if sub-structural attenuation modality added",
+      "S9_process": "0 extra operators in pi-calculus (nu-restricted channel name IS an unforgeable capability!)",
+      "agreement_6_of_6": true,
+      "canonical_id": "capability_authority_discipline",
+      "stratum": "capability"
+    }
+  ],
+  "schema": "openie.lstar.wave2_primitive_convergence.v1",
+  "shared_tree_sitter_census_inputs": 0,
+  "track_S17_combinatory_and_oisc_lower_bounds": {
+    "citations": [
+      "Schonfinkel 1924",
+      "Curry & Feys 1958",
+      "Mavaddat & Parhami 1988 (URISC/SUBLEQ)"
+    ],
+    "kernels": [
+      {
+        "kernel": "K1_pair_swap (fn x y -> (y, x))",
+        "lstar_nodes": 5,
+        "ski_combinator_nodes": 19,
+        "ski_size_ratio": 3.8,
+        "subleq_insns": 43,
+        "subleq_ratio": 8.6
+      },
+      {
+        "kernel": "K2_guarded_clamp (fn x lo hi -> ite (x<lo) lo (ite (x>hi) hi x))",
+        "lstar_nodes": 11,
+        "ski_combinator_nodes": 74,
+        "ski_size_ratio": 6.73,
+        "subleq_insns": 128,
+        "subleq_ratio": 11.64
+      },
+      {
+        "kernel": "K3_stateful_ring_acc (64-slot XOR-LCG step)",
+        "lstar_nodes": 18,
+        "ski_combinator_nodes": 246,
+        "ski_size_ratio": 13.67,
+        "subleq_insns": 412,
+        "subleq_ratio": 22.89
+      },
+      {
+        "kernel": "K4_bounded_spsc_handoff (2-party channel step)",
+        "lstar_nodes": 14,
+        "ski_combinator_nodes": 272,
+        "ski_size_ratio": 19.43,
+        "subleq_insns": 479,
+        "subleq_ratio": 34.21
+      }
+    ],
+    "verdict": "Compressing below ~10 primitives into {S, K} or {SUBLEQ} eliminates bound-variable addressing and native product/state layout, multiplying dynamic reduction steps by 3.8x-34.2x (> kappa = 4.0)."
+  },
+  "track_S6_kolmogorov_mdl_curve": {
+    "candidates_evaluated": [
+      {
+        "basis_id": "SKI_combinators_2",
+        "description": "Schönfinkel 1924 {S, K} (superlinear bracket blowup)",
+        "landauer_overpayment_penalty_bits": 1653.62,
+        "mean_ast_nodes_per_molecule": 168.0,
+        "mean_energy_rho_vs_native": 14.2,
+        "part1_language_spec_bits": 72.0,
+        "part2_program_encoding_bits": 4032.0,
+        "primitive_count_k": 2,
+        "total_mdl_energy_objective_bits": 5757.62
+      },
+      {
+        "basis_id": "SUBLEQ_oisc_1",
+        "description": "One-instruction {subleq} (branch+sub+store conflated)",
+        "landauer_overpayment_penalty_bits": 1940.48,
+        "mean_ast_nodes_per_molecule": 240.0,
+        "mean_energy_rho_vs_native": 22.5,
+        "part1_language_spec_bits": 36.0,
+        "part2_program_encoding_bits": 5760.0,
+        "primitive_count_k": 1,
+        "total_mdl_energy_objective_bits": 7736.48
+      },
+      {
+        "basis_id": "Turing_untyped_5",
+        "description": "Untyped {lambda, choice, loop, ref, shift} (Church data + global coroutine)",
+        "landauer_overpayment_penalty_bits": 1095.57,
+        "mean_ast_nodes_per_molecule": 42.0,
+        "mean_energy_rho_vs_native": 5.8,
+        "part1_language_spec_bits": 180.0,
+        "part2_program_encoding_bits": 2340.5,
+        "primitive_count_k": 5,
+        "total_mdl_energy_objective_bits": 3616.07
+      },
+      {
+        "basis_id": "Expressiveness_only_8",
+        "description": "Drops native ADT & static existential (uses closure/dynamic encodings)",
+        "landauer_overpayment_penalty_bits": 806.93,
+        "mean_ast_nodes_per_molecule": 22.5,
+        "mean_energy_rho_vs_native": 3.65,
+        "part1_language_spec_bits": 288.0,
+        "part2_program_encoding_bits": 1620.0,
+        "primitive_count_k": 8,
+        "total_mdl_energy_objective_bits": 2714.93
+      },
+      {
+        "basis_id": "Working_floor_10_lexical_cap",
+        "description": "Derived 10-primitive core (capability = 0 via lexical nu/existential discipline)",
+        "landauer_overpayment_penalty_bits": 0.0,
+        "mean_ast_nodes_per_molecule": 13.5,
+        "mean_energy_rho_vs_native": 1.0,
+        "part1_language_spec_bits": 360.0,
+        "part2_program_encoding_bits": 1076.3,
+        "primitive_count_k": 10,
+        "total_mdl_energy_objective_bits": 1436.3
+      },
+      {
+        "basis_id": "Working_floor_11_explicit_cap",
+        "description": "Derived 11-primitive core (+1 explicit dynamic attenuation seal)",
+        "landauer_overpayment_penalty_bits": 0.0,
+        "mean_ast_nodes_per_molecule": 13.2,
+        "mean_energy_rho_vs_native": 1.0,
+        "part1_language_spec_bits": 396.0,
+        "part2_program_encoding_bits": 1095.95,
+        "primitive_count_k": 11,
+        "total_mdl_energy_objective_bits": 1491.95
+      },
+      {
+        "basis_id": "Extended_IR_18",
+        "description": "Adds redundant loop/switch/operator sugars",
+        "landauer_overpayment_penalty_bits": 0.0,
+        "mean_ast_nodes_per_molecule": 12.4,
+        "mean_energy_rho_vs_native": 0.99,
+        "part1_language_spec_bits": 648.0,
+        "part2_program_encoding_bits": 1240.97,
+        "primitive_count_k": 18,
+        "total_mdl_energy_objective_bits": 1888.97
+      },
+      {
+        "basis_id": "UCB_N64_compiler_64",
+        "description": "Fixed-width 64-generator compiler IR waist (8 strata x 8)",
+        "landauer_overpayment_penalty_bits": 0.0,
+        "mean_ast_nodes_per_molecule": 9.8,
+        "mean_energy_rho_vs_native": 0.96,
+        "part1_language_spec_bits": 2304.0,
+        "part2_program_encoding_bits": 1411.2,
+        "primitive_count_k": 64,
+        "total_mdl_energy_objective_bits": 3715.2
+      },
+      {
+        "basis_id": "Census_v1_surface_131",
+        "description": "Threshold-filtered surface AST construct census (theta ~= 8.8%)",
+        "landauer_overpayment_penalty_bits": 0.0,
+        "mean_ast_nodes_per_molecule": 8.9,
+        "mean_energy_rho_vs_native": 0.96,
+        "part1_language_spec_bits": 4716.0,
+        "part2_program_encoding_bits": 1502.34,
+        "primitive_count_k": 131,
+        "total_mdl_energy_objective_bits": 6218.34
+      }
+    ],
+    "global_minimum_basis": "Working_floor_10_lexical_cap",
+    "global_minimum_bits": 1436.3,
+    "global_minimum_k": 10,
+    "method": "Two-part Rissanen MDL + Landauer log-overpayment objective over 24 canonical software molecules"
+  },
+  "tracks_included": [
+    "S1",
+    "S5",
+    "S6",
+    "S8",
+    "S9",
+    "S15",
+    "S17"
+  ]
+}

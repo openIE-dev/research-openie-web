@@ -1,0 +1,30 @@
+{
+  "bundle_uri": "/syndication/tiktok/ideal-language-derivation.json",
+  "video_uri": "/media/tv/tiktok/ideal-language-derivation-tiktok.mp4",
+  "poster_uri": "/media/tv/tiktok/ideal-language-derivation-tiktok.jpg",
+  "vtt_uri": "/media/tv/tiktok/ideal-language-derivation-tiktok.vtt",
+  "fallback_video_uri": "/media/tv/films/ideal-language-derivation-15s.mp4",
+  "pull_url": "https://research.openie.dev/media/tv/tiktok/ideal-language-derivation-tiktok.mp4",
+  "caption_utf16_chars": 706,
+  "caption": "The Prototypical Ideal Language - 10 Core Primitives (6/6 Tracks) · 64/64 Holdouts · Candidate Open\n\n1) We used to count the building blocks of software, and we counted 131.\n2) That number came from a cutoff we chose, so now we derive the blocks instead.\n3) Every building block must earn its place: fewest pieces, least energy, and nothing missing.\n\nEnergy (Chip Energy Counter): Rootless built-in chip energy counters across Apple M5 Max, Apple M3 Ultra, and Ryzen silicon; no board shunt.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #physics #thermodynamics #ai #computerscience · Source sheet: https://research.openie.dev/sourcesheets/ideal-language-derivation/",
+  "api_v2_init_payload": {
+    "post_info": {
+      "title": "The Prototypical Ideal Language - 10 Core Primitives (6/6 Tracks) · 64/64 Holdouts · Candidate Open\n\n1) We used to count the building blocks of software, and we counted 131.\n2) That number came from a cutoff we chose, so now we derive the blocks instead.\n3) Every building block must earn its place: fewest pieces, least energy, and nothing missing.\n\nEnergy (Chip Energy Counter): Rootless built-in chip energy counters across Apple M5 Max, Apple M3 Ultra, and Ryzen silicon; no board shunt.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #physics #thermodynamics #ai #computerscience · Source sheet: https://research.openie.dev/sourcesheets/ideal-language-derivation/",
+      "privacy_level": "PUBLIC_TO_EVERYONE",
+      "disable_duet": false,
+      "disable_comment": false,
+      "disable_stitch": false,
+      "video_cover_timestamp_ms": 1000,
+      "brand_content_toggle": false,
+      "brand_organic_toggle": false,
+      "is_aigc": true
+    },
+    "source_info": {
+      "source": "PULL_FROM_URL",
+      "video_url": "https://research.openie.dev/media/tv/tiktok/ideal-language-derivation-tiktok.mp4"
+    }
+  },
+  "privacy_level": "PUBLIC_TO_EVERYONE",
+  "is_aigc": true,
+  "content_blake3": "f4bb070152a2b9b59221b488aa77cdad41214adacba83a01fc2be949d3ce2977"
+}

@@ -416,7 +416,10 @@
   "meter_separation_invariant": "measured_j (inline DC rail shunt), reported_j (RAPL / macmon IOReport), est_j (Horowitz analytical), and Class-C sibling imputations are stored in disjoint tables and NEVER summed or mixed.",
   "on_chip_counter_reported_j_pilots": {
     "djc_asus_rog_rapl": "energy-receipts/djc-asus-rog-rapl-pilot.json",
-    "m5_max_macmon": "energy-receipts/m5-max-macmon-pilot.json"
+    "framework_ryzen_ai_max_395_rapl": "energy-receipts/framework-ryzen-ai-max-395-rapl.json",
+    "m3_ultra_macmon_20lang": "energy-receipts/m3-ultra-macmon-multilang.json",
+    "m5_max_macmon": "energy-receipts/m5-max-macmon-pilot.json",
+    "m5_max_macmon_wave2": "energy-receipts/m5-max-macmon-wave2.json"
   },
   "pinned_date": "2026-12-02",
   "track": "S16",

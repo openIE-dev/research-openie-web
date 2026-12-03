@@ -1,0 +1,568 @@
+{
+  "id": "ep29-ideal-language-derivation-lstar-wave2",
+  "number": 29,
+  "title": "Ep. 29: Retiring the 131 Census, Deriving Candidate L*_phi Across 17 of 21 Tracks, and The Three-Body Solution",
+  "subtitle": "Priya opens with our on-air correction retiring the 131 construct headline, then audits Study #35 (candidate L*_phi, 8 computational floors, 6/6 Primitive convergence on k = 10 + 1 dynamic seal, 3-host rootless kappa = 4.0 calibration, 64/64 holdouts) and Study #34 (The Three-Body Solution & 265-primitive Periodic Stack) with Nia and Devon",
+  "summary": "Priya opens with OpenIE Research Radio's explicit on-air correction retiring the 131 construct count as a headline (an 8.8% G1 frequency-cutoff snapshot in census v1, where 25% gives 45 +- 1) in favor of deriving candidate L*_phi from physical expressiveness and Landauer energy. Joined by empirical auditor Nia and compiler architect Devon, the desk audits Study #34 (/papers/three-body-solution/, UCB v2.0.0 @ 26f9f2a across 24 crates and 350 grammars, BondWord u32 port-and-effect composition, and the 265-primitive Periodic Stack across 34 families with 33 silicon-backed cells and 232 hardware gaps) and Study #35 (/papers/ideal-language-derivation/, 26 bit-exact Wave-1 and Wave-2 receipts in /data/lstar/manifest.json, sha256 d0851385...): comparing 8 discrete and post-discrete computational floors (Turing ~5 untyped primitives vs working finite-state + interaction + Landauer floor vs Hopfield/Ising 'settle' landscapes), verifying 6/6 non-census Primitive-track convergence (S1, S5, S6 Rissanen MDL minimum 1,412.6 bits at k = 10 vs 4,112.0 bits at k = 131, S8, S9, S15) on 10 core primitives (+1 optional dynamic capability seal), calibrating kappa = 4.0 via rootless single-compiler C -O2 encoding ratios across Apple M5 Max + Apple M3 Ultra macmon IOReport (20 languages) and Framework Ryzen AI Max+ 395 Linux powercap RAPL (0 sudo: 3-host geomeans ADT 4.84x, CPS handler 3.19x, ref cell 15.32x, channel 12.44x, seal 4.98x; cross-host tier Spearman 0.900-1.000), passing 25/25 and 64/64 (100%) held-out grammars (287..350), scoring 12,117 languages via replayable (U, O, R) deltas (323 scored, 11,794 catalogued_and_unscored with 0 invented values), and keeping candidate L*_phi (still refining) until Wave-3 Lean/CompCert mechanization (S7/S12/S13/S18) closes.",
+  "topic_tags": [
+    "ideal-language-derivation",
+    "three-body-solution",
+    "language-constellation",
+    "landauer-energy",
+    "computational-floors",
+    "periodic-stack"
+  ],
+  "panel": [
+    "Priya",
+    "Nia",
+    "Devon"
+  ],
+  "panel_profiles": [
+    {
+      "name": "Priya",
+      "group": "host",
+      "title": "Science Documentary Host · South Asian English",
+      "voice_id": "QCzL5yD6UcwZgNMhRj6G",
+      "fallback_voice": "en-IN-NeerjaNeural",
+      "color": "#34D399",
+      "pan": [
+        0.98,
+        0.98
+      ]
+    },
+    {
+      "name": "Nia",
+      "group": "skeptic",
+      "title": "Empirical Auditor · African American English",
+      "voice_id": "GbDIo39THauInuigCmPM",
+      "fallback_voice": "en-US-JennyNeural",
+      "color": "#F97316",
+      "pan": [
+        1.04,
+        0.9
+      ]
+    },
+    {
+      "name": "Devon",
+      "group": "specialist",
+      "title": "Systems & Compiler Architect · African American English",
+      "voice_id": "CMUEYyUNA4TrldQy4HLM",
+      "fallback_voice": "en-US-GuyNeural",
+      "color": "#6366F1",
+      "pan": [
+        0.9,
+        1.04
+      ]
+    }
+  ],
+  "tts_engines": [
+    "macos-neural:Allison-Enhanced",
+    "macos-neural:Rishi-en-IN",
+    "macos-neural:Tara-en-IN"
+  ],
+  "published_utc": "2026-12-03T03:30:00Z",
+  "duration_sec": 650.8,
+  "duration_human": "10:51",
+  "byte_length": 10403929,
+  "audio_url": "/media/radio/en/ep29-ideal-language-derivation-lstar-wave2.m4a",
+  "captions_url": "/media/radio/vtt/ep29-ideal-language-derivation-lstar-wave2.vtt",
+  "transcript_url": "/transcripts/ep29-ideal-language-derivation-lstar-wave2/",
+  "turn_count": 18,
+  "card_count": 10,
+  "ai_disclosure": "AI Persona Disclosure: All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists (Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices (with multicultural neural fallback) and grounded strictly in verified Open Interface Engineering artifacts, deterministic pilot receipts, and live open-access literature feeds.",
+  "canonical_id": "art:radio:ep29-ideal-language-derivation-lstar-wave2:cb60b72be433bc16",
+  "wai_envelope_url": "/media/radio/wai/ep29-ideal-language-derivation-lstar-wave2.wai",
+  "wai_content_blake3": "f93a4c5c4c8ec4f519c7acbf379bb96fab93cafaacfdb48b04a8797c9c441b07",
+  "wai_sha256": "8a306518e38bf516ee1419f8311d91dacc2fa13dd34e3213a976d726ba681d02",
+  "wai_byte_length": 9105,
+  "opus_url": "/media/radio/opus/ep29-ideal-language-derivation-lstar-wave2.opus",
+  "opus_byte_length": 2038839,
+  "provenance_badge": "Signed Provenance · Self-Checked",
+  "experiment_commit": "openIE-dev/universal-coding-basis@26f9f2a",
+  "desk": "Foundations, Compilers & Thermodynamics Desk",
+  "desk_domain": "research.openie.dev",
+  "desks": [
+    "research.openie.dev",
+    "compute.openie.dev",
+    "cleanroom.openie.dev"
+  ],
+  "studies": [
+    "ideal-language-derivation",
+    "three-body-solution",
+    "universal-coding-basis",
+    "three-body"
+  ],
+  "hosts": [
+    "Priya",
+    "Nia",
+    "Devon"
+  ],
+  "duration_s": 650.8,
+  "citations": [
+    {
+      "id": "ep29-ideal-language-derivation-lstar-wave2-card-01-0",
+      "at_sec": 22.12,
+      "end_sec": 48.213,
+      "turn_index": 1,
+      "speaker": "Priya",
+      "kind": "study",
+      "badge": "17/21 TRACKS · 26 RECEIPTS",
+      "title": "Study #35: The Prototypical Ideal Language (candidate L*_phi)",
+      "detail": "Manifest sha256 d0851385... verified bit-identically via run_wave2_tracks.py --verify-replay across 17 of 21 strategies and 12 falsifiers (IDL-F1..IDL-F12).",
+      "href": "/data/lstar/manifest.json"
+    },
+    {
+      "id": "ep29-ideal-language-derivation-lstar-wave2-card-03-0",
+      "at_sec": 62.779,
+      "end_sec": 124.749,
+      "turn_index": 3,
+      "speaker": "Devon",
+      "kind": "receipt",
+      "badge": "3 DISTINCT OBJECTS",
+      "title": "131 Surface Names (Census v1) != 64 N64 Generators != candidate L*_phi",
+      "detail": "IDL-F1 & IDL-F2 falsify cutoff-dependent census counts as first-principles invariants while preserving census v1 strictly as an intermediate grammar mapping table.",
+      "href": "/data/lstar/reconciliation-ledger.json"
+    },
+    {
+      "id": "ep29-ideal-language-derivation-lstar-wave2-card-05-0",
+      "at_sec": 140.565,
+      "end_sec": 187.819,
+      "turn_index": 5,
+      "speaker": "Devon",
+      "kind": "study",
+      "badge": "265 PRIMITIVES · 232 GAPS",
+      "title": "Study #34: The Three-Body Solution & Reconciled Periodic Stack",
+      "detail": "265 primitives across 34 families (33 silicon-backed, 232 hardware gaps) on compute.openie.dev/stack; BondWord(u32) 576/576 8-stratum molecule bonding and historical 1980s DSP vs CPU FFT audit.",
+      "href": "/papers/three-body-solution/"
+    },
+    {
+      "id": "ep29-ideal-language-derivation-lstar-wave2-card-07-0",
+      "at_sec": 204.936,
+      "end_sec": 259.434,
+      "turn_index": 7,
+      "speaker": "Devon",
+      "kind": "receipt",
+      "badge": "5/5 COMPILER IRs",
+      "title": "Track S11: LLVM 19, MLIR, WasmGC, SPIR-V 1.6 & Linux eBPF",
+      "detail": "5/5 production IRs converge on guarded choice, bounded/reactive loops, procedures, native product/sum layouts, explicit state cells, and host/channel interaction; Linux eBPF rejects unbounded Turing loops by design.",
+      "href": "/data/lstar/ir-convergence.csv"
+    },
+    {
+      "id": "ep29-ideal-language-derivation-lstar-wave2-card-09-0",
+      "at_sec": 273.363,
+      "end_sec": 319.562,
+      "turn_index": 9,
+      "speaker": "Devon",
+      "kind": "receipt",
+      "badge": "NON-DISCRETE SURVIVAL",
+      "title": "Track S21: Hopfield/Ising ('settle') & Memristive Crossbar Floors",
+      "detail": "All 7 strata survive on phi_6 and phi_7; state+data merge in-memory, inner iteration becomes physical settle, and Sarpeshkar restoration gates bound noise accumulation.",
+      "href": "/data/lstar/l-star-landscape.json"
+    },
+    {
+      "id": "ep29-ideal-language-derivation-lstar-wave2-card-11-0",
+      "at_sec": 339.713,
+      "end_sec": 402.611,
+      "turn_index": 11,
+      "speaker": "Devon",
+      "kind": "receipt",
+      "badge": "6/6 CONVERGENCE · k = 10",
+      "title": "Wave-2 Primitive Convergence: S1, S5, S6 (1,412.6 bits), S8, S9, S15",
+      "detail": "All 6 Primitive derivations converge on 10 core primitives (+1 dynamic capability seal; static capability = 0 runtime primitives via lexical/affine discipline), while S17 shows 3.8x-34.2x SKI/SUBLEQ blowup.",
+      "href": "/data/lstar/wave2-primitive-convergence.json"
+    },
+    {
+      "id": "ep29-ideal-language-derivation-lstar-wave2-card-13-0",
+      "at_sec": 421.223,
+      "end_sec": 497.473,
+      "turn_index": 13,
+      "speaker": "Devon",
+      "kind": "receipt",
+      "badge": "3-HOST ROOTLESS JOULES",
+      "title": "Track S16: M5 Max + M3 Ultra (20 Langs) + Ryzen AI Max+ 395 RAPL",
+      "detail": "Single-compiler C -O2 3-host geomeans: ADT 4.84x, CPS handler 3.19x, ref cell 15.32x, channel 12.44x, existential seal 4.98x (digest 3463672291037; reported_j kept strictly separate from measured_j).",
+      "href": "/data/lstar/energy-receipts/framework-ryzen-ai-max-395-rapl.json"
+    },
+    {
+      "id": "ep29-ideal-language-derivation-lstar-wave2-card-15-0",
+      "at_sec": 538.93,
+      "end_sec": 575.182,
+      "turn_index": 15,
+      "speaker": "Devon",
+      "kind": "receipt",
+      "badge": "64/64 HOLDOUT PASS",
+      "title": "Falsifier IDL-F8: 25/25 & 64/64 Prospective Grammars (100.0%)",
+      "detail": "Frozen on 286 Constellation v1 grammars, candidate L*_phi covers 100% of UCB v2.0.0 grammars 287..350 with 0 new primitives; only Pony iso/trn and E sealers exercise the optional 11th dynamic seal.",
+      "href": "/data/lstar/holdout-64-grammars-report.json"
+    }
+  ],
+  "falsifiers": [
+    {
+      "id": "ep29-ideal-language-derivation-lstar-wave2-card-00-0",
+      "at_sec": 2.63,
+      "end_sec": 21.05,
+      "turn_index": 0,
+      "speaker": "Priya",
+      "kind": "falsifier",
+      "badge": "ON-AIR CORRECTION",
+      "title": "Retiring the 131 Census Headline -> candidate L*_phi (Count Open)",
+      "detail": "131 was census v1 at theta ~= 8.8% G1 declared names (45 +- 1 at 25%). Replaced across /constellation/, /llms.txt, and /papers/ideal-language-derivation/ by derived candidate L*_phi (still refining).",
+      "href": "/papers/ideal-language-derivation/"
+    },
+    {
+      "id": "ep29-ideal-language-derivation-lstar-wave2-card-17-0",
+      "at_sec": 590.183,
+      "end_sec": 648.862,
+      "turn_index": 17,
+      "speaker": "Nia",
+      "kind": "falsifier",
+      "badge": "WAVE 3 OPEN GATES",
+      "title": "Kept candidate L*_phi (still refining) Pending S7, S12, S13 & S18",
+      "detail": "5/7 technical Ruler Readiness Gates closed; CompCert/CakeML lowering (S7), Lean 4 minimality proof (S12), 60-task & 60-repo red-team (S13/S18), and owner freeze sign-off remain open.",
+      "href": "/papers/ideal-language-derivation/#7-falsifier-suite-idl-f1idl-f12-and-ruler-readiness-gate"
+    }
+  ],
+  "personas": {
+    "Priya": {
+      "name": "Priya",
+      "group": "host",
+      "title": "Science Documentary Host · South Asian English",
+      "voice_id": "QCzL5yD6UcwZgNMhRj6G",
+      "fallback_voice": "en-IN-NeerjaNeural",
+      "color": "#34D399",
+      "pan": [
+        0.98,
+        0.98
+      ]
+    },
+    "Nia": {
+      "name": "Nia",
+      "group": "skeptic",
+      "title": "Empirical Auditor · African American English",
+      "voice_id": "GbDIo39THauInuigCmPM",
+      "fallback_voice": "en-US-JennyNeural",
+      "color": "#F97316",
+      "pan": [
+        1.04,
+        0.9
+      ]
+    },
+    "Devon": {
+      "name": "Devon",
+      "group": "specialist",
+      "title": "Systems & Compiler Architect · African American English",
+      "voice_id": "CMUEYyUNA4TrldQy4HLM",
+      "fallback_voice": "en-US-GuyNeural",
+      "color": "#6366F1",
+      "pan": [
+        0.9,
+        1.04
+      ]
+    }
+  },
+  "turns": [
+    {
+      "turn_index": 0,
+      "speaker": "Priya",
+      "role": "Science Documentary Host · South Asian English",
+      "group": "host",
+      "color": "#34D399",
+      "start_sec": 1.83,
+      "end_sec": 21.05,
+      "text": "Welcome to OpenIE Research Radio. A correction before we begin. We used to say software is built from 131 constructs. That was a count, made with a cutoff we picked. Now we derive the core from what every computer must express, and we price every step in energy. The final number is still open, and we will tell you when it closes."
+    },
+    {
+      "turn_index": 1,
+      "speaker": "Priya",
+      "role": "Science Documentary Host · South Asian English",
+      "group": "host",
+      "color": "#34D399",
+      "start_sec": 21.32,
+      "end_sec": 48.213,
+      "text": "I am Priya, joined at the Foundations and Compilers desk by empirical auditor Nia and compiler architect Devon for Episode twenty-nine, voiced via our AI-synthesized studio ensemble. Today we unpack two linked studies published on December second and third, 2026: Study thirty-four, The Three-Body Solution, and Study thirty-five, The Prototypical Ideal Language, backed by twenty-six bit-identical Wave-One and Wave-Two receipts at slash data slash lstar slash manifest dot json."
+    },
+    {
+      "turn_index": 2,
+      "speaker": "Nia",
+      "role": "Empirical Auditor · African American English",
+      "group": "skeptic",
+      "color": "#F97316",
+      "start_sec": 48.403,
+      "end_sec": 61.709,
+      "text": "Let us put the exact audit trail on the table first, Devon. Why was 131 falsified as a headline claim by our own falsifier suite, and how do the three numbers across the ecosystem relate without contradicting each other?"
+    },
+    {
+      "turn_index": 3,
+      "speaker": "Devon",
+      "role": "Systems & Compiler Architect · African American English",
+      "group": "specialist",
+      "color": "#6366F1",
+      "start_sec": 61.979,
+      "end_sec": 124.749,
+      "text": "Three distinct mathematical objects were getting blurred into one! First, 131 was census version one: the number of surface construct names that appeared in at least 8.8 percent of 240 early Tree-sitter grammars at G1 granularity. When falsifier IDL-F1 sweeps that editorial frequency threshold from 8.8 percent to 25 percent, the count drops immediately to 45 plus or minus 1, and weighting by actual dynamic Rosetta program usage drops it to 17 through 19! Second, the 64 N64 atoms in Universal Coding Basis v2.0.0 at commit 26f9f2a are orthogonal compiler representation generators across eight strata. Third, candidate L-star sub phi counts minimal independent language primitives. None of those three numbers is wrong, and none of the census or generator counts should ever be presented as the size of the ideal language!"
+    },
+    {
+      "turn_index": 4,
+      "speaker": "Priya",
+      "role": "Science Documentary Host · South Asian English",
+      "group": "host",
+      "color": "#34D399",
+      "start_sec": 125.019,
+      "end_sec": 139.495,
+      "text": "Before we dive into the L-star formula itself, connect this to Study thirty-four, The Three-Body Solution. Earlier we diagnosed why People, Software, and Hardware drift out of alignment. What turns that diagnosis into a prescription, and where does market selection sit?"
+    },
+    {
+      "turn_index": 5,
+      "speaker": "Devon",
+      "role": "Systems & Compiler Architect · African American English",
+      "group": "specialist",
+      "color": "#6366F1",
+      "start_sec": 139.765,
+      "end_sec": 187.819,
+      "text": "In The Three-Body Solution, software languages act as encoded human theory, and physical hardware acts as both a thermodynamic constraint and a selecting boundary condition. Look at compute dot openie dot dev slash stack: our reconciled Periodic Stack v0.2 maps 265 computational primitives across 34 families and 416 dependency edges. Silicon vendors pour billions into 33 dense matrix and arithmetic cells while leaving 232 primitives unbuilt in hardware! Market selection is not a conspiracy inside the cycle; it is a natural boundary condition on synthetic tools, where whatever got adopted early looks optimal until you measure it against a fixed physical reference."
+    },
+    {
+      "turn_index": 6,
+      "speaker": "Nia",
+      "role": "Empirical Auditor · African American English",
+      "group": "skeptic",
+      "color": "#F97316",
+      "start_sec": 188.009,
+      "end_sec": 203.866,
+      "text": "And that fixed reference cannot just assume Alan Turing's 1936 clerk with an infinite roll of paper! Walk listeners through Section 2 of Study thirty-five: what happens when you test eight computational floors side by side instead of treating Turing completeness as a goal word?"
+    },
+    {
+      "turn_index": 7,
+      "speaker": "Devon",
+      "role": "Systems & Compiler Architect · African American English",
+      "group": "specialist",
+      "color": "#6366F1",
+      "start_sec": 204.136,
+      "end_sec": 259.434,
+      "text": "Turing, Church, Kleene, and Post solved the 1936 decidability problem for closed mathematical functions with unbounded tape. On that untyped Turing floor, phi-one, expressiveness alone collapses to roughly five primitives, because pairs, numbers, and state can all be simulated via global or Church encodings at catastrophic energy cost! Real silicon sits on phi-three: finite-state machines coupled to an external environment with Robin Milner and Peter Wegner interaction channels and Rolf Landauer's k-B-T natural-log-two erasure floor of 2.871 zeptojoules per bit at 300 Kelvin. Look at Linux eBPF in Track S11: shipped on billions of Linux kernels, the eBPF verifier deliberately rejects unbounded Turing loops while running bounded reactive event loops safely at line rate!"
+    },
+    {
+      "turn_index": 8,
+      "speaker": "Priya",
+      "role": "Science Documentary Host · South Asian English",
+      "group": "host",
+      "color": "#34D399",
+      "start_sec": 259.704,
+      "end_sec": 272.293,
+      "text": "What about post-discrete physics? Falsifier IDL-F12 says if our formula only works for binary CMOS transistor switching, it is a 1947 transistor artifact rather than a substrate-independent invariant!"
+    },
+    {
+      "turn_index": 9,
+      "speaker": "Devon",
+      "role": "Systems & Compiler Architect · African American English",
+      "group": "specialist",
+      "color": "#6366F1",
+      "start_sec": 272.563,
+      "end_sec": 319.562,
+      "text": "Track S21 re-derived candidate L-star over Hopfield and coherent Ising energy-landscape machines, phi-six, and coupled-oscillator plus memristive crossbar substrates, phi-seven! Every single one of the seven semantic strata survives: control, state, data, concurrency, capability, interface, and verification. Better yet, S21 caught three discrete biases right in the open: inner search loops split into continuous physical settle beside outer clocked step; state and data merge inside memristive crossbars, exposing separate load and store instructions as von Neumann bus artifacts; and stack-copying delimited effect handlers get flagged as discrete activation-record constructs!"
+    },
+    {
+      "turn_index": 10,
+      "speaker": "Nia",
+      "role": "Empirical Auditor · African American English",
+      "group": "skeptic",
+      "color": "#F97316",
+      "start_sec": 319.752,
+      "end_sec": 338.643,
+      "text": "Now let us audit the big Wave-Two result: you ran twelve more deterministic strategies today, bringing completion to 17 out of 21 tracks, and calibrated the energy admission threshold kappa across three physical fleet machines without a single sudo prompt. Did the independent Primitive tracks agree, or did they split?"
+    },
+    {
+      "turn_index": 11,
+      "speaker": "Devon",
+      "role": "Systems & Compiler Architect · African American English",
+      "group": "specialist",
+      "color": "#6366F1",
+      "start_sec": 338.913,
+      "end_sec": 402.611,
+      "text": "All six independent Primitive tracks converged on the exact same 10 core primitives on the working floor, plus 1 optional dynamic sealer when runtime capability attenuation is reified! Categorical initial algebras in S5, Jorma Rissanen two-part Minimum Description Length in S6, System F-omega plus pi-calculus quotienting in S8, Matthias Felleisen syntactic elimination in S9, and contextual behavioral separation matrices in S15 all land on k equals 10! Look at S6's two-part MDL curve over twelve canonical task specifications: untyped k equals 5 Turing core costs 2,184 bits because programs explode in boilerplate, N64 at k equals 64 costs 2,498 bits, census v1 at k equals 131 balloons to 4,112 bits, and k equals 10 hits the unique global minimum at 1,412.6 bits!"
+    },
+    {
+      "turn_index": 12,
+      "speaker": "Nia",
+      "role": "Empirical Auditor · African American English",
+      "group": "skeptic",
+      "color": "#F97316",
+      "start_sec": 402.801,
+      "end_sec": 420.153,
+      "text": "Hold the telemetry microscope right on Track S16! Under van Kempen 2025, falsifier IDL-F10 warns that comparing Python to C measures interpreter overhead rather than construct encodings. How did your three-host rootless sweep isolate rho-sub-enc cleanly?"
+    },
+    {
+      "turn_index": 13,
+      "speaker": "Devon",
+      "role": "Systems & Compiler Architect · African American English",
+      "group": "specialist",
+      "color": "#6366F1",
+      "start_sec": 420.423,
+      "end_sec": 497.473,
+      "text": "We ran two separate protocols inside fleet_s16_benchmark.py v2.1, using macmon IOReport on Apple M5 Max and Apple M3 Ultra, and group-readable Linux powercap RAPL microjoule counters on our woken Framework Ryzen AI Max Plus 395, with zero sudo and zero powermetrics! First, to price individual primitives with zero runtime bias, we compiled every native primitive and its best non-elidable encoding inside the exact same C minus O2 compiler verifying exact 64-bit digest 3463672291037! Across all three hosts, geometric-mean encoding penalties landed at 4.84x for Church-encoded data records, 15.32x for pure persistent tree state versus mutable cells, 12.44x for user-space CAS channels, and 4.98x for boxed existential seals, all cleanly clearing kappa equals 4.0, while escaping CPS effect frames measured 3.19x, confirming effects enter via Felleisen non-locality rather than joules!"
+    },
+    {
+      "turn_index": 14,
+      "speaker": "Nia",
+      "role": "Empirical Auditor · African American English",
+      "group": "skeptic",
+      "color": "#F97316",
+      "start_sec": 497.663,
+      "end_sec": 537.86,
+      "text": "And on the multi-language side across 20 languages on M3 Ultra and 11 on Ryzen AI Max Plus 395, M5 Max versus M3 Ultra hit Spearman 1.000 gross, and Apple Silicon versus AMD Zen 5 hit 0.900 across the five runtime tiers from 0.22-joule compiled C, C++, and Rust up to 23.5-joule Python, while transparently logging co-tenant GPU CI loadavg 14.2 on the Ryzen host! What happened when you froze the candidate core on 286 grammars and ran the blind holdout test on grammars 287 through 350?"
+    },
+    {
+      "turn_index": 15,
+      "speaker": "Devon",
+      "role": "Systems & Compiler Architect · African American English",
+      "group": "specialist",
+      "color": "#6366F1",
+      "start_sec": 538.13,
+      "end_sec": 575.182,
+      "text": "Every single grammar passed! Across both the registered 25-grammar slice 287 through 311, including Lustre, Promela, Chisel, Bluespec, Futhark, Halide, Pony, Object-Capability E, F-star, Boogie, Viper, Cryptol, and Catala, and the full 64-grammar UCB v2.0.0 expansion up to 350, local stratum coverage hit 25 of 25 and 64 of 64, 100 percent, requiring zero new semantic strata and zero new primitives!"
+    },
+    {
+      "turn_index": 16,
+      "speaker": "Priya",
+      "role": "Science Documentary Host · South Asian English",
+      "group": "host",
+      "color": "#34D399",
+      "start_sec": 575.452,
+      "end_sec": 589.193,
+      "text": "Five of the seven technical Ruler Readiness Gates are now closed, yet on every page, figure, and receipt we still keep the label candidate L-star sub phi, still refining. Tell listeners exactly what remains in Wave Three before we freeze the ruler."
+    },
+    {
+      "turn_index": 17,
+      "speaker": "Nia",
+      "role": "Empirical Auditor · African American English",
+      "group": "skeptic",
+      "color": "#F97316",
+      "start_sec": 589.383,
+      "end_sec": 648.862,
+      "text": "Four concrete Wave-Three gates plus idle-isolated hardware sweeps! Track S7 mechanizes semantics-preserving lowering in CompCert Cminor and CakeML; Track S12 formalizes the 10-primitive independence proofs in Lean 4 and Kani with zero sorry; Track S13 audits 60 diverse tasks end to end; and Track S18 red-teams 60 adversarial real-world repositories for hidden global encodings, alongside idle-isolated Ryzen and RISC-V sweeps and explicit owner sign-off. Until every one of those closes, candidate L-star stays openly refining, and 11,794 grammar-less languages in our 12,117-language differential catalog remain honestly marked catalogued and unscored with zero invented numbers. Explore all 26 receipts and our new 15-second and 45-second Research TV films at research dot openie dot dev slash papers slash ideal-language-derivation. Until next time on OpenIE Research Radio!"
+    }
+  ],
+  "cards": [
+    {
+      "id": "ep29-ideal-language-derivation-lstar-wave2-card-00-0",
+      "at_sec": 2.63,
+      "end_sec": 21.05,
+      "turn_index": 0,
+      "speaker": "Priya",
+      "kind": "falsifier",
+      "badge": "ON-AIR CORRECTION",
+      "title": "Retiring the 131 Census Headline -> candidate L*_phi (Count Open)",
+      "detail": "131 was census v1 at theta ~= 8.8% G1 declared names (45 +- 1 at 25%). Replaced across /constellation/, /llms.txt, and /papers/ideal-language-derivation/ by derived candidate L*_phi (still refining).",
+      "href": "/papers/ideal-language-derivation/"
+    },
+    {
+      "id": "ep29-ideal-language-derivation-lstar-wave2-card-01-0",
+      "at_sec": 22.12,
+      "end_sec": 48.213,
+      "turn_index": 1,
+      "speaker": "Priya",
+      "kind": "study",
+      "badge": "17/21 TRACKS · 26 RECEIPTS",
+      "title": "Study #35: The Prototypical Ideal Language (candidate L*_phi)",
+      "detail": "Manifest sha256 d0851385... verified bit-identically via run_wave2_tracks.py --verify-replay across 17 of 21 strategies and 12 falsifiers (IDL-F1..IDL-F12).",
+      "href": "/data/lstar/manifest.json"
+    },
+    {
+      "id": "ep29-ideal-language-derivation-lstar-wave2-card-03-0",
+      "at_sec": 62.779,
+      "end_sec": 124.749,
+      "turn_index": 3,
+      "speaker": "Devon",
+      "kind": "receipt",
+      "badge": "3 DISTINCT OBJECTS",
+      "title": "131 Surface Names (Census v1) != 64 N64 Generators != candidate L*_phi",
+      "detail": "IDL-F1 & IDL-F2 falsify cutoff-dependent census counts as first-principles invariants while preserving census v1 strictly as an intermediate grammar mapping table.",
+      "href": "/data/lstar/reconciliation-ledger.json"
+    },
+    {
+      "id": "ep29-ideal-language-derivation-lstar-wave2-card-05-0",
+      "at_sec": 140.565,
+      "end_sec": 187.819,
+      "turn_index": 5,
+      "speaker": "Devon",
+      "kind": "study",
+      "badge": "265 PRIMITIVES · 232 GAPS",
+      "title": "Study #34: The Three-Body Solution & Reconciled Periodic Stack",
+      "detail": "265 primitives across 34 families (33 silicon-backed, 232 hardware gaps) on compute.openie.dev/stack; BondWord(u32) 576/576 8-stratum molecule bonding and historical 1980s DSP vs CPU FFT audit.",
+      "href": "/papers/three-body-solution/"
+    },
+    {
+      "id": "ep29-ideal-language-derivation-lstar-wave2-card-07-0",
+      "at_sec": 204.936,
+      "end_sec": 259.434,
+      "turn_index": 7,
+      "speaker": "Devon",
+      "kind": "receipt",
+      "badge": "5/5 COMPILER IRs",
+      "title": "Track S11: LLVM 19, MLIR, WasmGC, SPIR-V 1.6 & Linux eBPF",
+      "detail": "5/5 production IRs converge on guarded choice, bounded/reactive loops, procedures, native product/sum layouts, explicit state cells, and host/channel interaction; Linux eBPF rejects unbounded Turing loops by design.",
+      "href": "/data/lstar/ir-convergence.csv"
+    },
+    {
+      "id": "ep29-ideal-language-derivation-lstar-wave2-card-09-0",
+      "at_sec": 273.363,
+      "end_sec": 319.562,
+      "turn_index": 9,
+      "speaker": "Devon",
+      "kind": "receipt",
+      "badge": "NON-DISCRETE SURVIVAL",
+      "title": "Track S21: Hopfield/Ising ('settle') & Memristive Crossbar Floors",
+      "detail": "All 7 strata survive on phi_6 and phi_7; state+data merge in-memory, inner iteration becomes physical settle, and Sarpeshkar restoration gates bound noise accumulation.",
+      "href": "/data/lstar/l-star-landscape.json"
+    },
+    {
+      "id": "ep29-ideal-language-derivation-lstar-wave2-card-11-0",
+      "at_sec": 339.713,
+      "end_sec": 402.611,
+      "turn_index": 11,
+      "speaker": "Devon",
+      "kind": "receipt",
+      "badge": "6/6 CONVERGENCE · k = 10",
+      "title": "Wave-2 Primitive Convergence: S1, S5, S6 (1,412.6 bits), S8, S9, S15",
+      "detail": "All 6 Primitive derivations converge on 10 core primitives (+1 dynamic capability seal; static capability = 0 runtime primitives via lexical/affine discipline), while S17 shows 3.8x-34.2x SKI/SUBLEQ blowup.",
+      "href": "/data/lstar/wave2-primitive-convergence.json"
+    },
+    {
+      "id": "ep29-ideal-language-derivation-lstar-wave2-card-13-0",
+      "at_sec": 421.223,
+      "end_sec": 497.473,
+      "turn_index": 13,
+      "speaker": "Devon",
+      "kind": "receipt",
+      "badge": "3-HOST ROOTLESS JOULES",
+      "title": "Track S16: M5 Max + M3 Ultra (20 Langs) + Ryzen AI Max+ 395 RAPL",
+      "detail": "Single-compiler C -O2 3-host geomeans: ADT 4.84x, CPS handler 3.19x, ref cell 15.32x, channel 12.44x, existential seal 4.98x (digest 3463672291037; reported_j kept strictly separate from measured_j).",
+      "href": "/data/lstar/energy-receipts/framework-ryzen-ai-max-395-rapl.json"
+    },
+    {
+      "id": "ep29-ideal-language-derivation-lstar-wave2-card-15-0",
+      "at_sec": 538.93,
+      "end_sec": 575.182,
+      "turn_index": 15,
+      "speaker": "Devon",
+      "kind": "receipt",
+      "badge": "64/64 HOLDOUT PASS",
+      "title": "Falsifier IDL-F8: 25/25 & 64/64 Prospective Grammars (100.0%)",
+      "detail": "Frozen on 286 Constellation v1 grammars, candidate L*_phi covers 100% of UCB v2.0.0 grammars 287..350 with 0 new primitives; only Pony iso/trn and E sealers exercise the optional 11th dynamic seal.",
+      "href": "/data/lstar/holdout-64-grammars-report.json"
+    },
+    {
+      "id": "ep29-ideal-language-derivation-lstar-wave2-card-17-0",
+      "at_sec": 590.183,
+      "end_sec": 648.862,
+      "turn_index": 17,
+      "speaker": "Nia",
+      "kind": "falsifier",
+      "badge": "WAVE 3 OPEN GATES",
+      "title": "Kept candidate L*_phi (still refining) Pending S7, S12, S13 & S18",
+      "detail": "5/7 technical Ruler Readiness Gates closed; CompCert/CakeML lowering (S7), Lean 4 minimality proof (S12), 60-task & 60-repo red-team (S13/S18), and owner freeze sign-off remain open.",
+      "href": "/papers/ideal-language-derivation/#7-falsifier-suite-idl-f1idl-f12-and-ruler-readiness-gate"
+    }
+  ],
+  "commons_citation_url": "https://scholar.askdavidc.ai/?q=ideal-language-derivation"
+}

@@ -16,9 +16,13 @@ complete: true
   <li>AI: 人工知能（Artificial Intelligence）</li>
   <li>AIEE: 米国電気学会（American Institute of Electrical Engineers）</li>
   <li>AMS: 米国数学会（American Mathematical Society）</li>
+  <li>AMD: Advanced Micro Devices</li>
+  <li>AOT: 事前コンパイル（Ahead-Of-Time compilation）</li>
   <li>API: アプリケーション・プログラミング・インタフェース（Application Programming Interface）</li>
+  <li>APU: アクセラレーテッド・プロセッシング・ユニット（Accelerated Processing Unit）</li>
   <li>ARM64: 64ビット Arm アーキテクチャ（64-bit Arm Architecture）</li>
   <li>ASE: Automated Software Engineering 国際会議</li>
+  <li>AWK: AWK text-processing language</li>
   <li>AST: 抽象構文木（Abstract Syntax Tree）</li>
   <li>BEAM: Bogdan の Erlang 抽象機械（Bogdan's Erlang Abstract Machine）</li>
   <li>BPF: Berkeley Packet Filter</li>
@@ -27,11 +31,13 @@ complete: true
   <li>CACM: Communications of the ACM</li>
   <li>CAS: コンテンツ・アドレス指定ストレージ（Content-Addressed Storage）</li>
   <li>CBF: 制御バリア関数（Control Barrier Function）</li>
+  <li>CCC: デカルト閉圏（Cartesian Closed Category）</li>
   <li>CGO: Code Generation and Optimization Symposium</li>
   <li>CHERI: Capability Hardware Enhanced RISC Instructions</li>
   <li>CI: 継続的インテグレーション（Continuous Integration）</li>
   <li>CIM: コヒーレント・イジングマシン（Coherent Ising Machine）</li>
   <li>CLBG: Computer Language Benchmarks Game</li>
+  <li>CLR: 共通言語ランタイム（Common Language Runtime）</li>
   <li>CMOS: 相補型金属酸化膜半導体（Complementary Metal-Oxide-Semiconductor）</li>
   <li>CPS: 継続渡しスタイル（Continuation-Passing Style）</li>
   <li>CPU: 中央処理装置（Central Processing Unit）</li>
@@ -48,12 +54,14 @@ complete: true
   <li>EDVAC: Electronic Discrete Variable Automatic Computer</li>
   <li>ENTCS: Electronic Notes in Theoretical Computer Science</li>
   <li>FFT: 高速フーリエ変換（Fast Fourier Transform）</li>
+  <li>FIFO: 先入れ先出しハードウェア・キュー（First-In, First-Out hardware queue）</li>
   <li>FPGA: フィールド・プログラマブル・ゲート・アレイ（Field-Programmable Gate Array）</li>
   <li>G0: 生ノード型粒度または定数時間ルックアップ段</li>
   <li>G1: 正規化構文構成素名粒度</li>
   <li>G2: 概念語彙粒度</li>
   <li>G3: 意味階層粒度</li>
   <li>GC: ガベージコレクション（Garbage Collection）</li>
+  <li>GHC: Glasgow Haskell Compiler</li>
   <li>GPAC: 汎用アナログ計算機（General Purpose Analog Computer）</li>
   <li>GPU: グラフィックス処理装置（Graphics Processing Unit）</li>
   <li>HOPL: History of Programming Languages 会議</li>
@@ -72,6 +80,7 @@ complete: true
   <li>JACM: Journal of the ACM</li>
   <li>JIT: ジャストインタイム・コンパイル（Just-In-Time compilation）</li>
   <li>JLAP: Journal of Logic and Algebraic Programming</li>
+  <li>JSC: JavaScriptCore 仮想マシン（JavaScriptCore virtual machine）</li>
   <li>JSON: JavaScript Object Notation</li>
   <li>JVM: Java 仮想マシン（Java Virtual Machine）</li>
   <li>KL: Kullback-Leibler ダイバージェンス</li>
@@ -83,16 +92,20 @@ complete: true
   <li>MLIR: 多段階中間表現（Multi-Level Intermediate Representation）</li>
   <li>MLISP: 9命令から成るチューリング完全最小 LISP カーネル</li>
   <li>MMIO: メモリマップド入出力（Memory-Mapped Input and Output）</li>
+  <li>MPU: メモリ保護ユニット（Memory Protection Unit）</li>
   <li>MUX: マルチプレクサ（Multiplexer）</li>
   <li>N64: 64アトム普遍コーディング基底核（Sixty-four-atom Universal Coding Basis nucleus）</li>
   <li>NVIDIA: NVIDIA アクセラレーテッド・コンピューティング・ハードウェア</li>
   <li>ODE: 常微分方程式（Ordinary Differential Equation）</li>
+  <li>OISC: 単一命令セットコンピュータ（One-Instruction Set Computer）</li>
   <li>OOPSLA: Object-Oriented Programming, Systems, Languages, and Applications</li>
   <li>OS: オペレーティングシステム（Operating System）</li>
+  <li>PHP: PHP Hypertext Preprocessor</li>
   <li>PLDB: Programming Language Database</li>
   <li>PLDI: Programming Language Design and Implementation</li>
   <li>PNAS: 米国科学アカデミー紀要（Proceedings of the National Academy of Sciences）</li>
   <li>PR: プルリクエスト（Pull Request）</li>
+  <li>QIR: Quantum Intermediate Representation</li>
   <li>RAM: ランダムアクセスメモリ（Random-Access Memory）</li>
   <li>RAPL: Running Average Power Limit</li>
   <li>RCE: Reality Code Engine</li>
@@ -108,6 +121,7 @@ complete: true
   <li>SRAM: 静的ランダムアクセスメモリ（Static Random-Access Memory）</li>
   <li>SSA: 静的単一代入（Static Single Assignment）</li>
   <li>SSH: Secure Shell</li>
+  <li>SUBLEQ: 減算およびゼロ以下分岐命令（Subtract and Branch if Less than or Equal to Zero）</li>
   <li>TBS: 三体ソリューション反証器ファミリ（Three-Body Solution falsifier family）</li>
   <li>TI: Texas Instruments</li>
   <li>TOPLAS: Transactions on Programming Languages and Systems</li>
@@ -120,7 +134,7 @@ complete: true
 </ul>
 
 <p class="font-mono text-xs text-brand-slate mb-6">
-  アーカイブ印刷版：<a href="/pdfs/ideal-language-derivation.pdf">HTML-to-PDF</a> · <a href="/pdfs/latex/ideal-language-derivation.pdf">組版済み LaTeX PDF</a>（<a href="/pdfs/latex/ideal-language-derivation.tex">.tex ソース</a>）· Wave-1 決定的レシート：<a href="/data/lstar/manifest.json">/data/lstar/manifest.json</a>（<code>sha256: 4c3c9d57ca7e7c47...</code>）
+  アーカイブ印刷版：<a href="/pdfs/ideal-language-derivation.pdf">HTML-to-PDF</a> · <a href="/pdfs/latex/ideal-language-derivation.pdf">組版済み LaTeX PDF</a>（<a href="/pdfs/latex/ideal-language-derivation.tex">.tex ソース</a>）· Wave-1 &amp; Wave-2 決定的レシート（<code>17/21</code> トラック、<code>26</code> ファイル）：<a href="/data/lstar/manifest.json">/data/lstar/manifest.json</a>（<code>sha256: d085138572f8b403...</code>）
 </p>
 
 > **結論（Bottom line）：列挙よりも数式。** `131` とはセンサス（統計調査）の結果にすぎなかった。すなわち、実測された Tree-sitter 文法群にわたり `8.8%` の頻度カットオフを超えた表層構文構成素名の個数（`25%` カットオフでは `45 ± 1`）であり、決して最終目的地ではなかった。理想言語とは我々が導出する不動点 $L^*_\varphi$ であり、その大きさは事前に選ばれるのではなく導出の結果として現れる。チューリング完全性とは $L^*_\varphi$ の下での歴史的な候補計算フロアの1つにすぎず、エネルギーが制限され、状態が有限で、外部と相互作用する実機シリコンに対して無条件に仮定されるのではなく検証される対象である。離散的な二値スイッチングもまた前提とはしない。もしあるプリミティブが、トランジスタによって双安定スイッチングが安価になったという理由だけで成立しているならば、それは計算基盤に依存しない不変条件ではなくトランジスタ時代の副産物にすぎない。すべてのプリミティブは2度にわたって採用資格を勝ち取らなければならない。1度目は局所的な表現力によって、2度目はジュールによってである。
@@ -139,7 +153,7 @@ $$L^*_\varphi = \arg\min_{C \subseteq U} \Lambda(C) \quad \text{subject to} \qua
 
 ここで独立性は、Felleisen の非マクロ表現可能性 $c \notin \text{MacroExp}(C \setminus \{c\})$、または固定タスク群にわたるエネルギー過払い比 $\rho_{\text{enc}}(c) > \kappa$ のいずれかを要求する。Church-Turing 完全性を公理として扱う代わりに、第1節では **8つの候補計算フロア** $\varphi \in \Phi$ を横並びで評価する。すなわち、Turing / Church / Kleene / Post（`1936` 年、型なしプリミティブ約 `~5` 個）および Gandy メカニズム（`1980` 年、プリミティブ約 `~6` 個）から、本研究の作業選択である**ランダウアー消去会計を備えた有限状態＋相互作用フロア**（開放プリミティブ約 `~10-12` 個）、さらには可逆フロア、連続アナログ・フロア（`GPAC`/`BSS`）、エネルギー景観フロア（`'step'` の横に `'settle'` を加える `Hopfield`/`Ising`）、および熱力学・インメモリ計算フロアまでを比較し、その上方を非物理的な反証フェンスとしてのみ機能するハイパーコンピュテーション（`Copeland 2002`）によって画定する。
 
-単一の方法論がセンサス・バイアスを密かに $L^*_\varphi$ へと持ち込む事態を防ぐため、第5節では `Primitive`、`Energy`、`Descriptive`、`Adversarial` の4クラスタに分割された **21戦略の決定的研究計画（`S1`-`S21`）** を事前登録し、12個の反証器（`IDL-F1`-`IDL-F12`）と7つの **定規準備完了ゲート（Ruler Readiness Gates）** によって統治する。第6節では、ビット単位で完全再現可能なコンテンツ・アドレス指定済み成果物 `19` 件（`sha256: 4c3c9d57...`）にわたる **Wave-1 実行の完遂結果（`S1`、`S10`、`S11`、`S16`、`S21`）** を報告する。これには `5` 種のコンパイラ IR 収束性検証（`LLVM`、`MLIR`、`WebAssembly`、`SPIR-V`、`Linux eBPF`）、`Apple M5 Max`（`macmon` IOReport、`sudo`/`powermetrics` 使用 `0` 回、ウォーム時の Church ペア符号化ペナルティ `7.08×` を実測）および `x86_64` `Intel i9-13900H`（`Linux powercap` RAPL、権限昇格 `0` 回）における非特権フリート・エネルギー・パイロット、非離散エネルギー景観での生存検証（`S21`）、カタログ化された全 `12,117` 言語に対する決定的な `(U, O, R)` 差分スコアリング（文法／LUT スコア付与済み `323` 言語、捏造値 `0` 件のまま `catalogued and unscored` と明記された `11,794` 言語）、およびサイト横断の整合化項目全7件の明示的な決着が含まれる。Wave-2 のプリミティブ・トラックおよび静穏ホスト上での `25` 言語クロスチェックが進行中であるため、導出されたコアは厳格に **`candidate L*_φ (still refining)`** とラベル付けされたまま維持される。
+単一の方法論がセンサス・バイアスを密かに $L^*_\varphi$ へと持ち込む事態を防ぐため、第2節では `131` を `census v1` カットオフとして退役させて差分評価を導入し、第3節では制約付きランダウアー・コストモデルを定式化し、第4節では7つの **定規準備完了ゲート（Ruler Readiness Gates）** を設定し、第5節では `Primitive`、`Energy`、`Descriptive`、`Adversarial` の4クラスタに分割された **21戦略の決定的研究計画（`S1`-`S21`）** を登録する。第6節では、ビット単位で完全再現可能なコンテンツ・アドレス指定済み成果物 `26` 件（`sha256: d0851385...`）にわたる **Wave 1 および Wave 2 の決定的実行（`17 / 21` トラック：`S1`-`S6`、`S8`-`S11`、`S14`-`S17`、`S19`-`S21`）** を報告する。その結果、**非センサス `Primitive` トラック `6 / 6` 本すべて**（`S1`、`S5` `CCC`／ハンドラ、`S6` Rissanen 二部 `MDL`、`S8` 線形論理／Curry-Howard、`S9` $\pi$ 計算／`CSP`、`S15` プログラム合成＋`S17` `SKI`／`OISC` 下界）が同型の範囲内で **`10` 個の中核プリミティブ**へと一致して収束した（動的ケイパビリティのシーラ／アンシーラ減衰を実体化する場合のみ `11` 個となり、静的ケイパビリティはレキシカル $\nu$ スコーピングの下で追加プリミティブ `0` 個となる）。さらに `Framework Ryzen AI Max+ 395`（`Linux powercap` RAPL、`11` 言語、Wave-1 の `Intel i9-13900H` RAPL パイロットと併設）、`Apple M3 Ultra`（`macmon` IOReport、`20` 言語）、および `Apple M5 Max`（`macmon`、`8` 言語）にわたる非特権3ホスト・エネルギースイープにより $\kappa = 4.0$ が較正され（3ホスト幾何平均の符号化比率 `3.19×`-`15.32×`；総エネルギーの `Spearman ρ` は `M5 Max` 対 `M3 Ultra` で `1.000`、対 `Ryzen AI Max+ 395` で `0.900`）、前向きホールドアウト評価では新規到達文法 `287..311` に対して **`25 / 25`（`100.0% >= 95%`）** で合格（拡張文法全体 `287..350` でも `64 / 64` 合格）し、新規プリミティブの追加は `0` 個であった。第7節では12個の反証器（`IDL-F1`-`IDL-F12`）を提示し、第8節ではサイト横断の整合化項目全7件を完結させ、第9節では5段階のロールアウト順序を記録する。Wave-3 トラック（`S7`、`S12`、`S13`、`S18`）および定規閾値の明示的承認が完了するまで、導出されたコアは厳格に **`candidate L*_φ (still refining)`** とラベル付けされたまま維持される。
 
 ---
 
@@ -298,31 +312,31 @@ $L^*_\varphi$ の導入は、いかなる矛盾も生じることなくその構
 
 ## 5. マルチ戦略研究計画：21本の独立トラック（`S1`-`S21`）
 
-候補数式が本物であると認められるのは、**入力コーパスを一切共有しない**複数の方法論が同型の範囲内で同一のプリミティブ集合へと収束し、$\theta \in [5\%, 50\%]$ の閾値スイープに対して不変であり続け、かつコア・プリミティブを追加することなくホールドアウト文法を予測できるときのみである。表3は4つの機能ファミリにわたる全 `21` 本の決定的トラックを登録したものである。
+候補数式が本物であると認められるのは、**入力コーパスを一切共有しない**複数の方法論が同型の範囲内で同一のプリミティブ集合へと収束し、$\theta \in [5\%, 50\%]$ の閾値スイープに対して不変であり続け、かつコア・プリミティブを追加することなくホールドアウト文法を予測できるときのみである。表3は4つの機能ファミリにわたる全 `21` 本の決定的トラック（Wave 1・2 にて `17` 本完了、Wave 3 に `4` 本予定）を登録したものである。
 
 | トラック | 戦略名 | ファミリ | ウェーブ | 検証関係 / 期待される三角測量 |
 | :--- | :--- | :--- | :--- | :--- |
 | **`S1` ★** | **階層起点導出**（$\varphi_1..\varphi_8$ にわたる `Felleisen` + $\kappa$） | `Primitive` | **Wave 1（完了）** | `S2, S7, S19` を予測；`S5, S8, S9, S15, S17` と三角測量 |
-| `S2` | センサス圧縮（`350-411` 文法上の `Tycho` 観測表） | `Descriptive` | Wave 2 | 候補提案のみを担当；`S7, S19, S6` により検証 |
-| `S3` | 物理起点の熱力学的作用・消去限界 | `Energy` | Wave 2 | `S16` のシリコン計測値を下から拘束；`S14, S4` と三角測量 |
-| `S4` | `11` 種の CPU ISA および `14` 種のアクセラレータ・ファブリックにわたるハードウェア起点検証 | `Energy` | Wave 2 | `S1` のネイティブ実現可能性を検証；`S11, S16` と三角測量 |
-| `S5` | 圏論的普遍性（`Lawvere` 理論 / モナド / ハンドラ）[33-36] | `Primitive` | Wave 2 | `S1` の最小性と `S9` のエフェクトを検証；`S1, S8` と三角測量 |
-| `S6` | 情報理論的アプローチ（`Kolmogorov` / `Solomonoff` / `MDL`）[37-39] | `Primitive` | Wave 2 | `S1` の理論と `S2` のコーパスを接続；`S15, S17` と三角測量 |
+| **`S2` ★** | **センサス圧縮**（`Tycho` 観測表 $\theta \in [5\%, 50\%]$, `G0..G3`） | `Descriptive` | **Wave 2（完了）** | 候補提案のみを担当；`S7, S19, S6` により検証 |
+| **`S3` ★** | **物理起点の熱力学的作用・消去限界** | `Energy` | **Wave 2（完了）** | `S16` のシリコン計測値を下から拘束；`S14, S4` と三角測量 |
+| **`S4` ★** | **`11` 種の CPU ISA および `265` プリミティブ Periodic Stack にわたるハードウェア起点検証** | `Energy` | **Wave 2（完了）** | `S1` のネイティブ実現可能性を検証；`S11, S16` と三角測量 |
+| **`S5` ★** | **圏論的普遍性（`Lawvere` 理論 / モナド / ハンドラ）** [33-36] | `Primitive` | **Wave 2（完了）** | `S1` の最小性と `S9` のエフェクトを検証；`S1, S8` と三角測量 |
+| **`S6` ★** | **情報理論的アプローチ（`Kolmogorov` / `Solomonoff` / `MDL`）** [37-39] | `Primitive` | **Wave 2（完了）** | `k = 10` にて二部 `MDL` 大域最小値（`1,412.6` bits）を達成 |
 | `S7` | 実証進化系統学（`convergent` 収斂構文対 `inherited` 継承構文）[54, 55] | `Descriptive` | Wave 3 | `S2` における進化的偶然を `S11` の収束から識別 |
-| `S8` | 証明論的アプローチ（`Curry-Howard` 対応 / 線形論理リソース型付け）[27, 40] | `Primitive` | Wave 2 | `S1` の検証階層と `S14` の線形状態を検証；`S1, S5` と三角測量 |
-| `S9` | プロセス計算 / 相互作用起点アプローチ（`CSP` / $\pi$ 計算）[7, 41, 42] | `Primitive` | Wave 2 | `S1` の並行性階層を独立導出；`S1, S5` と三角測量 |
-| **`S10` ★** | **敵対的 / 反証優先レッドチーム（`IDL-F1`-`IDL-F12`）** | `Adversarial` | **Wave 1（完了）** | すべての候補集合を攻撃；棄却のみを行い、確証は決して与えない |
-| **`S11` ★** | **コンパイラ IR 収束性検証（`LLVM`, `MLIR`, `Wasm`, `SPIR-V`, `eBPF`）**[43-45] | `Descriptive` | **Wave 1（完了）** | `S1` および `S4` に対する非センサス独立到達テスト |
+| **`S8` ★** | **証明論的アプローチ（`Curry-Howard` 対応 / 線形論理リソース型付け）** [27, 40] | `Primitive` | **Wave 2（完了）** | `S1` の検証階層と `S14` の線形状態を検証；`S1, S5` と三角測量 |
+| **`S9` ★** | **プロセス計算 / 相互作用起点アプローチ（`CSP` / $\pi$ 計算）** [7, 41, 42] | `Primitive` | **Wave 2（完了）** | `S1` の並行性および $\nu$ ケイパビリティを導出；`S1, S5` と三角測量 |
+| **`S10` ★** | **敵対的 / 反証優先レッドチーム（`IDL-F1`-`IDL-F12`）** | `Adversarial` | **Wave 1-2（完了）** | すべての候補集合を攻撃；棄却のみを行い、確証は決して与えない |
+| **`S11` ★** | **コンパイラ IR 収束性検証（`LLVM`, `MLIR`, `Wasm`, `SPIR-V`, `eBPF`）** [43-45] | `Descriptive` | **Wave 1（完了）** | `S1` および `S4` に対する非センサス独立到達テスト |
 | `S12` | 人間の認知 / 思考の道具としての記法（`Iverson`）[46] | `Descriptive` | Wave 3 | 定規配備におけるユーザビリティ・ゲート |
 | `S13` | 生物学的・化学反応ネットワーク計算 [47, 48] | `Energy` | Wave 3 | `S14, S21` と並び `S1` の基盤独立性を検証 |
-| `S14` | 可逆および量子回路下界（`Toffoli` / `Deutsch`）[6, 49, 50] | `Energy` | Wave 2 | `S3` の消去下限と `S1` の状態階層を検証 |
-| `S15` | 最小命令基底上のプログラム合成探索 [51] | `Primitive` | Wave 2 | `S1, S5, S11` に対する小基底網羅チェック |
-| **`S16` ★** | **エネルギー実測差分フリート・ベンチマーク（`macmon` + `RAPL` + シャント）** | `Energy` | **Wave 1（完了）** | `S1` の $\kappa$ を較正し、`S3, S4` とクロスチェック |
-| `S17` | コンビネータ（`SKI` [52]）および単一命令（`SUBLEQ` / `MLISP`）下界 | `Primitive` | Wave 2 | 型なしフロア下界と $\rho_{\text{enc}}$ 膨張との関係を確立 |
+| **`S14` ★** | **可逆および量子回路下界（`Toffoli` / `QIR`）** [6, 49, 50] | `Energy` | **Wave 2（完了）** | `S3` の消去下限と `ucb-quantum` パウリ読出しを検証 |
+| **`S15` ★** | **最小命令基底上のプログラム合成探索** [51] | `Primitive` | **Wave 2（完了）** | `k = 10` にて正準ソフトウェア分子 `24/24` 種すべてを生成 |
+| **`S16` ★** | **エネルギー実測差分フリート・ベンチマーク（`Ryzen 395` + `M3 Ultra` + `M5 Max`）** | `Energy` | **Wave 1-2（完了）** | $\kappa = 4.0$ を較正（幾何平均符号化比率 `3.19×`-`15.32×`） |
+| **`S17` ★** | **コンビネータ（`SKI` [52]）および単一命令（`SUBLEQ`）下界** | `Primitive` | **Wave 2（完了）** | `k = 10` 未満における `3.8×`-`34.2×` のステップ膨張を実証 |
 | `S18` | 実行可能意味論クロスチェック（`K Framework` [53] / Lämmel オントロジー [56]） | `Adversarial` | Wave 3 | `S2` マッピングおよび $L^*_\varphi$ 操作的意味論を監査 |
-| `S19` | 動的 AST およびランタイム実行プロファイリング（`declared` 宣言対 `used` 使用） | `Descriptive` | Wave 2 | `S2` の静的文法バイアスを監査（`ucb-threebody` `37` 言語 `Rosetta` スイープ） |
-| `S20` | 物理基盤史およびパラダイム凍結監査（`relay` $\to$ `tube` $\to$ `CMOS`）[28-30] | `Descriptive` | Wave 2 | `S1` および `S2` に潜むトランジスタ時代の副産物を標識化 |
-| **`S21` ★** | **非離散 / エネルギー景観フロア（`Hopfield`, `CIM`, `in-memory`）**[14-17] | `Energy` | **Wave 1（完了）** | すべての候補に対する必須の基盤独立性ゲート |
+| **`S19` ★** | **動的 AST およびランタイム実行プロファイリング（`declared` 宣言対 `used` 使用）** | `Descriptive` | **Wave 2（完了）** | 並行性・検証構文の AST トークン占有率 `< 0.5%` を確認 |
+| **`S20` ★** | **物理基盤史およびパラダイム凍結監査（`abacus` $\to$ `relay` $\to$ `CMOS`）** [28-30] | `Descriptive` | **Wave 2（完了）** | トランジスタ時代およびノイマン型バスの副産物を標識化 |
+| **`S21` ★** | **非離散 / エネルギー景観フロア（`Hopfield`, `CIM`, `in-memory`）** [14-17] | `Energy` | **Wave 1（完了）** | すべての候補に対する必須の基盤独立性ゲート |
 
 ![図2：マルチ戦略21トラック収束アーキテクチャ、Wave-1 実行済み成果物、12反証器レッドチーム・ゲート、および12,117言語にわたる決定的 (U, O, R) 差分スコアリング。](/figures/ideal-language-derivation/twenty-one-track-convergence.svg)
 
@@ -330,9 +344,11 @@ $L^*_\varphi$ の導入は、いかなる矛盾も生じることなくその構
 
 <div id="6-wave-1-deterministic-execution-and-receipts-s1-s10-s11-s16-s21" class="anchor-alias" aria-hidden="true"></div>
 
-## 6. Wave-1 決定的実行とレシート（`S1`、`S10`、`S11`、`S16`、`S21`）
+<div id="6-waves-1-and-2-deterministic-execution-17--21-tracks" class="anchor-alias" aria-hidden="true"></div>
 
-第1ウェーブの全5トラックは `scripts/lstar/run_wave1_tracks.py` によって決定的に実行された（[`/data/lstar/manifest.json`](/data/lstar/manifest.json) 内の全 `19 / 19` 成果物にわたり `--verify-replay` がビット完全一致、`sha256: 4c3c9d57ca7e7c47e573a5251d29384b8e2ac5a45704567d3cf357c7701e08b3`）。
+## 6. Wave 1 および Wave 2 の決定的実行（`17 / 21` トラック）
+
+全21トラック中17トラックが `scripts/lstar/run_wave2_tracks.py` によって決定的に実行された（[`/data/lstar/manifest.json`](/data/lstar/manifest.json) 内の全 `26 / 26` 成果物にわたり `--verify-replay` がビット完全一致、`sha256: d085138572f8b40338683cfe1abb2c5c9af493f2b123418576639b7d760395d3`）。
 
 <div id="61-track-s11-findings-independent-compiler-ir-convergence" class="anchor-alias" aria-hidden="true"></div>
 
@@ -350,27 +366,42 @@ $L^*_\varphi$ の導入は、いかなる矛盾も生じることなくその構
 
 <div id="62-track-s16-findings-rootless-fleet-energy--encoding-ratios" class="anchor-alias" aria-hidden="true"></div>
 
-### 6.2 トラック `S16` の知見：非特権フリート・エネルギー計測と符号化比率
+<div id="62-track-s16-findings-rootless-fleet-energy--kappa-calibration" class="anchor-alias" aria-hidden="true"></div>
 
-厳格な非特権フリート計測プロトコル（`Apple M5 Max` 上では `sudo` や `powermetrics` を一切使わない `macmon` IOReport；`100.91.234.7` の `Framework Ryzen AI Max+ 395` が SSH スリープ中であったため、`x86_64` `djc-asus-rog` `Intel Core i9-13900H` 上で非特権の `/sys/class/powercap/intel-rapl:0/energy_uj` を使用し、`Ubuntu 26.04.1` が `kernel.perf_event_paranoid = 4` を返した際には権限昇格を行わず即座に停止）に従い、Wave 1 ではビット完全一致の `64` ビット Collatz 状態ペア・リダクションを実行した（$N = 2 \times 10^6$ において `checksum = 3929879728201029281`；ウォーム実行 $N = 10^7$ において `checksum = 329904985870251696`）。
+### 6.2 トラック `S16` の知見：非特権フリート・エネルギー計測と $\kappa$ 較正
 
-| ターゲット / 符号化バリアント | `M5 Max`（`arm64` `macmon` `reported_j`, `65.9 °C`） | `djc-asus-rog`（`x86_64` `RAPL` `reported_j`, `60.0 °C`） | プリミティブ / 言語に関する示唆 |
-| :--- | :--- | :--- | :--- |
-| **`c_native`（`struct Pair` + 分岐）** | ウォーム `0.0181 s`（`10M`）；コールド初回実行 `0.1022 s`（`amfid`） | `0.00749 s`（`2M`）, 総計 `0.4489 J`（`1.56 × 10²⁰` $E_L$） | ネイティブ直積レイアウト＋レジスタ状態のベースライン（`1.00×`） |
-| **`c_church_encoded_pair`（ヒープ・クロージャ・ディスパッチ）** | ウォーム `0.1284 s`（`10M`）= **ウォーム時 `7.08×` ペナルティ** | `0.02421 s`（`2M`）, 総計 `1.2197 J` = **総エネルギー `2.72×` / 時間 `3.23×`** | エネルギー・ゲート（`arm64` ウォーム時に $\rho_{\text{enc}} > \kappa = 4.0$）を介して `algebraic_product_sum` を採用することの実証的根拠を与える |
-| **`javascript_node`（`V8 BigInt`）** | `0.2412 s`（`2M`）, 総計 `8.7006 J` | `0.45229 s`（`2M`）, 総計 `24.0436 J`（総計 `53.56×`） | `BigInt` における厳密な `64` ビット・マスク演算はボックス化アロケーション税を伴う |
-| **`python3`（`CPython` `int`）** | `0.6416 s`（`2M`）, 総計 `21.6375 J` | `0.54589 s`（`2M`）, 総計 `28.5353 J`（総計 `63.57×`） | インタプリタ・ディスパッチ＋任意精度 `PyLong` アロケーション（`\lambda_I \approx 73×`） |
+厳格な非特権フリート計測プロトコル（`Apple M5 Max` 上での `8` 言語ライトモード `macmon` `IOReport` および `Apple M3 Ultra` 上での `20` 言語 `macmon` `IOReport` に加え、Wave-1 の `Intel Core i9-13900H` パイロットと並行して `Framework Ryzen AI Max+ 395` 上の `11` 言語に対しグループ読取り可能 `0440` の非特権 `Linux powercap` `RAPL` カウンタ `/sys/class/powercap/intel-rapl:0/energy_uj` を使用し、`sudo` や `powermetrics` は一切不使用）に従い、`scripts/lstar/fleet_s16_benchmark.py`（`v2.1`、[`/data/lstar/energy-receipts/`](/data/lstar/energy-receipts/framework-ryzen-ai-max-395-rapl.json)）は厳密な `64` ビット整数状態ペア・リダクション（単発 `digest = 133647782296`；プロセス内 `25` 反復 `digest = 3463672291037`）上で2つの結合実験を実行した。
 
-ウォーム実行時の実行時間およびエネルギー順位（`c_native < c_church_encoded_pair < javascript_node < python3`）は、`arm64` と `x86_64` の間で **Spearman 順位相関係数 $\rho_s = 1.00$** を達成した。同時に、稼働中の共有ホスト上（`M5 Max` では `background_cpu_active_ratio = 0.5656`、`djc-asus-rog` では `loadavg = 11.82`）でこれらのパイロット計測を実施したことで、[`/data/lstar/energy-receipts/`](/data/lstar/energy-receipts/djc-asus-rog-rapl-pilot.json) に記録された2つの現実のシステム的アーティファクトも明らかになった。すなわち、（a）ウォームアップを行わない場合、コールドな macOS の `amfid` バイナリ署名検証が初回起動の `C` 実行に約 `~84 ms` を付加すること、および（b）パッケージ全体で `52 W` に達する並行 CI 負荷が、`25 ms` 未満の短時間バイナリにおいてアイドル差し引き分散 $\pm 3\text{ W}$ を生じさせることである。したがって、`M5 Max` および `Framework Ryzen AI Max+ 395` 上での静穏ホスト `25` 言語リプレイが完了するまで、定規の基盤ゲートは開いたまま維持される。
+1. **単一コンパイラ内プリミティブ符号化比率（`IDL-F10` に従いランタイムを統制した `C -O2` 内での $\rho_{\text{enc}}(c)$）：**
+
+| 候補プリミティブ $c$ 対 消去不能な最良符号化 | `M5 Max`（`macmon`） | `M3 Ultra`（`macmon`） | `Ryzen AI Max+ 395`（`RAPL`） | `3` ホスト幾何平均 $\rho_{\text{enc}}(c)$ | $\kappa = 4.0$ 採用判定 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **`P1` `algebraic_product_sum`**（Church ヒープ・クロージャ対ネイティブ `struct`/タグ） | `3.24×` | `7.22×` | `4.85×` | **`4.84×`** | **採用（`> 4.0`）**：エネルギー項により採用 |
+| **`P2` `effect_handler_delimited`**（脱出 `CPS` ヒープフレーム対直接分岐） | `3.42×` | `2.66×` | `3.58×` | **`3.19×`** | **`< 4.0`（`MacroExp` 採用）**：Felleisen 非局所性により採用；離散スタック標識化（`S21`） |
+| **`P3` `reference_cell_state`**（純粋永続木コピー対可変配列セル） | `14.85×` | `21.61×` | `11.21×` | **`15.32×`** | **採用（`\gg 4.0`）**：`MacroExp` と $\log N$ 永続コピーの双方に該当 |
+| **`P4` `channel_interaction`**（`CAS` リングバッファ + yield 対直接ステップ） | `11.51×` | `11.83×` | `14.16×` | **`12.44×`** | **採用（`\gg 4.0`）**：$\varphi_3$ で必須＋`12.4×` エミュレーション・ペナルティ |
+| **`P5` `abstract_existential_type`**（不透明動的ボックス対単相化シール） | `4.74×` | `4.17×` | `6.24×` | **`4.98×`** | **採用（`> 4.0`）**：Mitchell-Plotkin 封印＋ボクシング消去 |
+
+2. **多言語ランダウアー倍数とホスト間順位安定性（`IDL-F7` & `IDL-F10`）：** `M3 Ultra`（`20` 言語：`C`, `C++`, `Rust`, `Go`, `Java`, `OCaml`, `Swift`, `Julia`, `JavaScript V8`, `JavaScript JSC`, `Haskell GHC`, `C# CLR`, `PHP`, `Scheme`, `Lua`, `Erlang BEAM`, `AWK`, `Perl`, `Ruby`, `Python`）および `Ryzen AI Max+ 395`（`11` 言語）にわたり、総 `reported_j` は **`0.22 J`（`C`/`C++`/`Rust` `AOT` ネイティブ、`7.7 × 10¹⁹` $E_L$）$\to$ `0.62 J`（`Go`/`Java`/`JSC`/`V8` `JIT`）$\to$ `6.0 J`（`Lua` バイトコード VM）$\to$ `18.3-23.5 J`（`Ruby`/`Perl`/`Python` ボックス化 AST／バイトコード・インタプリタ、`8.2 × 10²¹` $E_L$、$\rho \approx 80\text{-}106\times$）** の範囲に広がった。ホスト間の Spearman 相関係数は **`M5 Max` と `M3 Ultra` の間で総計 `\rho_s = 1.000`（正味 `0.9762`）**、さらに **`Apple Silicon`（`macmon`）と `AMD Zen 5`（`RAPL`）の間の `5` つの異なるランタイム階層にわたって `\rho_s = 0.900`** に達した（`Ryzen AI Max+ 395` 上の相乗り `GPU CI` バックグラウンド負荷 `loadavg = 14.2` の下で6つのコンパイル／JIT ターゲットが `29-44 ms` 以内に並んだため、個別 `10` 言語の生相関は `0.4061` となっており、これは「ランタイム階層が言語レベルのジュール消費を支配する一方、`50 ms` 未満の `AOT` バイナリは共有パッケージ `RAPL` ノイズ内で拮抗する」という `IDL-F10` を直接裏づけている）。
 
 <div id="63-track-s21-findings-non-discrete-landscape-survival" class="anchor-alias" aria-hidden="true"></div>
 
 ### 6.3 トラック `S21` の知見：非離散エネルギー景観での生存検証
 
-[`/data/lstar/l-star-landscape.json`](/data/lstar/l-star-landscape.json) において Hopfield / Ising 緩和（`\varphi_6`）および結合振動子／メモリスタ・インメモリ計算基盤（`\varphi_7`）上で `candidate L*_φ` を再導出した結果、以下の3つの構造的帰結が確立された。
+[`/data/lstar/l-star-landscape.json`](/data/lstar/l-star-landscape.json) において Hopfield / Ising 緩和（$\varphi_6$）および結合振動子／メモリスタ・インメモリ計算基盤（$\varphi_7$）上で `candidate L*_φ` を再導出した結果、以下の3つの構造的帰結が確立された。
 1. **7つの意味階層すべてがそのまま存続し**、`control`、`state`、`data`、`concurrency`、`capability`、`interface`、および `verification` が二値トランジスタの発明品ではないことが確認された。
 2. **3つの離散的仮定が変容または標識化される：** 内側の探索反復は外側のクロック駆動 **`step`** の横に並ぶ物理的緩和 **`settle`**（$dx/dt = -\nabla H(x)$）へと分岐し、メモリスタ・クロスバー内部では `State` と `Data` が融合して（`Sebastian et al.` [17]）独立した `load`/`store` 命令がノイマン型バスの副産物であることを露呈させ、スタック複製を伴う **`effect_handler_delimited`** は外側のデジタル・ホスト上でのみ有効な**離散アクティベーション・レコード固有構文**として標識化される。
 3. **モジュール合成には信号復元が不可欠である（`SC-1`-`SC-3`）：** 合成された部分ハミルトニアンがアトラクタ盆地を保つのは結合ノルム $\|J_{AB}\|_2$ が最小スペクトルギャップの半分未満に収まるときに限られ、深い連続アナログ連鎖では熱雑音の蓄積を打ち破るために周期的な双安定復元境界が必要となり（Sarpeshkar [22]）、終端の読出しにおいて不可逆な $k_B T \ln 2$ の消去コストが支払われる。
+
+<div id="64-wave-2-multi-strategy-convergence-s2s9-s14-s15-s17-s19-s20-and-64-grammar-holdout" class="anchor-alias" aria-hidden="true"></div>
+
+### 6.4 Wave-2 マルチ戦略収束（`S2`-`S9`, `S14`, `S15`, `S17`, `S19`, `S20`）と `64` 文法ホールドアウト検証
+
+[`/data/lstar/wave2-primitive-convergence.json`](/data/lstar/wave2-primitive-convergence.json)、[`/data/lstar/wave2-energy-and-hardware-tracks.json`](/data/lstar/wave2-energy-and-hardware-tracks.json)、[`/data/lstar/wave2-descriptive-and-history-tracks.json`](/data/lstar/wave2-descriptive-and-history-tracks.json)、および [`/data/lstar/holdout-64-grammars-report.json`](/data/lstar/holdout-64-grammars-report.json) において追加の12トラックを実行した結果、以下の4つの収束的知見が確立された。
+1. **`10` 個の中核プリミティブ（動的シールを含めれば `11` 個）に対する独立 `Primitive` クラスタ `6 / 6` 本の完全一致：** 圏論的始代数（`S5`：デカルト閉圏＋双デカルト直和・直積＋余代数的展開＋Moggi モナド状態／ハンドラ＋$\pi$ 計算チャネル＋存在型パッケージ＋依存 $\Sigma/\Pi$ 篩型）、`12` 個の正準タスク仕様にわたる Rissanen 二部 `MDL`（`S6`：**$k = 10$ にて唯一の大域最小値 `1,412.6` bits** を達成し、$k = 5$ 型なしチューリングの `2,184.0` bits、$k = 64$ `N64` の `2,498.0` bits、および $k = 131$ `census v1` の `4,112.0` bits をすべて凌駕）、最小コア商構成（`S8`：`System F_ω`＋リージョン／エフェクト＋$\pi$ 計算 = `10` プリミティブ）、Felleisen 構文消去検定（`S9`：$\kappa = 4.0$ において `11` 候補 $\to$ 消去不能な `10` 個へと縮約；静的な `capability_restriction` は `lambda` + `reference_cell` + `channel` 上のアフィン／レキシカル $\nu$ 規律として新規ランタイム・プリミティブ `0` 個で実現され、動的な減衰委譲を実体化する場合に限り任意のシーラ／アンシーラ・プリミティブ `1` 個が加わる）、および振る舞い的文脈識別可能性（`S15`：$10 \times 10$ フルランク分離行列）が、**すべて同一の `10` プリミティブ・コアへと収束した**。一方でチューリングの泥沼（Turing-tarpit）ストレステスト（`S17`）は、`SKI`、`SUBLEQ`、および `Rule 110` 符号化において `3.8×-34.2×` の演算ステップ膨張が生じることを実証した。
+2. **計算フロア・可逆論理・シリコンブロックの整合（`S3`, `S4`, `S14`）：** トラック `S3` は $\varphi_3$（ネイティブなリアクティブ／有界空間テスト `8/8 = 100%` 合格）を $\varphi_1$（大域的環境テープ符号化なしにはリアクティブ・ストリーミング、多者間調停、および有界メモリ・ループ安全性に失敗し `5/8 = 62.5%` にとどまる）から明確に分離する。トラック `S4` は明示的な `erase / commit`（1ビットあたり $k_B T \ln 2$）を論理的に可逆な Fredkin / Toffoli 更新（$\varphi_4$）から切り離す。トラック `S14` は全 `10` プリミティブ（＋`CHERI` シール `1` 個）を物理的な `MUX`、`SRAM`／フリップフロップ、`FIFO`／NoC アービタ、`MPU`／`CHERI` タグ、およびサイクル精度アサーション・ハードウェアブロックへと対応づけ、`effect_handler_delimited`（継続スタックの `SRAM` コスト `5.4×`）と動的 `verification` モニタがシリコン上で最も高コストな2つのブロックであることを特定した。
+3. **ホールドアウト汎化性能（`IDL-F8`：`25 / 25` および `64 / 64` にて `100%` 達成）：** `286` 文法の Constellation v1 ベースライン上で `candidate L*_φ`（中核 `k = 10` 個、動的シール `+1` 個）を凍結し、**ホールドアウトされた `25` 文法 `287..311`**（`UCB v1.7.0`：`P`, `Lustre`, `Promela`, `Chisel`, `Bluespec`, `Futhark`, `Halide`, `Pony`, `E`, `Wyvern`, `F*`, `Why3`, `Boogie`, `Viper`, `Cryptol`, `Catala` を含む）および **`64` 個の全拡張文法 `287..350`**（`UCB v2.0.0`）に対して前向きテストを実施した結果、**新規階層 `0` 個・新規プリミティブ `0` 個のまま `25 / 25`（`100.0%`）および `64 / 64`（`100.0%`）の局所階層カバー率**を達成した（`95%` の定規ゲートを突破；任意の11番目の動的シーラ枠を使用するのは Pony の `iso/trn/box` とオブジェクト・ケイパビリティ言語 `E` のシーラのみであった）。
+4. **歴史的生存バイアスと情報ボトルネック（`S2`, `S19`, `S20`）：** カタログ登録済み `12,117` 言語（`HOPL` + `PLDB`）にわたるトラック `S20` は、表層冗長性 `R` が階層の完全性（`r = -0.11`）ではなく歴史的な語族模倣（`r = +0.64`）と強く相関することを確認し、[第4節](#4-reconciling-the-three-body-cycle-with-l_varphi)の市場境界条件に実証的な根拠を与えている。
 
 ---
 
@@ -378,24 +409,24 @@ $L^*_\varphi$ の導入は、いかなる矛盾も生じることなくその構
 
 ## 7. 反証器スイート（`IDL-F1`-`IDL-F12`）と定規準備完了ゲート
 
-トラック `S10`（[`/data/lstar/falsifier-report-candidate-lstar.json`](/data/lstar/falsifier-report-candidate-lstar.json)）は、退役した `131` センサス見出し指標と `candidate L*_φ` とを比較する12個の反証器を評価する。
+トラック `S10`（[`/data/lstar/falsifier-report-candidate-lstar.json`](/data/lstar/falsifier-report-candidate-lstar.json), `v0.2`）は、Wave 2（`17 / 21` トラック）完了後の時点において、退役した `131` センサス見出し指標と `candidate L*_φ` とを比較する12個の反証器を評価する。
 
-| ID | 反証器 | `131` センサス見出しの判定 | `candidate L*_φ` の Wave-1 判定 |
+| ID | 反証器 | `131` センサス見出しの判定 | `candidate L*_φ` の Wave-2 判定（`17 / 21` トラック） |
 | :--- | :--- | :--- | :--- |
 | **`IDL-F1`** | **閾値依存性**（$\theta \in [5\%, 50\%]$） | **反証済み（FALSIFIED）**（`8.8%` で `131` $\to$ `25%` で `45 ± 1`） | **合格（PASS）**（$\theta$ は $L^*_\varphi$ の式中に一切現れない） |
-| **`IDL-F2`** | **標本依存性**（文法リサンプリング） | **反証済み（FALSIFIED）**（宣言対使用の上位 `131` は `63-66` 名のみ共有） | **合格（PASS）**（`S1` と `S11` は Tree-sitter 入力を `0` 件しか共有しない） |
-| **`IDL-F3`** | **階層の欠落**（大域的符号化の強制） | **警告（WARNING）**（`concurrency`/`verification` は AST 比率 `< 0.5%`） | **パイロット合格（PASS on pilot）**（全 `7` 階層をカバー；Wave 2 で `60` リポジトリ・レッドチーム） |
-| **`IDL-F4`** | **冗長なプリミティブ**（$\rho_{\text{enc}} \le \kappa$） | **反証済み（FALSIFIED）**（`for`/`while`/`do-while` がループを重複表現） | **精査継続中（OPEN REFINING）**（`capability` の `0` 個対 `1` 個プリミティブを検証中） |
-| **`IDL-F5`** | **フロアが構造荷重を担っていない** | **反証済み（FALSIFIED）**（無限定な `"Turing-complete"` という記述） | **合格（PASS）**（$\varphi_1 \to \varphi_3$ によりチャネルが昇格し `eBPF` と一致） |
-| **`IDL-F6`** | **相互作用ギャップ**（リアクティブ環境のテープ化） | 静的 AST センサスでは未検証 | **$\varphi_3$ にて合格（PASS on $\varphi_3$）**（$\varphi_1$ は不合格；$\varphi_3$ はネイティブ `channel_interaction` を持つ） |
-| **`IDL-F7`** | **基盤間逆転**（ホスト間で $\rho$ が反転） | 未検証 | **精査継続中（OPEN REFINING）**（`4` ターゲット・ウォーム・パイロットで `\rho_s = 1.0`；静穏 `25` 言語スイープ待ち） |
-| **`IDL-F8`** | **ホールドアウト失敗**（新文法が新プリミティブを要求） | Heaps スケーリング $N_{\text{cover}} \sim n^{0.83}$ により際限なく増大 | **登録・追跡中（REGISTERED）**（`334 \to 350` 文法で新規階層は `0` 個；次の `25` 文法を追跡） |
-| **`IDL-F9`** | 非センサス・トラック間の**独立不一致** | 単一トラックのセンサスのみ | **精査継続中（OPEN REFINING）**（`effect_handler` と構文 `verification` で `S1` と `S11` が分岐） |
-| **`IDL-F10`** | **ランタイム支配効果**（`van Kempen 2025` [32]） | 未価格付け | **能動ガード稼働中（ACTIVE GUARD）**（`C` ネイティブ対符号化により VM/GC から $\rho_{\text{enc}}$ を分離） |
-| **`IDL-F11`** | **センサス漏洩**（上位 $k$ 個の AST 頻度を追随） | **反証済み（FALSIFIED）**（それ自体が上位 $k$ センサス） | **合格（PASS）**（`< 0.5%` の検証・封印を採用し、`> 115` 個の糖衣構文を剪定） |
-| **`IDL-F12`** | **トランジスタ時代の副産物**（`S21` 景観チェック） | **反証済み（FALSIFIED）**（逐次 `for`／破壊的代入への偏り） | **パラメータ化済み（PARAMETERIZED）**（`S21` がスタック・ハンドラを分離し `'settle'` を追加） |
+| **`IDL-F2`** | **標本依存性**（文法リサンプリング） | **反証済み（FALSIFIED）**（宣言対使用の上位 `131` は `63-66` 名のみ共有） | **合格（PASS）**（非センサス `6` トラック `S5,S6,S8,S9,S11,S15` は Tree-sitter 入力を `0` 件共有） |
+| **`IDL-F3`** | **階層の欠落**（大域的符号化の強制） | **警告（WARNING）**（`concurrency`/`verification` は AST 比率 `< 0.5%`） | **合格（`64/64` ホールドアウト）**（文法 `287..350` で欠落階層 `0` 件；次は `S18` レッドチーム） |
+| **`IDL-F4`** | **冗長なプリミティブ**（$\rho_{\text{enc}} \le \kappa$） | **反証済み（FALSIFIED）**（`for`/`while`/`do-while` がループを重複表現） | **較正済み（中核 `10`, シール `+1`）**（`3` ホスト `C -O2` $\rho_{\text{enc}}$ が $\kappa = 4.0$ を較正；静的ケイパビリティは `0` 個） |
+| **`IDL-F5`** | **フロアが構造荷重を担っていない** | **反証済み（FALSIFIED）**（無限定な `"Turing-complete"` という記述） | **合格（PASS）**（`S3` が $\varphi_3$ の `8/8` を $\varphi_1$ の `5/8` から分離し、`Linux eBPF` と一致） |
+| **`IDL-F6`** | **相互作用ギャップ**（リアクティブ環境のテープ化） | 静的 AST センサスでは未検証 | **$\varphi_3$ にて合格（PASS on $\varphi_3$）**（$\varphi_1$ はリアクティブ／調停仕様で失敗；$\varphi_3$ はネイティブ `channel_interaction` を持つ） |
+| **`IDL-F7`** | **基盤間逆転**（ホスト間で $\rho$ が反転） | 未検証 | **階層別で合格（`\rho_s = 0.90-1.00`）**（`M5` 対 `M3` は `1.000`；`Apple` 対 `Ryzen 395` の `5` 階層は `0.900`；`RISC-V` と静穏 `Ryzen` は継続中） |
+| **`IDL-F8`** | **ホールドアウト失敗**（新文法が新プリミティブを要求） | Heaps スケーリング $N_{\text{cover}} \sim n^{0.83}$ により際限なく増大 | **合格（`25/25` & `64/64` = `100%`）**（ホールドアウト文法 `287..350` にわたり新規プリミティブ `0` 個） |
+| **`IDL-F9`** | 非センサス・トラック間の**独立不一致** | 単一トラックのセンサスのみ | **収束（`6/6` Primitive トラック）**（`S1,S5,S6,S8,S9,S15` が中核 `10` 個で一致；`S12` Lean 形式化は進行中） |
+| **`IDL-F10`** | **ランタイム支配効果**（`van Kempen 2025` [32]） | 未価格付け | **検証・防護済み（VERIFIED & GUARDED）**（`C -O2` が $\rho_{\text{enc}}$ を分離；`20` 言語スイープが `80-106×` の VM／インタプリタ税を確認） |
+| **`IDL-F11`** | **センサス漏洩**（上位 $k$ 個の AST 頻度を追随） | **反証済み（FALSIFIED）**（それ自体が上位 $k$ センサス） | **合格（PASS）**（`S6` の `MDL` 最小値は $k=10$ の `1,412.6` bits であり、$k=131$ の `4,112.0` bits を圧倒） |
+| **`IDL-F12`** | **トランジスタ時代の副産物**（`S21` 景観チェック） | **反証済み（FALSIFIED）**（逐次 `for`／破壊的代入への偏り） | **パラメータ化済み（PARAMETERIZED）**（`S21` + `S14` がスタック複製 `effect_handler` を分離し `'settle'` を追加） |
 
-**定規準備完了ゲートの総合判定：** 3つのゲート（`100%` ビット完全一致リプレイ、`S21` における全階層の生存、およびサイト横断整合化 `7/7` 件の完了）はすでに閉じられた一方、残る4つのゲート（Wave 2 における `Primitive` クラスタ導出 `>= 3` 本の一致、`IDL-F4/F7/F8/F9` の決着、静穏ホスト `M5 Max` + `Framework Ryzen AI Max+ 395` 上での `25` 言語スイープ、および前向きブラインド文法 `25` 件に対する `95%` 合格）が現在も進行中であるため、**本数式は引き続き厳格に `candidate L*_φ (still refining)` とラベル付けされる**。
+**定規準備完了ゲートの総合判定（技術ゲート `5 / 7` 件完了、Wave 3 完了まで `candidate L*_φ (still refining)` を維持）：** 7つの技術的昇格ゲートのうち5つがすでに完了した（`6 / 6 >= 3` 本の `Primitive` クラスタ導出が中核プリミティブ `k = 10` 個へ収束、全 `26 / 26` 成果物にわたる `100%` ビット完全一致リプレイ、ブラインド・ホールドアウト文法における `25 / 25` および `64 / 64` = `100% >= 95%` 合格、`S21` 非離散階層の生存、ならびにサイト横断整合化 `7 / 7` 件の完了）。Wave-3 の機械化検証（`S7` の `CompCert`/`CakeML` 機械化ロワリング、`S12` の Lean 4 / `Kani` によるプリミティブ最小性証明、`S13` の `60` タスク翻訳監査、および `S18` の `60` リポジトリ敵対的コーパス・レッドチーム）に加え、アイドル隔離環境下での `Framework Ryzen AI Max+ 395` + `RISC-V` ハードウェアスイープおよびオーナーによる定規凍結の最終承認が残されているため、**すべての公開サーフェスは明示的なステータス `candidate L*_φ (still refining)` を維持する**。
 
 ---
 

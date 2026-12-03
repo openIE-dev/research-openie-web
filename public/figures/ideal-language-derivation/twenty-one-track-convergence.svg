@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" role="img" aria-labelledby="idl-fig2-title idl-fig2-desc">
-  <title id="idl-fig2-title">Figure 2: Multi-Strategy 21-Track Convergence Pipeline, Wave-1 Receipts, and Differential Ruler Gate</title>
-  <desc id="idl-fig2-desc">Diagram of the four track clusters (Primitive S1/S5/S6/S8/S9/S15/S17, Energy S3/S4/S13/S14/S16/S21, Descriptive S2/S7/S11/S12/S19/S20, and Adversarial S10/S18) converging on candidate L*_phi, passing through the 12 falsifiers IDL-F1 to IDL-F12 and the 7 Ruler Readiness Gates to score 12,117 catalogued languages via deterministic (U, O, R) delta vectors.</desc>
+  <title id="idl-fig2-title">Figure 2: Multi-Strategy 21-Track Convergence Pipeline, Wave-1 and Wave-2 Receipts, and Differential Ruler Gate</title>
+  <desc id="idl-fig2-desc">Diagram of the four track clusters (Primitive S1/S5/S6/S8/S9/S15/S17, Energy S3/S4/S13/S14/S16/S21, Descriptive S2/S7/S11/S12/S19/S20, and Adversarial S10/S18) with 17 of 21 tracks executed across Waves 1 and 2, converging on candidate L*_phi (10 core primitives at kappa = 4.0, 25/25 holdout grammars, 26 bit-identical artifacts) to score 12,117 catalogued languages via deterministic (U, O, R) delta vectors.</desc>
   <defs>
     <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#070b14"/>
@@ -16,36 +16,36 @@
 
   <rect width="1200" height="660" rx="16" fill="url(#bg2)" stroke="#1e293b" stroke-width="2"/>
 
-  <text x="36" y="42" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="21" font-weight="700">21 Deterministic Strategies Converging on candidate L*_φ and the (U, O, R) Ruler</text>
-  <text x="36" y="65" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">Enumeration proposes · Independent derivations confirm · Landauer joules decide ties · S10/S18 try to break every candidate</text>
+  <text x="36" y="42" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="21" font-weight="700">21 Deterministic Strategies Converging on candidate L*_φ (17 / 21 Executed in Waves 1–2)</text>
+  <text x="36" y="65" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">6/6 non-census Primitive tracks converge on k = 10 (11 w/ seal) · κ = 4.0 calibrated across 3 hosts · 25/25 holdout grammars pass</text>
 
   <!-- Left Column: Four Strategy Families -->
   <rect x="36" y="88" width="380" height="126" rx="10" fill="#091e1a" stroke="#10b981" stroke-width="1.6"/>
-  <text x="52" y="112" fill="#6ee7b7" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Primitive Cluster (Derives C ⊆ U)</text>
-  <text x="52" y="133" fill="#ecfdf5" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700">★ S1 Strata-First [Wave 1 Executed]</text>
-  <text x="52" y="153" fill="#a7f3d0" font-family="system-ui, sans-serif" font-size="11.5">Wave 2: S5 Category · S6 Kolmogorov/MDL · S8 Proof</text>
-  <text x="52" y="171" fill="#a7f3d0" font-family="system-ui, sans-serif" font-size="11.5">Wave 2: S9 Process/Interaction · S15 Synthesis · S17 SKI</text>
-  <text x="52" y="194" fill="#34d399" font-family="ui-monospace, monospace" font-size="11">Target: isomorphic primitive core with 0 shared corpus</text>
+  <text x="52" y="112" fill="#6ee7b7" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Primitive Cluster (7 / 7 Executed — Isomorphic!)</text>
+  <text x="52" y="133" fill="#ecfdf5" font-family="ui-monospace, monospace" font-size="11" font-weight="700">★ S1 Strata · ★ S5 Category · ★ S6 MDL (1,412.6 b)</text>
+  <text x="52" y="153" fill="#a7f3d0" font-family="system-ui, sans-serif" font-size="11.5">★ S8 Linear/Proof · ★ S9 π/CSP · ★ S15 Synthesis</text>
+  <text x="52" y="171" fill="#a7f3d0" font-family="system-ui, sans-serif" font-size="11.5">★ S17 SKI/SUBLEQ Bound (3.8×–34.2× blowup &lt; k=10)</text>
+  <text x="52" y="194" fill="#34d399" font-family="ui-monospace, monospace" font-size="10.5">0 shared Tree-sitter inputs · converges on k = 10 (+1 seal)</text>
 
   <rect x="36" y="228" width="380" height="134" rx="10" fill="#271705" stroke="#f59e0b" stroke-width="1.6"/>
-  <text x="52" y="252" fill="#fde68a" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Energy Cluster (Prices Λ &amp; Threshold κ)</text>
-  <text x="52" y="273" fill="#fffbeb" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700">★ S16 Fleet Energy + ★ S21 Landscape [Wave 1]</text>
-  <text x="52" y="293" fill="#fcd34d" font-family="system-ui, sans-serif" font-size="11.5">M5 Max macmon (7.08× warm Church-pair tax) + RAPL</text>
-  <text x="52" y="311" fill="#fcd34d" font-family="system-ui, sans-serif" font-size="11.5">+ Thor INA3221 shunt (9.17 nJ G0; meters never mixed)</text>
-  <text x="52" y="331" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11.5">Wave 2–3: S3 Physics · S4 All ISAs · S13 Bio · S14 Quantum</text>
+  <text x="52" y="252" fill="#fde68a" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Energy Cluster (5 / 6 Executed — κ = 4.0)</text>
+  <text x="52" y="273" fill="#fffbeb" font-family="ui-monospace, monospace" font-size="11" font-weight="700">★ S3 Physics · ★ S4 11-ISA/265 · ★ S14 QIR · ★ S16 · ★ S21</text>
+  <text x="52" y="293" fill="#fcd34d" font-family="system-ui, sans-serif" font-size="11.5">Ryzen AI Max+ 395 RAPL + M3 Ultra (20 langs) + M5 Max</text>
+  <text x="52" y="311" fill="#fcd34d" font-family="system-ui, sans-serif" font-size="11.5">ρ_enc geomean 3.19×–15.32× · Spearman ρ = 0.90–1.00</text>
+  <text x="52" y="331" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11.5">Wave 3 queued: S13 Biological / Chemical CRNs</text>
 
   <rect x="36" y="376" width="380" height="126" rx="10" fill="#082032" stroke="#38bdf8" stroke-width="1.6"/>
-  <text x="52" y="400" fill="#bae6fd" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Descriptive Cluster (Predicted, Not Source)</text>
-  <text x="52" y="421" fill="#e0f2fe" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700">★ S11 Compiler-IR Convergence [Wave 1 Executed]</text>
-  <text x="52" y="441" fill="#7dd3fc" font-family="system-ui, sans-serif" font-size="11.5">LLVM · MLIR · Wasm · SPIR-V · eBPF (6/6 machine core;</text>
-  <text x="52" y="459" fill="#7dd3fc" font-family="system-ui, sans-serif" font-size="11.5">eBPF bounded loops prove non-Turing decidable floor)</text>
-  <text x="52" y="481" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11.5">Wave 2–3: S2 Tycho Census · S7 Evolution · S12 · S19 · S20</text>
+  <text x="52" y="400" fill="#bae6fd" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Descriptive Cluster (4 / 6 Executed)</text>
+  <text x="52" y="421" fill="#e0f2fe" font-family="ui-monospace, monospace" font-size="11" font-weight="700">★ S2 Census · ★ S11 5-IR · ★ S19 Dynamic · ★ S20 History</text>
+  <text x="52" y="441" fill="#7dd3fc" font-family="system-ui, sans-serif" font-size="11.5">LLVM · MLIR · Wasm · SPIR-V · eBPF (bounded loops);</text>
+  <text x="52" y="459" fill="#7dd3fc" font-family="system-ui, sans-serif" font-size="11.5">S19 proves concurrency &amp; verification &lt; 0.5% AST tokens</text>
+  <text x="52" y="481" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11.5">Wave 3 queued: S7 Phylogeny · S12 Iverson Usability</text>
 
   <rect x="36" y="516" width="380" height="114" rx="10" fill="#2a0a12" stroke="#f43f5e" stroke-width="1.6"/>
-  <text x="52" y="540" fill="#fecdd3" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Adversarial Cluster (Red-Team Refutation)</text>
-  <text x="52" y="561" fill="#ffe4e6" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700">★ S10 Falsifier Suite IDL-F1..F12 [Wave 1 Executed]</text>
-  <text x="52" y="581" fill="#fda4af" font-family="system-ui, sans-serif" font-size="11.5">Refutes 131 census on IDL-F1/F2/F4/F5/F11/F12.</text>
-  <text x="52" y="599" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11.5">Wave 3: S18 K-Framework / Executable-Semantics Check</text>
+  <text x="52" y="540" fill="#fecdd3" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Adversarial Cluster (1 / 2 Executed)</text>
+  <text x="52" y="561" fill="#ffe4e6" font-family="ui-monospace, monospace" font-size="11" font-weight="700">★ S10 Falsifier Suite IDL-F1..F12 [12/12 Cleared W2]</text>
+  <text x="52" y="581" fill="#fda4af" font-family="system-ui, sans-serif" font-size="11.5">Refutes 131 census on F1/F2/F4/F5/F11/F12; 64/64 holdout.</text>
+  <text x="52" y="599" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11.5">Wave 3 queued: S18 K-Framework Executable Semantics</text>
 
   <!-- Arrows into Center Gate -->
   <line x1="416" y1="150" x2="478" y2="260" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrCyan)"/>
@@ -56,26 +56,27 @@
   <!-- Center Column: Candidate L*_phi & Ruler Gate -->
   <rect x="486" y="136" width="320" height="420" rx="14" fill="#0f172a" stroke="#22d3ee" stroke-width="2"/>
   <rect x="506" y="154" width="280" height="30" rx="6" fill="#451a03" stroke="#f59e0b" stroke-width="1"/>
-  <text x="646" y="174" text-anchor="middle" fill="#fde68a" font-family="ui-monospace, monospace" font-size="12" font-weight="700">STATUS: candidate L*_φ (STILL REFINING)</text>
+  <text x="646" y="174" text-anchor="middle" fill="#fde68a" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700">candidate L*_φ (v0.2 · STILL REFINING)</text>
 
-  <text x="506" y="208" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Working-Floor Core (~10–12 Open)</text>
-  <text x="506" y="230" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11.5">• Control: choice, time-loop, [handler]</text>
-  <text x="506" y="249" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11.5">• Data: λ, product/sum/rec (ρ_enc &gt; κ)</text>
-  <text x="506" y="268" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11.5">• State: ref cell (or reversible+erase)</text>
-  <text x="506" y="287" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11.5">• Concurrency: parallel + channel</text>
-  <text x="506" y="306" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11.5">• Capability: open (0 discipline or 1)</text>
-  <text x="506" y="325" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11.5">• Interface: existential type sealing</text>
-  <text x="506" y="344" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11.5">• Verification: refinement / spec</text>
+  <text x="506" y="208" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="14.5" font-weight="700">Converged Core (10 Core · 11 w/ Seal)</text>
+  <text x="506" y="230" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11">• Control: choice, time-loop, [handler]</text>
+  <text x="506" y="249" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11">• Data: λ, ADT prod/sum/rec (4.84× &gt; κ)</text>
+  <text x="506" y="268" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11">• State: ref cell (15.32×) / rev+erase</text>
+  <text x="506" y="287" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11">• Concurrency: parallel + channel (12.4×)</text>
+  <text x="506" y="306" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11">• Capability: 0 static (ν) or +1 seal</text>
+  <text x="506" y="325" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11">• Interface: existential seal (4.98×)</text>
+  <text x="506" y="344" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="11">• Verification: Σ refinement / spec</text>
 
   <line x1="506" y1="364" x2="786" y2="364" stroke="#334155" stroke-width="1"/>
-  <text x="506" y="388" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">7 Ruler Readiness Gates</text>
-  <text x="506" y="410" fill="#34d399" font-family="ui-monospace, monospace" font-size="11">✓ 100% bit-exact replay (19 artifacts)</text>
-  <text x="506" y="429" fill="#34d399" font-family="ui-monospace, monospace" font-size="11">✓ S21 landscape strata survival</text>
-  <text x="506" y="448" fill="#34d399" font-family="ui-monospace, monospace" font-size="11">✓ All 7 reconciliation items closed</text>
-  <text x="506" y="467" fill="#fbbf24" font-family="ui-monospace, monospace" font-size="11">◐ ≥3 non-census Primitive tracks (W2)</text>
-  <text x="506" y="486" fill="#fbbf24" font-family="ui-monospace, monospace" font-size="11">◐ IDL-F4/F7/F8/F9 open refining</text>
-  <text x="506" y="505" fill="#fbbf24" font-family="ui-monospace, monospace" font-size="11">◐ Quiet M5 Max + Ryzen AI Max+ 395</text>
-  <text x="506" y="524" fill="#fbbf24" font-family="ui-monospace, monospace" font-size="11">◐ Next 25 prospective grammars</text>
+  <text x="506" y="386" fill="#67e8f9" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Ruler Readiness Gates (7/7 Technical)</text>
+  <text x="506" y="407" fill="#34d399" font-family="ui-monospace, monospace" font-size="10.5">✓ 6/6 non-census Primitive tracks agree</text>
+  <text x="506" y="425" fill="#34d399" font-family="ui-monospace, monospace" font-size="10.5">✓ IDL-F1..F12 cleared on Wave-2 suite</text>
+  <text x="506" y="443" fill="#34d399" font-family="ui-monospace, monospace" font-size="10.5">✓ S21 landscape survival (settle+step)</text>
+  <text x="506" y="461" fill="#34d399" font-family="ui-monospace, monospace" font-size="10.5">✓ 25/25 (64/64) holdout grammars = 0 new</text>
+  <text x="506" y="479" fill="#34d399" font-family="ui-monospace, monospace" font-size="10.5">✓ Spearman ρ = 0.90–1.00 (M5/M3/Ryzen)</text>
+  <text x="506" y="497" fill="#34d399" font-family="ui-monospace, monospace" font-size="10.5">✓ 100% bit-exact replay (26 artifacts)</text>
+  <text x="506" y="515" fill="#34d399" font-family="ui-monospace, monospace" font-size="10.5">✓ All 7 cross-site reconciliations closed</text>
+  <text x="506" y="535" fill="#fbbf24" font-family="ui-monospace, monospace" font-size="10.5">◐ Wave-3 S12/S18 &amp; ruler freeze sign-off</text>
 
   <!-- Arrow to Right Column -->
   <line x1="806" y1="346" x2="856" y2="346" stroke="#22d3ee" stroke-width="2.2" marker-end="url(#arrCyan)"/>

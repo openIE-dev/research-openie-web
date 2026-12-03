@@ -1,5 +1,5 @@
 {
-  "artifact_count": 18,
+  "artifact_count": 25,
   "artifacts": [
     {
       "bytes": 242074,
@@ -12,9 +12,19 @@
       "sha256": "712b1d73fc648c34f14d4381ade93aec46ffca532fac4d0b7e974fa8513f0b83"
     },
     {
-      "bytes": 15073,
+      "bytes": 15319,
       "path": "/data/lstar/energy-receipts/fleet-landauer-summary.json",
-      "sha256": "d2d5c1d9918045e9af4797c171fb813aa6089b2a8e481484e2aa6db955e19189"
+      "sha256": "720ec5419b902c6b1d44faa6a2a5d29222f054542f63ddd9bfbf799209598a15"
+    },
+    {
+      "bytes": 12190,
+      "path": "/data/lstar/energy-receipts/framework-ryzen-ai-max-395-rapl.json",
+      "sha256": "a81f31c42a019efdddd076bec1ff2cfaa5b17817d0c1d422412c6806976d3429"
+    },
+    {
+      "bytes": 18934,
+      "path": "/data/lstar/energy-receipts/m3-ultra-macmon-multilang.json",
+      "sha256": "327cba2d989b1182d64a93863e322dedc094518ec598e5ff9b8de064b98810cf"
     },
     {
       "bytes": 1498,
@@ -22,9 +32,19 @@
       "sha256": "667b1754b0f72bed93fb356228412ab065020f9782a4a4f658f23558e494f44d"
     },
     {
-      "bytes": 6821,
+      "bytes": 10190,
+      "path": "/data/lstar/energy-receipts/m5-max-macmon-wave2.json",
+      "sha256": "4ea4379e4b24fe143cefac9e0280519930d049f90421eab25b4dfdd1eba54cdb"
+    },
+    {
+      "bytes": 7931,
       "path": "/data/lstar/falsifier-report-candidate-lstar.json",
-      "sha256": "4ca2e734dc3ab73f3bd5502e83abeffe22057fb28dbb856cde02e6e7969e43af"
+      "sha256": "3680b790ef5085bb48079540fa8b9e350faab02c0487d4776fc34eb906233e1e"
+    },
+    {
+      "bytes": 30511,
+      "path": "/data/lstar/holdout-64-grammars-report.json",
+      "sha256": "36ba3a1443c83e7108fe18a4914de611afde32f5b2f826d42844a0dbc2a299d3"
     },
     {
       "bytes": 5708,
@@ -90,18 +110,45 @@
       "bytes": 4762,
       "path": "/data/lstar/reconciliation-ledger.json",
       "sha256": "4d67c0ef118ae6f89cbaa73b9a709d733a835f02c0d14275e61ea0de579a5737"
+    },
+    {
+      "bytes": 4255,
+      "path": "/data/lstar/wave2-descriptive-and-history-tracks.json",
+      "sha256": "78275ba1d37b606755cc37475a75d5df08648c2e2a2118aa0523c5091dbf7e53"
+    },
+    {
+      "bytes": 7408,
+      "path": "/data/lstar/wave2-energy-and-hardware-tracks.json",
+      "sha256": "36266d24c3c1dcc573074c2e740a74061e333b8f187e23b6a74892ee1e309d21"
+    },
+    {
+      "bytes": 14143,
+      "path": "/data/lstar/wave2-primitive-convergence.json",
+      "sha256": "dd302eaa08efac4af597936e6591248a268cde5c9e9d3901b7a0a88c2710621c"
     }
   ],
   "energy_langs_commit_pin": "1356528",
   "pinned_date": "2026-12-02",
   "rosetta_commit_pin": "1d475861",
-  "status": "candidate L*_phi (still refining)",
-  "suite": "OpenIE Formulaic Ideal Language Wave-1 Artifacts",
+  "status": "candidate L*_phi (v0.2 Wave-2 converged; still refining pending Wave-3 S12/S18 & owner sign-off)",
+  "suite": "OpenIE Formulaic Ideal Language Wave-1 & Wave-2 Artifacts",
   "tracks_executed": [
     "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S8",
+    "S9",
     "S10",
     "S11",
+    "S14",
+    "S15",
     "S16",
+    "S17",
+    "S19",
+    "S20",
     "S21"
   ],
   "ucb_commit_pin": "26f9f2a"

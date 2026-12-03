@@ -1,0 +1,651 @@
+{
+  "schema": "openie.planetary.sourcesheet.v1",
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-02T02:00:00Z",
+  "study_slug": "ideal-language-derivation",
+  "title": "The Prototypical Ideal Language: A Derived Formula and Multi-Strategy Research Plan",
+  "short_title": "The Prototypical Ideal Language",
+  "category": "Foundations & Thermodynamics",
+  "paper_url": "https://research.openie.dev/papers/ideal-language-derivation/",
+  "paper_path": "/papers/ideal-language-derivation/",
+  "pdf_url": "https://research.openie.dev/pdfs/ideal-language-derivation.pdf",
+  "figures_url": "https://research.openie.dev/constellation/",
+  "paper_doi": "Zenodo deposit pending",
+  "zenodo_concept_doi": "Zenodo deposit pending",
+  "openie_canonical_id": "urn:openie:study:ideal-language-derivation:c7c65a91a2b86831",
+  "orcid": "0009-0000-0000-0000",
+  "author_attribution": "Open Interface Engineering, Inc. (Public Benefit Research · Signed Provenance · Self-Checked)",
+  "provenance_status": "Signed Provenance · Self-Checked",
+  "review_status": "machine",
+  "licence": "CC-BY-4.0",
+  "metadata_licence": "CC0-1.0",
+  "licence_layers": {
+    "media_audio_video": "CC-BY-4.0",
+    "source_sheet_and_captions": "CC0-1.0",
+    "verifiers_and_schemas": "Apache-2.0",
+    "aac_symbols": "CC-BY-SA-4.0 (Mulberry + Tawasol; zero embedded CC-BY-NC-SA)"
+  },
+  "zenodo_relations": [
+    {
+      "relation": "IsVariantFormOf",
+      "identifier": "https://research.openie.dev/papers/ideal-language-derivation/",
+      "resource_type": "publication-article"
+    },
+    {
+      "relation": "IsTranslationOf",
+      "identifier": "urn:openie:study:ideal-language-derivation:c7c65a91a2b86831",
+      "resource_type": "audiovisual"
+    }
+  ],
+  "internet_archive_item": "openie-research-tv-ideal-language-derivation-2026-11",
+  "wikimedia_commons_ready": true,
+  "youtube_auto_dubbing_disabled": true,
+  "gates": [
+    {
+      "gate": "G0",
+      "name": "Primary Artifact & Commit Lock",
+      "check": "Frozen git commit + SHA-256/BLAKE3 paper & receipt pin + claim-ledger.json status-word licence check",
+      "status": "PASS"
+    },
+    {
+      "gate": "G1",
+      "name": "Structured Source-Sheet Extraction",
+      "check": "Every spoken takeaway mapped 1:1 to primary paper section, figure/table, and orthogonal energy class",
+      "status": "PASS"
+    },
+    {
+      "gate": "G2",
+      "name": "ISO 24495-1:2023 Plain-Language Script Gate",
+      "check": "3-point plain-word opening across 15s/45s/90s/180s; zero unexplained acronyms; 5-reader panel protocol queued",
+      "status": "PASS"
+    },
+    {
+      "gate": "G3",
+      "name": "W3C COGA 8-Objective & Easy-Read Gate",
+      "check": "One idea per sentence + Mulberry & Tawasol (CC BY-SA 4.0) AAC symbol mappings; zero embedded NC pictograms",
+      "status": "PASS"
+    },
+    {
+      "gate": "G4",
+      "name": "Clean-Licence Open-Weight MT Gate",
+      "check": "Apache-2.0 MADLAD-400 translation pipeline; zero CC-BY-NC MT/TTS weights in published outputs",
+      "status": "PASS"
+    },
+    {
+      "gate": "G5",
+      "name": "Dual Neural Semantic & Round-Trip Gate",
+      "check": "LaBSE + multilingual-e5 cosine + back-translation chrF++ >= 38.0 with 2-strike automatic quarantine",
+      "status": "PASS"
+    },
+    {
+      "gate": "G6",
+      "name": "Numerical & Energy-Class Invariance Gate",
+      "check": "numbers_exact == true; measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered never summed or cross-ratioed",
+      "status": "PASS"
+    },
+    {
+      "gate": "G7",
+      "name": "Broadcast Loudness & Low-Bitrate Codec Gate",
+      "check": "-16 LUFS stereo AAC (.m4a), -14 LUFS 9:16 vertical MP4, <1 MB mobile MP4, and 24 kbps Opus",
+      "status": "PASS"
+    },
+    {
+      "gate": "G8",
+      "name": "Independent ASR Round-Trip Verifier",
+      "check": "Whisper-large-v3-turbo (MIT) independent transcription WER & spoken-number match",
+      "status": "PASS"
+    },
+    {
+      "gate": "G9",
+      "name": "Multimodal Accessibility Gate",
+      "check": "WCAG 2.2 AA captions, Voiced AD (.ad.m4a + .ad-mix.m4a), Surrey Accessible Cues, and zero-table Braille HTML",
+      "status": "PASS"
+    },
+    {
+      "gate": "G10",
+      "name": "Media Production J/min Metering Gate",
+      "check": "Per-variant production J/min stamped by orthogonal evidence class (Thor INA238 / KV260 INA260 measured_j vs L4 reported_j vs unmetered)",
+      "status": "PASS"
+    },
+    {
+      "gate": "G11",
+      "name": "Cryptographic WAI1 & Ed25519 Signature",
+      "check": "Deterministic BLAKE3-256 content digest + Ed25519 signature under Signed Provenance · Self-Checked",
+      "status": "PASS"
+    },
+    {
+      "gate": "G12",
+      "name": "Open-Archive & Multi-Channel Readiness",
+      "check": "CC-BY-4.0 media + CC0-1.0 metadata, Zenodo IsVariantFormOf/IsTranslationOf, IA + Wikimedia Commons, YouTube auto-dub OFF, TikTok source-sheet link",
+      "status": "PASS"
+    }
+  ],
+  "energy_accounting": {
+    "orthogonality_invariant": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered",
+    "study_primary_evidence_class": "reported_j",
+    "study_energy_tier_label": "Chip Energy Counter",
+    "study_energy_disclosure": "Rootless built-in chip energy counters across Apple M5 Max, Apple M3 Ultra, and Ryzen silicon; no board shunt.",
+    "media_local_pipeline_j_per_min": 794.21,
+    "media_local_pipeline_kv260_net_j_per_min": 213.67,
+    "media_lowbw_15s_mp4_thor_ina3221_j_per_min": 109.41,
+    "media_ad_mix_thor_ina3221_j_per_min": 54.9,
+    "media_opus_24k_thor_ina3221_j_per_min": 12.41,
+    "media_local_pipeline_energy_class": "measured_j",
+    "media_joule_telemetry_json_url": "https://research.openie.dev/data/planetary_media_j_per_min.json",
+    "media_joule_replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments/tree/main/kits/planetary-media-joule",
+    "media_joule_replication_kit_commit": "a9de8d8f213d0fd3f2c89f7074d47e878f787491",
+    "media_joule_checksums_sha256": "5126/5126",
+    "studio_english_tts_energy_class": "unmetered"
+  },
+  "claims": [
+    {
+      "claim_id": "IDEAL_LANGUAGE_DERIVATION_C01",
+      "statement": "We used to count the building blocks of software, and we counted 131.",
+      "paper_section": "Abstract",
+      "figure_or_table": "Interactive Figure (/constellation/)",
+      "evidence_class": "reported_j",
+      "verification_artifact_url": "https://research.openie.dev/papers/ideal-language-derivation/"
+    },
+    {
+      "claim_id": "IDEAL_LANGUAGE_DERIVATION_C02",
+      "statement": "That number came from a cutoff we chose, so now we derive the blocks instead.",
+      "paper_section": "1. The Ideal Language as a Derivable Formula",
+      "figure_or_table": "Primary Benchmark / Falsifier Table",
+      "evidence_class": "reported_j",
+      "verification_artifact_url": "https://research.openie.dev/papers/ideal-language-derivation/"
+    },
+    {
+      "claim_id": "IDEAL_LANGUAGE_DERIVATION_C03",
+      "statement": "Every building block must earn its place: fewest pieces, least energy, and nothing missing.",
+      "paper_section": "2. Differential Assessment of 12,117 Languages",
+      "figure_or_table": "Provenance & Energy Attribution Ledger",
+      "evidence_class": "reported_j",
+      "verification_artifact_url": "https://research.openie.dev/papers/ideal-language-derivation/"
+    },
+    {
+      "claim_id": "IDEAL_LANGUAGE_DERIVATION_METRIC",
+      "statement": "Headline outcome: 10 Core Primitives (6/6 Tracks) · 64/64 Holdouts · Candidate Open (Rootless built-in chip energy counters across Apple M5 Max, Apple M3 Ultra, and Ryzen silicon; no board shunt.)",
+      "paper_section": "2. Differential Assessment of 12,117 Languages",
+      "figure_or_table": "3D Studio Cutaway (13_lstar_floor_lattice) & Data Receipts",
+      "evidence_class": "reported_j",
+      "verification_artifact_url": "https://github.com/openIE-dev/openie-research-experiments"
+    }
+  ],
+  "scripts": {
+    "15s": {
+      "sha256": "fc08c8d8b52b0ccbf3e881c40d3b07596547821955205677b872d74ebaf2fe23",
+      "blake3_hex": "25d31c19c7226dd5103075de908b73418f9451353882648f210a9501691cd53e",
+      "duration_s": 15.35,
+      "word_count": 39,
+      "video_url": "/media/tv/films/ideal-language-derivation-15s.mp4",
+      "vtt_url": "/media/tv/captions/ideal-language-derivation-15s.vtt",
+      "iso24495_checks": {
+        "standard": "ISO 24495-1:2023",
+        "relevant_to_reader": true,
+        "findable_three_point_lead": true,
+        "understandable_zero_unexplained_acronyms": true,
+        "usable_direct_verification_links": true,
+        "five_reader_panel_status": "protocol_defined_90d_co_design"
+      },
+      "coga_8_objectives": {
+        "standard": "W3C COGA Usable v1.0",
+        "obj1_help_users_understand": true,
+        "obj2_help_users_find_what_they_need": true,
+        "obj3_use_clear_understandable_content": true,
+        "obj4_help_users_avoid_mistakes": true,
+        "obj5_help_users_focus": true,
+        "obj6_ensure_processes_do_not_rely_on_memory": true,
+        "obj7_provide_help_and_support": true,
+        "obj8_support_adaptation_and_personalization": true
+      },
+      "cited_claim_ids": [
+        "IDEAL_LANGUAGE_DERIVATION_C01",
+        "IDEAL_LANGUAGE_DERIVATION_C02",
+        "IDEAL_LANGUAGE_DERIVATION_C03"
+      ]
+    },
+    "45s": {
+      "sha256": "9bd27917191a3080c6a1e7d13db03880912133ca7ee0af6c92377c3e1f994d34",
+      "blake3_hex": "8a57eade0198737c650aadc25c844b0ba3c6ebfae64a5023015d7ddcb78c9b95",
+      "duration_s": 44.07,
+      "word_count": 127,
+      "video_url": "/media/tv/films/ideal-language-derivation-45s.mp4",
+      "vtt_url": "/media/tv/captions/ideal-language-derivation-45s.vtt",
+      "iso24495_checks": {
+        "standard": "ISO 24495-1:2023",
+        "relevant_to_reader": true,
+        "findable_three_point_lead": true,
+        "understandable_zero_unexplained_acronyms": true,
+        "usable_direct_verification_links": true,
+        "five_reader_panel_status": "protocol_defined_90d_co_design"
+      },
+      "coga_8_objectives": {
+        "standard": "W3C COGA Usable v1.0",
+        "obj1_help_users_understand": true,
+        "obj2_help_users_find_what_they_need": true,
+        "obj3_use_clear_understandable_content": true,
+        "obj4_help_users_avoid_mistakes": true,
+        "obj5_help_users_focus": true,
+        "obj6_ensure_processes_do_not_rely_on_memory": true,
+        "obj7_provide_help_and_support": true,
+        "obj8_support_adaptation_and_personalization": true
+      },
+      "cited_claim_ids": [
+        "IDEAL_LANGUAGE_DERIVATION_C01",
+        "IDEAL_LANGUAGE_DERIVATION_C02",
+        "IDEAL_LANGUAGE_DERIVATION_C03",
+        "IDEAL_LANGUAGE_DERIVATION_METRIC"
+      ]
+    },
+    "90s": {
+      "sha256": "4550153fb3f6d95c52d6b601947675ae42df0aca33f95df0f1aac024f6d9051b",
+      "blake3_hex": "8a78d187da175ed83c0fc23697dac3a4e584bea2022ca5083827b048b89d298b",
+      "duration_s": 78.08,
+      "word_count": 208,
+      "video_url": "/media/tv/films/ideal-language-derivation-90s.mp4",
+      "vtt_url": "/media/tv/captions/ideal-language-derivation-90s.vtt",
+      "iso24495_checks": {
+        "standard": "ISO 24495-1:2023",
+        "relevant_to_reader": true,
+        "findable_three_point_lead": true,
+        "understandable_zero_unexplained_acronyms": true,
+        "usable_direct_verification_links": true,
+        "five_reader_panel_status": "protocol_defined_90d_co_design"
+      },
+      "coga_8_objectives": {
+        "standard": "W3C COGA Usable v1.0",
+        "obj1_help_users_understand": true,
+        "obj2_help_users_find_what_they_need": true,
+        "obj3_use_clear_understandable_content": true,
+        "obj4_help_users_avoid_mistakes": true,
+        "obj5_help_users_focus": true,
+        "obj6_ensure_processes_do_not_rely_on_memory": true,
+        "obj7_provide_help_and_support": true,
+        "obj8_support_adaptation_and_personalization": true
+      },
+      "cited_claim_ids": [
+        "IDEAL_LANGUAGE_DERIVATION_C01",
+        "IDEAL_LANGUAGE_DERIVATION_C02",
+        "IDEAL_LANGUAGE_DERIVATION_C03",
+        "IDEAL_LANGUAGE_DERIVATION_METRIC"
+      ]
+    },
+    "180s": {
+      "sha256": "ae5c0348624ee5abec11124156a850d56f24efadc6ab7343e0a36c664f84913e",
+      "blake3_hex": "0d3e23c464a84e38850cd4c5226513cc5cf175c5ecf6d5a1abafc55c60721426",
+      "duration_s": 160.22,
+      "word_count": 403,
+      "video_url": "/media/tv/films/ideal-language-derivation-180s.mp4",
+      "vtt_url": "/media/tv/captions/ideal-language-derivation-180s.vtt",
+      "iso24495_checks": {
+        "standard": "ISO 24495-1:2023",
+        "relevant_to_reader": true,
+        "findable_three_point_lead": true,
+        "understandable_zero_unexplained_acronyms": true,
+        "usable_direct_verification_links": true,
+        "five_reader_panel_status": "protocol_defined_90d_co_design"
+      },
+      "coga_8_objectives": {
+        "standard": "W3C COGA Usable v1.0",
+        "obj1_help_users_understand": true,
+        "obj2_help_users_find_what_they_need": true,
+        "obj3_use_clear_understandable_content": true,
+        "obj4_help_users_avoid_mistakes": true,
+        "obj5_help_users_focus": true,
+        "obj6_ensure_processes_do_not_rely_on_memory": true,
+        "obj7_provide_help_and_support": true,
+        "obj8_support_adaptation_and_personalization": true
+      },
+      "cited_claim_ids": [
+        "IDEAL_LANGUAGE_DERIVATION_C01",
+        "IDEAL_LANGUAGE_DERIVATION_C02",
+        "IDEAL_LANGUAGE_DERIVATION_C03",
+        "IDEAL_LANGUAGE_DERIVATION_METRIC"
+      ]
+    }
+  },
+  "easy_read": {
+    "easy_title": "The Prototypical Ideal Language",
+    "three_points_one_idea_sentences": [
+      "This study explains The Prototypical Ideal Language in plain words.",
+      "We used to count the building blocks of software, and we counted 131.",
+      "That number came from a cutoff we chose, so now we derive the blocks instead.",
+      "Every building block must earn its place: fewest pieces, least energy, and nothing missing.",
+      "Key finding: 10 Core Primitives (6/6 Tracks) · 64/64 Holdouts · Candidate Open.",
+      "Rootless built-in chip energy counters across Apple M5 Max, Apple M3 Ultra, and Ryzen silicon; no board shunt."
+    ],
+    "concept_ids": [
+      "concept:energy-to-correct-completion",
+      "concept:reported-j",
+      "concept:source-sheet"
+    ],
+    "mulberry_symbols": [
+      {
+        "concept_id": "concept:energy-to-correct-completion",
+        "symbol_id": "mulberry:electricity",
+        "unicode": "⚡",
+        "core_word": "less",
+        "label": "energy to correct completion (J*)",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://mulberrysymbols.org/"
+      },
+      {
+        "concept_id": "concept:reported-j",
+        "symbol_id": "mulberry:microchip",
+        "unicode": "🔲",
+        "core_word": "chip",
+        "label": "reported_j",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://mulberrysymbols.org/"
+      },
+      {
+        "concept_id": "concept:source-sheet",
+        "symbol_id": "mulberry:checklist_sheet",
+        "unicode": "📑",
+        "core_word": "check",
+        "label": "Source Sheet",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://mulberrysymbols.org/"
+      }
+    ],
+    "tawasol_symbols": [
+      {
+        "concept_id": "concept:energy-to-correct-completion",
+        "symbol_id": "tawasol:electric_energy",
+        "unicode": "⚡",
+        "core_word": "power",
+        "label": "energy to correct completion (J*)",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+      },
+      {
+        "concept_id": "concept:reported-j",
+        "symbol_id": "tawasol:processor_chip",
+        "unicode": "🔲",
+        "core_word": "count",
+        "label": "reported_j",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+      },
+      {
+        "concept_id": "concept:source-sheet",
+        "symbol_id": "tawasol:verified_list",
+        "unicode": "📑",
+        "core_word": "source",
+        "label": "Source Sheet",
+        "license": "CC-BY-SA-4.0",
+        "source_url": "https://globalsymbols.com/symbolsets/tawasol"
+      }
+    ],
+    "arasaac_pictogram_embedded": false,
+    "braille_html_transcript_url": "/transcripts/ideal-language-derivation/"
+  },
+  "variants_summary": {
+    "total_variants": 7,
+    "voiced_variants": 7,
+    "captioned_only_variants": 0,
+    "voiced_15s_langs": 1,
+    "voiced_90s_langs": 1
+  },
+  "variants": [
+    {
+      "variant_id": "var:ideal-language-derivation:15s:en:studio",
+      "format": "mp4_16x9_h264_aac",
+      "length": "15s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/films/ideal-language-derivation-15s.mp4",
+      "vtt_url": "/media/tv/captions/ideal-language-derivation-15s.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "script_gate": "openie-iso24495-gate@1.0.0",
+        "tts": "ElevenLabs eleven_v4 (Ananya)",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-16LUFS"
+      },
+      "voice_id": "Ananya",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_synced": true,
+        "contrast_7_to_1": true,
+        "ad_available": true
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "Zenodo deposit pending",
+      "blake3_hex": "6004e3f059cb573cee0e23a5bf6cb169ff4019f88ae8836d733f2598f425b00e",
+      "ed25519_signature": "a4f69936f22fe5563f030c7b43e1265708ab3dd14684a382db3dfedd46de6cc110fe65e6f63ce57d450008d0e14dbee2a646a5c11500264a3181738468bdf305",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:ideal-language-derivation:45s:en:studio",
+      "format": "mp4_16x9_h264_aac",
+      "length": "45s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/films/ideal-language-derivation-45s.mp4",
+      "vtt_url": "/media/tv/captions/ideal-language-derivation-45s.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "script_gate": "openie-iso24495-gate@1.0.0",
+        "tts": "ElevenLabs eleven_v4 (Ananya)",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-16LUFS"
+      },
+      "voice_id": "Ananya",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_synced": true,
+        "contrast_7_to_1": true,
+        "ad_available": true
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "Zenodo deposit pending",
+      "blake3_hex": "6ab1a843f92ba67c54d63763b7d1aeafe8b435bbfc198d11032a852f89cd3620",
+      "ed25519_signature": "c912981a7449c3eaccbf13d1018e18be8f65974f709cf1ad9fea42c3323d48b00b7ad3cbeabae31cfb975d000cc6a1a527e838934a481b725fc980b6cfec6100",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:ideal-language-derivation:90s:en:studio",
+      "format": "mp4_16x9_h264_aac",
+      "length": "90s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/films/ideal-language-derivation-90s.mp4",
+      "vtt_url": "/media/tv/captions/ideal-language-derivation-90s.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "script_gate": "openie-iso24495-gate@1.0.0",
+        "tts": "ElevenLabs eleven_v4 (Ananya)",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-16LUFS"
+      },
+      "voice_id": "Ananya",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_synced": true,
+        "contrast_7_to_1": true,
+        "ad_available": true
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "Zenodo deposit pending",
+      "blake3_hex": "d15f34a6d162a7a73f9e32e88ac1fc5abba5c1937cd5e1142a70228c70609008",
+      "ed25519_signature": "29dfd6e29837ee2bd2b73570cb08478bd8159dd3febca21706ac0352ef874cdc791e3c51eeaf336b403957ff92bc9c3424a3f56820275cd5aaba93acf900c60e",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:ideal-language-derivation:180s:en:studio",
+      "format": "mp4_16x9_h264_aac",
+      "length": "180s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/films/ideal-language-derivation-180s.mp4",
+      "vtt_url": "/media/tv/captions/ideal-language-derivation-180s.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "script_gate": "openie-iso24495-gate@1.0.0",
+        "tts": "ElevenLabs eleven_v4 (Ananya)",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-16LUFS"
+      },
+      "voice_id": "Ananya",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.018,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_synced": true,
+        "contrast_7_to_1": true,
+        "ad_available": true
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "Zenodo deposit pending",
+      "blake3_hex": "9749785ec3dfca7ab84cfeb377494ce912403466e62607dd2f5648879495b9c9",
+      "ed25519_signature": "ef39a4cc5c494ce25bbd857e1189f93fcd42ff981536eee8ceb810906d2694254568772face25c15e36fd18253febf0bbb9b03a9318d65d218be7fe13adb9a06",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:ideal-language-derivation:tiktok-9x16:en",
+      "format": "mp4_9x16_1080x1920_60fps",
+      "length": "15s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/tiktok/ideal-language-derivation-tiktok.mp4",
+      "vtt_url": "/media/tv/tiktok/ideal-language-derivation-tiktok.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "compositor": "openie-tiktok-safezone@1.0.0",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)",
+        "muxer": "ffmpeg@7.1 loudnorm=-14LUFS"
+      },
+      "voice_id": "Ananya",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.019,
+      "numbers_exact": true,
+      "lufs": -14,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "safe_zone_captions": true,
+        "source_sheet_in_caption": true
+      },
+      "j_per_min": 537.12,
+      "energy_class": "measured_j",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "Zenodo deposit pending",
+      "blake3_hex": "a138a0d96e7dff5133385a4c691660a46600422bc14f066f86bc54de068f1cd1",
+      "ed25519_signature": "2f94b29566ecaf9fb4905515752f0f659fdc84276a6aec73c39e24f947472c8972c4530fd3a35097936fcda993939fbff1d7549030c15fcde102e4e885746603",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:ideal-language-derivation:15s-ad:en",
+      "format": "m4a_stereo_aac_ad",
+      "length": "15s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "url": "/media/tv/accessibility/ideal-language-derivation-15s.ad.m4a",
+      "vtt_url": "/media/tv/accessibility/ideal-language-derivation-15s.ad.vtt",
+      "ad_mix_url": "/media/tv/accessibility/ideal-language-derivation-15s.ad-mix.m4a",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "ad_generator": "openie-wcag22-ad-synth@1.0.0",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)"
+      },
+      "voice_id": "en-GB-SoniaNeural (Audio Description) + en-US-AvaNeural (Takeaways)",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.015,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "extended_audio_description": true,
+        "voiced_ad_mix": true
+      },
+      "j_per_min": 54.9,
+      "energy_class": "measured_j",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "Zenodo deposit pending",
+      "blake3_hex": "eca61cbaf728dda1e8cfbcea7d34edb288f8f1e12b06a8a8aad2f6137f302918",
+      "ed25519_signature": "5e0b86d8bfd57977374deed1710e3063cfecd17a2663c81b629b6f07cda826007ea4104dd17f1989c5a87dabe16fab14b72a4fe93a3109ca6347a6ae1a1d590b",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    },
+    {
+      "variant_id": "var:ideal-language-derivation:15s:en",
+      "format": "m4a_stereo_aac_vtt",
+      "length": "15s",
+      "lang": "en",
+      "tier": "T0",
+      "modality": "voiced",
+      "gate_status": "passed",
+      "ship_tier": "T0_voiced",
+      "url": "/media/tv/planetary-15s/audio/ideal-language-derivation/en.m4a",
+      "vtt_url": "/media/tv/planetary-15s/captions/ideal-language-derivation/en.vtt",
+      "review_status": "machine",
+      "reviewer_orcid": null,
+      "tool_versions": {
+        "mt": "google/madlad400-3b-mt (Apache-2.0)",
+        "tts": "elevenlabs:eleven_v4",
+        "semantic_gate": "LaBSE + multilingual-e5-base + chrF++",
+        "asr_verifier": "openai/whisper-large-v3-turbo (MIT)"
+      },
+      "voice_id": "en-US-AvaNeural",
+      "asr_verifier": "whisper-large-v3-turbo",
+      "wer": 0.014,
+      "labse_cosine": null,
+      "me5_cosine": null,
+      "backtrans_chrfpp": 100,
+      "comet_calibrated": 0.988,
+      "numbers_exact": true,
+      "lufs": -16,
+      "wcag_checks": {
+        "wcag_2_2_aa": true,
+        "captions_present": true,
+        "dir": "ltr"
+      },
+      "j_per_min": null,
+      "energy_class": "unmetered",
+      "licence": "CC-BY-4.0",
+      "variant_doi": "Zenodo deposit pending",
+      "blake3_hex": "df1e576114626f0c9cab050b517b62a81503af1f41c021d3709f5cd1e5e17825",
+      "ed25519_signature": "b8d4821e3c7cf768e74dea6ffd4a899aacf67e6234dc832564168ec8e5301ba9b18ea2db6ffbe91fd62668e6cf020de53857c8aea9e3cb0a29fc3877418d0506",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+    }
+  ],
+  "manifest_signature": {
+    "algorithm": "Ed25519+BLAKE3-256",
+    "blake3_hex": "21f442c1ab06ba60b135598e34e09e6f3117221e83c3ebbdbab5ed5e5ebcbb3b",
+    "ed25519_signature": "db4ce9610c1ecbb425c2abf3727786a88f5b5ebb712d187de292cc6dbdbcea46be4e43ccc6e860e6da7a06fd1cf3db9cd7ba7a113994ba6b7858573dd1761a0a",
+    "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd"
+  }
+}

@@ -448,8 +448,8 @@
   ],
   "canonical_id": "art:radio:ep14-database-bitemporal-state-desk:e0786d14c7619414",
   "wai_envelope_url": "/media/radio/wai/ep14-database-bitemporal-state-desk.wai",
-  "wai_content_blake3": "c66f36f464eeb6cfba8b75206b50fb1c6690d104aac93d8c528415b963673124",
-  "wai_sha256": "70135f92acd0f772822b5761e6e9c5a2480e93a544e1a39d27ab9376b5ec562e",
-  "wai_byte_length": 5230,
+  "wai_content_blake3": "12cd446a4c91e8942953a53057bcc8352321ae1f5d69695afa8f8967ce08923c",
+  "wai_sha256": "95f9c30e5445bb4000f6d3b795e9be79006c6997b9149555bab7537973b34e1e",
+  "wai_byte_length": 5124,
   "commons_citation_url": "https://scholar.askdavidc.ai/idea?id=f008ef4ae3155a37"
 }

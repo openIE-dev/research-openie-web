@@ -96,9 +96,9 @@
   "commons_citation_url": "https://scholar.askdavidc.ai/?q=ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa",
   "canonical_id": "art:radio:ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa:a15e4cc75ce59284",
   "wai_envelope_url": "/media/radio/wai/ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa.wai",
-  "wai_content_blake3": "9ae1886aaab2f526cc056f072fc30eaeee948442c8f6d197b0e509a06e2afd45",
-  "wai_sha256": "66a97bd1463718bf35459bf3e1a7c696ec3aa10af17567b77ab3b895d4b75c1f",
-  "wai_byte_length": 10130,
+  "wai_content_blake3": "9af1fbd3763252641d9c7968d304825c1426859430950cc3f7cd78e0e8dd03dc",
+  "wai_sha256": "171fbd2a4ae4f8a52989ce0cd5b277d4fe705b5928048faedb1cf39ebd469248",
+  "wai_byte_length": 9833,
   "personas": {
     "Elena": {
       "name": "Elena",

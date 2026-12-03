@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary.sourcesheets_index.v1",
   "generated_at": "2026-12-02T02:00:00Z",
-  "studies_count": 40,
+  "studies_count": 41,
   "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
   "gates_definition": [
     {
@@ -112,6 +112,27 @@
       "json_url": "/sourcesheets/universal-coding-basis.json",
       "page_url": "/sourcesheets/universal-coding-basis/",
       "braille_url": "/transcripts/universal-coding-basis/"
+    },
+    {
+      "study_slug": "ideal-language-derivation",
+      "title": "The Prototypical Ideal Language: A Derived Formula and Multi-Strategy Research Plan",
+      "short_title": "The Prototypical Ideal Language",
+      "category": "Foundations & Thermodynamics",
+      "paper_path": "/papers/ideal-language-derivation/",
+      "figures_path": "/constellation/",
+      "headline_metric": "10 Core Primitives (6/6 Tracks) · 64/64 Holdouts · Candidate Open",
+      "energy_tier": "Chip Energy Counter",
+      "evidence_class": "reported_j",
+      "claims_count": 4,
+      "variants_count": 7,
+      "voiced_15s_langs": 1,
+      "voiced_90s_langs": 1,
+      "blake3_hex": "21f442c1ab06ba60b135598e34e09e6f3117221e83c3ebbdbab5ed5e5ebcbb3b",
+      "ed25519_signature": "db4ce9610c1ecbb425c2abf3727786a88f5b5ebb712d187de292cc6dbdbcea46be4e43ccc6e860e6da7a06fd1cf3db9cd7ba7a113994ba6b7858573dd1761a0a",
+      "public_key_ed25519_hex": "049eed47cec9d37ff360152589f22a85d683f7af18d2e8942c3174a2bf77f8fd",
+      "json_url": "/sourcesheets/ideal-language-derivation.json",
+      "page_url": "/sourcesheets/ideal-language-derivation/",
+      "braille_url": "/transcripts/ideal-language-derivation/"
     },
     {
       "study_slug": "residual-fabric-utilization",

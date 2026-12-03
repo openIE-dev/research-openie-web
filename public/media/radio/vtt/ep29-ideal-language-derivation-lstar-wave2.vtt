@@ -1,0 +1,75 @@
+WEBVTT
+Kind: captions
+Language: en
+
+1
+00:00:01.830 --> 00:00:21.050
+<v Priya>Welcome to OpenIE Research Radio. A correction before we begin. We used to say software is built from 131 constructs. That was a count, made with a cutoff we picked. Now we derive the core from what every computer must express, and we price every step in energy. The final number is still open, and we will tell you when it closes.
+
+2
+00:00:21.320 --> 00:00:48.213
+<v Priya>I am Priya, joined at the Foundations and Compilers desk by empirical auditor Nia and compiler architect Devon for Episode twenty-nine, voiced via our AI-synthesized studio ensemble. Today we unpack two linked studies published on December second and third, 2026: Study thirty-four, The Three-Body Solution, and Study thirty-five, The Prototypical Ideal Language, backed by twenty-six bit-identical Wave-One and Wave-Two receipts at slash data slash lstar slash manifest dot json.
+
+3
+00:00:48.403 --> 00:01:01.709
+<v Nia>Let us put the exact audit trail on the table first, Devon. Why was 131 falsified as a headline claim by our own falsifier suite, and how do the three numbers across the ecosystem relate without contradicting each other?
+
+4
+00:01:01.979 --> 00:02:04.749
+<v Devon>Three distinct mathematical objects were getting blurred into one! First, 131 was census version one: the number of surface construct names that appeared in at least 8.8 percent of 240 early Tree-sitter grammars at G1 granularity. When falsifier IDL-F1 sweeps that editorial frequency threshold from 8.8 percent to 25 percent, the count drops immediately to 45 plus or minus 1, and weighting by actual dynamic Rosetta program usage drops it to 17 through 19! Second, the 64 N64 atoms in Universal Coding Basis v2.0.0 at commit 26f9f2a are orthogonal compiler representation generators across eight strata. Third, candidate L-star sub phi counts minimal independent language primitives. None of those three numbers is wrong, and none of the census or generator counts should ever be presented as the size of the ideal language!
+
+5
+00:02:05.019 --> 00:02:19.495
+<v Priya>Before we dive into the L-star formula itself, connect this to Study thirty-four, The Three-Body Solution. Earlier we diagnosed why People, Software, and Hardware drift out of alignment. What turns that diagnosis into a prescription, and where does market selection sit?
+
+6
+00:02:19.765 --> 00:03:07.819
+<v Devon>In The Three-Body Solution, software languages act as encoded human theory, and physical hardware acts as both a thermodynamic constraint and a selecting boundary condition. Look at compute dot openie dot dev slash stack: our reconciled Periodic Stack v0.2 maps 265 computational primitives across 34 families and 416 dependency edges. Silicon vendors pour billions into 33 dense matrix and arithmetic cells while leaving 232 primitives unbuilt in hardware! Market selection is not a conspiracy inside the cycle; it is a natural boundary condition on synthetic tools, where whatever got adopted early looks optimal until you measure it against a fixed physical reference.
+
+7
+00:03:08.009 --> 00:03:23.866
+<v Nia>And that fixed reference cannot just assume Alan Turing's 1936 clerk with an infinite roll of paper! Walk listeners through Section 2 of Study thirty-five: what happens when you test eight computational floors side by side instead of treating Turing completeness as a goal word?
+
+8
+00:03:24.136 --> 00:04:19.434
+<v Devon>Turing, Church, Kleene, and Post solved the 1936 decidability problem for closed mathematical functions with unbounded tape. On that untyped Turing floor, phi-one, expressiveness alone collapses to roughly five primitives, because pairs, numbers, and state can all be simulated via global or Church encodings at catastrophic energy cost! Real silicon sits on phi-three: finite-state machines coupled to an external environment with Robin Milner and Peter Wegner interaction channels and Rolf Landauer's k-B-T natural-log-two erasure floor of 2.871 zeptojoules per bit at 300 Kelvin. Look at Linux eBPF in Track S11: shipped on billions of Linux kernels, the eBPF verifier deliberately rejects unbounded Turing loops while running bounded reactive event loops safely at line rate!
+
+9
+00:04:19.704 --> 00:04:32.293
+<v Priya>What about post-discrete physics? Falsifier IDL-F12 says if our formula only works for binary CMOS transistor switching, it is a 1947 transistor artifact rather than a substrate-independent invariant!
+
+10
+00:04:32.563 --> 00:05:19.562
+<v Devon>Track S21 re-derived candidate L-star over Hopfield and coherent Ising energy-landscape machines, phi-six, and coupled-oscillator plus memristive crossbar substrates, phi-seven! Every single one of the seven semantic strata survives: control, state, data, concurrency, capability, interface, and verification. Better yet, S21 caught three discrete biases right in the open: inner search loops split into continuous physical settle beside outer clocked step; state and data merge inside memristive crossbars, exposing separate load and store instructions as von Neumann bus artifacts; and stack-copying delimited effect handlers get flagged as discrete activation-record constructs!
+
+11
+00:05:19.752 --> 00:05:38.643
+<v Nia>Now let us audit the big Wave-Two result: you ran twelve more deterministic strategies today, bringing completion to 17 out of 21 tracks, and calibrated the energy admission threshold kappa across three physical fleet machines without a single sudo prompt. Did the independent Primitive tracks agree, or did they split?
+
+12
+00:05:38.913 --> 00:06:42.611
+<v Devon>All six independent Primitive tracks converged on the exact same 10 core primitives on the working floor, plus 1 optional dynamic sealer when runtime capability attenuation is reified! Categorical initial algebras in S5, Jorma Rissanen two-part Minimum Description Length in S6, System F-omega plus pi-calculus quotienting in S8, Matthias Felleisen syntactic elimination in S9, and contextual behavioral separation matrices in S15 all land on k equals 10! Look at S6's two-part MDL curve over twelve canonical task specifications: untyped k equals 5 Turing core costs 2,184 bits because programs explode in boilerplate, N64 at k equals 64 costs 2,498 bits, census v1 at k equals 131 balloons to 4,112 bits, and k equals 10 hits the unique global minimum at 1,412.6 bits!
+
+13
+00:06:42.801 --> 00:07:00.153
+<v Nia>Hold the telemetry microscope right on Track S16! Under van Kempen 2025, falsifier IDL-F10 warns that comparing Python to C measures interpreter overhead rather than construct encodings. How did your three-host rootless sweep isolate rho-sub-enc cleanly?
+
+14
+00:07:00.423 --> 00:08:17.473
+<v Devon>We ran two separate protocols inside fleet_s16_benchmark.py v2.1, using macmon IOReport on Apple M5 Max and Apple M3 Ultra, and group-readable Linux powercap RAPL microjoule counters on our woken Framework Ryzen AI Max Plus 395, with zero sudo and zero powermetrics! First, to price individual primitives with zero runtime bias, we compiled every native primitive and its best non-elidable encoding inside the exact same C minus O2 compiler verifying exact 64-bit digest 3463672291037! Across all three hosts, geometric-mean encoding penalties landed at 4.84x for Church-encoded data records, 15.32x for pure persistent tree state versus mutable cells, 12.44x for user-space CAS channels, and 4.98x for boxed existential seals, all cleanly clearing kappa equals 4.0, while escaping CPS effect frames measured 3.19x, confirming effects enter via Felleisen non-locality rather than joules!
+
+15
+00:08:17.663 --> 00:08:57.860
+<v Nia>And on the multi-language side across 20 languages on M3 Ultra and 11 on Ryzen AI Max Plus 395, M5 Max versus M3 Ultra hit Spearman 1.000 gross, and Apple Silicon versus AMD Zen 5 hit 0.900 across the five runtime tiers from 0.22-joule compiled C, C++, and Rust up to 23.5-joule Python, while transparently logging co-tenant GPU CI loadavg 14.2 on the Ryzen host! What happened when you froze the candidate core on 286 grammars and ran the blind holdout test on grammars 287 through 350?
+
+16
+00:08:58.130 --> 00:09:35.182
+<v Devon>Every single grammar passed! Across both the registered 25-grammar slice 287 through 311, including Lustre, Promela, Chisel, Bluespec, Futhark, Halide, Pony, Object-Capability E, F-star, Boogie, Viper, Cryptol, and Catala, and the full 64-grammar UCB v2.0.0 expansion up to 350, local stratum coverage hit 25 of 25 and 64 of 64, 100 percent, requiring zero new semantic strata and zero new primitives!
+
+17
+00:09:35.452 --> 00:09:49.193
+<v Priya>Five of the seven technical Ruler Readiness Gates are now closed, yet on every page, figure, and receipt we still keep the label candidate L-star sub phi, still refining. Tell listeners exactly what remains in Wave Three before we freeze the ruler.
+
+18
+00:09:49.383 --> 00:10:48.862
+<v Nia>Four concrete Wave-Three gates plus idle-isolated hardware sweeps! Track S7 mechanizes semantics-preserving lowering in CompCert Cminor and CakeML; Track S12 formalizes the 10-primitive independence proofs in Lean 4 and Kani with zero sorry; Track S13 audits 60 diverse tasks end to end; and Track S18 red-teams 60 adversarial real-world repositories for hidden global encodings, alongside idle-isolated Ryzen and RISC-V sweeps and explicit owner sign-off. Until every one of those closes, candidate L-star stays openly refining, and 11,794 grammar-less languages in our 12,117-language differential catalog remain honestly marked catalogued and unscored with zero invented numbers. Explore all 26 receipts and our new 15-second and 45-second Research TV films at research dot openie dot dev slash papers slash ideal-language-derivation. Until next time on OpenIE Research Radio!

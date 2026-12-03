@@ -1,13 +1,13 @@
 {
   "schema": "openie.accessibility.easy_read.v1",
   "version": "2.1.0",
-  "updated": "2026-11-29",
+  "updated": "2026-12-03",
   "license": "https://creativecommons.org/publicdomain/zero/1.0/",
   "spdx_license": "CC0-1.0",
   "wcag_conformance": "WCAG 2.2 Level AA",
-  "study_count": 31,
-  "audio_described_flagship_count": 31,
-  "audio_described_study_count": 31,
+  "study_count": 32,
+  "audio_described_flagship_count": 32,
+  "audio_described_study_count": 32,
   "concepts_anchor_url": "/glossary/concepts.json",
   "studies": [
     {
@@ -57,6 +57,55 @@
         "figures_url": "/living/compiled-agency/",
         "audio_description_vtt": "/media/tv/accessibility/from-ephemeral-inference-to-compiled-agency-15s.ad.vtt",
         "audio_description_m4a": "/media/tv/accessibility/from-ephemeral-inference-to-compiled-agency-15s.ad.m4a"
+      }
+    },
+    {
+      "study_id": "ideal-language-derivation",
+      "flagship_slug": "ideal-language-derivation",
+      "canonical_id": "art:easyread:ideal-language-derivation:257e378cdc343586",
+      "short_title": "The Prototypical Ideal Language",
+      "easy_title": "The Prototypical Ideal Language: Three Plain Takeaways",
+      "category": "Foundations & Thermodynamics",
+      "reading_level": "Easy Read · One Idea Per Sentence · Zero Unexplained Acronyms",
+      "wcag_level": "WCAG 2.2 AA",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "symbol_tags": [
+        {
+          "unicode": "🧩",
+          "core_word": "blocks",
+          "label": "Derived independent primitives"
+        },
+        {
+          "unicode": "⚡",
+          "core_word": "energy",
+          "label": "Landauer and chip energy gate"
+        },
+        {
+          "unicode": "🛡️",
+          "core_word": "verify",
+          "label": "Twelve registered falsifiers"
+        }
+      ],
+      "one_idea_sentences": [
+        "This study explains The Prototypical Ideal Language in clear, everyday words.",
+        "We used to count the building blocks of software, and we counted 131.",
+        "That number came from a cutoff we chose, so now we derive the blocks instead.",
+        "Every building block must earn its place: fewest pieces, least energy, and nothing missing.",
+        "Key result: 10 Core Primitives (6/6 Tracks) · 64/64 Holdouts · Candidate Open.",
+        "Rootless built-in chip energy counters across Apple M5 Max, Apple M3 Ultra, and Ryzen silicon; no board shunt."
+      ],
+      "plain_bullets": [
+        "We used to count the building blocks of software, and we counted 131.",
+        "That number came from a cutoff we chose, so now we derive the blocks instead.",
+        "Every building block must earn its place: fewest pieces, least energy, and nothing missing."
+      ],
+      "energy_plain_note": "Rootless built-in chip energy counters across Apple M5 Max, Apple M3 Ultra, and Ryzen silicon; no board shunt.",
+      "links": {
+        "tv_15s": "/tv/?study=ideal-language-derivation&tier=15s",
+        "paper_url": "/papers/ideal-language-derivation/",
+        "figures_url": "/constellation/",
+        "audio_description_vtt": "/media/tv/accessibility/ideal-language-derivation-15s.ad.vtt",
+        "audio_description_m4a": "/media/tv/accessibility/ideal-language-derivation-15s.ad.m4a"
       }
     },
     {

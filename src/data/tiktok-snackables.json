@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "title": "OpenIE Research TV — 9:16 Snackable Vertical Editions",
-  "study_count": 40,
+  "study_count": 41,
   "resolution": "1080x1920",
   "aspect_ratio": "9:16",
   "fps": 60,
@@ -12,8 +12,8 @@
     "y_min": 164,
     "y_max": 1485
   },
-  "total_bytes": 193896235,
-  "total_mb": 184.91,
+  "total_bytes": 196041048,
+  "total_mb": 186.96,
   "studies": [
     {
       "id": "from-ephemeral-inference-to-compiled-agency",
@@ -56,7 +56,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/from-ephemeral-inference-to-compiled-agency-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/from-ephemeral-inference-to-compiled-agency/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/from-ephemeral-inference-to-compiled-agency/"
     },
     {
       "id": "universal-coding-basis",
@@ -96,7 +96,47 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/universal-coding-basis-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/universal-coding-basis/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/universal-coding-basis/"
+    },
+    {
+      "id": "ideal-language-derivation",
+      "short_title": "The Prototypical Ideal Language",
+      "title": "The Prototypical Ideal Language: A Derived Formula and Multi-Strategy Research Plan",
+      "category": "Foundations & Thermodynamics",
+      "paper_url": "/papers/ideal-language-derivation/",
+      "narrator_name": "Ananya",
+      "video_url": "/media/tv/tiktok/ideal-language-derivation-tiktok.mp4",
+      "poster_url": "/media/tv/tiktok/ideal-language-derivation-tiktok.jpg",
+      "vtt_url": "/media/tv/tiktok/ideal-language-derivation-tiktok.vtt",
+      "duration_s": 15.33,
+      "bytes": 2144813,
+      "sha256": "f8e8d00e84380469e0aa041ddaf33200c6ca00584846c6b06c3bc0e150395246",
+      "blake3": "a138a0d96e7dff5133385a4c691660a46600422bc14f066f86bc54de068f1cd1",
+      "hook_headline": "The Prototypical Ideal Language · 10 Core Primitives (6/6 Tracks) · 64/64 Holdouts · Candidate Open",
+      "headline_metric": "10 Core Primitives (6/6 Tracks) · 64/64 Holdouts · Candidate Open",
+      "plain_bullets": [
+        "We used to count the building blocks of software, and we counted 131.",
+        "That number came from a cutoff we chose, so now we derive the blocks instead.",
+        "Every building block must earn its place: fewest pieces, least energy, and nothing missing."
+      ],
+      "energy_tier": "Chip Energy Counter",
+      "energy_disclosure": "Rootless built-in chip energy counters across Apple M5 Max, Apple M3 Ultra, and Ryzen silicon; no board shunt.",
+      "tiktok_caption": "The Prototypical Ideal Language - 10 Core Primitives (6/6 Tracks) · 64/64 Holdouts · Candidate Open\n\n1) We used to count the building blocks of software, and we counted 131.\n2) That number came from a cutoff we chose, so now we derive the blocks instead.\n3) Every building block must earn its place: fewest pieces, least energy, and nothing missing.\n\nEnergy (Chip Energy Counter): Rootless built-in chip energy counters across Apple M5 Max, Apple M3 Ultra, and Ryzen silicon; no board shunt.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #physics #thermodynamics #ai #computerscience · Source sheet: https://research.openie.dev/sourcesheets/ideal-language-derivation/",
+      "tiktok_api_v2_init_payload": {
+        "post_info": {
+          "title": "The Prototypical Ideal Language - 10 Core Primitives (6/6 Tracks) · 64/64 Holdouts · Candidate Open\n\n1) We used to count the building blocks of software, and we counted 131.\n2) That number came from a cutoff we chose, so now we derive the blocks instead.\n3) Every building block must earn its place: fewest pieces, least energy, and nothing missing.\n\nEnergy (Chip Energy Counter): Rootless built-in chip energy counters across Apple M5 Max, Apple M3 Ultra, and Ryzen silicon; no board shunt.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #physics #thermodynamics #ai #computerscience",
+          "privacy_level": "PUBLIC_TO_EVERYONE",
+          "disable_duet": false,
+          "disable_comment": false,
+          "disable_stitch": false,
+          "video_cover_timestamp_ms": 1500
+        },
+        "source_info": {
+          "source": "PULL_FROM_URL",
+          "video_url": "https://research.openie.dev/media/tv/tiktok/ideal-language-derivation-tiktok.mp4"
+        }
+      },
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/ideal-language-derivation/"
     },
     {
       "id": "residual-fabric-utilization",
@@ -136,7 +176,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/residual-fabric-utilization-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/residual-fabric-utilization/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/residual-fabric-utilization/"
     },
     {
       "id": "liquid-silicon",
@@ -177,7 +217,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/liquid-silicon-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/liquid-silicon/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/liquid-silicon/"
     },
     {
       "id": "post-posix-single-level-store",
@@ -218,7 +258,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/post-posix-single-level-store-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/post-posix-single-level-store/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/post-posix-single-level-store/"
     },
     {
       "id": "numeric-regime-reconciliation",
@@ -259,7 +299,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/numeric-regime-reconciliation-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/numeric-regime-reconciliation/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/numeric-regime-reconciliation/"
     },
     {
       "id": "sel4-heterogeneous-hil-consensus",
@@ -300,7 +340,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/sel4-heterogeneous-hil-consensus-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/sel4-heterogeneous-hil-consensus/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/sel4-heterogeneous-hil-consensus/"
     },
     {
       "id": "isa-agnostic-computing",
@@ -341,7 +381,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/isa-agnostic-computing-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/isa-agnostic-computing/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/isa-agnostic-computing/"
     },
     {
       "id": "rust-to-lean-six-kernel-extraction",
@@ -382,7 +422,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/rust-to-lean-six-kernel-extraction-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/rust-to-lean-six-kernel-extraction/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/rust-to-lean-six-kernel-extraction/"
     },
     {
       "id": "software-automation-pipelines",
@@ -422,7 +462,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/software-automation-pipelines-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/software-automation-pipelines/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/software-automation-pipelines/"
     },
     {
       "id": "rce-form-jepa",
@@ -465,7 +505,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/rce-form-jepa-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/rce-form-jepa/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/rce-form-jepa/"
     },
     {
       "id": "standards-spec-barrier",
@@ -508,7 +548,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/standards-spec-barrier-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/standards-spec-barrier/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/standards-spec-barrier/"
     },
     {
       "id": "agency",
@@ -548,7 +588,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/agency-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/agency/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/agency/"
     },
     {
       "id": "gates",
@@ -588,7 +628,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/gates-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/gates/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/gates/"
     },
     {
       "id": "deterministic-null",
@@ -628,7 +668,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/deterministic-null-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/deterministic-null/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/deterministic-null/"
     },
     {
       "id": "satb-harness",
@@ -668,7 +708,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/satb-harness-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/satb-harness/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/satb-harness/"
     },
     {
       "id": "time-as-an-index",
@@ -708,7 +748,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/time-as-an-index-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/time-as-an-index/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/time-as-an-index/"
     },
     {
       "id": "communication-avalanche",
@@ -748,7 +788,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/communication-avalanche-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/communication-avalanche/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/communication-avalanche/"
     },
     {
       "id": "lut-adapt",
@@ -791,7 +831,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/lut-adapt-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/lut-adapt/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/lut-adapt/"
     },
     {
       "id": "satiation",
@@ -831,7 +871,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/satiation-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/satiation/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/satiation/"
     },
     {
       "id": "rce",
@@ -874,7 +914,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/rce-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/rce/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/rce/"
     },
     {
       "id": "rce-jepa",
@@ -914,7 +954,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/rce-jepa-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/rce-jepa/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/rce-jepa/"
     },
     {
       "id": "rce-compile",
@@ -954,7 +994,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/rce-compile-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/rce-compile/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/rce-compile/"
     },
     {
       "id": "rce-vc",
@@ -994,7 +1034,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/rce-vc-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/rce-vc/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/rce-vc/"
     },
     {
       "id": "game-engines",
@@ -1034,7 +1074,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/game-engines-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/game-engines/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/game-engines/"
     },
     {
       "id": "three-body",
@@ -1074,7 +1114,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/three-body-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/three-body/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/three-body/"
     },
     {
       "id": "ai-reads-human",
@@ -1114,7 +1154,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/ai-reads-human-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/ai-reads-human/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/ai-reads-human/"
     },
     {
       "id": "spellcheck",
@@ -1154,7 +1194,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/spellcheck-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/spellcheck/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/spellcheck/"
     },
     {
       "id": "ai-coding-market",
@@ -1194,7 +1234,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/ai-coding-market-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/ai-coding-market/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/ai-coding-market/"
     },
     {
       "id": "interface-economics",
@@ -1234,7 +1274,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/interface-economics-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/interface-economics/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/interface-economics/"
     },
     {
       "id": "mei",
@@ -1274,7 +1314,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/mei-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/mei/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/mei/"
     },
     {
       "id": "jouleos",
@@ -1317,7 +1357,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/jouleos-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/jouleos/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/jouleos/"
     },
     {
       "id": "latency",
@@ -1357,7 +1397,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/latency-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/latency/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/latency/"
     },
     {
       "id": "eco-avalanche",
@@ -1397,7 +1437,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/eco-avalanche-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/eco-avalanche/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/eco-avalanche/"
     },
     {
       "id": "eco-stack",
@@ -1437,7 +1477,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/eco-stack-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/eco-stack/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/eco-stack/"
     },
     {
       "id": "eco-compute",
@@ -1477,7 +1517,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/eco-compute-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/eco-compute/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/eco-compute/"
     },
     {
       "id": "eco-synthesis",
@@ -1517,7 +1557,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/eco-synthesis-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/eco-synthesis/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/eco-synthesis/"
     },
     {
       "id": "eco-knowledge",
@@ -1557,7 +1597,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/eco-knowledge-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/eco-knowledge/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/eco-knowledge/"
     },
     {
       "id": "eco-database",
@@ -1597,7 +1637,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/eco-database-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/eco-database/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/eco-database/"
     },
     {
       "id": "lut6-codon-nucleus",
@@ -1637,7 +1677,7 @@
           "video_url": "https://research.openie.dev/media/tv/tiktok/lut6-codon-nucleus-tiktok.mp4"
         }
       },
-      "source_sheet_url": "/sourcesheets/lut6-codon-nucleus/"
+      "source_sheet_url": "https://research.openie.dev/sourcesheets/lut6-codon-nucleus/"
     }
   ],
   "source_sheets_wired": true

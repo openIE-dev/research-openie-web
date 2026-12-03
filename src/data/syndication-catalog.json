@@ -2450,6 +2450,203 @@
       "source_sheet_url": "/sourcesheets/universal-coding-basis/"
     },
     {
+      "id": "ideal-language-derivation",
+      "short_title": "The Prototypical Ideal Language",
+      "title": "The Prototypical Ideal Language: A Derived Formula and Multi-Strategy Research Plan",
+      "category": "Foundations & Thermodynamics",
+      "narrator_name": "Lem",
+      "headline_metric": "UCB v1.2.0 (17 Crates · 286 Grammars · N=64 17,920-Bit MDL Proof · <16 ms LSP) · JouleDB v0.36",
+      "plain_bullets": [
+        "A zero-axiom Lean 4.36.0 and Kani proof establishes that N=64 (17,920 bits across 24 canonical molecules) is the unique Minimum Description Length optimum spanning 286 projected grammars across 17 Rust crates with zero residuals.",
+        "Compositional ucb-cospan v1.1.0 catches Mars Climate Orbiter unit mismatches and Ariane-5 16-bit envelope overflows at link time, while ucb-fabric v1.2.0 enforces R1–R5 gates across 22 hardware fabrics.",
+        "Sub-16-millisecond edit-time LSP diagnostics, the ~309-microsecond Lux UI gate, and JouleDB v0.36.0 (1.52 s TPC-H SF=10 across 116 MCP tools) verify code, interfaces, and screens as developers type."
+      ],
+      "primary_claim": "Establishes Universal Coding Basis v1.2.0 across a 17-crate pure-Rust workspace and 286 100%-projected grammars (0 semantic generator residuals across OpenQASM 3.0, Mojo 1.0, Hylo, Gleam, Roc, Koka, Vale, Wolfram 15.0, Maxima, Dafny, TLA+, Idris 2, Agda, RCE, Cortex, and Goose 2026): ucb-cospan v1.1.0 catches Mars Climate Orbiter unit and Ariane-5 overflow bugs at link time; ucb-fabric v1.2.0 enforces R1–R5 across 22 fabrics (1 kHz loop gate + Thor INA3221 9.17 nJ G0 / 59.84 µJ 3-ISA ELF64 receipts); Lean 4.36.0 rfl + Kani prove N=64 (17,920 bits) is the unique MDL optimum; sub-16 ms LSP + ~309 us Lux gate + JouleDB v0.36.0 (1.52 s TPC-H SF=10, 116 MCP tools) close edit-time verification.",
+      "provenance_status": "Signed Provenance · Self-Checked",
+      "verification_url": "https://blog.openie.dev/verification/",
+      "glossary_url": "https://blog.openie.dev/glossary/",
+      "artifact_status": "UCB v1.2.0 (17 Crates, 286 Grammars) + ucb-cospan v1.1.0 + ucb-fabric v1.2.0 (22 Fabrics) + Lean/Kani N=64 17,920-Bit MDL Proof + <16 ms LSP + JouleDB v0.36.0",
+      "license_note": "Paper & summaries CC0-1.0; Rust crates, verifiers, and schemas Apache-2.0; self-checked, not externally peer-reviewed.",
+      "public_repo_url": "https://github.com/openIE-dev/universal-coding-basis",
+      "replication_kit_url": "https://github.com/openIE-dev/openie-research-experiments",
+      "epistemic_tags": [
+        "T",
+        "E",
+        "M"
+      ],
+      "canonical_id": "blake3:tv:eb4f5b8e8fd405517bea8e1256d639c1ad22dbccf94afe83fb5d75d59d5af7b6",
+      "paper_url": "/papers/ideal-language-derivation/",
+      "pdf_url": "/pdfs/ideal-language-derivation.pdf",
+      "poster_url": "/media/tv/posters/universal-coding-basis-poster.jpg",
+      "tv_url": "/tv/?study=universal-coding-basis",
+      "energy_tier": "Board Shunt, N=64 MDL Proof & Sub-16ms LSP",
+      "energy_disclosure": "Signed Provenance · Self-Checked (UCB v1.2.0 · 17 crates, ucb-cospan v1.1.0, ucb-fabric v1.2.0, lux-gate & JouleDB v0.36.0). Zero-axiom Lean 4.36.0 rfl + Kani proof of N=64 (17,920-bit) MDL optimality across 286 100%-projected grammars (unmetered); Jetson Thor TI INA3221 9.17 nJ G0 lookup & 59.84 µJ 3-ISA ELF64 compile (measured_j) stay strictly separate from <16 ms LSP, ~309 µs/screen Lux UI gate, and 1.52 s JouleDB v0.36.0 TPC-H SF=10.",
+      "energy_cost_j": {
+        "energy_tier": "Rootless Chip Counters (macmon IOReport + Linux RAPL reported_j; measured_j = None)",
+        "energy_disclosure": "Rootless built-in chip energy counters across Apple M5 Max, Apple M3 Ultra, and Framework Ryzen AI Max+ 395; measured_j = null.",
+        "evidence_class": "reported_j",
+        "joules": 0.22,
+        "board_metered": false,
+        "meter_or_formula": "Apple Silicon macmon IOReport + AMD Zen 5 Linux powercap RAPL (reported_j; 0 sudo)"
+      },
+      "short_vertical_9x16": {
+        "video_uri": "/media/tv/tiktok/universal-coding-basis-tiktok.mp4",
+        "poster_uri": "/media/tv/tiktok/universal-coding-basis-tiktok.jpg",
+        "vtt_uri": "/media/tv/tiktok/universal-coding-basis-tiktok.vtt",
+        "resolution": "1080x1920",
+        "fps": 60,
+        "duration_s": 39.85,
+        "safe_zone_verified": true,
+        "sha256": "d6ff02e09ba670716eea21726d496a57e1d57dbf71622c88646f8ff231be0706"
+      },
+      "medium": {
+        "markdown_uri": "/syndication/medium/ideal-language-derivation.md",
+        "html_route": "/syndication/medium/ideal-language-derivation/",
+        "canonical_url": "https://research.openie.dev/papers/ideal-language-derivation/",
+        "tags": [
+          "programming-languages",
+          "thermodynamics",
+          "compilers",
+          "landauer-limit",
+          "open-science"
+        ],
+        "license": "public-domain",
+        "content_blake3": "6ac15689645329e882e3b624cae4eeb5c550deb83464f685216477d9c16a2bf8"
+      },
+      "x_thread": {
+        "bundle_uri": "/syndication/x/ideal-language-derivation.json",
+        "post_count": 5,
+        "max_weighted_chars": 223,
+        "content_blake3": "07506731bb04e5c9027aab1f4bf8b0508524ef4db490d38594ff503f9a2940c2",
+        "posts": [
+          {
+            "position": 1,
+            "text": "1/5 Study #35: We retired the 131 construct headline (an 8.8% G1 census v1 cutoff; 45+-1 at 25%) and derived candidate L*_phi from local expressiveness & Landauer joules. https://research.openie.dev/papers/ideal-language-derivation/",
+            "weighted_chars": 194,
+            "urls": [
+              "https://research.openie.dev/papers/ideal-language-derivation/"
+            ],
+            "in_reply_to_position": null
+          },
+          {
+            "position": 2,
+            "text": "2/5 Across 17/21 deterministic tracks (26 bit-exact receipts), 6/6 non-census Primitive derivations converge on k=10 core blocks (+1 seal), hitting an MDL minimum of 1,412.6 bits vs 4,112.0 at k=131. https://research.openie.dev/data/lstar/manifest.json",
+            "weighted_chars": 223,
+            "urls": [
+              "https://research.openie.dev/data/lstar/manifest.json"
+            ],
+            "in_reply_to_position": 1
+          },
+          {
+            "position": 3,
+            "text": "3/5 Single-compiler C -O2 rootless energy sweeps across M5 Max, M3 Ultra (20 langs) & Ryzen AI Max+ 395 calibrate kappa=4.0: ADT 4.84x, ref 15.32x, channel 12.44x, seal 4.98x. https://research.openie.dev/constellation/",
+            "weighted_chars": 199,
+            "urls": [
+              "https://research.openie.dev/constellation/"
+            ],
+            "in_reply_to_position": 2
+          },
+          {
+            "position": 4,
+            "text": "4/5 Tested blindly on 64 held-out grammars (287..350 in UCB v2.0.0 @ 26f9f2a), 64/64 (100%) map locally with 0 new primitives; S21 confirms all 7 strata survive on Hopfield/Ising settle floors. https://research.openie.dev/sourcesheets/ideal-language-derivation/",
+            "weighted_chars": 217,
+            "urls": [
+              "https://research.openie.dev/sourcesheets/ideal-language-derivation/"
+            ],
+            "in_reply_to_position": 3
+          },
+          {
+            "position": 5,
+            "text": "5/5 Signed Provenance · Self-Checked: 323 languages scored via (U,O,R) deltas, 11,794 marked catalogued_and_unscored (0 invented values), kept candidate L*_phi (still refining) for Wave 3. https://research.openie.dev/about/ideal-language-derivation/",
+            "weighted_chars": 212,
+            "urls": [
+              "https://research.openie.dev/about/ideal-language-derivation/"
+            ],
+            "in_reply_to_position": 4
+          }
+        ]
+      },
+      "tiktok": {
+        "bundle_uri": "/syndication/tiktok/ideal-language-derivation.json",
+        "video_uri": "/media/tv/tiktok/ideal-language-derivation-tiktok.mp4",
+        "poster_uri": "/media/tv/tiktok/ideal-language-derivation-tiktok.jpg",
+        "vtt_uri": "/media/tv/tiktok/ideal-language-derivation-tiktok.vtt",
+        "fallback_video_uri": "/media/tv/films/ideal-language-derivation-15s.mp4",
+        "pull_url": "https://research.openie.dev/media/tv/tiktok/ideal-language-derivation-tiktok.mp4",
+        "caption_utf16_chars": 706,
+        "caption": "The Prototypical Ideal Language - 10 Core Primitives (6/6 Tracks) · 64/64 Holdouts · Candidate Open\n\n1) We used to count the building blocks of software, and we counted 131.\n2) That number came from a cutoff we chose, so now we derive the blocks instead.\n3) Every building block must earn its place: fewest pieces, least energy, and nothing missing.\n\nEnergy (Chip Energy Counter): Rootless built-in chip energy counters across Apple M5 Max, Apple M3 Ultra, and Ryzen silicon; no board shunt.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #physics #thermodynamics #ai #computerscience · Source sheet: https://research.openie.dev/sourcesheets/ideal-language-derivation/",
+        "api_v2_init_payload": {
+          "post_info": {
+            "title": "The Prototypical Ideal Language - 10 Core Primitives (6/6 Tracks) · 64/64 Holdouts · Candidate Open\n\n1) We used to count the building blocks of software, and we counted 131.\n2) That number came from a cutoff we chose, so now we derive the blocks instead.\n3) Every building block must earn its place: fewest pieces, least energy, and nothing missing.\n\nEnergy (Chip Energy Counter): Rootless built-in chip energy counters across Apple M5 Max, Apple M3 Ultra, and Ryzen silicon; no board shunt.\nFull open-access proof & interactive lab: research.openie.dev · CC0-1.0\n#openscience #physics #thermodynamics #ai #computerscience · Source sheet: https://research.openie.dev/sourcesheets/ideal-language-derivation/",
+            "privacy_level": "PUBLIC_TO_EVERYONE",
+            "disable_duet": false,
+            "disable_comment": false,
+            "disable_stitch": false,
+            "video_cover_timestamp_ms": 1000,
+            "brand_content_toggle": false,
+            "brand_organic_toggle": false,
+            "is_aigc": true
+          },
+          "source_info": {
+            "source": "PULL_FROM_URL",
+            "video_url": "https://research.openie.dev/media/tv/tiktok/ideal-language-derivation-tiktok.mp4"
+          }
+        },
+        "privacy_level": "PUBLIC_TO_EVERYONE",
+        "is_aigc": true,
+        "content_blake3": "f4bb070152a2b9b59221b488aa77cdad41214adacba83a01fc2be949d3ce2977"
+      },
+      "syndication_channels": [
+        {
+          "ecosystem": "x-medium-bridge",
+          "direction": "bidirectional",
+          "protocol": "oauth1a-v2+medium-v1-rss",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "tiktok",
+          "direction": "outbound",
+          "protocol": "tiktok-content-posting-v2",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "blog-openie-dev",
+          "direction": "outbound",
+          "protocol": "yaml-manifest-v1",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "internet-archive",
+          "direction": "outbound",
+          "protocol": "ias3-rest",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "mastodon",
+          "direction": "bidirectional",
+          "protocol": "activitypub-rest-v1",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "bluesky",
+          "direction": "outbound",
+          "protocol": "atproto-xrpc",
+          "status": "staged"
+        },
+        {
+          "ecosystem": "commons-agent-bus",
+          "direction": "bidirectional",
+          "protocol": "mcp+a2a+webmcp",
+          "status": "live"
+        }
+      ],
+      "source_sheet_url": "/sourcesheets/ideal-language-derivation/",
+      "subtitle": "Replaces frequency-cutoff construct enumeration (131 in census v1 at 8.8% G1; 45 +- 1 at 25%) with candidate L*_phi: 6/6 Primitive tracks converging on k = 10 core primitives (+1 dynamic seal) at kappa = 4.0 across 3 rootless silicon hosts and 64/64 (100%) blind holdout grammars across 26 bit-identical receipts.",
+      "canonical_url": "https://research.openie.dev/papers/ideal-language-derivation/",
+      "about_url": "/about/ideal-language-derivation/",
+      "provenance_badge": "Signed Provenance · Self-Checked"
+    },
+    {
       "id": "residual-fabric-utilization",
       "short_title": "Residual Fabric Utilization: R1–R5 v1.2, 12.226 J FormJEPA & Prop E4",
       "title": "After the Language-to-Machine Mapping Closes: Residual Fabric Utilization, Gear-Leakage Accounting, and Workload Break-Even Falsifiers",
@@ -3888,7 +4085,7 @@
       "energy_disclosure": "Signed Provenance · Self-Checked (Proposition E4 Kit #19 @ fab4cf5, UCB v1.2.0 & JouleDB v0.36.0). Jetson Thor TI INA3221 DC shunts (6.671 J net dynamic across 384 cold brownfield PRs closing 3/384 = 0.78% at C_struct = 0; 9.17 nJ G0 lookup, measured_j) and Zen 5 RAPL counters (reported_j) stay strictly orthogonal.",
       "energy_cost_j": {
         "evidence_class": "reported_j",
-        "joules": 0.0000749,
+        "joules": 7.49e-05,
         "meter_or_formula": "Kit #10 Scholar x JouleDB 74.90 uJ/distinction Linux RAPL reported_j (@ 8a05945) & Kit #8 Spec != Impl 1,223.7 uJ (45.22x Zen 5 RAPL cut @ d036b64); strictly orthogonal to Thor INA3221 0.1639 uJ gross / 9.17 nJ net G0 measured_j (@ 258cbb11)",
         "board_metered": false
       },
@@ -4089,7 +4286,7 @@
       "energy_disclosure": "Apple M5 Max IOReport & AMD Zen 5 RAPL counters (reported_j @ 8efcd0b0) kept strictly orthogonal to board shunts & estimates; MuJoCo 4.0.1 is simulation-in-the-loop, not robot bench watts.",
       "energy_cost_j": {
         "evidence_class": "reported_j",
-        "joules": 0.00003919,
+        "joules": 3.919e-05,
         "meter_or_formula": "Apple M5 Max Stage-0 canonical lookup 39.19 uJ (5,172x vs 202,714 uJ 3-stage check) & Zen 5 RAPL 107.44 uJ (6,036x vs 648,510 uJ); 4-node FedAvg 0.950 J M5 Max / 3.007 J Zen 5",
         "board_metered": false
       },
@@ -4709,7 +4906,7 @@
       "energy_disclosure": "AMD Kria KV260 whole-SOM VCC_SOM TI INA260 shunt (11.43 nJ/cycle, N=4 passes); 98 pJ seed delta inconclusive near 1.25 mA LSB.",
       "energy_cost_j": {
         "evidence_class": "measured_j",
-        "joules": 1.1428e-8,
+        "joules": 1.1428e-08,
         "meter_or_formula": "AMD Kria KV260 whole-SOM VCC_SOM TI INA260 halt-vs-run power-slope shunt (11,428 pJ/cycle, SE = 129 pJ, N = 4 passes at 25 MHz)",
         "board_metered": true
       },
@@ -4928,7 +5125,7 @@
       "energy_disclosure": "Apple M5 Max Darwin ri_energy_nj L3 counter on local Shape D & open-weight runs; cloud API watts unmetered.",
       "energy_cost_j": {
         "evidence_class": "reported_j",
-        "joules": 0.000001771,
+        "joules": 1.771e-06,
         "meter_or_formula": "Apple M5 Max Darwin proc_pid_rusage ri_energy_nj L3 warm DNULLMM1 mmap lookup counter (measured_j = null)",
         "board_metered": false
       },
@@ -5814,7 +6011,7 @@
       "energy_disclosure": "Jetson Thor TI INA3221/INA238 DC shunts (231.49x W31 & 393.15x W27 measured_j @ f40d642) kept strictly separate from 5-host reported_j, MCU cycles, and openXC7 RTL est_j.",
       "energy_cost_j": {
         "evidence_class": "measured_j",
-        "joules": 1.6256e-7,
+        "joules": 1.6256e-07,
         "meter_or_formula": "NVIDIA Jetson AGX Thor TI INA3221/INA238 DC shunts (162.56 nJ/op bit-sliced LUT6; 231.49x W31 & 393.15x W27 cascade cuts @ f40d642)",
         "board_metered": true
       },
@@ -7561,7 +7758,7 @@
       "energy_disclosure": "Apple M5 Max subprocess proc_pid_rusage ri_energy_nj L3 reported_j across 20,000 synthetic records (109/170 whole-chip L2 windows rejected for >5% drift).",
       "energy_cost_j": {
         "evidence_class": "reported_j",
-        "joules": 2.804e-7,
+        "joules": 2.804e-07,
         "meter_or_formula": "Apple M5 Max subprocess proc_pid_rusage ri_energy_nj L3 reported_j (280.4 nJ/rec fixed binary vs 2,212.1 nJ JSON & 27,679.2 nJ tiktoken; measured_j = null)",
         "board_metered": false
       },
@@ -9531,7 +9728,7 @@
       "energy_disclosure": "258-primitive analytical taxonomy anchored by KV260 whole-SOM INA260 shunt (11.43 nJ/cycle measured_j; 98 pJ seed delta inconclusive); jlandauer CLI private.",
       "energy_cost_j": {
         "evidence_class": "measured_j",
-        "joules": 1.1428e-8,
+        "joules": 1.1428e-08,
         "meter_or_formula": "AMD Kria KV260 whole-SOM VCC_SOM TI INA260 shunt anchor (11,428 pJ/cycle, SE = 129 pJ, measured_j; 257/258 portal cells are analytical/literature [M]/[S])",
         "board_metered": true
       },
@@ -10188,7 +10385,7 @@
       "energy_disclosure": "Unmetered 1.26M-cell taxonomy + M5 Max L3 reported_j (1.771 uJ) on a static 34-record DNULLMM1 mmap table; JouleDB core is BSL-1.1/private.",
       "energy_cost_j": {
         "evidence_class": "reported_j",
-        "joules": 0.000001771,
+        "joules": 1.771e-06,
         "meter_or_formula": "Apple M5 Max L3 ri_energy_nj reported_j (1.771 uJ) on 40,000 POSIX mmap probes over a 34-record DNULLMM1 store (not a general SQL DBMS; measured_j = null)",
         "board_metered": false
       },
@@ -10408,7 +10605,7 @@
       "energy_disclosure": "2^6 = 4^3 = 64 is a naming parallel only; separates Thor INA3221 measured_j (162.56 nJ/op), Cortex-M55 DWT cycles, and unprobed M.2 XC7A200T est_W/est_C.",
       "energy_cost_j": {
         "evidence_class": "measured_j",
-        "joules": 1.6256e-7,
+        "joules": 1.6256e-07,
         "meter_or_formula": "NVIDIA Jetson AGX Thor TI INA3221 VDD_CPU_SOC_MSS DC shunt (162.56 nJ/op bit-sliced LUT6, measured_j; XC7A200T 0.86 est_W / 55.2 est_C is unprobed est_j)",
         "board_metered": true
       },
@@ -10601,5 +10798,7 @@
     }
   ],
   "source_sheets_wired": true,
-  "catalog_blake3": "a673f678131e3a134e64189bb6a9885c4c54db8ec42a8f10d5ca021a0b68bc3e"
+  "catalog_blake3": "a673f678131e3a134e64189bb6a9885c4c54db8ec42a8f10d5ca021a0b68bc3e",
+  "study_count": 41,
+  "updated_utc": "2026-12-03T04:00:00Z"
 }

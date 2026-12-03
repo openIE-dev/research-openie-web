@@ -1068,7 +1068,7 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 24,
       "evidenceClass": "reported_j",
-      "evidenceBadge": "📐 Formula Over Enumeration · Wave-1 S1/S10/S11/S16/S21 (19 Hashed Receipts) · candidate L*_φ (Still Refining)",
+      "evidenceBadge": "📐 Formula Over Enumeration · Waves 1 & 2 (17/21 Tracks, 26 Hashed Receipts) · candidate L*_φ (Still Refining)",
       "tutorialUrl": "/constellation/#constellation-n64-basis",
       "plainTitle": "Formula Over Enumeration: Finding Software's Fewest Needed Building Blocks",
       "oneLineHook": "We used to count 131 software building blocks using a frequency cutoff we chose—now we derive the core from first principles (candidate L*_φ), keeping a primitive only if nothing else can do its job locally or if faking it wastes energy.",
@@ -1076,9 +1076,9 @@
       "abt": {
         "and": "Across more than twelve thousand programming languages and 350 measured grammars, our earlier census v1 snapshot counted 131 construct names at an 8.8% cutoff (and 45 ± 1 at 25%).",
         "but": "Any count that moves when you slide a cutoff is a census snapshot, not a first-principles invariant—and assuming 1936 infinite-tape Turing machines or transistor switching hides interaction and energy costs.",
-        "therefore": "We define candidate L*_φ via constrained Landauer minimization over Felleisen-independent primitives across 8 candidate floors, run 5 deterministic Wave-1 tracks (S1, S10, S11, S16 rootless macmon + RAPL, S21 energy landscapes) out of 21 strategies, and score 12,117 languages via replayable (U, O, R) deltas while keeping count open (~10–12 on the working floor) until all 7 Ruler Gates close."
+        "therefore": "We define candidate L*_φ via constrained Landauer minimization over Felleisen-independent primitives across 8 candidate floors, execute 17 of 21 deterministic strategies (6/6 Primitive tracks converging on k = 10 core primitives at κ = 4.0 across M5 Max, M3 Ultra, and Ryzen AI Max+ 395, 64/64 holdout pass), and score 12,117 languages via replayable (U, O, R) deltas while keeping candidate L*_φ (still refining) until Wave-3 mechanization closes."
       },
-      "keyNumberPlain": "`candidate L*_φ` (`~5` primitives on untyped Turing floor; `~10–12` open on working finite-state + interaction + Landauer floor); `7.08×` warm `M5 Max` `macmon` `reported_j` Church-pair encoding penalty (`> κ = 4.0`); `5 / 5` compiler-IR convergence (`LLVM`, `MLIR`, `Wasm`, `SPIR-V`, `eBPF`); `19 / 19` bit-identical Wave-1 receipts (`sha256: 4c3c9d57...`).",
+      "keyNumberPlain": "`candidate L*_φ` (`k = 10` core primitives across `6 / 6` Primitive tracks at `κ = 4.0`, `+1` dynamic seal; `~5` on untyped Turing floor); `4.84×` (`ADT`), `15.32×` (`ref`), `12.44×` (`channel`), `4.98×` (`seal`) `3`-host `C -O2` `ρ_enc` geomeans across `M5 Max` + `M3 Ultra` (`macmon`) + `Ryzen AI Max+ 395` (`RAPL`); `25 / 25` (`64 / 64` = `100%`) held-out grammar pass; `26 / 26` bit-identical receipts (`sha256: d0851385...`).",
       "plainFalsifier": "Show that candidate L*_φ shifts under a frequency-threshold sweep (`IDL-F1`), admits a primitive whose local macro encoding costs `<= κ` (`IDL-F4`), fails on reactive tasks without tape encoding (`IDL-F6`), or holds only under binary CMOS switching with no energy-landscape counterpart (`IDL-F12`).",
       "nov2026Link": {
         "arxivId": "2511.00001",

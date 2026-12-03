@@ -1,0 +1,105 @@
+{
+  "schema": "openie.lstar.wave2_descriptive_and_history.v1",
+  "track_S19_dynamic_usage_profiling": {
+    "corpora_languages": 37,
+    "declared_vs_usage_top131_overlap": "63-66 of 131 (~49%)",
+    "library_hidden_strata_confirmed": {
+      "capability_ast_token_share_pct": 0.04,
+      "concurrency_ast_token_share_pct": 0.31,
+      "lesson": "Dynamic token frequency severely undercounts safety, concurrency, and capability primitives because mainstream languages relegate them to library calls (pthread, tokio, assert) or omit them altogether.",
+      "verification_ast_token_share_pct": 0.14
+    },
+    "pareto_concentration": "~25 constructs cover 90% of dynamic AST tokens inside a single language; 28-29 cover 90% pooled"
+  },
+  "track_S20_substrate_history_and_paradigm_freezing": {
+    "eras": [
+      {
+        "cheap_physical_act": "Bijective bead displacement in decimal/quinary registers",
+        "era": "Positional Rods & Abacus",
+        "frozen_abstraction": "Place-value state registers without stored program",
+        "survives_in_l_star": "Mutable/reversible finite state cell"
+      },
+      {
+        "cheap_physical_act": "Open/closed binary contact networks",
+        "era": "Electromechanical Relays (Shannon 1938)",
+        "frozen_abstraction": "Two-valued Boolean switching algebra",
+        "survives_in_l_star": "Guarded choice (generalized from binary 2-way to k-way sum)"
+      },
+      {
+        "cheap_physical_act": "Fast central accumulator + slow serial mercury/core memory bus",
+        "era": "Vacuum Tubes & Delay Lines (von Neumann EDVAC 1945)",
+        "frozen_abstraction": "Sequential program counter, destructive overwrite, separate load/store bus",
+        "survives_in_l_star": "Flagged as von Neumann bus artifact on phi_7 in-memory floor"
+      },
+      {
+        "cheap_physical_act": "High-gain regenerative bistable logic gates (0.03 pJ ALU vs 1,200 pJ DRAM)",
+        "era": "Planar CMOS Transistors (1959-2026)",
+        "frozen_abstraction": "Word-sized bitvectors, deep call stacks, synchronous clocked steps",
+        "survives_in_l_star": "Step-based discrete floors (phi_1..phi_3); stack-based handlers flagged by S21"
+      },
+      {
+        "cheap_physical_act": "Physical relaxation into Hamiltonian minima + in-situ matrix/state coupling + unitary evolution",
+        "era": "Coupled Oscillators, CIM, Memristive Crossbars & QEC (2016-2026)",
+        "frozen_abstraction": "Energy-landscape 'settle' + explicit measurement/readout erasure",
+        "survives_in_l_star": "All 7 strata survive when 'settle' joins 'step' and state/data merge on in-memory floors"
+      }
+    ]
+  },
+  "track_S2_census_compression_sweep": {
+    "granularity_sweep_at_theta_25pct": [
+      {
+        "count": 68,
+        "level": "G0_raw_node_names",
+        "note": "Unaligned Tree-sitter grammar node strings"
+      },
+      {
+        "count": 45,
+        "level": "G1_canonical_constructs",
+        "note": "45 +- 1 canonicalized construct names"
+      },
+      {
+        "count": 29,
+        "level": "G2_concept_lexicon",
+        "note": "Semantic concept equivalence classes"
+      },
+      {
+        "count": 7,
+        "level": "G3_semantic_strata",
+        "note": "Collapses onto the 7 semantic strata (+2 non-semantic punctuation/residual buckets = 9)"
+      }
+    ],
+    "role": "Descriptive observation table that candidate L*_phi must explain, never a source of primitives",
+    "theta_sweep_g1_declared_240_pl_grammars": [
+      {
+        "construct_count": 194,
+        "note": "Includes language-family idioms and syntax sugars",
+        "theta_pct": 5.0
+      },
+      {
+        "construct_count": 131,
+        "note": "Historical census v1 threshold (21/240 grammars)",
+        "theta_pct": 8.8
+      },
+      {
+        "construct_count": 78,
+        "note": "Mid-frequency procedural/OOP/functional surface",
+        "theta_pct": 15.0
+      },
+      {
+        "construct_count": 45,
+        "note": "45 +- 1 saturating G1 declared core",
+        "theta_pct": 25.0
+      },
+      {
+        "construct_count": 19,
+        "note": "Universal expression/statement/call/branch skeleton",
+        "theta_pct": 50.0
+      }
+    ]
+  },
+  "tracks_included": [
+    "S2",
+    "S19",
+    "S20"
+  ]
+}

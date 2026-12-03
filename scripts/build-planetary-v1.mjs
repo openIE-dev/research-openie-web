@@ -15,7 +15,7 @@ import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 
 // Placeholder (non-numeric) Zenodo identifiers are not real DOIs. Studies without a real deposit are labelled instead of given a fake DOI.
-const ZENODO_DEPOSIT_PENDING = new Set(['rce-form-jepa']);
+const ZENODO_DEPOSIT_PENDING = new Set(['rce-form-jepa', 'three-body-solution', 'ideal-language-derivation']);
 function zenodoPlaceholder(slug, suffix) {
   return ZENODO_DEPOSIT_PENDING.has(slug) ? 'Zenodo deposit pending' : `10.5281/zenodo.openie.${slug}.${suffix}`;
 }

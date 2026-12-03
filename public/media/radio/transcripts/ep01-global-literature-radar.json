@@ -386,8 +386,8 @@
   ],
   "canonical_id": "art:radio:ep01-global-literature-radar:dbcc539d159a7af6",
   "wai_envelope_url": "/media/radio/wai/ep01-global-literature-radar.wai",
-  "wai_content_blake3": "7a26459b3a78f8676763e9e0f38fd6391ea1f5da0e053b800f90ce4f59eb83d7",
-  "wai_sha256": "2c7c55dd80095ce8339c6924c33e0632eb2070fd919eb7847e504d52b157cd6d",
-  "wai_byte_length": 5994,
+  "wai_content_blake3": "969b911602359f9d5720fa914da40fa3dcc5b642c09a5a45eb97d5255a8d884f",
+  "wai_sha256": "c64add6f942e8ba87bb1430b1c7ac5d8373156538a3b5963d3ff152d41beb388",
+  "wai_byte_length": 5885,
   "commons_citation_url": "https://scholar.askdavidc.ai/idea?id=ed9aa0eee5fcb368"
 }

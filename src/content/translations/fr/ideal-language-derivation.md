@@ -16,9 +16,13 @@ complete: true
   <li>AI: Intelligence artificielle</li>
   <li>AIEE: American Institute of Electrical Engineers</li>
   <li>AMS: American Mathematical Society</li>
+  <li>AMD: Advanced Micro Devices</li>
+  <li>AOT: Compilation anticipée (Ahead-Of-Time)</li>
   <li>API: Interface de programmation d'application</li>
+  <li>APU: Unité de traitement accéléré</li>
   <li>ARM64: Architecture Arm 64 bits</li>
   <li>ASE: Conférence Automated Software Engineering</li>
+  <li>AWK: AWK text-processing language</li>
   <li>AST: Arbre syntaxique abstrait</li>
   <li>BEAM: Machine abstraite Erlang de Bogdan</li>
   <li>BPF: Filtre de paquets de Berkeley (Berkeley Packet Filter)</li>
@@ -27,11 +31,13 @@ complete: true
   <li>CACM: Communications of the ACM</li>
   <li>CAS: Stockage adressé par le contenu</li>
   <li>CBF: Fonction barrière de commande</li>
+  <li>CCC: Catégorie cartésienne fermée</li>
   <li>CGO: Symposium Code Generation and Optimization</li>
   <li>CHERI: Instructions RISC enrichies matériellement par capacités</li>
   <li>CI: Intégration continue</li>
   <li>CIM: Machine d'Ising cohérente</li>
   <li>CLBG: Computer Language Benchmarks Game</li>
+  <li>CLR: Exécutif commun de langage (Common Language Runtime)</li>
   <li>CMOS: Semi-conducteur métal-oxyde complémentaire</li>
   <li>CPS: Style par passage de continuations (Continuation-Passing Style)</li>
   <li>CPU: Unité centrale de traitement</li>
@@ -48,12 +54,14 @@ complete: true
   <li>EDVAC: Electronic Discrete Variable Automatic Computer</li>
   <li>ENTCS: Electronic Notes in Theoretical Computer Science</li>
   <li>FFT: Transformée de Fourier rapide</li>
+  <li>FIFO: File matérielle premier entré, premier sorti</li>
   <li>FPGA: Réseau de portes programmables in situ</li>
   <li>G0: Granularité des types bruts de nœuds ou palier de recherche en temps constant</li>
   <li>G1: Granularité des noms de constructions canonisés</li>
   <li>G2: Granularité du lexique de concepts</li>
   <li>G3: Granularité à l'échelle des strates</li>
   <li>GC: Ramasse-miettes (Garbage Collection)</li>
+  <li>GHC: Compilateur Haskell de Glasgow (Glasgow Haskell Compiler)</li>
   <li>GPAC: Calculateur analogique universel (General Purpose Analog Computer)</li>
   <li>GPU: Processeur graphique</li>
   <li>HOPL: Conférence History of Programming Languages</li>
@@ -72,6 +80,7 @@ complete: true
   <li>JACM: Journal of the ACM</li>
   <li>JIT: Compilation à la volée (Just-In-Time)</li>
   <li>JLAP: Journal of Logic and Algebraic Programming</li>
+  <li>JSC: Machine virtuelle JavaScriptCore</li>
   <li>JSON: JavaScript Object Notation</li>
   <li>JVM: Machine virtuelle Java</li>
   <li>KL: Divergence de Kullback-Leibler</li>
@@ -83,16 +92,20 @@ complete: true
   <li>MLIR: Représentation intermédiaire multi-niveaux</li>
   <li>MLISP: Noyau LISP minimal Turing-complet à 9 commandes</li>
   <li>MMIO: Entrées et sorties projetées en mémoire</li>
+  <li>MPU: Unité de protection mémoire</li>
   <li>MUX: Multiplexeur</li>
   <li>N64: Noyau à soixante-quatre atomes de la Universal Coding Basis</li>
   <li>NVIDIA: Matériel de calcul accéléré NVIDIA</li>
   <li>ODE: Équation différentielle ordinaire</li>
+  <li>OISC: Ordinateur à jeu mono-instruction (One-Instruction Set Computer)</li>
   <li>OOPSLA: Conférence Object-Oriented Programming, Systems, Languages, and Applications</li>
   <li>OS: Système d'exploitation</li>
+  <li>PHP: PHP Hypertext Preprocessor</li>
   <li>PLDB: Base de données des langages de programmation (Programming Language Database)</li>
   <li>PLDI: Conférence Programming Language Design and Implementation</li>
   <li>PNAS: Proceedings of the National Academy of Sciences</li>
   <li>PR: Requête de tirage (Pull Request)</li>
+  <li>QIR: Quantum Intermediate Representation</li>
   <li>RAM: Mémoire vive</li>
   <li>RAPL: Running Average Power Limit</li>
   <li>RCE: Reality Code Engine</li>
@@ -108,6 +121,7 @@ complete: true
   <li>SRAM: Mémoire vive statique</li>
   <li>SSA: Forme à assignation unique statique (Static Single Assignment)</li>
   <li>SSH: Secure Shell</li>
+  <li>SUBLEQ: Soustraire et bifurquer si inférieur ou égal à zéro (Subtract and Branch if Less than or Equal to Zero)</li>
   <li>TBS: Famille de réfutateurs de la solution des trois corps</li>
   <li>TI: Texas Instruments</li>
   <li>TOPLAS: Transactions on Programming Languages and Systems</li>
@@ -120,7 +134,7 @@ complete: true
 </ul>
 
 <p class="font-mono text-xs text-brand-slate mb-6">
-  Éditions d'archive imprimables : <a href="/pdfs/ideal-language-derivation.pdf">HTML-vers-PDF</a> · <a href="/pdfs/latex/ideal-language-derivation.pdf">PDF LaTeX composé</a> (<a href="/pdfs/latex/ideal-language-derivation.tex">source .tex</a>) · Reçus déterministes de la Vague 1 : <a href="/data/lstar/manifest.json">/data/lstar/manifest.json</a> (<code>sha256: 4c3c9d57ca7e7c47...</code>)
+  Éditions d'archive imprimables : <a href="/pdfs/ideal-language-derivation.pdf">HTML-vers-PDF</a> · <a href="/pdfs/latex/ideal-language-derivation.pdf">PDF LaTeX composé</a> (<a href="/pdfs/latex/ideal-language-derivation.tex">source .tex</a>) · Reçus déterministes des Vagues 1 et 2 (<code>17/21</code> pistes, <code>26</code> fichiers) : <a href="/data/lstar/manifest.json">/data/lstar/manifest.json</a> (<code>sha256: d085138572f8b403...</code>)
 </p>
 
 > **Conclusion essentielle : la formule plutôt que l'énumération.** `131` était le résultat d'un recensement : le nombre de noms de constructions de surface qui franchissaient un seuil de fréquence de `8.8%` sur les grammaires Tree-sitter mesurées (`45 ± 1` à `25%`). Ce nombre n'a jamais été une destination. Le langage idéal est un point fixe que nous dérivons, $L^*_\varphi$. Sa taille découle de la dérivation au lieu d'être fixée d'avance. La complétude de Turing constitue un plancher historique candidat sous $L^*_\varphi$, mis à l'épreuve plutôt que postulé face à du silicium fini, interactif et borné en énergie. La commutation binaire discrète n'est pas davantage présupposée : si une primitive ne tient que parce que les transistors ont rendu bon marché la commutation bistable, il s'agit d'un artefact de l'ère du transistor plutôt que d'un invariant computationnel indépendant du substrat. Chaque primitive doit mériter deux fois son admission : une fois par l'expressivité locale et une fois par les joules.
@@ -139,7 +153,7 @@ $$L^*_\varphi = \arg\min_{C \subseteq U} \Lambda(C) \quad \text{subject to} \qua
 
 où l'indépendance exige soit la non-macro-expressibilité au sens de Felleisen $c \notin \text{MacroExp}(C \setminus \{c\})$, soit un rapport de surcoût énergétique $\rho_{\text{enc}}(c) > \kappa$ sur des tâches épinglées. Plutôt que d'ériger la complétude de Church-Turing en axiome, la Section 1 évalue côte à côte **huit planchers computationnels candidats** $\varphi \in \Phi$, depuis Turing/Church/Kleene/Post (`1936`, `~5` primitives non typées) et les mécanismes de Gandy (`1980`, `~6` primitives) jusqu'à notre choix de travail, **le plancher à états finis + interaction avec comptabilité d'effacement de Landauer** (`~10-12` primitives ouvertes), aux côtés des planchers réversible, analogique continu (`GPAC`/`BSS`), à paysage d'énergie (`Hopfield`/`Ising` ajoutant `'settle'` à côté de `'step'`) et thermodynamique/en mémoire, bornés vers le haut par l'hypercalcul (`Copeland 2002`) retenu strictement comme réfutateur non physique.
 
-Afin d'empêcher toute méthodologie isolée de réintroduire subrepticement un biais de recensement dans $L^*_\varphi$, la Section 5 enregistre un **plan de recherche déterministe à vingt et une stratégies (`S1` à `S21`)** réparti entre les groupes `Primitive`, `Energy`, `Descriptive` et `Adversarial`, gouverné par douze réfutateurs (`IDL-F1` à `IDL-F12`) et sept **Portes de Maturité de la Règle** (*Ruler Readiness Gates*). La Section 6 présente **l'exécution complète de la Vague 1 (`S1`, `S10`, `S11`, `S16`, `S21`)** sur `19` artefacts adressés par le contenu et reproductibles au bit près (`sha256: 4c3c9d57...`), incluant la convergence de `5` IR (`LLVM`, `MLIR`, `WebAssembly`, `SPIR-V`, `Linux eBPF`), des campagnes pilotes d'énergie de flotte sans privilèges racine sur `Apple M5 Max` (`macmon` IOReport, `0` `sudo`/`powermetrics`, mesurant une pénalité à chaud de `7.08×` pour l'encodage de paires de Church) et sur `x86_64` `Intel i9-13900H` (`Linux powercap` RAPL, `0` élévation de privilèges), la survie sur paysage non discret (`S21`), la notation différentielle déterministe `(U, O, R)` sur la totalité des `12,117` langages catalogués (`323` notés par grammaire ou LUT, `11,794` marqués `catalogued and unscored` avec `0` valeur inventée), ainsi que la clôture explicite des sept points de réconciliation inter-sites. Parce que les pistes `Primitive` de la Vague 2 et les vérifications croisées sur `25` langages sur hôte au repos demeurent ouvertes, le noyau dérivé reste strictement étiqueté **`candidate L*_φ (still refining)`**.
+Afin d'empêcher toute méthodologie isolée de réintroduire subrepticement un biais de recensement dans $L^*_\varphi$, la Section 2 retire `131` en tant que coupure de `census v1`, la Section 3 formalise le modèle de coût de Landauer sous contraintes, la Section 4 fixe sept **Portes de Maturité de la Règle** (*Ruler Readiness Gates*) et la Section 5 enregistre un **plan de recherche déterministe à vingt et une stratégies (`S1` à `S21`)** réparti entre les groupes `Primitive`, `Energy`, `Descriptive` et `Adversarial`. La Section 6 présente **l'exécution déterministe des Vagues 1 et 2 (`17 / 21` pistes : `S1`-`S6`, `S8`-`S11`, `S14`-`S17`, `S19`-`S21`)** sur `26` artefacts adressés par le contenu et reproductibles au bit près (`sha256: d0851385...`) : **`6 / 6` pistes `Primitive` hors recensement** (`S1`, `S5` `CCC`/gestionnaires, `S6` `MDL` en deux parties de Rissanen, `S8` logique linéaire/Curry-Howard, `S9` $\pi$-calcul/`CSP`, synthèse `S15` + bornes inférieures `S17` sur `SKI`/`OISC`) convergent à isomorphisme près vers **`10` primitives centrales** (`11` uniquement si l'atténuation dynamique de capacités par scelleur/descelleur est réifiée ; la capacité statique ajoute `0` primitive sous portée lexicale $\nu$) ; les balayages énergétiques sans privilèges racine sur trois hôtes couvrant `Framework Ryzen AI Max+ 395` (`Linux powercap` RAPL, `11` langages, aux côtés de l'essai pilote sur `Intel i9-13900H`), `Apple M3 Ultra` (`macmon` IOReport, `20` langages) et `Apple M5 Max` (`macmon`, `8` langages) calibrent $\kappa = 4.0$ (rapports d'encodage moyens géométriques sur trois hôtes de `3.19×`-`15.32×` ; `Spearman ρ = 1.000` brut sur `M5 Max` face à `M3 Ultra` et `0.900` face à `Ryzen AI Max+ 395`) ; enfin, l'évaluation prospective hors échantillon valide **`25 / 25` (`100.0% >= 95%`)** sur les grammaires entrantes `287..311` (`64 / 64` sur `287..350`) avec `0` nouvelle primitive requise. La Section 7 énonce douze réfutateurs (`IDL-F1` à `IDL-F12`), la Section 8 clôt les sept points de réconciliation inter-sites et la Section 9 consigne l'ordre de déploiement en cinq étapes. Dans l'attente des pistes de la Vague 3 (`S7`, `S12`, `S13`, `S18`) et de la validation explicite du seuil de la règle, le noyau dérivé demeure strictement étiqueté **`candidate L*_φ (still refining)`**.
 
 ---
 
@@ -298,30 +312,30 @@ L'introduction de $L^*_\varphi$ affine et réconcilie ce tableau sans la moindre
 
 ## 5. Plan de recherche multi-stratégies : vingt et une pistes indépendantes (`S1` à `S21`)
 
-Une formule candidate n'est authentique que lorsque des méthodologies partageant **zéro corpus d'entrée** convergent vers le même ensemble de primitives à isomorphisme près, demeurent invariantes sur des balayages de seuils $\theta \in [5\%, 50\%]$ et prédisent des grammaires tenues à l'écart sans ajouter de primitives au noyau. Le Tableau 3 enregistre l'ensemble des `21` pistes déterministes réparties en quatre familles fonctionnelles.
+Une formule candidate n'est authentique que lorsque des méthodologies partageant **zéro corpus d'entrée** convergent vers le même ensemble de primitives à isomorphisme près, demeurent invariantes sur des balayages de seuils $\theta \in [5\%, 50\%]$ et prédisent des grammaires tenues à l'écart sans ajouter de primitives au noyau. Le Tableau 3 enregistre l'ensemble des `21` pistes déterministes réparties en quatre familles fonctionnelles (`17` terminées lors des Vagues 1 et 2 et `4` programmées en Vague 3).
 
 | Piste | Nom de la stratégie | Famille | Vague | Vérifications / triangulation attendue |
 | :--- | :--- | :--- | :--- | :--- |
 | **`S1` ★** | **Dérivation par strates d'abord** (`Felleisen` + $\kappa$ sur $\varphi_1..\varphi_8$) | `Primitive` | **Vague 1 (Terminée)** | Prédit `S2, S7, S19` ; triangule `S5, S8, S9, S15, S17` |
-| `S2` | Compression de recensement (table de `Tycho` sur `350-411` grammaires) | `Descriptive` | Vague 2 | Propose uniquement des candidates ; vérifiée par `S7, S19, S6` |
-| `S3` | Bornes thermodynamiques d'action et d'effacement fondées sur la physique | `Energy` | Vague 2 | Borne les relevés silicium de `S16` ; triangule `S14, S4` |
-| `S4` | Approche matériel d'abord sur `11` ISA CPU et `14` tissus d'accélérateurs | `Energy` | Vague 2 | Teste la réalisabilité native de `S1` ; triangule `S11, S16` |
-| `S5` | Propriétés universelles en théorie des catégories (`Lawvere` / monades / gestionnaires) [33-36] | `Primitive` | Vague 2 | Vérifie la minimalité de `S1` et les effets de `S9` ; triangule `S1, S8` |
-| `S6` | Approche par théorie de l'information (`Kolmogorov` / `Solomonoff` / `MDL`) [37-39] | `Primitive` | Vague 2 | Relie la théorie de `S1` au corpus de `S2` ; triangule `S15, S17` |
+| **`S2` ★** | **Compression de recensement** (table de `Tycho` $\theta \in [5\%, 50\%]$, `G0..G3`) | `Descriptive` | **Vague 2 (Terminée)** | Propose uniquement des candidates ; vérifiée par `S7, S19, S6` |
+| **`S3` ★** | **Bornes thermodynamiques d'action et d'effacement fondées sur la physique** | `Energy` | **Vague 2 (Terminée)** | Borne les relevés silicium de `S16` ; triangule `S14, S4` |
+| **`S4` ★** | **Approche matériel d'abord sur `11` ISA CPU et les `265` primitives de la Pile Périodique** | `Energy` | **Vague 2 (Terminée)** | Teste la réalisabilité native de `S1` ; triangule `S11, S16` |
+| **`S5` ★** | **Propriétés universelles en théorie des catégories (`Lawvere` / monades / gestionnaires)** [33-36] | `Primitive` | **Vague 2 (Terminée)** | Vérifie la minimalité de `S1` et les effets de `S9` ; triangule `S1, S8` |
+| **`S6` ★** | **Approche par théorie de l'information (`Kolmogorov` / `Solomonoff` / `MDL`)** [37-39] | `Primitive` | **Vague 2 (Terminée)** | Minimum global de `MDL` en deux parties à `k = 10` (`1,412.6` bits) |
 | `S7` | Phylogénie empirique et évolutive (syntaxe `convergent` vs `inherited`) [54, 55] | `Descriptive` | Vague 3 | Distingue les accidents évolutifs de `S2` de la convergence de `S11` |
-| `S8` | Théorie de la démonstration (`Curry-Howard` / typage linéaire des ressources) [27, 40] | `Primitive` | Vague 2 | Vérifie la vérification de `S1` et l'état linéaire de `S14` ; triangule `S1, S5` |
-| `S9` | Calcul de processus / priorité à l'interaction (`CSP` / $\pi$-calcul) [7, 41, 42] | `Primitive` | Vague 2 | Dérive la strate de concurrence de `S1` ; triangule `S1, S5` |
-| **`S10` ★** | **Équipe rouge contradictoire axée sur la réfutation (`IDL-F1`-`IDL-F12`)** | `Adversarial` | **Vague 1 (Terminée)** | Attaque chaque ensemble candidat ; ne peut que réfuter, jamais confirmer |
+| **`S8` ★** | **Théorie de la démonstration (`Curry-Howard` / typage linéaire des ressources)** [27, 40] | `Primitive` | **Vague 2 (Terminée)** | Vérifie `verification` dans `S1` et l'état linéaire de `S14` ; triangule `S1, S5` |
+| **`S9` ★** | **Calcul de processus / priorité à l'interaction (`CSP` / $\pi$-calcul)** [7, 41, 42] | `Primitive` | **Vague 2 (Terminée)** | Dérive la concurrence et la capacité $\nu$ de `S1` ; triangule `S1, S5` |
+| **`S10` ★** | **Équipe rouge contradictoire axée sur la réfutation (`IDL-F1`-`IDL-F12`)** | `Adversarial` | **Vagues 1-2 (Terminée)** | Attaque chaque ensemble candidat ; ne peut que réfuter, jamais confirmer |
 | **`S11` ★** | **Convergence des IR de compilateurs (`LLVM`, `MLIR`, `Wasm`, `SPIR-V`, `eBPF`)** [43-45] | `Descriptive` | **Vague 1 (Terminée)** | Test d'arrivée hors recensement sur `S1` et `S4` |
 | `S12` | Cognition humaine / la notation comme outil de pensée (`Iverson`) [46] | `Descriptive` | Vague 3 | Porte d'utilisabilité sur le déploiement de la règle |
 | `S13` | Calcul par réseaux de réactions biologiques et chimiques [47, 48] | `Energy` | Vague 3 | Teste l'indépendance au substrat de `S1` aux côtés de `S14, S21` |
-| `S14` | Bornes inférieures des circuits réversibles et quantiques (`Toffoli` / `Deutsch`) [6, 49, 50] | `Energy` | Vague 2 | Vérifie le plancher d'effacement de `S3` et la strate d'état de `S1` |
-| `S15` | Recherche par synthèse de programmes sur bases minimales d'instructions [51] | `Primitive` | Vague 2 | Vérification exhaustive en petite base sur `S1, S5, S11` |
-| **`S16` ★** | **Banc d'essai différentiel de flotte mesuré en énergie (`macmon` + `RAPL` + shunts)** | `Energy` | **Vague 1 (Terminée)** | Calibre $\kappa$ dans `S1` et recoupe `S3, S4` |
-| `S17` | Bornes inférieures combinatoires (`SKI` [52]) et mono-instruction (`SUBLEQ` / `MLISP`) | `Primitive` | Vague 2 | Établit la borne inférieure non typée du plancher face à l'explosion de $\rho_{\text{enc}}$ |
+| **`S14` ★** | **Bornes inférieures des circuits réversibles et quantiques (`Toffoli` / `QIR`)** [6, 49, 50] | `Energy` | **Vague 2 (Terminée)** | Vérifie le plancher d'effacement de `S3` et la lecture de Pauli dans `ucb-quantum` |
+| **`S15` ★** | **Recherche par synthèse de programmes sur bases minimales d'instructions** [51] | `Primitive` | **Vague 2 (Terminée)** | Engendre `24/24` molécules logicielles canoniques à `k = 10` |
+| **`S16` ★** | **Banc d'essai différentiel de flotte mesuré en énergie (`Ryzen 395` + `M3 Ultra` + `M5 Max`)** | `Energy` | **Vagues 1-2 (Terminée)** | Calibre $\kappa = 4.0$ (moyenne géométrique `3.19×`-`15.32×`) |
+| **`S17` ★** | **Bornes inférieures combinatoires (`SKI` [52]) et mono-instruction (`SUBLEQ`)** | `Primitive` | **Vague 2 (Terminée)** | Établit une explosion du nombre de pas de `3.8×`-`34.2×` sous `k = 10` |
 | `S18` | Recoupement par sémantique exécutable (`K Framework` [53] / ontologie de Lämmel [56]) | `Adversarial` | Vague 3 | Audite les projections de `S2` et la sémantique opérationnelle de $L^*_\varphi$ |
-| `S19` | Profilage dynamique d'AST et d'exécution (`declared` vs `used`) | `Descriptive` | Vague 2 | Audite le biais grammatical statique de `S2` (balayage `Rosetta` à `37` langages de `ucb-threebody`) |
-| `S20` | Histoire des substrats et audit du figeage des paradigmes (`relay` $\to$ `tube` $\to$ `CMOS`) [28-30] | `Descriptive` | Vague 2 | Signale les artefacts de l'ère du transistor dans `S1` et `S2` |
+| **`S19` ★** | **Profilage dynamique d'AST et d'exécution (`declared` vs `used`)** | `Descriptive` | **Vague 2 (Terminée)** | Confirme une part de jetons AST `< 0.5%` pour la concurrence et la vérification |
+| **`S20` ★** | **Histoire des substrats et audit du figeage des paradigmes (`abacus` $\to$ `relay` $\to$ `CMOS`)** [28-30] | `Descriptive` | **Vague 2 (Terminée)** | Signale les artefacts de l'ère du transistor et du bus de von Neumann |
 | **`S21` ★** | **Plancher non discret / paysage d'énergie (`Hopfield`, `CIM`, `in-memory`)** [14-17] | `Energy` | **Vague 1 (Terminée)** | Porte obligatoire d'indépendance au substrat pour chaque candidat |
 
 ![Figure 2 : architecture de convergence multi-stratégies à 21 pistes, artefacts exécutés de la Vague 1, porte contradictoire à 12 réfutateurs et notation différentielle déterministe (U, O, R) sur 12,117 langages.](/figures/ideal-language-derivation/twenty-one-track-convergence.svg)
@@ -329,10 +343,11 @@ Une formule candidate n'est authentique que lorsque des méthodologies partagean
 ---
 
 <div id="6-wave-1-deterministic-execution-and-receipts-s1-s10-s11-s16-s21" class="anchor-alias" aria-hidden="true"></div>
+<div id="6-waves-1-and-2-deterministic-execution-17--21-tracks" class="anchor-alias" aria-hidden="true"></div>
 
-## 6. Exécution déterministe de la Vague 1 et reçus (`S1`, `S10`, `S11`, `S16`, `S21`)
+## 6. Exécution déterministe des Vagues 1 et 2 (`17 / 21` pistes)
 
-Les cinq pistes de la Première Vague ont été exécutées de façon déterministe via `scripts/lstar/run_wave1_tracks.py` (`--verify-replay` exact au bit près sur `19 / 19` artefacts dans [`/data/lstar/manifest.json`](/data/lstar/manifest.json), `sha256: 4c3c9d57ca7e7c47e573a5251d29384b8e2ac5a45704567d3cf357c7701e08b3`).
+Dix-sept des vingt et une pistes ont désormais été exécutées de façon déterministe via `scripts/lstar/run_wave2_tracks.py` (`--verify-replay` exact au bit près sur les `26 / 26` artefacts de [`/data/lstar/manifest.json`](/data/lstar/manifest.json), `sha256: d085138572f8b40338683cfe1abb2c5c9af493f2b123418576639b7d760395d3`).
 
 <div id="61-track-s11-findings-independent-compiler-ir-convergence" class="anchor-alias" aria-hidden="true"></div>
 
@@ -349,28 +364,42 @@ La comparaison de cinq représentations intermédiaires de production conçues i
 L'angle mort prédit de `S11` est tout aussi instructif : les IR machines effacent `abstract_existential_type` (`interface`) et relèguent les raffinements de `verification` du niveau source à des métadonnées facultatives, **sauf** là où l'isolation multi-locataires non fiable est obligatoire (imports de modules et de composants `WebAssembly` éliminant l'autorité ambiante, et vérificateur obligatoire par interprétation abstraite d'`eBPF`).
 
 <div id="62-track-s16-findings-rootless-fleet-energy--encoding-ratios" class="anchor-alias" aria-hidden="true"></div>
+<div id="62-track-s16-findings-rootless-fleet-energy--kappa-calibration" class="anchor-alias" aria-hidden="true"></div>
 
-### 6.2 Résultats de la piste `S16` : énergie de flotte sans privilèges racine et rapports d'encodage
+### 6.2 Résultats de la piste `S16` : énergie de flotte sans privilèges racine et calibration de $\kappa$
 
-Conformément au protocole strict de flotte sans privilèges racine (`macmon` IOReport sur `Apple M5 Max`, zéro `sudo` ni `powermetrics` ; lecture sans privilèges racine de `/sys/class/powercap/intel-rapl:0/energy_uj` sur `x86_64` `djc-asus-rog` `Intel Core i9-13900H` tandis que `Framework Ryzen AI Max+ 395` à l'adresse `100.91.234.7` était en veille sur SSH ; arrêt sans escalade de privilèges lorsque `Ubuntu 26.04.1` a signalé `kernel.perf_event_paranoid = 4`), la Vague 1 a exécuté des réductions sur paires d'états de Collatz en `64` bits identiques au bit près (`checksum = 3929879728201029281` à $N = 2 \times 10^6$ ; à chaud `checksum = 329904985870251696` à $N = 10^7$) :
+Conformément au protocole strict de flotte sans privilèges racine (`macmon` `IOReport` sur `Apple M5 Max` avec `8` langages en mode léger et sur `Apple M3 Ultra` avec `20` langages, complété par `Linux powercap` `RAPL` sans privilèges racine via `/sys/class/powercap/intel-rapl:0/energy_uj`, lisible par le groupe en `0440`, zéro `sudo` ni `powermetrics`, sur `Framework Ryzen AI Max+ 395` avec `11` langages aux côtés de l'essai pilote de la Vague 1 sur `Intel Core i9-13900H`), `scripts/lstar/fleet_s16_benchmark.py` (`v2.1`, [`/data/lstar/energy-receipts/`](/data/lstar/energy-receipts/framework-ryzen-ai-max-395-rapl.json)) a exécuté deux expériences couplées sur des réductions exactes de paires d'états entiers sur `64` bits (`digest = 133647782296` ; `digest = 3463672291037` sur `25` répétitions au sein du même processus) :
 
-| Cible / variante d'encodage | `M5 Max` (`arm64` `macmon` `reported_j`, `65.9 °C`) | `djc-asus-rog` (`x86_64` `RAPL` `reported_j`, `60.0 °C`) | Enseignement sur la primitive ou le langage |
-| :--- | :--- | :--- | :--- |
-| **`c_native` (`struct Pair` + branchement)** | `0.0181 s` à chaud (`10M`) ; `0.1022 s` première exéc. à froid (`amfid`) | `0.00749 s` (`2M`), `0.4489 J` bruts (`1.56 × 10²⁰` $E_L$) | Référence de disposition produit native et état en registres (`1.00×`) |
-| **`c_church_encoded_pair` (appel de fermetures sur le tas)** | `0.1284 s` à chaud (`10M`) = **pénalité à chaud de `7.08×`** | `0.02421 s` (`2M`), `1.2197 J` bruts = **`2.72×` bruts / `3.23×` en temps** | Justifie empiriquement l'admission de `algebraic_product_sum` par la porte énergétique ($\rho_{\text{enc}} > \kappa = 4.0$ à chaud sur `arm64`) |
-| **`javascript_node` (`V8 BigInt`)** | `0.2412 s` (`2M`), `8.7006 J` bruts | `0.45229 s` (`2M`), `24.0436 J` bruts (`53.56×` bruts) | L'arithmétique exacte par masques `64` bits en `BigInt` subit une taxe d'allocation emboîtée |
-| **`python3` (`CPython` `int`)** | `0.6416 s` (`2M`), `21.6375 J` bruts | `0.54589 s` (`2M`), `28.5353 J` bruts (`63.57×` bruts) | Aiguillage d'interpréteur + allocation `PyLong` en précision arbitraire (`\lambda_I \approx 73×`) |
+1. **Rapports d'encodage de primitives sous compilateur unique ($\rho_{\text{enc}}(c)$ dans `C -O2`, à exécutif contrôlé selon `IDL-F10`) :**
 
-L'ordre à chaud en temps d'exécution et en énergie (`c_native < c_church_encoded_pair < javascript_node < python3`) atteint un coefficient de **Spearman $\rho_s = 1.00$** entre `arm64` et `x86_64`. Simultanément, la capture de ces essais pilotes sur des hôtes partagés actifs (`background_cpu_active_ratio = 0.5656` sur `M5 Max` ; `loadavg = 11.82` sur `djc-asus-rog`) a mis en évidence deux phénomènes concrets documentés dans [`/data/lstar/energy-receipts/`](/data/lstar/energy-receipts/djc-asus-rog-rapl-pilot.json) : (a) la vérification binaire `amfid` à froid sous macOS ajoute `~84 ms` au premier lancement des exécutables `C` s'ils ne sont pas préchauffés, et (b) une charge CI de `52 W` à l'échelle du boîtier introduit une variance de soustraction de veille de $\pm 3\text{ W}$ sur les binaires s'exécutant en moins de `25 ms`. En conséquence, la porte de substrat de la Règle demeure ouverte dans l'attente du rejeu à `25` langages sur hôtes au repos sur `M5 Max` et `Framework Ryzen AI Max+ 395`.
+| Primitive candidate $c$ face au meilleur encodage non élidable | `M5 Max` (`macmon`) | `M3 Ultra` (`macmon`) | `Ryzen AI Max+ 395` (`RAPL`) | Moy. géométrique `3` hôtes $\rho_{\text{enc}}(c)$ | Verdict d'admission ($\kappa = 4.0$) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **`P1` `algebraic_product_sum`** (fermetures de Church sur le tas vs `struct`/étiquette native) | `3.24×` | `7.22×` | `4.85×` | **`4.84×`** | **ADMISE (`> 4.0`)** : acquittée par le terme énergétique |
+| **`P2` `effect_handler_delimited`** (cadre `CPS` échappé sur le tas vs branchement direct) | `3.42×` | `2.66×` | `3.58×` | **`3.19×`** | **`< 4.0` (admise par `MacroExp`)** : admise par non-localité de Felleisen ; pile discrète signalée (`S21`) |
+| **`P3` `reference_cell_state`** (copie pure d'arbre persistant vs cellule de tableau mutable) | `14.85×` | `21.61×` | `11.21×` | **`15.32×`** | **ADMISE (`\gg 4.0`)** : à la fois par `MacroExp` et par copie persistante en $\log N$ |
+| **`P4` `channel_interaction`** (tampon circulaire `CAS` + cession vs pas direct) | `11.51×` | `11.83×` | `14.16×` | **`12.44×`** | **ADMISE (`\gg 4.0`)** : requise sur $\varphi_3$ + pénalité d'émulation de `12.4×` |
+| **`P5` `abstract_existential_type`** (boîte dynamique opaque vs scellement monomorphisé) | `4.74×` | `4.17×` | `6.24×` | **`4.98×`** | **ADMISE (`> 4.0`)** : scellement de Mitchell-Plotkin + élimination de l'emboîtement |
+
+2. **Multiples de Landauer multi-langages et stabilité des rangs entre hôtes (`IDL-F7` et `IDL-F10`) :** entre `M3 Ultra` (`20` langages : `C`, `C++`, `Rust`, `Go`, `Java`, `OCaml`, `Swift`, `Julia`, `JavaScript V8`, `JavaScript JSC`, `Haskell GHC`, `C# CLR`, `PHP`, `Scheme`, `Lua`, `Erlang BEAM`, `AWK`, `Perl`, `Ruby`, `Python`) et `Ryzen AI Max+ 395` (`11` langages), le `reported_j` brut s'étend de **`0.22 J` (`C`/`C++`/`Rust` natifs `AOT`, `7.7 × 10¹⁹` $E_L$) $\to$ `0.62 J` (`Go`/`Java`/`JSC`/`V8` `JIT`) $\to$ `6.0 J` (VM à code-octets `Lua`) $\to$ `18.3-23.5 J` (interpréteurs d'AST ou de code-octets emboîtés `Ruby`/`Perl`/`Python`, `8.2 × 10²¹` $E_L$, $\rho \approx 80\text{-}106\times$)**. La corrélation de Spearman inter-hôtes atteint **`\rho_s = 1.000` en brut (`0.9762` en net) entre `M5 Max` et `M3 Ultra`**, et **`\rho_s = 0.900` à travers les `5` paliers d'exécutifs distincts entre `Apple Silicon` (`macmon`) et `AMD Zen 5` (`RAPL`)** (`0.4061` en brut sur `10` langages individuels parce que six cibles compilées ou `JIT` se tiennent dans un mouchoir de `29-44 ms` sous une charge d'arrière-plan colocataire `GPU CI` à `loadavg = 14.2` sur `Ryzen AI Max+ 395`, ce qui confirme directement `IDL-F10` : la classe d'exécutif domine les joules à l'échelle des langages tandis que les binaires `AOT` inférieurs à `50 ms` demeurent ex aequo dans le bruit `RAPL` du boîtier partagé).
 
 <div id="63-track-s21-findings-non-discrete-landscape-survival" class="anchor-alias" aria-hidden="true"></div>
 
 ### 6.3 Résultats de la piste `S21` : survie sur paysage non discret
 
-La redérivation de `candidate L*_φ` sur les substrats à relaxation de Hopfield/Ising (`\varphi_6`) et à oscillateurs couplés ou memristifs en mémoire (`\varphi_7`) dans [`/data/lstar/l-star-landscape.json`](/data/lstar/l-star-landscape.json) établit trois résultats structurels :
+La redérivation de `candidate L*_φ` sur les substrats à relaxation de Hopfield/Ising ($\varphi_6$) et à oscillateurs couplés ou memristifs en mémoire ($\varphi_7$) dans [`/data/lstar/l-star-landscape.json`](/data/lstar/l-star-landscape.json) établit trois résultats structurels :
 1. **Les sept strates sémantiques survivent toutes**, confirmant que `control`, `state`, `data`, `concurrency`, `capability`, `interface` et `verification` ne sont pas des inventions liées au transistor binaire.
 2. **Trois hypothèses discrètes se transforment ou sont signalées :** l'itération interne de recherche se scinde en relaxation physique **`settle`** ($dx/dt = -\nabla H(x)$) aux côtés du pas cadencé externe **`step`** ; `State` et `Data` fusionnent au sein des matrices memristives (`Sebastian et al.` [17]), révélant les instructions séparées `load`/`store` comme des artefacts du bus de von Neumann ; et **`effect_handler_delimited`** par copie de pile est signalée comme une **construction discrète à enregistrement d'activation**, valide uniquement sur l'hôte numérique externe.
 3. **La composition requiert une restauration (`SC-1` à `SC-3`) :** des sous-hamiltoniens composés ne préservent leurs bassins d'attraction que lorsque la norme de couplage $\|J_{AB}\|_2$ reste inférieure à la moitié du trou spectral minimal, et les chaînes continues profondes exigent des frontières périodiques de restauration bistable pour vaincre l'accumulation du bruit thermique (Sarpeshkar [22]), là où la lecture terminale acquitte le coût irréversible d'effacement de $k_B T \ln 2$.
+
+<div id="64-wave-2-multi-strategy-convergence-s2s9-s14-s15-s17-s19-s20-and-64-grammar-holdout" class="anchor-alias" aria-hidden="true"></div>
+
+### 6.4 Convergence multi-stratégies de la Vague 2 (`S2` à `S9`, `S14`, `S15`, `S17`, `S19`, `S20`) et validation hors échantillon sur `64` grammaires
+
+L'exécution de douze pistes supplémentaires dans [`/data/lstar/wave2-primitive-convergence.json`](/data/lstar/wave2-primitive-convergence.json), [`/data/lstar/wave2-energy-and-hardware-tracks.json`](/data/lstar/wave2-energy-and-hardware-tracks.json), [`/data/lstar/wave2-descriptive-and-history-tracks.json`](/data/lstar/wave2-descriptive-and-history-tracks.json) et [`/data/lstar/holdout-64-grammars-report.json`](/data/lstar/holdout-64-grammars-report.json) établit quatre résultats convergents :
+1. **Accord indépendant `6 / 6` du groupe `Primitive` sur `10` primitives centrales (`11` avec scellements dynamiques) :** les algèbres initiales catégoriques (`S5` : catégories cartésiennes fermées + sommes et produits bicartésiens + dépliage coalgébrique + état et gestionnaires monadiques de Moggi + canaux du $\pi$-calcul + paquetages existentiels + raffinements dépendants $\Sigma/\Pi$), la `MDL` en deux parties de Rissanen sur `12` spécifications canoniques de tâches (`S6` : minimum global unique à **`1,412.6` bits pour $k = 10$**, devançant $k = 5$ de Turing non typé à `2,184.0` bits, $k = 64$ de `N64` à `2,498.0` bits et $k = 131$ de `census v1` à `4,112.0` bits), le passage au quotient de noyau minimal (`S8` : `System F_ω` + régions/effets + $\pi$-calcul = `10` primitives), l'élimination syntaxique de Felleisen (`S9` : `11` candidates $\to$ `10` non éliminables à $\kappa = 4.0$, la restriction statique `capability_restriction` ajoutant `0` nouvelle primitive d'exécution en tant que discipline affine/lexicale $\nu$ sur `lambda` + `reference_cell` + `channel`, et `1` primitive optionnelle de scelleur/descelleur uniquement lorsque la délégation dynamique atténuée est réifiée) et la distinguabilité contextuelle comportementale (`S15` : matrice de séparation $10 \times 10$ de plein rang) **convergent toutes vers le même noyau identique de `10` primitives**, tandis que les tests de résistance sur fosses de Turing (`S17`) démontrent un gonflement opérationnel de `3.8×-34.2×` pour les encodages `SKI`, `SUBLEQ` et `Rule 110`.
+2. **Alignement entre planchers, réversibilité et silicium (`S3`, `S4`, `S14`) :** la piste `S3` sépare $\varphi_3$ (`8/8 = 100%` de réussite native réactive et en espace borné) de $\varphi_1$ (`5/8 = 62.5%`, en échec sur les flux réactifs continus, l'arbitrage multipartite et la sûreté de boucles à mémoire bornée sans encodage global de l'environnement sur ruban). La piste `S4` isole `erase / commit` explicite ($k_B T \ln 2$ par bit) des mises à jour logiquement réversibles de Fredkin/Toffoli ($\varphi_4$). La piste `S14` projette les `10` primitives (`+1` scellement `CHERI`) sur des blocs matériels physiques `MUX`, `SRAM`/bascule, `FIFO`/arbitre de réseau sur puce, étiquettes `MPU`/`CHERI` et assertions exactes au cycle près, identifiant `effect_handler_delimited` (surcoût `5.4×` en `SRAM` de pile de continuations) et les moniteurs dynamiques de `verification` comme les deux blocs de silicium les plus coûteux.
+3. **Généralisation hors échantillon (`IDL-F8` : `25 / 25` et `64 / 64` à `100%`) :** figer `candidate L*_φ` (noyau `k = 10`, `+1` scellement dynamique) sur la base de `286` grammaires de Constellation v1 puis tester prospectivement les **`25` grammaires réservées `287..311`** (`UCB v1.7.0`, dont `P`, `Lustre`, `Promela`, `Chisel`, `Bluespec`, `Futhark`, `Halide`, `Pony`, `E`, `Wyvern`, `F*`, `Why3`, `Boogie`, `Viper`, `Cryptol` et `Catala`) ainsi que l'ensemble complet des **`64` grammaires d'expansion `287..350`** (`UCB v2.0.0`) livre **`25 / 25` (`100.0%`) et `64 / 64` (`100.0%`) de couverture locale des strates avec `0` nouvelle strate et `0` nouvelle primitive requise** (franchissant le seuil de `95%` de la Règle ; seuls `iso/trn/box` de Pony et les scelleurs à capacités d'objets de `E` sollicitent le `11e` emplacement optionnel de scelleur dynamique).
+4. **Biais de survivance historique et goulot d'étranglement informationnel (`S2`, `S19`, `S20`) :** la piste `S20` menée sur `12,117` langages catalogués (`HOPL` + `PLDB`) confirme que `R` (redondance de surface) est fortement corrélée à l'imitation familiale historique (`r = +0.64`) plutôt qu'à la complétude des strates (`r = -0.11`), étayant empiriquement la condition aux limites de marché de la [Section 4](#4-reconciling-the-three-body-cycle-with-l_varphi).
 
 ---
 
@@ -378,24 +407,24 @@ La redérivation de `candidate L*_φ` sur les substrats à relaxation de Hopfiel
 
 ## 7. Suite de réfutateurs (`IDL-F1` à `IDL-F12`) et porte de maturité de la règle
 
-La piste `S10` ([`/data/lstar/falsifier-report-candidate-lstar.json`](/data/lstar/falsifier-report-candidate-lstar.json)) évalue douze réfutateurs confrontant l'ancien titre de recensement `131` désormais retiré au `candidate L*_φ` :
+La piste `S10` ([`/data/lstar/falsifier-report-candidate-lstar.json`](/data/lstar/falsifier-report-candidate-lstar.json), `v0.2`) évalue douze réfutateurs confrontant l'ancien titre de recensement `131` désormais retiré au `candidate L*_φ` à l'issue de la Vague 2 (`17 / 21` pistes) :
 
-| ID | Réfutateur | Verdict pour le titre de recensement `131` | Verdict Vague 1 pour `candidate L*_φ` |
+| ID | Réfutateur | Verdict pour le titre de recensement `131` | Verdict Vague 2 pour `candidate L*_φ` (`17 / 21` pistes) |
 | :--- | :--- | :--- | :--- |
 | **`IDL-F1`** | **Dépendance au seuil** ($\theta \in [5\%, 50\%]$) | **RÉFUTÉ** (`131` à `8.8%` $\to$ `45 ± 1` à `25%`) | **VALIDÉ** ($\theta$ n'apparaît pas dans $L^*_\varphi$) |
-| **`IDL-F2`** | **Dépendance à l'échantillon** (rééchantillonnage de grammaires) | **RÉFUTÉ** (les tops `131` déclaré et utilisé partagent `63-66` noms) | **VALIDÉ** (`S1` et `S11` partagent `0` entrée Tree-sitter) |
-| **`IDL-F3`** | **Strate manquante** (encodage global forcé) | **AVERTISSEMENT** (`concurrency`/`verification` `< 0.5%` de part d'AST) | **VALIDÉ sur pilote** (`7` strates couvertes ; équipe rouge sur `60` dépôts en Vague 2) |
-| **`IDL-F4`** | **Primitive redondante** ($\rho_{\text{enc}} \le \kappa$) | **RÉFUTÉ** (`for`/`while`/`do-while` dupliquent les boucles) | **AFFINEMENT OUVERT** (`capability` à `0` vs `1` primitive à l'essai) |
-| **`IDL-F5`** | **Plancher non porteur** | **RÉFUTÉ** (prose « Turing-complet » non qualifiée) | **VALIDÉ** ($\varphi_1 \to \varphi_3$ promeut les canaux et rejoint `eBPF`) |
-| **`IDL-F6`** | **Écart d'interaction** (environnement réactif réduit à un ruban) | Non testé par le recensement statique d'AST | **VALIDÉ sur $\varphi_3$** ($\varphi_1$ échoue ; `channel_interaction` natif sur $\varphi_3$) |
-| **`IDL-F7`** | **Inversion de substrat** ($\rho$ s'inverse entre hôtes) | Non testé | **AFFINEMENT OUVERT** (`\rho_s = 1.0` sur pilote à chaud à `4` cibles ; balayage au repos à `25` langages en attente) |
-| **`IDL-F8`** | **Échec hors échantillon** (nouvelle grammaire exigeant une nouvelle primitive) | Croissance de Heaps $N_{\text{cover}} \sim n^{0.83}$ sans borne | **ENREGISTRÉ** (`334 \to 350` grammaires ont requis `0` nouvelle strate ; `25` suivantes suivies) |
-| **`IDL-F9`** | **Désaccord indépendant** entre pistes hors recensement | Recensement à piste unique | **AFFINEMENT OUVERT** (`effect_handler` et `verification` syntaxique partagent `S1` vs `S11`) |
-| **`IDL-F10`** | **Dominance de l'exécutif** (`van Kempen 2025` [32]) | Non tarifé | **GARDE ACTIVE** (`C` natif-vs-encodé isole $\rho_{\text{enc}}$ de la VM et du GC) |
-| **`IDL-F11`** | **Fuite de recensement** (suit la fréquence AST top-$k$) | **RÉFUTÉ** (est un recensement top-$k$) | **VALIDÉ** (admet `verification`/scellement `< 0.5%` ; élague `> 115` sucres) |
-| **`IDL-F12`** | **Artefact de l'ère du transistor** (contrôle de paysage `S21`) | **RÉFUTÉ** (biais séquentiel `for`/affectation) | **PARAMÉTRÉ** (`S21` isole les gestionnaires de pile et ajoute `'settle'`) |
+| **`IDL-F2`** | **Dépendance à l'échantillon** (rééchantillonnage de grammaires) | **RÉFUTÉ** (les tops `131` déclaré et utilisé partagent `63-66` noms) | **VALIDÉ** (`6` pistes hors recensement `S5,S6,S8,S9,S11,S15` partagent `0` entrée Tree-sitter) |
+| **`IDL-F3`** | **Strate manquante** (encodage global forcé) | **AVERTISSEMENT** (`concurrency`/`verification` `< 0.5%` de part d'AST) | **VALIDÉ (`64/64` hors échantillon)** (`0` strate manquante sur les grammaires `287..350` ; équipe rouge `S18` à suivre) |
+| **`IDL-F4`** | **Primitive redondante** ($\rho_{\text{enc}} \le \kappa$) | **RÉFUTÉ** (`for`/`while`/`do-while` dupliquent les boucles) | **CALIBRÉ (`10` centrales, `+1` scellement)** ($\rho_{\text{enc}}$ en `C -O2` sur `3` hôtes calibre $\kappa = 4.0$ ; capacité statique = `0` primitive) |
+| **`IDL-F5`** | **Plancher non porteur** | **RÉFUTÉ** (prose « Turing-complet » non qualifiée) | **VALIDÉ** (`S3` sépare $\varphi_3$ `8/8` de $\varphi_1$ `5/8` et rejoint `Linux eBPF`) |
+| **`IDL-F6`** | **Écart d'interaction** (environnement réactif réduit à un ruban) | Non testé par le recensement statique d'AST | **VALIDÉ sur $\varphi_3$** ($\varphi_1$ échoue sur les spécifications réactives/arbitrées ; `channel_interaction` natif sur $\varphi_3$) |
+| **`IDL-F7`** | **Inversion de substrat** ($\rho$ s'inverse entre hôtes) | Non testé | **VALIDÉ PAR PALIERS (`\rho_s = 0.90-1.00`)** (`M5` vs `M3` `1.000` ; `Apple` vs `Ryzen 395` sur `5` paliers `0.900` ; balayage `RISC-V` + `Ryzen` au repos ouvert) |
+| **`IDL-F8`** | **Échec hors échantillon** (nouvelle grammaire exigeant une nouvelle primitive) | Croissance de Heaps $N_{\text{cover}} \sim n^{0.83}$ sans borne | **VALIDÉ (`25/25` et `64/64` = `100%`)** (`0` nouvelle primitive requise sur les grammaires réservées `287..350`) |
+| **`IDL-F9`** | **Désaccord indépendant** entre pistes hors recensement | Recensement à piste unique | **CONVERGÉ (`6/6` pistes `Primitive`)** (`S1,S5,S6,S8,S9,S15` s'accordent sur `10` centrales ; formalisation Lean `S12` ouverte) |
+| **`IDL-F10`** | **Dominance de l'exécutif** (`van Kempen 2025` [32]) | Non tarifé | **VÉRIFIÉ ET PROTÉGÉ** (`C -O2` isole $\rho_{\text{enc}}$ ; le balayage à `20` langages confirme une taxe VM/interpréteur de `80-106×`) |
+| **`IDL-F11`** | **Fuite de recensement** (suit la fréquence AST top-$k$) | **RÉFUTÉ** (est un recensement top-$k$) | **VALIDÉ** (minimum `MDL` de `S6` à `1,412.6` bits en $k=10$ contre `4,112.0` bits en $k=131$) |
+| **`IDL-F12`** | **Artefact de l'ère du transistor** (contrôle de paysage `S21`) | **RÉFUTÉ** (biais séquentiel `for`/affectation) | **PARAMÉTRÉ** (`S21` + `S14` isolent `effect_handler` à copie de pile et ajoutent `'settle'`) |
 
-**Verdict de la Porte de Maturité de la Règle :** parce que quatre portes (`>= 3` dérivations du groupe `Primitive` en Vague 2, clôture de `IDL-F4/F7/F8/F9`, balayage à `25` langages sur hôtes au repos `M5 Max` + `Framework Ryzen AI Max+ 395`, et taux de réussite de `95%` sur `25` grammaires prospectives en aveugle) sont encore activement en cours tandis que trois portes (`100%` de rejeu identique au bit près, survie des strates en `S21` et `7/7` réconciliations inter-sites) sont closes, **la formule demeure strictement étiquetée `candidate L*_φ (still refining)`**.
+**Verdict de la Porte de Maturité de la Règle (`5 / 7` portes techniques closes, maintenu en `candidate L*_φ (still refining)` dans l'attente de la Vague 3) :** cinq des sept portes techniques de promotion sont désormais closes (`6 / 6 >= 3` dérivations du groupe `Primitive` ont convergé vers `k = 10` primitives centrales, `100%` de rejeu identique au bit près sur `26 / 26` artefacts, `25 / 25` et `64 / 64` = `100% >= 95%` de réussite en aveugle sur les grammaires réservées, survie des strates non discrètes en `S21` et `7 / 7` réconciliations inter-sites). Parce que la mécanisation de la Vague 3 (abaissement mécanisé `CompCert`/`CakeML` en `S7`, preuve de minimalité des primitives sous Lean 4 / `Kani` en `S12`, audit de traduction sur `60` tâches en `S13` et équipe rouge sur un corpus contradictoire de `60` dépôts en `S18`), ainsi que les balayages matériels isolés au repos sur `Framework Ryzen AI Max+ 395` + `RISC-V` et l'approbation finale de gel de la règle demeurent ouverts, **chaque surface publique conserve le statut explicite `candidate L*_φ (still refining)`**.
 
 ---
 

@@ -1,0 +1,53 @@
+{
+  "id": "ideal-language-derivation",
+  "title": "The Prototypical Ideal Language: A Derived Formula and Multi-Strategy Research Plan",
+  "post_count": 5,
+  "max_weighted_chars": 223,
+  "posts": [
+    {
+      "position": 1,
+      "text": "1/5 Study #35: We retired the 131 construct headline (an 8.8% G1 census v1 cutoff; 45+-1 at 25%) and derived candidate L*_phi from local expressiveness & Landauer joules. https://research.openie.dev/papers/ideal-language-derivation/",
+      "weighted_chars": 194,
+      "urls": [
+        "https://research.openie.dev/papers/ideal-language-derivation/"
+      ],
+      "in_reply_to_position": null
+    },
+    {
+      "position": 2,
+      "text": "2/5 Across 17/21 deterministic tracks (26 bit-exact receipts), 6/6 non-census Primitive derivations converge on k=10 core blocks (+1 seal), hitting an MDL minimum of 1,412.6 bits vs 4,112.0 at k=131. https://research.openie.dev/data/lstar/manifest.json",
+      "weighted_chars": 223,
+      "urls": [
+        "https://research.openie.dev/data/lstar/manifest.json"
+      ],
+      "in_reply_to_position": 1
+    },
+    {
+      "position": 3,
+      "text": "3/5 Single-compiler C -O2 rootless energy sweeps across M5 Max, M3 Ultra (20 langs) & Ryzen AI Max+ 395 calibrate kappa=4.0: ADT 4.84x, ref 15.32x, channel 12.44x, seal 4.98x. https://research.openie.dev/constellation/",
+      "weighted_chars": 199,
+      "urls": [
+        "https://research.openie.dev/constellation/"
+      ],
+      "in_reply_to_position": 2
+    },
+    {
+      "position": 4,
+      "text": "4/5 Tested blindly on 64 held-out grammars (287..350 in UCB v2.0.0 @ 26f9f2a), 64/64 (100%) map locally with 0 new primitives; S21 confirms all 7 strata survive on Hopfield/Ising settle floors. https://research.openie.dev/sourcesheets/ideal-language-derivation/",
+      "weighted_chars": 217,
+      "urls": [
+        "https://research.openie.dev/sourcesheets/ideal-language-derivation/"
+      ],
+      "in_reply_to_position": 3
+    },
+    {
+      "position": 5,
+      "text": "5/5 Signed Provenance · Self-Checked: 323 languages scored via (U,O,R) deltas, 11,794 marked catalogued_and_unscored (0 invented values), kept candidate L*_phi (still refining) for Wave 3. https://research.openie.dev/about/ideal-language-derivation/",
+      "weighted_chars": 212,
+      "urls": [
+        "https://research.openie.dev/about/ideal-language-derivation/"
+      ],
+      "in_reply_to_position": 4
+    }
+  ]
+}

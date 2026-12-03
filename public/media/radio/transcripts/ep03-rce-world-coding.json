@@ -342,8 +342,8 @@
   ],
   "canonical_id": "art:radio:ep03-rce-world-coding:2774900d57390314",
   "wai_envelope_url": "/media/radio/wai/ep03-rce-world-coding.wai",
-  "wai_content_blake3": "1659b213c8d05f92083f56e1cddf33a2675d37281142354ba441d31888a2affd",
-  "wai_sha256": "328f37a1be8b15cdde81af83261cc566a517de0e287c5a4d1273c0a0bb449f58",
-  "wai_byte_length": 5317,
+  "wai_content_blake3": "dda743cfd5d649178fe2f905b69d69ab5034569980cb77a1809992ea1ce91897",
+  "wai_sha256": "938ca6ce1c848405ea32fc82490cd09bb820d02c6793264779d08afe07b97413",
+  "wai_byte_length": 5185,
   "commons_citation_url": "https://scholar.askdavidc.ai/idea?id=b5c4e244df80e2c7"
 }

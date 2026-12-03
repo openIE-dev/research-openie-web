@@ -1,7 +1,7 @@
 {
   "schema": "openie.planetary_unsiloeing.v2",
   "version": "2.0.0",
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "blueprint_artifact": {
     "canonical_id": "art:blueprint:unsiloeing-openie:8e2b51ffae61f019",
     "title": "Unsiloeing the OpenIE Ecosystem — Canonical Artifact Substrate + Planetary 50-Language Research Dissemination Blueprint",
@@ -65,10 +65,11 @@
     "total_tier1_audio_mb": 104.52,
     "total_tier2_audio_mb": 12.35,
     "total_ad_audio_mb": 13.46,
-    "easy_read_studies": 38,
+    "easy_read_studies": 32,
     "audio_described_films": 38,
     "aac_concepts_count": 38,
-    "aac_max_plain_words": 16
+    "aac_max_plain_words": 16,
+    "audio_described_studies": 41
   },
   "ecosystem_surfaces": [
     {
@@ -275,7 +276,7 @@
       "difficulty_rung": "Rung 1→9 · Capstone 4-Stage Lookup-First Cascade & 6-Fabric Integer Kernel",
       "avalanche_rung": 9,
       "energy_cost_j": {
-        "value": 0.0000103,
+        "value": 1.03e-05,
         "label": "measured_j",
         "note": "10.30 uJ net / 187.49 uJ gross Kria INA260 packed integer; 26.58x cascade cut (@ cb5b641)"
       },
@@ -343,7 +344,7 @@
           "a2a-artifact"
         ],
         "energy_accounting": {
-          "joules": 0.0000103,
+          "joules": 1.03e-05,
           "label": "measured_j"
         },
         "avalanche_rung": 9,
@@ -849,7 +850,7 @@
       "difficulty_rung": "Rung 4–8 · Goal-First Software Automation Spine, 270 Grammars & Morphic Memory",
       "avalanche_rung": 8,
       "energy_cost_j": {
-        "value": 0.0000749,
+        "value": 7.49e-05,
         "label": "reported_j",
         "note": "74.90 uJ/distinction Scholar x JouleDB RAPL reported_j (@ 8a05945) & 45.22x Spec!=Impl cut (@ d036b64); strictly orthogonal to Thor INA3221 0.1639 uJ G0 measured_j (@ 258cbb11)"
       },
@@ -930,7 +931,7 @@
       "difficulty_rung": "Rung 6–9 · Canonical De Bruijn World Models & 500 Hz Robot Verification",
       "avalanche_rung": 8,
       "energy_cost_j": {
-        "value": 0.00003919,
+        "value": 3.919e-05,
         "label": "reported_j",
         "note": "39.19 uJ Stage-0 canonical lookup on M5 Max (5,172x) & 107.44 uJ Zen 5 (6,036x) @ 8efcd0b0"
       },
@@ -998,7 +999,7 @@
           "a2a-artifact"
         ],
         "energy_accounting": {
-          "joules": 0.00003919,
+          "joules": 3.919e-05,
           "label": "reported_j"
         },
         "avalanche_rung": 8,
@@ -1200,7 +1201,7 @@
       "difficulty_rung": "Rung 6 · Hardware-Verified Commit Gate",
       "avalanche_rung": 6,
       "energy_cost_j": {
-        "value": 1.1428e-8,
+        "value": 1.1428e-08,
         "label": "measured_j",
         "note": "11,428 pJ per KV260 INA260 gate check"
       },
@@ -1274,7 +1275,7 @@
           "a2a-artifact"
         ],
         "energy_accounting": {
-          "joules": 1.1428e-8,
+          "joules": 1.1428e-08,
           "label": "measured_j"
         },
         "avalanche_rung": 6,
@@ -1294,7 +1295,7 @@
       "difficulty_rung": "Rung 1 · Frozen Zero-Model Control Baseline (Shape D)",
       "avalanche_rung": 1,
       "energy_cost_j": {
-        "value": 0.00000177,
+        "value": 1.77e-06,
         "label": "reported_j",
         "note": "1.77 uJ sub-microsecond DNULLMM1 lookup probe"
       },
@@ -1368,7 +1369,7 @@
           "a2a-artifact"
         ],
         "energy_accounting": {
-          "joules": 0.00000177,
+          "joules": 1.77e-06,
           "label": "reported_j"
         },
         "avalanche_rung": 1,
@@ -1670,7 +1671,7 @@
       "difficulty_rung": "Rung 6–9 · MoL-LTCB-CM7 (<180 MB enwik9), 25/25 ARC-AGI-3 & 20-Fabric waiOS",
       "avalanche_rung": 8,
       "energy_cost_j": {
-        "value": 1.6256e-7,
+        "value": 1.6256e-07,
         "label": "measured_j",
         "note": "162.56 nJ/op Thor INA3221 LUT6 & 231.49x W31 / 393.15x W27 DC shunt cuts @ f40d642"
       },
@@ -1738,7 +1739,7 @@
           "a2a-artifact"
         ],
         "energy_accounting": {
-          "joules": 1.6256e-7,
+          "joules": 1.6256e-07,
           "label": "measured_j"
         },
         "avalanche_rung": 8,
@@ -2410,7 +2411,7 @@
       "difficulty_rung": "Rung 2–6 · Binary Wire Envelopes vs Human Text Parsing Tax",
       "avalanche_rung": 6,
       "energy_cost_j": {
-        "value": 0.00000177,
+        "value": 1.77e-06,
         "label": "reported_j",
         "note": "Up to 2,054x extra chip energy parsing indented text"
       },
@@ -2484,7 +2485,7 @@
           "a2a-artifact"
         ],
         "energy_accounting": {
-          "joules": 0.00000177,
+          "joules": 1.77e-06,
           "label": "reported_j"
         },
         "avalanche_rung": 6,
@@ -2504,7 +2505,7 @@
       "difficulty_rung": "Rung 7–8 · Planetary Zero-Rent Local Device Reflexes (7B+)",
       "avalanche_rung": 8,
       "energy_cost_j": {
-        "value": 0.000001,
+        "value": 1e-06,
         "label": "est_j",
         "note": "Local dictionary lookup from $200 box to free global feature"
       },
@@ -2578,7 +2579,7 @@
           "a2a-artifact"
         ],
         "energy_accounting": {
-          "joules": 0.000001,
+          "joules": 1e-06,
           "label": "est_j"
         },
         "avalanche_rung": 8,
@@ -3532,7 +3533,7 @@
       "difficulty_rung": "Rung 7 · Sub-Microsecond Zero-Copy Bitemporal State Store",
       "avalanche_rung": 7,
       "energy_cost_j": {
-        "value": 0.00000177,
+        "value": 1.77e-06,
         "label": "reported_j",
         "note": "0.325 us lookup at 1.77 uJ with zero replay drift"
       },
@@ -3606,7 +3607,7 @@
           "a2a-artifact"
         ],
         "energy_accounting": {
-          "joules": 0.00000177,
+          "joules": 1.77e-06,
           "label": "reported_j"
         },
         "avalanche_rung": 7,
@@ -3626,7 +3627,7 @@
       "difficulty_rung": "Rung 7–8 · 64-Codon Wobble Nucleus & Fanless M.2 Silicon",
       "avalanche_rung": 8,
       "energy_cost_j": {
-        "value": 1.6444e-7,
+        "value": 1.6444e-07,
         "label": "measured_j",
         "note": "164.44 nJ/op scalar & 176 nJ/eval bit-sliced on Jetson AGX Thor shunt"
       },
@@ -3700,7 +3701,7 @@
           "a2a-artifact"
         ],
         "energy_accounting": {
-          "joules": 1.6444e-7,
+          "joules": 1.6444e-07,
           "label": "measured_j"
         },
         "avalanche_rung": 8,
@@ -5703,6 +5704,253 @@
       ]
     },
     {
+      "tv_id": "universal-coding-basis",
+      "canonical_id": "art:ad:universal-coding-basis:5c897bf78d4cba6b",
+      "voice": "en-GB-SoniaNeural + Studio",
+      "visual_overview": "High-contrast 1080p60 studio view featuring an 8x8 crystal lattice of 64 N64 computer-science generators on a u64 pedestal, encircled by a 10,240-bit VSA ring and crowned by an emerald ~309-microsecond Lux verification prism.",
+      "ad_audio_url": "/media/tv/accessibility/universal-coding-basis-15s.ad.m4a",
+      "ad_vtt_url": "/media/tv/accessibility/universal-coding-basis-15s.ad.vtt",
+      "duration_s": 74.17,
+      "bytes": 882783,
+      "sha256": "96a7813521fc1c6f4feb0b154eebf6c62b4c4bba36e6754a2ebc138f2641c6ea",
+      "blake3_256": "5c897bf78d4cba6bcc5a1ce4ee10565e341fc59ff2367853707ba1c69f9403b6",
+      "cues": [
+        {
+          "index": 1,
+          "visual": "Visual scene one: Card one glows amber beside an eight-by-eight crystal lattice of sixty-four computer-science basis pillars encircled by a cyan ten-thousand-two-hundred-forty-bit holographic ring.",
+          "spoken": "First, sixty-four orthogonal computer-science building blocks pack into one sixty-four-bit mask and a ten-thousand-two-hundred-forty-bit hologram, spanned completely by twenty-four canonical software molecules across forty-eight languages."
+        },
+        {
+          "index": 2,
+          "visual": "Visual scene two: Card two turns cyan as lossless coalgebraic compilation locks two hundred forty bit-exact polyglot runs and isolates specifications to eliminate all five hundred twelve mutants.",
+          "spoken": "Second, lossless coalgebraic compilation hits two hundred forty of two hundred forty bit-exact runs, kills all five hundred twelve isolated code mutants, and repairs twelve workspace bugs using zero model tokens."
+        },
+        {
+          "index": 3,
+          "visual": "Visual scene three: Card three locks in emerald as a floating Lux verification prism validates design tokens and accessibility in three hundred nine microseconds per screen.",
+          "spoken": "Third, the neutral Lux design gate checks generated user interfaces against open design tokens and accessibility rules in roughly three hundred nine microseconds per screen, catching all fifty defective screens automatically."
+        }
+      ]
+    },
+    {
+      "study_slug": "ideal-language-derivation",
+      "tv_id": "ideal-language-derivation",
+      "cutaway_3d": "13_lstar_floor_lattice",
+      "visual_overview": "Dark obsidian OpenIE Research TV studio canvas for The Prototypical Ideal Language, pairing three high-contrast plain-language cards with a rotating 3D ten-primitive floor lattice.",
+      "voice": "en-GB-SoniaNeural (Audio Description) + en-US-AvaNeural (Takeaways)",
+      "duration_s": 39.96,
+      "audio_bytes": 304532,
+      "ad_audio_url": "/media/tv/accessibility/ideal-language-derivation-15s.ad.m4a",
+      "ad_vtt_url": "/media/tv/accessibility/ideal-language-derivation-15s.ad.vtt",
+      "canonical_id": "art:ad15s:ideal-language-derivation:eca61cbaf728dda1",
+      "blake3_256": "eca61cbaf728dda1e8cfbcea7d34edb288f8f1e12b06a8a8aad2f6137f302918",
+      "cues": [
+        {
+          "visual": "Visual scene one: Card one highlights in amber retiring the 131 construct count beside the 3D primitive lattice.",
+          "takeaway": "We used to count the building blocks of software. We counted 131."
+        },
+        {
+          "visual": "Visual scene two: Card two illuminates in cyan contrasting frequency cutoffs against first-principles derivation.",
+          "takeaway": "That number came from a cutoff we chose. Now we derive the blocks instead."
+        },
+        {
+          "visual": "Visual scene three: Card three locks in emerald showing expressiveness and chip energy gates.",
+          "takeaway": "Every block must earn its place twice. Fewest pieces. Least energy. Nothing missing."
+        }
+      ]
+    },
+    {
+      "tv_id": "residual-fabric-utilization",
+      "canonical_id": "art:ad:residual-fabric-utilization:38e3aebd98d297a7",
+      "voice": "en-GB-SoniaNeural + Studio",
+      "visual_overview": "High-contrast 1080p60 studio view showing a golden Keplerian ellipse cutting cleanly through a dense Tycho point cloud above six interlocking G0-to-G5 cascade gears and five glowing R1-to-R5 silicon fabric nodes.",
+      "ad_audio_url": "/media/tv/accessibility/residual-fabric-utilization-15s.ad.m4a",
+      "ad_vtt_url": "/media/tv/accessibility/residual-fabric-utilization-15s.ad.vtt",
+      "duration_s": 69.26,
+      "bytes": 818289,
+      "sha256": "867f2322a0a3756889cb8443d7ca867f61e4aeb3507241030dbfcddc4280f88a",
+      "blake3_256": "38e3aebd98d297a7086bce71f185adac9f81eb828504f734bf4149689008a3cf",
+      "cues": [
+        {
+          "index": 1,
+          "visual": "Visual scene one: Card one glows amber beside a golden Keplerian orbital ellipse slicing cleanly through a dense scattered Tycho observation grid.",
+          "spoken": "First, scaling model parameters builds denser Tycho observation tables, whereas seeking Kepler's ellipse maps two hundred seventy measured grammars onto known low-entropy machine instructions without re-deriving loops statistically."
+        },
+        {
+          "index": 2,
+          "visual": "Visual scene two: Card two turns cyan as five silicon fabric nodes illuminate for parallel scheduling, read-only memory safety, cache dataflow, forty-nanosecond clocks, and new topologies.",
+          "spoken": "Second, once surface language-to-machine semantics close, five non-linguistic fabric problems remain genuinely open: parallel scheduling, shared-memory hazard freedom, cache-hierarchy dataflow, nanosecond clock synchronization, and novel algorithm topologies."
+        },
+        {
+          "index": 3,
+          "visual": "Visual scene three: Card three locks in emerald as six interlocking gears keep G0 through G2 sealed and verify zero false admissions out of ninety-six candidates.",
+          "spoken": "Third, the six-gear cascade keeps G0 through G2 leak-free, restricts G3 FormJEPA strictly to zero-authority search steering with zero of ninety-six false admissions, and tests real-workload break-even M-star."
+        }
+      ]
+    },
+    {
+      "study_slug": "liquid-silicon",
+      "tv_id": "liquid-silicon",
+      "cutaway_3d": "10_liquid_silicon_4vendor_butterfly",
+      "visual_overview": "High-contrast studio canvas pairing three plain-language cards with an isometric four-vendor GPU ring (Apple, AMD, NVIDIA, Qualcomm) feeding a glowing nine-layer Pythagorean butterfly lattice and a solidified emerald Mill-Core block.",
+      "voice": "ElevenLabs eleven_v4 Claire (Audio Description) + Hakim (Takeaways)",
+      "duration_s": 75,
+      "audio_bytes": 1192827,
+      "ad_audio_url": "/media/tv/accessibility/liquid-silicon-15s.ad.m4a",
+      "ad_vtt_url": "/media/tv/accessibility/liquid-silicon-15s.ad.vtt",
+      "canonical_id": "art:ad:liquid-silicon:90810b1974a27758",
+      "blake3_256": "90810b1974a27758bef0d8e19a7b410ca2faf8ea79c4641391d46a6c147cd435",
+      "cues": [
+        {
+          "visual": "Visual scene one: Card one glows amber beside four GPU nodes from Apple, AMD, NVIDIA, and Qualcomm converging through a nine-layer butterfly lattice onto digest 75c803d6.",
+          "takeaway": "First, four rival graphics chips from Apple, AMD, NVIDIA, and Qualcomm run one fused on-chip"
+        },
+        {
+          "visual": "Visual scene two: Card two turns cyan as a flowing tensor stream solidifies into a compact lookup Mill Core labeled 53.0 times M3 Ultra speed and 42.1 times lower Thor shunt energy.",
+          "takeaway": "memory kernel and seal the exact same cryptographic digest at up to 46.29 times higher speed."
+        },
+        {
+          "visual": "Visual scene three: Card three locks in emerald as four pre-staged causal branches resolve in 3.45 microseconds while unchosen bare-metal seL4 frames zeroize.",
+          "takeaway": "Second, repeated workload patterns solidify live into compact lookup mill cores that run 53.0"
+        }
+      ]
+    },
+    {
+      "study_slug": "post-posix-single-level-store",
+      "tv_id": "post-posix-single-level-store",
+      "cutaway_3d": "11_post_posix_sls_cinder_kernel",
+      "visual_overview": "High-contrast studio diagram contrasting a red legacy file-copy funnel against a cyan zero-copy Single-Level Store slab (2.92 ns), an amber Proposer-not-equal-Disposer gate, and an emerald Cinder energy reserve gauge.",
+      "voice": "ElevenLabs eleven_v4 Claire (Audio Description) + Nylo (Takeaways)",
+      "duration_s": 74.5,
+      "audio_bytes": 1186348,
+      "ad_audio_url": "/media/tv/accessibility/post-posix-single-level-store-15s.ad.m4a",
+      "ad_vtt_url": "/media/tv/accessibility/post-posix-single-level-store-15s.ad.vtt",
+      "canonical_id": "art:ad:post-posix-single-level-store:01f4fdfa62dc92b1",
+      "blake3_256": "01f4fdfa62dc92b15ed322d9c1e143201a352a8e37ba1496f1f4cda8ce584234",
+      "cues": [
+        {
+          "visual": "Visual scene one: Card one glows amber beside a direct Single-Level Store memory bridge binding a 42-kilobyte Block64 extent in 2.92 nanoseconds versus an 85-microsecond file-parsing queue.",
+          "takeaway": "First, mapping structured tensors directly from a single-level memory store binds operators in 2.92"
+        },
+        {
+          "visual": "Visual scene two: Card two turns cyan as a capability barrier separates Proposer from Disposer and a Cinder microjoule valve cuts Jetson Thor shunt energy 17.09 times.",
+          "takeaway": "to 5.07 nanoseconds—up to 31,532 times faster than legacy file deserialization with zero heap copies."
+        },
+        {
+          "visual": "Visual scene three: Card three locks in emerald beside a Ring-0 kernel meter reading 28,001 lines with plus-zero lines added.",
+          "takeaway": "Second, separating neural proposers from deterministic disposers and bounding tasks with Cinder microjoule"
+        }
+      ]
+    },
+    {
+      "study_slug": "numeric-regime-reconciliation",
+      "tv_id": "numeric-regime-reconciliation",
+      "cutaway_3d": "12_numeric_regime_kulisch_ledger",
+      "visual_overview": "High-contrast studio diagram showing a four-quadrant numeric regime map, a Batch-1 versus Batch-64 cache crossover curve on Jetson Thor, and a glowing 68-word (4,352-bit) Kulisch exact energy accumulator bar.",
+      "voice": "ElevenLabs eleven_v4 Claire (Audio Description) + Ananya (Takeaways)",
+      "duration_s": 89.5,
+      "audio_bytes": 1428424,
+      "ad_audio_url": "/media/tv/accessibility/numeric-regime-reconciliation-15s.ad.m4a",
+      "ad_vtt_url": "/media/tv/accessibility/numeric-regime-reconciliation-15s.ad.vtt",
+      "canonical_id": "art:ad:numeric-regime-reconciliation:7077a31eb5710585",
+      "blake3_256": "7077a31eb57105859aa2a427699ea0bac24f040630c0ac09ec1df355f98201e5",
+      "cues": [
+        {
+          "visual": "Visual scene one: Card one glows amber beside a crossover chart where 15-kilobyte LUT6 leads on 1-megabyte L2 cache spill while vertical f32 FPU bars surge ahead up to 4.75 times at Batch 64.",
+          "takeaway": "First, neither integer-only nor float-only dogma holds everywhere: sub-bit lookup tables win"
+        },
+        {
+          "visual": "Visual scene two: Card two turns cyan as ten architecture icons lock onto digest 1407af32 with an amber note correcting the 2020 qemu-s390x emulator bug.",
+          "takeaway": "1.18 times on Jetson Thor shunt energy when weights spill cache, while"
+        },
+        {
+          "visual": "Visual scene three: Card three locks in emerald as a 512-tap systolic tile and a 68-word Kulisch bitplane seal exact positive joule sums.",
+          "takeaway": "pinned floating-point units win 1.66 to 4.75 times when cache-hot or batched."
+        }
+      ]
+    },
+    {
+      "study_slug": "sel4-heterogeneous-hil-consensus",
+      "tv_id": "sel4-heterogeneous-hil-consensus",
+      "cutaway_3d": "13_sel4_37pd_qcm6490_alif_hil",
+      "visual_overview": "High-contrast studio topology showing a 37-domain seL4 grid with 22 emerald read-only gates, a six-engine Qualcomm QCM6490 cluster, and an Alif DK-E7 board firing dual Ethos-U55 cores over nine IEEE 1588 Layer-2 links.",
+      "voice": "ElevenLabs eleven_v4 Claire (Audio Description) + Samayra (Takeaways)",
+      "duration_s": 90.1,
+      "audio_bytes": 1443592,
+      "ad_audio_url": "/media/tv/accessibility/sel4-heterogeneous-hil-consensus-15s.ad.m4a",
+      "ad_vtt_url": "/media/tv/accessibility/sel4-heterogeneous-hil-consensus-15s.ad.vtt",
+      "canonical_id": "art:ad:sel4-heterogeneous-hil-consensus:7547c1611c564db3",
+      "blake3_256": "7547c1611c564db397d0d8a86694cd41291d0e5399cc3af3038d27b698f7aeb9",
+      "cues": [
+        {
+          "visual": "Visual scene one: Card one glows amber beside a 37-cell seL4 capability matrix where 22 passive gates shine emerald with read-only badges and a 128-microjoule conservation meter.",
+          "takeaway": "First, thirty-seven isolated protection domains and three virtual machines under seL4 pass 12 of 12"
+        },
+        {
+          "visual": "Visual scene two: Card two turns cyan as six Qualcomm QCM6490 compute blocks—ARM cores, Hexagon HVX, QNN containers, and Adreno GPU—merge into zero-bit consensus.",
+          "takeaway": "cold reboots with 22 zero-write passive gates and 128 microjoules conserved to the exact integer."
+        },
+        {
+          "visual": "Visual scene three: Card three locks in emerald as Alif E7 rotates three AES-128 flash keys, runs dual Ethos-U55 cores in parallel, and stamps nine Layer-2 PTP frames.",
+          "takeaway": "Second, on Qualcomm QCM6490, six distinct on-chip engines—ARM cores, Hexagon vector DSP, QNN neural containers,"
+        }
+      ]
+    },
+    {
+      "study_slug": "isa-agnostic-computing",
+      "tv_id": "isa-agnostic-computing",
+      "cutaway_3d": "14_eleven_isa_endian_compass",
+      "visual_overview": "High-contrast studio compass with eleven CPU architecture spokes grouped by 32/64-bit width and little/big-endian byte order, all locking onto central emerald BLAKE3 seal 840d67d0.",
+      "voice": "ElevenLabs eleven_v4 Claire (Audio Description) + Osato (Takeaways)",
+      "duration_s": 72.9,
+      "audio_bytes": 1166263,
+      "ad_audio_url": "/media/tv/accessibility/isa-agnostic-computing-15s.ad.m4a",
+      "ad_vtt_url": "/media/tv/accessibility/isa-agnostic-computing-15s.ad.vtt",
+      "canonical_id": "art:ad:isa-agnostic-computing:b28949f040abb581",
+      "blake3_256": "b28949f040abb5814fc95652a5bd3b31d876c7595c545cb7f429a3213eb65d2c",
+      "cues": [
+        {
+          "visual": "Visual scene one: Card one glows amber beside a radial eleven-architecture compass spanning 32-bit, 64-bit, little-endian, and big-endian targets converging on digest 840d67d0.",
+          "takeaway": "First, eleven compiled binaries spanning 32-bit and 64-bit word widths plus little-endian and"
+        },
+        {
+          "visual": "Visual scene two: Card two turns cyan as RISC-V RVA23, LoongArch64, OpenPOWER, IBM Z, and OpenSPARC spokes pulse in safe Rust without vendor C blobs.",
+          "takeaway": "big-endian byte orders all seal the exact same 256-bit cryptographic digest with zero-bit drift."
+        },
+        {
+          "visual": "Visual scene three: Card three locks in emerald as Gosset E8 lattices and 10,000-bit hypervectors align across fourteen accelerator families.",
+          "takeaway": "Second, in 100 percent safe Rust without vendor C libraries,"
+        }
+      ]
+    },
+    {
+      "study_slug": "rust-to-lean-six-kernel-extraction",
+      "tv_id": "rust-to-lean-six-kernel-extraction",
+      "cutaway_3d": "15_charon_aeneas_six_kernel_hexagon",
+      "visual_overview": "High-contrast studio pipeline tracing a #![no_std] Rust MIR block through Inria Charon and Aeneas into a glowing six-sided hexagon of independent Lean proof checkers alongside three rose tightness-boundary markers.",
+      "voice": "ElevenLabs eleven_v4 Claire (Audio Description) + Alice (Takeaways)",
+      "duration_s": 72.3,
+      "audio_bytes": 1155157,
+      "ad_audio_url": "/media/tv/accessibility/rust-to-lean-six-kernel-extraction-15s.ad.m4a",
+      "ad_vtt_url": "/media/tv/accessibility/rust-to-lean-six-kernel-extraction-15s.ad.vtt",
+      "canonical_id": "art:ad:rust-to-lean-six-kernel-extraction:ee79c74160053b27",
+      "blake3_256": "ee79c74160053b27c9504d9ca2d7ad445d34a4c61fa8e2143bcc964d9fd122d9",
+      "cues": [
+        {
+          "visual": "Visual scene one: Card one glows amber as a Rust MIR code block streams through Charon and Aeneas into pure Lean 4 with a zero-opaque-axiom seal.",
+          "takeaway": "First, instead of hand-writing a separate math model that might drift from real code,"
+        },
+        {
+          "visual": "Visual scene two: Card two turns cyan as seven panic-free refinement checkmarks light up beside sharp boundary markers at 2 to the 24 plus 1 and 9-tap DSP48E2 overflow.",
+          "takeaway": "Inria Charon and Aeneas translate actual no-std Rust compiler intermediate code into Lean 4 with zero opaque axioms."
+        },
+        {
+          "visual": "Visual scene three: Card three locks in emerald as all six independent proof-kernel vertices—paranoid, lean4lean, nanoda, con-leche, con-ron, and default—flash green.",
+          "takeaway": "Second, all seven extracted Rust kernels are machine-checked for total panic-freedom,"
+        }
+      ]
+    },
+    {
       "study_slug": "software-automation-pipelines",
       "tv_id": "software-automation-pipelines",
       "cutaway_3d": "automation_pipeline_substrate_spine",
@@ -6536,226 +6784,6 @@
         {
           "visual": "Visual scene three: Card three shines emerald beside a fanless M.2 circuit card cutaway staying cool at fifty-five point two degrees Celsius with memory asleep.",
           "takeaway": "Third, a sixteen-kilobyte core runs verified skills in nanoseconds from four-dollar microcontrollers to fanless M.2 circuit cards, waking large models only on genuine novelty."
-        }
-      ]
-    },
-    {
-      "study_slug": "liquid-silicon",
-      "tv_id": "liquid-silicon",
-      "cutaway_3d": "10_liquid_silicon_4vendor_butterfly",
-      "visual_overview": "High-contrast studio canvas pairing three plain-language cards with an isometric four-vendor GPU ring (Apple, AMD, NVIDIA, Qualcomm) feeding a glowing nine-layer Pythagorean butterfly lattice and a solidified emerald Mill-Core block.",
-      "voice": "ElevenLabs eleven_v4 Claire (Audio Description) + Hakim (Takeaways)",
-      "duration_s": 75,
-      "audio_bytes": 1192827,
-      "ad_audio_url": "/media/tv/accessibility/liquid-silicon-15s.ad.m4a",
-      "ad_vtt_url": "/media/tv/accessibility/liquid-silicon-15s.ad.vtt",
-      "canonical_id": "art:ad:liquid-silicon:90810b1974a27758",
-      "blake3_256": "90810b1974a27758bef0d8e19a7b410ca2faf8ea79c4641391d46a6c147cd435",
-      "cues": [
-        {
-          "visual": "Visual scene one: Card one glows amber beside four GPU nodes from Apple, AMD, NVIDIA, and Qualcomm converging through a nine-layer butterfly lattice onto digest 75c803d6.",
-          "takeaway": "First, four rival graphics chips from Apple, AMD, NVIDIA, and Qualcomm run one fused on-chip"
-        },
-        {
-          "visual": "Visual scene two: Card two turns cyan as a flowing tensor stream solidifies into a compact lookup Mill Core labeled 53.0 times M3 Ultra speed and 42.1 times lower Thor shunt energy.",
-          "takeaway": "memory kernel and seal the exact same cryptographic digest at up to 46.29 times higher speed."
-        },
-        {
-          "visual": "Visual scene three: Card three locks in emerald as four pre-staged causal branches resolve in 3.45 microseconds while unchosen bare-metal seL4 frames zeroize.",
-          "takeaway": "Second, repeated workload patterns solidify live into compact lookup mill cores that run 53.0"
-        }
-      ]
-    },
-    {
-      "study_slug": "post-posix-single-level-store",
-      "tv_id": "post-posix-single-level-store",
-      "cutaway_3d": "11_post_posix_sls_cinder_kernel",
-      "visual_overview": "High-contrast studio diagram contrasting a red legacy file-copy funnel against a cyan zero-copy Single-Level Store slab (2.92 ns), an amber Proposer-not-equal-Disposer gate, and an emerald Cinder energy reserve gauge.",
-      "voice": "ElevenLabs eleven_v4 Claire (Audio Description) + Nylo (Takeaways)",
-      "duration_s": 74.5,
-      "audio_bytes": 1186348,
-      "ad_audio_url": "/media/tv/accessibility/post-posix-single-level-store-15s.ad.m4a",
-      "ad_vtt_url": "/media/tv/accessibility/post-posix-single-level-store-15s.ad.vtt",
-      "canonical_id": "art:ad:post-posix-single-level-store:01f4fdfa62dc92b1",
-      "blake3_256": "01f4fdfa62dc92b15ed322d9c1e143201a352a8e37ba1496f1f4cda8ce584234",
-      "cues": [
-        {
-          "visual": "Visual scene one: Card one glows amber beside a direct Single-Level Store memory bridge binding a 42-kilobyte Block64 extent in 2.92 nanoseconds versus an 85-microsecond file-parsing queue.",
-          "takeaway": "First, mapping structured tensors directly from a single-level memory store binds operators in 2.92"
-        },
-        {
-          "visual": "Visual scene two: Card two turns cyan as a capability barrier separates Proposer from Disposer and a Cinder microjoule valve cuts Jetson Thor shunt energy 17.09 times.",
-          "takeaway": "to 5.07 nanoseconds—up to 31,532 times faster than legacy file deserialization with zero heap copies."
-        },
-        {
-          "visual": "Visual scene three: Card three locks in emerald beside a Ring-0 kernel meter reading 28,001 lines with plus-zero lines added.",
-          "takeaway": "Second, separating neural proposers from deterministic disposers and bounding tasks with Cinder microjoule"
-        }
-      ]
-    },
-    {
-      "study_slug": "numeric-regime-reconciliation",
-      "tv_id": "numeric-regime-reconciliation",
-      "cutaway_3d": "12_numeric_regime_kulisch_ledger",
-      "visual_overview": "High-contrast studio diagram showing a four-quadrant numeric regime map, a Batch-1 versus Batch-64 cache crossover curve on Jetson Thor, and a glowing 68-word (4,352-bit) Kulisch exact energy accumulator bar.",
-      "voice": "ElevenLabs eleven_v4 Claire (Audio Description) + Ananya (Takeaways)",
-      "duration_s": 89.5,
-      "audio_bytes": 1428424,
-      "ad_audio_url": "/media/tv/accessibility/numeric-regime-reconciliation-15s.ad.m4a",
-      "ad_vtt_url": "/media/tv/accessibility/numeric-regime-reconciliation-15s.ad.vtt",
-      "canonical_id": "art:ad:numeric-regime-reconciliation:7077a31eb5710585",
-      "blake3_256": "7077a31eb57105859aa2a427699ea0bac24f040630c0ac09ec1df355f98201e5",
-      "cues": [
-        {
-          "visual": "Visual scene one: Card one glows amber beside a crossover chart where 15-kilobyte LUT6 leads on 1-megabyte L2 cache spill while vertical f32 FPU bars surge ahead up to 4.75 times at Batch 64.",
-          "takeaway": "First, neither integer-only nor float-only dogma holds everywhere: sub-bit lookup tables win"
-        },
-        {
-          "visual": "Visual scene two: Card two turns cyan as ten architecture icons lock onto digest 1407af32 with an amber note correcting the 2020 qemu-s390x emulator bug.",
-          "takeaway": "1.18 times on Jetson Thor shunt energy when weights spill cache, while"
-        },
-        {
-          "visual": "Visual scene three: Card three locks in emerald as a 512-tap systolic tile and a 68-word Kulisch bitplane seal exact positive joule sums.",
-          "takeaway": "pinned floating-point units win 1.66 to 4.75 times when cache-hot or batched."
-        }
-      ]
-    },
-    {
-      "study_slug": "sel4-heterogeneous-hil-consensus",
-      "tv_id": "sel4-heterogeneous-hil-consensus",
-      "cutaway_3d": "13_sel4_37pd_qcm6490_alif_hil",
-      "visual_overview": "High-contrast studio topology showing a 37-domain seL4 grid with 22 emerald read-only gates, a six-engine Qualcomm QCM6490 cluster, and an Alif DK-E7 board firing dual Ethos-U55 cores over nine IEEE 1588 Layer-2 links.",
-      "voice": "ElevenLabs eleven_v4 Claire (Audio Description) + Samayra (Takeaways)",
-      "duration_s": 90.1,
-      "audio_bytes": 1443592,
-      "ad_audio_url": "/media/tv/accessibility/sel4-heterogeneous-hil-consensus-15s.ad.m4a",
-      "ad_vtt_url": "/media/tv/accessibility/sel4-heterogeneous-hil-consensus-15s.ad.vtt",
-      "canonical_id": "art:ad:sel4-heterogeneous-hil-consensus:7547c1611c564db3",
-      "blake3_256": "7547c1611c564db397d0d8a86694cd41291d0e5399cc3af3038d27b698f7aeb9",
-      "cues": [
-        {
-          "visual": "Visual scene one: Card one glows amber beside a 37-cell seL4 capability matrix where 22 passive gates shine emerald with read-only badges and a 128-microjoule conservation meter.",
-          "takeaway": "First, thirty-seven isolated protection domains and three virtual machines under seL4 pass 12 of 12"
-        },
-        {
-          "visual": "Visual scene two: Card two turns cyan as six Qualcomm QCM6490 compute blocks—ARM cores, Hexagon HVX, QNN containers, and Adreno GPU—merge into zero-bit consensus.",
-          "takeaway": "cold reboots with 22 zero-write passive gates and 128 microjoules conserved to the exact integer."
-        },
-        {
-          "visual": "Visual scene three: Card three locks in emerald as Alif E7 rotates three AES-128 flash keys, runs dual Ethos-U55 cores in parallel, and stamps nine Layer-2 PTP frames.",
-          "takeaway": "Second, on Qualcomm QCM6490, six distinct on-chip engines—ARM cores, Hexagon vector DSP, QNN neural containers,"
-        }
-      ]
-    },
-    {
-      "study_slug": "isa-agnostic-computing",
-      "tv_id": "isa-agnostic-computing",
-      "cutaway_3d": "14_eleven_isa_endian_compass",
-      "visual_overview": "High-contrast studio compass with eleven CPU architecture spokes grouped by 32/64-bit width and little/big-endian byte order, all locking onto central emerald BLAKE3 seal 840d67d0.",
-      "voice": "ElevenLabs eleven_v4 Claire (Audio Description) + Osato (Takeaways)",
-      "duration_s": 72.9,
-      "audio_bytes": 1166263,
-      "ad_audio_url": "/media/tv/accessibility/isa-agnostic-computing-15s.ad.m4a",
-      "ad_vtt_url": "/media/tv/accessibility/isa-agnostic-computing-15s.ad.vtt",
-      "canonical_id": "art:ad:isa-agnostic-computing:b28949f040abb581",
-      "blake3_256": "b28949f040abb5814fc95652a5bd3b31d876c7595c545cb7f429a3213eb65d2c",
-      "cues": [
-        {
-          "visual": "Visual scene one: Card one glows amber beside a radial eleven-architecture compass spanning 32-bit, 64-bit, little-endian, and big-endian targets converging on digest 840d67d0.",
-          "takeaway": "First, eleven compiled binaries spanning 32-bit and 64-bit word widths plus little-endian and"
-        },
-        {
-          "visual": "Visual scene two: Card two turns cyan as RISC-V RVA23, LoongArch64, OpenPOWER, IBM Z, and OpenSPARC spokes pulse in safe Rust without vendor C blobs.",
-          "takeaway": "big-endian byte orders all seal the exact same 256-bit cryptographic digest with zero-bit drift."
-        },
-        {
-          "visual": "Visual scene three: Card three locks in emerald as Gosset E8 lattices and 10,000-bit hypervectors align across fourteen accelerator families.",
-          "takeaway": "Second, in 100 percent safe Rust without vendor C libraries,"
-        }
-      ]
-    },
-    {
-      "study_slug": "rust-to-lean-six-kernel-extraction",
-      "tv_id": "rust-to-lean-six-kernel-extraction",
-      "cutaway_3d": "15_charon_aeneas_six_kernel_hexagon",
-      "visual_overview": "High-contrast studio pipeline tracing a #![no_std] Rust MIR block through Inria Charon and Aeneas into a glowing six-sided hexagon of independent Lean proof checkers alongside three rose tightness-boundary markers.",
-      "voice": "ElevenLabs eleven_v4 Claire (Audio Description) + Alice (Takeaways)",
-      "duration_s": 72.3,
-      "audio_bytes": 1155157,
-      "ad_audio_url": "/media/tv/accessibility/rust-to-lean-six-kernel-extraction-15s.ad.m4a",
-      "ad_vtt_url": "/media/tv/accessibility/rust-to-lean-six-kernel-extraction-15s.ad.vtt",
-      "canonical_id": "art:ad:rust-to-lean-six-kernel-extraction:ee79c74160053b27",
-      "blake3_256": "ee79c74160053b27c9504d9ca2d7ad445d34a4c61fa8e2143bcc964d9fd122d9",
-      "cues": [
-        {
-          "visual": "Visual scene one: Card one glows amber as a Rust MIR code block streams through Charon and Aeneas into pure Lean 4 with a zero-opaque-axiom seal.",
-          "takeaway": "First, instead of hand-writing a separate math model that might drift from real code,"
-        },
-        {
-          "visual": "Visual scene two: Card two turns cyan as seven panic-free refinement checkmarks light up beside sharp boundary markers at 2 to the 24 plus 1 and 9-tap DSP48E2 overflow.",
-          "takeaway": "Inria Charon and Aeneas translate actual no-std Rust compiler intermediate code into Lean 4 with zero opaque axioms."
-        },
-        {
-          "visual": "Visual scene three: Card three locks in emerald as all six independent proof-kernel vertices—paranoid, lean4lean, nanoda, con-leche, con-ron, and default—flash green.",
-          "takeaway": "Second, all seven extracted Rust kernels are machine-checked for total panic-freedom,"
-        }
-      ]
-    },
-    {
-      "tv_id": "universal-coding-basis",
-      "canonical_id": "art:ad:universal-coding-basis:5c897bf78d4cba6b",
-      "voice": "en-GB-SoniaNeural + Studio",
-      "visual_overview": "High-contrast 1080p60 studio view featuring an 8x8 crystal lattice of 64 N64 computer-science generators on a u64 pedestal, encircled by a 10,240-bit VSA ring and crowned by an emerald ~309-microsecond Lux verification prism.",
-      "ad_audio_url": "/media/tv/accessibility/universal-coding-basis-15s.ad.m4a",
-      "ad_vtt_url": "/media/tv/accessibility/universal-coding-basis-15s.ad.vtt",
-      "duration_s": 74.17,
-      "bytes": 882783,
-      "sha256": "96a7813521fc1c6f4feb0b154eebf6c62b4c4bba36e6754a2ebc138f2641c6ea",
-      "blake3_256": "5c897bf78d4cba6bcc5a1ce4ee10565e341fc59ff2367853707ba1c69f9403b6",
-      "cues": [
-        {
-          "index": 1,
-          "visual": "Visual scene one: Card one glows amber beside an eight-by-eight crystal lattice of sixty-four computer-science basis pillars encircled by a cyan ten-thousand-two-hundred-forty-bit holographic ring.",
-          "spoken": "First, sixty-four orthogonal computer-science building blocks pack into one sixty-four-bit mask and a ten-thousand-two-hundred-forty-bit hologram, spanned completely by twenty-four canonical software molecules across forty-eight languages."
-        },
-        {
-          "index": 2,
-          "visual": "Visual scene two: Card two turns cyan as lossless coalgebraic compilation locks two hundred forty bit-exact polyglot runs and isolates specifications to eliminate all five hundred twelve mutants.",
-          "spoken": "Second, lossless coalgebraic compilation hits two hundred forty of two hundred forty bit-exact runs, kills all five hundred twelve isolated code mutants, and repairs twelve workspace bugs using zero model tokens."
-        },
-        {
-          "index": 3,
-          "visual": "Visual scene three: Card three locks in emerald as a floating Lux verification prism validates design tokens and accessibility in three hundred nine microseconds per screen.",
-          "spoken": "Third, the neutral Lux design gate checks generated user interfaces against open design tokens and accessibility rules in roughly three hundred nine microseconds per screen, catching all fifty defective screens automatically."
-        }
-      ]
-    },
-    {
-      "tv_id": "residual-fabric-utilization",
-      "canonical_id": "art:ad:residual-fabric-utilization:38e3aebd98d297a7",
-      "voice": "en-GB-SoniaNeural + Studio",
-      "visual_overview": "High-contrast 1080p60 studio view showing a golden Keplerian ellipse cutting cleanly through a dense Tycho point cloud above six interlocking G0-to-G5 cascade gears and five glowing R1-to-R5 silicon fabric nodes.",
-      "ad_audio_url": "/media/tv/accessibility/residual-fabric-utilization-15s.ad.m4a",
-      "ad_vtt_url": "/media/tv/accessibility/residual-fabric-utilization-15s.ad.vtt",
-      "duration_s": 69.26,
-      "bytes": 818289,
-      "sha256": "867f2322a0a3756889cb8443d7ca867f61e4aeb3507241030dbfcddc4280f88a",
-      "blake3_256": "38e3aebd98d297a7086bce71f185adac9f81eb828504f734bf4149689008a3cf",
-      "cues": [
-        {
-          "index": 1,
-          "visual": "Visual scene one: Card one glows amber beside a golden Keplerian orbital ellipse slicing cleanly through a dense scattered Tycho observation grid.",
-          "spoken": "First, scaling model parameters builds denser Tycho observation tables, whereas seeking Kepler's ellipse maps two hundred seventy measured grammars onto known low-entropy machine instructions without re-deriving loops statistically."
-        },
-        {
-          "index": 2,
-          "visual": "Visual scene two: Card two turns cyan as five silicon fabric nodes illuminate for parallel scheduling, read-only memory safety, cache dataflow, forty-nanosecond clocks, and new topologies.",
-          "spoken": "Second, once surface language-to-machine semantics close, five non-linguistic fabric problems remain genuinely open: parallel scheduling, shared-memory hazard freedom, cache-hierarchy dataflow, nanosecond clock synchronization, and novel algorithm topologies."
-        },
-        {
-          "index": 3,
-          "visual": "Visual scene three: Card three locks in emerald as six interlocking gears keep G0 through G2 sealed and verify zero false admissions out of ninety-six candidates.",
-          "spoken": "Third, the six-gear cascade keeps G0 through G2 leak-free, restricts G3 FormJEPA strictly to zero-authority search steering with zero of ninety-six false admissions, and tests real-workload break-even M-star."
         }
       ]
     }
@@ -24845,6 +24873,31 @@
         "First, instead of hand-writing a separate math model that might drift from real code, Inria Charon and Aeneas translate actual no-std Rust compiler intermediate code into Lean 4 with zero opaque axioms.",
         "Second, all seven extracted Rust kernels are machine-checked for total panic-freedom, integer overflow safety, and exact mathematical refinement alongside constructive counterexamples where bounds break.",
         "Third, every proof term is replayed from scratch across six independent verifiers—Lean paranoid, lean4lean, nanoda, con-leche, con-ron, and Lean default—across more than 58,600 declarations."
+      ]
+    },
+    {
+      "canonical_id": "art:tv15s:ideal-language-derivation:en:cceeec26ad964ab8",
+      "study_slug": "ideal-language-derivation",
+      "tv_id": "ideal-language-derivation",
+      "tier": 1,
+      "lang": "en",
+      "dir": "ltr",
+      "voice": "en-US-AvaNeural",
+      "duration_s": 17.86,
+      "audio_url": "/media/tv/planetary-15s/audio/ideal-language-derivation/en.m4a",
+      "vtt_url": "/media/tv/planetary-15s/captions/ideal-language-derivation/en.vtt",
+      "gate_status": "PASS_FIRST_TRY",
+      "ship_allowed": true,
+      "attempts": 1,
+      "comet_calibrated": 0.988,
+      "labse_cosine": 1,
+      "me5_cosine": 0.97,
+      "backtrans_chrfpp": 100,
+      "backtrans_bleu": 100,
+      "bullets": [
+        "We used to count the building blocks of software. We counted 131.",
+        "That number came from a cutoff we chose. Now we derive the blocks instead.",
+        "Every block must earn its place twice. Fewest pieces. Least energy. Nothing missing."
       ]
     }
   ]

@@ -1,0 +1,160 @@
+{
+  "schema": "openie.lstar.wave2_energy_and_hardware.v1",
+  "track_S14_reversible_and_quantum": {
+    "bennett_pebbling_tradeoff": "Uncomputing intermediate garbage eliminates mandatory k_B T ln 2 erasure heat at the cost of >= 2x reversible step count and O(log T) ancilla space.",
+    "citations": [
+      "Bennett 1973",
+      "Toffoli 1980",
+      "Fredkin & Toffoli 1982",
+      "Deutsch 1985",
+      "ucb-quantum v1.6.0 @ 09e0b85"
+    ],
+    "quantum_qir_alignment": "In ucb-quantum (OpenQASM 3.0 / QIR / Stim DEM), unitary evolution is strictly reversible (phi_4), while Pauli-product measurement (mx..mzy) and reset are the exact physical instances of explicit_priced_erase + settle readout."
+  },
+  "track_S16_three_host_synthesis": {
+    "cross_host_spearman_correlations": {
+      "honest_idl_f7_f10_finding": "Quiet ARM64 cross-check (M5 Max vs M3 Ultra) hits Spearman rho = 1.000 (gross) / 0.9762 (net), and M5 Max vs Framework Ryzen AI Max+ 395 hits rho = 0.900. On the 10-language M3 Ultra vs Ryzen AI Max+ 395 subset, 6 compiled/JIT languages lower this register-resident kernel to nearly identical scalar machine loops (29-44 ms on Ryzen while co-tenant txamd GPU CI ran at load 14.2), empirically confirming IDL-F10 (compiler/runtime lowering dominates syntax on register kernels) while 5-tier runtime ordering holds at rho = 0.900.",
+      "m3_ultra_vs_ryzen_ai_max_395_10_langs_raw_with_cotenant_ci": 0.4061,
+      "m3_ultra_vs_ryzen_ai_max_395_5_runtime_tiers": 0.9,
+      "m5_max_vs_m3_ultra_8_langs_gross_j": 1.0,
+      "m5_max_vs_m3_ultra_8_langs_net_j": 0.9762,
+      "m5_max_vs_ryzen_ai_max_395_5_langs_gross_j": 0.9
+    },
+    "kappa_calibrated_value": 4.0,
+    "kappa_rationale": "At kappa = 4.0 (2 bits of Landauer overpayment), all four structural/state/concurrency/interface primitives (ADT=4.84x geomean, Ref=15.32x, Channel=12.45x, Existential=4.99x) clear the energy admission bar across all three physical hosts, while lexical capability (~1.05x) stays at 0 extra runtime primitives and single-shot CPS (~3.19x geomean) relies on Felleisen non-macro-expressibility.",
+    "primitive_encoding_3host_table": [
+      {
+        "clears_kappa_4_geomean": true,
+        "id": "P1_adt_sum_product",
+        "m3_ultra_rho_gross": 7.221,
+        "m5_max_rho_gross": 3.239,
+        "primitive": "Data: Product / Sum / Recursive ADT",
+        "ryzen_ai_max_395_rho_gross": 4.847,
+        "three_host_geomean_rho": 4.84
+      },
+      {
+        "clears_kappa_4_geomean": false,
+        "id": "P2_effect_handler",
+        "m3_ultra_rho_gross": 2.663,
+        "m5_max_rho_gross": 3.417,
+        "primitive": "Control: Escaping Effect / CPS Frame",
+        "ryzen_ai_max_395_rho_gross": 3.581,
+        "three_host_geomean_rho": 3.194
+      },
+      {
+        "clears_kappa_4_geomean": true,
+        "id": "P3_ref_cell_state",
+        "m3_ultra_rho_gross": 21.614,
+        "m5_max_rho_gross": 14.85,
+        "primitive": "State: Mutable Ref Cell vs Pure State Copy",
+        "ryzen_ai_max_395_rho_gross": 11.208,
+        "three_host_geomean_rho": 15.323
+      },
+      {
+        "clears_kappa_4_geomean": true,
+        "id": "P4_channel_step",
+        "m3_ultra_rho_gross": 11.827,
+        "m5_max_rho_gross": 11.508,
+        "primitive": "Concurrency: Bounded Channel vs Global Scan",
+        "ryzen_ai_max_395_rho_gross": 14.158,
+        "three_host_geomean_rho": 12.444
+      },
+      {
+        "clears_kappa_4_geomean": true,
+        "id": "P5_existential_seal",
+        "m3_ultra_rho_gross": 4.173,
+        "m5_max_rho_gross": 4.744,
+        "primitive": "Interface: Static Existential vs Dynamic Box",
+        "ryzen_ai_max_395_rho_gross": 6.242,
+        "three_host_geomean_rho": 4.981
+      }
+    ]
+  },
+  "track_S3_physics_first_bounds": {
+    "declared_temp_k": 300.0,
+    "horowitz_cmos_reference_est_j": {
+      "dram_lpddr5_64b_access_pj": 1200.0,
+      "dram_to_alu_energy_ratio": 40000.0,
+      "implication_for_l_star": "Pointer-chasing heap encodings (Church closures, boxed existentials, pure state copies) move work from 0.03 pJ ALU registers to 1.1-1,200 pJ cache/DRAM hierarchy, physically explaining why rho_enc >= 4.17x-21.61x across ARM64 and x86_64.",
+      "int32_add_7nm_pj": 0.03,
+      "int32_mul_7nm_pj": 0.2,
+      "sram_8kb_read_7nm_pj": 1.1
+    },
+    "landauer_erasure_floor_j_per_bit": 2.870978885078724e-21,
+    "margolus_levitin_max_ops_per_joule": 6.036760722267447e+33
+  },
+  "track_S4_hardware_and_periodic_stack_265": {
+    "cpu_isas_verified_bit_exact": 11,
+    "l_star_native_silicon_mapping": [
+      {
+        "isa_support": "11/11 ISAs native (CMP+B.cond / BEQ / MUX)",
+        "periodic_stack_status": "Silicon-backed (Boolean/Control)",
+        "primitive": "guarded_choice"
+      },
+      {
+        "isa_support": "11/11 ISAs native (PC branch + timer/event IRQ)",
+        "periodic_stack_status": "Silicon-backed (Automata/Stream)",
+        "primitive": "reactive_time_loop"
+      },
+      {
+        "isa_support": "0/11 native multi-shot stack frames (emulated via SP/FP swap or state machine)",
+        "periodic_stack_status": "Hardware gap (#232 opportunity: shadow continuation register file)",
+        "primitive": "effect_handler_delimited"
+      },
+      {
+        "isa_support": "11/11 ISAs call/ret + closure pointer",
+        "periodic_stack_status": "Silicon-backed (Call/Closure)",
+        "primitive": "lambda_abstraction"
+      },
+      {
+        "isa_support": "Struct offsets native; tagged-union dispatch lacks hardware tag-switch on 9/11 ISAs",
+        "periodic_stack_status": "Partial hardware gap (tagged-sum dispatch LUT)",
+        "primitive": "algebraic_product_sum_recursive"
+      },
+      {
+        "isa_support": "11/11 ISAs native load/store + atomic CAS",
+        "periodic_stack_status": "Silicon-backed (SRAM/Register)",
+        "primitive": "reference_cell_explicit_state"
+      },
+      {
+        "isa_support": "Multi-core + SIMD/RVV/SVE2 + spatial CGRA/FPGA",
+        "periodic_stack_status": "Silicon-backed (Spatial/SIMD)",
+        "primitive": "parallel_composition"
+      },
+      {
+        "isa_support": "MMIO/DMA rings; native hardware FIFO channels only on spatial/FPGA fabrics",
+        "periodic_stack_status": "Partial hardware gap (architectural register-level FIFO channels)",
+        "primitive": "channel_interaction"
+      },
+      {
+        "isa_support": "0/11 mainstream ISAs (CHERI capability pointers & seL4 CapDL enforce in microkernel/MMU)",
+        "periodic_stack_status": "Hardware gap on commodity x86/ARM64 (CHERI/VAULT16 opportunity)",
+        "primitive": "capability_authority_discipline"
+      },
+      {
+        "isa_support": "Zero-cost compile-time erasure",
+        "periodic_stack_status": "Compile-time invariant (0 runtime J)",
+        "primitive": "abstract_existential_type"
+      },
+      {
+        "isa_support": "Zero-cost compile-time proof erasure + waiOS passive hardware bounds gates",
+        "periodic_stack_status": "Hardware gap for inline runtime monitor LUTs (SETTLE/VERIFY)",
+        "primitive": "refinement_or_proposition_type"
+      }
+    ],
+    "liquid_silicon_fabrics_verified": 14,
+    "periodic_stack_canonical": {
+      "families": 34,
+      "hardware_gaps": 232,
+      "primitives": 265,
+      "silicon_or_isa_backed": 33,
+      "tensor_cells_34x4x4": 544
+    }
+  },
+  "tracks_included": [
+    "S3",
+    "S4",
+    "S14",
+    "S16"
+  ]
+}

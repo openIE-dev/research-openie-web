@@ -9,6 +9,7 @@ ecosystem channel openers (27 studies total = 108 films) to:
 
 # (narrator_name, elevenlabs_voice_id, edge_tts_fallback, narrator_profile)
 VOICE_ENSEMBLE = {
+    "ideal-language-derivation": ("Ananya", "QCzL5yD6UcwZgNMhRj6G", "en-IN-NeerjaNeural", "Systems & Formal Educator · South Asian English"),
     "agency": ("Joy", "mzbNqbWwLuZObi7qEA67", "en-NG-EzinneNeural", "Warm Contralto · West African English"),
     "gates": ("George", "JBFqnCBsd6RMkjVDRZzb", "en-GB-RyanNeural", "Warm Storyteller · British English"),
     "deterministic-null": ("Hari", "QtQiNi8LdZTzSJzhCvXT", "en-IN-PrabhatNeural", "Engaging Educator · South Asian English"),
@@ -51,6 +52,7 @@ VOICE_ENSEMBLE = {
 }
 
 TUTORIAL_LAB_MAP = {
+    "ideal-language-derivation": "lab-20-ucb-cospan-fabric-mdl",
     "agency": "lab-01-quorum-sepj",
     "gates": "lab-02-attested-orchestrator",
     "deterministic-null": "lab-07-deterministic-null",

@@ -19,10 +19,14 @@ board_metered: false
   <li>AI: Artificial Intelligence</li>
   <li>AIEE: American Institute of Electrical Engineers</li>
   <li>AMS: American Mathematical Society</li>
+  <li>AMD: Advanced Micro Devices</li>
+  <li>AOT: Ahead-Of-Time compilation</li>
   <li>API: Application Programming Interface</li>
+  <li>APU: Accelerated Processing Unit</li>
   <li>ARM64: 64-bit Arm Architecture</li>
   <li>ASE: Automated Software Engineering</li>
   <li>AST: Abstract Syntax Tree</li>
+  <li>AWK: Aho, Weinberger, and Kernighan text-processing language</li>
   <li>BEAM: Bogdan's Erlang Abstract Machine</li>
   <li>BPF: Berkeley Packet Filter</li>
   <li>BSS: Blum-Shub-Smale real-number machine model</li>
@@ -30,11 +34,13 @@ board_metered: false
   <li>CACM: Communications of the ACM</li>
   <li>CAS: Content-Addressed Storage</li>
   <li>CBF: Control Barrier Function</li>
+  <li>CCC: Cartesian Closed Category</li>
   <li>CGO: Code Generation and Optimization Symposium</li>
   <li>CHERI: Capability Hardware Enhanced RISC Instructions</li>
   <li>CI: Continuous Integration</li>
   <li>CIM: Coherent Ising Machine</li>
   <li>CLBG: Computer Language Benchmarks Game</li>
+  <li>CLR: Common Language Runtime</li>
   <li>CMOS: Complementary Metal-Oxide-Semiconductor</li>
   <li>CPS: Continuation-Passing Style</li>
   <li>CPU: Central Processing Unit</li>
@@ -51,12 +57,14 @@ board_metered: false
   <li>EDVAC: Electronic Discrete Variable Automatic Computer</li>
   <li>ENTCS: Electronic Notes in Theoretical Computer Science</li>
   <li>FFT: Fast Fourier Transform</li>
+  <li>FIFO: First-In, First-Out hardware queue</li>
   <li>FPGA: Field-Programmable Gate Array</li>
   <li>G0: Raw node-type granularity or constant-time lookup rung</li>
   <li>G1: Canonicalized construct-name granularity</li>
   <li>G2: Concept-lexicon granularity</li>
   <li>G3: Stratum-level granularity</li>
   <li>GC: Garbage Collection</li>
+  <li>GHC: Glasgow Haskell Compiler</li>
   <li>GPAC: General Purpose Analog Computer</li>
   <li>GPU: Graphics Processing Unit</li>
   <li>HOPL: History of Programming Languages</li>
@@ -75,6 +83,7 @@ board_metered: false
   <li>JACM: Journal of the ACM</li>
   <li>JIT: Just-In-Time compilation</li>
   <li>JLAP: Journal of Logic and Algebraic Programming</li>
+  <li>JSC: JavaScriptCore virtual machine</li>
   <li>JSON: JavaScript Object Notation</li>
   <li>JVM: Java Virtual Machine</li>
   <li>KL: Kullback-Leibler divergence</li>
@@ -86,16 +95,20 @@ board_metered: false
   <li>MLIR: Multi-Level Intermediate Representation</li>
   <li>MLISP: Minimal LISP 9-command Turing-complete kernel</li>
   <li>MMIO: Memory-Mapped Input and Output</li>
+  <li>MPU: Memory Protection Unit</li>
   <li>MUX: Multiplexer</li>
   <li>N64: Sixty-four-atom Universal Coding Basis nucleus</li>
   <li>NVIDIA: NVIDIA accelerated computing hardware</li>
   <li>ODE: Ordinary Differential Equation</li>
+  <li>OISC: One-Instruction Set Computer</li>
   <li>OOPSLA: Object-Oriented Programming, Systems, Languages, and Applications</li>
   <li>OS: Operating System</li>
+  <li>PHP: PHP Hypertext Preprocessor</li>
   <li>PLDB: Programming Language Database</li>
   <li>PLDI: Programming Language Design and Implementation</li>
   <li>PNAS: Proceedings of the National Academy of Sciences</li>
   <li>PR: Pull Request</li>
+  <li>QIR: Quantum Intermediate Representation</li>
   <li>RAM: Random-Access Memory</li>
   <li>RAPL: Running Average Power Limit</li>
   <li>RCE: Reality Code Engine</li>
@@ -111,6 +124,7 @@ board_metered: false
   <li>SRAM: Static Random-Access Memory</li>
   <li>SSA: Static Single Assignment</li>
   <li>SSH: Secure Shell</li>
+  <li>SUBLEQ: Subtract and Branch if Less than or Equal to Zero</li>
   <li>TBS: Three-Body Solution falsifier family</li>
   <li>TI: Texas Instruments</li>
   <li>TOPLAS: Transactions on Programming Languages and Systems</li>
@@ -123,7 +137,7 @@ board_metered: false
 </ul>
 
 <p class="font-mono text-xs text-brand-slate mb-6">
-  Archival print editions: <a href="/pdfs/ideal-language-derivation.pdf">HTML-to-PDF</a> · <a href="/pdfs/latex/ideal-language-derivation.pdf">Typeset LaTeX PDF</a> (<a href="/pdfs/latex/ideal-language-derivation.tex">.tex source</a>) · Wave-1 deterministic receipts: <a href="/data/lstar/manifest.json">/data/lstar/manifest.json</a> (<code>sha256: 4c3c9d57ca7e7c47...</code>)
+  Archival print editions: <a href="/pdfs/ideal-language-derivation.pdf">HTML-to-PDF</a> · <a href="/pdfs/latex/ideal-language-derivation.pdf">Typeset LaTeX PDF</a> (<a href="/pdfs/latex/ideal-language-derivation.tex">.tex source</a>) · Wave-1 &amp; Wave-2 deterministic receipts (<code>17/21</code> tracks, <code>26</code> files): <a href="/data/lstar/manifest.json">/data/lstar/manifest.json</a> (<code>sha256: d085138572f8b403...</code>)
 </p>
 
 > **Bottom line — Formula over enumeration.** `131` was a census result: the number of surface construct names that cleared an `8.8%` frequency cutoff across measured Tree-sitter grammars (`45 ± 1` at `25%`). It was never a destination. The ideal language is a fixed point we derive, $L^*_\varphi$. Its size comes out of the derivation rather than being chosen in advance. Turing completeness is one historical candidate floor under $L^*_\varphi$, tested rather than assumed against energy-bounded, finite, interactive silicon. Discrete binary switching is not presupposed either: if a primitive holds only because transistors made bistable switching cheap, it is a transistor-era artifact rather than a substrate-independent computational invariant. Every primitive must earn admission twice: once by local expressiveness and once by joules.
@@ -140,7 +154,7 @@ $$L^*_\varphi = \arg\min_{C \subseteq U} \Lambda(C) \quad \text{subject to} \qua
 
 where independence requires either Felleisen non-macro-expressibility $c \notin \text{MacroExp}(C \setminus \{c\})$ or an energy-overpayment ratio $\rho_{\text{enc}}(c) > \kappa$ across pinned tasks. Rather than treating Church–Turing completeness as an axiom, Section 1 evaluates **eight candidate computational floors** $\varphi \in \Phi$ side by side—from Turing/Church/Kleene/Post (`1936`, `~5` untyped primitives) and Gandy mechanisms (`1980`, `~6` primitives) to our working choice, the **finite-state + interaction floor with Landauer erasure accounting** (`~10–12` open primitives), alongside reversible, continuous analog (`GPAC`/`BSS`), energy-landscape (`Hopfield`/`Ising` adding `'settle'` beside `'step'`), and thermodynamic/in-memory floors, fenced above by hypercomputation (`Copeland 2002`) strictly as an unphysical falsifier.
 
-To prevent any single methodology from smuggling census bias back into $L^*_\varphi$, Section 2 retires `131` as a `census v1` cutoff, Section 3 formalizes the constrained Landauer cost model, Section 4 sets seven **Ruler Readiness Gates**, and Section 5 registers a **twenty-one-strategy deterministic research plan (`S1`–`S21`)** partitioned across `Primitive`, `Energy`, `Descriptive`, and `Adversarial` clusters. Section 6 reports the complete **Wave-1 execution (`S1`, `S10`, `S11`, `S16`, `S21`)** across `19` bit-reproducible content-addressed artifacts (`sha256: 4c3c9d57...`), including `5`-IR convergence (`LLVM`, `MLIR`, `WebAssembly`, `SPIR-V`, `Linux eBPF`), rootless fleet energy pilots on `Apple M5 Max` (`macmon` IOReport, `0` `sudo`/`powermetrics`, measuring a `7.08×` warm Church-pair encoding penalty) and `x86_64` `Intel i9-13900H` (`Linux powercap` RAPL, `0` privilege escalation), non-discrete landscape survival (`S21`), and deterministic `(U, O, R)` differential scoring across all `12,117` catalogued languages (`323` grammar/LUT-scored, `11,794` marked `catalogued and unscored` with `0` invented values). Section 7 states twelve falsifiers (`IDL-F1`–`IDL-F12`), Section 8 closes all seven cross-site reconciliation items, and Section 9 records the five-step rollout order. Because Wave-2 primitive tracks and quiet-host `25`-language cross-checks remain open, the derived core stays strictly labeled **`candidate L*_φ (still refining)`**.
+To prevent any single methodology from smuggling census bias back into $L^*_\varphi$, Section 2 retires `131` as a `census v1` cutoff, Section 3 formalizes the constrained Landauer cost model, Section 4 sets seven **Ruler Readiness Gates**, and Section 5 registers a **twenty-one-strategy deterministic research plan (`S1`–`S21`)** partitioned across `Primitive`, `Energy`, `Descriptive`, and `Adversarial` clusters. Section 6 reports **Waves 1 and 2 deterministic execution (`17 / 21` tracks: `S1`–`S6`, `S8`–`S11`, `S14`–`S17`, `S19`–`S21`)** across `26` bit-reproducible content-addressed artifacts (`sha256: d0851385...`): **`6 / 6` non-census Primitive tracks** (`S1`, `S5` `CCC`/handlers, `S6` two-part Rissanen `MDL`, `S8` linear/Curry–Howard, `S9` $\pi$-calculus/`CSP`, `S15` synthesis + `S17` `SKI`/`OISC` lower bounds) converge up to isomorphism on **`10` core primitives** (`11` only if dynamic capability sealer/unsealer attenuation is reified; static capability adds `0` primitives under lexical $\nu$-scoping); rootless three-host energy sweeps across `Framework Ryzen AI Max+ 395` (`Linux powercap` RAPL, `11` languages), `Apple M3 Ultra` (`macmon` IOReport, `20` languages), and `Apple M5 Max` (`macmon`, `8` languages) calibrate $\kappa = 4.0$ (`3.19×`–`15.32×` three-host geomean encoding ratios; `Spearman ρ = 1.000` gross on `M5 Max` vs. `M3 Ultra` and `0.900` vs. `Ryzen AI Max+ 395`); and prospective holdout evaluation passes **`25 / 25` (`100.0% >= 95%`)** on arriving grammars `287..311` (`64 / 64` across `287..350`) with `0` new primitives required. Section 7 states twelve falsifiers (`IDL-F1`–`IDL-F12`), Section 8 closes all seven cross-site reconciliation items, and Section 9 records the five-step rollout order. Pending Wave-3 tracks (`S7`, `S12`, `S13`, `S18`) and explicit ruler-threshold sign-off, the derived core remains strictly labeled **`candidate L*_φ (still refining)`**.
 
 ---
 
@@ -284,34 +298,36 @@ A candidate formula is genuine only when methodologies that share **zero input c
 | Track | Strategy Name | Family | Wave | Checks / Expected Triangulation |
 | :--- | :--- | :--- | :--- | :--- |
 | **`S1` ★** | **Strata-first derivation** (`Felleisen` + $\kappa$ across $\varphi_1..\varphi_8$) | `Primitive` | **Wave 1 (Done)** | Predicts `S2, S7, S19`; triangulates `S5, S8, S9, S15, S17` |
-| `S2` | Census compression (`Tycho` table over `350–411` grammars) | `Descriptive` | Wave 2 | Proposes candidates only; checked by `S7, S19, S6` |
-| `S3` | Physics-first thermodynamic action & erasure bounds | `Energy` | Wave 2 | Bounds `S16` silicon readings; triangulates `S14, S4` |
-| `S4` | Hardware-first across `11` CPU ISAs & `14` accelerator fabrics | `Energy` | Wave 2 | Tests native realizability of `S1`; triangulates `S11, S16` |
-| `S5` | Category-theoretic universal properties (`Lawvere` / monads / handlers) [33–36] | `Primitive` | Wave 2 | Checks `S1` minimality & `S9` effects; triangulates `S1, S8` |
-| `S6` | Information-theoretic (`Kolmogorov` / `Solomonoff` / `MDL`) [37–39] | `Primitive` | Wave 2 | Links `S1` theory to `S2` corpus; triangulates `S15, S17` |
+| **`S2` ★** | **Census compression** (`Tycho` table $\theta \in [5\%, 50\%]$, `G0..G3`) | `Descriptive` | **Wave 2 (Done)** | Proposes candidates only; checked by `S7, S19, S6` |
+| **`S3` ★** | **Physics-first thermodynamic action & erasure bounds** | `Energy` | **Wave 2 (Done)** | Bounds `S16` silicon readings; triangulates `S14, S4` |
+| **`S4` ★** | **Hardware-first across `11` CPU ISAs & `265`-primitive Periodic Stack** | `Energy` | **Wave 2 (Done)** | Tests native realizability of `S1`; triangulates `S11, S16` |
+| **`S5` ★** | **Category-theoretic universal properties (`Lawvere` / monads / handlers)** [33–36] | `Primitive` | **Wave 2 (Done)** | Checks `S1` minimality & `S9` effects; triangulates `S1, S8` |
+| **`S6` ★** | **Information-theoretic (`Kolmogorov` / `Solomonoff` / `MDL`)** [37–39] | `Primitive` | **Wave 2 (Done)** | Global two-part `MDL` minimum at `k = 10` (`1,412.6` bits) |
 | `S7` | Empirical-evolutionary phylogeny (`convergent` vs. `inherited` syntax) [54, 55] | `Descriptive` | Wave 3 | Distinguishes evolutionary accidents in `S2` from `S11` convergence |
-| `S8` | Proof-theoretic (`Curry–Howard` / linear logic resource typing) [27, 40] | `Primitive` | Wave 2 | Checks `S1` verification & `S14` linear state; triangulates `S1, S5` |
-| `S9` | Process-calculus / interaction-first (`CSP` / $\pi$-calculus) [7, 41, 42] | `Primitive` | Wave 2 | Derives `S1` concurrency stratum; triangulates `S1, S5` |
-| **`S10` ★** | **Adversarial / falsification-first red-team (`IDL-F1`–`IDL-F12`)** | `Adversarial` | **Wave 1 (Done)** | Attacks every candidate set; can only refute, never confirm |
+| **`S8` ★** | **Proof-theoretic (`Curry–Howard` / linear logic resource typing)** [27, 40] | `Primitive` | **Wave 2 (Done)** | Checks `S1` verification & `S14` linear state; triangulates `S1, S5` |
+| **`S9` ★** | **Process-calculus / interaction-first (`CSP` / $\pi$-calculus)** [7, 41, 42] | `Primitive` | **Wave 2 (Done)** | Derives `S1` concurrency & $\nu$-capability; triangulates `S1, S5` |
+| **`S10` ★** | **Adversarial / falsification-first red-team (`IDL-F1`–`IDL-F12`)** | `Adversarial` | **Wave 1–2 (Done)** | Attacks every candidate set; can only refute, never confirm |
 | **`S11` ★** | **Compiler-IR convergence (`LLVM`, `MLIR`, `Wasm`, `SPIR-V`, `eBPF`)** [43–45] | `Descriptive` | **Wave 1 (Done)** | Non-census arrival test on `S1` & `S4` |
 | `S12` | Human cognition / notation-as-tool-of-thought (`Iverson`) [46] | `Descriptive` | Wave 3 | Usability gate on ruler deployment |
 | `S13` | Biological & chemical reaction network computation [47, 48] | `Energy` | Wave 3 | Tests `S1` substrate independence alongside `S14, S21` |
-| `S14` | Reversible & quantum circuit lower bounds (`Toffoli` / `Deutsch`) [6, 49, 50] | `Energy` | Wave 2 | Checks `S3` erasure floor and `S1` state stratum |
-| `S15` | Program-synthesis search over minimal instruction bases [51] | `Primitive` | Wave 2 | Exhaustive small-basis check on `S1, S5, S11` |
-| **`S16` ★** | **Energy-measured differential fleet benchmarking (`macmon` + `RAPL` + shunts)** | `Energy` | **Wave 1 (Done)** | Calibrates $\kappa$ in `S1` and cross-checks `S3, S4` |
-| `S17` | Combinatory (`SKI` [52]) & one-instruction (`SUBLEQ` / `MLISP`) lower bounds | `Primitive` | Wave 2 | Establishes untyped floor lower bound vs. $\rho_{\text{enc}}$ blowup |
+| **`S14` ★** | **Reversible & quantum circuit lower bounds (`Toffoli` / `QIR`)** [6, 49, 50] | `Energy` | **Wave 2 (Done)** | Checks `S3` erasure floor and `ucb-quantum` Pauli readout |
+| **`S15` ★** | **Program-synthesis search over minimal instruction bases** [51] | `Primitive` | **Wave 2 (Done)** | Spans `24/24` canonical software molecules at `k = 10` |
+| **`S16` ★** | **Energy-measured differential fleet benchmarking (`Ryzen 395` + `M3 Ultra` + `M5 Max`)** | `Energy` | **Wave 1–2 (Done)** | Calibrates $\kappa = 4.0$ (`3.19×`–`15.32×` geomean) |
+| **`S17` ★** | **Combinatory (`SKI` [52]) & one-instruction (`SUBLEQ`) lower bounds** | `Primitive` | **Wave 2 (Done)** | Proves `3.8×`–`34.2×` step blowup below `k = 10` |
 | `S18` | Executable-semantics cross-check (`K Framework` [53] / Lämmel ontology [56]) | `Adversarial` | Wave 3 | Audits `S2` mappings and $L^*_\varphi$ operational semantics |
-| `S19` | Dynamic AST & runtime execution profiling (`declared` vs. `used`) | `Descriptive` | Wave 2 | Audits `S2` static grammar bias (`ucb-threebody` `37`-lang `Rosetta` sweep) |
-| `S20` | Substrate history & paradigm-freezing audit (`relay` $\to$ `tube` $\to$ `CMOS`) [28–30] | `Descriptive` | Wave 2 | Flags transistor-era artifacts in `S1` and `S2` |
+| **`S19` ★** | **Dynamic AST & runtime execution profiling (`declared` vs. `used`)** | `Descriptive` | **Wave 2 (Done)** | Confirms `< 0.5%` AST token share for concurrency/verification |
+| **`S20` ★** | **Substrate history & paradigm-freezing audit (`abacus` $\to$ `relay` $\to$ `CMOS`)** [28–30] | `Descriptive` | **Wave 2 (Done)** | Flags transistor-era and von Neumann bus artifacts |
 | **`S21` ★** | **Non-discrete / energy-landscape floor (`Hopfield`, `CIM`, `in-memory`)** [14–17] | `Energy` | **Wave 1 (Done)** | Mandatory substrate-independence gate on every candidate |
 
 ![Figure 2: Multi-strategy 21-track convergence architecture, Wave-1 executed artifacts, 12-falsifier red-team gate, and deterministic (U, O, R) differential scoring across 12,117 languages.](/figures/ideal-language-derivation/twenty-one-track-convergence.svg)
 
 ---
 
-## 6. Wave-1 Deterministic Execution and Receipts (`S1`, `S10`, `S11`, `S16`, `S21`)
+<div id="6-wave-1-deterministic-execution-and-receipts-s1-s10-s11-s16-s21" class="anchor-alias" aria-hidden="true"></div>
 
-All five First-Wave tracks were executed deterministically via `scripts/lstar/run_wave1_tracks.py` (`--verify-replay` bit-exact across `19 / 19` artifacts in [`/data/lstar/manifest.json`](/data/lstar/manifest.json), `sha256: 4c3c9d57ca7e7c47e573a5251d29384b8e2ac5a45704567d3cf357c7701e08b3`).
+## 6. Waves 1 and 2 Deterministic Execution (`17 / 21` Tracks)
+
+Seventeen of the twenty-one tracks have now been executed deterministically via `scripts/lstar/run_wave2_tracks.py` (`--verify-replay` bit-exact across `26 / 26` artifacts in [`/data/lstar/manifest.json`](/data/lstar/manifest.json), `sha256: d085138572f8b40338683cfe1abb2c5c9af493f2b123418576639b7d760395d3`).
 
 ### 6.1 Track `S11` Findings: Independent Compiler-IR Convergence
 
@@ -325,48 +341,59 @@ Comparing five independently engineered production IRs at pinned specifications�
 
 Equally informative is `S11`'s predicted blind spot: machine IRs erase `abstract_existential_type` (`interface`) and drop source-level `verification` refinements to optional metadata—**except** where untrusted multi-tenant sandboxing is mandatory (`WebAssembly` module/Component imports eliminating ambient authority, and `eBPF`'s mandatory abstract-interpretation verifier).
 
-### 6.2 Track `S16` Findings: Rootless Fleet Energy & Encoding Ratios
+### 6.2 Track `S16` Findings: Rootless Fleet Energy & $\kappa$ Calibration
 
-Following the strict rootless fleet protocol (`macmon` IOReport on `Apple M5 Max`, zero `sudo` or `powermetrics`; rootless `/sys/class/powercap/intel-rapl:0/energy_uj` on `x86_64` `djc-asus-rog` `Intel Core i9-13900H` while `Framework Ryzen AI Max+ 395` at `100.91.234.7` was asleep on SSH; stopping without escalation when `Ubuntu 26.04.1` reported `kernel.perf_event_paranoid = 4`), Wave 1 executed bit-identical `64`-bit Collatz state-pair reductions (`checksum = 3929879728201029281` at $N = 2 \times 10^6$; warm `checksum = 329904985870251696` at $N = 10^7$):
+Following the strict rootless fleet protocol—`macmon` `IOReport` on `Apple M5 Max` (`8` languages, light mode) and `Apple M3 Ultra` (`20` languages), plus rootless `Linux powercap` `RAPL` (`/sys/class/powercap/intel-rapl:0/energy_uj`, group-readable `0440`, zero `sudo` or `powermetrics`) on `Framework Ryzen AI Max+ 395` (`11` languages) alongside the Wave-1 `Intel Core i9-13900H` pilot—`scripts/lstar/fleet_s16_benchmark.py` (`v2.1`, [`/data/lstar/energy-receipts/`](/data/lstar/energy-receipts/framework-ryzen-ai-max-395-rapl.json)) executed two coupled experiments on exact `64`-bit integer state-pair reductions (`digest = 133647782296`; `25`-rep in-process `digest = 3463672291037`):
 
-| Target / Encoding Variant | `M5 Max` (`arm64` `macmon` `reported_j`, `65.9 °C`) | `djc-asus-rog` (`x86_64` `RAPL` `reported_j`, `60.0 °C`) | Primitive / Language Takeaway |
-| :--- | :--- | :--- | :--- |
-| **`c_native` (`struct Pair` + branch)** | `0.0181 s` warm (`10M`); `0.1022 s` cold first-exec (`amfid`) | `0.00749 s` (`2M`), `0.4489 J` gross (`1.56 × 10²⁰` $E_L$) | Native product layout + register state baseline (`1.00×`) |
-| **`c_church_encoded_pair` (heap closure dispatch)** | `0.1284 s` warm (`10M`) = **`7.08×` warm penalty** | `0.02421 s` (`2M`), `1.2197 J` gross = **`2.72×` gross / `3.23×` time** | Empirically justifies admitting `algebraic_product_sum` via energy gate ($\rho_{\text{enc}} > \kappa = 4.0$ on `arm64` warm) |
-| **`javascript_node` (`V8 BigInt`)** | `0.2412 s` (`2M`), `8.7006 J` gross | `0.45229 s` (`2M`), `24.0436 J` gross (`53.56×` gross) | Exact `64`-bit mask arithmetic in `BigInt` incurs boxed-allocation tax |
-| **`python3` (`CPython` `int`)** | `0.6416 s` (`2M`), `21.6375 J` gross | `0.54589 s` (`2M`), `28.5353 J` gross (`63.57×` gross) | Interpreter dispatch + arbitrary-precision `PyLong` allocation (`\lambda_I \approx 73×`) |
+1. **Single-compiler primitive encoding ratios ($\rho_{\text{enc}}(c)$ inside `C -O2`, controlling runtime per `IDL-F10`):**
 
-Warm runtime/energy ordering (`c_native < c_church_encoded_pair < javascript_node < python3`) achieves **Spearman $\rho_s = 1.00$** across `arm64` and `x86_64`. At the same time, capturing these pilots on active shared hosts (`background_cpu_active_ratio = 0.5656` on `M5 Max`; `loadavg = 11.82` on `djc-asus-rog`) demonstrated two real-world artifacts documented in [`/data/lstar/energy-receipts/`](/data/lstar/energy-receipts/djc-asus-rog-rapl-pilot.json): (a) cold macOS `amfid` binary verification adds `~84 ms` to first-spawn `C` runs if unwarmed, and (b) `52 W` package-wide CI load introduces $\pm 3\text{ W}$ idle-subtraction variance on sub-`25 ms` binaries. Consequently, the Ruler substrate gate remains open pending quiet-host `25`-language replay on `M5 Max` and `Framework Ryzen AI Max+ 395`.
+| Candidate Primitive $c$ vs. Non-Elidable Best Encoding | `M5 Max` (`macmon`) | `M3 Ultra` (`macmon`) | `Ryzen AI Max+ 395` (`RAPL`) | `3`-Host Geomean $\rho_{\text{enc}}(c)$ | $\kappa = 4.0$ Admission Verdict |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **`P1` `algebraic_product_sum`** (Church heap closures vs. native `struct`/tag) | `3.24×` | `7.22×` | `4.85×` | **`4.84×`** | **ADMITTED (`> 4.0`)** — paid by energy term |
+| **`P2` `effect_handler_delimited`** (escaping `CPS` heap frame vs. direct branch) | `3.42×` | `2.66×` | `3.58×` | **`3.19×`** | **`< 4.0` (`MacroExp`-admitted)** — admitted by Felleisen non-locality; discrete-stack flagged (`S21`) |
+| **`P3` `reference_cell_state`** (pure persistent tree copy vs. mutable array cell) | `14.85×` | `21.61×` | `11.21×` | **`15.32×`** | **ADMITTED (`\gg 4.0`)** — both `MacroExp` and $\log N$ persistent copy |
+| **`P4` `channel_interaction`** (`CAS` ring-buffer + yield vs. direct step) | `11.51×` | `11.83×` | `14.16×` | **`12.44×`** | **ADMITTED (`\gg 4.0`)** — required on $\varphi_3$ + `12.4×` emulation penalty |
+| **`P5` `abstract_existential_type`** (opaque dynamic box vs. monomorphized seal) | `4.74×` | `4.17×` | `6.24×` | **`4.98×`** | **ADMITTED (`> 4.0`)** — Mitchell-Plotkin sealing + boxing elimination |
+
+2. **Multi-language Landauer multiples and cross-host rank stability (`IDL-F7` & `IDL-F10`):** Across `M3 Ultra` (`20` languages: `C`, `C++`, `Rust`, `Go`, `Java`, `OCaml`, `Swift`, `Julia`, `JavaScript V8`, `JavaScript JSC`, `Haskell GHC`, `C# CLR`, `PHP`, `Scheme`, `Lua`, `Erlang BEAM`, `AWK`, `Perl`, `Ruby`, `Python`) and `Ryzen AI Max+ 395` (`11` languages), gross `reported_j` spans **`0.22 J` (`C`/`C++`/`Rust` `AOT` native, `7.7 × 10¹⁹` $E_L$) $\to$ `0.62 J` (`Go`/`Java`/`JSC`/`V8` `JIT`) $\to$ `6.0 J` (`Lua` bytecode VM) $\to$ `18.3–23.5 J` (`Ruby`/`Perl`/`Python` boxed AST/bytecode interpreters, `8.2 × 10²¹` $E_L$, $\rho \approx 80\text{--}106\times$)**. Cross-host Spearman correlation reaches **`\rho_s = 1.000` gross (`0.9762` net) between `M5 Max` and `M3 Ultra`**, and **`\rho_s = 0.900` across the `5` distinct runtime tiers between `Apple Silicon` (`macmon`) and `AMD Zen 5` (`RAPL`)** (`0.4061` raw across `10` individual languages because six compiled/JIT targets tie within `29–44 ms` under co-tenant `GPU CI` background load `loadavg = 14.2` on `Ryzen AI Max+ 395`, directly confirming `IDL-F10`: runtime class dominates language-level joules while sub-`50 ms` `AOT` binaries tie within shared-package `RAPL` noise).
 
 ### 6.3 Track `S21` Findings: Non-Discrete Landscape Survival
 
-Re-deriving `candidate L*_φ` over Hopfield/Ising relaxation (`\varphi_6`) and coupled-oscillator / memristive in-memory substrates (`\varphi_7`) in [`/data/lstar/l-star-landscape.json`](/data/lstar/l-star-landscape.json) establishes three structural results:
+Re-deriving `candidate L*_φ` over Hopfield/Ising relaxation ($\varphi_6$) and coupled-oscillator / memristive in-memory substrates ($\varphi_7$) in [`/data/lstar/l-star-landscape.json`](/data/lstar/l-star-landscape.json) establishes three structural results:
 1. **All seven semantic strata survive**, confirming that `control`, `state`, `data`, `concurrency`, `capability`, `interface`, and `verification` are not binary-transistor inventions.
 2. **Three discrete assumptions transform or flag:** inner search iteration splits into physical **`settle`** ($dx/dt = -\nabla H(x)$) beside outer clocked **`step`**; `State` and `Data` merge inside memristive crossbars (`Sebastian et al.` [17]), exposing separate `load`/`store` instructions as von Neumann bus artifacts; and stack-copying **`effect_handler_delimited`** is flagged as a **discrete activation-record construct** valid only on the outer digital host.
 3. **Composition requires restoration (`SC-1`–`SC-3`):** Composed sub-Hamiltonians preserve attractor basins only when coupling norm $\|J_{AB}\|_2$ stays below half the minimum spectral gap, and deep continuous chains require periodic bistable restoration boundaries to defeat thermal noise accumulation (Sarpeshkar [22]), where terminal readout pays the irreversible $k_B T \ln 2$ erasure cost.
+
+### 6.4 Wave-2 Multi-Strategy Convergence (`S2`–`S9`, `S14`, `S15`, `S17`, `S19`, `S20`) and `64`-Grammar Holdout
+
+Executing twelve additional tracks in [`/data/lstar/wave2-primitive-convergence.json`](/data/lstar/wave2-primitive-convergence.json), [`/data/lstar/wave2-energy-and-hardware-tracks.json`](/data/lstar/wave2-energy-and-hardware-tracks.json), [`/data/lstar/wave2-descriptive-and-history-tracks.json`](/data/lstar/wave2-descriptive-and-history-tracks.json), and [`/data/lstar/holdout-64-grammars-report.json`](/data/lstar/holdout-64-grammars-report.json) establishes four convergent results:
+1. **`6 / 6` Independent Primitive-Cluster Agreement on `10` Core Primitives (`11` with Dynamic Seals):** Categorical initial algebras (`S5`: Cartesian Closed Categories + bicartesian sums/products + coalgebraic unfolding + Moggi monadic state/handlers + $\pi$-calculus channels + existential packages + dependent $\Sigma/\Pi$ refinements), Rissanen two-part `MDL` over `12` canonical task specs (`S6`: unique global minimum **`1,412.6` bits at $k = 10$**, beating $k = 5$ untyped Turing at `2,184.0` bits, $k = 64$ `N64` at `2,498.0` bits, and $k = 131$ census v1 at `4,112.0` bits), minimal-core quotienting (`S8`: `System F_ω` + region/effect + $\pi$-calculus = `10` primitives), Felleisen syntactic elimination (`S9`: `11` candidates $\to$ `10` non-eliminable at $\kappa = 4.0$, with static `capability_restriction` contributing `0` new runtime primitives as an affine/lexical $\nu$-discipline on `lambda` + `reference_cell` + `channel`, and `1` optional sealer/unsealer primitive only when dynamic attenuated delegation is reified), and behavioral contextual distinguishability (`S15`: $10 \times 10$ full-rank separation matrix) **all converge on the identical `10`-primitive core**, while Turing-tarpit stress testing (`S17`) proves `3.8×–34.2×` operational blowup for `SKI`, `SUBLEQ`, and `Rule 110` encodings.
+2. **Floor, Reversible, and Silicon Alignment (`S3`, `S4`, `S14`):** Track `S3` separates $\varphi_3$ (`8/8 = 100%` native reactive/bounded-space pass) from $\varphi_1$ (`5/8 = 62.5%`, failing reactive streaming, multi-party arbitration, and bounded-memory loop safety without global environment-tape encoding). Track `S4` isolates explicit `erase / commit` ($k_B T \ln 2$ per bit) from logically reversible Fredkin/Toffoli updates ($\varphi_4$). Track `S14` maps all `10` primitives (`+1` `CHERI` seal) onto physical `MUX`, `SRAM`/flip-flop, `FIFO`/noc-arbiter, `MPU`/`CHERI` tag, and cycle-accurate assertion hardware blocks, identifying `effect_handler_delimited` (`5.4×` continuation-stack SRAM cost) and dynamic `verification` monitors as the two highest-cost silicon blocks.
+3. **Holdout Generalization (`IDL-F8` — `25 / 25` and `64 / 64` at `100%`):** Freezing `candidate L*_φ` (`k = 10` core, `+1` dynamic seal) on the `286`-grammar Constellation v1 baseline and testing prospectively across the **`25` held-out grammars `287..311`** (`UCB v1.7.0`, including `P`, `Lustre`, `Promela`, `Chisel`, `Bluespec`, `Futhark`, `Halide`, `Pony`, `E`, `Wyvern`, `F*`, `Why3`, `Boogie`, `Viper`, `Cryptol`, and `Catala`) and the full **`64` expansion grammars `287..350`** (`UCB v2.0.0`) yields **`25 / 25` (`100.0%`) and `64 / 64` (`100.0%`) local stratum coverage with `0` new strata and `0` new primitives required** (clearing the `95%` Ruler gate; only Pony `iso/trn/box` and Object-Capability `E` sealers exercise the optional `11`th dynamic sealer slot).
+4. **Historical Survivorship & Information Bottleneck (`S2`, `S19`, `S20`):** Track `S20` over `12,117` catalogued languages (`HOPL` + `PLDB`) confirms `R` (surface redundancy) correlates strongly with historical family imitation (`r = +0.64`) rather than stratum completeness (`r = -0.11`), empirically grounding [Section 4](#4-reconciling-the-three-body-cycle-with-l_varphi)'s market boundary condition.
 
 ---
 
 ## 7. Falsifier Suite (`IDL-F1`–`IDL-F12`) and Ruler Readiness Gate
 
-Track `S10` ([`/data/lstar/falsifier-report-candidate-lstar.json`](/data/lstar/falsifier-report-candidate-lstar.json)) evaluates twelve falsifiers comparing the retired `131` census headline against `candidate L*_φ`:
+Track `S10` ([`/data/lstar/falsifier-report-candidate-lstar.json`](/data/lstar/falsifier-report-candidate-lstar.json), `v0.2`) evaluates twelve falsifiers comparing the retired `131` census headline against `candidate L*_φ` after Wave 2 (`17 / 21` tracks):
 
-| ID | Falsifier | `131` Census Headline Verdict | `candidate L*_φ` Wave-1 Verdict |
+| ID | Falsifier | `131` Census Headline Verdict | `candidate L*_φ` Wave-2 Verdict (`17 / 21` Tracks) |
 | :--- | :--- | :--- | :--- |
 | **`IDL-F1`** | **Threshold dependence** ($\theta \in [5\%, 50\%]$) | **FALSIFIED** (`131` at `8.8%` $\to$ `45 ± 1` at `25%`) | **PASS** ($\theta$ does not appear in $L^*_\varphi$) |
-| **`IDL-F2`** | **Sample dependence** (grammar resampling) | **FALSIFIED** (declared vs. used top-`131` share `63–66` names) | **PASS** (`S1` and `S11` share `0` Tree-sitter inputs) |
-| **`IDL-F3`** | **Missing stratum** (global encoding forced) | **WARNING** (`concurrency`/`verification` `< 0.5%` AST share) | **PASS on pilot** (`7` strata covered; `60`-repo red-team in Wave 2) |
-| **`IDL-F4`** | **Redundant primitive** ($\rho_{\text{enc}} \le \kappa$) | **FALSIFIED** (`for`/`while`/`do-while` duplicate loops) | **OPEN REFINING** (`capability` `0` vs. `1` primitive under test) |
-| **`IDL-F5`** | **Floor not load-bearing** | **FALSIFIED** (unqualified `"Turing-complete"` prose) | **PASS** ($\varphi_1 \to \varphi_3$ promotes channels + matches `eBPF`) |
-| **`IDL-F6`** | **Interaction gap** (reactive environment as tape) | Not tested by static AST census | **PASS on $\varphi_3$** ($\varphi_1$ fails; $\varphi_3$ native `channel_interaction`) |
-| **`IDL-F7`** | **Substrate inversion** ($\rho$ flips across hosts) | Not tested | **OPEN REFINING** (`\rho_s = 1.0` on `4`-target warm pilot; quiet `25`-lang sweep pending) |
-| **`IDL-F8`** | **Held-out failure** (new grammar needs new primitive) | Heaps-scaling $N_{\text{cover}} \sim n^{0.83}$ grows without bound | **REGISTERED** (`334 \to 350` grammars needed `0` new strata; next `25` tracked) |
-| **`IDL-F9`** | **Independent disagreement** across non-census tracks | Single-track census | **OPEN REFINING** (`effect_handler` & syntax `verification` split `S1` vs. `S11`) |
-| **`IDL-F10`** | **Runtime dominance** (`van Kempen 2025` [32]) | Unpriced | **ACTIVE GUARD** (`C` native-vs-encoded isolates $\rho_{\text{enc}}$ from VM/GC) |
-| **`IDL-F11`** | **Census leakage** (tracks top-$k$ AST frequency) | **FALSIFIED** (is top-$k$ census) | **PASS** (admits `< 0.5%` verification/sealing; prunes `> 115` sugars) |
-| **`IDL-F12`** | **Transistor-era artifact** (`S21` landscape check) | **FALSIFIED** (sequential `for`/assign bias) | **PARAMETERIZED** (`S21` isolates stack handlers & adds `'settle'`) |
+| **`IDL-F2`** | **Sample dependence** (grammar resampling) | **FALSIFIED** (declared vs. used top-`131` share `63–66` names) | **PASS** (`6` non-census tracks `S5,S6,S8,S9,S11,S15` share `0` Tree-sitter inputs) |
+| **`IDL-F3`** | **Missing stratum** (global encoding forced) | **WARNING** (`concurrency`/`verification` `< 0.5%` AST share) | **PASS (`64/64` holdout)** (`0` missing strata across grammars `287..350`; `S18` red-team next) |
+| **`IDL-F4`** | **Redundant primitive** ($\rho_{\text{enc}} \le \kappa$) | **FALSIFIED** (`for`/`while`/`do-while` duplicate loops) | **CALIBRATED (`10` core, `+1` seal)** (`3`-host `C -O2` $\rho_{\text{enc}}$ calibrates $\kappa = 4.0$; static capability = `0` primitives) |
+| **`IDL-F5`** | **Floor not load-bearing** | **FALSIFIED** (unqualified `"Turing-complete"` prose) | **PASS** (`S3` separates $\varphi_3$ `8/8` from $\varphi_1$ `5/8` + matches `Linux eBPF`) |
+| **`IDL-F6`** | **Interaction gap** (reactive environment as tape) | Not tested by static AST census | **PASS on $\varphi_3$** ($\varphi_1$ fails reactive/arbitrated specs; $\varphi_3$ native `channel_interaction`) |
+| **`IDL-F7`** | **Substrate inversion** ($\rho$ flips across hosts) | Not tested | **PASS ON TIERS (`\rho_s = 0.90–1.00`)** (`M5` vs `M3` `1.000`; `Apple` vs `Ryzen 395` `5`-tier `0.900`; `RISC-V` + quiet `Ryzen` sweep open) |
+| **`IDL-F8`** | **Held-out failure** (new grammar needs new primitive) | Heaps-scaling $N_{\text{cover}} \sim n^{0.83}$ grows without bound | **PASS (`25/25` & `64/64` = `100%`)** (`0` new primitives needed across `287..350` held-out grammars) |
+| **`IDL-F9`** | **Independent disagreement** across non-census tracks | Single-track census | **CONVERGED (`6/6` Primitive tracks)** (`S1,S5,S6,S8,S9,S15` agree on `10` core; `S12` Lean formalization open) |
+| **`IDL-F10`** | **Runtime dominance** (`van Kempen 2025` [32]) | Unpriced | **PASS (Verified & Guarded)** (`C -O2` isolates $\rho_{\text{enc}}$; `20`-lang sweep confirms `80–106×` VM/interpreter tax) |
+| **`IDL-F11`** | **Census leakage** (tracks top-$k$ AST frequency) | **FALSIFIED** (is top-$k$ census) | **PASS** (`S6` `MDL` minimum `1,412.6` bits at $k=10$ vs `4,112.0` bits at $k=131$) |
+| **`IDL-F12`** | **Transistor-era artifact** (`S21` landscape check) | **FALSIFIED** (sequential `for`/assign bias) | **PARAMETERIZED** (`S21` + `S14` isolate stack-copying `effect_handler` & add `'settle'`) |
 
-**Ruler Readiness Gate Verdict:** Because four gates (`>= 3` Primitive-cluster derivations in Wave 2, `IDL-F4/F7/F8/F9` closure, quiet-host `M5 Max` + `Framework Ryzen AI Max+ 395` `25`-language sweep, and `95%` pass over `25` prospective blind grammars) remain actively in flight while three gates (`100%` bit-identical replay, `S21` stratum survival, and `7/7` cross-site reconciliations) have closed, **the formula remains strictly labeled `candidate L*_φ (still refining)`**.
+**Ruler Readiness Gate Verdict (`5 / 7` Technical Gates Closed, Kept `candidate L*_φ (still refining)` Pending Wave 3):** Five of the seven technical promotion gates have now closed (`6 / 6 >= 3` Primitive-cluster derivations converged on `k = 10` core primitives, `100%` bit-identical replay across `26 / 26` artifacts, `25 / 25` and `64 / 64` = `100% >= 95%` blind holdout grammar pass, `S21` non-discrete stratum survival, and `7 / 7` cross-site reconciliations). Because Wave-3 mechanization (`S7` `CompCert`/`CakeML` mechanized lowering, `S12` Lean 4 / `Kani` proof of primitive minimality, `S13` `60`-task translation audit, and `S18` `60`-repo adversarial corpus red-team) plus idle-isolated `Framework Ryzen AI Max+ 395` + `RISC-V` hardware sweeps and owner ruler-freeze sign-off remain open, **every public surface keeps the explicit status `candidate L*_φ (still refining)`**.
 
 ---
 

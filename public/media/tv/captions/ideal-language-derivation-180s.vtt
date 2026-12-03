@@ -1,0 +1,98 @@
+WEBVTT
+NOTE OpenIE Research TV v3.0 — ideal-language-derivation (180s) Narrator Ananya
+
+1
+00:00:00.360 --> 00:00:04.695
+We used to count the building blocks of software. We counted 131.
+
+2
+00:00:05.255 --> 00:00:09.391
+That number came from a cutoff we chose. Now we derive the blocks instead.
+
+3
+00:00:09.951 --> 00:00:15.427
+Every block must earn its place twice. Fewest pieces. Least energy. Nothing missing.
+
+4
+00:00:15.987 --> 00:00:23.035
+Across more than twelve thousand catalogued programming languages and three hundred fifty measured grammars, our earlier census counted
+
+5
+00:00:23.035 --> 00:00:29.875
+one hundred thirty-one construct names at an eight point eight percent frequency cutoff, and forty-five at twenty-five percent. Any
+
+6
+00:00:29.875 --> 00:00:36.088
+number that moves when you slide a cutoff records human copying habits rather than a physical invariant of computation.
+
+7
+00:00:36.648 --> 00:00:42.430
+Think of inspecting a hundred mechanics' garages. Counting the most common wrenches tells you brand fashion
+
+8
+00:00:42.430 --> 00:00:48.537
+and historical habit. Deriving the smallest toolkit from torque, leverage, and wasted motion tells you what every
+
+9
+00:00:48.537 --> 00:00:55.130
+workshop actually needs, and immediately exposes where popular toolboxes overpay in energy or leave safety gaps uncovered.
+
+10
+00:00:55.690 --> 00:01:03.234
+We formulate the ideal language as a constrained thermodynamic minimization across seven semantic strata: control, state, data,
+
+11
+00:01:03.234 --> 00:01:11.134
+concurrency, capability, interface, and verification. Every candidate primitive faces two strict tests: removing it must either force
+
+12
+00:01:11.134 --> 00:01:17.550
+a global whole-program rewrite, or force a local encoding that burns more than four times the native energy.
+
+13
+00:01:18.110 --> 00:01:24.332
+Testing eight computational floors side by side shows why nineteen thirty-six infinite-tape completeness is a parameter
+
+14
+00:01:24.332 --> 00:01:30.606
+rather than an axiom. Shipped Linux kernel packet filters deliberately reject unbounded loops while powering billions of
+
+15
+00:01:30.606 --> 00:01:37.142
+machines, and Hopfield and memristive substrates preserve all seven strata while adding physical settle beside discrete step.
+
+16
+00:01:37.702 --> 00:01:45.523
+Seventeen of twenty-one deterministic strategies have now executed across twenty-six bit-identical receipts. Six independent non-census tracks agree
+
+17
+00:01:45.523 --> 00:01:51.547
+on the same ten core primitives, plus one optional dynamic capability seal, reaching a unique two-part description
+
+18
+00:01:51.547 --> 00:01:57.148
+minimum of fourteen hundred twelve point six bits versus forty-one hundred twelve bits for the old census.
+
+19
+00:01:57.708 --> 00:02:05.264
+To separate language structure from virtual machine overhead, we measured non-elidable encodings inside one optimizing C compiler
+
+20
+00:02:05.264 --> 00:02:12.294
+across Apple M5 Max, Apple M3 Ultra, and Ryzen silicon using rootless built-in chip energy counters. Emulating algebraic
+
+21
+00:02:12.294 --> 00:02:19.323
+records, mutable cells, channels, or existential seals wastes four point eight to fifteen point three times more joules.
+
+22
+00:02:19.883 --> 00:02:26.586
+When frozen on two hundred eighty-six grammars and tested blindly across sixty-four newly added grammars spanning hardware
+
+23
+00:02:26.586 --> 00:02:33.289
+design, concurrency, and formal proofs, all sixty-four pass with zero new primitives needed. Because four mechanical proof
+
+24
+00:02:33.289 --> 00:02:39.443
+and corpus red-team tracks remain in Wave Three, every page keeps the core labeled candidate and still refining.

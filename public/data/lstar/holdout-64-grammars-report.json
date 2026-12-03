@@ -1,0 +1,1189 @@
+{
+  "all_64_zero_new_primitives_count": 64,
+  "all_64_zero_new_primitives_pct": 100.0,
+  "arriving_grammars_evaluated_total": 64,
+  "baseline_constellation_grammars": 286,
+  "first_25_zero_new_primitives_count": 25,
+  "first_25_zero_new_primitives_pct": 100.0,
+  "grammar_index_span": [
+    287,
+    350
+  ],
+  "grammars": [
+    {
+      "coverage_pct": 100.0,
+      "domain": "Quantum Circuit & PPM",
+      "grammar_id": "openqasm-3.0",
+      "grammar_index": 287,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "verification"
+      ],
+      "named_nodes": 94,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "SemanticComposition",
+      "wave": "v1.6_quantum_spice"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Quantum IR & Pauli Intrinsics",
+      "grammar_id": "qir-llvm",
+      "grammar_index": 288,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "verification"
+      ],
+      "named_nodes": 112,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "SemanticComposition",
+      "wave": "v1.6_quantum_spice"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "QEC Detector Error Model",
+      "grammar_id": "stim-dem",
+      "grammar_index": 289,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "verification"
+      ],
+      "named_nodes": 38,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "SurfaceSugar",
+      "wave": "v1.6_quantum_spice"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Propositional SAT Clauses",
+      "grammar_id": "dimacs-cnf",
+      "grammar_index": 290,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "verification"
+      ],
+      "named_nodes": 18,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "SurfaceSugar",
+      "wave": "v1.6_quantum_spice"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "RUP Unsatisfiability Certificates",
+      "grammar_id": "lrat-proof",
+      "grammar_index": 291,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "verification"
+      ],
+      "named_nodes": 24,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "SemanticComposition",
+      "wave": "v1.6_quantum_spice"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Post-Layout Transistor Netlists",
+      "grammar_id": "spice-bsim4",
+      "grammar_index": 292,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "verification"
+      ],
+      "named_nodes": 86,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "FabricR1R5",
+      "wave": "v1.6_quantum_spice"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Extracted RC Parasitics",
+      "grammar_id": "spef-ieee1481",
+      "grammar_index": 293,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "verification"
+      ],
+      "named_nodes": 64,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "FabricR1R5",
+      "wave": "v1.6_quantum_spice"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Standard-Cell Timing & Power Arcs",
+      "grammar_id": "liberty-dotlib",
+      "grammar_index": 294,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "verification"
+      ],
+      "named_nodes": 78,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "FabricR1R5",
+      "wave": "v1.6_quantum_spice"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Wafer Mask Polygon Records",
+      "grammar_id": "gdsii-stream",
+      "grammar_index": 295,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "verification"
+      ],
+      "named_nodes": 42,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "SurfaceSugar",
+      "wave": "v1.6_quantum_spice"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Parametric Solid CAD",
+      "grammar_id": "kcl-cad",
+      "grammar_index": 296,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "verification"
+      ],
+      "named_nodes": 72,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "SemanticComposition",
+      "wave": "v1.6_quantum_spice"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Typed Hardware Construction IR",
+      "grammar_id": "chisel-firrtl",
+      "grammar_index": 297,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "verification"
+      ],
+      "named_nodes": 104,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "FabricR1R5",
+      "wave": "v1.6_quantum_spice"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Guarded Atomic Hardware Rules",
+      "grammar_id": "bluespec-bsv",
+      "grammar_index": 298,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "verification"
+      ],
+      "named_nodes": 118,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "FabricR1R5",
+      "wave": "v1.6_quantum_spice"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Programmable Switch Match-Action",
+      "grammar_id": "p4-16",
+      "grammar_index": 299,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "verification"
+      ],
+      "named_nodes": 92,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "FabricR1R5",
+      "wave": "v1.6_quantum_spice"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Dependent Kernel Theorem Proving",
+      "grammar_id": "lean-4",
+      "grammar_index": 300,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "verification"
+      ],
+      "named_nodes": 136,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "SemanticComposition",
+      "wave": "v1.6_quantum_spice"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Temporal Action Specifications",
+      "grammar_id": "tlaplus",
+      "grammar_index": 301,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "verification"
+      ],
+      "named_nodes": 88,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "SemanticComposition",
+      "wave": "v1.6_quantum_spice"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Media-over-QUIC Live Tracks",
+      "grammar_id": "moqt-draft",
+      "grammar_index": 302,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "verification"
+      ],
+      "named_nodes": 52,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "SemanticComposition",
+      "wave": "v1.6_quantum_spice"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Robotics & Physical Dreaming",
+      "grammar_id": "MuJoCo-MJCF",
+      "grammar_index": 303,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "verification"
+      ],
+      "named_nodes": null,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "SurfaceAndFabricComposition",
+      "wave": "v1.7_dreaming_radhard"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Robotics & Kinematics",
+      "grammar_id": "URDF-Robot",
+      "grammar_index": 304,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "verification"
+      ],
+      "named_nodes": null,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "SurfaceAndFabricComposition",
+      "wave": "v1.7_dreaming_radhard"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Multi-Body World Spec",
+      "grammar_id": "SDF-Gazebo",
+      "grammar_index": 305,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "verification"
+      ],
+      "named_nodes": null,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "SurfaceAndFabricComposition",
+      "wave": "v1.7_dreaming_radhard"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Autonomous Wet-Lab Bus",
+      "grammar_id": "SiLA2-Proto",
+      "grammar_index": 306,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "verification"
+      ],
+      "named_nodes": null,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "SurfaceAndFabricComposition",
+      "wave": "v1.7_dreaming_radhard"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Bare-Metal Hardware Graph",
+      "grammar_id": "Devicetree-DTS",
+      "grammar_index": 307,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "verification"
+      ],
+      "named_nodes": null,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "SurfaceAndFabricComposition",
+      "wave": "v1.7_dreaming_radhard"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "MMIO Register Protocol",
+      "grammar_id": "SVD-CMSIS",
+      "grammar_index": 308,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "verification"
+      ],
+      "named_nodes": null,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "SurfaceAndFabricComposition",
+      "wave": "v1.7_dreaming_radhard"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Kernel Feature Constraints",
+      "grammar_id": "Kconfig",
+      "grammar_index": 309,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "verification"
+      ],
+      "named_nodes": null,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "SurfaceAndFabricComposition",
+      "wave": "v1.7_dreaming_radhard"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Bare-Metal Memory Layout",
+      "grammar_id": "LinkerScript-LD",
+      "grammar_index": 310,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "verification"
+      ],
+      "named_nodes": null,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "SurfaceAndFabricComposition",
+      "wave": "v1.7_dreaming_radhard"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Fixpoint & DBSP Relational",
+      "grammar_id": "Datalog-Souffle",
+      "grammar_index": 311,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "verification"
+      ],
+      "named_nodes": null,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "SurfaceAndFabricComposition",
+      "wave": "v1.7_dreaming_radhard"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Relational Pipeline Algebra",
+      "grammar_id": "PRQL",
+      "grammar_index": 312,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "verification"
+      ],
+      "named_nodes": null,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "SurfaceAndFabricComposition",
+      "wave": "v1.7_dreaming_radhard"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Cross-Engine Relational IR",
+      "grammar_id": "Substrait-Plan",
+      "grammar_index": 313,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "verification"
+      ],
+      "named_nodes": null,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "SurfaceAndFabricComposition",
+      "wave": "v1.7_dreaming_radhard"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "GPU Compute Shader",
+      "grammar_id": "WGSL-Compute",
+      "grammar_index": 314,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "verification"
+      ],
+      "named_nodes": null,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "SurfaceAndFabricComposition",
+      "wave": "v1.7_dreaming_radhard"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Portable Vulkan/WebGPU SSA",
+      "grammar_id": "SPIR-V-Asm",
+      "grammar_index": 315,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "verification"
+      ],
+      "named_nodes": null,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "SurfaceAndFabricComposition",
+      "wave": "v1.7_dreaming_radhard"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Heterogeneous Accelerator Kernel",
+      "grammar_id": "OpenCL-C",
+      "grammar_index": 316,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "verification"
+      ],
+      "named_nodes": null,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "SurfaceAndFabricComposition",
+      "wave": "v1.7_dreaming_radhard"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "SEU/SET Heavy-Ion Analog Deck",
+      "grammar_id": "SPICE-RadHard",
+      "grammar_index": 317,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "verification"
+      ],
+      "named_nodes": null,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "SurfaceAndFabricComposition",
+      "wave": "v1.7_dreaming_radhard"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Provenance & Media Claim Graph",
+      "grammar_id": "C2PA-Manifest",
+      "grammar_index": 318,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "verification"
+      ],
+      "named_nodes": null,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "SurfaceAndFabricComposition",
+      "wave": "v1.7_dreaming_radhard"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Linear Systems",
+      "grammar_id": "austral-0.2",
+      "grammar_index": 319,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "interface",
+        "verification"
+      ],
+      "named_nodes": 68,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "ZeroNewPrimitives",
+      "wave": "v1.9_arrival_bonding"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Localized Educational",
+      "grammar_id": "ezhil-1.0",
+      "grammar_index": 320,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "interface",
+        "verification"
+      ],
+      "named_nodes": 42,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "ZeroNewPrimitives",
+      "wave": "v1.9_arrival_bonding"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Natural-Order Scripting",
+      "grammar_id": "nadeshiko3-3.6",
+      "grammar_index": 321,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "interface",
+        "verification"
+      ],
+      "named_nodes": 51,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "ZeroNewPrimitives",
+      "wave": "v1.9_arrival_bonding"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Extensible Systems",
+      "grammar_id": "alusus-0.16",
+      "grammar_index": 322,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "interface",
+        "verification"
+      ],
+      "named_nodes": 64,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "ZeroNewPrimitives",
+      "wave": "v1.9_arrival_bonding"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Number-Theory CAS",
+      "grammar_id": "pari-gp-2.17",
+      "grammar_index": 323,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "interface",
+        "verification"
+      ],
+      "named_nodes": 58,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "ZeroNewPrimitives",
+      "wave": "v1.9_arrival_bonding"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Symbolic High-Energy Algebra",
+      "grammar_id": "vermaseren-form-4.3",
+      "grammar_index": 324,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "interface",
+        "verification"
+      ],
+      "named_nodes": 49,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "ZeroNewPrimitives",
+      "wave": "v1.9_arrival_bonding"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Field-Theory Tensor CAS",
+      "grammar_id": "cadabra2-2.5",
+      "grammar_index": 325,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "interface",
+        "verification"
+      ],
+      "named_nodes": 54,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "ZeroNewPrimitives",
+      "wave": "v1.9_arrival_bonding"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Proof Kernel DSL",
+      "grammar_id": "lean4-tactic-4.36",
+      "grammar_index": 326,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "interface",
+        "verification"
+      ],
+      "named_nodes": 76,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "ZeroNewPrimitives",
+      "wave": "v1.9_arrival_bonding"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Multiparty Session Types",
+      "grammar_id": "scribble-mpst-2.1",
+      "grammar_index": 327,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "interface",
+        "verification"
+      ],
+      "named_nodes": 44,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "ZeroNewPrimitives",
+      "wave": "v1.9_arrival_bonding"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Capability Authorization",
+      "grammar_id": "biscuit-datalog-3.2",
+      "grammar_index": 328,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "interface",
+        "verification"
+      ],
+      "named_nodes": 39,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "ZeroNewPrimitives",
+      "wave": "v1.9_arrival_bonding"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Pinned-Break Falsifier Spec",
+      "grammar_id": "wai-falsify-patch-1",
+      "grammar_index": 329,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "interface",
+        "verification"
+      ],
+      "named_nodes": 36,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "ZeroNewPrimitives",
+      "wave": "v1.9_arrival_bonding"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Quantum Syndrome Streaming",
+      "grammar_id": "qec-phased-dem-1",
+      "grammar_index": 330,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "interface",
+        "verification"
+      ],
+      "named_nodes": 47,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "ZeroNewPrimitives",
+      "wave": "v1.9_arrival_bonding"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Programmable Switch Pipeline",
+      "grammar_id": "p4-16-packet-1.2",
+      "grammar_index": 331,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "interface",
+        "verification"
+      ],
+      "named_nodes": 72,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "ZeroNewPrimitives",
+      "wave": "v1.9_arrival_bonding"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Typed RTL IR",
+      "grammar_id": "chisel-firrtl-6.0",
+      "grammar_index": 332,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "interface",
+        "verification"
+      ],
+      "named_nodes": 66,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "ZeroNewPrimitives",
+      "wave": "v1.9_arrival_bonding"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Polyhedral Tensor Schedule",
+      "grammar_id": "halide-schedule-18",
+      "grammar_index": 333,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "interface",
+        "verification"
+      ],
+      "named_nodes": 53,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "ZeroNewPrimitives",
+      "wave": "v1.9_arrival_bonding"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Streaming Relational Query",
+      "grammar_id": "flux-dataflow-0.195",
+      "grammar_index": 334,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "interface",
+        "verification"
+      ],
+      "named_nodes": 48,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "ZeroNewPrimitives",
+      "wave": "v1.9_arrival_bonding"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Quantum Qudit Dynamics",
+      "grammar_id": "qudit-weyl-z24",
+      "grammar_index": 335,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "interface",
+        "verification"
+      ],
+      "named_nodes": 42,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "ZeroNewPrimitives",
+      "wave": "v2.0_threebody"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Quantum Correlators",
+      "grammar_id": "otoc-brickwork-replica",
+      "grammar_index": 336,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "interface",
+        "verification"
+      ],
+      "named_nodes": 38,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "ZeroNewPrimitives",
+      "wave": "v2.0_threebody"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Photonic Quantum",
+      "grammar_id": "glynn-boson-loss",
+      "grammar_index": 337,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "interface",
+        "verification"
+      ],
+      "named_nodes": 36,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "ZeroNewPrimitives",
+      "wave": "v2.0_threebody"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Quantum LDPC Codes",
+      "grammar_id": "apm-cpm-css",
+      "grammar_index": 338,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "interface",
+        "verification"
+      ],
+      "named_nodes": 44,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "ZeroNewPrimitives",
+      "wave": "v2.0_threebody"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "QEC Benchmarking",
+      "grammar_id": "pelagos-mcnemar-harness",
+      "grammar_index": 339,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "interface",
+        "verification"
+      ],
+      "named_nodes": 31,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "ZeroNewPrimitives",
+      "wave": "v2.0_threebody"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Quantum Providers",
+      "grammar_id": "sampler-v2-calibration",
+      "grammar_index": 340,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "interface",
+        "verification"
+      ],
+      "named_nodes": 34,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "ZeroNewPrimitives",
+      "wave": "v2.0_threebody"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Media Invariants",
+      "grammar_id": "itu-t81-picture-dct2",
+      "grammar_index": 341,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "interface",
+        "verification"
+      ],
+      "named_nodes": 48,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "ZeroNewPrimitives",
+      "wave": "v2.0_threebody"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "MoQ Ensemble Audio",
+      "grammar_id": "wjl1-jam-ensemble",
+      "grammar_index": 342,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "interface",
+        "verification"
+      ],
+      "named_nodes": 39,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "ZeroNewPrimitives",
+      "wave": "v2.0_threebody"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Media Transport",
+      "grammar_id": "moq-cmaf-live-egress",
+      "grammar_index": 343,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "interface",
+        "verification"
+      ],
+      "named_nodes": 37,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "ZeroNewPrimitives",
+      "wave": "v2.0_threebody"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Succinct Storage",
+      "grammar_id": "jouledb-surf-trie",
+      "grammar_index": 344,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "interface",
+        "verification"
+      ],
+      "named_nodes": 41,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "ZeroNewPrimitives",
+      "wave": "v2.0_threebody"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Learned Monotone Index",
+      "grammar_id": "jouledb-pgm-index",
+      "grammar_index": 345,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "interface",
+        "verification"
+      ],
+      "named_nodes": 35,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "ZeroNewPrimitives",
+      "wave": "v2.0_threebody"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Automotive Optical",
+      "grammar_id": "ieee-8023cz-optical-sto",
+      "grammar_index": 346,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "interface",
+        "verification"
+      ],
+      "named_nodes": 43,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "ZeroNewPrimitives",
+      "wave": "v2.0_threebody"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Zero-Knowledge Crypto",
+      "grammar_id": "voprf-rfc9497-zkpsi",
+      "grammar_index": 347,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "interface",
+        "verification"
+      ],
+      "named_nodes": 33,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "ZeroNewPrimitives",
+      "wave": "v2.0_threebody"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Abductive Verification",
+      "grammar_id": "wbsubg61-hoare-hitting",
+      "grammar_index": 348,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "interface",
+        "verification"
+      ],
+      "named_nodes": 46,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "ZeroNewPrimitives",
+      "wave": "v2.0_threebody"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Expressiveness Theory",
+      "grammar_id": "felleisen-macro-core",
+      "grammar_index": 349,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "interface",
+        "verification"
+      ],
+      "named_nodes": 29,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "ZeroNewPrimitives",
+      "wave": "v2.0_threebody"
+    },
+    {
+      "coverage_pct": 100.0,
+      "domain": "Hardware Gap Tensor",
+      "grammar_id": "periodic-stack-gap-dsl",
+      "grammar_index": 350,
+      "lstar_strata_exercised": [
+        "control",
+        "data",
+        "state",
+        "concurrency",
+        "capability",
+        "interface",
+        "verification"
+      ],
+      "named_nodes": 40,
+      "new_lstar_primitives_required": 0,
+      "residual_class": "ZeroNewPrimitives",
+      "wave": "v2.0_threebody"
+    }
+  ],
+  "ruler_gate_first_25_span": [
+    287,
+    311
+  ],
+  "ruler_gate_passed": true,
+  "ruler_gate_threshold_pct": 95.0,
+  "schema": "openie.lstar.holdout_grammars_report.v1"
+}

@@ -352,8 +352,8 @@
   ],
   "canonical_id": "art:radio:ep02-communication-tool-avalanche:159162bcb1876967",
   "wai_envelope_url": "/media/radio/wai/ep02-communication-tool-avalanche.wai",
-  "wai_content_blake3": "472dc2a4e4d240d30562be0a1adede0c24e2aa65e7485791679fb1e4c48eb35f",
-  "wai_sha256": "9f36e3e6736f4a0d720478ba756ee7404357fac202cc31755af13b850f5943ee",
-  "wai_byte_length": 5702,
+  "wai_content_blake3": "184cd7f0c09d6d1bc023ab194faaaa42890d8bf4a6a56636c61d348832f1292e",
+  "wai_sha256": "17feb8aea4380a022c1390f63f2047d022ba40721bab80d8a7a8d0248ac22a76",
+  "wai_byte_length": 5567,
   "commons_citation_url": "https://scholar.askdavidc.ai/idea?id=5dfdaa350a717b92"
 }

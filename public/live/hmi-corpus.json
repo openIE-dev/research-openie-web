@@ -1,12 +1,12 @@
 {
   "schema": "openie.live_hmi_corpus.v1",
-  "generated_date": "2026-12-02",
-  "study_count": 44,
+  "generated_date": "2026-12-03",
+  "study_count": 45,
   "provenance_status": "Signed Provenance · Self-Checked",
   "evidence_orthogonality": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered — never summed or directly ratioed across classes",
   "evidence_class_counts": {
     "measured_j": 15,
-    "reported_j": 16,
+    "reported_j": 17,
     "est_j": 1,
     "unmetered": 12
   },
@@ -90,6 +90,59 @@
       "skeptic_followup": "And why did Ternary-Bonsai-2.5-27B burn 3.82× more joules than Inkling-2-Mini on CPU?",
       "architect_answer": "We state explicitly under Signed Provenance · Self-Checked that Stage-1 4 KiB lookup accelerates recurring verified classes under Zipf(0.85), while unseen structured constraints route to Stage-2 solvers and open novel tasks escalate to Stage-3 models.",
       "architect_rebuttal": "In mainline llama.cpp Q2_0 CPU execution, 2-bit blocks unpack to FP32 dot products on every token—reproducing the exact decompression impedance tax measured in Kit 4 unless native ternary integer kernels are used."
+    },
+    {
+      "id": "ideal-language-derivation",
+      "title": "The Prototypical Ideal Language: A Derived Formula and Multi-Strategy Research Plan",
+      "short_title": "The Prototypical Ideal Language",
+      "category": "Foundations & Thermodynamics",
+      "path": "/papers/ideal-language-derivation/",
+      "portalUrl": null,
+      "livingPath": "/constellation/",
+      "figuresUrl": "/constellation/",
+      "aboutPath": "/about/ideal-language-derivation/",
+      "pdfPath": "/pdfs/ideal-language-derivation.pdf",
+      "tv15s": "/media/tv/films/ideal-language-derivation-15s.mp4",
+      "tv15sVtt": "/media/tv/captions/ideal-language-derivation-15s.vtt",
+      "tv45s": "/media/tv/films/ideal-language-derivation-45s.mp4",
+      "tv45sVtt": "/media/tv/captions/ideal-language-derivation-45s.vtt",
+      "tv90s": "/media/tv/films/ideal-language-derivation-90s.mp4",
+      "tv90sVtt": "/media/tv/captions/ideal-language-derivation-90s.vtt",
+      "tv180s": "/media/tv/films/ideal-language-derivation-180s.mp4",
+      "tiktokMp4": "/media/tv/tiktok/ideal-language-derivation-tiktok.mp4",
+      "tiktokPoster": "/media/tv/tiktok/ideal-language-derivation-tiktok.jpg",
+      "poster": "/media/tv/posters/ideal-language-derivation-poster.jpg",
+      "evidence_class": "reported_j",
+      "claim_tags": [
+        "[T]",
+        "[E]",
+        "[M]"
+      ],
+      "provenance_badge": "Signed Provenance · Self-Checked",
+      "orthogonality_rule": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered (never summed across classes)",
+      "headline_metric": "k = 10 Core Primitives (6/6 Tracks) · 3-Host kappa = 4.0 · 64/64 Holdouts · Candidate Open",
+      "headline_claim": "Retires the 131 census v1 construct count (8.8% G1 cutoff; 45 +- 1 at 25%) and derives candidate L*_phi across 8 computational floors and 17 of 21 deterministic strategies (26 bit-identical receipts, sha256 d0851385...): 6/6 non-census Primitive tracks converge on k = 10 core primitives (+1 optional dynamic seal; Rissanen MDL minimum 1,412.6 bits vs 4,112.0 at k = 131), rootless C -O2 encoding sweeps across Apple M5 Max, Apple M3 Ultra (20 langs), and Framework Ryzen AI Max+ 395 calibrate kappa = 4.0 (ADT 4.84x, ref 15.32x, channel 12.44x, seal 4.98x), and 64/64 (100%) held-out grammars (287..350) map locally with 0 new primitives.",
+      "plain_bullets": [
+        "We used to count the building blocks of software, and we counted 131.",
+        "That number came from a cutoff we chose, so now we derive the blocks instead.",
+        "Every building block must earn its place: fewest pieces, least energy, and nothing missing."
+      ],
+      "methods_and_meter": "Deterministic Python verification suite (run_wave2_tracks.py --verify-replay across 26 artifacts) plus rootless macmon IOReport (Apple M5 Max & M3 Ultra) and rootless Linux powercap RAPL (Framework Ryzen AI Max+ 395 & Intel i9-13900H) reported_j telemetry (0 sudo; measured_j = null).",
+      "baseline_comparison": "Compares candidate L*_phi (k = 10 core primitives, 1,412.6 MDL bits, 0 threshold parameters) against census v1 (131 names at 8.8% cutoff, 4,112.0 MDL bits, falsified by IDL-F1/F2/F4/F11) and untyped Turing tarpits (3.8x-34.2x SKI/SUBLEQ blowup in S17).",
+      "limitations_and_scope": "Kept explicitly labeled candidate L*_phi (still refining) pending Wave-3 CompCert/CakeML lowering (S7), Lean 4 minimality proofs (S12), 60-task and 60-repo adversarial red-teaming (S13/S18), idle-isolated Ryzen + RISC-V sweeps, and owner ruler-freeze sign-off.",
+      "skeptic_question": "Did you just pick 10 primitives by hand to replace 131, and does C vs Python energy just measure interpreter speed?",
+      "architect_answer": "Neither! Six non-census tracks sharing zero Tree-sitter inputs (categorical initial algebras, Rissanen two-part MDL, System F_omega + pi quotienting, Felleisen elimination, and behavioral separation) independently land on k = 10, and primitive admission ratios rho_enc are measured strictly inside a single C -O2 compiler with identical runtime and exact digest 3463672291037!",
+      "skeptic_followup": "Why keep the label candidate L*_phi (still refining) if 6/6 Primitive tracks and 64/64 holdouts already pass?",
+      "architect_rebuttal": "Because our pre-registered Ruler Readiness Gates require mechanized Lean 4 / CompCert proofs (S7/S12), 60-repo adversarial red-teaming (S18), and quiet-host hardware sweeps before promoting candidate L*_phi to a frozen ruler.",
+      "key_terms": [
+        "candidate L*_phi",
+        "Felleisen macro-expressibility",
+        "Landauer limit",
+        "kappa = 4.0",
+        "8 computational floors",
+        "UCB v2.0.0",
+        "350 grammars"
+      ]
     },
     {
       "id": "agency",

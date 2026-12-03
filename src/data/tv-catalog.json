@@ -1,8 +1,8 @@
 {
   "title": "OpenIE Research TV Catalog",
-  "version": "3.5.0",
-  "study_count": 40,
-  "film_count": 160,
+  "version": "3.6.0",
+  "study_count": 41,
+  "film_count": 164,
   "tiers": [
     "15s",
     "45s",
@@ -786,6 +786,330 @@
               "start": 178.675,
               "end": 191.632,
               "text": "sampled eleven thousand four hundred twenty-eight picojoules at the commit gate. Inspect full source sheets and cleanroom receipts at research.openie.dev under Signed Provenance, Self-Checked."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ideal-language-derivation",
+      "title": "The Prototypical Ideal Language: A Derived Formula and Multi-Strategy Research Plan",
+      "short_title": "The Prototypical Ideal Language",
+      "category": "Foundations & Thermodynamics",
+      "paper_url": "/papers/ideal-language-derivation/",
+      "pdf_url": "/pdfs/ideal-language-derivation.pdf",
+      "figures_url": "/constellation/",
+      "about_url": "/about/ideal-language-derivation/",
+      "tutorial_lab_id": "lab-20-ucb-cospan-fabric-mdl",
+      "narrator_name": "Ananya",
+      "narrator_profile": "Systems & Formal Educator · South Asian English",
+      "plain_bullets": [
+        "We used to count the building blocks of software, and we counted 131.",
+        "That number came from a cutoff we chose, so now we derive the blocks instead.",
+        "Every building block must earn its place: fewest pieces, least energy, and nothing missing."
+      ],
+      "headline_metric": "10 Core Primitives (6/6 Tracks) · 64/64 Holdouts · Candidate Open",
+      "epistemic_tags": [
+        "T",
+        "E",
+        "M"
+      ],
+      "energy_tier": "Chip Energy Counter",
+      "energy_disclosure": "Rootless built-in chip energy counters across Apple M5 Max, Apple M3 Ultra, and Ryzen silicon; no board shunt.",
+      "cutaway_3d": "13_lstar_floor_lattice",
+      "poster_url": "/media/tv/posters/ideal-language-derivation-poster.jpg",
+      "tiers": {
+        "15s": {
+          "video_url": "/media/tv/films/ideal-language-derivation-15s.mp4",
+          "vtt_url": "/media/tv/captions/ideal-language-derivation-15s.vtt",
+          "duration_s": 15.35,
+          "bytes": 1712089,
+          "sha256": "624acf8d4c16acb2c79a3ad8d1e516be91cf001fdd7c98d71c28947d5eb1d447",
+          "hook": "Why we retired the 131 construct count and now derive software's building blocks from expressiveness and energy.",
+          "transcript": "We used to count the building blocks of software. We counted 131. That number came from a cutoff we chose. Now we derive the blocks instead. Every block must earn its place twice. Fewest pieces. Least energy. Nothing missing.",
+          "cues": [
+            {
+              "start": 0.24,
+              "end": 4.575,
+              "text": "We used to count the building blocks of software. We counted 131."
+            },
+            {
+              "start": 4.935,
+              "end": 9.071,
+              "text": "That number came from a cutoff we chose. Now we derive the blocks instead."
+            },
+            {
+              "start": 9.431,
+              "end": 14.907,
+              "text": "Every block must earn its place twice. Fewest pieces. Least energy. Nothing missing."
+            }
+          ]
+        },
+        "45s": {
+          "video_url": "/media/tv/films/ideal-language-derivation-45s.mp4",
+          "vtt_url": "/media/tv/captions/ideal-language-derivation-45s.vtt",
+          "duration_s": 44.07,
+          "bytes": 3958736,
+          "sha256": "19c330b37436e7c263e7049bd0a405df021f6ca077dcc31e4f598b7b731da5e8",
+          "hook": "Across more than twelve thousand programming languages, counting tells you what is common, while physics tells you what is needed.",
+          "transcript": "We used to count the building blocks of software. We counted 131. That number came from a cutoff we chose. Now we derive the blocks instead. Every block must earn its place twice. Fewest pieces. Least energy. Nothing missing. Software comes in more than twelve thousand languages, and we measured hundreds of them. Counting tells you what is common, not what is needed. So we asked a better question: what must every computer be able to say? It must choose. Remember. Repeat. Combine. Talk to the world. And every bit it throws away costs energy. We keep a building block only if nothing else can do its job, or if doing its job another way wastes energy. The number of blocks is not chosen. It is found.",
+          "cues": [
+            {
+              "start": 0.28,
+              "end": 4.615,
+              "text": "We used to count the building blocks of software. We counted 131."
+            },
+            {
+              "start": 5.055,
+              "end": 9.191,
+              "text": "That number came from a cutoff we chose. Now we derive the blocks instead."
+            },
+            {
+              "start": 9.631,
+              "end": 15.107,
+              "text": "Every block must earn its place twice. Fewest pieces. Least energy. Nothing missing."
+            },
+            {
+              "start": 15.547,
+              "end": 19.843,
+              "text": "Software comes in more than twelve thousand languages, and we measured hundreds"
+            },
+            {
+              "start": 19.843,
+              "end": 23.433,
+              "text": "of them. Counting tells you what is common, not what is needed. So"
+            },
+            {
+              "start": 23.433,
+              "end": 27.131,
+              "text": "we asked a better question: what must every computer be able to say?"
+            },
+            {
+              "start": 27.571,
+              "end": 33.096,
+              "text": "It must choose. Remember. Repeat. Combine. Talk to the world. And every bit it throws away"
+            },
+            {
+              "start": 33.096,
+              "end": 38.067,
+              "text": "costs energy. We keep a building block only if nothing else can do its job, or if"
+            },
+            {
+              "start": 38.067,
+              "end": 43.53,
+              "text": "doing its job another way wastes energy. The number of blocks is not chosen. It is found."
+            }
+          ]
+        },
+        "90s": {
+          "video_url": "/media/tv/films/ideal-language-derivation-90s.mp4",
+          "vtt_url": "/media/tv/captions/ideal-language-derivation-90s.vtt",
+          "duration_s": 78.08,
+          "bytes": 6177817,
+          "sha256": "12c07277cd40b57abef5e9456345c5455dee947f33bd4052bcc9455243b066e3",
+          "hook": "Ninety-second briefing: from Tycho's 131-name star catalog to Kepler's derived formula across 8 floors, 3 silicon hosts, and 64 holdout grammars.",
+          "transcript": "We used to count the building blocks of software. We counted 131. That number came from a cutoff we chose. Now we derive the blocks instead. Every block must earn its place twice. Fewest pieces. Least energy. Nothing missing. Four hundred years ago, Tycho Brahe logged thousands of star positions by hand, while Johannes Kepler derived one ellipse that explained them all. Counting one hundred thirty-one common syntax names at an eight point eight percent cutoff was our star catalog. Deriving the core from physical necessity is our orbital equation. Instead of assuming a nineteen thirty-six infinite paper tape, we test eight candidate computational floors side by side. Real chips are finite state machines coupled to an interactive world where erasing a bit costs physical heat, and six independent derivation tracks converge on ten core building blocks. Across Apple M5 Max, Apple M3 Ultra, and Ryzen silicon using rootless built-in chip energy counters with zero administrator overrides, emulating data records, mutable state, channels, or sealed interfaces inside one compiler wastes four point eight to fifteen point three times the energy. Every one of sixty-four held-out language grammars maps cleanly with zero missing categories, while we keep the core labeled candidate and still refining until mechanical proof checks close.",
+          "cues": [
+            {
+              "start": 0.32,
+              "end": 4.655,
+              "text": "We used to count the building blocks of software. We counted 131."
+            },
+            {
+              "start": 5.155,
+              "end": 9.291,
+              "text": "That number came from a cutoff we chose. Now we derive the blocks instead."
+            },
+            {
+              "start": 9.791,
+              "end": 15.267,
+              "text": "Every block must earn its place twice. Fewest pieces. Least energy. Nothing missing."
+            },
+            {
+              "start": 15.767,
+              "end": 21.601,
+              "text": "Four hundred years ago, Tycho Brahe logged thousands of star positions by hand, while Johannes Kepler derived"
+            },
+            {
+              "start": 21.601,
+              "end": 27.275,
+              "text": "one ellipse that explained them all. Counting one hundred thirty-one common syntax names at an eight point"
+            },
+            {
+              "start": 27.275,
+              "end": 33.109,
+              "text": "eight percent cutoff was our star catalog. Deriving the core from physical necessity is our orbital equation."
+            },
+            {
+              "start": 33.609,
+              "end": 39.166,
+              "text": "Instead of assuming a nineteen thirty-six infinite paper tape, we test eight candidate computational floors"
+            },
+            {
+              "start": 39.166,
+              "end": 44.152,
+              "text": "side by side. Real chips are finite state machines coupled to an interactive world where erasing"
+            },
+            {
+              "start": 44.152,
+              "end": 49.45,
+              "text": "a bit costs physical heat, and six independent derivation tracks converge on ten core building blocks."
+            },
+            {
+              "start": 49.95,
+              "end": 54.971,
+              "text": "Across Apple M5 Max, Apple M3 Ultra, and Ryzen silicon using rootless built-in chip"
+            },
+            {
+              "start": 54.971,
+              "end": 61.565,
+              "text": "energy counters with zero administrator overrides, emulating data records, mutable state, channels, or sealed"
+            },
+            {
+              "start": 61.565,
+              "end": 67.313,
+              "text": "interfaces inside one compiler wastes four point eight to fifteen point three times the energy."
+            },
+            {
+              "start": 67.813,
+              "end": 72.547,
+              "text": "Every one of sixty-four held-out language grammars maps cleanly with zero missing categories,"
+            },
+            {
+              "start": 72.547,
+              "end": 77.435,
+              "text": "while we keep the core labeled candidate and still refining until mechanical proof checks close."
+            }
+          ]
+        },
+        "180s": {
+          "video_url": "/media/tv/films/ideal-language-derivation-180s.mp4",
+          "vtt_url": "/media/tv/captions/ideal-language-derivation-180s.vtt",
+          "duration_s": 160.22,
+          "bytes": 13103769,
+          "sha256": "8d8c4a27c11bfa1305315ff4632fd800383e9634684ee63b9c09873958ff1c0f",
+          "hook": "Three-minute deep cut: 8 candidate floors, 17 executed derivation tracks, 3-host encoding joules, energy-landscape survival, and 12 falsifiers.",
+          "transcript": "We used to count the building blocks of software. We counted 131. That number came from a cutoff we chose. Now we derive the blocks instead. Every block must earn its place twice. Fewest pieces. Least energy. Nothing missing. Across more than twelve thousand catalogued programming languages and three hundred fifty measured grammars, our earlier census counted one hundred thirty-one construct names at an eight point eight percent frequency cutoff, and forty-five at twenty-five percent. Any number that moves when you slide a cutoff records human copying habits rather than a physical invariant of computation. Think of inspecting a hundred mechanics' garages. Counting the most common wrenches tells you brand fashion and historical habit. Deriving the smallest toolkit from torque, leverage, and wasted motion tells you what every workshop actually needs, and immediately exposes where popular toolboxes overpay in energy or leave safety gaps uncovered. We formulate the ideal language as a constrained thermodynamic minimization across seven semantic strata: control, state, data, concurrency, capability, interface, and verification. Every candidate primitive faces two strict tests: removing it must either force a global whole-program rewrite, or force a local encoding that burns more than four times the native energy. Testing eight computational floors side by side shows why nineteen thirty-six infinite-tape completeness is a parameter rather than an axiom. Shipped Linux kernel packet filters deliberately reject unbounded loops while powering billions of machines, and Hopfield and memristive substrates preserve all seven strata while adding physical settle beside discrete step. Seventeen of twenty-one deterministic strategies have now executed across twenty-six bit-identical receipts. Six independent non-census tracks agree on the same ten core primitives, plus one optional dynamic capability seal, reaching a unique two-part description minimum of fourteen hundred twelve point six bits versus forty-one hundred twelve bits for the old census. To separate language structure from virtual machine overhead, we measured non-elidable encodings inside one optimizing C compiler across Apple M5 Max, Apple M3 Ultra, and Ryzen silicon using rootless built-in chip energy counters. Emulating algebraic records, mutable cells, channels, or existential seals wastes four point eight to fifteen point three times more joules. When frozen on two hundred eighty-six grammars and tested blindly across sixty-four newly added grammars spanning hardware design, concurrency, and formal proofs, all sixty-four pass with zero new primitives needed. Because four mechanical proof and corpus red-team tracks remain in Wave Three, every page keeps the core labeled candidate and still refining.",
+          "cues": [
+            {
+              "start": 0.36,
+              "end": 4.695,
+              "text": "We used to count the building blocks of software. We counted 131."
+            },
+            {
+              "start": 5.255,
+              "end": 9.391,
+              "text": "That number came from a cutoff we chose. Now we derive the blocks instead."
+            },
+            {
+              "start": 9.951,
+              "end": 15.427,
+              "text": "Every block must earn its place twice. Fewest pieces. Least energy. Nothing missing."
+            },
+            {
+              "start": 15.987,
+              "end": 23.035,
+              "text": "Across more than twelve thousand catalogued programming languages and three hundred fifty measured grammars, our earlier census counted"
+            },
+            {
+              "start": 23.035,
+              "end": 29.875,
+              "text": "one hundred thirty-one construct names at an eight point eight percent frequency cutoff, and forty-five at twenty-five percent. Any"
+            },
+            {
+              "start": 29.875,
+              "end": 36.088,
+              "text": "number that moves when you slide a cutoff records human copying habits rather than a physical invariant of computation."
+            },
+            {
+              "start": 36.648,
+              "end": 42.43,
+              "text": "Think of inspecting a hundred mechanics' garages. Counting the most common wrenches tells you brand fashion"
+            },
+            {
+              "start": 42.43,
+              "end": 48.537,
+              "text": "and historical habit. Deriving the smallest toolkit from torque, leverage, and wasted motion tells you what every"
+            },
+            {
+              "start": 48.537,
+              "end": 55.13,
+              "text": "workshop actually needs, and immediately exposes where popular toolboxes overpay in energy or leave safety gaps uncovered."
+            },
+            {
+              "start": 55.69,
+              "end": 63.234,
+              "text": "We formulate the ideal language as a constrained thermodynamic minimization across seven semantic strata: control, state, data,"
+            },
+            {
+              "start": 63.234,
+              "end": 71.134,
+              "text": "concurrency, capability, interface, and verification. Every candidate primitive faces two strict tests: removing it must either force"
+            },
+            {
+              "start": 71.134,
+              "end": 77.55,
+              "text": "a global whole-program rewrite, or force a local encoding that burns more than four times the native energy."
+            },
+            {
+              "start": 78.11,
+              "end": 84.332,
+              "text": "Testing eight computational floors side by side shows why nineteen thirty-six infinite-tape completeness is a parameter"
+            },
+            {
+              "start": 84.332,
+              "end": 90.606,
+              "text": "rather than an axiom. Shipped Linux kernel packet filters deliberately reject unbounded loops while powering billions of"
+            },
+            {
+              "start": 90.606,
+              "end": 97.142,
+              "text": "machines, and Hopfield and memristive substrates preserve all seven strata while adding physical settle beside discrete step."
+            },
+            {
+              "start": 97.702,
+              "end": 105.523,
+              "text": "Seventeen of twenty-one deterministic strategies have now executed across twenty-six bit-identical receipts. Six independent non-census tracks agree"
+            },
+            {
+              "start": 105.523,
+              "end": 111.547,
+              "text": "on the same ten core primitives, plus one optional dynamic capability seal, reaching a unique two-part description"
+            },
+            {
+              "start": 111.547,
+              "end": 117.148,
+              "text": "minimum of fourteen hundred twelve point six bits versus forty-one hundred twelve bits for the old census."
+            },
+            {
+              "start": 117.708,
+              "end": 125.264,
+              "text": "To separate language structure from virtual machine overhead, we measured non-elidable encodings inside one optimizing C compiler"
+            },
+            {
+              "start": 125.264,
+              "end": 132.294,
+              "text": "across Apple M5 Max, Apple M3 Ultra, and Ryzen silicon using rootless built-in chip energy counters. Emulating algebraic"
+            },
+            {
+              "start": 132.294,
+              "end": 139.323,
+              "text": "records, mutable cells, channels, or existential seals wastes four point eight to fifteen point three times more joules."
+            },
+            {
+              "start": 139.883,
+              "end": 146.586,
+              "text": "When frozen on two hundred eighty-six grammars and tested blindly across sixty-four newly added grammars spanning hardware"
+            },
+            {
+              "start": 146.586,
+              "end": 153.289,
+              "text": "design, concurrency, and formal proofs, all sixty-four pass with zero new primitives needed. Because four mechanical proof"
+            },
+            {
+              "start": 153.289,
+              "end": 159.443,
+              "text": "and corpus red-team tracks remain in Wave Three, every page keeps the core labeled candidate and still refining."
             }
           ]
         }
