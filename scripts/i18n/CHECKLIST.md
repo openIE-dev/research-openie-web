@@ -41,8 +41,8 @@ States: abstract = title and abstract only (complete: false); full = whole text 
 | three-body-solution | full | full | full | full | full | full | full | full | full | full | full | full | full | full |
 | ideal-language-derivation | full | full | full | full | full | full | full | full | full | full | full | full | full | full |
 | liquid-language | full | full | full | full | full | full | full | full | full | full | full | full | full | full |
-| sensory-channel-collapse-bci-intent | abstract | abstract | abstract | abstract | abstract | abstract | abstract | abstract | abstract | abstract | abstract | abstract | abstract | abstract |
-| computational-raid-liquid-silicon | abstract | abstract | abstract | abstract | abstract | abstract | abstract | abstract | abstract | abstract | abstract | abstract | abstract | abstract |
+| sensory-channel-collapse-bci-intent | full | full | full | full | full | full | full | full | full | full | full | full | full | full |
+| computational-raid-liquid-silicon | full | full | full | full | full | full | full | full | full | full | full | full | full | full |
 
 ## Deploy rule
 

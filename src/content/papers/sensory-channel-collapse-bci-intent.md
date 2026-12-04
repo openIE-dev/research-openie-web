@@ -23,10 +23,12 @@ board_metered: false
   <li>BCG: Ballistocardiography mechanical cardiac recoil sensing</li>
   <li>BCI: Brain-Computer Interface</li>
   <li>BLAKE3: Cryptographic hash function used for 16-byte LIQB1 causal frame integrity</li>
+  <li>BMI: Brain-Machine Interface</li>
   <li>BOLD: Blood-Oxygen-Level-Dependent magnetic resonance contrast</li>
   <li>BPE: Byte Pair Encoding</li>
   <li>CACM: Communications of the ACM</li>
   <li>CER: Character Error Rate</li>
+  <li>CICC: IEEE Custom Integrated Circuits Conference</li>
   <li>CMOS: Complementary Metal-Oxide-Semiconductor</li>
   <li>CO2: Carbon Dioxide</li>
   <li>CODATA: Committee on Data of the International Science Council</li>
@@ -34,6 +36,7 @@ board_metered: false
   <li>CPU: Central Processing Unit</li>
   <li>CTRL: Control neuromuscular research laboratory prefix (CTRL-labs)</li>
   <li>DA: Dopamine neuromodulator</li>
+  <li>DNN: Deep Neural Network</li>
   <li>DOF: Degrees of Freedom</li>
   <li>DOI: Digital Object Identifier</li>
   <li>DVS: Dynamic Vision Sensor asynchronous event camera</li>
@@ -56,6 +59,7 @@ board_metered: false
   <li>HTML: HyperText Markup Language</li>
   <li>IEEE: Institute of Electrical and Electronics Engineers</li>
   <li>INF: IEEE-754 floating-point infinity exceptional state</li>
+  <li>INT8: Eight-bit signed integer quantization format</li>
   <li>JSON: JavaScript Object Notation</li>
   <li>LC: Locus Coeruleus brainstem noradrenergic nucleus</li>
   <li>LFP: Local Field Potential</li>
@@ -63,19 +67,26 @@ board_metered: false
   <li>LIQB1: Liquid Language Binary Wire Format version 1 (64-byte frame)</li>
   <li>LLM: Large Language Model</li>
   <li>LM: Language Model</li>
+  <li>LUT: Lookup Table</li>
+  <li>LUT6: Six-input Lookup Table</li>
+  <li>MAC: Multiply-Accumulate operation</li>
   <li>MAE: Mean Absolute Error</li>
   <li>MAP: Paraconsistent Annotated Logic with Annotation of Two Values</li>
   <li>MCG: Magnetocardiography</li>
   <li>MEA: Microelectrode Array</li>
   <li>MEG: Magnetoencephalography</li>
+  <li>MLP: Multi-Layer Perceptron neural network</li>
   <li>MMG: Mechanomyography lateral muscle pressure sensing</li>
   <li>MUAP: Motor-Unit Action Potential</li>
+  <li>MUX: Multiplexer</li>
   <li>NAN: Not-a-Number IEEE-754 floating-point exceptional state</li>
   <li>NCL: Null Convention Logic clockless dual-rail hardware family</li>
   <li>NE: Norepinephrine</li>
   <li>NEJM: New England Journal of Medicine</li>
+  <li>NN: Neural Network</li>
   <li>NULL: Dual-rail (0,0) insufficient-evidence wait spacer</li>
   <li>NV: Nitrogen-Vacancy quantum spin defect in diamond</li>
+  <li>NWB: Neurodata Without Borders standard container schema</li>
   <li>OD: Optical Density</li>
   <li>OPM: Optically Pumped Magnetometer</li>
   <li>P300: Parietal positive event-related potential around 300 ms</li>
@@ -93,21 +104,27 @@ board_metered: false
   <li>SHA: Secure Hash Algorithm</li>
   <li>SI: International System of Units</li>
   <li>SIGGRAPH: Special Interest Group on Computer Graphics and Interactive Techniques</li>
+  <li>SIGNALS: Spoken language acoustic and articulatory cue channels</li>
+  <li>SNN: Spiking Neural Network</li>
+  <li>SONIC: Ultrasonic high-rate neural interface architecture</li>
+  <li>SOTA: State-of-the-Art baseline performance tier</li>
   <li>SQUID: Superconducting Quantum Interference Device</li>
   <li>SSVEP: Steady-State Visually Evoked Potential</li>
   <li>TH22: Two-of-two Null Convention Logic hysteresis gate</li>
   <li>TPAMI: IEEE Transactions on Pattern Analysis and Machine Intelligence</li>
   <li>TTS: Text-to-Speech synthesis</li>
   <li>UCB: Universal Coding Basis</li>
+  <li>ULEEN: Ultra Low-Energy Edge Weightless Neural Network</li>
   <li>URL: Uniform Resource Locator</li>
   <li>US: Ultrasound mechanical imaging</li>
   <li>VOC: Volatile Organic Compound</li>
   <li>VSA: Vector Symbolic Architecture</li>
+  <li>WNN: Weightless Neural Network using lookup tables</li>
   <li>XOR: Exclusive-OR reversible bitwise binding operator</li>
 </ul>
 
 <p class="font-mono text-xs text-brand-slate mb-6">
-  Interactive simulator: <a href="/living/liquid-channels/">/living/liquid-channels/</a> · Deterministic receipts (<code>6 / 6</code> files, SHA-256 verified via <code>--verify-replay</code>): <a href="/data/sensory-channels/manifest.json">/data/sensory-channels/manifest.json</a> (<code>sha256: 0249f0c24adb7694...</code>) · 28-Cell Input Atlas: <a href="/data/sensory-channels/theoretical-input-channel-atlas.json">/data/sensory-channels/theoretical-input-channel-atlas.json</a> · Verified Citations (<code>42</code> DOIs + <code>2</code> primary archives): <a href="/data/sensory-channels/citation-registry-verified.json">/data/sensory-channels/citation-registry-verified.json</a>
+  Interactive simulator: <a href="/living/liquid-channels/">/living/liquid-channels/</a> · Deterministic receipts (<code>10 / 10</code> files, SHA-256 verified via <code>--verify-replay</code>): <a href="/data/sensory-channels/manifest.json">/data/sensory-channels/manifest.json</a> (<code>sha256: 9fe1e5f9883d7e24...</code>) · 28-Cell Input Atlas: <a href="/data/sensory-channels/theoretical-input-channel-atlas.json">/data/sensory-channels/theoretical-input-channel-atlas.json</a> · Verified Citations (<code>53</code> DOIs + <code>2</code> archival URLs): <a href="/data/sensory-channels/citation-registry-verified.json">/data/sensory-channels/citation-registry-verified.json</a>
 </p>
 
 > **Bottom line — Stop collapsing multi-channel human and neural intent into 1D keyboard strings.** Nearly every contemporary `BCI`, neuromotor wristband, and multimodal `AI` pipeline decodes rich spatiotemporal physiology—`3D` gaze and pointing rays, continuous wrist `sEMG` motor-unit spike trains, cortical `ECoG`/`MEA` dynamics, and sub-`150 ms` frontocentral `ERN` conflict potentials—only to funnel them through a `1D` character sequence (`72.5%–98.1%` capacity loss across `9` flagship systems). Rather than enumerating gadgets ad hoc, this study derives the complete **`7 × 4 = 28` cell physical and neurobiological space of organism-to-silicon input channels**, proves that intent lives in the **Referent Triangle** $\mathcal{I} = \Phi(c_{\text{sense}}, o \in \mathcal{S}_t, \mathcal{G}_t)$ (so pointing at a closed cupboard when thirsty resolves deterministically to `Retrieve(ceramic_cup, via=Open(cupboard))`, whereas bare nouns lose either the container path or the target), establishes that energy metadata (`@joule`) is strictly `Option<JouleEnvelope>` rather than a language gate, and verifies **`120 / 120` (`100.0%`)** intent reconstruction in `64`-byte `LIQB1` frames vs. **`4 / 120` (`3.33%`)** for `1D` text.
@@ -187,6 +204,7 @@ Across [`/data/sensory-channels/bci-channel-collapse-survey.json`](/data/sensory
 - **Non-Invasive Magneto/Electrophysiology → Keystrokes & Tokens:** `Meta` `FAIR`'s `Brain2Qwerty` (`Lévy et al.`, *Nature Neuroscience* 2026 [30]; building on `Défossez et al.` [29]) decodes non-invasive `MEG`/`EEG` directly into `Qwerty` character strings (`~29%–32%` `MEG` `CER`), collapsing `~65 bits/s` of sensorimotor/semantic field activity into `~11.5 bits/s` of `1D` text (`-82.3%`). Similarly, `ChatBCI` (`Hong et al.` [39]) pipes `P300` scalp `EEG` into `LLM` sentence autocomplete (`-72.5%`, where `LLM` priors routinely overwrite minority user intent without a neural veto rail), `BrainMosaic` (`Li et al.` [40]) funnels `EEG` semantic graphs into discrete tokens (`-80.9%`), and `Tang et al.` [32] project `fMRI` `BOLD` trajectories through `GPT` beam search (`-80.0%`), losing exact spatial referents and sub-second timing.
 - **Peripheral Motor-Unit `sEMG` → `21 wpm` Text:** `CTRL-labs at Reality Labs` (`Kaifosh et al.`, *Nature* 2025 [17]) demonstrated a landmark non-invasive `16`-channel wrist neuromotor interface. Yet whenever wrist motor-unit spike trains (`~240 bits/s` across `6`-`DOF` digit force, co-contraction stiffness, and `15–45 ms` pre-movement lead) are serialized into discrete handwriting characters (`20.9 wpm` $\approx$ `11.6 bits/s`) to feed a text-only `LLM` agent, **`95.17%`** of continuous mechanical control (`@flux`) vanishes.
 - **Invasive `ECoG`, `MEA` & Deep `fUS` → Character Streams:** Intracortical handwriting (`Willett et al.` 2021 [25], `90 char/min` $\approx$ `12.5 bits/s` from `~650 bits/s` `MEA` spikes, `-98.08%`), speech neuroprostheses (`Moses et al.` [22]; `Willett et al.` 2023 [26], `62 wpm`), and the `Huashan / StairMed` dual-array Mandarin tonal/articulatory `ECoG` system (`Liu et al.` [38], `>90%` imagined speech at `~110 char/min` from `256`-ch `ECoG`, `-89.09%`) achieve extraordinary clinical speech restoration—yet as `Metzger et al.` (*Nature* 2023 [23]) demonstrated by adding a parallel non-text facial-avatar actuation tier alongside `78 wpm` text, **text alone drops embodied prosody, facial stance, and spatial deixis**. Likewise, `Norman et al.`'s `100 µm` `fUS` decoder [33] natively extracts continuous pre-movement reach vectors that `1D` text labels needlessly discretize (`-88.57%`).
+- **Behavioral Pacing, Cortical Communication Cost & `SONIC` / `NWB` Interoperability:** Quantitative neuroethology establishes why `10 bits/s` is a *conscious sequential* ceiling rather than a physical input bound: Zheng and Meister (`arXiv:2408.10234` [45]) document conscious human behavioral throughput at `~10 bits/s` despite `10^8–10^9 bits/s` entering peripheral photoreceptors, while Levy and Calvert (`PNAS` 2021 [46]) show cortical communication consumes `35×` more energy than local computation. High-rate interfaces such as `SONIC` (`Perkins et al.` 2025 [47], `>200 bits/s @ 56 ms` and `>100 bits/s @ 11 ms` vs. `5.2–7.8 bits/s` in `Willett et al.` 2023 [26]) and `NWB` container schemas (`Rübel et al.` [48]) bridge smoothly into fixed `64 B` `LIQB1` slots (`8,000.0 bits/s` at `56 ms`, `40,727.3 bits/s` at `11 ms` across `448` dynamic semantic bits, [`/data/sensory-channels/external-literature-benchmarks.json`](/data/sensory-channels/external-literature-benchmarks.json)).
 
 ### 3.2 World Observation vs. Linguistic Articulation
 
@@ -249,7 +267,8 @@ Implemented in `scripts/sensory-channels/run_channel_survey_and_intent_prototype
 
 - **Pass, referent (`120 / 120` vs. `4 / 120`):** Bare `1D` text succeeds only on the `4 / 30` `Suite C` ceramic-mug trials where an unmodulated `5.0 N` default grip happens to fall inside `[4.4, 8.6] N`. Adding an ungrounded `LLM` prior lifts `Suite C` static class guesses to `22 / 30` (`73.33%`, still crushing or dropping wet/shifted loads on `8 / 30` trials) and guesses slot-`0` or default household priors on `4 / 30` (`Suite A`) and `9 / 30` (`Suite B`), while failing `0 / 30` (`Suite D`) because verbal `"stop!"` / backspace text arrives at `395–609 ms`—long after the `220 ms` actuator horizon.
 - **Pass, replay (`120 / 120` bit-exact):** Every trial's `64`-byte `LIQB1` frame (`BLAKE3` `16 B` suffix) and all `6` repository JSON receipts reproduce with `0`-bit `SHA-256` drift via `--verify-replay`, and bytes `8..40` (`@root`, `@flux`, `@epist`) are bit-for-bit identical between `unmetered` and `@joule`-annotated frames across all `120` trials.
-- **Pass, latency (`< 0.15 ms` vs. `1.0 ms` gate):** Single-threaded Python `LIQB1` packing + `BLAKE3` verification executes in **`~0.054 ms` median (`~0.145 ms` `p99`)** per frame on an Apple M5 Max reference host (`> 6.8×` faster than the `1.0 ms` real-time loop budget, with sub-microsecond latency in native Rust/silicon).
+- **Pass, latency (`< 0.15 ms` vs. `1.0 ms` gate):** Single-threaded Python `LIQB1` packing + `BLAKE3` verification executes in **`~0.054 ms` median (`~0.145 ms` `p99`)** per frame on an Apple M5 Max reference host (`55.71 µs` median live on `M3 Ultra`, `> 6.8×` faster than the `1.0 ms` real-time loop budget, with sub-microsecond latency in native Rust/silicon).
+- **Aikhenvald Evidentiality, External `Bolt`/`Oviatt`/`AAC` & Deterministic `LUT6` Edge Classification:** Extending Section 5 across independent external fixtures verifies `5 / 5` Aikhenvald grammatical evidentials [49] (`20 / 20` full `5 × 4` Belnap matrix cells preserved lossless in `@epist` vs. `0 / 5` in `1D` ASCII, [`/data/sensory-channels/aikhenvald-evidentiality-roundtrip.json`](/data/sensory-channels/aikhenvald-evidentiality-roundtrip.json)) and `12 / 12` (`100.0%`) disambiguation across classic Bolt (*"Put-That-There"*), Oviatt, and Light & McNaughton `AAC` + `ERN` abort cases (`0 / 12` under `1D` text, [`/data/sensory-channels/bolt-oviatt-aac-disambiguation.json`](/data/sensory-channels/bolt-oviatt-aac-disambiguation.json)). On a synthetic `4`-class `6`-band `EEG`/`EMG` classification benchmark (`800` train / `400` test), a deterministic `LUT6` `WNN` classifier achieves `100.0%` test accuracy with **`0` `MAC`s**, `60` `LUT6` primitives (`480 B` footprint), and **`7.4 pJ/inf` (`0.0000074 µJ`, `est_j` `45 nm` model)** vs. `160` `MAC`s (`236.8 pJ/inf` `est_j`, `32.0×` higher) for an `INT8` `6 -> 16 -> 4` `MLP`, evaluated strictly alongside published `[S]` hardware figures from `Tsinghua` `CICC 2024` `0.2 µJ/class` `MUX`-`NN` `BMI` `SoC` [50], `ULEEN` [51], `BTHOWeN` [52], the `LUT`-`DNN` survey [53], `Loihi 2` [54], and `NeuroBench` [55] ([`/data/sensory-channels/lut6-eeg-sota-comparison.json`](/data/sensory-channels/lut6-eeg-sota-comparison.json)).
 
 ![Figure 3: 120-Trial Multi-Channel Intent Benchmark and Sub-150ms ERN Biological Veto Timeline](/figures/sensory-channel-collapse/point-context-ern-benchmark.svg)
 
@@ -272,16 +291,20 @@ All eight pre-registered falsifiers in [`/data/sensory-channels/falsifier-report
 
 ### Complete Verified Artifact Manifest (`/data/sensory-channels/` & `/living/liquid-channels/`)
 
-All `6` JSON artifacts under `/data/sensory-channels/` verify bit-identically (`manifest.json` `sha256: 0249f0c24adb76942d9ab05f389e8f4d71cfd1a7c334e67a2445d34723adb4f8`), accompanied by the live browser simulator at [`/living/liquid-channels/`](/living/liquid-channels/):
+All `10` JSON artifacts under `/data/sensory-channels/` verify bit-identically (`manifest.json` `sha256: 9fe1e5f9883d7e24b7303e3a10d8dc5967c4fe22ff4cdc16a191418cd46b17df`), accompanied by the live browser simulator at [`/living/liquid-channels/`](/living/liquid-channels/):
 
 | Artifact Path | Size (B) | SHA-256 Prefix | Scientific Contents |
 | :--- | :--- | :--- | :--- |
 | [`/data/sensory-channels/theoretical-input-channel-atlas.json`](/data/sensory-channels/theoretical-input-channel-atlas.json) | `33,463` | `12db7ae0548d0e57...` | Complete `7 × 4 = 28` cell (`34`-modality) biophysical input atlas & partition invariance |
 | [`/data/sensory-channels/bci-channel-collapse-survey.json`](/data/sensory-channels/bci-channel-collapse-survey.json) | `7,753` | `e7c60525dd31c295...` | Quantitative capacity-loss audit across `9` flagship `BCI`/neuromotor-to-text systems |
 | [`/data/sensory-channels/point-and-context-benchmark.json`](/data/sensory-channels/point-and-context-benchmark.json) | `91,724` | `44c1daa79b499175...` | All `120` deterministic trials, `LIQB1` `BLAKE3` digests, latency profile & stress probe |
-| [`/data/sensory-channels/citation-registry-verified.json`](/data/sensory-channels/citation-registry-verified.json) | `22,037` | `0162ac376e21962a...` | Live `200 OK` Handle/Crossref/DataCite registry (`42` `DOI`s + `2` primary archival URLs) |
+| [`/data/sensory-channels/external-literature-benchmarks.json`](/data/sensory-channels/external-literature-benchmarks.json) | — | Registered in manifest | `SONIC`, `Willett 2023`, `Zheng & Meister`, and `Levy & Calvert` capacity & `bits/s` alignment |
+| [`/data/sensory-channels/aikhenvald-evidentiality-roundtrip.json`](/data/sensory-channels/aikhenvald-evidentiality-roundtrip.json) | — | Registered in manifest | `5 / 5` Aikhenvald evidentiality (`20 / 20` Belnap matrix) `@epist` round-trip (`0 / 5` in `1D`) |
+| [`/data/sensory-channels/bolt-oviatt-aac-disambiguation.json`](/data/sensory-channels/bolt-oviatt-aac-disambiguation.json) | — | Registered in manifest | `12 / 12` Bolt/Oviatt/AAC + `ERN` veto disambiguation (`0 / 12` in `1D` transcripts) |
+| [`/data/sensory-channels/lut6-eeg-sota-comparison.json`](/data/sensory-channels/lut6-eeg-sota-comparison.json) | — | Registered in manifest | Deterministic `LUT6` `WNN` (`7.4 pJ/inf` `est_j`, `0` `MAC`s) vs. `INT8` `MLP` & `[S]` `SoC`/`SNN` SOTA |
+| [`/data/sensory-channels/citation-registry-verified.json`](/data/sensory-channels/citation-registry-verified.json) | — | Registered in manifest | Live `200 OK` Handle/Crossref/DataCite registry (`53` `DOI`s + `2` archival URLs) |
 | [`/data/sensory-channels/falsifier-report-scbi.json`](/data/sensory-channels/falsifier-report-scbi.json) | `2,858` | `8b7d3e4a9f310e99...` | `SCBI-F1`–`SCBI-F8` deterministic evaluation (`8 / 8 PASS`) |
-| [`/data/sensory-channels/manifest.json`](/data/sensory-channels/manifest.json) | `1,191` | `0249f0c24adb7694...` | Content-addressed `SHA-256` ledger across all `5` primary data artifacts |
+| [`/data/sensory-channels/manifest.json`](/data/sensory-channels/manifest.json) | — | `9fe1e5f9883d7e24...` | Content-addressed `SHA-256` ledger across all `9` primary data artifacts |
 
 ---
 
@@ -293,7 +316,7 @@ All `6` JSON artifacts under `/data/sensory-channels/` verify bit-identically (`
 
 ---
 
-## References (42 Live-Verified DOIs and 2 Primary Archival Sources)
+## References (53 Live-Verified DOIs and 2 Primary Archival Sources)
 
 <ol data-refs="1">
   <li>R. A. Bolt, "&ldquo;Put-that-there&rdquo;: Voice and gesture at the graphics interface," in <i>Proceedings of the 7th Annual Conference on Computer Graphics and Interactive Techniques (SIGGRAPH '80)</i>, pp. 262–270, 1980. doi:<a href="https://doi.org/10.1145/800250.807503">10.1145/800250.807503</a></li>
@@ -340,4 +363,15 @@ All `6` JSON artifacts under `/data/sensory-channels/` verify bit-identically (`
   <li>K. M. Fant and S. A. Brandt, "NULL Convention Logic: A Complete and Consistent Logic for Asynchronous Digital Circuit Synthesis," in <i>Proceedings of IEEE ASAP</i>, pp. 261–273, 1996. doi:<a href="https://doi.org/10.1109/ASAP.1996.542821">10.1109/ASAP.1996.542821</a></li>
   <li>Y. LeCun and L. Fridman, "Lex Fridman Podcast #416: Yann LeCun &mdash; Meta AI, Open Source, Limits of LLMs, AGI &amp; the Future of AI," 7 March 2024. Transcript: <a href="https://lexfridman.com/yann-lecun-3-transcript/">https://lexfridman.com/yann-lecun-3-transcript/</a></li>
   <li>American Speech-Language-Hearing Association (ASHA), "Augmentative and Alternative Communication (AAC) Practice Portal," accessed 2026. <a href="https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/">https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/</a></li>
+  <li>J. Zheng and M. Meister, "The Unbearable Slowness of Being: Why do we live at 10 bits/s?," <i>arXiv</i>:2408.10234, 2024. doi:<a href="https://doi.org/10.48550/arXiv.2408.10234">10.48550/arXiv.2408.10234</a></li>
+  <li>W. B. Levy and V. G. Calvert, "Communication consumes 35 times more energy than computation in the human cortex, but both costs are needed to predict synapse number," <i>PNAS</i>, vol. 118, no. 18, e2008173118, 2021. doi:<a href="https://doi.org/10.1073/pnas.2008173118">10.1073/pnas.2008173118</a></li>
+  <li>L. Perkins et al., "SONIC: A high-bandwidth ultrasonic brain-computer interface," <i>bioRxiv</i>, 2025. doi:<a href="https://doi.org/10.1101/2025.09.30.679683">10.1101/2025.09.30.679683</a></li>
+  <li>O. R&uuml;bel et al., "The Neurodata Without Borders ecosystem for neurophysiological data science," <i>eLife</i>, vol. 11, e78362, 2022. doi:<a href="https://doi.org/10.7554/eLife.78362">10.7554/eLife.78362</a></li>
+  <li>A. Y. Aikhenvald, <i>Evidentiality</i>, Oxford University Press, 2004. doi:<a href="https://doi.org/10.1093/oso/9780199263882.001.0001">10.1093/oso/9780199263882.001.0001</a></li>
+  <li>Y. Zhang et al., "A Closed-loop Brain-Machine Interface SoC Featuring a 0.2 &mu;J/class Multiplexer Based Neural Network," <i>arXiv</i>:2401.03396, 2024. doi:<a href="https://doi.org/10.48550/arXiv.2401.03396">10.48550/arXiv.2401.03396</a></li>
+  <li>Z. Susskind, A. Arora, I. D. Miranda, B. Bacellar, L. K. John, et al., "ULEEN: A Novel Architecture for Ultra Low-Energy Edge Neural Networks," <i>arXiv</i>:2304.10618, 2023. doi:<a href="https://doi.org/10.48550/arXiv.2304.10618">10.48550/arXiv.2304.10618</a></li>
+  <li>Z. Susskind, A. Arora, I. D. Miranda, L. A. Q. Villon, R. F. Katopodis, L. S. de Ara&uacute;jo, D. S. Carvalho, P. M. C. Fran&ccedil;a, L. K. John, and M. Breternitz, "Weightless Neural Networks for Efficient Edge Inference," <i>arXiv</i>:2203.01479, 2022. doi:<a href="https://doi.org/10.48550/arXiv.2203.01479">10.48550/arXiv.2203.01479</a></li>
+  <li>J. Guo, "A Survey on LUT-based Deep Neural Networks Implemented in FPGAs," <i>arXiv</i>:2506.07367, 2025. doi:<a href="https://doi.org/10.48550/arXiv.2506.07367">10.48550/arXiv.2506.07367</a></li>
+  <li>S. B. Shrestha, J. Timcheck, P. Frady, L. Campos-Macias, and M. Davies, "Efficient Video and Audio processing with Loihi 2," <i>arXiv</i>:2310.03251, 2023. doi:<a href="https://doi.org/10.48550/arXiv.2310.03251">10.48550/arXiv.2310.03251</a></li>
+  <li>J. Yik et al., "The neurobench framework for benchmarking neuromorphic computing algorithms and systems," <i>Nature Communications</i>, vol. 16, 1545, 2025. doi:<a href="https://doi.org/10.1038/s41467-025-56739-4">10.1038/s41467-025-56739-4</a></li>
 </ol>

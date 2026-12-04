@@ -1,0 +1,116 @@
+{
+  "cases": [
+    {
+      "aikhenvald_category": "visual_witnessed",
+      "ascii_1d_preserved": false,
+      "decoded": {
+        "belnap_lam": 0,
+        "belnap_mu": 1,
+        "evid_code": 1,
+        "evidentiality": "visual_witnessed",
+        "sense_mask": 2,
+        "witness_tag14": 1001
+      },
+      "default_belnap_state": "AFFIRMED",
+      "description": "Direct visual observation (eye-gaze fixation + scene ray)",
+      "evid_code": 1,
+      "liqb1_blake3_prefix16_hex": "aaad19e8a52ded21d203b56a3a3d6beb",
+      "liqb1_frame_bytes": 64,
+      "liqb1_roundtrip_preserved": true,
+      "sense_carrier_mask_hex": "0x2",
+      "standard_1d_ascii_intent": "Select(cup_1)"
+    },
+    {
+      "aikhenvald_category": "nonvisual_sensory",
+      "ascii_1d_preserved": false,
+      "decoded": {
+        "belnap_lam": 0,
+        "belnap_mu": 1,
+        "evid_code": 2,
+        "evidentiality": "nonvisual_sensory",
+        "sense_mask": 5,
+        "witness_tag14": 1002
+      },
+      "default_belnap_state": "AFFIRMED",
+      "description": "Auditory, tactile, or sEMG proprioceptive contact witness",
+      "evid_code": 2,
+      "liqb1_blake3_prefix16_hex": "0a2953f83e99fe4174bdf37eed157c7b",
+      "liqb1_frame_bytes": 64,
+      "liqb1_roundtrip_preserved": true,
+      "sense_carrier_mask_hex": "0x5",
+      "standard_1d_ascii_intent": "Select(cup_2)"
+    },
+    {
+      "aikhenvald_category": "inferred_logic",
+      "ascii_1d_preserved": false,
+      "decoded": {
+        "belnap_lam": 0,
+        "belnap_mu": 1,
+        "evid_code": 3,
+        "evidentiality": "inferred_logic",
+        "sense_mask": 65,
+        "witness_tag14": 1003
+      },
+      "default_belnap_state": "AFFIRMED",
+      "description": "Physical/causal inference from observed state & container graph",
+      "evid_code": 3,
+      "liqb1_blake3_prefix16_hex": "3322676d6c00949852286016acffcce1",
+      "liqb1_frame_bytes": 64,
+      "liqb1_roundtrip_preserved": true,
+      "sense_carrier_mask_hex": "0x41",
+      "standard_1d_ascii_intent": "Select(cup_3)"
+    },
+    {
+      "aikhenvald_category": "assumed_prior",
+      "ascii_1d_preserved": false,
+      "decoded": {
+        "belnap_lam": 0,
+        "belnap_mu": 0,
+        "evid_code": 4,
+        "evidentiality": "assumed_prior",
+        "sense_mask": 64,
+        "witness_tag14": 1004
+      },
+      "default_belnap_state": "NULL_WAIT",
+      "description": "Default prior expectation without direct sensory witness",
+      "evid_code": 4,
+      "liqb1_blake3_prefix16_hex": "f5c052c6de09fce298b83d38f06af4b1",
+      "liqb1_frame_bytes": 64,
+      "liqb1_roundtrip_preserved": true,
+      "sense_carrier_mask_hex": "0x40",
+      "standard_1d_ascii_intent": "Select(cup_4)"
+    },
+    {
+      "aikhenvald_category": "reported_hearsay",
+      "ascii_1d_preserved": false,
+      "decoded": {
+        "belnap_lam": 1,
+        "belnap_mu": 1,
+        "evid_code": 5,
+        "evidentiality": "reported_hearsay",
+        "sense_mask": 1,
+        "witness_tag14": 1005
+      },
+      "default_belnap_state": "CONFLICT_HOLD",
+      "description": "Secondhand linguistic/agent report unverified by direct sensor",
+      "evid_code": 5,
+      "liqb1_blake3_prefix16_hex": "06275d2fa31b12af8cffe1ea1ceeabce",
+      "liqb1_frame_bytes": 64,
+      "liqb1_roundtrip_preserved": true,
+      "sense_carrier_mask_hex": "0x1",
+      "standard_1d_ascii_intent": "Select(cup_5)"
+    }
+  ],
+  "categories_tested": 5,
+  "citation": {
+    "doi": "10.1093/oso/9780199263882.001.0001",
+    "ref_id": "aikhenvald_2004"
+  },
+  "full_5x4_belnap_matrix_preserved": "20/20",
+  "gate_passed": true,
+  "liqb1_preserved_count": 5,
+  "pinned_date": "2026-12-03",
+  "schema": "openie.sensory_channels.aikhenvald_evidentiality_roundtrip.v1",
+  "standard_1d_ascii_preserved_count": 0,
+  "unmetered_vs_joule_semantic_slice_divergences": 0
+}

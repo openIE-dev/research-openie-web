@@ -7,6 +7,7 @@ import LiveCallDock from '../components/live/LiveCallDock.astro';
 import { getShellStrings } from '../i18n';
 import { studies } from '../data/studyList';
 import coverageSummary from '../data/coverage-summary.json';
+import canonicalCounters from '../data/canonical-counters.json';
 
 interface Props {
   title: string;
@@ -203,13 +204,13 @@ const ftrLinkCls = 'py-1 min-h-[24px] flex items-center font-body text-[12px] no
               <a href="/live/" class={`${ftrLinkCls} text-emerald-300 hover:text-brand-cyan`}>Research Live (Voice &amp; Video)</a>
               <a href="/syndication/" class={`${ftrLinkCls} text-brand-slate hover:text-brand-cyan`}>Syndication (X · Medium · TikTok)</a>
               <a href="/blueprint/" class={`${ftrLinkCls} text-brand-slate hover:text-brand-cyan`}>Planetary media blueprint v1.0</a>
-              <a href="/tutorials/" class={`${ftrLinkCls} text-brand-slate hover:text-brand-cyan`}>Interactive tutorials (24 labs)</a>
-              <a href="/liquid-silicon/" class={`${ftrLinkCls} text-brand-cyan hover:text-brand-white`}>Liquid Silicon Bridge (9 Targets)</a>
-              <a href="/hardware-constellation/" class={`${ftrLinkCls} text-brand-amber hover:text-brand-white`}>Silicon Constellation (11 ISAs · 14 Fabrics)</a>
-              <a href="/constellation/" class={`${ftrLinkCls} text-brand-cyan hover:text-brand-white`}>Language Constellation (12,117 · Λ* · L*_φ · N64)</a>
+              <a href="/tutorials/" class={`${ftrLinkCls} text-brand-slate hover:text-brand-cyan`}>Interactive tutorials ({canonicalCounters.catalog.guided_labs} labs)</a>
+              <a href="/liquid-silicon/" class={`${ftrLinkCls} text-brand-cyan hover:text-brand-white`}>Liquid Silicon Bridge ({canonicalCounters.silicon.ledger_targets_total} Targets · {canonicalCounters.silicon.raid_live_reported_j_vendors} Live Vendors)</a>
+              <a href="/hardware-constellation/" class={`${ftrLinkCls} text-brand-amber hover:text-brand-white`}>Silicon Constellation ({canonicalCounters.silicon.isas_total} ISAs · {canonicalCounters.silicon.fabrics_total} Fabrics)</a>
+              <a href="/constellation/" class={`${ftrLinkCls} text-brand-cyan hover:text-brand-white`}>Language Constellation ({canonicalCounters.constellation.catalogued_languages.toLocaleString()} · Λ* · L*_φ · N64)</a>
               <a href="/automation-pipelines/" class={`${ftrLinkCls} text-brand-amber hover:text-brand-white`}>Software Automation Pipelines &amp; TCO</a>
               <a href="/standards/" class={`${ftrLinkCls} text-brand-amber hover:text-brand-white`}>Clean-Room vs. Standards Bridge</a>
-              <a href="/replication/" class={`${ftrLinkCls} text-emerald-300 hover:text-brand-cyan`}>External replication kits (26)</a>
+              <a href="/replication/" class={`${ftrLinkCls} text-emerald-300 hover:text-brand-cyan`}>External replication kits ({canonicalCounters.catalog.replication_kits})</a>
               <a href="/offline/" class={`${ftrLinkCls} text-emerald-300 hover:text-brand-white`}>Offline Kiwix .zim &amp; .tar.zst</a>
               <a href="/about/" class={`${ftrLinkCls} text-brand-slate hover:text-brand-cyan`}>About</a>
               <a href="/glossary/" class={`${ftrLinkCls} text-brand-slate hover:text-brand-cyan`}>Glossary</a>

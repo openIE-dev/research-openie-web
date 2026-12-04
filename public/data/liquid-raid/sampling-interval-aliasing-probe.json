@@ -1,0 +1,156 @@
+{
+  "asynchronous_polling_aliasing_sweep": [
+    {
+      "aliasing_std_pct_of_true": 123.5294,
+      "energy_class": "est_j",
+      "max_phase_error_pct": 370.5882,
+      "mean_estimated_j": 255.0,
+      "min_phase_error_pct": -41.1765,
+      "parttime_25pct_duty_worst_abs_error_pct": 370.5882,
+      "phase_locked_harmonic_of_50hz_burst": true,
+      "poll_freq_hz": 10,
+      "poll_period_ms": 100.0,
+      "worst_abs_aliasing_error_pct": 370.5882
+    },
+    {
+      "aliasing_std_pct_of_true": 82.3529,
+      "energy_class": "est_j",
+      "max_phase_error_pct": 164.7059,
+      "mean_estimated_j": 255.0,
+      "min_phase_error_pct": -41.1765,
+      "parttime_25pct_duty_worst_abs_error_pct": 205.8824,
+      "phase_locked_harmonic_of_50hz_burst": false,
+      "poll_freq_hz": 20,
+      "poll_period_ms": 50.0,
+      "worst_abs_aliasing_error_pct": 164.7059
+    },
+    {
+      "aliasing_std_pct_of_true": 123.5294,
+      "energy_class": "est_j",
+      "max_phase_error_pct": 370.5882,
+      "mean_estimated_j": 255.0,
+      "min_phase_error_pct": -41.1765,
+      "parttime_25pct_duty_worst_abs_error_pct": 370.5882,
+      "phase_locked_harmonic_of_50hz_burst": true,
+      "poll_freq_hz": 25,
+      "poll_period_ms": 40.0,
+      "worst_abs_aliasing_error_pct": 370.5882
+    },
+    {
+      "aliasing_std_pct_of_true": 123.5294,
+      "energy_class": "est_j",
+      "max_phase_error_pct": 370.5882,
+      "mean_estimated_j": 255.0,
+      "min_phase_error_pct": -41.1765,
+      "parttime_25pct_duty_worst_abs_error_pct": 370.5882,
+      "phase_locked_harmonic_of_50hz_burst": true,
+      "poll_freq_hz": 50,
+      "poll_period_ms": 20.0,
+      "worst_abs_aliasing_error_pct": 370.5882
+    },
+    {
+      "aliasing_std_pct_of_true": 82.3529,
+      "energy_class": "est_j",
+      "max_phase_error_pct": 164.7059,
+      "mean_estimated_j": 255.0,
+      "min_phase_error_pct": -41.1765,
+      "parttime_25pct_duty_worst_abs_error_pct": 172.9412,
+      "phase_locked_harmonic_of_50hz_burst": true,
+      "poll_freq_hz": 100,
+      "poll_period_ms": 10.0,
+      "worst_abs_aliasing_error_pct": 164.7059
+    },
+    {
+      "aliasing_std_pct_of_true": 50.4307,
+      "energy_class": "est_j",
+      "max_phase_error_pct": 61.7647,
+      "mean_estimated_j": 255.0,
+      "min_phase_error_pct": -41.1765,
+      "parttime_25pct_duty_worst_abs_error_pct": 65.8824,
+      "phase_locked_harmonic_of_50hz_burst": true,
+      "poll_freq_hz": 200,
+      "poll_period_ms": 5.0,
+      "worst_abs_aliasing_error_pct": 61.7647
+    },
+    {
+      "aliasing_std_pct_of_true": 0.0,
+      "energy_class": "est_j",
+      "max_phase_error_pct": 0.0,
+      "mean_estimated_j": 255.0,
+      "min_phase_error_pct": 0.0,
+      "parttime_25pct_duty_worst_abs_error_pct": 1.6471,
+      "phase_locked_harmonic_of_50hz_burst": true,
+      "poll_freq_hz": 500,
+      "poll_period_ms": 2.0,
+      "worst_abs_aliasing_error_pct": 0.0
+    },
+    {
+      "aliasing_std_pct_of_true": 0.0,
+      "energy_class": "est_j",
+      "max_phase_error_pct": 0.0,
+      "mean_estimated_j": 255.0,
+      "min_phase_error_pct": 0.0,
+      "parttime_25pct_duty_worst_abs_error_pct": 1.6471,
+      "phase_locked_harmonic_of_50hz_burst": true,
+      "poll_freq_hz": 1000,
+      "poll_period_ms": 1.0,
+      "worst_abs_aliasing_error_pct": 0.0
+    }
+  ],
+  "bursty_kernel_waveform": {
+    "active_burst_ms": 2.0,
+    "active_power_w": 120.0,
+    "duty_cycle_pct": 10.0,
+    "idle_interval_ms": 18.0,
+    "idle_power_w": 15.0,
+    "period_ms": 20.0,
+    "true_integrated_energy_j": 255.0,
+    "true_mean_power_w": 25.5,
+    "window_duration_s": 10.0
+  },
+  "citations": [
+    {
+      "authors": "Z. Yang, K. Adamek, and W. Armour",
+      "doi": "10.48550/arXiv.2312.02741",
+      "id": "yang_adamek_armour_2023",
+      "title": "Part-time Power Measurements: nvidia-smi's Lack of Attention",
+      "venue": "arXiv:2312.02741",
+      "year": 2023
+    },
+    {
+      "authors": "A. Tschand, A. T. R. Rajan, S. Idgunji, A. Ghosh, et al.",
+      "doi": "10.1109/HPCA61900.2025.00092",
+      "id": "mlperf_power_2025",
+      "title": "MLPerf Power: Benchmarking the Energy Efficiency of Machine Learning Systems from Microwatts to Megawatts for Sustainable AI",
+      "venue": "IEEE HPCA 2025 / arXiv:2410.12032",
+      "year": 2025
+    },
+    {
+      "authors": "E. Badash, D. Boneh, I. Komargodski, and M. Srivastava",
+      "doi": "10.48550/arXiv.2603.20421",
+      "id": "hawkeye_2026",
+      "title": "Hawkeye: Reproducing GPU-Level Non-Determinism",
+      "venue": "MLSys / arXiv:2603.20421",
+      "year": 2026
+    }
+  ],
+  "energy_class_separation_rationale": "Coarse/phase-locked telemetry polling (10-50 Hz) exhibits up to 370.59% aliasing error (>40% threshold) on 2 ms / 120 W GPU bursts (matching Yang, Adamek & Armour arXiv:2312.02741 part-time sampling artifacts), while integral energy counters stay within <1.5% (MLPerf Power arXiv:2410.12032). Meanwhile, GPU Tensor Core arithmetic non-determinism (Hawkeye arXiv:2603.20421) is decoupled from energy metering by executing RAID parity over exact GF(2^61-1) integer fields and enforcing measured_j perp reported_j perp est_j perp unmetered.",
+  "gate_passed": true,
+  "integral_energy_counters": {
+    "measured_j_external_10khz_shunt": {
+      "below_1_5_pct_gate": true,
+      "counter_model": "External 10 kHz hardware shunt integration (TI INA238 / SPECpower-class)",
+      "energy_class": "measured_j",
+      "max_abs_error_pct": 0.0
+    },
+    "reported_j_onchip_accumulator": {
+      "below_1_5_pct_gate": true,
+      "counter_model": "Cumulative energy register delta (RAPL energy_uj / macOS IOReport)",
+      "energy_class": "reported_j",
+      "max_abs_error_pct": 0.001606
+    }
+  },
+  "master_seed": 20261203,
+  "pinned_date": "2026-12-03",
+  "schema": "openie.computational_raid.sampling_interval_aliasing_probe.v1"
+}

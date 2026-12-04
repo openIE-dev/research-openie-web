@@ -16,7 +16,7 @@
   "orcid": "0009-0000-0000-0000",
   "author_attribution": "Open Interface Engineering, Inc. (Public Benefit Research · Signed Provenance · Self-Checked)",
   "provenance_status": "Signed Provenance · Self-Checked",
-  "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+  "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
   "synthetic_media_provenance": {
     "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
     "gb_45438_2025_aigc": {
@@ -450,8 +450,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "1a89bb57c31fb9a1522419e4642e3e5b01dbf54f957bcc8bea33e62c8938e4f6",
-      "ed25519_signature": "42772ce86a1ba05cd4b59a69f3cdbd90c808c096f3961b8ed28280aba864794c4e930821bb8c2b4d281339ed55f8f51268200bb8957479a7961c790635c11702",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "0b67600fc31c79512d9b35781c4b616c51c981834e9e18a70fb98e1198704b57d7401ce07ed7e94d374205bb3cdfc63dc1dc092a49a7dd2046356478bf2aa306",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:45s:en:studio",
@@ -486,8 +486,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "8509215f5ae87895a0bf68ef12f782394712ecc8e6c98791931b2dbf06ab976c",
-      "ed25519_signature": "5ea040f5f6e204169b21bf6a7d5fbd85fa8cbfb399c73c62f3f47b2fec13d351171b3c9797bd9d7b8a2dd44361bac84e25e7e8b009b0e46c97ba2c487cae5c04",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "247a48273997da5e4eda0d5324378cb44c76c50ac51530afa1d259ffd130f4c36ca5f172a140e4d4ceb718aa6a3d46ec19b931e8ebe7ff0dffa800db3f0eff01",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:90s:en:studio",
@@ -522,8 +522,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "72b863e43d110f6df0049a65308317172eac9e66d5f688ba203a66f50503e0a1",
-      "ed25519_signature": "5d1cbd3913eec599fc7d507406a4417ea2744e556206d99aba5407b1aeef4a0a79bbeda940847de126694324c13c3145a7a5923fc43f661dfff1924858243c05",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "69419641884ab1f7a884befd531a77ae03fffb6e487fcdd78afa519451bcadb81b87da58f4cd04e9001d70195701f971818e0c3f2cdd6396fd58c3a57271ca0a",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:180s:en:studio",
@@ -558,8 +558,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "bea7e8dbc564950db1d48224ad5fc611638d78e409de2750b6b68215507a3d94",
-      "ed25519_signature": "3b5082bf55a32939efd99cb05c514c086aab59138a98eaf681ceff365220c8a210ad7847e32caef357c96c17f66e75771bd25cdec553fdf1e1f9194a6d1fb10f",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "e0beeb1cd43e6142e202024b26eadf9a5c2ca337d8111d9fc1ed0a1c064c8b66af319bb598be8fb10352f4895f2f4e7012e169dbc0c6251d1e6b86788f4db405",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:tiktok-9x16:en",
@@ -592,8 +592,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "6d5059a26d69af5d15bfff6afea7e7d13bdc6a053d105c8c2b98a92cccf05862",
-      "ed25519_signature": "0da9b3c02ece3abfb9f379e5e33e382c318be594af2c7c76e782fe7e0de0d2d50dd9a2c545bbb789d046858aa64cafa0dd1c78035b247a40bfbc5a8ada67b609",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "37fbe8bbbfed77a761fd11f6e3a69b1e78c4f41ffacd4dfe7c215253042522636f7b6f2c200e0d646cb7842622736321ea3320a941d80cc7e3ba17db9a813909",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s-ad:en",
@@ -626,8 +626,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "ced16a5f2a1b8c624d7bd4f9d1c4c1d9ad1869d03bbb13662cd21d521d1a60e2",
-      "ed25519_signature": "6295e7c3f98696c3fdf77d83ef31b361efedbf9d9d6c588d42641abd8ddc8f5c5af00b361e43d3b34523857acd1dba1d2a3115c908235122a74f0540df9abb03",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "25e25425f99eecb981211ba3832a770c670983da9978a67e5c4767219e43ae3d0994bdf9293aadb192c3365589410cb4bd4a9aa6e80b37696c96199139a84302",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:en",
@@ -667,8 +667,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "9c6c2e3ab18ebea574f0a11600b6163ebee3227bad097fc2590a722145122bbb",
-      "ed25519_signature": "043a9f5bb68f81025eebc810c7c01fc6459157f1be8da5f450c1b0ab52397974130bbae71a07386ff4944c1f9d414e1c3a25dce8f8b836279f1240b6081afb00",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "ba302dc86df5bcad9c81cb6d418a2ea19f9173302e4117a4babeaa6a10001ad49e21fa762527f29cbaa1e7a26095eb5e00c6489abb935d1523187e0a947f800e",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:zh-Hans",
@@ -708,8 +708,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "71808323b9535277177942811f3f17fc4399b34a460b2ab687efc722ebdab6a0",
-      "ed25519_signature": "4a991d31606637175730ba9222d9b39fc216c62960f1725a7687047e46f2453db32b0db3e89de97e1654fb24c6c08890bc061698fd75665716a0c5c75ea79b0c",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "888ed5d91dd4bc99a7978cf9897a38ab3b4f34ae65a76e67f8b94d69c82b200fd474ca2b28eeedeae7f0d9f8456defbe8e4408df614326733f123844bb0e9f0c",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:hi",
@@ -749,8 +749,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "c63ebbde2903c803c062253f4080dc0d972078b20aef460e77af37c3517ecce1",
-      "ed25519_signature": "707fd7b740d75e9844e4f60723e802eb9e34b27be628a79b707e57a93c5027abc74ffd9673a99c1563e33d014245110aebcbd5cb322d530aa5f12852115e0904",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "4988e5e6e422d0265bbfa211052b5e16c059a4c3c37d69856273cbc70f70c1f6b569eeb84a6a3a8bc650e442512b1570c64011669acd7b84353f42da4942b90d",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:es",
@@ -790,8 +790,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "b867b701bd52ad3d2afc1f602a21e3b034407a54d6550a18f6999242bae1922d",
-      "ed25519_signature": "d3594c15c24521f4180b1017602ebd306f409d38d6ca815602982d47d5461b53ce05af6879b7f8f049bb8b21406182fe8dd02455186fa4819f9b37584f317c0d",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "b4d8f456c473ca0b6948da85e685e9d5b7efe1b6ce21a4d5f5bea416bd3a593a386ae4ee51e66aaaa5b51786efa32caceef5642ae466ca021243aad35e034906",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:ar",
@@ -831,8 +831,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "44624b3ce1bb836cad40d98d1dacef3d87a1d9685f6d0006dbf765999cb1f15d",
-      "ed25519_signature": "5d110e3bdf17695f133042b92be7f8a20508e7dad3013abc5843beda8a0116c673646f15eecdffaeea8f702ee003c4ad1e5d121e490651d3ed6c57a124624808",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "0d97dd334777d8cbafeca824351a3e54ef95e5d78a1013ef3683c575c4d755d1c82eeea81f23bdd6e65da07d2c709bae0e45612d5640e062794c9ea8f6778f0a",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:fr",
@@ -872,8 +872,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "2638ae7de62f93296c942ac447df46f0064ceddc28d4946e3c86c89f97e72b93",
-      "ed25519_signature": "bd37dac03380556c2669ffaa983a17c734de850fce61472c9c413dedaaa80b46035d44b69f574b4adc92cf258e22ae14aad9b24a5efb05b70a48f639f5c9cc05",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "659f22f7a3c5c4ed8284d93fef8cd3adb5f9cb225e925fe5c90fc42a23f35cc42cabeb2ea5d89cf3af4af3213145cfffc014b0291943fa5b9dc141425d6acb0a",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:bn",
@@ -913,8 +913,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "e6e878fd3e0999b7c0ee3a73f431839389dee245e47a1d79fb9e0b9fb7e40193",
-      "ed25519_signature": "0ba2658ac33b5935a6b35fc6bf82133bbdc6660ebbe67281c81306c5a15011e2a42fdc3c52b1009dc9ded2a669d7c432430c8281331c0cea45fe23ab9259bc03",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "0cd9cb136690662d5a7d48927190867c2409c9560609135d7daa0d51d0bf1684a165155623dccc84243d327f55065cd7d08b7fda2a706b29c433e260c0f7f40d",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:pt",
@@ -954,8 +954,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "a19407abee4c7a63187cbcd0d0e77981e8972ba5657273f048bd9f4902c8c57f",
-      "ed25519_signature": "692a92cf75c71fc30c6ea4d7bb0494235d3f0f8b5e037e42693150d784e5d6b7e93503da69971344ada3a261f2ec96adedc2def1e0090f29647501f68668c70d",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "09f898f5d4eef96dbcbde9ffcbf27b940706d6759be7f190a608013de31b4cd94bd6374cde9a260d0af7a3223f9e927dafa2c7787c15111a47140fdd8e31c70d",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:ru",
@@ -995,8 +995,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "e371c84dbb3469225a2ef977facb5fc6b83165ff4264fff53d33ed33370483e1",
-      "ed25519_signature": "af4a89e17725a3ef11d2ef87fbeed16cc6cfb508ff1aec9dca29b7d73836323ab4aab8bf318f8bd35ff86860a0071e7cb24cb00579d4befeadeaeb120ebf8f04",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "8bc9858451a485af4636236cd38d6a17a3f96b7a1322d157526d23e8f1ff775912b54f95992f63d45332fa0a0326921a76296aa70bed397c4a8caa08a2b0d103",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:ur",
@@ -1036,8 +1036,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "3d394281bc7f9b160a8cfcbbbf0770c4eac2b07fefaf6527adf2b14e2cff2970",
-      "ed25519_signature": "7b0a92d5051fa44bd5bd5b3a39abda2897abf15f9825432121272b6aeb02704970fb65737ade6cfad5a5a77cef5faaa1aeff20c52e0fc0d224d5732de4c17009",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "5a375f264bafd0b005238670ae679f92c990f6b32c70c40e92fb6dbd20b5ec321d96f8e4466558a8576cb34bb205cbe01a29f7167001f870180c17021f0fe303",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:id",
@@ -1077,8 +1077,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "cff83a5464e41a01f835b8020eaa4581250d41b61a5284d8cba3b88ddc0a54fc",
-      "ed25519_signature": "da0bb42b2e4f76caa11b66f520a6bde4926f16c014f144720452634969b14d2b4d2dd7a91e6fba34b6b510d110ea135c9431b7321b0af3697612eca6364d4a09",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "39bc6c0de9939d93ba7b46bf5e08ff8f73401ef96fe6e24f81abca93f340457a88fa3b3f166cbd7ae7744124889648f09ae98864229870db6bc947a88e91d70c",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:sw",
@@ -1118,8 +1118,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "b2a46cad0d386a5bf60a5a6e940aeb92021c4dbd7de6fca62746e415a8e027c3",
-      "ed25519_signature": "73187fe47a234a752ac0a29af14f89bc600b162e1534b62987d25f93798f8223d4bffc5d03d45c0fc4860fa26d1b6459f289dd6892bc281c40893667dd9fb609",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "8c51343fc57fd4f401cfe92c544ee66df2160c6eea37334a673b4306a873af047c130456cc9f8efe387d3db8068cc34c3e40a288330a7901932c6359350ed804",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:de",
@@ -1159,8 +1159,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "262690a8d217bd9459d2b1ac8071b416adea710716b30a3c674b3c16a71fc98f",
-      "ed25519_signature": "5ba2bb92bdc3c181926611899dd6378cc22e80bc670c02e1a781bc1ffd0d675dff85d0f0be979da07a79519a166d31544dac817b1d38c1e0b8344a4dcdf62f07",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "b3824a2d06c89d372d2a5a9c4e37d7b0eb30b9b61d641c06aae9907d5d338d04bb07cb822b46797f6d1d1c82e6196fee68b30f962ff3640b1e5c77b8ff356e0f",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:ja",
@@ -1200,8 +1200,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "040f286a3160e8f4d7647b14a2ec7f1c154c0e832266f7844ff0a52a0b9d60c5",
-      "ed25519_signature": "dd086766a55f15f495ddf0808d47a144171f7a392678eeabec5f89f66f17e91a66a98c1a8223b65d70d6a55dcb4a885107ab2024f29afa600ee01efea2696c0b",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "3417462f54d11cb8e955786637c1787a2ac378ec0f8dfed20842665016666e62158789d52befa0e80f1ff576e5be1158d6b2a41a3f42f3cae4e39aff9d04230a",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:mr",
@@ -1241,8 +1241,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "718162d0a2f00e89c1d7171aed52d4eff813e8b5fb83e553207aff3ee6f92a36",
-      "ed25519_signature": "517fb47647ed02db346ab279eb7ad5bae5db9fbe9d8cd845c00890d9b28997e907b38a9aa63a7c1c8718ee3a834a38a298a112096f0cffed93e4155f3e336b05",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "19b67f81d7b65c20284bb894372e8137f121fe83c7ff9f335ac0e2023df55b7e49776b3813599540bb400aabe2d6f359b488bf41cf67a87a68d20586584b7c01",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:te",
@@ -1282,8 +1282,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "b70ccb08ae5868db9e232c584c507874ccb5c9ae83899b1ad4c977a2fc2c4ef2",
-      "ed25519_signature": "39f4f9fb1bc52633b1d3b52aaf714bf8b9da99d29fad30fbb3efce45d3034cd8af3997afabe45b7edcadc9180de6e537fe735c750ad923276c8cd84ff3916b0f",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "575ac0a2f88817cf006f645fb5bf77e443fdeade88181ef1c669cd5357fa82b9c5dbd89541474594da110e564e4fad410c16b5af3cc196a22ec56e7884ee6104",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:tr",
@@ -1323,8 +1323,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "4de61e1037267b9ecf2171dbca6d43983a337a7c99048e914d0eb7ec910f4900",
-      "ed25519_signature": "c0ac2ec9f39050167b6723b30227bec249e6b0ca38ee085a926b7daa10dca399c08bc845eb7e14778e7f8824915d761f5c0786302d17b3b61aa7a4ba277adb01",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "c1446b99e0afa2a92616843b248d45dd3c7dbf9aa471a7ad98f212d571c0308bbd1d41d705cd33e6f19fcb65cb12d3e5cbdedffa716353e381ff6d564be0f304",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:ta",
@@ -1364,8 +1364,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "a6207248a1d609a0e07baf0d7e04850640fd7d4e01749d4290d0c3d1b03d3a73",
-      "ed25519_signature": "5844f78f31da9d91492b8e64e8e19b2c4d8867aebe8a9c7981428d5b1642eb8e31afb9ed656949a1dcfbdb303c1cceafbd79d06a1c18aa71ec493e92263f0308",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "79ce14876667e49b20423f130ca79bf71acf45db78844079d545f3138d8eb878a929046310469edf1c436049e2e33480b05f55d8b61c16e18a3f4947baf2c608",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:vi",
@@ -1405,8 +1405,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "b8bd6bb11d6217b8cf9a7970610847a5e85d821733e35ec715975b333a3b61f2",
-      "ed25519_signature": "612527b3eb1f47313b02947385bb3594a24db99e35807bbeba4a525a7dedfb9aa5050af55a91941ddde20409cac3d95ea0de94e92893828a233465cccc1a520c",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "0a23f321dc2f545aaa2a9686ed09758195da24a7f6e6d43b51c5f3fec72b4d388404d3f5374f9ddee867dd58fbae044255ee80f4d19a3ce872fab57f44904700",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:ko",
@@ -1446,8 +1446,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "e7aefabb4ccaf144ec4d10a7e4a1a293f2d94a669a7e60e703751838f4b7ace5",
-      "ed25519_signature": "a4db8e2244567f930665af66ca7a797afd061f5852be680361182c6ed1c7bddfc554e88ac34071777aabf84c8bea72654e4b8c1833047c1a32cd13960aa3130a",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "8c0fe3f29bb50b9ef3c1a47fd255843fb9758604680693c178d3d418f4506d3028cd4a501f2c86fb15b67613c09183032f34fcad867c23452cbe4b923a9c3604",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:ha",
@@ -1487,8 +1487,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "6517bed8ab3be5effb5eb649535aae75bff5d84e19b911f1bfaf495e98f39062",
-      "ed25519_signature": "f79def76bb2dedc7dd10f0e2c1d8930354724333ec29bf36359ce9517ff3104a475f38723e51a5e7a8b59a44700df1b9aef241d00ec658ff1f7d336c41461205",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "3061307500906d1fd3c28f9800566264df1c8793016e38615df1e8016049cc8ee7724f99cade4902bb95b8594dad79d293140f1e98592430bc80503fb1011c0b",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:yo",
@@ -1528,8 +1528,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "480a05cdf3221188e896df334b3664ca634d9df68b9bfb4c5e6baa0258c1bca5",
-      "ed25519_signature": "fff0faa7460bf64dc63a3ac7843c2c80c3bfed1dc01562f96cbf01fbe0054f71be4add000ed18d362933acc4819355ec1101bcb122ab3f9c613db8770f4bca0f",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "960cf9dc9964e1a6d41028a271f7bbef48b97e26bb9e13a32cb49e75aa09a3828968e1dd0afcff6b9c9b038f9a1017cc497076a06b00eba44e1e4f1a8c0f5c07",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:am",
@@ -1569,8 +1569,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "636a33c4712a12effa644e3c7cf89211719ae31937896610b47d665d8436d4f9",
-      "ed25519_signature": "732d995a81820ed3d68e71c29cc63a969c465fd97b14cb12f122a1e649bf8c6746ca2c51593e254be38a517d1b7a59358b523a4245baf0f302b5b07b08e0dc05",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "7b9ab310cd738b2909d224419144a293ee47a313972c9b7e89ce3138075a8864b154a9ec3c9afb0c2f864aee7dc7e2c4c01690dcac51305c33cd1fb900f60c07",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:fa",
@@ -1610,8 +1610,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "b9c1dd93ebb31b36bc985846c22c464eb0fe50df581305cdce9d14c7ee4d7f65",
-      "ed25519_signature": "b8dbcc948478c167820e0b5e19bab83f33d87770d228cd4f28b377ab08ec4bcce93dfc56953a05ee9f3e12a1e8298108c4f65b172d0917fb221f3aecd9d13405",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "f5c0abd74a4e98d7463e8639c91547d748a1ac6142dca7290a9cbec06d2eb9ad4860a58eb405befff902730f71332b2922a1a6993d98dec35d9e2399d5a16200",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:pa",
@@ -1651,8 +1651,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "a01e800cf7013a7aea3c364ccf7a83bc3f98c9a38f7e57114e8c9586d139c0cf",
-      "ed25519_signature": "c1712c4239451149c2eb1ca45d7466df6f459766f461f79e6a5d73f2ed740702043730dd56d1a4b109a7660724350e4612fb72acf4011a341b2dc4dc910ac80c",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "9afbfb65809e32ff1b988ea133ef7b6e2d157ad62374f055aa46a1dd143d6b107cbfc6dc044572211c73c9df4f345dcae4656494908b683b8c99f6cc70f92404",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:tl",
@@ -1692,8 +1692,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "3b1b9f80fb09ff200971711f9fb19133ac62e86140d659a69d7613b4d538a490",
-      "ed25519_signature": "e9e5e6d419f16c12652c41be6b3e85f8cc4d45cd11dc34b50141d674810096f94c1bf83404592bfcb54eb074c1281e0450298a3dda2f3d24ad691f9f7dcd5d0e",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "37032ff2e7241b382dbe3e7d3033ede4c0e188ce70143bc5437f436b30303c39e7bcc1ff1764426a4cf3de792ace7357ce68ad8d4511c2f6f8fd64b6bc1e5a0b",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:th",
@@ -1733,8 +1733,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "077ca7407030be3a8de7ddd8170a3bad25c2bee34d9f2d818b0111cb52733dd6",
-      "ed25519_signature": "0215c8a0772d34ebf480362928ada49093e1f012bd139f1ee7cfb5452180dba5cfc5e73f87525b035b18aae6359994aed6ab9240fcb40b3a330dd10ce8a2aa07",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "aabc63883c633b317e66a445ebd121a5a9e89977e6f5cc2717249062f5522af562ab503a5c54ec4fe6faa6f3b26972580bdb30fc2cc50c249ffe8e8536ca8a07",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:my",
@@ -1774,8 +1774,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "675c382d9a83b9893bde63740591dc4acf1540b3307728eec311d88b2805a9f5",
-      "ed25519_signature": "408bb031090fc1f799fe60aa1db026d2744db362d24cd22ac8e00e09504e845b488c55d659d17cee579c2111ae8dd25e192da0020f29bff60cf9ff1ff0233006",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "938092cd0e84a0ea2e9101a6d4aac235129e2bc0b2d75c37b733e2836ed588c10d7adf696f51648749beb0609476e5f3080f34d61f84896f7a01470f46928e07",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:jv",
@@ -1815,8 +1815,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "b0b74fdb0395cb2fd2a54327c7b88f1c05a09d5ec80f50d1cc3f7401ffa71ddd",
-      "ed25519_signature": "d79f723c82982daf6755c7f3cfd690ee876b7faa8fbe184d1acc7d1126450bb10d14b469f8fe18bac3027c5857095b1744f39be9723be5eaa52f56047b3ec208",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "da861cfe55038c8e3dc95a0178fb7d91b9361ca44fae7c98c80c5bcbc37c8ad45b08aeb38159ead32ba5a3029a1026ff031f1fcc330b34cfcc69bb7297ee9b0f",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:ig",
@@ -1856,8 +1856,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "389e0065f3f8591946677e92bd808ab9e504bb7d57f8de6c1dd94ed15608e651",
-      "ed25519_signature": "77244a6547abaabf6577b16ce63f3ebd53c7e9febd569969283ad7ef8e2fc40329dd25deaf2a583edcbc17f52401c2cde0a4cc6565c7e2fb32e15cd1f537b905",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "47f4b712d79b65a64847650a9d821f1539852d01def54a20d9b5b2cd6a08d9ccb24442f99053935f01a4e450a55c2e5057721238a9678d70eabb9eaac666450e",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:zu",
@@ -1897,8 +1897,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "635c1e61acf20996e346aed9e9e3e3e77dfbaf69f5461d2ee2a5bc6914401417",
-      "ed25519_signature": "9d4e2ce2a2f916752c800e793c0a7ab2aa95fa366f4bc94d31805e592d46822799e4ff6ad735c7ce4c22b62df1d20e47f0815cee8dc899c04a9db6e2e10e1f0e",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "9bf69918cea78d5c449cbf729ba207d588034f9e51aa33233bb54ebea11afd9470805e34a28babed09089b2f5c2c1a7318686447d63476510941b902b5146604",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:bg",
@@ -1938,8 +1938,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "05e5c38d716a90b353cd24ab3b26c01c7e7ea8f494eda476171495aa3498c138",
-      "ed25519_signature": "e97e8a9977269beb9a1606872e3194d2c06ccbb82bf8013c8f9ff3ce1f01e3fa1d57392548c37abc0768e3854495e605f164a2f9adc0ec3f20ccbbf558be8806",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "0482ab89cf8ea2b2bb2ae4336e9fcb87bc70ce4c2759ce9f4d3f471ee97c681ba981c89bdcd90013a796d0b7b90cb2f91a581dcf159370368ded523ca93a5601",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:ca",
@@ -1979,8 +1979,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "e419a54db09f45d149c80e6874182556398c5eb530c42f422fb2d572ebeaf966",
-      "ed25519_signature": "873d29aca024bce4337ed70462ef1201d60e659a13b5cf19f0d44c8d0e7fb11fb584078328914da204ff56e859a4e3116ea3ab52b0a855c32c80f89c111eda02",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "c2659372bd085133fc4a241d9ad61e8deb2fd4367867902cc028a884a88896e76c76c418d3fb200f81e9ea158cb007c4597d864246a2e116ef228cff2d9c5a05",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:cs",
@@ -2020,8 +2020,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "4802bc76373b41655770d9ca3b9487a09157162d924fca2587c666f4b0057fdf",
-      "ed25519_signature": "55d9a203d4e2e847bfd8e6c606db7cf98e1be78124ceecde9d453b9aa9af6da82f2520c539695af193de7014052528a81b38cafcd231b087d92dd299b5252700",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "a5e0ab111191cfc57c4a02952e30415afa655c0b4c6d25e7a2c2840fd0f31d3ed73731cec8ffbfede03c65910eec14e9c466015ca158803d834f2c5374eed708",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:da",
@@ -2061,8 +2061,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "c8757f067ef79f623dd61ec16bb2750591fb3d11f3bb2ee1628ea80f34aec9f6",
-      "ed25519_signature": "f433dc0ef28db1a764732ada21ba6c8bcb1bcf9d4bfd912c109283ba3a99b2d67370f92f0a1b33877f718b60852745072b5d5f147a6d9820b4403a5de618150c",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "56f852a669756d0415442090fdb3c452644615dcbebd87a84d2ed8de7776027f8dea1710d98493a2f166c96352e861d1bd1d2cf67fa53b0ec6fd67040415f80f",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:el",
@@ -2102,8 +2102,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "440d8a49f59b7f88f8a85385fe03d60cda3733b69d0290d34c1936d9b74b6337",
-      "ed25519_signature": "e7b36db3ee803d997db201e234d4c108bb5881c33cf7eb13b843430f0a308200ff61fb22a201d9a5bc33d2db1b856f32f5ce3f5abf172129ea940470832fc902",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "3da564bcfa5915cfd5fcb4b4c3f4f951c74679c28de0d8bb92aabcef36a24967273ad59cbfa030d370879ad6a421c2c623994730725972a88ca0fe52f521b502",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:et",
@@ -2143,8 +2143,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "45b67ff8f6aa9e9b36ebceaae74cc38d6c83e7fe2b9e1d908c700739a48e44cc",
-      "ed25519_signature": "a361f9563b313bda894beaedc2d0675c5bf9a5995c8d1de170d0fd9b0e7056731ba431fe23efddd4cbc7365eee61b1e2fdbeaf9f9712a62fcb1f2d2dc9994d03",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "08e20c048f2f10ccbc2bfb93b4b8df7cb6837595527d624585e77b3cbb7cc55d0e136bc5c0235cdf0cd8796d9767707239d4b1f925ee5a94deb8a46297168b0c",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:fi",
@@ -2184,8 +2184,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "81947938dfc6a229df4e51d9a8cec033af56b5b6fd4350cbe43d5a94b877a358",
-      "ed25519_signature": "bce36cf6007062b90096ecb111e2d12327a3f2c185904b9e015c75f84cd8dcef5ef67f69b17af1989b187902c06d73cb0382043d2cfec616d0bce49259614d06",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "01672f2166af4e933b0ba1c56d065146e83d73875b01f74bb9a8395223124cb542ab1476bc0750a47031a7dbdb2b8e97899f4d59bb3cd7fd439ee12a68bfc809",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:gu",
@@ -2225,8 +2225,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "37abec1453963e623a88eea3a2e9753f24330076ea58d421b1a90bb3c00b41a0",
-      "ed25519_signature": "97ab06f694ae12f46bf80b0961cdfb82c449de151a1b279399be6d95891bb8b022592f09584318bb798d0e01e60a7100fddc80428b7db8584a58e8c06c33000f",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "749334946fbc740ace9701ada1e385fc1586baa7273923eabd6099e66a607612ceb3766b19cdf46a47946b9560020b5919dfe43a95b4ee33305e683b994e5c0c",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:he",
@@ -2266,8 +2266,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "2808125c890b29b4eefc9aa60c41c4323c21ef961839c9e19251b99535554163",
-      "ed25519_signature": "271bb0745e7ec33713815ff493b7f46b5b339fbbb0010df8bd41126cee127dd69ab9ea5cf9f6c537c0d5e7c57803939ecc737caace8d8130493c7b2591eb7109",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "29cb45bf14246ba0703f6a553ad43350fd38c5e6b8b85be0253ffb090fc16dbf894676a425358f5f2bef6db9a52a7df74c13ed7a8d3cb52983c3e9de98f3dc0f",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:hu",
@@ -2307,8 +2307,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "67c14af1cc94e9096eacf6c5a435f5c197ac172f7c6863a240500f202ab69e7c",
-      "ed25519_signature": "8398a2d831a6990d3aace4efedccf039f418ee87b496534a30a8ccaa703592cf8073bbc1dd59dac51c809a8199af444a56fcd18b89443729fc34309ed4ef3500",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "c311738fe6a38ff3bce579920e9e57084af93f0e354c32e78970fb299be397e37a9977ee1e2ba1b5875d9fca365b93e07a45f712f0725834cbb41540a39de504",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:it",
@@ -2348,8 +2348,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "e6ba16970ab7fbe8ab41c2fa86d0e3a56df65ac89f7fae48c929125bf3174be5",
-      "ed25519_signature": "55ccd340e58f8544c1b75294e67cda14f68cc148e58e9bb836e95f80aecafe1ec36373acc4377e31f70381d69b656bea6ee9211d7e5b99f886791f80949e200c",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "f8a96525966dfde56231af7271f6dd8f35d6676bbcbfcbe3b5c29b479c5c75af8382e018a07a4247873081930274b42db8489575177e7c29fd8335abd76d3102",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:kn",
@@ -2389,8 +2389,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "969f53761b196f62a51ee74ae2262af2c976e5aba8dceab6c4d4d05f6578bdd8",
-      "ed25519_signature": "3e0df63b5e188a952b19f7577cb79122ad6fc2540b1fb69d1f7de908d51bc8e331c6698c22229254ae21c46829b405dca1b287e82bc18e4b01e30ad57dd00004",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "9b1cf8b762bcc5ecdee31e0801c5f37a1490ea3fc5c36bad5c7d51a9faec365d5e441cb2e29b63fdd7d7176d10786fa92632cb43bed1a4a7a7d9893670af8802",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:ml",
@@ -2430,8 +2430,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "a831deac155f2cc3a331c2fd0ac0add045cba71960582bb2519f571c9f3116d4",
-      "ed25519_signature": "9effab6935fde5fd2e66b4c23d82b2b1f5ab4eaba48d055b9c086dd17977fc27dfc225747fc3d040261298d08460a18dd26f2a97cb2ddcfb010bdcdc7f968706",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "f9464c74c1046d514c66b8ddcf38a1f75c29d2983131cd894d86af1286fec6277a0ee78c5ba6064636c2bd7eb1fa0e377d9576b4f0005ce9261ad8cfb00a7304",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:nl",
@@ -2471,8 +2471,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "9bc50fcb30c96ddab5b6fa9eb515b2d07e35cdf8a255520ed944a81885ee50ca",
-      "ed25519_signature": "b684de2c1f1464c17871a2a7a699ccad2d2b52fd04387027e8335040aa4bf6da10910ae88f68cffbccb4df9b910c17a8cb7b6368ecc0165c5a402480cfb4960b",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "15406b5f15d4bbcd4b1bf637bca7134caa8a579249a90513aeef1ab9d5e459c62f8b99128072944e8391168daf5373bf031e33f1efb498cdf38a06274ab56908",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:pl",
@@ -2512,8 +2512,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "58f7f897989b35f6e2e1c1e9d014bcf587fbf6a1b67cbc9ee906bc7175a8faf8",
-      "ed25519_signature": "5a4540ea0973e08a702f9217012b5b017127e0372eec4d6b80de2d4d88251c6e65a64fa594b39f27993e0a07afd9a2e8aaf497f74789c7e93b85a8e1aa775e0f",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "f4cadb3d1eab487f63f49ed0e30ae20eb5b497cf8fcd6f88abaaaafa9b5ac1a1470d72888c9ad34719e45778f867ddd7ef0d3bf308627fbfde85773fe7fdb40b",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:ro",
@@ -2553,8 +2553,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "38255c75ee9c15908b97e95466f191bd78de68dad33270e031901c68b675d012",
-      "ed25519_signature": "ec70885d14d12f9101cd4b1a12c06bbfded823c2523f881c276b63ea42a4aeefe2323217e1d348ddba8babee9e350a4358bc0949d59a515f4bdcb9ece402220f",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "e98d51d2ad7cb67ab87862f8b69950ea97db903d49264082951e76cc6c91e02b2a989786bd7705e3457918e85182c96e37515c255b24996394c114f4ae6d4b00",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:sl",
@@ -2594,8 +2594,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "0d37b3d68dbdb7435623c670e43f337e3a5ef4955231b1f543844412c536e32b",
-      "ed25519_signature": "2857bafee611e4a8868e1b283839f1d487c5ef6a7ba4d2f8a5ac6d72c92090baa354b4333636b044ef0ab500afe156dd5eb2cdaa12b0c2a6fadf74cc2fd75109",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "400ba77c0a3391214ad3c577690b790a5d8eee34cc5537a1fabb8319825a2bc16967871bbc6b14493547ec7aa3a1df0c1d709ecfe5e766ab1f57fc4832538c0c",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:sv",
@@ -2635,8 +2635,8 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "53eaeb5e94ef1710b7cbbec713295550c6c9d6fbeb86e86c74c540d272b92fce",
-      "ed25519_signature": "cafaa708b95bd689c9b8f28e15823f678b1c0845c8b86b6564f681abaf0178627b535927e925430c86e1b5875510566ce194d566207f6db9b8b43e5441efca05",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "39c836b2f28fa1c816448d0ac8cf2ec545b5ef1aa65e5446b114535ae3ee6757056b4f2c726bca80e2c30a4ead8cc2d37cabca685d3b0ce2909b9e0180d65405",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     },
     {
       "variant_id": "var:eco-avalanche:15s:uk",
@@ -2676,14 +2676,14 @@
       "licence": "CC-BY-4.0",
       "variant_doi": "Zenodo deposit pending",
       "blake3_hex": "d9f9c7d06bdb63e94ab60976177a04386507853ad8e09f92ea4fa8bd8a143d91",
-      "ed25519_signature": "d5e33f570413ca65f217ed6248ebbd21785d1f1cda1b0659087397e40b6d926fc0bf131a446085c4518975b2de1d1f3111b5731a931a22d139937bb8aee62c01",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+      "ed25519_signature": "b3a951a269d0638d478f3a7a22e4aa32f8c435227489eb5fbc21d04ee17968f4298a3ce94a0ad3b273ddd791d37c07829ab142320e4a036ddc9bf889ead7020f",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
     }
   ],
   "manifest_signature": {
     "algorithm": "Ed25519+BLAKE3-256",
-    "blake3_hex": "62e01330165bbe13fed563d2f7e73c67dbc26cf5be1041686fb4a37b71775c1c",
-    "ed25519_signature": "742226dae68630f9e8ce13b326cb9e8ade1087752d026bf027fa76432ae6289ca43963ab113ab145e963b17865c100d1ceed7906206450ffde3f305e8203ef0f",
-    "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141"
+    "blake3_hex": "489d42db9397d134f658464e2d2c559c59c0148892324af0a9ac1331a60e8f27",
+    "ed25519_signature": "d0476cb236bdcca01b233f1a8b9c5c00bbe81f377bc4da005159e42ed34e85d08618a790b3058602a0f46de6d9fd5d1f86285dac675ab5e38d4d169f5ceca80f",
+    "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de"
   }
 }

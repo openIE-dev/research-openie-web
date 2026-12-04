@@ -1,0 +1,150 @@
+{
+  "fixtures": [
+    {
+      "collapsed_1d_transcript": "put that there",
+      "epist_hold_abort": false,
+      "fixture_id": "BOLT-01",
+      "ground_truth_intent": "Move(obj=red_block_B, dest=pad_east_2)",
+      "liqb1_blake3_prefix16_hex": "b11e3635f30e5e99c0bdc5495bb3a8a5",
+      "liqb1_resolved": true,
+      "paradigm": "bolt_1980_deixis",
+      "sense_carrier_mask_hex": "0x43",
+      "text_1d_resolved": false
+    },
+    {
+      "collapsed_1d_transcript": "move that over there",
+      "epist_hold_abort": false,
+      "fixture_id": "BOLT-02",
+      "ground_truth_intent": "Move(obj=blue_ship_3, dest=sector_nw)",
+      "liqb1_blake3_prefix16_hex": "81a57a13109b1cc0b6cc2cdcd7fc3d90",
+      "liqb1_resolved": true,
+      "paradigm": "bolt_1980_deixis",
+      "sense_carrier_mask_hex": "0x43",
+      "text_1d_resolved": false
+    },
+    {
+      "collapsed_1d_transcript": "delete that",
+      "epist_hold_abort": false,
+      "fixture_id": "BOLT-03",
+      "ground_truth_intent": "Delete(obj=draft_layer_4)",
+      "liqb1_blake3_prefix16_hex": "7dc7f040627219f3a31cbe2ab69cf4b5",
+      "liqb1_resolved": true,
+      "paradigm": "bolt_1980_deixis",
+      "sense_carrier_mask_hex": "0x43",
+      "text_1d_resolved": false
+    },
+    {
+      "collapsed_1d_transcript": "copy that here",
+      "epist_hold_abort": false,
+      "fixture_id": "BOLT-04",
+      "ground_truth_intent": "Copy(obj=node_sensor_7, dest=slot_cursor_0)",
+      "liqb1_blake3_prefix16_hex": "85d63ceca7375d0f7ce042d7837c3286",
+      "liqb1_resolved": true,
+      "paradigm": "bolt_1980_deixis",
+      "sense_carrier_mask_hex": "0x43",
+      "text_1d_resolved": false
+    },
+    {
+      "collapsed_1d_transcript": "select [ASR: write/right] one",
+      "epist_hold_abort": false,
+      "fixture_id": "OVIATT-01",
+      "ground_truth_intent": "Select(side=right_panel, gaze_deg=+14.2)",
+      "liqb1_blake3_prefix16_hex": "deb3b1c941dba51539ed5ee677146427",
+      "liqb1_resolved": true,
+      "paradigm": "oviatt_1999_noisy_fusion",
+      "sense_carrier_mask_hex": "0x47",
+      "text_1d_resolved": false
+    },
+    {
+      "collapsed_1d_transcript": "zoom [ASR: 12dB SNR masked]",
+      "epist_hold_abort": false,
+      "fixture_id": "OVIATT-02",
+      "ground_truth_intent": "ZoomRegion(bbox=vessel_fork_2, pen_lasso=1)",
+      "liqb1_blake3_prefix16_hex": "c45e9eef6211ca667d961edc6b78411a",
+      "liqb1_resolved": true,
+      "paradigm": "oviatt_1999_noisy_fusion",
+      "sense_carrier_mask_hex": "0x47",
+      "text_1d_resolved": false
+    },
+    {
+      "collapsed_1d_transcript": "open this file [2 overlapping icons]",
+      "epist_hold_abort": false,
+      "fixture_id": "OVIATT-03",
+      "ground_truth_intent": "Open(file=telemetry_log_B, dwell_ms=260)",
+      "liqb1_blake3_prefix16_hex": "24d4ae3d51967324ec117576806b25b5",
+      "liqb1_resolved": true,
+      "paradigm": "oviatt_1999_noisy_fusion",
+      "sense_carrier_mask_hex": "0x43",
+      "text_1d_resolved": false
+    },
+    {
+      "collapsed_1d_transcript": "route [OOV label] to monitor",
+      "epist_hold_abort": false,
+      "fixture_id": "OVIATT-04",
+      "ground_truth_intent": "Route(source=eeg_ch14, sink=display_2)",
+      "liqb1_blake3_prefix16_hex": "31419e9f6c9578fc092096897e999c58",
+      "liqb1_resolved": true,
+      "paradigm": "oviatt_1999_noisy_fusion",
+      "sense_carrier_mask_hex": "0x47",
+      "text_1d_resolved": false
+    },
+    {
+      "collapsed_1d_transcript": "need [spastic gaze jitter]",
+      "epist_hold_abort": false,
+      "fixture_id": "AAC-01",
+      "ground_truth_intent": "AAC_Request(item=suction_assist, emg_confirm=1)",
+      "liqb1_blake3_prefix16_hex": "0d23c6192289989cd5d56bd07592d298",
+      "liqb1_resolved": true,
+      "paradigm": "clinical_aac_2referent",
+      "sense_carrier_mask_hex": "0x46",
+      "text_1d_resolved": false
+    },
+    {
+      "collapsed_1d_transcript": "water [2 cups in reach]",
+      "epist_hold_abort": false,
+      "fixture_id": "AAC-02",
+      "ground_truth_intent": "AAC_Request(item=straw_cup_left, gaze_ray=1)",
+      "liqb1_blake3_prefix16_hex": "a494d8ab216b059576f68e7dd9e9a9a1",
+      "liqb1_resolved": true,
+      "paradigm": "clinical_aac_2referent",
+      "sense_carrier_mask_hex": "0x46",
+      "text_1d_resolved": false
+    },
+    {
+      "collapsed_1d_transcript": "call [ERN 108ms abort before 220ms]",
+      "epist_hold_abort": true,
+      "fixture_id": "AAC-03",
+      "ground_truth_intent": "AbortCommit(target=nurse_call, state=CONFLICT_1_1)",
+      "liqb1_blake3_prefix16_hex": "e592b682298041d8bb41f094acf05237",
+      "liqb1_resolved": true,
+      "paradigm": "clinical_aac_interrupted_abort",
+      "sense_carrier_mask_hex": "0x44",
+      "text_1d_resolved": false
+    },
+    {
+      "collapsed_1d_transcript": "send [ERN 96ms veto vs 460ms verbal]",
+      "epist_hold_abort": true,
+      "fixture_id": "AAC-04",
+      "ground_truth_intent": "AbortCommit(target=msg_draft, state=CONFLICT_1_1)",
+      "liqb1_blake3_prefix16_hex": "7c92cefaad85c858e8d06019d98cc834",
+      "liqb1_resolved": true,
+      "paradigm": "clinical_aac_interrupted_abort",
+      "sense_carrier_mask_hex": "0x44",
+      "text_1d_resolved": false
+    }
+  ],
+  "gate_passed": true,
+  "liqb1_multichannel_accuracy": 1.0,
+  "liqb1_multichannel_resolved_count": 12,
+  "pinned_date": "2026-12-03",
+  "primary_refs": [
+    "bolt_1980",
+    "oviatt_1999",
+    "light_mcnaughton_2014",
+    "gehring_1993"
+  ],
+  "schema": "openie.sensory_channels.bolt_oviatt_aac_disambiguation.v1",
+  "text_1d_accuracy": 0.0,
+  "text_1d_resolved_count": 0,
+  "total_fixtures": 12
+}

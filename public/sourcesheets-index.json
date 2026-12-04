@@ -2,8 +2,8 @@
   "schema": "openie.planetary.sourcesheets_index.v1",
   "generated_at": "2026-12-02T02:00:00Z",
   "studies_count": 41,
-  "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-  "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+  "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+  "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
   "synthetic_media_provenance": {
     "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
     "gb_45438_2025_aigc": {
@@ -95,10 +95,10 @@
       "variants_count": 105,
       "voiced_15s_langs": 27,
       "voiced_90s_langs": 25,
-      "blake3_hex": "23497c26f004ced8d59540b5e9470211d3e1452e9a963c0a00cf9f2be449a424",
-      "ed25519_signature": "d7876f871711ccdc1066e47cf5c9bf5a304e9d78160c715d90f911c7b3c38e89d1926ba47395df06ae99fe721ab59c8dcc87abe6eb831462691eb65641e50e00",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "a507a57ec18c368d950cfe4a5657b57302cf296adbf80e71ea88726434ed13c3",
+      "ed25519_signature": "589baccef3acfe80b72a16fdac7b1a670452ab3068bac55cf0baf0adca97bd96f02ff2568d328a1570861496697c0eb5dc5795934a47601b832fa2dca67ff007",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {
@@ -126,10 +126,10 @@
       "variants_count": 56,
       "voiced_15s_langs": 1,
       "voiced_90s_langs": 1,
-      "blake3_hex": "62317e025f94f1c0b68595b407af4c5245ac9d53b3dd5312b942c5b5cdf2d538",
-      "ed25519_signature": "40a8b7869476c806d210f931a99d08ef25eea1c374399176b5221f3474f1c8a61f119b2b7612ced926a7d9a34960d1b2fe253efb39d8258d439329057ed00508",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "11cd5104bb52ed3f58db82cd6451075cc23b6e957bf424591f7b3c90986380aa",
+      "ed25519_signature": "b1a71af4059c597e88ff8fb5b4ae83e744954dc4cea7e41d97a7287cb5ea04a0705aa194006249f9519af083aaf89d87a68241558c8242f19c444800cdfe5a06",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {
@@ -157,10 +157,10 @@
       "variants_count": 56,
       "voiced_15s_langs": 1,
       "voiced_90s_langs": 1,
-      "blake3_hex": "6cf4f8ee5724a70c50cd0e5e27c7b77612b10fdc84113f68e77da177859c1141",
-      "ed25519_signature": "da024c662513b9e99a2f82dd9f633bd2df0fe8af4dbf654443b9dd1ef7ef3b0d45eee0464fff340601912eba51070e40336ac4f19daf4c24f74e458f3ab84305",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "a4ac12a5a4fe5df353dce5565b9db0c4cc2d7fe3bb9d7ffdbf272f0fe7be9c01",
+      "ed25519_signature": "28194952942ec79eec86d258d3f49672496b32cf1b3136d16df13c6e6128c4074a60907bd06f1c57b7ad38a74bb262dfdfecb3e9d18c3ffaaff990a9ca71e408",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {
@@ -188,10 +188,10 @@
       "variants_count": 56,
       "voiced_15s_langs": 1,
       "voiced_90s_langs": 1,
-      "blake3_hex": "607dc2a8fd6c605981f06bbdfc1062f300cec6086ca8f331b4b00394a25bd924",
-      "ed25519_signature": "314e5f2fb7c6f4fb1f228342431838c553bfd8a15e2fa214689a5758fb26d59d4ce03bf8d6b79cd07cdabf98d0e66b80efbe5e1431b9abd4090174cdf24ad204",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "43e813b2d7a5d9f4b776dc52a0be9873d0b531036fa0b338620fa201c32ea1a0",
+      "ed25519_signature": "876415efc41647abaf282e5949dce178eaf1acab90e06267665b125b277039f50a1dacd69d9e052c3e3edda3e7c40a9c3997109c20a85d3a46104ae7cbc24c09",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {
@@ -219,10 +219,10 @@
       "variants_count": 56,
       "voiced_15s_langs": 1,
       "voiced_90s_langs": 1,
-      "blake3_hex": "6c89646e841a86f96895150e378c0accd04d0d4ecf78458a01a56e1070d132a7",
-      "ed25519_signature": "324b62ecbd9ceb508bf47b621538db550721c3b65b21a3e0b856ce844138591e4d2874be02a04c5c2ccf20413b88846b66ae432f1ba0f74c92af6c51ee899400",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "41759839525afb837eef8174f2a2bc3d621ba1cb3eb456a0f921b31482ca6462",
+      "ed25519_signature": "681a646cbaa96fb840ebb9cb7ee38a2387e8c07c90251414ee462a5e37381bbafcfccb870834594a3bc49844b141c6df0217ad14ab619eb21f38c6cd746f3b03",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {
@@ -250,10 +250,10 @@
       "variants_count": 56,
       "voiced_15s_langs": 1,
       "voiced_90s_langs": 1,
-      "blake3_hex": "a38c5e68fcc37260aac641d2a0f85c1c7cf96c61018e79c23a21573fbf777637",
-      "ed25519_signature": "200c6874509b9f5966620f2a89d6220924313085374c5b907ae125be013e266d8e701042bcb113a759c7031f401d5c4f8f8cfd4d9f9940ba6bebf97b3c562e07",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "0048c771e523adbed8b69e10b0ed31658b6766fd27c2800fd91987a093bc480c",
+      "ed25519_signature": "e02ed4847646ac662303ae259cabfedf105ba0c41345a7d0379ba6da0cc59d3c8f730b558423ef7a95f2845a9e1b2bfb1d78683b6277b78d89c203cb6a8f5303",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {
@@ -281,10 +281,10 @@
       "variants_count": 56,
       "voiced_15s_langs": 1,
       "voiced_90s_langs": 1,
-      "blake3_hex": "4ef016e72d24a0a019899e8cc19b0cb0733bd93e202af607dfe529d491cc72d5",
-      "ed25519_signature": "ef6f0ed60246ff372b93f57b0207392bd4b2bb407e4886f39dfdc83d66a279de3188d22fcf7c70042b920c76abadde9ed5864e055a1ef23460179540f7244005",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "b5a0ed6fb0f1be6de8dcdeea1fb2685285923396e7ec910a514e4528f98b3ec1",
+      "ed25519_signature": "11c7081faedf70855a002a9d237af1cce4cfa8ee1f65f84ad2796083e1f0fb9b030a6dddf395ed8af299847811c03774c779250e7ada4614434570b5de6b3106",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {
@@ -312,10 +312,10 @@
       "variants_count": 56,
       "voiced_15s_langs": 1,
       "voiced_90s_langs": 1,
-      "blake3_hex": "760ed2d68bf733e0089883dfa26b536dd6be94a1d3387f33ce2de96057755832",
-      "ed25519_signature": "d037f3716a3dafe04c064f2f557410172a883f3531f961bfb6b4b0948e05652deee9524f97d663e889a7f06bad57c077d9c9da07961902acd5981ace27dd290d",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "fb2b81eeae0bae48c380bce1fa33fe0cb64b48f5f25edc1e2fb891ec574c2a59",
+      "ed25519_signature": "caf466cd78b766d3392a4f83f9dc301a0b87949cda42e4f1e1843e9464423ab733fdbdc2386b238193f4792ae558a69791b295bab4c718836a9df9dd6be4e70f",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {
@@ -343,10 +343,10 @@
       "variants_count": 56,
       "voiced_15s_langs": 1,
       "voiced_90s_langs": 1,
-      "blake3_hex": "22de263f41185dd169e7e62afc14ee66b1c8aa20774e96e32191f2fcaeed18aa",
-      "ed25519_signature": "7daa9f7b1877499b621260aa1748632c2530b27b5d8fe251ddf6b39fb7e86a2b31193df66cb29f5336018e6cf0e5e00eee1a57c957e41b6ea72cd32f91a0da0c",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "23adbf60556f25ee2e5e72c4af3631e042dde97a3a64caf3dcadc901c2c4fd60",
+      "ed25519_signature": "1bdb6470cb5a25acd56df56e722ae2eab29d941bcec4b8749c8af67cc23a9581dfe847e72d236a10c87dfd668f077edbbe45507e29f971d1718fd91a075b1a0c",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {
@@ -374,10 +374,10 @@
       "variants_count": 56,
       "voiced_15s_langs": 1,
       "voiced_90s_langs": 1,
-      "blake3_hex": "429d150ae98539e8afd748c6dfc7fef0da749086954fe8dbe5037c2235ad26df",
-      "ed25519_signature": "448dc07dc143bf324f194a4cbe9cfa112511ac8a2be421a0d2df99c0ae30cec2dbb1e83d4da474bf7626698624ba891c12c6e7571522c747c3950a638102ff01",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "3a41c51fc995415d9759ed3323789d56bc27b0e0b28f7fda9e7dddee2ae2989c",
+      "ed25519_signature": "228fbb938dcb55030a5088ad60ff810050c570097ae7d2e5f153cb33cd154ff05c924330ea9bef9e2a8e26bc7519f13509a3c588fce147bb7e5d7b8186977004",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {
@@ -405,10 +405,10 @@
       "variants_count": 56,
       "voiced_15s_langs": 1,
       "voiced_90s_langs": 1,
-      "blake3_hex": "3a0546b24e26d6c4e2c26fc9a28c5fb1cacd6870499f5d8f0ed3874edd170a3c",
-      "ed25519_signature": "bd4e4c53c86f15498cef1e3da57b7274b4442bd831811cf2a11adee28d69952c0bb97356aa10bf9f04dd9e7810ed2b7ed97077a3bed14b702f1222fa31de0902",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "b795baf543064a79e34ef99e6f0ead3b01782d498c140730712dd7726c10d840",
+      "ed25519_signature": "289604a9f15a5f881080a2977b7e363c7cb12373098885f2f9f56a107c6621d84471dd5d7fdb20298e7898e3e5928c8fa5ebdaeb19b7ac5f5a2fe03b90a76f03",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {
@@ -436,10 +436,10 @@
       "variants_count": 56,
       "voiced_15s_langs": 1,
       "voiced_90s_langs": 1,
-      "blake3_hex": "9a3ac96246909e6d5b84c7e5fddfe98da0df1dfb3d8718f4b841d0ffd319d165",
-      "ed25519_signature": "3657b1278aa6e3073291c4186a280adaade91a1bb8c43b1aed97ee5e78b890aad40d0b8cafa9e5456bf6f400e1c0151b34d92150362549cec844e37a27aec508",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "a849340a0af6496fbc1e441056c5041b6334a8c2c76c038230f9acf5ae35b248",
+      "ed25519_signature": "74fcdd786d11fd3f30c98bf9e87bcfb52002a1d2a3e6975d5bb9bfc38a458fe847215fe06bfe127623bcf1f5da503e892a0aff9cded8934ef1f71a6a4914cf04",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {
@@ -467,10 +467,10 @@
       "variants_count": 56,
       "voiced_15s_langs": 1,
       "voiced_90s_langs": 1,
-      "blake3_hex": "3f8ad9c68fa7263b4730a27ba30b8b863ae70bb0ac8d63b7fbb9548aee854100",
-      "ed25519_signature": "d5321bfc939525c0ed1f54e9de4dd00ab8bd2adf9e1594701a910913fdb3d5236b3a493de8000ea1ab1000ced530c31d280f151b7343338680ce363e06bf2902",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "ed479207f390fcbeffc11295ce4b88220b99ec57235ec37ca14cc498d77c295b",
+      "ed25519_signature": "ec431cc13577bab551ee02899ca9c789145d6a65abeb40732316cee00618c101e5929baa34aba2ec41a5d19b03abbf0318e8fd33f326ae208ae71c31738f4e04",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {
@@ -498,10 +498,10 @@
       "variants_count": 56,
       "voiced_15s_langs": 28,
       "voiced_90s_langs": 1,
-      "blake3_hex": "ea7c3b75e6ee4c8d1d81a25094decabcf8630f940874630ec88503716f704836",
-      "ed25519_signature": "780d0bd2dd0cb21dd39f8ca2e5ce7c9ed7fb25ea9f994fd76b03b0ccddfa4139e8faed32eef33cab737c8e6159ca13945d49ec11d2f9a59a169c391fce8f240a",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "bad2de58653a44a710d2d2e84a84d2694b4112e0da4960ed37740fc8a1ae304b",
+      "ed25519_signature": "d7633bfea4215cc86ecd76ae390a9ee6807e05abfcd7960185837a893f3589bb1495e67e9e1ed46299dd63e808d06252c8e3fd582dc3e61ac123a7cc48294c05",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {
@@ -529,10 +529,10 @@
       "variants_count": 56,
       "voiced_15s_langs": 29,
       "voiced_90s_langs": 1,
-      "blake3_hex": "0c641dd35483654c6b68a1fd03b54698158cd85496922ac3645b928764515c96",
-      "ed25519_signature": "edef91bd8f7db263c4f2dee504dd91b8b8149a70a4e60317f94d52cca2e1a18ac68226586955c7b32e0ad6b84c5fb0d7546586bc556f871688ebbf45378b0009",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "bd42e7f715d02ce57d1ac62eadd8eecb58ca103352d8b7d2a1e5eb3b6d109767",
+      "ed25519_signature": "cf168464064181de4528ae95f43f3314440622bc1cd8bc1ab3efb70a785f931513f172f09ce57c566b2898564e97504e13fed27764a90a33aa32fb62b000460d",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {
@@ -560,10 +560,10 @@
       "variants_count": 105,
       "voiced_15s_langs": 29,
       "voiced_90s_langs": 26,
-      "blake3_hex": "ae2e69a3f480218be32cf8d9b9edfa4c6d7773fe521bdcac6eb05a138f23037e",
-      "ed25519_signature": "f26355b86044f2049ab5e215be30af07802cdf5719e9e4aee5e44c477ee62eaf1abb3a5adc9c795d6d5cfdb0c9cb1723684d3a91432723decae82cf554f0630d",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "ce582c1b2a21b11c8827801171b0048ffb87cb29c7e76e64f9b8129a18feb9b8",
+      "ed25519_signature": "a12fe1e8f142b3046a341a4f12b3725744028c5984f45f61fa653ab6eef51517392a15bce3725d1261abd7e14099fdb6731c92451eec5084acc941f129b9ca0e",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {
@@ -591,10 +591,10 @@
       "variants_count": 56,
       "voiced_15s_langs": 28,
       "voiced_90s_langs": 1,
-      "blake3_hex": "b106be884e3b1f3e986eeb12490a592e58d845aec7acb4cca690de2a5c4ca60c",
-      "ed25519_signature": "65f7dccda86018205863829362e1dac4ab8a50ae70116ec54682e21c482fdb5e8582787df9236933f0e3759a776c3f11b47c4cf9890cf97e93fe7aa3c0ff1d04",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "c98cd89bbfae43f04facd396316cc9fff64153e26c39385b6f4d17648321abb0",
+      "ed25519_signature": "06496f86eb7723dabdcb7bfbbbb6f053e55c03de70049a47f347b6bdbd855f78b0452491f2a8fb6325149feba1cfd8db5a58fac71dc29735aeb7f047d267480d",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {
@@ -622,10 +622,10 @@
       "variants_count": 56,
       "voiced_15s_langs": 29,
       "voiced_90s_langs": 1,
-      "blake3_hex": "0649717cbfa95c13b730c90f15b156a4ecc365123f209d1e57ff528ce25f42e6",
-      "ed25519_signature": "a38820bf6d1b7fd581cbd47f544a6b0dc3dc7c51d02e47394ce6ba44104daa33cf46d774bd6d814c6b145e49f0d581413a6bb8ffb88d1d9e127124d2e9b7a60e",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "f82260cfc6d7b882ea85d6c4ce899c1059b8ba31bf71199e3c9c6e1440c10225",
+      "ed25519_signature": "5a33556d5df4051459dc80acb4e14e87c9a7bb656be60980016a521c8e45604a9424bc4b30914257540a2fca48745e84443e80a493aa261d17bb0176de897702",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {
@@ -653,10 +653,10 @@
       "variants_count": 56,
       "voiced_15s_langs": 28,
       "voiced_90s_langs": 1,
-      "blake3_hex": "7bf069f03a96e7bc455f1390fe58b9f3996b367fa43ba678883d8b98f7bede5b",
-      "ed25519_signature": "acb3c8f6da7e919fc046a23bda19f6f2b9cfb99484edbb95de33c075fdab9513e41683d899d098d4f3dab1aeb83262b5f4c0359409af3a70866d951def714a06",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "6b6095d1d5c559d06bfa61803a4f0b1c61681aa47a72cf2e652db6310ab84bfc",
+      "ed25519_signature": "026b0631c3a8dbe7be3c289d0688d86ccc72fce2a3dfb6dd064944fe41bb3a8eb5e035154c8c7cb66353b4b54cd7c4a874566739d4aa0a0573ad3496696a0808",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {
@@ -684,10 +684,10 @@
       "variants_count": 56,
       "voiced_15s_langs": 29,
       "voiced_90s_langs": 1,
-      "blake3_hex": "b817afe67adfe6260ba8ce9e5b565116834a3f896633cb37d245ad402f648259",
-      "ed25519_signature": "ca796003e249693fadf8c0b53b18bf318d0da43b376e9dd0a5b9fa3c31a7ffb76de2172a67bac5daaf68b42e8aad4b9178254d7e42ab1c9934b3aab7faff5408",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "f77a521bba2d4bbdd39421329729bd1f4a47bd57a8ae90c1828f275cf3906757",
+      "ed25519_signature": "62d6673311c983ef0ab7dabf4b6110dca413d5c6790bc89e5dec3064139484410a1ae85079af4a036fb60322e70a612c7957d3d33dae0370c241a250e6a1130c",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {
@@ -715,10 +715,10 @@
       "variants_count": 56,
       "voiced_15s_langs": 29,
       "voiced_90s_langs": 1,
-      "blake3_hex": "84602af677ae79c189d62ad7ffdd93dd01609356874996d88d652f6f61ce8564",
-      "ed25519_signature": "1c0b9e25bef16a6df373053728e238b036dc1ea202dc910178a9821ef8c438a011d69af02afdf933695ca342236bef4b05c740bbd07dd0477ab0b314848c430f",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "efc3bb750ad81f719e503294684d51027000765b7cc260c9b61e1065520956d7",
+      "ed25519_signature": "070e8dd125cf313dbb64e3a85db4a22d6fe67d54b3f35f0edf64d219ff54ee3f755b54902c2f93473fdde7f0106e5786fe985ebd918c961a3d4695b82694ba0e",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {
@@ -746,10 +746,10 @@
       "variants_count": 56,
       "voiced_15s_langs": 28,
       "voiced_90s_langs": 1,
-      "blake3_hex": "b776a29d7a98fed6f6a4f0160dd8f78b577f8aa2234156584b015c4c60c2aaf9",
-      "ed25519_signature": "cdedf5dc1646a6ce5cddaaab955eac19d2cc2d0be942281809465296758c758b48e89d66f0010c210691874bacd771abc5aa5ef6015b9e7072d3c9a91eaa390c",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "242e333d6e50e95b82197f51e1eb0d76a0ebe3ad34b35adcb59591a6443da6c4",
+      "ed25519_signature": "9856f177b5bb964ec7915f65b2337ef741ec3c1fc4bc712106f9ec06ceedad1c5afacb8270134373c8d4f7cddf3b47b560eea8cd76b0a429b50d612f66446f0b",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {
@@ -777,10 +777,10 @@
       "variants_count": 56,
       "voiced_15s_langs": 29,
       "voiced_90s_langs": 1,
-      "blake3_hex": "55767dc513a35cbee5bde5d2f904d268966f5a4ba733db732e11ec95436aa5ba",
-      "ed25519_signature": "a9950673b24d19b434b619df733831e5d790eb2f795c8558be08a150f0dc9aa70d31ec80290d52074ea6993fdc93c2dacb568ebb6e285434ccac2ba197954108",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "5377a69d757f597213202382864627247b06c2fc5e8e6a1532c26741b0b4a70b",
+      "ed25519_signature": "37be1391f9cdbe80848864443281bf6778ef785285964d11b4d9158612585b17cc54b97433acc073c9eac600bc908344b14640fda81ad43f8b811dc8b545ce0a",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {
@@ -808,10 +808,10 @@
       "variants_count": 105,
       "voiced_15s_langs": 27,
       "voiced_90s_langs": 26,
-      "blake3_hex": "3a17e0bad36857cd0677a30b83c8c45ce8e4369ca392d66ee6d51712b99bdd6d",
-      "ed25519_signature": "b9a14dab06ba04f799adfa12404d8aabed3b5795697b27fe1face2ebf0f70b767fbc0bf31910b96416a82b936c99464f1b9ac785f99ec57ce7613a52dc33ac07",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "4a8e0bd486122fbf492636b9a69226cb2749ffe48664552afe93d78128256ce4",
+      "ed25519_signature": "9d80f8bd82f398f4ba77a428293bb6ec67185be49f42dd284e77093dc5f2fc5f762564376e4d0363c6ead79aaa4eb2ba937f2a4c4ee698dac7749a0187f39908",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {
@@ -839,10 +839,10 @@
       "variants_count": 56,
       "voiced_15s_langs": 26,
       "voiced_90s_langs": 1,
-      "blake3_hex": "8d1b605df28e7d1da252ede4ae27998b5be123bd21401785e02839a19c3b0060",
-      "ed25519_signature": "b6bfdb04efc461ff30cf860387a23818a9964a540ac8b0cf66a642380d6cc4fb09e454ce40bc939dfa0ce9ee9bb9ae68f75f53c32584928ff6019604bcf84a09",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "8f0092cfe730a5450aaef829886331fac6b9ea0405d4dcba60684ac58a26d5eb",
+      "ed25519_signature": "0745603f5f3eaa70650cdcde2a9ca00a6f4086e74cf8a1630857eecc588fd935f5a7e18d3087b95b3a192fde829c740eec8d388666609eaa434c8a4e8f77360a",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {
@@ -870,10 +870,10 @@
       "variants_count": 56,
       "voiced_15s_langs": 28,
       "voiced_90s_langs": 1,
-      "blake3_hex": "2fb0f848d3a83f38229f475ad4add44f21e2043753381f2d02a6c6b69ebd6de2",
-      "ed25519_signature": "97908af906c8c6777bb9c606b6007e9430ed5aaa88effdd3aec3cee37c2421d9d873255e59d6750d043db1aa4087327240afa99411fd8713abe39c890e79a307",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "18a86e34c2bd9d884398d2a5f3e141d9a5e5aff0159823b0b0e04b9f63687525",
+      "ed25519_signature": "18c979ebef04b7e82c6fd98bb74820ec5eecd77ca82b1d089edfee5a75259fe05e7adbc58923e9cd3728c8384691e9ee19efcfffb91d7600c739810ea9890101",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {
@@ -901,10 +901,10 @@
       "variants_count": 56,
       "voiced_15s_langs": 29,
       "voiced_90s_langs": 1,
-      "blake3_hex": "f3b98a98451e96c07002ed3dda2b27d02a224c1cf5782a16950230ad8f3c8008",
-      "ed25519_signature": "51914e2013c483e4b75fcb3263324b59f4bbf23fd8ff1c0bc15519e4d7a5d60e56788268dc8736a85575d3431184840ced45d161c14f6424bcc30ed774526f03",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "c866153e8df444d1f2dcd412088625a566f86fcdffc1d78dfa441ed5604b51e3",
+      "ed25519_signature": "176fa4e459bda1f4759d17df184e3da5fb09cd35935c5db2a62b495077476e145ee85ebdfcc9445f26c4750f6496158be26186e32cec03b94b09b52f38ed2708",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {
@@ -932,10 +932,10 @@
       "variants_count": 105,
       "voiced_15s_langs": 28,
       "voiced_90s_langs": 26,
-      "blake3_hex": "a7393b122bcaac2798f4c54d42e23e19e73fee1a152c58ec8ee3dee4e536c8cc",
-      "ed25519_signature": "c3c4d2405b1eaea74f287fbd3baca4f455998d26350a75b27f63e47ae62f4e00c13252e867de74db9742613fbab4a722bfa361d3d622ebfb0a0c9ca9d7146200",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "bf5c48feaa4790ec624180d89da17fedc5ba73d93bdc753e4c6b757054bbdb16",
+      "ed25519_signature": "bf9c74c14b5898e6a7468ba054318bd83e1018562fc6525fbf20c1f34310b2f36f69eee440ff1bfc12eeb7a50d89ab8eb23cf5022efb19cda809fe2701592e03",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {
@@ -963,10 +963,10 @@
       "variants_count": 56,
       "voiced_15s_langs": 28,
       "voiced_90s_langs": 1,
-      "blake3_hex": "2c4eca9f90fff63590d71ff99eca7c544207b6d8233496d69f7a6756c99f41bb",
-      "ed25519_signature": "45eadd245b7cddff2c9901e2ecb3479c3a5b0d76c07a613a2b809e52719829f2b47cef896d1fb3c531397ca41124141f610e77a14e38eb91dbbb78849ff6f203",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "fac4619b6750832e5658e31d55ce1741f229f6eeb9db478ad5b51856c68a1769",
+      "ed25519_signature": "1df33a008d2a997bd5af9d2138f7e02e4714d26844d29ea31ec5272dee3c511fee1ed0476fd56e35b93c3bc1e0abfb0704df00b5e212a0d7797f79d46b92120f",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {
@@ -994,10 +994,10 @@
       "variants_count": 56,
       "voiced_15s_langs": 29,
       "voiced_90s_langs": 1,
-      "blake3_hex": "638bd3b230a1e539e8367a49cf4c154d19c511b875f57baaa0044f078f30499d",
-      "ed25519_signature": "fc525d6dc2926d1fae380d0f90acc6b8173d6ca478b61ec0eef9284506246b37a8dbab494b8847933f8f9599ea0e4c6d3aedf6aa6bdedacc74a3b6ef9cb1b409",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "5e124652b7a8d7fe5abade5fca31d9b399b287c9c96ee170ac0549e5ba7d57b7",
+      "ed25519_signature": "43abbcc1cac0259e3e63d65e339d1a03a150fb8249ebceb80d942e0066866887ffc0980a3e7bae30261b9888cff7d37387c8a6a4f7ac8d02b4f22bac4a401f07",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {
@@ -1025,10 +1025,10 @@
       "variants_count": 56,
       "voiced_15s_langs": 29,
       "voiced_90s_langs": 1,
-      "blake3_hex": "e8499e5f02aede396a55e2642acea03ae6b2046a8a7983e3fc0e410c5b26052b",
-      "ed25519_signature": "7175c4e65864a2a97c41f5944e07407fb12f1d53f67d0fb942ebd8bc5e53051f30f6111372a040b25618ba1bf28e16f41dac6ba9d13ffab3837a7e1e2ac63b07",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "e6444b4dfaadb498472bca4bca25f6d74efeff9f351cb464e225ce54a6c33710",
+      "ed25519_signature": "cc5b6ba582a4565a8ed2c5a0c00b31dc12bcc1fe83b7b3e63fa196f4b085b196ae3109b0ee8e13b104f55afb611fef93d6456ed2e7f8b9af84e902e969e5d008",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {
@@ -1056,10 +1056,10 @@
       "variants_count": 56,
       "voiced_15s_langs": 29,
       "voiced_90s_langs": 1,
-      "blake3_hex": "195d40fe07953d9a6b09d2b7ee7dd4896ab85954b2e2431988f701ef5da56853",
-      "ed25519_signature": "e0d9486b9ebedd37c43a2f3e103be0b985c3c312726196832edfcded29dfbe6952b4eacfbf0ada03aa96bbb755cf6a191fb1cb149dc02fc65b00d5156094fa02",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "d22a53dafbb0159f20fdafbf8155379871a7f2df3baa6486615cd342ea99b25c",
+      "ed25519_signature": "caa5bd353e4e9645339397a97719f844d205b6a4fb5cd62ba694c34f0cdbab24c27218033966605dd995cca5a3b017f3388a219a674ac295d83f19b054a2980a",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {
@@ -1087,10 +1087,10 @@
       "variants_count": 56,
       "voiced_15s_langs": 29,
       "voiced_90s_langs": 1,
-      "blake3_hex": "ed1cfcf0ddad9ea4ab790d7b2ec1840c01b308f44f40b9e0fde4a2c46617317d",
-      "ed25519_signature": "8288a0e97eb3a5d1881c7ddcd2a44edb6073369a13801dab8554772928a57477795ce8a5b58eafde4f7e61925195f503b8d1ee662a51a3560324c5fed7024502",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "9feecc856b171c69c4cf2a3844f28a8d86b2e84ec89f4734b6c9349d6e991574",
+      "ed25519_signature": "56c9f6bad058a80cf3234b9a38b966eb6ed22ea30cceb0e08eecf63fc746b422c36f16eb08f639dd161ea93338a23cd6e1d014a2dddda4424e71c16993cf3600",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {
@@ -1118,10 +1118,10 @@
       "variants_count": 56,
       "voiced_15s_langs": 28,
       "voiced_90s_langs": 1,
-      "blake3_hex": "906934a92cd85be80589e47e4fcbe103a00b3101b4b39962eb81e01ab327ea6c",
-      "ed25519_signature": "9ac93a28ff57fbd475ad80c4f40166894c3ae35e0ad09f9a59d32cb08872c22986edd1f4098a48ee5cc41a6c1447afd99164e5505861377195a07bcb1e45da05",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "f1d72ceee67d6ebeb0258e720c3afc99da2890d37a2533b53609139df58cd93e",
+      "ed25519_signature": "5d4600e99d2da1d6b138b3433e38019313283cfbab30909536be02651aff6ab4af562b0991d600849969217b13723c8e9f47faf06610e82e03eb2b2bb742f105",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {
@@ -1149,10 +1149,10 @@
       "variants_count": 56,
       "voiced_15s_langs": 26,
       "voiced_90s_langs": 1,
-      "blake3_hex": "62e01330165bbe13fed563d2f7e73c67dbc26cf5be1041686fb4a37b71775c1c",
-      "ed25519_signature": "742226dae68630f9e8ce13b326cb9e8ade1087752d026bf027fa76432ae6289ca43963ab113ab145e963b17865c100d1ceed7906206450ffde3f305e8203ef0f",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "489d42db9397d134f658464e2d2c559c59c0148892324af0a9ac1331a60e8f27",
+      "ed25519_signature": "d0476cb236bdcca01b233f1a8b9c5c00bbe81f377bc4da005159e42ed34e85d08618a790b3058602a0f46de6d9fd5d1f86285dac675ab5e38d4d169f5ceca80f",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {
@@ -1180,10 +1180,10 @@
       "variants_count": 56,
       "voiced_15s_langs": 29,
       "voiced_90s_langs": 1,
-      "blake3_hex": "13bedc4f1735397334cf21e416981b3d3f209ef19b5949cefedb96cdcc390251",
-      "ed25519_signature": "372f2f5cd887ea7c0764c9b51c5e34921e4e077055906bb9aa27768fc74b21f35e1d2f0044d29faeef28ef6332032ebb9c405c6de493e704dd29d8a4a8e7230a",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "c2c7ddbaef3e5fde228ec829c64c8a5e91d13cbd54c464672c8c4728044eabc0",
+      "ed25519_signature": "2979ced83f78d023bf39a44d7cc55962962900b9d02af079acb44005044cea1df90197b60e41e768e25db70861487c4ae7255a3ee8f51cb3a1ff3315411f2207",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {
@@ -1211,10 +1211,10 @@
       "variants_count": 56,
       "voiced_15s_langs": 28,
       "voiced_90s_langs": 1,
-      "blake3_hex": "14e693d8d989f32811d0e3ea98b739bdfa7f9fb40f535a25fd065e5517707d36",
-      "ed25519_signature": "41660f626b8d76c29e3b6eaf3edfc63276619b2e13ecd07bdb98624e75f9003c6c5897bc575d121b3b51920b551f10b5c15cec640e73bdf661cb0e4898f9a90c",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "2bab1956cb117f129ab17976f834d40851ff57a95fcfa937a94f4fc24b7d56bb",
+      "ed25519_signature": "324b8a05e680a0dedf2c5c7f723aec53139bccfda68a550762e1c54017d6c93144246a449fa1efbdc6ad0edce477bed4639b10b4c1702f167d9111210d9e8802",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {
@@ -1242,10 +1242,10 @@
       "variants_count": 56,
       "voiced_15s_langs": 28,
       "voiced_90s_langs": 1,
-      "blake3_hex": "a92a1e5ffaef804c85bda72a41d99a63d208b82870bfd01d2d99ca04547b55ae",
-      "ed25519_signature": "c4f823486742f4151daf4164fe4d68af42111ee37c12f2b272690effaaf5b112258f5a06e395d8e17ac65c80a69f57b9734c6f9034269ccfc8ae2c619a04bd09",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "2e0852b66a1db6b42fe7b1030fea7ee882f4066b87646659722872d05afbb221",
+      "ed25519_signature": "bb71b41668a0f0c3832565b5d497796134aaa332db33bda380d1682bff7ca7306692b0bbe745a74eeced6cc143deec6db8eb6eb2176cdd9d2f0120102c8ca509",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {
@@ -1273,10 +1273,10 @@
       "variants_count": 56,
       "voiced_15s_langs": 27,
       "voiced_90s_langs": 1,
-      "blake3_hex": "bb35dcdb5a6e827c3094d509270fb0ef27acdac14b335d1afa647274c8eaf9c2",
-      "ed25519_signature": "01b120fb8ddaa47782dc1e75b4087cf73cc9422865d5a4f70ba68cc9a9d26469865a1c96b69751d3e0351ba984da58375e8e8bb93bb84dbab740dd5e8b5b3b04",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "cfbeedf0f4a51906b06155cfdcf4a4a5598c3e4d04691be56b8ed59ad5363c3d",
+      "ed25519_signature": "4a461398a9e134f6515ef9884171dc66e0f17cbb7cb7094b3973b5c126bb06ff02bc3eb41be4e916a0851549cdd0e677647d7e1e32883c0fe8ef777e03cf4300",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {
@@ -1304,10 +1304,10 @@
       "variants_count": 56,
       "voiced_15s_langs": 28,
       "voiced_90s_langs": 1,
-      "blake3_hex": "3f8e433c474f16dee4c593a55a6b754bacb963b5a53943faf2a30dcb813f051b",
-      "ed25519_signature": "7e570ce086a0894cb46f8c4b8963b3b66be5895fc15cfac9b3cbe99ed58ef4eb450a4fec15d1c87f28012f120034f46ff174cebf945676124d22a505b4031f00",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "4db1a5ba4c90792017da6772abcf7e3f18defcd78ebff17fbc09b354ce4ea9f7",
+      "ed25519_signature": "819efd720b39e85d05d63d3bdc2fb5e550a23fc6e2b0bc3cbd40ea4e5a91d0e7f76c3bf27c3e75bb1d509ac25ca6472b0b7ad41da05a7bf5d9c6eaa8c79b6904",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {
@@ -1335,10 +1335,10 @@
       "variants_count": 56,
       "voiced_15s_langs": 26,
       "voiced_90s_langs": 1,
-      "blake3_hex": "93574a202010275f6a4798d028d4319095363f0eeb3510e1729d41dbed1e60c2",
-      "ed25519_signature": "8965f70531c47d4cae0ccee837b2bb7c3396ed3ce76f21fbc9b6c2530170e7275b05362936ae2a83f5940407eb8c3e88ec0017c15a319897f8f6b2258bfba003",
-      "public_key_ed25519_hex": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
-      "signer_public_key_ed25519": "2de7724ff79c89f6002b8b0569bc4d2ebaf8c4a1f4b9ccfa19c52f7e227cd141",
+      "blake3_hex": "30c46212b9046f6d31033f941d2b9480ff8cd5c9b11397a4e6561395c3d2bd87",
+      "ed25519_signature": "ae5b5383edf07d9e3d1d513a36cc55f063af86ad5ddfd8bc2afd18d6fba37b3f3b12a32aad97c52d1b534f2e4fc9022bbb755bda2946b8cbb2f18c32448add09",
+      "public_key_ed25519_hex": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
+      "signer_public_key_ed25519": "067118fd1135ea09b25da787af7d303cbbf6d4e01a59e56e14dad74de9ee54de",
       "synthetic_media_provenance": {
         "eu_ai_act_art50": "disclosed_synthetic_studio_narration",
         "gb_45438_2025_aigc": {

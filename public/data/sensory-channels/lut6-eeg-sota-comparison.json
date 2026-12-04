@@ -1,0 +1,107 @@
+{
+  "gate_passed": true,
+  "pinned_date": "2026-12-03",
+  "published_sota_benchmarks_S": [
+    {
+      "architecture": "Multiplexer-Based Neural Network (MUX-NN) Closed-Loop BMI SoC",
+      "arxiv_id": "arXiv:2401.03396",
+      "id": "tsinghua_cicc_2024_muxnn",
+      "mac_operations": "0 hardware multipliers (MUX-based)",
+      "ref_id": "zhang_muxnn_2024",
+      "relevance": "Silicon BMI SoC proof that multiplier-free MUX/LUT topologies achieve sub-microjoule EEG/neural classification.",
+      "reported_energy_S": "0.2 uJ/class",
+      "source": "[S]"
+    },
+    {
+      "architecture": "ULEEN multi-shot gradient-trained Weightless Neural Network (WNN)",
+      "arxiv_id": "arXiv:2304.10618",
+      "id": "uleen_2023",
+      "mac_operations": "0 MACs (RAM/LUT lookups)",
+      "ref_id": "susskind_uleen_2023",
+      "relevance": "Demonstrates multi-shot STE-trained LUT/WNN ensembles match quantized DNN accuracy with zero MACs.",
+      "reported_energy_S": "51M inferences/J (45 nm ASIC, ~19.6 nJ/inf) / 13M inferences/J (Zynq FPGA, ~76.9 nJ/inf); 98.46% MNIST ASIC",
+      "source": "[S]"
+    },
+    {
+      "architecture": "BTHOWeN thermometer-encoded Bloom-filter WNN",
+      "arxiv_id": "arXiv:2203.01479",
+      "id": "bthowen_susskind_2022",
+      "mac_operations": "0 MACs",
+      "ref_id": "susskind_wnn_2022",
+      "relevance": "Establishes thermometer-coded LUT address projection used directly in our deterministic LUT6 band pairs.",
+      "reported_energy_S": "~80% energy reduction vs quantized MLP FPGA baseline",
+      "source": "[S]"
+    },
+    {
+      "architecture": "FPGA LUT-based Deep Neural Network taxonomy (LogicNets / PolyLUT / NullaNet / DiffLUT)",
+      "arxiv_id": "arXiv:2506.07367",
+      "id": "lut_dnn_survey_2025",
+      "mac_operations": "0 DSP blocks",
+      "ref_id": "guo_lutdnn_2025",
+      "relevance": "Surveys FPGA LUT6-native inference eliminating DSP MAC pipelines.",
+      "reported_energy_S": "Sub-ns to ns single-cycle combinational LUT6 inference on FPGA fabric",
+      "source": "[S]"
+    },
+    {
+      "architecture": "Intel Loihi 2 asynchronous neuromorphic processor (sigma-delta + resonate-and-fire)",
+      "arxiv_id": "arXiv:2310.03251",
+      "id": "intel_loihi2_2023",
+      "mac_operations": "Event-driven synaptic updates",
+      "ref_id": "shrestha_loihi2_2023",
+      "relevance": "Event-driven asynchronous neuromorphic reference point alongside static combinational LUT6.",
+      "reported_energy_S": "uJ-to-mJ per audio/video frame inference regime",
+      "source": "[S]"
+    },
+    {
+      "architecture": "NeuroBench standardized neuromorphic benchmark suite (Algorithm + System tracks)",
+      "doi": "10.1038/s41467-025-56739-4",
+      "id": "neurobench_2025",
+      "mac_operations": "Tracks synaptic ops, footprint_bytes, activation sparsity, and system energy",
+      "pmcid": "PMC11814226",
+      "ref_id": "yik_neurobench_2025",
+      "relevance": "Provides the exact reporting axes (footprint_bytes=480 B, mac_operations=0, accuracy, est_j vs [S]) adopted here.",
+      "reported_energy_S": "Standardized cross-platform protocol (Nature Communications 2025)",
+      "source": "[S]"
+    }
+  ],
+  "schema": "openie.sensory_channels.lut6_eeg_sota_comparison.v1",
+  "synthetic_eeg_emg_4class_benchmark": {
+    "classes": [
+      "Wake_Intent",
+      "NREM_Light",
+      "NREM_Deep",
+      "REM_Motor_Imagery"
+    ],
+    "deterministic_lut6_wnn": {
+      "cmos_45nm_est_pj_per_inference": 7.4,
+      "cmos_45nm_est_uj_per_inference": 7.4e-06,
+      "energy_class": "est_j",
+      "footprint_bytes": 480,
+      "landauer_300K_zj_per_bit": 2.870979,
+      "lut6_primitives_total": 60,
+      "mac_operations": 0,
+      "table_lookups_per_inference": 60,
+      "test_accuracy": 1.0
+    },
+    "features": [
+      "delta_0.5_4Hz",
+      "theta_4_8Hz",
+      "alpha_8_12Hz",
+      "beta_13_30Hz",
+      "gamma_30_80Hz",
+      "emg_rms"
+    ],
+    "lut6_vs_int8_mlp_est_energy_reduction_x": 32.0,
+    "quantized_int8_mlp_6_16_4": {
+      "cmos_45nm_est_pj_per_inference": 236.8,
+      "cmos_45nm_est_uj_per_inference": 0.0002368,
+      "energy_class": "est_j",
+      "footprint_bytes": 180,
+      "mac_operations": 160,
+      "test_accuracy": 1.0
+    },
+    "test_samples": 400,
+    "train_samples": 800
+  },
+  "telemetry_discipline_note": "All analytical CMOS energy numbers from our model are strictly labeled energy_class='est_j'; all external published hardware/system benchmarks are strictly labeled source='[S]'."
+}

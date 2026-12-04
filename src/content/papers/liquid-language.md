@@ -25,9 +25,11 @@ board_metered: false
   <li>AST: Abstract Syntax Tree</li>
   <li>BLAKE3: Cryptographic hash function used for causal frame verification</li>
   <li>BCI: Brain-Computer Interface</li>
+  <li>BLT: Byte Latent Transformer entropy-based byte-patch architecture</li>
   <li>BM25: Best Matching 25 lexical term-frequency ranking function</li>
   <li>BPE: Byte Pair Encoding</li>
   <li>CAD: Computer-Aided Design</li>
+  <li>COBOL: Common Business-Oriented Language (COBOL-85 target)</li>
   <li>IEEE-754: Floating-point arithmetic standard (used conceptually without exponent spikes)</li>
   <li>CMOS: Complementary Metal-Oxide-Semiconductor</li>
   <li>CODATA: Committee on Data of the International Science Council</li>
@@ -48,6 +50,7 @@ board_metered: false
   <li>IR: Intermediate Representation</li>
   <li>IRE: Institute of Radio Engineers</li>
   <li>ISA: Instruction Set Architecture</li>
+  <li>ISO: International Organization for Standardization (ISO C99 target)</li>
   <li>JSON: JavaScript Object Notation</li>
   <li>LICS: IEEE Symposium on Logic in Computer Science</li>
   <li>LIQB: Liquid Language Binary magic tag prefix</li>
@@ -63,6 +66,7 @@ board_metered: false
   <li>MDL: Minimum Description Length</li>
   <li>MIT: Massachusetts Institute of Technology</li>
   <li>MTJ: Magnetic Tunnel Junction</li>
+  <li>MTNCL: Multi-Threshold NULL Convention Logic sleep-gated family</li>
   <li>MUX: Multiplexer</li>
   <li>N64: Sixty-four-atom Universal Coding Basis nucleus</li>
   <li>NAN: Not-a-Number IEEE-754 exception state</li>
@@ -72,14 +76,18 @@ board_metered: false
   <li>PDF: Portable Document Format</li>
   <li>QCM6490: Qualcomm Dragonwing industrial system-on-chip</li>
   <li>QCM6498: Companion Qualcomm industrial system-on-chip SKU</li>
+  <li>R7RS: Revised^7 Report on the Algorithmic Language Scheme</li>
   <li>RAID: Redundant Array of Independent Disks (generalized to Computational RAID)</li>
   <li>RAPL: Running Average Power Limit hardware energy counter</li>
   <li>RTL: Register-Transfer Level hardware description</li>
   <li>SC: Spectral Coupling stability bound prefix (SC-1)</li>
   <li>SHA: Secure Hash Algorithm</li>
   <li>SI: International System of Units</li>
+  <li>SP01: First safety pair in the SP01-SP08 Byte Latent Transformer comparison suite</li>
+  <li>SP08: Eighth safety pair in the SP01-SP08 Byte Latent Transformer comparison suite</li>
   <li>STM32F7: STMicroelectronics Arm Cortex-M7 microcontroller family</li>
   <li>STM32H7: STMicroelectronics high-performance dual-core microcontroller family</li>
+  <li>SV: SystemVerilog hardware description language</li>
   <li>TH22: Two-of-two Null Convention Logic threshold hysteresis gate</li>
   <li>UCB: Universal Coding Basis</li>
   <li>URI: Uniform Resource Identifier</li>
@@ -179,7 +187,7 @@ Deterministic evaluation across `32` critical invariant pairs in [`/data/liquid-
 - **Paraconsistent rail and wrap/checked arithmetic invariants** (`confirmed(1,0)` vs. `conflicted(1,1)`, `u32_wrapping_add` vs. `i32_checked_add`).
 - **Meter-class authority separation** (`measured_j` vs. `reported_j`, `measured_j` vs. `est_j`, `est_j` vs. `unmetered`).
 
-Under deterministic `BPE` + `int8` cosine aggregation, **`11 / 32` (`34.38%`)** of invariant pairs collide above cosine `0.92`—treating opposite safety bounds, hardware monitors, or energy regimes as indistinguishable neighbors. Lowered into `LIQB1` (`@root` featural bits + `16`-byte `BLAKE3` prefix), **`0 / 32` (`0.00%`)** pairs collide (`min d_H = 197` bits across identical-length `64`-byte frames).
+Under deterministic `BPE` + `int8` cosine aggregation, **`11 / 32` (`34.38%`)** of invariant pairs collide above cosine `0.92`—treating opposite safety bounds, hardware monitors, or energy regimes as indistinguishable neighbors. Lowered into `LIQB1` (`@root` featural bits + `16`-byte `BLAKE3` prefix), **`0 / 32` (`0.00%`)** pairs collide (`min d_H = 197` bits across identical-length `64`-byte frames). Extending the test to dynamic byte-patch tokenizers (`BLT`, Pagnoni et al. [38]) across `8` safety pairs (`SP01`–`SP08` in `crates/ucb-liquid/src/blt.rs`, [`/data/ucb/mtncl-blt-levine-conformance.json`](/data/ucb/mtncl-blt-levine-conformance.json)), `3 / 8` pairs perturb `BLT` entropy patch boundaries (`4..7` boundary shifts, up to `1,184` milli-perplexity delta) while `5 / 8` collapse to identical patch boundaries with `1`–`6`-bit surface separation (`min = 1` bit), whereas `64 B` `LIQB1` preserves **`min d_H = 200` bits** (`200..289` bits) and separates `8 / 8` safe vs. unsafe frames cleanly. Across John Levine's multi-paradigm axis, lowering `ucb-lstar` molecules simultaneously to `ISO C99`, `Scheme R7RS`, and `COBOL-85` preserves bit-identical structural equivalence across `bind_add` (`42`), `guarded_branch` (`20`), and `bounded_loop` (`70`).
 
 ---
 
@@ -210,7 +218,7 @@ Every `.liq` score compiles deterministically into a `64`-byte cache-line binary
 | `40..48` | `8 B` | `@tempo` + `@joule` | Phase index, `SC-1` spectral bound, meter-class ID, Landauer cap, viscosity policy |
 | `48..64` | `16 B` | Integrity | Domain-separated causal `BLAKE3` verification prefix |
 
-During reversible structural exploration, role-filler composition computes `C = A ⊕ rotl(B, r)` (`0` bits logically erased = `0 k_B T ln 2` irreversible heat [3, 29]). Irreversible Landauer dissipation is isolated strictly to terminal solid crystallization (`C(z) = 1`), where `448` fluid bits collapse to a committed `64`-bit lookup key (`448 × 2.870979 zJ/bit = 1,286.198592 zJ = 1.286199 aJ` `CODATA 2022` lower bound at `300 K`).
+During reversible structural exploration, role-filler composition computes `C = A ⊕ rotl(B, r)` (`0` bits logically erased = `0 k_B T ln 2` irreversible heat [3, 29]). Crucially, while the wire frame spans `64` bytes (`512` total bits), bytes `0..8` (`64` bits) hold the static `LIQB\x01` magic tag, static flags, and zeroed reserved bits (`0` dynamic bits erased), so irreversible Landauer dissipation at terminal solid crystallization (`C(z) = 1`) acts strictly on the **`448` dynamic tier and `BLAKE3` bits** (`bytes 8..64`: `448 × 2.870979 zJ/bit = 1,286.198592 zJ = 1.286199 aJ` `CODATA 2022` lower bound at `300 K`; subject to physical `CMOS` switching limits [40] and Jevons rebound boundaries [41]).
 
 ### 5.1 Optional `@joule` Runtime/Procurement Metadata and Sensory-Channel Orthogonality
 
@@ -229,7 +237,7 @@ Clocked CMOS registers force every intermediate liquid signal to obey a global w
 - `AFFIRMED (1,0)` and `REFUTED (0,1)`: complete single-winner settlement (`C(z) = μ ⊕ λ = 1`).
 - `CONFLICT (1,1)`: paraconsistent tension (`μ ∧ λ = 1`), blocked from premature lookup commit until external synthesis or measurement resolves tension [28].
 
-Because `TH22` hysteresis holds prior output on partial transitions `(1,0)` or `(0,1)` until both rails arrive cleanly, `16 / 16` verified gate transition vectors execute skew-glitch-free (`causal-channel-index-benchmark.json`), emitted directly as synthesizable SystemVerilog (`liqb1_ncl_fluid_alu` in `ucb-liquid`). Alongside physical gates, 5-tier causal indexing preserves `0 / 32` aliasing where classical `BM25` term-frequency bags suffer `11 / 32` invariant-flip collisions ([`/data/liquid-language/causal-channel-index-benchmark.json`](/data/liquid-language/causal-channel-index-benchmark.json)).
+Because `TH22` hysteresis holds prior output on partial transitions `(1,0)` or `(0,1)` until both rails arrive cleanly, `16 / 16` verified gate transition vectors execute skew-glitch-free (`causal-channel-index-benchmark.json`), emitted directly as synthesizable SystemVerilog (`liqb1_ncl_fluid_alu` and sleep-gated `MTNCL` `liqb1_ref_mtncl_fluid_alu` after Zhou et al. [39] in `ucb-liquid` at commit `3f34f08`). Real `/opt/homebrew/bin/yosys` (`Yosys 0.71+post`) synthesis (`read_verilog -sv; proc; opt; techmap; abc; stat -json` over unfabricated `RTL` estimates in [`/data/ucb/mtncl-yosys-synthesis.json`](/data/ucb/mtncl-yosys-synthesis.json), all `3` modules `iverilog -g2012 -Wall` clean) measures exact logic-cell trade-offs: a synchronous `64`-bit baseline `liqb1_ref_sync_alu` uses **`192` cells** (`65` flip-flops, `2,124` est. transistors), plain dual-rail `NCL` `TH22` uses **`576` cells** (`2,938` est. transistors, zero clock elements), and sleep-gated `MTNCL` uses **`641` cells** (`3,578` est. transistors, cutting inverter leakage cells `65 -> 2` and clamping virtual rails to `0` during `NULL` spacers). Alongside physical gates, 5-tier causal indexing preserves `0 / 32` aliasing where classical `BM25` term-frequency bags suffer `11 / 32` invariant-flip collisions ([`/data/liquid-language/causal-channel-index-benchmark.json`](/data/liquid-language/causal-channel-index-benchmark.json)).
 
 ![Figure 2: Derived Universal Channel Formula Λ*, Partition Invariance over Arbitrary Groupings, and Clockless Dual-Rail NCL Silicon](/figures/liquid-language/derived-channel-formula-and-ncl-silicon.svg)
 
@@ -314,4 +322,8 @@ All empirical benchmarks computed by `scripts/liquid-language/run_liquid_experim
   <li>N. Takeuchi, Y. Yamanashi, and N. Yoshikawa, "Energy efficiency of adiabatic superconductor logic," <i>Superconductor Science and Technology</i>, vol. 28, no. 1, 015003, 2015. doi:<a href="https://doi.org/10.1088/0953-2048/28/1/015003">10.1088/0953-2048/28/1/015003</a></li>
   <li>K. Y. Camsari, R. Faria, B. M. Sutton, and S. Datta, "Stochastic p-Bits for Invertible Logic," <i>Physical Review X</i>, vol. 7, no. 3, 031014, 2017. doi:<a href="https://doi.org/10.1103/PhysRevX.7.031014">10.1103/PhysRevX.7.031014</a></li>
   <li>W. A. Borders, A. Z. Pervaiz, S. Fukami, K. Y. Camsari, H. Ohno, and S. Datta, "Integer factorization using stochastic magnetic tunnel junctions," <i>Nature</i>, vol. 573, pp. 390–393, 2019. doi:<a href="https://doi.org/10.1038/s41586-019-1557-9">10.1038/s41586-019-1557-9</a></li>
+  <li>A. Pagnoni, R. Pasunuru, P. Rodriguez, J. Nguyen, B. Muller, M. Li, C. Zhou, L. Yu, J. Weston, L. Zettlemoyer, G. Ghosh, M. Lewis, A. Holtzman, and S. Yih, "Byte Latent Transformer: Patches Scale Better Than Tokens," <i>arXiv</i>:2412.09871, 2024. doi:<a href="https://doi.org/10.48550/arXiv.2412.09871">10.48550/arXiv.2412.09871</a></li>
+  <li>L. Zhou, R. Parameswaran, F. Parsan, S. C. Smith, and J. Di, "Multi-Threshold NULL Convention Logic (MTNCL): An Ultra-Low Power Asynchronous Circuit Design Methodology," <i>Journal of Low Power Electronics and Applications</i>, vol. 5, no. 2, pp. 81–100, 2015. doi:<a href="https://doi.org/10.3390/jlpea5020081">10.3390/jlpea5020081</a></li>
+  <li>A. Ho, E. Erdil, and T. Besiroglu, "Limits to the Energy Efficiency of CMOS Microprocessors," <i>arXiv</i>:2312.08595, 2023. doi:<a href="https://doi.org/10.48550/arXiv.2312.08595">10.48550/arXiv.2312.08595</a></li>
+  <li>A. S. Luccioni, E. Strubell, and K. Crawford, "From Efficiency Gains to Rebound Effects: The Problem of Jevons' Paradox in AI's Polarized Environmental Debate," <i>arXiv</i>:2501.16548, 2025. doi:<a href="https://doi.org/10.48550/arXiv.2501.16548">10.48550/arXiv.2501.16548</a></li>
 </ol>

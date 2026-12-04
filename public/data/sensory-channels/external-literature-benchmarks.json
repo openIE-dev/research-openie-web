@@ -1,0 +1,109 @@
+{
+  "biophysical_and_neuroscience_anchors": {
+    "levy_calvert_2021": {
+      "cortical_comm_to_compute_energy_ratio_S": 35.0,
+      "doi": "10.1073/pnas.2008173118",
+      "interpretation": "In mammalian cortex, long-range axonal communication consumes 35x more energy than local synaptic computation; compact 64-byte LIQB1 wire frames minimize communication transport energy vs verbose multi-sentence 1D prompts.",
+      "pmcid": "PMC8106317",
+      "ref_id": "levy_calvert_2021"
+    },
+    "zheng_meister_2024": {
+      "arxiv_id": "arXiv:2408.10234",
+      "collapse_ratio_sensory_to_conscious": "10^7:1 to 10^8:1",
+      "conscious_behavioral_ceiling_bps_S": 10.0,
+      "interpretation": "Forcing intent through 1D text traps the interface below the ~10 bits/s conscious prose bottleneck, discarding 10^8-10^9 bits/s peripheral spatial/force/timing bandwidth.",
+      "peripheral_sensory_bandwidth_bps_range_S": [
+        100000000.0,
+        1000000000.0
+      ],
+      "ref_id": "zheng_meister_2024"
+    }
+  },
+  "pinned_date": "2026-12-03",
+  "schema": "openie.sensory_channels.external_literature_benchmarks.v1",
+  "summary_ratios": {
+    "liqb1_at_56ms_vs_10bps_conscious_ceiling_wire_ratio": 800.0,
+    "sonic_200bps_vs_willett_2023_5_2_to_7_8bps_gain": [
+      25.64,
+      38.46
+    ],
+    "telemetry_note": "Literature metrics tagged [S]; LIQB1 language semantics are unmetered by default (energy_class='unmetered')."
+  },
+  "throughput_and_latency_comparisons": [
+    {
+      "channel_mode": "1D ASCII text stream",
+      "commit_latency_ms": 667.0,
+      "effective_shannon_bps_range": [
+        1.5,
+        3.0
+      ],
+      "effective_text_wpm": 18.0,
+      "label": "Intracortical Handwriting BCI (Willett et al. 2021) [S]",
+      "preserves_spatial_flux_epist": false,
+      "primary_ref": "willett_2021",
+      "system_id": "willett_2021_handwriting_1d"
+    },
+    {
+      "channel_mode": "1D word transcript (125k-word vocab, 23.8% WER)",
+      "commit_latency_ms": 450.0,
+      "effective_shannon_bps_range": [
+        5.2,
+        7.8
+      ],
+      "effective_text_wpm": 62.0,
+      "label": "Intracortical Speech BCI (Willett et al. 2023, PMC10468393) [S]",
+      "pmcid": "PMC10468393",
+      "preserves_spatial_flux_epist": false,
+      "primary_ref": "willett_2023",
+      "system_id": "willett_2023_speech_1d_pmc10468393"
+    },
+    {
+      "channel_mode": "1D word transcript (78 wpm; separate avatar tier)",
+      "commit_latency_ms": 400.0,
+      "effective_shannon_bps_range": [
+        6.5,
+        9.8
+      ],
+      "effective_text_wpm": 78.0,
+      "label": "Subdural ECoG Speech BCI (Metzger et al. 2023) [S]",
+      "preserves_spatial_flux_epist": false,
+      "primary_ref": "metzger_2023",
+      "system_id": "metzger_2023_speech_1d"
+    },
+    {
+      "channel_mode": "Application-agnostic continuous neural channel (56 ms / 11 ms windows)",
+      "effective_itr_bps_11ms": 100.0,
+      "effective_itr_bps_56ms": 200.0,
+      "intrinsic_delay_ms_range": [
+        11.0,
+        56.0
+      ],
+      "label": "SONIC Continuous Neural Capacity Benchmark (Perkins et al. 2025) [S]",
+      "preserves_spatial_flux_epist": true,
+      "primary_ref": "perkins_sonic_2025",
+      "system_id": "sonic_continuous_bci_benchmark_2025"
+    },
+    {
+      "channel_mode": "Parallel 64-byte multi-axis frame (no 1D text serialization bottleneck)",
+      "effective_semantic_bps_at_11ms_cadence": 40727.3,
+      "effective_semantic_bps_at_56ms_cadence": 8000.0,
+      "energy_class": "unmetered",
+      "gesture_to_commit_latency_ms_range": [
+        11.0,
+        56.0
+      ],
+      "label": "LIQB1 (64 B: @root+@flux+@epist+@sense+@tempo) + Ultrasonic/sEMG Continuous Pointer",
+      "pinned_reference_pack_blake3_median_us": 53.5,
+      "preserves_spatial_flux_epist": true,
+      "primary_refs": [
+        "mujibiya_sonic_2013",
+        "kaifosh_ctrllabs_2025",
+        "perkins_sonic_2025"
+      ],
+      "semantic_bits_per_frame": 448,
+      "system_id": "liqb1_multichannel_sonic_ultrasound_emg",
+      "wire_bits_per_frame": 512,
+      "wire_frame_bytes": 64
+    }
+  ]
+}

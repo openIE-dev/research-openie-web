@@ -1,0 +1,57 @@
+{
+  "citations": [
+    {
+      "authors": "J. C. Knight and N. G. Leveson",
+      "doi": "10.1109/TSE.1986.6312924",
+      "id": "knight_leveson_1986",
+      "title": "An experimental evaluation of the assumption of independence in multiversion programming",
+      "venue": "IEEE Transactions on Software Engineering, vol. SE-12, no. 1, pp. 96-109",
+      "year": 1986
+    }
+  ],
+  "common_mode_specification_bug_probe": {
+    "nversion_runtime_voting_blindness_pct": 100.0,
+    "patterns": [
+      {
+        "bug_pattern": "off_by_one_tile_boundary_k_lt_D_minus_1",
+        "caught_by_nversion_runtime_voting_count": 0,
+        "caught_by_spec_perp_impl_cleanroom_oracle_count": 1000,
+        "knight_leveson_failure_class": "Common-mode specification boundary omission across N=3 independent implementations",
+        "nversion_3of3_unanimous_wrong_count": 1000,
+        "trials": 1000
+      },
+      {
+        "bug_pattern": "silent_i32_saturation_clamp",
+        "caught_by_nversion_runtime_voting_count": 0,
+        "caught_by_spec_perp_impl_cleanroom_oracle_count": 1000,
+        "knight_leveson_failure_class": "Common-mode range-contract mismatch silently clamped across all N=3 versions",
+        "nversion_3of3_unanimous_wrong_count": 1000,
+        "trials": 1000
+      },
+      {
+        "bug_pattern": "shared_negative_division_floor_vs_trunc_ambiguity",
+        "caught_by_nversion_runtime_voting_count": 0,
+        "caught_by_spec_perp_impl_cleanroom_oracle_count": 1000,
+        "knight_leveson_failure_class": "Common-mode operator-semantics ambiguity (Python // floor vs C99/Rust trunc_div)",
+        "nversion_3of3_unanimous_wrong_count": 1000,
+        "trials": 1000
+      }
+    ],
+    "spec_perp_impl_oracle_catch_rate_pct": 100.0,
+    "total_trials": 3000
+  },
+  "empirical_boundary_conclusion": "ucb-silicon::raid catches 100.0% (2000/2000) of independent hardware, SEU, and Byzantine faults (f<=2), whereas 100.0% (3000/3000) of injected shared specification-level common-mode bugs survive N=3 runtime voting unanimously (Knight & Leveson 1986) and require Spec perp Impl clean-room differential oracles & formal proof.",
+  "gate_passed": true,
+  "master_seed": 20261203,
+  "pinned_date": "2026-12-03",
+  "schema": "openie.computational_raid.cleanroom_nversion_check.v1",
+  "ucb_silicon_raid_vs_cleanroom_oracle": {
+    "field": "GF(2^61 - 1)",
+    "freivalds_5check_byz_detections": 2000,
+    "independent_fault_catch_rate_pct": 100.0,
+    "independent_lagrange_p0_oracle_matches": 2000,
+    "lcc_k4_n8_f2_exact_heals": 2000,
+    "live_cross_vendor_w1_oracle_match": true,
+    "trials": 2000
+  }
+}

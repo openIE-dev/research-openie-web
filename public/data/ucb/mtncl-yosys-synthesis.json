@@ -1,0 +1,96 @@
+{
+  "schema": "openie.ucb.mtncl-yosys-synthesis.v1",
+  "evidence_class": "synthesized_unfabricated_rtl",
+  "zero_fabricated_silicon_claim": true,
+  "yosys_version": "Yosys 0.71+post (git sha1 5628c13240f670b97aaaca3d47940c4afb8ff572, Release, AppleClang clang++ 21.0.0.21000401)",
+  "iverilog_syntax_check": "iverilog -g2012 -Wall -tnull passed with 0 errors/warnings on all 3 modules",
+  "references": [
+    "Zhou et al., J. Low Power Electron. Appl. 2015, doi:10.3390/jlpea5020081 (MTNCL)",
+    "Fant & Brandt 1996, doi:10.1109/ASAP.1996.542821 (Dual-Rail NCL)"
+  ],
+  "variants": {
+    "sync_64bit_alu": {
+      "module_name": "liqb1_ref_sync_alu",
+      "rtl_file": "data/liqb1-sync-alu.sv",
+      "rtl_bytes": 1109,
+      "rtl_sha256": "3c8c94463059fe05fe343cf8fc5caec0eff8576d16d29dd087850b309f2dffe1",
+      "architecture": "synchronous_clocked_single_rail_64bit",
+      "dual_rail_spacer": false,
+      "sleep_gated_idle_leakage_isolation": false,
+      "synthesis_status": "synthesized_unfabricated_rtl",
+      "yosys_creator": "Yosys 0.71+post (git sha1 5628c13240f670b97aaaca3d47940c4afb8ff572, Release, AppleClang clang++ 21.0.0.21000401)",
+      "yosys_command": "read_verilog -sv data/liqb1-sync-alu.sv; proc; opt; techmap; abc -g AND,OR,XOR,NAND,NOR; stat -json",
+      "num_ports": 5,
+      "num_port_bits": 131,
+      "num_wires": 222,
+      "num_wire_bits": 580,
+      "num_cells": 192,
+      "cells_by_type": {
+        "$_AND_": 30,
+        "$_DFF_PN0_": 65,
+        "$_NAND_": 1,
+        "$_NOR_": 32,
+        "$_XOR_": 64
+      },
+      "est_cmos_transistor_equivalent": 2124,
+      "est_transistor_model": "NOT=2T, NAND=4T, NOR=4T, AND=6T, OR=6T, XOR=8T, DFF_PN0=20T (unfabricated RTL estimate)",
+      "est_idle_static_leakage_note": "est_j / unfabricated RTL: sleep-gated virtual rail clamp (MTNCL) isolates internal nodes during NULL spacer; no fabricated silicon measurement claimed"
+    },
+    "ncl_th22_alu": {
+      "module_name": "liqb1_ref_ncl_fluid_alu",
+      "rtl_file": "data/liqb1-ncl-fluid-alu.sv",
+      "rtl_bytes": 1284,
+      "rtl_sha256": "aecf34c53d5f0eadfaa459ff7ca53f1a12b4019b304eac5c515ff2417a846bc4",
+      "architecture": "clockless_dual_rail_ncl_th22",
+      "dual_rail_spacer": true,
+      "sleep_gated_idle_leakage_isolation": false,
+      "synthesis_status": "synthesized_unfabricated_rtl",
+      "yosys_creator": "Yosys 0.71+post (git sha1 5628c13240f670b97aaaca3d47940c4afb8ff572, Release, AppleClang clang++ 21.0.0.21000401)",
+      "yosys_command": "read_verilog -sv data/liqb1-ncl-fluid-alu.sv; proc; opt; techmap; abc -g AND,OR,XOR,NAND,NOR; stat -json",
+      "num_ports": 10,
+      "num_port_bits": 514,
+      "num_wires": 863,
+      "num_wire_bits": 1733,
+      "num_cells": 576,
+      "cells_by_type": {
+        "$_AND_": 190,
+        "$_NAND_": 65,
+        "$_NOR_": 128,
+        "$_NOT_": 65,
+        "$_OR_": 64,
+        "$_XOR_": 64
+      },
+      "est_cmos_transistor_equivalent": 2938,
+      "est_transistor_model": "NOT=2T, NAND=4T, NOR=4T, AND=6T, OR=6T, XOR=8T, DFF_PN0=20T (unfabricated RTL estimate)",
+      "est_idle_static_leakage_note": "est_j / unfabricated RTL: sleep-gated virtual rail clamp (MTNCL) isolates internal nodes during NULL spacer; no fabricated silicon measurement claimed"
+    },
+    "mtncl_sleep_gated_alu": {
+      "module_name": "liqb1_ref_mtncl_fluid_alu",
+      "rtl_file": "data/liqb1-mtncl-fluid-alu.sv",
+      "rtl_bytes": 1762,
+      "rtl_sha256": "742d09087b10b2664ffaf63caebb2ce104f963803588514ff2f5865d2801a380",
+      "architecture": "clockless_dual_rail_sleep_gated_mtncl",
+      "dual_rail_spacer": true,
+      "sleep_gated_idle_leakage_isolation": true,
+      "synthesis_status": "synthesized_unfabricated_rtl",
+      "yosys_creator": "Yosys 0.71+post (git sha1 5628c13240f670b97aaaca3d47940c4afb8ff572, Release, AppleClang clang++ 21.0.0.21000401)",
+      "yosys_command": "read_verilog -sv data/liqb1-mtncl-fluid-alu.sv; proc; opt; techmap; abc -g AND,OR,XOR,NAND,NOR; stat -json",
+      "num_ports": 12,
+      "num_port_bits": 516,
+      "num_wires": 944,
+      "num_wire_bits": 1997,
+      "num_cells": 641,
+      "cells_by_type": {
+        "$_AND_": 317,
+        "$_NAND_": 66,
+        "$_NOR_": 128,
+        "$_NOT_": 2,
+        "$_OR_": 64,
+        "$_XOR_": 64
+      },
+      "est_cmos_transistor_equivalent": 3578,
+      "est_transistor_model": "NOT=2T, NAND=4T, NOR=4T, AND=6T, OR=6T, XOR=8T, DFF_PN0=20T (unfabricated RTL estimate)",
+      "est_idle_static_leakage_note": "est_j / unfabricated RTL: sleep-gated virtual rail clamp (MTNCL) isolates internal nodes during NULL spacer; no fabricated silicon measurement claimed"
+    }
+  }
+}

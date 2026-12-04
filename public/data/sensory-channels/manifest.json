@@ -1,20 +1,40 @@
 {
-  "artifact_count": 5,
+  "artifact_count": 9,
   "artifacts": [
+    {
+      "bytes": 3844,
+      "path": "/data/sensory-channels/aikhenvald-evidentiality-roundtrip.json",
+      "sha256": "2350f3a04ac4e9eac2c0a09ea203bb499c8146e17f38c6ed901aabbca493e7db"
+    },
     {
       "bytes": 7753,
       "path": "/data/sensory-channels/bci-channel-collapse-survey.json",
       "sha256": "e7c60525dd31c2951453ceb9be546bc8c446711dd78ef948f7191323a802b0f9"
     },
     {
-      "bytes": 22037,
+      "bytes": 5585,
+      "path": "/data/sensory-channels/bolt-oviatt-aac-disambiguation.json",
+      "sha256": "5d7bd07cb4474e13b0e59e3d5bbaade0c7e27a7e20d9b7e552e2c0b1f1ba6d8b"
+    },
+    {
+      "bytes": 27388,
       "path": "/data/sensory-channels/citation-registry-verified.json",
-      "sha256": "0162ac376e21962aded523e4f9b963d7ed64264b4839e9b149ad9b8ab0523cf8"
+      "sha256": "40682eafc181f9b54e9dcbd26563054e49fb1c42cf095542c0a44cb9ca075832"
+    },
+    {
+      "bytes": 4111,
+      "path": "/data/sensory-channels/external-literature-benchmarks.json",
+      "sha256": "7c121945980d390c5a522b97de5623dd8b9ca6c7b9020515a6e6ead0b16a3f43"
     },
     {
       "bytes": 2858,
       "path": "/data/sensory-channels/falsifier-report-scbi.json",
       "sha256": "8b7d3e4a9f310e99fd6d8c99ef8742f9a5b91cc6f1668ea616e3dc45bd45fdab"
+    },
+    {
+      "bytes": 4495,
+      "path": "/data/sensory-channels/lut6-eeg-sota-comparison.json",
+      "sha256": "14dcfacd6acb3053741835a483e53dd4e787c0c15a0433323e07f5d1fd90a2ce"
     },
     {
       "bytes": 91724,

@@ -1,6 +1,12 @@
 {
   "artifacts": [
     {
+      "blake3": "9cbf94c647aa5703af8a03a2554f4a9c0f9868da2c1d2ba722d0052f1a1dd004",
+      "bytes": 2622,
+      "file": "cleanroom-nversion-check.json",
+      "sha256": "d670cbd4e301cd39dda9b6c585ff4f6dfe491d154b41aff088b764041c6b8fec"
+    },
+    {
       "blake3": "9da9f9320505362fd05f82120fbf1bd7f08c1e16d32fadd4a6b87e652cbfeabf",
       "bytes": 3189,
       "file": "falsifier-report-craid.json",
@@ -47,6 +53,12 @@
       "bytes": 3214,
       "file": "policy-compiler-and-landauer.json",
       "sha256": "48dc7747ca9b12274f3e72b4af082be945d33feae27d36bae341d5792cf42dbe"
+    },
+    {
+      "blake3": "c45776e1a1ca4e15e487e45cf324060e02ee4bf76e15549da6993388b695ff6c",
+      "bytes": 5835,
+      "file": "sampling-interval-aliasing-probe.json",
+      "sha256": "f29989da7be4437546aa12b6d9b2c4e477562627b2c5be022d30332327cba233"
     }
   ],
   "master_seed": 20261203,
