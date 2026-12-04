@@ -1,0 +1,395 @@
+{
+  "artifacts": {
+    "arrival-bonding-16-grammars.jsonl": {
+      "blake3": "5a6f80610a73b523b1f61ffcce42a734c50e0e756c09aba16e12e5efd8e2edc8",
+      "bytes": 5309,
+      "sha256": "d827b2632583f2d98413ada62216f89d232d5e8f4237c0ef3040c9ea76108517"
+    },
+    "arrivals.jsonl": {
+      "blake3": "daa50c020b830f5ed245e63fb2718083feceea00aafe46c0d6e6fe31dd0ed8ad",
+      "bytes": 5668,
+      "sha256": "b96a24ca18030b2ddc5fcfd8a911a8a6a3dbbb7c50997ef240e0f967a987214b"
+    },
+    "basis-optimality.lean": {
+      "blake3": "97ef4051453b820db6c7b68dbd64eadcb9200a34c2008cc16ca8a30f53d20fdf",
+      "bytes": 4977,
+      "sha256": "c013c5f940c05ab5db5a3efb3f380d299f0fa56840d716b2664d9e809c74816d"
+    },
+    "blueprint-benchmarks.json": {
+      "blake3": "c55bbc6e1b59c08a180a0767aedd7007a618cbd2660b9c672cc98be9f1df8be7",
+      "bytes": 15029,
+      "sha256": "0e341dee4b78480ee0b00a0113a65aaa3366e3997eb71f4cf1eb7a27d92b5d7b"
+    },
+    "bond-interfaces-64.jsonl": {
+      "blake3": "2e55870f02d5b2c3fe6ef5ee5136a7b9f927d0e091995270ce1fb423ab76c1a9",
+      "bytes": 13925,
+      "sha256": "ed9a7f1edddb0e12b8f489327fff473c6b1fa1a6f639cd87564bcbf6ef588913"
+    },
+    "bonding-arrive-v1-9-conformance.json": {
+      "blake3": "aadf7d7714215880ab6e1402b0bcc4655740a72d9c300f1e58e0ff442cd44ff6",
+      "bytes": 26587,
+      "sha256": "3be90631f8009a56fec92b53958af019018f2b332cf780bdd97017dd625aa30e"
+    },
+    "causal-channel-index-benchmark.json": {
+      "blake3": "a040a53436531d94c882e6db8394017b084f4410bf63bdf46c8bd0563c678542",
+      "bytes": 1746,
+      "sha256": "d08e589409c06215d7993a52e4a7426545c6afe078e08d1ec1eb5d36a2a64f85"
+    },
+    "cleanroom-soc2-benchmarks.json": {
+      "blake3": "eddc191da297816f8f16500f1c6d53ec87f01f3226e6b91c5d711631ffd748d1",
+      "bytes": 29409,
+      "sha256": "3432ad956fb6d958bed7af762934506c6d56d01cd6630259d80c3bcb8c41408b"
+    },
+    "computational-raid-conformance.json": {
+      "blake3": "b8664825982fc6eba11ffb59c0b349fda45a8cc332962f896c2dc14be324b07a",
+      "bytes": 6203,
+      "sha256": "766253fe742e0370ef8f2707400478c8012defd10b7e20c1ae32cbdcdcf0c36c"
+    },
+    "constellation-270.json": {
+      "blake3": "44f90b85eee54479361923ef4b8f36107a7ab09f71b5b85b3e3e08f473720f23",
+      "bytes": 113420,
+      "sha256": "0c0621372f4a240abd4d961ff062ec6b295e4b99fbff363898eff54f0ad03db9"
+    },
+    "cospan-v1-1-benchmarks.json": {
+      "blake3": "256877fa2bbca1a1c347375799619f36e815cd560665aa27b47e26f2ed595ff8",
+      "bytes": 911,
+      "sha256": "5d77c0e5f436a8fea94d3afe2a05f85841b0a22682f2ff2f2517f06142931996"
+    },
+    "dreaming-radhard-dma-16-grammars.jsonl": {
+      "blake3": "c4dfe72d072b2d152be0343689519a6f0d50652c7686294fb90bf2a66dd2c78d",
+      "bytes": 2946,
+      "sha256": "3a8c067f3511b35c2144a054fa4c76580ef1337f43004e262161dae63b4e4c54"
+    },
+    "dreaming-v1-7-conformance.json": {
+      "blake3": "40e1f2b9b96264a03d63b50cabf77409616568360c3bdd63d1ebdac0832e1918",
+      "bytes": 6757,
+      "sha256": "33768ca5e498f8c4b45a566f19cdd5a00bc71a6c0afc2cecaa3dfe72b3b565e2"
+    },
+    "fabric-v1-2-benchmarks.json": {
+      "blake3": "4df1d49f15cb13c0e37842816b415dfc25e979f69c4187136a19045330803f8a",
+      "bytes": 9186,
+      "sha256": "b6cb7dcfee8658b90c85d4725547e40da4d9c03826da5dc4243cfcdd90076251"
+    },
+    "factory-1000step-campaign.json": {
+      "blake3": "06b3c247af7781888e3096b01cb0a585b13e560c506ec72e1cba6f4c0e660842",
+      "bytes": 7459,
+      "sha256": "cc2f5fcdab09c7cc5d7050737d028a4faffa41cc48d3814b5449b568421d1409"
+    },
+    "flight-benchmarks.json": {
+      "blake3": "4933ef2c5613e4a2a9560fe516fa72797455ce9c3f03605c6faae064701f8ee3",
+      "bytes": 9763,
+      "sha256": "da190857fe6e743fef1bc064b7fbc7b3f1fecf85124c5bb84e795b2d146b9730"
+    },
+    "flight-reliability-18.jsonl": {
+      "blake3": "ac853f64a8f36ca59c5ecee788a9c7294b5199641b3c72dbd28c684351f0ab52",
+      "bytes": 15252,
+      "sha256": "eb8f42cbec0398fe37e1d94c391423538a8ebd5cd167d58ae4a80378472674b7"
+    },
+    "form-cleanroom-benchmarks.json": {
+      "blake3": "e69db887bf9fbbfc9dade02e34fc077dfecfb5624bf8578402086bf0b82a2e00",
+      "bytes": 12637,
+      "sha256": "cb3ec54255ed160f43269abfa3477c6708570cba40c81def3312652a6b990e65"
+    },
+    "hourglass-v1-benchmarks.json": {
+      "blake3": "62e4c462ab3f7b0cd95eace84ec59aa2a0be5bb917db7c24eb16ed4736ce5f55",
+      "bytes": 6660,
+      "sha256": "7bef97113c4140c87f6e8e5ede06657d517094aad74c1cdd75cd1a1247632e43"
+    },
+    "interface-economics-7.jsonl": {
+      "blake3": "96b2b423d06d1012d5db80b61431897431b0ae0355688705eb113d5249495595",
+      "bytes": 2291,
+      "sha256": "be01c36e1ca3aa7f0f8b400cd635c34a2da0032c6d4f0943a22345c481e6d48e"
+    },
+    "jcr1-det-cbor-vectors.jsonl": {
+      "blake3": "3b047c9c6be098ee9106323ba9346244917ef76c1517f940257a8f5bf848d811",
+      "bytes": 1878,
+      "sha256": "c81fd436534be4171a939bf8620ea0cda096c6f743addb80aba9072a6b3630d5"
+    },
+    "kepler-non-llm-12.jsonl": {
+      "blake3": "76475bf6691f221001f5bf44e575da5088d04d92191277d8bd9e0565abb07b64",
+      "bytes": 6503,
+      "sha256": "50262bbf0b42bae017a13628763ce6e83d6c5cecea83752646146386732c2104"
+    },
+    "kepler-synthesis-benchmarks.json": {
+      "blake3": "055719d7fc95b3c92bc0f23fcc0a8148ccff67721cc30f3585baa4224c5b5d9f",
+      "bytes": 6286,
+      "sha256": "b9115cb8c4ddaa26035589a27be5b7f66daf96d96be374037e14d67e834bebd5"
+    },
+    "landauer-40-cohort.jsonl": {
+      "blake3": "4a84c29763a855c5b6b057720d6401af72492176faa0b53c5c1bc5b5fb9944b0",
+      "bytes": 10158,
+      "sha256": "5527407c56871cdc016dbbba3fa5c7920dbfcd043c6b3741dc87725c4976b9e9"
+    },
+    "landauer-realizability-v1-8.json": {
+      "blake3": "9c21af4e6193a0a51e969d40fc751727f8afcc771933075404b37f885bbfaabc",
+      "bytes": 19496,
+      "sha256": "1dd605a51adddc7b90201868e28d1e789b9391eb5fb15605406d6fbe3522e2e5"
+    },
+    "landauer-v3-40.jsonl": {
+      "blake3": "71aeb3cd4a4a444cdb79f370a7a1a4ff261907775700b20e7d1d1a08ee2bf3ae",
+      "bytes": 9156,
+      "sha256": "ef55811675ff19a693a78b9630938158e78b5d7e22b97c4578f58246c78adfb3"
+    },
+    "langpredict-6-fabrics.jsonl": {
+      "blake3": "aaa9ccb6f51469f45e01132462eac56932334a238c70ddfc4370e29267d01b91",
+      "bytes": 995,
+      "sha256": "9fbe7301d27d92950101ca1f09fd4162758765762c76259cc7b4c76ebdc26c33"
+    },
+    "legacy-modernization-16.jsonl": {
+      "blake3": "ce6053d09dde1b46826a1b5df3004219fcde8fd570a22ba22be46dbac61b5e9b",
+      "bytes": 11182,
+      "sha256": "e3d80e64a0d6a75b4d701055b6711927fe786698a527a60a01fe8e092cdbd0c8"
+    },
+    "liqb1-ncl-fluid-alu.sv": {
+      "blake3": "4ec59e6d6c457cf0bdbf6e3cef6403947b2755cfe2ea823797b062e195c1414b",
+      "bytes": 1284,
+      "sha256": "aecf34c53d5f0eadfaa459ff7ca53f1a12b4019b304eac5c515ff2417a846bc4"
+    },
+    "liquid-global-witness-works.jsonl": {
+      "blake3": "3f35ff18eebeb9dec30f571ff485a20e3c175b388ab393a1c459395e05d77722",
+      "bytes": 15582,
+      "sha256": "ae77e6b8297c0628ce5c53a75b517b33fa08151238b1758e0bfca5c1eb66b6ce"
+    },
+    "liquid-sensory-channels-conformance.json": {
+      "blake3": "e46be8a103939e2f92a5975f3b0fcd8ce54902a20290eb7d05193f8a9ad4ca69",
+      "bytes": 1972,
+      "sha256": "d83ef8a7d1ab8c10ec82a65a851c29b133afdf3786e8dd35d8601259f43fef2e"
+    },
+    "liquid-silicon-9-targets.jsonl": {
+      "blake3": "6f67cb2f627089d2c7d12b29e220e826d7f9aa71f113649b9c1cdbcc4550e805",
+      "bytes": 4178,
+      "sha256": "f49c19b480048a406e0ee080202527d0715b9f34834c90ddc3c4e79a3066d98e"
+    },
+    "liquid-v2-2-conformance.json": {
+      "blake3": "0aee026191af5202d35ba9fbd749701f2471a8b65a5c7e487948bbb4a240415e",
+      "bytes": 7655,
+      "sha256": "0603e9a7b01a247eebdf69fecdccb2e19104db87ffc879135349b384d4c7deda"
+    },
+    "lstar-executable-molecules.json": {
+      "blake3": "3e83e2faf3ec80fab43ed27ef611045d2ec6a40081f5103d0298e2ca5390e8cd",
+      "bytes": 10453,
+      "sha256": "be7f5ad253f151591a74c6d4c8409c0462cd969c5f030c440e9906f0ffa468f2"
+    },
+    "lstar-floors-and-falsifiers.jsonl": {
+      "blake3": "1e458ecdce31e69df11f4af282aad3d199a27729da1611c8b4d3855b785326b6",
+      "bytes": 16239,
+      "sha256": "77644490f29e6932dc37bbe417ae7604eebc6d9551bfd3a3822fa571e2f097f6"
+    },
+    "lstar-grammars-16.jsonl": {
+      "blake3": "f4d0130b4ba695d7cb44c526fce6e2e6cf381c74308effef44902279a1e64735",
+      "bytes": 5011,
+      "sha256": "97bc4d88dfafbfb761bd222b56992a37adf80add6a3704555b2aac25a71d3fa7"
+    },
+    "lstar-v2-1-conformance.json": {
+      "blake3": "c8976860fec723e460b1e7604d1a6ee2a9a9b5426fbfa853e28ac7131e3821f7",
+      "bytes": 23140,
+      "sha256": "2704fff8929f7cfe72e77acaf4b069013b599d2f53a4c85d1ca2fc50bedbe618"
+    },
+    "molecules-24.jsonl": {
+      "blake3": "ec97989c5e22e8450c1f1617639b79d3acee4e848056bafe13cd09b09cf261bd",
+      "bytes": 25584,
+      "sha256": "64a303d07d3dea04d77be306ce2c21f5f906f0aef964246dcaed2643255a47c1"
+    },
+    "nucleus-64.jsonl": {
+      "blake3": "ed28530b13864903dccb9662dfd87b7620da8d215af439d985b8186c4632f789",
+      "bytes": 164450,
+      "sha256": "663f80de01a31970ff27c6779b8a3879807ad078ec687ac201849354eedaf55b"
+    },
+    "omni-fabrics-22.jsonl": {
+      "blake3": "c2464a55cbe6541fdf9028c6263fdd17c4dbb6c3161ca3e096bc7baad17c5fc8",
+      "bytes": 5740,
+      "sha256": "3039b535bfc4bdcd5c0368ed14b4239655d6422c8da52e18f0e6a2ee9e0e9a7f"
+    },
+    "open-standards-24-matrix.jsonl": {
+      "blake3": "354e6eb2dc5f79b8ee1c706135bbe386b4ac4a9557881177185be10598ee3ea0",
+      "bytes": 8957,
+      "sha256": "445606ef28f6005caab39b6102e82909f02d8cc0e0067cf3deddb0681b9da447"
+    },
+    "open-standards-v1-3-conformance.json": {
+      "blake3": "1a9bd0c9b5e268dba49e30e749c9d93302bfde2693f59e9f9b9982384cafbf5a",
+      "bytes": 4056,
+      "sha256": "b7e801661ad9f0f29d979d349fbdc6260150ad3c4e481fc36d048cb74de37373"
+    },
+    "quantum-qec-spice-16-grammars.jsonl": {
+      "blake3": "e89f7880c6d8f8bd8262c5af082074a158c8bb7c4f7399e9edd776a8309364fe",
+      "bytes": 4828,
+      "sha256": "91b26dd5acf1ac45f74bfa78df51962f487ccb46f97a9013c23277bfef927fd7"
+    },
+    "quantum-v1-6-conformance.json": {
+      "blake3": "ffc608ff71e9e1ca3d3d0816409c6ad97256bef5546ff94b661264c5e719fb84",
+      "bytes": 8863,
+      "sha256": "eb79c2e05494c581b5c17d5ece345b856514508d9cdf25af5548a1138be40722"
+    },
+    "silicon-v1-5-conformance.json": {
+      "blake3": "3dae61349501a92205f62cfa774d25727be109a29a536d4b43fad27a726d7299",
+      "bytes": 12641,
+      "sha256": "be8d3431e544eeeddec572ba801666e5f518b1a84b2276ce9dab8bec6f587c3a"
+    },
+    "software-ecosystems-24.jsonl": {
+      "blake3": "b231e4b010afe608f70ce23fb6fd7f476eaa84e321909861c13f9754728b0a8f",
+      "bytes": 17674,
+      "sha256": "9140240262f753ab3e52824dfdcfe1ee35a68b442d49c1826f1ddc597cd532a6"
+    },
+    "substrate-v1-4-conformance.json": {
+      "blake3": "f0b769751e0c8372367e9cb46e5283224bf08c03488a2f507cc394aff7a2c3fe",
+      "bytes": 16169,
+      "sha256": "6c2b7a62265322e007f2e51517edfa1d8bca2f9c49300279f1f363e69119c21b"
+    },
+    "surface-benchmarks.json": {
+      "blake3": "2978b040c137d4ee848aecd2ef4029bff379bb2abcd1fa62ef8820b7b41bfbbd",
+      "bytes": 9413,
+      "sha256": "e9f10ca9249fe9e2670bd8ba4ac94ffa8443f0fa4acb56fad8ae04f9f989385a"
+    },
+    "surface-sync-supply-18.jsonl": {
+      "blake3": "1b4dd2b847f9e827674cbc52adb206df006fde993af4dfd93fc0148d670483dd",
+      "bytes": 15076,
+      "sha256": "c94faa6b3f836dd2d4075b6a76406493887f9da31f67c80b97b54b1e17f25ca5"
+    },
+    "swe-sweep-benchmark.json": {
+      "blake3": "3415c98e891f5fd9a1cee911c47c2288650443acf9b4166a92e0cbe1a3fadb6d",
+      "bytes": 10919,
+      "sha256": "06eacd86ea3b94fc63260ac94f76ca7d736622fc71c22ad9134ff4ddb3e11bee"
+    },
+    "swe-sweep-verified-repairs.jsonl": {
+      "blake3": "d871c13aa61a2eaeddb9f223f283260362e433a2875f320b10bab333e6c9bef7",
+      "bytes": 23081,
+      "sha256": "2d0a29b1e390a7a8ebd37a4f45feb518ea78648ee810cd101b8072cbf4535532"
+    },
+    "thor-ina3221-shunt-receipts.json": {
+      "blake3": "d93bf8c2c9ad48e52deb33d3eadeccc38986c60c06fe821782706230187532db",
+      "bytes": 2073,
+      "sha256": "4393c58fe00fd877606487d461bf3e74235df396e7ba8441d3b09508c9c49d9c"
+    },
+    "threebody-grammars-16.jsonl": {
+      "blake3": "616cf0c0a5e0211dbe9256eb3409248038802e50ee78a0a0a992d445700cfd26",
+      "bytes": 4438,
+      "sha256": "6d778d259bc5e0cf3298469df86db11f688781b0aadbf3e14d94261806c0bfb1"
+    },
+    "threebody-v2-0-conformance.json": {
+      "blake3": "9dbbb4253b68bc52834c324150662f2cc4dca8495fa0c71a48687a0dc474d9a3",
+      "bytes": 15072,
+      "sha256": "27dd1db4a45c9f97faebe6bc5a8c8a23ac5cba9c8470a2e73206164097fa547f"
+    },
+    "treesitter-cst-conformance.json": {
+      "blake3": "1db4a7d19f7902078c14094a5733b08a64849afbef28b71441cdccdfe7ef52e4",
+      "bytes": 32900,
+      "sha256": "85924c38efc4237d9394f6fcf89b390bf4e38ef3a84f61f3796fc26929afe6d5"
+    },
+    "universal-coding-basis.wai": {
+      "blake3": "5e9174a0e22cd655819ce0474f76b09308942379d54d0e4bccc723a65ee3cff6",
+      "bytes": 574545,
+      "sha256": "e89d13c1baaef164619ddc6149a3c6e2b6b94a834422145b56af33850ab35971"
+    },
+    "unsilo-48-languages.jsonl": {
+      "blake3": "ed42218a5cc46016605e3092013e40568a5b3a22ee796b6998b8e06785e58f96",
+      "bytes": 18869,
+      "sha256": "d0469efd419ea7a5e1d6f3edaa6c70d9f1232f0e2922e965a8cb1fbe63c1f471"
+    },
+    "vcs-22-systems-matrix.jsonl": {
+      "blake3": "ff61e3e22604d0bbf3115684c537af8ddb728c2ae466909cbde250b9c4910907",
+      "bytes": 14015,
+      "sha256": "dffc8150ebee663bf2085a79340e9509c83cab27fd637c183f465eb335ac3c8c"
+    },
+    "vcs-ofpn-vs-git-benchmarks.json": {
+      "blake3": "5fa4126004b4ba30c01ac7c082fa1ecf8ba19421fe3ceec66d54037c5c9f28b9",
+      "bytes": 938,
+      "sha256": "dd095f0baddb62fcdc233fc45c072ff8cf1455ae12522203a72d7d78688aaa4f"
+    }
+  },
+  "counts": {
+    "active_linguist_bidirectional_languages": 855,
+    "adversarial_vibe_bugs_blocked": 4,
+    "canonical_molecules": 24,
+    "clean_blueprints_certified": 4,
+    "cleanroom_soc2_controls_verified": 8,
+    "constellation_catalogued_languages": 12117,
+    "constellation_measured_grammars": 270,
+    "crates_total": 27,
+    "dark_campaign_steps": 1000,
+    "flight_day30_incidents_auto_healed": 4,
+    "flight_systems_audited": 18,
+    "flight_vopr_seeds_simulated": 512,
+    "form_hopcroft_reference_machines": 3,
+    "kepler_lut6_bank_exact_bytes": 4096,
+    "kepler_non_llm_systems_audited": 12,
+    "kepler_regimes_synthesized_zero_llm": 8,
+    "kepler_secded_single_bit_flips_healed_72": 72,
+    "legacy_modules_certified": 16,
+    "legacy_replay_events": 128,
+    "legacy_translation_mutants_killed": 64,
+    "liquid_silicon_targets_total": 10,
+    "liquid_silicon_zero_bit_targets": 10,
+    "lstar_executable_mean_nodes_x100": 1688,
+    "lstar_executable_molecules_verified": 24,
+    "measured_grammars_v1_6_total": 302,
+    "measured_grammars_v1_7_total": 318,
+    "measured_grammars_v1_9_total": 334,
+    "measured_grammars_v2_0_total": 350,
+    "measured_grammars_v2_1_total": 366,
+    "molecules_spanned_bits": 64,
+    "mutants_generated": 512,
+    "mutants_killed": 512,
+    "mutants_survived": 0,
+    "nucleus_atoms": 64,
+    "ofpn_false_positive_conflicts": 0,
+    "omni_compute_fabrics": 22,
+    "omni_native_3isa_divergences": 0,
+    "omni_native_3isa_executions": 240,
+    "omni_unsiloed_languages": 48,
+    "omni_wasm32_4th_isa_executions": 80,
+    "open_standards_conformant": 24,
+    "open_standards_total": 24,
+    "polyglot_projections": 384,
+    "post_git_vcs_ingested_primitives": 7,
+    "post_git_vcs_systems_audited": 22,
+    "predicted_fabric_native_languages": 6,
+    "rce_compile_4isa_translation_vectors": 100,
+    "sap_falsifiers_passing": 8,
+    "software_ecosystems_audited": 24,
+    "surface_adversarial_bugs_blocked": 4,
+    "surface_clean_certified": 4,
+    "surface_platforms_audited": 18,
+    "swe_sweep_precision_pct": 100.0,
+    "swe_sweep_recall_pct": 100.0,
+    "swe_sweep_repaired_to_zero": 12,
+    "swe_sweep_workspaces": 20,
+    "treesitter_deduplicated_census_grammars": 411,
+    "treesitter_linked_c_grammars": 6,
+    "treesitter_linked_concrete_named_productions": 690,
+    "vc5_name_free_conflict_g0_reuses": 4
+  },
+  "energy_non_mixing_policy": "measured_j != reported_j != est_j != unmetered (never summed across regimes)",
+  "energy_reference_anchors": {
+    "analytical_g0_est_uj": 1,
+    "board_metered_export_run": false,
+    "measured_j_kria_ina260_wca_gate_pj": 11428,
+    "measured_j_thor_ina3221_cold_repo_jepa_net_pj": 357259000000,
+    "measured_j_thor_ina3221_g0_net_pj": 9170
+  },
+  "license": "Apache-2.0 OR MIT",
+  "live_blueprint_hub": "https://scholar.askdavidc.ai/blueprint",
+  "live_bonding_hub": "https://scholar.askdavidc.ai/bonding",
+  "live_cospan_hub": "https://scholar.askdavidc.ai/cospan",
+  "live_dreaming_hub": "https://scholar.askdavidc.ai/dreaming",
+  "live_fabric_hub": "https://scholar.askdavidc.ai/fabric",
+  "live_factory_hub": "https://scholar.askdavidc.ai/factory",
+  "live_flight_hub": "https://scholar.askdavidc.ai/flight",
+  "live_form_hub": "https://scholar.askdavidc.ai/form",
+  "live_hourglass_hub": "https://scholar.askdavidc.ai/hourglass",
+  "live_kepler_hub": "https://scholar.askdavidc.ai/kepler",
+  "live_liquid_hub": "https://scholar.askdavidc.ai/liquid",
+  "live_lstar_hub": "https://scholar.askdavidc.ai/lstar",
+  "live_omni_hub": "https://scholar.askdavidc.ai/omni",
+  "live_quantum_hub": "https://scholar.askdavidc.ai/quantum",
+  "live_scholar_hub": "https://scholar.askdavidc.ai/nucleus",
+  "live_silicon_hub": "https://scholar.askdavidc.ai/silicon",
+  "live_standards_hub": "https://scholar.askdavidc.ai/standards",
+  "live_substrate_hub": "https://scholar.askdavidc.ai/substrate",
+  "live_surface_hub": "https://scholar.askdavidc.ai/surface",
+  "live_threebody_hub": "https://scholar.askdavidc.ai/threebody",
+  "live_treesitter_hub": "https://scholar.askdavidc.ai/treesitter",
+  "live_vcs_hub": "https://scholar.askdavidc.ai/vcs",
+  "repository": "https://github.com/openIE-dev/universal-coding-basis",
+  "schema": "openie.ucb.manifest.v23",
+  "version": "2.3.0"
+}

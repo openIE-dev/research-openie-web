@@ -103,14 +103,14 @@
     "translated_languages": 14,
     "full_localized_manuscripts": 363,
     "localized_routes": 518,
-    "guided_labs": 24,
+    "guided_labs": 25,
     "replication_kits": 28,
     "tv_films": 205,
-    "radio_episodes": 30
+    "radio_episodes": 31
   },
   "ecosystem": {
-    "sel4_horizon": "H65",
-    "sel4_pds": 43,
+    "sel4_horizon": "H66",
+    "sel4_pds": 44,
     "sel4_passive_gates": 28,
     "sel4_cold_reboot_rounds": "744/744",
     "quad_stack_lean_theorems": "115/189",

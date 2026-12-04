@@ -559,7 +559,7 @@ The classic textbook argument for ternary arithmetic minimizes radix economy \(E
 
 \begin{figure}
 \centering
-\pandocbounded{\includesvg[keepaspectratio]{https://research.openie.dev/figures/numeric-regime-reconciliation/kulisch-and-r0-r8-rings.svg}}
+\begin{center}\includegraphics[width=0.95\linewidth,height=0.65\textheight,keepaspectratio]{kulisch-and-r0-r8-rings.png}\end{center}
 \caption{Two-panel technical diagram. Left panel: Kulisch 4,352-bit (68 x u64 = 544 B) binary64 superaccumulator bit-span from 2\^{}-2148 to 2\^{}+2203 resolving {[}+10\^{}120, +1.0, +2.87e-21, -10\^{}120, -1.0{]} J to exact +2.8709267e-21 J where Q24 returns -5.96e-8 J and naive f64 returns -1.0 J, alongside the K\_tile \textless= 512 exact FP32 integer ceiling (8,258,048 \textless{} 16,777,216 vs 16,777,217 RNE witness). Right panel: The nine-ring algebraic atlas R0 through R8 mapping Boolean LUT6, E8/Leech lattices, Dyadic PoT/CSD, Pentary/MXINT8 systolic tiles, Carry-Free RNS/NTT, Tropical/AdderNet, Integer Clifford PGA, Physical Propose-and-Certify R7, and Reproducible IEEE-754 R8 onto all 14 global accelerator families.}
 \end{figure}
 

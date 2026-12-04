@@ -342,8 +342,8 @@
   ],
   "canonical_id": "art:radio:ep05-game-engines-everywhere:b766b8bdf2aee463",
   "wai_envelope_url": "/media/radio/wai/ep05-game-engines-everywhere.wai",
-  "wai_content_blake3": "53bba72609ed8dbb936ad8586e723b6c667fa715867ca511d653359bfa9ae687",
-  "wai_sha256": "c7cddb84d5b75eab06b985b2a48b1b9a4f13a148509996f2e9cffb750fb9dd44",
-  "wai_byte_length": 5205,
+  "wai_content_blake3": "e202c2ed06b2d84eac3fd36901a1259ff67e232ea59a2a9ddd618d3832ccec8f",
+  "wai_sha256": "8e1b76d7a738f8459b54760b121e648cdfb0c869a579cd88f5daad82c7e6db7c",
+  "wai_byte_length": 5094,
   "commons_citation_url": "https://scholar.askdavidc.ai/idea?id=75a24dac7c9fb8d1"
 }

@@ -87,7 +87,7 @@ const catalogLd = {
 
 const research = projects.filter((p) => p.group !== 'product');
 const products = projects.filter((p) => p.group === 'product');
-const radioBroadcastsCount = Math.max(30, coverageSummary.radio_episodes_count ?? 30);
+const radioBroadcastsCount = Math.max(31, coverageSummary.radio_episodes_count ?? 31);
 ---
 
 <Layout title="Research catalog" description="OpenIE research in plain words first, with 15-second multilingual films, interactive simulators, signed source sheets, clean Markdown, and full formal papers as a last resort.">
@@ -151,11 +151,11 @@ const radioBroadcastsCount = Math.max(30, coverageSummary.radio_episodes_count ?
         </a>
       </div>
       <div class="mt-7 flex flex-wrap items-center gap-2 font-mono text-[11px]">
-        <a href="/papers/computational-raid-liquid-silicon/" class="min-h-[44px] inline-flex items-center px-3.5 py-1.5 rounded-full border border-emerald-400/50 bg-emerald-500/[0.12] text-emerald-300 font-semibold no-underline hover:bg-emerald-500/20">
-          Study #38 &middot; Computational RAID (3-Vendor Live Digests &middot; K=4,N=8 LCC)
+        <a href="/papers/computational-raid-liquid-silicon/" class="min-h-[44px] inline-flex items-center px-3.5 py-1.5 rounded-full border border-emerald-400/55 bg-emerald-500/[0.14] text-emerald-300 font-semibold no-underline hover:bg-emerald-500/25">
+          Study #38 &middot; Computational RAID (Freivalds Fp61 &middot; LCC K=4/N=8 &middot; 3-Vendor Live &middot; 10/10 Targets)
         </a>
         <a href="/papers/sensory-channel-collapse-bci-intent/" class="min-h-[44px] inline-flex items-center px-3.5 py-1.5 rounded-full border border-brand-cyan/50 bg-brand-cyan/[0.12] text-brand-cyan font-semibold no-underline hover:bg-brand-cyan/20">
-          Study #37 &middot; Sensory Channel Collapse (7&times;4 Atlas &middot; Referent Triangle)
+          Study #37 &middot; Sensory Channels (7&times;4 Atlas &middot; @sense 32/32 &middot; ERN Veto)
         </a>
         <a href="/papers/liquid-language/" class="min-h-[44px] inline-flex items-center px-3.5 py-1.5 rounded-full border border-emerald-400/50 bg-emerald-500/[0.12] text-emerald-300 font-semibold no-underline hover:bg-emerald-500/20">
           Study #36 &middot; Liquid Language (&Lambda;* &amp; 64B LIQB1 &middot; 37 DOIs &middot; NCL TH22)
@@ -173,10 +173,10 @@ const radioBroadcastsCount = Math.max(30, coverageSummary.radio_episodes_count ?
           UCB v{canonicalCounters.ucb.version} (@ {canonicalCounters.ucb.commit}) &middot; {canonicalCounters.ucb.crates_total} Crates &middot; {canonicalCounters.ucb.measured_grammars}/{canonicalCounters.ucb.census_grammars} Grammars &middot; {canonicalCounters.ucb.lean_theorems_total} Lean 4 Theorems
         </a>
         <a href="/liquid-silicon/" class="min-h-[44px] inline-flex items-center px-3.5 py-1.5 rounded-full border border-brand-cyan/35 bg-brand-cyan/[0.08] text-brand-cyan no-underline hover:bg-brand-cyan/15">
-          Liquid Silicon Phases 1&ndash;9 &middot; 46,918-MOSFET SPICE (est_j) &middot; NCL TH22 &amp; Relay-BP
+          Liquid Silicon {canonicalCounters.silicon.ledger_targets_total}/{canonicalCounters.silicon.ledger_targets_total} Targets &middot; Computational RAID &middot; 46,918-MOSFET SPICE (est_j) &amp; NCL/MTNCL TH22
         </a>
         <a href="/hardware-constellation/" class="min-h-[44px] inline-flex items-center px-3.5 py-1.5 rounded-full border border-brand-amber/35 bg-brand-amber/[0.08] text-brand-amber no-underline hover:bg-brand-amber/15">
-          Horizon {canonicalCounters.ecosystem.sel4_horizon} &middot; {canonicalCounters.ecosystem.sel4_pds}-PD seL4 &middot; 189 WaiosProofs Theorems
+          Horizon {canonicalCounters.ecosystem.sel4_horizon} &middot; {canonicalCounters.ecosystem.sel4_pds}-PD seL4 &middot; 201 WaiosProofs Theorems
         </a>
         <a href="/tutorials/" class="min-h-[44px] inline-flex items-center px-3.5 py-1.5 rounded-full border border-brand-border bg-white/[0.03] text-brand-light no-underline hover:text-brand-white">
           {canonicalCounters.catalog.guided_labs} Guided Labs
@@ -191,7 +191,7 @@ const radioBroadcastsCount = Math.max(30, coverageSummary.radio_episodes_count ?
           {fullLocalizedEditionsCount} Full / {localizedEditionsCount} Localized Editions ({canonicalCounters.catalog.site_languages} Languages)
         </a>
         <a href="/automation-pipelines/#factory-lifecycle" class="min-h-[44px] inline-flex items-center px-3.5 py-1.5 rounded-full border border-brand-border bg-white/[0.03] text-brand-slate no-underline hover:text-brand-white">
-          JouleDB v0.42.0 (140 MCP &middot; 83-Format CAS &middot; DynamicPGM &middot; SuRF &middot; 270.4 ms SF=1 &amp; 1.21&times; SF=10 TPC-H) &middot; {canonicalCounters.ecosystem.commons_scholar} (80 MCP) &middot; MathGround v85.0.0 (524 MCP &middot; 585 Lean) &middot; Wateringhole v0.94.0 &middot; Ferrum v70.0.0 &middot; waibrowser v64.0.0 &middot; PSCI Wave 12
+          JouleDB v0.42.0 (140 MCP &middot; 83-Format CAS &middot; DynamicPGM &middot; JMDL Zero-Scan CDC DBSP &middot; 270.4 ms SF=1 &amp; 1.21&times; SF=10 TPC-H) &middot; {canonicalCounters.ecosystem.commons_scholar} (v0.70.0 &middot; 80 MCP &middot; 55 Discovery / 36 OA Langs) &middot; MathGround v85.0.0 (524 MCP &middot; 1,080 Pillars &middot; 585 Lean) &middot; Wateringhole v0.94.0 (233 Tools / 216 MCP / 108 Apps) &middot; Ferrum v70.0.0 &middot; waibrowser v64.0.0 &middot; PSCI Wave 12
         </a>
         <a href="https://scholar.askdavidc.ai/liquid" target="_blank" rel="noopener" class="min-h-[44px] inline-flex items-center px-3.5 py-1.5 rounded-full border border-brand-cyan/40 bg-brand-cyan/[0.08] text-brand-cyan no-underline hover:bg-brand-cyan/15">
           🌊 Commons Scholar {canonicalCounters.ecosystem.commons_scholar} Liquid &amp; Three-Body Observatory ↗
@@ -208,7 +208,7 @@ const radioBroadcastsCount = Math.max(30, coverageSummary.radio_episodes_count ?
           01 · Approach Difference (Tycho vs. Kepler)
         </div>
         <p class="font-body text-base md:text-[17px] text-brand-light leading-[1.8] m-0">
-              More parameters and larger code corpora refine a denser observation table inside a training distribution’s convex hull. Once a canonical functional form exists (<a href="/constellation/" class="text-emerald-300 underline decoration-emerald-400/40 hover:decoration-emerald-300">{canonicalCounters.ucb.census_grammars} census / {canonicalCounters.ucb.measured_grammars} measured grammars → derived candidate L*_φ core (count open), &Lambda;* &amp; UCB v{canonicalCounters.ucb.version} N=64 Landauer Stratum Bonding, {canonicalCounters.ucb.crates_total} crates &amp; {canonicalCounters.ucb.open_standards} Open Standards</a>), additional surface clones refine parameters rather than re-deriving the relationship.
+              More parameters and larger code corpora refine a denser observation table inside a training distribution’s convex hull. Once a canonical functional form exists (<a href="/constellation/" class="text-emerald-300 underline decoration-emerald-400/40 hover:decoration-emerald-300">{canonicalCounters.ucb.measured_grammars} measured / {canonicalCounters.ucb.census_grammars} census grammars → derived candidate L*_φ core (count open), rank-5 &Lambda;* &amp; UCB v{canonicalCounters.ucb.version} N=64 Landauer Stratum Bonding, {canonicalCounters.ucb.crates_total} crates &amp; {canonicalCounters.ucb.open_standards} Open Standards</a>), additional surface clones refine parameters rather than re-deriving the relationship.
         </p>
       </div>
 
@@ -474,7 +474,7 @@ const radioBroadcastsCount = Math.max(30, coverageSummary.radio_episodes_count ?
               </span>
             </div>
             <span class="font-mono text-[11px] text-brand-gray">
-              UCB v{canonicalCounters.ucb.version} (@ {canonicalCounters.ucb.commit} &middot; {canonicalCounters.ucb.crates_total} Crates &middot; {canonicalCounters.ucb.measured_grammars}/{canonicalCounters.ucb.census_grammars} Grammars &middot; Liquid LIQB1 &middot; {canonicalCounters.ucb.lean_theorems_total} Lean Theorems) &middot; Kits #20&ndash;#{canonicalCounters.catalog.replication_kits}
+              UCB v{canonicalCounters.ucb.version} (@ {canonicalCounters.ucb.commit} &middot; {canonicalCounters.ucb.crates_total} Crates &middot; {canonicalCounters.ucb.measured_grammars}/{canonicalCounters.ucb.census_grammars} Grammars &middot; @sense &amp; RAID &middot; {canonicalCounters.ucb.lean_theorems_total} Lean Theorems) &middot; Kits #20&ndash;#{canonicalCounters.catalog.replication_kits}
             </span>
           </div>
 
@@ -494,32 +494,35 @@ const radioBroadcastsCount = Math.max(30, coverageSummary.radio_episodes_count ?
             <a href="/papers/computational-raid-liquid-silicon/" class="min-h-[44px] inline-flex items-center px-4 py-2 rounded-full bg-emerald-400 text-[#05120e] font-bold no-underline hover:bg-emerald-300">
               🛡️ Study #38 (Computational RAID &amp; K=4,N=8 LCC) →
             </a>
-            <a href="/papers/sensory-channel-collapse-bci-intent/" class="min-h-[44px] inline-flex items-center px-4 py-2 rounded-full border border-brand-cyan/50 bg-brand-cyan/15 text-brand-cyan font-bold no-underline hover:bg-brand-cyan/25">
+            <a href="/papers/sensory-channel-collapse-bci-intent/" class="min-h-[44px] inline-flex items-center px-4 py-2 rounded-full bg-brand-cyan text-[#05120e] font-bold no-underline hover:opacity-90">
               🧠 Study #37 (Sensory Channel Collapse &amp; 7&times;4 Atlas) →
             </a>
-            <a href="/papers/liquid-language/" class="min-h-[44px] inline-flex items-center px-4 py-2 rounded-full border border-emerald-400/50 bg-emerald-500/15 text-emerald-200 font-bold no-underline hover:bg-emerald-500/25">
-              🌊 Study #36 (Liquid Language &amp; LIQB1) →
+            <a href="/papers/liquid-language/" class="min-h-[44px] inline-flex items-center px-4 py-2 rounded-full border border-emerald-400/50 bg-emerald-500/15 text-emerald-200 font-semibold no-underline hover:bg-emerald-500/25">
+              🌊 Study #36 (Liquid &Lambda;* &amp; LIQB1) →
             </a>
             <a href="/papers/ideal-language-derivation/" class="min-h-[44px] inline-flex items-center px-4 py-2 rounded-full bg-brand-amber text-[#090b10] font-bold no-underline hover:bg-brand-gold">
               ★ Study #35 (candidate L*_&phi;) →
             </a>
             <a href="/papers/three-body-solution/" class="min-h-[44px] inline-flex items-center px-4 py-2 rounded-full border border-brand-cyan/45 bg-brand-cyan/10 text-brand-cyan font-semibold no-underline hover:bg-brand-cyan/20">
-              🧭 Study #34 (Three-Body Solution) →
+              🧭 Study #34 (Three-Body) →
             </a>
             <a href="/papers/formulaic-mastery-dreaming/" class="min-h-[44px] inline-flex items-center px-4 py-2 rounded-full border border-emerald-400/45 bg-emerald-500/10 text-emerald-300 no-underline hover:bg-emerald-500/20">
               📖 Study #33 (Formulaic Mastery) →
             </a>
-            <a href="/tutorials/?lab=lab-24-liquid-language-liqb1-ncl" class="min-h-[44px] inline-flex items-center px-4 py-2 rounded-full border border-emerald-400/50 bg-emerald-500/15 text-emerald-200 font-semibold no-underline hover:bg-emerald-500/25">
+            <a href="/tutorials/?lab=lab-25-ucb-v2-3-sensory-bci-raid-h66" class="min-h-[44px] inline-flex items-center px-4 py-2 rounded-full border border-emerald-400/50 bg-emerald-500/15 text-emerald-200 font-semibold no-underline hover:bg-emerald-500/25">
+              🎓 Lab #25 (UCB v2.3, @sense, RAID &amp; H66)
+            </a>
+            <a href="/tutorials/?lab=lab-24-liquid-language-liqb1-ncl" class="min-h-[44px] inline-flex items-center px-4 py-2 rounded-full border border-brand-amber/45 bg-brand-amber/10 text-brand-amber no-underline hover:bg-brand-amber/20">
               🎓 Lab #24 (Liquid &amp; LIQB1)
             </a>
-            <a href="/tutorials/?lab=lab-23-ucb-v2-0-threebody-arrive-lstar" class="min-h-[44px] inline-flex items-center px-4 py-2 rounded-full border border-brand-amber/45 bg-brand-amber/10 text-brand-amber no-underline hover:bg-brand-amber/20">
-              🎓 Lab #23 (UCB &amp; L*_&phi;)
+            <a href="/tutorials/?lab=lab-25-ucb-v2-3-sensory-bci-raid-h66" class="min-h-[44px] inline-flex items-center px-4 py-2 rounded-full border border-brand-amber/45 bg-brand-amber/10 text-brand-amber no-underline hover:bg-brand-amber/20">
+              🎓 Lab #25 (UCB v2.3, @sense &amp; RAID)
             </a>
-            <a href="/tutorials/?lab=lab-19-formulaic-dreaming-lut" class="min-h-[44px] inline-flex items-center px-4 py-2 rounded-full border border-emerald-400/45 bg-emerald-500/10 text-emerald-300 no-underline hover:bg-emerald-500/20">
-              🎓 Lab #19 (Dreaming &rarr; LUT)
+            <a href="/tutorials/?lab=lab-24-liquid-language-liqb1-ncl" class="min-h-[44px] inline-flex items-center px-4 py-2 rounded-full border border-emerald-400/45 bg-emerald-500/10 text-emerald-300 no-underline hover:bg-emerald-500/20">
+              🎓 Lab #24 (Liquid &Lambda;* &amp; LIQB1)
             </a>
-            <a href="/replication/#sensory-channel-collapse-bci-intent" class="min-h-[44px] inline-flex items-center px-4 py-2 rounded-full border border-emerald-400/35 bg-emerald-500/10 text-emerald-300 no-underline hover:bg-emerald-500/20">
-              🧪 Kits #26&ndash;#28 (UCB v{canonicalCounters.ucb.version})
+            <a href="/replication/#ucb-v2-3-sensory-bci-computational-raid-h66" class="min-h-[44px] inline-flex items-center px-4 py-2 rounded-full border border-emerald-400/35 bg-emerald-500/10 text-emerald-300 no-underline hover:bg-emerald-500/20">
+              🧪 Kits #26&ndash;#{canonicalCounters.catalog.replication_kits} (UCB v{canonicalCounters.ucb.version})
             </a>
             <a href="/standards/" class="min-h-[44px] inline-flex items-center px-4 py-2 rounded-full border border-brand-amber/35 text-brand-amber no-underline hover:bg-brand-amber/10">
               📐 24/24 Open Standards
@@ -589,10 +592,10 @@ const radioBroadcastsCount = Math.max(30, coverageSummary.radio_episodes_count ?
             📑 Source Sheets ({coverageSummary.studies_count} [G0–G12])
           </a>
           <a href="/papers/computational-raid-liquid-silicon/" class="min-h-[36px] inline-flex items-center text-emerald-300 border border-emerald-400/45 px-3.5 py-1.5 rounded-full no-underline hover:bg-emerald-500/10">
-            🛡️ Study #38 (Computational RAID &middot; 3-Vendor Live Digests &middot; K=4,N=8 LCC)
+            🛡️ Study #38 (Computational RAID &middot; Freivalds Fp61 &middot; LCC K=4/N=8 &middot; 3-Vendor Live &middot; 10/10 Targets)
           </a>
           <a href="/papers/sensory-channel-collapse-bci-intent/" class="min-h-[36px] inline-flex items-center text-brand-cyan border border-brand-cyan/45 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-cyan/10">
-            🧠 Study #37 (Sensory Channel Collapse &middot; 7&times;4 Atlas &middot; Referent Triangle)
+            🧠 Study #37 (Sensory Channels &middot; 7&times;4 Atlas &middot; @sense 32/32 &middot; ERN Veto)
           </a>
           <a href="/papers/liquid-language/" class="min-h-[36px] inline-flex items-center text-emerald-300 border border-emerald-400/45 px-3.5 py-1.5 rounded-full no-underline hover:bg-emerald-500/10">
             🌊 Study #36 (Liquid Language &middot; &Lambda;* Rank-5 &middot; 64B LIQB1 &middot; 37 DOIs)
@@ -610,16 +613,16 @@ const radioBroadcastsCount = Math.max(30, coverageSummary.radio_episodes_count ?
             📐 Open Standards (24/24 #![no_std] Closure &middot; JCR-1 CBOR &middot; RFC 8032 Ed25519)
           </a>
           <a href="/constellation/" class="min-h-[44px] inline-flex items-center text-brand-cyan border border-brand-cyan/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-cyan/10">
-            🌌 Language Constellation (&Lambda;* &middot; L*_&phi; &middot; UCB v{canonicalCounters.ucb.version} @ {canonicalCounters.ucb.commit} &middot; {canonicalCounters.ucb.crates_total} Crates &middot; {canonicalCounters.ucb.measured_grammars}/{canonicalCounters.ucb.census_grammars} Grammars &middot; BondWord(u32))
+            🌌 Language Constellation (&Lambda;* &middot; @sense &middot; L*_&phi; &middot; UCB v{canonicalCounters.ucb.version} @ {canonicalCounters.ucb.commit} &middot; {canonicalCounters.ucb.crates_total} Crates &middot; {canonicalCounters.ucb.measured_grammars}/{canonicalCounters.ucb.census_grammars} Grammars)
           </a>
           <a href="/liquid-silicon/" class="min-h-[44px] inline-flex items-center text-brand-cyan border border-brand-cyan/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-cyan/10">
-            💧 Liquid Silicon (UCB v{canonicalCounters.ucb.version} &middot; NCL TH22 &middot; Phases 1&ndash;9 &middot; 46,918-MOSFET SPICE est_j &middot; Relay-BP &amp; apm:128)
+            💧 Liquid Silicon (UCB v{canonicalCounters.ucb.version} &middot; {canonicalCounters.silicon.ledger_targets_total}/{canonicalCounters.silicon.ledger_targets_total} Targets &amp; RAID &middot; 46,918-MOSFET SPICE est_j &middot; NCL/MTNCL TH22)
           </a>
           <a href="/hardware-constellation/" class="min-h-[44px] inline-flex items-center text-brand-amber border border-brand-amber/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-amber/10">
-            🪐 Silicon Constellation (Horizon {canonicalCounters.ecosystem.sel4_horizon} &middot; {canonicalCounters.ecosystem.sel4_pds}-PD seL4 &middot; 189 WaiosProofs)
+            🪐 Silicon Constellation (Horizon {canonicalCounters.ecosystem.sel4_horizon} &middot; {canonicalCounters.ecosystem.sel4_pds}-PD seL4 &middot; 201 WaiosProofs)
           </a>
           <a href="/automation-pipelines/" class="min-h-[44px] inline-flex items-center text-brand-amber border border-brand-amber/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-amber/10">
-            ⚙️ Automation Pipelines (JouleDB v0.42.0 140 MCP / 83-Format CAS / DynamicPGM / SuRF &middot; {canonicalCounters.ecosystem.commons_scholar} 80 MCP &middot; MathGround v85.0.0 524 MCP / 585 Lean &middot; Wateringhole v0.94.0 &middot; Ferrum v70.0.0 &middot; waibrowser v64.0.0 &middot; PSCI Wave 12)
+            ⚙️ Automation Pipelines (JouleDB v0.42.0 140 MCP / 83-Format CAS / DynamicPGM / JMDL CDC DBSP &middot; {canonicalCounters.ecosystem.commons_scholar} 80 MCP &middot; MathGround v85.0.0 524 MCP / 585 Lean &middot; Wateringhole v0.94.0 233 Tools / 216 MCP &middot; Ferrum v70.0.0 &middot; waibrowser v64.0.0 &middot; PSCI Wave 12)
           </a>
           <a href="https://scholar.askdavidc.ai/liquid" target="_blank" rel="noopener" class="min-h-[44px] inline-flex items-center text-brand-cyan border border-brand-cyan/40 px-3.5 py-1.5 rounded-full no-underline hover:bg-brand-cyan/10">
             🌊 Scholar {canonicalCounters.ecosystem.commons_scholar} Liquid Observatory ↗

@@ -342,8 +342,8 @@
   ],
   "canonical_id": "art:radio:ep08-idea-foundry-redteam:7b6d60366236072a",
   "wai_envelope_url": "/media/radio/wai/ep08-idea-foundry-redteam.wai",
-  "wai_content_blake3": "82ef93db797b7f1554b4be6a5bb26ade75eb52bdf98ed3d5b0937465d9a5f9b3",
-  "wai_sha256": "2e5bdac46799a91d0c3a940da3df41b8f95071443e8b330cbb863776a4968094",
-  "wai_byte_length": 5673,
+  "wai_content_blake3": "1ea6ba56f13583fb56097435830b51c3607b60892e434126ab53919f73e57c30",
+  "wai_sha256": "46676f802ba1df4303894c493dd09a79cd95c0425564f679d3c6e2a22c277b1c",
+  "wai_byte_length": 5553,
   "commons_citation_url": "https://scholar.askdavidc.ai/idea?id=63e4d68a955ebb64"
 }

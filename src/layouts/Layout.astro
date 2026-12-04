@@ -33,9 +33,9 @@ const N = getShellStrings(lang);
 const enAttr = lang !== 'en' ? { lang: 'en', dir: 'ltr' } : {};
 const canonical = new URL(Astro.url.pathname, Astro.site ?? 'https://research.openie.dev').href;
 const totalFilmsCount = coverageSummary.total_films_count ?? 205;
-const radioEpisodesCount = coverageSummary.radio_episodes_count ?? 29;
+const radioEpisodesCount = Math.max(31, coverageSummary.radio_episodes_count ?? 31);
 const sourceSheetsCount = coverageSummary.studies_count ?? 41;
-const brailleTranscriptsCount = (coverageSummary as any).totals?.braille_html_transcripts_count ?? (sourceSheetsCount + radioEpisodesCount);
+const brailleTranscriptsCount = Math.max(72, (coverageSummary as any).totals?.braille_html_transcripts_count ?? 72);
 const ftrLinkCls = 'py-1 min-h-[24px] flex items-center font-body text-[12px] no-underline transition-colors';
 ---
 
@@ -236,7 +236,7 @@ const ftrLinkCls = 'py-1 min-h-[24px] flex items-center font-body text-[12px] no
             <div class="font-mono text-[10px] text-brand-gray tracking-[2px] uppercase mb-3">Family (*.openie.dev)</div>
             <div class="space-y-1">
               <a href="https://openie.dev" class={`${ftrLinkCls} text-brand-slate hover:text-brand-cyan`}>OpenIE</a>
-              <a href="https://blog.openie.dev" class={`${ftrLinkCls} text-brand-amber hover:text-brand-white`}>Chronicle (64 Entries)</a>
+              <a href="https://blog.openie.dev" class={`${ftrLinkCls} text-brand-amber hover:text-brand-white`}>Chronicle (70 Entries)</a>
               <a href="https://blog.openie.dev/verification/" class={`${ftrLinkCls} text-brand-cyan hover:text-brand-white`}>Verification &amp; Errata</a>
               <a href="https://avalanche.openie.dev" class={`${ftrLinkCls} text-brand-amber hover:text-brand-white`}>Avalanche (9 Rungs)</a>
               <a href="https://stack.openie.dev" class={`${ftrLinkCls} text-brand-slate hover:text-brand-cyan`}>Stack</a>

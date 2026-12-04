@@ -82,9 +82,9 @@
   "ai_disclosure": "AI Persona Disclosure: All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists (Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices (with multicultural neural fallback) and grounded strictly in verified Open Interface Engineering artifacts, deterministic pilot receipts, and live open-access literature feeds.",
   "canonical_id": "art:radio:ep16-unsiloeing-planetary-wai-commons:7f4181b8b0328f46",
   "wai_envelope_url": "/media/radio/wai/ep16-unsiloeing-planetary-wai-commons.wai",
-  "wai_content_blake3": "bf4edd8a529a69557e05bbcb8e0b0838c0b568b32933d1bb99632db360b49c6b",
-  "wai_sha256": "709e671084d492579b7550ad5b9d9bf689f8512d071d74a8fe24f8963c41c4d8",
-  "wai_byte_length": 7096,
+  "wai_content_blake3": "b5c1cfadec0049c69a27ec0d9fe4f392af55ada6c0142c2ff1017a3a19972b9e",
+  "wai_sha256": "1ce1587a850a7240cc64d76ad7bafd69303f77a366d48235ec1e91dac106027e",
+  "wai_byte_length": 6929,
   "desk": "avalanche",
   "desk_domain": "avalanche.openie.dev",
   "desks": [

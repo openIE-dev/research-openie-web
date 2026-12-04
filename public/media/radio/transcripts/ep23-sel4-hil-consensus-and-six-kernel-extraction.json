@@ -93,9 +93,9 @@
   "commons_citation_url": "https://scholar.askdavidc.ai/?q=ep23-sel4-hil-consensus-and-six-kernel-extraction",
   "canonical_id": "art:radio:ep23-sel4-hil-consensus-and-six-kernel-extraction:d4153c5c8560dbcf",
   "wai_envelope_url": "/media/radio/wai/ep23-sel4-hil-consensus-and-six-kernel-extraction.wai",
-  "wai_content_blake3": "d0944076a1adf7549351e5423632cc227e66d91d8c185cfd708369a91601bc18",
-  "wai_sha256": "7280c4a0c32b37625e1083666f0297272f2535e106b6b5cc8ff7ef5484bf7807",
-  "wai_byte_length": 8219,
+  "wai_content_blake3": "fe164a3866784b01337b11caf3340b3dfec9a1128a4745dbe510d032f021222e",
+  "wai_sha256": "cd2bf2866c358e770302fc9919bb9e2c2f153fa5c156778c8150924780edd87b",
+  "wai_byte_length": 7983,
   "personas": {
     "Elena": {
       "name": "Elena",

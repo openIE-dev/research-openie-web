@@ -1,0 +1,1368 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+\documentclass[
+  10pt,
+]{article}
+\usepackage{xcolor}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{longtable,booktabs,array}
+\usepackage{caption}
+\captionsetup[table]{skip=6pt}
+\newcounter{none} % for unnumbered tables
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage{fontspec}
+\setmainfont{STIX Two Text}
+\setmonofont{Menlo}[Scale=0.85]
+\usepackage{xeCJK}
+\setCJKmainfont{Songti SC}
+\setCJKmonofont{Songti SC}
+\usepackage{microtype}
+\usepackage{etoolbox}
+\AtBeginEnvironment{longtable}{\footnotesize}
+\usepackage{xurl}
+\setlength{\emergencystretch}{3em}
+\hfuzz=8pt
+\sloppy
+\usepackage{unicode-math}
+\setmathfont{STIX Two Math}
+\usepackage{newunicodechar}
+\newunicodechar{→}{\ensuremath{\rightarrow}}
+\newunicodechar{∎}{\ensuremath{\blacksquare}}
+\newunicodechar{≠}{\ensuremath{\neq}}
+\newunicodechar{≈}{\ensuremath{\approx}}
+\newunicodechar{↔}{\ensuremath{\leftrightarrow}}
+\newunicodechar{≪}{\ensuremath{\ll}}
+\newunicodechar{≫}{\ensuremath{\gg}}
+\newunicodechar{↛}{\ensuremath{\nrightarrow}}
+\newunicodechar{・}{\textperiodcentered}
+\newunicodechar{⇒}{\ensuremath{\Rightarrow}}
+\newunicodechar{⇔}{\ensuremath{\Leftrightarrow}}
+\newunicodechar{∪}{\ensuremath{\cup}}
+\newunicodechar{∩}{\ensuremath{\cap}}
+\newunicodechar{⊂}{\ensuremath{\subset}}
+\newunicodechar{⊆}{\ensuremath{\subseteq}}
+\newunicodechar{∈}{\ensuremath{\in}}
+\newunicodechar{∉}{\ensuremath{\notin}}
+\newunicodechar{∃}{\ensuremath{\exists}}
+\newunicodechar{∀}{\ensuremath{\forall}}
+\newunicodechar{∧}{\ensuremath{\land}}
+\newunicodechar{∨}{\ensuremath{\lor}}
+\newunicodechar{¬}{\ensuremath{\neg}}
+\newunicodechar{≡}{\ensuremath{\equiv}}
+\newunicodechar{⊥}{\ensuremath{\perp}}
+\newunicodechar{⊕}{\ensuremath{\oplus}}
+\newunicodechar{⊗}{\ensuremath{\otimes}}
+\newunicodechar{≥}{\ensuremath{\geq}}
+\newunicodechar{≤}{\ensuremath{\leq}}
+\newunicodechar{⌈}{\ensuremath{\lceil}}
+\newunicodechar{⌉}{\ensuremath{\rceil}}
+\newunicodechar{⌊}{\ensuremath{\lfloor}}
+\newunicodechar{⌋}{\ensuremath{\rfloor}}
+\newunicodechar{⟨}{\ensuremath{\langle}}
+\newunicodechar{⟩}{\ensuremath{\rangle}}
+\newunicodechar{★}{\ensuremath{\bigstar}}
+\newunicodechar{✦}{\ensuremath{\bigstar}}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+% fallback for those not using the hyperref driver hyperxmp:
+\makeatletter
+\@ifundefined{xmpquote}{\newcommand{\xmpquote}[1]{#1}}{}
+\makeatother
+\hypersetup{
+  pdftitle={Beyond Sensory Channel Collapse: A Complete 7×4 Biophysical Input Atlas{,} the Referent Triangle Theorem{,} and Multi-Channel Intent in Liquid Language},
+  pdfauthor={David Charlot, Open Interface Engineering},
+  colorlinks=true,
+  linkcolor={blue},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={blue},
+  pdfcreator={LaTeX via pandoc}}
+
+\title{Beyond Sensory Channel Collapse: A Complete 7×4 Biophysical Input
+Atlas, the Referent Triangle Theorem, and Multi-Channel Intent in Liquid
+Language}
+\author{David Charlot, Open Interface Engineering}
+\date{3 December 2026. HTML:
+https://research.openie.dev/papers/sensory-channel-collapse-bci-intent/}
+
+\begin{document}
+\maketitle
+
+{
+\setcounter{tocdepth}{2}
+\tableofcontents
+}
+Archival print editions:
+\href{https://research.openie.dev/pdfs/sensory-channel-collapse-bci-intent.pdf}{HTML-to-PDF}
+·
+\href{https://research.openie.dev/pdfs/latex/sensory-channel-collapse-bci-intent.pdf}{Typeset
+LaTeX PDF}
+(\href{https://research.openie.dev/pdfs/latex/sensory-channel-collapse-bci-intent.tex}{.tex})
+· Interactive simulator:
+\href{https://research.openie.dev/living/liquid-channels/}{/living/liquid-channels/}
+·
+\href{https://research.openie.dev/tutorials/?lab=lab-25-ucb-v2-3-sensory-bci-raid-h66}{Guided
+Lab \#25} ·
+\href{https://research.openie.dev/replication/\#ucb-v2-3-sensory-bci-computational-raid-h66}{Replication
+Kit \#27} · Executable \texttt{UCB\ v2.3.0\ (@\ 3514d91)} crate receipt:
+\href{https://research.openie.dev/data/liquid-sensory-channels-conformance.json}{/data/liquid-sensory-channels-conformance.json}
+(\texttt{32\ /\ 32} \texttt{@sense} trials,
+\texttt{SHA-256\ d83ef8a7...}, \texttt{BLAKE3\ e46be8a1...}) ·
+Deterministic study receipts (\texttt{6\ /\ 6} files, SHA-256 verified
+via \texttt{-\/-verify-replay}):
+\href{https://research.openie.dev/data/sensory-channels/manifest.json}{/data/sensory-channels/manifest.json}
+(\texttt{sha256:\ 0249f0c24adb7694...}) · 28-Cell Input Atlas:
+\href{https://research.openie.dev/data/sensory-channels/theoretical-input-channel-atlas.json}{/data/sensory-channels/theoretical-input-channel-atlas.json}
+· Verified Citations (\texttt{42} DOIs + \texttt{2} primary archives):
+\href{https://research.openie.dev/data/sensory-channels/citation-registry-verified.json}{/data/sensory-channels/citation-registry-verified.json}
+
+\begin{quote}
+\textbf{Bottom line --- Stop collapsing multi-channel human and neural
+intent into 1D keyboard strings.} Nearly every contemporary
+\texttt{BCI}, neuromotor wristband, and multimodal \texttt{AI} pipeline
+decodes rich spatiotemporal physiology---\texttt{3D} gaze and pointing
+rays, continuous wrist \texttt{sEMG} motor-unit spike trains, cortical
+\texttt{ECoG}/\texttt{MEA} dynamics, and sub-\texttt{150\ ms}
+frontocentral \texttt{ERN} conflict potentials---only to funnel them
+through a \texttt{1D} character sequence (\texttt{72.5\%–98.1\%}
+capacity loss across \texttt{9} flagship systems). Rather than
+enumerating gadgets ad hoc, this study derives the complete
+\textbf{\texttt{7\ ×\ 4\ =\ 28} cell physical and neurobiological space
+of organism-to-silicon input channels}, proves that intent lives in the
+\textbf{Referent Triangle}
+\(\mathcal{I} = \Phi(c_{\text{sense}}, o \in \mathcal{S}_t, \mathcal{G}_t)\)
+(so pointing at a closed cupboard when thirsty resolves
+deterministically to
+\texttt{Retrieve(ceramic\_cup,\ via=Open(cupboard))}, whereas bare nouns
+lose either the container path or the target), establishes that energy
+metadata (\texttt{@joule}) is strictly
+\texttt{Option\textless{}JouleEnvelope\textgreater{}} rather than a
+language gate, and verifies \textbf{\texttt{120\ /\ 120}
+(\texttt{100.0\%})} intent reconstruction in \texttt{64}-byte
+\texttt{LIQB1} frames vs.~\textbf{\texttt{4\ /\ 120} (\texttt{3.33\%})}
+for \texttt{1D} text.
+\end{quote}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Abstract}\label{abstract}
+
+From Bolt's 1980 \emph{``Put-That-There''} media room {[}1{]} and infant
+pre-linguistic pointing {[}2{]} to Oviatt's multimodal interaction
+principles {[}3{]}, human communication binds low-entropy physical
+gestures against shared spatial scenes \(\mathcal{S}_t\) and pragmatic
+common ground \(\mathcal{G}_t\) {[}4, 5{]}. Yet modern neural and
+neuromotor interfaces---spanning wrist motor-unit \texttt{sEMG}
+{[}17{]}, subdural speech \texttt{ECoG} {[}22, 23, 38{]}, intracortical
+\texttt{MEA} handwriting and speech decoders {[}25, 26{]}, wearable
+\texttt{OPM}-\texttt{MEG} typing (\texttt{Brain2Qwerty}) {[}28, 30{]},
+\texttt{P300}+\texttt{LLM} spellers (\texttt{ChatBCI}) {[}39{]}, and
+\texttt{fMRI} semantic reconstruction {[}32{]}---uniformly terminate in
+\textbf{\texttt{1D} text serialization}. Collapsing multi-channel
+physiology into characters discards continuous grip impedance, erases
+\texttt{0}-word spatial disambiguation, and ignores automatic
+\texttt{80–150\ ms} \texttt{ERN} biological error vetoes {[}20, 21{]}
+that fire hundreds of milliseconds before conscious verbal
+\texttt{"stop"} commands.
+
+To replace gadget lists and \texttt{1D} token bottlenecks with a
+first-principles physical foundation, Section 1 derives the
+\textbf{complete \texttt{7\ ×\ 4} organism-to-silicon input channel
+matrix} (\texttt{7} physical energy/field carriers × \texttt{4} causal
+transduction depths = \texttt{28\ /\ 28} populated biophysical cells
+across \texttt{34} modalities) and verifies partition-invariant
+saturation onto the core semantic tiers (\texttt{@root}, \texttt{@flux},
+\texttt{@epist}, \texttt{@tempo}) of companion study
+\href{https://research.openie.dev/papers/liquid-language/}{Liquid
+Language (\texttt{/papers/liquid-language/})}. Section 2 quantifies
+spatial resolution, latency, raw physiological bandwidth
+(\texttt{bits/s}), and invasiveness (\texttt{T0-ambient} through
+\texttt{T3-intracortical}) across every carrier {[}6--37{]}. Section 3
+audits \textbf{Sensory Channel Collapse} (\texttt{86.26\%} mean capacity
+loss across \texttt{9} flagship systems), synthesizes LeCun's
+representational critique {[}43{]} alongside \texttt{AAC} clinical
+evidence {[}5, 44{]}, proves the \textbf{Referent Triangle Theorem}, and
+establishes the \textbf{Language vs.~Runtime Separation Rule}
+(\texttt{Option\textless{}JouleEnvelope\textgreater{}}). Section 4
+defines the \texttt{@sense} → \texttt{LIQB1} \texttt{64}-byte wire
+lowering. Section 5 evaluates a deterministic \textbf{\texttt{120}-trial
+Point-and-Context + Multi-Channel Benchmark} across four text-collapse
+failure suites (\texttt{120\ /\ 120} Liquid vs.~\texttt{4\ /\ 120}
+\texttt{1D} text and \texttt{35\ /\ 120} \texttt{LLM}-prior text).
+Section 6 reports eight pre-registered falsifiers
+(\texttt{SCBI-F1}--\texttt{SCBI-F8}, all \texttt{PASS}) and
+content-addressed receipts (\texttt{sha256:\ 0249f0c24adb7694...}), and
+Section 7 states clinical and physical scope boundaries.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{1. First-Principles Physical Derivation of
+Organism-to-Silicon Input
+Channels}\label{first-principles-physical-derivation-of-organism-to-silicon-input-channels}
+
+Enumerating commercial input devices (\emph{mouse, microphone, eye
+tracker, \texttt{EEG} cap, wristband}) confuses transient industrial
+packaging with physical capability. Any causal transfer of intent from a
+biological organism to a silicon receiver must couple across space and
+tissue via a \textbf{physical energy or field carrier} and tap the
+organism's action-perception loop at a well-defined \textbf{causal
+transduction depth}.
+
+Crossing the \textbf{seven fundamental physical energy/field carriers}
+accessible at biological temperatures (\texttt{300\ K}, non-ionizing
+regime) with the \textbf{four causal transduction depths} yields a
+closed \texttt{7\ ×\ 4\ =\ 28} cell physical space:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Seven Physical Energy \& Field Carriers
+  (\texttt{C1}--\texttt{C7}):}
+
+  \begin{enumerate}
+  \def\labelenumi{\arabic{enumi}.}
+  \tightlist
+  \item
+    \textbf{\texttt{C1} Mechanical, Kinematic \& Viscoelastic-Acoustic:}
+    Stress tensor \(\sigma_{ij}\), skeletal displacement
+    \(\mathbf{u}(t)\), shear/slip force, and vocal/muscular pressure
+    waves \(\Delta p(t)\).
+  \item
+    \textbf{\texttt{C2} Optical, Photonic \& Radiometric:}
+    Ambient/active photon radiance
+    \(L_\lambda(\mathbf{r}, \boldsymbol{\omega}, t)\), hemodynamic
+    optical density \(\Delta\text{OD}\), and voltage/\(\text{Ca}^{2+}\)
+    fluorescence \(\Delta F / F\).
+  \item
+    \textbf{\texttt{C3} Bioelectric \& Electrophysiological:}
+    Transmembrane action potentials, α-motor-unit spike trains,
+    autonomic dipoles, and volume-conducted cranial/cortical potentials
+    \(\Phi(\mathbf{r}, t)\).
+  \item
+    \textbf{\texttt{C4} Magnetophysiological \& Quantum-Spin:} Primary
+    intracellular dendritic/axonal magnetic induction
+    \(\mathbf{B}(\mathbf{r}, t)\) (\texttt{fT}--\texttt{pT}
+    \texttt{OPM}/\texttt{SQUID}/\texttt{NV}-diamond) and nuclear spin
+    magnetization \(\mathbf{M}(t)\) (\texttt{fMRI} \texttt{BOLD}).
+  \item
+    \textbf{\texttt{C5} Ultrasonic \& Deep-Brain Acoustic:}
+    Millimeter-to-\texttt{100\ µm} elastic wave backscatter,
+    metamaterial mode separation, and microvascular power-Doppler shifts
+    \(\Delta f_D\).
+  \item
+    \textbf{\texttt{C6} Biochemical, Metabolic \& Interoceptive:}
+    Chemical potential \(\mu_i\), sweat/interstitial analyte
+    concentrations \(c_i(t)\), volatile plumes, respiratory phase, and
+    \texttt{0.05\ Hz} enteric slow waves.
+  \item
+    \textbf{\texttt{C7} Shared-World Spatial \& Pragmatic Context
+    (\(\mathcal{S}_t \times \mathcal{G}_t\)):} Metric 3D scene
+    containment topology (\texttt{inside(o,\ c)}), proxemics,
+    homeostatic/circadian priors, and content-addressed common ground.
+  \end{enumerate}
+\item
+  \textbf{Four Causal Transduction Depths (\texttt{D1}--\texttt{D4}):}
+
+  \begin{itemize}
+  \tightlist
+  \item
+    \textbf{\texttt{D1} Exteroceptive / Environmental:} Signals coupled
+    at ambient scene, optical wavefront, or contact-surface boundaries.
+  \item
+    \textbf{\texttt{D2} Somatic / Overt Motor:} Voluntary
+    musculoskeletal kinematics, binocular oculomotor rays, and
+    vocal-tract articulation.
+  \item
+    \textbf{\texttt{D3} Autonomic / Visceral / Biochemical:} Involuntary
+    sympathetic/vagal, pupillary \texttt{LC}-\texttt{NE}, vascular,
+    respiratory, and metabolic modulation.
+  \item
+    \textbf{\texttt{D4} Peripheral Neuromuscular \& Cranial /
+    Intracortical Neural:} Spinal α-motor pools
+    (\texttt{sEMG}/\texttt{MMG}), cranial electric/magnetic/ultrasonic
+    fields, and subdural/intracortical neural populations.
+  \end{itemize}
+\end{itemize}
+
+Invasiveness orthogonalizes cleanly into four clinical tiers:
+\textbf{\texttt{T0-ambient}} (non-invasive wearable, optical, or ambient
+sensor), \textbf{\texttt{T1-epidural}} (dermal interstitial patch or
+cranial-window/epidural ultrasonic coupling without dural penetration),
+\textbf{\texttt{T2-subdural}} (endovascular venous stent-electrode or
+subdural epicortical surface grid without parenchymal entry), and
+\textbf{\texttt{T3-intracortical}} (parenchymal microelectrode, optical
+\texttt{GEVI}, or neurochemical micro-probe).
+
+Evaluating
+\href{https://research.openie.dev/data/sensory-channels/theoretical-input-channel-atlas.json}{\texttt{/data/sensory-channels/theoretical-input-channel-atlas.json}}
+confirms that \textbf{\texttt{28\ /\ 28} carrier-depth cells} correspond
+to physically realized, peer-reviewed transduction channels (\texttt{34}
+distinct modalities). Moreover, applying the Universal Liquid Channel
+projection from Study \#36 (\texttt{Theorem\ L1} and
+\texttt{Theorem\ L2} in \texttt{lean/UCB/Liquid.lean}) across groupings
+by global pool (\texttt{K\ =\ 1}), transduction depth
+(\texttt{K\ =\ 4}), physical carrier (\texttt{K\ =\ 7}), or individual
+cell (\texttt{K\ =\ 28}) yields the \textbf{exact same four-axis core
+semantic basis} \texttt{\{@root,\ @flux,\ @epist,\ @tempo\}}, paired
+with optional runtime energy metadata
+\texttt{Option\textless{}@joule\textgreater{}}.
+
+\IfFileExists{fig/seven-carrier-transduction-atlas.png}{\includegraphics[width=0.95\linewidth,height=\textheight,keepaspectratio]{fig/seven-carrier-transduction-atlas.png}}{\emph{[Figure: fig/seven-carrier-transduction-atlas.png]}}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{2. Biophysical Master Survey Across All Seven Energy and
+Field
+Carriers}\label{biophysical-master-survey-across-all-seven-energy-and-field-carriers}
+
+Each carrier class exhibits distinct space-time-bandwidth physics that
+\texttt{1D} text serialization systematically destroys:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{\texttt{C1} Mechanical, Kinematic \& Viscoelastic-Acoustic
+  (\texttt{C1\_D1}--\texttt{C1\_D4}):} Deictic hand/finger pointing rays
+  (\texttt{0.8°–1.5°} angular precision, \texttt{8–25\ ms} latency,
+  \texttt{45–160\ bits/s}) ground multi-object reference in \texttt{0}
+  spoken words {[}1, 2{]}. Fingertip mechanoreceptors regulate
+  normal/shear grasp forces within \texttt{5–15\ ms}
+  (\texttt{60–240\ bits/s}) to prevent incipient slip or fragile crush
+  {[}6{]}, while \texttt{8–12\ Hz} physiological micro-tremor tracks
+  central motor-loop gain {[}7{]}. Spoken languages converge near
+  \texttt{\textasciitilde{}39\ bits/s} of lexical throughput {[}8{]}
+  riding atop \texttt{15–45\ bits/s} of non-lexical \(F_0\) contour,
+  spectral tilt, clicks, and breath cues---or silent tongue-ultrasound
+  kinematics (\texttt{25–60\ ms}) {[}9{]}---while lateral muscle
+  \texttt{MMG} (\texttt{10–30\ ms}, \texttt{20–80\ bits/s}) captures
+  mechanical fiber recruitment without skin-electrode impedance drift
+  {[}10{]}.
+\item
+  \textbf{\texttt{C2} Optical, Photonic \& Radiometric
+  (\texttt{C2\_D1}--\texttt{C2\_D4}):} Asynchronous event-based
+  \texttt{DVS} retinas capture microsecond (\texttt{20\ µs–1\ ms})
+  motion edges at \texttt{250–4,000\ bits/s} without frame blur
+  {[}15{]}. Binocular \texttt{3D} gaze and vergence depth
+  (\texttt{0.3°–0.8°}, \texttt{2–15\ ms}, \texttt{35–120\ bits/s}) plus
+  fixational microsaccades {[}12{]} expose foveated joint attention
+  before speech onset. Pupil diameter (\texttt{200–800\ ms},
+  \texttt{2–10\ bits/s}) indexes phasic brainstem
+  \texttt{LC}-\texttt{NE} surprise and cognitive load {[}11{]} alongside
+  dermal \texttt{rPPG} pulse {[}13{]}, whereas cortical \texttt{fNIRS}
+  tracks \(\text{HbO}_2/\text{HbR}\) workload (\texttt{T0-ambient})
+  {[}14{]} and chemigenetic \texttt{GEVI} indicators resolve single-soma
+  millisecond voltage trajectories (\texttt{T3-intracortical}) {[}16{]}.
+\item
+  \textbf{\texttt{C3} Bioelectric \& Electrophysiological
+  (\texttt{C3\_D1}--\texttt{C3\_D4}):} Beyond near-field capacitive
+  pre-touch, \texttt{EOG}, cardiac \texttt{ECG} \texttt{HRV} {[}18{]},
+  and phasic \texttt{EDA} \texttt{SCR} {[}19{]}, \texttt{C3\_D4} spans
+  four neural/neuromuscular tiers:
+
+  \begin{itemize}
+  \tightlist
+  \item
+    \emph{Peripheral Motor-Unit (\texttt{T0-ambient}):} High-density
+    wrist \texttt{sEMG} (\texttt{Kaifosh\ et\ al.\ /\ CTRL-labs},
+    \emph{Nature} 2025 {[}17{]}) resolves spinal α-motor-unit spike
+    trains \texttt{15–45\ ms} \emph{ahead} of finger motion
+    (\texttt{80–300\ bits/s} continuous \texttt{6}-\texttt{DOF}
+    force/stiffness manifold).
+  \item
+    \emph{Non-Invasive Cranial (\texttt{T0-ambient}):} Scalp/ear
+    \texttt{EEG} carries \texttt{SSVEP}/\texttt{P300} selections plus
+    \textbf{frontocentral \texttt{ERN}
+    (\texttt{Error-Related\ Negativity}, \texttt{80–150\ ms})}---an
+    automatic conflict potential generated in dorsal anterior cingulate
+    cortex the instant an action slips or a \texttt{BCI} mis-selects,
+    firing \texttt{250–500\ ms} \emph{before} conscious verbal
+    correction {[}20, 21{]}.
+  \item
+    \emph{Subdural \& Endovascular (\texttt{T2-subdural}):} High-density
+    speech/motor/tonal \texttt{ECoG} (\texttt{1–3\ mm},
+    \texttt{10–40\ ms} high-\(\gamma\), \texttt{50–260\ bits/s}) {[}22,
+    23, 38{]} and venous \texttt{Stentrode} arrays {[}24{]}.
+  \item
+    \emph{Intracortical (\texttt{T3-intracortical}):} Penetrating
+    \texttt{MEA} single-unit spikes + \texttt{LFP}
+    (\texttt{0.05–0.4\ mm}, \texttt{1–15\ ms},
+    \texttt{200–1,500\ bits/s}) {[}25, 26, 27{]}.
+  \end{itemize}
+\item
+  \textbf{\texttt{C4} Magnetophysiological \& Quantum-Spin
+  (\texttt{C4\_D1}--\texttt{C4\_D4}):} Magnetic fields traverse skull
+  and tissue with near-zero conductivity smearing, spanning
+  occlusion-free \texttt{6}-\texttt{DOF} finger coils, contactless
+  muscle/cardiac \texttt{OPM}, wearable room-temperature
+  \texttt{OPM}-\texttt{MEG} (\texttt{3–8\ mm}, \texttt{5–30\ ms},
+  \texttt{15–80\ bits/s}) {[}28, 29, 30{]}, \texttt{NV}-diamond
+  single-axon quantum magnetometry (\texttt{0.5–2\ ms}) {[}31{]}, and
+  whole-brain \texttt{fMRI} \texttt{BOLD} semantic manifolds
+  (\texttt{1.5\ mm}, \texttt{4–10\ s} lag) {[}32{]}.
+\item
+  \textbf{\texttt{C5} Ultrasonic \& Deep-Brain Acoustic
+  (\texttt{C5\_D1}--\texttt{C5\_D4}):} Airborne phased-array sonar and
+  \textbf{hardware-encoded mechanical metamaterial modality separation}
+  (\texttt{Kim,\ Avila\ et\ al.,\ Rice\ University}, \emph{Science
+  Advances} {[}34{]}) passively decompose normal pressure, shear, and
+  vibration modes at \texttt{2–25\ ms} (\texttt{T0-ambient}), while
+  \textbf{functional ultrasound (\texttt{fUS})}
+  (\texttt{Norman,\ Maresca,\ Shapiro\ \&\ Andersen}, \emph{Neuron} 2021
+  {[}33{]}) achieves \textbf{\texttt{100\ µm} deep-tissue microvascular
+  resolution} (\texttt{100–400\ ms}), decoding single-trial pre-movement
+  reach and saccade intent without penetrating dura or cortex
+  (\texttt{T1-epidural}).
+\item
+  \textbf{\texttt{C6} Biochemical, Metabolic \& Interoceptive
+  (\texttt{C6\_D1}--\texttt{C6\_D4}):} Ambient \texttt{VOC} hazard
+  plumes, limbic-entrained nasal respiratory phase
+  (\texttt{0.15–0.35\ Hz}) {[}36{]}, multiplexed sweat electrochemical
+  biosensors (\texttt{lactate}, \texttt{glucose}, \texttt{cortisol})
+  {[}35{]}, \texttt{0.05\ Hz} enteric \texttt{EGG} gastric rhythms
+  {[}37{]}, and sub-second \texttt{FSCV} neuromodulator
+  (\texttt{DA}/\texttt{ACh}) transients condition homeostatic priors and
+  signed reward-prediction errors.
+\item
+  \textbf{\texttt{C7} Shared-World Spatial \& Pragmatic Context
+  (\texttt{C7\_D1}--\texttt{C7\_D4}):} Scene containment graphs
+  \(\mathcal{S}_t\) (\texttt{inside(cup,\ cupboard)}), proxemic
+  reachability, prandial/hydration priors, and \texttt{BLAKE3}-indexed
+  episodic common ground \(\mathcal{G}_t\) {[}4, 5{]} supply the
+  relational environment against which minimal biological signals become
+  unambiguous commands.
+\end{enumerate}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Carrier (\texttt{4} Depths Each)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Spatial Bound
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Latency (\texttt{ms})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Raw Rate (\texttt{bits/s})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Invasiveness
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Erased by \texttt{1D} Text Bottleneck
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Preserved in Liquid (\texttt{@sense} → \texttt{LIQB1})
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{\texttt{C1} Mechanical \& Acoustic} {[}1,2,6--10{]} &
+\texttt{0.01–15\ mm} / \texttt{0.8°} & \texttt{1\ –\ 180} &
+\texttt{4\ –\ 600} & \texttt{T0-ambient} & \texttt{3D} pointing ray,
+grip Newtons, slip phase, \(F_0\) prosody & \texttt{@root} target +
+\texttt{@flux} force/\(F_0\) + \texttt{@tempo} stroke \\
+\textbf{\texttt{C2} Optical \& Photonic} {[}11--16{]} &
+\texttt{1\ µm\ –\ 20\ mm} / \texttt{0.3°} & \texttt{0.02\ –\ 2,500} &
+\texttt{2\ –\ 4,000} & \texttt{T0-ambient}..\texttt{T3-intracortical} &
+\texttt{3D} vergence plane, \texttt{DVS} motion spikes,
+\texttt{LC}-\texttt{NE} surprise & \texttt{@root} foveal ID +
+\texttt{@flux} depth + \texttt{@epist} surprise \\
+\textbf{\texttt{C3} Bioelectric
+(\texttt{sEMG}/\texttt{ERN}/\texttt{MEA})} {[}17--27{]} &
+\texttt{0.05\ –\ 40\ mm} & \texttt{1\ –\ 2,500} & \texttt{1\ –\ 1,500} &
+\texttt{T0-ambient}..\texttt{T3-intracortical} & Wrist
+\texttt{6}-\texttt{DOF} stiffness, \texttt{80–150\ ms} \texttt{ERN}
+veto, population manifold & \texttt{@flux} Newtons + \texttt{@epist}
+\texttt{(1,1)} \texttt{ERN} veto + \texttt{@root} \\
+\textbf{\texttt{C4} Magnetic \& Spin
+(\texttt{MEG}/\texttt{NV}/\texttt{fMRI})} {[}28--32{]} &
+\texttt{0.02\ –\ 25\ mm} & \texttt{1\ –\ 6,000} & \texttt{2\ –\ 180} &
+\texttt{T0-ambient}..\texttt{T1-epidural} & Occluded finger pose, exact
+spatial coordinates, \texttt{MEG} phase & \texttt{@root} +
+\texttt{@flux} trajectory + \texttt{@epist} \texttt{(μ,\ λ)}
+confidence \\
+\textbf{\texttt{C5} Ultrasonic (\texttt{fUS} \& Metamaterial)}
+{[}33,34{]} & \texttt{0.1\ –\ 8\ mm} (\texttt{100\ µm} \texttt{fUS}) &
+\texttt{2\ –\ 400} & \texttt{2\ –\ 160} &
+\texttt{T0-ambient}..\texttt{T1-epidural} & Hardware shear/normal
+eigenmodes \& pre-movement reach vector & \texttt{@root} mode ID +
+\texttt{@flux} reach vector in fluid \texttt{C(z)=0} \\
+\textbf{\texttt{C6} Biochemical \& Interoceptive} {[}35--37{]} &
+\texttt{0.01\ –\ 500\ mm} & \texttt{50\ –\ 25,000} &
+\texttt{0.05\ –\ 40} & \texttt{T0-ambient}..\texttt{T3-intracortical} &
+Hydration/glycemic state, inspiratory phase, \texttt{DA} error sign &
+\texttt{@tempo} slow horizon + \texttt{@epist} signed error +
+\(\mathcal{G}_t\) prior \\
+\textbf{\texttt{C7} Spatial \& Common Ground} {[}1,4,5{]} &
+\texttt{1\ –\ 50\ mm} / \texttt{O(1)} hash & \texttt{0.01\ –\ 1,000} &
+\texttt{0.2\ –\ 1,000} & \texttt{T0-ambient} &
+\texttt{inside(cup,\ cupboard)} path, \texttt{0}-word twin identity,
+history & \texttt{0}-erasure \texttt{XOR} \texttt{(Container\ ⊕\ G\_t)}
+in \texttt{64\ B} \texttt{LIQB1} \\
+\end{longtable}
+}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{3. Critique of Sensory Channel Collapse Across Contemporary
+BCI and
+AI}\label{critique-of-sensory-channel-collapse-across-contemporary-bci-and-ai}
+
+\subsubsection{3.1 Quantitative Audit of Nine Flagship BCI-to-Text
+Pipelines}\label{quantitative-audit-of-nine-flagship-bci-to-text-pipelines}
+
+Across
+\href{https://research.openie.dev/data/sensory-channels/bci-channel-collapse-survey.json}{\texttt{/data/sensory-channels/bci-channel-collapse-survey.json}},
+every prominent contemporary \texttt{BCI} and neuromotor foundation
+model treats \texttt{1D} text tokens as the universal target
+representation---discarding \textbf{\texttt{72.50\%} to \texttt{98.08\%}
+(\texttt{mean\ 86.26\%})} of the underlying physiological channel
+capacity:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Non-Invasive Magneto/Electrophysiology → Keystrokes \&
+  Tokens:} \texttt{Meta} \texttt{FAIR}'s \texttt{Brain2Qwerty}
+  (\texttt{Lévy\ et\ al.}, \emph{Nature Neuroscience} 2026 {[}30{]};
+  building on \texttt{Défossez\ et\ al.} {[}29{]}) decodes non-invasive
+  \texttt{MEG}/\texttt{EEG} directly into \texttt{Qwerty} character
+  strings (\texttt{\textasciitilde{}29\%–32\%} \texttt{MEG}
+  \texttt{CER}), collapsing \texttt{\textasciitilde{}65\ bits/s} of
+  sensorimotor/semantic field activity into
+  \texttt{\textasciitilde{}11.5\ bits/s} of \texttt{1D} text
+  (\texttt{-82.3\%}). Similarly, \texttt{ChatBCI}
+  (\texttt{Hong\ et\ al.} {[}39{]}) pipes \texttt{P300} scalp
+  \texttt{EEG} into \texttt{LLM} sentence autocomplete
+  (\texttt{-72.5\%}, where \texttt{LLM} priors routinely overwrite
+  minority user intent without a neural veto rail), \texttt{BrainMosaic}
+  (\texttt{Li\ et\ al.} {[}40{]}) funnels \texttt{EEG} semantic graphs
+  into discrete tokens (\texttt{-80.9\%}), and \texttt{Tang\ et\ al.}
+  {[}32{]} project \texttt{fMRI} \texttt{BOLD} trajectories through
+  \texttt{GPT} beam search (\texttt{-80.0\%}), losing exact spatial
+  referents and sub-second timing.
+\item
+  \textbf{Peripheral Motor-Unit \texttt{sEMG} → \texttt{21\ wpm} Text:}
+  \texttt{CTRL-labs\ at\ Reality\ Labs} (\texttt{Kaifosh\ et\ al.},
+  \emph{Nature} 2025 {[}17{]}) demonstrated a landmark non-invasive
+  \texttt{16}-channel wrist neuromotor interface. Yet whenever wrist
+  motor-unit spike trains (\texttt{\textasciitilde{}240\ bits/s} across
+  \texttt{6}-\texttt{DOF} digit force, co-contraction stiffness, and
+  \texttt{15–45\ ms} pre-movement lead) are serialized into discrete
+  handwriting characters (\texttt{20.9\ wpm} \(\approx\)
+  \texttt{11.6\ bits/s}) to feed a text-only \texttt{LLM} agent,
+  \textbf{\texttt{95.17\%}} of continuous mechanical control
+  (\texttt{@flux}) vanishes.
+\item
+  \textbf{Invasive \texttt{ECoG}, \texttt{MEA} \& Deep \texttt{fUS} →
+  Character Streams:} Intracortical handwriting
+  (\texttt{Willett\ et\ al.} 2021 {[}25{]}, \texttt{90\ char/min}
+  \(\approx\) \texttt{12.5\ bits/s} from
+  \texttt{\textasciitilde{}650\ bits/s} \texttt{MEA} spikes,
+  \texttt{-98.08\%}), speech neuroprostheses (\texttt{Moses\ et\ al.}
+  {[}22{]}; \texttt{Willett\ et\ al.} 2023 {[}26{]}, \texttt{62\ wpm}),
+  and the \texttt{Huashan\ /\ StairMed} dual-array Mandarin
+  tonal/articulatory \texttt{ECoG} system (\texttt{Liu\ et\ al.}
+  {[}38{]}, \texttt{\textgreater{}90\%} imagined speech at
+  \texttt{\textasciitilde{}110\ char/min} from \texttt{256}-ch
+  \texttt{ECoG}, \texttt{-89.09\%}) achieve extraordinary clinical
+  speech restoration---yet as \texttt{Metzger\ et\ al.} (\emph{Nature}
+  2023 {[}23{]}) demonstrated by adding a parallel non-text
+  facial-avatar actuation tier alongside \texttt{78\ wpm} text,
+  \textbf{text alone drops embodied prosody, facial stance, and spatial
+  deixis}. Likewise, \texttt{Norman\ et\ al.}'s \texttt{100\ µm}
+  \texttt{fUS} decoder {[}33{]} natively extracts continuous
+  pre-movement reach vectors that \texttt{1D} text labels needlessly
+  discretize (\texttt{-88.57\%}).
+\end{itemize}
+
+\subsubsection{3.2 World Observation vs.~Linguistic
+Articulation}\label{world-observation-vs.-linguistic-articulation}
+
+This empirical bottleneck aligns across AI theory, human-computer
+interaction, and clinical rehabilitative practice: 1. \textbf{Perceptual
+World Models vs.~Approximate Linguistic Compression:} On \emph{Lex
+Fridman Podcast \#416} (7 March 2024) {[}43{]}, Yann LeCun observed
+verbatim that \emph{``Language is a very approximate representation of
+percepts and/or mental models,''} and that \emph{``most of what we learn
+and most of our knowledge is through our observation and interaction
+with the real world, not through language.''} \emph{(Methodological
+note: the popular epigram
+\texttt{"language\ is\ articulation,\ not\ intelligence"} is a
+conceptual paraphrase of this distinction, not a verbatim quotation.)}
+Treating serialized text as the internal bus of human-machine
+intelligence mistakes a lossy broadcast codec for the underlying
+perceptual-motor state. 2. \textbf{Multimodal Complementarity
+(\texttt{Oviatt\ 1999}) \& \texttt{AAC} Clinical Practice
+(\texttt{ASHA}):} Oviatt's classic empirical refutation of multimodal
+myths {[}3{]} established that speech and gesture are
+\textbf{complementary, not redundant}: humans spontaneously point to
+carry spatial location/identity while speaking or vocalizing only what
+gesture cannot show, cutting referential errors and cognitive load. In
+clinical \texttt{AAC} practice documented by Light and McNaughton
+{[}5{]} and the \texttt{ASHA} Practice Portal {[}44{]}, forcing
+individuals with \texttt{ALS}, brainstem stroke, or cerebral palsy
+through \texttt{1D} letter-by-letter spelling when \texttt{3D} gaze,
+brow/wince \texttt{sEMG}, breath phase, and shared room context already
+specify the referent imposes severe fatigue and communicative exclusion.
+
+\subsubsection{3.3 The Referent Triangle
+Theorem}\label{the-referent-triangle-theorem}
+
+Let \(c_{\text{sense}} \in \mathcal{C}\) denote a multi-channel non-text
+sensory frame, \(\mathcal{S}_t = (V_t, E_{\text{contain}}, A_t)\) denote
+the physical or virtual scene graph with directed containment edges
+\((o_i, c_j) \in E_{\text{contain}}\) (\texttt{inside(o\_i,\ c\_j)}) and
+affordance predicates \(A_t\), and \(\mathcal{G}_t\) denote shared
+pragmatic context (active task/homeostatic regime and prior commitments)
+{[}4{]}.
+
+\textbf{Theorem 1 (Referent Triangle Non-Factorizability).} \emph{Intent
+resolution is a irreducibly triadic operator}
+\[\mathcal{I}^* = \Phi(c_{\text{sense}},\, o \in \mathcal{S}_t,\, \mathcal{G}_t)\]
+\emph{such that no \texttt{1D} lexical projection
+\(\pi_{\text{1D}}(c_{\text{sense}}) \in \Sigma^*\) lacking either
+container edges \(E_{\text{contain}} \subset \mathcal{S}_t\) or active
+common ground \(\mathcal{G}_t\) is injective over physically distinct
+action plans.}
+
+\emph{Constructive witness (Closed-Cupboard Containment Deixis):}
+Suppose a kitchen scene \(\mathcal{S}_t\) contains two opaque closed
+cupboards (\texttt{cupboard\_oak} holding
+\texttt{\{ceramic\_cup,\ espresso\_demitasse,\ dinner\_plate\}} and
+\texttt{pantry\_left} holding
+\texttt{\{electrolyte\_bottle,\ coffee\_tin,\ napkin\}}), while the user
+is in regime \(\mathcal{G}_t = \text{hydration\_thirst}\) and directs a
+\texttt{0}-word \texttt{3D} gaze + pointing ray \(\mathbf{r}(t)\) at
+\texttt{cupboard\_oak}: - \textbf{Bare \texttt{1D} container noun
+(\texttt{"cupboard"}):} Identifies \texttt{Open(cupboard\_oak)} but
+leaves the three occluded interior objects
+\texttt{\{ceramic\_cup,\ espresso\_demitasse,\ dinner\_plate\}}
+indistinguishable (\texttt{1\ /\ 3} ambiguity). - \textbf{Bare
+\texttt{1D} target noun (\texttt{"cup"} or \texttt{"drink"}):} Names an
+occluded target class without specifying which closed opaque container
+(\texttt{cupboard\_oak} vs.~\texttt{pantry\_left}) must be opened first.
+- \textbf{Liquid Referent Triangle (\texttt{LIQB1}):} Ray
+\(\mathbf{r}(t)\) binds \texttt{cupboard\_oak} in \texttt{@root};
+reversible zero-erasure Kanerva \texttt{XOR} composition {[}29 in Study
+\#36{]} computes
+\(Q = (\text{rotl}(\text{cupboard\_oak}, 5) \oplus \text{ROLE\_CONTAINER}) \oplus (\text{rotl}(\text{hydration\_thirst}, 13) \oplus \text{ROLE\_CONTEXT})\),
+uniquely matching
+\texttt{Retrieve(target=ceramic\_cup,\ via=Open(cupboard\_oak),\ context=hydration\_thirst)}
+in \texttt{1\ ×\ 64\ B} frame (\texttt{0} spoken words, \texttt{0}
+erased bits prior to commit).
+
+\subsubsection{\texorpdfstring{3.4 Language vs.~Runtime Separation Rule
+(\texttt{Option\textless{}JouleEnvelope\textgreater{}})}{3.4 Language vs.~Runtime Separation Rule (Option\textless JouleEnvelope\textgreater)}}\label{language-vs.-runtime-separation-rule-optionjouleenvelope}
+
+A frequent architectural misconception equates Liquid Language's
+five-tier specification with mandatory hardware power instrumentation on
+every edge sensor. We state the exact boundary explicitly:
+
+\begin{quote}
+\textbf{Rule 1 (Language vs.~Runtime Separation of \texttt{@joule}).} In
+Liquid Language and \texttt{LIQB1}, the four semantic and causal
+tiers---\texttt{@root}, \texttt{@flux}, \texttt{@epist}, and
+\texttt{@tempo}---carry \texttt{100\%} of multi-channel intent
+reconstruction, paraconsistent conflict retention, and \texttt{BLAKE3}
+causal replay. Energy accounting (\texttt{@joule}) is \textbf{optional
+runtime metadata} typed as
+\texttt{Option\textless{}JouleEnvelope\textgreater{}}
+(\texttt{header.has\_joule\_flag\ =\ 0},
+\texttt{meter\_class\ =\ unmetered} when absent). Consumer headsets,
+browsers, clinical \texttt{AAC} tablets, and \texttt{BCI} rigs without
+shunt resistors or \texttt{RAPL}/\texttt{IOReport} counters execute,
+verify, and replay \texttt{LIQB1} multi-channel intent with
+\textbf{\texttt{0}-bit drift and \texttt{0} semantic degradation}. When
+a runtime \emph{does} attach \texttt{Some(JouleEnvelope)},
+\texttt{Theorem\ L7\_meter\_lattice\_non\_promotion} strictly prevents
+analytical estimates (\texttt{est\_j}) or on-chip counters
+(\texttt{reported\_j}) from being promoted to board shunt telemetry
+(\texttt{measured\_j}) {[}41{]}.
+\end{quote}
+
+\IfFileExists{fig/sensory-collapse-vs-referent-triangle.png}{\includegraphics[width=0.95\linewidth,height=\textheight,keepaspectratio]{fig/sensory-collapse-vs-referent-triangle.png}}{\emph{[Figure: fig/sensory-collapse-vs-referent-triangle.png]}}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{4. Point-and-Context and Multi-Channel Intent Architecture
+in
+LIQB1}\label{point-and-context-and-multi-channel-intent-architecture-in-liqb1}
+
+Lowering a multi-channel \texttt{@sense} observation into a single
+\texttt{64}-byte (\texttt{512}-bit) cache-line \texttt{LIQB1} frame maps
+all \texttt{7} physical carriers without variable-length \texttt{JSON}
+parsing or floating-point \texttt{NAN}/\texttt{INF} hazards:
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Byte Offset
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Width
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\texttt{LIQB1} Field
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Multi-Channel \texttt{@sense} Lowering
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\texttt{0..8} & \texttt{8\ B} & \texttt{magic\_flags} &
+\texttt{"LIQB\textbackslash{}x01"} +
+\texttt{has\_joule\_flag\ (0\textbackslash{}\textbar{}1)} +
+\texttt{7}-bit \texttt{carrier\_mask\ (C1..C7)} + \texttt{2}-bit
+\texttt{meter\_code} \\
+\texttt{8..16} & \texttt{8\ B} & \texttt{@root} & Reversible
+\texttt{XOR}-bound action opcode \(\oplus\) pointed/foveated referent ID
+\(\oplus\) container edge \(\oplus\) \(\mathcal{G}_t\) \\
+\texttt{16..24} & \texttt{8\ B} & \texttt{@flux} & \texttt{64}-bit
+Bresenham-spread stochastic density word (\texttt{1/64} step):
+\texttt{sEMG} grip Newtons, ray margin, or \(F_0\) \\
+\texttt{24..32} & \texttt{8\ B} & \texttt{@epist} (\(\mu\)) & Positive
+affirmative evidence bitmask (gaze fixation lock + motor intent
+onset) \\
+\texttt{32..40} & \texttt{8\ B} & \texttt{@epist} (\(\lambda\)) &
+Negative refutation / veto bitmask (asserted within \texttt{86–142\ ms}
+by frontocentral \texttt{ERN} or wince/slip) \\
+\texttt{40..48} & \texttt{8\ B} & \texttt{@tempo} +
+\texttt{Option\textless{}@joule\textgreater{}} & Low \texttt{32\ b}:
+causal phase index \& carrier mask; High \texttt{32\ b}: \texttt{0}
+(\texttt{unmetered}) or isolated \texttt{JouleEnvelope} \\
+\texttt{48..64} & \texttt{16\ B} & \texttt{blake3\_prefix} &
+\texttt{BLAKE3(bytes{[}0..48{]}){[}0..16{]}} (\texttt{100\%} single-bit
+corruption detection, content-addressed replay key) \\
+\end{longtable}
+}
+
+Clockless dual-rail \texttt{NCL} crystallization
+(\texttt{Fant\ \&\ Brandt} {[}42{]}; \texttt{Theorem\ L5} and
+\texttt{Theorem\ L6} in \texttt{lean/UCB/Liquid.lean}) forwards an
+actuator command iff \(C(z) = (\mu \neq \lambda) \land (\mu = 1)\).
+Whenever an \texttt{ERN} spike drives \((\mu, \lambda) = (1, 1)\)
+(\texttt{CONFLICT}) or \((0, 1)\) (\texttt{REFUTED}), \(C(z) = 0\) holds
+the frame in reversible fluid suspension prior to physical actuation.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{5. Evaluation: 120-Trial Multi-Channel Benchmark Across Four
+Text-Collapse
+Regimes}\label{evaluation-120-trial-multi-channel-benchmark-across-four-text-collapse-regimes}
+
+Implemented in
+\texttt{scripts/sensory-channels/run\_channel\_survey\_and\_intent\_prototype.py}
+and archived in
+\href{https://research.openie.dev/data/sensory-channels/point-and-context-benchmark.json}{\texttt{/data/sensory-channels/point-and-context-benchmark.json}},
+we evaluate \textbf{\texttt{120} deterministic parameterized trials}
+(\texttt{4} suites × \texttt{30} trials) across four pipelines: (1)
+\textbf{Bare \texttt{1D} Text}, (2) \textbf{\texttt{1D} Text +
+Ungrounded \texttt{LLM} Prior}, (3) \textbf{Liquid Multi-Channel
+(\texttt{unmetered}, \texttt{@joule\ =\ None})}, and (4) \textbf{Liquid
+Multi-Channel (\texttt{+\ Optional\ @joule})}:
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 10\tabcolsep) * \real{0.1667}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Benchmark Suite (\texttt{30} Trials Each)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Bare \texttt{1D} Text
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\texttt{1D} Text + \texttt{LLM} Prior
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Liquid (\texttt{unmetered})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Liquid (\texttt{+\ @joule})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Key Physical Diagnostic
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{\texttt{Suite\ A} · Container / Occlusion Deixis} &
+\texttt{0\ /\ 30} (\texttt{0.00\%}) & \texttt{4\ /\ 30}
+(\texttt{13.33\%}) & \textbf{\texttt{30\ /\ 30} (\texttt{100.0\%})} &
+\textbf{\texttt{30\ /\ 30} (\texttt{100.0\%})} & \texttt{XOR}
+\texttt{(Container\ ⊕\ G\_t)} resolves occluded item + door path \\
+\textbf{\texttt{Suite\ B} · Twin-Referent Disambiguation} &
+\texttt{0\ /\ 30} (\texttt{0.00\%}) & \texttt{9\ /\ 30}
+(\texttt{30.00\%}) & \textbf{\texttt{30\ /\ 30} (\texttt{100.0\%})} &
+\textbf{\texttt{30\ /\ 30} (\texttt{100.0\%})} & \texttt{0} extra words
+(\texttt{64\ B}) vs.~\texttt{2.711×} verbose coordinate text \\
+\textbf{\texttt{Suite\ C} · Continuous \texttt{sEMG} Grip
+\texttt{@flux}} & \texttt{4\ /\ 30} (\texttt{13.33\%}) &
+\texttt{22\ /\ 30} (\texttt{73.33\%}) & \textbf{\texttt{30\ /\ 30}
+(\texttt{100.0\%})} & \textbf{\texttt{30\ /\ 30} (\texttt{100.0\%})} &
+\texttt{MAE\ =\ 0.0968\ N} across \texttt{0.3–22.0\ N} (\texttt{0}
+crushes, \texttt{0} slips) \\
+\textbf{\texttt{Suite\ D} · Sub-\texttt{150\ ms} \texttt{ERN} Veto
+\texttt{@epist}} & \texttt{0\ /\ 30} (\texttt{0.00\%}) &
+\texttt{0\ /\ 30} (\texttt{0.00\%}) & \textbf{\texttt{30\ /\ 30}
+(\texttt{100.0\%})} & \textbf{\texttt{30\ /\ 30} (\texttt{100.0\%})} &
+\texttt{86–142\ ms} \texttt{ERN} leads \texttt{220\ ms} commit by
+\texttt{105.85\ ms} mean \\
+\textbf{Total (\texttt{120} Deterministic Trials)} &
+\textbf{\texttt{4\ /\ 120} (\texttt{3.33\%})} &
+\textbf{\texttt{35\ /\ 120} (\texttt{29.17\%})} &
+\textbf{\texttt{120\ /\ 120} (\texttt{100.0\%})} &
+\textbf{\texttt{120\ /\ 120} (\texttt{100.0\%})} & \textbf{\texttt{0}
+semantic divergence (\texttt{unmetered} == \texttt{+\ @joule})} \\
+\end{longtable}
+}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Pass, referent (\texttt{120\ /\ 120} vs.~\texttt{4\ /\ 120}):}
+  Bare \texttt{1D} text succeeds only on the \texttt{4\ /\ 30}
+  \texttt{Suite\ C} ceramic-mug trials where an unmodulated
+  \texttt{5.0\ N} default grip happens to fall inside
+  \texttt{{[}4.4,\ 8.6{]}\ N}. Adding an ungrounded \texttt{LLM} prior
+  lifts \texttt{Suite\ C} static class guesses to \texttt{22\ /\ 30}
+  (\texttt{73.33\%}, still crushing or dropping wet/shifted loads on
+  \texttt{8\ /\ 30} trials) and guesses slot-\texttt{0} or default
+  household priors on \texttt{4\ /\ 30} (\texttt{Suite\ A}) and
+  \texttt{9\ /\ 30} (\texttt{Suite\ B}), while failing \texttt{0\ /\ 30}
+  (\texttt{Suite\ D}) because verbal \texttt{"stop!"} / backspace text
+  arrives at \texttt{395–609\ ms}---long after the \texttt{220\ ms}
+  actuator horizon.
+\item
+  \textbf{Pass, replay (\texttt{120\ /\ 120} bit-exact):} Every trial's
+  \texttt{64}-byte \texttt{LIQB1} frame (\texttt{BLAKE3} \texttt{16\ B}
+  suffix) and all \texttt{6} repository JSON receipts reproduce with
+  \texttt{0}-bit \texttt{SHA-256} drift via \texttt{-\/-verify-replay},
+  and bytes \texttt{8..40} (\texttt{@root}, \texttt{@flux},
+  \texttt{@epist}) are bit-for-bit identical between \texttt{unmetered}
+  and \texttt{@joule}-annotated frames across all \texttt{120} trials.
+\item
+  \textbf{Pass, latency (\texttt{\textless{}\ 0.15\ ms}
+  vs.~\texttt{1.0\ ms} gate):} Single-threaded Python \texttt{LIQB1}
+  packing + \texttt{BLAKE3} verification executes in
+  \textbf{\texttt{\textasciitilde{}0.054\ ms} median
+  (\texttt{\textasciitilde{}0.145\ ms} \texttt{p99})} per frame on an
+  Apple M5 Max reference host (\texttt{\textgreater{}\ 6.8×} faster than
+  the \texttt{1.0\ ms} real-time loop budget, with sub-microsecond
+  latency in native Rust/silicon).
+\end{itemize}
+
+\IfFileExists{fig/point-context-ern-benchmark.png}{\includegraphics[width=0.95\linewidth,height=\textheight,keepaspectratio]{fig/point-context-ern-benchmark.png}}{\emph{[Figure: fig/point-context-ern-benchmark.png]}}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{\texorpdfstring{6. Pre-Registered Falsifiers
+(\texttt{SCBI-F1}--\texttt{SCBI-F8}) and Bit-Exact Artifact
+Manifest}{6. Pre-Registered Falsifiers (SCBI-F1--SCBI-F8) and Bit-Exact Artifact Manifest}}\label{pre-registered-falsifiers-scbi-f1scbi-f8-and-bit-exact-artifact-manifest}
+
+All eight pre-registered falsifiers in
+\href{https://research.openie.dev/data/sensory-channels/falsifier-report-scbi.json}{\texttt{/data/sensory-channels/falsifier-report-scbi.json}}
+replay deterministically
+(\texttt{python3\ scripts/sensory-channels/run\_channel\_survey\_and\_intent\_prototype.py\ -\/-verify-replay}):
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Falsifier
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Hypothesis Under Test
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Measured Outcome
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Verdict
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{\texttt{SCBI-F1}} & \texttt{7\ ×\ 4} physical carrier × depth
+atlas populates \texttt{28\ /\ 28} cells (\texttt{34} modalities) and
+projects partition-invariantly onto
+\texttt{\{@root,\ @flux,\ @epist,\ @tempo\}} & \texttt{28\ /\ 28} cells
+populated; identical \texttt{4}-axis semantic basis across
+\texttt{K\ ∈\ \{1,\ 4,\ 7,\ 28\}} & \texttt{PASS} \\
+\textbf{\texttt{SCBI-F2}} & Flagship \texttt{BCI}/neuromotor-to-text
+pipelines (\texttt{9} audited systems) discard
+\texttt{\textgreater{}=\ 70\%} of raw physiological capacity at the
+\texttt{1D} text bottleneck & \texttt{72.50\%} to \texttt{98.08\%}
+discarded capacity (\texttt{mean\ 86.26\%}) & \texttt{PASS} \\
+\textbf{\texttt{SCBI-F3}} & Container/occlusion deixis
+(\texttt{Suite\ A}, \texttt{30} trials): Referent Triangle resolves
+\texttt{30\ /\ 30} vs.~\texttt{\textless{}=\ 10\ /\ 30} for \texttt{1D}
+text / \texttt{LLM} prior & \texttt{30\ /\ 30} (\texttt{100.0\%})
+vs.~\texttt{0\ /\ 30} (\texttt{0.00\%}) \texttt{1D} \& \texttt{4\ /\ 30}
+(\texttt{13.33\%}) \texttt{LLM} prior & \texttt{PASS} \\
+\textbf{\texttt{SCBI-F4}} & Twin-referent spatial disambiguation
+(\texttt{Suite\ B}, \texttt{30} trials): \texttt{3D} ray resolves
+\texttt{30\ /\ 30} in \texttt{0} extra words vs.~\texttt{0\ /\ 30}
+strict \texttt{1D} text & \texttt{30\ /\ 30} (\texttt{100.0\%},
+\texttt{64\ B}) vs.~\texttt{0\ /\ 30} strict (\texttt{9\ /\ 30}
+slot-\texttt{0}); saves \texttt{2.711×} text bloat & \texttt{PASS} \\
+\textbf{\texttt{SCBI-F5}} & Continuous \texttt{sEMG} grip \texttt{@flux}
+(\texttt{Suite\ C}, \texttt{30} trials): \texttt{64}-bit stochastic
+bitplane achieves \texttt{30\ /\ 30} safe grasps (\texttt{0} crushes,
+\texttt{0} slips) & \texttt{30\ /\ 30} (\texttt{100.0\%},
+\texttt{MAE\ =\ 0.0968\ N}) vs.~\texttt{4\ /\ 30} (\texttt{13.33\%})
+\texttt{1D} \& \texttt{22\ /\ 30} (\texttt{73.33\%}) static \texttt{LLM}
+& \texttt{PASS} \\
+\textbf{\texttt{SCBI-F6}} & Sub-\texttt{150\ ms} \texttt{ERN} veto
+(\texttt{Suite\ D}, \texttt{30} trials): frontocentral \texttt{ERN}
+(\texttt{86–142\ ms}) aborts \texttt{30\ /\ 30} slips prior to
+\texttt{220\ ms} commit & \texttt{30\ /\ 30} (\texttt{100.0\%},
+\texttt{105.85\ ms} mean lead) vs.~\texttt{0\ /\ 30} for
+\texttt{395–609\ ms} verbal \texttt{"stop!"} & \texttt{PASS} \\
+\textbf{\texttt{SCBI-F7}} & Language vs.~Runtime Separation: omitting
+\texttt{@joule} (\texttt{unmetered}) vs.~attaching
+\texttt{Some(JouleEnvelope)} produces \texttt{0} semantic divergence &
+\texttt{120\ /\ 120} bit-identical semantic slices
+(\texttt{bytes\ 8..40}) \& action outcomes (\texttt{0} divergences) &
+\texttt{PASS} \\
+\textbf{\texttt{SCBI-F8}} & Bit-exact \texttt{BLAKE3} + \texttt{SHA-256}
+replay across \texttt{120\ /\ 120} frames and
+\texttt{\textless{}\ 1.0\ ms} per-frame reconstruction latency &
+\texttt{120\ /\ 120} bit-exact (\texttt{REPLAY\_OK:\ 6/6});
+\texttt{\textasciitilde{}0.054\ ms} median
+(\texttt{\textasciitilde{}0.145\ ms} \texttt{p99}) per frame &
+\texttt{PASS} \\
+\end{longtable}
+}
+
+\subsubsection{\texorpdfstring{Complete Verified Artifact Manifest
+(\texttt{/data/sensory-channels/} \&
+\texttt{/living/liquid-channels/})}{Complete Verified Artifact Manifest (/data/sensory-channels/ \& /living/liquid-channels/)}}\label{complete-verified-artifact-manifest-datasensory-channels-livingliquid-channels}
+
+All \texttt{6} JSON artifacts under \texttt{/data/sensory-channels/}
+verify bit-identically (\texttt{manifest.json}
+\texttt{sha256:\ 0249f0c24adb76942d9ab05f389e8f4d71cfd1a7c334e67a2445d34723adb4f8}),
+accompanied by the live browser simulator at
+\href{https://research.openie.dev/living/liquid-channels/}{\texttt{/living/liquid-channels/}},
+\texttt{\#!{[}no\_std{]}} crate \texttt{ucb-liquid} in
+\href{https://research.openie.dev/papers/universal-coding-basis/}{\texttt{UCB\ v2.3.0\ (@\ 3514d91)}}
+(\href{https://research.openie.dev/data/liquid-sensory-channels-conformance.json}{\texttt{/data/liquid-sensory-channels-conformance.json}},
+\texttt{1,972\ B}, \texttt{SHA-256\ d83ef8a7...},
+\texttt{BLAKE3\ e46be8a1...}: \texttt{32\ /\ 32} \texttt{@sense}
+Referent Triangle exact passes vs.~\texttt{0\ /\ 32} \texttt{1D}
+word-stream baseline across \texttt{8\ /\ 8} container deixis,
+\texttt{8\ /\ 8} zero-word spatial twin, \texttt{8\ /\ 8} biological
+\texttt{ERN} veto blocking solidification, and \texttt{8\ /\ 8}
+meter-optional bit-exact replays; \texttt{Lean\ 4.36.0} theorems
+\texttt{Liquid-L9} and \texttt{Liquid-L10} in
+\texttt{lean/UCB/Liquid.lean}; and executable \texttt{.liq} examples
+\texttt{examples/01\_cupboard\_cup\_deictic.liq},
+\texttt{examples/02\_bci\_ern\_error\_veto.liq}, and
+\texttt{examples/03\_semg\_continuous\_grip.liq} with bijective
+\texttt{64\ B} \texttt{LIQB1} round-trip),
+\href{https://research.openie.dev/tutorials/?lab=lab-25-ucb-v2-3-sensory-bci-raid-h66}{Guided
+Lab \#25
+(\texttt{/tutorials/?lab=lab-25-ucb-v2-3-sensory-bci-raid-h66})}, and
+\href{https://research.openie.dev/replication/\#ucb-v2-3-sensory-bci-computational-raid-h66}{Replication
+Kit \#27
+(\texttt{/replication/\#ucb-v2-3-sensory-bci-computational-raid-h66})}:
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Artifact Path
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Size (B)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+SHA-256 Prefix
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Scientific Contents
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\href{https://research.openie.dev/data/sensory-channels/theoretical-input-channel-atlas.json}{\texttt{/data/sensory-channels/theoretical-input-channel-atlas.json}}
+& \texttt{33,463} & \texttt{12db7ae0548d0e57...} & Complete
+\texttt{7\ ×\ 4\ =\ 28} cell (\texttt{34}-modality) biophysical input
+atlas \& partition invariance \\
+\href{https://research.openie.dev/data/sensory-channels/bci-channel-collapse-survey.json}{\texttt{/data/sensory-channels/bci-channel-collapse-survey.json}}
+& \texttt{7,753} & \texttt{e7c60525dd31c295...} & Quantitative
+capacity-loss audit across \texttt{9} flagship
+\texttt{BCI}/neuromotor-to-text systems \\
+\href{https://research.openie.dev/data/sensory-channels/point-and-context-benchmark.json}{\texttt{/data/sensory-channels/point-and-context-benchmark.json}}
+& \texttt{91,724} & \texttt{44c1daa79b499175...} & All \texttt{120}
+deterministic trials, \texttt{LIQB1} \texttt{BLAKE3} digests, latency
+profile \& stress probe \\
+\href{https://research.openie.dev/data/sensory-channels/citation-registry-verified.json}{\texttt{/data/sensory-channels/citation-registry-verified.json}}
+& \texttt{22,037} & \texttt{0162ac376e21962a...} & Live \texttt{200\ OK}
+Handle/Crossref/DataCite registry (\texttt{42} \texttt{DOI}s +
+\texttt{2} primary archival URLs) \\
+\href{https://research.openie.dev/data/sensory-channels/falsifier-report-scbi.json}{\texttt{/data/sensory-channels/falsifier-report-scbi.json}}
+& \texttt{2,858} & \texttt{8b7d3e4a9f310e99...} &
+\texttt{SCBI-F1}--\texttt{SCBI-F8} deterministic evaluation
+(\texttt{8\ /\ 8\ PASS}) \\
+\href{https://research.openie.dev/data/sensory-channels/manifest.json}{\texttt{/data/sensory-channels/manifest.json}}
+& \texttt{1,191} & \texttt{0249f0c24adb7694...} & Content-addressed
+\texttt{SHA-256} ledger across all \texttt{5} primary data artifacts \\
+\end{longtable}
+}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{7. Scope Boundaries, Clinical Honesty, and Measurement
+Orthogonality}\label{scope-boundaries-clinical-honesty-and-measurement-orthogonality}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Biophysical Parameterization vs.~Live Human Subject Claims:}
+  The \texttt{120}-trial benchmark in
+  \texttt{point-and-context-benchmark.json} and the browser observatory
+  at
+  \href{https://research.openie.dev/living/liquid-channels/}{\texttt{/living/liquid-channels/}}
+  evaluate deterministic closed-form physical and physiological
+  envelopes grounded in peer-reviewed measurements (\texttt{0.3°–1.5°}
+  gaze/pointing dispersion {[}1, 12{]}, \texttt{0.3–22.0\ N} grasp
+  compliance windows {[}6, 17{]}, and \texttt{86–142\ ms} frontocentral
+  \texttt{ERN} latencies vs.~\texttt{395–609\ ms} vocal reaction times
+  {[}20, 21{]}); they are not presented as new invasive clinical-trial
+  recordings on human patients. Single-trial scalp \texttt{ERN}
+  detection in ambulatory settings exhibits finite signal-to-noise
+  ratios (\texttt{\textasciitilde{}70\%–85\%} single-trial accuracy in
+  \texttt{Chavarriaga\ et\ al.} {[}21{]}), which motivates fusing
+  \texttt{ERN} with ocular microsaccade/facial-wince and wrist
+  \texttt{sEMG} deceleration on the same \texttt{@epist} \(\lambda\)
+  rail rather than relying on a single noisy scalp electrode.
+\item
+  \textbf{Sub-Threshold Spatial Resolution Honesty
+  (\texttt{NULL\_WAIT}):} When two identical objects sit closer than
+  fused optical/pointing uncertainty (evaluated in
+  \texttt{boundary\_stress\_probe}: \texttt{0.25°} pin separation at
+  \texttt{2.0\ m} under \texttt{0.45°} gaze jitter), Liquid Language
+  does \textbf{not} guess silently; \texttt{@epist} remains
+  \texttt{(0,\ 0)} (\texttt{NULL\_WAIT}), withholding crystallization
+  and requesting optical zoom or closer approach (\texttt{0} false
+  commits).
+\item
+  \textbf{Optional Energy Orthogonality
+  (\texttt{board\_metered:\ false}):} All software executions reported
+  here carry \texttt{meter\_class\ =\ unmetered} by default
+  (\texttt{Option\textless{}JouleEnvelope\textgreater{}\ =\ None}),
+  alongside the exact analytical \texttt{CODATA\ 2022} \texttt{300\ K}
+  Landauer bound (\texttt{1,286.198592\ zJ} per \texttt{448}-bit
+  terminal collapse {[}41{]}). Neither analytical constants nor
+  simulated counters are ever conflated with board shunt telemetry
+  (\texttt{measured\_j}).
+\end{enumerate}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{References (42 Live-Verified DOIs and 2 Primary Archival
+Sources)}\label{references-42-live-verified-dois-and-2-primary-archival-sources}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  R. A. Bolt, ````Put-that-there'': Voice and gesture at the graphics
+  interface,'' in \emph{Proceedings of the 7th Annual Conference on
+  Computer Graphics and Interactive Techniques (SIGGRAPH '80)},
+  pp.~262--270, 1980.
+  doi:\href{https://doi.org/10.1145/800250.807503}{10.1145/800250.807503}
+\item
+  M. Tomasello, M. Carpenter, and U. Liszkowski, ``A New Look at Infant
+  Pointing,'' \emph{Child Development}, vol.~78, no. 3, pp.~705--722,
+  2007.
+  doi:\href{https://doi.org/10.1111/j.1467-8624.2007.01025.x}{10.1111/j.1467-8624.2007.01025.x}
+\item
+  S. Oviatt, ``Ten myths of multimodal interaction,''
+  \emph{Communications of the ACM}, vol.~42, no. 11, pp.~74--81, 1999.
+  doi:\href{https://doi.org/10.1145/319382.319398}{10.1145/319382.319398}
+\item
+  H. H. Clark, \emph{Using Language}, Cambridge University Press, 1996.
+  doi:\href{https://doi.org/10.1017/CBO9780511620539}{10.1017/CBO9780511620539}
+\item
+  J. Light and D. McNaughton, ``Communicative Competence for Individuals
+  who require Augmentative and Alternative Communication: A New
+  Definition for a New Era of Communication?,'' \emph{Augmentative and
+  Alternative Communication}, vol.~30, no. 1, pp.~1--18, 2014.
+  doi:\href{https://doi.org/10.3109/07434618.2014.885080}{10.3109/07434618.2014.885080}
+\item
+  R. S. Johansson and J. R. Flanagan, ``Coding and use of tactile
+  signals from the fingertips in object manipulation tasks,''
+  \emph{Nature Reviews Neuroscience}, vol.~10, no. 5, pp.~345--359,
+  2009. doi:\href{https://doi.org/10.1038/nrn2621}{10.1038/nrn2621}
+\item
+  J. H. McAuley and C. D. Marsden, ``Physiological and pathological
+  tremors and rhythmic central motor control,'' \emph{Brain}, vol.~123,
+  no. 8, pp.~1545--1567, 2000.
+  doi:\href{https://doi.org/10.1093/brain/123.8.1545}{10.1093/brain/123.8.1545}
+\item
+  C. Coupé, Y. M. Oh, D. Dediu, and F. Pellegrino, ``Different
+  languages, similar encoding efficiency: Comparable information rates
+  across the human communicative niche,'' \emph{Science Advances},
+  vol.~5, no. 9, eaaw2594, 2019.
+  doi:\href{https://doi.org/10.1126/sciadv.aaw2594}{10.1126/sciadv.aaw2594}
+\item
+  B. Denby, T. Schultz, K. Honda, T. Hueber, J. M. Gilbert, and J. S.
+  Brumberg, ``Silent speech interfaces,'' \emph{Speech Communication},
+  vol.~52, no. 4, pp.~270--287, 2010.
+  doi:\href{https://doi.org/10.1016/j.specom.2009.08.002}{10.1016/j.specom.2009.08.002}
+\item
+  M. O. Ibitoye, N. A. Hamzaid, J. M. Zuniga, and N. Hasnan,
+  ``Mechanomyographic Parameter Extraction Methods: An Appraisal for
+  Clinical Applications,'' \emph{Sensors}, vol.~14, no. 12,
+  pp.~22940--22970, 2014.
+  doi:\href{https://doi.org/10.3390/s141222940}{10.3390/s141222940}
+\item
+  S. Joshi, Y. Li, R. M. Kalwani, and J. I. Gold, ``Relationships
+  between Pupil Diameter and Neuronal Activity in the Locus Coeruleus,
+  Colliculi, and Cingulate Cortex,'' \emph{Neuron}, vol.~89, no. 1,
+  pp.~221--234, 2016.
+  doi:\href{https://doi.org/10.1016/j.neuron.2015.11.028}{10.1016/j.neuron.2015.11.028}
+\item
+  S. Martinez-Conde, S. L. Macknik, and D. H. Hubel, ``The role of
+  fixational eye movements in visual perception,'' \emph{Nature Reviews
+  Neuroscience}, vol.~5, no. 3, pp.~229--240, 2004.
+  doi:\href{https://doi.org/10.1038/nrn1348}{10.1038/nrn1348}
+\item
+  W. Verkruysse, L. O. Svaasand, and J. S. Nelson, ``Remote
+  plethysmographic imaging using ambient light,'' \emph{Optics Express},
+  vol.~16, no. 26, pp.~21434--21445, 2008.
+  doi:\href{https://doi.org/10.1364/OE.16.021434}{10.1364/OE.16.021434}
+\item
+  M. Ferrari and V. Quaresima, ``A brief review on the history of human
+  functional near-infrared spectroscopy (fNIRS) development and fields
+  of application,'' \emph{NeuroImage}, vol.~63, no. 2, pp.~921--935,
+  2012.
+  doi:\href{https://doi.org/10.1016/j.neuroimage.2012.03.049}{10.1016/j.neuroimage.2012.03.049}
+\item
+  G. Gallego et al., ``Event-Based Vision: A Survey,'' \emph{IEEE
+  Transactions on Pattern Analysis and Machine Intelligence}, vol.~44,
+  no. 1, pp.~154--180, 2022.
+  doi:\href{https://doi.org/10.1109/TPAMI.2020.3008413}{10.1109/TPAMI.2020.3008413}
+\item
+  A. S. Abdelfattah et al., ``Bright and photostable chemigenetic
+  indicators for extended in vivo voltage imaging,'' \emph{Science},
+  vol.~365, no. 6454, pp.~699--704, 2019.
+  doi:\href{https://doi.org/10.1126/science.aav6416}{10.1126/science.aav6416}
+\item
+  P. Kaifosh, T. R. Reardon, D. Sussillo, and CTRL-labs at Reality Labs,
+  ``A generic non-invasive neuromotor interface for human-computer
+  interaction,'' \emph{Nature}, vol.~645, pp.~702--711, 2025.
+  doi:\href{https://doi.org/10.1038/s41586-025-09255-w}{10.1038/s41586-025-09255-w}
+\item
+  F. Shaffer and J. P. Ginsberg, ``An Overview of Heart Rate Variability
+  Metrics and Norms,'' \emph{Frontiers in Public Health}, vol.~5, 258,
+  2017.
+  doi:\href{https://doi.org/10.3389/fpubh.2017.00258}{10.3389/fpubh.2017.00258}
+\item
+  W. Boucsein, \emph{Electrodermal Activity}, 2nd ed., Springer, 2012.
+  doi:\href{https://doi.org/10.1007/978-1-4614-1126-0}{10.1007/978-1-4614-1126-0}
+\item
+  W. J. Gehring, B. Goss, M. G. H. Coles, D. E. Meyer, and E. Donchin,
+  ``A Neural System for Error Detection and Compensation,''
+  \emph{Psychological Science}, vol.~4, no. 6, pp.~385--390, 1993.
+  doi:\href{https://doi.org/10.1111/j.1467-9280.1993.tb00586.x}{10.1111/j.1467-9280.1993.tb00586.x}
+\item
+  R. Chavarriaga, A. Sobolewski, and J. del R. Millán, ``Errare
+  machinale est: the use of error-related potentials in brain-machine
+  interfaces,'' \emph{Frontiers in Neuroscience}, vol.~8, 208, 2014.
+  doi:\href{https://doi.org/10.3389/fnins.2014.00208}{10.3389/fnins.2014.00208}
+\item
+  D. A. Moses et al., ``Neuroprosthesis for Decoding Speech in a
+  Paralyzed Person with Anarthria,'' \emph{New England Journal of
+  Medicine}, vol.~385, no. 3, pp.~217--227, 2021.
+  doi:\href{https://doi.org/10.1056/NEJMoa2027540}{10.1056/NEJMoa2027540}
+\item
+  S. L. Metzger et al., ``A high-performance neuroprosthesis for speech
+  decoding and avatar control,'' \emph{Nature}, vol.~620,
+  pp.~1037--1046, 2023.
+  doi:\href{https://doi.org/10.1038/s41586-023-06443-4}{10.1038/s41586-023-06443-4}
+\item
+  T. J. Oxley et al., ``Minimally invasive endovascular stent-electrode
+  array for high-fidelity, chronic recordings of cortical neural
+  activity,'' \emph{Nature Biotechnology}, vol.~34, no. 3, pp.~320--327,
+  2016. doi:\href{https://doi.org/10.1038/nbt.3428}{10.1038/nbt.3428}
+\item
+  F. R. Willett, D. T. Avansino, L. R. Hochberg, J. M. Henderson, and K.
+  V. Shenoy, ``High-performance brain-to-text communication via
+  handwriting,'' \emph{Nature}, vol.~593, pp.~249--254, 2021.
+  doi:\href{https://doi.org/10.1038/s41586-021-03506-2}{10.1038/s41586-021-03506-2}
+\item
+  F. R. Willett et al., ``A high-performance speech neuroprosthesis,''
+  \emph{Nature}, vol.~620, pp.~1031--1036, 2023.
+  doi:\href{https://doi.org/10.1038/s41586-023-06377-x}{10.1038/s41586-023-06377-x}
+\item
+  K. Sahasrabuddhe et al., ``The Argo: a high channel count recording
+  system for neural recording in vivo,'' \emph{Journal of Neural
+  Engineering}, vol.~18, no. 1, 015002, 2021.
+  doi:\href{https://doi.org/10.1088/1741-2552/abd0ce}{10.1088/1741-2552/abd0ce}
+\item
+  E. Boto et al., ``Moving magnetoencephalography towards real-world
+  applications with a wearable system,'' \emph{Nature}, vol.~555,
+  pp.~657--661, 2018.
+  doi:\href{https://doi.org/10.1038/nature26147}{10.1038/nature26147}
+\item
+  A. Défossez, C. Caucheteux, J. Rapin, O. Kabeli, and J.-R. King,
+  ``Decoding speech perception from non-invasive brain recordings,''
+  \emph{Nature Machine Intelligence}, vol.~5, pp.~1097--1107, 2023.
+  doi:\href{https://doi.org/10.1038/s42256-023-00714-5}{10.1038/s42256-023-00714-5}
+\item
+  J. Lévy, M. Zhang, S. Pinet, J. Rapin, H. Banville, S. d'Ascoli, and
+  J.-R. King, ``Noninvasive decoding of typed sentences from human brain
+  activity,'' \emph{Nature Neuroscience}, vol.~29, pp.~2438--2444, 2026.
+  doi:\href{https://doi.org/10.1038/s41593-026-02303-2}{10.1038/s41593-026-02303-2}
+\item
+  J. F. Barry et al., ``Optical magnetic detection of single-neuron
+  action potentials using quantum defects in diamond,''
+  \emph{Proceedings of the National Academy of Sciences}, vol.~113, no.
+  49, pp.~14133--14138, 2016.
+  doi:\href{https://doi.org/10.1073/pnas.1601513113}{10.1073/pnas.1601513113}
+\item
+  J. Tang, A. LeBel, S. Jain, and A. G. Huth, ``Semantic reconstruction
+  of continuous language from non-invasive brain recordings,''
+  \emph{Nature Neuroscience}, vol.~26, pp.~858--866, 2023.
+  doi:\href{https://doi.org/10.1038/s41593-023-01304-9}{10.1038/s41593-023-01304-9}
+\item
+  S. L. Norman, D. Maresca, V. N. Christopoulos, M. G. Shapiro, and R.
+  A. Andersen, ``Single-trial decoding of movement intentions using
+  functional ultrasound neuroimaging,'' \emph{Neuron}, vol.~109, no. 9,
+  pp.~1554--1566, 2021.
+  doi:\href{https://doi.org/10.1016/j.neuron.2021.03.003}{10.1016/j.neuron.2021.03.003}
+\item
+  W. Kim, R. Avila, et al., ``Hardware-encoded modality separation for
+  multimodal sensing and artificial perception,'' \emph{Science
+  Advances}, 2026.
+  doi:\href{https://doi.org/10.1126/sciadv.aek1093}{10.1126/sciadv.aek1093}
+\item
+  W. Gao et al., ``Fully integrated wearable sensor arrays for
+  multiplexed in situ perspiration analysis,'' \emph{Nature}, vol.~529,
+  pp.~509--514, 2016.
+  doi:\href{https://doi.org/10.1038/nature16521}{10.1038/nature16521}
+\item
+  C. Zelano et al., ``Nasal Respiration Entrains Human Limbic
+  Oscillations and Modulates Cognitive Function,'' \emph{Journal of
+  Neuroscience}, vol.~36, no. 49, pp.~12448--12467, 2016.
+  doi:\href{https://doi.org/10.1523/JNEUROSCI.2586-16.2016}{10.1523/JNEUROSCI.2586-16.2016}
+\item
+  N. Wolpert, I. Rebollo, and C. Tallon-Baudry, ``Electrogastrography
+  for psychophysiological research: Practical considerations, analysis
+  pipeline, and normative data in a large sample,''
+  \emph{Psychophysiology}, vol.~57, no. 9, e13599, 2020.
+  doi:\href{https://doi.org/10.1111/psyp.13599}{10.1111/psyp.13599}
+\item
+  Y. Liu et al., ``Decoding and synthesizing tonal language speech from
+  brain activity,'' \emph{Science Advances}, vol.~9, no. 23, eadh0478,
+  2023.
+  doi:\href{https://doi.org/10.1126/sciadv.adh0478}{10.1126/sciadv.adh0478}
+\item
+  J. Hong, W. Wang, and L. Najafizadeh, ``ChatBCI: A P300 Speller BCI
+  Leveraging Large Language Models for Improved Sentence Composition in
+  Realistic Scenarios,'' \emph{arXiv}:2411.15395, 2024.
+  doi:\href{https://doi.org/10.48550/arXiv.2411.15395}{10.48550/arXiv.2411.15395}
+\item
+  J. Li, J. Chen, F. Shen, et al., ``Assembling the Mind's Mosaic:
+  Towards EEG Semantic Intent Decoding,'' \emph{arXiv}:2601.20447, 2026.
+  doi:\href{https://doi.org/10.48550/arXiv.2601.20447}{10.48550/arXiv.2601.20447}
+\item
+  R. Landauer, ``Irreversibility and Heat Generation in the Computing
+  Process,'' \emph{IBM Journal of Research and Development}, vol.~5, no.
+  3, pp.~183--191, 1961.
+  doi:\href{https://doi.org/10.1147/rd.53.0183}{10.1147/rd.53.0183}
+\item
+  K. M. Fant and S. A. Brandt, ``NULL Convention Logic: A Complete and
+  Consistent Logic for Asynchronous Digital Circuit Synthesis,'' in
+  \emph{Proceedings of IEEE ASAP}, pp.~261--273, 1996.
+  doi:\href{https://doi.org/10.1109/ASAP.1996.542821}{10.1109/ASAP.1996.542821}
+\item
+  Y. LeCun and L. Fridman, ``Lex Fridman Podcast \#416: Yann LeCun ---
+  Meta AI, Open Source, Limits of LLMs, AGI \& the Future of AI,'' 7
+  March 2024. Transcript:
+  \url{https://lexfridman.com/yann-lecun-3-transcript/}
+\item
+  American Speech-Language-Hearing Association (ASHA), ``Augmentative
+  and Alternative Communication (AAC) Practice Portal,'' accessed 2026.
+  \url{https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/}
+\end{enumerate}
+
+\end{document}

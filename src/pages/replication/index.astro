@@ -37,8 +37,8 @@ interface KitEntry {
 const GROUP_META = [
   {
     id: 'derivation-ucb',
-    kicker: `Group I · Liquid Language (Λ* & LIQB1), BCI Channels, Computational RAID, Derived Ideal Language & UCB (v1.1 → v${canonicalCounters.ucb.version})`,
-    title: 'Studies #36–#38 (Liquid Language, Sensory Collapse & Computational RAID), Ideal Language (L*_φ) & UCB',
+    kicker: `Group I · Studies #36–#38 (Liquid Language Λ*, @sense BCI Intent, Computational RAID), candidate L*_φ, Three-Body & UCB (v1.1 → v${canonicalCounters.ucb.version})`,
+    title: 'Computational RAID (#38), Sensory Channel Collapse (#37), Liquid Language (#36), Ideal Language (candidate L*_φ), Three-Body & UCB v2.3.0',
   },
   {
     id: 'automation-dreaming',
@@ -178,7 +178,7 @@ cargo run -p ucb-cli -- verify`,
   // ── GROUP II: Automation, FormJEPA, Dreaming & Open Standards ──
   {
     id: 'rce-form-jepa',
-    extraAnchors: ['kit-rce-form-jepa', 'rce-jepa', 'kit-rce-jepa', 'kit-27'],
+    extraAnchors: ['kit-rce-form-jepa', 'rce-jepa', 'kit-rce-jepa'],
     group: 'automation-dreaming',
     name: 'Kit #4 · FormJEPA & RCE-JEPA Non-Collapse Canonical Program World Models',
     substrate: 'all',
@@ -722,23 +722,34 @@ curl -fsSLO https://research.openie.dev/data/liquid-language/manifest.json`,
   },
   {
     id: 'sensory-channel-collapse-bci-intent',
-    extraAnchors: ['sensory-channels', 'kit-27'],
+    extraAnchors: [
+      'sensory-channels',
+      'ucb-v2-3-sensory-bci-computational-raid-h66',
+      'ucb-treesitter',
+      'ucb-v2-3-sensory-treesitter-craid',
+      'horizon-h66',
+      'kit-27',
+    ],
     group: 'derivation-ucb',
-    name: 'Kit #27 · Study #37 Beyond Sensory Channel Collapse (7×4 Biophysical Input Atlas, Referent Triangle, ERN Veto, Lean L9–L10 & UCB v2.3.0)',
+    name: 'Kit #27 · Study #37 Beyond Sensory Channel Collapse & UCB v2.3.0 (@ 3514d91, 27 Crates, ucb-treesitter 6 C CST / 690 Productions, @sense 7-Carrier BCI + ERN Veto, Lean L9–L10 & Horizon H66 44-PD seL4)',
     substrate: 'lean',
-    evidence: 'unmetered · [T][E][M] · v2.3.0 @ 3514d91 · 59 Zero-Sorry Lean · 120/120 Trials · 42/42 DOIs',
+    evidence: 'unmetered · [T][E][M] · v2.3.0 @ 3514d91 · H66 @ 5b0bbc2 · 59 + 201 Lean · 120/120 Trials · 42/42 DOIs',
     repo: 'https://github.com/openIE-dev/universal-coding-basis',
     paper: '/papers/sensory-channel-collapse-bci-intent/',
     sheet: '/sourcesheets/universal-coding-basis/',
     bridge: '/living/liquid-channels/',
+    tutorial: '/tutorials/?lab=lab-25-ucb-v2-3-sensory-bci-raid-h66',
+    tutorialLabel: 'Interactive Lab #25 →',
     dataLinks: [
       { label: 'Study #37 Sensory Collapse Paper →', href: '/papers/sensory-channel-collapse-bci-intent/' },
+      { label: 'ucb-v2-3-manifest.json ↗', href: '/data/ucb-v2-3-manifest.json' },
+      { label: 'treesitter-cst-conformance.json ↗', href: '/data/treesitter-cst-conformance.json' },
+      { label: 'liquid-sensory-channels-conformance.json ↗', href: '/data/liquid-sensory-channels-conformance.json' },
       { label: 'sensory-channels/manifest.json ↗', href: '/data/sensory-channels/manifest.json' },
-      { label: 'ucb/liquid-sensory-channels-conformance.json ↗', href: '/data/ucb/liquid-sensory-channels-conformance.json' },
       { label: 'Interactive 7×4 Atlas Bridge →', href: '/living/liquid-channels/' },
     ],
     plainSummary:
-      'Reproduces Study #37 (/papers/sensory-channel-collapse-bci-intent/) and UCB v2.3.0 (@ 3514d91, 27 workspace crates / 19 #![no_std], 372 measured / 411 census grammars, 59 zero-sorry Lean 4.36.0 theorems): audits 9 BCI-to-text systems suffering 86.26% mean capacity loss under 1D word collapse, verifies the 7x4 (28-cell, 34-modality, 42-DOI) biophysical carrier atlas, runs the 120-trial Point-and-Context + sub-150 ms ERN veto Referent Triangle (120/120 LIQB1 vs 4/120 1D text), checks Lean L9/L10 zero-sorry theorems, and evaluates LUT6 edge neural classification alongside SCBI-F1..SCBI-F8.',
+      'Reproduces Study #37 (/papers/sensory-channel-collapse-bci-intent/) and UCB v2.3.0 (@ 3514d91, 27 workspace crates / 19 #![no_std], 372 measured / 411 census grammars, 59 zero-sorry Lean 4.36.0 theorems): audits 9 BCI-to-text systems suffering 86.26% mean capacity loss under 1D word collapse, verifies ucb-treesitter (/data/treesitter-cst-conformance.json SHA-256 85924c38…, 6 C CST grammars / 690 productions), verifies the 7x4 (28-cell, 34-modality, 42-DOI, 53-verified-citation) biophysical carrier atlas, runs 32/32 ucb-liquid v2.3 @sense Referent Triangle + 8/8 ERN veto (/data/liquid-sensory-channels-conformance.json SHA-256 d83ef8a7…) and the 120-trial Point-and-Context benchmark (120/120 LIQB1 vs 4/120 1D text), checks Lean L9/L10 zero-sorry theorems + Horizon H66 44-PD seL4 (201 WaiosProofs), and evaluates LUT6 edge neural classification alongside SCBI-F1..SCBI-F8.',
     cmd: `git clone https://github.com/openIE-dev/universal-coding-basis.git
 cd universal-coding-basis && git checkout 3514d91
 lake build
@@ -749,22 +760,26 @@ python3 scripts/sensory-channels/run_channel_survey_and_intent_prototype.py --ve
     id: 'computational-raid-liquid-silicon',
     extraAnchors: ['computational-raid', 'liquid-raid', 'kit-28'],
     group: 'derivation-ucb',
-    name: 'Kit #28 · Study #38 Computational RAID for Liquid Silicon (Live 3-Vendor M3 Ultra + AMD Zen 5 + Intel i9-13900H Digests, K=4,N=8 LCC & Clean-Room Check)',
+    name: 'Kit #28 · Study #38 Computational RAID for Liquid Silicon (Live 3-Vendor M3 Ultra + AMD Zen 5 + Intel i9-13900H Digests, Freivalds Fp61, LCC K=4,N=8, 10/10 Targets & Clean-Room Check)',
     substrate: 'cpu',
     evidence: 'reported_j · est_j · unmetered · v2.3.0 @ 3514d91 · 3 Live Vendors · 100% of 28 Pairs Healed',
     repo: 'https://github.com/openIE-dev/universal-coding-basis',
     paper: '/papers/computational-raid-liquid-silicon/',
     sheet: '/sourcesheets/liquid-silicon/',
+    tutorial: '/tutorials/?lab=lab-25-ucb-v2-3-sensory-bci-raid-h66',
+    tutorialLabel: 'Interactive Lab #25 →',
     dataLinks: [
       { label: 'Study #38 Computational RAID Paper →', href: '/papers/computational-raid-liquid-silicon/' },
+      { label: 'computational-raid-conformance.json ↗', href: '/data/computational-raid-conformance.json' },
       { label: 'liquid-raid/manifest.json ↗', href: '/data/liquid-raid/manifest.json' },
-      { label: 'ucb/computational-raid-conformance.json ↗', href: '/data/ucb/computational-raid-conformance.json' },
+      { label: 'liquid-silicon-9-targets.jsonl ↗', href: '/data/liquid-silicon-9-targets.jsonl' },
     ],
     plainSummary:
-      'Reproduces Study #38 (/papers/computational-raid-liquid-silicon/) and ucb-silicon::raid in UCB v2.3.0 (@ 3514d91): executes deterministic W1-W4 workloads across Apple M3 Ultra (macmon IOReport reported_j), AMD Ryzen AI Max+ 395 (powercap RAPL reported_j), and Intel Core i9-13900H (powercap RAPL reported_j) for 100% bit-exact SHA-256/BLAKE3 consensus, runs 7x 10,000-trial suites (Mersenne p = 2^61 - 1 secret-seed Freivalds catching fixed-vector Huang-Abraham nullspace forgery, K=4,N=8 LCC healing all 28 two-fault pairs, Carnot cryo cooling pricing, sub-Landauer meter-bug refusal), and runs Clean-Room verification.',
+      'Reproduces Study #38 (/papers/computational-raid-liquid-silicon/) and #![no_std] ucb-silicon::raid in UCB v2.3.0 (@ 3514d91): executes deterministic W1-W4 workloads across Apple M3 Ultra (macmon IOReport reported_j), AMD Ryzen AI Max+ 395 (powercap RAPL reported_j), and Intel Core i9-13900H (powercap RAPL reported_j) for 100% bit-exact SHA-256/BLAKE3 consensus, runs 7x 10,000-trial suites (Mersenne p = 2^61 - 1 secret-seed Freivalds catching fixed-vector Huang-Abraham nullspace forgery, K=4,N=8 LCC healing all 28 two-fault pairs, Carnot cryo cooling pricing, sub-Landauer meter-bug refusal, 10/10 zero-bit Liquid Silicon targets), and runs Clean-Room verification (/data/computational-raid-conformance.json SHA-256 766253fe…).',
     cmd: `git clone https://github.com/openIE-dev/universal-coding-basis.git
 cd universal-coding-basis && git checkout 3514d91
-cargo test -p ucb-silicon --release
+cargo test --workspace
+cargo run -p ucb-cli -- verify
 python3 scripts/liquid-raid/run_computational_raid_experiments.py --verify-replay`,
   },
 ];
@@ -775,13 +790,13 @@ const ISSUE_URL =
 
 <Layout
   title={`Independent External Replication & Falsification Portal (${canonicalCounters.catalog.replication_kits} Kits · ${KITS.length} Harnesses · ${canonicalCounters.catalog.study_works_total} Works)`}
-  description={`Run Open Interface Engineering's ${canonicalCounters.catalog.replication_kits} canonical Apache-2.0 replication kits across ${KITS.length} runnable harness entries (Kits #1–#${canonicalCounters.catalog.replication_kits} covering ${canonicalCounters.catalog.study_works_total} study works across UCB v${canonicalCounters.ucb.version}, Computational RAID, Sensory Channel Collapse, Liquid Language Lambda* & LIQB1, candidate L*_phi, Three-Body Solution, FormJEPA, Liquid Silicon, and core RCE suites).`}
+  description={`Run Open Interface Engineering's ${canonicalCounters.catalog.replication_kits} canonical Apache-2.0 replication kits across ${KITS.length} runnable harness entries (Kits #1–#${canonicalCounters.catalog.replication_kits} covering ${canonicalCounters.catalog.study_works_total} study works across UCB v${canonicalCounters.ucb.version}, Computational RAID, Sensory Channel Collapse & BCI Intent, Liquid Language Lambda* & LIQB1, candidate L*_phi, Three-Body Solution, FormJEPA, Liquid Silicon, Horizon H66, and core RCE suites) in one command on any laptop, Linux server, NVIDIA Jetson, Qualcomm QCM6490, Alif DK-E7, or AMD Kria KV260.`}
 >
   <section class="page-aurora max-w-6xl mx-auto px-6 md:px-12 pt-20 pb-28 md:pt-28 md:pb-36">
     <!-- Top Epistemic Badge Strip -->
     <div class="flex flex-wrap items-center gap-2.5 mb-6">
       <span class="font-mono text-[10.5px] tracking-[0.14em] uppercase px-3 py-1 rounded-full bg-brand-amber text-[#090b10] font-bold">
-        Open Science · Apache-2.0 Harnesses · {canonicalCounters.catalog.replication_kits} Kit Tracks ({KITS.length} Entries)
+        Open Science · Apache-2.0 Harnesses · {canonicalCounters.catalog.replication_kits} Kit Tracks ({KITS.length} Harnesses · 38/38 Routes Covered)
       </span>
       <span class="font-mono text-[11px] px-3 py-1 rounded-full border border-emerald-400/45 bg-emerald-500/12 text-emerald-300">
         Current Status: Signed Provenance · Self-Checked (0 External Lab Reviews Yet)
@@ -814,7 +829,7 @@ const ISSUE_URL =
             Step 1 · Clone &amp; Check SHA-256
           </div>
           <p class="font-body text-sm text-brand-slate leading-[1.8] m-0">
-            Verify raw telemetry logs, <code class="text-brand-cyan">/data/liquid-language/manifest.json</code>, <code class="text-brand-cyan">/data/lstar/manifest.json</code>, and scripts against <code class="text-brand-cyan">CHECKSUMS.sha256</code> on any Mac or Linux laptop in under 30 seconds.
+            Verify raw telemetry logs, <code class="text-brand-cyan">/data/ucb-v2-3-manifest.json</code>, <code class="text-brand-cyan">/data/liquid-raid/manifest.json</code>, <code class="text-brand-cyan">/data/sensory-channels/manifest.json</code>, <code class="text-brand-cyan">/data/liquid-language/manifest.json</code>, and scripts against <code class="text-brand-cyan">CHECKSUMS.sha256</code> on any Mac or Linux laptop in under 30 seconds.
           </p>
         </div>
         <div class="pt-5 border-t border-brand-amber/35">
@@ -879,10 +894,10 @@ const ISSUE_URL =
           🧭 Standards Bridge →
         </a>
         <a
-          href="/tutorials/?lab=lab-24-liquid-language-liqb1-ncl"
+          href="/tutorials/?lab=lab-25-ucb-v2-3-sensory-bci-raid-h66"
           class="gw-hide-in-plain min-h-[44px] inline-flex items-center gap-2 px-4 py-3 rounded-full border border-emerald-400/45 text-emerald-300 font-mono text-xs no-underline hover:bg-emerald-500/10 transition-colors"
         >
-          🎓 Try Guided Labs #1–#24 →
+          🎓 Try Guided Labs #1–#25 →
         </a>
         <a
           href="https://blog.openie.dev/verification/"
@@ -895,7 +910,7 @@ const ISSUE_URL =
       </div>
     </div>
 
-    <!-- Interactive Substrate Filter + {KITS.length} Standalone Apache-2.0 Kits -->
+    <!-- Interactive Substrate Filter + 27 Standalone Apache-2.0 Kits -->
     <div class="mt-20 md:mt-28">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
         <div>
@@ -909,7 +924,7 @@ const ISSUE_URL =
 
         <div class="flex flex-wrap gap-2" role="group" aria-label="Filter replication kits by hardware">
           <button type="button" data-rep-filter="all" aria-pressed="true" class="rep-filter-btn min-h-[44px] px-3.5 py-2 rounded-full font-mono text-xs border border-brand-amber bg-brand-amber text-[#090b10] font-bold cursor-pointer">
-            All {KITS.length} Kits
+            All 27 Kits
           </button>
           <button type="button" data-rep-filter="cpu" aria-pressed="false" class="rep-filter-btn min-h-[44px] px-3.5 py-2 rounded-full font-mono text-xs border border-brand-border text-brand-slate hover:text-brand-white cursor-pointer">
             Laptop / CPU Only

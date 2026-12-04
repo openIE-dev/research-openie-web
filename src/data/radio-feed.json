@@ -5,7 +5,7 @@
   "site_url": "https://research.openie.dev/radio/",
   "rss_url": "https://research.openie.dev/radio/rss.xml",
   "audio_spec": "44.1 kHz · 128 kbps Stereo AAC (-16 LUFS) · ElevenLabs eleven_v4 Studio Ensemble",
-  "generated_at_utc": "2026-12-03T06:05:00Z",
+  "generated_at_utc": "2026-12-03T17:35:00Z",
   "rotation_epoch_unix": 1763856000,
   "autonomous_cadence": "Every 6 hours (systemd --user openie-research-radio.timer + cron flock)",
   "ai_disclosure": "AI Persona & Synthetic Narration Disclosure (EU AI Act Art. 50 / GB 45438-2025): All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists (Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices (with multicultural neural fallback, WAI1/Perth-attested) and grounded strictly in verified Open Interface Engineering artifacts, deterministic pilot receipts, and live open-access literature feeds.",
@@ -239,10 +239,622 @@
       ]
     }
   },
-  "episode_count": 30,
-  "total_duration_sec": 15094.4,
-  "total_duration_human": "4h 11m 34s",
+  "episode_count": 31,
+  "total_duration_sec": 16355.6,
+  "total_duration_human": "4h 32m 36s",
   "episodes": [
+    {
+      "id": "ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42",
+      "number": 31,
+      "title": "Liquid Language & Sensory BCI Intent, Computational RAID Across Heterogeneous Silicon, UCB v2.3.0 (27 Crates & 366 Grammars), Horizon H66 & JouleDB v0.42",
+      "subtitle": "Priya, Nia, and Devon unpack Study #36 (Liquid Language Lambda*(T, epsilon, O), 37/37 Crossref/Handle DOIs, 64 B LIQB1 wire frames, clockless dual-rail NCL TH22 SystemVerilog) and Study #37 (86.3% sensory channel collapse, 7x4 28-cell biophysical input atlas, Referent Triangle 120/120 vs 4/120, UCB v2.3.0 @sense 32/32 & 8/8 ERN veto), audit Study #38's Computational RAID across Apple ARM64, AMD Zen 5 & Intel x86_64 (resolve_bft_quorum_5, LCC K=4/N=8, secret-seed Freivalds Fp61 catching ABFT bypasses across CRAID-F0..F6, 10/10 zero-bit Liquid Silicon targets, ucb-treesitter 27th crate linking 6 C tree-sitter 0.26 CST grammars & 690 productions alongside 366 measured and 411 census grammars), and tour Horizon H66 (@ 5b0bbc2), JouleDB v0.42.0, Commons Scholar v96, MathGround v85.0.0 (524 MCP), Wateringhole v0.94.0, Ferrum v70.0.0 & waibrowser v64.0.0",
+      "summary": "Priya, Nia, and Devon conduct a three-voice Wave-17 audit across Study #36 (/papers/liquid-language/), Study #37 (/papers/sensory-channel-collapse-bci-intent/), Study #38 (/papers/computational-raid-liquid-silicon/), Universal Coding Basis v2.3.0 (/papers/universal-coding-basis/, @ 3514d91), Horizon H66 (@ 5b0bbc2), and the OpenIE ecosystem spine: (1) Stopping Sensory Channel Collapse with Liquid Language & the 28-Cell Biophysical Input Atlas — why serializing 3D gaze, pointing deixis, continuous sEMG grip impedance, cortical ECoG/MEA spike trains, and sub-150 ms neural error potentials through a 1D text/word bottleneck discards 86.3% mean channel capacity across 9 flagship BCI systems (72.5%–98.1% loss) and causes 11/32 invariant collisions under BPE + int8 cosine; how Study #36 derives the partition-invariant 5-axis Liquid Language formula Lambda*(T, epsilon, O) over (@root, @flux, @epist, @tempo, @joule) verified in Lean 4 (L1–L8), anchored across 37/37 live Crossref/Handle DOI witness works, lowered into the 64-byte LIQB1 binary wire format (0/32 collisions, reversible XOR exploration), and synthesized into clockless dual-rail Null Convention Logic (NCL TH22) SystemVerilog silicon; and how Study #37 derives the complete 7x4 (28-cell) biophysical input atlas across 7 physical energy/field carriers and 4 causal transduction depths, proves the Referent Triangle theorem I = Phi(c_sense, o in S_t, G_t) (120/120 multi-channel LIQB1 trials vs 4/120 1D text), and ships UCB v2.3.0's @sense tier (32/32 Referent Triangle passes vs 0/32 1D word baseline, 8/8 biological ERN error-potential vetoes blocking premature solidification, strict Option<JouleEnvelope> @joule runtime separation across 8/8 meter-optional bit-exact replays, and 4 bijective .liq examples); (2) Computational RAID & UCB v2.3.0 (@ 3514d91, 27 Crates) — replacing static 5-way Byzantine replication and peak-TOPS marketing moats with capability-sandboxed Computational RAID across owned heterogeneous silicon (Apple M3 Ultra ARM64, AMD Ryzen AI Max+ 395 Zen 5, and Intel Core i9-13900H x86_64 emitting 100% identical SHA-256 and BLAKE3 digests while energy winners flip 4.4x–6.0x), escalating BFT quorums (resolve_bft_quorum_5 healing 2 faults and cutting Always-5 energy up to 72.89%), Lagrange Coded Computing (LCC K=4/N=8 healing all 28 two-fault pairs), secret-seed Freivalds Fp61 O(n^2) matrix verification catching 10,000/10,000 adversarial nullspace-forged matrices that fool fixed-checksum ABFT across CRAID-F0..CRAID-F6 (10,000 trials each, 1.0057x energy), 10/10 zero-bit-drift Liquid Silicon targets, Carnot 750 pJ ambient-priced cryo modeling fenced strictly in est_j (est_j != reported_j != measured_j != unmetered), and ucb-treesitter (27th #![no_std] crate) linking 6 real C tree-sitter 0.26 CST grammars (rust, python, c, javascript, go, bash: 690 concrete named productions at 100% coverage) alongside 366 measured grammars (0 SemanticGenerator residuals) and 411 census grammars while keeping 131 census v1 retired as a headline; and (3) Horizon H66 (@ 5b0bbc2) & Wave-17 Spine — 44-PD seL4 O(1) EpochMux, 64-slot VirtIO TX reclaim, 7-board ARMv8-EL2/RISC-V64 boot parity, 5-cipher Sovereign CryptoProfile (SM3/SM4, CNSA 2.0, KpqC, EU CRA), DICE/PUF EAT, 36L Qwen3 MMR, and 201 WaiosProofs theorems; JouleDB v0.42.0 (140 MCP tools, 83-format CAS, DynamicPGM 736.34x, JMDL zero-scan CDC DBSP 10,045.9x lower write amp, 270.4 ms SF=1 & 1.21x SF=10 TPC-H, 23,206 TPS PG18.7 sweep); Commons Scholar v96 (80 MCP, 55 discovery / 36 OA langs, /liquid observatory, 478/478 CDP); MathGround v85.0.0 (Phase LXXX HMI 10.9, 524 MCP, 1,080 pillars, 368 waves, 84 gates, 585 6-kernel Lean proofs); Wateringhole v0.94.0 (233 tools, 216 MCP, 108 apps, 103 OpenAPI); Ferrum v70.0.0 (572 MCP); waibrowser v64.0.0 (68/68 postures); PSCI Wave 12; post-binary v1.8.0; the 15-language corpus (353 full / 518 localized); Guided Lab #25; and Replication Kit #27.",
+      "studies": [
+        "liquid-language",
+        "sensory-channel-collapse-bci-intent",
+        "computational-raid-liquid-silicon",
+        "universal-coding-basis",
+        "liquid-silicon",
+        "ideal-language-derivation",
+        "rce"
+      ],
+      "topic_tags": [
+        "study36-liquid-language-liqb1-ncl-th22",
+        "study37-sensory-channel-collapse-28cell-bci-ern",
+        "study38-computational-raid-freivalds-lcc-bft",
+        "ucb-v2-3-27-crates-treesitter-cst-366-grammars",
+        "horizon-h66-44pd-sel4-5cipher-201-proofs",
+        "jouledb-v042-83cas-jmdl-dbsp-270ms-tpch",
+        "scholar-v96-mathground-v85-524mcp-ferrum-v70"
+      ],
+      "panel": [
+        "Priya",
+        "Nia",
+        "Devon"
+      ],
+      "panel_profiles": [
+        {
+          "name": "Priya",
+          "group": "host",
+          "title": "Science Documentary Host · South Asian English",
+          "voice_id": "QCzL5yD6UcwZgNMhRj6G",
+          "fallback_voice": "en-IN-NeerjaNeural",
+          "color": "#34D399",
+          "pan": [
+            0.98,
+            0.98
+          ]
+        },
+        {
+          "name": "Nia",
+          "group": "skeptic",
+          "title": "Empirical Auditor · African American English",
+          "voice_id": "GbDIo39THauInuigCmPM",
+          "fallback_voice": "en-US-JennyNeural",
+          "color": "#F97316",
+          "pan": [
+            1.04,
+            0.9
+          ]
+        },
+        {
+          "name": "Devon",
+          "group": "specialist",
+          "title": "Systems & Compiler Architect · African American English",
+          "voice_id": "CMUEYyUNA4TrldQy4HLM",
+          "fallback_voice": "en-US-GuyNeural",
+          "color": "#6366F1",
+          "pan": [
+            0.9,
+            1.04
+          ]
+        }
+      ],
+      "tts_engines": [
+        "macos-neural:Allison-Enhanced",
+        "macos-neural:Rishi-en-IN",
+        "macos-neural:Tara-en-IN"
+      ],
+      "published_utc": "2026-12-03T17:30:00Z",
+      "duration_sec": 1261.2,
+      "duration_human": "21:01",
+      "byte_length": 20241262,
+      "opus_url": "/media/radio/opus/ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42.opus",
+      "opus_byte_length": 3930338,
+      "audio_url": "/media/radio/en/ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42.m4a",
+      "captions_url": "/media/radio/vtt/ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42.vtt",
+      "transcript_url": "/transcripts/ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42/",
+      "turn_count": 21,
+      "card_count": 12,
+      "ai_disclosure": "AI Persona Disclosure: All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists (Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices (with multicultural neural fallback) and grounded strictly in verified Open Interface Engineering artifacts, deterministic pilot receipts, and live open-access literature feeds.",
+      "provenance_badge": "Signed Provenance · Self-Checked",
+      "experiment_commit": "openIE-dev/universal-coding-basis@3514d91",
+      "desk": "Foundations, Liquid Silicon & Systems Spine Desk",
+      "desk_domain": "research.openie.dev",
+      "desks": [
+        "research.openie.dev",
+        "compute.openie.dev",
+        "stack.openie.dev",
+        "cleanroom.openie.dev",
+        "scholar.askdavidc.ai"
+      ],
+      "hosts": [
+        "Priya",
+        "Nia",
+        "Devon"
+      ],
+      "duration_s": 1261.2,
+      "commons_citation_url": "https://scholar.askdavidc.ai/liquid",
+      "citations": [
+        {
+          "id": "ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42-card-00-0",
+          "at_sec": 4.83,
+          "end_sec": 81.571,
+          "turn_index": 0,
+          "speaker": "Priya",
+          "kind": "study",
+          "badge": "EPISODE 31 · WAVE 17",
+          "title": "Liquid Language (LIQB1), 28-Cell Sensory BCI Atlas, Computational RAID & UCB v2.3.0 (27 Crates)",
+          "detail": "Studies #36, #37 & #38, UCB v2.3.0 @ 3514d91, Horizon H66 @ 5b0bbc2, JouleDB v0.42.0 & MathGround v85.0.0.",
+          "href": "/papers/liquid-language/"
+        },
+        {
+          "id": "ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42-card-01-0",
+          "at_sec": 84.341,
+          "end_sec": 159.753,
+          "turn_index": 1,
+          "speaker": "Devon",
+          "kind": "falsifier",
+          "badge": "86.3% CAPACITY LOSS · 11/32 BPE COLLISIONS",
+          "title": "Sensory Channel Collapse Across 9 Flagship BCI-to-Text & BPE Histogram Pipelines",
+          "detail": "72.5%–98.1% capacity discarded by 1D text bottlenecks; 4.625x–7.375x wire inflation vs 64-byte LIQB1.",
+          "href": "/papers/sensory-channel-collapse-bci-intent/"
+        },
+        {
+          "id": "ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42-card-03-0",
+          "at_sec": 189.691,
+          "end_sec": 285.41,
+          "turn_index": 3,
+          "speaker": "Devon",
+          "kind": "study",
+          "badge": "STUDY #36 · 37/37 DOIs · 64 B LIQB1 · NCL TH22",
+          "title": "Derived Liquid Language Formula Lambda*(T, epsilon, O) & Clockless Dual-Rail Silicon",
+          "detail": "Lean 4 partition invariance (L1–L8), 0/32 invariant collisions, reversible XOR exploration & SystemVerilog NCL TH22 ALU.",
+          "href": "/papers/liquid-language/"
+        },
+        {
+          "id": "ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42-card-05-0",
+          "at_sec": 313.577,
+          "end_sec": 409.403,
+          "turn_index": 5,
+          "speaker": "Devon",
+          "kind": "study",
+          "badge": "STUDY #37 · 7x4 = 28-CELL ATLAS · 120/120 PASS",
+          "title": "Biophysical Input Atlas & Referent Triangle Theorem (100.0% LIQB1 vs 3.33% 1D Text)",
+          "detail": "7 physical carriers x 4 causal transduction depths; interactive simulator live at /living/liquid-channels/.",
+          "href": "/papers/sensory-channel-collapse-bci-intent/"
+        },
+        {
+          "id": "ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42-card-07-0",
+          "at_sec": 435.735,
+          "end_sec": 520.207,
+          "turn_index": 7,
+          "speaker": "Devon",
+          "kind": "receipt",
+          "badge": "UCB v2.3.0 @sense · 32/32 TRIANGLE · 8/8 ERN VETO",
+          "title": "Bijective 64 B .liq Scores, Sub-150 ms Neural Veto & Option<JouleEnvelope> Separation",
+          "detail": "32/32 Referent Triangle vs 0/32 1D word baseline; 8/8 ERN conflict vetoes block premature solidification; 4 .liq examples.",
+          "href": "/data/ucb/liquid-sensory-channels-conformance.json"
+        },
+        {
+          "id": "ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42-card-09-0",
+          "at_sec": 551.248,
+          "end_sec": 658.259,
+          "turn_index": 9,
+          "speaker": "Devon",
+          "kind": "study",
+          "badge": "STUDY #38 · 3-VENDOR BIT-EXACT · 10/10 TARGETS",
+          "title": "Computational RAID Across Apple ARM64, AMD Zen 5 & Intel x86_64 (0-Bit Drift)",
+          "detail": "100% identical SHA-256/BLAKE3 across 3 chipmakers with 4.4x–6.0x workload energy flips; 10/10 Liquid Silicon targets.",
+          "href": "/papers/computational-raid-liquid-silicon/"
+        },
+        {
+          "id": "ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42-card-11-0",
+          "at_sec": 687.467,
+          "end_sec": 796.835,
+          "turn_index": 11,
+          "speaker": "Devon",
+          "kind": "falsifier",
+          "badge": "CRAID-F0..F6 · 10,000 TRIALS · FREIVALDS Fp61",
+          "title": "resolve_bft_quorum_5 (Heals 2) · LCC K=4/N=8 (28/28 Pairs) · 10,000/10,000 ABFT Bypass Kills",
+          "detail": "LP striping 102 ms -> 10 ms (45.02% joules saved); 750 pJ Carnot cryo kept strictly est_j != reported_j != measured_j.",
+          "href": "/data/ucb/computational-raid-conformance.json"
+        },
+        {
+          "id": "ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42-card-13-0",
+          "at_sec": 827.801,
+          "end_sec": 910.619,
+          "turn_index": 13,
+          "speaker": "Devon",
+          "kind": "receipt",
+          "badge": "UCB v2.3.0 @ 3514d91 · 27 CRATES · 690/690 CST",
+          "title": "ucb-treesitter (6 Linked C tree-sitter 0.26 Grammars) · 366 Measured & 411 Census Grammars",
+          "detail": "100% coverage across 690 concrete named productions (Rust, Python, C, JS, Go, Bash); 0 SemanticGenerator residuals; 131 retired.",
+          "href": "/data/treesitter-cst-conformance.json"
+        },
+        {
+          "id": "ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42-card-15-0",
+          "at_sec": 939.245,
+          "end_sec": 1002.827,
+          "turn_index": 15,
+          "speaker": "Devon",
+          "kind": "receipt",
+          "badge": "HORIZON H66 @ 5b0bbc2 · 44-PD seL4 · 201 PROOFS",
+          "title": "O(1) EpochMux · 64-Slot VirtIO TX · 7-Board ARMv8-EL2/RISC-V64 · 5-Cipher Sovereign Crypto",
+          "detail": "SM3/SM4, CNSA 2.0, KpqC & EU CRA profiles + DICE/PUF EAT attestation + 36L Qwen3 MMR + 201 WaiosProofs theorems.",
+          "href": "/papers/liquid-silicon/"
+        },
+        {
+          "id": "ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42-card-17-0",
+          "at_sec": 1022.559,
+          "end_sec": 1106.246,
+          "turn_index": 17,
+          "speaker": "Devon",
+          "kind": "receipt",
+          "badge": "JOULEDB v0.42.0 · SCHOLAR v96 (/liquid · 478/478 CDP)",
+          "title": "140 MCP · 83-Format CAS · DynamicPGM 736.34x · JMDL DBSP 10,045.9x · 270.4 ms SF=1 · 23,206 TPS",
+          "detail": "1.21x SF=10 TPC-H & PG18.7 sweep; Commons Scholar v96 ships 80 MCP tools across 55 discovery / 36 OA languages.",
+          "href": "/papers/rce/"
+        },
+        {
+          "id": "ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42-card-19-0",
+          "at_sec": 1132.003,
+          "end_sec": 1201.861,
+          "turn_index": 19,
+          "speaker": "Devon",
+          "kind": "receipt",
+          "badge": "MATHGROUND v85 (524 MCP) · FERRUM v70 (572 MCP)",
+          "title": "Phase LXXX HMI 10.9 · 1,080 Pillars · 585 Lean Proofs · Wateringhole v0.94 · waibrowser v64 (68/68)",
+          "detail": "Wateringhole v0.94.0 (233 tools, 216 MCP, 108 apps, 103 OpenAPI), PSCI Wave 12 & post-binary v1.8.0.",
+          "href": "/data/"
+        },
+        {
+          "id": "ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42-card-20-0",
+          "at_sec": 1204.631,
+          "end_sec": 1259.244,
+          "turn_index": 20,
+          "speaker": "Priya",
+          "kind": "study",
+          "badge": "15 LANGS (353 FULL / 518 LOCALIZED) · LAB #25 · KIT #27",
+          "title": "Replay Studies #36, #37 & #38, Guided Lab #25 & Replication Kit #27 on research.openie.dev",
+          "detail": "Strict meter orthogonality (measured_j != reported_j != est_j != unmetered) across all Wave-17 receipts.",
+          "href": "/papers/computational-raid-liquid-silicon/"
+        }
+      ],
+      "turns": [
+        {
+          "turn_index": 0,
+          "speaker": "Priya",
+          "role": "Science Documentary Host · South Asian English",
+          "group": "host",
+          "color": "#34D399",
+          "start_sec": 1.83,
+          "end_sec": 81.571,
+          "text": "Welcome back to OpenIE Research Radio! I am Priya, joined at the Foundations, Liquid Silicon, and Systems Spine Desk by empirical auditor Nia and systems and compiler architect Devon for Episode thirty-one, voiced via our AI-synthesized studio ensemble. Today we are unpacking Wave seventeen—a three-part leap from human and neural sensing all the way down to clockless dual-rail logic, heterogeneous multi-vendor compute pools, and formal microkernel proofs! In Segment one, we audit Study thirty-six at /papers/liquid-language/ and Study thirty-seven at /papers/sensory-channel-collapse-bci-intent/. In Segment two, we examine Study thirty-eight—Computational RAID for Liquid Silicon at /papers/computational-raid-liquid-silicon/—and Universal Coding Basis v2.3.0 at commit 3514d91 across 27 no_std crates and 366 measured grammars. And in Segment three, we tour Horizon H66 at commit 5b0bbc2, JouleDB v0.42.0, Commons Scholar v96, MathGround v85.0.0, Wateringhole v0.94.0, Ferrum v70.0.0, waibrowser v64.0.0, PSCI Wave 12, and post-binary v1.8.0! Devon, start us with the core human problem: what is sensory channel collapse?"
+        },
+        {
+          "turn_index": 1,
+          "speaker": "Devon",
+          "role": "Systems & Compiler Architect · African American English",
+          "group": "specialist",
+          "color": "#6366F1",
+          "start_sec": 81.841,
+          "end_sec": 159.753,
+          "text": "Picture what happens every time a person reaches toward a workbench, glances at an instrument, adjusts grip stiffness, or uses a brain-computer interface, Priya! Modern neuromotor wristbands, subdural speech ECoG arrays, intracortical microelectrode decoders, and optically pumped MEG spellers sample extraordinary multi-dimensional physiology—three-dimensional gaze and pointing rays, continuous motor-unit spike trains, and sub-150-millisecond frontocentral error potentials—only to funnel all of it through a one-dimensional character string! In Study thirty-seven, auditing nine flagship BCI-to-text systems reveals that serializing physiology into keyboard characters throws away between 72.5 percent and 98.1 percent of measured channel capacity—an 86.3 percent mean capacity loss that we call sensory channel collapse! Worse still, Study thirty-six shows that feeding 1D text through Byte Pair Encoding subword histograms and int8 cosine vectors causes 11 out of 32 false collisions on critical physical invariant pairs and inflates wire size 4.625x to 7.375x!"
+        },
+        {
+          "turn_index": 2,
+          "speaker": "Nia",
+          "role": "Empirical Auditor · African American English",
+          "group": "skeptic",
+          "color": "#F97316",
+          "start_sec": 159.943,
+          "end_sec": 186.621,
+          "text": "Hold our feet to the methodological fire right away, Devon! In Episodes twenty-nine and thirty, we retired the 131 census v1 construct count as a headline because finite enumerations measure editorial cutoffs rather than physical necessity. When Study thirty-six synthesizes global linguistics, paraconsistent logic, and asynchronous hardware into Liquid Language, how did you avoid inventing an arbitrary list of seven or eight traditions?"
+        },
+        {
+          "turn_index": 3,
+          "speaker": "Devon",
+          "role": "Systems & Compiler Architect · African American English",
+          "group": "specialist",
+          "color": "#6366F1",
+          "start_sec": 186.891,
+          "end_sec": 285.41,
+          "text": "By deriving the channel basis from a thermodynamic variational formula, Lambda-star of T, epsilon, and O, and proving taxonomic partition invariance in Lean 4.36.0! Instead of counting named academic schools, Lambda-star minimizes irreversible Landauer bit erasure k_B T ln 2 prior to readout, subject to bitplane precision epsilon and zero conditional entropy across invariant structure, continuous magnitude, epistemic polarity, causal ordering, and energy accounting. Whether an editor partitions our open witness registry—verified across 37 out of 37 live Crossref and Handle DOIs in /data/liquid-language/manifest.json—into three broad families or thirty-seven individual studies, Lean theorems L1 through L8 prove the derived basis is bit-for-bit identical: five irreducible axes—@root, @flux, @epist, @tempo, and @joule—where dropping any axis breaks injectivity! Lowered into our 64-byte LIQB1 binary wire format, false collisions drop from 11 of 32 down to 0 of 32, exploratory binding uses reversible zero-erasure XOR gates, and synthesizable clockless dual-rail Null Convention Logic—NCL TH22 hysteresis gates in SystemVerilog—eliminates global clock trees so 2.871 zeptojoules per bit at 300 Kelvin is paid solely at verified C(z) = 1 crystallization!"
+        },
+        {
+          "turn_index": 4,
+          "speaker": "Priya",
+          "role": "Science Documentary Host · South Asian English",
+          "group": "host",
+          "color": "#34D399",
+          "start_sec": 285.68,
+          "end_sec": 310.707,
+          "text": "Zero collisions across all 32 critical invariant pairs inside a fixed 64-byte frame, backed by 37 out of 37 live verified DOIs! Now connect that five-axis wire frame to Study thirty-seven at /papers/sensory-channel-collapse-bci-intent/. Rather than cataloging sensors one gadget at a time, how does Study thirty-seven map the entire physical space of organism-to-silicon input—and what is the Referent Triangle theorem?"
+        },
+        {
+          "turn_index": 5,
+          "speaker": "Devon",
+          "role": "Systems & Compiler Architect · African American English",
+          "group": "specialist",
+          "color": "#6366F1",
+          "start_sec": 310.977,
+          "end_sec": 409.403,
+          "text": "Physics gives us an exhaustive coordinate grid! Every signal crossing from a living organism into silicon must ride one of seven physical energy or field carriers—mechanical and deictic kinematics, acoustic and vibrational waves, optical and photonic radiation, somatic bioelectric surface potentials like wrist sEMG, neural electrophysiological fields like ECoG and microelectrode spikes, magnetic and quantum-spin fields like OPM-MEG, or chemical and metabolic concentrations—sampled across four causal transduction depths from central neural intent down to environmental contact! Crossing seven carriers by four depths yields our complete 7-by-4, 28-cell Biophysical Input Atlas in /data/sensory-channels/theoretical-input-channel-atlas.json! On top of that atlas, the Referent Triangle theorem proves that human intent I equals Phi of c_sense, target object o in shared scene S_t, and pragmatic common ground G_t. If you are thirsty and point at a closed cupboard, a bare 1D noun either says cupboard and misses the cup inside, or says cup and forgets the closed door—whereas binding deictic ray, scene graph, and goal resolves deterministically to Retrieve(ceramic_cup, via=Open(cupboard)), passing 120 out of 120 multi-channel LIQB1 intent trials at 100.0 percent versus just 4 out of 120—3.33 percent—for 1D text!"
+        },
+        {
+          "turn_index": 6,
+          "speaker": "Nia",
+          "role": "Empirical Auditor · African American English",
+          "group": "skeptic",
+          "color": "#F97316",
+          "start_sec": 409.593,
+          "end_sec": 432.965,
+          "text": "Let us inspect the exact Rust conformance receipt in Universal Coding Basis v2.3.0 at commit 3514d91! You shipped the new @sense tier across four canonical .liq examples, tested sub-150-millisecond biological ERN error vetoes, and enforced a strict rule that @joule energy metadata must stay optional at runtime. What did the test harness record?"
+        },
+        {
+          "turn_index": 7,
+          "speaker": "Devon",
+          "role": "Systems & Compiler Architect · African American English",
+          "group": "specialist",
+          "color": "#6366F1",
+          "start_sec": 433.235,
+          "end_sec": 520.207,
+          "text": "Every check in /data/ucb/liquid-sensory-channels-conformance.json passed with zero exceptions! Across 32 conformance trials exercising all seven physical carriers, UCB v2.3.0's @sense tier scored 32 out of 32 exact Referent Triangle passes versus 0 out of 32 for the 1D word baseline—including 8 of 8 container-deixis trials and 8 of 8 zero-word twin-object spatial disambiguations! Even better, look at biological error vetoing: when a decoder misreads a reach, the human brain emits a frontocentral Error-Related Negativity—an ERN potential—within 80 to 150 milliseconds, hundreds of milliseconds before anyone can say the word stop! In 8 out of 8 ERN veto trials, mapping that neural spike onto LIQB1's paraconsistent refutation rail immediately blocked premature solid actuation! Simultaneously, making @joule strictly Option<JouleEnvelope> passed 8 out of 8 bit-exact meter-optional replays—proving an unmetered wheelchair or BCI controller never stalls for lack of a power shunt—and all four .liq scores, from cupboard deixis and BCI ERN veto to continuous sEMG grip and verify-first RAID GEMM, round-trip bijectively into 64 bytes!"
+        },
+        {
+          "turn_index": 8,
+          "speaker": "Priya",
+          "role": "Science Documentary Host · South Asian English",
+          "group": "host",
+          "color": "#34D399",
+          "start_sec": 520.477,
+          "end_sec": 548.178,
+          "text": "A biological ERN veto halting actuation in hardware before conscious speech even forms—that is interface engineering grounded in real neurobiology! Now let us step into Segment two: Study thirty-eight, Computational RAID for Liquid Silicon at /papers/computational-raid-liquid-silicon/, and the full 27-crate workspace in UCB v2.3.0! Why did we need Computational RAID instead of cloud moats, peak-TOPS spec sheets, or static five-way Byzantine replication?"
+        },
+        {
+          "turn_index": 9,
+          "speaker": "Devon",
+          "role": "Systems & Compiler Architect · African American English",
+          "group": "specialist",
+          "color": "#6366F1",
+          "start_sec": 548.448,
+          "end_sec": 658.259,
+          "text": "Because compute access is the product, and a moat is not! Across eight-point-three billion people, capability sits stranded inside laptops, workstations, and edge modules locked behind single-vendor software silos. Yet forty years of Single-System-Image kernels—from MOSIX, Sprite, Amoeba, and Plan 9 to Kerrighed and our own mac-ssi—teach a hard physical lesson: pretending separate machines share uniform RAM over LAN wires 14,124 times slower than Apple UltraFusion slowed a 66-gigabyte model from 40 tokens per second on one M3 Ultra down to 22 tokens per second across three Macs! Meanwhile, naive Byzantine replication burns 5.0x compute energy, and wrapping dense matrices in homomorphic encryption or zkML inflates prover energy ten-thousand-fold! Computational RAID schedules capability-sandboxed seL4 protection domains and WASI capsules over exact-integer morphisms where owner custody stays revocable at any instant. Across live multi-vendor runs on Apple M3 Ultra ARM64 via rootless macmon IOReport, AMD Ryzen AI Max Plus 395 Zen 5 via Linux RAPL and amdgpu, and Intel Core i9-13900H x86_64 via RAPL, all five benchmark workloads emit 100 percent identical SHA-256 and BLAKE3 digests while energy winners flip by 4.4x to 6.0x—and all 10 out of 10 Liquid Silicon hardware, FPGA, MCU, WASI, CMOS RTL, and SPICE targets hold zero-bit drift!"
+        },
+        {
+          "turn_index": 10,
+          "speaker": "Nia",
+          "role": "Empirical Auditor · African American English",
+          "group": "skeptic",
+          "color": "#F97316",
+          "start_sec": 658.449,
+          "end_sec": 684.597,
+          "text": "Now put the adversarial fault-injection numbers on the desk, Devon! You pre-registered seven falsifiers—CRAID-F0 through CRAID-F6—and ran 10,000 deterministic fault trials per hypothesis. What happens when an untrusted or radiation-upset worker crafts a nullspace matrix corruption specifically to fool classical Huang–Abraham ABFT checksums—and how do you price cryogenic baselines without mixing meter classes?"
+        },
+        {
+          "turn_index": 11,
+          "speaker": "Devon",
+          "role": "Systems & Compiler Architect · African American English",
+          "group": "specialist",
+          "color": "#6366F1",
+          "start_sec": 684.867,
+          "end_sec": 796.835,
+          "text": "Fixed-checksum ABFT gets bypassed 100 percent of the time by an adversary who knows the checksum vector—and our post-commit secret-seed Freivalds verifier over the 61-bit Mersenne prime field Fp61 catches 10,000 out of 10,000 forged matrices in O(n^2) time at just 1.0057x single-run energy at dimension 4096! Walk right down /data/ucb/computational-raid-conformance.json across CRAID-F0 through CRAID-F6: first, for branchy non-linear kernels, our ordered policy compiler sets parity_eligible to false and routes to escalating quorums—where resolve_bft_quorum_5 heals any two Byzantine faults and Compare-3 escalating to 3-of-5 saves 39.90 percent energy on homogeneous nodes and 72.89 percent when joule-sorted, missing 0 of 10,000 faults! Second, for linear algebra, Lagrange Coded Computing—LCC at K = 4, N = 8—heals all 28 two-fault worker pairs, while Reed–Solomon K = 8, N = 12 runs at 0.301x the energy of a five-way mirror! Third, capability-sized linear-programming striping collapses a 102-millisecond naive equal-split straggler bottleneck down to 10 milliseconds, saving 45.02 percent energy! And fourth, our 750-picojoule Carnot-weighted cryogenic figure stays strictly tagged est_j—never mixed with Linux RAPL or macmon reported_j or TI INA238 shunt measured_j, while sub-unity broken Landauer meters are rejected outright!"
+        },
+        {
+          "turn_index": 12,
+          "speaker": "Priya",
+          "role": "Science Documentary Host · South Asian English",
+          "group": "host",
+          "color": "#34D399",
+          "start_sec": 797.105,
+          "end_sec": 825.031,
+          "text": "Ten thousand out of ten thousand adversarial ABFT bypasses caught at barely half a percent energy overhead! And inside the same commit 3514d91, Universal Coding Basis v2.3.0 expands to 27 forbid-unsafe crates by shipping its twenty-seventh crate, ucb-treesitter! How does linking real C tree-sitter 0.26 Concrete Syntax Tree parsers raise the bar alongside 366 measured grammars and 411 census grammars?"
+        },
+        {
+          "turn_index": 13,
+          "speaker": "Devon",
+          "role": "Systems & Compiler Architect · African American English",
+          "group": "specialist",
+          "color": "#6366F1",
+          "start_sec": 825.301,
+          "end_sec": 910.619,
+          "text": "Earlier grammar audits read static JSON node inventories; critics could always ask whether live C parser tables emit concrete syntax nodes that escape static tables! So ucb-treesitter links six real C tree-sitter 0.26 Concrete Syntax Tree grammars—Rust, Python, C, JavaScript, Go, and Bash—directly against our classifier in /data/treesitter-cst-conformance.json! Across 1,370 raw JSON entries and 722 named entries including 32 supertypes, all 690 concrete named productions across those six compiled C grammars hit 10,000 basis points—100.0 percent deterministic coverage across Tier-1 lexicon, Tier-2 field-structural, and Tier-3 leaf-terminal rules! Zooming out across the full UCB v2.3.0 workspace at commit 3514d91, we now verify 366 measured grammars with zero SemanticGenerator catch-all residuals and 411 deduplicated Tree-sitter census grammars—while keeping 131 census v1 permanently retired as a headline, distinct from our 64 N64 BondWord(u32) compiler generators and candidate L*_phi!"
+        },
+        {
+          "turn_index": 14,
+          "speaker": "Nia",
+          "role": "Empirical Auditor · African American English",
+          "group": "skeptic",
+          "color": "#F97316",
+          "start_sec": 910.809,
+          "end_sec": 936.575,
+          "text": "That closes the loop between static grammar tables and live C CST parsing completely! Now let us pivot into Segment three: our Wave-17 operating-kernel and ecosystem spine! Start at the bare-metal microkernel foundation—Horizon H66 at commit 5b0bbc2. What landed across its 44 seL4 protection domains, multi-board boot parity, sovereign cryptography, and formal proofs?"
+        },
+        {
+          "turn_index": 15,
+          "speaker": "Devon",
+          "role": "Systems & Compiler Architect · African American English",
+          "group": "specialist",
+          "color": "#6366F1",
+          "start_sec": 936.845,
+          "end_sec": 1002.827,
+          "text": "Horizon H66 at commit 5b0bbc2 hardens every layer of the Hardware-Invariant Operating Substrate! First, the seL4 capability topology scales to 44 isolated Protection Domains driven by an O(1) constant-time EpochMux scheduler and deterministic 64-slot VirtIO TX ring reclamation with zero descriptor leaks. Second, bare-metal boot parity holds cleanly across seven ARMv8-EL2 and RISC-V 64-bit hardware and QEMU board targets! Third, Horizon H66 ships a five-cipher Sovereign CryptoProfile uniting SM3 and SM4, CNSA 2.0, Korean post-quantum KpqC, and European Cyber Resilience Act—EU CRA—profiles, anchored to hardware-rooted DICE and PUF Entity Attestation Tokens! And fourth, H66 integrates 36-layer Qwen3 MMR deterministic inference alongside 201 machine-checked WaiosProofs theorems!"
+        },
+        {
+          "turn_index": 16,
+          "speaker": "Priya",
+          "role": "Science Documentary Host · South Asian English",
+          "group": "host",
+          "color": "#34D399",
+          "start_sec": 1003.097,
+          "end_sec": 1019.789,
+          "text": "Two hundred and one machine-checked WaiosProofs theorems and seven-board ARMv8-EL2 and RISC-V64 boot parity! Move right up into data systems and planetary reference infrastructure: what milestones just shipped in JouleDB v0.42.0 and Commons Scholar v96?"
+        },
+        {
+          "turn_index": 17,
+          "speaker": "Devon",
+          "role": "Systems & Compiler Architect · African American English",
+          "group": "specialist",
+          "color": "#6366F1",
+          "start_sec": 1020.059,
+          "end_sec": 1106.246,
+          "text": "JouleDB v0.42.0 delivers huge gains in both analytical latency and streaming write endurance! Its Model Context Protocol surface reaches 140 MCP tools and its universal zero-parse Content-Addressed Storage expands to 83 native binary formats. In the storage and indexing engine, DynamicPGM learned piece-wise geometric indexes hit a 736.34x footprint-and-lookup advantage, while JMDL zero-scan Change Data Capture incremental DBSP cuts write amplification by 10,045.9x! On analytical and transactional benchmarks, JouleDB v0.42.0 drives TPC-H scale-factor-one down to 270.4 milliseconds, improves scale-factor-ten to a 1.21x geometric mean, and clocks 23,206 transactions per second on our PostgreSQL 18.7 sweep! Paired directly with it, Commons Scholar v96 expands to 80 MCP tools across 55 discovery languages and 36 Open-Access full-text languages, launches the interactive /liquid observatory, and passes 478 out of 478 headless Chrome DevTools Protocol verification checks!"
+        },
+        {
+          "turn_index": 18,
+          "speaker": "Nia",
+          "role": "Empirical Auditor · African American English",
+          "group": "skeptic",
+          "color": "#F97316",
+          "start_sec": 1106.436,
+          "end_sec": 1129.333,
+          "text": "Over ten-thousand-fold lower write amplification in JMDL zero-scan CDC DBSP and 270.4 milliseconds on TPC-H scale-factor-one! Now complete the Wave-17 spine audit across formal mathematics, multi-agent collaboration, CAD and CAE engineering, capability browsing, planetary simulation, and post-binary logic!"
+        },
+        {
+          "turn_index": 19,
+          "speaker": "Devon",
+          "role": "Systems & Compiler Architect · African American English",
+          "group": "specialist",
+          "color": "#6366F1",
+          "start_sec": 1129.603,
+          "end_sec": 1201.861,
+          "text": "Every single sister platform advanced in lockstep! MathGround v85.0.0 completes Phase LXXX—HMI 10.9—scaling to 524 MCP tools, 1,080 mathematical pillars, 368 engineering waves, 84 verification gates, and 585 six-kernel Lean proofs with zero sorrys! Wateringhole v0.94.0 expands to 233 collaboration tools, 216 MCP endpoints, 108 self-contained apps, and 103 OpenAPI routes. Ferrum v70.0.0 reaches 572 MCP CAD, CAE, and physical simulation tools; waibrowser v64.0.0 enforces all 68 out of 68 capability security postures; PSCI Wave 12 advances cross-domain scientific simulation; and post-binary v1.8.0 aligns ternary, dual-rail NCL, and multi-valued logic verification right across the stack!"
+        },
+        {
+          "turn_index": 20,
+          "speaker": "Priya",
+          "role": "Science Documentary Host · South Asian English",
+          "group": "host",
+          "color": "#34D399",
+          "start_sec": 1202.131,
+          "end_sec": 1259.244,
+          "text": "And to make sure every single proof, receipt, and interactive experiment is open to readers worldwide, Wave seventeen expands our 15-language research corpus to 353 full translations and 518 localized pages, alongside Guided Lab twenty-five and Replication Kit twenty-seven—where anyone can replay the 64-byte LIQB1 sensory channel trials, the 28-cell biophysical input atlas, and all 10,000-trial CRAID-F0 through CRAID-F6 Computational RAID fault injections from scratch! Across every page, receipt, and broadcast, measured_j inline shunt joules, reported_j hardware counters, est_j analytical and Carnot SPICE models, and unmetered software contracts remain strictly orthogonal and never summed. Thank you to Nia and Devon, and thank you for listening to Episode thirty-one of OpenIE Research Radio—explore Studies thirty-six, thirty-seven, and thirty-eight, Guided Lab twenty-five, and Replication Kit twenty-seven at research.openie.dev!"
+        }
+      ],
+      "cards": [
+        {
+          "id": "ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42-card-00-0",
+          "at_sec": 4.83,
+          "end_sec": 81.571,
+          "turn_index": 0,
+          "speaker": "Priya",
+          "kind": "study",
+          "badge": "EPISODE 31 · WAVE 17",
+          "title": "Liquid Language (LIQB1), 28-Cell Sensory BCI Atlas, Computational RAID & UCB v2.3.0 (27 Crates)",
+          "detail": "Studies #36, #37 & #38, UCB v2.3.0 @ 3514d91, Horizon H66 @ 5b0bbc2, JouleDB v0.42.0 & MathGround v85.0.0.",
+          "href": "/papers/liquid-language/"
+        },
+        {
+          "id": "ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42-card-01-0",
+          "at_sec": 84.341,
+          "end_sec": 159.753,
+          "turn_index": 1,
+          "speaker": "Devon",
+          "kind": "falsifier",
+          "badge": "86.3% CAPACITY LOSS · 11/32 BPE COLLISIONS",
+          "title": "Sensory Channel Collapse Across 9 Flagship BCI-to-Text & BPE Histogram Pipelines",
+          "detail": "72.5%–98.1% capacity discarded by 1D text bottlenecks; 4.625x–7.375x wire inflation vs 64-byte LIQB1.",
+          "href": "/papers/sensory-channel-collapse-bci-intent/"
+        },
+        {
+          "id": "ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42-card-03-0",
+          "at_sec": 189.691,
+          "end_sec": 285.41,
+          "turn_index": 3,
+          "speaker": "Devon",
+          "kind": "study",
+          "badge": "STUDY #36 · 37/37 DOIs · 64 B LIQB1 · NCL TH22",
+          "title": "Derived Liquid Language Formula Lambda*(T, epsilon, O) & Clockless Dual-Rail Silicon",
+          "detail": "Lean 4 partition invariance (L1–L8), 0/32 invariant collisions, reversible XOR exploration & SystemVerilog NCL TH22 ALU.",
+          "href": "/papers/liquid-language/"
+        },
+        {
+          "id": "ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42-card-05-0",
+          "at_sec": 313.577,
+          "end_sec": 409.403,
+          "turn_index": 5,
+          "speaker": "Devon",
+          "kind": "study",
+          "badge": "STUDY #37 · 7x4 = 28-CELL ATLAS · 120/120 PASS",
+          "title": "Biophysical Input Atlas & Referent Triangle Theorem (100.0% LIQB1 vs 3.33% 1D Text)",
+          "detail": "7 physical carriers x 4 causal transduction depths; interactive simulator live at /living/liquid-channels/.",
+          "href": "/papers/sensory-channel-collapse-bci-intent/"
+        },
+        {
+          "id": "ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42-card-07-0",
+          "at_sec": 435.735,
+          "end_sec": 520.207,
+          "turn_index": 7,
+          "speaker": "Devon",
+          "kind": "receipt",
+          "badge": "UCB v2.3.0 @sense · 32/32 TRIANGLE · 8/8 ERN VETO",
+          "title": "Bijective 64 B .liq Scores, Sub-150 ms Neural Veto & Option<JouleEnvelope> Separation",
+          "detail": "32/32 Referent Triangle vs 0/32 1D word baseline; 8/8 ERN conflict vetoes block premature solidification; 4 .liq examples.",
+          "href": "/data/ucb/liquid-sensory-channels-conformance.json"
+        },
+        {
+          "id": "ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42-card-09-0",
+          "at_sec": 551.248,
+          "end_sec": 658.259,
+          "turn_index": 9,
+          "speaker": "Devon",
+          "kind": "study",
+          "badge": "STUDY #38 · 3-VENDOR BIT-EXACT · 10/10 TARGETS",
+          "title": "Computational RAID Across Apple ARM64, AMD Zen 5 & Intel x86_64 (0-Bit Drift)",
+          "detail": "100% identical SHA-256/BLAKE3 across 3 chipmakers with 4.4x–6.0x workload energy flips; 10/10 Liquid Silicon targets.",
+          "href": "/papers/computational-raid-liquid-silicon/"
+        },
+        {
+          "id": "ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42-card-11-0",
+          "at_sec": 687.467,
+          "end_sec": 796.835,
+          "turn_index": 11,
+          "speaker": "Devon",
+          "kind": "falsifier",
+          "badge": "CRAID-F0..F6 · 10,000 TRIALS · FREIVALDS Fp61",
+          "title": "resolve_bft_quorum_5 (Heals 2) · LCC K=4/N=8 (28/28 Pairs) · 10,000/10,000 ABFT Bypass Kills",
+          "detail": "LP striping 102 ms -> 10 ms (45.02% joules saved); 750 pJ Carnot cryo kept strictly est_j != reported_j != measured_j.",
+          "href": "/data/ucb/computational-raid-conformance.json"
+        },
+        {
+          "id": "ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42-card-13-0",
+          "at_sec": 827.801,
+          "end_sec": 910.619,
+          "turn_index": 13,
+          "speaker": "Devon",
+          "kind": "receipt",
+          "badge": "UCB v2.3.0 @ 3514d91 · 27 CRATES · 690/690 CST",
+          "title": "ucb-treesitter (6 Linked C tree-sitter 0.26 Grammars) · 366 Measured & 411 Census Grammars",
+          "detail": "100% coverage across 690 concrete named productions (Rust, Python, C, JS, Go, Bash); 0 SemanticGenerator residuals; 131 retired.",
+          "href": "/data/treesitter-cst-conformance.json"
+        },
+        {
+          "id": "ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42-card-15-0",
+          "at_sec": 939.245,
+          "end_sec": 1002.827,
+          "turn_index": 15,
+          "speaker": "Devon",
+          "kind": "receipt",
+          "badge": "HORIZON H66 @ 5b0bbc2 · 44-PD seL4 · 201 PROOFS",
+          "title": "O(1) EpochMux · 64-Slot VirtIO TX · 7-Board ARMv8-EL2/RISC-V64 · 5-Cipher Sovereign Crypto",
+          "detail": "SM3/SM4, CNSA 2.0, KpqC & EU CRA profiles + DICE/PUF EAT attestation + 36L Qwen3 MMR + 201 WaiosProofs theorems.",
+          "href": "/papers/liquid-silicon/"
+        },
+        {
+          "id": "ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42-card-17-0",
+          "at_sec": 1022.559,
+          "end_sec": 1106.246,
+          "turn_index": 17,
+          "speaker": "Devon",
+          "kind": "receipt",
+          "badge": "JOULEDB v0.42.0 · SCHOLAR v96 (/liquid · 478/478 CDP)",
+          "title": "140 MCP · 83-Format CAS · DynamicPGM 736.34x · JMDL DBSP 10,045.9x · 270.4 ms SF=1 · 23,206 TPS",
+          "detail": "1.21x SF=10 TPC-H & PG18.7 sweep; Commons Scholar v96 ships 80 MCP tools across 55 discovery / 36 OA languages.",
+          "href": "/papers/rce/"
+        },
+        {
+          "id": "ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42-card-19-0",
+          "at_sec": 1132.003,
+          "end_sec": 1201.861,
+          "turn_index": 19,
+          "speaker": "Devon",
+          "kind": "receipt",
+          "badge": "MATHGROUND v85 (524 MCP) · FERRUM v70 (572 MCP)",
+          "title": "Phase LXXX HMI 10.9 · 1,080 Pillars · 585 Lean Proofs · Wateringhole v0.94 · waibrowser v64 (68/68)",
+          "detail": "Wateringhole v0.94.0 (233 tools, 216 MCP, 108 apps, 103 OpenAPI), PSCI Wave 12 & post-binary v1.8.0.",
+          "href": "/data/"
+        },
+        {
+          "id": "ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42-card-20-0",
+          "at_sec": 1204.631,
+          "end_sec": 1259.244,
+          "turn_index": 20,
+          "speaker": "Priya",
+          "kind": "study",
+          "badge": "15 LANGS (353 FULL / 518 LOCALIZED) · LAB #25 · KIT #27",
+          "title": "Replay Studies #36, #37 & #38, Guided Lab #25 & Replication Kit #27 on research.openie.dev",
+          "detail": "Strict meter orthogonality (measured_j != reported_j != est_j != unmetered) across all Wave-17 receipts.",
+          "href": "/papers/computational-raid-liquid-silicon/"
+        }
+      ],
+      "canonical_id": "art:radio:ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42:66ebe58a07180ea0",
+      "wai_envelope_url": "/media/radio/wai/ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42.wai",
+      "wai_content_blake3": "b7bd35acd13f9ee915df0bbb643ee416ff3946ddf366c122a9db135b5457dc5c",
+      "wai_sha256": "8ef1ec3abb26d26b67ad5058ab714d504c44692d9747cd40017333e95f6123b0",
+      "wai_byte_length": 12837
+    },
     {
       "id": "ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82",
       "number": 30,
@@ -880,9 +1492,9 @@
       ],
       "canonical_id": "art:radio:ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82:72d030c630018b0a",
       "wai_envelope_url": "/media/radio/wai/ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82.wai",
-      "wai_content_blake3": "9306b534d5b4193cc41cec0d68cfe6d709ed49697b3d99c6e7d65eaa25fe9ef7",
-      "wai_sha256": "7b873b01c6d868531b54e2a0beeb946173b3340516e50c56ae4a8c4ecd6542aa",
-      "wai_byte_length": 14122
+      "wai_content_blake3": "1e20b8adda7cab8838fe4b92e39a8ad790bb1c3e83edec6da936bb4d81fd108a",
+      "wai_sha256": "f61df9f6727b644bbbbc959c75753ea43f4c0888c84258ec1d5e69e87c7568e1",
+      "wai_byte_length": 13720
     },
     {
       "id": "ep29-ideal-language-derivation-lstar-wave2",
@@ -958,9 +1570,9 @@
       "ai_disclosure": "AI Persona Disclosure: All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists (Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices (with multicultural neural fallback) and grounded strictly in verified Open Interface Engineering artifacts, deterministic pilot receipts, and live open-access literature feeds.",
       "canonical_id": "art:radio:ep29-ideal-language-derivation-lstar-wave2:cb60b72be433bc16",
       "wai_envelope_url": "/media/radio/wai/ep29-ideal-language-derivation-lstar-wave2.wai",
-      "wai_content_blake3": "dbaefbe21b2997f5225b27cd7b7c057801dd217ab86d461cd48d92ccf634916f",
-      "wai_sha256": "72ee7fde4061218fa3d4fb729076d09150c882aa5ab2ef11a9e5c0b804d97c27",
-      "wai_byte_length": 9262,
+      "wai_content_blake3": "740744f8cb55bb284938fbdea211d0ddd75cccdd88fcbfd266d3f86a5191d53a",
+      "wai_sha256": "4a9353ad219daea07353cc69e2b9d0bc884a59d91996e2e42f3116a21ea88094",
+      "wai_byte_length": 9097,
       "opus_url": "/media/radio/opus/ep29-ideal-language-derivation-lstar-wave2.opus",
       "opus_byte_length": 2038839,
       "provenance_badge": "Signed Provenance · Self-Checked",
@@ -1833,9 +2445,9 @@
       ],
       "canonical_id": "art:radio:ep28-ucb-v1-6-quantum-lrat-302-grammars-jouledb-v0-38:92c2aa979a409b0a",
       "wai_envelope_url": "/media/radio/wai/ep28-ucb-v1-6-quantum-lrat-302-grammars-jouledb-v0-38.wai",
-      "wai_content_blake3": "35bd5bf8562cc71a2cf75a00685686c533bdc608c629ec84a3f597f7b4fd29d3",
-      "wai_sha256": "5f1f08dba6b1e493904adbb5f8237ac51f6f87d329ced53eee37229f30e31f7a",
-      "wai_byte_length": 12722
+      "wai_content_blake3": "07a222a0eddb8bfc79d122960f5f5a6623aa76d2625617d71a96d798e7bb526f",
+      "wai_sha256": "f9b339977d55e53c46465202e1f0d8fa12212786efe094a77be68d44af13f9f4",
+      "wai_byte_length": 12336
     },
     {
       "id": "ep27-formulaic-dreaming-ucb-v1-5-20-crates",
@@ -2236,9 +2848,9 @@
       ],
       "canonical_id": "art:radio:ep27-formulaic-dreaming-ucb-v1-5-20-crates:77f66ae61cbfa58a",
       "wai_envelope_url": "/media/radio/wai/ep27-formulaic-dreaming-ucb-v1-5-20-crates.wai",
-      "wai_content_blake3": "1761164b20353aad344cd7a9fcb07481cee440087b2182f59149bd1036f53e1a",
-      "wai_sha256": "7e5a88a8f7f316cb26a399c7ee462d8928963a1e938803eb76efd01b2f33eafe",
-      "wai_byte_length": 10522
+      "wai_content_blake3": "4de9e83b1d9292761502fd0546c6fc8b51fdf9942d10cca0dc44934bd8dacfca",
+      "wai_sha256": "b09ded2c305a95d68067bcff77ea7e63336daf69e9e4c6240215ecf4de2526db",
+      "wai_byte_length": 10218
     },
     {
       "id": "ep26-post-layout-spice-h65-ucb-v1-2-mdl",
@@ -2657,9 +3269,9 @@
       ],
       "canonical_id": "art:radio:ep26-post-layout-spice-h65-ucb-v1-2-mdl:f3462d00f40a808a",
       "wai_envelope_url": "/media/radio/wai/ep26-post-layout-spice-h65-ucb-v1-2-mdl.wai",
-      "wai_content_blake3": "28c563fc9ba1e63782ae8ee676b416b9a9e99ea3673a78fa0abad3dc361e6705",
-      "wai_sha256": "94dad9efbb384d7e8ac5e66136902f8c843f173733e289c5fa5620a618062939",
-      "wai_byte_length": 12141
+      "wai_content_blake3": "6e2c1828e06ec5dfea22f6fb33212e3baa89de29cfadd42a5136a41bbc0bea1d",
+      "wai_sha256": "1e83047af564cde742cec3dbc25f369f34f87d54eedb4e610875f68c320ce434",
+      "wai_byte_length": 11784
     },
     {
       "id": "ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa",
@@ -3051,9 +3663,9 @@
       ],
       "canonical_id": "art:radio:ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa:a15e4cc75ce59284",
       "wai_envelope_url": "/media/radio/wai/ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa.wai",
-      "wai_content_blake3": "9ae1886aaab2f526cc056f072fc30eaeee948442c8f6d197b0e509a06e2afd45",
-      "wai_sha256": "66a97bd1463718bf35459bf3e1a7c696ec3aa10af17567b77ab3b895d4b75c1f",
-      "wai_byte_length": 10130
+      "wai_content_blake3": "231d2b91c1af5e299080d3535f1bb91b936cf7ac2fb13f264a851477e4d37379",
+      "wai_sha256": "21d935ea74229f23a1a4b377ddc6dc0e9e97dbd55197479bf2399b477b704708",
+      "wai_byte_length": 9830
     },
     {
       "id": "ep24-n64-lux-liquid-phase6",
@@ -3413,9 +4025,9 @@
       ],
       "canonical_id": "art:radio:ep24-n64-lux-liquid-phase6:6c9cb181152823e6",
       "wai_envelope_url": "/media/radio/wai/ep24-n64-lux-liquid-phase6.wai",
-      "wai_content_blake3": "d95541cac6dee76a5a2b7a804b1a80e591aa5ff622d272bfeae45710f5796ed0",
-      "wai_sha256": "afcf38d50017a96bbd63278bb3642fbb4217783a20e6a0b64e64abdde3e5e3bf",
-      "wai_byte_length": 8135
+      "wai_content_blake3": "d018272ef345ee137676249f1bea17cb3286380a4e055727c548b0adef3e0f73",
+      "wai_sha256": "b1239a3d539cf11a9b38311e3a6168aa024fe92f072de52c53d927fcaa50b8ba",
+      "wai_byte_length": 7923
     },
     {
       "id": "ep23-sel4-hil-consensus-and-six-kernel-extraction",
@@ -3512,9 +4124,9 @@
       "commons_citation_url": "https://scholar.askdavidc.ai/?q=ep23-sel4-hil-consensus-and-six-kernel-extraction",
       "canonical_id": "art:radio:ep23-sel4-hil-consensus-and-six-kernel-extraction:d4153c5c8560dbcf",
       "wai_envelope_url": "/media/radio/wai/ep23-sel4-hil-consensus-and-six-kernel-extraction.wai",
-      "wai_content_blake3": "d0944076a1adf7549351e5423632cc227e66d91d8c185cfd708369a91601bc18",
-      "wai_sha256": "7280c4a0c32b37625e1083666f0297272f2535e106b6b5cc8ff7ef5484bf7807",
-      "wai_byte_length": 8219,
+      "wai_content_blake3": "fe164a3866784b01337b11caf3340b3dfec9a1128a4745dbe510d032f021222e",
+      "wai_sha256": "cd2bf2866c358e770302fc9919bb9e2c2f153fa5c156778c8150924780edd87b",
+      "wai_byte_length": 7983,
       "turns": [
         {
           "turn_index": 0,
@@ -3891,9 +4503,9 @@
       "commons_citation_url": "https://scholar.askdavidc.ai/?q=ep22-numeric-reconciliation-and-eleven-isa-invariance",
       "canonical_id": "art:radio:ep22-numeric-reconciliation-and-eleven-isa-invariance:6778e7e78f537070",
       "wai_envelope_url": "/media/radio/wai/ep22-numeric-reconciliation-and-eleven-isa-invariance.wai",
-      "wai_content_blake3": "e322bf1ad4548a676758a5ae6fe8f5c6a667ead4fabab1cd18e0ff894b581084",
-      "wai_sha256": "f5c6eed7ae6003ff51a82ec98c18c5c8e56edbe187c571788272bdda2413580a",
-      "wai_byte_length": 7768,
+      "wai_content_blake3": "98e0080b02a9431784d943dda5e13656924b86496935a7dfc9a0202eded245a0",
+      "wai_sha256": "7ef296dc00373abb6f06c37e3327e31f855e4d19c081ff6dfaf678745dc25512",
+      "wai_byte_length": 7553,
       "turns": [
         {
           "turn_index": 0,
@@ -4258,9 +4870,9 @@
       "commons_citation_url": "https://scholar.askdavidc.ai/?q=ep21-liquid-silicon-and-post-posix-sls",
       "canonical_id": "art:radio:ep21-liquid-silicon-and-post-posix-sls:e1c943cb3346f4ef",
       "wai_envelope_url": "/media/radio/wai/ep21-liquid-silicon-and-post-posix-sls.wai",
-      "wai_content_blake3": "5260162c5e8a6bb920dc81fdf37d11795aaa68b81ce9d09a04e41f90f569b422",
-      "wai_sha256": "7577416f50e803e1a0ea6cac819161a047a9fc3b22aaa093ea00f9404f23af74",
-      "wai_byte_length": 8045,
+      "wai_content_blake3": "b01e8793c381f5a417f69eb45c41c998171e63606dbfcab43b2628ef5e288886",
+      "wai_sha256": "c77d099d9ef40250342e29f4fb7d8c24a15c64c6ff460ac455868638dbe8f671",
+      "wai_byte_length": 7842,
       "turns": [
         {
           "turn_index": 0,
@@ -4638,9 +5250,9 @@
       "commons_citation_url": "https://scholar.askdavidc.ai/?q=software-automation-pipelines",
       "canonical_id": "art:radio:ep20-software-automation-pipelines:5009b12bb704a708",
       "wai_envelope_url": "/media/radio/wai/ep20-software-automation-pipelines.wai",
-      "wai_content_blake3": "ef08db5d50e0a8e2a7424ff3b1b6ec529ddec061695c84db71e881f83fd4cd24",
-      "wai_sha256": "a08b59c6eafb3a7b580ce51f30f1c8cb720d1ab1649e45f909d905249150c87d",
-      "wai_byte_length": 7689,
+      "wai_content_blake3": "035543449cd70fc5f53ad249f396e7cbbc48c6d3b99b4553fb0e477b643f567f",
+      "wai_sha256": "d5985ce479d421fe05c88c8e524732f11f1167e4224b12e9128a07bfd13f898c",
+      "wai_byte_length": 7513,
       "personas": {
         "Elena": {
           "name": "Elena",
@@ -5043,9 +5655,9 @@
       "ai_disclosure": "AI Persona Disclosure: All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists (Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices (with multicultural neural fallback) and grounded strictly in verified Open Interface Engineering artifacts, deterministic pilot receipts, and live open-access literature feeds.",
       "canonical_id": "art:radio:ep19-ltcb-cm7-standards-sel4-h56:9f6f32bcd01b935c",
       "wai_envelope_url": "/media/radio/wai/ep19-ltcb-cm7-standards-sel4-h56.wai",
-      "wai_content_blake3": "908e44a9002ca5fde6e66e3a5927a22c6ae2be68c0ce1e662ed3ec62b6a7e3fb",
-      "wai_sha256": "af20eb271ecded7b2d8e8297ad988faa77c096ac4ed4e8bccf375128b0c9ebaf",
-      "wai_byte_length": 6983,
+      "wai_content_blake3": "a71149a914ae663003bdcd6f0b6a417a90017aff5fb6df035ad5c9ae52435c75",
+      "wai_sha256": "95e04be4e3e826499ac498b984df7411631e9642616f49d916ca6ed4038a29cc",
+      "wai_byte_length": 6815,
       "provenance_badge": "Signed Provenance · Self-Checked",
       "experiment_commit": "lut-adapt-ai@f40d642 + openie-research-experiments@33d0ddce + joule-os-sota@d744028",
       "desk": "compute",
@@ -5491,9 +6103,9 @@
       "ai_disclosure": "AI Persona Disclosure: All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists (Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices (with multicultural neural fallback) and grounded strictly in verified Open Interface Engineering artifacts, deterministic pilot receipts, and live open-access literature feeds.",
       "canonical_id": "art:radio:ep18-form-jepa-constellation-270:90591dd257333765",
       "wai_envelope_url": "/media/radio/wai/ep18-form-jepa-constellation-270.wai",
-      "wai_content_blake3": "b7ebd9506274364cedb80c192f01c3ef3d6669f92ba6a7158908eebf11a0f50d",
-      "wai_sha256": "93d62562a77ce3274f13eeff569feae34d6f25cac2a42bd792f06d2ea22650f5",
-      "wai_byte_length": 6884,
+      "wai_content_blake3": "711d604295dd966121d23f4cb6d57d8a70e9cc98ef107f6af3730b51f32f8e30",
+      "wai_sha256": "667fccb5df23e23dafbf855b452e9e0e790d1b5018a6ae52a59d6295affe8bfe",
+      "wai_byte_length": 6727,
       "provenance_badge": "Signed Provenance · Self-Checked",
       "experiment_commit": "openIE-dev/rce@8efcd0b0 + openIE-dev/pattern-lang@2628612",
       "desk": "synthesis",
@@ -6050,9 +6662,9 @@
       ],
       "canonical_id": "art:radio:ep17-compiled-agency:a3116ae5ad9bb36e",
       "wai_envelope_url": "/media/radio/wai/ep17-compiled-agency.wai",
-      "wai_content_blake3": "1eba71c0acc894fb6f73c6709aad48bd86d942202dfd13db58a7a632fbc5e778",
-      "wai_sha256": "cdb323306d89a7c977842f28bee8394f4b9fcf11367021119af95bfbb77f3766",
-      "wai_byte_length": 5072,
+      "wai_content_blake3": "2e8d0ab67e490145f69c3f2c7767c77582e08fd10e3c1806a1b778d0267db26a",
+      "wai_sha256": "dd7251615fb787b2a4a021e9905ba7ae29fc2838ab6045401d9e1cf29f48c454",
+      "wai_byte_length": 4958,
       "audio_sha256": "5660af6f8fa64af3590a1db369d70d1d4abbfe83e61de9892f313de6979c1ac2",
       "audio_blake3": "a3116ae5ad9bb36e3077b88304979623a8472ee8cee8e491cab2785d4cf41018",
       "commons_citation_url": "https://scholar.askdavidc.ai/idea?id=175538880dca18ec",
@@ -6361,9 +6973,9 @@
       "ai_disclosure": "AI Persona Disclosure: All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists (Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices (with multicultural neural fallback) and grounded strictly in verified Open Interface Engineering artifacts, deterministic pilot receipts, and live open-access literature feeds.",
       "canonical_id": "art:radio:ep16-unsiloeing-planetary-wai-commons:7f4181b8b0328f46",
       "wai_envelope_url": "/media/radio/wai/ep16-unsiloeing-planetary-wai-commons.wai",
-      "wai_content_blake3": "bf4edd8a529a69557e05bbcb8e0b0838c0b568b32933d1bb99632db360b49c6b",
-      "wai_sha256": "709e671084d492579b7550ad5b9d9bf689f8512d071d74a8fe24f8963c41c4d8",
-      "wai_byte_length": 7096,
+      "wai_content_blake3": "b5c1cfadec0049c69a27ec0d9fe4f392af55ada6c0142c2ff1017a3a19972b9e",
+      "wai_sha256": "1ce1587a850a7240cc64d76ad7bafd69303f77a366d48235ec1e91dac106027e",
+      "wai_byte_length": 6929,
       "desk": "avalanche",
       "desk_domain": "avalanche.openie.dev",
       "desks": [
@@ -7205,9 +7817,9 @@
       ],
       "canonical_id": "art:radio:ep15-codon-lut6-m2-silicon:023c7f603ec85e17",
       "wai_envelope_url": "/media/radio/wai/ep15-codon-lut6-m2-silicon.wai",
-      "wai_content_blake3": "8a0674be95d7ff3771a64c4af04351666c20ca7254c285043b42307d9709cc07",
-      "wai_sha256": "18997637c7f1113a4cda4c5dc07c349a5f05f6ed9e8b0a7315f4ee79dd7d7f8a",
-      "wai_byte_length": 6872,
+      "wai_content_blake3": "4cf4c026ea8f07e078ebebf35ec2d67be12c177b4451c15f1a1578471a10dd76",
+      "wai_sha256": "e930c8f121fedda1d9ce8561a348d5f3f0fb09822723347ecaa9325c7563c1e2",
+      "wai_byte_length": 6717,
       "commons_citation_url": "https://scholar.askdavidc.ai/?q=ep15-codon-lut6-m2-silicon"
     },
     {
@@ -7622,9 +8234,9 @@
       ],
       "canonical_id": "art:radio:ep14-database-bitemporal-state-desk:e0786d14c7619414",
       "wai_envelope_url": "/media/radio/wai/ep14-database-bitemporal-state-desk.wai",
-      "wai_content_blake3": "c66f36f464eeb6cfba8b75206b50fb1c6690d104aac93d8c528415b963673124",
-      "wai_sha256": "70135f92acd0f772822b5761e6e9c5a2480e93a544e1a39d27ab9376b5ec562e",
-      "wai_byte_length": 5230,
+      "wai_content_blake3": "12cd446a4c91e8942953a53057bcc8352321ae1f5d69695afa8f8967ce08923c",
+      "wai_sha256": "95f9c30e5445bb4000f6d3b795e9be79006c6997b9149555bab7537973b34e1e",
+      "wai_byte_length": 5124,
       "commons_citation_url": "https://scholar.askdavidc.ai/idea?id=f008ef4ae3155a37"
     },
     {
@@ -8038,9 +8650,9 @@
       ],
       "canonical_id": "art:radio:ep13-knowledge-six-kernel-desk:2170c889a5701d22",
       "wai_envelope_url": "/media/radio/wai/ep13-knowledge-six-kernel-desk.wai",
-      "wai_content_blake3": "6cc8e1ec236aeafff6bbaee03e99b99c3683ac7377ae5fb60f94695d9a1067c0",
-      "wai_sha256": "d9e1e15dd58df3e90b0ce2b09a8ecd920ab021f6bbf83fbf0ed1a39740780a51",
-      "wai_byte_length": 5180,
+      "wai_content_blake3": "4063b165f484fe15f3ca12a211f30c4bf2cd84cf09498c16769f6fd8d44ebca4",
+      "wai_sha256": "c818fdfd3a3f2c168ab9c20fcfa59bc7346fb519d1e27ea021f3f3ab26948a6b",
+      "wai_byte_length": 5063,
       "commons_citation_url": "https://scholar.askdavidc.ai/idea?id=47226b4b8edef141"
     },
     {
@@ -8430,9 +9042,9 @@
       ],
       "canonical_id": "art:radio:ep12-synthesis-routing-verb-desk:9aaa492fec0a79a5",
       "wai_envelope_url": "/media/radio/wai/ep12-synthesis-routing-verb-desk.wai",
-      "wai_content_blake3": "cf706adbe2187708642a1a89a970cd41b74186009d94f90b440e0966ff468364",
-      "wai_sha256": "e1a570691bb5dc22028e050fc25ee737d079de86c5fdaf5c218eaa15f3cf945f",
-      "wai_byte_length": 5045,
+      "wai_content_blake3": "35ff16fcf2bcd335657130bda8a358ae5ef768ebd5b5d6a73e8216ed6df331a3",
+      "wai_sha256": "ce56acd721a2a1be62331d13938b032d12b3fed16f5022e3497c8c87b7a5e760",
+      "wai_byte_length": 4948,
       "commons_citation_url": "https://scholar.askdavidc.ai/idea?id=1922bea6508a8f41"
     },
     {
@@ -8846,9 +9458,9 @@
       ],
       "canonical_id": "art:radio:ep11-compute-joule-substrate-desk:2763e0d5b5a22516",
       "wai_envelope_url": "/media/radio/wai/ep11-compute-joule-substrate-desk.wai",
-      "wai_content_blake3": "ecdc759f328c413ecb24761916f6c78afacdabd7736fd2b22ace79b97a17745f",
-      "wai_sha256": "04fc6a2ce98bed3190fe8c874f821cfdfdcaff2789f1f68218124bfaabee4a62",
-      "wai_byte_length": 5157,
+      "wai_content_blake3": "e1da79fed69ba1a962f889e0d58bf1fd1903b206dde2a80690d504578b584a35",
+      "wai_sha256": "1ee22d36dff399616300e6c4ec3857e3db8cb0111fe413ae4b495c07c96c27f2",
+      "wai_byte_length": 5061,
       "commons_citation_url": "https://scholar.askdavidc.ai/idea?id=5047929d4f979847"
     },
     {
@@ -9248,9 +9860,9 @@
       ],
       "canonical_id": "art:radio:ep10-stack-three-altitudes-desk:5663ff95c40c762b",
       "wai_envelope_url": "/media/radio/wai/ep10-stack-three-altitudes-desk.wai",
-      "wai_content_blake3": "945818624d80141a86b46d29ec0a400bbc7ca08e581dbe1f2604b20abce4f849",
-      "wai_sha256": "e2139743a47b54dd9c9aca42e79623529f3d5f505d622c384206dc40fe23f5e1",
-      "wai_byte_length": 5162,
+      "wai_content_blake3": "b15cbf2b57b58f76af474b4e7209969e1605c4a1cec17566c60d37e1e2892ccf",
+      "wai_sha256": "37b73f47fa2ad13b3c006965d26d7e6a5bac1ac264d46aee77ec4b670a39ddda",
+      "wai_byte_length": 5075,
       "commons_citation_url": "https://scholar.askdavidc.ai/idea?id=146829a81a9dd873"
     },
     {
@@ -9674,9 +10286,9 @@
       ],
       "canonical_id": "art:radio:ep09-avalanche-ratchet-desk:3f301ab0f83fb4e1",
       "wai_envelope_url": "/media/radio/wai/ep09-avalanche-ratchet-desk.wai",
-      "wai_content_blake3": "0d6523f576f4538c76f5f9f40991d9d906c7cb276974be9b0ceb1dba7ee9a975",
-      "wai_sha256": "2ebb28fd00b7f3b196b6a751eeb2d1d5fa2c72a201bce9389ec5eaa38c441691",
-      "wai_byte_length": 5307,
+      "wai_content_blake3": "d01b5a102c122fe3d9b85d2881d176fdba6d9e60e7e699d505d3e2f7f3474216",
+      "wai_sha256": "fea3cc37a2ad57e77245a400fd83b37e305fcecf3003906b2ebdae47de56633b",
+      "wai_byte_length": 5167,
       "commons_citation_url": "https://scholar.askdavidc.ai/idea?id=2ada3e0c6c4ef228"
     },
     {
@@ -9985,9 +10597,9 @@
       ],
       "canonical_id": "art:radio:ep08-idea-foundry-redteam:7b6d60366236072a",
       "wai_envelope_url": "/media/radio/wai/ep08-idea-foundry-redteam.wai",
-      "wai_content_blake3": "82ef93db797b7f1554b4be6a5bb26ade75eb52bdf98ed3d5b0937465d9a5f9b3",
-      "wai_sha256": "2e5bdac46799a91d0c3a940da3df41b8f95071443e8b330cbb863776a4968094",
-      "wai_byte_length": 5673,
+      "wai_content_blake3": "1ea6ba56f13583fb56097435830b51c3607b60892e434126ab53919f73e57c30",
+      "wai_sha256": "46676f802ba1df4303894c493dd09a79cd95c0425564f679d3c6e2a22c277b1c",
+      "wai_byte_length": 5553,
       "commons_citation_url": "https://scholar.askdavidc.ai/idea?id=63e4d68a955ebb64"
     },
     {
@@ -10284,9 +10896,9 @@
       ],
       "canonical_id": "art:radio:ep07-time-as-an-index:5e0f07fa791942e7",
       "wai_envelope_url": "/media/radio/wai/ep07-time-as-an-index.wai",
-      "wai_content_blake3": "8c0d41f1277d6d7e028d3671423a8fee5f5be3498cfd48c11f217ccaddb77ddd",
-      "wai_sha256": "3ec777eb9bbb027cb40b52b6c4db60be85210fa0c5e443caf98c7d449ff0fdd4",
-      "wai_byte_length": 5097,
+      "wai_content_blake3": "81ec1eb9e4927335d8c67da15361f385f68ade1bc6f2e60adba3ad702b4ba729",
+      "wai_sha256": "26a98a44fd9ae20717f50087a4fb6f83a7435f8d1ecc7d015d6a29bd3e71c606",
+      "wai_byte_length": 5005,
       "commons_citation_url": "https://scholar.askdavidc.ai/idea?id=beb2f2ee9df1c227"
     },
     {
@@ -10595,9 +11207,9 @@
       ],
       "canonical_id": "art:radio:ep06-lut6-metabolic-jouleos:4b12daa87c43c3bd",
       "wai_envelope_url": "/media/radio/wai/ep06-lut6-metabolic-jouleos.wai",
-      "wai_content_blake3": "692904b7c2e7a3e89fdf191d93a03cc0c9b46f904c456f1aef32eaf188405686",
-      "wai_sha256": "50c88427b991e0e9d4aa5e4e9181130c36c8bb1aac10fd2ad053e4820c45a9e4",
-      "wai_byte_length": 5221,
+      "wai_content_blake3": "941c1308f1007ea34140de534303769eef4515aa64ddeb62e7cd5f978c58af2b",
+      "wai_sha256": "7dde163571c6c33e4ebab3c2fae521ffc0123abde911368bc5eced8b8d6dd753",
+      "wai_byte_length": 5119,
       "commons_citation_url": "https://scholar.askdavidc.ai/idea?id=cf468e5a90065590"
     },
     {
@@ -10906,9 +11518,9 @@
       ],
       "canonical_id": "art:radio:ep05-game-engines-everywhere:b766b8bdf2aee463",
       "wai_envelope_url": "/media/radio/wai/ep05-game-engines-everywhere.wai",
-      "wai_content_blake3": "53bba72609ed8dbb936ad8586e723b6c667fa715867ca511d653359bfa9ae687",
-      "wai_sha256": "c7cddb84d5b75eab06b985b2a48b1b9a4f13a148509996f2e9cffb750fb9dd44",
-      "wai_byte_length": 5205,
+      "wai_content_blake3": "e202c2ed06b2d84eac3fd36901a1259ff67e232ea59a2a9ddd618d3832ccec8f",
+      "wai_sha256": "8e1b76d7a738f8459b54760b121e648cdfb0c869a579cd88f5daad82c7e6db7c",
+      "wai_byte_length": 5094,
       "commons_citation_url": "https://scholar.askdavidc.ai/idea?id=75a24dac7c9fb8d1"
     },
     {
@@ -11205,9 +11817,9 @@
       ],
       "canonical_id": "art:radio:ep04-deterministic-null-satb:c85c7f3749da4638",
       "wai_envelope_url": "/media/radio/wai/ep04-deterministic-null-satb.wai",
-      "wai_content_blake3": "f105b2595db1a17263e8e9dd967f5f53384920c1d666b64fcb2541ab94494e67",
-      "wai_sha256": "78560e760cd2d3b7cfb90a2520eb9e7106abac966c82f394bc9f5a0c4c7ddb97",
-      "wai_byte_length": 5326,
+      "wai_content_blake3": "3779241947599c37a62c6d8199096dc510c264c3ec600bd954ae901707e02b54",
+      "wai_sha256": "53809452503a35cc7bb1bd4c52a0d9639451b1dee88e21154162ff713b399178",
+      "wai_byte_length": 5227,
       "commons_citation_url": "https://scholar.askdavidc.ai/idea?id=4da0da5a6dc1f0cc"
     },
     {
@@ -11516,9 +12128,9 @@
       ],
       "canonical_id": "art:radio:ep03-rce-world-coding:2774900d57390314",
       "wai_envelope_url": "/media/radio/wai/ep03-rce-world-coding.wai",
-      "wai_content_blake3": "1659b213c8d05f92083f56e1cddf33a2675d37281142354ba441d31888a2affd",
-      "wai_sha256": "328f37a1be8b15cdde81af83261cc566a517de0e287c5a4d1273c0a0bb449f58",
-      "wai_byte_length": 5317,
+      "wai_content_blake3": "dda743cfd5d649178fe2f905b69d69ab5034569980cb77a1809992ea1ce91897",
+      "wai_sha256": "938ca6ce1c848405ea32fc82490cd09bb820d02c6793264779d08afe07b97413",
+      "wai_byte_length": 5185,
       "commons_citation_url": "https://scholar.askdavidc.ai/idea?id=b5c4e244df80e2c7"
     },
     {
@@ -11837,9 +12449,9 @@
       ],
       "canonical_id": "art:radio:ep02-communication-tool-avalanche:159162bcb1876967",
       "wai_envelope_url": "/media/radio/wai/ep02-communication-tool-avalanche.wai",
-      "wai_content_blake3": "735db3055f05b2bccd0879ca15726ebd283930820d00f0b2b53291e7954f18fc",
-      "wai_sha256": "80b1b5ec57a53cf3fd7058b3c5402e8d2a019c439529298cfabaf47e445a8f89",
-      "wai_byte_length": 5701,
+      "wai_content_blake3": "184cd7f0c09d6d1bc023ab194faaaa42890d8bf4a6a56636c61d348832f1292e",
+      "wai_sha256": "17feb8aea4380a022c1390f63f2047d022ba40721bab80d8a7a8d0248ac22a76",
+      "wai_byte_length": 5567,
       "commons_citation_url": "https://scholar.askdavidc.ai/idea?id=5dfdaa350a717b92"
     },
     {
@@ -12192,13 +12804,13 @@
       ],
       "canonical_id": "art:radio:ep01-global-literature-radar:dbcc539d159a7af6",
       "wai_envelope_url": "/media/radio/wai/ep01-global-literature-radar.wai",
-      "wai_content_blake3": "7a26459b3a78f8676763e9e0f38fd6391ea1f5da0e053b800f90ce4f59eb83d7",
-      "wai_sha256": "2c7c55dd80095ce8339c6924c33e0632eb2070fd919eb7847e504d52b157cd6d",
-      "wai_byte_length": 5994,
+      "wai_content_blake3": "969b911602359f9d5720fa914da40fa3dcc5b642c09a5a45eb97d5255a8d884f",
+      "wai_sha256": "c64add6f942e8ba87bb1430b1c7ac5d8373156538a3b5963d3ff152d41beb388",
+      "wai_byte_length": 5885,
       "commons_citation_url": "https://scholar.askdavidc.ai/idea?id=ed9aa0eee5fcb368"
     }
   ],
   "wai_receipts_url": "/media/radio/wai/receipts.json",
-  "wai_merkle_root_blake3": "c9e0457afebc1a8dde3cdbab5f5caae6b0b02a0b2f12add746aa04a45ca7096d",
+  "wai_merkle_root_blake3": "2e3846d2a2dc77e623c7dbe31206afbf7edbf70709cb8b57203c6320416a4860",
   "wai_signer_pubkey_ed25519": "3289bd26e96cfaeaa3a376a729a0afe21a1b34fe92c997523a72e0b557ee3405"
 }

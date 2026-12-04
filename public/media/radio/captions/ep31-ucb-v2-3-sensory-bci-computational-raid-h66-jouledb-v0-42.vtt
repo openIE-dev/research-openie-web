@@ -1,0 +1,87 @@
+WEBVTT
+Kind: captions
+Language: en
+
+1
+00:00:01.830 --> 00:01:21.571
+<v Priya>Welcome back to OpenIE Research Radio! I am Priya, joined at the Foundations, Liquid Silicon, and Systems Spine Desk by empirical auditor Nia and systems and compiler architect Devon for Episode thirty-one, voiced via our AI-synthesized studio ensemble. Today we are unpacking Wave seventeen—a three-part leap from human and neural sensing all the way down to clockless dual-rail logic, heterogeneous multi-vendor compute pools, and formal microkernel proofs! In Segment one, we audit Study thirty-six at /papers/liquid-language/ and Study thirty-seven at /papers/sensory-channel-collapse-bci-intent/. In Segment two, we examine Study thirty-eight—Computational RAID for Liquid Silicon at /papers/computational-raid-liquid-silicon/—and Universal Coding Basis v2.3.0 at commit 3514d91 across 27 no_std crates and 366 measured grammars. And in Segment three, we tour Horizon H66 at commit 5b0bbc2, JouleDB v0.42.0, Commons Scholar v96, MathGround v85.0.0, Wateringhole v0.94.0, Ferrum v70.0.0, waibrowser v64.0.0, PSCI Wave 12, and post-binary v1.8.0! Devon, start us with the core human problem: what is sensory channel collapse?
+
+2
+00:01:21.841 --> 00:02:39.753
+<v Devon>Picture what happens every time a person reaches toward a workbench, glances at an instrument, adjusts grip stiffness, or uses a brain-computer interface, Priya! Modern neuromotor wristbands, subdural speech ECoG arrays, intracortical microelectrode decoders, and optically pumped MEG spellers sample extraordinary multi-dimensional physiology—three-dimensional gaze and pointing rays, continuous motor-unit spike trains, and sub-150-millisecond frontocentral error potentials—only to funnel all of it through a one-dimensional character string! In Study thirty-seven, auditing nine flagship BCI-to-text systems reveals that serializing physiology into keyboard characters throws away between 72.5 percent and 98.1 percent of measured channel capacity—an 86.3 percent mean capacity loss that we call sensory channel collapse! Worse still, Study thirty-six shows that feeding 1D text through Byte Pair Encoding subword histograms and int8 cosine vectors causes 11 out of 32 false collisions on critical physical invariant pairs and inflates wire size 4.625x to 7.375x!
+
+3
+00:02:39.943 --> 00:03:06.621
+<v Nia>Hold our feet to the methodological fire right away, Devon! In Episodes twenty-nine and thirty, we retired the 131 census v1 construct count as a headline because finite enumerations measure editorial cutoffs rather than physical necessity. When Study thirty-six synthesizes global linguistics, paraconsistent logic, and asynchronous hardware into Liquid Language, how did you avoid inventing an arbitrary list of seven or eight traditions?
+
+4
+00:03:06.891 --> 00:04:45.410
+<v Devon>By deriving the channel basis from a thermodynamic variational formula, Lambda-star of T, epsilon, and O, and proving taxonomic partition invariance in Lean 4.36.0! Instead of counting named academic schools, Lambda-star minimizes irreversible Landauer bit erasure k_B T ln 2 prior to readout, subject to bitplane precision epsilon and zero conditional entropy across invariant structure, continuous magnitude, epistemic polarity, causal ordering, and energy accounting. Whether an editor partitions our open witness registry—verified across 37 out of 37 live Crossref and Handle DOIs in /data/liquid-language/manifest.json—into three broad families or thirty-seven individual studies, Lean theorems L1 through L8 prove the derived basis is bit-for-bit identical: five irreducible axes—@root, @flux, @epist, @tempo, and @joule—where dropping any axis breaks injectivity! Lowered into our 64-byte LIQB1 binary wire format, false collisions drop from 11 of 32 down to 0 of 32, exploratory binding uses reversible zero-erasure XOR gates, and synthesizable clockless dual-rail Null Convention Logic—NCL TH22 hysteresis gates in SystemVerilog—eliminates global clock trees so 2.871 zeptojoules per bit at 300 Kelvin is paid solely at verified C(z) = 1 crystallization!
+
+5
+00:04:45.680 --> 00:05:10.707
+<v Priya>Zero collisions across all 32 critical invariant pairs inside a fixed 64-byte frame, backed by 37 out of 37 live verified DOIs! Now connect that five-axis wire frame to Study thirty-seven at /papers/sensory-channel-collapse-bci-intent/. Rather than cataloging sensors one gadget at a time, how does Study thirty-seven map the entire physical space of organism-to-silicon input—and what is the Referent Triangle theorem?
+
+6
+00:05:10.977 --> 00:06:49.403
+<v Devon>Physics gives us an exhaustive coordinate grid! Every signal crossing from a living organism into silicon must ride one of seven physical energy or field carriers—mechanical and deictic kinematics, acoustic and vibrational waves, optical and photonic radiation, somatic bioelectric surface potentials like wrist sEMG, neural electrophysiological fields like ECoG and microelectrode spikes, magnetic and quantum-spin fields like OPM-MEG, or chemical and metabolic concentrations—sampled across four causal transduction depths from central neural intent down to environmental contact! Crossing seven carriers by four depths yields our complete 7-by-4, 28-cell Biophysical Input Atlas in /data/sensory-channels/theoretical-input-channel-atlas.json! On top of that atlas, the Referent Triangle theorem proves that human intent I equals Phi of c_sense, target object o in shared scene S_t, and pragmatic common ground G_t. If you are thirsty and point at a closed cupboard, a bare 1D noun either says cupboard and misses the cup inside, or says cup and forgets the closed door—whereas binding deictic ray, scene graph, and goal resolves deterministically to Retrieve(ceramic_cup, via=Open(cupboard)), passing 120 out of 120 multi-channel LIQB1 intent trials at 100.0 percent versus just 4 out of 120—3.33 percent—for 1D text!
+
+7
+00:06:49.593 --> 00:07:12.965
+<v Nia>Let us inspect the exact Rust conformance receipt in Universal Coding Basis v2.3.0 at commit 3514d91! You shipped the new @sense tier across four canonical .liq examples, tested sub-150-millisecond biological ERN error vetoes, and enforced a strict rule that @joule energy metadata must stay optional at runtime. What did the test harness record?
+
+8
+00:07:13.235 --> 00:08:40.207
+<v Devon>Every check in /data/ucb/liquid-sensory-channels-conformance.json passed with zero exceptions! Across 32 conformance trials exercising all seven physical carriers, UCB v2.3.0's @sense tier scored 32 out of 32 exact Referent Triangle passes versus 0 out of 32 for the 1D word baseline—including 8 of 8 container-deixis trials and 8 of 8 zero-word twin-object spatial disambiguations! Even better, look at biological error vetoing: when a decoder misreads a reach, the human brain emits a frontocentral Error-Related Negativity—an ERN potential—within 80 to 150 milliseconds, hundreds of milliseconds before anyone can say the word stop! In 8 out of 8 ERN veto trials, mapping that neural spike onto LIQB1's paraconsistent refutation rail immediately blocked premature solid actuation! Simultaneously, making @joule strictly Option<JouleEnvelope> passed 8 out of 8 bit-exact meter-optional replays—proving an unmetered wheelchair or BCI controller never stalls for lack of a power shunt—and all four .liq scores, from cupboard deixis and BCI ERN veto to continuous sEMG grip and verify-first RAID GEMM, round-trip bijectively into 64 bytes!
+
+9
+00:08:40.477 --> 00:09:08.178
+<v Priya>A biological ERN veto halting actuation in hardware before conscious speech even forms—that is interface engineering grounded in real neurobiology! Now let us step into Segment two: Study thirty-eight, Computational RAID for Liquid Silicon at /papers/computational-raid-liquid-silicon/, and the full 27-crate workspace in UCB v2.3.0! Why did we need Computational RAID instead of cloud moats, peak-TOPS spec sheets, or static five-way Byzantine replication?
+
+10
+00:09:08.448 --> 00:10:58.259
+<v Devon>Because compute access is the product, and a moat is not! Across eight-point-three billion people, capability sits stranded inside laptops, workstations, and edge modules locked behind single-vendor software silos. Yet forty years of Single-System-Image kernels—from MOSIX, Sprite, Amoeba, and Plan 9 to Kerrighed and our own mac-ssi—teach a hard physical lesson: pretending separate machines share uniform RAM over LAN wires 14,124 times slower than Apple UltraFusion slowed a 66-gigabyte model from 40 tokens per second on one M3 Ultra down to 22 tokens per second across three Macs! Meanwhile, naive Byzantine replication burns 5.0x compute energy, and wrapping dense matrices in homomorphic encryption or zkML inflates prover energy ten-thousand-fold! Computational RAID schedules capability-sandboxed seL4 protection domains and WASI capsules over exact-integer morphisms where owner custody stays revocable at any instant. Across live multi-vendor runs on Apple M3 Ultra ARM64 via rootless macmon IOReport, AMD Ryzen AI Max Plus 395 Zen 5 via Linux RAPL and amdgpu, and Intel Core i9-13900H x86_64 via RAPL, all five benchmark workloads emit 100 percent identical SHA-256 and BLAKE3 digests while energy winners flip by 4.4x to 6.0x—and all 10 out of 10 Liquid Silicon hardware, FPGA, MCU, WASI, CMOS RTL, and SPICE targets hold zero-bit drift!
+
+11
+00:10:58.449 --> 00:11:24.597
+<v Nia>Now put the adversarial fault-injection numbers on the desk, Devon! You pre-registered seven falsifiers—CRAID-F0 through CRAID-F6—and ran 10,000 deterministic fault trials per hypothesis. What happens when an untrusted or radiation-upset worker crafts a nullspace matrix corruption specifically to fool classical Huang–Abraham ABFT checksums—and how do you price cryogenic baselines without mixing meter classes?
+
+12
+00:11:24.867 --> 00:13:16.835
+<v Devon>Fixed-checksum ABFT gets bypassed 100 percent of the time by an adversary who knows the checksum vector—and our post-commit secret-seed Freivalds verifier over the 61-bit Mersenne prime field Fp61 catches 10,000 out of 10,000 forged matrices in O(n^2) time at just 1.0057x single-run energy at dimension 4096! Walk right down /data/ucb/computational-raid-conformance.json across CRAID-F0 through CRAID-F6: first, for branchy non-linear kernels, our ordered policy compiler sets parity_eligible to false and routes to escalating quorums—where resolve_bft_quorum_5 heals any two Byzantine faults and Compare-3 escalating to 3-of-5 saves 39.90 percent energy on homogeneous nodes and 72.89 percent when joule-sorted, missing 0 of 10,000 faults! Second, for linear algebra, Lagrange Coded Computing—LCC at K = 4, N = 8—heals all 28 two-fault worker pairs, while Reed–Solomon K = 8, N = 12 runs at 0.301x the energy of a five-way mirror! Third, capability-sized linear-programming striping collapses a 102-millisecond naive equal-split straggler bottleneck down to 10 milliseconds, saving 45.02 percent energy! And fourth, our 750-picojoule Carnot-weighted cryogenic figure stays strictly tagged est_j—never mixed with Linux RAPL or macmon reported_j or TI INA238 shunt measured_j, while sub-unity broken Landauer meters are rejected outright!
+
+13
+00:13:17.105 --> 00:13:45.031
+<v Priya>Ten thousand out of ten thousand adversarial ABFT bypasses caught at barely half a percent energy overhead! And inside the same commit 3514d91, Universal Coding Basis v2.3.0 expands to 27 forbid-unsafe crates by shipping its twenty-seventh crate, ucb-treesitter! How does linking real C tree-sitter 0.26 Concrete Syntax Tree parsers raise the bar alongside 366 measured grammars and 411 census grammars?
+
+14
+00:13:45.301 --> 00:15:10.619
+<v Devon>Earlier grammar audits read static JSON node inventories; critics could always ask whether live C parser tables emit concrete syntax nodes that escape static tables! So ucb-treesitter links six real C tree-sitter 0.26 Concrete Syntax Tree grammars—Rust, Python, C, JavaScript, Go, and Bash—directly against our classifier in /data/treesitter-cst-conformance.json! Across 1,370 raw JSON entries and 722 named entries including 32 supertypes, all 690 concrete named productions across those six compiled C grammars hit 10,000 basis points—100.0 percent deterministic coverage across Tier-1 lexicon, Tier-2 field-structural, and Tier-3 leaf-terminal rules! Zooming out across the full UCB v2.3.0 workspace at commit 3514d91, we now verify 366 measured grammars with zero SemanticGenerator catch-all residuals and 411 deduplicated Tree-sitter census grammars—while keeping 131 census v1 permanently retired as a headline, distinct from our 64 N64 BondWord(u32) compiler generators and candidate L*_phi!
+
+15
+00:15:10.809 --> 00:15:36.575
+<v Nia>That closes the loop between static grammar tables and live C CST parsing completely! Now let us pivot into Segment three: our Wave-17 operating-kernel and ecosystem spine! Start at the bare-metal microkernel foundation—Horizon H66 at commit 5b0bbc2. What landed across its 44 seL4 protection domains, multi-board boot parity, sovereign cryptography, and formal proofs?
+
+16
+00:15:36.845 --> 00:16:42.827
+<v Devon>Horizon H66 at commit 5b0bbc2 hardens every layer of the Hardware-Invariant Operating Substrate! First, the seL4 capability topology scales to 44 isolated Protection Domains driven by an O(1) constant-time EpochMux scheduler and deterministic 64-slot VirtIO TX ring reclamation with zero descriptor leaks. Second, bare-metal boot parity holds cleanly across seven ARMv8-EL2 and RISC-V 64-bit hardware and QEMU board targets! Third, Horizon H66 ships a five-cipher Sovereign CryptoProfile uniting SM3 and SM4, CNSA 2.0, Korean post-quantum KpqC, and European Cyber Resilience Act—EU CRA—profiles, anchored to hardware-rooted DICE and PUF Entity Attestation Tokens! And fourth, H66 integrates 36-layer Qwen3 MMR deterministic inference alongside 201 machine-checked WaiosProofs theorems!
+
+17
+00:16:43.097 --> 00:16:59.789
+<v Priya>Two hundred and one machine-checked WaiosProofs theorems and seven-board ARMv8-EL2 and RISC-V64 boot parity! Move right up into data systems and planetary reference infrastructure: what milestones just shipped in JouleDB v0.42.0 and Commons Scholar v96?
+
+18
+00:17:00.059 --> 00:18:26.246
+<v Devon>JouleDB v0.42.0 delivers huge gains in both analytical latency and streaming write endurance! Its Model Context Protocol surface reaches 140 MCP tools and its universal zero-parse Content-Addressed Storage expands to 83 native binary formats. In the storage and indexing engine, DynamicPGM learned piece-wise geometric indexes hit a 736.34x footprint-and-lookup advantage, while JMDL zero-scan Change Data Capture incremental DBSP cuts write amplification by 10,045.9x! On analytical and transactional benchmarks, JouleDB v0.42.0 drives TPC-H scale-factor-one down to 270.4 milliseconds, improves scale-factor-ten to a 1.21x geometric mean, and clocks 23,206 transactions per second on our PostgreSQL 18.7 sweep! Paired directly with it, Commons Scholar v96 expands to 80 MCP tools across 55 discovery languages and 36 Open-Access full-text languages, launches the interactive /liquid observatory, and passes 478 out of 478 headless Chrome DevTools Protocol verification checks!
+
+19
+00:18:26.436 --> 00:18:49.333
+<v Nia>Over ten-thousand-fold lower write amplification in JMDL zero-scan CDC DBSP and 270.4 milliseconds on TPC-H scale-factor-one! Now complete the Wave-17 spine audit across formal mathematics, multi-agent collaboration, CAD and CAE engineering, capability browsing, planetary simulation, and post-binary logic!
+
+20
+00:18:49.603 --> 00:20:01.861
+<v Devon>Every single sister platform advanced in lockstep! MathGround v85.0.0 completes Phase LXXX—HMI 10.9—scaling to 524 MCP tools, 1,080 mathematical pillars, 368 engineering waves, 84 verification gates, and 585 six-kernel Lean proofs with zero sorrys! Wateringhole v0.94.0 expands to 233 collaboration tools, 216 MCP endpoints, 108 self-contained apps, and 103 OpenAPI routes. Ferrum v70.0.0 reaches 572 MCP CAD, CAE, and physical simulation tools; waibrowser v64.0.0 enforces all 68 out of 68 capability security postures; PSCI Wave 12 advances cross-domain scientific simulation; and post-binary v1.8.0 aligns ternary, dual-rail NCL, and multi-valued logic verification right across the stack!
+
+21
+00:20:02.131 --> 00:20:59.244
+<v Priya>And to make sure every single proof, receipt, and interactive experiment is open to readers worldwide, Wave seventeen expands our 15-language research corpus to 353 full translations and 518 localized pages, alongside Guided Lab twenty-five and Replication Kit twenty-seven—where anyone can replay the 64-byte LIQB1 sensory channel trials, the 28-cell biophysical input atlas, and all 10,000-trial CRAID-F0 through CRAID-F6 Computational RAID fault injections from scratch! Across every page, receipt, and broadcast, measured_j inline shunt joules, reported_j hardware counters, est_j analytical and Carnot SPICE models, and unmetered software contracts remain strictly orthogonal and never summed. Thank you to Nia and Devon, and thank you for listening to Episode thirty-one of OpenIE Research Radio—explore Studies thirty-six, thirty-seven, and thirty-eight, Guided Lab twenty-five, and Replication Kit twenty-seven at research.openie.dev!

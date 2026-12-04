@@ -330,8 +330,8 @@
   ],
   "canonical_id": "art:radio:ep07-time-as-an-index:5e0f07fa791942e7",
   "wai_envelope_url": "/media/radio/wai/ep07-time-as-an-index.wai",
-  "wai_content_blake3": "8c0d41f1277d6d7e028d3671423a8fee5f5be3498cfd48c11f217ccaddb77ddd",
-  "wai_sha256": "3ec777eb9bbb027cb40b52b6c4db60be85210fa0c5e443caf98c7d449ff0fdd4",
-  "wai_byte_length": 5097,
+  "wai_content_blake3": "81ec1eb9e4927335d8c67da15361f385f68ade1bc6f2e60adba3ad702b4ba729",
+  "wai_sha256": "26a98a44fd9ae20717f50087a4fb6f83a7435f8d1ecc7d015d6a29bd3e71c606",
+  "wai_byte_length": 5005,
   "commons_citation_url": "https://scholar.askdavidc.ai/idea?id=beb2f2ee9df1c227"
 }

@@ -433,8 +433,8 @@
   ],
   "canonical_id": "art:radio:ep10-stack-three-altitudes-desk:5663ff95c40c762b",
   "wai_envelope_url": "/media/radio/wai/ep10-stack-three-altitudes-desk.wai",
-  "wai_content_blake3": "945818624d80141a86b46d29ec0a400bbc7ca08e581dbe1f2604b20abce4f849",
-  "wai_sha256": "e2139743a47b54dd9c9aca42e79623529f3d5f505d622c384206dc40fe23f5e1",
-  "wai_byte_length": 5162,
+  "wai_content_blake3": "b15cbf2b57b58f76af474b4e7209969e1605c4a1cec17566c60d37e1e2892ccf",
+  "wai_sha256": "37b73f47fa2ad13b3c006965d26d7e6a5bac1ac264d46aee77ec4b670a39ddda",
+  "wai_byte_length": 5075,
   "commons_citation_url": "https://scholar.askdavidc.ai/idea?id=146829a81a9dd873"
 }

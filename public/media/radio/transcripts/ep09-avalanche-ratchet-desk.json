@@ -457,8 +457,8 @@
   ],
   "canonical_id": "art:radio:ep09-avalanche-ratchet-desk:3f301ab0f83fb4e1",
   "wai_envelope_url": "/media/radio/wai/ep09-avalanche-ratchet-desk.wai",
-  "wai_content_blake3": "0d6523f576f4538c76f5f9f40991d9d906c7cb276974be9b0ceb1dba7ee9a975",
-  "wai_sha256": "2ebb28fd00b7f3b196b6a751eeb2d1d5fa2c72a201bce9389ec5eaa38c441691",
-  "wai_byte_length": 5307,
+  "wai_content_blake3": "d01b5a102c122fe3d9b85d2881d176fdba6d9e60e7e699d505d3e2f7f3474216",
+  "wai_sha256": "fea3cc37a2ad57e77245a400fd83b37e305fcecf3003906b2ebdae47de56633b",
+  "wai_byte_length": 5167,
   "commons_citation_url": "https://scholar.askdavidc.ai/idea?id=2ada3e0c6c4ef228"
 }

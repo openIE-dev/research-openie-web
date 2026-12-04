@@ -1,10 +1,10 @@
 {
   "name": "OpenIE Research & Language Constellation",
   "aliases": ["research.openie.dev", "Language Constellation", "Open Interface Engineering Research"],
-  "description": "Open-access research catalog and neutral measured map of programming languages and the computation stack: 36 primary study routes (35 studies.json entries + Constellation, 280 / 280 localized editions), Study #36 Liquid Language (.liq / 64B LIQB1 wire score, partition-invariant Lambda* rank-5 basis proved in Lean 4 L1..L8, 37/37 verified DOIs, clockless NCL TH22 silicon, 0/32 vs 11/32 BPE collisions), Study #35 candidate L*_phi (Wave-1+2 17/21 tracks across 26 /data/lstar/ receipts, k = 10 + 1 seal at kappa = 4.0, 64/64 holdouts, executable 24/24 molecules -> C99 in ucb-lstar; census v1 131 retired as headline), Study #34 Three-Body Solution (Periodic Stack 265/34/232), Universal Coding Basis v2.2.0 (@ 06e8d17, 26 crates, 366 grammars, 47 zero-sorry Lean 4.36 theorems + 13 BasisOptimality, blind 64-bit QF_BV+LRAT miter, RFC 8032 Ed25519, BondWord(u32) 144/144, Landauer v3 selected23, ucb-arrive 270/270), JouleDB v0.40.0 (@ 0ecbd2c, 132 MCP, 67-format CAS, FastLanes-1024, SuRF), Commons Scholar v96 (v0.70.0 @ bb7c13d, 80 MCP, /liquid, /watch, /truth-lock, /threebody, 478/478 CDP), MathGround v82.0.0 (@ 741afa4, HMI 10.6, 512 MCP, 1,032 pillars, 356 waves, 81 gates, 570 Lean proofs), Wateringhole v0.91.0 (@ 320bea83, 221 tools, 204 MCP, 102 apps), 24 Guided Labs, 36 Apache-2.0 Replication Kits (Kit #1..#26), 87+ /data/ receipts, 41 TV study sets (205 films), and 30 Research Radio broadcasts (ep01..ep30).",
+  "description": "Open-access research catalog and neutral measured map of programming languages and the computation stack: 38 primary study routes (37 studies.json entries + Constellation, 15 languages: en + 14 localized = 518 localized pages, 363 full-text pages incl. 100% 37/37 across es, fr, de, pt, zh-Hans, zh-Hant, ja, hi, ar plus Studies #22 & #34-#38 in ko, ru, id, vi, tr), Study #38 Computational RAID for Liquid Silicon (live 3-vendor M3 Ultra + Zen 5 + i9-13900H reported_j digests, 7/7 10k-trial RAID suite: Freivalds Fp61, LCC K=4/N=8, H0 -72.89% energy, LP striping, 10/10 zero-bit targets), Study #37 Beyond Sensory Channel Collapse (7x4 biophysical input atlas across 28 cells / 34 modalities / 53 DOIs, Lean 4 L9-L10, @sense 32/32 vs 0/32 1D word & 120/120 vs 4/120 w/ ERN veto), Study #36 Liquid Language (.liq / 64B LIQB1 wire score, partition-invariant Lambda* rank-5 basis proved in Lean 4 L1..L8, 37/37 verified DOIs, clockless NCL TH22 silicon), Study #35 candidate L*_phi (Wave-1+2 17/21 tracks, executable 24/24 molecules -> C99 in ucb-lstar; census v1 131 retired as headline), Study #34 Three-Body Solution (Periodic Stack 265/34/232), Universal Coding Basis v2.3.0 (@ 3514d91, 27 crates, 372 measured grammars / 411 census + ucb-treesitter 6 C CST / 690 productions, 59 zero-sorry UCB Lean 4.36 theorems), Horizon H66 (@ 5b0bbc2, 44-PD seL4 O(1) EpochMux, 64-slot VirtIO TX reclaim, 7-board ARMv8-EL2/RISC-V64 boot parity, 5-cipher Sovereign CryptoProfile, 201 WaiosProofs theorems), JouleDB v0.42.0 (@ 0a37edb, 140 MCP, 83-format CAS, DynamicPGM 736.34x, zero-scan CDC DBSP 10,045.9x lower write amp, 270.4 ms 1.32x SF=1 & 1.21x SF=10 TPC-H, 8/8 PG18.7 OLTP 23,206 TPS), Commons Scholar v96 (v0.70.0 @ bb7c13d, 80 MCP, 55 discovery / 36 OA langs, /liquid, /watch, /truth-lock, 478/478 CDP), MathGround v85.0.0 (@ e6a67ec / 8be6222, HMI 10.9, 524 MCP, 1,080 pillars, 368 waves, 84 gates, 585 Lean proofs), Wateringhole v0.94.0 (@ d765bfdf, 233 tools, 216 MCP, 108 apps), Ferrum v70.0.0 (@ 3e4613b1, 572 MCP), waibrowser v64.0.0 (@ a7101fe, 68/68 postures), PSCI Wave 12 (@ de75223, 168 tools, 98 skills), post-binary v1.8.0 (@ e17c106), 25 Guided Labs (Lab #1..#25), 28 Apache-2.0 Replication Kits (Kit #1..#28), 41 TV study sets (205 films), 31 Research Radio broadcasts (ep01..ep31), 72 Braille transcripts (73 HTML pages), and 70 Chronicle entries.",
   "url": "https://research.openie.dev/",
   "constellationUrl": "https://research.openie.dev/constellation/",
-  "version": "2.0.0",
+  "version": "2.3.0",
   "provider": { "organization": "Open Interface Engineering, Inc.", "url": "https://openie.dev" },
   "capabilities": { "extendedAgentCard": false, "streaming": false, "pushNotifications": false },
   "defaultInputModes": ["text/plain", "application/json"],
@@ -12,17 +12,17 @@
   "skills": [
     {
       "id": "language-coverage",
-      "name": "Language Constellation & 366-grammar coverage lookup",
-      "description": "Return measured named-node coverage across 12,117 catalogued languages, 366/366 UCB v2.2.0 (@ 06e8d17) measured grammars (0 explicit residuals), 270/270 ucb-arrive Constellation closure, Study #36 derived rank-5 Lambda* / 64B LIQB1 (37 DOIs, 0/32 collisions), and Study #35 replayable (U, O, R) delta scores (323 scored, 11,794 catalogued_and_unscored; census v1 131 retained strictly as historical G1 theta~=8.8% footnote).",
-      "tags": ["languages", "coverage", "tree-sitter", "ontology", "ucb-v2-0", "candidate-lstar"],
-      "examples": ["What is the measured coverage and Landauer v3 ratio of Rust?", "Compare 131 census v1, 64 N64 IR generators, and candidate L*_phi."]
+      "name": "Language Constellation, ucb-treesitter (6 C CST / 690 productions / 411 census) & 366-grammar coverage lookup",
+      "description": "Return measured named-node coverage across 12,117 catalogued languages, 366/366 UCB v2.3.0 (@ 3514d91) measured grammars (0 SemanticGenerator residuals), ucb-treesitter 6 linked C tree-sitter 0.26 CST grammars (690 concrete named productions, 411 deduplicated census grammars), Study #37 @sense 7-carrier BCI Referent Triangle (Lean L9-L10, 32/32 vs 0/32 1D word), Study #36 derived rank-5 Lambda* / 64B LIQB1, and Study #35 replayable (U, O, R) delta scores (census v1 131 retained strictly as historical G1 theta~=8.8% footnote).",
+      "tags": ["languages", "coverage", "tree-sitter", "ontology", "ucb-v2-3", "sensory-bci", "candidate-lstar"],
+      "examples": ["What is the measured CST coverage and Landauer v3 ratio of Rust?", "Compare 131 census v1, 64 N64 IR generators, candidate L*_phi, and .liq 5-axis Lambda*."]
     },
     {
       "id": "emission-templates",
-      "name": "BondWord(u32) port-and-effect composition & Landed(m, L) round-trip projection",
-      "description": "Inspect the 256-byte BondWord(u32) port-and-effect table across 64 N64 generators (/data/bond-interfaces-64.jsonl), 144/144 BOND-F3 mutant kills, and 144/144 exact 24x6 Landed(m, L) round-trip projections across Rust, Python, TypeScript, C, Go, and WAT (/data/bonding-arrive-v1-9-conformance.json).",
-      "tags": ["translation", "emission", "lut", "bondword", "landed"],
-      "examples": ["Show mol-01 BondWord(u32) footprint and Landed(m, L) CID parity across 6 languages."]
+      "name": "BondWord(u32) composition, Landed(m, L) round-trips & Computational RAID (Fp61 / LCC K=4,N=8)",
+      "description": "Inspect the 256-byte BondWord(u32) port-and-effect table across 64 N64 generators (/data/bond-interfaces-64.jsonl), 144/144 BOND-F3 mutant kills, 144/144 exact 24x6 Landed(m, L) round-trip projections, and Study #38 #![no_std] ucb-silicon::raid (Freivalds Fp61, LCC K=4/N=8 healing all 28 two-fault pairs, resolve_bft_quorum_5, 10/10 zero-bit Liquid Silicon targets).",
+      "tags": ["translation", "emission", "lut", "bondword", "landed", "computational-raid"],
+      "examples": ["How does Freivalds Fp61 catch forged Huang-Abraham ABFT checksums across 10/10 Liquid Silicon targets?"]
     },
     {
       "id": "compiler-landscape",
@@ -33,10 +33,10 @@
     },
     {
       "id": "derive-evidence",
-      "name": "Catalog search, 24 Guided Labs, 36 Replication Kits (Kit #1..#26) & 87 /data/ receipts",
-      "description": "Browse 36 primary study routes (35 studies.json studies + Constellation, 280 localized editions), Guided Lab #24 (/tutorials/?lab=lab-24-liquid-language-liqb1-ncl), Replication Kit #26 (/replication/#ucb-v2-2-liquid-liqb1-ncl), Guided Lab #23 (/tutorials/?lab=lab-23-ucb-v2-0-threebody-arrive-lstar), Replication Kit #25 (/replication/#ucb-v2-0-threebody-arrive-lstar), 41 TV study sets (205 films), and 30 Research Radio broadcasts (ep01..ep30).",
-      "tags": ["risc-v", "derivation", "verification", "tutorials", "replication", "radio-ep30", "liquid-language", "liqb1"],
-      "examples": ["Open Guided Lab #24 or Replication Kit #26 for UCB v2.2.0, Liquid Language Lambda*, and 64B LIQB1."]
+      "name": "Catalog search, 25 Guided Labs, 28 Replication Kits (Kit #1..#28), 31 Radio Broadcasts & 100+ /data/ receipts",
+      "description": "Browse 38 primary study routes (37 studies.json studies + Constellation, 15 languages / 363 full-text / 518 localized editions), Guided Lab #25 (/tutorials/?lab=lab-25-ucb-v2-3-sensory-bci-raid-h66), Replication Kits #27-#28 (/replication/#ucb-v2-3-sensory-bci-computational-raid-h66 & #computational-raid-liquid-silicon), Guided Lab #24, Replication Kit #26, 41 TV study sets (205 films), 31 Research Radio broadcasts (ep01..ep31 incl. ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42), 72 Braille transcripts, and 70 Chronicle entries.",
+      "tags": ["risc-v", "derivation", "verification", "tutorials", "replication", "radio-ep31", "computational-raid", "sensory-bci", "liquid-language", "liqb1"],
+      "examples": ["Open Guided Lab #25 or Replication Kit #27 for UCB v2.3.0, Study #37 @sense BCI, Study #38 Computational RAID, and Horizon H66."]
     }
   ],
   "epistemicContract": {
@@ -46,29 +46,43 @@
     "verificationUrl": "https://blog.openie.dev/verification/"
   },
   "ecosystemSummary": {
-    "primaryStudyRoutesCount": 36,
-    "studiesJsonEntriesCount": 35,
-    "localizedEditionsCount": 280,
-    "guidedLabsCount": 24,
-    "replicationKitsCount": 26,
-    "primaryDataArtifactsCount": 87,
-    "radioEpisodesCount": 30,
+    "primaryStudyRoutesCount": 38,
+    "studiesJsonEntriesCount": 37,
+    "languagesTotalCount": 15,
+    "localizedLanguagesCount": 14,
+    "fullTextLocalizedPagesCount": 363,
+    "localizedEditionsCount": 518,
+    "guidedLabsCount": 25,
+    "replicationKitsCount": 28,
+    "primaryDataArtifactsCount": 100,
+    "radioEpisodesCount": 31,
+    "latestRadioEpisode": "ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42",
+    "brailleTranscriptsCount": 72,
     "tvStudiesCount": 41,
     "tvFilmsCount": 205,
-    "ucbVersion": "v2.2.0 (@ 06e8d17, 26 crates, 366 grammars)",
-    "jouledbVersion": "v0.40.0 (@ 0ecbd2c, 132 MCP, 67-format CAS, FastLanes-1024, SuRF, 3-table CDC DBSP, 298.9 ms SF=1 & 1.34x SF=10 TPC-H)",
-    "scholarVersion": "v96 / v0.70.0 (@ bb7c13d, 80 MCP, https://scholar.askdavidc.ai/liquid)",
-    "mathgroundVersion": "v82.0.0 (@ 741afa4, HMI 10.6, 512 MCP, 1,032 pillars, 356 waves, 81 gates, 570 Lean proofs)",
-    "wateringholeVersion": "v0.91.0 (@ 320bea83, 221 tools, 204 MCP, 102 apps)",
-    "ferrumVersion": "v68.0.0 (556 MCP)",
-    "waibrowserVersion": "v62.0.0 (64/64 postures)",
-    "psciVersion": "Wave 10"
+    "chronicleEntriesCount": 70,
+    "ucbVersion": "v2.3.0 (@ 3514d91, 27 crates, 372 measured grammars / 411 census + 6 C CST / 690 productions, 10/10 zero-bit targets)",
+    "horizonVersion": "H66 (@ 5b0bbc2, 44-PD seL4 O(1) EpochMux, 64-slot VirtIO TX, 7-board boot, 5 CryptoProfiles, 201 WaiosProofs)",
+    "jouledbVersion": "v0.42.0 (@ 0a37edb, 140 MCP, 83-format CAS, DynamicPGM 736.34x, zero-scan CDC DBSP 10,045.9x, 270.4 ms 1.32x SF=1 & 1.21x SF=10 TPC-H, 8/8 PG18.7 OLTP 23,206 TPS)",
+    "scholarVersion": "v96 / v0.70.0 (@ bb7c13d, 80 MCP, 55 discovery / 36 OA langs, https://scholar.askdavidc.ai/liquid, 478/478 CDP)",
+    "mathgroundVersion": "v85.0.0 (@ e6a67ec / 8be6222, Phase LXXX HMI 10.9, 524 MCP, 1,080 pillars, 368 waves, 84 gates, 585 Lean proofs)",
+    "wateringholeVersion": "v0.94.0 (@ d765bfdf, Wave 78 z=51, 233 tools, 216 MCP, 108 apps, 103 OpenAPI paths)",
+    "ferrumVersion": "v70.0.0 (@ 3e4613b1, Wave 28, 572 MCP across 149/149 crates, 31 WGSL @compute kernels)",
+    "waibrowserVersion": "v64.0.0 (@ a7101fe, 68/68 postures, 36-locale RTL, 208/208 WPT, 1,385/1,385 C1-C688)",
+    "psciVersion": "Wave 12 (@ de75223 / 7bb0251, Phases 133-136, 168 tools, 98 skills)",
+    "postBinaryVersion": "v1.8.0 (@ e17c106, BitNet b1.58-2B-4T W1.58A8 + Q8_G64 0-ULP lm_head, P2.4 100k wgpu RNS-1024, Check #50)"
   },
   "dataEndpoints": {
     "agentCard": "https://research.openie.dev/.well-known/agent-card.json",
     "catalog": "https://research.openie.dev/catalog.json",
     "dataset": "https://research.openie.dev/constellation/data.json",
-    "ucbManifest": "https://research.openie.dev/data/ucb-v2-0-manifest.json",
+    "ucbManifest": "https://research.openie.dev/data/ucb-v2-3-manifest.json",
+    "treesitterCstConformance": "https://research.openie.dev/data/treesitter-cst-conformance.json",
+    "liquidSensoryConformance": "https://research.openie.dev/data/liquid-sensory-channels-conformance.json",
+    "computationalRaidConformance": "https://research.openie.dev/data/computational-raid-conformance.json",
+    "sensoryChannelsManifest": "https://research.openie.dev/data/sensory-channels/manifest.json",
+    "liquidRaidManifest": "https://research.openie.dev/data/liquid-raid/manifest.json",
+    "liquidLanguageManifest": "https://research.openie.dev/data/liquid-language/manifest.json",
     "threebodyConformance": "https://research.openie.dev/data/threebody-v2-0-conformance.json",
     "bondingArriveConformance": "https://research.openie.dev/data/bonding-arrive-v1-9-conformance.json",
     "lstarManifest": "https://research.openie.dev/data/lstar/manifest.json",

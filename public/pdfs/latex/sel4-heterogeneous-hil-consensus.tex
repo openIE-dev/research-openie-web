@@ -1,30 +1,52 @@
+% Options for packages loaded elsewhere
 \PassOptionsToPackage{unicode}{hyperref}
 \PassOptionsToPackage{hyphens}{url}
 \PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
-\documentclass[10pt,letterpaper]{article}
-
+\documentclass[
+  10pt,
+]{article}
 \usepackage{xcolor}
-\usepackage[margin=2.0cm]{geometry}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
 \usepackage{lmodern}
-\usepackage{amsmath,amssymb,amsfonts,mathtools}
-\usepackage{textcomp}
-\usepackage{microtype}
-\usepackage{parskip}
-\usepackage{longtable,booktabs,array,calc}
-\usepackage{caption}
-\captionsetup[table]{skip=6pt,font=small,labelfont=bf}
-\captionsetup[figure]{font=small,labelfont=bf}
-\newcounter{none}
-\usepackage{etoolbox}
-\AtBeginEnvironment{longtable}{\footnotesize}
-\usepackage{graphicx}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{color}
 \usepackage{fancyvrb}
 \newcommand{\VerbBar}{|}
 \newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
-\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\},fontsize=\footnotesize}
-\RecustomVerbatimEnvironment{verbatim}{Verbatim}{fontsize=\footnotesize}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
 \newenvironment{Shaded}{}{}
-\newcommand{\AlertTok}[1]{\textcolor[rgb]{0.80,0.00,0.00}{\textbf{#1}}}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
 \newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
 \newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.49,0.56,0.16}{#1}}
 \newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
@@ -37,7 +59,7 @@
 \newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.56,0.13,0.00}{#1}}
 \newcommand{\DecValTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
 \newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.73,0.13,0.13}{\textit{#1}}}
-\newcommand{\ErrorTok}[1]{\textcolor[rgb]{0.80,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
 \newcommand{\ExtensionTok}[1]{#1}
 \newcommand{\FloatTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
 \newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.02,0.16,0.49}{#1}}
@@ -55,162 +77,129 @@
 \newcommand{\VariableTok}[1]{\textcolor[rgb]{0.10,0.09,0.49}{#1}}
 \newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
 \newcommand{\WarningTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
-
+\usepackage{longtable,booktabs,array}
+\usepackage{caption}
+\captionsetup[table]{skip=6pt}
+\newcounter{none} % for unnumbered tables
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage{fontspec}
+\setmainfont{STIX Two Text}
+\setmonofont{Menlo}[Scale=0.85]
+\usepackage{xeCJK}
+\setCJKmainfont{Songti SC}
+\setCJKmonofont{Songti SC}
+\usepackage{microtype}
+\usepackage{etoolbox}
+\AtBeginEnvironment{longtable}{\footnotesize}
+\usepackage{xurl}
+\setlength{\emergencystretch}{3em}
+\hfuzz=8pt
+\sloppy
+\usepackage{unicode-math}
+\setmathfont{STIX Two Math}
 \usepackage{newunicodechar}
-\newunicodechar{µ}{\ifmmode\mu\else\textmu\fi}
-\newunicodechar{°}{\ifmmode^\circ\else\textdegree\fi}
-\newunicodechar{·}{\ifmmode\cdot\else\textperiodcentered\fi}
-\newunicodechar{×}{\ensuremath{\times}}
-\newunicodechar{±}{\ensuremath{\pm}}
-\newunicodechar{⊥}{\ensuremath{\perp}}
-\newunicodechar{⊗}{\ensuremath{\otimes}}
-\newunicodechar{⊕}{\ensuremath{\oplus}}
+\newunicodechar{→}{\ensuremath{\rightarrow}}
+\newunicodechar{∎}{\ensuremath{\blacksquare}}
+\newunicodechar{≠}{\ensuremath{\neq}}
+\newunicodechar{≈}{\ensuremath{\approx}}
+\newunicodechar{↔}{\ensuremath{\leftrightarrow}}
+\newunicodechar{≪}{\ensuremath{\ll}}
+\newunicodechar{≫}{\ensuremath{\gg}}
+\newunicodechar{↛}{\ensuremath{\nrightarrow}}
+\newunicodechar{・}{\textperiodcentered}
+\newunicodechar{⇒}{\ensuremath{\Rightarrow}}
+\newunicodechar{⇔}{\ensuremath{\Leftrightarrow}}
+\newunicodechar{∪}{\ensuremath{\cup}}
+\newunicodechar{∩}{\ensuremath{\cap}}
+\newunicodechar{⊂}{\ensuremath{\subset}}
+\newunicodechar{⊆}{\ensuremath{\subseteq}}
 \newunicodechar{∈}{\ensuremath{\in}}
 \newunicodechar{∉}{\ensuremath{\notin}}
 \newunicodechar{∃}{\ensuremath{\exists}}
 \newunicodechar{∀}{\ensuremath{\forall}}
-\newunicodechar{²}{\ensuremath{^{2}}}
-\newunicodechar{³}{\ensuremath{^{3}}}
-\newunicodechar{¹}{\ensuremath{^{1}}}
-\newunicodechar{⁰}{\ensuremath{^{0}}}
-\newunicodechar{⁴}{\ensuremath{^{4}}}
-\newunicodechar{⁵}{\ensuremath{^{5}}}
-\newunicodechar{⁶}{\ensuremath{^{6}}}
-\newunicodechar{⁷}{\ensuremath{^{7}}}
-\newunicodechar{⁸}{\ensuremath{^{8}}}
-\newunicodechar{⁹}{\ensuremath{^{9}}}
-\newunicodechar{⁺}{\ensuremath{^{+}}}
-\newunicodechar{⁻}{\ensuremath{^{-}}}
-\newunicodechar{₀}{\ensuremath{_{0}}}
-\newunicodechar{₁}{\ensuremath{_{1}}}
-\newunicodechar{₂}{\ensuremath{_{2}}}
-\newunicodechar{₃}{\ensuremath{_{3}}}
-\newunicodechar{₄}{\ensuremath{_{4}}}
-\newunicodechar{ₙ}{\ensuremath{_{n}}}
-\newunicodechar{ν}{\ensuremath{\nu}}
-\newunicodechar{Δ}{\ensuremath{\Delta}}
-\newunicodechar{Ω}{\ensuremath{\Omega}}
-\newunicodechar{α}{\ensuremath{\alpha}}
-\newunicodechar{β}{\ensuremath{\beta}}
-\newunicodechar{γ}{\ensuremath{\gamma}}
-\newunicodechar{δ}{\ensuremath{\delta}}
-\newunicodechar{ε}{\ensuremath{\varepsilon}}
-\newunicodechar{θ}{\ensuremath{\theta}}
-\newunicodechar{κ}{\ensuremath{\kappa}}
-\newunicodechar{λ}{\ensuremath{\lambda}}
-\newunicodechar{π}{\ensuremath{\pi}}
-\newunicodechar{ρ}{\ensuremath{\rho}}
-\newunicodechar{σ}{\ensuremath{\sigma}}
-\newunicodechar{τ}{\ensuremath{\tau}}
-\newunicodechar{←}{\ensuremath{\leftarrow}}
-\newunicodechar{→}{\ensuremath{\rightarrow}}
-\newunicodechar{∎}{\ensuremath{\blacksquare}}
-\newunicodechar{−}{\ensuremath{-}}
-\newunicodechar{∧}{\ensuremath{\wedge}}
-\newunicodechar{∫}{\ensuremath{\int}}
-\newunicodechar{≈}{\ensuremath{\approx}}
-\newunicodechar{≤}{\ensuremath{\leq}}
+\newunicodechar{∧}{\ensuremath{\land}}
+\newunicodechar{∨}{\ensuremath{\lor}}
+\newunicodechar{¬}{\ensuremath{\neg}}
+\newunicodechar{≡}{\ensuremath{\equiv}}
+\newunicodechar{⊥}{\ensuremath{\perp}}
+\newunicodechar{⊕}{\ensuremath{\oplus}}
+\newunicodechar{⊗}{\ensuremath{\otimes}}
 \newunicodechar{≥}{\ensuremath{\geq}}
-\newunicodechar{⊆}{\ensuremath{\subseteq}}
-\newunicodechar{∞}{\ensuremath{\infty}}
-\newunicodechar{š}{\ifmmode\check{s}\else\v{s}\fi}
-\newunicodechar{✓}{\ensuremath{\checkmark}}
-\newunicodechar{≠}{\ensuremath{\neq}}
-\newunicodechar{↔}{\ensuremath{\leftrightarrow}}
-\newunicodechar{≪}{\ensuremath{\ll}}
-\newunicodechar{↛}{\ensuremath{\nrightarrow}}
-\newunicodechar{⇒}{\ensuremath{\Rightarrow}}
-\newunicodechar{∪}{\ensuremath{\cup}}
+\newunicodechar{≤}{\ensuremath{\leq}}
+\newunicodechar{⌈}{\ensuremath{\lceil}}
+\newunicodechar{⌉}{\ensuremath{\rceil}}
+\newunicodechar{⌊}{\ensuremath{\lfloor}}
+\newunicodechar{⌋}{\ensuremath{\rfloor}}
 \newunicodechar{⟨}{\ensuremath{\langle}}
 \newunicodechar{⟩}{\ensuremath{\rangle}}
-\newunicodechar{・}{\textperiodcentered}
-\newunicodechar{─}{-}
-\newunicodechar{│}{|}
-\newunicodechar{├}{+}
-\newunicodechar{└}{`}
-\newunicodechar{►}{>}
-
-\usepackage{xurl}
+\newunicodechar{★}{\ensuremath{\bigstar}}
+\newunicodechar{✦}{\ensuremath{\bigstar}}
 \usepackage{bookmark}
-\usepackage{hyperref}
-
-\setcounter{secnumdepth}{-\maxdimen}
-\providecommand{\tightlist}{\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}}
-\providecommand{\passthrough}[1]{#1}
-
-\definecolor{openieAmber}{HTML}{D97706}
-\definecolor{openieAmberBg}{HTML}{FFFBEB}
-\definecolor{openieAmberBorder}{HTML}{F59E0B}
-\definecolor{openieSlate}{HTML}{334155}
-\definecolor{openieDark}{HTML}{0F172A}
-\definecolor{openieCodeBg}{HTML}{F8FAFC}
-\definecolor{openieCodeBorder}{HTML}{CBD5E1}
-\definecolor{openieBlue}{HTML}{0057B8}
-
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+% fallback for those not using the hyperref driver hyperxmp:
+\makeatletter
+\@ifundefined{xmpquote}{\newcommand{\xmpquote}[1]{#1}}{}
+\makeatother
 \hypersetup{
-  pdftitle={Zero-Write Hardware-in-the-Loop Consensus Under seL4: Six-Engine QCM6490 Lockstep, Encrypted Dual-Ethos-U55 XIP, and Layer-2 Precision Time},
+  pdftitle={Zero-Write Hardware-in-the-Loop Consensus Under seL4: Six-Engine QCM6490 Lockstep{,} Encrypted Dual-Ethos-U55 XIP{,} and Layer-2 Precision Time},
   pdfauthor={David Charlot, Open Interface Engineering},
   colorlinks=true,
-  linkcolor=openieBlue,
-  citecolor=openieBlue,
-  urlcolor=openieBlue,
-  pdfcreator={XeTeX / Tectonic — Open Interface Engineering}
-}
+  linkcolor={blue},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={blue},
+  pdfcreator={LaTeX via pandoc}}
 
-\urlstyle{same}
-\setlength{\emergencystretch}{3em}
-\hfuzz=6pt
-\sloppy
-
-\newcommand{\openiefig}[3]{%
-  \IfFileExists{#1}{%
-    \includegraphics[width=#2\linewidth,height=0.70\textheight,keepaspectratio]{#1}%
-  }{%
-    \fcolorbox{openieCodeBorder}{openieCodeBg}{%
-      \parbox{0.92\linewidth}{\footnotesize\ttfamily Figure asset embedded in archival PDF; interactive/vector source: \url{#3}}%
-    }%
-  }%
-}
-
-\title{\vspace{-1.2em}\textbf{Zero-Write Hardware-in-the-Loop Consensus Under seL4: Six-Engine QCM6490 Lockstep, Encrypted Dual-Ethos-U55 XIP, and Layer-2 Precision Time}}
-\author{\textbf{David Charlot, Open Interface Engineering}\\[0.15em]
-{\small Research paper $\cdot$ Open Interface Engineering $\cdot$ \href{https://research.openie.dev}{research.openie.dev}}}
-\date{\small 2026-12-02 $\cdot$ Web: \href{https://research.openie.dev/papers/sel4-heterogeneous-hil-consensus/}{research.openie.dev/papers/sel4-heterogeneous-hil-consensus/} $\cdot$ Archival PDF: \href{https://research.openie.dev/pdfs/sel4-heterogeneous-hil-consensus.pdf}{/pdfs/sel4-heterogeneous-hil-consensus.pdf} (\href{https://research.openie.dev/pdfs/latex/sel4-heterogeneous-hil-consensus.tex}{.tex})}
+\title{Zero-Write Hardware-in-the-Loop Consensus Under seL4: Six-Engine
+QCM6490 Lockstep, Encrypted Dual-Ethos-U55 XIP, and Layer-2 Precision
+Time}
+\author{David Charlot, Open Interface Engineering}
+\date{3 December 2026. HTML:
+https://research.openie.dev/papers/sel4-heterogeneous-hil-consensus/}
 
 \begin{document}
 \maketitle
-\vspace{-0.6em}
-
-% OpenIE Measurement Honesty Callout Box
-\noindent\fcolorbox{openieAmberBorder}{openieAmberBg}{%
-  \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
-    \small\color{openieDark}%
-    \textbf{Measurement.} Research paper, open topic, not a journal final. Reports live physical hardware-in-the-loop consensus under a \texttt{GC}-minimized \texttt{43-PD} + \texttt{3-VM} (\texttt{3.81 MiB}, \texttt{1,323} \texttt{CapDL} objects, \texttt{28} zero-write passive gates, \texttt{+0} Ring-0 \texttt{LoC}) \texttt{seL4 Microkit 2.1.0} hypervisor (\texttt{Horizon waiOS-H65 @ db58d86 / 0166305}): \texttt{PD \#35} (\texttt{0x88CF WAIOSMEM}) \texttt{6}-engine / \texttt{9}-path \texttt{0}-bit lockstep on \texttt{Qualcomm QCM6490} (zero-copy FastRPC \texttt{rpcmem DMA-BUF} \texttt{4,096 B} \texttt{fd = 6} across \texttt{6} \texttt{QnnMem\_register} handles in a \texttt{3}-graph shared \texttt{QnnContext .bin} \texttt{numGraphs = 3}, \texttt{51 = 17$\times$3} ops, \texttt{37,944 B}, \texttt{CRC 0x55ae981c}, \texttt{2,182 $\mu$s} vs.\ \texttt{4,565 $\mu$s} = \texttt{2.09$\times$} faster + \texttt{VK\_EXT\_external\_memory\_dma\_buf} \texttt{0} CPU \texttt{memcpy} into \texttt{Adreno 643} \texttt{GL\_KHR\_shader\_subgroup\_ballot} \texttt{0xe269964f} \texttt{17+15=32}, \texttt{scan\_s9 = 1337}, inside an Epoch-6 \texttt{0}-hop \texttt{1,024 B} \texttt{8}-capsule \texttt{WAIOSWG6} \texttt{1,400 B < 1,472 B} Wi-Fi \texttt{MTU}), \texttt{PD \#36} (\texttt{0x88D0 WAIOSTSN}) hexa-epoch \texttt{OSPI0 AES-128} (\texttt{Key1..Key6}, \texttt{keyrot6 = 0x83061091}) + \texttt{10}-stage \texttt{Arm Vela 5.2.0} (\texttt{34} ops, \texttt{16,768} \texttt{MAC}s, \texttt{0\%} \texttt{CPU} fallback) + \texttt{Synopsys DWMAC4} hardware \texttt{TSN QoS} gate-schedule window (\texttt{MTL\_TxQ0\_Op\_Mode = 0x0007000a}, \texttt{PPS0\_Interval = 199,999}, \texttt{PPS0\_Width = 99,999}, \texttt{12 $\times$ 142 B = 1,704 B} \texttt{J28} burst) on \texttt{Alif DK-E7}, \texttt{14}-way \texttt{Slot Q} tri-orthogonal closure (\texttt{0xC800}, \texttt{prov\_q > prov\_p > prov\_o}, \texttt{q24\_raw\_dist\_q = 0}), \texttt{744/744} cold-reboot rounds (\texttt{12/12} runs), and \texttt{115} Quad-Stack / \texttt{189} total \texttt{WaiosProofs} choice-free \texttt{Lean 4.36.0} theorems ($I_1 = 128\,\mu\text{J}$ \texttt{est\_j}). No fabricated citations.
-  }%
-}
-
-\vspace{6pt}
-% OpenIE Amber Left-Rule Summary Quote
-\noindent{\color{openieAmber}\vrule width 3pt}\hspace{8pt}%
-\parbox{\dimexpr\linewidth-11pt\relax}{%
-  \small\itshape\color{openieSlate}%
-  Uniting a garbage-collection-minimized 43-protection-domain, 3-virtual-machine (3.81-mebibyte) seL4 Microkit hypervisor with zero-copy DMA-BUF 3-graph Qualcomm QCM6490 QnnContext sharing and subgroup-ballot consensus, hexa-epoch hardware-encrypted execute-in-place (XIP) ten-stage dual-Ethos-U55 neural cores, Time-Sensitive Networking (TSN) hardware gate-schedule windows over PPS0 precision time, tri-orthogonal 14-way Slot Q sub-lattice closure, and 115 Quad-Stack (189 total WaiosProofs) choice-free Lean 4.36.0 theorems under exact 128-microjoule conservation.
-}
-\vspace{6pt}
 
 {
-\small
 \setcounter{tocdepth}{2}
 \tableofcontents
 }
-\vspace{4pt}
-\hrule
-\vspace{8pt}
-
-\emph{1 December 2026. Companion systems:
+\emph{3 December 2026. Public reference implementation:
+\texttt{openIE-dev/hardware-invariance} (\texttt{waiOS-H66} at commit
+\texttt{5b0bbc2}, \texttt{44} protection-domain (\texttt{PD})
+partitions, \texttt{201} \texttt{WaiosProofs} \texttt{Lean\ 4.36.0}
+theorems). Companion systems \& labs:
 \href{https://research.openie.dev/products/jouleos/}{JouleOS} ·
 \href{https://research.openie.dev/hardware-constellation/}{Hardware
-Constellation}. Data and code:
+Constellation} ·
+\href{https://research.openie.dev/tutorials/?lab=lab-25-ucb-v2-3-sensory-bci-raid-h66}{Guided
+Lab \#25 (\texttt{UCB\ v2.3.0\ \&\ waiOS-H66})} ·
+\href{https://research.openie.dev/replication/\#ucb-v2-3-sensory-bci-computational-raid-h66}{Replication
+Kit \#27}. Data and code:
 \href{https://research.openie.dev/data/}{research.openie.dev/data/}.}
 
 \subsection{Abstract}\label{abstract}
@@ -233,72 +222,95 @@ emulation, unauthenticated packet injection, or compromised gate process
 can corrupt shared arena state undetected.
 
 This paper presents the \texttt{waiOS-H62} centennial,
-\texttt{waiOS-H63} (\texttt{@\ 10060fb}), and \textbf{\texttt{waiOS-H64}
-(\texttt{@\ 5eda7bf})} hardware-in-the-loop consensus architecture under
-\texttt{seL4\ Microkit\ 2.1.0}, scaling from \texttt{37} and \texttt{39}
-protection-domain (\texttt{PD}) partitions to \textbf{\texttt{41}
-isolated \texttt{PD} partitions and \texttt{3} Stage-2 virtual-machine
-(\texttt{VM}) guests} inside a linker-garbage-collected
-\textbf{\texttt{3.75\ MiB} \texttt{loader.img} (\texttt{1,262} static
-Capability Distribution Language, \texttt{CapDL}, root objects, shrunk
-from \texttt{15.72\ MiB} / \texttt{4,225} objects, with \texttt{26}
-zero-write passive mixed-criticality gates} holding zero writable
-shared-memory mappings), verified across \textbf{\texttt{12\ /\ 12} cold
-power-loss dual-boot runs (\texttt{720\ /\ 720} deterministic rounds)}
-and \textbf{\texttt{111} Quad-Stack (\texttt{155} total \texttt{waiOS})
-choice-free \texttt{Lean\ 4.36.0} theorems} (\texttt{0} \texttt{sorry},
-\texttt{0} \texttt{Classical.choice}, \texttt{0} \texttt{Quot.sound}).
-On physical Qualcomm (\texttt{QCM6490}) edge silicon
-(\texttt{Particle\ Tachyon}), \textbf{six distinct intra-SoC compute
-engines across eight execution paths} (\texttt{4×\ Cortex-A55},
-\texttt{4×\ Cortex-A78}, Hexagon v68 Vector Extensions (\texttt{HVX})
-\texttt{128}-byte engine, Qualcomm Neural Network (\texttt{QNN})
-\texttt{v2.42.0} \texttt{CPU} and Hexagon Tensor Processor
-(\texttt{HTP}) backends cold-hydrating both a single-graph
-\texttt{13,120\ B} \texttt{QnnContext} \texttt{.bin} in
-\texttt{466..506\ µs} and a \textbf{multi-graph shared
-\texttt{QnnContext} \texttt{.bin} (\texttt{numGraphs\ =\ 2},
-\texttt{34\ =\ 17\ +\ 17} ops, \texttt{25,544\ B}, cyclic redundancy
-check (\texttt{CRC}) \texttt{0x461af0e2}) in \texttt{1,334–1,704\ µs}
-vs.~\texttt{2,756–3,295\ µs} dual composition (\texttt{2.07×} faster)},
-and \texttt{Adreno\ 643} \texttt{Vulkan\ 1.3} Standard Portable
-Intermediate Representation (\texttt{SPIR-V}) \texttt{1.6} executing
-\textbf{\texttt{Wave-128} cooperative subgroup prefix-scan
-(\texttt{scan\_s8\ =\ 463})} plus native direct signed
-\textbf{\texttt{OpSDotAccSat} (\texttt{4454}, \texttt{sdot\ =\ 74})} in
-algebraic lockstep with \texttt{OpSUDotAccSat} (\texttt{4455},
-\texttt{sudot\ =\ 41}) and \texttt{OpUDotAccSat} (\texttt{4453},
-\texttt{udot\ =\ 176})) achieve \textbf{\texttt{0}-bit Stage-8 consensus
-lockstep} (\texttt{qflags\ =\ 0x3FFFF}) sealed inside an Epoch-5
-\texttt{0}-hop \texttt{896\ B} \textbf{\texttt{7}-capsule
-(\texttt{1,422\ B\ \textless{}\ 1,472\ B} unfragmented User Datagram
-Protocol (\texttt{UDP}) packet)} \texttt{X25519\ +\ Ascon-AEAD128}
-tunnel (\texttt{PD\ \#33}, \texttt{0x88CD}). Simultaneously, on physical
-Alif Ensemble Development Kit (\texttt{DK-E7}) silicon
-(\texttt{AE722F80F55D5LS\ Rev\ B4}), \textbf{penta-epoch} Secure Enclave
-Real-Time Subsystem (\texttt{SE-RTSS}) Octal Serial Peripheral Interface
-(\texttt{OSPI0}) hardware Advanced Encryption Standard
-(\texttt{AES-128}) execute-in-place (\texttt{XIP}) key rotation
-(\texttt{5} key slots, \texttt{keyrot5\ =\ 0x83051091}) dispatches
-\textbf{\texttt{Ethos-U55-256} (\texttt{15,865} cycles) and
-\texttt{Ethos-U55-128} (\texttt{6,590} cycles; \texttt{428} overlap
-cycles)} concurrently across \textbf{\texttt{9} Arm Vela \texttt{5.2.0}
-stages (\texttt{30} ops, \texttt{14,656} multiply-accumulates,
-\texttt{0\%} \texttt{CPU} fallback)} while pairing the
-\texttt{waiOS-H63} bidirectional Synopsys DesignWare Ethernet
-(\texttt{DWMAC}) Institute of Electrical and Electronics Engineers
-(\texttt{IEEE}) \texttt{1588-2008} Precision Time Protocol
-(\texttt{PTP}) servo (\texttt{-24,960\ ns} to \texttt{40\ ns} offset
-convergence) with \textbf{active Synopsys DesignWare Ethernet 4
-(\texttt{DWMAC4}) \texttt{IEEE\ 1588-2008} pulse-per-second target-time
-0 (\texttt{PPS0}) hardware triggering (\texttt{0\ ns} fire latency)}
-gating an \texttt{11\ ×\ 142\ B\ =\ 1,562\ B} Layer-2 burst
-(\texttt{PD\ \#34}, \texttt{0x88CE}), closing \textbf{\texttt{13}-way
-crash-atomic arena (\texttt{JOUARENA}) \texttt{Slot\ P} dual-orthogonal
-epoch freshness (\texttt{q24\_raw\_dist\_p\ =\ 0},
-\texttt{prov\_p\ \textgreater{}\ prov\_o},
-\texttt{crc\_p\ =\ 0xf4aaf87f\ !=\ crc\_o}, \texttt{O(1)} co-rollback)}
-under exact \textbf{\texttt{I1\ =\ 128\ µJ}} conservation.
+\texttt{waiOS-H63} (\texttt{@\ 10060fb}), \texttt{waiOS-H64}
+(\texttt{@\ 5eda7bf}), \texttt{waiOS-H65} (\texttt{@\ db58d86} /
+\texttt{0166305}), and \textbf{\texttt{waiOS-H66}
+(\texttt{openIE-dev/hardware-invariance\ @\ 5b0bbc2})}
+hardware-in-the-loop consensus architecture under
+\texttt{seL4\ Microkit\ 2.1.0}, scaling from \texttt{37}, \texttt{39},
+\texttt{41}, and \texttt{43} \texttt{PD} partitions (\texttt{3.81\ MiB}
+\texttt{loader.img}, \texttt{1,323} static Capability Distribution
+Language (\texttt{CapDL}) root objects, \texttt{28} passive gates) to
+\textbf{\texttt{44} isolated \texttt{PD} partitions and \texttt{3}
+Stage-2 virtual-machine (\texttt{VM}) guests} with \textbf{\texttt{29}
+zero-write passive mixed-criticality gates} (\texttt{+0} Ring-0 lines of
+code (\texttt{LoC}), anchored by \texttt{PD\ \#37} \texttt{O(1)}
+\texttt{EpochMux}, \texttt{64}-slot \texttt{VirtIO} transmit
+(\texttt{TX}) ring descriptor reclamation, \textbf{\texttt{7}-board
+\texttt{ARMv8}-Exception Level 2 (\texttt{EL2}) and 64-bit Reduced
+Instruction Set Computer (\texttt{RISC}-V64) boot parity},
+\textbf{\texttt{5}-cipher Sovereign \texttt{CryptoProfile} agility}
+spanning ShangMi 3 (\texttt{SM3})/ShangMi 4 (\texttt{SM4}), Commercial
+National Security Algorithm Suite 2.0 (\texttt{CNSA\ 2.0}), Korean
+Post-Quantum Cryptography (\texttt{KpqC}), and European Union
+(\texttt{EU}) Cyber Resilience Act (\texttt{CRA}), \textbf{Device
+Identifier Composition Engine (\texttt{DICE}) / Physically Unclonable
+Function (\texttt{PUF}) Entity Attestation Token (\texttt{EAT})}
+vaulting, and \textbf{\texttt{36}-layer (\texttt{36L}) \texttt{Qwen3}
+Merkle Mountain Range (\texttt{MMR})} streaming layer verification),
+verified across \textbf{\texttt{12\ /\ 12} cold power-loss dual-boot
+runs (\texttt{744\ /\ 744} deterministic rounds)},
+\textbf{\texttt{7\ /\ 7} cross-architecture \texttt{ARMv8-EL2} /
+\texttt{RISC-V64} \texttt{seL4} board packages}, and
+\textbf{\texttt{127} Quad-Stack (\texttt{201} total
+\texttt{WaiosProofs}, \texttt{+12} in \texttt{waiOS-H66}) choice-free
+\texttt{Lean\ 4.36.0} theorems} (\texttt{0} \texttt{sorry}, \texttt{0}
+\texttt{Classical.choice}, \texttt{0} \texttt{Quot.sound}). On physical
+Qualcomm (\texttt{QCM6490}) edge silicon (\texttt{Particle\ Tachyon}),
+\textbf{six distinct intra-SoC compute engines across nine execution
+paths} (\texttt{4×\ Cortex-A55}, \texttt{4×\ Cortex-A78}, Hexagon v68
+Vector Extensions (\texttt{HVX}) \texttt{128}-byte engine, Qualcomm
+Neural Network (\texttt{QNN}) \texttt{v2.42.0} \texttt{CPU} and Hexagon
+Tensor Processor (\texttt{HTP}) backends pinning a zero-copy FastRPC
+\texttt{rpcmem} \texttt{DMA-BUF} (\texttt{4,096\ B}, \texttt{fd\ =\ 6})
+across \textbf{\texttt{6} \texttt{QnnMem\_register}
+(\texttt{QNN\_MEM\_TYPE\_ION}) handles inside a \texttt{3}-graph shared
+\texttt{QnnContext} binary (\texttt{numGraphs\ =\ 3},
+\texttt{51\ =\ 17\ ×\ 3} ops, \texttt{37,944\ B}, cyclic redundancy
+check (\texttt{CRC}) \texttt{0x55ae981c}, \texttt{2,182\ µs}
+vs.~\texttt{4,565\ µs} = \texttt{2.09×} faster)} and importing it
+zero-copy into \texttt{Adreno\ 643} \texttt{Vulkan\ 1.3} Standard
+Portable Intermediate Representation (\texttt{SPIR-V}) \texttt{1.6} via
+\texttt{VK\_EXT\_external\_memory\_dma\_buf} (\texttt{0} \texttt{CPU}
+\texttt{memcpy}) fused with \texttt{GL\_KHR\_shader\_subgroup\_ballot}
+(\texttt{0xe269964f}, \texttt{17\ +\ 15\ =\ 32}, \texttt{Wave-128}
+cooperative prefix-scan \texttt{scan\_s9\ =\ 1337}, and signed
+\texttt{OpSDotAccSat})) achieve \textbf{\texttt{0}-bit Stage-9 consensus
+lockstep} sealed inside an Epoch-6 \texttt{0}-hop
+\textbf{\texttt{1,024\ B} \texttt{8}-capsule
+(\texttt{1,400\ B\ \textless{}\ 1,472\ B} unfragmented User Datagram
+Protocol (\texttt{UDP}) Wi-Fi maximum transmission unit (\texttt{MTU}))}
+\texttt{X25519\ +\ Ascon-AEAD128} tunnel (\texttt{PD\ \#35},
+\texttt{0x88CF}, zero-copy memory gate (\texttt{WAIOSMEM})).
+Simultaneously, on physical Alif Ensemble Development Kit
+(\texttt{DK-E7}) silicon (\texttt{AE722F80F55D5LS\ Rev\ B4}),
+\textbf{hexa-epoch} Secure Enclave Real-Time Subsystem
+(\texttt{SE-RTSS}) Octal Serial Peripheral Interface (\texttt{OSPI0})
+hardware Advanced Encryption Standard (\texttt{AES-128})
+execute-in-place (\texttt{XIP}) key rotation (\texttt{6} key slots
+\texttt{Key1..Key6}, \texttt{keyrot6\ =\ 0x83061091}) dispatches
+\textbf{\texttt{Ethos-U55-256} (\texttt{15,599} cycles) and
+\texttt{Ethos-U55-128} (\texttt{6,492} cycles; \texttt{432} overlap
+cycles)} concurrently across \textbf{\texttt{10} Arm Vela \texttt{5.2.0}
+stages (\texttt{34} neural processing unit (\texttt{NPU}) ops,
+\texttt{16,768} multiply-accumulate (\texttt{MAC}) operations,
+\texttt{0\%} \texttt{CPU} fallback)} while pairing bidirectional
+Synopsys DesignWare Ethernet (\texttt{DWMAC}) Institute of Electrical
+and Electronics Engineers (\texttt{IEEE}) \texttt{1588-2008} Precision
+Time Protocol (\texttt{PTP}) servoing (\texttt{-24,960\ ns} to
+\texttt{40\ ns}) with \textbf{Synopsys DesignWare Ethernet 4
+(\texttt{DWMAC4}) hardware Time-Sensitive Networking (\texttt{TSN})
+quality-of-service (\texttt{QoS}) gate-schedule windows
+(\texttt{MTL\_TxQ0\_Op\_Mode\ =\ 0x0007000a},
+\texttt{PPS0\_Interval\ =\ 199,999}, \texttt{PPS0\_Width\ =\ 99,999})}
+gating a \textbf{\texttt{12\ ×\ 142\ B\ =\ 1,704\ B} \texttt{J28}
+Layer-2 burst} (\texttt{PD\ \#36}, \texttt{0x88D0}, hardware
+\texttt{TSN} gate (\texttt{WAIOSTSN})), closing \textbf{\texttt{14}-way
+crash-atomic arena (\texttt{JOUARENA}) \texttt{Slot\ Q} tri-orthogonal
+sub-lattice freshness (\texttt{0xC800}, Epoch-31
+\texttt{prov\_q\ \textgreater{}\ prov\_p\ \textgreater{}\ prov\_o},
+\texttt{q24\_raw\_dist\_q\ =\ 0}, \texttt{O(1)} co-rollback)} under
+exact \textbf{\texttt{I1\ =\ 128\ µJ}} conservation.
 
 \textbf{In plain words}
 
@@ -308,44 +320,58 @@ under exact \textbf{\texttt{I1\ =\ 128\ µJ}} conservation.
 \item
   Modern edge robots and smart sensors pack half a dozen different
   mini-processors (\texttt{CPU}s, \texttt{GPU}s, \texttt{DSP}s, and
-  neural cores) onto tiny boards, yet most systems glue them together
+  \texttt{NPU}s) onto tiny boards, yet most systems glue them together
   with text logs (\texttt{JSON}/\texttt{UART}), multi-hop network
-  relays, and shared memory that any buggy verifier could accidentally
-  overwrite.
+  relays, intermediate \texttt{CPU} memory copies, and shared memory
+  that any buggy verifier could accidentally overwrite.
 \item
-  In \textbf{\texttt{waiOS-H64} (\texttt{@\ 5eda7bf})}, six distinct
-  compute engines inside a \texttt{Qualcomm\ QCM6490} edge chip hydrate
-  a multi-graph shared \texttt{QnnContext} \texttt{.bin} (\texttt{2}
-  graphs, \texttt{34} ops) \textbf{\texttt{2.07×} faster
-  (\texttt{1,334–1,704\ µs})} alongside \texttt{Adreno\ 643}
-  \texttt{Wave-128} cooperative subgroup prefix-scans
-  (\texttt{scan\_s8\ =\ 463}) and \texttt{OpSDotAccSat} inside an
-  unfragmented \texttt{0}-hop \texttt{896\ B} \texttt{7}-capsule packet
-  (\texttt{1,422\ B\ \textless{}\ 1,472\ B}), while two parallel
-  \texttt{Arm\ Ethos-U55} neural cores on a \texttt{5}-epoch
-  \texttt{OSPI0\ AES-128} encrypted \texttt{Alif\ Ensemble\ E7}
-  microcontroller run a \texttt{9}-stage \texttt{Arm\ Vela\ 5.2.0}
-  pipeline (\texttt{30} ops, \texttt{14,656} \texttt{MAC}s, \texttt{0\%}
-  \texttt{CPU} fallback) gated by a \textbf{\texttt{0\ ns}
-  \texttt{Synopsys\ DWMAC4} \texttt{IEEE\ 1588-2008} \texttt{PPS0}
-  hardware target-time trigger} (building on
-  \texttt{-24,960\ ns\ -\textgreater{}\ 40\ ns} bidirectional
-  \texttt{PTP} servo lock) inside a \texttt{3.75\ MiB},
-  \textbf{\texttt{41}-domain \texttt{seL4} hypervisor} where
-  \textbf{\texttt{26} passive inspection gates} hold \textbf{zero
+  Across \textbf{\texttt{waiOS-H65} (\texttt{@\ db58d86} /
+  \texttt{0166305}) and \texttt{waiOS-H66} (\texttt{@\ 5b0bbc2})}, a
+  \texttt{Qualcomm\ QCM6490} edge chip pins one \texttt{4,096\ B}
+  zero-copy \texttt{DMA-BUF} (\texttt{fd\ =\ 6}) across \texttt{6}
+  \texttt{QnnMem\_register} handles inside a \texttt{3}-graph shared
+  \texttt{QnnContext} binary (\texttt{51} ops, hydrated
+  \textbf{\texttt{2.09×} faster in \texttt{2,182\ µs}}) and imports it
+  directly into \texttt{Adreno\ 643} Vulkan (\texttt{0} \texttt{CPU}
+  \texttt{memcpy}) for \texttt{SubgroupBallot}
+  (\texttt{17\ +\ 15\ =\ 32}, \texttt{scan\_s9\ =\ 1337}) consensus
+  inside an unfragmented \texttt{0}-hop \texttt{1,024\ B}
+  \texttt{8}-capsule packet (\texttt{1,400\ B\ \textless{}\ 1,472\ B}
+  \texttt{MTU}), while two parallel \texttt{Arm\ Ethos-U55} cores on a
+  \texttt{6}-epoch \texttt{OSPI0\ AES-128} encrypted
+  \texttt{Alif\ Ensemble\ E7} microcontroller run a
+  \textbf{\texttt{10}-stage \texttt{Arm\ Vela\ 5.2.0} pipeline
+  (\texttt{34} ops, \texttt{16,768} \texttt{MAC}s, \texttt{0\%}
+  \texttt{CPU} fallback)} gated by a \textbf{\texttt{Synopsys\ DWMAC4}
+  hardware \texttt{TSN} \texttt{QoS} schedule window
+  (\texttt{12\ ×\ 142\ B\ =\ 1,704\ B} Layer-2 burst)}, and
+  \texttt{PD\ \#37} (\texttt{epoch\_mux\_gate}) folds arbitrary future
+  epochs and \textbf{\texttt{36L\ Qwen3} / \texttt{24L\ Bonsai}
+  \texttt{MMR} streaming roots} into \textbf{\texttt{O(1)}
+  (\texttt{=\ 1}) passive \texttt{seL4} protection domain} with
+  \textbf{\texttt{64}-slot \texttt{VirtIO\ TX} descriptor reclaim}
+  inside a \textbf{\texttt{44}-domain \texttt{seL4} hypervisor} where
+  \textbf{\texttt{29} passive inspection gates} hold \textbf{zero
   permission to write} to shared memory.
 \item
-  Tested across \texttt{12\ /\ 12} cold power-plug-pull dual-boot runs
-  (\texttt{720\ /\ 720} rounds) and backed by \textbf{\texttt{111}
-  Quad-Stack (\texttt{155} total \texttt{waiOS}) choice-free
-  \texttt{Lean\ 4.36.0} mathematical proofs}, the system breaks exact
-  \texttt{Q24}/\texttt{Q12}/\texttt{Q8} zero-distance ties via
-  \textbf{\texttt{13}-way \texttt{Slot\ P} dual-orthogonal epoch
-  freshness (\texttt{prov\_p\ \textgreater{}\ prov\_o}, \texttt{O(1)}
-  co-rollback)}, accounts for every single microjoule
-  (\texttt{112\ +\ 11\ +\ 1\ +\ 4\ =\ 128\ µJ}), signs outbound
-  attestations with post-quantum cryptography, and adds \texttt{+0}
-  lines of code to the \texttt{JouleOS} Ring-0 kernel.
+  Boot-verified across \textbf{\texttt{7} \texttt{ARMv8-EL2} and
+  \texttt{RISC-V64} board targets} (live bit-exact parity across Quick
+  Emulator (\texttt{QEMU}) Virt \texttt{ARMv8-EL2} and
+  \texttt{RISC-V64}), \texttt{12\ /\ 12} cold power-plug-pull dual-boot
+  runs (\texttt{744\ /\ 744} rounds), \textbf{\texttt{5} Sovereign
+  \texttt{CryptoProfile} cipher suites} (\texttt{SM3/SM4},
+  \texttt{CNSA\ 2.0}, \texttt{KpqC}, \texttt{EU\ CRA}) +
+  \textbf{\texttt{7}-bank static random-access memory (\texttt{SRAM})
+  \texttt{PUF} \texttt{DICE/EAT} attestation}, and \textbf{\texttt{127}
+  Quad-Stack (\texttt{201} total \texttt{WaiosProofs}, \texttt{+12} in
+  \texttt{waiOS-H66}) choice-free \texttt{Lean\ 4.36.0} mathematical
+  proofs}, the system closes \textbf{\texttt{14}-way tri-orthogonal
+  \texttt{Slot\ Q} (\texttt{0xC800},
+  \texttt{prov\_q\ \textgreater{}\ prov\_p\ \textgreater{}\ prov\_o},
+  \texttt{q24\_raw\_dist\_q\ =\ 0}, \texttt{O(1)} co-rollback)},
+  conserves every microjoule
+  (\texttt{112\ +\ 11\ +\ 1\ +\ 4\ =\ 128\ µJ}), and adds \texttt{+0}
+  \texttt{LoC} to the \texttt{JouleOS} Ring-0 kernel.
 \end{enumerate}
 
 \subsection{Terms and evidence labels}\label{terms-and-evidence-labels}
@@ -354,115 +380,149 @@ under exact \textbf{\texttt{I1\ =\ 128\ µJ}} conservation.
 \tightlist
 \item
   HIL, SoC, CPU, GPU, DSP, NPU, HTP, MCU, VM, PD, MCS, CapDL, SMMU,
-  IOMMU, DMA, IPA, XIP, MRAM, SRAM, OSPI, OSPI0: hardware-in-the-loop,
-  system-on-chip, central processing unit, graphics processing unit,
-  digital signal processor, neural processing unit, Hexagon Tensor
-  Processor, microcontroller unit, virtual machine, protection domain,
-  mixed-criticality scheduling, Capability Distribution Language, Arm
-  System Memory Management Unit (\texttt{SMMUv3}), input-output memory
-  management unit, direct memory access, Intermediate Physical Address,
-  execute-in-place, magnetoresistive random-access memory, static
-  random-access memory (\texttt{SRAM0}, \texttt{SRAM1}), and Octal
-  Serial Peripheral Interface (\texttt{OSPI0})
+  IOMMU, DMA, BUF, IPA, XIP, MRAM, ATOC, ISP, SRAM, OSPI, OSPI0:
+  hardware-in-the-loop, system-on-chip, central processing unit,
+  graphics processing unit, digital signal processor, neural processing
+  unit, Hexagon Tensor Processor, microcontroller unit, virtual machine,
+  protection domain, mixed-criticality scheduling, Capability
+  Distribution Language, Arm System Memory Management Unit
+  (\texttt{SMMUv3}), input-output memory management unit, direct memory
+  access, Direct Memory Access Buffer (\texttt{DMA-BUF}), Intermediate
+  Physical Address, execute-in-place, magnetoresistive random-access
+  memory, Alif Application Table of Contents (\texttt{ATOC}), in-system
+  programming (\texttt{SE-UART\ ISP}), static random-access memory
+  (\texttt{SRAM0}, \texttt{SRAM1}), and Octal Serial Peripheral
+  Interface (\texttt{OSPI0})
 \item
-  QCM6490, HVX, WHVC, QAIRT, QNN, DLC, SPIR, KHR, SSBO, PMIC, CDSP:
-  Qualcomm \texttt{QCM6490} heterogeneous edge SoC, Hexagon Vector
-  Extensions (\texttt{128\ B} wide), \texttt{waiOS} Hexagon Vector
-  Capsule (\texttt{0x57485643}), Qualcomm AI Runtime, Qualcomm Neural
-  Network SDK (\texttt{v2.42.0}), Deep Learning Container (\texttt{.dlc}
-  serialized \texttt{ContextBinary}), Standard Portable Intermediate
-  Representation (\texttt{SPIR-V\ 1.6}), Khronos extension
-  (\texttt{PackedVectorFormat4x8BitKHR}), shader storage buffer object,
-  power management integrated circuit, and Compute DSP subsystem
+  QCM6490, HVX, WHVC, WHVD, WHVE, WHVF, QAIRT, QNN, ION, DLC, SPIR, KHR,
+  VK, EXT, SSBO, PMIC, CDSP: Qualcomm \texttt{QCM6490} heterogeneous
+  edge SoC, Hexagon Vector Extensions (\texttt{128\ B} wide),
+  \texttt{waiOS} Stage-6..Stage-9 Hexagon Vector Capsules
+  (\texttt{0x57485643}..\texttt{0x57485646}), Qualcomm AI Runtime,
+  Qualcomm Neural Network SDK (\texttt{v2.42.0},
+  \texttt{QnnMem\_register} \texttt{QNN\_MEM\_TYPE\_ION}), Deep Learning
+  Container (\texttt{.dlc} serialized \texttt{ContextBinary}), Standard
+  Portable Intermediate Representation (\texttt{SPIR-V\ 1.6}), Khronos
+  Vulkan/GLSL extensions (\texttt{PackedVectorFormat4x8BitKHR},
+  \texttt{VK\_EXT\_external\_memory\_dma\_buf},
+  \texttt{VK\_KHR\_external\_memory\_fd},
+  \texttt{GL\_KHR\_shader\_subgroup\_ballot}), shader storage buffer
+  object, power management integrated circuit, and Compute DSP subsystem
 \item
   DK, E7, SE, RTSS, MHU0, AES, AES0, HP, HE, PMCCNTR, DWMAC, DWMAC4,
-  IEEE, PTP, PPS0, TSTARGT0, TSTRGTERR0, SYSTIME, TTSS, TX, RX, ET,
-  UART, JSON, UDP, TCP, IP, MTU, TTL, IPv4: Development Kit
-  (\texttt{Alif\ Ensemble\ DK-E7}), Secure Enclave Real-Time Subsystem
-  (\texttt{SE-RTSS}), Message Handling Unit 0, Advanced Encryption
-  Standard (\texttt{AES-128}, \texttt{AES-256}, hardware engine
-  \texttt{AES0}), High-Performance (\texttt{Cortex-M55\ HP},
-  \texttt{400\ MHz}) and High-Efficiency (\texttt{Cortex-M55\ HE},
-  \texttt{160\ MHz}) cores, Performance Monitors Cycle Count Register
-  (\texttt{NPU\_PMCCNTR}), Synopsys DesignWare Ethernet MAC
-  (\texttt{DWMAC} / \texttt{DWMAC4}), Institute of Electrical and
-  Electronics Engineers (\texttt{IEEE\ 1588-2008} and
+  MTL, TSN, QoS, IEEE, PTP, PPS0, TSTARGT0, TSTRGTERR0, SYSTIME, TTSS,
+  TX, RX, ET, UART, JSON, UDP, TCP, IP, MTU, TTL, IPv4, LSB, MSB:
+  Development Kit (\texttt{Alif\ Ensemble\ DK-E7}), Secure Enclave
+  Real-Time Subsystem (\texttt{SE-RTSS}), Message Handling Unit 0,
+  Advanced Encryption Standard (\texttt{AES-128}, \texttt{AES-256},
+  hardware engine \texttt{AES0}), High-Performance
+  (\texttt{Cortex-M55\ HP}, \texttt{400\ MHz}) and High-Efficiency
+  (\texttt{Cortex-M55\ HE}, \texttt{160\ MHz}) cores, Performance
+  Monitors Cycle Count Register (\texttt{NPU\_PMCCNTR}), Synopsys
+  DesignWare Ethernet MAC (\texttt{DWMAC} / \texttt{DWMAC4}), MAC
+  Transaction Layer (\texttt{MTL\_TxQ0\_Operation\_Mode}),
+  Time-Sensitive Networking, quality of service, Institute of Electrical
+  and Electronics Engineers (\texttt{IEEE\ 1588-2008} and
   \texttt{IEEE\ 802.3}), Precision Time Protocol, pulse-per-second
-  target-time channel 0 (\texttt{MAC\_PPS0\_Target\_Time}), target-time
-  status and error flags (\texttt{TSTARGT0}, \texttt{TSTRGTERR0}),
-  hardware system-time counter (\texttt{SYSTIME}), transmit timestamp
-  status, transmit, receive, EtherType, universal asynchronous
+  target-time channel 0 (\texttt{MAC\_PPS0\_Target\_Time},
+  \texttt{PPS0\_Interval}, \texttt{PPS0\_Width}), target-time status and
+  error flags (\texttt{TSTARGT0}, \texttt{TSTRGTERR0}), hardware
+  system-time counter (\texttt{SYSTIME}), transmit timestamp status,
+  transmit, receive, EtherType, universal asynchronous
   receiver-transmitter, JavaScript Object Notation, User Datagram
   Protocol, Transmission Control Protocol, Internet Protocol, maximum
-  transmission unit, time to live, and Internet Protocol version 4
+  transmission unit, time to live, Internet Protocol version 4, and
+  least/most-significant bit (\texttt{subgroupBallotFindLSB} /
+  \texttt{MSB})
 \item
   RFC, IETF, NIST, SP, FIPS, ECDH, X25519, AEAD, AEAD128, XMSS, ML, KEM,
-  DSA, SLH, CRC, FNV, BLAKE3, SHA: Request for Comments
-  (\texttt{RFC\ 7748}, \texttt{RFC\ 8391}), Internet Engineering Task
-  Force, National Institute of Standards and Technology, Special
-  Publication (\texttt{SP\ 800-232}), Federal Information Processing
-  Standards (\texttt{FIPS\ 203}, \texttt{204}, \texttt{205}),
-  Elliptic-Curve Diffie--Hellman, Curve25519 key agreement
-  (\texttt{X25519}), authenticated encryption with associated data
-  (\texttt{Ascon-AEAD128}), eXtended Merkle Signature Scheme,
+  DSA, SLH, CRC, FNV, BLAKE3, SHA, SHA3, CNSA, OSCCA, GM, SM3, SM4,
+  KpqC, EU, CRA, DICE, PUF, CDI, EAT, MMR, OTP: Request for Comments
+  (\texttt{RFC\ 7748}, \texttt{RFC\ 8391}, \texttt{RFC\ 9334}), Internet
+  Engineering Task Force, National Institute of Standards and
+  Technology, Special Publication (\texttt{SP\ 800-232}), Federal
+  Information Processing Standards (\texttt{FIPS\ 203}, \texttt{204},
+  \texttt{205}), Elliptic-Curve Diffie--Hellman, Curve25519 key
+  agreement (\texttt{X25519}), authenticated encryption with associated
+  data (\texttt{Ascon-AEAD128}), eXtended Merkle Signature Scheme,
   Module-Lattice (\texttt{ML-KEM-512}, \texttt{ML-DSA-44}), Stateless
   Hash-Based Digital Signature Standard (\texttt{SLH-DSA}), cyclic
   redundancy check (\texttt{CRC-32}), Fowler--Noll--Vo hash
-  (\texttt{FNV-1a}), \texttt{BLAKE3} cryptographic hash, and Secure Hash
-  Algorithm (\texttt{SHA-256})
+  (\texttt{FNV-1a}), \texttt{BLAKE3} cryptographic hash, Secure Hash
+  Algorithm (\texttt{SHA-256}, \texttt{SHA-384}, \texttt{SHA3-256}),
+  Commercial National Security Algorithm Suite \texttt{2.0}
+  (\texttt{US\ CNSA\ 2.0}), China State Cryptography Administration
+  (\texttt{OSCCA}) standards (\texttt{GM/T\ 0004-2012} \texttt{SM3} hash
+  \& \texttt{GM/T\ 0002-2012} \texttt{SM4} block cipher), Korean
+  Post-Quantum Cryptography (\texttt{KpqC}), European Union
+  (\texttt{EU\ eIDAS\ 2} / Cyber Resilience Act \texttt{CRA}), Device
+  Identifier Composition Engine (\texttt{DICE}), Physically Unclonable
+  Function (\texttt{7}-bank \texttt{SRAM\ PUF}), Compound Device
+  Identifier (\texttt{CDI}), Entity Attestation Token
+  (\texttt{RFC\ 9334\ EAT}), Merkle Mountain Range (\texttt{MMR}
+  \(O(\log L)\) peak folding), and one-time programmable root secret
+  (\texttt{OTP})
 \item
   WAIOS, JOUARENA, SVF, Q8, Q12, Q24, RW, RO, LoC, RTT, MAC, SIMD, RTOS,
-  ROS, DDS, SHM, PROT, READ, WRITE, MIDR, EL1, XOR, A32, IDL, NTP, TLS,
-  PCIe, MMIO, BSP, ISO, DO, MMU, NAT, OTS, PQC, WHVD, WHVE, WAIOSCTX,
-  WAIOSWG4, WAIOSWGU, WAIOSSRV, WAIOSMGQ, WAIOSWG5, WAIOSWGV, WAIOSPPS,
-  GL, CTXT, GC, LAN, WAN, MiB, HIL-F1: Hardware-Invariant Operating
-  Substrate (\texttt{waiOS}, wire tags \texttt{WAIOSDOT},
-  \texttt{WAIOSDTG}, \texttt{WAIOSDTK}, \texttt{WAIOSWG3},
-  \texttt{WAIOSWGT}, \texttt{WAIOSWG4}, \texttt{WAIOSWGU},
-  \texttt{WAIOSCTX}, \texttt{WAIOSSRV}, \texttt{WAIOSMGQ},
-  \texttt{WAIOSWG5}, \texttt{WAIOSWGV}, \texttt{WAIOSPPS},
-  \texttt{WAIOSPTP}, \texttt{WAIOSPTG}, \texttt{WAIOSPTK},
-  \texttt{WAIOSWRN}, \texttt{WAIOSTAC}, \texttt{WAIOSADR},
-  \texttt{WAIOSHTP}, \texttt{WAIOSFPQ}), crash-atomic \texttt{13}-slot
-  capability arena, Singular Value Fine-tuning plasticity modes,
-  fixed-point fractional precisions (\texttt{2\^{}-8},
+  ROS, DDS, SHM, PROT, READ, WRITE, MIDR, EL1, EL2, XOR, A32, IDL, NTP,
+  TLS, PCIe, MMIO, BSP, ISO, DO, MMU, NAT, OTS, PQC, WAIOSTAC, WAIOSADR,
+  WAIOSHTP, WAIOSFPQ, WAIOSDOT, WAIOSWG3, WAIOSWGT, WAIOSPTP, WAIOSDTG,
+  WAIOSDTK, WAIOSPTG, WAIOSCTX, WAIOSWG4, WAIOSWGU, WAIOSSRV, WAIOSMGQ,
+  WAIOSWG5, WAIOSWGV, WAIOSPPS, WAIOSMEM, WAIOSTSN, WAIOSWG6, WAIOSWGW,
+  WAIOSMEG, WAIOSTSG, WAIOSWRQ, WAIOSREC, WAIOSRB2, GL, CTXT, GC, LAN,
+  WAN, MiB, HIL-F1: Hardware-Invariant Operating Substrate
+  (\texttt{waiOS} and its binary capsule/tunnel wire tags
+  \texttt{WAIOSTAC} through \texttt{WAIOSRB2}), crash-atomic
+  \texttt{14}-slot capability arena, Singular Value Fine-tuning
+  plasticity modes, fixed-point fractional precisions (\texttt{2\^{}-8},
   \texttt{2\^{}-12}, \texttt{2\^{}-24}), read-write, read-only, lines of
   code, round-trip time, multiply-accumulate (or Media Access Control in
   Ethernet header context), single instruction multiple data, real-time
   operating system, Robot Operating System (\texttt{ROS\ 2}), Data
   Distribution Service, shared memory, POSIX page protection flags
   (\texttt{PROT\_READ}, \texttt{PROT\_WRITE}), Main ID Register
-  (\texttt{MIDR\_EL1}), exclusive-OR, Arm 32-bit \texttt{Cortex-A32}
-  core (\texttt{A32}), Interface Definition Language, Network Time
-  Protocol, Transport Layer Security, Peripheral Component Interconnect
-  Express, memory-mapped I/O, board support package, International
-  Organization for Standardization (\texttt{ISO\ 26262}), Airborne
-  Software Considerations standard (\texttt{DO-178C}), memory management
-  unit, network address translation, one-time signature, post-quantum
-  cryptography, \texttt{waiOS} Stage-7/Stage-8 Hexagon Vector Capsules
-  (\texttt{0x57485644}, \texttt{0x57485645}), \texttt{QnnContext}
-  single- and multi-graph binary wire tags, Epoch-4 \texttt{6}-capsule
-  and Epoch-5 \texttt{7}-capsule tunnel tags, bidirectional \texttt{PTP}
-  servo and \texttt{PPS0} target-time wire tags, OpenGL/Vulkan shader
-  extension prefix (\texttt{GL\_KHR\_shader\_subgroup\_arithmetic}),
+  (\texttt{MIDR\_EL1}), Exception Levels \texttt{1} and \texttt{2}
+  (\texttt{ARMv8-A\ EL1}/\texttt{EL2}), exclusive-OR, Arm 32-bit
+  \texttt{Cortex-A32} core (\texttt{A32}), Interface Definition
+  Language, Network Time Protocol, Transport Layer Security, Peripheral
+  Component Interconnect Express, memory-mapped I/O, board support
+  package, International Organization for Standardization
+  (\texttt{ISO\ 26262}), Airborne Software Considerations standard
+  (\texttt{DO-178C}), memory management unit, network address
+  translation, one-time signature, post-quantum cryptography,
+  \texttt{QnnContext} single-, dual-, and tri-graph binary wire tags,
+  Epoch-3..Epoch-6 tunnel tags, bidirectional \texttt{PTP} servo,
+  \texttt{PPS0} target-time, and \texttt{TSN} gate-schedule wire tags,
+  OpenGL/Vulkan shader extension prefix
+  (\texttt{GL\_KHR\_shader\_subgroup\_arithmetic} / \texttt{ballot}),
   \texttt{DWMAC} receive context descriptor (\texttt{CTXT}), linker
   section garbage collection (\texttt{-\/-gc-sections}), local area
   network, wide-area network, mebibyte, and \texttt{seL4} HIL study
   falsifier prefix (\texttt{HIL-F1} to \texttt{HIL-F6})
 \item
-  TI, INA238, RAPL, XNU, AMU, ISA, ARM64, SDOT, VLIW, EM, HEXAGON, FP32,
-  FP16, KB, KV, RT, POSIX, CUDA, INTEGRITY, AURIX, CDT, USB: Texas
-  Instruments (\texttt{INA238} precision power monitor), Running Average
-  Power Limit, macOS hybrid kernel (\texttt{XNU}), Apple Activity
-  Monitor Unit, instruction set architecture, 64-bit Arm architecture,
-  signed dot-product instruction, very long instruction word, ELF
-  machine identifier (\texttt{EM\_HEXAGON\ =\ 164}), 32-bit and 16-bit
-  binary floating point, kilobyte, key-value attention cache, Linux
-  real-time preemption patch (\texttt{PREEMPT\_RT}), Portable Operating
-  System Interface, Compute Unified Device Architecture, Green Hills
-  \texttt{INTEGRITY} separation kernel, Infineon \texttt{AURIX}
-  automotive lockstep microcontroller, Capability Derivation Tree, and
-  Universal Serial Bus (\texttt{USB-C})
+  TI, INA238, RAPL, XNU, AMU, ISA, ARM64, RISC, SDOT, VLIW, EM, HEXAGON,
+  FP32, FP16, KB, KV, RT, POSIX, CUDA, INTEGRITY, AURIX, CDT, USB, EVK,
+  NXP, BCM2711, ZCU102, RK3399, JH7110, QEMU, RAM, SEL4EL2, DICECDI1,
+  EAT9334, BONSAI17, QWEN3: Texas Instruments (\texttt{INA238} precision
+  power monitor), Running Average Power Limit, macOS hybrid kernel
+  (\texttt{XNU}), Apple Activity Monitor Unit, instruction set
+  architecture, 64-bit Arm architecture, Reduced Instruction Set
+  Computer (\texttt{RISC-V\ 64} / \texttt{RISC-V64}), signed dot-product
+  instruction, very long instruction word, ELF machine identifier
+  (\texttt{EM\_HEXAGON\ =\ 164}), 32-bit and 16-bit binary floating
+  point, kilobyte, key-value attention cache, Linux real-time preemption
+  patch (\texttt{PREEMPT\_RT}), Portable Operating System Interface,
+  Compute Unified Device Architecture, Green Hills \texttt{INTEGRITY}
+  separation kernel, Infineon \texttt{AURIX} automotive lockstep
+  microcontroller, Capability Derivation Tree, Universal Serial Bus
+  (\texttt{USB-C}), Evaluation Kit (\texttt{NXP\ i.MX8M\ Plus\ EVK}),
+  Broadcom \texttt{BCM2711} (\texttt{Raspberry\ Pi\ 4B}), AMD/Xilinx
+  Zynq UltraScale+ \texttt{ZCU102}, Rockchip \texttt{RK3399}
+  (\texttt{RockPro64}), StarFive \texttt{JH7110} (\texttt{Star64}),
+  Quick Emulator (\texttt{QEMU\ Virt}), random-access memory, and
+  \texttt{waiOS-H66} domain-separation wire tags (\texttt{SEL4EL2!},
+  \texttt{DICECDI1}, \texttt{EAT9334!}, \texttt{BONSAI17},
+  \texttt{QWEN3\_8B})
 \end{itemize}
 
 Every quantitative figure in this study carries an explicit
@@ -494,20 +554,23 @@ by \texttt{NIST}, \texttt{IETF}, or \texttt{IEEE} \\
 \textbf{Literature / Reported} & A peer-reviewed microkernel, real-time
 systems, or cryptographic finding reported by external researchers \\
 \textbf{Measured} & A deterministic hardware register trace,
-cycle/timestamp reading, cold-boot survival count, or board power
-measurement from reproducible Open Interface Engineering artifacts
-(\texttt{sel4-microkit-pd/}, \texttt{alif-e7-tricore/},
-\texttt{proofs/WaiosProofs/};
+cycle/timestamp reading, cold-boot survival count, cross-\texttt{ISA}
+boot digest, or board power measurement from reproducible Open Interface
+Engineering artifacts (\texttt{sel4-microkit-pd/},
+\texttt{alif-e7-tricore/}, \texttt{proofs/WaiosProofs/},
+\texttt{results/h66\_multiboard\_el2\_riscv64\_sovereign\_mux.json};
 \texttt{Signed\ Provenance\ ·\ Self-Checked}), strictly separating
 \texttt{measured\_j} (\texttt{USB-C\ PMIC} \texttt{1,946–2,298\ mW} live
 rail telemetry on \texttt{Particle\ Tachyon} \texttt{QCM6490} and
 \texttt{TI\ INA238} on \texttt{Jetson\ Thor}), \texttt{reported\_j}
 (\texttt{Linux\ RAPL} / \texttt{XNU\ AMU} on fleet verifiers),
 \texttt{est\_j} (explicit analytical \texttt{Cinder}
-\texttt{I1\ =\ 128\ µJ} hypervisor slot accounting), and
-\texttt{unmetered} (\texttt{CapDL} object counts, \texttt{NPU\_PMCCNTR}
-cycles, and \texttt{Lean\ 4.36.0} proofs with
-\texttt{board\_metered:\ false}) \\
+\texttt{I1\ =\ 128\ µJ} hypervisor slot accounting across \texttt{44}
+\texttt{PD}s / \texttt{29} passive gates), and \texttt{unmetered}
+(\texttt{CapDL} object counts, \texttt{7}-board
+\texttt{ARMv8-EL2}/\texttt{RISC-V64} \texttt{loader.img} digests,
+\texttt{NPU\_PMCCNTR} cycles, and \texttt{201} \texttt{WaiosProofs}
+\texttt{Lean\ 4.36.0} proofs with \texttt{board\_metered:\ false}) \\
 \end{longtable}
 }
 
@@ -619,9 +682,7 @@ We formulate and test four hypotheses in ascending order across physical
   total) choice-free \texttt{Lean\ 4.36.0} theorems.
 \end{itemize}
 
-\begin{center}
-\openiefig{../../figures/sel4-heterogeneous-hil-consensus/six-engine-qcm6490-and-ethosu55.png}{0.95}{https://research.openie.dev/figures/sel4-heterogeneous-hil-consensus/six-engine-qcm6490-and-ethosu55.svg}
-\end{center}
+\IfFileExists{fig/six-engine-qcm6490-and-ethosu55.png}{\includegraphics[width=0.95\linewidth,height=\textheight,keepaspectratio]{fig/six-engine-qcm6490-and-ethosu55.png}}{\emph{[Figure: fig/six-engine-qcm6490-and-ethosu55.png]}}
 
 \emph{Figure 1. Physical dual-board hardware-in-the-loop ingress into
 \texttt{seL4}: six-engine \texttt{Qualcomm\ QCM6490} lockstep over
@@ -1007,9 +1068,7 @@ untrusted ingress behind \textbf{\texttt{22} zero-write passive
   {[}9{]}, and \texttt{FIPS\ 205} \texttt{SLH-DSA} {[}10{]}.
 \end{itemize}
 
-\begin{center}
-\openiefig{../../figures/sel4-heterogeneous-hil-consensus/thirty-seven-pd-sel4-conservation.png}{0.95}{https://research.openie.dev/figures/sel4-heterogeneous-hil-consensus/thirty-seven-pd-sel4-conservation.svg}
-\end{center}
+\IfFileExists{fig/thirty-seven-pd-sel4-conservation.png}{\includegraphics[width=0.95\linewidth,height=\textheight,keepaspectratio]{fig/thirty-seven-pd-sel4-conservation.png}}{\emph{[Figure: fig/thirty-seven-pd-sel4-conservation.png]}}
 
 \emph{Figure 2. Left: \texttt{37}-PD + \texttt{3}-VM
 \texttt{seL4\ Microkit\ 2.1.0} isolation topology (\texttt{22}
@@ -1748,53 +1807,266 @@ objs, \textbf{\texttt{26} zero-write gates}),
 \end{longtable}
 }
 
-\subsubsection{\texorpdfstring{6.5 \texttt{waiOS-H65} (\texttt{@\ db58d86} /
-\texttt{0166305}): Zero-Copy FastRPC \texttt{DMA-BUF} \texttt{3}-Graph
-\texttt{QnnContext}, \texttt{Adreno\ 643} \texttt{SubgroupBallot},
-\texttt{Synopsys\ DWMAC4} Hardware \texttt{TSN\ QoS} \texttt{10}-Stage
-\texttt{Vela\ 5.2.0}, \texttt{14}-Way \texttt{Slot\ Q} Closure, and
-\texttt{43}-PD \texttt{3.81\ MiB}
-\texttt{seL4}}{6.5 waiOS-H65 (@ db58d86 / 0166305): Zero-Copy FastRPC DMA-BUF 3-Graph QnnContext, Adreno 643 SubgroupBallot, Synopsys DWMAC4 Hardware TSN QoS 10-Stage Vela 5.2.0, 14-Way Slot Q Closure, and 43-PD 3.81 MiB seL4}}\label{waios-h65}
+\subsubsection{\texorpdfstring{6.5 \texttt{waiOS-H65}
+(\texttt{@\ db58d86} / \texttt{0166305}) and \texttt{waiOS-H66}
+(\texttt{@\ 5b0bbc2}): Zero-Copy \texttt{DMA-BUF} \texttt{QnnMem} +
+\texttt{SubgroupBallot}, \texttt{DWMAC4} Hardware \texttt{TSN}
+\texttt{10}-Stage \texttt{Vela}, \texttt{14}-Way \texttt{Slot\ Q}, and
+\texttt{44}-PD \texttt{O(1)} \texttt{EpochMux} + \texttt{7}-Board
+\texttt{ARMv8-EL2}/\texttt{RISC-V64} Sovereign Agility (\texttt{201}
+\texttt{Lean\ 4.36.0}
+Theorems)}{6.5 waiOS-H65 (@ db58d86 / 0166305) and waiOS-H66 (@ 5b0bbc2): Zero-Copy DMA-BUF QnnMem + SubgroupBallot, DWMAC4 Hardware TSN 10-Stage Vela, 14-Way Slot Q, and 44-PD O(1) EpochMux + 7-Board ARMv8-EL2/RISC-V64 Sovereign Agility (201 Lean 4.36.0 Theorems)}}\label{waios-h65-db58d86-0166305-and-waios-h66-5b0bbc2-zero-copy-dma-buf-qnnmem-subgroupballot-dwmac4-hardware-tsn-10-stage-vela-14-way-slot-q-and-44-pd-o1-epochmux-7-board-armv8-el2risc-v64-sovereign-agility-201-lean-4.36.0-theorems}
+
+Horizon \textbf{\texttt{waiOS-H65} (\texttt{@\ db58d86} in
+\texttt{hardware-invariance}, \texttt{@\ 0166305} in
+\texttt{joule-os-sota})} eliminates user-space \texttt{int8} tensor
+\texttt{memcpy} copies between \texttt{QnnGraph\_execute} and
+\texttt{Vulkan} storage buffers, scales \texttt{Alif\ Ensemble\ E7}
+encrypted \texttt{XIP} + \texttt{Arm\ Vela\ 5.2.0} inference to
+\texttt{6} key slots and \texttt{10} stages gated by hardware
+\texttt{TSN} \texttt{QoS} windows, and closes \texttt{14}-way
+tri-orthogonal \texttt{Slot\ Q} selection inside a
+\textbf{\texttt{43}-PD + \texttt{3}-VM \texttt{seL4\ Microkit\ 2.1.0}
+hypervisor} (\texttt{3.81\ MiB} \texttt{loader.img}, \texttt{1,323}
+\texttt{CapDL} objects, \textbf{\texttt{28} zero-write passive gates},
+\textbf{\texttt{744\ /\ 744} cold-reboot rounds across
+\texttt{12\ /\ 12} dual-boot runs}, \texttt{+0} Ring-0 \texttt{LoC}, and
+\texttt{115} Quad-Stack / \texttt{189} total \texttt{WaiosProofs}
+theorems in
+\texttt{WaiosProofs.Qcm6490QnnMemZeroCopyBallotAndDualEthosuTsnTenStageVela},
+Theorems \texttt{\#112..\#115}):
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
   \textbf{\texttt{PD\ \#35} (\texttt{0x88CF} \texttt{WAIOSMEM}) ---
-  \texttt{QCM6490} Zero-Copy FastRPC \texttt{rpcmem\ DMA-BUF}
-  (\texttt{4,096\ B}, \texttt{fd\ =\ 6}) + \texttt{3}-Graph Shared
-  \texttt{QnnContext} + \texttt{SubgroupBallot}:} Shares \texttt{6}
-  \texttt{QnnMem\_register} (\texttt{QNN\_MEM\_TYPE\_ION}) handles across
-  \texttt{numGraphs\ =\ 3} (\texttt{51\ =\ 17\ ×\ 3} ops, \texttt{37,944\ B},
-  \texttt{CRC\ 0x55ae981c}, \textbf{\texttt{2,182\ µs} vs.\ \texttt{4,565\ µs} =
-  \texttt{2.09×} faster}) and imports zero-copy into \texttt{Adreno\ 643} via
-  \texttt{VK\_EXT\_external\_memory\_dma\_buf} (\texttt{0} CPU \texttt{memcpy}),
-  fused with \texttt{GL\_KHR\_shader\_subgroup\_ballot} (\texttt{0xe269964f},
-  \texttt{17\ +\ 15\ =\ 32}, \texttt{scan\_s9\ =\ 1337}) inside an Epoch-6
-  \texttt{0}-hop \texttt{1,024\ B} \texttt{8}-capsule tunnel
-  (\texttt{1,400\ B\ <\ 1,472\ B} Wi-Fi \texttt{MTU}).
+  Zero-Copy FastRPC \texttt{rpcmem} \texttt{DMA-BUF}
+  (\texttt{QnnMem\_register} +
+  \texttt{VK\_EXT\_external\_memory\_dma\_buf}) \&
+  \texttt{GL\_KHR\_shader\_subgroup\_ballot}
+  (\texttt{Theorems\ \#112,\ \#113,\ \#115}):} Allocates a contiguous
+  \texttt{4,096\ B} \texttt{IOMMU}-pinned buffer (\texttt{fd\ =\ 6})
+  shared across \textbf{\texttt{6} \texttt{QnnMem\_register}
+  (\texttt{QNN\_MEM\_TYPE\_ION}) handles} inside a
+  \textbf{\texttt{3}-Graph Shared \texttt{QnnContext} Binary}
+  (\texttt{Stage-7} + \texttt{Stage-8} + \texttt{Stage-9},
+  \textbf{\texttt{numGraphs\ =\ 3}, \texttt{51\ =\ 17\ ×\ 3} ops,
+  \texttt{37,944\ B}, \texttt{CRC} \texttt{0x55ae981c}}, hydrating in
+  \textbf{\texttt{2,182\ µs} vs.~\texttt{4,565\ µs} = \texttt{2.09×}
+  faster}) and imported zero-copy into \texttt{Adreno\ 643}
+  (\texttt{Turnip\ Vulkan\ 1.3}) via
+  \texttt{VK\_EXT\_external\_memory\_dma\_buf} (\texttt{0} \texttt{CPU}
+  \texttt{memcpy}). Inside \texttt{SPIR-V\ 1.6},
+  \texttt{GL\_KHR\_shader\_subgroup\_ballot} (\texttt{0xe269964f},
+  \textbf{\texttt{17\ +\ 15\ =\ 32}}, \texttt{LSB\ =\ 0},
+  \texttt{MSB\ =\ 31}) fuses with \texttt{Wave-128} cooperative
+  prefix-scan (\textbf{\texttt{scan\_s9\ =\ 1337}}) and
+  \texttt{OpSDotAccSat} across \texttt{9} paths / \texttt{6} engines
+  inside an \textbf{Epoch-6 \texttt{0}-hop \texttt{1,024\ B}
+  \texttt{8}-capsule tunnel}
+  (\texttt{WAIOSWG6\ -\textgreater{}\ WAIOSWGW},
+  \textbf{\texttt{1,400\ B\ \textless{}\ 1,472\ B} Wi-Fi \texttt{MTU}},
+  \texttt{rx\_ttl\ =\ 64}).
 \item
   \textbf{\texttt{PD\ \#36} (\texttt{0x88D0} \texttt{WAIOSTSN}) ---
   \texttt{Alif\ Ensemble\ E7} Hexa-Epoch \texttt{OSPI0\ AES-128},
-  \texttt{10}-Stage \texttt{Arm\ Vela\ 5.2.0}, and \texttt{Synopsys\ DWMAC4}
-  Hardware \texttt{TSN\ QoS} Window:} Rotates \texttt{6} key slots
-  (\texttt{Key1..Key6}, \texttt{keyrot6\ =\ 0x83061091}), executes \texttt{34}
-  NPU ops (\texttt{16,768} \texttt{MAC}s, \texttt{0\%} CPU fallback), and gates
-  a \texttt{12\ ×\ 142\ B\ =\ 1,704\ B} \texttt{J28} Layer-2 burst via
-  \texttt{MTL\_TxQ0\_Op\_Mode\ =\ 0x0007000a} (\texttt{PPS0\_Interval\ =\ 199,999},
-  \texttt{PPS0\_Width\ =\ 99,999}).
+  \texttt{10}-Stage \texttt{Arm\ Vela\ 5.2.0}, and
+  \texttt{Synopsys\ DWMAC4} Hardware \texttt{TSN} \texttt{QoS} Window
+  (\texttt{Theorem\ \#114}):} \texttt{SE-RTSS} \texttt{MHU0} rotates
+  \textbf{\texttt{6} isolated \texttt{OSPI0\ AES-128} key slots}
+  (\texttt{Key1..Key6} @ \texttt{0xA0001000..6000},
+  \textbf{\texttt{keyrot6\ =\ 0x83061091}}), drives a
+  \textbf{\texttt{10}-stage \texttt{Arm\ Vela\ 5.2.0} pipeline
+  (\texttt{34} \texttt{NPU} ops, \texttt{16,768} \texttt{MAC}s,
+  \texttt{0\%} \texttt{CPU} fallback}, \texttt{15,599} \texttt{HP} /
+  \texttt{6,492} \texttt{HE} / \texttt{432} concurrent overlap cycles),
+  and gates a \textbf{\texttt{12\ ×\ 142\ B\ =\ 1,704\ B} \texttt{J28}
+  Layer-2 burst} (\texttt{0x88BD..0x88CE,\ 0x88D0}) through
+  \texttt{Synopsys\ DWMAC4} hardware \texttt{TSN} \texttt{QoS}
+  store-and-forward (\texttt{MTL\_TxQ0\_Op\_Mode\ =\ 0x0007000a},
+  \texttt{PPS0\_Interval\ =\ 199,999}, \texttt{PPS0\_Width\ =\ 99,999}).
 \item
-  \textbf{\texttt{14}-Way Tri-Orthogonal \texttt{JOUARENA} \texttt{Slot\ Q}
-  Closure (\texttt{0xC800}) \& \texttt{43}-PD \texttt{3.81\ MiB}
-  \texttt{seL4}:} Closes Epoch-31 provenance (\texttt{prov\_q\ >\ prov\_p\ >\ prov\_o},
-  \texttt{q24\_raw\_dist\_q\ =\ 0}, \texttt{O(1)} co-rollback) under
-  \texttt{I1\ =\ 128\ µJ} across \texttt{1,323} \texttt{CapDL} objects,
-  \textbf{\texttt{28} zero-write passive gates}, \textbf{\texttt{744/744}
-  cold-reboot rounds (\texttt{12/12} dual-boot runs)}, \texttt{+0} Ring-0
-  \texttt{LoC}, and \textbf{\texttt{115} Quad-Stack / \texttt{189} total
-  \texttt{WaiosProofs} choice-free \texttt{Lean\ 4.36.0} theorems}
-  (Theorems \texttt{\#112..\#115}).
+  \textbf{\texttt{14}-Way Tri-Orthogonal \texttt{JOUARENA}
+  \texttt{Slot\ Q} Closure (\texttt{0xC800},
+  \texttt{Theorems\ \#112,\ \#115}):} Stamps Epoch-31 hardware
+  provenance
+  (\texttt{prov\_q\ =\ 0x004836355F534C51\ \textgreater{}\ prov\_p\ \textgreater{}\ prov\_o})
+  with zero raw \texttt{Q24} drift
+  (\textbf{\texttt{q24\_raw\_dist\_q\ =\ 0},
+  \texttt{q12\_subdist\_q\ =\ 0}}, \texttt{crc\_q\ =\ 0x0176b4ee},
+  \texttt{WAIOSWRQ\ =\ 0x6586f3ef7b108100}) and \textbf{\texttt{O(1)}
+  co-rollback
+  (\texttt{tx\_epoch:\ 30\ -\textgreater{}\ 31\ -\textgreater{}\ 32\ -\textgreater{}\ Slot\ D})}
+  under \texttt{I1\ =\ 128\ µJ} conservation:
 \end{enumerate}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\texttt{waiOS-H65} subsystem \& formal theorem (\texttt{\#112..\#115})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Measured hardware / hypervisor result (\texttt{@\ db58d86} /
+\texttt{0166305})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Sealed invariant / cryptographic witness
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{1 · \texttt{QCM6490} Zero-Copy \texttt{DMA-BUF} \texttt{QnnMem}
++ \texttt{3}-Graph \texttt{QnnContext} (\texttt{PD\ \#35},
+\texttt{0x88CF} \texttt{WAIOSMEM}, Theorem \texttt{\#113}
+\texttt{{[}{]}})} & \texttt{4,096\ B} \texttt{fd\ =\ 6} across
+\texttt{6} \texttt{QNN\_MEM\_TYPE\_ION} handles +
+\texttt{VK\_EXT\_external\_memory\_dma\_buf} (\texttt{0} \texttt{CPU}
+\texttt{memcpy}); \textbf{\texttt{2,182\ µs} vs.~\texttt{4,565\ µs}
+(\texttt{2.09×} faster)} & \texttt{numGraphs\ =\ 3},
+\texttt{51\ =\ 17×3} ops, \texttt{37,944\ B},
+\texttt{CRC\ =\ 0x55ae981c}, \texttt{WAIOSMEG\ =\ 0x0aa716a7731e5fae} \\
+\textbf{2 · \texttt{Adreno\ 643} \texttt{SubgroupBallot} +
+\texttt{8}-Capsule \texttt{WAIOSWG6} (Theorems \texttt{\#112}
+\texttt{{[}propext{]}} \& \texttt{\#115} \texttt{{[}{]}})} &
+\texttt{GL\_KHR\_shader\_subgroup\_ballot} (\textbf{\texttt{0xe269964f},
+\texttt{17\ +\ 15\ =\ 32}}) + \textbf{\texttt{scan\_s9\ =\ 1337}} +
+\texttt{HVX} \texttt{WHVF}; \texttt{1,024\ B} \texttt{8}-capsule
+\textbf{\texttt{1,400\ B\ \textless{}\ 1,472\ B} Wi-Fi \texttt{MTU}}
+(\texttt{rx\_ttl\ =\ 64}) & \texttt{vdev\ =\ 0x51434d80},
+\texttt{tsn10\_op\_crc32\ =\ 0x697e8851}, \texttt{WAIOSWGW}
+\texttt{CRC\ =\ 0x72d0b039} \\
+\textbf{3 · \texttt{Alif\ E7} Hexa-Epoch \texttt{OSPI0\ AES-128} +
+\texttt{10}-Stage \texttt{Vela\ 5.2.0} (\texttt{PD\ \#36}, Theorem
+\texttt{\#114} \texttt{{[}{]}})} & \texttt{6} \texttt{AES-128} key slots
+(\texttt{Key1..Key6} @ \texttt{0xA0001000..6000}); \textbf{\texttt{34}
+\texttt{NPU} ops, \texttt{16,768} \texttt{MAC}s (\texttt{0\%}
+\texttt{CPU} fallback)} in \texttt{15,599} \texttt{HP} / \texttt{6,492}
+\texttt{HE} / \texttt{432} overlap cycles &
+\texttt{keyrot6\ =\ 0x83061091}, \texttt{496,336\ B} \texttt{MRAM}
+\texttt{ATOC}, \texttt{tsn10\_op\_fnv\ =\ 0x35556e3254704646} \\
+\textbf{4 · \texttt{Alif\ E7} \texttt{Synopsys\ DWMAC4} Hardware
+\texttt{TSN} \texttt{QoS} Window (\texttt{0x88D0} \texttt{WAIOSTSN},
+Theorem \texttt{\#114} \texttt{{[}{]}})} &
+\texttt{MTL\_TxQ0\_Op\_Mode\ =\ 0x0007000a},
+\texttt{PPS0\_Interval\ =\ 199,999}, \texttt{PPS0\_Width\ =\ 99,999},
+gating \textbf{\texttt{12\ ×\ 142\ B\ =\ 1,704\ B}} \texttt{J28} Layer-2
+burst & \texttt{WAIOSTSN} \texttt{CRC\ =\ 0x216b6a3b},
+\texttt{WAIOSTSG\ =\ 0xef50cf464923fdf7},
+\texttt{qflags\ =\ 0xffff3f} \\
+\textbf{5 · \texttt{14}-Way \texttt{Slot\ Q} Tri-Orthogonal Closure \&
+\texttt{43}-PD \texttt{3.81\ MiB} \texttt{seL4} (Theorems \texttt{\#112}
+\& \texttt{\#115})} & \textbf{\texttt{q24\_raw\_dist\_q\ =\ 0},
+\texttt{prov\_q\ \textgreater{}\ prov\_p\ \textgreater{}\ prov\_o},
+\texttt{crc\_q\ =\ 0x0176b4ee}}
+(\texttt{tx\_epoch:\ 30\ -\textgreater{}\ 31\ -\textgreater{}\ 32});
+\texttt{3.81\ MiB} \texttt{loader.img} (\texttt{1,323} \texttt{CapDL}
+objs, \textbf{\texttt{28} zero-write gates}),
+\textbf{\texttt{744\ /\ 744} cold-boot rounds (\texttt{12\ /\ 12} runs)}
+& \texttt{WAIOSWRQ\ =\ 0x6586f3ef7b108100},
+\texttt{sel4\_l0\ =\ 0x58d1421aa71647a9}, \texttt{I1\ =\ 128\ µJ}
+(\texttt{+0} Ring-0 \texttt{LoC}) \\
+\end{longtable}
+}
+
+Building directly atop \texttt{waiOS-H65}, \textbf{\texttt{waiOS-H66}
+(\texttt{openIE-dev/hardware-invariance\ @\ 5b0bbc2},
+\texttt{results/h66\_multiboard\_el2\_riscv64\_sovereign\_mux.json} and
+\texttt{WaiosProofs/H66EpochMuxAndSovereignAgility.lean})} terminates
+linear protection-domain growth (\texttt{2\ *\ epochs}) by introducing
+\textbf{\texttt{PD\ \#37} (\texttt{epoch\_mux\_gate}, \texttt{44}-PD +
+\texttt{3}-VM \texttt{seL4\ Microkit\ 2.1.0}, \texttt{29} zero-write
+passive \texttt{MCS} gates, \texttt{29\ ×\ 0\ =\ 0\ µJ} passive
+overhead, \texttt{I1\ =\ 128\ µJ}, \texttt{+0} Ring-0 \texttt{LoC})}
+alongside \textbf{\texttt{+12} constructive choice-free
+\texttt{Lean\ 4.36.0} theorems} (\texttt{127} Quad-Stack /
+\textbf{\texttt{201} total \texttt{WaiosProofs} theorems}, \texttt{0}
+\texttt{sorry}, \texttt{0} \texttt{Classical.choice}, \texttt{0}
+\texttt{Quot.sound}):
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\texttt{waiOS-H66} pillar \& formal theorems (\texttt{\#116..\#127},
+\texttt{201} total \texttt{WaiosProofs})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Measured hardware / multi-board \texttt{seL4} result
+(\texttt{@\ 5b0bbc2})
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Sealed invariant / cryptographic witness
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{1 · \texttt{44}-PD \texttt{seL4} \texttt{O(1)} \texttt{EpochMux}
+(\texttt{PD\ \#37} \texttt{epoch\_mux\_gate},
+\texttt{epoch\_mux\_o1\_pd\_invariance} \&
+\texttt{epoch\_mux\_strictly\_saves\_pds})} & Multiplexes arbitrary
+epoch/layer transitions inside \textbf{\texttt{1} zero-write passive
+\texttt{PD}
+(\texttt{muxPassivePdCount(n)\ =\ 1\ \textless{}\ 2*(k+1)})}, bringing
+\texttt{aios\_quadstack.system} to \textbf{\texttt{44} \texttt{PD}s +
+\texttt{3} \texttt{VM}s (\texttt{29} zero-write gates)} &
+\texttt{zero\_rw\_shared\_maps\_on\_mux\_gate\ =\ true},
+\texttt{29\ *\ 0\ =\ 0}, \texttt{I1\ =\ 128\ µJ}
+(\texttt{h66\_44pd\_passive\_gate\_zero\_ring0\_conservation}) \\
+\textbf{2 · \texttt{64}-Slot \texttt{VirtIO-Net} \texttt{TX} Descriptor
+Reclaim (\texttt{virtq\_tx64\_ring\_reclaim\_full\_recovery} \&
+\texttt{\_bounded})} & Reclaims completed \texttt{virtio\_net\_drv.c}
+\texttt{TX} descriptors across \texttt{64} ring slots without descriptor
+exhaustion under sustained burst load &
+\texttt{(64\ -\ inflight)\ +\ inflight\ =\ 64} full recovery \&
+\texttt{(64\ -\ inflight)\ +\ reclaimed\ \textless{}=\ 64} \\
+\textbf{3 · \texttt{7}-Board \texttt{ARMv8-EL2} / \texttt{RISC-V64}
+\texttt{seL4} Boot Parity (\texttt{verify\_multiboard\_el2\_bsp.py})} &
+Builds \& verifies \texttt{7} \texttt{seL4\ Microkit\ 2.1.0}
+\texttt{BSP}s: \texttt{imx8mp\_evk} (\texttt{2,585,132\ B}),
+\texttt{rpi4b\_8gb} (\texttt{2,573,244\ B}), \texttt{zcu102}
+(\texttt{2,585,132\ B}), \texttt{rockpro64} (\texttt{2,585,132\ B})
+\texttt{ARMv8-A\ EL2}, \texttt{star64} \texttt{JH7110}
+(\texttt{348,238\ B}) \texttt{RISC-V\ 64\ S-Mode}, plus live-booted
+\texttt{qemu\_virt\_aarch64} \& \texttt{qemu\_virt\_riscv64} & Bit-exact
+\texttt{ARMv8-EL2\ ==\ RISC-V64\ ==\ Host\ waios-core} live boot
+digests: \textbf{\texttt{mux\ =\ 0xa588c5c48f2f410f}},
+\textbf{\texttt{guomi\ =\ 0x65af55fa236d47ff}},
+\textbf{\texttt{qwen3\_mmr\ =\ 0xe5d45bbaae705c85}} \\
+\textbf{4 · \texttt{5}-Cipher Sovereign \texttt{CryptoProfile} Agility
+(\texttt{0x01..0x05}, \texttt{sm4\_feistel\_round\_bijection},
+\texttt{sm3\_padding\_length\_congruence\_mod\_64},
+\texttt{sovereign\_profile\_compute\_orthogonality})} & Pure
+\texttt{\#!{[}no\_std{]}} \texttt{\#!{[}forbid(unsafe\_code){]}} agility
+across \texttt{Global} (\texttt{0x01}), \texttt{US\ CNSA\ 2.0\ SHA-384}
+(\texttt{0x02}), \texttt{China\ OSCCA\ Guomi\ SM3+SM4} (\texttt{0x03}),
+\texttt{South\ Korea\ KpqC} (\texttt{0x04}), and
+\texttt{EU\ eIDAS\ 2\ /\ CRA\ SHA3-256} (\texttt{0x05}) &
+Pairwise-injective wire tags \texttt{0x01..0x05}; \texttt{SM4}
+\texttt{Quot.sound}-free Feistel bijection;
+\textbf{\texttt{H\_proc\ =\ 0} integer compute digest invariant across
+all \texttt{5} jurisdictions} \\
+\textbf{5 · \texttt{DICE/PUF\ EAT} Vault \& \texttt{36L\ Qwen3} /
+\texttt{24L\ Bonsai} \texttt{MMR}
+(\texttt{dice\_puf\_repetition\_ecc\_heals\_startup\_noise},
+\texttt{eat\_nonce\_freshness\_prevents\_replay},
+\texttt{qwen3\_36\_bonsai\_24\_mmr\_peak\_counts})} & \texttt{7}-bank
+\texttt{SRAM\ PUF} majority voter heals \texttt{0..3} noisy startup
+banks \(\to\) \texttt{DICECDI1} \texttt{CDI} \(\to\) \texttt{RFC\ 9334}
+\texttt{EAT9334!} session key (\texttt{nonce\ =\ 0x2026120300000066});
+streams \texttt{24L} \texttt{Bonsai-1.7B} (\texttt{24\ =\ 16\ +\ 8}) \&
+\texttt{36L} \texttt{Qwen3-8B} (\texttt{36\ =\ 32\ +\ 4}) layer roots in
+\texttt{O(log\ L)} & \texttt{popcount16(24)\ =\ 2} \&
+\texttt{popcount16(36)\ =\ 2} active \texttt{MMR} peaks
+(\textbf{\texttt{64\ B} of \texttt{512\ B} static stack \texttt{RAM}};
+saturates at \texttt{16} peaks for \texttt{65,535} layers) \\
+\end{longtable}
+}
 
 \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
 
@@ -1825,87 +2097,106 @@ Current empirical status \& open boundary
 \endhead
 \bottomrule\noalign{}
 \endlastfoot
-\textbf{\texttt{HIL-F1}} · \emph{Six-Engine \texttt{QCM6490}
+\textbf{\texttt{HIL-F1}} · \emph{Six-Engine \texttt{QCM6490} Zero-Copy
 Bit-Identity} & \texttt{Kryo\ 670} (\texttt{A55}/\texttt{A78}),
 \texttt{Hexagon\ v68\ HVX}, \texttt{QNN\ v2.42}
-(\texttt{CPU}/\texttt{HTP} \texttt{.dlc} \& shared \texttt{QnnContext}
-\texttt{.bin}), and \texttt{Adreno\ 643} \texttt{Wave-128} scan +
-\texttt{OpSDotAccSat}/\texttt{OpSUDotAccSat} agree to \texttt{0} bits on
-Stage-6..Stage-8 branches & Any signed activation
-\(a_k \in [-128, 127]\) or signed weight \(w_k \in [-128, 127]\)
-triggers saturation clipping or \texttt{\textgreater{}=\ 1} bit mismatch
-across the \texttt{6} engines (\texttt{8} paths) & Algebraically exact
-over \texttt{Int} (\texttt{Theorems\ \#100,\ \#104,\ \#108}: multi-graph
-\texttt{25,544\ B} \texttt{QnnContext} \texttt{.bin} hydrates \texttt{2}
-graphs/\texttt{34} ops \texttt{2.07×} faster in \texttt{1,334–1,704\ µs}
-alongside \texttt{Wave-128} \texttt{scan\_s8\ =\ 463}); cross-workgroup
+(\texttt{CPU}/\texttt{HTP} \texttt{.dlc} \& \texttt{3}-graph shared
+\texttt{QnnContext} \texttt{.bin} over zero-copy \texttt{DMA-BUF}
+\texttt{QnnMem}), and \texttt{Adreno\ 643} \texttt{SubgroupBallot} +
+\texttt{Wave-128} scan + \texttt{OpSDotAccSat} agree to \texttt{0} bits
+on Stage-6..Stage-9 branches & Any signed activation
+\(a_k \in [-128, 127]\), weight \(w_k \in [-128, 127]\), or zero-copy
+\texttt{VK\_EXT\_external\_memory\_dma\_buf} view triggers
+\texttt{\textgreater{}=\ 1} bit mismatch across the \texttt{6} engines
+(\texttt{9} paths) & Algebraically exact over \texttt{Int}
+(\texttt{Theorems\ \#100,\ \#104,\ \#108,\ \#112}: \texttt{3}-graph
+\texttt{37,944\ B} \texttt{QnnContext} \texttt{.bin} hydrates
+\texttt{51} ops \texttt{2.09×} faster in \texttt{2,182\ µs} with
+\texttt{0} \texttt{CPU} \texttt{memcpy} + \texttt{0xe269964f}
+\texttt{17+15=32} ballot \& \texttt{scan\_s9\ =\ 1337}); multi-workgroup
 \texttt{KV} attention lockstep remains open \\
 \textbf{\texttt{HIL-F2}} · \emph{\texttt{0\%} \texttt{CPU} Fallback on
-Dual-\texttt{Ethos-U55}} & All \texttt{9} \texttt{Arm\ Vela\ 5.2.0}
-stages (\texttt{30} ops, \texttt{14,656} \texttt{MAC}s) execute natively
+Dual-\texttt{Ethos-U55}} & All \texttt{10} \texttt{Arm\ Vela\ 5.2.0}
+stages (\texttt{34} ops, \texttt{16,768} \texttt{MAC}s) execute natively
 on \texttt{Ethos-U55-256\ \textbar{}\textbar{}\ Ethos-U55-128} under
-penta-epoch \texttt{OSPI0\ AES-128} \texttt{XIP} & Arm Vela emits any
+hexa-epoch \texttt{OSPI0\ AES-128} \texttt{XIP} & Arm Vela emits any
 unsupported-operator \texttt{CPU} fallback subgraph or
 \texttt{NPU\_PMCCNTR} exceeds the \texttt{25,000}-cycle gate &
-\texttt{0\%} \texttt{CPU} fallback verified (\texttt{15,865} \texttt{HP}
-/ \texttt{6,590} \texttt{HE} / \texttt{428} overlap cycles,
-\texttt{keyrot5\ =\ 0x83051091}); upgrading \texttt{OSPI0} from
+\texttt{0\%} \texttt{CPU} fallback verified (\texttt{15,599} \texttt{HP}
+/ \texttt{6,492} \texttt{HE} / \texttt{432} overlap cycles,
+\texttt{keyrot6\ =\ 0x83061091}); upgrading \texttt{OSPI0} from
 \texttt{AES-128} to region-split hardware \texttt{AES-256} is targeted
 next \\
-\textbf{\texttt{HIL-F3}} · \emph{Zero-Write Passive Gate Quarantine} &
-None of the \texttt{26} passive \texttt{seL4} verification gates
-(\texttt{PD\ \#29}..\texttt{PD\ \#34} and siblings) can mutate
-\texttt{JOUARENA} or shared payload frames even if compromised &
-Inspecting \texttt{aios\_quadstack.system} \texttt{CapDL}
-(\texttt{1,262} GC-minimized root objects) reveals
-\texttt{\textgreater{}=\ 1} writable page capability
-(\texttt{perms\ =\ "rw"} or \texttt{"w"}) mapped into any passive gate
-\texttt{PD} & Statically enforced by \texttt{CapDL}
-(\texttt{rwMapCount\ =\ 0} on all \texttt{26} gates) and
-\texttt{Theorems\ \#101,\ \#102,\ \#105,\ \#106,\ \#109,\ \#110};
-\texttt{PD\ \#3} remains the sole capability holder authorized to
-advance \texttt{tx\_epoch} to \texttt{Slot\ P}
-(\texttt{q24\_raw\_dist\_p\ =\ 0},
-\texttt{prov\_p\ \textgreater{}\ prov\_o}) \\
-\textbf{\texttt{HIL-F4}} · \emph{\texttt{0}-Hop \texttt{UDP} Anti-Relay
-\& \texttt{MTU} Bound} & \texttt{WAIOSWG5\ -\textgreater{}\ WAIOSWGV}
-(\texttt{896\ B} \texttt{7}-capsule payload, \texttt{1,422\ B}
-\texttt{UDP} datagram) completes without \texttt{IPv4} Wi-Fi
-fragmentation (\texttt{\textless{}\ 1,472\ B}) and rejects relayed
-packets (\texttt{rx\_ttl\ !=\ 64}) & Adding \texttt{8+} uncompacted
-capsules pushes \texttt{UDP} payload above \texttt{1,472\ B}, or an
-off-subnet NAT router decrements \texttt{TTL} to \texttt{63} &
-\textbf{\texttt{7}-capsule unfragmented
-\texttt{1,422\ B\ \textless{}\ 1,472\ B} \texttt{MTU} verified in
-\texttt{waiOS-H64} (\texttt{Theorem\ \#111}, \texttt{50\ B} headroom)};
-scaling beyond \texttt{7} capsules requires binary delta compaction \\
+\textbf{\texttt{HIL-F3}} · \emph{Zero-Write Passive Gate Quarantine \&
+\texttt{O(1)} \texttt{EpochMux}} & None of the \texttt{29} passive
+\texttt{seL4} verification gates (\texttt{PD\ \#29}..\texttt{PD\ \#37}
+\texttt{epoch\_mux\_gate} and siblings across \texttt{44} \texttt{PD}s)
+can mutate \texttt{JOUARENA} or shared payload frames even if
+compromised & Inspecting \texttt{aios\_quadstack.system} \texttt{CapDL}
+across any of the \texttt{7} \texttt{ARMv8-EL2} / \texttt{RISC-V64}
+board builds reveals \texttt{\textgreater{}=\ 1} writable page
+capability (\texttt{perms\ =\ "rw"} or \texttt{"w"}) mapped into any
+passive gate \texttt{PD} & Statically enforced by \texttt{CapDL}
+(\texttt{rwMapCount\ =\ 0} on all \texttt{29} gates,
+\texttt{zero\_rw\_shared\_maps\_on\_mux\_gate\ =\ true} across
+\texttt{7\ /\ 7} boards) and \texttt{Theorems\ \#101..\#127}
+(\texttt{201} total \texttt{WaiosProofs}); \texttt{PD\ \#3} remains the
+sole capability holder authorized to advance \texttt{tx\_epoch} to
+\texttt{Slot\ Q} (\texttt{0xC800}, \texttt{q24\_raw\_dist\_q\ =\ 0},
+\texttt{prov\_q\ \textgreater{}\ prov\_p\ \textgreater{}\ prov\_o}) \\
+\textbf{\texttt{HIL-F4}} · \emph{\texttt{0}-Hop \texttt{UDP} Anti-Relay,
+\texttt{MTU} Bound \& \texttt{64}-Slot \texttt{VirtIO\ TX} Reclaim} &
+\texttt{WAIOSWG6\ -\textgreater{}\ WAIOSWGW} (\texttt{1,024\ B}
+\texttt{8}-capsule payload, \texttt{1,400\ B} \texttt{UDP} datagram)
+completes without \texttt{IPv4} Wi-Fi fragmentation
+(\texttt{\textless{}\ 1,472\ B}), rejects relayed packets
+(\texttt{rx\_ttl\ !=\ 64}), and reclaims \texttt{64}-slot
+\texttt{VirtIO\ TX} descriptors without ring exhaustion & Uncompacted
+multi-capsule expansion pushes \texttt{UDP} payload above
+\texttt{1,472\ B}, an off-subnet NAT router decrements \texttt{TTL} to
+\texttt{63}, or \texttt{virtqTx64Available} overflows/stalls \texttt{64}
+descriptors & \textbf{\texttt{8}-capsule unfragmented
+\texttt{1,400\ B\ \textless{}\ 1,472\ B} \texttt{MTU} (\texttt{72\ B}
+headroom) + \texttt{64}-slot \texttt{VirtIO\ TX} full recovery
+(\texttt{64\ -\ inflight\ +\ inflight\ =\ 64}) verified in
+\texttt{waiOS-H65}/\texttt{waiOS-H66} (\texttt{5b0bbc2})}; scaling
+beyond \texttt{10} capsules requires delta compaction \\
 \textbf{\texttt{HIL-F5}} · \emph{Bidirectional \texttt{IEEE\ 1588-2008}
-\texttt{PTP} Servo, \texttt{PPS0} Trigger \& \texttt{WAN} Asymmetry} &
-Bidirectional \texttt{DWMAC} \texttt{PTP} servoing
-(\texttt{-24,960\ ns\ -\textgreater{}\ 40\ ns}) plus \texttt{DWMAC4}
-\texttt{PPS0} hardware target-time triggering (\texttt{0\ ns} fire
-latency) synchronize \texttt{DK-E7} \texttt{J28} bursts below
-\texttt{100\ ns} & Single-segment
+\texttt{PTP} Servo, \texttt{PPS0} Trigger, \texttt{TSN} \texttt{QoS} \&
+\texttt{WAN} Asymmetry} & Bidirectional \texttt{DWMAC} \texttt{PTP}
+servoing (\texttt{-24,960\ ns\ -\textgreater{}\ 40\ ns}),
+\texttt{DWMAC4} \texttt{PPS0} \texttt{0\ ns} target-time triggering, and
+\texttt{MTL\_TxQ0} \texttt{TSN} \texttt{QoS} windows synchronize
+\texttt{DK-E7} \texttt{J28} bursts & Single-segment
 \texttt{J28\ \textless{}-\textgreater{}\ m4} offset exceeds
 \texttt{100\ ns}, \texttt{TSTRGTERR0\ !=\ 0} misses target time, or
 multi-switch \texttt{WAN} queuing asymmetry violates
 \((t_2 - t_1 + t_4 - t_3)/2\) & \textbf{Empirically resolved on
-single-segment Layer-2 in \texttt{waiOS-H63} (\texttt{40\ ns} servo
-lock) and \texttt{waiOS-H64} (\texttt{TSTARGT0\ =\ 0x2},
-\texttt{TSTRGTERR0\ =\ 0}, \texttt{0\ ns} \texttt{PPS0} fire latency
-gating \texttt{1,562\ B} burst, \texttt{Theorem\ \#110})}; multi-switch
-\texttt{WAN} asymmetry without transparent clocks remains the open
-boundary \\
-\textbf{\texttt{HIL-F6}} · \emph{\texttt{XMSS} Stateful Leaf Exhaustion}
-& Stateful hash-based \texttt{XMSS} (\texttt{XMSS-L0}/\texttt{XMSS-L1})
-attestation in \texttt{PD\ \#12} never reuses a one-time signature
-(\texttt{OTS}) leaf across cold power-loss reboots & A brownout between
-\texttt{XMSS} signing and \texttt{JOUARENA} index persistence reuses an
-\texttt{OTS} index on reboot & \texttt{12\ /\ 12} cold power-loss
-reboots verified monotonic \texttt{tx\_epoch} / leaf advance, paired
-with stateless \texttt{FIPS\ 204\ ML-DSA-44} and
-\texttt{FIPS\ 205\ SLH-DSA} co-signatures immune to state-reuse
-faults \\
+single-segment Layer-2 across \texttt{waiOS-H63} (\texttt{40\ ns}
+servo), \texttt{waiOS-H64} (\texttt{0\ ns} \texttt{PPS0}), and
+\texttt{waiOS-H65} (\texttt{MTL\_TxQ0\ =\ 0x0007000a}, \texttt{1,704\ B}
+\texttt{12}-ET \texttt{TSN} burst, \texttt{Theorem\ \#114})};
+multi-switch \texttt{WAN} asymmetry without transparent clocks remains
+the open boundary \\
+\textbf{\texttt{HIL-F6}} · \emph{\texttt{XMSS} Leaf Non-Reuse,
+\texttt{DICE/PUF\ EAT} Freshness \& \texttt{5}-Cipher Sovereign
+Orthogonality} & Stateful \texttt{XMSS}
+(\texttt{XMSS-L0}/\texttt{XMSS-L1}), \texttt{7}-bank \texttt{SRAM\ PUF}
+\texttt{DICE} + \texttt{RFC\ 9334} \texttt{EAT} session nonces, and
+\texttt{5}-profile Sovereign \texttt{CryptoProfile} (\texttt{Global},
+\texttt{CNSA\ 2.0}, \texttt{SM3/SM4}, \texttt{KpqC}, \texttt{EU\ CRA})
+never reuse a leaf/nonce or alter \texttt{H\_proc\ =\ 0} compute digests
+& A brownout reuses an \texttt{OTS} index, \texttt{\textgreater{}=\ 4}
+of \texttt{7} \texttt{PUF} banks corrupt simultaneously without trap,
+\texttt{EAT} accepts a replayed nonce, or switching sovereign cipher
+profiles mutates \texttt{computeDigest} & \texttt{12\ /\ 12} cold
+reboots (\texttt{744\ /\ 744} rounds) + \texttt{7\ /\ 7}
+\texttt{ARMv8-EL2}/\texttt{RISC-V64} boards
+(\texttt{mux\ =\ 0xa588c5c48f2f410f},
+\texttt{guomi\ =\ 0x65af55fa236d47ff},
+\texttt{qwen3\_mmr\ =\ 0xe5d45bbaae705c85}) +
+\texttt{sovereign\_profile\_compute\_orthogonality} (\texttt{rfl})
+verified in \texttt{waiOS-H66} (\texttt{5b0bbc2}) \\
 \end{longtable}
 }
 
@@ -1946,7 +2237,7 @@ faults \\
   capabilities: A principled, light-weight operating-system mechanism
   for managing time (\texttt{seL4\ MCS}),'' in \emph{Proceedings of the
   Thirteenth EuroSys Conference}, Article 26, 2018.
-  doi:10.1145/3190508.3190539
+  \href{https://doi.org/10.1145/3190508.3190539}{doi:10.1145/3190508.3190539}
 \item
   A. Huelsing, D. Butin, S.-L. Gazdag, J. Rijneveld, and A. Mohaisen,
   \emph{XMSS: eXtended Merkle Signature Scheme}, IETF RFC 8391, May
@@ -1954,15 +2245,18 @@ faults \\
 \item
   National Institute of Standards and Technology (NIST),
   \emph{Module-Lattice-Based Key-Encapsulation Mechanism Standard (FIPS
-  203, \texttt{ML-KEM})}, August 2024. doi:10.6028/NIST.FIPS.203
+  203, \texttt{ML-KEM})}, August 2024.
+  \href{https://doi.org/10.6028/NIST.FIPS.203}{doi:10.6028/NIST.FIPS.203}
 \item
   National Institute of Standards and Technology (NIST),
   \emph{Module-Lattice-Based Digital Signature Standard (FIPS 204,
-  \texttt{ML-DSA})}, August 2024. doi:10.6028/NIST.FIPS.204
+  \texttt{ML-DSA})}, August 2024.
+  \href{https://doi.org/10.6028/NIST.FIPS.204}{doi:10.6028/NIST.FIPS.204}
 \item
   National Institute of Standards and Technology (NIST), \emph{Stateless
   Hash-Based Digital Signature Standard (FIPS 205, \texttt{SLH-DSA})},
-  August 2024. doi:10.6028/NIST.FIPS.205
+  August 2024.
+  \href{https://doi.org/10.6028/NIST.FIPS.205}{doi:10.6028/NIST.FIPS.205}
 \item
   C. Sun, R. T. Lange, et al., ``Transformer-Squared: Self-adaptive LLMs
   via Singular Value Fine-tuning (\texttt{SVF}),'' Sakana AI technical
@@ -1972,7 +2266,7 @@ faults \\
   A lightweight static partitioning hypervisor for modern multi-core
   embedded systems,'' in \emph{Workshop on Next Generation Real-Time
   Embedded Systems (NG-RES)}, OASIcs Vol. 77, Article 3, 2020.
-  doi:10.4230/OASIcs.NG-RES.2020.3
+  \href{https://doi.org/10.4230/OASIcs.NG-RES.2020.3}{doi:10.4230/OASIcs.NG-RES.2020.3}
 \end{enumerate}
 
 \end{document}

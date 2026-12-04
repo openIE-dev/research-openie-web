@@ -99,9 +99,9 @@
   "commons_citation_url": "https://scholar.askdavidc.ai/?q=ep26-post-layout-spice-h65-ucb-v1-2-mdl",
   "canonical_id": "art:radio:ep26-post-layout-spice-h65-ucb-v1-2-mdl:f3462d00f40a808a",
   "wai_envelope_url": "/media/radio/wai/ep26-post-layout-spice-h65-ucb-v1-2-mdl.wai",
-  "wai_content_blake3": "28c563fc9ba1e63782ae8ee676b416b9a9e99ea3673a78fa0abad3dc361e6705",
-  "wai_sha256": "94dad9efbb384d7e8ac5e66136902f8c843f173733e289c5fa5620a618062939",
-  "wai_byte_length": 12141,
+  "wai_content_blake3": "6e2c1828e06ec5dfea22f6fb33212e3baa89de29cfadd42a5136a41bbc0bea1d",
+  "wai_sha256": "1e83047af564cde742cec3dbc25f369f34f87d54eedb4e610875f68c320ce434",
+  "wai_byte_length": 11784,
   "personas": {
     "Elena": {
       "name": "Elena",

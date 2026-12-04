@@ -15,19 +15,19 @@ const RINGS = [
 ];
 
 const SEVEN_PRIMARY_PAPERS = [
-  { slug: '/papers/liquid-silicon/', sheet: '/sourcesheets/liquid-silicon/', title: 'Liquid Silicon Phases 1–9 (46,918-MOSFET SPICE & 5 Vendors)', kit: 'Kits #11, #23–#25' },
+  { slug: '/papers/liquid-silicon/', sheet: '/sourcesheets/liquid-silicon/', title: 'Liquid Silicon Phases 1–9 & 10/10 Targets (46,918-MOSFET SPICE & 5 Vendors)', kit: 'Kits #11, #23–#27' },
   { slug: '/papers/post-posix-single-level-store/', sheet: '/sourcesheets/post-posix-single-level-store/', title: 'Post-POSIX Single-Level Store (2.92 ns)', kit: 'Kit #12' },
   { slug: '/papers/numeric-regime-reconciliation/', sheet: '/sourcesheets/numeric-regime-reconciliation/', title: 'Numeric Regime Reconciliation (Ring R8)', kit: 'Kit #13' },
-  { slug: '/papers/sel4-heterogeneous-hil-consensus/', sheet: '/sourcesheets/sel4-heterogeneous-hil-consensus/', title: '43-PD seL4 + Zero-Copy DMA-BUF & TSN HIL Consensus (H65)', kit: 'Kit #14' },
+  { slug: '/papers/sel4-heterogeneous-hil-consensus/', sheet: '/sourcesheets/sel4-heterogeneous-hil-consensus/', title: '44-PD seL4 + O(1) EpochMux, 7-Board ARMv8/RV64 & 5-Cipher CryptoProfile (H66)', kit: 'Kits #14, #27' },
   { slug: '/papers/isa-agnostic-computing/', sheet: '/sourcesheets/isa-agnostic-computing/', title: '11-ISA Agnostic Computing & 14 Fabrics', kit: 'Kit #15' },
-  { slug: '/papers/rust-to-lean-six-kernel-extraction/', sheet: '/sourcesheets/rust-to-lean-six-kernel-extraction/', title: 'Rust-to-Lean 6-Kernel MIR Extraction (189 Thms)', kit: 'Kit #16' },
+  { slug: '/papers/rust-to-lean-six-kernel-extraction/', sheet: '/sourcesheets/rust-to-lean-six-kernel-extraction/', title: 'Rust-to-Lean 6-Kernel MIR Extraction (201 Thms)', kit: 'Kit #16' },
   { slug: '/papers/universal-coding-basis/', sheet: '/sourcesheets/universal-coding-basis/', title: `Universal Coding Basis (UCB v${canonicalCounters.ucb.version} · ${canonicalCounters.ucb.crates_total} Crates, ${canonicalCounters.ucb.measured_grammars}/${canonicalCounters.ucb.census_grammars} Grammars & ${canonicalCounters.ucb.open_standards} Standards)`, kit: 'Kits #17, #23–#28' },
   { slug: '/papers/formulaic-mastery-dreaming/', sheet: '/about/formulaic-mastery-dreaming/', title: 'Study #33 · Formulaic Mastery & Code+Simulation Dreaming (Six-Tier Mastery & 28.98 nJ LUT)', kit: 'Kits #20–#21' },
   { slug: '/papers/three-body-solution/', sheet: '/about/three-body-solution/', title: 'Study #34 · The Three-Body Solution (TBS-F1..TBS-F6 · 265 Primitives / 34 Families / 232 Gaps)', kit: 'Kit #25' },
   { slug: '/papers/ideal-language-derivation/', sheet: '/about/ideal-language-derivation/', title: 'Study #35 · Deriving an Ideal Programming Language (candidate L*_φ · Three Distinct Objects)', kit: 'Kit #25' },
-  { slug: '/papers/liquid-language/', sheet: '/sourcesheets/universal-coding-basis/', title: 'Study #36 · Liquid Language (Λ* Rank-5, 64B LIQB1, Clockless NCL TH22)', kit: 'Kit #26' },
-  { slug: '/papers/sensory-channel-collapse-bci-intent/', sheet: '/sourcesheets/universal-coding-basis/', title: 'Study #37 · Beyond Sensory Channel Collapse (7×4 Biophysical Atlas & Referent Triangle)', kit: 'Kit #27' },
-  { slug: '/papers/computational-raid-liquid-silicon/', sheet: '/sourcesheets/liquid-silicon/', title: 'Study #38 · Computational RAID for Liquid Silicon (Live 3-Vendor Digests & K=4,N=8 LCC)', kit: 'Kit #28' },
+  { slug: '/papers/liquid-language/', sheet: '/sourcesheets/universal-coding-basis/', title: 'Study #36 · Liquid Language (Λ* Rank-5, 64B LIQB1, Clockless NCL & MTNCL TH22)', kit: 'Kit #26' },
+  { slug: '/papers/sensory-channel-collapse-bci-intent/', sheet: '/sourcesheets/universal-coding-basis/', title: 'Study #37 · Beyond Sensory Channel Collapse (7×4 Biophysical Atlas, @sense 32/32 & ERN Veto)', kit: 'Kit #27' },
+  { slug: '/papers/computational-raid-liquid-silicon/', sheet: '/sourcesheets/liquid-silicon/', title: 'Study #38 · Computational RAID for Liquid Silicon (Freivalds Fp61, LCC K=4/N=8, 3-Vendor Digests & 10/10 Targets)', kit: 'Kit #28' },
 ];
 
 const FALSIFIERS = [
@@ -47,29 +47,34 @@ const FALSIFIERS = [
     '0 ULP variance across all permutations (+2.8709267e-21 J recovered exactly vs −1.0 J in naive f64 and −5.96e-8 J in Q24).',
   ],
   [
-    'HC-F4 · 43-PD seL4 H65 Microjoule Conservation, Zero-Copy DMA-BUF, DWMAC4 TSN & Slot Q',
-    'Any of the 12 cold power-loss dual-boot runs (744/744 rounds) violates I1 = 128 µJ, introduces >0 writable mappings into passive gates PD #35 (0x88CF WAIOSMEM) or PD #36 (0x88D0 WAIOSTSN), adds >0 Ring-0 LoC, or leaves 14-way Slot Q (0xC800) drift > 0.',
-    '12 / 12 cold reboots (744/744 rounds) pass on 3.81 MiB 43-PD + 3-VM loader.img (1,323 CapDL objects, 28 zero-write passive gates, +0 Ring-0 LoC), QCM6490 3-Graph QnnContext + DMA-BUF fd=6 (2.09×) + Adreno subgroup ballot (scan_s9 = 1337), Alif E7 6-epoch AES-128 + 10-stage Vela 5.2.0 + DWMAC4 TSN gate-schedule, and 14-way JOUARENA Slot Q (0xC800) Epoch-31 q24_raw_dist_q = 0 (O(1) co-rollback).',
+    'HC-F4 · 44-PD seL4 H66 Microjoule Conservation, O(1) EpochMux, 64-Slot VirtIO TX, 7-Board Boot & 5-Cipher CryptoProfile',
+    'Any of the 12 cold power-loss dual-boot runs (744/744 rounds) or 7-board ARMv8-EL2/RISC-V64 boots violates I1 = 128 µJ, introduces >0 writable mappings into passive gates PD #35..#37 (incl. EpochMux), adds >0 Ring-0 LoC, leaks VirtIO TX descriptors, or diverges across Sovereign CryptoProfiles.',
+    '12 / 12 cold reboots (744/744 rounds) + 7-board ARMv8-EL2/RISC-V64 parity (qemu_virt_aarch64 == qemu_virt_riscv64: mux = 0xa588c5c48f2f410f, guomi = 0x65af55fa236d47ff, qwen3_mmr = 0xe5d45bbaae705c85) pass on 44-PD + 3-VM seL4 Microkit 2.1.0 (29 zero-write passive gates, +0 Ring-0 LoC, 64-slot VirtIO TX reclaim, 5-cipher Sovereign CryptoProfile SM3/SM4 + CNSA 2.0 + KpqC + EU CRA, 7-bank SRAM PUF DICE/EAT, 36L Qwen3 MMR).',
   ],
   [
-    'HC-F5 · Six-Kernel Proof & Tightness Witnesses (115 Quad / 189 Total WaiosProofs)',
-    'Any of the 6 independent Lean checkers flags sorryAx, Classical.choice, or ofReduceBool on the 115 Quad-Stack / 189 total WaiosProofs choice-free core, or boundary counterexamples fail to trigger.',
-    'All 6 kernels pass across 115 Quad-Stack / 189 total WaiosProofs choice-free Lean 4.36.0 theorems (@ db58d86 / 0166305; zero-axiom Charon/Aeneas Rust MIR specs).',
+    'HC-F5 · Six-Kernel Proof & Tightness Witnesses (127 Quad / 201 Total WaiosProofs)',
+    'Any of the 6 independent Lean checkers flags sorryAx, Classical.choice, or ofReduceBool on the 127 Quad-Stack / 201 total WaiosProofs choice-free core, or boundary counterexamples fail to trigger.',
+    'All 6 kernels pass across 127 Quad-Stack / 201 total WaiosProofs choice-free Lean 4.36.0 theorems (@ 5b0bbc2; +12 H66 theorems + zero-axiom Charon/Aeneas Rust MIR specs).',
   ],
   [
-    'HC-F6 · UCB v2.3.0 (27 Crates, 372/411 Grammars, 59 Lean 4), Rad-Hard/QEC Spine & Studies #33–#38',
-    'UCB v2.3.0 (@ 3514d91) diverges between UEFI and seL4 17.0.0 MMIO HardwareGraph views, admits an FICR write, fails 46,918-MOSFET BSIM4 SPICE (est_j) / 12T DICE+TMR / bb:144 Relay-BP / apm:128 d=6 / BondWord(u32) 144/144 mutant kill, or Study #33 inverts LLM < World Model < Formula < Compute < Searchable World < LUT.',
-    'UCB v2.3.0 (@ 3514d91, 27 crates, 372 measured / 411 census grammars, 59 zero-sorry Lean 4 theorems, 270/270 Constellation names closed via ucb-arrive) passes UEFI + seL4 17.0.0 parity, simulated 46,918-MOSFET BSIM4 KLU SPICE (est_j: 43.0 pJ/vec = 0.672 pJ/bit ≈ 2.34 × 10^8× k_B T ln 2/bit; 539 mV post-layout SPEF vs 540 mV schematic slice; un-fabricated), 12T DICE + TMR + DMA/IOMMU, bb:144 Relay-BP + apm:128 d=6, selected23 Landauer v3, TBS-F1..TBS-F6 (265/34/232), VAULT16 64 KB SRAM, Studies #36–#38 (LIQB1, BCI Referent Triangle, & 3-vendor live Computational RAID); Study #33 verifies 0.982 ns & 28.98 nJ gross VIN O(1) LUT measured_j/query.',
+    'HC-F6 · UCB v2.3.0 (27 Crates, 372/411 Grammars, 59 Lean 4), Computational RAID & Studies #33–#38',
+    'UCB v2.3.0 (@ 3514d91) diverges between UEFI and seL4 17.0.0 MMIO HardwareGraph views, admits an FICR write, misses an adversarial ABFT fixed-checksum matrix fault in Freivalds Fp61, fails LCC K=4/N=8 2-fault healing, fails @sense 32/32 Referent Triangle / ERN veto, fails 46,918-MOSFET BSIM4 SPICE (est_j) / 12T DICE+TMR / bb:144 Relay-BP / apm:128 d=6 / BondWord(u32) 144/144 mutant kill, or Study #33 inverts Six-Tier Mastery.',
+    'UCB v2.3.0 (@ 3514d91, 27 #![forbid(unsafe_code)] crates, 372 measured / 411 census grammars, 59 zero-sorry Lean 4.36.0 theorems [46 + 13], 270/270 Constellation names closed via ucb-arrive) passes UEFI + seL4 17.0.0 parity, 10/10 zero-bit Liquid Silicon targets, Freivalds Fp61 + LCC K=4/N=8 + resolve_bft_quorum_5 (750 pJ est_j Carnot floor) + 3-vendor live Computational RAID, @sense 32/32 Referent Triangle + ERN veto, simulated 46,918-MOSFET BSIM4 KLU SPICE (est_j: 43.0 pJ/vec = 0.672 pJ/bit ≈ 2.34 × 10^8× k_B T ln 2/bit; 539 mV post-layout SPEF vs 540 mV schematic slice; un-fabricated), 12T DICE + TMR + DMA/IOMMU, bb:144 Relay-BP + apm:128 d=6, selected23 Landauer v3, TBS-F1..TBS-F6 (265/34/232), VAULT16 64 KB SRAM, Studies #36–#38, & Study #33 0.982 ns / 28.98 nJ gross VIN O(1) LUT measured_j/query.',
   ],
 ];
+
+const HERO_Pills_unused = '';
+
+const META_DESC =
+  '';
 
 const ld = {
   '@context': 'https://schema.org',
   '@type': 'TechArticle',
-  headline: 'The Silicon Constellation (Horizon H65 @ db58d86): Lower Cone of the Hourglass Across 11 ISAs, 14 Fabrics, 43-PD seL4, Zero-Copy DMA-BUF, DWMAC4 TSN & 189 Lean Theorems',
+  headline: 'The Silicon Constellation (Horizon H66 @ 5b0bbc2): Lower Cone of the Hourglass Across 11 ISAs, 14 Fabrics, 44-PD seL4 EpochMux, 7-Board ARMv8/RV64, Computational RAID & 201 Lean Theorems',
   url: 'https://research.openie.dev/hardware-constellation/',
   description:
-    'Interactive bridge exploring the lower cone of the Constellation Hourglass at Horizon H65 (@ db58d86 / 0166305) and UCB v2.3.0 (@ 3514d91, 27 crates, 372 measured / 411 census grammars, 59 Lean 4 theorems): 11 CPU instruction sets, 14 global accelerator families, Phases 1–9 Liquid Silicon (simulated post-layout SPICE est_j & 5 silicon vendors), Kulisch 4,352-bit exact ledgers, 43-PD + 3-VM seL4 Microkit 2.1.0 HIL consensus (3.81 MiB, 1,323 CapDL objects, 28 zero-write passive gates, 744/744 cold-reboot rounds across 12/12 dual-boot runs, +0 Ring-0 LoC), and 115 Quad-Stack / 189 total WaiosProofs choice-free Lean 4.36.0 theorems.',
+    'Interactive bridge exploring the lower cone of the Constellation Hourglass at Horizon H66 (@ 5b0bbc2) and UCB v2.3.0 (@ 3514d91, 27 crates, 372 measured / 411 census grammars, 59 Lean 4 theorems): 11 CPU instruction sets, 14 global accelerator families, 10/10 zero-bit Liquid Silicon targets & ucb-silicon::raid Computational RAID (Freivalds Fp61, LCC K=4/N=8, simulated post-layout SPICE est_j & 5 silicon vendors), Kulisch 4,352-bit exact ledgers, 44-PD + 3-VM seL4 Microkit 2.1.0 HIL consensus (O(1) EpochMux PD #37, 64-slot VirtIO TX reclaim, 7-board ARMv8-EL2/RISC-V64 boot parity, 5-cipher Sovereign CryptoProfile, 29 passive gates, +0 Ring-0 LoC), and 127 Quad-Stack / 201 total WaiosProofs choice-free Lean 4.36.0 theorems.',
   author: { '@type': 'Organization', name: 'Open Interface Engineering, Inc.', url: 'https://openie.dev' },
   publisher: { '@type': 'Organization', name: 'Open Interface Engineering, Inc.', url: 'https://openie.dev' },
   dateModified: '2026-12-03',
@@ -77,8 +82,8 @@ const ld = {
 ---
 
 <Layout
-  title="The Silicon Constellation (Horizon H65): 11 ISAs, 14 Fabrics & 43-PD seL4"
-  description="The lower cone of the Constellation Hourglass at Horizon H65 (@ db58d86 / 0166305): 11 CPU instruction sets, 14 global compute fabrics, Phases 1–9 Liquid Silicon, 43-PD seL4 + zero-copy DMA-BUF + DWMAC4 TSN consensus (744/744 rounds), and 189 WaiosProofs Lean 4.36.0 theorems."
+  title="The Silicon Constellation (Horizon H66): 11 ISAs, 14 Fabrics & 44-PD seL4"
+  description="The lower cone of the Constellation Hourglass at Horizon H66 (@ 5b0bbc2) & UCB v2.3.0 (@ 3514d91): 11 CPU instruction sets, 14 global compute fabrics, 10/10 Liquid Silicon targets + Computational RAID, 44-PD seL4 EpochMux + 7-board ARMv8/RV64 + 5-cipher CryptoProfile, and 201 WaiosProofs Lean 4.36.0 theorems."
 >
   <script slot="head" type="application/ld+json" is:inline set:html={JSON.stringify(ld)} />
 
@@ -105,10 +110,10 @@ const ld = {
     <div class="relative z-10 w-full max-w-6xl mx-auto px-6 md:px-12">
       <div class="flex flex-wrap items-center gap-2.5 mb-7">
         <span class="font-mono text-[10.5px] tracking-[0.16em] uppercase px-3.5 py-1.5 rounded-full bg-brand-amber text-[#090b10] font-bold">
-          Horizon H65 (@ db58d86 / 0166305) &middot; 43-PD seL4 &middot; 115 Quad / 189 WaiosProofs Theorems
+          Horizon H66 (@ 5b0bbc2) &middot; 44-PD seL4 &middot; 127 Quad / 201 WaiosProofs Theorems
         </span>
         <span class="font-mono text-[11px] px-3.5 py-1.5 rounded-full border border-emerald-400/40 bg-emerald-500/10 text-emerald-300">
-          744 / 744 Cold-Reboot Rounds &middot; +0 Ring-0 LoC
+          744 / 744 Cold-Reboot Rounds &middot; 7-Board ARMv8/RV64 &middot; +0 Ring-0 LoC
         </span>
         <span class="font-mono text-[11px] px-3.5 py-1.5 rounded-full border border-brand-cyan/40 bg-brand-cyan/10 text-brand-cyan">
           measured_j &perp; reported_j &perp; est_j &perp; unmetered
@@ -120,7 +125,7 @@ const ld = {
       </h1>
 
       <p class="mt-7 font-body text-base sm:text-lg md:text-xl text-brand-light leading-[1.8] max-w-4xl">
-Picture computing as a giant <strong class="text-brand-white">Hourglass</strong>. In the upper cone (<a href="/constellation/" class="text-brand-cyan hover:underline">/constellation/</a> &amp; <a href="/standards/" class="text-brand-amber hover:underline">UCB v{canonicalCounters.ucb.version} @ {canonicalCounters.ucb.commit}</a>), <strong class="text-brand-white">12,117 programming languages</strong> (<strong class="text-brand-cyan">{canonicalCounters.ucb.measured_grammars}</strong> measured / <strong class="text-brand-cyan">{canonicalCounters.ucb.census_grammars}</strong> census grammars across <code class="text-brand-cyan">{canonicalCounters.ucb.crates_total}</code> crates [<code class="text-brand-light">{canonicalCounters.ucb.no_std_crates}</code> <code class="text-brand-light">#![no_std]</code>] &amp; <code class="text-emerald-300">24/24</code> Open Standards; <code class="text-emerald-300">270/270</code> canonical Constellation names closed via <code class="text-brand-cyan">ucb-arrive</code>) narrow onto <strong class="text-brand-amber">a derived core of independent primitives (<a href="/papers/ideal-language-derivation/" class="text-brand-amber hover:underline">Study #35: candidate L*_&phi;</a>, count open) &amp; 64 N64 BondWord(u32) compiler generators</strong> (keeping <code>131</code> surface names in <code>census v1</code> strictly as an intermediate AST mapping table) scored in <strong class="text-brand-white">300 K Landauer <code class="text-brand-amber">k_B T ln 2 = 2.871 zJ/bit</code> multiples</strong> (<code class="text-brand-light">selected23</code>). Here in the lower cone (<code class="text-emerald-300">Horizon H65 @ db58d86 / 0166305</code> + UCB <code class="text-brand-cyan">v{canonicalCounters.ucb.version}</code> across <code class="text-brand-cyan">{canonicalCounters.ucb.lean_theorems_total}</code> zero-sorry Lean 4.36 theorems), that verified waist (<code class="text-brand-cyan">ucb-hourglass</code>) fans out across <strong class="text-brand-white">11 CPU instruction sets</strong>, <strong class="text-brand-white">14 global accelerator families</strong>, <strong class="text-brand-cyan">simulated 46,918-MOSFET BSIM4 SPICE (est_j, un-fabricated) + 12T DICE/TMR + bb:144 Relay-BP + apm:128 d=6 + PSCI Wave 10 DFT/JTAG/BIST</strong>, <a href="/papers/formulaic-mastery-dreaming/" class="text-emerald-300 hover:underline font-semibold">Study #33&rsquo;s 28.98 nJ gross VIN O(1) LUT</a>, and a <strong class="text-emerald-300">43-PD + 3-VM seL4 Microkit 2.1.0</strong> hypervisor (<code class="text-emerald-300">3.81 MiB</code>, <code class="text-brand-light">1,323</code> CapDL objects, <code class="text-brand-cyan">28</code> zero-write passive gates, <code class="text-brand-amber">744/744</code> cold-reboot rounds across <code class="text-brand-light">12/12</code> dual-boot runs, <code class="text-emerald-300">+0 Ring-0 LoC</code>, and <strong class="text-brand-white">115 Quad-Stack / 189 total WaiosProofs</strong> choice-free Lean 4.36.0 theorems).
+Picture computing as a giant <strong class="text-brand-white">Hourglass</strong>. In the upper cone (<a href="/constellation/" class="text-brand-cyan hover:underline">/constellation/</a> &amp; <a href="/standards/" class="text-brand-amber hover:underline">UCB v{canonicalCounters.ucb.version} @ {canonicalCounters.ucb.commit}</a>), <strong class="text-brand-white">12,117 programming languages</strong> (<strong class="text-brand-cyan">{canonicalCounters.ucb.measured_grammars}</strong> measured / <strong class="text-brand-cyan">{canonicalCounters.ucb.census_grammars}</strong> census grammars across <code class="text-brand-cyan">{canonicalCounters.ucb.crates_total}</code> crates [<code class="text-brand-light">{canonicalCounters.ucb.no_std_crates}</code> <code class="text-brand-light">#![no_std]</code>] &amp; <code class="text-emerald-300">24/24</code> Open Standards; <code class="text-emerald-300">270/270</code> canonical Constellation names closed via <code class="text-brand-cyan">ucb-arrive</code>) narrow onto <strong class="text-brand-amber">a derived core of independent primitives (<a href="/papers/ideal-language-derivation/" class="text-brand-amber hover:underline">Study #35: candidate L*_&phi;</a>, count open), rank-5 <a href="/papers/liquid-language/" class="text-emerald-300 hover:underline">&Lambda;*</a> + <a href="/papers/sensory-channel-collapse-bci-intent/" class="text-brand-cyan hover:underline">@sense 7-carrier</a> channels, &amp; 64 N64 BondWord(u32) compiler generators</strong> (keeping <code>131</code> surface names in <code>census v1</code> strictly as an intermediate AST mapping table) scored in <strong class="text-brand-white">300 K Landauer <code class="text-brand-amber">k_B T ln 2 = 2.871 zJ/bit</code> multiples</strong> (<code class="text-brand-light">selected23</code>). Here in the lower cone (<code class="text-emerald-300">Horizon {canonicalCounters.ecosystem.sel4_horizon} @ 5b0bbc2</code> + UCB <code class="text-brand-cyan">v{canonicalCounters.ucb.version}</code> across <code class="text-brand-cyan">{canonicalCounters.ucb.lean_theorems_total}</code> zero-sorry Lean 4.36 theorems), that verified waist (<code class="text-brand-cyan">ucb-hourglass</code>) fans out across <strong class="text-brand-white">11 CPU instruction sets</strong>, <strong class="text-brand-white">14 global accelerator families</strong>, <strong class="text-brand-cyan">{canonicalCounters.silicon.ledger_targets_total}/{canonicalCounters.silicon.ledger_targets_total} Liquid Silicon targets + <a href="/papers/computational-raid-liquid-silicon/" class="text-brand-amber hover:underline">Study #38 Computational RAID</a> (Freivalds Fp61 &amp; LCC K=4/N=8) + simulated 46,918-MOSFET BSIM4 SPICE (est_j, un-fabricated) + PSCI Wave 12</strong>, <a href="/papers/formulaic-mastery-dreaming/" class="text-emerald-300 hover:underline font-semibold">Study #33&rsquo;s 28.98 nJ gross VIN O(1) LUT</a>, and a <strong class="text-emerald-300">{canonicalCounters.ecosystem.sel4_pds}-PD + 3-VM seL4 Microkit 2.1.0</strong> hypervisor (<code class="text-brand-cyan">O(1) EpochMux PD #37</code>, <code class="text-brand-light">64-slot VirtIO TX reclaim</code>, <code class="text-emerald-300">7-board ARMv8-EL2/RISC-V64 boot parity</code>, <code class="text-brand-amber">5-cipher Sovereign CryptoProfile</code>, <code class="text-brand-cyan">29</code> zero-write passive gates, <code class="text-brand-amber">744/744</code> cold-reboot rounds, <code class="text-emerald-300">+0 Ring-0 LoC</code>, and <strong class="text-brand-white">127 Quad-Stack / 201 total WaiosProofs</strong> choice-free Lean 4.36.0 theorems).
       </p>
 
       <div class="hero-cta-row mt-10 flex flex-wrap items-center gap-3.5">
@@ -137,10 +142,10 @@ Picture computing as a giant <strong class="text-brand-white">Hourglass</strong>
           UCB v{canonicalCounters.ucb.version} ({canonicalCounters.ucb.crates_total} Crates) &amp; Studies #33&ndash;#38 ↓
         </a>
         <a
-          href="/tutorials/?lab=lab-23-ucb-v2-0-threebody-arrive-lstar"
+          href="/tutorials/?lab=lab-25-ucb-v2-3-sensory-bci-raid-h66"
           class="hero-cta min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-medium px-5 py-3 rounded-full border border-brand-cyan/50 bg-brand-cyan/10 text-brand-cyan no-underline hover:bg-brand-cyan/20 transition-all"
         >
-          🎓 Lab #23 (UCB v2.0 &amp; L*_&phi;) →
+          🎓 Lab #25 (UCB v2.3, @sense, RAID &amp; H66) →
         </a>
         <a
           href="/tutorials/?lab=lab-19-formulaic-dreaming-lut"
@@ -152,7 +157,7 @@ Picture computing as a giant <strong class="text-brand-white">Hourglass</strong>
           href="/liquid-silicon/"
           class="hero-cta min-h-[44px] inline-flex items-center gap-2 font-mono text-xs sm:text-sm font-medium px-5 py-3 rounded-full border border-brand-border bg-white/[0.04] text-brand-white no-underline hover:border-brand-amber/60 transition-all"
         >
-          💧 Liquid Silicon (Phases 1&ndash;9 &amp; SPICE) →
+          💧 Liquid Silicon (10/10 Targets &amp; RAID) →
         </a>
       </div>
     </div>
@@ -481,31 +486,31 @@ Picture computing as a giant <strong class="text-brand-white">Hourglass</strong>
     </div>
   </section>
 
-  <!-- INTERACTIVE WIDGET 2: 43-PD SEL4 H65 HIL CONSENSUS (#sel4-hil) & 6-KERNEL PROOF INSPECTOR (#proof-replay) -->
+  <!-- INTERACTIVE WIDGET 2: 44-PD SEL4 H66 HIL CONSENSUS (#sel4-hil) & 6-KERNEL PROOF INSPECTOR (#proof-replay) -->
   <section id="sel4-hil" aria-labelledby="hil-heading" class="py-16 md:py-24 px-6 md:px-12 border-t border-brand-border/50 scroll-mt-20">
     <div class="max-w-6xl mx-auto space-y-14">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
         <div class="max-w-3xl min-w-0">
-          <p class="section-label mb-3">04 &middot; Interactive Widget 2 &middot; Horizon H65 (@ db58d86 / 0166305) Hardware-in-the-Loop &amp; Proofs</p>
+          <p class="section-label mb-3">04 &middot; Interactive Widget 2 &middot; Horizon H66 (@ 5b0bbc2) Hardware-in-the-Loop &amp; Proofs</p>
           <h2 id="hil-heading" class="font-display text-2xl sm:text-4xl font-bold text-brand-white tracking-tight">
-            43-PD seL4 + PD #35 zero-copy DMA-BUF + PD #36 DWMAC4 TSN + 14-way Slot Q &amp; 189 WaiosProofs theorems
+            44-PD seL4 + PD #37 O(1) EpochMux + 7-Board ARMv8/RV64 + 5-Cipher CryptoProfile &amp; 201 WaiosProofs theorems
           </h2>
           <p class="mt-3 font-body text-sm sm:text-base text-brand-slate leading-relaxed">
-            Inspect how <code class="text-brand-cyan">Horizon H65</code> (<code class="text-brand-light">@ db58d86 / 0166305</code>, advancing <code class="text-brand-light">H64 @ 5eda7bf</code>) seals heterogeneous edge silicon into a <code class="text-emerald-300">3.81 MiB 43-PD + 3-VM seL4 Microkit 2.1.0</code> hypervisor (<code class="text-brand-light">1,323</code> CapDL objects, <code class="text-brand-cyan">28</code> zero-write passive gates, <code class="text-emerald-300">744/744 cold-reboot rounds across 12/12 dual-boot runs</code>, <code class="text-emerald-300">+0 Ring-0 LoC</code>, <code class="text-brand-amber">I1 = 128 µJ</code>, <code class="text-emerald-300">115 Quad-Stack / 189 total WaiosProofs choice-free Lean 4.36.0 theorems</code>).
+            Inspect how <code class="text-brand-cyan">Horizon H66</code> (<code class="text-brand-light">openIE-dev/hardware-invariance @ 5b0bbc2</code>, advancing <code class="text-brand-light">H65 @ db58d86</code>) seals heterogeneous edge silicon into a <code class="text-emerald-300">44-PD + 3-VM seL4 Microkit 2.1.0</code> hypervisor (<code class="text-brand-cyan">29</code> zero-write passive gates incl. <code class="text-brand-cyan">PD #37 O(1) EpochMux</code>, <code class="text-brand-light">64-slot VirtIO TX reclaim</code>, <code class="text-emerald-300">7-board ARMv8-EL2/RISC-V64 boot parity</code>, <code class="text-brand-amber">5-cipher Sovereign CryptoProfile</code>, <code class="text-brand-cyan">7-bank SRAM PUF DICE/EAT</code>, <code class="text-brand-light">36L Qwen3 MMR</code>, <code class="text-emerald-300">744/744 cold-reboot rounds</code>, <code class="text-emerald-300">+0 Ring-0 LoC</code>, <code class="text-brand-amber">I1 = 128 µJ</code>, <code class="text-emerald-300">127 Quad-Stack / 201 total WaiosProofs choice-free Lean 4.36.0 theorems</code>).
           </p>
         </div>
         <a
-          href="/tutorials/?lab=lab-16-post-posix-kulisch-sel4"
+          href="/tutorials/?lab=lab-25-ucb-v2-3-sensory-bci-raid-h66"
           class="min-h-[44px] self-start md:self-auto inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-brand-amber text-[#090b10] font-mono text-xs font-bold no-underline hover:bg-brand-gold transition-colors shrink-0 shadow-md shadow-brand-amber/20"
         >
-          🎓 Open Lab #16 (SLS + Kulisch + H65) →
+          🎓 Open Lab #25 (UCB v2.3 + RAID + H66) →
         </a>
       </div>
 
       <!-- Part A: #sel4-hil Interactive Pipeline Inspector -->
       <div class="glass-card p-6 sm:p-9 rounded-3xl border border-brand-border space-y-6">
         <div class="flex flex-wrap items-center justify-between gap-3">
-          <div class="flex flex-wrap gap-2.5" role="tablist" aria-label="H65 Hardware-in-the-Loop pipeline stages">
+          <div class="flex flex-wrap gap-2.5" role="tablist" aria-label="H66 Hardware-in-the-Loop pipeline stages">
             <button type="button" role="tab" aria-selected="true" data-hil-tab="qcm" class="hc-hil-btn min-h-[44px] px-4 py-2 rounded-full font-mono text-xs bg-brand-amber text-[#090b10] border border-brand-amber font-bold cursor-pointer">
               1 · QCM6490 PD #35 (0x88CF WAIOSMEM · Zero-Copy DMA-BUF + 3-Graph Qnn)
             </button>
@@ -513,11 +518,11 @@ Picture computing as a giant <strong class="text-brand-white">Hourglass</strong>
               2 · Alif E7 PD #36 (0x88D0 WAIOSTSN · 6-Epoch AES + 10-Stage Vela + DWMAC4 TSN)
             </button>
             <button type="button" role="tab" aria-selected="false" data-hil-tab="sel4" class="hc-hil-btn min-h-[44px] px-4 py-2 rounded-full font-mono text-xs bg-white/[0.03] text-brand-light border border-brand-border hover:text-brand-white cursor-pointer">
-              3 · 43-PD seL4 + 14-Way JOUARENA Slot Q (3.81 MiB · 1,323 CapDL)
+              3 · 44-PD seL4 + PD #37 O(1) EpochMux + 7-Board ARMv8/RV64 &amp; CryptoProfile
             </button>
           </div>
           <span class="font-mono text-xs px-3 py-1.5 rounded-full border border-emerald-400/40 bg-emerald-500/10 text-emerald-300 font-semibold">
-            12 / 12 Cold Dual-Boot Runs · 744 / 744 Rounds · +0 Ring-0 LoC
+            7-Board Parity · 744 / 744 Rounds · +0 Ring-0 LoC
           </span>
         </div>
 
@@ -566,21 +571,21 @@ Picture computing as a giant <strong class="text-brand-white">Hourglass</strong>
         <div data-hil-panel="sel4" hidden class="space-y-5 pt-4 border-t border-brand-border">
           <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div class="min-w-0">
-              <div class="font-mono text-xs font-bold text-brand-amber mb-1.5">3.81 MiB 43-PD + 3-VM seL4 Image (28 Passive Gates · 1,323 CapDL)</div>
+              <div class="font-mono text-xs font-bold text-brand-amber mb-1.5">44-PD + 3-VM seL4 Image (PD #37 O(1) EpochMux · 64-Slot VirtIO TX)</div>
               <p class="font-body text-xs sm:text-sm text-brand-light leading-relaxed m-0">
-                GC-minimized <code class="text-brand-cyan">43-PD + 3-VM</code> <code class="text-brand-light">seL4 Microkit 2.1.0</code> image (<code class="text-brand-light">1,323</code> CapDL objects, <code class="text-emerald-300">+0 Ring-0 LoC</code>) fits in <strong class="text-emerald-300">3.81 MiB</strong> with <code class="text-brand-cyan">28</code> zero-write passive gates (<code class="text-emerald-300">rwMapCount == 0</code>) across <strong class="text-brand-white">744/744 cold-reboot rounds</strong> (<code class="text-brand-light">12/12</code> dual-boot runs).
+                <code class="text-brand-cyan">44-PD + 3-VM</code> <code class="text-brand-light">seL4 Microkit 2.1.0</code> image (<code class="text-emerald-300">+0 Ring-0 LoC</code>, <code class="text-brand-cyan">29</code> zero-write passive gates) adds <code class="text-brand-cyan">PD #37 O(1) EpochMux</code> and <code class="text-brand-light">64-slot VirtIO TX</code> descriptor reclaim across <strong class="text-brand-white">7-board ARMv8-EL2/RISC-V64 parity</strong> (<code class="text-emerald-300">mux = 0xa588c5c48f2f410f</code>).
               </p>
             </div>
             <div class="min-w-0">
-              <div class="font-mono text-xs font-bold text-brand-cyan mb-1.5">14-Way JOUARENA Slot Q (0xC800) Epoch-31 Provenance Closure</div>
+              <div class="font-mono text-xs font-bold text-brand-cyan mb-1.5">5-Cipher Sovereign CryptoProfile, DICE/PUF EAT &amp; 36L Qwen3 MMR</div>
               <p class="font-body text-xs sm:text-sm text-brand-light leading-relaxed m-0">
-                Extends <code class="text-brand-cyan">JOUARENA</code> to <strong class="text-brand-white">14-way Slot Q (0xC800)</strong> Epoch-31 provenance closure with <strong class="text-emerald-300">q24_raw_dist_q = 0</strong>, monotone lineage <strong class="text-emerald-300">prov_q &gt; prov_p</strong>, and <strong class="text-brand-amber">O(1) co-rollback</strong>.
+                Unites <strong class="text-brand-white">5-cipher Sovereign CryptoProfile</strong> (<code class="text-brand-light">SM3/SM4</code> <code class="text-emerald-300">guomi = 0x65af55fa236d47ff</code>, <code class="text-brand-light">CNSA 2.0</code>, <code class="text-brand-light">KpqC</code>, <code class="text-brand-light">EU CRA</code>), <code class="text-brand-cyan">7-bank SRAM PUF DICE/EAT</code> attestation, and <strong class="text-emerald-300">36L Qwen3 MMR</strong> (<code class="text-emerald-300">0xe5d45bbaae705c85</code> in <code class="text-brand-light">64 B</code> stack RAM).
               </p>
             </div>
             <div class="min-w-0">
-              <div class="font-mono text-xs font-bold text-emerald-300 mb-1.5">Exact I1 = 128 µJ &amp; 115 Quad / 189 WaiosProofs Theorems</div>
+              <div class="font-mono text-xs font-bold text-emerald-300 mb-1.5">Exact I1 = 128 µJ &amp; 127 Quad / 201 WaiosProofs Theorems</div>
               <p class="font-body text-xs sm:text-sm text-brand-light leading-relaxed m-0">
-                Machine-checked across <strong class="text-brand-white">115 Quad-Stack / 189 total WaiosProofs choice-free Lean 4.36.0 theorems</strong> (<code class="text-brand-light">0 sorry, 0 Classical.choice</code>), preserving exact <strong class="text-emerald-300">128 µJ</strong> Cinder conservation across all <code class="text-brand-light">43</code> PDs and <code class="text-brand-light">3</code> VMs (<code class="text-brand-light">28</code> passive gates = <code class="text-emerald-300">+0 µJ</code>).
+                Machine-checked across <strong class="text-brand-white">127 Quad-Stack / 201 total WaiosProofs choice-free Lean 4.36.0 theorems</strong> (<code class="text-brand-light">0 sorry, 0 Classical.choice</code>), preserving exact <strong class="text-emerald-300">128 µJ</strong> Cinder conservation across all <code class="text-brand-light">44</code> PDs and <code class="text-brand-light">3</code> VMs (<code class="text-brand-light">29</code> passive gates = <code class="text-emerald-300">+0 µJ</code>).
               </p>
             </div>
           </div>
@@ -600,7 +605,7 @@ Picture computing as a giant <strong class="text-brand-white">Hourglass</strong>
             </h3>
           </div>
           <span class="font-mono text-xs px-3.5 py-1.5 rounded-full bg-brand-cyan/15 border border-brand-cyan/40 text-brand-cyan font-bold">
-            115 Quad-Stack / 189 H65 WaiosProofs Theorems · 7/7 MIR Specs · 0 sorry
+            127 Quad-Stack / 201 H66 WaiosProofs Theorems · 7/7 MIR Specs · 0 sorry
           </span>
         </div>
 
@@ -650,23 +655,23 @@ Picture computing as a giant <strong class="text-brand-white">Hourglass</strong>
         </div>
       </div>
 
-      <!-- Part C: #ucb-silicon-mastery — UCB v2.3.0 (27 Crates · 372 Measured / 411 Census Grammars) & Studies #33–#38 -->
+      <!-- Part C: #ucb-silicon-mastery — UCB v2.3.0 (27 Crates · 372 Measured / 411 Census Grammars · Crates #20–#27) & Studies #33–#38 -->
       <div id="ucb-silicon-mastery" class="glass-card p-6 sm:p-9 rounded-3xl border border-emerald-400/35 bg-emerald-500/[0.03] space-y-6 scroll-mt-24">
         <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-5 border-b border-brand-border">
           <div class="min-w-0">
             <div class="font-mono text-[11px] uppercase tracking-[0.15em] text-emerald-300 font-bold mb-1">
-              UCB v{canonicalCounters.ucb.version} (@ {canonicalCounters.ucb.commit}) &middot; {canonicalCounters.ucb.crates_total} Crates &middot; {canonicalCounters.ucb.measured_grammars}/{canonicalCounters.ucb.census_grammars} Grammars &middot; {canonicalCounters.ucb.lean_theorems_total} Lean 4 &amp; Studies #33&ndash;#38
+              UCB v{canonicalCounters.ucb.version} (@ {canonicalCounters.ucb.commit}) &middot; {canonicalCounters.ucb.crates_total} Crates &middot; {canonicalCounters.ucb.measured_grammars}/{canonicalCounters.ucb.census_grammars} Grammars &middot; {canonicalCounters.ucb.lean_theorems_total} Lean 4 &middot; 24/24 Open Standards &amp; Studies #33&ndash;#38
             </div>
             <h3 class="font-display text-xl sm:text-2xl font-bold text-brand-white m-0">
-              <code class="text-brand-cyan">ucb-silicon</code> &rarr; <code class="text-emerald-300">ucb-liquid</code> &amp; <code class="text-brand-amber">ucb-treesitter</code>, <code class="text-brand-amber">MathGround v85 (524 MCP)</code> &amp; <code class="text-emerald-300">28.98 nJ O(1) LUT</code>
+              Crates #20&ndash;#27 (<code class="text-brand-cyan">ucb-silicon::raid</code> &rarr; <code class="text-emerald-300">ucb-liquid</code> &amp; <code class="text-brand-amber">ucb-treesitter</code>), <code class="text-brand-amber">MathGround v85 (524 MCP)</code> &amp; <code class="text-emerald-300">28.98 nJ O(1) LUT</code>
             </h3>
           </div>
           <div class="flex flex-wrap gap-2.5 shrink-0">
             <a
-              href="/tutorials/?lab=lab-23-ucb-v2-0-threebody-arrive-lstar"
+              href="/tutorials/?lab=lab-25-ucb-v2-3-sensory-bci-raid-h66"
               class="min-h-[44px] inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-brand-amber text-[#090b10] font-mono text-xs font-bold no-underline hover:bg-brand-gold transition-colors"
             >
-              🎓 Lab #23 (UCB &amp; L*_&phi;) →
+              🎓 Lab #25 (UCB v2.3, @sense, RAID &amp; H66) →
             </a>
             <a
               href="/tutorials/?lab=lab-19-formulaic-dreaming-lut"
@@ -675,10 +680,10 @@ Picture computing as a giant <strong class="text-brand-white">Hourglass</strong>
               🎓 Lab #19 (Dreaming &rarr; LUT) →
             </a>
             <a
-              href="https://scholar.askdavidc.ai/threebody"
+              href="https://scholar.askdavidc.ai/liquid"
               class="min-h-[44px] inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-emerald-400/45 bg-emerald-500/[0.08] text-emerald-300 font-mono text-xs font-semibold no-underline hover:bg-emerald-500/15"
             >
-              Scholar /threebody ({canonicalCounters.ecosystem.commons_scholar}) ↗
+              Scholar /liquid ({canonicalCounters.ecosystem.commons_scholar}) ↗
             </a>
             <a
               href="https://scholar.askdavidc.ai/silicon"
@@ -691,10 +696,10 @@ Picture computing as a giant <strong class="text-brand-white">Hourglass</strong>
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 font-mono text-xs">
           <div class="min-w-0 p-5 rounded-2xl border border-brand-cyan/35 bg-brand-cyan/[0.04]">
-            <div class="text-brand-cyan text-[10.5px] uppercase tracking-[0.12em] font-bold mb-1.5">Crates #20 &amp; #22 &middot; Silicon + Dreaming</div>
-            <div class="font-display text-lg font-bold text-brand-white mb-2">fpos, VAULT16 &amp; 12T DICE/TMR</div>
+            <div class="text-brand-cyan text-[10.5px] uppercase tracking-[0.12em] font-bold mb-1.5">Crates #20 &amp; #22 &middot; RAID + Dreaming</div>
+            <div class="font-display text-lg font-bold text-brand-white mb-2">10/10 RAID, VAULT16 &amp; DICE/TMR</div>
             <p class="font-body text-xs text-brand-light leading-relaxed m-0">
-              <code class="text-brand-cyan">ucb-silicon v1.5.0</code> (<code class="text-emerald-300">UEFI + seL4 17.0.0</code>, <code class="text-brand-amber">VAULT16 64 KB SRAM</code>) + <code class="text-emerald-300">ucb-dreaming v1.7.0</code> (<code class="text-brand-light">12T DICE + Temporal TMR + 10-Yr EM + DMA/IOMMU</code>, <a href="/data/dreaming-v1-7-conformance.json" class="text-brand-cyan hover:underline">dreaming-v1-7-conformance.json</a>) + <code class="text-brand-cyan">PSCI Wave 10</code> (<code class="text-brand-light">DFT/JTAG/BIST</code>, <code class="text-brand-light">ISR/WCET</code>).
+              <code class="text-brand-cyan">ucb-silicon::raid v2.3.0</code> (<a href="/data/computational-raid-conformance.json" class="text-brand-cyan hover:underline">computational-raid-conformance.json</a>: <code class="text-emerald-300">Freivalds Fp61</code>, <code class="text-emerald-300">LCC K=4/N=8</code>, <code class="text-emerald-300">10/10</code> Liquid Silicon targets, <code class="text-brand-light">750 pJ est_j Carnot floor</code>) + <code class="text-emerald-300">ucb-dreaming v1.7.0</code> + <code class="text-brand-cyan">PSCI Wave 12</code>.
             </p>
           </div>
 
@@ -707,10 +712,10 @@ Picture computing as a giant <strong class="text-brand-white">Hourglass</strong>
           </div>
 
           <div class="min-w-0 p-5 rounded-2xl border border-brand-amber/40 bg-brand-amber/[0.05]">
-            <div class="text-brand-amber text-[10.5px] uppercase tracking-[0.12em] font-bold mb-1.5">Crate #24 &middot; ucb-threebody + Spine</div>
-            <div class="font-display text-lg font-bold text-brand-white mb-2">selected23 &middot; TBS &middot; 512 MCP</div>
+            <div class="text-brand-amber text-[10.5px] uppercase tracking-[0.12em] font-bold mb-1.5">Crates #24&ndash;#27 &middot; Liquid, @sense &amp; CST</div>
+            <div class="font-display text-lg font-bold text-brand-white mb-2">32/32 @sense &middot; 6 C CST &middot; 524 MCP</div>
             <p class="font-body text-xs text-brand-light leading-relaxed m-0">
-              <code class="text-brand-amber">ucb-threebody v2.0.0</code> (<a href="/data/threebody-v2-0-conformance.json" class="text-brand-amber hover:underline">threebody-v2-0-conformance.json</a>: <code class="text-emerald-300">selected23</code> Landauer v3, <a href="/papers/three-body-solution/" class="text-brand-cyan hover:underline">Study #34 TBS-F1..F6</a>, <a href="/papers/ideal-language-derivation/" class="text-brand-amber hover:underline">Study #35 candidate L*_&phi;</a>, <code class="text-brand-light">apm:128 d=6</code>, <code class="text-brand-cyan">JouleDB v0.40.0 SuRF</code>) + <code class="text-brand-cyan">MathGround v82.0.0</code> (<code class="text-emerald-300">512</code> MCP, <code class="text-emerald-300">570</code> Lean <code class="text-brand-light">SKY130A CMTI/STO</code>) + <code class="text-brand-cyan">Ferrum v68.0.0</code> (<code class="text-brand-light">556</code> MCP).
+              <code class="text-brand-amber">ucb-liquid v2.3</code> (<a href="/data/liquid-sensory-channels-conformance.json" class="text-brand-amber hover:underline">32/32 @sense Referent Triangle + ERN veto</a>) + <code class="text-brand-cyan">ucb-treesitter</code> (<a href="/data/treesitter-cst-conformance.json" class="text-brand-cyan hover:underline">6 C CST grammars · 690 prods</a>) + <code class="text-brand-cyan">JouleDB v0.42.0</code> (<code class="text-emerald-300">140</code> MCP, <code class="text-brand-light">83-CAS</code>, <code class="text-brand-light">DynamicPGM</code>, <code class="text-brand-light">JMDL</code>) + <code class="text-brand-cyan">MathGround v85.0.0</code> (<code class="text-emerald-300">524</code> MCP, <code class="text-emerald-300">585</code> Lean) + <code class="text-brand-cyan">Ferrum v70.0.0</code>.
             </p>
           </div>
 
@@ -756,7 +761,7 @@ Picture computing as a giant <strong class="text-brand-white">Hourglass</strong>
     </div>
   </section>
 
-  <!-- ALL PRIMARY RESEARCH STUDIES + ECOSYSTEM CROSS-LINKS -->
+  <!-- ALL {SEVEN_PRIMARY_PAPERS.length} PRIMARY RESEARCH STUDIES + ECOSYSTEM CROSS-LINKS -->
   <section class="py-16 md:py-24 px-6 md:px-12 border-t border-brand-border/60 bg-white/[0.015]">
     <div class="max-w-6xl mx-auto space-y-10">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
@@ -765,39 +770,45 @@ Picture computing as a giant <strong class="text-brand-white">Hourglass</strong>
             {SEVEN_PRIMARY_PAPERS.length} Companion Research Studies &amp; [G0–G12] Source Sheets
           </div>
           <h2 class="font-display text-2xl sm:text-3xl font-bold text-brand-white m-0">
-            Read the companion papers, try {canonicalCounters.catalog.guided_labs} Guided Labs, or run {canonicalCounters.catalog.replication_kits} Replication Kits
+            Read the companion papers, try {canonicalCounters.catalog.guided_labs} Guided Labs (incl. #16, #19 &amp; #25), or run {canonicalCounters.catalog.replication_kits} Replication Kits
           </h2>
         </div>
         <div class="flex flex-wrap gap-2.5">
-          <a href="/tutorials/?lab=lab-23-ucb-v2-0-threebody-arrive-lstar" class="min-h-[44px] inline-flex items-center font-mono text-xs font-semibold px-4 py-2 rounded-full bg-brand-amber text-[#090b10] no-underline hover:bg-brand-gold">
-            🎓 Lab #23 (UCB &amp; L*_&phi;) →
+          <a href="/tutorials/?lab=lab-25-ucb-v2-3-sensory-bci-raid-h66" class="min-h-[44px] inline-flex items-center font-mono text-xs font-semibold px-4 py-2 rounded-full bg-brand-amber text-[#090b10] no-underline hover:bg-brand-gold">
+            🎓 Lab #25 (UCB v2.3, @sense, RAID &amp; H66) →
           </a>
           <a href="/tutorials/?lab=lab-19-formulaic-dreaming-lut" class="min-h-[44px] inline-flex items-center font-mono text-xs font-semibold px-4 py-2 rounded-full bg-emerald-400 text-[#05120e] no-underline hover:opacity-90">
             🎓 Lab #19 (Dreaming &rarr; LUT) →
           </a>
           <a href="/tutorials/?lab=lab-16-post-posix-kulisch-sel4" class="min-h-[44px] inline-flex items-center font-mono text-xs px-4 py-2 rounded-full border border-brand-amber/45 text-brand-amber no-underline hover:bg-brand-amber/10">
-            🎓 Lab #16 (H65 seL4) →
+            🎓 Lab #16 (seL4 HIL) →
+          </a>
+          <a href="/papers/computational-raid-liquid-silicon/" class="min-h-[44px] inline-flex items-center font-mono text-xs px-4 py-2 rounded-full border border-emerald-400/45 text-emerald-300 no-underline hover:bg-emerald-500/10">
+            🛡️ Study #38 (Computational RAID) →
+          </a>
+          <a href="/papers/sensory-channel-collapse-bci-intent/" class="min-h-[44px] inline-flex items-center font-mono text-xs px-4 py-2 rounded-full border border-brand-cyan/45 text-brand-cyan no-underline hover:bg-brand-cyan/10">
+            🧠 Study #37 (@sense &amp; ERN) →
+          </a>
+          <a href="/papers/liquid-language/" class="min-h-[44px] inline-flex items-center font-mono text-xs px-4 py-2 rounded-full border border-emerald-400/45 text-emerald-300 no-underline hover:bg-emerald-500/10">
+            🌊 Study #36 (Liquid &Lambda;*) →
           </a>
           <a href="/papers/ideal-language-derivation/" class="min-h-[44px] inline-flex items-center font-mono text-xs px-4 py-2 rounded-full border border-brand-amber/45 text-brand-amber no-underline hover:bg-brand-amber/10">
             ★ Study #35 (candidate L*_&phi;) →
-          </a>
-          <a href="/papers/three-body-solution/" class="min-h-[44px] inline-flex items-center font-mono text-xs px-4 py-2 rounded-full border border-brand-cyan/45 text-brand-cyan no-underline hover:bg-brand-cyan/10">
-            🧭 Study #34 (Three-Body) →
           </a>
           <a href="/standards/" class="min-h-[44px] inline-flex items-center font-mono text-xs px-4 py-2 rounded-full border border-brand-cyan/45 text-brand-cyan no-underline hover:bg-brand-cyan/10">
             📐 24/24 Open Standards →
           </a>
           <a href="/constellation/" class="min-h-[44px] inline-flex items-center font-mono text-xs px-4 py-2 rounded-full border border-brand-cyan/45 text-brand-cyan no-underline hover:bg-brand-cyan/10">
-            🌌 /constellation/ (UCB v{canonicalCounters.ucb.version} &middot; {canonicalCounters.ucb.crates_total} Crates &middot; {canonicalCounters.ucb.measured_grammars}/{canonicalCounters.ucb.census_grammars} Grammars) →
+            🌌 /constellation/ (UCB v{canonicalCounters.ucb.version} · {canonicalCounters.ucb.crates_total} Crates · {canonicalCounters.ucb.measured_grammars}/{canonicalCounters.ucb.census_grammars} Grammars) →
           </a>
           <a href="/liquid-silicon/" class="min-h-[44px] inline-flex items-center font-mono text-xs px-4 py-2 rounded-full border border-brand-amber/45 text-brand-amber no-underline hover:bg-brand-amber/10">
-            💧 /liquid-silicon/ (UCB v{canonicalCounters.ucb.version}) →
+            💧 /liquid-silicon/ ({canonicalCounters.silicon.ledger_targets_total}/{canonicalCounters.silicon.ledger_targets_total} Targets &amp; RAID) →
           </a>
           <a href="/automation-pipelines/" class="min-h-[44px] inline-flex items-center font-mono text-xs px-4 py-2 rounded-full border border-brand-border text-brand-light no-underline hover:text-brand-white">
             ⚙️ /automation-pipelines/ →
           </a>
-          <a href="/replication/#ucb-v2-2-liquid-liqb1-ncl" class="min-h-[44px] inline-flex items-center font-mono text-xs px-4 py-2 rounded-full border border-emerald-400/45 text-emerald-300 no-underline hover:bg-emerald-500/10">
-            🧪 {canonicalCounters.catalog.replication_kits} Replication Kits →
+          <a href="/replication/#ucb-v2-3-sensory-bci-computational-raid-h66" class="min-h-[44px] inline-flex items-center font-mono text-xs px-4 py-2 rounded-full border border-emerald-400/45 text-emerald-300 no-underline hover:bg-emerald-500/10">
+            🧪 {canonicalCounters.catalog.replication_kits} Replication Kits (Kits #27–#28) →
           </a>
           <a href="/radio/" class="min-h-[44px] inline-flex items-center font-mono text-xs px-4 py-2 rounded-full border border-brand-border text-brand-light no-underline hover:text-brand-white">
             🎙️ {canonicalCounters.catalog.radio_episodes} Research Radio Broadcasts →
@@ -863,7 +874,7 @@ Picture computing as a giant <strong class="text-brand-white">Hourglass</strong>
         { kind: 'fabric', short: 'F1 · TPUs', title: 'Family 1 · TPUs & Systolic ASICs', sub: 'Google TPU v5e/v6e Trillium · AWS Trainium · Coral', ring: 'R3 MXINT8 (K_tile ≤ 512)', endian: '128×128 / 256×256 Systolic MXU', telemetry: 'unmetered · Cloud PJRT Pure-Rust', status: 'Live TPU v6e 0-ULP Verified', hash: '97f606b7dc03…68019fd', desc: 'Partitioning K_tile ≤ 512 keeps |sum| ≤ 8,258,048 < 2^24 so BF16→FP32 systolic arrays match integer NPUs with zero float drift.' },
         { kind: 'fabric', short: 'F2 · LPUs/WSE', title: 'Family 2 · LPUs, Wafer-Scale & Dataflow', sub: 'Groq LPU · Cerebras WSE-3 · SambaNova RDU · Tenstorrent Tensix', ring: 'R1 E8 · R3 INT8 · R4 RNS', endian: 'Deterministic On-Wafer / Tile SRAM', telemetry: 'unmetered · Deterministic SRAM', status: 'API + Koyeb Tensix Connected', hash: '75c803d6c118a46f…', desc: 'Compiler-scheduled SRAM streams and 5-RISC-V Tensix tiles eliminate cache misses and run sub-2-bit Block64 / E8 tiles in SRAM.' },
         { kind: 'fabric', short: 'F3 · GPUs', title: 'Family 3 · Global SIMT & Matrix GPUs (5 Vendors)', sub: 'NVIDIA Blackwell · AMD RDNA/Vega 64 · Apple Metal · Adreno 643 · Intel Host', ring: 'R3 · R8 WGSL Butterfly', endian: '5-Vendor Workgroup SRAM', telemetry: 'measured_j (Thor) · reported_j (AMU/RAPL/PMIC)', status: '5-Vendor BFT Quorum Live (Heals 2 Faults)', hash: '2b27c5fbaa181c67… · 75c803d6c118a46f…', desc: 'Fused on-chip SRAM T-MAC + Pythagorean Butterfly + 5-vendor resolve_bft_quorum_5 heals 2 simultaneous Byzantine silicon corruptions (2.998 µs Xeon+Vega64 commit).' },
-        { kind: 'fabric', short: 'F4 · Edge NPUs', title: 'Family 4 · Client & Edge Tile NPUs', sub: 'QCM6490 Zero-Copy FastRPC DMA-BUF + 3-Graph QnnContext · AMD XDNA 2 · ANE', ring: 'R3 INT8 SDOT · R0 LUT16', endian: 'VLIW / Spatial NPU Tiles', telemetry: 'reported_j · PMIC (65.15 µJ/tok)', status: 'Live H65 (fd=6 DMA-BUF 3-Graph Qnn 2.09× + scan_s9=1337)', hash: 'WAIOSMEM 0x88CF · PD #35', desc: 'Zero-copy FastRPC DMA-BUF (4,096 B, fd=6) across 6 QnnMem_register handles in a 3-Graph Shared QnnContext (2,182 µs vs 4,565 µs = 2.09×), Adreno 643 external DMA-BUF + subgroup ballot (0xe269964f, scan_s9=1337), Hexagon v68 50,201 tok/s, and Epoch-6 8-capsule tunnel (1,400 B < 1,472 B MTU).' },
+        { kind: 'fabric', short: 'F4 · Edge NPUs', title: 'Family 4 · Client & Edge Tile NPUs', sub: 'QCM6490 Zero-Copy FastRPC DMA-BUF + 3-Graph QnnContext · AMD XDNA 2 · ANE', ring: 'R3 INT8 SDOT · R0 LUT16', endian: 'VLIW / Spatial NPU Tiles', telemetry: 'reported_j · PMIC (65.15 µJ/tok)', status: 'Live H66 (fd=6 DMA-BUF 3-Graph Qnn 2.09× + 36L Qwen3 MMR)', hash: 'WAIOSMEM 0x88CF · PD #35 + PD #37 EpochMux', desc: 'Zero-copy FastRPC DMA-BUF (4,096 B, fd=6) across 6 QnnMem_register handles in a 3-Graph Shared QnnContext (2,182 µs vs 4,565 µs = 2.09×), Adreno 643 external DMA-BUF + subgroup ballot (0xe269964f, scan_s9=1337), Hexagon v68 50,201 tok/s, 36L Qwen3 MMR (0xe5d45bbaae705c85), and PD #37 O(1) EpochMux.' },
         { kind: 'fabric', short: 'F5 · FPGAs/GDSII', title: 'Family 5 · FPGAs, CMOS RTL & 46,918-MOSFET Sky130 SPICE', sub: 'Kria KV260 · Artix-7 177.71MHz · iCE40 133.51MHz · SkyWater 130nm GDSII + SPEF', ring: 'R0 LUT6 + R3 Dual-INT8 + Sky130 PE', endian: 'Bit-Exact RTL, Dual-FPGA & 46,918-MOSFET SPICE', telemetry: 'measured_j (INA260/INA238) · est_j (43 pJ/vec BSIM4)', status: 'Live 46,918-MOSFET GDSII + 2,296-Net SPEF SPICE (498eb273…)', hash: '498eb273fa672849… (256/256 pads · 819 ps)', desc: 'Spans 81,431-cell CMOS RTL, live Artix-7 & iCE40 0-DSP bitstreams, and full-chip 46,918-MOSFET SkyWater 130nm GDSII + 2,296-net OpenRCX SPEF BSIM4v4.5 SPICE sign-off (43 pJ/vec, clk→out_valid = 819 ps, NM_min = 539 mV).' },
         { kind: 'fabric', short: 'F6 · DPUs/NICs', title: 'Family 6 · In-Network DPUs & SmartNICs', sub: 'NVIDIA BlueField-3 RISC-V DPA · Pensando P4 · AWS Nitro', ring: 'R0 BenesLUT6 · R5 Tropical', endian: '400G–800G Match-Action Wire', telemetry: 'unmetered · Line-Rate Gate', status: 'Nitro Connected · P4 Minterm Map', hash: 'a541323b…46f0', desc: 'Compiles BenesLUT6 authority gates and Tropical routing tables into NIC pipelines before untrusted packets reach host DRAM.' },
         { kind: 'fabric', short: 'F7 · DRAM-PIM', title: 'Family 7 · Processing-in-Memory (PIM)', sub: 'UPMEM 2,560-DPU DDR4 · SK Hynix GDDR6-AiM · HBM-PIM', ring: 'R0 LUT6 · R1 E8 · R4 RNS', endian: '32-bit Bank-Local RISC WRAM', telemetry: 'unmetered · >2 TB/s Internal BW', status: 'LLVM #![no_std] Target Ready', hash: 'b362d29ac9b0a57f…', desc: 'Executes 10,240-bit morphic XOR+POPCNT scans and carry-free RNS inside DRAM banks without crossing the CPU memory bus.' },
@@ -873,7 +884,7 @@ Picture computing as a giant <strong class="text-brand-white">Hourglass</strong>
         { kind: 'fabric', short: 'F11 · p-Bit', title: 'Family 11 · Thermodynamic p-Bit Silicon', sub: 'Extropic X-0 / Z-1 · Normal Computing CN101', ring: 'R7 Gibbs / Boltzmann + Certifier', endian: 'k_B T Thermal Fluctuation Sampler', telemetry: 'unmetered · Gibbs Conformance Gate', status: 'wai-quantum-landscape-fpga Parity', hash: 'H_res = 0 Certified Sample', desc: 'Harnesses sub-threshold thermal transistor noise to propose Ising/Boltzmann states verified by deterministic integer energy gates.' },
         { kind: 'fabric', short: 'F12 · FHE/TEE', title: 'Family 12 · ZKP VPUs, FHE & Confidential TEEs', sub: 'Intel TDX · AMD SEV-SNP · NVIDIA CC · Fabric VPU · ICICLE', ring: 'R4 Finite-Field NTT · R0 TFHE', endian: 'Goldilocks / BabyBear / Mersenne31', telemetry: 'reported_j · Attested Silicon Quote', status: 'GCP TDX/SEV-SNP + Nitro Live', hash: 'COSE_Sign1 + XMSS Sealed', desc: 'Seals hardware provenance quotes and maps R0 BenesLUT6 gates directly onto TFHE programmable bootstrapping.' },
         { kind: 'fabric', short: 'F13 · Wetware', title: 'Family 13 · Biocomputing & Organoid MEA', sub: 'FinalSpark Neuroplatform · Cortical Labs CL1', ring: 'R7 Strictly Contained Proposal Only', endian: 'Multi-Electrode Spike Trains', telemetry: 'unmetered · Zero Runtime Authority', status: 'R7 Containment Boundary', hash: 'C(z*) == 1 Mandatory Gate', desc: 'Demonstrates the outer boundary of R7: even biological spike reservoirs can propose candidates safely when C(z*) holds 100% authority.' },
-        { kind: 'fabric', short: 'F14 · MicroNPUs', title: 'Family 14 · Bare-Metal MCUs & Dual MicroNPUs', sub: 'Alif Ensemble E7 Cortex-M55 + Dual Ethos-U55 · RP2350 · ESP32-P4', ring: 'R0 · R2 PoT · R3 Vela INT8', endian: '32-bit Cycle-Exact SRAM / MRAM', telemetry: 'unmetered · DWMAC4 TSN + PPS0 0 ns + PTP 40 ns', status: 'Live H65 HIL (6-Epoch AES + 10-Stage Vela 5.2.0 + TSN)', hash: 'WAIOSTSN 0x88D0 · PD #36', desc: '6-epoch OSPI0 AES-128 (keyrot6 = 0x83061091) + dual Ethos-U55 10-stage Arm Vela 5.2.0 (34 NPU ops, 16,768 MACs, 0% CPU fallback) + Synopsys DWMAC4 hardware TSN gate-schedule (MTL_TxQ0_Op_Mode = 0x0007000a, 1,704 B J28 L2 burst) into 43-PD seL4 + 14-way JOUARENA Slot Q (0xC800).' },
+        { kind: 'fabric', short: 'F14 · MicroNPUs', title: 'Family 14 · Bare-Metal MCUs & Dual MicroNPUs', sub: 'Alif Ensemble E7 Cortex-M55 + Dual Ethos-U55 · RP2350 · ESP32-P4', ring: 'R0 · R2 PoT · R3 Vela INT8', endian: '32-bit Cycle-Exact SRAM / MRAM', telemetry: 'unmetered · DWMAC4 TSN + 7-Bank SRAM PUF DICE/EAT', status: 'Live H66 HIL (6-Epoch AES + 5-Cipher CryptoProfile + TSN)', hash: 'WAIOSTSN 0x88D0 · PD #36 + EpochMux #37', desc: '6-epoch OSPI0 AES-128 (keyrot6 = 0x83061091) + dual Ethos-U55 10-stage Arm Vela 5.2.0 (34 NPU ops, 16,768 MACs, 0% CPU fallback) + 5-cipher Sovereign CryptoProfile (SM3/SM4, CNSA 2.0, KpqC, EU CRA) + 7-bank SRAM PUF DICE/EAT + Synopsys DWMAC4 TSN into 44-PD seL4.' },
       ];
 
       var orbCv = document.getElementById('hc-orbital-chart');
