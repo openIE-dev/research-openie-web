@@ -10,6 +10,8 @@ complete: true
 
 *改訂 e1f71e37、2026年12月1日。姉妹システム：[JouleOS](/products/jouleos/) · [Liquid Silicon](/liquid-silicon/)。データおよびコード：[research.openie.dev/data/](/data/)。*
 
+> **2026年12月8日訂正。** 本論文が `Apple M3 Ultra` について示すエネルギー値は、1つのプロセスの CPU エネルギーをオペレーティングシステムが推定したものであり、それ以外は含まない。そのように成り立たない値は撤回と記した。
+
 <div id="abstract" class="anchor-alias" aria-hidden="true"></div>
 
 ## 要旨
@@ -207,7 +209,7 @@ $$
 | **`Apple M3 Ultra`**（`build`, `ARM64`） | `91.98 µs` | **`2.92 ns`** | **`31,532×`**（`0 B`） | `100.86 µs` $\to$ **`20.30 µs`** | **`4.97×`** | `b46ddf6f...4cef98`（**完全一致**） |
 | **`NVIDIA Jetson Thor`**（`thor`, `ARM64`） | `111.73 µs` | **`5.07 ns`** | **`22,029×`**（`0 B`） | `124.36 µs` $\to$ **`29.07 µs`** | **`4.28×`** | `b46ddf6f...4cef98`（**完全一致**） |
 
-![2パネル構成のアーキテクチャおよびハードウェア・エネルギー図。左パネル：Layer-0 seL4 Microkit 2.1.0のUntyped/IOMMU/CDT隔離、Layer-1 JouleOSの5万行未満ケイパビリティ・カーネル（Ring-0追加0行）、1 MiB PD内部のLayer-2 waiOS 0.461 BPW SIMD-LUT4、およびLayer-3 JouleDB JOUARENA + CALM半束メッシュを統合する4層Quad-Stackアーキテクチャ。右パネル：Jetson ThorのTI INA238 measured_j（17.09倍低減、9.466 Jから0.554 J）、Apple M3 UltraのXNU AMU reported_j（15.47倍）、およびAMD Zen 5のLinux RAPL reported_j（8.90倍）にわたる、Rutgers AIOS流の発話あたり24ステップLLMスケジューリングに対するCinder封じ込め型カスケードの実測エネルギーおよびレイテンシ削減。](/figures/post-posix-single-level-store/quadstack-cinder-containment.svg)
+![2パネル構成のアーキテクチャおよびハードウェア・エネルギー図。左パネル：Layer-0 seL4 Microkit 2.1.0のUntyped/IOMMU/CDT隔離、Layer-1 JouleOSの5万行未満ケイパビリティ・カーネル（Ring-0追加0行）、1 MiB PD内部のLayer-2 waiOS 0.461 BPW SIMD-LUT4、およびLayer-3 JouleDB JOUARENA + CALM半束メッシュを統合する4層Quad-Stackアーキテクチャ。右パネル：Jetson ThorのTI INA238 measured_j（17.09倍低減、9.466 Jから0.554 J）、Apple M3 UltraのXNU AMU reported_j（そのプロセスの CPU エネルギー、15.47倍）、およびAMD Zen 5のLinux RAPL reported_j（8.90倍）にわたる、Rutgers AIOS流の発話あたり24ステップLLMスケジューリングに対するCinder封じ込め型カスケードの実測エネルギーおよびレイテンシ削減。](/figures/post-posix-single-level-store/quadstack-cinder-containment.svg)
 
 *図2. 左：統一された4層 Quad-Stack アーキテクチャ（`28,001` 行の `JouleOS` カーネルへのRing-0追加 `LoC` は `+0` 行）。右：`128` 件の意図にわたり、`TI INA238` の `measured_j` を `XNU AMU` および `Linux RAPL` の `reported_j` から厳密に分離した上で比較した、発話ごとの `AIOS` `LLM` スケジューリングに対する `Cinder` 封じ込め型カスケードのハードウェア・エネルギーおよびレイテンシ削減。[PNG版](/figures/post-posix-single-level-store/quadstack-cinder-containment.png)も提供されている。*
 
@@ -220,7 +222,7 @@ $$
 | シリコンホストおよびテレメトリ区分 | `AIOS` 呼び出しごとレイテンシ $\to$ 封じ込め型カスケード | レイテンシ高速化倍率 | `AIOS` エネルギー $\to$ 封じ込め型カスケード | ハードウェア・ジュール削減倍率 | 隔離 `seL4` `PD` `SIMD-LUT4`（`1,000` 呼び出し） | `IOMMU` / `Badge` / `74,816 B` `CDT` 消去 |
 |---|---|---|---|---|---|---|
 | **`NVIDIA Jetson Thor`**（`TI INA238` **`measured_j`**） | `356.82 ms` $\to$ **`22.77 ms`** | **`15.67×`** | `9.466 J` $\to$ **`0.554 J`** | **`measured_j` が `17.09×` 低減** | **`29.25 µs/回`**（`659.2 µJ/回` `measured_j`） | `RO`+`OOB` 阻止 · `0xDEAD` 阻止 · `100%` ゼロ消去 |
-| **`Apple M3 Ultra`**（`XNU AMU` `reported_j`） | `248.65 ms` $\to$ **`15.84 ms`** | **`15.69×`** | `1.244 J` $\to$ **`0.080 J`** | **`reported_j` が `15.47×` 低減** | **`22.16 µs/回`**（`79.8 µJ/回` `reported_j`） | `RO`+`OOB` 阻止 · `0xDEAD` 阻止 · `100%` ゼロ消去 |
+| **`Apple M3 Ultra`**（`XNU AMU` `reported_j`、そのプロセスの CPU エネルギー） | `248.65 ms` $\to$ **`15.84 ms`** | **`15.69×`** | `1.244 J` $\to$ **`0.080 J`** | **`reported_j` が `15.47×` 低減** | **`22.16 µs/回`**（エネルギー値は撤回） | `RO`+`OOB` 阻止 · `0xDEAD` 阻止 · `100%` ゼロ消去 |
 | **`AMD Zen 5`**（`Linux RAPL` `reported_j`） | `276.89 ms` $\to$ **`21.06 ms`** | **`13.15×`** | `19.464 J` $\to$ **`2.188 J`** | **`reported_j` が `8.90×` 低減** | **`20.58 µs/回`**（`873.7 µJ/回` `reported_j`） | `RO`+`OOB` 阻止 · `0xDEAD` 阻止 · `100%` ゼロ消去 |
 
 敵対的な無限リトライ注入（`Anti-YOLO` テスト）のもとで、`CinderReserveBank` は3台すべてのホストにおいて厳密な `I1`/`I9` マイクロジュール保存を保ったままステップ `25 / 25` で暴走エージェントを決定的に停止させ、`joule-os-tcb`（`I10`/`I11`）の `15 / 15` ゲートが **Ring-0 コード行数 `28,001 / 50,000` 行**（追加 `+0` 行）を検証した。
@@ -230,7 +232,7 @@ $$
 ### 4.3 クラッシュアトミック `JOUARENA` 永続化と `CALM` `250 / 250` フリート収束（`H4`）
 
 1. **クラッシュアトミック・ゼロコピー `JOUARENA`（`I14`）：** `Arena::transaction`（`Handle<PSlice<u8>>`）を介した `WAIOS-SLS-ZC1` エクステントのコミット、トランザクション途中の模擬電源喪失フォルト注入（`ArenaError::Unpersisted` によるアンドゥログ・ロールバック）、`Arena::mount` を介したコールド再マウント、および永続アリーナ・スライス上での直接的な `infer_zero_copy_from_jouarena` 実行は、**`unsafe` ブロック `0` 個**で動作し、**`0` ビットの `Q24` ドリフト**を達成した（`Measured`）。
-2. **無秩序な `CALM` `JoinSemilattice` 収束と `I17` 較正ゲート：** `Zen 5`、`M3 Ultra`、`Jetson Thor`、および未較正のクラウド `GPU` ノード（`calibrated = false`）に跨り、ラウンドあたり `3×` のゴシップ重複を伴うランダムなパケット順序入れ替え順列 `250` 通りにおいて、**`250 / 250`（`100.0%`）のレプリカがバリア `0` で**同一の `BLAKE3` クラスタ・ダイジェスト `f4f89cf57d4941721fc5209e358b3babef498d9c658c428d801a740ffc99212d` へと収束し、未較正ノードを決定的に拒否（`I17`）した上で最小の検証済みエネルギー・ローカス（`39.21 mJ/層` `reported_j`）を選択した。
+2. **無秩序な `CALM` `JoinSemilattice` 収束と `I17` 較正ゲート：** `Zen 5`、`M3 Ultra`、`Jetson Thor`、および未較正のクラウド `GPU` ノード（`calibrated = false`）に跨り、ラウンドあたり `3×` のゴシップ重複を伴うランダムなパケット順序入れ替え順列 `250` 通りにおいて、**`250 / 250`（`100.0%`）のレプリカがバリア `0` で**同一の `BLAKE3` クラスタ・ダイジェスト `f4f89cf57d4941721fc5209e358b3babef498d9c658c428d801a740ffc99212d` へと収束し、未較正ノードを決定的に拒否（`I17`）した上で例に書き込まれたエネルギー値が最も低いノードを選択した。
 
 ---
 

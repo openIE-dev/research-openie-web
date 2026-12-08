@@ -10,6 +10,8 @@ complete: true
 
 *Révision e1f71e37, 1er décembre 2026. Pont interactif : [/hardware-constellation/](/hardware-constellation/). Données et code : [research.openie.dev/data/](/data/) · [Calcul indépendant du jeu d'instructions](/papers/isa-agnostic-computing/).*
 
+> **Corrigé le 8 décembre 2026.** Une valeur d'énergie que cet article donne pour `Apple M3 Ultra` est l'estimation, par le système d'exploitation, de l'énergie CPU d'un seul processus, et ne couvre rien d'autre. Les valeurs qui ne tiennent pas à ce titre sont marquées comme retirées.
+
 <div id="abstract" class="anchor-alias" aria-hidden="true"></div>
 
 ## Résumé
@@ -125,8 +127,8 @@ Compresser une projection `256 × 1024` en `Block64-QAT` `JouleBit-LUT6` à `0.4
 |---|---|---|---|---|
 | **`NVIDIA Jetson Thor`** (`1 MB` de cache L2/cœur, `TI INA238` **`measured_j`**) | **`Batch = 1`** | **`53.67 µs` · `1,677.4 µJ`** | `65.69 µs` · `1,978.4 µJ` | **`LUT6` gagne (`1.22×` en vitesse, `1.18×` moins de `measured_j`)** : `1.05 MB` en `f32` déborde du cache L2 de `1 MB` |
 | **`NVIDIA Jetson Thor`** (`TI INA238` **`measured_j`**) | **`Batch = 64`** | `53.13 µs/tok` · `1,430.7 µJ` | **`32.00 µs/tok` · `874.5 µJ`** | **`f32` `FPU` gagne (`1.66×` en vitesse, `1.64×` moins de `measured_j`)** : poids amortis `64×` |
-| **`Apple M3 Ultra`** (`32 MB` de cache L2 P-core + `192 MB` `SLC`, `XNU AMU` `reported_j`) | **`Batch = 1`** *(chaud en L2)* | `46.62 µs` · `206.1 µJ` | **`30.10 µs` · `189.5 µJ`** | **`f32` `FPU` gagne (`1.55×` en vitesse, `1.09×` moins de `reported_j`)** : `1.05 MB` tient dans le cache L2 de `32 MB` |
-| **`Apple M3 Ultra`** (`XNU AMU` `reported_j`) | **`Batch = 64`** | `45.79 µs/tok` · `168.7 µJ` | **`17.79 µs/tok` · `100.9 µJ`** | **`f32` `FPU` gagne (`2.57×` en vitesse, `1.67×` moins de `reported_j`)** : saturation verticale `NEON` `FPU` |
+| **`Apple M3 Ultra`** (`32 MB` de cache L2 P-core + `192 MB` `SLC`, `XNU AMU` `reported_j`) | **`Batch = 1`** *(chaud en L2)* | `46.62 µs` · énergie retirée | **`30.10 µs`** · énergie retirée | **`f32` `FPU` gagne (`1.55×` en vitesse)** : `1.05 MB` tient dans le cache L2 de `32 MB` |
+| **`Apple M3 Ultra`** (`XNU AMU` `reported_j`) | **`Batch = 64`** | `45.79 µs/tok` · énergie retirée | **`17.79 µs/tok`** · énergie retirée | **`f32` `FPU` gagne (`2.57×` en vitesse)** : saturation verticale `NEON` `FPU` |
 | **`AMD Zen 5`** (`1 MB` de cache L2 + `32 MB` de cache L3, `Linux RAPL` `reported_j`) | **`Batch = 1`** *(chaud en L3)* | `85.42 µs` · `9,049.4 µJ` | **`45.19 µs` · `4,501.1 µJ`** | **`f32` `FPU` gagne (`1.89×` en vitesse, `2.01×` moins de `reported_j`)** : `FPU` `512b` contre lecture dispersée scalaire |
 | **`AMD Zen 5`** (`Linux RAPL` `reported_j`) | **`Batch = 64`** | `85.09 µs/tok` · `8,490.5 µJ` | **`17.91 µs/tok` · `1,825.9 µJ`** | **`f32` `FPU` gagne (`4.75×` en vitesse, `4.65×` moins de `reported_j`)** : dominance `FPU` limitée par le calcul |
 

@@ -10,6 +10,8 @@ complete: true
 
 *改訂 e1f71e37、2026年12月1日。対話型ブリッジ：[/hardware-constellation/](/hardware-constellation/)。データおよびコード：[research.openie.dev/data/](/data/) · [Instruction-Set-Agnostic Computing](/papers/isa-agnostic-computing/)。*
 
+> **2026年12月8日訂正。** 本論文が `Apple M3 Ultra` について示すエネルギー値は、1つのプロセスの CPU エネルギーをオペレーティングシステムが推定したものであり、それ以外は含まない。そのように成り立たない値は撤回と記した。
+
 <div id="abstract" class="anchor-alias" aria-hidden="true"></div>
 
 ## 要旨
@@ -125,8 +127,8 @@ $$
 |---|---|---|---|---|
 | **`NVIDIA Jetson Thor`**（コアあたり `1 MB` L2キャッシュ、`TI INA238` **`measured_j`**） | **`Batch = 1`** | **`53.67 µs` · `1,677.4 µJ`** | `65.69 µs` · `1,978.4 µJ` | **`LUT6` が勝利（速度 `1.22×`、`measured_j` が `1.18×` 低減）**：`1.05 MB` の `f32` が `1 MB` L2キャッシュから溢れる |
 | **`NVIDIA Jetson Thor`**（`TI INA238` **`measured_j`**） | **`Batch = 64`** | `53.13 µs/tok` · `1,430.7 µJ` | **`32.00 µs/tok` · `874.5 µJ`** | **`f32` `FPU` が勝利（速度 `1.66×`、`measured_j` が `1.64×` 低減）**：重み読出しが `64×` で償却される |
-| **`Apple M3 Ultra`**（`32 MB` PコアL2キャッシュ + `192 MB` `SLC`、`XNU AMU` `reported_j`） | **`Batch = 1`** *(L2ホット)* | `46.62 µs` · `206.1 µJ` | **`30.10 µs` · `189.5 µJ`** | **`f32` `FPU` が勝利（速度 `1.55×`、`reported_j` が `1.09×` 低減）**：`1.05 MB` が `32 MB` L2キャッシュ内に収まる |
-| **`Apple M3 Ultra`**（`XNU AMU` `reported_j`） | **`Batch = 64`** | `45.79 µs/tok` · `168.7 µJ` | **`17.79 µs/tok` · `100.9 µJ`** | **`f32` `FPU` が勝利（速度 `2.57×`、`reported_j` が `1.67×` 低減）**：垂直 `NEON` `FPU` が飽和稼働 |
+| **`Apple M3 Ultra`**（`32 MB` PコアL2キャッシュ + `192 MB` `SLC`、`XNU AMU` `reported_j`） | **`Batch = 1`** *(L2ホット)* | `46.62 µs` · エネルギー値は撤回 | **`30.10 µs`** · エネルギー値は撤回 | **`f32` `FPU` が勝利（速度 `1.55×`）**：`1.05 MB` が `32 MB` L2キャッシュ内に収まる |
+| **`Apple M3 Ultra`**（`XNU AMU` `reported_j`） | **`Batch = 64`** | `45.79 µs/tok` · エネルギー値は撤回 | **`17.79 µs/tok`** · エネルギー値は撤回 | **`f32` `FPU` が勝利（速度 `2.57×`）**：垂直 `NEON` `FPU` が飽和稼働 |
 | **`AMD Zen 5`**（`1 MB` L2キャッシュ + `32 MB` L3キャッシュ、`Linux RAPL` `reported_j`） | **`Batch = 1`** *(L3ホット)* | `85.42 µs` · `9,049.4 µJ` | **`45.19 µs` · `4,501.1 µJ`** | **`f32` `FPU` が勝利（速度 `1.89×`、`reported_j` が `2.01×` 低減）**：`512b` `FPU` 対 スカラー・ギャザ |
 | **`AMD Zen 5`**（`Linux RAPL` `reported_j`） | **`Batch = 64`** | `85.09 µs/tok` · `8,490.5 µJ` | **`17.91 µs/tok` · `1,825.9 µJ`** | **`f32` `FPU` が勝利（速度 `4.75×`、`reported_j` が `4.65×` 低減）**：計算律速での `FPU` 優位 |
 

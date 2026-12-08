@@ -10,6 +10,8 @@ complete: true
 
 *修訂版 e1f71e37，2026年12月1日。互動式橋接圖譜：[硬體星圖（Hardware Constellation）](/hardware-constellation/) · [語言星圖（Language Constellation）](/constellation/)。資料與程式碼：[research.openie.dev/data/](/data/)。*
 
+> **2026年12月8日更正。** 本文為 `Apple M3 Ultra` 給出的能耗數值，是作業系統對單一行程 CPU 能耗的估計，不包含其他任何部分。不能按此成立的數值已標為撤回。
+
 <div id="abstract" class="anchor-alias" aria-hidden="true"></div>
 
 ## 摘要
@@ -286,7 +288,7 @@ Canonical Form P = (S, E, δ, D, λ) ⊗ Exact Rings R0..R8
 
 在姊妹研究[液態矽（Liquid Silicon）](/papers/liquid-silicon/)（`waios-liquid`）的第 6 階段中，跨架構不變性進一步超越了取指型 `CPU`、`GPU` 著色器、裸金屬 `seL4 Microkit 2.1.0` 保護域與 `wasm32-wasip1`（`c8a89b2d3cca8f9a...`），延伸至**第七類逐位精確基底（綜合門級 `CMOS` 邏輯）**以及實時的跨廠商大語言模型分離式推理（`Measured`）：
 
-1. **第七類基底（`Verilog-2005` `liquid_silicon_pe`）：** 將固化三值矩陣與 `4` 級精確畢達哥拉斯 Givens 蝶形旋轉直接降階為一個無乘法器（`0` `DSP` / `0` `FP16`）、僅 `15,833 B` 的流水線化 `Verilog-2005` 處理單元（`5` 週期延遲，啟動間隔 `II = 1`，`RTL` `BLAKE3` 為 `c7829ef8bbf164a8...`），在 `Icarus Verilog` 模擬下實現了 **`512 / 512` 週期精確的逐位通道一致性**（`32` 組測試向量，摘要為 `b46fa3c15ffebac5832d2f38...`），並經由 `Yosys` 綜合為 **`81,431` 個 `CMOS` 標準單元、`2,011` 個 `DFF` 觸發器與 `84,622` 位元連線**（`XNU AMU` `reported_j` 為 `2,433 µJ`）。
+1. **第七類基底（`Verilog-2005` `liquid_silicon_pe`）：** 將固化三值矩陣與 `4` 級精確畢達哥拉斯 Givens 蝶形旋轉直接降階為一個無乘法器（`0` `DSP` / `0` `FP16`）、僅 `15,833 B` 的流水線化 `Verilog-2005` 處理單元（`5` 週期延遲，啟動間隔 `II = 1`，`RTL` `BLAKE3` 為 `c7829ef8bbf164a8...`），在 `Icarus Verilog` 模擬下實現了 **`512 / 512` 週期精確的逐位通道一致性**（`32` 組測試向量，摘要為 `b46fa3c15ffebac5832d2f38...`），並經由 `Yosys` 綜合為 **`81,431` 個 `CMOS` 標準單元、`2,011` 個 `DFF` 觸發器與 `84,622` 位元連線**（能耗數值已撤回）。
 2. **跨廠商分離式 `Qwen3-8B` 預填充 $\to$ 解碼 `KV` 遠距傳態：** 在 **`Apple M3 Ultra`（`ARM64` `macOS`）**上對 `4` 層固化 `Qwen3-8B-Q4_K_M.gguf` 執行 `16` 詞元預填充，遠距傳態 `133,473 B`（`WLIQKV01` 整數 `KV` 快取加固化區段），隨後在遠端 **`AMD Zen 5`（`x86_64` `Linux`：`169.2 µs/tok`、`5,910 tok/s`，`RAPL` `reported_j` 為 `710.8 mJ`）**或 **`Qualcomm QCM6490`（`ARM64` `2.89 W` 邊緣平臺：`713.3 µs/tok`、`1,402 tok/s`，`qcom_pmic` `measured_j` 為 `22.4 mJ`，解碼焦耳能耗降低 `31.74×`）**上繼續解碼 `8` 個詞元，兩者產出了**完全一致的 `256` 位 `BLAKE3` `KV` 與詞元摘要** `3e59fcdab5a466a837ed1237dfeda3c015789e79f8b67f2bf6b1c8e3e876641b`；這證明計算密集的提示詞預填充與低功耗邊緣詞元解碼可以在 `x86_64` 與 `ARM64` 不同晶片廠商之間自由拆分，且完全不產生浮點 `KV` 漂移。
 
 ---

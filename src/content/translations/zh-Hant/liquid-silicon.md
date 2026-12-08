@@ -10,6 +10,8 @@ complete: true
 
 *修訂版 Wave-12，2026年12月2日。互動式橋接頁：[/liquid-silicon/](/liquid-silicon/)。資料與程式碼：[research.openie.dev/data/](/data/) · [硬體星座（Hardware Constellation）](/hardware-constellation/)。*
 
+> **2026年12月8日更正。** 本文為 `Apple M3 Ultra` 給出的能耗數值，是作業系統對單一行程 CPU 能耗的估計，不包含其他任何部分。不能按此成立的數值已標為撤回。
+
 <div id="abstract" class="anchor-alias" aria-hidden="true"></div>
 
 ## 摘要
@@ -237,7 +239,7 @@ $$
 | `calm_semilattice_aci_zero_barrier` | `Nat` 上的 `calmMax` 滿足結合律、交換律與冪等律（`ACI`），保證在任意資料包亂序/重複下無鎖收斂 | `[]`（`0` 條公理） |
 | `rrns_six_moduli_pairwise_coprime_and_range` | `{241, 247, 251, 253, 255, 256}` 的全部 `15` 個模數對均滿足 $\gcd = 1$（覆蓋 `4,145,475,840` 動態範圍） | `[]`（`0` 條公理） |
 | `bft_four_vendor_quorum_heals_any_single_fault` | `bftQuorum4` 在 `0` 次重試下自愈任意單個惡意或靜默資料損壞的廠商槽位（`detected_byzantine_slot = 2`） | `[propext]`（`0` 選擇公理） |
-| `thermodynamic_heterogeneous_router_strictly_dominates_static` | 阻抗匹配的 `SLA` 路由（橫跨 `100` 個 `SLA` 請求叢集總能耗 `2.56 J` 對比 `AMD Zen 5` 靜態執行的 `4.10 J`，焦耳降低 `1.60×`）嚴格優於任何單一靜態宿主機 | `[]`（`0` 條公理） |
+| `thermodynamic_heterogeneous_router_strictly_dominates_static` | 阻抗匹配的 `SLA` 路由（該次執行的能耗數值已撤回）嚴格優於任何單一靜態宿主機 | `[]`（`0` 條公理） |
 | `plastic_lora_overlay_i64_headroom_and_rollback_exact` | 線上 `Titans` 整數 `LoRA` 疊加層的最壞情況累加器值 `68,182,605,824 < i64::MAX`（留有 `> 1.35 × 10^8×` 安全裕度），且支援精確 `O(1)` Cinder 回滾至只讀基座矽 | `[]`（`0` 條公理） |
 | `disaggregated_prefill_decode_kv_split_exact` 與 `verilog_rtl_ternary_pe_matches_software_exact` | 跨廠商解耦 `WLIQKV01` `Prefill -> Decode` `KV` 切分與單片執行逐位相等，且 `5` 級流水線 `Verilog-2005` `liquid_silicon_pe` 與 Rust 黃金參考算術完全一致 | `[propext]`（`0` 選擇公理） |
 | `speculative_draft_verify_lossless_and_latency_dominance` | 無損 $K = 4$ 投機起草-驗證相對於序列解碼的詞元/`KV` 嚴格等價性，以及 `Titans` 自適應將接受率拉昇至 `100%` 後的嚴格延遲優勢 | `[]`（`0` 條公理） |
@@ -277,14 +279,14 @@ $$
 
 ### 5.1 多宿主機基準測試遙測（`H1` 至 `H4` 驗證）
 
-| 演示專案與指標 | `Apple M3 Ultra`（`AMU` `reported_j`） | `AMD Zen 5`（`RAPL` `reported_j`） | `NVIDIA Jetson Thor`（`INA238` `measured_j`） | `Qualcomm QCM6490`（`PMIC` `measured_j`） | 跨廠商 `BLAKE3`（`H_proc = 0`） |
+| 演示專案與指標 | `Apple M3 Ultra`（能耗數值已撤回） | `AMD Zen 5`（`RAPL` `reported_j`） | `NVIDIA Jetson Thor`（`INA238` `measured_j`） | `Qualcomm QCM6490`（`PMIC` `measured_j`） | 跨廠商 `BLAKE3`（`H_proc = 0`） |
 |---|---|---|---|---|---|
-| **1 · “未來之現在”提交（`K = 4`，`H3`）** | **`3.85 µs`**（`8.2 µJ/op` `reported_j`） | **`3.45 µs`**（`400 µJ/op` `reported_j`） | **`3.79 µs`**（`225 µJ/op` `measured_j`） | **`4.61 µs`**（相比冷態快 `21.72×`） | `2b27c5fbaa181c67...`（**4/4 完全精確**） |
-| **對比本地響應式 / `45 ms` 雲端 WAN** | `14.58×`（`17.76×` J）/ **`11,679×`** | `14.79×`（`10.10×` J）/ **`13,055×`** | `23.40×`（`16.80×` J）/ **`11,886×`** | `21.72×`（`13.90×` J）/ **`9,770×`** | `I1` 嚴格守恆；已擦洗 `3,000` 條分支 |
-| **2 · 持久 5 正規化巨核心（`H1`）** | **`27.32 µs/趟`**（`100 µJ` `reported_j`） | **`39.38 µs/趟`**（`3.11 mJ` `reported_j`） | **`53.62 µs/趟`**（`2.35 mJ` `measured_j`） | **`71.55×` 提速** | `8bf11de97ca9332a...`（**4/4 完全精確**） |
-| **對比碎片化軟體棧（`JSON` + 屏障）** | **快 `114.74×`** / 焦耳低 `123.70×` | **快 `81.17×`** / 焦耳低 `65.70×` | **快 `77.80×`** / **`measured_j` 低 `76.20×`** | **快 `71.55×`** / **`measured_j` 低 `61.65×`** | `0` `JSON` · `0` 系統呼叫 · `0` 屏障 |
-| **`2048` 維蝶形對比稠密 $O(N^2)$** | `19.6 µs` 對比 `2,975 µs`（**`151.55×`**） | `118.8 µs` 對比 `1,712 µs`（**`14.40×`**） | `86.9 µs` 對比 `5,024 µs`（**`57.80×`**） | `0` 位元 `Int` Givens 精確性 | 焦耳消耗降低 `14.50×-78.85×` |
-| **3 · 固化液態磨核（`H2`）** | **`25.99 µs`**（**`53.00×`**，`39.68×` J） | **`30.94 µs`**（**`33.14×`**，`33.30×` J） | **`50.70 µs`**（**`47.60×`**，**`42.10×` `measured_j`**） | **`44.06×` 提速**（**`50.10×` `measured_j`**） | `886f9f5a5814cdd7...`（**4/4 完全精確**） |
+| **1 · “未來之現在”提交（`K = 4`，`H3`）** | **`3.85 µs`** | **`3.45 µs`**（`400 µJ/op` `reported_j`） | **`3.79 µs`**（`225 µJ/op` `measured_j`） | **`4.61 µs`**（相比冷態快 `21.72×`） | `2b27c5fbaa181c67...`（**4/4 完全精確**） |
+| **對比本地響應式 / `45 ms` 雲端 WAN** | `14.58×` / **`11,679×`** | `14.79×`（`10.10×` J）/ **`13,055×`** | `23.40×`（`16.80×` J）/ **`11,886×`** | `21.72×`（`13.90×` J）/ **`9,770×`** | `I1` 嚴格守恆；已擦洗 `3,000` 條分支 |
+| **2 · 持久 5 正規化巨核心（`H1`）** | **`27.32 µs/趟`** | **`39.38 µs/趟`**（`3.11 mJ` `reported_j`） | **`53.62 µs/趟`**（`2.35 mJ` `measured_j`） | **`71.55×` 提速** | `8bf11de97ca9332a...`（**4/4 完全精確**） |
+| **對比碎片化軟體棧（`JSON` + 屏障）** | **快 `114.74×`** | **快 `81.17×`** / 焦耳低 `65.70×` | **快 `77.80×`** / **`measured_j` 低 `76.20×`** | **快 `71.55×`** / **`measured_j` 低 `61.65×`** | `0` `JSON` · `0` 系統呼叫 · `0` 屏障 |
+| **`2048` 維蝶形對比稠密 $O(N^2)$** | `19.6 µs` 對比 `2,975 µs`（**`151.55×`**） | `118.8 µs` 對比 `1,712 µs`（**`14.40×`**） | `86.9 µs` 對比 `5,024 µs`（**`57.80×`**） | `0` 位元 `Int` Givens 精確性 | 焦耳消耗降低 `14.50×` 與 `55.75×`（`RAPL`、`INA238`） |
+| **3 · 固化液態磨核（`H2`）** | **`25.99 µs`**（**`53.00×`**） | **`30.94 µs`**（**`33.14×`**，`33.30×` J） | **`50.70 µs`**（**`47.60×`**，**`42.10×` `measured_j`**） | **`44.06×` 提速**（**`50.10×` `measured_j`**） | `886f9f5a5814cdd7...`（**4/4 完全精確**） |
 | **4 · 6D `OFDMA` + `CALM` 網格（`H4`）** | `4.00×` 密度 · `200/200` `CALM` | `4.00×` 密度 · `200/200` `CALM` | `4.00×` 密度 · `200/200` `CALM` | `4.00×` 密度 · `200/200` `CALM` | `39ed1afce9cc10b3...`（**4/4 完全精確**） |
 | **5 · 虛擬晶圓廠（`IS-Hyperion-X1`）** | **`1,584 ns`**（`397 µs` 掃描 `33.6k`） | **`1,082 ns`**（`510 µs` 掃描 `33.6k`） | **`2,796 ns`**（`803 µs` 掃描 `33.6k`） | **`1,614 ns`** 流片掛載 | `8d3cf0aff7c26397...`（**4/4 完全精確**） |
 
@@ -307,7 +309,7 @@ $$
 | 階段與 HTTP 端點 | `X-Liquid-Mode` 響應頭 | `Apple M3 Ultra` 引擎延遲與 `AMU` `reported_j` | `AMD Zen 5` 引擎延遲與 `RAPL` `reported_j` | 跨 ISA `X-Liquid-Output-Blake3` |
 |---|---|---|---|---|
 | **1 · `POST /v1/chat/completions`** *(冷態 #1)* | `cold_dense_solidify` | `1,328.0 µs` | `966.8 µs` | `cb3dc0a1...`（**完全精確**） |
-| **2 · `POST /v1/chat/completions`** *(自動蒸餾 + 證偽器門檻)* | `cold_dense_solidify` *(掛載 `WSLSZC01`)* | `47.74 ms`（`168.8 mJ` `reported_j`） | `59.14 ms`（`3.26 J` `reported_j`） | `bd2777a4...`（**完全精確**） |
+| **2 · `POST /v1/chat/completions`** *(自動蒸餾 + 證偽器門檻)* | `cold_dense_solidify` *(掛載 `WSLSZC01`)* | `47.74 ms`（能耗數值已撤回） | `59.14 ms`（`3.26 J` `reported_j`） | `bd2777a4...`（**完全精確**） |
 | **3 · `POST /v1/chat/completions`** *(熱態常駐磨核)* | **`solidified_mill_core`** | **`28.38 µs`（快 `45.63×`）** | **`44.36 µs`（快 `21.79×`）** | 確定性逐會話收據 |
 | **4 · `POST /v1/liquid/prefill` + `/v1/chat/completions`** | **`future_present_speculative_commit`** | **`1.58 µs`（快 `818.06×`）** | **`2.35 µs`（快 `412.27×`）** | 確定性投機提交 |
 | **5 · `POST /v1/liquid/tapeout`** | `virtual_foundry_tapeout` | `IS-Hyperion-X1-Liquid`（`17,152` `TOPS`） | `IS-Hyperion-X1-Liquid`（`17,152` `TOPS`） | `8d3cf0af...`（**完全精確**） |
@@ -321,8 +323,8 @@ $$
 
 | 源節點與 GPU 後端 | 目標節點與 GPU 後端 | 源端融合 `WGSL` 延遲（對比本地 CPU 加速比） | 目標端 `Metal` 延遲與 `AMU` `reported_j` | 跨廠商 `BLAKE3`（`32,768` 個 `i32`） |
 |---|---|---|---|---|
-| **`AMD Zen 5`（`Radeon 8060S` `RADV Vulkan`）** | `Apple M3 Ultra`（`Metal`） | **`193.50 µs`**（`3.02 µs/向量`，單機 **`33.27×`** / 叢集 **`46.29×`**） | `655.92 µs`（`10.25 µs/向量`，`10.51×`，`276.9 mJ`） | `75c803d6c118a46ff6983589...`（**AMD == Apple**） |
-| **`NVIDIA Jetson Thor`（`Blackwell` `Vulkan 595.78`）** | `Apple M3 Ultra`（`Metal`） | **`702.00 µs`**（`10.97 µs/向量`，相比 CPU 快 **`28.44×`**） | `695.88 µs`（`10.87 µs/向量`，`9.72×`，`295.3 mJ`） | `75c803d6c118a46ff6983589...`（**NVIDIA == Apple**） |
+| **`AMD Zen 5`（`Radeon 8060S` `RADV Vulkan`）** | `Apple M3 Ultra`（`Metal`） | **`193.50 µs`**（`3.02 µs/向量`，單機 **`33.27×`** / 叢集 **`46.29×`**） | `655.92 µs`（`10.25 µs/向量`，`10.51×`，能耗數值已撤回） | `75c803d6c118a46ff6983589...`（**AMD == Apple**） |
+| **`NVIDIA Jetson Thor`（`Blackwell` `Vulkan 595.78`）** | `Apple M3 Ultra`（`Metal`） | **`702.00 µs`**（`10.97 µs/向量`，相比 CPU 快 **`28.44×`**） | `695.88 µs`（`10.87 µs/向量`，`9.72×`，能耗數值已撤回） | `75c803d6c118a46ff6983589...`（**NVIDIA == Apple**） |
 | **`Qualcomm QCM6490`（`Adreno 643` `Turnip Vulkan 1.3`）** | `Apple M3 Ultra`（`Metal`） | 相比 `Kryo 670`（`1.65 W` `PMIC`）實現 **`8.66×` GPU 加速** | 已驗證零複製 `WSLSZC01` 繫結（堆分配 `0` B） | `75c803d6c118a46ff6983589...`（**Qualcomm == Apple**） |
 
 <div id="55-seven-substrate-closure-real-gguf-solidification-verilog-2005-cmos-synthesis-online-titans-plasticity-and-disaggregated-qwen3-8b-kv-teleportation" class="anchor-alias" aria-hidden="true"></div>
@@ -332,7 +334,7 @@ $$
 第 5 與第 6 階段將四廠商矽晶片 + 裸機 `seL4` 驗證主幹進一步拓展至 **`7` 種逐位精確執行基底**與 **`18` 份經 `Ed25519` 簽名的收據包**（`Measured`，`Signed Provenance · Self-Checked`）：
 
 1. **真實訓練 `LLM` `GGUF` 固化與第 6 基底 `WASM32`（`gguf_solidifier.rs`）：** 在純整數 `Q24` 環（`0` 次浮點運算）中流式讀取 `Qwen3-8B-Q4_K_M.gguf`（`4,794.87 MiB`，`399` 個張量，`blk.35.ffn_up.weight` `[4096, 12288]`），蒸餾出一個 `41,568 B` 的 `WAIOS-SLS-ZC1` 磨核，以 **`24.95 µs` 對比冷態 `306.04 µs`（快 `12.26×`）**完成執行，並在 `0` 次重試下自愈全部 `512 / 512` 處 `RRNS` 注入損壞；`bonsai-1.7b-q1_0.gguf`（`236.80 MiB`，`310` 個張量）則固化至 **`24.12 µs` 對比冷態 `1,098.24 µs`（快 `45.52×`）**。在 `wasmtime` 內部執行獨立 `wasm32-wasip1` 膠囊同樣輸出 `c8a89b2d3cca8f9a8443b04e804b43c0ec0637c05a4945791f7f5864a0252966`（達成 `6 / 6` 軟體/韌體基底逐位精確）。
-2. **第 7 種逐位精確基底：門級 `Verilog-2005` `CMOS` 綜合（`rtl_tapeout.rs`，`liquid_rtl_yosys_tapeout.json`）：** `waios liquid-rtl-tapeout` 將已固化的三值矩陣與 `4` 級精確畢達哥拉斯 Givens 蝶形旋轉直接降級生成為一個無乘法器（`0` 個 `DSP48` / `0` 個 `FP16`）、大小 `15,833 B` 的流水線硬體模組 `liquid_silicon_pe`（`5` 週期流水線延遲，啟動間隔 `II = 1`，`RTL` `BLAKE3` 為 `c7829ef8bbf164a8...`）。透過 **`Icarus Verilog`** 在 `32` 組測試臺向量上進行的週期精確模擬驗證了 **`512 / 512` 條輸出通道逐位精確**匹配 Rust 黃金摘要 `b46fa3c15ffebac5832d2f3875f063dd5d369162a4247bfb6199d0e2473585d1`；同時 **`Yosys`（`synth`）**將該設計對映為 **`81,431` 個 `CMOS` 邏輯單元**、**`2,011` 個 `DFF` 觸發器**與 **`84,622` 個連線位**（綜合能耗為 `2,433 µJ` `Apple AMU` `reported_j`）。
+2. **第 7 種逐位精確基底：門級 `Verilog-2005` `CMOS` 綜合（`rtl_tapeout.rs`，`liquid_rtl_yosys_tapeout.json`）：** `waios liquid-rtl-tapeout` 將已固化的三值矩陣與 `4` 級精確畢達哥拉斯 Givens 蝶形旋轉直接降級生成為一個無乘法器（`0` 個 `DSP48` / `0` 個 `FP16`）、大小 `15,833 B` 的流水線硬體模組 `liquid_silicon_pe`（`5` 週期流水線延遲，啟動間隔 `II = 1`，`RTL` `BLAKE3` 為 `c7829ef8bbf164a8...`）。透過 **`Icarus Verilog`** 在 `32` 組測試臺向量上進行的週期精確模擬驗證了 **`512 / 512` 條輸出通道逐位精確**匹配 Rust 黃金摘要 `b46fa3c15ffebac5832d2f3875f063dd5d369162a4247bfb6199d0e2473585d1`；同時 **`Yosys`（`synth`）**將該設計對映為 **`81,431` 個 `CMOS` 邏輯單元**、**`2,011` 個 `DFF` 觸發器**與 **`84,622` 個連線位**（能耗數值已撤回）。
 3. **線上 `Titans` 零重編譯磨核可塑性（`plasticity.rs`）：** 為在不授予可寫共享記憶體許可權、亦不重新編譯凍結磨核的前提下支援測試時持續自適應，`#![no_std]` 的 `PlasticMillCoreOverlay` 在只讀（`seL4` `perms = "r"`）基礎區段之上掛載一個有界秩 $R$ 的整數 `LoRA` 快權重增量層：
 
 $$
@@ -344,8 +346,8 @@ $$
 
 | 解耦 `Qwen3-8B` `KV` 路由（`133,473 B` `WLIQKV01`） | 預填充宿主機（`Apple M3 Ultra` 上處理 `16` 詞元） | 遠端解碼吞吐量（`8` 詞元） | 解碼硬體遙測（正交等級，絕不相加） | 跨廠商 `KV` 與詞元 `BLAKE3` |
 |---|---|---|---|---|
-| **`Apple M3 Ultra` $\to$ `AMD Zen 5`**（`x86_64-linux`） | `2,106.6 µs`（`314 µJ` `AMU` `reported_j`） | **`169.2 µs/tok`（`5,910 tok/s`）** | `710.8 mJ`（`710,763 µJ`）`Linux RAPL` `reported_j` | `3e59fcdab5a466a8...`（**完全精確**） |
-| **`Apple M3 Ultra` $\to$ `Qualcomm QCM6490`**（`2.89 W` 邊緣端） | `2,060.3 µs`（`524 µJ` `AMU` `reported_j`） | **`713.3 µs/tok`（`1,402 tok/s`）** | **`22.4 mJ`（`22,392 µJ`）`qcom_pmic` `measured_j`**（**解碼焦耳低 `31.74×`**） | `3e59fcdab5a466a8...`（**完全精確**） |
+| **`Apple M3 Ultra` $\to$ `AMD Zen 5`**（`x86_64-linux`） | `2,106.6 µs`（能耗數值已撤回） | **`169.2 µs/tok`（`5,910 tok/s`）** | `710.8 mJ`（`710,763 µJ`）`Linux RAPL` `reported_j` | `3e59fcdab5a466a8...`（**完全精確**） |
+| **`Apple M3 Ultra` $\to$ `Qualcomm QCM6490`**（`2.89 W` 邊緣端） | `2,060.3 µs`（能耗數值已撤回） | **`713.3 µs/tok`（`1,402 tok/s`）** | **`22.4 mJ`（`22,392 µJ`）`qcom_pmic` `measured_j`**（**解碼焦耳低 `31.74×`**） | `3e59fcdab5a466a8...`（**完全精確**） |
 
 <div id="56-phase-7-nine-target-closure-skywater-130-nm-wafer-gdsii-sign-off-drc--0-lvs--0-dual-vendor-fpga-bitstreams-exhaustive-232-smt-proof-and-adaptive-speculative-multi-token-collapse" class="anchor-alias" aria-hidden="true"></div>
 
@@ -366,7 +368,7 @@ $$
 | **雙廠商 `FPGA` 位元流**（`0` 個 `DSP` 模組） | `Artix-7` `3.83 MB` `.bit`（`793` `LUT`，`0` `DSP48E1`）與 `iCE40HX8K` `135 KB` `.bin`（`768` `LUT4`，`0` `SB_MAC16`） | 佈局佈線後 $F_{\max}$：**`177.71 MHz`**（`Artix-7`）與 **`133.51 MHz`**（`iCE40HX8K`） | `unmetered` 靜態位元流綜合（`0` 個硬核乘法器） | `db49711f...`（`.bit`）與 `1945a1dc...`（`.bin`），`fdf3f0da...`（`64/64` `iverilog`） |
 | **窮盡 $2^{32}$ `SMT` + `eqy` 門級簽核** | `4,294,967,296` 組輸入（`Bitwuzla 0.11` + `Z3` + `Boolector` + `eqy`） | `0` 個未證明狀態；`1` 三值位與 `1` 門變異均被反駁（`.vcd`） | **`5.582 J` `measured_j`**（`Jetson Thor` 上的 `TI INA238` 分流器） | `9455d0efa93b9a03...`（`Ed25519` Thor 收據） |
 | **自適應投機坍縮（`NVIDIA Jetson Thor`）** | `8` 層（`K = 4`，`64` 詞元）：`106.2 µs` `Titans` 自適應將 **`63` 輪（`0.00%`）$\to$ 坍縮至 `13` 輪（`100.00%` 接受率）** | `2,050.3` $\to$ **`740.4 µs/tok`（快 `2.76×`）** | `5.672 J` $\to$ **`2.160 J` `measured_j`（`TI INA238`，焦耳降低 `2.62×`）** | `df189ef48414477f...`（**與 `AMD Zen 5` 逐位完全一致**） |
-| **自適應投機坍縮（`Apple M3 Ultra`）** | `Qwen3-8B-Q4_K_M.gguf`（`8` 個固化層，`K = 4`，`64` 詞元）：`86.6 µs` `Titans` 自適應將 **`62` 輪（`0.41%`）$\to$ 坍縮至 `13` 輪（`100.00%` 接受率）** | `778.4` $\to$ **`305.2 µs/tok`（快 `2.55×`）** | `126.6 mJ` $\to$ **`77.2 mJ` `reported_j`（`AppleAmuCounter`，焦耳降低 `1.64×`）** | `56ad662bf5232258...`（詞元）與 `8a556f72...`（`KV`） |
+| **自適應投機坍縮（`Apple M3 Ultra`）** | `Qwen3-8B-Q4_K_M.gguf`（`8` 個固化層，`K = 4`，`64` 詞元）：`86.6 µs` `Titans` 自適應將 **`62` 輪（`0.41%`）$\to$ 坍縮至 `13` 輪（`100.00%` 接受率）** | `778.4` $\to$ **`305.2 µs/tok`（快 `2.55×`）** | 能耗數值已撤回 | `56ad662bf5232258...`（詞元）與 `8a556f72...`（`KV`） |
 
 <div id="57-phases-8-and-9-closure-46918-mosfet-post-layout-spef-ngspice-47-analog-sign-off-bonsai-17b-cegis-compiler-12th-qcm6490-htp-substrate-5-vendor-bft-quorum-and-264-wasm-miter-equivalence" class="anchor-alias" aria-hidden="true"></div>
 
@@ -416,8 +418,8 @@ $$
 |---|---|---|---|
 | **`LIQ-F1`** · *五廠商 GPU/CPU/ASIC 逐位一致性* | 融合 `WGSL` `T-MAC + 9 層畢達哥拉斯蝶形變換`、`SIMD-LUT4` 磨核與版圖後矽晶片在 `Apple`、`AMD`、`NVIDIA`、`Qualcomm`、`Intel`、`seL4`、`SynSense Xylo` 與 `SkyWater 130 nm` 上嚴格滿足 `H_proc = 0` | 任何符合規範的 GPU/CPU/NPU 或版圖後模擬取樣在規範輸入上生成的 `BLAKE3` 摘要偏離 `75c803d6...`、`c8a89b2d...` 或 `498eb273...` | `5 / 5` 家物理晶片廠商（`resolve_bft_quorum_5` 自愈 `2` 路併發拜占庭故障）+ `QCM6490 HTP V68`（`50,201 tok/s`）+ `46,918` 個 MOSFET 的 `256 / 256` 個 `ngspice 47` `KLU` 模擬焊盤取樣完全一致（`0` 位元漂移）；將融合 `SRAM` 著色器擴充套件至超出每 SM `48-64 KB`（`N > 4096`）需要多趟分塊暫存 |
 | **`LIQ-F2`** · *稠密非結構化運算元邊界* | 液態矽絕不聲稱能透過在 `TCP` 上執行相同的稠密 $O(N^2)$ `BF16` 電路來擊敗單片 `ASIC` 張量核心 | 任何在大批次下要求不可壓縮高秩稠密 $O(N^2)$ 浮點矩陣乘法、且蝶形/亞位元近似超出任務精度容限的工作負載 | 坦誠劃界：當某個運算元無法在不損失精度的前提下壓縮為 `SIMD-LUT4`、結構化蝶形或聯想召回時，必須使用原生 `Ring R8` `FP32`/`BF16` 張量核心或本地 `FPU`（[`/papers/numeric-regime-reconciliation/`](/papers/numeric-regime-reconciliation/)） |
-| **`LIQ-F3`** · *實時磨核盈虧平衡視野* | 執行時固化（`eCold + eDistill + (N-1)*eMill`）在有限重複呼叫次數 $N^*$ 之後優於靜態稠密執行 | 蒸餾能耗 $E_{\text{distill}}$（HTTP 自動蒸餾耗時 `47.74-59.14 ms`）在純一次性（$N = 1$）、零局部性的隨機詞元流上無法攤銷 | HTTP 閘道器上的盈虧平衡點出現在 $N^* \approx 37\text{-}62$ 次呼叫處（`M3 Ultra` 上蒸餾能耗 `168.8 mJ` 對比每次冷態淨節省 `4.5 mJ`）；嚴格 `N = 1` 的一次性唯一樣本流應直接繞過蒸餾 |
-| **`LIQ-F4`** · *投機分支未命中損耗* | 能力受限的 $K = 4$ `Future-Present` 投機嚴格守恆 `I1` 微焦耳（`rootFinal + spentTotal = root0`），並在分支命中率 $p_{\text{hit}} > 0$ 時加速提交 | 在 $p_{\text{hit}} \to 0$ 的對抗性高熵輸入下，投機分支消耗至多 $4g$ 微焦耳卻無延遲收益，或在 `WorldCommit` 後洩露未擦洗位元組 | 已驗證 `I1` 守恆、`100%` `5,696 B` 清零擦洗，以及第 7 階段線上 `Titans` 快權重坍縮（在 `86.6-106.2 µs` 內將接受率從 `0.00%-0.41% -> 100.00%`，把 `Thor` 的 `measured_j` 降低 `2.62×`、把 `M3 Ultra` 的 `reported_j` 降低 `1.64×`）；在不可壓縮白噪聲流上將 $K \to 0$ 的自適應節流策略保持啟用 |
+| **`LIQ-F3`** · *實時磨核盈虧平衡視野* | 執行時固化（`eCold + eDistill + (N-1)*eMill`）在有限重複呼叫次數 $N^*$ 之後優於靜態稠密執行 | 蒸餾能耗 $E_{\text{distill}}$（HTTP 自動蒸餾耗時 `47.74-59.14 ms`）在純一次性（$N = 1$）、零局部性的隨機詞元流上無法攤銷 | HTTP 閘道器上的盈虧平衡點出現在 $N^* \approx 37\text{-}62$ 次呼叫處；嚴格 `N = 1` 的一次性唯一樣本流應直接繞過蒸餾 |
+| **`LIQ-F4`** · *投機分支未命中損耗* | 能力受限的 $K = 4$ `Future-Present` 投機嚴格守恆 `I1` 微焦耳（`rootFinal + spentTotal = root0`），並在分支命中率 $p_{\text{hit}} > 0$ 時加速提交 | 在 $p_{\text{hit}} \to 0$ 的對抗性高熵輸入下，投機分支消耗至多 $4g$ 微焦耳卻無延遲收益，或在 `WorldCommit` 後洩露未擦洗位元組 | 已驗證 `I1` 守恆、`100%` `5,696 B` 清零擦洗，以及第 7 階段線上 `Titans` 快權重坍縮（在 `86.6-106.2 µs` 內將接受率從 `0.00%-0.41% -> 100.00%`，把 `Thor` 的 `measured_j` 降低 `2.62×`）；在不可壓縮白噪聲流上將 $K \to 0$ 的自適應節流策略保持啟用 |
 | **`LIQ-F5`** · *亞毫秒廣域網物理下限* | `Future-Present` 透過本地因果預執行掩蔽廣域延遲，絕非違背光速傳播上限 $c$ | 任何源自 `> 1,000 km` 之外、無快取且零先驗字首熵的因果觸發訊號，在本地提交前仍須支付物理光纖傳播時間（約 `5 µs/km`） | 在全部遙測資料中均作顯式區分：`1.58-4.61 µs` 度量的是觸發訊號到達後的本地投機提交時間，並與 `45 ms` 遠端雲廣域網 `RTT` 誠實對照 |
 | **`LIQ-F6`** · *外部光互連與 CXL 解耦* | `WAIOS-SLS-ZC1` 零複製瞬移可從 `TCP`/`Thunderbolt` 平滑延伸至 `RDMA`、`CXL.mem` 與光中介層 | 直接 `CXL.mem` 或光學 `RDMA` 硬體一致性引入未快取偵聽停頓，導致本地 `SLS` 繫結延遲偏離 `2.92-5.07 ns` | 實時 `TCP` `WLIQP2P1` 與 `WLIQCLU1` `4` 廠商網格已完成驗證（`4` 節點法定多數耗時 `89.74 ms`）；物理 `CXL 3.0` 交換機與共封裝光中介層基準測試仍是開放的硬體前沿 |
 

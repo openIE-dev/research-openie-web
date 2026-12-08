@@ -10,6 +10,8 @@ complete: true
 
 *改訂 Wave-12、2026年12月2日。対話型ブリッジ：[/liquid-silicon/](/liquid-silicon/)。データおよびコード：[research.openie.dev/data/](/data/) · [Hardware Constellation](/hardware-constellation/)。*
 
+> **2026年12月8日訂正。** 本論文が `Apple M3 Ultra` について示すエネルギー値は、1つのプロセスの CPU エネルギーをオペレーティングシステムが推定したものであり、それ以外は含まない。そのように成り立たない値は撤回と記した。
+
 <div id="abstract" class="anchor-alias" aria-hidden="true"></div>
 
 ## 要旨
@@ -237,7 +239,7 @@ Phase 3 から Phase 9 にわたり、`waios-liquid`（`#![no_std]`、`#![forbid
 | `calm_semilattice_aci_zero_barrier` | `Nat` 上の `calmMax` は結合的・可換・冪等（`ACI`）であり、任意のパケット順序入れ替え/重複下でロックフリー収束を保証する | `[]`（公理 `0` 個） |
 | `rrns_six_moduli_pairwise_coprime_and_range` | `{241, 247, 251, 253, 255, 256}` の全 `15` 対が $\gcd = 1$ を満たす（ダイナミックレンジ `4,145,475,840`） | `[]`（公理 `0` 個） |
 | `bft_four_vendor_quorum_heals_any_single_fault` | `bftQuorum4` は任意の単一不正またはサイレント・データ破損ベンダスロット（`detected_byzantine_slot = 2`）をリトライ `0` 回で修復する | `[propext]`（選択公理 `0`） |
-| `thermodynamic_heterogeneous_router_strictly_dominates_static` | インピーダンス整合 `SLA` ルーティング（`SLA` 要求 `100` 件にわたり `AMD Zen 5` 静的配置の `4.10 J` に対しフリート `2.56 J` = `1.60×` ジュール低減）は任意の単一静的ホストを厳密に上回る | `[]`（公理 `0` 個） |
+| `thermodynamic_heterogeneous_router_strictly_dominates_static` | インピーダンス整合 `SLA` ルーティング（この実行のエネルギー値は撤回）は任意の単一静的ホストを厳密に上回る | `[]`（公理 `0` 個） |
 | `plastic_lora_overlay_i64_headroom_and_rollback_exact` | オンライン `Titans` 整数 `LoRA` オーバレイの最悪ケース・アキュムレータ `68,182,605,824 < i64::MAX`（`> 1.35 × 10^8×` の余裕）および読取り専用ベースシリコンへの厳密な `O(1)` Cinder ロールバック | `[]`（公理 `0` 個） |
 | `disaggregated_prefill_decode_kv_split_exact` & `verilog_rtl_ternary_pe_matches_software_exact` | ベンダ横断の分離型 `WLIQKV01` `Prefill -> Decode` `KV` 分割はモノリシック実行とビット単位で一致し、`5` 段パイプライン `Verilog-2005` `liquid_silicon_pe` は Rust ゴールデン算術と完全に一致する | `[propext]`（選択公理 `0`） |
 | `speculative_draft_verify_lossless_and_latency_dominance` | 逐次デコードに対する可逆な $K = 4$ 投機ドラフト検証のトークン/`KV` 同値性、および `Titans` 適応が受理率を `100%` へと引き上げた後の厳密なレイテンシ優越 | `[]`（公理 `0` 個） |
@@ -277,14 +279,14 @@ Liquid Silicon が `POSIX` ランタイム、ヒープアロケータ、およ�
 
 ### 5.1 マルチホスト・ベンチマーク・テレメトリ（`H1` から `H4` の検証）
 
-| 実証項目および指標 | `Apple M3 Ultra`（`AMU` `reported_j`） | `AMD Zen 5`（`RAPL` `reported_j`） | `NVIDIA Jetson Thor`（`INA238` `measured_j`） | `Qualcomm QCM6490`（`PMIC` `measured_j`） | ベンダ横断 `BLAKE3`（`H_proc = 0`） |
+| 実証項目および指標 | `Apple M3 Ultra`（エネルギー値は撤回） | `AMD Zen 5`（`RAPL` `reported_j`） | `NVIDIA Jetson Thor`（`INA238` `measured_j`） | `Qualcomm QCM6490`（`PMIC` `measured_j`） | ベンダ横断 `BLAKE3`（`H_proc = 0`） |
 |---|---|---|---|---|---|
-| **1 · 未来・現在コミット（`K = 4`, `H3`）** | **`3.85 µs`**（`8.2 µJ/op` `reported_j`） | **`3.45 µs`**（`400 µJ/op` `reported_j`） | **`3.79 µs`**（`225 µJ/op` `measured_j`） | **`4.61 µs`**（コールド比 `21.72×`） | `2b27c5fbaa181c67...`（**4/4 完全一致**） |
-| **対 ローカル逐次応答 / `45 ms` クラウド WAN** | `14.58×`（`17.76×` J）/ **`11,679×`** | `14.79×`（`10.10×` J）/ **`13,055×`** | `23.40×`（`16.80×` J）/ **`11,886×`** | `21.72×`（`13.90×` J）/ **`9,770×`** | `I1` 保存；`3,000` 分岐をゼロ消去 |
-| **2 · 永続5パラダイム・メガカーネル（`H1`）** | **`27.32 µs/pass`**（`100 µJ` `reported_j`） | **`39.38 µs/pass`**（`3.11 mJ` `reported_j`） | **`53.62 µs/pass`**（`2.35 mJ` `measured_j`） | **`71.55×` 高速化** | `8bf11de97ca9332a...`（**4/4 完全一致**） |
-| **対 分断スタック（`JSON` + バリア）** | **`114.74×` 高速** / `123.70×` 低 J | **`81.17×` 高速** / `65.70×` 低 J | **`77.80×` 高速** / **`76.20×` 低 `measured_j`** | **`71.55×` 高速** / **`61.65×` 低 `measured_j`** | `JSON` `0` · syscall `0` · バリア `0` |
-| **`2048` 次元バタフライ 対 密 $O(N^2)$** | `19.6 µs` 対 `2,975 µs`（**`151.55×`**） | `118.8 µs` 対 `1,712 µs`（**`14.40×`**） | `86.9 µs` 対 `5,024 µs`（**`57.80×`**） | `0` ビット整数 Givens 厳密性 | `14.50×-78.85×` 低 J |
-| **3 · 固化済み Liquid Mill Core（`H2`）** | **`25.99 µs`**（**`53.00×`**, `39.68×` J） | **`30.94 µs`**（**`33.14×`**, `33.30×` J） | **`50.70 µs`**（**`47.60×`**, **`42.10×` `measured_j`**） | **`44.06×` 高速化**（**`50.10×` `measured_j`**） | `886f9f5a5814cdd7...`（**4/4 完全一致**） |
+| **1 · 未来・現在コミット（`K = 4`, `H3`）** | **`3.85 µs`** | **`3.45 µs`**（`400 µJ/op` `reported_j`） | **`3.79 µs`**（`225 µJ/op` `measured_j`） | **`4.61 µs`**（コールド比 `21.72×`） | `2b27c5fbaa181c67...`（**4/4 完全一致**） |
+| **対 ローカル逐次応答 / `45 ms` クラウド WAN** | `14.58×` / **`11,679×`** | `14.79×`（`10.10×` J）/ **`13,055×`** | `23.40×`（`16.80×` J）/ **`11,886×`** | `21.72×`（`13.90×` J）/ **`9,770×`** | `I1` 保存；`3,000` 分岐をゼロ消去 |
+| **2 · 永続5パラダイム・メガカーネル（`H1`）** | **`27.32 µs/pass`** | **`39.38 µs/pass`**（`3.11 mJ` `reported_j`） | **`53.62 µs/pass`**（`2.35 mJ` `measured_j`） | **`71.55×` 高速化** | `8bf11de97ca9332a...`（**4/4 完全一致**） |
+| **対 分断スタック（`JSON` + バリア）** | **`114.74×` 高速** | **`81.17×` 高速** / `65.70×` 低 J | **`77.80×` 高速** / **`76.20×` 低 `measured_j`** | **`71.55×` 高速** / **`61.65×` 低 `measured_j`** | `JSON` `0` · syscall `0` · バリア `0` |
+| **`2048` 次元バタフライ 対 密 $O(N^2)$** | `19.6 µs` 対 `2,975 µs`（**`151.55×`**） | `118.8 µs` 対 `1,712 µs`（**`14.40×`**） | `86.9 µs` 対 `5,024 µs`（**`57.80×`**） | `0` ビット整数 Givens 厳密性 | `14.50×` と `55.75×` 低 J（`RAPL`、`INA238`） |
+| **3 · 固化済み Liquid Mill Core（`H2`）** | **`25.99 µs`**（**`53.00×`**） | **`30.94 µs`**（**`33.14×`**, `33.30×` J） | **`50.70 µs`**（**`47.60×`**, **`42.10×` `measured_j`**） | **`44.06×` 高速化**（**`50.10×` `measured_j`**） | `886f9f5a5814cdd7...`（**4/4 完全一致**） |
 | **4 · 6次元 `OFDMA` + `CALM` メッシュ（`H4`）** | 密度 `4.00×` · `200/200` `CALM` | 密度 `4.00×` · `200/200` `CALM` | 密度 `4.00×` · `200/200` `CALM` | 密度 `4.00×` · `200/200` `CALM` | `39ed1afce9cc10b3...`（**4/4 完全一致**） |
 | **5 · 仮想ファウンドリ（`IS-Hyperion-X1`）** | **`1,584 ns`**（`33.6k` 走査 `397 µs`） | **`1,082 ns`**（`33.6k` 走査 `510 µs`） | **`2,796 ns`**（`33.6k` 走査 `803 µs`） | テープアウト **`1,614 ns`** | `8d3cf0aff7c26397...`（**4/4 完全一致**） |
 
@@ -307,7 +309,7 @@ Liquid Silicon が `POSIX` ランタイム、ヒープアロケータ、およ�
 | 段階および HTTP エンドポイント | `X-Liquid-Mode` 応答ヘッダ | `Apple M3 Ultra` エンジン・レイテンシおよび `AMU` `reported_j` | `AMD Zen 5` エンジン・レイテンシおよび `RAPL` `reported_j` | ISA 横断 `X-Liquid-Output-Blake3` |
 |---|---|---|---|---|
 | **1 · `POST /v1/chat/completions`** *（Cold #1）* | `cold_dense_solidify` | `1,328.0 µs` | `966.8 µs` | `cb3dc0a1...`（**完全一致**） |
-| **2 · `POST /v1/chat/completions`** *（自動蒸留 + 反証ゲート）* | `cold_dense_solidify` *（`WSLSZC01` をマウント）* | `47.74 ms`（`168.8 mJ` `reported_j`） | `59.14 ms`（`3.26 J` `reported_j`） | `bd2777a4...`（**完全一致**） |
+| **2 · `POST /v1/chat/completions`** *（自動蒸留 + 反証ゲート）* | `cold_dense_solidify` *（`WSLSZC01` をマウント）* | `47.74 ms`（エネルギー値は撤回） | `59.14 ms`（`3.26 J` `reported_j`） | `bd2777a4...`（**完全一致**） |
 | **3 · `POST /v1/chat/completions`** *（ホット常駐 Mill Core）* | **`solidified_mill_core`** | **`28.38 µs`（`45.63×` 高速）** | **`44.36 µs`（`21.79×` 高速）** | セッションごとの決定的レシート |
 | **4 · `POST /v1/liquid/prefill` + `/v1/chat/completions`** | **`future_present_speculative_commit`** | **`1.58 µs`（`818.06×` 高速）** | **`2.35 µs`（`412.27×` 高速）** | 決定的投機コミット |
 | **5 · `POST /v1/liquid/tapeout`** | `virtual_foundry_tapeout` | `IS-Hyperion-X1-Liquid`（`17,152` `TOPS`） | `IS-Hyperion-X1-Liquid`（`17,152` `TOPS`） | `8d3cf0af...`（**完全一致**） |
@@ -321,8 +323,8 @@ Liquid Silicon が `POSIX` ランタイム、ヒープアロケータ、およ�
 
 | 送信元ノードおよび GPU バックエンド | 宛先ノードおよび GPU バックエンド | 送信元の融合 `WGSL` レイテンシ（対ローカル CPU 高速化倍率） | 宛先の `Metal` レイテンシおよび `AMU` `reported_j` | ベンダ横断 `BLAKE3`（`32,768` 個の `i32`） |
 |---|---|---|---|---|
-| **`AMD Zen 5`（`Radeon 8060S` `RADV Vulkan`）** | `Apple M3 Ultra`（`Metal`） | **`193.50 µs`**（`3.02 µs/vec`、単体 **`33.27×`** / クラスタ **`46.29×`**） | `655.92 µs`（`10.25 µs/vec`、`10.51×`、`276.9 mJ`） | `75c803d6c118a46ff6983589...`（**AMD == Apple**） |
-| **`NVIDIA Jetson Thor`（`Blackwell` `Vulkan 595.78`）** | `Apple M3 Ultra`（`Metal`） | **`702.00 µs`**（`10.97 µs/vec`、対 CPU **`28.44×`**） | `695.88 µs`（`10.87 µs/vec`、`9.72×`、`295.3 mJ`） | `75c803d6c118a46ff6983589...`（**NVIDIA == Apple**） |
+| **`AMD Zen 5`（`Radeon 8060S` `RADV Vulkan`）** | `Apple M3 Ultra`（`Metal`） | **`193.50 µs`**（`3.02 µs/vec`、単体 **`33.27×`** / クラスタ **`46.29×`**） | `655.92 µs`（`10.25 µs/vec`、`10.51×`、エネルギー値は撤回） | `75c803d6c118a46ff6983589...`（**AMD == Apple**） |
+| **`NVIDIA Jetson Thor`（`Blackwell` `Vulkan 595.78`）** | `Apple M3 Ultra`（`Metal`） | **`702.00 µs`**（`10.97 µs/vec`、対 CPU **`28.44×`**） | `695.88 µs`（`10.87 µs/vec`、`9.72×`、エネルギー値は撤回） | `75c803d6c118a46ff6983589...`（**NVIDIA == Apple**） |
 | **`Qualcomm QCM6490`（`Adreno 643` `Turnip Vulkan 1.3`）** | `Apple M3 Ultra`（`Metal`） | `Kryo 670` 比 **`8.66×` の GPU 高速化**（`1.65 W` `PMIC`） | ゼロコピー `WSLSZC01` バインド検証済み（ヒープ `0` B） | `75c803d6c118a46ff6983589...`（**Qualcomm == Apple**） |
 
 <div id="55-seven-substrate-closure-real-gguf-solidification-verilog-2005-cmos-synthesis-online-titans-plasticity-and-disaggregated-qwen3-8b-kv-teleportation" class="anchor-alias" aria-hidden="true"></div>
@@ -332,7 +334,7 @@ Liquid Silicon が `POSIX` ランタイム、ヒープアロケータ、およ�
 Phase 5 および Phase 6 は、4ベンダ・シリコン + ベアメタル `seL4` の検証背骨を **`7` つのビット完全一致実行基盤**および **`18` 個の `Ed25519` 署名済みレシートバンドル**へと拡張する（`Measured`、`Signed Provenance · Self-Checked`）。
 
 1. **実学習済み `LLM` `GGUF` 固化および第6基盤 `WASM32`（`gguf_solidifier.rs`）：** `Qwen3-8B-Q4_K_M.gguf`（`4,794.87 MiB`、`399` テンソル、`blk.35.ffn_up.weight` `[4096, 12288]`）を純粋な整数 `Q24`（浮動小数点演算 `0` 回）でストリーミング処理することで、コールドの `306.04 µs` に対し **`24.95 µs`（`12.26×` 高速）** で実行される `41,568 B` の `WAIOS-SLS-ZC1` Mill Core を蒸留しつつ、`512 / 512` の `RRNS` 破損をリトライ `0` 回で修復した。また `bonsai-1.7b-q1_0.gguf`（`236.80 MiB`、`310` テンソル）はコールドの `1,098.24 µs` に対し **`24.12 µs`（`45.52×` 高速）** へと固化した。スタンドアロンの `wasm32-wasip1` カプセルを `wasmtime` 内部で実行すると `c8a89b2d3cca8f9a8443b04e804b43c0ec0637c05a4945791f7f5864a0252966` が出力され、ソフトウェア/ファームウェア `6 / 6` 基盤でのビット完全一致が確認された。
-2. **第7のビット完全一致基盤：ゲートレベル `Verilog-2005` `CMOS` 合成（`rtl_tapeout.rs`, `liquid_rtl_yosys_tapeout.json`）：** `waios liquid-rtl-tapeout` は、固化済みの3値行列と `4` 段の厳密ピタゴラス Givens バタフライ回転を、乗算器フリー（`DSP48` `0` 個 / `FP16` `0` 個）の `15,833 B` パイプライン化ハードウェア・モジュール `liquid_silicon_pe`（パイプライン・レイテンシ `5` サイクル、開始間隔 `II = 1`、`RTL` `BLAKE3` `c7829ef8bbf164a8...`）へと直接降下させる。`32` 本のテストベンチ・ベクトルにわたる **`Icarus Verilog`** のサイクル精度シミュレーションは、Rust ゴールデン・ダイジェスト `b46fa3c15ffebac5832d2f3875f063dd5d369162a4247bfb6199d0e2473585d1` に対して **出力 `512 / 512` レーンのビット完全一致**を検証し、**`Yosys`（`synth`）** は同設計を **`81,431` 個の `CMOS` 論理セル**、**`2,011` 個の `DFF` フリップフロップ**、および **`84,622` ワイヤビット**へとマッピングした（`Apple AMU` `reported_j` で `2,433 µJ`）。
+2. **第7のビット完全一致基盤：ゲートレベル `Verilog-2005` `CMOS` 合成（`rtl_tapeout.rs`, `liquid_rtl_yosys_tapeout.json`）：** `waios liquid-rtl-tapeout` は、固化済みの3値行列と `4` 段の厳密ピタゴラス Givens バタフライ回転を、乗算器フリー（`DSP48` `0` 個 / `FP16` `0` 個）の `15,833 B` パイプライン化ハードウェア・モジュール `liquid_silicon_pe`（パイプライン・レイテンシ `5` サイクル、開始間隔 `II = 1`、`RTL` `BLAKE3` `c7829ef8bbf164a8...`）へと直接降下させる。`32` 本のテストベンチ・ベクトルにわたる **`Icarus Verilog`** のサイクル精度シミュレーションは、Rust ゴールデン・ダイジェスト `b46fa3c15ffebac5832d2f3875f063dd5d369162a4247bfb6199d0e2473585d1` に対して **出力 `512 / 512` レーンのビット完全一致**を検証し、**`Yosys`（`synth`）** は同設計を **`81,431` 個の `CMOS` 論理セル**、**`2,011` 個の `DFF` フリップフロップ**、および **`84,622` ワイヤビット**へとマッピングした（エネルギー値は撤回）。
 3. **オンライン `Titans` ゼロ再コンパイル Mill Core 可塑性（`plasticity.rs`）：** 書込み可能な共有メモリ権限を付与したり凍結済み Mill Core を再コンパイルしたりすることなくテスト時の継続適応を支援するため、`#![no_std]` の `PlasticMillCoreOverlay` は読取り専用（`seL4` の `perms = "r"`）ベース・エクステントの上に有界なランク $R$ の整数 `LoRA` 高速重み差分をマウントする。
 
 $$
@@ -344,8 +346,8 @@ $$
 
 | 分離型 `Qwen3-8B` `KV` 経路（`133,473 B` `WLIQKV01`） | Prefill ホスト（`Apple M3 Ultra` 上の `16` トークン） | リモート Decode スループット（`8` トークン） | Decode ハードウェア・テレメトリ（直交区分、非合算） | ベンダ横断 `KV` およびトークン `BLAKE3` |
 |---|---|---|---|---|
-| **`Apple M3 Ultra` $\to$ `AMD Zen 5`**（`x86_64-linux`） | `2,106.6 µs`（`314 µJ` `AMU` `reported_j`） | **`169.2 µs/tok`（`5,910 tok/s`）** | `710.8 mJ`（`710,763 µJ`）`Linux RAPL` `reported_j` | `3e59fcdab5a466a8...`（**完全一致**） |
-| **`Apple M3 Ultra` $\to$ `Qualcomm QCM6490`**（`2.89 W` エッジ） | `2,060.3 µs`（`524 µJ` `AMU` `reported_j`） | **`713.3 µs/tok`（`1,402 tok/s`）** | **`22.4 mJ`（`22,392 µJ`）`qcom_pmic` `measured_j`**（**Decode J が `31.74×` 低減**） | `3e59fcdab5a466a8...`（**完全一致**） |
+| **`Apple M3 Ultra` $\to$ `AMD Zen 5`**（`x86_64-linux`） | `2,106.6 µs`（エネルギー値は撤回） | **`169.2 µs/tok`（`5,910 tok/s`）** | `710.8 mJ`（`710,763 µJ`）`Linux RAPL` `reported_j` | `3e59fcdab5a466a8...`（**完全一致**） |
+| **`Apple M3 Ultra` $\to$ `Qualcomm QCM6490`**（`2.89 W` エッジ） | `2,060.3 µs`（エネルギー値は撤回） | **`713.3 µs/tok`（`1,402 tok/s`）** | **`22.4 mJ`（`22,392 µJ`）`qcom_pmic` `measured_j`**（**Decode J が `31.74×` 低減**） | `3e59fcdab5a466a8...`（**完全一致**） |
 
 <div id="56-phase-7-nine-target-closure-skywater-130-nm-wafer-gdsii-sign-off-drc--0-lvs--0-dual-vendor-fpga-bitstreams-exhaustive-232-smt-proof-and-adaptive-speculative-multi-token-collapse" class="anchor-alias" aria-hidden="true"></div>
 
@@ -366,7 +368,7 @@ Phase 7（`asic_fpga_tapeout.rs`、`speculative_decode.rs`、および `liquid_e
 | **デュアルベンダ `FPGA` ビットストリーム**（`DSP` ブロック `0` 個） | `Artix-7` `3.83 MB` `.bit`（`793` `LUT`, `DSP48E1` `0` 個）および `iCE40HX8K` `135 KB` `.bin`（`768` `LUT4`, `SB_MAC16` `0` 個） | **`177.71 MHz`**（`Artix-7`）および **`133.51 MHz`**（`iCE40HX8K`）配線後 $F_{\max}$ | `unmetered` 静的ビットストリーム合成（ハード乗算器 `0` 個） | `db49711f...`（`.bit`）および `1945a1dc...`（`.bin`）, `fdf3f0da...`（`64/64` `iverilog`） |
 | **網羅的 $2^{32}$ `SMT` + `eqy` ゲート・サインオフ** | `4,294,967,296` 入力（`Bitwuzla 0.11` + `Z3` + `Boolector` + `eqy`） | 未証明状態 `0` 件；`1` トリットおよび `1` ゲート変異を反証（`.vcd`） | **`5.582 J` `measured_j`**（`Jetson Thor` 上の `TI INA238` シャント） | `9455d0efa93b9a03...`（`Ed25519` Thor レシート） |
 | **適応的投機圧縮（`NVIDIA Jetson Thor`）** | `8` 層（`K = 4`, `64` トークン）：`106.2 µs` の `Titans` 適応が **`63`（`0.00%`）$\to$ `13` ラウンド（受理率 `100.00%`）** へ圧縮 | `2,050.3` $\to$ **`740.4 µs/tok`（`2.76×` 高速）** | `5.672 J` $\to$ **`2.160 J` `measured_j`（`TI INA238`, `2.62×` 低 J）** | `df189ef48414477f...`（**`AMD Zen 5` とビット完全一致**） |
-| **適応的投機圧縮（`Apple M3 Ultra`）** | `Qwen3-8B-Q4_K_M.gguf`（固化済み `8` 層, `K = 4`, `64` トークン）：`86.6 µs` の `Titans` 適応が **`62`（`0.41%`）$\to$ `13` ラウンド（受理率 `100.00%`）** へ圧縮 | `778.4` $\to$ **`305.2 µs/tok`（`2.55×` 高速）** | `126.6 mJ` $\to$ **`77.2 mJ` `reported_j`（`AppleAmuCounter`, `1.64×` 低 J）** | `56ad662bf5232258...`（トークン）および `8a556f72...`（`KV`） |
+| **適応的投機圧縮（`Apple M3 Ultra`）** | `Qwen3-8B-Q4_K_M.gguf`（固化済み `8` 層, `K = 4`, `64` トークン）：`86.6 µs` の `Titans` 適応が **`62`（`0.41%`）$\to$ `13` ラウンド（受理率 `100.00%`）** へ圧縮 | `778.4` $\to$ **`305.2 µs/tok`（`2.55×` 高速）** | エネルギー値は撤回 | `56ad662bf5232258...`（トークン）および `8a556f72...`（`KV`） |
 
 <div id="57-phases-8-and-9-closure-46918-mosfet-post-layout-spef-ngspice-47-analog-sign-off-bonsai-17b-cegis-compiler-12th-qcm6490-htp-substrate-5-vendor-bft-quorum-and-264-wasm-miter-equivalence" class="anchor-alias" aria-hidden="true"></div>
 
@@ -416,8 +418,8 @@ Phase 7（`asic_fpga_tapeout.rs`、`speculative_decode.rs`、および `liquid_e
 |---|---|---|---|
 | **`LIQ-F1`** · *5ベンダ GPU/CPU/ASIC ビット同一性* | 融合 `WGSL` `T-MAC + 9層ピタゴラス・バタフライ`、`SIMD-LUT4` Mill Core、およびポストレイアウト・シリコンは、`Apple`、`AMD`、`NVIDIA`、`Qualcomm`、`Intel`、`seL4`、`SynSense Xylo`、および `SkyWater 130 nm` にわたって `H_proc = 0` を満たす | 準拠するいずれかの GPU/CPU/NPU またはポストレイアウト・アナログサンプルが、正準入力に対して `75c803d6...`、`c8a89b2d...`、または `498eb273...` から乖離する `BLAKE3` ダイジェストを生成すること | 物理 `5 / 5` ベンダ（`resolve_bft_quorum_5` が `2` つの同時ビザンチン故障を修復）+ `QCM6490 HTP V68`（`50,201 tok/s`）+ `46,918` MOSFET 上の `ngspice 47` `KLU` アナログサンプル `256 / 256` 個で完全一致（`0` ビットのドリフト）；融合 `SRAM` シェーダを SM あたり `48-64 KB`（`N > 4096`）を超えてスケールさせるにはマルチパス・タイル化ステージングが必要 |
 | **`LIQ-F2`** · *非構造化密演算の境界* | Liquid Silicon は同一の密な $O(N^2)$ `BF16` 回路を `TCP` 越しに実行してモノリシック `ASIC` Tensor Core に勝つとは決して主張しない | バタフライ/サブビット近似がタスク許容誤差に違反する高バッチかつ非圧縮・高ランクの密 $O(N^2)$ 浮動小数点行列乗算を要するあらゆるワークロード | 率直に境界を画定：精度損失なしに作用素を `SIMD-LUT4`、構造化バタフライ、または連想想起へ圧縮できない場合には、ネイティブの `Ring R8` `FP32`/`BF16` Tensor Core またはローカル `FPU` が必要となる（[`/papers/numeric-regime-reconciliation/`](/papers/numeric-regime-reconciliation/)） |
-| **`LIQ-F3`** · *ライブ Mill-Core 損益分岐ホライズン* | 実行時固化（`eCold + eDistill + (N-1)*eMill`）は有限の反復回数 $N^*$ 以降に静的な密実行を上回る | 蒸留エネルギー $E_{\text{distill}}$（HTTP 自動蒸留 `47.74-59.14 ms`）が、純粋に1回限り（$N = 1$）の局所性ゼロなランダム・トークンストリーム上で償却できないこと | HTTP ゲートウェイ上の損益分岐点は $N^* \approx 37\text{-}62$ 回の呼び出しで到達する（`M3 Ultra` における蒸留 `168.8 mJ` 対コールド差分 `4.5 mJ`）；厳密に `N = 1` の固有ストリームは蒸留をバイパスすべきである |
-| **`LIQ-F4`** · *投機分岐ミス時の浪費* | ケイパビリティ有界な $K = 4$ `Future-Present` 投機は `I1` マイクロジュールを保存し（`rootFinal + spentTotal = root0`）、分岐ヒット率 $p_{\text{hit}} > 0$ のときコミットを加速する | $p_{\text{hit}} \to 0$ となる敵対的な高エントロピー入力のもとで、投機分岐がレイテンシ利得なしに最大 $4g$ マイクロジュールを消費するか、`WorldCommit` 後に未消去バイトを漏洩させること | `I1` 保存、`5,696 B` の `100%` ゼロ消去、および Phase 7 オンライン `Titans` 高速重み圧縮（`86.6-106.2 µs` で受理率 `0.00%-0.41% -> 100.00%` へ向上し、`Thor` の `measured_j` を `2.62×`、`M3 Ultra` の `reported_j` を `1.64×` 低減）を検証済み；非圧縮白色雑音ストリーム上での適応的 $K \to 0$ スロットリングは引き続き有効である |
+| **`LIQ-F3`** · *ライブ Mill-Core 損益分岐ホライズン* | 実行時固化（`eCold + eDistill + (N-1)*eMill`）は有限の反復回数 $N^*$ 以降に静的な密実行を上回る | 蒸留エネルギー $E_{\text{distill}}$（HTTP 自動蒸留 `47.74-59.14 ms`）が、純粋に1回限り（$N = 1$）の局所性ゼロなランダム・トークンストリーム上で償却できないこと | HTTP ゲートウェイ上の損益分岐点は $N^* \approx 37\text{-}62$ 回の呼び出しで到達する；厳密に `N = 1` の固有ストリームは蒸留をバイパスすべきである |
+| **`LIQ-F4`** · *投機分岐ミス時の浪費* | ケイパビリティ有界な $K = 4$ `Future-Present` 投機は `I1` マイクロジュールを保存し（`rootFinal + spentTotal = root0`）、分岐ヒット率 $p_{\text{hit}} > 0$ のときコミットを加速する | $p_{\text{hit}} \to 0$ となる敵対的な高エントロピー入力のもとで、投機分岐がレイテンシ利得なしに最大 $4g$ マイクロジュールを消費するか、`WorldCommit` 後に未消去バイトを漏洩させること | `I1` 保存、`5,696 B` の `100%` ゼロ消去、および Phase 7 オンライン `Titans` 高速重み圧縮（`86.6-106.2 µs` で受理率 `0.00%-0.41% -> 100.00%` へ向上し、`Thor` の `measured_j` を `2.62×` 低減）を検証済み；非圧縮白色雑音ストリーム上での適応的 $K \to 0$ スロットリングは引き続き有効である |
 | **`LIQ-F5`** · *サブミリ秒 WAN の物理下限* | `Future-Present` は光速伝搬 $c$ に違反するのではなく、ローカルでの因果的事前実行によって広域レイテンシを隠蔽する | 事前プレフィックス・エントロピーがゼロのまま `> 1,000 km` 遠方で発生した未キャッシュの因果トリガは、ローカルコミット前に物理的な光ファイバ伝搬（約 `5 µs/km`）を支払わなければならないこと | 全テレメトリで明示的に分離：`1.58-4.61 µs` はトリガ到着後のローカル投機コミットを測定した値であり、`45 ms` の遠隔クラウド WAN `RTT` と誠実に対比されている |
 | **`LIQ-F6`** · *外部光および CXL 分離* | `WAIOS-SLS-ZC1` ゼロコピー・テレポーテーションは `TCP`/`Thunderbolt` から `RDMA`、`CXL.mem`、および光インターポーザへとクリーンに拡張される | 直接的な `CXL.mem` または光 `RDMA` のハードウェア・コヒーレンスが非キャッシュ・スヌープ・ストールを引き起こし、`2.92-5.07 ns` のローカル `SLS` バインド・レイテンシを劣化させること | ライブ `TCP` の `WLIQP2P1` および `WLIQCLU1` `4` ベンダ・メッシュを検証済み（`4` ノード・クォーラム `89.74 ms`）；物理 `CXL 3.0` スイッチおよびコパッケージド光インターポーザのベンチマークは未解決のハードウェア・フロンティアである |
 

@@ -13,6 +13,8 @@ board_metered: false
 
 *{{revision}}. Interactive bridge: [/hardware-constellation/](/hardware-constellation/). Data and code: [research.openie.dev/data/](/data/) · [Instruction-Set-Agnostic Computing](/papers/isa-agnostic-computing/).*
 
+> **Corrected on 8 December 2026.** An energy figure this paper gives for `Apple M3 Ultra` is the operating system's estimate of the CPU energy of one process, and covers nothing else. Figures that do not stand as that are marked withdrawn.
+
 ## Abstract
 
 Systems and machine-learning engineering frequently split into two opposing numerical dogmas. *Pro-float dogma* treats unpinned 16-bit and 32-bit floating-point libraries as universal defaults even when memory-bandwidth-bound single-stream inference stalls on dynamic random-access memory (`DRAM`) transfers or when non-associative parallel reductions silently diverge across vendors and corrupt multi-scale energy ledgers. Conversely, *anti-float dogma* extrapolates from cross-vendor reduction drift to the false claim that Institute of Electrical and Electronics Engineers Standard 754 (`IEEE-754`) `binary32` (`f32`) and `binary64` (`f64`) arithmetic is intrinsically non-deterministic or obsolete relative to fixed-point integers and radix-3 ternary lookup tables.
@@ -110,8 +112,8 @@ Compressing a `256 × 1024` projection into `0.461 BPW` `Block64-QAT` `JouleBit-
 |---|---|---|---|---|
 | **`NVIDIA Jetson Thor`** (`1 MB` L2-cache/core, `TI INA238` **`measured_j`**) | **`Batch = 1`** | **`53.67 µs` · `1,677.4 µJ`** | `65.69 µs` · `1,978.4 µJ` | **`LUT6` wins (`1.22×` speed, `1.18×` lower `measured_j`)** — `1.05 MB` `f32` spills `1 MB` L2-cache |
 | **`NVIDIA Jetson Thor`** (`TI INA238` **`measured_j`**) | **`Batch = 64`** | `53.13 µs/tok` · `1,430.7 µJ` | **`32.00 µs/tok` · `874.5 µJ`** | **`f32` `FPU` wins (`1.66×` speed, `1.64×` lower `measured_j`)** — weights amortized `64×` |
-| **`Apple M3 Ultra`** (`32 MB` P-core L2-cache + `192 MB` `SLC`, `XNU AMU` `reported_j`) | **`Batch = 1`** *(L2-hot)* | `46.62 µs` · `206.1 µJ` | **`30.10 µs` · `189.5 µJ`** | **`f32` `FPU` wins (`1.55×` speed, `1.09×` lower `reported_j`)** — `1.05 MB` fits inside `32 MB` L2-cache |
-| **`Apple M3 Ultra`** (`XNU AMU` `reported_j`) | **`Batch = 64`** | `45.79 µs/tok` · `168.7 µJ` | **`17.79 µs/tok` · `100.9 µJ`** | **`f32` `FPU` wins (`2.57×` speed, `1.67×` lower `reported_j`)** — vertical `NEON` `FPU` saturation |
+| **`Apple M3 Ultra`** (`32 MB` P-core L2-cache + `192 MB` `SLC`, `XNU AMU` `reported_j`) | **`Batch = 1`** *(L2-hot)* | `46.62 µs` · energy withdrawn | **`30.10 µs`** · energy withdrawn | **`f32` `FPU` wins (`1.55×` speed)** — `1.05 MB` fits inside `32 MB` L2-cache |
+| **`Apple M3 Ultra`** (`XNU AMU` `reported_j`) | **`Batch = 64`** | `45.79 µs/tok` · energy withdrawn | **`17.79 µs/tok`** · energy withdrawn | **`f32` `FPU` wins (`2.57×` speed)** — vertical `NEON` `FPU` saturation |
 | **`AMD Zen 5`** (`1 MB` L2-cache + `32 MB` L3-cache, `Linux RAPL` `reported_j`) | **`Batch = 1`** *(L3-hot)* | `85.42 µs` · `9,049.4 µJ` | **`45.19 µs` · `4,501.1 µJ`** | **`f32` `FPU` wins (`1.89×` speed, `2.01×` lower `reported_j`)** — `512b` `FPU` vs. scalar gather |
 | **`AMD Zen 5`** (`Linux RAPL` `reported_j`) | **`Batch = 64`** | `85.09 µs/tok` · `8,490.5 µJ` | **`17.91 µs/tok` · `1,825.9 µJ`** | **`f32` `FPU` wins (`4.75×` speed, `4.65×` lower `reported_j`)** — compute-bound `FPU` dominance |
 

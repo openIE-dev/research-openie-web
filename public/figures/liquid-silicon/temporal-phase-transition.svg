@@ -103,7 +103,7 @@
   <rect x="346" y="522" width="272" height="148" rx="10" fill="#0b192c" stroke="#34d399" stroke-width="1.5"/>
   <text x="482" y="546" fill="#6ee7b7" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="800" text-anchor="middle">Lever 3: Liquid Mill Cores</text>
   <text x="482" y="568" fill="#f8fafc" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" text-anchor="middle">Cold trace -&gt; Falsifier gate</text>
-  <text x="482" y="588" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" font-weight="700" text-anchor="middle">M3 Ultra: 53.0x speed / 39.7x J</text>
+  <text x="482" y="588" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" font-weight="700" text-anchor="middle">M3 Ultra: 53.0x speed</text>
   <text x="482" y="608" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" font-weight="700" text-anchor="middle">Thor INA238: 47.6x / 42.1x J</text>
   <text x="482" y="628" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" text-anchor="middle">QCM6490: 44.06x / 50.10x J</text>
   <text x="482" y="648" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" text-anchor="middle">Taalas speed + live fluidity</text>

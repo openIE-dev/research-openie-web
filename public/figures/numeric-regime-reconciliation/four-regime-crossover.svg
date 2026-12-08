@@ -53,22 +53,20 @@
   <text x="56" y="325" fill="#e2e8f0" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">M3 Ultra (32MB L2 · B=1)</text>
   <text x="56" y="344" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="9.8">AMU reported_j · L2-hot</text>
   <text x="236" y="327" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">46.62 µs</text>
-  <text x="236" y="344" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10">206.1 µJ</text>
+  <text x="236" y="344" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10">energy withdrawn</text>
   <text x="368" y="327" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" font-weight="700">30.10 µs</text>
-  <text x="368" y="344" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10" font-weight="700">189.5 µJ</text>
+  <text x="368" y="344" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10" font-weight="700">energy withdrawn</text>
   <text x="500" y="327" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" font-weight="800">f32 1.55x</text>
-  <text x="500" y="344" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10">1.09x J win</text>
 
   <!-- Row 4: M3U B=64 -->
   <rect x="46" y="364" width="560" height="54" rx="8" fill="#131e33" stroke="#334155" stroke-width="1"/>
   <text x="56" y="385" fill="#e2e8f0" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">M3 Ultra (AMU · B=64)</text>
   <text x="56" y="404" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="9.8">reported_j · NEON [f32;8]</text>
   <text x="236" y="387" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">45.79 µs</text>
-  <text x="236" y="404" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10">168.7 µJ</text>
+  <text x="236" y="404" fill="#cbd5e1" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10">energy withdrawn</text>
   <text x="368" y="387" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" font-weight="700">17.79 µs</text>
-  <text x="368" y="404" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10" font-weight="700">100.9 µJ</text>
+  <text x="368" y="404" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10" font-weight="700">energy withdrawn</text>
   <text x="500" y="387" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5" font-weight="800">f32 2.57x</text>
-  <text x="500" y="404" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10" font-weight="700">1.67x J win</text>
 
   <!-- Row 5: Zen 5 B=1 -->
   <rect x="46" y="424" width="560" height="54" rx="8" fill="#131e33" stroke="#334155" stroke-width="1"/>

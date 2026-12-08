@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1240" height="800" viewBox="0 0 1240 800" role="img" aria-labelledby="sls2-t sls2-d">
   <title id="sls2-t">Quad-Stack Capability Architecture and Cinder Energy Containment vs Ambient Agent OSes</title>
-  <desc id="sls2-d">Two-panel figure. Left panel shows the four-layer Quad-Stack uniting Layer-0 seL4 Microkit 2.1.0 Untyped/IOMMU/CDT zero-scrub isolation, Layer-1 JouleOS sub-50k LoC capability kernel (+0 Ring-0 LoC), Layer-2 waiOS 0.461 BPW SIMD-LUT4 inside a 1 MiB protection domain, and Layer-3 JouleDB JOUARENA + 4,352-bit Kulisch Merkle ledgers. Right panel shows measured hardware energy and latency savings across 128 intents against AIOS-style 24-step per-utterance LLM scheduling: 17.09x lower TI INA238 measured_j on Jetson Thor (9.466 J to 0.554 J), 15.47x lower XNU AMU reported_j on Apple M3 Ultra, and 8.90x lower Linux RAPL reported_j on AMD Zen 5, halting runaway loops at step 25/25.</desc>
+  <desc id="sls2-d">Two-panel figure. Left panel shows the four-layer Quad-Stack uniting Layer-0 seL4 Microkit 2.1.0 Untyped/IOMMU/CDT zero-scrub isolation, Layer-1 JouleOS sub-50k LoC capability kernel (+0 Ring-0 LoC), Layer-2 waiOS 0.461 BPW SIMD-LUT4 inside a 1 MiB protection domain, and Layer-3 JouleDB JOUARENA + 4,352-bit Kulisch Merkle ledgers. Right panel shows measured hardware energy and latency savings across 128 intents against AIOS-style 24-step per-utterance LLM scheduling: 17.09x lower TI INA238 measured_j on Jetson Thor (9.466 J to 0.554 J), 15.47x lower XNU AMU reported_j (its process's CPU energy) on Apple M3 Ultra, and 8.90x lower Linux RAPL reported_j on AMD Zen 5, halting runaway loops at step 25/25.</desc>
   <defs>
     <linearGradient id="bg-sls2" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#040814"/>
@@ -49,7 +49,7 @@
   <text x="64" y="644" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">• VT-d / SMMUv3 IommuSkyTensorTable (bdf, pasid): RO + OOB DMA blocked</text>
   <text x="64" y="666" fill="#e2e8f0" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8">• Kernel-badged IPC: unbadged 0xDEAD spoofed invocations rejected</text>
   <text x="64" y="688" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.8" font-weight="700">• CDT Revoke Zero-Scrub: 74,816 / 74,816 B verified 0x00 &amp; coalesced</text>
-  <text x="64" y="714" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">PD Telemetry: 79.8 µJ/call (M3U AMU) · 659.2 µJ/call (Thor INA238)</text>
+  <text x="64" y="714" fill="#fde68a" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.5">PD Telemetry: 659.2 µJ/call (Thor INA238) · M3U energy withdrawn</text>
   <text x="64" y="734" fill="#94a3b8" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="10.4">873.7 µJ/call (Zen 5 RAPL) across 1,000 hardware-isolated PD calls</text>
 
   <!-- RIGHT PANEL: Contained Cascade vs AIOS / YOLO -->
@@ -69,7 +69,7 @@
 
   <!-- M3 Ultra reported_j -->
   <rect x="654" y="328" width="540" height="162" rx="10" fill="#102038" stroke="#22d3ee" stroke-width="1.4"/>
-  <text x="672" y="354" fill="#7dd3fc" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="800">2 · Apple M3 Ultra — On-Die XNU AMU Counter (reported_j)</text>
+  <text x="672" y="354" fill="#7dd3fc" font-family="Inter, 'DejaVu Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="800">2 · Apple M3 Ultra — XNU AMU, its process's CPU energy (reported_j)</text>
   <text x="672" y="380" fill="#fda4af" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11">AIOS Per-Call LLM:   248.65 ms  |  1.244 J reported_j</text>
   <rect x="672" y="388" width="470" height="14" rx="3" fill="#fb7185"/>
   <text x="672" y="420" fill="#6ee7b7" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, monospace" font-size="11" font-weight="700">Quad-Stack Cascade:   15.84 ms  |  0.080 J reported_j</text>

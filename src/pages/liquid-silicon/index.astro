@@ -70,10 +70,10 @@ const QUORUM_NODES = [
     meterClass: 'reported_j',
     meterName: 'XNU task_power_info (AMU)',
     slsBind: '2.92 ns (31,532× vs 91.98 µs)',
-    megakernel: '27.32 µs/pass (114.74× · 100 µJ reported_j)',
+    megakernel: '27.32 µs/pass (114.74× · energy withdrawn)',
     millCore: '25.99 µs (53.00× · Qwen3-8B GGUF 24.95 µs = 12.26×)',
     gpuWgsl: '655.9 µs batch=64 · 17.4 ms .wasm 2⁶⁴ QF_BV Trojan refutation',
-    specCommit: 'Titans K=4 Qwen3-8B: 2.55× faster · 1.64× lower reported_j',
+    specCommit: 'Titans K=4 Qwen3-8B: 2.55× faster · energy withdrawn',
     tapeout: '46,918-MOSFET ngspice-47 sign-off (498eb273… · 43 pJ/vec)',
   },
   {
@@ -172,7 +172,7 @@ const QUORUM_NODES = [
     vendor: '9 · Verilog-2005 CMOS PE',
     arch: 'liquid_silicon_pe · Icarus Verilog + Yosys Synthesis',
     meterClass: 'reported_j',
-    meterName: '2,433 µJ synthesis (Apple AMU) · 0 DSP48 / 0 FP16',
+    meterName: 'Synthesis energy withdrawn · 0 DSP48 / 0 FP16',
     slsBind: '15,833 B multiplier-free RTL (BLAKE3 c7829ef8bbf164a8…)',
     megakernel: '5-cycle pipeline latency · Initiation Interval II = 1',
     millCore: '32 vectors · 512 / 512 output lanes bit-exact (b46fa3c15ffebac5…)',
@@ -260,7 +260,7 @@ const LEAN_THEOREMS = [
   [
     '08 · thermodynamic_heterogeneous_router_strictly_dominates_static',
     '0 axioms []',
-    'Demonstrates SLA-aware heterogeneous routing strictly lowers fleet microjoules vs. any single static host (2.56 J vs 4.10 J = 1.60×).',
+    'Demonstrates SLA-aware heterogeneous routing strictly lowers fleet microjoules vs. any single static host (the run’s energy figures withdrawn).',
   ],
   [
     '09 · plastic_lora_overlay_i64_headroom_and_rollback_exact',
@@ -780,7 +780,7 @@ const ld = {
               <span class="font-mono text-[10.5px] text-brand-gray">M3 Ultra AMU · Zen 5 RAPL</span>
             </div>
             <div id="ls-env-desktop" class="font-display text-2xl font-bold text-brand-white mb-1">
-              100 µJ (AMU) · 3.11 mJ (RAPL)
+              withdrawn (AMU) · 3.11 mJ (RAPL)
             </div>
             <p class="font-body text-xs text-brand-slate leading-relaxed m-0">
               On-chip energy counters (never summed with shunt rails): <code class="text-brand-light">27.32 µs</code> on M3 Ultra (<code class="text-brand-cyan">1,584 ns</code> tape-out) and <code class="text-brand-light">39.38 µs</code> on Zen 5 (<code class="text-brand-cyan">1,082 ns</code> tape-out).
@@ -1627,7 +1627,7 @@ const ld = {
           </div>
 
           <p class="font-body text-sm sm:text-base text-brand-light leading-relaxed m-0 max-w-4xl">
-            Solidified ternary projection matrices plus 4-stage exact Pythagorean Givens-Butterfly rotations lower directly into a <strong class="text-brand-white">5-cycle pipelined (<code class="text-brand-cyan">II = 1</code>) hardware module</strong> with zero hardware multipliers. Cycle-accurate <code class="text-brand-cyan">Icarus Verilog</code> (<code class="text-brand-light">iverilog + vvp</code>) matches the Rust golden reference across all <strong class="text-emerald-300">512 / 512 output lanes</strong>, and <code class="text-brand-cyan">Yosys</code> synthesizes a pure logic-gate CMOS netlist in <code class="text-brand-amber">2,433 µJ</code> (<code class="text-brand-cyan">Apple AMU reported_j</code>).
+            Solidified ternary projection matrices plus 4-stage exact Pythagorean Givens-Butterfly rotations lower directly into a <strong class="text-brand-white">5-cycle pipelined (<code class="text-brand-cyan">II = 1</code>) hardware module</strong> with zero hardware multipliers. Cycle-accurate <code class="text-brand-cyan">Icarus Verilog</code> (<code class="text-brand-light">iverilog + vvp</code>) matches the Rust golden reference across all <strong class="text-emerald-300">512 / 512 output lanes</strong>, and <code class="text-brand-cyan">Yosys</code> synthesizes a pure logic-gate CMOS netlist (its energy withdrawn).
           </p>
 
           <!-- 5-Stage II=1 Pipeline Strip -->
@@ -1672,7 +1672,7 @@ const ld = {
             </div>
             <div>
               <div class="text-brand-gray uppercase text-[10.5px] mb-1">Synthesis Energy (AMU)</div>
-              <div class="text-brand-cyan font-bold text-sm">2,433 µJ (reported_j)</div>
+              <div class="text-brand-cyan font-bold text-sm">Withdrawn</div>
               <div class="text-brand-slate text-[11px] mt-0.5">waios liquid-rtl-tapeout</div>
             </div>
           </div>
@@ -1713,7 +1713,7 @@ const ld = {
                 Stage A &middot; Apple M3 Ultra Prefill
               </div>
               <div id="ls-kv-prefill" class="font-display text-2xl font-bold text-brand-white mb-1">
-                2.06 ms &middot; 524 µJ
+                2.06 ms &middot; energy withdrawn
               </div>
               <p class="font-body text-xs text-brand-slate leading-relaxed m-0">
                 Solidifies 4 <code class="text-brand-light">Qwen3-8B-Q4_K_M</code> layers in pure integer <code class="text-brand-cyan">Q24</code> (<code class="text-brand-light">0</code> floats) and runs 16-token prefill (<code class="text-brand-cyan">AppleAmuCounter reported_j</code>).
@@ -2191,12 +2191,11 @@ const ld = {
         var bridgePenalty = bridge === 1 ? 1.0 : bridge === 2 ? 1.08 : bridge === 3 ? 1.35 : bridge === 4 ? 4.2 : 12.0;
         var thorMj = (2.35 * scale).toFixed(2);
         var thorUs = (53.6 * scale * bridgePenalty).toFixed(1);
-        var amuUj = Math.round(100 * scale);
         var raplMj = (3.11 * scale).toFixed(2);
         var qcmUs = (63.5 * scale * bridgePenalty).toFixed(1);
 
         document.getElementById('ls-env-thor').textContent = thorMj + ' mJ / pass · ' + thorUs + ' µs';
-        document.getElementById('ls-env-desktop').textContent = amuUj + ' µJ (AMU) · ' + raplMj + ' mJ (RAPL)';
+        document.getElementById('ls-env-desktop').textContent = 'withdrawn (AMU) · ' + raplMj + ' mJ (RAPL)';
         document.getElementById('ls-env-edge').textContent = qcmUs + ' µs @ 1.65 W · 1,614 ns seal';
 
         var warnEl = document.getElementById('ls-bridge-warning');
@@ -2469,8 +2468,8 @@ const ld = {
             if (speedVal) speedVal.textContent = '2.55× Faster Wall Time';
             if (speedDesc) speedDesc.textContent = 'Solidified Qwen3-8B multi-token speculative collapse on Apple M3 Ultra.';
             if (enLbl) enLbl.textContent = 'On-Chip Counter · reported_j';
-            if (enVal) enVal.textContent = '1.64× Lower AMU reported_j';
-            if (enDesc) enDesc.textContent = 'Apple M3 Ultra XNU AMU counter reported_j (kept strictly orthogonal to Jetson Thor INA238 measured_j).';
+            if (enVal) enVal.textContent = 'Energy withdrawn';
+            if (enDesc) enDesc.textContent = 'The Apple M3 Ultra energy figure for this run is withdrawn.';
           } else {
             if (adaptVal) adaptVal.textContent = '106.2 µs → 100.0% Accept';
             if (speedVal) speedVal.textContent = '2.76× Faster Wall Time';
@@ -2520,7 +2519,7 @@ const ld = {
           var valEl = document.getElementById('ls-kv-decode-val');
           var descEl = document.getElementById('ls-kv-decode-desc');
           if (tgt === 'zen5') {
-            if (prefEl) prefEl.textContent = '2.11 ms · 314 µJ';
+            if (prefEl) prefEl.textContent = '2.11 ms · energy withdrawn';
             if (lblEl) lblEl.textContent = 'Stage C · AMD Zen 5 Throughput Decode';
             if (valEl) valEl.textContent = '5,910 tok/s · 710.8 mJ';
             if (descEl) {
@@ -2528,7 +2527,7 @@ const ld = {
                 '169.2 µs/tok (710,763 µJ LinuxRaplCounter reported_j) across x86-64 Linux—matching Qualcomm QCM6490 token-for-token and KV-for-KV (3e59fcdab5a466a8…).';
             }
           } else {
-            if (prefEl) prefEl.textContent = '2.06 ms · 524 µJ';
+            if (prefEl) prefEl.textContent = '2.06 ms · energy withdrawn';
             if (lblEl) lblEl.textContent = 'Stage C · Qualcomm QCM6490 Edge Decode';
             if (valEl) valEl.textContent = '22.4 mJ · 1,402 tok/s';
             if (descEl) {

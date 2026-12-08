@@ -10,6 +10,8 @@ complete: true
 
 *Überarbeitung e1f71e37, 1. Dezember 2026. Interaktive Brücken: [Hardware Constellation](/hardware-constellation/) · [Language Constellation](/constellation/). Daten und Code: [research.openie.dev/data/](/data/).*
 
+> **Korrigiert am 8. Dezember 2026.** Eine Energieangabe, die dieses Papier für `Apple M3 Ultra` macht, ist die Schätzung des Betriebssystems für die CPU-Energie eines einzelnen Prozesses und umfasst nichts anderes. Angaben, die so nicht gelten, sind als zurückgezogen markiert.
+
 <div id="abstract" class="anchor-alias" aria-hidden="true"></div>
 
 ## Zusammenfassung
@@ -286,7 +288,7 @@ Die differenzielle Ausführung von Pfad A und Pfad B gegen dasselbe `256`-Bit-`B
 
 In Phase 6 der begleitenden Studie [Liquid Silicon](/papers/liquid-silicon/) (`waios-liquid`) reicht die architekturübergreifende Invarianz über befehlsabrufende `CPU`s, `GPU`-Shader, Bare-Metal-Schutzdomänen unter `seL4 Microkit 2.1.0` und `wasm32-wasip1` (`c8a89b2d3cca8f9a...`) hinaus auf ein **siebtes bitexaktes Substrat, nämlich synthetisierte `CMOS`-Logik auf Gatterebene**, sowie auf eine herstellerübergreifende Live-Disaggregation großer Sprachmodelle (`Measured`):
 
-1. **Siebtes Substrat (`Verilog-2005` `liquid_silicon_pe`):** Die direkte Absenkung verfestigter ternärer Matrizen und `4`-stufiger exakter pythagoreischer Givens-Butterfly-Rotationen in ein multipliziererfreies (`0` `DSP` / `0` `FP16`), gepipelinetes `Verilog-2005`-Verarbeitungselement von `15,833 B` (`5` Zyklen Latenz, Initiierungsintervall `II = 1`, `RTL`-`BLAKE3` `c7829ef8bbf164a8...`) erreicht unter `Icarus Verilog` **`512 / 512` zyklengenaue, bitexakte Lane-Parität** (`32` Vektoren, `b46fa3c15ffebac5832d2f38...`) und synthetisiert über `Yosys` zu **`81,431` `CMOS`-Zellen, `2,011` `DFF`-Flipflops und `84,622` Leitungsbits** (`2,433 µJ` `XNU AMU` `reported_j`).
+1. **Siebtes Substrat (`Verilog-2005` `liquid_silicon_pe`):** Die direkte Absenkung verfestigter ternärer Matrizen und `4`-stufiger exakter pythagoreischer Givens-Butterfly-Rotationen in ein multipliziererfreies (`0` `DSP` / `0` `FP16`), gepipelinetes `Verilog-2005`-Verarbeitungselement von `15,833 B` (`5` Zyklen Latenz, Initiierungsintervall `II = 1`, `RTL`-`BLAKE3` `c7829ef8bbf164a8...`) erreicht unter `Icarus Verilog` **`512 / 512` zyklengenaue, bitexakte Lane-Parität** (`32` Vektoren, `b46fa3c15ffebac5832d2f38...`) und synthetisiert über `Yosys` zu **`81,431` `CMOS`-Zellen, `2,011` `DFF`-Flipflops und `84,622` Leitungsbits** (Energie zurückgezogen).
 2. **Disaggregierte herstellerübergreifende `Qwen3-8B`-`KV`-Teleportation von Prefill $\to$ Decode:** Die Ausführung eines `16`-Token-Prefills über `4` verfestigte `Qwen3-8B-Q4_K_M.gguf`-Schichten auf **`Apple M3 Ultra` (`ARM64` `macOS`)**, die Teleportation von `133,473 B` (ganzzahliger `WLIQKV01`-`KV`-Cache + verfestigte Extents) und das entfernte Decodieren von `8` Tokens auf **`AMD Zen 5` (`x86_64` `Linux`: `169.2 µs/tok`, `5,910 tok/s`, `710.8 mJ` `RAPL` `reported_j`)** oder **`Qualcomm QCM6490` (`ARM64` `2.89 W` Edge: `713.3 µs/tok`, `1,402 tok/s`, `22.4 mJ` `qcom_pmic` `measured_j` = `31.74×` niedrigere Decode-Joule)** erzeugt **exakt denselben `256`-Bit-`BLAKE3`-`KV`- und Token-Digest** `3e59fcdab5a466a837ed1237dfeda3c015789e79f8b67f2bf6b1c8e3e876641b`; dies belegt, dass rechenintensives Prompt-Prefill und sparsames Edge-Token-Decode frei über `x86_64`- und `ARM64`-Chiphersteller hinweg aufgeteilt werden können, ohne Gleitkomma-`KV`-Drift auszulösen.
 
 ---

@@ -10,6 +10,8 @@ complete: true
 
 *Revisão e1f71e37, 1 de dezembro de 2026. Sistemas complementares: [JouleOS](/products/jouleos/) · [Liquid Silicon](/liquid-silicon/). Dados e código: [research.openie.dev/data/](/data/).*
 
+> **Corrigido em 8 de dezembro de 2026.** Um valor de energia que este artigo dá para `Apple M3 Ultra` é a estimativa do sistema operacional da energia de CPU de um único processo e não cobre mais nada. Os valores que não se sustentam assim estão marcados como retirados.
+
 <div id="abstract" class="anchor-alias" aria-hidden="true"></div>
 
 ## Resumo
@@ -207,7 +209,7 @@ Mapeando diretamente um operador de `41,824 B` (`256 × 1024` `Block64`) com um 
 | **`Apple M3 Ultra`** (`build`, `ARM64`) | `91.98 µs` | **`2.92 ns`** | **`31,532×`** (`0 B`) | `100.86 µs` $\to$ **`20.30 µs`** | **`4.97×`** | `b46ddf6f...4cef98` (**Exato**) |
 | **`NVIDIA Jetson Thor`** (`thor`, `ARM64`) | `111.73 µs` | **`5.07 ns`** | **`22,029×`** (`0 B`) | `124.36 µs` $\to$ **`29.07 µs`** | **`4.28×`** | `b46ddf6f...4cef98` (**Exato**) |
 
-![Figura de arquitetura e energia em hardware em dois painéis. Painel esquerdo: Arquitetura Quad-Stack de quatro camadas unindo o isolamento Untyped/IOMMU/CDT do seL4 Microkit 2.1.0 na Layer-0, o kernel de capacidades JouleOS com menos de 50 mil LoC (+0 LoC em Ring-0) na Layer-1, o SIMD-LUT4 de 0.461 BPW do waiOS dentro de um PD de 1 MiB na Layer-2 e a malha de semirreticulado CALM + JOUARENA do JouleDB na Layer-3. Painel direito: Redução medida de energia e latência da cascata contida por Cinder em comparação com o escalonamento LLM de 24 passos por enunciado ao estilo Rutgers AIOS no Jetson Thor TI INA238 measured_j (17.09x menor, de 9.466 J para 0.554 J), Apple M3 Ultra XNU AMU reported_j (15.47x) e AMD Zen 5 Linux RAPL reported_j (8.90x).](/figures/post-posix-single-level-store/quadstack-cinder-containment.svg)
+![Figura de arquitetura e energia em hardware em dois painéis. Painel esquerdo: Arquitetura Quad-Stack de quatro camadas unindo o isolamento Untyped/IOMMU/CDT do seL4 Microkit 2.1.0 na Layer-0, o kernel de capacidades JouleOS com menos de 50 mil LoC (+0 LoC em Ring-0) na Layer-1, o SIMD-LUT4 de 0.461 BPW do waiOS dentro de um PD de 1 MiB na Layer-2 e a malha de semirreticulado CALM + JOUARENA do JouleDB na Layer-3. Painel direito: Redução medida de energia e latência da cascata contida por Cinder em comparação com o escalonamento LLM de 24 passos por enunciado ao estilo Rutgers AIOS no Jetson Thor TI INA238 measured_j (17.09x menor, de 9.466 J para 0.554 J), Apple M3 Ultra XNU AMU reported_j, energia de CPU do seu processo (15.47x) e AMD Zen 5 Linux RAPL reported_j (8.90x).](/figures/post-posix-single-level-store/quadstack-cinder-containment.svg)
 
 *Figura 2. Esquerda: Arquitetura Quad-Stack unificada de quatro camadas (`+0` `LoC` em Ring-0 adicionadas ao kernel `JouleOS` de `28,001` linhas). Direita: Redução de energia em hardware e de latência da cascata contida por `Cinder` em comparação com o escalonamento `LLM` por enunciado do `AIOS` ao longo de `128` intenções, mantendo `measured_j` do `TI INA238` estritamente separado de `reported_j` do `XNU AMU` e do `Linux RAPL`. Uma [cópia em PNG](/figures/post-posix-single-level-store/quadstack-cinder-containment.png) é fornecida.*
 
@@ -220,7 +222,7 @@ Ao longo de um fluxo de `128` intenções (`112` correspondências determinísti
 | Host de silício e classe de telemetria | Latência por chamada `AIOS` $\to$ Cascata contida | Aceleração de latência | Energia `AIOS` $\to$ Cascata contida | Redução de joules em hardware | `SIMD-LUT4` isolado em `PD` `seL4` (`1,000` chamadas) | Limpeza `IOMMU` / `Badge` / `CDT` de `74,816 B` |
 |---|---|---|---|---|---|---|
 | **`NVIDIA Jetson Thor`** (`TI INA238` **`measured_j`**) | `356.82 ms` $\to$ **`22.77 ms`** | **`15.67×`** | `9.466 J` $\to$ **`0.554 J`** | **`17.09×` menor `measured_j`** | **`29.25 µs/chamada`** (`659.2 µJ/chamada` `measured_j`) | `RO`+`OOB` bloqueados · `0xDEAD` bloqueado · `100%` zerado |
-| **`Apple M3 Ultra`** (`XNU AMU` `reported_j`) | `248.65 ms` $\to$ **`15.84 ms`** | **`15.69×`** | `1.244 J` $\to$ **`0.080 J`** | **`15.47×` menor `reported_j`** | **`22.16 µs/chamada`** (`79.8 µJ/chamada` `reported_j`) | `RO`+`OOB` bloqueados · `0xDEAD` bloqueado · `100%` zerado |
+| **`Apple M3 Ultra`** (`XNU AMU` `reported_j`, energia de CPU do seu processo) | `248.65 ms` $\to$ **`15.84 ms`** | **`15.69×`** | `1.244 J` $\to$ **`0.080 J`** | **`15.47×` menor `reported_j`** | **`22.16 µs/chamada`** (energia retirada) | `RO`+`OOB` bloqueados · `0xDEAD` bloqueado · `100%` zerado |
 | **`AMD Zen 5`** (`Linux RAPL` `reported_j`) | `276.89 ms` $\to$ **`21.06 ms`** | **`13.15×`** | `19.464 J` $\to$ **`2.188 J`** | **`8.90×` menor `reported_j`** | **`20.58 µs/chamada`** (`873.7 µJ/chamada` `reported_j`) | `RO`+`OOB` bloqueados · `0xDEAD` bloqueado · `100%` zerado |
 
 Sob injeção adversarial de novas tentativas infinitas (teste `Anti-YOLO`), o `CinderReserveBank` deteve deterministicamente o agente descontrolado no passo `25 / 25` em todos os três hosts com conservação exata de microjoules `I1`/`I9`, enquanto `15 / 15` portas `joule-os-tcb` (`I10`/`I11`) verificaram **`28,001 / 50,000` linhas em Ring-0** (`+0` linhas adicionadas).
@@ -230,7 +232,7 @@ Sob injeção adversarial de novas tentativas infinitas (teste `Anti-YOLO`), o `
 ### 4.3 Persistência atômica contra falhas na `JOUARENA` e convergência de frota `CALM` `250 / 250` (`H4`)
 
 1. **`JOUARENA` sem cópia e atômica contra falhas (`I14`):** Confirmar extensões `WAIOS-SLS-ZC1` via `Arena::transaction` (`Handle<PSlice<u8>>`), injetar falhas simuladas de perda de energia no meio da transação (reversão por log de desfazer `ArenaError::Unpersisted`), remontar a frio via `Arena::mount` e executar `infer_zero_copy_from_jouarena` diretamente sobre fatias duráveis da arena exigiu **`0` blocos `unsafe`** e produziu **`0` bits de deriva em `Q24`** (`Measured`).
-2. **Convergência caótica `JoinSemilattice` `CALM` e porta de calibração `I17`:** Em `250` permutações aleatórias de reordenação de pacotes com duplicação de difusão epidêmica `3×` por rodada abrangendo `Zen 5`, `M3 Ultra`, `Jetson Thor` e um nó de `GPU` em nuvem não calibrado (`calibrated = false`), **`250 / 250` (`100.0%`) réplicas convergiram com `0` barreiras** para o resumo `BLAKE3` de cluster idêntico `f4f89cf57d4941721fc5209e358b3babef498d9c658c428d801a740ffc99212d`, rejeitando deterministicamente o nó não calibrado (`I17`) e selecionando o menor lócus verificado de energia (`39.21 mJ/camada` `reported_j`).
+2. **Convergência caótica `JoinSemilattice` `CALM` e porta de calibração `I17`:** Em `250` permutações aleatórias de reordenação de pacotes com duplicação de difusão epidêmica `3×` por rodada abrangendo `Zen 5`, `M3 Ultra`, `Jetson Thor` e um nó de `GPU` em nuvem não calibrado (`calibrated = false`), **`250 / 250` (`100.0%`) réplicas convergiram com `0` barreiras** para o resumo `BLAKE3` de cluster idêntico `f4f89cf57d4941721fc5209e358b3babef498d9c658c428d801a740ffc99212d`, rejeitando deterministicamente o nó não calibrado (`I17`) e selecionando o nó com o menor valor de energia escrito no exemplo.
 
 ---
 

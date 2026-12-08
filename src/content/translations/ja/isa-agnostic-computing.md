@@ -10,6 +10,8 @@ complete: true
 
 *改訂 e1f71e37、2026年12月1日。対話型ブリッジ：[Hardware Constellation](/hardware-constellation/) · [Language Constellation](/constellation/)。データおよびコード：[research.openie.dev/data/](/data/)。*
 
+> **2026年12月8日訂正。** 本論文が `Apple M3 Ultra` について示すエネルギー値は、1つのプロセスの CPU エネルギーをオペレーティングシステムが推定したものであり、それ以外は含まない。そのように成り立たない値は撤回と記した。
+
 <div id="abstract" class="anchor-alias" aria-hidden="true"></div>
 
 ## 要旨
@@ -286,7 +288,7 @@ Canonical Form P = (S, E, δ, D, λ) ⊗ Exact Rings R0..R8
 
 姉妹研究である [Liquid Silicon](/papers/liquid-silicon/)（`waios-liquid`）のフェーズ6では、アーキテクチャ横断不変性は命令フェッチ型の `CPU`、`GPU` シェーダ、ベアメタル `seL4 Microkit 2.1.0` 保護ドメイン、および `wasm32-wasip1`（`c8a89b2d3cca8f9a...`）を超え、**第7のビット厳密基盤である論理合成済みゲートレベル `CMOS` ロジック**、ならびにライブのベンダ横断LLM分離実行（disaggregation）へと拡張される（`Measured`）。
 
-1. **第7の基盤（`Verilog-2005` `liquid_silicon_pe`）：** 固化（solidified）された三値行列と `4` 段の厳密なピタゴラスGivensバタフライ回転を、乗算器フリー（`DSP` `0` 個 / `FP16` `0` 個）の `15,833 B` パイプライン型 `Verilog-2005` プロセッシング要素（レイテンシ `5` サイクル、開始間隔 `II = 1`、`RTL` `BLAKE3` `c7829ef8bbf164a8...`）へと直接ロワリングすることで、`Icarus Verilog` 下で **`512 / 512` のサイクル精度ビット厳密レーン一致**（`32` ベクトル、`b46fa3c15ffebac5832d2f38...`）を達成し、`Yosys` を介して **`81,431` 個の `CMOS` セル、`2,011` 個の `DFF` フリップフロップ、および `84,622` ワイヤビット**へと論理合成される（`XNU AMU` `reported_j` で `2,433 µJ`）。
+1. **第7の基盤（`Verilog-2005` `liquid_silicon_pe`）：** 固化（solidified）された三値行列と `4` 段の厳密なピタゴラスGivensバタフライ回転を、乗算器フリー（`DSP` `0` 個 / `FP16` `0` 個）の `15,833 B` パイプライン型 `Verilog-2005` プロセッシング要素（レイテンシ `5` サイクル、開始間隔 `II = 1`、`RTL` `BLAKE3` `c7829ef8bbf164a8...`）へと直接ロワリングすることで、`Icarus Verilog` 下で **`512 / 512` のサイクル精度ビット厳密レーン一致**（`32` ベクトル、`b46fa3c15ffebac5832d2f38...`）を達成し、`Yosys` を介して **`81,431` 個の `CMOS` セル、`2,011` 個の `DFF` フリップフロップ、および `84,622` ワイヤビット**へと論理合成される（エネルギー値は撤回）。
 2. **分離型ベンダ横断 `Qwen3-8B` Prefill $\to$ Decode `KV` テレポーテーション：** **`Apple M3 Ultra`（`ARM64` `macOS`）**上で `4` 個の固化済み `Qwen3-8B-Q4_K_M.gguf` 層にわたる `16` トークンのプリフィルを実行し、`133,473 B`（`WLIQKV01` 整数 `KV` キャッシュ + 固化済みエクステント）をテレポートさせ、リモート側の **`AMD Zen 5`（`x86_64` `Linux`：`169.2 µs/tok`、`5,910 tok/s`、`RAPL` `reported_j` で `710.8 mJ`）**または **`Qualcomm QCM6490`（`ARM64` `2.89 W` エッジ：`713.3 µs/tok`、`1,402 tok/s`、`qcom_pmic` `measured_j` で `22.4 mJ` = デコードのジュール消費が `31.74×` 低減）**上で `8` トークンをデコードした結果、**完全に同一の `256` ビット `BLAKE3` `KV` およびトークン・ダイジェスト** `3e59fcdab5a466a837ed1237dfeda3c015789e79f8b67f2bf6b1c8e3e876641b` が生成された。これは、計算負荷の高いプロンプト・プリフィルと低ワットのエッジ・トークンデコードを、浮動小数点 `KV` ドリフトなしに `x86_64` と `ARM64` のチップメーカ間で自由に分割できることを実証している。
 
 ---

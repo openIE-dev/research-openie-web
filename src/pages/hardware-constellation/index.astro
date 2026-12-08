@@ -1143,14 +1143,16 @@ Picture computing as a giant <strong class="text-brand-white">Hourglass</strong>
 
         var cacheMB = host === 'thor' ? 1.0 : host === 'm3' ? 192.0 : 32.0;
         var cls = host === 'thor' ? 'measured_j' : 'reported_j';
+        // The M3 Ultra's energy figures for these runs are withdrawn: it is compared on time alone.
+        var noEnergy = host === 'm3';
 
         // Anchored directly to H33 physical hardware benchmark points at 1.05 MB (Batch=1 & Batch=64)
         var baseLutUs = host === 'thor' ? 53.67 : host === 'm3' ? 46.62 : 85.42;
-        var baseLutUj = host === 'thor' ? 1677.4 : host === 'm3' ? 206.1 : 9049.4;
+        var baseLutUj = host === 'thor' ? 1677.4 : host === 'm3' ? NaN : 9049.4;
         var hotF32B1Us = host === 'thor' ? 38.0 : host === 'm3' ? 30.10 : 45.19;
         var hotF32B64Us = host === 'thor' ? 32.00 : host === 'm3' ? 17.79 : 17.91;
-        var hotF32B1Uj = host === 'thor' ? 1120.0 : host === 'm3' ? 189.5 : 4501.1;
-        var hotF32B64Uj = host === 'thor' ? 874.5 : host === 'm3' ? 100.9 : 1825.9;
+        var hotF32B1Uj = host === 'thor' ? 1120.0 : host === 'm3' ? NaN : 4501.1;
+        var hotF32B64Uj = host === 'thor' ? 874.5 : host === 'm3' ? NaN : 1825.9;
 
         var bBlend = Math.min(1, Math.log2(batch) / 6);
         var lutSpill = lutMB > cacheMB ? 1.85 : 1.0;
@@ -1168,8 +1170,8 @@ Picture computing as a giant <strong class="text-brand-white">Hourglass</strong>
           lutUs = 53.13; lutUj = 1430.7; f32Us = 32.00; f32Uj = 874.5;
         }
 
-        document.getElementById('hc-lut-readout').textContent = fmtTime(lutUs) + ' · ' + fmtEnergy(lutUj, cls);
-        document.getElementById('hc-f32-readout').textContent = fmtTime(f32Us) + ' · ' + fmtEnergy(f32Uj, cls);
+        document.getElementById('hc-lut-readout').textContent = fmtTime(lutUs) + ' · ' + (noEnergy ? 'energy withdrawn' : fmtEnergy(lutUj, cls));
+        document.getElementById('hc-f32-readout').textContent = fmtTime(f32Us) + ' · ' + (noEnergy ? 'energy withdrawn' : fmtEnergy(f32Uj, cls));
 
         var lutCard = document.getElementById('hc-lut-card');
         var f32Card = document.getElementById('hc-f32-card');
@@ -1181,19 +1183,19 @@ Picture computing as a giant <strong class="text-brand-white">Hourglass</strong>
         document.getElementById('hc-f32-sub').textContent =
           (wObj.f32MB > cacheMB ? 'Spills ' + cacheMB + ' MB cache (DRAM-bound at low batch)' : 'Cache-hot inside ' + cacheMB + ' MB') + ' · Ring R8 0 ULP';
 
-        if (lutUj < f32Uj) {
+        if (noEnergy ? lutUs < f32Us : lutUj < f32Uj) {
           var sp = (f32Us / lutUs).toFixed(2);
           var ej = (f32Uj / lutUj).toFixed(2);
           lutCard.className = 'p-5 rounded-2xl border border-emerald-400/60 bg-emerald-500/[0.08]';
           f32Card.className = 'p-5 rounded-2xl border border-brand-border bg-white/[0.02]';
-          headEl.textContent = 'Block64 LUT6 Wins (' + sp + '× faster · ' + ej + '× lower ' + cls + ')';
+          headEl.textContent = 'Block64 LUT6 Wins (' + sp + '× faster' + (noEnergy ? '' : ' · ' + ej + '× lower ' + cls) + ')';
           whyEl.textContent = 'f32 weights exceed the ' + cacheMB + ' MB cache ceiling at low batch size, stalling SIMD lanes on memory bandwidth while 0.461 BPW LUT6 cuts byte traffic 69.4×.';
         } else {
           var sp2 = (lutUs / f32Us).toFixed(2);
           var ej2 = (lutUj / f32Uj).toFixed(2);
           f32Card.className = 'p-5 rounded-2xl border border-emerald-400/60 bg-emerald-500/[0.08]';
           lutCard.className = 'p-5 rounded-2xl border border-brand-border bg-white/[0.02]';
-          headEl.textContent = 'PinnedPairwiseF32 Wins (' + sp2 + '× faster · ' + ej2 + '× lower ' + cls + ')';
+          headEl.textContent = 'PinnedPairwiseF32 Wins (' + sp2 + '× faster' + (noEnergy ? '' : ' · ' + ej2 + '× lower ' + cls) + ')';
           whyEl.textContent = batch >= 8
             ? 'Weight loads amortize across ' + batch + ' tokens, letting dedicated 24×24-bit SIMD FMA pipelines outpace L1 LUT6 table gathers with 0 ULP drift.'
             : 'Weights stay resident in fast ' + cacheMB + ' MB on-chip cache, so native hardware FPU multipliers beat scalar bit-unpacking and table gathers.';

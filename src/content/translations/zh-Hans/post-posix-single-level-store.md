@@ -10,6 +10,8 @@ complete: true
 
 *修订版 e1f71e37，2026年12月1日。姊妹系统：[JouleOS](/products/jouleos/) · [液态硅（Liquid Silicon）](/liquid-silicon/)。数据与代码：[research.openie.dev/data/](/data/)。*
 
+> **2026年12月8日更正。** 本文为 `Apple M3 Ultra` 给出的能耗数值，是操作系统对单个进程 CPU 能耗的估计，不包含其他任何部分。不能按此成立的数值已标为撤回。
+
 <div id="abstract" class="anchor-alias" aria-hidden="true"></div>
 
 ## 摘要
@@ -207,7 +209,7 @@ $$
 | **`Apple M3 Ultra`**（`build`，`ARM64`） | `91.98 µs` | **`2.92 ns`** | **`31,532×`**（`0 B`） | `100.86 µs` $\to$ **`20.30 µs`** | **`4.97×`** | `b46ddf6f...4cef98`（**完全精确**） |
 | **`NVIDIA Jetson Thor`**（`thor`，`ARM64`） | `111.73 µs` | **`5.07 ns`** | **`22,029×`**（`0 B`） | `124.36 µs` $\to$ **`29.07 µs`** | **`4.28×`** | `b46ddf6f...4cef98`（**完全精确**） |
 
-![双面板架构与硬件能耗对比图。左面板：融合 Layer-0 seL4 Microkit 2.1.0 Untyped/IOMMU/CDT 隔离、Layer-1 JouleOS 不足 50k LoC 能力内核（新增 +0 Ring-0 LoC）、Layer-2 位于 1 MiB PD 内的 waiOS 0.461 BPW SIMD-LUT4，以及 Layer-3 JouleDB JOUARENA + CALM 半格网格的四层四重栈架构。右面板：Cinder 受控级联对比 Rutgers AIOS 式 24 步逐条话语 LLM 调度在 Jetson Thor TI INA238 measured_j（降低 17.09x，从 9.466 J 降至 0.554 J）、Apple M3 Ultra XNU AMU reported_j（15.47x）与 AMD Zen 5 Linux RAPL reported_j（8.90x）上的实测能耗与延迟骤降。](/figures/post-posix-single-level-store/quadstack-cinder-containment.svg)
+![双面板架构与硬件能耗对比图。左面板：融合 Layer-0 seL4 Microkit 2.1.0 Untyped/IOMMU/CDT 隔离、Layer-1 JouleOS 不足 50k LoC 能力内核（新增 +0 Ring-0 LoC）、Layer-2 位于 1 MiB PD 内的 waiOS 0.461 BPW SIMD-LUT4，以及 Layer-3 JouleDB JOUARENA + CALM 半格网格的四层四重栈架构。右面板：Cinder 受控级联对比 Rutgers AIOS 式 24 步逐条话语 LLM 调度在 Jetson Thor TI INA238 measured_j（降低 17.09x，从 9.466 J 降至 0.554 J）、Apple M3 Ultra XNU AMU reported_j（其进程的 CPU 能耗，15.47x）与 AMD Zen 5 Linux RAPL reported_j（8.90x）上的实测能耗与延迟骤降。](/figures/post-posix-single-level-store/quadstack-cinder-containment.svg)
 
 *图 2. 左：统一的四层四重栈架构（向 `28,001` 行 `JouleOS` 内核新增 `+0` 行 Ring-0 代码）。右：在 `128` 条意图上，`Cinder` 受控级联相比逐条话语 `AIOS` `LLM` 调度的硬件能耗与延迟降幅，同时将 `TI INA238` `measured_j` 与 `XNU AMU` 及 `Linux RAPL` 的 `reported_j` 严格分离。另提供 [PNG 副本](/figures/post-posix-single-level-store/quadstack-cinder-containment.png)。*
 
@@ -220,7 +222,7 @@ $$
 | 硅宿主机与遥测等级 | `AIOS` 逐调用延迟 $\to$ 受控级联 | 延迟加速比 | `AIOS` 能耗 $\to$ 受控级联 | 硬件焦耳降幅 | 隔离 `seL4` `PD` `SIMD-LUT4`（`1,000` 次调用） | `IOMMU` / `徽章` / `74,816 B` `CDT` 擦洗 |
 |---|---|---|---|---|---|---|
 | **`NVIDIA Jetson Thor`**（`TI INA238` **`measured_j`**） | `356.82 ms` $\to$ **`22.77 ms`** | **`15.67×`** | `9.466 J` $\to$ **`0.554 J`** | **`measured_j` 降低 `17.09×`** | **`29.25 µs/次`**（`659.2 µJ/次` `measured_j`） | `RO`+`OOB` 已拦截 · `0xDEAD` 已拦截 · `100%` 清零 |
-| **`Apple M3 Ultra`**（`XNU AMU` `reported_j`） | `248.65 ms` $\to$ **`15.84 ms`** | **`15.69×`** | `1.244 J` $\to$ **`0.080 J`** | **`reported_j` 降低 `15.47×`** | **`22.16 µs/次`**（`79.8 µJ/次` `reported_j`） | `RO`+`OOB` 已拦截 · `0xDEAD` 已拦截 · `100%` 清零 |
+| **`Apple M3 Ultra`**（`XNU AMU` `reported_j`，其进程的 CPU 能耗） | `248.65 ms` $\to$ **`15.84 ms`** | **`15.69×`** | `1.244 J` $\to$ **`0.080 J`** | **`reported_j` 降低 `15.47×`** | **`22.16 µs/次`**（能耗数值已撤回） | `RO`+`OOB` 已拦截 · `0xDEAD` 已拦截 · `100%` 清零 |
 | **`AMD Zen 5`**（`Linux RAPL` `reported_j`） | `276.89 ms` $\to$ **`21.06 ms`** | **`13.15×`** | `19.464 J` $\to$ **`2.188 J`** | **`reported_j` 降低 `8.90×`** | **`20.58 µs/次`**（`873.7 µJ/次` `reported_j`） | `RO`+`OOB` 已拦截 · `0xDEAD` 已拦截 · `100%` 清零 |
 
 在对抗性无限重试注入（`Anti-YOLO` 测试）下，`CinderReserveBank` 在全部三台宿主机上均于第 `25 / 25` 步确定性地截停了恶意智能体，并保持 `I1`/`I9` 微焦耳精确守恒；同时 `15 / 15` 项 `joule-os-tcb`（`I10`/`I11`）门槛验证通过了 **`28,001 / 50,000` 行 Ring-0 代码**（新增 `+0` 行）。
@@ -230,7 +232,7 @@ $$
 ### 4.3 崩溃原子 `JOUARENA` 持久化与 `CALM` `250 / 250` 集群收敛（`H4`）
 
 1. **崩溃原子零拷贝 `JOUARENA`（`I14`）：** 通过 `Arena::transaction`（`Handle<PSlice<u8>>`）提交 `WAIOS-SLS-ZC1` 区段、在事务中途注入模拟断电故障（触发 `ArenaError::Unpersisted` 撤销日志回滚）、通过 `Arena::mount` 冷重挂载，并直接在持久化内存区切片上执行 `infer_zero_copy_from_jouarena`，全程使用 **`0` 个 `unsafe` 块**，且产生了 **`0` 比特 `Q24` 漂移**（`Measured`）。
-2. **混沌 `CALM` `JoinSemilattice` 收敛与 `I17` 校准门槛：** 在横跨 `Zen 5`、`M3 Ultra`、`Jetson Thor` 以及一个未经校准的云端 `GPU` 节点（`calibrated = false`）、每轮带 `3×` 流言重复的 `250` 组随机数据包乱序置换中，**`250 / 250`（`100.0%`）个副本在 `0` 屏障条件下完全收敛**至相同的 `BLAKE3` 集群摘要 `f4f89cf57d4941721fc5209e358b3babef498d9c658c428d801a740ffc99212d`，确定性地拒绝了未经校准的节点（`I17`），并选出了经验证能耗最低的执行位点（`39.21 mJ/层` `reported_j`）。
+2. **混沌 `CALM` `JoinSemilattice` 收敛与 `I17` 校准门槛：** 在横跨 `Zen 5`、`M3 Ultra`、`Jetson Thor` 以及一个未经校准的云端 `GPU` 节点（`calibrated = false`）、每轮带 `3×` 流言重复的 `250` 组随机数据包乱序置换中，**`250 / 250`（`100.0%`）个副本在 `0` 屏障条件下完全收敛**至相同的 `BLAKE3` 集群摘要 `f4f89cf57d4941721fc5209e358b3babef498d9c658c428d801a740ffc99212d`，确定性地拒绝了未经校准的节点（`I17`），并选出了示例中所写能耗数值最低的节点。
 
 ---
 

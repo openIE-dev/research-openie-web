@@ -10,6 +10,8 @@ complete: true
 
 *修訂版 e1f71e37，2026年12月1日。互動式橋接圖譜：[/hardware-constellation/](/hardware-constellation/)。資料與程式碼：[research.openie.dev/data/](/data/) · [指令集無關計算（Instruction-Set-Agnostic Computing）](/papers/isa-agnostic-computing/)。*
 
+> **2026年12月8日更正。** 本文為 `Apple M3 Ultra` 給出的能耗數值，是作業系統對單一行程 CPU 能耗的估計，不包含其他任何部分。不能按此成立的數值已標為撤回。
+
 <div id="abstract" class="anchor-alias" aria-hidden="true"></div>
 
 ## 摘要
@@ -125,8 +127,8 @@ $$
 |---|---|---|---|---|
 | **`NVIDIA Jetson Thor`**（每核 `1 MB` L2 快取，`TI INA238` **`measured_j`**） | **`Batch = 1`** | **`53.67 µs` · `1,677.4 µJ`** | `65.69 µs` · `1,978.4 µJ` | **`LUT6` 勝出（速度快 `1.22×`，`measured_j` 低 `1.18×`）**：`1.05 MB` `f32` 溢位 `1 MB` L2 快取 |
 | **`NVIDIA Jetson Thor`**（`TI INA238` **`measured_j`**） | **`Batch = 64`** | `53.13 µs/tok` · `1,430.7 µJ` | **`32.00 µs/tok` · `874.5 µJ`** | **`f32` `FPU` 勝出（速度快 `1.66×`，`measured_j` 低 `1.64×`）**：權重取數被 `64×` 攤薄 |
-| **`Apple M3 Ultra`**（效能核 `32 MB` L2 快取 + `192 MB` `SLC`，`XNU AMU` `reported_j`） | **`Batch = 1`** *（L2 熱駐留）* | `46.62 µs` · `206.1 µJ` | **`30.10 µs` · `189.5 µJ`** | **`f32` `FPU` 勝出（速度快 `1.55×`，`reported_j` 低 `1.09×`）**：`1.05 MB` 完整駐留於 `32 MB` L2 快取內 |
-| **`Apple M3 Ultra`**（`XNU AMU` `reported_j`） | **`Batch = 64`** | `45.79 µs/tok` · `168.7 µJ` | **`17.79 µs/tok` · `100.9 µJ`** | **`f32` `FPU` 勝出（速度快 `2.57×`，`reported_j` 低 `1.67×`）**：縱向 `NEON` `FPU` 流水線跑滿 |
+| **`Apple M3 Ultra`**（效能核 `32 MB` L2 快取 + `192 MB` `SLC`，`XNU AMU` `reported_j`） | **`Batch = 1`** *（L2 熱駐留）* | `46.62 µs` · 能耗數值已撤回 | **`30.10 µs`** · 能耗數值已撤回 | **`f32` `FPU` 勝出（速度快 `1.55×`）**：`1.05 MB` 完整駐留於 `32 MB` L2 快取內 |
+| **`Apple M3 Ultra`**（`XNU AMU` `reported_j`） | **`Batch = 64`** | `45.79 µs/tok` · 能耗數值已撤回 | **`17.79 µs/tok`** · 能耗數值已撤回 | **`f32` `FPU` 勝出（速度快 `2.57×`）**：縱向 `NEON` `FPU` 流水線跑滿 |
 | **`AMD Zen 5`**（`1 MB` L2 快取 + `32 MB` L3 快取，`Linux RAPL` `reported_j`） | **`Batch = 1`** *（L3 熱駐留）* | `85.42 µs` · `9,049.4 µJ` | **`45.19 µs` · `4,501.1 µJ`** | **`f32` `FPU` 勝出（速度快 `1.89×`，`reported_j` 低 `2.01×`）**：`512b` `FPU` 擊敗標量聚集 |
 | **`AMD Zen 5`**（`Linux RAPL` `reported_j`） | **`Batch = 64`** | `85.09 µs/tok` · `8,490.5 µJ` | **`17.91 µs/tok` · `1,825.9 µJ`** | **`f32` `FPU` 勝出（速度快 `4.75×`，`reported_j` 低 `4.65×`）**：計算受限下 `FPU` 全面佔優 |
 
