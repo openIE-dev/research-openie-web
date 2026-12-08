@@ -190,6 +190,9 @@
 }
 
 \vspace{6pt}
+\noindent\textbf{Corrected on 8 December 2026.} An energy figure this paper gives for \texttt{Apple\ M3\ Ultra} is the operating system's estimate of the central processing unit (CPU) energy of one process, and covers nothing else. Figures that do not stand as that are marked withdrawn.
+
+\vspace{6pt}
 % OpenIE Amber Left-Rule Summary Quote
 \noindent{\color{openieAmber}\vrule width 3pt}\hspace{8pt}%
 \parbox{\dimexpr\linewidth-11pt\relax}{%
@@ -590,7 +593,7 @@ Isolated \texttt{seL4} \texttt{PD} \texttt{SIMD-LUT4} (\texttt{1,000} calls)
 \bottomrule\noalign{}
 \endlastfoot
 \textbf{\texttt{NVIDIA\ Jetson\ Thor}} (\texttt{TI\ INA238} \textbf{\texttt{measured\_j}}) & \texttt{356.82\ ms} \(\to\) \textbf{\texttt{22.77\ ms}} & \textbf{\texttt{15.67×}} & \texttt{9.466\ J} \(\to\) \textbf{\texttt{0.554\ J}} & \textbf{\texttt{17.09×} lower \texttt{measured\_j}} & \textbf{\texttt{29.25\ µs/call}} (\texttt{659.2\ µJ/call} \texttt{measured\_j}) & \texttt{RO}+\texttt{OOB} blocked · \texttt{0xDEAD} blocked · \texttt{100\%} zeroed \\
-\textbf{\texttt{Apple\ M3\ Ultra}} (\texttt{XNU\ AMU} \texttt{reported\_j}) & \texttt{248.65\ ms} \(\to\) \textbf{\texttt{15.84\ ms}} & \textbf{\texttt{15.69×}} & \texttt{1.244\ J} \(\to\) \textbf{\texttt{0.080\ J}} & \textbf{\texttt{15.47×} lower \texttt{reported\_j}} & \textbf{\texttt{22.16\ µs/call}} (\texttt{79.8\ µJ/call} \texttt{reported\_j}) & \texttt{RO}+\texttt{OOB} blocked · \texttt{0xDEAD} blocked · \texttt{100\%} zeroed \\
+\textbf{\texttt{Apple\ M3\ Ultra}} (\texttt{XNU\ AMU} \texttt{reported\_j}, the CPU energy of its process) & \texttt{248.65\ ms} \(\to\) \textbf{\texttt{15.84\ ms}} & \textbf{\texttt{15.69×}} & \texttt{1.244\ J} \(\to\) \textbf{\texttt{0.080\ J}} & \textbf{\texttt{15.47×} lower \texttt{reported\_j}} & \textbf{\texttt{22.16\ µs/call}} (energy withdrawn) & \texttt{RO}+\texttt{OOB} blocked · \texttt{0xDEAD} blocked · \texttt{100\%} zeroed \\
 \textbf{\texttt{AMD\ Zen\ 5}} (\texttt{Linux\ RAPL} \texttt{reported\_j}) & \texttt{276.89\ ms} \(\to\) \textbf{\texttt{21.06\ ms}} & \textbf{\texttt{13.15×}} & \texttt{19.464\ J} \(\to\) \textbf{\texttt{2.188\ J}} & \textbf{\texttt{8.90×} lower \texttt{reported\_j}} & \textbf{\texttt{20.58\ µs/call}} (\texttt{873.7\ µJ/call} \texttt{reported\_j}) & \texttt{RO}+\texttt{OOB} blocked · \texttt{0xDEAD} blocked · \texttt{100\%} zeroed \\
 \end{longtable}
 }
@@ -605,7 +608,7 @@ Under adversarial infinite-retry injection (\texttt{Anti-YOLO} test), \texttt{Ci
 \item
   \textbf{Crash-atomic zero-copy \texttt{JOUARENA} (\texttt{I14}):} Committing \texttt{WAIOS-SLS-ZC1} extents via \texttt{Arena::transaction} (\texttt{Handle\textless{}PSlice\textless{}u8\textgreater{}\textgreater{}}), injecting simulated power-loss faults mid-transaction (\texttt{ArenaError::Unpersisted} undo-log rollback), cold-remounting via \texttt{Arena::mount}, and executing \texttt{infer\_zero\_copy\_from\_jouarena} directly over durable arena slices required \textbf{\texttt{0} \texttt{unsafe} blocks} and produced \textbf{\texttt{0}-bit \texttt{Q24} drift} (\texttt{Measured}).
 \item
-  \textbf{Chaotic \texttt{CALM} \texttt{JoinSemilattice} convergence \& \texttt{I17} calibration gate:} Across \texttt{250} randomized packet-reordering permutations with \texttt{3×} gossip duplication per round spanning \texttt{Zen\ 5}, \texttt{M3\ Ultra}, \texttt{Jetson\ Thor}, and an uncalibrated cloud \texttt{GPU} node (\texttt{calibrated\ =\ false}), \textbf{\texttt{250\ /\ 250} (\texttt{100.0\%}) replicas converged with \texttt{0} barriers} to the identical \texttt{BLAKE3} cluster digest \texttt{f4f89cf57d4941721fc5209e358b3babef498d9c658c428d801a740ffc99212d}, deterministically rejecting the uncalibrated node (\texttt{I17}) and selecting the lowest verified energy locus (\texttt{39.21\ mJ/layer} \texttt{reported\_j}).
+  \textbf{Chaotic \texttt{CALM} \texttt{JoinSemilattice} convergence \& \texttt{I17} calibration gate:} Across \texttt{250} randomized packet-reordering permutations with \texttt{3×} gossip duplication per round spanning \texttt{Zen\ 5}, \texttt{M3\ Ultra}, \texttt{Jetson\ Thor}, and an uncalibrated cloud \texttt{GPU} node (\texttt{calibrated\ =\ false}), \textbf{\texttt{250\ /\ 250} (\texttt{100.0\%}) replicas converged with \texttt{0} barriers} to the identical \texttt{BLAKE3} cluster digest \texttt{f4f89cf57d4941721fc5209e358b3babef498d9c658c428d801a740ffc99212d}, deterministically rejecting the uncalibrated node (\texttt{I17}) and selecting the node with the lowest of the energy figures written into the example.
 \end{enumerate}
 
 \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}

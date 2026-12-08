@@ -190,6 +190,9 @@
 }
 
 \vspace{6pt}
+\noindent\textbf{Corrected on 8 December 2026.} An energy figure this paper gives for \texttt{Apple\ M3\ Ultra} is the operating system's estimate of the central processing unit (CPU) energy of one process, and covers nothing else. Figures that do not stand as that are marked withdrawn.
+
+\vspace{6pt}
 % OpenIE Amber Left-Rule Summary Quote
 \noindent{\color{openieAmber}\vrule width 3pt}\hspace{8pt}%
 \parbox{\dimexpr\linewidth-11pt\relax}{%
@@ -400,8 +403,8 @@ Empirical winner \& physical mechanism
 \endlastfoot
 \textbf{\texttt{NVIDIA\ Jetson\ Thor}} (\texttt{1\ MB} L2-cache/core, \texttt{TI\ INA238} \textbf{\texttt{measured\_j}}) & \textbf{\texttt{Batch\ =\ 1}} & \textbf{\texttt{53.67\ µs} · \texttt{1,677.4\ µJ}} & \texttt{65.69\ µs} · \texttt{1,978.4\ µJ} & \textbf{\texttt{LUT6} wins (\texttt{1.22×} speed, \texttt{1.18×} lower \texttt{measured\_j})} --- \texttt{1.05\ MB} \texttt{f32} spills \texttt{1\ MB} L2-cache \\
 \textbf{\texttt{NVIDIA\ Jetson\ Thor}} (\texttt{TI\ INA238} \textbf{\texttt{measured\_j}}) & \textbf{\texttt{Batch\ =\ 64}} & \texttt{53.13\ µs/tok} · \texttt{1,430.7\ µJ} & \textbf{\texttt{32.00\ µs/tok} · \texttt{874.5\ µJ}} & \textbf{\texttt{f32} \texttt{FPU} wins (\texttt{1.66×} speed, \texttt{1.64×} lower \texttt{measured\_j})} --- weights amortized \texttt{64×} \\
-\textbf{\texttt{Apple\ M3\ Ultra}} (\texttt{32\ MB} P-core L2-cache + \texttt{192\ MB} \texttt{SLC}, \texttt{XNU\ AMU} \texttt{reported\_j}) & \textbf{\texttt{Batch\ =\ 1}} \emph{(L2-hot)} & \texttt{46.62\ µs} · \texttt{206.1\ µJ} & \textbf{\texttt{30.10\ µs} · \texttt{189.5\ µJ}} & \textbf{\texttt{f32} \texttt{FPU} wins (\texttt{1.55×} speed, \texttt{1.09×} lower \texttt{reported\_j})} --- \texttt{1.05\ MB} fits inside \texttt{32\ MB} L2-cache \\
-\textbf{\texttt{Apple\ M3\ Ultra}} (\texttt{XNU\ AMU} \texttt{reported\_j}) & \textbf{\texttt{Batch\ =\ 64}} & \texttt{45.79\ µs/tok} · \texttt{168.7\ µJ} & \textbf{\texttt{17.79\ µs/tok} · \texttt{100.9\ µJ}} & \textbf{\texttt{f32} \texttt{FPU} wins (\texttt{2.57×} speed, \texttt{1.67×} lower \texttt{reported\_j})} --- vertical \texttt{NEON} \texttt{FPU} saturation \\
+\textbf{\texttt{Apple\ M3\ Ultra}} (\texttt{32\ MB} P-core L2-cache + \texttt{192\ MB} \texttt{SLC}, \texttt{XNU\ AMU} \texttt{reported\_j}) & \textbf{\texttt{Batch\ =\ 1}} \emph{(L2-hot)} & \texttt{46.62\ µs} · energy withdrawn & \textbf{\texttt{30.10\ µs}} · energy withdrawn & \textbf{\texttt{f32} \texttt{FPU} wins (\texttt{1.55×} speed)} --- \texttt{1.05\ MB} fits inside \texttt{32\ MB} L2-cache \\
+\textbf{\texttt{Apple\ M3\ Ultra}} (\texttt{XNU\ AMU} \texttt{reported\_j}) & \textbf{\texttt{Batch\ =\ 64}} & \texttt{45.79\ µs/tok} · energy withdrawn & \textbf{\texttt{17.79\ µs/tok}} · energy withdrawn & \textbf{\texttt{f32} \texttt{FPU} wins (\texttt{2.57×} speed)} --- vertical \texttt{NEON} \texttt{FPU} saturation \\
 \textbf{\texttt{AMD\ Zen\ 5}} (\texttt{1\ MB} L2-cache + \texttt{32\ MB} L3-cache, \texttt{Linux\ RAPL} \texttt{reported\_j}) & \textbf{\texttt{Batch\ =\ 1}} \emph{(L3-hot)} & \texttt{85.42\ µs} · \texttt{9,049.4\ µJ} & \textbf{\texttt{45.19\ µs} · \texttt{4,501.1\ µJ}} & \textbf{\texttt{f32} \texttt{FPU} wins (\texttt{1.89×} speed, \texttt{2.01×} lower \texttt{reported\_j})} --- \texttt{512b} \texttt{FPU} vs.~scalar gather \\
 \textbf{\texttt{AMD\ Zen\ 5}} (\texttt{Linux\ RAPL} \texttt{reported\_j}) & \textbf{\texttt{Batch\ =\ 64}} & \texttt{85.09\ µs/tok} · \texttt{8,490.5\ µJ} & \textbf{\texttt{17.91\ µs/tok} · \texttt{1,825.9\ µJ}} & \textbf{\texttt{f32} \texttt{FPU} wins (\texttt{4.75×} speed, \texttt{4.65×} lower \texttt{reported\_j})} --- compute-bound \texttt{FPU} dominance \\
 \end{longtable}

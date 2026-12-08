@@ -190,6 +190,9 @@
 }
 
 \vspace{6pt}
+\noindent\textbf{Corrected on 8 December 2026.} An energy figure this paper gives for \texttt{Apple\ M3\ Ultra} is the operating system's estimate of the central processing unit (CPU) energy of one process, and covers nothing else. Figures that do not stand as that are marked withdrawn.
+
+\vspace{6pt}
 % OpenIE Amber Left-Rule Summary Quote
 \noindent{\color{openieAmber}\vrule width 3pt}\hspace{8pt}%
 \parbox{\dimexpr\linewidth-11pt\relax}{%
@@ -625,7 +628,7 @@ In Phase 6 of the companion \href{https://research.openie.dev/papers/liquid-sili
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  \textbf{7th Substrate (\texttt{Verilog-2005} \texttt{liquid\_silicon\_pe}):} Lowering solidified ternary matrices and \texttt{4}-stage exact Pythagorean Givens-butterfly rotations directly into a multiplier-free (\texttt{0} \texttt{DSP} / \texttt{0} \texttt{FP16}) \texttt{15,833\ B} pipelined \texttt{Verilog-2005} processing element (\texttt{5}-cycle latency, initiation interval \texttt{II\ =\ 1}, \texttt{RTL} \texttt{BLAKE3} \texttt{c7829ef8bbf164a8...}) achieves \textbf{\texttt{512\ /\ 512} cycle-accurate bit-exact lane parity} under \texttt{Icarus\ Verilog} (\texttt{32} vectors, \texttt{b46fa3c15ffebac5832d2f38...}) and synthesizes via \texttt{Yosys} into \textbf{\texttt{81,431} \texttt{CMOS} cells, \texttt{2,011} \texttt{DFF} flip-flops, and \texttt{84,622} wire bits} (\texttt{2,433\ µJ} \texttt{XNU\ AMU} \texttt{reported\_j}).
+  \textbf{7th Substrate (\texttt{Verilog-2005} \texttt{liquid\_silicon\_pe}):} Lowering solidified ternary matrices and \texttt{4}-stage exact Pythagorean Givens-butterfly rotations directly into a multiplier-free (\texttt{0} \texttt{DSP} / \texttt{0} \texttt{FP16}) \texttt{15,833\ B} pipelined \texttt{Verilog-2005} processing element (\texttt{5}-cycle latency, initiation interval \texttt{II\ =\ 1}, \texttt{RTL} \texttt{BLAKE3} \texttt{c7829ef8bbf164a8...}) achieves \textbf{\texttt{512\ /\ 512} cycle-accurate bit-exact lane parity} under \texttt{Icarus\ Verilog} (\texttt{32} vectors, \texttt{b46fa3c15ffebac5832d2f38...}) and synthesizes via \texttt{Yosys} into \textbf{\texttt{81,431} \texttt{CMOS} cells, \texttt{2,011} \texttt{DFF} flip-flops, and \texttt{84,622} wire bits} (energy withdrawn).
 \item
   \textbf{Disaggregated Cross-Vendor \texttt{Qwen3-8B} Prefill \(\to\) Decode \texttt{KV} Teleportation:} Running \texttt{16}-token prefill over \texttt{4} solidified \texttt{Qwen3-8B-Q4\_K\_M.gguf} layers on \textbf{\texttt{Apple\ M3\ Ultra} (\texttt{ARM64} \texttt{macOS})}, teleporting \texttt{133,473\ B} (\texttt{WLIQKV01} integer \texttt{KV}-cache + solidified extents), and decoding \texttt{8} tokens remotely on \textbf{\texttt{AMD\ Zen\ 5} (\texttt{x86\_64} \texttt{Linux}: \texttt{169.2\ µs/tok}, \texttt{5,910\ tok/s}, \texttt{710.8\ mJ} \texttt{RAPL} \texttt{reported\_j})} or \textbf{\texttt{Qualcomm\ QCM6490} (\texttt{ARM64} \texttt{2.89\ W} Edge: \texttt{713.3\ µs/tok}, \texttt{1,402\ tok/s}, \texttt{22.4\ mJ} \texttt{qcom\_pmic} \texttt{measured\_j} = \texttt{31.74×} lower Decode joules)} produces the \textbf{identical \texttt{256}-bit \texttt{BLAKE3} \texttt{KV} and token digest} \texttt{3e59fcdab5a466a837ed1237dfeda3c015789e79f8b67f2bf6b1c8e3e876641b}---demonstrating that compute-heavy prompt prefill and low-wattage edge token decode can split freely across \texttt{x86\_64} and \texttt{ARM64} chipmakers without floating-point \texttt{KV} drift.
 \end{enumerate}

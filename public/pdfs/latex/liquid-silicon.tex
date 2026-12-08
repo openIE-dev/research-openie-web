@@ -190,6 +190,9 @@
 }
 
 \vspace{6pt}
+\noindent\textbf{Corrected on 8 December 2026.} An energy figure this paper gives for \texttt{Apple\ M3\ Ultra} is the operating system's estimate of the central processing unit (CPU) energy of one process, and covers nothing else. Figures that do not stand as that are marked withdrawn.
+
+\vspace{6pt}
 % OpenIE Amber Left-Rule Summary Quote
 \noindent{\color{openieAmber}\vrule width 3pt}\hspace{8pt}%
 \parbox{\dimexpr\linewidth-11pt\relax}{%
@@ -252,8 +255,7 @@ Adaptation (\texttt{LoRA}) plasticity, and a real-English \texttt{1}-bit
 \texttt{Bonsai-1.7B-Q1\_0} \texttt{248.3\ MB} counterexample-guided
 (\texttt{CEGIS}) compiler into \texttt{WAIOS-SLS} executing
 \textbf{\texttt{10,000} unseen English queries} in
-\textbf{\texttt{337\ ns/query} (\texttt{17.5\ mJ} \texttt{reported\_j},
-\texttt{86,997,466×} faster and \texttt{4,999.9×} lower J)} on
+\textbf{\texttt{337\ ns/query} (\texttt{86,997,466×} faster; energy withdrawn)} on
 \texttt{Apple\ M3\ Ultra} and \textbf{\texttt{1,259\ ns/query}
 (\texttt{815.0\ mJ} vs.\ \texttt{20.51\ kJ} = \texttt{161,647,890×}
 faster and \texttt{4,999.8×} lower \texttt{TI\ INA238}
@@ -1117,9 +1119,7 @@ reordering/duplication & \texttt{{[}{]}} (\texttt{0} axioms) \\
 vendor slot (\texttt{detected\_byzantine\_slot\ =\ 2}) in \texttt{0}
 retries & \texttt{{[}propext{]}} (\texttt{0} choice) \\
 \texttt{thermodynamic\_heterogeneous\_router\_strictly\_dominates\_static}
-& Impedance-matched \texttt{SLA} routing (\texttt{2.56\ J} fleet
-vs.~\texttt{4.10\ J} \texttt{AMD\ Zen\ 5} static = \texttt{1.60×} lower
-joules across \texttt{100} \texttt{SLA} requests) strictly dominates any
+& Impedance-matched \texttt{SLA} routing (the run's energy figures withdrawn) strictly dominates any
 single static host & \texttt{{[}{]}} (\texttt{0} axioms) \\
 \texttt{plastic\_lora\_overlay\_i64\_headroom\_and\_rollback\_exact} &
 Online \texttt{Titans} integer \texttt{LoRA} overlay worst-case
@@ -1297,7 +1297,7 @@ Verification)}{5.1 Multi-Host Benchmark Telemetry (H1 to H4 Verification)}}\labe
 \begin{minipage}[b]{\linewidth}\raggedright
 Demonstration \& metric
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-\texttt{Apple\ M3\ Ultra} (\texttt{AMU} \texttt{reported\_j})
+\texttt{Apple\ M3\ Ultra} (energy withdrawn)
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
 \texttt{AMD\ Zen\ 5} (\texttt{RAPL} \texttt{reported\_j})
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
@@ -1312,25 +1312,25 @@ Cross-vendor \texttt{BLAKE3} (\texttt{H\_proc\ =\ 0})
 \bottomrule\noalign{}
 \endlastfoot
 \textbf{1 · Future-Present Commit (\texttt{K\ =\ 4}, \texttt{H3})} &
-\textbf{\texttt{3.85\ µs}} (\texttt{8.2\ µJ/op} \texttt{reported\_j}) &
+\textbf{\texttt{3.85\ µs}} &
 \textbf{\texttt{3.45\ µs}} (\texttt{400\ µJ/op} \texttt{reported\_j}) &
 \textbf{\texttt{3.79\ µs}} (\texttt{225\ µJ/op} \texttt{measured\_j}) &
 \textbf{\texttt{4.61\ µs}} (\texttt{21.72×} vs.~cold) &
 \texttt{2b27c5fbaa181c67...} (\textbf{4/4 Exact}) \\
 \textbf{vs.~Local Reactive / \texttt{45\ ms} Cloud WAN} &
-\texttt{14.58×} (\texttt{17.76×} J) / \textbf{\texttt{11,679×}} &
+\texttt{14.58×} / \textbf{\texttt{11,679×}} &
 \texttt{14.79×} (\texttt{10.10×} J) / \textbf{\texttt{13,055×}} &
 \texttt{23.40×} (\texttt{16.80×} J) / \textbf{\texttt{11,886×}} &
 \texttt{21.72×} (\texttt{13.90×} J) / \textbf{\texttt{9,770×}} &
 \texttt{I1} conserved; \texttt{3,000} branches scrubbed \\
 \textbf{2 · Persistent 5-Paradigm Megakernel (\texttt{H1})} &
-\textbf{\texttt{27.32\ µs/pass}} (\texttt{100\ µJ} \texttt{reported\_j})
+\textbf{\texttt{27.32\ µs/pass}}
 & \textbf{\texttt{39.38\ µs/pass}} (\texttt{3.11\ mJ}
 \texttt{reported\_j}) & \textbf{\texttt{53.62\ µs/pass}}
 (\texttt{2.35\ mJ} \texttt{measured\_j}) & \textbf{\texttt{71.55×}
 speedup} & \texttt{8bf11de97ca9332a...} (\textbf{4/4 Exact}) \\
 \textbf{vs.~Fragmented Stack (\texttt{JSON} + Barriers)} &
-\textbf{\texttt{114.74×} faster} / \texttt{123.70×} lower J &
+\textbf{\texttt{114.74×} faster} &
 \textbf{\texttt{81.17×} faster} / \texttt{65.70×} lower J &
 \textbf{\texttt{77.80×} faster} / \textbf{\texttt{76.20×} lower
 \texttt{measured\_j}} & \textbf{\texttt{71.55×} faster} /
@@ -1340,11 +1340,10 @@ speedup} & \texttt{8bf11de97ca9332a...} (\textbf{4/4 Exact}) \\
 \texttt{19.6\ µs} vs.~\texttt{2,975\ µs} (\textbf{\texttt{151.55×}}) &
 \texttt{118.8\ µs} vs.~\texttt{1,712\ µs} (\textbf{\texttt{14.40×}}) &
 \texttt{86.9\ µs} vs.~\texttt{5,024\ µs} (\textbf{\texttt{57.80×}}) &
-\texttt{0}-bit \texttt{Int} Givens exactness & \texttt{14.50×–78.85×}
-lower J \\
+\texttt{0}-bit \texttt{Int} Givens exactness & \texttt{14.50×} and \texttt{55.75×}
+lower J (\texttt{RAPL}, \texttt{INA238}) \\
 \textbf{3 · Solidified Liquid Mill Core (\texttt{H2})} &
-\textbf{\texttt{25.99\ µs}} (\textbf{\texttt{53.00×}}, \texttt{39.68×}
-J) & \textbf{\texttt{30.94\ µs}} (\textbf{\texttt{33.14×}},
+\textbf{\texttt{25.99\ µs}} (\textbf{\texttt{53.00×}}) & \textbf{\texttt{30.94\ µs}} (\textbf{\texttt{33.14×}},
 \texttt{33.30×} J) & \textbf{\texttt{50.70\ µs}}
 (\textbf{\texttt{47.60×}}, \textbf{\texttt{42.10×}
 \texttt{measured\_j}}) & \textbf{\texttt{44.06×} speedup}
@@ -1459,8 +1458,7 @@ Cross-ISA \texttt{X-Liquid-Output-Blake3}
 \texttt{966.8\ µs} & \texttt{cb3dc0a1...} (\textbf{Exact}) \\
 \textbf{2 · \texttt{POST\ /v1/chat/completions}} \emph{(Auto-Distill +
 Falsifier Gate)} & \texttt{cold\_dense\_solidify} \emph{(mounts
-\texttt{WSLSZC01})} & \texttt{47.74\ ms} (\texttt{168.8\ mJ}
-\texttt{reported\_j}) & \texttt{59.14\ ms} (\texttt{3.26\ J}
+\texttt{WSLSZC01})} & \texttt{47.74\ ms} (energy withdrawn) & \texttt{59.14\ ms} (\texttt{3.26\ J}
 \texttt{reported\_j}) & \texttt{bd2777a4...} (\textbf{Exact}) \\
 \textbf{3 · \texttt{POST\ /v1/chat/completions}} \emph{(Hot Resident
 Mill Core)} & \textbf{\texttt{solidified\_mill\_core}} &
@@ -1523,13 +1521,13 @@ Cross-vendor \texttt{BLAKE3} (\texttt{32,768} \texttt{i32}s)
 \textbf{\texttt{193.50\ µs}} (\texttt{3.02\ µs/vec},
 \textbf{\texttt{33.27×}} standalone / \textbf{\texttt{46.29×}} cluster)
 & \texttt{655.92\ µs} (\texttt{10.25\ µs/vec}, \texttt{10.51×},
-\texttt{276.9\ mJ}) & \texttt{75c803d6c118a46ff6983589...} (\textbf{AMD
+energy withdrawn) & \texttt{75c803d6c118a46ff6983589...} (\textbf{AMD
 == Apple}) \\
 \textbf{\texttt{NVIDIA\ Jetson\ Thor} (\texttt{Blackwell}
 \texttt{Vulkan\ 595.78})} & \texttt{Apple\ M3\ Ultra} (\texttt{Metal}) &
 \textbf{\texttt{702.00\ µs}} (\texttt{10.97\ µs/vec},
 \textbf{\texttt{28.44×}} vs.~CPU) & \texttt{695.88\ µs}
-(\texttt{10.87\ µs/vec}, \texttt{9.72×}, \texttt{295.3\ mJ}) &
+(\texttt{10.87\ µs/vec}, \texttt{9.72×}, energy withdrawn) &
 \texttt{75c803d6c118a46ff6983589...} (\textbf{NVIDIA == Apple}) \\
 \textbf{\texttt{Qualcomm\ QCM6490} (\texttt{Adreno\ 643}
 \texttt{Turnip\ Vulkan\ 1.3})} & \texttt{Apple\ M3\ Ultra}
@@ -1590,8 +1588,7 @@ receipt bundles} (\texttt{Measured},
   while \textbf{\texttt{Yosys} (\texttt{synth})} maps the design to
   \textbf{\texttt{81,431} \texttt{CMOS} logic cells},
   \textbf{\texttt{2,011} \texttt{DFF} flip-flops}, and
-  \textbf{\texttt{84,622} wire bits} (\texttt{2,433\ µJ}
-  \texttt{Apple\ AMU} \texttt{reported\_j}).
+  \textbf{\texttt{84,622} wire bits} (energy withdrawn).
 \item
   \textbf{Online \texttt{Titans} Zero-Recompile Mill Core Plasticity
   (\texttt{plasticity.rs}):} To support test-time continual adaptation
@@ -1649,14 +1646,12 @@ Cross-vendor \texttt{KV} \& token \texttt{BLAKE3}
 \bottomrule\noalign{}
 \endlastfoot
 \textbf{\texttt{Apple\ M3\ Ultra} \(\to\) \texttt{AMD\ Zen\ 5}}
-(\texttt{x86\_64-linux}) & \texttt{2,106.6\ µs} (\texttt{314\ µJ}
-\texttt{AMU} \texttt{reported\_j}) & \textbf{\texttt{169.2\ µs/tok}
+(\texttt{x86\_64-linux}) & \texttt{2,106.6\ µs} (energy withdrawn) & \textbf{\texttt{169.2\ µs/tok}
 (\texttt{5,910\ tok/s})} & \texttt{710.8\ mJ} (\texttt{710,763\ µJ})
 \texttt{Linux\ RAPL} \texttt{reported\_j} & \texttt{3e59fcdab5a466a8...}
 (\textbf{Exact}) \\
 \textbf{\texttt{Apple\ M3\ Ultra} \(\to\) \texttt{Qualcomm\ QCM6490}}
-(\texttt{2.89\ W} Edge) & \texttt{2,060.3\ µs} (\texttt{524\ µJ}
-\texttt{AMU} \texttt{reported\_j}) & \textbf{\texttt{713.3\ µs/tok}
+(\texttt{2.89\ W} Edge) & \texttt{2,060.3\ µs} (energy withdrawn) & \textbf{\texttt{713.3\ µs/tok}
 (\texttt{1,402\ tok/s})} & \textbf{\texttt{22.4\ mJ}
 (\texttt{22,392\ µJ}) \texttt{qcom\_pmic} \texttt{measured\_j}}
 (\textbf{\texttt{31.74×} lower Decode J}) & \texttt{3e59fcdab5a466a8...}
@@ -1713,8 +1708,7 @@ formal, and foundry targets}:
   (\texttt{10.00\ ns} clock) with \texttt{setup\ WNS\ =\ +0.000\ ns} and
   \texttt{hold\ WNS\ =\ +0.000\ ns}} at \textbf{\texttt{22.675\ mW}
   (\texttt{226.75\ pJ/vector} \texttt{est\_j} \texttt{OpenSTA}
-  analytical cell model; \texttt{217.55\ mJ} \texttt{reported\_j}
-  \texttt{Apple\ AMU} host sign-off run)}, with
+  analytical cell model)}, with
   \textbf{\texttt{Magic\ DRC\ =\ 0}, \texttt{KLayout\ DRC\ =\ 0},
   \texttt{Route\ DRC\ =\ 0}, \texttt{netgen\ LVS\ =\ 0}, and
   \texttt{Antenna\ Violations\ =\ 0}}.
@@ -1808,8 +1802,7 @@ Bit-Exact Digest / Sign-Off Witness
 (\texttt{67,600\ µm²}, \texttt{3,113} stdcells, \texttt{12,359} insts) &
 \textbf{\texttt{100.00\ MHz}} \texttt{9}-corner \texttt{PVT}
 (\texttt{setup/hold\ WNS\ =\ +0.000\ ns}) & \textbf{\texttt{22.675\ mW}
-(\texttt{226.75\ pJ/vec} \texttt{est\_j} \texttt{OpenSTA})};
-\texttt{217.55\ mJ} \texttt{reported\_j} \texttt{AMU} &
+(\texttt{226.75\ pJ/vec} \texttt{est\_j} \texttt{OpenSTA})} &
 \texttt{fb5b26dae96f6f1c...} (\texttt{DRC\ =\ 0}, \texttt{LVS\ =\ 0},
 \texttt{Antenna\ =\ 0}) \\
 \textbf{Dual-Vendor \texttt{FPGA} Bitstreams} (\texttt{0} \texttt{DSP}
@@ -1844,8 +1837,7 @@ shunt on \texttt{Jetson\ Thor}) & \texttt{9455d0efa93b9a03...}
 adapt collapses \textbf{\texttt{62} (\texttt{0.41\%}) \(\to\)
 \texttt{13} rounds (\texttt{100.00\%} accept)} & \texttt{778.4} \(\to\)
 \textbf{\texttt{305.2\ µs/tok} (\texttt{2.55×} faster)} &
-\texttt{126.6\ mJ} \(\to\) \textbf{\texttt{77.2\ mJ}
-\texttt{reported\_j} (\texttt{AppleAmuCounter}, \texttt{1.64×} lower J)}
+energy withdrawn
 & \texttt{56ad662bf5232258...} (tokens) \& \texttt{8a556f72...}
 (\texttt{KV}) \\
 \end{longtable}
@@ -1889,8 +1881,7 @@ English-to-Liquid Compiler, \texttt{QCM6490} \texttt{HTP V68}, 5th Vendor
   Catches a live Pass-1 constant hallucination via \texttt{CEGIS} Pass-2 repair
   (\texttt{thermal.celsius\_to\_mk} \& \texttt{finance.settlement\_bps}),
   remounts \texttt{SlsVault}, and executes \textbf{\texttt{10,000} unseen English
-  queries} in \textbf{\texttt{337\ ns/query} (\texttt{17.5\ mJ} \texttt{reported\_j}
-  = \texttt{86,997,466×} faster \& \texttt{4,999.9×} lower J)} on
+  queries} in \textbf{\texttt{337\ ns/query} (\texttt{86,997,466×} faster; energy withdrawn)} on
   \texttt{M3\ Ultra} and \textbf{\texttt{1,259\ ns/query} (\texttt{815.0\ mJ}
   vs.\ \texttt{20.51\ kJ} = \texttt{161,647,890×} faster \& \texttt{4,999.8×}
   lower \texttt{TI\ INA238} \texttt{measured\_j})} on \texttt{Jetson\ Thor}
@@ -2051,9 +2042,7 @@ beats static dense execution after finite repeat count \(N^*\) &
 Distillation energy \(E_{\text{distill}}\) (\texttt{47.74–59.14\ ms}
 HTTP auto-distill) fails to amortize on purely one-shot (\(N = 1\)),
 zero-locality random token streams & Break-even occurs at
-\(N^* \approx 37\text{–}62\) calls on the HTTP gateway
-(\texttt{168.8\ mJ} distill vs.~\texttt{4.5\ mJ} cold delta on
-\texttt{M3\ Ultra}); strictly \texttt{N\ =\ 1} unique streams should
+\(N^* \approx 37\text{–}62\) calls on the HTTP gateway; strictly \texttt{N\ =\ 1} unique streams should
 bypass distillation \\
 \textbf{\texttt{LIQ-F4}} · \emph{Speculative Branch Miss Waste} &
 Capability-bounded \(K = 4\) \texttt{Future-Present} speculation
@@ -2067,8 +2056,7 @@ bytes after \texttt{WorldCommit} & \texttt{I1} conservation,
 \texttt{Titans} fast-weight collapse
 (\texttt{0.00\%–0.41\%\ -\textgreater{}\ 100.00\%} accept in
 \texttt{86.6–106.2\ µs}, cutting \texttt{Thor} \texttt{measured\_j}
-\texttt{2.62×} and \texttt{M3\ Ultra} \texttt{reported\_j}
-\texttt{1.64×}) verified; adaptive \(K \to 0\) throttling on
+\texttt{2.62×}) verified; adaptive \(K \to 0\) throttling on
 incompressible white-noise streams remains active \\
 \textbf{\texttt{LIQ-F5}} · \emph{Sub-Millisecond WAN Physics Floor} &
 \texttt{Future-Present} hides wide-area latency via local causal
