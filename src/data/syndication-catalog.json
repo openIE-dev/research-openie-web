@@ -3082,7 +3082,7 @@
       "energy_cost_j": {
         "evidence_class": "measured_j",
         "joules": null,
-        "meter_or_formula": "NVIDIA Jetson AGX Thor physical TI INA238 DC shunt (measured_j: 9.466 J legacy AIOS loop vs 0.554 J contained cascade = 17.09x cut), strictly separated from Apple M3 Ultra XNU AMU (15.47x reported_j) and AMD Zen 5 Linux RAPL (8.90x reported_j), plus bare-metal x86_64-unknown-none and riscv64gc-unknown-none-elf builds.",
+        "meter_or_formula": "NVIDIA Jetson AGX Thor physical TI INA238 DC shunt (measured_j: 9.466 J legacy AIOS loop vs 0.554 J contained cascade = 17.09x cut), strictly separated from Apple M3 Ultra XNU AMU (15.47x reported_j, the CPU energy of its process) and AMD Zen 5 Linux RAPL (8.90x reported_j), plus bare-metal x86_64-unknown-none and riscv64gc-unknown-none-elf builds.",
         "board_metered": true
       },
       "short_vertical_9x16": {
