@@ -13,7 +13,7 @@ board_metered: false
 
 *{{revision}}. Interactive bridge: [/hardware-constellation/](/hardware-constellation/). Data and code: [research.openie.dev/data/](/data/) · [Instruction-Set-Agnostic Computing](/papers/isa-agnostic-computing/).*
 
-> **Corrected on 8 December 2026.** An energy figure this paper gives for `Apple M3 Ultra` is the operating system's estimate of the CPU energy of one process, and covers nothing else. Figures that do not stand as that are marked withdrawn.
+> **Corrected on 8 December 2026.** An energy figure this paper gives for `Apple M3 Ultra` is the operating system's estimate of the central processing unit (CPU) energy of one process, and covers nothing else. Figures that do not stand as that are marked withdrawn.
 
 ## Abstract
 

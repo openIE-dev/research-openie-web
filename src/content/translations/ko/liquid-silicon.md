@@ -8,7 +8,7 @@ complete: false
 
 <div id="from-virtual-silicon-to-liquid-silicon-confluent-morphisms-live-mill-core-solidification-and-future-present-causal-speculation" class="anchor-alias" aria-hidden="true"></div>
 
-> **2026년 12월 8일 정정.** 이 논문이 `Apple M3 Ultra`에 대해 제시하는 에너지 수치는 한 프로세스의 CPU 에너지를 운영체제가 추정한 값이며 그 밖의 것은 포함하지 않는다. 그렇게 성립하지 않는 수치는 철회로 표시했다.
+> **2026년 12월 8일 정정.** 이 논문이 `Apple M3 Ultra`에 대해 제시하는 에너지 수치는 한 프로세스의 중앙처리장치(CPU) 에너지를 운영체제가 추정한 값이며 그 밖의 것은 포함하지 않는다. 그렇게 성립하지 않는 수치는 철회로 표시했다.
 
 <div id="abstract" class="anchor-alias" aria-hidden="true"></div>
 

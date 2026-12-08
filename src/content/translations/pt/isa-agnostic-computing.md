@@ -10,7 +10,7 @@ complete: true
 
 *Revisão e1f71e37, 1 de dezembro de 2026. Pontes interativas: [Hardware Constellation](/hardware-constellation/) · [Language Constellation](/constellation/). Dados e código: [research.openie.dev/data/](/data/).*
 
-> **Corrigido em 8 de dezembro de 2026.** Um valor de energia que este artigo dá para `Apple M3 Ultra` é a estimativa do sistema operacional da energia de CPU de um único processo e não cobre mais nada. Os valores que não se sustentam assim estão marcados como retirados.
+> **Corrigido em 8 de dezembro de 2026.** Um valor de energia que este artigo dá para `Apple M3 Ultra` é a estimativa do sistema operacional da energia da unidade central de processamento (CPU) de um único processo e não cobre mais nada. Os valores que não se sustentam assim estão marcados como retirados.
 
 <div id="abstract" class="anchor-alias" aria-hidden="true"></div>
 

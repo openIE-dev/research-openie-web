@@ -7,7 +7,7 @@ complete: false
 ---
 
 <div id="from-virtual-silicon-to-liquid-silicon-confluent-morphisms-live-mill-core-solidification-and-future-present-causal-speculation" class="anchor-alias" aria-hidden="true"></div>
-> **8 Aralık 2026'da düzeltildi.** Bu makalenin `Apple M3 Ultra` için verdiği enerji değeri, işletim sisteminin tek bir sürecin CPU enerjisine ilişkin tahminidir ve başka hiçbir şeyi kapsamaz. Bu şekilde geçerli olmayan değerler geri çekildi olarak işaretlenmiştir.
+> **8 Aralık 2026'da düzeltildi.** Bu makalenin `Apple M3 Ultra` için verdiği enerji değeri, işletim sisteminin tek bir sürecin merkezi işlem birimi (CPU) enerjisine ilişkin tahminidir ve başka hiçbir şeyi kapsamaz. Bu şekilde geçerli olmayan değerler geri çekildi olarak işaretlenmiştir.
 
 <div id="abstract" class="anchor-alias" aria-hidden="true"></div>
 

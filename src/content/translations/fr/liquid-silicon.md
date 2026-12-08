@@ -10,7 +10,7 @@ complete: true
 
 *Révision Wave-12, 2 décembre 2026. Pont interactif : [/liquid-silicon/](/liquid-silicon/). Données et code : [research.openie.dev/data/](/data/) · [Hardware Constellation](/hardware-constellation/).*
 
-> **Corrigé le 8 décembre 2026.** Une valeur d'énergie que cet article donne pour `Apple M3 Ultra` est l'estimation, par le système d'exploitation, de l'énergie CPU d'un seul processus, et ne couvre rien d'autre. Les valeurs qui ne tiennent pas à ce titre sont marquées comme retirées.
+> **Corrigé le 8 décembre 2026.** Une valeur d'énergie que cet article donne pour `Apple M3 Ultra` est l'estimation, par le système d'exploitation, de l'énergie de l'unité centrale de traitement (CPU) d'un seul processus, et ne couvre rien d'autre. Les valeurs qui ne tiennent pas à ce titre sont marquées comme retirées.
 
 <div id="abstract" class="anchor-alias" aria-hidden="true"></div>
 

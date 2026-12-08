@@ -10,7 +10,7 @@ complete: true
 
 *修订版 Wave-12，2026年12月2日。交互式桥接页：[/liquid-silicon/](/liquid-silicon/)。数据与代码：[research.openie.dev/data/](/data/) · [硬件星座（Hardware Constellation）](/hardware-constellation/)。*
 
-> **2026年12月8日更正。** 本文为 `Apple M3 Ultra` 给出的能耗数值，是操作系统对单个进程 CPU 能耗的估计，不包含其他任何部分。不能按此成立的数值已标为撤回。
+> **2026年12月8日更正。** 本文为 `Apple M3 Ultra` 给出的能耗数值，是操作系统对单个进程的中央处理器（CPU）能耗的估计，不包含其他任何部分。不能按此成立的数值已标为撤回。
 
 <div id="abstract" class="anchor-alias" aria-hidden="true"></div>
 

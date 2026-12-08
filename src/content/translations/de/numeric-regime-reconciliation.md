@@ -10,7 +10,7 @@ complete: true
 
 *Überarbeitung e1f71e37, 1. Dezember 2026. Interaktive Brücke: [/hardware-constellation/](/hardware-constellation/). Daten und Code: [research.openie.dev/data/](/data/) · [Befehlssatzunabhängiges Rechnen](/papers/isa-agnostic-computing/).*
 
-> **Korrigiert am 8. Dezember 2026.** Eine Energieangabe, die dieses Papier für `Apple M3 Ultra` macht, ist die Schätzung des Betriebssystems für die CPU-Energie eines einzelnen Prozesses und umfasst nichts anderes. Angaben, die so nicht gelten, sind als zurückgezogen markiert.
+> **Korrigiert am 8. Dezember 2026.** Eine Energieangabe, die dieses Papier für `Apple M3 Ultra` macht, ist die Schätzung des Betriebssystems für die Energie der Zentraleinheit (CPU) eines einzelnen Prozesses und umfasst nichts anderes. Angaben, die so nicht gelten, sind als zurückgezogen markiert.
 
 <div id="abstract" class="anchor-alias" aria-hidden="true"></div>
 

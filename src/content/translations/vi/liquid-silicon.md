@@ -7,7 +7,7 @@ complete: false
 ---
 
 <div id="from-virtual-silicon-to-liquid-silicon-confluent-morphisms-live-mill-core-solidification-and-future-present-causal-speculation" class="anchor-alias" aria-hidden="true"></div>
-> **Đính chính ngày 8 tháng 12 năm 2026.** Số liệu năng lượng mà bài này đưa ra cho `Apple M3 Ultra` là ước tính của hệ điều hành về năng lượng CPU của một tiến trình, và không bao gồm gì khác. Các số liệu không đứng vững theo nghĩa đó được đánh dấu là đã rút lại.
+> **Đính chính ngày 8 tháng 12 năm 2026.** Số liệu năng lượng mà bài này đưa ra cho `Apple M3 Ultra` là ước tính của hệ điều hành về năng lượng bộ xử lý trung tâm (CPU) của một tiến trình, và không bao gồm gì khác. Các số liệu không đứng vững theo nghĩa đó được đánh dấu là đã rút lại.
 
 <div id="abstract" class="anchor-alias" aria-hidden="true"></div>
 

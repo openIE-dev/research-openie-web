@@ -10,7 +10,7 @@ complete: true
 
 *修訂版 e1f71e37，2026年12月1日。互動式橋接圖譜：[/hardware-constellation/](/hardware-constellation/)。資料與程式碼：[research.openie.dev/data/](/data/) · [指令集無關計算（Instruction-Set-Agnostic Computing）](/papers/isa-agnostic-computing/)。*
 
-> **2026年12月8日更正。** 本文為 `Apple M3 Ultra` 給出的能耗數值，是作業系統對單一行程 CPU 能耗的估計，不包含其他任何部分。不能按此成立的數值已標為撤回。
+> **2026年12月8日更正。** 本文為 `Apple M3 Ultra` 給出的能耗數值，是作業系統對單一行程的中央處理器（CPU）能耗的估計，不包含其他任何部分。不能按此成立的數值已標為撤回。
 
 <div id="abstract" class="anchor-alias" aria-hidden="true"></div>
 

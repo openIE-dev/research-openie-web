@@ -10,7 +10,7 @@ complete: true
 
 *改訂 Wave-12、2026年12月2日。対話型ブリッジ：[/liquid-silicon/](/liquid-silicon/)。データおよびコード：[research.openie.dev/data/](/data/) · [Hardware Constellation](/hardware-constellation/)。*
 
-> **2026年12月8日訂正。** 本論文が `Apple M3 Ultra` について示すエネルギー値は、1つのプロセスの CPU エネルギーをオペレーティングシステムが推定したものであり、それ以外は含まない。そのように成り立たない値は撤回と記した。
+> **2026年12月8日訂正。** 本論文が `Apple M3 Ultra` について示すエネルギー値は、1つのプロセスの中央処理装置（CPU）のエネルギーをオペレーティングシステムが推定したものであり、それ以外は含まない。そのように成り立たない値は撤回と記した。
 
 <div id="abstract" class="anchor-alias" aria-hidden="true"></div>
 

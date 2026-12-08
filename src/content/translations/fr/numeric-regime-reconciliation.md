@@ -10,7 +10,7 @@ complete: true
 
 *Révision e1f71e37, 1er décembre 2026. Pont interactif : [/hardware-constellation/](/hardware-constellation/). Données et code : [research.openie.dev/data/](/data/) · [Calcul indépendant du jeu d'instructions](/papers/isa-agnostic-computing/).*
 
-> **Corrigé le 8 décembre 2026.** Une valeur d'énergie que cet article donne pour `Apple M3 Ultra` est l'estimation, par le système d'exploitation, de l'énergie CPU d'un seul processus, et ne couvre rien d'autre. Les valeurs qui ne tiennent pas à ce titre sont marquées comme retirées.
+> **Corrigé le 8 décembre 2026.** Une valeur d'énergie que cet article donne pour `Apple M3 Ultra` est l'estimation, par le système d'exploitation, de l'énergie de l'unité centrale de traitement (CPU) d'un seul processus, et ne couvre rien d'autre. Les valeurs qui ne tiennent pas à ce titre sont marquées comme retirées.
 
 <div id="abstract" class="anchor-alias" aria-hidden="true"></div>
 

@@ -10,7 +10,7 @@ complete: true
 
 *Überarbeitung Wave-12, 2. Dezember 2026. Interaktive Brücke: [/liquid-silicon/](/liquid-silicon/). Daten und Code: [research.openie.dev/data/](/data/) · [Hardware Constellation](/hardware-constellation/).*
 
-> **Korrigiert am 8. Dezember 2026.** Eine Energieangabe, die dieses Papier für `Apple M3 Ultra` macht, ist die Schätzung des Betriebssystems für die CPU-Energie eines einzelnen Prozesses und umfasst nichts anderes. Angaben, die so nicht gelten, sind als zurückgezogen markiert.
+> **Korrigiert am 8. Dezember 2026.** Eine Energieangabe, die dieses Papier für `Apple M3 Ultra` macht, ist die Schätzung des Betriebssystems für die Energie der Zentraleinheit (CPU) eines einzelnen Prozesses und umfasst nichts anderes. Angaben, die so nicht gelten, sind als zurückgezogen markiert.
 
 <div id="abstract" class="anchor-alias" aria-hidden="true"></div>
 

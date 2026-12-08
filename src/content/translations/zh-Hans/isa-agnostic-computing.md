@@ -10,7 +10,7 @@ complete: true
 
 *修订版 e1f71e37，2026年12月1日。交互式桥接图谱：[硬件星图（Hardware Constellation）](/hardware-constellation/) · [语言星图（Language Constellation）](/constellation/)。数据与代码：[research.openie.dev/data/](/data/)。*
 
-> **2026年12月8日更正。** 本文为 `Apple M3 Ultra` 给出的能耗数值，是操作系统对单个进程 CPU 能耗的估计，不包含其他任何部分。不能按此成立的数值已标为撤回。
+> **2026年12月8日更正。** 本文为 `Apple M3 Ultra` 给出的能耗数值，是操作系统对单个进程的中央处理器（CPU）能耗的估计，不包含其他任何部分。不能按此成立的数值已标为撤回。
 
 <div id="abstract" class="anchor-alias" aria-hidden="true"></div>
 

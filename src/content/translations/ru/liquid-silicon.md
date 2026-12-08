@@ -8,7 +8,7 @@ complete: false
 
 <div id="from-virtual-silicon-to-liquid-silicon-confluent-morphisms-live-mill-core-solidification-and-future-present-causal-speculation" class="anchor-alias" aria-hidden="true"></div>
 
-> **Исправлено 8 декабря 2026 года.** Значение энергии, которое статья приводит для `Apple M3 Ultra`, это оценка операционной системой энергии CPU одного процесса, и ничего другого оно не охватывает. Значения, которые в таком смысле не держатся, помечены как отозванные.
+> **Исправлено 8 декабря 2026 года.** Значение энергии, которое статья приводит для `Apple M3 Ultra`, это оценка операционной системой энергии центрального процессора (CPU) одного процесса, и ничего другого оно не охватывает. Значения, которые в таком смысле не держатся, помечены как отозванные.
 
 <div id="abstract" class="anchor-alias" aria-hidden="true"></div>
 
