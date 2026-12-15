@@ -176,7 +176,7 @@ body = body.replace('srcset="/', 'srcset="file://' + str(Path(src).resolve().par
 if id_ in ("spellcheck", "ai-coding-market", "interface-economics"):
     measure = ""
 elif id_ == "ai-has-a-body":
-    measure = '<div class="measurement"><strong>Evidence.</strong> Proposed anatomy and two exploratory software experiments. Process counter only (reported_j). No board measurement or per-action energy reading.</div>'
+    measure = '<div class="measurement"><strong>Evidence.</strong> Proposed anatomy and three exploratory software experiments. Process counter only (reported_j). No board measurement or per-action energy reading.</div>'
 elif id_ == "ai-reads-human":
     measure = (
         '<div class="measurement">\n'

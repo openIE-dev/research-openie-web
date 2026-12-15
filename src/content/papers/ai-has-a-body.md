@@ -13,7 +13,7 @@ board_metered: false
 
 *Open research study · Reference anatomy v0.1*
 
-[Explore the virtual body](/living/ai-has-a-body/body/) · [Comparative atlas](/living/ai-has-a-body/atlas/) · [14 A3 plates](/data/ai-has-a-body/atlas.pdf) · [Experiment 02 kit](/data/ai-has-a-body/experiment-02.zip)
+[Experiment 03 · Inventing a test](/living/ai-has-a-body/experiment-03/) · [Explore the virtual body](/living/ai-has-a-body/body/) · [Comparative atlas](/living/ai-has-a-body/atlas/) · [14 A3 plates](/data/ai-has-a-body/atlas.pdf) · [Experiment 02 kit](/data/ai-has-a-body/experiment-02.zip)
 
 [Founding manuscript](/data/ai-has-a-body/founding-draft.md) · [Interactive experiment](/living/ai-has-a-body/) · [Study kit with source and records](/data/ai-has-a-body/study-kit.zip)
 
@@ -221,6 +221,32 @@ A separate calibration set two allowances. The controller checked spending after
 [Download Experiment 02](/data/ai-has-a-body/experiment-02.zip) · [All policy totals and ranges](/data/ai-has-a-body/experiment-02.json) · [Explore the energy plate](/living/ai-has-a-body/atlas/#energy)
 
 This was a deterministic software intervention with a controller restart inside one process. We did not test language-model reasoning, an agent inventing its own test, or independent replication. The [Physarum comparison](/living/ai-has-a-body/atlas/#system-5) suggests a further experiment. If the saved byte is erased and only the routing structure persists, can that structure itself carry the agent’s history?
+
+## Experiment 03 · Can an agent invent its own test?
+
+We withheld the probe, the memory limit, the eviction rule and the possible connections. The agent could enter numbered lines, summarize a meeting, review available lines or check a clock. It chose the command sequence and which outputs to watch. The runner compared those outputs between jobs. A pass required all 216 changes detected immediately and no false alarms on 1,296 stable boundaries.
+
+### The model watched the wrong signal
+
+In twelve fresh conversations, Qwen3-8B had three practice trials each. All twelve final proposals watched only the serial summary. It stayed correct under both arrangements. Eight proposals also selected nonexistent output positions and were scored as abstentions. An exploratory change to the prompt encouraged more varied trials. None of the next twelve passed. Seven watched the clock and raised an alarm on every job, including every unchanged case.
+
+### A separate search agent
+
+We then tested a randomized search policy. It ran each candidate twice in each of two practice sessions. It retained outputs that repeated within a session and differed between sessions. We supplied this selection rule. The agent chose the actions, quantities, order and signals. It had repeated observations and a larger budget than the language model.
+
+| Maximum candidates per search | Found a practice difference | Passed at 12 and 16 slots | Passed at 24 slots |
+| --- | --- | --- | --- |
+| 3 | 19 | 16 | 10 |
+| 36 | 91 | 77 | 40 |
+| 144 | 100 | 85 | 42 |
+
+The rows follow the same 100 searches with different stopping limits. Practice used 14 slots. Of the 85 primary passes, 39 also passed at 24 slots. Holding the review at its baseline value erased every detection. Simply watching all outputs of the first random program passed twice in 100 runs.
+
+The first search found a test on its fourth try. It reviewed an empty store, entered 17 lines, summarized in four parts and watched the final review. In a 16-slot store, lines 2–17 survived with separate storage and 6–17 with shared storage. At 24 slots both routes retained every line. The connection could still change while this test stayed silent.
+
+[Replay all 100 discoveries](/living/ai-has-a-body/experiment-03/) · [Download prompts, traces, code and verification](/data/ai-has-a-body/experiment-03.zip)
+
+Can the agent recognize that its own test has lost sensitivity and develop a replacement?
 
 ## References
 

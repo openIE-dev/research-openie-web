@@ -288,6 +288,15 @@ export function getRceSpecChapters() {
 
 export const LIVING_INSTRUMENTS = [
   {
+    id: 'ai-body-experiment-03',
+    title: 'AI Has A Body · Can an agent invent its own test?',
+    path: '/living/ai-has-a-body/experiment-03/',
+    url: BASE + '/living/ai-has-a-body/experiment-03/',
+    paper_id: 'ai-has-a-body',
+    controls: ['search run', 'memory slots', 'review mask', 'conversation', 'candidate limit'],
+    description: 'Replay 100 searches and examine the 24 language-model proposals.',
+  },
+  {
     id: 'ai-body-atlas',
     title: 'AI Has A Body · Comparative atlas',
     path: '/living/ai-has-a-body/atlas/',

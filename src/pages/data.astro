@@ -6,6 +6,8 @@ const hrefOf = (p: string) => (p.startsWith('http') || p.startsWith('/')) ? p : 
 const labelOf = (p: string) => p.replace(/^https:\/\/github\.com\//, '');
 const groups = [
   { id: 'ai-has-a-body', aliases: [], title: 'AI Has A Body', paper: '/papers/ai-has-a-body/', rows: [
+    ['Experiment 03 · Can an agent invent its own test?', '/data/ai-has-a-body/experiment-03.zip', '24 language-model conversations, 100 searches, frozen programs, replay and an independent scoring implementation.'],
+    ['Experiment 03 · Interactive replay', '/living/ai-has-a-body/experiment-03/', 'Inspect each discovery and change the memory limit.'],
     ['Experiment 02 · Controller restart and readback ablation', '/data/ai-has-a-body/experiment-02.zip', '15,120 audited requests, source, pre-run controls, calibration, 110 process windows and independent checker.'],
     ['Comparative atlas · 14 plates', '/data/ai-has-a-body/atlas.pdf', 'A3 landscape. Eight organism studies, interface map and paired experiment.'],
     ['Virtual body', '/living/ai-has-a-body/body/', 'Inspect the eight proposed systems and change the working connection.'],
