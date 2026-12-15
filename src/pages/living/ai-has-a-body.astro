@@ -68,11 +68,11 @@ const rows = fs.readFileSync('public/data/ai-has-a-body/forks.jsonl','utf8').tri
   })();
 </script>
 <style>
-  #body-lab{max-width:66rem;margin:auto;padding:4rem 1.2rem 6rem;color:#cdd6e5;line-height:1.65}
-  a{color:#ffd282;text-decoration:underline;text-underline-offset:4px}
+  #body-lab{max-width:66rem;margin:auto;padding:4rem 1.2rem 6rem;color:var(--color-brand-light);line-height:1.65}
+  a{color:var(--color-brand-amber);text-decoration:underline;text-underline-offset:4px}
   .eyebrow,label,.key,.forecast{font: .8rem/1.5 ui-monospace,monospace}
   .eyebrow{letter-spacing:.09em;text-transform:uppercase}
-  h1,h2,.score{color:#f9fafb;line-height:1.1;letter-spacing:-.035em;font-weight:650}
+  h1,h2,.score{color:var(--color-brand-white);line-height:1.1;letter-spacing:-.035em;font-weight:650}
   h1{font-size:clamp(2.4rem,5vw,4rem);margin:1.5rem 0}
   h2,.score{font-size:1.45rem;margin:2rem 0 .8rem}
   p{max-width:70ch;margin:.8rem 0}
@@ -82,13 +82,15 @@ const rows = fs.readFileSync('public/data/ai-has-a-body/forks.jsonl','utf8').tri
   button{cursor:pointer;font-size:.9rem}
   button:hover,select:hover{border-color:#ffc976}
   section{background:#101825;border:1px solid #38475a;padding:clamp(.9rem,2vw,1.6rem);border-radius:.8rem}
+  section{color:#cdd6e5}
+  section h2,.score{color:#f9fafb}
   section h2{margin-top:0}
   .strip,.extra{display:grid;grid-template-columns:repeat(8,1fr);gap:.25rem;margin-top:.3rem;min-height:2.25rem}
   .strip{margin-top:1.5rem}
   .key{display:flex;gap:1rem;flex-wrap:wrap}
-  .key span:before{content:'';display:inline-block;width:.8rem;height:.8rem;background:#96e1d9;margin-right:.45rem;vertical-align:middle}
+  .key span:before{content:'';display:inline-block;width:.8rem;height:.8rem;border:1px solid #588885;background:#96e1d9;margin-right:.45rem;vertical-align:middle}
   #cases :global(.strip span),#cases :global(.extra span){text-align:center;color:#112330;font:bold .87rem/2.25rem ui-monospace,monospace;background:#96e1d9;border-radius:.2rem}
-  #cases :global(span.note),.key span:nth-child(2):before{background:#ffc976}
+  #cases :global(span.note),.key span:nth-child(2):before{background:#ffc976;border-color:#ac6d1c}
   #cases :global(span.free),.key span:last-child:before{background:transparent;border:1px dashed #78849a}
   .forecast{color:#a9b9d3}
   @media(min-width:760px){form{grid-template-columns:repeat(4,minmax(0,1fr))}}
