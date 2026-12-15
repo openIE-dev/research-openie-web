@@ -128,3 +128,6 @@ buttons.forEach((b,i)=>b.onclick=()=>{{
 }});
 }})();
 </script></body></html>''')
+
+    if not offline:
+        dest.write_text(dest.read_text().replace(base,'').replace('JoulesPerBit  /','OpenIE  /'))
