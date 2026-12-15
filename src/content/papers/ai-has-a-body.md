@@ -13,7 +13,7 @@ board_metered: false
 
 *Open research study · Reference anatomy v0.1*
 
-[Founding manuscript](https://research.joulesperbit.ai/data/ai-has-a-body/founding-draft.md) · [Interactive experiment](https://research.joulesperbit.ai/living/ai-has-a-body/) · [Study kit with source and records](https://research.joulesperbit.ai/data/ai-has-a-body/study-kit.zip)
+[Founding manuscript](/data/ai-has-a-body/founding-draft.md) · [Interactive experiment](/living/ai-has-a-body/) · [Study kit with source and records](/data/ai-has-a-body/study-kit.zip)
 
 ## Abstract
 
@@ -148,7 +148,7 @@ A meeting assistant owes two things, a summary now and an exact transcript later
 
 This is a small test of the relationship between persistent structure, dataflow and control. The program extracts marked decisions from synthetic text. It receives the storage arrangement as input. It uses no language model and does not discover its own anatomy.
 
-We crossed two capacities (12 and 16), three initial line counts (8, 10 and 12), three scratch sizes (2, 4 and 6) and two placements. From each of the 36 states we ran three independent actions, giving [108 recorded outcomes](https://research.joulesperbit.ai/data/ai-has-a-body/forks.jsonl). A staged action reuses a single working slot. Deferral makes no writes and delivers no summary.
+We crossed two capacities (12 and 16), three initial line counts (8, 10 and 12), three scratch sizes (2, 4 and 6) and two placements. From each of the 36 states we ran three independent actions, giving [108 recorded outcomes](/data/ai-has-a-body/forks.jsonl). A staged action reuses a single working slot. Deferral makes no writes and delivers no summary.
 
 | Action or policy | Correct summaries | Intact transcripts | Both obligations |
 | --- | ---: | ---: | ---: |
@@ -162,7 +162,7 @@ Seven of eighteen matched batch pairs differed in transcript survival. Without p
 
 The Darwin process counter failed to advance in 9 of 20 short windows. We retained them and excluded the short series from ranking. All 20 longer windows advanced. Always staging had the lowest median process reading in this implementation. The readings cover repeated work (`reported_j`). No individual fork has a joule measurement. There was no board meter, closed metabolic loop or test of all eight organs.
 
-[Replay the paired cases](https://research.joulesperbit.ai/living/ai-has-a-body/) or [download the protocol, scripts, results and checksums](https://research.joulesperbit.ai/data/ai-has-a-body/study-kit.zip). The protocol was fixed locally before execution. The longer counter run was a follow-up.
+[Replay the paired cases](/living/ai-has-a-body/) or [download the protocol, scripts, results and checksums](/data/ai-has-a-body/study-kit.zip). The protocol was fixed locally before execution. The longer counter run was a follow-up.
 
 ### Next question
 

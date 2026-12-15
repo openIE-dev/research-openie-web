@@ -376,6 +376,7 @@ header = (
 )
 
 if id_ == "ai-has-a-body":
+    body = body.replace('href="/', 'href="https://research.joulesperbit.ai/')
     header = header.replace("research.openie.dev", "research.joulesperbit.ai")
 
 doc = (
