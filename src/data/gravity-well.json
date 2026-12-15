@@ -59,7 +59,7 @@
         "but": "A list of tools says little about the energy they draw or the working space they share.",
         "therefore": "We propose eight organ systems and specify the signals each must exchange. The agent can ask what an action will cost and what it can still do afterward."
       },
-      "keyNumberPlain": "Eight proposed organ systems. In a separate software pilot, all 36 batch summaries were correct. Seven lost pending transcript lines.",
+      "keyNumberPlain": "Eight proposed organ systems. A controlled probe detected 216 of 216 hidden changes. Blocking the readback removed all 216 detections.",
       "plainFalsifier": "If a simpler inventory predicts the same losses and preserves the same abilities at equal or lower cost, the extra anatomy needs a better justification."
     },
     "from-ephemeral-inference-to-compiled-agency": {

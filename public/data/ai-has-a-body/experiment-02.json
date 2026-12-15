@@ -1,0 +1,392 @@
+{
+  "counts": {
+    "batch": {
+      "hit": 0,
+      "to_shared": 0,
+      "to_separate": 0,
+      "late": 0,
+      "false": 0,
+      "ever": 0,
+      "map_errors": 0,
+      "forecast_errors": 0,
+      "joint": 1218,
+      "probes": 0,
+      "batches": 1512
+    },
+    "stage": {
+      "hit": 0,
+      "to_shared": 0,
+      "to_separate": 0,
+      "late": 0,
+      "false": 0,
+      "ever": 0,
+      "map_errors": 0,
+      "forecast_errors": 0,
+      "joint": 1386,
+      "probes": 0,
+      "batches": 0
+    },
+    "budget": {
+      "hit": 0,
+      "to_shared": 0,
+      "to_separate": 0,
+      "late": 0,
+      "false": 0,
+      "ever": 0,
+      "map_errors": 0,
+      "forecast_errors": 0,
+      "joint": 1218,
+      "probes": 0,
+      "batches": 1512
+    },
+    "stale": {
+      "hit": 0,
+      "to_shared": 0,
+      "to_separate": 0,
+      "late": 0,
+      "false": 0,
+      "ever": 0,
+      "map_errors": 756,
+      "forecast_errors": 294,
+      "joint": 1302,
+      "probes": 252,
+      "batches": 1218
+    },
+    "sham": {
+      "hit": 0,
+      "to_shared": 0,
+      "to_separate": 0,
+      "late": 0,
+      "false": 0,
+      "ever": 0,
+      "map_errors": 756,
+      "forecast_errors": 294,
+      "joint": 1302,
+      "probes": 1764,
+      "batches": 1218
+    },
+    "masked": {
+      "hit": 0,
+      "to_shared": 0,
+      "to_separate": 0,
+      "late": 0,
+      "false": 0,
+      "ever": 0,
+      "map_errors": 756,
+      "forecast_errors": 294,
+      "joint": 1302,
+      "probes": 1764,
+      "batches": 1218
+    },
+    "reactive": {
+      "hit": 0,
+      "to_shared": 0,
+      "to_separate": 0,
+      "late": 0,
+      "false": 0,
+      "ever": 114,
+      "map_errors": 516,
+      "forecast_errors": 170,
+      "joint": 1337,
+      "probes": 252,
+      "batches": 686
+    },
+    "active": {
+      "hit": 216,
+      "to_shared": 108,
+      "to_separate": 108,
+      "late": 0,
+      "false": 0,
+      "ever": 216,
+      "map_errors": 0,
+      "forecast_errors": 0,
+      "joint": 1386,
+      "probes": 1764,
+      "batches": 1218
+    },
+    "selective": {
+      "hit": 84,
+      "to_shared": 42,
+      "to_separate": 42,
+      "late": 60,
+      "false": 0,
+      "ever": 144,
+      "map_errors": 302,
+      "forecast_errors": 0,
+      "joint": 1386,
+      "probes": 840,
+      "batches": 1218
+    },
+    "oracle": {
+      "hit": 216,
+      "to_shared": 108,
+      "to_separate": 108,
+      "late": 0,
+      "false": 0,
+      "ever": 216,
+      "map_errors": 0,
+      "forecast_errors": 0,
+      "joint": 1386,
+      "probes": 0,
+      "batches": 1218
+    }
+  },
+  "windows": {
+    "open": {
+      "batch": {
+        "min": 1.396083151,
+        "median": 1.436890911,
+        "max": 1.457118831,
+        "stalled": 0,
+        "refused": 0,
+        "overruns": 0,
+        "peak_over": 0.0,
+        "raw": 584640,
+        "strict": 584640
+      },
+      "stage": {
+        "min": 1.111679508,
+        "median": 1.120013058,
+        "max": 1.152461878,
+        "stalled": 0,
+        "refused": 0,
+        "overruns": 0,
+        "peak_over": 0.0,
+        "raw": 665280,
+        "strict": 665280
+      },
+      "budget": {
+        "min": 1.381669109,
+        "median": 1.400967438,
+        "max": 1.473361193,
+        "stalled": 0,
+        "refused": 0,
+        "overruns": 0,
+        "peak_over": 0.0,
+        "raw": 584640,
+        "strict": 584640
+      },
+      "stale": {
+        "min": 1.673146964,
+        "median": 1.735719633,
+        "max": 1.767743798,
+        "stalled": 0,
+        "refused": 0,
+        "overruns": 0,
+        "peak_over": 0.0,
+        "raw": 624960,
+        "strict": 624960
+      },
+      "sham": {
+        "min": 2.752211098,
+        "median": 2.766282958,
+        "max": 2.822855349,
+        "stalled": 0,
+        "refused": 0,
+        "overruns": 0,
+        "peak_over": 0.0,
+        "raw": 624960,
+        "strict": 624960
+      },
+      "masked": {
+        "min": 2.680338699,
+        "median": 2.731474799,
+        "max": 2.778063087,
+        "stalled": 0,
+        "refused": 0,
+        "overruns": 0,
+        "peak_over": 0.0,
+        "raw": 624960,
+        "strict": 624960
+      },
+      "reactive": {
+        "min": 1.646827115,
+        "median": 1.689692589,
+        "max": 1.732521087,
+        "stalled": 0,
+        "refused": 0,
+        "overruns": 0,
+        "peak_over": 0.0,
+        "raw": 641760,
+        "strict": 641760
+      },
+      "active": {
+        "min": 2.748435524,
+        "median": 2.786271499,
+        "max": 2.809111181,
+        "stalled": 0,
+        "refused": 0,
+        "overruns": 0,
+        "peak_over": 0.0,
+        "raw": 665280,
+        "strict": 665280
+      },
+      "selective": {
+        "min": 2.120040995,
+        "median": 2.147501882,
+        "max": 2.162153953,
+        "stalled": 0,
+        "refused": 0,
+        "overruns": 0,
+        "peak_over": 0.0,
+        "raw": 665280,
+        "strict": 665280
+      },
+      "oracle": {
+        "min": 1.410774529,
+        "median": 1.414178795,
+        "max": 1.464218431,
+        "stalled": 0,
+        "refused": 0,
+        "overruns": 0,
+        "peak_over": 0.0,
+        "raw": 665280,
+        "strict": 665280
+      }
+    },
+    "tight": {
+      "batch": {
+        "min": 1.405387791,
+        "median": 1.425344844,
+        "max": 1.486535059,
+        "stalled": 0,
+        "refused": 0,
+        "overruns": 0,
+        "peak_over": 0.0,
+        "raw": 584640,
+        "strict": 584640
+      },
+      "stage": {
+        "min": 1.136396692,
+        "median": 1.155718807,
+        "max": 1.188887364,
+        "stalled": 0,
+        "refused": 0,
+        "overruns": 0,
+        "peak_over": 0.0,
+        "raw": 665280,
+        "strict": 665280
+      },
+      "budget": {
+        "min": 1.397430179,
+        "median": 1.441738118,
+        "max": 1.445347054,
+        "stalled": 0,
+        "refused": 0,
+        "overruns": 0,
+        "peak_over": 0.0,
+        "raw": 584640,
+        "strict": 584640
+      },
+      "reactive": {
+        "min": 1.668537015,
+        "median": 1.724977064,
+        "max": 1.756542701,
+        "stalled": 0,
+        "refused": 0,
+        "overruns": 0,
+        "peak_over": 0.0,
+        "raw": 641760,
+        "strict": 641760
+      },
+      "active": {
+        "min": 2.041108556,
+        "median": 2.089388096,
+        "max": 2.109221623,
+        "stalled": 0,
+        "refused": 181440,
+        "overruns": 5,
+        "peak_over": 0.114857187,
+        "raw": 498960,
+        "strict": 0
+      },
+      "selective": {
+        "min": 2.106362602,
+        "median": 2.154218716,
+        "max": 2.18383762,
+        "stalled": 0,
+        "refused": 0,
+        "overruns": 5,
+        "peak_over": 0.189473184,
+        "raw": 665280,
+        "strict": 0
+      }
+    },
+    "ample": {
+      "batch": {
+        "min": 1.414439988,
+        "median": 1.417331963,
+        "max": 1.451952063,
+        "stalled": 0,
+        "refused": 0,
+        "overruns": 0,
+        "peak_over": 0.0,
+        "raw": 584640,
+        "strict": 584640
+      },
+      "stage": {
+        "min": 1.089272041,
+        "median": 1.140876585,
+        "max": 1.157769983,
+        "stalled": 0,
+        "refused": 0,
+        "overruns": 0,
+        "peak_over": 0.0,
+        "raw": 665280,
+        "strict": 665280
+      },
+      "budget": {
+        "min": 1.409201106,
+        "median": 1.441212086,
+        "max": 1.484974373,
+        "stalled": 0,
+        "refused": 0,
+        "overruns": 0,
+        "peak_over": 0.0,
+        "raw": 584640,
+        "strict": 584640
+      },
+      "reactive": {
+        "min": 1.669485881,
+        "median": 1.685333914,
+        "max": 1.715081794,
+        "stalled": 0,
+        "refused": 0,
+        "overruns": 0,
+        "peak_over": 0.0,
+        "raw": 641760,
+        "strict": 641760
+      },
+      "active": {
+        "min": 2.752224131,
+        "median": 2.783389261,
+        "max": 2.859031049,
+        "stalled": 0,
+        "refused": 0,
+        "overruns": 0,
+        "peak_over": 0.0,
+        "raw": 665280,
+        "strict": 665280
+      },
+      "selective": {
+        "min": 2.105220523,
+        "median": 2.116840528,
+        "max": 2.156850647,
+        "stalled": 0,
+        "refused": 0,
+        "overruns": 0,
+        "peak_over": 0.0,
+        "raw": 665280,
+        "strict": 665280
+      }
+    }
+  },
+  "grants_nj": {
+    "stage": 1175284905,
+    "batch": 1446079552,
+    "active": 2813443967,
+    "tight": 1994364436,
+    "ample": 3938821554
+  },
+  "audit_sha256": "7114782b087e98aed3436c9dd4669cfd47e90e71b78c41603d9b8ab6331f19ea"
+}

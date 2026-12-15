@@ -288,6 +288,24 @@ export function getRceSpecChapters() {
 
 export const LIVING_INSTRUMENTS = [
   {
+    id: 'ai-body-atlas',
+    title: 'AI Has A Body · Comparative atlas',
+    path: '/living/ai-has-a-body/atlas/',
+    url: BASE + '/living/ai-has-a-body/atlas/',
+    paper_id: 'ai-has-a-body',
+    controls: ['organism', 'detection timing'],
+    description: 'Eight organisms, eight proposed interfaces and a hidden-change experiment.',
+  },
+  {
+    id: 'ai-body-model',
+    title: 'AI Has A Body · Virtual body',
+    path: '/living/ai-has-a-body/body/',
+    url: BASE + '/living/ai-has-a-body/body/',
+    paper_id: 'ai-has-a-body',
+    controls: ['rotation', 'zoom', 'organs', 'working connection', 'readback'],
+    description: 'Inspect the reference anatomy and the consequence of changing one connection.',
+  },
+  {
     id: 'ai-has-a-body',
     title: 'AI Has A Body · What survives the next action?',
     path: '/living/ai-has-a-body/',

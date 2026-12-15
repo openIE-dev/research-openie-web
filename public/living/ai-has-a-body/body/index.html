@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Virtual body · AI Has A Body</title>
+<meta name="description" content="Inspect a virtual agent’s eight organ systems, change its working connection and test its ability to sense the change.">
+<style>
+@font-face{font-family:Inter;src:url('/fonts/inter-latin.woff2')}@font-face{font-family:Space;src:url('/fonts/space-grotesk-latin.woff2')}@font-face{font-family:Jet;src:url('/fonts/jetbrains-mono-latin.woff2')}
+body{margin:0;background:#060d19}
+#vb{--ice:#71eadc;--muted:#b9c9da;--line:#2a3a50;--amber:#ffba64;background:#060d19;color:#eef7ff;font:16px/1.55 Inter,Arial,sans-serif;max-width:1590px;margin:auto;padding:22px 3vw 55px}
+#vb *{box-sizing:border-box}
+#vb .top,#vb .tools,#vb .ribbon{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+#vb a{color:var(--ice);text-underline-offset:4px}
+#vb .top{justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:16px;font:14px Jet,monospace}
+#vb h1,#vb h2,#vb p{margin:0;color:inherit;padding:0}
+#vb h1,#vb h2{font:600 clamp(31px,3vw,52px)/1.06 Space,Arial,sans-serif;letter-spacing:-.045em}
+#vb h2{font-size:29px}
+#vb .lab{display:grid;grid-template-columns:minmax(200px,20%) minmax(320px,1fr) minmax(295px,26%);gap:2.3vw;margin:24px auto;align-items:center}
+#vb .hint,#vb p{color:var(--muted)}
+#vb .micro{font:12px/1.55 Jet,monospace;text-transform:uppercase;letter-spacing:.09em;color:var(--ice)}
+#vb button,#vb select{cursor:pointer;background:#0c1726;border:1px solid #42536a;border-radius:6px;padding:11px 15px;color:#e6eff8;font:500 14px Inter,Arial;min-height:43px}
+#vb button:hover,#vb button:focus-visible,#vb select:focus-visible{border-color:var(--ice);color:white}
+#vb button[aria-pressed=true]{background:#0c3438;border-color:#297974;color:var(--ice)}
+#vb .organs{display:grid;gap:4px;margin:23px 0}
+#vb .organs button{text-align:left;padding:11px;border-width:0 0 1px;border-radius:0;background:transparent;border-color:#273647;font-size:15px}
+#vb .organs button[aria-pressed=true]{background:#0b282f;box-shadow:inset 3px 0 var(--ice)}
+#vb .organs span{display:inline-block;width:32px;color:#81a3be;font:13px Jet,monospace}
+#vb .field{position:relative;isolation:isolate;border-radius:15px;overflow:hidden;background:radial-gradient(ellipse at 50% 48%,#233950 0%,#0a1729 52%,#060d19 78%);min-width:0}
+#vb .field:before{content:'';position:absolute;inset:5% 0;background:linear-gradient(90deg,#8cf8ff0b 1px,transparent 1px),linear-gradient(#8cf8ff0b 1px,transparent 1px);background-size:42px 42px;pointer-events:none;mask-image:radial-gradient(black,transparent 78%)}
+#vb #viewport{position:relative;height:clamp(555px,72vh,860px);touch-action:none;cursor:grab;outline-offset:-2px}
+#vb #viewport canvas,#vb #poster{width:100%;height:100%;object-fit:contain;display:block}
+#vb #poster{position:absolute;inset:0;pointer-events:none}
+#vb #poster[hidden]{display:none}
+#vb #viewport:active{cursor:grabbing}
+#vb .tools{justify-content:center;gap:6px;padding:6px 0}
+#vb .tools button{padding:8px 12px;min-width:42px}
+#vb .hud{position:absolute;left:15px;top:10px;pointer-events:none}
+#vb .hint{text-align:center;font-size:13px;margin-top:8px}
+#vb .info{display:flex;flex-direction:column;gap:16px}
+#vb .info code{color:var(--amber);font:14px Jet,monospace;overflow-wrap:anywhere}
+#vb .info .readout{border-block:1px solid var(--line);padding:16px 0;display:grid;gap:12px;font-size:14px}
+#vb .readout div{display:flex;justify-content:space-between;gap:10px}
+#vb .readout b{color:var(--ice);text-align:right}
+#vb .test{border-top:1px solid var(--line);padding-top:30px;display:grid;grid-template-columns:1fr 1.15fr;gap:5%;align-items:start}
+#vb .test h2{margin:8px 0 16px}
+#vb .ribbon{margin:17px 0}
+#vb label{display:grid;gap:6px;font-size:13px;flex:1}
+#vb select{width:100%;min-width:0}
+#vb #run{background:var(--ice);border-color:var(--ice);color:#052124;font-weight:650}
+#vb .log{padding:22px;background:#0d1929;border:1px solid var(--line);border-radius:12px}
+#vb .slots{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;margin:9px 0 18px}
+#vb .slots i{background:#82dfd6;color:#0a1824;text-align:center;font:14px/40px Jet,monospace;border-radius:3px}
+#vb .slots i.note{background:#ffbc65}#vb .slots i.empty{background:#1b314a;color:#abbace}
+#vb .fine{font-size:13px}
+#vb #verdict{font-size:18px;line-height:1.4;color:white;margin:8px 0}
+#vb .guide{margin-top:32px;border-top:1px solid var(--line);padding-top:20px;font-size:14px}
+@media(max-width:1000px){#vb .lab{grid-template-columns:1fr 1.6fr}#vb .info{grid-column:span 2;display:grid;grid-template-columns:1fr 1fr}#vb .info .readout{grid-row:span 3}#vb .test{grid-template-columns:1fr;gap:22px}}
+@media(max-width:680px){#vb{padding:14px 16px 45px}#vb .lab{display:flex;flex-direction:column;align-items:stretch;gap:16px}#vb .left{display:contents}#vb .field{order:1}#vb .organs{order:2;grid-template-columns:1fr 1fr;margin:0}#vb .left>a{order:4}#vb .info{order:3;display:flex}#vb #viewport{height:460px}#vb .organs button{padding:10px 4px;font-size:14px}#vb .organs span{width:26px}#vb .tools button{padding:6px 9px}#vb .test .log{padding:15px}#vb .slots i{font-size:12px}#vb .ribbon{align-items:stretch}#vb label{min-width:130px}#vb .micro{font-size:11px}}
+</style></head>
+<body><main id="vb">
+<div class="top"><a href="/papers/ai-has-a-body/">← AI Has A Body</a><a href="/living/ai-has-a-body/atlas/">Biological atlas ↗</a></div>
+<div class="lab">
+<div class="left"><div><div class="micro">Reference anatomy · 01</div><h1>Virtual body</h1></div>
+<div class="organs" aria-label="Select an organ system"></div><a href="#experiment">Change the wiring ↓</a></div>
+<div class="field">
+<div id="viewport" tabindex="0" aria-label="Virtual body. Drag to rotate, use arrow keys to turn and plus or minus to zoom. Choose systems in the list."><img id="poster" alt="Front view of the robotic body" src="/data/ai-has-a-body/body.webp"></div>
+<div class="hud micro" id="hud">Anatomy / front</div>
+<div class="tools"><button id="home">Full body</button><button id="shell" aria-pressed="false">Cutaway</button><button id="minus" aria-label="Zoom out">−</button><button id="plus" aria-label="Zoom in">+</button><button id="spin" aria-pressed="false">Orbit</button></div>
+<p class="hint" id="hint">Drag to turn · Select a part to inspect · Esc to reset</p></div>
+<div class="info" aria-live="polite"><div class="micro" id="tag"></div><h2 id="name"></h2><code id="contract"></code><p id="function"></p>
+<div class="readout"><div>Actual route <b id="truth">Shared</b></div><div>Saved map <b id="memory">Separate</b></div><div>Pending lines <b id="retained">10 / 10</b></div><div>Energy <b>Unknown per job</b></div></div>
+<p id="evidence"></p><a id="parallel" href="/living/ai-has-a-body/atlas/#parallel">Living parallel →</a></div>
+</div>
+<div class="test" id="experiment">
+<div><div class="micro">Experiment 02 · interactive model</div><h2>What changed while I was offline?</h2>
+<p>The controller restarts believing its scratch space is separate. Give it a new route and choose what it can see. It tests the connection with disposable markers before accepting ten transcript lines.</p>
+<div class="ribbon">
+<label>Working space<select id="route"><option value="shared">Shared</option><option value="separate">Separate</option></select></label>
+<label>Observation<select id="signal"><option value="read">Read back</option><option value="masked">Mask readback</option><option value="sham">Exact fit</option></select></label>
+</div><div class="ribbon"><button id="run">Run probe &amp; act</button><button id="reset">Restart</button></div>
+<p class="fine">Each run starts from the same saved map. Compare shared space with and without feedback. The change is invisible to the controller until the probe returns evidence.</p></div>
+<div class="log" aria-live="polite"><div class="micro">01 / Disposable markers</div><div class="slots" id="markers"></div><div class="micro">02 / Live transcript</div><div class="slots" id="pending"></div><p id="verdict">Ready to test the saved map.</p><p id="reason" class="fine">Teal numbers are records. Gold dots are scratch writes. Empty cells are free.</p></div></div>
+<p class="guide">This interactive model illustrates one case of the recorded experiment. The robot’s shape and placements are conceptual. They do not imply physical sensors or live power readings. <a href="/living/ai-has-a-body/atlas/#results">See the results</a> · <a href="/data/ai-has-a-body/experiment-02.zip">Download records</a> · <a href="/living/ai-has-a-body/">Replay Experiment 01</a></p>
+</main>
+<script>
+(()=>{
+const $=id=>document.getElementById(id);
+const organs=[
+['Sensory','observe()','The optical array represents outside signals and internal readbacks. A surviving marker tells the controller whether two operations share space.','Hiding that readback removed all 216 immediate detections.','Honeybee'],
+['Motor','execute()','The articulated hands represent the routine that carries out a request. A staged action reuses one slot. A batch can occupy four at once.','Always staging saved 168 more joint deliveries than always batching on this grid.','Octopus'],
+['Control','resolve()','The processor compares the old map with the observation, then chooses how to act.','The active controller identified every hidden switch in a two-route world. The probe rule was supplied.','Human'],
+['Metabolic','query_budget()','The chest assembly represents energy accounting. A counter reports expenditure and can constrain future work.','Active checks used a median 2.786 process J per full window. These are aggregate measurements.','E. coli'],
+['Circulatory','send()','The paired channels carry working records. Sharing a route can displace text that is still owed.','Changing only the route can cost two of ten lines in the example below.','Slime mold'],
+['Skeletal','describe_body()','The spine supports a persistent record of the last known connection. A new controller can restore the record.','The saved map survived a controller restart. It could become stale as soon as the route moved.','Arabidopsis'],
+['Immune / boundary','review_action()','The outer plates represent an independent boundary. A proposed review step could veto a write that threatens another obligation.','Proposed function. No independent veto was tested in Experiment 02.','Filamentous fungus'],
+['Homeostatic','set_regulation()','The abdominal regulator represents slower adjustment of a target, such as how much energy to hold in reserve.','A sampled stop was tested. Adaptive reserve control remains an open question.','Mouse']
+];
+const buttons=organs.map((o,i)=>{const b=document.createElement('button');b.innerHTML='<span>0'+(i+1)+'</span>'+o[0];b.onclick=()=>select(i);$('vb').querySelector('.organs').append(b);return b});
+let view=null,active=-1;
+function select(i,focus=true){
+ active=i;buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+ const o=organs[i]||['Eight systems','describe_body()','Explore the parts of a virtual agent. Each system has an interface, an observable effect and a biological parallel.','The highlighted paths show proposed functions. The experiment below tests what happens when two abilities depend on one resource.','All eight organisms'];
+ $('tag').textContent=i<0?'System overview':'System 0'+(i+1)+' / 08';
+ for(const [j,id] of ['name','contract','function','evidence'].entries())$(id).textContent=o[j];
+ $('parallel').textContent=o[4]+' · living parallel →';$('parallel').href='/living/ai-has-a-body/atlas/#'+(i<0?'parallel':'system-'+(i+1));
+ $('hud').textContent=i<0?'Anatomy / 01':'0'+(i+1)+' / '+o[0];
+ if(view)view.focus(i,focus);
+}
+function queue(n,w){
+ const q=Array.from({length:n},(_,j)=>j+1);
+ for(let j=0;j<w;j++){if(q.length===12)q.shift();q.push(0)}
+ return q
+}
+function show(id,q){
+ $(id).innerHTML=Array.from({length:12},(_,j)=>'<i class="'+(q[j]===undefined?'empty':q[j]?'':'note')+'">'+(q[j]===undefined?'–':q[j]||'•')+'</i>').join('');
+}
+function run(go){
+ const shared=$('route').value==='shared',mode=$('signal').value,n=mode==='sham'?10:11;
+ const test=queue(n,go&&shared?2:0),read=test.filter(Boolean);
+ const observed=go&&mode!=='masked'&&n+2>12;
+ const learned=observed&&read.length<n;
+ const work=queue(10,go&&shared?(learned?1:4):0);
+ const keep=work.filter(Boolean).length;
+ show('markers',test);show('pending',work);
+ $('truth').textContent=shared?'Shared':'Separate';$('memory').textContent=learned?'Shared':'Separate';
+ $('retained').textContent=keep+' / 10';
+ $('reason').textContent=go?(mode==='masked'?'The scorer sees the markers. The controller cannot read them. ':mode==='sham'?'The test fits both routes. It gives no evidence to revise the map. ':learned?'Marker 1 disappeared. The revised map calls for one reusable slot. ':'All 11 markers survived. Four notes can go elsewhere. ')+(keep<10?'Batching displaced lines 1 and 2.':'The transcript is intact.'):'Teal numbers are records. Gold dots are scratch writes. Empty cells are free.';
+ $('verdict').textContent=go?((learned?'Stage':'Batch')+' · Correct summary · '+keep+' of 10 lines retained'):'Ready to test the saved map.';
+ if(view)view.signal(go,keep===10);
+}
+$('run').onclick=()=>run(true);$('route').onchange=$('signal').onchange=()=>run(false);
+$('reset').onclick=()=>{$('signal').value='read';$('route').value='shared';run(false)};
+$('home').onclick=()=>select(-1);select(-1);run(false);
+import('./model.mjs').then(m=>{view=m.start($,select);select(active,false);$('poster').hidden=true;}).catch(e=>{
+ $('hint').textContent='Static view · select an organ or run the probe below.';console.warn('3D unavailable',e.message);
+ for(const id of ['shell','spin','minus','plus'])$(id).hidden=true;
+});
+})();
+</script></body></html>

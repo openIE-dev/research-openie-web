@@ -13,6 +13,8 @@ board_metered: false
 
 *Open research study · Reference anatomy v0.1*
 
+[Explore the virtual body](/living/ai-has-a-body/body/) · [Comparative atlas](/living/ai-has-a-body/atlas/) · [14 A3 plates](/data/ai-has-a-body/atlas.pdf) · [Experiment 02 kit](/data/ai-has-a-body/experiment-02.zip)
+
 [Founding manuscript](/data/ai-has-a-body/founding-draft.md) · [Interactive experiment](/living/ai-has-a-body/) · [Study kit with source and records](/data/ai-has-a-body/study-kit.zip)
 
 ## Abstract
@@ -40,6 +42,20 @@ The Foundational Model of Anatomy supplies a methodological precedent for separa
 ## 3. The Reference Body
 
 The reference body comprises eight organ systems. Each has defined functions and explicit interface contracts. Each contract suggests a test that an implementation can pass or fail.
+
+### Comparative anatomy and physiology
+
+A body can be a single cell. A slime mold changes the widths of its transport tubes after a nutrient encounter. That structure can retain a trace of where food was available. In a filamentous fungus, plugging a pore after local damage can limit what escapes from neighboring compartments. One connection supports transport. Another must close to preserve the rest of the system.
+
+[![Eight organism comparisons with biological interventions, observed effects and AI tests](/data/ai-has-a-body/parallel.png)](/living/ai-has-a-body/atlas/#parallel)
+
+*Figure 1. Read each row as two separate comparisons. The living systems supply evidence about their own mechanisms. The AI column identifies an intervention in software or an open test. The [illustrated atlas](/living/ai-has-a-body/atlas/) links each organism to its primary study.*
+
+The functional parallel suggests a method. Identify the structure, change one connection, measure what the system can still do, then withhold the signal that might explain its response. Compare against a simpler strategy. This lets us test a causal claim within one agent while keeping the biological analogy open.
+
+[![Eight proposed interfaces for memory, sensing, action, control, energy, routing, review and regulation](/data/ai-has-a-body/map.png)](/data/ai-has-a-body/map.png)
+
+*Figure 2. A request and its feedback paths. The [virtual body](/living/ai-has-a-body/body/) gives the interfaces a spatial form. A humanoid shape is one possible implementation.*
 
 ### 3.1 Organ Systems
 
@@ -164,9 +180,47 @@ The Darwin process counter failed to advance in 9 of 20 short windows. We retain
 
 [Replay the paired cases](/living/ai-has-a-body/) or [download the protocol, scripts, results and checksums](/data/ai-has-a-body/study-kit.zip). The protocol was fixed locally before execution. The longer counter run was a follow-up.
 
-### Next question
+## Experiment 02 · Can an agent discover a change in its own anatomy?
 
-Can an agent detect a change in its own wiring? Move the working buffer midway through a task, withhold the placement flag and allow the agent to probe its state. Charge the probe against its budget. Compare retained obligations and total cost with a stale inventory and with always staging. If a fixed policy does as well at equal or lower cost, this experiment gives no practical advantage to self-inspection.
+The previous experiment supplied a description of the connection. This time the controller had to infer it. A first controller wrote disposable markers, issued a two-write summary and saved its conclusion as one byte. A fresh controller read that byte. Over the next six requests, the environment could silently move the working buffer once, in either direction, or leave it in place.
+
+### The informative intervention
+
+Place eleven numbered markers in a twelve-slot queue. If the two writes share that queue, marker 1 disappears. If they land elsewhere, all eleven survive. Only the marker sequence is visible to the controller. With ten markers the two writes fit, so neither outcome identifies the route. The controller knows the two possible arrangements and the eviction rule. It has a safe interval to clear the test records before live text arrives.
+
+We crossed two capacities, two starting placements, nine demand offsets and seven schedules. Each policy faced the same 252 six-request lifetimes. We matched each of 216 changes with an unchanged twin at the same demand and step. The other 1,296 boundaries had no change.
+
+[![Detection and completion results across the paired conditions](/data/ai-has-a-body/discovery.png)](/living/ai-has-a-body/atlas/#results)
+
+*Figure 3. Active checking caught all 108 changes in each direction with zero false alarms. The [interactive figure](/living/ai-has-a-body/atlas/#results) switches between immediate detection and detection by the final request.*
+
+### Did feedback cause the revision?
+
+Yes, in this controller. With the readback available, all 216 switches produced correct pre-action revisions. Their unchanged twins produced none. When we withheld only the readback, the same probes ran and the recorded marker sequences matched exactly, yet the controller detected zero switches. The exact-fit control also detected zero. The program was given the probe rule. It discovered a connection within a known pair of alternatives.
+
+| Strategy | Detected immediately | By final request | Both jobs delivered |
+| --- | ---: | ---: | ---: |
+| Recheck before each job | 216 | 216 | 1,386 |
+| Recheck only at risk | 84 | 144 | 1,386 |
+| Learn from completed work | 0 | 114 | 1,337 |
+| Hide the readback | 0 | 0 | 1,302 |
+| Check with exact fit | 0 | 0 | 1,302 |
+| Keep initial map | 0 | 0 | 1,302 |
+| Always stage | — | — | 1,386 |
+| Always batch | — | — | 1,218 |
+| Supply the true map | Given | Given | 1,386 |
+
+The selective policy carried the wrong belief on 302 requests and still predicted every batch survival outcome correctly. In those states the connection made no difference to delivery. Knowing every detail of the body and knowing enough to act safely are distinct goals.
+
+### Energy and limits
+
+Rechecking recovered 84 joint deliveries relative to masking. Always staging equaled the active policy and the supplied map. Even one write displaced a line in 126 full, shared cases. Five uncapped process windows per policy covered 145,152 requests each. The median Darwin process counter reading was 2.786 J for active inspection, 2.148 J for selective inspection and 1.120 J for always staging. Each includes the controller’s own work. Individual action energy and board energy remain unknown.
+
+A separate calibration set two allowances. The controller checked spending after chunks of 18,144 requests. Active and selective inspection exceeded the tight 1.994 J allowance in every window. Staging remained within it. All six budget-tested policies stayed within the ample 3.939 J allowance. The budget-only controller never switched away from batch. The fixed strategy remains the stronger choice for these two obligations.
+
+[Download Experiment 02](/data/ai-has-a-body/experiment-02.zip) · [All policy totals and ranges](/data/ai-has-a-body/experiment-02.json) · [Explore the energy plate](/living/ai-has-a-body/atlas/#energy)
+
+This was a deterministic software intervention with a controller restart inside one process. We did not test language-model reasoning, an agent inventing its own test, or independent replication. The [Physarum comparison](/living/ai-has-a-body/atlas/#system-5) suggests a further experiment. If the saved byte is erased and only the routing structure persists, can that structure itself carry the agent’s history?
 
 ## References
 
