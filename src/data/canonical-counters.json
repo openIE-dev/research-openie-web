@@ -92,9 +92,10 @@
     "fabrication_status": "Simulated only (post-layout SPICE / Yosys synthesis; un-fabricated)"
   },
   "catalog": {
-    "studies_listed": 37,
-    "study_works_total": 38,
+    "studies_listed": 38,
+    "study_works_total": 39,
     "study_index_map": {
+      "ai-has-a-body": 39,
       "liquid-language": 36,
       "sensory-channel-collapse-bci-intent": 37,
       "computational-raid-liquid-silicon": 38

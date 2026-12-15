@@ -288,6 +288,15 @@ export function getRceSpecChapters() {
 
 export const LIVING_INSTRUMENTS = [
   {
+    id: 'ai-has-a-body',
+    title: 'AI Has A Body · What survives the next action?',
+    path: '/living/ai-has-a-body/',
+    url: BASE + '/living/ai-has-a-body/',
+    paper_id: 'ai-has-a-body',
+    controls: ['capacity', 'initial lines', 'working records', 'action'],
+    description: 'Replay the recorded outcomes of two storage arrangements side by side.',
+  },
+  {
     id: 'constellation',
     title: 'The Language Constellation · 12,117-Language Ontology & Tree-Sitter Construct Map',
     path: '/constellation/',

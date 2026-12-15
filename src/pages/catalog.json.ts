@@ -12,7 +12,7 @@ export const GET: APIRoute = async () => {
     name: 'OpenIE Research',
     publisher: 'Open Interface Engineering, Inc.',
     summary_counts: {
-      research_studies: 33,
+      research_studies: exported.length,
       full_text_localized_editions: 256,
       full_text_papers_in_catalog: exported.length,
       languages_count: Object.keys(LANGS).length,

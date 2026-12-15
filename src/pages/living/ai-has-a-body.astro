@@ -1,0 +1,96 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import fs from 'node:fs';
+const rows = fs.readFileSync('public/data/ai-has-a-body/forks.jsonl','utf8').trim().split('\n').map(line => {
+  const {capacity,initial,scratch,action,shared,inventory,transcript,summary_ok} = JSON.parse(line);
+  return {capacity,initial,scratch,action,shared,inventory,transcript,summary_ok};
+});
+---
+<Layout title="AI Has A Body · Experiment 01" description="Replay 108 recorded actions to see how one action affects an agent’s ability to deliver a second result.">
+  <article id="body-lab">
+    <a class="eyebrow" href="/papers/ai-has-a-body/">← AI Has A Body</a> <span class="eyebrow"> / Experiment 01</span>
+    <h1>What survives the next action?</h1>
+    <p>A meeting assistant owes you a summary now and a verbatim transcript later. Give it the same job twice. Change only where it writes its working notes.</p>
+    <form id="settings">
+      <label>Queue slots<select name="capacity"><option>12</option><option>16</option></select></label>
+      <label>Pending lines<select name="initial"><option>8</option><option selected>10</option><option>12</option></select></label>
+      <label>Batch size<select name="scratch"><option>2</option><option selected>4</option><option>6</option></select></label>
+      <label>Action<select name="action"><option value="batch">Batch</option><option value="staged">Stage one slot</option><option value="defer">Defer</option></select></label>
+    </form>
+    <p class="key"><span>Transcript line</span><span>Working note</span><span>Free slot</span></p>
+    <div id="cases" aria-live="polite">
+      {['Shared queue','Separate queues'].map((title,i) => (
+        <section>
+          <h2>{title}</h2>
+          <p>{i ? 'Notes go into their own queue.' : 'Notes enter behind the pending lines.'}</p>
+          <div class="strip" aria-hidden="true"></div>
+          <div class="extra" aria-hidden="true"></div>
+          <div class="score"></div>
+          <p class="forecast"></p>
+          <p class="result"></p>
+        </section>
+      ))}
+    </div>
+    <button type="reset" form="settings">Reset example</button>
+    <h2>Reading the queues</h2>
+    <p>The oldest line is on the left. A full queue drops its oldest entry on each write. Batch writes the selected number of notes. Staging reuses a single slot. Deferring preserves all the lines and misses the summary. Try starting with 12 lines in 12 slots, then switch to staging.</p>
+    <p>The forecast uses the supplied queue placement. The result comes from the recorded transcript. The software pilot used synthetic text, with no language model or individual energy readings. Across all 36 starting states, always staging and choosing by placement each satisfied both obligations 33 times.</p>
+    <p><a href="/papers/ai-has-a-body/">Read the study</a> · <a href="/data/ai-has-a-body/forks.jsonl">108 records</a> · <a href="/data/ai-has-a-body/study-kit.zip">Source and protocol</a></p>
+    <noscript>Enable JavaScript to replay the records, or use the source and protocol link above.</noscript>
+  </article>
+</Layout>
+<script is:inline define:vars={{rows}}>
+  (() => {
+    const form = document.getElementById('settings');
+    function draw() {
+      const {capacity,initial,scratch,action} = Object.fromEntries(new FormData(form));
+      const writes = action === 'batch' ? +scratch : action === 'staged' ? 1 : 0;
+      document.querySelectorAll('#cases section').forEach((panel,index) => {
+        const r = rows.find(d => d.capacity === +capacity && d.initial === +initial && d.scratch === +scratch && d.action === action && d.shared === !index);
+        const kept = r.transcript.length, lost = +initial-kept;
+        const strip = panel.querySelector('.strip'), extra = panel.querySelector('.extra');
+        strip.replaceChildren(); extra.replaceChildren();
+        function add(parent, label, kind) {
+          const cell = document.createElement('span');
+          cell.textContent = label; cell.className = kind; parent.append(cell);
+        }
+        r.transcript.forEach(t => add(strip,t.slice(-2),'line'));
+        for(let i=0;i<writes;i++) add(index ? extra : strip,'•','note');
+        while(strip.children.length < +capacity) add(strip,'','free');
+        panel.querySelector('.score').textContent = kept+' / '+initial+' lines retained';
+        panel.querySelector('.forecast').textContent = 'Forecast of retained lines · '+r.inventory;
+        panel.querySelector('.result').textContent = (r.summary_ok ? 'Summary correct. ' : 'Summary deferred. ')+(lost ? (lost === 1 ? 'Line 1 lost.' : 'Lines 1–'+lost+' lost.') : 'Transcript intact.');
+      });
+    }
+    form.addEventListener('change',draw);
+    form.addEventListener('reset',()=>requestAnimationFrame(draw));
+    draw();
+  })();
+</script>
+<style>
+  #body-lab{max-width:66rem;margin:auto;padding:4rem 1.2rem 6rem;color:#cdd6e5;line-height:1.65}
+  a{color:#ffd282;text-decoration:underline;text-underline-offset:4px}
+  .eyebrow,label,.key,.forecast{font: .8rem/1.5 ui-monospace,monospace}
+  .eyebrow{letter-spacing:.09em;text-transform:uppercase}
+  h1,h2,.score{color:#f9fafb;line-height:1.1;letter-spacing:-.035em;font-weight:650}
+  h1{font-size:clamp(2.4rem,5vw,4rem);margin:1.5rem 0}
+  h2,.score{font-size:1.45rem;margin:2rem 0 .8rem}
+  p{max-width:70ch;margin:.8rem 0}
+  form,#cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:2rem 0}
+  select,button{display:block;border:1px solid #516075;border-radius:.4rem;padding:.7rem;background:#111a2a;color:white;margin-top:.4rem;font-size:1rem}
+  select{width:100%;min-width:0}
+  button{cursor:pointer;font-size:.9rem}
+  button:hover,select:hover{border-color:#ffc976}
+  section{background:#101825;border:1px solid #38475a;padding:clamp(.9rem,2vw,1.6rem);border-radius:.8rem}
+  section h2{margin-top:0}
+  .strip,.extra{display:grid;grid-template-columns:repeat(8,1fr);gap:.25rem;margin-top:.3rem;min-height:2.25rem}
+  .strip{margin-top:1.5rem}
+  .key{display:flex;gap:1rem;flex-wrap:wrap}
+  .key span:before{content:'';display:inline-block;width:.8rem;height:.8rem;background:#96e1d9;margin-right:.45rem;vertical-align:middle}
+  #cases :global(.strip span),#cases :global(.extra span){text-align:center;color:#112330;font:bold .87rem/2.25rem ui-monospace,monospace;background:#96e1d9;border-radius:.2rem}
+  #cases :global(span.note),.key span:nth-child(2):before{background:#ffc976}
+  #cases :global(span.free),.key span:last-child:before{background:transparent;border:1px dashed #78849a}
+  .forecast{color:#a9b9d3}
+  @media(min-width:760px){form{grid-template-columns:repeat(4,minmax(0,1fr))}}
+  @media(max-width:759px){#cases{grid-template-columns:1fr}select{padding:.55rem .2rem}}
+</style>

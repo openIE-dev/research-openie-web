@@ -12,6 +12,12 @@
       "description": "Every study, white paper, and ecosystem briefing in plain words first."
     },
     {
+      "id": "agent-anatomy",
+      "label": "Agent anatomy",
+      "short": "Anatomy",
+      "description": "What does an agent need to know about its own body?"
+    },
+    {
       "id": "stop-repeating",
       "label": "Stop Repeating Work",
       "short": "Stop Repeating Work",
@@ -37,6 +43,25 @@
     }
   ],
   "studies": {
+    "ai-has-a-body": {
+      "id": "ai-has-a-body",
+      "cluster": "agent-anatomy",
+      "readingMinutesPlain": 1,
+      "readingMinutesFull": 10,
+      "evidenceClass": "reported_j",
+      "evidenceBadge": "Exploratory software pilot · process counter (reported_j)",
+      "tutorialUrl": "/living/ai-has-a-body/",
+      "plainTitle": "What does an AI need to know about its own body?",
+      "oneLineHook": "An agent can list its tools. Can it tell which of its abilities it will lose by using one?",
+      "everydayAnalogy": "Imagine writing meeting notes on the back of a receipt. The summary fits perfectly, but you have written over the only copy of the total.",
+      "abt": {
+        "and": "An agent needs to sense, act, remember and protect what it still owes. Each action uses resources.",
+        "but": "A list of tools says little about the energy they draw or the working space they share.",
+        "therefore": "We propose eight organ systems and specify the signals each must exchange. The agent can ask what an action will cost and what it can still do afterward."
+      },
+      "keyNumberPlain": "Eight proposed organ systems. In a separate software pilot, all 36 batch summaries were correct. Seven lost pending transcript lines.",
+      "plainFalsifier": "If a simpler inventory predicts the same losses and preserves the same abilities at equal or lower cost, the extra anatomy needs a better justification."
+    },
     "from-ephemeral-inference-to-compiled-agency": {
       "id": "from-ephemeral-inference-to-compiled-agency",
       "cluster": "stop-repeating",

@@ -88,12 +88,12 @@ const easySentences = (easyEntry?.three_points_one_idea || []).slice(0, 3);
             Full manuscript (~{gw.readingMinutesFull} min) is at Depth 4 below
           </span>
         </div>
-        <a
+        {film15sExists && <a
           href={`/tv/?study=${paperId}`}
           class="font-mono text-[11px] text-brand-amber no-underline hover:underline"
         >
           All 4 film lengths &amp; 50 captioned languages in TV →
-        </a>
+        </a>}
       </div>
 
       <h2 class="text-2xl md:text-3xl font-bold text-brand-white tracking-tight m-0 leading-snug">

@@ -3,6 +3,28 @@
   "glossary": "https://research.openie.dev/glossary/",
   "studies": [
     {
+      "id": "ai-has-a-body",
+      "title": "AI Has A Body",
+      "short_title": "AI Has A Body",
+      "kind": "Research study · open topic",
+      "group": "research",
+      "url": "https://research.joulesperbit.ai/papers/ai-has-a-body/",
+      "pdf": "https://research.joulesperbit.ai/pdfs/ai-has-a-body.pdf",
+      "figures": "/living/ai-has-a-body/",
+      "author": "David Charlot, Open Interface Engineering",
+      "summary": "What does an agent need to know about its own body? Eight organ systems connect sensing, action, energy use and persistent structure. An interactive experiment shows how one successful action can cost another function.",
+      "about": "https://research.joulesperbit.ai/about/ai-has-a-body/",
+      "keywords": [
+        "agent anatomy",
+        "physiology",
+        "interoception",
+        "energy metabolism",
+        "future action capacity",
+        "organ systems"
+      ],
+      "date": "2026-12-15"
+    },
+    {
       "id": "agency",
       "title": "Thermodynamic Bounds and an Optimal Tempo for Goal-Holding Agents",
       "short_title": "Thermodynamic Bounds and an Optimal Tempo",

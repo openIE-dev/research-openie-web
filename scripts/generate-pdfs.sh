@@ -175,6 +175,8 @@ body = body.replace('srcset="/', 'srcset="file://' + str(Path(src).resolve().par
 
 if id_ in ("spellcheck", "ai-coding-market", "interface-economics"):
     measure = ""
+elif id_ == "ai-has-a-body":
+    measure = '<div class="measurement"><strong>Evidence.</strong> Proposed anatomy and exploratory software pilot. Process counter only (reported_j). No board measurement or per-action energy reading.</div>'
 elif id_ == "ai-reads-human":
     measure = (
         '<div class="measurement">\n'
@@ -373,6 +375,9 @@ header = (
     + "<blockquote>" + html_lib.escape(deck) + "</blockquote>\n"
 )
 
+if id_ == "ai-has-a-body":
+    header = header.replace("research.openie.dev", "research.joulesperbit.ai")
+
 doc = (
     "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\"/>\n<title>"
     + html_lib.escape(title)
@@ -445,6 +450,7 @@ gen_one three-body-solution
 gen_one ideal-language-derivation
 gen_one liquid-language
 gen_one sensory-channel-collapse-bci-intent
+gen_one ai-has-a-body
 gen_one computational-raid-liquid-silicon
 gen_one game-engines
 gen_one latency
