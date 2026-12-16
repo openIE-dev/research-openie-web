@@ -2,7 +2,7 @@
 title: "AI Has A Body"
 deck: "What must an intelligent body sense, retain and control?"
 id: ai-has-a-body
-status: "Research study · reference body 0.4 · 16 December 2026"
+status: "Research study · reference body 0.5 · 16 December 2026"
 author: "David Charlot, Open Interface Engineering"
 figures: "/ai-constellation/"
 pdf: "/pdfs/ai-has-a-body.pdf"
@@ -11,9 +11,9 @@ board_metered: false
 
 # AI Has A Body
 
-*Reference body 0.4 · First published 15 December 2026 · Updated 16 December 2026*
+*Reference body 0.5 · First published 15 December 2026 · Updated 16 December 2026*
 
-[Explore AI Constellation](/ai-constellation/) · [Run the body](/ai-constellation/joint/) · [Cut a pathway](/ai-constellation/#paths) · [21 A3 plates](/data/ai-has-a-body/empty.pdf) · [Data, code and sources](/data/ai-has-a-body/empty.zip)
+[Explore AI Constellation](/ai-constellation/) · [Compare tasks](/ai-constellation/tasks/) · [Run the body](/ai-constellation/joint/) · [Cut a pathway](/ai-constellation/#paths) · [21 A3 plates](/data/ai-has-a-body/empty.pdf) · [Data, code and sources](/data/ai-has-a-body/empty.zip)
 
 ## Abstract
 
@@ -22,6 +22,8 @@ Which part of an intelligent body does a new AI release improve? To measure its 
 In a two-move correction problem we found **three minimal ways to produce the same behavior**. One retained a target, one copied a command and one sensed the disturbance directly. Across 65,536 binary response rules, changing observation order alone let 1,848 additional rules fit within one stored bit. These are exact results in finite models. The anatomy depends on the task and on which exchanges the environment permits.
 
 When seven obligations overlap, a single structure can do two jobs. In our continuous task the reserve both funds movement and records which lane moved first. Changing which lane costs more breaks that second function. We derive the memory requirement, test interventions and ask which operations are economical to place together.
+
+Across 256 instructions and 24 environments, even bodies with the same storage requirement can need different connections. When the instruction arrives late, 412 of 6,144 specialist designs need more access to existing memory and 404 need more storage. These comparisons allow redesign between conditions.
 
 Our earlier software experiments and comparative observations supply independent questions for the reference. The original eight-system proposal and the register of 184 capabilities remain historical evidence. Neither supplied the parts or labels for this derivation. We have left the reference unpopulated.
 
@@ -144,9 +146,31 @@ At most three sites per group forces at least three groups. What the search dete
 
 Reverse only the balance reading on the second tick. All 16 tested cases redirect both commands, leaving the correction sign unchanged. Now vary which lane costs more. The balance still records the price paid, but either lane could have paid it. If the price assignment disappears, minimum private memory rises from two bits to three. Restoring the assignment brings it back to two.
 
-The [protocol](/data/ai-has-a-body/joint-protocol.md) was fixed locally before the primary search. The price change, read reversals and broader cost comparison were exploratory. These results apply to the specified parallel circuit, reliable signals and abstract costs. Whether its groupings transfer to other tasks remains open.
+The [protocol](/data/ai-has-a-body/joint-protocol.md) was fixed locally before the primary search. The price change, read reversals and broader cost comparison were exploratory. These results apply to the specified parallel circuit, reliable signals and abstract costs. We next hold the mechanics fixed and vary what information each operation needs.
 
 [Change the boundaries](/ai-constellation/joint/#groups) · [Six A3 plates](/data/ai-has-a-body/joint.pdf) · [Reproduce the continuous task](/data/ai-has-a-body/joint.zip)
+
+### What stays together across tasks and environments?
+
+The reserve gave us a way to separate the amount of memory from the anatomy that uses it. Keep the reserve readable, sense whether the last movement is at zero and leave no external copy of the targets. Call the first target P, the waiting target W and a fresh cue Q. The body must still correct each movement while launching the next.
+
+[![With two private bits, following a new cue requires two read links, recalling a waiting cue requires three and choosing between old cues requires four.](/data/ai-has-a-body/tasks.svg)](/ai-constellation/tasks/)
+
+**Follow Q.** One bit identifies the previous lane and one remembers the sign needed for correction. The new command uses the fresh cue directly.
+
+**Recall W.** After the first movement, the bank identifies its lane. The bit that held an address is free to remember W. The command now needs a connection to that bit.
+
+**Select P or W using Q.** The command also needs the bit used to correct the first movement. Two functions can draw on the same fact at the same instant. Seal the bank and the body needs a third private bit. Give it a reliable copy of W and two suffice again.
+
+We crossed every binary rule on P, W and Q with three supply and bank conditions, two forms of feedback and four external records. For each case we minimized private storage first and then the number of connections from cells to readers. Routing, correction and command were specified operations. Their shared access was a result of the search. In 3,750 of 6,144 cases at least one cell must serve multiple operations at minimum width. In 732 cases the cheapest layouts disagree on which operations share.
+
+### What if the instruction arrives after the targets disappear?
+
+We solved 24 additional cases in which the body must be ready for any rule. Allow the body to change what it writes. Of the 6,144 specialists, 5,328 can retain their minimum read layout, 412 need more read connections and 404 need more bits. Hold the original chosen message fixed instead and only 3,764 can reuse it. A wire can survive a change of task while the information it carries becomes inadequate.
+
+These are exact counts within a finite family. They measure neither the prevalence of a task in nature nor the ability of a running body to switch without redesign. The [protocol](/data/ai-has-a-body/tasks-protocol.md) preceded the primary analysis. The cell layouts and fixed-message tests were exploratory. The analysis covered 622,592 phase events. A separate enumeration verified the minimum read layouts in all 6,168 cases.
+
+[Compare all 6,168 cases](/ai-constellation/tasks/) · [Seven A3 plates](/data/ai-has-a-body/tasks.pdf) · [Results](/data/ai-has-a-body/tasks.csv) · [Read layouts](/data/ai-has-a-body/reads.csv) · [Transfer](/data/ai-has-a-body/transfer.csv) · [Reproduce the search](/data/ai-has-a-body/tasks.zip)
 
 ### Three levels of description
 
@@ -506,6 +530,8 @@ A release that improves test selection and one that improves interpretation occu
 ## 8. What anatomy and physiology emerge?
 
 The continuous task shows why the reference must track more than components. A reserve can preserve a past decision until a change in prices erases the relationship. The physical store survives while its usefulness as an address disappears. A release that adds memory may therefore help in one environment and be redundant in another.
+
+Across tasks, we can now distinguish three contributions a release might make. It can preserve an extra distinction, let another operation read that distinction, or change which fact gets saved before a deadline. A test that counts stored bits alone misses the last two. The next question is whether one unchanged body can make those adjustments while it continues to act.
 
 The repeated pattern is a decision with a past, an effect and a limited future. The distinction between structure and process matters at each step. A channel can exist without carrying a useful signal. A useful signal can arrive after a decision. Two anatomies can deliver the same action until a particular pathway fails.
 

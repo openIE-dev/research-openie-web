@@ -12,7 +12,7 @@
       "pdf": "https://research.openie.dev/pdfs/ai-has-a-body.pdf",
       "figures": "/ai-constellation/",
       "author": "David Charlot, Open Interface Engineering",
-      "summary": "What must an AI body sense, retain and control? Follow seven functions through a working circuit and test when a resource reserve can also carry memory.",
+      "summary": "What must an AI body sense, retain and control? Compare how memory and its connections change across 256 tasks and 24 environments.",
       "about": "https://research.openie.dev/about/ai-has-a-body/",
       "keywords": [
         "agent anatomy",
