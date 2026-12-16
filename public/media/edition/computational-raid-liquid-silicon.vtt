@@ -1,0 +1,42 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:05.229
+You have a calculation and several
+different computers. You could run
+
+00:00:05.229 --> 00:00:09.125
+the entire job on every machine. What
+would that cost?
+
+00:00:09.425 --> 00:00:14.075
+For a job with independent pieces,
+split them up. Count how long it
+
+00:00:14.075 --> 00:00:17.475
+takes to move the inputs and collect
+the results.
+
+00:00:17.775 --> 00:00:22.759
+For some calculations, a small check
+can reveal an inconsistency.
+
+00:00:22.759 --> 00:00:26.900
+When machines disagree, a second
+computation may help.
+
+00:00:27.200 --> 00:00:31.800
+Agreement alone is weak evidence if
+every machine uses the same
+
+00:00:31.800 --> 00:00:36.400
+faulty method. Decide what kind of
+fault each check can reveal.
+
+00:00:36.700 --> 00:00:41.827
+The paper proposes comparing the
+energy and time spent per verified
+
+00:00:41.827 --> 00:00:45.500
+result, including transfers, checks
+and retries.
+

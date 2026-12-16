@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:04.535
+A team promises an immediate response.
+The software works in a
+
+00:00:04.535 --> 00:00:08.475
+demonstration. On the actual device,
+it arrives too late.
+
+00:00:08.775 --> 00:00:13.201
+Start with the person making the
+request. How late is too late? Write
+
+00:00:13.201 --> 00:00:15.575
+that deadline into the specification.
+
+00:00:15.875 --> 00:00:20.415
+Now the program can record when an
+input arrived and when its result
+
+00:00:20.415 --> 00:00:21.350
+became usable.
+
+00:00:21.650 --> 00:00:25.457
+Run it on the intended hardware.
+Measure the delays that the
+
+00:00:25.457 --> 00:00:29.200
+demonstration left out. Take the
+evidence back to the team.
+
+00:00:29.500 --> 00:00:33.833
+This is the cycle the paper proposes.
+People set the requirement,
+
+00:00:33.833 --> 00:00:38.233
+software expresses it, and hardware
+reveals which assumptions need
+
+00:00:38.233 --> 00:00:39.100
+another look.
+

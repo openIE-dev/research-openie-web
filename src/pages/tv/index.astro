@@ -7,6 +7,7 @@ import unsiloeing from '../../data/planetary-unsiloeing.json';
 import coverageSummary from '../../data/coverage-summary.json';
 import planetaryEasyRead from '../../data/planetary-easy-read.json';
 import TvEcosystemChannels from '../../components/tv/TvEcosystemChannels.astro';
+import Edition from '../../components/tv/Edition.astro';
 import TvClient from './_TvClient.astro';
 
 const SITE = 'https://research.openie.dev';
@@ -174,7 +175,7 @@ const isoDuration = (sec: number) => `PT${Math.max(1, Math.round(sec))}S`;
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
-  name: `OpenIE Research TV — ${coverageSummary.total_films_count} Plain-Language Research & Ecosystem Films Across ${coverageSummary.studies_count} Topics`,
+  name: `OpenIE Research TV — 9 new shorts and ${coverageSummary.total_films_count} Plain-Language Research & Ecosystem Films Across ${coverageSummary.studies_count} Topics`,
   description: tvCatalog.studio_disclosure,
   numberOfItems: tvCatalog.film_count,
   itemListElement: studies.flatMap((s, sIdx) =>
@@ -206,7 +207,7 @@ const jsonLd = {
 ---
 
 <Layout
-  title={`OpenIE Research TV — ${coverageSummary.total_films_count} Plain-Language Research Films (15s to 3m + 9:16)`}
+  title={`OpenIE Research TV — 9 new shorts and ${coverageSummary.total_films_count} Plain-Language Research Films (15s to 3m + 9:16)`}
   description={`Watch all ${coverageSummary.studies_count} OpenIE research studies (including Universal Coding Basis & Lux, Residual Fabric Utilization, Liquid Silicon, Post-POSIX Single-Level Stores, Four-Regime Numeric Reconciliation, Zero-Write seL4 HIL Consensus, Eleven-ISA Agnostic Computing, Rust-to-Lean Six-Kernel Extraction, Software Automation Pipelines, and Compiled Agency) and *.openie.dev channel openers across four plain-language depth slots (15s Three Plain Points, 45s Everyday Example, 90s Full Briefing, and 3-Minute 3D Deep Cut)—starting with the three layperson takeaways and free of unexplained acronyms.`}
 >
   <Fragment slot="head">
@@ -219,7 +220,7 @@ const jsonLd = {
       <div class="flex flex-wrap items-center gap-2.5 mb-3">
         <span class="section-label">OpenIE Broadcast Studio · /tv/</span>
         <span class="min-h-[38px] inline-flex items-center px-3 py-1 rounded-full font-mono text-[11px] bg-brand-amber/15 text-brand-amber border border-brand-amber/30">
-          {coverageSummary.studies_count} Topics × (4 Horizontal + 9:16 Vertical) = {coverageSummary.total_films_count} Films
+          Archive · {coverageSummary.studies_count} Topics × (4 Horizontal + 9:16 Vertical) = {coverageSummary.total_films_count} Films
         </span>
         <span class="min-h-[38px] inline-flex items-center px-3 py-1 rounded-full font-mono text-[11px] bg-emerald-500/15 text-emerald-300 border border-emerald-400/35">
           {coverageSummary.totals.voiced_15s_languages_count} Voiced · {coverageSummary.totals.captioned_15s_languages_count} Captioned · {coverageSummary.spoken_selector_codes_count} Selector Codes · review_status: machine
@@ -243,6 +244,7 @@ const jsonLd = {
       <h1 class="font-display text-3xl md:text-5xl font-bold tracking-tight text-brand-white mb-4">
         Open<span class="text-brand-cyan">IE</span> Research <span class="text-brand-amber">TV</span>
       </h1>
+      <Edition />
       <p class="font-body text-base md:text-lg text-brand-slate max-w-4xl leading-relaxed mb-5">
         Every film—at every length—starts with the paper's <strong>three high-level points in plain everyday words</strong>, then expands smoothly as you choose more time: from a <strong>15-second three-point primer</strong>, to a <strong>45-second real-world example</strong>, to a <strong>90-second full briefing</strong>, to a <strong>3-minute deep cut</strong> with 3D architecture views and candid scientific limits.
       </p>

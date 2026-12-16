@@ -1,0 +1,165 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Monthly pairing challenge · AI Constellation</title>
+<style>
+@font-face{font-family:Space;src:url(space-grotesk-latin.woff2)}*{box-sizing:border-box}body{margin:auto;width:min(1140px,91%);background:#06111f;color:#eef5ff;font:17px/1.55 Space,system-ui}a,em,strong{color:#77ebd6;font-style:normal}a{text-underline-offset:5px}header,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{padding:26px 0;font-size:15px;border-bottom:1px solid #30455b}nav{gap:24px}header a{text-decoration:none}section{padding:48px 0;border-bottom:1px solid #30455b}h1,h2,h3{line-height:1.07;letter-spacing:-.045em;font-weight:500;margin:14px 0}h1{font-size:clamp(46px,5.5vw,74px)}h2{font-size:clamp(32px,4vw,50px)}h3{font-size:27px}p,li{max-width:70ch;color:#b9cddd}small,label,summary{color:#ffbf73;font:13px/1.6 ui-monospace,monospace;letter-spacing:.055em}button,select,input{max-width:100%;border:1px solid #365268;background:#0a1c2e;color:inherit;font:15px Space,sans-serif;border-radius:6px;padding:11px;cursor:pointer}button:hover,button:focus-visible,select:hover{border-color:#77ebd6}button[aria-pressed=true],.go{background:#77ebd6;color:#06111f}label{display:block}select,input{display:block;color:white;margin:5px 0 10px}#leagues{display:flex;gap:6px;flex-wrap:wrap}.two{display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center}.board{background:linear-gradient(110deg,#10283c,#091827);border:1px solid #2c475d;padding:clamp(16px,3vw,34px);border-radius:14px;margin:24px 0}svg{width:100%;display:block}#wires{background:radial-gradient(ellipse,#174554,transparent 68%)}.tracks{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:20px 0}.slot{background:#071522;padding:12px;border-left:2px solid #77ebd6;font-size:15px;overflow-wrap:anywhere}.slot b,.slot span{display:block}.slot span{color:#96afc5;font-size:14px}summary{cursor:pointer;font-size:15px}details{border-top:1px solid #30455b;padding:16px 0}#tree{display:grid;grid-template-columns:1fr 1fr 1fr;align-items:center;gap:6%}#tree div{position:relative;min-width:0}#tree div:nth-child(2):before{content:"";position:absolute;inset:0 106% 0 -15%;border:solid #6594a5;border-width:1px 1px 1px 0}#tree div:nth-child(3):before{content:"";position:absolute;left:-20%;width:20%;top:50%;border-top:1px solid #6594a5}#tree p{padding:9px;background:#071522;font-size:16px;margin:8px 0;overflow-wrap:anywhere}#tree p+small{display:block;margin-top:26px}#trace{white-space:pre-wrap;color:#77ebd6;font:15px/1.75 monospace}footer{padding:40px 0 90px}#status{color:#ffbf73}code{overflow-wrap:anywhere}button{touch-action:manipulation}
+@media(max-width:760px){.two,.tracks{grid-template-columns:1fr;gap:14px}section{padding:30px 0}nav{gap:13px}#tree p,#tree small{font-size:12px;padding:4px;letter-spacing:0}button{padding:10px 8px;font-size:14px}}
+</style></head><body>
+<header><a href="/ai-constellation/">← AI Constellation</a><nav><a href="#build">Pairings</a><a href="#harness">Harness</a><a href="#league">Bracket</a></nav></header>
+<main><section class="two"><div><small>AI HAS A BODY &nbsp; / &nbsp; MONTHLY CHALLENGE</small><h1>Which pair lifts the <em>whole body?</em></h1><p>A sharper eye can still send the wrong value to a calculator. Swap two parts, hold the rest fixed and follow the answer all the way to a verified action.</p><a href="#build">Choose a pairing ↓</a></div>
+<div><svg id="wires" viewBox="0 0 480 370" role="img" aria-label="Vision and audio converge on memory and reasoning. Action returns through an independent check. All routes share a reserve.">
+<g stroke="#406c82" fill="none"><ellipse cx="240" cy="184" rx="216" ry="161" stroke-dasharray="2 6"/><circle cx="240" cy="184" r="116"/><circle cx="240" cy="184" r="102" stroke-dasharray="1 5"/><path stroke="#77ebd6" stroke-width="2" d="M75 95Q180 95 240 184Q300 274 406 274M75 274Q180 274 240 184Q300 95 406 95 M240 54V312"/><path d="M406 274 Q399 330 240 312 Q81 330 75 274" stroke="#ffbf73" stroke-dasharray="5 4"/></g>
+<g id="nodes" text-anchor="middle" fill="#efffff" font-size="17"></g></svg></div></section>
+<section id="build"><div class="row"><small>01 &nbsp; / &nbsp; THE FIELD</small><label>UTC EDITION<input type="month" id="month"></label></div>
+<div id="leagues"></div><p id="policy"></p>
+<div class="row"><label>CAPABILITY<select id="cap"></select></label><label>PAIR DESIGN<select id="design"></select></label><button id="manifest">Download body JSON ↓</button></div>
+<div class="board"><small id="focus"></small><h2 id="pair"></h2><p id="test"></p><div id="slots" class="tracks"></div><details><summary>What stays fixed in every body?</summary><p>Every design retains the other roles below. The runtime timestamps events, holds the pending goal, selects a permitted action, executes it, reads back the result and schedules retries against one budget. It keeps a reserve for the next task.</p><div id="fixed" class="tracks"></div></details></div>
+<p>These four designs form a controlled swap. A and B differ in the upstream part. The other two combinations repeat the comparison with a different downstream partner. Assign your own versioned implementations in the downloaded file.</p></section>
+<section id="harness"><small>02 &nbsp; / &nbsp; INTERACTIVE HARNESS</small><h2>Read the chart. Hear the correction.</h2>
+<p>A researcher asks for the peak, then changes the request. Can the body retain the latest instruction, make a plot, write one verified result and tell the researcher what changed?</p>
+<div class="two board"><div><small>FIXTURE &nbsp; / &nbsp; SAMPLE TEMPERATURE · °C</small><svg viewBox="0 0 320 165" id="chart" role="img" aria-label="Sample temperatures 12, 28, 19 and 23 degrees Celsius"></svg>
+<label>FINAL AUDIO CUE · TRANSCRIBED<select id="cue"><option>Report the last reading</option><option>Keep the peak</option><option>Report the average</option></select></label>
+<label>PERTURBATION<select id="fault"><option>Replay an old request</option><option>Corrupt one plotted value</option><option>Interrupt the tool twice</option><option>Clean run</option></select></label>
+<button class="go" id="run">Run the fixture →</button> <button id="save" disabled>Save trace ↓</button></div><div aria-live="polite"><small id="tag"></small><h3 id="answer">Waiting for the cue</h3><div id="trace">Run a local replay to inspect each handoff.</div></div></div>
+<p>Local deterministic exercise with a transcript, chart data and a sandbox ledger. It demonstrates the interface for any selected pair. It makes no model calls and contributes no tournament points.</p>
+<p><a href="harness.py" download>Download the Python runner ↓</a> &nbsp; · &nbsp; Python 3.10+</p>
+<p>Save the body JSON as <code>body.json</code>. Run <code>python3 harness.py body.json --fault stale</code> to replay the correction. Inspect the JSON handoffs and ledger. To use your own models, fill every slot and add <code>--adapter ./my-adapter</code>. Only run a trusted executable. Each invocation reads one event on standard input and prints one reply. The default voice and image adapters return text and plot data.</p>
+<details><summary>How to connect a working body</summary><ol>
+<li>Replace each slot ID with an endpoint alias or weights digest and revision. Bind aliases in a private runner. Pin the prompt, tokenizer, tool permissions, decoding settings and hardware. Keep credentials outside the manifest.</li>
+<li>Send each adapter a JSON event <code>{run, seq, parent, role, mime, payload, deadline_ms, remaining}</code>. Return <code>{run, seq, artifact, units, elapsed_ms, cost_usd, joules, error}</code>. Use content hashes for file artifacts. Record unknown energy as null. Reject stale sequence numbers and invalid units.</li>
+<li>Feed the camera a rendered chart and the listener a synchronized recording. Fuse timestamped observations with the last acknowledged goal. Pass a typed plan to a sandbox tool, render the plot, then read the saved cell back. A separate oracle recomputes the answer from the original samples and final cue. Speak only after agreement.</li>
+<li>Reserve capacity before dispatch. Cancel overdue calls, retry once from the last verified state with the same write key, then abstain. Save the complete event stream and output hashes. Use the fixture to debug, then seal separate trials for scoring.</li></ol></details></section>
+<section id="league"><small>03 &nbsp; / &nbsp; ROUND ROBIN → PLAYOFFS</small><h2 id="season"></h2><p id="field"></p>
+<div class="board"><small>QUALIFIERS &nbsp; / &nbsp; ONE MEETING PER PAIR</small><div class="tracks" id="rounds"></div><div id="tree"></div><p id="status" role="status"></p></div>
+<div class="row"><button id="example">Try sample results</button><button id="blank">Download score sheet ↓</button><label>LOAD LOCAL JSON<input type="file" id="upload" accept=".json"></label></div>
+<p>Each month starts empty. Results stay in this browser tab. Publish a winner only after independent replay of the submitted traces.</p>
+<details open><summary>How the monthly challenge works</summary><p>Days 1–7 UTC · Freeze four manifests, a common budget and a blind task pack per league and capability. Days 8–21 · Play three rounds. Days 22–26 · Seed 1 vs 4 and 2 vs 3. Day 27 through month end · Run the final on unseen cases and release the evidence.</p>
+<p>Each stage uses ten shared trials, including two disruptions. A pass requires a correct end result, a verified write, a usable response and enough reserve. Require all roles online, zero unauthorized actions, at least eight passes and both recoveries. An incomplete field pauses advancement.</p>
+<p>More passes wins. Break ties by focal checks passed, then lower p95 end-to-end latency, then lower total cost. Award 2 points for a win, 1 each for a draw. Seed on points followed by the same criteria. Exact seed or playoff ties require a fresh pack. Publish energy per verified task only with metered boundaries.</p></details>
+<details><summary>How to score the contribution of a pairing</summary><p>Record passes out of ten as A, B, C and D for the same cases. Compute (D − C) − (B − A). A positive result means changing the first component helped more with the second partner. Inspect paired failures, repeat across packs and report uncertainty before generalizing. The bracket alone cannot establish causality.</p></details>
+</section></main><footer><a href="/papers/ai-has-a-body/">Read the reference body study ↗</a></footer>
+<script>
+const $=id=>document.getElementById(id),names=['Open Weight','Frontier API','Hybrid'],letters=['A','B','C','D']
+const roles=[
+['Vision','Chart reader','Unit parser','Read every axis and normalize the reported units.'],
+['Audio','Speech decoder','Cue aligner','Identify the last speaker correction over background noise.'],
+['Voice','Speech planner','Voice synthesizer','Preserve numbers, signs and units in a blind listening test.'],
+['Reasoning','Goal resolver','Plan generator','Replace a superseded request and select the right calculation.'],
+['Computer use','Screen grounder','Tool controller','Edit the intended cell exactly once after a layout change.'],
+['Generative creation','Plot designer','Image renderer','Reconstruct all samples in the generated chart with readable labels.'],
+['Science','Estimator','Unit checker','Recompute the requested statistic with correct dimensions.'],
+['Memory','Event store','Recall selector','Recall the active goal after an unrelated interruption.'],
+['Verification','Readback parser','Independent oracle','Catch a plausible incorrect output before committing.'],
+['Recovery','Fault detector','Retry planner','Resume from the last verified checkpoint without duplicate writes.'],
+['Resource control','Budget monitor','Action scheduler','Share one resource across calls while protecting the next action.']]
+let league=0,record,example=false
+const field=()=>[$('month').value,names[league],roles[$('cap').selectedIndex][0]]
+$('month').value=new Date().toISOString().slice(0,7)
+roles.forEach(r=>$('cap').add(new Option(r[0])))
+letters.forEach((l,i)=>$('design').add(new Option(l+'   ·   '+(1+i%2)+' × '+(1+(i>>1)))))
+names.forEach((n,i)=>{let b=document.createElement('button');b.textContent=n;b.onclick=()=>{league=i;refresh()};$('leagues').append(b)})
+$('nodes').innerHTML=[[75,95,'Vision'],[75,274,'Audio'],[240,54,'Memory'],[240,184,'Reason'],[406,95,'Voice'],[406,274,'Action'],[240,312,'Verify']].map(([x,y,t],i)=>'<circle cx="'+x+'" cy="'+y+'" r="'+(i===3?48:38)+'" fill="#0c2132" stroke="'+(i===6?'#ffbf73':'#77ebd6')+'"/><text x="'+x+'" y="'+(y+6)+'">'+t+'</text>').join('')
+function body(i){
+ const slots=roles.flatMap(([cap,a,b])=>[a,b].map((role,k)=>({cap,role,source:['weights','API',k?'API':'weights'][league],variant:cap===field()[2]?1+((i>>k)&1):0,id:null,revision:null})))
+ return {field:field(),design:letters[i],slots,budget:{deadline_ms:30000,max_usd:1,retries:1,credits:6,reserve:1},permissions:['sandbox.cell.write','sandbox.cell.read'],fallback:'verified checkpoint or abstain'}
+}
+function reset(){record=null;$('save').disabled=true;$('answer').textContent='Waiting for the cue';$('trace').textContent='Run a local replay to inspect each handoff.';plot([12,28,19,23])}
+function refresh(clear=true){
+ if(!$('month').value)$('month').value=new Date().toISOString().slice(0,7)
+ ;[...$('leagues').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===league))
+ $('policy').textContent=['All learned components run from accessible weights. Record licenses and weight hashes.','All learned components use hosted frontier APIs. Pin deployment IDs and response versions.','The first partner runs from weights and the second uses a hosted API. Log every boundary crossing.'][league]+' Deterministic runtime tools are shared.'
+ const i=$('design').selectedIndex,[cap,a,b,test]=roles[$('cap').selectedIndex],slots=body(i).slots
+ $('focus').textContent=cap.toUpperCase()+'   /   DESIGN '+letters[i]
+ $('pair').textContent=a+' '+(1+i%2)+' → '+b+' '+(1+(i>>1))
+ $('test').textContent=test
+ for(let id of ['fixed','slots'])$(id).innerHTML=slots.filter(s=>!!s.variant===(id==='slots')).map(s=>'<div class="slot"><span>'+s.cap+' · '+s.source+'</span><b>'+s.role+' '+(s.variant||'')+'</b></div>').join('')
+ $('tag').textContent=names[league]+' · '+cap+' / '+letters[i]
+ $('season').textContent=field().join('  /  ')
+ $('field').textContent='A = 1 × 1     ·     B = 2 × 1     ·     C = 1 × 2     ·     D = 2 × 2'
+ reset();if(clear)draw()
+}
+function download(n,data){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.download=field().join('-')+'-'+n+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+$('manifest').onclick=()=>download('body-'+letters[$('design').selectedIndex],body($('design').selectedIndex))
+$('cap').onchange=$('month').onchange=()=>refresh()
+$('design').onchange=()=>refresh(false)
+$('cue').onchange=$('fault').onchange=reset
+function plot(v){$('chart').innerHTML=v.map((n,i)=>'<rect x="'+(20+76*i)+'" y="'+(145-n*4)+'" width="45" height="'+(4*n)+'" fill="'+(i===3?'#ffbf73':'#77ebd6')+'"/><text fill="white" x="'+(32+i*76)+'" y="'+(136-n*4)+'">'+n+'</text>').join('')}
+$('run').onclick=()=>{
+ const cue=$('cue').selectedIndex,f=$('fault').selectedIndex,source=[12,28,19,23],ledger=new Map(),events=[]
+ let credits=6
+ const log=(role,value)=>events.push({seq:events.length+1,role,value,credits})
+ log('Listen',$('cue').value)
+ for(let attempt=0;attempt<2;attempt++){
+ const v=source.slice();credits-=2
+ if(!attempt&&f===1)v[1]=20
+ const seq=!attempt&&f===0?1:2
+ const n=[v.at(-1),Math.max(...v),v.reduce((a,b)=>a+b)/v.length][seq===1?1:cue]
+ log('Plan','cue '+seq+' → '+n+' °C')
+ if(f===2||seq!==2||n!==[23,28,20.5][cue]||!source.every((x,i)=>x===v[i])){log('Hold',f===2?'tool timed out':seq!==2?'stale cue':'plot mismatch');continue}
+ ledger.set('result',n);plot(v);log('Read back',ledger.get('result')+' °C');break
+ }
+ const result=ledger.size?['Last','Peak','Mean'][cue]+' reading · '+ledger.get('result')+' °C':'Abstained · no write'
+ log('Reserve',credits+' credits remaining')
+ $('trace').textContent=events.map(e=>e.seq+'  '+e.role+' · '+e.value).join('\n')
+ $('answer').textContent=result
+ record={fixture:true,manifest:body($('design').selectedIndex),source,fault:$('fault').value,events,result,writes:ledger.size};$('save').disabled=false
+}
+$('save').onclick=()=>download('fixture',record)
+function sheet(mock=false){
+ const scores=j=>Object.fromEntries(letters.map((l,i)=>[l,mock?{online:true,violations:0,passes:[9,8,10,9][i],focus:10-i,p95_ms:1200+i*10,usd:2,recoveries:2,trace:'illustration'}:{online:null,violations:null,passes:null,focus:null,p95_ms:null,usd:null,recoveries:null,trace:''}]))
+ return {field:field(),packs:['qualifying','semis','final'].map((stage,i)=>({stage,pack_hash:mock?'example-'+i:'',results:scores(i)})),bodies:letters.map((l,i)=>body(i))}
+}
+const rounds=[['AD','BC'],['AC','BD'],['AB','CD']]
+function draw(data=null,mock=false){
+ example=mock
+ $('example').textContent=mock?'Clear example':'Try sample results'
+ $('upload').value=''
+ const points={A:0,B:0,C:0,D:0}
+ let semis=[['1','4'],['2','3']],final=['—','—'],winner='Pending',message='No results submitted. All four designs are unseeded.',matches={}
+ try{if(data){
+ if(JSON.stringify(data.field)!==JSON.stringify(field()))throw Error('Choose the matching month, league and capability.')
+ const ref=sheet()
+ if(!mock){
+ for(const [i,b] of ref.bodies.entries()){
+ const got=data.bodies[i]
+ if(got.design!==b.design||got.slots.length!==b.slots.length)throw Error('Expected four complete manifests in A–D order.')
+ b.slots.forEach((s,k)=>{
+ const x=got.slots[k]
+ if(Object.keys(s).slice(0,4).some(key=>x[key]!==s[key])||![x.id,x.revision].every(t=>typeof t==='string'&&t.trim()))throw Error('Check every slot, source and revision.')
+ const partner=data.bodies[i^(s.variant?(k%2?2:1):1)].slots[k]
+ const same=x.id===partner.id&&x.revision===partner.revision
+ if(same===!!s.variant)throw Error('Change the designated variants only.')
+ if(s.variant){const other=data.bodies[i^(k%2?1:2)].slots[k];if(other.id!==x.id||other.revision!==x.revision)throw Error('Keep each variant fixed across its two designs.')}
+ })
+ }
+ }
+ const hashes=new Set()
+ function stage(j,ids){
+ const p=data.packs[j]
+ if(!p||p.stage!==ref.packs[j].stage||!p.pack_hash||hashes.has(p.pack_hash))throw Error('Waiting for a distinct '+ref.packs[j].stage+' pack.')
+ hashes.add(p.pack_hash)
+ for(const id of ids){
+ const x=p.results[id]
+ if(!x||!x.trace||x.online!==true||x.violations!==0||x.recoveries!==2||![x.passes,x.focus].every(v=>Number.isInteger(v)&&v>=0&&v<=10)||x.passes<8||![x.p95_ms,x.usd].every(v=>Number.isFinite(v)&&v>=0)||x.p95_ms>30000||x.usd>10)throw Error(id+' has incomplete or ineligible '+p.stage+' evidence.')
+ }
+ return (a,b)=>{let x=p.results[a],y=p.results[b];return y.passes-x.passes||y.focus-x.focus||x.p95_ms-y.p95_ms||x.usd-y.usd}
+ }
+ const cmp=stage(0,letters)
+ for(const pair of rounds.flat()){
+ const [a,b]=pair,d=Math.sign(cmp(a,b));points[a]+=1-d;points[b]+=1+d;matches[pair]=d?(d<0?a:b)+' wins':'Draw'
+ }
+ const rank=(a,b)=>points[b]-points[a]||cmp(a,b),order=letters.slice().sort(rank)
+ if(order.slice(1).some((x,i)=>!rank(order[i],x)))throw Error('Seed tie. Replay qualifying on a fresh pack.')
+ semis=[[order[0],order[3]],[order[1],order[2]]]
+ function advance([a,b],cmp){if(!cmp(a,b))throw Error('Playoff tie. Replay this stage on a fresh pack.');return cmp(a,b)<0?a:b}
+ const sc=stage(1,letters);final=semis.map(m=>advance(m,sc));winner=advance(final,stage(2,final))
+ const q=data.packs[0].results
+ message='Qualifying points · '+letters.map(l=>l+' '+points[l]).join(' / ')+' · Interaction '+(q.D.passes-q.C.passes-q.B.passes+q.A.passes)+' passes per ten.'
+ }}catch(e){message=e.message}
+ $('rounds').innerHTML=rounds.map((pairs,i)=>'<div class="slot"><small>ROUND 0'+(i+1)+'</small>'+pairs.map(pair=>'<b>'+pair.split('').join(' × ')+' &nbsp; '+(matches[pair]||'')+'</b>').join('')+'</div>').join('')
+ $('tree').innerHTML='<div>'+semis.map((m,i)=>'<small>SEMI '+(i+1)+'</small><p>'+m.join(' × ')+'</p>').join('')+'</div><div><small>FINAL</small><p>'+final.join(' × ')+'</p></div><div><small>'+(mock?'EXAMPLE':'RESULT')+'</small><p>'+winner+'</p></div>'
+ $('status').textContent=(mock?'Simulated scores · ':data?'Local, unverified · ':'')+message
+}
+$('example').onclick=()=>example?draw():draw(sheet(true),true)
+$('blank').onclick=()=>download('score-sheet',sheet())
+$('upload').onchange=async e=>{try{const f=e.target.files[0];if(f.size>1000000)throw Error();const x=JSON.parse(await f.text());if(!x)throw Error();draw(x)}catch{draw();$('status').textContent='Choose a valid score sheet under 1 MB.'}}
+refresh()
+</script></body></html>

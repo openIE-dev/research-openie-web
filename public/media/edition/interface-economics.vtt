@@ -1,0 +1,39 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:04.852
+Two teams exchange a number. One
+program writes a distance in feet.
+
+00:00:04.852 --> 00:00:07.325
+The next reads the number as meters.
+
+00:00:07.625 --> 00:00:11.809
+Both programs can pass their own
+tests. The failure lives in an
+
+00:00:11.809 --> 00:00:14.200
+assumption that neither side checks.
+
+00:00:14.500 --> 00:00:19.240
+Attach the unit to the value. Reject
+an unexpected unit or convert it
+
+00:00:19.240 --> 00:00:21.850
+deliberately. Then replay the handoff.
+
+00:00:22.150 --> 00:00:26.586
+The economics essay distinguishes the
+cost of a documented failure
+
+00:00:26.586 --> 00:00:30.350
+from estimates about what every
+organization might save.
+
+00:00:30.650 --> 00:00:34.775
+For one interface, compare the cost of
+checking it with the rework
+
+00:00:34.775 --> 00:00:39.025
+and disruption it prevents. State
+which costs you actually observed.
+

@@ -1,0 +1,520 @@
+{
+  "disclosure": "Episodes 32 and 33 use Kokoro synthetic voices. Earlier recordings follow the archive disclosure. AI Persona & Synthetic Narration Disclosure (EU AI Act Art. 50 / GB 45438-2025): All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists (Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices (with multicultural neural fallback, WAI1/Perth-attested) and grounded strictly in verified Open Interface Engineering artifacts, deterministic pilot receipts, and live open-access literature feeds.",
+  "as_of": "2026-12-16",
+  "episodes": [
+    {
+      "id": "ep33-ai-has-a-body",
+      "number": 33,
+      "title": "AI Has A Body and five tests of a system",
+      "panel": [
+        "Heart",
+        "Michael"
+      ],
+      "duration": "5:12",
+      "opus": "/media/edition/ep33-ai-has-a-body.opus",
+      "audio": "/media/edition/ep33-ai-has-a-body.m4a",
+      "captions": "/media/edition/ep33-ai-has-a-body.vtt",
+      "transcript": "/transcripts/ep33-ai-has-a-body/"
+    },
+    {
+      "id": "ep32-three-essays",
+      "number": 32,
+      "title": "Three essays on the price of software",
+      "panel": [
+        "Heart",
+        "Michael"
+      ],
+      "duration": "2:36",
+      "opus": "/media/edition/ep32-three-essays.opus",
+      "audio": "/media/edition/ep32-three-essays.m4a",
+      "captions": "/media/edition/ep32-three-essays.vtt",
+      "transcript": "/transcripts/ep32-three-essays/"
+    },
+    {
+      "id": "ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42",
+      "number": 31,
+      "title": "Liquid Language & Sensory BCI Intent, Computational RAID Across Heterogeneous Silicon, UCB v2.3.0 (27 Crates & 366 Grammars), Horizon H66 & JouleDB v0.42",
+      "panel": [
+        "Priya",
+        "Nia",
+        "Devon"
+      ],
+      "duration": "21:01",
+      "opus": "/media/radio/opus/ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42.opus",
+      "audio": "/media/radio/en/ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42.m4a",
+      "captions": "/media/radio/vtt/ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42.vtt",
+      "transcript": "/transcripts/ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42/"
+    },
+    {
+      "id": "ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82",
+      "number": 30,
+      "title": "Episode 30: UCB v2.0.0 (24 Crates & 350 Grammars) — ucb-threebody Landauer v3, BondWord(u32) & ucb-arrive, Candidate L*_phi, JouleDB v0.40 & MathGround v82 (512 MCP)",
+      "panel": [
+        "Elena",
+        "Rohan"
+      ],
+      "duration": "21:31",
+      "opus": "/media/radio/opus/ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82.opus",
+      "audio": "/media/radio/en/ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82.m4a",
+      "captions": "/media/radio/vtt/ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82.vtt",
+      "transcript": "/transcripts/ep30-ucb-v2-0-threebody-lstar-jouledb-v0-40-mathground-v82/"
+    },
+    {
+      "id": "ep29-ideal-language-derivation-lstar-wave2",
+      "number": 29,
+      "title": "Retiring the 131 Census, Deriving Candidate L*_phi Across 17 of 21 Tracks, and The Three-Body Solution",
+      "panel": [
+        "Priya",
+        "Nia",
+        "Devon"
+      ],
+      "duration": "10:51",
+      "opus": "/media/radio/opus/ep29-ideal-language-derivation-lstar-wave2.opus",
+      "audio": "/media/radio/en/ep29-ideal-language-derivation-lstar-wave2.m4a",
+      "captions": "/media/radio/vtt/ep29-ideal-language-derivation-lstar-wave2.vtt",
+      "transcript": "/transcripts/ep29-ideal-language-derivation-lstar-wave2/"
+    },
+    {
+      "id": "ep28-ucb-v1-6-quantum-lrat-302-grammars-jouledb-v0-38",
+      "number": 28,
+      "title": "UCB v1.6.0 (21 Crates & 302 Grammars) — Quantum Fault-Distance LRAT Proofs, QF_BV Needle-Trojans, Landauer Stratum Bonding, Three-Body TBS-F6 & JouleDB v0.38.0",
+      "panel": [
+        "Elena",
+        "Rohan"
+      ],
+      "duration": "21:55",
+      "opus": "/media/radio/opus/ep28-ucb-v1-6-quantum-lrat-302-grammars-jouledb-v0-38.opus",
+      "audio": "/media/radio/en/ep28-ucb-v1-6-quantum-lrat-302-grammars-jouledb-v0-38.m4a",
+      "captions": "/media/radio/vtt/ep28-ucb-v1-6-quantum-lrat-302-grammars-jouledb-v0-38.vtt",
+      "transcript": "/transcripts/ep28-ucb-v1-6-quantum-lrat-302-grammars-jouledb-v0-38/"
+    },
+    {
+      "id": "ep27-formulaic-dreaming-ucb-v1-5-20-crates",
+      "number": 27,
+      "title": "Why a World Model Is Still Not a Formula — Six-Tier Physical-AI Dreaming, Cleanroom flowRS, UCB v1.5.0 (20 Crates & 24/24 Open Standards) & JouleDB v0.37.0",
+      "panel": [
+        "Elena",
+        "Rohan"
+      ],
+      "duration": "15:31",
+      "opus": "/media/radio/opus/ep27-formulaic-dreaming-ucb-v1-5-20-crates.opus",
+      "audio": "/media/radio/en/ep27-formulaic-dreaming-ucb-v1-5-20-crates.m4a",
+      "captions": "/media/radio/vtt/ep27-formulaic-dreaming-ucb-v1-5-20-crates.vtt",
+      "transcript": "/transcripts/ep27-formulaic-dreaming-ucb-v1-5-20-crates/"
+    },
+    {
+      "id": "ep26-post-layout-spice-h65-ucb-v1-2-mdl",
+      "number": 26,
+      "title": "46,918-MOSFET Post-Layout SPICE, 5-Vendor Silicon Quorum, Horizon H65 & the N=64 MDL Proof (UCB v1.2.0)",
+      "panel": [
+        "Elena",
+        "Marcus",
+        "Rohan",
+        "Claire"
+      ],
+      "duration": "17:14",
+      "opus": "/media/radio/opus/ep26-post-layout-spice-h65-ucb-v1-2-mdl.opus",
+      "audio": "/media/radio/ep26-post-layout-spice-h65-ucb-v1-2-mdl.m4a",
+      "captions": "/media/radio/captions/ep26-post-layout-spice-h65-ucb-v1-2-mdl.vtt",
+      "transcript": "/media/radio/transcripts/ep26-post-layout-spice-h65-ucb-v1-2-mdl.json"
+    },
+    {
+      "id": "ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa",
+      "number": 25,
+      "title": "From Software Forms to Wafer Photomasks: SkyWater 130nm GDSII Sign-Off, 41-PD Horizon H64 Hardware Triggering, Universal Coding Basis v1.0.0, and FormJEPA Fabric Schedules",
+      "panel": [
+        "Elena",
+        "Marcus",
+        "Rohan",
+        "Claire"
+      ],
+      "duration": "11:35",
+      "opus": "/media/radio/opus/ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa.opus",
+      "audio": "/media/radio/ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa.m4a",
+      "captions": "/media/radio/captions/ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa.vtt",
+      "transcript": "/media/radio/transcripts/ep25-sky130-gdsii-h64-ucb-v1-fabric-jepa.json"
+    },
+    {
+      "id": "ep24-n64-lux-liquid-phase6",
+      "number": 24,
+      "title": "Seeking Kepler's Ellipse: N64 Basis, Sub-Millisecond Lux Gate, R1–R5 Fabric Utilization, Gate-Level Liquid Silicon & 40 ns H63 PTP",
+      "panel": [
+        "Cecily",
+        "Marcus",
+        "Claire",
+        "Devon"
+      ],
+      "duration": "8:43",
+      "opus": "/media/radio/opus/ep24-n64-lux-liquid-phase6.opus",
+      "audio": "/media/radio/ep24-n64-lux-liquid-phase6.m4a",
+      "captions": "/media/radio/captions/ep24-n64-lux-liquid-phase6.vtt",
+      "transcript": "/media/radio/transcripts/ep24-n64-lux-liquid-phase6.json"
+    },
+    {
+      "id": "ep23-sel4-hil-consensus-and-six-kernel-extraction",
+      "number": 23,
+      "title": "Zero-Write 37-PD seL4 Edge Consensus & Six-Kernel Rust-to-Lean Replay",
+      "panel": [
+        "Elena",
+        "Sean",
+        "Tariq",
+        "Claire"
+      ],
+      "duration": "10:56",
+      "opus": "/media/radio/opus/ep23-sel4-hil-consensus-and-six-kernel-extraction.opus",
+      "audio": "/media/radio/ep23-sel4-hil-consensus-and-six-kernel-extraction.m4a",
+      "captions": "/media/radio/captions/ep23-sel4-hil-consensus-and-six-kernel-extraction.vtt",
+      "transcript": "/media/radio/transcripts/ep23-sel4-hil-consensus-and-six-kernel-extraction.json",
+      "edition": "/listen/editions/ep23-sel4-hil-consensus-and-six-kernel-extraction-peak-safe.m4a"
+    },
+    {
+      "id": "ep22-numeric-reconciliation-and-eleven-isa-invariance",
+      "number": 22,
+      "title": "Four-Regime Numerics, Kulisch Ledgers & Eleven-ISA Bit-Invariance",
+      "panel": [
+        "Mei",
+        "Liam",
+        "Rohan",
+        "Kwame"
+      ],
+      "duration": "10:40",
+      "opus": "/media/radio/opus/ep22-numeric-reconciliation-and-eleven-isa-invariance.opus",
+      "audio": "/media/radio/ep22-numeric-reconciliation-and-eleven-isa-invariance.m4a",
+      "captions": "/media/radio/captions/ep22-numeric-reconciliation-and-eleven-isa-invariance.vtt",
+      "transcript": "/media/radio/transcripts/ep22-numeric-reconciliation-and-eleven-isa-invariance.json",
+      "edition": "/listen/editions/ep22-numeric-reconciliation-and-eleven-isa-invariance-peak-safe.m4a"
+    },
+    {
+      "id": "ep21-liquid-silicon-and-post-posix-sls",
+      "number": 21,
+      "title": "Liquid Silicon & the Post-POSIX Single-Level Store",
+      "panel": [
+        "Cecily",
+        "Marcus",
+        "Claire",
+        "Devon"
+      ],
+      "duration": "10:16",
+      "opus": "/media/radio/opus/ep21-liquid-silicon-and-post-posix-sls.opus",
+      "audio": "/media/radio/ep21-liquid-silicon-and-post-posix-sls.m4a",
+      "captions": "/media/radio/captions/ep21-liquid-silicon-and-post-posix-sls.vtt",
+      "transcript": "/media/radio/transcripts/ep21-liquid-silicon-and-post-posix-sls.json",
+      "edition": "/listen/editions/ep21-liquid-silicon-and-post-posix-sls-peak-safe.m4a"
+    },
+    {
+      "id": "ep20-software-automation-pipelines",
+      "number": 20,
+      "title": "Software Development & Maintenance Automation Pipelines: Goal First, Substrate as Choice, 100% ARC-AGI-3 v3.7 & Price-Per-Distinction",
+      "panel": [
+        "Elena",
+        "Marcus",
+        "Claire",
+        "Liam"
+      ],
+      "duration": "8:27",
+      "opus": "/media/radio/opus/ep20-software-automation-pipelines.opus",
+      "audio": "/media/radio/ep20-software-automation-pipelines.m4a",
+      "captions": "/media/radio/captions/ep20-software-automation-pipelines.vtt",
+      "transcript": "/media/radio/transcripts/ep20-software-automation-pipelines.json"
+    },
+    {
+      "id": "ep19-ltcb-cm7-standards-sel4-h56",
+      "number": 19,
+      "title": "Sub-180 MB enwik9, Zero-Lock-In Standards & 26-PD seL4: MoL-LTCB-CM7, M3 Wasmtime Gates, Horizon H56, and Commons v65",
+      "panel": [
+        "Amara",
+        "Devon",
+        "Tariq",
+        "Nia"
+      ],
+      "duration": "8:44",
+      "opus": "/media/radio/opus/ep19-ltcb-cm7-standards-sel4-h56.opus",
+      "audio": "/media/radio/ep19-ltcb-cm7-standards-sel4-h56.m4a",
+      "captions": "/media/radio/captions/ep19-ltcb-cm7-standards-sel4-h56.vtt",
+      "transcript": "/media/radio/transcripts/ep19-ltcb-cm7-standards-sel4-h56.json"
+    },
+    {
+      "id": "ep18-form-jepa-constellation-270",
+      "number": 18,
+      "title": "FormJEPA, RepoFormJepa & 270/270 Grammars: Non-Collapse World Models, 3-ISA Native Codegen, and 500 Hz MuJoCo Actuator Loops",
+      "panel": [
+        "Cecily",
+        "Priya",
+        "Marcus",
+        "Kwame"
+      ],
+      "duration": "7:44",
+      "opus": "/media/radio/opus/ep18-form-jepa-constellation-270.opus",
+      "audio": "/media/radio/ep18-form-jepa-constellation-270.m4a",
+      "captions": "/media/radio/captions/ep18-form-jepa-constellation-270.vtt",
+      "transcript": "/media/radio/transcripts/ep18-form-jepa-constellation-270.json"
+    },
+    {
+      "id": "ep17-compiled-agency",
+      "number": 17,
+      "title": "From Ephemeral Inference to Compiled Agency: The 6 Shots on Goal & Physical Shunt Receipts",
+      "panel": [
+        "Cecily",
+        "Marcus",
+        "Devon"
+      ],
+      "duration": "4:12",
+      "opus": "/media/radio/opus/ep17-compiled-agency.opus",
+      "audio": "/media/radio/ep17-compiled-agency.m4a",
+      "captions": "/media/radio/captions/ep17-compiled-agency.vtt",
+      "transcript": "/media/radio/transcripts/ep17-compiled-agency.json"
+    },
+    {
+      "id": "ep16-unsiloeing-planetary-wai-commons",
+      "number": 16,
+      "title": "Unsiloeing Science: One Canonical WAI1 Artifact Across 50 Languages, Accessibility, & The Commons",
+      "panel": [
+        "Cecily",
+        "Marcus",
+        "Kwame",
+        "Amara"
+      ],
+      "duration": "8:16",
+      "opus": "/media/radio/opus/ep16-unsiloeing-planetary-wai-commons.opus",
+      "audio": "/media/radio/ep16-unsiloeing-planetary-wai-commons.m4a",
+      "captions": "/media/radio/captions/ep16-unsiloeing-planetary-wai-commons.vtt",
+      "transcript": "/media/radio/transcripts/ep16-unsiloeing-planetary-wai-commons.json"
+    },
+    {
+      "id": "ep15-codon-lut6-m2-silicon",
+      "number": 15,
+      "title": "Why 64 Codons Match 6-Input Lookup Tables: Wobble Harmonics, ReTrace, & Fanless M.2 Silicon",
+      "panel": [
+        "Mei",
+        "Nia",
+        "Rohan"
+      ],
+      "duration": "7:24",
+      "opus": "/media/radio/opus/ep15-codon-lut6-m2-silicon.opus",
+      "audio": "/media/radio/ep15-codon-lut6-m2-silicon.m4a",
+      "captions": "/media/radio/captions/ep15-codon-lut6-m2-silicon.vtt",
+      "transcript": "/media/radio/transcripts/ep15-codon-lut6-m2-silicon.json"
+    },
+    {
+      "id": "ep14-database-bitemporal-state-desk",
+      "number": 14,
+      "title": "OpenIE Database & Data Desk: Sub-Microsecond Memory-Mapped Stores and Hash-Chained Logs",
+      "panel": [
+        "Cecily",
+        "Marcus",
+        "Kwame"
+      ],
+      "duration": "4:15",
+      "opus": "/media/radio/opus/ep14-database-bitemporal-state-desk.opus",
+      "audio": "/media/radio/episodes/ep14-database-bitemporal-state-desk.m4a",
+      "captions": "/media/radio/captions/ep14-database-bitemporal-state-desk.vtt",
+      "transcript": "/media/radio/transcripts/ep14-database-bitemporal-state-desk.json"
+    },
+    {
+      "id": "ep13-knowledge-six-kernel-desk",
+      "number": 13,
+      "title": "OpenIE Knowledge Desk: Seven-Axis Time Claims and the Lean 4.36.0 Six-Kernel Audit",
+      "panel": [
+        "Priya",
+        "Sean",
+        "Claire"
+      ],
+      "duration": "4:17",
+      "opus": "/media/radio/opus/ep13-knowledge-six-kernel-desk.opus",
+      "audio": "/media/radio/episodes/ep13-knowledge-six-kernel-desk.m4a",
+      "captions": "/media/radio/captions/ep13-knowledge-six-kernel-desk.vtt",
+      "transcript": "/media/radio/transcripts/ep13-knowledge-six-kernel-desk.json"
+    },
+    {
+      "id": "ep12-synthesis-routing-verb-desk",
+      "number": 12,
+      "title": "OpenIE Synthesis Desk: Why Routing Beats Cold-Start Generation",
+      "panel": [
+        "Mateo",
+        "Marcus",
+        "Rohan"
+      ],
+      "duration": "3:54",
+      "opus": "/media/radio/opus/ep12-synthesis-routing-verb-desk.opus",
+      "audio": "/media/radio/episodes/ep12-synthesis-routing-verb-desk.m4a",
+      "captions": "/media/radio/captions/ep12-synthesis-routing-verb-desk.vtt",
+      "transcript": "/media/radio/transcripts/ep12-synthesis-routing-verb-desk.json"
+    },
+    {
+      "id": "ep11-compute-joule-substrate-desk",
+      "number": 11,
+      "title": "OpenIE Compute Desk: Physical Shunts, Zero-Clock Wakeups, and Lookup Silicon",
+      "panel": [
+        "Mei",
+        "Nia",
+        "Tariq"
+      ],
+      "duration": "4:14",
+      "opus": "/media/radio/opus/ep11-compute-joule-substrate-desk.opus",
+      "audio": "/media/radio/episodes/ep11-compute-joule-substrate-desk.m4a",
+      "captions": "/media/radio/captions/ep11-compute-joule-substrate-desk.vtt",
+      "transcript": "/media/radio/transcripts/ep11-compute-joule-substrate-desk.json"
+    },
+    {
+      "id": "ep10-stack-three-altitudes-desk",
+      "number": 10,
+      "title": "OpenIE Stack Desk: Shannon, von Neumann, and Hurwicz on One Substrate",
+      "panel": [
+        "Elena",
+        "Liam",
+        "Arthur"
+      ],
+      "duration": "4:17",
+      "opus": "/media/radio/opus/ep10-stack-three-altitudes-desk.opus",
+      "audio": "/media/radio/episodes/ep10-stack-three-altitudes-desk.m4a",
+      "captions": "/media/radio/captions/ep10-stack-three-altitudes-desk.vtt",
+      "transcript": "/media/radio/transcripts/ep10-stack-three-altitudes-desk.json"
+    },
+    {
+      "id": "ep09-avalanche-ratchet-desk",
+      "number": 9,
+      "title": "OpenIE Avalanche Desk: The Nine Rungs and Crossing the Compilation Threshold",
+      "panel": [
+        "Amara",
+        "Marcus",
+        "Kenji"
+      ],
+      "duration": "4:31",
+      "opus": "/media/radio/opus/ep09-avalanche-ratchet-desk.opus",
+      "audio": "/media/radio/episodes/ep09-avalanche-ratchet-desk.m4a",
+      "captions": "/media/radio/captions/ep09-avalanche-ratchet-desk.vtt",
+      "transcript": "/media/radio/transcripts/ep09-avalanche-ratchet-desk.json"
+    },
+    {
+      "id": "ep08-idea-foundry-redteam",
+      "number": 8,
+      "title": "The Idea Foundry Live — Pitching, Red-Teaming & Pilot-Testing 6 New Research Topics",
+      "panel": [
+        "Mateo",
+        "Marcus",
+        "Kwame"
+      ],
+      "duration": "5:36",
+      "opus": "/media/radio/opus/ep08-idea-foundry-redteam.opus",
+      "audio": "/media/radio/episodes/ep08-idea-foundry-redteam.m4a",
+      "captions": "/media/radio/captions/ep08-idea-foundry-redteam.vtt",
+      "transcript": "/media/radio/transcripts/ep08-idea-foundry-redteam.json"
+    },
+    {
+      "id": "ep07-time-as-an-index",
+      "number": 7,
+      "title": "Time as an Index — Closed Timelike Curves, Hellman T·M² = N² & Salted Horizons",
+      "panel": [
+        "Amara",
+        "Nia",
+        "Arthur"
+      ],
+      "duration": "4:58",
+      "opus": "/media/radio/opus/ep07-time-as-an-index.opus",
+      "audio": "/media/radio/episodes/ep07-time-as-an-index.m4a",
+      "captions": "/media/radio/captions/ep07-time-as-an-index.vtt",
+      "transcript": "/media/radio/transcripts/ep07-time-as-an-index.json"
+    },
+    {
+      "id": "ep06-lut6-metabolic-jouleos",
+      "number": 6,
+      "title": "Downward LUT6 Compilation, MEI-JCP Sovereign Hardware Tags & JouleOS",
+      "panel": [
+        "Misha",
+        "Sean",
+        "Claire"
+      ],
+      "duration": "4:58",
+      "opus": "/media/radio/opus/ep06-lut6-metabolic-jouleos.opus",
+      "audio": "/media/radio/episodes/ep06-lut6-metabolic-jouleos.m4a",
+      "captions": "/media/radio/captions/ep06-lut6-metabolic-jouleos.vtt",
+      "transcript": "/media/radio/transcripts/ep06-lut6-metabolic-jouleos.json"
+    },
+    {
+      "id": "ep05-game-engines-everywhere",
+      "number": 5,
+      "title": "Writing a Game Once — Q32.32 Lockstep, DirectX 12/Metal/Vulkan & Closing GE-H1..H9",
+      "panel": [
+        "Mei",
+        "Liam",
+        "Malik"
+      ],
+      "duration": "4:51",
+      "opus": "/media/radio/opus/ep05-game-engines-everywhere.opus",
+      "audio": "/media/radio/episodes/ep05-game-engines-everywhere.m4a",
+      "captions": "/media/radio/captions/ep05-game-engines-everywhere.vtt",
+      "transcript": "/media/radio/transcripts/ep05-game-engines-everywhere.json"
+    },
+    {
+      "id": "ep04-deterministic-null-satb",
+      "number": 4,
+      "title": "Deterministic Null & SATB — Pre-Registered Baselines and INA238 Shunt Rails vs. RAPL",
+      "panel": [
+        "Elena",
+        "Marcus",
+        "Tariq"
+      ],
+      "duration": "5:13",
+      "opus": "/media/radio/opus/ep04-deterministic-null-satb.opus",
+      "audio": "/media/radio/episodes/ep04-deterministic-null-satb.m4a",
+      "captions": "/media/radio/captions/ep04-deterministic-null-satb.vtt",
+      "transcript": "/media/radio/transcripts/ep04-deterministic-null-satb.json"
+    },
+    {
+      "id": "ep03-rce-world-coding",
+      "number": 3,
+      "title": "World Coding — The Reality Code Engine, FormJEPA/FormEBM & 40/40 Verified Repair",
+      "panel": [
+        "Priya",
+        "Nia",
+        "Devon"
+      ],
+      "duration": "5:12",
+      "opus": "/media/radio/opus/ep03-rce-world-coding.opus",
+      "audio": "/media/radio/episodes/ep03-rce-world-coding.m4a",
+      "captions": "/media/radio/captions/ep03-rce-world-coding.vtt",
+      "transcript": "/media/radio/transcripts/ep03-rce-world-coding.json"
+    },
+    {
+      "id": "ep02-communication-tool-avalanche",
+      "number": 2,
+      "title": "The Communication Tool Avalanche — Quorum Ratchets, 1950–2026 AI Winters & DES-10",
+      "panel": [
+        "Cecily",
+        "Liam",
+        "Kenji"
+      ],
+      "duration": "5:51",
+      "opus": "/media/radio/opus/ep02-communication-tool-avalanche.opus",
+      "audio": "/media/radio/episodes/ep02-communication-tool-avalanche.m4a",
+      "captions": "/media/radio/captions/ep02-communication-tool-avalanche.vtt",
+      "transcript": "/media/radio/transcripts/ep02-communication-tool-avalanche.json"
+    },
+    {
+      "id": "ep01-global-literature-radar",
+      "number": 1,
+      "title": "Live Global Radar — Open-Access Preprints vs. OpenIE Commit Gates",
+      "panel": [
+        "Elena",
+        "Marcus",
+        "Rohan"
+      ],
+      "duration": "5:28",
+      "opus": "/media/radio/opus/ep01-global-literature-radar.opus",
+      "audio": "/media/radio/episodes/ep01-global-literature-radar.m4a",
+      "captions": "/media/radio/captions/ep01-global-literature-radar.vtt",
+      "transcript": "/media/radio/transcripts/ep01-global-literature-radar.json"
+    },
+    {
+      "id": "constellation-story",
+      "number": null,
+      "title": "Tycho and Kepler: A Constellation Story",
+      "panel": [],
+      "duration": "0:46",
+      "opus": null,
+      "audio": "/constellation/media/constellation-story.m4a",
+      "captions": "/constellation/media/constellation-story.vtt",
+      "transcript": null
+    }
+  ]
+}

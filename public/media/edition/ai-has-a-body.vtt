@@ -1,0 +1,52 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:04.694
+Imagine a checker that flags a real
+mistake. You fix the mistake and
+
+00:00:04.694 --> 00:00:07.700
+run the checker again. The alarm still
+sounds.
+
+00:00:08.000 --> 00:00:12.257
+In our study, a model got three
+switches and a simple question. Which
+
+00:00:12.257 --> 00:00:15.650
+switch would change the output if you
+flipped it alone?
+
+00:00:15.950 --> 00:00:20.018
+One procedure tested the third switch,
+then ignored its reading. The
+
+00:00:20.018 --> 00:00:22.650
+model wrote a checker that caught the
+error.
+
+00:00:22.950 --> 00:00:27.289
+Here is the catch. The checker
+compared two lists by their identity.
+
+00:00:27.289 --> 00:00:31.500
+Even identical answers in two
+different lists triggered the alarm.
+
+00:00:31.800 --> 00:00:36.049
+So we need two tests. Can the body
+detect a real fault? Does the
+
+00:00:36.049 --> 00:00:37.975
+alarm stop when we repair it?
+
+00:00:38.275 --> 00:00:42.361
+In this experiment, even seeing its
+own prediction beside the
+
+00:00:42.361 --> 00:00:46.782
+conflicting answer did not lead the
+model to repair the procedure.
+
+00:00:46.782 --> 00:00:48.725
+That remains an open problem.
+

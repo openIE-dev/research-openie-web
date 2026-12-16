@@ -1,0 +1,42 @@
+---
+import edition from '../../data/edition.json';
+const films=edition.tv;
+const first=films[0];
+const path='/media/edition/';
+---
+<style is:inline id="edition-contrast">#premieres,section[aria-label="Latest broadcasts"]{background:#071525!important;color:#e4f2ff!important;border-radius:14px}#premieres{padding:clamp(12px,2vw,28px)}#premieres :is(h2,p,b,button,input){color:#e4f2ff!important}#premieres :is(a,summary),section[aria-label="Latest broadcasts"] a{color:#77ebd6!important}#premieres .edtop span,#premieres .edmeta,#premieres #ed-count{color:#c4d3e5!important}#premieres #ed-list span,section[aria-label="Latest broadcasts"] small{color:#ffbf73!important}</style><section id="premieres" aria-label="Latest films">
+ <div class="edtop"><span>16 DEC 2026 &nbsp; / &nbsp; NEW FILMS</span><a href="/radio/?ep=ep33-ai-has-a-body">Radio edition ↗</a></div>
+ <div class="edgrid">
+ <div>
+ <video id="ed-video" controls playsinline preload="metadata" poster={path+first.id+'.jpg'} src={path+first.id+'.mp4'}><track default kind="captions" srclang="en" label="English" src={path+first.id+'.vtt'} /></video>
+ <div class="edtop"><h2 id="ed-title">{first.title}</h2><a id="ed-source" href={'/papers/'+first.id+'/'}>Read source ↗</a></div>
+ <p id="ed-hook">{first.hook}</p><details id="ed-text"><summary>Read transcript</summary><div>{first.cues.map(c=><p>{c.text}</p>)}</div></details>
+ </div>
+ <div><input id="ed-search" type="search" placeholder="Search these nine films" aria-label="Search latest films" />
+ <div id="ed-list">{films.map((f,i)=><button type="button" data-slug={f.id} aria-pressed={i===0?'true':'false'}><span>{f.kind} · {f.duration}</span><b>{f.title}</b></button>)}</div>
+ <p id="ed-count" aria-live="polite"></p>
+ <p class="edmeta">English · Kokoro synthetic narration · Production energy unmetered</p><a href="/media/edition/coverage.csv" download>All papers on TV and radio ↓ CSV</a></div>
+ </div>
+ <h2 class="edarchive">Studio archive</h2>
+</section>
+<style>
+#premieres{margin:1.5rem 0;color:#e4f2ff}.edgrid{display:grid;grid-template-columns:1.85fr 1fr;gap:1.5rem}.edgrid>div{min-width:0}.edtop{display:flex;gap:.8rem;justify-content:space-between;align-items:center;margin:1rem 0;flex-wrap:wrap}.edtop span,.edmeta,#ed-count{font:12px/1.6 monospace;color:#b6c9de}.edtop a,summary{color:#73e4d7;cursor:pointer}.edtop h2,.edarchive{font-size:clamp(22px,2.2vw,32px);font-weight:600;letter-spacing:-.035em}.edarchive{margin-top:2rem;border-top:1px solid #2c465a;padding-top:1.2rem}.edgrid video{width:100%;aspect-ratio:16 / 9;background:#071525;border-radius:9px}#ed-list{max-height:26rem;overflow:auto}#ed-list button,#ed-search{text-align:left;background:#0c1c2b;color:inherit;width:100%;padding:.7rem 1rem;border-bottom:1px solid #254258;cursor:pointer}#ed-search{border:1px solid #385168;border-radius:6px;cursor:text;margin-bottom:8px}#ed-list button[aria-pressed=true]{background:#143348;box-shadow:inset 3px 0 #6ce3d5}#ed-list span{display:block;color:#ffca8f;font:12px/1.5 monospace}#ed-list b{font-size:16px;font-weight:500}#ed-list button:hover{background:#173247}.edgrid p{margin:.5rem 0}#ed-text{margin-top:1rem}
+@media(max-width:760px){.edgrid{grid-template-columns:1fr;gap:1rem}#ed-list{max-height:15rem}}
+</style>
+<script is:inline define:vars={{films,path}}>
+(()=>{
+ const $=id=>document.getElementById('ed-'+id),v=$('video'),buttons=[...$('list').querySelectorAll('button')];
+ function choose(f,play){
+  buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.slug===f.id)))
+  v.pause();v.poster=path+f.id+'.jpg';v.src=path+f.id+'.mp4';v.querySelector('track').src=path+f.id+'.vtt';v.load()
+  $('title').textContent=f.title;$('source').href='/papers/'+f.id+'/';$('hook').textContent=f.hook
+  $('text').querySelector('div').replaceChildren(...f.cues.map(c=>{const p=document.createElement('p');p.textContent=c.text;return p}))
+  if(play){history.replaceState(null,'','?film='+f.id+'#premieres');v.play().catch(()=>{});if(innerWidth<760)v.scrollIntoView({block:'center'})}
+ }
+ buttons.forEach((b,i)=>b.onclick=()=>choose(films[i],true))
+ $('search').oninput=()=>{const q=$('search').value.toLowerCase().trim();buttons.forEach((b,i)=>b.hidden=!JSON.stringify(films[i]).toLowerCase().includes(q));$('count').textContent=buttons.filter(b=>!b.hidden).length+' of '+films.length+' films'}
+ const params=new URLSearchParams(location.search),match=films.find(f=>f.id===(params.get('film')||params.get('study')))
+ if(match)choose(match,false)
+ document.addEventListener('play',ev=>{if(ev.target instanceof HTMLMediaElement)document.querySelectorAll('video,audio').forEach(m=>{if(m!==ev.target&&!m.paused)m.pause()})},true)
+})()
+</script>

@@ -1,14 +1,14 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import tvCatalog from '../../data/tv-catalog.json';
-import radioFeed from '../../data/radio-feed.json';
+import {feed as radioFeed,summaries} from '../../lib/broadcast';
 import planetaryEasyRead from '../../data/planetary-easy-read.json';
 
 export function getStaticPaths() {
   const tvList = (tvCatalog.studies || []) as any[];
   const radioList = (radioFeed.episodes || []) as any[];
   const tvEasyMap = Object.fromEntries(((planetaryEasyRead.tv_studies || []) as any[]).map((x) => [x.id, x]));
-  const radioEasyMap = Object.fromEntries(((planetaryEasyRead.radio_episodes || []) as any[]).map((x) => [x.id, x]));
+  const radioEasyMap = Object.fromEntries(([ ...summaries,...planetaryEasyRead.radio_episodes ] as any[]).map((x) => [x.id, x]));
 
   const paths: any[] = [];
   for (const st of tvList) {
@@ -155,7 +155,7 @@ const sourceSheetUrl = easy?.source_sheet_url || (kind === 'tv' ? `/sourcesheets
             <li><a href={item.paper_url} class="text-emerald-300 hover:underline">Read Primary Paper ({item.paper_url})</a></li>
           </>
         ) : (
-          <li><a href={`/radio/?ep=${item.id}`} class="text-brand-cyan hover:underline">Listen in Research Radio (/radio/?ep={item.id})</a></li>
+          <li><a href={`/radio/#${item.id}`} class="text-brand-cyan hover:underline">Listen in Research Radio (/radio/#{item.id})</a></li>
         )}
         <li><a href="/coverage.json" class="text-brand-light hover:underline">Canonical Coverage Matrix (/coverage.json)</a></li>
       </ul>

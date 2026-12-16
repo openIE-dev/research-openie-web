@@ -3,7 +3,8 @@ import Layout from '../../layouts/Layout.astro';
 import planetaryEasyRead from '../../data/planetary-easy-read.json';
 
 const tvItems = (planetaryEasyRead.tv_studies || []) as any[];
-const radioItems = (planetaryEasyRead.radio_episodes || []) as any[];
+import {summaries} from '../../lib/broadcast';
+const radioItems = [...summaries, ...planetaryEasyRead.radio_episodes] as any[];
 ---
 
 <Layout
@@ -75,7 +76,7 @@ const radioItems = (planetaryEasyRead.radio_episodes || []) as any[];
               {' · '}
               <a href={ep.source_sheet_url} class="text-brand-amber hover:underline">Source Sheet</a>
               {' · '}
-              <a href={`/radio/?ep=${ep.id}`} class="text-brand-light hover:underline">Listen on /radio/</a>
+              <a href={`/radio/#${ep.id}`} class="text-brand-light hover:underline">Listen on /radio/</a>
             </p>
           </li>
         ))}

@@ -1,3 +1,5 @@
+import issue from '../data/edition.json';
+import coverage from '../data/coverage-summary.json';
 import type { APIRoute } from 'astro';
 import { getExportedStudies, getRceSpecChapters, LIVING_INSTRUMENTS } from '../lib/markdownExport';
 import { LANGS } from '../i18n';
@@ -19,9 +21,10 @@ export const GET: APIRoute = async () => {
       guided_labs: 22,
       replication_kits: 24,
       primary_data_artifacts: 28,
-      radio_episodes: 28,
-      tv_study_sets: 40,
-      tv_films: 200,
+      radio_episodes: coverage.radio_episodes_count + issue.radio.length,
+      tv_study_sets: coverage.studies_count,
+      tv_films: coverage.total_films_count + issue.tv.length,
+      tv_specials: issue.tv.length,
       ucb_version: '1.6.0',
       ucb_commit: '09e0b85',
       ucb_crates: 21,

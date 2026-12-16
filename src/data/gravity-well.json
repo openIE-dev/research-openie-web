@@ -51,16 +51,16 @@
       "evidenceClass": "reported_j",
       "evidenceBadge": "Exact finite searches · comparative evidence · earlier process counters",
       "tutorialUrl": "/ai-constellation/",
-      "plainTitle": "Can the body trust its own alarm?",
-      "oneLineHook": "The body found a real error. Its alarm also fired when the answer was right.",
+      "plainTitle": "When can two wrong answers agree?",
+      "oneLineHook": "The procedure and its checker agreed in all eight starting positions. Three answers were wrong.",
       "everydayAnalogy": "A smoke alarm sounds during a fire. Would it stop when the air clears? You need both tests to tell whether it works.",
       "abt": {
         "and": "The model wrote an experiment and then a program to check it.",
         "but": "The checker also flagged the working version.",
         "therefore": "Run the same check before and after a repair."
       },
-      "keyNumberPlain": "One of eight auditors produced a valid counterexample. It also flagged the working control.",
-      "plainFalsifier": "A different command or report on any archived case would overturn the finding of unchanged behavior."
+      "keyNumberPlain": "The corrected auditor caught 56 of 56 broad faults and 8 of 2,048 isolated faults.",
+      "plainFalsifier": "A verified detection outside the clean path would contradict the reach argument for these deterministic, single-case faults."
     },
     "from-ephemeral-inference-to-compiled-agency": {
       "id": "from-ephemeral-inference-to-compiled-agency",

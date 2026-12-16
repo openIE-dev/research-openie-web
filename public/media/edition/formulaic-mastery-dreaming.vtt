@@ -1,0 +1,42 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:04.618
+Suppose you can predict where a planet
+will appear tomorrow. Could
+
+00:00:04.618 --> 00:00:07.000
+you explain which rule put it there?
+
+00:00:07.300 --> 00:00:12.352
+One approach learns from many
+examples. Another writes down a
+compact
+
+00:00:12.352 --> 00:00:15.500
+rule and specifies where that rule
+applies.
+
+00:00:15.800 --> 00:00:19.972
+Now change the starting point. Test
+both predictions against
+
+00:00:19.972 --> 00:00:24.075
+observations that neither approach
+used during development.
+
+00:00:24.375 --> 00:00:29.759
+The study asks what it costs to
+discover a rule, verify it, and reuse
+
+00:00:29.759 --> 00:00:34.050
+it. A quick answer can conceal a very
+expensive search.
+
+00:00:34.350 --> 00:00:39.187
+A short formula earns its place only
+if it survives those checks.
+
+00:00:39.187 --> 00:00:43.800
+Some processes may still need a
+simulator, or a learned model.
+

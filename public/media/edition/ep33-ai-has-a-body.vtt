@@ -1,0 +1,302 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:04.864
+What happens when a system checks its
+own work? This is Open I E
+
+00:00:04.864 --> 00:00:09.767
+Research Radio. Six studies follow an
+observation from the moment it
+
+00:00:09.767 --> 00:00:13.300
+arrives to the moment somebody trusts
+the result.
+
+00:00:13.750 --> 00:00:18.194
+Imagine a checker that flags a real
+mistake. You fix the mistake and
+
+00:00:18.194 --> 00:00:21.200
+run the checker again. The alarm still
+sounds.
+
+00:00:21.650 --> 00:00:25.907
+In our study, a model got three
+switches and a simple question. Which
+
+00:00:25.907 --> 00:00:29.300
+switch would change the output if you
+flipped it alone?
+
+00:00:29.750 --> 00:00:33.818
+One procedure tested the third switch,
+then ignored its reading. The
+
+00:00:33.818 --> 00:00:36.450
+model wrote a checker that caught the
+error.
+
+00:00:36.900 --> 00:00:41.239
+Here is the catch. The checker
+compared two lists by their identity.
+
+00:00:41.239 --> 00:00:45.450
+Even identical answers in two
+different lists triggered the alarm.
+
+00:00:45.900 --> 00:00:50.149
+So we need two tests. Can the body
+detect a real fault? Does the
+
+00:00:50.149 --> 00:00:52.075
+alarm stop when we repair it?
+
+00:00:52.525 --> 00:00:56.611
+In this experiment, even seeing its
+own prediction beside the
+
+00:00:56.611 --> 00:01:01.032
+conflicting answer did not lead the
+model to repair the procedure.
+
+00:01:01.032 --> 00:01:02.975
+That remains an open problem.
+
+00:01:03.425 --> 00:01:05.625
+What does a good prediction leave out?
+
+00:01:06.075 --> 00:01:10.443
+Suppose you can predict where a planet
+will appear tomorrow. Could
+
+00:01:10.443 --> 00:01:12.825
+you explain which rule put it there?
+
+00:01:13.275 --> 00:01:18.327
+One approach learns from many
+examples. Another writes down a
+compact
+
+00:01:18.327 --> 00:01:21.475
+rule and specifies where that rule
+applies.
+
+00:01:21.925 --> 00:01:26.097
+Now change the starting point. Test
+both predictions against
+
+00:01:26.097 --> 00:01:30.200
+observations that neither approach
+used during development.
+
+00:01:30.650 --> 00:01:36.034
+The study asks what it costs to
+discover a rule, verify it, and reuse
+
+00:01:36.034 --> 00:01:40.325
+it. A quick answer can conceal a very
+expensive search.
+
+00:01:40.775 --> 00:01:45.612
+A short formula earns its place only
+if it survives those checks.
+
+00:01:45.612 --> 00:01:50.225
+Some processes may still need a
+simulator, or a learned model.
+
+00:01:50.675 --> 00:01:53.525
+Who gets the last word in a design?
+
+00:01:53.975 --> 00:01:58.260
+A team promises an immediate response.
+The software works in a
+
+00:01:58.260 --> 00:02:02.200
+demonstration. On the actual device,
+it arrives too late.
+
+00:02:02.650 --> 00:02:07.076
+Start with the person making the
+request. How late is too late? Write
+
+00:02:07.076 --> 00:02:09.450
+that deadline into the specification.
+
+00:02:09.900 --> 00:02:14.440
+Now the program can record when an
+input arrived and when its result
+
+00:02:14.440 --> 00:02:15.375
+became usable.
+
+00:02:15.825 --> 00:02:19.632
+Run it on the intended hardware.
+Measure the delays that the
+
+00:02:19.632 --> 00:02:23.375
+demonstration left out. Take the
+evidence back to the team.
+
+00:02:23.825 --> 00:02:28.158
+This is the cycle the paper proposes.
+People set the requirement,
+
+00:02:28.158 --> 00:02:32.558
+software expresses it, and hardware
+reveals which assumptions need
+
+00:02:32.558 --> 00:02:33.425
+another look.
+
+00:02:33.875 --> 00:02:36.625
+Which detail disappeared from the
+message?
+
+00:02:37.075 --> 00:02:41.840
+Listen to the words, I said today.
+Emphasize the first word, and you
+
+00:02:41.840 --> 00:02:46.325
+correct who spoke. Emphasize the last,
+and you correct the date.
+
+00:02:46.775 --> 00:02:51.963
+A plain transcript can look identical
+in both cases. The listener had
+
+00:02:51.963 --> 00:02:56.550
+access to timing and emphasis. The
+transcript discarded them.
+
+00:02:57.000 --> 00:03:01.797
+Liquid Language proposes a way to
+carry several signals together,
+
+00:03:01.797 --> 00:03:04.675
+preserving their relationships in
+time.
+
+00:03:05.125 --> 00:03:10.167
+Try the same task twice. Give one
+system just the words, and another
+
+00:03:10.167 --> 00:03:15.209
+the synchronized signals. Count how
+often each recovers the intended
+
+00:03:15.209 --> 00:03:16.025
+correction.
+
+00:03:16.475 --> 00:03:21.245
+Extra data carries a cost. The test is
+whether keeping a channel
+
+00:03:21.245 --> 00:03:24.450
+improves the decision enough to
+justify it.
+
+00:03:24.900 --> 00:03:27.125
+What did you mean by there?
+
+00:03:27.575 --> 00:03:31.792
+Imagine saying, put that there, while
+pointing first at a cup and
+
+00:03:31.792 --> 00:03:35.100
+then at a shelf. A transcript
+preserves every word.
+
+00:03:35.550 --> 00:03:39.602
+It still leaves two questions. Which
+object should move? And where
+
+00:03:39.602 --> 00:03:40.400
+should it go?
+
+00:03:40.850 --> 00:03:45.156
+The timing of each gesture connects a
+particular word to something in
+
+00:03:45.156 --> 00:03:49.150
+the shared scene. Swap the gestures
+and the instruction changes.
+
+00:03:49.600 --> 00:03:53.990
+This study organizes seven kinds of
+physical signal across four
+
+00:03:53.990 --> 00:03:58.728
+stages of conversion. The map helps
+locate where useful distinctions
+
+00:03:58.728 --> 00:03:59.425
+disappear.
+
+00:03:59.875 --> 00:04:03.731
+For an assistive interface, ask which
+actions a person can
+
+00:04:03.731 --> 00:04:08.052
+communicate reliably. That question
+requires testing the complete
+
+00:04:08.052 --> 00:04:08.850
+interaction.
+
+00:04:09.300 --> 00:04:12.125
+When should another computer check the
+result?
+
+00:04:12.575 --> 00:04:17.554
+You have a calculation and several
+different computers. You could run
+
+00:04:17.554 --> 00:04:21.450
+the entire job on every machine. What
+would that cost?
+
+00:04:21.900 --> 00:04:26.550
+For a job with independent pieces,
+split them up. Count how long it
+
+00:04:26.550 --> 00:04:29.950
+takes to move the inputs and collect
+the results.
+
+00:04:30.400 --> 00:04:35.384
+For some calculations, a small check
+can reveal an inconsistency.
+
+00:04:35.384 --> 00:04:39.525
+When machines disagree, a second
+computation may help.
+
+00:04:39.975 --> 00:04:44.575
+Agreement alone is weak evidence if
+every machine uses the same
+
+00:04:44.575 --> 00:04:49.175
+faulty method. Decide what kind of
+fault each check can reveal.
+
+00:04:49.625 --> 00:04:54.752
+The paper proposes comparing the
+energy and time spent per verified
+
+00:04:54.752 --> 00:04:58.425
+result, including transfers, checks
+and retries.
+
+00:04:58.875 --> 00:05:03.259
+The common question is what evidence
+survives each handoff. The
+
+00:05:03.259 --> 00:05:07.922
+linked studies include the methods and
+the limits of these results.
+
+00:05:07.922 --> 00:05:10.775
+The voices in this edition are
+synthetic.
+

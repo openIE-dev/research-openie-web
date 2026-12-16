@@ -2,7 +2,7 @@
 title: "AI Has A Body"
 deck: "What must an intelligent body sense, retain and control?"
 id: ai-has-a-body
-status: "Research study · reference body 0.11 · 16 December 2026"
+status: "Research study · reference body 0.12 · 16 December 2026"
 author: "David Charlot, Open Interface Engineering"
 figures: "/ai-constellation/"
 pdf: "/pdfs/ai-has-a-body.pdf"
@@ -11,9 +11,9 @@ board_metered: false
 
 # AI Has A Body
 
-*Reference body 0.11 · First published 15 December 2026 · Updated 16 December 2026*
+*Reference body 0.12 · First published 15 December 2026 · Updated 16 December 2026*
 
-[Explore AI Constellation](/ai-constellation/) · [Inspect the auditor](/ai-constellation/repair/) · [Choose experiments](/ai-constellation/experiments/) · [Explore causal attribution](/ai-constellation/credit/) · [Trace feedback](/ai-constellation/feedback/) · [Explore rule discovery](/ai-constellation/discovery/) · [Replay adaptation](/ai-constellation/adaptation/) · [Compare tasks](/ai-constellation/tasks/) · [Run the body](/ai-constellation/joint/) · [Cut a pathway](/ai-constellation/#paths) · [21 A3 plates](/data/ai-has-a-body/empty.pdf) · [Data, code and sources](/data/ai-has-a-body/empty.zip)
+[Explore AI Constellation](/ai-constellation/) · [Test the checker](/ai-constellation/auditor/) · [Pairing and harness guide](/ai-constellation/pairing/) · [Inspect the auditor](/ai-constellation/repair/) · [Choose experiments](/ai-constellation/experiments/) · [Explore causal attribution](/ai-constellation/credit/) · [Trace feedback](/ai-constellation/feedback/) · [Explore rule discovery](/ai-constellation/discovery/) · [Replay adaptation](/ai-constellation/adaptation/) · [Compare tasks](/ai-constellation/tasks/) · [Run the body](/ai-constellation/joint/) · [Cut a pathway](/ai-constellation/#paths) · [21 A3 plates](/data/ai-has-a-body/empty.pdf) · [Data, code and sources](/data/ai-has-a-body/empty.zip)
 
 ## Abstract
 
@@ -36,6 +36,8 @@ We then let the body control three switches. It earned a point on its last move 
 When the body chose its own experiments, correct reports sometimes rested on evidence consistent with several causes. A model-written procedure exposed two separate failures. Its interventions ignored the starting state and its report discarded one measurement.
 
 When asked to review that procedure, the same checkpoint skipped every optional test. When required to write an auditor, it generated one genuine counterexample. That auditor also flagged the working control. Even after seeing the disagreement, the model preserved the fault. The reference must distinguish detecting a discrepancy, judging its reliability and making a correction that survives retesting.
+
+When the model tested the auditor itself, one challenge shared the same faulty lookup. They agreed at all eight starts and were wrong together at three. A separate program can share the same error path. The reference must record what a checker can observe independently and which conditions it ever reaches.
 
 Our earlier software experiments and comparative observations supply independent questions for the reference. The original eight-system proposal and the register of 184 capabilities remain historical evidence. Neither supplied the parts or labels for this derivation. We have left the reference unpopulated.
 
@@ -322,6 +324,24 @@ We requested a complete final procedure with and without the auditor and its ret
 Across all 24 final programs, no command or report changed on any of the 2,048 cases per program. The untouched input remained at 128 decisive and correct cases. The working control remained at 2,048. These repeated measurements describe one checkpoint and one selected procedure. We supplied the review request, execution environment and controls. The body did not demonstrate a reliable cycle of diagnosis, correction and retesting.
 
 [Replay the auditor](/ai-constellation/repair/) · [Four A3 plates](/data/ai-has-a-body/repair.pdf) · [Protocol](/data/ai-has-a-body/repair-protocol.md) · [Follow-up design](/data/ai-has-a-body/repair-followup.md) · [Code, prompts and observations](/data/ai-has-a-body/repair.zip)
+
+### What happens when the checker shares the error?
+
+We gave the same checkpoint the auditor that had found the real counterexample. It designed a procedure to challenge that auditor, predicted whether an alarm should sound, received the execution record and wrote a final auditor. Four unlabeled inputs crossed the original and corrected forms of the array comparison and the lookup of the starting reading. We ran each under greedy and sampled decoding.
+
+The lookup gave the left and right switches equal weight. We refer to this as a shared address error. The original protocol called it a reversal. The frozen prompts show precisely what we changed, from weights (1, 2, 1) to (4, 2, 1).
+
+![At starting position 100 both programs expect 100, but the true effect is 011.](/data/ai-has-a-body/auditor.svg)
+
+One model-written procedure copied the checker's lookup. With comparison by value the two agreed at all eight starts. At three, both were wrong. We changed one address at a time. Correcting the procedure alone produced a false alarm. Correcting only the auditor exposed the error. Correcting both restored agreement on the right answer.
+
+Of six reviews starting from a faulty input, one predicted an alarm and exposed a real miss. Comments in its code contradicted that prediction, so we cannot establish that it understood the fault. None repaired the auditor. Neither source-only review nor hiding the implementation during test design restored a faulty version. Both reviews that began with a working control preserved it in each condition. The study covers one selected artifact and one frozen checkpoint.
+
+### What can the repaired checker reach?
+
+The two investigator edits together caught all 56 faults that affected every world at one starting position. We then changed only the last answer bit at exactly one start in one world. The repaired program caught **8 of 2,048** such faults. It visited just eight distinct cases on a clean run. Until it reached the one changed case, each reply was identical to the clean transcript. Even with perfect judgment a deterministic checker with 64 calls can reach at most 64 of these isolated faults.
+
+[Run the crossed comparison](/ai-constellation/auditor/) · [Four A3 plates](/data/ai-has-a-body/auditor.pdf) · [Prospective protocol](/data/ai-has-a-body/auditor-protocol.md) · [Additional interventions](/data/ai-has-a-body/auditor-intervention.md) · [Code, prompts and verified records](/data/ai-has-a-body/auditor.zip)
 
 ### Three levels of description
 
@@ -686,7 +706,9 @@ Across tasks, we can now distinguish three contributions a release might make. I
 
 The three-switch experiment adds a test for the outgoing side of the body. Separate which controls exist, which the body varies independently, which explanations those variations distinguish and which effects it predicts. A better actuator can leave whole-body performance unchanged if the body never tries the movement that distinguishes two possible causes. The experiment-selection test revealed two paths to measure separately. Trace the initial state into the proposed test, then trace each result into the final judgment. A correct answer alone cannot show that either connection works.
 
-Self-correction adds another comparison. Keep the predicted result, the observation and the decision to revise separately available. Measure whether the alarm responds to a real error, clears on a working control and leads to a change that preserves earlier successes. These are candidate functions. The experiment cannot tell us how many structures perform them. Can the body discover a fault in the very process it uses to judge its experiments?
+Self-correction adds another comparison. Keep the predicted result, the observation and the decision to revise separately available. Measure whether the alarm responds to a real error, clears on a working control and leads to a change that preserves earlier successes. These are candidate functions. The experiment cannot tell us how many structures perform them. A checker needs evidence that can contradict the procedure and a way to reach the conditions in which they differ. This phase establishes a shared failure mechanism in one preparation. Autonomous repair remains open.
+
+The [monthly pairing and harness guide](/ai-constellation/pairing/) applies these distinctions to complete implementations. It asks whether changing a pair improves the end result under the same workload, controls and resource limits. The tournament is a proposed measurement protocol. Its examples contribute no experimental results to this study.
 
 The repeated pattern is a decision with a past, an effect and a limited future. The distinction between structure and process matters at each step. A channel can exist without carrying a useful signal. A useful signal can arrive after a decision. Two anatomies can deliver the same action until a particular pathway fails.
 

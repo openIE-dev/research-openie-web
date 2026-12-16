@@ -1,5 +1,5 @@
 import type { APIRoute } from 'astro';
-import radioFeed from '../../data/radio-feed.json' with { type: 'json' };
+import {feed as radioFeed,newAssets} from '../../lib/broadcast';
 import coverageSummary from '../../data/coverage-summary.json' with { type: 'json' };
 
 const BASE = 'https://research.openie.dev';
@@ -36,7 +36,7 @@ export const GET: APIRoute = async () => {
 
   const itemsXml = episodes
     .map((ep) => {
-      const ra = radioAssetsMap[ep.id] || {};
+      const ra = newAssets[ep.id] || radioAssetsMap[ep.id] || {};
       const audioAbs = `${BASE}${ep.audio_url}`;
       const opusRel = ra.opus_url || `/media/radio/opus/${ep.id}.opus`;
       const opusAbs = `${BASE}${opusRel}`;
@@ -44,9 +44,9 @@ export const GET: APIRoute = async () => {
       const vttAbs = `${BASE}${ep.captions_url}`;
       const brailleAbs = `${BASE}/transcripts/${ep.id}/`;
       const sourceSheetAbs = `${BASE}${ra.source_sheet_url || '/sourcesheets/'}`;
-      const pageAbs = `${BASE}/radio/#${ep.id}`;
-      const panelStr = Array.isArray((ep as any).panel) && (ep as any).panel.length ? `Roundtable Cast: ${(ep as any).panel.join(', ')}. ` : '';
-      const fullDesc = `${panelStr}${ep.summary} — Source sheet: ${sourceSheetAbs} · Braille HTML transcript: ${brailleAbs} — ${disclosure}`;
+      const pageAbs = `${BASE}/radio/?ep=${ep.id}`;
+      const panelStr = Array.isArray((ep as any).panel) && (ep as any).panel.length ? `Voices · ${(ep as any).panel.join(', ')}. ` : '';
+      const fullDesc = `${panelStr}${ep.summary} — Source · ${sourceSheetAbs} · Braille HTML transcript: ${brailleAbs} — ${disclosure}`;
       return `    <item>
       <guid isPermaLink="false">openie-radio-${escXml(ep.id)}</guid>
       <title>${escXml(`Ep. ${ep.number}: ${ep.title}`)}</title>

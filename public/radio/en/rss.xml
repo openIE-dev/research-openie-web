@@ -8,11 +8,11 @@
     <link>https://research.openie.dev/radio/</link>
     <language>en-us</language>
     <copyright>Open Interface Engineering, Inc. (CC-BY-4.0 Audio · CC0-1.0 Metadata)</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 17:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 19:01:00 GMT</lastBuildDate>
     <atom:link href="https://research.openie.dev/radio/en/rss.xml" rel="self" type="application/rss+xml" />
-    <description>Global multi-voice research broadcasts auditing energy-per-completion, formal state machines, biological signaling ratchets, and live open-access science (31 episodes). AI Persona &amp; Synthetic Narration Disclosure (EU AI Act Art. 50 / GB 45438-2025): All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists (Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices (with multicultural neural fallback, WAI1/Perth-attested) and grounded strictly in verified Open Interface Engineering artifacts, deterministic pilot receipts, and live open-access literature feeds.</description>
+    <description>Global multi-voice research broadcasts auditing energy-per-completion, formal state machines, biological signaling ratchets, and live open-access science. Synthetic narration. Episodes 32 and 33 use Kokoro. The earlier studio archive uses the voices disclosed on the radio page. Per-language RSS feeds: https://research.openie.dev/radio/&lt;lang&gt;/rss.xml · Coverage matrix: https://research.openie.dev/coverage.json</description>
     <itunes:author>Open Interface Engineering</itunes:author>
-    <itunes:summary>Global multi-voice research broadcasts auditing energy-per-completion, formal state machines, biological signaling ratchets, and live open-access science (31 episodes). AI Persona &amp; Synthetic Narration Disclosure (EU AI Act Art. 50 / GB 45438-2025): All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists (Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices (with multicultural neural fallback, WAI1/Perth-attested) and grounded strictly in verified Open Interface Engineering artifacts, deterministic pilot receipts, and live open-access literature feeds.</itunes:summary>
+    <itunes:summary>Global multi-voice research broadcasts auditing energy-per-completion, formal state machines, biological signaling ratchets, and live open-access science. Synthetic narration. Episodes 32 and 33 use Kokoro. The earlier studio archive uses the voices disclosed on the radio page. Per-language RSS feeds: https://research.openie.dev/radio/&lt;lang&gt;/rss.xml · Coverage matrix: https://research.openie.dev/coverage.json</itunes:summary>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>false</itunes:explicit>
     <itunes:owner>
@@ -21,6 +21,46 @@
     </itunes:owner>
     <itunes:category text="Science" />
     <itunes:category text="Technology" />
+    <item>
+      <guid isPermaLink="false">openie-radio-ep33-ai-has-a-body</guid>
+      <title>Ep. 33: AI Has A Body and five tests of a system</title>
+      <link>https://research.openie.dev/radio/?ep=ep33-ai-has-a-body</link>
+      <pubDate>Wed, 16 Dec 2026 19:01:00 GMT</pubDate>
+      <description>Voices · Heart, Michael. What happens when a system checks its own work? This is Open I E Research Radio. Six studies follow an observation from the moment it arrives to the moment somebody trusts the result. — Source · https://research.openie.dev/papers/ai-has-a-body/ · Braille HTML transcript: https://research.openie.dev/transcripts/ep33-ai-has-a-body/ — Synthetic narration. Episodes 32 and 33 use Kokoro. The earlier studio archive uses the voices disclosed on the radio page.</description>
+      <itunes:subtitle>Research · 16 December 2026 · Synthetic narration by Kokoro</itunes:subtitle>
+      <itunes:summary>Voices · Heart, Michael. What happens when a system checks its own work? This is Open I E Research Radio. Six studies follow an observation from the moment it arrives to the moment somebody trusts the result. — Source · https://research.openie.dev/papers/ai-has-a-body/ · Braille HTML transcript: https://research.openie.dev/transcripts/ep33-ai-has-a-body/ — Synthetic narration. Episodes 32 and 33 use Kokoro. The earlier studio archive uses the voices disclosed on the radio page.</itunes:summary>
+      <itunes:author>Open Interface Engineering</itunes:author>
+      <itunes:episode>33</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>05:12</itunes:duration>
+      <enclosure url="https://research.openie.dev/media/edition/ep33-ai-has-a-body.m4a" length="4787140" type="audio/x-m4a" />
+      <podcast:alternateEnclosure type="audio/ogg; codecs=opus" length="939387" bitrate="24000" title="Low-Bandwidth 24 kbps Opus">
+        <podcast:source uri="https://research.openie.dev/media/edition/ep33-ai-has-a-body.opus" />
+      </podcast:alternateEnclosure>
+      <podcast:transcript url="https://research.openie.dev/media/edition/ep33-ai-has-a-body.vtt" type="text/vtt" language="en" />
+      <podcast:transcript url="https://research.openie.dev/transcripts/ep33-ai-has-a-body/" type="text/html" language="en" />
+    </item>
+    <item>
+      <guid isPermaLink="false">openie-radio-ep32-three-essays</guid>
+      <title>Ep. 32: Three essays on the price of software</title>
+      <link>https://research.openie.dev/radio/?ep=ep32-three-essays</link>
+      <pubDate>Wed, 16 Dec 2026 19:00:00 GMT</pubDate>
+      <description>Voices · Heart, Michael. What happens to the price of software when a paid product becomes an everyday feature? Here are three arguments from the Open I E essay collection, starting with a tool you probably used today. — Source · https://research.openie.dev/papers/spellcheck/ · Braille HTML transcript: https://research.openie.dev/transcripts/ep32-three-essays/ — Synthetic narration. Episodes 32 and 33 use Kokoro. The earlier studio archive uses the voices disclosed on the radio page.</description>
+      <itunes:subtitle>Opinion · 16 December 2026 · Synthetic narration by Kokoro</itunes:subtitle>
+      <itunes:summary>Voices · Heart, Michael. What happens to the price of software when a paid product becomes an everyday feature? Here are three arguments from the Open I E essay collection, starting with a tool you probably used today. — Source · https://research.openie.dev/papers/spellcheck/ · Braille HTML transcript: https://research.openie.dev/transcripts/ep32-three-essays/ — Synthetic narration. Episodes 32 and 33 use Kokoro. The earlier studio archive uses the voices disclosed on the radio page.</itunes:summary>
+      <itunes:author>Open Interface Engineering</itunes:author>
+      <itunes:episode>32</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>02:36</itunes:duration>
+      <enclosure url="https://research.openie.dev/media/edition/ep32-three-essays.m4a" length="2396134" type="audio/x-m4a" />
+      <podcast:alternateEnclosure type="audio/ogg; codecs=opus" length="469774" bitrate="24000" title="Low-Bandwidth 24 kbps Opus">
+        <podcast:source uri="https://research.openie.dev/media/edition/ep32-three-essays.opus" />
+      </podcast:alternateEnclosure>
+      <podcast:transcript url="https://research.openie.dev/media/edition/ep32-three-essays.vtt" type="text/vtt" language="en" />
+      <podcast:transcript url="https://research.openie.dev/transcripts/ep32-three-essays/" type="text/html" language="en" />
+    </item>
     <item>
       <guid isPermaLink="false">openie-radio-ep31-ucb-v2-3-sensory-bci-computational-raid-h66-jouledb-v0-42</guid>
       <title>Ep. 31 · Liquid Language &amp; Sensory BCI Intent, Computational RAID Across Heterogeneous Silicon, UCB v2.3.0 (27 Crates &amp; 366 Grammars), Horizon H66 &amp; JouleDB v0.42</title>

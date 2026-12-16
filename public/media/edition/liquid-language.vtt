@@ -1,0 +1,45 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:05.015
+Listen to the words, I said today.
+Emphasize the first word, and you
+
+00:00:05.015 --> 00:00:09.500
+correct who spoke. Emphasize the last,
+and you correct the date.
+
+00:00:09.800 --> 00:00:14.988
+A plain transcript can look identical
+in both cases. The listener had
+
+00:00:14.988 --> 00:00:19.575
+access to timing and emphasis. The
+transcript discarded them.
+
+00:00:19.875 --> 00:00:24.672
+Liquid Language proposes a way to
+carry several signals together,
+
+00:00:24.672 --> 00:00:27.550
+preserving their relationships in
+time.
+
+00:00:27.850 --> 00:00:32.892
+Try the same task twice. Give one
+system just the words, and another
+
+00:00:32.892 --> 00:00:37.934
+the synchronized signals. Count how
+often each recovers the intended
+
+00:00:37.934 --> 00:00:38.750
+correction.
+
+00:00:39.050 --> 00:00:43.820
+Extra data carries a cost. The test is
+whether keeping a channel
+
+00:00:43.820 --> 00:00:47.025
+improves the decision enough to
+justify it.
+

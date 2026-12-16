@@ -156,7 +156,7 @@ const payloadJson = JSON.stringify({ feed, radar, foundry, ecosystem }).replace(
 
   function renderEpisodeDom(ep) {
     var castStr = (ep.panel || []).join(' · ');
-    if (kickerEl) kickerEl.textContent = 'Episode ' + ep.number + ' of ' + EPISODES.length + (castStr ? ' · Roundtable Cast: ' + castStr : '');
+    if (kickerEl) kickerEl.textContent = 'Episode ' + ep.number + ' of ' + EPISODES.length + (castStr ? ' · Voices · ' + castStr : '');
     if (titleEl) titleEl.textContent = ep.title;
     if (subEl) subEl.textContent = ep.subtitle;
     if (durTimeEl) durTimeEl.textContent = ep.duration_human || fmtSec(ep.duration_sec);
@@ -604,6 +604,7 @@ const payloadJson = JSON.stringify({ feed, radar, foundry, ecosystem }).replace(
       }
     }
   }
+  if (new URLSearchParams(location.search).has('ep')) loadEpisode(new URLSearchParams(location.search).get('ep'),0,false,'Episode');
   if (window.location.hash) {
     var matchedEp = EPISODES.find(function (e) { return e.id === window.location.hash.slice(1); });
     if (matchedEp) loadEpisode(matchedEp.id, 0, false, 'Mode: On-Demand');

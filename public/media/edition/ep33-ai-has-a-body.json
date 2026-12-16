@@ -1,0 +1,497 @@
+{
+ "id": "ep33-ai-has-a-body",
+ "number": 33,
+ "title": "AI Has A Body and five tests of a system",
+ "subtitle": "Research · 16 December 2026 · Synthetic narration by Kokoro",
+ "summary": "What happens when a system checks its own work? This is Open I E Research Radio. Six studies follow an observation from the moment it arrives to the moment somebody trusts the result.",
+ "studies": [
+  "ai-has-a-body",
+  "formulaic-mastery-dreaming",
+  "three-body-solution",
+  "liquid-language",
+  "sensory-channel-collapse-bci-intent",
+  "computational-raid-liquid-silicon"
+ ],
+ "panel": [
+  "Heart",
+  "Michael"
+ ],
+ "panel_profiles": [
+  {
+   "name": "Heart",
+   "title": "Kokoro narrator",
+   "color": "#78e9da"
+  },
+  {
+   "name": "Michael",
+   "title": "Kokoro narrator",
+   "color": "#ffbf73"
+  }
+ ],
+ "duration_sec": 311.6,
+ "duration_human": "5:12",
+ "audio_url": "/media/edition/ep33-ai-has-a-body.m4a",
+ "byte_length": 4787140,
+ "opus_url": "/media/edition/ep33-ai-has-a-body.opus",
+ "opus_byte_length": 939387,
+ "captions_url": "/media/edition/ep33-ai-has-a-body.vtt",
+ "transcript_url": "/media/edition/ep33-ai-has-a-body.json",
+ "turns": [
+  {
+   "title": "Research",
+   "text": "What happens when a system checks its own work? This is Open I E Research Radio. Six studies follow an observation from the moment it arrives to the moment somebody trusts the result.",
+   "start_sec": 0.25,
+   "end_sec": 13.3,
+   "speaker": "Michael",
+   "turn_index": 0,
+   "role": "Synthetic narrator",
+   "color": "#ffbf73"
+  },
+  {
+   "title": "The same mistake twice",
+   "text": "Imagine a checker that flags a real mistake. You fix the mistake and run the checker again. The alarm still sounds.",
+   "start_sec": 13.75,
+   "end_sec": 21.2,
+   "speaker": "Heart",
+   "turn_index": 1,
+   "role": "Synthetic narrator",
+   "color": "#78e9da"
+  },
+  {
+   "title": "Three switches",
+   "text": "In our study, a model got three switches and a simple question. Which switch would change the output if you flipped it alone?",
+   "start_sec": 21.65,
+   "end_sec": 29.3,
+   "speaker": "Heart",
+   "turn_index": 2,
+   "role": "Synthetic narrator",
+   "color": "#78e9da"
+  },
+  {
+   "title": "A missing reading",
+   "text": "One procedure tested the third switch, then ignored its reading. The model wrote a checker that caught the error.",
+   "start_sec": 29.75,
+   "end_sec": 36.45,
+   "speaker": "Heart",
+   "turn_index": 3,
+   "role": "Synthetic narrator",
+   "color": "#78e9da"
+  },
+  {
+   "title": "A false alarm",
+   "text": "Here is the catch. The checker compared two lists by their identity. Even identical answers in two different lists triggered the alarm.",
+   "start_sec": 36.9,
+   "end_sec": 45.45,
+   "speaker": "Heart",
+   "turn_index": 4,
+   "role": "Synthetic narrator",
+   "color": "#78e9da"
+  },
+  {
+   "title": "Two tests for trust",
+   "text": "So we need two tests. Can the body detect a real fault? Does the alarm stop when we repair it?",
+   "start_sec": 45.9,
+   "end_sec": 52.075,
+   "speaker": "Heart",
+   "turn_index": 5,
+   "role": "Synthetic narrator",
+   "color": "#78e9da"
+  },
+  {
+   "title": "What changed?",
+   "text": "In this experiment, even seeing its own prediction beside the conflicting answer did not lead the model to repair the procedure. That remains an open problem.",
+   "start_sec": 52.525,
+   "end_sec": 62.975,
+   "speaker": "Heart",
+   "turn_index": 6,
+   "role": "Synthetic narrator",
+   "color": "#78e9da"
+  },
+  {
+   "title": "Formulaic Mastery",
+   "text": "What does a good prediction leave out?",
+   "start_sec": 63.425,
+   "end_sec": 65.625,
+   "speaker": "Heart",
+   "turn_index": 7,
+   "role": "Synthetic narrator",
+   "color": "#78e9da"
+  },
+  {
+   "title": "A path through the sky",
+   "text": "Suppose you can predict where a planet will appear tomorrow. Could you explain which rule put it there?",
+   "start_sec": 66.075,
+   "end_sec": 72.825,
+   "speaker": "Michael",
+   "turn_index": 8,
+   "role": "Synthetic narrator",
+   "color": "#ffbf73"
+  },
+  {
+   "title": "Two ways to predict",
+   "text": "One approach learns from many examples. Another writes down a compact rule and specifies where that rule applies.",
+   "start_sec": 73.275,
+   "end_sec": 81.475,
+   "speaker": "Michael",
+   "turn_index": 9,
+   "role": "Synthetic narrator",
+   "color": "#ffbf73"
+  },
+  {
+   "title": "Change the conditions",
+   "text": "Now change the starting point. Test both predictions against observations that neither approach used during development.",
+   "start_sec": 81.925,
+   "end_sec": 90.2,
+   "speaker": "Michael",
+   "turn_index": 10,
+   "role": "Synthetic narrator",
+   "color": "#ffbf73"
+  },
+  {
+   "title": "The full cost",
+   "text": "The study asks what it costs to discover a rule, verify it, and reuse it. A quick answer can conceal a very expensive search.",
+   "start_sec": 90.65,
+   "end_sec": 100.325,
+   "speaker": "Michael",
+   "turn_index": 11,
+   "role": "Synthetic narrator",
+   "color": "#ffbf73"
+  },
+  {
+   "title": "A testable claim",
+   "text": "A short formula earns its place only if it survives those checks. Some processes may still need a simulator, or a learned model.",
+   "start_sec": 100.775,
+   "end_sec": 110.225,
+   "speaker": "Michael",
+   "turn_index": 12,
+   "role": "Synthetic narrator",
+   "color": "#ffbf73"
+  },
+  {
+   "title": "The Three-Body Solution",
+   "text": "Who gets the last word in a design?",
+   "start_sec": 110.675,
+   "end_sec": 113.525,
+   "speaker": "Michael",
+   "turn_index": 13,
+   "role": "Synthetic narrator",
+   "color": "#ffbf73"
+  },
+  {
+   "title": "The deadline",
+   "text": "A team promises an immediate response. The software works in a demonstration. On the actual device, it arrives too late.",
+   "start_sec": 113.975,
+   "end_sec": 122.2,
+   "speaker": "Heart",
+   "turn_index": 14,
+   "role": "Synthetic narrator",
+   "color": "#78e9da"
+  },
+  {
+   "title": "People",
+   "text": "Start with the person making the request. How late is too late? Write that deadline into the specification.",
+   "start_sec": 122.65,
+   "end_sec": 129.45,
+   "speaker": "Heart",
+   "turn_index": 15,
+   "role": "Synthetic narrator",
+   "color": "#78e9da"
+  },
+  {
+   "title": "Software",
+   "text": "Now the program can record when an input arrived and when its result became usable.",
+   "start_sec": 129.9,
+   "end_sec": 135.375,
+   "speaker": "Heart",
+   "turn_index": 16,
+   "role": "Synthetic narrator",
+   "color": "#78e9da"
+  },
+  {
+   "title": "Hardware",
+   "text": "Run it on the intended hardware. Measure the delays that the demonstration left out. Take the evidence back to the team.",
+   "start_sec": 135.825,
+   "end_sec": 143.375,
+   "speaker": "Heart",
+   "turn_index": 17,
+   "role": "Synthetic narrator",
+   "color": "#78e9da"
+  },
+  {
+   "title": "Close the loop",
+   "text": "This is the cycle the paper proposes. People set the requirement, software expresses it, and hardware reveals which assumptions need another look.",
+   "start_sec": 143.825,
+   "end_sec": 153.425,
+   "speaker": "Heart",
+   "turn_index": 18,
+   "role": "Synthetic narrator",
+   "color": "#78e9da"
+  },
+  {
+   "title": "Liquid Language",
+   "text": "Which detail disappeared from the message?",
+   "start_sec": 153.875,
+   "end_sec": 156.625,
+   "speaker": "Heart",
+   "turn_index": 19,
+   "role": "Synthetic narrator",
+   "color": "#78e9da"
+  },
+  {
+   "title": "Same words",
+   "text": "Listen to the words, I said today. Emphasize the first word, and you correct who spoke. Emphasize the last, and you correct the date.",
+   "start_sec": 157.075,
+   "end_sec": 166.325,
+   "speaker": "Michael",
+   "turn_index": 20,
+   "role": "Synthetic narrator",
+   "color": "#ffbf73"
+  },
+  {
+   "title": "A missing channel",
+   "text": "A plain transcript can look identical in both cases. The listener had access to timing and emphasis. The transcript discarded them.",
+   "start_sec": 166.775,
+   "end_sec": 176.55,
+   "speaker": "Michael",
+   "turn_index": 21,
+   "role": "Synthetic narrator",
+   "color": "#ffbf73"
+  },
+  {
+   "title": "Keep the timing",
+   "text": "Liquid Language proposes a way to carry several signals together, preserving their relationships in time.",
+   "start_sec": 177.0,
+   "end_sec": 184.675,
+   "speaker": "Michael",
+   "turn_index": 22,
+   "role": "Synthetic narrator",
+   "color": "#ffbf73"
+  },
+  {
+   "title": "An experiment",
+   "text": "Try the same task twice. Give one system just the words, and another the synchronized signals. Count how often each recovers the intended correction.",
+   "start_sec": 185.125,
+   "end_sec": 196.025,
+   "speaker": "Michael",
+   "turn_index": 23,
+   "role": "Synthetic narrator",
+   "color": "#ffbf73"
+  },
+  {
+   "title": "What matters",
+   "text": "Extra data carries a cost. The test is whether keeping a channel improves the decision enough to justify it.",
+   "start_sec": 196.475,
+   "end_sec": 204.45,
+   "speaker": "Michael",
+   "turn_index": 24,
+   "role": "Synthetic narrator",
+   "color": "#ffbf73"
+  },
+  {
+   "title": "Beyond Sensory Channel Collapse",
+   "text": "What did you mean by there?",
+   "start_sec": 204.9,
+   "end_sec": 207.125,
+   "speaker": "Michael",
+   "turn_index": 25,
+   "role": "Synthetic narrator",
+   "color": "#ffbf73"
+  },
+  {
+   "title": "Put that there",
+   "text": "Imagine saying, put that there, while pointing first at a cup and then at a shelf. A transcript preserves every word.",
+   "start_sec": 207.575,
+   "end_sec": 215.1,
+   "speaker": "Heart",
+   "turn_index": 26,
+   "role": "Synthetic narrator",
+   "color": "#78e9da"
+  },
+  {
+   "title": "Two missing details",
+   "text": "It still leaves two questions. Which object should move? And where should it go?",
+   "start_sec": 215.55,
+   "end_sec": 220.4,
+   "speaker": "Heart",
+   "turn_index": 27,
+   "role": "Synthetic narrator",
+   "color": "#78e9da"
+  },
+  {
+   "title": "Time binds the signals",
+   "text": "The timing of each gesture connects a particular word to something in the shared scene. Swap the gestures and the instruction changes.",
+   "start_sec": 220.85,
+   "end_sec": 229.15,
+   "speaker": "Heart",
+   "turn_index": 28,
+   "role": "Synthetic narrator",
+   "color": "#78e9da"
+  },
+  {
+   "title": "Seven by four",
+   "text": "This study organizes seven kinds of physical signal across four stages of conversion. The map helps locate where useful distinctions disappear.",
+   "start_sec": 229.6,
+   "end_sec": 239.425,
+   "speaker": "Heart",
+   "turn_index": 29,
+   "role": "Synthetic narrator",
+   "color": "#78e9da"
+  },
+  {
+   "title": "A design question",
+   "text": "For an assistive interface, ask which actions a person can communicate reliably. That question requires testing the complete interaction.",
+   "start_sec": 239.875,
+   "end_sec": 248.85,
+   "speaker": "Heart",
+   "turn_index": 30,
+   "role": "Synthetic narrator",
+   "color": "#78e9da"
+  },
+  {
+   "title": "Computational RAID",
+   "text": "When should another computer check the result?",
+   "start_sec": 249.3,
+   "end_sec": 252.125,
+   "speaker": "Heart",
+   "turn_index": 31,
+   "role": "Synthetic narrator",
+   "color": "#78e9da"
+  },
+  {
+   "title": "One job, several machines",
+   "text": "You have a calculation and several different computers. You could run the entire job on every machine. What would that cost?",
+   "start_sec": 252.575,
+   "end_sec": 261.45,
+   "speaker": "Michael",
+   "turn_index": 32,
+   "role": "Synthetic narrator",
+   "color": "#ffbf73"
+  },
+  {
+   "title": "Divide the work",
+   "text": "For a job with independent pieces, split them up. Count how long it takes to move the inputs and collect the results.",
+   "start_sec": 261.9,
+   "end_sec": 269.95,
+   "speaker": "Michael",
+   "turn_index": 33,
+   "role": "Synthetic narrator",
+   "color": "#ffbf73"
+  },
+  {
+   "title": "Check the result",
+   "text": "For some calculations, a small check can reveal an inconsistency. When machines disagree, a second computation may help.",
+   "start_sec": 270.4,
+   "end_sec": 279.525,
+   "speaker": "Michael",
+   "turn_index": 34,
+   "role": "Synthetic narrator",
+   "color": "#ffbf73"
+  },
+  {
+   "title": "A shared mistake",
+   "text": "Agreement alone is weak evidence if every machine uses the same faulty method. Decide what kind of fault each check can reveal.",
+   "start_sec": 279.975,
+   "end_sec": 289.175,
+   "speaker": "Michael",
+   "turn_index": 35,
+   "role": "Synthetic narrator",
+   "color": "#ffbf73"
+  },
+  {
+   "title": "Compare whole jobs",
+   "text": "The paper proposes comparing the energy and time spent per verified result, including transfers, checks and retries.",
+   "start_sec": 289.625,
+   "end_sec": 298.425,
+   "speaker": "Michael",
+   "turn_index": 36,
+   "role": "Synthetic narrator",
+   "color": "#ffbf73"
+  },
+  {
+   "title": "Research",
+   "text": "The common question is what evidence survives each handoff. The linked studies include the methods and the limits of these results. The voices in this edition are synthetic.",
+   "start_sec": 298.875,
+   "end_sec": 310.775,
+   "speaker": "Michael",
+   "turn_index": 37,
+   "role": "Synthetic narrator",
+   "color": "#ffbf73"
+  }
+ ],
+ "cards": [
+  {
+   "id": "ep33-ai-has-a-body-ai-has-a-body",
+   "at_sec": 13.75,
+   "end_sec": 62.975,
+   "turn_index": 1,
+   "speaker": "Heart",
+   "kind": "study",
+   "badge": "Research",
+   "title": "AI Has A Body",
+   "detail": "Can a checker trust its own test?",
+   "href": "/papers/ai-has-a-body/"
+  },
+  {
+   "id": "ep33-ai-has-a-body-formulaic-mastery-dreaming",
+   "at_sec": 66.075,
+   "end_sec": 110.225,
+   "turn_index": 8,
+   "speaker": "Michael",
+   "kind": "study",
+   "badge": "Research",
+   "title": "Formulaic Mastery",
+   "detail": "What does a good prediction leave out?",
+   "href": "/papers/formulaic-mastery-dreaming/"
+  },
+  {
+   "id": "ep33-ai-has-a-body-three-body-solution",
+   "at_sec": 113.975,
+   "end_sec": 153.425,
+   "turn_index": 14,
+   "speaker": "Heart",
+   "kind": "study",
+   "badge": "Research",
+   "title": "The Three-Body Solution",
+   "detail": "Who gets the last word in a design?",
+   "href": "/papers/three-body-solution/"
+  },
+  {
+   "id": "ep33-ai-has-a-body-liquid-language",
+   "at_sec": 157.075,
+   "end_sec": 204.45,
+   "turn_index": 20,
+   "speaker": "Michael",
+   "kind": "study",
+   "badge": "Research",
+   "title": "Liquid Language",
+   "detail": "Which detail disappeared from the message?",
+   "href": "/papers/liquid-language/"
+  },
+  {
+   "id": "ep33-ai-has-a-body-sensory-channel-collapse-bci-intent",
+   "at_sec": 207.575,
+   "end_sec": 248.85,
+   "turn_index": 26,
+   "speaker": "Heart",
+   "kind": "study",
+   "badge": "Research",
+   "title": "Beyond Sensory Channel Collapse",
+   "detail": "What did you mean by there?",
+   "href": "/papers/sensory-channel-collapse-bci-intent/"
+  },
+  {
+   "id": "ep33-ai-has-a-body-computational-raid-liquid-silicon",
+   "at_sec": 252.575,
+   "end_sec": 298.425,
+   "turn_index": 32,
+   "speaker": "Michael",
+   "kind": "study",
+   "badge": "Research",
+   "title": "Computational RAID",
+   "detail": "When should another computer check the result?",
+   "href": "/papers/computational-raid-liquid-silicon/"
+  }
+ ],
+ "published_utc": "2026-12-16T19:01:00Z",
+ "ai_disclosure": "English narration synthesized with Kokoro. Production energy unmetered."
+}
