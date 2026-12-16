@@ -51,16 +51,16 @@
       "evidenceClass": "reported_j",
       "evidenceBadge": "Exact finite searches · comparative evidence · earlier process counters",
       "tutorialUrl": "/ai-constellation/",
-      "plainTitle": "What can a perfect score hide?",
-      "oneLineHook": "Four controllers made every correct choice until one signal repeated. One recovered after a single error. Another never recovered.",
-      "everydayAnalogy": "Two musicians keep the same beat. When a conductor holds a note, one waits for the next cue while the other keeps counting. You hear the difference only after the pause.",
+      "plainTitle": "What does a body learn from success?",
+      "oneLineHook": "One controller reacted to every success. It never checked which situation earned it.",
+      "everydayAnalogy": "Imagine a scoreboard that records every goal but never records who scored. It tells you how often the team succeeded. It cannot tell you which player to pass to next.",
       "abt": {
-        "and": "Each controller had the same commands and the same perfect score.",
-        "but": "The successful trials never showed what the controllers would do after an error.",
-        "therefore": "Interrupt the pattern once and trace what each controller remembers next."
+        "and": "A body records its actions and their outcomes.",
+        "but": "A count of successes loses the link between an action and its setting.",
+        "therefore": "Exchange two sources and watch whether the next decision changes."
       },
-      "keyNumberPlain": "Over 64 trials, the controller that held its state after failure made 64 errors after the change. The one that always switched made 16,368.",
-      "plainFalsifier": "The four tables agree on every command. Holding the two failure entries fixed should erase the difference in recovery on identical inputs."
+      "keyNumberPlain": "The program ignored all 1,152 exchanges of opposite answers. The same-letter comparator changed its choice every time.",
+      "plainFalsifier": "A change after swapping two labels while keeping the success count fixed would rule out a count-only explanation."
     },
     "from-ephemeral-inference-to-compiled-agency": {
       "id": "from-ephemeral-inference-to-compiled-agency",
