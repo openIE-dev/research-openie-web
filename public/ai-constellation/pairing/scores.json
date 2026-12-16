@@ -1,0 +1,180 @@
+[
+  {
+    "decoder": "base.en",
+    "sha256": "a03779c86df3323075f5e796cb2ce5029f00ec8869eee3fdfb897afe36c6d002",
+    "edits": 46,
+    "words": 919,
+    "clips": [
+      {
+        "id": "ai-has-a-body",
+        "voice": "Heart",
+        "audio_sha256": "c3e748b266a61fd801af9c7da87e645041301f2e7c1b7ca1d7ee7903e75b447d",
+        "reference": "Imagine a checker that flags a real mistake. You fix the mistake and run the checker again. The alarm still sounds. In our study, a model got three switches and a simple question. Which switch would change the output if you flipped it alone? One procedure tested the third switch, then ignored its reading. The model wrote a checker that caught the error. Here is the catch. The checker compared two lists by their identity. Even identical answers in two different lists triggered the alarm. So we need two tests. Can the body detect a real fault? Does the alarm stop when we repair it? In this experiment, even seeing its own prediction beside the conflicting answer did not lead the model to repair the procedure. That remains an open problem.",
+        "received": "Imagine a checker that flags a real mistake. You fix the mistake and run the checker again. The alarm still sounds. In our study, a model got three switches and a simple question, which switch would change the output if you flipped it alone. One procedure tested the third switch, then ignored its reading. The model wrote a checker that caught the error. Here is the catch. The checker compared two lists by their identity. Even identical answers in two different lists\ntriggered the alarm. So we need two tests. Can the body detect a real fault? Does the alarm stop when we repair it? In this experiment, even seeing its own prediction beside the conflicting answer did not lead the model to repair the procedure. That remains an open problem.",
+        "edits": 0,
+        "words": 131
+      },
+      {
+        "id": "formulaic-mastery-dreaming",
+        "voice": "Michael",
+        "audio_sha256": "f6988e6066b6a24d5347f79cddba23e88c4d338b152516f0b68473cb33bd0a5c",
+        "reference": "Suppose you can predict where a planet will appear tomorrow. Could you explain which rule put it there? One approach learns from many examples. Another writes down a compact rule and specifies where that rule applies. Now change the starting point. Test both predictions against observations that neither approach used during development. The study asks what it costs to discover a rule, verify it, and reuse it. A quick answer can conceal a very expensive search. A short formula earns its place only if it survives those checks. Some processes may still need a simulator, or a learned model.",
+        "received": "Suppose you can predict where a planet will appear tomorrow. Could you explain which rule put it there? One approach learns from many examples. Another writes down a compact rule and specifies where that rule applies. Now change the starting point. Test both predictions against observations that neither approach used during development. The study asks what it costs to discover a rule, verify it, and reuse it.\nA quick answer can conceal a very expensive search. A short formula earns its place only if it survives those checks. Some processes may still need a simulator or a learned model.",
+        "edits": 0,
+        "words": 99
+      },
+      {
+        "id": "three-body-solution",
+        "voice": "Heart",
+        "audio_sha256": "b44e88b75cd17cb550f139c8fd20584a78a74a6356ee81d20f955674cba01957",
+        "reference": "A team promises an immediate response. The software works in a demonstration. On the actual device, it arrives too late. Start with the person making the request. How late is too late? Write that deadline into the specification. Now the program can record when an input arrived and when its result became usable. Run it on the intended hardware. Measure the delays that the demonstration left out. Take the evidence back to the team. This is the cycle the paper proposes. People set the requirement, software expresses it, and hardware reveals which assumptions need another look.",
+        "received": "A team promises an immediate response. The software works in a demonstration. On the actual device, it arrives too late. Start with the person making the request. How late is too late? Write that deadline into the specification. Now the program can record when an input arrived and when its result became usable. Run it on the intended hardware. Measure the delays that the demonstration left out. Take the evidence back to the team.\nThis is the cycle the paper proposes. People set the requirement, software expresses it, and hardware reveals which assumptions need another look.",
+        "edits": 0,
+        "words": 96
+      },
+      {
+        "id": "liquid-language",
+        "voice": "Michael",
+        "audio_sha256": "0a4da98d6c1946445f573e088dcf8e4dbed9c296dca79402b06f33a484b985a0",
+        "reference": "Listen to the words, I said today. Emphasize the first word, and you correct who spoke. Emphasize the last, and you correct the date. A plain transcript can look identical in both cases. The listener had access to timing and emphasis. The transcript discarded them. Liquid Language proposes a way to carry several signals together, preserving their relationships in time. Try the same task twice. Give one system just the words, and another the synchronized signals. Count how often each recovers the intended correction. Extra data carries a cost. The test is whether keeping a channel improves the decision enough to justify it.",
+        "received": "Listen to the words I said today. Emphasize the first word and you correct who spoke. Emphasize the last and you correct the date. A plain transcript can look identical in both cases. The listener had access to timing and emphasis. The transcript discarded them.\nThe test is whether keeping a channel improves the decision enough to justify it.",
+        "edits": 44,
+        "words": 103
+      },
+      {
+        "id": "sensory-channel-collapse-bci-intent",
+        "voice": "Heart",
+        "audio_sha256": "da93d604dd50c3f7fc84dd6da4b06d61f6182f5b7089b8ac9c73b027a8c82ad1",
+        "reference": "Imagine saying, put that there, while pointing first at a cup and then at a shelf. A transcript preserves every word. It still leaves two questions. Which object should move? And where should it go? The timing of each gesture connects a particular word to something in the shared scene. Swap the gestures and the instruction changes. This study organizes seven kinds of physical signal across four stages of conversion. The map helps locate where useful distinctions disappear. For an assistive interface, ask which actions a person can communicate reliably. That question requires testing the complete interaction.",
+        "received": "Imagine saying, \"Put that there,\" while pointing first at a cup and then at a shelf. A transcript preserves every word. It still leaves two questions, which object should move and where should it go. The timing of each gesture connects a particular word to something in the shared scene. Swap the gestures and the instruction changes. This study organizes seven kinds of physical signal across four stages of conversion. The map helps locate where useful\ndistinctions disappear. For an assistive interface, ask which actions a person can communicate reliably. That question requires testing the complete interaction.",
+        "edits": 0,
+        "words": 97
+      },
+      {
+        "id": "computational-raid-liquid-silicon",
+        "voice": "Michael",
+        "audio_sha256": "542507cf1d1f582f2545e552e6e8e1e5a4a979233ea02cffb93808253ced8821",
+        "reference": "You have a calculation and several different computers. You could run the entire job on every machine. What would that cost? For a job with independent pieces, split them up. Count how long it takes to move the inputs and collect the results. For some calculations, a small check can reveal an inconsistency. When machines disagree, a second computation may help. Agreement alone is weak evidence if every machine uses the same faulty method. Decide what kind of fault each check can reveal. The paper proposes comparing the energy and time spent per verified result, including transfers, checks and retries.",
+        "received": "You have a calculation and several different computers. You could run the entire job on every machine. What would that cost? For a job with independent pieces, split them up. Count how long it takes to move the inputs and collect the results. For some calculations, a small check can reveal an inconsistency. When machines disagree, a second computation may help. Agreement alone is weak evidence if every\nmachine uses the same faulty method. Decide what kind of fault each check can reveal. The paper proposes comparing the energy and time spent per verified result, including transfers, checks, and retries.",
+        "edits": 0,
+        "words": 100
+      },
+      {
+        "id": "spellcheck",
+        "voice": "Heart",
+        "audio_sha256": "4b2f5908709d24985235661754ddbe30a66a4ae0ef574f89573d3b77f948d1f0",
+        "reference": "When did you last buy a spell checker? You may have used one dozens of times today. A separate purchase became a feature of the place where you already write. Much of the work can happen on your own device. The value to the writer can survive even as the price of a separate check falls. The cost of building and maintaining the tool still exists. This history essay asks whether some everyday uses of artificial intelligence could follow the same path. That analogy depends on the task. Checking a familiar word and interpreting an unfamiliar argument demand different kinds of work.",
+        "received": "When did you last buy a spell checker? You may have used one dozens of times today. A separate purchase became a feature of the place where you already write. Much of the work can happen on your own device. The value to the writer can survive even as the price of a separate check falls. The cost of building and maintaining the tool still exists. This history essay asks whether some everyday uses of artificial intelligence could follow the same path.\nThe analogy depends on the task. Checking a familiar word and interpreting an unfamiliar argument demand different kinds of work.",
+        "edits": 1,
+        "words": 102
+      },
+      {
+        "id": "ai-coding-market",
+        "voice": "Michael",
+        "audio_sha256": "82555d7b3c5b9450c8eeb7db737809ac3d4d8c992cde379f9ba96b207cc3ce1d",
+        "reference": "An hour saved, a subscription sold, and a working program are three different things. A market forecast can blur them together. Suppose an assistant writes a routine in minutes. Count the time a developer spends reviewing it and correcting the tests. Next, ask what the customer actually pays. A large gain in productivity can leave the price of a monthly subscription unchanged. Finally, run the verified routine again. Reusing it may require almost no new generation. The essay asks how much of the projected value becomes recurring revenue. An answer needs evidence about payment, reuse and maintenance.",
+        "received": "An hour saved, a subscription sold, and a working program are three different things. A market forecast can blur them together. Suppose an assistant writes a routine in minutes. Count the time a developer spends reviewing it and correcting the tests. Next, ask what the customer actually pays. A large gain in productivity can leave the price of a monthly subscription unchanged.\nRun the verified routine again. Reusing it may require almost no new generation. The essay asks how much of the projected value becomes recurring revenue. An answer needs evidence about payment, reuse, and maintenance.",
+        "edits": 1,
+        "words": 97
+      },
+      {
+        "id": "interface-economics",
+        "voice": "Heart",
+        "audio_sha256": "d73e7c21739b805890351be87831a7fa0ccec357d54b1e05066f00c1706a8395",
+        "reference": "Two teams exchange a number. One program writes a distance in feet. The next reads the number as meters. Both programs can pass their own tests. The failure lives in an assumption that neither side checks. Attach the unit to the value. Reject an unexpected unit or convert it deliberately. Then replay the handoff. The economics essay distinguishes the cost of a documented failure from estimates about what every organization might save. For one interface, compare the cost of checking it with the rework and disruption it prevents. State which costs you actually observed.",
+        "received": "Two teams exchange a number. One program writes a distance in feet. The next reads the number as meters. Both programs can pass their own tests. The failure lives in an assumption that neither side checks. Attach the unit to the value. Reject an unexpected unit or convert it deliberately. Then replay the handoff. The economics essay distinguishes the cost of a documented failure from estimates about what every organization might save.\nFor one interface, compare the cost of checking it with the rework and disruption it prevents. State which costs you actually observed.",
+        "edits": 0,
+        "words": 94
+      }
+    ]
+  },
+  {
+    "decoder": "large-v3-turbo-q5_0",
+    "sha256": "394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2",
+    "edits": 22,
+    "words": 919,
+    "clips": [
+      {
+        "id": "ai-has-a-body",
+        "voice": "Heart",
+        "audio_sha256": "c3e748b266a61fd801af9c7da87e645041301f2e7c1b7ca1d7ee7903e75b447d",
+        "reference": "Imagine a checker that flags a real mistake. You fix the mistake and run the checker again. The alarm still sounds. In our study, a model got three switches and a simple question. Which switch would change the output if you flipped it alone? One procedure tested the third switch, then ignored its reading. The model wrote a checker that caught the error. Here is the catch. The checker compared two lists by their identity. Even identical answers in two different lists triggered the alarm. So we need two tests. Can the body detect a real fault? Does the alarm stop when we repair it? In this experiment, even seeing its own prediction beside the conflicting answer did not lead the model to repair the procedure. That remains an open problem.",
+        "received": "Imagine a checker that flags a real mistake. You fix the mistake and run the checker again. The alarm still sounds. In our study, a model got three switches and a simple question. Which switch would change the output if you flipped it alone? One procedure tested the third switch, then ignored its reading. The model wrote a checker that caught the error. Here is the catch. The checker compared two lists by their identity.\nThe test triggered the alarm. So we need two tests. Can the body detect a real fault? Does the alarm stop when we repair it? In this experiment, even seeing its own prediction beside the conflicting answer did not lead the model to repair the procedure. That remains an open problem.",
+        "edits": 7,
+        "words": 131
+      },
+      {
+        "id": "formulaic-mastery-dreaming",
+        "voice": "Michael",
+        "audio_sha256": "f6988e6066b6a24d5347f79cddba23e88c4d338b152516f0b68473cb33bd0a5c",
+        "reference": "Suppose you can predict where a planet will appear tomorrow. Could you explain which rule put it there? One approach learns from many examples. Another writes down a compact rule and specifies where that rule applies. Now change the starting point. Test both predictions against observations that neither approach used during development. The study asks what it costs to discover a rule, verify it, and reuse it. A quick answer can conceal a very expensive search. A short formula earns its place only if it survives those checks. Some processes may still need a simulator, or a learned model.",
+        "received": "Suppose you can predict where a planet will appear tomorrow. Could you explain which rule put it there? One approach learns from many examples. Another writes down a compact rule and specifies where that rule applies. Now change the starting point. Test both predictions against observations that neither approach use during development. The study asks what it costs to discover a rule, verify it, and reuse it.\nA quick answer can conceal a very expensive search. A short formula earns its place only if it survives those checks. Some processes may still need a simulator or a learned model.",
+        "edits": 1,
+        "words": 99
+      },
+      {
+        "id": "three-body-solution",
+        "voice": "Heart",
+        "audio_sha256": "b44e88b75cd17cb550f139c8fd20584a78a74a6356ee81d20f955674cba01957",
+        "reference": "A team promises an immediate response. The software works in a demonstration. On the actual device, it arrives too late. Start with the person making the request. How late is too late? Write that deadline into the specification. Now the program can record when an input arrived and when its result became usable. Run it on the intended hardware. Measure the delays that the demonstration left out. Take the evidence back to the team. This is the cycle the paper proposes. People set the requirement, software expresses it, and hardware reveals which assumptions need another look.",
+        "received": "A team promises an immediate response. The software works in a demonstration. On the actual device, it arrives too late. Start with the person making the request. How late is too late? Write that deadline into the specification. Now the program can record when an input arrived and when its result became usable. Run it on the intended hardware. Measure the delays that the demonstration left out. Take the evidence back to the team.\nThis is the cycle the paper proposes. People set the requirement, software expresses it, and hardware reveals which assumptions need another look.",
+        "edits": 0,
+        "words": 96
+      },
+      {
+        "id": "liquid-language",
+        "voice": "Michael",
+        "audio_sha256": "0a4da98d6c1946445f573e088dcf8e4dbed9c296dca79402b06f33a484b985a0",
+        "reference": "Listen to the words, I said today. Emphasize the first word, and you correct who spoke. Emphasize the last, and you correct the date. A plain transcript can look identical in both cases. The listener had access to timing and emphasis. The transcript discarded them. Liquid Language proposes a way to carry several signals together, preserving their relationships in time. Try the same task twice. Give one system just the words, and another the synchronized signals. Count how often each recovers the intended correction. Extra data carries a cost. The test is whether keeping a channel improves the decision enough to justify it.",
+        "received": "Listen to the words I said today. Emphasize the first word and you correct who spoke. Emphasize the last and you correct the date. A plain transcript can look identical in both cases. The listener had access to timing and emphasis. The transcript discarded them. Liquid language proposes a way to carry several signals together, preserving their relationships in time. Try the same task twice.\nGive one system just the words and another the synchronized signals. Count how often each recovers the intended correction. Extra data carries a cost. The test is whether keeping a channel improves the decision enough to justify it.",
+        "edits": 0,
+        "words": 103
+      },
+      {
+        "id": "sensory-channel-collapse-bci-intent",
+        "voice": "Heart",
+        "audio_sha256": "da93d604dd50c3f7fc84dd6da4b06d61f6182f5b7089b8ac9c73b027a8c82ad1",
+        "reference": "Imagine saying, put that there, while pointing first at a cup and then at a shelf. A transcript preserves every word. It still leaves two questions. Which object should move? And where should it go? The timing of each gesture connects a particular word to something in the shared scene. Swap the gestures and the instruction changes. This study organizes seven kinds of physical signal across four stages of conversion. The map helps locate where useful distinctions disappear. For an assistive interface, ask which actions a person can communicate reliably. That question requires testing the complete interaction.",
+        "received": "Imagine saying, \"Put that there,\" while pointing first at a cup and then at a shelf. A transcript preserves every word. It still leaves two questions: which object should move, and where should it go? The timing of each gesture connects a particular word to something in the shared scene. Swap the gestures, and the instruction changes. This study organizes seven kinds of physical signal across four stages of conversion.\nDistinctions disappear. For an assistive interface, ask which actions a person can communicate reliably. That question requires testing the complete interaction.",
+        "edits": 6,
+        "words": 97
+      },
+      {
+        "id": "computational-raid-liquid-silicon",
+        "voice": "Michael",
+        "audio_sha256": "542507cf1d1f582f2545e552e6e8e1e5a4a979233ea02cffb93808253ced8821",
+        "reference": "You have a calculation and several different computers. You could run the entire job on every machine. What would that cost? For a job with independent pieces, split them up. Count how long it takes to move the inputs and collect the results. For some calculations, a small check can reveal an inconsistency. When machines disagree, a second computation may help. Agreement alone is weak evidence if every machine uses the same faulty method. Decide what kind of fault each check can reveal. The paper proposes comparing the energy and time spent per verified result, including transfers, checks and retries.",
+        "received": "You have a calculation and several different computers. You could run the entire job on every machine. What would that cost? For a job with independent pieces, split them up. Count how long it takes to move the inputs and collect the results. For some calculations, a small check can reveal an inconsistency. When machines disagree, a second computation may help.\nEvery machine uses the same faulty method. Decide what kind of fault each check can reveal. The paper proposes comparing the energy and time spent per verified result, including transfers, checks, and retries.",
+        "edits": 6,
+        "words": 100
+      },
+      {
+        "id": "spellcheck",
+        "voice": "Heart",
+        "audio_sha256": "4b2f5908709d24985235661754ddbe30a66a4ae0ef574f89573d3b77f948d1f0",
+        "reference": "When did you last buy a spell checker? You may have used one dozens of times today. A separate purchase became a feature of the place where you already write. Much of the work can happen on your own device. The value to the writer can survive even as the price of a separate check falls. The cost of building and maintaining the tool still exists. This history essay asks whether some everyday uses of artificial intelligence could follow the same path. That analogy depends on the task. Checking a familiar word and interpreting an unfamiliar argument demand different kinds of work.",
+        "received": "When did you last buy a spell checker? You may have used one dozens of times today. A separate purchase became a feature of the place where you already write. Much of the work can happen on your own device. The value to the writer can survive even as the price of a separate check falls. The cost of building and maintaining the tool still exists. This history essay asks whether some everyday uses of artificial intelligence could follow the same path.\nThe analogy depends on the task. Checking a familiar word and interpreting an unfamiliar argument demand different kinds of work.",
+        "edits": 1,
+        "words": 102
+      },
+      {
+        "id": "ai-coding-market",
+        "voice": "Michael",
+        "audio_sha256": "82555d7b3c5b9450c8eeb7db737809ac3d4d8c992cde379f9ba96b207cc3ce1d",
+        "reference": "An hour saved, a subscription sold, and a working program are three different things. A market forecast can blur them together. Suppose an assistant writes a routine in minutes. Count the time a developer spends reviewing it and correcting the tests. Next, ask what the customer actually pays. A large gain in productivity can leave the price of a monthly subscription unchanged. Finally, run the verified routine again. Reusing it may require almost no new generation. The essay asks how much of the projected value becomes recurring revenue. An answer needs evidence about payment, reuse and maintenance.",
+        "received": "An hour saved, a subscription sold, and a working program are three different things. A market forecast can blur them together. Suppose an assistant writes a routine in minutes. Count the time a developer spends reviewing it and correcting the tests. Next, ask what the customer actually pays. A large gain in productivity can leave the price of a monthly subscription unchanged.\nRun the verified routine again. Reusing it may require almost no new generation. The essay asks how much of the projected value becomes recurring revenue. An answer needs evidence about payment, reuse, and maintenance.",
+        "edits": 1,
+        "words": 97
+      },
+      {
+        "id": "interface-economics",
+        "voice": "Heart",
+        "audio_sha256": "d73e7c21739b805890351be87831a7fa0ccec357d54b1e05066f00c1706a8395",
+        "reference": "Two teams exchange a number. One program writes a distance in feet. The next reads the number as meters. Both programs can pass their own tests. The failure lives in an assumption that neither side checks. Attach the unit to the value. Reject an unexpected unit or convert it deliberately. Then replay the handoff. The economics essay distinguishes the cost of a documented failure from estimates about what every organization might save. For one interface, compare the cost of checking it with the rework and disruption it prevents. State which costs you actually observed.",
+        "received": "Two teams exchange a number. One program writes a distance in feet. The next reads the number as meters. Both programs can pass their own tests. The failure lives in an assumption that neither side checks. Attach the unit to the value. Reject an unexpected unit or convert it deliberately. Then replay the handoff. The economics essay distinguishes the cost of a documented failure from estimates about what every organization might save.\nFor one interface, compare the cost of checking it with the rework and disruption it prevents. State which costs you actually observed.",
+        "edits": 0,
+        "words": 94
+      }
+    ]
+  }
+]

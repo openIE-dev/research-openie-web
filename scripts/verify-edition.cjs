@@ -12,7 +12,10 @@ for (const width of [1440,390]){
  assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth))
  await page.screenshot({path:'../pair'+width+'.png'})
  await page.click('#leagues button:nth-child(3)')
- await page.selectOption('#cap','Science')
+ await page.click('#choices button:nth-child(7)')
+ assert.match(await page.innerText('#pair'),/Qwen3-VL-32B → Claude Opus 5.5/)
+ assert(await page.evaluate(()=>roles.every((_,j)=>[0,1,2].every(l=>[0,1,2,3].every(n=>!!models[pool[j][l][n]])))))
+ assert.equal(await page.locator('#whole button').count(),11)
  await page.click('#run')
  assert.match(await page.innerText('#trace'),/stale cue/)
  assert.match(await page.innerText('#answer'),/23/)
@@ -31,9 +34,9 @@ for (const width of [1440,390]){
  assert.equal(run.ledger.result?.value,fault==='timeout'?undefined:23)
  }
  }
- x.bodies.forEach(b=>b.slots.forEach(s=>{s.id=s.role+s.variant;s.revision='v1'}))
+ x.bodies.forEach(b=>b.slots.forEach(s=>{s.revision='v1'}))
  await upload(x)
- await page.waitForFunction(()=>document.querySelector('#status').innerText.includes('Local, unverified · Qualifying'))
+ await page.waitForFunction(()=>document.querySelector('#status').innerText.includes('Local, unverified')&&document.querySelector('#status').innerText.includes('Qualifying points'))
  x.bodies[0].slots.pop()
  await upload(x)
  await page.waitForFunction(()=>document.querySelector('#status').innerText.includes('complete manifests'))
