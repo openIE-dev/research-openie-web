@@ -1,0 +1,5 @@
+mode,online,memoryless,frozen,supplied,retrospective,program,transition,action,ties,settled_after
+slow,26,245,234,16,16,419158,6,25942,1,60
+fixed,4,4,0,0,0,86,0,86,2564,15
+alternating,7,261,246,333,0,91478,1,25942,4,22
+mixed,370,466,462,362,362,419158,6,25942,1,1082

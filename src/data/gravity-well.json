@@ -51,16 +51,16 @@
       "evidenceClass": "reported_j",
       "evidenceBadge": "Exact finite searches · comparative evidence · earlier process counters",
       "tutorialUrl": "/ai-constellation/",
-      "plainTitle": "When does the body know something changed?",
-      "oneLineHook": "One sensor silently reverses. The body keeps moving and answers correctly twice. Only the third task reveals the change.",
-      "everydayAnalogy": "Imagine two switches that light the same lamp today. You could swap their labels without anyone noticing until a task needs one particular switch.",
+      "plainTitle": "What can a perfect score hide?",
+      "oneLineHook": "Four controllers made every correct choice until one signal repeated. One recovered after a single error. Another never recovered.",
+      "everydayAnalogy": "Two musicians keep the same beat. When a conductor holds a note, one waits for the next cue while the other keeps counting. You hear the difference only after the pause.",
       "abt": {
-        "and": "Each movement needs a new command and a correction to the last one.",
-        "but": "A correct answer can conceal a change in what a sensor means.",
-        "therefore": "Separate the moment the world changes from the first decision that reveals it."
+        "and": "Each controller had the same commands and the same perfect score.",
+        "but": "The successful trials never showed what the controllers would do after an error.",
+        "therefore": "Interrupt the pattern once and trace what each controller remembers next."
       },
-      "keyNumberPlain": "A supplied feedback rule cut errors from 234 to 16 in 1,024 decisions. When the signal reversed every pair, updating made more errors than keeping the first interpretation.",
-      "plainFalsifier": "If a movement under either interpretation gives the same answer, success alone cannot tell the readings apart. The replay lets you inspect both possible answers."
+      "keyNumberPlain": "Over 64 trials, the controller that held its state after failure made 64 errors after the change. The one that always switched made 16,368.",
+      "plainFalsifier": "The four tables agree on every command. Holding the two failure entries fixed should erase the difference in recovery on identical inputs."
     },
     "from-ephemeral-inference-to-compiled-agency": {
       "id": "from-ephemeral-inference-to-compiled-agency",

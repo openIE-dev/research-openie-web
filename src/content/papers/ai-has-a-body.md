@@ -2,7 +2,7 @@
 title: "AI Has A Body"
 deck: "What must an intelligent body sense, retain and control?"
 id: ai-has-a-body
-status: "Research study · reference body 0.6 · 16 December 2026"
+status: "Research study · reference body 0.7 · 16 December 2026"
 author: "David Charlot, Open Interface Engineering"
 figures: "/ai-constellation/"
 pdf: "/pdfs/ai-has-a-body.pdf"
@@ -11,9 +11,9 @@ board_metered: false
 
 # AI Has A Body
 
-*Reference body 0.6 · First published 15 December 2026 · Updated 16 December 2026*
+*Reference body 0.7 · First published 15 December 2026 · Updated 16 December 2026*
 
-[Explore AI Constellation](/ai-constellation/) · [Replay adaptation](/ai-constellation/adaptation/) · [Compare tasks](/ai-constellation/tasks/) · [Run the body](/ai-constellation/joint/) · [Cut a pathway](/ai-constellation/#paths) · [21 A3 plates](/data/ai-has-a-body/empty.pdf) · [Data, code and sources](/data/ai-has-a-body/empty.zip)
+[Explore AI Constellation](/ai-constellation/) · [Explore rule discovery](/ai-constellation/discovery/) · [Replay adaptation](/ai-constellation/adaptation/) · [Compare tasks](/ai-constellation/tasks/) · [Run the body](/ai-constellation/joint/) · [Cut a pathway](/ai-constellation/#paths) · [21 A3 plates](/data/ai-has-a-body/empty.pdf) · [Data, code and sources](/data/ai-has-a-body/empty.zip)
 
 ## Abstract
 
@@ -26,6 +26,8 @@ When seven obligations overlap, a single structure can do two jobs. In our conti
 Across 256 instructions and 24 environments, even bodies with the same storage requirement can need different connections. When the instruction arrives late, 412 of 6,144 specialist designs need more access to existing memory and 404 need more storage. These comparisons allow redesign between conditions.
 
 We then kept one circuit running as tasks and signals changed. A controller with a supplied update rule made 16 errors in 1,024 decisions, compared with 234 under a fixed interpretation. Frequent reversals could reverse that advantage. The reference must describe when a body can tell that its evidence has gone stale.
+
+When we removed that rule, an exhaustive online search recovered it in the irregular environment. Four controllers that performed perfectly under predictable alternation behaved differently after a single disruption. To measure a contribution to the whole body, we must record which forms of recovery a test actually exercises.
 
 Our earlier software experiments and comparative observations supply independent questions for the reference. The original eight-system proposal and the register of 184 capabilities remain historical evidence. Neither supplied the parts or labels for this derivation. We have left the reference unpopulated.
 
@@ -197,6 +199,40 @@ An exploratory model makes this dependence explicit. Suppose each decision indep
 We also tested 1,000 fresh sequences of four shuffled decks. At three pairs between reversals, updating won 193 times and tied 25 times. At four it won 998 times. These were untimed comparisons using the verified relationship between errors and the most recent informative decision. The [local protocol](/data/ai-has-a-body/adaptation-protocol.md) preceded the primary run. The rate model and additional sequences were exploratory.
 
 [Replay every decision](/ai-constellation/adaptation/) · [Vary the evidence rate](/ai-constellation/adaptation/#rates) · [Six A3 plates](/data/ai-has-a-body/adaptation.pdf) · [Inputs](/data/ai-has-a-body/adaptation-inputs.csv) · [Tick log](/data/ai-has-a-body/adaptation-ticks.csv) · [Code, derivation and checks](/data/ai-has-a-body/adaptation.zip)
+
+### Can the body discover how to adapt?
+
+Keep the movements, costs and two memory paths. Remove both the rule for choosing the second movement and the rule for changing the interpretation after an error. The task reader combines the wire reading and the two possible answers into one of eight anonymous symbols. The body chooses a sign. On the next tick it receives a pass or a failure.
+
+We gave the learner a binary state and a search procedure. Sixteen entries prescribe an action for each state and symbol. Four more prescribe the next state for each state and outcome. All 1,048,576 tables start tied. Before each decision, the table with the fewest prior errors acts. Ties go to the lowest table number.
+
+Because exactly one of two signs is correct, the result also tells us how the other sign would have scored. Each candidate can therefore advance its own state from the body's experience. This shortcut depends on future stimuli being independent of the issued sign. Only the actual movement enters the physical correction loop.
+
+| Signal during 1,024 decisions | Errors during discovery | Errors with the supplied rule | Equally good final tables |
+|---|---:|---:|---:|
+| Stable | 4 | 0 | 2,564 |
+| Irregular reversals | 26 | 16 | 1 |
+| Reversal every pair | 7 | 333 | 4 |
+
+Each row starts with blank scores. In the irregular environment, the eventual winner led from decision 61 and stood alone from decision 102. It reproduced the earlier supplied rule exactly. Under predictable alternation, the learned action entries were identical, but the state advanced on success. The same storage supported tracking an interpretation in one environment and keeping time in another.
+
+### What did a perfect score leave untested?
+
+The four best alternating tables agreed on every action and on both transitions after success. Perfect performance left both transitions after failure untested. In an exploratory intervention, we repeated the mapping once at decision 513, then resumed alternation. Every table faced the same 64 fresh sequences.
+
+[![Errors over 32,768 decisions after the change. Holding state gave 64 errors, setting it to zero gave 101, setting it to one gave 122, and switching regardless gave 16,368.](/data/ai-has-a-body/discovery.svg)](/ai-constellation/discovery/#slip)
+
+The table that held its state after an error recovered after one error in every trial. The table that always switched never recovered. The original score could not distinguish the two. For a reference body, a transition that has never been exercised must remain an open question.
+
+### Which memory keeps an obsolete rule in charge?
+
+We ran one learner through 3,072 decisions, moving from stable readings to irregular reversals to predictable alternation. With no reset, the learner made 346 errors in the last block. Clearing only the candidates’ current states at that boundary left 346 errors. Clearing only their accumulated scores reduced the count to 10. These exploratory interventions used a boundary the learner could not see.
+
+We then let the learner choose between counting all outcomes and counting only the last 32, 128 or 512. With no boundary signal it made 22 errors in the final block. A fixed window of 128 made 20. Across six additional sequences covering all orders of the environments, the respective totals were 304 and 294, against 1,857 for lifetime scoring. These comparisons leave open whether the extra selection step earns its cost.
+
+The selected controller needs one bit of state in addition to the movement system. The two arrays for the search consumed 4 MiB. The primary irregular run missed one of 2,048 scheduled 10 ms deadlines. The late movement was retained in simulation. Only this run was paced. Our [local protocol](/data/ai-has-a-body/discovery-protocol.md) preceded the primary analysis. A second implementation verified every online leader, tie count and final minimum. We supplied the mechanism that compared programs.
+
+[Replay discovery](/ai-constellation/discovery/) · [Test recovery](/ai-constellation/discovery/#slip) · [Seven A3 plates](/data/ai-has-a-body/discovery.pdf) · [Results](/data/ai-has-a-body/discovery-results.csv) · [Recovery trials](/data/ai-has-a-body/discovery-recovery.csv) · [Code and evidence](/data/ai-has-a-body/discovery.zip)
 
 ### Three levels of description
 
@@ -557,7 +593,7 @@ A release that improves test selection and one that improves interpretation occu
 
 The continuous task shows why the reference must track more than components. A reserve can preserve a past decision until a change in prices erases the relationship. The physical store survives while its usefulness as an address disappears. A release that adds memory may therefore help in one environment and be redundant in another.
 
-Across tasks, we can now distinguish three contributions a release might make. It can preserve an extra distinction, let another operation read that distinction, or change which fact gets saved before a deadline. A test that counts stored bits alone misses the last two. The continuous replay adds a fourth contribution. A system can change when it trusts a stored interpretation. Its benefit depends on how quickly experience reveals a change. We supplied the update rule here. Can a body discover one from the consequences of its own actions?
+Across tasks, we can now distinguish three contributions a release might make. It can preserve an extra distinction, let another operation read that distinction, or change which fact gets saved before a deadline. A test that counts stored bits alone misses the last two. The continuous replay adds a fourth contribution. A system can change when it trusts a stored interpretation. Its benefit depends on how quickly experience reveals a change. The discovery experiment separates the memory that governs the next movement from the history that keeps a rule in use. Two controllers with identical action tables and identical scores can differ in whether they recover. We supplied the program search. How much adaptive behavior remains when that machinery is removed?
 
 The repeated pattern is a decision with a past, an effect and a limited future. The distinction between structure and process matters at each step. A channel can exist without carrying a useful signal. A useful signal can arrive after a decision. Two anatomies can deliver the same action until a particular pathway fails.
 

@@ -6,6 +6,7 @@ const {chromium}=require('playwright-core'),assert=require('node:assert/strict')
  const page=await browser.newPage({viewport:{width,height:970}}),errors=[]
  page.on('pageerror',e=>{errors.push(e.message);console.log(e.message)})
  await page.goto(process.argv[2]+'/papers/ai-has-a-body/')
+ await page.getByText('Replay the supplied rule',{exact:true}).first().click()
  await page.waitForFunction(()=>document.querySelector('img[src$="adaptation.svg"]').naturalWidth>0)
  await page.locator('img[src$="adaptation.svg"]').first().scrollIntoViewIfNeeded()
  await page.screenshot({path:'../rt-reader'+width+'.jpg'})
