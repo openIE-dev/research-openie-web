@@ -6,6 +6,9 @@ const hrefOf = (p: string) => (p.startsWith('http') || p.startsWith('/')) ? p : 
 const labelOf = (p: string) => p.replace(/^https:\/\/github\.com\//, '');
 const groups = [
   { id: 'ai-has-a-body', aliases: [], title: 'AI Has A Body', paper: '/papers/ai-has-a-body/', rows: [
+    ['What holds an AI body together?', '/living/ai-has-a-body/emergent-anatomy/', 'Anatomy and physiology from 184 cases with the original system labels removed.'],
+    ['Emergent anatomy · Case register', '/data/ai-has-a-body/emergent-anatomy.csv', 'The 184 transformations, action words, nearest matches and proposed checks.'],
+    ['Emergent anatomy · Data and analysis', '/data/ai-has-a-body/emergent-anatomy.zip', 'Inputs, code, vectors, sensitivity results and seven A3 plates.'],
     ['Global capability atlas · 184 cases', '/living/ai-has-a-body/global-capability-atlas/', 'Search the inputs and outputs of 23 families of AI capabilities.'],
     ['Global capability atlas · Case table', '/data/ai-has-a-body/global-capability-atlas.csv', 'All 184 entries with sources and proposed roles.'],
     ['Global capability atlas · Study kit', '/data/ai-has-a-body/global-capability-atlas.zip', 'Atlas, data and supporting materials.'],
