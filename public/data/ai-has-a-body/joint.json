@@ -1,0 +1,664 @@
+{
+ "hist": [
+  [
+   18,
+   96
+  ],
+  [
+   19,
+   160
+  ],
+  [
+   20,
+   896
+  ],
+  [
+   21,
+   1600
+  ],
+  [
+   22,
+   3008
+  ],
+  [
+   23,
+   2816
+  ],
+  [
+   24,
+   2144
+  ],
+  [
+   25,
+   1184
+  ],
+  [
+   26,
+   1152
+  ],
+  [
+   27,
+   768
+  ]
+ ],
+ "pins": 18,
+ "optimal": 96,
+ "graphs": [
+  {
+   "wires": [
+    "FN",
+    "FU",
+    "Fa",
+    "Fb",
+    "HJ",
+    "HN",
+    "Ha",
+    "LU",
+    "La",
+    "Lb",
+    "RU",
+    "Ra",
+    "Rb",
+    "XV",
+    "aJ",
+    "aU",
+    "ab",
+    "bV"
+   ],
+   "count": 32
+  },
+  {
+   "wires": [
+    "FN",
+    "FU",
+    "Fa",
+    "HJ",
+    "HN",
+    "Ha",
+    "LU",
+    "La",
+    "Lb",
+    "RU",
+    "Ra",
+    "Rb",
+    "XV",
+    "aJ",
+    "aU",
+    "aV",
+    "ab",
+    "bV"
+   ],
+   "count": 32
+  },
+  {
+   "wires": [
+    "FN",
+    "FU",
+    "Fa",
+    "HJ",
+    "HN",
+    "Hb",
+    "LU",
+    "La",
+    "Lb",
+    "RU",
+    "Ra",
+    "Rb",
+    "XV",
+    "aU",
+    "aV",
+    "aa",
+    "bJ",
+    "bV"
+   ],
+   "count": 32
+  }
+ ],
+ "sites": "NUJVabHX",
+ "results": {
+  "H1": [
+   {
+    "cost": 16,
+    "solutions": [
+     [
+      "N U J V a b H X",
+      2
+     ]
+    ]
+   },
+   {
+    "cost": 8,
+    "solutions": [
+     [
+      "NH Ua Jb VX",
+      2
+     ]
+    ]
+   },
+   {
+    "cost": 5,
+    "solutions": [
+     [
+      "NJH Uab VX",
+      0
+     ]
+    ]
+   },
+   {
+    "cost": 4,
+    "solutions": [
+     [
+      "NJbH UVaX",
+      2
+     ]
+    ]
+   },
+   {
+    "cost": 3,
+    "solutions": [
+     [
+      "NJH UVabX",
+      0
+     ],
+     [
+      "NJH UVabX",
+      1
+     ],
+     [
+      "NJH UVabX",
+      2
+     ]
+    ]
+   },
+   {
+    "cost": 2,
+    "solutions": [
+     [
+      "NUJabH VX",
+      0
+     ]
+    ]
+   },
+   {
+    "cost": 2,
+    "solutions": [
+     [
+      "NUJVabH X",
+      0
+     ],
+     [
+      "NUJabHX V",
+      0
+     ],
+     [
+      "NUJabH VX",
+      0
+     ],
+     [
+      "NUVabHX J",
+      0
+     ],
+     [
+      "NUJVabH X",
+      1
+     ],
+     [
+      "NUVabHX J",
+      1
+     ],
+     [
+      "NUJVabH X",
+      2
+     ],
+     [
+      "NUVabHX J",
+      2
+     ]
+    ]
+   },
+   {
+    "cost": 0,
+    "solutions": [
+     [
+      "NUJVabHX",
+      0
+     ],
+     [
+      "NUJVabHX",
+      1
+     ],
+     [
+      "NUJVabHX",
+      2
+     ]
+    ]
+   }
+  ],
+  "H0": [
+   {
+    "cost": 10,
+    "solutions": [
+     [
+      "N U J V a b H X",
+      0
+     ],
+     [
+      "N U J V a b H X",
+      2
+     ]
+    ]
+   },
+   {
+    "cost": 5,
+    "solutions": [
+     [
+      "NH UX Ja Vb",
+      0
+     ],
+     [
+      "NH Ua Jb VX",
+      2
+     ],
+     [
+      "NH UX Jb Va",
+      2
+     ]
+    ]
+   },
+   {
+    "cost": 4,
+    "solutions": [
+     [
+      "NJH UVX ab",
+      0
+     ],
+     [
+      "NJH Uab VX",
+      0
+     ],
+     [
+      "NJH UaX Vb",
+      0
+     ],
+     [
+      "NJH Ua VbX",
+      0
+     ],
+     [
+      "NJH UX Vab",
+      0
+     ],
+     [
+      "NH UJa VbX",
+      0
+     ],
+     [
+      "NH UVX Jab",
+      0
+     ],
+     [
+      "NJH UX Vab",
+      1
+     ],
+     [
+      "NJH UaX Vb",
+      2
+     ],
+     [
+      "NJH Ua VbX",
+      2
+     ],
+     [
+      "NJH UX Vab",
+      2
+     ],
+     [
+      "NH UaX JVb",
+      2
+     ]
+    ]
+   },
+   {
+    "cost": 1,
+    "solutions": [
+     [
+      "NJbH UVaX",
+      2
+     ]
+    ]
+   },
+   {
+    "cost": 1,
+    "solutions": [
+     [
+      "NJbH UVaX",
+      2
+     ]
+    ]
+   },
+   {
+    "cost": 1,
+    "solutions": [
+     [
+      "NJbH UVaX",
+      2
+     ]
+    ]
+   },
+   {
+    "cost": 1,
+    "solutions": [
+     [
+      "NJbH UVaX",
+      2
+     ]
+    ]
+   },
+   {
+    "cost": 0,
+    "solutions": [
+     [
+      "NUJVabHX",
+      0
+     ],
+     [
+      "NUJVabHX",
+      1
+     ],
+     [
+      "NUJVabHX",
+      2
+     ]
+    ]
+   }
+  ],
+  "S1": [
+   {
+    "cost": 15,
+    "solutions": [
+     [
+      "N U J V a b H X",
+      2
+     ]
+    ]
+   },
+   {
+    "cost": 7,
+    "solutions": [
+     [
+      "NH Ua Jb VX",
+      2
+     ]
+    ]
+   },
+   {
+    "cost": 5,
+    "solutions": [
+     [
+      "NJH Uab VX",
+      0
+     ]
+    ]
+   },
+   {
+    "cost": 4,
+    "solutions": [
+     [
+      "NVHX UJab",
+      0
+     ],
+     [
+      "NH UJab VX",
+      0
+     ],
+     [
+      "NJbH UVaX",
+      2
+     ]
+    ]
+   },
+   {
+    "cost": 3,
+    "solutions": [
+     [
+      "NUJab VHX",
+      0
+     ],
+     [
+      "NUJab VX H",
+      0
+     ],
+     [
+      "NJH UVabX",
+      0
+     ],
+     [
+      "NJH UVabX",
+      1
+     ],
+     [
+      "NJH UVabX",
+      2
+     ]
+    ]
+   },
+   {
+    "cost": 2,
+    "solutions": [
+     [
+      "NUJabH VX",
+      0
+     ],
+     [
+      "NH UJVabX",
+      0
+     ],
+     [
+      "NH UJVabX",
+      1
+     ],
+     [
+      "NH UJVabX",
+      2
+     ]
+    ]
+   },
+   {
+    "cost": 1,
+    "solutions": [
+     [
+      "NUJVabX H",
+      0
+     ],
+     [
+      "NUJVabX H",
+      1
+     ],
+     [
+      "NUJVabX H",
+      2
+     ]
+    ]
+   },
+   {
+    "cost": 0,
+    "solutions": [
+     [
+      "NUJVabHX",
+      0
+     ],
+     [
+      "NUJVabHX",
+      1
+     ],
+     [
+      "NUJVabHX",
+      2
+     ]
+    ]
+   }
+  ],
+  "S0": [
+   {
+    "cost": 7,
+    "solutions": [
+     [
+      "N U J V a b H X",
+      0
+     ],
+     [
+      "N U J V a b H X",
+      2
+     ]
+    ]
+   },
+   {
+    "cost": 3,
+    "solutions": [
+     [
+      "NH UX Ja Vb",
+      0
+     ],
+     [
+      "NH Ua Jb VX",
+      2
+     ],
+     [
+      "NH UX Jb Va",
+      2
+     ]
+    ]
+   },
+   {
+    "cost": 2,
+    "solutions": [
+     [
+      "NH UJa VbX",
+      0
+     ],
+     [
+      "NH UVX Jab",
+      0
+     ],
+     [
+      "NH UaX JVb",
+      2
+     ]
+    ]
+   },
+   {
+    "cost": 1,
+    "solutions": [
+     [
+      "NJbH UVaX",
+      2
+     ],
+     [
+      "NH UVaX Jb",
+      2
+     ]
+    ]
+   },
+   {
+    "cost": 1,
+    "solutions": [
+     [
+      "NJH UVabX",
+      0
+     ],
+     [
+      "NH UVabX J",
+      0
+     ],
+     [
+      "NJH UVabX",
+      1
+     ],
+     [
+      "NH UVabX J",
+      1
+     ],
+     [
+      "NJbH UVaX",
+      2
+     ],
+     [
+      "NJH UVabX",
+      2
+     ],
+     [
+      "NH UVabX J",
+      2
+     ],
+     [
+      "NH UVaX Jb",
+      2
+     ]
+    ]
+   },
+   {
+    "cost": 0,
+    "solutions": [
+     [
+      "NH UJVabX",
+      0
+     ],
+     [
+      "NH UJVabX",
+      1
+     ],
+     [
+      "NH UJVabX",
+      2
+     ]
+    ]
+   },
+   {
+    "cost": 0,
+    "solutions": [
+     [
+      "NH UJVabX",
+      0
+     ],
+     [
+      "NH UJVabX",
+      1
+     ],
+     [
+      "NH UJVabX",
+      2
+     ]
+    ]
+   },
+   {
+    "cost": 0,
+    "solutions": [
+     [
+      "NUJVabHX",
+      0
+     ],
+     [
+      "NH UJVabX",
+      0
+     ],
+     [
+      "NUJVabHX",
+      1
+     ],
+     [
+      "NH UJVabX",
+      1
+     ],
+     [
+      "NUJVabHX",
+      2
+     ],
+     [
+      "NH UJVabX",
+      2
+     ]
+    ]
+   }
+  ]
+ }
+}

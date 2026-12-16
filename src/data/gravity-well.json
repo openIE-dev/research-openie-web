@@ -51,16 +51,16 @@
       "evidenceClass": "reported_j",
       "evidenceBadge": "Exact finite searches · comparative evidence · earlier process counters",
       "tutorialUrl": "/ai-constellation/",
-      "plainTitle": "How many ways can a body correct one movement?",
-      "oneLineHook": "Three bodies move exactly alike. One remembers its goal. One copies its first move. One measures what pushed it off course.",
-      "everydayAnalogy": "Hold your place on a moving walkway. You can watch a floor mark, remember where you meant to stand, or measure how fast the walkway moves.",
+      "plainTitle": "When can a reserve remember a decision?",
+      "oneLineHook": "A body must correct its last movement while starting the next. The balance left after one action can tell it which request it served and where to send the correction.",
+      "everydayAnalogy": "Suppose you buy one of two tickets with exact change available. If the prices differ and you know the starting amount, counting what remains tells you which ticket you bought.",
       "abt": {
-        "and": "We can see the body reach the right place.",
-        "but": "That outcome alone cannot tell us which signal made the correction possible.",
-        "therefore": "Remove a path, allow a new strategy and check every possible disturbance."
+        "and": "Two requests arrive together. Serve one now and remember the other.",
+        "but": "Resource levels reveal what was spent. If prices can swap, that may leave the identity of the first request uncertain.",
+        "therefore": "Change the price rule and test how much information the body must retain."
       },
-      "keyNumberPlain": "Of 32 wiring patterns, 11 always succeed at the two-unit limit. Three use only indispensable paths.",
-      "plainFalsifier": "One more minimal solution under the same rules would overturn the count. Changing the available signals defines a new problem."
+      "keyNumberPlain": "93 of 1,536 settings can keep going for every allowed sequence. In the illustrated circuit, changing which request costs more raises the memory requirement from two bits to three when the new prices disappear.",
+      "plainFalsifier": "A two-bit controller that handles every price swap without seeing the assignment again would overturn the memory bound for this circuit."
     },
     "from-ephemeral-inference-to-compiled-agency": {
       "id": "from-ephemeral-inference-to-compiled-agency",

@@ -2,7 +2,7 @@
 title: "AI Has A Body"
 deck: "What must an intelligent body sense, retain and control?"
 id: ai-has-a-body
-status: "Research study · reference body 0.3 · 16 December 2026"
+status: "Research study · reference body 0.4 · 16 December 2026"
 author: "David Charlot, Open Interface Engineering"
 figures: "/ai-constellation/"
 pdf: "/pdfs/ai-has-a-body.pdf"
@@ -11,15 +11,17 @@ board_metered: false
 
 # AI Has A Body
 
-*Reference body 0.3 · First published 15 December 2026 · Updated 16 December 2026*
+*Reference body 0.4 · First published 15 December 2026 · Updated 16 December 2026*
 
-[Explore AI Constellation](/ai-constellation/) · [Cut a pathway](/ai-constellation/#paths) · [21 A3 plates](/data/ai-has-a-body/empty.pdf) · [Data, code and sources](/data/ai-has-a-body/empty.zip)
+[Explore AI Constellation](/ai-constellation/) · [Run the body](/ai-constellation/joint/) · [Cut a pathway](/ai-constellation/#paths) · [21 A3 plates](/data/ai-has-a-body/empty.pdf) · [Data, code and sources](/data/ai-has-a-body/empty.zip)
 
 ## Abstract
 
 Which part of an intelligent body does a new AI release improve? To measure its contribution, we need a reference that can expose missing functions even when nobody has built them. We start from a task, a boundary and a deadline. We remove pathways and search for every remaining way to meet the obligation.
 
 In a two-move correction problem we found **three minimal ways to produce the same behavior**. One retained a target, one copied a command and one sensed the disturbance directly. Across 65,536 binary response rules, changing observation order alone let 1,848 additional rules fit within one stored bit. These are exact results in finite models. The anatomy depends on the task and on which exchanges the environment permits.
+
+When seven obligations overlap, a single structure can do two jobs. In our continuous task the reserve both funds movement and records which lane moved first. Changing which lane costs more breaks that second function. We derive the memory requirement, test interventions and ask which operations are economical to place together.
 
 Our earlier software experiments and comparative observations supply independent questions for the reference. The original eight-system proposal and the register of 184 capabilities remain historical evidence. Neither supplied the parts or labels for this derivation. We have left the reference unpopulated.
 
@@ -108,6 +110,43 @@ A slime mold can retain a nutrient encounter in the [geometry of its transport n
 
 For continued operation, track whether the current action leaves another feasible action tomorrow. A catchment water balance illustrates why prediction and replenishment are different. For two identical deterministic users of a common store, identical observations cannot select opposite actions when exactly one withdrawal is required. Priority, differentiated roles or an allocator can break the symmetry. The [viability and allocation examples](/ai-constellation/#ecology) make these assumptions explicit.
 
+
+### Can all seven functions operate together?
+
+The first test ends after a correction. Now the body must make its next decision while completing the last one. At the first tick of each pair, two requests arrive with separate targets of +1 or −1. The targets then disappear. Launch one movement per tick and serve each lane once per pair. Every launch is shifted by +1 or −1 before the next tick. Correct it then, at the right address, even across the pair boundary.
+
+This puts seven demands on the same trajectory. Distinguish two cues, retain the waiting target, select an admissible response, move, sense the result, keep enough reserve for another action and allocate a shared resource. We supply the clock and distinguish the two lanes by price. The seven demands can overlap in one structure.
+
+**A reserve can carry a record.** Launch and correction each have magnitude at most one. To tolerate either shift, launch toward the target and undo the shift at the next tick. Together these actions cost two abstract units, plus one if the new lane is R. Supply arrives before spending. The bank holds at most one unit and starts full. Either row below may occur next.
+
+| Supply over two ticks | Required order | Bank before, between and after |
+| --- | --- | --- |
+| 1 then 4 | L then R | 1 → 0 → 1 |
+| 3 then 2 | R then L | 1 → 1 → 1 |
+
+On the second row, starting with L would spill a unit. R then empties the bank. A subsequent receipt of one could fund neither lane. The sustainable choice therefore makes the intermediate balance a record of the first address. A second unit of storage instead permits a fixed L-first schedule.
+
+[Step through the physiology](/ai-constellation/joint/#cycle) · [Inspect all 1,536 settings](/data/ai-has-a-body/viability.csv)
+
+### Which operations belong together?
+
+![The reserve groups with both lane addresses, two memory bits with launch, and a position flag with correction.](/data/ai-has-a-body/joint.svg)
+
+*One minimum-cost grouping for a limit of three sites per group. The first receipt reaches two groups. Four internal dependencies cross their boundaries.*
+
+We varied storage capacity, controller memory and access to seven observations. **93 of 1,536 settings** sustain every permitted continuation. We checked all 2,112 reachable transitions of 36 minimum-memory controllers. A second calculation eliminated balances with no guaranteed continuation and counted histories requiring different actions under the same observation.
+
+For the illustrated case, the controller reads both goals, the first receipt, the reserve and whether the returned position is zero. Across 13,824 two-bit encodings, 96 need only 18 input connections. These give three wiring graphs after exchanging register names. We examined all 4,140 partitions of each graph. Each crossing dependency and each extra group receiving the same external cue cost one.
+
+At most three sites per group forces at least three groups. What the search determines is their membership. **Reserve and routing** share the bank and both lane addresses. **Retention and launch** share the two bits and the new movement sign. **Return and correction** share a position flag and the corrective movement. Across limits of two through seven sites, every optimum in the primary case keeps the grant with the bank. With no size constraint, a single group suffices. Reading the second receipt instead permits an isolated bank at limit seven.
+
+### When does that anatomy change?
+
+Reverse only the balance reading on the second tick. All 16 tested cases redirect both commands, leaving the correction sign unchanged. Now vary which lane costs more. The balance still records the price paid, but either lane could have paid it. If the price assignment disappears, minimum private memory rises from two bits to three. Restoring the assignment brings it back to two.
+
+The [protocol](/data/ai-has-a-body/joint-protocol.md) was fixed locally before the primary search. The price change, read reversals and broader cost comparison were exploratory. These results apply to the specified parallel circuit, reliable signals and abstract costs. Whether its groupings transfer to other tasks remains open.
+
+[Change the boundaries](/ai-constellation/joint/#groups) · [Six A3 plates](/data/ai-has-a-body/joint.pdf) · [Reproduce the continuous task](/data/ai-has-a-body/joint.zip)
 
 ### Three levels of description
 
@@ -465,6 +504,8 @@ A release that improves test selection and one that improves interpretation occu
 [Experiment 05 intervention records](/data/ai-has-a-body/causes.json) · [Experiment 06 boundary audit](/data/ai-has-a-body/boundary.csv) · [Protocols and offline replays](/data/ai-has-a-body/reference-body.zip)
 
 ## 8. What anatomy and physiology emerge?
+
+The continuous task shows why the reference must track more than components. A reserve can preserve a past decision until a change in prices erases the relationship. The physical store survives while its usefulness as an address disappears. A release that adds memory may therefore help in one environment and be redundant in another.
 
 The repeated pattern is a decision with a past, an effect and a limited future. The distinction between structure and process matters at each step. A channel can exist without carrying a useful signal. A useful signal can arrive after a decision. Two anatomies can deliver the same action until a particular pathway fails.
 
