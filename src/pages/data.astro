@@ -6,6 +6,9 @@ const hrefOf = (p: string) => (p.startsWith('http') || p.startsWith('/')) ? p : 
 const labelOf = (p: string) => p.replace(/^https:\/\/github\.com\//, '');
 const groups = [
   { id: 'ai-has-a-body', aliases: [], title: 'AI Has A Body', paper: '/papers/ai-has-a-body/', rows: [
+    ['Comparative anatomy · Where does a capability live?', '/living/ai-has-a-body/comparative-anatomy/', 'Nine living cases, nine AI systems and two software interventions.'],
+    ['Comparative anatomy · Case table', '/data/ai-has-a-body/comparative-anatomy.csv', 'Parts, connections, evidence, interpretations and sources for all 18 cases.'],
+    ['Comparative anatomy · Evidence kit', '/data/ai-has-a-body/comparative-anatomy.zip', 'A3 plates, observations, protocol and scripts for the Qwen and openpi tests.'],
     ['Experiment 04 · When a test goes blind', '/data/ai-has-a-body/experiment-04.zip', 'Protocol, 1,700 primary histories, 340 clock controls, source and reproducible verification.'],
     ['Experiment 04 · Interactive replay', '/living/ai-has-a-body/experiment-04/', 'Follow conflicts, replacement attempts and false alarms across six conditions.'],
     ['Experiment 03 · Can an agent invent its own test?', '/data/ai-has-a-body/experiment-03.zip', '24 language-model conversations, 100 searches, frozen programs, replay and an independent scoring implementation.'],

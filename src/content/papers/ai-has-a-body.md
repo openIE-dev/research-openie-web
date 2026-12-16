@@ -13,7 +13,7 @@ board_metered: false
 
 *Open research study · Reference anatomy v0.1*
 
-[Experiment 04 · When a test goes blind](/living/ai-has-a-body/experiment-04/) · [Experiment 03 · Inventing a test](/living/ai-has-a-body/experiment-03/) · [Explore the virtual body](/living/ai-has-a-body/body/) · [Comparative atlas](/living/ai-has-a-body/atlas/) · [14 A3 plates](/data/ai-has-a-body/atlas.pdf) · [Experiment 02 kit](/data/ai-has-a-body/experiment-02.zip)
+[Comparative anatomy · Where does a capability live?](/living/ai-has-a-body/comparative-anatomy/) · [Experiment 04 · When a test goes blind](/living/ai-has-a-body/experiment-04/) · [Experiment 03 · Inventing a test](/living/ai-has-a-body/experiment-03/) · [Explore the virtual body](/living/ai-has-a-body/body/) · [Comparative atlas](/living/ai-has-a-body/atlas/) · [14 A3 plates](/data/ai-has-a-body/atlas.pdf) · [Experiment 02 kit](/data/ai-has-a-body/experiment-02.zip)
 
 [Founding manuscript](/data/ai-has-a-body/founding-draft.md) · [Interactive experiment](/living/ai-has-a-body/) · [Study kit with source and records](/data/ai-has-a-body/study-kit.zip)
 
@@ -41,7 +41,7 @@ The Foundational Model of Anatomy supplies a methodological precedent for separa
 
 ## 3. The Reference Body
 
-The reference body comprises eight organ systems. Each has defined functions and explicit interface contracts. Each contract suggests a test that an implementation can pass or fail.
+The proposed reference body groups functions into eight systems. Whether these correspond to distinct anatomical units is an open question. Each has defined functions and explicit interface contracts. Each contract suggests a test that an implementation can pass or fail.
 
 ### Comparative anatomy and physiology
 
@@ -56,6 +56,14 @@ The functional parallel suggests a method. Identify the structure, change one co
 [![Eight proposed interfaces for memory, sensing, action, control, energy, routing, review and regulation](/data/ai-has-a-body/map.png)](/data/ai-has-a-body/map.png)
 
 *Figure 2. A request and its feedback paths. The [virtual body](/living/ai-has-a-body/body/) gives the interfaces a spatial form. A humanoid shape is one possible implementation.*
+
+### Where does a capability live?
+
+We revisited the proposed grouping with nine living cases and nine AI systems. We traced parts, connections and the lifetime of each change before comparing the results with the eight headings. A single structure can perform several functions. A single function can also span several individuals.
+
+Two observations in software show why the boundary matters. A Qwen3-8B service accepted or rejected the same 7,000-token request as we changed how much context the server allocated to each slot. In the openpi client, three more action values remained available after we disabled a test policy. Resetting the buffer removed them. These observations locate a capacity limit and a stored plan. Neither establishes that the agent knows where its own boundary lies.
+
+[Read the nine comparative plates](/living/ai-has-a-body/comparative-anatomy/) · [A3 PDF](/data/ai-has-a-body/comparative-anatomy.pdf) · [Case table](/data/ai-has-a-body/comparative-anatomy.csv) · [Evidence and code](/data/ai-has-a-body/comparative-anatomy.zip)
 
 ### 3.1 Organ Systems
 
