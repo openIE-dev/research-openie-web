@@ -1,0 +1,7 @@
+version,mode,visible,mae,within10,within20,within40,wrong,clean,missing,travel
+YOLOv8n,keep,92,5.7,54,54,54,108,0,0,19650
+YOLOv8n,clear,92,5.7,49,54,54,0,54,0,15710
+YOLO11n,keep,92,6.09,54,54,54,108,0,0,19650
+YOLO11n,clear,92,6.09,54,54,54,0,54,0,15750
+YOLO26n,keep,92,5.9,54,54,54,108,0,0,19440
+YOLO26n,clear,92,5.9,54,54,54,0,54,0,15640

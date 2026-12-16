@@ -288,6 +288,24 @@ export function getRceSpecChapters() {
 
 export const LIVING_INSTRUMENTS = [
   {
+    id: 'ai-constellation',
+    title: 'AI Has A Body · AI Constellation',
+    path: '/ai-constellation/',
+    url: BASE + '/ai-constellation/',
+    paper_id: 'ai-has-a-body',
+    controls: ['case', 'family', 'evidence', 'body plan', 'goal'],
+    description: 'Map releases to a reference body and measure their contribution.',
+  },
+  {
+    id: 'ai-body-camera',
+    title: 'AI Has A Body · When a command changes',
+    path: '/living/ai-has-a-body/connections/',
+    url: BASE + '/living/ai-has-a-body/connections/',
+    paper_id: 'ai-has-a-body',
+    controls: ['target', 'queue', 'feedback'],
+    description: 'Trace the first virtual camera experiment.',
+  },
+  {
     id: 'ai-body-experiment-04',
     title: 'AI Has A Body · When a test goes blind',
     path: '/living/ai-has-a-body/experiment-04/',

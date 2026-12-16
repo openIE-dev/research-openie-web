@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Constellation · AI Has A Body · OpenIE</title>
+<meta name="description" content="Trace 184 capabilities through a reference AI body. Inspect signals, explore open interfaces and measure what a release changes for a whole task.">
+<link rel="stylesheet" href="/ai-constellation/body.css"></head><body>
+<main id="ac">
+<nav><a href="/papers/ai-has-a-body/">← AI Has A Body</a><span>Reference body &nbsp; 0.2 &nbsp; / &nbsp; 16 Dec 2026</span></nav>
+<div class="mast"><h1>AI Constellation</h1><div id="tabs"><a id="map" href="#map">Body map</a><a id="plan" href="#plan">Build a body</a><a id="compare" href="#compare">Compare releases</a><a id="limits" href="#limits">First principles</a></div></div>
+<div id="loading" role="status">Reading the capability register…</div>
+<section id="mapView" hidden>
+<p class="lead">Each star is a capability. Follow its output to the next part of the body.</p>
+<div id="counts"></div>
+<div class="layout"><div>
+<div class="tools"><input id="search" aria-label="Search cases, functions and outputs" placeholder="Search cases…" type="search"><select id="family" aria-label="Capability family"><option value="">Families</option></select><button id="reset">Reset</button></div>
+<div class="chart"><svg id="sky" viewBox="0 0 900 638" role="group" aria-label="Capabilities by family and strength of evidence"></svg><div id="tip" hidden></div></div>
+<div class="under"><span id="matched" aria-live="polite"></span><button id="gaps" aria-pressed="false">Show 10 families without an outgoing test →</button></div>
+<div id="list"></div>
+</div>
+<aside><div id="inspect"></div><div class="pager"><button id="prev" aria-label="Previous case">←</button><select id="cases" aria-label="Matching cases"></select><button id="next" aria-label="Next case">→</button></div></aside></div>
+<details><summary>How to read the evidence</summary>
+<p>The sample covers 184 capabilities in 23 families, with one proposed use per case and a second for YOLO. Each star takes the color of its strongest recorded outgoing evidence under the current filter. Lines connect recorded pairs. Two documented joins share a consumer. The other internal pairs have a direction, shown in the inspector. An open circle means the selected endpoint lies outside the sample.</p>
+<p>Four links ran together in one camera loop. For 22 other links, varying input changed a downstream number in a small fixture. Some use representative implementations or synthetic inputs. Select a star to see exactly what ran. Four relationships come from documentation. The remaining internal links are hypotheses. A missing route is a question about this sample. Counts say nothing about market share, general utility or the quality of a release.</p>
+<a href="/data/ai-has-a-body/register.csv">Download 185 records ↓</a> · <a href="/living/ai-has-a-body/connections/">Replay the original loop →</a></details>
+</section>
+<section id="planView" hidden><h2>What does the body need to do?</h2><p>Choose an outcome. Inspect the interfaces it requires and pick candidates for each role. Save your configuration with its open questions.</p><div id="plans"></div><div id="custom" hidden></div><div id="builder"></div></section>
+<section id="compareView" hidden><h2>Does a better eye guide a better movement?</h2><p>One photograph, two spoken targets and 54 matched scenarios per configuration. Score the recorded runs against your own requirement.</p>
+<div class="tools"><label>Final tolerance <select id="radius"><option>10</option><option selected>20</option><option>40</option></select> px</label><label><input type="checkbox" id="clean" checked> Require zero wrong-way moves</label><button id="save">Export scores ↓</button></div><div id="score"></div><div id="trace"></div>
+<details><summary>Protocol and limits</summary><p>Each run starts at one of three positions with one of two targets. The target changes at tick 1, 2 or 3. Four ticks later, the view shifts by −80, 0 or +80 px. Clear discards the remaining four-step plan at the switch. Keep lets it finish. The last observation is at tick 15. A wrong-way command moves away from the reference after the switch when the absolute error exceeds 20 px. That definition stays fixed as you change the endpoint tolerance.</p>
+<p>Local error is mean absolute horizontal distance to two hand-set reference points across 46 common views. Travel sums absolute pan commands across 54 runs. Energy, hardware motion, identity tracking across scenes and live speech latency remain unmeasured. These are deterministic replays on one image. No inference runs in your browser.</p><a href="/ai-constellation/swap.json">324 traces ↓</a> · <a href="/living/ai-has-a-body/connections/">Earlier camera experiment →</a></details></section>
+<section id="limitsView" hidden><h2>What sets the limits of a body?</h2><p>Start with a task, a boundary and a time horizon. Each principle below suggests a constraint, an observation and a way to find out what is missing.</p>
+<div class="trio"><div><b>01 / Physical limits</b>Which outcomes would the laws and assumptions allow?</div><div><b>02 / Feasible assemblies</b>Which parts can actually operate together under those constraints?</div><div><b>03 / Measured body</b>What did this precise configuration achieve in this environment?</div></div><div id="principles"></div></section>
+<footer><a href="/papers/ai-has-a-body/">Read the study</a><a href="/data/ai-has-a-body/reference-body.zip">Data &amp; code ↓</a><a href="/living/ai-has-a-body/body/">Virtual body</a><a href="/constellation/">Language constellation ↗</a><a href="/hardware-constellation/">Hardware constellation ↗</a></footer>
+</main><script src="/ai-constellation/body.js" defer></script></body></html>

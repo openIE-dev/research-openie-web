@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="476" viewBox="0 0 1080 476" role="img" aria-label="A spoken revision clears buffered commands. Visual feedback corrects camera position.">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="none" stroke="#70eed4"/></marker><marker id="b" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="none" stroke="#ffc475"/></marker></defs>
+<rect width="1080" height="476" fill="#06101f"/>
+<g font-family="Inter,Arial,sans-serif" font-size="27" text-anchor="middle" fill="#edfbff">
+<g fill="none" stroke="#70eed4" stroke-width="3" marker-end="url(#a)"><path d="M208 122H290Q320 122 320 152V190"/><path d="M205 322H290Q320 322 320 292V260"/><path d="M362 225H475"/><path d="M575 225H675"/><path d="M826 225H929"/><path d="M986 275V411H136V368"/></g>
+<path d="M136 86V48H753V170" fill="none" stroke="#ffc475" stroke-width="3" marker-end="url(#b)"/>
+<rect x="238" y="22" width="418" height="48" fill="#06101f"/><text x="447" y="56" fill="#ffc475">Goal change clears the queue</text>
+<g stroke="#70eed4" stroke-width="5" fill="none"><path d="M74 121h10l7 -13 8 24 10 -44 10 66 12 -51 9 32 9 -46 8 64 8 -45 9 22 7 -9h12"/>
+<path d="M77 319Q131 258 191 319Q131 380 77 319Z"/><circle cx="134" cy="319" r="18"/>
+<circle cx="320" cy="225" r="33"/><path d="M304 225H336M320 209V241M490 248L516 217L542 230L568 198M550 198H568V216"/>
+<path d="M944 202H1001V249H944Z M1001 216L1025 202V249L1001 235Z"/>
+</g>
+<g fill="#ffc475"><rect x="687" y="196" width="24" height="58"/><rect x="722" y="196" width="24" height="58" opacity=".75"/><rect x="757" y="196" width="24" height="58" opacity=".55"/><rect x="792" y="196" width="24" height="58" opacity=".35"/></g>
+<text x="134" y="196">Speech</text><text x="134" y="263">Vision</text><text x="320" y="360">Select</text><text x="530" y="360">Plan</text><text x="753" y="360">Queue</text><text x="916" y="360">Camera</text>
+<rect x="284" y="382" width="536" height="55" fill="#06101f"/><text x="552" y="421" fill="#70eed4">The next view reveals the error</text>
+</g></svg>

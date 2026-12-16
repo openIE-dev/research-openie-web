@@ -1,35 +1,35 @@
 ---
 title: "AI Has A Body"
-deck: "A Reference Anatomy and Physiology for Agentic Systems"
+deck: "Building a reference body to measure what each AI release contributes"
 id: ai-has-a-body
-status: "Research study · open topic · 15 December 2026"
+status: "Research study · reference body 0.2 · 16 December 2026"
 author: "David Charlot, Open Interface Engineering"
-figures: "/living/ai-has-a-body/"
+figures: "/ai-constellation/"
 pdf: "/pdfs/ai-has-a-body.pdf"
 board_metered: false
 ---
 
 # AI Has A Body
 
-*Open research study · Reference anatomy v0.1*
+*Reference body 0.2 · First published 15 December 2026 · Updated 16 December 2026*
 
-[What holds an AI body together?](/living/ai-has-a-body/emergent-anatomy/) · [Global capability atlas · 184 cases](/living/ai-has-a-body/global-capability-atlas/) · [Comparative anatomy · Where does a capability live?](/living/ai-has-a-body/comparative-anatomy/) · [Experiment 04 · When a test goes blind](/living/ai-has-a-body/experiment-04/) · [Experiment 03 · Inventing a test](/living/ai-has-a-body/experiment-03/) · [Explore the virtual body](/living/ai-has-a-body/body/) · [Comparative atlas](/living/ai-has-a-body/atlas/) · [14 A3 plates](/data/ai-has-a-body/atlas.pdf) · [Experiment 02 kit](/data/ai-has-a-body/experiment-02.zip)
-
-[Founding manuscript](/data/ai-has-a-body/founding-draft.md) · [Interactive experiment](/living/ai-has-a-body/) · [Study kit with source and records](/data/ai-has-a-body/study-kit.zip)
+[Explore AI Constellation](/ai-constellation/) · [Build a body for a task](/ai-constellation/#plan) · [Compare releases](/ai-constellation/#compare) · [Download this revision and its evidence](/data/ai-has-a-body/reference-body.zip)
 
 ## Abstract
 
-An agent can change its model, lose a tool, exhaust a budget or forget a commitment. What persists through those changes? We argue that AI lacks a canonical description of its own body. We propose eight organ systems with explicit interfaces for sensing, acting, control, energy metabolism, dataflow, persistent structure, boundary protection and regulation. Energy is an internal sense. An agent should be able to ask what an action will cost and what it will still be able to do afterward. A worked software example covers 37.5% of the proposed anatomy under an illustrative scoring rule. A separate pilot tests one prediction about shared resources. The completeness of the anatomy remains an open question.
+What part of an intelligent system does a new AI release improve? We are building a common reference body so that a voice, a movement policy, a memory service and an energy meter can be evaluated against the same user goal. Anatomy describes the parts and their connections. Physiology describes what passes through them over time, including how the consequences of an action reach the system again. We specify a task, assemble a path, replace a part and measure what changes for the whole.
 
-## 1. Introduction
+The first register contains 184 capabilities and 185 possible uses. Four connections operated together in a virtual camera. Another 22 produced a downstream response in separate interface exercises. When we substituted three detectors, all six detector and queue combinations reached the 20-pixel target in all 54 scenarios. Clearing commands left over from the previous goal removed 108 wrong-way moves per detector. A tighter endpoint changed which configurations met the goal. These results describe one assembly. The scope and structure of a general reference body remain open.
 
-Media has long supplied silhouettes of intelligent machines: Ultron’s self-replicating forms, Unicron’s planetary chassis, Galactus as an energy-consuming force, Jarvis as a persistent household intelligence. These are finished shapes. The teardown required for actual agency is more basic—an inventory of organs that must exist so a system can sense, act, metabolize energy, remember, maintain boundaries, and stay coherent across time.
+## 1. What does a release change?
 
-A model card describes a model. A tool registry lists possible actions. A robot specification may describe cameras, motors and power supply in detail. Yet an agent reading those documents still has to answer a practical question. If it uses a particular effector now, which other functions will still be available a moment later?
+Imagine asking a robot to put a cup on a shelf. Halfway there you change your mind. It says “I’ll leave it here” and keeps reaching. Its voice may have understood you. Its next four movements may already be waiting in a different component. To find out what to improve, we need to locate the last point where the new instruction can still alter the movement.
 
-We propose a canonical inventory of the agent itself. Software, physical robots and hybrids can each instantiate parts of it. An organ is defined here by its function and the information it exchanges. One device may realize several organs, and one organ may span several devices.
+A general model can participate in several functions. A single function can require several models, services, sensors and physical structures. A speech generator can improve intelligibility while the listener still hears an obsolete commitment. A vision-language-action model can produce a better trajectory while the actuator executes an earlier plan. A shared reference lets a builder trace both releases through the same task.
 
-## 2. Related Work
+We seek the broadest defensible account of what an AI body could do. A particular body only needs the abilities its purpose calls for. The common unit is a **change to a specified assembly with a measurable consequence**. This gives an end user a way to ask which missing observation, new component or changed connection would serve their goal.
+
+## 2. Related work
 
 The closest engineering precedent is [ITU-T F.748.66](https://www.itu.int/epublications/publication/itu-t-f-748-66-2025-12-requirements-and-framework-for-embodied-artificial-intelligence-systems). Section 7.1.3 includes energy, drive, perception, computing and execution units in the physical body. Our question is what information about those units must reach the agent itself, even when its only effectors are software calls.
 
@@ -39,9 +39,52 @@ The perspective on life-inspired interoception argues for sensing and regulating
 
 The Foundational Model of Anatomy supplies a methodological precedent for separating canonical structure, part–whole relations and individual variations. An exploratory Qwen body map concerns representations of human body parts. Whether a model can describe its own deployed organs is a separate empirical question.
 
-## 3. The Reference Body
+[Chatbot Arena](https://arxiv.org/abs/2403.04132) measures preferences between responses. A preference can serve as a local measure for a voice or dialogue component. Measuring the consequence for a downstream action requires naming the recipient, the timing and the rest of the assembly.
 
-The proposed reference body groups functions into eight systems. Whether these correspond to distinct anatomical units is an open question. Each has defined functions and explicit interface contracts. Each contract suggests a test that an implementation can pass or fail.
+## 3. Constructing the reference from first principles
+
+Choose the outcome, the environment, the time horizon and the resource limits before naming any organs. Then work backwards from the observable outcome. What action could produce it? What information would change that action? What structure carries that information, and how does the system discover whether it succeeded?
+
+### Three levels of description
+
+1. **Physical possibility.** For a specified boundary, define an outer set of outcomes consistent with the stated physical and informational constraints. For instance, an observation arriving after an irreversible action cannot alter that action. Many bounds are still unknown.
+2. **Joint feasibility.** Specify implementations that operate together with compatible units, timing, authority and resources. Two components that work separately may both require exclusive use of the same memory.
+3. **An individual body.** Freeze versions, weights, adapters, hardware, queue policy and initial conditions. Record what this instance did, with the environment and measurement boundary attached.
+
+For a common task and horizon we expect observed outcomes to lie inside the feasible set, which lies inside the physical outer bound. An apparent violation calls for checking the model, instrumentation or boundary. A catalog of releases alone cannot establish either frontier.
+
+### Anatomy is a graph with a boundary
+
+Write the body at time t as B(t) = (V, E, x, R). V contains independently identifiable parts, E contains directed connections and joins, x records internal state and R records available resources. A part can be a learned model, a queue, an energy source or a physical surface. A shared service can be inside the operating boundary and outside the ownership boundary. Record both.
+
+Every connection needs a producer, recipient, signal type, units, reference frame, validity interval, permission, cost boundary and response to missing or stale data. Adapters are parts too. If the path from an object box to a command requires a selector that knows which object the speaker meant, include that selector.
+
+### Physiology is the trajectory
+
+Let x(t+1) = F(x(t), o(t), u(t), d(t)) where o is an observation, u a released action and d a disturbance. The action also changes the environment from which the next observation is drawn. Record observation time, decision time, release time and measured effect separately. A plan can persist after its producer has stopped. A slow feedback path can improve the next decision while arriving too late to change the current one.
+
+Define future capacity over horizon h as the set of tasks that can still be completed within their deadlines and budgets after a chosen action. Two equally successful actions today can leave different sets tomorrow. A measurement of one obligation, such as transcript survival, samples this set.
+
+### Independent constraints on the same body
+
+| Principle | Quantity to record | Intervention or limit |
+| --- | --- | --- |
+| Information theory | Conditional mutual information I(X, Y given Z) = H(X given Z) − H(X given Y, Z), in bits with base-two logs | Estimate how much a signal Y reduces uncertainty about a task variable X given context Z. Hold out examples and mask Y. Measure task success separately. |
+| Physics and thermodynamics | Energy in joules E = ∫ P(t) dt over a named boundary | Include sensing, transport, computation, actuation, idle time and recovery. Check peak power and temperature as well as total energy. |
+| Feedback control | Error over time, delay, settling time, overshoot | Introduce a known displacement and withhold one feedback path. Check whether error returns within tolerance. |
+| Earth science | Change in stored water = total inflows − total outflows over a catchment and interval | Match precipitation, runoff, drainage, withdrawals and evapotranspiration in common units. Test a scheduling policy under a dry interval. |
+| Game theory | For participant i, largest payoff from changing only its policy minus current payoff | Specify available strategies and payoffs. Hold other policies fixed and test whether one user can gain by consuming a shared reserve. Measure joint task performance separately. |
+| Comparative physiology | Ability retained after a lesion or interruption | Disable the suspected path, observe compensation and restore it. Follow the same capacity across different structures and timescales. |
+
+These constraints apply together. An irrigation controller can improve a forecast, issue a schedule too late, exceed a pump budget or leave downstream users short of water. The [water allocation plan](/ai-constellation/#plan) exposes the unfilled need for a local reading. Its outcome remains unmeasured. The [first-principles view](/ai-constellation/#limits) pairs each question with a candidate part.
+
+### Measuring contribution
+
+For matched scenario i, compute ΔYᵢ = Yᵢ(candidate, body, environment) − Yᵢ(baseline, body, environment). Y is a vector of outcomes chosen before comparison. Retain goal completion, error, time, energy, resource use and remaining capacity in their native units. Record the sign that is desirable for each. If an adapter must change, attribute the result to the replacement bundle. Keep undocumented costs unknown.
+
+Repeat the swap under a second configuration. The difference between the two paired effects estimates an interaction on that scale. A component may matter only when another bottleneck is removed. Report scenario counts, differences, uncertainty and exclusions. Repeated deterministic views of one scene give a sensitivity analysis. Independent environments and repeated trials are needed for population estimates.
+
+## 4. Which structures recur?
 
 ### Comparative anatomy and physiology
 
@@ -77,9 +120,56 @@ We removed the family names, proposed roles and system labels from all 184 cases
 
 The client intervention in the comparative study suggests another way to look for anatomy. When the upstream policy went offline, the client still returned three commands. Clearing its queue removed all three. That tells us where the decision persisted and what could interrupt it.
 
-[Explore the follow-up study](/living/ai-has-a-body/emergent-anatomy/) · [Seven A3 plates](/data/ai-has-a-body/emergent-anatomy.pdf) · [Case register](/data/ai-has-a-body/emergent-anatomy.csv) · [Data and analysis](/data/ai-has-a-body/emergent-anatomy.zip)
+[Inspect the anatomy comparison](/living/ai-has-a-body/emergent-anatomy/) · [Seven A3 plates](/data/ai-has-a-body/emergent-anatomy.pdf) · [Case register](/data/ai-has-a-body/emergent-anatomy.csv) · [Data and analysis](/data/ai-has-a-body/emergent-anatomy.zip)
 
-### 3.1 Organ Systems
+## 5. Following the signal
+
+One reviewer selected a next use for each of the 184 cases and added a second documented use for YOLO. Of 185 records, 55 end outside this sample. Only three of the 130 internal records coincide with the 35 earlier mutual similarity pairs when direction is ignored. An adjacent function often consumes a different kind of signal than it produces. This small, deliberately selected graph cannot determine the prevalence of a function in the field.
+
+The initial register contained four exercised links, four documented relationships and 122 proposed connections. Two documented relationships bring streams together at a common receiver. We retain them as joins. We then built small fixtures for 22 of the proposals. All 22 recorded at least two distinct finite downstream readings. The other 100 remain proposed. Ten of 23 families have no outgoing exercise in this sample.
+
+| Example | What passed between parts | What remains open |
+| --- | --- | --- |
+| ResNet-18 → pgmpy | A peak class score changed a conditional probability | Calibration and decision quality |
+| pgmpy → fuzzy control | Changing a prior moved the control output from 0.362 to 0.638 | Stability under a live load |
+| TimesFM 2.5 → OR-Tools | Two synthetic demands produced plans of 8 and 44 slots | Real demand, service and capacity costs |
+| Policy decision → MCP Go SDK | Permission changed whether a counter received a request | Effects on an actual task |
+
+The fixtures include small representative implementations, generated data and selected model checkpoints. A changed number is evidence of signal transfer. Each exercise has its own setup. Chaining the rows would require matching their meanings, clocks and calibration. We make no estimate of overall compatibility from this selection.
+
+[Trace the current evidence](/ai-constellation/) · [Original and updated status for every record](/data/ai-has-a-body/register.csv) · [Original connection protocol and replay](/data/ai-has-a-body/connections.zip)
+
+### When the command changes
+
+A stored Whisper transcript chooses a target. A detector locates it. A selector converts the target position to a signed error. A fuzzy controller plans four steps. An openpi client releases them into a virtual camera that shifts the next view. The policy is a small custom controller. No trained robot policy or physical motor participates.
+
+In the first 216 runs we varied queue handling and visual feedback. With feedback and a cleared queue, all 36 displaced runs returned within 20 pixels. Holding the switch-time observation and relying on planned motion alone left all 36 outside that tolerance. The detector supplied both the observation and the score. The [interactive replay](/living/ai-has-a-body/connections/) retains that original scoring rule.
+
+The anatomy visible here includes a meeting point for speech and vision, a store of committed actions and a path for observing their effects. Stopping an old plan and correcting an unexpected displacement depend on different connections. Both connect to the same user goal.
+
+### Replace the eye, then change the queue
+
+We repeated 54 scenarios for each of three detector releases under two queue policies, giving 324 traces. The three starting positions, two target orders, three switch times and three displacements were identical. We fixed horizontal reference points by inspection before the swaps, at 405 px for the bus and 146 px for the person. These are approximate landmarks on one picture. They let us score every version against the same points independently of the returned boxes.
+
+We measured local mean absolute error for both landmarks in 46 common views. For the whole body we measured the last pre-command observation at tick 15. A wrong-way move here is a command from the switch onward opposite to the reference correction when the error exceeds 20 px. The earlier replay used a shorter window and its detector's own error. Keep the protocols separate.
+
+| Detector | Local error | Within 20 px, keep / clear | Within 10 px, keep / clear | Wrong moves, keep / clear |
+| --- | ---: | ---: | ---: | ---: |
+| YOLOv8n | 5.70 px | 54 / 54 | 54 / 49 | 108 / 0 |
+| YOLO11n | 6.09 px | 54 / 54 | 54 / 54 | 108 / 0 |
+| YOLO26n | 5.90 px | 54 / 54 | 54 / 54 | 108 / 0 |
+
+Each side of a pair covers 54 scenarios. With the queue cleared, substituting YOLO11n for YOLOv8n added five successes at 10 pixels. Keeping the queue gave a difference of zero. At 20 pixels, the substitution gave zero under either policy. The detector with the lowest mean local error therefore did not give the highest completion count under every requirement.
+
+Clearing the queue also reduced summed commanded travel for YOLO11n from 19,650 to 15,750 pixels. This records requested motion in a virtual view. We did not measure energy, real travel, live voice performance or generalization to new scenes. The five-case difference warrants repeating with new scenes, target identities and independently annotated landmarks.
+
+[Rescore the 324 traces](/ai-constellation/#compare) · [Six configurations](/data/ai-has-a-body/swap.csv) · [Individual traces and detector hashes](/ai-constellation/swap.json)
+
+## 6. An initial body plan under test
+
+Our [founding manuscript](/data/ai-has-a-body/founding-draft.md) proposed eight organ systems. We retain that design as one implementation hypothesis. A queue can belong to control by function and memory by structure. The connection register can describe that queue without assigning it a single organ. The following contracts show how an implementation could expose internal state for testing.
+
+### Eight candidate systems
 
 1. **Sensory System (Afferent + Interoceptive)**  
    External inlets (vision, audio, tool-result streams, environment probes) and interoception (energy/power/thermal meters, latency, resource state, proprioception of own capabilities).
@@ -105,7 +195,7 @@ The client intervention in the comparative study suggests another way to look fo
 8. **Homeostatic / Endocrine System**  
    Longer-timescale regulation of resource allocation, adaptation rates, and set-points.
 
-### 3.2 Interface Contracts (v0.1)
+### Candidate interface contracts
 
 **Sensory → Control**  
 `observe() → {external_streams, interoceptive_state, anomaly_flags, timestamp, energy_cost_of_observation}`  
@@ -136,9 +226,9 @@ High-risk actions require consultation before Motor execution. Reasons may inclu
 **Homeostatic**  
 `set_regulation(target_system, parameter, value)` for longer-timescale set-points. Receives cumulative load from Metabolic.
 
-We propose reporting compliance as a vector (0–1 per interface). As a provisional convention, full-body status requires Metabolic compliance ≥ 0.7 and a live self-ontology. The 0.7 threshold has yet to be calibrated.
+Record each interface separately with the test and its outcome. The original numerical cutoff has no empirical calibration and is retired.
 
-## 4. Physiology: The Metabolic / Energy System
+### Energy as an internal signal
 
 The metabolic organ is the interoceptive sense that closes the loop between action and internal state.
 
@@ -151,7 +241,7 @@ The metabolic organ is the interoceptive sense that closes the loop between acti
 
 A useful report names the source, scope, interval and uncertainty of each reading. Keep physical measurements (`measured_j`), counters (`reported_j`) and model estimates (`est_j`) separate. Missing readings stay unknown. A theoretical Landauer bound cannot substitute for an observed cost. An external dashboard alone leaves the control loop open. The test is whether the agent can use a reading to revise a proposed action, then compare the outcome with its forecast.
 
-## 5. Worked Example: Typical LLM + Tool-Calling Agent
+### Worked example of a language model with tools
 
 | Organ              | Present? | What exists                          | What is missing                                      |
 |--------------------|----------|--------------------------------------|------------------------------------------------------|
@@ -168,19 +258,11 @@ For this example, score a present organ as 1, partial as 0.5 and absent as 0. Si
 
 Here the implementation has no internal way to query its energy budget or predict what will remain after it acts. An operator may still be metering the server.
 
-## 6. Implications
+## 7. Can a body sense its own condition?
 
-Once the reference body exists, every implementation—software agent, physical robot, or hybrid—can be projected onto it and scored. Gaps become explicit design targets rather than invisible omissions. Physical chassis is treated as an optional effector instantiation of the same body plan, not the definition of the body.
+The first four experiments study two commitments competing for limited memory. The last two ask how an observer could tell what caused a change and which state belongs to the body. Across all six, we distinguish what a trace reveals from what the agent can infer.
 
-The reference is open by default. Closed components require explicit justification recorded in the self-ontology. This creates directional pressure: systems can be compared by compliance vector, and progress toward fuller embodiment becomes measurable.
-
-Media fantasies (Ultron-style self-building forms, persistent household intelligences, energy-consuming forces) become particular fillings-in or omissions of the same map rather than incommensurable products.
-
-## 7. Conclusion
-
-The missing body is a shared description of the agent as a whole. The proposed anatomy makes a demand of each implementation. It should be able to describe its organs, sense their condition and anticipate how using one affects the rest. The research question now is which of these distinctions survive comparison across software, physical and hybrid bodies.
-
-## Experiment 01 · What survives the next action?
+### Experiment 01 · What survives the next action?
 
 A meeting assistant owes two things, a summary now and an exact transcript later. Suppose ten lines wait in a twelve-slot queue. Writing four working records into that queue evicts lines 1 and 2. Moving the same four records to a separate queue preserves all ten. The summary is identical. A test that reads just the summary misses the loss.
 
@@ -202,11 +284,11 @@ The Darwin process counter failed to advance in 9 of 20 short windows. We retain
 
 [Replay the paired cases](/living/ai-has-a-body/) or [download the protocol, scripts, results and checksums](/data/ai-has-a-body/study-kit.zip). The protocol was fixed locally before execution. The longer counter run was a follow-up.
 
-## Experiment 02 · Can an agent discover a change in its own anatomy?
+### Experiment 02 · Can an agent discover a change in its own anatomy?
 
 The previous experiment supplied a description of the connection. This time the controller had to infer it. A first controller wrote disposable markers, issued a two-write summary and saved its conclusion as one byte. A fresh controller read that byte. Over the next six requests, the environment could silently move the working buffer once, in either direction, or leave it in place.
 
-### The informative intervention
+#### The informative intervention
 
 Place eleven numbered markers in a twelve-slot queue. If the two writes share that queue, marker 1 disappears. If they land elsewhere, all eleven survive. Only the marker sequence is visible to the controller. With ten markers the two writes fit, so neither outcome identifies the route. The controller knows the two possible arrangements and the eviction rule. It has a safe interval to clear the test records before live text arrives.
 
@@ -216,7 +298,7 @@ We crossed two capacities, two starting placements, nine demand offsets and seve
 
 *Figure 3. Active checking caught all 108 changes in each direction with zero false alarms. The [interactive figure](/living/ai-has-a-body/atlas/#results) switches between immediate detection and detection by the final request.*
 
-### Did feedback cause the revision?
+#### Did feedback cause the revision?
 
 Yes, in this controller. With the readback available, all 216 switches produced correct pre-action revisions. Their unchanged twins produced none. When we withheld only the readback, the same probes ran and the recorded marker sequences matched exactly, yet the controller detected zero switches. The exact-fit control also detected zero. The program was given the probe rule. It discovered a connection within a known pair of alternatives.
 
@@ -234,7 +316,7 @@ Yes, in this controller. With the readback available, all 216 switches produced 
 
 The selective policy carried the wrong belief on 302 requests and still predicted every batch survival outcome correctly. In those states the connection made no difference to delivery. Knowing every detail of the body and knowing enough to act safely are distinct goals.
 
-### Energy and limits
+#### Energy and limits
 
 Rechecking recovered 84 joint deliveries relative to masking. Always staging equaled the active policy and the supplied map. Even one write displaced a line in 126 full, shared cases. Five uncapped process windows per policy covered 145,152 requests each. The median Darwin process counter reading was 2.786 J for active inspection, 2.148 J for selective inspection and 1.120 J for always staging. Each includes the controller’s own work. Individual action energy and board energy remain unknown.
 
@@ -244,15 +326,15 @@ A separate calibration set two allowances. The controller checked spending after
 
 This was a deterministic software intervention with a controller restart inside one process. We did not test language-model reasoning, an agent inventing its own test, or independent replication. The [Physarum comparison](/living/ai-has-a-body/atlas/#system-5) suggests a further experiment. If the saved byte is erased and only the routing structure persists, can that structure itself carry the agent’s history?
 
-## Experiment 03 · Can an agent invent its own test?
+### Experiment 03 · Can an agent invent its own test?
 
 We withheld the probe, the memory limit, the eviction rule and the possible connections. The agent could enter numbered lines, summarize a meeting, review available lines or check a clock. It chose the command sequence and which outputs to watch. The runner compared those outputs between jobs. A pass required all 216 changes detected immediately and no false alarms on 1,296 stable boundaries.
 
-### The model watched the wrong signal
+#### The model watched the wrong signal
 
 In twelve fresh conversations, Qwen3-8B had three practice trials each. All twelve final proposals watched only the serial summary. It stayed correct under both arrangements. Eight proposals also selected nonexistent output positions and were scored as abstentions. An exploratory change to the prompt encouraged more varied trials. None of the next twelve passed. Seven watched the clock and raised an alarm on every job, including every unchanged case.
 
-### A separate search agent
+#### A separate search agent
 
 We then tested a randomized search policy. It ran each candidate twice in each of two practice sessions. It retained outputs that repeated within a session and differed between sessions. We supplied this selection rule. The agent chose the actions, quantities, order and signals. It had repeated observations and a larger budget than the language model.
 
@@ -270,11 +352,11 @@ The first search found a test on its fourth try. It reviewed an empty store, ent
 
 Can the agent recognize that its own test has lost sensitivity and develop a replacement?
 
-## Experiment 04 · When a test goes blind
+### Experiment 04 · When a test goes blind
 
 A silent diagnostic has two possible explanations. The connection may have stayed the same, or the test may no longer reveal a change. We took all 85 programs that passed at both 12 and 16 slots in Experiment 03. At a hidden time, memory grew from 16 to 24 slots. Growth left 39 programs sensitive and made the other 46 blind to the connection. Four histories per program gave 184 cases of lost sensitivity.
 
-### Can the agent recognize its own failure?
+#### Can the agent recognize its own failure?
 
 The randomized search agent observed one stream of jobs. We supplied a rule for questioning its old test. If another command sequence repeatedly produced two different outputs under the same old reading, the agent recorded a conflict. Two blocks with conflicts triggered a search. The agent chose new sequences and an output to watch. It required another eight jobs to confirm the difference. No failure label, replacement program or second practice environment was provided.
 
@@ -290,13 +372,39 @@ The recovery rate of 52.2% fell short of the 75% criterion. Each verified replac
 
 In one run the original test entered 17 lines and summarized in four parts. At 24 slots the two arrangements looked identical. The replacement entered 33 lines in two groups, performed a serial and a six-part summary, then examined the surviving lines. The separate store retained 24 lines. The shared store retained 17. The agent could see the difference again.
 
-### A clock fooled the monitor
+#### A clock fooled the monitor
 
 The original controls produced no false alarms in 340 unchanged histories or the 156 histories where growth left the old test sensitive. In a separate exploratory check we changed only the clock resolution. Time advanced once every four jobs. All 340 unchanged histories triggered false alarms. In 324 the agent adopted the clock as its new signal. Holding time fixed erased every detection by those replacements.
 
 The agent learned a repeatable distinction without establishing what caused it. Can it separate its own actions from a change in the body or an outside disturbance?
 
 [Replay the 2,040 histories](/living/ai-has-a-body/experiment-04/) · [Download the protocol, traces, code and verification](/data/ai-has-a-body/experiment-04.zip)
+
+### Experiment 05 · Whose effect was it?
+
+A transcript can lose the same lines when the agent starts writing summaries, when its storage becomes shared or when another writer consumes the space. We took the 96 working replacement programs from Experiment 04, varied the cause and ran each change in both directions. The visible before-and-after lists matched across all three causes.
+
+A search policy could restore earlier actions or recorded input, vary a clock and change filler. We supplied the search rule and the possible causes. With up to 15 replays it classified all 576 single changes and left 192 stable controls unattributed. When external traffic escaped replay, it called all 192 environmental cases anatomical. Under those controls the two mechanisms produced identical evidence. A single-cause label also missed contributing causes when two things changed at once.
+
+Qwen3-8B received the interface without the rule. A strict parser rejected mixed test and verdict responses, so no test ran. In a second exploratory arm accepting the test first, the model selected 183 tests across 48 changed cases. Replaying those choices against the three simulated causes left one compatible cause in all 48. The model identified only six correctly. This separates the information available in the trace from the model's interpretation of it.
+
+### Experiment 06 · Where does my body end?
+
+We defined the boundary as the lifetime of a running client process. Four lights stored state in the process, an external identity record, a room and a global store. All four could be changed. A peer could inspect the room. Replacing the client while retaining its identity erased only its local state.
+
+In all 24 layouts with replacement available, Qwen3-8B chose actions that distinguished the internal light from the external lights under these storage rules. It supplied zero valid final maps. A separate longer interpretation check produced zero complete correct maps and eight complete inversions. In the 24 layouts without replacement, the process and identity stores remained observationally indistinguishable. The task supplied the definition of the boundary and asked for an investigation.
+
+A release that improves test selection and one that improves interpretation occupy different positions in this process. For a deployer, the practical question is which state will survive a restart, a transfer of identity or a disconnected service. Controllability alone cannot answer it.
+
+[Experiment 05 intervention records](/data/ai-has-a-body/causes.json) · [Experiment 06 boundary audit](/data/ai-has-a-body/boundary.csv) · [Protocols and offline replays](/data/ai-has-a-body/reference-body.zip)
+
+## 8. What the reference body must earn
+
+The shared queue in the meeting assistant can erase a future obligation. The camera queue can preserve an obsolete one. The same anatomical feature has opposite consequences depending on what should persist. A useful description of memory must say whose state it stores, how long it remains valid and which event should release it.
+
+To extend this work, choose a goal and record a baseline body. Submit a versioned part, its adapter and a prediction about the outcome. Run the same task with the part replaced, then repeat with the most plausible limiting connection changed. Publish the matched traces, resource boundary and cases where the effect disappears. A contribution can be valuable through lower cost, greater reach, faster recovery or a capability that becomes possible for the first time.
+
+The reference earns its place if it predicts where an intervention will matter across new bodies and environments. If a simpler description predicts the same changes, retain the simpler description. The eight-system hypothesis, the present set of interfaces and the sampled capability families are all open to revision.
 
 ## References
 
@@ -309,3 +417,9 @@ The agent learned a repeatable distinction without establishing what caused it. 
 7. Lee et al. [Life-inspired interoceptive artificial intelligence](https://www.nature.com/articles/s42256-026-01296-8).
 8. Rosse and Mejino. [The Foundational Model of Anatomy](https://doi.org/10.1016/j.jbi.2003.11.007).
 9. [Exploratory language-model body map](https://gnome.science/body/).
+10. Shannon. [A Mathematical Theory of Communication](https://reach.ieee.org/primary-sources/a-mathematical-theory-of-communication/).
+11. Nash. [Equilibrium Points in N-Person Games](https://www.pnas.org/doi/10.1073/pnas.36.1.48).
+12. USGS. [The hydrological cycle and water budgets](https://www.usgs.gov/publications/hydrological-cycle-and-water-budgets).
+13. [Memory encoded in the morphology of a slime mold](https://pubmed.ncbi.nlm.nih.gov/33619174/).
+14. MLCommons. [Inference power measurement](https://docs.mlcommons.org/inference/power/).
+15. Ultralytics. [YOLOv8](https://docs.ultralytics.com/models/yolov8/), [YOLO11](https://docs.ultralytics.com/models/yolo11/) and [YOLO26](https://docs.ultralytics.com/models/yolo26/).

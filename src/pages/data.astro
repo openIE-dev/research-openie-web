@@ -6,6 +6,13 @@ const hrefOf = (p: string) => (p.startsWith('http') || p.startsWith('/')) ? p : 
 const labelOf = (p: string) => p.replace(/^https:\/\/github\.com\//, '');
 const groups = [
   { id: 'ai-has-a-body', aliases: [], title: 'AI Has A Body', paper: '/papers/ai-has-a-body/', rows: [
+    ['AI Constellation', '/ai-constellation/', 'Trace components, build a configuration and compare releases against a task.'],
+    ['Reference body 0.2', '/data/ai-has-a-body/reference-body.zip', '16 December 2026 · Manuscript, register, interface exercises, camera traces and code.'],
+    ['Connection register', '/data/ai-has-a-body/register.csv', '185 records with original status, current evidence and downstream observations.'],
+    ['Compare three detectors', '/ai-constellation/#compare', '324 matched camera runs. Change the endpoint tolerance and the movement requirement.'],
+    ['Detector and queue comparison', '/data/ai-has-a-body/swap.csv', 'Six configurations and their outcomes.'],
+    ['Camera feedback loop', '/living/ai-has-a-body/connections/', 'Replay the first 216 scenarios. Inspect stored commands and feedback.'],
+    ['Camera protocol', '/data/ai-has-a-body/connections.zip', 'Original routing hypotheses, source and recordings.'],
     ['What holds an AI body together?', '/living/ai-has-a-body/emergent-anatomy/', 'Anatomy and physiology from 184 cases with the original system labels removed.'],
     ['Emergent anatomy · Case register', '/data/ai-has-a-body/emergent-anatomy.csv', 'The 184 transformations, action words, nearest matches and proposed checks.'],
     ['Emergent anatomy · Data and analysis', '/data/ai-has-a-body/emergent-anatomy.zip', 'Inputs, code, vectors, sensitivity results and seven A3 plates.'],
@@ -15,6 +22,8 @@ const groups = [
     ['Comparative anatomy · Where does a capability live?', '/living/ai-has-a-body/comparative-anatomy/', 'Nine living cases, nine AI systems and two software interventions.'],
     ['Comparative anatomy · Case table', '/data/ai-has-a-body/comparative-anatomy.csv', 'Parts, connections, evidence, interpretations and sources for all 18 cases.'],
     ['Comparative anatomy · Evidence kit', '/data/ai-has-a-body/comparative-anatomy.zip', 'A3 plates, observations, protocol and scripts for the Qwen and openpi tests.'],
+    ['Experiment 06 · Process boundary', '/data/ai-has-a-body/boundary.csv', '48 layouts with selected actions, supported labels and interpreted maps.'],
+    ['Experiment 05 · Identifying the cause', '/data/ai-has-a-body/causes.json', 'Matched interventions in 48 changed cases from the second language-model arm.'],
     ['Experiment 04 · When a test goes blind', '/data/ai-has-a-body/experiment-04.zip', 'Protocol, 1,700 primary histories, 340 clock controls, source and reproducible verification.'],
     ['Experiment 04 · Interactive replay', '/living/ai-has-a-body/experiment-04/', 'Follow conflicts, replacement attempts and false alarms across six conditions.'],
     ['Experiment 03 · Can an agent invent its own test?', '/data/ai-has-a-body/experiment-03.zip', '24 language-model conversations, 100 searches, frozen programs, replay and an independent scoring implementation.'],

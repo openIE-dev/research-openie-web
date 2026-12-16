@@ -1,25 +1,27 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 ---
-<Layout title="About AI Has A Body" description="An open research question about the anatomy and physiology of an AI agent.">
+<Layout title="About AI Has A Body" description="Which part of an AI body does a release change, and what can the whole system do as a result? Map 184 capabilities, follow their connections and compare outcomes under the same conditions.">
   <article class="mx-auto max-w-3xl px-6 py-20">
-    <p class="section-label">Open research study · 15 December 2026</p>
+    <p class="section-label">Open research study · 16 December 2026</p>
     <h1 class="text-4xl md:text-6xl font-bold text-brand-white mt-5">AI Has A Body</h1>
-    <p class="text-xl text-brand-light mt-7">What does an agent need to know about itself before it acts?</p>
-    <p>A tool list can tell a meeting assistant that it can produce a summary and deliver a transcript. It may leave out one crucial fact. Both jobs can depend on the same piece of working memory. Can the assistant tell, before it writes, whether it will still be able to deliver both?</p>
-    <h2>The proposed anatomy</h2>
-    <p>We describe the agent through eight functions. Sensory and motor systems connect it to the world. Control coordinates them. Metabolism accounts for energy. Circulation moves information. A skeleton preserves structure across tasks. Immune boundaries protect it. Homeostasis regulates it over time.</p>
-    <p>Each organ has an interface. The metabolic organ gives the agent an internal sense of what it has spent, what remains and what its next action might cost. The same question applies to software, robots and hybrids.</p>
-    <p><a href="/papers/ai-has-a-body/">Read the research study →</a> · <a href="/pdfs/ai-has-a-body.pdf">PDF</a> · <a href="/data/ai-has-a-body/founding-draft.md">Founding draft</a></p>
-    <h2>What we have tested</h2>
-    <p>In a small software experiment, seven of 36 batch summaries displaced pending lines. Knowing which operations shared space predicted all seven losses. A strategy that always reused one slot completed both jobs just as often as the informed strategy.</p>
+    <p class="text-xl text-brand-light mt-7">A robot hears you change your mind. It says yes and keeps reaching. Would a better voice, a better movement policy or a way to cancel old instructions change the outcome?</p>
+    <p>We are building a reference body for AI. Anatomy describes the parts, their shared resources and where their outputs go. Physiology follows the signals over time until the system acts and senses the result. A release can contribute to several functions. Its value depends on the task and the body around it.</p>
+    <p><a href="/ai-constellation/">Open AI Constellation →</a> · <a href="/ai-constellation/#plan">Build a body for a goal</a> · <a href="/papers/ai-has-a-body/">Read the study</a> · <a href="/pdfs/ai-has-a-body.pdf?rev=body-02">PDF</a></p>
+    <h2>What changed for the camera?</h2>
+    <p>Three detectors centered the target within 20 pixels in every scenario. When the instruction changed, clearing the old movement plan removed 108 wrong-way commands per detector. Tightening the endpoint to 10 pixels revealed a difference between detectors.</p>
+    <p><a href="/ai-constellation/#compare">Choose your success criterion</a> · <a href="/living/ai-has-a-body/connections/">Watch the feedback loop</a> · <a href="/data/ai-has-a-body/reference-body.zip">Download this revision</a></p>
+    <h2>Where does the anatomy come from?</h2>
+    <p>Our <a href="/data/ai-has-a-body/founding-draft.md">first draft</a> proposed eight systems. We are testing that idea against living organisms, actual software and working connections. The 184 cases have yet to establish a fixed number of organs.</p>
     <p><a href="/living/ai-has-a-body/emergent-anatomy/">What holds an AI body together?</a> · <a href="/living/ai-has-a-body/global-capability-atlas/">Global capability atlas</a> Compare 184 examples across 23 families by their inputs, outputs and possible contributions to a body.</p>
     <p><a href="/living/ai-has-a-body/comparative-anatomy/">Comparative anatomy · Where does a capability live?</a> Nine living cases and nine AI systems test the proposed grouping. The study traces how a structure can retain information, share resources or keep working after a connection breaks.</p>
+    <h2>Can a body detect changes in itself?</h2>
+    <p>In Experiments 05 and 06 a model chose informative tests and then misread their results. Compare <a href="/data/ai-has-a-body/causes.json">the possible causes</a> with <a href="/data/ai-has-a-body/boundary.csv">what survived a client restart</a>. The study kit includes both offline replays.</p>
     <p><a href="/living/ai-has-a-body/experiment-04/">Experiment 04 · When a test goes blind</a> The search agent developed a working replacement in 96 of 184 cases. A slower clock also fooled it. <a href="/data/ai-has-a-body/experiment-04.zip">Download the records</a>.</p>
     <p><a href="/living/ai-has-a-body/experiment-03/">Experiment 03 · Can an agent invent its own test?</a> A search agent found a reliable signal in 85 of 100 runs. The language model found none. <a href="/data/ai-has-a-body/experiment-03.zip">Download the records</a>.</p>
     <p>In Experiment 02 a restarted controller probed its wiring before accepting new work. It detected all 216 changes. Hiding the probe readback removed every detection. Always staging still matched delivery at a lower process cost.</p>
     <p><a href="/living/ai-has-a-body/body/">Inspect the virtual body</a> · <a href="/living/ai-has-a-body/atlas/">Explore eight organisms and the intervention results</a> · <a href="/data/ai-has-a-body/experiment-02.zip">Experiment 02 records</a></p>
-    <p><a href="/living/ai-has-a-body/">Replay the experiment →</a> · <a href="/data/ai-has-a-body/study-kit.zip">Download the study kit</a></p>
+    <p><a href="/living/ai-has-a-body/">Replay the experiment →</a> · <a href="/data/ai-has-a-body/study-kit.zip">Experiment 01 kit</a></p>
   </article>
 </Layout>
 <style>

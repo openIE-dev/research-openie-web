@@ -10,9 +10,9 @@
       "group": "research",
       "url": "https://research.openie.dev/papers/ai-has-a-body/",
       "pdf": "https://research.openie.dev/pdfs/ai-has-a-body.pdf",
-      "figures": "/living/ai-has-a-body/",
+      "figures": "/ai-constellation/",
       "author": "David Charlot, Open Interface Engineering",
-      "summary": "What does an agent need to know about its own body? Eight organ systems connect sensing, action, energy use and persistent structure. An interactive experiment shows how one successful action can cost another function.",
+      "summary": "Which part of an AI body does a release change, and what can the whole system do as a result? Map 184 capabilities, follow their connections and compare outcomes under the same conditions.",
       "about": "https://research.openie.dev/about/ai-has-a-body/",
       "keywords": [
         "agent anatomy",
@@ -20,9 +20,12 @@
         "interoception",
         "energy metabolism",
         "future action capacity",
-        "organ systems"
+        "organ systems",
+        "AI Constellation",
+        "reference body",
+        "system performance"
       ],
-      "date": "2026-12-15"
+      "date": "2026-12-16"
     },
     {
       "id": "agency",

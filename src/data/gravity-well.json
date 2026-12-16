@@ -47,20 +47,20 @@
       "id": "ai-has-a-body",
       "cluster": "agent-anatomy",
       "readingMinutesPlain": 1,
-      "readingMinutesFull": 10,
+      "readingMinutesFull": 24,
       "evidenceClass": "reported_j",
-      "evidenceBadge": "Exploratory software pilot · process counter (reported_j)",
-      "tutorialUrl": "/living/ai-has-a-body/",
-      "plainTitle": "What does an AI need to know about its own body?",
-      "oneLineHook": "An agent can list its tools. Can it tell which of its abilities it will lose by using one?",
-      "everydayAnalogy": "Imagine writing meeting notes on the back of a receipt. The summary fits perfectly, but you have written over the only copy of the total.",
+      "evidenceBadge": "Camera replay · interface tests · earlier process counters",
+      "tutorialUrl": "/ai-constellation/",
+      "plainTitle": "What does a new AI release change for the whole body?",
+      "oneLineHook": "A robot hears you change your mind. It says yes and keeps reaching. Which part needs to change?",
+      "everydayAnalogy": "Imagine a driver who hears the new destination immediately while the navigation system keeps calling out the old turns. The next turn depends on which instruction still controls the car.",
       "abt": {
-        "and": "An agent needs to sense, act, remember and protect what it still owes. Each action uses resources.",
-        "but": "A list of tools says little about the energy they draw or the working space they share.",
-        "therefore": "We propose eight organ systems and specify the signals each must exchange. The agent can ask what an action will cost and what it can still do afterward."
+        "and": "A voice model, a vision system and a movement policy can all serve one goal.",
+        "but": "A successful reply can leave an old movement waiting in a queue.",
+        "therefore": "Trace the signal to the point of action. Swap one part and compare the same task in the same environment."
       },
-      "keyNumberPlain": "Eight proposed organ systems. A controlled probe detected 216 of 216 hidden changes. Blocking the readback removed all 216 detections.",
-      "plainFalsifier": "If a simpler inventory predicts the same losses and preserves the same abilities at equal or lower cost, the extra anatomy needs a better justification."
+      "keyNumberPlain": "Three detectors each reached the 20-pixel target in all 54 scenarios under both policies. Clearing the old plan removed 108 wrong-way moves per detector.",
+      "plainFalsifier": "If the reference cannot predict which changes matter better than a list of parts, simplify it."
     },
     "from-ephemeral-inference-to-compiled-agency": {
       "id": "from-ephemeral-inference-to-compiled-agency",
