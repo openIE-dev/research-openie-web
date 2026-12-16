@@ -12,7 +12,7 @@
       "pdf": "https://research.openie.dev/pdfs/ai-has-a-body.pdf",
       "figures": "/ai-constellation/",
       "author": "David Charlot, Open Interface Engineering",
-      "summary": "What must an AI body sense, retain and control? Follow a decision from action to feedback and test whether the body remembers what earned a reward.",
+      "summary": "What must an AI body sense, retain and control? Trace a reward back to a three-part action and see which causes the body can distinguish.",
       "about": "https://research.openie.dev/about/ai-has-a-body/",
       "keywords": [
         "agent anatomy",

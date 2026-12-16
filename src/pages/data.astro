@@ -6,7 +6,8 @@ const hrefOf = (p: string) => (p.startsWith('http') || p.startsWith('/')) ? p : 
 const labelOf = (p: string) => p.replace(/^https:\/\/github\.com\//, '');
 const groups = [
   { id: 'ai-has-a-body', aliases: [], title: 'AI Has A Body', paper: '/papers/ai-has-a-body/', rows: [
-    ['AI Constellation', '/ai-constellation/', 'What must an AI body sense, retain and control? Follow a decision from action to feedback and test whether the body remembers what earned a reward.'],
+    ['AI Constellation', '/ai-constellation/', 'What must an AI body sense, retain and control? Trace a reward back to a three-part action and see which causes the body can distinguish.'],
+    ['Causal attribution · 0.9', '/data/ai-has-a-body/credit.zip', '16 December 2026 · Three controls, twelve hidden mechanisms and independent tests of recall and prediction.'],
     ['Feedback and association · 0.8', '/data/ai-has-a-body/feedback.zip', '16 December 2026 · Direct decisions, model-written programs and source interventions.'],
     ['Rule discovery and recovery · 0.7', '/data/ai-has-a-body/discovery.zip', '16 December 2026 · Online search, paired transfer, memory interventions and recovery after a disrupted rhythm.'],
     ['Real-time adaptation · 0.6', '/data/ai-has-a-body/adaptation.zip', '16 December 2026 · 2,048 ticks, independent replay, timing and error-rate derivation.'],

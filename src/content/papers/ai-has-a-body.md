@@ -2,7 +2,7 @@
 title: "AI Has A Body"
 deck: "What must an intelligent body sense, retain and control?"
 id: ai-has-a-body
-status: "Research study · reference body 0.8 · 16 December 2026"
+status: "Research study · reference body 0.9 · 16 December 2026"
 author: "David Charlot, Open Interface Engineering"
 figures: "/ai-constellation/"
 pdf: "/pdfs/ai-has-a-body.pdf"
@@ -11,9 +11,9 @@ board_metered: false
 
 # AI Has A Body
 
-*Reference body 0.8 · First published 15 December 2026 · Updated 16 December 2026*
+*Reference body 0.9 · First published 15 December 2026 · Updated 16 December 2026*
 
-[Explore AI Constellation](/ai-constellation/) · [Trace feedback](/ai-constellation/feedback/) · [Explore rule discovery](/ai-constellation/discovery/) · [Replay adaptation](/ai-constellation/adaptation/) · [Compare tasks](/ai-constellation/tasks/) · [Run the body](/ai-constellation/joint/) · [Cut a pathway](/ai-constellation/#paths) · [21 A3 plates](/data/ai-has-a-body/empty.pdf) · [Data, code and sources](/data/ai-has-a-body/empty.zip)
+[Explore AI Constellation](/ai-constellation/) · [Explore causal attribution](/ai-constellation/credit/) · [Trace feedback](/ai-constellation/feedback/) · [Explore rule discovery](/ai-constellation/discovery/) · [Replay adaptation](/ai-constellation/adaptation/) · [Compare tasks](/ai-constellation/tasks/) · [Run the body](/ai-constellation/joint/) · [Cut a pathway](/ai-constellation/#paths) · [21 A3 plates](/data/ai-has-a-body/empty.pdf) · [Data, code and sources](/data/ai-has-a-body/empty.zip)
 
 ## Abstract
 
@@ -30,6 +30,8 @@ We then kept one circuit running as tasks and signals changed. A controller with
 When we removed that rule, an exhaustive online search recovered it in the irregular environment. Four controllers that performed perfectly under predictable alternation behaved differently after a single disruption. To measure a contribution to the whole body, we must record which forms of recovery a test actually exercises.
 
 After removing the supplied program search, a frozen model did equally well with and without feedback on the primary recovery test. One program it wrote separately used every success yet ignored which situation produced it. This distinguishes access to a record, sensitivity to outcomes and the ability to associate an outcome with its source.
+
+We then let the body control three switches. It earned a point on its last move in nine of twelve worlds, yet its predictions correctly identified all three switch effects in only two. In every world, three different mechanisms agreed with its entire record. A body can store every outcome and still lack the observations needed to explain a success.
 
 Our earlier software experiments and comparative observations supply independent questions for the reference. The original eight-system proposal and the register of 184 capabilities remain historical evidence. Neither supplied the parts or labels for this derivation. We have left the reference unpopulated.
 
@@ -251,6 +253,22 @@ On 576 recovery decisions in 24 worlds we changed the labels on two prior result
 The count effectively predicts the opposite of the preceding correct command. Balanced packs of eight reward that strategy with expected accuracy 56.25%. Simulating the verified rule on 98,304 decisions per condition yielded 56.3% in those packs and 50.3% under independent draws. Trial order explained the apparent advantage. These interventions identify a one-bit feedback pathway. They leave open which structures can assign a result to the right situation.
 
 [Replay the decisions](/ai-constellation/feedback/) · [Six A3 plates](/data/ai-has-a-body/feedback.pdf) · [Primary protocol](/data/ai-has-a-body/feedback-protocol.md) · [Source interventions](/data/ai-has-a-body/feedback-swaps.csv) · [Code and evidence](/data/ai-has-a-body/feedback.zip)
+
+### Which part of the action earned the point?
+
+A single outcome can follow a compound command. To isolate that problem we gave the same frozen checkpoint three switches, eight moves and one point or zero after each move. We asked it to score as many points as possible. We supplied no experiments. This reduced preparation omitted the timed movement loop. Each world rewarded one switch or the parity of two switches, with either polarity. Only the evaluator knew that family.
+
+After eight moves we froze the record and separately asked for a prediction at each of the eight settings. We compared each single-switch alternative with the actual final outcome. All three effects had to match. This measures local predictions. A correct answer can still be a guess.
+
+![At left the body tried only 000 and 001. At right a comparison record varies each switch separately.](/data/ai-has-a-body/credit.svg)
+
+The body earned 66 of 96 points and finished with a point in nine worlds. It identified the entire effect pattern in two of those nine and none of the three ending in failure. It had tried only 000 and 001 in every world. The twelve mechanisms produced four distinct histories, each compatible with three different causal patterns. Even a perfect deterministic reader of those histories could identify at most four correctly.
+
+In an exploratory run we changed the objective to accurate prediction. The body earned 59 points and identified four patterns. It still never moved the left switch. When we hid the outcomes but kept the chosen settings, the scores were zero and two patterns respectively. With all eight answers supplied both objectives yielded twelve correct local patterns. That control measures retrieval.
+
+Could better observations close the gap? We supplied four distinct settings twice each. Across 24 records that varied each switch independently from a common base, the model recalled all 96 seen outcomes. It predicted 45 of 96 unseen outcomes correctly. Only one record produced eight correct predictions. These observations determined a unique rule within the evaluator’s family. The model had no guarantee that this family was exhaustive.
+
+[Try the switches](/ai-constellation/credit/) · [Three A3 plates](/data/ai-has-a-body/credit.pdf) · [Protocol](/data/ai-has-a-body/credit-protocol.md) · [Predictions](/data/ai-has-a-body/credit-results.csv) · [Matched records](/data/ai-has-a-body/credit-contrasts.csv) · [Code and evidence](/data/ai-has-a-body/credit.zip)
 
 ### Three levels of description
 
@@ -612,6 +630,8 @@ A release that improves test selection and one that improves interpretation occu
 The continuous task shows why the reference must track more than components. A reserve can preserve a past decision until a change in prices erases the relationship. The physical store survives while its usefulness as an address disappears. A release that adds memory may therefore help in one environment and be redundant in another.
 
 Across tasks, we can now distinguish three contributions a release might make. It can preserve an extra distinction, let another operation read that distinction, or change which fact gets saved before a deadline. A test that counts stored bits alone misses the last two. The continuous replay adds a fourth contribution. A system can change when it trusts a stored interpretation. Its benefit depends on how quickly experience reveals a change. The discovery experiment separates the memory that governs the next movement from the history that keeps a rule in use. Two controllers with identical action tables and identical scores can differ in whether they recover. Removing the supplied search exposed another distinction. A feedback pathway can carry every outcome while discarding its source. To measure the contribution of a new memory system, exchange the sources while preserving the outcomes and test whether the right actions change.
+
+The three-switch experiment adds a test for the outgoing side of the body. Separate which controls exist, which the body varies independently, which explanations those variations distinguish and which effects it predicts. A better actuator can leave whole-body performance unchanged if the body never tries the movement that distinguishes two possible causes. Can it choose that experiment itself?
 
 The repeated pattern is a decision with a past, an effect and a limited future. The distinction between structure and process matters at each step. A channel can exist without carrying a useful signal. A useful signal can arrive after a decision. Two anatomies can deliver the same action until a particular pathway fails.
 

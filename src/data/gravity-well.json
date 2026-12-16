@@ -51,16 +51,16 @@
       "evidenceClass": "reported_j",
       "evidenceBadge": "Exact finite searches · comparative evidence · earlier process counters",
       "tutorialUrl": "/ai-constellation/",
-      "plainTitle": "What does a body learn from success?",
-      "oneLineHook": "One controller reacted to every success. It never checked which situation earned it.",
-      "everydayAnalogy": "Imagine a scoreboard that records every goal but never records who scored. It tells you how often the team succeeded. It cannot tell you which player to pass to next.",
+      "plainTitle": "Which switch earned the point?",
+      "oneLineHook": "The body controlled three switches. It earned a point on its last move in nine worlds and predicted all three switch effects in only two.",
+      "everydayAnalogy": "Three switches control a lamp. If you only ever move the right switch, you may learn how to turn the light on while the other two remain a mystery.",
       "abt": {
-        "and": "A body records its actions and their outcomes.",
-        "but": "A count of successes loses the link between an action and its setting.",
-        "therefore": "Exchange two sources and watch whether the next decision changes."
+        "and": "The body gets one result after each three-part action.",
+        "but": "Different mechanisms can explain the same sequence of rewards.",
+        "therefore": "Change one switch and check the prediction against the result."
       },
-      "keyNumberPlain": "The program ignored all 1,152 exchanges of opposite answers. The same-letter comparator changed its choice every time.",
-      "plainFalsifier": "A change after swapping two labels while keeping the success count fixed would rule out a count-only explanation."
+      "keyNumberPlain": "In each of twelve worlds, three different mechanisms fit the entire record of actions and rewards.",
+      "plainFalsifier": "If the recorded settings uniquely determine the correct switch effects in any of the twelve scoring worlds, the claimed ambiguity fails."
     },
     "from-ephemeral-inference-to-compiled-agency": {
       "id": "from-ephemeral-inference-to-compiled-agency",
