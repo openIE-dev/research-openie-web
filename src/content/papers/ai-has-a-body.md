@@ -280,7 +280,7 @@ Every missing single-switch comparison leaves two possible worlds that agree on 
 
 ![The model tested none of the three required contrasts in 512 cases, one in 832 and two in 704. It never tested all three.](/data/ai-has-a-body/experiments.svg)
 
-The direct policy issued 304 exact reports. None of its records settled all three effects. With the definition of a cause withheld until the reporting step, the respective counts were 312 and zero. Under the narrower assumption that only the twelve previous rules were possible, the primary records would have settled 42 of 96 cases. Scientific assumptions change what observations establish.
+The direct policy issued 304 exact reports. None of its records uniquely identified all three effects. With the definition of a cause withheld until the reporting step, the respective counts were 312 and zero. Under the narrower assumption that only the twelve previous rules were possible, the primary records would have identified the pattern in 42 of 96 cases. Scientific assumptions change what observations establish.
 
 A separate control supplied all three relevant observations. The model reported the correct pattern in 288 of 2,048 cases. An informative experiment still requires a way to compare the measurements and encode the result.
 
