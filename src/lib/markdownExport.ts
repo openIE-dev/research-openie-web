@@ -288,6 +288,15 @@ export function getRceSpecChapters() {
 
 export const LIVING_INSTRUMENTS = [
   {
+    id: 'ai-body-experiment-04',
+    title: 'AI Has A Body · When a test goes blind',
+    path: '/living/ai-has-a-body/experiment-04/',
+    url: BASE + '/living/ai-has-a-body/experiment-04/',
+    paper_id: 'ai-has-a-body',
+    controls: ['condition', 'test and history', 'example', 'job block'],
+    description: 'Inspect 2,040 histories of diagnostic repair and the clock challenge.',
+  },
+  {
     id: 'ai-body-experiment-03',
     title: 'AI Has A Body · Can an agent invent its own test?',
     path: '/living/ai-has-a-body/experiment-03/',

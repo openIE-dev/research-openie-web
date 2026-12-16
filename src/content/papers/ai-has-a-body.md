@@ -13,7 +13,7 @@ board_metered: false
 
 *Open research study · Reference anatomy v0.1*
 
-[Experiment 03 · Inventing a test](/living/ai-has-a-body/experiment-03/) · [Explore the virtual body](/living/ai-has-a-body/body/) · [Comparative atlas](/living/ai-has-a-body/atlas/) · [14 A3 plates](/data/ai-has-a-body/atlas.pdf) · [Experiment 02 kit](/data/ai-has-a-body/experiment-02.zip)
+[Experiment 04 · When a test goes blind](/living/ai-has-a-body/experiment-04/) · [Experiment 03 · Inventing a test](/living/ai-has-a-body/experiment-03/) · [Explore the virtual body](/living/ai-has-a-body/body/) · [Comparative atlas](/living/ai-has-a-body/atlas/) · [14 A3 plates](/data/ai-has-a-body/atlas.pdf) · [Experiment 02 kit](/data/ai-has-a-body/experiment-02.zip)
 
 [Founding manuscript](/data/ai-has-a-body/founding-draft.md) · [Interactive experiment](/living/ai-has-a-body/) · [Study kit with source and records](/data/ai-has-a-body/study-kit.zip)
 
@@ -247,6 +247,34 @@ The first search found a test on its fourth try. It reviewed an empty store, ent
 [Replay all 100 discoveries](/living/ai-has-a-body/experiment-03/) · [Download prompts, traces, code and verification](/data/ai-has-a-body/experiment-03.zip)
 
 Can the agent recognize that its own test has lost sensitivity and develop a replacement?
+
+## Experiment 04 · When a test goes blind
+
+A silent diagnostic has two possible explanations. The connection may have stayed the same, or the test may no longer reveal a change. We took all 85 programs that passed at both 12 and 16 slots in Experiment 03. At a hidden time, memory grew from 16 to 24 slots. Growth left 39 programs sensitive and made the other 46 blind to the connection. Four histories per program gave 184 cases of lost sensitivity.
+
+### Can the agent recognize its own failure?
+
+The randomized search agent observed one stream of jobs. We supplied a rule for questioning its old test. If another command sequence repeatedly produced two different outputs under the same old reading, the agent recorded a conflict. Two blocks with conflicts triggered a search. The agent chose new sequences and an output to watch. It required another eight jobs to confirm the difference. No failure label, replacement program or second practice environment was provided.
+
+| Milestone | Histories out of 184 |
+| --- | --- |
+| Detected a first conflict | 179 |
+| Declared the old test unreliable | 138 |
+| Proposed a replacement | 109 |
+| Confirmed a replacement that passed at 24 slots | 96 |
+| Also passed at 32 slots | 36 |
+
+The recovery rate of 52.2% fell short of the 75% criterion. Each verified replacement caught all 384 switches with no false alarms on 384 unchanged boundaries across all seven-state binary histories. Among successes, the median time to confirmation was 55.5 jobs. With no changes in route, only one later reversal, or the challenge outputs hidden, no repair completed.
+
+In one run the original test entered 17 lines and summarized in four parts. At 24 slots the two arrangements looked identical. The replacement entered 33 lines in two groups, performed a serial and a six-part summary, then examined the surviving lines. The separate store retained 24 lines. The shared store retained 17. The agent could see the difference again.
+
+### A clock fooled the monitor
+
+The original controls produced no false alarms in 340 unchanged histories or the 156 histories where growth left the old test sensitive. In a separate exploratory check we changed only the clock resolution. Time advanced once every four jobs. All 340 unchanged histories triggered false alarms. In 324 the agent adopted the clock as its new signal. Holding time fixed erased every detection by those replacements.
+
+The agent learned a repeatable distinction without establishing what caused it. Can it separate its own actions from a change in the body or an outside disturbance?
+
+[Replay the 2,040 histories](/living/ai-has-a-body/experiment-04/) · [Download the protocol, traces, code and verification](/data/ai-has-a-body/experiment-04.zip)
 
 ## References
 
