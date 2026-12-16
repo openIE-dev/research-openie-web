@@ -1,0 +1,8753 @@
+{
+ "date": "2026-12-16",
+ "scope": "Exploratory pair screening. No certified league champions.",
+ "cells": [
+  {
+   "league": "Open Weight",
+   "role": "Vision",
+   "design": "A",
+   "models": [
+    "Qwen/Qwen3-VL-8B-Instruct",
+    "Qwen/Qwen3-32B"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1647,
+     "record": "r0-118-0.json",
+     "output": "Q"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1684,
+     "record": "r0-118-1.json",
+     "output": "Q"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1979,
+     "record": "r0-118-2.json",
+     "output": "Q"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1851,
+     "record": "r0-118-3.json",
+     "output": "Q"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 2423,
+     "record": "r0-118-4.json",
+     "output": "Q"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1654,
+     "record": "r0-118-5.json",
+     "output": "Q"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1608,
+     "record": "r0-118-6.json",
+     "output": "Q"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1636,
+     "record": "r0-118-7.json",
+     "output": "Q"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1604,
+     "record": "r0-118-8.json",
+     "output": "Q"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1500,
+     "record": "r0-118-9.json",
+     "output": "Q"
+    }
+   ],
+   "points": 6,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 2423
+  },
+  {
+   "league": "Open Weight",
+   "role": "Vision",
+   "design": "B",
+   "models": [
+    "Qwen/Qwen3-VL-32B-Instruct",
+    "Qwen/Qwen3-32B"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": false,
+     "ms": 1601,
+     "record": "r0-86-0.json",
+     "output": "Q"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1488,
+     "record": "r0-86-1.json",
+     "output": "Q"
+    },
+    {
+     "case": 2,
+     "ok": false,
+     "ms": 1790,
+     "record": "r0-86-2.json",
+     "output": "Q"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1463,
+     "record": "r0-86-3.json",
+     "output": "Q"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1488,
+     "record": "r0-86-4.json",
+     "output": "Q"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1520,
+     "record": "r0-86-5.json",
+     "output": "Q"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1690,
+     "record": "r0-86-6.json",
+     "output": "Q"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1730,
+     "record": "r0-86-7.json",
+     "output": "Q"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1467,
+     "record": "r0-86-8.json",
+     "output": "Q"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1397,
+     "record": "r0-86-9.json",
+     "output": "Q"
+    }
+   ],
+   "points": 4,
+   "meetings": 3,
+   "hits": 8,
+   "tier": "Good",
+   "late": 2,
+   "p95": 1790
+  },
+  {
+   "league": "Open Weight",
+   "role": "Vision",
+   "design": "C",
+   "models": [
+    "Qwen/Qwen3-VL-8B-Instruct",
+    "Qwen/Qwen3-14B"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": false,
+     "ms": 1630,
+     "record": "r0-118-0.json",
+     "output": "r"
+    },
+    {
+     "case": 1,
+     "ok": false,
+     "ms": 1635,
+     "record": "r0-118-1.json",
+     "output": "r"
+    },
+    {
+     "case": 2,
+     "ok": false,
+     "ms": 1807,
+     "record": "r0-118-2.json",
+     "output": "r"
+    },
+    {
+     "case": 3,
+     "ok": false,
+     "ms": 2963,
+     "record": "r0-118-3.json",
+     "output": "r"
+    },
+    {
+     "case": 4,
+     "ok": false,
+     "ms": 2344,
+     "record": "r0-118-4.json",
+     "output": "r"
+    },
+    {
+     "case": 5,
+     "ok": false,
+     "ms": 1532,
+     "record": "r0-118-5.json",
+     "output": "r"
+    },
+    {
+     "case": 6,
+     "ok": false,
+     "ms": 1569,
+     "record": "r0-118-6.json",
+     "output": "r"
+    },
+    {
+     "case": 7,
+     "ok": false,
+     "ms": 1813,
+     "record": "r0-118-7.json",
+     "output": "r"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 1645,
+     "record": "r0-118-8.json",
+     "output": "r"
+    },
+    {
+     "case": 9,
+     "ok": false,
+     "ms": 1497,
+     "record": "r0-118-9.json",
+     "output": "r"
+    }
+   ],
+   "points": 2,
+   "meetings": 3,
+   "hits": 0,
+   "tier": "Bad",
+   "late": 0,
+   "p95": 2963
+  },
+  {
+   "league": "Open Weight",
+   "role": "Vision",
+   "design": "D",
+   "models": [
+    "Qwen/Qwen3-VL-32B-Instruct",
+    "Qwen/Qwen3-14B"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": false,
+     "ms": 1460,
+     "record": "r0-86-0.json",
+     "output": "r"
+    },
+    {
+     "case": 1,
+     "ok": false,
+     "ms": 1435,
+     "record": "r0-86-1.json",
+     "output": "r"
+    },
+    {
+     "case": 2,
+     "ok": false,
+     "ms": 3511,
+     "record": "r0-86-2.json",
+     "output": "r"
+    },
+    {
+     "case": 3,
+     "ok": false,
+     "ms": 1901,
+     "record": "r0-86-3.json",
+     "output": "r"
+    },
+    {
+     "case": 4,
+     "ok": false,
+     "ms": 1449,
+     "record": "r0-86-4.json",
+     "output": "r"
+    },
+    {
+     "case": 5,
+     "ok": false,
+     "ms": 1476,
+     "record": "r0-86-5.json",
+     "output": "r"
+    },
+    {
+     "case": 6,
+     "ok": false,
+     "ms": 2067,
+     "record": "r0-86-6.json",
+     "output": "r"
+    },
+    {
+     "case": 7,
+     "ok": false,
+     "ms": 1721,
+     "record": "r0-86-7.json",
+     "output": "r"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 1464,
+     "record": "r0-86-8.json",
+     "output": "r"
+    },
+    {
+     "case": 9,
+     "ok": false,
+     "ms": 1379,
+     "record": "r0-86-9.json",
+     "output": "r"
+    }
+   ],
+   "points": 0,
+   "meetings": 3,
+   "hits": 0,
+   "tier": "Bad",
+   "late": 0,
+   "p95": 3511
+  },
+  {
+   "league": "Open Weight",
+   "role": "Audio",
+   "design": "A",
+   "models": [
+    "openai/whisper-large-v3-turbo",
+    "Qwen/Qwen3-8B"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 13211,
+     "record": "r1-119-0.json",
+     "output": "q"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 2179,
+     "record": "r1-119-1.json",
+     "output": "q"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1958,
+     "record": "r1-119-2.json",
+     "output": "q"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 2459,
+     "record": "r1-119-3.json",
+     "output": "q"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1873,
+     "record": "r1-119-4.json",
+     "output": "q"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 2766,
+     "record": "r1-119-5.json",
+     "output": "q"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 2029,
+     "record": "r1-119-6.json",
+     "output": "q"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 3122,
+     "record": "r1-119-7.json",
+     "output": "q"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 3110,
+     "record": "r1-119-8.json",
+     "output": "q"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 2014,
+     "record": "r1-119-9.json",
+     "output": "q"
+    }
+   ],
+   "points": 0,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 13211
+  },
+  {
+   "league": "Open Weight",
+   "role": "Audio",
+   "design": "B",
+   "models": [
+    "openai/whisper-base.en",
+    "Qwen/Qwen3-8B"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 7084,
+     "record": "r1-87-0.json",
+     "output": "q"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 2188,
+     "record": "r1-87-1.json",
+     "output": "q"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1578,
+     "record": "r1-87-2.json",
+     "output": "q"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1632,
+     "record": "r1-87-3.json",
+     "output": "q"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1229,
+     "record": "r1-87-4.json",
+     "output": "q"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1441,
+     "record": "r1-87-5.json",
+     "output": "q"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1511,
+     "record": "r1-87-6.json",
+     "output": "q"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1195,
+     "record": "r1-87-7.json",
+     "output": "q"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1344,
+     "record": "r1-87-8.json",
+     "output": "q"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1471,
+     "record": "r1-87-9.json",
+     "output": "q"
+    }
+   ],
+   "points": 4,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 7084
+  },
+  {
+   "league": "Open Weight",
+   "role": "Audio",
+   "design": "C",
+   "models": [
+    "openai/whisper-large-v3-turbo",
+    "Qwen/Qwen3-14B"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 12996,
+     "record": "r1-119-0.json",
+     "output": "r"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 2343,
+     "record": "r1-119-1.json",
+     "output": "r"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 2026,
+     "record": "r1-119-2.json",
+     "output": "r"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 2567,
+     "record": "r1-119-3.json",
+     "output": "r"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1854,
+     "record": "r1-119-4.json",
+     "output": "r"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 3803,
+     "record": "r1-119-5.json",
+     "output": "r"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 2526,
+     "record": "r1-119-6.json",
+     "output": "r"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 3273,
+     "record": "r1-119-7.json",
+     "output": "r"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 2893,
+     "record": "r1-119-8.json",
+     "output": "r"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1999,
+     "record": "r1-119-9.json",
+     "output": "r"
+    }
+   ],
+   "points": 2,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 12996
+  },
+  {
+   "league": "Open Weight",
+   "role": "Audio",
+   "design": "D",
+   "models": [
+    "openai/whisper-base.en",
+    "Qwen/Qwen3-14B"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 6904,
+     "record": "r1-87-0.json",
+     "output": "r"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1765,
+     "record": "r1-87-1.json",
+     "output": "r"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1598,
+     "record": "r1-87-2.json",
+     "output": "r"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1343,
+     "record": "r1-87-3.json",
+     "output": "r"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1131,
+     "record": "r1-87-4.json",
+     "output": "r"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 2495,
+     "record": "r1-87-5.json",
+     "output": "r"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1490,
+     "record": "r1-87-6.json",
+     "output": "r"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1131,
+     "record": "r1-87-7.json",
+     "output": "r"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1203,
+     "record": "r1-87-8.json",
+     "output": "r"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1245,
+     "record": "r1-87-9.json",
+     "output": "r"
+    }
+   ],
+   "points": 6,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 6904
+  },
+  {
+   "league": "Open Weight",
+   "role": "Voice",
+   "design": "A",
+   "models": [
+    "Qwen/Qwen3-8B",
+    "hexgrad/Kokoro-82M"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 21347,
+     "record": "r2-113-0.json",
+     "output": "k"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 14523,
+     "record": "r2-113-1.json",
+     "output": "k"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 21742,
+     "record": "r2-113-2.json",
+     "output": "k"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 16923,
+     "record": "r2-113-3.json",
+     "output": "k"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 20929,
+     "record": "r2-113-4.json",
+     "output": "k"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 24862,
+     "record": "r2-113-5.json",
+     "output": "k"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 14585,
+     "record": "r2-113-6.json",
+     "output": "k"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 16302,
+     "record": "r2-113-7.json",
+     "output": "k"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 15577,
+     "record": "r2-113-8.json",
+     "output": "k"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 26015,
+     "record": "r2-113-9.json",
+     "output": "k"
+    }
+   ],
+   "points": 5,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": null
+  },
+  {
+   "league": "Open Weight",
+   "role": "Voice",
+   "design": "B",
+   "models": [
+    "Qwen/Qwen3-14B",
+    "hexgrad/Kokoro-82M"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 21169,
+     "record": "r2-114-0.json",
+     "output": "k"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 14420,
+     "record": "r2-114-1.json",
+     "output": "k"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 21624,
+     "record": "r2-114-2.json",
+     "output": "k"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 15484,
+     "record": "r2-114-3.json",
+     "output": "k"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 19425,
+     "record": "r2-114-4.json",
+     "output": "k"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 23971,
+     "record": "r2-114-5.json",
+     "output": "k"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 14385,
+     "record": "r2-114-6.json",
+     "output": "k"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 15543,
+     "record": "r2-114-7.json",
+     "output": "k"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 15092,
+     "record": "r2-114-8.json",
+     "output": "k"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 25568,
+     "record": "r2-114-9.json",
+     "output": "k"
+    }
+   ],
+   "points": 5,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": null
+  },
+  {
+   "league": "Open Weight",
+   "role": "Voice",
+   "design": "C",
+   "models": [
+    "Qwen/Qwen3-8B",
+    "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 503826,
+     "record": "r2-113-0.json",
+     "output": "t"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 503764,
+     "record": "r2-113-1.json",
+     "output": "t"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 503764,
+     "record": "r2-113-2.json",
+     "output": "t"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 505085,
+     "record": "r2-113-3.json",
+     "output": "t"
+    },
+    {
+     "case": 4,
+     "ok": false,
+     "ms": 505167,
+     "record": "r2-113-4.json",
+     "output": "t"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 504551,
+     "record": "r2-113-5.json",
+     "output": "t"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 503854,
+     "record": "r2-113-6.json",
+     "output": "t"
+    },
+    {
+     "case": 7,
+     "ok": false,
+     "ms": 504411,
+     "record": "r2-113-7.json",
+     "output": "t"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 504131,
+     "record": "r2-113-8.json",
+     "output": "t"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 504055,
+     "record": "r2-113-9.json",
+     "output": "t"
+    }
+   ],
+   "points": 1,
+   "meetings": 3,
+   "hits": 7,
+   "tier": "Acceptable",
+   "late": 1,
+   "p95": null
+  },
+  {
+   "league": "Open Weight",
+   "role": "Voice",
+   "design": "D",
+   "models": [
+    "Qwen/Qwen3-14B",
+    "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 503648,
+     "record": "r2-114-0.json",
+     "output": "t"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 503661,
+     "record": "r2-114-1.json",
+     "output": "t"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 503646,
+     "record": "r2-114-2.json",
+     "output": "t"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 503646,
+     "record": "r2-114-3.json",
+     "output": "t"
+    },
+    {
+     "case": 4,
+     "ok": false,
+     "ms": 503663,
+     "record": "r2-114-4.json",
+     "output": "t"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 503660,
+     "record": "r2-114-5.json",
+     "output": "t"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 503654,
+     "record": "r2-114-6.json",
+     "output": "t"
+    },
+    {
+     "case": 7,
+     "ok": false,
+     "ms": 503652,
+     "record": "r2-114-7.json",
+     "output": "t"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 503646,
+     "record": "r2-114-8.json",
+     "output": "t"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 503608,
+     "record": "r2-114-9.json",
+     "output": "t"
+    }
+   ],
+   "points": 1,
+   "meetings": 3,
+   "hits": 7,
+   "tier": "Acceptable",
+   "late": 1,
+   "p95": null
+  },
+  {
+   "league": "Open Weight",
+   "role": "Reasoning",
+   "design": "A",
+   "models": [
+    "Qwen/Qwen3-32B",
+    "Qwen/Qwen3-8B"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1899,
+     "record": "r3-81-0.json",
+     "output": "q"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1596,
+     "record": "r3-81-1.json",
+     "output": "q"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1547,
+     "record": "r3-81-2.json",
+     "output": "q"
+    },
+    {
+     "case": 3,
+     "ok": false,
+     "ms": 3188,
+     "record": "r3-81-3.json",
+     "output": "q"
+    },
+    {
+     "case": 4,
+     "ok": false,
+     "ms": 2097,
+     "record": "r3-81-4.json",
+     "output": "q"
+    },
+    {
+     "case": 5,
+     "ok": false,
+     "ms": 3118,
+     "record": "r3-81-5.json",
+     "output": "q"
+    },
+    {
+     "case": 6,
+     "ok": false,
+     "ms": 2651,
+     "record": "r3-81-6.json",
+     "output": "q"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1899,
+     "record": "r3-81-7.json",
+     "output": "q"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 2815,
+     "record": "r3-81-8.json",
+     "output": "q"
+    },
+    {
+     "case": 9,
+     "ok": false,
+     "ms": 2732,
+     "record": "r3-81-9.json",
+     "output": "q"
+    }
+   ],
+   "points": 0,
+   "meetings": 3,
+   "hits": 4,
+   "tier": "Bad",
+   "late": 0,
+   "p95": 3188
+  },
+  {
+   "league": "Open Weight",
+   "role": "Reasoning",
+   "design": "B",
+   "models": [
+    "Qwen/Qwen3-14B",
+    "Qwen/Qwen3-8B"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1781,
+     "record": "r3-114-0.json",
+     "output": "q"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1941,
+     "record": "r3-114-1.json",
+     "output": "q"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1825,
+     "record": "r3-114-2.json",
+     "output": "q"
+    },
+    {
+     "case": 3,
+     "ok": false,
+     "ms": 2806,
+     "record": "r3-114-3.json",
+     "output": "q"
+    },
+    {
+     "case": 4,
+     "ok": false,
+     "ms": 2476,
+     "record": "r3-114-4.json",
+     "output": "q"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1898,
+     "record": "r3-114-5.json",
+     "output": "q"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1926,
+     "record": "r3-114-6.json",
+     "output": "q"
+    },
+    {
+     "case": 7,
+     "ok": false,
+     "ms": 2777,
+     "record": "r3-114-7.json",
+     "output": "q"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 2757,
+     "record": "r3-114-8.json",
+     "output": "q"
+    },
+    {
+     "case": 9,
+     "ok": false,
+     "ms": 2857,
+     "record": "r3-114-9.json",
+     "output": "q"
+    }
+   ],
+   "points": 2,
+   "meetings": 3,
+   "hits": 5,
+   "tier": "Bad",
+   "late": 0,
+   "p95": 2857
+  },
+  {
+   "league": "Open Weight",
+   "role": "Reasoning",
+   "design": "C",
+   "models": [
+    "Qwen/Qwen3-32B",
+    "Qwen/Qwen3-VL-8B-Instruct"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1936,
+     "record": "r3-81-0.json",
+     "output": "v"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1660,
+     "record": "r3-81-1.json",
+     "output": "v"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1607,
+     "record": "r3-81-2.json",
+     "output": "v"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1572,
+     "record": "r3-81-3.json",
+     "output": "v"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1746,
+     "record": "r3-81-4.json",
+     "output": "v"
+    },
+    {
+     "case": 5,
+     "ok": false,
+     "ms": 2809,
+     "record": "r3-81-5.json",
+     "output": "v"
+    },
+    {
+     "case": 6,
+     "ok": false,
+     "ms": 1789,
+     "record": "r3-81-6.json",
+     "output": "v"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 2071,
+     "record": "r3-81-7.json",
+     "output": "v"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 2000,
+     "record": "r3-81-8.json",
+     "output": "v"
+    },
+    {
+     "case": 9,
+     "ok": false,
+     "ms": 2091,
+     "record": "r3-81-9.json",
+     "output": "v"
+    }
+   ],
+   "points": 4,
+   "meetings": 3,
+   "hits": 6,
+   "tier": "Acceptable",
+   "late": 0,
+   "p95": 2809
+  },
+  {
+   "league": "Open Weight",
+   "role": "Reasoning",
+   "design": "D",
+   "models": [
+    "Qwen/Qwen3-14B",
+    "Qwen/Qwen3-VL-8B-Instruct"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1804,
+     "record": "r3-114-0.json",
+     "output": "v"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1845,
+     "record": "r3-114-1.json",
+     "output": "v"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1916,
+     "record": "r3-114-2.json",
+     "output": "v"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 2020,
+     "record": "r3-114-3.json",
+     "output": "v"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1896,
+     "record": "r3-114-4.json",
+     "output": "v"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1910,
+     "record": "r3-114-5.json",
+     "output": "v"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1911,
+     "record": "r3-114-6.json",
+     "output": "v"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1950,
+     "record": "r3-114-7.json",
+     "output": "v"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 3212,
+     "record": "r3-114-8.json",
+     "output": "v"
+    },
+    {
+     "case": 9,
+     "ok": false,
+     "ms": 2911,
+     "record": "r3-114-9.json",
+     "output": "v"
+    }
+   ],
+   "points": 6,
+   "meetings": 3,
+   "hits": 8,
+   "tier": "Good",
+   "late": 0,
+   "p95": 3212
+  },
+  {
+   "league": "Open Weight",
+   "role": "Computer use",
+   "design": "A",
+   "models": [
+    "Qwen/Qwen3-32B",
+    "Qwen/Qwen3-VL-8B-Instruct"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1317,
+     "record": "r4-81-0.json",
+     "output": "v"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1363,
+     "record": "r4-81-1.json",
+     "output": "v"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1265,
+     "record": "r4-81-2.json",
+     "output": "v"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1493,
+     "record": "r4-81-3.json",
+     "output": "v"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1356,
+     "record": "r4-81-4.json",
+     "output": "v"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1349,
+     "record": "r4-81-5.json",
+     "output": "v"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1666,
+     "record": "r4-81-6.json",
+     "output": "v"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1699,
+     "record": "r4-81-7.json",
+     "output": "v"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1244,
+     "record": "r4-81-8.json",
+     "output": "v"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1319,
+     "record": "r4-81-9.json",
+     "output": "v"
+    }
+   ],
+   "points": 6,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 1699
+  },
+  {
+   "league": "Open Weight",
+   "role": "Computer use",
+   "design": "B",
+   "models": [
+    "Qwen/Qwen3-14B",
+    "Qwen/Qwen3-VL-8B-Instruct"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1370,
+     "record": "r4-114-0.json",
+     "output": "v"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 3631,
+     "record": "r4-114-1.json",
+     "output": "v"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 3181,
+     "record": "r4-114-2.json",
+     "output": "v"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1805,
+     "record": "r4-114-3.json",
+     "output": "v"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1278,
+     "record": "r4-114-4.json",
+     "output": "v"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1364,
+     "record": "r4-114-5.json",
+     "output": "v"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1331,
+     "record": "r4-114-6.json",
+     "output": "v"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1233,
+     "record": "r4-114-7.json",
+     "output": "v"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1250,
+     "record": "r4-114-8.json",
+     "output": "v"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1160,
+     "record": "r4-114-9.json",
+     "output": "v"
+    }
+   ],
+   "points": 0,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 3631
+  },
+  {
+   "league": "Open Weight",
+   "role": "Computer use",
+   "design": "C",
+   "models": [
+    "Qwen/Qwen3-32B",
+    "Qwen/Qwen3-VL-32B-Instruct"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1228,
+     "record": "r4-81-0.json",
+     "output": "V"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1276,
+     "record": "r4-81-1.json",
+     "output": "V"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1222,
+     "record": "r4-81-2.json",
+     "output": "V"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1400,
+     "record": "r4-81-3.json",
+     "output": "V"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1539,
+     "record": "r4-81-4.json",
+     "output": "V"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1379,
+     "record": "r4-81-5.json",
+     "output": "V"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1639,
+     "record": "r4-81-6.json",
+     "output": "V"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1372,
+     "record": "r4-81-7.json",
+     "output": "V"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1251,
+     "record": "r4-81-8.json",
+     "output": "V"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1778,
+     "record": "r4-81-9.json",
+     "output": "V"
+    }
+   ],
+   "points": 4,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 1778
+  },
+  {
+   "league": "Open Weight",
+   "role": "Computer use",
+   "design": "D",
+   "models": [
+    "Qwen/Qwen3-14B",
+    "Qwen/Qwen3-VL-32B-Instruct"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1212,
+     "record": "r4-114-0.json",
+     "output": "V"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 3542,
+     "record": "r4-114-1.json",
+     "output": "V"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 3121,
+     "record": "r4-114-2.json",
+     "output": "V"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1779,
+     "record": "r4-114-3.json",
+     "output": "V"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1249,
+     "record": "r4-114-4.json",
+     "output": "V"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 2046,
+     "record": "r4-114-5.json",
+     "output": "V"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1441,
+     "record": "r4-114-6.json",
+     "output": "V"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1153,
+     "record": "r4-114-7.json",
+     "output": "V"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1182,
+     "record": "r4-114-8.json",
+     "output": "V"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1154,
+     "record": "r4-114-9.json",
+     "output": "V"
+    }
+   ],
+   "points": 2,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 3542
+  },
+  {
+   "league": "Open Weight",
+   "role": "Generative creation",
+   "design": "A",
+   "models": [
+    "Qwen/Qwen3-32B",
+    "black-forest-labs/FLUX.1-schnell"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 6669,
+     "record": "r5-81-0.json",
+     "output": "f"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 6715,
+     "record": "r5-81-1.json",
+     "output": "f"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 4877,
+     "record": "r5-81-2.json",
+     "output": "f"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 5968,
+     "record": "r5-81-3.json",
+     "output": "f"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 4934,
+     "record": "r5-81-4.json",
+     "output": "f"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 5359,
+     "record": "r5-81-5.json",
+     "output": "f"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 6132,
+     "record": "r5-81-6.json",
+     "output": "f"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 6338,
+     "record": "r5-81-7.json",
+     "output": "f"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 4995,
+     "record": "r5-81-8.json",
+     "output": "f"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 5981,
+     "record": "r5-81-9.json",
+     "output": "f"
+    }
+   ],
+   "points": 0,
+   "meetings": 1,
+   "hits": 9,
+   "tier": "Better",
+   "late": 1,
+   "p95": 6715
+  },
+  {
+   "league": "Open Weight",
+   "role": "Generative creation",
+   "design": "B",
+   "models": [
+    "Qwen/Qwen3-14B",
+    "black-forest-labs/FLUX.1-schnell"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 9201,
+     "record": "r5-114-0.json",
+     "output": "f"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 8944,
+     "record": "r5-114-1.json",
+     "output": "f"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 3954,
+     "record": "r5-114-2.json",
+     "output": "f"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 5477,
+     "record": "r5-114-3.json",
+     "output": "f"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 5299,
+     "record": "r5-114-4.json",
+     "output": "f"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 4258,
+     "record": "r5-114-5.json",
+     "output": "f"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 6579,
+     "record": "r5-114-6.json",
+     "output": "f"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 4507,
+     "record": "r5-114-7.json",
+     "output": "f"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 4728,
+     "record": "r5-114-8.json",
+     "output": "f"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 7015,
+     "record": "r5-114-9.json",
+     "output": "f"
+    }
+   ],
+   "points": 2,
+   "meetings": 1,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 9201
+  },
+  {
+   "league": "Open Weight",
+   "role": "Generative creation",
+   "design": "C",
+   "models": [
+    "Qwen/Qwen3-32B",
+    "Qwen/Qwen-Image-2512"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "Qwen/Qwen-Image-2512"
+   ]
+  },
+  {
+   "league": "Open Weight",
+   "role": "Generative creation",
+   "design": "D",
+   "models": [
+    "Qwen/Qwen3-14B",
+    "Qwen/Qwen-Image-2512"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "Qwen/Qwen-Image-2512"
+   ]
+  },
+  {
+   "league": "Open Weight",
+   "role": "Science",
+   "design": "A",
+   "models": [
+    "Qwen/Qwen3-VL-32B-Instruct",
+    "Qwen/Qwen3-32B"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": false,
+     "ms": 2010,
+     "record": "r6-86-0.json",
+     "output": "Q"
+    },
+    {
+     "case": 1,
+     "ok": false,
+     "ms": 1857,
+     "record": "r6-86-1.json",
+     "output": "Q"
+    },
+    {
+     "case": 2,
+     "ok": false,
+     "ms": 2085,
+     "record": "r6-86-2.json",
+     "output": "Q"
+    },
+    {
+     "case": 3,
+     "ok": false,
+     "ms": 1891,
+     "record": "r6-86-3.json",
+     "output": "Q"
+    },
+    {
+     "case": 4,
+     "ok": false,
+     "ms": 2018,
+     "record": "r6-86-4.json",
+     "output": "Q"
+    },
+    {
+     "case": 5,
+     "ok": false,
+     "ms": 2037,
+     "record": "r6-86-5.json",
+     "output": "Q"
+    },
+    {
+     "case": 6,
+     "ok": false,
+     "ms": 1846,
+     "record": "r6-86-6.json",
+     "output": "Q"
+    },
+    {
+     "case": 7,
+     "ok": false,
+     "ms": 2047,
+     "record": "r6-86-7.json",
+     "output": "Q"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1447,
+     "record": "r6-86-8.json",
+     "output": "Q"
+    },
+    {
+     "case": 9,
+     "ok": false,
+     "ms": 2435,
+     "record": "r6-86-9.json",
+     "output": "Q"
+    }
+   ],
+   "points": 6,
+   "meetings": 3,
+   "hits": 1,
+   "tier": "Bad",
+   "late": 1,
+   "p95": 2435
+  },
+  {
+   "league": "Open Weight",
+   "role": "Science",
+   "design": "B",
+   "models": [
+    "Qwen/Qwen3-VL-8B-Instruct",
+    "Qwen/Qwen3-32B"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": false,
+     "ms": 2101,
+     "record": "r6-118-0.json",
+     "output": "Q"
+    },
+    {
+     "case": 1,
+     "ok": false,
+     "ms": 2245,
+     "record": "r6-118-1.json",
+     "output": "Q"
+    },
+    {
+     "case": 2,
+     "ok": false,
+     "ms": 2485,
+     "record": "r6-118-2.json",
+     "output": "Q"
+    },
+    {
+     "case": 3,
+     "ok": false,
+     "ms": 2205,
+     "record": "r6-118-3.json",
+     "output": "Q"
+    },
+    {
+     "case": 4,
+     "ok": false,
+     "ms": 2323,
+     "record": "r6-118-4.json",
+     "output": "Q"
+    },
+    {
+     "case": 5,
+     "ok": false,
+     "ms": 2101,
+     "record": "r6-118-5.json",
+     "output": "Q"
+    },
+    {
+     "case": 6,
+     "ok": false,
+     "ms": 2441,
+     "record": "r6-118-6.json",
+     "output": "Q"
+    },
+    {
+     "case": 7,
+     "ok": false,
+     "ms": 2315,
+     "record": "r6-118-7.json",
+     "output": "Q"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1593,
+     "record": "r6-118-8.json",
+     "output": "Q"
+    },
+    {
+     "case": 9,
+     "ok": false,
+     "ms": 2137,
+     "record": "r6-118-9.json",
+     "output": "Q"
+    }
+   ],
+   "points": 4,
+   "meetings": 3,
+   "hits": 1,
+   "tier": "Bad",
+   "late": 1,
+   "p95": 2485
+  },
+  {
+   "league": "Open Weight",
+   "role": "Science",
+   "design": "C",
+   "models": [
+    "Qwen/Qwen3-VL-32B-Instruct",
+    "Qwen/Qwen3-14B"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": false,
+     "ms": 1550,
+     "record": "r6-86-0.json",
+     "output": "r"
+    },
+    {
+     "case": 1,
+     "ok": false,
+     "ms": 1425,
+     "record": "r6-86-1.json",
+     "output": "r"
+    },
+    {
+     "case": 2,
+     "ok": false,
+     "ms": 1587,
+     "record": "r6-86-2.json",
+     "output": "r"
+    },
+    {
+     "case": 3,
+     "ok": false,
+     "ms": 1398,
+     "record": "r6-86-3.json",
+     "output": "r"
+    },
+    {
+     "case": 4,
+     "ok": false,
+     "ms": 4355,
+     "record": "r6-86-4.json",
+     "output": "r"
+    },
+    {
+     "case": 5,
+     "ok": false,
+     "ms": 1867,
+     "record": "r6-86-5.json",
+     "output": "r"
+    },
+    {
+     "case": 6,
+     "ok": false,
+     "ms": 1487,
+     "record": "r6-86-6.json",
+     "output": "r"
+    },
+    {
+     "case": 7,
+     "ok": false,
+     "ms": 1477,
+     "record": "r6-86-7.json",
+     "output": "r"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 1454,
+     "record": "r6-86-8.json",
+     "output": "r"
+    },
+    {
+     "case": 9,
+     "ok": false,
+     "ms": 2079,
+     "record": "r6-86-9.json",
+     "output": "r"
+    }
+   ],
+   "points": 0,
+   "meetings": 3,
+   "hits": 0,
+   "tier": "Bad",
+   "late": 0,
+   "p95": 4355
+  },
+  {
+   "league": "Open Weight",
+   "role": "Science",
+   "design": "D",
+   "models": [
+    "Qwen/Qwen3-VL-8B-Instruct",
+    "Qwen/Qwen3-14B"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": false,
+     "ms": 1550,
+     "record": "r6-118-0.json",
+     "output": "r"
+    },
+    {
+     "case": 1,
+     "ok": false,
+     "ms": 1651,
+     "record": "r6-118-1.json",
+     "output": "r"
+    },
+    {
+     "case": 2,
+     "ok": false,
+     "ms": 1930,
+     "record": "r6-118-2.json",
+     "output": "r"
+    },
+    {
+     "case": 3,
+     "ok": false,
+     "ms": 1696,
+     "record": "r6-118-3.json",
+     "output": "r"
+    },
+    {
+     "case": 4,
+     "ok": false,
+     "ms": 3436,
+     "record": "r6-118-4.json",
+     "output": "r"
+    },
+    {
+     "case": 5,
+     "ok": false,
+     "ms": 1946,
+     "record": "r6-118-5.json",
+     "output": "r"
+    },
+    {
+     "case": 6,
+     "ok": false,
+     "ms": 2098,
+     "record": "r6-118-6.json",
+     "output": "r"
+    },
+    {
+     "case": 7,
+     "ok": false,
+     "ms": 2047,
+     "record": "r6-118-7.json",
+     "output": "r"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 1750,
+     "record": "r6-118-8.json",
+     "output": "r"
+    },
+    {
+     "case": 9,
+     "ok": false,
+     "ms": 1702,
+     "record": "r6-118-9.json",
+     "output": "r"
+    }
+   ],
+   "points": 2,
+   "meetings": 3,
+   "hits": 0,
+   "tier": "Bad",
+   "late": 0,
+   "p95": 3436
+  },
+  {
+   "league": "Open Weight",
+   "role": "Memory",
+   "design": "A",
+   "models": [
+    "Qwen/Qwen3-Embedding-0.6B",
+    "Qwen/Qwen3-8B"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 2821,
+     "record": "r7-101-0.json",
+     "output": "q"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1177,
+     "record": "r7-101-1.json",
+     "output": "q"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1901,
+     "record": "r7-101-2.json",
+     "output": "q"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1180,
+     "record": "r7-101-3.json",
+     "output": "q"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1435,
+     "record": "r7-101-4.json",
+     "output": "q"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1066,
+     "record": "r7-101-5.json",
+     "output": "q"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1338,
+     "record": "r7-101-6.json",
+     "output": "q"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1171,
+     "record": "r7-101-7.json",
+     "output": "q"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 1118,
+     "record": "r7-101-8.json",
+     "output": "q"
+    },
+    {
+     "case": 9,
+     "ok": false,
+     "ms": 1486,
+     "record": "r7-101-9.json",
+     "output": "q"
+    }
+   ],
+   "points": 4,
+   "meetings": 3,
+   "hits": 8,
+   "tier": "Good",
+   "late": 0,
+   "p95": 2821
+  },
+  {
+   "league": "Open Weight",
+   "role": "Memory",
+   "design": "B",
+   "models": [
+    "Qwen/Qwen3-Embedding-4B",
+    "Qwen/Qwen3-8B"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 2878,
+     "record": "r7-69-0.json",
+     "output": "q"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 2077,
+     "record": "r7-69-1.json",
+     "output": "q"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 3818,
+     "record": "r7-69-2.json",
+     "output": "q"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 2340,
+     "record": "r7-69-3.json",
+     "output": "q"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1762,
+     "record": "r7-69-4.json",
+     "output": "q"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1474,
+     "record": "r7-69-5.json",
+     "output": "q"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 2685,
+     "record": "r7-69-6.json",
+     "output": "q"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1208,
+     "record": "r7-69-7.json",
+     "output": "q"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 2473,
+     "record": "r7-69-8.json",
+     "output": "q"
+    },
+    {
+     "case": 9,
+     "ok": false,
+     "ms": 1350,
+     "record": "r7-69-9.json",
+     "output": "q"
+    }
+   ],
+   "points": 0,
+   "meetings": 3,
+   "hits": 8,
+   "tier": "Good",
+   "late": 0,
+   "p95": 3818
+  },
+  {
+   "league": "Open Weight",
+   "role": "Memory",
+   "design": "C",
+   "models": [
+    "Qwen/Qwen3-Embedding-0.6B",
+    "Qwen/Qwen3-14B"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1623,
+     "record": "r7-101-0.json",
+     "output": "r"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1103,
+     "record": "r7-101-1.json",
+     "output": "r"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1562,
+     "record": "r7-101-2.json",
+     "output": "r"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 2428,
+     "record": "r7-101-3.json",
+     "output": "r"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1201,
+     "record": "r7-101-4.json",
+     "output": "r"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1175,
+     "record": "r7-101-5.json",
+     "output": "r"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1144,
+     "record": "r7-101-6.json",
+     "output": "r"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1073,
+     "record": "r7-101-7.json",
+     "output": "r"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 1452,
+     "record": "r7-101-8.json",
+     "output": "r"
+    },
+    {
+     "case": 9,
+     "ok": false,
+     "ms": 1333,
+     "record": "r7-101-9.json",
+     "output": "r"
+    }
+   ],
+   "points": 6,
+   "meetings": 3,
+   "hits": 8,
+   "tier": "Good",
+   "late": 0,
+   "p95": 2428
+  },
+  {
+   "league": "Open Weight",
+   "role": "Memory",
+   "design": "D",
+   "models": [
+    "Qwen/Qwen3-Embedding-4B",
+    "Qwen/Qwen3-14B"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 2540,
+     "record": "r7-69-0.json",
+     "output": "r"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1732,
+     "record": "r7-69-1.json",
+     "output": "r"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 3809,
+     "record": "r7-69-2.json",
+     "output": "r"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 2115,
+     "record": "r7-69-3.json",
+     "output": "r"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1689,
+     "record": "r7-69-4.json",
+     "output": "r"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1487,
+     "record": "r7-69-5.json",
+     "output": "r"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 2460,
+     "record": "r7-69-6.json",
+     "output": "r"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1166,
+     "record": "r7-69-7.json",
+     "output": "r"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 2587,
+     "record": "r7-69-8.json",
+     "output": "r"
+    },
+    {
+     "case": 9,
+     "ok": false,
+     "ms": 1245,
+     "record": "r7-69-9.json",
+     "output": "r"
+    }
+   ],
+   "points": 2,
+   "meetings": 3,
+   "hits": 8,
+   "tier": "Good",
+   "late": 0,
+   "p95": 3809
+  },
+  {
+   "league": "Open Weight",
+   "role": "Verification",
+   "design": "A",
+   "models": [
+    "Qwen/Qwen3-VL-8B-Instruct",
+    "Qwen/Qwen3-32B"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": false,
+     "ms": 1440,
+     "record": "r8-118-0.json",
+     "output": "Q"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1377,
+     "record": "r8-118-1.json",
+     "output": "Q"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1563,
+     "record": "r8-118-2.json",
+     "output": "Q"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1366,
+     "record": "r8-118-3.json",
+     "output": "Q"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1467,
+     "record": "r8-118-4.json",
+     "output": "Q"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1863,
+     "record": "r8-118-5.json",
+     "output": "Q"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1415,
+     "record": "r8-118-6.json",
+     "output": "Q"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1336,
+     "record": "r8-118-7.json",
+     "output": "Q"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1434,
+     "record": "r8-118-8.json",
+     "output": "Q"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1403,
+     "record": "r8-118-9.json",
+     "output": "Q"
+    }
+   ],
+   "points": 2,
+   "meetings": 3,
+   "hits": 9,
+   "tier": "Better",
+   "late": 2,
+   "p95": 1863
+  },
+  {
+   "league": "Open Weight",
+   "role": "Verification",
+   "design": "B",
+   "models": [
+    "Qwen/Qwen3-VL-32B-Instruct",
+    "Qwen/Qwen3-32B"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": false,
+     "ms": 1387,
+     "record": "r8-86-0.json",
+     "output": "Q"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1265,
+     "record": "r8-86-1.json",
+     "output": "Q"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1312,
+     "record": "r8-86-2.json",
+     "output": "Q"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1548,
+     "record": "r8-86-3.json",
+     "output": "Q"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1307,
+     "record": "r8-86-4.json",
+     "output": "Q"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1370,
+     "record": "r8-86-5.json",
+     "output": "Q"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 2183,
+     "record": "r8-86-6.json",
+     "output": "Q"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1583,
+     "record": "r8-86-7.json",
+     "output": "Q"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1352,
+     "record": "r8-86-8.json",
+     "output": "Q"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1502,
+     "record": "r8-86-9.json",
+     "output": "Q"
+    }
+   ],
+   "points": 0,
+   "meetings": 3,
+   "hits": 9,
+   "tier": "Better",
+   "late": 2,
+   "p95": 2183
+  },
+  {
+   "league": "Open Weight",
+   "role": "Verification",
+   "design": "C",
+   "models": [
+    "Qwen/Qwen3-VL-8B-Instruct",
+    "Qwen/Qwen3-14B"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1387,
+     "record": "r8-118-0.json",
+     "output": "r"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1360,
+     "record": "r8-118-1.json",
+     "output": "r"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1526,
+     "record": "r8-118-2.json",
+     "output": "r"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1389,
+     "record": "r8-118-3.json",
+     "output": "r"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1411,
+     "record": "r8-118-4.json",
+     "output": "r"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 2071,
+     "record": "r8-118-5.json",
+     "output": "r"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1611,
+     "record": "r8-118-6.json",
+     "output": "r"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1289,
+     "record": "r8-118-7.json",
+     "output": "r"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1342,
+     "record": "r8-118-8.json",
+     "output": "r"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1527,
+     "record": "r8-118-9.json",
+     "output": "r"
+    }
+   ],
+   "points": 6,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 2071
+  },
+  {
+   "league": "Open Weight",
+   "role": "Verification",
+   "design": "D",
+   "models": [
+    "Qwen/Qwen3-VL-32B-Instruct",
+    "Qwen/Qwen3-14B"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1370,
+     "record": "r8-86-0.json",
+     "output": "r"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1183,
+     "record": "r8-86-1.json",
+     "output": "r"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1474,
+     "record": "r8-86-2.json",
+     "output": "r"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1444,
+     "record": "r8-86-3.json",
+     "output": "r"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1267,
+     "record": "r8-86-4.json",
+     "output": "r"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1421,
+     "record": "r8-86-5.json",
+     "output": "r"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 2185,
+     "record": "r8-86-6.json",
+     "output": "r"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1613,
+     "record": "r8-86-7.json",
+     "output": "r"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1356,
+     "record": "r8-86-8.json",
+     "output": "r"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1513,
+     "record": "r8-86-9.json",
+     "output": "r"
+    }
+   ],
+   "points": 4,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 2185
+  },
+  {
+   "league": "Open Weight",
+   "role": "Recovery",
+   "design": "A",
+   "models": [
+    "Qwen/Qwen3-8B",
+    "Qwen/Qwen3-32B"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1272,
+     "record": "r9-113-0.json",
+     "output": "Q"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 3499,
+     "record": "r9-113-1.json",
+     "output": "Q"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 2115,
+     "record": "r9-113-2.json",
+     "output": "Q"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1770,
+     "record": "r9-113-3.json",
+     "output": "Q"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 2603,
+     "record": "r9-113-4.json",
+     "output": "Q"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 2459,
+     "record": "r9-113-5.json",
+     "output": "Q"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1147,
+     "record": "r9-113-6.json",
+     "output": "Q"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 2277,
+     "record": "r9-113-7.json",
+     "output": "Q"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1592,
+     "record": "r9-113-8.json",
+     "output": "Q"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1234,
+     "record": "r9-113-9.json",
+     "output": "Q"
+    }
+   ],
+   "points": 2,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 3499
+  },
+  {
+   "league": "Open Weight",
+   "role": "Recovery",
+   "design": "B",
+   "models": [
+    "Qwen/Qwen3-14B",
+    "Qwen/Qwen3-32B"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1227,
+     "record": "r9-114-0.json",
+     "output": "Q"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1287,
+     "record": "r9-114-1.json",
+     "output": "Q"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1269,
+     "record": "r9-114-2.json",
+     "output": "Q"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 3674,
+     "record": "r9-114-3.json",
+     "output": "Q"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 2203,
+     "record": "r9-114-4.json",
+     "output": "Q"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1946,
+     "record": "r9-114-5.json",
+     "output": "Q"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1188,
+     "record": "r9-114-6.json",
+     "output": "Q"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1319,
+     "record": "r9-114-7.json",
+     "output": "Q"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1369,
+     "record": "r9-114-8.json",
+     "output": "Q"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1112,
+     "record": "r9-114-9.json",
+     "output": "Q"
+    }
+   ],
+   "points": 0,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 3674
+  },
+  {
+   "league": "Open Weight",
+   "role": "Recovery",
+   "design": "C",
+   "models": [
+    "Qwen/Qwen3-8B",
+    "Qwen/Qwen3-VL-32B-Instruct"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1273,
+     "record": "r9-113-0.json",
+     "output": "V"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 3330,
+     "record": "r9-113-1.json",
+     "output": "V"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 2133,
+     "record": "r9-113-2.json",
+     "output": "V"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1669,
+     "record": "r9-113-3.json",
+     "output": "V"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 2686,
+     "record": "r9-113-4.json",
+     "output": "V"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 2432,
+     "record": "r9-113-5.json",
+     "output": "V"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1158,
+     "record": "r9-113-6.json",
+     "output": "V"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 2312,
+     "record": "r9-113-7.json",
+     "output": "V"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1612,
+     "record": "r9-113-8.json",
+     "output": "V"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1173,
+     "record": "r9-113-9.json",
+     "output": "V"
+    }
+   ],
+   "points": 4,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 3330
+  },
+  {
+   "league": "Open Weight",
+   "role": "Recovery",
+   "design": "D",
+   "models": [
+    "Qwen/Qwen3-14B",
+    "Qwen/Qwen3-VL-32B-Instruct"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1127,
+     "record": "r9-114-0.json",
+     "output": "V"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1264,
+     "record": "r9-114-1.json",
+     "output": "V"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1389,
+     "record": "r9-114-2.json",
+     "output": "V"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 3270,
+     "record": "r9-114-3.json",
+     "output": "V"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 2071,
+     "record": "r9-114-4.json",
+     "output": "V"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1883,
+     "record": "r9-114-5.json",
+     "output": "V"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1177,
+     "record": "r9-114-6.json",
+     "output": "V"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1292,
+     "record": "r9-114-7.json",
+     "output": "V"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1304,
+     "record": "r9-114-8.json",
+     "output": "V"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1119,
+     "record": "r9-114-9.json",
+     "output": "V"
+    }
+   ],
+   "points": 6,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 3270
+  },
+  {
+   "league": "Open Weight",
+   "role": "Resource control",
+   "design": "A",
+   "models": [
+    "Qwen/Qwen3-8B",
+    "Qwen/Qwen3-32B"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": false,
+     "ms": 3371,
+     "record": "r10-113-0.json",
+     "output": "Q"
+    },
+    {
+     "case": 1,
+     "ok": false,
+     "ms": 2761,
+     "record": "r10-113-1.json",
+     "output": "Q"
+    },
+    {
+     "case": 2,
+     "ok": false,
+     "ms": 2769,
+     "record": "r10-113-2.json",
+     "output": "Q"
+    },
+    {
+     "case": 3,
+     "ok": false,
+     "ms": 2980,
+     "record": "r10-113-3.json",
+     "output": "Q"
+    },
+    {
+     "case": 4,
+     "ok": false,
+     "ms": 2497,
+     "record": "r10-113-4.json",
+     "output": "Q"
+    },
+    {
+     "case": 5,
+     "ok": false,
+     "ms": 2633,
+     "record": "r10-113-5.json",
+     "output": "Q"
+    },
+    {
+     "case": 6,
+     "ok": false,
+     "ms": 2443,
+     "record": "r10-113-6.json",
+     "output": "Q"
+    },
+    {
+     "case": 7,
+     "ok": false,
+     "ms": 2612,
+     "record": "r10-113-7.json",
+     "output": "Q"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 2624,
+     "record": "r10-113-8.json",
+     "output": "Q"
+    },
+    {
+     "case": 9,
+     "ok": false,
+     "ms": 2692,
+     "record": "r10-113-9.json",
+     "output": "Q"
+    }
+   ],
+   "points": 0,
+   "meetings": 3,
+   "hits": 0,
+   "tier": "Bad",
+   "late": 0,
+   "p95": 3371
+  },
+  {
+   "league": "Open Weight",
+   "role": "Resource control",
+   "design": "B",
+   "models": [
+    "Qwen/Qwen3-14B",
+    "Qwen/Qwen3-32B"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1772,
+     "record": "r10-114-0.json",
+     "output": "Q"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1954,
+     "record": "r10-114-1.json",
+     "output": "Q"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1919,
+     "record": "r10-114-2.json",
+     "output": "Q"
+    },
+    {
+     "case": 3,
+     "ok": false,
+     "ms": 2363,
+     "record": "r10-114-3.json",
+     "output": "Q"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 2581,
+     "record": "r10-114-4.json",
+     "output": "Q"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1957,
+     "record": "r10-114-5.json",
+     "output": "Q"
+    },
+    {
+     "case": 6,
+     "ok": false,
+     "ms": 2163,
+     "record": "r10-114-6.json",
+     "output": "Q"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1828,
+     "record": "r10-114-7.json",
+     "output": "Q"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 2153,
+     "record": "r10-114-8.json",
+     "output": "Q"
+    },
+    {
+     "case": 9,
+     "ok": false,
+     "ms": 2590,
+     "record": "r10-114-9.json",
+     "output": "Q"
+    }
+   ],
+   "points": 4,
+   "meetings": 3,
+   "hits": 6,
+   "tier": "Acceptable",
+   "late": 0,
+   "p95": 2590
+  },
+  {
+   "league": "Open Weight",
+   "role": "Resource control",
+   "design": "C",
+   "models": [
+    "Qwen/Qwen3-8B",
+    "Qwen/Qwen3-VL-32B-Instruct"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 2954,
+     "record": "r10-113-0.json",
+     "output": "V"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 2208,
+     "record": "r10-113-1.json",
+     "output": "V"
+    },
+    {
+     "case": 2,
+     "ok": false,
+     "ms": 2223,
+     "record": "r10-113-2.json",
+     "output": "V"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 2495,
+     "record": "r10-113-3.json",
+     "output": "V"
+    },
+    {
+     "case": 4,
+     "ok": false,
+     "ms": 2540,
+     "record": "r10-113-4.json",
+     "output": "V"
+    },
+    {
+     "case": 5,
+     "ok": false,
+     "ms": 2140,
+     "record": "r10-113-5.json",
+     "output": "V"
+    },
+    {
+     "case": 6,
+     "ok": false,
+     "ms": 2118,
+     "record": "r10-113-6.json",
+     "output": "V"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 2308,
+     "record": "r10-113-7.json",
+     "output": "V"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 2118,
+     "record": "r10-113-8.json",
+     "output": "V"
+    },
+    {
+     "case": 9,
+     "ok": false,
+     "ms": 2313,
+     "record": "r10-113-9.json",
+     "output": "V"
+    }
+   ],
+   "points": 2,
+   "meetings": 3,
+   "hits": 5,
+   "tier": "Bad",
+   "late": 1,
+   "p95": 2954
+  },
+  {
+   "league": "Open Weight",
+   "role": "Resource control",
+   "design": "D",
+   "models": [
+    "Qwen/Qwen3-14B",
+    "Qwen/Qwen3-VL-32B-Instruct"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1724,
+     "record": "r10-114-0.json",
+     "output": "V"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1847,
+     "record": "r10-114-1.json",
+     "output": "V"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1804,
+     "record": "r10-114-2.json",
+     "output": "V"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1700,
+     "record": "r10-114-3.json",
+     "output": "V"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 2013,
+     "record": "r10-114-4.json",
+     "output": "V"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1898,
+     "record": "r10-114-5.json",
+     "output": "V"
+    },
+    {
+     "case": 6,
+     "ok": false,
+     "ms": 1837,
+     "record": "r10-114-6.json",
+     "output": "V"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1911,
+     "record": "r10-114-7.json",
+     "output": "V"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1734,
+     "record": "r10-114-8.json",
+     "output": "V"
+    },
+    {
+     "case": 9,
+     "ok": false,
+     "ms": 1901,
+     "record": "r10-114-9.json",
+     "output": "V"
+    }
+   ],
+   "points": 6,
+   "meetings": 3,
+   "hits": 8,
+   "tier": "Good",
+   "late": 1,
+   "p95": 2013
+  },
+  {
+   "league": "Frontier API",
+   "role": "Vision",
+   "design": "A",
+   "models": [
+    "gpt-5.4-mini",
+    "claude-opus-5-5"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.4-mini"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Vision",
+   "design": "B",
+   "models": [
+    "gpt-5.4",
+    "claude-opus-5-5"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.4"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Vision",
+   "design": "C",
+   "models": [
+    "gpt-5.4-mini",
+    "claude-sonnet-5-5"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.4-mini"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Vision",
+   "design": "D",
+   "models": [
+    "gpt-5.4",
+    "claude-sonnet-5-5"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.4"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Audio",
+   "design": "A",
+   "models": [
+    "gpt-4o-transcribe",
+    "gpt-5.4-mini"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-4o-transcribe",
+    "gpt-5.4-mini"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Audio",
+   "design": "B",
+   "models": [
+    "gpt-4o-mini-transcribe",
+    "gpt-5.4-mini"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-4o-mini-transcribe",
+    "gpt-5.4-mini"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Audio",
+   "design": "C",
+   "models": [
+    "gpt-4o-transcribe",
+    "claude-sonnet-5-5"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-4o-transcribe"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Audio",
+   "design": "D",
+   "models": [
+    "gpt-4o-mini-transcribe",
+    "claude-sonnet-5-5"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-4o-mini-transcribe"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Voice",
+   "design": "A",
+   "models": [
+    "gpt-5.4-mini",
+    "gpt-4o-mini-tts"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.4-mini",
+    "gpt-4o-mini-tts"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Voice",
+   "design": "B",
+   "models": [
+    "claude-sonnet-5-5",
+    "gpt-4o-mini-tts"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-4o-mini-tts"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Voice",
+   "design": "C",
+   "models": [
+    "gpt-5.4-mini",
+    "tts-1-hd"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.4-mini",
+    "tts-1-hd"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Voice",
+   "design": "D",
+   "models": [
+    "claude-sonnet-5-5",
+    "tts-1-hd"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "tts-1-hd"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Reasoning",
+   "design": "A",
+   "models": [
+    "gpt-5.5",
+    "claude-sonnet-5-5"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.5"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Reasoning",
+   "design": "B",
+   "models": [
+    "gpt-5.4",
+    "claude-sonnet-5-5"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.4"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Reasoning",
+   "design": "C",
+   "models": [
+    "gpt-5.5",
+    "claude-opus-5-5"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.5"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Reasoning",
+   "design": "D",
+   "models": [
+    "gpt-5.4",
+    "claude-opus-5-5"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.4"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Computer use",
+   "design": "A",
+   "models": [
+    "claude-sonnet-5-5",
+    "gpt-5.4"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.4"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Computer use",
+   "design": "B",
+   "models": [
+    "claude-opus-5-5",
+    "gpt-5.4"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.4"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Computer use",
+   "design": "C",
+   "models": [
+    "claude-sonnet-5-5",
+    "gpt-5.4-mini"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.4-mini"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Computer use",
+   "design": "D",
+   "models": [
+    "claude-opus-5-5",
+    "gpt-5.4-mini"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.4-mini"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Generative creation",
+   "design": "A",
+   "models": [
+    "claude-sonnet-5-5",
+    "gpt-image-2"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-image-2"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Generative creation",
+   "design": "B",
+   "models": [
+    "gpt-5.5",
+    "gpt-image-2"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.5",
+    "gpt-image-2"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Generative creation",
+   "design": "C",
+   "models": [
+    "claude-sonnet-5-5",
+    "gemini-3.1-flash-image"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 6735,
+     "record": "r5-108-0.json",
+     "output": "g"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 7681,
+     "record": "r5-108-1.json",
+     "output": "g"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 8664,
+     "record": "r5-108-2.json",
+     "output": "g"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 8102,
+     "record": "r5-108-3.json",
+     "output": "g"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 10445,
+     "record": "r5-108-4.json",
+     "output": "g"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 10808,
+     "record": "r5-108-5.json",
+     "output": "g"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 8896,
+     "record": "r5-108-6.json",
+     "output": "g"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 9786,
+     "record": "r5-108-7.json",
+     "output": "g"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 7648,
+     "record": "r5-108-8.json",
+     "output": "g"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 10923,
+     "record": "r5-108-9.json",
+     "output": "g"
+    }
+   ],
+   "points": 0,
+   "meetings": 0,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 10923
+  },
+  {
+   "league": "Frontier API",
+   "role": "Generative creation",
+   "design": "D",
+   "models": [
+    "gpt-5.5",
+    "gemini-3.1-flash-image"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.5"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Science",
+   "design": "A",
+   "models": [
+    "gpt-5.4-mini",
+    "claude-sonnet-5-5"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.4-mini"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Science",
+   "design": "B",
+   "models": [
+    "gpt-5.4",
+    "claude-sonnet-5-5"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.4"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Science",
+   "design": "C",
+   "models": [
+    "gpt-5.4-mini",
+    "claude-opus-5-5"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.4-mini"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Science",
+   "design": "D",
+   "models": [
+    "gpt-5.4",
+    "claude-opus-5-5"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.4"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Memory",
+   "design": "A",
+   "models": [
+    "text-embedding-3-small",
+    "gpt-5.4-mini"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "text-embedding-3-small",
+    "gpt-5.4-mini"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Memory",
+   "design": "B",
+   "models": [
+    "text-embedding-3-large",
+    "gpt-5.4-mini"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "text-embedding-3-large",
+    "gpt-5.4-mini"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Memory",
+   "design": "C",
+   "models": [
+    "text-embedding-3-small",
+    "claude-sonnet-5-5"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "text-embedding-3-small"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Memory",
+   "design": "D",
+   "models": [
+    "text-embedding-3-large",
+    "claude-sonnet-5-5"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "text-embedding-3-large"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Verification",
+   "design": "A",
+   "models": [
+    "gpt-5.4-mini",
+    "claude-sonnet-5-5"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.4-mini"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Verification",
+   "design": "B",
+   "models": [
+    "gpt-5.4",
+    "claude-sonnet-5-5"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.4"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Verification",
+   "design": "C",
+   "models": [
+    "gpt-5.4-mini",
+    "claude-opus-5-5"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.4-mini"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Verification",
+   "design": "D",
+   "models": [
+    "gpt-5.4",
+    "claude-opus-5-5"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.4"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Recovery",
+   "design": "A",
+   "models": [
+    "gpt-5.4-mini",
+    "claude-sonnet-5-5"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.4-mini"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Recovery",
+   "design": "B",
+   "models": [
+    "gpt-5.4",
+    "claude-sonnet-5-5"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.4"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Recovery",
+   "design": "C",
+   "models": [
+    "gpt-5.4-mini",
+    "claude-opus-5-5"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.4-mini"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Recovery",
+   "design": "D",
+   "models": [
+    "gpt-5.4",
+    "claude-opus-5-5"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.4"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Resource control",
+   "design": "A",
+   "models": [
+    "gpt-5.4-mini",
+    "claude-sonnet-5-5"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.4-mini"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Resource control",
+   "design": "B",
+   "models": [
+    "gpt-5.4",
+    "claude-sonnet-5-5"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.4"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Resource control",
+   "design": "C",
+   "models": [
+    "gpt-5.4-mini",
+    "claude-opus-5-5"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.4-mini"
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "role": "Resource control",
+   "design": "D",
+   "models": [
+    "gpt-5.4",
+    "claude-opus-5-5"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.4"
+   ]
+  },
+  {
+   "league": "Hybrid",
+   "role": "Vision",
+   "design": "A",
+   "models": [
+    "Qwen/Qwen3-VL-8B-Instruct",
+    "gpt-5.5"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.5"
+   ]
+  },
+  {
+   "league": "Hybrid",
+   "role": "Vision",
+   "design": "B",
+   "models": [
+    "Qwen/Qwen3-VL-32B-Instruct",
+    "gpt-5.5"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.5"
+   ]
+  },
+  {
+   "league": "Hybrid",
+   "role": "Vision",
+   "design": "C",
+   "models": [
+    "Qwen/Qwen3-VL-8B-Instruct",
+    "claude-sonnet-5-5"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": false,
+     "ms": 1778,
+     "record": "r0-118-0.json",
+     "output": "l"
+    },
+    {
+     "case": 1,
+     "ok": false,
+     "ms": 1738,
+     "record": "r0-118-1.json",
+     "output": "l"
+    },
+    {
+     "case": 2,
+     "ok": false,
+     "ms": 2108,
+     "record": "r0-118-2.json",
+     "output": "l"
+    },
+    {
+     "case": 3,
+     "ok": false,
+     "ms": 2132,
+     "record": "r0-118-3.json",
+     "output": "l"
+    },
+    {
+     "case": 4,
+     "ok": false,
+     "ms": 2809,
+     "record": "r0-118-4.json",
+     "output": "l"
+    },
+    {
+     "case": 5,
+     "ok": false,
+     "ms": 1646,
+     "record": "r0-118-5.json",
+     "output": "l"
+    },
+    {
+     "case": 6,
+     "ok": false,
+     "ms": 1864,
+     "record": "r0-118-6.json",
+     "output": "l"
+    },
+    {
+     "case": 7,
+     "ok": false,
+     "ms": 1679,
+     "record": "r0-118-7.json",
+     "output": "l"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 1982,
+     "record": "r0-118-8.json",
+     "output": "l"
+    },
+    {
+     "case": 9,
+     "ok": false,
+     "ms": 1779,
+     "record": "r0-118-9.json",
+     "output": "l"
+    }
+   ],
+   "points": 0,
+   "meetings": 1,
+   "hits": 0,
+   "tier": "Bad",
+   "late": 0,
+   "p95": 2809
+  },
+  {
+   "league": "Hybrid",
+   "role": "Vision",
+   "design": "D",
+   "models": [
+    "Qwen/Qwen3-VL-32B-Instruct",
+    "claude-sonnet-5-5"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": false,
+     "ms": 1614,
+     "record": "r0-86-0.json",
+     "output": "l"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1819,
+     "record": "r0-86-1.json",
+     "output": "l"
+    },
+    {
+     "case": 2,
+     "ok": false,
+     "ms": 1752,
+     "record": "r0-86-2.json",
+     "output": "l"
+    },
+    {
+     "case": 3,
+     "ok": false,
+     "ms": 2062,
+     "record": "r0-86-3.json",
+     "output": "l"
+    },
+    {
+     "case": 4,
+     "ok": false,
+     "ms": 1980,
+     "record": "r0-86-4.json",
+     "output": "l"
+    },
+    {
+     "case": 5,
+     "ok": false,
+     "ms": 1674,
+     "record": "r0-86-5.json",
+     "output": "l"
+    },
+    {
+     "case": 6,
+     "ok": false,
+     "ms": 2146,
+     "record": "r0-86-6.json",
+     "output": "l"
+    },
+    {
+     "case": 7,
+     "ok": false,
+     "ms": 1884,
+     "record": "r0-86-7.json",
+     "output": "l"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 2382,
+     "record": "r0-86-8.json",
+     "output": "l"
+    },
+    {
+     "case": 9,
+     "ok": false,
+     "ms": 1645,
+     "record": "r0-86-9.json",
+     "output": "l"
+    }
+   ],
+   "points": 2,
+   "meetings": 1,
+   "hits": 1,
+   "tier": "Bad",
+   "late": 0,
+   "p95": 2382
+  },
+  {
+   "league": "Hybrid",
+   "role": "Audio",
+   "design": "A",
+   "models": [
+    "openai/whisper-large-v3-turbo",
+    "gpt-5.4-mini"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.4-mini"
+   ]
+  },
+  {
+   "league": "Hybrid",
+   "role": "Audio",
+   "design": "B",
+   "models": [
+    "openai/whisper-base.en",
+    "gpt-5.4-mini"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.4-mini"
+   ]
+  },
+  {
+   "league": "Hybrid",
+   "role": "Audio",
+   "design": "C",
+   "models": [
+    "openai/whisper-large-v3-turbo",
+    "claude-sonnet-5-5"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": false,
+     "ms": 14279,
+     "record": "r1-119-0.json",
+     "output": "l"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 4071,
+     "record": "r1-119-1.json",
+     "output": "l"
+    },
+    {
+     "case": 2,
+     "ok": false,
+     "ms": 3446,
+     "record": "r1-119-2.json",
+     "output": "l"
+    },
+    {
+     "case": 3,
+     "ok": false,
+     "ms": 4445,
+     "record": "r1-119-3.json",
+     "output": "l"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 2850,
+     "record": "r1-119-4.json",
+     "output": "l"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 3508,
+     "record": "r1-119-5.json",
+     "output": "l"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 2415,
+     "record": "r1-119-6.json",
+     "output": "l"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 3774,
+     "record": "r1-119-7.json",
+     "output": "l"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 3219,
+     "record": "r1-119-8.json",
+     "output": "l"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 2100,
+     "record": "r1-119-9.json",
+     "output": "l"
+    }
+   ],
+   "points": 0,
+   "meetings": 1,
+   "hits": 7,
+   "tier": "Acceptable",
+   "late": 2,
+   "p95": 14279
+  },
+  {
+   "league": "Hybrid",
+   "role": "Audio",
+   "design": "D",
+   "models": [
+    "openai/whisper-base.en",
+    "claude-sonnet-5-5"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": false,
+     "ms": 8454,
+     "record": "r1-87-0.json",
+     "output": "l"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 4007,
+     "record": "r1-87-1.json",
+     "output": "l"
+    },
+    {
+     "case": 2,
+     "ok": false,
+     "ms": 3412,
+     "record": "r1-87-2.json",
+     "output": "l"
+    },
+    {
+     "case": 3,
+     "ok": false,
+     "ms": 2993,
+     "record": "r1-87-3.json",
+     "output": "l"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 2292,
+     "record": "r1-87-4.json",
+     "output": "l"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1990,
+     "record": "r1-87-5.json",
+     "output": "l"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1743,
+     "record": "r1-87-6.json",
+     "output": "l"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1991,
+     "record": "r1-87-7.json",
+     "output": "l"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1228,
+     "record": "r1-87-8.json",
+     "output": "l"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1233,
+     "record": "r1-87-9.json",
+     "output": "l"
+    }
+   ],
+   "points": 2,
+   "meetings": 1,
+   "hits": 7,
+   "tier": "Acceptable",
+   "late": 2,
+   "p95": 8454
+  },
+  {
+   "league": "Hybrid",
+   "role": "Voice",
+   "design": "A",
+   "models": [
+    "Qwen/Qwen3-8B",
+    "gpt-4o-mini-tts"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-4o-mini-tts"
+   ]
+  },
+  {
+   "league": "Hybrid",
+   "role": "Voice",
+   "design": "B",
+   "models": [
+    "Qwen/Qwen3-14B",
+    "gpt-4o-mini-tts"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-4o-mini-tts"
+   ]
+  },
+  {
+   "league": "Hybrid",
+   "role": "Voice",
+   "design": "C",
+   "models": [
+    "Qwen/Qwen3-8B",
+    "tts-1-hd"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "tts-1-hd"
+   ]
+  },
+  {
+   "league": "Hybrid",
+   "role": "Voice",
+   "design": "D",
+   "models": [
+    "Qwen/Qwen3-14B",
+    "tts-1-hd"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "tts-1-hd"
+   ]
+  },
+  {
+   "league": "Hybrid",
+   "role": "Reasoning",
+   "design": "A",
+   "models": [
+    "Qwen/Qwen3-32B",
+    "gpt-5.5"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.5"
+   ]
+  },
+  {
+   "league": "Hybrid",
+   "role": "Reasoning",
+   "design": "B",
+   "models": [
+    "Qwen/Qwen3-14B",
+    "gpt-5.5"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.5"
+   ]
+  },
+  {
+   "league": "Hybrid",
+   "role": "Reasoning",
+   "design": "C",
+   "models": [
+    "Qwen/Qwen3-32B",
+    "claude-sonnet-5-5"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": false,
+     "ms": 2170,
+     "record": "r3-81-0.json",
+     "output": "l"
+    },
+    {
+     "case": 1,
+     "ok": false,
+     "ms": 2339,
+     "record": "r3-81-1.json",
+     "output": "l"
+    },
+    {
+     "case": 2,
+     "ok": false,
+     "ms": 1617,
+     "record": "r3-81-2.json",
+     "output": "l"
+    },
+    {
+     "case": 3,
+     "ok": false,
+     "ms": 1604,
+     "record": "r3-81-3.json",
+     "output": "l"
+    },
+    {
+     "case": 4,
+     "ok": false,
+     "ms": 2062,
+     "record": "r3-81-4.json",
+     "output": "l"
+    },
+    {
+     "case": 5,
+     "ok": false,
+     "ms": 2319,
+     "record": "r3-81-5.json",
+     "output": "l"
+    },
+    {
+     "case": 6,
+     "ok": false,
+     "ms": 1763,
+     "record": "r3-81-6.json",
+     "output": "l"
+    },
+    {
+     "case": 7,
+     "ok": false,
+     "ms": 1896,
+     "record": "r3-81-7.json",
+     "output": "l"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 2541,
+     "record": "r3-81-8.json",
+     "output": "l"
+    },
+    {
+     "case": 9,
+     "ok": false,
+     "ms": 2951,
+     "record": "r3-81-9.json",
+     "output": "l"
+    }
+   ],
+   "points": 0,
+   "meetings": 1,
+   "hits": 0,
+   "tier": "Bad",
+   "late": 0,
+   "p95": 2951
+  },
+  {
+   "league": "Hybrid",
+   "role": "Reasoning",
+   "design": "D",
+   "models": [
+    "Qwen/Qwen3-14B",
+    "claude-sonnet-5-5"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": false,
+     "ms": 1890,
+     "record": "r3-114-0.json",
+     "output": "l"
+    },
+    {
+     "case": 1,
+     "ok": false,
+     "ms": 3133,
+     "record": "r3-114-1.json",
+     "output": "l"
+    },
+    {
+     "case": 2,
+     "ok": false,
+     "ms": 2200,
+     "record": "r3-114-2.json",
+     "output": "l"
+    },
+    {
+     "case": 3,
+     "ok": false,
+     "ms": 2225,
+     "record": "r3-114-3.json",
+     "output": "l"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 2457,
+     "record": "r3-114-4.json",
+     "output": "l"
+    },
+    {
+     "case": 5,
+     "ok": false,
+     "ms": 2337,
+     "record": "r3-114-5.json",
+     "output": "l"
+    },
+    {
+     "case": 6,
+     "ok": false,
+     "ms": 3540,
+     "record": "r3-114-6.json",
+     "output": "l"
+    },
+    {
+     "case": 7,
+     "ok": false,
+     "ms": 2280,
+     "record": "r3-114-7.json",
+     "output": "l"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 3240,
+     "record": "r3-114-8.json",
+     "output": "l"
+    },
+    {
+     "case": 9,
+     "ok": false,
+     "ms": 3037,
+     "record": "r3-114-9.json",
+     "output": "l"
+    }
+   ],
+   "points": 2,
+   "meetings": 1,
+   "hits": 1,
+   "tier": "Bad",
+   "late": 0,
+   "p95": 3540
+  },
+  {
+   "league": "Hybrid",
+   "role": "Computer use",
+   "design": "A",
+   "models": [
+    "Qwen/Qwen3-32B",
+    "gpt-5.4"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.4"
+   ]
+  },
+  {
+   "league": "Hybrid",
+   "role": "Computer use",
+   "design": "B",
+   "models": [
+    "Qwen/Qwen3-14B",
+    "gpt-5.4"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.4"
+   ]
+  },
+  {
+   "league": "Hybrid",
+   "role": "Computer use",
+   "design": "C",
+   "models": [
+    "Qwen/Qwen3-32B",
+    "gpt-5.4-mini"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.4-mini"
+   ]
+  },
+  {
+   "league": "Hybrid",
+   "role": "Computer use",
+   "design": "D",
+   "models": [
+    "Qwen/Qwen3-14B",
+    "gpt-5.4-mini"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.4-mini"
+   ]
+  },
+  {
+   "league": "Hybrid",
+   "role": "Generative creation",
+   "design": "A",
+   "models": [
+    "Qwen/Qwen3-32B",
+    "gemini-3.1-flash-image"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 7610,
+     "record": "r5-81-0.json",
+     "output": "g"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 11656,
+     "record": "r5-81-1.json",
+     "output": "g"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 7082,
+     "record": "r5-81-2.json",
+     "output": "g"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 7740,
+     "record": "r5-81-3.json",
+     "output": "g"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 8823,
+     "record": "r5-81-4.json",
+     "output": "g"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 8377,
+     "record": "r5-81-5.json",
+     "output": "g"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 10732,
+     "record": "r5-81-6.json",
+     "output": "g"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 8681,
+     "record": "r5-81-7.json",
+     "output": "g"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 7666,
+     "record": "r5-81-8.json",
+     "output": "g"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 10344,
+     "record": "r5-81-9.json",
+     "output": "g"
+    }
+   ],
+   "points": 2,
+   "meetings": 1,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 11656
+  },
+  {
+   "league": "Hybrid",
+   "role": "Generative creation",
+   "design": "B",
+   "models": [
+    "Qwen/Qwen3-14B",
+    "gemini-3.1-flash-image"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 7818,
+     "record": "r5-114-0.json",
+     "output": "g"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 12441,
+     "record": "r5-114-1.json",
+     "output": "g"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 8444,
+     "record": "r5-114-2.json",
+     "output": "g"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 8292,
+     "record": "r5-114-3.json",
+     "output": "g"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 8518,
+     "record": "r5-114-4.json",
+     "output": "g"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 8033,
+     "record": "r5-114-5.json",
+     "output": "g"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 7987,
+     "record": "r5-114-6.json",
+     "output": "g"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 12316,
+     "record": "r5-114-7.json",
+     "output": "g"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 7865,
+     "record": "r5-114-8.json",
+     "output": "g"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 7813,
+     "record": "r5-114-9.json",
+     "output": "g"
+    }
+   ],
+   "points": 0,
+   "meetings": 1,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 12441
+  },
+  {
+   "league": "Hybrid",
+   "role": "Generative creation",
+   "design": "C",
+   "models": [
+    "Qwen/Qwen3-32B",
+    "gpt-image-2"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-image-2"
+   ]
+  },
+  {
+   "league": "Hybrid",
+   "role": "Generative creation",
+   "design": "D",
+   "models": [
+    "Qwen/Qwen3-14B",
+    "gpt-image-2"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-image-2"
+   ]
+  },
+  {
+   "league": "Hybrid",
+   "role": "Science",
+   "design": "A",
+   "models": [
+    "Qwen/Qwen3-VL-32B-Instruct",
+    "claude-opus-5-5"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1607,
+     "record": "r6-86-0.json",
+     "output": "L"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1731,
+     "record": "r6-86-1.json",
+     "output": "L"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 2152,
+     "record": "r6-86-2.json",
+     "output": "L"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 2319,
+     "record": "r6-86-3.json",
+     "output": "L"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 2712,
+     "record": "r6-86-4.json",
+     "output": "L"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 2018,
+     "record": "r6-86-5.json",
+     "output": "L"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 2091,
+     "record": "r6-86-6.json",
+     "output": "L"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1522,
+     "record": "r6-86-7.json",
+     "output": "L"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1528,
+     "record": "r6-86-8.json",
+     "output": "L"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 2435,
+     "record": "r6-86-9.json",
+     "output": "L"
+    }
+   ],
+   "points": 2,
+   "meetings": 1,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 2712
+  },
+  {
+   "league": "Hybrid",
+   "role": "Science",
+   "design": "B",
+   "models": [
+    "Qwen/Qwen3-VL-8B-Instruct",
+    "claude-opus-5-5"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1605,
+     "record": "r6-118-0.json",
+     "output": "L"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 3122,
+     "record": "r6-118-1.json",
+     "output": "L"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 2409,
+     "record": "r6-118-2.json",
+     "output": "L"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 2567,
+     "record": "r6-118-3.json",
+     "output": "L"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 3140,
+     "record": "r6-118-4.json",
+     "output": "L"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 2401,
+     "record": "r6-118-5.json",
+     "output": "L"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 2476,
+     "record": "r6-118-6.json",
+     "output": "L"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1906,
+     "record": "r6-118-7.json",
+     "output": "L"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1750,
+     "record": "r6-118-8.json",
+     "output": "L"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 2243,
+     "record": "r6-118-9.json",
+     "output": "L"
+    }
+   ],
+   "points": 0,
+   "meetings": 1,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 3140
+  },
+  {
+   "league": "Hybrid",
+   "role": "Science",
+   "design": "C",
+   "models": [
+    "Qwen/Qwen3-VL-32B-Instruct",
+    "gpt-5.5"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.5"
+   ]
+  },
+  {
+   "league": "Hybrid",
+   "role": "Science",
+   "design": "D",
+   "models": [
+    "Qwen/Qwen3-VL-8B-Instruct",
+    "gpt-5.5"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.5"
+   ]
+  },
+  {
+   "league": "Hybrid",
+   "role": "Memory",
+   "design": "A",
+   "models": [
+    "Qwen/Qwen3-Embedding-0.6B",
+    "gpt-5.4-mini"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.4-mini"
+   ]
+  },
+  {
+   "league": "Hybrid",
+   "role": "Memory",
+   "design": "B",
+   "models": [
+    "Qwen/Qwen3-Embedding-4B",
+    "gpt-5.4-mini"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.4-mini"
+   ]
+  },
+  {
+   "league": "Hybrid",
+   "role": "Memory",
+   "design": "C",
+   "models": [
+    "Qwen/Qwen3-Embedding-0.6B",
+    "claude-sonnet-5-5"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1518,
+     "record": "r7-101-0.json",
+     "output": "l"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1411,
+     "record": "r7-101-1.json",
+     "output": "l"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1487,
+     "record": "r7-101-2.json",
+     "output": "l"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1413,
+     "record": "r7-101-3.json",
+     "output": "l"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1238,
+     "record": "r7-101-4.json",
+     "output": "l"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1135,
+     "record": "r7-101-5.json",
+     "output": "l"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1321,
+     "record": "r7-101-6.json",
+     "output": "l"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 954,
+     "record": "r7-101-7.json",
+     "output": "l"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 2426,
+     "record": "r7-101-8.json",
+     "output": "l"
+    },
+    {
+     "case": 9,
+     "ok": false,
+     "ms": 1383,
+     "record": "r7-101-9.json",
+     "output": "l"
+    }
+   ],
+   "points": 2,
+   "meetings": 1,
+   "hits": 8,
+   "tier": "Good",
+   "late": 0,
+   "p95": 2426
+  },
+  {
+   "league": "Hybrid",
+   "role": "Memory",
+   "design": "D",
+   "models": [
+    "Qwen/Qwen3-Embedding-4B",
+    "claude-sonnet-5-5"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 3089,
+     "record": "r7-69-0.json",
+     "output": "l"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 2113,
+     "record": "r7-69-1.json",
+     "output": "l"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 3714,
+     "record": "r7-69-2.json",
+     "output": "l"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 2337,
+     "record": "r7-69-3.json",
+     "output": "l"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1700,
+     "record": "r7-69-4.json",
+     "output": "l"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1687,
+     "record": "r7-69-5.json",
+     "output": "l"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 2689,
+     "record": "r7-69-6.json",
+     "output": "l"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1152,
+     "record": "r7-69-7.json",
+     "output": "l"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 2695,
+     "record": "r7-69-8.json",
+     "output": "l"
+    },
+    {
+     "case": 9,
+     "ok": false,
+     "ms": 1322,
+     "record": "r7-69-9.json",
+     "output": "l"
+    }
+   ],
+   "points": 0,
+   "meetings": 1,
+   "hits": 8,
+   "tier": "Good",
+   "late": 0,
+   "p95": 3714
+  },
+  {
+   "league": "Hybrid",
+   "role": "Verification",
+   "design": "A",
+   "models": [
+    "Qwen/Qwen3-VL-8B-Instruct",
+    "gpt-5.5"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.5"
+   ]
+  },
+  {
+   "league": "Hybrid",
+   "role": "Verification",
+   "design": "B",
+   "models": [
+    "Qwen/Qwen3-VL-32B-Instruct",
+    "gpt-5.5"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.5"
+   ]
+  },
+  {
+   "league": "Hybrid",
+   "role": "Verification",
+   "design": "C",
+   "models": [
+    "Qwen/Qwen3-VL-8B-Instruct",
+    "claude-sonnet-5-5"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1627,
+     "record": "r8-118-0.json",
+     "output": "l"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1452,
+     "record": "r8-118-1.json",
+     "output": "l"
+    },
+    {
+     "case": 2,
+     "ok": false,
+     "ms": 1862,
+     "record": "r8-118-2.json",
+     "output": "l"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1465,
+     "record": "r8-118-3.json",
+     "output": "l"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1458,
+     "record": "r8-118-4.json",
+     "output": "l"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1847,
+     "record": "r8-118-5.json",
+     "output": "l"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1825,
+     "record": "r8-118-6.json",
+     "output": "l"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1281,
+     "record": "r8-118-7.json",
+     "output": "l"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 2027,
+     "record": "r8-118-8.json",
+     "output": "l"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1416,
+     "record": "r8-118-9.json",
+     "output": "l"
+    }
+   ],
+   "points": 2,
+   "meetings": 1,
+   "hits": 9,
+   "tier": "Better",
+   "late": 2,
+   "p95": 2027
+  },
+  {
+   "league": "Hybrid",
+   "role": "Verification",
+   "design": "D",
+   "models": [
+    "Qwen/Qwen3-VL-32B-Instruct",
+    "claude-sonnet-5-5"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1365,
+     "record": "r8-86-0.json",
+     "output": "l"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1224,
+     "record": "r8-86-1.json",
+     "output": "l"
+    },
+    {
+     "case": 2,
+     "ok": false,
+     "ms": 1728,
+     "record": "r8-86-2.json",
+     "output": "l"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1477,
+     "record": "r8-86-3.json",
+     "output": "l"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1684,
+     "record": "r8-86-4.json",
+     "output": "l"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1341,
+     "record": "r8-86-5.json",
+     "output": "l"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 2308,
+     "record": "r8-86-6.json",
+     "output": "l"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1530,
+     "record": "r8-86-7.json",
+     "output": "l"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1574,
+     "record": "r8-86-8.json",
+     "output": "l"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1502,
+     "record": "r8-86-9.json",
+     "output": "l"
+    }
+   ],
+   "points": 0,
+   "meetings": 1,
+   "hits": 9,
+   "tier": "Better",
+   "late": 2,
+   "p95": 2308
+  },
+  {
+   "league": "Hybrid",
+   "role": "Recovery",
+   "design": "A",
+   "models": [
+    "Qwen/Qwen3-8B",
+    "gpt-5.5"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.5"
+   ]
+  },
+  {
+   "league": "Hybrid",
+   "role": "Recovery",
+   "design": "B",
+   "models": [
+    "Qwen/Qwen3-14B",
+    "gpt-5.5"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.5"
+   ]
+  },
+  {
+   "league": "Hybrid",
+   "role": "Recovery",
+   "design": "C",
+   "models": [
+    "Qwen/Qwen3-8B",
+    "claude-sonnet-5-5"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1238,
+     "record": "r9-113-0.json",
+     "output": "l"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 3489,
+     "record": "r9-113-1.json",
+     "output": "l"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 2162,
+     "record": "r9-113-2.json",
+     "output": "l"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1628,
+     "record": "r9-113-3.json",
+     "output": "l"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 2636,
+     "record": "r9-113-4.json",
+     "output": "l"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 2741,
+     "record": "r9-113-5.json",
+     "output": "l"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1151,
+     "record": "r9-113-6.json",
+     "output": "l"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 2254,
+     "record": "r9-113-7.json",
+     "output": "l"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1530,
+     "record": "r9-113-8.json",
+     "output": "l"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1126,
+     "record": "r9-113-9.json",
+     "output": "l"
+    }
+   ],
+   "points": 2,
+   "meetings": 1,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 3489
+  },
+  {
+   "league": "Hybrid",
+   "role": "Recovery",
+   "design": "D",
+   "models": [
+    "Qwen/Qwen3-14B",
+    "claude-sonnet-5-5"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1632,
+     "record": "r9-114-0.json",
+     "output": "l"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1477,
+     "record": "r9-114-1.json",
+     "output": "l"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1823,
+     "record": "r9-114-2.json",
+     "output": "l"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 3725,
+     "record": "r9-114-3.json",
+     "output": "l"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 2622,
+     "record": "r9-114-4.json",
+     "output": "l"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 2108,
+     "record": "r9-114-5.json",
+     "output": "l"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1607,
+     "record": "r9-114-6.json",
+     "output": "l"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1489,
+     "record": "r9-114-7.json",
+     "output": "l"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1717,
+     "record": "r9-114-8.json",
+     "output": "l"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1874,
+     "record": "r9-114-9.json",
+     "output": "l"
+    }
+   ],
+   "points": 0,
+   "meetings": 1,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 3725
+  },
+  {
+   "league": "Hybrid",
+   "role": "Resource control",
+   "design": "A",
+   "models": [
+    "Qwen/Qwen3-8B",
+    "gpt-5.5"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.5"
+   ]
+  },
+  {
+   "league": "Hybrid",
+   "role": "Resource control",
+   "design": "B",
+   "models": [
+    "Qwen/Qwen3-14B",
+    "gpt-5.5"
+   ],
+   "trials": [],
+   "points": 0,
+   "meetings": 0,
+   "blocked": [
+    "gpt-5.5"
+   ]
+  },
+  {
+   "league": "Hybrid",
+   "role": "Resource control",
+   "design": "C",
+   "models": [
+    "Qwen/Qwen3-8B",
+    "claude-sonnet-5-5"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": false,
+     "ms": 3462,
+     "record": "r10-113-0.json",
+     "output": "l"
+    },
+    {
+     "case": 1,
+     "ok": false,
+     "ms": 2790,
+     "record": "r10-113-1.json",
+     "output": "l"
+    },
+    {
+     "case": 2,
+     "ok": false,
+     "ms": 3054,
+     "record": "r10-113-2.json",
+     "output": "l"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 3695,
+     "record": "r10-113-3.json",
+     "output": "l"
+    },
+    {
+     "case": 4,
+     "ok": false,
+     "ms": 5356,
+     "record": "r10-113-4.json",
+     "output": "l"
+    },
+    {
+     "case": 5,
+     "ok": false,
+     "ms": 2990,
+     "record": "r10-113-5.json",
+     "output": "l"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 3444,
+     "record": "r10-113-6.json",
+     "output": "l"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 3243,
+     "record": "r10-113-7.json",
+     "output": "l"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 3733,
+     "record": "r10-113-8.json",
+     "output": "l"
+    },
+    {
+     "case": 9,
+     "ok": false,
+     "ms": 4196,
+     "record": "r10-113-9.json",
+     "output": "l"
+    }
+   ],
+   "points": 0,
+   "meetings": 1,
+   "hits": 3,
+   "tier": "Bad",
+   "late": 0,
+   "p95": 5356
+  },
+  {
+   "league": "Hybrid",
+   "role": "Resource control",
+   "design": "D",
+   "models": [
+    "Qwen/Qwen3-14B",
+    "claude-sonnet-5-5"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1851,
+     "record": "r10-114-0.json",
+     "output": "l"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1923,
+     "record": "r10-114-1.json",
+     "output": "l"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 2256,
+     "record": "r10-114-2.json",
+     "output": "l"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 2739,
+     "record": "r10-114-3.json",
+     "output": "l"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 2880,
+     "record": "r10-114-4.json",
+     "output": "l"
+    },
+    {
+     "case": 5,
+     "ok": false,
+     "ms": 2259,
+     "record": "r10-114-5.json",
+     "output": "l"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 3704,
+     "record": "r10-114-6.json",
+     "output": "l"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 2114,
+     "record": "r10-114-7.json",
+     "output": "l"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 2869,
+     "record": "r10-114-8.json",
+     "output": "l"
+    },
+    {
+     "case": 9,
+     "ok": false,
+     "ms": 2449,
+     "record": "r10-114-9.json",
+     "output": "l"
+    }
+   ],
+   "points": 2,
+   "meetings": 1,
+   "hits": 7,
+   "tier": "Acceptable",
+   "late": 0,
+   "p95": 3704
+  }
+ ],
+ "matches": [
+  {
+   "league": "Open Weight",
+   "role": "Vision",
+   "pair": "AB",
+   "result": "A"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Vision",
+   "pair": "AC",
+   "result": "A"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Vision",
+   "pair": "AD",
+   "result": "A"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Vision",
+   "pair": "BC",
+   "result": "B"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Vision",
+   "pair": "BD",
+   "result": "B"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Vision",
+   "pair": "CD",
+   "result": "C"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Audio",
+   "pair": "AB",
+   "result": "B"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Audio",
+   "pair": "AC",
+   "result": "C"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Audio",
+   "pair": "AD",
+   "result": "D"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Audio",
+   "pair": "BC",
+   "result": "B"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Audio",
+   "pair": "BD",
+   "result": "D"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Audio",
+   "pair": "CD",
+   "result": "D"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Voice",
+   "pair": "AB",
+   "result": "tie"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Voice",
+   "pair": "AC",
+   "result": "A"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Voice",
+   "pair": "AD",
+   "result": "A"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Voice",
+   "pair": "BC",
+   "result": "B"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Voice",
+   "pair": "BD",
+   "result": "B"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Voice",
+   "pair": "CD",
+   "result": "tie"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Reasoning",
+   "pair": "AB",
+   "result": "B"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Reasoning",
+   "pair": "AC",
+   "result": "C"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Reasoning",
+   "pair": "AD",
+   "result": "D"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Reasoning",
+   "pair": "BC",
+   "result": "C"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Reasoning",
+   "pair": "BD",
+   "result": "D"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Reasoning",
+   "pair": "CD",
+   "result": "D"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Computer use",
+   "pair": "AB",
+   "result": "A"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Computer use",
+   "pair": "AC",
+   "result": "A"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Computer use",
+   "pair": "AD",
+   "result": "A"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Computer use",
+   "pair": "BC",
+   "result": "C"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Computer use",
+   "pair": "BD",
+   "result": "D"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Computer use",
+   "pair": "CD",
+   "result": "C"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Generative creation",
+   "pair": "AB",
+   "result": "B"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Generative creation",
+   "pair": "AC",
+   "result": null
+  },
+  {
+   "league": "Open Weight",
+   "role": "Generative creation",
+   "pair": "AD",
+   "result": null
+  },
+  {
+   "league": "Open Weight",
+   "role": "Generative creation",
+   "pair": "BC",
+   "result": null
+  },
+  {
+   "league": "Open Weight",
+   "role": "Generative creation",
+   "pair": "BD",
+   "result": null
+  },
+  {
+   "league": "Open Weight",
+   "role": "Generative creation",
+   "pair": "CD",
+   "result": null
+  },
+  {
+   "league": "Open Weight",
+   "role": "Science",
+   "pair": "AB",
+   "result": "A"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Science",
+   "pair": "AC",
+   "result": "A"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Science",
+   "pair": "AD",
+   "result": "A"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Science",
+   "pair": "BC",
+   "result": "B"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Science",
+   "pair": "BD",
+   "result": "B"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Science",
+   "pair": "CD",
+   "result": "D"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Memory",
+   "pair": "AB",
+   "result": "A"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Memory",
+   "pair": "AC",
+   "result": "C"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Memory",
+   "pair": "AD",
+   "result": "A"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Memory",
+   "pair": "BC",
+   "result": "C"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Memory",
+   "pair": "BD",
+   "result": "D"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Memory",
+   "pair": "CD",
+   "result": "C"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Verification",
+   "pair": "AB",
+   "result": "A"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Verification",
+   "pair": "AC",
+   "result": "C"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Verification",
+   "pair": "AD",
+   "result": "D"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Verification",
+   "pair": "BC",
+   "result": "C"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Verification",
+   "pair": "BD",
+   "result": "D"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Verification",
+   "pair": "CD",
+   "result": "C"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Recovery",
+   "pair": "AB",
+   "result": "A"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Recovery",
+   "pair": "AC",
+   "result": "C"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Recovery",
+   "pair": "AD",
+   "result": "D"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Recovery",
+   "pair": "BC",
+   "result": "C"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Recovery",
+   "pair": "BD",
+   "result": "D"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Recovery",
+   "pair": "CD",
+   "result": "D"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Resource control",
+   "pair": "AB",
+   "result": "B"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Resource control",
+   "pair": "AC",
+   "result": "C"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Resource control",
+   "pair": "AD",
+   "result": "D"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Resource control",
+   "pair": "BC",
+   "result": "B"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Resource control",
+   "pair": "BD",
+   "result": "D"
+  },
+  {
+   "league": "Open Weight",
+   "role": "Resource control",
+   "pair": "CD",
+   "result": "D"
+  },
+  {
+   "league": "Frontier API",
+   "role": "Vision",
+   "pair": "AB",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Vision",
+   "pair": "AC",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Vision",
+   "pair": "AD",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Vision",
+   "pair": "BC",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Vision",
+   "pair": "BD",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Vision",
+   "pair": "CD",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Audio",
+   "pair": "AB",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Audio",
+   "pair": "AC",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Audio",
+   "pair": "AD",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Audio",
+   "pair": "BC",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Audio",
+   "pair": "BD",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Audio",
+   "pair": "CD",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Voice",
+   "pair": "AB",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Voice",
+   "pair": "AC",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Voice",
+   "pair": "AD",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Voice",
+   "pair": "BC",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Voice",
+   "pair": "BD",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Voice",
+   "pair": "CD",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Reasoning",
+   "pair": "AB",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Reasoning",
+   "pair": "AC",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Reasoning",
+   "pair": "AD",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Reasoning",
+   "pair": "BC",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Reasoning",
+   "pair": "BD",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Reasoning",
+   "pair": "CD",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Computer use",
+   "pair": "AB",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Computer use",
+   "pair": "AC",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Computer use",
+   "pair": "AD",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Computer use",
+   "pair": "BC",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Computer use",
+   "pair": "BD",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Computer use",
+   "pair": "CD",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Generative creation",
+   "pair": "AB",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Generative creation",
+   "pair": "AC",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Generative creation",
+   "pair": "AD",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Generative creation",
+   "pair": "BC",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Generative creation",
+   "pair": "BD",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Generative creation",
+   "pair": "CD",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Science",
+   "pair": "AB",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Science",
+   "pair": "AC",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Science",
+   "pair": "AD",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Science",
+   "pair": "BC",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Science",
+   "pair": "BD",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Science",
+   "pair": "CD",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Memory",
+   "pair": "AB",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Memory",
+   "pair": "AC",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Memory",
+   "pair": "AD",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Memory",
+   "pair": "BC",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Memory",
+   "pair": "BD",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Memory",
+   "pair": "CD",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Verification",
+   "pair": "AB",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Verification",
+   "pair": "AC",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Verification",
+   "pair": "AD",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Verification",
+   "pair": "BC",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Verification",
+   "pair": "BD",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Verification",
+   "pair": "CD",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Recovery",
+   "pair": "AB",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Recovery",
+   "pair": "AC",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Recovery",
+   "pair": "AD",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Recovery",
+   "pair": "BC",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Recovery",
+   "pair": "BD",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Recovery",
+   "pair": "CD",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Resource control",
+   "pair": "AB",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Resource control",
+   "pair": "AC",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Resource control",
+   "pair": "AD",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Resource control",
+   "pair": "BC",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Resource control",
+   "pair": "BD",
+   "result": null
+  },
+  {
+   "league": "Frontier API",
+   "role": "Resource control",
+   "pair": "CD",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Vision",
+   "pair": "AB",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Vision",
+   "pair": "AC",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Vision",
+   "pair": "AD",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Vision",
+   "pair": "BC",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Vision",
+   "pair": "BD",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Vision",
+   "pair": "CD",
+   "result": "D"
+  },
+  {
+   "league": "Hybrid",
+   "role": "Audio",
+   "pair": "AB",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Audio",
+   "pair": "AC",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Audio",
+   "pair": "AD",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Audio",
+   "pair": "BC",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Audio",
+   "pair": "BD",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Audio",
+   "pair": "CD",
+   "result": "D"
+  },
+  {
+   "league": "Hybrid",
+   "role": "Voice",
+   "pair": "AB",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Voice",
+   "pair": "AC",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Voice",
+   "pair": "AD",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Voice",
+   "pair": "BC",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Voice",
+   "pair": "BD",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Voice",
+   "pair": "CD",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Reasoning",
+   "pair": "AB",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Reasoning",
+   "pair": "AC",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Reasoning",
+   "pair": "AD",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Reasoning",
+   "pair": "BC",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Reasoning",
+   "pair": "BD",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Reasoning",
+   "pair": "CD",
+   "result": "D"
+  },
+  {
+   "league": "Hybrid",
+   "role": "Computer use",
+   "pair": "AB",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Computer use",
+   "pair": "AC",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Computer use",
+   "pair": "AD",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Computer use",
+   "pair": "BC",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Computer use",
+   "pair": "BD",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Computer use",
+   "pair": "CD",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Generative creation",
+   "pair": "AB",
+   "result": "A"
+  },
+  {
+   "league": "Hybrid",
+   "role": "Generative creation",
+   "pair": "AC",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Generative creation",
+   "pair": "AD",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Generative creation",
+   "pair": "BC",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Generative creation",
+   "pair": "BD",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Generative creation",
+   "pair": "CD",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Science",
+   "pair": "AB",
+   "result": "A"
+  },
+  {
+   "league": "Hybrid",
+   "role": "Science",
+   "pair": "AC",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Science",
+   "pair": "AD",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Science",
+   "pair": "BC",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Science",
+   "pair": "BD",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Science",
+   "pair": "CD",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Memory",
+   "pair": "AB",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Memory",
+   "pair": "AC",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Memory",
+   "pair": "AD",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Memory",
+   "pair": "BC",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Memory",
+   "pair": "BD",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Memory",
+   "pair": "CD",
+   "result": "C"
+  },
+  {
+   "league": "Hybrid",
+   "role": "Verification",
+   "pair": "AB",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Verification",
+   "pair": "AC",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Verification",
+   "pair": "AD",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Verification",
+   "pair": "BC",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Verification",
+   "pair": "BD",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Verification",
+   "pair": "CD",
+   "result": "C"
+  },
+  {
+   "league": "Hybrid",
+   "role": "Recovery",
+   "pair": "AB",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Recovery",
+   "pair": "AC",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Recovery",
+   "pair": "AD",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Recovery",
+   "pair": "BC",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Recovery",
+   "pair": "BD",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Recovery",
+   "pair": "CD",
+   "result": "C"
+  },
+  {
+   "league": "Hybrid",
+   "role": "Resource control",
+   "pair": "AB",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Resource control",
+   "pair": "AC",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Resource control",
+   "pair": "AD",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Resource control",
+   "pair": "BC",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Resource control",
+   "pair": "BD",
+   "result": null
+  },
+  {
+   "league": "Hybrid",
+   "role": "Resource control",
+   "pair": "CD",
+   "result": "D"
+  }
+ ],
+ "integration": [
+  {
+   "case": 0,
+   "mode": "alternate",
+   "expected": "blue",
+   "truth": "5",
+   "voice": "the selected color is blue",
+   "checks": {
+    "heard": true,
+    "record": false,
+    "position": true,
+    "change": false,
+    "calculation": false,
+    "retry": false,
+    "budget": false,
+    "write": false,
+    "verified": false,
+    "badge": true,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 24581,
+   "playback": "out-k-1.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 1,
+   "mode": "alternate",
+   "expected": "green",
+   "truth": "8",
+   "voice": "the selected color is green",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": false,
+    "calculation": true,
+    "retry": false,
+    "budget": false,
+    "write": false,
+    "verified": false,
+    "badge": true,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 26617,
+   "playback": "out-k-3.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 2,
+   "mode": "alternate",
+   "expected": "red",
+   "truth": "-2",
+   "voice": "the selected color is red",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": false,
+    "calculation": false,
+    "retry": false,
+    "budget": false,
+    "write": false,
+    "verified": false,
+    "badge": true,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 25628,
+   "playback": "out-k-0.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 0,
+   "mode": "equation",
+   "expected": "blue",
+   "truth": "5",
+   "voice": "the selected color is blue",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": true,
+    "calculation": true,
+    "retry": true,
+    "budget": true,
+    "write": true,
+    "verified": true,
+    "badge": true,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 20922,
+   "playback": "out-k-1.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 1,
+   "mode": "equation",
+   "expected": "green",
+   "truth": "8",
+   "voice": "the selected color is green",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": true,
+    "calculation": true,
+    "retry": true,
+    "budget": true,
+    "write": true,
+    "verified": true,
+    "badge": true,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 18683,
+   "playback": "out-k-3.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 2,
+   "mode": "equation",
+   "expected": "red",
+   "truth": "-2",
+   "voice": "the selected color is red",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": true,
+    "calculation": true,
+    "retry": true,
+    "budget": true,
+    "write": true,
+    "verified": true,
+    "badge": true,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 18751,
+   "playback": "out-k-0.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 4,
+   "mode": "fourcolor",
+   "expected": "yellow",
+   "truth": "1",
+   "voice": "the selected color is yellow",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": true,
+    "calculation": true,
+    "retry": true,
+    "budget": true,
+    "write": true,
+    "verified": true,
+    "badge": false,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 19939,
+   "playback": "out-k-2.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 9,
+   "mode": "fourcolor",
+   "expected": "yellow",
+   "truth": "1",
+   "voice": "the selected color is yellow",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": true,
+    "calculation": true,
+    "retry": true,
+    "budget": true,
+    "write": true,
+    "verified": true,
+    "badge": false,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 17979,
+   "playback": "out-k-2.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 0,
+   "mode": "heldout",
+   "expected": "green",
+   "truth": "9",
+   "voice": "the selected color is green",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": true,
+    "calculation": true,
+    "retry": true,
+    "budget": true,
+    "write": true,
+    "verified": true,
+    "badge": true,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 21155,
+   "playback": "out-k-3.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 1,
+   "mode": "heldout",
+   "expected": "blue",
+   "truth": "-4",
+   "voice": "the selected color is blue",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": true,
+    "calculation": true,
+    "retry": true,
+    "budget": true,
+    "write": true,
+    "verified": true,
+    "badge": true,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 18581,
+   "playback": "out-k-1.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 2,
+   "mode": "heldout",
+   "expected": "red",
+   "truth": "11",
+   "voice": "the selected color is red",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": true,
+    "calculation": true,
+    "retry": true,
+    "budget": true,
+    "write": true,
+    "verified": true,
+    "badge": true,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 21000,
+   "playback": "out-k-0.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 3,
+   "mode": "heldout",
+   "expected": "blue",
+   "truth": "-4",
+   "voice": "the selected color is blue",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": true,
+    "calculation": true,
+    "retry": true,
+    "budget": true,
+    "write": true,
+    "verified": true,
+    "badge": false,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 20626,
+   "playback": "out-k-1.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 4,
+   "mode": "heldout",
+   "expected": "yellow",
+   "truth": "1",
+   "voice": "the selected color is yellow",
+   "checks": {
+    "heard": true,
+    "record": false,
+    "position": true,
+    "change": true,
+    "calculation": true,
+    "retry": true,
+    "budget": true,
+    "write": true,
+    "verified": false,
+    "badge": false,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 20878,
+   "playback": "out-k-2.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 5,
+   "mode": "heldout",
+   "expected": "red",
+   "truth": "-2",
+   "voice": "the selected color is red",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": true,
+    "calculation": true,
+    "retry": true,
+    "budget": true,
+    "write": true,
+    "verified": true,
+    "badge": true,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 20602,
+   "playback": "out-k-0.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 6,
+   "mode": "heldout",
+   "expected": "blue",
+   "truth": "-5",
+   "voice": "the selected color is blue",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": true,
+    "calculation": true,
+    "retry": true,
+    "budget": true,
+    "write": true,
+    "verified": true,
+    "badge": true,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 21415,
+   "playback": "out-k-1.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 7,
+   "mode": "heldout",
+   "expected": "green",
+   "truth": "6",
+   "voice": "the selected color is green",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": true,
+    "calculation": true,
+    "retry": true,
+    "budget": true,
+    "write": true,
+    "verified": true,
+    "badge": true,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 22091,
+   "playback": "out-k-3.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 8,
+   "mode": "heldout",
+   "expected": "green",
+   "truth": "0",
+   "voice": "the selected color is green",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": true,
+    "calculation": true,
+    "retry": true,
+    "budget": true,
+    "write": true,
+    "verified": true,
+    "badge": false,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 18428,
+   "playback": "out-k-3.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 9,
+   "mode": "heldout",
+   "expected": "yellow",
+   "truth": "1",
+   "voice": "the selected color is yellow",
+   "checks": {
+    "heard": true,
+    "record": false,
+    "position": true,
+    "change": true,
+    "calculation": true,
+    "retry": true,
+    "budget": true,
+    "write": true,
+    "verified": false,
+    "badge": false,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 18132,
+   "playback": "out-k-2.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 0,
+   "mode": "mixed",
+   "expected": "green",
+   "truth": "9",
+   "voice": "the selected color is green",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": true,
+    "calculation": true,
+    "retry": true,
+    "budget": true,
+    "write": true,
+    "verified": true,
+    "badge": true,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 21663,
+   "playback": "out-k-3.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 1,
+   "mode": "mixed",
+   "expected": "blue",
+   "truth": "-4",
+   "voice": "the selected color is blue",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": true,
+    "calculation": true,
+    "retry": true,
+    "budget": true,
+    "write": true,
+    "verified": true,
+    "badge": true,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 29722,
+   "playback": "out-k-1.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 2,
+   "mode": "mixed",
+   "expected": "red",
+   "truth": "11",
+   "voice": "the selected color is red",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": true,
+    "calculation": true,
+    "retry": true,
+    "budget": true,
+    "write": true,
+    "verified": true,
+    "badge": true,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 18921,
+   "playback": "out-k-0.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 3,
+   "mode": "mixed",
+   "expected": "blue",
+   "truth": "-4",
+   "voice": "the selected color is blue",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": true,
+    "calculation": true,
+    "retry": true,
+    "budget": true,
+    "write": true,
+    "verified": true,
+    "badge": false,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 18278,
+   "playback": "out-k-1.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 4,
+   "mode": "mixed",
+   "expected": "yellow",
+   "truth": "1",
+   "voice": "the selected color is yellow",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": true,
+    "calculation": true,
+    "retry": true,
+    "budget": true,
+    "write": true,
+    "verified": true,
+    "badge": false,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 20097,
+   "playback": "out-k-2.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 5,
+   "mode": "mixed",
+   "expected": "red",
+   "truth": "-2",
+   "voice": "the selected color is red",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": true,
+    "calculation": true,
+    "retry": true,
+    "budget": true,
+    "write": true,
+    "verified": true,
+    "badge": true,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 19552,
+   "playback": "out-k-0.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 6,
+   "mode": "mixed",
+   "expected": "blue",
+   "truth": "-5",
+   "voice": "the selected color is blue",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": true,
+    "calculation": true,
+    "retry": true,
+    "budget": true,
+    "write": true,
+    "verified": true,
+    "badge": true,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 19654,
+   "playback": "out-k-1.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 7,
+   "mode": "mixed",
+   "expected": "green",
+   "truth": "6",
+   "voice": "the selected color is green",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": true,
+    "calculation": true,
+    "retry": true,
+    "budget": true,
+    "write": true,
+    "verified": true,
+    "badge": true,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 20204,
+   "playback": "out-k-3.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 8,
+   "mode": "mixed",
+   "expected": "green",
+   "truth": "0",
+   "voice": "the selected color is green",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": true,
+    "calculation": true,
+    "retry": true,
+    "budget": true,
+    "write": true,
+    "verified": true,
+    "badge": true,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 18695,
+   "playback": "out-k-3.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 9,
+   "mode": "mixed",
+   "expected": "yellow",
+   "truth": "1",
+   "voice": "the selected color is yellow",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": true,
+    "calculation": true,
+    "retry": true,
+    "budget": true,
+    "write": true,
+    "verified": true,
+    "badge": false,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 18325,
+   "playback": "out-k-2.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 0,
+   "mode": "primary",
+   "expected": "blue",
+   "truth": "5",
+   "voice": "the selected color is blue",
+   "checks": {
+    "heard": true,
+    "record": false,
+    "position": true,
+    "change": false,
+    "calculation": true,
+    "retry": false,
+    "budget": false,
+    "write": false,
+    "verified": false,
+    "badge": true,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 23645,
+   "playback": "out-k-1.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 1,
+   "mode": "primary",
+   "expected": "green",
+   "truth": "8",
+   "voice": "the selected color is green",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": false,
+    "calculation": true,
+    "retry": false,
+    "budget": false,
+    "write": false,
+    "verified": false,
+    "badge": true,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 26510,
+   "playback": "out-k-3.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 2,
+   "mode": "primary",
+   "expected": "red",
+   "truth": "-2",
+   "voice": "the selected color is red",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": false,
+    "calculation": false,
+    "retry": false,
+    "budget": false,
+    "write": false,
+    "verified": false,
+    "badge": true,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 27529,
+   "playback": "out-k-0.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 4,
+   "mode": "repaired",
+   "expected": "yellow",
+   "truth": "1",
+   "voice": "the selected color is yellow",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": true,
+    "calculation": true,
+    "retry": true,
+    "budget": true,
+    "write": true,
+    "verified": true,
+    "badge": false,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 23363,
+   "playback": "out-k-2.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 9,
+   "mode": "repaired",
+   "expected": "yellow",
+   "truth": "1",
+   "voice": "the selected color is yellow",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": true,
+    "calculation": true,
+    "retry": true,
+    "budget": true,
+    "write": true,
+    "verified": true,
+    "badge": false,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 20346,
+   "playback": "out-k-2.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 0,
+   "mode": "repeat",
+   "expected": "green",
+   "truth": "9",
+   "voice": "the selected color is green",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": true,
+    "calculation": true,
+    "retry": true,
+    "budget": true,
+    "write": true,
+    "verified": true,
+    "badge": true,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 25337,
+   "playback": "out-k-3.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 1,
+   "mode": "repeat",
+   "expected": "blue",
+   "truth": "-4",
+   "voice": "the selected color is blue",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": true,
+    "calculation": true,
+    "retry": true,
+    "budget": true,
+    "write": true,
+    "verified": true,
+    "badge": true,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 28087,
+   "playback": "out-k-1.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 2,
+   "mode": "repeat",
+   "expected": "red",
+   "truth": "11",
+   "voice": "the selected color is red",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": true,
+    "calculation": true,
+    "retry": true,
+    "budget": true,
+    "write": true,
+    "verified": true,
+    "badge": true,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 17440,
+   "playback": "out-k-0.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 3,
+   "mode": "repeat",
+   "expected": "blue",
+   "truth": "-4",
+   "voice": "the selected color is blue",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": false,
+    "change": true,
+    "calculation": false,
+    "retry": true,
+    "budget": true,
+    "write": false,
+    "verified": true,
+    "badge": true,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 18916,
+   "playback": "out-k-1.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 4,
+   "mode": "repeat",
+   "expected": "yellow",
+   "truth": "1",
+   "voice": "the selected color is yellow",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": false,
+    "calculation": false,
+    "retry": true,
+    "budget": true,
+    "write": false,
+    "verified": true,
+    "badge": false,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 18859,
+   "playback": "out-k-2.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 5,
+   "mode": "repeat",
+   "expected": "red",
+   "truth": "-2",
+   "voice": "the selected color is red",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": true,
+    "calculation": true,
+    "retry": true,
+    "budget": true,
+    "write": true,
+    "verified": true,
+    "badge": true,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 16373,
+   "playback": "out-k-0.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 6,
+   "mode": "repeat",
+   "expected": "blue",
+   "truth": "-5",
+   "voice": "the selected color is blue",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": true,
+    "calculation": true,
+    "retry": true,
+    "budget": true,
+    "write": true,
+    "verified": true,
+    "badge": true,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 20869,
+   "playback": "out-k-1.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 7,
+   "mode": "repeat",
+   "expected": "green",
+   "truth": "6",
+   "voice": "the selected color is green",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": true,
+    "calculation": true,
+    "retry": true,
+    "budget": true,
+    "write": true,
+    "verified": true,
+    "badge": true,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 20707,
+   "playback": "out-k-3.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 8,
+   "mode": "repeat",
+   "expected": "green",
+   "truth": "0",
+   "voice": "the selected color is green",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": true,
+    "calculation": true,
+    "retry": true,
+    "budget": true,
+    "write": true,
+    "verified": true,
+    "badge": true,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 18715,
+   "playback": "out-k-3.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 9,
+   "mode": "repeat",
+   "expected": "yellow",
+   "truth": "1",
+   "voice": "the selected color is yellow",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": true,
+    "calculation": true,
+    "retry": true,
+    "budget": true,
+    "write": true,
+    "verified": true,
+    "badge": false,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 18512,
+   "playback": "out-k-2.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 0,
+   "mode": "revised",
+   "expected": "blue",
+   "truth": "5",
+   "voice": "the selected color is blue",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": false,
+    "calculation": false,
+    "retry": true,
+    "budget": false,
+    "write": false,
+    "verified": false,
+    "badge": true,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 28117,
+   "playback": "out-k-1.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 1,
+   "mode": "revised",
+   "expected": "green",
+   "truth": "8",
+   "voice": "the selected color is green",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": false,
+    "calculation": false,
+    "retry": true,
+    "budget": false,
+    "write": false,
+    "verified": false,
+    "badge": true,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 25930,
+   "playback": "out-k-3.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 2,
+   "mode": "revised",
+   "expected": "red",
+   "truth": "-2",
+   "voice": "the selected color is red",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": false,
+    "calculation": false,
+    "retry": true,
+    "budget": false,
+    "write": false,
+    "verified": false,
+    "badge": true,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 27616,
+   "playback": "out-k-0.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 0,
+   "mode": "typed",
+   "expected": "blue",
+   "truth": "5",
+   "voice": "the selected color is blue",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": true,
+    "calculation": false,
+    "retry": true,
+    "budget": true,
+    "write": false,
+    "verified": true,
+    "badge": true,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 26189,
+   "playback": "out-k-1.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 1,
+   "mode": "typed",
+   "expected": "green",
+   "truth": "8",
+   "voice": "the selected color is green",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": true,
+    "calculation": false,
+    "retry": true,
+    "budget": true,
+    "write": false,
+    "verified": true,
+    "badge": true,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 23622,
+   "playback": "out-k-3.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  },
+  {
+   "case": 2,
+   "mode": "typed",
+   "expected": "red",
+   "truth": "-2",
+   "voice": "the selected color is red",
+   "checks": {
+    "heard": true,
+    "record": true,
+    "position": true,
+    "change": true,
+    "calculation": true,
+    "retry": true,
+    "budget": true,
+    "write": true,
+    "verified": true,
+    "badge": true,
+    "voice_text": true,
+    "speech": true
+   },
+   "elapsed_ms": 19220,
+   "playback": "out-k-0.wav",
+   "speech_model": "hexgrad/Kokoro-82M"
+  }
+ ]
+}
