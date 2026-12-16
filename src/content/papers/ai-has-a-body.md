@@ -13,7 +13,7 @@ board_metered: false
 
 *Open research study · Reference anatomy v0.1*
 
-[Comparative anatomy · Where does a capability live?](/living/ai-has-a-body/comparative-anatomy/) · [Experiment 04 · When a test goes blind](/living/ai-has-a-body/experiment-04/) · [Experiment 03 · Inventing a test](/living/ai-has-a-body/experiment-03/) · [Explore the virtual body](/living/ai-has-a-body/body/) · [Comparative atlas](/living/ai-has-a-body/atlas/) · [14 A3 plates](/data/ai-has-a-body/atlas.pdf) · [Experiment 02 kit](/data/ai-has-a-body/experiment-02.zip)
+[Global capability atlas · 184 cases](/living/ai-has-a-body/global-capability-atlas/) · [Comparative anatomy · Where does a capability live?](/living/ai-has-a-body/comparative-anatomy/) · [Experiment 04 · When a test goes blind](/living/ai-has-a-body/experiment-04/) · [Experiment 03 · Inventing a test](/living/ai-has-a-body/experiment-03/) · [Explore the virtual body](/living/ai-has-a-body/body/) · [Comparative atlas](/living/ai-has-a-body/atlas/) · [14 A3 plates](/data/ai-has-a-body/atlas.pdf) · [Experiment 02 kit](/data/ai-has-a-body/experiment-02.zip)
 
 [Founding manuscript](/data/ai-has-a-body/founding-draft.md) · [Interactive experiment](/living/ai-has-a-body/) · [Study kit with source and records](/data/ai-has-a-body/study-kit.zip)
 
@@ -64,6 +64,12 @@ We revisited the proposed grouping with nine living cases and nine AI systems. W
 Two observations in software show why the boundary matters. A Qwen3-8B service accepted or rejected the same 7,000-token request as we changed how much context the server allocated to each slot. In the openpi client, three more action values remained available after we disabled a test policy. Resetting the buffer removed them. These observations locate a capacity limit and a stored plan. Neither establishes that the agent knows where its own boundary lies.
 
 [Read the nine comparative plates](/living/ai-has-a-body/comparative-anatomy/) · [A3 PDF](/data/ai-has-a-body/comparative-anatomy.pdf) · [Case table](/data/ai-has-a-body/comparative-anatomy.csv) · [Evidence and code](/data/ai-has-a-body/comparative-anatomy.zip)
+
+### Global capability atlas
+
+The atlas compares 184 examples across 23 families. Each entry records what goes in, what comes out and what would have to connect for the capability to contribute to a working body. The matrix shows one possible mapping to our original framework. The equal number of examples per family reflects how we sampled them. Neither the sampling nor the mapping establishes how many systems an AI body has.
+
+[Explore the global capability atlas](/living/ai-has-a-body/global-capability-atlas/) · [A3 PDF](/data/ai-has-a-body/global-capability-atlas.pdf) · [184 cases](/data/ai-has-a-body/global-capability-atlas.csv) · [Study kit](/data/ai-has-a-body/global-capability-atlas.zip)
 
 ### 3.1 Organ Systems
 

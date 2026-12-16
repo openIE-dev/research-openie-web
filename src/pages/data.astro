@@ -6,6 +6,9 @@ const hrefOf = (p: string) => (p.startsWith('http') || p.startsWith('/')) ? p : 
 const labelOf = (p: string) => p.replace(/^https:\/\/github\.com\//, '');
 const groups = [
   { id: 'ai-has-a-body', aliases: [], title: 'AI Has A Body', paper: '/papers/ai-has-a-body/', rows: [
+    ['Global capability atlas · 184 cases', '/living/ai-has-a-body/global-capability-atlas/', 'Search the inputs and outputs of 23 families of AI capabilities.'],
+    ['Global capability atlas · Case table', '/data/ai-has-a-body/global-capability-atlas.csv', 'All 184 entries with sources and proposed roles.'],
+    ['Global capability atlas · Study kit', '/data/ai-has-a-body/global-capability-atlas.zip', 'Atlas, data and supporting materials.'],
     ['Comparative anatomy · Where does a capability live?', '/living/ai-has-a-body/comparative-anatomy/', 'Nine living cases, nine AI systems and two software interventions.'],
     ['Comparative anatomy · Case table', '/data/ai-has-a-body/comparative-anatomy.csv', 'Parts, connections, evidence, interpretations and sources for all 18 cases.'],
     ['Comparative anatomy · Evidence kit', '/data/ai-has-a-body/comparative-anatomy.zip', 'A3 plates, observations, protocol and scripts for the Qwen and openpi tests.'],
