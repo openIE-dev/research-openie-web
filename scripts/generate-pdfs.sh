@@ -176,7 +176,7 @@ body = body.replace('srcset="/', 'srcset="file://' + str(Path(src).resolve().par
 if id_ in ("spellcheck", "ai-coding-market", "interface-economics"):
     measure = ""
 elif id_ == "ai-has-a-body":
-    measure = '<div class="measurement"><strong>Evidence.</strong> 184 capabilities, six software experiments and a virtual camera comparison. Earlier process counters (reported_j) cover repeated workloads. Camera energy remains unmeasured.</div>'
+    measure = '<div class="measurement"><strong>Evidence.</strong> Exact finite searches, comparative evidence and six earlier software experiments. The reference has no assigned components. Earlier process counters (reported_j) cover repeated workloads. Camera energy remains unmeasured.</div>'
 elif id_ == "ai-reads-human":
     measure = (
         '<div class="measurement">\n'

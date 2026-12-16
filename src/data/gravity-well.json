@@ -47,20 +47,20 @@
       "id": "ai-has-a-body",
       "cluster": "agent-anatomy",
       "readingMinutesPlain": 1,
-      "readingMinutesFull": 24,
+      "readingMinutesFull": 31,
       "evidenceClass": "reported_j",
-      "evidenceBadge": "Camera replay · interface tests · earlier process counters",
+      "evidenceBadge": "Exact finite searches · comparative evidence · earlier process counters",
       "tutorialUrl": "/ai-constellation/",
-      "plainTitle": "What does a new AI release change for the whole body?",
-      "oneLineHook": "A robot hears you change your mind. It says yes and keeps reaching. Which part needs to change?",
-      "everydayAnalogy": "Imagine a driver who hears the new destination immediately while the navigation system keeps calling out the old turns. The next turn depends on which instruction still controls the car.",
+      "plainTitle": "How many ways can a body correct one movement?",
+      "oneLineHook": "Three bodies move exactly alike. One remembers its goal. One copies its first move. One measures what pushed it off course.",
+      "everydayAnalogy": "Hold your place on a moving walkway. You can watch a floor mark, remember where you meant to stand, or measure how fast the walkway moves.",
       "abt": {
-        "and": "A voice model, a vision system and a movement policy can all serve one goal.",
-        "but": "A successful reply can leave an old movement waiting in a queue.",
-        "therefore": "Trace the signal to the point of action. Swap one part and compare the same task in the same environment."
+        "and": "We can see the body reach the right place.",
+        "but": "That outcome alone cannot tell us which signal made the correction possible.",
+        "therefore": "Remove a path, allow a new strategy and check every possible disturbance."
       },
-      "keyNumberPlain": "Three detectors each reached the 20-pixel target in all 54 scenarios under both policies. Clearing the old plan removed 108 wrong-way moves per detector.",
-      "plainFalsifier": "If the reference cannot predict which changes matter better than a list of parts, simplify it."
+      "keyNumberPlain": "Of 32 wiring patterns, 11 always succeed at the two-unit limit. Three use only indispensable paths.",
+      "plainFalsifier": "One more minimal solution under the same rules would overturn the count. Changing the available signals defines a new problem."
     },
     "from-ephemeral-inference-to-compiled-agency": {
       "id": "from-ephemeral-inference-to-compiled-agency",

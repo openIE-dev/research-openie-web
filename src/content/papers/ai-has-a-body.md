@@ -1,8 +1,8 @@
 ---
 title: "AI Has A Body"
-deck: "Building a reference body to measure what each AI release contributes"
+deck: "What must an intelligent body sense, retain and control?"
 id: ai-has-a-body
-status: "Research study · reference body 0.2 · 16 December 2026"
+status: "Research study · reference body 0.3 · 16 December 2026"
 author: "David Charlot, Open Interface Engineering"
 figures: "/ai-constellation/"
 pdf: "/pdfs/ai-has-a-body.pdf"
@@ -11,15 +11,17 @@ board_metered: false
 
 # AI Has A Body
 
-*Reference body 0.2 · First published 15 December 2026 · Updated 16 December 2026*
+*Reference body 0.3 · First published 15 December 2026 · Updated 16 December 2026*
 
-[Explore AI Constellation](/ai-constellation/) · [Build a body for a task](/ai-constellation/#plan) · [Compare releases](/ai-constellation/#compare) · [Download this revision and its evidence](/data/ai-has-a-body/reference-body.zip)
+[Explore AI Constellation](/ai-constellation/) · [Cut a pathway](/ai-constellation/#paths) · [21 A3 plates](/data/ai-has-a-body/empty.pdf) · [Data, code and sources](/data/ai-has-a-body/empty.zip)
 
 ## Abstract
 
-What part of an intelligent system does a new AI release improve? We are building a common reference body so that a voice, a movement policy, a memory service and an energy meter can be evaluated against the same user goal. Anatomy describes the parts and their connections. Physiology describes what passes through them over time, including how the consequences of an action reach the system again. We specify a task, assemble a path, replace a part and measure what changes for the whole.
+Which part of an intelligent body does a new AI release improve? To measure its contribution, we need a reference that can expose missing functions even when nobody has built them. We start from a task, a boundary and a deadline. We remove pathways and search for every remaining way to meet the obligation.
 
-The first register contains 184 capabilities and 185 possible uses. Four connections operated together in a virtual camera. Another 22 produced a downstream response in separate interface exercises. When we substituted three detectors, all six detector and queue combinations reached the 20-pixel target in all 54 scenarios. Clearing commands left over from the previous goal removed 108 wrong-way moves per detector. A tighter endpoint changed which configurations met the goal. These results describe one assembly. The scope and structure of a general reference body remain open.
+In a two-move correction problem we found **three minimal ways to produce the same behavior**. One retained a target, one copied a command and one sensed the disturbance directly. Across 65,536 binary response rules, changing observation order alone let 1,848 additional rules fit within one stored bit. These are exact results in finite models. The anatomy depends on the task and on which exchanges the environment permits.
+
+Our earlier software experiments and comparative observations supply independent questions for the reference. The original eight-system proposal and the register of 184 capabilities remain historical evidence. Neither supplied the parts or labels for this derivation. We have left the reference unpopulated.
 
 ## 1. What does a release change?
 
@@ -41,9 +43,71 @@ The Foundational Model of Anatomy supplies a methodological precedent for separa
 
 [Chatbot Arena](https://arxiv.org/abs/2403.04132) measures preferences between responses. A preference can serve as a local measure for a voice or dialogue component. Measuring the consequence for a downstream action requires naming the recipient, the timing and the rest of the assembly.
 
+The [Physiome project](https://doi.org/10.1093/bib/bbn024) provides a precedent for composing physiological models across scales. [The Common Model of Cognition](https://doi.org/10.1609/aimag.v38i4.2744) asks which cognitive structures different architectures share. [Organizational closure](https://doi.org/10.1016/j.jtbi.2015.02.029) asks how processes maintain the conditions that keep one another operating. That stronger condition remains open for this reference. A feedback loop can depend entirely on an external maintainer.
+
 ## 3. Constructing the reference from first principles
 
 Choose the outcome, the environment, the time horizon and the resource limits before naming any organs. Then work backwards from the observable outcome. What action could produce it? What information would change that action? What structure carries that information, and how does the system discover whether it succeeded?
+
+### What actually emerges before any parts are assigned?
+
+The smallest useful description is a set of paths through time. **Anatomy** specifies what can reach a decision, what can persist and where an action can take effect. **Physiology** describes what actually travels along those paths in a particular history. A function can move between structures when the task, timing or available signals change.
+
+Start with two worlds that demand incompatible actions. If the final decision receives exactly the same information in both, no rule can guarantee both outcomes. A difference must survive to the point of choice. We call a path necessary only when some allowed policy solves every case with that path and every allowed policy fails somewhere without it. A single broken implementation gives weaker evidence.
+
+| Obligation | Anatomical requirement | Physiological question |
+| --- | --- | --- |
+| Change the world | A route from a response to a consequence | Did the action produce the intended effect by the deadline? |
+| Respond differently | A way to distinguish incompatible cases and select a response | Did the relevant difference arrive before commitment? |
+| Honor an earlier cue | A carrier across time, possibly outside the chosen boundary | When was the distinction written, used and released? |
+| Correct a disturbance | Access to the information needed to select a correction when no fixed action suffices | Did the consequence or disturbance reach the next decision in time? |
+| Remain able to act | Sufficient reserve over the required horizon | What was consumed, replenished or made unavailable? |
+| Share a limited reserve | An allocation rule when simultaneous claims conflict | Which demand prevailed and what remains for the next user? |
+
+These are conditional requirements. Passive structure can implement a response, the surroundings can store a trace, and a guaranteed supply can remove the need for a dedicated reserve sensor. Whether a body must repair, anticipate, learn, distinguish causes or reproduce remains open. The [unassigned interfaces](/data/ai-has-a-body/empty.json) record tests, alternatives and source identifiers for each proposal.
+
+### How much past must survive?
+
+Four binary cues arrive once. After the fourth, one binary response must be correct for every input. Group two pasts together only if they require identical answers for every common continuation. If two rows differ, merging them would force a wrong answer somewhere. If identical, the next cue selects the same subrow. The number of distinct rows at a cut is therefore the minimum number of accessible states there. This uses ideas from [automata](https://doi.org/10.1090/S0002-9939-1958-0135681-9) and [ordered decision diagrams](https://doi.org/10.1109/TC.1986.1676819).
+
+We checked all 65,536 response rules and all 24 fixed orders. **520 rules** fit in at most one stored bit in a fixed order. **2,368** fit when one order can be selected in advance for each rule. For B XOR (A AND C) XOR D, changing ABCD to ACBD reduces peak state count from four to two. The rule and clock are free, all histories are possible, and rereading or external storage is excluded. Reordering may itself be costly or impossible.
+
+[Change a response and inspect the states](/ai-constellation/#memory) · [Download all rules and both checkers](/data/ai-has-a-body/empty.zip)
+
+### Which signal makes correction possible?
+
+Start at zero. The goal g and unseen shift d are each −1 or +1. First move u, observe a permitted signal about position x = u + d, then move v. Each move is −1, 0 or +1. Success means x + v = g. Total absolute movement must stay within budget in each case.
+
+| Signal at correction | Goal forgotten | Goal retained |
+| --- | ---: | ---: |
+| None | 2/4 | 2/4 |
+| Is x zero? | 2/4 | 4/4 |
+| Exact position | 3/4 | 4/4 |
+
+With two movement units, greater precision adds one success when the goal is unavailable and zero when it is retained. At lower budgets all six designs top out at two successes. These are exact optima over deterministic policies. A fixed-policy substitution measures something different. The first move can communicate through the physical state, a connection to [decentralized control](https://doi.org/10.1137/0306011).
+
+In an exploratory control, we replayed position from a trial with the same goal and first move but an independent shift. Sensor frequencies stayed fixed. With no retained goal, eight policies tied at 3/4 on live position. Four fell to 3/8 and four reached 4/8 across the eight replay histories. Reoptimizing could recover only 4/8. A score alone concealed a difference in dependence on the current disturbance.
+
+### Three minimal anatomies for one behavior
+
+We then changed the available signals. The first decision could receive the goal. The second could receive a retained goal, a copy of the first move, a zero-position flag or a direct measurement of the shift. We excluded exact position in this extension. Five independently switchable paths give 32 designs. We allowed every deterministic policy compatible with each design and repeated the search at movement limits zero, one and two.
+
+[![Three ways of correcting a displacement. Two use a zero-position flag with different retained signals. One uses the disturbance directly.](/data/ai-has-a-body/pathways.svg)](/ai-constellation/#paths)
+
+*With two movement units, eleven designs meet all four histories. Three are minimal under path removal. The other eight contain one or more of these solutions. No design guarantees success below two units.*
+
+**Why these three?** Handling both shifts forces the first move to equal the goal. The second must then cancel the shift. Measuring that shift directly suffices. Otherwise, a zero flag tells the body whether to repeat or reverse its first movement, provided it has the goal or a copy of that movement. The two retained signals coincide on every perfect run. Their physical sources can differ. Behavior alone cannot identify which one a body used.
+
+Two algorithms checked all 96 conditions. One enumerated tables over reachable observations. The other tested 6,561 assignments of the two actions across the four histories for information consistency. The counts describe this finite family. We assumed timely, accurate signals. The physical cost and internal structure of a disturbance sensor remain unspecified.
+
+[Connect or cut the five paths](/ai-constellation/#paths) · [All 96 results](/data/ai-has-a-body/paths.csv) · [Policy traces](/data/ai-has-a-body/paths.json)
+
+### How far can the comparison travel?
+
+A slime mold can retain a nutrient encounter in the [geometry of its transport network](https://doi.org/10.1073/pnas.2007815118). In plants, [stomatal regulation](https://doi.org/10.1105/tpc.007906) changes exchange with the environment. In zebrafish, [altered visual feedback](https://doi.org/10.1038/nature11057) allows an experimenter to separate a movement command from its apparent consequence. Each example motivates a different intervention. None establishes a shared biological mechanism in AI.
+
+For continued operation, track whether the current action leaves another feasible action tomorrow. A catchment water balance illustrates why prediction and replenishment are different. For two identical deterministic users of a common store, identical observations cannot select opposite actions when exactly one withdrawal is required. Priority, differentiated roles or an allocator can break the symmetry. The [viability and allocation examples](/ai-constellation/#ecology) make these assumptions explicit.
+
 
 ### Three levels of description
 
@@ -108,7 +172,9 @@ Two observations in software show why the boundary matters. A Qwen3-8B service a
 
 [Read the nine comparative plates](/living/ai-has-a-body/comparative-anatomy/) · [A3 PDF](/data/ai-has-a-body/comparative-anatomy.pdf) · [Case table](/data/ai-has-a-body/comparative-anatomy.csv) · [Evidence and code](/data/ai-has-a-body/comparative-anatomy.zip)
 
-### Global capability atlas
+### Earlier evidence from the global capability atlas
+
+The following inventory and connection exercises predate the empty body. They are preserved so readers can check the observations. No register entry has been assigned to the new interfaces.
 
 The atlas compares 184 examples across 23 families. Each entry records what goes in, what comes out and what would have to connect for the capability to contribute to a working body. The matrix shows one possible mapping to our original framework. The equal number of examples per family reflects how we sampled them. Neither the sampling nor the mapping establishes how many systems an AI body has.
 
@@ -137,7 +203,7 @@ The initial register contained four exercised links, four documented relationshi
 
 The fixtures include small representative implementations, generated data and selected model checkpoints. A changed number is evidence of signal transfer. Each exercise has its own setup. Chaining the rows would require matching their meanings, clocks and calibration. We make no estimate of overall compatibility from this selection.
 
-[Trace the current evidence](/ai-constellation/) · [Original and updated status for every record](/data/ai-has-a-body/register.csv) · [Original connection protocol and replay](/data/ai-has-a-body/connections.zip)
+[Trace the earlier connections](/ai-constellation/archive/) · [Original and updated status for every record](/data/ai-has-a-body/register.csv) · [Original connection protocol and replay](/data/ai-has-a-body/connections.zip)
 
 ### When the command changes
 
@@ -165,7 +231,7 @@ Clearing the queue also reduced summed commanded travel for YOLO11n from 19,650 
 
 [Rescore the 324 traces](/ai-constellation/#compare) · [Six configurations](/data/ai-has-a-body/swap.csv) · [Individual traces and detector hashes](/ai-constellation/swap.json)
 
-## 6. An initial body plan under test
+## 6. The original eight-system hypothesis
 
 Our [founding manuscript](/data/ai-has-a-body/founding-draft.md) proposed eight organ systems. We retain that design as one implementation hypothesis. A queue can belong to control by function and memory by structure. The connection register can describe that queue without assigning it a single organ. The following contracts show how an implementation could expose internal state for testing.
 
@@ -207,7 +273,7 @@ Interoceptive state includes current power, cumulative joules, thermal, latency 
 `resolve(intent) → {available_effectors, predicted_energy_cost, success_probability, constraints}`  
 `execute(selected, params) → {result, actual_energy_used, status, residual_capacity}`
 
-**Metabolic ↔ All (required)**  
+**Metabolic ↔ All (required in the original proposal)**<br/>
 Every organ calls `report_energy_event(event_type, joules, context)`.  
 Metabolic exposes `query_budget()`, `get_signature(time_window)`, and `predict_future_capacity(action_sequence, horizon) → FAC_curve`.  
 Control and Immune subscribe to anomaly thresholds.
@@ -398,7 +464,13 @@ A release that improves test selection and one that improves interpretation occu
 
 [Experiment 05 intervention records](/data/ai-has-a-body/causes.json) · [Experiment 06 boundary audit](/data/ai-has-a-body/boundary.csv) · [Protocols and offline replays](/data/ai-has-a-body/reference-body.zip)
 
-## 8. What the reference body must earn
+## 8. What anatomy and physiology emerge?
+
+The repeated pattern is a decision with a past, an effect and a limited future. The distinction between structure and process matters at each step. A channel can exist without carrying a useful signal. A useful signal can arrive after a decision. Two anatomies can deliver the same action until a particular pathway fails.
+
+The meeting and camera experiments suggest a sharper test of memory. Preserve the original commitment in one trial and revoke it in another. Cross that change with a blocked update path while holding storage fixed. If changing the update path affects the two tasks differently, the reference needs to describe when stored state loses authority. This prediction has yet to be tested on a new body.
+
+
 
 The shared queue in the meeting assistant can erase a future obligation. The camera queue can preserve an obsolete one. The same anatomical feature has opposite consequences depending on what should persist. A useful description of memory must say whose state it stores, how long it remains valid and which event should release it.
 
@@ -407,6 +479,10 @@ To extend this work, choose a goal and record a baseline body. Submit a versione
 The reference earns its place if it predicts where an intervention will matter across new bodies and environments. If a simpler description predicts the same changes, retain the simpler description. The eight-system hypothesis, the present set of interfaces and the sampled capability families are all open to revision.
 
 ## References
+
+[Annotated source register](/ai-constellation/#library) · [Bibliography](/data/ai-has-a-body/sources.bib) · [Source notes](/data/ai-has-a-body/sources.csv) · [Queries and citation tables](/data/ai-has-a-body/empty.zip)
+
+The first-principles review covers 70 DOI records, five arXiv records and one engineering standard. The 22 Europe PMC searches retained 1,557 distinct identifiers across both passes. We used selected records, abstracts and sections. Search hits and citation links are discovery leads. The review is selective, with no claim to comprehensive coverage or priority. The original manuscript sources follow.
 
 1. ITU-T (2025). [F.748.66, Requirements and framework for embodied artificial intelligence systems](https://www.itu.int/epublications/publication/itu-t-f-748-66-2025-12-requirements-and-framework-for-embodied-artificial-intelligence-systems).
 2. Sumers et al. [Cognitive Architectures for Language Agents](https://arxiv.org/abs/2309.02427).

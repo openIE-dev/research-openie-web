@@ -293,8 +293,8 @@ export const LIVING_INSTRUMENTS = [
     path: '/ai-constellation/',
     url: BASE + '/ai-constellation/',
     paper_id: 'ai-has-a-body',
-    controls: ['case', 'family', 'evidence', 'body plan', 'goal'],
-    description: 'Map releases to a reference body and measure their contribution.',
+    controls: ['obligation', 'order', 'feedback', 'budget', 'pathways'],
+    description: 'What does an AI body need to sense, retain and control? Remove a pathway and test which designs can still achieve the same outcome.',
   },
   {
     id: 'ai-body-camera',

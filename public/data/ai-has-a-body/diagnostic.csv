@@ -1,0 +1,12 @@
+mask,ports,minimal,detect_all,opposite_action_distance,B_min,B_max,C_min,C_max,D_min,D_max,E_min,E_max,correct_all
+11,ABD,True,False,1,0,0,4,4,0,0,4,4,False
+13,ACD,True,False,1,4,4,0,0,0,0,4,4,False
+15,ABCD,False,False,1,0,4,0,4,0,0,4,4,False
+17,AE,True,False,1,4,4,4,4,4,4,0,0,False
+19,ABE,False,False,1,4,4,4,4,4,4,0,0,False
+21,ACE,False,False,1,4,4,4,4,4,4,0,0,False
+23,ABCE,False,False,1,0,4,0,4,4,4,0,0,False
+25,ADE,False,False,1,4,4,4,4,4,4,0,0,False
+27,ABDE,False,True,2,0,4,4,4,0,4,0,4,False
+29,ACDE,False,True,2,4,4,0,4,0,4,0,4,False
+31,ABCDE,False,True,2,0,4,0,4,0,4,0,4,False

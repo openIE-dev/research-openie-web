@@ -1,0 +1,414 @@
+{
+  "study": "AI Has A Body",
+  "revision": "0.3 · 2026-12-16",
+  "scope": "Conditional functional requirements. Physical location, grouping, implementation and ownership are unassigned. Cases refer to mathematical variables.",
+  "admission": "One allowed policy succeeds on all histories. After removing the indicated function every remaining policy fails on some history. Apply this test within a declared class.",
+  "required_context": [
+    "boundary",
+    "clock",
+    "goal source",
+    "admissible histories",
+    "observation schedule",
+    "allowed policies",
+    "disturbances",
+    "horizon",
+    "resources and units",
+    "acceptance criterion"
+  ],
+  "interfaces": [
+    {
+      "id": "effect",
+      "role": "Change the world",
+      "condition": "No allowed uncontrolled trajectory guarantees the outcome",
+      "input": "Released response",
+      "output": "World state",
+      "when": "Before the deadline",
+      "quantity": "Fraction of cases meeting the goal",
+      "challenge": "Disconnect the action and reoptimize under the same disturbances",
+      "alternative": "The task completes passively",
+      "precedents": [
+        "S18",
+        "S19"
+      ],
+      "status": "conditional",
+      "realizations": []
+    },
+    {
+      "id": "distinguish",
+      "role": "Separate current cases",
+      "condition": "Two worlds at decision time have disjoint successful action sets and identical other inputs",
+      "input": "Current event",
+      "output": "Task-relevant distinction",
+      "when": "Before final choice",
+      "quantity": "Number of distinguishable classes",
+      "challenge": "Merge observations of incompatible worlds",
+      "alternative": "One robust action works in both",
+      "precedents": [
+        "S01",
+        "S03",
+        "S70"
+      ],
+      "status": "conditional",
+      "realizations": []
+    },
+    {
+      "id": "respond",
+      "role": "Select an admissible response",
+      "condition": "Incompatible actions are required for reachable cases",
+      "input": "Available distinctions",
+      "output": "Released response",
+      "when": "At the last useful choice",
+      "quantity": "Worst-case feasibility",
+      "challenge": "Restrict to a single fixed response across cases",
+      "alternative": "Fixed mechanics implement the mapping without a separate decision module",
+      "precedents": [
+        "S18",
+        "S19",
+        "S20"
+      ],
+      "status": "conditional",
+      "realizations": []
+    },
+    {
+      "id": "retain",
+      "role": "Preserve a past distinction",
+      "condition": "Two pasts have a common continuation requiring different responses",
+      "input": "Earlier cue",
+      "output": "Future response class",
+      "when": "Across an observation cut",
+      "quantity": "Peak number of states and fixed-length bits",
+      "challenge": "Force the two pasts into one state and replay the common continuation",
+      "alternative": "Rereading the cue or a changed environment can replace internal storage",
+      "precedents": [
+        "S06",
+        "S07",
+        "S45",
+        "S36"
+      ],
+      "status": "conditional",
+      "realizations": []
+    },
+    {
+      "id": "return",
+      "role": "Return an effect",
+      "condition": "No single continuation after an earlier action can tolerate all disturbances but observed corrections can",
+      "input": "World after actuation",
+      "output": "Decision-relevant feedback",
+      "when": "Before a correcting action",
+      "quantity": "Maximum successes under the same movement limit",
+      "challenge": "Delete the return signal and search all remaining policies",
+      "alternative": "Passive isolation or an open-loop robust action",
+      "precedents": [
+        "S03",
+        "S68",
+        "S69",
+        "S70"
+      ],
+      "status": "conditional",
+      "realizations": []
+    },
+    {
+      "id": "reserve",
+      "role": "Keep a further action feasible",
+      "condition": "Persistence is required under bounded supply",
+      "input": "Initial store, transfers and losses",
+      "output": "Available reserve",
+      "when": "Over every prefix through the specified horizon",
+      "quantity": "Minimum remaining reserve in a declared physical unit",
+      "challenge": "Vary supply and demand independently and test a policy blind to reserve",
+      "alternative": "Passive provisioning can satisfy the condition without a meter",
+      "precedents": [
+        "S31",
+        "S33",
+        "S39",
+        "S49"
+      ],
+      "status": "conditional",
+      "realizations": []
+    },
+    {
+      "id": "allocate",
+      "role": "Resolve conflicting withdrawals",
+      "condition": "Exactly one of two symmetric requests must be honored deterministically",
+      "input": "Identical demands and a possible asymmetry",
+      "output": "Distinct withdrawal decisions",
+      "when": "Before the common reserve is consumed",
+      "quantity": "Joint feasibility under exchange of identities",
+      "challenge": "Remove every distinguishable role or coordinating signal",
+      "alternative": "Assigned priorities can supply asymmetry without negotiation",
+      "precedents": [
+        "S37",
+        "S50",
+        "S51"
+      ],
+      "status": "conditional",
+      "realizations": []
+    }
+  ],
+  "open_questions": [
+    {
+      "id": "attribute",
+      "status": "open",
+      "obligation": "Separate causes",
+      "challenge": "Same symptom under external forcing or internal change. Vary the forcing independently.",
+      "readout": "Intervention selection. Measure correct attribution and warranted abstention.",
+      "alternative": "An accessible external trace may already identify the cause.",
+      "precedents": [
+        "S44"
+      ],
+      "realizations": []
+    },
+    {
+      "id": "repair",
+      "status": "open",
+      "obligation": "Recover after damage",
+      "challenge": "Remove a control path. Compare restored behavior under fixed and revisable rules.",
+      "readout": "Reconfiguration. Measure time, cost and retained tasks.",
+      "alternative": "Prewired redundancy can restore the outcome without self-modeling.",
+      "precedents": [
+        "S21"
+      ],
+      "realizations": []
+    },
+    {
+      "id": "internal",
+      "status": "open",
+      "obligation": "Estimate internal condition",
+      "challenge": "Match external cues across incompatible internal reserves. Hide the internal reading.",
+      "readout": "Interoception. Count avoidable losses and false alarms.",
+      "alternative": "A conservative fixed policy may already preserve every obligation.",
+      "precedents": [
+        "S25",
+        "S41"
+      ],
+      "realizations": []
+    },
+    {
+      "id": "anticipate",
+      "status": "open",
+      "obligation": "Choose before a delay",
+      "challenge": "Place the last useful action before an event, with a fallible early cue.",
+      "readout": "Anticipatory response. Score loss against a reactive baseline.",
+      "alternative": "A direct cue response could replace an explicit simulator.",
+      "precedents": [
+        "S05"
+      ],
+      "realizations": []
+    },
+    {
+      "id": "coordinate",
+      "status": "open",
+      "obligation": "Share a commitment",
+      "challenge": "Give one participant private information needed by another before a deadline.",
+      "readout": "Coordination. Compare joint outcomes under a message cut.",
+      "alternative": "A shared trace or synchronized schedule may replace speech.",
+      "precedents": [
+        "S50"
+      ],
+      "realizations": []
+    },
+    {
+      "id": "adapt",
+      "status": "open",
+      "obligation": "Adapt across episodes",
+      "challenge": "Reverse the task rule between episodes. Revisit the first rule without signaling the reversal.",
+      "readout": "Adaptation. Score recovery and retention on withheld sequences.",
+      "alternative": "Fixed switching logic may explain short-run adaptation.",
+      "precedents": [
+        "P02"
+      ],
+      "realizations": []
+    },
+    {
+      "id": "maintain",
+      "status": "open",
+      "obligation": "Maintain the organization",
+      "challenge": "Interrupt the process that renews a condition required for another process.",
+      "readout": "Maintenance. Track degradation and restoration across renewal times.",
+      "alternative": "An external maintainer may be doing the work.",
+      "precedents": [
+        "S11",
+        "S13"
+      ],
+      "realizations": []
+    },
+    {
+      "id": "inherit",
+      "status": "open",
+      "obligation": "Persist beyond one lifetime",
+      "challenge": "Compare one body, its replacement and a lineage under a changing environment.",
+      "readout": "Inheritance. Score transfer of a viable organization across replacements.",
+      "alternative": "External copying can preserve a pattern without reproduction by the body.",
+      "precedents": [
+        "S14",
+        "S64"
+      ],
+      "realizations": []
+    }
+  ],
+  "cases": [
+    {
+      "id": "order",
+      "roles": [
+        "distinguish",
+        "retain",
+        "respond"
+      ],
+      "condition": "Known binary law, free clock, exact deterministic response after four one-pass cues, no external memory or rereading.",
+      "ports": [
+        "world.cue[t] -> distinguish -> respond",
+        "respond -> retain -> respond[t+1]",
+        "respond[4] -> answer"
+      ],
+      "contrast": "ABCD versus best fixed permutation per law",
+      "unit": "laws feasible with at most one stored bit",
+      "baseline": 520,
+      "alternative": 2368,
+      "total": 65536,
+      "source": "laws.csv.gz"
+    },
+    {
+      "id": "correction",
+      "roles": [
+        "effect",
+        "distinguish",
+        "retain",
+        "respond",
+        "return"
+      ],
+      "condition": "g,d in {-1,1}. u,v in {-1,0,1}. x=u+d. y=x+v. |u|+|v| <= budget on all four histories. Goal y=g.",
+      "ports": [
+        "world.g -> respond[1] -> effect.u",
+        "world.g -> retain -> respond[2] (optional)",
+        "effect.u + world.d -> world.x -> return -> respond[2] (optional)",
+        "respond[2] -> effect.v",
+        "world.x + effect.v -> world.y"
+      ],
+      "contrast": "Exact position versus zero flag, best admissible policy separately in each condition",
+      "unit": "additional successes in four cases",
+      "results": [
+        {
+          "budget": 0,
+          "target_retained": false,
+          "exact_minus_zero_successes": 0,
+          "out_of": 4
+        },
+        {
+          "budget": 0,
+          "target_retained": true,
+          "exact_minus_zero_successes": 0,
+          "out_of": 4
+        },
+        {
+          "budget": 1,
+          "target_retained": false,
+          "exact_minus_zero_successes": 0,
+          "out_of": 4
+        },
+        {
+          "budget": 1,
+          "target_retained": true,
+          "exact_minus_zero_successes": 0,
+          "out_of": 4
+        },
+        {
+          "budget": 2,
+          "target_retained": false,
+          "exact_minus_zero_successes": 1,
+          "out_of": 4
+        },
+        {
+          "budget": 2,
+          "target_retained": true,
+          "exact_minus_zero_successes": 0,
+          "out_of": 4
+        }
+      ],
+      "source": "results.json"
+    },
+    {
+      "id": "commons",
+      "roles": [
+        "reserve",
+        "allocate"
+      ],
+      "condition": "Two simultaneous withdrawals in {0,1}, private payoff equals own withdrawal. Initial stock 2. No refill. External test requires at least 1 left.",
+      "ports": [
+        "withdrawal[1], withdrawal[2] -> reserve"
+      ],
+      "equilibrium": [
+        1,
+        1
+      ],
+      "remaining": 0,
+      "passes": false,
+      "extra_condition": "Serving exactly one pending request additionally requires symmetry breaking for identical deterministic participants."
+    },
+    {
+      "id": "five-paths",
+      "roles": [
+        "distinguish",
+        "respond",
+        "retain",
+        "effect",
+        "return"
+      ],
+      "condition": "Correction with five optional information channels. The roles listed span all designs. Each minimal set specifies its own channels. No installed parts.",
+      "source": "paths.json",
+      "unit": "successes in four histories",
+      "minimal_perfect": [
+        {
+          "mask": 11,
+          "channels": [
+            "goal_to_first",
+            "goal_to_second",
+            "zero_to_second"
+          ]
+        },
+        {
+          "mask": 13,
+          "channels": [
+            "goal_to_first",
+            "move_to_second",
+            "zero_to_second"
+          ]
+        },
+        {
+          "mask": 17,
+          "channels": [
+            "goal_to_first",
+            "shift_to_second"
+          ]
+        }
+      ],
+      "limits": [
+        0,
+        1,
+        2
+      ],
+      "perfect_designs": [
+        0,
+        0,
+        11
+      ]
+    },
+    {
+      "id": "single-signal-flip",
+      "roles": [
+        "retain",
+        "return",
+        "respond"
+      ],
+      "condition": "Five-path designs with perfect intact behavior. A correct first decision and at most one flipped binary input to the second decision. No fault label.",
+      "source": "diagnostic.csv",
+      "examined": 11,
+      "can_detect_all": [
+        "ABDE",
+        "ACDE",
+        "ABCDE"
+      ],
+      "can_correct_all": []
+    }
+  ],
+  "bibliography": "library.json"
+}

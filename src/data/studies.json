@@ -12,7 +12,7 @@
       "pdf": "https://research.openie.dev/pdfs/ai-has-a-body.pdf",
       "figures": "/ai-constellation/",
       "author": "David Charlot, Open Interface Engineering",
-      "summary": "Which part of an AI body does a release change, and what can the whole system do as a result? Map 184 capabilities, follow their connections and compare outcomes under the same conditions.",
+      "summary": "What does an AI body need to sense, retain and control? Remove a pathway and test which designs can still achieve the same outcome.",
       "about": "https://research.openie.dev/about/ai-has-a-body/",
       "keywords": [
         "agent anatomy",

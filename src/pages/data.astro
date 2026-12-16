@@ -6,8 +6,13 @@ const hrefOf = (p: string) => (p.startsWith('http') || p.startsWith('/')) ? p : 
 const labelOf = (p: string) => p.replace(/^https:\/\/github\.com\//, '');
 const groups = [
   { id: 'ai-has-a-body', aliases: [], title: 'AI Has A Body', paper: '/papers/ai-has-a-body/', rows: [
-    ['AI Constellation', '/ai-constellation/', 'Trace components, build a configuration and compare releases against a task.'],
-    ['Reference body 0.2', '/data/ai-has-a-body/reference-body.zip', '16 December 2026 · Manuscript, register, interface exercises, camera traces and code.'],
+    ['AI Constellation', '/ai-constellation/', 'What does an AI body need to sense, retain and control? Remove a pathway and test which designs can still achieve the same outcome.'],
+    ['Empty reference body · 0.3', '/data/ai-has-a-body/empty.zip', '16 December 2026 · Exact searches, independent checks, annotated sources and 21 A3 plates.'],
+    ['Anatomy and physiology', '/data/ai-has-a-body/empty.pdf', 'A3 edition of the interactive figures and source register.'],
+    ['Unassigned interfaces', '/data/ai-has-a-body/empty.json', 'Conditions, tests, alternatives and minimal routes.'],
+    ['Five-path experiment', '/data/ai-has-a-body/paths.csv', 'All 32 combinations at each of three budgets.'],
+    ['Source notes', '/data/ai-has-a-body/sources.csv', '76 annotated sources with scope and identifiers.'],
+    ['Earlier register · 0.2', '/data/ai-has-a-body/reference-body.zip', '16 December 2026 · Manuscript, register, interface exercises, camera traces and code.'],
     ['Connection register', '/data/ai-has-a-body/register.csv', '185 records with original status, current evidence and downstream observations.'],
     ['Compare three detectors', '/ai-constellation/#compare', '324 matched camera runs. Change the endpoint tolerance and the movement requirement.'],
     ['Detector and queue comparison', '/data/ai-has-a-body/swap.csv', 'Six configurations and their outcomes.'],

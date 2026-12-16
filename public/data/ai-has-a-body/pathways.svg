@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 984 478" width="984" height="478" role="img" aria-labelledby="title desc">
+<title id="title">Three minimal routes to a correction</title>
+<desc id="desc">All three start by moving to the goal. A goal or a copy of that move combined with a zero-position flag tells the body whether to repeat or reverse. A direct shift measurement can instead determine the correction.</desc>
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L6 4L0 8" fill="none" stroke="#76efda"/></marker></defs>
+<rect width="984" height="478" rx="20" fill="#071421"/>
+<g font-family="Inter,Arial,sans-serif" fill="#f4f9fd">
+<g fill="#9ab6ce" font-size="19" letter-spacing="2"><text x="34" y="45">FIRST MOVE</text><text x="324" y="45">AVAILABLE AT CORRECTION</text><text x="746" y="45">SECOND MOVE</text></g>
+<path d="M32 64H952M32 180H952M32 296H952" stroke="#2d4357"/>
+<g fill="none" stroke="#76efda" stroke-width="3" marker-end="url(#arr)">
+<path d="M205 234H250Q262 234 262 222V132Q262 120 274 120H308"/><path d="M262 234H308"/><path d="M262 234V334Q262 346 274 346H308"/>
+<path d="M650 120H727"/><path d="M650 234H727"/><path d="M650 346H727"/></g>
+<g fill="#102c41" stroke="#5088af"><rect x="30" y="190" width="175" height="88" rx="14"/><rect x="313" y="81" width="337" height="78" rx="14"/><rect x="313" y="195" width="337" height="78" rx="14"/><rect x="313" y="307" width="337" height="78" rx="14"/></g>
+<g text-anchor="middle" font-size="26">
+<text x="118" y="228">Move to</text><text x="118" y="259">the goal</text>
+<text x="482" y="114">Retained goal</text><text x="482" y="227">Copy of first move</text><text x="482" y="354">Measured shift</text>
+<g fill="#85b7ff" font-size="22"><text x="482" y="143">+ zero-position flag</text><text x="482" y="257">+ zero-position flag</text></g>
+<g fill="#76efda"><text x="842" y="113">Repeat or</text><text x="842" y="144">reverse</text><text x="842" y="226">Repeat or</text><text x="842" y="257">reverse</text><text x="842" y="354">Cancel shift</text></g></g>
+<text x="32" y="441" font-size="23" fill="#ffbf6f">32 designs  ·  11 always succeed  ·  3 minimal solutions  ·  2 movement units</text>
+</g></svg>

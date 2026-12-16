@@ -5,7 +5,7 @@ try {
  for(const width of [1440,390]){
  const p=await b.newPage({viewport:{width,height:1050}}),err=[]
  p.on('pageerror',e=>err.push(e.message))
- await p.goto(process.argv[2]+'/ai-constellation/')
+ await p.goto(process.argv[2]+'/ai-constellation/archive/')
  await p.waitForSelector('#sky [data-id]',{timeout:9000})
  await p.evaluate(()=>document.fonts.ready)
  await p.screenshot({path:'../ub-'+width+'.jpg',quality:85})
