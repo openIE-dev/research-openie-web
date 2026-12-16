@@ -2,7 +2,7 @@
 title: "AI Has A Body"
 deck: "What must an intelligent body sense, retain and control?"
 id: ai-has-a-body
-status: "Research study · reference body 0.10 · 16 December 2026"
+status: "Research study · reference body 0.11 · 16 December 2026"
 author: "David Charlot, Open Interface Engineering"
 figures: "/ai-constellation/"
 pdf: "/pdfs/ai-has-a-body.pdf"
@@ -11,9 +11,9 @@ board_metered: false
 
 # AI Has A Body
 
-*Reference body 0.10 · First published 15 December 2026 · Updated 16 December 2026*
+*Reference body 0.11 · First published 15 December 2026 · Updated 16 December 2026*
 
-[Explore AI Constellation](/ai-constellation/) · [Choose experiments](/ai-constellation/experiments/) · [Explore causal attribution](/ai-constellation/credit/) · [Trace feedback](/ai-constellation/feedback/) · [Explore rule discovery](/ai-constellation/discovery/) · [Replay adaptation](/ai-constellation/adaptation/) · [Compare tasks](/ai-constellation/tasks/) · [Run the body](/ai-constellation/joint/) · [Cut a pathway](/ai-constellation/#paths) · [21 A3 plates](/data/ai-has-a-body/empty.pdf) · [Data, code and sources](/data/ai-has-a-body/empty.zip)
+[Explore AI Constellation](/ai-constellation/) · [Inspect the auditor](/ai-constellation/repair/) · [Choose experiments](/ai-constellation/experiments/) · [Explore causal attribution](/ai-constellation/credit/) · [Trace feedback](/ai-constellation/feedback/) · [Explore rule discovery](/ai-constellation/discovery/) · [Replay adaptation](/ai-constellation/adaptation/) · [Compare tasks](/ai-constellation/tasks/) · [Run the body](/ai-constellation/joint/) · [Cut a pathway](/ai-constellation/#paths) · [21 A3 plates](/data/ai-has-a-body/empty.pdf) · [Data, code and sources](/data/ai-has-a-body/empty.zip)
 
 ## Abstract
 
@@ -34,6 +34,8 @@ After removing the supplied program search, a frozen model did equally well with
 We then let the body control three switches. It earned a point on its last move in nine of twelve worlds, yet its predictions correctly identified all three switch effects in only two. In every world, three different mechanisms agreed with its entire record. A body can store every outcome and still lack the observations needed to explain a success.
 
 When the body chose its own experiments, correct reports sometimes rested on evidence consistent with several causes. A model-written procedure exposed two separate failures. Its interventions ignored the starting state and its report discarded one measurement.
+
+When asked to review that procedure, the same checkpoint skipped every optional test. When required to write an auditor, it generated one genuine counterexample. That auditor also flagged the working control. Even after seeing the disagreement, the model preserved the fault. The reference must distinguish detecting a discrepancy, judging its reliability and making a correction that survives retesting.
 
 Our earlier software experiments and comparative observations supply independent questions for the reference. The original eight-system proposal and the register of 184 capabilities remain historical evidence. Neither supplied the parts or labels for this derivation. We have left the reference unpopulated.
 
@@ -300,6 +302,26 @@ We reconstructed every command and report of this fourth program, then changed t
 Only the first row came from the model. The other three are investigator interventions. The last result follows directly from the local definition. The starting state must reach the choice of intervention and each measurement must reach its own comparison. These functions can fail independently even in a body with perfect controls.
 
 [Compare matching worlds](/ai-constellation/experiments/) · [Four A3 plates](/data/ai-has-a-body/experiments.pdf) · [Protocol](/data/ai-has-a-body/experiments-protocol.md) · [Direct decisions](/data/ai-has-a-body/experiments-results.csv) · [Reconstruction](/data/ai-has-a-body/experiments-cross.csv) · [Evidence and code](/data/ai-has-a-body/experiments.zip)
+
+### Can the body correct its own experiments?
+
+The fourth procedure gave us a way to test self-correction. We returned its exact code to the same frozen Qwen3-8B checkpoint in a fresh context. We separately supplied each of the three investigator edits above, without labeling any version. The body could propose up to three worlds and predict the answer before observing its procedure. We gave it the task of reviewing the code, but no indication of a fault.
+
+Across four versions and two decoding settings, **all eight reviews stopped before testing**. All kept the code. A paired review without access to the lab made the same decisions. Keeping the working procedure was consistent with simply keeping everything.
+
+We then required an auditing program. The model chose the cases, expected results and rule for reporting a failure. Four auditors failed to execute correctly. One returned a malformed case, one predicted the wrong answer and one flagged a correct answer. Only one returned a verified counterexample, on the version where we had already corrected the settings.
+
+![The same auditor signals a fault when the answer is wrong and when the answer is correct.](/data/ai-has-a-body/repair.svg)
+
+Starting at 000, the auditor chose a world in which an odd number of active switches produces 1. All three single flips changed the result. The procedure reported 110 and the auditor expected 111. Yet the auditor compared the identity of two arrays. Even two separately computed copies of 111 triggered the alarm. We confirmed this by replaying the same auditor on the working control.
+
+### Does evidence of a fault change the procedure?
+
+We requested a complete final procedure with and without the auditor and its return value. In a further exploratory test, we selected the auditor above and added its actual call record. The model now saw both 110 and 111. It still produced 110 on that case. The version with corrected settings stayed at 1,024 decisive and correct reports across the 2,040 cases from other tables.
+
+Across all 24 final programs, no command or report changed on any of the 2,048 cases per program. The untouched input remained at 128 decisive and correct cases. The working control remained at 2,048. These repeated measurements describe one checkpoint and one selected procedure. We supplied the review request, execution environment and controls. The body did not demonstrate a reliable cycle of diagnosis, correction and retesting.
+
+[Replay the auditor](/ai-constellation/repair/) · [Four A3 plates](/data/ai-has-a-body/repair.pdf) · [Protocol](/data/ai-has-a-body/repair-protocol.md) · [Follow-up design](/data/ai-has-a-body/repair-followup.md) · [Code, prompts and observations](/data/ai-has-a-body/repair.zip)
 
 ### Three levels of description
 
@@ -662,7 +684,9 @@ The continuous task shows why the reference must track more than components. A r
 
 Across tasks, we can now distinguish three contributions a release might make. It can preserve an extra distinction, let another operation read that distinction, or change which fact gets saved before a deadline. A test that counts stored bits alone misses the last two. The continuous replay adds a fourth contribution. A system can change when it trusts a stored interpretation. Its benefit depends on how quickly experience reveals a change. The discovery experiment separates the memory that governs the next movement from the history that keeps a rule in use. Two controllers with identical action tables and identical scores can differ in whether they recover. Removing the supplied search exposed another distinction. A feedback pathway can carry every outcome while discarding its source. To measure the contribution of a new memory system, exchange the sources while preserving the outcomes and test whether the right actions change.
 
-The three-switch experiment adds a test for the outgoing side of the body. Separate which controls exist, which the body varies independently, which explanations those variations distinguish and which effects it predicts. A better actuator can leave whole-body performance unchanged if the body never tries the movement that distinguishes two possible causes. The experiment-selection test revealed two paths to measure separately. Trace the initial state into the proposed test, then trace each result into the final judgment. A correct answer alone cannot show that either connection works. Can the body detect and correct faults in its own experiments?
+The three-switch experiment adds a test for the outgoing side of the body. Separate which controls exist, which the body varies independently, which explanations those variations distinguish and which effects it predicts. A better actuator can leave whole-body performance unchanged if the body never tries the movement that distinguishes two possible causes. The experiment-selection test revealed two paths to measure separately. Trace the initial state into the proposed test, then trace each result into the final judgment. A correct answer alone cannot show that either connection works.
+
+Self-correction adds another comparison. Keep the predicted result, the observation and the decision to revise separately available. Measure whether the alarm responds to a real error, clears on a working control and leads to a change that preserves earlier successes. These are candidate functions. The experiment cannot tell us how many structures perform them. Can the body discover a fault in the very process it uses to judge its experiments?
 
 The repeated pattern is a decision with a past, an effect and a limited future. The distinction between structure and process matters at each step. A channel can exist without carrying a useful signal. A useful signal can arrive after a decision. Two anatomies can deliver the same action until a particular pathway fails.
 

@@ -51,16 +51,16 @@
       "evidenceClass": "reported_j",
       "evidenceBadge": "Exact finite searches · comparative evidence · earlier process counters",
       "tutorialUrl": "/ai-constellation/",
-      "plainTitle": "What would settle the question?",
-      "oneLineHook": "The body gets three experiments. In every case, another world fits everything it observed and changes the answer.",
-      "everydayAnalogy": "You test a lamp by moving two switches together. The light comes on. Which switch mattered? A second room could give the same result for a different reason.",
+      "plainTitle": "Can the body trust its own alarm?",
+      "oneLineHook": "The body found a real error. Its alarm also fired when the answer was right.",
+      "everydayAnalogy": "A smoke alarm sounds during a fire. Would it stop when the air clears? You need both tests to tell whether it works.",
       "abt": {
-        "and": "The body can choose any three settings.",
-        "but": "An untested switch can leave two explanations open.",
-        "therefore": "Compare the same record in two worlds and find the missing observation."
+        "and": "The model wrote an experiment and then a program to check it.",
+        "but": "The checker also flagged the working version.",
+        "therefore": "Run the same check before and after a repair."
       },
-      "keyNumberPlain": "The direct policy reported 304 correct answers in 2,048 cases. Its experiments never settled all three effects.",
-      "plainFalsifier": "One primary record with all three single-switch comparisons would overturn the claim that every record left an alternative open."
+      "keyNumberPlain": "One of eight auditors produced a valid counterexample. It also flagged the working control.",
+      "plainFalsifier": "A different command or report on any archived case would overturn the finding of unchanged behavior."
     },
     "from-ephemeral-inference-to-compiled-agency": {
       "id": "from-ephemeral-inference-to-compiled-agency",
