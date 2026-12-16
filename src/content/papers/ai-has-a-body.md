@@ -2,7 +2,7 @@
 title: "AI Has A Body"
 deck: "What must an intelligent body sense, retain and control?"
 id: ai-has-a-body
-status: "Research study · reference body 0.5 · 16 December 2026"
+status: "Research study · reference body 0.6 · 16 December 2026"
 author: "David Charlot, Open Interface Engineering"
 figures: "/ai-constellation/"
 pdf: "/pdfs/ai-has-a-body.pdf"
@@ -11,9 +11,9 @@ board_metered: false
 
 # AI Has A Body
 
-*Reference body 0.5 · First published 15 December 2026 · Updated 16 December 2026*
+*Reference body 0.6 · First published 15 December 2026 · Updated 16 December 2026*
 
-[Explore AI Constellation](/ai-constellation/) · [Compare tasks](/ai-constellation/tasks/) · [Run the body](/ai-constellation/joint/) · [Cut a pathway](/ai-constellation/#paths) · [21 A3 plates](/data/ai-has-a-body/empty.pdf) · [Data, code and sources](/data/ai-has-a-body/empty.zip)
+[Explore AI Constellation](/ai-constellation/) · [Replay adaptation](/ai-constellation/adaptation/) · [Compare tasks](/ai-constellation/tasks/) · [Run the body](/ai-constellation/joint/) · [Cut a pathway](/ai-constellation/#paths) · [21 A3 plates](/data/ai-has-a-body/empty.pdf) · [Data, code and sources](/data/ai-has-a-body/empty.zip)
 
 ## Abstract
 
@@ -24,6 +24,8 @@ In a two-move correction problem we found **three minimal ways to produce the sa
 When seven obligations overlap, a single structure can do two jobs. In our continuous task the reserve both funds movement and records which lane moved first. Changing which lane costs more breaks that second function. We derive the memory requirement, test interventions and ask which operations are economical to place together.
 
 Across 256 instructions and 24 environments, even bodies with the same storage requirement can need different connections. When the instruction arrives late, 412 of 6,144 specialist designs need more access to existing memory and 404 need more storage. These comparisons allow redesign between conditions.
+
+We then kept one circuit running as tasks and signals changed. A controller with a supplied update rule made 16 errors in 1,024 decisions, compared with 234 under a fixed interpretation. Frequent reversals could reverse that advantage. The reference must describe when a body can tell that its evidence has gone stale.
 
 Our earlier software experiments and comparative observations supply independent questions for the reference. The original eight-system proposal and the register of 184 capabilities remain historical evidence. Neither supplied the parts or labels for this derivation. We have left the reference unpopulated.
 
@@ -171,6 +173,30 @@ We solved 24 additional cases in which the body must be ready for any rule. Allo
 These are exact counts within a finite family. They measure neither the prevalence of a task in nature nor the ability of a running body to switch without redesign. The [protocol](/data/ai-has-a-body/tasks-protocol.md) preceded the primary analysis. The cell layouts and fixed-message tests were exploratory. The analysis covered 622,592 phase events. A separate enumeration verified the minimum read layouts in all 6,168 cases.
 
 [Compare all 6,168 cases](/ai-constellation/tasks/) · [Seven A3 plates](/data/ai-has-a-body/tasks.pdf) · [Results](/data/ai-has-a-body/tasks.csv) · [Read layouts](/data/ai-has-a-body/reads.csv) · [Transfer](/data/ai-has-a-body/transfer.csv) · [Reproduce the search](/data/ai-has-a-body/tasks.zip)
+
+### Can one body adapt while it keeps moving?
+
+The task comparison allowed a different design for each environment. Now keep the same controller, the two lanes and the pulsed supply. Every second tick brings a fresh instruction. The balance or the waiting target can disappear without warning. Independently, the wire carrying the new cue Q can silently reverse its meaning. A signal that disappears announces a problem. A signal that changes meaning can still look perfectly normal.
+
+**What survives a lost path?** The body saves the first sign P and one relationship. Does the first lane bit differ from the waiting sign W? If the bank reveals the lane, the relationship recovers W. If W survives instead, it recovers the lane. We enumerated all 65,536 ways of assigning four messages to the eight possible histories. With the interpretation held fixed, only 96 encodings tolerate either single loss. Every one preserves this relationship. Losing both paths requires another bit.
+
+**What survives a change of meaning?** A third private bit records the current interpretation of the wire. A zero-position flag still guides movement correction. A separate report at the next tick says whether the task answer was right. We supplied the controller with a rule to reverse its interpretation after a wrong answer. The only possible cause of a wrong answer in this model is an incorrect interpretation.
+
+[![At pair 35 the sensor reverses. Pairs 35 and 36 succeed under both interpretations. Pair 37 exposes the error. The estimate changes at 38.](/data/ai-has-a-body/adaptation.svg)](/ai-constellation/adaptation/#return)
+
+For two decisions after the first reversal, either interpretation produced the same answer. The third decision finally separated them. The body corrected its actual movement and changed its interpretation on the next tick. A correct movement and a correct task answer are different outcomes.
+
+Across 1,024 decisions, the available memory paths changed 688 times and the wire reversed 16 times. Only 498 decisions could distinguish the two interpretations. **Updating produced 16 wrong answers, holding the interpretation fixed produced 234, and providing the true mapping produced zero.** All three policies corrected their own movements and stayed within budget. All 2,048 ticks met the 10 ms deadline in one software run on a shared host. The slowest took 9.533 ms from scheduled release through simulation. This gives no hard timing guarantee.
+
+### When can updating hurt?
+
+Keep the task order and change how often the wire reverses. With a reversal every pair, updating produced 333 errors against 246 with a fixed interpretation. At eight pairs between reversals the counts were 127 and 274. The last informative decision could now be a better guide to the next one.
+
+An exploratory model makes this dependence explicit. Suppose each decision independently has probability p of distinguishing the two readings. Let r = 1 − p and let the mapping alternate every g pairs. The long-run error per decision under the supplied rule is **(1 − rᵍ) / [g(1 + rᵍ)]**. A fixed interpretation gives p/2. At p = ½, the first advantage for updating occurs at four pairs. At p = ⅛, it moves to seven. These values depend on the model and the policy.
+
+We also tested 1,000 fresh sequences of four shuffled decks. At three pairs between reversals, updating won 193 times and tied 25 times. At four it won 998 times. These were untimed comparisons using the verified relationship between errors and the most recent informative decision. The [local protocol](/data/ai-has-a-body/adaptation-protocol.md) preceded the primary run. The rate model and additional sequences were exploratory.
+
+[Replay every decision](/ai-constellation/adaptation/) · [Vary the evidence rate](/ai-constellation/adaptation/#rates) · [Six A3 plates](/data/ai-has-a-body/adaptation.pdf) · [Inputs](/data/ai-has-a-body/adaptation-inputs.csv) · [Tick log](/data/ai-has-a-body/adaptation-ticks.csv) · [Code, derivation and checks](/data/ai-has-a-body/adaptation.zip)
 
 ### Three levels of description
 
@@ -531,7 +557,7 @@ A release that improves test selection and one that improves interpretation occu
 
 The continuous task shows why the reference must track more than components. A reserve can preserve a past decision until a change in prices erases the relationship. The physical store survives while its usefulness as an address disappears. A release that adds memory may therefore help in one environment and be redundant in another.
 
-Across tasks, we can now distinguish three contributions a release might make. It can preserve an extra distinction, let another operation read that distinction, or change which fact gets saved before a deadline. A test that counts stored bits alone misses the last two. The next question is whether one unchanged body can make those adjustments while it continues to act.
+Across tasks, we can now distinguish three contributions a release might make. It can preserve an extra distinction, let another operation read that distinction, or change which fact gets saved before a deadline. A test that counts stored bits alone misses the last two. The continuous replay adds a fourth contribution. A system can change when it trusts a stored interpretation. Its benefit depends on how quickly experience reveals a change. We supplied the update rule here. Can a body discover one from the consequences of its own actions?
 
 The repeated pattern is a decision with a past, an effect and a limited future. The distinction between structure and process matters at each step. A channel can exist without carrying a useful signal. A useful signal can arrive after a decision. Two anatomies can deliver the same action until a particular pathway fails.
 

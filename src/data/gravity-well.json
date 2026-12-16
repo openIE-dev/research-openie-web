@@ -51,16 +51,16 @@
       "evidenceClass": "reported_j",
       "evidenceBadge": "Exact finite searches · comparative evidence · earlier process counters",
       "tutorialUrl": "/ai-constellation/",
-      "plainTitle": "Who needs to read the memory?",
-      "oneLineHook": "Three tasks need the same two bits of memory. Follow a new cue, recall an earlier one, or choose between two. Each step needs another connection.",
-      "everydayAnalogy": "Imagine keeping two notes on a desk. If someone asks you to follow a fresh instruction, you can leave both alone. If they ask for the older of two messages, you need to see the right note.",
+      "plainTitle": "When does the body know something changed?",
+      "oneLineHook": "One sensor silently reverses. The body keeps moving and answers correctly twice. Only the third task reveals the change.",
+      "everydayAnalogy": "Imagine two switches that light the same lamp today. You could swap their labels without anyone noticing until a task needs one particular switch.",
       "abt": {
-        "and": "The body corrects its last movement while starting the next.",
-        "but": "The next instruction may arrive after the original targets disappear.",
-        "therefore": "Test separately what must survive and which parts must read it."
+        "and": "Each movement needs a new command and a correction to the last one.",
+        "but": "A correct answer can conceal a change in what a sensor means.",
+        "therefore": "Separate the moment the world changes from the first decision that reveals it."
       },
-      "keyNumberPlain": "When the instruction comes late, 412 of 6,144 cases need more connections to existing memory. Another 404 need more storage. The search allows redesign between conditions.",
-      "plainFalsifier": "A controller that solves Select with two bits and fewer than four private read connections under the illustrated conditions would overturn that minimum."
+      "keyNumberPlain": "A supplied feedback rule cut errors from 234 to 16 in 1,024 decisions. When the signal reversed every pair, updating made more errors than keeping the first interpretation.",
+      "plainFalsifier": "If a movement under either interpretation gives the same answer, success alone cannot tell the readings apart. The replay lets you inspect both possible answers."
     },
     "from-ephemeral-inference-to-compiled-agency": {
       "id": "from-ephemeral-inference-to-compiled-agency",

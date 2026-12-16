@@ -294,7 +294,7 @@ export const LIVING_INSTRUMENTS = [
     url: BASE + '/ai-constellation/',
     paper_id: 'ai-has-a-body',
     controls: ['obligation', 'order', 'feedback', 'budget', 'pathways'],
-    description: 'What must an AI body sense, retain and control? Compare how memory and its connections change across 256 tasks and 24 environments.',
+    description: 'What must an AI body sense, retain and control? Follow one circuit through changing tasks, lost signals and feedback that can help or hurt.',
   },
   {
     id: 'ai-body-camera',
