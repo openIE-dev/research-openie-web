@@ -51,16 +51,16 @@
       "evidenceClass": "reported_j",
       "evidenceBadge": "Exact finite searches · comparative evidence · earlier process counters",
       "tutorialUrl": "/ai-constellation/",
-      "plainTitle": "Which switch earned the point?",
-      "oneLineHook": "The body controlled three switches. It earned a point on its last move in nine worlds and predicted all three switch effects in only two.",
-      "everydayAnalogy": "Three switches control a lamp. If you only ever move the right switch, you may learn how to turn the light on while the other two remain a mystery.",
+      "plainTitle": "What would settle the question?",
+      "oneLineHook": "The body gets three experiments. In every case, another world fits everything it observed and changes the answer.",
+      "everydayAnalogy": "You test a lamp by moving two switches together. The light comes on. Which switch mattered? A second room could give the same result for a different reason.",
       "abt": {
-        "and": "The body gets one result after each three-part action.",
-        "but": "Different mechanisms can explain the same sequence of rewards.",
-        "therefore": "Change one switch and check the prediction against the result."
+        "and": "The body can choose any three settings.",
+        "but": "An untested switch can leave two explanations open.",
+        "therefore": "Compare the same record in two worlds and find the missing observation."
       },
-      "keyNumberPlain": "In each of twelve worlds, three different mechanisms fit the entire record of actions and rewards.",
-      "plainFalsifier": "If the recorded settings uniquely determine the correct switch effects in any of the twelve scoring worlds, the claimed ambiguity fails."
+      "keyNumberPlain": "The direct policy reported 304 correct answers in 2,048 cases. Its experiments never settled all three effects.",
+      "plainFalsifier": "One primary record with all three single-switch comparisons would overturn the claim that every record left an alternative open."
     },
     "from-ephemeral-inference-to-compiled-agency": {
       "id": "from-ephemeral-inference-to-compiled-agency",

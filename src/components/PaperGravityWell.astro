@@ -104,6 +104,11 @@ const easySentences = (easyEntry?.three_points_one_idea || []).slice(0, 3);
       </p>
       {paperId === 'ai-has-a-body' && (
         <div class="mt-6 mb-8">
+          <a href="/ai-constellation/experiments/" style="display:block;background:#06111f;padding:1rem;color:#71eadc">
+            <img src="/data/ai-has-a-body/experiments.svg" alt="None of the 2,048 records covered all three comparisons." style="display:block;width:100%;height:auto" />
+            <strong style="display:block;font-size:1.3rem;margin:.6rem 0">Find the missing experiment →</strong>
+          </a>
+          <details class="mt-4"><summary style="cursor:pointer">Follow the earlier experiments</summary>
           <a href="/ai-constellation/credit/" style="display:block;background:#06111f;padding:1rem;color:#71eadc">
             <img src="/data/ai-has-a-body/credit.svg" alt="The scoring policy changed only one of three switches." style="display:block;width:100%;height:auto" />
             <strong style="display:block;font-size:1.3rem;margin:.6rem 0">Which switch earned the point? →</strong>
@@ -111,7 +116,7 @@ const easySentences = (easyEntry?.three_points_one_idea || []).slice(0, 3);
           <a href="/ai-constellation/feedback/" style="display:block;background:#06111f;padding:1rem;color:#71eadc">
             <img src="/data/ai-has-a-body/feedback.svg" alt="Only the comparator responded to exchanging opposite results." style="display:block;width:100%;height:auto" />
             <strong style="display:block;font-size:1.3rem;margin:.6rem 0">Trace a reward to its source →</strong>
-          </a>
+          </a></details>
           <a href="/ai-constellation/discovery/" style="display:block;background:#06111f;padding:1rem;color:#71eadc">
             <img src="/data/ai-has-a-body/discovery.svg" alt="After one disruption four previously perfect controllers made 64, 101, 122 and 16,368 errors." style="display:block;width:100%;height:auto" />
             <strong style="display:block;font-size:1.3rem;margin:.6rem 0">Explore how the body adapts →</strong>

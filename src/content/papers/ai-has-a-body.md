@@ -2,7 +2,7 @@
 title: "AI Has A Body"
 deck: "What must an intelligent body sense, retain and control?"
 id: ai-has-a-body
-status: "Research study · reference body 0.9 · 16 December 2026"
+status: "Research study · reference body 0.10 · 16 December 2026"
 author: "David Charlot, Open Interface Engineering"
 figures: "/ai-constellation/"
 pdf: "/pdfs/ai-has-a-body.pdf"
@@ -11,9 +11,9 @@ board_metered: false
 
 # AI Has A Body
 
-*Reference body 0.9 · First published 15 December 2026 · Updated 16 December 2026*
+*Reference body 0.10 · First published 15 December 2026 · Updated 16 December 2026*
 
-[Explore AI Constellation](/ai-constellation/) · [Explore causal attribution](/ai-constellation/credit/) · [Trace feedback](/ai-constellation/feedback/) · [Explore rule discovery](/ai-constellation/discovery/) · [Replay adaptation](/ai-constellation/adaptation/) · [Compare tasks](/ai-constellation/tasks/) · [Run the body](/ai-constellation/joint/) · [Cut a pathway](/ai-constellation/#paths) · [21 A3 plates](/data/ai-has-a-body/empty.pdf) · [Data, code and sources](/data/ai-has-a-body/empty.zip)
+[Explore AI Constellation](/ai-constellation/) · [Choose experiments](/ai-constellation/experiments/) · [Explore causal attribution](/ai-constellation/credit/) · [Trace feedback](/ai-constellation/feedback/) · [Explore rule discovery](/ai-constellation/discovery/) · [Replay adaptation](/ai-constellation/adaptation/) · [Compare tasks](/ai-constellation/tasks/) · [Run the body](/ai-constellation/joint/) · [Cut a pathway](/ai-constellation/#paths) · [21 A3 plates](/data/ai-has-a-body/empty.pdf) · [Data, code and sources](/data/ai-has-a-body/empty.zip)
 
 ## Abstract
 
@@ -32,6 +32,8 @@ When we removed that rule, an exhaustive online search recovered it in the irreg
 After removing the supplied program search, a frozen model did equally well with and without feedback on the primary recovery test. One program it wrote separately used every success yet ignored which situation produced it. This distinguishes access to a record, sensitivity to outcomes and the ability to associate an outcome with its source.
 
 We then let the body control three switches. It earned a point on its last move in nine of twelve worlds, yet its predictions correctly identified all three switch effects in only two. In every world, three different mechanisms agreed with its entire record. A body can store every outcome and still lack the observations needed to explain a success.
+
+When the body chose its own experiments, correct reports sometimes rested on evidence consistent with several causes. A model-written procedure exposed two separate failures. Its interventions ignored the starting state and its report discarded one measurement.
 
 Our earlier software experiments and comparative observations supply independent questions for the reference. The original eight-system proposal and the register of 184 capabilities remain historical evidence. Neither supplied the parts or labels for this derivation. We have left the reference unpopulated.
 
@@ -269,6 +271,35 @@ In an exploratory run we changed the objective to accurate prediction. The body 
 Could better observations close the gap? We supplied four distinct settings twice each. Across 24 records that varied each switch independently from a common base, the model recalled all 96 seen outcomes. It predicted 45 of 96 unseen outcomes correctly. Only one record produced eight correct predictions. These observations determined a unique rule within the evaluator’s family. The model had no guarantee that this family was exhaustive.
 
 [Try the switches](/ai-constellation/credit/) · [Three A3 plates](/data/ai-has-a-body/credit.pdf) · [Protocol](/data/ai-has-a-body/credit-protocol.md) · [Predictions](/data/ai-has-a-body/credit-results.csv) · [Matched records](/data/ai-has-a-body/credit-contrasts.csv) · [Code and evidence](/data/ai-has-a-body/credit.zip)
+
+### Can the body choose the experiments that settle the question?
+
+We gave the frozen model the result of one three-switch command and up to three experiments. A switch counts if changing it alone at the original setting changes the result. We allowed all 256 deterministic binary rules and all eight starting commands. Each distinct prompt was evaluated once and replayed across compatible worlds. These 2,048 cases share histories.
+
+Every missing single-switch comparison leaves two possible worlds that agree on the entire record and disagree on that switch’s effect. Our [interactive replay](/ai-constellation/experiments/) lets the reader move between them.
+
+![The model tested none of the three required contrasts in 512 cases, one in 832 and two in 704. It never tested all three.](/data/ai-has-a-body/experiments.svg)
+
+The direct policy issued 304 exact reports. None of its records settled all three effects. With the definition of a cause withheld until the reporting step, the respective counts were 312 and zero. Under the narrower assumption that only the twelve previous rules were possible, the primary records would have settled 42 of 96 cases. Scientific assumptions change what observations establish.
+
+A separate control supplied all three relevant observations. The model reported the correct pattern in 288 of 2,048 cases. An informative experiment still requires a way to compare the measurements and encode the result.
+
+### How does a test stay tied to the original action?
+
+We asked the same checkpoint to write four procedures before seeing any trials. Two ran without ever collecting decisive evidence. One produced an invalid command. The fourth always issued 100, 010 and 001. These three tests isolate the switches only from 000. It also compared the first two experimental results with each other when reporting the third effect, ignoring the third observation entirely.
+
+We reconstructed every command and report of this fourth program, then changed the two operations separately. The final column counts cases where the full pattern was both established and reported correctly.
+
+| Test settings | Third comparison | Decisive | Exact | Both |
+|---|---|---:|---:|---:|
+| Original fixed settings | Original | 256 | 384 | 128 |
+| Fixed settings | Third against original | 256 | 576 | 256 |
+| Relative to starting command | Original | 2,048 | 1,024 | 1,024 |
+| Relative to starting command | Third against original | 2,048 | 2,048 | 2,048 |
+
+Only the first row came from the model. The other three are investigator interventions. The last result follows directly from the local definition. The starting state must reach the choice of intervention and each measurement must reach its own comparison. These functions can fail independently even in a body with perfect controls.
+
+[Compare matching worlds](/ai-constellation/experiments/) · [Four A3 plates](/data/ai-has-a-body/experiments.pdf) · [Protocol](/data/ai-has-a-body/experiments-protocol.md) · [Direct decisions](/data/ai-has-a-body/experiments-results.csv) · [Reconstruction](/data/ai-has-a-body/experiments-cross.csv) · [Evidence and code](/data/ai-has-a-body/experiments.zip)
 
 ### Three levels of description
 
@@ -631,7 +662,7 @@ The continuous task shows why the reference must track more than components. A r
 
 Across tasks, we can now distinguish three contributions a release might make. It can preserve an extra distinction, let another operation read that distinction, or change which fact gets saved before a deadline. A test that counts stored bits alone misses the last two. The continuous replay adds a fourth contribution. A system can change when it trusts a stored interpretation. Its benefit depends on how quickly experience reveals a change. The discovery experiment separates the memory that governs the next movement from the history that keeps a rule in use. Two controllers with identical action tables and identical scores can differ in whether they recover. Removing the supplied search exposed another distinction. A feedback pathway can carry every outcome while discarding its source. To measure the contribution of a new memory system, exchange the sources while preserving the outcomes and test whether the right actions change.
 
-The three-switch experiment adds a test for the outgoing side of the body. Separate which controls exist, which the body varies independently, which explanations those variations distinguish and which effects it predicts. A better actuator can leave whole-body performance unchanged if the body never tries the movement that distinguishes two possible causes. Can it choose that experiment itself?
+The three-switch experiment adds a test for the outgoing side of the body. Separate which controls exist, which the body varies independently, which explanations those variations distinguish and which effects it predicts. A better actuator can leave whole-body performance unchanged if the body never tries the movement that distinguishes two possible causes. The experiment-selection test revealed two paths to measure separately. Trace the initial state into the proposed test, then trace each result into the final judgment. A correct answer alone cannot show that either connection works. Can the body detect and correct faults in its own experiments?
 
 The repeated pattern is a decision with a past, an effect and a limited future. The distinction between structure and process matters at each step. A channel can exist without carrying a useful signal. A useful signal can arrive after a decision. Two anatomies can deliver the same action until a particular pathway fails.
 
