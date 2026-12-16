@@ -2,10 +2,12 @@
 /**
  * OpenIE Research — 5-Layer End-to-End Asset, Live Edge, Full-Duplex Voice & Real-User Browser Gate
  *
+ * Public research moved to JoulesPerBit and retired Live Talk. Use --legacy-voice
+ * only for an explicitly authorized test of an older voice-enabled deployment.
  * Usage:
  *   node scripts/verify-e2e-user-cycle.mjs --dist                 # Build-time gate on dist/ + HMI invariants
- *   node scripts/verify-e2e-user-cycle.mjs --live                 # Live edge HTTP 200/206 + Full-Duplex Voice WS/HTTP eval
- *   node scripts/verify-e2e-user-cycle.mjs --live --browser       # Full live + Headless Chrome CDP 7-journey user cycle
+ *   node scripts/verify-e2e-user-cycle.mjs --live                 # Live media, studio redirects and free Research service checks
+ *   node scripts/verify-e2e-user-cycle.mjs --live --browser       # Live checks plus headless Chrome browser journeys
  *   node scripts/verify-e2e-user-cycle.mjs --all                  # Run --dist + --live + --browser
  */
 
@@ -23,6 +25,9 @@ const CANON_MEDIA =
   '/Users/dcharlot/data-share/vibe-coding/research-openie-web/public/media';
 
 const args = new Set(process.argv.slice(2));
+const freeResearch = !args.has('--legacy-voice') &&
+  ['https://research.openie.dev', 'https://research.joulesperbit.ai'].includes(SITE_ORIGIN);
+const researchOrigin = 'https://research.joulesperbit.ai';
 const runAll = args.has('--all');
 const runDist = runAll || args.has('--dist') || (!args.has('--live') && !args.has('--browser') && !args.has('--deep'));
 const runLive = runAll || args.has('--live');
@@ -343,6 +348,28 @@ function buildRealSpeechWavAndPcm16() {
   } catch (err) {
     throw new Error(`Could not prepare 16 kHz speech fixture: ${err.message}`);
   }
+}
+
+async function verifyFreeResearch() {
+  const hosts = 'research synthesis stack avalanche knowledge database data compute communication energy memory state proof'.split(' ');
+  async function check(origin, path, status, location) {
+    const res = await fetch(origin + path, { redirect: 'manual', signal: AbortSignal.timeout(12000) });
+    await res.body?.cancel();
+    if (res.status !== status || (location && res.headers.get('location') !== location)) {
+      throw new Error(origin + path + ' returned ' + res.status + ' -> ' + res.headers.get('location'));
+    }
+  }
+  const listen = researchOrigin + '/listen/';
+  const results = await Promise.allSettled([
+    check('https://research.openie.dev', '/live/', 302, listen),
+    ...hosts.flatMap(host => {
+      const url = 'https://' + host + '.joulesperbit.ai';
+      return [check(url, '/live/', 302, listen), check(url, '/api/live/status', 410)];
+    }),
+  ]);
+  const errors = results.filter(r => r.status === 'rejected');
+  for (const error of errors) fail('Free Research routing: ' + error.reason.message);
+  if (!errors.length) ok('All 13 free Research programs redirect to Listen and return 410 for retired Live status. Legacy studio redirect verified.');
 }
 
 async function verifyLiveVoiceProtocols() {
@@ -666,6 +693,15 @@ async function verifyHeadlessBrowserUserJourneys() {
     await cdp.send('Network.enable');
     await cdp.send('Log.enable');
 
+    const paidRequests = new Set();
+    const recordRequest = url => {
+      const path = new URL(url).pathname;
+      if (/^\/(api\/live(?:\/|$)|live\/hmi-engine)/.test(path)) paidRequests.add(path);
+    };
+    if (freeResearch) {
+      cdp.on('Network.requestWillBeSent', p => recordRequest(p.request.url));
+      cdp.on('Network.webSocketCreated', p => recordRequest(p.url));
+    }
     let pageErrors = [];
     let consoleErrors = [];
     let httpErrors = [];
@@ -807,99 +843,147 @@ async function verifyHeadlessBrowserUserJourneys() {
       fail(`Journey 4 (/papers/gates/) failed: ${JSON.stringify(gwCheck)}`);
     }
 
-    // Journey 5: /live/ — Non-blocking Call Connect + Full-Duplex AudioWorklet Pull Graph + WSS Live Call!
-    await navigateAndSettle('/live/?study=gates', 1400);
-    const liveCallCheck = await cdp.eval(`(async () => {
-      const hmi = window.openieLiveHMI;
-      if (!hmi) return { error: 'window.openieLiveHMI missing on /live/' };
-      const startBtn = document.getElementById('btn-call-toggle');
-      startBtn.click();
-      // 1. Verify startCall() connects WebSocket in < 3.5s WITHOUT blocking on OS/TCC getUserMedia prompt!
-      const t0 = Date.now();
-      while ((!hmi.ws || hmi.ws.readyState !== WebSocket.OPEN) && Date.now() - t0 < 4000) {
-        await new Promise((r) => setTimeout(r, 80));
-      }
-      const wsOpenFast = Boolean(hmi.ws && hmi.ws.readyState === WebSocket.OPEN);
-      // 2. Feed a live WebAudio MediaStream (440 Hz voice-band signal) into _startMicrophoneAndVad to verify AudioWorklet pull-graph end-to-end
-      const ctx = await hmi._ensureAudioContext();
-      const dest = ctx.createMediaStreamDestination();
-      const osc = ctx.createOscillator();
-      const g = ctx.createGain();
-      osc.frequency.value = 420;
-      g.gain.value = 0.25;
-      osc.connect(g);
-      g.connect(dest);
-      osc.start();
-      if (!hmi.workletNode) {
-        await hmi._startMicrophoneAndVad(dest.stream);
-      }
-      let pcmFramesCaptured = 0;
-      if (hmi.workletNode && hmi.workletNode.port) {
-        hmi.workletNode.port.addEventListener('message', (ev) => {
-          if (ev.data && ev.data.pcm16) pcmFramesCaptured++;
-        });
-      }
-      await new Promise((r) => setTimeout(r, 1250));
-      osc.stop();
-      const snap = {
-        callActive: hmi.callActive,
-        audioCtxState: hmi.audioCtx?.state,
-        workletOutputs: hmi.workletNode?.numberOfOutputs,
-        silentSinkGain: hmi.micSilentSink?.gain?.value,
-        wsOpen: wsOpenFast,
-        pcmFramesCaptured,
-        state: hmi.state,
-      };
-      hmi.endCall();
-      return snap;
-    })()`);
-    if (
-      assertZeroPageFaults('Journey 5 (/live/ Duplex Call & AudioWorklet)') &&
-      liveCallCheck.workletOutputs === 1 &&
-      liveCallCheck.silentSinkGain === 0 &&
-      liveCallCheck.wsOpen &&
-      liveCallCheck.pcmFramesCaptured >= 8
-    ) {
-      ok(
-        `Journey 5 (/live/): Non-blocking Live Call connected (${liveCallCheck.audioCtxState}), AudioWorklet pulled ${liveCallCheck.pcmFramesCaptured} 16 kHz PCM16 frames via 0-gain sink, 0 errors`
-      );
-    } else {
-      fail(`Journey 5 (/live/) failed: ${JSON.stringify(liveCallCheck)}`);
-    }
+    if (freeResearch) {
+      // Play a real recording from the transcript. Muting this player leaves the OS mixer alone.
+      await navigateAndSettle('/live/', 1100);
+      const listen = await cdp.eval(`(async () => {
+        if (location.origin + location.pathname !== 'https://research.joulesperbit.ai/listen/') return 'wrong destination';
+        const until = async predicate => {
+          const deadline = performance.now() + 12000;
+          while (!predicate() && performance.now() < deadline) await new Promise(r => setTimeout(r, 100));
+          return !!predicate();
+        };
+        const audio = document.querySelector('#audio');
+        if (!audio || !audio.paused) return 'absent player or unexpected autoplay';
+        audio.muted = true;
+        if (!await until(() => document.querySelectorAll('#transcript button').length > 1)) return 'missing transcript';
+        document.querySelectorAll('#transcript button')[1].click();
+        try {
+          if (!await until(() => !audio.paused && !audio.seeking && audio.currentTime > 0)) return 'transcript playback failed';
+          const start = audio.currentTime;
+          if (!await until(() => audio.currentTime > start + 0.2)) return 'playback stalled';
+          return document.querySelector('#tamper-guard-warning') ? 'guard warning' : 'ok';
+        } finally { audio.pause(); }
+      })()`);
+      if (assertZeroPageFaults('Journey 5') && listen === 'ok') ok('Journey 5: Listening Room transcript playback advanced');
+      else fail('Journey 5: Listening Room ' + listen);
 
-    // Journey 6: /living/compiled-agency/ — Interactive Observatory + Shadow-DOM Ecosystem Dock
-    await navigateAndSettle('/living/compiled-agency/', 1200);
-    const livingCheck = await cdp.eval(`(() => {
-      const host = document.getElementById('openie-ecosystem-dock-host');
-      return { hasDockHost: Boolean(host && host.shadowRoot), title: document.title };
-    })()`);
-    if (assertZeroPageFaults('Journey 6 (/living/compiled-agency/)') && livingCheck.hasDockHost) {
-      ok('Journey 6 (/living/compiled-agency/): Observatory & Shadow-DOM Live Ecosystem Dock verified with 0 errors');
-    } else {
-      fail(`Journey 6 (/living/compiled-agency/) failed: ${JSON.stringify(livingCheck)}`);
-    }
+      await navigateAndSettle('/living/compiled-agency/', 1200);
+      const lab = await cdp.eval(`location.pathname === '/living/compiled-agency/' &&
+        !!document.querySelector('[data-jpb-masthead]') && !!document.querySelector('#btn-copy-sim-url') &&
+        !!document.querySelector('#sel-rail-mode') && !document.querySelector('[data-openie-discuss-paper]')`);
+      if (assertZeroPageFaults('Journey 6') && lab) ok('Journey 6: Living Observatory simulation controls');
+      else fail('Journey 6: Living Observatory page or controls failed');
 
-    // Journey 7: /radio/ Studio Call-In (#radio-live-call-btn) -> Auto-Duck + LiveCallDock Connect + Hangup
-    await navigateAndSettle('/radio/', 1200);
-    const callInCheck = await cdp.eval(`(async () => {
-      const btn = document.getElementById('radio-live-call-btn');
-      if (!btn) return { error: 'missing #radio-live-call-btn' };
-      btn.click();
-      const t0 = Date.now();
-      while ((!window.openieLiveHMI || !window.openieLiveHMI.callActive) && Date.now() - t0 < 5000) {
-        await new Promise((r) => setTimeout(r, 100));
-      }
-      await new Promise((r) => setTimeout(r, 1000));
-      const modeTxt = document.getElementById('playback-mode-pill')?.textContent || '';
-      const dockOpen = Boolean(window.openieLiveDock && window.openieLiveDock.isOpen());
-      const active = Boolean(window.openieLiveHMI && window.openieLiveHMI.callActive);
-      window.openieLiveHMI?.endCall();
-      return { dockOpen, active, modeTxt };
-    })()`);
-    if (assertZeroPageFaults('Journey 7 (/radio/ Studio Call-In)') && callInCheck.dockOpen && callInCheck.active) {
-      ok(`Journey 7 (/radio/ Studio Call-In): Dock opened, radio ducked (${callInCheck.modeTxt.trim()}), and hung up cleanly with 0 errors`);
+      await navigateAndSettle('/radio/', 1300);
+      const cues = await cdp.eval(`(async () => {
+        if (document.querySelector('#radio-live-call-btn,#radio-call-studio-btn,[data-openie-discuss-paper]') ||
+            typeof window.openieRadio?.playEpisodeNumber !== 'function') return false;
+        const toggle = document.querySelector('#radio-cues-toggle');
+        const drawer = document.querySelector('#radio-cues-drawer');
+        if (!toggle || !drawer || drawer.getClientRects().length) return false;
+        toggle.click();
+        await new Promise(r => setTimeout(r, 350));
+        return drawer.getClientRects().length > 0 && getComputedStyle(drawer).visibility !== 'hidden';
+      })()`);
+      if (assertZeroPageFaults('Journey 7') && cues) ok('Journey 7: Radio cue drawer opens without paid controls');
+      else fail('Journey 7: Radio cue drawer, player or retired controls failed');
     } else {
-      fail(`Journey 7 (/radio/ Studio Call-In) failed: ${JSON.stringify(callInCheck)}`);
+      // Journey 5: /live/ — Non-blocking Call Connect + Full-Duplex AudioWorklet Pull Graph + WSS Live Call!
+      await navigateAndSettle('/live/?study=gates', 1400);
+      const liveCallCheck = await cdp.eval(`(async () => {
+        const hmi = window.openieLiveHMI;
+        if (!hmi) return { error: 'window.openieLiveHMI missing on /live/' };
+        const startBtn = document.getElementById('btn-call-toggle');
+        startBtn.click();
+        // 1. Verify startCall() connects WebSocket in < 3.5s WITHOUT blocking on OS/TCC getUserMedia prompt!
+        const t0 = Date.now();
+        while ((!hmi.ws || hmi.ws.readyState !== WebSocket.OPEN) && Date.now() - t0 < 4000) {
+          await new Promise((r) => setTimeout(r, 80));
+        }
+        const wsOpenFast = Boolean(hmi.ws && hmi.ws.readyState === WebSocket.OPEN);
+        // 2. Feed a live WebAudio MediaStream (440 Hz voice-band signal) into _startMicrophoneAndVad to verify AudioWorklet pull-graph end-to-end
+        const ctx = await hmi._ensureAudioContext();
+        const dest = ctx.createMediaStreamDestination();
+        const osc = ctx.createOscillator();
+        const g = ctx.createGain();
+        osc.frequency.value = 420;
+        g.gain.value = 0.25;
+        osc.connect(g);
+        g.connect(dest);
+        osc.start();
+        if (!hmi.workletNode) {
+          await hmi._startMicrophoneAndVad(dest.stream);
+        }
+        let pcmFramesCaptured = 0;
+        if (hmi.workletNode && hmi.workletNode.port) {
+          hmi.workletNode.port.addEventListener('message', (ev) => {
+            if (ev.data && ev.data.pcm16) pcmFramesCaptured++;
+          });
+        }
+        await new Promise((r) => setTimeout(r, 1250));
+        osc.stop();
+        const snap = {
+          callActive: hmi.callActive,
+          audioCtxState: hmi.audioCtx?.state,
+          workletOutputs: hmi.workletNode?.numberOfOutputs,
+          silentSinkGain: hmi.micSilentSink?.gain?.value,
+          wsOpen: wsOpenFast,
+          pcmFramesCaptured,
+          state: hmi.state,
+        };
+        hmi.endCall();
+        return snap;
+      })()`);
+      if (
+        assertZeroPageFaults('Journey 5 (/live/ Duplex Call & AudioWorklet)') &&
+        liveCallCheck.workletOutputs === 1 &&
+        liveCallCheck.silentSinkGain === 0 &&
+        liveCallCheck.wsOpen &&
+        liveCallCheck.pcmFramesCaptured >= 8
+      ) {
+        ok(
+          `Journey 5 (/live/): Non-blocking Live Call connected (${liveCallCheck.audioCtxState}), AudioWorklet pulled ${liveCallCheck.pcmFramesCaptured} 16 kHz PCM16 frames via 0-gain sink, 0 errors`
+        );
+      } else {
+        fail(`Journey 5 (/live/) failed: ${JSON.stringify(liveCallCheck)}`);
+      }
+
+      // Journey 6: /living/compiled-agency/ — Interactive Observatory + Shadow-DOM Ecosystem Dock
+      await navigateAndSettle('/living/compiled-agency/', 1200);
+      const livingCheck = await cdp.eval(`(() => {
+        const host = document.getElementById('openie-ecosystem-dock-host');
+        return { hasDockHost: Boolean(host && host.shadowRoot), title: document.title };
+      })()`);
+      if (assertZeroPageFaults('Journey 6 (/living/compiled-agency/)') && livingCheck.hasDockHost) {
+        ok('Journey 6 (/living/compiled-agency/): Observatory & Shadow-DOM Live Ecosystem Dock verified with 0 errors');
+      } else {
+        fail(`Journey 6 (/living/compiled-agency/) failed: ${JSON.stringify(livingCheck)}`);
+      }
+
+      // Journey 7: /radio/ Studio Call-In (#radio-live-call-btn) -> Auto-Duck + LiveCallDock Connect + Hangup
+      await navigateAndSettle('/radio/', 1200);
+      const callInCheck = await cdp.eval(`(async () => {
+        const btn = document.getElementById('radio-live-call-btn');
+        if (!btn) return { error: 'missing #radio-live-call-btn' };
+        btn.click();
+        const t0 = Date.now();
+        while ((!window.openieLiveHMI || !window.openieLiveHMI.callActive) && Date.now() - t0 < 5000) {
+          await new Promise((r) => setTimeout(r, 100));
+        }
+        await new Promise((r) => setTimeout(r, 1000));
+        const modeTxt = document.getElementById('playback-mode-pill')?.textContent || '';
+        const dockOpen = Boolean(window.openieLiveDock && window.openieLiveDock.isOpen());
+        const active = Boolean(window.openieLiveHMI && window.openieLiveHMI.callActive);
+        window.openieLiveHMI?.endCall();
+        return { dockOpen, active, modeTxt };
+      })()`);
+      if (assertZeroPageFaults('Journey 7 (/radio/ Studio Call-In)') && callInCheck.dockOpen && callInCheck.active) {
+        ok(`Journey 7 (/radio/ Studio Call-In): Dock opened, radio ducked (${callInCheck.modeTxt.trim()}), and hung up cleanly with 0 errors`);
+      } else {
+        fail(`Journey 7 (/radio/ Studio Call-In) failed: ${JSON.stringify(callInCheck)}`);
+      }
+
     }
 
     // Journey 8: /constellation/ (390x844 Mobile Zero-Overflow + Dock + Gravity-Well) & /standards/ (Stack Recommender)
@@ -924,6 +1008,7 @@ async function verifyHeadlessBrowserUserJourneys() {
       const selectedTitle = aside?.querySelector('h2')?.textContent || '';
       return {
         hasDockHost: Boolean(host && host.shadowRoot),
+        hasResearchNav: !!document.querySelector('[data-jpb-masthead]') && !!document.querySelector('[data-jpb-footer]'),
         gwBtns,
         scrollW: document.documentElement.scrollWidth,
         innerW: window.innerWidth,
@@ -933,15 +1018,15 @@ async function verifyHeadlessBrowserUserJourneys() {
     })()`);
     await cdp.send('Emulation.clearDeviceMetricsOverride');
     if (
-      assertZeroPageFaults('Journey 8A (/constellation/ 390x844 & Dock)') &&
-      constCheck.hasDockHost &&
+      assertZeroPageFaults('Journey 8A (/constellation/ 390x844 & navigation)') &&
+      (freeResearch ? constCheck.hasResearchNav : constCheck.hasDockHost) &&
       constCheck.gwBtns >= 4 &&
       constCheck.scrollW <= constCheck.innerW &&
       constCheck.asideDisplay !== 'none' &&
       constCheck.selectedTitle.toLowerCase().includes('python')
     ) {
       ok(
-        `Journey 8A (/constellation/): 390x844 mobile zero overflow (${constCheck.scrollW}<=${constCheck.innerW}), stacked inspector (${constCheck.selectedTitle}), 4-Altitude bar & Live Dock verified`
+        `Journey 8A (/constellation/): 390x844 mobile zero overflow (${constCheck.scrollW}<=${constCheck.innerW}), stacked inspector (${constCheck.selectedTitle}), 4-Altitude bar and navigation verified`
       );
     } else {
       fail(`Journey 8A (/constellation/) failed: ${JSON.stringify(constCheck)}`);
@@ -1113,6 +1198,7 @@ async function verifyHeadlessBrowserUserJourneys() {
       }
     }
 
+    if (paidRequests.size) fail('Retired Live requests detected: ' + [...paidRequests].join(', '));
     cdp.close();
   } finally {
     proc.kill('SIGKILL');
@@ -1125,7 +1211,8 @@ async function main() {
   if (runDist) await verifyDistAndInvariants();
   if (runLive) {
     await verifyLiveEdgeMedia();
-    await verifyLiveVoiceProtocols();
+    if (freeResearch) await verifyFreeResearch();
+    else await verifyLiveVoiceProtocols();
   }
   if (runBrowser) {
     await verifyHeadlessBrowserUserJourneys();

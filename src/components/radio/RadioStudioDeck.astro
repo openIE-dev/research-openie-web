@@ -85,7 +85,7 @@ const firstEp = episodes[0] || {
   <!-- Synchronized Global Rotation Bar -->
   <div class="glass-card p-4 sm:p-5 mb-6 border border-brand-cyan/30 bg-gradient-to-r from-brand-cyan/[0.08] via-brand-navy/60 to-brand-amber/[0.05]">
     <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
-      <div class="flex items-start sm:items-center gap-3.5">
+      <div class="radio-rotation flex items-start sm:items-center gap-3.5">
         <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-brand-cyan/15 border border-brand-cyan/45 font-mono text-[11px] font-semibold text-brand-cyan shrink-0">
           <span class="w-2 h-2 rounded-full bg-brand-cyan"></span>
           SYNCHRONIZED ROTATION · {episodes.length} EPISODES
@@ -374,3 +374,10 @@ const firstEp = episodes[0] || {
     </div>
   </div>
 </section>
+
+<style>
+@media (max-width: 639px) {
+  .radio-rotation { flex-direction: column; }
+  .radio-rotation > * { max-width: 100%; overflow-wrap: anywhere; white-space: normal; }
+}
+</style>
