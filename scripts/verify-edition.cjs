@@ -13,7 +13,7 @@ for (const width of [1440,390]){
  await page.screenshot({path:'../pair'+width+'.png'})
  await page.click('#leagues button:nth-child(3)')
  await page.click('#choices button:nth-child(7)')
- assert.match(await page.innerText('#pair'),/Qwen3-VL-32B → Claude Opus 5.5/)
+ assert.match(await page.innerText('#pair'),/Qwen3-VL-32B → GPT-5.5/)
  assert(await page.evaluate(()=>roles.every((_,j)=>[0,1,2].every(l=>[0,1,2,3].every(n=>!!models[pool[j][l][n]])))))
  assert.equal(await page.locator('#whole button').count(),11)
  await page.click('#run')

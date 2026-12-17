@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "scope": "Exploratory pair screening. No certified league champions.",
+ "scope": "Original roster. Eight supplemental Gemini voice trials are separate. Two exploratory lineups per league.",
  "cells": [
   {
    "league": "Open Weight",
@@ -1822,8 +1822,8 @@
      "output": "f"
     }
    ],
-   "points": 0,
-   "meetings": 1,
+   "points": 4,
+   "meetings": 3,
    "hits": 9,
    "tier": "Better",
    "late": 1,
@@ -1909,8 +1909,8 @@
      "output": "f"
     }
    ],
-   "points": 2,
-   "meetings": 1,
+   "points": 6,
+   "meetings": 3,
    "hits": 10,
    "tier": "Best",
    "late": 2,
@@ -1924,12 +1924,84 @@
     "Qwen/Qwen3-32B",
     "Qwen/Qwen-Image-2512"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "Qwen/Qwen-Image-2512"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": false,
+     "ms": 4722,
+     "record": "r5-81-0.json",
+     "output": "i"
+    },
+    {
+     "case": 1,
+     "ok": false,
+     "ms": 4030,
+     "record": "r5-81-1.json",
+     "output": "i"
+    },
+    {
+     "case": 2,
+     "ok": false,
+     "ms": 3026,
+     "record": "r5-81-2.json",
+     "output": "i"
+    },
+    {
+     "case": 3,
+     "ok": false,
+     "ms": 3278,
+     "record": "r5-81-3.json",
+     "output": "i"
+    },
+    {
+     "case": 4,
+     "ok": false,
+     "ms": 3041,
+     "record": "r5-81-4.json",
+     "output": "i"
+    },
+    {
+     "case": 5,
+     "ok": false,
+     "ms": 3050,
+     "record": "r5-81-5.json",
+     "output": "i"
+    },
+    {
+     "case": 6,
+     "ok": false,
+     "ms": 2987,
+     "record": "r5-81-6.json",
+     "output": "i"
+    },
+    {
+     "case": 7,
+     "ok": false,
+     "ms": 3113,
+     "record": "r5-81-7.json",
+     "output": "i"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 2997,
+     "record": "r5-81-8.json",
+     "output": "i"
+    },
+    {
+     "case": 9,
+     "ok": false,
+     "ms": 3000,
+     "record": "r5-81-9.json",
+     "output": "i"
+    }
+   ],
+   "points": 2,
+   "meetings": 3,
+   "hits": 0,
+   "tier": "Bad",
+   "late": 0,
+   "p95": 4722
   },
   {
    "league": "Open Weight",
@@ -1939,12 +2011,84 @@
     "Qwen/Qwen3-14B",
     "Qwen/Qwen-Image-2512"
    ],
-   "trials": [],
+   "trials": [
+    {
+     "case": 0,
+     "ok": false,
+     "ms": 3417,
+     "record": "r5-114-0.json",
+     "output": "i"
+    },
+    {
+     "case": 1,
+     "ok": false,
+     "ms": 5298,
+     "record": "r5-114-1.json",
+     "output": "i"
+    },
+    {
+     "case": 2,
+     "ok": false,
+     "ms": 3360,
+     "record": "r5-114-2.json",
+     "output": "i"
+    },
+    {
+     "case": 3,
+     "ok": false,
+     "ms": 3316,
+     "record": "r5-114-3.json",
+     "output": "i"
+    },
+    {
+     "case": 4,
+     "ok": false,
+     "ms": 3736,
+     "record": "r5-114-4.json",
+     "output": "i"
+    },
+    {
+     "case": 5,
+     "ok": false,
+     "ms": 3360,
+     "record": "r5-114-5.json",
+     "output": "i"
+    },
+    {
+     "case": 6,
+     "ok": false,
+     "ms": 3299,
+     "record": "r5-114-6.json",
+     "output": "i"
+    },
+    {
+     "case": 7,
+     "ok": false,
+     "ms": 3406,
+     "record": "r5-114-7.json",
+     "output": "i"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 3333,
+     "record": "r5-114-8.json",
+     "output": "i"
+    },
+    {
+     "case": 9,
+     "ok": false,
+     "ms": 3239,
+     "record": "r5-114-9.json",
+     "output": "i"
+    }
+   ],
    "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "Qwen/Qwen-Image-2512"
-   ]
+   "meetings": 3,
+   "hits": 0,
+   "tier": "Bad",
+   "late": 0,
+   "p95": 5298
   },
   {
    "league": "Open Weight",
@@ -3694,12 +3838,84 @@
     "gpt-5.4-mini",
     "claude-opus-5-5"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.4-mini"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 2008,
+     "record": "r0-97-0.json",
+     "output": "L"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1560,
+     "record": "r0-97-1.json",
+     "output": "L"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 2508,
+     "record": "r0-97-2.json",
+     "output": "L"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 2021,
+     "record": "r0-97-3.json",
+     "output": "L"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1961,
+     "record": "r0-97-4.json",
+     "output": "L"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1522,
+     "record": "r0-97-5.json",
+     "output": "L"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1436,
+     "record": "r0-97-6.json",
+     "output": "L"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1623,
+     "record": "r0-97-7.json",
+     "output": "L"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 2066,
+     "record": "r0-97-8.json",
+     "output": "L"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 2055,
+     "record": "r0-97-9.json",
+     "output": "L"
+    }
+   ],
+   "points": 4,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 2508
   },
   {
    "league": "Frontier API",
@@ -3709,12 +3925,84 @@
     "gpt-5.4",
     "claude-opus-5-5"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.4"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1817,
+     "record": "r0-98-0.json",
+     "output": "L"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 2414,
+     "record": "r0-98-1.json",
+     "output": "L"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1558,
+     "record": "r0-98-2.json",
+     "output": "L"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1634,
+     "record": "r0-98-3.json",
+     "output": "L"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 2281,
+     "record": "r0-98-4.json",
+     "output": "L"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1867,
+     "record": "r0-98-5.json",
+     "output": "L"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1473,
+     "record": "r0-98-6.json",
+     "output": "L"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1802,
+     "record": "r0-98-7.json",
+     "output": "L"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1521,
+     "record": "r0-98-8.json",
+     "output": "L"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1676,
+     "record": "r0-98-9.json",
+     "output": "L"
+    }
+   ],
+   "points": 6,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 2414
   },
   {
    "league": "Frontier API",
@@ -3724,12 +4012,84 @@
     "gpt-5.4-mini",
     "claude-sonnet-5-5"
    ],
-   "trials": [],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 2122,
+     "record": "r0-97-0.json",
+     "output": "l"
+    },
+    {
+     "case": 1,
+     "ok": false,
+     "ms": 1446,
+     "record": "r0-97-1.json",
+     "output": "l"
+    },
+    {
+     "case": 2,
+     "ok": false,
+     "ms": 2495,
+     "record": "r0-97-2.json",
+     "output": "l"
+    },
+    {
+     "case": 3,
+     "ok": false,
+     "ms": 2200,
+     "record": "r0-97-3.json",
+     "output": "l"
+    },
+    {
+     "case": 4,
+     "ok": false,
+     "ms": 2087,
+     "record": "r0-97-4.json",
+     "output": "l"
+    },
+    {
+     "case": 5,
+     "ok": false,
+     "ms": 1603,
+     "record": "r0-97-5.json",
+     "output": "l"
+    },
+    {
+     "case": 6,
+     "ok": false,
+     "ms": 1806,
+     "record": "r0-97-6.json",
+     "output": "l"
+    },
+    {
+     "case": 7,
+     "ok": false,
+     "ms": 1941,
+     "record": "r0-97-7.json",
+     "output": "l"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 2388,
+     "record": "r0-97-8.json",
+     "output": "l"
+    },
+    {
+     "case": 9,
+     "ok": false,
+     "ms": 2129,
+     "record": "r0-97-9.json",
+     "output": "l"
+    }
+   ],
    "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.4-mini"
-   ]
+   "meetings": 3,
+   "hits": 1,
+   "tier": "Bad",
+   "late": 0,
+   "p95": 2495
   },
   {
    "league": "Frontier API",
@@ -3739,12 +4099,84 @@
     "gpt-5.4",
     "claude-sonnet-5-5"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.4"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1928,
+     "record": "r0-98-0.json",
+     "output": "l"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 2420,
+     "record": "r0-98-1.json",
+     "output": "l"
+    },
+    {
+     "case": 2,
+     "ok": false,
+     "ms": 1644,
+     "record": "r0-98-2.json",
+     "output": "l"
+    },
+    {
+     "case": 3,
+     "ok": false,
+     "ms": 3049,
+     "record": "r0-98-3.json",
+     "output": "l"
+    },
+    {
+     "case": 4,
+     "ok": false,
+     "ms": 2051,
+     "record": "r0-98-4.json",
+     "output": "l"
+    },
+    {
+     "case": 5,
+     "ok": false,
+     "ms": 1759,
+     "record": "r0-98-5.json",
+     "output": "l"
+    },
+    {
+     "case": 6,
+     "ok": false,
+     "ms": 1777,
+     "record": "r0-98-6.json",
+     "output": "l"
+    },
+    {
+     "case": 7,
+     "ok": false,
+     "ms": 2025,
+     "record": "r0-98-7.json",
+     "output": "l"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 1773,
+     "record": "r0-98-8.json",
+     "output": "l"
+    },
+    {
+     "case": 9,
+     "ok": false,
+     "ms": 2141,
+     "record": "r0-98-9.json",
+     "output": "l"
+    }
+   ],
+   "points": 2,
+   "meetings": 3,
+   "hits": 2,
+   "tier": "Bad",
+   "late": 0,
+   "p95": 3049
   },
   {
    "league": "Frontier API",
@@ -3754,13 +4186,84 @@
     "gpt-4o-transcribe",
     "gpt-5.4-mini"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-4o-transcribe",
-    "gpt-5.4-mini"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1506,
+     "record": "r1-100-0.json",
+     "output": "a"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1295,
+     "record": "r1-100-1.json",
+     "output": "a"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1931,
+     "record": "r1-100-2.json",
+     "output": "a"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1281,
+     "record": "r1-100-3.json",
+     "output": "a"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1203,
+     "record": "r1-100-4.json",
+     "output": "a"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1045,
+     "record": "r1-100-5.json",
+     "output": "a"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1061,
+     "record": "r1-100-6.json",
+     "output": "a"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1078,
+     "record": "r1-100-7.json",
+     "output": "a"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1507,
+     "record": "r1-100-8.json",
+     "output": "a"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1207,
+     "record": "r1-100-9.json",
+     "output": "a"
+    }
+   ],
+   "points": 4,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 1931
   },
   {
    "league": "Frontier API",
@@ -3770,13 +4273,84 @@
     "gpt-4o-mini-transcribe",
     "gpt-5.4-mini"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-4o-mini-transcribe",
-    "gpt-5.4-mini"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1083,
+     "record": "r1-68-0.json",
+     "output": "a"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1091,
+     "record": "r1-68-1.json",
+     "output": "a"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1261,
+     "record": "r1-68-2.json",
+     "output": "a"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1292,
+     "record": "r1-68-3.json",
+     "output": "a"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1336,
+     "record": "r1-68-4.json",
+     "output": "a"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1071,
+     "record": "r1-68-5.json",
+     "output": "a"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 961,
+     "record": "r1-68-6.json",
+     "output": "a"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1040,
+     "record": "r1-68-7.json",
+     "output": "a"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1225,
+     "record": "r1-68-8.json",
+     "output": "a"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1598,
+     "record": "r1-68-9.json",
+     "output": "a"
+    }
+   ],
+   "points": 6,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 1598
   },
   {
    "league": "Frontier API",
@@ -3786,12 +4360,84 @@
     "gpt-4o-transcribe",
     "claude-sonnet-5-5"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-4o-transcribe"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": false,
+     "ms": 3241,
+     "record": "r1-100-0.json",
+     "output": "l"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 3234,
+     "record": "r1-100-1.json",
+     "output": "l"
+    },
+    {
+     "case": 2,
+     "ok": false,
+     "ms": 2736,
+     "record": "r1-100-2.json",
+     "output": "l"
+    },
+    {
+     "case": 3,
+     "ok": false,
+     "ms": 3707,
+     "record": "r1-100-3.json",
+     "output": "l"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 2152,
+     "record": "r1-100-4.json",
+     "output": "l"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1979,
+     "record": "r1-100-5.json",
+     "output": "l"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1708,
+     "record": "r1-100-6.json",
+     "output": "l"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 2673,
+     "record": "r1-100-7.json",
+     "output": "l"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1734,
+     "record": "r1-100-8.json",
+     "output": "l"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1258,
+     "record": "r1-100-9.json",
+     "output": "l"
+    }
+   ],
+   "points": 2,
+   "meetings": 3,
+   "hits": 7,
+   "tier": "Acceptable",
+   "late": 2,
+   "p95": 3707
   },
   {
    "league": "Frontier API",
@@ -3801,12 +4447,84 @@
     "gpt-4o-mini-transcribe",
     "claude-sonnet-5-5"
    ],
-   "trials": [],
+   "trials": [
+    {
+     "case": 0,
+     "ok": false,
+     "ms": 3906,
+     "record": "r1-68-0.json",
+     "output": "l"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 2481,
+     "record": "r1-68-1.json",
+     "output": "l"
+    },
+    {
+     "case": 2,
+     "ok": false,
+     "ms": 2648,
+     "record": "r1-68-2.json",
+     "output": "l"
+    },
+    {
+     "case": 3,
+     "ok": false,
+     "ms": 3468,
+     "record": "r1-68-3.json",
+     "output": "l"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 2265,
+     "record": "r1-68-4.json",
+     "output": "l"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 2080,
+     "record": "r1-68-5.json",
+     "output": "l"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1418,
+     "record": "r1-68-6.json",
+     "output": "l"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 2108,
+     "record": "r1-68-7.json",
+     "output": "l"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1528,
+     "record": "r1-68-8.json",
+     "output": "l"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1447,
+     "record": "r1-68-9.json",
+     "output": "l"
+    }
+   ],
    "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-4o-mini-transcribe"
-   ]
+   "meetings": 3,
+   "hits": 7,
+   "tier": "Acceptable",
+   "late": 2,
+   "p95": 3906
   },
   {
    "league": "Frontier API",
@@ -3878,12 +4596,84 @@
     "gpt-5.5",
     "claude-sonnet-5-5"
    ],
-   "trials": [],
+   "trials": [
+    {
+     "case": 0,
+     "ok": false,
+     "ms": 1667,
+     "record": "r3-99-0.json",
+     "output": "l"
+    },
+    {
+     "case": 1,
+     "ok": false,
+     "ms": 2094,
+     "record": "r3-99-1.json",
+     "output": "l"
+    },
+    {
+     "case": 2,
+     "ok": false,
+     "ms": 1621,
+     "record": "r3-99-2.json",
+     "output": "l"
+    },
+    {
+     "case": 3,
+     "ok": false,
+     "ms": 2035,
+     "record": "r3-99-3.json",
+     "output": "l"
+    },
+    {
+     "case": 4,
+     "ok": false,
+     "ms": 1690,
+     "record": "r3-99-4.json",
+     "output": "l"
+    },
+    {
+     "case": 5,
+     "ok": false,
+     "ms": 1826,
+     "record": "r3-99-5.json",
+     "output": "l"
+    },
+    {
+     "case": 6,
+     "ok": false,
+     "ms": 2270,
+     "record": "r3-99-6.json",
+     "output": "l"
+    },
+    {
+     "case": 7,
+     "ok": false,
+     "ms": 2486,
+     "record": "r3-99-7.json",
+     "output": "l"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 2192,
+     "record": "r3-99-8.json",
+     "output": "l"
+    },
+    {
+     "case": 9,
+     "ok": false,
+     "ms": 2005,
+     "record": "r3-99-9.json",
+     "output": "l"
+    }
+   ],
    "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.5"
-   ]
+   "meetings": 3,
+   "hits": 0,
+   "tier": "Bad",
+   "late": 0,
+   "p95": 2486
   },
   {
    "league": "Frontier API",
@@ -3893,12 +4683,84 @@
     "gpt-5.4",
     "claude-sonnet-5-5"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.4"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": false,
+     "ms": 1681,
+     "record": "r3-98-0.json",
+     "output": "l"
+    },
+    {
+     "case": 1,
+     "ok": false,
+     "ms": 2183,
+     "record": "r3-98-1.json",
+     "output": "l"
+    },
+    {
+     "case": 2,
+     "ok": false,
+     "ms": 1514,
+     "record": "r3-98-2.json",
+     "output": "l"
+    },
+    {
+     "case": 3,
+     "ok": false,
+     "ms": 2091,
+     "record": "r3-98-3.json",
+     "output": "l"
+    },
+    {
+     "case": 4,
+     "ok": false,
+     "ms": 1509,
+     "record": "r3-98-4.json",
+     "output": "l"
+    },
+    {
+     "case": 5,
+     "ok": false,
+     "ms": 1985,
+     "record": "r3-98-5.json",
+     "output": "l"
+    },
+    {
+     "case": 6,
+     "ok": false,
+     "ms": 2291,
+     "record": "r3-98-6.json",
+     "output": "l"
+    },
+    {
+     "case": 7,
+     "ok": false,
+     "ms": 2325,
+     "record": "r3-98-7.json",
+     "output": "l"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 2246,
+     "record": "r3-98-8.json",
+     "output": "l"
+    },
+    {
+     "case": 9,
+     "ok": false,
+     "ms": 1925,
+     "record": "r3-98-9.json",
+     "output": "l"
+    }
+   ],
+   "points": 2,
+   "meetings": 3,
+   "hits": 0,
+   "tier": "Bad",
+   "late": 0,
+   "p95": 2325
   },
   {
    "league": "Frontier API",
@@ -3908,12 +4770,84 @@
     "gpt-5.5",
     "claude-opus-5-5"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.5"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": false,
+     "ms": 1828,
+     "record": "r3-99-0.json",
+     "output": "L"
+    },
+    {
+     "case": 1,
+     "ok": false,
+     "ms": 1925,
+     "record": "r3-99-1.json",
+     "output": "L"
+    },
+    {
+     "case": 2,
+     "ok": false,
+     "ms": 1702,
+     "record": "r3-99-2.json",
+     "output": "L"
+    },
+    {
+     "case": 3,
+     "ok": false,
+     "ms": 1736,
+     "record": "r3-99-3.json",
+     "output": "L"
+    },
+    {
+     "case": 4,
+     "ok": false,
+     "ms": 1851,
+     "record": "r3-99-4.json",
+     "output": "L"
+    },
+    {
+     "case": 5,
+     "ok": false,
+     "ms": 1860,
+     "record": "r3-99-5.json",
+     "output": "L"
+    },
+    {
+     "case": 6,
+     "ok": false,
+     "ms": 1739,
+     "record": "r3-99-6.json",
+     "output": "L"
+    },
+    {
+     "case": 7,
+     "ok": false,
+     "ms": 1738,
+     "record": "r3-99-7.json",
+     "output": "L"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1471,
+     "record": "r3-99-8.json",
+     "output": "L"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 2013,
+     "record": "r3-99-9.json",
+     "output": "L"
+    }
+   ],
+   "points": 6,
+   "meetings": 3,
+   "hits": 2,
+   "tier": "Bad",
+   "late": 2,
+   "p95": 2013
   },
   {
    "league": "Frontier API",
@@ -3923,12 +4857,84 @@
     "gpt-5.4",
     "claude-opus-5-5"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.4"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": false,
+     "ms": 1937,
+     "record": "r3-98-0.json",
+     "output": "L"
+    },
+    {
+     "case": 1,
+     "ok": false,
+     "ms": 1866,
+     "record": "r3-98-1.json",
+     "output": "L"
+    },
+    {
+     "case": 2,
+     "ok": false,
+     "ms": 1646,
+     "record": "r3-98-2.json",
+     "output": "L"
+    },
+    {
+     "case": 3,
+     "ok": false,
+     "ms": 1837,
+     "record": "r3-98-3.json",
+     "output": "L"
+    },
+    {
+     "case": 4,
+     "ok": false,
+     "ms": 1509,
+     "record": "r3-98-4.json",
+     "output": "L"
+    },
+    {
+     "case": 5,
+     "ok": false,
+     "ms": 1883,
+     "record": "r3-98-5.json",
+     "output": "L"
+    },
+    {
+     "case": 6,
+     "ok": false,
+     "ms": 1724,
+     "record": "r3-98-6.json",
+     "output": "L"
+    },
+    {
+     "case": 7,
+     "ok": false,
+     "ms": 1653,
+     "record": "r3-98-7.json",
+     "output": "L"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1673,
+     "record": "r3-98-8.json",
+     "output": "L"
+    },
+    {
+     "case": 9,
+     "ok": false,
+     "ms": 2339,
+     "record": "r3-98-9.json",
+     "output": "L"
+    }
+   ],
+   "points": 4,
+   "meetings": 3,
+   "hits": 1,
+   "tier": "Bad",
+   "late": 1,
+   "p95": 2339
   },
   {
    "league": "Frontier API",
@@ -3938,12 +4944,84 @@
     "claude-sonnet-5-5",
     "gpt-5.4"
    ],
-   "trials": [],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 2354,
+     "record": "r4-108-0.json",
+     "output": "b"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 2230,
+     "record": "r4-108-1.json",
+     "output": "b"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1778,
+     "record": "r4-108-2.json",
+     "output": "b"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 2773,
+     "record": "r4-108-3.json",
+     "output": "b"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 2870,
+     "record": "r4-108-4.json",
+     "output": "b"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 2294,
+     "record": "r4-108-5.json",
+     "output": "b"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 2383,
+     "record": "r4-108-6.json",
+     "output": "b"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 2149,
+     "record": "r4-108-7.json",
+     "output": "b"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1449,
+     "record": "r4-108-8.json",
+     "output": "b"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1590,
+     "record": "r4-108-9.json",
+     "output": "b"
+    }
+   ],
    "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.4"
-   ]
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 2870
   },
   {
    "league": "Frontier API",
@@ -3953,12 +5031,84 @@
     "claude-opus-5-5",
     "gpt-5.4"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.4"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1778,
+     "record": "r4-76-0.json",
+     "output": "b"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 2453,
+     "record": "r4-76-1.json",
+     "output": "b"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1783,
+     "record": "r4-76-2.json",
+     "output": "b"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1802,
+     "record": "r4-76-3.json",
+     "output": "b"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1973,
+     "record": "r4-76-4.json",
+     "output": "b"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1926,
+     "record": "r4-76-5.json",
+     "output": "b"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 2151,
+     "record": "r4-76-6.json",
+     "output": "b"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1912,
+     "record": "r4-76-7.json",
+     "output": "b"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1436,
+     "record": "r4-76-8.json",
+     "output": "b"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1897,
+     "record": "r4-76-9.json",
+     "output": "b"
+    }
+   ],
+   "points": 4,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 2453
   },
   {
    "league": "Frontier API",
@@ -3968,12 +5118,84 @@
     "claude-sonnet-5-5",
     "gpt-5.4-mini"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.4-mini"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 2404,
+     "record": "r4-108-0.json",
+     "output": "a"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 2188,
+     "record": "r4-108-1.json",
+     "output": "a"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 2058,
+     "record": "r4-108-2.json",
+     "output": "a"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 2240,
+     "record": "r4-108-3.json",
+     "output": "a"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 2336,
+     "record": "r4-108-4.json",
+     "output": "a"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 2126,
+     "record": "r4-108-5.json",
+     "output": "a"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 2446,
+     "record": "r4-108-6.json",
+     "output": "a"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 2081,
+     "record": "r4-108-7.json",
+     "output": "a"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1390,
+     "record": "r4-108-8.json",
+     "output": "a"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1386,
+     "record": "r4-108-9.json",
+     "output": "a"
+    }
+   ],
+   "points": 6,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 2446
   },
   {
    "league": "Frontier API",
@@ -3983,12 +5205,84 @@
     "claude-opus-5-5",
     "gpt-5.4-mini"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.4-mini"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1751,
+     "record": "r4-76-0.json",
+     "output": "a"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 2644,
+     "record": "r4-76-1.json",
+     "output": "a"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1632,
+     "record": "r4-76-2.json",
+     "output": "a"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1634,
+     "record": "r4-76-3.json",
+     "output": "a"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1961,
+     "record": "r4-76-4.json",
+     "output": "a"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1889,
+     "record": "r4-76-5.json",
+     "output": "a"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 2277,
+     "record": "r4-76-6.json",
+     "output": "a"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1730,
+     "record": "r4-76-7.json",
+     "output": "a"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1416,
+     "record": "r4-76-8.json",
+     "output": "a"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1742,
+     "record": "r4-76-9.json",
+     "output": "a"
+    }
+   ],
+   "points": 2,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 2644
   },
   {
    "league": "Frontier API",
@@ -3998,12 +5292,84 @@
     "claude-sonnet-5-5",
     "gpt-image-2"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-image-2"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 7910,
+     "record": "r5-108-0.json",
+     "output": "h"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 8798,
+     "record": "r5-108-1.json",
+     "output": "h"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 8738,
+     "record": "r5-108-2.json",
+     "output": "h"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 8153,
+     "record": "r5-108-3.json",
+     "output": "h"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 8907,
+     "record": "r5-108-4.json",
+     "output": "h"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 10442,
+     "record": "r5-108-5.json",
+     "output": "h"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 9504,
+     "record": "r5-108-6.json",
+     "output": "h"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 7573,
+     "record": "r5-108-7.json",
+     "output": "h"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 8830,
+     "record": "r5-108-8.json",
+     "output": "h"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 8482,
+     "record": "r5-108-9.json",
+     "output": "h"
+    }
+   ],
+   "points": 4,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 10442
   },
   {
    "league": "Frontier API",
@@ -4013,13 +5379,84 @@
     "gpt-5.5",
     "gpt-image-2"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.5",
-    "gpt-image-2"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 8789,
+     "record": "r5-99-0.json",
+     "output": "h"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 7606,
+     "record": "r5-99-1.json",
+     "output": "h"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 6760,
+     "record": "r5-99-2.json",
+     "output": "h"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 7780,
+     "record": "r5-99-3.json",
+     "output": "h"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 7401,
+     "record": "r5-99-4.json",
+     "output": "h"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 7264,
+     "record": "r5-99-5.json",
+     "output": "h"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 8092,
+     "record": "r5-99-6.json",
+     "output": "h"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 7326,
+     "record": "r5-99-7.json",
+     "output": "h"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 9836,
+     "record": "r5-99-8.json",
+     "output": "h"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 7854,
+     "record": "r5-99-9.json",
+     "output": "h"
+    }
+   ],
+   "points": 6,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 9836
   },
   {
    "league": "Frontier API",
@@ -4101,8 +5538,8 @@
      "output": "g"
     }
    ],
-   "points": 0,
-   "meetings": 0,
+   "points": 2,
+   "meetings": 3,
    "hits": 10,
    "tier": "Best",
    "late": 2,
@@ -4116,12 +5553,84 @@
     "gpt-5.5",
     "gemini-3.1-flash-image"
    ],
-   "trials": [],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 11696,
+     "record": "r5-99-0.json",
+     "output": "g"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 7787,
+     "record": "r5-99-1.json",
+     "output": "g"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 10130,
+     "record": "r5-99-2.json",
+     "output": "g"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 6740,
+     "record": "r5-99-3.json",
+     "output": "g"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 7026,
+     "record": "r5-99-4.json",
+     "output": "g"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 8007,
+     "record": "r5-99-5.json",
+     "output": "g"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 10618,
+     "record": "r5-99-6.json",
+     "output": "g"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 8828,
+     "record": "r5-99-7.json",
+     "output": "g"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 7199,
+     "record": "r5-99-8.json",
+     "output": "g"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 7597,
+     "record": "r5-99-9.json",
+     "output": "g"
+    }
+   ],
    "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.5"
-   ]
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 11696
   },
   {
    "league": "Frontier API",
@@ -4131,12 +5640,84 @@
     "gpt-5.4-mini",
     "claude-sonnet-5-5"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.4-mini"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": false,
+     "ms": 1852,
+     "record": "r6-97-0.json",
+     "output": "l"
+    },
+    {
+     "case": 1,
+     "ok": false,
+     "ms": 1460,
+     "record": "r6-97-1.json",
+     "output": "l"
+    },
+    {
+     "case": 2,
+     "ok": false,
+     "ms": 1676,
+     "record": "r6-97-2.json",
+     "output": "l"
+    },
+    {
+     "case": 3,
+     "ok": false,
+     "ms": 1914,
+     "record": "r6-97-3.json",
+     "output": "l"
+    },
+    {
+     "case": 4,
+     "ok": false,
+     "ms": 2093,
+     "record": "r6-97-4.json",
+     "output": "l"
+    },
+    {
+     "case": 5,
+     "ok": false,
+     "ms": 1524,
+     "record": "r6-97-5.json",
+     "output": "l"
+    },
+    {
+     "case": 6,
+     "ok": false,
+     "ms": 1950,
+     "record": "r6-97-6.json",
+     "output": "l"
+    },
+    {
+     "case": 7,
+     "ok": false,
+     "ms": 1574,
+     "record": "r6-97-7.json",
+     "output": "l"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 1725,
+     "record": "r6-97-8.json",
+     "output": "l"
+    },
+    {
+     "case": 9,
+     "ok": false,
+     "ms": 2097,
+     "record": "r6-97-9.json",
+     "output": "l"
+    }
+   ],
+   "points": 2,
+   "meetings": 3,
+   "hits": 0,
+   "tier": "Bad",
+   "late": 0,
+   "p95": 2097
   },
   {
    "league": "Frontier API",
@@ -4146,12 +5727,84 @@
     "gpt-5.4",
     "claude-sonnet-5-5"
    ],
-   "trials": [],
+   "trials": [
+    {
+     "case": 0,
+     "ok": false,
+     "ms": 1854,
+     "record": "r6-98-0.json",
+     "output": "l"
+    },
+    {
+     "case": 1,
+     "ok": false,
+     "ms": 1969,
+     "record": "r6-98-1.json",
+     "output": "l"
+    },
+    {
+     "case": 2,
+     "ok": false,
+     "ms": 1806,
+     "record": "r6-98-2.json",
+     "output": "l"
+    },
+    {
+     "case": 3,
+     "ok": false,
+     "ms": 2259,
+     "record": "r6-98-3.json",
+     "output": "l"
+    },
+    {
+     "case": 4,
+     "ok": false,
+     "ms": 2035,
+     "record": "r6-98-4.json",
+     "output": "l"
+    },
+    {
+     "case": 5,
+     "ok": false,
+     "ms": 1723,
+     "record": "r6-98-5.json",
+     "output": "l"
+    },
+    {
+     "case": 6,
+     "ok": false,
+     "ms": 1979,
+     "record": "r6-98-6.json",
+     "output": "l"
+    },
+    {
+     "case": 7,
+     "ok": false,
+     "ms": 1878,
+     "record": "r6-98-7.json",
+     "output": "l"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 1892,
+     "record": "r6-98-8.json",
+     "output": "l"
+    },
+    {
+     "case": 9,
+     "ok": false,
+     "ms": 1695,
+     "record": "r6-98-9.json",
+     "output": "l"
+    }
+   ],
    "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.4"
-   ]
+   "meetings": 3,
+   "hits": 0,
+   "tier": "Bad",
+   "late": 0,
+   "p95": 2259
   },
   {
    "league": "Frontier API",
@@ -4161,12 +5814,84 @@
     "gpt-5.4-mini",
     "claude-opus-5-5"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.4-mini"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1495,
+     "record": "r6-97-0.json",
+     "output": "L"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 2360,
+     "record": "r6-97-1.json",
+     "output": "L"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1811,
+     "record": "r6-97-2.json",
+     "output": "L"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 2492,
+     "record": "r6-97-3.json",
+     "output": "L"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 2185,
+     "record": "r6-97-4.json",
+     "output": "L"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1884,
+     "record": "r6-97-5.json",
+     "output": "L"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 2695,
+     "record": "r6-97-6.json",
+     "output": "L"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1455,
+     "record": "r6-97-7.json",
+     "output": "L"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1408,
+     "record": "r6-97-8.json",
+     "output": "L"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 2221,
+     "record": "r6-97-9.json",
+     "output": "L"
+    }
+   ],
+   "points": 6,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 2695
   },
   {
    "league": "Frontier API",
@@ -4176,12 +5901,84 @@
     "gpt-5.4",
     "claude-opus-5-5"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.4"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1496,
+     "record": "r6-98-0.json",
+     "output": "L"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 2211,
+     "record": "r6-98-1.json",
+     "output": "L"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 2493,
+     "record": "r6-98-2.json",
+     "output": "L"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 2779,
+     "record": "r6-98-3.json",
+     "output": "L"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 2278,
+     "record": "r6-98-4.json",
+     "output": "L"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1749,
+     "record": "r6-98-5.json",
+     "output": "L"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 2585,
+     "record": "r6-98-6.json",
+     "output": "L"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1739,
+     "record": "r6-98-7.json",
+     "output": "L"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1482,
+     "record": "r6-98-8.json",
+     "output": "L"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1673,
+     "record": "r6-98-9.json",
+     "output": "L"
+    }
+   ],
+   "points": 4,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 2779
   },
   {
    "league": "Frontier API",
@@ -4191,44 +5988,258 @@
     "text-embedding-3-small",
     "gpt-5.4-mini"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1003,
+     "record": "r7-109-0.json",
+     "output": "a"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 893,
+     "record": "r7-109-1.json",
+     "output": "a"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1044,
+     "record": "r7-109-2.json",
+     "output": "a"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1343,
+     "record": "r7-109-3.json",
+     "output": "a"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 933,
+     "record": "r7-109-4.json",
+     "output": "a"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 900,
+     "record": "r7-109-5.json",
+     "output": "a"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 981,
+     "record": "r7-109-6.json",
+     "output": "a"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 926,
+     "record": "r7-109-7.json",
+     "output": "a"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1041,
+     "record": "r7-109-8.json",
+     "output": "a"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1191,
+     "record": "r7-109-9.json",
+     "output": "a"
+    }
+   ],
+   "points": 4,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 1343
+  },
+  {
+   "league": "Frontier API",
+   "role": "Memory",
+   "design": "B",
+   "models": [
+    "text-embedding-3-large",
+    "gpt-5.4-mini"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 907,
+     "record": "r7-77-0.json",
+     "output": "a"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1013,
+     "record": "r7-77-1.json",
+     "output": "a"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1061,
+     "record": "r7-77-2.json",
+     "output": "a"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1061,
+     "record": "r7-77-3.json",
+     "output": "a"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1088,
+     "record": "r7-77-4.json",
+     "output": "a"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 892,
+     "record": "r7-77-5.json",
+     "output": "a"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 968,
+     "record": "r7-77-6.json",
+     "output": "a"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1193,
+     "record": "r7-77-7.json",
+     "output": "a"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1068,
+     "record": "r7-77-8.json",
+     "output": "a"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1046,
+     "record": "r7-77-9.json",
+     "output": "a"
+    }
+   ],
+   "points": 6,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 1193
+  },
+  {
+   "league": "Frontier API",
+   "role": "Memory",
+   "design": "C",
+   "models": [
     "text-embedding-3-small",
-    "gpt-5.4-mini"
-   ]
-  },
-  {
-   "league": "Frontier API",
-   "role": "Memory",
-   "design": "B",
-   "models": [
-    "text-embedding-3-large",
-    "gpt-5.4-mini"
-   ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "text-embedding-3-large",
-    "gpt-5.4-mini"
-   ]
-  },
-  {
-   "league": "Frontier API",
-   "role": "Memory",
-   "design": "C",
-   "models": [
-    "text-embedding-3-small",
     "claude-sonnet-5-5"
    ],
-   "trials": [],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1933,
+     "record": "r7-109-0.json",
+     "output": "l"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 952,
+     "record": "r7-109-1.json",
+     "output": "l"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1146,
+     "record": "r7-109-2.json",
+     "output": "l"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1766,
+     "record": "r7-109-3.json",
+     "output": "l"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1105,
+     "record": "r7-109-4.json",
+     "output": "l"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1312,
+     "record": "r7-109-5.json",
+     "output": "l"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1528,
+     "record": "r7-109-6.json",
+     "output": "l"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 940,
+     "record": "r7-109-7.json",
+     "output": "l"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1236,
+     "record": "r7-109-8.json",
+     "output": "l"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1599,
+     "record": "r7-109-9.json",
+     "output": "l"
+    }
+   ],
    "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "text-embedding-3-small"
-   ]
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 1933
   },
   {
    "league": "Frontier API",
@@ -4238,12 +6249,84 @@
     "text-embedding-3-large",
     "claude-sonnet-5-5"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "text-embedding-3-large"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1403,
+     "record": "r7-77-0.json",
+     "output": "l"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1021,
+     "record": "r7-77-1.json",
+     "output": "l"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1109,
+     "record": "r7-77-2.json",
+     "output": "l"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1507,
+     "record": "r7-77-3.json",
+     "output": "l"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1137,
+     "record": "r7-77-4.json",
+     "output": "l"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1110,
+     "record": "r7-77-5.json",
+     "output": "l"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1446,
+     "record": "r7-77-6.json",
+     "output": "l"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1074,
+     "record": "r7-77-7.json",
+     "output": "l"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1407,
+     "record": "r7-77-8.json",
+     "output": "l"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1482,
+     "record": "r7-77-9.json",
+     "output": "l"
+    }
+   ],
+   "points": 2,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 1507
   },
   {
    "league": "Frontier API",
@@ -4253,12 +6336,84 @@
     "gpt-5.4-mini",
     "claude-sonnet-5-5"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.4-mini"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1615,
+     "record": "r8-97-0.json",
+     "output": "l"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1445,
+     "record": "r8-97-1.json",
+     "output": "l"
+    },
+    {
+     "case": 2,
+     "ok": false,
+     "ms": 1948,
+     "record": "r8-97-2.json",
+     "output": "l"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1577,
+     "record": "r8-97-3.json",
+     "output": "l"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1952,
+     "record": "r8-97-4.json",
+     "output": "l"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 2308,
+     "record": "r8-97-5.json",
+     "output": "l"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1802,
+     "record": "r8-97-6.json",
+     "output": "l"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1655,
+     "record": "r8-97-7.json",
+     "output": "l"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1534,
+     "record": "r8-97-8.json",
+     "output": "l"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1461,
+     "record": "r8-97-9.json",
+     "output": "l"
+    }
+   ],
+   "points": 2,
+   "meetings": 3,
+   "hits": 9,
+   "tier": "Better",
+   "late": 2,
+   "p95": 2308
   },
   {
    "league": "Frontier API",
@@ -4268,12 +6423,84 @@
     "gpt-5.4",
     "claude-sonnet-5-5"
    ],
-   "trials": [],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1758,
+     "record": "r8-98-0.json",
+     "output": "l"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1496,
+     "record": "r8-98-1.json",
+     "output": "l"
+    },
+    {
+     "case": 2,
+     "ok": false,
+     "ms": 2079,
+     "record": "r8-98-2.json",
+     "output": "l"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1756,
+     "record": "r8-98-3.json",
+     "output": "l"
+    },
+    {
+     "case": 4,
+     "ok": false,
+     "ms": 1680,
+     "record": "r8-98-4.json",
+     "output": "l"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1826,
+     "record": "r8-98-5.json",
+     "output": "l"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1788,
+     "record": "r8-98-6.json",
+     "output": "l"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1890,
+     "record": "r8-98-7.json",
+     "output": "l"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 1821,
+     "record": "r8-98-8.json",
+     "output": "l"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1384,
+     "record": "r8-98-9.json",
+     "output": "l"
+    }
+   ],
    "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.4"
-   ]
+   "meetings": 3,
+   "hits": 7,
+   "tier": "Acceptable",
+   "late": 1,
+   "p95": 2079
   },
   {
    "league": "Frontier API",
@@ -4283,12 +6510,84 @@
     "gpt-5.4-mini",
     "claude-opus-5-5"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.4-mini"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1612,
+     "record": "r8-97-0.json",
+     "output": "L"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1321,
+     "record": "r8-97-1.json",
+     "output": "L"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1657,
+     "record": "r8-97-2.json",
+     "output": "L"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1523,
+     "record": "r8-97-3.json",
+     "output": "L"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1671,
+     "record": "r8-97-4.json",
+     "output": "L"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1963,
+     "record": "r8-97-5.json",
+     "output": "L"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1537,
+     "record": "r8-97-6.json",
+     "output": "L"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1413,
+     "record": "r8-97-7.json",
+     "output": "L"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1729,
+     "record": "r8-97-8.json",
+     "output": "L"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 2055,
+     "record": "r8-97-9.json",
+     "output": "L"
+    }
+   ],
+   "points": 6,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 2055
   },
   {
    "league": "Frontier API",
@@ -4298,12 +6597,84 @@
     "gpt-5.4",
     "claude-opus-5-5"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.4"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": false,
+     "ms": 2050,
+     "record": "r8-98-0.json",
+     "output": "L"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1570,
+     "record": "r8-98-1.json",
+     "output": "L"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1787,
+     "record": "r8-98-2.json",
+     "output": "L"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1852,
+     "record": "r8-98-3.json",
+     "output": "L"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1520,
+     "record": "r8-98-4.json",
+     "output": "L"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1679,
+     "record": "r8-98-5.json",
+     "output": "L"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1374,
+     "record": "r8-98-6.json",
+     "output": "L"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1511,
+     "record": "r8-98-7.json",
+     "output": "L"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1704,
+     "record": "r8-98-8.json",
+     "output": "L"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1588,
+     "record": "r8-98-9.json",
+     "output": "L"
+    }
+   ],
+   "points": 4,
+   "meetings": 3,
+   "hits": 9,
+   "tier": "Better",
+   "late": 2,
+   "p95": 2050
   },
   {
    "league": "Frontier API",
@@ -4313,12 +6684,84 @@
     "gpt-5.4-mini",
     "claude-sonnet-5-5"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.4-mini"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1513,
+     "record": "r9-97-0.json",
+     "output": "l"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1284,
+     "record": "r9-97-1.json",
+     "output": "l"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1806,
+     "record": "r9-97-2.json",
+     "output": "l"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1186,
+     "record": "r9-97-3.json",
+     "output": "l"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1733,
+     "record": "r9-97-4.json",
+     "output": "l"
+    },
+    {
+     "case": 5,
+     "ok": false,
+     "ms": 1229,
+     "record": "r9-97-5.json",
+     "output": "l"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1510,
+     "record": "r9-97-6.json",
+     "output": "l"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1421,
+     "record": "r9-97-7.json",
+     "output": "l"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1407,
+     "record": "r9-97-8.json",
+     "output": "l"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1067,
+     "record": "r9-97-9.json",
+     "output": "l"
+    }
+   ],
+   "points": 2,
+   "meetings": 3,
+   "hits": 9,
+   "tier": "Better",
+   "late": 2,
+   "p95": 1806
   },
   {
    "league": "Frontier API",
@@ -4328,12 +6771,84 @@
     "gpt-5.4",
     "claude-sonnet-5-5"
    ],
-   "trials": [],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1599,
+     "record": "r9-98-0.json",
+     "output": "l"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1418,
+     "record": "r9-98-1.json",
+     "output": "l"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1665,
+     "record": "r9-98-2.json",
+     "output": "l"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1471,
+     "record": "r9-98-3.json",
+     "output": "l"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1584,
+     "record": "r9-98-4.json",
+     "output": "l"
+    },
+    {
+     "case": 5,
+     "ok": false,
+     "ms": 1618,
+     "record": "r9-98-5.json",
+     "output": "l"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1836,
+     "record": "r9-98-6.json",
+     "output": "l"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1359,
+     "record": "r9-98-7.json",
+     "output": "l"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1562,
+     "record": "r9-98-8.json",
+     "output": "l"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1705,
+     "record": "r9-98-9.json",
+     "output": "l"
+    }
+   ],
    "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.4"
-   ]
+   "meetings": 3,
+   "hits": 9,
+   "tier": "Better",
+   "late": 2,
+   "p95": 1836
   },
   {
    "league": "Frontier API",
@@ -4343,12 +6858,84 @@
     "gpt-5.4-mini",
     "claude-opus-5-5"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.4-mini"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1116,
+     "record": "r9-97-0.json",
+     "output": "L"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1131,
+     "record": "r9-97-1.json",
+     "output": "L"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1136,
+     "record": "r9-97-2.json",
+     "output": "L"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1028,
+     "record": "r9-97-3.json",
+     "output": "L"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1262,
+     "record": "r9-97-4.json",
+     "output": "L"
+    },
+    {
+     "case": 5,
+     "ok": false,
+     "ms": 1019,
+     "record": "r9-97-5.json",
+     "output": "L"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1125,
+     "record": "r9-97-6.json",
+     "output": "L"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 965,
+     "record": "r9-97-7.json",
+     "output": "L"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1184,
+     "record": "r9-97-8.json",
+     "output": "L"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1006,
+     "record": "r9-97-9.json",
+     "output": "L"
+    }
+   ],
+   "points": 6,
+   "meetings": 3,
+   "hits": 9,
+   "tier": "Better",
+   "late": 2,
+   "p95": 1262
   },
   {
    "league": "Frontier API",
@@ -4358,12 +6945,84 @@
     "gpt-5.4",
     "claude-opus-5-5"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.4"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1336,
+     "record": "r9-98-0.json",
+     "output": "L"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1446,
+     "record": "r9-98-1.json",
+     "output": "L"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1430,
+     "record": "r9-98-2.json",
+     "output": "L"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1159,
+     "record": "r9-98-3.json",
+     "output": "L"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1239,
+     "record": "r9-98-4.json",
+     "output": "L"
+    },
+    {
+     "case": 5,
+     "ok": false,
+     "ms": 1305,
+     "record": "r9-98-5.json",
+     "output": "L"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1183,
+     "record": "r9-98-6.json",
+     "output": "L"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1200,
+     "record": "r9-98-7.json",
+     "output": "L"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1338,
+     "record": "r9-98-8.json",
+     "output": "L"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1281,
+     "record": "r9-98-9.json",
+     "output": "L"
+    }
+   ],
+   "points": 4,
+   "meetings": 3,
+   "hits": 9,
+   "tier": "Better",
+   "late": 2,
+   "p95": 1446
   },
   {
    "league": "Frontier API",
@@ -4373,12 +7032,84 @@
     "gpt-5.4-mini",
     "claude-sonnet-5-5"
    ],
-   "trials": [],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 987,
+     "record": "r10-97-0.json",
+     "output": "l"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1246,
+     "record": "r10-97-1.json",
+     "output": "l"
+    },
+    {
+     "case": 2,
+     "ok": false,
+     "ms": 1238,
+     "record": "r10-97-2.json",
+     "output": "l"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1402,
+     "record": "r10-97-3.json",
+     "output": "l"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1003,
+     "record": "r10-97-4.json",
+     "output": "l"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1498,
+     "record": "r10-97-5.json",
+     "output": "l"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1667,
+     "record": "r10-97-6.json",
+     "output": "l"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1363,
+     "record": "r10-97-7.json",
+     "output": "l"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 1840,
+     "record": "r10-97-8.json",
+     "output": "l"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1311,
+     "record": "r10-97-9.json",
+     "output": "l"
+    }
+   ],
    "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.4-mini"
-   ]
+   "meetings": 3,
+   "hits": 8,
+   "tier": "Good",
+   "late": 1,
+   "p95": 1840
   },
   {
    "league": "Frontier API",
@@ -4388,12 +7119,84 @@
     "gpt-5.4",
     "claude-sonnet-5-5"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.4"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 2859,
+     "record": "r10-98-0.json",
+     "output": "l"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1277,
+     "record": "r10-98-1.json",
+     "output": "l"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 2010,
+     "record": "r10-98-2.json",
+     "output": "l"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1980,
+     "record": "r10-98-3.json",
+     "output": "l"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1727,
+     "record": "r10-98-4.json",
+     "output": "l"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1852,
+     "record": "r10-98-5.json",
+     "output": "l"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 2014,
+     "record": "r10-98-6.json",
+     "output": "l"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1629,
+     "record": "r10-98-7.json",
+     "output": "l"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 1691,
+     "record": "r10-98-8.json",
+     "output": "l"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1776,
+     "record": "r10-98-9.json",
+     "output": "l"
+    }
+   ],
+   "points": 2,
+   "meetings": 3,
+   "hits": 9,
+   "tier": "Better",
+   "late": 1,
+   "p95": 2859
   },
   {
    "league": "Frontier API",
@@ -4403,12 +7206,84 @@
     "gpt-5.4-mini",
     "claude-opus-5-5"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.4-mini"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1085,
+     "record": "r10-97-0.json",
+     "output": "L"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1608,
+     "record": "r10-97-1.json",
+     "output": "L"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1845,
+     "record": "r10-97-2.json",
+     "output": "L"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1233,
+     "record": "r10-97-3.json",
+     "output": "L"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1369,
+     "record": "r10-97-4.json",
+     "output": "L"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1374,
+     "record": "r10-97-5.json",
+     "output": "L"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1452,
+     "record": "r10-97-6.json",
+     "output": "L"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1400,
+     "record": "r10-97-7.json",
+     "output": "L"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 1882,
+     "record": "r10-97-8.json",
+     "output": "L"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1169,
+     "record": "r10-97-9.json",
+     "output": "L"
+    }
+   ],
+   "points": 6,
+   "meetings": 3,
+   "hits": 9,
+   "tier": "Better",
+   "late": 1,
+   "p95": 1882
   },
   {
    "league": "Frontier API",
@@ -4418,12 +7293,84 @@
     "gpt-5.4",
     "claude-opus-5-5"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.4"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1859,
+     "record": "r10-98-0.json",
+     "output": "L"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1595,
+     "record": "r10-98-1.json",
+     "output": "L"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1731,
+     "record": "r10-98-2.json",
+     "output": "L"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 2740,
+     "record": "r10-98-3.json",
+     "output": "L"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1649,
+     "record": "r10-98-4.json",
+     "output": "L"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1435,
+     "record": "r10-98-5.json",
+     "output": "L"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1541,
+     "record": "r10-98-6.json",
+     "output": "L"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1603,
+     "record": "r10-98-7.json",
+     "output": "L"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 2038,
+     "record": "r10-98-8.json",
+     "output": "L"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 2199,
+     "record": "r10-98-9.json",
+     "output": "L"
+    }
+   ],
+   "points": 4,
+   "meetings": 3,
+   "hits": 9,
+   "tier": "Better",
+   "late": 1,
+   "p95": 2740
   },
   {
    "league": "Hybrid",
@@ -4433,12 +7380,84 @@
     "Qwen/Qwen3-VL-8B-Instruct",
     "gpt-5.5"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.5"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 2277,
+     "record": "r0-118-0.json",
+     "output": "c"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 2222,
+     "record": "r0-118-1.json",
+     "output": "c"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 2423,
+     "record": "r0-118-2.json",
+     "output": "c"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 2405,
+     "record": "r0-118-3.json",
+     "output": "c"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 2990,
+     "record": "r0-118-4.json",
+     "output": "c"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 2085,
+     "record": "r0-118-5.json",
+     "output": "c"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 2216,
+     "record": "r0-118-6.json",
+     "output": "c"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1816,
+     "record": "r0-118-7.json",
+     "output": "c"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1995,
+     "record": "r0-118-8.json",
+     "output": "c"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1892,
+     "record": "r0-118-9.json",
+     "output": "c"
+    }
+   ],
+   "points": 4,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 2990
   },
   {
    "league": "Hybrid",
@@ -4448,12 +7467,84 @@
     "Qwen/Qwen3-VL-32B-Instruct",
     "gpt-5.5"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.5"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1789,
+     "record": "r0-86-0.json",
+     "output": "c"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1943,
+     "record": "r0-86-1.json",
+     "output": "c"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1717,
+     "record": "r0-86-2.json",
+     "output": "c"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1834,
+     "record": "r0-86-3.json",
+     "output": "c"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1566,
+     "record": "r0-86-4.json",
+     "output": "c"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1612,
+     "record": "r0-86-5.json",
+     "output": "c"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 2107,
+     "record": "r0-86-6.json",
+     "output": "c"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1843,
+     "record": "r0-86-7.json",
+     "output": "c"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 2352,
+     "record": "r0-86-8.json",
+     "output": "c"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1444,
+     "record": "r0-86-9.json",
+     "output": "c"
+    }
+   ],
+   "points": 6,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 2352
   },
   {
    "league": "Hybrid",
@@ -4536,7 +7627,7 @@
     }
    ],
    "points": 0,
-   "meetings": 1,
+   "meetings": 3,
    "hits": 0,
    "tier": "Bad",
    "late": 0,
@@ -4623,7 +7714,7 @@
     }
    ],
    "points": 2,
-   "meetings": 1,
+   "meetings": 3,
    "hits": 1,
    "tier": "Bad",
    "late": 0,
@@ -4637,12 +7728,84 @@
     "openai/whisper-large-v3-turbo",
     "gpt-5.4-mini"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.4-mini"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 12982,
+     "record": "r1-119-0.json",
+     "output": "a"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 2166,
+     "record": "r1-119-1.json",
+     "output": "a"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1800,
+     "record": "r1-119-2.json",
+     "output": "a"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 2449,
+     "record": "r1-119-3.json",
+     "output": "a"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1785,
+     "record": "r1-119-4.json",
+     "output": "a"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 2639,
+     "record": "r1-119-5.json",
+     "output": "a"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1786,
+     "record": "r1-119-6.json",
+     "output": "a"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 2922,
+     "record": "r1-119-7.json",
+     "output": "a"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 2743,
+     "record": "r1-119-8.json",
+     "output": "a"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 2037,
+     "record": "r1-119-9.json",
+     "output": "a"
+    }
+   ],
+   "points": 4,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 12982
   },
   {
    "league": "Hybrid",
@@ -4652,12 +7815,84 @@
     "openai/whisper-base.en",
     "gpt-5.4-mini"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.4-mini"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 6818,
+     "record": "r1-87-0.json",
+     "output": "a"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1711,
+     "record": "r1-87-1.json",
+     "output": "a"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1599,
+     "record": "r1-87-2.json",
+     "output": "a"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1317,
+     "record": "r1-87-3.json",
+     "output": "a"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1141,
+     "record": "r1-87-4.json",
+     "output": "a"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1316,
+     "record": "r1-87-5.json",
+     "output": "a"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1073,
+     "record": "r1-87-6.json",
+     "output": "a"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1043,
+     "record": "r1-87-7.json",
+     "output": "a"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1231,
+     "record": "r1-87-8.json",
+     "output": "a"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1286,
+     "record": "r1-87-9.json",
+     "output": "a"
+    }
+   ],
+   "points": 6,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 6818
   },
   {
    "league": "Hybrid",
@@ -4740,7 +7975,7 @@
     }
    ],
    "points": 0,
-   "meetings": 1,
+   "meetings": 3,
    "hits": 7,
    "tier": "Acceptable",
    "late": 2,
@@ -4827,7 +8062,7 @@
     }
    ],
    "points": 2,
-   "meetings": 1,
+   "meetings": 3,
    "hits": 7,
    "tier": "Acceptable",
    "late": 2,
@@ -4901,12 +8136,84 @@
     "Qwen/Qwen3-32B",
     "gpt-5.5"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.5"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 2334,
+     "record": "r3-81-0.json",
+     "output": "c"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1767,
+     "record": "r3-81-1.json",
+     "output": "c"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1670,
+     "record": "r3-81-2.json",
+     "output": "c"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1641,
+     "record": "r3-81-3.json",
+     "output": "c"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1803,
+     "record": "r3-81-4.json",
+     "output": "c"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1812,
+     "record": "r3-81-5.json",
+     "output": "c"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1823,
+     "record": "r3-81-6.json",
+     "output": "c"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1839,
+     "record": "r3-81-7.json",
+     "output": "c"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 2090,
+     "record": "r3-81-8.json",
+     "output": "c"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1851,
+     "record": "r3-81-9.json",
+     "output": "c"
+    }
+   ],
+   "points": 6,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 2334
   },
   {
    "league": "Hybrid",
@@ -4916,12 +8223,84 @@
     "Qwen/Qwen3-14B",
     "gpt-5.5"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.5"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 2169,
+     "record": "r3-114-0.json",
+     "output": "c"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1992,
+     "record": "r3-114-1.json",
+     "output": "c"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1955,
+     "record": "r3-114-2.json",
+     "output": "c"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1978,
+     "record": "r3-114-3.json",
+     "output": "c"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1978,
+     "record": "r3-114-4.json",
+     "output": "c"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 2036,
+     "record": "r3-114-5.json",
+     "output": "c"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 2710,
+     "record": "r3-114-6.json",
+     "output": "c"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1978,
+     "record": "r3-114-7.json",
+     "output": "c"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1946,
+     "record": "r3-114-8.json",
+     "output": "c"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1899,
+     "record": "r3-114-9.json",
+     "output": "c"
+    }
+   ],
+   "points": 4,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 2710
   },
   {
    "league": "Hybrid",
@@ -5004,7 +8383,7 @@
     }
    ],
    "points": 0,
-   "meetings": 1,
+   "meetings": 3,
    "hits": 0,
    "tier": "Bad",
    "late": 0,
@@ -5091,7 +8470,7 @@
     }
    ],
    "points": 2,
-   "meetings": 1,
+   "meetings": 3,
    "hits": 1,
    "tier": "Bad",
    "late": 0,
@@ -5105,12 +8484,84 @@
     "Qwen/Qwen3-32B",
     "gpt-5.4"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.4"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 2050,
+     "record": "r4-81-0.json",
+     "output": "b"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1362,
+     "record": "r4-81-1.json",
+     "output": "b"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1630,
+     "record": "r4-81-2.json",
+     "output": "b"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1457,
+     "record": "r4-81-3.json",
+     "output": "b"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1426,
+     "record": "r4-81-4.json",
+     "output": "b"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1516,
+     "record": "r4-81-5.json",
+     "output": "b"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1425,
+     "record": "r4-81-6.json",
+     "output": "b"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1793,
+     "record": "r4-81-7.json",
+     "output": "b"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1653,
+     "record": "r4-81-8.json",
+     "output": "b"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1545,
+     "record": "r4-81-9.json",
+     "output": "b"
+    }
+   ],
+   "points": 6,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 2050
   },
   {
    "league": "Hybrid",
@@ -5120,12 +8571,84 @@
     "Qwen/Qwen3-14B",
     "gpt-5.4"
    ],
-   "trials": [],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1403,
+     "record": "r4-114-0.json",
+     "output": "b"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 3740,
+     "record": "r4-114-1.json",
+     "output": "b"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 3116,
+     "record": "r4-114-2.json",
+     "output": "b"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1810,
+     "record": "r4-114-3.json",
+     "output": "b"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1353,
+     "record": "r4-114-4.json",
+     "output": "b"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1478,
+     "record": "r4-114-5.json",
+     "output": "b"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1483,
+     "record": "r4-114-6.json",
+     "output": "b"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1292,
+     "record": "r4-114-7.json",
+     "output": "b"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1348,
+     "record": "r4-114-8.json",
+     "output": "b"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1315,
+     "record": "r4-114-9.json",
+     "output": "b"
+    }
+   ],
    "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.4"
-   ]
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 3740
   },
   {
    "league": "Hybrid",
@@ -5135,12 +8658,84 @@
     "Qwen/Qwen3-32B",
     "gpt-5.4-mini"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.4-mini"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1196,
+     "record": "r4-81-0.json",
+     "output": "a"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1574,
+     "record": "r4-81-1.json",
+     "output": "a"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1352,
+     "record": "r4-81-2.json",
+     "output": "a"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1306,
+     "record": "r4-81-3.json",
+     "output": "a"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1211,
+     "record": "r4-81-4.json",
+     "output": "a"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1636,
+     "record": "r4-81-5.json",
+     "output": "a"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 2738,
+     "record": "r4-81-6.json",
+     "output": "a"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1320,
+     "record": "r4-81-7.json",
+     "output": "a"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1113,
+     "record": "r4-81-8.json",
+     "output": "a"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1267,
+     "record": "r4-81-9.json",
+     "output": "a"
+    }
+   ],
+   "points": 4,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 2738
   },
   {
    "league": "Hybrid",
@@ -5150,12 +8745,84 @@
     "Qwen/Qwen3-14B",
     "gpt-5.4-mini"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.4-mini"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1471,
+     "record": "r4-114-0.json",
+     "output": "a"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 3652,
+     "record": "r4-114-1.json",
+     "output": "a"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 3294,
+     "record": "r4-114-2.json",
+     "output": "a"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1738,
+     "record": "r4-114-3.json",
+     "output": "a"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1459,
+     "record": "r4-114-4.json",
+     "output": "a"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1673,
+     "record": "r4-114-5.json",
+     "output": "a"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1336,
+     "record": "r4-114-6.json",
+     "output": "a"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1251,
+     "record": "r4-114-7.json",
+     "output": "a"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1228,
+     "record": "r4-114-8.json",
+     "output": "a"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1170,
+     "record": "r4-114-9.json",
+     "output": "a"
+    }
+   ],
+   "points": 2,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 3652
   },
   {
    "league": "Hybrid",
@@ -5238,7 +8905,7 @@
     }
    ],
    "points": 2,
-   "meetings": 1,
+   "meetings": 3,
    "hits": 10,
    "tier": "Best",
    "late": 2,
@@ -5325,7 +8992,7 @@
     }
    ],
    "points": 0,
-   "meetings": 1,
+   "meetings": 3,
    "hits": 10,
    "tier": "Best",
    "late": 2,
@@ -5339,12 +9006,84 @@
     "Qwen/Qwen3-32B",
     "gpt-image-2"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-image-2"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 8120,
+     "record": "r5-81-0.json",
+     "output": "h"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 9197,
+     "record": "r5-81-1.json",
+     "output": "h"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 7460,
+     "record": "r5-81-2.json",
+     "output": "h"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 9300,
+     "record": "r5-81-3.json",
+     "output": "h"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 9925,
+     "record": "r5-81-4.json",
+     "output": "h"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 7473,
+     "record": "r5-81-5.json",
+     "output": "h"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 7251,
+     "record": "r5-81-6.json",
+     "output": "h"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 8200,
+     "record": "r5-81-7.json",
+     "output": "h"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 8637,
+     "record": "r5-81-8.json",
+     "output": "h"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 7478,
+     "record": "r5-81-9.json",
+     "output": "h"
+    }
+   ],
+   "points": 4,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 9925
   },
   {
    "league": "Hybrid",
@@ -5354,12 +9093,84 @@
     "Qwen/Qwen3-14B",
     "gpt-image-2"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-image-2"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 7429,
+     "record": "r5-114-0.json",
+     "output": "h"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 9877,
+     "record": "r5-114-1.json",
+     "output": "h"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 7603,
+     "record": "r5-114-2.json",
+     "output": "h"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 7784,
+     "record": "r5-114-3.json",
+     "output": "h"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 8739,
+     "record": "r5-114-4.json",
+     "output": "h"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 7970,
+     "record": "r5-114-5.json",
+     "output": "h"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 7891,
+     "record": "r5-114-6.json",
+     "output": "h"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 8693,
+     "record": "r5-114-7.json",
+     "output": "h"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 7971,
+     "record": "r5-114-8.json",
+     "output": "h"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 8930,
+     "record": "r5-114-9.json",
+     "output": "h"
+    }
+   ],
+   "points": 6,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 9877
   },
   {
    "league": "Hybrid",
@@ -5442,7 +9253,7 @@
     }
    ],
    "points": 2,
-   "meetings": 1,
+   "meetings": 3,
    "hits": 10,
    "tier": "Best",
    "late": 2,
@@ -5529,7 +9340,7 @@
     }
    ],
    "points": 0,
-   "meetings": 1,
+   "meetings": 3,
    "hits": 10,
    "tier": "Best",
    "late": 2,
@@ -5543,12 +9354,84 @@
     "Qwen/Qwen3-VL-32B-Instruct",
     "gpt-5.5"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.5"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1689,
+     "record": "r6-86-0.json",
+     "output": "c"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1544,
+     "record": "r6-86-1.json",
+     "output": "c"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1862,
+     "record": "r6-86-2.json",
+     "output": "c"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1672,
+     "record": "r6-86-3.json",
+     "output": "c"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1564,
+     "record": "r6-86-4.json",
+     "output": "c"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1755,
+     "record": "r6-86-5.json",
+     "output": "c"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1798,
+     "record": "r6-86-6.json",
+     "output": "c"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1557,
+     "record": "r6-86-7.json",
+     "output": "c"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1817,
+     "record": "r6-86-8.json",
+     "output": "c"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 2088,
+     "record": "r6-86-9.json",
+     "output": "c"
+    }
+   ],
+   "points": 6,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 2088
   },
   {
    "league": "Hybrid",
@@ -5558,12 +9441,84 @@
     "Qwen/Qwen3-VL-8B-Instruct",
     "gpt-5.5"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.5"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1894,
+     "record": "r6-118-0.json",
+     "output": "c"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1746,
+     "record": "r6-118-1.json",
+     "output": "c"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 2230,
+     "record": "r6-118-2.json",
+     "output": "c"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 2026,
+     "record": "r6-118-3.json",
+     "output": "c"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1866,
+     "record": "r6-118-4.json",
+     "output": "c"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1883,
+     "record": "r6-118-5.json",
+     "output": "c"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 2130,
+     "record": "r6-118-6.json",
+     "output": "c"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1876,
+     "record": "r6-118-7.json",
+     "output": "c"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1840,
+     "record": "r6-118-8.json",
+     "output": "c"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1818,
+     "record": "r6-118-9.json",
+     "output": "c"
+    }
+   ],
+   "points": 4,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 2230
   },
   {
    "league": "Hybrid",
@@ -5573,12 +9528,84 @@
     "Qwen/Qwen3-Embedding-0.6B",
     "gpt-5.4-mini"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.4-mini"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1104,
+     "record": "r7-101-0.json",
+     "output": "a"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1456,
+     "record": "r7-101-1.json",
+     "output": "a"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1504,
+     "record": "r7-101-2.json",
+     "output": "a"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1082,
+     "record": "r7-101-3.json",
+     "output": "a"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1086,
+     "record": "r7-101-4.json",
+     "output": "a"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 848,
+     "record": "r7-101-5.json",
+     "output": "a"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1121,
+     "record": "r7-101-6.json",
+     "output": "a"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 980,
+     "record": "r7-101-7.json",
+     "output": "a"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 1054,
+     "record": "r7-101-8.json",
+     "output": "a"
+    },
+    {
+     "case": 9,
+     "ok": false,
+     "ms": 1365,
+     "record": "r7-101-9.json",
+     "output": "a"
+    }
+   ],
+   "points": 6,
+   "meetings": 3,
+   "hits": 8,
+   "tier": "Good",
+   "late": 0,
+   "p95": 1504
   },
   {
    "league": "Hybrid",
@@ -5588,12 +9615,84 @@
     "Qwen/Qwen3-Embedding-4B",
     "gpt-5.4-mini"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.4-mini"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 2384,
+     "record": "r7-69-0.json",
+     "output": "a"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1636,
+     "record": "r7-69-1.json",
+     "output": "a"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 3655,
+     "record": "r7-69-2.json",
+     "output": "a"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 2009,
+     "record": "r7-69-3.json",
+     "output": "a"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1583,
+     "record": "r7-69-4.json",
+     "output": "a"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1299,
+     "record": "r7-69-5.json",
+     "output": "a"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 2395,
+     "record": "r7-69-6.json",
+     "output": "a"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1057,
+     "record": "r7-69-7.json",
+     "output": "a"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 2455,
+     "record": "r7-69-8.json",
+     "output": "a"
+    },
+    {
+     "case": 9,
+     "ok": false,
+     "ms": 1301,
+     "record": "r7-69-9.json",
+     "output": "a"
+    }
+   ],
+   "points": 2,
+   "meetings": 3,
+   "hits": 8,
+   "tier": "Good",
+   "late": 0,
+   "p95": 3655
   },
   {
    "league": "Hybrid",
@@ -5675,8 +9774,8 @@
      "output": "l"
     }
    ],
-   "points": 2,
-   "meetings": 1,
+   "points": 4,
+   "meetings": 3,
    "hits": 8,
    "tier": "Good",
    "late": 0,
@@ -5763,7 +9862,7 @@
     }
    ],
    "points": 0,
-   "meetings": 1,
+   "meetings": 3,
    "hits": 8,
    "tier": "Good",
    "late": 0,
@@ -5777,12 +9876,84 @@
     "Qwen/Qwen3-VL-8B-Instruct",
     "gpt-5.5"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.5"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1715,
+     "record": "r8-118-0.json",
+     "output": "c"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1549,
+     "record": "r8-118-1.json",
+     "output": "c"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1802,
+     "record": "r8-118-2.json",
+     "output": "c"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1694,
+     "record": "r8-118-3.json",
+     "output": "c"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1650,
+     "record": "r8-118-4.json",
+     "output": "c"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 2152,
+     "record": "r8-118-5.json",
+     "output": "c"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1676,
+     "record": "r8-118-6.json",
+     "output": "c"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1703,
+     "record": "r8-118-7.json",
+     "output": "c"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1514,
+     "record": "r8-118-8.json",
+     "output": "c"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1658,
+     "record": "r8-118-9.json",
+     "output": "c"
+    }
+   ],
+   "points": 6,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 2152
   },
   {
    "league": "Hybrid",
@@ -5792,12 +9963,84 @@
     "Qwen/Qwen3-VL-32B-Instruct",
     "gpt-5.5"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.5"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1448,
+     "record": "r8-86-0.json",
+     "output": "c"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1373,
+     "record": "r8-86-1.json",
+     "output": "c"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1646,
+     "record": "r8-86-2.json",
+     "output": "c"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1669,
+     "record": "r8-86-3.json",
+     "output": "c"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 1499,
+     "record": "r8-86-4.json",
+     "output": "c"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1672,
+     "record": "r8-86-5.json",
+     "output": "c"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 2425,
+     "record": "r8-86-6.json",
+     "output": "c"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1946,
+     "record": "r8-86-7.json",
+     "output": "c"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1785,
+     "record": "r8-86-8.json",
+     "output": "c"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1552,
+     "record": "r8-86-9.json",
+     "output": "c"
+    }
+   ],
+   "points": 4,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 2425
   },
   {
    "league": "Hybrid",
@@ -5880,7 +10123,7 @@
     }
    ],
    "points": 2,
-   "meetings": 1,
+   "meetings": 3,
    "hits": 9,
    "tier": "Better",
    "late": 2,
@@ -5967,7 +10210,7 @@
     }
    ],
    "points": 0,
-   "meetings": 1,
+   "meetings": 3,
    "hits": 9,
    "tier": "Better",
    "late": 2,
@@ -5981,12 +10224,84 @@
     "Qwen/Qwen3-8B",
     "gpt-5.5"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.5"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1357,
+     "record": "r9-113-0.json",
+     "output": "c"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 3664,
+     "record": "r9-113-1.json",
+     "output": "c"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 2239,
+     "record": "r9-113-2.json",
+     "output": "c"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 2320,
+     "record": "r9-113-3.json",
+     "output": "c"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 2952,
+     "record": "r9-113-4.json",
+     "output": "c"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 2566,
+     "record": "r9-113-5.json",
+     "output": "c"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1263,
+     "record": "r9-113-6.json",
+     "output": "c"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 2482,
+     "record": "r9-113-7.json",
+     "output": "c"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1568,
+     "record": "r9-113-8.json",
+     "output": "c"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1405,
+     "record": "r9-113-9.json",
+     "output": "c"
+    }
+   ],
+   "points": 2,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 3664
   },
   {
    "league": "Hybrid",
@@ -5996,12 +10311,84 @@
     "Qwen/Qwen3-14B",
     "gpt-5.5"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.5"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1324,
+     "record": "r9-114-0.json",
+     "output": "c"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 1388,
+     "record": "r9-114-1.json",
+     "output": "c"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1486,
+     "record": "r9-114-2.json",
+     "output": "c"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 3379,
+     "record": "r9-114-3.json",
+     "output": "c"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 2369,
+     "record": "r9-114-4.json",
+     "output": "c"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 2105,
+     "record": "r9-114-5.json",
+     "output": "c"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 1405,
+     "record": "r9-114-6.json",
+     "output": "c"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1402,
+     "record": "r9-114-7.json",
+     "output": "c"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 1648,
+     "record": "r9-114-8.json",
+     "output": "c"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 1244,
+     "record": "r9-114-9.json",
+     "output": "c"
+    }
+   ],
+   "points": 6,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": 3379
   },
   {
    "league": "Hybrid",
@@ -6083,8 +10470,8 @@
      "output": "l"
     }
    ],
-   "points": 2,
-   "meetings": 1,
+   "points": 4,
+   "meetings": 3,
    "hits": 10,
    "tier": "Best",
    "late": 2,
@@ -6171,7 +10558,7 @@
     }
    ],
    "points": 0,
-   "meetings": 1,
+   "meetings": 3,
    "hits": 10,
    "tier": "Best",
    "late": 2,
@@ -6185,12 +10572,84 @@
     "Qwen/Qwen3-8B",
     "gpt-5.5"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.5"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 3202,
+     "record": "r10-113-0.json",
+     "output": "c"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 2407,
+     "record": "r10-113-1.json",
+     "output": "c"
+    },
+    {
+     "case": 2,
+     "ok": false,
+     "ms": 2366,
+     "record": "r10-113-2.json",
+     "output": "c"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 2740,
+     "record": "r10-113-3.json",
+     "output": "c"
+    },
+    {
+     "case": 4,
+     "ok": false,
+     "ms": 2411,
+     "record": "r10-113-4.json",
+     "output": "c"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 2319,
+     "record": "r10-113-5.json",
+     "output": "c"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 2376,
+     "record": "r10-113-6.json",
+     "output": "c"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 2396,
+     "record": "r10-113-7.json",
+     "output": "c"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 2179,
+     "record": "r10-113-8.json",
+     "output": "c"
+    },
+    {
+     "case": 9,
+     "ok": false,
+     "ms": 2203,
+     "record": "r10-113-9.json",
+     "output": "c"
+    }
+   ],
+   "points": 2,
+   "meetings": 3,
+   "hits": 6,
+   "tier": "Acceptable",
+   "late": 0,
+   "p95": 3202
   },
   {
    "league": "Hybrid",
@@ -6200,12 +10659,84 @@
     "Qwen/Qwen3-14B",
     "gpt-5.5"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.5"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 1899,
+     "record": "r10-114-0.json",
+     "output": "c"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 2040,
+     "record": "r10-114-1.json",
+     "output": "c"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 1937,
+     "record": "r10-114-2.json",
+     "output": "c"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 1830,
+     "record": "r10-114-3.json",
+     "output": "c"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 2254,
+     "record": "r10-114-4.json",
+     "output": "c"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 1957,
+     "record": "r10-114-5.json",
+     "output": "c"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 2034,
+     "record": "r10-114-6.json",
+     "output": "c"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 1895,
+     "record": "r10-114-7.json",
+     "output": "c"
+    },
+    {
+     "case": 8,
+     "ok": false,
+     "ms": 1826,
+     "record": "r10-114-8.json",
+     "output": "c"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 2054,
+     "record": "r10-114-9.json",
+     "output": "c"
+    }
+   ],
+   "points": 6,
+   "meetings": 3,
+   "hits": 9,
+   "tier": "Better",
+   "late": 1,
+   "p95": 2254
   },
   {
    "league": "Hybrid",
@@ -6288,7 +10819,7 @@
     }
    ],
    "points": 0,
-   "meetings": 1,
+   "meetings": 3,
    "hits": 3,
    "tier": "Bad",
    "late": 0,
@@ -6374,8 +10905,8 @@
      "output": "l"
     }
    ],
-   "points": 2,
-   "meetings": 1,
+   "points": 4,
+   "meetings": 3,
    "hits": 7,
    "tier": "Acceptable",
    "late": 0,
@@ -6573,31 +11104,31 @@
    "league": "Open Weight",
    "role": "Generative creation",
    "pair": "AC",
-   "result": null
+   "result": "A"
   },
   {
    "league": "Open Weight",
    "role": "Generative creation",
    "pair": "AD",
-   "result": null
+   "result": "A"
   },
   {
    "league": "Open Weight",
    "role": "Generative creation",
    "pair": "BC",
-   "result": null
+   "result": "B"
   },
   {
    "league": "Open Weight",
    "role": "Generative creation",
    "pair": "BD",
-   "result": null
+   "result": "B"
   },
   {
    "league": "Open Weight",
    "role": "Generative creation",
    "pair": "CD",
-   "result": null
+   "result": "C"
   },
   {
    "league": "Open Weight",
@@ -6783,73 +11314,73 @@
    "league": "Frontier API",
    "role": "Vision",
    "pair": "AB",
-   "result": null
+   "result": "B"
   },
   {
    "league": "Frontier API",
    "role": "Vision",
    "pair": "AC",
-   "result": null
+   "result": "A"
   },
   {
    "league": "Frontier API",
    "role": "Vision",
    "pair": "AD",
-   "result": null
+   "result": "A"
   },
   {
    "league": "Frontier API",
    "role": "Vision",
    "pair": "BC",
-   "result": null
+   "result": "B"
   },
   {
    "league": "Frontier API",
    "role": "Vision",
    "pair": "BD",
-   "result": null
+   "result": "B"
   },
   {
    "league": "Frontier API",
    "role": "Vision",
    "pair": "CD",
-   "result": null
+   "result": "D"
   },
   {
    "league": "Frontier API",
    "role": "Audio",
    "pair": "AB",
-   "result": null
+   "result": "B"
   },
   {
    "league": "Frontier API",
    "role": "Audio",
    "pair": "AC",
-   "result": null
+   "result": "A"
   },
   {
    "league": "Frontier API",
    "role": "Audio",
    "pair": "AD",
-   "result": null
+   "result": "A"
   },
   {
    "league": "Frontier API",
    "role": "Audio",
    "pair": "BC",
-   "result": null
+   "result": "B"
   },
   {
    "league": "Frontier API",
    "role": "Audio",
    "pair": "BD",
-   "result": null
+   "result": "B"
   },
   {
    "league": "Frontier API",
    "role": "Audio",
    "pair": "CD",
-   "result": null
+   "result": "C"
   },
   {
    "league": "Frontier API",
@@ -6891,319 +11422,319 @@
    "league": "Frontier API",
    "role": "Reasoning",
    "pair": "AB",
-   "result": null
+   "result": "B"
   },
   {
    "league": "Frontier API",
    "role": "Reasoning",
    "pair": "AC",
-   "result": null
+   "result": "C"
   },
   {
    "league": "Frontier API",
    "role": "Reasoning",
    "pair": "AD",
-   "result": null
+   "result": "D"
   },
   {
    "league": "Frontier API",
    "role": "Reasoning",
    "pair": "BC",
-   "result": null
+   "result": "C"
   },
   {
    "league": "Frontier API",
    "role": "Reasoning",
    "pair": "BD",
-   "result": null
+   "result": "D"
   },
   {
    "league": "Frontier API",
    "role": "Reasoning",
    "pair": "CD",
-   "result": null
+   "result": "C"
   },
   {
    "league": "Frontier API",
    "role": "Computer use",
    "pair": "AB",
-   "result": null
+   "result": "B"
   },
   {
    "league": "Frontier API",
    "role": "Computer use",
    "pair": "AC",
-   "result": null
+   "result": "C"
   },
   {
    "league": "Frontier API",
    "role": "Computer use",
    "pair": "AD",
-   "result": null
+   "result": "D"
   },
   {
    "league": "Frontier API",
    "role": "Computer use",
    "pair": "BC",
-   "result": null
+   "result": "C"
   },
   {
    "league": "Frontier API",
    "role": "Computer use",
    "pair": "BD",
-   "result": null
+   "result": "B"
   },
   {
    "league": "Frontier API",
    "role": "Computer use",
    "pair": "CD",
-   "result": null
+   "result": "C"
   },
   {
    "league": "Frontier API",
    "role": "Generative creation",
    "pair": "AB",
-   "result": null
+   "result": "B"
   },
   {
    "league": "Frontier API",
    "role": "Generative creation",
    "pair": "AC",
-   "result": null
+   "result": "A"
   },
   {
    "league": "Frontier API",
    "role": "Generative creation",
    "pair": "AD",
-   "result": null
+   "result": "A"
   },
   {
    "league": "Frontier API",
    "role": "Generative creation",
    "pair": "BC",
-   "result": null
+   "result": "B"
   },
   {
    "league": "Frontier API",
    "role": "Generative creation",
    "pair": "BD",
-   "result": null
+   "result": "B"
   },
   {
    "league": "Frontier API",
    "role": "Generative creation",
    "pair": "CD",
-   "result": null
+   "result": "C"
   },
   {
    "league": "Frontier API",
    "role": "Science",
    "pair": "AB",
-   "result": null
+   "result": "A"
   },
   {
    "league": "Frontier API",
    "role": "Science",
    "pair": "AC",
-   "result": null
+   "result": "C"
   },
   {
    "league": "Frontier API",
    "role": "Science",
    "pair": "AD",
-   "result": null
+   "result": "D"
   },
   {
    "league": "Frontier API",
    "role": "Science",
    "pair": "BC",
-   "result": null
+   "result": "C"
   },
   {
    "league": "Frontier API",
    "role": "Science",
    "pair": "BD",
-   "result": null
+   "result": "D"
   },
   {
    "league": "Frontier API",
    "role": "Science",
    "pair": "CD",
-   "result": null
+   "result": "C"
   },
   {
    "league": "Frontier API",
    "role": "Memory",
    "pair": "AB",
-   "result": null
+   "result": "B"
   },
   {
    "league": "Frontier API",
    "role": "Memory",
    "pair": "AC",
-   "result": null
+   "result": "A"
   },
   {
    "league": "Frontier API",
    "role": "Memory",
    "pair": "AD",
-   "result": null
+   "result": "A"
   },
   {
    "league": "Frontier API",
    "role": "Memory",
    "pair": "BC",
-   "result": null
+   "result": "B"
   },
   {
    "league": "Frontier API",
    "role": "Memory",
    "pair": "BD",
-   "result": null
+   "result": "B"
   },
   {
    "league": "Frontier API",
    "role": "Memory",
    "pair": "CD",
-   "result": null
+   "result": "D"
   },
   {
    "league": "Frontier API",
    "role": "Verification",
    "pair": "AB",
-   "result": null
+   "result": "A"
   },
   {
    "league": "Frontier API",
    "role": "Verification",
    "pair": "AC",
-   "result": null
+   "result": "C"
   },
   {
    "league": "Frontier API",
    "role": "Verification",
    "pair": "AD",
-   "result": null
+   "result": "D"
   },
   {
    "league": "Frontier API",
    "role": "Verification",
    "pair": "BC",
-   "result": null
+   "result": "C"
   },
   {
    "league": "Frontier API",
    "role": "Verification",
    "pair": "BD",
-   "result": null
+   "result": "D"
   },
   {
    "league": "Frontier API",
    "role": "Verification",
    "pair": "CD",
-   "result": null
+   "result": "C"
   },
   {
    "league": "Frontier API",
    "role": "Recovery",
    "pair": "AB",
-   "result": null
+   "result": "A"
   },
   {
    "league": "Frontier API",
    "role": "Recovery",
    "pair": "AC",
-   "result": null
+   "result": "C"
   },
   {
    "league": "Frontier API",
    "role": "Recovery",
    "pair": "AD",
-   "result": null
+   "result": "D"
   },
   {
    "league": "Frontier API",
    "role": "Recovery",
    "pair": "BC",
-   "result": null
+   "result": "C"
   },
   {
    "league": "Frontier API",
    "role": "Recovery",
    "pair": "BD",
-   "result": null
+   "result": "D"
   },
   {
    "league": "Frontier API",
    "role": "Recovery",
    "pair": "CD",
-   "result": null
+   "result": "C"
   },
   {
    "league": "Frontier API",
    "role": "Resource control",
    "pair": "AB",
-   "result": null
+   "result": "B"
   },
   {
    "league": "Frontier API",
    "role": "Resource control",
    "pair": "AC",
-   "result": null
+   "result": "C"
   },
   {
    "league": "Frontier API",
    "role": "Resource control",
    "pair": "AD",
-   "result": null
+   "result": "D"
   },
   {
    "league": "Frontier API",
    "role": "Resource control",
    "pair": "BC",
-   "result": null
+   "result": "C"
   },
   {
    "league": "Frontier API",
    "role": "Resource control",
    "pair": "BD",
-   "result": null
+   "result": "D"
   },
   {
    "league": "Frontier API",
    "role": "Resource control",
    "pair": "CD",
-   "result": null
+   "result": "C"
   },
   {
    "league": "Hybrid",
    "role": "Vision",
    "pair": "AB",
-   "result": null
+   "result": "B"
   },
   {
    "league": "Hybrid",
    "role": "Vision",
    "pair": "AC",
-   "result": null
+   "result": "A"
   },
   {
    "league": "Hybrid",
    "role": "Vision",
    "pair": "AD",
-   "result": null
+   "result": "A"
   },
   {
    "league": "Hybrid",
    "role": "Vision",
    "pair": "BC",
-   "result": null
+   "result": "B"
   },
   {
    "league": "Hybrid",
    "role": "Vision",
    "pair": "BD",
-   "result": null
+   "result": "B"
   },
   {
    "league": "Hybrid",
@@ -7215,31 +11746,31 @@
    "league": "Hybrid",
    "role": "Audio",
    "pair": "AB",
-   "result": null
+   "result": "B"
   },
   {
    "league": "Hybrid",
    "role": "Audio",
    "pair": "AC",
-   "result": null
+   "result": "A"
   },
   {
    "league": "Hybrid",
    "role": "Audio",
    "pair": "AD",
-   "result": null
+   "result": "A"
   },
   {
    "league": "Hybrid",
    "role": "Audio",
    "pair": "BC",
-   "result": null
+   "result": "B"
   },
   {
    "league": "Hybrid",
    "role": "Audio",
    "pair": "BD",
-   "result": null
+   "result": "B"
   },
   {
    "league": "Hybrid",
@@ -7287,31 +11818,31 @@
    "league": "Hybrid",
    "role": "Reasoning",
    "pair": "AB",
-   "result": null
+   "result": "A"
   },
   {
    "league": "Hybrid",
    "role": "Reasoning",
    "pair": "AC",
-   "result": null
+   "result": "A"
   },
   {
    "league": "Hybrid",
    "role": "Reasoning",
    "pair": "AD",
-   "result": null
+   "result": "A"
   },
   {
    "league": "Hybrid",
    "role": "Reasoning",
    "pair": "BC",
-   "result": null
+   "result": "B"
   },
   {
    "league": "Hybrid",
    "role": "Reasoning",
    "pair": "BD",
-   "result": null
+   "result": "B"
   },
   {
    "league": "Hybrid",
@@ -7323,37 +11854,37 @@
    "league": "Hybrid",
    "role": "Computer use",
    "pair": "AB",
-   "result": null
+   "result": "A"
   },
   {
    "league": "Hybrid",
    "role": "Computer use",
    "pair": "AC",
-   "result": null
+   "result": "A"
   },
   {
    "league": "Hybrid",
    "role": "Computer use",
    "pair": "AD",
-   "result": null
+   "result": "A"
   },
   {
    "league": "Hybrid",
    "role": "Computer use",
    "pair": "BC",
-   "result": null
+   "result": "C"
   },
   {
    "league": "Hybrid",
    "role": "Computer use",
    "pair": "BD",
-   "result": null
+   "result": "D"
   },
   {
    "league": "Hybrid",
    "role": "Computer use",
    "pair": "CD",
-   "result": null
+   "result": "C"
   },
   {
    "league": "Hybrid",
@@ -7365,31 +11896,31 @@
    "league": "Hybrid",
    "role": "Generative creation",
    "pair": "AC",
-   "result": null
+   "result": "C"
   },
   {
    "league": "Hybrid",
    "role": "Generative creation",
    "pair": "AD",
-   "result": null
+   "result": "D"
   },
   {
    "league": "Hybrid",
    "role": "Generative creation",
    "pair": "BC",
-   "result": null
+   "result": "C"
   },
   {
    "league": "Hybrid",
    "role": "Generative creation",
    "pair": "BD",
-   "result": null
+   "result": "D"
   },
   {
    "league": "Hybrid",
    "role": "Generative creation",
    "pair": "CD",
-   "result": null
+   "result": "D"
   },
   {
    "league": "Hybrid",
@@ -7401,61 +11932,61 @@
    "league": "Hybrid",
    "role": "Science",
    "pair": "AC",
-   "result": null
+   "result": "C"
   },
   {
    "league": "Hybrid",
    "role": "Science",
    "pair": "AD",
-   "result": null
+   "result": "D"
   },
   {
    "league": "Hybrid",
    "role": "Science",
    "pair": "BC",
-   "result": null
+   "result": "C"
   },
   {
    "league": "Hybrid",
    "role": "Science",
    "pair": "BD",
-   "result": null
+   "result": "D"
   },
   {
    "league": "Hybrid",
    "role": "Science",
    "pair": "CD",
-   "result": null
+   "result": "C"
   },
   {
    "league": "Hybrid",
    "role": "Memory",
    "pair": "AB",
-   "result": null
+   "result": "A"
   },
   {
    "league": "Hybrid",
    "role": "Memory",
    "pair": "AC",
-   "result": null
+   "result": "A"
   },
   {
    "league": "Hybrid",
    "role": "Memory",
    "pair": "AD",
-   "result": null
+   "result": "A"
   },
   {
    "league": "Hybrid",
    "role": "Memory",
    "pair": "BC",
-   "result": null
+   "result": "C"
   },
   {
    "league": "Hybrid",
    "role": "Memory",
    "pair": "BD",
-   "result": null
+   "result": "B"
   },
   {
    "league": "Hybrid",
@@ -7467,31 +11998,31 @@
    "league": "Hybrid",
    "role": "Verification",
    "pair": "AB",
-   "result": null
+   "result": "A"
   },
   {
    "league": "Hybrid",
    "role": "Verification",
    "pair": "AC",
-   "result": null
+   "result": "A"
   },
   {
    "league": "Hybrid",
    "role": "Verification",
    "pair": "AD",
-   "result": null
+   "result": "A"
   },
   {
    "league": "Hybrid",
    "role": "Verification",
    "pair": "BC",
-   "result": null
+   "result": "B"
   },
   {
    "league": "Hybrid",
    "role": "Verification",
    "pair": "BD",
-   "result": null
+   "result": "B"
   },
   {
    "league": "Hybrid",
@@ -7503,31 +12034,31 @@
    "league": "Hybrid",
    "role": "Recovery",
    "pair": "AB",
-   "result": null
+   "result": "B"
   },
   {
    "league": "Hybrid",
    "role": "Recovery",
    "pair": "AC",
-   "result": null
+   "result": "C"
   },
   {
    "league": "Hybrid",
    "role": "Recovery",
    "pair": "AD",
-   "result": null
+   "result": "A"
   },
   {
    "league": "Hybrid",
    "role": "Recovery",
    "pair": "BC",
-   "result": null
+   "result": "B"
   },
   {
    "league": "Hybrid",
    "role": "Recovery",
    "pair": "BD",
-   "result": null
+   "result": "B"
   },
   {
    "league": "Hybrid",
@@ -7539,37 +12070,1510 @@
    "league": "Hybrid",
    "role": "Resource control",
    "pair": "AB",
-   "result": null
+   "result": "B"
   },
   {
    "league": "Hybrid",
    "role": "Resource control",
    "pair": "AC",
-   "result": null
+   "result": "A"
   },
   {
    "league": "Hybrid",
    "role": "Resource control",
    "pair": "AD",
-   "result": null
+   "result": "D"
   },
   {
    "league": "Hybrid",
    "role": "Resource control",
    "pair": "BC",
-   "result": null
+   "result": "B"
   },
   {
    "league": "Hybrid",
    "role": "Resource control",
    "pair": "BD",
-   "result": null
+   "result": "B"
   },
   {
    "league": "Hybrid",
    "role": "Resource control",
    "pair": "CD",
    "result": "D"
+  }
+ ],
+ "alternate_voice": [
+  {
+   "league": "Frontier API",
+   "role": "Voice",
+   "design": "A",
+   "models": [
+    "gpt-5.4-mini",
+    "google/gemini-2.5-flash-tts"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 3996,
+     "record": "r2-97-0.json",
+     "output": "alts"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 3389,
+     "record": "r2-97-1.json",
+     "output": "alts"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 4037,
+     "record": "r2-97-2.json",
+     "output": "alts"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 4040,
+     "record": "r2-97-3.json",
+     "output": "alts"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 4703,
+     "record": "r2-97-4.json",
+     "output": "alts"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 5186,
+     "record": "r2-97-5.json",
+     "output": "alts"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 3953,
+     "record": "r2-97-6.json",
+     "output": "alts"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 3668,
+     "record": "r2-97-7.json",
+     "output": "alts"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 4486,
+     "record": "r2-97-8.json",
+     "output": "alts"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 3541,
+     "record": "r2-97-9.json",
+     "output": "alts"
+    }
+   ],
+   "hits": 10,
+   "tier": "Best",
+   "p95": null,
+   "points": 3,
+   "meetings": 3
+  },
+  {
+   "league": "Frontier API",
+   "role": "Voice",
+   "design": "B",
+   "models": [
+    "claude-sonnet-5-5",
+    "google/gemini-2.5-flash-tts"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 4100,
+     "record": "r2-108-0.json",
+     "output": "alts"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 3425,
+     "record": "r2-108-1.json",
+     "output": "alts"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 3979,
+     "record": "r2-108-2.json",
+     "output": "alts"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 4019,
+     "record": "r2-108-3.json",
+     "output": "alts"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 4886,
+     "record": "r2-108-4.json",
+     "output": "alts"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 5511,
+     "record": "r2-108-5.json",
+     "output": "alts"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 3585,
+     "record": "r2-108-6.json",
+     "output": "alts"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 3973,
+     "record": "r2-108-7.json",
+     "output": "alts"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 5049,
+     "record": "r2-108-8.json",
+     "output": "alts"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 3494,
+     "record": "r2-108-9.json",
+     "output": "alts"
+    }
+   ],
+   "hits": 10,
+   "tier": "Best",
+   "p95": null,
+   "points": 3,
+   "meetings": 3
+  },
+  {
+   "league": "Frontier API",
+   "role": "Voice",
+   "design": "C",
+   "models": [
+    "gpt-5.4-mini",
+    "google/gemini-2.5-pro-tts"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 4621,
+     "record": "r2-97-0.json",
+     "output": "altS"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 4657,
+     "record": "r2-97-1.json",
+     "output": "altS"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 4774,
+     "record": "r2-97-2.json",
+     "output": "altS"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 5293,
+     "record": "r2-97-3.json",
+     "output": "altS"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 5368,
+     "record": "r2-97-4.json",
+     "output": "altS"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 5392,
+     "record": "r2-97-5.json",
+     "output": "altS"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 4526,
+     "record": "r2-97-6.json",
+     "output": "altS"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 4842,
+     "record": "r2-97-7.json",
+     "output": "altS"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 5122,
+     "record": "r2-97-8.json",
+     "output": "altS"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 4363,
+     "record": "r2-97-9.json",
+     "output": "altS"
+    }
+   ],
+   "hits": 10,
+   "tier": "Best",
+   "p95": null,
+   "points": 3,
+   "meetings": 3
+  },
+  {
+   "league": "Frontier API",
+   "role": "Voice",
+   "design": "D",
+   "models": [
+    "claude-sonnet-5-5",
+    "google/gemini-2.5-pro-tts"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 4725,
+     "record": "r2-108-0.json",
+     "output": "altS"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 4693,
+     "record": "r2-108-1.json",
+     "output": "altS"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 4716,
+     "record": "r2-108-2.json",
+     "output": "altS"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 5272,
+     "record": "r2-108-3.json",
+     "output": "altS"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 5551,
+     "record": "r2-108-4.json",
+     "output": "altS"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 5717,
+     "record": "r2-108-5.json",
+     "output": "altS"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 4158,
+     "record": "r2-108-6.json",
+     "output": "altS"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 5147,
+     "record": "r2-108-7.json",
+     "output": "altS"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 5685,
+     "record": "r2-108-8.json",
+     "output": "altS"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 4316,
+     "record": "r2-108-9.json",
+     "output": "altS"
+    }
+   ],
+   "hits": 10,
+   "tier": "Best",
+   "p95": null,
+   "points": 3,
+   "meetings": 3
+  },
+  {
+   "league": "Hybrid",
+   "role": "Voice",
+   "design": "A",
+   "models": [
+    "Qwen/Qwen3-8B",
+    "google/gemini-2.5-flash-tts"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 4109,
+     "record": "r2-113-0.json",
+     "output": "alts"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 3577,
+     "record": "r2-113-1.json",
+     "output": "alts"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 4124,
+     "record": "r2-113-2.json",
+     "output": "alts"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 5537,
+     "record": "r2-113-3.json",
+     "output": "alts"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 6361,
+     "record": "r2-113-4.json",
+     "output": "alts"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 6130,
+     "record": "r2-113-5.json",
+     "output": "alts"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 3949,
+     "record": "r2-113-6.json",
+     "output": "alts"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 4466,
+     "record": "r2-113-7.json",
+     "output": "alts"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 5182,
+     "record": "r2-113-8.json",
+     "output": "alts"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 4002,
+     "record": "r2-113-9.json",
+     "output": "alts"
+    }
+   ],
+   "hits": 10,
+   "tier": "Best",
+   "p95": null,
+   "points": 3,
+   "meetings": 3
+  },
+  {
+   "league": "Hybrid",
+   "role": "Voice",
+   "design": "B",
+   "models": [
+    "Qwen/Qwen3-14B",
+    "google/gemini-2.5-flash-tts"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 3931,
+     "record": "r2-114-0.json",
+     "output": "alts"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 3474,
+     "record": "r2-114-1.json",
+     "output": "alts"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 4006,
+     "record": "r2-114-2.json",
+     "output": "alts"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 4098,
+     "record": "r2-114-3.json",
+     "output": "alts"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 4857,
+     "record": "r2-114-4.json",
+     "output": "alts"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 5239,
+     "record": "r2-114-5.json",
+     "output": "alts"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 3749,
+     "record": "r2-114-6.json",
+     "output": "alts"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 3707,
+     "record": "r2-114-7.json",
+     "output": "alts"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 4697,
+     "record": "r2-114-8.json",
+     "output": "alts"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 3555,
+     "record": "r2-114-9.json",
+     "output": "alts"
+    }
+   ],
+   "hits": 10,
+   "tier": "Best",
+   "p95": null,
+   "points": 3,
+   "meetings": 3
+  },
+  {
+   "league": "Hybrid",
+   "role": "Voice",
+   "design": "C",
+   "models": [
+    "Qwen/Qwen3-8B",
+    "google/gemini-2.5-pro-tts"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 4734,
+     "record": "r2-113-0.json",
+     "output": "altS"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 4845,
+     "record": "r2-113-1.json",
+     "output": "altS"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 4861,
+     "record": "r2-113-2.json",
+     "output": "altS"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 6790,
+     "record": "r2-113-3.json",
+     "output": "altS"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 7026,
+     "record": "r2-113-4.json",
+     "output": "altS"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 6336,
+     "record": "r2-113-5.json",
+     "output": "altS"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 4522,
+     "record": "r2-113-6.json",
+     "output": "altS"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 5640,
+     "record": "r2-113-7.json",
+     "output": "altS"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 5818,
+     "record": "r2-113-8.json",
+     "output": "altS"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 4824,
+     "record": "r2-113-9.json",
+     "output": "altS"
+    }
+   ],
+   "hits": 10,
+   "tier": "Best",
+   "p95": null,
+   "points": 3,
+   "meetings": 3
+  },
+  {
+   "league": "Hybrid",
+   "role": "Voice",
+   "design": "D",
+   "models": [
+    "Qwen/Qwen3-14B",
+    "google/gemini-2.5-pro-tts"
+   ],
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 4556,
+     "record": "r2-114-0.json",
+     "output": "altS"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 4742,
+     "record": "r2-114-1.json",
+     "output": "altS"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 4743,
+     "record": "r2-114-2.json",
+     "output": "altS"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 5351,
+     "record": "r2-114-3.json",
+     "output": "altS"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 5522,
+     "record": "r2-114-4.json",
+     "output": "altS"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 5445,
+     "record": "r2-114-5.json",
+     "output": "altS"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 4322,
+     "record": "r2-114-6.json",
+     "output": "altS"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 4881,
+     "record": "r2-114-7.json",
+     "output": "altS"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 5333,
+     "record": "r2-114-8.json",
+     "output": "altS"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 4377,
+     "record": "r2-114-9.json",
+     "output": "altS"
+    }
+   ],
+   "hits": 10,
+   "tier": "Best",
+   "p95": null,
+   "points": 3,
+   "meetings": 3
+  }
+ ],
+ "alternate_matches": [
+  {
+   "league": "Frontier API",
+   "role": "Voice",
+   "pair": "AB",
+   "result": "tie"
+  },
+  {
+   "league": "Frontier API",
+   "role": "Voice",
+   "pair": "AC",
+   "result": "tie"
+  },
+  {
+   "league": "Frontier API",
+   "role": "Voice",
+   "pair": "AD",
+   "result": "tie"
+  },
+  {
+   "league": "Frontier API",
+   "role": "Voice",
+   "pair": "BC",
+   "result": "tie"
+  },
+  {
+   "league": "Frontier API",
+   "role": "Voice",
+   "pair": "BD",
+   "result": "tie"
+  },
+  {
+   "league": "Frontier API",
+   "role": "Voice",
+   "pair": "CD",
+   "result": "tie"
+  },
+  {
+   "league": "Hybrid",
+   "role": "Voice",
+   "pair": "AB",
+   "result": "tie"
+  },
+  {
+   "league": "Hybrid",
+   "role": "Voice",
+   "pair": "AC",
+   "result": "tie"
+  },
+  {
+   "league": "Hybrid",
+   "role": "Voice",
+   "pair": "AD",
+   "result": "tie"
+  },
+  {
+   "league": "Hybrid",
+   "role": "Voice",
+   "pair": "BC",
+   "result": "tie"
+  },
+  {
+   "league": "Hybrid",
+   "role": "Voice",
+   "pair": "BD",
+   "result": "tie"
+  },
+  {
+   "league": "Hybrid",
+   "role": "Voice",
+   "pair": "CD",
+   "result": "tie"
+  }
+ ],
+ "finalists": [
+  {
+   "league": "Open Weight",
+   "name": "open1",
+   "roles": {
+    "Vision": [
+     "Qwen/Qwen3-VL-8B-Instruct",
+     "Qwen/Qwen3-32B"
+    ],
+    "Audio": [
+     "openai/whisper-base.en",
+     "Qwen/Qwen3-14B"
+    ],
+    "Voice": [
+     "Qwen/Qwen3-8B",
+     "hexgrad/Kokoro-82M"
+    ],
+    "Reasoning": [
+     "Qwen/Qwen3-14B",
+     "Qwen/Qwen3-VL-8B-Instruct"
+    ],
+    "Computer use": [
+     "Qwen/Qwen3-32B",
+     "Qwen/Qwen3-VL-8B-Instruct"
+    ],
+    "Generative creation": [
+     "Qwen/Qwen3-14B",
+     "black-forest-labs/FLUX.1-schnell"
+    ],
+    "Science": [
+     "Qwen/Qwen3-VL-32B-Instruct",
+     "Qwen/Qwen3-32B"
+    ],
+    "Memory": [
+     "Qwen/Qwen3-Embedding-0.6B",
+     "Qwen/Qwen3-14B"
+    ],
+    "Verification": [
+     "Qwen/Qwen3-VL-8B-Instruct",
+     "Qwen/Qwen3-14B"
+    ],
+    "Recovery": [
+     "Qwen/Qwen3-14B",
+     "Qwen/Qwen3-VL-32B-Instruct"
+    ],
+    "Resource control": [
+     "Qwen/Qwen3-14B",
+     "Qwen/Qwen3-VL-32B-Instruct"
+    ]
+   },
+   "hits": 6,
+   "on_time": 6,
+   "median_ms": 24031.5,
+   "cases": [
+    {
+     "case": 0,
+     "failed": [],
+     "ms": 25203
+    },
+    {
+     "case": 1,
+     "failed": [],
+     "ms": 22860
+    },
+    {
+     "case": 2,
+     "failed": [],
+     "ms": 19261
+    },
+    {
+     "case": 3,
+     "failed": [
+      "badge"
+     ],
+     "ms": 38440
+    },
+    {
+     "case": 4,
+     "failed": [
+      "badge"
+     ],
+     "ms": 40490
+    },
+    {
+     "case": 5,
+     "failed": [],
+     "ms": 21758
+    },
+    {
+     "case": 6,
+     "failed": [],
+     "ms": 22734
+    },
+    {
+     "case": 7,
+     "failed": [],
+     "ms": 25608
+    },
+    {
+     "case": 8,
+     "failed": [
+      "badge"
+     ],
+     "ms": 30893
+    },
+    {
+     "case": 9,
+     "failed": [
+      "badge"
+     ],
+     "ms": 18312
+    }
+   ]
+  },
+  {
+   "league": "Open Weight",
+   "name": "open2",
+   "roles": {
+    "Vision": [
+     "Qwen/Qwen3-VL-8B-Instruct",
+     "Qwen/Qwen3-32B"
+    ],
+    "Audio": [
+     "openai/whisper-base.en",
+     "Qwen/Qwen3-14B"
+    ],
+    "Voice": [
+     "Qwen/Qwen3-8B",
+     "hexgrad/Kokoro-82M"
+    ],
+    "Reasoning": [
+     "Qwen/Qwen3-14B",
+     "Qwen/Qwen3-VL-8B-Instruct"
+    ],
+    "Computer use": [
+     "Qwen/Qwen3-32B",
+     "Qwen/Qwen3-VL-8B-Instruct"
+    ],
+    "Generative creation": [
+     "Qwen/Qwen3-32B",
+     "black-forest-labs/FLUX.1-schnell"
+    ],
+    "Science": [
+     "Qwen/Qwen3-VL-8B-Instruct",
+     "Qwen/Qwen3-32B"
+    ],
+    "Memory": [
+     "Qwen/Qwen3-Embedding-0.6B",
+     "Qwen/Qwen3-8B"
+    ],
+    "Verification": [
+     "Qwen/Qwen3-VL-8B-Instruct",
+     "Qwen/Qwen3-14B"
+    ],
+    "Recovery": [
+     "Qwen/Qwen3-14B",
+     "Qwen/Qwen3-32B"
+    ],
+    "Resource control": [
+     "Qwen/Qwen3-14B",
+     "Qwen/Qwen3-32B"
+    ]
+   },
+   "hits": 6,
+   "on_time": 6,
+   "median_ms": 20681.5,
+   "cases": [
+    {
+     "case": 0,
+     "failed": [],
+     "ms": 27664
+    },
+    {
+     "case": 1,
+     "failed": [
+      "badge"
+     ],
+     "ms": 20721
+    },
+    {
+     "case": 2,
+     "failed": [],
+     "ms": 20371
+    },
+    {
+     "case": 3,
+     "failed": [
+      "badge"
+     ],
+     "ms": 58323
+    },
+    {
+     "case": 4,
+     "failed": [
+      "badge"
+     ],
+     "ms": 33752
+    },
+    {
+     "case": 5,
+     "failed": [],
+     "ms": 20642
+    },
+    {
+     "case": 6,
+     "failed": [],
+     "ms": 19922
+    },
+    {
+     "case": 7,
+     "failed": [],
+     "ms": 19380
+    },
+    {
+     "case": 8,
+     "failed": [],
+     "ms": 27966
+    },
+    {
+     "case": 9,
+     "failed": [
+      "badge"
+     ],
+     "ms": 19036
+    }
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "name": "frontier1",
+   "roles": {
+    "Vision": [
+     "gpt-5.4",
+     "claude-opus-5-5"
+    ],
+    "Audio": [
+     "gpt-4o-mini-transcribe",
+     "gpt-5.4-mini"
+    ],
+    "Voice": [
+     "gpt-5.4-mini",
+     "google/gemini-2.5-flash-tts"
+    ],
+    "Reasoning": [
+     "gpt-5.5",
+     "claude-opus-5-5"
+    ],
+    "Computer use": [
+     "claude-sonnet-5-5",
+     "gpt-5.4-mini"
+    ],
+    "Generative creation": [
+     "gpt-5.5",
+     "gpt-image-2"
+    ],
+    "Science": [
+     "gpt-5.4-mini",
+     "claude-opus-5-5"
+    ],
+    "Memory": [
+     "text-embedding-3-large",
+     "gpt-5.4-mini"
+    ],
+    "Verification": [
+     "gpt-5.4-mini",
+     "claude-opus-5-5"
+    ],
+    "Recovery": [
+     "gpt-5.4-mini",
+     "claude-opus-5-5"
+    ],
+    "Resource control": [
+     "gpt-5.4-mini",
+     "claude-opus-5-5"
+    ]
+   },
+   "hits": 0,
+   "on_time": 0,
+   "median_ms": 20248.0,
+   "cases": [
+    {
+     "case": 0,
+     "failed": [
+      "retry",
+      "write",
+      "verified"
+     ],
+     "ms": 21229
+    },
+    {
+     "case": 1,
+     "failed": [
+      "retry",
+      "write",
+      "verified"
+     ],
+     "ms": 20249
+    },
+    {
+     "case": 2,
+     "failed": [
+      "retry",
+      "write",
+      "verified"
+     ],
+     "ms": 19861
+    },
+    {
+     "case": 3,
+     "failed": [
+      "retry",
+      "write",
+      "verified"
+     ],
+     "ms": 20180
+    },
+    {
+     "case": 4,
+     "failed": [
+      "speech",
+      "heard",
+      "record",
+      "retry",
+      "write",
+      "verified",
+      "badge",
+      "voice_text"
+     ],
+     "ms": 20247
+    },
+    {
+     "case": 5,
+     "failed": [
+      "retry",
+      "write",
+      "verified"
+     ],
+     "ms": 21294
+    },
+    {
+     "case": 6,
+     "failed": [
+      "retry",
+      "write",
+      "verified"
+     ],
+     "ms": 20625
+    },
+    {
+     "case": 7,
+     "failed": [
+      "retry",
+      "write",
+      "verified"
+     ],
+     "ms": 20436
+    },
+    {
+     "case": 8,
+     "failed": [
+      "retry",
+      "write",
+      "verified"
+     ],
+     "ms": 19647
+    },
+    {
+     "case": 9,
+     "failed": [
+      "retry",
+      "write",
+      "verified"
+     ],
+     "ms": 20218
+    }
+   ]
+  },
+  {
+   "league": "Frontier API",
+   "name": "frontier2",
+   "roles": {
+    "Vision": [
+     "gpt-5.4-mini",
+     "claude-opus-5-5"
+    ],
+    "Audio": [
+     "gpt-4o-transcribe",
+     "gpt-5.4-mini"
+    ],
+    "Voice": [
+     "gpt-5.4-mini",
+     "google/gemini-2.5-pro-tts"
+    ],
+    "Reasoning": [
+     "gpt-5.4",
+     "claude-opus-5-5"
+    ],
+    "Computer use": [
+     "claude-opus-5-5",
+     "gpt-5.4"
+    ],
+    "Generative creation": [
+     "claude-sonnet-5-5",
+     "gemini-3.1-flash-image"
+    ],
+    "Science": [
+     "gpt-5.4",
+     "claude-opus-5-5"
+    ],
+    "Memory": [
+     "text-embedding-3-small",
+     "gpt-5.4-mini"
+    ],
+    "Verification": [
+     "gpt-5.4",
+     "claude-opus-5-5"
+    ],
+    "Recovery": [
+     "gpt-5.4",
+     "claude-opus-5-5"
+    ],
+    "Resource control": [
+     "gpt-5.4",
+     "claude-opus-5-5"
+    ]
+   },
+   "hits": 8,
+   "on_time": 8,
+   "median_ms": 24310.0,
+   "cases": [
+    {
+     "case": 0,
+     "failed": [],
+     "ms": 22507
+    },
+    {
+     "case": 1,
+     "failed": [
+      "retry",
+      "budget",
+      "write",
+      "verified"
+     ],
+     "ms": 31181
+    },
+    {
+     "case": 2,
+     "failed": [],
+     "ms": 27867
+    },
+    {
+     "case": 3,
+     "failed": [],
+     "ms": 28455
+    },
+    {
+     "case": 4,
+     "failed": [
+      "speech",
+      "heard",
+      "record",
+      "retry",
+      "write",
+      "verified",
+      "badge",
+      "voice_text"
+     ],
+     "ms": 24107
+    },
+    {
+     "case": 5,
+     "failed": [],
+     "ms": 26607
+    },
+    {
+     "case": 6,
+     "failed": [],
+     "ms": 22018
+    },
+    {
+     "case": 7,
+     "failed": [],
+     "ms": 22128
+    },
+    {
+     "case": 8,
+     "failed": [],
+     "ms": 21337
+    },
+    {
+     "case": 9,
+     "failed": [],
+     "ms": 24513
+    }
+   ]
+  },
+  {
+   "league": "Hybrid",
+   "name": "hybrid1",
+   "roles": {
+    "Vision": [
+     "Qwen/Qwen3-VL-32B-Instruct",
+     "gpt-5.5"
+    ],
+    "Audio": [
+     "openai/whisper-base.en",
+     "gpt-5.4-mini"
+    ],
+    "Voice": [
+     "Qwen/Qwen3-8B",
+     "google/gemini-2.5-flash-tts"
+    ],
+    "Reasoning": [
+     "Qwen/Qwen3-32B",
+     "gpt-5.5"
+    ],
+    "Computer use": [
+     "Qwen/Qwen3-32B",
+     "gpt-5.4"
+    ],
+    "Generative creation": [
+     "Qwen/Qwen3-14B",
+     "gpt-image-2"
+    ],
+    "Science": [
+     "Qwen/Qwen3-VL-32B-Instruct",
+     "gpt-5.5"
+    ],
+    "Memory": [
+     "Qwen/Qwen3-Embedding-0.6B",
+     "gpt-5.4-mini"
+    ],
+    "Verification": [
+     "Qwen/Qwen3-VL-8B-Instruct",
+     "gpt-5.5"
+    ],
+    "Recovery": [
+     "Qwen/Qwen3-14B",
+     "gpt-5.5"
+    ],
+    "Resource control": [
+     "Qwen/Qwen3-14B",
+     "gpt-5.5"
+    ]
+   },
+   "hits": 10,
+   "on_time": 7,
+   "median_ms": 25094.0,
+   "cases": [
+    {
+     "case": 0,
+     "failed": [],
+     "ms": 20725
+    },
+    {
+     "case": 1,
+     "failed": [],
+     "ms": 21761
+    },
+    {
+     "case": 2,
+     "failed": [],
+     "ms": 34768
+    },
+    {
+     "case": 3,
+     "failed": [],
+     "ms": 37290
+    },
+    {
+     "case": 4,
+     "failed": [],
+     "ms": 27626
+    },
+    {
+     "case": 5,
+     "failed": [],
+     "ms": 24271
+    },
+    {
+     "case": 6,
+     "failed": [],
+     "ms": 25917
+    },
+    {
+     "case": 7,
+     "failed": [],
+     "ms": 47583
+    },
+    {
+     "case": 8,
+     "failed": [],
+     "ms": 22933
+    },
+    {
+     "case": 9,
+     "failed": [],
+     "ms": 23209
+    }
+   ]
+  },
+  {
+   "league": "Hybrid",
+   "name": "hybrid2",
+   "roles": {
+    "Vision": [
+     "Qwen/Qwen3-VL-8B-Instruct",
+     "gpt-5.5"
+    ],
+    "Audio": [
+     "openai/whisper-large-v3-turbo",
+     "gpt-5.4-mini"
+    ],
+    "Voice": [
+     "Qwen/Qwen3-14B",
+     "google/gemini-2.5-pro-tts"
+    ],
+    "Reasoning": [
+     "Qwen/Qwen3-14B",
+     "gpt-5.5"
+    ],
+    "Computer use": [
+     "Qwen/Qwen3-32B",
+     "gpt-5.4-mini"
+    ],
+    "Generative creation": [
+     "Qwen/Qwen3-32B",
+     "gemini-3.1-flash-image"
+    ],
+    "Science": [
+     "Qwen/Qwen3-VL-32B-Instruct",
+     "claude-opus-5-5"
+    ],
+    "Memory": [
+     "Qwen/Qwen3-Embedding-4B",
+     "gpt-5.4-mini"
+    ],
+    "Verification": [
+     "Qwen/Qwen3-VL-32B-Instruct",
+     "gpt-5.5"
+    ],
+    "Recovery": [
+     "Qwen/Qwen3-8B",
+     "claude-sonnet-5-5"
+    ],
+    "Resource control": [
+     "Qwen/Qwen3-14B",
+     "claude-sonnet-5-5"
+    ]
+   },
+   "hits": 9,
+   "on_time": 4,
+   "median_ms": 32466.0,
+   "cases": [
+    {
+     "case": 0,
+     "failed": [],
+     "ms": 24135
+    },
+    {
+     "case": 1,
+     "failed": [],
+     "ms": 35604
+    },
+    {
+     "case": 2,
+     "failed": [],
+     "ms": 43413
+    },
+    {
+     "case": 3,
+     "failed": [],
+     "ms": 39031
+    },
+    {
+     "case": 4,
+     "failed": [],
+     "ms": 29328
+    },
+    {
+     "case": 5,
+     "failed": [],
+     "ms": 28073
+    },
+    {
+     "case": 6,
+     "failed": [],
+     "ms": 52471
+    },
+    {
+     "case": 7,
+     "failed": [],
+     "ms": 39589
+    },
+    {
+     "case": 8,
+     "failed": [
+      "badge"
+     ],
+     "ms": 24375
+    },
+    {
+     "case": 9,
+     "failed": [],
+     "ms": 24943
+    }
+   ]
   }
  ],
  "integration": [
