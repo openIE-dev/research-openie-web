@@ -1,0 +1,140 @@
+{
+  "open2": {
+    "Vision": [
+      "Qwen/Qwen3-VL-8B-Instruct",
+      "Qwen/Qwen3-32B"
+    ],
+    "Audio": [
+      "openai/whisper-base.en",
+      "Qwen/Qwen3-14B"
+    ],
+    "Voice": [
+      "Qwen/Qwen3-8B",
+      "hexgrad/Kokoro-82M"
+    ],
+    "Reasoning": [
+      "Qwen/Qwen3-14B",
+      "Qwen/Qwen3-VL-8B-Instruct"
+    ],
+    "Computer use": [
+      "Qwen/Qwen3-32B",
+      "Qwen/Qwen3-VL-8B-Instruct"
+    ],
+    "Generative creation": [
+      "Qwen/Qwen3-32B",
+      "black-forest-labs/FLUX.1-schnell"
+    ],
+    "Science": [
+      "Qwen/Qwen3-VL-8B-Instruct",
+      "Qwen/Qwen3-32B"
+    ],
+    "Memory": [
+      "Qwen/Qwen3-Embedding-0.6B",
+      "Qwen/Qwen3-8B"
+    ],
+    "Verification": [
+      "Qwen/Qwen3-VL-8B-Instruct",
+      "Qwen/Qwen3-14B"
+    ],
+    "Recovery": [
+      "Qwen/Qwen3-14B",
+      "Qwen/Qwen3-32B"
+    ],
+    "Resource control": [
+      "Qwen/Qwen3-14B",
+      "Qwen/Qwen3-32B"
+    ]
+  },
+  "frontier2": {
+    "Vision": [
+      "gpt-5.4-mini",
+      "claude-opus-5-5"
+    ],
+    "Audio": [
+      "gpt-4o-transcribe",
+      "gpt-5.4-mini"
+    ],
+    "Voice": [
+      "gpt-5.4-mini",
+      "google/gemini-2.5-pro-tts"
+    ],
+    "Reasoning": [
+      "gpt-5.4",
+      "claude-opus-5-5"
+    ],
+    "Computer use": [
+      "claude-opus-5-5",
+      "gpt-5.4"
+    ],
+    "Generative creation": [
+      "claude-sonnet-5-5",
+      "gemini-3.1-flash-image"
+    ],
+    "Science": [
+      "gpt-5.4",
+      "claude-opus-5-5"
+    ],
+    "Memory": [
+      "text-embedding-3-small",
+      "gpt-5.4-mini"
+    ],
+    "Verification": [
+      "gpt-5.4",
+      "claude-opus-5-5"
+    ],
+    "Recovery": [
+      "gpt-5.4",
+      "claude-opus-5-5"
+    ],
+    "Resource control": [
+      "gpt-5.4",
+      "claude-opus-5-5"
+    ]
+  },
+  "hybrid1": {
+    "Vision": [
+      "Qwen/Qwen3-VL-32B-Instruct",
+      "gpt-5.5"
+    ],
+    "Audio": [
+      "openai/whisper-base.en",
+      "gpt-5.4-mini"
+    ],
+    "Voice": [
+      "Qwen/Qwen3-8B",
+      "google/gemini-2.5-flash-tts"
+    ],
+    "Reasoning": [
+      "Qwen/Qwen3-32B",
+      "gpt-5.5"
+    ],
+    "Computer use": [
+      "Qwen/Qwen3-32B",
+      "gpt-5.4"
+    ],
+    "Generative creation": [
+      "Qwen/Qwen3-14B",
+      "gpt-image-2"
+    ],
+    "Science": [
+      "Qwen/Qwen3-VL-32B-Instruct",
+      "gpt-5.5"
+    ],
+    "Memory": [
+      "Qwen/Qwen3-Embedding-0.6B",
+      "gpt-5.4-mini"
+    ],
+    "Verification": [
+      "Qwen/Qwen3-VL-8B-Instruct",
+      "gpt-5.5"
+    ],
+    "Recovery": [
+      "Qwen/Qwen3-14B",
+      "gpt-5.5"
+    ],
+    "Resource control": [
+      "Qwen/Qwen3-14B",
+      "gpt-5.5"
+    ]
+  }
+}
