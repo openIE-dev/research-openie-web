@@ -136,5 +136,51 @@
       "Qwen/Qwen3-14B",
       "gpt-5.5"
     ]
+  },
+  "hybridBoth": {
+    "Vision": [
+      "Qwen/Qwen3-VL-32B-Instruct",
+      "gpt-5.5"
+    ],
+    "Audio": [
+      "openai/whisper-base.en",
+      "gpt-5.4-mini"
+    ],
+    "Voice": [
+      "gpt-5.4-mini",
+      "openai/gpt-realtime-2.1#cedar"
+    ],
+    "Reasoning": [
+      "Qwen/Qwen3-32B",
+      "gpt-5.5"
+    ],
+    "Computer use": [
+      "Qwen/Qwen3-32B",
+      "gpt-5.4"
+    ],
+    "Generative creation": [
+      "Qwen/Qwen3-14B",
+      "gpt-image-2"
+    ],
+    "Science": [
+      "gpt-5.4",
+      "claude-opus-5-5"
+    ],
+    "Memory": [
+      "Qwen/Qwen3-Embedding-0.6B",
+      "gpt-5.4-mini"
+    ],
+    "Verification": [
+      "Qwen/Qwen3-VL-8B-Instruct",
+      "gpt-5.5"
+    ],
+    "Recovery": [
+      "Qwen/Qwen3-14B",
+      "gpt-5.5"
+    ],
+    "Resource control": [
+      "Qwen/Qwen3-14B",
+      "gpt-5.5"
+    ]
   }
 }

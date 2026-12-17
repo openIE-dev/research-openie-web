@@ -68,8 +68,8 @@ body{--panel:#141932;--bg:#0a0e1e;--mint:#9ddccc;--amber:#e6b349;--rule:#303650}
 @media(max-width:820px){#sky text{font-size:21px}#sky .body20 text{font-size:19px}#organs .field{display:block}#organs .band{padding:8px}#organs .mast{padding:14px}#sky{height:clamp(365px,85vw,560px)}#organs .ins{padding:15px}#organs .tools button{padding:7px 11px}#organs .tools input{flex:1}#reading17{max-height:360px}}
 </style>
 <section id="organs" class="screen">
-<div class="band"><a href="#head-to-head" style="color:var(--amber)">▶ Hear the final · 10/12</a><a href="/">⚡ JoulesPerBit · Research</a><a href="/constellation/">Language Constellation</a><a href="/hardware-constellation/">Silicon Constellation</a><a href="/papers/ai-has-a-body/">AI Has A Body</a><a href="#pairing">Ratings</a><a href="/ai-constellation/try/">Live harness ↗</a></div>
-<div class="mast"><div class="over">Organ stacking &nbsp; / &nbsp; 3 leagues · 6 tested bodies · 132 model pairs</div>
+<div class="band"><a href="#transplants" style="color:var(--mint)">Transplants · 11/12</a><a href="#head-to-head" style="color:var(--amber)">▶ Hear the final · 10/12</a><a href="/">⚡ JoulesPerBit · Research</a><a href="/constellation/">Language Constellation</a><a href="/hardware-constellation/">Silicon Constellation</a><a href="/papers/ai-has-a-body/">AI Has A Body</a><a href="#pairing">Ratings</a><a href="/ai-constellation/try/">Live harness ↗</a></div>
+<div class="mast"><div class="over">Organ stacking &nbsp; / &nbsp; 3 leagues · 6 lineups + 1 transplant · 132 model pairs</div>
 <h1>The AI Constellation</h1><p>Which models let a body listen, decide and act? Follow a line from a body to its organs. Open rings show what’s missing.</p></div>
 <div class="band"><button id="membership20" aria-pressed="true">Pairings</button><button id="flow20" aria-pressed="false">Signal path</button><span class="over">Body types</span><div id="stacks" style="display:flex;gap:7px"></div></div>
 <div id="filters17" class="band"></div>
@@ -77,7 +77,7 @@ body{--panel:#141932;--bg:#0a0e1e;--mint:#9ddccc;--amber:#e6b349;--rule:#303650}
 <div id="hits20"></div>
 <svg id="sky" viewBox="-400 -270 800 540" aria-label="AI bodies, organ systems and candidate pairs"></svg>
 <div class="legend">Large stars are organs. Each small star is one tested pairing. Hover to trace shared bodies. Select to inspect. Drag to pan.</div></div>
-<div class="ins"><div id="reading17" aria-live="polite"></div><a id="try18" href="/ai-constellation/try/">Run a body live ↗</a><br><a href="/ai-constellation/pairing/#finals">Compare connected trials →</a><br><a href="#head-to-head">Listen side by side →</a></div></div></section>
+<div class="ins"><div id="reading17" aria-live="polite"></div><a id="try18" href="/ai-constellation/try/">Run a body live ↗</a><br><a href="/ai-constellation/pairing/#finals">Compare connected trials →</a><br><a href="#transplants">Transplant results →</a><br><a href="#head-to-head">Listen side by side →</a></div></div></section>
 <main>
 <script>
 (()=>{
@@ -89,12 +89,13 @@ const label=['Reasoner','Voice','Creation','Tool hand','VLA','Energy','Reserve',
 const group=[2,3,3,4,4,5,5,2,2,2,2,1,1]
 const notes=['Combine the observations and retrieved values.','Turn the response into speech.','Render a colored badge.','Select a button and write to a sandbox.','No physical actuation or locomotion.','No physical meter. Energy is unmetered. Simulated credits cannot establish joules.','Decide whether simulated credits permit a write.','Decide how to recover after an interrupted write.','Read back the committed state.','Retrieve the record requested by the ear.','Compute a statistic from visual observations.','Read values on a screen.','Transcribe speech and identify the request.']
 const bodies=[{name:'seed',title:'Talking head',roles:{Audio:['openai/whisper-base.en'],Reasoning:['Qwen/Qwen3-32B'],Voice:['hexgrad/Kokoro-82M'],'Computer use':['Qwen/Qwen3-VL-8B-Instruct']}},...finalists.sort((a,b)=>b.hits-a.hits||b.on_time-a.on_time).map(b=>({...b,title:b.league+' '+b.name.slice(-1)}))]
+bodies.push({name:'hybridBoth',title:'Hybrid S+V',league:'Hybrid',roles:{"Vision": ["Qwen/Qwen3-VL-32B-Instruct", "gpt-5.5"], "Audio": ["openai/whisper-base.en", "gpt-5.4-mini"], "Voice": ["gpt-5.4-mini", "openai/gpt-realtime-2.1#cedar"], "Reasoning": ["Qwen/Qwen3-32B", "gpt-5.5"], "Computer use": ["Qwen/Qwen3-32B", "gpt-5.4"], "Generative creation": ["Qwen/Qwen3-14B", "gpt-image-2"], "Science": ["gpt-5.4", "claude-opus-5-5"], "Memory": ["Qwen/Qwen3-Embedding-0.6B", "gpt-5.4-mini"], "Verification": ["Qwen/Qwen3-VL-8B-Instruct", "gpt-5.5"], "Recovery": ["Qwen/Qwen3-14B", "gpt-5.5"], "Resource control": ["Qwen/Qwen3-14B", "gpt-5.5"]}})
 const short=m=>m.split('/').pop().replace('-Instruct',''),names=a=>a.map(short).join(' → ')
 const btn=(el,t,fn)=>{let b=document.createElement('button');b.textContent=t;b.onclick=fn;el.append(b);return b}
 let focus='all',filter=0,hover='',z=1,x=0,y=0
 const data={},links=[],pi=Math.PI
 function add(id,title,X,Y,r,c,mem,extra){data[id]={id,title,X,Y,r,c,mem,...extra}}
-bodies.forEach((b,i)=>add('b'+i,b.title,i?(i%2?-74:74):0,i?Math.floor((i-1)/2)*50-52:-100,7,'#e9b149',[i],{b}))
+bodies.forEach((b,i)=>add('b'+i,b.title,i===7?0:i?(i%2?-74:74):0,i?Math.floor((i-1)/2)*50-52:-100,7,'#e9b149',[i],{b}))
 roles.forEach((role,i)=>{
  let a=i*2*pi/13,X=291*Math.sin(a),Y=-210*Math.cos(a),mem=bodies.flatMap((b,k)=>b.roles[role]?[k]:[]),c=colors[group[i]]
  add('r'+i,label[i],X,Y,[13,10,9,11,10,10,8,8,8,10,10,11,11][i],c,mem,{i,empty:!mem.length})
@@ -169,7 +170,7 @@ function paint(){
 }
 function inspect(id){
  let f=at(id),b=f?.b,v=f?.v,i=f?.i,m=f?.m
- const link=$('try18'),live=['open2','frontier2','hybrid1'].includes(b?.name)
+ const link=$('try18'),live=['open2','frontier2','hybrid1','hybridBoth'].includes(b?.name)
  link.href='/ai-constellation/try/'+(live?'?stack='+b.name:'');link.textContent=live?'Run '+b.title+' live ↗':'Try the league winners ↗'
  panel.innerHTML='<div class="over">'+(b?'Body type':v?v.league+' · '+roles[i]+' '+v.design:m?'Model configuration':f?groups[group[i]]:'Organ stacking')+'</div><h2>'+(f?.title||'Who shares what?')+'</h2>'
  function note(s){let p=document.createElement('p');p.textContent=s;panel.append(p)}
@@ -181,13 +182,13 @@ function inspect(id){
  return
  }
  if(!f){
- note('Six bodies share eleven functions. None can move a physical limb or measure its own energy use.')
+ note('Seven tested bodies share eleven functions. None can move a physical limb or measure its own energy use.')
  note('Select a model to trace every pairing that uses it.')
  models.map((m,j)=>at('m'+j)).sort((a,b)=>b.mem.length-a.mem.length).forEach(n=>rec(n.id,n.title,n.mem.length+' bodies · '+cells.filter(c=>c.models.includes(n.m)).length+' pairings'))
  }else if(b){
- note(b.name==='seed'?'Proposed four-part head. It can listen, reason, speak and select a tool target. No locomotion.':b.hits+'/10 complete · '+b.on_time+'/10 within 30 s in the original trial with recorded speech.')
+ note(b.name==='hybridBoth'?'11/12 in the transplant study. Frontier science and voice replaced those two Hybrid 1 pairs.':b.name==='seed'?'Proposed four-part head. It can listen, reason, speak and select a tool target. No locomotion.':b.hits+'/10 complete · '+b.on_time+'/10 within 30 s in the original trial with recorded speech.')
  note('Empty · '+label.filter((_,k)=>!b.roles[roles[k]]).join(', '))
- roles.forEach((r,k)=>{if(b.roles[r]){let a=b.roles[r],j=cells.findIndex(c=>c.league===b.league&&r===c.role&&String(c.models)===String(a));rec(j<0?'m'+models.indexOf(a[0]):'p'+j,label[k],names(a))}})
+ roles.forEach((r,k)=>{if(b.roles[r]){let a=b.roles[r],j=cells.findIndex(c=>c.league===(b.name==='hybridBoth'&&['Science','Voice'].includes(r)?'Frontier API':b.league)&&r===c.role&&String(c.models)===String(a));rec(j<0?'m'+models.indexOf(a[0]):'p'+j,label[k],names(a))}})
  }else{
  if(v){note(v.hits+'/10 task checks · '+v.tier+' · '+v.p95+' ms p95');v.models.forEach((x,k)=>rec('m'+models.indexOf(x),x,k?'Second model':'First model'))}
  else if(!m)note(notes[i])
@@ -315,6 +316,44 @@ root.querySelectorAll('[data-round]').forEach(b=>b.onclick=()=>render(Number(b.d
 render(0)
 })()
 </script>
+
+<style>
+#transplants{padding:38px 0;scroll-margin-top:14px}
+#transplants h2{font-size:clamp(30px,4vw,52px);margin:10px 0}
+#transplants p{font:15px/1.55 Text,Arial;max-width:82ch}
+#transplants .lead24{display:grid;grid-template-columns:1.25fr 1fr;gap:5%;align-items:center;margin-bottom:24px}
+#transplants .call24{display:inline-block;background:var(--amber);color:#09101f;border-radius:28px;padding:12px 20px;font-weight:650}
+#transplants .graft24{border-left:2px solid var(--mint);background:var(--panel);padding:18px}
+#transplants .graft24 p{margin:4px 0 14px;overflow-wrap:anywhere}
+#transplants .transRow{display:grid;grid-template-columns:1.3fr 1fr 2fr 1fr;align-items:center;gap:14px;border-top:1px solid var(--rule);padding:14px 4px;font-size:14px}
+#transplants .tScore{font:600 22px Space;white-space:nowrap;color:var(--mint)}
+#transplants .tMarks{display:grid;grid-template-columns:repeat(12,1fr);gap:3px;text-align:center;font:600 17px/1.65 Mono,monospace}
+#transplants .tMarks span{background:#1a2139;color:#9caec6;border-radius:4px}
+#transplants .tMarks .d1{background:#154139;color:#9efbdd}
+#transplants .tMarks .d-1{background:#552b35;color:#ffcebe}
+#transplants small{color:var(--amber);font:12px/1.6 Mono,monospace}
+#transplants summary{cursor:pointer;color:var(--mint);margin:14px 0}
+@media(max-width:820px){#transplants .lead24{display:block}#transplants .graft24{margin-top:20px}#transplants .transRow{grid-template-columns:1fr auto;gap:7px}#transplants .tMarks{grid-column:1/-1}#transplants .transRow>div:last-child{grid-column:1/-1}}
+</style>
+<section id="transplants" class="screen">
+<small>16 DEC 2026 &nbsp; / &nbsp; ORGAN TRANSPLANTS &nbsp; / &nbsp; 96 ATTEMPTS</small>
+<div class="lead24"><div><h2>Two new organs.<br>Two more tasks completed.</h2>
+<p>Hybrid 1 completed 9 of 12 fresh tasks. With Frontier’s science and voice pairs it completed <b>11 of 12</b>. Changing either pair alone left the total at nine.</p>
+<a class="call24" href="/ai-constellation/try/?stack=hybridBoth">Try Hybrid S+V live →</a>
+<p>The live chart exercise runs the same lineup on a different task.</p></div>
+<div class="graft24"><small>HYBRID S+V &nbsp; / &nbsp; 9 UNCHANGED · 2 REPLACED</small>
+<p><b>Science</b><br>GPT-5.4 → Claude Opus 5.5</p>
+<p><b>Voice</b><br>GPT-5.4 mini → GPT Realtime 2.1 · Cedar</p>
+<small>7 within 30 s · 28.94 s median success</small></div></div>
+<p>Each row compares the original with its modified body on the same twelve requests. From left to right, cases 00–11 show gains (+), losses (−) and unchanged outcomes (·).</p>
+<div class="transRow"><div><b>Hybrid 1</b><br>Science + voice</div><div class="tScore">9 → 11<small> / 12</small></div><div class="tMarks"><span class="d0" title="Case 00 · unchanged">·</span><span class="d0" title="Case 01 · unchanged">·</span><span class="d0" title="Case 02 · unchanged">·</span><span class="d1" title="Case 03 · gained">+</span><span class="d0" title="Case 04 · unchanged">·</span><span class="d0" title="Case 05 · unchanged">·</span><span class="d0" title="Case 06 · unchanged">·</span><span class="d0" title="Case 07 · unchanged">·</span><span class="d0" title="Case 08 · unchanged">·</span><span class="d0" title="Case 09 · unchanged">·</span><span class="d0" title="Case 10 · unchanged">·</span><span class="d1" title="Case 11 · gained">+</span></div><div>2 gained · 0 lost</div></div><div class="transRow"><div><b>Hybrid 1</b><br>Science</div><div class="tScore">9 → 9<small> / 12</small></div><div class="tMarks"><span class="d0" title="Case 00 · unchanged">·</span><span class="d0" title="Case 01 · unchanged">·</span><span class="d0" title="Case 02 · unchanged">·</span><span class="d1" title="Case 03 · gained">+</span><span class="d0" title="Case 04 · unchanged">·</span><span class="d0" title="Case 05 · unchanged">·</span><span class="d-1" title="Case 06 · lost">−</span><span class="d0" title="Case 07 · unchanged">·</span><span class="d-1" title="Case 08 · lost">−</span><span class="d0" title="Case 09 · unchanged">·</span><span class="d0" title="Case 10 · unchanged">·</span><span class="d1" title="Case 11 · gained">+</span></div><div>2 gained · 2 lost</div></div><div class="transRow"><div><b>Hybrid 1</b><br>Voice</div><div class="tScore">9 → 9<small> / 12</small></div><div class="tMarks"><span class="d0" title="Case 00 · unchanged">·</span><span class="d-1" title="Case 01 · lost">−</span><span class="d0" title="Case 02 · unchanged">·</span><span class="d1" title="Case 03 · gained">+</span><span class="d0" title="Case 04 · unchanged">·</span><span class="d-1" title="Case 05 · lost">−</span><span class="d0" title="Case 06 · unchanged">·</span><span class="d0" title="Case 07 · unchanged">·</span><span class="d0" title="Case 08 · unchanged">·</span><span class="d0" title="Case 09 · unchanged">·</span><span class="d0" title="Case 10 · unchanged">·</span><span class="d1" title="Case 11 · gained">+</span></div><div>2 gained · 2 lost</div></div><div class="transRow"><div><b>Frontier 2</b><br>Verification</div><div class="tScore">8 → 9<small> / 12</small></div><div class="tMarks"><span class="d0" title="Case 00 · unchanged">·</span><span class="d0" title="Case 01 · unchanged">·</span><span class="d1" title="Case 02 · gained">+</span><span class="d-1" title="Case 03 · lost">−</span><span class="d1" title="Case 04 · gained">+</span><span class="d0" title="Case 05 · unchanged">·</span><span class="d0" title="Case 06 · unchanged">·</span><span class="d0" title="Case 07 · unchanged">·</span><span class="d-1" title="Case 08 · lost">−</span><span class="d1" title="Case 09 · gained">+</span><span class="d0" title="Case 10 · unchanged">·</span><span class="d0" title="Case 11 · unchanged">·</span></div><div>3 gained · 2 lost</div></div><div class="transRow"><div><b>Open Weight 2</b><br>Creation</div><div class="tScore">5 → 7<small> / 12</small></div><div class="tMarks"><span class="d0" title="Case 00 · unchanged">·</span><span class="d0" title="Case 01 · unchanged">·</span><span class="d-1" title="Case 02 · lost">−</span><span class="d0" title="Case 03 · unchanged">·</span><span class="d1" title="Case 04 · gained">+</span><span class="d0" title="Case 05 · unchanged">·</span><span class="d0" title="Case 06 · unchanged">·</span><span class="d0" title="Case 07 · unchanged">·</span><span class="d1" title="Case 08 · gained">+</span><span class="d0" title="Case 09 · unchanged">·</span><span class="d0" title="Case 10 · unchanged">·</span><span class="d1" title="Case 11 · gained">+</span></div><div>3 gained · 1 lost</div></div>
+<p><b>What changed in the two gains?</b> On case 03, the original science call timed out. On case 11, the listener misheard “red 19”. The double transplant passed both. Its only miss was a vision timeout. Fresh calls can vary even when an organ stays the same.</p>
+<details><summary>Study design, model pairs and limits</summary>
+<p>The three originals and five variants each ran once per case. The original bodies ran again on these new inputs, so their totals differ from the earlier speech final. Each task required all eleven checks. Provider errors counted as misses. No physical energy was metered.</p>
+<p>Frontier received Hybrid’s Qwen3-VL-8B → GPT-5.5 verifier. Open Weight received Hybrid’s Qwen3-14B → GPT Image 2 renderer. Both new combinations cross league boundaries. League standings are unchanged.</p>
+<p>The double transplant gained two, lost none and tied ten against Hybrid 1. The exact two-sided paired test gives p = 0.50. Twelve tasks cannot establish a reliable advantage or prove that the two organs work better together.</p></details>
+<a href="/ai-constellation/transplants-dec26.zip" download>Download the 96 trial records, model pairs and audio ↓</a>
+</section>
 
 <div class="pairhub screen" id="pairing"><small>DECEMBER 2026 &nbsp; / &nbsp; ROUND ROBIN</small><h2>132 pairs rated</h2>
 <p>198 matches completed. Six lineups tested across ten cases each. Frontier and Hybrid use GPT Realtime 2.1.</p><div class="browse"><a href="/ai-constellation/pairing/#standings">Ratings by task ↗</a><a href="/ai-constellation/pairing/#finals">Connected trials ↗</a><a href="/ai-constellation/pairing/round-robin.zip">Evidence ↓</a></div></div>

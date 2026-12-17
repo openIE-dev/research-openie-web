@@ -11,3 +11,7 @@ Live trials use faster-whisper Base.en for listening and speech readback where a
 ## December revision 2
 
 The December roster replaced two unavailable speech models with two voice configurations of a single OpenAI realtime model. The recorded scores use Whisper Base.en readback of the generated audio. Run recount.py in the published ZIP to check all 132 entries, 198 matches and 60 connected cases. The old original_voice.py file is retained for historical reference only.
+
+## Double transplant
+
+The revision 6 service adds hybridBoth (Hybrid S+V). Its Science and Voice pairs are those of frontier2. The remaining nine match hybrid1. The chart demo is a separate workload from the matched speech study. The recorded hybridBoth demo is a real run using cue 6 and bars [5,7,6,10]. The live check exercises the fourth lineup. All four recorded examples are checked on both screen sizes. The 96-attempt study archive is public/ai-constellation/transplants-dec26.zip.
