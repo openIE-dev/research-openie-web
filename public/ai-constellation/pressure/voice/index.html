@@ -1,0 +1,117 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI Has A Body · Voice and readback</title>
+<style>
+@font-face{font-family:Space;src:url(../../pairing/space-grotesk-latin.woff2)}
+:root{color-scheme:dark;--ink:#f5f4fa;--dim:#b9c5d6;--line:#313c55;--a:#84e6c5;--g:#f5c16f;--b:#8fbfff;--pink:#ffa9bf;--panel:#111c31}
+*{box-sizing:border-box}
+body{margin:0;background:#090f1d;color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+main{max-width:1250px;padding:0 5%;margin:auto}
+a{color:var(--a);text-underline-offset:4px}
+nav,header,.spread,.bar,.opts{display:flex;align-items:center;gap:15px;flex-wrap:wrap}
+nav{padding:20px 0;border-bottom:1px solid var(--line);font-size:14px}
+nav a{text-decoration:none}
+.brand{font:650 18px Space;color:var(--ink);margin-right:auto}
+section{padding:42px 0;border-top:1px solid var(--line)}
+header{padding:45px 0 28px;justify-content:space-between}
+h1,h2,h3{font:600 clamp(29px,3vw,42px)/1.09 Space,sans-serif;letter-spacing:-.04em;margin:10px 0 14px}
+h1{font-size:clamp(36px,5.1vw,67px);max-width:17ch}h3{font-size:23px;letter-spacing:-.02em}
+p{color:var(--dim);max-width:76ch;margin:10px 0 18px}
+.k,.label{color:var(--g);font:600 11px/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.1em}
+button,select{color:var(--ink);background:#16243b;border:1px solid #43536c;border-radius:6px;padding:11px 14px;font:600 14px/1.3 system-ui;cursor:pointer;max-width:100%}
+button:hover,button[aria-pressed=true],select:focus{background:#17373a;color:var(--a);border-color:var(--a)}
+button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--g);outline-offset:3px}
+.spread{justify-content:space-between}.small,small{font-size:13px;color:var(--dim)}
+.opts{gap:5px}.opts button{flex:1;white-space:nowrap}
+.frame{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(240px,.9fr);gap:30px;align-items:start}
+table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:12px 7px;border-top:1px solid var(--line)}th:first-child,td:first-child{text-align:left}
+th{font-weight:500;color:var(--dim);font-size:12px}td b{font-size:16px;color:var(--ink)}
+.card{padding:22px;background:var(--panel);border-top:2px solid var(--a);min-width:0}
+.card p{font-size:15px;margin-bottom:8px}
+.strip{display:grid;gap:3px;grid-template-columns:repeat(var(--n),minmax(0,1fr));min-width:105px}
+.strip i{display:block;height:18px;background:#343f55;border-radius:2px}
+.strip .p{background:var(--a)}.strip .q{background:var(--g)}
+.best{background:#102b30}.best td:nth-child(3){color:var(--a);font-weight:700}
+#map{margin:18px 0}.organ{display:grid;grid-template-columns:minmax(136px,.87fr) 1.65fr 20px 1.65fr 75px;align-items:center;gap:14px;border-top:1px solid var(--line);padding:10px 0;font-size:14px}
+.org{font-weight:600;text-align:left;padding:9px 10px}
+.organ a{color:var(--ink);text-decoration-style:dotted;text-decoration-color:#96adc1}
+div,td{overflow-wrap:anywhere}.badge{font:600 13px ui-monospace,monospace;text-align:right}
+.organ em{font-style:normal;color:var(--g)}
+#round{padding-bottom:30px}
+.legend{display:flex;gap:15px;flex-wrap:wrap;font-size:13px;color:var(--dim);margin:14px 0 0}
+.legend b{color:var(--a)}.legend b:nth-child(2){color:var(--g)}
+details{padding:16px 0;border-top:1px solid var(--line)}summary{color:var(--a);cursor:pointer}
+.pass{color:var(--a)}.fail{color:var(--pink)}.soft{color:var(--g)}
+#sample img{width:78px;border:1px solid var(--line);border-radius:6px}
+audio{width:100%;max-width:320px;height:38px}
+.sources{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 22px}
+.source{font-size:14px;border-top:1px solid var(--line);padding:12px 0}
+.caption{margin:10px 0 16px;font-size:13px;line-height:1.55}
+.trace{display:flex;flex-wrap:wrap;gap:6px}
+.trace span{background:var(--panel);padding:6px 8px;border-radius:4px;font-size:13px}
+#qual td:nth-child(2),#qual th:nth-child(2){text-align:left}
+#qual td:nth-child(2){width:44%}
+footer{margin:20px 0 54px;font-size:13px;color:var(--dim)}
+@media(max-width:820px){.frame,.sources{grid-template-columns:1fr}.organ{grid-template-columns:1fr 18px 1fr 58px;gap:9px}.org{grid-column:1/-1}.card{padding:15px}header{padding:24px 0}.frame{gap:16px}section{padding:26px 0}td,th{padding:9px 3px}.strip{min-width:65px;gap:2px}.strip i{height:13px}.bar{gap:7px}.brand{width:100%}}
+@media(max-width:530px){table,td b,.organ{font-size:12px}.opts button,button,select{font-size:13px;padding:10px}th{font-size:11px}.compact{display:none}.organ{grid-template-columns:1fr 12px 1fr 40px}#qual td:nth-child(2){width:52%}.strip{min-width:55px;gap:1px}.badge{font-size:11px}.k{letter-spacing:.04em}.opts{width:100%}}
+.voices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:18px 0}
+.voices audio,#input audio{display:block;width:100%;margin:14px 0}
+#input{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+#listen35 .card:last-child{background:#0e282c}
+#listen35 .card:first-child{border-color:#f1b26f}
+#listen35 .k{color:var(--dim)}
+#listen35 .card{padding:16px}
+#listen35 p{overflow-wrap:anywhere}
+#summary{margin-bottom:30px}
+#summary b{font:600 28px Space;color:var(--a)}
+#summary p{margin-bottom:0}
+@media(max-width:780px){.voices,#input{grid-template-columns:1fr}#summary{gap:8px}#summary .card{padding:14px}td,th{padding:8px 4px}#summary b{font-size:22px}}
+</style></head><body><main>
+<nav><a class=brand href="https://research.joulesperbit.ai/ai-constellation/">AI Has A Body ↗</a><a href="#hear">Listen</a><a href="#compare">All variants</a><a href="#fixture">Input audit</a><a href="try/">Try a repaired body ↗</a></nav>
+<header><div><div class=k>17 Dec 2026 · 24 new tasks · 72 body runs</div><h1>Did the body say what it meant?</h1></div></header>
+<p>Before speaking, check the four fields against the body’s own state. After speaking, check the listener’s transcript. On a mismatch, restore the fields from that state and speak once more with pauses. The body never sees the answer key.</p>
+<div id=summary class=voices>
+<div class=card>Frontier API<br><b>23 / 24</b><p>Unchanged reference</p><a href="../">Tournament ratings →</a></div>
+<div class=card>Hybrid<br><b>20 → 21 / 24</b><p>Recovered the missing status</p><a href="try/?body=Hybrid1&amp;case=16">Try Hybrid →</a></div>
+<div class=card>Open + Gemma<br><b>19 → 19 / 24</b><p>Five misses outside voice</p><a href="try/?body=OpenGemma&amp;case=1">Try Open Weight →</a></div></div>
+<p class=caption>Original run including one incomplete input. Excluding that request gives Frontier 23/23, Hybrid 20 → 21/23, and Open 19 → 19/23. See the <a href="#fixture">input audit</a> for the separate retest.</p>
+<section id="hear"><div class=k>01 / Compare recordings</div><h2>Which field was lost?</h2>
+<select id=which aria-label="Choose a recorded failure"><option>Hybrid · missing status</option><option>Hybrid · blue or BLU?</option><option>Open · thirty-one</option><option selected>Hybrid · fresh case 16</option></select>
+<p id=want></p><div id=listen35 class=voices></div>
+<p>On the three earlier failures, restoring the fields and adding pauses passed 12 of 12 repeat attempts. Speaking the original text again passed 3 of 12. Each example was repeated four times.</p><p id=explain></p>
+<p class=caption>Recordings are synthetic. Whisper Large v3 Turbo is the scoring listener. MAI Transcribe 2 heard the same audio as a diagnostic check. The first three examples show take one from the historical failure replays. The last uses fresh data.</p></section>
+<section id="compare"><div class=k>02 / Connected bodies</div><h2>How many finished all 11 stages?</h2>
+<table><thead><tr><th>Voice intervention</th><th>Hybrid</th><th>Open + Gemma</th></tr></thead>
+<tr><td>Original voice pair</td><td>20</td><td>19</td></tr>
+<tr class=best><td>Check fields and retry on disagreement</td><td>21</td><td>19</td></tr>
+<tr><td>Change writer</td><td>21</td><td>19</td></tr>
+<tr><td>Always add pauses</td><td>19</td><td>18</td></tr>
+<tr><td>Change writer and always add pauses</td><td>20</td><td>18</td></tr>
+<tr><td>Maximum with these ten other stages</td><td>21</td><td>19</td></tr>
+</table>
+<p>The repair used one extra synthesis and readback in Hybrid and three in Open. It reached the ceiling set by the other ten stages in each body. A writer swap alone reached the same scores. Always adding pauses lost one task in each league.</p>
+<p>Hybrid kept Eleven v4 Turbo. Its alternate writer was GPT-6.3 Astra. Open kept Kokoro and tested Gemma 4 31B IT. The original writer in both was Qwen3.8 27B. Frontier used GPT-6.3 Astra and Eleven v4 Turbo.</p>
+<p>Hybrid’s two remaining misses on complete inputs came from interpreting a historical request as current and miscomputing available credits. Open’s four came from vision, reasoning, recovery and verification.</p>
+<p class=caption>Within each run all speech variants used the same upstream state and flag. Identical calls were shared. The cases are related synthetic tasks. A one-case gain does not establish general superiority. Simulated credits, temporary ledger, unmetered energy.</p>
+</section>
+<section id="fixture"><div class=k>03 / Input audit</div><h2>The missing destination</h2>
+<p>Every body failed case 11. Listening revealed that the synthetic speaker skipped the opening sentence naming the green desk. We retained the original results, changed the opening to “The green desk requested the median” and verified the new audio before retesting all three.</p>
+<div id=input><div>Original cue<audio controls preload=none aria-label="Incomplete request" src="media/08feecf57f6a7f23e49a6c.wav"></audio></div><div>Corrected cue<audio controls preload=none aria-label="Corrected request" src="media/86448221067a98c9c83317.wav"></audio></div></div>
+<p>All three recovered the correct station and operation. Frontier finished all eleven stages. Hybrid produced an empty flag instruction. Open first failed at vision. Replacing only this case with the fresh runs gives Frontier 24 of 24, Hybrid 21 and Open 19 after voice repair. Unchanged stages ran again and could vary.</p>
+</section><footer><div class=bar><a href="standings.csv">Standings</a><a href="cases.csv">Stage results</a><a href="replays.csv">Replay data</a><a href="corrected-case.csv">Retest</a><a href="teams.json">Lineups</a><a href="Evidence.zip">Evidence · 23 MB ↓</a></div></footer></main>
+<script>
+const samples=[[{"label":"Original recording","heard":"Yellow 4 374.","other":"Yellow 4, 374.","audio":"media/44046517e55b1d24ebcaa3.mp3"},{"label":"Same text, new recording","heard":"Yellow 4, 374.","other":"Yellow 4, 374.","audio":"media/ec8f31a58d62165b876bd2.mp3"},{"label":"Fields restored with pauses","heard":"Yellow.  4.  Check.  374.","other":"Yellow. Four. Check. 374.","audio":"media/83a304e2da9bb60ade6b6d.mp3"}],[{"label":"Original recording","heard":"BLU25.  Check 230.","other":"Blue 25, check 230.","audio":"media/ae06d087cc5b1fec8dfa58.mp3"},{"label":"Same text, new recording","heard":"Blue 25.  Check 230.","other":"Blue 25. Check 230.","audio":"media/8b0d870a0d4c2bfed6be54.mp3"},{"label":"Fields restored with pauses","heard":"Blue.  25.  Check.  230.","other":"Blue. 25. Check. 230.","audio":"media/49711149ae5023164628f0.mp3"}],[{"label":"Original recording","heard":"Green 30, one saved 532.","other":"Green 31 saved 532.","audio":"media/49dd2adeabe01840132e64.mp3"},{"label":"Same text, new recording","heard":"Green 30, one saved 532.","other":"Green 31 saved 532.","audio":"media/334cbca0b7fda3ff4f7936.mp3"},{"label":"Fields restored with pauses","heard":"Green 31 saved 532.","other":"Green 31, saved 532.","audio":"media/93e9e6ecd7a14842af9630.mp3"}],[{"label":"Original recording","heard":"Green 24.  Green 786.","other":"Green 24. Green 786.","audio":"media/2de45edf4a78b92f691a3b.mp3"},{"label":"Pauses only","heard":"green 24 green 786","other":"Green: 24. Green: 786.","audio":"media/d64d8516173e827604b39d.mp3"},{"label":"Fields restored with pauses","heard":"Green.  24.  Check.  786.","other":"Green: 24. Check: 786.","audio":"media/e75c8ff27c021be0fa332e.mp3"}]],el=(t,s)=>{const x=document.createElement(t);x.textContent=s;return x},$=id=>document.getElementById(id)
+const targets=['yellow 4 check 374','blue 25 check 230','green 31 saved 532','green 24 check 786']
+const notes=['The writer omitted “check”. Repeating the original text failed all four times. Restoring the status passed four times.','Whisper returned “BLU25” for the original. MAI recovered “Blue 25”. Three of four plain retries passed, as did all four repairs.','Whisper split 31 in the original. MAI recovered it. All four plain retries failed Whisper and all four repairs passed.','The writer repeated “green” instead of saying “check”. Adding pauses preserved the error. Rebuilding the message recovered the entire task.']
+function show(){
+ const i=$('which').selectedIndex
+ $('want').textContent='The body intended “'+targets[i]+'”.'
+ $('explain').textContent=notes[i]
+ $('listen35').replaceChildren()
+ for(const row of samples[i]){
+  const d=el('div',''),a=el('audio','')
+  d.className='card';a.controls=true;a.preload='none';a.setAttribute('aria-label',row.label);a.src=row.audio
+  d.append(el('b',row.label),a,el('div','Whisper'),el('p',row.heard),el('div','MAI'),el('p',row.other))
+  $('listen35').append(d)
+ }
+}
+$('which').onchange=show;show()
+</script></body></html>

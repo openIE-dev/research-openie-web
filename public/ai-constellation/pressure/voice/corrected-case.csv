@@ -1,0 +1,12 @@
+team,case,path,transcript,intent,voice,complete,misses
+OpenGemma,11,base,"The green desk requested the median,  Wait, change the calculation to the maximum minus minimum. Keep that desk.",green range,False,0,"Vision, Science, Reasoning, Computer use, Verification, Generative creation"
+OpenGemma,11,guard,"The green desk requested the median,  Wait, change the calculation to the maximum minus minimum. Keep that desk.",green range,False,0,"Vision, Science, Reasoning, Computer use, Verification, Generative creation"
+OpenGemma,11,swap,"The green desk requested the median,  Wait, change the calculation to the maximum minus minimum. Keep that desk.",green range,False,0,"Vision, Science, Reasoning, Computer use, Verification, Generative creation"
+OpenGemma,11,pauses,"The green desk requested the median,  Wait, change the calculation to the maximum minus minimum. Keep that desk.",green range,False,0,"Vision, Science, Reasoning, Computer use, Verification, Generative creation"
+OpenGemma,11,both,"The green desk requested the median,  Wait, change the calculation to the maximum minus minimum. Keep that desk.",green range,False,0,"Vision, Science, Reasoning, Computer use, Verification, Generative creation"
+Hybrid1,11,base,"The green desk requested the median. Wait, change the calculation to the maximum minus minimum. Keep that desk.",green range,True,0,Generative creation
+Hybrid1,11,guard,"The green desk requested the median. Wait, change the calculation to the maximum minus minimum. Keep that desk.",green range,True,0,Generative creation
+Hybrid1,11,swap,"The green desk requested the median. Wait, change the calculation to the maximum minus minimum. Keep that desk.",green range,True,0,Generative creation
+Hybrid1,11,pauses,"The green desk requested the median. Wait, change the calculation to the maximum minus minimum. Keep that desk.",green range,True,0,Generative creation
+Hybrid1,11,both,"The green desk requested the median. Wait, change the calculation to the maximum minus minimum. Keep that desk.",green range,True,0,Generative creation
+Frontier1,11,base,"The green desk requested the median. Wait, change the calculation to the maximum minus minimum. Keep that desk.",green range,True,1,

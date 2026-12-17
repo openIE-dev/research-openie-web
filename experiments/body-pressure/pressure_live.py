@@ -4,7 +4,8 @@ app=modal.App('openie-body-pressure')
 image=modal.Image.debian_slim(python_version='3.12').apt_install('fonts-dejavu-core').pip_install('httpx','Pillow','fastapi[standard]').add_local_dir(str(Path(__file__).parent/'fixtures'),remote_path='/fixtures')
 secret=modal.Secret.from_name('body-lab-inference')
 
-def go(d,audio,roster,body,emit):
+def go(d,audio,roster,body,emit,voice_check=False):
+ report={}
  import httpx,threading,sqlite3,random
  from concurrent.futures import ThreadPoolExecutor,Future
  from PIL import Image,ImageDraw,ImageFont
@@ -170,6 +171,18 @@ def go(d,audio,roster,body,emit):
    def valid(t):return words(t) in ([gold,str(truth),expect,str(d['tx'])],[gold]+saynum(truth)+[expect,str(d['tx'])])
    filename=ask(b,txt[:70] or 'No answer',kind='tts')
    speech=ask('openai/whisper-large-v3-turbo','mp3',media[filename],'asr')
+   if voice_check:
+    def local(t):
+     return words(t) in ([color,str(result),status,str(d['tx'])],[color]+saynum(result)+[status,str(d['tx'])])
+    repair=not (local(txt) and local(speech))
+    report.update(repair=repair,initial=[txt[:140],speech[:180]])
+    if repair:
+     report['before']=b64(media[filename])
+     packet=[str(color),str(result),status,str(d['tx'])]
+     txt=' '.join(packet)
+     filename=ask(b,', '.join(packet)+'.',kind='tts')
+     speech=ask('openai/whisper-large-v3-turbo','mp3',media[filename],'asr')
+    report['aligned']=local(txt) and local(speech)
    return ret(valid(txt),valid(txt) and valid(speech),[txt,speech,filename])
   tint=dict(saved='green',held='red',check='yellow').get(status,'blue')
   target=dict(saved='green',held='red',check='yellow')[expect]
@@ -198,6 +211,7 @@ def go(d,audio,roster,body,emit):
    if j in (9,10):
     files['speech' if j==9 else 'flag']=b64(media[out[2]])
     out=out[:2]
+   if j==9:files.update(report)
    if j==0:files['transcript']=log[row['calls'][0]]['output'][:400]
    if j in (2,7,8):
     files['panel']=b64(media[row['calls'][int(j==7)]+'.png'])
@@ -218,11 +232,12 @@ def lab():
  teams=json.loads((root/'teams.json').read_text())
  tasks=json.loads((root/'tasks.json').read_text())
  followup=json.loads((root/'transplants/tasks.json').read_text())
+ voice=json.loads((root/'voice/tasks.json').read_text())
  api=FastAPI(docs_url=None,redoc_url=None,openapi_url=None)
  origins=['https://research.joulesperbit.ai','https://research.openie.dev']
  api.add_middleware(CORSMiddleware,allow_origins=origins,allow_methods=['POST','GET'],allow_headers=['content-type'])
  @api.get('/status')
- def status():return dict(revision=2,transplants=len(followup),stacks=list(teams),cases=len(tasks))
+ def status():return dict(revision=3,voice=len(voice),transplants=len(followup),stacks=list(teams),cases=len(tasks))
  @api.post('/run')
  async def run(request:Request):
   def fail(msg,status=400):return JSONResponse({'error':msg},status)
@@ -232,14 +247,17 @@ def lab():
   try:
    req=await request.json()
    mode,n,v=req['stack'],req['cue'],req['values']
-   if mode in ('Open1','OpenGemma') and type(n)==int and len(tasks)<=n<len(tasks)+len(followup):
-    pass
-   elif mode=='OpenGemma' or type(n)!=int or not 0<=n<len(tasks):raise ValueError()
-   if set(req)!={'stack','cue','values'} or mode not in teams:raise ValueError()
+   if set(req)!={'stack','cue','values'} or type(n)!=int or mode not in teams:raise ValueError()
+   if 0<=n<len(tasks) and mode!='OpenGemma':
+    study,task='',tasks[n]
+   elif 12<=n<12+len(followup) and mode in ('Open1','OpenGemma'):
+    study,task='transplants',followup[n-12]
+   elif 28<=n<28+len(voice) and mode in ('Hybrid1','OpenGemma'):
+    study,task='voice',voice[n-28]
+   else:raise ValueError()
    if type(v)!=list or len(v)!=7 or any(type(x)!=int or not 5<=x<=29 for x in v):raise ValueError()
   except Exception:return fail('Choose a lineup, a case and seven integers from 5 to 29.')
-  is_swap=n>=len(tasks)
-  d=copy.deepcopy(followup[n-len(tasks)] if is_swap else tasks[n])
+  d=copy.deepcopy(task)
   it=iter(v)
   d['samples']=[x if i in d['invalid'] else next(it) for i,x in enumerate(d['samples'])]
   e=d['expected']
@@ -252,13 +270,13 @@ def lab():
   for slot in range(30):
    if await limits.put.aio(('day',now//86400,slot),True,skip_if_exists=True):break
   else:return fail('Today’s shared trial limit has been reached. Replays remain available until starts reset at midnight UTC.',429)
-  return StreamingResponse(play(d,mode,is_swap),media_type='application/x-ndjson',headers={'Cache-Control':'no-store','X-Accel-Buffering':'no'})
- def play(d,mode,is_swap):
+  return StreamingResponse(play(d,mode,study),media_type='application/x-ndjson',headers={'Cache-Control':'no-store','X-Accel-Buffering':'no'})
+ def play(d,mode,study):
   q=queue.Queue()
   def emit(**obj):q.put(json.dumps(obj,separators=(',',':'))+'\n')
   def work():
-   cue_dir=root/'transplants' if is_swap else root
-   try:go(d,(cue_dir/f"{d['n']}.wav").read_bytes(),teams,teams[mode],emit)
+   cue_dir=root/study
+   try:go(d,(cue_dir/f"{d['n']}.wav").read_bytes(),teams,teams[mode],emit,voice_check=study=='voice')
    except Exception:emit(error='Trial interrupted. No score for this run.')
    finally:q.put(None)
   threading.Thread(target=work,daemon=True).start()

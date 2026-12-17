@@ -1,0 +1,40 @@
+team,case,take,arm,text,whisper,mai,pass_whisper,pass_mai,file,sha256
+Hybrid1,2,1,archive,yellow 4 374,Yellow 4 374.,"Yellow 4, 374.",0,0,44046517e55b1d24ebcaa3.mp3,44046517e55b1d24ebcaa3489b56896e17f7e522b3a07d7867cbc2870ef38991
+Hybrid1,2,1,guard,"yellow, 4, check, 374.",Yellow.  4.  Check.  374.,Yellow. Four. Check. 374.,1,1,83a304e2da9bb60ade6b6d.mp3,83a304e2da9bb60ade6b6dbac16abaa38e7e3c2b91aef803f29a5a2e9f833a27
+Hybrid1,2,1,retry,yellow 4 374,"Yellow 4, 374.","Yellow 4, 374.",0,0,ec8f31a58d62165b876bd2.mp3,ec8f31a58d62165b876bd2045e732f1d87db731cb15d7a7959122480f41a175c
+Hybrid1,2,1,words,"yellow, four, check, 374.",yellow.  4.  Check.  374.,Yellow. Four. Check. 374.,1,1,77bb98ef26951b4600576b.mp3,77bb98ef26951b4600576b04a7434fb08bfde84bfb3f4cf8c9782a6bd96c8bd7
+Hybrid1,2,2,guard,"yellow, 4, check, 374.",Yellow.  4.  Check.  374.,Yellow. Four. Check. 374.,1,1,33d526f160d7330019d090.mp3,33d526f160d7330019d0901ff3d3842b7a53c097abb0945e30361966c27c1abd
+Hybrid1,2,2,words,"yellow, four, check, 374.",yellow 4 check 374,Yellow. Four. Check. 374.,1,1,c77c9a973cb835e4763dc5.mp3,c77c9a973cb835e4763dc51b7ecfc5d766b1be69ae0e6afcb8b0b70cf9707ca8
+Hybrid1,2,2,retry,yellow 4 374,Yellow 4 374.,"Yellow 4, 374.",0,0,d52d529cef7ee94a198f9b.mp3,d52d529cef7ee94a198f9b0de756018a88bc430d2c729c25fa33316e9efbe439
+Hybrid1,2,3,words,"yellow, four, check, 374.",Yellow.  4.  Check.  374.,Yellow. Four. Check. 374.,1,1,67e00472ac0af12f8c112a.mp3,67e00472ac0af12f8c112a69795440cbea9d665e2fbdbf3c7a70510ed1c3279b
+Hybrid1,2,3,guard,"yellow, 4, check, 374.",yellow.  4.  Check.  374.,Yellow. Four. Check. 374.,1,1,98f21d4eef2c255296b3ad.mp3,98f21d4eef2c255296b3adce3c76a97dff5b98b398d8d646c25a4e8cf662f378
+Hybrid1,2,3,retry,yellow 4 374,"Yellow 4, 374.","Yellow 4, 374.",0,0,1da8ec8069bf5369ff4bb2.mp3,1da8ec8069bf5369ff4bb2834dc57ca33f62734613efc1a367f689433e771e5b
+Hybrid1,2,4,guard,"yellow, 4, check, 374.",Yellow.  4.  Check.  374.,Yellow. Four. Check. 374.,1,1,695d7a0682621d72b4f07b.mp3,695d7a0682621d72b4f07b0e9bcc23c54718fae666784d3b0406c1a9f938e797
+Hybrid1,2,4,words,"yellow, four, check, 374.",yellow.  4.  Check.  374.,Yellow. 4. Check. 374.,1,1,d6a8495145462226355dc8.mp3,d6a8495145462226355dc82a0dddf9123ca8fed87503292f60a8aa11cb31f029
+Hybrid1,2,4,retry,yellow 4 374,"Yellow 4, 374.","Yellow 4, 374.",0,0,cb7beded103a33a6366e88.mp3,cb7beded103a33a6366e88d52fd2e254982aff1f415dbc94ec4393a34965f15c
+Hybrid1,5,1,archive,blue 25 check 230,BLU25.  Check 230.,"Blue 25, check 230.",0,1,ae06d087cc5b1fec8dfa58.mp3,ae06d087cc5b1fec8dfa5829cedcd63dcd9839ec17a71bc7efa56e4149c52bad
+Hybrid1,5,1,words,"blue, twenty five, check, 230.",Blue.  25.  Check.  230.,"Blue, 25. Check, 230.",1,1,5ccf44e6c611b7389e5e1c.mp3,5ccf44e6c611b7389e5e1cac56b5aeae37edc2c8502859b54778851324dd7383
+Hybrid1,5,1,guard,"blue, 25, check, 230.",Blue.  25.  Check.  230.,Blue. 25. Check. 230.,1,1,49711149ae5023164628f0.mp3,49711149ae5023164628f0b695a06ae70c85907973cbf49aea18c73454ec88c4
+Hybrid1,5,1,retry,blue 25 check 230,Blue 25.  Check 230.,Blue 25. Check 230.,1,1,8b0d870a0d4c2bfed6be54.mp3,8b0d870a0d4c2bfed6be547a291c53b4d4d3029caae0b982c99e91b725dc70a3
+Hybrid1,5,2,guard,"blue, 25, check, 230.",Blue.  Twenty-five.  Check.  230.,"Blue, 25. Check, 230.",1,1,6a102a8b6c5083a90729ce.mp3,6a102a8b6c5083a90729ce27acabb5fd1c5e7fcbf5418ddf1b8d0d4a07f517ef
+Hybrid1,5,2,retry,blue 25 check 230,"Blue 25, check 230.","Blue 25, check 230.",1,1,ae880330fcbb11dc9ee241.mp3,ae880330fcbb11dc9ee2415b2ea0456bf170670c0ff0776d228ee0ff5be335bb
+Hybrid1,5,2,words,"blue, twenty five, check, 230.",Blue.  25.  Check.  230.,Blue. 25. Check. 230.,1,1,57309920974b8edd2b25fb.mp3,57309920974b8edd2b25fbe98f012962e3ccc6ccbf042e76383c1df4f0ad5396
+Hybrid1,5,3,words,"blue, twenty five, check, 230.",Blue.  25.  Check.  230.,Blue. 25. Check. 230.,1,1,ddb80bce4e3e7701562724.mp3,ddb80bce4e3e7701562724c987b3362a22c778e3da4c663577ce325e7f13ebdf
+Hybrid1,5,3,guard,"blue, 25, check, 230.",Blue.  Twenty-five.  Check.  230.,Blue. 25. Check. 230.,1,1,ec7d35a886704ca60e8905.mp3,ec7d35a886704ca60e8905bea238a9e45ccce61391edf503cc5f8b698977116a
+Hybrid1,5,3,retry,blue 25 check 230,"Blue 25, check 230.","Blue 25, check 230.",1,1,30eb087a8513ac1c63c76e.mp3,30eb087a8513ac1c63c76e8be01ffd5525f109e8c668e8776fd09abe2c22e9fc
+Hybrid1,5,4,retry,blue 25 check 230,BLU25.  Check 230.,"Blue 25, check 230.",0,1,a6dc257c3939c73991a7a2.mp3,a6dc257c3939c73991a7a2dde5d5a6428a6a87c5dd9f88b2dc1c1ad085dc8600
+Hybrid1,5,4,guard,"blue, 25, check, 230.",Blue.  25.  Check.  230.,"Blue, 25. Check, 230.",1,1,f5a682d997eeb9a9c0db9d.mp3,f5a682d997eeb9a9c0db9de83fafd0c48535fbb8ff1bb5dc6d955ad0bc0e56a8
+Hybrid1,5,4,words,"blue, twenty five, check, 230.",Blue.  25.  Check.  230.,Blue. 25. Check. 230.,1,1,e3d0274f6c424fe704e9fa.mp3,e3d0274f6c424fe704e9fa27f7e816c7ad96f1d8c7f954573c55925e88498fc3
+OpenGemma,3,1,archive,green 31 saved 532,"Green 30, one saved 532.",Green 31 saved 532.,0,1,49dd2adeabe01840132e64.mp3,49dd2adeabe01840132e6421f8464292f205146aac15e8e34ed47295a6454b11
+OpenGemma,3,1,guard,"green, 31, saved, 532.",Green 31 saved 532.,"Green 31, saved 532.",1,1,93e9e6ecd7a14842af9630.mp3,93e9e6ecd7a14842af9630dcd979c20277922f9284fcf50615502576746712ee
+OpenGemma,3,1,retry,green 31 saved 532,"Green 30, one saved 532.",Green 31 saved 532.,0,1,334cbca0b7fda3ff4f7936.mp3,334cbca0b7fda3ff4f7936df812d3e19041cb2b25ffafa3dea908cc239b8d6ea
+OpenGemma,3,1,words,"green, thirty one, saved, 532.",Green 31 saved 532.,"Green 31, saved 532.",1,1,443584c087f82501051fa4.mp3,443584c087f82501051fa41938f6b9d595cfbbf09eed770aef86325fb75b9c00
+OpenGemma,3,2,words,"green, thirty one, saved, 532.",Green 31 saved 532.,"Green 31, saved 532.",1,1,8186b405d6747526991f1c.mp3,8186b405d6747526991f1ca78c1b6e4605a8d0cce6a06fe3cba13cd97484ab74
+OpenGemma,3,2,retry,green 31 saved 532,Green 31 saved 500 and 32.,Green 31 saved 532.,0,1,ac3bc87033d6815dedc4a0.mp3,ac3bc87033d6815dedc4a0c4e816a805c5d5eebd7908882bb273d5ff529dbeb1
+OpenGemma,3,2,guard,"green, 31, saved, 532.",Green 31 saved 532.,"Green 31, saved 532.",1,1,637d611d52272a376b47f7.mp3,637d611d52272a376b47f77cb24829f046de648faf8ca1a8aa17e3f0c393323a
+OpenGemma,3,3,retry,green 31 saved 532,"Green 30, one saved 532.",Green 31 saved 532.,0,1,6ee9f4344f0fda1eb5e180.mp3,6ee9f4344f0fda1eb5e18086adc738583eb9b700dbb421610f082bbc6322bd27
+OpenGemma,3,3,guard,"green, 31, saved, 532.",Green 31 saved 532.,"Green 31, saved 532.",1,1,b77d243b6de7ebcf521336.mp3,b77d243b6de7ebcf5213360c632a7a592d294d32e2301694b6d98b32abeb5b37
+OpenGemma,3,3,words,"green, thirty one, saved, 532.",Green 31 saved 532.,"Green 31, saved 532.",1,1,8af6fe5e8797f9753e58db.mp3,8af6fe5e8797f9753e58db8b48b051eb8f4152231200969dca61f2c9aa3aa10f
+OpenGemma,3,4,guard,"green, 31, saved, 532.",Green 31 saved 532.,"Green 31, saved 532.",1,1,a1aec0b6ada83633934bc3.mp3,a1aec0b6ada83633934bc3f1c27ceb1451f4927ae4b2d7c62b3de8f4b5be967a
+OpenGemma,3,4,retry,green 31 saved 532,"Green 30, one saved 532.","Green 30, one saved 532.",0,0,c24405d6c5d1dda3020348.mp3,c24405d6c5d1dda3020348a561ad27f807624037ebc8980265b142e79bcce5cc
+OpenGemma,3,4,words,"green, thirty one, saved, 532.",Green 31 saved 532.,"Green 31, saved 532.",1,1,6dde4ff791efaf20c1520f.mp3,6dde4ff791efaf20c1520f248b7ab75e7a8d2b0483ad4f21b56e473bc464845a

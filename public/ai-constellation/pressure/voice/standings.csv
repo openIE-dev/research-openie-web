@@ -1,0 +1,12 @@
+team,path,other_ten,faithful,local_read,formation,voice,complete,repair,disagreements
+OpenGemma,base,19,21,21,19,19,19,0,4
+OpenGemma,guard,19,22,22,19,19,19,3,4
+OpenGemma,swap,19,22,22,19,19,19,0,4
+OpenGemma,pauses,19,21,20,19,18,18,0,3
+OpenGemma,both,19,22,21,19,18,18,0,3
+Hybrid1,base,21,23,23,21,21,20,0,1
+Hybrid1,guard,21,24,24,22,22,21,1,1
+Hybrid1,swap,21,24,24,22,22,21,0,1
+Hybrid1,pauses,21,23,22,21,20,19,0,5
+Hybrid1,both,21,24,23,22,21,20,0,5
+Frontier1,base,23,24,24,23,23,23,0,2
