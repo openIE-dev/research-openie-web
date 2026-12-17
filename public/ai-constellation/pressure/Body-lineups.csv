@@ -1,0 +1,133 @@
+round,rank,team,league,role,first,second,qualifying,qualifying_cases,connected,connected_cases
+Challenge,1,Hybrid1,Hybrid,Audio,openai/whisper-large-v3-turbo,openai/gpt-6.3-astra,12,12,16,16
+Challenge,1,Hybrid1,Hybrid,Memory,openai/text-embedding-3-large,qwen/qwen3.8-27b,12,12,16,16
+Challenge,1,Hybrid1,Hybrid,Vision,qwen/qwen3.8-27b,openai/gpt-6.3-astra,12,12,16,16
+Challenge,1,Hybrid1,Hybrid,Science,deepseek/deepseek-v4-flash,openai/gpt-6.3-astra,12,12,16,16
+Challenge,1,Hybrid1,Hybrid,Reasoning,qwen/qwen3.8-27b,google/gemini-3.8-flash,12,12,16,16
+Challenge,1,Hybrid1,Hybrid,Recovery,google/gemini-3.8-flash,qwen/qwen3.8-27b,12,12,16,16
+Challenge,1,Hybrid1,Hybrid,Resource control,qwen/qwen3.8-27b,openai/gpt-6.3-astra,12,12,16,16
+Challenge,1,Hybrid1,Hybrid,Computer use,openai/gpt-6.3-astra,qwen/qwen3.8-27b,12,12,16,16
+Challenge,1,Hybrid1,Hybrid,Verification,qwen/qwen3.8-27b,anthropic/claude-sonnet-5.5,12,12,16,16
+Challenge,1,Hybrid1,Hybrid,Voice,qwen/qwen3.8-27b,elevenlabs/eleven-v4-turbo,12,12,16,16
+Challenge,1,Hybrid1,Hybrid,Generative creation,google/gemma-4-31b-it,openai/gpt-image-2.5-flare,12,12,16,16
+Challenge,2,Hybrid2,Hybrid,Audio,openai/whisper-large-v3-turbo,google/gemini-3.8-flash,12,12,16,16
+Challenge,2,Hybrid2,Hybrid,Memory,openai/text-embedding-3-large,deepseek/deepseek-v4-flash,12,12,16,16
+Challenge,2,Hybrid2,Hybrid,Vision,google/gemma-4-31b-it,openai/gpt-6.3-astra,12,12,16,16
+Challenge,2,Hybrid2,Hybrid,Science,qwen/qwen3.8-27b,openai/gpt-6.3-astra,12,12,16,16
+Challenge,2,Hybrid2,Hybrid,Reasoning,deepseek/deepseek-v4-flash,google/gemini-3.8-flash,12,12,16,16
+Challenge,2,Hybrid2,Hybrid,Recovery,google/gemini-3.8-flash,deepseek/deepseek-v4-flash,12,12,16,16
+Challenge,2,Hybrid2,Hybrid,Resource control,qwen/qwen3.8-27b,google/gemini-4-argon,12,12,16,16
+Challenge,2,Hybrid2,Hybrid,Computer use,openai/gpt-6.3-astra,google/gemma-4-31b-it,12,12,16,16
+Challenge,2,Hybrid2,Hybrid,Verification,google/gemma-4-31b-it,anthropic/claude-sonnet-5.5,12,12,16,16
+Challenge,2,Hybrid2,Hybrid,Voice,qwen/qwen3.8-27b,elevenlabs/eleven-v4,11,12,16,16
+Challenge,2,Hybrid2,Hybrid,Generative creation,qwen/qwen3.8-27b,openai/gpt-image-2.5-flare,12,12,16,16
+Challenge,3,Frontier1,Frontier API,Audio,microsoft/mai-transcribe-2,openai/gpt-6.3-astra,12,12,16,16
+Challenge,3,Frontier1,Frontier API,Memory,openai/text-embedding-3-small,openai/gpt-6.3-astra,12,12,16,16
+Challenge,3,Frontier1,Frontier API,Vision,openai/gpt-6.3-astra,google/gemini-4-argon,12,12,16,16
+Challenge,3,Frontier1,Frontier API,Science,google/gemini-3.8-flash,openai/gpt-6.3-astra,12,12,16,16
+Challenge,3,Frontier1,Frontier API,Reasoning,openai/gpt-6.3-astra,google/gemini-3.8-flash,12,12,16,16
+Challenge,3,Frontier1,Frontier API,Recovery,google/gemini-3.8-flash,openai/gpt-6.3-astra,12,12,16,16
+Challenge,3,Frontier1,Frontier API,Resource control,google/gemini-3.8-flash,openai/gpt-6.3-astra,12,12,16,16
+Challenge,3,Frontier1,Frontier API,Computer use,openai/gpt-6.3-astra,google/gemini-4-argon,12,12,16,16
+Challenge,3,Frontier1,Frontier API,Verification,openai/gpt-6.3-astra,anthropic/claude-sonnet-5.5,12,12,16,16
+Challenge,3,Frontier1,Frontier API,Voice,openai/gpt-6.3-astra,elevenlabs/eleven-v4-turbo,12,12,16,16
+Challenge,3,Frontier1,Frontier API,Generative creation,google/gemini-3.8-flash,openai/gpt-image-2.5-flare,12,12,16,16
+Challenge,4,Frontier2,Frontier API,Audio,openai/gpt-4o-mini-transcribe,openai/gpt-6.3-astra,12,12,16,16
+Challenge,4,Frontier2,Frontier API,Memory,openai/text-embedding-3-large,openai/gpt-6.3-astra,12,12,16,16
+Challenge,4,Frontier2,Frontier API,Vision,google/gemini-3.8-flash,google/gemini-4-argon,12,12,16,16
+Challenge,4,Frontier2,Frontier API,Science,google/gemini-4-argon,openai/gpt-6.3-astra,12,12,16,16
+Challenge,4,Frontier2,Frontier API,Reasoning,google/gemini-4-argon,google/gemini-3.8-flash,12,12,16,16
+Challenge,4,Frontier2,Frontier API,Recovery,google/gemini-3.8-flash,google/gemini-4-argon,12,12,16,16
+Challenge,4,Frontier2,Frontier API,Resource control,google/gemini-3.8-flash,google/gemini-4-argon,12,12,16,16
+Challenge,4,Frontier2,Frontier API,Computer use,openai/gpt-6.3-astra,google/gemini-3.8-flash,12,12,16,16
+Challenge,4,Frontier2,Frontier API,Verification,google/gemini-3.8-flash,anthropic/claude-sonnet-5.5,12,12,16,16
+Challenge,4,Frontier2,Frontier API,Voice,google/gemini-3.8-flash,elevenlabs/eleven-v4-turbo,12,12,16,16
+Challenge,4,Frontier2,Frontier API,Generative creation,google/gemini-3.8-flash,microsoft/mai-image-2.7,12,12,15,16
+Challenge,5,Open1,Open Weight,Audio,openai/whisper-large-v3-turbo,qwen/qwen3.8-27b,12,12,15,16
+Challenge,5,Open1,Open Weight,Memory,qwen/qwen3-embedding-4b,qwen/qwen3.8-27b,12,12,15,16
+Challenge,5,Open1,Open Weight,Vision,qwen/qwen3.8-27b,deepseek/deepseek-v4-flash,12,12,16,16
+Challenge,5,Open1,Open Weight,Science,deepseek/deepseek-v4-flash,google/gemma-4-31b-it,12,12,14,16
+Challenge,5,Open1,Open Weight,Reasoning,qwen/qwen3.8-27b,deepseek/deepseek-v4-pro,11,12,13,16
+Challenge,5,Open1,Open Weight,Recovery,qwen/qwen3.8-27b,deepseek/deepseek-v4-flash,12,12,16,16
+Challenge,5,Open1,Open Weight,Resource control,qwen/qwen3.8-27b,google/gemma-4-31b-it,12,12,16,16
+Challenge,5,Open1,Open Weight,Computer use,qwen/qwen3.8-27b,google/gemma-4-31b-it,12,12,14,16
+Challenge,5,Open1,Open Weight,Verification,qwen/qwen3.8-27b,deepseek/deepseek-v4-pro,12,12,14,16
+Challenge,5,Open1,Open Weight,Voice,qwen/qwen3.8-27b,hexgrad/kokoro-82m,12,12,13,16
+Challenge,5,Open1,Open Weight,Generative creation,google/gemma-4-31b-it,black-forest-labs/flux.2-klein-4b,12,12,13,16
+Challenge,6,Open2,Open Weight,Audio,qwen/qwen3-asr-1.7b,deepseek/deepseek-v4-flash,12,12,12,16
+Challenge,6,Open2,Open Weight,Memory,qwen/qwen3-embedding-4b,deepseek/deepseek-v4-flash,12,12,12,16
+Challenge,6,Open2,Open Weight,Vision,google/gemma-4-31b-it,deepseek/deepseek-v4-flash,12,12,16,16
+Challenge,6,Open2,Open Weight,Science,qwen/qwen3.8-27b,google/gemma-4-31b-it,12,12,12,16
+Challenge,6,Open2,Open Weight,Reasoning,qwen/qwen3.8-27b,google/gemma-4-31b-it,10,12,12,16
+Challenge,6,Open2,Open Weight,Recovery,google/gemma-4-31b-it,deepseek/deepseek-v4-flash,12,12,16,16
+Challenge,6,Open2,Open Weight,Resource control,qwen/qwen3.8-27b,deepseek/deepseek-v4-pro,12,12,16,16
+Challenge,6,Open2,Open Weight,Computer use,qwen/qwen3.8-27b,Qwen/Qwen3-VL-32B-Instruct,12,12,14,16
+Challenge,6,Open2,Open Weight,Verification,google/gemma-4-31b-it,deepseek/deepseek-v4-pro,12,12,12,16
+Challenge,6,Open2,Open Weight,Voice,deepseek/deepseek-v4-flash,hexgrad/kokoro-82m,11,12,9,16
+Challenge,6,Open2,Open Weight,Generative creation,qwen/qwen3.8-27b,black-forest-labs/flux.2-klein-4b,12,12,12,16
+Pressure,1,Frontier1,Frontier API,Audio,microsoft/mai-transcribe-2,openai/gpt-6.3-astra,11,12,12,12
+Pressure,1,Frontier1,Frontier API,Memory,openai/text-embedding-3-small,openai/gpt-6.3-astra,12,12,12,12
+Pressure,1,Frontier1,Frontier API,Vision,openai/gpt-6.3-astra,google/gemini-4-argon,12,12,12,12
+Pressure,1,Frontier1,Frontier API,Science,google/gemini-4-argon,openai/gpt-6.3-astra,12,12,12,12
+Pressure,1,Frontier1,Frontier API,Reasoning,openai/gpt-6.3-astra,google/gemini-3.8-flash,12,12,12,12
+Pressure,1,Frontier1,Frontier API,Recovery,google/gemini-3.8-flash,openai/gpt-6.3-astra,12,12,12,12
+Pressure,1,Frontier1,Frontier API,Resource control,google/gemini-3.8-flash,openai/gpt-6.3-astra,12,12,12,12
+Pressure,1,Frontier1,Frontier API,Computer use,openai/gpt-6.3-astra,google/gemini-4-argon,12,12,12,12
+Pressure,1,Frontier1,Frontier API,Verification,openai/gpt-6.3-astra,anthropic/claude-sonnet-5.5,12,12,12,12
+Pressure,1,Frontier1,Frontier API,Voice,openai/gpt-6.3-astra,elevenlabs/eleven-v4-turbo,12,12,12,12
+Pressure,1,Frontier1,Frontier API,Generative creation,google/gemini-3.8-flash,openai/gpt-image-2.5-flare,12,12,12,12
+Pressure,2,Hybrid1,Hybrid,Audio,qwen/qwen3-asr-1.7b,openai/gpt-6.3-astra,12,12,12,12
+Pressure,2,Hybrid1,Hybrid,Memory,openai/text-embedding-3-small,qwen/qwen3.8-27b,12,12,12,12
+Pressure,2,Hybrid1,Hybrid,Vision,qwen/qwen3.8-27b,openai/gpt-6.3-astra,12,12,12,12
+Pressure,2,Hybrid1,Hybrid,Science,qwen/qwen3.8-27b,openai/gpt-6.3-astra,12,12,12,12
+Pressure,2,Hybrid1,Hybrid,Reasoning,qwen/qwen3.8-27b,google/gemini-3.8-flash,12,12,12,12
+Pressure,2,Hybrid1,Hybrid,Recovery,google/gemini-3.8-flash,qwen/qwen3.8-27b,12,12,12,12
+Pressure,2,Hybrid1,Hybrid,Resource control,qwen/qwen3.8-27b,openai/gpt-6.3-astra,12,12,12,12
+Pressure,2,Hybrid1,Hybrid,Computer use,openai/gpt-6.3-astra,qwen/qwen3.8-27b,12,12,12,12
+Pressure,2,Hybrid1,Hybrid,Verification,qwen/qwen3.8-27b,anthropic/claude-sonnet-5.5,12,12,12,12
+Pressure,2,Hybrid1,Hybrid,Voice,qwen/qwen3.8-27b,elevenlabs/eleven-v4-turbo,12,12,12,12
+Pressure,2,Hybrid1,Hybrid,Generative creation,qwen/qwen3.8-27b,openai/gpt-image-2.5-flare,12,12,11,12
+Pressure,3,Hybrid2,Hybrid,Audio,openai/whisper-large-v3-turbo,openai/gpt-6.3-astra,11,12,12,12
+Pressure,3,Hybrid2,Hybrid,Memory,openai/text-embedding-3-large,qwen/qwen3.8-27b,12,12,12,12
+Pressure,3,Hybrid2,Hybrid,Vision,google/gemma-4-31b-it,openai/gpt-6.3-astra,12,12,12,12
+Pressure,3,Hybrid2,Hybrid,Science,deepseek/deepseek-v4-flash,openai/gpt-6.3-astra,12,12,12,12
+Pressure,3,Hybrid2,Hybrid,Reasoning,deepseek/deepseek-v4-flash,google/gemini-3.8-flash,12,12,12,12
+Pressure,3,Hybrid2,Hybrid,Recovery,google/gemini-3.8-flash,deepseek/deepseek-v4-flash,12,12,12,12
+Pressure,3,Hybrid2,Hybrid,Resource control,deepseek/deepseek-v4-flash,openai/gpt-6.3-astra,12,12,9,12
+Pressure,3,Hybrid2,Hybrid,Computer use,openai/gpt-6.3-astra,google/gemma-4-31b-it,12,12,10,12
+Pressure,3,Hybrid2,Hybrid,Verification,google/gemma-4-31b-it,anthropic/claude-sonnet-5.5,12,12,12,12
+Pressure,3,Hybrid2,Hybrid,Voice,qwen/qwen3.8-27b,elevenlabs/eleven-v4,12,12,10,12
+Pressure,3,Hybrid2,Hybrid,Generative creation,google/gemma-4-31b-it,openai/gpt-image-2.5-flare,12,12,10,12
+Pressure,4,Frontier2,Frontier API,Audio,openai/gpt-4o-mini-transcribe,openai/gpt-6.3-astra,11,12,12,12
+Pressure,4,Frontier2,Frontier API,Memory,openai/text-embedding-3-large,openai/gpt-6.3-astra,12,12,12,12
+Pressure,4,Frontier2,Frontier API,Vision,google/gemini-3.8-flash,google/gemini-4-argon,12,12,12,12
+Pressure,4,Frontier2,Frontier API,Science,google/gemini-3.8-flash,openai/gpt-6.3-astra,12,12,12,12
+Pressure,4,Frontier2,Frontier API,Reasoning,google/gemini-4-argon,google/gemini-3.8-flash,12,12,12,12
+Pressure,4,Frontier2,Frontier API,Recovery,google/gemini-3.8-flash,google/gemini-4-argon,12,12,12,12
+Pressure,4,Frontier2,Frontier API,Resource control,google/gemini-3.8-flash,google/gemini-4-argon,12,12,12,12
+Pressure,4,Frontier2,Frontier API,Computer use,openai/gpt-6.3-astra,google/gemini-3.8-flash,12,12,12,12
+Pressure,4,Frontier2,Frontier API,Verification,google/gemini-3.8-flash,anthropic/claude-sonnet-5.5,12,12,12,12
+Pressure,4,Frontier2,Frontier API,Voice,openai/gpt-6.3-astra,elevenlabs/eleven-v4,12,12,12,12
+Pressure,4,Frontier2,Frontier API,Generative creation,google/gemini-3.8-flash,microsoft/mai-image-2.7,9,12,9,12
+Pressure,5,Open1,Open Weight,Audio,openai/whisper-large-v3-turbo,qwen/qwen3.8-27b,12,12,7,12
+Pressure,5,Open1,Open Weight,Memory,qwen/qwen3-embedding-4b,qwen/qwen3.8-27b,12,12,7,12
+Pressure,5,Open1,Open Weight,Vision,qwen/qwen3.8-27b,deepseek/deepseek-v4-flash,11,12,12,12
+Pressure,5,Open1,Open Weight,Science,qwen/qwen3.8-27b,google/gemma-4-31b-it,12,12,7,12
+Pressure,5,Open1,Open Weight,Reasoning,deepseek/deepseek-v4-flash,deepseek/deepseek-v4-pro,12,12,7,12
+Pressure,5,Open1,Open Weight,Recovery,google/gemma-4-31b-it,deepseek/deepseek-v4-flash,12,12,12,12
+Pressure,5,Open1,Open Weight,Resource control,qwen/qwen3.8-27b,google/gemma-4-31b-it,12,12,12,12
+Pressure,5,Open1,Open Weight,Computer use,qwen/qwen3.8-27b,Qwen/Qwen3-VL-32B-Instruct,12,12,9,12
+Pressure,5,Open1,Open Weight,Verification,qwen/qwen3.8-27b,deepseek/deepseek-v4-pro,12,12,10,12
+Pressure,5,Open1,Open Weight,Voice,qwen/qwen3.8-27b,hexgrad/kokoro-82m,12,12,7,12
+Pressure,5,Open1,Open Weight,Generative creation,qwen/qwen3.8-27b,black-forest-labs/flux.2-klein-4b,12,12,7,12
+Pressure,6,Open2,Open Weight,Audio,qwen/qwen3-asr-1.7b,qwen/qwen3.8-27b,10,12,10,12
+Pressure,6,Open2,Open Weight,Memory,qwen/qwen3-embedding-8b,qwen/qwen3.8-27b,12,12,10,12
+Pressure,6,Open2,Open Weight,Vision,google/gemma-4-31b-it,deepseek/deepseek-v4-flash,11,12,10,12
+Pressure,6,Open2,Open Weight,Science,deepseek/deepseek-v4-flash,google/gemma-4-31b-it,12,12,8,12
+Pressure,6,Open2,Open Weight,Reasoning,qwen/qwen3.8-27b,google/gemma-4-31b-it,11,12,7,12
+Pressure,6,Open2,Open Weight,Recovery,google/gemma-4-31b-it,deepseek/deepseek-v4-pro,12,12,11,12
+Pressure,6,Open2,Open Weight,Resource control,deepseek/deepseek-v4-flash,google/gemma-4-31b-it,12,12,8,12
+Pressure,6,Open2,Open Weight,Computer use,qwen/qwen3.8-27b,google/gemma-4-31b-it,12,12,8,12
+Pressure,6,Open2,Open Weight,Verification,google/gemma-4-31b-it,deepseek/deepseek-v4-pro,12,12,10,12
+Pressure,6,Open2,Open Weight,Voice,deepseek/deepseek-v4-flash,hexgrad/kokoro-82m,11,12,5,12
+Pressure,6,Open2,Open Weight,Generative creation,google/gemma-4-31b-it,black-forest-labs/flux.2-klein-4b,12,12,10,12

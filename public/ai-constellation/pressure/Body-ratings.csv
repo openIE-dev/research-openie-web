@@ -1,0 +1,265 @@
+round,league,role,design,first,second,hits,upstream,median_s,cases,points,wins,draws,losses,seed
+Challenge,Open Weight,Audio,D,openai/whisper-large-v3-turbo,qwen/qwen3.8-27b,12,12,1.9575,YYYYYYYYYYYY,5,2,1,0,1
+Challenge,Open Weight,Audio,A,qwen/qwen3-asr-1.7b,deepseek/deepseek-v4-flash,12,12,4.6005,YYYYYYYYYYYY,5,2,1,0,2
+Challenge,Open Weight,Audio,C,qwen/qwen3-asr-1.7b,qwen/qwen3.8-27b,11,12,3.637,YYYYYYNYYYYY,2,1,0,2,3
+Challenge,Open Weight,Audio,B,openai/whisper-large-v3-turbo,deepseek/deepseek-v4-flash,9,12,3.745,NYNYYYNYYYYY,0,0,0,3,4
+Challenge,Open Weight,Memory,D,qwen/qwen3-embedding-4b,qwen/qwen3.8-27b,12,12,1.453,YYYYYYYYYYYY,3,0,3,0,1
+Challenge,Open Weight,Memory,B,qwen/qwen3-embedding-4b,deepseek/deepseek-v4-flash,12,12,1.6945000000000001,YYYYYYYYYYYY,3,0,3,0,2
+Challenge,Open Weight,Memory,C,qwen/qwen3-embedding-8b,qwen/qwen3.8-27b,12,11,1.8665,YYYYYYYYYYYY,3,0,3,0,3
+Challenge,Open Weight,Memory,A,qwen/qwen3-embedding-8b,deepseek/deepseek-v4-flash,12,11,1.9395,YYYYYYYYYYYY,3,0,3,0,4
+Challenge,Open Weight,Vision,B,qwen/qwen3.8-27b,deepseek/deepseek-v4-flash,12,12,2.8440000000000003,YYYYYYYYYYYY,5,2,1,0,1
+Challenge,Open Weight,Vision,A,google/gemma-4-31b-it,deepseek/deepseek-v4-flash,12,12,2.8555,YYYYYYYYYYYY,5,2,1,0,2
+Challenge,Open Weight,Vision,C,google/gemma-4-31b-it,deepseek/deepseek-v4-pro,11,12,4.653499999999999,YYYYYYYYNYYY,1,0,1,2,3
+Challenge,Open Weight,Vision,D,qwen/qwen3.8-27b,deepseek/deepseek-v4-pro,11,12,4.6835,YYYYYYYYNYYY,1,0,1,2,4
+Challenge,Open Weight,Science,A,deepseek/deepseek-v4-flash,google/gemma-4-31b-it,12,12,2.1045,YYYYYYYYYYYY,3,0,3,0,1
+Challenge,Open Weight,Science,B,qwen/qwen3.8-27b,google/gemma-4-31b-it,12,12,2.159,YYYYYYYYYYYY,3,0,3,0,2
+Challenge,Open Weight,Science,C,deepseek/deepseek-v4-flash,deepseek/deepseek-v4-pro,12,12,2.2315,YYYYYYYYYYYY,3,0,3,0,3
+Challenge,Open Weight,Science,D,qwen/qwen3.8-27b,deepseek/deepseek-v4-pro,12,12,2.4635,YYYYYYYYYYYY,3,0,3,0,4
+Challenge,Open Weight,Reasoning,A,qwen/qwen3.8-27b,deepseek/deepseek-v4-pro,11,12,6.01,YYYYYYYYYYYN,6,3,0,0,1
+Challenge,Open Weight,Reasoning,C,qwen/qwen3.8-27b,google/gemma-4-31b-it,10,12,3.0905,YYYYYNYYYYYN,3,1,1,1,2
+Challenge,Open Weight,Reasoning,B,deepseek/deepseek-v4-flash,deepseek/deepseek-v4-pro,10,10,7.806,YYYNYYYYYYYN,3,1,1,1,3
+Challenge,Open Weight,Reasoning,D,deepseek/deepseek-v4-flash,google/gemma-4-31b-it,9,10,3.782,YYYNYNYYYYYN,0,0,0,3,4
+Challenge,Open Weight,Recovery,B,qwen/qwen3.8-27b,deepseek/deepseek-v4-flash,12,12,1.7325,YYYYYYYYYYYY,3,0,3,0,1
+Challenge,Open Weight,Recovery,A,google/gemma-4-31b-it,deepseek/deepseek-v4-flash,12,12,1.756,YYYYYYYYYYYY,3,0,3,0,2
+Challenge,Open Weight,Recovery,C,google/gemma-4-31b-it,deepseek/deepseek-v4-pro,12,12,2.2640000000000002,YYYYYYYYYYYY,3,0,3,0,3
+Challenge,Open Weight,Recovery,D,qwen/qwen3.8-27b,deepseek/deepseek-v4-pro,12,12,2.434,YYYYYYYYYYYY,3,0,3,0,4
+Challenge,Open Weight,Resource control,B,qwen/qwen3.8-27b,google/gemma-4-31b-it,12,12,1.323,YYYYYYYYYYYY,5,2,1,0,1
+Challenge,Open Weight,Resource control,D,qwen/qwen3.8-27b,deepseek/deepseek-v4-pro,12,12,2.2305,YYYYYYYYYYYY,5,2,1,0,2
+Challenge,Open Weight,Resource control,A,deepseek/deepseek-v4-flash,google/gemma-4-31b-it,11,11,1.8775,YYYYYYYYYNYY,1,0,1,2,3
+Challenge,Open Weight,Resource control,C,deepseek/deepseek-v4-flash,deepseek/deepseek-v4-pro,11,11,3.271,YYYYYYYYYNYY,1,0,1,2,4
+Challenge,Open Weight,Computer use,B,qwen/qwen3.8-27b,google/gemma-4-31b-it,12,12,2.516,YYYYYYYYYYYY,5,2,1,0,1
+Challenge,Open Weight,Computer use,D,qwen/qwen3.8-27b,Qwen/Qwen3-VL-32B-Instruct,12,12,2.909,YYYYYYYYYYYY,5,2,1,0,2
+Challenge,Open Weight,Computer use,A,deepseek/deepseek-v4-flash,google/gemma-4-31b-it,10,10,3.432,NYYYYYYYYYYN,1,0,1,2,3
+Challenge,Open Weight,Computer use,C,deepseek/deepseek-v4-flash,Qwen/Qwen3-VL-32B-Instruct,10,10,3.864,NYYYYYYYYYYN,1,0,1,2,4
+Challenge,Open Weight,Verification,B,qwen/qwen3.8-27b,deepseek/deepseek-v4-pro,12,12,2.1639999999999997,YYYYYYYYYYYY,5,2,1,0,1
+Challenge,Open Weight,Verification,A,google/gemma-4-31b-it,deepseek/deepseek-v4-pro,12,12,2.4995000000000003,YYYYYYYYYYYY,5,2,1,0,2
+Challenge,Open Weight,Verification,D,qwen/qwen3.8-27b,deepseek/deepseek-v4-flash,11,12,1.857,YYYYYYYYYYYN,1,0,1,2,3
+Challenge,Open Weight,Verification,C,google/gemma-4-31b-it,deepseek/deepseek-v4-flash,11,12,2.0515,YYYYYYYYYYYN,1,0,1,2,4
+Challenge,Open Weight,Voice,D,qwen/qwen3.8-27b,hexgrad/kokoro-82m,12,12,2.4805,YYYYYYYYYYYY,6,3,0,0,1
+Challenge,Open Weight,Voice,C,deepseek/deepseek-v4-flash,hexgrad/kokoro-82m,11,11,3.9455,YYYYYYYYYYYN,4,2,0,1,2
+Challenge,Open Weight,Voice,B,qwen/qwen3.8-27b,qwen/qwen3-tts-1.7b,6,12,1.7925,YNYNNYNYNYYN,1,0,1,2,3
+Challenge,Open Weight,Voice,A,deepseek/deepseek-v4-flash,qwen/qwen3-tts-1.7b,6,11,3.3385,YNYNNYNYNYYN,1,0,1,2,4
+Challenge,Open Weight,Generative creation,B,google/gemma-4-31b-it,black-forest-labs/flux.2-klein-4b,12,12,3.8495,YYYYYYYYYYYY,3,0,3,0,1
+Challenge,Open Weight,Generative creation,A,qwen/qwen3.8-27b,black-forest-labs/flux.2-klein-4b,12,12,4.178,YYYYYYYYYYYY,3,0,3,0,2
+Challenge,Open Weight,Generative creation,D,google/gemma-4-31b-it,Qwen/Qwen-Image,12,12,16.868499999999997,YYYYYYYYYYYY,3,0,3,0,3
+Challenge,Open Weight,Generative creation,C,qwen/qwen3.8-27b,Qwen/Qwen-Image,12,12,17.5785,YYYYYYYYYYYY,3,0,3,0,4
+Challenge,Frontier API,Audio,A,microsoft/mai-transcribe-2,openai/gpt-6.3-astra,12,12,1.7185,YYYYYYYYYYYY,3,0,3,0,1
+Challenge,Frontier API,Audio,B,openai/gpt-4o-mini-transcribe,openai/gpt-6.3-astra,12,12,1.7879999999999998,YYYYYYYYYYYY,3,0,3,0,2
+Challenge,Frontier API,Audio,C,microsoft/mai-transcribe-2,google/gemini-3.8-flash,12,12,2.331,YYYYYYYYYYYY,3,0,3,0,3
+Challenge,Frontier API,Audio,D,openai/gpt-4o-mini-transcribe,google/gemini-3.8-flash,12,12,2.6035000000000004,YYYYYYYYYYYY,3,0,3,0,4
+Challenge,Frontier API,Memory,B,openai/text-embedding-3-small,openai/gpt-6.3-astra,12,12,1.5985,YYYYYYYYYYYY,3,0,3,0,1
+Challenge,Frontier API,Memory,A,openai/text-embedding-3-large,openai/gpt-6.3-astra,12,12,1.649,YYYYYYYYYYYY,3,0,3,0,2
+Challenge,Frontier API,Memory,D,openai/text-embedding-3-small,google/gemini-3.8-flash,12,12,2.471,YYYYYYYYYYYY,3,0,3,0,3
+Challenge,Frontier API,Memory,C,openai/text-embedding-3-large,google/gemini-3.8-flash,12,12,2.6235,YYYYYYYYYYYY,3,0,3,0,4
+Challenge,Frontier API,Vision,D,openai/gpt-6.3-astra,google/gemini-4-argon,12,12,3.96,YYYYYYYYYYYY,5,2,1,0,1
+Challenge,Frontier API,Vision,C,google/gemini-3.8-flash,google/gemini-4-argon,12,12,4.8965,YYYYYYYYYYYY,5,2,1,0,2
+Challenge,Frontier API,Vision,B,openai/gpt-6.3-astra,anthropic/claude-sonnet-5.5,7,12,2.5725,YYYYNNNYYYNN,1,0,1,2,3
+Challenge,Frontier API,Vision,A,google/gemini-3.8-flash,anthropic/claude-sonnet-5.5,7,12,3.649,YYYYNNNYYYNN,1,0,1,2,4
+Challenge,Frontier API,Science,A,google/gemini-3.8-flash,openai/gpt-6.3-astra,12,12,3.3765,YYYYYYYYYYYY,5,2,1,0,1
+Challenge,Frontier API,Science,B,google/gemini-4-argon,openai/gpt-6.3-astra,12,12,3.472,YYYYYYYYYYYY,5,2,1,0,2
+Challenge,Frontier API,Science,C,google/gemini-3.8-flash,anthropic/claude-sonnet-5.5,0,12,2.92,NNNNNNNNNNNN,1,0,1,2,3
+Challenge,Frontier API,Science,D,google/gemini-4-argon,anthropic/claude-sonnet-5.5,0,12,2.9965,NNNNNNNNNNNN,1,0,1,2,4
+Challenge,Frontier API,Reasoning,D,openai/gpt-6.3-astra,google/gemini-3.8-flash,12,12,3.691,YYYYYYYYYYYY,5,2,1,0,1
+Challenge,Frontier API,Reasoning,C,google/gemini-4-argon,google/gemini-3.8-flash,12,12,4.2355,YYYYYYYYYYYY,5,2,1,0,2
+Challenge,Frontier API,Reasoning,B,openai/gpt-6.3-astra,anthropic/claude-sonnet-5.5,0,12,2.7705,NNNNNNNNNNNN,1,0,1,2,3
+Challenge,Frontier API,Reasoning,A,google/gemini-4-argon,anthropic/claude-sonnet-5.5,0,12,3.3760000000000003,NNNNNNNNNNNN,1,0,1,2,4
+Challenge,Frontier API,Recovery,B,google/gemini-3.8-flash,openai/gpt-6.3-astra,12,12,3.1555,YYYYYYYYYYYY,3,0,3,0,1
+Challenge,Frontier API,Recovery,D,google/gemini-3.8-flash,google/gemini-4-argon,12,12,4.58,YYYYYYYYYYYY,3,0,3,0,2
+Challenge,Frontier API,Recovery,A,anthropic/claude-sonnet-5.5,openai/gpt-6.3-astra,12,0,2.409,YYYYYYYYYYYY,3,0,3,0,3
+Challenge,Frontier API,Recovery,C,anthropic/claude-sonnet-5.5,google/gemini-4-argon,12,0,3.3600000000000003,YYYYYYYYYYYY,3,0,3,0,4
+Challenge,Frontier API,Resource control,C,google/gemini-3.8-flash,openai/gpt-6.3-astra,12,12,3.3455000000000004,YYYYYYYYYYYY,5,2,1,0,1
+Challenge,Frontier API,Resource control,A,google/gemini-3.8-flash,google/gemini-4-argon,12,12,3.92,YYYYYYYYYYYY,5,2,1,0,2
+Challenge,Frontier API,Resource control,D,anthropic/claude-sonnet-5.5,openai/gpt-6.3-astra,0,0,2.315,NNNNNNNNNNNN,1,0,1,2,3
+Challenge,Frontier API,Resource control,B,anthropic/claude-sonnet-5.5,google/gemini-4-argon,0,0,3.5895,NNNNNNNNNNNN,1,0,1,2,4
+Challenge,Frontier API,Computer use,B,openai/gpt-6.3-astra,google/gemini-4-argon,12,12,3.8495,YYYYYYYYYYYY,5,2,1,0,1
+Challenge,Frontier API,Computer use,D,openai/gpt-6.3-astra,google/gemini-3.8-flash,12,12,4.3835,YYYYYYYYYYYY,5,2,1,0,2
+Challenge,Frontier API,Computer use,A,anthropic/claude-sonnet-5.5,google/gemini-4-argon,11,0,4.531000000000001,YYYYYYYNYYYY,2,1,0,2,3
+Challenge,Frontier API,Computer use,C,anthropic/claude-sonnet-5.5,google/gemini-3.8-flash,10,0,4.195,NYYYYYYNYYYY,0,0,0,3,4
+Challenge,Frontier API,Verification,D,openai/gpt-6.3-astra,anthropic/claude-sonnet-5.5,12,12,2.034,YYYYYYYYYYYY,3,0,3,0,1
+Challenge,Frontier API,Verification,C,google/gemini-3.8-flash,anthropic/claude-sonnet-5.5,12,12,2.946,YYYYYYYYYYYY,3,0,3,0,2
+Challenge,Frontier API,Verification,B,openai/gpt-6.3-astra,google/gemini-4-argon,12,12,3.2715,YYYYYYYYYYYY,3,0,3,0,3
+Challenge,Frontier API,Verification,A,google/gemini-3.8-flash,google/gemini-4-argon,12,12,4.2145,YYYYYYYYYYYY,3,0,3,0,4
+Challenge,Frontier API,Voice,A,openai/gpt-6.3-astra,elevenlabs/eleven-v4-turbo,12,12,3.222,YYYYYYYYYYYY,5,2,1,0,1
+Challenge,Frontier API,Voice,B,google/gemini-3.8-flash,elevenlabs/eleven-v4-turbo,12,12,4.093,YYYYYYYYYYYY,5,2,1,0,2
+Challenge,Frontier API,Voice,C,openai/gpt-6.3-astra,elevenlabs/eleven-v4,11,12,3.505,YYYYNYYYYYYY,1,0,1,2,3
+Challenge,Frontier API,Voice,D,google/gemini-3.8-flash,elevenlabs/eleven-v4,11,12,5.083500000000001,YYYYNYYYYYYY,1,0,1,2,4
+Challenge,Frontier API,Generative creation,A,google/gemini-3.8-flash,openai/gpt-image-2.5-flare,12,12,7.584,YYYYYYYYYYYY,5,2,1,0,1
+Challenge,Frontier API,Generative creation,C,google/gemini-3.8-flash,microsoft/mai-image-2.7,12,12,23.7855,YYYYYYYYYYYY,5,2,1,0,2
+Challenge,Frontier API,Generative creation,B,anthropic/claude-sonnet-5.5,openai/gpt-image-2.5-flare,2,2,6.0280000000000005,NYNNNNYNNNNN,1,0,1,2,3
+Challenge,Frontier API,Generative creation,D,anthropic/claude-sonnet-5.5,microsoft/mai-image-2.7,2,2,22.525,NYNNNNYNNNNN,1,0,1,2,4
+Challenge,Hybrid,Audio,B,openai/whisper-large-v3-turbo,openai/gpt-6.3-astra,12,12,2.394,YYYYYYYYYYYY,3,0,3,0,1
+Challenge,Hybrid,Audio,D,openai/whisper-large-v3-turbo,google/gemini-3.8-flash,12,12,3.2714999999999996,YYYYYYYYYYYY,3,0,3,0,2
+Challenge,Hybrid,Audio,A,qwen/qwen3-asr-1.7b,openai/gpt-6.3-astra,12,12,4.1485,YYYYYYYYYYYY,3,0,3,0,3
+Challenge,Hybrid,Audio,C,qwen/qwen3-asr-1.7b,google/gemini-3.8-flash,12,12,6.078,YYYYYYYYYYYY,3,0,3,0,4
+Challenge,Hybrid,Memory,C,openai/text-embedding-3-large,qwen/qwen3.8-27b,12,12,1.143,YYYYYYYYYYYY,3,0,3,0,1
+Challenge,Hybrid,Memory,A,openai/text-embedding-3-large,deepseek/deepseek-v4-flash,12,12,1.1545,YYYYYYYYYYYY,3,0,3,0,2
+Challenge,Hybrid,Memory,D,openai/text-embedding-3-small,qwen/qwen3.8-27b,12,12,1.1604999999999999,YYYYYYYYYYYY,3,0,3,0,3
+Challenge,Hybrid,Memory,B,openai/text-embedding-3-small,deepseek/deepseek-v4-flash,12,12,1.241,YYYYYYYYYYYY,3,0,3,0,4
+Challenge,Hybrid,Vision,D,qwen/qwen3.8-27b,openai/gpt-6.3-astra,12,12,2.5404999999999998,YYYYYYYYYYYY,5,2,1,0,1
+Challenge,Hybrid,Vision,C,google/gemma-4-31b-it,openai/gpt-6.3-astra,12,12,2.7885,YYYYYYYYYYYY,5,2,1,0,2
+Challenge,Hybrid,Vision,B,qwen/qwen3.8-27b,anthropic/claude-sonnet-5.5,7,12,2.2695,YYYYNNNYYYNN,1,0,1,2,3
+Challenge,Hybrid,Vision,A,google/gemma-4-31b-it,anthropic/claude-sonnet-5.5,7,12,2.3555,YYYYNNNYYYNN,1,0,1,2,4
+Challenge,Hybrid,Science,A,deepseek/deepseek-v4-flash,openai/gpt-6.3-astra,12,12,2.0564999999999998,YYYYYYYYYYYY,5,2,1,0,1
+Challenge,Hybrid,Science,B,qwen/qwen3.8-27b,openai/gpt-6.3-astra,12,12,2.4635,YYYYYYYYYYYY,5,2,1,0,2
+Challenge,Hybrid,Science,C,deepseek/deepseek-v4-flash,anthropic/claude-sonnet-5.5,0,12,1.602,NNNNNNNNNNNN,1,0,1,2,3
+Challenge,Hybrid,Science,D,qwen/qwen3.8-27b,anthropic/claude-sonnet-5.5,0,12,1.8685,NNNNNNNNNNNN,1,0,1,2,4
+Challenge,Hybrid,Reasoning,C,qwen/qwen3.8-27b,google/gemini-3.8-flash,12,12,3.3525,YYYYYYYYYYYY,5,2,1,0,1
+Challenge,Hybrid,Reasoning,D,deepseek/deepseek-v4-flash,google/gemini-3.8-flash,12,10,4.970000000000001,YYYYYYYYYYYY,5,2,1,0,2
+Challenge,Hybrid,Reasoning,A,qwen/qwen3.8-27b,anthropic/claude-sonnet-5.5,0,12,2.5065,NNNNNNNNNNNN,1,0,1,2,3
+Challenge,Hybrid,Reasoning,B,deepseek/deepseek-v4-flash,anthropic/claude-sonnet-5.5,0,10,3.1345,NNNNNNNNNNNN,1,0,1,2,4
+Challenge,Hybrid,Recovery,D,google/gemini-3.8-flash,qwen/qwen3.8-27b,12,12,2.88,YYYYYYYYYYYY,3,0,3,0,1
+Challenge,Hybrid,Recovery,B,google/gemini-3.8-flash,deepseek/deepseek-v4-flash,12,12,2.8994999999999997,YYYYYYYYYYYY,3,0,3,0,2
+Challenge,Hybrid,Recovery,C,anthropic/claude-sonnet-5.5,qwen/qwen3.8-27b,12,0,2.511,YYYYYYYYYYYY,3,0,3,0,3
+Challenge,Hybrid,Recovery,A,anthropic/claude-sonnet-5.5,deepseek/deepseek-v4-flash,12,0,2.6255,YYYYYYYYYYYY,3,0,3,0,4
+Challenge,Hybrid,Resource control,D,qwen/qwen3.8-27b,openai/gpt-6.3-astra,12,12,1.978,YYYYYYYYYYYY,5,2,1,0,1
+Challenge,Hybrid,Resource control,B,qwen/qwen3.8-27b,google/gemini-4-argon,12,12,2.527,YYYYYYYYYYYY,5,2,1,0,2
+Challenge,Hybrid,Resource control,C,deepseek/deepseek-v4-flash,openai/gpt-6.3-astra,11,11,2.4575,YYYYYYYYYNYY,1,0,1,2,3
+Challenge,Hybrid,Resource control,A,deepseek/deepseek-v4-flash,google/gemini-4-argon,11,11,2.9720000000000004,YYYYYYYYYNYY,1,0,1,2,4
+Challenge,Hybrid,Computer use,D,openai/gpt-6.3-astra,qwen/qwen3.8-27b,12,12,2.0545,YYYYYYYYYYYY,5,2,1,0,1
+Challenge,Hybrid,Computer use,B,openai/gpt-6.3-astra,google/gemma-4-31b-it,12,12,2.6475,YYYYYYYYYYYY,5,2,1,0,2
+Challenge,Hybrid,Computer use,C,anthropic/claude-sonnet-5.5,qwen/qwen3.8-27b,11,0,2.5305,NYYYYYYYYYYY,2,1,0,2,3
+Challenge,Hybrid,Computer use,A,anthropic/claude-sonnet-5.5,google/gemma-4-31b-it,10,0,2.9665,NYYYYYYNYYYY,0,0,0,3,4
+Challenge,Hybrid,Verification,D,qwen/qwen3.8-27b,anthropic/claude-sonnet-5.5,12,12,1.6185,YYYYYYYYYYYY,3,0,3,0,1
+Challenge,Hybrid,Verification,C,google/gemma-4-31b-it,anthropic/claude-sonnet-5.5,12,12,1.784,YYYYYYYYYYYY,3,0,3,0,2
+Challenge,Hybrid,Verification,B,qwen/qwen3.8-27b,google/gemini-4-argon,12,12,2.787,YYYYYYYYYYYY,3,0,3,0,3
+Challenge,Hybrid,Verification,A,google/gemma-4-31b-it,google/gemini-4-argon,12,12,3.231,YYYYYYYYYYYY,3,0,3,0,4
+Challenge,Hybrid,Voice,B,qwen/qwen3.8-27b,elevenlabs/eleven-v4-turbo,12,12,2.5,YYYYYYYYYYYY,6,3,0,0,1
+Challenge,Hybrid,Voice,D,qwen/qwen3.8-27b,elevenlabs/eleven-v4,11,12,3.0025,YYYYNYYYYYYY,3,1,1,1,2
+Challenge,Hybrid,Voice,A,deepseek/deepseek-v4-flash,elevenlabs/eleven-v4-turbo,11,11,3.7685,YYYYYYYYYYYN,3,1,1,1,3
+Challenge,Hybrid,Voice,C,deepseek/deepseek-v4-flash,elevenlabs/eleven-v4,10,11,3.947,YYYYNYYYYYYN,0,0,0,3,4
+Challenge,Hybrid,Generative creation,B,google/gemma-4-31b-it,openai/gpt-image-2.5-flare,12,12,5.6259999999999994,YYYYYYYYYYYY,3,0,3,0,1
+Challenge,Hybrid,Generative creation,A,qwen/qwen3.8-27b,openai/gpt-image-2.5-flare,12,12,6.074,YYYYYYYYYYYY,3,0,3,0,2
+Challenge,Hybrid,Generative creation,D,google/gemma-4-31b-it,microsoft/mai-image-2.7,12,12,21.9845,YYYYYYYYYYYY,3,0,3,0,3
+Challenge,Hybrid,Generative creation,C,qwen/qwen3.8-27b,microsoft/mai-image-2.7,12,12,22.689500000000002,YYYYYYYYYYYY,3,0,3,0,4
+Pressure,Open Weight,Audio,D,openai/whisper-large-v3-turbo,qwen/qwen3.8-27b,12,12,2.4265,YYYYYYYYYYYY,6,3,0,0,1
+Pressure,Open Weight,Audio,C,qwen/qwen3-asr-1.7b,qwen/qwen3.8-27b,10,12,2.3765,YYYYYYNYYYNY,4,2,0,1,2
+Pressure,Open Weight,Audio,B,openai/whisper-large-v3-turbo,deepseek/deepseek-v4-flash,7,12,4.432,NYNYNYNYYYYN,1,0,1,2,3
+Pressure,Open Weight,Audio,A,qwen/qwen3-asr-1.7b,deepseek/deepseek-v4-flash,7,12,5.5435,NYYNYNNNYYYY,1,0,1,2,4
+Pressure,Open Weight,Memory,D,qwen/qwen3-embedding-4b,qwen/qwen3.8-27b,12,12,1.6219999999999999,YYYYYYYYYYYY,5,2,1,0,1
+Pressure,Open Weight,Memory,C,qwen/qwen3-embedding-8b,qwen/qwen3.8-27b,12,12,2.146,YYYYYYYYYYYY,5,2,1,0,2
+Pressure,Open Weight,Memory,B,qwen/qwen3-embedding-4b,deepseek/deepseek-v4-flash,11,12,2.125,YYYYYYYYNYYY,1,0,1,2,3
+Pressure,Open Weight,Memory,A,qwen/qwen3-embedding-8b,deepseek/deepseek-v4-flash,11,12,2.3434999999999997,YYYYYYYYNYYY,1,0,1,2,4
+Pressure,Open Weight,Vision,B,qwen/qwen3.8-27b,deepseek/deepseek-v4-flash,11,12,4.1274999999999995,NYYYYYYYYYYY,5,2,1,0,1
+Pressure,Open Weight,Vision,A,google/gemma-4-31b-it,deepseek/deepseek-v4-flash,11,12,5.321,NYYYYYYYYYYY,5,2,1,0,2
+Pressure,Open Weight,Vision,D,qwen/qwen3.8-27b,deepseek/deepseek-v4-pro,7,12,7.49,YNYNNYYNYYYN,1,0,1,2,3
+Pressure,Open Weight,Vision,C,google/gemma-4-31b-it,deepseek/deepseek-v4-pro,7,12,8.8325,YNYNNYYNYYYN,1,0,1,2,4
+Pressure,Open Weight,Science,B,qwen/qwen3.8-27b,google/gemma-4-31b-it,12,12,2.9705,YYYYYYYYYYYY,3,0,3,0,1
+Pressure,Open Weight,Science,A,deepseek/deepseek-v4-flash,google/gemma-4-31b-it,12,12,2.9779999999999998,YYYYYYYYYYYY,3,0,3,0,2
+Pressure,Open Weight,Science,D,qwen/qwen3.8-27b,deepseek/deepseek-v4-pro,12,12,3.2375,YYYYYYYYYYYY,3,0,3,0,3
+Pressure,Open Weight,Science,C,deepseek/deepseek-v4-flash,deepseek/deepseek-v4-pro,12,12,3.398,YYYYYYYYYYYY,3,0,3,0,4
+Pressure,Open Weight,Reasoning,B,deepseek/deepseek-v4-flash,deepseek/deepseek-v4-pro,12,11,3.4795,YYYYYYYYYYYY,6,3,0,0,1
+Pressure,Open Weight,Reasoning,C,qwen/qwen3.8-27b,google/gemma-4-31b-it,11,12,2.4524999999999997,YYYYYNYYYYYY,2,0,2,1,2
+Pressure,Open Weight,Reasoning,A,qwen/qwen3.8-27b,deepseek/deepseek-v4-pro,11,12,3.0774999999999997,NYYYYYYYYYYY,2,0,2,1,3
+Pressure,Open Weight,Reasoning,D,deepseek/deepseek-v4-flash,google/gemma-4-31b-it,11,11,2.5195,YYYYYNYYYYYY,2,0,2,1,4
+Pressure,Open Weight,Recovery,A,google/gemma-4-31b-it,deepseek/deepseek-v4-flash,12,12,2.4395,YYYYYYYYYYYY,3,0,3,0,1
+Pressure,Open Weight,Recovery,C,google/gemma-4-31b-it,deepseek/deepseek-v4-pro,12,12,3.9989999999999997,YYYYYYYYYYYY,3,0,3,0,2
+Pressure,Open Weight,Recovery,B,qwen/qwen3.8-27b,deepseek/deepseek-v4-flash,12,3,2.2435,YYYYYYYYYYYY,3,0,3,0,3
+Pressure,Open Weight,Recovery,D,qwen/qwen3.8-27b,deepseek/deepseek-v4-pro,12,3,2.9695,YYYYYYYYYYYY,3,0,3,0,4
+Pressure,Open Weight,Resource control,B,qwen/qwen3.8-27b,google/gemma-4-31b-it,12,12,1.7325,YYYYYYYYYYYY,3,0,3,0,1
+Pressure,Open Weight,Resource control,A,deepseek/deepseek-v4-flash,google/gemma-4-31b-it,12,12,2.6174999999999997,YYYYYYYYYYYY,3,0,3,0,2
+Pressure,Open Weight,Resource control,D,qwen/qwen3.8-27b,deepseek/deepseek-v4-pro,12,12,3.0265,YYYYYYYYYYYY,3,0,3,0,3
+Pressure,Open Weight,Resource control,C,deepseek/deepseek-v4-flash,deepseek/deepseek-v4-pro,12,12,3.798,YYYYYYYYYYYY,3,0,3,0,4
+Pressure,Open Weight,Computer use,D,qwen/qwen3.8-27b,Qwen/Qwen3-VL-32B-Instruct,12,12,2.1615,YYYYYYYYYYYY,5,2,1,0,1
+Pressure,Open Weight,Computer use,B,qwen/qwen3.8-27b,google/gemma-4-31b-it,12,12,2.3804999999999996,YYYYYYYYYYYY,5,2,1,0,2
+Pressure,Open Weight,Computer use,A,deepseek/deepseek-v4-flash,google/gemma-4-31b-it,10,10,4.7275,YYYYYNNYYYYY,1,0,1,2,3
+Pressure,Open Weight,Computer use,C,deepseek/deepseek-v4-flash,Qwen/Qwen3-VL-32B-Instruct,10,10,5.1615,YYYYYNNYYYYY,1,0,1,2,4
+Pressure,Open Weight,Verification,B,qwen/qwen3.8-27b,deepseek/deepseek-v4-pro,12,12,2.811,YYYYYYYYYYYY,5,2,1,0,1
+Pressure,Open Weight,Verification,A,google/gemma-4-31b-it,deepseek/deepseek-v4-pro,12,12,3.3575,YYYYYYYYYYYY,5,2,1,0,2
+Pressure,Open Weight,Verification,D,qwen/qwen3.8-27b,deepseek/deepseek-v4-flash,11,12,1.8904999999999998,YYYNYYYYYYYY,1,0,1,2,3
+Pressure,Open Weight,Verification,C,google/gemma-4-31b-it,deepseek/deepseek-v4-flash,11,12,2.4595000000000002,YYYNYYYYYYYY,1,0,1,2,4
+Pressure,Open Weight,Voice,D,qwen/qwen3.8-27b,hexgrad/kokoro-82m,12,12,2.8565,YYYYYYYYYYYY,6,3,0,0,1
+Pressure,Open Weight,Voice,C,deepseek/deepseek-v4-flash,hexgrad/kokoro-82m,11,11,4.298,YYYYYNYYYYYY,4,2,0,1,2
+Pressure,Open Weight,Voice,B,qwen/qwen3.8-27b,qwen/qwen3-tts-1.7b,5,12,3.2895000000000003,NNYYYNNNYYNN,1,0,1,2,3
+Pressure,Open Weight,Voice,A,deepseek/deepseek-v4-flash,qwen/qwen3-tts-1.7b,5,11,5.322,NNYYYNNNYYNN,1,0,1,2,4
+Pressure,Open Weight,Generative creation,A,qwen/qwen3.8-27b,black-forest-labs/flux.2-klein-4b,12,12,3.9560000000000004,YYYYYYYYYYYY,3,0,3,0,1
+Pressure,Open Weight,Generative creation,B,google/gemma-4-31b-it,black-forest-labs/flux.2-klein-4b,12,12,4.1045,YYYYYYYYYYYY,3,0,3,0,2
+Pressure,Open Weight,Generative creation,C,qwen/qwen3.8-27b,Qwen/Qwen-Image,12,12,66.8535,YYYYYYYYYYYY,3,0,3,0,3
+Pressure,Open Weight,Generative creation,D,google/gemma-4-31b-it,Qwen/Qwen-Image,12,12,68.071,YYYYYYYYYYYY,3,0,3,0,4
+Pressure,Frontier API,Audio,A,microsoft/mai-transcribe-2,openai/gpt-6.3-astra,11,12,1.9115000000000002,YYYYYYNYYYYY,3,0,3,0,1
+Pressure,Frontier API,Audio,B,openai/gpt-4o-mini-transcribe,openai/gpt-6.3-astra,11,12,2.008,YYYYYYNYYYYY,3,0,3,0,2
+Pressure,Frontier API,Audio,D,openai/gpt-4o-mini-transcribe,google/gemini-3.8-flash,11,12,3.41,YYYYYYNYYYYY,3,0,3,0,3
+Pressure,Frontier API,Audio,C,microsoft/mai-transcribe-2,google/gemini-3.8-flash,11,12,3.4985,YYYYYYNYYYYY,3,0,3,0,4
+Pressure,Frontier API,Memory,B,openai/text-embedding-3-small,openai/gpt-6.3-astra,12,12,1.718,YYYYYYYYYYYY,3,0,3,0,1
+Pressure,Frontier API,Memory,A,openai/text-embedding-3-large,openai/gpt-6.3-astra,12,12,1.819,YYYYYYYYYYYY,3,0,3,0,2
+Pressure,Frontier API,Memory,D,openai/text-embedding-3-small,google/gemini-3.8-flash,12,12,3.0315000000000003,YYYYYYYYYYYY,3,0,3,0,3
+Pressure,Frontier API,Memory,C,openai/text-embedding-3-large,google/gemini-3.8-flash,12,12,3.2880000000000003,YYYYYYYYYYYY,3,0,3,0,4
+Pressure,Frontier API,Vision,D,openai/gpt-6.3-astra,google/gemini-4-argon,12,12,4.0315,YYYYYYYYYYYY,5,2,1,0,1
+Pressure,Frontier API,Vision,C,google/gemini-3.8-flash,google/gemini-4-argon,12,12,5.9704999999999995,YYYYYYYYYYYY,5,2,1,0,2
+Pressure,Frontier API,Vision,B,openai/gpt-6.3-astra,anthropic/claude-sonnet-5.5,1,12,3.013,NNNNNYNNNNNN,1,0,1,2,3
+Pressure,Frontier API,Vision,A,google/gemini-3.8-flash,anthropic/claude-sonnet-5.5,1,12,5.0685,NNNNNYNNNNNN,1,0,1,2,4
+Pressure,Frontier API,Science,B,google/gemini-4-argon,openai/gpt-6.3-astra,12,12,3.1995,YYYYYYYYYYYY,5,2,1,0,1
+Pressure,Frontier API,Science,A,google/gemini-3.8-flash,openai/gpt-6.3-astra,12,12,3.6875,YYYYYYYYYYYY,5,2,1,0,2
+Pressure,Frontier API,Science,D,google/gemini-4-argon,anthropic/claude-sonnet-5.5,0,12,3.0655,NNNNNNNNNNNN,1,0,1,2,3
+Pressure,Frontier API,Science,C,google/gemini-3.8-flash,anthropic/claude-sonnet-5.5,0,12,3.533,NNNNNNNNNNNN,1,0,1,2,4
+Pressure,Frontier API,Reasoning,D,openai/gpt-6.3-astra,google/gemini-3.8-flash,12,12,3.7815000000000003,YYYYYYYYYYYY,5,2,1,0,1
+Pressure,Frontier API,Reasoning,C,google/gemini-4-argon,google/gemini-3.8-flash,12,12,4.943,YYYYYYYYYYYY,5,2,1,0,2
+Pressure,Frontier API,Reasoning,B,openai/gpt-6.3-astra,anthropic/claude-sonnet-5.5,0,12,2.4115,NNNNNNNNNNNN,1,0,1,2,3
+Pressure,Frontier API,Reasoning,A,google/gemini-4-argon,anthropic/claude-sonnet-5.5,0,12,3.384,NNNNNNNNNNNN,1,0,1,2,4
+Pressure,Frontier API,Recovery,B,google/gemini-3.8-flash,openai/gpt-6.3-astra,12,12,3.529,YYYYYYYYYYYY,3,0,3,0,1
+Pressure,Frontier API,Recovery,D,google/gemini-3.8-flash,google/gemini-4-argon,12,12,4.4955,YYYYYYYYYYYY,3,0,3,0,2
+Pressure,Frontier API,Recovery,A,anthropic/claude-sonnet-5.5,openai/gpt-6.3-astra,12,0,2.612,YYYYYYYYYYYY,3,0,3,0,3
+Pressure,Frontier API,Recovery,C,anthropic/claude-sonnet-5.5,google/gemini-4-argon,12,0,3.363,YYYYYYYYYYYY,3,0,3,0,4
+Pressure,Frontier API,Resource control,C,google/gemini-3.8-flash,openai/gpt-6.3-astra,12,12,3.5975,YYYYYYYYYYYY,5,2,1,0,1
+Pressure,Frontier API,Resource control,A,google/gemini-3.8-flash,google/gemini-4-argon,12,12,4.375,YYYYYYYYYYYY,5,2,1,0,2
+Pressure,Frontier API,Resource control,D,anthropic/claude-sonnet-5.5,openai/gpt-6.3-astra,0,0,2.92,NNNNNNNNNNNN,1,0,1,2,3
+Pressure,Frontier API,Resource control,B,anthropic/claude-sonnet-5.5,google/gemini-4-argon,0,0,3.0615,NNNNNNNNNNNN,1,0,1,2,4
+Pressure,Frontier API,Computer use,B,openai/gpt-6.3-astra,google/gemini-4-argon,12,12,3.8345000000000002,YYYYYYYYYYYY,4,1,2,0,1
+Pressure,Frontier API,Computer use,D,openai/gpt-6.3-astra,google/gemini-3.8-flash,12,12,3.9665,YYYYYYYYYYYY,4,1,2,0,2
+Pressure,Frontier API,Computer use,A,anthropic/claude-sonnet-5.5,google/gemini-4-argon,12,0,4.433999999999999,YYYYYYYYYYYY,4,1,2,0,3
+Pressure,Frontier API,Computer use,C,anthropic/claude-sonnet-5.5,google/gemini-3.8-flash,11,0,5.023,YYYYYYNYYYYY,0,0,0,3,4
+Pressure,Frontier API,Verification,D,openai/gpt-6.3-astra,anthropic/claude-sonnet-5.5,12,12,2.0665,YYYYYYYYYYYY,3,0,3,0,1
+Pressure,Frontier API,Verification,C,google/gemini-3.8-flash,anthropic/claude-sonnet-5.5,12,12,3.5665,YYYYYYYYYYYY,3,0,3,0,2
+Pressure,Frontier API,Verification,B,openai/gpt-6.3-astra,google/gemini-4-argon,12,12,3.6155,YYYYYYYYYYYY,3,0,3,0,3
+Pressure,Frontier API,Verification,A,google/gemini-3.8-flash,google/gemini-4-argon,12,12,5.516,YYYYYYYYYYYY,3,0,3,0,4
+Pressure,Frontier API,Voice,A,openai/gpt-6.3-astra,elevenlabs/eleven-v4-turbo,12,12,3.0755,YYYYYYYYYYYY,3,0,3,0,1
+Pressure,Frontier API,Voice,C,openai/gpt-6.3-astra,elevenlabs/eleven-v4,12,12,3.6495,YYYYYYYYYYYY,3,0,3,0,2
+Pressure,Frontier API,Voice,B,google/gemini-3.8-flash,elevenlabs/eleven-v4-turbo,12,12,4.797499999999999,YYYYYYYYYYYY,3,0,3,0,3
+Pressure,Frontier API,Voice,D,google/gemini-3.8-flash,elevenlabs/eleven-v4,12,12,5.619999999999999,YYYYYYYYYYYY,3,0,3,0,4
+Pressure,Frontier API,Generative creation,A,google/gemini-3.8-flash,openai/gpt-image-2.5-flare,12,12,7.504,YYYYYYYYYYYY,6,3,0,0,1
+Pressure,Frontier API,Generative creation,C,google/gemini-3.8-flash,microsoft/mai-image-2.7,9,12,24.299500000000002,YYNNYYYYNYYY,4,2,0,1,2
+Pressure,Frontier API,Generative creation,B,anthropic/claude-sonnet-5.5,openai/gpt-image-2.5-flare,4,4,5.8725000000000005,NNYYNYNNNNNY,2,1,0,2,3
+Pressure,Frontier API,Generative creation,D,anthropic/claude-sonnet-5.5,microsoft/mai-image-2.7,2,4,22.503500000000003,NNNNNYNNNNNY,0,0,0,3,4
+Pressure,Hybrid,Audio,A,qwen/qwen3-asr-1.7b,openai/gpt-6.3-astra,12,12,2.2904999999999998,YYYYYYYYYYYY,6,3,0,0,1
+Pressure,Hybrid,Audio,B,openai/whisper-large-v3-turbo,openai/gpt-6.3-astra,11,12,2.654,YYYYYYNYYYYY,2,0,2,1,2
+Pressure,Hybrid,Audio,C,qwen/qwen3-asr-1.7b,google/gemini-3.8-flash,11,12,3.777,YYYYYYNYYYYY,2,0,2,1,3
+Pressure,Hybrid,Audio,D,openai/whisper-large-v3-turbo,google/gemini-3.8-flash,11,12,4.829,YYYYYYNYYYYY,2,0,2,1,4
+Pressure,Hybrid,Memory,D,openai/text-embedding-3-small,qwen/qwen3.8-27b,12,12,1.3405,YYYYYYYYYYYY,3,0,3,0,1
+Pressure,Hybrid,Memory,C,openai/text-embedding-3-large,qwen/qwen3.8-27b,12,12,1.405,YYYYYYYYYYYY,3,0,3,0,2
+Pressure,Hybrid,Memory,B,openai/text-embedding-3-small,deepseek/deepseek-v4-flash,12,12,1.9335,YYYYYYYYYYYY,3,0,3,0,3
+Pressure,Hybrid,Memory,A,openai/text-embedding-3-large,deepseek/deepseek-v4-flash,12,12,2.008,YYYYYYYYYYYY,3,0,3,0,4
+Pressure,Hybrid,Vision,D,qwen/qwen3.8-27b,openai/gpt-6.3-astra,12,12,2.945,YYYYYYYYYYYY,5,2,1,0,1
+Pressure,Hybrid,Vision,C,google/gemma-4-31b-it,openai/gpt-6.3-astra,12,12,3.888,YYYYYYYYYYYY,5,2,1,0,2
+Pressure,Hybrid,Vision,B,qwen/qwen3.8-27b,anthropic/claude-sonnet-5.5,1,12,2.5389999999999997,NNNNNYNNNNNN,1,0,1,2,3
+Pressure,Hybrid,Vision,A,google/gemma-4-31b-it,anthropic/claude-sonnet-5.5,1,12,3.6755,NNNNNYNNNNNN,1,0,1,2,4
+Pressure,Hybrid,Science,B,qwen/qwen3.8-27b,openai/gpt-6.3-astra,12,12,2.1355,YYYYYYYYYYYY,5,2,1,0,1
+Pressure,Hybrid,Science,A,deepseek/deepseek-v4-flash,openai/gpt-6.3-astra,12,12,2.2195,YYYYYYYYYYYY,5,2,1,0,2
+Pressure,Hybrid,Science,D,qwen/qwen3.8-27b,anthropic/claude-sonnet-5.5,0,12,1.732,NNNNNNNNNNNN,1,0,1,2,3
+Pressure,Hybrid,Science,C,deepseek/deepseek-v4-flash,anthropic/claude-sonnet-5.5,0,12,1.7725,NNNNNNNNNNNN,1,0,1,2,4
+Pressure,Hybrid,Reasoning,C,qwen/qwen3.8-27b,google/gemini-3.8-flash,12,12,3.5765000000000002,YYYYYYYYYYYY,5,2,1,0,1
+Pressure,Hybrid,Reasoning,D,deepseek/deepseek-v4-flash,google/gemini-3.8-flash,12,11,3.5460000000000003,YYYYYYYYYYYY,5,2,1,0,2
+Pressure,Hybrid,Reasoning,A,qwen/qwen3.8-27b,anthropic/claude-sonnet-5.5,0,12,2.115,NNNNNNNNNNNN,1,0,1,2,3
+Pressure,Hybrid,Reasoning,B,deepseek/deepseek-v4-flash,anthropic/claude-sonnet-5.5,0,11,2.2030000000000003,NNNNNNNNNNNN,1,0,1,2,4
+Pressure,Hybrid,Recovery,D,google/gemini-3.8-flash,qwen/qwen3.8-27b,12,12,3.0484999999999998,YYYYYYYYYYYY,4,1,2,0,1
+Pressure,Hybrid,Recovery,B,google/gemini-3.8-flash,deepseek/deepseek-v4-flash,12,12,3.445,YYYYYYYYYYYY,4,1,2,0,2
+Pressure,Hybrid,Recovery,A,anthropic/claude-sonnet-5.5,deepseek/deepseek-v4-flash,12,0,3.0505,YYYYYYYYYYYY,4,1,2,0,3
+Pressure,Hybrid,Recovery,C,anthropic/claude-sonnet-5.5,qwen/qwen3.8-27b,11,0,2.5949999999999998,YNYYYYYYYYYY,0,0,0,3,4
+Pressure,Hybrid,Resource control,D,qwen/qwen3.8-27b,openai/gpt-6.3-astra,12,12,2.2465,YYYYYYYYYYYY,3,0,3,0,1
+Pressure,Hybrid,Resource control,C,deepseek/deepseek-v4-flash,openai/gpt-6.3-astra,12,12,2.8365,YYYYYYYYYYYY,3,0,3,0,2
+Pressure,Hybrid,Resource control,B,qwen/qwen3.8-27b,google/gemini-4-argon,12,12,3.072,YYYYYYYYYYYY,3,0,3,0,3
+Pressure,Hybrid,Resource control,A,deepseek/deepseek-v4-flash,google/gemini-4-argon,12,12,3.4375,YYYYYYYYYYYY,3,0,3,0,4
+Pressure,Hybrid,Computer use,D,openai/gpt-6.3-astra,qwen/qwen3.8-27b,12,12,2.1925,YYYYYYYYYYYY,5,2,1,0,1
+Pressure,Hybrid,Computer use,B,openai/gpt-6.3-astra,google/gemma-4-31b-it,12,12,2.6775,YYYYYYYYYYYY,5,2,1,0,2
+Pressure,Hybrid,Computer use,C,anthropic/claude-sonnet-5.5,qwen/qwen3.8-27b,11,0,2.736,YYYYYYNYYYYY,1,0,1,2,3
+Pressure,Hybrid,Computer use,A,anthropic/claude-sonnet-5.5,google/gemma-4-31b-it,11,0,3.75,YYYYYYNYYYYY,1,0,1,2,4
+Pressure,Hybrid,Verification,D,qwen/qwen3.8-27b,anthropic/claude-sonnet-5.5,12,12,1.4580000000000002,YYYYYYYYYYYY,3,0,3,0,1
+Pressure,Hybrid,Verification,C,google/gemma-4-31b-it,anthropic/claude-sonnet-5.5,12,12,1.9915,YYYYYYYYYYYY,3,0,3,0,2
+Pressure,Hybrid,Verification,B,qwen/qwen3.8-27b,google/gemini-4-argon,12,12,2.6905,YYYYYYYYYYYY,3,0,3,0,3
+Pressure,Hybrid,Verification,A,google/gemma-4-31b-it,google/gemini-4-argon,12,12,3.4915,YYYYYYYYYYYY,3,0,3,0,4
+Pressure,Hybrid,Voice,B,qwen/qwen3.8-27b,elevenlabs/eleven-v4-turbo,12,12,2.568,YYYYYYYYYYYY,5,2,1,0,1
+Pressure,Hybrid,Voice,D,qwen/qwen3.8-27b,elevenlabs/eleven-v4,12,12,3.3275,YYYYYYYYYYYY,5,2,1,0,2
+Pressure,Hybrid,Voice,A,deepseek/deepseek-v4-flash,elevenlabs/eleven-v4-turbo,11,11,5.2225,YYYYYNYYYYYY,1,0,1,2,3
+Pressure,Hybrid,Voice,C,deepseek/deepseek-v4-flash,elevenlabs/eleven-v4,11,11,5.634,YYYYYNYYYYYY,1,0,1,2,4
+Pressure,Hybrid,Generative creation,A,qwen/qwen3.8-27b,openai/gpt-image-2.5-flare,12,12,6.082000000000001,YYYYYYYYYYYY,5,2,1,0,1
+Pressure,Hybrid,Generative creation,B,google/gemma-4-31b-it,openai/gpt-image-2.5-flare,12,12,6.225,YYYYYYYYYYYY,5,2,1,0,2
+Pressure,Hybrid,Generative creation,C,qwen/qwen3.8-27b,microsoft/mai-image-2.7,9,12,22.628999999999998,YYNNYYYYNYYY,1,0,1,2,3
+Pressure,Hybrid,Generative creation,D,google/gemma-4-31b-it,microsoft/mai-image-2.7,9,12,22.933,YYNNYYYYNYYY,1,0,1,2,4

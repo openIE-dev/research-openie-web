@@ -1,0 +1,13 @@
+round,team,league,rank,complete,delivered,cases,checks,max_checks,median_seconds
+Challenge,Hybrid1,Hybrid,1,16,16,16,176,176,29.8545
+Challenge,Hybrid2,Hybrid,2,16,16,16,176,176,42.355
+Challenge,Frontier1,Frontier API,3,16,16,16,176,176,47.7535
+Challenge,Frontier2,Frontier API,4,15,15,16,175,176,81.50649999999999
+Challenge,Open1,Open Weight,5,13,13,16,159,176,34.323
+Challenge,Open2,Open Weight,6,9,9,16,143,176,44.3185
+Pressure,Frontier1,Frontier API,1,12,12,12,132,132,44.6185
+Pressure,Hybrid1,Hybrid,2,11,11,12,131,132,44.217
+Pressure,Hybrid2,Hybrid,3,9,10,12,123,132,37.4345
+Pressure,Frontier2,Frontier API,4,9,9,12,129,132,69.923
+Pressure,Open1,Open Weight,5,7,7,12,97,132,38.9285
+Pressure,Open2,Open Weight,6,4,5,12,97,132,66.175

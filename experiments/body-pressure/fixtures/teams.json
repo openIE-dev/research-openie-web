@@ -1,0 +1,140 @@
+{
+ "Open1": {
+  "Audio": [
+   "openai/whisper-large-v3-turbo",
+   "qwen/qwen3.8-27b"
+  ],
+  "Memory": [
+   "qwen/qwen3-embedding-4b",
+   "qwen/qwen3.8-27b"
+  ],
+  "Vision": [
+   "qwen/qwen3.8-27b",
+   "deepseek/deepseek-v4-flash"
+  ],
+  "Science": [
+   "qwen/qwen3.8-27b",
+   "google/gemma-4-31b-it"
+  ],
+  "Reasoning": [
+   "deepseek/deepseek-v4-flash",
+   "deepseek/deepseek-v4-pro"
+  ],
+  "Recovery": [
+   "google/gemma-4-31b-it",
+   "deepseek/deepseek-v4-flash"
+  ],
+  "Resource control": [
+   "qwen/qwen3.8-27b",
+   "google/gemma-4-31b-it"
+  ],
+  "Computer use": [
+   "qwen/qwen3.8-27b",
+   "Qwen/Qwen3-VL-32B-Instruct"
+  ],
+  "Verification": [
+   "qwen/qwen3.8-27b",
+   "deepseek/deepseek-v4-pro"
+  ],
+  "Voice": [
+   "qwen/qwen3.8-27b",
+   "hexgrad/kokoro-82m"
+  ],
+  "Generative creation": [
+   "qwen/qwen3.8-27b",
+   "black-forest-labs/flux.2-klein-4b"
+  ]
+ },
+ "Frontier1": {
+  "Audio": [
+   "microsoft/mai-transcribe-2",
+   "openai/gpt-6.3-astra"
+  ],
+  "Memory": [
+   "openai/text-embedding-3-small",
+   "openai/gpt-6.3-astra"
+  ],
+  "Vision": [
+   "openai/gpt-6.3-astra",
+   "google/gemini-4-argon"
+  ],
+  "Science": [
+   "google/gemini-4-argon",
+   "openai/gpt-6.3-astra"
+  ],
+  "Reasoning": [
+   "openai/gpt-6.3-astra",
+   "google/gemini-3.8-flash"
+  ],
+  "Recovery": [
+   "google/gemini-3.8-flash",
+   "openai/gpt-6.3-astra"
+  ],
+  "Resource control": [
+   "google/gemini-3.8-flash",
+   "openai/gpt-6.3-astra"
+  ],
+  "Computer use": [
+   "openai/gpt-6.3-astra",
+   "google/gemini-4-argon"
+  ],
+  "Verification": [
+   "openai/gpt-6.3-astra",
+   "anthropic/claude-sonnet-5.5"
+  ],
+  "Voice": [
+   "openai/gpt-6.3-astra",
+   "elevenlabs/eleven-v4-turbo"
+  ],
+  "Generative creation": [
+   "google/gemini-3.8-flash",
+   "openai/gpt-image-2.5-flare"
+  ]
+ },
+ "Hybrid1": {
+  "Audio": [
+   "qwen/qwen3-asr-1.7b",
+   "openai/gpt-6.3-astra"
+  ],
+  "Memory": [
+   "openai/text-embedding-3-small",
+   "qwen/qwen3.8-27b"
+  ],
+  "Vision": [
+   "qwen/qwen3.8-27b",
+   "openai/gpt-6.3-astra"
+  ],
+  "Science": [
+   "qwen/qwen3.8-27b",
+   "openai/gpt-6.3-astra"
+  ],
+  "Reasoning": [
+   "qwen/qwen3.8-27b",
+   "google/gemini-3.8-flash"
+  ],
+  "Recovery": [
+   "google/gemini-3.8-flash",
+   "qwen/qwen3.8-27b"
+  ],
+  "Resource control": [
+   "qwen/qwen3.8-27b",
+   "openai/gpt-6.3-astra"
+  ],
+  "Computer use": [
+   "openai/gpt-6.3-astra",
+   "qwen/qwen3.8-27b"
+  ],
+  "Verification": [
+   "qwen/qwen3.8-27b",
+   "anthropic/claude-sonnet-5.5"
+  ],
+  "Voice": [
+   "qwen/qwen3.8-27b",
+   "elevenlabs/eleven-v4-turbo"
+  ],
+  "Generative creation": [
+   "qwen/qwen3.8-27b",
+   "openai/gpt-image-2.5-flare"
+  ]
+ }
+}
