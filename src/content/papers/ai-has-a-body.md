@@ -1,8 +1,8 @@
 ---
 title: "AI Has A Body"
-deck: "What must an intelligent body sense, retain and control?"
+deck: "Which part of an AI body does a release improve, and what changes for the whole system?"
 id: ai-has-a-body
-status: "Research study · reference body 0.12 · 16 December 2026"
+status: "Research study · reference body 0.13 · 17 December 2026"
 author: "David Charlot, Open Interface Engineering"
 figures: "/ai-constellation/"
 pdf: "/pdfs/ai-has-a-body.pdf"
@@ -11,35 +11,17 @@ board_metered: false
 
 # AI Has A Body
 
-*Reference body 0.12 · First published 15 December 2026 · Updated 16 December 2026*
+*Reference body 0.13 · First published 15 December 2026 · Updated 17 December 2026*
 
-[Explore AI Constellation](/ai-constellation/) · [Test the checker](/ai-constellation/auditor/) · [Pairing and harness guide](/ai-constellation/pairing/) · [Inspect the auditor](/ai-constellation/repair/) · [Choose experiments](/ai-constellation/experiments/) · [Explore causal attribution](/ai-constellation/credit/) · [Trace feedback](/ai-constellation/feedback/) · [Explore rule discovery](/ai-constellation/discovery/) · [Replay adaptation](/ai-constellation/adaptation/) · [Compare tasks](/ai-constellation/tasks/) · [Run the body](/ai-constellation/joint/) · [Cut a pathway](/ai-constellation/#paths) · [21 A3 plates](/data/ai-has-a-body/empty.pdf) · [Data, code and sources](/data/ai-has-a-body/empty.zip)
+[Explore the body](/ai-constellation/) · [Compare model evidence](/ai-constellation/#ratings) · [Inspect the paired trials](/ai-constellation/#retrieval) · [Run a connected body](/ai-constellation/try/)
 
 ## Abstract
 
-Which part of an intelligent body does a new AI release improve? To measure its contribution, we need a reference that can expose missing functions even when nobody has built them. We start from a task, a boundary and a deadline. We remove pathways and search for every remaining way to meet the obligation.
+A model release can change what a system hears, remembers, decides or does. How much of that change reaches the user? We propose a common reference for tracing a component through its connections to an observable outcome. We derive requirements from a goal, a boundary and a resource limit. We then populate those roles in particular bodies and change one part at a time.
 
-In a two-move correction problem we found **three minimal ways to produce the same behavior**. One retained a target, one copied a command and one sensed the disturbance directly. Across 65,536 binary response rules, changing observation order alone let 1,848 additional rules fit within one stored bit. These are exact results in finite models. The anatomy depends on the task and on which exchanges the environment permits.
+Three different minimal structures made the same correction. In a virtual camera, replacing the detector gained five successful corrections in 54 trials under one queue policy and zero under another. In a document task, two readers with different public preference ratings tied on all 13 questions when given the same retriever. Changing the retriever cost both readers three supported answers. These finite comparisons test specific implementations.
 
-When seven obligations overlap, a single structure can do two jobs. In our continuous task the reserve both funds movement and records which lane moved first. Changing which lane costs more breaks that second function. We derive the memory requirement, test interventions and ask which operations are economical to place together.
-
-Across 256 instructions and 24 environments, even bodies with the same storage requirement can need different connections. When the instruction arrives late, 412 of 6,144 specialist designs need more access to existing memory and 404 need more storage. These comparisons allow redesign between conditions.
-
-We then kept one circuit running as tasks and signals changed. A controller with a supplied update rule made 16 errors in 1,024 decisions, compared with 234 under a fixed interpretation. Frequent reversals could reverse that advantage. The reference must describe when a body can tell that its evidence has gone stale.
-
-When we removed that rule, an exhaustive online search recovered it in the irregular environment. Four controllers that performed perfectly under predictable alternation behaved differently after a single disruption. To measure a contribution to the whole body, we must record which forms of recovery a test actually exercises.
-
-After removing the supplied program search, a frozen model did equally well with and without feedback on the primary recovery test. One program it wrote separately used every success yet ignored which situation produced it. This distinguishes access to a record, sensitivity to outcomes and the ability to associate an outcome with its source.
-
-We then let the body control three switches. It earned a point on its last move in nine of twelve worlds, yet its predictions correctly identified all three switch effects in only two. In every world, three different mechanisms agreed with its entire record. A body can store every outcome and still lack the observations needed to explain a success.
-
-When the body chose its own experiments, correct reports sometimes rested on evidence consistent with several causes. A model-written procedure exposed two separate failures. Its interventions ignored the starting state and its report discarded one measurement.
-
-When asked to review that procedure, the same checkpoint skipped every optional test. When required to write an auditor, it generated one genuine counterexample. That auditor also flagged the working control. Even after seeing the disagreement, the model preserved the fault. The reference must distinguish detecting a discrepancy, judging its reliability and making a correction that survives retesting.
-
-When the model tested the auditor itself, one challenge shared the same faulty lookup. They agreed at all eight starts and were wrong together at three. A separate program can share the same error path. The reference must record what a checker can observe independently and which conditions it ever reaches.
-
-Our earlier software experiments and comparative observations supply independent questions for the reference. The original eight-system proposal and the register of 184 capabilities remain historical evidence. Neither supplied the parts or labels for this derivation. We have left the reference unpopulated.
+Success also hid gaps in self-knowledge. A controller earned a final reward in **9 of 12 worlds** and identified its own effects in **2 of 12**. An investigator-repaired auditor caught **56 of 56 broad faults** and **8 of 2,048 isolated faults**. We therefore track what a body can observe about its actions and what evidence its checker can obtain independently.
 
 ## 1. What does a release change?
 
@@ -408,7 +390,7 @@ Two observations in software show why the boundary matters. A Qwen3-8B service a
 
 ### Earlier evidence from the global capability atlas
 
-The following inventory and connection exercises predate the empty body. They are preserved so readers can check the observations. No register entry has been assigned to the new interfaces.
+The following inventory and connection exercises predate the empty body. They are preserved so readers can check the observations. The inventory records candidate parts. The task-specific mappings below require a defined input, an output and an observed consequence before we count a path as exercised.
 
 The atlas compares 184 examples across 23 families. Each entry records what goes in, what comes out and what would have to connect for the capability to contribute to a working body. The matrix shows one possible mapping to our original framework. The equal number of examples per family reflects how we sampled them. Neither the sampling nor the mapping establishes how many systems an AI body has.
 
@@ -465,9 +447,37 @@ Clearing the queue also reduced summed commanded travel for YOLO11n from 19,650 
 
 [Rescore the 324 traces](/ai-constellation/#compare) · [Six configurations](/data/ai-has-a-body/swap.csv) · [Individual traces and detector hashes](/ai-constellation/swap.json)
 
+### Does a public rating predict the contribution of a part?
+
+A reader needs a passage that distinguishes two almost identical events. The retriever selects that passage, the reader returns a number and a separate scorer checks both the passage and the answer. This gives us three observations per question. Did the required distinction reach the reader? Did the reader use it? Did the user receive a supported result?
+
+We selected two retrievers and three readers to compare different kinds of evidence. The [Qwen team's multilingual MTEB table](https://huggingface.co/Qwen/Qwen3-Embedding-8B) reports mean task scores of 70.58 for Qwen3 Embedding 8B and 58.93 for text-embedding-3-large. [Arena's Text board](https://arena.ai/leaderboard/chat/text) on 15 December reports 1,549 for GPT-6.3 Astra (Max), 1,496 for Gemini 3.8 Flash (High) and 1,436 for DeepSeek V4 Flash. These measure different populations and objectives. The reader settings below also differ from the board. We use the scores to choose comparisons and never add them together.
+
+We wrote 13 English questions about this study and 13 short records. Each question has one designated record. We embedded the raw text, took the single highest cosine match and asked each reader for a number or an abstention. A pass required the designated record and an exact numeric result. A lucky number from another record would fail. A correct abstention after a retrieval miss still leaves the user's task incomplete.
+
+| Retriever | Correct record | DeepSeek V4 Flash | Gemini 3.8 Flash | GPT-6.3 Astra |
+| --- | ---: | ---: | ---: | ---: |
+| Qwen3 Embedding 8B | 10/13 | 10/13 | 5/13 | 10/13 |
+| text-embedding-3-large | 13/13 | 13/13 | 7/13 | 13/13 |
+| Qwen3 Embedding 8B with query instruction | 10/13 | 10/13 | 5/13 | 10/13 |
+
+For example, a question about final reward retrieved the record about self-attribution. Both contain the same three-switch worlds. The reader had lost the very distinction being tested. A stronger reader could only guess. For this small collection, use text-embedding-3-large with either tied reader if supported answers are the priority. With open weights throughout, DeepSeek and Qwen achieved 10/13. No cost or latency winner follows.
+
+The third row is an exploratory follow-up using the [model card's query format](https://huggingface.co/Qwen/Qwen3-Embedding-8B#usage). One wrong passage changed to another. We reused identical question and passage calls within each reader, yielding 51 distinct reader calls across 117 scored combinations. We requested low, high and xhigh reasoning effort respectively through OpenRouter with a 1,200 token cap. Routing and model versions can drift. We scored each response once, including malformed output as failure. These author-written cases share facts and have no independent holdout. The difference of three answers is descriptive and cannot establish a general ranking. Energy was unmetered.
+
+[Inspect each answer and source passage](/ai-constellation/#retrieval) · [Download the protocol, code and results](/ai-constellation/retrieval-dec17.zip) · [Public score register](/ai-constellation/ratings-dec17.json)
+
+### Does the assembled body still work?
+
+The [December screening round](/ai-constellation/pairing/) paired models for eleven jobs. A perfect ten in one job earns a local tier. The [connected speech trials](/ai-constellation/#head-to-head) instead required a spoken request, state change, verification and an audible answer. In a [follow-up](/ai-constellation/#selection), Frontier 2 completed 7 of 12 cases. With the selected verification and resource-control parts it completed 11. The comparison concerns that assembly and case set. The model saw prior trial evidence, the harness supplied replacement options and the credit limit was simulated. An improvement in the joint configuration alone cannot identify which replacement caused it.
+
+For a new release, keep the task and the other parts fixed. Report both gains and regressions against the same inputs. Repeat under another neighboring component or queue policy. If the gain disappears, record that dependency alongside the release. For physical action and measured energy, the speech bodies still have open slots.
+
 ## 6. The original eight-system hypothesis
 
 Our [founding manuscript](/data/ai-has-a-body/founding-draft.md) proposed eight organ systems. We retain that design as one implementation hypothesis. A queue can belong to control by function and memory by structure. The connection register can describe that queue without assigning it a single organ. The following contracts show how an implementation could expose internal state for testing.
+
+Skeletal support, immune protection and homeostatic regulation remain hypotheses about grouping. A constraint, a checker or a recovery action alone does not establish a distinct organ system.
 
 ### Eight candidate systems
 

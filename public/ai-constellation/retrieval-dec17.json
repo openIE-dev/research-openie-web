@@ -1,0 +1,648 @@
+{
+ "docs": [
+  "With the movement queue cleared, YOLOv8n finished within ten pixels on 49 of 54 runs and twenty pixels on all 54.",
+  "With the movement queue kept, YOLOv8n finished within ten pixels on 54 of 54 runs and twenty pixels on all 54.",
+  "With the movement queue cleared, YOLO11n finished within ten pixels on 54 of 54 runs and twenty pixels on all 54.",
+  "With the movement queue kept, YOLO11n finished within ten pixels on 54 of 54 runs and twenty pixels on all 54.",
+  "YOLOv8n had mean absolute error of 5.70 pixels.",
+  "YOLO11n had mean absolute error of 6.09 pixels.",
+  "The investigator-repaired auditor exposed 56 out of 56 broad faults.",
+  "The investigator-repaired auditor exposed 8 out of 2048 isolated faults.",
+  "The system earned a point on the final move in 9 of 12 three-switch worlds.",
+  "The system attributed its own effects correctly in 2 of 12 three-switch worlds.",
+  "The search found 11 of the 32 path sets solved every disturbance with two movement units. Of those 11, three were minimal.",
+  "Hybrid 1 completed 9 of 10 jobs, with 7 finished by the 30 second deadline.",
+  "Frontier API 2 completed 8 of 10 jobs by the 30 second deadline."
+ ],
+ "cases": [
+  [
+   "How many attempts missed the tighter tolerance with v8n after flushing pending moves?",
+   0,
+   5
+  ],
+  [
+   "How many misses at 10px for YOLOv8n with old commands retained?",
+   1,
+   0
+  ],
+  [
+   "For 11n after cancellation how many were within ten pixels?",
+   2,
+   54
+  ],
+  [
+   "With pending actions preserved, how many YOLO11n endpoints failed the twenty pixel test?",
+   3,
+   0
+  ],
+  [
+   "What is the YOLO11n localization MAE in pixels?",
+   5,
+   6.09
+  ],
+  [
+   "How large was the mean absolute pixel deviation of YOLOv8n?",
+   4,
+   5.7
+  ],
+  [
+   "How many wide-ranging defects escaped the audit?",
+   6,
+   0
+  ],
+  [
+   "How many isolated errors did the checker miss?",
+   7,
+   2040
+  ],
+  [
+   "How many three-switch environments ended without a reward?",
+   8,
+   3
+  ],
+  [
+   "In how many three-switch worlds did self-attribution fail?",
+   9,
+   10
+  ],
+  [
+   "How many successful path sets had at least one redundant path?",
+   10,
+   8
+  ],
+  [
+   "How many successful Hybrid 1 jobs came in late?",
+   11,
+   2
+  ],
+  [
+   "How many Frontier API 2 trials missed the half-minute cutoff?",
+   12,
+   2
+  ]
+ ],
+ "index": {
+  "qwen/qwen3-embedding-8b": [
+   0,
+   4,
+   2,
+   2,
+   5,
+   4,
+   6,
+   7,
+   9,
+   9,
+   10,
+   11,
+   12
+  ],
+  "openai/text-embedding-3-large": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   4,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "qwen/qwen3-embedding-8b#instruction": [
+   0,
+   0,
+   2,
+   2,
+   5,
+   4,
+   6,
+   7,
+   9,
+   9,
+   10,
+   11,
+   12
+  ]
+ },
+ "readers": [
+  "deepseek/deepseek-v4-flash",
+  "google/gemini-3.8-flash",
+  "openai/gpt-6.3-astra"
+ ],
+ "rows": [
+  {
+   "question": 0,
+   "reader": "deepseek/deepseek-v4-flash",
+   "served": "deepseek/deepseek-v4-flash",
+   "provider": "DeepInfra",
+   "doc": 0,
+   "answer": "5",
+   "ok": true,
+   "ms": 866
+  },
+  {
+   "question": 1,
+   "reader": "deepseek/deepseek-v4-flash",
+   "served": "deepseek/deepseek-v4-flash",
+   "provider": "DeepInfra",
+   "doc": 0,
+   "answer": "NA",
+   "ok": false,
+   "ms": 765
+  },
+  {
+   "question": 1,
+   "reader": "deepseek/deepseek-v4-flash",
+   "served": "deepseek/deepseek-v4-flash",
+   "provider": "DeepInfra",
+   "doc": 1,
+   "answer": "0",
+   "ok": true,
+   "ms": 1071
+  },
+  {
+   "question": 1,
+   "reader": "deepseek/deepseek-v4-flash",
+   "served": "deepseek/deepseek-v4-flash",
+   "provider": "Cohere",
+   "doc": 4,
+   "answer": "NA",
+   "ok": false,
+   "ms": 1043
+  },
+  {
+   "question": 2,
+   "reader": "deepseek/deepseek-v4-flash",
+   "served": "deepseek/deepseek-v4-flash",
+   "provider": "Cohere",
+   "doc": 2,
+   "answer": "54",
+   "ok": true,
+   "ms": 1060
+  },
+  {
+   "question": 3,
+   "reader": "deepseek/deepseek-v4-flash",
+   "served": "deepseek/deepseek-v4-flash",
+   "provider": "Cohere",
+   "doc": 2,
+   "answer": "NA",
+   "ok": false,
+   "ms": 2319
+  },
+  {
+   "question": 3,
+   "reader": "deepseek/deepseek-v4-flash",
+   "served": "deepseek/deepseek-v4-flash",
+   "provider": "DeepInfra",
+   "doc": 3,
+   "answer": "0",
+   "ok": true,
+   "ms": 1008
+  },
+  {
+   "question": 4,
+   "reader": "deepseek/deepseek-v4-flash",
+   "served": "deepseek/deepseek-v4-flash",
+   "provider": "DeepInfra",
+   "doc": 5,
+   "answer": "6.09",
+   "ok": true,
+   "ms": 702
+  },
+  {
+   "question": 5,
+   "reader": "deepseek/deepseek-v4-flash",
+   "served": "deepseek/deepseek-v4-flash",
+   "provider": "Cohere",
+   "doc": 4,
+   "answer": "5.70",
+   "ok": true,
+   "ms": 768
+  },
+  {
+   "question": 6,
+   "reader": "deepseek/deepseek-v4-flash",
+   "served": "deepseek/deepseek-v4-flash",
+   "provider": "Cohere",
+   "doc": 6,
+   "answer": "0",
+   "ok": true,
+   "ms": 1305
+  },
+  {
+   "question": 7,
+   "reader": "deepseek/deepseek-v4-flash",
+   "served": "deepseek/deepseek-v4-flash",
+   "provider": "DeepInfra",
+   "doc": 7,
+   "answer": "2040",
+   "ok": true,
+   "ms": 1639
+  },
+  {
+   "question": 8,
+   "reader": "deepseek/deepseek-v4-flash",
+   "served": "deepseek/deepseek-v4-flash",
+   "provider": "DeepInfra",
+   "doc": 8,
+   "answer": "3",
+   "ok": true,
+   "ms": 748
+  },
+  {
+   "question": 8,
+   "reader": "deepseek/deepseek-v4-flash",
+   "served": "deepseek/deepseek-v4-flash",
+   "provider": "Cohere",
+   "doc": 9,
+   "answer": "NA",
+   "ok": false,
+   "ms": 1014
+  },
+  {
+   "question": 9,
+   "reader": "deepseek/deepseek-v4-flash",
+   "served": "deepseek/deepseek-v4-flash",
+   "provider": "Cohere",
+   "doc": 9,
+   "answer": "10",
+   "ok": true,
+   "ms": 1342
+  },
+  {
+   "question": 10,
+   "reader": "deepseek/deepseek-v4-flash",
+   "served": "deepseek/deepseek-v4-flash",
+   "provider": "Cohere",
+   "doc": 10,
+   "answer": "8",
+   "ok": true,
+   "ms": 1917
+  },
+  {
+   "question": 11,
+   "reader": "deepseek/deepseek-v4-flash",
+   "served": "deepseek/deepseek-v4-flash",
+   "provider": "DeepInfra",
+   "doc": 11,
+   "answer": "2",
+   "ok": true,
+   "ms": 847
+  },
+  {
+   "question": 12,
+   "reader": "deepseek/deepseek-v4-flash",
+   "served": "deepseek/deepseek-v4-flash",
+   "provider": "Cohere",
+   "doc": 12,
+   "answer": "2",
+   "ok": true,
+   "ms": 1007
+  },
+  {
+   "question": 0,
+   "reader": "google/gemini-3.8-flash",
+   "served": "google/gemini-3.8-flash",
+   "provider": "Google",
+   "doc": 0,
+   "answer": "5",
+   "ok": true,
+   "ms": 3958
+  },
+  {
+   "question": 1,
+   "reader": "google/gemini-3.8-flash",
+   "served": "google/gemini-3.8-flash",
+   "provider": "Google",
+   "doc": 0,
+   "answer": "NA",
+   "ok": false,
+   "ms": 2618
+  },
+  {
+   "question": 1,
+   "reader": "google/gemini-3.8-flash",
+   "served": "google/gemini-3.8-flash",
+   "provider": "Google",
+   "doc": 1,
+   "answer": "0",
+   "ok": true,
+   "ms": 10789
+  },
+  {
+   "question": 1,
+   "reader": "google/gemini-3.8-flash",
+   "served": "google/gemini-3.8-flash",
+   "provider": "Google",
+   "doc": 4,
+   "answer": "NA",
+   "ok": false,
+   "ms": 2208
+  },
+  {
+   "question": 2,
+   "reader": "google/gemini-3.8-flash",
+   "served": "google/gemini-3.8-flash",
+   "provider": "Google",
+   "doc": 2,
+   "answer": "NA",
+   "ok": false,
+   "ms": 9639
+  },
+  {
+   "question": 3,
+   "reader": "google/gemini-3.8-flash",
+   "served": "google/gemini-3.8-flash",
+   "provider": "Google",
+   "doc": 2,
+   "answer": "NA",
+   "ok": false,
+   "ms": 2186
+  },
+  {
+   "question": 3,
+   "reader": "google/gemini-3.8-flash",
+   "served": "google/gemini-3.8-flash",
+   "provider": "Google",
+   "doc": 3,
+   "answer": "0",
+   "ok": true,
+   "ms": 11110
+  },
+  {
+   "question": 4,
+   "reader": "google/gemini-3.8-flash",
+   "served": "google/gemini-3.8-flash",
+   "provider": "Google",
+   "doc": 5,
+   "answer": "6.09",
+   "ok": true,
+   "ms": 7976
+  },
+  {
+   "question": 5,
+   "reader": "google/gemini-3.8-flash",
+   "served": "google/gemini-3.8-flash",
+   "provider": "Google",
+   "doc": 4,
+   "answer": "NA",
+   "ok": false,
+   "ms": 8885
+  },
+  {
+   "question": 6,
+   "reader": "google/gemini-3.8-flash",
+   "served": "google/gemini-3.8-flash",
+   "provider": "Google",
+   "doc": 6,
+   "answer": "NA",
+   "ok": false,
+   "ms": 9638
+  },
+  {
+   "question": 7,
+   "reader": "google/gemini-3.8-flash",
+   "served": "google/gemini-3.8-flash",
+   "provider": "Google",
+   "doc": 7,
+   "answer": "NA",
+   "ok": false,
+   "ms": 6481
+  },
+  {
+   "question": 8,
+   "reader": "google/gemini-3.8-flash",
+   "served": "google/gemini-3.8-flash",
+   "provider": "Google",
+   "doc": 8,
+   "answer": "[invalid format]",
+   "ok": false,
+   "ms": 8857
+  },
+  {
+   "question": 8,
+   "reader": "google/gemini-3.8-flash",
+   "served": "google/gemini-3.8-flash",
+   "provider": "Google",
+   "doc": 9,
+   "answer": "NA",
+   "ok": false,
+   "ms": 2693
+  },
+  {
+   "question": 9,
+   "reader": "google/gemini-3.8-flash",
+   "served": "google/gemini-3.8-flash",
+   "provider": "Google",
+   "doc": 9,
+   "answer": "10",
+   "ok": true,
+   "ms": 5068
+  },
+  {
+   "question": 10,
+   "reader": "google/gemini-3.8-flash",
+   "served": "google/gemini-3.8-flash",
+   "provider": "Google",
+   "doc": 10,
+   "answer": "NA",
+   "ok": false,
+   "ms": 4716
+  },
+  {
+   "question": 11,
+   "reader": "google/gemini-3.8-flash",
+   "served": "google/gemini-3.8-flash",
+   "provider": "Google",
+   "doc": 11,
+   "answer": "2",
+   "ok": true,
+   "ms": 2937
+  },
+  {
+   "question": 12,
+   "reader": "google/gemini-3.8-flash",
+   "served": "google/gemini-3.8-flash",
+   "provider": "Google",
+   "doc": 12,
+   "answer": "2",
+   "ok": true,
+   "ms": 9383
+  },
+  {
+   "question": 0,
+   "reader": "openai/gpt-6.3-astra",
+   "served": "openai/gpt-6.3-astra",
+   "provider": "OpenAI",
+   "doc": 0,
+   "answer": "5",
+   "ok": true,
+   "ms": 1690
+  },
+  {
+   "question": 1,
+   "reader": "openai/gpt-6.3-astra",
+   "served": "openai/gpt-6.3-astra",
+   "provider": "OpenAI",
+   "doc": 0,
+   "answer": "NA",
+   "ok": false,
+   "ms": 1601
+  },
+  {
+   "question": 1,
+   "reader": "openai/gpt-6.3-astra",
+   "served": "openai/gpt-6.3-astra",
+   "provider": "OpenAI",
+   "doc": 1,
+   "answer": "0",
+   "ok": true,
+   "ms": 1703
+  },
+  {
+   "question": 1,
+   "reader": "openai/gpt-6.3-astra",
+   "served": "openai/gpt-6.3-astra",
+   "provider": "OpenAI",
+   "doc": 4,
+   "answer": "NA",
+   "ok": false,
+   "ms": 1754
+  },
+  {
+   "question": 2,
+   "reader": "openai/gpt-6.3-astra",
+   "served": "openai/gpt-6.3-astra",
+   "provider": "OpenAI",
+   "doc": 2,
+   "answer": "54",
+   "ok": true,
+   "ms": 2108
+  },
+  {
+   "question": 3,
+   "reader": "openai/gpt-6.3-astra",
+   "served": "openai/gpt-6.3-astra",
+   "provider": "OpenAI",
+   "doc": 2,
+   "answer": "NA",
+   "ok": false,
+   "ms": 1581
+  },
+  {
+   "question": 3,
+   "reader": "openai/gpt-6.3-astra",
+   "served": "openai/gpt-6.3-astra",
+   "provider": "OpenAI",
+   "doc": 3,
+   "answer": "0",
+   "ok": true,
+   "ms": 1785
+  },
+  {
+   "question": 4,
+   "reader": "openai/gpt-6.3-astra",
+   "served": "openai/gpt-6.3-astra",
+   "provider": "OpenAI",
+   "doc": 5,
+   "answer": "6.09",
+   "ok": true,
+   "ms": 2014
+  },
+  {
+   "question": 5,
+   "reader": "openai/gpt-6.3-astra",
+   "served": "openai/gpt-6.3-astra",
+   "provider": "OpenAI",
+   "doc": 4,
+   "answer": "5.70",
+   "ok": true,
+   "ms": 1618
+  },
+  {
+   "question": 6,
+   "reader": "openai/gpt-6.3-astra",
+   "served": "openai/gpt-6.3-astra",
+   "provider": "OpenAI",
+   "doc": 6,
+   "answer": "0",
+   "ok": true,
+   "ms": 2180
+  },
+  {
+   "question": 7,
+   "reader": "openai/gpt-6.3-astra",
+   "served": "openai/gpt-6.3-astra",
+   "provider": "OpenAI",
+   "doc": 7,
+   "answer": "2040",
+   "ok": true,
+   "ms": 1437
+  },
+  {
+   "question": 8,
+   "reader": "openai/gpt-6.3-astra",
+   "served": "openai/gpt-6.3-astra",
+   "provider": "OpenAI",
+   "doc": 8,
+   "answer": "3",
+   "ok": true,
+   "ms": 3013
+  },
+  {
+   "question": 8,
+   "reader": "openai/gpt-6.3-astra",
+   "served": "openai/gpt-6.3-astra",
+   "provider": "OpenAI",
+   "doc": 9,
+   "answer": "NA",
+   "ok": false,
+   "ms": 1946
+  },
+  {
+   "question": 9,
+   "reader": "openai/gpt-6.3-astra",
+   "served": "openai/gpt-6.3-astra",
+   "provider": "OpenAI",
+   "doc": 9,
+   "answer": "10",
+   "ok": true,
+   "ms": 1810
+  },
+  {
+   "question": 10,
+   "reader": "openai/gpt-6.3-astra",
+   "served": "openai/gpt-6.3-astra",
+   "provider": "OpenAI",
+   "doc": 10,
+   "answer": "8",
+   "ok": true,
+   "ms": 2382
+  },
+  {
+   "question": 11,
+   "reader": "openai/gpt-6.3-astra",
+   "served": "openai/gpt-6.3-astra",
+   "provider": "OpenAI",
+   "doc": 11,
+   "answer": "2",
+   "ok": true,
+   "ms": 2138
+  },
+  {
+   "question": 12,
+   "reader": "openai/gpt-6.3-astra",
+   "served": "openai/gpt-6.3-astra",
+   "provider": "OpenAI",
+   "doc": 12,
+   "answer": "2",
+   "ok": true,
+   "ms": 2046
+  }
+ ]
+}

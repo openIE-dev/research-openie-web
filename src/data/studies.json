@@ -12,7 +12,7 @@
       "pdf": "https://research.openie.dev/pdfs/ai-has-a-body.pdf",
       "figures": "/ai-constellation/",
       "author": "David Charlot, Open Interface Engineering",
-      "summary": "What must an AI body sense, retain and control? See how an experiment and its checker can agree on the wrong answer.",
+      "summary": "Which part of an AI body does a release improve? Compare public model scores, paired trials and the outcome for the whole system.",
       "about": "https://research.openie.dev/about/ai-has-a-body/",
       "keywords": [
         "agent anatomy",
@@ -25,7 +25,7 @@
         "reference body",
         "system performance"
       ],
-      "date": "2026-12-16"
+      "date": "2026-12-17"
     },
     {
       "id": "agency",

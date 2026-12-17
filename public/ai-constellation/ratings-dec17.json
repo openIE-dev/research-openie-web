@@ -1,0 +1,722 @@
+{
+  "checked": "2026-12-17",
+  "scope": "Selected observations. IDs link to the model, not necessarily the same mode, voice or serving provider. Context marks a pooled result only. Rows without either field have no direct link to a December entrant.",
+  "boards": [
+    {
+      "source": "Arena",
+      "title": "Text",
+      "role": "Reasoning",
+      "url": "https://arena.ai/leaderboard/chat/text",
+      "note": "Human preferences in text conversations. The reader trial requests different reasoning settings.",
+      "kind": "Preference",
+      "date": "2026-12-15",
+      "lower": false,
+      "rows": [
+        {
+          "name": "GPT-6.3 Astra · Max",
+          "score": 1549,
+          "id": "openai/gpt-6.3-astra",
+          "detail": ""
+        },
+        {
+          "name": "Gemini 4 Carbon · High",
+          "score": 1528,
+          "id": null,
+          "detail": ""
+        },
+        {
+          "name": "Gemini 4 Argon · High",
+          "score": 1523,
+          "id": null,
+          "detail": ""
+        },
+        {
+          "name": "Gemini 3.8 Flash · High",
+          "score": 1496,
+          "id": "google/gemini-3.8-flash",
+          "detail": ""
+        },
+        {
+          "name": "MiMo V2.6 Pro",
+          "score": 1480,
+          "id": null,
+          "detail": ""
+        },
+        {
+          "name": "DeepSeek V4 Pro",
+          "score": 1458,
+          "id": null,
+          "detail": ""
+        },
+        {
+          "name": "DeepSeek V4 Flash",
+          "score": 1436,
+          "id": "deepseek/deepseek-v4-flash",
+          "detail": ""
+        },
+        {
+          "name": "Granite 4.1 8B",
+          "score": 1304,
+          "id": null,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "source": "David AI",
+      "title": "DAI-S2S-ST · voice preference",
+      "role": "Voice",
+      "url": "https://research.withdavid.ai/blog/st-s2s-eval",
+      "kind": "Preference",
+      "note": "Marin against Cedar, pooled across GPT-Realtime 2.0 and 2.1. This comparison cannot isolate either voice on 2.1 alone.",
+      "date": null,
+      "lower": false,
+      "rows": [
+        {
+          "name": "Marin · 2.0 + 2.1 pooled",
+          "score": "57.4%",
+          "id": null,
+          "detail": "51.0–64.2",
+          "context": "openai/gpt-realtime-2.1#marin"
+        },
+        {
+          "name": "Cedar · 2.0 + 2.1 pooled",
+          "score": "42.6%",
+          "id": null,
+          "detail": "",
+          "context": "openai/gpt-realtime-2.1#cedar"
+        }
+      ]
+    },
+    {
+      "source": "Arena",
+      "title": "Vision",
+      "role": "Vision",
+      "url": "https://arena.ai/leaderboard/chat/vision",
+      "note": "General visual preference. Check small text and chart units before routing actions.",
+      "kind": "Preference",
+      "date": "2026-11-25",
+      "lower": false,
+      "rows": [
+        {
+          "name": "Claude Fable 5 · High",
+          "score": 1309,
+          "id": null,
+          "detail": ""
+        },
+        {
+          "name": "Claude Opus 4.7",
+          "score": 1299,
+          "id": null,
+          "detail": ""
+        },
+        {
+          "name": "Qwen3.8 Max",
+          "score": 1295,
+          "id": null,
+          "detail": ""
+        },
+        {
+          "name": "Gemini 3.8 Flash · High",
+          "score": 1292,
+          "id": "google/gemini-3.8-flash",
+          "detail": ""
+        },
+        {
+          "name": "Gemma 4 31B",
+          "score": 1265,
+          "id": null,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "source": "Arena",
+      "title": "Math",
+      "role": "Science",
+      "url": "https://arena.ai/leaderboard/chat/text/math",
+      "note": "Preferences on math prompts. Test the resulting number against a known value.",
+      "kind": "Preference",
+      "date": "2026-12-15",
+      "lower": false,
+      "rows": [
+        {
+          "name": "Gemini 4 Argon · High",
+          "score": 1532,
+          "id": null,
+          "detail": ""
+        },
+        {
+          "name": "Gemini 3.8 Flash · High",
+          "score": 1516,
+          "id": "google/gemini-3.8-flash",
+          "detail": ""
+        },
+        {
+          "name": "GLM 5.3 Flash",
+          "score": 1508,
+          "id": null,
+          "detail": ""
+        },
+        {
+          "name": "DeepSeek V4 Flash",
+          "score": 1425,
+          "id": "deepseek/deepseek-v4-flash",
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "source": "Arena",
+      "title": "Tool Use Index",
+      "role": "Computer use",
+      "url": "https://arena.ai/leaderboard/agent/tool-efficiency",
+      "note": "Shell commands. Screen targeting and recovery need separate tests.",
+      "kind": "Independent test",
+      "date": "2026-12-15",
+      "lower": false,
+      "rows": [
+        {
+          "name": "Claude Sonnet 5 · High",
+          "score": 1237,
+          "id": null,
+          "detail": ""
+        },
+        {
+          "name": "GPT-6.1 Terra · Max",
+          "score": 1230,
+          "id": null,
+          "detail": ""
+        },
+        {
+          "name": "GPT-6.1 Terra · Medium",
+          "score": 1210,
+          "id": null,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "source": "Arena",
+      "title": "Text to image",
+      "role": "Generative creation",
+      "url": "https://arena.ai/leaderboard/image/text-to-image",
+      "note": "Image preference. Exact text and color constraints need separate scoring.",
+      "kind": "Preference",
+      "date": "2026-12-16",
+      "lower": false,
+      "rows": [
+        {
+          "name": "GPT-Image-2.5 Sunburst",
+          "score": 1428,
+          "id": null,
+          "detail": ""
+        },
+        {
+          "name": "GPT-Image-2.5 Flare",
+          "score": 1399,
+          "id": null,
+          "detail": ""
+        },
+        {
+          "name": "MAI-Image-2.7",
+          "score": 1378,
+          "id": null,
+          "detail": ""
+        },
+        {
+          "name": "Muse Image 2",
+          "score": 1368,
+          "id": null,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "source": "Perit",
+      "title": "PERIT-STT · WER",
+      "role": "Audio",
+      "url": "https://perit.ai/research/benchmark/speech-to-text/leaderboard?dir=desc&open=openai%2Fgpt-4o-mini-transcribe",
+      "note": "Word error against human transcripts. Ranges come from the board. Test names, corrections and room noise locally.",
+      "kind": "Independent test",
+      "date": null,
+      "lower": true,
+      "rows": [
+        {
+          "name": "Qwen3 ASR Flash · 2026-02-10",
+          "score": "1.53%",
+          "id": null,
+          "detail": "1.33–1.76"
+        },
+        {
+          "name": "Qwen3 ASR 1.7B",
+          "score": "1.60%",
+          "id": null,
+          "detail": "1.40–1.84"
+        },
+        {
+          "name": "GPT-4o mini transcribe",
+          "score": "1.85%",
+          "id": "gpt-4o-mini-transcribe",
+          "detail": "1.65–2.08"
+        },
+        {
+          "name": "Whisper Large v3 Turbo",
+          "score": "2.55%",
+          "id": "openai/whisper-large-v3-turbo",
+          "detail": "2.32–2.83"
+        },
+        {
+          "name": "GPT-4o transcribe",
+          "score": "3.17%",
+          "id": "gpt-4o-transcribe",
+          "detail": "2.86–3.53"
+        }
+      ]
+    },
+    {
+      "source": "Artificial Analysis",
+      "title": "AA-WER v2.2",
+      "role": "Audio",
+      "url": "https://artificialanalysis.ai/speech-to-text/non-streaming/",
+      "note": "Offline word error. Provider and corpus affect results even for the same weights.",
+      "kind": "Independent test",
+      "date": null,
+      "lower": true,
+      "rows": [
+        {
+          "name": "Whisper Large v3 · Groq",
+          "score": "4.35%",
+          "id": null,
+          "detail": ""
+        },
+        {
+          "name": "Whisper Large v3 Turbo · Groq",
+          "score": "4.48%",
+          "id": "openai/whisper-large-v3-turbo",
+          "detail": ""
+        },
+        {
+          "name": "Whisper Large v3 Turbo · Telnyx",
+          "score": "5.38%",
+          "id": "openai/whisper-large-v3-turbo",
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "source": "Artificial Analysis",
+      "title": "Provider voice Elo",
+      "role": "Voice",
+      "url": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice",
+      "note": "95% intervals across eight voices per entry. A single speaker may behave differently.",
+      "kind": "Preference",
+      "date": null,
+      "lower": false,
+      "rows": [
+        {
+          "name": "Qwen Audio 3.1 TTS Plus",
+          "score": 1357,
+          "id": null,
+          "detail": "±18 · n 1,481"
+        },
+        {
+          "name": "Eleven v4 Turbo",
+          "score": 1345,
+          "id": null,
+          "detail": "±14 · n 3,278"
+        },
+        {
+          "name": "Eleven v4",
+          "score": 1341,
+          "id": null,
+          "detail": "±13 · n 3,559"
+        },
+        {
+          "name": "Kokoro 82M v1.0",
+          "score": 1060,
+          "id": "hexgrad/Kokoro-82M",
+          "detail": "±10 · n 5,798"
+        }
+      ]
+    },
+    {
+      "source": "Artificial Analysis",
+      "title": "Intelligence Index",
+      "role": "Reasoning",
+      "url": "https://artificialanalysis.ai/leaderboards/models",
+      "note": "Composite task performance. Listed cost is USD per index task, specific to the evaluation.",
+      "kind": "Independent test",
+      "date": null,
+      "lower": false,
+      "rows": [
+        {
+          "name": "Claude Fable 5.2 · Max, default fallback",
+          "score": 65,
+          "id": null,
+          "detail": "$26.54"
+        },
+        {
+          "name": "GPT-6.3 Astra · Max",
+          "score": 64,
+          "id": "openai/gpt-6.3-astra",
+          "detail": "$6.13"
+        },
+        {
+          "name": "Gemini 4 Neon · xhigh",
+          "score": 62,
+          "id": null,
+          "detail": "$6.44"
+        },
+        {
+          "name": "Claude Opus 5.5 · Max, default fallback",
+          "score": 59,
+          "id": "claude-opus-5-5",
+          "detail": "$10.04"
+        },
+        {
+          "name": "Claude Sonnet 5.5 · Max, default fallback",
+          "score": 55,
+          "id": "claude-sonnet-5-5",
+          "detail": "$10.02"
+        }
+      ]
+    },
+    {
+      "source": "Artificial Analysis",
+      "title": "Image v2.1 · Elo",
+      "role": "Generative creation",
+      "url": "https://artificialanalysis.ai/embed/text-to-image-leaderboard/leaderboard/text-to-image",
+      "note": "Blind preference with 95% intervals. Use the specified generation mode.",
+      "kind": "Preference",
+      "date": null,
+      "lower": false,
+      "rows": [
+        {
+          "name": "GPT Image 2.6 Sunburst · max",
+          "score": 1264,
+          "id": null,
+          "detail": "±13 · n 6,089"
+        },
+        {
+          "name": "GPT Image 2 · high",
+          "score": 1198,
+          "id": "gpt-image-2",
+          "detail": "±11 · n 14,260"
+        },
+        {
+          "name": "Gemini 3.1 Flash Image",
+          "score": 1145,
+          "id": "gemini-3.1-flash-image",
+          "detail": "±10 · n 17,396"
+        }
+      ]
+    },
+    {
+      "source": "Scale Labs",
+      "title": "PRBench",
+      "role": "Reasoning",
+      "url": "https://labs.scale.com/leaderboard/prbench",
+      "note": "Professional reasoning on an absolute 0–100 scale. Uncertainty as reported.",
+      "kind": "Independent test",
+      "date": null,
+      "lower": false,
+      "rows": [
+        {
+          "name": "Muse Spark 1.3 · xhigh",
+          "score": 59.28,
+          "id": null,
+          "detail": "±0.33"
+        },
+        {
+          "name": "Claude Opus 5.5 · xhigh",
+          "score": 56.4,
+          "id": "claude-opus-5-5",
+          "detail": "±0.35"
+        },
+        {
+          "name": "Qwen3.8 2.4T A95B · xhigh",
+          "score": 55.7,
+          "id": null,
+          "detail": "±0.37"
+        },
+        {
+          "name": "Claude Sonnet 5.5 · xhigh",
+          "score": 52.77,
+          "id": "claude-sonnet-5-5",
+          "detail": "±0.38"
+        }
+      ]
+    },
+    {
+      "source": "SOTA2",
+      "title": "WISE-Verified",
+      "role": "Generative creation",
+      "url": "https://www.sota2.com/research/sota/image-generation-on-wise-verified",
+      "note": "Compiled overall scores on knowledge in generated images. Check the underlying studies for run conditions.",
+      "kind": "Compilation",
+      "date": null,
+      "lower": false,
+      "rows": [
+        {
+          "name": "GPT-Image-1.5",
+          "score": 82.5,
+          "id": null,
+          "detail": ""
+        },
+        {
+          "name": "Qwen Image 2512",
+          "score": 49.9,
+          "id": "Qwen/Qwen-Image-2512",
+          "detail": ""
+        },
+        {
+          "name": "FLUX.1 schnell",
+          "score": 36.4,
+          "id": "black-forest-labs/FLUX.1-schnell",
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "source": "Qwen",
+      "title": "MTEB multilingual",
+      "role": "Memory",
+      "url": "https://huggingface.co/Qwen/Qwen3-Embedding-8B",
+      "note": "Mean across tasks. The reader trial uses one English corpus and a single passage.",
+      "kind": "Developer report",
+      "date": null,
+      "lower": false,
+      "rows": [
+        {
+          "name": "Qwen3 Embedding 8B",
+          "score": 70.58,
+          "id": "qwen/qwen3-embedding-8b",
+          "detail": ""
+        },
+        {
+          "name": "Qwen3 Embedding 4B",
+          "score": 69.45,
+          "id": "Qwen/Qwen3-Embedding-4B",
+          "detail": ""
+        },
+        {
+          "name": "Qwen3 Embedding 0.6B",
+          "score": 64.33,
+          "id": "Qwen/Qwen3-Embedding-0.6B",
+          "detail": ""
+        },
+        {
+          "name": "text-embedding-3-large",
+          "score": 58.93,
+          "id": "text-embedding-3-large",
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "source": "OpenAI",
+      "title": "MTEB average",
+      "role": "Memory",
+      "url": "https://developers.openai.com/api/docs/guides/embeddings",
+      "note": "OpenAI’s reported MTEB suite has different coverage from the multilingual table.",
+      "kind": "Developer report",
+      "date": null,
+      "lower": false,
+      "rows": [
+        {
+          "name": "text-embedding-3-large",
+          "score": "64.6%",
+          "id": "text-embedding-3-large",
+          "detail": ""
+        },
+        {
+          "name": "text-embedding-3-small",
+          "score": "62.3%",
+          "id": "text-embedding-3-small",
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "source": "Qwen",
+      "title": "RULER · non-thinking",
+      "role": "Memory",
+      "url": "https://arxiv.org/html/2505.09388v1",
+      "note": "Table 23, mean over context lengths. Long-context reading and vector retrieval are different operations.",
+      "kind": "Developer report",
+      "date": null,
+      "lower": false,
+      "rows": [
+        {
+          "name": "Qwen3 14B",
+          "score": 94.6,
+          "id": "Qwen/Qwen3-14B",
+          "detail": ""
+        },
+        {
+          "name": "Qwen3 32B",
+          "score": 93.7,
+          "id": "Qwen/Qwen3-32B",
+          "detail": ""
+        },
+        {
+          "name": "Qwen3 8B",
+          "score": 89.1,
+          "id": "Qwen/Qwen3-8B",
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "source": "OpenAI",
+      "title": "GPQA Diamond · 5.5 release",
+      "role": "Science",
+      "url": "https://openai.com/index/introducing-gpt-5-5/",
+      "note": "Graduate science questions in the GPT-5.5 release comparison.",
+      "kind": "Developer report",
+      "date": null,
+      "lower": false,
+      "rows": [
+        {
+          "name": "GPT-5.5",
+          "score": "93.6%",
+          "id": "gpt-5.5",
+          "detail": ""
+        },
+        {
+          "name": "GPT-5.4",
+          "score": "92.8%",
+          "id": "gpt-5.4",
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "source": "OpenAI",
+      "title": "GPQA Diamond · mini release",
+      "role": "Science",
+      "url": "https://openai.com/index/introducing-gpt-5-4-mini-and-nano/",
+      "note": "Results vary by release table. Both GPT-5.4 configurations use xhigh here.",
+      "kind": "Developer report",
+      "date": null,
+      "lower": false,
+      "rows": [
+        {
+          "name": "GPT-5.4 · xhigh",
+          "score": "93.0%",
+          "id": "gpt-5.4",
+          "detail": ""
+        },
+        {
+          "name": "GPT-5.4 mini · xhigh",
+          "score": "88.0%",
+          "id": "gpt-5.4-mini",
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "source": "Qwen",
+      "title": "Target speaker · WER",
+      "role": "Voice",
+      "url": "https://github.com/QwenLM/Qwen3-TTS/blob/main/README.md",
+      "note": "English subset of the multilingual target-speaker evaluation. Content preservation only.",
+      "kind": "Developer report",
+      "date": null,
+      "lower": true,
+      "rows": [
+        {
+          "name": "Qwen3 TTS 12Hz 1.7B CustomVoice",
+          "score": 0.899,
+          "id": null,
+          "detail": ""
+        },
+        {
+          "name": "Qwen3 TTS 12Hz 0.6B CustomVoice",
+          "score": 1.188,
+          "id": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "source": "Village Atlas",
+      "title": "OCRBench",
+      "role": "Vision",
+      "url": "https://atlas.village.dev/benchmarks/ocrbench?tab=scores",
+      "note": "Qwen report as compiled by Village. Raw recognition points.",
+      "kind": "Compilation",
+      "date": null,
+      "lower": false,
+      "rows": [
+        {
+          "name": "Qwen3 VL 32B Instruct",
+          "score": 895,
+          "id": "Qwen/Qwen3-VL-32B-Instruct",
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "source": "OmniLMM",
+      "title": "OCRBench",
+      "role": "Vision",
+      "url": "https://github.com/YuzaChongyi/OmniLMM/blob/main/README.md",
+      "note": "Comparison table. Raw recognition points. No independent replication assumed.",
+      "kind": "Compilation",
+      "date": null,
+      "lower": false,
+      "rows": [
+        {
+          "name": "Qwen3 VL 8B Instruct",
+          "score": 896,
+          "id": "Qwen/Qwen3-VL-8B-Instruct",
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "source": "OpenAI",
+      "title": "LibriSpeech test-clean · WER",
+      "role": "Audio",
+      "url": "https://cdn.openai.com/papers/whisper.pdf#page=22",
+      "kind": "Developer report",
+      "note": "English clean read speech. Room noise and short commands may yield different errors.",
+      "date": null,
+      "lower": true,
+      "rows": [
+        {
+          "name": "Whisper Base.en",
+          "id": "openai/whisper-base.en",
+          "score": "4.2%",
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "source": "David AI",
+      "title": "DAI-S2S-ST · CMOS Elo",
+      "role": "Voice",
+      "url": "https://research.withdavid.ai/blog/st-s2s-eval",
+      "kind": "Preference",
+      "note": "Spoken dialogue by reasoning setting. Includes both voices. Intervals are 95% confidence limits.",
+      "date": null,
+      "lower": false,
+      "rows": [
+        {
+          "name": "GPT-Realtime 2.1 · minimal",
+          "score": 1135,
+          "id": null,
+          "detail": "1,115–1,158"
+        },
+        {
+          "name": "GPT-Realtime 2.1 · xhigh",
+          "score": 1125,
+          "id": null,
+          "detail": "1,107–1,145"
+        }
+      ]
+    }
+  ]
+}
