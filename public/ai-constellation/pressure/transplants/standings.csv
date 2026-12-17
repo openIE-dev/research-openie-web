@@ -1,0 +1,7 @@
+team,hits,delivered,checks,median_s,Audio,Memory,Vision,Science,Reasoning,Recovery,Resource control,Computer use,Verification,Voice,Generative creation
+Frontier1,15,15,171,53.952,15,16,16,15,15,16,16,15,16,15,16
+HybridGemma,12,12,166,44.8655,15,16,16,15,15,16,16,15,15,12,15
+Hybrid1,11,12,165,46.189,15,16,16,15,15,16,15,15,15,12,15
+OpenGemma,11,11,152,48.3775,15,15,15,14,12,16,16,12,13,11,13
+Open1,9,9,135,45.718,11,11,15,10,10,16,16,14,13,9,10
+OpenPro,5,5,108,66.9095,8,8,13,7,6,16,16,11,12,5,6

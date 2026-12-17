@@ -1,0 +1,16 @@
+a,b,a_only,b_only,both,neither
+Frontier1,HybridGemma,3,0,12,1
+Frontier1,Hybrid1,4,0,11,1
+Frontier1,OpenGemma,4,0,11,1
+Frontier1,Open1,7,1,8,0
+Frontier1,OpenPro,10,0,5,1
+HybridGemma,Hybrid1,2,1,10,3
+HybridGemma,OpenGemma,3,2,9,2
+HybridGemma,Open1,4,1,8,3
+HybridGemma,OpenPro,8,1,4,3
+Hybrid1,OpenGemma,3,3,8,2
+Hybrid1,Open1,5,3,6,2
+Hybrid1,OpenPro,8,2,3,3
+OpenGemma,Open1,5,3,6,2
+OpenGemma,OpenPro,7,1,4,4
+Open1,OpenPro,5,1,4,6

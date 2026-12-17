@@ -217,11 +217,12 @@ def lab():
  root=Path('/fixtures')
  teams=json.loads((root/'teams.json').read_text())
  tasks=json.loads((root/'tasks.json').read_text())
+ followup=json.loads((root/'transplants/tasks.json').read_text())
  api=FastAPI(docs_url=None,redoc_url=None,openapi_url=None)
  origins=['https://research.joulesperbit.ai','https://research.openie.dev']
  api.add_middleware(CORSMiddleware,allow_origins=origins,allow_methods=['POST','GET'],allow_headers=['content-type'])
  @api.get('/status')
- def status():return dict(revision=1,stacks=list(teams),cases=len(tasks))
+ def status():return dict(revision=2,transplants=len(followup),stacks=list(teams),cases=len(tasks))
  @api.post('/run')
  async def run(request:Request):
   def fail(msg,status=400):return JSONResponse({'error':msg},status)
@@ -231,10 +232,14 @@ def lab():
   try:
    req=await request.json()
    mode,n,v=req['stack'],req['cue'],req['values']
-   if set(req)!={'stack','cue','values'} or mode not in teams or type(n)!=int or not 0<=n<len(tasks):raise ValueError()
+   if mode in ('Open1','OpenGemma') and type(n)==int and len(tasks)<=n<len(tasks)+len(followup):
+    pass
+   elif mode=='OpenGemma' or type(n)!=int or not 0<=n<len(tasks):raise ValueError()
+   if set(req)!={'stack','cue','values'} or mode not in teams:raise ValueError()
    if type(v)!=list or len(v)!=7 or any(type(x)!=int or not 5<=x<=29 for x in v):raise ValueError()
-  except Exception:return fail('Choose a winner, a case and seven integers from 5 to 29.')
-  d=copy.deepcopy(tasks[n])
+  except Exception:return fail('Choose a lineup, a case and seven integers from 5 to 29.')
+  is_swap=n>=len(tasks)
+  d=copy.deepcopy(followup[n-len(tasks)] if is_swap else tasks[n])
   it=iter(v)
   d['samples']=[x if i in d['invalid'] else next(it) for i,x in enumerate(d['samples'])]
   e=d['expected']
@@ -247,12 +252,13 @@ def lab():
   for slot in range(30):
    if await limits.put.aio(('day',now//86400,slot),True,skip_if_exists=True):break
   else:return fail('Today’s shared trial limit has been reached. Replays remain available until starts reset at midnight UTC.',429)
-  return StreamingResponse(play(d,mode),media_type='application/x-ndjson',headers={'Cache-Control':'no-store','X-Accel-Buffering':'no'})
- def play(d,mode):
+  return StreamingResponse(play(d,mode,is_swap),media_type='application/x-ndjson',headers={'Cache-Control':'no-store','X-Accel-Buffering':'no'})
+ def play(d,mode,is_swap):
   q=queue.Queue()
   def emit(**obj):q.put(json.dumps(obj,separators=(',',':'))+'\n')
   def work():
-   try:go(d,(root/f"{d['n']}.wav").read_bytes(),teams,teams[mode],emit)
+   cue_dir=root/'transplants' if is_swap else root
+   try:go(d,(cue_dir/f"{d['n']}.wav").read_bytes(),teams,teams[mode],emit)
    except Exception:emit(error='Trial interrupted. No score for this run.')
    finally:q.put(None)
   threading.Thread(target=work,daemon=True).start()

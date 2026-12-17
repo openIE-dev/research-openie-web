@@ -136,5 +136,51 @@
    "qwen/qwen3.8-27b",
    "openai/gpt-image-2.5-flare"
   ]
+ },
+ "OpenGemma": {
+  "Audio": [
+   "openai/whisper-large-v3-turbo",
+   "google/gemma-4-31b-it"
+  ],
+  "Memory": [
+   "qwen/qwen3-embedding-4b",
+   "qwen/qwen3.8-27b"
+  ],
+  "Vision": [
+   "qwen/qwen3.8-27b",
+   "deepseek/deepseek-v4-flash"
+  ],
+  "Science": [
+   "qwen/qwen3.8-27b",
+   "google/gemma-4-31b-it"
+  ],
+  "Reasoning": [
+   "deepseek/deepseek-v4-flash",
+   "deepseek/deepseek-v4-pro"
+  ],
+  "Recovery": [
+   "google/gemma-4-31b-it",
+   "deepseek/deepseek-v4-flash"
+  ],
+  "Resource control": [
+   "qwen/qwen3.8-27b",
+   "google/gemma-4-31b-it"
+  ],
+  "Computer use": [
+   "qwen/qwen3.8-27b",
+   "Qwen/Qwen3-VL-32B-Instruct"
+  ],
+  "Verification": [
+   "qwen/qwen3.8-27b",
+   "deepseek/deepseek-v4-pro"
+  ],
+  "Voice": [
+   "qwen/qwen3.8-27b",
+   "hexgrad/kokoro-82m"
+  ],
+  "Generative creation": [
+   "qwen/qwen3.8-27b",
+   "black-forest-labs/flux.2-klein-4b"
+  ]
  }
 }
