@@ -1,5 +1,30 @@
 """Run with modal deploy body_live.py from this directory. Secrets never enter the image."""
 import modal, os, json, pathlib, math, re, time, io, base64
+
+import json,base64,io,wave,time
+def synth(token,model,phrase,voice):
+ from websockets.sync.client import connect
+ url='wss://openrouter.ai/api/alpha/realtime?model=openai/'+model
+ with connect(url,additional_headers={'Authorization':'Bearer '+token},open_timeout=12,close_timeout=1) as ws:
+  init=json.loads(ws.recv(timeout=12))
+  if init.get('type')!='session.created':raise ValueError(str(init)[:150])
+  actual=init['session']['model']
+  if not actual.removeprefix('openai/').startswith(model):raise ValueError(actual)
+  ws.send(json.dumps({'type':'response.create','response':{'instructions':'Speak the following sentence verbatim, once, in English. Do not add any other words. '+phrase,'max_output_tokens':256,'audio':{'output':{'voice':voice}}}}))
+  audio=bytearray();txt=''
+  for _ in range(500):
+   e=json.loads(ws.recv(timeout=15));t=e['type']
+   if t=='error':raise ValueError(str(e['error'])[:300])
+   if t in ('response.output_audio.delta','response.audio.delta'):audio.extend(base64.b64decode(e['delta']))
+   if t in ('response.output_audio_transcript.delta','response.audio_transcript.delta'):txt+=e['delta']
+   if t=='response.done':
+    if not audio or e['response']['status']!='completed':raise ValueError(str(e['response'].get('status_details'))[:150])
+    buf=io.BytesIO()
+    with wave.open(buf,'wb') as f:
+     f.setnchannels(1);f.setsampwidth(2);f.setframerate(24000);f.writeframes(audio)
+    return buf.getvalue(),actual,txt
+  raise TimeoutError()
+
 app=modal.App('openie-body-lab')
 def load_weights():
  from huggingface_hub import snapshot_download
@@ -30,7 +55,7 @@ def web():
   if 0<=n<len(cues):return FileResponse(root/f'cue{n}.wav',media_type='audio/wav')
   return JSONResponse({},404)
  @api.get('/status')
- def status():return {'ready':True,'revision':4,'stacks':list(teams)}
+ def status():return {'ready':True,'revision':5,'stacks':list(teams)}
  @api.post('/run')
  async def run(request:Request):
   def fail(msg,status=400):return JSONResponse({'error':msg},status)
@@ -96,7 +121,7 @@ def web():
     expected=cues[n]['target'];colors=['red','blue','green','yellow'];mapped={'yellow':'811','red':'709','blue':'503','green':'607'}
     yield emit(start=True,stack=mode)
     wav=root/f'cue{n}.wav'
-    if mode=='frontier2':heard=send(OR,'audio/transcriptions',model='openai/gpt-4o-transcribe',input_audio=dict(data=b64(wav.read_bytes()),format='wav')).json()['text']
+    if mode.startswith('frontier'):heard=send(OR,'audio/transcriptions',model='openai/gpt-4o-transcribe',input_audio=dict(data=b64(wav.read_bytes()),format='wav')).json()['text']
     else:heard=transcript(str(wav))
     color=say(1,'Give just the requested color. One word. '+heard)
     if color not in colors:color='unknown'
@@ -104,7 +129,7 @@ def web():
     role='Memory'
     query='What is the read code for the '+color+' station?'
     docs=[k+' station. Read code '+mapped[k] for k in ['blue','green','red','yellow']]
-    em=teams[mode][role][0];op=mode=='frontier2'
+    em=teams[mode][role][0];op=mode.startswith('frontier')
     vectors=send(OR if op else SI,'embeddings',model=('openai/' if op else '')+em,input=[query]+docs).json()['data']
     vec=[y['embedding'] for y in sorted(vectors,key=lambda v:v['index'])]
     def similarity(z):return sum(a*b for a,b in zip(vec[0],z))/(math.hypot(*vec[0])*math.hypot(*z))
@@ -165,8 +190,11 @@ def web():
      yield report('Voice skipped. Unrecognized sentence.',False)
     else:
      voice=teams[mode][role][1].lower()
-     audio=send(OR,'audio/speech',model=voice,input=sentence.capitalize()+'.',voice='af_heart' if mode=='open2' else 'Kore',response_format='pcm' if mode=='open2' else 'wav').content
-     if mode=='open2':
+     if mode!='open2':
+      api_id,setting=voice.split('#')
+      audio,_,_=synth(os.environ['ROUTER'],api_id.split('/')[-1],sentence.capitalize()+'.',setting)
+     else:
+      audio=send(OR,'audio/speech',model=voice,input=sentence.capitalize()+'.',voice='af_heart',response_format='pcm').content
       import wave
       buf=io.BytesIO()
       with wave.open(buf,'wb') as file:
@@ -181,7 +209,7 @@ def web():
      url=send(SI,'images/generations',model=model,prompt=spec,image_size='512x512',batch_size=1,seed=210+n).json()['images'][0]['url']
      if not url.startswith('https://'):raise ValueError()
      raw=client.get(url).raise_for_status().content
-    elif mode=='hybrid1':
+    elif model=='gpt-image-2':
      raw=base64.b64decode(send(OR,'images',model='openai/'+model,prompt=spec,quality='low',size='1024x1024').json()['data'][0]['b64_json'])
     else:
      msg=send(OR,'chat/completions',model='google/'+model,messages=[dict(role='user',content=spec)],modalities=['image','text'],image_config={'aspect_ratio':'1:1','image_size':'1K'}).json()['choices'][0]['message']

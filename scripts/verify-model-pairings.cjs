@@ -37,6 +37,11 @@ const {chromium}=require('playwright-core'),assert=require('node:assert/strict')
  assert.equal((await download.failure()),null)
  assert.match(await p.innerText('#integration'),/Explicit equation/)
  assert.equal(await p.evaluate(()=>results16.length),132)
+ assert.equal(await p.evaluate(()=>results16.filter(x=>x.meetings===3&&x.tier).length),132)
+ assert.equal(await p.evaluate(()=>results16.filter(x=>x.api_model==='openai/gpt-realtime-2.1'&&x.hits===10&&x.points===3).length),8)
+ assert.equal(await p.locator('#voices17 audio').count(),2)
+ await p.evaluate(()=>document.querySelectorAll('#voices17 audio').forEach(a=>a.load()))
+ await p.waitForFunction(()=>[...document.querySelectorAll('#voices17 audio')].every(a=>a.duration>0))
  const count=await p.evaluate(()=>{
  let n=0
  for(let l=0;l<3;l++){

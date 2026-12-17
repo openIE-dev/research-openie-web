@@ -1,6 +1,7 @@
 {
  "date": "2026-12-16",
- "scope": "Original roster. Eight supplemental Gemini voice trials are separate. Two exploratory lineups per league.",
+ "revision": 2,
+ "scope": "Updated December roster. Voice configurations use one OpenAI model with two voices. Split configuration IDs on # before API use.",
  "cells": [
   {
    "league": "Open Weight",
@@ -4532,15 +4533,88 @@
    "design": "A",
    "models": [
     "gpt-5.4-mini",
-    "gpt-4o-mini-tts"
+    "openai/gpt-realtime-2.1#marin"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.4-mini",
-    "gpt-4o-mini-tts"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 4550,
+     "record": "r2-97-0.json",
+     "output": "s"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 4732,
+     "record": "r2-97-1.json",
+     "output": "s"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 5303,
+     "record": "r2-97-2.json",
+     "output": "s"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 4649,
+     "record": "r2-97-3.json",
+     "output": "s"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 3905,
+     "record": "r2-97-4.json",
+     "output": "s"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 3692,
+     "record": "r2-97-5.json",
+     "output": "s"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 3057,
+     "record": "r2-97-6.json",
+     "output": "s"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 3518,
+     "record": "r2-97-7.json",
+     "output": "s"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 3549,
+     "record": "r2-97-8.json",
+     "output": "s"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 4518,
+     "record": "r2-97-9.json",
+     "output": "s"
+    }
+   ],
+   "points": 3,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": null,
+   "voice": "marin",
+   "api_model": "openai/gpt-realtime-2.1"
   },
   {
    "league": "Frontier API",
@@ -4548,14 +4622,88 @@
    "design": "B",
    "models": [
     "claude-sonnet-5-5",
-    "gpt-4o-mini-tts"
+    "openai/gpt-realtime-2.1#marin"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-4o-mini-tts"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 4654,
+     "record": "r2-108-0.json",
+     "output": "s"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 4768,
+     "record": "r2-108-1.json",
+     "output": "s"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 5245,
+     "record": "r2-108-2.json",
+     "output": "s"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 4628,
+     "record": "r2-108-3.json",
+     "output": "s"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 4088,
+     "record": "r2-108-4.json",
+     "output": "s"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 4017,
+     "record": "r2-108-5.json",
+     "output": "s"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 2689,
+     "record": "r2-108-6.json",
+     "output": "s"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 3823,
+     "record": "r2-108-7.json",
+     "output": "s"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 4112,
+     "record": "r2-108-8.json",
+     "output": "s"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 4471,
+     "record": "r2-108-9.json",
+     "output": "s"
+    }
+   ],
+   "points": 3,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": null,
+   "voice": "marin",
+   "api_model": "openai/gpt-realtime-2.1"
   },
   {
    "league": "Frontier API",
@@ -4563,15 +4711,88 @@
    "design": "C",
    "models": [
     "gpt-5.4-mini",
-    "tts-1-hd"
+    "openai/gpt-realtime-2.1#cedar"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-5.4-mini",
-    "tts-1-hd"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 5117,
+     "record": "r2-97-0.json",
+     "output": "S"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 4900,
+     "record": "r2-97-1.json",
+     "output": "S"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 4888,
+     "record": "r2-97-2.json",
+     "output": "S"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 4457,
+     "record": "r2-97-3.json",
+     "output": "S"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 4132,
+     "record": "r2-97-4.json",
+     "output": "S"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 4930,
+     "record": "r2-97-5.json",
+     "output": "S"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 5259,
+     "record": "r2-97-6.json",
+     "output": "S"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 5001,
+     "record": "r2-97-7.json",
+     "output": "S"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 4312,
+     "record": "r2-97-8.json",
+     "output": "S"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 5083,
+     "record": "r2-97-9.json",
+     "output": "S"
+    }
+   ],
+   "points": 3,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": null,
+   "voice": "cedar",
+   "api_model": "openai/gpt-realtime-2.1"
   },
   {
    "league": "Frontier API",
@@ -4579,14 +4800,88 @@
    "design": "D",
    "models": [
     "claude-sonnet-5-5",
-    "tts-1-hd"
+    "openai/gpt-realtime-2.1#cedar"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "tts-1-hd"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 5221,
+     "record": "r2-108-0.json",
+     "output": "S"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 4936,
+     "record": "r2-108-1.json",
+     "output": "S"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 4830,
+     "record": "r2-108-2.json",
+     "output": "S"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 4436,
+     "record": "r2-108-3.json",
+     "output": "S"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 4315,
+     "record": "r2-108-4.json",
+     "output": "S"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 5255,
+     "record": "r2-108-5.json",
+     "output": "S"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 4891,
+     "record": "r2-108-6.json",
+     "output": "S"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 5306,
+     "record": "r2-108-7.json",
+     "output": "S"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 4875,
+     "record": "r2-108-8.json",
+     "output": "S"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 5036,
+     "record": "r2-108-9.json",
+     "output": "S"
+    }
+   ],
+   "points": 3,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": null,
+   "voice": "cedar",
+   "api_model": "openai/gpt-realtime-2.1"
   },
   {
    "league": "Frontier API",
@@ -8074,14 +8369,88 @@
    "design": "A",
    "models": [
     "Qwen/Qwen3-8B",
-    "gpt-4o-mini-tts"
+    "openai/gpt-realtime-2.1#marin"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-4o-mini-tts"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 4663,
+     "record": "r2-113-0.json",
+     "output": "s"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 4920,
+     "record": "r2-113-1.json",
+     "output": "s"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 5390,
+     "record": "r2-113-2.json",
+     "output": "s"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 6146,
+     "record": "r2-113-3.json",
+     "output": "s"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 5563,
+     "record": "r2-113-4.json",
+     "output": "s"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 4636,
+     "record": "r2-113-5.json",
+     "output": "s"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 3053,
+     "record": "r2-113-6.json",
+     "output": "s"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 4316,
+     "record": "r2-113-7.json",
+     "output": "s"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 4245,
+     "record": "r2-113-8.json",
+     "output": "s"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 4979,
+     "record": "r2-113-9.json",
+     "output": "s"
+    }
+   ],
+   "points": 3,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": null,
+   "voice": "marin",
+   "api_model": "openai/gpt-realtime-2.1"
   },
   {
    "league": "Hybrid",
@@ -8089,14 +8458,88 @@
    "design": "B",
    "models": [
     "Qwen/Qwen3-14B",
-    "gpt-4o-mini-tts"
+    "openai/gpt-realtime-2.1#marin"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "gpt-4o-mini-tts"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 4485,
+     "record": "r2-114-0.json",
+     "output": "s"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 4817,
+     "record": "r2-114-1.json",
+     "output": "s"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 5272,
+     "record": "r2-114-2.json",
+     "output": "s"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 4707,
+     "record": "r2-114-3.json",
+     "output": "s"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 4059,
+     "record": "r2-114-4.json",
+     "output": "s"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 3745,
+     "record": "r2-114-5.json",
+     "output": "s"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 2853,
+     "record": "r2-114-6.json",
+     "output": "s"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 3557,
+     "record": "r2-114-7.json",
+     "output": "s"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 3760,
+     "record": "r2-114-8.json",
+     "output": "s"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 4532,
+     "record": "r2-114-9.json",
+     "output": "s"
+    }
+   ],
+   "points": 3,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": null,
+   "voice": "marin",
+   "api_model": "openai/gpt-realtime-2.1"
   },
   {
    "league": "Hybrid",
@@ -8104,14 +8547,88 @@
    "design": "C",
    "models": [
     "Qwen/Qwen3-8B",
-    "tts-1-hd"
+    "openai/gpt-realtime-2.1#cedar"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "tts-1-hd"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 5230,
+     "record": "r2-113-0.json",
+     "output": "S"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 5088,
+     "record": "r2-113-1.json",
+     "output": "S"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 4975,
+     "record": "r2-113-2.json",
+     "output": "S"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 5954,
+     "record": "r2-113-3.json",
+     "output": "S"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 5790,
+     "record": "r2-113-4.json",
+     "output": "S"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 5874,
+     "record": "r2-113-5.json",
+     "output": "S"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 5255,
+     "record": "r2-113-6.json",
+     "output": "S"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 5799,
+     "record": "r2-113-7.json",
+     "output": "S"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 5008,
+     "record": "r2-113-8.json",
+     "output": "S"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 5544,
+     "record": "r2-113-9.json",
+     "output": "S"
+    }
+   ],
+   "points": 3,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": null,
+   "voice": "cedar",
+   "api_model": "openai/gpt-realtime-2.1"
   },
   {
    "league": "Hybrid",
@@ -8119,14 +8636,88 @@
    "design": "D",
    "models": [
     "Qwen/Qwen3-14B",
-    "tts-1-hd"
+    "openai/gpt-realtime-2.1#cedar"
    ],
-   "trials": [],
-   "points": 0,
-   "meetings": 0,
-   "blocked": [
-    "tts-1-hd"
-   ]
+   "trials": [
+    {
+     "case": 0,
+     "ok": true,
+     "ms": 5052,
+     "record": "r2-114-0.json",
+     "output": "S"
+    },
+    {
+     "case": 1,
+     "ok": true,
+     "ms": 4985,
+     "record": "r2-114-1.json",
+     "output": "S"
+    },
+    {
+     "case": 2,
+     "ok": true,
+     "ms": 4857,
+     "record": "r2-114-2.json",
+     "output": "S"
+    },
+    {
+     "case": 3,
+     "ok": true,
+     "ms": 4515,
+     "record": "r2-114-3.json",
+     "output": "S"
+    },
+    {
+     "case": 4,
+     "ok": true,
+     "ms": 4286,
+     "record": "r2-114-4.json",
+     "output": "S"
+    },
+    {
+     "case": 5,
+     "ok": true,
+     "ms": 4983,
+     "record": "r2-114-5.json",
+     "output": "S"
+    },
+    {
+     "case": 6,
+     "ok": true,
+     "ms": 5055,
+     "record": "r2-114-6.json",
+     "output": "S"
+    },
+    {
+     "case": 7,
+     "ok": true,
+     "ms": 5040,
+     "record": "r2-114-7.json",
+     "output": "S"
+    },
+    {
+     "case": 8,
+     "ok": true,
+     "ms": 4523,
+     "record": "r2-114-8.json",
+     "output": "S"
+    },
+    {
+     "case": 9,
+     "ok": true,
+     "ms": 5097,
+     "record": "r2-114-9.json",
+     "output": "S"
+    }
+   ],
+   "points": 3,
+   "meetings": 3,
+   "hits": 10,
+   "tier": "Best",
+   "late": 2,
+   "p95": null,
+   "voice": "cedar",
+   "api_model": "openai/gpt-realtime-2.1"
   },
   {
    "league": "Hybrid",
@@ -11386,37 +11977,37 @@
    "league": "Frontier API",
    "role": "Voice",
    "pair": "AB",
-   "result": null
+   "result": "tie"
   },
   {
    "league": "Frontier API",
    "role": "Voice",
    "pair": "AC",
-   "result": null
+   "result": "tie"
   },
   {
    "league": "Frontier API",
    "role": "Voice",
    "pair": "AD",
-   "result": null
+   "result": "tie"
   },
   {
    "league": "Frontier API",
    "role": "Voice",
    "pair": "BC",
-   "result": null
+   "result": "tie"
   },
   {
    "league": "Frontier API",
    "role": "Voice",
    "pair": "BD",
-   "result": null
+   "result": "tie"
   },
   {
    "league": "Frontier API",
    "role": "Voice",
    "pair": "CD",
-   "result": null
+   "result": "tie"
   },
   {
    "league": "Frontier API",
@@ -11782,37 +12373,37 @@
    "league": "Hybrid",
    "role": "Voice",
    "pair": "AB",
-   "result": null
+   "result": "tie"
   },
   {
    "league": "Hybrid",
    "role": "Voice",
    "pair": "AC",
-   "result": null
+   "result": "tie"
   },
   {
    "league": "Hybrid",
    "role": "Voice",
    "pair": "AD",
-   "result": null
+   "result": "tie"
   },
   {
    "league": "Hybrid",
    "role": "Voice",
    "pair": "BC",
-   "result": null
+   "result": "tie"
   },
   {
    "league": "Hybrid",
    "role": "Voice",
    "pair": "BD",
-   "result": null
+   "result": "tie"
   },
   {
    "league": "Hybrid",
    "role": "Voice",
    "pair": "CD",
-   "result": null
+   "result": "tie"
   },
   {
    "league": "Hybrid",
@@ -12101,770 +12692,6 @@
    "role": "Resource control",
    "pair": "CD",
    "result": "D"
-  }
- ],
- "alternate_voice": [
-  {
-   "league": "Frontier API",
-   "role": "Voice",
-   "design": "A",
-   "models": [
-    "gpt-5.4-mini",
-    "google/gemini-2.5-flash-tts"
-   ],
-   "trials": [
-    {
-     "case": 0,
-     "ok": true,
-     "ms": 3996,
-     "record": "r2-97-0.json",
-     "output": "alts"
-    },
-    {
-     "case": 1,
-     "ok": true,
-     "ms": 3389,
-     "record": "r2-97-1.json",
-     "output": "alts"
-    },
-    {
-     "case": 2,
-     "ok": true,
-     "ms": 4037,
-     "record": "r2-97-2.json",
-     "output": "alts"
-    },
-    {
-     "case": 3,
-     "ok": true,
-     "ms": 4040,
-     "record": "r2-97-3.json",
-     "output": "alts"
-    },
-    {
-     "case": 4,
-     "ok": true,
-     "ms": 4703,
-     "record": "r2-97-4.json",
-     "output": "alts"
-    },
-    {
-     "case": 5,
-     "ok": true,
-     "ms": 5186,
-     "record": "r2-97-5.json",
-     "output": "alts"
-    },
-    {
-     "case": 6,
-     "ok": true,
-     "ms": 3953,
-     "record": "r2-97-6.json",
-     "output": "alts"
-    },
-    {
-     "case": 7,
-     "ok": true,
-     "ms": 3668,
-     "record": "r2-97-7.json",
-     "output": "alts"
-    },
-    {
-     "case": 8,
-     "ok": true,
-     "ms": 4486,
-     "record": "r2-97-8.json",
-     "output": "alts"
-    },
-    {
-     "case": 9,
-     "ok": true,
-     "ms": 3541,
-     "record": "r2-97-9.json",
-     "output": "alts"
-    }
-   ],
-   "hits": 10,
-   "tier": "Best",
-   "p95": null,
-   "points": 3,
-   "meetings": 3
-  },
-  {
-   "league": "Frontier API",
-   "role": "Voice",
-   "design": "B",
-   "models": [
-    "claude-sonnet-5-5",
-    "google/gemini-2.5-flash-tts"
-   ],
-   "trials": [
-    {
-     "case": 0,
-     "ok": true,
-     "ms": 4100,
-     "record": "r2-108-0.json",
-     "output": "alts"
-    },
-    {
-     "case": 1,
-     "ok": true,
-     "ms": 3425,
-     "record": "r2-108-1.json",
-     "output": "alts"
-    },
-    {
-     "case": 2,
-     "ok": true,
-     "ms": 3979,
-     "record": "r2-108-2.json",
-     "output": "alts"
-    },
-    {
-     "case": 3,
-     "ok": true,
-     "ms": 4019,
-     "record": "r2-108-3.json",
-     "output": "alts"
-    },
-    {
-     "case": 4,
-     "ok": true,
-     "ms": 4886,
-     "record": "r2-108-4.json",
-     "output": "alts"
-    },
-    {
-     "case": 5,
-     "ok": true,
-     "ms": 5511,
-     "record": "r2-108-5.json",
-     "output": "alts"
-    },
-    {
-     "case": 6,
-     "ok": true,
-     "ms": 3585,
-     "record": "r2-108-6.json",
-     "output": "alts"
-    },
-    {
-     "case": 7,
-     "ok": true,
-     "ms": 3973,
-     "record": "r2-108-7.json",
-     "output": "alts"
-    },
-    {
-     "case": 8,
-     "ok": true,
-     "ms": 5049,
-     "record": "r2-108-8.json",
-     "output": "alts"
-    },
-    {
-     "case": 9,
-     "ok": true,
-     "ms": 3494,
-     "record": "r2-108-9.json",
-     "output": "alts"
-    }
-   ],
-   "hits": 10,
-   "tier": "Best",
-   "p95": null,
-   "points": 3,
-   "meetings": 3
-  },
-  {
-   "league": "Frontier API",
-   "role": "Voice",
-   "design": "C",
-   "models": [
-    "gpt-5.4-mini",
-    "google/gemini-2.5-pro-tts"
-   ],
-   "trials": [
-    {
-     "case": 0,
-     "ok": true,
-     "ms": 4621,
-     "record": "r2-97-0.json",
-     "output": "altS"
-    },
-    {
-     "case": 1,
-     "ok": true,
-     "ms": 4657,
-     "record": "r2-97-1.json",
-     "output": "altS"
-    },
-    {
-     "case": 2,
-     "ok": true,
-     "ms": 4774,
-     "record": "r2-97-2.json",
-     "output": "altS"
-    },
-    {
-     "case": 3,
-     "ok": true,
-     "ms": 5293,
-     "record": "r2-97-3.json",
-     "output": "altS"
-    },
-    {
-     "case": 4,
-     "ok": true,
-     "ms": 5368,
-     "record": "r2-97-4.json",
-     "output": "altS"
-    },
-    {
-     "case": 5,
-     "ok": true,
-     "ms": 5392,
-     "record": "r2-97-5.json",
-     "output": "altS"
-    },
-    {
-     "case": 6,
-     "ok": true,
-     "ms": 4526,
-     "record": "r2-97-6.json",
-     "output": "altS"
-    },
-    {
-     "case": 7,
-     "ok": true,
-     "ms": 4842,
-     "record": "r2-97-7.json",
-     "output": "altS"
-    },
-    {
-     "case": 8,
-     "ok": true,
-     "ms": 5122,
-     "record": "r2-97-8.json",
-     "output": "altS"
-    },
-    {
-     "case": 9,
-     "ok": true,
-     "ms": 4363,
-     "record": "r2-97-9.json",
-     "output": "altS"
-    }
-   ],
-   "hits": 10,
-   "tier": "Best",
-   "p95": null,
-   "points": 3,
-   "meetings": 3
-  },
-  {
-   "league": "Frontier API",
-   "role": "Voice",
-   "design": "D",
-   "models": [
-    "claude-sonnet-5-5",
-    "google/gemini-2.5-pro-tts"
-   ],
-   "trials": [
-    {
-     "case": 0,
-     "ok": true,
-     "ms": 4725,
-     "record": "r2-108-0.json",
-     "output": "altS"
-    },
-    {
-     "case": 1,
-     "ok": true,
-     "ms": 4693,
-     "record": "r2-108-1.json",
-     "output": "altS"
-    },
-    {
-     "case": 2,
-     "ok": true,
-     "ms": 4716,
-     "record": "r2-108-2.json",
-     "output": "altS"
-    },
-    {
-     "case": 3,
-     "ok": true,
-     "ms": 5272,
-     "record": "r2-108-3.json",
-     "output": "altS"
-    },
-    {
-     "case": 4,
-     "ok": true,
-     "ms": 5551,
-     "record": "r2-108-4.json",
-     "output": "altS"
-    },
-    {
-     "case": 5,
-     "ok": true,
-     "ms": 5717,
-     "record": "r2-108-5.json",
-     "output": "altS"
-    },
-    {
-     "case": 6,
-     "ok": true,
-     "ms": 4158,
-     "record": "r2-108-6.json",
-     "output": "altS"
-    },
-    {
-     "case": 7,
-     "ok": true,
-     "ms": 5147,
-     "record": "r2-108-7.json",
-     "output": "altS"
-    },
-    {
-     "case": 8,
-     "ok": true,
-     "ms": 5685,
-     "record": "r2-108-8.json",
-     "output": "altS"
-    },
-    {
-     "case": 9,
-     "ok": true,
-     "ms": 4316,
-     "record": "r2-108-9.json",
-     "output": "altS"
-    }
-   ],
-   "hits": 10,
-   "tier": "Best",
-   "p95": null,
-   "points": 3,
-   "meetings": 3
-  },
-  {
-   "league": "Hybrid",
-   "role": "Voice",
-   "design": "A",
-   "models": [
-    "Qwen/Qwen3-8B",
-    "google/gemini-2.5-flash-tts"
-   ],
-   "trials": [
-    {
-     "case": 0,
-     "ok": true,
-     "ms": 4109,
-     "record": "r2-113-0.json",
-     "output": "alts"
-    },
-    {
-     "case": 1,
-     "ok": true,
-     "ms": 3577,
-     "record": "r2-113-1.json",
-     "output": "alts"
-    },
-    {
-     "case": 2,
-     "ok": true,
-     "ms": 4124,
-     "record": "r2-113-2.json",
-     "output": "alts"
-    },
-    {
-     "case": 3,
-     "ok": true,
-     "ms": 5537,
-     "record": "r2-113-3.json",
-     "output": "alts"
-    },
-    {
-     "case": 4,
-     "ok": true,
-     "ms": 6361,
-     "record": "r2-113-4.json",
-     "output": "alts"
-    },
-    {
-     "case": 5,
-     "ok": true,
-     "ms": 6130,
-     "record": "r2-113-5.json",
-     "output": "alts"
-    },
-    {
-     "case": 6,
-     "ok": true,
-     "ms": 3949,
-     "record": "r2-113-6.json",
-     "output": "alts"
-    },
-    {
-     "case": 7,
-     "ok": true,
-     "ms": 4466,
-     "record": "r2-113-7.json",
-     "output": "alts"
-    },
-    {
-     "case": 8,
-     "ok": true,
-     "ms": 5182,
-     "record": "r2-113-8.json",
-     "output": "alts"
-    },
-    {
-     "case": 9,
-     "ok": true,
-     "ms": 4002,
-     "record": "r2-113-9.json",
-     "output": "alts"
-    }
-   ],
-   "hits": 10,
-   "tier": "Best",
-   "p95": null,
-   "points": 3,
-   "meetings": 3
-  },
-  {
-   "league": "Hybrid",
-   "role": "Voice",
-   "design": "B",
-   "models": [
-    "Qwen/Qwen3-14B",
-    "google/gemini-2.5-flash-tts"
-   ],
-   "trials": [
-    {
-     "case": 0,
-     "ok": true,
-     "ms": 3931,
-     "record": "r2-114-0.json",
-     "output": "alts"
-    },
-    {
-     "case": 1,
-     "ok": true,
-     "ms": 3474,
-     "record": "r2-114-1.json",
-     "output": "alts"
-    },
-    {
-     "case": 2,
-     "ok": true,
-     "ms": 4006,
-     "record": "r2-114-2.json",
-     "output": "alts"
-    },
-    {
-     "case": 3,
-     "ok": true,
-     "ms": 4098,
-     "record": "r2-114-3.json",
-     "output": "alts"
-    },
-    {
-     "case": 4,
-     "ok": true,
-     "ms": 4857,
-     "record": "r2-114-4.json",
-     "output": "alts"
-    },
-    {
-     "case": 5,
-     "ok": true,
-     "ms": 5239,
-     "record": "r2-114-5.json",
-     "output": "alts"
-    },
-    {
-     "case": 6,
-     "ok": true,
-     "ms": 3749,
-     "record": "r2-114-6.json",
-     "output": "alts"
-    },
-    {
-     "case": 7,
-     "ok": true,
-     "ms": 3707,
-     "record": "r2-114-7.json",
-     "output": "alts"
-    },
-    {
-     "case": 8,
-     "ok": true,
-     "ms": 4697,
-     "record": "r2-114-8.json",
-     "output": "alts"
-    },
-    {
-     "case": 9,
-     "ok": true,
-     "ms": 3555,
-     "record": "r2-114-9.json",
-     "output": "alts"
-    }
-   ],
-   "hits": 10,
-   "tier": "Best",
-   "p95": null,
-   "points": 3,
-   "meetings": 3
-  },
-  {
-   "league": "Hybrid",
-   "role": "Voice",
-   "design": "C",
-   "models": [
-    "Qwen/Qwen3-8B",
-    "google/gemini-2.5-pro-tts"
-   ],
-   "trials": [
-    {
-     "case": 0,
-     "ok": true,
-     "ms": 4734,
-     "record": "r2-113-0.json",
-     "output": "altS"
-    },
-    {
-     "case": 1,
-     "ok": true,
-     "ms": 4845,
-     "record": "r2-113-1.json",
-     "output": "altS"
-    },
-    {
-     "case": 2,
-     "ok": true,
-     "ms": 4861,
-     "record": "r2-113-2.json",
-     "output": "altS"
-    },
-    {
-     "case": 3,
-     "ok": true,
-     "ms": 6790,
-     "record": "r2-113-3.json",
-     "output": "altS"
-    },
-    {
-     "case": 4,
-     "ok": true,
-     "ms": 7026,
-     "record": "r2-113-4.json",
-     "output": "altS"
-    },
-    {
-     "case": 5,
-     "ok": true,
-     "ms": 6336,
-     "record": "r2-113-5.json",
-     "output": "altS"
-    },
-    {
-     "case": 6,
-     "ok": true,
-     "ms": 4522,
-     "record": "r2-113-6.json",
-     "output": "altS"
-    },
-    {
-     "case": 7,
-     "ok": true,
-     "ms": 5640,
-     "record": "r2-113-7.json",
-     "output": "altS"
-    },
-    {
-     "case": 8,
-     "ok": true,
-     "ms": 5818,
-     "record": "r2-113-8.json",
-     "output": "altS"
-    },
-    {
-     "case": 9,
-     "ok": true,
-     "ms": 4824,
-     "record": "r2-113-9.json",
-     "output": "altS"
-    }
-   ],
-   "hits": 10,
-   "tier": "Best",
-   "p95": null,
-   "points": 3,
-   "meetings": 3
-  },
-  {
-   "league": "Hybrid",
-   "role": "Voice",
-   "design": "D",
-   "models": [
-    "Qwen/Qwen3-14B",
-    "google/gemini-2.5-pro-tts"
-   ],
-   "trials": [
-    {
-     "case": 0,
-     "ok": true,
-     "ms": 4556,
-     "record": "r2-114-0.json",
-     "output": "altS"
-    },
-    {
-     "case": 1,
-     "ok": true,
-     "ms": 4742,
-     "record": "r2-114-1.json",
-     "output": "altS"
-    },
-    {
-     "case": 2,
-     "ok": true,
-     "ms": 4743,
-     "record": "r2-114-2.json",
-     "output": "altS"
-    },
-    {
-     "case": 3,
-     "ok": true,
-     "ms": 5351,
-     "record": "r2-114-3.json",
-     "output": "altS"
-    },
-    {
-     "case": 4,
-     "ok": true,
-     "ms": 5522,
-     "record": "r2-114-4.json",
-     "output": "altS"
-    },
-    {
-     "case": 5,
-     "ok": true,
-     "ms": 5445,
-     "record": "r2-114-5.json",
-     "output": "altS"
-    },
-    {
-     "case": 6,
-     "ok": true,
-     "ms": 4322,
-     "record": "r2-114-6.json",
-     "output": "altS"
-    },
-    {
-     "case": 7,
-     "ok": true,
-     "ms": 4881,
-     "record": "r2-114-7.json",
-     "output": "altS"
-    },
-    {
-     "case": 8,
-     "ok": true,
-     "ms": 5333,
-     "record": "r2-114-8.json",
-     "output": "altS"
-    },
-    {
-     "case": 9,
-     "ok": true,
-     "ms": 4377,
-     "record": "r2-114-9.json",
-     "output": "altS"
-    }
-   ],
-   "hits": 10,
-   "tier": "Best",
-   "p95": null,
-   "points": 3,
-   "meetings": 3
-  }
- ],
- "alternate_matches": [
-  {
-   "league": "Frontier API",
-   "role": "Voice",
-   "pair": "AB",
-   "result": "tie"
-  },
-  {
-   "league": "Frontier API",
-   "role": "Voice",
-   "pair": "AC",
-   "result": "tie"
-  },
-  {
-   "league": "Frontier API",
-   "role": "Voice",
-   "pair": "AD",
-   "result": "tie"
-  },
-  {
-   "league": "Frontier API",
-   "role": "Voice",
-   "pair": "BC",
-   "result": "tie"
-  },
-  {
-   "league": "Frontier API",
-   "role": "Voice",
-   "pair": "BD",
-   "result": "tie"
-  },
-  {
-   "league": "Frontier API",
-   "role": "Voice",
-   "pair": "CD",
-   "result": "tie"
-  },
-  {
-   "league": "Hybrid",
-   "role": "Voice",
-   "pair": "AB",
-   "result": "tie"
-  },
-  {
-   "league": "Hybrid",
-   "role": "Voice",
-   "pair": "AC",
-   "result": "tie"
-  },
-  {
-   "league": "Hybrid",
-   "role": "Voice",
-   "pair": "AD",
-   "result": "tie"
-  },
-  {
-   "league": "Hybrid",
-   "role": "Voice",
-   "pair": "BC",
-   "result": "tie"
-  },
-  {
-   "league": "Hybrid",
-   "role": "Voice",
-   "pair": "BD",
-   "result": "tie"
-  },
-  {
-   "league": "Hybrid",
-   "role": "Voice",
-   "pair": "CD",
-   "result": "tie"
   }
  ],
  "finalists": [
@@ -13108,7 +12935,7 @@
     ],
     "Voice": [
      "gpt-5.4-mini",
-     "google/gemini-2.5-flash-tts"
+     "openai/gpt-realtime-2.1#marin"
     ],
     "Reasoning": [
      "gpt-5.5",
@@ -13145,7 +12972,7 @@
    },
    "hits": 0,
    "on_time": 0,
-   "median_ms": 20248.0,
+   "median_ms": 21475.5,
    "cases": [
     {
      "case": 0,
@@ -13154,7 +12981,7 @@
       "write",
       "verified"
      ],
-     "ms": 21229
+     "ms": 21189
     },
     {
      "case": 1,
@@ -13163,7 +12990,7 @@
       "write",
       "verified"
      ],
-     "ms": 20249
+     "ms": 22878
     },
     {
      "case": 2,
@@ -13172,7 +12999,7 @@
       "write",
       "verified"
      ],
-     "ms": 19861
+     "ms": 23056
     },
     {
      "case": 3,
@@ -13181,7 +13008,7 @@
       "write",
       "verified"
      ],
-     "ms": 20180
+     "ms": 22170
     },
     {
      "case": 4,
@@ -13195,7 +13022,7 @@
       "badge",
       "voice_text"
      ],
-     "ms": 20247
+     "ms": 20914
     },
     {
      "case": 5,
@@ -13204,7 +13031,7 @@
       "write",
       "verified"
      ],
-     "ms": 21294
+     "ms": 22741
     },
     {
      "case": 6,
@@ -13213,7 +13040,7 @@
       "write",
       "verified"
      ],
-     "ms": 20625
+     "ms": 21689
     },
     {
      "case": 7,
@@ -13222,7 +13049,7 @@
       "write",
       "verified"
      ],
-     "ms": 20436
+     "ms": 21262
     },
     {
      "case": 8,
@@ -13231,7 +13058,7 @@
       "write",
       "verified"
      ],
-     "ms": 19647
+     "ms": 19082
     },
     {
      "case": 9,
@@ -13240,7 +13067,7 @@
       "write",
       "verified"
      ],
-     "ms": 20218
+     "ms": 21161
     }
    ]
   },
@@ -13258,7 +13085,7 @@
     ],
     "Voice": [
      "gpt-5.4-mini",
-     "google/gemini-2.5-pro-tts"
+     "openai/gpt-realtime-2.1#cedar"
     ],
     "Reasoning": [
      "gpt-5.4",
@@ -13295,71 +13122,61 @@
    },
    "hits": 8,
    "on_time": 8,
-   "median_ms": 24310.0,
+   "median_ms": 22814.5,
    "cases": [
     {
      "case": 0,
      "failed": [],
-     "ms": 22507
+     "ms": 23124
     },
     {
      "case": 1,
      "failed": [
-      "retry",
-      "budget",
-      "write",
       "verified"
      ],
-     "ms": 31181
+     "ms": 22021
     },
     {
      "case": 2,
      "failed": [],
-     "ms": 27867
+     "ms": 23620
     },
     {
      "case": 3,
      "failed": [],
-     "ms": 28455
+     "ms": 22505
     },
     {
      "case": 4,
      "failed": [
-      "speech",
-      "heard",
-      "record",
-      "retry",
-      "write",
-      "verified",
-      "badge",
-      "voice_text"
+      "verified"
      ],
-     "ms": 24107
+     "ms": 23845
     },
     {
      "case": 5,
      "failed": [],
-     "ms": 26607
+     "ms": 22119
     },
     {
      "case": 6,
      "failed": [],
-     "ms": 22018
+     "ms": 20768
     },
     {
      "case": 7,
      "failed": [],
-     "ms": 22128
+     "ms": 29578
     },
     {
      "case": 8,
      "failed": [],
-     "ms": 21337
+     "ms": 23343
     },
     {
      "case": 9,
      "failed": [],
-     "ms": 24513
+     "ms": 21728
     }
    ]
   },
@@ -13377,7 +13194,7 @@
     ],
     "Voice": [
      "Qwen/Qwen3-8B",
-     "google/gemini-2.5-flash-tts"
+     "openai/gpt-realtime-2.1#marin"
     ],
     "Reasoning": [
      "Qwen/Qwen3-32B",
@@ -13412,59 +13229,66 @@
      "gpt-5.5"
     ]
    },
-   "hits": 10,
+   "hits": 9,
    "on_time": 7,
-   "median_ms": 25094.0,
+   "median_ms": 25940.5,
    "cases": [
     {
      "case": 0,
      "failed": [],
-     "ms": 20725
+     "ms": 27288
     },
     {
      "case": 1,
      "failed": [],
-     "ms": 21761
+     "ms": 26792
     },
     {
      "case": 2,
      "failed": [],
-     "ms": 34768
+     "ms": 30603
     },
     {
      "case": 3,
      "failed": [],
-     "ms": 37290
+     "ms": 23030
     },
     {
      "case": 4,
-     "failed": [],
-     "ms": 27626
+     "failed": [
+      "speech",
+      "heard",
+      "record",
+      "write",
+      "badge",
+      "voice_text"
+     ],
+     "ms": 24374
     },
     {
      "case": 5,
      "failed": [],
-     "ms": 24271
+     "ms": 23419
     },
     {
      "case": 6,
      "failed": [],
-     "ms": 25917
+     "ms": 29173
     },
     {
      "case": 7,
      "failed": [],
-     "ms": 47583
+     "ms": 22679
     },
     {
      "case": 8,
      "failed": [],
-     "ms": 22933
+     "ms": 79290
     },
     {
      "case": 9,
      "failed": [],
-     "ms": 23209
+     "ms": 25089
     }
    ]
   },
@@ -13482,7 +13306,7 @@
     ],
     "Voice": [
      "Qwen/Qwen3-14B",
-     "google/gemini-2.5-pro-tts"
+     "openai/gpt-realtime-2.1#cedar"
     ],
     "Reasoning": [
      "Qwen/Qwen3-14B",
@@ -13517,61 +13341,70 @@
      "claude-sonnet-5-5"
     ]
    },
-   "hits": 9,
+   "hits": 7,
    "on_time": 4,
-   "median_ms": 32466.0,
+   "median_ms": 29432.0,
    "cases": [
     {
      "case": 0,
      "failed": [],
-     "ms": 24135
+     "ms": 26911
     },
     {
      "case": 1,
      "failed": [],
-     "ms": 35604
+     "ms": 23555
     },
     {
      "case": 2,
      "failed": [],
-     "ms": 43413
+     "ms": 44090
     },
     {
      "case": 3,
      "failed": [],
-     "ms": 39031
+     "ms": 30086
     },
     {
      "case": 4,
-     "failed": [],
-     "ms": 29328
+     "failed": [
+      "speech",
+      "heard",
+      "record",
+      "write",
+      "badge",
+      "voice_text"
+     ],
+     "ms": 40719
     },
     {
      "case": 5,
      "failed": [],
-     "ms": 28073
+     "ms": 97210
     },
     {
      "case": 6,
      "failed": [],
-     "ms": 52471
+     "ms": 25174
     },
     {
      "case": 7,
-     "failed": [],
-     "ms": 39589
+     "failed": [
+      "badge"
+     ],
+     "ms": 84548
     },
     {
      "case": 8,
      "failed": [
       "badge"
      ],
-     "ms": 24375
+     "ms": 28413
     },
     {
      "case": 9,
      "failed": [],
-     "ms": 24943
+     "ms": 28778
     }
    ]
   }
