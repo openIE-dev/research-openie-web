@@ -145,7 +145,7 @@ function related(n,f){
  return n.i===f.i&&(!n.v||!f.v||n===f)
 }
 function paint(){
- const f=at(hover||focus)
+ const f=at(document.activeElement===find?focus:hover||focus)
  sky.querySelectorAll('.flowEdge').forEach((line,j)=>{
  let [a,b]=paths[j];line.style.opacity=flow?(f?.i==null||[a,b].includes(f.i)?.85:.07):0
  })
@@ -206,8 +206,8 @@ function choose(id){
 let drag,moved=false
 nodes.forEach(n=>{
  const el=$('n20'+n.id)
- el.onpointerenter=e=>{if(!drag&&e.pointerType==='mouse'){hover=n.id;paint();inspect(n.id)}}
- el.onpointerleave=()=>{if(hover){hover='';paint();inspect(focus)}}
+ el.onpointerenter=e=>{if(!drag&&e.pointerType==='mouse'){hover=n.id;paint();if(focus==='all'&&!find.value)inspect(n.id)}}
+ el.onpointerleave=()=>{if(hover){hover='';paint();if(focus==='all')inspect(focus)}}
  el.onclick=()=>{if(!moved)choose(n.id)}
  el.onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();choose(n.id)}}
 })
@@ -218,7 +218,7 @@ sky.onpointermove=e=>{if(!drag)return;let [u,v,a,b,s]=drag;if(Math.hypot(u-e.cli
 sky.onpointerup=sky.onpointercancel=()=>drag=null
 $('plus20').onclick=()=>zoom(1.42);$('minus20').onclick=()=>zoom(.7);$('fit20').onclick=()=>zoom(.1)
 find.oninput=()=>{
- const hits=$('hits20'),q=find.value.toLowerCase().trim();hits.replaceChildren()
+ hover='';const hits=$('hits20'),q=find.value.toLowerCase().trim();hits.replaceChildren()
  if(!q){choose('all');return}
  const list=Object.values(data).filter(n=>!n.v&&[n.title,n.m,roles[n.i]].join(' ').toLowerCase().includes(q))
  list.forEach(n=>btn(hits,n.title,()=>choose(n.id)))
