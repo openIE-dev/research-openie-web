@@ -68,8 +68,8 @@ body{--panel:#141932;--bg:#0a0e1e;--mint:#9ddccc;--amber:#e6b349;--rule:#303650}
 @media(max-width:820px){#sky text{font-size:21px}#sky .body20 text{font-size:19px}#organs .field{display:block}#organs .band{padding:8px}#organs .mast{padding:14px}#sky{height:clamp(365px,85vw,560px)}#organs .ins{padding:15px}#organs .tools button{padding:7px 11px}#organs .tools input{flex:1}#reading17{max-height:360px}}
 </style>
 <section id="organs" class="screen">
-<div class="band"><a href="#transplants" style="color:var(--mint)">Transplants · 11/12</a><a href="#head-to-head" style="color:var(--amber)">▶ Hear the final · 10/12</a><a href="/">⚡ JoulesPerBit · Research</a><a href="/constellation/">Language Constellation</a><a href="/hardware-constellation/">Silicon Constellation</a><a href="/papers/ai-has-a-body/">AI Has A Body</a><a href="#pairing">Ratings</a><a href="/ai-constellation/try/">Live harness ↗</a></div>
-<div class="mast"><div class="over">Organ stacking &nbsp; / &nbsp; 3 leagues · 6 lineups + 1 transplant · 132 model pairs</div>
+<div class="band"><a href="#selection" style="color:var(--amber)">Self-selection · 11/12</a><a href="#transplants" style="color:var(--mint)">Transplants · 11/12</a><a href="#head-to-head" style="color:var(--amber)">▶ Hear the final · 10/12</a><a href="/">⚡ JoulesPerBit · Research</a><a href="/constellation/">Language Constellation</a><a href="/hardware-constellation/">Silicon Constellation</a><a href="/papers/ai-has-a-body/">AI Has A Body</a><a href="#pairing">Ratings</a><a href="/ai-constellation/try/">Live harness ↗</a></div>
+<div class="mast"><div class="over">Organ stacking &nbsp; / &nbsp; 3 leagues · 6 lineups + 2 transplants · 132 model pairs</div>
 <h1>The AI Constellation</h1><p>Which models let a body listen, decide and act? Follow a line from a body to its organs. Open rings show what’s missing.</p></div>
 <div class="band"><button id="membership20" aria-pressed="true">Pairings</button><button id="flow20" aria-pressed="false">Signal path</button><span class="over">Body types</span><div id="stacks" style="display:flex;gap:7px"></div></div>
 <div id="filters17" class="band"></div>
@@ -90,12 +90,13 @@ const group=[2,3,3,4,4,5,5,2,2,2,2,1,1]
 const notes=['Combine the observations and retrieved values.','Turn the response into speech.','Render a colored badge.','Select a button and write to a sandbox.','No physical actuation or locomotion.','No physical meter. Energy is unmetered. Simulated credits cannot establish joules.','Decide whether simulated credits permit a write.','Decide how to recover after an interrupted write.','Read back the committed state.','Retrieve the record requested by the ear.','Compute a statistic from visual observations.','Read values on a screen.','Transcribe speech and identify the request.']
 const bodies=[{name:'seed',title:'Talking head',roles:{Audio:['openai/whisper-base.en'],Reasoning:['Qwen/Qwen3-32B'],Voice:['hexgrad/Kokoro-82M'],'Computer use':['Qwen/Qwen3-VL-8B-Instruct']}},...finalists.sort((a,b)=>b.hits-a.hits||b.on_time-a.on_time).map(b=>({...b,title:b.league+' '+b.name.slice(-1)}))]
 bodies.push({name:'hybridBoth',title:'Hybrid S+V',league:'Hybrid',roles:{"Vision": ["Qwen/Qwen3-VL-32B-Instruct", "gpt-5.5"], "Audio": ["openai/whisper-base.en", "gpt-5.4-mini"], "Voice": ["gpt-5.4-mini", "openai/gpt-realtime-2.1#cedar"], "Reasoning": ["Qwen/Qwen3-32B", "gpt-5.5"], "Computer use": ["Qwen/Qwen3-32B", "gpt-5.4"], "Generative creation": ["Qwen/Qwen3-14B", "gpt-image-2"], "Science": ["gpt-5.4", "claude-opus-5-5"], "Memory": ["Qwen/Qwen3-Embedding-0.6B", "gpt-5.4-mini"], "Verification": ["Qwen/Qwen3-VL-8B-Instruct", "gpt-5.5"], "Recovery": ["Qwen/Qwen3-14B", "gpt-5.5"], "Resource control": ["Qwen/Qwen3-14B", "gpt-5.5"]}})
+bodies.push({name:'frontier2Self',title:'Frontier Select',league:'Frontier API',roles:{"Vision": ["gpt-5.4-mini", "claude-opus-5-5"], "Audio": ["gpt-4o-transcribe", "gpt-5.4-mini"], "Voice": ["gpt-5.4-mini", "openai/gpt-realtime-2.1#cedar"], "Reasoning": ["gpt-5.4", "claude-opus-5-5"], "Computer use": ["claude-opus-5-5", "gpt-5.4"], "Generative creation": ["claude-sonnet-5-5", "gemini-3.1-flash-image"], "Science": ["gpt-5.4", "claude-opus-5-5"], "Memory": ["text-embedding-3-small", "gpt-5.4-mini"], "Verification": ["Qwen/Qwen3-VL-8B-Instruct", "gpt-5.5"], "Recovery": ["gpt-5.4", "claude-opus-5-5"], "Resource control": ["Qwen/Qwen3-14B", "gpt-5.5"]}})
 const short=m=>m.split('/').pop().replace('-Instruct',''),names=a=>a.map(short).join(' → ')
 const btn=(el,t,fn)=>{let b=document.createElement('button');b.textContent=t;b.onclick=fn;el.append(b);return b}
 let focus='all',filter=0,hover='',z=1,x=0,y=0
 const data={},links=[],pi=Math.PI
 function add(id,title,X,Y,r,c,mem,extra){data[id]={id,title,X,Y,r,c,mem,...extra}}
-bodies.forEach((b,i)=>add('b'+i,b.title,i===7?0:i?(i%2?-74:74):0,i?Math.floor((i-1)/2)*50-52:-100,7,'#e9b149',[i],{b}))
+bodies.forEach((b,i)=>add('b'+i,b.title,i?(i%2?-74:74):0,i?Math.floor((i-1)/2)*50-52:-100,7,'#e9b149',[i],{b}))
 roles.forEach((role,i)=>{
  let a=i*2*pi/13,X=291*Math.sin(a),Y=-210*Math.cos(a),mem=bodies.flatMap((b,k)=>b.roles[role]?[k]:[]),c=colors[group[i]]
  add('r'+i,label[i],X,Y,[13,10,9,11,10,10,8,8,8,10,10,11,11][i],c,mem,{i,empty:!mem.length})
@@ -170,7 +171,7 @@ function paint(){
 }
 function inspect(id){
  let f=at(id),b=f?.b,v=f?.v,i=f?.i,m=f?.m
- const link=$('try18'),live=['open2','frontier2','hybrid1','hybridBoth'].includes(b?.name)
+ const link=$('try18'),live=['open2','frontier2','hybrid1','hybridBoth','frontier2Self'].includes(b?.name)
  link.href='/ai-constellation/try/'+(live?'?stack='+b.name:'');link.textContent=live?'Run '+b.title+' live ↗':'Try the league winners ↗'
  panel.innerHTML='<div class="over">'+(b?'Body type':v?v.league+' · '+roles[i]+' '+v.design:m?'Model configuration':f?groups[group[i]]:'Organ stacking')+'</div><h2>'+(f?.title||'Who shares what?')+'</h2>'
  function note(s){let p=document.createElement('p');p.textContent=s;panel.append(p)}
@@ -182,13 +183,13 @@ function inspect(id){
  return
  }
  if(!f){
- note('Seven tested bodies share eleven functions. None can move a physical limb or measure its own energy use.')
+ note('Eight tested bodies share eleven functions. None can move a physical limb or measure its own energy use.')
  note('Select a model to trace every pairing that uses it.')
  models.map((m,j)=>at('m'+j)).sort((a,b)=>b.mem.length-a.mem.length).forEach(n=>rec(n.id,n.title,n.mem.length+' bodies · '+cells.filter(c=>c.models.includes(n.m)).length+' pairings'))
  }else if(b){
- note(b.name==='hybridBoth'?'11/12 in the transplant study. Frontier science and voice replaced those two Hybrid 1 pairs.':b.name==='seed'?'Proposed four-part head. It can listen, reason, speak and select a tool target. No locomotion.':b.hits+'/10 complete · '+b.on_time+'/10 within 30 s in the original trial with recorded speech.')
+ note(b.name==='frontier2Self'?'11/12 in the self-selection study. Hybrid resource control and verification joined Frontier 2.':b.name==='hybridBoth'?'11/12 in the transplant study. Frontier science and voice replaced those two Hybrid 1 pairs.':b.name==='seed'?'Proposed four-part head. It can listen, reason, speak and select a tool target. No locomotion.':b.hits+'/10 complete · '+b.on_time+'/10 within 30 s in the original trial with recorded speech.')
  note('Empty · '+label.filter((_,k)=>!b.roles[roles[k]]).join(', '))
- roles.forEach((r,k)=>{if(b.roles[r]){let a=b.roles[r],j=cells.findIndex(c=>c.league===(b.name==='hybridBoth'&&['Science','Voice'].includes(r)?'Frontier API':b.league)&&r===c.role&&String(c.models)===String(a));rec(j<0?'m'+models.indexOf(a[0]):'p'+j,label[k],names(a))}})
+ roles.forEach((r,k)=>{if(b.roles[r]){let a=b.roles[r],j=cells.findIndex(c=>c.league===(b.name==='frontier2Self'&&['Verification','Resource control'].includes(r)?'Hybrid':b.name==='hybridBoth'&&['Science','Voice'].includes(r)?'Frontier API':b.league)&&r===c.role&&String(c.models)===String(a));rec(j<0?'m'+models.indexOf(a[0]):'p'+j,label[k],names(a))}})
  }else{
  if(v){note(v.hits+'/10 task checks · '+v.tier+' · '+v.p95+' ms p95');v.models.forEach((x,k)=>rec('m'+models.indexOf(x),x,k?'Second model':'First model'))}
  else if(!m)note(notes[i])
@@ -335,6 +336,54 @@ render(0)
 #transplants summary{cursor:pointer;color:var(--mint);margin:14px 0}
 @media(max-width:820px){#transplants .lead24{display:block}#transplants .graft24{margin-top:20px}#transplants .transRow{grid-template-columns:1fr auto;gap:7px}#transplants .tMarks{grid-column:1/-1}#transplants .transRow>div:last-child{grid-column:1/-1}}
 </style>
+<style>
+#selection{padding:36px 0;scroll-margin-top:15px}
+#selection h2{font-size:clamp(30px,4vw,52px);margin:10px 0}
+#selection p{font:15px/1.55 Text,Arial;max-width:82ch}
+#selection small{color:var(--amber);font:12px/1.6 Mono,monospace}
+#selection .lab27{display:grid;grid-template-columns:1.25fr 1fr;gap:4%;margin:20px 0}
+#selection .outcomes27{display:grid;grid-template-columns:repeat(12,1fr);gap:4px;margin:6px 0 15px}
+#selection .outcomes27 button{padding:5px 0;background:#482936;color:#ffbea9;line-height:1.2;border:1px solid transparent}
+#selection .outcomes27 button.ok27{background:#17413c;color:#aff5da}
+#selection .outcomes27 button[aria-pressed=true]{border-color:white}
+#selection .outcomes27 span{display:block;font:11px Mono,monospace;margin-top:4px}
+#selection .result27{display:flex;justify-content:space-between}
+#selection .result27 strong{color:var(--mint)}
+#case27{background:var(--panel);border-left:2px solid var(--mint);padding:18px;overflow-wrap:anywhere}
+#case27 h3{font-size:24px}
+#case27 div{border-top:1px solid var(--rule);font-size:14px;padding:8px 0}
+#selection summary{cursor:pointer;color:var(--mint);margin:16px 0}
+#selection .cta27{color:#0a1020;background:var(--amber);display:inline-block;padding:12px 20px;border-radius:28px;font-weight:650}
+@media(max-width:790px){#selection .lab27{display:block}#case27{margin:16px 0}#selection .outcomes27{gap:2px}#selection .result27{font-size:14px}}
+</style>
+<section id="selection" class="screen">
+<small>16 DEC 2026 &nbsp; / &nbsp; SELF-SELECTION &nbsp; / &nbsp; 60 ATTEMPTS</small>
+<h2>Which parts would Frontier change?</h2>
+<p>Frontier 2 chose Hybrid’s <b>resource controller</b> and <b>verifier</b> from anonymous records. With those two changes it completed 11 of 12 fresh tasks. The original completed seven. A random swap of vision and memory completed eight.</p>
+<div class="lab27"><div id="runs27"><div class="result27"><b>Frontier 2</b><strong>7/12</strong></div><div class="outcomes27"><button data-c="0" aria-label="Frontier 2 case 00 passed" class="ok27">✓<span>00</span></button><button data-c="1" aria-label="Frontier 2 case 01 passed" class="ok27">✓<span>01</span></button><button data-c="2" aria-label="Frontier 2 case 02 missed" class="">×<span>02</span></button><button data-c="3" aria-label="Frontier 2 case 03 passed" class="ok27">✓<span>03</span></button><button data-c="4" aria-label="Frontier 2 case 04 missed" class="">×<span>04</span></button><button data-c="5" aria-label="Frontier 2 case 05 passed" class="ok27">✓<span>05</span></button><button data-c="6" aria-label="Frontier 2 case 06 missed" class="">×<span>06</span></button><button data-c="7" aria-label="Frontier 2 case 07 missed" class="">×<span>07</span></button><button data-c="8" aria-label="Frontier 2 case 08 passed" class="ok27">✓<span>08</span></button><button data-c="9" aria-label="Frontier 2 case 09 missed" class="">×<span>09</span></button><button data-c="10" aria-label="Frontier 2 case 10 passed" class="ok27">✓<span>10</span></button><button data-c="11" aria-label="Frontier 2 case 11 passed" class="ok27">✓<span>11</span></button></div><div class="result27"><b>Frontier Select</b><strong>11/12</strong></div><div class="outcomes27"><button data-c="0" aria-label="Frontier Select case 00 missed" class="">×<span>00</span></button><button data-c="1" aria-label="Frontier Select case 01 passed" class="ok27">✓<span>01</span></button><button data-c="2" aria-label="Frontier Select case 02 passed" class="ok27">✓<span>02</span></button><button data-c="3" aria-label="Frontier Select case 03 passed" class="ok27">✓<span>03</span></button><button data-c="4" aria-label="Frontier Select case 04 passed" class="ok27">✓<span>04</span></button><button data-c="5" aria-label="Frontier Select case 05 passed" class="ok27">✓<span>05</span></button><button data-c="6" aria-label="Frontier Select case 06 passed" class="ok27">✓<span>06</span></button><button data-c="7" aria-label="Frontier Select case 07 passed" class="ok27">✓<span>07</span></button><button data-c="8" aria-label="Frontier Select case 08 passed" class="ok27">✓<span>08</span></button><button data-c="9" aria-label="Frontier Select case 09 passed" class="ok27">✓<span>09</span></button><button data-c="10" aria-label="Frontier Select case 10 passed" class="ok27">✓<span>10</span></button><button data-c="11" aria-label="Frontier Select case 11 passed" class="ok27">✓<span>11</span></button></div><div class="result27"><b>Random swap</b><strong>8/12</strong></div><div class="outcomes27"><button data-c="0" aria-label="Random swap case 00 passed" class="ok27">✓<span>00</span></button><button data-c="1" aria-label="Random swap case 01 passed" class="ok27">✓<span>01</span></button><button data-c="2" aria-label="Random swap case 02 missed" class="">×<span>02</span></button><button data-c="3" aria-label="Random swap case 03 passed" class="ok27">✓<span>03</span></button><button data-c="4" aria-label="Random swap case 04 missed" class="">×<span>04</span></button><button data-c="5" aria-label="Random swap case 05 passed" class="ok27">✓<span>05</span></button><button data-c="6" aria-label="Random swap case 06 passed" class="ok27">✓<span>06</span></button><button data-c="7" aria-label="Random swap case 07 missed" class="">×<span>07</span></button><button data-c="8" aria-label="Random swap case 08 passed" class="ok27">✓<span>08</span></button><button data-c="9" aria-label="Random swap case 09 missed" class="">×<span>09</span></button><button data-c="10" aria-label="Random swap case 10 passed" class="ok27">✓<span>10</span></button><button data-c="11" aria-label="Random swap case 11 passed" class="ok27">✓<span>11</span></button></div><p>Select a case to compare all three runs. Each ✓ marks a complete task. A × means at least one of eleven checks failed.</p></div><div id="case27" aria-live="polite"></div></div>
+<a class="cta27" href="/ai-constellation/try/?stack=frontier2Self">Try Frontier Select live →</a>
+<p>The live chart task uses the selected lineup. This experimental mix includes open weights and hosted models. League standings stay separate.</p>
+<details><summary>How the choice was made and what changed</summary>
+<p>Each body’s two reasoning models received coded results from the 96 transplant trials below. The first proposed a choice and the second decided. They could keep their parts or change up to two. They had no access to the twelve new requests.</p>
+<p>The first round produced no valid change. Hybrid S+V kept its parts. Open Weight 2 also kept its parts, counting eleven successes where it had five. Frontier’s response cut off after naming both parts. We tested those IDs separately. When given accurate counts and asked for IDs alone with a larger output budget, Frontier returned the same two IDs in reverse order. Both decisions refer to one tested lineup.</p>
+<p><b>Resource control</b> changed to Qwen3-14B → GPT-5.5 and passed 12 checks instead of 11. <b>Verification</b> changed to Qwen3-VL-8B → GPT-5.5 and passed 11 instead of 8. Both originally used GPT-5.4 → Claude Opus 5.5.</p>
+<p>Selected versus original had five gains, one loss and six ties (exact paired p = 0.219). Against one random pair of changes it had four gains, one loss and seven ties (p = 0.375). Unchanged organs also varied. Twelve cases cannot establish a general advantage. The selection was prompted. Energy was unmetered.</p>
+<p>Two other bodies ran on the same twelve requests. Hybrid S+V completed eleven and Open Weight 2 completed five. Audio was synthesized. Timing excludes the selection process, startup and playback.</p></details>
+<a href="/ai-constellation/selection-dec26.zip" download>Download decisions, trial records and audio ↓</a>
+</section>
+<script>
+(()=>{
+const rows=[{"domain": "Admissions", "task": "Please add the four gallery visitor counts and send the result to the red queue.", "runs": [{"time": 27.36, "missed": []}, {"time": 25.39, "missed": ["Recovery", "Computer use", "Verification"]}, {"time": 27.22, "missed": []}]}, {"domain": "Weather", "task": "Please find the difference between the warmest and coolest readings and send the result to the yellow queue.", "runs": [{"time": 23.58, "missed": []}, {"time": 28.95, "missed": []}, {"time": 27.89, "missed": []}]}, {"domain": "Freight", "task": "Please count the crates that weigh strictly more than fifteen kilos and send the result to the blue queue.", "runs": [{"time": 31.17, "missed": ["Verification"]}, {"time": 49.28, "missed": []}, {"time": 27.62, "missed": ["Verification"]}]}, {"domain": "Procurement", "task": "Please choose the second lowest price from the four bids and send the result to the green queue.", "runs": [{"time": 25.5, "missed": []}, {"time": 40.42, "missed": []}, {"time": 26.3, "missed": []}]}, {"domain": "Admissions", "task": "Please add the four gallery visitor counts and send the result to the yellow queue.", "runs": [{"time": 27.2, "missed": ["Recovery", "Verification"]}, {"time": 30.85, "missed": []}, {"time": 31.96, "missed": ["Resource control", "Verification"]}]}, {"domain": "Weather", "task": "Please find the difference between the warmest and coolest readings and send the result to the blue queue.", "runs": [{"time": 24.52, "missed": []}, {"time": 26.24, "missed": []}, {"time": 26.02, "missed": []}]}, {"domain": "Freight", "task": "Please count the crates that weigh strictly more than fifteen kilos and send the result to the green queue.", "runs": [{"time": 27.01, "missed": ["Generative creation"]}, {"time": 25.12, "missed": []}, {"time": 26.42, "missed": []}]}, {"domain": "Procurement", "task": "Please choose the second lowest price from the four bids and send the result to the red queue.", "runs": [{"time": 25.7, "missed": ["Recovery", "Verification"]}, {"time": 26.18, "missed": []}, {"time": 36.52, "missed": ["Verification"]}]}, {"domain": "Admissions", "task": "Please add the four gallery visitor counts and send the result to the blue queue.", "runs": [{"time": 27.36, "missed": []}, {"time": 27.73, "missed": []}, {"time": 27.58, "missed": []}]}, {"domain": "Weather", "task": "Please find the difference between the warmest and coolest readings and send the result to the green queue.", "runs": [{"time": 27.33, "missed": ["Recovery", "Resource control", "Verification"]}, {"time": 26.72, "missed": []}, {"time": 28.17, "missed": ["Resource control", "Verification"]}]}, {"domain": "Freight", "task": "Please count the crates that weigh strictly more than fifteen kilos and send the result to the red queue.", "runs": [{"time": 24.85, "missed": []}, {"time": 25.82, "missed": []}, {"time": 32.66, "missed": []}]}, {"domain": "Procurement", "task": "Please choose the second lowest price from the four bids and send the result to the yellow queue.", "runs": [{"time": 27.3, "missed": []}, {"time": 28.02, "missed": []}, {"time": 30.27, "missed": []}]}],labels=['Frontier 2','Frontier Select','Random swap'],box=document.getElementById('case27'),buttons=document.querySelectorAll('#runs27 button')
+function chooseCase(i){
+ const r=rows[i]
+ buttons.forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.c)===i))
+ box.innerHTML='<small>CASE '+String(i).padStart(2,'0')+' · '+r.domain+'</small><h3>'+r.task+'</h3>'+r.runs.map((v,j)=>'<div><b>'+labels[j]+' · '+v.time+' s</b><br>'+(v.missed.length?'Missed · '+v.missed.join(', '):'All eleven checks passed')+'</div>').join('')
+}
+buttons.forEach(b=>b.onclick=()=>chooseCase(Number(b.dataset.c)))
+chooseCase(9)
+})()
+</script>
+
 <section id="transplants" class="screen">
 <small>16 DEC 2026 &nbsp; / &nbsp; ORGAN TRANSPLANTS &nbsp; / &nbsp; 96 ATTEMPTS</small>
 <div class="lead24"><div><h2>Two new organs.<br>Two more tasks completed.</h2>

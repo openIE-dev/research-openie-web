@@ -11,7 +11,7 @@ const {chromium}=require('playwright-core'), assert=require('node:assert/strict'
  await p.evaluate(()=>document.fonts.ready)
  assert.match(await p.innerText('#name'),/Frontier API 2/)
  await p.screenshot({path:'../body-live-'+width+'.png'})
- for(let i=0;i<4;i++){
+ for(let i=0;i<5;i++){
  await p.locator('#teams button').nth(i).click()
  await p.click('#replay')
  await p.waitForFunction(()=>document.querySelector('#status').textContent.startsWith('Recorded example'))
@@ -19,7 +19,9 @@ const {chromium}=require('playwright-core'), assert=require('node:assert/strict'
  await p.waitForFunction(()=>document.querySelector('#voice').duration>0&&document.querySelector('#badge').naturalWidth>0)
  assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1))
  }
- assert.match(await p.innerText('#name'),/Hybrid S\+V/)
+ assert.match(await p.innerText('#name'),/Frontier Select/)
+ assert.match(await p.innerText('#trace'),/Qwen3-14B → gpt-5.5/)
+ assert.match(await p.innerText('#trace'),/Qwen3-VL-8B-Instruct → gpt-5.5/)
  assert.match(await p.innerText('#trace'),/claude-opus-5-5/)
  assert.match(await p.innerText('#trace'),/cedar/)
  await p.click('#shuffle')

@@ -182,5 +182,51 @@
       "Qwen/Qwen3-14B",
       "gpt-5.5"
     ]
+  },
+  "frontier2Self": {
+    "Vision": [
+      "gpt-5.4-mini",
+      "claude-opus-5-5"
+    ],
+    "Audio": [
+      "gpt-4o-transcribe",
+      "gpt-5.4-mini"
+    ],
+    "Voice": [
+      "gpt-5.4-mini",
+      "openai/gpt-realtime-2.1#cedar"
+    ],
+    "Reasoning": [
+      "gpt-5.4",
+      "claude-opus-5-5"
+    ],
+    "Computer use": [
+      "claude-opus-5-5",
+      "gpt-5.4"
+    ],
+    "Generative creation": [
+      "claude-sonnet-5-5",
+      "gemini-3.1-flash-image"
+    ],
+    "Science": [
+      "gpt-5.4",
+      "claude-opus-5-5"
+    ],
+    "Memory": [
+      "text-embedding-3-small",
+      "gpt-5.4-mini"
+    ],
+    "Verification": [
+      "Qwen/Qwen3-VL-8B-Instruct",
+      "gpt-5.5"
+    ],
+    "Recovery": [
+      "gpt-5.4",
+      "claude-opus-5-5"
+    ],
+    "Resource control": [
+      "Qwen/Qwen3-14B",
+      "gpt-5.5"
+    ]
   }
 }

@@ -15,3 +15,7 @@ The December roster replaced two unavailable speech models with two voice config
 ## Double transplant
 
 The revision 6 service adds hybridBoth (Hybrid S+V). Its Science and Voice pairs are those of frontier2. The remaining nine match hybrid1. The chart demo is a separate workload from the matched speech study. The recorded hybridBoth demo is a real run using cue 6 and bars [5,7,6,10]. The live check exercises the fourth lineup. All four recorded examples are checked on both screen sizes. The 96-attempt study archive is public/ai-constellation/transplants-dec26.zip.
+
+## Frontier Select
+
+Revision 7 adds frontier2Self. It retains nine pairs from frontier2, and uses hybrid1 for Verification and Resource control. The fifth live selector is an experimental cross-league configuration. Its recorded example uses cue 6 and bars [5,7,6,10]. Production verification exercises this fifth body on fresh bars. The matched selection evidence is in public/ai-constellation/selection-dec26.zip.

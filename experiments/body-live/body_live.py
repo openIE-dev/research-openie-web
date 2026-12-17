@@ -55,7 +55,7 @@ def web():
   if 0<=n<len(cues):return FileResponse(root/f'cue{n}.wav',media_type='audio/wav')
   return JSONResponse({},404)
  @api.get('/status')
- def status():return {'ready':True,'revision':6,'stacks':list(teams)}
+ def status():return {'ready':True,'revision':7,'stacks':list(teams)}
  @api.post('/run')
  async def run(request:Request):
   def fail(msg,status=400):return JSONResponse({'error':msg},status)
