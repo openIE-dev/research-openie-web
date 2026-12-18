@@ -1,0 +1,76 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import data from '../../data/constellations.json';
+const tracks = data.tracks;
+---
+<Layout
+  title="Constellations"
+  description="Constellations map a whole field onto one shared map, so you can compare parts fairly, see what is missing, and find where specialized designs beat one-size-fits-all systems."
+>
+  <section class="relative py-16 md:py-24 overflow-hidden border-b border-brand-border/60">
+    <div class="relative z-10 w-full max-w-6xl mx-auto px-6 md:px-12">
+      <p class="section-label mb-4">OpenIE Research &middot; {tracks.length} constellation tracks</p>
+      <h1 class="font-display text-3xl sm:text-5xl md:text-6xl font-bold tracking-[-0.03em] leading-[1.08] text-brand-white max-w-5xl">
+        Constellations: <span class="text-brand-amber">one shared map for a whole field.</span>
+      </h1>
+      <p class="mt-7 font-body text-base sm:text-lg md:text-xl text-brand-light leading-[1.8] max-w-4xl">
+        A constellation maps an entire discipline onto a shared coordinate system, the way a star chart puts every star on one sky. Once everything sits on the same map, you can compare parts on fair terms, see clearly what is missing, and find where specialized designs beat one giant, one-size-fits-all system.
+      </p>
+      <p class="mt-4 font-body text-base text-brand-slate leading-[1.8] max-w-4xl">
+        Today there are {tracks.length} tracks: languages, hardware, and AI. Each card below explains, in plain words, what that track maps and what you can explore there.
+      </p>
+    </div>
+  </section>
+
+  <section aria-labelledby="tracks-heading" class="py-14 md:py-20 px-6 md:px-12 max-w-6xl mx-auto">
+    <h2 id="tracks-heading" class="font-display text-2xl sm:text-4xl font-bold text-brand-white tracking-tight mb-10">Choose a constellation</h2>
+    <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+      {tracks.map((t) => (
+        <article class="flex flex-col rounded-2xl border border-brand-border/60 bg-white/[0.02] overflow-hidden hover:border-brand-cyan/50 transition-colors">
+          <a href={t.href} class="block no-underline" aria-label={`Open the ${t.title}`}>
+            <img src={t.image} alt={t.alt} width="600" height="340" loading="lazy" class="w-full h-auto block" />
+          </a>
+          <div class="p-6 flex flex-col gap-4 flex-1">
+            <h3 class="font-display text-2xl font-bold text-brand-white m-0">
+              <a href={t.href} class="text-brand-white no-underline hover:text-brand-cyan">{t.title}</a>
+            </h3>
+            <p class="font-body text-sm text-brand-light leading-[1.75] m-0">{t.summary}</p>
+            <p class="font-body text-sm text-brand-slate leading-[1.7] m-0"><strong class="text-brand-white">What it maps:</strong> {t.maps}</p>
+            <div>
+              <p class="font-mono text-[11px] uppercase tracking-[0.15em] text-brand-amber font-bold mb-2">What you can explore</p>
+              <ul class="list-disc pl-5 space-y-1 font-body text-sm text-brand-slate m-0">
+                {t.explore.map((e) => <li>{e}</li>)}
+              </ul>
+            </div>
+            <div class="mt-auto pt-3 flex flex-wrap gap-x-4 gap-y-2 font-body text-sm">
+              {t.links.map((l, i) => (
+                <a href={l.href} class={i === 0 ? "inline-flex items-center min-h-[40px] px-4 rounded-full bg-brand-amber text-[#090b10] font-semibold no-underline" : "text-brand-cyan underline inline-flex items-center min-h-[40px]"}>{l.label}{i === 0 ? ' →' : ''}</a>
+              ))}
+            </div>
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section class="py-14 md:py-20 px-6 md:px-12 border-t border-brand-border/60 bg-white/[0.015]">
+    <div class="max-w-6xl mx-auto">
+      <p class="section-label mb-3">Why a shared map helps</p>
+      <h2 class="font-display text-2xl sm:text-3xl font-bold text-brand-white mb-8">Three things every constellation does</h2>
+      <div class="grid gap-8 md:grid-cols-3">
+        <div class="pt-5 border-t-2 border-brand-indigo">
+          <h3 class="font-display text-lg font-bold text-brand-white mb-2">Fair comparisons</h3>
+          <p class="font-body text-sm text-brand-slate leading-[1.75] m-0">Parts are compared on the same map and the same terms, instead of ranking whole systems that do different jobs.</p>
+        </div>
+        <div class="pt-5 border-t-2 border-brand-amber">
+          <h3 class="font-display text-lg font-bold text-brand-white mb-2">Visible gaps</h3>
+          <p class="font-body text-sm text-brand-slate leading-[1.75] m-0">Empty spots on the map show what nobody has built yet, so the next useful work is easy to see.</p>
+        </div>
+        <div class="pt-5 border-t-2 border-brand-cyan">
+          <h3 class="font-display text-lg font-bold text-brand-white mb-2">Specialists vs. monoliths</h3>
+          <p class="font-body text-sm text-brand-slate leading-[1.75] m-0">The map shows where smaller specialized parts working together can beat one giant system.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>

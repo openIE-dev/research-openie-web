@@ -13,7 +13,23 @@ board_metered: false
 
 *A first-principles multi-resolution anatomical grammar for agentic intelligent living systems — and why AI research requires contract-by-contract bracketing instead of brain-in-a-jar leaderboards.*
 
-[Explore the Multi-Resolution Anatomy & Contract Brackets](/ai-constellation/) · [About this Research](/about/ai-has-a-body/) · [Anatomical Grammar Schema](/data/ai-has-a-body/anatomical-grammar.schema.json) · [Phase 2 Contract Brackets Dataset](/data/ai-has-a-body/phase2-contract-brackets.json)
+[Explore the AI Constellation body map](/ai-constellation/) · [Plain-English overview](/about/ai-has-a-body/) · [Living Lab pictures](/living/ai-has-a-body/) · [All Constellations](/constellations/) · [Anatomical Grammar Schema](/data/ai-has-a-body/anatomical-grammar.schema.json) · [Phase 2 Contract Brackets Dataset](/data/ai-has-a-body/phase2-contract-brackets.json)
+
+---
+
+## In Plain Language
+
+Right now, AI research compares giant models head-to-head like brains in a jar, without ever agreeing on what kind of body they are supposed to run. Living things (humans, fish, plants, octopuses) don't work as one giant undifferentiated brain; they split into thousands of specialized parts across many scales, each handling a clear job at its own speed. Once you define that shared reference body, you can finally see which parts AI already covers, which huge parts nobody is building yet, and how smaller specialized parts working together can beat one giant model.
+
+A few terms used below, in everyday words:
+
+- **Why bodies split into specialized parts** (*recursive bifurcation at a Pareto frontier*): one part can't be ultra-sharp and wide-angle, or ultra-fast and deeply reflective, at the same time, so biology splits the job into two specialists with a clean handoff between them.
+- **Zooming in like a map** (*multi-resolution anatomical hierarchy*): from the whole organism down to organs, tissue circuits, and single sensors. This is why real bodies have thousands of specialized parts instead of a handful of vague boxes.
+- **A clear job description and handoff** (*boundary contract and seam*): what goes in, what comes out, how fast it must respond, and how it keeps local failures from crashing the whole body.
+- **What's missing in AI today** (*negative space*): real jobs on the body map that no current AI system actually does yet.
+- **Part-by-part head-to-head testing** (*contract bracketing*, in the [AI Constellation](/ai-constellation/)): testing smaller specialist parts against giant all-in-one models on one exact job, instead of vague whole-model leaderboards.
+
+New here? Start with the [plain-English overview](/about/ai-has-a-body/), the [Living Lab pictures](/living/ai-has-a-body/), or [all Constellations](/constellations/).
 
 ---
 
@@ -29,6 +45,8 @@ In Phase 2, we apply ten falsifiable contract-matching rules (R1–R10) to real 
 
 ## 1. Why AI Research Needs a Prototypical Body — Not Another Bucket List
 
+**In plain language:** before you can say which design is better, you need to agree on what the whole thing is made of. AI has never agreed on the body its models are supposed to run, so comparing whole models tells us little about what is missing.
+
 Every mature physical engineering discipline converges on a reference anatomy before it argues about performance. Automotive engineering does not benchmark a bare engine block against a suspension strut and call the result a "vehicle leaderboard"; comparative physiology does not compress the tens of thousands of specialized structures in a vertebrate body into a flat handful of categories.
 
 AI research currently operates in the opposite regime:
@@ -41,7 +59,11 @@ AI research currently operates in the opposite regime:
 
 ## 2. Phase 1: First-Principles Derivation of the Generative Anatomical Grammar
 
+**In plain language:** instead of choosing a list of organs, we start from the basic physical facts every living agent faces, and let the body's structure follow from them.
+
 ### 2.1 Six First Principles of Agentic Intelligent Living Systems (P1–P6)
+
+**In plain language:** six basic facts apply to any living agent: it must keep itself separate from its surroundings, stay in a two-way loop with the world, work with limited speed and space, cope with fast and slow changes at once, survive wear and damage, and adapt to its surroundings.
 
 The anatomical grammar is derived from six physical principles that hold for any living agentic system:
 
@@ -54,6 +76,8 @@ The anatomical grammar is derived from six physical principles that hold for any
 
 ### 2.2 The Recursive Bifurcation Operator
 
+**In plain language:** when one part is asked to do two things that pull against each other, it works better as two specialists with a clean handoff. Each specialist then meets smaller trade-offs of its own and splits again.
+
 Whenever a single undifferentiated structure must satisfy conflicting physical objectives — such as high spatial resolution versus wide coverage and low latency (T3), surface exchange versus volumetric demand (T2), protection versus selective exchange (T5), rigidity versus compliance (T4), plasticity versus stability (T6), propagation speed versus spatial extent (T1), or local autonomy versus global consistency (T7) — it hits a physical **Pareto frontier**.
 
 The **recursive bifurcation operator** splits a structure into specialized child structures joined by an explicit **interface seam** whenever the specialization gain outweighs the cost of maintaining the seam. Because each child encounters new lower-level trade-offs at finer spatial scale $L$ and tighter temporal scale $\tau$, the operator applies recursively across depths $d_0, d_1, \dots, d_5$ and beyond.
@@ -62,6 +86,8 @@ The **recursive bifurcation operator** splits a structure into specialized child
 *Figure 1: The Recursive Bifurcation Operator. Conflicting physical objectives (T1–T7) force undifferentiated structures to split into specialized sub-structures joined by explicit low-bandwidth interface seams. Applying the operator recursively generates thousands of specialized structures without fixing an arbitrary top-level bucket count.*
 
 ### 2.3 Scale-Invariant Organ Criteria (C1–C5)
+
+**In plain language:** at any zoom level, a part counts as a real part only if it has a clear job description, is needed (removing it breaks something the rest can't make up for), talks to the rest through a narrow handoff, keeps its failures local, and fits cleanly into the larger part that contains it.
 
 A region at *any* resolution depth $d$ qualifies as an organ or subsystem only if it satisfies five falsifiable criteria:
 
@@ -75,12 +101,16 @@ A region at *any* resolution depth $d$ qualifies as an organ or subsystem only i
 
 ## 3. Multi-Resolution Anatomy and Comparative Divergence
 
+**In plain language:** the body map works like a zoomable map. Every part has a place by how deep you zoom, how fast it works, and what shape it has.
+
 Rather than a flat table, the grammar indexes every structure by three physical coordinates: **Scale Depth ($d$)**, **Timescale Band ($\tau$)**, and **Spatial Topology** (localized encapsulated, branching vascular, distributed field-like, boundary epithelial, segmental modular, reticulate network, or plastic variable).
 
 ![Multi-Resolution Hierarchical Anatomy across Depth, Timescale, and Topology](/figures/ai-has-a-body/fig2-multiresolution-coordinate-system.svg)
 *Figure 2: Multi-Resolution Hierarchical Anatomy. Worked branches from organism closure ($d_0$) through distributed architectures ($d_1$), macro-structures ($d_2$), functional zones ($d_3$), tissue microcircuits ($d_4$), and elementary primitives ($d_5$) span microseconds to seasonal/lifespan timescales.*
 
 ### Comparative Anatomy Without Forced Checklists
+
+**In plain language:** humans, fish, plants, octopuses, and slime molds solve the same basic physical problems in different ways, so we compare them by those problems rather than forcing them onto one checklist.
 
 Real comparative anatomy separates **universal physical closures**, **convergent analogues** across media, and **lineage-specific elaborations**:
 
@@ -97,9 +127,13 @@ Real comparative anatomy separates **universal physical closures**, **convergent
 
 ## 4. Phase 2: Falsifiable Contract-Matching and Measurable Negative Space
 
+**In plain language:** we check real kinds of AI systems against each part's job description. A system counts only if it actually does the job; otherwise it stays unplaced, and empty jobs show what's missing in AI today.
+
 Phase 2 evaluates existing classes of AI systems strictly against the ten contract-matching rules in Section 6 of the derivation (**R1–R10**): match by physical/informational contract rather than name (R1), timescale compatibility (R2), bandwidth/precision (R3), closed-loop participation (R4), seam compatibility (R5), non-substitutability (R6), resolution specificity (R7), **no forced placement (R8)**, multiple placement allowed (R9), and lineage neutrality (R10).
 
 ### Summary of Phase 2 Contract Evaluations
+
+**In plain language:** the table shows, for each kind of AI system, which job on the body map it really does, and which jobs it does not.
 
 | AI System Class | Target Node & Depth | Verdict | Rules Passed / Failed | Key Anatomical Finding |
 |---|---|---|---|---|
@@ -114,6 +148,8 @@ Phase 2 evaluates existing classes of AI systems strictly against the ten contra
 
 ### Measurable Negative Space (Open Contracts)
 
+**In plain language:** these are real jobs on the body map that none of the AI systems we checked actually do yet.
+
 Because placement cannot be forced (R8) and matches are resolution-specific (R7), unoccupied nodes become objective engineering targets rather than artifacts of bucket naming. Six high-leverage open contracts currently have **zero qualifying mainstream AI realizations**:
 
 1. **Active Saccadic Orienting & Corollary-Discharge Reafference (`d2_saccadic_orienting_reafference`)** — motor-to-sensor timing-locked self-motion cancellation.
@@ -126,6 +162,8 @@ Because placement cannot be forced (R8) and matches are resolution-specific (R7)
 ---
 
 ## 5. Replacing Whole-Body Model Leagues with Contract Brackets
+
+**In plain language:** instead of ranking whole models against each other, pick one exact job and test smaller specialist parts against giant all-in-one models on that job. These tests are written and ready to run; no scores have been measured yet.
 
 Comparing monolithic models end-to-end asks the wrong question. In the rebuilt [AI Constellation](/ai-constellation/) harness, every benchmark is a **seam-isolated contract bracket** (`CB-01` through `CB-05`): fix one node's boundary contract $(d, \tau, \text{topology}, \text{seam})$, specify exact measurable physical metrics and falsification thresholds, and test whether compact specialized organ assemblies outperform monolithic baselines on that exact contract.
 

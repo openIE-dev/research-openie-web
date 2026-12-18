@@ -2,8 +2,8 @@
 import Layout from '../../layouts/Layout.astro';
 ---
 <Layout
-  title="AI Has A Body · Multi-Resolution Living Lab"
-  description="Interactive anatomical grammar, comparative divergence plates, and Section 6 seam-isolated contract brackets for agentic intelligent living systems."
+  title="AI Has A Body · Living Lab"
+  description="Four pictures that explain AI Has A Body in plain language: why bodies split into specialized parts, how to zoom through a body like a map, how living things differ, and how to test AI part by part."
 >
   <article class="mx-auto max-w-5xl px-6 py-16 space-y-10 text-brand-light">
     <header class="space-y-4">
@@ -11,55 +11,71 @@ import Layout from '../../layouts/Layout.astro';
         <a href="/papers/ai-has-a-body/" class="hover:underline">&larr; AI Has A Body</a> / Living Lab
       </div>
       <h1 class="text-3xl md:text-5xl font-bold text-brand-white">
-        Multi-Resolution Anatomy &amp; Contract-Bracketing Lab
+        Living Lab: AI Has A Body in four pictures
       </h1>
       <p class="text-lg text-brand-light max-w-3xl">
-        Explore the first-principles recursive bifurcation grammar (P1&ndash;P6, T1&ndash;T7), inspect comparative anatomy across human, fish, plant, cephalopod, and <em>Physarum</em> lineages, and open the rebuilt AI Constellation harness to examine formal Section 6 boundary contracts and measurable negative space.
+        Right now, AI research compares giant models head-to-head like brains in a jar, without ever agreeing on what kind of body they are supposed to run. Living things (humans, fish, plants, octopuses) don&rsquo;t work as one giant undifferentiated brain; they split into thousands of specialized parts across many scales, each handling a clear job at its own speed. Once you define that shared reference body, you can finally see which parts AI already covers, which huge parts nobody is building yet, and how smaller specialized parts working together can beat one giant model.
+      </p>
+      <p class="text-base text-brand-slate max-w-3xl">
+        This lab walks through that idea with four pictures. Start at the top and scroll down; each caption explains the picture in everyday words.
       </p>
       <div class="flex flex-wrap gap-3 pt-2">
         <a href="/ai-constellation/" class="px-4 py-2 rounded-lg bg-brand-cyan text-slate-950 font-semibold no-underline">
-          Open AI Constellation Harness &rarr;
+          Explore the AI Constellation &rarr;
         </a>
         <a href="/papers/ai-has-a-body/" class="px-4 py-2 rounded-lg border border-brand-cyan/40 text-brand-cyan no-underline">
-          Read Monograph
+          Read the paper
         </a>
-        <a href="/data/ai-has-a-body/anatomical-grammar.schema.json" class="px-4 py-2 rounded-lg border border-slate-700 text-brand-light no-underline">
-          JSON Schema
+        <a href="/about/ai-has-a-body/" class="px-4 py-2 rounded-lg border border-brand-cyan/40 text-brand-cyan no-underline">
+          Plain-English overview
         </a>
-        <a href="/data/ai-has-a-body/phase2-contract-brackets.json" class="px-4 py-2 rounded-lg border border-slate-700 text-brand-light no-underline">
-          Contract Brackets JSON
+        <a href="/constellations/" class="px-4 py-2 rounded-lg border border-slate-700 text-brand-light no-underline">
+          All Constellations
+        </a>
+        <a href="/pdfs/ai-has-a-body.pdf" class="px-4 py-2 rounded-lg border border-slate-700 text-brand-light no-underline">
+          Paper PDF
         </a>
       </div>
     </header>
 
     <section class="grid gap-8">
       <figure class="rounded-xl border border-slate-800 bg-slate-950/70 p-4 space-y-3">
-        <img src="/figures/ai-has-a-body/fig1-recursive-bifurcation.svg" alt="Figure 1: Recursive Bifurcation Operator" class="w-full h-auto rounded-lg" />
+        <a href="/figures/ai-has-a-body/fig1-recursive-bifurcation.svg"><img src="/figures/ai-has-a-body/fig1-recursive-bifurcation.svg" alt="Figure 1: Why bodies split into specialized parts" class="w-full h-auto rounded-lg" /></a>
         <figcaption class="text-sm text-brand-light">
-          <strong class="text-brand-white">Figure 1 · Recursive Bifurcation Operator:</strong> How conflicting physical demands across Pareto frontiers (T1&ndash;T7) force undifferentiated structures to split across explicit interface seams into multi-resolution hierarchies.
+          <strong class="text-brand-white">Picture 1 &middot; Why bodies split into specialized parts.</strong> One part can&rsquo;t be ultra-sharp and wide-angle, or ultra-fast and deeply reflective, at the same time. So it splits into two specialists with a clean handoff between them. Repeating that split builds thousands of parts. <span class="text-brand-slate">(Recursive bifurcation across physical trade-offs, T1&ndash;T7.)</span>
         </figcaption>
       </figure>
 
       <figure class="rounded-xl border border-slate-800 bg-slate-950/70 p-4 space-y-3">
-        <img src="/figures/ai-has-a-body/fig2-multiresolution-coordinate-system.svg" alt="Figure 2: Multi-Resolution Anatomical Coordinate System" class="w-full h-auto rounded-lg" />
+        <a href="/figures/ai-has-a-body/fig2-multiresolution-coordinate-system.svg"><img src="/figures/ai-has-a-body/fig2-multiresolution-coordinate-system.svg" alt="Figure 2: Zooming in like a map" class="w-full h-auto rounded-lg" /></a>
         <figcaption class="text-sm text-brand-light">
-          <strong class="text-brand-white">Figure 2 · Multi-Resolution Coordinate System:</strong> Scale depth (d0&ndash;d5+), timescale band (&tau;), and spatial topology replace arbitrary flat organ lists.
+          <strong class="text-brand-white">Picture 2 &middot; Zooming in like a map.</strong> From the whole organism down to organs, tissue circuits, and single sensors, with each part working at its own speed. This is why real bodies have thousands of specialized parts instead of a handful of vague boxes. <span class="text-brand-slate">(Scale depth d0&ndash;d5, timescale &tau;, and spatial topology.)</span>
         </figcaption>
       </figure>
 
       <figure class="rounded-xl border border-slate-800 bg-slate-950/70 p-4 space-y-3">
-        <img src="/figures/ai-has-a-body/fig3-comparative-divergence-atlas.svg" alt="Figure 3: Comparative Anatomy as Homology and Divergence" class="w-full h-auto rounded-lg" />
+        <a href="/figures/ai-has-a-body/fig3-comparative-divergence-atlas.svg"><img src="/figures/ai-has-a-body/fig3-comparative-divergence-atlas.svg" alt="Figure 3: How humans, fish, plants, octopuses, and slime molds compare" class="w-full h-auto rounded-lg" /></a>
         <figcaption class="text-sm text-brand-light">
-          <strong class="text-brand-white">Figure 3 · Comparative Divergence Atlas:</strong> Human, fish, plant, cephalopod, and <em>Physarum</em> lineages mapped by universal closures, convergent analogues, and phylogenetic divergence.
+          <strong class="text-brand-white">Picture 3 &middot; Many kinds of bodies, same basic problems.</strong> Humans, fish, plants, octopuses, and slime molds all have to stay intact, sense, move or grow, share resources, and repair damage. They solve these problems in different ways, so we compare them by the problems they solve instead of forcing them onto one checklist.
         </figcaption>
       </figure>
 
       <figure class="rounded-xl border border-slate-800 bg-slate-950/70 p-4 space-y-3">
-        <img src="/figures/ai-has-a-body/fig4-contract-bracketing-vs-leagues.svg" alt="Figure 4: Contract-by-Contract Bracketing vs Brain-in-a-Jar Leagues" class="w-full h-auto rounded-lg" />
+        <a href="/ai-constellation/"><img src="/figures/ai-has-a-body/fig4-contract-bracketing-vs-leagues.svg" alt="Figure 4: Part-by-part testing versus whole-model leaderboards" class="w-full h-auto rounded-lg" /></a>
         <figcaption class="text-sm text-brand-light">
-          <strong class="text-brand-white">Figure 4 · Contract-by-Contract Bracketing vs. Model Leagues:</strong> Falsifiable Section 6 boundary contracts expose real negative space and isolate seam-level performance.
+          <strong class="text-brand-white">Picture 4 &middot; Part-by-part head-to-head testing.</strong> Instead of ranking whole models against each other, test smaller specialist parts against giant all-in-one models on one exact job. Click the picture to open the <a href="/ai-constellation/" class="text-brand-cyan underline">AI Constellation</a>. The tests are written and ready to run; no scores have been measured yet.
         </figcaption>
       </figure>
+    </section>
+
+    <section class="space-y-3">
+      <h2 class="text-2xl font-bold text-brand-white">Data behind the pictures</h2>
+      <ul class="list-disc pl-6 space-y-2">
+        <li><a class="text-brand-cyan underline" href="/data/ai-has-a-body/anatomical-tree.json">Body map data (JSON)</a></li>
+        <li><a class="text-brand-cyan underline" href="/data/ai-has-a-body/phase2-contract-brackets.json">Part-by-part brackets and missing-parts data (JSON)</a></li>
+        <li><a class="text-brand-cyan underline" href="/data/ai-has-a-body/anatomical-grammar.schema.json">Anatomy format definition (JSON Schema)</a></li>
+        <li><a class="text-brand-cyan underline" href="/data/ai-has-a-body/prototypical-body-derivation.md">Full first-principles derivation (Markdown)</a></li>
+      </ul>
     </section>
   </article>
 </Layout>

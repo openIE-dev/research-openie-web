@@ -1,0 +1,60 @@
+{
+  "tracks": [
+    {
+      "id": "language-constellation",
+      "title": "Language Constellation",
+      "href": "/language-constellation/",
+      "legacy": "/constellation/",
+      "image": "/figures/constellations/language-constellation.svg",
+      "alt": "Many scattered stars joined by faint lines to one glowing elliptical orbit",
+      "summary": "Thousands of programming languages look like separate worlds. This map places them on one shared sky and shows the small set of common ideas underneath, the way Kepler found one orbit behind thousands of recorded star positions.",
+      "maps": "Programming languages and the shared primitives they have in common.",
+      "explore": [
+        "An interactive star map of catalogued programming languages",
+        "A plain-English story of how many languages narrow to a few shared ideas",
+        "Downloadable data behind the map"
+      ],
+      "links": [
+        { "label": "Open the Language Constellation", "href": "/language-constellation/" },
+        { "label": "Map data (JSON)", "href": "/constellation/data.json" }
+      ]
+    },
+    {
+      "id": "hardware-constellation",
+      "title": "Hardware Constellation",
+      "href": "/hardware-constellation/",
+      "image": "/figures/constellations/hardware-constellation.svg",
+      "alt": "An hourglass with many dots in the upper half narrowing to one bright waist and fanning out into chips below",
+      "summary": "Different chips compute in different ways. This map shows how one shared core can run across many processor types and accelerator families, matching each kind of math to the hardware that does it best.",
+      "maps": "Processor instruction sets, accelerator families, and number formats.",
+      "explore": [
+        "An orbital chart of processor architectures and accelerator families",
+        "Where small lookup-table designs beat floating-point math, and where they do not",
+        "Links to Liquid Silicon and the companion papers"
+      ],
+      "links": [
+        { "label": "Open the Hardware Constellation", "href": "/hardware-constellation/" },
+        { "label": "Liquid Silicon", "href": "/liquid-silicon/" }
+      ]
+    },
+    {
+      "id": "ai-constellation",
+      "title": "AI Constellation",
+      "href": "/ai-constellation/",
+      "image": "/figures/constellations/ai-constellation.svg",
+      "alt": "A branching body map that splits from one whole organism into organs, smaller parts, and single sensors",
+      "summary": "AI models are usually compared like brains in a jar. This map places AI on a shared reference body, built from specialized parts at many scales, so you can see which parts AI already covers, which parts nobody is building yet, and test smaller specialist parts against giant models one job at a time.",
+      "maps": "A reference body for intelligent agents, and where today's AI systems fit on it.",
+      "explore": [
+        "A body map you can zoom from the whole organism down to single sensors",
+        "The parts of a body that current AI does not yet cover",
+        "Part-by-part test plans, written and ready to run (no scores measured yet)"
+      ],
+      "links": [
+        { "label": "Open the AI Constellation", "href": "/ai-constellation/" },
+        { "label": "AI Has A Body paper", "href": "/papers/ai-has-a-body/" },
+        { "label": "Plain-English overview", "href": "/about/ai-has-a-body/" }
+      ]
+    }
+  ]
+}
