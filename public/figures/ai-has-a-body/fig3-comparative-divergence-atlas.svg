@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1430" width="1800" height="1430" role="img" aria-labelledby="ttl dsc"><title id="ttl">Comparative Anatomy as Convergence and Phylogenetic Divergence</title><desc id="dsc">Human, fish, plant, cephalopod and Physarum compared across universal physical closures, with convergent analogues and lineage-specific elaborations, contrasted with the failure modes of a flat checklist.</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0.5 L 9 5 L 0 9.5 z" fill="#3a5278"/></marker><marker id="arrT" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0.5 L 9 5 L 0 9.5 z" fill="#00d4aa"/></marker><marker id="arrA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0.5 L 9 5 L 0 9.5 z" fill="#f59e0b"/></marker><marker id="arrM" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0.5 L 9 5 L 0 9.5 z" fill="#a3b3ce"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0.5 L 9 5 L 0 9.5 z" fill="#fb7185"/></marker><marker id="arrI" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0.5 L 9 5 L 0 9.5 z" fill="#818cf8"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0.5 L 9 5 L 0 9.5 z" fill="#ffc475"/></marker><marker id="arrF" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0.5 L 9 5 L 0 9.5 z" fill="#f0f5ff"/></marker><marker id="arrS" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0.5 L 9 5 L 0 9.5 z" fill="#7dd3fc"/></marker></defs><rect width="1800" height="1430" fill="#050d1e"/><text x="56.0" y="62.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="17" fill="#00d4aa" font-weight="700" letter-spacing="2.2">FIG. 3  ·  PHASE 1 DERIVATION  ·  SECTION 5</text>
+<text x="56.0" y="114.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="42" fill="#f0f5ff" font-weight="700">Comparative Anatomy as Convergence and Phylogenetic Divergence</text>
+<text x="56.0" y="150.0" font-family="Inter, system-ui, sans-serif" font-size="20" fill="#a3b3ce">Rows are physical closure problems derived from P1–P6, not organ slots. Cells are lineage realizations. Shared are the generating constraints and the operator; realizations differ.</text>
+<rect x="56.0" y="192.0" width="1688.0" height="480.0" rx="16" fill="#0a1836" stroke="#263957" stroke-width="1.2"/>
+<text x="76.0" y="220.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13" fill="#00d4aa" font-weight="700" letter-spacing="1.2">UNIVERSAL PHYSICAL CLOSURE</text>
+<text x="76.0" y="240.0" font-family="Inter, system-ui, sans-serif" font-size="13.5" fill="#a3b3ce">a problem every lineage resolves</text>
+<rect x="356.0" y="193.0" width="277.6" height="478.0" rx="0" fill="#101f3d" stroke="none" stroke-width="1" opacity="0.35"/>
+<line x1="356.0" y1="204.0" x2="356.0" y2="660.0" stroke="#263957" stroke-width="1" stroke-linecap="round"/>
+<text x="494.8" y="222.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="20" fill="#f0f5ff" font-weight="700" text-anchor="middle">Human</text>
+<text x="494.8" y="242.0" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#a3b3ce" text-anchor="middle">terrestrial vertebrate, bipedal</text>
+<line x1="633.6" y1="204.0" x2="633.6" y2="660.0" stroke="#263957" stroke-width="1" stroke-linecap="round"/>
+<text x="772.4" y="222.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="20" fill="#f0f5ff" font-weight="700" text-anchor="middle">Fish</text>
+<text x="772.4" y="242.0" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#a3b3ce" text-anchor="middle">aquatic vertebrate, buoyant</text>
+<rect x="911.2" y="193.0" width="277.6" height="478.0" rx="0" fill="#101f3d" stroke="none" stroke-width="1" opacity="0.35"/>
+<line x1="911.2" y1="204.0" x2="911.2" y2="660.0" stroke="#263957" stroke-width="1" stroke-linecap="round"/>
+<text x="1050.0" y="222.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="20" fill="#f0f5ff" font-weight="700" text-anchor="middle">Plant</text>
+<text x="1050.0" y="242.0" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#a3b3ce" text-anchor="middle">sessile autotroph, modular</text>
+<line x1="1188.8" y1="204.0" x2="1188.8" y2="660.0" stroke="#263957" stroke-width="1" stroke-linecap="round"/>
+<text x="1327.6" y="222.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="20" fill="#f0f5ff" font-weight="700" text-anchor="middle">Cephalopod</text>
+<text x="1327.6" y="242.0" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#a3b3ce" text-anchor="middle">soft-bodied mollusc (octopus)</text>
+<rect x="1466.4" y="193.0" width="277.6" height="478.0" rx="0" fill="#101f3d" stroke="none" stroke-width="1" opacity="0.35"/>
+<line x1="1466.4" y1="204.0" x2="1466.4" y2="660.0" stroke="#263957" stroke-width="1" stroke-linecap="round"/>
+<text x="1605.2" y="222.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="20" fill="#f0f5ff" font-weight="700" text-anchor="middle">Physarum</text>
+<text x="1605.2" y="242.0" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#a3b3ce" text-anchor="middle">acellular slime mould, network</text>
+<line x1="68.0" y1="256.0" x2="1732.0" y2="256.0" stroke="#263957" stroke-width="1" stroke-linecap="round"/>
+<text x="76.0" y="290.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="18" fill="#f0f5ff" font-weight="700">Boundary defence</text>
+<text x="76.0" y="314.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#a3b3ce">selective individuality</text>
+<text x="76.0" y="348.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5" fill="#ffc475" font-weight="700">P1</text>
+<text x="494.8" y="313.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#f0f5ff" text-anchor="middle">skin, mucosa, immune recognition</text>
+<text x="772.4" y="303.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#f0f5ff" text-anchor="middle">skin, scales, mucus, immune</text>
+<text x="772.4" y="323.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#f0f5ff" text-anchor="middle">recognition</text>
+<text x="1050.0" y="303.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#f0f5ff" text-anchor="middle">cuticle, cell walls, bark, chemical</text>
+<text x="1050.0" y="323.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#f0f5ff" text-anchor="middle">defence</text>
+<text x="1327.6" y="313.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#f0f5ff" text-anchor="middle">skin with active coloration, mucus</text>
+<text x="1605.2" y="303.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#f0f5ff" text-anchor="middle">plasmodial membrane, slime</text>
+<text x="1605.2" y="323.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#f0f5ff" text-anchor="middle">sheath</text>
+<line x1="68.0" y1="360.0" x2="1732.0" y2="360.0" stroke="#263957" stroke-width="1" stroke-linecap="round"/>
+<text x="76.0" y="394.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="18" fill="#f0f5ff" font-weight="700">Medium exchange</text>
+<text x="76.0" y="418.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#a3b3ce">gases and solutes across the boundary</text>
+<text x="76.0" y="452.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5" fill="#ffc475" font-weight="700">P1, P3 · T2, T5</text>
+<text x="494.8" y="417.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#f0f5ff" text-anchor="middle">alveolar lung</text>
+<text x="772.4" y="417.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#f0f5ff" text-anchor="middle">gill lamellae, countercurrent flow</text>
+<text x="1050.0" y="407.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#f0f5ff" text-anchor="middle">stomata and mesophyll air</text>
+<text x="1050.0" y="427.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#f0f5ff" text-anchor="middle">spaces; root uptake</text>
+<text x="1327.6" y="417.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#f0f5ff" text-anchor="middle">gills in mantle cavity</text>
+<text x="1605.2" y="407.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#f0f5ff" text-anchor="middle">diffusion across surface; network</text>
+<text x="1605.2" y="427.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#f0f5ff" text-anchor="middle">delivery</text>
+<line x1="68.0" y1="464.0" x2="1732.0" y2="464.0" stroke="#263957" stroke-width="1" stroke-linecap="round"/>
+<text x="76.0" y="498.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="18" fill="#f0f5ff" font-weight="700">Structural support</text>
+<text x="76.0" y="522.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#a3b3ce">integrity and shape change</text>
+<text x="76.0" y="556.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5" fill="#ffc475" font-weight="700">P3 · T4</text>
+<text x="494.8" y="511.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#f0f5ff" text-anchor="middle">bone–tendon levers, cartilage,</text>
+<text x="494.8" y="531.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#f0f5ff" text-anchor="middle">muscle</text>
+<text x="772.4" y="511.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#f0f5ff" text-anchor="middle">same vertebrate plan, adapted to</text>
+<text x="772.4" y="531.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#f0f5ff" text-anchor="middle">buoyancy and swimming</text>
+<text x="1050.0" y="521.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#f0f5ff" text-anchor="middle">cell walls, turgor, lignified wood</text>
+<text x="1327.6" y="521.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#f0f5ff" text-anchor="middle">muscular hydrostats</text>
+<text x="1605.2" y="521.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#f0f5ff" text-anchor="middle">contractile tubes</text>
+<line x1="68.0" y1="568.0" x2="1732.0" y2="568.0" stroke="#263957" stroke-width="1" stroke-linecap="round"/>
+<text x="76.0" y="602.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="18" fill="#f0f5ff" font-weight="700">Sensing and coordination</text>
+<text x="76.0" y="626.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#a3b3ce">obtain information; coordinate across</text>
+<text x="76.0" y="644.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#a3b3ce">space and time</text>
+<text x="76.0" y="660.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5" fill="#ffc475" font-weight="700">P2, P4 · T1, T7</text>
+<text x="494.8" y="615.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#f0f5ff" text-anchor="middle">specialized sense organs; central</text>
+<text x="494.8" y="635.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#f0f5ff" text-anchor="middle">and peripheral nervous system</text>
+<text x="772.4" y="615.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#f0f5ff" text-anchor="middle">plus lateral line and, in some</text>
+<text x="772.4" y="635.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#f0f5ff" text-anchor="middle">groups, electroreception</text>
+<text x="1050.0" y="595.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#f0f5ff" text-anchor="middle">photoreceptors,</text>
+<text x="1050.0" y="615.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#f0f5ff" text-anchor="middle">mechanosensitive channels,</text>
+<text x="1050.0" y="635.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#f0f5ff" text-anchor="middle">chemical sensing; distributed</text>
+<text x="1050.0" y="655.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#f0f5ff" text-anchor="middle">signalling, no nervous system</text>
+<text x="1327.6" y="605.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#f0f5ff" text-anchor="middle">eyes, sucker chemo-tactile</text>
+<text x="1327.6" y="625.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#f0f5ff" text-anchor="middle">receptors; central brain plus large</text>
+<text x="1327.6" y="645.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#f0f5ff" text-anchor="middle">peripheral nerve masses</text>
+<text x="1605.2" y="615.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#f0f5ff" text-anchor="middle">chemotaxis, phototaxis; coupled</text>
+<text x="1605.2" y="635.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#f0f5ff" text-anchor="middle">oscillations, no centre</text>
+<text x="1744.0" y="694.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#a3b3ce" text-anchor="end">A row does not assert homology between its cells; an unusual realization is informative, not a defect.   Plants and animals share a unicellular common ancestor, so organ-level similarities are convergent or physically necessary.</text>
+<rect x="56.0" y="716.0" width="549.3" height="470.0" rx="16" fill="#0a1836" stroke="#263957" stroke-width="1.2"/>
+<circle cx="91.0" cy="749.0" r="15" fill="#00d4aa" stroke="none" stroke-width="1"/>
+<text x="91.0" y="755.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="17" fill="#050d1e" font-weight="700" text-anchor="middle">A</text>
+<text x="116.0" y="756.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="22" fill="#f0f5ff" font-weight="700">Convergent analogues</text>
+<text x="76.0" y="790.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#a3b3ce">Independent solutions to the same trade-off across media. Similar</text>
+<text x="76.0" y="810.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#a3b3ce">problem, different geometry, materials and origin.</text>
+<text x="76.0" y="842.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#ffc475" font-weight="700">Gas exchange · T2, T5</text>
+<rect x="76.0" y="854.0" width="110.8" height="50.0" rx="8" fill="#101f3d" stroke="#00d4aa" stroke-width="1.2"/>
+<text x="131.4" y="875.0" font-family="Inter, system-ui, sans-serif" font-size="13.5" fill="#f0f5ff" font-weight="650" text-anchor="middle">alveolar lung</text>
+<text x="131.4" y="894.0" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#a3b3ce" text-anchor="middle">air</text>
+<line x1="189.8" y1="879.0" x2="205.8" y2="879.0" stroke="#3a5278" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 3"/>
+<rect x="208.8" y="854.0" width="110.8" height="50.0" rx="8" fill="#101f3d" stroke="#00d4aa" stroke-width="1.2"/>
+<text x="264.2" y="875.0" font-family="Inter, system-ui, sans-serif" font-size="13.5" fill="#f0f5ff" font-weight="650" text-anchor="middle">gill lamellae</text>
+<text x="264.2" y="894.0" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#a3b3ce" text-anchor="middle">water</text>
+<line x1="322.7" y1="879.0" x2="338.7" y2="879.0" stroke="#3a5278" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 3"/>
+<rect x="341.7" y="854.0" width="110.8" height="50.0" rx="8" fill="#101f3d" stroke="#00d4aa" stroke-width="1.2"/>
+<text x="397.1" y="875.0" font-family="Inter, system-ui, sans-serif" font-size="13.5" fill="#f0f5ff" font-weight="650" text-anchor="middle">cephalopod gills</text>
+<text x="397.1" y="894.0" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#a3b3ce" text-anchor="middle">water</text>
+<line x1="455.5" y1="879.0" x2="471.5" y2="879.0" stroke="#3a5278" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 3"/>
+<rect x="474.5" y="854.0" width="110.8" height="50.0" rx="8" fill="#101f3d" stroke="#00d4aa" stroke-width="1.2"/>
+<text x="529.9" y="875.0" font-family="Inter, system-ui, sans-serif" font-size="13.5" fill="#f0f5ff" font-weight="650" text-anchor="middle">stomata + air spaces</text>
+<text x="529.9" y="894.0" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#a3b3ce" text-anchor="middle">pores</text>
+<text x="76.0" y="926.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#ffc475" font-weight="700">Mechanical support · T4</text>
+<rect x="76.0" y="938.0" width="155.1" height="50.0" rx="8" fill="#101f3d" stroke="#00d4aa" stroke-width="1.2"/>
+<text x="153.6" y="959.0" font-family="Inter, system-ui, sans-serif" font-size="13.5" fill="#f0f5ff" font-weight="650" text-anchor="middle">bone–tendon levers</text>
+<text x="153.6" y="978.0" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#a3b3ce" text-anchor="middle">mineral</text>
+<line x1="234.1" y1="963.0" x2="250.1" y2="963.0" stroke="#3a5278" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 3"/>
+<rect x="253.1" y="938.0" width="155.1" height="50.0" rx="8" fill="#101f3d" stroke="#00d4aa" stroke-width="1.2"/>
+<text x="330.7" y="959.0" font-family="Inter, system-ui, sans-serif" font-size="13.5" fill="#f0f5ff" font-weight="650" text-anchor="middle">muscular hydrostat</text>
+<text x="330.7" y="978.0" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#a3b3ce" text-anchor="middle">pressure</text>
+<line x1="411.2" y1="963.0" x2="427.2" y2="963.0" stroke="#3a5278" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 3"/>
+<rect x="430.2" y="938.0" width="155.1" height="50.0" rx="8" fill="#101f3d" stroke="#00d4aa" stroke-width="1.2"/>
+<text x="507.8" y="959.0" font-family="Inter, system-ui, sans-serif" font-size="13.5" fill="#f0f5ff" font-weight="650" text-anchor="middle">cell-wall turgor, wood</text>
+<text x="507.8" y="978.0" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#a3b3ce" text-anchor="middle">cellulose</text>
+<text x="76.0" y="1010.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#ffc475" font-weight="700">Image-forming eye · T3</text>
+<rect x="76.0" y="1022.0" width="243.7" height="50.0" rx="8" fill="#101f3d" stroke="#00d4aa" stroke-width="1.2"/>
+<text x="197.8" y="1043.0" font-family="Inter, system-ui, sans-serif" font-size="13.5" fill="#f0f5ff" font-weight="650" text-anchor="middle">vertebrate camera eye</text>
+<text x="197.8" y="1062.0" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#a3b3ce" text-anchor="middle">receptors face away</text>
+<line x1="322.7" y1="1047.0" x2="338.7" y2="1047.0" stroke="#3a5278" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 3"/>
+<rect x="341.7" y="1022.0" width="243.7" height="50.0" rx="8" fill="#101f3d" stroke="#00d4aa" stroke-width="1.2"/>
+<text x="463.5" y="1043.0" font-family="Inter, system-ui, sans-serif" font-size="13.5" fill="#f0f5ff" font-weight="650" text-anchor="middle">cephalopod camera eye</text>
+<text x="463.5" y="1062.0" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#a3b3ce" text-anchor="middle">receptors face light</text>
+<text x="76.0" y="1094.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#ffc475" font-weight="700">Transport networks · T2</text>
+<rect x="76.0" y="1106.0" width="155.1" height="50.0" rx="8" fill="#101f3d" stroke="#00d4aa" stroke-width="1.2"/>
+<text x="153.6" y="1127.0" font-family="Inter, system-ui, sans-serif" font-size="13.5" fill="#f0f5ff" font-weight="650" text-anchor="middle">blood vessels</text>
+<text x="153.6" y="1146.0" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#a3b3ce" text-anchor="middle">closed</text>
+<line x1="234.1" y1="1131.0" x2="250.1" y2="1131.0" stroke="#3a5278" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 3"/>
+<rect x="253.1" y="1106.0" width="155.1" height="50.0" rx="8" fill="#101f3d" stroke="#00d4aa" stroke-width="1.2"/>
+<text x="330.7" y="1127.0" font-family="Inter, system-ui, sans-serif" font-size="13.5" fill="#f0f5ff" font-weight="650" text-anchor="middle">xylem and phloem</text>
+<text x="330.7" y="1146.0" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#a3b3ce" text-anchor="middle">tension / flow</text>
+<line x1="411.2" y1="1131.0" x2="427.2" y2="1131.0" stroke="#3a5278" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="3 3"/>
+<rect x="430.2" y="1106.0" width="155.1" height="50.0" rx="8" fill="#101f3d" stroke="#00d4aa" stroke-width="1.2"/>
+<text x="507.8" y="1127.0" font-family="Inter, system-ui, sans-serif" font-size="13.5" fill="#f0f5ff" font-weight="650" text-anchor="middle">Physarum tubes</text>
+<text x="507.8" y="1146.0" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#a3b3ce" text-anchor="middle">shuttle flow</text>
+<rect x="625.3" y="716.0" width="549.3" height="470.0" rx="16" fill="#0a1836" stroke="#263957" stroke-width="1.2"/>
+<circle cx="660.3" cy="749.0" r="15" fill="#00d4aa" stroke="none" stroke-width="1"/>
+<text x="660.3" y="755.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="17" fill="#050d1e" font-weight="700" text-anchor="middle">B</text>
+<text x="685.3" y="756.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="22" fill="#f0f5ff" font-weight="700">Lineage-specific elaborations</text>
+<text x="645.3" y="790.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#a3b3ce">Divergences are differences in where and how deeply the operator is</text>
+<text x="645.3" y="810.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#a3b3ce">applied, and in which topology realizes a split.</text>
+<text x="645.3" y="848.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="16" fill="#64f4be" font-weight="700">Human</text>
+<text x="755.3" y="848.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#f0f5ff">centralized encephalization; bipedal balance, precision</text>
+<text x="755.3" y="867.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#f0f5ff">manipulation, extensive cortical association areas</text>
+<text x="645.3" y="914.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="16" fill="#64f4be" font-weight="700">Fish</text>
+<text x="755.3" y="914.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#f0f5ff">lateral-line hydrodynamic sensing; branchial exchange;</text>
+<text x="755.3" y="933.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#f0f5ff">strong regenerative capacity in many fishes</text>
+<text x="645.3" y="980.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="16" fill="#64f4be" font-weight="700">Cephalopod</text>
+<text x="755.3" y="980.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#f0f5ff">decentralized brachial ganglia: most neurons lie in the arms;</text>
+<text x="755.3" y="999.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#f0f5ff">muscular hydrostats; neurally controlled skin display</text>
+<text x="645.3" y="1046.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="16" fill="#64f4be" font-weight="700">Plant</text>
+<text x="755.3" y="1046.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#f0f5ff">indeterminate growth from meristems; repeated phytomers;</text>
+<text x="755.3" y="1065.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#f0f5ff">movement by growth and turgor; tolerance of losing parts</text>
+<text x="645.3" y="1112.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="16" fill="#64f4be" font-weight="700">Physarum</text>
+<text x="755.3" y="1112.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#f0f5ff">no fixed organ layout; adaptive tubular networks; reversible</text>
+<text x="755.3" y="1131.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#f0f5ff">fusion and fission change what counts as the individual</text>
+<rect x="1194.7" y="716.0" width="549.3" height="470.0" rx="16" fill="#0a1836" stroke="#fb7185" stroke-width="1.2"/>
+<circle cx="1229.7" cy="749.0" r="15" fill="#fb7185" stroke="none" stroke-width="1"/>
+<text x="1229.7" y="755.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="17" fill="#050d1e" font-weight="700" text-anchor="middle">C</text>
+<text x="1254.7" y="756.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="22" fill="#f0f5ff" font-weight="700">Why a flat checklist breaks</text>
+<text x="1214.7" y="790.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#a3b3ce">A flat checklist presupposes that every body instantiates the same</text>
+<text x="1214.7" y="810.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#a3b3ce">top-level slots.</text>
+<circle cx="1226.7" cy="837.0" r="11" fill="none" stroke="#fb7185" stroke-width="1.6"/>
+<line x1="1221.7" y1="832.0" x2="1231.7" y2="842.0" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="1231.7" y1="832.0" x2="1221.7" y2="842.0" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round"/>
+<text x="1248.7" y="842.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="16" fill="#f0f5ff" font-weight="700">Category errors</text>
+<text x="1248.7" y="864.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#a3b3ce">slots drawn from one lineage force others in: plant growth-based</text>
+<text x="1248.7" y="883.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#a3b3ce">movement ≠ an animal motor slot</text>
+<circle cx="1226.7" cy="903.0" r="11" fill="none" stroke="#fb7185" stroke-width="1.6"/>
+<line x1="1221.7" y1="898.0" x2="1231.7" y2="908.0" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="1231.7" y1="898.0" x2="1221.7" y2="908.0" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round"/>
+<text x="1248.7" y="908.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="16" fill="#f0f5ff" font-weight="700">False absence</text>
+<text x="1248.7" y="930.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#a3b3ce">a closure resolved by topology or material, not a discrete organ, looks</text>
+<text x="1248.7" y="949.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#a3b3ce">like something missing</text>
+<circle cx="1226.7" cy="969.0" r="11" fill="none" stroke="#fb7185" stroke-width="1.6"/>
+<line x1="1221.7" y1="964.0" x2="1231.7" y2="974.0" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="1231.7" y1="964.0" x2="1221.7" y2="974.0" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round"/>
+<text x="1248.7" y="974.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="16" fill="#f0f5ff" font-weight="700">False presence</text>
+<text x="1248.7" y="996.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#a3b3ce">force-fitting guarantees every slot an occupant, so the checklist</text>
+<text x="1248.7" y="1015.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#a3b3ce">cannot reveal real gaps</text>
+<circle cx="1226.7" cy="1035.0" r="11" fill="none" stroke="#fb7185" stroke-width="1.6"/>
+<line x1="1221.7" y1="1030.0" x2="1231.7" y2="1040.0" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="1231.7" y1="1030.0" x2="1221.7" y2="1040.0" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round"/>
+<text x="1248.7" y="1040.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="16" fill="#f0f5ff" font-weight="700">Level confusion</text>
+<text x="1248.7" y="1062.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#a3b3ce">whole-organism closures, media, interfaces and regulation mixed at</text>
+<text x="1248.7" y="1081.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#a3b3ce">one level hide the hierarchy</text>
+<circle cx="1226.7" cy="1101.0" r="11" fill="none" stroke="#fb7185" stroke-width="1.6"/>
+<line x1="1221.7" y1="1096.0" x2="1231.7" y2="1106.0" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="1231.7" y1="1096.0" x2="1221.7" y2="1106.0" stroke="#fb7185" stroke-width="1.8" stroke-linecap="round"/>
+<text x="1248.7" y="1106.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="16" fill="#f0f5ff" font-weight="700">Individuation shifts</text>
+<text x="1248.7" y="1128.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#a3b3ce">colonies and Physarum change what counts as the individual; one</text>
+<text x="1248.7" y="1147.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#a3b3ce">fixed level cannot show this</text>
+<line x1="56.0" y1="1380.0" x2="1744.0" y2="1380.0" stroke="#263957" stroke-width="1" stroke-linecap="round"/>
+<text x="56.0" y="1404.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#a3b3ce">Source: prototypical-body-derivation.md §5.1–§5.6</text>
+<text x="1744.0" y="1404.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#a3b3ce" text-anchor="end">AI Has A Body  ·  David Charlot  ·  closures are problems, not organ categories</text></svg>

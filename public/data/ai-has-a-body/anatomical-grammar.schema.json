@@ -1,0 +1,499 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:ai-has-a-body:theory:anatomical-grammar:phase1",
+  "title": "Multi-Resolution Anatomical Grammar Node",
+  "description": "Phase 1 schema for a node of the generative anatomical grammar of a prototypical body. Nodes are products of recursive bifurcation under stated physical Pareto trade-offs. The schema defines no fixed top-level organ list: the root is organism closure, and children are generated, not enumerated.",
+  "$ref": "#/$defs/anatomicalNode",
+  "$defs": {
+    "scaleDepth": {
+      "description": "Resolution level on the scale-depth axis. Levels are resolutions, not functional categories; lineages may insert intermediate levels.",
+      "oneOf": [
+        {
+          "type": "string",
+          "enum": [
+            "d0_organism_closure",
+            "d1_distributed_architecture",
+            "d2_macro_structure",
+            "d3_substructure_functional_zone",
+            "d4_tissue_microcircuit",
+            "d5_elementary_primitive"
+          ]
+        },
+        {
+          "type": "string",
+          "pattern": "^d[0-9]+\\.[0-9]+_[a-z0-9_]+$",
+          "description": "Intermediate resolution label inserted between standard levels, e.g. d3.1_retinal_layer."
+        },
+        {
+          "type": "integer",
+          "minimum": -1,
+          "description": "Ordinal depth; -1 may denote a supra-individual (e.g. colony) closure."
+        }
+      ]
+    },
+    "timescaleBand": {
+      "type": "object",
+      "description": "Operating timescale range in seconds.",
+      "properties": {
+        "min_s": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "max_s": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "band_label": {
+          "type": "string",
+          "description": "Optional descriptive label on the continuum (e.g. transient, reflex, tactical, physiological, developmental). Descriptive only; not a category of parts."
+        }
+      },
+      "required": [
+        "min_s",
+        "max_s"
+      ],
+      "additionalProperties": false
+    },
+    "quantity": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "physical",
+            "chemical",
+            "mechanical",
+            "electrical",
+            "hydraulic",
+            "optical",
+            "informational",
+            "material_flux",
+            "other"
+          ]
+        },
+        "direction": {
+          "type": "string",
+          "enum": [
+            "in",
+            "out",
+            "bidirectional"
+          ]
+        },
+        "units": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "direction"
+      ],
+      "additionalProperties": false
+    },
+    "boundaryContract": {
+      "type": "object",
+      "description": "Criterion C1: closed specification of what crosses the node's boundary and under what limits.",
+      "properties": {
+        "quantities": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/quantity"
+          },
+          "minItems": 1
+        },
+        "timescale_band_s": {
+          "$ref": "#/$defs/timescaleBand"
+        },
+        "bandwidth_regime": {
+          "type": "object",
+          "properties": {
+            "description": {
+              "type": "string"
+            },
+            "ceiling": {
+              "type": [
+                "number",
+                "string"
+              ]
+            },
+            "units": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "description"
+          ],
+          "additionalProperties": false
+        },
+        "precision_noise_floor": {
+          "type": "string"
+        },
+        "loop_participation": {
+          "type": "string",
+          "description": "How the node participates in closed-loop coupling, including reafference where relevant."
+        },
+        "fault_mode": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "mode": {
+                "type": "string"
+              },
+              "containment": {
+                "type": "string",
+                "description": "How the seam or redundancy contains this fault (criterion C4)."
+              },
+              "compensable_by_scaling_remainder": {
+                "type": [
+                  "boolean",
+                  "null"
+                ],
+                "description": "Criterion C2; null if untested."
+              }
+            },
+            "required": [
+              "mode"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "quantities",
+        "timescale_band_s",
+        "bandwidth_regime",
+        "fault_mode"
+      ],
+      "additionalProperties": false
+    },
+    "generatingConstraint": {
+      "type": "object",
+      "description": "The physical Pareto trade-off whose resolution produced this node. Trade-off names are open-ended; the canonical list is illustrative, not closed.",
+      "properties": {
+        "pareto_tradeoff": {
+          "type": "string",
+          "description": "E.g. propagation speed vs spatial extent; surface exchange vs volumetric demand; resolution vs coverage and latency; rigidity vs compliance; protection vs selective exchange; plasticity vs stability; local autonomy vs global consistency; or another stated conflict."
+        },
+        "principles": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "P1",
+              "P2",
+              "P3",
+              "P4",
+              "P5",
+              "P6"
+            ]
+          }
+        },
+        "conflicting_objectives": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 2
+        },
+        "specialization_gain_rationale": {
+          "type": "string"
+        },
+        "seam_cost_rationale": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "pareto_tradeoff",
+        "conflicting_objectives"
+      ],
+      "additionalProperties": false
+    },
+    "seam": {
+      "type": "object",
+      "description": "Interface between this node and a sibling or other node; a first-class object.",
+      "properties": {
+        "with_node_id": {
+          "type": "string"
+        },
+        "quantities_crossing": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/quantity"
+          }
+        },
+        "rate_or_bandwidth": {
+          "type": "string"
+        },
+        "delay_s": {
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "fault_propagation_limit": {
+          "type": "string"
+        },
+        "cut_capacity_relative_to_internal_coupling": {
+          "type": [
+            "number",
+            "string"
+          ],
+          "description": "Evidence for criterion C3."
+        }
+      },
+      "required": [
+        "with_node_id"
+      ],
+      "additionalProperties": false
+    },
+    "comparativeRealization": {
+      "type": "object",
+      "properties": {
+        "lineage": {
+          "type": "string",
+          "description": "E.g. human, fish, plant, cephalopod, eusocial colony, Physarum, or a finer taxon."
+        },
+        "homology_type": {
+          "type": "string",
+          "enum": [
+            "universal_physical_closure",
+            "phylogenetic_homology",
+            "deep_homology",
+            "convergent_analogy",
+            "lineage_specific_elaboration",
+            "absent_bifurcation",
+            "resolved_by_alternative_topology"
+          ]
+        },
+        "anatomical_structure": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "lineage",
+        "homology_type",
+        "anatomical_structure"
+      ],
+      "additionalProperties": false
+    },
+    "criteriaAssessment": {
+      "type": "object",
+      "description": "Assessment against Section 3 criteria. Thresholds must be stated before testing.",
+      "properties": {
+        "c1_boundary_contract_closure": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "c2_irreducible_ablation_non_substitutability": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "c3_interface_modularity_cut_seam": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "c4_fault_containment_scope": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "c5_scale_composability": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "thresholds": {
+          "type": "string"
+        },
+        "evidence_notes": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "childBifurcation": {
+      "type": "object",
+      "properties": {
+        "generating_constraint": {
+          "$ref": "#/$defs/generatingConstraint"
+        },
+        "bifurcation_kind": {
+          "type": "string",
+          "enum": [
+            "binary_split",
+            "multiway_split",
+            "tiling_of_continuous_dimension",
+            "serial_repetition",
+            "laminar_or_zonal_split",
+            "seam_specialization"
+          ]
+        },
+        "children": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/anatomicalNode"
+          },
+          "minItems": 1
+        },
+        "seams": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/seam"
+          }
+        },
+        "termination_reason_if_no_children": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "generating_constraint",
+        "children"
+      ],
+      "additionalProperties": false
+    },
+    "anatomicalNode": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.:-]+$"
+        },
+        "label": {
+          "type": "string",
+          "description": "Descriptive name of this specific structure or closure; not a bucket into which arbitrary items are sorted."
+        },
+        "scale_depth": {
+          "$ref": "#/$defs/scaleDepth"
+        },
+        "parent_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Null only for the root (organism or supra-individual closure)."
+        },
+        "additional_parent_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Cross-links where a structure participates in more than one parent function (graph, not strict tree)."
+        },
+        "generating_constraint": {
+          "$ref": "#/$defs/generatingConstraint"
+        },
+        "boundary_contract": {
+          "$ref": "#/$defs/boundaryContract"
+        },
+        "topology_class": {
+          "type": "string",
+          "enum": [
+            "localized_encapsulated",
+            "branching_vascular",
+            "distributed_field_like",
+            "boundary_epithelial",
+            "segmental_modular",
+            "reticulate_network",
+            "plastic_variable"
+          ]
+        },
+        "seams": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/seam"
+          }
+        },
+        "comparative_realizations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/comparativeRealization"
+          }
+        },
+        "criteria_assessment": {
+          "$ref": "#/$defs/criteriaAssessment"
+        },
+        "child_bifurcations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/childBifurcation"
+          }
+        },
+        "termination": {
+          "type": "object",
+          "properties": {
+            "is_leaf": {
+              "type": "boolean"
+            },
+            "reason": {
+              "type": "string",
+              "enum": [
+                "seam_cost_exceeds_gain",
+                "elementary_primitive_reached",
+                "niche_does_not_reward_further_resolution",
+                "not_terminated",
+                "unknown"
+              ]
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "id",
+        "scale_depth",
+        "parent_id",
+        "boundary_contract",
+        "topology_class",
+        "child_bifurcations"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "parent_id": {
+                "type": "null"
+              }
+            },
+            "required": [
+              "parent_id"
+            ]
+          },
+          "then": {
+            "properties": {
+              "scale_depth": {
+                "enum": [
+                  "d0_organism_closure",
+                  0,
+                  -1
+                ]
+              }
+            }
+          },
+          "else": {
+            "required": [
+              "generating_constraint"
+            ]
+          }
+        }
+      ],
+      "additionalProperties": false
+    }
+  }
+}

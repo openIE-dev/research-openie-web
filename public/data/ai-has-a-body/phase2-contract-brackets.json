@@ -1,0 +1,708 @@
+{
+  "schema_version": "phase2-contract-brackets/v1.0",
+  "derived_from": {
+    "monograph": "/data/ai-has-a-body/prototypical-body-derivation.md",
+    "grammar_schema": "/data/ai-has-a-body/anatomical-grammar.schema.json",
+    "anatomical_tree": "data/anatomical-tree.json",
+    "authorizing_section": "Section 6 (Preconditions 6.1, Rules R1-R10, Negative Space 6.3, Falsification 6.4)"
+  },
+  "preconditions_6_1": {
+    "graph_derived_with_closed_contracts": true,
+    "c1_to_c5_assessed_with_thresholds": true,
+    "coordinates_declared_prior_to_evaluation": true,
+    "no_fixed_top_level_buckets": true,
+    "no_fabricated_empirical_scores": true
+  },
+  "rules_r1_to_r10": [
+    {
+      "id": "R1",
+      "name": "Match by contract, not by name or topic",
+      "summary": "Candidate must exchange the physical/informational quantities specified in the node's boundary contract."
+    },
+    {
+      "id": "R2",
+      "name": "Timescale compatibility",
+      "summary": "Operating timescale must fall within or demonstrably cover the node's declared timescale band."
+    },
+    {
+      "id": "R3",
+      "name": "Bandwidth and precision compatibility",
+      "summary": "Must satisfy interface bandwidth regime and precision/noise floor under stated conditions."
+    },
+    {
+      "id": "R4",
+      "name": "Loop participation",
+      "summary": "If the contract specifies closed-loop coupling or reafference, candidate must participate in that loop, not run open-loop in isolation."
+    },
+    {
+      "id": "R5",
+      "name": "Seam compatibility",
+      "summary": "Must expose interfaces compatible with the node's seams (quantities, directions, rates, fault-propagation limits)."
+    },
+    {
+      "id": "R6",
+      "name": "Non-substitutability",
+      "summary": "Removing or degrading the system must not be fully compensable by scaling an undifferentiated remainder under the same constraints (C2)."
+    },
+    {
+      "id": "R7",
+      "name": "Resolution specificity",
+      "summary": "Match is declared at a specific depth d; leaf match does not imply parent match unless sibling contracts and seams also compose (C5)."
+    },
+    {
+      "id": "R8",
+      "name": "No forced placement",
+      "summary": "A system satisfying no node's contract remains explicitly Unplaced / Disembodied; never assigned to a nearest bucket."
+    },
+    {
+      "id": "R9",
+      "name": "Multiple placement allowed",
+      "summary": "A system meeting multiple distinct contracts is recorded at each satisfied node."
+    },
+    {
+      "id": "R10",
+      "name": "Lineage neutrality",
+      "summary": "Matching requires meeting the physical contract, not morphological resemblance to biological tissue."
+    }
+  ],
+  "evaluated_ai_system_classes": [
+    {
+      "system_id": "ai_static_vlm_encoder",
+      "name": "Static Vision-Language Encoders (e.g., CLIP / ViT-L frame captioners)",
+      "architecture_class": "Open-loop feedforward image-to-embedding / image-to-text transformer",
+      "operating_timescale_s": {
+        "min_s": 0.05,
+        "max_s": 2
+      },
+      "loop_mode": "open_loop_single_frame",
+      "evaluations": [
+        {
+          "target_node_id": "d1_optical_gaze_architecture",
+          "declared_depth": "d1_distributed_architecture",
+          "verdict": "REJECTED",
+          "passed_rules": [
+            "R10"
+          ],
+          "failed_rules": [
+            "R1",
+            "R2",
+            "R4",
+            "R5",
+            "R7"
+          ],
+          "rationale": "Processes static pre-cropped RGB frames open-loop. Emits no extraocular orienting torque (R1), cannot close sub-100ms saccadic orienting loops (R2, R4), exposes no reafferent corollary-discharge seam (R5), and lacks all sibling gaze/stabilization contracts (R7)."
+        },
+        {
+          "target_node_id": "d4_static_spatial_contrast_patch",
+          "declared_depth": "d4_tissue_microcircuit",
+          "verdict": "NARROW_LEAF_PARTIAL",
+          "passed_rules": [
+            "R1",
+            "R3",
+            "R7",
+            "R10"
+          ],
+          "failed_rules": [
+            "R4",
+            "R5"
+          ],
+          "unfulfilled_sibling_seams": [
+            "d4_direction_selective_motion_circuit (no millisecond temporal optical-slip extraction)",
+            "d2_saccadic_orienting_reafference (no active foveation or microsaccadic refresh)",
+            "d5_photoreceptor_ribbon_primitive (no physical luminance adaptation across 10 decades)"
+          ],
+          "rationale": "Captures static spatial/chromatic feature contrast over a fixed patch, but remains open-loop (fails R4 microsaccadic refresh and active fixation) and does not compose upward to d3/d2/d1 visual-gaze contracts (R7)."
+        }
+      ]
+    },
+    {
+      "system_id": "ai_monolithic_text_llm",
+      "name": "Autoregressive Text Reasoning Models (monolithic open-loop LLMs)",
+      "architecture_class": "Single undifferentiated decoder-only transformer operating on token streams",
+      "operating_timescale_s": {
+        "min_s": 0.5,
+        "max_s": 180
+      },
+      "loop_mode": "open_loop_token_completion",
+      "evaluations": [
+        {
+          "target_node_id": null,
+          "declared_depth": "all_derived_depths",
+          "verdict": "UNPLACED_DISEMBODIED",
+          "passed_rules": [],
+          "failed_rules": [
+            "R1",
+            "R2",
+            "R4",
+            "R5",
+            "R6",
+            "R8"
+          ],
+          "rationale": "Operates on disembodied discrete text prompts with no physical transduction boundary (R1), seconds-to-minutes generation latency outside physical reflex/tactical bands (R2), zero closed-loop world coupling or reafference (R4), no fault-propagation seam isolation (R5), and undifferentiated monolithic scaling (R6). Explicitly left Unplaced under R8 rather than force-fitted."
+        }
+      ]
+    },
+    {
+      "system_id": "ai_tool_calling_agent_loop",
+      "name": "Tool-Calling Agent Loops (LLM + external API / shell harness)",
+      "architecture_class": "Episodic text-reasoning core coupled to discrete synchronous tool calls",
+      "operating_timescale_s": {
+        "min_s": 1,
+        "max_s": 120
+      },
+      "loop_mode": "episodic_discrete_turn_loop",
+      "evaluations": [
+        {
+          "target_node_id": "d1_distributed_brachial_coordination",
+          "declared_depth": "d1_distributed_architecture",
+          "verdict": "REJECTED",
+          "passed_rules": [
+            "R10"
+          ],
+          "failed_rules": [
+            "R2",
+            "R3",
+            "R4",
+            "R5",
+            "R7"
+          ],
+          "rationale": "Turn-based API invocation (1-120 s) is 2-4 orders of magnitude too slow for high-DOF physical contact (R2), lacks continuous proprioceptive/tactile reafference (R4), and propagates tool errors directly into the central context without local fault containment (R5)."
+        },
+        {
+          "target_node_id": "d2_episodic_deliberative_routing",
+          "declared_depth": "d2_macro_structure",
+          "verdict": "CONDITIONAL_PARTIAL",
+          "passed_rules": [
+            "R1",
+            "R2",
+            "R7",
+            "R10"
+          ],
+          "failed_rules": [
+            "R5",
+            "R6"
+          ],
+          "unfulfilled_sibling_seams": [
+            "d3_local_brachial_reflex_zone (no autonomous <50ms peripheral safety hold during deliberative stalls)",
+            "d2_local_boundary_containment (no hardware/seam-level quarantine preventing bad tool calls from cascading)"
+          ],
+          "rationale": "Matches the 1-100 s episodic goal-selection timescale (R2) and low-rate policy routing (R1), but fails C4/R5 seam fault containment when the central model stalls or hallucinates, and does not compose into d1 without real fast peripheral sibling zones (R7)."
+        }
+      ]
+    },
+    {
+      "system_id": "ai_reactive_visuomotor_policy",
+      "name": "Reactive Proprioceptive & Visuomotor Control Policies (50-200 Hz)",
+      "architecture_class": "Compact specialized neural policy (MLP / diffusion / state-space controller) running on real-time joint/force loop",
+      "operating_timescale_s": {
+        "min_s": 0.005,
+        "max_s": 0.05
+      },
+      "loop_mode": "continuous_closed_loop_physical",
+      "evaluations": [
+        {
+          "target_node_id": "d3_local_brachial_reflex_zone",
+          "declared_depth": "d3_substructure_functional_zone",
+          "verdict": "QUALIFYING_CANDIDATE",
+          "passed_rules": [
+            "R1",
+            "R2",
+            "R3",
+            "R4",
+            "R5",
+            "R6",
+            "R7",
+            "R10"
+          ],
+          "failed_rules": [],
+          "unfulfilled_sibling_seams": [
+            "d2_episodic_deliberative_routing (cannot independently compose to d1 multi-step goal routing without a slow outer setpoint seam)"
+          ],
+          "rationale": "Exchanges real joint/force quantities (R1) at 50-200 Hz (R2, R3) inside a continuous physical contact loop (R4), isolates slip disturbances locally (R5), and cannot be replaced by scaling a slow monolithic LLM (R6). Placement is strictly scoped to d3 under R7."
+        }
+      ]
+    },
+    {
+      "system_id": "ai_optical_flow_vio_slam",
+      "name": "Visual-Inertial Odometry & Optical-Flow Estimators (VIO / SLAM)",
+      "architecture_class": "Real-time spatiotemporal estimator fusing IMU and frame/event optical flow",
+      "operating_timescale_s": {
+        "min_s": 0.005,
+        "max_s": 0.05
+      },
+      "loop_mode": "continuous_closed_loop_reafferent",
+      "evaluations": [
+        {
+          "target_node_id": "d4_direction_selective_motion_circuit",
+          "declared_depth": "d4_tissue_microcircuit",
+          "verdict": "QUALIFYING_CANDIDATE",
+          "passed_rules": [
+            "R1",
+            "R2",
+            "R3",
+            "R4",
+            "R5",
+            "R6",
+            "R7",
+            "R10"
+          ],
+          "failed_rules": [],
+          "unfulfilled_sibling_seams": [
+            "d4_static_spatial_contrast_patch (does not provide high-acuity chromatic/form segmentation)",
+            "d2_saccadic_orienting_reafference (estimates ego-motion but does not issue ballistic gaze commands)"
+          ],
+          "rationale": "Extracts directional optical slip within 5-50 ms (R1, R2, R3) while fusing inertial self-motion reafference (R4), with clear low-bandwidth pose/velocity seam output (R5). Strictly placed at d4 under R7."
+        }
+      ]
+    },
+    {
+      "system_id": "ai_neuromorphic_dvs_pixel_array",
+      "name": "Neuromorphic Event-Camera Contrast Circuits (DVS pixel arrays)",
+      "architecture_class": "Asynchronous log-intensity temporal-contrast silicon photoreceptor array",
+      "operating_timescale_s": {
+        "min_s": 0.000001,
+        "max_s": 0.001
+      },
+      "loop_mode": "continuous_physical_transduction",
+      "evaluations": [
+        {
+          "target_node_id": "d5_photoreceptor_ribbon_primitive",
+          "declared_depth": "d5_elementary_primitive",
+          "verdict": "QUALIFYING_CANDIDATE",
+          "passed_rules": [
+            "R1",
+            "R2",
+            "R3",
+            "R4",
+            "R5",
+            "R6",
+            "R7",
+            "R10"
+          ],
+          "failed_rules": [],
+          "rationale": "Directly transduces physical photon-flux changes into sparse asynchronous spike events on microsecond timescales (R1-R4, R10) with high dynamic range (>120 dB) that no downstream software scaling can recover if saturated at the pixel (R6)."
+        }
+      ]
+    },
+    {
+      "system_id": "ai_posthoc_guardrail_classifier",
+      "name": "Post-Hoc Text / Action Guardrail Classifiers",
+      "architecture_class": "External moderation classifier wrapping LLM outputs before display/execution",
+      "operating_timescale_s": {
+        "min_s": 0.05,
+        "max_s": 1.5
+      },
+      "loop_mode": "open_loop_posthoc_filter",
+      "evaluations": [
+        {
+          "target_node_id": "d2_local_boundary_containment",
+          "declared_depth": "d2_macro_structure",
+          "verdict": "REJECTED",
+          "passed_rules": [
+            "R10"
+          ],
+          "failed_rules": [
+            "R1",
+            "R2",
+            "R4",
+            "R5"
+          ],
+          "rationale": "Inspects symbolic text strings after generation rather than physical/interface boundary anomalies (R1), operates orders of magnitude slower than millisecond hardware/tissue breach containment (R2), and lacks autonomous local seam cut-off or healing handoff (R4, R5)."
+        }
+      ]
+    },
+    {
+      "system_id": "ai_hardware_dvfs_thermal_governor",
+      "name": "Closed-Loop Hardware Thermal & Voltage/Frequency (DVFS) Governors",
+      "architecture_class": "Sub-millisecond firmware/hardware proportional-integral thermal & power-envelope loop",
+      "operating_timescale_s": {
+        "min_s": 0.001,
+        "max_s": 1
+      },
+      "loop_mode": "continuous_closed_loop_physical",
+      "evaluations": [
+        {
+          "target_node_id": "d3_rapid_drift_recalibration",
+          "declared_depth": "d3_substructure_functional_zone",
+          "verdict": "QUALIFYING_CANDIDATE",
+          "passed_rules": [
+            "R1",
+            "R2",
+            "R3",
+            "R4",
+            "R5",
+            "R6",
+            "R7",
+            "R10"
+          ],
+          "failed_rules": [],
+          "rationale": "Senses physical die temperature/voltage residuals directly (R1) at millisecond rates (R2, R3), closes an anticipatory throttling loop before irreversible silicon wear (R4, R5), and cannot be substituted by scaling a high-level AI model (R6)."
+        }
+      ]
+    }
+  ],
+  "negative_space_registry_6_3": [
+    {
+      "node_id": "d2_saccadic_orienting_reafference",
+      "coordinate": {
+        "depth": "d2_macro_structure",
+        "timescale_s": "2e-2 to 2.5e-1",
+        "topology": "localized_encapsulated"
+      },
+      "status": "UNOCCUPIED_NEGATIVE_SPACE",
+      "examined_systems": [
+        "ai_static_vlm_encoder",
+        "ai_optical_flow_vio_slam",
+        "ai_tool_calling_agent_loop"
+      ],
+      "primary_failure_rules": [
+        "R4 (no motor-to-sensor corollary discharge)",
+        "R5 (missing timing-locked efference-copy seam)"
+      ],
+      "threshold_note": "Requires corollary discharge leading mechanical sensor displacement by 10-30 ms with online gain recalibration."
+    },
+    {
+      "node_id": "d3_canal_neuromast_self_motion_filter",
+      "coordinate": {
+        "depth": "d3_substructure_functional_zone",
+        "timescale_s": "3e-3 to 1e-1",
+        "topology": "segmental_modular"
+      },
+      "status": "UNOCCUPIED_NEGATIVE_SPACE",
+      "examined_systems": [
+        "ai_static_vlm_encoder",
+        "ai_reactive_visuomotor_policy"
+      ],
+      "primary_failure_rules": [
+        "R1 (no distributed physical pre-filtering of self-motion turbulence)",
+        "R3 (no >20 dB mechanical high-pass pre-transduction attenuation)"
+      ],
+      "threshold_note": "Modern AI stacks attempt to learn self-motion cancellation in downstream weights instead of morphological pre-filtering at the boundary."
+    },
+    {
+      "node_id": "d3_stomatal_gated_exchange",
+      "coordinate": {
+        "depth": "d3_substructure_functional_zone",
+        "timescale_s": "1e1 to 3.6e3",
+        "topology": "boundary_epithelial"
+      },
+      "status": "UNOCCUPIED_NEGATIVE_SPACE",
+      "examined_systems": [
+        "ai_posthoc_guardrail_classifier",
+        "ai_tool_calling_agent_loop"
+      ],
+      "primary_failure_rules": [
+        "R1 (no distributed physical/flux micro-valve array)",
+        "R4 (no decentralized local fail-closed regulation without central controller)"
+      ],
+      "threshold_note": "Requires >10:1 local conductance modulation across parallel boundary gates that fail safe upon local resource collapse."
+    },
+    {
+      "node_id": "d3_meristematic_indeterminate_repair",
+      "coordinate": {
+        "depth": "d3_substructure_functional_zone",
+        "timescale_s": "8.64e4 to 3.15e7",
+        "topology": "segmental_modular"
+      },
+      "status": "UNOCCUPIED_NEGATIVE_SPACE",
+      "examined_systems": [
+        "ai_monolithic_text_llm",
+        "ai_tool_calling_agent_loop"
+      ],
+      "primary_failure_rules": [
+        "R1 (no physical structural regeneration or dormant backup activation)",
+        "R4 (no trophic structural growth toward resource gradients)"
+      ],
+      "threshold_note": "Static fixed-topology deployments lack indeterminate self-rebuilding zones."
+    },
+    {
+      "node_id": "d2_acentric_plastic_tube_remodeling",
+      "coordinate": {
+        "depth": "d2_macro_structure",
+        "timescale_s": "3e1 to 8.64e4",
+        "topology": "plastic_variable"
+      },
+      "status": "UNOCCUPIED_NEGATIVE_SPACE",
+      "examined_systems": [
+        "ai_monolithic_text_llm",
+        "ai_tool_calling_agent_loop",
+        "ai_hardware_dvfs_thermal_governor"
+      ],
+      "primary_failure_rules": [
+        "R1 (no flux-driven physical topology rewiring)",
+        "R5 (no viable fission/fusion fragmentation survival)"
+      ],
+      "threshold_note": "No mainstream AI architecture physically rewires its own transport topology in response to local flux while surviving arbitrary severing."
+    },
+    {
+      "node_id": "d2_local_boundary_containment",
+      "coordinate": {
+        "depth": "d2_macro_structure",
+        "timescale_s": "1e-3 to 3.6e3",
+        "topology": "boundary_epithelial"
+      },
+      "status": "UNOCCUPIED_NEGATIVE_SPACE",
+      "examined_systems": [
+        "ai_posthoc_guardrail_classifier",
+        "ai_tool_calling_agent_loop"
+      ],
+      "primary_failure_rules": [
+        "R2 (post-hoc filters miss millisecond physical/interface breaches)",
+        "R4 (no autonomous local quarantine + resolution handoff)"
+      ],
+      "threshold_note": "External symbolic moderation wrappers do not satisfy C4 local fault-containment seam contracts."
+    }
+  ],
+  "contract_brackets": [
+    {
+      "bracket_id": "CB-01",
+      "title": "Fast Local Contact Reflex & Slip Stabilization",
+      "node_id": "d3_local_brachial_reflex_zone",
+      "coordinate": {
+        "depth": "d3_substructure_functional_zone",
+        "timescale_band_s": "1e-2 to 1e-1 s",
+        "topology": "segmental_modular"
+      },
+      "fixed_boundary_contract": "Input: 200 Hz tactile/proprioceptive strain + low-rate descending setpoint. Output: compliant joint/hydrostat torque stabilizing unexpected load slip within <= 50 ms.",
+      "measurement_status": "protocol-ready / awaiting measurement",
+      "measurable_metrics": [
+        {
+          "metric": "Closed-loop disturbance latency (p99)",
+          "target_threshold": "<= 50 ms",
+          "unit": "ms"
+        },
+        {
+          "metric": "Slip recovery success under 30% payload step",
+          "target_threshold": ">= 95%",
+          "unit": "%"
+        },
+        {
+          "metric": "Central ascending seam bandwidth",
+          "target_threshold": "<= 1% of local loop rate",
+          "unit": "ratio"
+        },
+        {
+          "metric": "Parameter / compute footprint",
+          "target_threshold": "Reported alongside latency; no fixed cap",
+          "unit": "params / W"
+        }
+      ],
+      "falsification_threshold": "Framework claim falsified on this seam if an undifferentiated monolithic VLM/LLM achieves <= 50 ms p99 closed-loop slip stabilization at equal or lower compute/fault-propagation cost than a specialized peripheral reflex policy.",
+      "candidates": [
+        {
+          "candidate_id": "spec_peripheral_reflex_ssm",
+          "label": "Specialized Peripheral Reflex Policy (compact state-space / MLP on local tactile loop)",
+          "kind": "specialized_organ_assembly",
+          "contract_compliance": "QUALIFYING_CANDIDATE (R1-R7)",
+          "measured_results": null,
+          "status": "protocol-ready / awaiting measurement"
+        },
+        {
+          "candidate_id": "mono_central_vla_baseline",
+          "label": "Monolithic End-to-End VLA / LLM Controller (centralized token-rate control)",
+          "kind": "monolithic_baseline",
+          "contract_compliance": "FAILS_R2_R5_PRECHECK (expected latency > 100 ms; central fault coupling)",
+          "measured_results": null,
+          "status": "protocol-ready / awaiting measurement"
+        }
+      ]
+    },
+    {
+      "bracket_id": "CB-02",
+      "title": "Millisecond Directional Optical-Slip & Ego-Motion Estimation",
+      "node_id": "d4_direction_selective_motion_circuit",
+      "coordinate": {
+        "depth": "d4_tissue_microcircuit",
+        "timescale_band_s": "5e-3 to 1e-1 s",
+        "topology": "distributed_field_like"
+      },
+      "fixed_boundary_contract": "Input: continuous optical stream + inertial reafference. Output: sparse directional optical-slip vectors with >= 5:1 null-direction suppression inside <= 30 ms.",
+      "measurement_status": "protocol-ready / awaiting measurement",
+      "measurable_metrics": [
+        {
+          "metric": "Directional motion latency (p99)",
+          "target_threshold": "<= 30 ms",
+          "unit": "ms"
+        },
+        {
+          "metric": "Null-direction noise suppression ratio",
+          "target_threshold": ">= 5:1",
+          "unit": "ratio"
+        },
+        {
+          "metric": "Dynamic range survival under 10^4 lux step",
+          "target_threshold": "Zero frame-drop blackout",
+          "unit": "pass/fail"
+        },
+        {
+          "metric": "Parameter / compute footprint",
+          "target_threshold": "Measured per-frame and per-event",
+          "unit": "params / mJ"
+        }
+      ],
+      "falsification_threshold": "Falsified if a monolithic frame-based VLM matches <= 30 ms directional slip accuracy under rapid illumination steps without a dedicated front-end motion circuit.",
+      "candidates": [
+        {
+          "candidate_id": "spec_dvs_vio_front_end",
+          "label": "Event-Camera + Specialized Spatiotemporal Motion Circuit (DVS + VIO)",
+          "kind": "specialized_organ_assembly",
+          "contract_compliance": "QUALIFYING_CANDIDATE (R1-R7)",
+          "measured_results": null,
+          "status": "protocol-ready / awaiting measurement"
+        },
+        {
+          "candidate_id": "mono_frame_vlm_baseline",
+          "label": "Static Frame VLM Encoder Polled Sequentially",
+          "kind": "monolithic_baseline",
+          "contract_compliance": "FAILS_R2_R4_PRECHECK (frame-rate aliasing; no continuous reafference)",
+          "measured_results": null,
+          "status": "protocol-ready / awaiting measurement"
+        }
+      ]
+    },
+    {
+      "bracket_id": "CB-03",
+      "title": "Active Saccadic Orienting with Corollary-Discharge Reafference",
+      "node_id": "d2_saccadic_orienting_reafference",
+      "coordinate": {
+        "depth": "d2_macro_structure",
+        "timescale_band_s": "2e-2 to 2.5e-1 s",
+        "topology": "localized_encapsulated"
+      },
+      "fixed_boundary_contract": "Input: peripheral salience map. Output: ballistic sensor redirection (<150 ms) + timing-locked corollary discharge leading mechanical motion by 10-30 ms to cancel self-motion blur.",
+      "measurement_status": "protocol-ready / awaiting measurement",
+      "measurable_metrics": [
+        {
+          "metric": "Target acquisition saccade latency",
+          "target_threshold": "<= 150 ms",
+          "unit": "ms"
+        },
+        {
+          "metric": "Reafference cancellation residual during slew",
+          "target_threshold": "<= 5% false motion triggers",
+          "unit": "%"
+        },
+        {
+          "metric": "Online cerebellar-style gain recalibration",
+          "target_threshold": "Converges in <= 20 saccades after 15% actuator drift",
+          "unit": "trials"
+        }
+      ],
+      "falsification_threshold": "Falsified if passive high-resolution wide-field polling without active foveation or corollary discharge dominates on bandwidth-constrained target tracking.",
+      "candidates": [
+        {
+          "candidate_id": "open_slot_active_gaze_organ",
+          "label": "Open Contract Slot (Negative Space — requires coupled active-gimbal + corollary-discharge seam)",
+          "kind": "negative_space_open_slot",
+          "contract_compliance": "UNOCCUPIED_NEGATIVE_SPACE",
+          "measured_results": null,
+          "status": "protocol-ready / awaiting measurement"
+        },
+        {
+          "candidate_id": "mono_uniform_highres_polling",
+          "label": "Uniform Wide-Field High-Resolution Passive Polling Baseline",
+          "kind": "monolithic_baseline",
+          "contract_compliance": "FAILS_T3_BANDWIDTH_CEILING_PRECHECK",
+          "measured_results": null,
+          "status": "protocol-ready / awaiting measurement"
+        }
+      ]
+    },
+    {
+      "bracket_id": "CB-04",
+      "title": "Local Seam Fault Containment & Quarantine Under Injection / Hardware Fault",
+      "node_id": "d2_local_boundary_containment",
+      "coordinate": {
+        "depth": "d2_macro_structure",
+        "timescale_band_s": "1e-3 to 3.6e3 s",
+        "topology": "boundary_epithelial"
+      },
+      "fixed_boundary_contract": "Input: local boundary anomaly, actuator saturation, or corrupted tool stream. Output: autonomous local seam cut-off (<10 ms hardware / <100 ms interface) preventing cascade to sibling nodes without whole-body halt.",
+      "measurement_status": "protocol-ready / awaiting measurement",
+      "measurable_metrics": [
+        {
+          "metric": "Fault containment time to seam cut-off",
+          "target_threshold": "<= 10 ms (physical) / <= 100 ms (interface)",
+          "unit": "ms"
+        },
+        {
+          "metric": "Sibling-node survival during single-seam fault",
+          "target_threshold": "100% continuity of undamaged loops",
+          "unit": "%"
+        },
+        {
+          "metric": "False-positive normal-flux blockade rate",
+          "target_threshold": "<= 0.5%",
+          "unit": "%"
+        }
+      ],
+      "falsification_threshold": "Falsified if a centralized post-hoc LLM guardrail achieves equal containment speed and zero cascade without local seam isolation.",
+      "candidates": [
+        {
+          "candidate_id": "spec_local_seam_circuit_breaker",
+          "label": "Distributed Seam-Level Anomaly & Quarantine Gate (hardware/capability-isolated)",
+          "kind": "specialized_organ_assembly",
+          "contract_compliance": "PROTOCOL_CANDIDATE_UNDER_SPEC",
+          "measured_results": null,
+          "status": "protocol-ready / awaiting measurement"
+        },
+        {
+          "candidate_id": "mono_posthoc_guardrail_llm",
+          "label": "Centralized Post-Hoc Guardrail Classifier Baseline",
+          "kind": "monolithic_baseline",
+          "contract_compliance": "FAILS_R2_R4_R5_PRECHECK",
+          "measured_results": null,
+          "status": "protocol-ready / awaiting measurement"
+        }
+      ]
+    },
+    {
+      "bracket_id": "CB-05",
+      "title": "Compositional Multi-Timescale Assembly (Slow Goal Routing + Fast Reflex + Drift Governor)",
+      "node_id": "d1_distributed_brachial_coordination",
+      "coordinate": {
+        "depth": "d1_distributed_architecture",
+        "timescale_band_s": "5e-3 to 1e2 s",
+        "topology": "segmental_modular"
+      },
+      "fixed_boundary_contract": "Tests C5 scale composability: compose d2_episodic_deliberative_routing (1-100 s) + d3_local_brachial_reflex_zone (10-50 ms) + d3_rapid_drift_recalibration (1-100 ms) across explicit low-bandwidth seams against a single monolithic frontier model.",
+      "measurement_status": "protocol-ready / awaiting measurement",
+      "measurable_metrics": [
+        {
+          "metric": "End-to-end task completion under combined sensor noise + actuator drift + deliberative stall",
+          "target_threshold": "Fused specialized assembly outperforms monolith on stability & recovery",
+          "unit": "% success"
+        },
+        {
+          "metric": "Safe physical hold during 3-second central planner stall",
+          "target_threshold": "100% safe hold via peripheral reflex zone",
+          "unit": "%"
+        },
+        {
+          "metric": "Total active parameter & runtime footprint",
+          "target_threshold": "Full disclosure of fused sum vs monolithic total",
+          "unit": "params / W"
+        }
+      ],
+      "falsification_threshold": "Core thesis (C5 + fused smaller organs > monolith) is falsified on this task if a single monolithic model matches or beats the fused 3-organ assembly under simultaneous stall, drift, and contact disturbance.",
+      "candidates": [
+        {
+          "candidate_id": "fused_three_seam_assembly",
+          "label": "Fused Specialized Assembly (Episodic Router + 200Hz Reflex Policy + Hardware Drift Governor)",
+          "kind": "fused_organ_assembly",
+          "contract_compliance": "QUALIFYING_COMPOSITION_CANDIDATE (C5)",
+          "measured_results": null,
+          "status": "protocol-ready / awaiting measurement"
+        },
+        {
+          "candidate_id": "mono_frontier_end_to_end",
+          "label": "Single Monolithic Frontier Model Baseline (undifferentiated end-to-end loop)",
+          "kind": "monolithic_baseline",
+          "contract_compliance": "FAILS_R2_R5_R6_PRECHECK",
+          "measured_results": null,
+          "status": "protocol-ready / awaiting measurement"
+        }
+      ]
+    }
+  ]
+}

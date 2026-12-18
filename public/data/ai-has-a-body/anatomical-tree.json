@@ -1,0 +1,2043 @@
+{
+  "id": "organism_closure",
+  "label": "Agentic Living Organism Closure",
+  "scale_depth": "d0_organism_closure",
+  "parent_id": null,
+  "boundary_contract": {
+    "quantities": [
+      {
+        "name": "external_physical_perturbations",
+        "kind": "physical",
+        "direction": "in",
+        "units": "SI_field_flux",
+        "notes": "Light, hydrodynamic shear, chemical gradients, mechanical contact, thermal load"
+      },
+      {
+        "name": "world_coupling_actions",
+        "kind": "mechanical",
+        "direction": "out",
+        "units": "N_m_or_growth_flux",
+        "notes": "Physical work, locomotion, manipulation, secretion, or directional growth altering future perturbations"
+      },
+      {
+        "name": "selective_material_exchange",
+        "kind": "material_flux",
+        "direction": "bidirectional",
+        "units": "mol_s^-1",
+        "notes": "Gated thermodynamic and chemical exchange across semi-permeable boundary"
+      }
+    ],
+    "timescale_band_s": {
+      "min_s": 0.000001,
+      "max_s": 3150000000,
+      "band_label": "microsecond_transients_to_lifespan"
+    },
+    "bandwidth_regime": {
+      "description": "Aggregate multi-channel physical coupling across whole boundary",
+      "ceiling": "lineage_and_scale_dependent",
+      "units": "bits_s^-1_and_mol_s^-1"
+    },
+    "precision_noise_floor": "Bounded by thermal kBT, shot noise, and environmental perturbation floor",
+    "loop_participation": "Root circular closure (P2): actions physically alter environment and reshape subsequent boundary perturbations.",
+    "fault_mode": [
+      {
+        "mode": "catastrophic_boundary_rupture",
+        "containment": "Local sealing, clotting, or modular abscission before systemic collapse",
+        "compensable_by_scaling_remainder": false
+      },
+      {
+        "mode": "viability_envelope_exit",
+        "containment": "Multi-timescale anticipatory regulation across nested sub-closures",
+        "compensable_by_scaling_remainder": false
+      }
+    ]
+  },
+  "topology_class": "boundary_epithelial",
+  "comparative_realizations": [
+    {
+      "lineage": "human",
+      "homology_type": "universal_physical_closure",
+      "anatomical_structure": "Intact vertebrate organism enclosed by integumentary and mucosal boundaries",
+      "notes": "Centralized encephalized coordination with deep hierarchical subdivision"
+    },
+    {
+      "lineage": "fish",
+      "homology_type": "universal_physical_closure",
+      "anatomical_structure": "Aquatic vertebrate body coupled to moving fluid medium",
+      "notes": "Hydrodynamic boundary coupling and branchial exchange"
+    },
+    {
+      "lineage": "plant",
+      "homology_type": "universal_physical_closure",
+      "anatomical_structure": "Sessile modular autotroph (shoot-root phytomer architecture)",
+      "notes": "Indeterminate growth; no centralized nervous system"
+    },
+    {
+      "lineage": "cephalopod",
+      "homology_type": "universal_physical_closure",
+      "anatomical_structure": "Soft-bodied coleoid with distributed brachial neural mass",
+      "notes": "High-DOF hydrostatic body with semi-autonomous appendages"
+    },
+    {
+      "lineage": "Physarum",
+      "homology_type": "universal_physical_closure",
+      "anatomical_structure": "Multinucleate acentric plasmodium with plastic boundary",
+      "notes": "Individuation boundary itself fuses and splits reversibly"
+    }
+  ],
+  "criteria_assessment": {
+    "c1_boundary_contract_closure": true,
+    "c2_irreducible_ablation_non_substitutability": true,
+    "c3_interface_modularity_cut_seam": true,
+    "c4_fault_containment_scope": true,
+    "c5_scale_composability": true,
+    "thresholds": "Root viability closure: loss terminates individuation (P1).",
+    "evidence_notes": "Derived directly from P1-P6; no fixed number of first-level splits is assumed."
+  },
+  "termination": {
+    "is_leaf": false,
+    "reason": "not_terminated"
+  },
+  "child_bifurcations": [
+    {
+      "generating_constraint": {
+        "pareto_tradeoff": "Resolution vs coverage and latency (T3) coupled with propagation speed vs spatial extent (T1)",
+        "principles": [
+          "P2",
+          "P3",
+          "P4"
+        ],
+        "conflicting_objectives": [
+          "High spatial/directional resolution over distant or distributed physical fields",
+          "Low-latency wide-field orienting and self-motion rejection under finite channel capacity"
+        ],
+        "specialization_gain_rationale": "Separating dedicated field-sampling surfaces, fast local orienting pathways, and slower analytical streams prevents channel saturation and latency blow-up.",
+        "seam_cost_rationale": "Retinotopic and somatotopic projection tracts impose wiring and delay cost, outweighed by order-of-magnitude latency reduction on orienting reflexes."
+      },
+      "bifurcation_kind": "multiway_split",
+      "children": [
+        {
+          "id": "d1_optical_gaze_architecture",
+          "label": "Image-Forming Optical & Gaze-Orienting Architecture",
+          "scale_depth": "d1_distributed_architecture",
+          "parent_id": "organism_closure",
+          "generating_constraint": {
+            "pareto_tradeoff": "High-acuity spatial sampling vs wide-field rapid orienting under optical aperture and optic-nerve bandwidth limits (T3, T1)",
+            "principles": [
+              "P2",
+              "P3",
+              "P4"
+            ],
+            "conflicting_objectives": [
+              "Resolve fine spatial detail at a distance",
+              "Stabilize and redirect sampling aperture faster than target motion"
+            ],
+            "specialization_gain_rationale": "Coupling an image-forming optical apparatus to a dedicated extraocular plant and subcortical orienting loop lets a narrow high-acuity zone scan a wide field.",
+            "seam_cost_rationale": "Requires reafferent efference-copy seam between gaze actuator commands and visual motion estimation."
+          },
+          "boundary_contract": {
+            "quantities": [
+              {
+                "name": "incident_photon_flux_field",
+                "kind": "optical",
+                "direction": "in",
+                "units": "photons_m^-2_s^-1_sr^-1"
+              },
+              {
+                "name": "gaze_and_head_orienting_torque",
+                "kind": "mechanical",
+                "direction": "out",
+                "units": "N_m"
+              },
+              {
+                "name": "reafferent_efference_copy",
+                "kind": "informational",
+                "direction": "bidirectional",
+                "units": "spikes_s^-1"
+              }
+            ],
+            "timescale_band_s": {
+              "min_s": 0.01,
+              "max_s": 600,
+              "band_label": "reflex_orienting_to_light_adaptation"
+            },
+            "bandwidth_regime": {
+              "description": "Compressed optic-nerve parallel ganglion channels plus fast extraocular command bus",
+              "ceiling": "1e7",
+              "units": "bits_s^-1"
+            },
+            "precision_noise_floor": "Shot-noise limited in scotopic regime; arcminute spatial acuity at fovea",
+            "loop_participation": "Tight closed-loop active vision: saccades and smooth pursuit continuously reposition the optical sensor to cancel slip and acquire targets.",
+            "fault_mode": [
+              {
+                "mode": "gaze_stabilization_loss",
+                "containment": "Vestibulo-ocular and optokinetic backup loops",
+                "compensable_by_scaling_remainder": false
+              },
+              {
+                "mode": "optical_saturation_or_glare",
+                "containment": "Pupillary aperture gating and photoreceptor gain adaptation",
+                "compensable_by_scaling_remainder": false
+              }
+            ]
+          },
+          "topology_class": "localized_encapsulated",
+          "seams": [
+            {
+              "with_node_id": "d1_distributed_hydrodynamic_array",
+              "quantities_crossing": [
+                {
+                  "name": "spatial_orienting_priority",
+                  "kind": "informational",
+                  "direction": "bidirectional"
+                }
+              ],
+              "rate_or_bandwidth": "10-100 Hz",
+              "delay_s": 0.02,
+              "fault_propagation_limit": "Modality loss does not silence alternative spatial orienting channels",
+              "cut_capacity_relative_to_internal_coupling": "0.01"
+            }
+          ],
+          "comparative_realizations": [
+            {
+              "lineage": "human",
+              "homology_type": "phylogenetic_homology",
+              "anatomical_structure": "Binocular camera eyes, extraocular muscles, superior colliculus, LGN-cortical streams",
+              "notes": "Deep foveal specialization with rapid saccadic orienting"
+            },
+            {
+              "lineage": "cephalopod",
+              "homology_type": "convergent_analogy",
+              "anatomical_structure": "Camera eye with everted retina and large optic lobes",
+              "notes": "Independently evolved camera optics solving the same T3 optical trade-off without blind spot"
+            },
+            {
+              "lineage": "plant",
+              "homology_type": "resolved_by_alternative_topology",
+              "anatomical_structure": "Distributed phototropin/phytochrome photoreceptors driving phototropic growth",
+              "notes": "No image-forming eye; light direction resolved via distributed field and slow differential growth"
+            }
+          ],
+          "criteria_assessment": {
+            "c1_boundary_contract_closure": true,
+            "c2_irreducible_ablation_non_substitutability": true,
+            "c3_interface_modularity_cut_seam": true,
+            "c4_fault_containment_scope": true,
+            "c5_scale_composability": true,
+            "thresholds": "Optic nerve cut bandwidth << intraretinal synaptic density; orienting latency < 150 ms.",
+            "evidence_notes": "Classic vertebrate Chain A from derivation Section 4.2."
+          },
+          "termination": {
+            "is_leaf": false,
+            "reason": "not_terminated"
+          },
+          "child_bifurcations": [
+            {
+              "generating_constraint": {
+                "pareto_tradeoff": "Transparent optical protection & image formation vs neural spatial-temporal compression vs fast orienting (T3, T5, T1)",
+                "principles": [
+                  "P1",
+                  "P2",
+                  "P3"
+                ],
+                "conflicting_objectives": [
+                  "Protect optical surface while transmitting maximal light cleanly",
+                  "Compress high-dimensional retinal image through narrow optic-nerve bottleneck",
+                  "Execute sub-100ms orienting reflexes without waiting for slow recognition"
+                ]
+              },
+              "bifurcation_kind": "multiway_split",
+              "children": [
+                {
+                  "id": "d2_image_forming_eye_retina",
+                  "label": "Image-Forming Eye & Retinal Front-End",
+                  "scale_depth": "d2_macro_structure",
+                  "parent_id": "d1_optical_gaze_architecture",
+                  "generating_constraint": {
+                    "pareto_tradeoff": "Optical protection and variable aperture vs dense photon transduction and compression (T3, T5)",
+                    "principles": [
+                      "P1",
+                      "P3"
+                    ],
+                    "conflicting_objectives": [
+                      "Maintain clear focused image across 10 orders of magnitude of luminance",
+                      "Compress ~10^8 photoreceptor signals into ~10^6 optic nerve fibres"
+                    ]
+                  },
+                  "boundary_contract": {
+                    "quantities": [
+                      {
+                        "name": "focused_optical_irradiance",
+                        "kind": "optical",
+                        "direction": "in",
+                        "units": "W_m^-2"
+                      },
+                      {
+                        "name": "optic_nerve_parallel_spike_trains",
+                        "kind": "electrical",
+                        "direction": "out",
+                        "units": "spikes_s^-1"
+                      },
+                      {
+                        "name": "pupillary_accommodation_drive",
+                        "kind": "electrical",
+                        "direction": "in",
+                        "units": "Hz"
+                      }
+                    ],
+                    "timescale_band_s": {
+                      "min_s": 0.001,
+                      "max_s": 1800,
+                      "band_label": "millisecond_transduction_to_dark_adaptation"
+                    },
+                    "bandwidth_regime": {
+                      "description": "Parallel ganglion cell channels through optic nerve bottleneck",
+                      "ceiling": "1e6",
+                      "units": "axons"
+                    },
+                    "precision_noise_floor": "Single-photon sensitivity in dark-adapted rods",
+                    "loop_participation": "Modulated continuously by eye movements (microsaccades prevent adaptation fade) and pupillary feedback.",
+                    "fault_mode": [
+                      {
+                        "mode": "focal_retinal_lesion",
+                        "containment": "Bilateral overlap and saccadic relocation around scotoma",
+                        "compensable_by_scaling_remainder": false
+                      }
+                    ]
+                  },
+                  "topology_class": "localized_encapsulated",
+                  "comparative_realizations": [
+                    {
+                      "lineage": "human",
+                      "homology_type": "phylogenetic_homology",
+                      "anatomical_structure": "Cornea, lens, iris, multilayered inverted retina",
+                      "notes": "Foveated retina"
+                    },
+                    {
+                      "lineage": "fish",
+                      "homology_type": "phylogenetic_homology",
+                      "anatomical_structure": "Spherical lens aquatic eye adapted for water refractive index",
+                      "notes": "Lens moves for accommodation rather than changing shape"
+                    },
+                    {
+                      "lineage": "cephalopod",
+                      "homology_type": "convergent_analogy",
+                      "anatomical_structure": "Everted camera eye with W-shaped pupil",
+                      "notes": "Polarization sensitivity"
+                    }
+                  ],
+                  "criteria_assessment": {
+                    "c1_boundary_contract_closure": true,
+                    "c2_irreducible_ablation_non_substitutability": true,
+                    "c3_interface_modularity_cut_seam": true,
+                    "c4_fault_containment_scope": true,
+                    "c5_scale_composability": true,
+                    "thresholds": "100:1 receptor-to-ganglion compression seam at optic disc."
+                  },
+                  "termination": {
+                    "is_leaf": false,
+                    "reason": "not_terminated"
+                  },
+                  "child_bifurcations": [
+                    {
+                      "generating_constraint": {
+                        "pareto_tradeoff": "Foveal spatial acuity vs peripheral sensitivity and motion coverage (T3)",
+                        "principles": [
+                          "P3",
+                          "P4"
+                        ],
+                        "conflicting_objectives": [
+                          "Maximize angular resolution at gaze center",
+                          "Maximize low-light sensitivity and rapid motion detection across wide field"
+                        ]
+                      },
+                      "bifurcation_kind": "laminar_or_zonal_split",
+                      "children": [
+                        {
+                          "id": "d3_fovea_periphery_retinal_layers",
+                          "label": "Foveal-Peripheral Retinal Laminar Zones",
+                          "scale_depth": "d3_substructure_functional_zone",
+                          "parent_id": "d2_image_forming_eye_retina",
+                          "generating_constraint": {
+                            "pareto_tradeoff": "1:1 cone-to-ganglion acuity vs pooled rod convergence sensitivity (T3)",
+                            "principles": [
+                              "P3"
+                            ],
+                            "conflicting_objectives": [
+                              "High spatial acuity in central 2 degrees",
+                              "High photon-capture sensitivity and flicker/motion coverage in periphery"
+                            ]
+                          },
+                          "boundary_contract": {
+                            "quantities": [
+                              {
+                                "name": "retinal_irradiance_map",
+                                "kind": "optical",
+                                "direction": "in",
+                                "units": "photons_um^-2_s^-1"
+                              },
+                              {
+                                "name": "laminar_contrast_motion_channels",
+                                "kind": "electrical",
+                                "direction": "out",
+                                "units": "mV_and_Hz"
+                              }
+                            ],
+                            "timescale_band_s": {
+                              "min_s": 0.005,
+                              "max_s": 100,
+                              "band_label": "retinal_integration_to_adaptation"
+                            },
+                            "bandwidth_regime": {
+                              "description": "Stratified inner/outer plexiform synaptic layers",
+                              "ceiling": "60+",
+                              "units": "parallel_neuronal_cell_types"
+                            },
+                            "precision_noise_floor": "Lateral-inhibition contrast normalization across luminance decades",
+                            "loop_participation": "Active sampling depends on continuous microsaccadic drift to refresh transient responses.",
+                            "fault_mode": [
+                              {
+                                "mode": "central_foveal_degradation",
+                                "containment": "Peripheral motion and orienting channels remain intact",
+                                "compensable_by_scaling_remainder": false
+                              }
+                            ]
+                          },
+                          "topology_class": "boundary_epithelial",
+                          "comparative_realizations": [
+                            {
+                              "lineage": "human",
+                              "homology_type": "lineage_specific_elaboration",
+                              "anatomical_structure": "Primate avascular fovea + rod-dominated periphery across 5 retinal layers",
+                              "notes": "Extreme T3 zonal split"
+                            },
+                            {
+                              "lineage": "fish",
+                              "homology_type": "phylogenetic_homology",
+                              "anatomical_structure": "Retinal visual streaks or areae tuned to horizon/predator plane",
+                              "notes": "Zonal geometry reflects aquatic niche"
+                            }
+                          ],
+                          "criteria_assessment": {
+                            "c1_boundary_contract_closure": true,
+                            "c2_irreducible_ablation_non_substitutability": true,
+                            "c3_interface_modularity_cut_seam": true,
+                            "c4_fault_containment_scope": true,
+                            "c5_scale_composability": true,
+                            "thresholds": "Distinct pooling ratios (1:1 foveal vs >100:1 peripheral)."
+                          },
+                          "termination": {
+                            "is_leaf": false,
+                            "reason": "not_terminated"
+                          },
+                          "child_bifurcations": [
+                            {
+                              "generating_constraint": {
+                                "pareto_tradeoff": "Tiling across stimulus dimensions: local contrast, temporal change, direction, and chromatic opponency (T3)",
+                                "principles": [
+                                  "P3",
+                                  "P4"
+                                ],
+                                "conflicting_objectives": [
+                                  "Extract local directional motion with millisecond latency",
+                                  "Preserve fine static spatial contrast and chromatic opponency without crosstalk"
+                                ]
+                              },
+                              "bifurcation_kind": "tiling_of_continuous_dimension",
+                              "children": [
+                                {
+                                  "id": "d4_direction_selective_motion_circuit",
+                                  "label": "Direction-Selective Amacrine & Parasol Motion Circuit",
+                                  "scale_depth": "d4_tissue_microcircuit",
+                                  "parent_id": "d3_fovea_periphery_retinal_layers",
+                                  "generating_constraint": {
+                                    "pareto_tradeoff": "Millisecond temporal motion sensitivity vs static spatial acuity (T3, T1)",
+                                    "principles": [
+                                      "P2",
+                                      "P3"
+                                    ],
+                                    "conflicting_objectives": [
+                                      "Detect directional optical slip in <30 ms",
+                                      "Avoid blur from long spatial/temporal integration"
+                                    ]
+                                  },
+                                  "boundary_contract": {
+                                    "quantities": [
+                                      {
+                                        "name": "bipolar_transient_currents",
+                                        "kind": "electrical",
+                                        "direction": "in",
+                                        "units": "pA"
+                                      },
+                                      {
+                                        "name": "direction_selective_ganglion_spikes",
+                                        "kind": "electrical",
+                                        "direction": "out",
+                                        "units": "Hz"
+                                      }
+                                    ],
+                                    "timescale_band_s": {
+                                      "min_s": 0.005,
+                                      "max_s": 0.1,
+                                      "band_label": "fast_motion_transience"
+                                    },
+                                    "bandwidth_regime": {
+                                      "description": "Sparse event-like transient spike trains encoding local velocity vector",
+                                      "ceiling": "200",
+                                      "units": "Hz_per_channel"
+                                    },
+                                    "precision_noise_floor": "Asymmetric starburst-amacrine inhibition suppresses null-direction noise",
+                                    "loop_participation": "Directly feeds optokinetic and collicular gaze-stabilization reflexes.",
+                                    "fault_mode": [
+                                      {
+                                        "mode": "directional_asymmetry_loss",
+                                        "containment": "Isolated to motion channel; static midget contrast channel unaffected",
+                                        "compensable_by_scaling_remainder": false
+                                      }
+                                    ]
+                                  },
+                                  "topology_class": "distributed_field_like",
+                                  "comparative_realizations": [
+                                    {
+                                      "lineage": "human",
+                                      "homology_type": "phylogenetic_homology",
+                                      "anatomical_structure": "Starburst amacrine + direction-selective / parasol ganglion mosaic",
+                                      "notes": "Tiled across retinal surface"
+                                    },
+                                    {
+                                      "lineage": "fish",
+                                      "homology_type": "phylogenetic_homology",
+                                      "anatomical_structure": "Tectal-projecting direction-selective retinal ganglion cells",
+                                      "notes": "Drives optomotor swimming reflex"
+                                    }
+                                  ],
+                                  "criteria_assessment": {
+                                    "c1_boundary_contract_closure": true,
+                                    "c2_irreducible_ablation_non_substitutability": true,
+                                    "c3_interface_modularity_cut_seam": true,
+                                    "c4_fault_containment_scope": true,
+                                    "c5_scale_composability": true,
+                                    "thresholds": "Null-direction suppression ratio > 5:1 within 30 ms."
+                                  },
+                                  "termination": {
+                                    "is_leaf": false,
+                                    "reason": "not_terminated"
+                                  },
+                                  "child_bifurcations": [
+                                    {
+                                      "generating_constraint": {
+                                        "pareto_tradeoff": "Single-photon quantum transduction vs continuous graded synaptic readout (P3)",
+                                        "principles": [
+                                          "P3",
+                                          "P5"
+                                        ],
+                                        "conflicting_objectives": [
+                                          "Amplify single photon absorption above thermal noise",
+                                          "Sustain continuous high-rate transmitter release without depletion"
+                                        ]
+                                      },
+                                      "bifurcation_kind": "binary_split",
+                                      "children": [
+                                        {
+                                          "id": "d5_photoreceptor_ribbon_primitive",
+                                          "label": "Rod/Cone Phototransduction & Ribbon Synapse Primitive",
+                                          "scale_depth": "d5_elementary_primitive",
+                                          "parent_id": "d4_direction_selective_motion_circuit",
+                                          "generating_constraint": {
+                                            "pareto_tradeoff": "Quantum capture sensitivity vs continuous graded synaptic transmission (P3)",
+                                            "principles": [
+                                              "P3"
+                                            ],
+                                            "conflicting_objectives": [
+                                              "Convert discrete photon events to graded potential",
+                                              "Transmit continuous luminance modulation across synaptic cleft"
+                                            ]
+                                          },
+                                          "boundary_contract": {
+                                            "quantities": [
+                                              {
+                                                "name": "absorbed_photons",
+                                                "kind": "optical",
+                                                "direction": "in",
+                                                "units": "photons_s^-1"
+                                              },
+                                              {
+                                                "name": "graded_glutamate_release",
+                                                "kind": "chemical",
+                                                "direction": "out",
+                                                "units": "vesicles_s^-1"
+                                              }
+                                            ],
+                                            "timescale_band_s": {
+                                              "min_s": 0.0001,
+                                              "max_s": 1,
+                                              "band_label": "elementary_transduction"
+                                            },
+                                            "bandwidth_regime": {
+                                              "description": "Continuous tonic vesicle release modulated by membrane hyperpolarization",
+                                              "ceiling": "500",
+                                              "units": "vesicles_s^-1"
+                                            },
+                                            "precision_noise_floor": "Thermal rhodopsin isomerization floor (~0.01 events/s per rod)",
+                                            "loop_participation": "Provides raw physical transduction base for all upstream visual loops.",
+                                            "fault_mode": [
+                                              {
+                                                "mode": "photobleaching_saturation",
+                                                "containment": "Local enzymatic regeneration and horizontal feedback gain shift",
+                                                "compensable_by_scaling_remainder": false
+                                              }
+                                            ]
+                                          },
+                                          "topology_class": "localized_encapsulated",
+                                          "comparative_realizations": [
+                                            {
+                                              "lineage": "human",
+                                              "homology_type": "phylogenetic_homology",
+                                              "anatomical_structure": "Ciliary rod/cone outer segment + synaptic ribbon",
+                                              "notes": "Vertebrate ciliary photoreceptor"
+                                            },
+                                            {
+                                              "lineage": "cephalopod",
+                                              "homology_type": "convergent_analogy",
+                                              "anatomical_structure": "Rhabdomeric microvillar photoreceptor",
+                                              "notes": "Depolarizing cascade solving same photon-to-voltage contract"
+                                            }
+                                          ],
+                                          "criteria_assessment": {
+                                            "c1_boundary_contract_closure": true,
+                                            "c2_irreducible_ablation_non_substitutability": true,
+                                            "c3_interface_modularity_cut_seam": true,
+                                            "c4_fault_containment_scope": true,
+                                            "c5_scale_composability": true,
+                                            "thresholds": "Elementary cellular transduction boundary reached."
+                                          },
+                                          "termination": {
+                                            "is_leaf": true,
+                                            "reason": "elementary_primitive_reached"
+                                          },
+                                          "child_bifurcations": []
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "id": "d4_static_spatial_contrast_patch",
+                                  "label": "Midget Center-Surround Spatial Contrast Circuit",
+                                  "scale_depth": "d4_tissue_microcircuit",
+                                  "parent_id": "d3_fovea_periphery_retinal_layers",
+                                  "generating_constraint": {
+                                    "pareto_tradeoff": "High spatial frequency & chromatic resolution vs temporal motion bandwidth (T3)",
+                                    "principles": [
+                                      "P3"
+                                    ],
+                                    "conflicting_objectives": [
+                                      "Resolve fine spatial and spectral contrast",
+                                      "Compress redundant uniform luminance via center-surround opponency"
+                                    ]
+                                  },
+                                  "boundary_contract": {
+                                    "quantities": [
+                                      {
+                                        "name": "cone_mosaic_graded_potential",
+                                        "kind": "electrical",
+                                        "direction": "in",
+                                        "units": "mV"
+                                      },
+                                      {
+                                        "name": "opponent_contrast_spikes",
+                                        "kind": "electrical",
+                                        "direction": "out",
+                                        "units": "Hz"
+                                      }
+                                    ],
+                                    "timescale_band_s": {
+                                      "min_s": 0.02,
+                                      "max_s": 0.5,
+                                      "band_label": "sustained_spatial_contrast"
+                                    },
+                                    "bandwidth_regime": {
+                                      "description": "Dense foveal parvocellular output channels",
+                                      "ceiling": "100",
+                                      "units": "Hz_per_channel"
+                                    },
+                                    "precision_noise_floor": "Horizontal-cell lateral inhibition removes DC illumination drift",
+                                    "loop_participation": "Operates inside fixational pauses between saccades; requires microsaccadic refresh.",
+                                    "fault_mode": [
+                                      {
+                                        "mode": "chromatic_opponency_loss",
+                                        "containment": "Luminance and motion channels continue functioning",
+                                        "compensable_by_scaling_remainder": false
+                                      }
+                                    ]
+                                  },
+                                  "topology_class": "distributed_field_like",
+                                  "comparative_realizations": [
+                                    {
+                                      "lineage": "human",
+                                      "homology_type": "lineage_specific_elaboration",
+                                      "anatomical_structure": "Foveal midget bipolar + midget ganglion center-surround pathway",
+                                      "notes": "Supports fine form and red-green opponency"
+                                    }
+                                  ],
+                                  "criteria_assessment": {
+                                    "c1_boundary_contract_closure": true,
+                                    "c2_irreducible_ablation_non_substitutability": true,
+                                    "c3_interface_modularity_cut_seam": true,
+                                    "c4_fault_containment_scope": true,
+                                    "c5_scale_composability": true,
+                                    "thresholds": "Spatial Nyquist limit matched to foveal cone spacing."
+                                  },
+                                  "termination": {
+                                    "is_leaf": true,
+                                    "reason": "niche_does_not_reward_further_resolution"
+                                  },
+                                  "child_bifurcations": []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "d2_saccadic_orienting_reafference",
+                  "label": "Subcortical Saccadic Orienting & Reafference Cancellation Loop",
+                  "scale_depth": "d2_macro_structure",
+                  "parent_id": "d1_optical_gaze_architecture",
+                  "generating_constraint": {
+                    "pareto_tradeoff": "Fast ballistic orienting vs perceptual stability during self-motion (T1, P2)",
+                    "principles": [
+                      "P2",
+                      "P4"
+                    ],
+                    "conflicting_objectives": [
+                      "Redirect gaze in <150 ms",
+                      "Distinguish self-generated retinal slip from external world motion"
+                    ]
+                  },
+                  "boundary_contract": {
+                    "quantities": [
+                      {
+                        "name": "retinotopic_salience_map",
+                        "kind": "electrical",
+                        "direction": "in",
+                        "units": "Hz"
+                      },
+                      {
+                        "name": "extraocular_burst_commands",
+                        "kind": "electrical",
+                        "direction": "out",
+                        "units": "Hz"
+                      },
+                      {
+                        "name": "corollary_discharge_cancellation",
+                        "kind": "informational",
+                        "direction": "out",
+                        "units": "ms_aligned_vector"
+                      }
+                    ],
+                    "timescale_band_s": {
+                      "min_s": 0.02,
+                      "max_s": 0.25,
+                      "band_label": "ballistic_orienting"
+                    },
+                    "bandwidth_regime": {
+                      "description": "Low-dimensional 2D vector command + timing-locked corollary discharge",
+                      "ceiling": "50",
+                      "units": "saccades_s^-1_peak_burst"
+                    },
+                    "precision_noise_floor": "Sub-degree endpoint accuracy with cerebellar gain recalibration",
+                    "loop_participation": "Core active-sensing reafference loop: broadcasts motor command copy to visual processing before image shift arrives.",
+                    "fault_mode": [
+                      {
+                        "mode": "reafference_desynchronization",
+                        "containment": "Cerebellar adaptive gain recalibration restores endpoint accuracy",
+                        "compensable_by_scaling_remainder": false
+                      }
+                    ]
+                  },
+                  "topology_class": "localized_encapsulated",
+                  "comparative_realizations": [
+                    {
+                      "lineage": "human",
+                      "homology_type": "phylogenetic_homology",
+                      "anatomical_structure": "Superior colliculus, brainstem burst generators, mediodorsal thalamic corollary discharge",
+                      "notes": "Tightly timed active-sensing seam"
+                    },
+                    {
+                      "lineage": "fish",
+                      "homology_type": "phylogenetic_homology",
+                      "anatomical_structure": "Optic tectum orienting and prey-capture strike circuit",
+                      "notes": "Drives whole-body orienting turn"
+                    }
+                  ],
+                  "criteria_assessment": {
+                    "c1_boundary_contract_closure": true,
+                    "c2_irreducible_ablation_non_substitutability": true,
+                    "c3_interface_modularity_cut_seam": true,
+                    "c4_fault_containment_scope": true,
+                    "c5_scale_composability": true,
+                    "thresholds": "Corollary discharge must lead mechanical eye displacement by 10-30 ms."
+                  },
+                  "termination": {
+                    "is_leaf": true,
+                    "reason": "niche_does_not_reward_further_resolution"
+                  },
+                  "child_bifurcations": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d1_distributed_hydrodynamic_array",
+          "label": "Distributed Hydrodynamic Field-Sensing Array",
+          "scale_depth": "d1_distributed_architecture",
+          "parent_id": "organism_closure",
+          "generating_constraint": {
+            "pareto_tradeoff": "Local hydrodynamic sensitivity vs whole-body spatial field coverage and self-motion rejection (T3, P2)",
+            "principles": [
+              "P2",
+              "P3"
+            ],
+            "conflicting_objectives": [
+              "Measure local water velocity and pressure gradients along entire body",
+              "Reject large self-generated swimming turbulence"
+            ]
+          },
+          "boundary_contract": {
+            "quantities": [
+              {
+                "name": "boundary_layer_fluid_velocity_and_pressure_gradient",
+                "kind": "hydraulic",
+                "direction": "in",
+                "units": "m_s^-1_and_Pa_m^-1"
+              },
+              {
+                "name": "hindbrain_hydrodynamic_field_map",
+                "kind": "electrical",
+                "direction": "out",
+                "units": "spikes_s^-1"
+              }
+            ],
+            "timescale_band_s": {
+              "min_s": 0.002,
+              "max_s": 0.5,
+              "band_label": "hydrodynamic_reflex"
+            },
+            "bandwidth_regime": {
+              "description": "Spatially distributed afferent array along head and trunk",
+              "ceiling": "1e4",
+              "units": "spikes_s^-1"
+            },
+            "precision_noise_floor": "Micrometer-scale fluid displacement sensitivity despite swimming self-motion",
+            "loop_participation": "Directly closes rheotaxis, predator-evasion, and schooling spacing loops in moving water.",
+            "fault_mode": [
+              {
+                "mode": "local_surface_abrasion",
+                "containment": "Distributed redundancy across dozens to hundreds of neuromasts",
+                "compensable_by_scaling_remainder": false
+              }
+            ]
+          },
+          "topology_class": "distributed_field_like",
+          "comparative_realizations": [
+            {
+              "lineage": "fish",
+              "homology_type": "lineage_specific_elaboration",
+              "anatomical_structure": "Cranial and trunk lateral-line system",
+              "notes": "Chain B from derivation Section 4.3"
+            },
+            {
+              "lineage": "human",
+              "homology_type": "absent_bifurcation",
+              "anatomical_structure": "Absent in terrestrial amniotes (inner-ear hair-cell homology retained only internally)",
+              "notes": "Terrestrial air density does not reward body-surface hydrodynamic canals"
+            },
+            {
+              "lineage": "cephalopod",
+              "homology_type": "convergent_analogy",
+              "anatomical_structure": "Epidermal lines of ciliated mechanoreceptors on head and arms",
+              "notes": "Convergent aquatic flow-sensing field"
+            }
+          ],
+          "criteria_assessment": {
+            "c1_boundary_contract_closure": true,
+            "c2_irreducible_ablation_non_substitutability": true,
+            "c3_interface_modularity_cut_seam": true,
+            "c4_fault_containment_scope": true,
+            "c5_scale_composability": true,
+            "thresholds": "Distributed field topology; cannot be replaced by single point sensor."
+          },
+          "termination": {
+            "is_leaf": false,
+            "reason": "not_terminated"
+          },
+          "child_bifurcations": [
+            {
+              "generating_constraint": {
+                "pareto_tradeoff": "Low-frequency flow velocity detection vs high-pass pressure-gradient self-motion filtering (T3)",
+                "principles": [
+                  "P2",
+                  "P3"
+                ],
+                "conflicting_objectives": [
+                  "Sense slow ambient current velocity for rheotaxis",
+                  "Filter out low-frequency DC flow and self-swimming drag to detect prey/predator acceleration"
+                ]
+              },
+              "bifurcation_kind": "binary_split",
+              "children": [
+                {
+                  "id": "d3_canal_neuromast_self_motion_filter",
+                  "label": "Subdermal Canal Neuromast Pressure-Gradient Filter",
+                  "scale_depth": "d3_substructure_functional_zone",
+                  "parent_id": "d1_distributed_hydrodynamic_array",
+                  "generating_constraint": {
+                    "pareto_tradeoff": "Physical mechanical high-pass filtering vs direct ambient velocity coupling (T3, T5)",
+                    "principles": [
+                      "P2",
+                      "P3"
+                    ],
+                    "conflicting_objectives": [
+                      "Attenuate DC bulk flow and swimming noise mechanically before neural encoding",
+                      "Preserve crisp pressure-gradient transients from nearby moving bodies"
+                    ]
+                  },
+                  "boundary_contract": {
+                    "quantities": [
+                      {
+                        "name": "inter_pore_pressure_gradient",
+                        "kind": "hydraulic",
+                        "direction": "in",
+                        "units": "Pa_m^-1"
+                      },
+                      {
+                        "name": "opponent_directional_afferent_modulation",
+                        "kind": "electrical",
+                        "direction": "out",
+                        "units": "Hz"
+                      }
+                    ],
+                    "timescale_band_s": {
+                      "min_s": 0.003,
+                      "max_s": 0.1,
+                      "band_label": "bandpass_hydrodynamic_transient"
+                    },
+                    "bandwidth_regime": {
+                      "description": "Physically high-pass filtered 30-200 Hz acceleration band",
+                      "ceiling": "200",
+                      "units": "Hz"
+                    },
+                    "precision_noise_floor": "Mechanical canal viscosity rejects bulk flow noise prior to transduction",
+                    "loop_participation": "Paired with efferent inhibitory reafference during tail beats to keep escape reflexes armed.",
+                    "fault_mode": [
+                      {
+                        "mode": "canal_pore_fouling",
+                        "containment": "Adjacent canal segments and superficial neuromasts maintain partial coverage",
+                        "compensable_by_scaling_remainder": false
+                      }
+                    ]
+                  },
+                  "topology_class": "segmental_modular",
+                  "comparative_realizations": [
+                    {
+                      "lineage": "fish",
+                      "homology_type": "lineage_specific_elaboration",
+                      "anatomical_structure": "Fluid-filled subdermal lateral-line canals housing recessed neuromasts",
+                      "notes": "Physical pre-filtering reduces downstream neural bandwidth"
+                    }
+                  ],
+                  "criteria_assessment": {
+                    "c1_boundary_contract_closure": true,
+                    "c2_irreducible_ablation_non_substitutability": true,
+                    "c3_interface_modularity_cut_seam": true,
+                    "c4_fault_containment_scope": true,
+                    "c5_scale_composability": true,
+                    "thresholds": "Mechanical high-pass attenuation > 20 dB below 5 Hz."
+                  },
+                  "termination": {
+                    "is_leaf": true,
+                    "reason": "elementary_primitive_reached"
+                  },
+                  "child_bifurcations": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "generating_constraint": {
+        "pareto_tradeoff": "Surface exchange vs volumetric demand (T2) and protection vs selective exchange (T5)",
+        "principles": [
+          "P1",
+          "P3",
+          "P5"
+        ],
+        "conflicting_objectives": [
+          "Exchange gases, fluids, or resources across high surface-area interfaces beyond diffusion limits",
+          "Prevent desiccation, embolism, pathogen entry, and mechanical collapse"
+        ],
+        "specialization_gain_rationale": "Hierarchical branching transport + gated boundary pores resolve the square-cube scaling wall (P3) without exposing interior tissues.",
+        "seam_cost_rationale": "Vascular walls and gated pore complexes consume structural material and active regulation overhead, justified whenever body radius exceeds diffusion length."
+      },
+      "bifurcation_kind": "multiway_split",
+      "children": [
+        {
+          "id": "d1_modular_vascular_exchange_architecture",
+          "label": "Modular Branching Exchange, Vascular Transport & Growth Architecture",
+          "scale_depth": "d1_distributed_architecture",
+          "parent_id": "organism_closure",
+          "generating_constraint": {
+            "pareto_tradeoff": "Surface area for resource uptake vs mechanical support and long-distance bulk transport (T2, T4)",
+            "principles": [
+              "P1",
+              "P3",
+              "P5"
+            ],
+            "conflicting_objectives": [
+              "Maximize distributed exchange area across spatially separated resource pools",
+              "Maintain structural stability and tolerate partial modular loss"
+            ]
+          },
+          "boundary_contract": {
+            "quantities": [
+              {
+                "name": "gas_and_solute_exchange_flux",
+                "kind": "material_flux",
+                "direction": "bidirectional",
+                "units": "mmol_m^-2_s^-1"
+              },
+              {
+                "name": "hydraulic_tension_and_pressure_flow",
+                "kind": "hydraulic",
+                "direction": "bidirectional",
+                "units": "MPa_and_mL_s^-1"
+              },
+              {
+                "name": "morphogenetic_growth_allocation",
+                "kind": "chemical",
+                "direction": "out",
+                "units": "hormone_flux"
+              }
+            ],
+            "timescale_band_s": {
+              "min_s": 1,
+              "max_s": 31500000,
+              "band_label": "stomatal_seconds_to_seasonal_growth"
+            },
+            "bandwidth_regime": {
+              "description": "Mass-flow vascular conductance plus slow chemical/hydraulic signaling",
+              "ceiling": "MPa_tension_limited",
+              "units": "mmol_s^-1"
+            },
+            "precision_noise_floor": "Hydraulic cavitation threshold and osmotic turgor bounds",
+            "loop_participation": "Closed feedback between external humidity/CO2/light, hydraulic tension, pore conductance, and new organ growth.",
+            "fault_mode": [
+              {
+                "mode": "hydraulic_embolism_or_herbivory_loss",
+                "containment": "Pit-membrane cavitation isolation and modular organ abscission/regrowth",
+                "compensable_by_scaling_remainder": false
+              }
+            ]
+          },
+          "topology_class": "branching_vascular",
+          "comparative_realizations": [
+            {
+              "lineage": "plant",
+              "homology_type": "lineage_specific_elaboration",
+              "anatomical_structure": "Shoot-root axis of repeated phytomers, vascular bundles, and apical/lateral meristems",
+              "notes": "Chain C from derivation Section 4.4"
+            },
+            {
+              "lineage": "human",
+              "homology_type": "convergent_analogy",
+              "anatomical_structure": "Pulmonary alveolar tree + closed cardiovascular arterial-capillary-venous network",
+              "notes": "Convergent T2 fractal branching solving diffusion limit in animal lineage"
+            },
+            {
+              "lineage": "fish",
+              "homology_type": "convergent_analogy",
+              "anatomical_structure": "Counter-current gill lamellae + single-circuit vascular loop",
+              "notes": "Aquatic medium convergent analogue for T2/T5 exchange"
+            }
+          ],
+          "criteria_assessment": {
+            "c1_boundary_contract_closure": true,
+            "c2_irreducible_ablation_non_substitutability": true,
+            "c3_interface_modularity_cut_seam": true,
+            "c4_fault_containment_scope": true,
+            "c5_scale_composability": true,
+            "thresholds": "Required whenever body dimension exceeds ~1 mm diffusion scale."
+          },
+          "termination": {
+            "is_leaf": false,
+            "reason": "not_terminated"
+          },
+          "child_bifurcations": [
+            {
+              "generating_constraint": {
+                "pareto_tradeoff": "Gated boundary exchange vs high-conductance embolism-safe bulk transport vs indeterminate organ regeneration (T5, T2, T6)",
+                "principles": [
+                  "P1",
+                  "P3",
+                  "P5",
+                  "P6"
+                ],
+                "conflicting_objectives": [
+                  "Admit CO2 while minimizing water vapor loss",
+                  "Transport water under negative pressure without catastrophic cavitation",
+                  "Continuously generate replacement organs toward resource gradients"
+                ]
+              },
+              "bifurcation_kind": "multiway_split",
+              "children": [
+                {
+                  "id": "d3_stomatal_gated_exchange",
+                  "label": "Epidermal Stomatal Gated-Exchange Complex",
+                  "scale_depth": "d3_substructure_functional_zone",
+                  "parent_id": "d1_modular_vascular_exchange_architecture",
+                  "generating_constraint": {
+                    "pareto_tradeoff": "CO2 uptake vs transpirational water loss across impermeable cuticle (T5)",
+                    "principles": [
+                      "P1",
+                      "P3",
+                      "P4"
+                    ],
+                    "conflicting_objectives": [
+                      "Maximize carbon flux during light availability",
+                      "Prevent lethal hydraulic desiccation during drought"
+                    ]
+                  },
+                  "boundary_contract": {
+                    "quantities": [
+                      {
+                        "name": "co2_influx",
+                        "kind": "chemical",
+                        "direction": "in",
+                        "units": "umol_m^-2_s^-1"
+                      },
+                      {
+                        "name": "h2o_vapor_efflux",
+                        "kind": "chemical",
+                        "direction": "out",
+                        "units": "mmol_m^-2_s^-1"
+                      },
+                      {
+                        "name": "abscisic_acid_and_hydraulic_tension",
+                        "kind": "chemical",
+                        "direction": "in",
+                        "units": "uM_and_MPa"
+                      }
+                    ],
+                    "timescale_band_s": {
+                      "min_s": 10,
+                      "max_s": 3600,
+                      "band_label": "aperture_regulation"
+                    },
+                    "bandwidth_regime": {
+                      "description": "Thousands of parallel locally autonomous micro-valves per cm^2",
+                      "ceiling": "1e4",
+                      "units": "pores_cm^-2"
+                    },
+                    "precision_noise_floor": "Direct local sensing of CO2, VPD, blue light, and guard-cell turgor",
+                    "loop_participation": "Local autonomous closed loop operating without any central nervous system.",
+                    "fault_mode": [
+                      {
+                        "mode": "stuck_open_pore",
+                        "containment": "Local isolation among thousands of parallel stomatal units",
+                        "compensable_by_scaling_remainder": false
+                      }
+                    ]
+                  },
+                  "topology_class": "boundary_epithelial",
+                  "comparative_realizations": [
+                    {
+                      "lineage": "plant",
+                      "homology_type": "lineage_specific_elaboration",
+                      "anatomical_structure": "Guard-cell pairs + subsidiary cells embedded in waxy leaf epidermis",
+                      "notes": "Local mechanical-hydraulic gating via anisotropic cellulose microfibrils"
+                    },
+                    {
+                      "lineage": "human",
+                      "homology_type": "convergent_analogy",
+                      "anatomical_structure": "Bronchiolar smooth-muscle airway gating + alveolar surfactant barrier",
+                      "notes": "Different tissue lineage solving T5 selective gas exchange"
+                    }
+                  ],
+                  "criteria_assessment": {
+                    "c1_boundary_contract_closure": true,
+                    "c2_irreducible_ablation_non_substitutability": true,
+                    "c3_interface_modularity_cut_seam": true,
+                    "c4_fault_containment_scope": true,
+                    "c5_scale_composability": true,
+                    "thresholds": "Dynamic conductance modulation > 10:1 between open and closed states."
+                  },
+                  "termination": {
+                    "is_leaf": false,
+                    "reason": "not_terminated"
+                  },
+                  "child_bifurcations": [
+                    {
+                      "generating_constraint": {
+                        "pareto_tradeoff": "Osmotic ion-pumping actuation vs mechanical pore geometry (T4, T5)",
+                        "principles": [
+                          "P3",
+                          "P4"
+                        ],
+                        "conflicting_objectives": [
+                          "Convert chemical/light signals into rapid turgor change",
+                          "Translate isotropic pressure into directional pore opening"
+                        ]
+                      },
+                      "bifurcation_kind": "binary_split",
+                      "children": [
+                        {
+                          "id": "d4_guard_cell_turgor_seam",
+                          "label": "Guard-Cell Ion-Channel & Microfibril Turgor Actuator",
+                          "scale_depth": "d4_tissue_microcircuit",
+                          "parent_id": "d3_stomatal_gated_exchange",
+                          "generating_constraint": {
+                            "pareto_tradeoff": "Fast reversible osmotic pressure vs structural wall restraint (T4)",
+                            "principles": [
+                              "P3"
+                            ],
+                            "conflicting_objectives": [
+                              "Generate MPa-scale turgor swings via K+/anion/water flux",
+                              "Constrain radial expansion via cellulose microfibrils to bow the pore open"
+                            ]
+                          },
+                          "boundary_contract": {
+                            "quantities": [
+                              {
+                                "name": "potassium_and_water_flux",
+                                "kind": "chemical",
+                                "direction": "bidirectional",
+                                "units": "pmol_s^-1"
+                              },
+                              {
+                                "name": "pore_aperture_area",
+                                "kind": "mechanical",
+                                "direction": "out",
+                                "units": "um^2"
+                              }
+                            ],
+                            "timescale_band_s": {
+                              "min_s": 10,
+                              "max_s": 1800,
+                              "band_label": "turgor_actuation"
+                            },
+                            "bandwidth_regime": {
+                              "description": "Local membrane channel + aquaporin conductance",
+                              "ceiling": "0.1",
+                              "units": "Hz"
+                            },
+                            "precision_noise_floor": "Direct electrochemical potential balance across plasma membrane",
+                            "loop_participation": "Directly couples local light/CO2/ABA receptors to physical pore geometry.",
+                            "fault_mode": [
+                              {
+                                "mode": "membrane_leakage",
+                                "containment": "Loss of turgor fails safe to closed pore state",
+                                "compensable_by_scaling_remainder": false
+                              }
+                            ]
+                          },
+                          "topology_class": "localized_encapsulated",
+                          "comparative_realizations": [
+                            {
+                              "lineage": "plant",
+                              "homology_type": "lineage_specific_elaboration",
+                              "anatomical_structure": "Guard-cell pair with radial cellulose microfibrils, H+-ATPase, K+ channels, aquaporins",
+                              "notes": "Fail-safe mechanical closure upon pressure loss"
+                            }
+                          ],
+                          "criteria_assessment": {
+                            "c1_boundary_contract_closure": true,
+                            "c2_irreducible_ablation_non_substitutability": true,
+                            "c3_interface_modularity_cut_seam": true,
+                            "c4_fault_containment_scope": true,
+                            "c5_scale_composability": true,
+                            "thresholds": "Fail-closed default under hydraulic collapse."
+                          },
+                          "termination": {
+                            "is_leaf": true,
+                            "reason": "elementary_primitive_reached"
+                          },
+                          "child_bifurcations": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "d3_meristematic_indeterminate_repair",
+                  "label": "Apical & Lateral Meristematic Morphogenetic Zone",
+                  "scale_depth": "d3_substructure_functional_zone",
+                  "parent_id": "d1_modular_vascular_exchange_architecture",
+                  "generating_constraint": {
+                    "pareto_tradeoff": "Plasticity vs stability (T6) and local wear/damage recovery (P5)",
+                    "principles": [
+                      "P5",
+                      "P6"
+                    ],
+                    "conflicting_objectives": [
+                      "Preserve undifferentiated stem-cell niche against somatic drift",
+                      "Continuously emit differentiated organs oriented toward environmental gradients"
+                    ]
+                  },
+                  "boundary_contract": {
+                    "quantities": [
+                      {
+                        "name": "auxin_and_resource_gradients",
+                        "kind": "chemical",
+                        "direction": "in",
+                        "units": "nM_mm^-1"
+                      },
+                      {
+                        "name": "newly_differentiated_phytomer_modules",
+                        "kind": "material_flux",
+                        "direction": "out",
+                        "units": "organs_week^-1"
+                      }
+                    ],
+                    "timescale_band_s": {
+                      "min_s": 86400,
+                      "max_s": 31500000,
+                      "band_label": "developmental_morphogenesis"
+                    },
+                    "bandwidth_regime": {
+                      "description": "Slow morphogen-guided tissue patterning and indeterminate replacement",
+                      "ceiling": "developmental",
+                      "units": "cells_day^-1"
+                    },
+                    "precision_noise_floor": "Stem-cell niche feedback (CLAVATA-WUSCHEL-like) stabilizes zone size",
+                    "loop_participation": "Closes slow trophic movement loop: sessile body physically grows toward light and water.",
+                    "fault_mode": [
+                      {
+                        "mode": "apical_meristem_destruction",
+                        "containment": "Release of apical dominance activates dormant axillary meristems",
+                        "compensable_by_scaling_remainder": false
+                      }
+                    ]
+                  },
+                  "topology_class": "segmental_modular",
+                  "comparative_realizations": [
+                    {
+                      "lineage": "plant",
+                      "homology_type": "lineage_specific_elaboration",
+                      "anatomical_structure": "Shoot/root apical meristems + vascular cambium",
+                      "notes": "Enables lifelong organ generation and modular damage recovery"
+                    },
+                    {
+                      "lineage": "human",
+                      "homology_type": "absent_bifurcation",
+                      "anatomical_structure": "Determinate body plan with tissue-restricted adult stem niches (marrow, gut crypts)",
+                      "notes": "Cannot regrow whole limbs or organs"
+                    }
+                  ],
+                  "criteria_assessment": {
+                    "c1_boundary_contract_closure": true,
+                    "c2_irreducible_ablation_non_substitutability": true,
+                    "c3_interface_modularity_cut_seam": true,
+                    "c4_fault_containment_scope": true,
+                    "c5_scale_composability": true,
+                    "thresholds": "Dormant backup meristems preserve viability after apical loss."
+                  },
+                  "termination": {
+                    "is_leaf": true,
+                    "reason": "niche_does_not_reward_further_resolution"
+                  },
+                  "child_bifurcations": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "generating_constraint": {
+        "pareto_tradeoff": "Local autonomy vs global consistency (T7) and rigidity vs compliance (T4)",
+        "principles": [
+          "P2",
+          "P3",
+          "P4",
+          "P5"
+        ],
+        "conflicting_objectives": [
+          "Coordinate high-degree-of-freedom physical contact faster than round-trip central conduction delay",
+          "Maintain coherent whole-body intent without central bandwidth explosion"
+        ],
+        "specialization_gain_rationale": "Delegating local contact, compliance, and reflexive stabilization to peripheral ganglionic/spinal loops lets central circuits issue compact low-bandwidth goal modulations.",
+        "seam_cost_rationale": "Requires conflict-resolution arbitration seam between local reflex autonomy and global trajectory commands."
+      },
+      "bifurcation_kind": "multiway_split",
+      "children": [
+        {
+          "id": "d1_distributed_brachial_coordination",
+          "label": "Distributed Appendage & High-DOF Contact Architecture",
+          "scale_depth": "d1_distributed_architecture",
+          "parent_id": "organism_closure",
+          "generating_constraint": {
+            "pareto_tradeoff": "High-DOF compliant manipulation vs central coordination bandwidth (T7, T4)",
+            "principles": [
+              "P2",
+              "P3",
+              "P4"
+            ],
+            "conflicting_objectives": [
+              "Control effectively infinite degrees of freedom in soft/multi-joint contact",
+              "Avoid central bottleneck and long-axon latency"
+            ]
+          },
+          "boundary_contract": {
+            "quantities": [
+              {
+                "name": "global_goal_modulation",
+                "kind": "informational",
+                "direction": "in",
+                "units": "low_dim_command_vector"
+              },
+              {
+                "name": "local_contact_force_and_chemistry",
+                "kind": "mechanical",
+                "direction": "bidirectional",
+                "units": "N_and_uM"
+              }
+            ],
+            "timescale_band_s": {
+              "min_s": 0.005,
+              "max_s": 10,
+              "band_label": "local_reflex_to_tactical_grasp"
+            },
+            "bandwidth_regime": {
+              "description": "Low-bandwidth central descending tract over massive peripheral sensorimotor bandwidth",
+              "ceiling": "1e5",
+              "units": "peripheral_neurons_per_arm_tract_ratio"
+            },
+            "precision_noise_floor": "Local tactile/chemosensory feedback resolves contact without visual guidance",
+            "loop_participation": "Nested closed loops: peripheral arm executes reach/grasp/bend dynamics while central brain sets directional bias.",
+            "fault_mode": [
+              {
+                "mode": "appendage_severance_or_entanglement",
+                "containment": "Autotomy or local ganglionic isolation; remaining appendages continue operating",
+                "compensable_by_scaling_remainder": false
+              }
+            ]
+          },
+          "topology_class": "segmental_modular",
+          "comparative_realizations": [
+            {
+              "lineage": "cephalopod",
+              "homology_type": "lineage_specific_elaboration",
+              "anatomical_structure": "Octopus 8 arms with axial nerve cords containing majority of organism's neurons",
+              "notes": "Chain D from derivation Section 4.5"
+            },
+            {
+              "lineage": "human",
+              "homology_type": "convergent_analogy",
+              "anatomical_structure": "Spinal central pattern generators & stretch reflex arcs beneath corticospinal tract",
+              "notes": "Rigid-lever articulated variant resolving T7 with stronger centralization"
+            },
+            {
+              "lineage": "plant",
+              "homology_type": "resolved_by_alternative_topology",
+              "anatomical_structure": "Thigmotropic tendril coiling via local differential cell elongation",
+              "notes": "Slow mechanical contact closure without neurons"
+            }
+          ],
+          "criteria_assessment": {
+            "c1_boundary_contract_closure": true,
+            "c2_irreducible_ablation_non_substitutability": true,
+            "c3_interface_modularity_cut_seam": true,
+            "c4_fault_containment_scope": true,
+            "c5_scale_composability": true,
+            "thresholds": "Peripheral loop remains executable transiently even when central input is paused."
+          },
+          "termination": {
+            "is_leaf": false,
+            "reason": "not_terminated"
+          },
+          "child_bifurcations": [
+            {
+              "generating_constraint": {
+                "pareto_tradeoff": "Fast local contact reflex & constant-volume hydrostat vs slow episodic goal routing (T1, T7, T4)",
+                "principles": [
+                  "P2",
+                  "P4"
+                ],
+                "conflicting_objectives": [
+                  "Close tactile-force loop in 10-50 ms locally",
+                  "Route multi-step behavioral priorities across whole body on 1-100 s timescale"
+                ]
+              },
+              "bifurcation_kind": "binary_split",
+              "children": [
+                {
+                  "id": "d3_local_brachial_reflex_zone",
+                  "label": "Local Brachial/Spinal Sensorimotor Reflex Zone",
+                  "scale_depth": "d3_substructure_functional_zone",
+                  "parent_id": "d1_distributed_brachial_coordination",
+                  "generating_constraint": {
+                    "pareto_tradeoff": "Millisecond local contact stabilization vs centralized planning delay (T1, T7)",
+                    "principles": [
+                      "P2",
+                      "P3"
+                    ],
+                    "conflicting_objectives": [
+                      "Stabilize grip/posture within 10-50 ms of slip",
+                      "Operate autonomously with minimal ascending bandwidth"
+                    ]
+                  },
+                  "boundary_contract": {
+                    "quantities": [
+                      {
+                        "name": "local_tactile_proprioceptive_strain",
+                        "kind": "mechanical",
+                        "direction": "in",
+                        "units": "N_and_rad_s^-1"
+                      },
+                      {
+                        "name": "local_muscular_hydrostat_or_joint_torque",
+                        "kind": "mechanical",
+                        "direction": "out",
+                        "units": "N_m"
+                      },
+                      {
+                        "name": "descending_gain_and_setpoint",
+                        "kind": "informational",
+                        "direction": "in",
+                        "units": "Hz"
+                      }
+                    ],
+                    "timescale_band_s": {
+                      "min_s": 0.01,
+                      "max_s": 0.1,
+                      "band_label": "fast_contact_reflex"
+                    },
+                    "bandwidth_regime": {
+                      "description": "50-200 Hz closed-loop local force/kinematic regulation",
+                      "ceiling": "200",
+                      "units": "Hz"
+                    },
+                    "precision_noise_floor": "Sub-millimeter slip detection and compliant force damping",
+                    "loop_participation": "Immediate physical contact feedback loop; cannot function open-loop.",
+                    "fault_mode": [
+                      {
+                        "mode": "local_actuator_drift_or_slip",
+                        "containment": "Immediate reflexive compliance and force redistribution to adjacent segments",
+                        "compensable_by_scaling_remainder": false
+                      }
+                    ]
+                  },
+                  "topology_class": "segmental_modular",
+                  "comparative_realizations": [
+                    {
+                      "lineage": "cephalopod",
+                      "homology_type": "lineage_specific_elaboration",
+                      "anatomical_structure": "Brachial & sucker ganglia coupled to transverse/longitudinal/oblique hydrostat musculature",
+                      "notes": "Executes bend propagation and sucker adhesion locally"
+                    },
+                    {
+                      "lineage": "human",
+                      "homology_type": "convergent_analogy",
+                      "anatomical_structure": "Spinal monosynaptic/polysynaptic reflex arc + muscle spindles + Golgi tendon organs",
+                      "notes": "Fast 20-50 ms limb stabilization before cortical arrival"
+                    }
+                  ],
+                  "criteria_assessment": {
+                    "c1_boundary_contract_closure": true,
+                    "c2_irreducible_ablation_non_substitutability": true,
+                    "c3_interface_modularity_cut_seam": true,
+                    "c4_fault_containment_scope": true,
+                    "c5_scale_composability": true,
+                    "thresholds": "Loop closure latency <= 50 ms under load disturbance."
+                  },
+                  "termination": {
+                    "is_leaf": true,
+                    "reason": "niche_does_not_reward_further_resolution"
+                  },
+                  "child_bifurcations": []
+                },
+                {
+                  "id": "d2_episodic_deliberative_routing",
+                  "label": "Slow Episodic Goal-Routing & Action-Selection Center",
+                  "scale_depth": "d2_macro_structure",
+                  "parent_id": "d1_distributed_brachial_coordination",
+                  "generating_constraint": {
+                    "pareto_tradeoff": "Slow global multi-objective coherence vs fast local reactivity (T1, T7)",
+                    "principles": [
+                      "P4",
+                      "P6"
+                    ],
+                    "conflicting_objectives": [
+                      "Integrate cross-modal state and long-horizon trade-offs",
+                      "Issue compact setpoint/policy modulations without micromanaging fast actuators"
+                    ]
+                  },
+                  "boundary_contract": {
+                    "quantities": [
+                      {
+                        "name": "compressed_cross_modal_state_summaries",
+                        "kind": "informational",
+                        "direction": "in",
+                        "units": "low_rate_events_s^-1"
+                      },
+                      {
+                        "name": "behavioral_setpoints_and_inhibitory_gates",
+                        "kind": "informational",
+                        "direction": "out",
+                        "units": "goal_vectors_s^-1"
+                      }
+                    ],
+                    "timescale_band_s": {
+                      "min_s": 1,
+                      "max_s": 100,
+                      "band_label": "tactical_deliberative"
+                    },
+                    "bandwidth_regime": {
+                      "description": "Low-rate, high-level policy selection and mode switching",
+                      "ceiling": "10",
+                      "units": "decisions_s^-1"
+                    },
+                    "precision_noise_floor": "Tolerant of noisy sensory summaries; relies on peripheral zones for physical precision",
+                    "loop_participation": "Closes slow outer loop: selects goals and monitors outcome residuals against viability expectations.",
+                    "fault_mode": [
+                      {
+                        "mode": "deliberative_stall_or_latency_spike",
+                        "containment": "Peripheral reflex and postural zones hold safe physical state during stall",
+                        "compensable_by_scaling_remainder": false
+                      }
+                    ]
+                  },
+                  "topology_class": "localized_encapsulated",
+                  "comparative_realizations": [
+                    {
+                      "lineage": "human",
+                      "homology_type": "lineage_specific_elaboration",
+                      "anatomical_structure": "Prefrontal-basal ganglia action-selection loop",
+                      "notes": "Slow deliberative modulation over fast subcortical/spinal loops"
+                    },
+                    {
+                      "lineage": "cephalopod",
+                      "homology_type": "convergent_analogy",
+                      "anatomical_structure": "Vertical lobe & supraesophageal brain centers",
+                      "notes": "High-level behavioral gating over autonomous arms"
+                    },
+                    {
+                      "lineage": "Physarum",
+                      "homology_type": "absent_bifurcation",
+                      "anatomical_structure": "No centralized deliberative center; routing emerges from distributed flow reinforcement",
+                      "notes": "T7 resolved entirely without centralization"
+                    }
+                  ],
+                  "criteria_assessment": {
+                    "c1_boundary_contract_closure": true,
+                    "c2_irreducible_ablation_non_substitutability": true,
+                    "c3_interface_modularity_cut_seam": true,
+                    "c4_fault_containment_scope": true,
+                    "c5_scale_composability": true,
+                    "thresholds": "Must not sit inside <100 ms critical physical stabilization path."
+                  },
+                  "termination": {
+                    "is_leaf": true,
+                    "reason": "niche_does_not_reward_further_resolution"
+                  },
+                  "child_bifurcations": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "generating_constraint": {
+        "pareto_tradeoff": "Transport efficiency vs structural plasticity and decentralized foraging without fixed organs (T2, T6, T7)",
+        "principles": [
+          "P1",
+          "P2",
+          "P5",
+          "P6"
+        ],
+        "conflicting_objectives": [
+          "Move resources and signals across centimeter-to-meter distances beyond diffusion",
+          "Rewire, fuse, and prune topology continuously as resource geometry changes"
+        ],
+        "specialization_gain_rationale": "Flow-reinforced contractile tubes achieve near-optimal transport networks without a fixed skeleton or central controller.",
+        "seam_cost_rationale": "Continuous cytoskeletal remodeling trades off peak mechanical speed for extreme fault tolerance and morphological plasticity."
+      },
+      "bifurcation_kind": "binary_split",
+      "children": [
+        {
+          "id": "d2_acentric_plastic_tube_remodeling",
+          "label": "Acentric Flow-Reinforced Tubular Network",
+          "scale_depth": "d2_macro_structure",
+          "parent_id": "organism_closure",
+          "generating_constraint": {
+            "pareto_tradeoff": "Transport conductance vs network construction cost and fault resilience (T2, T6)",
+            "principles": [
+              "P2",
+              "P3",
+              "P5"
+            ],
+            "conflicting_objectives": [
+              "Minimize transport resistance between active resource nodes",
+              "Retain redundant loops to survive physical severing"
+            ]
+          },
+          "boundary_contract": {
+            "quantities": [
+              {
+                "name": "shuttle_streaming_cytoplasmic_flux",
+                "kind": "hydraulic",
+                "direction": "bidirectional",
+                "units": "uL_s^-1"
+              },
+              {
+                "name": "local_chemical_attractant_repellent",
+                "kind": "chemical",
+                "direction": "in",
+                "units": "uM"
+              }
+            ],
+            "timescale_band_s": {
+              "min_s": 30,
+              "max_s": 86400,
+              "band_label": "peristaltic_oscillation_to_network_rewiring"
+            },
+            "bandwidth_regime": {
+              "description": "Distributed oscillatory contraction waves (~1-2 min period) driving bidirectional shuttle streaming",
+              "ceiling": "0.02",
+              "units": "Hz_oscillation"
+            },
+            "precision_noise_floor": "Local shear-stress feedback thickens high-flow tubes and prunes idle ones",
+            "loop_participation": "Physical morphology IS the computation: resource contact alters local oscillation frequency, redirecting mass flow and rewiring the body.",
+            "fault_mode": [
+              {
+                "mode": "tube_severing_or_fragmentation",
+                "containment": "Fragments seal independently and continue foraging as viable sub-individuals",
+                "compensable_by_scaling_remainder": false
+              }
+            ]
+          },
+          "topology_class": "plastic_variable",
+          "comparative_realizations": [
+            {
+              "lineage": "Physarum",
+              "homology_type": "lineage_specific_elaboration",
+              "anatomical_structure": "Plasmodial ectoplasmic/endoplasmic shuttle-streaming tubular network",
+              "notes": "Chain E from derivation Section 4.6"
+            },
+            {
+              "lineage": "human",
+              "homology_type": "convergent_analogy",
+              "anatomical_structure": "Shear-stress-guided microvascular angiogenesis and pruning",
+              "notes": "Local flow-driven remodeling embedded inside a fixed macro-body"
+            }
+          ],
+          "criteria_assessment": {
+            "c1_boundary_contract_closure": true,
+            "c2_irreducible_ablation_non_substitutability": true,
+            "c3_interface_modularity_cut_seam": true,
+            "c4_fault_containment_scope": true,
+            "c5_scale_composability": true,
+            "thresholds": "Topology adapts directly to flux without central routing table."
+          },
+          "termination": {
+            "is_leaf": false,
+            "reason": "not_terminated"
+          },
+          "child_bifurcations": [
+            {
+              "generating_constraint": {
+                "pareto_tradeoff": "Rhythmic peristaltic pumping vs structural containment of flowing endoplasm (T4, T2)",
+                "principles": [
+                  "P3",
+                  "P4"
+                ],
+                "conflicting_objectives": [
+                  "Generate coordinated radial contraction waves",
+                  "Maintain flexible pressure-bearing tube wall"
+                ]
+              },
+              "bifurcation_kind": "laminar_or_zonal_split",
+              "children": [
+                {
+                  "id": "d4_actomyosin_calcium_oscillator",
+                  "label": "Actomyosin Cortex & Calcium Wave Oscillator",
+                  "scale_depth": "d4_tissue_microcircuit",
+                  "parent_id": "d2_acentric_plastic_tube_remodeling",
+                  "generating_constraint": {
+                    "pareto_tradeoff": "Local biochemical oscillation vs long-range hydrodynamic phase coupling (P4)",
+                    "principles": [
+                      "P3",
+                      "P4"
+                    ],
+                    "conflicting_objectives": [
+                      "Sustain local contractile rhythm",
+                      "Couple phase across network via fluid pressure and chemical advection"
+                    ]
+                  },
+                  "boundary_contract": {
+                    "quantities": [
+                      {
+                        "name": "intracellular_calcium_oscillation",
+                        "kind": "chemical",
+                        "direction": "bidirectional",
+                        "units": "uM"
+                      },
+                      {
+                        "name": "radial_contractile_stress",
+                        "kind": "mechanical",
+                        "direction": "out",
+                        "units": "Pa"
+                      }
+                    ],
+                    "timescale_band_s": {
+                      "min_s": 30,
+                      "max_s": 180,
+                      "band_label": "biochemical_peristaltic_cycle"
+                    },
+                    "bandwidth_regime": {
+                      "description": "Locally coupled nonlinear chemical-mechanical oscillators",
+                      "ceiling": "0.03",
+                      "units": "Hz"
+                    },
+                    "precision_noise_floor": "Phase-locked across centimeter-scale tubes",
+                    "loop_participation": "Directly translates local nutrient/stress chemistry into frequency shifts that steer whole-organism flow.",
+                    "fault_mode": [
+                      {
+                        "mode": "local_oscillator_desync",
+                        "containment": "Hydrodynamic coupling re-entrains neighboring segments",
+                        "compensable_by_scaling_remainder": false
+                      }
+                    ]
+                  },
+                  "topology_class": "reticulate_network",
+                  "comparative_realizations": [
+                    {
+                      "lineage": "Physarum",
+                      "homology_type": "lineage_specific_elaboration",
+                      "anatomical_structure": "Ectoplasmic actomyosin cortex with Ca2+ oscillatory domains",
+                      "notes": "Elementary distributed actuation-computation primitive"
+                    }
+                  ],
+                  "criteria_assessment": {
+                    "c1_boundary_contract_closure": true,
+                    "c2_irreducible_ablation_non_substitutability": true,
+                    "c3_interface_modularity_cut_seam": true,
+                    "c4_fault_containment_scope": true,
+                    "c5_scale_composability": true,
+                    "thresholds": "Self-sustaining peristaltic phase wave."
+                  },
+                  "termination": {
+                    "is_leaf": true,
+                    "reason": "elementary_primitive_reached"
+                  },
+                  "child_bifurcations": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "generating_constraint": {
+        "pareto_tradeoff": "Protection vs selective exchange (T5) and stability vs adaptive recalibration under irreversible wear (T6, P5)",
+        "principles": [
+          "P1",
+          "P4",
+          "P5"
+        ],
+        "conflicting_objectives": [
+          "Contain local physical faults, intrusions, and parameter drift before cascade",
+          "Avoid shutting down healthy cross-boundary exchange or degrading nominal throughput"
+        ],
+        "specialization_gain_rationale": "Dedicated local quarantine seams and continuous drift-recalibration loops isolate failures at low cost without requiring global system halts.",
+        "seam_cost_rationale": "Monitoring and isolation gates consume bounded overhead, preventing catastrophic whole-body collapse."
+      },
+      "bifurcation_kind": "binary_split",
+      "children": [
+        {
+          "id": "d2_local_boundary_containment",
+          "label": "Local Boundary Fault-Containment & Quarantine Seam",
+          "scale_depth": "d2_macro_structure",
+          "parent_id": "organism_closure",
+          "generating_constraint": {
+            "pareto_tradeoff": "Rapid non-specific local containment vs low false-positive disruption of normal exchange (T5, P5)",
+            "principles": [
+              "P1",
+              "P5"
+            ],
+            "conflicting_objectives": [
+              "Seal breaches and neutralize foreign perturbations in milliseconds to minutes",
+              "Preserve normal material and signal transport across undamaged zones"
+            ]
+          },
+          "boundary_contract": {
+            "quantities": [
+              {
+                "name": "damage_and_anomaly_molecular_or_signal_patterns",
+                "kind": "chemical",
+                "direction": "in",
+                "units": "concentration_or_anomaly_rate"
+              },
+              {
+                "name": "localized_sealing_and_quarantine_action",
+                "kind": "physical",
+                "direction": "out",
+                "units": "conductance_cutoff"
+              }
+            ],
+            "timescale_band_s": {
+              "min_s": 0.001,
+              "max_s": 3600,
+              "band_label": "rapid_quarantine_to_repair_handoff"
+            },
+            "bandwidth_regime": {
+              "description": "Locally triggered tissue/interface barrier gates operating independently of central control",
+              "ceiling": "local_seam_rate",
+              "units": "events_s^-1"
+            },
+            "precision_noise_floor": "Distinguishes self/nominal flux from boundary breach without central round-trip",
+            "loop_participation": "Closes local fault-isolation loop (C4): cuts off cascading propagation at the seam before upstream structures saturate.",
+            "fault_mode": [
+              {
+                "mode": "over_reactive_self_blockade",
+                "containment": "Counter-regulatory resolution signals restore baseline permeability",
+                "compensable_by_scaling_remainder": false
+              }
+            ]
+          },
+          "topology_class": "boundary_epithelial",
+          "comparative_realizations": [
+            {
+              "lineage": "human",
+              "homology_type": "convergent_analogy",
+              "anatomical_structure": "Epithelial tight junctions, coagulation cascade, local innate tissue-resident defenses",
+              "notes": "Multi-timescale local quarantine"
+            },
+            {
+              "lineage": "plant",
+              "homology_type": "convergent_analogy",
+              "anatomical_structure": "Callose deposition sealing plasmodesmata/phloem + hypersensitive localized cell death",
+              "notes": "Sacrifices local zone to protect vascular trunk"
+            },
+            {
+              "lineage": "Physarum",
+              "homology_type": "convergent_analogy",
+              "anatomical_structure": "Rapid local membrane gelation and physical tube pinching off damaged frontier",
+              "notes": "Instantaneous topological quarantine"
+            }
+          ],
+          "criteria_assessment": {
+            "c1_boundary_contract_closure": true,
+            "c2_irreducible_ablation_non_substitutability": true,
+            "c3_interface_modularity_cut_seam": true,
+            "c4_fault_containment_scope": true,
+            "c5_scale_composability": true,
+            "thresholds": "Contains single-zone fault without whole-organism halt."
+          },
+          "termination": {
+            "is_leaf": true,
+            "reason": "niche_does_not_reward_further_resolution"
+          },
+          "child_bifurcations": []
+        },
+        {
+          "id": "d3_rapid_drift_recalibration",
+          "label": "Multi-Timescale Physical Drift & Operating-Envelope Recalibrator",
+          "scale_depth": "d3_substructure_functional_zone",
+          "parent_id": "organism_closure",
+          "generating_constraint": {
+            "pareto_tradeoff": "Peak instantaneous throughput vs bounded physical operating envelope under thermal/wear drift (P4, P5, T6)",
+            "principles": [
+              "P4",
+              "P5"
+            ],
+            "conflicting_objectives": [
+              "Permit high transient demand during critical events",
+              "Prevent irreversible physical degradation, runaway heating, or gain drift"
+            ]
+          },
+          "boundary_contract": {
+            "quantities": [
+              {
+                "name": "internal_physical_state_residuals",
+                "kind": "physical",
+                "direction": "in",
+                "units": "K_V_Pa_or_gain_error"
+              },
+              {
+                "name": "anticipatory_throttle_or_gain_offset",
+                "kind": "electrical",
+                "direction": "out",
+                "units": "normalized_scale_factor"
+              }
+            ],
+            "timescale_band_s": {
+              "min_s": 0.001,
+              "max_s": 100,
+              "band_label": "closed_loop_envelope_stabilization"
+            },
+            "bandwidth_regime": {
+              "description": "Continuous low-bandwidth closed-loop feedback over physical state variables",
+              "ceiling": "1e3",
+              "units": "Hz"
+            },
+            "precision_noise_floor": "Direct physical sensing of local temperature, voltage, strain, or calibration offset",
+            "loop_participation": "Closes anticipatory viability loop (P4): modulates operating rates before physical limits cause irreversible damage.",
+            "fault_mode": [
+              {
+                "mode": "sensor_bias_drift",
+                "containment": "Cross-check against secondary physical invariants and safe-floor fallback",
+                "compensable_by_scaling_remainder": false
+              }
+            ]
+          },
+          "topology_class": "distributed_field_like",
+          "comparative_realizations": [
+            {
+              "lineage": "human",
+              "homology_type": "convergent_analogy",
+              "anatomical_structure": "Baroreceptor/thermoreceptor autonomic loops + cerebellar vestibulo-ocular gain calibration",
+              "notes": "Anticipatory allostatic adjustment"
+            },
+            {
+              "lineage": "fish",
+              "homology_type": "convergent_analogy",
+              "anatomical_structure": "Swim-bladder buoyancy and branchial osmoregulatory feedback loops",
+              "notes": "Maintains physical operating envelope in aquatic medium"
+            },
+            {
+              "lineage": "plant",
+              "homology_type": "convergent_analogy",
+              "anatomical_structure": "Non-photochemical quenching (NPQ) dissipating excess excitation energy in thylakoids",
+              "notes": "Fast molecular envelope protection against photo-oxidative wear"
+            }
+          ],
+          "criteria_assessment": {
+            "c1_boundary_contract_closure": true,
+            "c2_irreducible_ablation_non_substitutability": true,
+            "c3_interface_modularity_cut_seam": true,
+            "c4_fault_containment_scope": true,
+            "c5_scale_composability": true,
+            "thresholds": "Maintains substrate inside viability bounds under sustained step load."
+          },
+          "termination": {
+            "is_leaf": true,
+            "reason": "niche_does_not_reward_further_resolution"
+          },
+          "child_bifurcations": []
+        }
+      ]
+    }
+  ]
+}

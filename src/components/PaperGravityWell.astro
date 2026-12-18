@@ -103,61 +103,33 @@ const easySentences = (easyEntry?.three_points_one_idea || []).slice(0, 3);
         {gw.oneLineHook}
       </p>
       {paperId === 'ai-has-a-body' && (
-        <div class="mt-6 mb-8">
-          <a href="/ai-constellation/auditor/" style="display:block;background:#06111f;padding:1rem;color:#71eadc">
-            <img src="/data/ai-has-a-body/auditor.svg" alt="Two wrong readings agree." style="display:block;width:100%;height:auto" />
-            <strong style="display:block;font-size:1.3rem;margin:.6rem 0">Change one lookup →</strong>
+        <div class="mt-6 mb-8 space-y-4">
+          <a href="/ai-constellation/" style="display:block;background:#06111f;padding:1rem;color:#71eadc;border-radius:0.75rem;border:1px solid rgba(113,234,220,0.22);text-decoration:none">
+            <img src="/figures/ai-has-a-body/fig1-recursive-bifurcation.svg" alt="Recursive Bifurcation Operator across physical Pareto frontiers" style="display:block;width:100%;height:auto;border-radius:0.5rem" />
+            <strong style="display:block;font-size:1.25rem;margin:.7rem 0 .25rem">Open AI Constellation: Multi-Resolution Anatomy &amp; Contract Brackets →</strong>
+            <span style="color:#d4e6f1;font-size:0.95rem">Explore the d0–d5 anatomical tree, inspect Section 6 boundary contracts and measurable negative space, and review protocol-ready contract brackets.</span>
           </a>
-          <a href="/ai-constellation/repair/" style="display:block;background:#06111f;padding:1rem;color:#71eadc">
-            <img src="/data/ai-has-a-body/repair.svg" alt="The auditor flags both the wrong answer and the correct answer." style="display:block;width:100%;height:auto" />
-            <strong style="display:block;font-size:1.3rem;margin:.6rem 0">Replay the false alarm →</strong>
-          </a>
-          <a href="/ai-constellation/experiments/" style="display:block;background:#06111f;padding:1rem;color:#71eadc">
-            <img src="/data/ai-has-a-body/experiments.svg" alt="None of the 2,048 records covered all three comparisons." style="display:block;width:100%;height:auto" />
-            <strong style="display:block;font-size:1.3rem;margin:.6rem 0">Find the missing experiment →</strong>
-          </a>
-          <details class="mt-4"><summary style="cursor:pointer">Follow the earlier experiments</summary>
-          <a href="/ai-constellation/credit/" style="display:block;background:#06111f;padding:1rem;color:#71eadc">
-            <img src="/data/ai-has-a-body/credit.svg" alt="The scoring policy changed only one of three switches." style="display:block;width:100%;height:auto" />
-            <strong style="display:block;font-size:1.3rem;margin:.6rem 0">Which switch earned the point? →</strong>
-          </a>
-          <a href="/ai-constellation/feedback/" style="display:block;background:#06111f;padding:1rem;color:#71eadc">
-            <img src="/data/ai-has-a-body/feedback.svg" alt="Only the comparator responded to exchanging opposite results." style="display:block;width:100%;height:auto" />
-            <strong style="display:block;font-size:1.3rem;margin:.6rem 0">Trace a reward to its source →</strong>
-          </a></details>
-          <a href="/ai-constellation/discovery/" style="display:block;background:#06111f;padding:1rem;color:#71eadc">
-            <img src="/data/ai-has-a-body/discovery.svg" alt="After one disruption four previously perfect controllers made 64, 101, 122 and 16,368 errors." style="display:block;width:100%;height:auto" />
-            <strong style="display:block;font-size:1.3rem;margin:.6rem 0">Explore how the body adapts →</strong>
-            <span style="color:#d4e6f1">Watch a rule emerge from experience. Compare how four tied controllers recover after a single change.</span>
-          </a>
-          <div class="flex flex-wrap gap-4 mt-3 text-brand-amber"><a href="/ai-constellation/discovery/#slip">Compare recovery</a><a href="/data/ai-has-a-body/discovery.pdf">Seven A3 plates</a><a href="/data/ai-has-a-body/discovery.zip">Code and evidence</a></div>
-          <details class="mt-4 text-brand-light"><summary style="cursor:pointer">Replay the supplied rule</summary>
-          <a href="/ai-constellation/adaptation/" style="display:block;background:#06111f;padding:1rem;color:#71eadc">
-            <img src="/data/ai-has-a-body/adaptation.svg" alt="The sensor reversed at pair 35, the first informative error came at 37 and the body recalibrated at 38." style="display:block;width:100%;height:auto" />
-            <strong style="display:block;font-size:1.3rem;margin:.6rem 0">Replay the changing body →</strong>
-            <span style="color:#d4e6f1">Step through the first reversal. Change how often the body gets evidence and see when feedback helps.</span>
-          </a>
-          <div class="flex flex-wrap gap-4 mt-3 text-brand-amber"><a href="/ai-constellation/adaptation/#rates">Vary the evidence rate</a><a href="/data/ai-has-a-body/adaptation.pdf">Six A3 plates</a><a href="/data/ai-has-a-body/adaptation.zip">Code and traces</a></div></details>
-          <details class="mt-4 text-brand-light"><summary style="cursor:pointer">Compare tasks and environments</summary>
-          <a href="/ai-constellation/tasks/" style="display:block;background:#06111f;padding:1rem;color:#71eadc">
-            <img src="/data/ai-has-a-body/tasks.svg" alt="Three tasks use two bits each. The second command needs zero, one or two extra connections." style="display:block;width:100%;height:auto" />
-            <strong style="display:block;font-size:1.3rem;margin:.6rem 0">Compare tasks in AI Constellation →</strong>
-            <span style="color:#d4e6f1">Choose a task, close a pathway and see which connections have to change.</span>
-          </a>
-          <div class="flex flex-wrap gap-4 mt-3 text-brand-amber"><a href="/data/ai-has-a-body/tasks.pdf">Seven A3 plates</a><a href="/data/ai-has-a-body/tasks.zip">Code and data</a></div></details>
-          <details class="mt-4 text-brand-light"><summary style="cursor:pointer">How the body keeps moving</summary>
-          <a href="/ai-constellation/joint/" style="display:block;background:#06101f;padding:1rem;color:#71eadc">
-            <img src="/data/ai-has-a-body/joint.svg" alt="A working circuit groups the reserve with routing, memory with launch, and feedback with correction." style="display:block;width:100%;height:auto" />
-            <strong style="display:block;font-size:1.3rem;margin:.6rem 0">Run the body in AI Constellation →</strong>
-            <span style="color:#d4e6f1">Step through one movement at a time, then change which parts can share a group.</span>
-          </a>
-          <div class="flex flex-wrap gap-4 mt-3 text-brand-amber"><a href="/ai-constellation/joint/#groups">Move the boundaries</a><a href="/data/ai-has-a-body/joint.pdf">Six A3 plates</a><a href="/ai-constellation/#paths">Test three body plans</a><a href="/ai-constellation/#library">76 sources</a><a href="/data/ai-has-a-body/joint.zip">Controller and data</a></div></details>
-          <details class="mt-4 text-brand-light"><summary style="cursor:pointer">Explore the study figures and experiments</summary>
-          <div class="flex flex-wrap gap-4 mt-3 text-brand-amber">
-          <a href="/living/ai-has-a-body/emergent-anatomy/">Earlier anatomy comparison</a><a href="/living/ai-has-a-body/global-capability-atlas/">Global capability atlas</a><a href="/living/ai-has-a-body/comparative-anatomy/">Comparative anatomy</a>
-          <a href="/living/ai-has-a-body/body/">Virtual body</a><a href="/living/ai-has-a-body/atlas/">Biological atlas</a><a href="/data/ai-has-a-body/atlas.pdf">14 A3 plates</a>
-          <a href="/living/ai-has-a-body/">Experiment 01</a><a href="/living/ai-has-a-body/atlas/#results">Experiment 02</a><a href="/living/ai-has-a-body/experiment-03/">Experiment 03</a><a href="/living/ai-has-a-body/experiment-04/">Experiment 04</a><a href="/data/ai-has-a-body/reference-body.zip">Experiments 05 and 06 · Offline replays</a>
-          </div></details>
+          <div class="grid md:grid-cols-3 gap-4">
+            <a href="/living/ai-has-a-body/" style="display:block;background:#06111f;padding:0.75rem;color:#71eadc;border-radius:0.75rem;border:1px solid rgba(148,163,184,0.2);text-decoration:none">
+              <img src="/figures/ai-has-a-body/fig2-multiresolution-coordinate-system.svg" alt="Multi-Resolution Coordinate System" style="display:block;width:100%;height:auto;border-radius:0.4rem" />
+              <strong style="display:block;font-size:0.95rem;margin-top:0.5rem">Multi-Resolution Coordinates →</strong>
+            </a>
+            <a href="/living/ai-has-a-body/" style="display:block;background:#06111f;padding:0.75rem;color:#71eadc;border-radius:0.75rem;border:1px solid rgba(148,163,184,0.2);text-decoration:none">
+              <img src="/figures/ai-has-a-body/fig3-comparative-divergence-atlas.svg" alt="Comparative Divergence Atlas across lineages" style="display:block;width:100%;height:auto;border-radius:0.4rem" />
+              <strong style="display:block;font-size:0.95rem;margin-top:0.5rem">Comparative Divergence Atlas →</strong>
+            </a>
+            <a href="/ai-constellation/" style="display:block;background:#06111f;padding:0.75rem;color:#71eadc;border-radius:0.75rem;border:1px solid rgba(148,163,184,0.2);text-decoration:none">
+              <img src="/figures/ai-has-a-body/fig4-contract-bracketing-vs-leagues.svg" alt="Contract-by-Contract Bracketing vs Model Leagues" style="display:block;width:100%;height:auto;border-radius:0.4rem" />
+              <strong style="display:block;font-size:0.95rem;margin-top:0.5rem">Contract Bracketing vs. Leagues →</strong>
+            </a>
+          </div>
+          <div class="flex flex-wrap gap-4 pt-1 text-sm text-brand-amber">
+            <a href="/about/ai-has-a-body/">About this research</a>
+            <a href="/data/ai-has-a-body/prototypical-body-derivation.md">Full Phase 1 Derivation (MD)</a>
+            <a href="/data/ai-has-a-body/anatomical-grammar.schema.json">Grammar Schema (JSON)</a>
+            <a href="/data/ai-has-a-body/anatomical-tree.json">Anatomical Tree (JSON)</a>
+            <a href="/data/ai-has-a-body/phase2-contract-brackets.json">Contract Brackets (JSON)</a>
+          </div>
         </div>
       )}
 

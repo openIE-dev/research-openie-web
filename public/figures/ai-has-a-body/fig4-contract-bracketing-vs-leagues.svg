@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1400" width="1800" height="1400" role="img" aria-labelledby="ttl dsc"><title id="ttl">Phase 2 Contract-by-Contract Bracketing versus Whole-Body Leagues</title><desc id="dsc">Section 6 boundary-contract rules R1 to R10 place an external system only at the exact depth and seam whose contract it satisfies; surrounding nodes that no system satisfies remain visible as measurable negative space. Contrasted with monolithic whole-body leaderboards.</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0.5 L 9 5 L 0 9.5 z" fill="#3a5278"/></marker><marker id="arrT" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0.5 L 9 5 L 0 9.5 z" fill="#00d4aa"/></marker><marker id="arrA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0.5 L 9 5 L 0 9.5 z" fill="#f59e0b"/></marker><marker id="arrM" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0.5 L 9 5 L 0 9.5 z" fill="#a3b3ce"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0.5 L 9 5 L 0 9.5 z" fill="#fb7185"/></marker><marker id="arrI" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0.5 L 9 5 L 0 9.5 z" fill="#818cf8"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0.5 L 9 5 L 0 9.5 z" fill="#ffc475"/></marker><marker id="arrF" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0.5 L 9 5 L 0 9.5 z" fill="#f0f5ff"/></marker><marker id="arrS" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0.5 L 9 5 L 0 9.5 z" fill="#7dd3fc"/></marker></defs><rect width="1800" height="1400" fill="#050d1e"/><text x="56.0" y="62.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="17" fill="#00d4aa" font-weight="700" letter-spacing="2.2">FIG. 4  ·  PHASE 2 READINESS  ·  SECTION 6</text>
+<text x="56.0" y="114.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="42" fill="#f0f5ff" font-weight="700">Contract-by-Contract Bracketing vs. Whole-Body Leagues</text>
+<text x="56.0" y="150.0" font-family="Inter, system-ui, sans-serif" font-size="20" fill="#a3b3ce">Placement only where a boundary contract is satisfied, at the declared depth and seam; what nothing satisfies stays open as negative space. Schematic; no system is assessed.</text>
+<rect x="56.0" y="192.0" width="520.0" height="1130.0" rx="16" fill="#0a1836" stroke="#263957" stroke-width="1.2"/>
+<circle cx="93.0" cy="227.0" r="15" fill="#00d4aa" stroke="none" stroke-width="1"/>
+<text x="93.0" y="233.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="17" fill="#050d1e" font-weight="700" text-anchor="middle">A</text>
+<text x="118.0" y="234.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="22" fill="#f0f5ff" font-weight="700">Ten contract-matching rules (§6.2)</text>
+<rect x="68.0" y="268.0" width="496.0" height="70.0" rx="8" fill="#101f3d" stroke="none" stroke-width="1" opacity="0.5"/>
+<rect x="78.0" y="276.0" width="52.0" height="30.0" rx="6" fill="#102c32" stroke="#00d4aa" stroke-width="1.2"/>
+<text x="104.0" y="297.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#64f4be" font-weight="700" text-anchor="middle">R1</text>
+<text x="142.0" y="297.0" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#f0f5ff" font-weight="650">Match by contract</text>
+<text x="142.0" y="320.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#a3b3ce">quantities exchanged must be of the kinds in the node&#x27;s</text>
+<text x="142.0" y="338.5" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#a3b3ce">contract; labels and topics are not evidence</text>
+<rect x="78.0" y="354.0" width="52.0" height="30.0" rx="6" fill="#102c32" stroke="#00d4aa" stroke-width="1.2"/>
+<text x="104.0" y="375.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#64f4be" font-weight="700" text-anchor="middle">R2</text>
+<text x="142.0" y="375.0" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#f0f5ff" font-weight="650">Timescale compatibility</text>
+<text x="142.0" y="398.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#a3b3ce">operating timescale falls within, or demonstrably covers, the</text>
+<text x="142.0" y="416.5" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#a3b3ce">node&#x27;s band τ</text>
+<rect x="68.0" y="424.0" width="496.0" height="70.0" rx="8" fill="#101f3d" stroke="none" stroke-width="1" opacity="0.5"/>
+<rect x="78.0" y="432.0" width="52.0" height="30.0" rx="6" fill="#102c32" stroke="#00d4aa" stroke-width="1.2"/>
+<text x="104.0" y="453.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#64f4be" font-weight="700" text-anchor="middle">R3</text>
+<text x="142.0" y="453.0" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#f0f5ff" font-weight="650">Bandwidth and precision</text>
+<text x="142.0" y="476.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#a3b3ce">meets the interface bandwidth regime and the precision or</text>
+<text x="142.0" y="494.5" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#a3b3ce">noise floor</text>
+<rect x="78.0" y="510.0" width="52.0" height="30.0" rx="6" fill="#102c32" stroke="#00d4aa" stroke-width="1.2"/>
+<text x="104.0" y="531.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#64f4be" font-weight="700" text-anchor="middle">R4</text>
+<text x="142.0" y="531.0" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#f0f5ff" font-weight="650">Loop participation</text>
+<text x="142.0" y="554.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#a3b3ce">if the contract includes a closed loop or reafference,</text>
+<text x="142.0" y="572.5" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#a3b3ce">participation must be shown</text>
+<rect x="68.0" y="580.0" width="496.0" height="70.0" rx="8" fill="#101f3d" stroke="none" stroke-width="1" opacity="0.5"/>
+<rect x="78.0" y="588.0" width="52.0" height="30.0" rx="6" fill="#102c32" stroke="#00d4aa" stroke-width="1.2"/>
+<text x="104.0" y="609.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#64f4be" font-weight="700" text-anchor="middle">R5</text>
+<text x="142.0" y="609.0" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#f0f5ff" font-weight="650">Seam compatibility</text>
+<text x="142.0" y="632.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#a3b3ce">interfaces match the seam: quantities, directions, rates,</text>
+<text x="142.0" y="650.5" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#a3b3ce">fault-propagation limits</text>
+<rect x="78.0" y="666.0" width="52.0" height="30.0" rx="6" fill="#102c32" stroke="#00d4aa" stroke-width="1.2"/>
+<text x="104.0" y="687.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#64f4be" font-weight="700" text-anchor="middle">R6</text>
+<text x="142.0" y="687.0" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#f0f5ff" font-weight="650">Non-substitutability</text>
+<text x="142.0" y="710.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#a3b3ce">if scaling an undifferentiated remainder fully compensates its</text>
+<text x="142.0" y="728.5" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#a3b3ce">removal, it does not instantiate the node</text>
+<rect x="68.0" y="736.0" width="496.0" height="70.0" rx="8" fill="#101f3d" stroke="none" stroke-width="1" opacity="0.5"/>
+<rect x="78.0" y="744.0" width="52.0" height="30.0" rx="6" fill="#102c32" stroke="#00d4aa" stroke-width="1.2"/>
+<text x="104.0" y="765.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#64f4be" font-weight="700" text-anchor="middle">R7</text>
+<text x="142.0" y="765.0" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#f0f5ff" font-weight="650">Resolution specificity</text>
+<text x="142.0" y="788.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#a3b3ce">a match is declared at one depth; satisfying an ancestor does</text>
+<text x="142.0" y="806.5" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#a3b3ce">not imply its descendants</text>
+<rect x="78.0" y="822.0" width="52.0" height="30.0" rx="6" fill="#102c32" stroke="#00d4aa" stroke-width="1.2"/>
+<text x="104.0" y="843.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#64f4be" font-weight="700" text-anchor="middle">R8</text>
+<text x="142.0" y="843.0" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#f0f5ff" font-weight="650">No forced placement</text>
+<text x="142.0" y="866.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#a3b3ce">a system satisfying no contract remains unplaced, never</text>
+<text x="142.0" y="884.5" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#a3b3ce">assigned to the nearest node</text>
+<rect x="68.0" y="892.0" width="496.0" height="70.0" rx="8" fill="#101f3d" stroke="none" stroke-width="1" opacity="0.5"/>
+<rect x="78.0" y="900.0" width="52.0" height="30.0" rx="6" fill="#102c32" stroke="#00d4aa" stroke-width="1.2"/>
+<text x="104.0" y="921.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#64f4be" font-weight="700" text-anchor="middle">R9</text>
+<text x="142.0" y="921.0" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#f0f5ff" font-weight="650">Multiple placement allowed</text>
+<text x="142.0" y="944.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#a3b3ce">a system meeting several contracts is recorded at each, not</text>
+<text x="142.0" y="962.5" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#a3b3ce">forced into one</text>
+<rect x="78.0" y="978.0" width="52.0" height="30.0" rx="6" fill="#102c32" stroke="#00d4aa" stroke-width="1.2"/>
+<text x="104.0" y="999.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#64f4be" font-weight="700" text-anchor="middle">R10</text>
+<text x="142.0" y="999.0" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#f0f5ff" font-weight="650">Lineage neutrality</text>
+<text x="142.0" y="1022.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#a3b3ce">no morphological resemblance to any biological realization is</text>
+<text x="142.0" y="1040.5" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#a3b3ce">required</text>
+<rect x="68.0" y="1060.0" width="496.0" height="104.0" rx="10" fill="#102c32" stroke="#00d4aa" stroke-width="1"/>
+<text x="84.0" y="1086.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13" fill="#00d4aa" font-weight="700" letter-spacing="1.2">PRECONDITIONS (§6.1)</text>
+<text x="84.0" y="1110.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#f0f5ff">Nodes carry closed contracts (C1) and pass C1–C5 with thresholds</text>
+<text x="84.0" y="1129.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#f0f5ff">stated in advance; depth, timescale band and topology under test are</text>
+<text x="84.0" y="1148.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#f0f5ff">declared before any external system is examined.</text>
+<rect x="596.0" y="192.0" width="1148.0" height="650.0" rx="16" fill="#0a1836" stroke="#263957" stroke-width="1.2"/>
+<circle cx="633.0" cy="227.0" r="15" fill="#00d4aa" stroke="none" stroke-width="1"/>
+<text x="633.0" y="233.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="17" fill="#050d1e" font-weight="700" text-anchor="middle">B</text>
+<text x="658.0" y="234.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="22" fill="#f0f5ff" font-weight="700">Placement at the exact depth and seam, with negative space left open</text>
+<circle cx="627.0" cy="263.0" r="9" fill="#64f4be" stroke="none" stroke-width="1"/>
+<text x="644.0" y="268.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#a3b3ce">contract satisfied (placed)</text>
+<circle cx="877.0" cy="263.0" r="9" fill="#0a1836" stroke="#ffc475" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="894.0" y="268.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#a3b3ce">negative space: no declared system satisfies R1–R7</text>
+<circle cx="1317.0" cy="263.0" r="9" fill="#101f3d" stroke="#3a5278" stroke-width="1.6"/>
+<text x="1334.0" y="268.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#a3b3ce">not under test at this resolution</text>
+<text x="677.9" y="308.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="16.0" fill="#00d4aa" font-weight="700">d</text>
+<text x="687.5" y="312.5" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.9" fill="#00d4aa" font-weight="700">0</text>
+<text x="686.0" y="328.0" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#a3b3ce" text-anchor="middle">organism closure</text>
+<text x="917.9" y="308.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="16.0" fill="#00d4aa" font-weight="700">d</text>
+<text x="927.5" y="312.5" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.9" fill="#00d4aa" font-weight="700">1</text>
+<text x="926.0" y="328.0" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#a3b3ce" text-anchor="middle">distributed architecture</text>
+<text x="1187.9" y="308.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="16.0" fill="#00d4aa" font-weight="700">d</text>
+<text x="1197.5" y="312.5" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.9" fill="#00d4aa" font-weight="700">2</text>
+<text x="1196.0" y="328.0" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#a3b3ce" text-anchor="middle">macro-structure</text>
+<text x="1467.9" y="308.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="16.0" fill="#00d4aa" font-weight="700">d</text>
+<text x="1477.5" y="312.5" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.9" fill="#00d4aa" font-weight="700">3</text>
+<text x="1476.0" y="328.0" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#a3b3ce" text-anchor="middle">functional zone</text>
+<path d="M 761.0 582 C 806.0 582 806.0 412 851 412" fill="none" stroke="#3a5278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 761.0 582 C 806.0 582 806.0 582 851 582" fill="none" stroke="#3a5278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 761.0 582 C 806.0 582 806.0 752 851 752" fill="none" stroke="#3a5278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1001 412 C 1068.5 412 1068.5 372 1136 372" fill="none" stroke="#3a5278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1001 412 C 1068.5 412 1068.5 452 1136 452" fill="none" stroke="#3a5278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1001 582 C 1068.5 582 1068.5 542 1136 542" fill="none" stroke="#3a5278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1001 582 C 1068.5 582 1068.5 622 1136 622" fill="none" stroke="#3a5278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1001 752 C 1068.5 752 1068.5 712 1136 712" fill="none" stroke="#3a5278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1001 752 C 1068.5 752 1068.5 792 1136 792" fill="none" stroke="#3a5278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1256 372 C 1336.0 372 1336.0 352 1416 352" fill="none" stroke="#3a5278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1256 372 C 1336.0 372 1336.0 407 1416 407" fill="none" stroke="#3a5278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1256 542 C 1336.0 542 1336.0 522 1416 522" fill="none" stroke="#3a5278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1256 542 C 1336.0 542 1336.0 577 1416 577" fill="none" stroke="#3a5278" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="616.0" y="559.0" width="140.0" height="46.0" rx="9" fill="#0f3b36" stroke="#64f4be" stroke-width="2"/>
+<text x="686.0" y="587.0" font-family="Inter, system-ui, sans-serif" font-size="13.5" fill="#f0f5ff" font-weight="650" text-anchor="middle">organism closure</text>
+<rect x="851.0" y="389.0" width="150.0" height="46.0" rx="9" fill="#0f3b36" stroke="#64f4be" stroke-width="2"/>
+<text x="926.0" y="417.0" font-family="Inter, system-ui, sans-serif" font-size="13.5" fill="#f0f5ff" font-weight="650" text-anchor="middle">region α</text>
+<rect x="851.0" y="559.0" width="150.0" height="46.0" rx="9" fill="#0f3b36" stroke="#64f4be" stroke-width="2"/>
+<text x="926.0" y="587.0" font-family="Inter, system-ui, sans-serif" font-size="13.5" fill="#f0f5ff" font-weight="650" text-anchor="middle">region β</text>
+<rect x="851.0" y="729.0" width="150.0" height="46.0" rx="9" fill="#101f3d" stroke="#3a5278" stroke-width="1.4"/>
+<text x="926.0" y="757.0" font-family="Inter, system-ui, sans-serif" font-size="13.5" fill="#a3b3ce" font-weight="650" text-anchor="middle">region γ</text>
+<rect x="1136.0" y="349.0" width="120.0" height="46.0" rx="9" fill="#0f3b36" stroke="#64f4be" stroke-width="2"/>
+<text x="1196.0" y="377.0" font-family="Inter, system-ui, sans-serif" font-size="13.5" fill="#f0f5ff" font-weight="650" text-anchor="middle">α₁</text>
+<rect x="1136.0" y="429.0" width="120.0" height="46.0" rx="9" fill="#0a1836" stroke="#ffc475" stroke-width="1.8" stroke-dasharray="6 4"/>
+<text x="1196.0" y="457.0" font-family="Inter, system-ui, sans-serif" font-size="13.5" fill="#ffc475" font-weight="650" text-anchor="middle">α₂</text>
+<rect x="1136.0" y="519.0" width="120.0" height="46.0" rx="9" fill="#0f3b36" stroke="#64f4be" stroke-width="2"/>
+<text x="1196.0" y="547.0" font-family="Inter, system-ui, sans-serif" font-size="13.5" fill="#f0f5ff" font-weight="650" text-anchor="middle">β₁</text>
+<rect x="1136.0" y="599.0" width="120.0" height="46.0" rx="9" fill="#0a1836" stroke="#ffc475" stroke-width="1.8" stroke-dasharray="6 4"/>
+<text x="1196.0" y="627.0" font-family="Inter, system-ui, sans-serif" font-size="13.5" fill="#ffc475" font-weight="650" text-anchor="middle">β₂</text>
+<rect x="1136.0" y="689.0" width="120.0" height="46.0" rx="9" fill="#101f3d" stroke="#3a5278" stroke-width="1.4"/>
+<text x="1196.0" y="717.0" font-family="Inter, system-ui, sans-serif" font-size="13.5" fill="#a3b3ce" font-weight="650" text-anchor="middle">γ₁</text>
+<rect x="1136.0" y="769.0" width="120.0" height="46.0" rx="9" fill="#101f3d" stroke="#3a5278" stroke-width="1.4"/>
+<text x="1196.0" y="797.0" font-family="Inter, system-ui, sans-serif" font-size="13.5" fill="#a3b3ce" font-weight="650" text-anchor="middle">γ₂</text>
+<rect x="1416.0" y="329.0" width="120.0" height="46.0" rx="9" fill="#0a1836" stroke="#ffc475" stroke-width="1.8" stroke-dasharray="6 4"/>
+<text x="1476.0" y="357.0" font-family="Inter, system-ui, sans-serif" font-size="13.5" fill="#ffc475" font-weight="650" text-anchor="middle">α₁·a</text>
+<rect x="1416.0" y="384.0" width="120.0" height="46.0" rx="9" fill="#0a1836" stroke="#ffc475" stroke-width="1.8" stroke-dasharray="6 4"/>
+<text x="1476.0" y="412.0" font-family="Inter, system-ui, sans-serif" font-size="13.5" fill="#ffc475" font-weight="650" text-anchor="middle">α₁·b</text>
+<rect x="1416.0" y="499.0" width="120.0" height="46.0" rx="9" fill="#0f3b36" stroke="#64f4be" stroke-width="2"/>
+<text x="1476.0" y="527.0" font-family="Inter, system-ui, sans-serif" font-size="13.5" fill="#f0f5ff" font-weight="650" text-anchor="middle">β₁·a</text>
+<rect x="1416.0" y="554.0" width="120.0" height="46.0" rx="9" fill="#0a1836" stroke="#ffc475" stroke-width="1.8" stroke-dasharray="6 4"/>
+<text x="1476.0" y="582.0" font-family="Inter, system-ui, sans-serif" font-size="13.5" fill="#ffc475" font-weight="650" text-anchor="middle">β₁·b</text>
+<line x1="1196.0" y1="565.0" x2="1196.0" y2="599.0" stroke="#ffc475" stroke-width="3" stroke-linecap="round"/>
+<circle cx="1196.0" cy="582.0" r="6" fill="#050d1e" stroke="#ffc475" stroke-width="2"/>
+<rect x="1554.0" y="492.0" width="170.0" height="64.0" rx="10" fill="#101f3d" stroke="#818cf8" stroke-width="1.6"/>
+<text x="1639.0" y="518.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#f0f5ff" font-weight="650" text-anchor="middle">candidate system X</text>
+<text x="1639.0" y="540.0" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#a3b3ce" text-anchor="middle">satisfies β₁·a contract</text>
+<path d="M 1554 524 C 1524 524 1566 522 1538 522" fill="none" stroke="#818cf8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrI)"/>
+<rect x="1554.0" y="362.0" width="170.0" height="84.0" rx="10" fill="#101f3d" stroke="#fb7185" stroke-width="1.6"/>
+<text x="1639.0" y="386.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#f0f5ff" font-weight="650" text-anchor="middle">candidate system Y</text>
+<text x="1639.0" y="406.0" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#a3b3ce" text-anchor="middle">satisfies no contract</text>
+<text x="1639.0" y="426.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13" fill="#fb7185" font-weight="700" text-anchor="middle">→ unplaced (R8)</text>
+<text x="618.0" y="826.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#a3b3ce">A coarse node may be occupied while many descendants are unoccupied: partial occupation at depth, invisible to any flat categorization (§6.3).</text>
+<rect x="596.0" y="862.0" width="1148.0" height="460.0" rx="16" fill="#0a1836" stroke="#263957" stroke-width="1.2"/>
+<circle cx="633.0" cy="897.0" r="15" fill="#00d4aa" stroke="none" stroke-width="1"/>
+<text x="633.0" y="903.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="17" fill="#050d1e" font-weight="700" text-anchor="middle">C</text>
+<text x="658.0" y="904.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="22" fill="#f0f5ff" font-weight="700">Whole-body league vs. seam-isolated contract bracketing</text>
+<rect x="618.0" y="926.0" width="540.0" height="374.0" rx="12" fill="#101f3d" stroke="#fb7185" stroke-width="1.2"/>
+<text x="636.0" y="956.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="19" fill="#fb7185" font-weight="700">Brain-in-a-jar leaderboard</text>
+<text x="636.0" y="978.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#a3b3ce">one scalar rank per monolithic system</text>
+<text x="640.0" y="1018.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#a3b3ce" font-weight="700">1</text>
+<text x="666.0" y="1018.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#f0f5ff">monolith A</text>
+<rect x="778.0" y="1006.0" width="250.0" height="16.0" rx="4" fill="#0a1836" stroke="none" stroke-width="1"/>
+<rect x="778.0" y="1006.0" width="230.0" height="16.0" rx="4" fill="#fb7185" stroke="none" stroke-width="1" opacity="0.8"/>
+<text x="640.0" y="1058.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#a3b3ce" font-weight="700">2</text>
+<text x="666.0" y="1058.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#f0f5ff">monolith B</text>
+<rect x="778.0" y="1046.0" width="250.0" height="16.0" rx="4" fill="#0a1836" stroke="none" stroke-width="1"/>
+<rect x="778.0" y="1046.0" width="202.5" height="16.0" rx="4" fill="#fb7185" stroke="none" stroke-width="1" opacity="0.8"/>
+<text x="640.0" y="1098.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#a3b3ce" font-weight="700">3</text>
+<text x="666.0" y="1098.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#f0f5ff">monolith C</text>
+<rect x="778.0" y="1086.0" width="250.0" height="16.0" rx="4" fill="#0a1836" stroke="none" stroke-width="1"/>
+<rect x="778.0" y="1086.0" width="185.0" height="16.0" rx="4" fill="#fb7185" stroke="none" stroke-width="1" opacity="0.8"/>
+<text x="640.0" y="1138.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#a3b3ce" font-weight="700">4</text>
+<text x="666.0" y="1138.0" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#f0f5ff">monolith D</text>
+<rect x="778.0" y="1126.0" width="250.0" height="16.0" rx="4" fill="#0a1836" stroke="none" stroke-width="1"/>
+<rect x="778.0" y="1126.0" width="157.5" height="16.0" rx="4" fill="#fb7185" stroke="none" stroke-width="1" opacity="0.8"/>
+<text x="636.0" y="1184.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#a3b3ce">Compares whole systems against whole systems. It cannot say which</text>
+<text x="636.0" y="1203.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#a3b3ce">sub-structure fails, which seam bottlenecks the loop, or which descendants</text>
+<text x="636.0" y="1222.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#a3b3ce">are missing.</text>
+<rect x="1182.0" y="926.0" width="540.0" height="374.0" rx="12" fill="#101f3d" stroke="#64f4be" stroke-width="1.2"/>
+<text x="1200.0" y="956.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="19" fill="#64f4be" font-weight="700">Contract-by-contract bracketing</text>
+<text x="1200.0" y="978.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#a3b3ce">isolate one node and its seams; test only that contract</text>
+<rect x="1200.0" y="1012.0" width="120.0" height="46.0" rx="8" fill="#0a1836" stroke="#3a5278" stroke-width="1.4"/>
+<text x="1260.0" y="1040.0" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#a3b3ce" text-anchor="middle">upstream node</text>
+<rect x="1380.0" y="1012.0" width="130.0" height="46.0" rx="8" fill="#0f3b36" stroke="#64f4be" stroke-width="2"/>
+<text x="1445.0" y="1034.0" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#f0f5ff" font-weight="650" text-anchor="middle">node under test</text>
+<text x="1445.0" y="1051.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#64f4be" text-anchor="middle">declared (d, τ, topology)</text>
+<rect x="1570.0" y="1012.0" width="120.0" height="46.0" rx="8" fill="#0a1836" stroke="#3a5278" stroke-width="1.4"/>
+<text x="1630.0" y="1040.0" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#a3b3ce" text-anchor="middle">downstream node</text>
+<line x1="1320.0" y1="1035.0" x2="1378.0" y2="1035.0" stroke="#ffc475" stroke-width="2" stroke-linecap="round" marker-end="url(#arrG)"/>
+<line x1="1510.0" y1="1035.0" x2="1568.0" y2="1035.0" stroke="#ffc475" stroke-width="2" stroke-linecap="round" marker-end="url(#arrG)"/>
+<text x="1350.0" y="1004.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12" fill="#ffc475" font-weight="700" text-anchor="middle">seam</text>
+<text x="1540.0" y="1004.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12" fill="#ffc475" font-weight="700" text-anchor="middle">seam</text>
+<circle cx="1208.0" cy="1083.0" r="4" fill="#64f4be" stroke="none" stroke-width="1"/>
+<text x="1222.0" y="1088.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#f0f5ff">contract quantities, timescale band, bandwidth and precision (R1–R3)</text>
+<circle cx="1208.0" cy="1109.0" r="4" fill="#64f4be" stroke="none" stroke-width="1"/>
+<text x="1222.0" y="1114.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#f0f5ff">loop participation and seam compatibility (R4–R5)</text>
+<circle cx="1208.0" cy="1135.0" r="4" fill="#64f4be" stroke="none" stroke-width="1"/>
+<text x="1222.0" y="1140.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#f0f5ff">ablation: is the node irreducibly non-substitutable? (R6)</text>
+<circle cx="1208.0" cy="1161.0" r="4" fill="#64f4be" stroke="none" stroke-width="1"/>
+<text x="1222.0" y="1166.0" font-family="Inter, system-ui, sans-serif" font-size="14.5" fill="#f0f5ff">reported at the declared depth only (R7); unplaced stays unplaced (R8)</text>
+<text x="1200.0" y="1200.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#a3b3ce">Negative space is reported with the node coordinate and contract, the</text>
+<text x="1200.0" y="1218.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#a3b3ce">declared set of systems, the rules on which candidates failed, and the</text>
+<text x="1200.0" y="1236.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#a3b3ce">thresholds (§6.3).</text>
+<line x1="56.0" y1="1350.0" x2="1744.0" y2="1350.0" stroke="#263957" stroke-width="1" stroke-linecap="round"/>
+<text x="56.0" y="1374.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#a3b3ce">Source: prototypical-body-derivation.md §3 (C1–C5), §6.1–§6.5</text>
+<text x="1744.0" y="1374.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#a3b3ce" text-anchor="end">AI Has A Body  ·  David Charlot  ·  schematic; leaderboard bars are illustrative, not measurements</text></svg>

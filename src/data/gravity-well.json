@@ -2,8 +2,8 @@
   "schema": "openie.gravity_well.v1",
   "version": "1.0.0",
   "generated_at": "2026-12-02T18:00:00Z",
-  "orthogonality_rule": "measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered",
-  "provenance_status": "Signed Provenance · Self-Checked",
+  "orthogonality_rule": "measured_j \u22a5 reported_j \u22a5 est_j \u22a5 unmetered",
+  "provenance_status": "Signed Provenance \u00b7 Self-Checked",
   "clusters": [
     {
       "id": "all",
@@ -46,21 +46,21 @@
     "ai-has-a-body": {
       "id": "ai-has-a-body",
       "cluster": "agent-anatomy",
-      "readingMinutesPlain": 1,
-      "readingMinutesFull": 31,
-      "evidenceClass": "reported_j",
-      "evidenceBadge": "Exact finite searches · comparative evidence · earlier process counters",
+      "readingMinutesPlain": 2,
+      "readingMinutesFull": 25,
+      "evidenceClass": "first_principles",
+      "evidenceBadge": "Phase 1 first-principles derivation \u00b7 Section 6 falsifiable contract protocol",
       "tutorialUrl": "/ai-constellation/",
-      "plainTitle": "When can two wrong answers agree?",
-      "oneLineHook": "The procedure and its checker agreed in all eight starting positions. Three answers were wrong.",
-      "everydayAnalogy": "A smoke alarm sounds during a fire. Would it stop when the air clears? You need both tests to tell whether it works.",
+      "plainTitle": "Why comparing disembodied AI models is noise \u2014 and how to derive a real body",
+      "oneLineHook": "Real living bodies aren't eight arbitrary buckets; they are nested hierarchies of thousands of specialized structures forced into existence by physical trade-offs.",
+      "everydayAnalogy": "Ranking monolithic AI models on one leaderboard is like comparing a car engine, a steering rack, and a brake caliper on a single horsepower chart \u2014 without ever drawing the chassis or the interfaces between parts.",
       "abt": {
-        "and": "The model wrote an experiment and then a program to check it.",
-        "but": "The checker also flagged the working version.",
-        "therefore": "Run the same check before and after a repair."
+        "and": "Living systems across human, fish, plant, cephalopod, and Physarum lineages solve physical constraints by bifurcating into specialized, seam-isolated structures across nested spatial and temporal scales.",
+        "but": "AI research has no reference prototypical body, so it defaults to brain-in-a-jar model-vs-model comparisons and hides vast unbuilt negative space.",
+        "therefore": "Derive a multi-resolution anatomical grammar from first principles and test AI systems strictly against falsifiable boundary contracts, seam by seam."
       },
-      "keyNumberPlain": "The corrected auditor caught 56 of 56 broad faults and 8 of 2,048 isolated faults.",
-      "plainFalsifier": "A verified detection outside the clean path would contradict the reach argument for these deterministic, single-case faults."
+      "keyNumberPlain": "6 first principles (P1\u2013P6) and 7 physical Pareto trade-offs (T1\u2013T7) generate multi-resolution trees (d0\u2013d5+) with 10 falsifiable contract-matching rules (R1\u2013R10).",
+      "plainFalsifier": "If an undifferentiated monolithic architecture matches a specialized fused assembly across every timescale, bandwidth, and local fault-containment contract without seam degradation, the bifurcation necessity fails."
     },
     "from-ephemeral-inference-to-compiled-agency": {
       "id": "from-ephemeral-inference-to-compiled-agency",
@@ -68,17 +68,17 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 18,
       "evidenceClass": "measured_j",
-      "evidenceBadge": "🔌 Hardware Current-Shunt Sensor (measured_j) · Signed Provenance",
+      "evidenceBadge": "\ud83d\udd0c Hardware Current-Shunt Sensor (measured_j) \u00b7 Signed Provenance",
       "tutorialUrl": "/tutorials/?lab=lab-13-compiled-agency",
       "plainTitle": "Look Up Routine Answers First, Wake Big Models Last",
-      "oneLineHook": "Most everyday software requests repeat—checking a tiny local table before waking a giant model cuts real circuit-board energy by over twenty-five times.",
+      "oneLineHook": "Most everyday software requests repeat\u2014checking a tiny local table before waking a giant model cuts real circuit-board energy by over twenty-five times.",
       "everydayAnalogy": "Think of a busy coffee-shop barista who knows the price of a regular drip coffee by heart on a laminated menu card instead of phoning headquarters with a calculator on every single order.",
       "abt": {
         "and": "Modern language models can solve brand-new, open-ended problems, and teams now wire them into everyday software tools.",
-        "but": "Calling a billion-parameter model over and over for routine questions—or unpacking ultra-compressed weights back into decimals on every run—burns up to eighty times more circuit-board energy than needed.",
-        "therefore": "Putting a tiny four-kilobyte checked lookup table, simple rules, and packed whole-number math in front of October–November 2026 models cuts physical hardware energy by twenty-one to twenty-nine times while keeping exact parity."
+        "but": "Calling a billion-parameter model over and over for routine questions\u2014or unpacking ultra-compressed weights back into decimals on every run\u2014burns up to eighty times more circuit-board energy than needed.",
+        "therefore": "Putting a tiny four-kilobyte checked lookup table, simple rules, and packed whole-number math in front of October\u2013November 2026 models cuts physical hardware energy by twenty-one to twenty-nine times while keeping exact parity."
       },
-      "keyNumberPlain": "29.86× less physical board energy on Jetson AGX Thor (13.27 J vs. 396.27 J across 300 realistic repeating queries) and 21.61× less on AMD Kria KV260 (`measured_j`, commit `6a22dee`).",
+      "keyNumberPlain": "29.86\u00d7 less physical board energy on Jetson AGX Thor (13.27 J vs. 396.27 J across 300 realistic repeating queries) and 21.61\u00d7 less on AMD Kria KV260 (`measured_j`, commit `6a22dee`).",
       "plainFalsifier": "Run a realistic stream of repeating tasks where waking a dense neural model on every single request uses fewer physical shunt joules per right answer than checking a four-kilobyte lookup table and rule cascade first.",
       "nov2026Link": {
         "arxivId": "2611.26657v1",
@@ -93,10 +93,10 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 32,
       "evidenceClass": "reported_j",
-      "evidenceBadge": "📐 Formal Bounds + On-Chip Counter Runs (reported_j)",
+      "evidenceBadge": "\ud83d\udcd0 Formal Bounds + On-Chip Counter Runs (reported_j)",
       "tutorialUrl": "/tutorials/",
       "plainTitle": "Finish the Job Right First, Then Rank by Energy",
-      "oneLineHook": "Speed and test scores mean little on their own unless you count whether the system actually finished the job—and how much electricity it burned to get there.",
+      "oneLineHook": "Speed and test scores mean little on their own unless you count whether the system actually finished the job\u2014and how much electricity it burned to get there.",
       "everydayAnalogy": "Think of two delivery vans carrying medicine across town: you only compare fuel mileage between drivers who actually delivered the package intact before the clinic closed.",
       "abt": {
         "and": "Everyone wants autonomous software helpers that pursue goals reliably, quickly, and cheaply.",
@@ -109,7 +109,7 @@
         "arxivId": "2611.34327v1",
         "title": "MeterRouter: Budget-Aware Dynamic Routing for Multi-Agent Systems",
         "url": "https://arxiv.org/abs/2611.34327v1",
-        "whyItMatters": "Shows that conditioning agent teams on an explicit per-query budget cuts spending by 82% without losing accuracy—echoing budget-bounded agency."
+        "whyItMatters": "Shows that conditioning agent teams on an explicit per-query budget cuts spending by 82% without losing accuracy\u2014echoing budget-bounded agency."
       }
     },
     "gates": {
@@ -118,17 +118,17 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 28,
       "evidenceClass": "measured_j",
-      "evidenceBadge": "🔌 KV260 INA260 Hardware Shunt (measured_j) · Pt V2 FPGA SRAM",
+      "evidenceBadge": "\ud83d\udd0c KV260 INA260 Hardware Shunt (measured_j) \u00b7 Pt V2 FPGA SRAM",
       "tutorialUrl": "/tutorials/",
       "plainTitle": "A Safety Latch That Checks Software Before It Acts",
       "oneLineHook": "Before an automated system deletes a file, moves money, or flips a switch, a tiny independent check should verify the move is safe and write a receipt.",
       "everydayAnalogy": "Think of the safety interlock on a microwave door or a parachute harness check: the person packing fast is never the sole voice saying the latch is locked.",
       "abt": {
         "and": "Software agents can now propose database edits, code changes, and hardware commands in milliseconds.",
-        "but": "Letting a statistical model authorize its own permanent actions—or grade its own tests inside one shared context—means confident mistakes and tautological tests slip into production.",
-        "therefore": "We put an independent hardware-and-software safety gate (`Spec ⊥ Impl` + `1,882 B` zero-WASI `wasm_gate_m3` + `JCR-1 v1.2` receipts) in front of every permanent action, try the cheapest safe tool first, and record the energy spent."
+        "but": "Letting a statistical model authorize its own permanent actions\u2014or grade its own tests inside one shared context\u2014means confident mistakes and tautological tests slip into production.",
+        "therefore": "We put an independent hardware-and-software safety gate (`Spec \u22a5 Impl` + `1,882 B` zero-WASI `wasm_gate_m3` + `JCR-1 v1.2` receipts) in front of every permanent action, try the cheapest safe tool first, and record the energy spent."
       },
-      "keyNumberPlain": "11,428 picojoules per hardware safety-gate check on AMD Kria KV260 (`measured_j`, onboard INA260), `0/200` escaped false accepts under `Spec ⊥ Impl` + AST mutant kill vs. `199/200` shared-context (`45.22×` Zen 5 RAPL `reported_j` cut), and `1.04 µs` warm / `777.8 µJ` (`reported_j`) in `1,882 B` `wasm_gate_m3` (`@ 33d0ddce`).",
+      "keyNumberPlain": "11,428 picojoules per hardware safety-gate check on AMD Kria KV260 (`measured_j`, onboard INA260), `0/200` escaped false accepts under `Spec \u22a5 Impl` + AST mutant kill vs. `199/200` shared-context (`45.22\u00d7` Zen 5 RAPL `reported_j` cut), and `1.04 \u00b5s` warm / `777.8 \u00b5J` (`reported_j`) in `1,882 B` `wasm_gate_m3` (`@ 33d0ddce`).",
       "plainFalsifier": "Show a permanent-action workload where letting a model authorize itself achieves fewer bad commits per joule than placing an independent microjoule check in front of it.",
       "nov2026Link": {
         "arxivId": "2611.20417v1",
@@ -143,7 +143,7 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 26,
       "evidenceClass": "reported_j",
-      "evidenceBadge": "📊 On-Chip Energy Counter (reported_j) + KV260/Thor Kit 6 Shunts",
+      "evidenceBadge": "\ud83d\udcca On-Chip Energy Counter (reported_j) + KV260/Thor Kit 6 Shunts",
       "tutorialUrl": "/tutorials/?lab=lab-07-deterministic-null",
       "plainTitle": "Testing Whether Big Models Beat a Simple Lookup Table",
       "oneLineHook": "In medicine, every new pill must beat a sugar pill; in computing, every expensive neural model should first prove it beats a zero-parameter lookup table.",
@@ -151,9 +151,9 @@
       "abt": {
         "and": "Giant language models score impressively across coding, math, and tool-use leaderboards.",
         "but": "Without a plain, non-neural control baseline locked before testing begins, nobody can tell where neural reasoning truly adds value versus where simple lookup and rules already tie.",
-        "therefore": "We locked a zero-model 64-bit lookup baseline on public randomness beacons before testing 4,030 tasks—showing exact ties on 9 of 10 bounded structured cells, big neural wins on open-ended coding, and a 3.59× energy cut when verified answers are saved."
+        "therefore": "We locked a zero-model 64-bit lookup baseline on public randomness beacons before testing 4,030 tasks\u2014showing exact ties on 9 of 10 bounded structured cells, big neural wins on open-ended coding, and a 3.59\u00d7 energy cut when verified answers are saved."
       },
-      "keyNumberPlain": "Ties single-turn neural runs on 9 of 10 bounded structured task cells, while saving verified neural answers into the lookup store cuts repeat chip energy by 3.59× (`reported_j`; Kit 6 classical control `measured_j` at 13.3–28.3 µJ).",
+      "keyNumberPlain": "Ties single-turn neural runs on 9 of 10 bounded structured task cells, while saving verified neural answers into the lookup store cuts repeat chip energy by 3.59\u00d7 (`reported_j`; Kit 6 classical control `measured_j` at 13.3\u201328.3 \u00b5J).",
       "plainFalsifier": "Show a bounded single-turn structured cell from Track A where a neural model beats the pre-registered lookup-and-rule baseline after accounting for checkable feedback.",
       "nov2026Link": {
         "arxivId": "2611.34825v1",
@@ -168,10 +168,10 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 24,
       "evidenceClass": "measured_j",
-      "evidenceBadge": "🔌 Hardware Current-Shunt Sensor (measured_j) + 5-OS Counter Audit",
+      "evidenceBadge": "\ud83d\udd0c Hardware Current-Shunt Sensor (measured_j) + 5-OS Counter Audit",
       "tutorialUrl": "/tutorials/",
       "plainTitle": "An Honest Yardstick for Software Speed and Power",
-      "oneLineHook": "Measuring computer energy carelessly is like weighing yourself while jumping on the scale—the measurement tool itself can distort the number by up to ninety percent.",
+      "oneLineHook": "Measuring computer energy carelessly is like weighing yourself while jumping on the scale\u2014the measurement tool itself can distort the number by up to ninety percent.",
       "everydayAnalogy": "Think of a calibrated electric meter on the wall of a workshop that separates the power used by your table saw from the background hum of the refrigerator.",
       "abt": {
         "and": "Engineers across Mac, Linux, Windows, and edge boards want to compare how much energy different software agents use.",
@@ -184,7 +184,7 @@
         "arxivId": "2611.32975v1",
         "title": "Estimating GPU Roofline Arithmetic Intensity with Off-the-Shelf LLMs and Compiler Artifacts",
         "url": "https://arxiv.org/abs/2611.32975v1",
-        "whyItMatters": "Shows static guesses miss real cache-dependent memory traffic in over 60% of GPU runs—underscoring why physical hardware rails and calibrated runtime harnesses remain essential."
+        "whyItMatters": "Shows static guesses miss real cache-dependent memory traffic in over 60% of GPU runs\u2014underscoring why physical hardware rails and calibrated runtime harnesses remain essential."
       }
     },
     "time-as-an-index": {
@@ -193,10 +193,10 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 30,
       "evidenceClass": "unmetered",
-      "evidenceBadge": "📐 31 Six-Kernel Lean 4 Proofs + Spectral Physics Audit",
+      "evidenceBadge": "\ud83d\udcd0 31 Six-Kernel Lean 4 Proofs + Spectral Physics Audit",
       "tutorialUrl": "/tutorials/?lab=lab-10-time-index",
       "plainTitle": "Why You Cannot Look Up Tomorrow Without Paying Today",
-      "oneLineHook": "Every seemingly instant computer lookup was paid for by real step-by-step work done ahead of time—and a tiny fresh random tag stops pre-built cheat sheets cold.",
+      "oneLineHook": "Every seemingly instant computer lookup was paid for by real step-by-step work done ahead of time\u2014and a tiny fresh random tag stops pre-built cheat sheets cold.",
       "everydayAnalogy": "Think of baking bread ahead of the morning rush versus wishing a finished loaf out of tomorrow: you can prep early for orders you expect, unless each customer brings a brand-new recipe.",
       "abt": {
         "and": "Looking up an answer in a table feels instantaneous compared to searching through millions of possibilities step by step.",
@@ -209,7 +209,7 @@
         "arxivId": "2611.18220v1",
         "title": "From Pen-and-Paper to Machine-Checked Proofs: Lean for System Identification",
         "url": "https://arxiv.org/abs/2611.18220v1",
-        "whyItMatters": "Demonstrates how translating a classic textbook proof into Lean 4 immediately uncovers a subtle hidden assumption—the same rigor behind our 31 six-kernel theorems."
+        "whyItMatters": "Demonstrates how translating a classic textbook proof into Lean 4 immediately uncovers a subtle hidden assumption\u2014the same rigor behind our 31 six-kernel theorems."
       }
     },
     "communication-avalanche": {
@@ -218,23 +218,23 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 38,
       "evidenceClass": "measured_j",
-      "evidenceBadge": "🔌 Jetson Thor Hardware Shunts (measured_j) + 45 Lean 4 Proofs",
+      "evidenceBadge": "\ud83d\udd0c Jetson Thor Hardware Shunts (measured_j) + 45 Lean 4 Proofs",
       "tutorialUrl": "/tutorials/?lab=lab-02-attested-orchestrator",
       "plainTitle": "How Teams of Agents Coordinate Without Talking Over Each Other",
-      "oneLineHook": "Putting four chatty models in a room without a referee makes answers worse and burns four times the tokens—checked, bite-sized handoffs fix ninety-eight percent of tasks cleanly.",
+      "oneLineHook": "Putting four chatty models in a room without a referee makes answers worse and burns four times the tokens\u2014checked, bite-sized handoffs fix ninety-eight percent of tasks cleanly.",
       "everydayAnalogy": "Think of a surgical team passing labeled instruments only when needed, rather than four people shouting long paragraphs across an operating room.",
       "abt": {
         "and": "From bacteria and starling flocks to software teams, groups accomplish far more together than any solo specialist can alone.",
         "but": "When software agents pass unchecked natural-language essays back and forth, tiny errors snowball, fake messages slip through, and idle computers waste power polling empty queues.",
-        "therefore": "By waking workers only when real events arrive and checking every handoff with fast cryptographic receipts, ten specialized tools solve 98 of 100 composite tasks—where every solo tool stalls below half—at up to twenty-six times better work per joule."
+        "therefore": "By waking workers only when real events arrive and checking every handoff with fast cryptographic receipts, ten specialized tools solve 98 of 100 composite tasks\u2014where every solo tool stalls below half\u2014at up to twenty-six times better work per joule."
       },
-      "keyNumberPlain": "98 of 100 composite tasks solved (vs. ≤ 49 solo) at 9.26×–26.87× higher verified work per physical shunt joule on Jetson AGX Thor (`measured_j`), with 200 of 200 poisoned messages blocked.",
+      "keyNumberPlain": "98 of 100 composite tasks solved (vs. \u2264 49 solo) at 9.26\u00d7\u201326.87\u00d7 higher verified work per physical shunt joule on Jetson AGX Thor (`measured_j`), with 200 of 200 poisoned messages blocked.",
       "plainFalsifier": "Show an unchecked multi-agent chat loop that beats signed, event-driven checked handoffs on composite accuracy per physical joule under fault injection.",
       "nov2026Link": {
         "arxivId": "2611.34278v1",
         "title": "Latent-in-the-Middle: On the Security of Cross-Model Latent Communication in Multi-Agent Systems",
         "url": "https://arxiv.org/abs/2611.34278v1",
-        "whyItMatters": "Proves that passing unchecked internal caches between models raises prompt-injection success from 0.4% to 44.2% (and 92.5% white-box)—confirming why every inter-agent handoff requires strict verification."
+        "whyItMatters": "Proves that passing unchecked internal caches between models raises prompt-injection success from 0.4% to 44.2% (and 92.5% white-box)\u2014confirming why every inter-agent handoff requires strict verification."
       }
     },
     "lut-adapt": {
@@ -243,23 +243,23 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 48,
       "evidenceClass": "measured_j",
-      "evidenceBadge": "🔌 Thor & KV260 Hardware Shunts (measured_j) + 226 Lean 4 Proofs",
+      "evidenceBadge": "\ud83d\udd0c Thor & KV260 Hardware Shunts (measured_j) + 226 Lean 4 Proofs",
       "tutorialUrl": "/tutorials/?lab=lab-09-lut6-benes",
       "plainTitle": "Teaching Software to Save Tested Answers in Tiny Circuits",
       "oneLineHook": "Just like learning to ride a bike moves a skill from slow conscious thought into instant muscle memory, software can compile verified answers into tiny four-kilobyte lookup tables.",
-      "everydayAnalogy": "Think of looking up `7 × 8 = 56` on a pocket multiplication card in a split second instead of counting fifty-six pebbles from scratch every afternoon.",
+      "everydayAnalogy": "Think of looking up `7 \u00d7 8 = 56` on a pocket multiplication card in a split second instead of counting fifty-six pebbles from scratch every afternoon.",
       "abt": {
         "and": "Frontier reasoning models can crack tough coding, math, compression, and interactive puzzle benchmarks, yet running tens of billions of weights on every step drains batteries and servers.",
-        "but": "If you cache model answers carelessly without a strict safety check, one early hallucination poisons future runs—and floating-point decompression drifts across chips and wastes energy.",
-        "therefore": "We gate every candidate behind an exact verifier and compile passing patterns downward into 6-input truth tables inside 64 KB smartwatch SRAM—compressing 1.00 GB enwik9 to 158.85 MB (< 159 MB) and 100 MB enwik8 to 19.81 MB across 36 bit-exact waiOS fabrics, entering live ARC-AGI-3 via NeuraLUT WM-BFWS, and cutting physical Jetson Thor shunt energy by up to 393× with zero broken commits."
+        "but": "If you cache model answers carelessly without a strict safety check, one early hallucination poisons future runs\u2014and floating-point decompression drifts across chips and wastes energy.",
+        "therefore": "We gate every candidate behind an exact verifier and compile passing patterns downward into 6-input truth tables inside 64 KB smartwatch SRAM\u2014compressing 1.00 GB enwik9 to 158.85 MB (< 159 MB) and 100 MB enwik8 to 19.81 MB across 36 bit-exact waiOS fabrics, entering live ARC-AGI-3 via NeuraLUT WM-BFWS, and cutting physical Jetson Thor shunt energy by up to 393\u00d7 with zero broken commits."
       },
-      "keyNumberPlain": "158.85 MB (`1.2708 bpb` < `159 MB`) on `1.00 GB` `enwik9` & `19.81 MB` on `enwik8` (`MoL-LTCB-CM11`), `36`-fabric `waiOS` + `14.41 KB` 30-export WASM, up to `393.15×` Jetson Thor shunt reduction (`measured_j`), `320.62 MHz` `openXC7`, and `226 / 1,592` 6-kernel Lean `4.36.0` proofs (`@ ac0346b`).",
+      "keyNumberPlain": "158.85 MB (`1.2708 bpb` < `159 MB`) on `1.00 GB` `enwik9` & `19.81 MB` on `enwik8` (`MoL-LTCB-CM11`), `36`-fabric `waiOS` + `14.41 KB` 30-export WASM, up to `393.15\u00d7` Jetson Thor shunt reduction (`measured_j`), `320.62 MHz` `openXC7`, and `226 / 1,592` 6-kernel Lean `4.36.0` proofs (`@ ac0346b`).",
       "plainFalsifier": "Trigger a silent corrupted commit through the verifier gate, or show uncompiled dense inference beating compiled lookup energy past the single-episode payback horizon.",
       "nov2026Link": {
         "arxivId": "2611.11507v1",
         "title": "ConvLUT: Rethinking Convolutional Architectures for Ultra-Low-Latency LUT-Based Inference",
         "url": "https://arxiv.org/abs/2611.11507v1",
-        "whyItMatters": "Extends multiplier-free FPGA lookup-table trees to structured vision and audio below 50 nanoseconds (8,844× lower latency)—parallel to our Beneš-routed LUT6 downward compilation."
+        "whyItMatters": "Extends multiplier-free FPGA lookup-table trees to structured vision and audio below 50 nanoseconds (8,844\u00d7 lower latency)\u2014parallel to our Bene\u0161-routed LUT6 downward compilation."
       }
     },
     "satiation": {
@@ -268,13 +268,13 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 22,
       "evidenceClass": "unmetered",
-      "evidenceBadge": "📖 Economic Theory + Historical Price Synthesis",
+      "evidenceBadge": "\ud83d\udcd6 Economic Theory + Historical Price Synthesis",
       "tutorialUrl": "/tutorials/",
       "plainTitle": "Why Individual Jobs Finish Even When Total Computing Grows",
-      "oneLineHook": "Spending ten times more compute on an already-correct tax return adds zero extra value—yet making tasks cheap unlocks brand-new projects across the economy.",
-      "everydayAnalogy": "Think of washing a dinner plate: once the plate is clean, scrubbing it for another hour does nothing—even if a cheaper dishwasher encourages you to host bigger dinner parties.",
+      "oneLineHook": "Spending ten times more compute on an already-correct tax return adds zero extra value\u2014yet making tasks cheap unlocks brand-new projects across the economy.",
+      "everydayAnalogy": "Think of washing a dinner plate: once the plate is clean, scrubbing it for another hour does nothing\u2014even if a cheaper dishwasher encourages you to host bigger dinner parties.",
       "abt": {
-        "and": "Cheaper computing historically causes society to use more total computing overall—a classic pattern economists call the rebound effect.",
+        "and": "Cheaper computing historically causes society to use more total computing overall\u2014a classic pattern economists call the rebound effect.",
         "but": "Industry forecasts often confuse growth in the number of new jobs with needing an ever-bigger model on a single finished job.",
         "therefore": "We separate single-task completion (which hits a hard ceiling where extra compute adds nothing) from economy-wide demand, showing why individual tasks migrate downward to cheaper tools even as total usage grows."
       },
@@ -284,7 +284,7 @@
         "arxivId": "2611.28099v1",
         "title": "VidRouteBench: A Benchmark for Budgeted Video-Generation Routing",
         "url": "https://arxiv.org/abs/2611.28099v1",
-        "whyItMatters": "Spans 121× in measured generation cost and confirms a cheap configuration is frequently sufficient once per-prompt quality saturates."
+        "whyItMatters": "Spans 121\u00d7 in measured generation cost and confirms a cheap configuration is frequently sufficient once per-prompt quality saturates."
       }
     },
     "rce": {
@@ -293,15 +293,15 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 40,
       "evidenceClass": "reported_j",
-      "evidenceBadge": "📊 On-Chip Counter (reported_j) + 5,393 Six-Kernel Lean 4 Proofs",
+      "evidenceBadge": "\ud83d\udcca On-Chip Counter (reported_j) + 5,393 Six-Kernel Lean 4 Proofs",
       "tutorialUrl": "/tutorials/?lab=lab-06-rce-world-coding",
       "plainTitle": "Writing One Complete Blueprint Instead of Re-Debugging Code",
-      "oneLineHook": "Most software crashes happen because nobody wrote down what should happen on an unexpected input—requiring every outcome up front stops whole families of bugs before code ever runs.",
+      "oneLineHook": "Most software crashes happen because nobody wrote down what should happen on an unexpected input\u2014requiring every outcome up front stops whole families of bugs before code ever runs.",
       "everydayAnalogy": "Think of an architect's master blueprint that checks every pipe and beam fits before construction starts, then prints exact instructions for plumbers, electricians, and carpenters.",
       "abt": {
         "and": "Teams rewrite the same business logic across dozens of languages, spending endless hours chasing subtle edge-case bugs across versions and chips.",
         "but": "Mainstream languages allow half-specified programs that compile fine yet crash or corrupt data the moment an unexpected input arrives.",
-        "therefore": "The Reality Code Engine requires one complete, machine-checked state blueprint—refusing incomplete code in 49 millijoules, covering 270 of 270 (100%) grammar-measured languages across 12,117 catalogued languages, emitting 3-ISA native ARM64/x86-64/RV64IM binaries, and verifying 5,393 six-kernel Lean 4 theorem constants."
+        "therefore": "The Reality Code Engine requires one complete, machine-checked state blueprint\u2014refusing incomplete code in 49 millijoules, covering 270 of 270 (100%) grammar-measured languages across 12,117 catalogued languages, emitting 3-ISA native ARM64/x86-64/RV64IM binaries, and verifying 5,393 six-kernel Lean 4 theorem constants."
       },
       "keyNumberPlain": "2,221 passing conformance checks (0 failures), 5,393 Lean 4.36.0 theorem constants (`@ f87d6af2`), `270/270` (`100.0%`) Language Constellation grammar coverage across `12,117` languages, 3-ISA native `ARM64`/`x86-64`/`RV64IM` codegen, pure-RCE `HPKE` (`257/257`) + `MLS`, and `49.04 mJ` per check (`reported_j`, `@ 8efcd0b0`).",
       "plainFalsifier": "Produce one admitted blueprint whose generated outputs disagree across supported target languages, or one malformed input that silently corrupts state.",
@@ -318,17 +318,17 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 35,
       "evidenceClass": "reported_j",
-      "evidenceBadge": "📊 On-Chip Energy Counter (reported_j) · Signed Provenance",
+      "evidenceBadge": "\ud83d\udcca On-Chip Energy Counter (reported_j) \u00b7 Signed Provenance",
       "tutorialUrl": "/tutorials/?lab=lab-06-rce-world-coding",
       "plainTitle": "Small World Models Propose Code, Exact Checkers Decide",
-      "oneLineHook": "Checking whether a code repair follows the rules takes 1,718 times less chip energy than asking a giant model—so lightweight predictors and exact checkers can handle most work first.",
+      "oneLineHook": "Checking whether a code repair follows the rules takes 1,718 times less chip energy than asking a giant model\u2014so lightweight predictors and exact checkers can handle most work first.",
       "everydayAnalogy": "Think of a crossword puzzle: guessing a word can take minutes of brainstorming, whereas checking whether the letters fit the crossing squares takes a glance.",
       "abt": {
         "and": "Generative coding models are creative proposers, yet calling a giant model on every single bug fix is slow and energy-hungry.",
         "but": "Mechanical rule ladders alone fix routine typos and renames (73.5%), leaving harder multi-line logic repairs open.",
-        "therefore": "Combining a compact 6-to-8-million-parameter latent predictor, a 49-millijoule deterministic checker, and a zero-call replay cache closes 40 of 40 hard residual repairs while cutting big-model calls by 16.67×—extended in companion FormJEPA (`@ 8efcd0b0`) to 96/96 whole-program syntheses and 35/35 polyglot call-graph modules."
+        "therefore": "Combining a compact 6-to-8-million-parameter latent predictor, a 49-millijoule deterministic checker, and a zero-call replay cache closes 40 of 40 hard residual repairs while cutting big-model calls by 16.67\u00d7\u2014extended in companion FormJEPA (`@ 8efcd0b0`) to 96/96 whole-program syntheses and 35/35 polyglot call-graph modules."
       },
-      "keyNumberPlain": "Checking a blueprint uses 1,718× less chip energy than a local 35B model proposal (49.04 mJ vs. 84.25 J `reported_j`), the 3-Gear cascade cuts frontier episodes by 16.67× with 0 contradictions, and companion `FormJEPA` closes `96/96` unseen specs + `35/35` call-graph modules (`@ 8efcd0b0`).",
+      "keyNumberPlain": "Checking a blueprint uses 1,718\u00d7 less chip energy than a local 35B model proposal (49.04 mJ vs. 84.25 J `reported_j`), the 3-Gear cascade cuts frontier episodes by 16.67\u00d7 with 0 contradictions, and companion `FormJEPA` closes `96/96` unseen specs + `35/35` call-graph modules (`@ 8efcd0b0`).",
       "plainFalsifier": "Show an admitted repair from the proposer cascade that passes the checker and mutation gate yet contradicts a stated invariant of the program.",
       "nov2026Link": {
         "arxivId": "2611.34830v1",
@@ -343,18 +343,18 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 24,
       "evidenceClass": "reported_j",
-      "evidenceBadge": "📊 4-Node FedAvg Counter Runs (reported_j) + 500 Hz MuJoCo 4.0.1 SiL",
+      "evidenceBadge": "\ud83d\udcca 4-Node FedAvg Counter Runs (reported_j) + 500 Hz MuJoCo 4.0.1 SiL",
       "tutorialUrl": "/constellation/",
       "plainTitle": "World Models Over Program Meaning, Checked Down to Robot Motion",
-      "oneLineHook": "Stripping variable names away first lets four different computers co-train one compact program predictor—synthesizing 96 of 96 unseen specs with zero bad admits and checking robot forces at 500 Hz.",
+      "oneLineHook": "Stripping variable names away first lets four different computers co-train one compact program predictor\u2014synthesizing 96 of 96 unseen specs with zero bad admits and checking robot forces at 500 Hz.",
       "everydayAnalogy": "Think of four music teachers in different cities comparing pure chord progressions without sharing private lyrics, then testing every suggested melody on a real tuned piano before printing sheet music.",
       "abt": {
         "and": "Teams write equivalent algorithms in Rust, Python, and C across private codebases, and physical actuators must stay strictly inside safe travel, force, and pressure bounds.",
         "but": "Token-by-token code generators waste capacity relearning variable names, risk representation collapse, and can emit unsafe guesses when specifications conflict.",
-        "therefore": "Training a non-collapse two-level `HierFormJepa` and `RepoFormJepa` (`VICReg` + `EMA` `τ = 0.96`) over De Bruijn canonical IR across 4 heterogeneous `FedAvg` machines closes 96/96 unseen programs and 35/35 polyglot call-graph modules with 0 false admissions, 94.4% (`1,208/1,280`) `G0` stdlib execution, and 4/4 safe `500 Hz` MuJoCo `4.0.1` actuator episodes."
+        "therefore": "Training a non-collapse two-level `HierFormJepa` and `RepoFormJepa` (`VICReg` + `EMA` `\u03c4 = 0.96`) over De Bruijn canonical IR across 4 heterogeneous `FedAvg` machines closes 96/96 unseen programs and 35/35 polyglot call-graph modules with 0 false admissions, 94.4% (`1,208/1,280`) `G0` stdlib execution, and 4/4 safe `500 Hz` MuJoCo `4.0.1` actuator episodes."
       },
-      "keyNumberPlain": "23.99 / 24.0 spectral effective rank, 97.92% (94/96) regime accuracy, 96/96 (100.0%) replay+`EARS` synthesis, 35/35 Rust/Python/C call-graph modules (< 10⁻¹² drift), 5,172.3× M5 Max IOReport & 6,035.9× Zen 5 RAPL `G0` ratios (`reported_j`), and 0.48 mm / 6.90 N / 8,625 Pa `500 Hz` MuJoCo `4.0.1` verification (`@ 8efcd0b0`, `measured_j` unset).",
-      "plainFalsifier": "Produce an escaped false admission on contradictory `EARS` witnesses, alpha-renaming drift ≥ 10⁻¹² across equivalent Rust/Python/C call graphs, or a `500 Hz` MuJoCo rollout violating `±0.23 m` travel or `ISO/TS 15066` force/pressure thresholds.",
+      "keyNumberPlain": "23.99 / 24.0 spectral effective rank, 97.92% (94/96) regime accuracy, 96/96 (100.0%) replay+`EARS` synthesis, 35/35 Rust/Python/C call-graph modules (< 10\u207b\u00b9\u00b2 drift), 5,172.3\u00d7 M5 Max IOReport & 6,035.9\u00d7 Zen 5 RAPL `G0` ratios (`reported_j`), and 0.48 mm / 6.90 N / 8,625 Pa `500 Hz` MuJoCo `4.0.1` verification (`@ 8efcd0b0`, `measured_j` unset).",
+      "plainFalsifier": "Produce an escaped false admission on contradictory `EARS` witnesses, alpha-renaming drift \u2265 10\u207b\u00b9\u00b2 across equivalent Rust/Python/C call graphs, or a `500 Hz` MuJoCo rollout violating `\u00b10.23 m` travel or `ISO/TS 15066` force/pressure thresholds.",
       "nov2026Link": {
         "arxivId": "2611.34830v1",
         "title": "Not all world models can doubt: epistemic uncertainty in JEPA and RSSM world models",
@@ -368,23 +368,23 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 26,
       "evidenceClass": "unmetered",
-      "evidenceBadge": "📐 4-Pipeline Synthesis · UCB v2.3.0 (27 Crates · 366 Grammars + 690 C CST · 24/24 Standards) + Kits #8–#10, #19–#27",
+      "evidenceBadge": "\ud83d\udcd0 4-Pipeline Synthesis \u00b7 UCB v2.3.0 (27 Crates \u00b7 366 Grammars + 690 C CST \u00b7 24/24 Standards) + Kits #8\u2013#10, #19\u2013#27",
       "tutorialUrl": "/automation-pipelines/",
       "plainTitle": "Automating Software Without Redrawing Every Bolt by Hand",
-      "oneLineHook": "Calling software automation 'AI coding' assumes a text-predicting neural model must rewrite every file from scratch forever—treating intelligence as a design choice shrinks neural work to brand-new gaps.",
+      "oneLineHook": "Calling software automation 'AI coding' assumes a text-predicting neural model must rewrite every file from scratch forever\u2014treating intelligence as a design choice shrinks neural work to brand-new gaps.",
       "everydayAnalogy": "Think of building cars with precision steel stamping dies and inspection gauges versus hiring a courtroom sketch artist to redraw every bolt from memory on every shift.",
       "abt": {
         "and": "Autoregressive code assistants solve localized, human-described bug tickets well, reaching the high-70% to high-90% range when a bug report already points at the broken behavior.",
-        "but": "Without a human prompt localizing the bug, repository-wide defect sweeps recover roughly 4.7% while agentic loops burn 1,000× chat tokens—spending ~85% re-reading static context and letting 199 of 200 test mutants slip through shared-context checks.",
-        "therefore": "Inverting the stack around 366 grammar-verified Constellation front-ends + `ucb-treesitter` (`6` C `tree-sitter 0.26` CST grammars across `690` productions & `411` deduplicated census grammars, `0` `SemanticGenerator` residuals, `270/270` `ucb-arrive` closure, and Study `#35` `candidate L*_φ` retiring `131` census `v1` as a headline), the 27-crate `#![forbid(unsafe_code)]` Universal Coding Basis (`UCB v2.3.0 @ 3514d91`, `24/24` Open Standards, `ucb-liquid v2.3` `@sense` + `64B LIQB1`, `ucb-silicon::raid` `Fp61`/`LCC` across `10/10` targets, `BondWord(u32)` `144/144` kills, `ucb-threebody` Landauer `v3` `selected23`), context-isolated mutant gates (`0/200` escapes), `Commons Scholar v96` (`80` MCP tools, `https://scholar.askdavidc.ai/liquid`) × `JouleDB v0.42.0 @ 0a37edb` (`83`-format CAS, `DynamicPGM` `736.34×`, `JMDL\\x01`/`JMJD\\x01` zero-scan CDC `DBSP` `10,045.9×` lower write amp, `140` MCP tools, `270.4 ms` `1.32×` `TPC-H SF=1` & `1.21×` `SF=10`, `8/8` `PG18.7` `23,206 TPS`) morphic basins (`74.90 µJ/distinction` `reported_j`), `MathGround v85.0.0` (`524` MCP, `1,080` pillars, `585` 6-kernel Lean proofs), `Wateringhole v0.94.0` (`233` tools / `216` MCP / `108` apps), `Ferrum v70.0.0` (`572` MCP), `Horizon H66 @ 5b0bbc2` (`44-PD` `seL4` `O(1)` `EpochMux`, `201` `WaiosProofs`), Study `#33` Cleanroom `/physical/` + `flowRS` dreaming (`Kits #20–#27`, `Labs #19–#25`), and a 6-Gear lookup cascade cuts repeat dynamic energy by 38.9 million times on Jetson Thor shunts."
+        "but": "Without a human prompt localizing the bug, repository-wide defect sweeps recover roughly 4.7% while agentic loops burn 1,000\u00d7 chat tokens\u2014spending ~85% re-reading static context and letting 199 of 200 test mutants slip through shared-context checks.",
+        "therefore": "Inverting the stack around 366 grammar-verified Constellation front-ends + `ucb-treesitter` (`6` C `tree-sitter 0.26` CST grammars across `690` productions & `411` deduplicated census grammars, `0` `SemanticGenerator` residuals, `270/270` `ucb-arrive` closure, and Study `#35` `candidate L*_\u03c6` retiring `131` census `v1` as a headline), the 27-crate `#![forbid(unsafe_code)]` Universal Coding Basis (`UCB v2.3.0 @ 3514d91`, `24/24` Open Standards, `ucb-liquid v2.3` `@sense` + `64B LIQB1`, `ucb-silicon::raid` `Fp61`/`LCC` across `10/10` targets, `BondWord(u32)` `144/144` kills, `ucb-threebody` Landauer `v3` `selected23`), context-isolated mutant gates (`0/200` escapes), `Commons Scholar v96` (`80` MCP tools, `https://scholar.askdavidc.ai/liquid`) \u00d7 `JouleDB v0.42.0 @ 0a37edb` (`83`-format CAS, `DynamicPGM` `736.34\u00d7`, `JMDL\\x01`/`JMJD\\x01` zero-scan CDC `DBSP` `10,045.9\u00d7` lower write amp, `140` MCP tools, `270.4 ms` `1.32\u00d7` `TPC-H SF=1` & `1.21\u00d7` `SF=10`, `8/8` `PG18.7` `23,206 TPS`) morphic basins (`74.90 \u00b5J/distinction` `reported_j`), `MathGround v85.0.0` (`524` MCP, `1,080` pillars, `585` 6-kernel Lean proofs), `Wateringhole v0.94.0` (`233` tools / `216` MCP / `108` apps), `Ferrum v70.0.0` (`572` MCP), `Horizon H66 @ 5b0bbc2` (`44-PD` `seL4` `O(1)` `EpochMux`, `201` `WaiosProofs`), Study `#33` Cleanroom `/physical/` + `flowRS` dreaming (`Kits #20\u2013#27`, `Labs #19\u2013#25`), and a 6-Gear lookup cascade cuts repeat dynamic energy by 38.9 million times on Jetson Thor shunts."
       },
-      "keyNumberPlain": "`UCB v2.3.0 @ 3514d91` (`27` crates, `366` grammars + `6` C CST / `690` productions, `24/24` Open Standards, `ucb-liquid v2.3` & `ucb-silicon::raid`), `0/200` escaped AST mutants (`45.22×` Zen 5 RAPL `reported_j` cut in Kit #8), `8.0×` post-structuring brownfield PR gain (`N* = 4` crossing in Kit #20 `@ 652b5b6`), `74.90 µJ/distinction` morphic recall (`JouleDB v0.42.0` × `Scholar v96`), and `9.17 nJ` net dynamic `G0` lookup (`38.9M×` Thor `INA3221` `measured_j` cut; synthesis paper sets `board_metered: false`).",
+      "keyNumberPlain": "`UCB v2.3.0 @ 3514d91` (`27` crates, `366` grammars + `6` C CST / `690` productions, `24/24` Open Standards, `ucb-liquid v2.3` & `ucb-silicon::raid`), `0/200` escaped AST mutants (`45.22\u00d7` Zen 5 RAPL `reported_j` cut in Kit #8), `8.0\u00d7` post-structuring brownfield PR gain (`N* = 4` crossing in Kit #20 `@ 652b5b6`), `74.90 \u00b5J/distinction` morphic recall (`JouleDB v0.42.0` \u00d7 `Scholar v96`), and `9.17 nJ` net dynamic `G0` lookup (`38.9M\u00d7` Thor `INA3221` `measured_j` cut; synthesis paper sets `board_metered: false`).",
       "plainFalsifier": "Demonstrate an independent hardware-shunt (`measured_j`) run on a realistic Zipfian repository issue stream where stateless autoregressive token loops achieve lower cumulative joules per verified fix without crossing the replay-admitted lookup curve.",
       "nov2026Link": {
         "arxivId": "2604.22750",
         "title": "How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic Coding Tasks",
         "url": "https://arxiv.org/abs/2604.22750",
-        "whyItMatters": "Measures 8 models on SWE-bench Verified showing 1,000× token blowup, 30× intra-task variance, and ~85% input re-reading with no accuracy gain from higher token spend."
+        "whyItMatters": "Measures 8 models on SWE-bench Verified showing 1,000\u00d7 token blowup, 30\u00d7 intra-task variance, and ~85% input re-reading with no accuracy gain from higher token spend."
       }
     },
     "rce-compile": {
@@ -393,23 +393,23 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 28,
       "evidenceClass": "reported_j",
-      "evidenceBadge": "📊 Linux RAPL On-Chip Counter (reported_j) · 300/300 Verified Cells",
+      "evidenceBadge": "\ud83d\udcca Linux RAPL On-Chip Counter (reported_j) \u00b7 300/300 Verified Cells",
       "tutorialUrl": "/tutorials/",
       "plainTitle": "When Heavy Compiler Optimization Actually Pays Back Its Energy",
-      "oneLineHook": "Spending fifty joules optimizing a program that only runs ten times wastes electricity—and smart name-free caching avoids recompiling code when someone merely renames a variable.",
-      "everydayAnalogy": "Think of spending three hours sharpening an axe to chop a single twig versus chopping a winter's worth of firewood—and recognizing the exact same recipe even if the chef renamed the bowls.",
+      "oneLineHook": "Spending fifty joules optimizing a program that only runs ten times wastes electricity\u2014and smart name-free caching avoids recompiling code when someone merely renames a variable.",
+      "everydayAnalogy": "Think of spending three hours sharpening an axe to chop a single twig versus chopping a winter's worth of firewood\u2014and recognizing the exact same recipe even if the chef renamed the bowls.",
       "abt": {
         "and": "Compilers translate human-written programs into fast machine instructions, and aggressive optimization flags make finished binaries run faster.",
-        "but": "Heavy optimization burns substantial energy upfront—on 30% of our tested C and Rust kernels, `-O3` never paid back its extra compile energy over `-O2`—and ordinary caches rebuild from scratch whenever variable names change.",
-        "therefore": "Pre-compiling shared runtime libraries cuts Rust compile energy 20× (slashing payback from 31,080 runs down to 1,079), while position-based name-free hashing cuts warm rebuild energy up to 448.5× with zero mix-ups across 500 code mutants."
+        "but": "Heavy optimization burns substantial energy upfront\u2014on 30% of our tested C and Rust kernels, `-O3` never paid back its extra compile energy over `-O2`\u2014and ordinary caches rebuild from scratch whenever variable names change.",
+        "therefore": "Pre-compiling shared runtime libraries cuts Rust compile energy 20\u00d7 (slashing payback from 31,080 runs down to 1,079), while position-based name-free hashing cuts warm rebuild energy up to 448.5\u00d7 with zero mix-ups across 500 code mutants."
       },
-      "keyNumberPlain": "448.5× lower warm-cache Rust rebuild chip energy with 0/500 false cache collisions, and 28.8× earlier payback (`N*` = 1,079 runs) using a pre-compiled shared library (`reported_j`).",
+      "keyNumberPlain": "448.5\u00d7 lower warm-cache Rust rebuild chip energy with 0/500 false cache collisions, and 28.8\u00d7 earlier payback (`N*` = 1,079 runs) using a pre-compiled shared library (`reported_j`).",
       "plainFalsifier": "Produce one pair of programs with different runtime behavior that collide under our position-based name-free hash across the tested language subset.",
       "nov2026Link": {
         "arxivId": "2611.31938v1",
         "title": "CAPE: Coordinating Calibration and Search for Tool-Use Policies",
         "url": "https://arxiv.org/abs/2611.31938v1",
-        "whyItMatters": "Treats calibration and search under one shared compilation budget—reaching optimal policies 22% faster than eager upfront compilation."
+        "whyItMatters": "Treats calibration and search under one shared compilation budget\u2014reaching optimal policies 22% faster than eager upfront compilation."
       }
     },
     "rce-vc": {
@@ -418,17 +418,17 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 20,
       "evidenceClass": "reported_j",
-      "evidenceBadge": "📊 Apple M5 Max On-Chip Counter (reported_j) · 49 Offline Tests",
+      "evidenceBadge": "\ud83d\udcca Apple M5 Max On-Chip Counter (reported_j) \u00b7 49 Offline Tests",
       "tutorialUrl": "/tutorials/",
       "plainTitle": "Version Control That Merges by Meaning Instead of Line Numbers",
-      "oneLineHook": "Two teammates editing different functions in the same file shouldn't fight fake text-merge conflicts—and renaming a helper shouldn't look like deleting and rewriting the project.",
+      "oneLineHook": "Two teammates editing different functions in the same file shouldn't fight fake text-merge conflicts\u2014and renaming a helper shouldn't look like deleting and rewriting the project.",
       "everydayAnalogy": "Think of updating individual index cards in a recipe box by what each recipe does, rather than arguing over page numbers in a printed binder.",
       "abt": {
         "and": "Millions of developers and coding agents collaborate through Git, which tracks changes line by line in text files.",
         "but": "Line-based merges break when two people touch nearby text or rename variables, and broken merges can slip in without an automatic check.",
         "therefore": "We built a Git-compatible version store keyed by name-free program meaning: non-overlapping edits need zero coordination, every submission is checked in 70 microseconds, and rejected edits get a clear written reason."
       },
-      "keyNumberPlain": "Admits or refuses a change against a 100,000-item repository in 69.7–73.6 microseconds using 317–365 microjoules of chip energy on Apple M5 Max (`reported_j`), while keeping standard Git usable.",
+      "keyNumberPlain": "Admits or refuses a change against a 100,000-item repository in 69.7\u201373.6 microseconds using 317\u2013365 microjoules of chip energy on Apple M5 Max (`reported_j`), while keeping standard Git usable.",
       "plainFalsifier": "Exhibit two non-overlapping definition edits that trigger a false conflict, or a renamed identical definition that duplicates storage in the canonical state.",
       "nov2026Link": {
         "arxivId": "2611.19140v1",
@@ -443,17 +443,17 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 29,
       "evidenceClass": "unmetered",
-      "evidenceBadge": "📊 3-OS Bit-Exact Replay + Linux RAPL Counter Suites (reported_j)",
+      "evidenceBadge": "\ud83d\udcca 3-OS Bit-Exact Replay + Linux RAPL Counter Suites (reported_j)",
       "tutorialUrl": "/tutorials/?lab=lab-08-game-lockstep",
       "plainTitle": "Writing a Game Once So Replays Never Drift Across Computers",
-      "oneLineHook": "Standard decimal math drifts apart between Mac, Linux, and Windows in less than one second—switching simulation rules to exact fixed-point numbers keeps one-hour replays identical everywhere.",
+      "oneLineHook": "Standard decimal math drifts apart between Mac, Linux, and Windows in less than one second\u2014switching simulation rules to exact fixed-point numbers keeps one-hour replays identical everywhere.",
       "everydayAnalogy": "Think of two pianos playing a duet from sheet music: whole-number beats keep every measure locked together for an hour, whereas slightly different metronomes drift into chaos within bars.",
       "abt": {
         "and": "Multiplayer games, physics sims, and robot trainers need the same button presses to produce the exact same world on Mac, Linux, Windows, and web browsers.",
-        "but": "Built-in decimal math (`sin`, `cos`, fused multiply-add) rounds tiny fractions differently across operating systems—splitting trajectories apart by tick 10 to 37—while graphics pixels naturally vary slightly across GPU brands.",
+        "but": "Built-in decimal math (`sin`, `cos`, fused multiply-add) rounds tiny fractions differently across operating systems\u2014splitting trajectories apart by tick 10 to 37\u2014while graphics pixels naturally vary slightly across GPU brands.",
         "therefore": "Splitting exact fixed-point game logic from bounded-tolerance graphics lets one checked blueprint run for 216,000 ticks (one full hour) from a 45-kilobyte input log with zero mismatches across all three operating systems while cutting behavior code by up to 76%."
       },
-      "keyNumberPlain": "0 mismatches across 25,500 cross-OS checkpoints and 1-hour (216,000-tick) replays across macOS, Linux, and Windows 11, vs. standard floating-point drift starting at tick 10–37 (`reported_j` on GE-H1/H5; `measured_j` unset).",
+      "keyNumberPlain": "0 mismatches across 25,500 cross-OS checkpoints and 1-hour (216,000-tick) replays across macOS, Linux, and Windows 11, vs. standard floating-point drift starting at tick 10\u201337 (`reported_j` on GE-H1/H5; `measured_j` unset).",
       "plainFalsifier": "Produce a single SHA-256 state mismatch on an admitted fixed-point simulation across macOS, Linux, Windows 11, or WebAssembly from identical inputs.",
       "nov2026Link": {
         "arxivId": "2611.32811v1",
@@ -468,17 +468,17 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 22,
       "evidenceClass": "unmetered",
-      "evidenceBadge": "📖 Systems Engineering · TI SPRU011 FFT + 265-Primitive Stack + UCB v2.0.0 Bonding",
+      "evidenceBadge": "\ud83d\udcd6 Systems Engineering \u00b7 TI SPRU011 FFT + 265-Primitive Stack + UCB v2.0.0 Bonding",
       "tutorialUrl": "/tutorials/?lab=lab-22-ucb-v1-6-quantum-landauer-bonding",
       "plainTitle": "Why Software Breaks at Handoffs Between People, Code, and Users",
-      "oneLineHook": "Most famous engineering disasters didn't happen because a math formula was wrong—they happened at unverified handoffs while hardware quietly selected which abstractions survived.",
-      "everydayAnalogy": "Think of a relay race: runners rarely trip in the middle of their own lane—races are lost in the baton pass when two hands miss each other by an inch.",
+      "oneLineHook": "Most famous engineering disasters didn't happen because a math formula was wrong\u2014they happened at unverified handoffs while hardware quietly selected which abstractions survived.",
+      "everydayAnalogy": "Think of a relay race: runners rarely trip in the middle of their own lane\u2014races are lost in the baton pass when two hands miss each other by an inch.",
       "abt": {
-        "and": "Every piece of software sits between three moving worlds—the Theorist stating intent, the Maker building on physical hardware, and the User operating in the real world—while silicon acts as an active selection agent (`TI SPRU011` `64`-pt complex `FFT`: `555 µs` on `TMS32010` vs. `217 µs` on `TMS320C25`).",
-        "but": "Unwritten guesses at the three edges—Theorist→Maker dimensional drift (`lbf·s` vs. `N·s`), Maker→User contract drift & envelope reuse (Ariane 5 `16`-bit overflow), and User→Theorist market-selection/hardware-lottery gaps—turn small misunderstandings into system-wide failures.",
+        "and": "Every piece of software sits between three moving worlds\u2014the Theorist stating intent, the Maker building on physical hardware, and the User operating in the real world\u2014while silicon acts as an active selection agent (`TI SPRU011` `64`-pt complex `FFT`: `555 \u00b5s` on `TMS32010` vs. `217 \u00b5s` on `TMS320C25`).",
+        "but": "Unwritten guesses at the three edges\u2014Theorist\u2192Maker dimensional drift (`lbf\u00b7s` vs. `N\u00b7s`), Maker\u2192User contract drift & envelope reuse (Ariane 5 `16`-bit overflow), and User\u2192Theorist market-selection/hardware-lottery gaps\u2014turn small misunderstandings into system-wide failures.",
         "therefore": "Uniting established verified systems (CompCert, seL4, AWS TLA+), the `265`-primitive Periodic Stack (`34` families: `33` populated, `232` gaps; superconducting vortex memory marked `modeled` `est_j`), and `UCB v2.0.0 (@ 26f9f2a)` `300 K` Landauer-multiple efficacy + `8`-stratum bonding (`strata_mask(composed) == strata_mask(a) | strata_mask(b)`) stops handoff bugs from cascading."
       },
-      "keyNumberPlain": "`3` named interface failure edges, `TI SPRU011` `555 µs -> 217 µs` verified `64`-pt `FFT` anchors, `265` Periodic Stack primitives (`33` populated, `232` gaps), and `UCB v2.0.0 (@ 26f9f2a)` `8`-stratum bonding invariance (`TBP-F6` / `TBS-F6`; `unmetered` synthesis).",
+      "keyNumberPlain": "`3` named interface failure edges, `TI SPRU011` `555 \u00b5s -> 217 \u00b5s` verified `64`-pt `FFT` anchors, `265` Periodic Stack primitives (`33` populated, `232` gaps), and `UCB v2.0.0 (@ 26f9f2a)` `8`-stratum bonding invariance (`TBP-F6` / `TBS-F6`; `unmetered` synthesis).",
       "plainFalsifier": "Exhibit a cross-module integration failure where every shared boundary invariant was machine-checked on both sides yet silently mismatched, or two verified `N64` forms whose composition drops an occupied stratum bit (`TBP-F6` / `TBS-F6`).",
       "nov2026Link": {
         "arxivId": "2611.33712v1",
@@ -493,7 +493,7 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 22,
       "evidenceClass": "reported_j",
-      "evidenceBadge": "📊 Apple M5 Max Dual-Channel Counter (reported_j)",
+      "evidenceBadge": "\ud83d\udcca Apple M5 Max Dual-Channel Counter (reported_j)",
       "tutorialUrl": "/tutorials/",
       "plainTitle": "Why Verbose Text Wastes Machine Energy Compared to Compact Data",
       "oneLineHook": "When two computers talk to each other in wordy human formats like YAML or JSON instead of compact binary records, they burn up to two thousand times more chip energy just reading the text.",
@@ -501,15 +501,15 @@
       "abt": {
         "and": "JSON, YAML, and Markdown are wonderful for humans to inspect in a text editor, so software agents now use them for millions of machine-to-machine messages too.",
         "but": "Every curly brace, quotation mark, indentation space, and tokenizer split forces the receiving chip to spend extra time and electricity parsing formatting instead of doing useful work.",
-        "therefore": "Measuring 34 parsing and tokenization workloads across 20,000 records shows fixed binary layouts cost just 280 nanojoules per record—7.9× less chip energy than standard JSON and up to 2,054× less than pure-Python YAML."
+        "therefore": "Measuring 34 parsing and tokenization workloads across 20,000 records shows fixed binary layouts cost just 280 nanojoules per record\u20147.9\u00d7 less chip energy than standard JSON and up to 2,054\u00d7 less than pure-Python YAML."
       },
-      "keyNumberPlain": "Up to 2,053.8× extra per-process chip energy reading human-formatted YAML (575,799 nJ/record) and 98.7× splitting JSON into LLM tokens (27,679 nJ/record) vs. binary structs (280.4 nJ/record `reported_j`).",
+      "keyNumberPlain": "Up to 2,053.8\u00d7 extra per-process chip energy reading human-formatted YAML (575,799 nJ/record) and 98.7\u00d7 splitting JSON into LLM tokens (27,679 nJ/record) vs. binary structs (280.4 nJ/record `reported_j`).",
       "plainFalsifier": "Demonstrate a general-purpose verbose text parser + tokenizer that matches fixed-layout binary decoding in nanojoules per record on identical structured payloads.",
       "nov2026Link": {
         "arxivId": "2611.12019v1",
         "title": "Feeling Easier, Working Harder: Cognitive Load in AI-Assisted Code Comprehension",
         "url": "https://arxiv.org/abs/2611.12019v1",
-        "whyItMatters": "Shows verbose AI text explanations also tax humans—raising developer reaction-time cognitive load by 11.2% even when readers think it feels easier."
+        "whyItMatters": "Shows verbose AI text explanations also tax humans\u2014raising developer reaction-time cognitive load by 11.2% even when readers think it feels easier."
       }
     },
     "spellcheck": {
@@ -518,10 +518,10 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 18,
       "evidenceClass": "unmetered",
-      "evidenceBadge": "📖 Cited Historical Price & Bundling Audit",
+      "evidenceBadge": "\ud83d\udcd6 Cited Historical Price & Bundling Audit",
       "tutorialUrl": "/tutorials/",
       "plainTitle": "How Spell Check Went from a $200 Box to Free for Everyone",
-      "oneLineHook": "In the 1980s, checking your spelling cost hundreds of dollars for a dedicated program—today seven billion people get it free because fast lookup tables cost almost zero electricity to run.",
+      "oneLineHook": "In the 1980s, checking your spelling cost hundreds of dollars for a dedicated program\u2014today seven billion people get it free because fast lookup tables cost almost zero electricity to run.",
       "everydayAnalogy": "Think of pocket calculators or smartphone flashlights: technologies that once sold as expensive standalone gadgets inevitably become free, invisible features once they cost pennies to run.",
       "abt": {
         "and": "Early computer spell checkers sold as premium standalone products and dedicated desk hardware for hundreds of dollars.",
@@ -543,17 +543,17 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 24,
       "evidenceClass": "unmetered",
-      "evidenceBadge": "📖 Public Financial Filings & Forecast Audit",
+      "evidenceBadge": "\ud83d\udcd6 Public Financial Filings & Forecast Audit",
       "tutorialUrl": "/tutorials/",
       "plainTitle": "The Hidden Flaw Inside Trillion-Dollar AI Coding Forecasts",
-      "oneLineHook": "Wall Street's trillion-dollar AI coding projections quietly assume companies will rent a giant cloud model from scratch for every line of boilerplate code forever—ignoring verified reuse.",
+      "oneLineHook": "Wall Street's trillion-dollar AI coding projections quietly assume companies will rent a giant cloud model from scratch for every line of boilerplate code forever\u2014ignoring verified reuse.",
       "everydayAnalogy": "Think of forecasting lumber demand by assuming carpenters will burn down their scaffolding after every floor instead of reusing tested blueprints and prefabricated beams.",
       "abt": {
         "and": "Analysts publish eye-popping trillion-dollar revenue forecasts for AI coding assistants based on early per-seat and per-token spending.",
-        "but": "When we audit each forecast side by side against public earnings, productivity trials, and 9×–900× token price drops, every huge projection relies on never saving and reusing verified solutions.",
-        "therefore": "As verified code reuse and local lookup caches spread, the cost of routine coding falls toward the cost of electricity—shifting value from renting tokens to owning reliable verification."
+        "but": "When we audit each forecast side by side against public earnings, productivity trials, and 9\u00d7\u2013900\u00d7 token price drops, every huge projection relies on never saving and reusing verified solutions.",
+        "therefore": "As verified code reuse and local lookup caches spread, the cost of routine coding falls toward the cost of electricity\u2014shifting value from renting tokens to owning reliable verification."
       },
-      "keyNumberPlain": "Audits major analyst forecasts alongside 9×–900× inference price compression and a $2.25/query ($9,450/yr) uncached token arithmetic benchmark (`unmetered` economic essay).",
+      "keyNumberPlain": "Audits major analyst forecasts alongside 9\u00d7\u2013900\u00d7 inference price compression and a $2.25/query ($9,450/yr) uncached token arithmetic benchmark (`unmetered` economic essay).",
       "plainFalsifier": "Show multi-year enterprise financial filings where routine boilerplate token spend per developer keeps rising despite verified local caching and open-weight models.",
       "nov2026Link": {
         "arxivId": "2611.34825v1",
@@ -568,10 +568,10 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 21,
       "evidenceClass": "unmetered",
-      "evidenceBadge": "📖 Audited Engineering Loss & Standards Economics",
+      "evidenceBadge": "\ud83d\udcd6 Audited Engineering Loss & Standards Economics",
       "tutorialUrl": "/tutorials/",
-      "plainTitle": "Why Unchecked Software Handoffs Cost Millions—and Why Nobody Pays First",
-      "oneLineHook": "NASA lost a $327.6 million Mars spacecraft over pound-seconds versus newton-seconds—a tiny automated unit check costs pennies, yet teams skip it because the builder pays today while future teams reap the savings.",
+      "plainTitle": "Why Unchecked Software Handoffs Cost Millions\u2014and Why Nobody Pays First",
+      "oneLineHook": "NASA lost a $327.6 million Mars spacecraft over pound-seconds versus newton-seconds\u2014a tiny automated unit check costs pennies, yet teams skip it because the builder pays today while future teams reap the savings.",
       "everydayAnalogy": "Think of labeling every circuit breaker in a house panel: taking ten minutes with a label maker today saves hours of dangerous guesswork for everyone who lives there later.",
       "abt": {
         "and": "Some of the costliest failures in aerospace, finance, and cloud computing trace back to simple mismatched assumptions between two working components.",
@@ -584,7 +584,7 @@
         "arxivId": "2611.31938v1",
         "title": "CAPE: Coordinating Calibration and Search for Tool-Use Policies",
         "url": "https://arxiv.org/abs/2611.31938v1",
-        "whyItMatters": "Targets real-world CSV/JSON delimiter and date-format mismatches at tool boundaries, lifting completion by 15–35 percentage points via automated interface calibration."
+        "whyItMatters": "Targets real-world CSV/JSON delimiter and date-format mismatches at tool boundaries, lifting completion by 15\u201335 percentage points via automated interface calibration."
       }
     },
     "mei": {
@@ -593,18 +593,18 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 25,
       "evidenceClass": "est_j",
-      "evidenceBadge": "⚡ Electro-Thermal Model (est_j) + Open KiCad/STEP Hardware Package",
+      "evidenceBadge": "\u26a1 Electro-Thermal Model (est_j) + Open KiCad/STEP Hardware Package",
       "tutorialUrl": "/tutorials/",
       "plainTitle": "Designing Computers That Live Strictly Inside an Energy Budget",
-      "oneLineHook": "From a coin-cell cold-chain sensor in a -20 °C freezer to a solar-aware data center, smart hardware should check its battery reserve before every wakeup and never drop a critical alert.",
+      "oneLineHook": "From a coin-cell cold-chain sensor in a -20 \u00b0C freezer to a solar-aware data center, smart hardware should check its battery reserve before every wakeup and never drop a critical alert.",
       "everydayAnalogy": "Think of a hiker rationing water across a desert crossing: you budget every sip before climbing a ridge so you never run dry miles from camp.",
       "abt": {
         "and": "Tiny wireless tags and edge sensors must run for years on a single coin-cell battery, even when freezing temperatures cause battery voltage to sag.",
         "but": "Software written without energy awareness fires expensive radio bursts at the worst moment, browning out the chip and losing critical safety alerts.",
-        "therefore": "We publish an open two-layer circuit board (KiCad/Gerbers), 3D enclosure, and signed energy-budget protocol that holds non-urgent work during -20 °C voltage sag—saving 100% of critical alerts across 10,000 simulated wakeups."
+        "therefore": "We publish an open two-layer circuit board (KiCad/Gerbers), 3D enclosure, and signed energy-budget protocol that holds non-urgent work during -20 \u00b0C voltage sag\u2014saving 100% of critical alerts across 10,000 simulated wakeups."
       },
-      "keyNumberPlain": "0-DRC open 32 × 24 mm PCB reference + 8-year coin-cell schedule preserving 100% of critical cold-chain alerts at -20 °C (`est_j` electro-thermal model; physical tag bench `measured_j` unset).",
-      "plainFalsifier": "Fabricate the open MEI-JCP-Tag-v1 Gerber files and measure a -20 °C pulse brownout on a conditioned CR2032 cell under the scheduled hold/settle gate.",
+      "keyNumberPlain": "0-DRC open 32 \u00d7 24 mm PCB reference + 8-year coin-cell schedule preserving 100% of critical cold-chain alerts at -20 \u00b0C (`est_j` electro-thermal model; physical tag bench `measured_j` unset).",
+      "plainFalsifier": "Fabricate the open MEI-JCP-Tag-v1 Gerber files and measure a -20 \u00b0C pulse brownout on a conditioned CR2032 cell under the scheduled hold/settle gate.",
       "nov2026Link": {
         "arxivId": "2611.19984v1",
         "title": "VoiceGuard: Audio-Native Pipeline for Wheelchair-Mounted Assistive Manipulation",
@@ -618,7 +618,7 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 28,
       "evidenceClass": "unmetered",
-      "evidenceBadge": "🦀 seL4 37-PD/3-VM H62 Spine + 103 Lean 4 Proofs & 310 Rust Tests",
+      "evidenceBadge": "\ud83e\udd80 seL4 37-PD/3-VM H62 Spine + 103 Lean 4 Proofs & 310 Rust Tests",
       "tutorialUrl": "/tutorials/",
       "plainTitle": "What an Operating System Built for Energy-Budgeted Agents Needs",
       "oneLineHook": "Today's operating systems track memory and CPU time down to the byte, yet let runaway AI agents burn unlimited electricity without an energy budget or a refusal receipt.",
@@ -628,13 +628,13 @@
         "but": "Legacy operating systems were designed decades ago without first-class energy grants, provenance receipts, or Ring-0 driver isolation.",
         "therefore": "Across Horizon H62 (1 December 2026) and the 310-test `jcp-satb-cad-spine`, we isolate `netd`, `signer`, `intentd`, and 22 zero-write passive verification gates inside a 37-PD + 3-VM `seL4` Microkit hypervisor (0 Ring-0 driver/TLS/JSON/Ed25519 LoC), verify 103 six-kernel Lean 4.36.0 theorems, run live 6-engine Qualcomm `QCM6490` + Alif Ensemble `DK-E7` dual `Ethos-U55 XIP` + `IEEE 1588 PTP` hardware quorum across 336/336 cold-reboot rounds, and seal post-quantum `ML-KEM-512` / `ML-DSA-44` / `SLH-DSA` / `XMSS` / `Ascon` and `JCR-1 v1.2` receipts."
       },
-      "keyNumberPlain": "Horizon H62: 37-PD + 3-VM `seL4` Microkit hypervisor (22 zero-write passive gates, 0 Ring-0 driver/JSON/TLS/Ed25519 LoC), live 6-engine `QCM6490` + Alif `DK-E7` dual `Ethos-U55 XIP` + `J28 PTP` quorum (`336/336` cold-reboot rounds), `128 µJ` Kulisch budget, 103 Lean `4.36.0` proofs, and 310 `jcp-satb-cad-spine` tests.",
+      "keyNumberPlain": "Horizon H62: 37-PD + 3-VM `seL4` Microkit hypervisor (22 zero-write passive gates, 0 Ring-0 driver/JSON/TLS/Ed25519 LoC), live 6-engine `QCM6490` + Alif `DK-E7` dual `Ethos-U55 XIP` + `J28 PTP` quorum (`336/336` cold-reboot rounds), `128 \u00b5J` Kulisch budget, 103 Lean `4.36.0` proofs, and 310 `jcp-satb-cad-spine` tests.",
       "plainFalsifier": "Find one pair among the 78,400 provenance lattice states where combining two evidence records upgrades an unverified or drifted reading into a stricter class.",
       "nov2026Link": {
         "arxivId": "2611.32958v1",
         "title": "Attestation is All You Need: Toward a Zero-Trust Architecture for HPC AI Agents",
         "url": "https://arxiv.org/abs/2611.32958v1",
-        "whyItMatters": "Uses OS-level eBPF syscall attestation to contain hijacked AI agents in under one second with zero false positives—matching JouleOS's kernel-boundary vision."
+        "whyItMatters": "Uses OS-level eBPF syscall attestation to contain hijacked AI agents in under one second with zero false positives\u2014matching JouleOS's kernel-boundary vision."
       }
     },
     "latency": {
@@ -643,15 +643,15 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 27,
       "evidenceClass": "unmetered",
-      "evidenceBadge": "📖 Dated Release Survey + Public Capital-Flow Audit",
+      "evidenceBadge": "\ud83d\udcd6 Dated Release Survey + Public Capital-Flow Audit",
       "tutorialUrl": "/tutorials/",
       "plainTitle": "Why Cheaper Computing Breakthroughs Take Months or Years to Ship",
-      "oneLineHook": "Electricity is less than twelve percent of what a cloud AI task actually bills you—most of the price is hardware depreciation, quarterly release calendars, and the friction of switching tools.",
+      "oneLineHook": "Electricity is less than twelve percent of what a cloud AI task actually bills you\u2014most of the price is hardware depreciation, quarterly release calendars, and the friction of switching tools.",
       "everydayAnalogy": "Think of why airline fares don't drop the same week jet fuel dips: gate leases, fleet financing, and frequent-flier lock-in dominate the ticket price until a low-cost carrier forces a change.",
       "abt": {
         "and": "Researchers publish dramatically cheaper, smaller, and faster algorithms almost every week.",
         "but": "Everyday software products often lag behind those published breakthroughs by months or years, keeping per-task bills stubbornly high.",
-        "therefore": "Auditing dated model releases and public cloud/chip filings shows electricity is under 12% of task price—meaning open automation tools that erase switching friction are what actually force cheaper methods into production."
+        "therefore": "Auditing dated model releases and public cloud/chip filings shows electricity is under 12% of task price\u2014meaning open automation tools that erase switching friction are what actually force cheaper methods into production."
       },
       "keyNumberPlain": "Electricity accounts for under 12% of typical billed cloud task cost; hardware amortization, calendar batching, and switching costs explain the deployment gap (`unmetered` market/cadence study).",
       "plainFalsifier": "Show a major commercial model API where spot wholesale electricity price changes explain the majority of customer per-token price variance.",
@@ -668,23 +668,23 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 15,
       "evidenceClass": "measured_j",
-      "evidenceBadge": "🔌 Jetson Thor Hardware Shunts (measured_j) · Ecosystem Briefing",
+      "evidenceBadge": "\ud83d\udd0c Jetson Thor Hardware Shunts (measured_j) \u00b7 Ecosystem Briefing",
       "tutorialUrl": "/tutorials/?lab=lab-03-ai-ratchet-winters",
       "plainTitle": "The Nine-Step Climb from Forgetful Chatbots to Reliable Tools",
-      "oneLineHook": "Software stalls whenever it forgets yesterday's verified answers—crossing the compilation threshold turns fragile, expensive guesses into durable building blocks.",
+      "oneLineHook": "Software stalls whenever it forgets yesterday's verified answers\u2014crossing the compilation threshold turns fragile, expensive guesses into durable building blocks.",
       "everydayAnalogy": "Think of civilization moving from oral rumors (repeated from memory every time) to printed engineering handbooks that everyone can trust and build upon.",
       "abt": {
-        "and": "Today's AI tools excel at searching, drafting, reasoning, chatting, and calling APIs—the first five rungs of capability.",
+        "and": "Today's AI tools excel at searching, drafting, reasoning, chatting, and calling APIs\u2014the first five rungs of capability.",
         "but": "Because those five rungs start cold on every session, costs stay high and multi-step errors pile up.",
-        "therefore": "Crossing the compilation threshold—checking answers once and locking them into fast lookup tables and silicon—unlocks reliable competence, teamwork, and affordable everyday economics across Rungs 6 through 9."
+        "therefore": "Crossing the compilation threshold\u2014checking answers once and locking them into fast lookup tables and silicon\u2014unlocks reliable competence, teamwork, and affordable everyday economics across Rungs 6 through 9."
       },
-      "keyNumberPlain": "98 of 100 verified multi-camp tasks solved at 9×–27× better physical Jetson Thor shunt energy efficiency (`measured_j`).",
+      "keyNumberPlain": "98 of 100 verified multi-camp tasks solved at 9\u00d7\u201327\u00d7 better physical Jetson Thor shunt energy efficiency (`measured_j`).",
       "plainFalsifier": "Demonstrate a stateless cold-start multi-agent loop that scales past 10 hops without error decay or higher joules than compiled, checked handoffs.",
       "nov2026Link": {
         "arxivId": "2611.34327v1",
         "title": "MeterRouter: Budget-Aware Dynamic Routing for Multi-Agent Systems",
         "url": "https://arxiv.org/abs/2611.34327v1",
-        "whyItMatters": "Shows explicit budget-aware graph synthesis cuts multi-agent overhead by 82% at Rung 4–5."
+        "whyItMatters": "Shows explicit budget-aware graph synthesis cuts multi-agent overhead by 82% at Rung 4\u20135."
       }
     },
     "eco-stack": {
@@ -693,11 +693,11 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 14,
       "evidenceClass": "unmetered",
-      "evidenceBadge": "📐 Architecture Map · Physics + Information + Systems",
+      "evidenceBadge": "\ud83d\udcd0 Architecture Map \u00b7 Physics + Information + Systems",
       "tutorialUrl": "/tutorials/",
       "plainTitle": "One Map Connecting Physics, Information, and Everyday Software",
-      "oneLineHook": "Physics counts joules, information theory counts bits, and software engineering counts passing tests—putting all three on one map reveals where computing wastes massive energy.",
-      "everydayAnalogy": "Think of a nutrition label for software that lists calories (joules), ingredients (bits), and safety inspection passed—all on one clear card.",
+      "oneLineHook": "Physics counts joules, information theory counts bits, and software engineering counts passing tests\u2014putting all three on one map reveals where computing wastes massive energy.",
+      "everydayAnalogy": "Think of a nutrition label for software that lists calories (joules), ingredients (bits), and safety inspection passed\u2014all on one clear card.",
       "abt": {
         "and": "Hardware physicists, information theorists, and app developers usually work in separate departments with separate vocabularies.",
         "but": "When software ignores hardware physics, simple apps end up burning supercomputer wattage on tasks that need microjoules.",
@@ -709,7 +709,7 @@
         "arxivId": "2611.12019v1",
         "title": "Feeling Easier, Working Harder: Cognitive Load in AI-Assisted Code Comprehension",
         "url": "https://arxiv.org/abs/2611.12019v1",
-        "whyItMatters": "Reminds us that human cognitive load is the top layer of the stack—interfaces must minimize mental effort alongside silicon joules."
+        "whyItMatters": "Reminds us that human cognitive load is the top layer of the stack\u2014interfaces must minimize mental effort alongside silicon joules."
       }
     },
     "eco-compute": {
@@ -718,23 +718,23 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 15,
       "evidenceClass": "measured_j",
-      "evidenceBadge": "🔌 Hardware Current-Shunt Sensor (measured_j) · Compute Desk",
+      "evidenceBadge": "\ud83d\udd0c Hardware Current-Shunt Sensor (measured_j) \u00b7 Compute Desk",
       "tutorialUrl": "/tutorials/?lab=lab-12-aller-m2-thermal",
       "plainTitle": "Why Every Flip of a Bit Pays an Electricity Bill",
-      "oneLineHook": "Moving data across memory wires and waking idle processors burns far more power than the math itself—quiet event wakeups and local lookup memory slash that bill.",
+      "oneLineHook": "Moving data across memory wires and waking idle processors burns far more power than the math itself\u2014quiet event wakeups and local lookup memory slash that bill.",
       "everydayAnalogy": "Think of leaving a delivery truck idling in the driveway all day just in case a package arrives, versus turning the engine on only when the doorbell rings.",
       "abt": {
         "and": "Every calculation physically charges and discharges microscopic wires inside silicon chips.",
         "but": "Busy-waiting loops, bloated compiler rebuilds, and constant off-chip memory fetches burn watts even when almost no new information is produced.",
-        "therefore": "Combining zero-poll event wakeups, pre-compiled runtime libraries, and on-chip lookup memory cuts compile energy by 20× and edge verification down to 927 microjoules on physical shunts."
+        "therefore": "Combining zero-poll event wakeups, pre-compiled runtime libraries, and on-chip lookup memory cuts compile energy by 20\u00d7 and edge verification down to 927 microjoules on physical shunts."
       },
-      "keyNumberPlain": "927.3 microjoules per verified edge on Jetson Thor physical shunts (`measured_j`) and 20.07× lower Rust compile energy via shared runtime prelude (`reported_j`).",
+      "keyNumberPlain": "927.3 microjoules per verified edge on Jetson Thor physical shunts (`measured_j`) and 20.07\u00d7 lower Rust compile energy via shared runtime prelude (`reported_j`).",
       "plainFalsifier": "Show a 1%-duty polling loop that uses fewer physical rail joules than kernel event-driven wakeup on identical hardware.",
       "nov2026Link": {
         "arxivId": "2611.26657v1",
         "title": "BitPrefill: W1.58A4 Tensor-Core Acceleration for Compute-Bound LLM Prefill",
         "url": "https://arxiv.org/abs/2611.26657v1",
-        "whyItMatters": "Cuts compute-bound prefill latency 1.42× on edge Jetson silicon by keeping ternary weights in native low-bit integer datapaths."
+        "whyItMatters": "Cuts compute-bound prefill latency 1.42\u00d7 on edge Jetson silicon by keeping ternary weights in native low-bit integer datapaths."
       }
     },
     "eco-synthesis": {
@@ -743,15 +743,15 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 15,
       "evidenceClass": "reported_j",
-      "evidenceBadge": "📊 On-Chip Energy Counter (reported_j) · Synthesis Desk",
+      "evidenceBadge": "\ud83d\udcca On-Chip Energy Counter (reported_j) \u00b7 Synthesis Desk",
       "tutorialUrl": "/tutorials/?lab=lab-09-lut6-benes",
       "plainTitle": "Route Simple Jobs First, Save Giant Models for Last",
-      "oneLineHook": "You don't hire an architect to flip a light switch—routing routine code and logic through fast local tiers first keeps giant models asleep over three-quarters of the time.",
+      "oneLineHook": "You don't hire an architect to flip a light switch\u2014routing routine code and logic through fast local tiers first keeps giant models asleep over three-quarters of the time.",
       "everydayAnalogy": "Think of hospital triage: a nurse with a thermometer handles a scraped knee in two minutes so the surgical suite stays free for emergencies.",
       "abt": {
         "and": "Large sparse neural models can solve hard open-world programming tasks, yet loading tens of gigabytes of weights into RAM shuts out everyday laptops.",
         "but": "Most incoming requests in a real workflow are familiar patterns or small variations that do not need a giant model at all.",
-        "therefore": "Streaming 4-bit experts from SSD in just 970 MB of RAM—behind fast lookup and conformal wake gates—reaches 90.6% on BigCodeBench with 0.00% broken commits."
+        "therefore": "Streaming 4-bit experts from SSD in just 970 MB of RAM\u2014behind fast lookup and conformal wake gates\u2014reaches 90.6% on BigCodeBench with 0.00% broken commits."
       },
       "keyNumberPlain": "90.62% verified pass on BigCodeBench v0.1.3 with 0.00% broken commits while streaming a 35B sparse model in 970 MB active RAM (`reported_j`).",
       "plainFalsifier": "Show unconditional 35B execution achieving lower joules per verified fix than gated cascade routing on the same 48-task coding suite.",
@@ -768,11 +768,11 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 14,
       "evidenceClass": "unmetered",
-      "evidenceBadge": "📐 6-Kernel Sandboxed Lean 4 Verification · Knowledge Desk",
+      "evidenceBadge": "\ud83d\udcd0 6-Kernel Sandboxed Lean 4 Verification \u00b7 Knowledge Desk",
       "tutorialUrl": "/tutorials/",
       "plainTitle": "Checking Mathematical Proofs with Six Independent Judges",
-      "oneLineHook": "Even proof-checking software can have rare bugs—running every theorem through six independently written proof checkers inside locked sandboxes removes single-tool blind spots.",
-      "everydayAnalogy": "Think of having six independent structural engineers—each using their own ruler and software—verify a bridge blueprint before opening it to traffic.",
+      "oneLineHook": "Even proof-checking software can have rare bugs\u2014running every theorem through six independently written proof checkers inside locked sandboxes removes single-tool blind spots.",
+      "everydayAnalogy": "Think of having six independent structural engineers\u2014each using their own ruler and software\u2014verify a bridge blueprint before opening it to traffic.",
       "abt": {
         "and": "Machine-checked proofs turn fragile mathematical arguments into checkable code.",
         "but": "In 2026, security researchers disclosed subtle bugs in proof-assistant file loaders and shortcuts that could let a flawed proof slip past a single checker.",
@@ -793,7 +793,7 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 14,
       "evidenceClass": "reported_j",
-      "evidenceBadge": "📊 On-Chip Energy Counter (reported_j) · State & Memory Desk",
+      "evidenceBadge": "\ud83d\udcca On-Chip Energy Counter (reported_j) \u00b7 State & Memory Desk",
       "tutorialUrl": "/tutorials/?lab=lab-07-deterministic-null",
       "plainTitle": "Sub-Microsecond Memory and Tamper-Evident Logs for Agents",
       "oneLineHook": "When software saves verified answers in a memory-mapped integer table and binds every log to the exact program that wrote it, recall takes a third of a microsecond with zero drift.",
@@ -818,18 +818,18 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 18,
       "evidenceClass": "measured_j",
-      "evidenceBadge": "🔌 Jetson Thor Hardware Shunts (measured_j) + Thermal M.2 Model (est_C)",
+      "evidenceBadge": "\ud83d\udd0c Jetson Thor Hardware Shunts (measured_j) + Thermal M.2 Model (est_C)",
       "tutorialUrl": "/tutorials/?lab=lab-11-lut6-codon-wobble",
       "plainTitle": "Nature's 64-Slot Genetic Table Rebuilt in Cool, Tiny Silicon",
-      "oneLineHook": "Living cells translate three-letter genetic codes using a 64-slot table with built-in noise tolerance—the exact same 64-bit lookup block runs in 38 nanoseconds on a microcontroller and stays cool inside a fanless laptop slot.",
-      "everydayAnalogy": "Think of how biology's genetic code forgives tiny third-letter typos so cells don't crash—baked into a silent, fanless memory stick that never overheats.",
+      "oneLineHook": "Living cells translate three-letter genetic codes using a 64-slot table with built-in noise tolerance\u2014the exact same 64-bit lookup block runs in 38 nanoseconds on a microcontroller and stays cool inside a fanless laptop slot.",
+      "everydayAnalogy": "Think of how biology's genetic code forgives tiny third-letter typos so cells don't crash\u2014baked into a silent, fanless memory stick that never overheats.",
       "abt": {
         "and": "Modern FPGAs and 64-bit processors both share a natural atom of logic: a 6-input, 64-entry truth table (`LUT6`) that fits in one 64-bit whole number.",
-        "but": "Exact single-point memorization shatters if sensor input jitters by one bit, and leaving unused memory chips powered on an M.2 card cooks a fanless laptop slot past 95 °C.",
-        "therefore": "Grouping 4-state 'wobble' boxes cancels high-frequency noise completely (proved in 20 Lean 4 theorems), runs in 125–176 nanojoules on Jetson Thor shunts, and holds 365 lookup pages at a cool 55.2 °C when external RAM is held in reset."
+        "but": "Exact single-point memorization shatters if sensor input jitters by one bit, and leaving unused memory chips powered on an M.2 card cooks a fanless laptop slot past 95 \u00b0C.",
+        "therefore": "Grouping 4-state 'wobble' boxes cancels high-frequency noise completely (proved in 20 Lean 4 theorems), runs in 125\u2013176 nanojoules on Jetson Thor shunts, and holds 365 lookup pages at a cool 55.2 \u00b0C when external RAM is held in reset."
       },
-      "keyNumberPlain": "125–176 nanojoules per operation on Jetson Thor shunts (`measured_j`), 38.1 nanoseconds on a live Cortex-M55 chip, and 55.2 °C fanless M.2 thermal envelope (`est_C`, DDR3 off).",
-      "plainFalsifier": "Find any degree-5 or degree-6 Walsh-Hadamard noise leakage in a 2-bit aligned wobble truth table, or breach 85 °C under the pure-BRAM passive-heatsink M.2 envelope.",
+      "keyNumberPlain": "125\u2013176 nanojoules per operation on Jetson Thor shunts (`measured_j`), 38.1 nanoseconds on a live Cortex-M55 chip, and 55.2 \u00b0C fanless M.2 thermal envelope (`est_C`, DDR3 off).",
+      "plainFalsifier": "Find any degree-5 or degree-6 Walsh-Hadamard noise leakage in a 2-bit aligned wobble truth table, or breach 85 \u00b0C under the pure-BRAM passive-heatsink M.2 envelope.",
       "nov2026Link": {
         "arxivId": "2611.11507v1",
         "title": "ConvLUT: Ultra-Low-Latency LUT-Based Inference",
@@ -843,7 +843,7 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 28,
       "evidenceClass": "measured_j",
-      "evidenceBadge": "🧬 UCB v2.3.0 (@ 3514d91 · 27 Crates · 366 Grammars + 6 C CST / 690 Prods · 59 Lean 4 Theorems · 24/24 Standards · Lab #25 · Kit #27)",
+      "evidenceBadge": "\ud83e\uddec UCB v2.3.0 (@ 3514d91 \u00b7 27 Crates \u00b7 366 Grammars + 6 C CST / 690 Prods \u00b7 59 Lean 4 Theorems \u00b7 24/24 Standards \u00b7 Lab #25 \u00b7 Kit #27)",
       "tutorialUrl": "/tutorials/?lab=lab-25-ucb-v2-3-sensory-bci-raid-h66",
       "plainTitle": "Sixty-Four Checked Building Blocks for Code and a Sub-Millisecond Gate for Design",
       "oneLineHook": "Rigid app templates break the moment your problem changes, while raw AI code tokens repeat the same sixty-four ideas millions of times and break team design systems thirty-six percent of the time.",
@@ -851,9 +851,9 @@
       "abt": {
         "and": "Developers write across more than twelve thousand programming dialects and generate UI screens in seconds with modern prompt-to-code tools.",
         "but": "Raw token loops burn ~85% of session budgets re-reading static files, miss 95% of unprompted multi-file bugs, let 99.5% of subtle mutants slip past shared-context tests, and break design tokens or contrast on 36% of generated screens.",
-        "therefore": "Across 27 `#![forbid(unsafe_code)]` crates (`UCB v2.3.0 @ 3514d91`, `366` measured grammars with `0` `SemanticGenerator` residuals + `ucb-treesitter` `6` C `tree-sitter 0.26` CST grammars across `690` productions & `411` census grammars, Guided Labs `#21–#25` & Replication Kits `#23–#27`), we unite the 64-atom `N64` basis (`17,920`-bit MDL-minimal across `59` zero-sorry `UCB` Lean `4.36.0` theorems, Fleming–Wallace geometric-mean `300 K` Landauer `v3` multiples `selected23`, and `256 B` `BondWord(u32)` port-and-effect composition killing `144/144` `BOND-F3` mutants with `144/144` `Landed(m, L)` round-trips), `ucb-liquid v2.3` (`@sense` `7`-carrier Referent Triangle `32/32` vs `0/32` `1D` word, `8/8` `ERN` veto, `64B LIQB1`, Lean `L1–L10`, `37` DOIs, clockless `NCL TH22`), `ucb-silicon::raid` (`Freivalds Fp61`, `LCC K=4/N=8`, `resolve_bft_quorum_5`, `10/10` zero-bit targets), `ucb-lstar` (`24/24` executable `L*_φ -> C99`), `JouleDB v0.42.0 @ 0a37edb` (`140` MCP tools, `83`-format CAS, `DynamicPGM` `736.34×`, zero-scan CDC `DBSP` `10,045.9×` lower write amp, `270.4 ms` `1.32×` `TPC-H SF=1` & `1.21×` `SF=10`), `Commons Scholar v96` (`80` MCP tools, `https://scholar.askdavidc.ai/liquid`), `MathGround v85.0.0` (`524` MCP, `1,080` pillars, `585` Lean proofs), `Wateringhole v0.94.0` (`233` tools / `216` MCP / `108` apps), `Horizon H66 @ 5b0bbc2` (`44-PD` `seL4`, `201` `WaiosProofs`), a `512/512` `Spec ⊥ Impl` mutant-kill crucible, and `Lux` (`~309 µs/screen`, `0` LLM calls, `94.3%` auto-fix)—explicitly separating `census v1`'s `131` surface names from `N64` compiler generators, `candidate L*_φ`, and `.liq` 5-axis `Λ*`."
+        "therefore": "Across 27 `#![forbid(unsafe_code)]` crates (`UCB v2.3.0 @ 3514d91`, `366` measured grammars with `0` `SemanticGenerator` residuals + `ucb-treesitter` `6` C `tree-sitter 0.26` CST grammars across `690` productions & `411` census grammars, Guided Labs `#21\u2013#25` & Replication Kits `#23\u2013#27`), we unite the 64-atom `N64` basis (`17,920`-bit MDL-minimal across `59` zero-sorry `UCB` Lean `4.36.0` theorems, Fleming\u2013Wallace geometric-mean `300 K` Landauer `v3` multiples `selected23`, and `256 B` `BondWord(u32)` port-and-effect composition killing `144/144` `BOND-F3` mutants with `144/144` `Landed(m, L)` round-trips), `ucb-liquid v2.3` (`@sense` `7`-carrier Referent Triangle `32/32` vs `0/32` `1D` word, `8/8` `ERN` veto, `64B LIQB1`, Lean `L1\u2013L10`, `37` DOIs, clockless `NCL TH22`), `ucb-silicon::raid` (`Freivalds Fp61`, `LCC K=4/N=8`, `resolve_bft_quorum_5`, `10/10` zero-bit targets), `ucb-lstar` (`24/24` executable `L*_\u03c6 -> C99`), `JouleDB v0.42.0 @ 0a37edb` (`140` MCP tools, `83`-format CAS, `DynamicPGM` `736.34\u00d7`, zero-scan CDC `DBSP` `10,045.9\u00d7` lower write amp, `270.4 ms` `1.32\u00d7` `TPC-H SF=1` & `1.21\u00d7` `SF=10`), `Commons Scholar v96` (`80` MCP tools, `https://scholar.askdavidc.ai/liquid`), `MathGround v85.0.0` (`524` MCP, `1,080` pillars, `585` Lean proofs), `Wateringhole v0.94.0` (`233` tools / `216` MCP / `108` apps), `Horizon H66 @ 5b0bbc2` (`44-PD` `seL4`, `201` `WaiosProofs`), a `512/512` `Spec \u22a5 Impl` mutant-kill crucible, and `Lux` (`~309 \u00b5s/screen`, `0` LLM calls, `94.3%` auto-fix)\u2014explicitly separating `census v1`'s `131` surface names from `N64` compiler generators, `candidate L*_\u03c6`, and `.liq` 5-axis `\u039b*`."
       },
-      "keyNumberPlain": "`UCB v2.3.0 @ 3514d91` (`27` crates, `366` grammars + `6` C CST / `690` productions / `411` census, `ucb-liquid v2.3` `32/32` `@sense` + `8/8` `ERN`, `ucb-silicon::raid` `10/10` targets, `BondWord(u32)` `144/144` kills, `24/24` Open Standards), `59` zero-sorry Lean `4.36.0` proofs, `512/512` AST mutants killed, `JouleDB v0.42.0` (`83`-format CAS, `140` MCP) × `Scholar v96` (`80` MCP) × `MathGround v85` (`524` MCP), and `~309 µs/screen` `Lux` gate (`board_metered: false`; `measured_j ⊥ reported_j ⊥ est_j ⊥ unmetered`).",
+      "keyNumberPlain": "`UCB v2.3.0 @ 3514d91` (`27` crates, `366` grammars + `6` C CST / `690` productions / `411` census, `ucb-liquid v2.3` `32/32` `@sense` + `8/8` `ERN`, `ucb-silicon::raid` `10/10` targets, `BondWord(u32)` `144/144` kills, `24/24` Open Standards), `59` zero-sorry Lean `4.36.0` proofs, `512/512` AST mutants killed, `JouleDB v0.42.0` (`83`-format CAS, `140` MCP) \u00d7 `Scholar v96` (`80` MCP) \u00d7 `MathGround v85` (`524` MCP), and `~309 \u00b5s/screen` `Lux` gate (`board_metered: false`; `measured_j \u22a5 reported_j \u22a5 est_j \u22a5 unmetered`).",
       "plainFalsifier": "Exhibit a semantic AST mutant in the 512-mutant crucible or a `BOND-F3` bond mutant in the 144-mutant table escaping its oracle, a clean golden screen falsely blocked by `lux-gate`, or a conformance divergence across the 27-crate `UCB v2.3.0` suite (`/data/ucb-v2-3-manifest.json`, `/data/treesitter-cst-conformance.json`, `/data/liquid-sensory-channels-conformance.json`, & `/data/computational-raid-conformance.json`).",
       "nov2026Link": {
         "arxivId": "2611.12019v1",
@@ -868,18 +868,18 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 24,
       "evidenceClass": "measured_j",
-      "evidenceBadge": "🧭 Kepler vs. Tycho · Residual Fabric Map (R1–R5) & Workload Break-Even Falsifiers",
+      "evidenceBadge": "\ud83e\udded Kepler vs. Tycho \u00b7 Residual Fabric Map (R1\u2013R5) & Workload Break-Even Falsifiers",
       "tutorialUrl": "/automation-pipelines/#tco-break-even",
       "plainTitle": "Looking for the Ellipse: What Remains Open Once Language-to-Chip Semantics Close",
-      "oneLineHook": "“AI coding” mistakes a human chat interface for the goal—because processor instruction sets are already fully known, learned models earn their keep only on open scheduling and hardware-fabric puzzles, not re-guessing for-loops.",
-      "everydayAnalogy": "Think of Tycho Brahe logging thousands of star charts versus Johannes Kepler writing one orbit equation: once you have the equation for known rooms, you save explorers for uncharted mountain passes—and check whether building the road beats renting helicopters across a hundred trips.",
+      "oneLineHook": "\u201cAI coding\u201d mistakes a human chat interface for the goal\u2014because processor instruction sets are already fully known, learned models earn their keep only on open scheduling and hardware-fabric puzzles, not re-guessing for-loops.",
+      "everydayAnalogy": "Think of Tycho Brahe logging thousands of star charts versus Johannes Kepler writing one orbit equation: once you have the equation for known rooms, you save explorers for uncharted mountain passes\u2014and check whether building the road beats renting helicopters across a hundred trips.",
       "abt": {
         "and": "Programming languages look endlessly diverse on the surface, tempting the industry to train ever-larger models on trillions of repeated source tokens.",
-        "but": "Unlike the human brain, every processor executes a bounded, human-engineered instruction list—so re-deriving loop syntax from token statistics on every maintenance edit pays perpetual rent inside a corpus distribution while leaving real hardware scheduling hazards unsolved.",
-        "therefore": "Without claiming the ellipse is found for all software, we map the five non-linguistic fabric problems where `FormJEPA` (`G3`) and residual models (`G4`) genuinely earn their cost (scheduling, concurrency hazards, cache dataflow, clock domains, novel algorithms), publish the versioned `185 -> 270 -> 855 -> 12,117` grammar ladder with zero invented metrics, and register the `60–80%` real-workload `G0/G1` break-even falsifier against subsidized tokens."
+        "but": "Unlike the human brain, every processor executes a bounded, human-engineered instruction list\u2014so re-deriving loop syntax from token statistics on every maintenance edit pays perpetual rent inside a corpus distribution while leaving real hardware scheduling hazards unsolved.",
+        "therefore": "Without claiming the ellipse is found for all software, we map the five non-linguistic fabric problems where `FormJEPA` (`G3`) and residual models (`G4`) genuinely earn their cost (scheduling, concurrency hazards, cache dataflow, clock domains, novel algorithms), publish the versioned `185 -> 270 -> 855 -> 12,117` grammar ladder with zero invented metrics, and register the `60\u201380%` real-workload `G0/G1` break-even falsifier against subsidized tokens."
       },
-      "keyNumberPlain": "`5` open residual fabric axes (`R1–R5`), `0/96` `FormJEPA` holdout false admissions (`G3` steers, gate decides), `270/270` measured grammars (`855/855` Linguist, `11,262` unmeasured kept honest), and explicit `60–80%` real-workload `G0/G1` maintenance break-even horizon $M^*$ (`measured_j` ⊥ `reported_j` ⊥ `est_j` ⊥ `unmetered`).",
-      "plainFalsifier": "Show `10×` extra surface-clone corpus data beating canonical `Form` on covered constructs (`RFU-F1`), real-repository `G0/G1` maintenance resolution stalling below `60%` after structuring (`RFU-F2`), or routine `N64` work leaking above `G2` (`L_leak > 5%`, `RFU-F4`).",
+      "keyNumberPlain": "`5` open residual fabric axes (`R1\u2013R5`), `0/96` `FormJEPA` holdout false admissions (`G3` steers, gate decides), `270/270` measured grammars (`855/855` Linguist, `11,262` unmeasured kept honest), and explicit `60\u201380%` real-workload `G0/G1` maintenance break-even horizon $M^*$ (`measured_j` \u22a5 `reported_j` \u22a5 `est_j` \u22a5 `unmetered`).",
+      "plainFalsifier": "Show `10\u00d7` extra surface-clone corpus data beating canonical `Form` on covered constructs (`RFU-F1`), real-repository `G0/G1` maintenance resolution stalling below `60%` after structuring (`RFU-F2`), or routine `N64` work leaking above `G2` (`L_leak > 5%`, `RFU-F4`).",
       "nov2026Link": {
         "arxivId": "2611.34825v1",
         "title": "RouteabilityBench: Auditing When Multi-Tier Model Routing Beats Monolithic Inference",
@@ -893,17 +893,17 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 28,
       "evidenceClass": "measured_j",
-      "evidenceBadge": "🔌 10/10 Zero-Bit Conformance Targets & 14 Substrates (5 Vendors · 46,918-MOSFET SPICE) + UCB v2.3.0 (@ 3514d91, Lab #25, Kit #27)",
+      "evidenceBadge": "\ud83d\udd0c 10/10 Zero-Bit Conformance Targets & 14 Substrates (5 Vendors \u00b7 46,918-MOSFET SPICE) + UCB v2.3.0 (@ 3514d91, Lab #25, Kit #27)",
       "tutorialUrl": "/tutorials/?lab=lab-25-ucb-v2-3-sensory-bci-raid-h66",
-      "plainTitle": "Computation That Flows Across Fourteen Substrates and Ten Zero-Bit Targets—From Five Chip Vendors to 46,918 Transistors",
-      "oneLineHook": "Verified math flows identically across five chip vendors (Apple, AMD, NVIDIA, Qualcomm, Intel), bare-metal seL4, 2^64-verified WebAssembly, neuromorphic silicon, and 46,918 post-layout analog transistors—paired with Computational RAID in the 27-crate Universal Coding Basis.",
-      "everydayAnalogy": "Think of water flowing effortlessly into fourteen differently shaped molds—down to a real etched transistor layout—freezing into precision parts on demand while wrong-turn drafts vanish by flipping a single page tab.",
+      "plainTitle": "Computation That Flows Across Fourteen Substrates and Ten Zero-Bit Targets\u2014From Five Chip Vendors to 46,918 Transistors",
+      "oneLineHook": "Verified math flows identically across five chip vendors (Apple, AMD, NVIDIA, Qualcomm, Intel), bare-metal seL4, 2^64-verified WebAssembly, neuromorphic silicon, and 46,918 post-layout analog transistors\u2014paired with Computational RAID in the 27-crate Universal Coding Basis.",
+      "everydayAnalogy": "Think of water flowing effortlessly into fourteen differently shaped molds\u2014down to a real etched transistor layout\u2014freezing into precision parts on demand while wrong-turn drafts vanish by flipping a single page tab.",
       "abt": {
         "and": "Modern fleets mix workstations, servers, mobile NPUs, microcontrollers, sandboxes, neuromorphic chips, and custom FPGAs/ASICs that all need to share trained models without numerical drift.",
         "but": "Legacy stacks copy tensors through POSIX byte streams, re-launch dozens of DRAM-bound GPU passes, lock Prefill and Decode onto the same power-hungry host, and cannot lower live neural blocks directly into verified hardware gates.",
-        "therefore": "Phases 1–9 Liquid Silicon (`@ db58d86` / `Horizon H66 @ 5b0bbc2`, `20` choice-free Lean `4.36.0` proofs + `6/6` `Kani 0.68.0` harnesses within `201` `WaiosProofs`) unites `10/10` zero-bit Liquid Silicon conformance targets (`/data/liquid-silicon-9-targets.jsonl`) across all 5 silicon vendors (`resolve_bft_quorum_5` healing `2` Byzantine faults), `1`-bit `Bonsai-1.7B` `CEGIS` English-to-`SLS` compilation (`161.65M×` faster & `4,999.8×` lower `TI INA238` `measured_j` on `Thor`), `QCM6490` `QNN HTP V68`, exhaustive `2^64` `.wasm QF_BV`, `SynSense Xylo` `SNN`, and full-chip `46,918`-`MOSFET` `SkyWater 130 nm` `GDSII + SPEF` `SPICE`—now packaged in `UCB v2.3.0 (@ 3514d91, 27 crates)` with `#![no_std]` `ucb-silicon::raid` (`Freivalds Fp61`, `LCC K=4/N=8` healing all `28` two-vendor fault pairs), `JouleDB v0.42.0` (`140` MCP), `Scholar v96` (`80` MCP), `MathGround v85.0.0` (`524` MCP, `585` proofs), and `Wateringhole v0.94.0` (`233` tools)."
+        "therefore": "Phases 1\u20139 Liquid Silicon (`@ db58d86` / `Horizon H66 @ 5b0bbc2`, `20` choice-free Lean `4.36.0` proofs + `6/6` `Kani 0.68.0` harnesses within `201` `WaiosProofs`) unites `10/10` zero-bit Liquid Silicon conformance targets (`/data/liquid-silicon-9-targets.jsonl`) across all 5 silicon vendors (`resolve_bft_quorum_5` healing `2` Byzantine faults), `1`-bit `Bonsai-1.7B` `CEGIS` English-to-`SLS` compilation (`161.65M\u00d7` faster & `4,999.8\u00d7` lower `TI INA238` `measured_j` on `Thor`), `QCM6490` `QNN HTP V68`, exhaustive `2^64` `.wasm QF_BV`, `SynSense Xylo` `SNN`, and full-chip `46,918`-`MOSFET` `SkyWater 130 nm` `GDSII + SPEF` `SPICE`\u2014now packaged in `UCB v2.3.0 (@ 3514d91, 27 crates)` with `#![no_std]` `ucb-silicon::raid` (`Freivalds Fp61`, `LCC K=4/N=8` healing all `28` two-vendor fault pairs), `JouleDB v0.42.0` (`140` MCP), `Scholar v96` (`80` MCP), `MathGround v85.0.0` (`524` MCP, `585` proofs), and `Wateringhole v0.94.0` (`233` tools)."
       },
-      "keyNumberPlain": "`10/10` zero-bit conformance targets & `14` Phase-9 substrates (`5/5` vendors, `256/256` `46,918`-`MOSFET` post-layout `SPICE` pads, `4,999.8×` lower `Thor` `INA238` `measured_j` English-to-`SLS`), plus `UCB v2.3.0 (@ 3514d91, 27 crates)` `ucb-silicon::raid` (`Freivalds Fp61`, `LCC K=4/N=8`), `VAULT16` `64 KB` `7,168` `LUT6`s, and `20` Silicon + `201` `WaiosProofs` Lean `4.36.0` proofs (`measured_j` ⊥ `reported_j` ⊥ `est_j` ⊥ `unmetered`).",
+      "keyNumberPlain": "`10/10` zero-bit conformance targets & `14` Phase-9 substrates (`5/5` vendors, `256/256` `46,918`-`MOSFET` post-layout `SPICE` pads, `4,999.8\u00d7` lower `Thor` `INA238` `measured_j` English-to-`SLS`), plus `UCB v2.3.0 (@ 3514d91, 27 crates)` `ucb-silicon::raid` (`Freivalds Fp61`, `LCC K=4/N=8`), `VAULT16` `64 KB` `7,168` `LUT6`s, and `20` Silicon + `201` `WaiosProofs` Lean `4.36.0` proofs (`measured_j` \u22a5 `reported_j` \u22a5 `est_j` \u22a5 `unmetered`).",
       "plainFalsifier": "Exhibit `>= 1` bit of `BLAKE3` divergence across any of the `10/10` zero-bit targets or `14` Phase-9 substrates (`/data/silicon-v1-5-conformance.json`, `/data/computational-raid-conformance.json`, & `/data/quantum-v1-6-conformance.json`), or any writable `seL4` mapping during `PlasticMillCoreOverlay` rollback.",
       "nov2026Link": {
         "arxivId": "2611.26657v1",
@@ -918,17 +918,17 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 24,
       "evidenceClass": "reported_j",
-      "evidenceBadge": "🦀 39-PD GC-Minimized seL4 Single-Level Store + Host Counters (reported_j)",
+      "evidenceBadge": "\ud83e\udd80 39-PD GC-Minimized seL4 Single-Level Store + Host Counters (reported_j)",
       "tutorialUrl": "/tutorials/?lab=lab-16-post-posix-kulisch-sel4",
       "plainTitle": "Replacing Text Pipes and Shell Wrappers with Capability-Locked Memory",
-      "oneLineHook": "Flattening typed data into JSON text pipes burns a thousand times more time than reading a shared memory page—and giving coding agents your full user shell lets one bad prompt touch everything.",
+      "oneLineHook": "Flattening typed data into JSON text pipes burns a thousand times more time than reading a shared memory page\u2014and giving coding agents your full user shell lets one bad prompt touch everything.",
       "everydayAnalogy": "Think of two librarians inspecting the exact same locked glass display case in 385 nanoseconds instead of photocopying a book into Morse code, mailing it across the hall, and retyping it while handing every visitor the master building keys.",
       "abt": {
         "and": "Today's operating systems still connect tools through 1970s POSIX byte streams and ambient user permissions designed for human typists at teletype terminals.",
-        "but": "When autonomous software agents exchange structured state over JSON pipes and shell commands, chips waste ~1,000× in parse latency while any hijacked tool inherits ambient file and network access.",
+        "but": "When autonomous software agents exchange structured state over JSON pipes and shell commands, chips waste ~1,000\u00d7 in parse latency while any hijacked tool inherits ambient file and network access.",
         "therefore": "Combining Horizon H63's GC-minimized 39-protection-domain seL4 Microkit capability kernel (`3.70 MiB` `loader.img`, `0` Ring-0 driver/TLS/JSON LoC, `24` zero-write passive gates), a 12-slot zero-copy Single-Level Store (`385 ns` typed view vs. `420,000 ns` JSON pipe), `O(1)` copy-on-write arenas, and prospective Cinder microjoule reserves eliminates parsing taxes and contains untrusted code by construction."
       },
-      "keyNumberPlain": "385 ns zero-copy typed Single-Level Store view vs. 420,000 ns JSON pipe round-trip (~1,090× faster), `3.70 MiB` GC-minimized `loader.img` (`4.25×` smaller) across `39` `seL4` PDs (`0` Ring-0 driver/TLS/JSON LoC), and `rwMapCount = 0` on all `24` passive verification gates (`reported_j` / `est_j`; `board_metered: false`).",
+      "keyNumberPlain": "385 ns zero-copy typed Single-Level Store view vs. 420,000 ns JSON pipe round-trip (~1,090\u00d7 faster), `3.70 MiB` GC-minimized `loader.img` (`4.25\u00d7` smaller) across `39` `seL4` PDs (`0` Ring-0 driver/TLS/JSON LoC), and `rwMapCount = 0` on all `24` passive verification gates (`reported_j` / `est_j`; `board_metered: false`).",
       "plainFalsifier": "Find any passive verification protection domain in `aios_quadstack.system` holding a writable page capability (`rwMapCount > 0`), or show POSIX JSON pipe serialization matching zero-copy Single-Level Store latency on identical typed records.",
       "nov2026Link": {
         "arxivId": "2611.32958v1",
@@ -943,18 +943,18 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 25,
       "evidenceClass": "reported_j",
-      "evidenceBadge": "📐 9 Algebraic Rings + 4,352-Bit Kulisch Ledger (reported_j)",
+      "evidenceBadge": "\ud83d\udcd0 9 Algebraic Rings + 4,352-Bit Kulisch Ledger (reported_j)",
       "tutorialUrl": "/tutorials/?lab=lab-16-post-posix-kulisch-sel4",
       "plainTitle": "Ending the Float Wars: Four Numeric Rules for Speed, Consensus, and Exact Energy",
       "oneLineHook": "Banning floating-point math everywhere wastes fast hardware on small matrices, while trusting floats blindly breaks cross-chip hashes and silently drops microjoules from large energy totals.",
       "everydayAnalogy": "Think of a carpenter who uses a quick laser tape for framing walls, interlocking steel dowels where cabinet joints must match to zero play, and an exact penny-by-penny ledger at the bank so a cent never vanishes inside a billion-dollar balance.",
       "abt": {
         "and": "Hardware teams argue endlessly between running everything in floating-point versus converting every neural weight into integer lookup tables.",
-        "but": "When we audited our own mainframe float discrepancy, the culprit was compiler FMA contraction rather than IEEE 754 silicon; meanwhile, small matrices fit in cache where hardware FPUs win, whereas standard float sums silently erase `1 µJ` added to `10²⁰ µJ`.",
-        "therefore": "We reconcile both camps into four explicit numeric regimes: hardware floats for tolerant perceptual paths, packed 2-bit ternary LUTs past the L1D/L2 cache wall (`2.75×` faster at `4,096 × 4,096`), 9 exact integer/rational rings across 14 fabrics (`Slot O` `q24_raw_dist_o = 0`) for `0`-bit consensus, and `4,352`-bit Kulisch superaccumulators so energy ledgers never lose a single microjoule."
+        "but": "When we audited our own mainframe float discrepancy, the culprit was compiler FMA contraction rather than IEEE 754 silicon; meanwhile, small matrices fit in cache where hardware FPUs win, whereas standard float sums silently erase `1 \u00b5J` added to `10\u00b2\u2070 \u00b5J`.",
+        "therefore": "We reconcile both camps into four explicit numeric regimes: hardware floats for tolerant perceptual paths, packed 2-bit ternary LUTs past the L1D/L2 cache wall (`2.75\u00d7` faster at `4,096 \u00d7 4,096`), 9 exact integer/rational rings across 14 fabrics (`Slot O` `q24_raw_dist_o = 0`) for `0`-bit consensus, and `4,352`-bit Kulisch superaccumulators so energy ledgers never lose a single microjoule."
       },
-      "keyNumberPlain": "`0`-bit cross-ISA IEEE 754 parity once FMA/NaN rules are canonicalized, `2.75×` packed-ternary LUT speedup over bandwidth-bound FP32 at `4,096 × 4,096`, `14/14` exact `Q16.16` rational attention fabrics + `Slot O` exact `Q12`/`Q24` closure (`q24_raw_dist_o = 0`), and exact `10²⁰ + 1 − 10²⁰ = 1` in `4,352`-bit Kulisch ledgers (`reported_j`; `board_metered: false`).",
-      "plainFalsifier": "Produce an IEEE 754 float64 accumulator that preserves `10²⁰ + 1 − 10²⁰ = 1` without precision loss, or exhibit `>= 1` bit of divergence across the 14 `Attention-R8` exact rational fabrics.",
+      "keyNumberPlain": "`0`-bit cross-ISA IEEE 754 parity once FMA/NaN rules are canonicalized, `2.75\u00d7` packed-ternary LUT speedup over bandwidth-bound FP32 at `4,096 \u00d7 4,096`, `14/14` exact `Q16.16` rational attention fabrics + `Slot O` exact `Q12`/`Q24` closure (`q24_raw_dist_o = 0`), and exact `10\u00b2\u2070 + 1 \u2212 10\u00b2\u2070 = 1` in `4,352`-bit Kulisch ledgers (`reported_j`; `board_metered: false`).",
+      "plainFalsifier": "Produce an IEEE 754 float64 accumulator that preserves `10\u00b2\u2070 + 1 \u2212 10\u00b2\u2070 = 1` without precision loss, or exhibit `>= 1` bit of divergence across the 14 `Attention-R8` exact rational fabrics.",
       "nov2026Link": {
         "arxivId": "2611.32975v1",
         "title": "Estimating GPU Roofline Arithmetic Intensity with Off-the-Shelf LLMs and Compiler Artifacts",
@@ -968,7 +968,7 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 29,
       "evidenceClass": "est_j",
-      "evidenceBadge": "🔌 Horizon H66 (@ 5b0bbc2) · 44-PD seL4 O(1) EpochMux + 64-Slot VirtIO TX + 7-Board Boot + 5 CryptoProfiles + 201 WaiosProofs (Lab #25 · Kit #27)",
+      "evidenceBadge": "\ud83d\udd0c Horizon H66 (@ 5b0bbc2) \u00b7 44-PD seL4 O(1) EpochMux + 64-Slot VirtIO TX + 7-Board Boot + 5 CryptoProfiles + 201 WaiosProofs (Lab #25 \u00b7 Kit #27)",
       "tutorialUrl": "/tutorials/?lab=lab-25-ucb-v2-3-sensory-bci-raid-h66",
       "plainTitle": "Six Mobile Engines, Encrypted Neural Cores, and 44-PD O(1) EpochMux seL4 in Zero-Write Consensus",
       "oneLineHook": "Six different processors inside a mobile chip and two encrypted neural cores on an edge board lock clocks to forty nanoseconds across 44 seL4 protection domains with O(1) EpochMux, 7-board ARMv8/RISC-V64 boot parity, and 201 Lean 4.36.0 theorems.",
@@ -976,7 +976,7 @@
       "abt": {
         "and": "Safety-critical edge systems combine mobile CPUs, DSPs, GPUs, and microcontroller neural accelerators that must agree on timing and state transitions even across sudden power loss.",
         "but": "Vendor SDKs normally pay millisecond cold-compile stalls on neural graphs, drift across engines and one-way network clocks, and run verification checks inside processes holding write access to shared memory.",
-        "therefore": "Under Horizon H66 (`openIE-dev/hardware-invariance @ 5b0bbc2`), a `44-PD` `seL4` Microkit hypervisor with `O(1)` `EpochMux`, `64`-slot `VirtIO TX` reclaim, `7`-board `ARMv8-EL2`/`RISC-V64` boot parity, `5`-cipher Sovereign `CryptoProfile` (`SM3/SM4`, `CNSA 2.0`, `KpqC`, `EU CRA`), `DICE/PUF EAT` attestation, and `36L Qwen3 MMR` locks 6 engines on live Qualcomm `QCM6490` (shared `DMA-BUF QnnMem` 3-graph `QnnContext`, `QNN HTP V68` `14.90×` speedup) and 10-stage Vela dual-`Ethos-U55` NPUs + `DWMAC4` `PPS0` `0 ns` / `40 ns` PTP servo on live Alif `DK-E7` across `744/744` cold-reboot rounds and `201` `WaiosProofs` (`+12` new) Lean `4.36.0` proofs."
+        "therefore": "Under Horizon H66 (`openIE-dev/hardware-invariance @ 5b0bbc2`), a `44-PD` `seL4` Microkit hypervisor with `O(1)` `EpochMux`, `64`-slot `VirtIO TX` reclaim, `7`-board `ARMv8-EL2`/`RISC-V64` boot parity, `5`-cipher Sovereign `CryptoProfile` (`SM3/SM4`, `CNSA 2.0`, `KpqC`, `EU CRA`), `DICE/PUF EAT` attestation, and `36L Qwen3 MMR` locks 6 engines on live Qualcomm `QCM6490` (shared `DMA-BUF QnnMem` 3-graph `QnnContext`, `QNN HTP V68` `14.90\u00d7` speedup) and 10-stage Vela dual-`Ethos-U55` NPUs + `DWMAC4` `PPS0` `0 ns` / `40 ns` PTP servo on live Alif `DK-E7` across `744/744` cold-reboot rounds and `201` `WaiosProofs` (`+12` new) Lean `4.36.0` proofs."
       },
       "keyNumberPlain": "`Horizon H66 (@ 5b0bbc2)`: `44-PD` `seL4` `O(1)` `EpochMux` (`rwMapCount = 0`), `64`-slot `VirtIO TX` reclaim, `7`-board `ARMv8-EL2`/`RISC-V64` boot parity, `5`-cipher Sovereign `CryptoProfile`, `DICE/PUF EAT`, `36L Qwen3 MMR`, `744/744` cold-reboot rounds, and `201` `WaiosProofs` Lean `4.36.0` proofs (`est_j` / `reported_j`; `board_metered: false`).",
       "plainFalsifier": "Trigger `>= 1` bit of divergence among the 6 `QCM6490` engines or `7`-board `ARMv8-EL2`/`RISC-V64` boot images, any Arm Vela CPU fallback op on `Ethos-U55`, bidirectional PTP offset `> 100 ns` on the calibrated LAN link, or any writable arena mapping inside the passive `seL4` gates.",
@@ -993,15 +993,15 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 24,
       "evidenceClass": "reported_j",
-      "evidenceBadge": "🌐 11 CPU ISAs + 14 Fabrics + Verilog-2005 CMOS Gates · 0-Bit BLAKE3 Invariance",
+      "evidenceBadge": "\ud83c\udf10 11 CPU ISAs + 14 Fabrics + Verilog-2005 CMOS Gates \u00b7 0-Bit BLAKE3 Invariance",
       "tutorialUrl": "/hardware-constellation/",
       "plainTitle": "Breaking the Two-Chip Duopoly: One Computation Across Eleven ISAs and Synthesized Gates",
-      "oneLineHook": "Clean value rings let eleven 32-bit, 64-bit, little-endian, and big-endian chip families—plus portable WebAssembly and 81,431 synthesized CMOS logic cells—produce the exact same cryptographic bitstring.",
-      "everydayAnalogy": "Think of musical notation that plays the exact same symphony on eleven completely different instruments—and even a mechanical music-box cylinder—without rewriting a single bar.",
+      "oneLineHook": "Clean value rings let eleven 32-bit, 64-bit, little-endian, and big-endian chip families\u2014plus portable WebAssembly and 81,431 synthesized CMOS logic cells\u2014produce the exact same cryptographic bitstring.",
+      "everydayAnalogy": "Think of musical notation that plays the exact same symphony on eleven completely different instruments\u2014and even a mechanical music-box cylinder\u2014without rewriting a single bar.",
       "abt": {
         "and": "The world builds microcontrollers, open RISC-V cores, LoongArch laptops, mobile DSPs, big-endian enterprise mainframes, and custom FPGAs/ASICs alongside mainstream x86 and Arm servers.",
         "but": "Most AI and systems stacks hardcode vendor math libraries (`CUDA`, `oneDNN`) and assume 64-bit little-endian C++ pointers, silently corrupting bytes or failing to compile outside the two dominant chip families.",
-        "therefore": "Completing the lower fan-out of our universal hourglass—270 programming grammars and the 64-atom `N64` basis above, 11 CPU ISAs, 14 compute fabrics, and multiplier-free `Verilog-2005` `liquid_silicon_pe` CMOS synthesis (`81,431` `Yosys` cells, `512/512` `Icarus` lanes) below—yields `0`-bit `BLAKE3` output identity with zero unsafe byte-order punning."
+        "therefore": "Completing the lower fan-out of our universal hourglass\u2014270 programming grammars and the 64-atom `N64` basis above, 11 CPU ISAs, 14 compute fabrics, and multiplier-free `Verilog-2005` `liquid_silicon_pe` CMOS synthesis (`81,431` `Yosys` cells, `512/512` `Icarus` lanes) below\u2014yields `0`-bit `BLAKE3` output identity with zero unsafe byte-order punning."
       },
       "keyNumberPlain": "`11` CPU instruction-set architectures (32/64-bit, little/big-endian), `14` compute fabrics, `7` Liquid Silicon substrates, and `81,431` synthesized `Yosys` CMOS logic cells agreeing to `0` bits (`reported_j`; `board_metered: false`).",
       "plainFalsifier": "Exhibit a single test vector in `hardware-invariance` whose `BLAKE3` output digest diverges across `s390x`/`mips64`/`powerpc64` big-endian, 32-bit `riscv32imac`/`thumbv8m.main`, `loongarch64`, `x86_64`, `aarch64`, or cycle-accurate `Icarus Verilog` simulation.",
@@ -1018,11 +1018,11 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 25,
       "evidenceClass": "unmetered",
-      "evidenceBadge": "📐 Charon/Aeneas Rust→Lean + 6-Kernel Sandboxed Replay (148 / 226 / 6,900+ Proofs)",
+      "evidenceBadge": "\ud83d\udcd0 Charon/Aeneas Rust\u2192Lean + 6-Kernel Sandboxed Replay (148 / 226 / 6,900+ Proofs)",
       "tutorialUrl": "/hardware-constellation/#proof-pipeline",
       "plainTitle": "Translating Real Rust Code Into Math Checked by Six Independent Judges",
-      "oneLineHook": "Hand-writing a math model beside your code leaves room for copy-paste drift, and trusting one proof checker risks a tool bug—extracting the real Rust compiler tree into Lean and replaying every theorem across six independent checkers closes both gaps.",
-      "everydayAnalogy": "Think of scanning the actual steel bridge beams directly from the factory floor rather than trusting an early pencil sketch—and then having six rival engineering firms verify every load calculation inside sealed rooms.",
+      "oneLineHook": "Hand-writing a math model beside your code leaves room for copy-paste drift, and trusting one proof checker risks a tool bug\u2014extracting the real Rust compiler tree into Lean and replaying every theorem across six independent checkers closes both gaps.",
+      "everydayAnalogy": "Think of scanning the actual steel bridge beams directly from the factory floor rather than trusting an early pencil sketch\u2014and then having six rival engineering firms verify every load calculation inside sealed rooms.",
       "abt": {
         "and": "Machine-checked theorems in Lean 4 give strong assurance about security boundaries, numeric exactness, and microkernel isolation.",
         "but": "Two subtle trust gaps remain in ordinary formal verification: a human-written Lean specification can drift away from the shipping Rust code, and a single proof kernel or shortcut tactic (like `CVE-2026-72844` / `ofReduceBool`) can harbor a soundness bug.",
@@ -1043,17 +1043,17 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 24,
       "evidenceClass": "measured_j",
-      "evidenceBadge": "⚡ 6-Tier Formulaic Mastery · Jetson Thor TI INA238 measured_j (Kit #21 @ 652b5b6)",
+      "evidenceBadge": "\u26a1 6-Tier Formulaic Mastery \u00b7 Jetson Thor TI INA238 measured_j (Kit #21 @ 652b5b6)",
       "tutorialUrl": "/tutorials/?lab=lab-19-formulaic-dreaming-lut",
       "plainTitle": "Why a World Model Is Still Not a Formula: Six Rungs of Code and Simulation Dreaming",
-      "oneLineHook": "A neural world model still memorizes a blurry floating-point weight table that drifts thirty-nine percent over two hundred steps—compressing dynamics into a 374-byte exact formula dreams 173 times more counterfactual worlds per joule and tabulates into a 29-nanojoule lookup reflex.",
+      "oneLineHook": "A neural world model still memorizes a blurry floating-point weight table that drifts thirty-nine percent over two hundred steps\u2014compressing dynamics into a 374-byte exact formula dreams 173 times more counterfactual worlds per joule and tabulates into a 29-nanojoule lookup reflex.",
       "everydayAnalogy": "Think of guessing where a thrown ball lands from flipbook drawings (a world model) versus writing Newton's three-line trajectory equation, testing sixty-four wind-safe throws in a blink, and saving the winning angle on an index card.",
       "abt": {
         "and": "Physical robots, autonomous labs, and software factories need to dream counterfactual plans offline before touching real hardware or repositories.",
         "but": "Token LLMs burn ~120 joules per rollout without physics, and dense neural world models still drift 38.806% in conserved energy over 200 steps despite low one-step training error.",
         "therefore": "We audit `LLM < World Model < True Compressed Formulaic Representation < Compute < Searchable World < LUT` on NVIDIA Jetson AGX Thor DC shunts (`Kit #21 @ 652b5b6`) and unite `RCEdit Studio`, `flowRS`, `openIE CAD`, `MathGround`, and `Pattern-Lang` as the Cleanroom Mastery Suite."
       },
-      "keyNumberPlain": "`0.0084 -> 7.59 -> 45.25 -> 640.15 -> 1,311.79 -> 431,345.6` rollouts/horizons per `VIN` `measured_j` on Jetson AGX Thor (`374 B` formula = `205×` lower drift than `278 KB` World Model; `172.77×` more dreamed worlds/J; `32/32` safe obstacle completions; `28.98 nJ` `LUT` query = `5.16 × 10^7×` vs `8B` LLM).",
+      "keyNumberPlain": "`0.0084 -> 7.59 -> 45.25 -> 640.15 -> 1,311.79 -> 431,345.6` rollouts/horizons per `VIN` `measured_j` on Jetson AGX Thor (`374 B` formula = `205\u00d7` lower drift than `278 KB` World Model; `172.77\u00d7` more dreamed worlds/J; `32/32` safe obstacle completions; `28.98 nJ` `LUT` query = `5.16 \u00d7 10^7\u00d7` vs `8B` LLM).",
       "plainFalsifier": "Exhibit an external DC-shunt run inverting the six-tier joule ordering at matched safety (`FDM-F1`), a `<= 374 B` unconstrained MLP matching `0.189%` 200-step drift (`FDM-F2`), or an unapproved `flowRS` hardware write bypassing human `SHA-256` gating (`FDM-F3`).",
       "nov2026Link": {
         "arxivId": "2506.09985",
@@ -1068,17 +1068,17 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 22,
       "evidenceClass": "unmetered",
-      "evidenceBadge": "🧭 Prescription & 6 Falsifiers (TBS-F1..TBS-F6) · Constellation (411 Grammars) × Periodic Stack (265 Ops / 232 Gaps)",
+      "evidenceBadge": "\ud83e\udded Prescription & 6 Falsifiers (TBS-F1..TBS-F6) \u00b7 Constellation (411 Grammars) \u00d7 Periodic Stack (265 Ops / 232 Gaps)",
       "tutorialUrl": "/constellation/#constellation-n64-basis",
       "plainTitle": "What to Build When Chip Markets Only Fund One Slice of Computing",
-      "oneLineHook": "Computing is a loop—people propose, languages encode, and hardware constrains-and-selects—and because chip makers fund popular matrix math while leaving 232 of 265 basic operations unbuilt, whoever builds hardware for the missing cells wins computation.",
-      "everydayAnalogy": "Imagine a kitchen store that only manufactures blenders because smoothies are trendy: chefs slowly stop inventing recipes that need knives, ovens, or scales—until someone builds the missing tools and cooks ten times faster on a fraction of the power.",
+      "oneLineHook": "Computing is a loop\u2014people propose, languages encode, and hardware constrains-and-selects\u2014and because chip makers fund popular matrix math while leaving 232 of 265 basic operations unbuilt, whoever builds hardware for the missing cells wins computation.",
+      "everydayAnalogy": "Imagine a kitchen store that only manufactures blenders because smoothies are trendy: chefs slowly stop inventing recipes that need knives, ovens, or scales\u2014until someone builds the missing tools and cooks ten times faster on a fraction of the power.",
       "abt": {
         "and": "Our first Three-Body paper showed that major computer failures begin at unwritten guesses between theorists, builders, and users.",
-        "but": "Diagnosis alone misses a third failure mode—the market-selection gap—where silicon vendors ship what already has buyers (dense matrix multiply for neural networks) and leave 232 of 265 basic computing primitives without dedicated hardware.",
+        "but": "Diagnosis alone misses a third failure mode\u2014the market-selection gap\u2014where silicon vendors ship what already has buyers (dense matrix multiply for neural networks) and leave 232 of 265 basic computing primitives without dedicated hardware.",
         "therefore": "We turn the diagnosis into a directed-cycle prescription measured by the Language Constellation (N_core saturation across 411 grammars + 64-atom BondWord nucleus) and the Periodic Stack (265 primitives across 34 families), pricing every turn in joules and Landauer multiples under six falsifiers (TBS-F1 to TBS-F6)."
       },
-      "keyNumberPlain": "`265` Periodic Stack primitives across `34` families (`33` shipping silicon cells vs. `232` hardware gaps); `27.5×–127.9×` verified `256`-point `FFT` platform-plus-code latency drop (`440 ms` `8088` / `110 ms` `68010` C to `16 ms` `TMS32010` / `3.44 ms` `TMS320C25` `SPRU011`); `38.9M×` dynamic `INA3221` `measured_j` drop (`0.357 J` synthesis to `9.17 nJ` `G0` lookup).",
+      "keyNumberPlain": "`265` Periodic Stack primitives across `34` families (`33` shipping silicon cells vs. `232` hardware gaps); `27.5\u00d7\u2013127.9\u00d7` verified `256`-point `FFT` platform-plus-code latency drop (`440 ms` `8088` / `110 ms` `68010` C to `16 ms` `TMS32010` / `3.44 ms` `TMS320C25` `SPRU011`); `38.9M\u00d7` dynamic `INA3221` `measured_j` drop (`0.357 J` synthesis to `9.17 nJ` `G0` lookup).",
       "plainFalsifier": "Show that fabrics closing more of the Periodic Stack's `232` gap cells gain no `measured_j` or downstream latency advantage over fabrics that only deepen dense matrix multiply (`TBS-F6`), or exhibit a multi-body loop failure outside the three named interfaces (`TBS-F5`).",
       "nov2026Link": {
         "arxivId": "2510.14567",
@@ -1093,23 +1093,23 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 24,
       "evidenceClass": "reported_j",
-      "evidenceBadge": "📐 Formula Over Enumeration · Waves 1 & 2 (17/21 Tracks, 26 Hashed Receipts) · candidate L*_φ (Still Refining)",
+      "evidenceBadge": "\ud83d\udcd0 Formula Over Enumeration \u00b7 Waves 1 & 2 (17/21 Tracks, 26 Hashed Receipts) \u00b7 candidate L*_\u03c6 (Still Refining)",
       "tutorialUrl": "/constellation/#constellation-n64-basis",
       "plainTitle": "Formula Over Enumeration: Finding Software's Fewest Needed Building Blocks",
-      "oneLineHook": "We used to count 131 software building blocks using a frequency cutoff we chose—now we derive the core from first principles (candidate L*_φ), keeping a primitive only if nothing else can do its job locally or if faking it wastes energy.",
-      "everydayAnalogy": "Counting the 131 most common tools in mechanics' garages tells you fashion and habit; deriving the minimal wrench-and-lever set from torque and energy physics tells you what every workshop actually needs—and exposes bloated toolkits immediately.",
+      "oneLineHook": "We used to count 131 software building blocks using a frequency cutoff we chose\u2014now we derive the core from first principles (candidate L*_\u03c6), keeping a primitive only if nothing else can do its job locally or if faking it wastes energy.",
+      "everydayAnalogy": "Counting the 131 most common tools in mechanics' garages tells you fashion and habit; deriving the minimal wrench-and-lever set from torque and energy physics tells you what every workshop actually needs\u2014and exposes bloated toolkits immediately.",
       "abt": {
-        "and": "Across more than twelve thousand programming languages and 350 measured grammars, our earlier census v1 snapshot counted 131 construct names at an 8.8% cutoff (and 45 ± 1 at 25%).",
-        "but": "Any count that moves when you slide a cutoff is a census snapshot, not a first-principles invariant—and assuming 1936 infinite-tape Turing machines or transistor switching hides interaction and energy costs.",
-        "therefore": "We define candidate L*_φ via constrained Landauer minimization over Felleisen-independent primitives across 8 candidate floors, execute 17 of 21 deterministic strategies (6/6 Primitive tracks converging on k = 10 core primitives at κ = 4.0 across M5 Max, M3 Ultra, and Ryzen AI Max+ 395, 64/64 holdout pass), and score 12,117 languages via replayable (U, O, R) deltas while keeping candidate L*_φ (still refining) until Wave-3 mechanization closes."
+        "and": "Across more than twelve thousand programming languages and 350 measured grammars, our earlier census v1 snapshot counted 131 construct names at an 8.8% cutoff (and 45 \u00b1 1 at 25%).",
+        "but": "Any count that moves when you slide a cutoff is a census snapshot, not a first-principles invariant\u2014and assuming 1936 infinite-tape Turing machines or transistor switching hides interaction and energy costs.",
+        "therefore": "We define candidate L*_\u03c6 via constrained Landauer minimization over Felleisen-independent primitives across 8 candidate floors, execute 17 of 21 deterministic strategies (6/6 Primitive tracks converging on k = 10 core primitives at \u03ba = 4.0 across M5 Max, M3 Ultra, and Ryzen AI Max+ 395, 64/64 holdout pass), and score 12,117 languages via replayable (U, O, R) deltas while keeping candidate L*_\u03c6 (still refining) until Wave-3 mechanization closes."
       },
-      "keyNumberPlain": "`candidate L*_φ` (`k = 10` core primitives across `6 / 6` Primitive tracks at `κ = 4.0`, `+1` dynamic seal; `~5` on untyped Turing floor); `4.84×` (`ADT`), `15.32×` (`ref`), `12.44×` (`channel`), `4.98×` (`seal`) `3`-host `C -O2` `ρ_enc` geomeans across `M5 Max` + `M3 Ultra` (`macmon`) + `Ryzen AI Max+ 395` (`RAPL`); `25 / 25` (`64 / 64` = `100%`) held-out grammar pass; `26 / 26` bit-identical receipts (`sha256: d0851385...`).",
-      "plainFalsifier": "Show that candidate L*_φ shifts under a frequency-threshold sweep (`IDL-F1`), admits a primitive whose local macro encoding costs `<= κ` (`IDL-F4`), fails on reactive tasks without tape encoding (`IDL-F6`), or holds only under binary CMOS switching with no energy-landscape counterpart (`IDL-F12`).",
+      "keyNumberPlain": "`candidate L*_\u03c6` (`k = 10` core primitives across `6 / 6` Primitive tracks at `\u03ba = 4.0`, `+1` dynamic seal; `~5` on untyped Turing floor); `4.84\u00d7` (`ADT`), `15.32\u00d7` (`ref`), `12.44\u00d7` (`channel`), `4.98\u00d7` (`seal`) `3`-host `C -O2` `\u03c1_enc` geomeans across `M5 Max` + `M3 Ultra` (`macmon`) + `Ryzen AI Max+ 395` (`RAPL`); `25 / 25` (`64 / 64` = `100%`) held-out grammar pass; `26 / 26` bit-identical receipts (`sha256: d0851385...`).",
+      "plainFalsifier": "Show that candidate L*_\u03c6 shifts under a frequency-threshold sweep (`IDL-F1`), admits a primitive whose local macro encoding costs `<= \u03ba` (`IDL-F4`), fails on reactive tasks without tape encoding (`IDL-F6`), or holds only under binary CMOS switching with no energy-landscape counterpart (`IDL-F12`).",
       "nov2026Link": {
         "arxivId": "2511.00001",
         "title": "It's Not Easy Being Green: On the Energy Efficiency of Programming Languages (van Kempen et al., ASE 2025)",
         "url": "https://doi.org/10.1109/ASE63991.2025.00131",
-        "whyItMatters": "Demonstrates how runtime, GC, and compiler implementation choices dominate inter-language benchmarks—motivating IDL-F10 and single-toolchain primitive-encoding ratios ρ_enc(c)."
+        "whyItMatters": "Demonstrates how runtime, GC, and compiler implementation choices dominate inter-language benchmarks\u2014motivating IDL-F10 and single-toolchain primitive-encoding ratios \u03c1_enc(c)."
       }
     },
     "liquid-language": {
@@ -1118,23 +1118,23 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 20,
       "evidenceClass": "unmetered",
-      "evidenceBadge": "🌊 UCB v2.2.0 (@ 06e8d17) · Rank-5 Formula Λ* & LIQB1 (64 B) · Lean 4 L1–L8 · 8/8 Falsifiers · 37/37 DOIs (Lab #24 · Kit #26)",
+      "evidenceBadge": "\ud83c\udf0a UCB v2.2.0 (@ 06e8d17) \u00b7 Rank-5 Formula \u039b* & LIQB1 (64 B) \u00b7 Lean 4 L1\u2013L8 \u00b7 8/8 Falsifiers \u00b7 37/37 DOIs (Lab #24 \u00b7 Kit #26)",
       "tutorialUrl": "/tutorials/?lab=lab-24-liquid-language-liqb1-ncl",
       "plainTitle": "Derived Five-Channel Physics Over Arbitrary Censuses and Flat Histograms",
-      "oneLineHook": "Chopping code and telemetry into common BPE chunks collides 11 of 32 safety-critical pairs—deriving the partition-invariant 5-axis basis Λ* in Lean 4 and packing it into 64 bytes drops collisions to zero without relying on any fixed tradition count.",
-      "everydayAnalogy": "A mathematical conservation law explains why five physical channels suffice identically whether historians split literature into 7, 8, 9, or 1,000 schools—just as a musical score synchronizes melody, rhythm, harmony, and dynamics without counting orchestras.",
+      "oneLineHook": "Chopping code and telemetry into common BPE chunks collides 11 of 32 safety-critical pairs\u2014deriving the partition-invariant 5-axis basis \u039b* in Lean 4 and packing it into 64 bytes drops collisions to zero without relying on any fixed tradition count.",
+      "everydayAnalogy": "A mathematical conservation law explains why five physical channels suffice identically whether historians split literature into 7, 8, 9, or 1,000 schools\u2014just as a musical score synchronizes melody, rhythm, harmony, and dynamics without counting orchestras.",
       "abt": {
         "and": "Modern AI interfaces serialize software invariants, hardware identifiers, physical units, and uncertainty through 1D BPE frequency-merge tokens and quantized cosine vectors.",
-        "but": "Frequency histograms erode critical boundary distinctions (11 / 32 pairs collide under BPE + int8 cosine), inflate payloads 4.625×–7.375×, and collapse contradictory evidence into false averages.",
-        "therefore": "We derive the partition-invariant channel formula Λ*(T, ε, O) in Lean 4.36.0 (L1–L8, zero sorry), ground it in 37 live-verified DOI studies across global linguistics and hardware physics, lower it into the 64-byte LIQB1 wire format (0 / 32 collisions, 1 / N viscosity, 0-erasure XOR exploration, clockless dual-rail NCL TH22 hysteresis, and 300 K Landauer crystallization)."
+        "but": "Frequency histograms erode critical boundary distinctions (11 / 32 pairs collide under BPE + int8 cosine), inflate payloads 4.625\u00d7\u20137.375\u00d7, and collapse contradictory evidence into false averages.",
+        "therefore": "We derive the partition-invariant channel formula \u039b*(T, \u03b5, O) in Lean 4.36.0 (L1\u2013L8, zero sorry), ground it in 37 live-verified DOI studies across global linguistics and hardware physics, lower it into the 64-byte LIQB1 wire format (0 / 32 collisions, 1 / N viscosity, 0-erasure XOR exploration, clockless dual-rail NCL TH22 hysteresis, and 300 K Landauer crystallization)."
       },
-      "keyNumberPlain": "`0 / 32` `LIQB1` collisions (`min d_H = 197` bits) vs. `11 / 32` (`34.38%`) `BPE` + `int8` cosine collisions; `4.625×–7.375×` (mean `5.703×`) 1D token expansion; `0.0%` catastrophic spikes across `8..256`-bit `@flux` `1 / N` planes; `37 / 37` verified DOIs; `8 / 8` Lean 4 theorems (`L1`–`L8`) + `8 / 8` `LIQL-F1..F8` PASS (`sha256: 56a8fc61...`).",
-      "plainFalsifier": "Show that the derived basis shifts under any regrouping `K ∈ {1,3,5,7,8,9,12,18,37}` (`LIQL-F7`), that critical invariant pairs collide in `LIQB1` (`LIQL-F1`), that `@flux` suffers IEEE exponent spikes (`LIQL-F4`), or that clockless `NCL TH22` glitches under skew (`LIQL-F8`).",
+      "keyNumberPlain": "`0 / 32` `LIQB1` collisions (`min d_H = 197` bits) vs. `11 / 32` (`34.38%`) `BPE` + `int8` cosine collisions; `4.625\u00d7\u20137.375\u00d7` (mean `5.703\u00d7`) 1D token expansion; `0.0%` catastrophic spikes across `8..256`-bit `@flux` `1 / N` planes; `37 / 37` verified DOIs; `8 / 8` Lean 4 theorems (`L1`\u2013`L8`) + `8 / 8` `LIQL-F1..F8` PASS (`sha256: 56a8fc61...`).",
+      "plainFalsifier": "Show that the derived basis shifts under any regrouping `K \u2208 {1,3,5,7,8,9,12,18,37}` (`LIQL-F7`), that critical invariant pairs collide in `LIQB1` (`LIQL-F1`), that `@flux` suffers IEEE exponent spikes (`LIQL-F4`), or that clockless `NCL TH22` glitches under skew (`LIQL-F8`).",
       "nov2026Link": {
         "arxivId": "1909.00512",
         "title": "How Contextual Are Contextualized Word Representations? (Ethayarajh, EMNLP 2019)",
         "url": "https://doi.org/10.18653/v1/D19-1006",
-        "whyItMatters": "Establishes cosine-space anisotropy in contextual embeddings—quantifying why histogram embeddings collapse distinct invariants into overlapping vectors."
+        "whyItMatters": "Establishes cosine-space anisotropy in contextual embeddings\u2014quantifying why histogram embeddings collapse distinct invariants into overlapping vectors."
       }
     },
     "sensory-channel-collapse-bci-intent": {
@@ -1143,18 +1143,18 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 22,
       "evidenceClass": "unmetered",
-      "evidenceBadge": "🧠 UCB v2.3.0 (@ 3514d91 · 27 Crates) · 7×4 Biophysical Input Atlas · Lean 4 L9–L10 · 120/120 Referent + ERN Trials · 42/42 DOIs (Lab #25 · Kit #27)",
+      "evidenceBadge": "\ud83e\udde0 UCB v2.3.0 (@ 3514d91 \u00b7 27 Crates) \u00b7 7\u00d74 Biophysical Input Atlas \u00b7 Lean 4 L9\u2013L10 \u00b7 120/120 Referent + ERN Trials \u00b7 42/42 DOIs (Lab #25 \u00b7 Kit #27)",
       "tutorialUrl": "/tutorials/?lab=lab-25-ucb-v2-3-sensory-bci-raid-h66",
       "plainTitle": "Stop Squeezing Brain, Muscle, and Pointing Signals Through a 1D Keyboard",
-      "oneLineHook": "Modern brain-computer interfaces and neuromotor wristbands read rich 3D gaze, muscle force, and split-second neural error signals—then throw away 86% of that capacity by turning everything into typed words.",
+      "oneLineHook": "Modern brain-computer interfaces and neuromotor wristbands read rich 3D gaze, muscle force, and split-second neural error signals\u2014then throw away 86% of that capacity by turning everything into typed words.",
       "everydayAnalogy": "Imagine a toddler pointing at a closed cupboard when thirsty: any parent opens the cupboard and hands over the cup without a single spoken word, whereas forcing the child to type 'cup' or 'cupboard' onto a telegraph tape loses either where to look or what they actually want.",
       "abt": {
-        "and": "Breakthrough neural and wearable sensors—from wrist motor-unit sEMG and wearable OPM-MEG to subdural and intracortical decoders—can now read rich motor, spatial, and error-monitoring signals from the human body.",
-        "but": "Almost every flagship BCI pipeline funnels those parallel physiological streams into 1D text characters, destroying 72.5%–98.1% (mean 86.26%) of channel capacity, erasing grip stiffness and 3D pointing, and ignoring automatic 80–150 ms ERN brain error-vetoes.",
-        "therefore": "We derive the complete 7×4 = 28-cell physical and neurobiological input space from first principles, prove the Referent Triangle Theorem and optional @joule runtime separation (L9–L10 in Lean 4.36.0), and lower @sense channels into 64-byte LIQB1 frames—reconstructing 120 of 120 multi-channel intent trials versus 4 of 120 for bare 1D text."
+        "and": "Breakthrough neural and wearable sensors\u2014from wrist motor-unit sEMG and wearable OPM-MEG to subdural and intracortical decoders\u2014can now read rich motor, spatial, and error-monitoring signals from the human body.",
+        "but": "Almost every flagship BCI pipeline funnels those parallel physiological streams into 1D text characters, destroying 72.5%\u201398.1% (mean 86.26%) of channel capacity, erasing grip stiffness and 3D pointing, and ignoring automatic 80\u2013150 ms ERN brain error-vetoes.",
+        "therefore": "We derive the complete 7\u00d74 = 28-cell physical and neurobiological input space from first principles, prove the Referent Triangle Theorem and optional @joule runtime separation (L9\u2013L10 in Lean 4.36.0), and lower @sense channels into 64-byte LIQB1 frames\u2014reconstructing 120 of 120 multi-channel intent trials versus 4 of 120 for bare 1D text."
       },
       "keyNumberPlain": "`28 / 28` physical carrier-by-depth cells (`34` modalities, `42 / 42` live-verified DOIs); `86.26%` mean capacity loss across `9` flagship BCI-to-text systems; `120 / 120` (`100.0%`) Liquid `LIQB1` intent reconstruction + `ERN` veto vs. `4 / 120` (`3.33%`) bare 1D text (`sha256: 0249f0c2...`).",
-      "plainFalsifier": "Exhibit a non-ionizing biological-to-silicon input channel outside the `7 × 4` physical carrier-depth space (`SCBI-F1`), reconstruct Referent-Triangle spatial+goal intent from bare 1D nouns without losing target or path (`SCBI-F3`), or show that omitting `@joule` alters core intent decoding (`SCBI-F5`).",
+      "plainFalsifier": "Exhibit a non-ionizing biological-to-silicon input channel outside the `7 \u00d7 4` physical carrier-depth space (`SCBI-F1`), reconstruct Referent-Triangle spatial+goal intent from bare 1D nouns without losing target or path (`SCBI-F3`), or show that omitting `@joule` alters core intent decoding (`SCBI-F5`).",
       "nov2026Link": {
         "arxivId": "nature-s41586-025-09255-w",
         "title": "A Generic Non-Invasive Neuromotor Interface for Human-Computer Interaction (Kaifosh et al., Nature 2025)",
@@ -1168,23 +1168,23 @@
       "readingMinutesPlain": 1,
       "readingMinutesFull": 26,
       "evidenceClass": "reported_j",
-      "evidenceBadge": "⚡ Live 3-Vendor Silicon Digests (M3 Ultra + AMD Zen 5 + Intel i9-13900H reported_j) · 7/7 10k-Trial RAID Suite · UCB v2.3.0 (@ 3514d91, 27 Crates, 10/10 Targets, Lab #25, Kit #27)",
+      "evidenceBadge": "\u26a1 Live 3-Vendor Silicon Digests (M3 Ultra + AMD Zen 5 + Intel i9-13900H reported_j) \u00b7 7/7 10k-Trial RAID Suite \u00b7 UCB v2.3.0 (@ 3514d91, 27 Crates, 10/10 Targets, Lab #25, Kit #27)",
       "tutorialUrl": "/tutorials/?lab=lab-25-ucb-v2-3-sensory-bci-raid-h66",
       "plainTitle": "RAID for Computing: Reliable Speed Across Everyday Chips Without Running Everything Five Times",
-      "oneLineHook": "Running every task five times wastes electricity, and buying chips by peak TOPS lies about real work—Computational RAID picks the cheapest mathematical check or stripe across Mac, AMD, and Intel machines people already own.",
+      "oneLineHook": "Running every task five times wastes electricity, and buying chips by peak TOPS lies about real work\u2014Computational RAID picks the cheapest mathematical check or stripe across Mac, AMD, and Intel machines people already own.",
       "everydayAnalogy": "Just as disk RAID protects photos across inexpensive hard drives using smart parity math instead of buying five identical luxury vaults, Computational RAID verifies or stripes math across different computer brands at a fraction of five-way power.",
       "abt": {
         "and": "Capabilities-sandboxed Liquid Silicon lets heterogeneous personal, lab, and edge computers pool idle capacity without surrendering host ownership ('Compute access is the product; a moat is not').",
-        "but": "Naive five-way Byzantine voting burns 5× energy on every kernel, classic fixed-vector ABFT checksums can be 100% forged by a malicious node, and naive equal striping across Thunderbolt or TCP slows models down across a 250× bandwidth cliff.",
-        "therefore": "We prove live bit-exact SHA-256/BLAKE3 agreement across Apple ARM64, AMD Zen 5, and Intel Raptor Lake hardware across 5 workloads, and build a 7-step Landauer-governed RAID compiler uniting escalating 3-to-5 quorums (-72.89% joules), Lagrange/MDS coded GEMM (0.30×–0.40× of 5-way), secret-seed Freivalds verification (1.0057× energy, 0/10,000 forged escapes), and LP deadline striping (-45.02% energy, 2.535× speedup)."
+        "but": "Naive five-way Byzantine voting burns 5\u00d7 energy on every kernel, classic fixed-vector ABFT checksums can be 100% forged by a malicious node, and naive equal striping across Thunderbolt or TCP slows models down across a 250\u00d7 bandwidth cliff.",
+        "therefore": "We prove live bit-exact SHA-256/BLAKE3 agreement across Apple ARM64, AMD Zen 5, and Intel Raptor Lake hardware across 5 workloads, and build a 7-step Landauer-governed RAID compiler uniting escalating 3-to-5 quorums (-72.89% joules), Lagrange/MDS coded GEMM (0.30\u00d7\u20130.40\u00d7 of 5-way), secret-seed Freivalds verification (1.0057\u00d7 energy, 0/10,000 forged escapes), and LP deadline striping (-45.02% energy, 2.535\u00d7 speedup)."
       },
-      "keyNumberPlain": "`5 / 5` workloads `100%` bit-identical (`SHA-256` + `BLAKE3`) across live `Apple M3 Ultra`, `AMD Ryzen AI Max+ 395`, and `Intel Core i9-13900H` (`reported_j`); `-72.89%` escalating quorum energy (`H0`); `0.3006×` (`K=8,N=12`) coded parity vs. `5`-way (`H1`); `10,000 / 10,000` forged-ABFT catches at `1.0057×` energy (`H2`); `7 / 7` hypotheses `PASS` (`sha256: 5f6b9299...`).",
-      "plainFalsifier": "Produce a live cross-vendor digest mismatch on exact integer `W1–W4` (`CRAID-F1`), an undetected two-node forgery escaping `2f+1` post-commit secret-seed Freivalds above `(2/p)` (`H2`), or a branchy commit kernel passing linear parity coding (`Negative Control`).",
+      "keyNumberPlain": "`5 / 5` workloads `100%` bit-identical (`SHA-256` + `BLAKE3`) across live `Apple M3 Ultra`, `AMD Ryzen AI Max+ 395`, and `Intel Core i9-13900H` (`reported_j`); `-72.89%` escalating quorum energy (`H0`); `0.3006\u00d7` (`K=8,N=12`) coded parity vs. `5`-way (`H1`); `10,000 / 10,000` forged-ABFT catches at `1.0057\u00d7` energy (`H2`); `7 / 7` hypotheses `PASS` (`sha256: 5f6b9299...`).",
+      "plainFalsifier": "Produce a live cross-vendor digest mismatch on exact integer `W1\u2013W4` (`CRAID-F1`), an undetected two-node forgery escaping `2f+1` post-commit secret-seed Freivalds above `(2/p)` (`H2`), or a branchy commit kernel passing linear parity coding (`Negative Control`).",
       "nov2026Link": {
         "arxivId": "1806.00939",
         "title": "Lagrange Coded Computing: Optimal Design for Resiliency, Security, and Privacy (Yu, Maddah-Ali, Avestimehr, AISTATS 2019)",
         "url": "https://arxiv.org/abs/1806.00939",
-        "whyItMatters": "Provides the algebraic Reed-Solomon/Lagrange interpolation foundation that lets K=4,N=8 and K=8,N=12 coded linear algebra heal multi-vendor Byzantine faults at 1.5x–2.0x instead of 5x energy."
+        "whyItMatters": "Provides the algebraic Reed-Solomon/Lagrange interpolation foundation that lets K=4,N=8 and K=8,N=12 coded linear algebra heal multi-vendor Byzantine faults at 1.5x\u20132.0x instead of 5x energy."
       }
     }
   }
