@@ -215,6 +215,52 @@ To move past the per-token reconstruction floor of whole-model routing, we propo
 - **5-Step Anatomical Loop:** (1) Define the accepted result and anatomical seam contract (`R1–R10`) with a conventional baseline first; (2) acquire only the missing information `I(H; Y | D)`; (3) verify on independent inputs and promote repeatable steps into versioned zero-token code, constraints, or typed workflows; (4) execute verified routine paths at **0 tokens** with bounded guards and drift rollback; (5) place each verified structure at the lowest-energy feasible physical boundary (edge/local, workstation, or datacenter) using explicit break-even accounting (`ΔS / Δe` repeats, with fixed setup amortizing as `1/N`).
 - **Explicit Falsifiable Null (December 2026):** When requests are rare, novelty is high, or maintaining a compiled path costs more energy than it saves over the declared workload boundary, direct inference or a simpler no-model baseline can win. Where repeating seams have stable, checkable contracts, compiling them out of generative inference drives routine marginal tokens and marginal energy toward near-zero while reserving slow deliberation strictly for genuine novelty.
 
+### 7.4 Concrete Anatomical Instantiation: A Deterministic Local-Edge Communication Pathway
+
+**Source:** Deterministic Communication Ecosystem handoff (December 19, 2026). This subsection describes a reference design only; no prototype is reported and no energy or accuracy figures below are measured results of this design.
+
+The proposed ZTA → EFA Anatomical Orchestrator needs a concrete place to start, and the clearest candidate is the region of the body that none of the 32 surveyed orchestration efforts occupy: fast, local, sub-second response paths. This reference instantiation is a **seven-stage deterministic local-edge communication pathway** for voice, text, and messaging. No stage on the live hot path performs stochastic generation.
+
+**The seven stages (hot path):**
+
+```text
+[1 Audio Capture]
+  → [2 Local Feature Extraction]        compact embeddings, spectrograms, or UCB-style orthogonal basis projections
+  → [3 Compact Representation]          fixed-width vector or 64-element u64 UCB bitmask
+  → [4 Deterministic Lookup / Matching] static compiled table, decision diagram, or FlowG-style dataflow graph traversal
+  → [5 Capability Dispatch]             WAI-style energy-bounded executable capabilities
+  → [6 Local Synthesis or Playback]     tiny local TTS, pre-rendered audio, or text
+  → [7 Energy Accounting]               per-stage observability; lookup operations target the picojoule-to-microjoule range (design target)
+```
+
+**Miss handling and the offline refinement ratchet.** When stage 4 finds no match, the pathway either falls back to a narrow deterministic template set or queues the miss for **offline** generative assistance. That assistance may propose a new table entry, but the entry is verified before it is inserted into the next static compiled table. Generative models are therefore never runtime dependencies of the live hot path; they act only as offline proposal tools.
+
+**Mapping onto the 21-node anatomical tree.** The tree derived in Sections 2–3 has no dedicated auditory-transduction or vocal-effector node, so the pathway is placed by functional role against existing nodes and by the gaps it reveals:
+
+| Stage | Anatomical role | Nearest derived node(s) | Coverage by 32 orchestration efforts (verified 2026-12-19) |
+| --- | --- | --- | --- |
+| 1–2 Capture and local feature extraction | Local transduction front end | `d5_photoreceptor_ribbon_primitive` (elementary transduction primitive; visual in the current tree) | none (0) |
+| 3 Compact representation | Signal projection onto a fixed code | `d4_static_spatial_contrast_patch` (fixed local feature coding) | none (0) |
+| 4 Deterministic lookup / matching | Fast local reflex response | `d3_local_brachial_reflex_zone` (local sensorimotor reflex zone) | none (0) |
+| 5 Capability dispatch | Local gated exchange and actuation | `d3_stomatal_gated_exchange`, `d4_guard_cell_turgor_seam` | covered only by whole-prompt gating |
+| 6 Local synthesis or playback | Local effector output | `d1_distributed_brachial_coordination` (appendage/effector architecture) | none (0) |
+| 7 Energy accounting | Whole-organism boundary accounting | `organism_closure` | none (0) |
+| Offline ratchet | Slow plastic remodeling and drift recalibration, off the hot path | `d2_acentric_plastic_tube_remodeling`, `d3_rapid_drift_recalibration` | none for drift recalibration |
+
+This placement also exposes **negative space in the derivation itself**: auditory transduction and vocal effectors are functional roles that a future refinement of the tree should derive as named nodes rather than borrow from visual or appendage structures. Until then, the mapping above is a role-based correspondence, not a claim that the current tree already contains an ear or a voice.
+
+**Why the hot-path structures should be static and compiled.** *"Constant-Time Dynamic Dictionaries Need Randomness"* (arXiv:2612.15100, December 9, 2026; all main results formally verified in Lean) proves that no deterministic data structure maintains a dynamic set of keys in linear memory with constant time per insertion and lookup, not even amortized, while a fixed key set admits a deterministic constant-time lookup structure. The architectural consequence we draw for AI Has A Body and ZTA → EFA is that hot-path reflex and lookup organs should be **static, compiled structures** (perfect hashes, decision diagrams, or `u64` UCB bitmask tables) built for a fixed verified entry set, while all growth of that set happens through the **offline, verified refinement ratchet**. This mirrors the broader ZTA pattern in which generative or AI-assisted tools can speed up offline construction and formal verification without becoming runtime dependencies.
+
+**Dated literature grounding.**
+
+- **Hybrid local/remote voice deployments (December 2026).** TechTimes (December 9, 2026) reported that in-car Grok requests in Tesla's 2026 Holiday Update run on remote xAI servers and that the language model does not execute inside the car, adding that on-device work such as audio capture and display is not ruled out. EVX News (December 9, 2026) reported the same update's Grok features, including Grok on Intel-based Model 3 and Model Y. These reports document a deployed split between vehicle hardware and remote language-model inference; they do not establish which other stages run locally.
+- **Feature extractor distillation (October 17, 2026).** *"Toward a Universal Local Speech Feature Extractor Through Distillation"* (arXiv:2610.24424) distills a two-layer feature extractor from HuBERT, data2vec, and WavLM teachers. It reports that the extractor needs about 3% of the MACs of the CNNs it replaces, reduces overall inference runtime by more than 20%, largely retains teacher performance on SUPERB(-SG), and works as a drop-in in an unseen model (wav2vec 2.0). This supports a small, fixed local feature front end at stage 2.
+- **Embedding specialization (February 17, 2026).** *MAEB: Massive Audio Embedding Benchmark* (arXiv:2602.16008) evaluates 50+ models across 30 tasks and reports that no single model dominates, with models strong on acoustic understanding often weak on linguistic tasks and vice versa. This supports decomposing auditory feature space into specialized sub-structures, some of which may be compilable into deterministic paths, while leaving residual pathways explicit.
+- **Tiny local synthesis (December 15, 2026).** A public release note for the open-weight Phonon text-to-speech models (December 15, 2026) describes offline models with no server or network, down to an 11.5 MB download for the 4.5M-parameter English model. This supports the feasibility of local playback at stage 6 without a cloud round-trip.
+- **Formal lower bound on dynamic determinism (December 9, 2026).** arXiv:2612.15100, described above.
+
+**Design targets, not measurements.** The picojoule-to-microjoule range for lookup operations is an architectural design target. Any future implementation should report verified completions per joule (`N_ok / E_total`) across capture, feature extraction, lookup, dispatch, playback, and offline refinement, and should be compared against the same falsifiable null stated for ZTA → EFA above.
+
 - **Explore all 32 global orchestration efforts & the ZTA → EFA blueprint interactively:** [AI Constellation — Global Orchestration Map](/ai-constellation/#orchestration-map)
 - **Read the companion ZTA → EFA briefing (Dec 2026):** [From ZTA to EFA (joulesperbit.ai)](https://joulesperbit.ai/briefings/from-zta-to-efa/)
 - **Read the full global deep-dive research report:** [`global-orchestration-deep-dive.md`](/data/ai-has-a-body/global-orchestration-deep-dive.md)

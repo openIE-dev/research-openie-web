@@ -118,3 +118,29 @@ Every existing orchestration family in Sections 3–4 optimizes *which* generati
 ### Explicit Falsifiable Null Hypothesis
 
 Following *From ZTA to EFA* (December 2026), this proposal is explicitly falsifiable: **if requests are rare, novelty is high, or maintaining the compiled zero-token path costs more energy than it saves across the declared workload boundary, direct inference or a simpler no-model baseline can outperform the compiled path.** The architectural advantage holds when repeating seams have stable, checkable contracts and sufficient useful life for `ΔS / Δe` to pay back—turning routine digital work into near-zero-token, near-zero-energy execution while reserving deliberative models strictly for genuine novelty.
+
+## 6.5 Concrete Reference Instantiation: Deterministic Local-Edge Communication Pathway
+
+**Source:** Deterministic Communication Ecosystem handoff (2026-12-19). Reference design only; no prototype or measured results are reported here.
+
+A **seven-stage deterministic local-edge communication pathway** instantiates the ZTA → EFA Anatomical Orchestrator in the fast local region that 0 of the 32 surveyed orchestration efforts occupy:
+
+1. **Audio Capture** — local capture on edge hardware.
+2. **Local Feature Extraction** — compact embeddings, spectrograms, or UCB-style orthogonal basis projections.
+3. **Compact Representation** — fixed-width vector or 64-element `u64` UCB bitmask.
+4. **Deterministic Lookup / Matching** — static compiled table, decision diagram, or FlowG-style dataflow graph traversal.
+5. **Capability Dispatch** — WAI-style energy-bounded executable capabilities.
+6. **Local Synthesis or Playback** — tiny local TTS, pre-rendered audio, or text.
+7. **Energy Accounting** — per-stage observability; lookup operations target the picojoule-to-microjoule range (design target, not a measurement).
+
+**Miss handling & offline refinement ratchet:** on a lookup miss, fall back to a narrow deterministic template set or queue the miss for **offline** generative assistance that proposes a new table entry. The entry is verified before insertion into the next static compiled table. Generative models are never runtime dependencies on the live hot path.
+
+**Anatomical placement (role-based):** capture/feature extraction → `d5_photoreceptor_ribbon_primitive` (elementary transduction primitive); compact representation → `d4_static_spatial_contrast_patch`; lookup → `d3_local_brachial_reflex_zone`; dispatch → `d3_stomatal_gated_exchange` / `d4_guard_cell_turgor_seam`; playback → `d1_distributed_brachial_coordination`; energy accounting → `organism_closure`; offline ratchet → `d2_acentric_plastic_tube_remodeling` / `d3_rapid_drift_recalibration`. The current 21-node tree has no dedicated auditory or vocal node; deriving those is open negative space.
+
+**Static hot-path structures:** *"Constant-Time Dynamic Dictionaries Need Randomness"* (arXiv:2612.15100, 2026-12-09; main results formally verified in Lean) proves deterministic linear-memory dynamic dictionaries cannot achieve amortized constant-time insertion plus lookup, while fixed key sets admit deterministic constant-time lookup. We draw the consequence that hot-path lookup organs should be static compiled structures, with all growth through the offline verified ratchet.
+
+**Dated references:**
+- TechTimes (2026-12-09): reported that in-car Grok requests run on remote xAI servers and the language model does not execute inside the car; on-device audio capture and display not ruled out. EVX News (2026-12-09): reported the same update's Grok features.
+- *"Toward a Universal Local Speech Feature Extractor Through Distillation"* (arXiv:2610.24424, 2026-10-17): two-layer distilled extractor using ~3% of the CNN MACs, >20% overall runtime reduction, near-teacher SUPERB(-SG) performance, drop-in for wav2vec 2.0.
+- *MAEB: Massive Audio Embedding Benchmark* (arXiv:2602.16008, 2026-02-17): 50+ models, 30 tasks; no single embedding dominates; acoustic- and linguistic-specialized models trade off.
+- Phonon open-weight TTS release note (2026-12-15): offline models down to an 11.5 MB download (4.5M-parameter English model).
