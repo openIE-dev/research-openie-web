@@ -189,3 +189,25 @@ Today people throw monolithic work at giant models almost at random. Even a smar
 
 - **Explore all 23 mapped leaderboards interactively:** [AI Constellation — Leaderboard & Benchmark Map](/ai-constellation/#leaderboard-map)
 - **Download the structured mapping dataset:** [`leaderboard-anatomy-map.json`](/data/ai-has-a-body/leaderboard-anatomy-map.json)
+
+---
+
+## 7. Global Deep Dive: 32 AI Orchestration, Routing & Multi-Agent Efforts Mapped to the Body
+
+**In plain language:** once you see that leaderboards harvest routing heuristics, the next question is what the global orchestration industry is actually building with them. We surveyed and verified **32 live orchestration efforts** across the United States (19), global open-source communities (5), China (4), Europe (3), and Japan (1) spanning five architectural families: whole-model routers and aggregators, academic cascades and ensembles, sub-second token and inference splitters, multi-agent workflow harnesses, and regional ecosystems.
+
+![Where 32 Global AI Orchestration Efforts Actually Land on the Body](/figures/ai-has-a-body/fig6-global-orchestration-anatomy.svg)
+*Figure 6: Global AI Orchestration Anatomy Map (32 live-verified efforts worldwide, December 2026). Twenty-five of 32 efforts (78%) pile onto slow deliberative routing (`d2`, 1 second to 15 minutes); four operate strictly at sub-second token/KV-cache serving or coarse device-cloud splits (`d5`); one (Sakana AI Evolutionary Model Merging, Japan) operates offline in weight space; and 15 of 21 derived anatomical nodes (71%) have zero orchestration coverage.*
+
+### Why every existing family stalls above near-zero cost
+
+- **Whole-model routers & commercial aggregators (11 efforts — Arena/RouteLLM, Abacus AI, Perplexity, OpenRouter, Martian, Not Diamond, Unify, LiteLLM, Portkey, Cloudflare AI Gateway, AWS Bedrock):** optimize provider arbitrage, caching, and strong-vs-weak prompt dispatch, yet every novel request still pays the monolithic cloud SKU price floor.
+- **Academic cascades & ensembles (6 efforts — FrugalGPT, Hybrid LLM, AutoMix, RouterBench, Together MoA, vLLM Semantic Router):** formalize cost-quality frontiers, yet serial escalations add cumulative latency and layered ensembles multiply token spend across full-sized models.
+- **Sub-second token & inference splitters (4 efforts — EAGLE, NVIDIA Dynamo, SGLang RadixAttention, Apple Private Cloud Compute):** achieve genuine millisecond speedups or coarse device-to-cloud privacy splits, yet accelerate one monolith without decomposing tasks into seam-isolated anatomical parts.
+- **Multi-agent workflow & Asia/EU ecosystem harnesses (11 efforts — LangGraph, CrewAI, AutoGen/AG2, OpenAI Agents SDK, Anthropic Orchestrator-Worker, Google ADK, Dify, ByteDance Coze, Alibaba Qwen-Agent, Sakana AI, Mistral Agents API):** structure work into visual DAGs, role personas, or offline merged checkpoints, yet still rely on slow multi-turn language chatter or static checkpoints rather than live multi-timescale bodies.
+
+The empty bottom-left target zone in Figure 6 is **time-and-space anatomical apportionment**: resolving fast boundary filtering and local reflexes in 5–250 ms where the signal lives, enforcing typed seam contracts (`R1–R10`), and escalating only residual uncertainty to slow deliberation so fused small-organ bodies outperform monolithic SKUs at near-zero marginal cost.
+
+- **Explore all 32 global orchestration efforts interactively:** [AI Constellation — Global Orchestration Map](/ai-constellation/#orchestration-map)
+- **Read the full global deep-dive research report:** [`global-orchestration-deep-dive.md`](/data/ai-has-a-body/global-orchestration-deep-dive.md)
+- **Download the structured dataset:** [`global-orchestration-map.json`](/data/ai-has-a-body/global-orchestration-map.json)

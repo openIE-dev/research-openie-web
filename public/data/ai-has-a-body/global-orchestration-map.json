@@ -1,0 +1,865 @@
+{
+  "schema_version": "1.0.0",
+  "generated_date": "2026-12-19",
+  "title": "Global AI Orchestration & Routing Anatomy Map",
+  "subtitle": "Mapping 32 verified global AI orchestration, routing, cascading, inference-splitting, and multi-agent harness efforts onto the multi-resolution prototypical body",
+  "thesis_framing": {
+    "core_finding": "Across 32 verified orchestration efforts spanning the US, Europe, China, Japan, and global open-source, 25 of 32 (78%) pile onto slow deliberative routing (d2_episodic_deliberative_routing), 4 sit isolated at sub-second token/KV-cache serving (d5), 1 operates offline in weight-space merging, and 15 of 21 derived anatomical nodes (71%) have zero orchestration coverage.",
+    "abacus_perplexity_arena_lesson": "Arena, Abacus AI, and Perplexity all pursued the same strategic play: harvest quality-versus-cost heuristics to build the smartest router across models. Abacus and Perplexity lost steps for a structural reason—routing whole prompts or turns across monolithic cloud models still hits a high commercial API cost floor and never approaches near-zero cost.",
+    "winning_harness": "The winning harness is not a smarter whole-model router. It is a time-and-space-managed anatomical system that apportions each slice of work across specialized structures at the exact timescale, spatial scale, and boundary contract needed—returning the outcome at near-zero cost instead of throwing monolithic work at giant brains at random.",
+    "missing_paradigm": {
+      "id": "anatomical_time_space_apportionment",
+      "label": "Time-and-Space Anatomical Apportionment (The Missing Paradigm — AI Has A Body)",
+      "description": "Decomposes work across the full multi-resolution body: millisecond local reflex loops and boundary containment (d3–d4, 5–250 ms), seam-isolated specialized organs governed by typed boundary contracts (R1–R10), closed-loop drift recalibration, and sparse deliberative escalation only when needed—enabling fused small-part bodies to outperform monolithic trillion-parameter SKUs at near-zero marginal cost."
+    }
+  },
+  "summary_stats": {
+    "total_efforts": 32,
+    "total_anatomical_nodes": 21,
+    "covered_nodes_count": 6,
+    "uncovered_nodes_count": 15,
+    "deliberative_routing_count": 25,
+    "subsecond_token_only_count": 4,
+    "by_region_group": {
+      "US": 19,
+      "Europe": 3,
+      "Global": 5,
+      "China": 4,
+      "Japan": 1
+    },
+    "by_family": {
+      "whole_model_routers": 11,
+      "academic_cascades": 6,
+      "token_inference_orchestration": 4,
+      "multi_agent_harnesses": 6,
+      "regional_ecosystems": 5
+    },
+    "covered_nodes": {
+      "d5_photoreceptor_ribbon_primitive": 4,
+      "d1_modular_vascular_exchange_architecture": 9,
+      "d3_stomatal_gated_exchange": 7,
+      "d2_episodic_deliberative_routing": 25,
+      "d2_acentric_plastic_tube_remodeling": 1,
+      "d2_local_boundary_containment": 8
+    },
+    "uncovered_nodes": [
+      "organism_closure",
+      "d1_optical_gaze_architecture",
+      "d2_image_forming_eye_retina",
+      "d3_fovea_periphery_retinal_layers",
+      "d4_direction_selective_motion_circuit",
+      "d4_static_spatial_contrast_patch",
+      "d2_saccadic_orienting_reafference",
+      "d1_distributed_hydrodynamic_array",
+      "d3_canal_neuromast_self_motion_filter",
+      "d4_guard_cell_turgor_seam",
+      "d3_meristematic_indeterminate_repair",
+      "d1_distributed_brachial_coordination",
+      "d3_local_brachial_reflex_zone",
+      "d4_actomyosin_calcium_oscillator",
+      "d3_rapid_drift_recalibration"
+    ]
+  },
+  "families": [
+    {
+      "id": "whole_model_routers",
+      "label": "Whole-Model Routers & Commercial Aggregators",
+      "short_label": "Whole-Model Routers",
+      "color": "#c05621",
+      "count_hint": 11,
+      "summary": "Harvest prompt-level heuristics or gateway rules to pick which monolithic model SKU receives an entire user prompt or session."
+    },
+    {
+      "id": "academic_cascades",
+      "label": "Academic Cost-Quality Routing, Cascading & Ensembling",
+      "short_label": "Cascades & Ensembles",
+      "color": "#2b6cb0",
+      "count_hint": 6,
+      "summary": "Formalize cost-quality trade-offs via learned routers, confidence-gated cascades, or multi-model ensembling—still treating each model as a black-box whole brain."
+    },
+    {
+      "id": "token_inference_orchestration",
+      "label": "Token-Level & Inference-Level Orchestration (Sub-Second)",
+      "short_label": "Token & Inference Split",
+      "color": "#0f766e",
+      "count_hint": 4,
+      "summary": "Split execution inside the inference loop (draft/verify tokens, prefill vs. decode, KV-cache prefix trees, or on-device vs. cloud)—fast, but blind to anatomical task contracts."
+    },
+    {
+      "id": "multi_agent_harnesses",
+      "label": "Multi-Agent Workflow & Graph Harnesses",
+      "short_label": "Multi-Agent Harnesses",
+      "color": "#7c3aed",
+      "count_hint": 6,
+      "summary": "Decompose tasks into graphs, roles, or orchestrator-worker loops—yet almost every node still invokes a general-purpose LLM over slow second-to-minute turns."
+    },
+    {
+      "id": "regional_ecosystems",
+      "label": "Asian & European Ecosystem Orchestrators",
+      "short_label": "Asia & EU Ecosystems",
+      "color": "#b83280",
+      "count_hint": 5,
+      "summary": "Regional workflow builders, open-source agent runtimes, and evolutionary model-merging pipelines across China, Japan, and Europe."
+    }
+  ],
+  "efforts": [
+    {
+      "id": "arena_routellm",
+      "name": "Arena / LMSYS RouteLLM",
+      "organization": "LMSYS / UC Berkeley / Arena",
+      "region": "US",
+      "region_group": "US",
+      "url": "https://github.com/lm-sys/RouteLLM",
+      "family": "whole_model_routers",
+      "apportionment_unit": "Whole user prompt (binary strong-vs-weak model dispatch)",
+      "mechanism": "Trains matrix-factorization and classifier routers on millions of Arena human preference comparisons to decide whether a cheaper monolithic model can match a frontier model on a given prompt.",
+      "cost_floor_diagnosis": "Even when a prompt routes to the weaker model, the entire turn still executes on a monolithic general-purpose LLM—capping savings at the strong/weak SKU price ratio rather than approaching near-zero cost.",
+      "anatomical_nodes": [
+        "d2_episodic_deliberative_routing"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d2",
+        "timescale_band": "1s–30s",
+        "spatial_topology": "localized_encapsulated",
+        "plot_log_s": 0.9,
+        "plot_depth": 1.9
+      },
+      "missing_body_dimension": "Sub-task anatomical decomposition, fast local reflex execution, and seam-isolated specialized parts."
+    },
+    {
+      "id": "abacus_routellm",
+      "name": "Abacus AI ChatLLM / RouteLLM",
+      "organization": "Abacus.AI",
+      "region": "US",
+      "region_group": "US",
+      "url": "https://abacus.ai/",
+      "family": "whole_model_routers",
+      "apportionment_unit": "Whole chat turn across frontier commercial models",
+      "mechanism": "Bundles major frontier LLMs behind a single subscription and applies a learned prompt router (RouteLLM) to dispatch each user turn to one selected commercial model.",
+      "cost_floor_diagnosis": "Stalls on the exact commercial API floor of the underlying monolithic providers: routing whole turns between paid frontier models cannot compress per-task cost toward near-free.",
+      "anatomical_nodes": [
+        "d2_episodic_deliberative_routing",
+        "d3_stomatal_gated_exchange"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d2–d3",
+        "timescale_band": "2s–45s",
+        "spatial_topology": "localized_encapsulated",
+        "plot_log_s": 1.15,
+        "plot_depth": 2.05
+      },
+      "missing_body_dimension": "Time-and-space apportionment of sub-operations to tiny local specialists instead of full-turn cloud LLM calls."
+    },
+    {
+      "id": "perplexity_router",
+      "name": "Perplexity Orchestrator & Multi-Model Router",
+      "organization": "Perplexity AI",
+      "region": "US",
+      "region_group": "US",
+      "url": "https://docs.perplexity.ai/docs/getting-started/overview",
+      "family": "whole_model_routers",
+      "apportionment_unit": "Whole search-synthesis query (retrieval + monolithic synthesizer selection)",
+      "mechanism": "Pairs live web retrieval with a multi-model orchestrator and fallback router that dispatches queries across Sonar and third-party frontier models based on query complexity and reliability.",
+      "cost_floor_diagnosis": "Separates retrieval from synthesis, but still pays full cloud synthesis costs on monolithic models per query—losing margin whenever query volume scales without sub-second local parts.",
+      "anatomical_nodes": [
+        "d2_episodic_deliberative_routing",
+        "d3_stomatal_gated_exchange"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d2–d3",
+        "timescale_band": "1s–25s",
+        "spatial_topology": "localized_encapsulated",
+        "plot_log_s": 0.75,
+        "plot_depth": 2.15
+      },
+      "missing_body_dimension": "Anatomical division below the query level and closed-loop local state maintenance outside cloud synthesis."
+    },
+    {
+      "id": "openrouter",
+      "name": "OpenRouter",
+      "organization": "OpenRouter",
+      "region": "US",
+      "region_group": "US",
+      "url": "https://openrouter.ai/",
+      "family": "whole_model_routers",
+      "apportionment_unit": "Whole API completion request across provider endpoints",
+      "mechanism": "Provides a unified API marketplace and auto-router across hundreds of hosted models, routing whole requests by price, throughput, latency, or fallback availability.",
+      "cost_floor_diagnosis": "Optimizes provider arbitrage and uptime, not work decomposition: a bloated prompt still runs end-to-end on a single hosted model endpoint.",
+      "anatomical_nodes": [
+        "d2_episodic_deliberative_routing",
+        "d2_local_boundary_containment"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d2",
+        "timescale_band": "1s–30s",
+        "spatial_topology": "boundary_epithelial",
+        "plot_log_s": 0.6,
+        "plot_depth": 1.75
+      },
+      "missing_body_dimension": "Contract-level task slicing across specialized structures and local millisecond loops."
+    },
+    {
+      "id": "martian",
+      "name": "Martian Model Router",
+      "organization": "Martian",
+      "region": "US",
+      "region_group": "US",
+      "url": "https://withmartian.com/",
+      "family": "whole_model_routers",
+      "apportionment_unit": "Whole prompt mapped via model-capability prediction",
+      "mechanism": "Predicts how different LLMs will perform on an incoming prompt using learned capability representations and routes the request to the cheapest model predicted to meet the quality bar.",
+      "cost_floor_diagnosis": "Improves model selection accuracy, yet still dispatches intact prompts to monolithic LLMs—leaving the underlying per-token inference floor untouched.",
+      "anatomical_nodes": [
+        "d2_episodic_deliberative_routing"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d2",
+        "timescale_band": "1s–20s",
+        "spatial_topology": "localized_encapsulated",
+        "plot_log_s": 0.5,
+        "plot_depth": 2
+      },
+      "missing_body_dimension": "Multi-resolution anatomy below the prompt boundary and continuous physical/state drift recalibration."
+    },
+    {
+      "id": "not_diamond",
+      "name": "Not Diamond",
+      "organization": "Not Diamond",
+      "region": "US",
+      "region_group": "US",
+      "url": "https://www.notdiamond.ai/",
+      "family": "whole_model_routers",
+      "apportionment_unit": "Whole coding or chat turn trained on custom evaluation data",
+      "mechanism": "Trains custom meta-routers over a team's own evaluation datasets to route coding-agent and chat turns to the best-fitting model on a cost-latency-accuracy frontier.",
+      "cost_floor_diagnosis": "Tightly adapts routing to domain benchmarks, but each routed step still invokes a complete frontier or mid-tier LLM rather than fused micro-structures.",
+      "anatomical_nodes": [
+        "d2_episodic_deliberative_routing"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d2",
+        "timescale_band": "2s–60s",
+        "spatial_topology": "localized_encapsulated",
+        "plot_log_s": 1.3,
+        "plot_depth": 1.8
+      },
+      "missing_body_dimension": "Seam-isolated specialized parts and deterministic or sub-second local reflex layers."
+    },
+    {
+      "id": "unify",
+      "name": "Unify",
+      "organization": "Unify",
+      "region": "UK / EU",
+      "region_group": "Europe",
+      "url": "https://unify.ai/",
+      "family": "whole_model_routers",
+      "apportionment_unit": "Whole request routed across model-provider pairs",
+      "mechanism": "Benchmarks live provider latency, throughput, and quality to route API requests dynamically across model-endpoint pairs and feed evaluation loops back into continual updates.",
+      "cost_floor_diagnosis": "Balances live provider economics, but stays bounded by whole-model API pricing and cloud round-trip latency.",
+      "anatomical_nodes": [
+        "d2_episodic_deliberative_routing",
+        "d3_stomatal_gated_exchange"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d2–d3",
+        "timescale_band": "1s–25s",
+        "spatial_topology": "localized_encapsulated",
+        "plot_log_s": 0.85,
+        "plot_depth": 2.25
+      },
+      "missing_body_dimension": "Anatomical breakdown of work across timescales from milliseconds to minutes."
+    },
+    {
+      "id": "litellm",
+      "name": "LiteLLM Proxy & Router",
+      "organization": "BerriAI / Open-Source",
+      "region": "US / Global Open-Source",
+      "region_group": "Global",
+      "url": "https://github.com/BerriAI/litellm",
+      "family": "whole_model_routers",
+      "apportionment_unit": "Whole OpenAI-compatible API call (load-balanced / fallback)",
+      "mechanism": "Open-source proxy gateway normalizing 100+ LLM APIs with rule-based load balancing, latency-aware routing, budget caps, and provider fallbacks.",
+      "cost_floor_diagnosis": "Essential operational plumbing for cost caps and failover, but purely a transport switchboard over monolithic endpoints with zero anatomical work splitting.",
+      "anatomical_nodes": [
+        "d2_local_boundary_containment",
+        "d3_stomatal_gated_exchange"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d2–d3",
+        "timescale_band": "0.5s–20s",
+        "spatial_topology": "boundary_epithelial",
+        "plot_log_s": 0.35,
+        "plot_depth": 2.4
+      },
+      "missing_body_dimension": "Any internal body structure, specialized part routing, or local closed-loop execution."
+    },
+    {
+      "id": "portkey",
+      "name": "Portkey AI Gateway",
+      "organization": "Portkey",
+      "region": "India / US",
+      "region_group": "Global",
+      "url": "https://portkey.ai/",
+      "family": "whole_model_routers",
+      "apportionment_unit": "Whole gateway request with semantic cache, guardrails & fallbacks",
+      "mechanism": "Production AI gateway combining semantic caching, conditional routing rules, retries, guardrails, and observability across multi-provider LLM deployments.",
+      "cost_floor_diagnosis": "Semantic caching eliminates repeat queries, but every novel request still pays full monolithic cloud inference cost.",
+      "anatomical_nodes": [
+        "d2_local_boundary_containment",
+        "d3_stomatal_gated_exchange"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d2–d3",
+        "timescale_band": "0.2s–20s",
+        "spatial_topology": "boundary_epithelial",
+        "plot_log_s": 0.2,
+        "plot_depth": 2.55
+      },
+      "missing_body_dimension": "Composing novel tasks from smaller specialized structures rather than caching whole cloud responses."
+    },
+    {
+      "id": "cloudflare_ai_gateway",
+      "name": "Cloudflare AI Gateway",
+      "organization": "Cloudflare",
+      "region": "US / Global Edge",
+      "region_group": "US",
+      "url": "https://developers.cloudflare.com/ai-gateway/",
+      "family": "whole_model_routers",
+      "apportionment_unit": "Edge-proxied whole model request (caching, rate limits, fallbacks)",
+      "mechanism": "Sits at the global edge in front of model providers to cache identical calls, enforce rate limits, log telemetry, and execute deterministic fallback chains.",
+      "cost_floor_diagnosis": "Cuts network overhead and duplicate spend at the edge, yet treats every uncached inference as an opaque monolithic call.",
+      "anatomical_nodes": [
+        "d2_local_boundary_containment",
+        "d3_stomatal_gated_exchange"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d2–d3",
+        "timescale_band": "0.1s–15s",
+        "spatial_topology": "boundary_epithelial",
+        "plot_log_s": 0.05,
+        "plot_depth": 2.35
+      },
+      "missing_body_dimension": "Edge-native anatomical partitioning where fast local loops handle perception/filtering before cloud deliberation."
+    },
+    {
+      "id": "aws_bedrock_routing",
+      "name": "AWS Bedrock Intelligent Prompt Routing",
+      "organization": "Amazon Web Services",
+      "region": "US",
+      "region_group": "US",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-routing.html",
+      "family": "whole_model_routers",
+      "apportionment_unit": "Whole prompt routed within a single cloud model family",
+      "mechanism": "Predicts prompt difficulty inside AWS Bedrock and routes each request between a smaller and larger model within the same family (e.g., Haiku vs. Sonnet, Nova Lite vs. Pro) to reduce spend.",
+      "cost_floor_diagnosis": "Locked to same-family monolithic cloud tiers: cuts average bill on easy prompts, but cannot escape cloud token pricing or exploit non-LLM specialized structures.",
+      "anatomical_nodes": [
+        "d2_episodic_deliberative_routing"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d2",
+        "timescale_band": "1s–30s",
+        "spatial_topology": "localized_encapsulated",
+        "plot_log_s": 1,
+        "plot_depth": 1.7
+      },
+      "missing_body_dimension": "Cross-family, multi-scale, and local-device anatomical apportionment."
+    },
+    {
+      "id": "frugalgpt",
+      "name": "FrugalGPT",
+      "organization": "Stanford University",
+      "region": "US",
+      "region_group": "US",
+      "url": "https://arxiv.org/abs/2305.05176",
+      "family": "academic_cascades",
+      "apportionment_unit": "Sequential whole-query cascade across ranked LLMs",
+      "mechanism": "Combines prompt adaptation, LLM approximation, and an ordered LLM cascade with a learned scoring function that escalates to pricier models only when cheaper answers fail its reliability threshold.",
+      "cost_floor_diagnosis": "Pioneered cost-aware cascading, yet hard queries pay cumulative latency and cost across multiple full models—and every tier remains a monolithic LLM.",
+      "anatomical_nodes": [
+        "d2_episodic_deliberative_routing"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d2",
+        "timescale_band": "2s–60s",
+        "spatial_topology": "localized_encapsulated",
+        "plot_log_s": 1.45,
+        "plot_depth": 2.15
+      },
+      "missing_body_dimension": "Parallel specialized parts with clean boundary contracts instead of serial whole-answer retries."
+    },
+    {
+      "id": "hybridllm",
+      "name": "Hybrid LLM",
+      "organization": "ETH Zurich / Google Research",
+      "region": "Switzerland / EU & US",
+      "region_group": "Europe",
+      "url": "https://arxiv.org/abs/2404.14618",
+      "family": "academic_cascades",
+      "apportionment_unit": "Whole query split between one small local/cheap LLM and one large cloud LLM",
+      "mechanism": "Trains a router on predicted quality gap between a small model and a large model, dispatching easy queries to the small model while reserving the large model for hard queries.",
+      "cost_floor_diagnosis": "Reduces large-model calls significantly, but binary small-vs-large whole-query routing cannot split a single complex task into cheap local parts plus a tiny frontier step.",
+      "anatomical_nodes": [
+        "d2_episodic_deliberative_routing"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d2",
+        "timescale_band": "0.5s–20s",
+        "spatial_topology": "localized_encapsulated",
+        "plot_log_s": 0.45,
+        "plot_depth": 2.25
+      },
+      "missing_body_dimension": "Intra-task spatial and temporal apportionment across more than two monolithic sizes."
+    },
+    {
+      "id": "automix",
+      "name": "AutoMix",
+      "organization": "CMU / AllenAI / Google",
+      "region": "US",
+      "region_group": "US",
+      "url": "https://arxiv.org/abs/2310.12963",
+      "family": "academic_cascades",
+      "apportionment_unit": "Self-verified whole answer escalated via POMDP meta-verifier",
+      "mechanism": "Runs a smaller model first, uses few-shot self-verification to estimate answer reliability, and feeds that signal into a POMDP router deciding whether to escalate to a larger model.",
+      "cost_floor_diagnosis": "Adds principled uncertainty-aware escalation, but self-verification adds extra LLM calls and still operates strictly at the whole-answer boundary.",
+      "anatomical_nodes": [
+        "d2_episodic_deliberative_routing"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d2",
+        "timescale_band": "3s–60s",
+        "spatial_topology": "localized_encapsulated",
+        "plot_log_s": 1.55,
+        "plot_depth": 2.3
+      },
+      "missing_body_dimension": "Fast local fault-containment seams and physical/deterministic verification instead of LLM self-checking."
+    },
+    {
+      "id": "routerbench",
+      "name": "RouterBench",
+      "organization": "Martian / UC Berkeley",
+      "region": "US",
+      "region_group": "US",
+      "url": "https://arxiv.org/abs/2403.12031",
+      "family": "academic_cascades",
+      "apportionment_unit": "Offline evaluation benchmark for whole-prompt routers",
+      "mechanism": "Provides a standardized multi-LLM dataset of 405k+ inference outcomes to compare predictive routers and cascades on cost-vs-performance curves.",
+      "cost_floor_diagnosis": "Measures whole-prompt router efficiency rigorously, yet reinforces the assumption that the atomic unit of orchestration is a complete prompt sent to one monolithic LLM.",
+      "anatomical_nodes": [
+        "d2_episodic_deliberative_routing"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d2",
+        "timescale_band": "1s–30s",
+        "spatial_topology": "localized_encapsulated",
+        "plot_log_s": 1.1,
+        "plot_depth": 2.45
+      },
+      "missing_body_dimension": "Seam-level contract brackets (`CB-01`–`CB-05`) that compare fused multi-part bodies against monolithic SKUs."
+    },
+    {
+      "id": "together_moa",
+      "name": "Together Mixture-of-Agents (MoA)",
+      "organization": "Together AI",
+      "region": "US",
+      "region_group": "US",
+      "url": "https://arxiv.org/abs/2406.04692",
+      "family": "academic_cascades",
+      "apportionment_unit": "Layered ensemble of full LLM proposers + full LLM aggregator",
+      "mechanism": "Runs multiple open-source LLMs in parallel layers where each layer synthesizes and refines the full responses of the previous layer before a final aggregator writes the answer.",
+      "cost_floor_diagnosis": "Moves the cost floor in the opposite direction—multiplying total token generation and latency across many full-sized models to boost quality on benchmarks.",
+      "anatomical_nodes": [
+        "d2_episodic_deliberative_routing",
+        "d1_modular_vascular_exchange_architecture"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d1–d2",
+        "timescale_band": "10s–180s",
+        "spatial_topology": "branching_vascular",
+        "plot_log_s": 2,
+        "plot_depth": 1.55
+      },
+      "missing_body_dimension": "Specialized division of labor: running 5 whole brains on the same prompt is redundancy, not anatomy."
+    },
+    {
+      "id": "vllm_semantic_router",
+      "name": "vLLM Semantic Router",
+      "organization": "vLLM Project / Open-Source",
+      "region": "Global Open-Source",
+      "region_group": "Global",
+      "url": "https://vllm-sr.ai/",
+      "family": "academic_cascades",
+      "apportionment_unit": "Embedding-classified prompt routed across self-hosted vLLM pools",
+      "mechanism": "Open-source mixture-of-models router sitting in front of vLLM clusters that classifies semantic intent and routes prompts to specialized open-weights models or reasoning modes.",
+      "cost_floor_diagnosis": "Drives costs much lower than commercial APIs via self-hosted open weights, but still routes at the prompt level across general-purpose LLMs rather than sub-second anatomical parts.",
+      "anatomical_nodes": [
+        "d2_episodic_deliberative_routing",
+        "d2_local_boundary_containment"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d2",
+        "timescale_band": "0.3s–15s",
+        "spatial_topology": "localized_encapsulated",
+        "plot_log_s": 0.15,
+        "plot_depth": 2.1
+      },
+      "missing_body_dimension": "Closed-loop millisecond reflex loops and multi-scale non-LLM structures inside a unified body."
+    },
+    {
+      "id": "eagle_speculative",
+      "name": "EAGLE / Speculative Decoding",
+      "organization": "Tsinghua University / SafeAILab (with Medusa / Princeton lineage)",
+      "region": "China / US",
+      "region_group": "China",
+      "url": "https://github.com/SafeAILab/EAGLE",
+      "family": "token_inference_orchestration",
+      "apportionment_unit": "Individual token draft trees verified by target model",
+      "mechanism": "Uses a lightweight feature-level draft head to speculate multiple tokens ahead in milliseconds, letting the large target model verify them in a single parallel forward pass.",
+      "cost_floor_diagnosis": "Genuine sub-second speedups (2x–4x) at the token level, yet it accelerates a single monolithic brain without decomposing the task itself—the big model still verifies every token.",
+      "anatomical_nodes": [
+        "d5_photoreceptor_ribbon_primitive"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d5",
+        "timescale_band": "1ms–50ms",
+        "spatial_topology": "localized_encapsulated",
+        "plot_log_s": -2,
+        "plot_depth": 4.85
+      },
+      "missing_body_dimension": "Behavioral and anatomical contracts above the token primitive (`d1–d4`)."
+    },
+    {
+      "id": "nvidia_dynamo",
+      "name": "NVIDIA Dynamo (Disaggregated Prefill-Decode)",
+      "organization": "NVIDIA",
+      "region": "US",
+      "region_group": "US",
+      "url": "https://github.com/ai-dynamo/dynamo",
+      "family": "token_inference_orchestration",
+      "apportionment_unit": "Prefill vs. decode compute phases & KV-cache blocks across GPU clusters",
+      "mechanism": "Disaggregates compute-bound prompt prefill from memory-bandwidth-bound token decode across separate GPU pools with KV-cache-aware routing and dynamic planner scaling.",
+      "cost_floor_diagnosis": "Maximizes datacenter GPU utilization and cuts serving cost per token, but remains infrastructure scheduling for monolithic models—not anatomical work apportionment.",
+      "anatomical_nodes": [
+        "d5_photoreceptor_ribbon_primitive",
+        "d3_stomatal_gated_exchange"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d5",
+        "timescale_band": "0.5ms–100ms",
+        "spatial_topology": "distributed_field_like",
+        "plot_log_s": -2.4,
+        "plot_depth": 4.6
+      },
+      "missing_body_dimension": "Task-level anatomical specialization: serving a giant model faster is still serving a giant model."
+    },
+    {
+      "id": "sglang_radix",
+      "name": "SGLang / RadixAttention",
+      "organization": "LMSYS / UC Berkeley / Global Open-Source",
+      "region": "US / China / Global",
+      "region_group": "Global",
+      "url": "https://github.com/sgl-project/sglang",
+      "family": "token_inference_orchestration",
+      "apportionment_unit": "Shared KV-cache prefix trees & constrained decoding segments",
+      "mechanism": "Maintains a radix tree of reusable KV-cache prefixes across concurrent agent calls and routes requests to cache-warm workers, slashing redundant prefill work.",
+      "cost_floor_diagnosis": "Eliminates repeated prefix compute in multi-turn agents, yet operates strictly inside token-serving memory without changing which cognitive or physical structures do the work.",
+      "anatomical_nodes": [
+        "d5_photoreceptor_ribbon_primitive"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d5",
+        "timescale_band": "1ms–100ms",
+        "spatial_topology": "branching_vascular",
+        "plot_log_s": -1.7,
+        "plot_depth": 4.7
+      },
+      "missing_body_dimension": "Multi-organ coordination across perception, local reflex, and action seams."
+    },
+    {
+      "id": "apple_pcc",
+      "name": "Apple Private Cloud Compute (On-Device / Cloud Hybrid)",
+      "organization": "Apple",
+      "region": "US",
+      "region_group": "US",
+      "url": "https://security.apple.com/blog/private-cloud-compute/",
+      "family": "token_inference_orchestration",
+      "apportionment_unit": "Local silicon vs. stateless cloud-silicon request boundary",
+      "mechanism": "Executes routine requests on local Apple Silicon models at near-zero marginal cloud cost and escalates complex requests across an attested, stateless privacy boundary to Private Cloud Compute.",
+      "cost_floor_diagnosis": "Closest mainstream commercial step toward spatial cost tiering (edge vs. cloud), but still splits along a coarse two-tier boundary rather than a full multi-resolution body.",
+      "anatomical_nodes": [
+        "d2_local_boundary_containment",
+        "d2_episodic_deliberative_routing",
+        "d5_photoreceptor_ribbon_primitive"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d2 & d5",
+        "timescale_band": "50ms–10s",
+        "spatial_topology": "boundary_epithelial",
+        "plot_log_s": -0.65,
+        "plot_depth": 3.35
+      },
+      "missing_body_dimension": "Open, composable multi-organ contracts below the OS boundary and continuous closed-loop physical recalibration."
+    },
+    {
+      "id": "langgraph",
+      "name": "LangGraph",
+      "organization": "LangChain",
+      "region": "US",
+      "region_group": "US",
+      "url": "https://github.com/langchain-ai/langgraph",
+      "family": "multi_agent_harnesses",
+      "apportionment_unit": "Stateful workflow graph node (LLM call or tool step)",
+      "mechanism": "Models agent execution as a cyclic, checkpointed state graph where developers wire conditional edges between LLM nodes, tool calls, and human-in-the-loop interrupts.",
+      "cost_floor_diagnosis": "Gives developers explicit workflow structure, yet typical graphs still invoke monolithic cloud LLMs at almost every reasoning edge—often increasing total token spend per task.",
+      "anatomical_nodes": [
+        "d1_modular_vascular_exchange_architecture",
+        "d2_episodic_deliberative_routing"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d1–d2",
+        "timescale_band": "5s–600s",
+        "spatial_topology": "branching_vascular",
+        "plot_log_s": 2.15,
+        "plot_depth": 1.25
+      },
+      "missing_body_dimension": "Timescale-enforced local reflexes (`5–250ms`) and contract-verified small-part substitution."
+    },
+    {
+      "id": "crewai",
+      "name": "CrewAI",
+      "organization": "CrewAI",
+      "region": "US / Brazil",
+      "region_group": "US",
+      "url": "https://github.com/crewAIInc/crewAI",
+      "family": "multi_agent_harnesses",
+      "apportionment_unit": "Role-playing agent persona (Researcher, Writer, Reviewer)",
+      "mechanism": "Assigns tasks to teams of role-defined LLM agents collaborating sequentially or hierarchically via natural-language delegation and shared task flows.",
+      "cost_floor_diagnosis": "Job-title personas are sociological metaphors, not anatomy: passing prose back and forth between multiple monolithic LLMs inflates latency and token bills.",
+      "anatomical_nodes": [
+        "d1_modular_vascular_exchange_architecture",
+        "d2_episodic_deliberative_routing"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d1–d2",
+        "timescale_band": "15s–900s",
+        "spatial_topology": "branching_vascular",
+        "plot_log_s": 2.55,
+        "plot_depth": 1.1
+      },
+      "missing_body_dimension": "Physical/typed boundary contracts instead of verbose natural-language chat between cloned giant models."
+    },
+    {
+      "id": "autogen_ag2",
+      "name": "Microsoft AutoGen / AG2",
+      "organization": "Microsoft Research / AG2 Community",
+      "region": "US / Global Open-Source",
+      "region_group": "Global",
+      "url": "https://github.com/microsoft/autogen",
+      "family": "multi_agent_harnesses",
+      "apportionment_unit": "Conversational multi-agent turn & code-execution message",
+      "mechanism": "Coordinates asynchronous event-driven and conversational agent teams that exchange messages, run code in sandboxes, and hand off tasks via group-chat managers.",
+      "cost_floor_diagnosis": "Flexible for research and tool loops, but multi-turn agent chatter scales token volume quadratically with conversation depth unless tightly bounded.",
+      "anatomical_nodes": [
+        "d1_modular_vascular_exchange_architecture",
+        "d2_episodic_deliberative_routing"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d1–d2",
+        "timescale_band": "10s–900s",
+        "spatial_topology": "branching_vascular",
+        "plot_log_s": 2.4,
+        "plot_depth": 1.4
+      },
+      "missing_body_dimension": "Time-and-space managed apportionment that keeps routine state transitions off the expensive deliberation bus."
+    },
+    {
+      "id": "openai_agents_sdk",
+      "name": "OpenAI Agents SDK",
+      "organization": "OpenAI",
+      "region": "US",
+      "region_group": "US",
+      "url": "https://github.com/openai/openai-agents-python",
+      "family": "multi_agent_harnesses",
+      "apportionment_unit": "Agent handoff, tool call, and input/output guardrail",
+      "mechanism": "Lightweight Python/TS orchestration primitive built around agent loops, explicit agent-to-agent handoffs, parallel guardrails, and built-in tracing.",
+      "cost_floor_diagnosis": "Cleanly separates guardrails and handoffs, yet every agent loop remains anchored to cloud LLM turns billed per token.",
+      "anatomical_nodes": [
+        "d2_episodic_deliberative_routing",
+        "d2_local_boundary_containment"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d2",
+        "timescale_band": "3s–300s",
+        "spatial_topology": "localized_encapsulated",
+        "plot_log_s": 1.85,
+        "plot_depth": 1.75
+      },
+      "missing_body_dimension": "Sub-second local organ execution and cross-scale anatomical bracketing."
+    },
+    {
+      "id": "anthropic_claude_agents",
+      "name": "Anthropic Orchestrator-Worker & Claude Agent SDK",
+      "organization": "Anthropic",
+      "region": "US",
+      "region_group": "US",
+      "url": "https://www.anthropic.com/research/building-effective-agents",
+      "family": "multi_agent_harnesses",
+      "apportionment_unit": "Orchestrator plan delegated to parallel worker subagents",
+      "mechanism": "Advocates composable patterns—routing, parallelization, and orchestrator-workers—where a frontier model decomposes tasks and dispatches sub-tasks to smaller worker models and tools.",
+      "cost_floor_diagnosis": "Demonstrates real cost leverage by offloading worker sub-tasks to smaller models, yet still operates in slow second-to-minute language loops without physical/fast anatomical layers.",
+      "anatomical_nodes": [
+        "d1_modular_vascular_exchange_architecture",
+        "d2_episodic_deliberative_routing"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d1–d2",
+        "timescale_band": "5s–600s",
+        "spatial_topology": "branching_vascular",
+        "plot_log_s": 2.25,
+        "plot_depth": 1.65
+      },
+      "missing_body_dimension": "Formal anatomical coordinate grammar, sub-second local loops, and near-zero-cost non-LLM specialized structures."
+    },
+    {
+      "id": "google_adk",
+      "name": "Google Agent Development Kit (ADK)",
+      "organization": "Google",
+      "region": "US",
+      "region_group": "US",
+      "url": "https://github.com/google/adk-python",
+      "family": "multi_agent_harnesses",
+      "apportionment_unit": "Hierarchical sequential/parallel/loop agent tree + A2A handoff",
+      "mechanism": "Code-first framework composing deterministic workflow agents (Sequential, Parallel, Loop) with LLM-driven agents, tool ecosystems, and Agent-to-Agent (A2A) interoperability.",
+      "cost_floor_diagnosis": "Separating deterministic execution flow from LLM nodes cuts unnecessary routing tokens, but cognitive steps still run as cloud LLM invocations.",
+      "anatomical_nodes": [
+        "d1_modular_vascular_exchange_architecture",
+        "d2_episodic_deliberative_routing"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d1–d2",
+        "timescale_band": "3s–300s",
+        "spatial_topology": "branching_vascular",
+        "plot_log_s": 1.95,
+        "plot_depth": 1.35
+      },
+      "missing_body_dimension": "Anatomical contract isolation across fast perception, drift recalibration, and local reflex zones."
+    },
+    {
+      "id": "dify",
+      "name": "Dify",
+      "organization": "LangGenius",
+      "region": "China / Global Open-Source",
+      "region_group": "China",
+      "url": "https://github.com/langgenius/dify",
+      "family": "regional_ecosystems",
+      "apportionment_unit": "Visual DAG workflow node (RAG, classifier, code, LLM)",
+      "mechanism": "Leading open-source LLM workflow studio combining visual DAG orchestration, question-classifier routing nodes, RAG pipelines, and multi-provider model switching.",
+      "cost_floor_diagnosis": "Makes branching and lightweight classification easy, yet complex enterprise workflows still accumulate multi-second cloud LLM calls across DAG branches.",
+      "anatomical_nodes": [
+        "d1_modular_vascular_exchange_architecture",
+        "d2_episodic_deliberative_routing"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d1–d2",
+        "timescale_band": "3s–300s",
+        "spatial_topology": "branching_vascular",
+        "plot_log_s": 1.7,
+        "plot_depth": 1.15
+      },
+      "missing_body_dimension": "Continuous closed-loop physical/temporal management and sub-second specialized organs."
+    },
+    {
+      "id": "bytedance_coze",
+      "name": "ByteDance Coze",
+      "organization": "ByteDance",
+      "region": "China / Global",
+      "region_group": "China",
+      "url": "https://www.coze.com/",
+      "family": "regional_ecosystems",
+      "apportionment_unit": "Plugin-wired bot workflow & multi-agent card",
+      "mechanism": "High-scale visual orchestration platform pairing multi-agent mode, structured workflows, memory stores, and a massive plugin marketplace across Doubao and third-party models.",
+      "cost_floor_diagnosis": "Drives low unit cost in China via aggressive Doubao pricing and workflow branching, but still relies on centralized cloud LLM turns rather than anatomical local-first bodies.",
+      "anatomical_nodes": [
+        "d1_modular_vascular_exchange_architecture",
+        "d2_episodic_deliberative_routing"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d1–d2",
+        "timescale_band": "2s–180s",
+        "spatial_topology": "branching_vascular",
+        "plot_log_s": 1.6,
+        "plot_depth": 1.45
+      },
+      "missing_body_dimension": "Local millisecond loops, explicit seam-fault quarantine, and organ-by-organ contract bracketing."
+    },
+    {
+      "id": "alibaba_qwen_agent",
+      "name": "Alibaba Qwen-Agent",
+      "organization": "Alibaba Cloud / Qwen Team",
+      "region": "China",
+      "region_group": "China",
+      "url": "https://github.com/QwenLM/Qwen-Agent",
+      "family": "regional_ecosystems",
+      "apportionment_unit": "Tool-calling agent loop (code interpreter, RAG, browser)",
+      "mechanism": "Open-source agent framework tightly co-designed with Qwen open-weights models for function calling, long-context parallel RAG, code execution, and multi-agent routing.",
+      "cost_floor_diagnosis": "Tightly couples open-weights efficiency with tool offloading, lowering cloud bills, yet remains a single-scale deliberative loop over a general-purpose LLM.",
+      "anatomical_nodes": [
+        "d2_episodic_deliberative_routing",
+        "d1_modular_vascular_exchange_architecture"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d1–d2",
+        "timescale_band": "2s–240s",
+        "spatial_topology": "localized_encapsulated",
+        "plot_log_s": 1.75,
+        "plot_depth": 1.6
+      },
+      "missing_body_dimension": "Multi-scale anatomical hierarchy spanning fast local reflexes to slow deliberation."
+    },
+    {
+      "id": "sakana_evo_merge",
+      "name": "Sakana AI Evolutionary Model Merging",
+      "organization": "Sakana AI",
+      "region": "Japan",
+      "region_group": "Japan",
+      "url": "https://sakana.ai/evolutionary-model-merge/",
+      "family": "regional_ecosystems",
+      "apportionment_unit": "Offline weight-space & data-flow layer composition",
+      "mechanism": "Uses evolutionary search to fuse open-source specialist models in parameter space and data-flow space into compact cross-domain models without full pretraining.",
+      "cost_floor_diagnosis": "Directly attacks the monolithic cost floor by fusing smaller specialists offline—closest in spirit to plastic structural remodeling—yet produces a single static merged checkpoint rather than a runtime time-and-space managed body.",
+      "anatomical_nodes": [
+        "d2_acentric_plastic_tube_remodeling"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d2",
+        "timescale_band": "1hr–1day (offline evolution)",
+        "spatial_topology": "plastic_variable",
+        "plot_log_s": 4.1,
+        "plot_depth": 2.6
+      },
+      "missing_body_dimension": "Live runtime multi-timescale apportionment across separate specialized organs with real-time boundary contracts."
+    },
+    {
+      "id": "mistral_agents",
+      "name": "Mistral Agents API & Le Chat Orchestration",
+      "organization": "Mistral AI",
+      "region": "France / EU",
+      "region_group": "Europe",
+      "url": "https://docs.mistral.ai/studio/agents/agents-api",
+      "family": "regional_ecosystems",
+      "apportionment_unit": "Managed stateful agent with built-in connectors & handoffs",
+      "mechanism": "European frontier orchestration API combining stateful conversations, built-in code/web/document connectors, and agent-to-agent handoffs across Mistral's small-to-large model lineup.",
+      "cost_floor_diagnosis": "Pairs efficient European open-and-hosted models with tool handoffs, yet still bills and executes at the whole-turn language-model layer.",
+      "anatomical_nodes": [
+        "d2_episodic_deliberative_routing",
+        "d2_local_boundary_containment"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d2",
+        "timescale_band": "2s–180s",
+        "spatial_topology": "localized_encapsulated",
+        "plot_log_s": 1.5,
+        "plot_depth": 1.9
+      },
+      "missing_body_dimension": "Sub-second local organ execution and anatomical apportionment below the turn level."
+    }
+  ]
+}

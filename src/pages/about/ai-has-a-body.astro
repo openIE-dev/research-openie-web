@@ -68,6 +68,29 @@ import Layout from '../../layouts/Layout.astro';
       </figure>
     </section>
 
+    <section class="space-y-4 pt-4">
+      <h2 class="text-2xl font-bold text-brand-white">Global deep dive: why 32 AI orchestrators still miss the body</h2>
+      <p>
+        We also mapped <strong class="text-brand-white">32 live AI orchestration efforts worldwide</strong> &mdash; spanning the US, Europe, China, Japan, and global open-source (Arena/RouteLLM, Abacus AI, Perplexity, OpenRouter, Martian, Not Diamond, Unify, FrugalGPT, vLLM Semantic Router, EAGLE, NVIDIA Dynamo, SGLang, Apple Private Cloud Compute, LangGraph, CrewAI, AutoGen/AG2, OpenAI/Anthropic/Google agent SDKs, Dify, ByteDance Coze, Alibaba Qwen-Agent, Sakana AI, and Mistral Agents).
+      </p>
+      <p>
+        The pattern is unmistakable: <strong class="text-brand-white">25 of 32 pile onto slow deliberative routing</strong>, four speed up single-model token serving, one merges weights offline, and <strong class="text-brand-white">15 of 21 body parts have zero orchestration coverage</strong>. Routing whole tasks between giant cloud models cannot reach near-zero cost; a time-and-space-managed body apportions each slice of work to the smallest fast specialist that fits its contract.
+      </p>
+      <figure class="pt-2">
+        <a href="/ai-constellation/#orchestration-map">
+          <img
+            src="/figures/ai-has-a-body/fig6-global-orchestration-anatomy.svg"
+            alt="Figure 6: Global AI Orchestration Anatomy Map — 32 verified global efforts projected onto body coordinates"
+            class="w-full rounded-xl border border-brand-border/60"
+            loading="lazy"
+          />
+        </a>
+        <figcaption class="text-xs text-brand-muted pt-2">
+          Figure 6: All 32 live-verified global AI orchestration efforts mapped onto body coordinates. <a class="text-brand-cyan underline" href="/ai-constellation/#orchestration-map">Open the interactive Global Orchestration Map &rarr;</a> &middot; <a class="text-brand-cyan underline" href="/data/ai-has-a-body/global-orchestration-deep-dive.md">Read the full deep-dive report &rarr;</a>
+        </figcaption>
+      </figure>
+    </section>
+
     <section class="space-y-3 pt-4">
       <h2 class="text-2xl font-bold text-brand-white">Where to go next</h2>
       <ul class="list-disc pl-6 space-y-2">
@@ -84,6 +107,8 @@ import Layout from '../../layouts/Layout.astro';
         <li><a class="text-brand-cyan underline" href="/data/ai-has-a-body/anatomical-tree.json">Body map data (JSON)</a></li>
         <li><a class="text-brand-cyan underline" href="/data/ai-has-a-body/phase2-contract-brackets.json">Part-by-part brackets and missing-parts data (JSON)</a></li>
         <li><a class="text-brand-cyan underline" href="/data/ai-has-a-body/leaderboard-anatomy-map.json">23 live AI leaderboards mapped to the body (JSON)</a></li>
+        <li><a class="text-brand-cyan underline" href="/data/ai-has-a-body/global-orchestration-map.json">32 global AI orchestration efforts mapped to the body (JSON)</a></li>
+        <li><a class="text-brand-cyan underline" href="/data/ai-has-a-body/global-orchestration-deep-dive.md">Global AI orchestration deep-dive report (Markdown)</a></li>
       </ul>
     </section>
   </article>
