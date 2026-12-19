@@ -4,13 +4,28 @@
   "title": "Global AI Orchestration & Routing Anatomy Map",
   "subtitle": "Mapping 32 verified global AI orchestration, routing, cascading, inference-splitting, and multi-agent harness efforts onto the multi-resolution prototypical body",
   "thesis_framing": {
-    "core_finding": "Across 32 verified orchestration efforts spanning the US, Europe, China, Japan, and global open-source, 25 of 32 (78%) pile onto slow deliberative routing (d2_episodic_deliberative_routing), 4 sit isolated at sub-second token/KV-cache serving (d5), 1 operates offline in weight-space merging, and 15 of 21 derived anatomical nodes (71%) have zero orchestration coverage.",
-    "abacus_perplexity_arena_lesson": "Arena, Abacus AI, and Perplexity all pursued the same strategic play: harvest quality-versus-cost heuristics to build the smartest router across models. Abacus and Perplexity lost steps for a structural reason—routing whole prompts or turns across monolithic cloud models still hits a high commercial API cost floor and never approaches near-zero cost.",
-    "winning_harness": "The winning harness is not a smarter whole-model router. It is a time-and-space-managed anatomical system that apportions each slice of work across specialized structures at the exact timescale, spatial scale, and boundary contract needed—returning the outcome at near-zero cost instead of throwing monolithic work at giant brains at random.",
+    "core_finding": "Across 32 publicly documented orchestration efforts spanning the US, Europe, China, Japan, and global open-source (verified 2026-12-19), 25 of 32 (78%) operate at slow deliberative routing (d2_episodic_deliberative_routing), 4 operate at sub-second token/KV-cache serving or coarse device-cloud tiering (d5), 1 operates offline in weight-space merging, and 15 of 21 derived anatomical nodes (71%) have zero orchestration coverage.",
+    "structural_floor_of_whole_model_routing": "Whole-model routers and multi-agent workflow graphs optimize which generative model receives each prompt or turn. Structurally, however, routing whole turns across monolithic cloud models remains bounded by the per-token inference and energy floor of repeatedly reconstructing answers on every run—it cannot drive marginal tokens or marginal energy toward zero.",
+    "winning_harness": "The proposed alternative is a time-and-space-managed anatomical orchestrator built on Zero-Token Architecture (ZTA) and Energy-First Architecture (EFA): apportioning each slice of work to the smallest specialized structure or verified zero-token compiled artifact that satisfies its boundary contract, and measuring success in verified completions per joule (N_ok / E_total).",
     "missing_paradigm": {
-      "id": "anatomical_time_space_apportionment",
-      "label": "Time-and-Space Anatomical Apportionment (The Missing Paradigm — AI Has A Body)",
-      "description": "Decomposes work across the full multi-resolution body: millisecond local reflex loops and boundary containment (d3–d4, 5–250 ms), seam-isolated specialized organs governed by typed boundary contracts (R1–R10), closed-loop drift recalibration, and sparse deliberative escalation only when needed—enabling fused small-part bodies to outperform monolithic trillion-parameter SKUs at near-zero marginal cost."
+      "id": "zta_efa_anatomical_orchestrator",
+      "label": "Proposed 6th Paradigm: The ZTA → EFA Anatomical Orchestrator",
+      "briefing_title": "From ZTA to EFA: An Information-Theoretic Approach to Intelligent Automation",
+      "briefing_author": "David Charlot",
+      "briefing_date": "2026-12",
+      "briefing_url": "https://joulesperbit.ai/briefings/from-zta-to-efa/",
+      "description": "Unifies AI Has A Body (multi-resolution anatomical seam contracts R1–R10 across d0–d5 and μs–weeks), Kelsey Hightower's Zero-Token Architecture (ZTA — stop invoking generative models for predictable work by compiling verified procedures into ordinary executable code), and Charlot Lab's Energy-First Architecture (EFA — make verified completions per joule N_ok / E_total the unit of account across discovery, compilation, serving, idle draw, verification, and fallback).",
+      "unit_of_account": "Verified completions per joule: N_ok / E_total across a declared system boundary (distinguishing discovery, compilation, serving, idle energy, verification, fallback, and maintenance).",
+      "information_lens": "Conditional mutual information I(H; Y | D): spend model inference only on unresolved uncertainty that changes the delivered outcome; abstain or escalate when uncertainty cannot be resolved.",
+      "breakeven_rule": "Fixed setup amortizes as 1/N. If reusable setup adds ΔS joules and saves Δe joules per accepted repeat, break-even occurs at ΔS / Δe repeats.",
+      "five_step_loop": [
+        "1. Define the accepted result & anatomical seam contract (R1–R10: input domain, output contract, correctness check, deadline, error cost; establish a conventional baseline first).",
+        "2. Choose discovery by the information still missing — reuse existing procedures first, and invoke a generative model only where I(H; Y | D) resolves uncertainty that changes the outcome.",
+        "3. Verify on independent inputs and promote to a versioned zero-token artifact (ordinary code, explicit constraints, or typed workflows with provenance and scope limits).",
+        "4. Execute settled paths at 0 tokens with bounded guards — keep open semantic steps explicit, roll back or invalidate on drift, and keep anomalous records visible in coverage and energy accounting.",
+        "5. Place each verified structure at the lowest-energy feasible physical boundary (edge/local, workstation, or datacenter) over real demand profiles including idle draw, transfer, storage, and fallback."
+      ],
+      "falsifiable_null": "Across a stated task mix and energy boundary, if requests are rare, novelty is high, or maintaining the compiled path costs more than it saves, direct inference or a simpler no-model system can deliver higher verified work per joule."
     }
   },
   "summary_stats": {
@@ -124,7 +139,9 @@
         "plot_log_s": 0.9,
         "plot_depth": 1.9
       },
-      "missing_body_dimension": "Sub-task anatomical decomposition, fast local reflex execution, and seam-isolated specialized parts."
+      "missing_body_dimension": "Sub-task anatomical decomposition, fast local reflex execution, and seam-isolated specialized parts.",
+      "verified_date": "2026-12-19",
+      "reference_date": "2024-06 (RouteLLM paper, LMSYS); docs verified 2026-12-19"
     },
     {
       "id": "abacus_routellm",
@@ -136,7 +153,7 @@
       "family": "whole_model_routers",
       "apportionment_unit": "Whole chat turn across frontier commercial models",
       "mechanism": "Bundles major frontier LLMs behind a single subscription and applies a learned prompt router (RouteLLM) to dispatch each user turn to one selected commercial model.",
-      "cost_floor_diagnosis": "Stalls on the exact commercial API floor of the underlying monolithic providers: routing whole turns between paid frontier models cannot compress per-task cost toward near-free.",
+      "cost_floor_diagnosis": "Whole-turn routing across hosted frontier models remains structurally bounded by the underlying per-token inference floor of those models rather than eliminating repeated token generation.",
       "anatomical_nodes": [
         "d2_episodic_deliberative_routing",
         "d3_stomatal_gated_exchange"
@@ -148,7 +165,9 @@
         "plot_log_s": 1.15,
         "plot_depth": 2.05
       },
-      "missing_body_dimension": "Time-and-space apportionment of sub-operations to tiny local specialists instead of full-turn cloud LLM calls."
+      "missing_body_dimension": "Time-and-space apportionment of sub-operations to tiny local specialists instead of full-turn cloud LLM calls.",
+      "verified_date": "2026-12-19",
+      "reference_date": "2024 – 2026 (ChatLLM / RouteLLM docs); docs verified 2026-12-19"
     },
     {
       "id": "perplexity_router",
@@ -160,7 +179,7 @@
       "family": "whole_model_routers",
       "apportionment_unit": "Whole search-synthesis query (retrieval + monolithic synthesizer selection)",
       "mechanism": "Pairs live web retrieval with a multi-model orchestrator and fallback router that dispatches queries across Sonar and third-party frontier models based on query complexity and reliability.",
-      "cost_floor_diagnosis": "Separates retrieval from synthesis, but still pays full cloud synthesis costs on monolithic models per query—losing margin whenever query volume scales without sub-second local parts.",
+      "cost_floor_diagnosis": "Separates retrieval from synthesis, while each uncached synthesis turn still executes as a hosted model inference call rather than compiling repeatable paths into local zero-token structures.",
       "anatomical_nodes": [
         "d2_episodic_deliberative_routing",
         "d3_stomatal_gated_exchange"
@@ -172,7 +191,9 @@
         "plot_log_s": 0.75,
         "plot_depth": 2.15
       },
-      "missing_body_dimension": "Anatomical division below the query level and closed-loop local state maintenance outside cloud synthesis."
+      "missing_body_dimension": "Anatomical division below the query level and closed-loop local state maintenance outside cloud synthesis.",
+      "verified_date": "2026-12-19",
+      "reference_date": "2023 – 2026 (Perplexity docs); docs verified 2026-12-19"
     },
     {
       "id": "openrouter",
@@ -196,7 +217,9 @@
         "plot_log_s": 0.6,
         "plot_depth": 1.75
       },
-      "missing_body_dimension": "Contract-level task slicing across specialized structures and local millisecond loops."
+      "missing_body_dimension": "Contract-level task slicing across specialized structures and local millisecond loops.",
+      "verified_date": "2026-12-19",
+      "reference_date": "2023 – 2026 (OpenRouter docs); docs verified 2026-12-19"
     },
     {
       "id": "martian",
@@ -219,7 +242,9 @@
         "plot_log_s": 0.5,
         "plot_depth": 2
       },
-      "missing_body_dimension": "Multi-resolution anatomy below the prompt boundary and continuous physical/state drift recalibration."
+      "missing_body_dimension": "Multi-resolution anatomy below the prompt boundary and continuous physical/state drift recalibration.",
+      "verified_date": "2026-12-19",
+      "reference_date": "2023 – 2026 (Martian Router docs); docs verified 2026-12-19"
     },
     {
       "id": "not_diamond",
@@ -242,7 +267,9 @@
         "plot_log_s": 1.3,
         "plot_depth": 1.8
       },
-      "missing_body_dimension": "Seam-isolated specialized parts and deterministic or sub-second local reflex layers."
+      "missing_body_dimension": "Seam-isolated specialized parts and deterministic or sub-second local reflex layers.",
+      "verified_date": "2026-12-19",
+      "reference_date": "2024 – 2026 (Not Diamond docs); docs verified 2026-12-19"
     },
     {
       "id": "unify",
@@ -266,7 +293,9 @@
         "plot_log_s": 0.85,
         "plot_depth": 2.25
       },
-      "missing_body_dimension": "Anatomical breakdown of work across timescales from milliseconds to minutes."
+      "missing_body_dimension": "Anatomical breakdown of work across timescales from milliseconds to minutes.",
+      "verified_date": "2026-12-19",
+      "reference_date": "2024 – 2026 (Unify docs); docs verified 2026-12-19"
     },
     {
       "id": "litellm",
@@ -290,7 +319,9 @@
         "plot_log_s": 0.35,
         "plot_depth": 2.4
       },
-      "missing_body_dimension": "Any internal body structure, specialized part routing, or local closed-loop execution."
+      "missing_body_dimension": "Any internal body structure, specialized part routing, or local closed-loop execution.",
+      "verified_date": "2026-12-19",
+      "reference_date": "2023 – 2026 (LiteLLM open-source repo); docs verified 2026-12-19"
     },
     {
       "id": "portkey",
@@ -314,7 +345,9 @@
         "plot_log_s": 0.2,
         "plot_depth": 2.55
       },
-      "missing_body_dimension": "Composing novel tasks from smaller specialized structures rather than caching whole cloud responses."
+      "missing_body_dimension": "Composing novel tasks from smaller specialized structures rather than caching whole cloud responses.",
+      "verified_date": "2026-12-19",
+      "reference_date": "2023 – 2026 (Portkey AI Gateway docs); docs verified 2026-12-19"
     },
     {
       "id": "cloudflare_ai_gateway",
@@ -338,7 +371,9 @@
         "plot_log_s": 0.05,
         "plot_depth": 2.35
       },
-      "missing_body_dimension": "Edge-native anatomical partitioning where fast local loops handle perception/filtering before cloud deliberation."
+      "missing_body_dimension": "Edge-native anatomical partitioning where fast local loops handle perception/filtering before cloud deliberation.",
+      "verified_date": "2026-12-19",
+      "reference_date": "2023-09 – 2026 (Cloudflare AI Gateway docs); docs verified 2026-12-19"
     },
     {
       "id": "aws_bedrock_routing",
@@ -361,7 +396,9 @@
         "plot_log_s": 1,
         "plot_depth": 1.7
       },
-      "missing_body_dimension": "Cross-family, multi-scale, and local-device anatomical apportionment."
+      "missing_body_dimension": "Cross-family, multi-scale, and local-device anatomical apportionment.",
+      "verified_date": "2026-12-19",
+      "reference_date": "2024-12 – 2026 (AWS Bedrock Prompt Routing docs); docs verified 2026-12-19"
     },
     {
       "id": "frugalgpt",
@@ -384,7 +421,9 @@
         "plot_log_s": 1.45,
         "plot_depth": 2.15
       },
-      "missing_body_dimension": "Parallel specialized parts with clean boundary contracts instead of serial whole-answer retries."
+      "missing_body_dimension": "Parallel specialized parts with clean boundary contracts instead of serial whole-answer retries.",
+      "verified_date": "2026-12-19",
+      "reference_date": "2023-05 (Chen et al., Stanford, arXiv:2305.05176); docs verified 2026-12-19"
     },
     {
       "id": "hybridllm",
@@ -407,7 +446,9 @@
         "plot_log_s": 0.45,
         "plot_depth": 2.25
       },
-      "missing_body_dimension": "Intra-task spatial and temporal apportionment across more than two monolithic sizes."
+      "missing_body_dimension": "Intra-task spatial and temporal apportionment across more than two monolithic sizes.",
+      "verified_date": "2026-12-19",
+      "reference_date": "2024-04 (Ding et al., ICLR 2024); docs verified 2026-12-19"
     },
     {
       "id": "automix",
@@ -430,7 +471,9 @@
         "plot_log_s": 1.55,
         "plot_depth": 2.3
       },
-      "missing_body_dimension": "Fast local fault-containment seams and physical/deterministic verification instead of LLM self-checking."
+      "missing_body_dimension": "Fast local fault-containment seams and physical/deterministic verification instead of LLM self-checking.",
+      "verified_date": "2026-12-19",
+      "reference_date": "2023-10 (Aggarwal et al., NeurIPS 2024); docs verified 2026-12-19"
     },
     {
       "id": "routerbench",
@@ -453,7 +496,9 @@
         "plot_log_s": 1.1,
         "plot_depth": 2.45
       },
-      "missing_body_dimension": "Seam-level contract brackets (`CB-01`–`CB-05`) that compare fused multi-part bodies against monolithic SKUs."
+      "missing_body_dimension": "Seam-level contract brackets (`CB-01`–`CB-05`) that compare fused multi-part bodies against monolithic SKUs.",
+      "verified_date": "2026-12-19",
+      "reference_date": "2024-03 (Hu et al., arXiv:2403.12031); docs verified 2026-12-19"
     },
     {
       "id": "together_moa",
@@ -477,7 +522,9 @@
         "plot_log_s": 2,
         "plot_depth": 1.55
       },
-      "missing_body_dimension": "Specialized division of labor: running 5 whole brains on the same prompt is redundancy, not anatomy."
+      "missing_body_dimension": "Specialized division of labor: running 5 whole brains on the same prompt is redundancy, not anatomy.",
+      "verified_date": "2026-12-19",
+      "reference_date": "2024-06 (Wang et al., arXiv:2406.04692); docs verified 2026-12-19"
     },
     {
       "id": "vllm_semantic_router",
@@ -501,7 +548,9 @@
         "plot_log_s": 0.15,
         "plot_depth": 2.1
       },
-      "missing_body_dimension": "Closed-loop millisecond reflex loops and multi-scale non-LLM structures inside a unified body."
+      "missing_body_dimension": "Closed-loop millisecond reflex loops and multi-scale non-LLM structures inside a unified body.",
+      "verified_date": "2026-12-19",
+      "reference_date": "2025 – 2026 (vLLM Semantic Router project); docs verified 2026-12-19"
     },
     {
       "id": "eagle_speculative",
@@ -524,7 +573,9 @@
         "plot_log_s": -2,
         "plot_depth": 4.85
       },
-      "missing_body_dimension": "Behavioral and anatomical contracts above the token primitive (`d1–d4`)."
+      "missing_body_dimension": "Behavioral and anatomical contracts above the token primitive (`d1–d4`).",
+      "verified_date": "2026-12-19",
+      "reference_date": "2024-01 (Li et al., ICML 2024) – 2026 (EAGLE-2/3); docs verified 2026-12-19"
     },
     {
       "id": "nvidia_dynamo",
@@ -548,7 +599,9 @@
         "plot_log_s": -2.4,
         "plot_depth": 4.6
       },
-      "missing_body_dimension": "Task-level anatomical specialization: serving a giant model faster is still serving a giant model."
+      "missing_body_dimension": "Task-level anatomical specialization: serving a giant model faster is still serving a giant model.",
+      "verified_date": "2026-12-19",
+      "reference_date": "2025-03 (NVIDIA Dynamo release) – 2026; docs verified 2026-12-19"
     },
     {
       "id": "sglang_radix",
@@ -571,7 +624,9 @@
         "plot_log_s": -1.7,
         "plot_depth": 4.7
       },
-      "missing_body_dimension": "Multi-organ coordination across perception, local reflex, and action seams."
+      "missing_body_dimension": "Multi-organ coordination across perception, local reflex, and action seams.",
+      "verified_date": "2026-12-19",
+      "reference_date": "2023-12 (Zheng et al., NeurIPS 2024) – 2026; docs verified 2026-12-19"
     },
     {
       "id": "apple_pcc",
@@ -596,7 +651,9 @@
         "plot_log_s": -0.65,
         "plot_depth": 3.35
       },
-      "missing_body_dimension": "Open, composable multi-organ contracts below the OS boundary and continuous closed-loop physical recalibration."
+      "missing_body_dimension": "Open, composable multi-organ contracts below the OS boundary and continuous closed-loop physical recalibration.",
+      "verified_date": "2026-12-19",
+      "reference_date": "2024-06 (Apple Private Cloud Compute announcement) – 2026; docs verified 2026-12-19"
     },
     {
       "id": "langgraph",
@@ -620,7 +677,9 @@
         "plot_log_s": 2.15,
         "plot_depth": 1.25
       },
-      "missing_body_dimension": "Timescale-enforced local reflexes (`5–250ms`) and contract-verified small-part substitution."
+      "missing_body_dimension": "Timescale-enforced local reflexes (`5–250ms`) and contract-verified small-part substitution.",
+      "verified_date": "2026-12-19",
+      "reference_date": "2024-01 – 2026 (LangGraph docs); docs verified 2026-12-19"
     },
     {
       "id": "crewai",
@@ -644,7 +703,9 @@
         "plot_log_s": 2.55,
         "plot_depth": 1.1
       },
-      "missing_body_dimension": "Physical/typed boundary contracts instead of verbose natural-language chat between cloned giant models."
+      "missing_body_dimension": "Physical/typed boundary contracts instead of verbose natural-language chat between cloned giant models.",
+      "verified_date": "2026-12-19",
+      "reference_date": "2023-11 – 2026 (CrewAI docs); docs verified 2026-12-19"
     },
     {
       "id": "autogen_ag2",
@@ -668,7 +729,9 @@
         "plot_log_s": 2.4,
         "plot_depth": 1.4
       },
-      "missing_body_dimension": "Time-and-space managed apportionment that keeps routine state transitions off the expensive deliberation bus."
+      "missing_body_dimension": "Time-and-space managed apportionment that keeps routine state transitions off the expensive deliberation bus.",
+      "verified_date": "2026-12-19",
+      "reference_date": "2023-08 (Wu et al., AutoGen) – 2026 (AG2); docs verified 2026-12-19"
     },
     {
       "id": "openai_agents_sdk",
@@ -692,7 +755,9 @@
         "plot_log_s": 1.85,
         "plot_depth": 1.75
       },
-      "missing_body_dimension": "Sub-second local organ execution and cross-scale anatomical bracketing."
+      "missing_body_dimension": "Sub-second local organ execution and cross-scale anatomical bracketing.",
+      "verified_date": "2026-12-19",
+      "reference_date": "2025-03 – 2026 (OpenAI Agents SDK docs); docs verified 2026-12-19"
     },
     {
       "id": "anthropic_claude_agents",
@@ -716,7 +781,9 @@
         "plot_log_s": 2.25,
         "plot_depth": 1.65
       },
-      "missing_body_dimension": "Formal anatomical coordinate grammar, sub-second local loops, and near-zero-cost non-LLM specialized structures."
+      "missing_body_dimension": "Formal anatomical coordinate grammar, sub-second local loops, and near-zero-cost non-LLM specialized structures.",
+      "verified_date": "2026-12-19",
+      "reference_date": "2024-12 (Building Effective Agents) – 2026 (Claude Agent SDK); docs verified 2026-12-19"
     },
     {
       "id": "google_adk",
@@ -740,7 +807,9 @@
         "plot_log_s": 1.95,
         "plot_depth": 1.35
       },
-      "missing_body_dimension": "Anatomical contract isolation across fast perception, drift recalibration, and local reflex zones."
+      "missing_body_dimension": "Anatomical contract isolation across fast perception, drift recalibration, and local reflex zones.",
+      "verified_date": "2026-12-19",
+      "reference_date": "2025-04 – 2026 (Google ADK docs); docs verified 2026-12-19"
     },
     {
       "id": "dify",
@@ -764,7 +833,9 @@
         "plot_log_s": 1.7,
         "plot_depth": 1.15
       },
-      "missing_body_dimension": "Continuous closed-loop physical/temporal management and sub-second specialized organs."
+      "missing_body_dimension": "Continuous closed-loop physical/temporal management and sub-second specialized organs.",
+      "verified_date": "2026-12-19",
+      "reference_date": "2023 – 2026 (Dify open-source docs); docs verified 2026-12-19"
     },
     {
       "id": "bytedance_coze",
@@ -776,7 +847,7 @@
       "family": "regional_ecosystems",
       "apportionment_unit": "Plugin-wired bot workflow & multi-agent card",
       "mechanism": "High-scale visual orchestration platform pairing multi-agent mode, structured workflows, memory stores, and a massive plugin marketplace across Doubao and third-party models.",
-      "cost_floor_diagnosis": "Drives low unit cost in China via aggressive Doubao pricing and workflow branching, but still relies on centralized cloud LLM turns rather than anatomical local-first bodies.",
+      "cost_floor_diagnosis": "Combines hosted model tiers with workflow branching to reduce per-turn API spend, while uncached cognitive steps still execute as centralized cloud LLM turns rather than local anatomical structures.",
       "anatomical_nodes": [
         "d1_modular_vascular_exchange_architecture",
         "d2_episodic_deliberative_routing"
@@ -788,7 +859,9 @@
         "plot_log_s": 1.6,
         "plot_depth": 1.45
       },
-      "missing_body_dimension": "Local millisecond loops, explicit seam-fault quarantine, and organ-by-organ contract bracketing."
+      "missing_body_dimension": "Local millisecond loops, explicit seam-fault quarantine, and organ-by-organ contract bracketing.",
+      "verified_date": "2026-12-19",
+      "reference_date": "2024 – 2026 (Coze docs); docs verified 2026-12-19"
     },
     {
       "id": "alibaba_qwen_agent",
@@ -812,7 +885,9 @@
         "plot_log_s": 1.75,
         "plot_depth": 1.6
       },
-      "missing_body_dimension": "Multi-scale anatomical hierarchy spanning fast local reflexes to slow deliberation."
+      "missing_body_dimension": "Multi-scale anatomical hierarchy spanning fast local reflexes to slow deliberation.",
+      "verified_date": "2026-12-19",
+      "reference_date": "2024 – 2026 (Qwen-Agent open-source repo); docs verified 2026-12-19"
     },
     {
       "id": "sakana_evo_merge",
@@ -835,7 +910,9 @@
         "plot_log_s": 4.1,
         "plot_depth": 2.6
       },
-      "missing_body_dimension": "Live runtime multi-timescale apportionment across separate specialized organs with real-time boundary contracts."
+      "missing_body_dimension": "Live runtime multi-timescale apportionment across separate specialized organs with real-time boundary contracts.",
+      "verified_date": "2026-12-19",
+      "reference_date": "2024-03 (Akiba et al., Nature Machine Intelligence 2025); docs verified 2026-12-19"
     },
     {
       "id": "mistral_agents",
@@ -859,7 +936,9 @@
         "plot_log_s": 1.5,
         "plot_depth": 1.9
       },
-      "missing_body_dimension": "Sub-second local organ execution and anatomical apportionment below the turn level."
+      "missing_body_dimension": "Sub-second local organ execution and anatomical apportionment below the turn level.",
+      "verified_date": "2026-12-19",
+      "reference_date": "2024 – 2026 (Mistral Agents API docs); docs verified 2026-12-19"
     }
   ]
 }

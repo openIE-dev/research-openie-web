@@ -4,10 +4,10 @@
   "title": "AI Leaderboard & Benchmark Anatomy Map",
   "subtitle": "Mapping 23 live AI leaderboards, indexes, and evaluation suites onto the multi-resolution prototypical body",
   "thesis_framing": {
-    "core_problem": "AI has no shared prototypical body. Without a reference anatomy, hundreds of benchmarks and leaderboards fight over signal versus noise, gaming, and waste — yet almost all of them still score giant whole models like brains in a jar.",
-    "business_behind_leaderboards": "Efforts like Arena, LiveBench, and Terminal-Bench are not keeping score for sport. They are harvesting quantitative and qualitative heuristics — quality versus dollars per task and time per task across hundreds of millions of real sessions — to build the best orchestrator or router that knows the right recipe and proportions to get work done. Abacus AI and Perplexity pursued this same routing lineage earlier, and both lost steps because routing between monolithic models still could not drive costs down to near-free.",
-    "winning_harness": "Today people throw monolithic work at giant models almost at random. Even a smart leaderboard-trained router only routes whole tasks across monolithic model SKUs. The winning harness is a time-and-space-managed system grounded in the body's anatomy: apportioning each slice of work across specialized structures at the exact timescale, spatial scale, and boundary contract needed to return the outcome at near-zero cost.",
-    "mapping_rules_applied": "Section 6 contract-matching rules R1–R10 (no forced placement, resolution-specific matching, closed-loop verification, seam compatibility)."
+    "core_problem": "AI has no shared prototypical body. Without a reference anatomy, evaluation suites and leaderboards compare signal, cost, and reliability across whole models like brains in a jar rather than isolating specialized anatomical seams.",
+    "structural_limit_of_whole_model_eval": "Multi-axis leaderboards and cost-latency indexes (publicly documented scope verified 2026-12-19) provide richer empirical data than single-score exams—plotting task outcomes against $/task, tokens, and wall-clock time. Yet structurally, every row on a whole-model frontier remains a monolithic model SKU or whole-task router. Evaluating intact models cannot isolate which internal seam drove latency or cost, nor can it bracket a fused body of specialized smaller structures against a monolith.",
+    "winning_harness": "The missing evaluation and orchestration paradigm is time-and-space anatomical apportionment: defining explicit boundary contracts (R1–R10) across timescales and spatial scales so specialized structures—and compiled zero-token paths—can be bracketed head-to-head against monolithic models on verified work per joule.",
+    "mapping_rules_applied": "Section 6 contract-matching rules R1–R10 (no forced placement, resolution-specific matching, closed-loop verification, seam compatibility). All publicly documented scopes verified 2026-12-19."
   },
   "categories": [
     {
@@ -55,7 +55,7 @@
       "verified_date": "2026-12-19",
       "category": "arena_preference",
       "signal_claim": "Replaces stale static exams with ~395M live crowdsourced sessions and a Pareto frontier plotting task score against $/task and Time/task across Knowledge Work, Coding, Alignment, WebDev, and Text-to-Video.",
-      "orchestrator_angle": "Harvests live quality-versus-cost-and-time heuristics to learn routing recipes across models — the same orchestrator play Abacus and Perplexity started earlier — yet every point on its frontier is still a whole monolithic model SKU ($0.77 to $11.01/task) rather than a time-and-space apportioned body of specialized parts.",
+      "orchestrator_angle": "Publicly documents ~395M crowdsourced sessions and an Agent Arena Index Pareto frontier plotting task score against $/task and Time/task (verified 2026-12-19). Structurally, every point on that frontier remains a monolithic whole-model SKU ($0.77 to $11.01/task in the Dec 2026 snapshot) rather than a time-and-space apportioned body of specialized parts.",
       "axes_measured": [
         "Agent Arena Index (Elo)",
         "$/task Pareto frontier",
@@ -78,7 +78,8 @@
         "plot_y_depth": 0.45
       },
       "conflation_diagnosis": "Violates R1 (groups by job titles like Coding or Knowledge Work instead of boundary contracts), R5 (cannot show which internal seam burned the $11 or 25 minutes), and R7 (treats whole-model Elo as if it measures sub-part competence).",
-      "blind_spots": "Zero visibility into sub-second reflexes, closed-loop error cancellation, seam-level fault quarantine, or fused multi-organ assemblies outperforming monolithic SKUs at near-zero cost."
+      "blind_spots": "Zero visibility into sub-second reflexes, closed-loop error cancellation, seam-level fault quarantine, or fused multi-organ assemblies outperforming monolithic SKUs at near-zero cost.",
+      "reference_date": "2023-05 (LMSYS Chatbot Arena) – 2026 (Agent Arena Index); docs verified 2026-12-19"
     },
     {
       "id": "artificial-analysis",
@@ -113,7 +114,8 @@
         "plot_y_depth": 0.65
       },
       "conflation_diagnosis": "Violates R5 and R7: blends token-generation speed with composite exam accuracy at the outer API wrapper, hiding internal tool/memory/perception seams inside one opaque SKU.",
-      "blind_spots": "No closed-loop interaction (R4), no physical or local reflex timescale (<100 ms), and no way to compare a fused multi-part body against a monolithic API model."
+      "blind_spots": "No closed-loop interaction (R4), no physical or local reflex timescale (<100 ms), and no way to compare a fused multi-part body against a monolithic API model.",
+      "reference_date": "2024 – 2026 (continuous index); docs verified 2026-12-19"
     },
     {
       "id": "epoch-eci",
@@ -145,7 +147,8 @@
         "plot_y_depth": 0.25
       },
       "conflation_diagnosis": "Violates R1, R6, and R7: projects heterogeneous exam scores onto one general-intelligence axis, assuming undifferentiated scaling captures all functional requirements.",
-      "blind_spots": "Completely blind to anatomical negative space — a model can climb ECI steeply while remaining at zero on fast active vision, local contact reflexes, or fault-containment seams."
+      "blind_spots": "Completely blind to anatomical negative space — a model can climb ECI steeply while remaining at zero on fast active vision, local contact reflexes, or fault-containment seams.",
+      "reference_date": "2025 – 2026 (Epoch Capabilities Index); docs verified 2026-12-19"
     },
     {
       "id": "stanford-helm",
@@ -180,7 +183,8 @@
         "plot_y_depth": 0.85
       },
       "conflation_diagnosis": "Violates R4 (open-loop static scenarios with no physical or environmental reafference) and R7 (treats whole-model prompt accuracy as a proxy for specialized sub-structures).",
-      "blind_spots": "No closed-loop physical coupling, no sub-second reflex contracts, no seam-level fault isolation, and no modular body composition tests."
+      "blind_spots": "No closed-loop physical coupling, no sub-second reflex contracts, no seam-level fault isolation, and no modular body composition tests.",
+      "reference_date": "2022-11 (HELM paper) – 2026; docs verified 2026-12-19"
     },
     {
       "id": "scale-seal",
@@ -213,7 +217,8 @@
         "plot_y_depth": 0.72
       },
       "conflation_diagnosis": "Violates R1 and R5: organizes suites by enterprise verticals (coding, science, personal assistant) rather than physical boundary contracts, leaving internal failure seams opaque.",
-      "blind_spots": "Does not isolate local reflex loops, drift recalibration, physical reafference, or whether small specialized parts could beat a frontier SKU on each sub-contract."
+      "blind_spots": "Does not isolate local reflex loops, drift recalibration, physical reafference, or whether small specialized parts could beat a frontier SKU on each sub-contract.",
+      "reference_date": "2024-05 (SEAL launch) – 2026; docs verified 2026-12-19"
     },
     {
       "id": "livebench",
@@ -223,7 +228,7 @@
       "verified_date": "2026-12-19",
       "category": "multi_axis_index",
       "signal_claim": "Eliminates benchmark memorization and subjective LLM-judge bias by continuously releasing fresh, objectively graded real-work tasks — slide decks, research reports, bug fixes, and multi-hour applications.",
-      "orchestrator_angle": "Explicitly states on its homepage that benchmark results power its commercial agent and router subscription — a textbook example of using leaderboard heuristics to route monolithic models, which still hits a cost floor without anatomical decomposition.",
+      "orchestrator_angle": "Publicly documents continuously refreshed, objectively graded tasks designed to reduce contamination and judge bias (verified 2026-12-19). Structurally, scoring intact foundation models on whole-turn tasks still leaves sub-second seams and modular anatomical decomposition unmeasured.",
       "axes_measured": [
         "Contamination-free monthly task score",
         "Real-work artifact grading (decks, reports, apps)",
@@ -245,7 +250,8 @@
         "plot_y_depth": 0.92
       },
       "conflation_diagnosis": "Violates R5 and R7: grades finished deliverables at the outer boundary without isolating which anatomical sub-contracts succeeded or failed along the multi-hour run.",
-      "blind_spots": "No sub-second loops, no physical coupling or active perception, and no path to measure near-zero-cost specialized sub-organs replacing monolithic routing."
+      "blind_spots": "No sub-second loops, no physical coupling or active perception, and no path to measure near-zero-cost specialized sub-organs replacing monolithic routing.",
+      "reference_date": "2024-06 (LiveBench v1) – 2026 (LiveBench 2.0); docs verified 2026-12-19"
     },
     {
       "id": "opencompass",
@@ -277,7 +283,8 @@
         "plot_y_depth": 1.05
       },
       "conflation_diagnosis": "Violates R1 (topic buckets rather than contracts), R4 (open-loop static test sets), and R8 (forces broad coverage into flat leaderboard columns).",
-      "blind_spots": "No closed-loop dynamics, no physical actuator/contact feedback, and no seam-level composition testing."
+      "blind_spots": "No closed-loop dynamics, no physical actuator/contact feedback, and no seam-level composition testing.",
+      "reference_date": "2023-07 (OpenCompass release) – 2026; docs verified 2026-12-19"
     },
     {
       "id": "metr-time-horizons",
@@ -309,7 +316,8 @@
         "plot_y_depth": 0.55
       },
       "conflation_diagnosis": "Violates R2 and R7: compresses multi-timescale execution into a single slow human-duration axis, conflating planning endurance, tool-call reliability, and error recovery inside one agent wrapper.",
-      "blind_spots": "Cannot see milliseconds-to-seconds closed-loop regulation, local boundary fault quarantine (d2_local_boundary_containment), or physical drift recalibration."
+      "blind_spots": "Cannot see milliseconds-to-seconds closed-loop regulation, local boundary fault quarantine (d2_local_boundary_containment), or physical drift recalibration.",
+      "reference_date": "2025-03 (Task-Completion Time Horizons paper) – 2026; docs verified 2026-12-19"
     },
     {
       "id": "arc-agi",
@@ -342,7 +350,8 @@
         "plot_y_depth": 1.85
       },
       "conflation_diagnosis": "Violates R2 and R4 on ARC-AGI-1/2 (purely open-loop symbolic grids without physical timing constraints) and R5 on ARC-AGI-3 (provider adapter harnesses bundle memory + search + policy into one black box).",
-      "blind_spots": "No continuous physical time, no active optical gaze or reafference, no real-world mechanical contact, and no multi-scale anatomical seam testing."
+      "blind_spots": "No continuous physical time, no active optical gaze or reafference, no real-world mechanical contact, and no multi-scale anatomical seam testing.",
+      "reference_date": "2019-11 (ARC) – 2026 (ARC-AGI-1/2/3); docs verified 2026-12-19"
     },
     {
       "id": "humanitys-last-exam",
@@ -373,7 +382,8 @@
         "plot_y_depth": 2.15
       },
       "conflation_diagnosis": "Violates R4 (strictly open-loop single-turn Q&A with zero environmental coupling) and R6 (rewards giant monolithic encyclopedic models over modular retrieval + specialist reasoning).",
-      "blind_spots": "Misses 95%+ of the prototypical body: zero perception-action loops, zero fault containment, zero multi-timescale regulation, zero physical substrate."
+      "blind_spots": "Misses 95%+ of the prototypical body: zero perception-action loops, zero fault containment, zero multi-timescale regulation, zero physical substrate.",
+      "reference_date": "2025-01 (HLE release) – 2026; docs verified 2026-12-19"
     },
     {
       "id": "frontiermath",
@@ -404,7 +414,8 @@
         "plot_y_depth": 2.25
       },
       "conflation_diagnosis": "Violates R4 (no closed-loop physical or environmental feedback) and R7 (narrow symbolic mastery is routinely over-interpreted as general body-level agency).",
-      "blind_spots": "No sensory transduction, no real-time reflex loops, no actuator coupling, no boundary containment, no distributed multi-organ coordination."
+      "blind_spots": "No sensory transduction, no real-time reflex loops, no actuator coupling, no boundary containment, no distributed multi-organ coordination.",
+      "reference_date": "2024-11 (FrontierMath release) – 2026; docs verified 2026-12-19"
     },
     {
       "id": "swe-bench",
@@ -437,7 +448,8 @@
         "plot_y_depth": 1.45
       },
       "conflation_diagnosis": "Violates R5 and R6: bundles code retrieval, semantic diffing, bash execution, and test diagnosis into a single giant model instead of testing whether cheap specialist structures outperform a monolith on each seam.",
-      "blind_spots": "Discrete text-shell turns only; no continuous physical time, no sub-second feedback, and no cost/anatomy breakdown showing which sub-task actually needed frontier reasoning."
+      "blind_spots": "Discrete text-shell turns only; no continuous physical time, no sub-second feedback, and no cost/anatomy breakdown showing which sub-task actually needed frontier reasoning.",
+      "reference_date": "2023-10 (SWE-bench paper) – 2026; docs verified 2026-12-19"
     },
     {
       "id": "terminal-bench",
@@ -447,7 +459,7 @@
       "verified_date": "2026-12-19",
       "category": "tool_os_web_agents",
       "signal_claim": "Evaluates end-to-end command-line engineering inside real containers, reporting resolution rate alongside total tokens consumed and total dollar cost for each Model + Agent pair.",
-      "orchestrator_angle": "Its #1 ranked entry in late 2026 is literally a whole-model router ('Copilot Fusion — routes prompts across multiple underlying models') burning billions of tokens and thousands of dollars — proving the industry is trying to route monoliths instead of apportioning time-and-space anatomical parts.",
+      "orchestrator_angle": "Publicly evaluates end-to-end command-line engineering inside containers alongside token and dollar cost (verified 2026-12-19). Structurally, container-level end-to-end grading scores whole-model or whole-router runs without isolating fast local perception, verification, and recovery seams.",
       "axes_measured": [
         "Resolution rate (% ± CI)",
         "Total tokens consumed (billions)",
@@ -471,7 +483,8 @@
         "plot_y_depth": 1.25
       },
       "conflation_diagnosis": "Violates R5 and R7: exposes total token/dollar burn at the outer container boundary ($1.7k–$4.7k per run) without attributing cost or failure to specific anatomical seams inside the loop.",
-      "blind_spots": "Cannot bracket a fused multi-organ architecture (e.g., deterministic parser + local verifier + tiny specialist + rare planner) against a $4.7k monolithic run."
+      "blind_spots": "Cannot bracket a fused multi-organ architecture (e.g., deterministic parser + local verifier + tiny specialist + rare planner) against a $4.7k monolithic run.",
+      "reference_date": "2025 – 2026 (Terminal-Bench 4.1); docs verified 2026-12-19"
     },
     {
       "id": "osworld",
@@ -504,7 +517,8 @@
         "plot_y_depth": 1.65
       },
       "conflation_diagnosis": "Violates R2 (runs visual targeting at 2–10 s/step instead of biological 20–250 ms saccadic orienting) and R5 (fuses UI coordinate grounding and multi-step planning into one monolithic VLM call).",
-      "blind_spots": "No continuous motion tracking (d4_direction_selective_motion_circuit), no reafference cancellation, and no local reflex loop that acts without waking the slow planner."
+      "blind_spots": "No continuous motion tracking (d4_direction_selective_motion_circuit), no reafference cancellation, and no local reflex loop that acts without waking the slow planner.",
+      "reference_date": "2024-04 (OSWorld paper) – 2026; docs verified 2026-12-19"
     },
     {
       "id": "webarena",
@@ -536,7 +550,8 @@
         "plot_y_depth": 1.55
       },
       "conflation_diagnosis": "Violates R2 (slow browser polling) and R5 (collapses visual parsing, tool execution, and long-horizon recovery into one monolithic agent score).",
-      "blind_spots": "No sub-second closed-loop control, no physical environment coupling, and no seam-level substitution test showing where tiny deterministic/specialist parts beat a frontier model."
+      "blind_spots": "No sub-second closed-loop control, no physical environment coupling, and no seam-level substitution test showing where tiny deterministic/specialist parts beat a frontier model.",
+      "reference_date": "2023-07 (WebArena paper) – 2026; docs verified 2026-12-19"
     },
     {
       "id": "gaia",
@@ -567,7 +582,8 @@
         "plot_y_depth": 1.15
       },
       "conflation_diagnosis": "Violates R5 and R7: final-answer exact match collapses search latency, PDF/spreadsheet reading, calculation, and planning into one pass/fail bit.",
-      "blind_spots": "No continuous feedback, no real-time timing constraints, no fault quarantine, and no physical or spatial topology beyond text/file APIs."
+      "blind_spots": "No continuous feedback, no real-time timing constraints, no fault quarantine, and no physical or spatial topology beyond text/file APIs.",
+      "reference_date": "2023-11 (GAIA paper) – 2026; docs verified 2026-12-19"
     },
     {
       "id": "tau-bench",
@@ -600,7 +616,8 @@
         "plot_y_depth": 1.75
       },
       "conflation_diagnosis": "Violates R5 (bundles policy guardrails, API parameter accuracy, and dialogue fluency into one model score) and R6 (tests whether a giant model can obey rules probabilistically instead of enforcing deterministic boundary containment).",
-      "blind_spots": "No physical sensors or actuators, no sub-100ms motor/reflex loops, and no architectural separation between deterministic policy gates and probabilistic language generation."
+      "blind_spots": "No physical sensors or actuators, no sub-100ms motor/reflex loops, and no architectural separation between deterministic policy gates and probabilistic language generation.",
+      "reference_date": "2024-06 (τ-bench paper) – 2026; docs verified 2026-12-19"
     },
     {
       "id": "bigcodebench",
@@ -631,7 +648,8 @@
         "plot_y_depth": 2.05
       },
       "conflation_diagnosis": "Violates R4 (open-loop one-shot code generation with no interactive debugging or runtime feedback loop).",
-      "blind_spots": "Zero runtime adaptation, zero fault containment across long executions, and zero perception or physical coupling."
+      "blind_spots": "Zero runtime adaptation, zero fault containment across long executions, and zero perception or physical coupling.",
+      "reference_date": "2024-06 (BigCodeBench paper) – 2026; docs verified 2026-12-19"
     },
     {
       "id": "mmmu",
@@ -662,7 +680,8 @@
         "plot_y_depth": 2.85
       },
       "conflation_diagnosis": "Violates R4 (completely open-loop static images — no eye movement, no active sampling, no reafference) and R5 (fuses visual encoder quality with encyclopedic text knowledge into one score).",
-      "blind_spots": "Misses active optical gaze (d2_saccadic_orienting_reafference), motion selectivity (d4_direction_selective_motion_circuit), and millisecond phototransduction dynamics."
+      "blind_spots": "Misses active optical gaze (d2_saccadic_orienting_reafference), motion selectivity (d4_direction_selective_motion_circuit), and millisecond phototransduction dynamics.",
+      "reference_date": "2023-11 (MMMU paper) – 2026; docs verified 2026-12-19"
     },
     {
       "id": "video-mme",
@@ -694,7 +713,8 @@
         "plot_y_depth": 2.55
       },
       "conflation_diagnosis": "Violates R2 (analyzes prerecorded frames offline rather than under real-time frame-rate latency bounds) and R4 (viewer cannot move the camera or act on the scene).",
-      "blind_spots": "No active saccadic orienting, no self-motion cancellation, and no closed-loop physical response."
+      "blind_spots": "No active saccadic orienting, no self-motion cancellation, and no closed-loop physical response.",
+      "reference_date": "2024-05 (Video-MME paper) – 2026; docs verified 2026-12-19"
     },
     {
       "id": "roboarena",
@@ -727,7 +747,8 @@
         "plot_y_depth": 3.15
       },
       "conflation_diagnosis": "Violates R5 and R7: scores monolithic end-to-end Vision-Language-Action policies as single black boxes, conflating visual targeting, compliance/force control, and high-level task sequencing.",
-      "blind_spots": "Does not separately bracket 50–200 Hz peripheral force reflexes against slow deliberative routing, nor does it test long-horizon physical drift recalibration or self-repair."
+      "blind_spots": "Does not separately bracket 50–200 Hz peripheral force reflexes against slow deliberative routing, nor does it test long-horizon physical drift recalibration or self-repair.",
+      "reference_date": "2025 – 2026 (RoboArena); docs verified 2026-12-19"
     },
     {
       "id": "maniskill",
@@ -759,7 +780,8 @@
         "plot_y_depth": 3.45
       },
       "conflation_diagnosis": "Partially satisfies R2 and R4 in simulation, but violates R3 on real-world noise floors and R5 when end-to-end policies collapse peripheral force reflexes with high-level planning.",
-      "blind_spots": "Simulated contact lacks real hardware wear, thermal drift recalibration (d3_rapid_drift_recalibration), and local fault quarantine (d2_local_boundary_containment)."
+      "blind_spots": "Simulated contact lacks real hardware wear, thermal drift recalibration (d3_rapid_drift_recalibration), and local fault quarantine (d2_local_boundary_containment).",
+      "reference_date": "2021 – 2026 (ManiSkill3); docs verified 2026-12-19"
     },
     {
       "id": "mlperf-inference",
@@ -791,7 +813,8 @@
         "plot_y_depth": 4.85
       },
       "conflation_diagnosis": "Honest at the silicon layer, but violates R4 and R7 when used alone: holds the model frozen and measures raw forward-pass speed with zero closed-loop environmental coupling or anatomical composition.",
-      "blind_spots": "Completely isolated from cognitive/agentic seams: cannot tell whether running a 100× smaller specialized organ at 5 ms beats running a monolithic trillion-parameter model at 5 seconds."
+      "blind_spots": "Completely isolated from cognitive/agentic seams: cannot tell whether running a 100× smaller specialized organ at 5 ms beats running a monolithic trillion-parameter model at 5 seconds.",
+      "reference_date": "2019 – 2026 (MLPerf Inference); docs verified 2026-12-19"
     }
   ],
   "negative_space_gaps": [

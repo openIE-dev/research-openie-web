@@ -72,10 +72,10 @@
     root.innerHTML = `
       <div class="lbm-wrap">
         <div class="lbm-thesis">
-          <div class="lbm-thesis-kicker">GLOBAL ORCHESTRATION DEEP DIVE &middot; 32 VERIFIED EFFORTS WORLDWIDE (DEC 2026)</div>
-          <h2 class="lbm-thesis-title">Why Whole-Model Routers Stall Above Near-Zero Cost &mdash; and What Replaces Them</h2>
-          <p class="lbm-thesis-lead">${esc(data.thesis_framing.abacus_perplexity_arena_lesson)}</p>
-          <p class="lbm-thesis-lead" style="margin-top:0.65rem;color:#dff6f0;"><strong>The winning harness:</strong> ${esc(data.thesis_framing.winning_harness)}</p>
+          <div class="lbm-thesis-kicker">GLOBAL ORCHESTRATION DEEP DIVE &middot; 32 PUBLICLY DOCUMENTED EFFORTS (VERIFIED DEC 19, 2026)</div>
+          <h2 class="lbm-thesis-title">Structural Cost &amp; Energy Floors of Whole-Model Routing &mdash; and the ZTA &rarr; EFA Alternative</h2>
+          <p class="lbm-thesis-lead">${esc(data.thesis_framing.structural_floor_of_whole_model_routing)}</p>
+          <p class="lbm-thesis-lead" style="margin-top:0.65rem;color:#dff6f0;"><strong>Proposed paradigm:</strong> ${esc(data.thesis_framing.winning_harness)}</p>
         </div>
 
         <div class="lbm-kpis" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0.85rem;margin:1rem 0;">
@@ -158,6 +158,7 @@
                         <a href="${esc(e.url)}" target="_blank" rel="noopener noreferrer" style="color:#f8fafc;text-decoration:none;border-bottom:1px dotted rgba(56,189,248,0.6);">${esc(e.name)} &nearr;</a>
                       </h3>
                       <div style="font-size:0.8rem;color:#94a3b8;margin-top:0.15rem;">${esc(e.organization)} &middot; <strong style="color:#cbd5e1;">${esc(e.region)}</strong></div>
+                      <div style="font-size:0.73rem;font-family:monospace;color:#7dd3fc;margin-top:0.2rem;">Reference: ${esc(e.reference_date || ("Docs verified " + (e.verified_date || "2026-12-19")))}</div>
                     </div>
                     <span style="font-size:0.7rem;padding:0.2rem 0.5rem;border-radius:999px;background:rgba(15,23,42,0.85);border:1px solid ${col};color:${col};white-space:nowrap;">${esc(fam ? fam.short_label : e.family)}</span>
                   </div>
@@ -185,11 +186,39 @@
             .join("")}
         </div>
 
-        <div class="lbm-card" style="margin-top:1.5rem;padding:1.15rem 1.25rem;border:1px dashed #34d399;background:rgba(16,185,129,0.06);">
-          <div style="font-size:0.76rem;font-family:monospace;letter-spacing:0.06em;color:#34d399;font-weight:700;">FAMILY 6 (THE MISSING PARADIGM) &middot; 0 LIVE EFFORTS</div>
-          <h3 style="margin:0.25rem 0 0.5rem;color:#f8fafc;font-size:1.1rem;">${esc(data.thesis_framing.missing_paradigm.label)}</h3>
-          <p style="margin:0 0 0.75rem;color:#d1fae5;font-size:0.88rem;line-height:1.5;">${esc(data.thesis_framing.missing_paradigm.description)}</p>
-          <div style="font-size:0.78rem;color:#94a3b8;margin-bottom:0.4rem;">15 derived anatomical nodes with ZERO global orchestration coverage:</div>
+        <div class="lbm-card" style="margin-top:1.5rem;padding:1.25rem 1.35rem;border:1px solid rgba(52,211,153,0.55);background:rgba(16,185,129,0.07);">
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.5rem;">
+            <div style="font-size:0.76rem;font-family:monospace;letter-spacing:0.06em;color:#34d399;font-weight:700;">PROPOSED 6TH PARADIGM &middot; ZTA &rarr; EFA ANATOMICAL ORCHESTRATOR (DEC 2026)</div>
+            <a href="${esc(data.thesis_framing.missing_paradigm.briefing_url || "https://joulesperbit.ai/briefings/from-zta-to-efa/")}" target="_blank" rel="noopener noreferrer" style="font-size:0.8rem;color:#5eead4;text-decoration:underline;font-weight:600;">Read From ZTA to EFA briefing (Dec 2026) &nearr;</a>
+          </div>
+          <h3 style="margin:0.35rem 0 0.5rem;color:#f8fafc;font-size:1.15rem;">${esc(data.thesis_framing.missing_paradigm.label)}</h3>
+          <p style="margin:0 0 0.8rem;color:#d1fae5;font-size:0.88rem;line-height:1.55;">${esc(data.thesis_framing.missing_paradigm.description)}</p>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0.65rem;margin-bottom:0.85rem;">
+            <div style="padding:0.65rem 0.8rem;border-radius:8px;background:rgba(15,23,42,0.7);border:1px solid rgba(52,211,153,0.22);font-size:0.81rem;color:#e2e8f0;">
+              <strong style="color:#5eead4;display:block;margin-bottom:0.2rem;">Unit of Account (N_ok / E_total)</strong>
+              ${esc(data.thesis_framing.missing_paradigm.unit_of_account)}
+            </div>
+            <div style="padding:0.65rem 0.8rem;border-radius:8px;background:rgba(15,23,42,0.7);border:1px solid rgba(52,211,153,0.22);font-size:0.81rem;color:#e2e8f0;">
+              <strong style="color:#5eead4;display:block;margin-bottom:0.2rem;">Information Lens — I(H; Y | D)</strong>
+              ${esc(data.thesis_framing.missing_paradigm.information_lens)}
+            </div>
+            <div style="padding:0.65rem 0.8rem;border-radius:8px;background:rgba(15,23,42,0.7);border:1px solid rgba(52,211,153,0.22);font-size:0.81rem;color:#e2e8f0;">
+              <strong style="color:#5eead4;display:block;margin-bottom:0.2rem;">Break-Even Rule (&Delta;S / &Delta;e)</strong>
+              ${esc(data.thesis_framing.missing_paradigm.breakeven_rule)}
+            </div>
+          </div>
+          <div style="margin-bottom:0.8rem;">
+            <div style="font-size:0.78rem;color:#6ee7b7;font-weight:700;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:0.35rem;">5-Step Anatomical Orchestration Loop</div>
+            <ol style="margin:0;padding-left:1.2rem;color:#e2e8f0;font-size:0.83rem;line-height:1.5;display:flex;flex-direction:column;gap:0.25rem;">
+              ${(data.thesis_framing.missing_paradigm.five_step_loop || [])
+                .map((step) => `<li>${esc(step.replace(/^\d+\.\s*/, ""))}</li>`)
+                .join("")}
+            </ol>
+          </div>
+          <div style="font-size:0.8rem;color:#fde68a;background:rgba(245,158,11,0.08);border-left:2px solid #f59e0b;padding:0.45rem 0.65rem;border-radius:4px;margin-bottom:0.85rem;">
+            <strong>Explicit Falsifiable Null (Dec 2026):</strong> ${esc(data.thesis_framing.missing_paradigm.falsifiable_null)}
+          </div>
+          <div style="font-size:0.78rem;color:#94a3b8;margin-bottom:0.4rem;">15 derived anatomical nodes with ZERO global orchestration coverage (verified Dec 19, 2026):</div>
           <div style="display:flex;flex-wrap:wrap;gap:0.35rem;">
             ${(stats.uncovered_nodes || [])
               .map((nid) => `<span style="font-size:0.74rem;font-family:monospace;padding:0.2rem 0.5rem;border-radius:4px;background:rgba(16,185,129,0.14);color:#6ee7b7;border:1px solid rgba(52,211,153,0.3);">${esc(nid)}</span>`)

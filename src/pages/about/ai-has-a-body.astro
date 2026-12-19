@@ -46,51 +46,53 @@ import Layout from '../../layouts/Layout.astro';
     </section>
 
     <section class="space-y-4 pt-4">
-      <h2 class="text-2xl font-bold text-brand-white">Where today&rsquo;s AI leaderboards actually land (and why they exist)</h2>
+      <h2 class="text-2xl font-bold text-brand-white">Where today&rsquo;s AI leaderboards actually land</h2>
       <p>
-        Plenty of smart teams &mdash; Arena, Artificial Analysis, Epoch AI, METR, LiveBench, Terminal-Bench, SWE-bench, RoboArena, MLPerf, and more &mdash; are trying to separate real signal from noise, gaming, and waste. None of them have a shared reference body. When we map 23 live leaderboards onto our body coordinates, <strong class="text-brand-white">20 of 23 pile into the same slow whole-model corner</strong>, while <strong class="text-brand-white">12 of 21 body parts have zero leaderboards</strong>.
+        Across 23 publicly documented evaluation suites and leaderboards (verified December 19, 2026) &mdash; including Arena, Artificial Analysis, Epoch AI, METR, LiveBench, Terminal-Bench, SWE-bench, RoboArena, and MLPerf &mdash; none share a reference body. When we project all 23 onto our body coordinates, <strong class="text-brand-white">20 of 23 crowd into the same slow whole-model corner</strong>, while <strong class="text-brand-white">12 of 21 body parts have zero leaderboards</strong>.
       </p>
       <p>
-        There is also a business behind these leaderboards: efforts like Arena and LiveBench harvest quality, dollar-per-task, and time-per-task heuristics to train the best <strong class="text-brand-white">orchestrator or router</strong> &mdash; the same play Abacus AI and Perplexity started earlier. Both lost steps because routing whole tasks between giant monolithic models still cannot push costs down to near-free. The real winning harness is a <strong class="text-brand-white">time-and-space-managed body</strong> that apportions each slice of work to the right specialized part at the exact speed and contract needed, returning the result at near-zero cost.
+        Multi-axis indexes that plot task score against dollars and wall-clock time add real signal over single exam scores, yet every plotted point is still an intact whole-model SKU. Scoring whole models end-to-end cannot isolate which internal part burned time, tokens, or energy &mdash; or bracket a fused body of specialized smaller parts against a monolith.
       </p>
       <figure class="pt-2">
         <a href="/ai-constellation/#leaderboard-map">
           <img
             src="/figures/ai-has-a-body/fig5-leaderboard-anatomy-map.svg"
-            alt="Where 23 live AI leaderboards land on the prototypical body coordinate map"
+            alt="Where 23 publicly documented AI leaderboards land on the prototypical body coordinate map (verified December 19, 2026)"
             class="w-full rounded-xl border border-brand-border/60"
             loading="lazy"
           />
         </a>
         <figcaption class="text-sm text-brand-slate mt-2">
-          Figure 5: All 23 live-verified AI leaderboards mapped onto body coordinates. <a class="text-brand-cyan underline" href="/ai-constellation/#leaderboard-map">Open the interactive Leaderboard &amp; Benchmark Map &rarr;</a>
+          Figure 5: All 23 publicly documented AI leaderboards (verified Dec 19, 2026) mapped onto body coordinates. <a class="text-brand-cyan underline" href="/ai-constellation/#leaderboard-map">Open the interactive Leaderboard &amp; Benchmark Map &rarr;</a>
         </figcaption>
       </figure>
     </section>
 
     <section class="space-y-4 pt-4">
-      <h2 class="text-2xl font-bold text-brand-white">Global deep dive: why 32 AI orchestrators still miss the body</h2>
+      <h2 class="text-2xl font-bold text-brand-white">Global deep dive: 32 AI orchestrators &mdash; and the ZTA &rarr; EFA alternative</h2>
       <p>
-        We also mapped <strong class="text-brand-white">32 live AI orchestration efforts worldwide</strong> &mdash; spanning the US, Europe, China, Japan, and global open-source (Arena/RouteLLM, Abacus AI, Perplexity, OpenRouter, Martian, Not Diamond, Unify, FrugalGPT, vLLM Semantic Router, EAGLE, NVIDIA Dynamo, SGLang, Apple Private Cloud Compute, LangGraph, CrewAI, AutoGen/AG2, OpenAI/Anthropic/Google agent SDKs, Dify, ByteDance Coze, Alibaba Qwen-Agent, Sakana AI, and Mistral Agents).
+        We also mapped <strong class="text-brand-white">32 publicly documented AI orchestration efforts worldwide</strong> (verified December 19, 2026) &mdash; spanning the US, Europe, China, Japan, and global open-source (Arena/RouteLLM, Abacus AI, Perplexity, OpenRouter, Martian, Not Diamond, Unify, FrugalGPT, vLLM Semantic Router, EAGLE, NVIDIA Dynamo, SGLang, Apple Private Cloud Compute, LangGraph, CrewAI, AutoGen/AG2, OpenAI/Anthropic/Google agent SDKs, Dify, ByteDance Coze, Alibaba Qwen-Agent, Sakana AI, and Mistral Agents).
       </p>
       <p>
-        The pattern is unmistakable: <strong class="text-brand-white">25 of 32 pile onto slow deliberative routing</strong>, four speed up single-model token serving, one merges weights offline, and <strong class="text-brand-white">15 of 21 body parts have zero orchestration coverage</strong>. Routing whole tasks between giant cloud models cannot reach near-zero cost; a time-and-space-managed body apportions each slice of work to the smallest fast specialist that fits its contract.
+        The structural pattern is clear: <strong class="text-brand-white">25 of 32 operate at slow deliberative routing</strong>, four speed up single-model token serving or coarse device-cloud splits, one merges weights offline, and <strong class="text-brand-white">15 of 21 body parts have zero orchestration coverage</strong>. Routing whole turns between giant cloud models still reconstructs answers with tokens on every run, keeping a hard token and energy floor in place.
+      </p>
+      <p>
+        As a <strong class="text-brand-white">proposed 6th paradigm</strong>, we combine this anatomical map with <a class="text-brand-cyan underline" href="https://joulesperbit.ai/briefings/from-zta-to-efa/" target="_blank" rel="noopener noreferrer">From ZTA to EFA (December 2026)</a>: spend generative inference only on unresolved uncertainty (<code class="text-brand-cyan">I(H; Y | D)</code>), verify and compile repeatable seams into <strong class="text-brand-white">zero-token deterministic code or constraints</strong>, execute verified routine work at 0 tokens with bounded guards, place each structure at the lowest-energy physical boundary, and judge the entire system on <strong class="text-brand-white">verified completions per joule</strong> (<code class="text-brand-cyan">N_ok / E_total</code>, with break-even at <code class="text-brand-cyan">&Delta;S / &Delta;e</code> repeats and an explicit falsifiable null when novelty is high or repeats are rare).
       </p>
       <figure class="pt-2">
         <a href="/ai-constellation/#orchestration-map">
           <img
             src="/figures/ai-has-a-body/fig6-global-orchestration-anatomy.svg"
-            alt="Figure 6: Global AI Orchestration Anatomy Map — 32 verified global efforts projected onto body coordinates"
+            alt="Figure 6: Global AI Orchestration Anatomy Map — 32 publicly documented global efforts (verified December 19, 2026) and the proposed ZTA to EFA anatomical orchestrator"
             class="w-full rounded-xl border border-brand-border/60"
             loading="lazy"
           />
         </a>
         <figcaption class="text-xs text-brand-muted pt-2">
-          Figure 6: All 32 live-verified global AI orchestration efforts mapped onto body coordinates. <a class="text-brand-cyan underline" href="/ai-constellation/#orchestration-map">Open the interactive Global Orchestration Map &rarr;</a> &middot; <a class="text-brand-cyan underline" href="/data/ai-has-a-body/global-orchestration-deep-dive.md">Read the full deep-dive report &rarr;</a>
+          Figure 6: All 32 publicly documented global AI orchestration efforts (verified Dec 19, 2026) and the proposed ZTA &rarr; EFA paradigm (Dec 2026). <a class="text-brand-cyan underline" href="/ai-constellation/#orchestration-map">Open the interactive Global Orchestration Map &rarr;</a> &middot; <a class="text-brand-cyan underline" href="/data/ai-has-a-body/global-orchestration-deep-dive.md">Read the full deep-dive report &rarr;</a> &middot; <a class="text-brand-cyan underline" href="https://joulesperbit.ai/briefings/from-zta-to-efa/" target="_blank" rel="noopener noreferrer">Read From ZTA to EFA &rarr;</a>
         </figcaption>
       </figure>
     </section>
-
     <section class="space-y-3 pt-4">
       <h2 class="text-2xl font-bold text-brand-white">Where to go next</h2>
       <ul class="list-disc pl-6 space-y-2">

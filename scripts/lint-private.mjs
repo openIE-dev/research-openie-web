@@ -18,7 +18,7 @@ export const MARKERS = [
   [/\bNOTE:/, 'NOTE: marker'],
   [/\bnot reachable\b/i, 'tool-access narration'],
   [/DO NOT PUBLISH|INTERNAL ONLY|for internal use only|BEGIN PRIVATE/, 'privacy marker'],
-  [/rce-jepa-(?:blueprint|reads)|joulesperbit/i, 'private repo or directory name'],
+  [/rce-jepa-(?:blueprint|reads)|joulesperbit(?!\.ai\b)/i, 'private repo or directory name'],
 ];
 
 export function scanText(text, file = '<text>') {

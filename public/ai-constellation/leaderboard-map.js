@@ -67,8 +67,8 @@
           <p>${esc(data.thesis_framing.core_problem)}</p>
         </div>
         <div class="lbm-callout lbm-callout-teal">
-          <h3>The business behind leaderboards (orchestrator heuristics)</h3>
-          <p>${esc(data.thesis_framing.business_behind_leaderboards)}</p>
+          <h3>Structural limit of whole-model evaluation</h3>
+          <p>${esc(data.thesis_framing.structural_limit_of_whole_model_eval)}</p>
         </div>
         <div class="lbm-callout lbm-callout-teal">
           <h3>Whole-model routing vs. time-and-space anatomical apportionment</h3>
@@ -81,7 +81,7 @@
              alt="Figure 5: Projection of 23 live AI leaderboards onto body coordinates (Timescale vs. Scale Depth), showing 20 of 23 crowded onto slow whole-model routing, 2 in the embodied bridge, 1 on the hardware island, and 12 of 21 anatomical nodes completely unmapped."
              loading="lazy" />
         <div class="lbm-figure-meta">
-          <span><strong>Figure 5.</strong> 23 live-verified leaderboards (Dec 19, 2026) mapped onto the multi-resolution anatomical coordinate space using rules R1–R10.</span>
+          <span><strong>Figure 5.</strong> 23 publicly documented leaderboards (verified Dec 19, 2026) mapped onto the multi-resolution anatomical coordinate space using rules R1–R10.</span>
           <div class="lbm-figure-links">
             <a href="/figures/ai-has-a-body/fig5-leaderboard-anatomy-map.svg" target="_blank" rel="noopener">Open full SVG</a>
             <a href="/figures/ai-has-a-body/fig5-leaderboard-anatomy-map.png" target="_blank" rel="noopener">3600px PNG</a>
@@ -146,12 +146,13 @@
                     <a href="${esc(lb.url)}" target="_blank" rel="noopener noreferrer">${esc(lb.name)} &#8599;</a>
                   </h4>
                   <div class="lbm-card-org">${esc(lb.organization)}</div>
+                  <div class="lbm-card-date" style="font-size:0.74rem;font-family:monospace;color:#7dd3fc;margin-top:0.2rem;">Reference: ${esc(lb.reference_date || ("Docs verified " + (lb.verified_date || "2026-12-19")))}</div>
                 </div>
                 <span class="lbm-cat-tag" style="color:${esc(cat.color)};">${esc(cat.label)}</span>
               </div>
 
               <div class="lbm-field"><strong>What it tries to fix:</strong> ${esc(lb.signal_claim)}</div>
-              <div class="lbm-field lbm-orch"><strong>Orchestrator / routing angle:</strong> ${esc(lb.orchestrator_angle)}</div>
+              <div class="lbm-field lbm-orch"><strong>Structural relationship to orchestration:</strong> ${esc(lb.orchestrator_angle)}</div>
 
               <div class="lbm-field">
                 <strong>Body coordinate footprint:</strong> ${esc(lb.coordinate_footprint.scale_depth_band)} · ${esc(lb.coordinate_footprint.timescale_band)}
