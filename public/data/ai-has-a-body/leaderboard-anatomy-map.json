@@ -1,0 +1,860 @@
+{
+  "schema_version": "1.0.0",
+  "generated_date": "2026-12-19",
+  "title": "AI Leaderboard & Benchmark Anatomy Map",
+  "subtitle": "Mapping 23 live AI leaderboards, indexes, and evaluation suites onto the multi-resolution prototypical body",
+  "thesis_framing": {
+    "core_problem": "AI has no shared prototypical body. Without a reference anatomy, hundreds of benchmarks and leaderboards fight over signal versus noise, gaming, and waste — yet almost all of them still score giant whole models like brains in a jar.",
+    "business_behind_leaderboards": "Efforts like Arena, LiveBench, and Terminal-Bench are not keeping score for sport. They are harvesting quantitative and qualitative heuristics — quality versus dollars per task and time per task across hundreds of millions of real sessions — to build the best orchestrator or router that knows the right recipe and proportions to get work done. Abacus AI and Perplexity pursued this same routing lineage earlier, and both lost steps because routing between monolithic models still could not drive costs down to near-free.",
+    "winning_harness": "Today people throw monolithic work at giant models almost at random. Even a smart leaderboard-trained router only routes whole tasks across monolithic model SKUs. The winning harness is a time-and-space-managed system grounded in the body's anatomy: apportioning each slice of work across specialized structures at the exact timescale, spatial scale, and boundary contract needed to return the outcome at near-zero cost.",
+    "mapping_rules_applied": "Section 6 contract-matching rules R1–R10 (no forced placement, resolution-specific matching, closed-loop verification, seam compatibility)."
+  },
+  "categories": [
+    {
+      "id": "arena_preference",
+      "label": "Arena & Human Preference",
+      "color": "#00d4aa"
+    },
+    {
+      "id": "multi_axis_index",
+      "label": "Independent Multi-Axis Indexes",
+      "color": "#7dd3fc"
+    },
+    {
+      "id": "long_horizon_autonomy",
+      "label": "Long-Horizon & Autonomy Evals",
+      "color": "#a78bfa"
+    },
+    {
+      "id": "frontier_reasoning",
+      "label": "Frontier Reasoning Exams",
+      "color": "#ffc475"
+    },
+    {
+      "id": "tool_os_web_agents",
+      "label": "Software, Terminal, OS & Web Agents",
+      "color": "#818cf8"
+    },
+    {
+      "id": "multimodal_embodied",
+      "label": "Multimodal & Embodied Robotics",
+      "color": "#fb7185"
+    },
+    {
+      "id": "hardware_systems",
+      "label": "Hardware & Systems Throughput",
+      "color": "#f59e0b"
+    }
+  ],
+  "leaderboards": [
+    {
+      "id": "arena-leaderboard",
+      "name": "Arena (Agent Arena Index & Elo)",
+      "organization": "Arena (formerly LMSYS Chatbot Arena)",
+      "url": "https://arena.ai/leaderboard",
+      "verified_date": "2026-12-19",
+      "category": "arena_preference",
+      "signal_claim": "Replaces stale static exams with ~395M live crowdsourced sessions and a Pareto frontier plotting task score against $/task and Time/task across Knowledge Work, Coding, Alignment, WebDev, and Text-to-Video.",
+      "orchestrator_angle": "Harvests live quality-versus-cost-and-time heuristics to learn routing recipes across models — the same orchestrator play Abacus and Perplexity started earlier — yet every point on its frontier is still a whole monolithic model SKU ($0.77 to $11.01/task) rather than a time-and-space apportioned body of specialized parts.",
+      "axes_measured": [
+        "Agent Arena Index (Elo)",
+        "$/task Pareto frontier",
+        "Time/task (minutes)",
+        "Domain sub-indexes (Knowledge Work, Coding, WebDev, Alignment, Text-to-Video)"
+      ],
+      "anatomical_nodes": [
+        "organism_closure",
+        "d2_episodic_deliberative_routing"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d0–d2 (whole-model closure + slow deliberative routing)",
+        "timescale_band": "seconds to tens of minutes (10^1 – 10^3 s)",
+        "timescale_range_s": [
+          10,
+          1800
+        ],
+        "spatial_topology": "localized_encapsulated",
+        "plot_x_log10_s": 2.5,
+        "plot_y_depth": 0.45
+      },
+      "conflation_diagnosis": "Violates R1 (groups by job titles like Coding or Knowledge Work instead of boundary contracts), R5 (cannot show which internal seam burned the $11 or 25 minutes), and R7 (treats whole-model Elo as if it measures sub-part competence).",
+      "blind_spots": "Zero visibility into sub-second reflexes, closed-loop error cancellation, seam-level fault quarantine, or fused multi-organ assemblies outperforming monolithic SKUs at near-zero cost."
+    },
+    {
+      "id": "artificial-analysis",
+      "name": "Artificial Analysis LLM Leaderboard",
+      "organization": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/leaderboards/models",
+      "verified_date": "2026-12-19",
+      "category": "multi_axis_index",
+      "signal_claim": "Exposes the price, latency, and throughput hidden behind raw intelligence scores by tracking 250+ models across intelligence, $/1M tokens, output speed, time per task, and time-to-first-token.",
+      "orchestrator_angle": "Supplies the exact price-speed-quality lookup tables that whole-model routers rely on, but because it measures only whole-API endpoints, it cannot price or bracket individual specialized anatomical seams.",
+      "axes_measured": [
+        "Intelligence Index",
+        "Price ($/1M tokens)",
+        "Output speed (tokens/s)",
+        "Time per task (minutes)",
+        "TTFT latency (s)",
+        "Context window"
+      ],
+      "anatomical_nodes": [
+        "organism_closure",
+        "d2_episodic_deliberative_routing"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d0–d2 (API endpoint whole-model wrapper)",
+        "timescale_band": "sub-second TTFT to minutes per task (10^0 – 10^2 s)",
+        "timescale_range_s": [
+          0.5,
+          600
+        ],
+        "spatial_topology": "localized_encapsulated",
+        "plot_x_log10_s": 1.4,
+        "plot_y_depth": 0.65
+      },
+      "conflation_diagnosis": "Violates R5 and R7: blends token-generation speed with composite exam accuracy at the outer API wrapper, hiding internal tool/memory/perception seams inside one opaque SKU.",
+      "blind_spots": "No closed-loop interaction (R4), no physical or local reflex timescale (<100 ms), and no way to compare a fused multi-part body against a monolithic API model."
+    },
+    {
+      "id": "epoch-eci",
+      "name": "Epoch Capabilities Index (ECI)",
+      "organization": "Epoch AI",
+      "url": "https://epoch.ai/eci",
+      "verified_date": "2026-12-19",
+      "category": "multi_axis_index",
+      "signal_claim": "Combines scores from many saturating benchmarks onto a single logistic 'general capability' scale so progress can be tracked cleanly over years without benchmark ceilings distorting the trend.",
+      "orchestrator_angle": "Gives forecasters a clean macro trendline, but collapsing diverse capabilities onto a single 1D scalar is the exact opposite of anatomical apportionment — it erases which parts exist and which are missing.",
+      "axes_measured": [
+        "Composite ECI scalar",
+        "Logistic expected score curves across underlying benchmarks",
+        "Historical capability trend over time"
+      ],
+      "anatomical_nodes": [
+        "organism_closure",
+        "d2_episodic_deliberative_routing"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d0 (whole-model aggregate scalar)",
+        "timescale_band": "open-loop exam turns (10^1 – 10^2 s)",
+        "timescale_range_s": [
+          5,
+          300
+        ],
+        "spatial_topology": "localized_encapsulated",
+        "plot_x_log10_s": 1.7,
+        "plot_y_depth": 0.25
+      },
+      "conflation_diagnosis": "Violates R1, R6, and R7: projects heterogeneous exam scores onto one general-intelligence axis, assuming undifferentiated scaling captures all functional requirements.",
+      "blind_spots": "Completely blind to anatomical negative space — a model can climb ECI steeply while remaining at zero on fast active vision, local contact reflexes, or fault-containment seams."
+    },
+    {
+      "id": "stanford-helm",
+      "name": "Stanford CRFM HELM",
+      "organization": "Stanford Center for Research on Foundation Models",
+      "url": "https://crfm.stanford.edu/helm/",
+      "verified_date": "2026-12-19",
+      "category": "multi_axis_index",
+      "signal_claim": "Counters cherry-picked single-number reporting with a standardized multi-metric matrix measuring accuracy alongside calibration, robustness, fairness, bias, toxicity, and efficiency across shared prompts.",
+      "orchestrator_angle": "Broadens the scorecard beyond raw accuracy, yet still evaluates every scenario by feeding static text/multimodal prompts into one monolithic foundation model.",
+      "axes_measured": [
+        "Accuracy",
+        "Calibration (ECE)",
+        "Robustness",
+        "Fairness",
+        "Bias & Toxicity",
+        "Inference efficiency"
+      ],
+      "anatomical_nodes": [
+        "organism_closure",
+        "d2_episodic_deliberative_routing"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d0–d2 (standardized whole-model scenario matrix)",
+        "timescale_band": "single-turn to short multi-turn prompts (10^0 – 10^2 s)",
+        "timescale_range_s": [
+          1,
+          120
+        ],
+        "spatial_topology": "localized_encapsulated",
+        "plot_x_log10_s": 1.1,
+        "plot_y_depth": 0.85
+      },
+      "conflation_diagnosis": "Violates R4 (open-loop static scenarios with no physical or environmental reafference) and R7 (treats whole-model prompt accuracy as a proxy for specialized sub-structures).",
+      "blind_spots": "No closed-loop physical coupling, no sub-second reflex contracts, no seam-level fault isolation, and no modular body composition tests."
+    },
+    {
+      "id": "scale-seal",
+      "name": "Scale Labs SEAL Leaderboards",
+      "organization": "Scale AI",
+      "url": "https://labs.scale.com/leaderboard",
+      "verified_date": "2026-12-19",
+      "category": "multi_axis_index",
+      "signal_claim": "Fights training-data contamination and public benchmark gaming using 20+ private, expert-authored held-out suites covering agentic coding, always-on personal agents (PSI-Bench), scientific discovery (AI4Sci-Bench), and safety.",
+      "orchestrator_angle": "Protects test integrity through private vaults, yet still ranks whole monolithic lab releases and monolithic agent wrappers rather than modular anatomical contracts.",
+      "axes_measured": [
+        "Private held-out pass rate (%)",
+        "Always-on agent score (PSI-Bench)",
+        "Scientific reasoning (AI4Sci-Bench)",
+        "Safety & alignment refusal rates"
+      ],
+      "anatomical_nodes": [
+        "organism_closure",
+        "d2_episodic_deliberative_routing"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d0–d2 (private whole-model & agent-harness evals)",
+        "timescale_band": "minutes to hours of agent sessions (10^1 – 10^4 s)",
+        "timescale_range_s": [
+          30,
+          7200
+        ],
+        "spatial_topology": "localized_encapsulated",
+        "plot_x_log10_s": 2.8,
+        "plot_y_depth": 0.72
+      },
+      "conflation_diagnosis": "Violates R1 and R5: organizes suites by enterprise verticals (coding, science, personal assistant) rather than physical boundary contracts, leaving internal failure seams opaque.",
+      "blind_spots": "Does not isolate local reflex loops, drift recalibration, physical reafference, or whether small specialized parts could beat a frontier SKU on each sub-contract."
+    },
+    {
+      "id": "livebench",
+      "name": "LiveBench 2.0",
+      "organization": "Abacus AI & collaborators",
+      "url": "https://livebench.ai/",
+      "verified_date": "2026-12-19",
+      "category": "multi_axis_index",
+      "signal_claim": "Eliminates benchmark memorization and subjective LLM-judge bias by continuously releasing fresh, objectively graded real-work tasks — slide decks, research reports, bug fixes, and multi-hour applications.",
+      "orchestrator_angle": "Explicitly states on its homepage that benchmark results power its commercial agent and router subscription — a textbook example of using leaderboard heuristics to route monolithic models, which still hits a cost floor without anatomical decomposition.",
+      "axes_measured": [
+        "Contamination-free monthly task score",
+        "Real-work artifact grading (decks, reports, apps)",
+        "Long-horizon software & reasoning sub-scores"
+      ],
+      "anatomical_nodes": [
+        "organism_closure",
+        "d2_episodic_deliberative_routing"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d0–d2 (monolithic work-product evaluation)",
+        "timescale_band": "minutes to hours (10^2 – 10^4 s)",
+        "timescale_range_s": [
+          60,
+          14400
+        ],
+        "spatial_topology": "localized_encapsulated",
+        "plot_x_log10_s": 3.1,
+        "plot_y_depth": 0.92
+      },
+      "conflation_diagnosis": "Violates R5 and R7: grades finished deliverables at the outer boundary without isolating which anatomical sub-contracts succeeded or failed along the multi-hour run.",
+      "blind_spots": "No sub-second loops, no physical coupling or active perception, and no path to measure near-zero-cost specialized sub-organs replacing monolithic routing."
+    },
+    {
+      "id": "opencompass",
+      "name": "OpenCompass",
+      "organization": "Shanghai AI Laboratory",
+      "url": "https://opencompass.org.cn/",
+      "verified_date": "2026-12-19",
+      "category": "multi_axis_index",
+      "signal_claim": "Provides a transparent, open-source evaluation suite aggregating dozens of academic and industrial benchmarks across language, math, code, multimodal understanding, and long context.",
+      "orchestrator_angle": "Makes multi-domain benchmark execution reproducible across open-weight and closed models, but still stacks static whole-model exam scores into flat category averages.",
+      "axes_measured": [
+        "Aggregate composite score",
+        "Language, Reasoning, Code, Math, Multimodal, and Long-Context sub-scores"
+      ],
+      "anatomical_nodes": [
+        "organism_closure",
+        "d2_episodic_deliberative_routing",
+        "d4_static_spatial_contrast_patch"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d0–d2 (broad static exam aggregator)",
+        "timescale_band": "single-turn static inference (10^0 – 10^2 s)",
+        "timescale_range_s": [
+          1,
+          120
+        ],
+        "spatial_topology": "localized_encapsulated",
+        "plot_x_log10_s": 0.9,
+        "plot_y_depth": 1.05
+      },
+      "conflation_diagnosis": "Violates R1 (topic buckets rather than contracts), R4 (open-loop static test sets), and R8 (forces broad coverage into flat leaderboard columns).",
+      "blind_spots": "No closed-loop dynamics, no physical actuator/contact feedback, and no seam-level composition testing."
+    },
+    {
+      "id": "metr-time-horizons",
+      "name": "METR Task-Completion Time Horizons",
+      "organization": "METR (Model Evaluation & Threat Research)",
+      "url": "https://metr.org/time-horizons/",
+      "verified_date": "2026-12-19",
+      "category": "long_horizon_autonomy",
+      "signal_claim": "Replaces abstract % accuracy with a physical-time metric: the human-expert task duration (minutes to hours) at which an AI agent succeeds with 50% or 80% reliability.",
+      "orchestrator_angle": "One of the most honest attempts to measure real autonomous duration, yet it still treats time as one monolithic horizon scalar rather than separating fast local reflex timescales from slow deliberative planning.",
+      "axes_measured": [
+        "50%-reliability task time horizon (human minutes/hours)",
+        "80%-reliability task time horizon",
+        "Horizon doubling rate over calendar time"
+      ],
+      "anatomical_nodes": [
+        "organism_closure",
+        "d2_episodic_deliberative_routing"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d0–d2 (whole-agent autonomous horizon)",
+        "timescale_band": "minutes to multi-hour software tasks (10^2 – 10^5 s)",
+        "timescale_range_s": [
+          120,
+          43200
+        ],
+        "spatial_topology": "localized_encapsulated",
+        "plot_x_log10_s": 3.7,
+        "plot_y_depth": 0.55
+      },
+      "conflation_diagnosis": "Violates R2 and R7: compresses multi-timescale execution into a single slow human-duration axis, conflating planning endurance, tool-call reliability, and error recovery inside one agent wrapper.",
+      "blind_spots": "Cannot see milliseconds-to-seconds closed-loop regulation, local boundary fault quarantine (d2_local_boundary_containment), or physical drift recalibration."
+    },
+    {
+      "id": "arc-agi",
+      "name": "ARC-AGI / ARC Prize Leaderboard",
+      "organization": "ARC Prize Foundation",
+      "url": "https://arcprize.org/leaderboard",
+      "verified_date": "2026-12-19",
+      "category": "frontier_reasoning",
+      "signal_claim": "Targets fluid generalization over memorized skills via novel abstract grid puzzles (ARC-AGI-1/2) and interactive game-playing with note-taking (ARC-AGI-3), tracking score directly against $/task.",
+      "orchestrator_angle": "Exposes brute-force test-time compute waste by plotting accuracy against $/task, yet still evaluates monolithic reasoning models rather than decomposing visual invariance, working memory, and policy selection into separate contracts.",
+      "axes_measured": [
+        "ARC-AGI-1/2 exact match (%)",
+        "ARC-AGI-3 interactive game score",
+        "Cost per task ($/task)",
+        "Standard vs. Provider Adapter harness"
+      ],
+      "anatomical_nodes": [
+        "d2_episodic_deliberative_routing",
+        "d4_static_spatial_contrast_patch"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d2 (abstract deliberative reasoning + static pattern grid)",
+        "timescale_band": "seconds to minutes per puzzle/game turn (10^1 – 10^3 s)",
+        "timescale_range_s": [
+          10,
+          1200
+        ],
+        "spatial_topology": "localized_encapsulated",
+        "plot_x_log10_s": 2.1,
+        "plot_y_depth": 1.85
+      },
+      "conflation_diagnosis": "Violates R2 and R4 on ARC-AGI-1/2 (purely open-loop symbolic grids without physical timing constraints) and R5 on ARC-AGI-3 (provider adapter harnesses bundle memory + search + policy into one black box).",
+      "blind_spots": "No continuous physical time, no active optical gaze or reafference, no real-world mechanical contact, and no multi-scale anatomical seam testing."
+    },
+    {
+      "id": "humanitys-last-exam",
+      "name": "Humanity's Last Exam (HLE)",
+      "organization": "Center for AI Safety (CAIS) & Scale AI",
+      "url": "https://agi.safe.ai/",
+      "verified_date": "2026-12-19",
+      "category": "frontier_reasoning",
+      "signal_claim": "Raises the difficulty ceiling after MMLU saturated, using 2,500+ expert-submitted closed-ended questions across frontier STEM and humanities with calibration scoring.",
+      "orchestrator_angle": "Useful as a high-water mark for academic knowledge recall and deductive reasoning, but completely detached from real-time operational apportionment or cost-bounded body execution.",
+      "axes_measured": [
+        "Exact-match accuracy (%)",
+        "Calibration error (RMS/ECE)",
+        "Subject-domain breakdown"
+      ],
+      "anatomical_nodes": [
+        "d2_episodic_deliberative_routing"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d2 (slow single-turn academic reasoning)",
+        "timescale_band": "seconds to minutes of thinking tokens (10^1 – 10^3 s)",
+        "timescale_range_s": [
+          10,
+          600
+        ],
+        "spatial_topology": "localized_encapsulated",
+        "plot_x_log10_s": 1.9,
+        "plot_y_depth": 2.15
+      },
+      "conflation_diagnosis": "Violates R4 (strictly open-loop single-turn Q&A with zero environmental coupling) and R6 (rewards giant monolithic encyclopedic models over modular retrieval + specialist reasoning).",
+      "blind_spots": "Misses 95%+ of the prototypical body: zero perception-action loops, zero fault containment, zero multi-timescale regulation, zero physical substrate."
+    },
+    {
+      "id": "frontiermath",
+      "name": "Epoch AI FrontierMath",
+      "organization": "Epoch AI",
+      "url": "https://epoch.ai/frontiermath",
+      "verified_date": "2026-12-19",
+      "category": "frontier_reasoning",
+      "signal_claim": "Tests genuine mathematical problem-solving with unpublished, research-grade problems crafted by mathematicians and verified automatically to eliminate contamination and grading ambiguity.",
+      "orchestrator_angle": "Cleanly isolates deep symbolic deduction, proving how valuable narrow verifiable contracts are — yet it covers only one high-level deliberative island inside a monolithic brain-in-a-jar frame.",
+      "axes_measured": [
+        "Problems solved (%)",
+        "Tier 1–4 difficulty breakdown",
+        "Automated exact answer verification"
+      ],
+      "anatomical_nodes": [
+        "d2_episodic_deliberative_routing"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d2 (deep deliberative symbolic reasoning)",
+        "timescale_band": "minutes to hours of search/reasoning (10^2 – 10^4 s)",
+        "timescale_range_s": [
+          60,
+          7200
+        ],
+        "spatial_topology": "localized_encapsulated",
+        "plot_x_log10_s": 2.9,
+        "plot_y_depth": 2.25
+      },
+      "conflation_diagnosis": "Violates R4 (no closed-loop physical or environmental feedback) and R7 (narrow symbolic mastery is routinely over-interpreted as general body-level agency).",
+      "blind_spots": "No sensory transduction, no real-time reflex loops, no actuator coupling, no boundary containment, no distributed multi-organ coordination."
+    },
+    {
+      "id": "swe-bench",
+      "name": "SWE-bench (Verified / Bash-Only / Multimodal)",
+      "organization": "Princeton NLP / SWE-bench Team",
+      "url": "https://www.swebench.com/",
+      "verified_date": "2026-12-19",
+      "category": "tool_os_web_agents",
+      "signal_claim": "Moves coding evaluation from toy algorithms to real GitHub repository issues verified by actual unit tests, with a Bash-Only track that holds the scaffold constant to separate model from harness.",
+      "orchestrator_angle": "Holding the bash scaffold fixed was a smart first step toward isolating variables, yet every entry is still one monolithic LLM handling repo search, edit planning, syntax checking, and test triage all by itself.",
+      "axes_measured": [
+        "% Resolved (unit-test verified)",
+        "Verified / Bash-Only / Multilingual / Multimodal splits",
+        "Scaffold-controlled pass rate"
+      ],
+      "anatomical_nodes": [
+        "organism_closure",
+        "d2_episodic_deliberative_routing",
+        "d2_local_boundary_containment"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d1–d2 (deliberative tool-loop over repository state)",
+        "timescale_band": "minutes per issue (10^2 – 10^3 s)",
+        "timescale_range_s": [
+          60,
+          1800
+        ],
+        "spatial_topology": "localized_encapsulated",
+        "plot_x_log10_s": 2.6,
+        "plot_y_depth": 1.45
+      },
+      "conflation_diagnosis": "Violates R5 and R6: bundles code retrieval, semantic diffing, bash execution, and test diagnosis into a single giant model instead of testing whether cheap specialist structures outperform a monolith on each seam.",
+      "blind_spots": "Discrete text-shell turns only; no continuous physical time, no sub-second feedback, and no cost/anatomy breakdown showing which sub-task actually needed frontier reasoning."
+    },
+    {
+      "id": "terminal-bench",
+      "name": "Terminal-Bench 4.1",
+      "organization": "Stanford & Laude Institute (Terminal-Bench)",
+      "url": "https://www.tbench.ai/",
+      "verified_date": "2026-12-19",
+      "category": "tool_os_web_agents",
+      "signal_claim": "Evaluates end-to-end command-line engineering inside real containers, reporting resolution rate alongside total tokens consumed and total dollar cost for each Model + Agent pair.",
+      "orchestrator_angle": "Its #1 ranked entry in late 2026 is literally a whole-model router ('Copilot Fusion — routes prompts across multiple underlying models') burning billions of tokens and thousands of dollars — proving the industry is trying to route monoliths instead of apportioning time-and-space anatomical parts.",
+      "axes_measured": [
+        "Resolution rate (% ± CI)",
+        "Total tokens consumed (billions)",
+        "Total benchmark run cost ($)",
+        "Model + Agent harness pair"
+      ],
+      "anatomical_nodes": [
+        "organism_closure",
+        "d2_episodic_deliberative_routing",
+        "d2_local_boundary_containment"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d0–d2 (model+agent container execution)",
+        "timescale_band": "minutes to tens of minutes per container task (10^2 – 10^3 s)",
+        "timescale_range_s": [
+          60,
+          3600
+        ],
+        "spatial_topology": "localized_encapsulated",
+        "plot_x_log10_s": 2.85,
+        "plot_y_depth": 1.25
+      },
+      "conflation_diagnosis": "Violates R5 and R7: exposes total token/dollar burn at the outer container boundary ($1.7k–$4.7k per run) without attributing cost or failure to specific anatomical seams inside the loop.",
+      "blind_spots": "Cannot bracket a fused multi-organ architecture (e.g., deterministic parser + local verifier + tiny specialist + rare planner) against a $4.7k monolithic run."
+    },
+    {
+      "id": "osworld",
+      "name": "OSWorld",
+      "organization": "XLang Lab (HKU) & collaborators",
+      "url": "https://os-world.github.io/",
+      "verified_date": "2026-12-19",
+      "category": "tool_os_web_agents",
+      "signal_claim": "Tests multimodal computer-use agents inside real Ubuntu/Windows/macOS desktop VMs with GUI screenshots, mouse/keyboard actions, and execution-based final-state verification.",
+      "orchestrator_angle": "Closer to closed-loop perception-action than text benchmarks, yet agents still run slow screenshot-to-LLM polling loops (seconds per click) instead of separating fast visual grounding from slow task planning.",
+      "axes_measured": [
+        "Execution-based task success rate (%)",
+        "Step budget (15–100+ steps)",
+        "Cross-application desktop workflow accuracy"
+      ],
+      "anatomical_nodes": [
+        "d1_optical_gaze_architecture",
+        "d2_episodic_deliberative_routing",
+        "d4_static_spatial_contrast_patch"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d1–d2 (slow GUI perception-action loop)",
+        "timescale_band": "seconds per click to minutes per task (10^0 – 10^3 s)",
+        "timescale_range_s": [
+          2,
+          900
+        ],
+        "spatial_topology": "localized_encapsulated",
+        "plot_x_log10_s": 2,
+        "plot_y_depth": 1.65
+      },
+      "conflation_diagnosis": "Violates R2 (runs visual targeting at 2–10 s/step instead of biological 20–250 ms saccadic orienting) and R5 (fuses UI coordinate grounding and multi-step planning into one monolithic VLM call).",
+      "blind_spots": "No continuous motion tracking (d4_direction_selective_motion_circuit), no reafference cancellation, and no local reflex loop that acts without waking the slow planner."
+    },
+    {
+      "id": "webarena",
+      "name": "WebArena-x (WebArena / VisualWebArena / TheAgentCompany)",
+      "organization": "CMU & collaborators",
+      "url": "https://webarena.dev/",
+      "verified_date": "2026-12-19",
+      "category": "tool_os_web_agents",
+      "signal_claim": "Replaces brittle synthetic web toys with realistic self-hosted websites, visual web tasks, evolving environments (WebArena-Infinity), and simulated company workflows verified by functional state changes.",
+      "orchestrator_angle": "Measures whether an agent can finish realistic browser workflows, yet still grades whole-agent pass rates without isolating DOM perception, navigation reflex, policy verification, and recovery seams.",
+      "axes_measured": [
+        "Functional task success rate (%)",
+        "Visual web grounding accuracy",
+        "Multi-app simulated company completion (TheAgentCompany)"
+      ],
+      "anatomical_nodes": [
+        "d1_optical_gaze_architecture",
+        "d2_episodic_deliberative_routing"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d1–d2 (browser DOM/visual agent loop)",
+        "timescale_band": "seconds per action to minutes per workflow (10^0 – 10^3 s)",
+        "timescale_range_s": [
+          2,
+          1200
+        ],
+        "spatial_topology": "localized_encapsulated",
+        "plot_x_log10_s": 2.2,
+        "plot_y_depth": 1.55
+      },
+      "conflation_diagnosis": "Violates R2 (slow browser polling) and R5 (collapses visual parsing, tool execution, and long-horizon recovery into one monolithic agent score).",
+      "blind_spots": "No sub-second closed-loop control, no physical environment coupling, and no seam-level substitution test showing where tiny deterministic/specialist parts beat a frontier model."
+    },
+    {
+      "id": "gaia",
+      "name": "GAIA Benchmark",
+      "organization": "Meta FAIR, Hugging Face & AutoGPT contributors",
+      "url": "https://huggingface.co/spaces/gaia-benchmark/leaderboard",
+      "verified_date": "2026-12-19",
+      "category": "tool_os_web_agents",
+      "signal_claim": "Evaluates general AI assistants on 466 real-world questions (Levels 1–3) that are conceptually simple for humans but require multi-step web browsing, file inspection, and tool orchestration.",
+      "orchestrator_angle": "Exposes how brittle monolithic LLMs are at basic multi-tool chores, yet scores only final short-string answers — hiding whether failure came from search, file parsing, or reasoning.",
+      "axes_measured": [
+        "Exact-match accuracy across Level 1, Level 2, Level 3",
+        "Overall average score (%)"
+      ],
+      "anatomical_nodes": [
+        "organism_closure",
+        "d2_episodic_deliberative_routing"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d0–d2 (multi-tool assistant workflow)",
+        "timescale_band": "tens of seconds to minutes (10^1 – 10^3 s)",
+        "timescale_range_s": [
+          15,
+          900
+        ],
+        "spatial_topology": "localized_encapsulated",
+        "plot_x_log10_s": 2.3,
+        "plot_y_depth": 1.15
+      },
+      "conflation_diagnosis": "Violates R5 and R7: final-answer exact match collapses search latency, PDF/spreadsheet reading, calculation, and planning into one pass/fail bit.",
+      "blind_spots": "No continuous feedback, no real-time timing constraints, no fault quarantine, and no physical or spatial topology beyond text/file APIs."
+    },
+    {
+      "id": "tau-bench",
+      "name": "τ-bench (τ³-Banking & τ³-Voice)",
+      "organization": "Sierra Research",
+      "url": "https://taubench.com/",
+      "verified_date": "2026-12-19",
+      "category": "tool_os_web_agents",
+      "signal_claim": "Exposes unreliability hidden by single-shot pass@1 by measuring Pass^k consistency — whether an agent follows domain policies, calls APIs accurately, and completes tasks across repeated text and multilingual voice conversations.",
+      "orchestrator_angle": "Pass^k consistency and live voice turn-taking move closer to real operational reliability, yet it still grades whole conversational models instead of isolating policy enforcement seams from speech transduction and planning.",
+      "axes_measured": [
+        "Pass^k consistency (k=1..8)",
+        "Database final-state accuracy",
+        "Multilingual voice task completion (τ³-Voice)",
+        "Enterprise policy adherence"
+      ],
+      "anatomical_nodes": [
+        "d2_episodic_deliberative_routing",
+        "d2_local_boundary_containment"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d2 (conversational tool & policy compliance loop)",
+        "timescale_band": "sub-second voice turns to multi-minute dialogues (10^0 – 10^2 s)",
+        "timescale_range_s": [
+          0.5,
+          300
+        ],
+        "spatial_topology": "localized_encapsulated",
+        "plot_x_log10_s": 1.5,
+        "plot_y_depth": 1.75
+      },
+      "conflation_diagnosis": "Violates R5 (bundles policy guardrails, API parameter accuracy, and dialogue fluency into one model score) and R6 (tests whether a giant model can obey rules probabilistically instead of enforcing deterministic boundary containment).",
+      "blind_spots": "No physical sensors or actuators, no sub-100ms motor/reflex loops, and no architectural separation between deterministic policy gates and probabilistic language generation."
+    },
+    {
+      "id": "bigcodebench",
+      "name": "BigCodeBench",
+      "organization": "BigCode Project",
+      "url": "https://bigcode-bench.github.io/",
+      "verified_date": "2026-12-19",
+      "category": "tool_os_web_agents",
+      "signal_claim": "Replaces saturated HumanEval puzzles with 1,140 practical programming tasks requiring composition of real Python libraries and complex function calls under both Complete and Instruct settings.",
+      "orchestrator_angle": "Sharpens static code-synthesis signal, yet remains a single-turn open-loop exam of one model emitting a code block.",
+      "axes_measured": [
+        "Pass@1 (Full & Hard splits)",
+        "Complete vs. Instruct accuracy",
+        "Multi-library API composition"
+      ],
+      "anatomical_nodes": [
+        "d2_episodic_deliberative_routing"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d2 (single-turn code synthesis)",
+        "timescale_band": "seconds per function (10^0 – 10^1 s)",
+        "timescale_range_s": [
+          1,
+          60
+        ],
+        "spatial_topology": "localized_encapsulated",
+        "plot_x_log10_s": 0.75,
+        "plot_y_depth": 2.05
+      },
+      "conflation_diagnosis": "Violates R4 (open-loop one-shot code generation with no interactive debugging or runtime feedback loop).",
+      "blind_spots": "Zero runtime adaptation, zero fault containment across long executions, and zero perception or physical coupling."
+    },
+    {
+      "id": "mmmu",
+      "name": "MMMU",
+      "organization": "MMMU Research Consortium",
+      "url": "https://mmmu-benchmark.github.io/",
+      "verified_date": "2026-12-19",
+      "category": "multimodal_embodied",
+      "signal_claim": "Tests whether vision-language models truly understand college-level diagrams, charts, medical scans, and scientific figures rather than relying on surface caption shortcuts.",
+      "orchestrator_angle": "Measures static image-to-text reasoning, which is only one frozen snapshot of passive vision — completely missing active gaze, motion, and closed-loop visual control.",
+      "axes_measured": [
+        "Multi-discipline visual Q&A accuracy (%)",
+        "30 college subjects across 6 core disciplines"
+      ],
+      "anatomical_nodes": [
+        "d4_static_spatial_contrast_patch",
+        "d2_episodic_deliberative_routing"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d2 + d4 (static spatial pattern + slow reasoning)",
+        "timescale_band": "single frozen frame, seconds of inference (10^0 – 10^1 s)",
+        "timescale_range_s": [
+          1,
+          30
+        ],
+        "spatial_topology": "distributed_field_like",
+        "plot_x_log10_s": 0.55,
+        "plot_y_depth": 2.85
+      },
+      "conflation_diagnosis": "Violates R4 (completely open-loop static images — no eye movement, no active sampling, no reafference) and R5 (fuses visual encoder quality with encyclopedic text knowledge into one score).",
+      "blind_spots": "Misses active optical gaze (d2_saccadic_orienting_reafference), motion selectivity (d4_direction_selective_motion_circuit), and millisecond phototransduction dynamics."
+    },
+    {
+      "id": "video-mme",
+      "name": "Video-MME",
+      "organization": "Video-MME Authors",
+      "url": "https://video-mme.github.io/",
+      "verified_date": "2026-12-19",
+      "category": "multimodal_embodied",
+      "signal_claim": "Evaluates full-spectrum video understanding across short, medium, and long videos (up to 60 minutes), combining visual frames, audio tracks, and subtitles.",
+      "orchestrator_angle": "Extends static vision into temporal streams, yet remains passive post-hoc Q&A over recorded clips rather than real-time active perception coupled to action.",
+      "axes_measured": [
+        "Short / Medium / Long video accuracy (%)",
+        "With vs. without subtitles",
+        "Multi-modal audio-visual comprehension"
+      ],
+      "anatomical_nodes": [
+        "d2_image_forming_eye_retina",
+        "d2_episodic_deliberative_routing"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d2 (passive temporal media comprehension)",
+        "timescale_band": "seconds to 60-minute recorded clips analyzed offline (10^1 – 10^3 s)",
+        "timescale_range_s": [
+          10,
+          3600
+        ],
+        "spatial_topology": "localized_encapsulated",
+        "plot_x_log10_s": 1.6,
+        "plot_y_depth": 2.55
+      },
+      "conflation_diagnosis": "Violates R2 (analyzes prerecorded frames offline rather than under real-time frame-rate latency bounds) and R4 (viewer cannot move the camera or act on the scene).",
+      "blind_spots": "No active saccadic orienting, no self-motion cancellation, and no closed-loop physical response."
+    },
+    {
+      "id": "roboarena",
+      "name": "RoboArena",
+      "organization": "UC Berkeley, Stanford, Physical Intelligence & multi-institution consortium",
+      "url": "https://robo-arena.github.io/",
+      "verified_date": "2026-12-19",
+      "category": "multimodal_embodied",
+      "signal_claim": "Solves the reproducibility crisis in real-world robotics by running blind, distributed pairwise human evaluations of generalist robot policies across multiple physical university labs and real objects.",
+      "orchestrator_angle": "One of the rare benchmarks that actually touches physical reality and real contact loops — yet it still ranks whole end-to-end VLA policies via pairwise Elo instead of isolating local contact reflexes from tactical grasp planning.",
+      "axes_measured": [
+        "Pairwise human preference Elo",
+        "Partial task progress score (0–1)",
+        "Cross-lab real-world generalization"
+      ],
+      "anatomical_nodes": [
+        "d1_distributed_brachial_coordination",
+        "d3_local_brachial_reflex_zone",
+        "d1_optical_gaze_architecture"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d1–d3 (real-world physical visuomotor manipulation)",
+        "timescale_band": "tens of milliseconds control ticks to minute episodes (10^-1 – 10^2 s)",
+        "timescale_range_s": [
+          0.05,
+          120
+        ],
+        "spatial_topology": "segmental_modular",
+        "plot_x_log10_s": -0.6,
+        "plot_y_depth": 3.15
+      },
+      "conflation_diagnosis": "Violates R5 and R7: scores monolithic end-to-end Vision-Language-Action policies as single black boxes, conflating visual targeting, compliance/force control, and high-level task sequencing.",
+      "blind_spots": "Does not separately bracket 50–200 Hz peripheral force reflexes against slow deliberative routing, nor does it test long-horizon physical drift recalibration or self-repair."
+    },
+    {
+      "id": "maniskill",
+      "name": "ManiSkill",
+      "organization": "UC San Diego (Hillbot / SAPIEN)",
+      "url": "https://www.maniskill.ai/",
+      "verified_date": "2026-12-19",
+      "category": "multimodal_embodied",
+      "signal_claim": "Provides GPU-parallelized physics simulation for contact-rich manipulation, dexterous hands, and mobile manipulation so visuomotor policies can be benchmarked reproducibly at scale.",
+      "orchestrator_angle": "Pushes into fast 20–100 Hz visuomotor control loops, exposing how far language-model benchmarks sit from real physical dynamics — though simulated physics still omits real sensor noise, drift, and wear.",
+      "axes_measured": [
+        "Task success rate (%)",
+        "Policy tick frequency & sim throughput (FPS)",
+        "Generalization across articulated objects & embodiments"
+      ],
+      "anatomical_nodes": [
+        "d1_distributed_brachial_coordination",
+        "d3_local_brachial_reflex_zone"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d1–d3 (simulated contact-rich visuomotor control)",
+        "timescale_band": "10–100 ms control steps across multi-second episodes (10^-2 – 10^1 s)",
+        "timescale_range_s": [
+          0.01,
+          30
+        ],
+        "spatial_topology": "segmental_modular",
+        "plot_x_log10_s": -1.3,
+        "plot_y_depth": 3.45
+      },
+      "conflation_diagnosis": "Partially satisfies R2 and R4 in simulation, but violates R3 on real-world noise floors and R5 when end-to-end policies collapse peripheral force reflexes with high-level planning.",
+      "blind_spots": "Simulated contact lacks real hardware wear, thermal drift recalibration (d3_rapid_drift_recalibration), and local fault quarantine (d2_local_boundary_containment)."
+    },
+    {
+      "id": "mlperf-inference",
+      "name": "MLPerf Inference (Datacenter & Edge)",
+      "organization": "MLCommons",
+      "url": "https://mlcommons.org/benchmarks/inference-datacenter/",
+      "verified_date": "2026-12-19",
+      "category": "hardware_systems",
+      "signal_claim": "Eliminates cherry-picked vendor TOPS claims with audited, peer-reviewed throughput (samples/s), strict server latency bounds, and power efficiency across fixed reference models.",
+      "orchestrator_angle": "Provides the gold-standard physical hardware floor — proving exact latency and throughput per chip — yet sits completely disconnected on a hardware island with zero link to anatomical task contracts or closed-loop behavior.",
+      "axes_measured": [
+        "Offline throughput (samples/s or tokens/s)",
+        "Server QPS under strict tail-latency bounds (ms)",
+        "Single-stream latency (ms)",
+        "System power (W / samples per Watt)"
+      ],
+      "anatomical_nodes": [
+        "d5_photoreceptor_ribbon_primitive"
+      ],
+      "coordinate_footprint": {
+        "scale_depth_band": "d5 (elementary hardware execution & latency floor)",
+        "timescale_band": "microseconds to milliseconds per forward pass (10^-4 – 10^-1 s)",
+        "timescale_range_s": [
+          0.0001,
+          0.1
+        ],
+        "spatial_topology": "localized_encapsulated",
+        "plot_x_log10_s": -2.7,
+        "plot_y_depth": 4.85
+      },
+      "conflation_diagnosis": "Honest at the silicon layer, but violates R4 and R7 when used alone: holds the model frozen and measures raw forward-pass speed with zero closed-loop environmental coupling or anatomical composition.",
+      "blind_spots": "Completely isolated from cognitive/agentic seams: cannot tell whether running a 100× smaller specialized organ at 5 ms beats running a monolithic trillion-parameter model at 5 seconds."
+    }
+  ],
+  "negative_space_gaps": [
+    {
+      "id": "gap_active_reafference",
+      "title": "Fast Active Vision & Reafference Cancellation",
+      "timescale_band": "5 ms – 250 ms",
+      "scale_depth_band": "d2–d4",
+      "unoccupied_nodes": [
+        "d2_saccadic_orienting_reafference",
+        "d3_fovea_periphery_retinal_layers",
+        "d4_direction_selective_motion_circuit"
+      ],
+      "leaderboard_count": 0,
+      "plain_explanation": "Zero major AI leaderboards test whether an agent can actively move its sensor to cancel self-motion and track fast transients in 20–250 ms. Vision benchmarks feed frozen snapshots or prerecorded video."
+    },
+    {
+      "id": "gap_distributed_field_filtering",
+      "title": "Distributed Field Sensing & Self-Motion Filtering",
+      "timescale_band": "2 ms – 500 ms",
+      "scale_depth_band": "d1–d3",
+      "unoccupied_nodes": [
+        "d1_distributed_hydrodynamic_array",
+        "d3_canal_neuromast_self_motion_filter"
+      ],
+      "leaderboard_count": 0,
+      "plain_explanation": "Living systems like fish use distributed arrays along the body that physically filter out their own movement while staying hair-trigger armed for outside disturbances. No AI benchmark measures distributed field-array filtering."
+    },
+    {
+      "id": "gap_local_autonomous_gating",
+      "title": "Decentralized Local Gating & Plastic Network Remodeling",
+      "timescale_band": "10 s – days (no central planner)",
+      "scale_depth_band": "d1–d4",
+      "unoccupied_nodes": [
+        "d1_modular_vascular_exchange_architecture",
+        "d3_stomatal_gated_exchange",
+        "d4_guard_cell_turgor_seam",
+        "d3_meristematic_indeterminate_repair",
+        "d2_acentric_plastic_tube_remodeling",
+        "d4_actomyosin_calcium_oscillator"
+      ],
+      "leaderboard_count": 0,
+      "plain_explanation": "Plants and slime molds solve resource routing, local valve gating, and structural self-repair without any central brain at all. Zero AI leaderboards evaluate decentralized local-loop architectures that operate without waking a central model."
+    },
+    {
+      "id": "gap_drift_and_quarantine",
+      "title": "Continuous Drift Recalibration & Seam Fault Quarantine",
+      "timescale_band": "1 ms – 100 s",
+      "scale_depth_band": "d2–d3",
+      "unoccupied_nodes": [
+        "d3_rapid_drift_recalibration"
+      ],
+      "leaderboard_count": 0,
+      "plain_explanation": "Real bodies continuously recalibrate against physical wear and quarantine local faults at the seam before they cascade. Current agent leaderboards reset every task into a fresh container, hiding drift and cascade failure."
+    },
+    {
+      "id": "gap_fused_body_vs_monolith",
+      "title": "Fused Multi-Organ Assemblies vs. Monolithic SKUs",
+      "timescale_band": "Multi-timescale (ms reflexes + s routing + min planning)",
+      "scale_depth_band": "d0–d5 cross-seam composition",
+      "unoccupied_nodes": [],
+      "leaderboard_count": 0,
+      "plain_explanation": "Not a single public leaderboard compares a time-and-space apportioned body of tiny specialized structures against a giant monolithic model on the same contract — which is why routing heuristics still hit a high cost floor."
+    }
+  ]
+}

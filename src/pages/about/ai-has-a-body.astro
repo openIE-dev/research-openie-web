@@ -45,6 +45,29 @@ import Layout from '../../layouts/Layout.astro';
       </ol>
     </section>
 
+    <section class="space-y-4 pt-4">
+      <h2 class="text-2xl font-bold text-brand-white">Where today&rsquo;s AI leaderboards actually land (and why they exist)</h2>
+      <p>
+        Plenty of smart teams &mdash; Arena, Artificial Analysis, Epoch AI, METR, LiveBench, Terminal-Bench, SWE-bench, RoboArena, MLPerf, and more &mdash; are trying to separate real signal from noise, gaming, and waste. None of them have a shared reference body. When we map 23 live leaderboards onto our body coordinates, <strong class="text-brand-white">20 of 23 pile into the same slow whole-model corner</strong>, while <strong class="text-brand-white">12 of 21 body parts have zero leaderboards</strong>.
+      </p>
+      <p>
+        There is also a business behind these leaderboards: efforts like Arena and LiveBench harvest quality, dollar-per-task, and time-per-task heuristics to train the best <strong class="text-brand-white">orchestrator or router</strong> &mdash; the same play Abacus AI and Perplexity started earlier. Both lost steps because routing whole tasks between giant monolithic models still cannot push costs down to near-free. The real winning harness is a <strong class="text-brand-white">time-and-space-managed body</strong> that apportions each slice of work to the right specialized part at the exact speed and contract needed, returning the result at near-zero cost.
+      </p>
+      <figure class="pt-2">
+        <a href="/ai-constellation/#leaderboard-map">
+          <img
+            src="/figures/ai-has-a-body/fig5-leaderboard-anatomy-map.svg"
+            alt="Where 23 live AI leaderboards land on the prototypical body coordinate map"
+            class="w-full rounded-xl border border-brand-border/60"
+            loading="lazy"
+          />
+        </a>
+        <figcaption class="text-sm text-brand-slate mt-2">
+          Figure 5: All 23 live-verified AI leaderboards mapped onto body coordinates. <a class="text-brand-cyan underline" href="/ai-constellation/#leaderboard-map">Open the interactive Leaderboard &amp; Benchmark Map &rarr;</a>
+        </figcaption>
+      </figure>
+    </section>
+
     <section class="space-y-3 pt-4">
       <h2 class="text-2xl font-bold text-brand-white">Where to go next</h2>
       <ul class="list-disc pl-6 space-y-2">
@@ -60,6 +83,7 @@ import Layout from '../../layouts/Layout.astro';
         <li><a class="text-brand-cyan underline" href="/data/ai-has-a-body/anatomical-grammar.schema.json">Anatomy format definition (JSON Schema)</a></li>
         <li><a class="text-brand-cyan underline" href="/data/ai-has-a-body/anatomical-tree.json">Body map data (JSON)</a></li>
         <li><a class="text-brand-cyan underline" href="/data/ai-has-a-body/phase2-contract-brackets.json">Part-by-part brackets and missing-parts data (JSON)</a></li>
+        <li><a class="text-brand-cyan underline" href="/data/ai-has-a-body/leaderboard-anatomy-map.json">23 live AI leaderboards mapped to the body (JSON)</a></li>
       </ul>
     </section>
   </article>

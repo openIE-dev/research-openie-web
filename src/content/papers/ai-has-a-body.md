@@ -171,3 +171,21 @@ Comparing monolithic models end-to-end asks the wrong question. In the rebuilt [
 *Figure 4: Seam-Isolated Contract Bracketing vs. Whole-Body Model Leagues. Fixing a single boundary contract isolates latency, bandwidth, reafference, and fault containment — turning the thesis that fused smaller organs beat monolithic models into a falsifiable experimental protocol.*
 
 **Empirical Honesty Note:** All five contract brackets (`CB-01` through `CB-05`) are published as **protocol-ready specifications awaiting live hardware/closed-loop measurement**. No synthetic or recycled benchmark scores are reported. Every bracket states its exact measurable metrics, candidate architectures, and falsification condition upfront before a single score is recorded.
+
+---
+
+## 6. Mapping 23 Live AI Leaderboards onto the Body (and the Business Behind Them)
+
+**In plain language:** dozens of groups are trying to separate real AI signal from noise, gaming, and waste. None of them share a reference body. When we project 23 live leaderboards, indexes, and benchmark suites onto the multi-resolution coordinate space, the overcrowding — and the blind spots — become unmistakable.
+
+![Where 23 AI Leaderboards Actually Land on the Body](/figures/ai-has-a-body/fig5-leaderboard-anatomy-map.svg)
+*Figure 5: Leaderboard & Benchmark Anatomy Map (23 live-verified efforts, December 2026). Twenty of 23 leaderboards crowd onto slow deliberative whole-model routing (`d0–d2`, seconds to hours); only two (`RoboArena`, `ManiSkill`) touch physical visuomotor loops; one (`MLPerf Inference`) sits isolated on the silicon floor (`d5`); and 12 of 21 anatomical nodes have zero leaderboards.*
+
+### Why leaderboards exist: orchestrator heuristics vs. anatomical apportionment
+
+Efforts such as [Arena](https://arena.ai/leaderboard) (~395M sessions with a Pareto frontier of quality versus `$/task` and `Time/task`), [LiveBench 2.0](https://livebench.ai/), and [Terminal-Bench 4.1](https://www.tbench.ai/) are not keeping score for sport. They are harvesting quantitative and qualitative heuristics to build the best **orchestrator or router** — one that knows the right recipe and proportions to get work done. Abacus AI and Perplexity pursued that same routing lineage earlier, and both lost ground because routing between giant monolithic models still could not drive costs down to near-free.
+
+Today people throw monolithic work at giant models almost at random. Even a smart leaderboard-trained router still only routes *whole tasks* across monolithic model SKUs. The winning harness is a **time-and-space-managed system** grounded in the body's anatomy: apportioning each slice of work across specialized structures at the exact timescale, spatial scale, and boundary contract needed to return the outcome at near-zero cost.
+
+- **Explore all 23 mapped leaderboards interactively:** [AI Constellation — Leaderboard & Benchmark Map](/ai-constellation/#leaderboard-map)
+- **Download the structured mapping dataset:** [`leaderboard-anatomy-map.json`](/data/ai-has-a-body/leaderboard-anatomy-map.json)

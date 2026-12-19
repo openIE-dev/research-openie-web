@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1320" width="1800" height="1320" role="img" aria-labelledby="ttl dsc"><title id="ttl">AI Leaderboard and Benchmark Anatomy Map</title><desc id="dsc">Projection of 23 live AI leaderboards, indexes, and benchmark suites onto the multi-resolution anatomical coordinate space (timescale band vs. scale depth), exposing the overcrowded monolithic whole-model cluster, the hardware island, and the vast unmapped negative space.</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0.5 L 9 5 L 0 9.5 z" fill="#3a5278"/></marker><marker id="arrT" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0.5 L 9 5 L 0 9.5 z" fill="#00d4aa"/></marker><marker id="arrA" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0.5 L 9 5 L 0 9.5 z" fill="#f59e0b"/></marker><marker id="arrM" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0.5 L 9 5 L 0 9.5 z" fill="#a3b3ce"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0.5 L 9 5 L 0 9.5 z" fill="#fb7185"/></marker><marker id="arrI" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0.5 L 9 5 L 0 9.5 z" fill="#818cf8"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0.5 L 9 5 L 0 9.5 z" fill="#ffc475"/></marker><marker id="arrF" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0.5 L 9 5 L 0 9.5 z" fill="#f0f5ff"/></marker><marker id="arrS" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0.5 L 9 5 L 0 9.5 z" fill="#7dd3fc"/></marker></defs><rect width="1800" height="1320" fill="#050d1e"/><text x="56.0" y="62.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="17" fill="#00d4aa" font-weight="700" letter-spacing="2.2">FIG. 5  ·  LEADERBOARD &amp; BENCHMARK ANATOMY MAP  ·  23 LIVE EFFORTS (DEC 2026)</text>
+<text x="56.0" y="114.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="42" fill="#f0f5ff" font-weight="700">Where 23 AI Leaderboards Actually Land on the Body</text>
+<text x="56.0" y="150.0" font-family="Inter, system-ui, sans-serif" font-size="20" fill="#a3b3ce">Almost every leaderboard crowds onto slow whole-model routing while leaving fast reflexes, decentralized loops, and fused multi-part bodies unmapped.</text>
+<rect x="56.0" y="188.0" width="1152.0" height="824.0" rx="16" fill="#0a1836" stroke="#263957" stroke-width="1.3"/>
+<circle cx="93.0" cy="219.0" r="15" fill="#00d4aa" stroke="none" stroke-width="1"/>
+<text x="93.0" y="225.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="17" fill="#050d1e" font-weight="700" text-anchor="middle">A</text>
+<text x="118.0" y="226.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="22" fill="#f0f5ff" font-weight="700">23 Live Leaderboards Projected onto Body Coordinates (Timescale × Scale Depth d)</text>
+<line x1="188.0" y1="264.0" x2="188.0" y2="942.0" stroke="#263957" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="188.0" y="966.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13.5" fill="#a3b3ce" text-anchor="middle">100 µs</text>
+<line x1="401.9" y1="264.0" x2="401.9" y2="942.0" stroke="#263957" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="401.9" y="966.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13.5" fill="#a3b3ce" text-anchor="middle">10 ms</text>
+<line x1="615.8" y1="264.0" x2="615.8" y2="942.0" stroke="#263957" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="615.8" y="966.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13.5" fill="#a3b3ce" text-anchor="middle">1 s</text>
+<line x1="806.2" y1="264.0" x2="806.2" y2="942.0" stroke="#263957" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="806.2" y="966.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13.5" fill="#a3b3ce" text-anchor="middle">1 min</text>
+<line x1="996.6" y1="264.0" x2="996.6" y2="942.0" stroke="#263957" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="996.6" y="966.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13.5" fill="#a3b3ce" text-anchor="middle">1 hr</text>
+<line x1="1144.2" y1="264.0" x2="1144.2" y2="942.0" stroke="#263957" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="1144.2" y="966.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13.5" fill="#a3b3ce" text-anchor="middle">1 day</text>
+<text x="680.0" y="994.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13.5" fill="#00d4aa" font-weight="700" text-anchor="middle" letter-spacing="1.3">OPERATING TIMESCALE BAND  τ  (log scale: microseconds → days)</text>
+<line x1="188.0" y1="303.1" x2="1172.0" y2="303.1" stroke="#263957" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="174.0" y="300.1" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="14.5" fill="#64f4be" font-weight="700" text-anchor="end">d₀</text>
+<text x="174.0" y="317.1" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#a3b3ce" text-anchor="end">Organism closure</text>
+<line x1="188.0" y1="413.9" x2="1172.0" y2="413.9" stroke="#263957" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="174.0" y="410.9" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="14.5" fill="#64f4be" font-weight="700" text-anchor="end">d₁</text>
+<text x="174.0" y="427.9" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#a3b3ce" text-anchor="end">Distributed arch.</text>
+<line x1="188.0" y1="531.3" x2="1172.0" y2="531.3" stroke="#263957" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="174.0" y="528.3" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="14.5" fill="#64f4be" font-weight="700" text-anchor="end">d₂</text>
+<text x="174.0" y="545.3" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#a3b3ce" text-anchor="end">Macro-structure</text>
+<line x1="188.0" y1="661.7" x2="1172.0" y2="661.7" stroke="#263957" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="174.0" y="658.7" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="14.5" fill="#64f4be" font-weight="700" text-anchor="end">d₃</text>
+<text x="174.0" y="675.7" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#a3b3ce" text-anchor="end">Functional zone</text>
+<line x1="188.0" y1="785.5" x2="1172.0" y2="785.5" stroke="#263957" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="174.0" y="782.5" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="14.5" fill="#64f4be" font-weight="700" text-anchor="end">d₄</text>
+<text x="174.0" y="799.5" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#a3b3ce" text-anchor="end">Micro-circuit</text>
+<line x1="188.0" y1="896.4" x2="1172.0" y2="896.4" stroke="#263957" stroke-width="1" stroke-linecap="round" stroke-dasharray="4 4"/>
+<text x="174.0" y="893.4" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="14.5" fill="#64f4be" font-weight="700" text-anchor="end">d₅</text>
+<text x="174.0" y="910.4" font-family="Inter, system-ui, sans-serif" font-size="11.5" fill="#a3b3ce" text-anchor="end">Silicon / primitive</text>
+<rect x="188.0" y="264.0" width="984.0" height="678.0" rx="4" fill="none" stroke="#3a5278" stroke-width="1.2"/>
+<rect x="642.6" y="271.8" width="513.4" height="380.7" rx="14" fill="#102847" stroke="#00d4aa" stroke-width="1.6" stroke-dasharray="7 5" opacity="0.55"/>
+<text x="1142.0" y="292.8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.2" fill="#64f4be" font-weight="700" text-anchor="end" letter-spacing="0.9">OVERCROWDED CLUSTER · 20 / 23 LEADERBOARDS</text>
+<text x="1142.0" y="309.8" font-family="Inter, system-ui, sans-serif" font-size="12.2" fill="#a3b3ce" text-anchor="end">Slow deliberative loops scored as monolithic whole-model SKUs</text>
+<rect x="204.0" y="374.8" width="417.1" height="241.2" rx="12" fill="#1d1022" stroke="#fb7185" stroke-width="1.3" stroke-dasharray="5 5" opacity="0.45"/>
+<text x="218.0" y="398.8" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.2" fill="#fb7185" font-weight="700" letter-spacing="0.8">UNMAPPED NEGATIVE SPACE (0)</text>
+<text x="218.0" y="420.8" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#f0f5ff">Fast active vision, saccadic reafference,</text>
+<text x="218.0" y="439.8" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#f0f5ff">field-array self-motion filtering &amp; rapid</text>
+<text x="218.0" y="458.8" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#a3b3ce">drift recalibration (1 ms – 250 ms)</text>
+<rect x="418.0" y="639.5" width="213.9" height="122.6" rx="10" fill="#241427" stroke="#fb7185" stroke-width="1.2" opacity="0.55"/>
+<text x="428.0" y="657.5" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#fb7185" font-weight="700">EMBODIED BRIDGE · 2 / 23</text>
+<rect x="204.0" y="827.3" width="342.3" height="104.3" rx="10" fill="#261c0b" stroke="#f59e0b" stroke-width="1.4" opacity="0.65"/>
+<text x="216.0" y="847.3" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#f59e0b" font-weight="700">HARDWARE ISLAND · 1 / 23</text>
+<text x="216.0" y="865.3" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#a3b3ce">Audited silicon speed; zero behavioral seam</text>
+<rect x="664.0" y="681.2" width="492.0" height="250.3" rx="12" fill="#191124" stroke="#a78bfa" stroke-width="1.4" stroke-dasharray="5 5" opacity="0.5"/>
+<text x="680.0" y="705.2" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5" fill="#a78bfa" font-weight="700" letter-spacing="0.8">UNMAPPED NEGATIVE SPACE · 0 LEADERBOARDS</text>
+<text x="680.0" y="729.2" font-family="Inter, system-ui, sans-serif" font-size="13.0" fill="#f0f5ff">• Decentralized local gating &amp; plastic self-repair</text>
+<text x="680.0" y="747.7" font-family="Inter, system-ui, sans-serif" font-size="13.0" fill="#a3b3ce">  (plants / Physarum — no central planner at all)</text>
+<text x="680.0" y="766.2" font-family="Inter, system-ui, sans-serif" font-size="13.0" fill="#f0f5ff">• Seam-isolated part contracts (R1–R7) &amp; local fault</text>
+<text x="680.0" y="784.7" font-family="Inter, system-ui, sans-serif" font-size="13.0" fill="#a3b3ce">  quarantine under continuous physical drift</text>
+<text x="680.0" y="803.2" font-family="Inter, system-ui, sans-serif" font-size="13.0" fill="#64f4be" font-weight="650">• Fused multi-organ bodies bracketed directly against</text>
+<text x="680.0" y="821.7" font-family="Inter, system-ui, sans-serif" font-size="13.0" fill="#64f4be" font-weight="650">  monolithic SKUs at near-zero operating cost</text>
+<circle cx="893.9" cy="344.8" r="14" fill="#00d4aa" stroke="none" stroke-width="0" opacity="0.25"/>
+<circle cx="893.9" cy="344.8" r="9" fill="#00d4aa" stroke="#050d1e" stroke-width="1.8"/>
+<text x="907.9" y="348.8" font-family="Inter, system-ui, sans-serif" font-size="13.2" fill="#f0f5ff" font-weight="650">Arena (Agent Index)</text>
+<circle cx="749.5" cy="370.9" r="6.5" fill="#7dd3fc" stroke="#050d1e" stroke-width="1.8"/>
+<text x="737.5" y="374.9" font-family="Inter, system-ui, sans-serif" font-size="12.2" fill="#f0f5ff" text-anchor="end">Artificial Analysis</text>
+<circle cx="787.0" cy="337.0" r="6.5" fill="#7dd3fc" stroke="#050d1e" stroke-width="1.8"/>
+<text x="775.0" y="341.0" font-family="Inter, system-ui, sans-serif" font-size="12.2" fill="#f0f5ff" text-anchor="end">Epoch ECI</text>
+<circle cx="717.4" cy="404.8" r="6.5" fill="#7dd3fc" stroke="#050d1e" stroke-width="1.8"/>
+<text x="705.4" y="408.8" font-family="Inter, system-ui, sans-serif" font-size="12.2" fill="#f0f5ff" text-anchor="end">Stanford HELM</text>
+<circle cx="926.0" cy="381.3" r="6.5" fill="#7dd3fc" stroke="#050d1e" stroke-width="1.8"/>
+<text x="938.0" y="385.3" font-family="Inter, system-ui, sans-serif" font-size="12.2" fill="#f0f5ff">Scale SEAL</text>
+<circle cx="1000.9" cy="410.0" r="6.5" fill="#7dd3fc" stroke="#050d1e" stroke-width="1.8"/>
+<text x="1012.9" y="414.0" font-family="Inter, system-ui, sans-serif" font-size="12.2" fill="#f0f5ff">LiveBench 2.0</text>
+<circle cx="701.4" cy="438.7" r="6.5" fill="#7dd3fc" stroke="#050d1e" stroke-width="1.8"/>
+<text x="689.4" y="442.7" font-family="Inter, system-ui, sans-serif" font-size="12.2" fill="#f0f5ff" text-anchor="end">OpenCompass</text>
+<circle cx="1129.2" cy="368.3" r="6.5" fill="#a78bfa" stroke="#050d1e" stroke-width="1.8"/>
+<text x="1117.2" y="372.3" font-family="Inter, system-ui, sans-serif" font-size="12.2" fill="#f0f5ff" text-anchor="end">METR Horizons</text>
+<circle cx="888.6" cy="509.1" r="6.5" fill="#ffc475" stroke="#050d1e" stroke-width="1.8"/>
+<text x="900.6" y="513.1" font-family="Inter, system-ui, sans-serif" font-size="12.2" fill="#f0f5ff">ARC-AGI 1/2/3</text>
+<circle cx="845.8" cy="558.7" r="6.5" fill="#ffc475" stroke="#050d1e" stroke-width="1.8"/>
+<text x="857.8" y="562.7" font-family="Inter, system-ui, sans-serif" font-size="12.2" fill="#f0f5ff">Humanity&#x27;s Last Exam</text>
+<circle cx="1027.6" cy="558.7" r="6.5" fill="#ffc475" stroke="#050d1e" stroke-width="1.8"/>
+<text x="1039.6" y="562.7" font-family="Inter, system-ui, sans-serif" font-size="12.2" fill="#f0f5ff">FrontierMath</text>
+<circle cx="893.9" cy="467.4" r="6.5" fill="#818cf8" stroke="#050d1e" stroke-width="1.8"/>
+<text x="905.9" y="471.4" font-family="Inter, system-ui, sans-serif" font-size="12.2" fill="#f0f5ff">SWE-bench</text>
+<circle cx="968.8" cy="443.9" r="6.5" fill="#818cf8" stroke="#050d1e" stroke-width="1.8"/>
+<text x="980.8" y="447.9" font-family="Inter, system-ui, sans-serif" font-size="12.2" fill="#f0f5ff">Terminal-Bench 4.1</text>
+<circle cx="819.0" cy="519.6" r="6.5" fill="#818cf8" stroke="#050d1e" stroke-width="1.8"/>
+<text x="807.0" y="523.6" font-family="Inter, system-ui, sans-serif" font-size="12.2" fill="#f0f5ff" text-anchor="end">OSWorld</text>
+<circle cx="819.0" cy="467.4" r="6.5" fill="#818cf8" stroke="#050d1e" stroke-width="1.8"/>
+<text x="807.0" y="471.4" font-family="Inter, system-ui, sans-serif" font-size="12.2" fill="#f0f5ff" text-anchor="end">WebArena-x</text>
+<circle cx="851.1" cy="417.9" r="6.5" fill="#818cf8" stroke="#050d1e" stroke-width="1.8"/>
+<text x="863.1" y="421.9" font-family="Inter, system-ui, sans-serif" font-size="12.2" fill="#f0f5ff">GAIA</text>
+<circle cx="749.5" cy="493.5" r="6.5" fill="#818cf8" stroke="#050d1e" stroke-width="1.8"/>
+<text x="737.5" y="497.5" font-family="Inter, system-ui, sans-serif" font-size="12.2" fill="#f0f5ff" text-anchor="end">τ-bench (Text/Voice)</text>
+<circle cx="688.6" cy="550.8" r="6.5" fill="#818cf8" stroke="#050d1e" stroke-width="1.8"/>
+<text x="700.6" y="554.8" font-family="Inter, system-ui, sans-serif" font-size="12.2" fill="#f0f5ff">BigCodeBench</text>
+<circle cx="685.3" cy="623.9" r="6.5" fill="#fb7185" stroke="#050d1e" stroke-width="1.8"/>
+<text x="697.3" y="627.9" font-family="Inter, system-ui, sans-serif" font-size="12.2" fill="#f0f5ff">MMMU</text>
+<circle cx="792.3" cy="600.4" r="6.5" fill="#fb7185" stroke="#050d1e" stroke-width="1.8"/>
+<text x="804.3" y="604.4" font-family="Inter, system-ui, sans-serif" font-size="12.2" fill="#f0f5ff">Video-MME</text>
+<circle cx="557.0" cy="686.4" r="6.5" fill="#fb7185" stroke="#050d1e" stroke-width="1.8"/>
+<text x="545.0" y="690.4" font-family="Inter, system-ui, sans-serif" font-size="12.2" fill="#f0f5ff" text-anchor="end">RoboArena</text>
+<circle cx="482.1" cy="728.2" r="6.5" fill="#fb7185" stroke="#050d1e" stroke-width="1.8"/>
+<text x="494.1" y="732.2" font-family="Inter, system-ui, sans-serif" font-size="12.2" fill="#f0f5ff">ManiSkill</text>
+<circle cx="343.1" cy="892.5" r="6.5" fill="#f59e0b" stroke="#050d1e" stroke-width="1.8"/>
+<text x="357.1" y="897.5" font-family="Inter, system-ui, sans-serif" font-size="12.2" fill="#f0f5ff">MLPerf Inference</text>
+<rect x="1232.0" y="188.0" width="512.0" height="286.0" rx="16" fill="#0a1836" stroke="#263957" stroke-width="1.3"/>
+<circle cx="1267.0" cy="217.0" r="15" fill="#7dd3fc" stroke="none" stroke-width="1"/>
+<text x="1267.0" y="223.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="17" fill="#050d1e" font-weight="700" text-anchor="middle">B</text>
+<text x="1292.0" y="224.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="22" fill="#f0f5ff" font-weight="700">23 Live Efforts by Category</text>
+<circle cx="1262.0" cy="254.0" r="6" fill="#00d4aa" stroke="none" stroke-width="1"/>
+<text x="1278.0" y="258.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#f0f5ff">Arena &amp; Human Preference</text>
+<text x="1720.0" y="258.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="14" fill="#00d4aa" font-weight="700" text-anchor="end">1</text>
+<circle cx="1262.0" cy="283.0" r="6" fill="#7dd3fc" stroke="none" stroke-width="1"/>
+<text x="1278.0" y="287.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#f0f5ff">Independent Multi-Axis Indexes</text>
+<text x="1720.0" y="287.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="14" fill="#7dd3fc" font-weight="700" text-anchor="end">6</text>
+<circle cx="1262.0" cy="312.0" r="6" fill="#a78bfa" stroke="none" stroke-width="1"/>
+<text x="1278.0" y="316.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#f0f5ff">Long-Horizon &amp; Autonomy Evals</text>
+<text x="1720.0" y="316.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="14" fill="#a78bfa" font-weight="700" text-anchor="end">1</text>
+<circle cx="1262.0" cy="341.0" r="6" fill="#ffc475" stroke="none" stroke-width="1"/>
+<text x="1278.0" y="345.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#f0f5ff">Frontier Reasoning Exams</text>
+<text x="1720.0" y="345.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="14" fill="#ffc475" font-weight="700" text-anchor="end">3</text>
+<circle cx="1262.0" cy="370.0" r="6" fill="#818cf8" stroke="none" stroke-width="1"/>
+<text x="1278.0" y="374.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#f0f5ff">Software, Terminal, OS &amp; Web Agents</text>
+<text x="1720.0" y="374.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="14" fill="#818cf8" font-weight="700" text-anchor="end">7</text>
+<circle cx="1262.0" cy="399.0" r="6" fill="#fb7185" stroke="none" stroke-width="1"/>
+<text x="1278.0" y="403.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#f0f5ff">Multimodal &amp; Embodied Robotics</text>
+<text x="1720.0" y="403.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="14" fill="#fb7185" font-weight="700" text-anchor="end">4</text>
+<circle cx="1262.0" cy="428.0" r="6" fill="#f59e0b" stroke="none" stroke-width="1"/>
+<text x="1278.0" y="432.0" font-family="Inter, system-ui, sans-serif" font-size="14" fill="#f0f5ff">Hardware &amp; Systems Throughput</text>
+<text x="1720.0" y="432.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="14" fill="#f59e0b" font-weight="700" text-anchor="end">1</text>
+<rect x="1232.0" y="494.0" width="512.0" height="316.0" rx="16" fill="#0a1836" stroke="#00d4aa" stroke-width="1.4"/>
+<circle cx="1267.0" cy="523.0" r="15" fill="#00d4aa" stroke="none" stroke-width="1"/>
+<text x="1267.0" y="529.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="17" fill="#050d1e" font-weight="700" text-anchor="middle">C</text>
+<text x="1292.0" y="530.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="22" fill="#f0f5ff" font-weight="700">The Business Behind Leaderboards</text>
+<text x="1254.0" y="562.0" font-family="Inter, system-ui, sans-serif" font-size="13.8" fill="#64f4be" font-weight="650">Why Arena, LiveBench &amp; Terminal-Bench exist:</text>
+<text x="1254.0" y="579.5" font-family="Inter, system-ui, sans-serif" font-size="13.8" fill="#f0f5ff">They are not keeping score for sport. They harvest</text>
+<text x="1254.0" y="597.0" font-family="Inter, system-ui, sans-serif" font-size="13.8" fill="#f0f5ff">quality vs. $/task vs. Time/task heuristics to train</text>
+<text x="1254.0" y="614.5" font-family="Inter, system-ui, sans-serif" font-size="13.8" fill="#f0f5ff">the best orchestrator / router — the same lineage</text>
+<text x="1254.0" y="632.0" font-family="Inter, system-ui, sans-serif" font-size="13.8" fill="#f0f5ff">Abacus AI and Perplexity started earlier.</text>
+<text x="1254.0" y="667.0" font-family="Inter, system-ui, sans-serif" font-size="13.8" fill="#ffc475" font-weight="650">Why whole-model routing still loses steps:</text>
+<text x="1254.0" y="684.5" font-family="Inter, system-ui, sans-serif" font-size="13.8" fill="#f0f5ff">Routing whole tasks between monolithic models</text>
+<text x="1254.0" y="702.0" font-family="Inter, system-ui, sans-serif" font-size="13.8" fill="#f0f5ff">cannot push costs down to near-free.</text>
+<text x="1254.0" y="737.0" font-family="Inter, system-ui, sans-serif" font-size="13.8" fill="#00d4aa" font-weight="650">The winning harness:</text>
+<text x="1254.0" y="754.5" font-family="Inter, system-ui, sans-serif" font-size="13.8" fill="#f0f5ff">Time-and-space anatomical apportionment across</text>
+<text x="1254.0" y="772.0" font-family="Inter, system-ui, sans-serif" font-size="13.8" fill="#f0f5ff">specialized structures at the exact timescale and</text>
+<text x="1254.0" y="789.5" font-family="Inter, system-ui, sans-serif" font-size="13.8" fill="#f0f5ff">contract needed — returning results at ~0 cost.</text>
+<rect x="1232.0" y="830.0" width="512.0" height="182.0" rx="16" fill="#0a1836" stroke="#263957" stroke-width="1.3"/>
+<circle cx="1267.0" cy="859.0" r="15" fill="#f59e0b" stroke="none" stroke-width="1"/>
+<text x="1267.0" y="865.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="17" fill="#050d1e" font-weight="700" text-anchor="middle">D</text>
+<text x="1292.0" y="866.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="22" fill="#f0f5ff" font-weight="700">What Leaderboards Conflate (R1–R7)</text>
+<text x="1254.0" y="902.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13.5" fill="#ffc475" font-weight="700">R1 Job titles ≠ contracts:</text>
+<text x="1254.0" y="920.0" font-family="Inter, system-ui, sans-serif" font-size="13.5" fill="#a3b3ce">Coding / WebDev buckets hide seams.</text>
+<text x="1254.0" y="940.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13.5" fill="#ffc475" font-weight="700">R2/R4 Open-loop timing:</text>
+<text x="1254.0" y="958.0" font-family="Inter, system-ui, sans-serif" font-size="13.5" fill="#a3b3ce">Static turns miss ms-scale reflexes.</text>
+<text x="1254.0" y="978.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13.5" fill="#ffc475" font-weight="700">R5/R7 Monolithic SKUs:</text>
+<text x="1254.0" y="996.0" font-family="Inter, system-ui, sans-serif" font-size="13.5" fill="#a3b3ce">Cannot isolate which part burned $11.</text>
+<rect x="56.0" y="1034.0" width="408.5" height="212.0" rx="14" fill="#0a1836" stroke="#00d4aa" stroke-width="1.3"/>
+<text x="76.0" y="1076.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="28" fill="#00d4aa" font-weight="700">20 / 23</text>
+<text x="76.0" y="1102.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5" fill="#f0f5ff" font-weight="700" letter-spacing="1.0">OVERCROWDED CLUSTER</text>
+<text x="76.0" y="1132.0" font-family="Inter, system-ui, sans-serif" font-size="13.8" fill="#a3b3ce">Pile onto slow deliberative routing (d₀–d₂,</text>
+<text x="76.0" y="1153.0" font-family="Inter, system-ui, sans-serif" font-size="13.8" fill="#a3b3ce">seconds to hours). Grade monolithic</text>
+<text x="76.0" y="1174.0" font-family="Inter, system-ui, sans-serif" font-size="13.8" fill="#a3b3ce">whole-model SKUs or whole-task routers.</text>
+<rect x="482.5" y="1034.0" width="408.5" height="212.0" rx="14" fill="#0a1836" stroke="#fb7185" stroke-width="1.3"/>
+<text x="502.5" y="1076.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="28" fill="#fb7185" font-weight="700">2 / 23</text>
+<text x="502.5" y="1102.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5" fill="#f0f5ff" font-weight="700" letter-spacing="1.0">EMBODIED BRIDGE</text>
+<text x="502.5" y="1132.0" font-family="Inter, system-ui, sans-serif" font-size="13.8" fill="#a3b3ce">RoboArena &amp; ManiSkill touch physical</text>
+<text x="502.5" y="1153.0" font-family="Inter, system-ui, sans-serif" font-size="13.8" fill="#a3b3ce">visuomotor loops (d₁–d₃), yet still score</text>
+<text x="502.5" y="1174.0" font-family="Inter, system-ui, sans-serif" font-size="13.8" fill="#a3b3ce">monolithic end-to-end robot policies.</text>
+<rect x="909.0" y="1034.0" width="408.5" height="212.0" rx="14" fill="#0a1836" stroke="#f59e0b" stroke-width="1.3"/>
+<text x="929.0" y="1076.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="28" fill="#f59e0b" font-weight="700">1 / 23</text>
+<text x="929.0" y="1102.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5" fill="#f0f5ff" font-weight="700" letter-spacing="1.0">ISOLATED SILICON FLOOR</text>
+<text x="929.0" y="1132.0" font-family="Inter, system-ui, sans-serif" font-size="13.8" fill="#a3b3ce">MLPerf Inference audits raw chip throughput</text>
+<text x="929.0" y="1153.0" font-family="Inter, system-ui, sans-serif" font-size="13.8" fill="#a3b3ce">&amp; tail latency (d₅), completely</text>
+<text x="929.0" y="1174.0" font-family="Inter, system-ui, sans-serif" font-size="13.8" fill="#a3b3ce">disconnected from behavioral seams.</text>
+<rect x="1335.5" y="1034.0" width="408.5" height="212.0" rx="14" fill="#0a1836" stroke="#a78bfa" stroke-width="1.3"/>
+<text x="1355.5" y="1076.0" font-family="'Space Grotesk', Inter, system-ui, sans-serif" font-size="28" fill="#a78bfa" font-weight="700">12 / 21 nodes (0)</text>
+<text x="1355.5" y="1102.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5" fill="#f0f5ff" font-weight="700" letter-spacing="1.0">UNMAPPED NEGATIVE SPACE</text>
+<text x="1355.5" y="1132.0" font-family="Inter, system-ui, sans-serif" font-size="13.8" fill="#a3b3ce">Zero leaderboards test active reafference,</text>
+<text x="1355.5" y="1153.0" font-family="Inter, system-ui, sans-serif" font-size="13.8" fill="#a3b3ce">field filtering, decentralized local</text>
+<text x="1355.5" y="1174.0" font-family="Inter, system-ui, sans-serif" font-size="13.8" fill="#a3b3ce">gating, drift recalibration, or fused</text>
+<text x="1355.5" y="1195.0" font-family="Inter, system-ui, sans-serif" font-size="13.8" fill="#a3b3ce">bodies.</text>
+<line x1="56.0" y1="1270.0" x2="1744.0" y2="1270.0" stroke="#263957" stroke-width="1" stroke-linecap="round"/>
+<text x="56.0" y="1294.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#a3b3ce">Source: leaderboard-anatomy-map.json (23 live-verified efforts, Dec 19, 2026)  ·  anatomical-tree.json (21 derived nodes, R1–R10)</text>
+<text x="1744.0" y="1294.0" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="15" fill="#a3b3ce" text-anchor="end">AI Has A Body  ·  David Charlot</text></svg>
