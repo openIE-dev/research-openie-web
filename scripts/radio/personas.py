@@ -186,7 +186,7 @@ PERSONAS: dict[str, dict[str, Any]] = {
 AI_DISCLOSURE = (
     "AI Persona Disclosure: All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists "
     "(Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) "
-    "are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices "
+    "are AI-synthesized OpenIE research personas voiced via studio neural voices "
     "(with multicultural neural fallback) and grounded strictly in verified Open Interface Engineering "
     "artifacts, deterministic pilot receipts, and live open-access literature feeds."
 )

@@ -65,7 +65,7 @@ def build_autonomous_pulse_spec(radar: dict[str, Any], foundry: dict[str, Any], 
             "text": (
                 f"Welcome back to the OpenIE Research Radio six-hour Global Rung Radar pulse for {run_ts[:10]}! "
                 f"Studio disclosure up front: {host_sp}, {skep_sp}, and {spec_sp} are AI-synthesized OpenIE research personas "
-                "voiced via ElevenLabs neural studio voices and grounded strictly in live open-access feeds and bench receipts."
+                "voiced via neural studio voices and grounded strictly in live open-access feeds and bench receipts."
             ),
         },
         {

@@ -629,7 +629,7 @@ def clean_radio_feed_and_en_rss() -> int:
         "AI Persona & Synthetic Narration Disclosure (EU AI Act Art. 50 / GB 45438-2025): "
         "All nineteen OpenIE Research Radio hosts, skeptics, and bench specialists "
         "(Elena, Cecily, Misha, Amara, Priya, Mei, Mateo, Marcus, Nia, Liam, Sean, Devon, Malik, Rohan, Kwame, Tariq, Claire, Arthur, and Kenji) "
-        "are AI-synthesized OpenIE research personas voiced via ElevenLabs eleven_v4 studio neural voices "
+        "are AI-synthesized OpenIE research personas voiced via studio neural voices "
         "(with multicultural neural fallback, WAI1/Perth-attested) and grounded strictly in verified Open Interface Engineering artifacts, "
         "deterministic pilot receipts, and live open-access literature feeds."
     )

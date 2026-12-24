@@ -556,7 +556,7 @@
    "id": "ep33-ai-has-a-body",
    "number": 33,
    "title": "AI Has A Body and five tests of a system",
-   "subtitle": "Research · 16 December 2026 · Synthetic narration by Kokoro",
+   "subtitle": "Research · 16 December 2026 · Synthetic narration",
    "summary": "What happens when a system checks its own work? This is Open I E Research Radio. Six studies follow an observation from the moment it arrives to the moment somebody trusts the result.",
    "studies": [
     "ai-has-a-body",
@@ -573,12 +573,12 @@
    "panel_profiles": [
     {
      "name": "Heart",
-     "title": "Kokoro narrator",
+     "title": "Synthetic narrator",
      "color": "#78e9da"
     },
     {
      "name": "Michael",
-     "title": "Kokoro narrator",
+     "title": "Synthetic narrator",
      "color": "#ffbf73"
     }
    ],
@@ -1047,13 +1047,13 @@
     }
    ],
    "published_utc": "2026-12-16T19:01:00Z",
-   "ai_disclosure": "English narration synthesized with Kokoro. Production energy unmetered."
+   "ai_disclosure": "English narration is synthetic. Production energy unmetered."
   },
   {
    "id": "ep32-three-essays",
    "number": 32,
    "title": "Three essays on the price of software",
-   "subtitle": "Opinion · 16 December 2026 · Synthetic narration by Kokoro",
+   "subtitle": "Opinion · 16 December 2026 · Synthetic narration",
    "summary": "What happens to the price of software when a paid product becomes an everyday feature? Here are three arguments from the Open I E essay collection, starting with a tool you probably used today.",
    "studies": [
     "spellcheck",
@@ -1067,12 +1067,12 @@
    "panel_profiles": [
     {
      "name": "Heart",
-     "title": "Kokoro narrator",
+     "title": "Synthetic narrator",
      "color": "#78e9da"
     },
     {
      "name": "Michael",
-     "title": "Kokoro narrator",
+     "title": "Synthetic narrator",
      "color": "#ffbf73"
     }
    ],
@@ -1315,7 +1315,7 @@
     }
    ],
    "published_utc": "2026-12-16T19:00:00Z",
-   "ai_disclosure": "English narration synthesized with Kokoro. Production energy unmetered."
+   "ai_disclosure": "English narration is synthetic. Production energy unmetered."
   }
  ]
 }

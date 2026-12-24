@@ -2,14 +2,18 @@ import archive from '../data/radio-feed.json';
 import issue from '../data/edition.json';
 export const latest = issue.radio;
 export const archiveSize = archive.episodes.length;
-const episodes = [...latest, ...archive.episodes];
+// The page and feeds say that every voice is synthetic, not who made the voice software.
+// radio-feed.json and coverage-summary.json keep that record.
+const PRIVATE = ['tts_engine', 'tts_engines', 'voice_id', 'fallback_voice'];
+export const publicData = <T>(data: T): T => JSON.parse(JSON.stringify(data, (key, value) => PRIVATE.includes(key) ? undefined : value));
+const episodes = publicData([...latest, ...archive.episodes]);
 const total = episodes.reduce((s, e) => s + e.duration_sec, 0);
 export const feed = {
   ...archive, episodes,
   total_duration_sec: total,
   total_duration_human: Math.floor(total/3600)+'h '+Math.floor(total/60%60)+'m',
   generated_at_utc: latest[0].published_utc,
-  ai_disclosure: 'Synthetic narration. Episodes 32 and 33 use Kokoro. The earlier studio archive uses the voices disclosed on the radio page.',
+  ai_disclosure: 'Synthetic narration in every episode.',
   audio_spec: 'AAC stereo and low-bandwidth Opus'
 };
 export const newAssets = Object.fromEntries(latest.map(e => [e.id,{

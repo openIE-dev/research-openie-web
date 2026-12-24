@@ -102,7 +102,7 @@ def build_launch_pack(state_dir: Path, workers: int = 3) -> dict[str, Any]:
         "subtitle": "Global multi-voice research broadcasts auditing energy-per-completion, formal state machines, biological signaling ratchets, and live open-access science.",
         "site_url": "https://research.openie.dev/radio/",
         "rss_url": "https://research.openie.dev/radio/rss.xml",
-        "audio_spec": "44.1 kHz · 128 kbps Stereo AAC (-16 LUFS) · ElevenLabs eleven_v4 Studio Ensemble",
+        "audio_spec": "44.1 kHz · 128 kbps Stereo AAC (-16 LUFS) · Studio Ensemble",
         "generated_at_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "rotation_epoch_unix": 1763856000,
         "autonomous_cadence": "Every 6 hours (systemd --user openie-research-radio.timer + cron flock)",

@@ -7,7 +7,7 @@ import RadioRadarSection from '../../components/radio/RadioRadarSection.astro';
 import RadioFoundrySection from '../../components/radio/RadioFoundrySection.astro';
 import RadioClientScript from '../../components/radio/RadioClientScript.astro';
 
-import {feed as radioFeed, newAssets, summaries, archiveSize} from '../../lib/broadcast';
+import {feed as radioFeed, newAssets, summaries, archiveSize, publicData} from '../../lib/broadcast';
 import radioRadar from '../../data/radio-radar.json';
 import topicFoundry from '../../data/topic-foundry.json';
 import ecosystemChannelsRaw from '../../data/openie-ecosystem-channels.json';
@@ -92,7 +92,7 @@ const epSpotlight = episodes.find((e: any) => e.id === EP30_ID) || episodes.find
 const commonsSummary = (radioRadar as any).commons_prior_art_summary || {};
 const waiRoot = (radioFeed as any).wai_merkle_root_blake3 || '';
 const waiPubkey = (radioFeed as any).wai_signer_pubkey_ed25519 || '';
-const rssLangs31 = ((coverageSummary.languages || []) as any[]).filter((l) => l.tier === 'T0' || l.tier === 'T1');
+const rssLangs31 = publicData((coverageSummary.languages || []) as any[]).filter((l) => l.tier === 'T0' || l.tier === 'T1');
 const liveRssLangs = rssLangs31.filter((l) => l.radio_rss_exists);
 const radioPlanetaryPayload = JSON.stringify({
   radioAssets: {...coverageSummary.radio_assets,...newAssets},
@@ -122,7 +122,7 @@ const pageDesc =
     ecosystemCount={(ecosystemChannels.channels || []).length}
   />
 
-  <style is:inline id="edition-contrast">#premieres,section[aria-label="Latest broadcasts"]{background:#071525!important;color:#e4f2ff!important;border-radius:14px}#premieres{padding:clamp(12px,2vw,28px)}#premieres :is(h2,p,b,button,input){color:#e4f2ff!important}#premieres :is(a,summary),section[aria-label="Latest broadcasts"] a{color:#77ebd6!important}#premieres .edtop span,#premieres .edmeta,#premieres #ed-count{color:#c4d3e5!important}#premieres #ed-list span,section[aria-label="Latest broadcasts"] small{color:#ffbf73!important}</style><section aria-label="Latest broadcasts" style="margin:18px auto;padding:18px 5%;max-width:1280px;border-block:1px solid #31516b"><small style="color:#ffbf73">16 DEC 2026 · NEW ON RADIO · SYNTHETIC VOICES BY KOKORO</small><div style="display:flex;gap:20px;flex-wrap:wrap;margin:12px 0"><a style="color:#77ebd6" href="/radio/?ep=ep33-ai-has-a-body">▶ 33 · AI Has A Body and five more studies · 5:12</a><a style="color:#77ebd6" href="/radio/?ep=ep32-three-essays">▶ 32 · Three essays · 2:36</a><a href="/tv/#premieres">Watch all nine films ↗</a></div></section>
+  <style is:inline id="edition-contrast">#premieres,section[aria-label="Latest broadcasts"]{background:#071525!important;color:#e4f2ff!important;border-radius:14px}#premieres{padding:clamp(12px,2vw,28px)}#premieres :is(h2,p,b,button,input){color:#e4f2ff!important}#premieres :is(a,summary),section[aria-label="Latest broadcasts"] a{color:#77ebd6!important}#premieres .edtop span,#premieres .edmeta,#premieres #ed-count{color:#c4d3e5!important}#premieres #ed-list span,section[aria-label="Latest broadcasts"] small{color:#ffbf73!important}</style><section aria-label="Latest broadcasts" style="margin:18px auto;padding:18px 5%;max-width:1280px;border-block:1px solid #31516b"><small style="color:#ffbf73">16 DEC 2026 · NEW ON RADIO · SYNTHETIC VOICES</small><div style="display:flex;gap:20px;flex-wrap:wrap;margin:12px 0"><a style="color:#77ebd6" href="/radio/?ep=ep33-ai-has-a-body">▶ 33 · AI Has A Body and five more studies · 5:12</a><a style="color:#77ebd6" href="/radio/?ep=ep32-three-essays">▶ 32 · Three essays · 2:36</a><a href="/tv/#premieres">Watch all nine films ↗</a></div></section>
   <!-- Canonical WAI1 Binary Envelope, Ep 20 Spotlight & Blueprint §6 Commons Attestation Bar -->
   <section aria-label="Canonical WAI1 Envelopes and Commons Prior-Art Grounding" class="max-w-7xl mx-auto px-5 md:px-10 pb-6">
     <div class="glass-card p-4 sm:p-5 border border-brand-cyan/35 bg-gradient-to-r from-brand-cyan/[0.06] via-brand-navy/60 to-brand-amber/[0.06]">
@@ -304,7 +304,7 @@ const pageDesc =
         var brHref = ra.braille_transcript_url || ('/transcripts/' + eid + '/');
         var jSpan = document.createElement('span');
         jSpan.className = 'text-emerald-300';
-        jSpan.textContent = ep.number >= 32 ? 'Kokoro · energy unmetered' : '24k Opus: ' + (ra.transcode_j_per_min || 12.42) + ' J/min (measured_j) · Voice: unmetered';
+        jSpan.textContent = ep.number >= 32 ? 'Synthetic voice · energy unmetered' : '24k Opus: ' + (ra.transcode_j_per_min || 12.42) + ' J/min (measured_j) · Voice: unmetered';
         var rightWrap = document.createElement('span');
         rightWrap.className = 'flex items-center gap-2';
         var ssLink = document.createElement('a');
